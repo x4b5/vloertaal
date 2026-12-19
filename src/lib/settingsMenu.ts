@@ -117,11 +117,12 @@ export interface SettingsContext {
   gelukt?: boolean;
 }
 
-/** The rows of a list, in order. */
+/** The rows of a list, in order. Text size right after the sound (and reading) in Lessons since 19 December 2026: as the
+ *  seventh row it was below the fold on a small phone, for the learner who needs it most. */
 export function settingsRows(list: SettingsList, ctx: SettingsContext): SettingsPage[] {
   const rows: (SettingsPage | false)[] =
     list === 'me' ? [ctx.routes === true && 'route', (!ctx.rules || ctx.routes !== true) && 'language', !ctx.rules && ctx.gender && 'gender', 'sector', ctx.region === true && 'region', 'country', !ctx.rules && ctx.helpLang && 'english', 'certificates', ctx.gelukt === true && 'gelukt', 'kaart']
-    : list === 'lessons' ? ['sound', !ctx.rules && ctx.helpLang && 'reading', (!ctx.rules || ctx.recorded !== false) && 'voice', !ctx.rules && 'tempo', !ctx.rules && 'speaking', !ctx.rules && ctx.listen === true && 'listen', !ctx.rules && 'writing', 'text', 'theme', 'sfeer', !ctx.rules && 'toets']
+    : list === 'lessons' ? ['sound', !ctx.rules && ctx.helpLang && 'reading', 'text', (!ctx.rules || ctx.recorded !== false) && 'voice', !ctx.rules && 'tempo', !ctx.rules && 'speaking', !ctx.rules && ctx.listen === true && 'listen', !ctx.rules && 'writing', 'theme', 'sfeer', !ctx.rules && 'toets']
     : [ctx.preview && 'unlock', ctx.offline && 'offline', 'reminder', ctx.install && 'install', 'backup', 'counting', 'reset'];
   return rows.filter((r): r is SettingsPage => Boolean(r));
 }

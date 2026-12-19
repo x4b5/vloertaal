@@ -177,6 +177,7 @@ export const uiEn = {
   withoutSound: 'Without sound',
   quietHint: 'Without sound, lessons have no listening questions and nothing plays by itself. Tap 🔊 to hear a word, for example with earphones.',
   soundOffToast: 'Without sound. You can turn sound on in Settings.',
+  soundOffLesson: 'Without sound, in this lesson only.',
   /** A line could not be heard for want of internet (src/components/LessonPlayer.tsx, src/lib/audio.ts onSoundNeedsInternet). */
   noInternetSound: 'No internet: the sound does not work now.',
   /* Round 3, coming back: streak, free days, review card, result, install, backup, reminder. */
@@ -258,6 +259,8 @@ export const uiEn = {
   /* Retention: resume an interrupted lesson (the path bay, the quit sheet). */
   resumeLesson: 'Continue lesson',
   restartLesson: 'Start again',
+  restartAsk: 'Are you sure? What you did in this lesson will be gone.',
+  reportLabel: 'Report something',
   quitKept: 'Your progress is kept. You can go on later.',
   /* Gauntlet loop 3: the usual choice in a situation, the short beta tag, "today", replay. */
   bestAnswer: 'Best answer',
@@ -630,6 +633,7 @@ export const uiEn = {
   briefjeWhat: 'Vloertaal is a free app to learn Dutch for work.',
   briefjeHow: 'Short lessons on your own phone, with help in your own language. No account.',
   briefjeOpen: 'Open on your phone:',
+  briefjeCoach: 'Questions? Ask your coach:',
   /* "Probeer het vandaag op je werk": one sentence of the lesson on its result (src/components/WorkTry.tsx). */
   workTry: 'Try it at work today',
   /* "Probeer het vandaag": the if-then plan (src/components/WorkTry.tsx): the moment, then the sentence. */

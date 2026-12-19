@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Sans le son',
     quietHint: 'Sans le son, les leçons n’ont pas d’exercices d’écoute et rien ne joue tout seul. Touche 🔊 pour entendre un mot, par exemple avec des écouteurs.',
     soundOffToast: 'Sans le son. Tu peux remettre le son dans les Réglages.',
+    soundOffLesson: 'Sans le son, seulement dans cette leçon.', // nieuw, nalezen
     noInternetSound: 'Pas d’internet : le son ne marche pas pour l’instant.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Encore à faire aujourd’hui',
     streakStopped: { one: 'Ta série s’est arrêtée à {n} jour. Recommence aujourd’hui.', many: 'Ta série s’est arrêtée à {n} jours. Recommence aujourd’hui.', other: 'Ta série s’est arrêtée à {n} jours. Recommence aujourd’hui.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Certificat d’entraînement, pas un diplôme officiel',
     resumeLesson: 'Reprendre la leçon',
     restartLesson: 'Recommencer',
+    restartAsk: 'Vraiment ? Ce que tu as fait dans cette leçon sera effacé.', // nieuw, nalezen
+    reportLabel: 'Signaler quelque chose', // nieuw, nalezen
     quitKept: 'Ta progression est gardée. Tu peux continuer plus tard.',
     bestAnswer: 'Meilleure réponse',
     inReview: 'en vérification',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Des leçons courtes sur ton téléphone, avec de l’aide dans ta langue. Sans compte.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Ouvre sur ton téléphone :', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Essaie aujourd’hui au travail', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Des questions ? Demande à ton accompagnateur :', // nieuw, nalezen
     workTryWhen: 'Quand :', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Alors dis :', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Pour ton collègue', // nieuw, nalezen // nagelezen AI 28 nov

@@ -86,7 +86,7 @@ export function groepPage(): string {
 <section aria-labelledby="veilig"><h2 id="veilig">Zo blijft het veilig</h2>
 <ul class="lines">${GROEP_SAFE.map((t) => `<li>${esc(t)}</li>`).join('')}</ul></section>
 <section aria-labelledby="codes"><h2 id="codes">Snel: plak de codes</h2>
-<p>De leerling laat de kaart zien bij Instellingen › Taal en ik › “Laat zien hoe het gaat”. Onderaan de kaart staat een code, zoals <code>VT1 O3 D12 V11/21 N15/21</code>. Stuurde de leerling de kaart? Dan staat de code ook in het bericht. Plak een of meer codes hier, één per regel.</p>
+<p>De leerling laat de kaart zien bij Hulp › “Voor je begeleider”. Onderaan de kaart staat een code, zoals <code>VT1 O3 D12 V11/21 N15/21</code>. Stuurde de leerling de kaart? Dan staat de code ook in het bericht. Plak een of meer codes hier, één per regel.</p>
 <label for="codes-in">Codes van de kaarten</label>
 <textarea id="codes-in" rows="3" autocomplete="off" spellcheck="false"></textarea>
 <div class="knoppen"><button type="button" id="codes-add" class="hoofd">Zet in de lijst</button></div>

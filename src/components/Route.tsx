@@ -147,6 +147,26 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
     return () => window.clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [focusUnit, arrived]);
+  // Opening the app: the current lesson's card (its Start or Continue) above the bottom bar. On a
+  // small phone with the largest text it began under the bar, and no button was in sight (the
+  // fresh-eyes round, 19 December 2026). Only from the top of the page, and without motion.
+  useEffect(() => {
+    if (focusUnit || arrived) return;
+    const t = window.setTimeout(() => {
+      if (window.scrollY > 0) return;
+      const top = document.querySelector('.topbar')?.getBoundingClientRect().bottom ?? 0;
+      const foot = document.querySelector('.bottom-nav')?.getBoundingClientRect().top ?? window.innerHeight;
+      const target = ref.current?.querySelector<HTMLElement>(block ? '.bay-now .bay-card' : '.rb-choose') ?? null;
+      if (!target) return;
+      const r = target.getBoundingClientRect();
+      if (r.bottom <= foot - 8) return;
+      // Its bottom just above the bar, but never its top under the top bar.
+      const by = Math.min(r.bottom - foot + 12, r.top - top - 12);
+      if (by > 0) window.scrollBy({ top: by, behavior: 'auto' });
+    }, 80);
+    return () => window.clearTimeout(t);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   useEffect(() => {
     if (!marked) return;
     const off = window.setTimeout(() => setMarked(null), 4000);
@@ -657,6 +677,7 @@ function RulesTwinLessons({ unit, completed, access, lang, onStart }: {
   onStart: (lessonId: string, review: boolean) => void;
 }) {
   const rtl = lang?.dir === 'rtl';
+  const [waitTap, setWaitTap] = useState<string | null>(null);
   return (
     <section className="topic-rules" aria-labelledby="topic-rules-title" dir={rtl ? 'rtl' : undefined}>
       <h2 id="topic-rules-title" className="topic-rules-title">
@@ -675,14 +696,15 @@ function RulesTwinLessons({ unit, completed, access, lang, onStart }: {
               <button
                 type="button"
                 className="bay-card"
-                disabled={!open}
-                onClick={() => onStart(lesson.id, Boolean(record))}
+                aria-disabled={!open ? true : undefined}
+                onClick={() => (open ? onStart(lesson.id, Boolean(record)) : setWaitTap(lesson.id))}
                 aria-label={`${lesson.title}${open ? (record ? ` · ${said(ui('practice', lang))}` : ` · ${said(ui('start', lang))}`) : ` (${said(ui('locked', lang))})`}`}
               >
                 {icon && <WordPicture className="bay-pic" id={icon.id} emoji={icon.emoji} size={48} />}
                 <span className="bay-text" dir="ltr">
                   <span className="bi bay-title"><span className="bi-en" lang="nl">{lesson.title}</span></span>
                   {lesson.rule?.goal && <span className="bay-goal" lang="nl">{lesson.rule.goal}</span>}
+                  {state === 'locked' && waitTap === lesson.id && <span className="bay-goal bay-wait-note" role="status"><Bi text={ui('locked', lang)} /></span>}
                 </span>
                 {state === 'open' && <ChevronIcon size={22} className="bay-chev" />}
                 {state === 'done' && <CheckIcon size={18} className="bay-chev" />}
@@ -742,6 +764,9 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
   // Lessons of an open topic that wait for the full version (the sneak preview): "Volledige versie" too.
   const gated = allowed && unit.lessons.some((l) => !lessonAllowed(l.id, access));
   const [saves] = useState(() => loadSaves());
+  /** A lesson that waits for the one before it, tapped: it says so on screen (the fresh-eyes
+   *  round, 19 December 2026: the hourglass alone did nothing visible on a tap). */
+  const [waitTap, setWaitTap] = useState<string | null>(null);
   const [marked, setMarked] = useState(focus);
   useEffect(() => {
     if (!marked) return;
@@ -830,8 +855,8 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
                 <button
                   type="button"
                   className="bay-card"
-                  disabled={!open && !full}
-                  onClick={() => (full ? onUpgrade?.() : onStart(lesson.id, Boolean(record) && !via))}
+                  aria-disabled={!open && !full ? true : undefined}
+                  onClick={() => (full ? onUpgrade?.() : open ? onStart(lesson.id, Boolean(record) && !via) : setWaitTap(lesson.id))}
                   aria-label={`${u + 1}.${i + 1} ${said(title)}${saved ? ` · ${resumeLabel(saved, lang)}` : open ? (via ? ` · ${said(ui('checkVia', lang))} · ${said(ui('start', lang))}` : record ? ` · ${said(ui('practice', lang))}` : ` · ${said(ui('start', lang))}`) : allowed && lessonAllowed(lesson.id, access) ? ` (${said(ui('locked', lang))})` : ` · ${said(ui('fullVersion', lang))}`}`}
                 >
                   {icon && <WordPicture className="bay-pic" id={icon.id} emoji={icon.emoji} size={48} />}
@@ -846,6 +871,7 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
                     {/* A lesson that trains talking with others (src/content/communication.ts), not in
                         a topic that is all about it (Goed communiceren, Feedback en overleg). */}
                     {COMMUNICATION_LESSONS.has(lesson.id) && !allCommunication && <span className="bay-goal bay-comm"><span aria-hidden>💬 </span><Bi text={ui('commLabel', lang)} /></span>}
+                    {state === 'locked' && !forFull && waitTap === lesson.id && <span className="bay-goal bay-wait-note" role="status"><Bi text={ui('locked', lang)} /></span>}
                     {saved && <ResumeChip save={saved} lang={lang} />}
                     {/* The topic's sign says "via check" once for the whole topic; a row says it
                         only when the topic as a whole was not ticked off with it. */}

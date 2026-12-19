@@ -12,6 +12,7 @@ import { NlPair } from './NlPair';
 import { HelpText } from './Bi';
 import { BeNote } from './BeNote';
 import { lifeThemeHere } from '../content/taalBe';
+import { learnerCountry } from '../content/country';
 
 /**
  * Theme headers ("hoofdstukken", src/content/themes.ts): a plain, non-tappable row above a
@@ -21,7 +22,9 @@ import { lifeThemeHere } from '../content/taalBe';
 
 /** A theme's name: the help language (English only: the English); the work-rules track: the Dutch. */
 export function themeText(theme: Theme, lang?: HelpLanguage): Bilingual {
-  // "Leven in België" in the Belgian language course (docs/taal-belgie.md); the work-rules track keeps its name.
+  // "Leven in België" in Belgium (docs/taal-belgie.md). The work-rules track kept "Leven in
+  // Nederland" until 19 December 2026, over a list with "Meedoen in België" (the fresh-eyes round).
+  if (theme.id === 'theme.life' && dutchUi(lang) && learnerCountry() === 'be') return { en: BE_LIFE.titleNl, lang };
   if (theme.id === 'theme.life' && !dutchUi(lang) && lifeThemeHere() === 'be') return gloss('be.theme.life', BE_LIFE.title, lang);
   return dutchUi(lang) ? { en: theme.titleNl, lang } : gloss(theme.id, theme.title, lang);
 }

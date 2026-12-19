@@ -1,6 +1,7 @@
 import { COMMUNICATION } from './communication';
 import { aboutSection, CONTACT_EMAIL, PRO_TITLE, STORY_DATE } from './about';
-import { updateDate } from './updateDate';
+import { updateDate, updateMonth } from './updateDate';
+import { LAW_CHECKED } from './lawChecked';
 
 /**
  * "Voor begeleiders en werkgevers": the page for professionals (language coaches, NT2 teachers,
@@ -88,7 +89,7 @@ export { PRO_TITLE };
 export const COACH_STEPS_TITLE = 'In drie stappen';
 export const COACH_STEPS: { lead: string; text: string }[] = [
   { lead: 'Stuur de link, of print het briefje.', text: 'Stuur de link in de taal van je kandidaat, bijvoorbeeld vloertaal.nl/pl. Of print op vloertaal.nl/briefje een A4 met een QR-code. Spreekt je kandidaat al Nederlands? Dan is er een briefje in het Nederlands.' },
-  { lead: 'Doe samen de eerste les.', text: 'Een paar minuten, op de eigen telefoon. Daarna oefent je kandidaat zelf, een paar minuten per dag.' },
+  { lead: 'Doe samen de eerste les.', text: 'Op de eigen telefoon, het liefst op wifi. Reken de eerste keer op 20 à 30 minuten: je kandidaat kiest eerst taal, werk en land, en doet dan de eerste les. Daarna oefent je kandidaat zelf, liefst elke dag tien minuten.' },
   { lead: 'Kijk elke week samen naar de kaart.', text: 'Je kandidaat tikt op Hulp en dan op “Voor je begeleider”, en kiest zelf wat je ziet. Praat over wat lukte en wat lastig was. Past een onderwerp bij het werk? Stuur de link van dat onderwerp (bij “Zo zet je het in”). Die werkt in Taal en in Werkregels.' },
 ];
 
@@ -170,7 +171,10 @@ export const proSections: ProSection[] = [
   {
     drawer: 'privacy', id: 'p.beta', emoji: beta.emoji, title: 'Een testversie: wie test er?',
     body: [
-      beta.nl.body,
+      // The learner's About has the address at its bottom; this page has it in the text (the fresh-eyes
+      // round, 19 December 2026: "onderaan deze pagina" pointed at the footer, without it). One mail link
+      // on the page all the same (the contact section's).
+      beta.nl.body.replace('Ons adres staat onderaan deze pagina.', 'Ons adres staat onderaan, bij „Meedoen of meedenken?”.'),
       'We testen in kleine groepen: leerlingen oefenen een week op hun eigen telefoon, met hun eigen begeleider erbij. Alle lessen staan open voor iedereen. Je hebt geen code of account nodig.',
     ],
     lines: [
@@ -190,13 +194,13 @@ export const proSections: ProSection[] = [
     drawer: 'background', id: 'p.voices', emoji: '🔊', title: 'De stemmen en de bronnen',
     body: [
       'Elk personage heeft een eigen Nederlandse stem: Bram praat met de stem van Thijmen, Henk met Daniel, Amina met Ariël en Jada met Noa. Deze stemmen zijn gemaakt met AI (ElevenLabs). Heeft een zin nog geen opname? Dan hoor je de stem van je eigen telefoon of computer.',
-      'De tips over regels en rechten zijn geschreven met de informatie van de overheid en officiële instanties, zoals de Rijksoverheid, UWV, de Nederlandse Arbeidsinspectie, de Belastingdienst en het Juridisch Loket. De teksten zijn bijgewerkt in december 2026. Het blijft algemene informatie, geen juridisch advies. De bronnen van de cijfers staan hieronder bij de feiten.',
+      `De tips over regels en rechten zijn geschreven met de informatie van de overheid en officiële instanties, zoals de Rijksoverheid, UWV, de Nederlandse Arbeidsinspectie, de Belastingdienst en het Juridisch Loket. De regels zijn voor het laatst nagekeken in ${updateMonth(LAW_CHECKED)}. Het blijft algemene informatie, geen juridisch advies. De bronnen van de cijfers staan hieronder bij de feiten.`,
     ],
   },
   {
     drawer: 'privacy', id: 'p.privacy', emoji: '🔒', title: 'Privacy: geen account, weinig tellen',
     body: [
-      'Een leerling heeft geen account nodig: geen naam, geen e-mailadres, geen wachtwoord. Wat een leerling leert, staat alleen op de eigen telefoon of computer. Wij kunnen dat niet zien, en jij als begeleider ook niet: je ziet alleen wat de leerling zelf laat zien. Wil je weten hoe het gaat? Vraag of de leerling de begeleiderskaart wil laten zien (Instellingen › Taal en ik › “Laat zien hoe het gaat”). Die kaart maakt de telefoon zelf, als plaatje. De leerling kiest zelf: laten zien, bewaren of sturen. De certificaten laten zien welke onderwerpen af zijn.',
+      'Een leerling heeft geen account nodig: geen naam, geen e-mailadres, geen wachtwoord. Wat een leerling leert, staat alleen op de eigen telefoon of computer. Wij kunnen dat niet zien, en jij als begeleider ook niet: je ziet alleen wat de leerling zelf laat zien. Wil je weten hoe het gaat? Vraag of de leerling de begeleiderskaart wil laten zien (Hulp › “Voor je begeleider”). Die kaart maakt de telefoon zelf, als plaatje. De leerling kiest zelf: laten zien, bewaren of sturen. De certificaten laten zien welke onderwerpen af zijn.',
       // The rules for whoever asks to see the card, above all an employer (the owner's request,
       // 4 November 2026); the same three in GROEP_SAFE (src/lib/groepPage.ts).
       'Drie spelregels bij de kaart. Laten zien is vrijwillig: de leerling mag nee zeggen. Maak het geen verplichting, en gebruik de kaart niet voor een beoordeling, een contract of het loon. Houd je bij wie welk nummer is, bijvoorbeeld voor vloertaal.nl/groep? Dan verwerk je persoonsgegevens, en gelden daarvoor de regels van de privacywet (AVG).',
@@ -207,6 +211,7 @@ export const proSections: ProSection[] = [
       'Wat telt de app? Alleen hoe vaak een les begint, stopt of af is: welke les, in welk kwart iemand stopte, en ongeveer hoeveel minuten een les duurde. Hoeveel telefoons de app voor het eerst openen en de vragen van de start afmaken (tot en met het land): elke telefoon telt dat één keer, zonder wat de leerling koos. Of leerlingen terugkomen: elke telefoon telt één keer de 1e, 2e, 7e, 14e en 28e dag waarop de leerling een les deed, alleen met dat getal, zonder datum of nummer. En hoe vaak de toets “Wat ken je al?” begint en af is (instap of eind), zonder de uitslag. Het antwoord op “Heb je dit op je werk gezegd?”: alleen “ja” of “nog niet”. Of Vloertaal wordt doorgestuurd: alleen dát het gebeurt en vanaf welke plek (deze pagina, na de demo, de collegakaart), en één keer als iemand zo’n gedeelde link opent; niet naar wie. Dat gaat zonder cookies, met GoatCounter. En of de app ergens een fout geeft: de soort fout, een korte code en een opgeschoonde foutmelding uit de code, nooit wat de leerling typte (hooguit drie per bezoek). Er gaat niets mee over de leerling: geen hulptaal, geen sector, geen naam en geen nummer.',
       'De leerling kan het tellen uitzetten bij Instellingen (“Anoniem meetellen”). Vraagt de browser om niet gevolgd te worden (Do Not Track of Global Privacy Control)? Dan telt de app niets. Melden opent een gewone mail: er gaat pas iets naar ons als de leerling die zelf verstuurt. Alles op een rij: vloertaal.nl/privacy.',
     ],
+    site: [{ text: 'vloertaal.nl/privacy', href: '/privacy/' }],
   },
   {
     drawer: 'background', id: 'p.facts', emoji: '📊', title: 'Waarom Nederlands leren? De feiten',
@@ -220,7 +225,7 @@ export const proSections: ProSection[] = [
       { lead: 'Op de eigen telefoon.', text: 'Stuur de link in de taal van je leerling, bijvoorbeeld vloertaal.nl/pl voor Poolse collega’s: de app vraagt dan meteen ‘Polski?’. De leerling kiest zelf een sector. Geen account, geen app-winkel.' },
       // The printed note per language (src/lib/briefjePage.ts), 4 November 2026.
       { lead: 'Een briefje voor dag 1.', text: 'Print op vloertaal.nl/briefje een A4-briefje in de taal van je leerling. Daarop staat in die taal en in het Nederlands wat Vloertaal is, met de link en een QR-code. De leerling houdt het briefje.' },
-      { lead: 'Elke dag een paar minuten.', text: 'Korte lessen werken beter dan af en toe lang. “Herhaal vandaag” brengt de woorden terug die nog lastig zijn.' },
+      { lead: 'Liefst elke dag tien minuten.', text: 'Korte lessen werken beter dan af en toe lang. Lukt elke dag niet? Dan minstens drie keer per week. “Herhaal vandaag” brengt de woorden terug die nog lastig zijn.' },
       { lead: 'Met een groep.', text: 'Bij een taalcafé of in de klas: samen één les doen, daarna gaat ieder zelf verder. Per onderwerp is er een certificaat en een spiekkaartje met de belangrijkste zinnen.' },
       { lead: 'Oefen samen.', text: 'Na een les met een gesprekje staat op het eindscherm “Oefen samen”. Twee mensen gebruiken dan één telefoon. De een leest de collega uit het gesprekje, de ander antwoordt. Daarna wisselen ze van rol. De zin staat groot in beeld, met de vertaling eronder (die kan uit). Er is geen internet nodig, er wordt niets opgenomen en er is geen score. Het past bij een taalcafé of een klas: leerlingen oefenen in tweetallen, of met een vrijwilliger of docent. Het is een keuze, nooit verplicht.' },
       // "Kort en duidelijk" (l.clear and the job-interview question in Werkregels), 4 November 2026.
@@ -236,6 +241,31 @@ export const proSections: ProSection[] = [
     extra: 'topics',
   },
   {
+    // Day 1 with a group, from docs/pilot.md (the fresh-eyes round, 19 December 2026: "Een paar
+    // minuten" was all the page said, and the pilot's own checklist was not public).
+    drawer: 'use', id: 'p.day1', emoji: '📋', title: 'Dag 1 met een groep',
+    body: ['Reken op 20 à 30 minuten. Zo gaat het het best:'],
+    lines: [
+      { lead: 'Probeer het eerst zelf.', text: 'Open de app en kies bijvoorbeeld English: dan zie je wat je kandidaat ziet, met de uitleg in eenvoudig Engels. Wil je de app laten zien zonder je eigen voortgang? Start de demo op de pagina voor begeleiders in de app (onderaan Over, in de route Taal).' },
+      { lead: 'Vooraf.', text: 'Zorg voor wifi in de ruimte. Print het briefje in de taal van elke deelnemer. Werkt de app op een telefoon niet, of is de telefoon vol? Houd een reservetelefoon bij de hand, of doe die les samen.' },
+      { lead: 'Zeg dit.', text: '“Open deze link en begin. Je kiest zelf je taal en je werk. Vraag het als je vastloopt.” Help pas als iemand echt vastloopt: zo zie je waar het lastig is.' },
+      { lead: 'De start.', text: 'De app vraagt de taal, je werk en het land. Daarna komt de eerste les, met luisteren, tikken en hardop zeggen. Geluid aan, of oortjes in.' },
+      { lead: 'Na de eerste les.', text: 'Zet de app op het beginscherm (Instellingen › Deze telefoon › Op beginscherm) en zet de herinnering aan als je kandidaat dat wil.' },
+      { lead: 'Zeg erbij.', text: 'Wat je leert, staat alleen op deze telefoon. Andere telefoon? Bewaar dan eerst je voortgang als bestand (Instellingen › Deze telefoon › Bewaar je voortgang).' },
+    ],
+  },
+  {
+    // Data and storage, measured on 19 December 2026 (docs/pilot.md "Hoeveel data kost het?").
+    drawer: 'use', id: 'p.phone', emoji: '🔢', title: 'Telefoon en data',
+    body: ['Vloertaal werkt in de browser van elke telefoon, op Android en iPhone. Een app-winkel is niet nodig.'],
+    lines: [
+      { lead: 'Data.', text: 'De eerste keer kost ongeveer 2 MB. Op wifi zet de app daarna het onderwerp van nu op de telefoon (meestal ongeveer 2 MB, tot 5 MB), zodat het ook zonder internet werkt. Op mobiele data wacht dat op wifi (Android). Zonder dat voorladen kost een les 0,2 à 0,3 MB.' },
+      { lead: 'Weinig data of een volle telefoon?', text: 'Zet „Lessen op deze telefoon” uit (Instellingen › Deze telefoon). Dan haalt de app alleen het geluid van de les die je doet.' },
+      { lead: 'Een andere telefoon.', text: 'De voortgang staat alleen op de telefoon zelf, er is geen account. Bewaar de voortgang eerst als bestand (Instellingen › Deze telefoon › Bewaar je voortgang) en open dat bestand op de nieuwe telefoon. Zonder bestand begint je kandidaat opnieuw.' },
+      { lead: 'Browsergegevens gewist?', text: 'Dan is de voortgang ook weg. Ook daarvoor helpt het bestand.' },
+    ],
+  },
+  {
     // "Communicatie" (the owner's request, 5 November 2026): the lessons that train talking with
     // others, across the topics (src/content/communication.ts; the app marks them on the topic page).
     drawer: 'use', id: 'p.comm', emoji: '💬', title: 'Communicatie: de lessen op een rij',
@@ -245,11 +275,11 @@ export const proSections: ProSection[] = [
   {
     // A sober example for a group (docs/weekplan.md), after the topic links it points to.
     drawer: 'use', id: 'p.weekplan', emoji: '🗓️', title: 'Een voorbeeld: vier weken met een groep',
-    body: ['Een voorbeeld, geen voorschrift: pas het aan je groep aan. Reken op ongeveer drie keer tien minuten oefenen per week, op de eigen telefoon. Vloertaal is daarbij een aanvulling op je les of begeleiding.'],
+    body: ['Een voorbeeld, geen voorschrift: pas het aan je groep aan. Reken op tien minuten oefenen, liefst elke dag en minstens drie keer per week, op de eigen telefoon. Vloertaal is daarbij een aanvulling op je les of begeleiding.'],
     lines: [
       // The test comes after the first lesson (src/lib/toets.ts INSTAP_FROM_LESSONS), 4 November 2026.
       { lead: 'Week 1.', text: 'Samen beginnen. Ieder kiest een taal en doet de eerste les van thema 1, Starten. Daarna biedt de app de toets “Wat ken je al?” aan (ongeveer 10 minuten, zonder cijfer).' },
-      { lead: 'Week 2 en 3.', text: 'Zelf oefenen, ongeveer drie keer tien minuten per week. Past een onderwerp bij het werk? Stuur de link van dat onderwerp (de links staan hierboven, bij “Zo zet je het in”).' },
+      { lead: 'Week 2 en 3.', text: 'Zelf oefenen, liefst elke dag tien minuten. Past een onderwerp bij het werk? Stuur de link van dat onderwerp (de links staan hierboven, bij “Zo zet je het in”).' },
       { lead: 'Elke week.', text: 'Kijk één keer samen naar de begeleiderskaart (Hulp › “Voor je begeleider”). De leerling laat de kaart zelf zien. Praat over wat lukte en wat lastig was. De kaart geeft geen cijfer en geen niveau.' },
       { lead: 'Week 4.', text: 'De eindtoets. De app biedt die zelf aan na 4 weken of na 3 onderwerpen; hij staat ook bij Instellingen › Lessen › “Wat ken je al?”. Kijk daarna samen naar “Jij toen” en “Jij nu”.' },
       { lead: 'Werkregels.', text: 'Voor wie al Nederlands spreekt: hetzelfde ritme, zonder toets. De begeleiderskaart werkt ook daar.' },

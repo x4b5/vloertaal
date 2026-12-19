@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Ohne Ton',
     quietHint: 'Ohne Ton haben die Lektionen keine Hörübungen, und nichts spielt von selbst. Tippe auf 🔊, um ein Wort zu hören, zum Beispiel mit Kopfhörern.',
     soundOffToast: 'Ohne Ton. Du kannst den Ton in den Einstellungen einschalten.',
+    soundOffLesson: 'Ohne Ton, nur in dieser Lektion.', // nieuw, nalezen
     noInternetSound: 'Kein Internet: Der Ton funktioniert gerade nicht.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Heute noch zu tun',
     streakStopped: { one: 'Deine Serie ist nach {n} Tag zu Ende. Fang heute neu an.', other: 'Deine Serie ist nach {n} Tagen zu Ende. Fang heute neu an.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Übungszertifikat, kein offizielles Diplom',
     resumeLesson: 'Lektion fortsetzen',
     restartLesson: 'Neu anfangen',
+    restartAsk: 'Bist du sicher? Was du in dieser Lektion gemacht hast, ist dann weg.', // nieuw, nalezen
+    reportLabel: 'Etwas melden', // nieuw, nalezen
     quitKept: 'Dein Fortschritt ist gespeichert. Du kannst später weitermachen.',
     bestAnswer: 'Beste Antwort',
     inReview: 'wird geprüft',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Kurze Lektionen auf deinem Handy, mit Hilfe in deiner Sprache. Ohne Konto.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Öffne auf deinem Handy:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Probier es heute bei der Arbeit', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Fragen? Frag deine Begleitperson:', // nieuw, nalezen
     workTryWhen: 'Wenn:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Dann sag:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Für deinen Kollegen', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

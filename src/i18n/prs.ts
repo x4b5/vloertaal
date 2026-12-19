@@ -13,7 +13,7 @@ const lang: HelpLanguageSource = {
     themeHarbour: 'بندر', // nieuw, nalezen // nagelezen AI 28 nov
     themeWorkwear: 'لباس کار', // nieuw, nalezen // nagelezen AI 28 nov
     themeDark: 'تاریک',
-    voice: 'آواز هالندی',
+    voice: 'آواز گوینده هالندی', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     voiceAuto: 'خودکار',
     voiceHint: 'برای شنیدن 🔊 را بزنید. آوازهای Vloertaal در هر تیلفون یکسان هستند؛ آوازهای دیگر از تیلفون شما می‌آیند.',
     voiceNone: 'این دستگاه آواز هالندی ندارد. می\u200cتوانید آن را در تنظیمات تیلفون (تبدیل متن به گفتار) اضافه کنید.',
@@ -118,11 +118,12 @@ const lang: HelpLanguageSource = {
     sectorHorticulture: 'باغداری و گلخانه', // nagelezen (2e lezing)
     sectorTechnical: 'کارهای فنی', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     sectorGarage: 'ورکشاپ موتر', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
-    sound: 'صدا',
+    sound: 'پخش صدا', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     soundOn: 'صدا روشن',
     withoutSound: 'بدون صدا',
     quietHint: 'بدون صدا، درس‌ها سوال شنیدنی ندارند و هیچ چیز خودبخود پخش نمی‌شود. برای شنیدن یک کلمه 🔊 را بزنید، مثلاً با گوشکی.',
     soundOffToast: 'بدون صدا. می‌توانید صدا را در تنظیمات روشن کنید.',
+    soundOffLesson: 'بدون صدا، فقط در این درس.', // nieuw, nalezen
     noInternetSound: 'انترنت نیست: صدا فعلاً کار نمی‌کند.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'امروز هنوز مانده',
     streakStopped: 'روزهای پی‌همِ شما در {n} روز ختم شد. امروز دوباره شروع کنید.',
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'تصدیق‌نامهٔ تمرینی، نه دیپلوم رسمی',
     resumeLesson: 'ادامهٔ درس',
     restartLesson: 'از سر شروع کنید',
+    restartAsk: 'مطمئن هستید؟ کاری که در این درس کردید پاک می‌شود.', // nieuw, nalezen
+    reportLabel: 'گزارش یک مشکل', // nieuw, nalezen
     quitKept: 'پیشرفت شما ذخیره می‌ماند. بعداً می‌توانید ادامه بدهید.',
     bestAnswer: 'بهترین جواب',
     inReview: 'زیر بررسی',
@@ -470,6 +473,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'درس‌های کوتاه در تیلفون خود، با توضیح به زبان خود. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'در تیلفون خود باز کنید:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'امروز در کار امتحانش کنید', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    briefjeCoach: 'سوال دارید؟ از رهنمای خود بپرسید:', // nieuw, nalezen
     workTryWhen: 'وقتی:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'آنگاه بگویید:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'برای همکار شما', // nieuw, nalezen // nagelezen AI 28 nov

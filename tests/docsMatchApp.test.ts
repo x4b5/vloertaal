@@ -33,6 +33,8 @@ describe('the documents match the app', () => {
     const pilot = doc('docs/pilot.md');
     expect(pilot).not.toContain('vóór les 1');
     expect(pilot).not.toContain('wat wil je leren');
-    expect(pilot).toContain('welke kleur');
+    // No colour question since 5 November 2026; the start ends with the one-phone page (19 December 2026).
+    expect(pilot).not.toContain('welke kleur →');
+    expect(pilot).toContain('„Wat je leert, staat alleen op deze telefoon” → les 1');
   });
 });

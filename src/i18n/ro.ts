@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Fără sunet',
     quietHint: 'Fără sunet, lecțiile nu au exerciții de ascultare și nimic nu pornește singur. Atinge 🔊 ca să auzi un cuvânt, de exemplu cu căștile.',
     soundOffToast: 'Fără sunet. Poți porni sunetul din Setări.',
+    soundOffLesson: 'Fără sunet, doar în această lecție.', // nieuw, nalezen
     noInternetSound: 'Fără internet: sunetul nu merge acum.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Încă de făcut azi',
     streakStopped: { one: 'Seria ta s-a oprit la {n} zi. Începe din nou azi.', few: 'Seria ta s-a oprit la {n} zile. Începe din nou azi.', other: 'Seria ta s-a oprit la {n} de zile. Începe din nou azi.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Certificat de exercițiu, nu o diplomă oficială',
     resumeLesson: 'Continuă lecția',
     restartLesson: 'Începe din nou',
+    restartAsk: 'Sigur vrei asta? Ce ai făcut în această lecție se va șterge.', // nieuw, nalezen
+    reportLabel: 'Raportează ceva', // nieuw, nalezen
     quitKept: 'Progresul tău rămâne salvat. Poți continua mai târziu.',
     bestAnswer: 'Cel mai bun răspuns',
     inReview: 'în verificare',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Lecții scurte pe telefonul tău, cu ajutor în limba ta. Fără cont.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Deschide pe telefon:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Încearcă azi la muncă', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Ai întrebări? Întreabă-ți îndrumătorul:', // nieuw, nalezen
     workTryWhen: 'Când:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Atunci spune:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Pentru colegul tău', // nieuw, nalezen // nagelezen AI 28 nov

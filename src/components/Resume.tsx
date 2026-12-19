@@ -1,4 +1,6 @@
+import { useState } from 'react';
 import { said, ui } from '../i18n';
+import { Bi } from './Bi';
 import type { HelpLanguage } from '../i18n/types';
 import { resumeCount, type LessonSave } from '../lib/resume';
 import { NlPair } from './NlPair';
@@ -54,15 +56,19 @@ export function ResumeChip({ save, lang, count = true }: { save: LessonSave; lan
 }
 
 /** "Start again" under the Continue card on the home: a real button with its icon (the third
- *  choice of the resume state); the lesson then starts from the top. */
+ *  choice of the resume state); the lesson then starts from the top. Since 19 December 2026 it asks
+ *  first (the fresh-eyes round: one tap right under "Ga verder" took a lesson from 2/24 back to the
+ *  first card): the question, "Opnieuw beginnen" once more, and "Annuleren". */
 export function RestartButton({ lang, onRestart, about }: { lang?: HelpLanguage; onRestart: () => void; /** Which lesson (on the topic page): "1.2 Title". */ about?: string }) {
   const t = ui('restartLesson', lang);
-  return (
+  const [asking, setAsking] = useState(false);
+  const rtl = lang?.dir === 'rtl' ? 'rtl' : undefined;
+  const button = (onClick: () => void) => (
     <button
       type="button"
       className="btn bay-restart"
-      onClick={onRestart}
-      dir={lang?.dir === 'rtl' ? 'rtl' : undefined}
+      onClick={onClick}
+      dir={rtl}
       aria-label={`Opnieuw beginnen · ${said(t)}${about ? ` · ${about}` : ''}`}
     >
       <RestartIcon size={22} />
@@ -70,5 +76,15 @@ export function RestartButton({ lang, onRestart, about }: { lang?: HelpLanguage;
         <NlPair nl="Opnieuw beginnen" nlClass="bay-restart-nl" dir="ltr" className="bay-restart-label" text={t} />
       </span>
     </button>
+  );
+  if (!asking) return button(() => setAsking(true));
+  return (
+    <div className="bay-restart-ask" role="group" dir={rtl}>
+      <p className="bay-restart-q" role="status"><Bi text={ui('restartAsk', lang)} /></p>
+      {button(onRestart)}
+      <button type="button" className="btn btn-ghost bay-restart-no" onClick={() => setAsking(false)}>
+        <Bi text={ui('cancel', lang)} />
+      </button>
+    </div>
   );
 }

@@ -291,6 +291,14 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
             <NlCard onPick={() => onDone('nl')} />
           </div>
         )}
+        {/* For the coach or employer who opens vloertaal.nl first: where their page is, small and
+            quiet under the choices (the fresh-eyes round, 19 December 2026: the start page had no
+            link at all, and a coach could not tell whether it was for her). */}
+        <p className="onb-pro-links" lang="nl" dir="ltr">
+          <a href="/voor-begeleiders/">Begeleider of werkgever?</a>
+          <span aria-hidden> · </span>
+          <a href="/privacy/">Privacy</a>
+        </p>
       </div>
     );
   }

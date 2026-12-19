@@ -24,7 +24,7 @@ const DUTCH_NAME: Record<PageCode, string> = {
 };
 
 /** The keys of the note, in order. */
-type NoteKey = 'briefjeWhat' | 'briefjeHow' | 'briefjeOpen';
+type NoteKey = 'briefjeWhat' | 'briefjeHow' | 'briefjeOpen' | 'briefjeCoach';
 
 /** A note text in the help language: the default form (a note is for anyone: no gender chosen). */
 function helpText(code: PageCode, key: NoteKey): string {
@@ -60,6 +60,13 @@ const PAGE_STYLE = `
   .briefje h1:lang(ti) { font-size: 2.3rem; }
   .briefje .hoe:lang(ti), .briefje .open p:lang(ti) { font-size: 1.6rem; }
   .briefje .qr svg { display: block; width: 100%; height: auto; }
+  /* "Vragen? Vraag je begeleider:" and a line to write a name and number on (the fresh-eyes round,
+     19 December 2026: the bottom third of the sheet was empty). */
+  .briefje .coach { border-top: 2px solid #ccc; margin: 18px 0 0; padding: 14px 0 0; }
+  .briefje .coach p { font-size: 1.25rem; margin: 0 0 4px; }
+  /* The line to write on stands next to the Dutch question, so the note stays one A4. */
+  .briefje .coach .invul-rij { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 4px 8px; }
+  .briefje .coach .invul { flex: 1 1 8em; min-height: 2em; border-bottom: 2px solid #555; }
   .scherm { margin: 0 0 16px; }
   .scherm button { font: inherit; font-weight: 700; padding: 10px 14px; border-radius: 10px; border: 2px solid #1e2226; background: var(--yellow); color: #1e2226; cursor: pointer; }
   .scherm button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
@@ -82,6 +89,9 @@ const PAGE_STYLE = `
     .briefje .open p { font-size: 17pt; }
     .briefje .open .adres { font-size: 38pt; margin: 3mm 0 5mm; }
     .briefje .qr { width: 66mm; }
+    .briefje .coach { margin-top: 3mm; padding-top: 2mm; break-inside: avoid; }
+    .briefje .coach p { font-size: 13pt; margin-bottom: 1mm; }
+    .briefje .coach .invul { min-height: 7mm; }
     .briefje h1:lang(ti) { font-size: 29pt; }
     .briefje .hoe:lang(ti), .briefje .open p:lang(ti) { font-size: 21pt; }
   }
@@ -110,6 +120,10 @@ export function briefjePage(code: PageCode): string {
 <p lang="nl" dir="ltr">${nl('briefjeOpen')}</p>
 <p class="adres" lang="nl" dir="ltr"><a href="${page.path}">${esc(address)}</a></p>
 <div class="qr">${qrSvg(qrAddress(page), `QR-code: ${address}`)}</div>
+</div>
+<div class="coach">
+<p>${t('briefjeCoach')}</p>
+<p class="invul-rij" lang="nl" dir="ltr"><span>${nl('briefjeCoach')}</span> <span class="invul" aria-hidden="true"></span></p>
 </div>
 </article>
 <footer lang="nl" dir="ltr"><p><a href="${BRIEFJE_PATH}">Alle talen</a> · <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a> · <a href="${PRIVACY_PATH}">Privacy</a></p></footer>
@@ -154,6 +168,9 @@ export function briefjeNlPage(): string {
 <p class="adres"><a href="${RULES_PATH}">${esc(BRIEFJE_NL_SHOWN)}</a></p>
 <div class="qr">${qrSvg(BRIEFJE_NL_QR, `QR-code: ${BRIEFJE_NL_SHOWN}`)}</div>
 </div>
+<div class="coach">
+<p class="invul-rij"><span>${esc(dutch('briefjeCoach'))}</span> <span class="invul" aria-hidden="true"></span></p>
+</div>
 </article>
 <footer><p><a href="${BRIEFJE_PATH}">Alle talen</a> · <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a> · <a href="${PRIVACY_PATH}">Privacy</a></p></footer>
 <style>${PAGE_STYLE}</style>`;
@@ -173,7 +190,7 @@ export function briefjeIndexPage(): string {
     // Last: in Dutch, for who speaks Dutch already (Werkregels).
     + `\n<li><a href="${BRIEFJE_NL_PATH}"><span lang="nl">Nederlands</span> · al Nederlands spreken (Werkregels)</a></li>`;
   const body = `<h1>Een briefje voor dag 1</h1>
-<p class="lead">Print het briefje in de taal van je leerling, op A4. Daarop staat in die taal en in het Nederlands wat Vloertaal is, de link en een QR-code, in grote letters. De leerling houdt het briefje: zo vindt hij of zij de app later terug, ook op een andere telefoon.</p>
+<p class="lead">Print het briefje in de taal van je leerling, op A4. Daarop staat in die taal en in het Nederlands wat Vloertaal is, de link en een QR-code, in grote letters. Onderaan is plek voor je naam en telefoonnummer. De leerling houdt het briefje: zo vindt hij of zij de app later terug. Let op: de voortgang staat op de telefoon zelf. Gaat de leerling naar een nieuwe telefoon? Bewaar dan eerst de voortgang als bestand (Instellingen › Deze telefoon › Bewaar je voortgang).</p>
 <section aria-labelledby="talen"><h2 id="talen">Kies de taal</h2>
 <ul class="talen">
 ${items}

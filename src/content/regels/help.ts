@@ -170,7 +170,7 @@ export const HELP_ROWS_BE: HelpRow[] = alphabetical([
     // ⚖️ check: the three big unions of Belgium and their sites. Inhoudsronde 2: hetacv.be instead of
     // acv-csc.be, the address the lessons cite (be/units/*: "hetacv.be"); acv-csc.be is the bilingual one.
     id: 'h.be.vakbond', emoji: '✊', name: 'Vakbond (ACV, ABVV of ACLVB)',
-    when: 'Hulp bij je loon, je contract of als je werk stopt. Leden krijgen ook hulp.',
+    when: 'Hulp bij je loon, je contract of als je werk stopt. Leden krijgen meer hulp.',
     show: 'hetacv.be · abvv.be · aclvb.be',
   },
   {

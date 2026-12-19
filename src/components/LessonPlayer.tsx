@@ -580,7 +580,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
    *  enough to read slowly in two languages (WCAG 2.2.1); the pause sheet keeps saying it after.
    *  'net': a line could not be heard for want of internet ("Geen internet: het geluid werkt nu
    *  niet.", phase 3, 4 November 2026), so the silence has a reason. */
-  const [soundNote, setSoundNote] = useState<'off' | 'on' | 'net' | null>(null);
+  const [soundNote, setSoundNote] = useState<'off' | 'lesson' | 'on' | 'net' | null>(null);
   useEffect(() => {
     if (!soundNote) return;
     const t = setTimeout(() => setSoundNote(null), SOUND_NOTE_MS);
@@ -1017,10 +1017,21 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
    *  listen / speak / write now" buttons). */
   function setSound(off: boolean) {
     if (onQuiet) onQuiet(off);
-    else setCantListen(off);
+    // The saved setting holds it; without one (screenshot harness), this lesson does. Sound back
+    // on also ends "Ik kan nu niet luisteren" (below).
+    setCantListen(onQuiet ? false : off);
     setSoundNote(off ? 'off' : 'on');
     // Switched off while such an exercise waits for an answer: go on without it.
     if (off && !checked && (needsAudio(ex) || ex.kind === 'speak')) skipAudio();
+  }
+
+  /** "Ik kan nu niet luisteren": without sound for this lesson only, the setting stays as it is.
+   *  It switched the saved setting off until 19 December 2026: a learner who tapped it once on a
+   *  bus heard nothing the next day either, and did not find the switch (the fresh-eyes round). */
+  function skipSoundThisLesson() {
+    setCantListen(true);
+    setSoundNote('lesson');
+    if (!checked && (needsAudio(ex) || ex.kind === 'speak')) skipAudio();
   }
   const verdict: 'right' | 'wrong' | undefined = checked && answer && isGraded(ex) ? (answer.correct ? 'right' : 'wrong') : undefined;
   const props = { lang, locked: checked, onAnswer, verdict, run, misses };
@@ -1311,8 +1322,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               device: deviceLabel(navigator.userAgent),
               build: (import.meta.env.VITE_BUILD as string | undefined) ?? 'dev',
             })}
-            aria-label="Iets melden"
-            title="Iets melden"
+            aria-label={`Iets melden · ${said(ui('reportLabel', lang))}`}
+            title={`Iets melden · ${said(ui('reportLabel', lang))}`}
             lang="nl"
           >
             <FlagIcon size={22} />
@@ -1334,7 +1345,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           {soundNote && (
             <div className={`sound-note ${soundNote === 'net' ? 'sound-note-net' : ''}`} key={soundNote}>
               {soundNote === 'on' ? <SpeakerIcon size={20} /> : soundNote === 'net' ? <NoInternetIcon size={20} /> : <SpeakerOffIcon size={20} />}
-              <Bi text={ui(soundNote === 'off' ? 'soundOffToast' : soundNote === 'net' ? 'noInternetSound' : 'soundOn', lang)} />
+              <Bi text={ui(soundNote === 'off' ? 'soundOffToast' : soundNote === 'lesson' ? 'soundOffLesson' : soundNote === 'net' ? 'noInternetSound' : 'soundOn', lang)} />
             </div>
           )}
         </div>
@@ -1373,7 +1384,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         {body}
         {/* The pause sheet's "Zonder geluid", right where it is needed (src/lib/skipSound.ts). */}
         {offerSkipSound(ex, { checked, soundOff }) && (
-          <button type="button" className="skip-sound" onClick={() => setSound(true)}>
+          <button type="button" className="skip-sound" onClick={skipSoundThisLesson}>
             <SpeakerOffIcon size={18} />
             <Bi text={ui('cantListen', lang)} />
           </button>

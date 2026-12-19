@@ -9,7 +9,7 @@ import { Bi } from './Bi';
 import { SpeakerIcon } from './Icons';
 import { MicIcon } from './Speaking';
 
-type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
+type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone' | 'failed';
 
 /**
  * "Neem jezelf op" under "Zeg het hardop." (the owner, 9 December 2026): the learner records the
@@ -23,6 +23,8 @@ type Step = 'idle' | 'asking' | 'recording' | 'done' | 'gone';
  * No line under it that explains it (the owner, 12 December 2026: removed; it said how it works
  * and that nothing is sent). Not there where the phone cannot record, or
  * where the microphone failed or was refused in this visit (the speaking exercise helps there).
+ * Failed on a tap: one short line in its place says so, and to say it out loud (it went without
+ * a word until 19 December 2026, the fresh-eyes round).
  */
 export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; /** Keeps its place, unseen (before "Zeg het hardop." shows). */ hidden?: boolean }) {
   const [step, setStep] = useState<Step>(() => (canRecord() && !micBlocked() ? 'idle' : 'gone'));
@@ -99,7 +101,7 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
     } catch (e) {
       setMicBlocked(true);
       if (micRefusedError(e)) setMicRefused(true);
-      if (alive.current) setStep('gone');
+      if (alive.current) setStep('failed');
       return;
     }
     if (!alive.current || document.visibilityState === 'hidden') {
@@ -116,7 +118,7 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
       release();
       releaseMic();
       setMicBlocked(true);
-      setStep('gone');
+      setStep('failed');
       return;
     }
     rec.current = r;
@@ -138,6 +140,7 @@ export function RecordYourself({ lang, hidden = false }: { lang?: HelpLanguage; 
   }
 
   if (step === 'gone') return null;
+  if (step === 'failed') return <p className="record-self-failed" role="status"><Bi text={ui('micFailed', lang)} /></p>;
   const recording = step === 'recording';
   return (
     <div className={`record-self ${hidden ? 'is-waiting' : ''}`} aria-hidden={hidden || undefined}>
