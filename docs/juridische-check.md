@@ -441,11 +441,11 @@ ______________________________________________________________
 
 *Unit „Werk en contract”, les „Working through an agency” (`l.agency`), nieuw 17 oktober 2026*
 
-**Samenvatting (NL):** Werk je via een uitzendbureau, dan is het uitzendbureau je werkgever, niet het bedrijf waar je werkt; je contract en je loon komen van het uitzendbureau; er is een cao voor uitzendkrachten (uitzend-cao); je hebt recht op hetzelfde loon als werknemers van het bedrijf die hetzelfde werk doen; je krijgt ook vakantiegeld en bouwt vakantiedagen op; houd zelf je gewerkte uren bij en controleer ze op je loonstrook. Situatie: op de loonstrook 32 uur, gewerkt 38: laat je eigen urenlijst aan de intercedent zien en vraag om correctie.
+**Samenvatting (NL):** Werk je via een uitzendbureau, dan is het uitzendbureau je werkgever, niet het bedrijf waar je werkt; je contract en je loon komen van het uitzendbureau; er is een cao voor uitzendkrachten (uitzend-cao); je hebt recht op hetzelfde loon als werknemers van het bedrijf die hetzelfde werk doen; je krijgt ook vakantiegeld en bouwt vakantiedagen op; houd zelf je gewerkte uren bij en controleer ze op je loonstrook. Situatie: op de loonstrook 32 uur, gewerkt 38: laat je eigen urenlijst aan de intercedent zien en vraag om correctie. Vanaf 2027 moet elk uitzendbureau een toelating aanvragen; vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft (Wtta, toegevoegd 19 december 2026).
 
 **Tekst (Engels, wordt vertaald):**
 
-> If you work through a temp agency (uitzendbureau), the agency is your employer, not the company where you work. Your contract and your pay come from the agency, and there is a cao for temp workers (uitzend-cao). You have a right to the same pay as workers of the company who do the same work. You also get holiday pay (vakantiegeld) and you build up days off. Keep your own list of the hours you worked, and check them on your payslip.
+> If you work through a temp agency (uitzendbureau), the agency is your employer, not the company where you work. Your contract and your pay come from the agency, and there is a cao for temp workers (uitzend-cao). You have a right to the same pay as workers of the company who do the same work. You also get holiday pay (vakantiegeld) and you build up days off. Keep your own list of the hours you worked, and check them on your payslip. From 2027 every temp agency must apply for a permit (toelating). From 2028 a company may only work with an agency that has this permit.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 

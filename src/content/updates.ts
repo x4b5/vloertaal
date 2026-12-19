@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-19',
+    items: [
+      'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
+    ],
+  },
+  {
     date: '2026-12-16',
     items: [
       'In de werkregels zijn zo\'n 40 zinnen eenvoudiger gemaakt. Moeilijke woorden als "cao" krijgen in elk onderwerp een korte uitleg, en bij een vraag zijn de foute antwoorden even lang als het goede.',
@@ -586,7 +592,7 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     law: 'Wet meer zekerheid flexwerkers',
     country: 'nl',
     dates: [
-      { date: '2027-01-01', what: 'Gelijkwaardige beloning voor uitzendkrachten (WAADI): dezelfde arbeidsvoorwaarden als de vaste mensen.' },
+      { date: '2027-01-01', what: 'Gelijkwaardige beloning voor uitzendkrachten (WAADI): gelijkwaardige arbeidsvoorwaarden als de vaste mensen, niet alleen hetzelfde loon. De datum is niet zeker (gezocht 19 dec 2026): bronnen noemen 31 december 2026, 1 januari 2027, of 1 juli 2027 voor de beloning in het normenkader van de Wtta. De uitzend-cao geeft het volgens bronnen al sinds 2026. De zinnen "hetzelfde loon" (c.agency, r.l.contract.3.tf2) kloppen in elk geval; check in januari het Staatsblad en vul ze dan aan.' },
       { date: '2028-01-01', what: 'Geen nulurencontract en min-max meer, maar een bandbreedtecontract (vaste minimum- en maximumuren). Ketenregeling: langere tussenpoos. Uitzendwerk: kortere fase A.' },
     ],
     change: 'Taal: de tips over proeftijd en oproepwerk (c.contract), uitzendwerk (c.agency), ziek zijn als uitzendkracht (c.illness), de fasen (c.phases) en loon en inhoudingen (c.deductions, unit Werken via een uitzendbureau) herschrijven, met hun situaties en de vertalingen; de ⚖️-comments met "flexwerkers" daarboven bijwerken. Werkregels (contract.ts): de ketenregeling (r.l.contract.2) en oproepwerk en uitzendloon (r.l.contract.3); de comments "Redactie" daar weghalen. Daarna een update met een melding (loon en rechten, NL, beide sporen).',
@@ -599,10 +605,10 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     law: 'Wtta (Wet toelating terbeschikkingstelling arbeidskrachten)',
     country: 'nl',
     dates: [
-      { date: '2027-01-01', what: 'De wet gaat in: een uitzendbureau of andere uitlener heeft een toelating nodig (aanvragen bij de Normeringsautoriteit Uitleenmarkt, NAU, gepland tot 1 juli 2027).' },
+      { date: '2027-07-01', what: 'De Wtta ging in op 1 januari 2027 (al in de app: c.agency en r.l.contract.3.tf3, 19 dec 2026). Aanvragen bij de Normeringsautoriteit Uitleenmarkt (NAU) van 1 mei tot en met 30 juni 2027. Vanaf 1 juli 2027 is er een openbaar register: dan kan een leerling een bureau opzoeken.' },
       { date: '2028-01-01', what: 'Gepland: de Arbeidsinspectie handhaaft. Een bureau zonder toelating krijgt een boete, en het bedrijf dat mensen van zo\'n bureau laat werken (de inlener) ook.' },
     ],
-    change: 'Taal: de tip over uitzendwerk (c.agency) noemt dat een bureau een toelating moet hebben, en hoe je dat checkt (het register van de NAU). Werkregels (contract.ts): de les over oproepwerk en uitzendloon (r.l.contract.3); de comment "Redactie" met "Wtta" daar bijwerken en weghalen. Daarna een update. Nog niet zeker: de precieze datums van de aanvraag (een internetconsultatie van 8 okt 2026 wijzigt de eisen).',
+    change: 'Op 1 juli 2027: de tip over uitzendwerk (c.agency, met de vertalingen en de NL-tekst in src/i18n/coach/work1.ts) en Werkregels r.l.contract.3.tf3 vertellen hoe je een bureau checkt in het register van de NAU (de link pas als het register er is). Op 1 januari 2028: "Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft" wordt "Een bedrijf mag alleen werken met …". Daarna een update.',
     ids: ['c.agency', 'r.l.contract.3'],
     files: ['src/content/work.ts', 'src/content/workTips.ts', 'src/content/regels/units/contract.ts'],
     source: 'rijksoverheid.nl (aanpak misstanden bij uitzendbureaus; nieuws 8 okt 2026 "internetconsultatie wijziging eisen wanneer bedrijven personeel mogen uitlenen"), kvk.nl (Wtta). Gezocht 31 okt 2026, de pagina\'s zelf niet geopend: check het Staatsblad.',
@@ -636,7 +642,7 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     law: 'Registratie van de werktijd (België)',
     country: 'be',
     dates: [
-      { date: '2027-01-01', what: 'Gepland, nog niet zeker: elke werkgever moet de uren die je echt werkt bijhouden, met een betrouwbaar systeem (geen prikklok verplicht). Wie nog geen systeem heeft, krijgt misschien tot april 2027.' },
+      { date: '2027-01-01', what: 'Uitgesteld, de nieuwe datum is niet bekend: elke werkgever moet de uren die je echt werkt bijhouden, met een betrouwbaar systeem (geen prikklok verplicht). Eind november 2026 zei de minister van Werk dat 1 januari 2027 niet haalbaar is: de wet is nog niet gestemd (gezocht 19 dec 2026, secundaire bronnen). Niets veranderen tot de wet in het Belgisch Staatsblad staat; zet dan hier de echte datum.' },
     ],
     change: 'Werkregels BE (be/units/tijd.ts): de lessen over je werktijden (r.be.l.tijd.1) en overuren (r.be.l.tijd.3): erbij dat je baas je uren moet bijhouden, en dat je ze zelf ook noteert. Pas als de wet in het Belgisch Staatsblad staat.',
     ids: ['r.be.l.tijd.1', 'r.be.l.tijd.3'],

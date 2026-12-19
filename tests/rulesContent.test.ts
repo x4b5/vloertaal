@@ -59,8 +59,10 @@ const wordCount = (sentence: string) => sentence.split(/\s+/).filter((w) => /[\p
  */
 const LONG_SENTENCE_OK: string[] = [];
 
-/** Steps that may name a year. None now: les 3.3 states the equal-pay rule without a date. */
-const YEAR_OK = new Set<string>([]);
+/** Steps that may name a year. Les 3.3 states the equal-pay rule without a date. The Wtta (owner, 19 December 2026):
+ *  "Vanaf 2027 … Vanaf 2028 …" is true before and after 1 January, and src/content/updates.ts UPCOMING_LAW
+ *  says when to drop the years. */
+const YEAR_OK = new Set<string>(['r.l.contract.3.tf3']);
 
 /** The 10 pocket-card lines (curriculum, deel 4), and one per Entree unit (entree-aanvulling.md). */
 const KEY_RULES = [
