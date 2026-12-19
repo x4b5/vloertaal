@@ -22,6 +22,7 @@ export const UPDATES: Update[] = [
       '"Gelukt?" komt nu ook als eerste vraag als je op "Herhaal vandaag" tikt. Zo mis je de vraag niet op de dag na je les.',
       'Staat "Voorlezen" aan? Dan leest de app ook buiten de les voor: bij "Waar werk je?", "In welk land?", de herinnering, "Gelukt?" en "Probeer het vandaag op je werk". Elk antwoord heeft een eigen voorleesknop.',
       'Kom je terug na een pauze? Dan zegt Bram "Welkom terug!" en zie je hoeveel woorden je al geleerd hebt. Eerder stond er "Je reeks is gestopt".',
+      'Na "Herhaal vandaag" vraagt de app nu ook "Wat ken je al?", als die toets aan de beurt is. Eerder was er op dag 2 geen plek voor op de startpagina.',
       'Een les die je halverwege stopt, kun je nu een week lang afmaken (was twee dagen).',
       'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
       'Spreek je al wat Nederlands? Kies bij de start "Ik spreek al wat Nederlands" (onder de lijst met talen). Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
