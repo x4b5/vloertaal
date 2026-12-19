@@ -2064,7 +2064,7 @@ const t: CultureTranslation = {
     'c.plantcare.o2': "Soo rujiso oo la tag.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.plantcare.o3': "Ka jar caleemaha baraha leh.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.plantcare.w': "Marka aad geed xanuunsan taabato, fayrasku wuu kula socdaa geedaha xiga. Madaxaagu wuu yaqaan sida si ammaan ah looga saaro.", // nieuw, nalezen // nagelezen AI 22 nov
-    'l.outdoors': "Ka shaqeynta dibadda", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.outdoors': "Ka shaqaynta bannaanka", // nieuw, nalezen (was "dibadda": kan ook "buitenland" zijn, 19 dec 2026)
     'w.land': "beerta (meesha dhirtu dibadda ka baxdo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.regen': "roobka", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zon': "qorraxda", // nieuw, nalezen // nagelezen AI 28 nov

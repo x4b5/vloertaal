@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Без звуку',
     quietHint: 'Без звуку в уроках немає вправ на слухання і нічого не вмикається саме. Натисни 🔊, щоб почути слово, наприклад у навушниках.',
     soundOffToast: 'Без звуку. Звук можна увімкнути в Налаштуваннях.',
+    soundOffLesson: 'Без звуку, лише в цьому уроці.', // nieuw, nalezen
     noInternetSound: 'Немає інтернету: звук зараз не працює.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Ще треба сьогодні',
     streakStopped: { one: 'Твоя серія зупинилася на {n} дні. Почни знову сьогодні.', few: 'Твоя серія зупинилася на {n} днях. Почни знову сьогодні.', many: 'Твоя серія зупинилася на {n} днях. Почни знову сьогодні.', other: 'Твоя серія зупинилася на {n} днях. Почни знову сьогодні.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Навчальний сертифікат, не офіційний диплом',
     resumeLesson: 'Продовжити урок',
     restartLesson: 'Почати знову',
+    restartAsk: 'Точно? Те, що зроблено в цьому уроці, зникне.', // nieuw, nalezen
+    reportLabel: 'Повідомити про щось', // nieuw, nalezen
     quitKept: 'Твій прогрес збережено. Можеш продовжити пізніше.',
     bestAnswer: 'Найкраща відповідь',
     inReview: 'на перевірці',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Короткі уроки на твоєму телефоні, з підказками твоєю мовою. Без акаунта.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Відкрий на телефоні:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Спробуй сьогодні на роботі', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Є питання? Запитай свого наставника:', // nieuw, nalezen
     workTryWhen: 'Коли:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тоді скажи:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Для колеги', // nieuw, nalezen // nagelezen AI 28 nov

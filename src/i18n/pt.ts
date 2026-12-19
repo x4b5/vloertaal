@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Sem som',
     quietHint: 'Sem som, as lições não têm perguntas para ouvir e nada toca sozinho. Toca em 🔊 para ouvir uma palavra, por exemplo com auscultadores.',
     soundOffToast: 'Sem som. Podes ligar o som nas Definições.',
+    soundOffLesson: 'Sem som, só nesta lição.', // nieuw, nalezen
     noInternetSound: 'Sem internet: o som não funciona agora.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Ainda por fazer hoje',
     streakStopped: { one: 'A tua série parou em {n} dia. Começa de novo hoje.', many: 'A tua série parou em {n} dias. Começa de novo hoje.', other: 'A tua série parou em {n} dias. Começa de novo hoje.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Certificado de prática, não é um diploma oficial',
     resumeLesson: 'Continuar a lição',
     restartLesson: 'Começar de novo',
+    restartAsk: 'Tens a certeza? O que fizeste nesta lição vai desaparecer.', // nieuw, nalezen
+    reportLabel: 'Comunicar algo', // nieuw, nalezen
     quitKept: 'O teu progresso fica guardado. Podes continuar mais tarde.',
     bestAnswer: 'Melhor resposta',
     inReview: 'em revisão',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Lições curtas no teu telemóvel, com ajuda na tua língua. Sem conta.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Abre no teu telemóvel:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Experimenta hoje no trabalho', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Dúvidas? Pergunta ao teu acompanhante:', // nieuw, nalezen
     workTryWhen: 'Quando:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Então diz:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Para o teu colega', // nieuw, nalezen // nagelezen AI 28 nov

@@ -13,7 +13,7 @@ const lang: HelpLanguageSource = {
     themeHarbour: 'ወደብ', // nieuw, nalezen // nagelezen AI 28 nov
     themeWorkwear: 'ናይ ስራሕ ጃኬት', // nieuw, nalezen // nagelezen AI 28 nov
     themeDark: 'ጸልማት',
-    voice: 'ድምጺ ሆላንድኛ',
+    voice: 'ድምጺ ተዛራባይ ሆላንድኛ', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     voiceAuto: 'ብባዕሉ',
     voiceHint: { m: 'ንምስማዕ 🔊 ጠውቕ። ድምጽታት Vloertaal ኣብ ነፍሲ ወከፍ ተሌፎን ሓደ ዓይነት እዮም፡ እቶም ካልኦት ካብ ተሌፎንካ እዮም ዝመጹ።', f: 'ንምስማዕ 🔊 ጠውቒ። ድምጽታት Vloertaal ኣብ ነፍሲ ወከፍ ተሌፎን ሓደ ዓይነት እዮም፡ እቶም ካልኦት ካብ ተሌፎንኪ እዮም ዝመጹ።', x: 'ንምስማዕ 🔊 ጠውቑ። ድምጽታት Vloertaal ኣብ ነፍሲ ወከፍ ተሌፎን ሓደ ዓይነት እዮም፡ እቶም ካልኦት ካብ ተሌፎንኩም እዮም ዝመጹ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     voiceNone: { m: 'ኣብዚ መሳርሒ ድምጺ ሆላንድኛ የለን። ኣብ ምድላዋት ተሌፎንካ (Text-to-speech) ክትውስኽ ትኽእል ኢኻ።', f: 'ኣብዚ መሳርሒ ድምጺ ሆላንድኛ የለን። ኣብ ምድላዋት ተሌፎንኪ (Text-to-speech) ክትውስኺ ትኽእሊ ኢኺ።', x: 'ኣብዚ መሳርሒ ድምጺ ሆላንድኛ የለን። ኣብ ምድላዋት ተሌፎንኩም (Text-to-speech) ክትውስኹ ትኽእሉ ኢኹም።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
@@ -119,11 +119,12 @@ const lang: HelpLanguageSource = {
     sectorHorticulture: "ሕርሻ ኣትክልትን ገዛ ኣትክልትን", // nagelezen (2e lezing)
     sectorTechnical: 'ቴክኒካዊ ስራሕ', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     sectorGarage: 'ጋራጅ', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
-    sound: 'ድምጺ',
+    sound: 'ድምጺ ምኽፋት', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     soundOn: 'ድምጺ ክፉት',
     withoutSound: 'ብዘይ ድምጺ',
     quietHint: { m: 'ብዘይ ድምጺ፡ ኣብ ትምህርትታት ናይ ምስማዕ ሕቶታት የለን፡ ዋላ ሓደ ነገር ድማ ባዕሉ ኣይጻወትን። ሓደ ቃል ንምስማዕ 🔊 ጠውቕ፡ ንኣብነት ብኢርፎን።', f: 'ብዘይ ድምጺ፡ ኣብ ትምህርትታት ናይ ምስማዕ ሕቶታት የለን፡ ዋላ ሓደ ነገር ድማ ባዕሉ ኣይጻወትን። ሓደ ቃል ንምስማዕ 🔊 ጠውቒ፡ ንኣብነት ብኢርፎን።', x: 'ብዘይ ድምጺ፡ ኣብ ትምህርትታት ናይ ምስማዕ ሕቶታት የለን፡ ዋላ ሓደ ነገር ድማ ባዕሉ ኣይጻወትን። ሓደ ቃል ንምስማዕ 🔊 ጠውቑ፡ ንኣብነት ብኢርፎን።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     soundOffToast: { m: 'ብዘይ ድምጺ። ኣብ ምድላዋት ድምጺ ክትከፍት ትኽእል ኢኻ።', f: 'ብዘይ ድምጺ። ኣብ ምድላዋት ድምጺ ክትከፍቲ ትኽእሊ ኢኺ።', x: 'ብዘይ ድምጺ። ኣብ ምድላዋት ድምጺ ክትከፍቱ ትኽእሉ ኢኹም።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    soundOffLesson: 'ብዘይ ድምጺ፡ ኣብዚ ትምህርቲ ጥራይ።', // nieuw, nalezen
     noInternetSound: 'ኢንተርነት የለን: ድምጺ ሕጂ ኣይሰርሕን ኣሎ።', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'ሎሚ ገና ይተርፍ',
     streakStopped: { m: 'ተኸታታሊ መዓልትታትካ ኣብ {n} መዓልትታት ደው ኢሉ። ሎሚ ደጊምካ ጀምር።', f: 'ተኸታታሊ መዓልትታትኪ ኣብ {n} መዓልትታት ደው ኢሉ። ሎሚ ደጊምኪ ጀምሪ።', x: 'ተኸታታሊ መዓልትታትኩም ኣብ {n} መዓልትታት ደው ኢሉ። ሎሚ ደጊምኩም ጀምሩ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
@@ -199,6 +200,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'ናይ ልምምድ ምስክር ወረቐት እዩ፡ ወግዓዊ ዲፕሎማ ኣይኮነን',
     resumeLesson: { m: 'ትምህርቲ ቀጽል', f: 'ትምህርቲ ቀጽሊ', x: 'ትምህርቲ ቀጽሉ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     restartLesson: { m: 'ካብ መጀመርታ ጀምር', f: 'ካብ መጀመርታ ጀምሪ', x: 'ካብ መጀመርታ ጀምሩ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    restartAsk: { m: 'ርግጸኛ ዲኻ? ኣብዚ ትምህርቲ ዝገበርካዮ ክጠፍእ እዩ።', f: 'ርግጸኛ ዲኺ? ኣብዚ ትምህርቲ ዝገበርክዮ ክጠፍእ እዩ።' }, // nieuw, nalezen
+    reportLabel: 'ገለ ሓብር', // nieuw, nalezen
     quitKept: { m: 'ዝገበርካዮ ይዕቀብ እዩ። ደሓር ክትቅጽል ትኽእል ኢኻ።', f: 'ዝገበርክዮ ይዕቀብ እዩ። ደሓር ክትቅጽሊ ትኽእሊ ኢኺ።' },
     bestAnswer: 'ዝበለጸ መልሲ',
     inReview: 'ይምርመር ኣሎ',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'ሓጸርቲ ትምህርትታት ኣብ ተሌፎን፡ ብትግርኛ ሓገዝ። ኣካውንት የለን።', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'ኣብ ተሌፎንካ ክፈት:', f: 'ኣብ ተሌፎንኪ ክፈቲ:', x: 'ኣብ ተሌፎንኩም ክፈቱ:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'ሎሚ ኣብ ስራሕካ ፈትኖ', f: 'ሎሚ ኣብ ስራሕኪ ፈትንዮ', x: 'ሎሚ ኣብ ስራሕ ፈትንዎ' }, // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'ሕቶ ኣለካ፧ ንመራሒኻ ሕተት፦', // nieuw, nalezen
     workTryWhen: 'ኩነታት:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: { m: 'ሽዑ በል:', f: 'ሽዑ በሊ:', x: 'ሽዑ በሉ:' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'ንብጻይ ስራሕ', // nieuw, nalezen // nagelezen AI 28 nov

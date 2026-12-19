@@ -620,7 +620,8 @@ h2 { font-size: 1.25rem; }
 .bay-locked .bay-card { background: transparent; border-color: transparent; color: var(--muted); min-height: 52px; padding-block: 6px; }
 .bay-locked .bay-title { font-weight: 500; }
 .bay-lock { color: var(--ink-3); }
-.bay-card:disabled { cursor: default; }
+.bay-card:disabled, .bay-card[aria-disabled="true"] { cursor: default; }
+.bay-wait-note { color: var(--ink-2); font-weight: 600; }
 /* Locked for the full version (Route.tsx TopicPage): a tap opens the unlock card, so a faint
    dashed edge says it can be tapped (a lesson waiting for the one before it has none). */
 .bay-full .bay-card { border-color: var(--line); border-style: dashed; cursor: pointer; }
@@ -907,6 +908,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .say-aloud.is-waiting { visibility: hidden; }
 /* "Neem jezelf op" under the line (src/components/RecordYourself.tsx). */
 .record-self { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; }
+.record-self-failed { margin: 10px 0 0; color: var(--ink-2); font-weight: 600; }
 .record-self.is-waiting { visibility: hidden; }
 .record-self-row { display: flex; gap: 10px; }
 .record-self-row > .btn { display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 52px; position: relative; overflow: hidden; }
@@ -3438,6 +3440,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .choices:not(.choices-pics) .stamp.stamp-wrong .stamp-sub {
   width: max-content; min-width: 0; max-width: 76px; white-space: normal; line-height: 1.1;
 }
+/* With that line under it, the ring moves up and the row is tall enough for both: Tigrinya
+   "ደሓር ክምለስ እዩ" ran out under the card (the fresh-eyes round, 19 December 2026). */
+.choices:not(.choices-pics) .stamp.stamp-wrong:has(> .stamp-sub) { margin-top: -40px; }
+.choices:not(.choices-pics) .choice:has(> .stamp-wrong > .stamp-sub) { min-height: 100px; }
 /* On a narrow phone the words next to the stamp had about 68 px, and "de handschoenen" broke inside
    the word: a smaller picture and gap on the wrong row give them about 24 px more. */
 @media (max-width: 360px) {
@@ -3893,7 +3899,16 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 }
 /* The run label ("3 in a row") sits on the progress bar's end, inside the header: after
    scrolling it never covers the exercise's question below the header. */
-.bar-wrap > .run-label { top: 50%; translate: 0 -50%; }
+.bar-wrap > .run-label { top: 50%; translate: 0 -50%; max-width: none; }
+/* A small phone, or a large text: the progress bar was 48-60 px between the close button and the
+   star, and read as two faint brackets (the fresh-eyes round, 19 December 2026). It takes its own
+   row under the buttons, the whole width. */
+@media (max-width: 340px) {
+  .player-top { flex-wrap: wrap; row-gap: 6px; }
+  .player-top .bar-wrap { order: 5; flex-basis: 100%; }
+}
+:root[data-text='xl'] .player-top { flex-wrap: wrap; row-gap: 6px; }
+:root[data-text='xl'] .player-top .bar-wrap { order: 5; flex-basis: 100%; }
 /* A larger text needs a taller feedback label, so the answer's meaning is not hidden. */
 :root:is([data-text='large'], [data-text='xl']) .feedback-text { max-height: max(34dvh, calc(100dvh - 300px)); }
 @media (max-height: 700px) { :root:is([data-text='large'], [data-text='xl']) .feedback-text { max-height: 38dvh; } }
@@ -4140,6 +4155,11 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 .bay-restart-label { font-size: 1.02rem; font-weight: 600; }
 .bay-restart-label .bi-help { --help-size: 0.8em; font-weight: 500; }
 .bay-restart-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+/* "Start again" tapped: the question, then the same button once more and "Annuleren". */
+.bay-restart-ask { grid-column: 2; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
+.bay-restart-ask .bay-restart { margin-top: 0; width: 100%; }
+.bay-restart-q { margin: 0; font-weight: 600; }
+.bay-restart-no { min-height: 48px; }
 /* "Without sound" is on: a small muted speaker beside the logo (a sign, not a button). */
 .sound-off-mark { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; color: var(--ink-2); background: var(--concrete-2, var(--bg)); cursor: default; }
 /* The topic page's sign: picture and progress side by side (its name is in the head). */
@@ -6149,3 +6169,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 }
 :root.screen-cut .player-foot, :root.screen-cut .bottom-nav { bottom: var(--screen-cut, 0px); }
 :root.screen-cut .sheet-backdrop { bottom: var(--screen-cut, 0px); }
+
+/* The language list's quiet line for coaches and employers (src/components/Screens.tsx Onboarding). */
+.onb-pro-links { margin: 18px 0 8px; text-align: center; font-size: 0.85rem; color: var(--muted); }
+.onb-pro-links a { color: var(--ink-2); text-underline-offset: 3px; }

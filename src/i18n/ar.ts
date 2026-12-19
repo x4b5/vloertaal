@@ -13,7 +13,7 @@ const lang: HelpLanguageSource = {
     themeHarbour: 'ميناء', // nieuw, nalezen // nagelezen AI 28 nov
     themeWorkwear: 'سترة العمل', // nieuw, nalezen // nagelezen AI 28 nov
     themeDark: 'داكن',
-    voice: 'الصوت الهولندي',
+    voice: 'صوت المتحدث الهولندي', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     voiceAuto: 'تلقائي',
     voiceHint: { m: 'اضغط 🔊 للاستماع. أصوات Vloertaal تبدو نفسها على كل هاتف، أما الأصوات الأخرى فتأتي من هاتفك.', f: 'اضغطي 🔊 للاستماع. أصوات Vloertaal تبدو نفسها على كل هاتف، أما الأصوات الأخرى فتأتي من هاتفك.' },
     voiceNone: 'لا يوجد صوت هولندي على هذا الجهاز. يمكنك إضافته من إعدادات الهاتف (تحويل النص إلى كلام).',
@@ -118,11 +118,12 @@ const lang: HelpLanguageSource = {
     sectorHorticulture: 'البستنة', // nagelezen (2e lezing)
     sectorTechnical: 'الأعمال التقنية', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
     sectorGarage: 'ورشة السيارات', // nieuw (30 okt 2026), nalezen // nagelezen AI 28 nov
-    sound: 'الصوت',
+    sound: 'تشغيل الصوت', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     soundOn: 'الصوت يعمل',
     withoutSound: 'بدون صوت',
     quietHint: { m: 'بدون صوت، لا توجد أسئلة استماع في الدروس ولا يُشغَّل شيء تلقائيًا. اضغط 🔊 لتسمع كلمة، مثلًا بسماعات الأذن.', f: 'بدون صوت، لا توجد أسئلة استماع في الدروس ولا يُشغَّل شيء تلقائيًا. اضغطي 🔊 لتسمعي كلمة، مثلًا بسماعات الأذن.' },
     soundOffToast: 'بدون صوت. يمكنك تشغيل الصوت في الإعدادات.',
+    soundOffLesson: 'بدون صوت، في هذا الدرس فقط.', // nieuw, nalezen
     noInternetSound: 'لا يوجد إنترنت: الصوت لا يعمل الآن.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'المتبقّي لك اليوم',
     streakStopped: { zero: { m: 'توقفت سلسلتك عند {n} يوم. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند {n} يوم. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند {n} يوم. اليوم بداية جديدة.' }, one: { m: 'توقفت سلسلتك عند {n} يوم. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند {n} يوم. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند {n} يوم. اليوم بداية جديدة.' }, two: { m: 'توقفت سلسلتك عند يومين. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند يومين. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند يومين. اليوم بداية جديدة.' }, few: { m: 'توقفت سلسلتك عند {n} أيام. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند {n} أيام. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند {n} أيام. اليوم بداية جديدة.' }, many: { m: 'توقفت سلسلتك عند {n} يوماً. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند {n} يوماً. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند {n} يوماً. اليوم بداية جديدة.' }, other: { m: 'توقفت سلسلتك عند {n} يوم. ابدأ من جديد اليوم.', f: 'توقفت سلسلتك عند {n} يوم. ابدئي من جديد اليوم.', x: 'توقفت سلسلتك عند {n} يوم. اليوم بداية جديدة.' } }, // x: nieuw, nalezen // nagelezen AI 28 nov
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'شهادة تدريب، وليست دبلومًا رسميًا',
     resumeLesson: { m: 'تابع الدرس', f: 'تابعي الدرس', x: 'متابعة الدرس' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     restartLesson: { m: 'ابدأ من جديد', f: 'ابدئي من جديد', x: 'البدء من جديد' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    restartAsk: { m: 'هل أنت متأكد؟ سيُحذف ما فعلته في هذا الدرس.', f: 'هل أنتِ متأكدة؟ سيُحذف ما فعلتِه في هذا الدرس.', x: 'هل تريد المتابعة؟ سيُحذف التقدم في هذا الدرس.' }, // nieuw, nalezen
+    reportLabel: 'الإبلاغ عن شيء', // nieuw, nalezen
     quitKept: 'تقدّمك محفوظ. يمكنك المتابعة لاحقًا.',
     bestAnswer: 'أفضل إجابة',
     inReview: 'قيد المراجعة',
@@ -470,6 +473,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'دروس قصيرة على هاتفك، مع شرح بلغتك. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'افتح الرابط على هاتفك:', f: 'افتحي الرابط على هاتفك:', x: 'يُرجى فتح الرابط على الهاتف:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'جرّبها اليوم في عملك', f: 'جرّبيها اليوم في عملك', x: 'للتجربة اليوم في العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'لديك سؤال؟ اسأل المرشد:', // nieuw, nalezen
     workTryWhen: 'عندما:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: { m: 'قُل حينها:', f: 'قولي حينها:', x: 'يُقال حينها:' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'لزميل في العمل', // nieuw, nalezen // nagelezen AI 28 nov
@@ -495,7 +499,7 @@ const lang: HelpLanguageSource = {
     sfeerGame: 'لعبة', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerHint: 'هادئ: لا شيء يتحرك، ولا احتفالات. لعبة: نقاط وأصوات وحركة كثيرة.', // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupService: "الخدمة والأمن", // nieuw, nalezen // nagelezen AI 28 nov
-    sectorGroupOutdoor: "العمل في الخارج", // nieuw, nalezen // nagelezen AI 28 nov
+    sectorGroupOutdoor: "العمل في الهواء الطلق", // nieuw, nalezen (was "في الخارج": leest als "in het buitenland", 19 dec 2026)
     sectorChildcare: "رعاية الأطفال", // nieuw, nalezen // nagelezen AI 28 nov
     sectorAnimals: "الحيوانات والماشية", // nieuw, nalezen // nagelezen AI 15 dec
     sectorRecreation: "الفنادق والترفيه", // nieuw, nalezen // nagelezen AI 15 dec

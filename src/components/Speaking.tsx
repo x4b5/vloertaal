@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState, type MouseEvent as ReactMouse
 import { gloss, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { autoSpeak, onSpeech, speak, stopSpeech } from '../lib/audio';
+import { stillMotion } from '../lib/calm';
 import type { Exercise } from '../lib/exercises';
 import { sentencePicture } from '../lib/exercises';
 import {
@@ -201,6 +202,16 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   const [failed, setFailed] = useState(false);
   /** The browser refused the microphone: "Zet de microfoon aan", then this phone's steps. */
   const [refused, setRefused] = useState(phaseForShot ? shotRefused : micRefusedNow());
+  /** The panel that says the microphone did not work: brought into view when it comes after a
+   *  try (at the largest text it opened below the screen, the fresh-eyes round, 19 December 2026). */
+  const offRef = useRef<HTMLDivElement>(null);
+  const offBefore = useRef(phase === 'off');
+  useEffect(() => {
+    const came = phase === 'off' && !offBefore.current;
+    offBefore.current = phase === 'off';
+    if (!came || !(failed || refused)) return;
+    offRef.current?.scrollIntoView?.({ block: 'nearest', behavior: stillMotion() ? 'auto' : 'smooth' });
+  }, [phase, failed, refused]);
   const [steps, setSteps] = useState(false);
   // Allowed again in the phone's settings (where the browser can tell): record as usual, at once.
   useEffect(() => {
@@ -821,7 +832,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
         </div>
       )}
       {phase === 'off' && (
-        <div className="say-off say-aloud">
+        <div className="say-off say-aloud" ref={offRef}>
           <MicOffIcon size={32} />
           {/* "No microphone needed" only where the phone cannot record at all; after a failure
               (here or earlier in the lesson) it says the microphone did not work; chosen by the

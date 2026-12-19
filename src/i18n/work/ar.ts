@@ -2066,7 +2066,7 @@ const t: CultureTranslation = {
     'c.plantcare.o2': "قلعها وأخذها.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.plantcare.o3': "قصّ الأوراق التي عليها بقع.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.plantcare.w': "عند لمس نبتة مريضة، ينتقل الفيروس معك إلى النباتات التالية. مشرفك يعرف كيف تُزال بأمان.", // nieuw, nalezen // nagelezen AI 22 nov
-    'l.outdoors': "العمل في الخارج", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.outdoors': "العمل في الهواء الطلق", // nieuw, nalezen (was "في الخارج": leest als "in het buitenland", 19 dec 2026)
     'w.land': "الحقل (حيث تنمو النباتات في الخارج)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.regen': "المطر", // nieuw, nalezen // nagelezen AI 28 nov
     'w.zon': "الشمس", // nieuw, nalezen // nagelezen AI 28 nov

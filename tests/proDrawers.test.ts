@@ -19,7 +19,7 @@ describe('Voor begeleiders: open sections and three drawers (src/content/pro.ts 
   it('has three drawers in between, in this order', () => {
     const drawers = layout.filter((l) => l.kind === 'drawer');
     expect(drawers.map((d) => d.title)).toEqual(['Zo zet je het in', 'Achtergrond', 'Privacy en testen']);
-    expect(ids(drawers[0].sections)).toEqual(['p.group', 'p.comm', 'p.weekplan', 'p.kunjenu', 'p.entree']);
+    expect(ids(drawers[0].sections)).toEqual(['p.group', 'p.day1', 'p.phone', 'p.comm', 'p.weekplan', 'p.kunjenu', 'p.entree']);
     expect(ids(drawers[1].sections)).toEqual(['p.story', 'p.who', 'p.voices', 'p.facts']);
     expect(ids(drawers[2].sections)).toEqual(['p.beta', 'p.privacy']);
   });

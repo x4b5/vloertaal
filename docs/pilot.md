@@ -45,9 +45,11 @@ nummer, geen naam.
    code is niet nodig: de app staat open voor iedereen.
 2. Zeg alleen: *„Open deze link en begin. Ik kijk mee. Ik help als je echt niet verder kunt.”*
 3. De leerling doorloopt zelf de start: **taal kiezen → vrouw of man (alleen in talen die dat
-   nodig hebben) → waar werk je → Nederland of België → welke kleur → les 1** („Say hello”, unit
-   „Eerste werkdag”). Wie al Nederlands spreekt, kiest onder de talen „Ik spreek al (een beetje) Nederlands”
-   (het spoor Werkregels).
+   nodig hebben) → „Lees je makkelijk in je eigen taal?” → waar werk je → Nederland of België →
+   „Wat je leert, staat alleen op deze telefoon” → les 1** („Say hello”, unit „Eerste werkdag”).
+   Wie al Nederlands spreekt, kiest onder de talen „Ik spreek al (een beetje) Nederlands” (het
+   spoor Werkregels; daar komt ook „Goed om te weten”). Bijgewerkt 19 december 2026: de vraag naar
+   de kleur bestaat niet meer.
 4. De coach vult het waarneemformulier in.
 5. **Helpen pas als iemand vastzit:** ongeveer een minuut niets doen, of zelf om hulp vragen. Help
    dan met één kleine aanwijzing („kijk onderaan”), niet door het over te nemen. Noteer altijd
@@ -165,8 +167,8 @@ als gestopt; dat zie je alleen aan het verschil tussen gestart en afgerond.
 
 **Haken mensen af bij de start?** Zet `/e/eerste/geopend` naast `/e/eerste/start-af` en `/e/dag/1`.
 Bijvoorbeeld 100 geopend, 80 door de start, 60 met les 1 af: dan haken er 20 af in de vragen van de
-start (taal, vrouw of man, werk, land, kleur), en 20 tussen de start en het eind van les 1. Wélke
-vraag mensen kost (bijvoorbeeld de kleur), zegt de telling niet: dat ziet u alleen op het
+start (taal, vrouw of man, lezen, werk, land, de telefoon), en 20 tussen de start en het eind van les 1. Wélke
+vraag mensen kost (bijvoorbeeld het werk), zegt de telling niet: dat ziet u alleen op het
 waarneemformulier van dag 1.
 
 **Komen mensen terug?** Zet `/e/dag/1` (nieuwe leerlingen) naast `/e/dag/2`, `/e/dag/7`,

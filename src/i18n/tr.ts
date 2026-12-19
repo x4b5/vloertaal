@@ -13,7 +13,7 @@ const lang: HelpLanguageSource = {
     themeHarbour: 'Liman', // nieuw, nalezen // nagelezen AI 28 nov
     themeWorkwear: 'İş ceketi', // nieuw, nalezen // nagelezen AI 28 nov
     themeDark: 'Koyu',
-    voice: 'Hollandaca ses',
+    voice: 'Hollandaca konuşanın sesi', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     voiceAuto: 'Otomatik',
     voiceHint: 'Dinlemek için 🔊 simgesine dokun. Vloertaal sesleri her telefonda aynı duyulur; diğerleri telefonundan gelir.',
     voiceNone: 'Bu cihazda Hollandaca ses yok. Telefon ayarlarından (Metin okuma) ekleyebilirsin.',
@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Sessiz',
     quietHint: 'Sessiz modda derslerde dinleme sorusu olmaz ve hiçbir şey kendiliğinden çalmaz. Bir kelimeyi duymak için 🔊 simgesine dokun, örneğin kulaklıkla.',
     soundOffToast: 'Sessiz. Sesi Ayarlar’dan açabilirsin.',
+    soundOffLesson: 'Sessiz, sadece bu derste.', // nieuw, nalezen
     noInternetSound: 'İnternet yok: ses şu an çalışmıyor.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Bugün yapılacaklar', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     streakStopped: 'Serin {n} günde durdu. Bugün yeniden başla.',
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Alıştırma sertifikası, resmî diploma değil',
     resumeLesson: 'Derse devam et',
     restartLesson: 'Baştan başla',
+    restartAsk: 'Emin misin? Bu derste yaptıkların silinecek.', // nieuw, nalezen
+    reportLabel: 'Bir şey bildir', // nieuw, nalezen
     quitKept: 'İlerlemen kaydedilir. Sonra devam edebilirsin.',
     bestAnswer: 'En iyi cevap',
     inReview: 'kontrol ediliyor',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Kendi telefonunda kısa dersler, kendi dilinde yardımla. Hesap yok.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Telefonunda aç:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Bugün işte dene', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Soruların mı var? Danışmanına sor:', // nieuw, nalezen
     workTryWhen: 'Şu durumda:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: 'O zaman şunu söyle:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'İş arkadaşın için', // nieuw, nalezen // nagelezen AI 28 nov

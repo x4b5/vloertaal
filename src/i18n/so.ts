@@ -14,7 +14,7 @@ const lang: HelpLanguageSource = {
     themeHarbour: "Deked", // nieuw, nalezen // nagelezen AI 28 nov
     themeWorkwear: "Jaakadda shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     themeDark: "Mugdi", // nieuw, nalezen // nagelezen AI 28 nov
-    voice: "Codka Af-Holandiiska", // nieuw, nalezen // nagelezen AI 28 nov
+    voice: 'Codka qofka Af-Holandiga ku hadla', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     voiceAuto: "Si toos ah", // nieuw, nalezen // nagelezen AI 28 nov
     voiceHint: "Riix 🔊 si aad u dhegeysato. Codadka Vloertaal waa isku mid taleefan kasta; kuwa kale waxay ka yimaadaan taleefankaaga.", // nieuw, nalezen // nagelezen AI 28 nov
     voiceNone: "Qalabkani ma laha cod Af-Holandiis ah. Waxaad mid ku dari kartaa dejinta taleefankaaga (Text-to-speech).", // nieuw, nalezen // nagelezen AI 28 nov
@@ -118,11 +118,12 @@ const lang: HelpLanguageSource = {
     sectorHorticulture: "Beerashada", // nieuw, nalezen // nagelezen AI 28 nov
     sectorTechnical: "Shaqo farsamo", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGarage: "Dayactirka baabuurta", // nieuw, nalezen // nagelezen AI 28 nov
-    sound: "Codka", // nieuw, nalezen // nagelezen AI 28 nov
+    sound: 'Shidista codka', // nieuw, nalezen (19 dec 2026: 'Geluid' en 'Stem' heetten allebei 'geluid')
     soundOn: "Cod leh", // nieuw, nalezen // nagelezen AI 28 nov
     withoutSound: "Cod la'aan", // nieuw, nalezen // nagelezen AI 28 nov
     quietHint: "Cod la'aan, casharradu ma laha su'aalo dhegeysi ah, waxna iskood uma shidmaan. Riix 🔊 si aad eray u maqasho, tusaale ahaan adigoo sameecado xiran.", // nieuw, nalezen // nagelezen AI 28 nov
     soundOffToast: "Cod la'aan. Codka waxaad ka shidi kartaa Dejinta.", // nieuw, nalezen // nagelezen AI 28 nov
+    soundOffLesson: 'Cod la’aan, casharkan oo keliya.', // nieuw, nalezen
     noInternetSound: "Internet ma jiro: codku hadda ma shaqaynayo.", // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: "Waxa maanta haray", // nieuw, nalezen // nagelezen AI 28 nov
     streakStopped: { one: "Maalmahaagii isku xigay waxay istaageen {n} maalin. Maanta mar kale bilow.", other: "Maalmahaagii isku xigay waxay istaageen {n} maalmood. Maanta mar kale bilow." }, // nieuw, nalezen // nagelezen AI 28 nov
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: "Shahaado tababar, maaha shahaado rasmi ah", // nieuw, nalezen // nagelezen AI 28 nov
     resumeLesson: "Sii wad casharka", // nieuw, nalezen // nagelezen AI 28 nov
     restartLesson: "Dib u bilow", // nieuw, nalezen // nagelezen AI 28 nov
+    restartAsk: 'Ma hubtaa? Wixii aad casharkan ku samaysay waa tirtirmayaan.', // nieuw, nalezen
+    reportLabel: 'Wax soo sheeg', // nieuw, nalezen
     quitKept: "Horumarkaaga waa la kaydiyay. Hadhow waad sii wadi kartaa.", // nieuw, nalezen // nagelezen AI 28 nov
     bestAnswer: "Jawaabta ugu fiican", // nieuw, nalezen // nagelezen AI 28 nov
     inReview: "waa la eegayaa", // nieuw, nalezen // nagelezen AI 28 nov
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: "Casharro gaagaaban oo taleefankaaga ku jira, iyo caawimaad luqaddaada ah. Akoon looma baahna.", // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: "Ku fur taleefankaaga:", // nieuw, nalezen // nagelezen AI 15 dec
     workTry: "Maanta shaqada ku tijaabi", // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Su’aal ma qabtaa? Weydii lataliyahaaga:', // nieuw, nalezen
     workTryWhen: "Goorma:", // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: "Markaas dheh:", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: "Saaxiibkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov

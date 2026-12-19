@@ -130,7 +130,7 @@ ${proLayout().map(block).join('\n')}
 ${sectorNav()}
 <h2>In de eigen taal van je leerlingen</h2>
 ${languageNav()}
-<p><a href="${GROEP_PATH}">Groepsoverzicht (zonder namen)</a> · <a href="/intro/">Waarom Vloertaal?</a> · <a href="/nieuw/">Wat is er nieuw?</a></p>
+<p><a href="${GROEP_PATH}">Groepsoverzicht (zonder namen)</a> · <a href="/intro/">Waarom Vloertaal?</a> · <a href="/nieuw/">Wat is er nieuw?</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
 </footer>
 ${shareCounting()}`,
   );

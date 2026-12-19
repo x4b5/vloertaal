@@ -123,6 +123,7 @@ const lang: HelpLanguageSource = {
     withoutSound: 'Bez dźwięku',
     quietHint: 'Bez dźwięku lekcje nie mają ćwiczeń ze słuchania i nic nie odtwarza się samo. Dotknij 🔊, aby usłyszeć słowo, na przykład w słuchawkach.',
     soundOffToast: 'Bez dźwięku. Dźwięk możesz włączyć w Ustawieniach.',
+    soundOffLesson: 'Bez dźwięku, tylko w tej lekcji.', // nieuw, nalezen
     noInternetSound: 'Brak internetu: dźwięk teraz nie działa.', // nieuw, nalezen // nagelezen AI 28 nov
     stillToDo: 'Dziś jeszcze do zrobienia',
     streakStopped: { one: 'Twoja seria skończyła się na {n} dniu. Zacznij dziś od nowa.', few: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.', many: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.', other: 'Twoja seria skończyła się na {n} dniach. Zacznij dziś od nowa.' },
@@ -198,6 +199,8 @@ const lang: HelpLanguageSource = {
     certPractice: 'Certyfikat ćwiczeniowy, nie oficjalny dyplom',
     resumeLesson: 'Kontynuuj lekcję',
     restartLesson: 'Zacznij od nowa',
+    restartAsk: 'Na pewno? To, co zrobiono w tej lekcji, zniknie.', // nieuw, nalezen
+    reportLabel: 'Zgłoś coś', // nieuw, nalezen
     quitKept: 'Twoje postępy są zapisane. Możesz wrócić później.',
     bestAnswer: 'Najlepsza odpowiedź',
     inReview: 'w trakcie sprawdzania',
@@ -471,6 +474,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Krótkie lekcje na własnym telefonie, z pomocą w twoim języku. Bez konta.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Otwórz na telefonie:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Spróbuj dziś w pracy', // nieuw, nalezen // nagelezen AI 28 nov
+    briefjeCoach: 'Pytania? Zapytaj swojego opiekuna:', // nieuw, nalezen
     workTryWhen: 'Kiedy:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Wtedy powiedz:', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCard: 'Dla kolegi z pracy', // nieuw, nalezen // nagelezen AI 28 nov
