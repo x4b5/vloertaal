@@ -480,8 +480,12 @@ export function onSpeech(fn: SpeechListener): () => void {
  * seconds and the rate it plays at. "Hoe zeg je het?" (src/components/Mouth.tsx) times the mouth
  * of a whole word by it. The phone's own voice has no length up front: it reports nothing.
  */
-/** `measured`: the times measured in this recording, per word (src/lib/clipWordTimes.ts), when its voice's file came. */
-type SpeechLengthListener = (text: string, clipSeconds: number, rate: number, measured?: MeasuredPairs) => void;
+/**
+ * `measured`: the times measured in this recording, per word (src/lib/clipWordTimes.ts), when its voice's file came.
+ * `position`: where the recording is now, in ms as played (its own clock, not the page's: the word
+ * light follows it, so a sound that starts or stutters a moment late takes the light along).
+ */
+type SpeechLengthListener = (text: string, clipSeconds: number, rate: number, measured?: MeasuredPairs, position?: () => number) => void;
 const lengthListeners = new Set<SpeechLengthListener>();
 
 export function onSpeechLength(fn: SpeechLengthListener): () => void {
@@ -502,7 +506,7 @@ export interface SayingNow {
   speed: number;
   loading: boolean;
   at: number;
-  clip?: { at: number; seconds: number; rate: number; measured?: MeasuredPairs };
+  clip?: { at: number; seconds: number; rate: number; measured?: MeasuredPairs; position?: () => number };
 }
 const saying = new Map<string, SayingNow>();
 
@@ -814,9 +818,10 @@ function playClip(url: string, text: string, slow: boolean, lang: 'nl' | 'en', v
     clipGuard = setTimeout(end, length);
     if (Number.isFinite(audio.duration) && audio.duration > 0) {
       const measured = wordTimes.pairsFor(url);
+      const position = () => (audio.currentTime * 1000) / (rate || 1);
       const now = saying.get(text);
-      if (now) saying.set(text, { ...now, loading: false, clip: { at: performance.now(), seconds: audio.duration, rate: rate || 1, measured } });
-      lengthListeners.forEach((fn) => fn(text, audio.duration, rate || 1, measured));
+      if (now) saying.set(text, { ...now, loading: false, clip: { at: performance.now(), seconds: audio.duration, rate: rate || 1, measured, position } });
+      lengthListeners.forEach((fn) => fn(text, audio.duration, rate || 1, measured, position));
     }
   }, () => {
     if (turn === speechTurn) clearTimeout(clipGuard);
