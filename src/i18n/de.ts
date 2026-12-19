@@ -466,6 +466,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'Nicht gut', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'Danke! Das hilft uns, Vloertaal besser zu machen.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'Schneller lernen: weniger Erklärung in neuen Lektionen und Niederländisch im normalen Tempo.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'Zeit pro Wort', // nieuw, nalezen
+    wordTimeHint: 'Bei einem neuen Wort: wie viel Zeit zum Schauen, Hören und selbst Sagen?', // nieuw, nalezen
+    wordTimeLots: 'Viel Zeit', // nieuw, nalezen
+    wordTimeMore: 'Mehr Zeit', // nieuw, nalezen
+    wordTimeLess: 'Weniger Zeit', // nieuw, nalezen
+    wordTimeLittle: 'Wenig Zeit', // nieuw, nalezen
+    wordTimeSee: 'Das Wort erscheint', // nieuw, nalezen
+    wordTimeHear: 'Die Stimme sagt es', // nieuw, nalezen
+    wordTimeSay: 'Du sagst es', // nieuw, nalezen
+    wordTimeHearAgain: 'Die Stimme sagt es noch einmal', // nieuw, nalezen
+    wordTimeTry: 'Probier es aus', // nieuw, nalezen
+    wordTimeVoice: 'Wie schnell die Stimme spricht, wählst du bei „Tempo“.', // nieuw, nalezen
     samenTitle: 'Zusammen üben', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'Zwei Personen, ein Handy', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'Übe mit einer Kollegin, einem Freund oder einer Lehrkraft. Lest abwechselnd.', // nieuw, nalezen // nagelezen AI 28 nov

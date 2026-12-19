@@ -466,6 +466,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'خوب نیست', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'ممنون! این به ما کمک می‌کند Vloertaal را بهتر کنیم.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'سریع‌تر یاد گرفتن: توضیح کمتر در درس‌های تازه، و هلندی با سرعت عادی.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'زمان برای هر کلمه', // nieuw, nalezen
+    wordTimeHint: 'برای یک کلمهٔ جدید: چقدر وقت داری که نگاه کنی، گوش کنی و خودت آن را بگویی؟', // nieuw, nalezen
+    wordTimeLots: 'وقت زیاد', // nieuw, nalezen
+    wordTimeMore: 'وقت بیشتر', // nieuw, nalezen
+    wordTimeLess: 'وقت کمتر', // nieuw, nalezen
+    wordTimeLittle: 'وقت کم', // nieuw, nalezen
+    wordTimeSee: 'کلمه ظاهر می‌شود', // nieuw, nalezen
+    wordTimeHear: 'صدا آن را می‌گوید', // nieuw, nalezen
+    wordTimeSay: 'تو آن را می‌گویی', // nieuw, nalezen
+    wordTimeHearAgain: 'صدا آن را دوباره می‌گوید', // nieuw, nalezen
+    wordTimeTry: 'امتحان کن', // nieuw, nalezen
+    wordTimeVoice: 'سرعت حرف زدن صدا را در «سرعت» انتخاب کن.', // nieuw, nalezen
     samenTitle: 'با هم تمرین کنید', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'دو نفر، یک گوشی', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'با یک همکار، دوست یا معلم تمرین کنید. به نوبت بخوانید.', // nieuw, nalezen // nagelezen AI 31 okt

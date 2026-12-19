@@ -466,6 +466,18 @@ const lang: HelpLanguageSource = {
     feelBad: 'Nu e bine', // nieuw, nalezen // nagelezen AI 28 nov
     feelThanks: 'Mulțumim! Asta ne ajută să facem Vloertaal mai bun.', // nieuw, nalezen // nagelezen AI 28 nov
     tempoFasterHint: 'Învață mai repede: mai puține explicații în lecțiile noi și olandeza în ritm normal.', // nieuw, nalezen // nagelezen AI 28 nov
+    wordTime: 'Timp pentru fiecare cuvânt', // nieuw, nalezen
+    wordTimeHint: 'La un cuvânt nou: cât timp să privești, să asculți și să-l spui tu?', // nieuw, nalezen
+    wordTimeLots: 'Mult timp', // nieuw, nalezen
+    wordTimeMore: 'Mai mult timp', // nieuw, nalezen
+    wordTimeLess: 'Mai puțin timp', // nieuw, nalezen
+    wordTimeLittle: 'Puțin timp', // nieuw, nalezen
+    wordTimeSee: 'Apare cuvântul', // nieuw, nalezen
+    wordTimeHear: 'Vocea îl spune', // nieuw, nalezen
+    wordTimeSay: 'Tu îl spui', // nieuw, nalezen
+    wordTimeHearAgain: 'Vocea îl spune din nou', // nieuw, nalezen
+    wordTimeTry: 'Încearcă', // nieuw, nalezen
+    wordTimeVoice: 'Cât de repede vorbește vocea alegi la „Viteză”.', // nieuw, nalezen
     samenTitle: 'Exersați împreună', // nieuw, nalezen // nagelezen AI 28 nov
     samenRowHint: 'Două persoane, un telefon', // nieuw, nalezen // nagelezen AI 28 nov
     samenIntro: 'Exersează cu un coleg, un prieten sau un profesor. Citiți pe rând.', // nieuw, nalezen // nagelezen AI 28 nov

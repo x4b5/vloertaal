@@ -11,7 +11,7 @@ import type { Gender, HelpLanguage, UiKey } from '../i18n/types';
 import { autoSpeak, endLessonPace, hasClip, onSoundNeedsInternet, playSounds, sounds, speak, startLessonPace, stopSpeech, surelySilent } from '../lib/audio';
 import { playing, pointsFor } from '../lib/play';
 import { getSpeakSpeed, resetSpeakSpeed } from '../lib/speakSpeed';
-import { GO_DELAY_MS, GO_HOLD_MAX_MS, goClass, goHeld, goHoldId, goOpenedKey, shouldHoldGo, startGoHold, type GoHold } from '../lib/goHold';
+import { GO_DELAY_MS, goClass, goHeld, goHoldId, goHoldMaxMs, goOpenedKey, shouldHoldGo, startGoHold, type GoHold } from '../lib/goHold';
 import { GoFill } from './GoFill';
 import { realPaceReplay } from '../lib/tempo';
 import { unitOfLesson } from '../content/courses';
@@ -1534,7 +1534,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(goIsContinue ? 'continue' : 'check', lang)} />}
               <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />
               {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
-              {held && <GoFill ms={GO_HOLD_MAX_MS} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
+              {held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
           </div>
         </div>

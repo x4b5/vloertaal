@@ -77,7 +77,7 @@ describe('the work-rules track renders in Dutch only', () => {
     expect(settingsRows('lessons', rules)).toEqual(['sound', 'text', 'voice', 'theme', 'sfeer']);
     // The Dutch course keeps its rows.
     expect(settingsRows('me', { ...rules, rules: false, gender: true })).toEqual(['language', 'gender', 'sector', 'country', 'english', 'certificates', 'kaart']);
-    expect(settingsRows('lessons', { ...rules, rules: false })).toEqual(['sound', 'reading', 'text', 'voice', 'tempo', 'speaking', 'writing', 'theme', 'sfeer', 'toets']);
+    expect(settingsRows('lessons', { ...rules, rules: false })).toEqual(['sound', 'reading', 'text', 'voice', 'tempo', 'wordtime', 'speaking', 'writing', 'theme', 'sfeer', 'toets']);
   });
 
   it('a yes/no page has one Dutch line per card', () => {

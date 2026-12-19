@@ -6,6 +6,7 @@ import type { HelpLanguage, UiKey } from '../i18n/types';
 import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMarks, wordMarks } from '../lib/answers';
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
+import { wordTimeFactor } from '../lib/wordTime';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
@@ -247,8 +248,15 @@ function Prompt({ text, quiet = false, kind }: { text: Bilingual; quiet?: boolea
  * the Dutch word appears under them and is said. Its place is kept meanwhile, so nothing moves.
  */
 export const WORD_AFTER_MEANING_MS = 1000;
+/** WORD_AFTER_MEANING_MS with "Tijd per woord" (src/lib/wordTime.ts). */
+export function wordAfterMeaningMs(factor = wordTimeFactor()): number {
+  return Math.round(WORD_AFTER_MEANING_MS * factor);
+}
 
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Props<'intro'> & {
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false }: Props<'intro'> & {
+  /** The example in Settings ("Tijd per woord", src/components/WordTimeSetting.tsx): no "tap to hear"
+   *  hint, and it does not count as one of the hint's first times. */
+  demo?: boolean;
   /** "Zonder geluid" (or "Ik kan nu niet luisteren"): the say-it line asks to say it softly, at once. */
   soundOff?: boolean;
   /** "Zeg het hardop" is done (its bar is full): Continue fills then (src/lib/goHold.ts). */
@@ -259,7 +267,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
   // "Tap to hear" on the word cards of the first lessons only: the word plays by itself, and after
   // a few cards the big speaker says it (the owner's choice, 2 November 2026). A screen reader
   // still hears it as the card's heading.
-  const [hint] = useState(() => firstTimes('tap-to-hear', TAP_TO_HEAR_TIMES));
+  const [hint] = useState(() => !demo && firstTimes('tap-to-hear', TAP_TO_HEAR_TIMES));
   // A moving picture (docs/tekenstijl.md "Beweging", the owner's trial of 5 November 2026) moves
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
   // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
@@ -269,7 +277,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
-    const t = window.setTimeout(() => setNlShown(true), WORD_AFTER_MEANING_MS);
+    const t = window.setTimeout(() => setNlShown(true), wordAfterMeaningMs());
     return () => window.clearTimeout(t);
   }, [word]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
@@ -325,7 +333,9 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: P
  */
 export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void }) {
   const mode = sayMode(soundOff, surelySilent(text));
-  const say = useSayAloud(text, mode, () => stillInMs(card.current?.querySelector('.word-pic')));
+  // "Tijd per woord" (src/lib/wordTime.ts): the turn and the pause before the echo, read once per card.
+  const [factor] = useState(wordTimeFactor);
+  const say = useSayAloud(text, mode, () => stillInMs(card.current?.querySelector('.word-pic')), false, factor);
   useEffect(() => { onStart?.(); }, [text]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
   return <SayAloudLine {...say} lang={lang} />;
@@ -335,7 +345,7 @@ export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart }:
  * The say-it line's state on a word card: shown (with its text) and how often the "your turn"
  * sign has played. Before it shows, the line keeps its place (hidden), so nothing below moves.
  */
-export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false): { shown: SayMode | null; pulse: number; turn: number; done: boolean } {
+export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, atOnce = false, factor = 1): { shown: SayMode | null; pulse: number; turn: number; done: boolean } {
   // `atOnce`: a sentence that does not play by itself ("Zeg het zo" of a tip): the line shows at
   // once, and the "your turn" sign plays after the learner has heard it (the owner, 5 November 2026).
   const [shown, setShown] = useState<SayMode | null>(mode === 'quiet' || atOnce ? mode : null);
@@ -350,18 +360,18 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
     // The sound switched on or off while the line is up: it keeps its place, its text follows.
     const was = (atOnce && before.current === null) || (up.current && before.current !== null && before.current !== mode);
     before.current = mode;
-    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current() }, was);
-  }, [text, mode, atOnce]);
+    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current(), factor }, was);
+  }, [text, mode, atOnce, factor]);
   // Done: the bar of the first "your turn" is full (Continue starts to fill then, src/lib/goHold.ts).
   // A replay (a new pulse) does not start it again.
   const [done, setDone] = useState(false);
   const turned = pulse > 0;
   useEffect(() => {
     if (!turned || done) return undefined;
-    const id = setTimeout(() => setDone(true), turnMs(text));
+    const id = setTimeout(() => setDone(true), turnMs(text, factor));
     return () => clearTimeout(id);
-  }, [turned, done, text]);
-  return { shown, pulse, turn: turnMs(text), done };
+  }, [turned, done, text, factor]);
+  return { shown, pulse, turn: turnMs(text, factor), done };
 }
 
 /** The Dutch of the two lines, written here (as NlPair's nl elsewhere): importing src/i18n/nl.ts
