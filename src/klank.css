@@ -26,7 +26,7 @@
   display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin-top: 4px; padding: 4px 18px 4px 14px;
   border-radius: 999px; background: var(--blue); color: var(--on-blue); font-size: 1.3rem; font-weight: 600; line-height: 1;
 }
-.klank-play:hover .klank-play-cue { background: var(--blue-hover); }
+@media (hover: hover) { .klank-play:hover .klank-play-cue { background: var(--blue-hover); } }
 .klank-play:active .klank-play-cue { transform: translateY(1px); filter: brightness(0.94); }
 /* In a lesson (compact, the letters already beside the mouth): only the speaker, as a badge on the
    front view's corner, so the card keeps its height. */
@@ -126,7 +126,7 @@
   border: 2px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink);
   text-decoration: none;
 }
-.klank-row:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .klank-row:hover { border-color: var(--ink-3); } }
 .klank-row .klank-letters { font-size: 2.1rem; white-space: nowrap; }
 .klank-row .klank-also { display: block; font-size: 0.55em; margin-top: 2px; }
 .klank-row .klank-slash { display: none; }

@@ -3,7 +3,7 @@ import { stillMotion } from '../lib/calm';
 import { learnedItems } from '../content/courses';
 import { dutchUi, trackOf, trackOfLang } from '../lib/track';
 import { learnsDutch } from '../lib/learner';
-import { fillCount, ui, said } from '../i18n';
+import { fillCount, ui, said, type Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { installWay, onInstallChange, promptInstall, type InstallWay } from '../lib/install';
 import { BACKUP_MAX_BYTES, backupFile, bestStreak, knownLessons, mergeAddsNothing, mergeBackup, parseBackup, replaceLoses, replaceWithBackup, type Progress } from '../lib/progress';
@@ -12,7 +12,7 @@ import { REMINDER_TIMES, forgetReminder, googleCalendarUrl, isAndroid, rememberR
 import { REMIND_DEFAULT, REMIND_OTHER_TIMES, REMIND_OWN, keepNext, ownTime, type KeepAction, type KeepStep } from '../lib/keep';
 import { canShareBackup, sendBackup } from '../lib/backupShare';
 import { nudgeClosed } from '../lib/backupNudge';
-import { Bi } from './Bi';
+import { Bi, HelpText } from './Bi';
 import { NlPair } from './NlPair';
 import { Character } from './Characters';
 import { AlertIcon, CheckIcon, ChevronIcon, CloseIcon } from './Icons';
@@ -347,10 +347,12 @@ export function BackupCard({ progress, lang, onRestore }: {
           the app is open to all (OPEN_TO_ALL): then no phone needs a code. */}
       {!OPEN_TO_ALL && <p className="keep-hint keep-hint-code"><Bi text={ui('backupNewPhone', lang)} /></p>}
       {/* What the file holds, like the lines of a waybill. */}
-      <dl className="waybill-lines" lang="nl">
-        <div><dt>Lessen</dt><dd>{lessons}</dd></div>
-        <div><dt>{rules ? 'Regels' : 'Woorden'}</dt><dd>{words}</dd></div>
-        <div><dt>Record</dt><dd>{bestStreak(progress)}</dd></div>
+      {/* Each line in Dutch and, small under it, the help language (the UX round, 19 December 2026:
+          "LESSEN / WOORDEN / RECORD" in Dutch only, and "Record" a word few know: now "Langste reeks"). */}
+      <dl className="waybill-lines">
+        <div><dt><WaybillLabel nl="Lessen" text={ui('settingsLessons', lang)} /></dt><dd>{lessons}</dd></div>
+        <div><dt>{rules ? <WaybillLabel nl="Regels" text={ui('waybillRules', lang)} /> : <WaybillLabel nl="Woorden" text={ui('toetsPartWords', lang)} />}</dt><dd>{words}</dd></div>
+        <div><dt><WaybillLabel nl="Langste reeks" text={ui('waybillStreak', lang)} /></dt><dd>{bestStreak(progress)}</dd></div>
       </dl>
       {found && fewer ? (
         <div className="waybill-ask waybill-fewer" role="alertdialog" aria-label={said(ui('backupFewer', lang))} ref={ask} tabIndex={-1}>
@@ -642,4 +644,10 @@ export function KeepFlow({ lang, onDone, start, head }: {
       <div className={`player-body milestone keep3-page keep3-step-${step}`}>{body}</div>
     </div>
   );
+}
+
+/** A line of the waybill: the Dutch word, and small under it the help language (English without one; nothing more in the work-rules track). */
+function WaybillLabel({ nl, text }: { nl: string; text: Bilingual }) {
+  const second = dutchUi(text.lang) ? undefined : text.lang ? (text.help ? <HelpText text={text.help} lang={text.lang} className="waybill-help" /> : undefined) : <span className="waybill-help" lang="en">{text.en}</span>;
+  return <><span lang="nl">{nl}</span>{second}</>;
 }

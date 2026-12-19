@@ -57,7 +57,7 @@ loonstrook" in Werkregels, en andersom (`src/content/trackTwins.ts`).
 
 ## Werkregels
 
-Voor wie al Nederlands spreekt (kies bovenaan de lijst met talen "Nederlands", en dan "Een beetje"
+Voor wie al Nederlands spreekt (kies bij de start "Ik spreek al wat Nederlands", en dan "Een beetje"
 of "Goed"). Er is een briefje in het Nederlands:
 [vloertaal.nl/briefje/nl](https://vloertaal.nl/briefje/nl/). Hetzelfde ritme,
 zonder toets. De begeleiderskaart werkt ook daar, met de onderwerpen en lessen van Werkregels.

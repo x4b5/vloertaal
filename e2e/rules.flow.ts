@@ -3,7 +3,7 @@ import { tapUntilChanged } from './helpers';
 
 test('the work-rules track (Werkregels), from the first start to its first question', async ({ page }) => {
   await page.goto('/');
-  // The test phone is Dutch: the language list at once, "Nederlands" on top; then "Hoe goed spreek
+  // The test phone is Dutch: the language list at once, "Ik spreek al wat Nederlands" under it; then "Hoe goed spreek
   // je Nederlands?": "Een beetje" (the second card) opens Werkregels.
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn-dutch'));
   await tapUntilChanged(page, page.locator('.dutch-level .max3-card').nth(1));
@@ -25,19 +25,19 @@ test('the work-rules track (Werkregels), from the first start to its first quest
   // A story, a rule card: Verder, until the first question (options to pick from).
   const question = page.locator('.player-body > .ex-slide .choice').first();
   for (let guard = 0; guard < 12 && !(await question.isVisible()); guard++) {
-    await tapUntilChanged(page, page.locator('.player-foot .btn-go:not([disabled])'));
+    await tapUntilChanged(page, page.locator('.player-foot .btn-go:not([disabled]):not([aria-disabled="true"])'));
   }
   await expect(question).toBeVisible();
   // Its kind's label is Dutch (the track reads in Dutch only).
   await expect(page.locator('.player-body > .ex-slide')).toContainText(/\?/);
 });
 
-test('"Nederlands", then "Nog niet": back to the languages, to choose one for the explanation', async ({ page }) => {
+test('"Ik spreek al wat Nederlands", then "Nog niet": back to the languages, to choose one for the explanation', async ({ page }) => {
   await page.goto('/');
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn-dutch'));
   await expect(page.locator('.dutch-level .onboarding-title')).toHaveText('Hoe goed spreek je Nederlands?');
   await tapUntilChanged(page, page.locator('.dutch-level .max3-card').first());
-  // The list again, without "Nederlands"; nothing was chosen yet.
+  // The list again, without the card; nothing was chosen yet.
   await expect(page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' })).toBeVisible();
   await expect(page.locator('.lang-btn-dutch')).toHaveCount(0);
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));

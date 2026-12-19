@@ -22,13 +22,14 @@ describe('the first-run language list in its own scroll box', () => {
     expect(m.indexOf('lang-btn-missing')).toBeGreaterThan(m.indexOf('>English<'));
   });
 
-  it('"Nederlands" is the first row inside the box (C2, 19 December 2026)', () => {
+  it('"Ik spreek al wat Nederlands" is under the box, not in it (the owner, 19 December 2026)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
     const dutch = m.indexOf('lang-btn-dutch');
-    expect(dutch).toBeGreaterThan(m.indexOf('lang-box'));
-    expect(dutch).toBeLessThan(m.indexOf('>Arabic<'));
-    expect(m).not.toContain('onb-nl-dock');
+    // "Nederlands" on top of the help languages was confusing: a card of its own after the box.
+    expect(dutch).toBeGreaterThan(m.indexOf('lang-btn-missing'));
+    expect(m.indexOf('onb-nl-dock')).toBeGreaterThan(m.indexOf('lang-box'));
+    expect(m).not.toContain('>Nederlands<');
   });
 
   it('Settings keeps its own compact cards, without the box', () => {

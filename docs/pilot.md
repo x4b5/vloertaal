@@ -48,10 +48,12 @@ nummer, geen naam.
    nodig hebben) → „Lees je makkelijk in je eigen taal?” (alleen als de telefoon die taal kan
    voorlezen) → waar werk je → Nederland of België →
    „Wat je leert, staat alleen op deze telefoon” → les 1** („Say hello”, unit „Eerste werkdag”).
-   Wie al Nederlands spreekt, kiest bovenaan de lijst „Nederlands”. Dan vraagt de app „Hoe goed
-   spreek je Nederlands?”: „Een beetje” of „Goed” opent het spoor Werkregels (daar komt ook „Goed
-   om te weten”), „Nog niet” gaat terug naar de talen. Bijgewerkt 19 december 2026: de vraag naar
-   de kleur bestaat niet meer.
+   Wie al Nederlands spreekt, kiest „Ik spreek al wat Nederlands”. Die keuze staat op het eerste
+   scherm als de telefoon in de eigen taal staat („Polski? Tak / Ik spreek al wat Nederlands /
+   Inny język”). Staat de telefoon op een andere taal, dan staat die kaart onder de lijst met talen. Dan
+   vraagt de app „Hoe goed spreek je Nederlands?”: „Een beetje” of „Goed” opent het spoor
+   Werkregels (daar komt ook „Goed om te weten”), „Nog niet” gaat terug. Bijgewerkt 19 december
+   2026: de vraag naar de kleur bestaat niet meer.
 4. De coach vult het waarneemformulier in.
 5. **Helpen pas als iemand vastzit:** ongeveer een minuut niets doen, of zelf om hulp vragen. Help
    dan met één kleine aanwijzing („kijk onderaan”), niet door het over te nemen. Noteer altijd
@@ -74,7 +76,11 @@ en wat hij wel en niet zegt: [toets.md](toets.md).
   over; de toets kan dan nog via **Instellingen → Lessen → Wat ken je al?**.
 - **Eind, na 4 weken.** De app biedt de toets opnieuw aan na 28 dagen of na 3 afgeronde
   onderwerpen, wat het eerst komt. Dit is een andere versie (B) met andere vragen van dezelfde
-  moeilijkheid, dus de leerling herkent niets. De eindtoets kan ook altijd via Instellingen.
+  moeilijkheid, dus de leerling herkent niets. Tussen instap en eind start Instellingen geen toets
+  (daar staat dan „De volgende toets komt later”), zodat niemand de eindtoets al op dag 2 doet.
+  Is de eindtoets aan de beurt, dan kan hij ook via Instellingen.
+- **Stoppen vraagt eerst.** ✕ of de terugknop tijdens de toets opent „Pauze”: verder gaan of de
+  toets stoppen. Stoppen bewaart geen antwoorden.
 - **Samen kijken.** De begeleider kijkt na de eindtoets samen met de leerling naar het
   uitslagscherm: per onderdeel "Jij toen" en "Jij nu" naast elkaar, en de eigen stem van toen en nu
   om te beluisteren. Dezelfde uitslag staat later onder **Instellingen → Lessen → Wat ken je al?**
@@ -89,18 +95,22 @@ en wat hij wel en niet zegt: [toets.md](toets.md).
 Eén regel per leerling. Vul in met **ja / met hulp / nee**, en schrijf in de laatste kolom kort
 wat er gebeurde.
 
-| Nr | Hulptaal | Telefoon (merk, type) | Kiest zelf een taal | Kiest land en sector | Vindt de luidspreker | Maakt les 1 af | Waar liep het vast? (scherm, wat gebeurde er) |
-|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | |
-| 2 | | | | | | | |
-| 3 | | | | | | | |
-| 4 | | | | | | | |
-| 5 | | | | | | | |
-| 6 | | | | | | | |
-| 7 | | | | | | | |
-| 8 | | | | | | | |
-| 9 | | | | | | | |
-| 10 | | | | | | | |
+| Nr | Hulptaal | Telefoon (merk, type) | Kiest zelf een taal | Kiest land en sector | Vindt de luidspreker | Maakt les 1 af | Herinnering gezet | Waar liep het vast? (scherm, wat gebeurde er) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | | | | | | | | |
+| 2 | | | | | | | | |
+| 3 | | | | | | | | |
+| 4 | | | | | | | | |
+| 5 | | | | | | | | |
+| 6 | | | | | | | | |
+| 7 | | | | | | | | |
+| 8 | | | | | | | | |
+| 9 | | | | | | | | |
+| 10 | | | | | | | | |
+
+„Herinnering gezet” (na les 1): lukt het de leerling om de herinnering in de agenda van de telefoon
+op te slaan en daarna terug te komen in de app? Op Android opent daarvoor Google Agenda in een nieuw
+tabblad. Dit kon de UX-ronde van 19 december 2026 niet op een echte telefoon testen.
 
 **Let ook op (noteer onder de tabel):**
 
@@ -109,6 +119,11 @@ wat er gebeurde.
 - Waar twijfelt iemand lang? Op welke knop wordt verkeerd getikt?
 - Zegt iemand hardop iets over de vertaling („dat is raar”, „dat woord kennen wij niet”)?
 - Hoe lang duurt les 1? Schrijf de begintijd en eindtijd op.
+- Staat de letter op de telefoon heel groot (instelling van de telefoon)? Kijk dan of bovenaan in de
+  les de balk, „3 op rij” en het kruisje ✕ goed te zien zijn. Noteer merk en type als het niet
+  goed gaat.
+- Lijkt een kaart al gekozen voordat de leerling erop tikte (een donkere rand op de plek waar net
+  getikt werd, op het volgende scherm)?
 
 ## Vragen voor dag 7
 

@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'As tuas respostas desta lição não ficam guardadas.',
     keepGoing: 'Continuar',
     stopLesson: 'Parar a lição',
+    stopToets: 'Parar o teste', // nieuw, nalezen
+    toetsQuitHint: 'As tuas respostas neste teste não ficam guardadas.', // nieuw, nalezen
     fullVersion: 'Versão completa',
     unlockFull: 'Desbloquear a versão completa',
     unlockHint: 'Com o código, abrem-se todas as lições. O código é grátis. Ainda não tens código? Pede ao teu professor ou orientador, ou envia-nos um e-mail:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Comunicar algo', // nieuw, nalezen
     reportAsk: 'Viste um erro? Envia-nos um e-mail. Podes escrever na tua língua. O sítio da lição já está incluído.', // nieuw, nalezen
     reportWrite: 'Escrever um e-mail', // nieuw, nalezen
+    reportSwitchOn: 'O botão Comunicar está ligado nas lições. Toca para o desligar', // nieuw, nalezen
+    reportSwitchOff: 'O botão Comunicar está desligado. Toca para o ligar', // nieuw, nalezen
     quitKept: 'O teu progresso fica guardado. Podes continuar mais tarde.',
     bestAnswer: 'Melhor resposta',
     inReview: 'em revisão',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'Prefiro não dizer',
     langGuessYes: 'Sim',
     langGuessOther: 'Outra língua',
+    langGuessDutch: 'Já falo um pouco de neerlandês', // nieuw, nalezen
     settingsLangMe: 'Língua e eu',
     settingsLessons: 'Lições',
+    waybillRules: 'Regras', // nieuw, nalezen
+    waybillStreak: 'Sequência mais longa', // nieuw, nalezen
     settingsPhone: 'Este telemóvel',
     settingOn: 'Ligado',
     settingOff: 'Desligado',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'Tu agora', // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: 'Pratica um pouco todos os dias. Assim aprendes cada vez mais.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: 'Fazer o teste', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'O próximo teste vem mais tarde. Vais vê-lo então na tua página inicial.', // nieuw, nalezen
     toetsIdk: 'Não sei', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'Mais do que antes', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'Mais ou menos igual', // nieuw, nalezen // nagelezen AI 28 nov

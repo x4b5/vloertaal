@@ -42,7 +42,7 @@ De hulptaal bepaalt de cursus. Deze tabel is het antwoord van de app zelf: één
 
 |  | **Taal** | **Werkregels** | **Taal met "Eén app" aan** |
 | --- | --- | --- | --- |
-| Kiest bij de start | een hulptaal (of alleen Engels) | "Nederlands" (bovenaan), daarna "Een beetje" of "Goed" | een hulptaal, op een telefoon met ?nieuw=1 |
+| Kiest bij de start | een hulptaal (of alleen Engels) | "Ik spreek al wat Nederlands" (gokpagina of onder de lijst), daarna "Een beetje" of "Goed" | een hulptaal, op een telefoon met ?nieuw=1 |
 | Welke cursus (lespad, onderwerpen, voortgang) | Taal | Werkregels | Taal |
 | Leert Nederlands: woorden, zinnen, gesprekjes, met spreken, tempo en "Oefen samen" | ja | nee | ja |
 | De cursus is de werkregels: verhalen, regelkaarten, "wat doe je?" | nee | ja | nee |
@@ -132,7 +132,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 ### De start, één vraag per pagina
 
-1. Kies je taal. "Nederlands" staat bovenaan: daarna "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug naar de talen.
+1. Kies je taal. Een telefoon in een hulptaal vraagt eerst "Polski?": Ja, "Ik spreek al wat Nederlands" of Andere taal. Onder de lijst staat de kaart "Ik spreek al wat Nederlands". Beide gaan naar "Hoe goed spreek je Nederlands?". "Een beetje" of "Goed" opent Werkregels, "Nog niet" gaat terug.
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
 3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen).
 4. De code. Staat uit zolang alles open is voor iedereen.
@@ -162,7 +162,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Uitslag** | Hoeveel goed, nieuwe woorden, de volgende les, en hooguit één vraag of aanbod. | Na elke les. |
 | **Oefen samen** | De gesprekjes van de les, met z'n tweeën op één telefoon. | De uitslag. |
 | **Certificaat behaald** | Het onderwerp is af. | Na de uitslag van de laatste les van een onderwerp. |
-| **Certificaat** | Het certificaat van één onderwerp, om te laten zien of te delen. | Certificaat behaald, of Instellingen. |
+| **Certificaat** | Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder. | Certificaat behaald, of Instellingen. |
 | **Spiekkaartje** | De vijf handigste zinnen van een onderwerp. | Certificaat behaald. |
 | **Voor je collega** | Een kaart om aan een collega te laten zien. | Het eerste certificaat, of Hulp. |
 | **Dagen op rij** | De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". | Na de eerste les van de dag. |
@@ -185,9 +185,9 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | Scherm | Wat er staat | Hoe je er komt |
 | --- | --- | --- |
 | **Wat ken je al? (het aanbod)** | Doe de toets, of later. | De regel onder de volgende les op Route. |
-| **Wat ken je al? (de toets)** | Ongeveer tien minuten. | Het aanbod, of Instellingen. |
+| **Wat ken je al? (de toets)** | Ongeveer tien minuten. ✕ of terug opent eerst Pauze. | Het aanbod, of Instellingen. |
 | **Uitslag van de toets** | Drie balken, voor en na. | Na de toets. |
-| **De toets in Instellingen** | De uitslagen terugzien, of de toets doen. | Instellingen. |
+| **De toets in Instellingen** | De uitslagen terugzien, of de toets doen. Tussen de eerste en de tweede toets: geen knop, de tweede komt later op de startpagina. | Instellingen. |
 
 ### Instellingen en over
 

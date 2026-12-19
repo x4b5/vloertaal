@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'Răspunsurile din această lecție nu se salvează.',
     keepGoing: 'Continuă',
     stopLesson: 'Oprește lecția',
+    stopToets: 'Oprește testul', // nieuw, nalezen
+    toetsQuitHint: 'Răspunsurile tale din acest test nu se salvează.', // nieuw, nalezen
     fullVersion: 'Versiunea completă',
     unlockFull: 'Deblochează versiunea completă',
     unlockHint: 'Cu codul se deschid toate lecțiile. Codul este gratuit. Nu ai încă un cod? Întreabă-ți profesorul sau coach-ul, sau scrie-ne:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Raportează ceva', // nieuw, nalezen
     reportAsk: 'Ai văzut o greșeală? Trimite-ne un e-mail. Poți scrie în limba ta. Locul din lecție este deja inclus.', // nieuw, nalezen
     reportWrite: 'Scrie un e-mail', // nieuw, nalezen
+    reportSwitchOn: 'Butonul Raportează este pornit în lecții. Atinge ca să-l oprești', // nieuw, nalezen
+    reportSwitchOff: 'Butonul Raportează este oprit. Atinge ca să-l pornești', // nieuw, nalezen
     quitKept: 'Progresul tău rămâne salvat. Poți continua mai târziu.',
     bestAnswer: 'Cel mai bun răspuns',
     inReview: 'în verificare',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'Prefer să nu spun',
     langGuessYes: 'Da',
     langGuessOther: 'Altă limbă',
+    langGuessDutch: 'Vorbesc deja puțină olandeză', // nieuw, nalezen
     settingsLangMe: 'Limba și profilul tău',
     settingsLessons: 'Lecții',
+    waybillRules: 'Reguli', // nieuw, nalezen
+    waybillStreak: 'Cea mai lungă serie', // nieuw, nalezen
     settingsPhone: 'Acest telefon',
     settingOn: 'Pornit',
     settingOff: 'Oprit',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'Tu acum', // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: 'Exersează puțin în fiecare zi. Așa înveți tot mai mult.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: 'Fă testul', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'Următorul test vine mai târziu. Îl vei vedea atunci pe pagina ta de start.', // nieuw, nalezen
     toetsIdk: 'Nu știu', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'Mai mult decât atunci', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'Cam la fel', // nieuw, nalezen // nagelezen AI 28 nov

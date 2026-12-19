@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'Bu dersteki cevapların kaydedilmez.',
     keepGoing: 'Devam et',
     stopLesson: 'Dersi bırak',
+    stopToets: 'Testi durdur', // nieuw, nalezen
+    toetsQuitHint: 'Bu testteki cevapların kaydedilmez.', // nieuw, nalezen
     fullVersion: 'Tam sürüm',
     unlockFull: 'Tam sürümü aç',
     unlockHint: 'Kodla tüm dersler açılır. Kod ücretsiz. Henüz kodun yok mu? Öğretmenine ya da koçuna sor veya bize e-posta gönder:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Bir şey bildir', // nieuw, nalezen
     reportAsk: 'Bir hata mı gördün? Bize e-posta gönder. Kendi dilinde yazabilirsin. Dersteki yerin zaten içinde yazılı.', // nieuw, nalezen
     reportWrite: 'E-posta yaz', // nieuw, nalezen
+    reportSwitchOn: 'Bildir düğmesi derslerde açık. Kapatmak için dokun', // nieuw, nalezen
+    reportSwitchOff: 'Bildir düğmesi kapalı. Açmak için dokun', // nieuw, nalezen
     quitKept: 'İlerlemen kaydedilir. Sonra devam edebilirsin.',
     bestAnswer: 'En iyi cevap',
     inReview: 'kontrol ediliyor',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'Söylemek istemiyorum',
     langGuessYes: 'Evet',
     langGuessOther: 'Başka dil',
+    langGuessDutch: 'Biraz Hollandaca konuşuyorum', // nieuw, nalezen
     settingsLangMe: 'Dil ve ben',
     settingsLessons: 'Dersler',
+    waybillRules: 'Kurallar', // nieuw, nalezen
+    waybillStreak: 'En uzun seri', // nieuw, nalezen
     settingsPhone: 'Bu telefon',
     settingOn: 'Açık',
     settingOff: 'Kapalı',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'Şimdiki sen', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     toetsKeepGoing: 'Her gün biraz çalış. Böylece gittikçe daha çok öğrenirsin.', // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: 'Testi yap', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'Sonraki test daha sonra gelecek. O zaman onu ana sayfanda göreceksin.', // nieuw, nalezen
     toetsIdk: 'Bilmiyorum', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'Öncekinden fazla', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'Aşağı yukarı aynı', // nieuw, nalezen // nagelezen AI 28 nov

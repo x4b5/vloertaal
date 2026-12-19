@@ -1,6 +1,6 @@
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
-import { beforeAll, beforeEach, describe, expect, it } from 'vitest';
+import { beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { SpeedSlider } from '../src/components/SpeedSlider';
 import { BuildExercise } from '../src/components/Exercises';
@@ -75,7 +75,17 @@ describe('the slider on the tip\'s "Zeg het zo" page', () => {
 
 describe('the slider under "Zo zeg je het" (Werkregels)', () => {
   const step = rulesUnits.flatMap((u) => u.lessons).flatMap((l) => l.steps).find((s) => s.kind === 'model')!;
-  const out = renderToStaticMarkup(createElement(ModelLine as never, { ex: { kind: 'model', step }, onAnswer: () => {} } as never));
+  const draw = () => renderToStaticMarkup(createElement(ModelLine as never, { ex: { kind: 'model', step }, onAnswer: () => {} } as never));
+  // A phone with a Dutch voice (no recording of the line here).
+  const synth = { getVoices: () => [{ lang: 'nl-NL', name: 'Xander', voiceURI: 'nl-xander' }], speak() {}, cancel() {}, addEventListener() {}, removeEventListener() {} };
+  vi.stubGlobal('window', { speechSynthesis: synth });
+  const out = draw();
+  vi.unstubAllGlobals();
+
+  // The UX round, 19 December 2026: a slider beside a speaker that is not there did nothing.
+  it('is not there when nothing can say the sentence', () => {
+    expect(draw()).not.toContain('klank-speed');
+  });
 
   it('is there, between the sentence and "Zeg het hardop"', () => {
     const bubble = out.indexOf('tip-bubble');

@@ -86,6 +86,8 @@ const lang: HelpLanguageSource = {
     quitHint: "Jawaabahaaga casharkan lama kaydinayo.", // nieuw, nalezen // nagelezen AI 28 nov
     keepGoing: "Sii wad", // nieuw, nalezen // nagelezen AI 28 nov
     stopLesson: "Jooji casharka", // nieuw, nalezen // nagelezen AI 28 nov
+    stopToets: "Jooji tijaabada", // nieuw, nalezen
+    toetsQuitHint: "Jawaabahaaga tijaabadan lama kaydinayo.", // nieuw, nalezen
     fullVersion: "Nooca buuxa", // nieuw, nalezen // nagelezen AI 28 nov
     unlockFull: "Fur nooca buuxa", // nieuw, nalezen // nagelezen AI 28 nov
     unlockHint: "Koodhka ayaa furaya dhammaan casharrada. Koodhku waa bilaash. Weli koodh ma haysatid? Weydii macallinkaaga ama la-taliyahaaga, ama noo soo dir e-mail:", // nieuw, nalezen // nagelezen AI 28 nov
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'Wax soo sheeg', // nieuw, nalezen
     reportAsk: 'Khalad ma aragtay? Noo soo dir iimayl. Waxaad ku qori kartaa luqaddaada. Meesha aad casharka ka joogto horey ayay ugu qoran tahay.', // nieuw, nalezen
     reportWrite: 'Qor iimayl', // nieuw, nalezen
+    reportSwitchOn: 'Badhanka Soo sheeg wuu shidan yahay casharrada. Taabo si aad u demiso', // nieuw, nalezen
+    reportSwitchOff: 'Badhanka Soo sheeg wuu dansan yahay. Taabo si aad u shido', // nieuw, nalezen
     quitKept: "Horumarkaaga waa la kaydiyay. Hadhow waad sii wadi kartaa.", // nieuw, nalezen // nagelezen AI 28 nov
     bestAnswer: "Jawaabta ugu fiican", // nieuw, nalezen // nagelezen AI 28 nov
     inReview: "waa la eegayaa", // nieuw, nalezen // nagelezen AI 28 nov
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: "Ma doonayo inaan sheego", // nieuw, nalezen // nagelezen AI 28 nov
     langGuessYes: "Haa", // nieuw, nalezen // nagelezen AI 28 nov
     langGuessOther: "Luqad kale", // nieuw, nalezen // nagelezen AI 28 nov
+    langGuessDutch: 'Waxaan ku hadlaa xoogaa Af-Holandiis ah', // nieuw, nalezen
     settingsLangMe: "Luqadda iyo aniga", // nieuw, nalezen // nagelezen AI 28 nov
     settingsLessons: "Casharrada", // nieuw, nalezen // nagelezen AI 28 nov
+    waybillRules: 'Xeerar', // nieuw, nalezen
+    waybillStreak: 'Taxanaha ugu dheer', // nieuw, nalezen
     settingsPhone: "Taleefankan", // nieuw, nalezen // nagelezen AI 28 nov
     settingOn: "Shidan", // nieuw, nalezen // nagelezen AI 28 nov
     settingOff: "Demsan", // nieuw, nalezen // nagelezen AI 15 dec
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: "Adiga hadda", // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: "Wax yar ku celceli maalin kasta. Markaas wax badan oo kale ayaad baranaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: "Samee tijaabada", // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: "Tijaabada xigta way iman doontaa hadhow. Markaas waxaad ku arki doontaa boggaaga hore.", // nieuw, nalezen
     toetsIdk: "Ma aqaan", // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: "Ka badan markii hore", // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: "Qiyaastii isku mid", // nieuw, nalezen // nagelezen AI 28 nov

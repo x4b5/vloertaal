@@ -37,12 +37,11 @@ describe('choice screens: a named group, the choice read out', () => {
     expect(set.match(/aria-pressed="true"/g)).toHaveLength(1);
   });
 
-  it('"Nederlands" on top of the list: its name in Dutch, the line under it is decoration (C2, 19 December 2026)', () => {
+  it('"Ik spreek al wat Nederlands" under the list: its words in Dutch, the bars are decoration (19 December 2026)', () => {
     setRulesTrack(true);
     const m = html(createElement(Onboarding, { onDone: () => {}, guess: null }));
-    // The line under it is a border (CSS): nothing for a screen reader.
     expect(m).not.toContain('lang-sep');
-    expect(m).toMatch(/<button type="button" class="lang-btn lang-btn-dutch">[\s\S]*?<span class="lang-native" lang="nl">Nederlands<\/span>/);
+    expect(m).toMatch(/<button type="button" class="lang-btn lang-btn-dutch"><span class="lang-mark" aria-hidden="true">[\s\S]*?<span class="lang-native" lang="nl">Ik spreek al wat Nederlands<\/span>/);
   });
 
   it('settings pages: on/off, text size and theme are radio groups named by the page question', () => {

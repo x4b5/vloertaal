@@ -49,19 +49,19 @@ describe('the first-run language guess', () => {
     expect(dutchFirst([])).toBe(false);
     expect(dutchFirst(undefined)).toBe(false);
   });
-  it('a phone set to Dutch: the list at once, "Nederlands" on top, as on every other phone', () => {
+  it('a phone set to Dutch: the list at once, "Ik spreek al wat Nederlands" under it, as on every other phone', () => {
     const page = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: 'pl', dutch: true, rulesTop: false }));
-    // "Nederlands" is the first row of the list (the owner, 19 December 2026, C2).
+    // "Ik spreek al wat Nederlands" under the list (the owner, 19 December 2026).
     expect(page).toContain('lang-btn-dutch');
     // Every language in the list, in its own script; no guess page in between.
     expect(page).toContain('Polski');
     expect(page).toContain('العربية');
-    expect(page.indexOf('lang-btn-dutch')).toBeLessThan(page.indexOf('Polski'));
+    expect(page.indexOf('lang-btn-dutch')).toBeGreaterThan(page.indexOf('Polski'));
     // The first page: no back arrow.
     expect(page).not.toContain('chrome-back');
     // Without Dutch first the same list.
     const plain = renderToStaticMarkup(createElement(Onboarding, { onDone: () => {}, guess: null, dutch: false, rulesTop: false }));
-    expect(plain.indexOf('lang-btn-dutch')).toBeLessThan(plain.indexOf('Polski'));
+    expect(plain.indexOf('lang-btn-dutch')).toBeGreaterThan(plain.indexOf('Polski'));
   });
   it('the link vloertaal.nl/?taal=nl asked for Werkregels: straight to "Hoe goed spreek je Nederlands?"', () => {
     expect(askedRules('?taal=nl')).toBe(true);
@@ -88,7 +88,7 @@ describe('the first-run language guess', () => {
       const m = languageMeta.find((x) => x.code === l.code)!;
       expect({ name: m.name, nativeName: m.nativeName, dir: m.dir, reviewed: m.reviewed, gendered: m.gendered }, l.code)
         .toEqual({ name: l.name, nativeName: l.nativeName, dir: l.dir, reviewed: l.reviewed, gendered: GENDERED_LANGS.includes(l.code) });
-      expect(m.ui, l.code).toEqual({ chooseLanguage: l.ui.chooseLanguage, langGuessYes: l.ui.langGuessYes, langGuessOther: l.ui.langGuessOther, appTagline: l.ui.appTagline, loadFailed: l.ui.loadFailed, retry: l.ui.retry, routeTitle: l.ui.routeTitle, routeLearn: l.ui.routeLearn, routeRules: l.ui.routeRules });
+      expect(m.ui, l.code).toEqual({ chooseLanguage: l.ui.chooseLanguage, langGuessYes: l.ui.langGuessYes, langGuessOther: l.ui.langGuessOther, langGuessDutch: l.ui.langGuessDutch, appTagline: l.ui.appTagline, loadFailed: l.ui.loadFailed, retry: l.ui.retry, routeTitle: l.ui.routeTitle, routeLearn: l.ui.routeLearn, routeRules: l.ui.routeRules });
     }
   });
   it('the route page asks a question in every language ("Wat wil je leren?", not "leerroute")', () => {

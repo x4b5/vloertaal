@@ -20,7 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-19',
     items: [
       'Werk je via een uitzendbureau? Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft. Dat staat nu in de tip over uitzendwerk en in Werkregels.',
-      'Bij de start staat "Nederlands" nu bovenaan de lijst met talen. Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
+      'Spreek je al wat Nederlands? Kies bij de start "Ik spreek al wat Nederlands" (onder de lijst met talen). Daarna vraagt de app hoe goed je Nederlands spreekt. "Een beetje" of "Goed" opent Werkregels. "Nog niet" brengt je terug naar de talen: voor de taalcursus kies je een taal voor de uitleg.',
       'Na twee lessen van het eerste onderwerp zie je ook je eigen werk, zoals Zorg of Bouw. Je kunt daar meteen mee beginnen.',
       'In België hoef je lessen die nog over Nederland gaan niet eerst te doen. De les erna gaat open, en het onderwerp is klaar zonder die lessen.',
       'De vraag "Lees je makkelijk in je eigen taal?" komt alleen nog als je telefoon je taal kan voorlezen.',
@@ -29,6 +29,9 @@ export const UPDATES: Update[] = [
       'De Belgische les over je loon zegt nu ook: ben je arbeider, dan rekent de RSZ met 108 procent van je brutoloon.',
       'Op het briefje voor je leerling staat nu een lijn voor jouw naam en nummer: "Vragen? Vraag je begeleider".',
       'Het woord dat oplicht als een zin wordt uitgesproken, loopt niet meer voor op de stem.',
+      'Tik je tijdens de toets "Wat ken je al?" op ✕ of terug? Dan vraagt de app eerst of je wilt stoppen. Na de eerste toets komt de tweede vanzelf op je startpagina, als het tijd is.',
+      'Staat je telefoon in je eigen taal? Dan staat bij de start ook "Ik spreek al wat Nederlands".',
+      'Tik je op de grijze knop "Verder" bij "Zeg het zo"? Dan hoor je de zin. Na een certificaat staat er een gele knop "Verder".',
     ],
   },
   {

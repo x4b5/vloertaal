@@ -114,7 +114,7 @@ ${unitSections(own)}
 <p>Kies je in de app bij de vraag waar je werkt voor ‘${esc(group.nl)}’ en dan ‘${esc(page.name)}’? Dan staat ${names} al vroeg in je lespad, meteen na de eerste basisonderwerpen. Ook ${esc(focus.map((f) => `‘${f}’`).join(' en '))} komen eerder aan de beurt. Alle andere onderwerpen blijven open: je kiest zelf.</p>
 <p>Leidinggevende of werkgever in ${esc(page.short)}? Stuur je nieuwe collega’s de link naar deze pagina, of naar de pagina in hun eigen taal (hieronder). Meer tips staan bij <a href="${COACH_PATH}">Voor begeleiders en werkgevers</a>.</p></section>
 ${rules.length ? `<section aria-labelledby="rules"><h2 id="rules">Werkregels voor ${esc(page.phrase)}</h2>
-<p>Spreek je al Nederlands? Kies dan in de app bovenaan “Nederlands”. Dan leer je de regels op het werk, ook voor ${esc(page.phrase)}:</p>
+<p>Spreek je al Nederlands? Kies dan in de app “Ik spreek al wat Nederlands”. Dan leer je de regels op het werk, ook voor ${esc(page.phrase)}:</p>
 ${rules.map((l) => `<h3>${esc(l.title)}</h3><p>${esc(l.goal)}</p><p class="remember">Onthoud: ${esc(l.remember)}</p>`).join('\n')}
 <p><a href="${RULES_PATH}">Alle werkregels</a></p></section>` : ''}
 <a class="cta" href="${appLink(own[0].id)}">Oefen ${names} in Vloertaal →</a>

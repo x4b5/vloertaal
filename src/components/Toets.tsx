@@ -7,7 +7,7 @@ import { breakable, wordSize } from '../lib/dutch';
 import type { Exercise } from '../lib/exercises';
 import type { Progress } from '../lib/progress';
 import {
-  answerMode, durfThenNow, growthOf, knownOf, resultOf, scoreOf, settingsMoment, speakSentence, toetsQuestions, TOETS_PARTS, versionOf,
+  answerMode, durfThenNow, endNotYet, growthOf, knownOf, resultOf, scoreOf, settingsMoment, speakSentence, toetsQuestions, TOETS_PARTS, versionOf,
   type ToetsAnswer, type ToetsDurf, type ToetsGrowth, type ToetsMoment, type ToetsPart, type ToetsQuestion, type ToetsTally,
 } from '../lib/toets';
 import { DURF_ANSWERS, TOETS_DURF, type DurfAnswer, type DurfItem } from '../content/toets';
@@ -24,6 +24,7 @@ import { HelpSay } from './HelpSay';
 import { ArrowIcon, BubblesIcon, ChevronIcon, CloseIcon, EarIcon, HourglassIcon, PictureIcon, SpeakerIcon } from './Icons';
 import { NlPair } from './NlPair';
 import { SpeakExercise } from './Speaking';
+import { PauseSheet } from './LessonPlayer';
 import { PlayName, SpeakButton } from './SpeakButton';
 import { useMoreBelow } from './useMoreBelow';
 import '../toets.css';
@@ -307,10 +308,12 @@ export interface ToetsOutcome { tally: ToetsTally; voice: Blob | null; durf: Toe
  * scripts/max3/count.cjs): an honest answer, never a wrong one. For the screenshot harness:
  * `startAt` opens at a question (past "Durf je dit?"), `durfAt` at a screen of "Durf je dit?".
  */
-export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, seed: fixedSeed }: {
+export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, seed: fixedSeed, backSignal = 0 }: {
   moment: ToetsMoment;
   lang?: HelpLanguage;
   onQuit: () => void;
+  /** The system Back button was pressed (counts up): it opens the pause sheet, or closes it. */
+  backSignal?: number;
   onDone: (r: ToetsOutcome) => void;
   startAt?: number;
   durfAt?: number;
@@ -333,6 +336,19 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
   const [spoken, setSpoken] = useState(false);
   const [rating, setRating] = useState(false);
   const total = firstQ + questions.length + 1;
+  // ✕ and Back first ask (the owner, 19 December 2026): the answers of up to ten minutes go with a stop.
+  const [askQuit, setAskQuit] = useState(false);
+  const closeRef = useRef<HTMLButtonElement>(null);
+  const hadSheet = useRef(false);
+  useEffect(() => {
+    if (hadSheet.current && !askQuit) closeRef.current?.focus({ preventScroll: true });
+    hadSheet.current = askQuit;
+  }, [askQuit]);
+  const firstBack = useRef(backSignal);
+  useEffect(() => {
+    if (backSignal === firstBack.current) return;
+    setAskQuit((open) => !open);
+  }, [backSignal]);
   const daring = step < firstQ;
   const speaking = index >= questions.length;
   const q = daring ? undefined : questions[index];
@@ -396,8 +412,8 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
 
   return (
     <div className={`player toets-player ${rtl ? 'player-rtl' : ''}`} dir={rtl ? 'rtl' : 'ltr'}>
-      <header className="player-top">
-        <button type="button" className="icon-btn lesson-close" onClick={() => { stopSpeech(); onQuit(); }} aria-label={said(ui('quitLesson', lang))} lang={saidLang(ui('quitLesson', lang))}>
+      <header className="player-top" inert={askQuit}>
+        <button type="button" ref={closeRef} className="icon-btn lesson-close" onClick={() => { stopSpeech(); setAskQuit(true); }} aria-haspopup="dialog" aria-label={said(ui('quitLesson', lang))} lang={saidLang(ui('quitLesson', lang))}>
           <CloseIcon size={28} />
         </button>
         <div className="bar-wrap">
@@ -418,7 +434,7 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
         </div>
         <h1 className="sr-only"><NlPair nlFirst nl="Wat ken je al?" text={ui('toetsTitle', lang)} /></h1>
       </header>
-      <div className="player-body">
+      <div className="player-body" inert={askQuit}>
         <div className="ex-slide" key={step} ref={slide}>
           {/* No label for the part ("Luisteren"): the question says it. The count stays. */}
           <div className="ex-tag">
@@ -446,7 +462,7 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
           )}
         </div>
       </div>
-      <footer className={`player-foot ${(speaking && spoken && !rating) || (!speaking && !daring && typed) ? '' : 'foot-empty'}`}>
+      <footer className={`player-foot ${(speaking && spoken && !rating) || (!speaking && !daring && typed) ? '' : 'foot-empty'}`} inert={askQuit}>
         <div className="foot-inner">
           <div className="foot-actions">
             {!speaking && !daring && typed && (
@@ -464,6 +480,7 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
           </div>
         </div>
       </footer>
+      {askQuit && <PauseSheet lang={lang} kept={false} toets onKeep={() => setAskQuit(false)} onStop={() => { stopSpeech(); onQuit(); }} />}
     </div>
   );
 }
@@ -697,13 +714,20 @@ export function ToetsPage({ progress, lang, onBack, onStart }: { progress: Progr
           <NlPair nlFirst nl="Ongeveer 10 minuten. Je krijgt geen cijfer." nlClass="toets-offer-text-nl" text={ui('toetsOffer', lang)} />
         </p>
       )}
-      {/* First the action, then the last result: [Doe de toets] is in view on every phone. */}
-      <button type="button" className="btn btn-go btn-primary toets-do" onClick={() => onStart(settingsMoment(progress, new Date()))}>
-        <span className="toets-btn-label">
-          <NlPair nlFirst nl="Doe de toets" nlClass="toets-btn-nl" text={ui('toetsStart', lang)} />
-        </span>
-        <span className="btn-block" aria-hidden><ChevronIcon size={26} /></span>
-      </button>
+      {/* First the action, then the last result: [Doe de toets] is in view on every phone. Between
+          the start and the end there is none: the end comes on the home when it is due (endNotYet). */}
+      {endNotYet(progress, new Date()) ? (
+        <p className="toets-offer-text toets-next-later">
+          <NlPair nlFirst nl="De volgende toets komt later. Je ziet hem dan op je startpagina." nlClass="toets-offer-text-nl" text={ui('toetsNextLater', lang)} />
+        </p>
+      ) : (
+        <button type="button" className="btn btn-go btn-primary toets-do" onClick={() => onStart(settingsMoment(progress, new Date()))}>
+          <span className="toets-btn-label">
+            <NlPair nlFirst nl="Doe de toets" nlClass="toets-btn-nl" text={ui('toetsStart', lang)} />
+          </span>
+          <span className="btn-block" aria-hidden><ChevronIcon size={26} /></span>
+        </button>
+      )}
       {now && (
         <>
           <p className="toets-date" lang="nl"><bdi dir="ltr">{now.day.split('-').reverse().join('-')}</bdi></p>

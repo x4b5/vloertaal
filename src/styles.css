@@ -373,7 +373,7 @@ h2 { font-size: 1.25rem; }
 }
 .btn:active:not(:disabled) { transform: translateY(1px); filter: brightness(0.96); }
 .btn-primary { background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
-.btn-primary:hover:not(:disabled) { background: var(--yellow-hover); }
+@media (hover: hover) { .btn-primary:hover:not(:disabled) { background: var(--yellow-hover); } }
 .btn-dark { background: var(--solid); color: var(--on-solid); border-color: var(--solid); }
 .btn:disabled, .btn[aria-disabled='true'] { background: var(--disabled-bg); color: var(--disabled-ink); border-color: var(--line); }
 /* The square end block ("Check ✓", "Continue ›"); the label stays centred in the button. */
@@ -406,7 +406,7 @@ h2 { font-size: 1.25rem; }
    When the grey is gone the class goes and the button is its normal self: the same yellow under it
    all along, so nothing flickers at that moment. `btn-filled`: Continue after its fill, without
    the fade-in of a new Continue starting again. The content stays above the cover. */
-.btn.btn-filling { overflow: hidden; isolation: isolate; pointer-events: none; cursor: default; animation: none; transition: none; background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
+.btn.btn-filling { overflow: hidden; isolation: isolate; cursor: default; animation: none; transition: none; background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
 .btn.btn-filled { animation: none; }
 .btn.btn-filling > :not(.go-fill) { z-index: 1; }
 .btn.btn-filling > :not(.go-fill):not(.btn-block) { position: relative; }
@@ -421,7 +421,7 @@ h2 { font-size: 1.25rem; }
   background: transparent; border: 2px solid var(--line);
   color: var(--muted); font-weight: 500;
 }
-.btn-ghost:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .btn-ghost:hover { border-color: var(--ink-3); } }
 .btn-ghost .bi-help { --help-size: 0.75em; }
 .danger { color: var(--wrong-ink); margin-top: 32px; }
 .icon-btn {
@@ -436,7 +436,7 @@ h2 { font-size: 1.25rem; }
 .screen-head h1 { margin: 0.2em 0; font-size: 1.5rem; font-weight: 600; }
 .screen-head h1 .bi-help { --help-size: 0.62em; font-weight: 400; }
 .screen-head .icon-btn { flex: none; margin-inline-start: -8px; width: 44px; height: 44px; }
-.screen-head .icon-btn:hover { background: var(--concrete-2); }
+@media (hover: hover) { .screen-head .icon-btn:hover { background: var(--concrete-2); } }
 /* Section headings inside a screen: plain, with the help language underneath. */
 .screen > h2 { margin: 32px 0 12px; font-size: 1.1rem; font-weight: 600; }
 .screen > h2 .bi-help { --help-size: 0.8em; font-weight: 400; }
@@ -456,7 +456,7 @@ h2 { font-size: 1.25rem; }
   min-height: 112px; padding: 14px; text-align: start; color: var(--ink);
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
-.lang-btn:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .lang-btn:hover { border-color: var(--ink-3); } }
 .lang-btn:active { transform: translateY(1px); }
 .lang-btn.picked { border-color: var(--edge-strong); background: color-mix(in srgb, var(--yellow) 16%, var(--card)); }
 .lang-names { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; min-width: 0; max-width: 100%; }
@@ -552,7 +552,7 @@ h2 { font-size: 1.25rem; }
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
 .phrase-banner .bi { flex: 1; min-width: 0; font-size: 0.95rem; line-height: 1.25; }
-.phrase-banner:hover { background: color-mix(in srgb, var(--card) 70%, var(--concrete-2)); }
+@media (hover: hover) { .phrase-banner:hover { background: color-mix(in srgb, var(--card) 70%, var(--concrete-2)); } }
 .entry-emoji { font-family: 'Apple Color Emoji', 'Noto Color Emoji', 'Segoe UI Emoji', sans-serif; font-size: 1.4rem; line-height: 1; }
 .phrase-banner > span:first-child { font-size: 1.6rem; }
 
@@ -592,7 +592,7 @@ h2 { font-size: 1.25rem; }
 .bay-title { font-size: 1.05rem; font-weight: 600; line-height: 1.25; }
 .bay-title .bi-help { font-weight: 400; }
 .bay-pic { flex: none; width: 48px; height: 48px; font-size: 38px; }
-.bay-done .bay-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .bay-done .bay-card:hover { border-color: var(--ink-3); } }
 .bay-goal { display: block; margin-top: 4px; font-size: 0.88rem; line-height: 1.35; font-weight: 400; color: var(--muted); }
 .bay-now .bay-goal { color: var(--on-yellow-soft); }
 .bay-again { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 500; color: var(--muted); }
@@ -602,7 +602,7 @@ h2 { font-size: 1.25rem; }
   background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); min-height: 160px;
   padding: 20px 18px 18px; overflow: hidden;
 }
-.bay-now .bay-card:hover { background: var(--yellow-hover); }
+@media (hover: hover) { .bay-now .bay-card:hover { background: var(--yellow-hover); } }
 .bay-now .bay-title { font-size: 1.45rem; font-weight: 600; line-height: 1.15; }
 .bay-now .bay-title .bi-help { color: var(--on-yellow-soft); --help-size: 0.68em; margin-top: 4px; }
 .bay-start {
@@ -613,7 +613,7 @@ h2 { font-size: 1.25rem; }
 .bay-start .icon { color: var(--yellow); }
 .bay-char { position: absolute; right: 4px; bottom: -6px; line-height: 0; pointer-events: none; }
 /* Open: a unit you may enter out of order (the first lesson of every unit). A quiet card with a small start. */
-.bay-open .bay-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .bay-open .bay-card:hover { border-color: var(--ink-3); } }
 .bay-open .bay-start { margin-top: 6px; min-height: 36px; padding: 4px 10px 4px 14px; font-size: 0.95rem; background: transparent; color: var(--ink); border: 2px solid var(--line); }
 .bay-open .bay-start .icon { color: var(--ink-3); }
 /* Locked: no card, just the title in muted ink and a small lock. */
@@ -625,7 +625,7 @@ h2 { font-size: 1.25rem; }
 /* Locked for the full version (Route.tsx TopicPage): a tap opens the unlock card, so a faint
    dashed edge says it can be tapped (a lesson waiting for the one before it has none). */
 .bay-full .bay-card { border-color: var(--line); border-style: dashed; cursor: pointer; }
-.bay-full .bay-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .bay-full .bay-card:hover { border-color: var(--ink-3); } }
 /* Tactile: lesson cards and Start press in. */
 .bay-card { transition: transform 0.12s var(--ease-out), background-color 0.12s, border-color 0.12s; }
 .bay-card:active:not(:disabled) { transform: translateY(1px); filter: brightness(0.97); }
@@ -662,7 +662,7 @@ h2 { font-size: 1.25rem; }
   display: inline-flex; align-items: center; border-radius: 999px;
   color: var(--ink); background: var(--tag-bg); text-decoration: none;
 }
-.player-top .lesson-report:hover { background: var(--concrete-2); }
+@media (hover: hover) { .player-top .lesson-report:hover { background: var(--concrete-2); } }
 /* "NL" (src/components/CoachNl.tsx): the coach's button at the far end, a full touch target. */
 .lesson-nl {
   flex: none; min-width: 44px; min-height: 44px; padding: 0 8px; border-radius: 12px; cursor: pointer;
@@ -967,10 +967,10 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   border: none; border-radius: 10px; background: var(--blue); color: var(--on-blue);
   width: 48px; height: 48px; font-size: 1.4rem;
 }
-.speak:hover { background: var(--blue-hover); }
+@media (hover: hover) { .speak:hover { background: var(--blue-hover); } }
 .speak-lg { width: 96px; height: 80px; font-size: 2.4rem; border-radius: 14px; }
 .speak-slow { background: var(--card); border: 3px solid var(--blue); color: var(--blue); }
-.speak-slow:hover { background: var(--card); }
+@media (hover: hover) { .speak-slow:hover { background: var(--card); } }
 .speak:active { transform: translateY(1px); filter: brightness(0.94); }
 
 /* "What does this mean?": a character says the Dutch word in a speech bubble (a paper label). */
@@ -1014,7 +1014,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   font-weight: 500; color: var(--ink);
   transition: background-color 0.12s, border-color 0.12s, color 0.12s, transform 0.12s var(--ease-out);
 }
-.choice:hover:not(:disabled, [aria-disabled='true']) { border-color: var(--edge-strong); }
+@media (hover: hover) { .choice:hover:not(:disabled, [aria-disabled='true']) { border-color: var(--edge-strong); } }
 .choice:active:not(:disabled, [aria-disabled='true']) { transform: translateY(1px); filter: brightness(0.97); }
 .choice[aria-disabled='true'] { cursor: default; }
 .choice-num {
@@ -1159,7 +1159,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   border: none; border-radius: 10px; background: var(--blue); color: var(--on-blue);
 }
 .speak-glyph .icon { width: 26px; height: 26px; }
-.speak-glyph:hover { background: var(--blue-hover); }
+@media (hover: hover) { .speak-glyph:hover { background: var(--blue-hover); } }
 .speak-glyph:active { transform: translateY(1px); filter: brightness(0.94); }
 .bubble-text { font-size: 1.15rem; font-weight: 600; color: var(--ink-strong); min-width: 0; }
 .bubble-text .bi-en {
@@ -1203,7 +1203,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   padding: 8px 16px; min-height: 48px; line-height: 1.2; font-weight: 500; font-size: 1.15rem; color: var(--ink-strong);
   background: var(--card); border: 2px solid var(--line); border-radius: 8px;
 }
-.tile:hover:not(:disabled) { border-color: var(--ink-3); }
+@media (hover: hover) { .tile:hover:not(:disabled) { border-color: var(--ink-3); } }
 .tile { transition: background-color 0.12s, border-color 0.12s, transform 0.12s var(--ease-out); }
 .tile:active:not(:disabled) { transform: translateY(1px); filter: brightness(0.97); }
 .type-input.type-right { border-color: var(--green); background: var(--green-bg); }
@@ -1572,9 +1572,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .onb-lang-list > .scroll-box { flex: 1 1 auto; }
 /* Room under the box for the arrow on its bottom edge. */
 .onb-lang-list > .scroll-box { margin-bottom: 24px; }
-/* "Nederlands" on top of the list (C2, 19 December 2026): it leads to a question, so a chevron
-   where a picked language has its check; a line under it sets it apart from the help languages. */
-.lang-box .lang-grid .lang-btn.lang-btn-dutch { border-bottom: 2px solid var(--line); }
+/* "Ik spreek al wat Nederlands" under the language box, not in it (the owner, 19 December 2026:
+   "Nederlands" on top of the help languages was confusing). One row on the whole width; it leads
+   to a question, so a chevron where a picked language has its check. */
+.onb-nl-dock .lang-btn-dutch { flex-direction: row; align-items: center; gap: 12px; width: 100%; min-height: 64px; padding: 10px 44px 10px 14px; padding-inline: 14px 44px; }
+.onb-nl-dock .lang-btn-dutch .level-bars { color: var(--ink); }
 /* A plain chevron (it leads on), not the yellow round check of a picked language. */
 .lang-btn-dutch .lang-go { background: none; padding: 0; color: var(--muted); top: 50%; translate: 0 -50%; }
 [dir='rtl'] .lang-btn-dutch .lang-go { transform: scaleX(-1); }
@@ -1641,7 +1643,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   min-height: 62px; padding: 8px 14px; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: transparent;
 }
 .lang-box.has-bar .lang-grid .lang-btn { padding-inline-end: 30px; }
-.lang-box .lang-grid .lang-btn:hover { background: color-mix(in srgb, var(--yellow) 12%, var(--card)); }
+@media (hover: hover) { .lang-box .lang-grid .lang-btn:hover { background: color-mix(in srgb, var(--yellow) 12%, var(--card)); } }
 .lang-box .lang-grid .lang-btn:active { transform: none; background: color-mix(in srgb, var(--yellow) 22%, var(--card)); }
 .lang-box .lang-grid .lang-btn:focus-visible { outline-offset: -3px; }
 /* "Is your language missing?": not a language, so the last row, under a dashed line. */
@@ -1965,7 +1967,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .sheet-actions .btn-primary .bi-help { color: var(--on-yellow-soft); }
 .sheet-stop { gap: 10px; background: var(--card); color: var(--ink); border: 2px solid var(--edge); }
 .sheet-stop-icon { color: var(--red); }
-.sheet-stop:hover { background: var(--red-bg); }
+@media (hover: hover) { .sheet-stop:hover { background: var(--red-bg); } }
 @media (min-width: 760px) {
   .sheet-backdrop { align-items: center; }
   .sheet { border-bottom: 3px solid var(--edge); border-radius: 14px; padding: 32px 24px 24px; box-shadow: 8px 8px 0 var(--label-shadow); }
@@ -1989,8 +1991,8 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .nav-tab-on { color: var(--ink); }
 .nav-tab-on .nav-icon { background: var(--yellow); color: var(--on-yellow); }
 .nav-tab-on .nav-label { font-weight: 600; }
-.nav-tab:hover:not(.nav-tab-on) { color: var(--ink); }
-.nav-tab:hover:not(.nav-tab-on) .nav-icon { background: var(--track); }
+@media (hover: hover) { .nav-tab:hover:not(.nav-tab-on) { color: var(--ink); } }
+@media (hover: hover) { .nav-tab:hover:not(.nav-tab-on) .nav-icon { background: var(--track); } }
 .nav-tab:focus-visible { outline-offset: -3px; }
 /* Four tabs on a small phone: keep "Instellingen" on one line. */
 @media (max-width: 400px) {
@@ -2008,7 +2010,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   padding: 14px; text-align: start; color: var(--ink);
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
-.hub-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .hub-card:hover { border-color: var(--ink-3); } }
 /* Hulp: the pages behind it as one list (Screens.tsx WordsHub). */
 .hub-links { list-style: none; margin: 0; padding: 0; }
 .hub-icon { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 8px; background: var(--red-bg); }
@@ -2103,7 +2105,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   padding: 18px; text-align: start; font: inherit; font-weight: 600; color: var(--on-yellow);
   background: var(--yellow); border: 2.5px solid var(--on-yellow); border-radius: 14px; cursor: pointer;
 }
-.full-only-big:hover { background: var(--yellow-hover); }
+@media (hover: hover) { .full-only-big:hover { background: var(--yellow-hover); } }
 .full-only-big > .icon { flex: none; }
 .full-only-big-text { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: start; }
 .full-only-big-help { font-size: 1.25rem; line-height: 1.2; }
@@ -2164,7 +2166,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   text-align: start; color: var(--ink); background: var(--card);
   border: 2px solid var(--ink-3); border-radius: var(--radius);
 }
-.daily-card:hover { border-color: var(--ink); }
+@media (hover: hover) { .daily-card:hover { border-color: var(--ink); } }
 .daily-icon {
   flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%;
   background: var(--yellow); color: var(--on-yellow);
@@ -2203,7 +2205,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 
 /* "Herhaal vandaag": done today (GEDAAN stamp) and "first words tomorrow" stay on the path. */
 .daily-done, .daily-first { border-color: var(--line); }
-.daily-done:hover, .daily-first:hover { border-color: var(--line); }
+@media (hover: hover) { .daily-done:hover, .daily-first:hover { border-color: var(--line); } }
 .daily-first .daily-icon { background: var(--track); }
 .daily-first .daily-title, .daily-done .daily-title { font-size: 1.05rem; }
 /* Done today: a calm green check badge (no rotated stamp, nothing over the edge). */
@@ -2215,7 +2217,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 }
 .daily-extra-label { align-items: flex-start; line-height: 1.15; min-width: 0; }
 .daily-extra-label.bi-swap > .bi-help { --help-size: 0.78em; font-weight: 500; color: var(--muted); }
-.daily-extra:hover { background: color-mix(in srgb, var(--yellow) 18%, var(--card)); }
+@media (hover: hover) { .daily-extra:hover { background: color-mix(in srgb, var(--yellow) 18%, var(--card)); } }
 
 /* Back on the path after a lesson: a short highlight. The done check fades in, then the next
    lesson's card swells once to 1.02 and back (400 ms, ease-in-out); nothing bounces. */
@@ -2434,7 +2436,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   padding: 10px 4px; text-align: center; color: var(--ink); background: var(--bg);
   border: 2px solid var(--line); border-radius: 10px;
 }
-.remind-chip:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .remind-chip:hover { border-color: var(--ink-3); } }
 .remind-chip.picked { background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
 .remind-time { font-family: var(--stencil); font-weight: 600; font-size: 1.7rem; line-height: 1; font-variant-numeric: tabular-nums; }
 .remind-nl { order: 3; font-size: 0.74rem; font-weight: 500; line-height: 1.2; color: var(--muted); }
@@ -2949,7 +2951,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   min-height: 40px; padding: 4px 8px 4px 10px; font-size: 0.88rem; font-weight: 600; line-height: 1;
   color: var(--ink); background: var(--card); border: 1.5px solid var(--line); border-radius: 999px;
 }
-.cert-badge:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .cert-badge:hover { border-color: var(--ink-3); } }
 .cert-badge > .icon:first-child { color: var(--right-ink); }
 .cert-badge > .icon:last-child { color: var(--faint); }
 
@@ -2961,7 +2963,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 10px; text-align: start;
   color: var(--ink); background: var(--bg); border: 2px solid var(--line); border-radius: 10px;
 }
-.cert-row:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .cert-row:hover { border-color: var(--ink-3); } }
 .cert-row-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
 .cert-row-nl { font-weight: 600; line-height: 1.25; }
 .cert-row-date { font-size: 0.9375rem; color: var(--muted); }
@@ -3107,7 +3109,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   display: flex; align-items: center; gap: 10px; width: 100%; min-height: 52px; padding: 6px 12px;
   text-align: start; color: var(--ink-2); background: transparent; border: 2px dashed var(--line); border-radius: 10px; font: inherit;
 }
-.remind-other:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .remind-other:hover { border-color: var(--ink-3); } }
 .remind-other > svg { flex: none; color: var(--ink-3); }
 .remind-add { flex-direction: row; justify-content: center; gap: 12px; min-height: 62px; }
 .remind-add > svg { flex: none; }
@@ -3116,7 +3118,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .remind-add-text .bi { align-items: center; }
 /* On the after-day-1 screen Continue is the main button: "add to calendar" is an outline one. */
 .btn-line { background: var(--card); color: var(--ink-strong); border: 2px solid var(--edge); }
-.btn-line:hover:not(:disabled) { background: color-mix(in srgb, var(--yellow) 14%, var(--card)); }
+@media (hover: hover) { .btn-line:hover:not(:disabled) { background: color-mix(in srgb, var(--yellow) 14%, var(--card)); } }
 .btn-line > svg { color: var(--ink-2); }
 /* Short screens (360×640): the reminder card fits above the pinned Continue. */
 @media (max-height: 720px) {
@@ -3177,8 +3179,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .kaart-legend { margin-top: 20px; }
 .kaart-legend-head { display: flex; flex-direction: column; gap: 2px; margin: 0 0 8px; font-weight: 600; }
 .kaart-legend-head > .kaart-legend-nl { order: 2; font-size: 0.85rem; font-weight: 500; color: var(--muted); }
-.kaart-legend-rows { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
-.kaart-legend-rows > li { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+/* A plain list, no cards with a border: these lines explain, they are not buttons (the UX round, 19 December 2026). */
+.kaart-legend-rows { display: flex; flex-direction: column; gap: 0; margin: 0; padding: 0; list-style: none; }
+.kaart-legend-rows > li { display: flex; flex-direction: column; gap: 2px; padding: 10px 2px; border-bottom: 1px solid var(--line); }
+.kaart-legend-rows > li:last-child { border-bottom: 0; }
 .kaart-legend-label { font-weight: 600; }
 .kaart-legend-help { color: var(--ink-2); }
 .kaart-keep { display: flex; flex-direction: column; gap: 2px; margin: 14px 0 0; font-size: 0.9rem; line-height: 1.4; color: var(--muted); }
@@ -3300,7 +3304,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 9px;
   color: var(--blue); background: color-mix(in srgb, var(--blue) 14%, transparent);
 }
-.tile-say:hover { background: color-mix(in srgb, var(--blue) 24%, transparent); }
+@media (hover: hover) { .tile-say:hover { background: color-mix(in srgb, var(--blue) 24%, transparent); } }
 .tile-say:active { translate: 0 1px; filter: brightness(0.94); }
 /* A short word ("je") still makes a big tile to tap. */
 .tile-slot > .tile-with-say { min-width: 64px; justify-content: center; }
@@ -3337,7 +3341,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   background: var(--card); border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 10px;
   transition: transform 0.1s var(--ease-out), background-color 0.12s;
 }
-.letter-tile:hover:not(:disabled) { border-color: var(--ink-3); }
+@media (hover: hover) { .letter-tile:hover:not(:disabled) { border-color: var(--ink-3); } }
 .letter-tile:active:not(:disabled) { transform: translateY(1px); filter: brightness(0.97); }
 .letter-space { min-width: 76px; color: var(--ink-3); font-size: 1.3rem; }
 .letter-article { font-size: 1.3rem; }
@@ -3354,7 +3358,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   display: grid; place-items: center; width: 48px; height: 48px; border-radius: 10px;
   color: var(--blue); background: var(--card); border: 2px solid color-mix(in srgb, var(--blue) 45%, transparent);
 }
-.choice-say:hover { background: color-mix(in srgb, var(--blue) 12%, var(--card)); }
+@media (hover: hover) { .choice-say:hover { background: color-mix(in srgb, var(--blue) 12%, var(--card)); } }
 .choice-say:active { translate: 0 1px; filter: brightness(0.94); }
 .choice-wrap.faded > .choice-say { opacity: 0.6; }
 .choices:not(.choices-pics) .choice-wrap .choice:has(> .stamp) { padding-inline-end: 76px; }
@@ -3546,8 +3550,8 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .rb-all .bi { min-width: 0; }
 .rb-all .bi-help { --help-size: 0.8rem; font-weight: 400; }
 .rb-all > .icon { flex: none; color: var(--ink-3); }
-.rb-all:hover { color: var(--ink); }
-.rb-all:hover .bi-en { text-decoration: underline; }
+@media (hover: hover) { .rb-all:hover { color: var(--ink); } }
+@media (hover: hover) { .rb-all:hover .bi-en { text-decoration: underline; } }
 .rb-all { margin: 28px auto 0; justify-content: center; }
 
 /* The choice of the next block: a heading and 3 cards; the first is the recommended one. */
@@ -3561,10 +3565,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   text-align: start; color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
   transition: border-color 0.12s, transform 0.12s var(--ease-out);
 }
-.rb-choice:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .rb-choice:hover { border-color: var(--ink-3); } }
 .rb-choice:active { transform: translateY(2px); }
 .rb-rec { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
-.rb-rec:hover { border-color: var(--ink); }
+@media (hover: hover) { .rb-rec:hover { border-color: var(--ink); } }
 .rb-choice-pic {
   flex: none; width: 60px; height: 60px; padding: 3px; border-radius: 50%;
   background: var(--bg); border: 2px solid var(--line);
@@ -3770,7 +3774,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   color: var(--ink); background: var(--card); border: 1.5px solid var(--line); border-radius: 12px;
   font-size: 0.9rem; font-weight: 600; line-height: 1.2;
 }
-button.unit-tool:hover { border-color: var(--ink-3); }
+@media (hover: hover) { button.unit-tool:hover { border-color: var(--ink-3); } }
 .unit-tool > .icon { flex: none; color: var(--ink-2); position: relative; }
 .unit-tool-text { flex: 1; min-width: 0; position: relative; display: flex; flex-direction: column; gap: 1px; }
 .unit-tool-label .bi-help { --help-size: 0.72rem; font-weight: 400; }
@@ -3933,7 +3937,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 /* Pause sheet: the second choice ("Without sound") is a calm outlined button with its icon,
    between the main "Keep going" and "Stop" (which has its own icon too). */
 .sheet-second { gap: 10px; background: var(--card); color: var(--ink); border: 2px solid var(--edge); }
-.sheet-second:hover { background: var(--concrete-2); }
+@media (hover: hover) { .sheet-second:hover { background: var(--concrete-2); } }
 .sheet-second-icon { display: inline-grid; place-items: center; flex: none; color: var(--ink-2); }
 /* "Without sound" is an on/off button: while the sound is off it is pressed, and looks like a
    picked card (yellow tint, strong edge, a check at the end; .max3-card.picked). The label stays
@@ -4024,7 +4028,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
   transition: border-color 0.15s ease, background-color 0.15s ease;
 }
-.max3-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .max3-card:hover { border-color: var(--ink-3); } }
 .max3-card:active { transform: translateY(1px); }
 .max3-card.picked { border-color: var(--edge-strong); background: color-mix(in srgb, var(--yellow) 16%, var(--card)); }
 .max3-card.danger { color: var(--red); }
@@ -4059,7 +4063,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 
 /* The back arrow: fixed chrome, the same button in the same top-start corner on every page. */
 .chrome-back { flex: none; width: 44px; height: 44px; margin-inline-start: -8px; color: var(--ink); cursor: pointer; }
-.chrome-back:hover { background: var(--concrete-2); }
+@media (hover: hover) { .chrome-back:hover { background: var(--concrete-2); } }
 [dir='rtl'] .chrome-back .icon { transform: scaleX(-1); }
 /* A head with only the arrow (first-run pages, the reminder times): it sits over the page's
    top margin, so the centred title below does not move. */
@@ -4088,7 +4092,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   width: 100%; display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 10px 12px;
   text-align: start; color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
-.set-row:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .set-row:hover { border-color: var(--ink-3); } }
 .set-row:active { transform: translateY(1px); }
 .set-row.danger { color: var(--red); }
 .set-row-icon {
@@ -4128,8 +4132,8 @@ button.unit-tool:hover { border-color: var(--ink-3); }
 /* ---- Max 3: home & after ---- */
 /* Home: only the next lesson is a button; done and later lessons are calm rows (no hover, no press). */
 .home3 .bay-still { cursor: default; }
-.home3 .bay-done .bay-still:hover, .home3 .bay-locked .bay-still:hover { border-color: var(--line); }
-.home3 .bay-locked .bay-still:hover { border-color: transparent; }
+@media (hover: hover) { .home3 .bay-done .bay-still:hover, .home3 .bay-locked .bay-still:hover { border-color: var(--line); } }
+@media (hover: hover) { .home3 .bay-locked .bay-still:hover { border-color: transparent; } }
 .home3 .rb-current .full-only-note { margin-top: 12px; }
 /* "Other topic": the one link to All topics, under the block or the suggestions. */
 .rb-other { margin-top: 18px; }
@@ -4138,7 +4142,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   grid-column: 2; justify-self: stretch; justify-content: flex-start; gap: 10px; margin-top: 8px;
   min-height: 52px; padding: 8px 14px; background: var(--card); color: var(--ink); border: 2px solid var(--edge);
 }
-.bay-restart:hover { background: var(--concrete-2); }
+@media (hover: hover) { .bay-restart:hover { background: var(--concrete-2); } }
 .bay-restart .icon { flex: none; color: var(--ink-2); }
 .bay-restart-text { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; text-align: start; line-height: 1.2; }
 .bay-restart-label { font-size: 1.02rem; font-weight: 600; }
@@ -4187,7 +4191,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   text-align: start; color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
   transition: border-color 0.12s, transform 0.12s var(--ease-out);
 }
-.topic-row:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .topic-row:hover { border-color: var(--ink-3); } }
 .topic-row:active { transform: translateY(1px); }
 .topic-now { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 .topic-pic { flex: none; width: 44px; height: 44px; }
@@ -4235,7 +4239,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   text-align: start; color: var(--ink); background: transparent; border: 2px solid var(--line); border-radius: var(--radius);
   transition: border-color 0.12s, background 0.12s;
 }
-.sector-row:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .sector-row:hover { border-color: var(--ink-3); } }
 .sector-block.is-open .sector-row { background: var(--card); border-color: var(--ink-3); }
 .sector-pic { flex: none; width: 36px; height: 36px; }
 .sector-names { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; overflow-wrap: anywhere; }
@@ -4309,7 +4313,7 @@ button.unit-tool:hover { border-color: var(--ink-3); }
   color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: 12px;
   transition: border-color 0.12s, transform 0.12s var(--ease-out);
 }
-.keep3-time-btn:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .keep3-time-btn:hover { border-color: var(--ink-3); } }
 .keep3-time-btn:active { transform: translateY(1px); }
 .keep3-time-btn > svg { flex: none; margin-inline-start: auto; color: var(--ink-3); }
 .keep3-time-btn .keep3-time { min-width: 3.1ch; }
@@ -5012,7 +5016,7 @@ p.tip-law-stale { margin: 12px 0 4px; }
   display: flex; align-items: center; gap: 12px; width: 100%; min-height: 72px; padding: 12px 12px 12px 14px;
   background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); color: var(--ink); text-decoration: none;
 }
-a.rh-card:hover { border-color: var(--ink-3); }
+@media (hover: hover) { a.rh-card:hover { border-color: var(--ink-3); } }
 a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
 .rh-emoji { flex: none; width: 32px; text-align: center; font-size: 1.5rem; line-height: 1; font-family: 'Apple Color Emoji', 'Noto Color Emoji', 'Segoe UI Emoji', sans-serif; }
 /* A row of "Wie bel je?": the drawing of its emoji (src/content/regels/ruleIcons.ts), or the emoji. */
@@ -5085,7 +5089,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .about-updated { margin: 8px 0 24px; text-align: center; }
 .about-foot { display: flex; flex-direction: column; align-items: center; gap: 16px; margin: 8px 0 32px; text-align: center; }
 .about-europe { display: inline-flex; align-items: center; gap: 10px; min-block-size: 44px; color: inherit; font-weight: 600; text-decoration: none; }
-.about-europe:hover span { text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: hover) { .about-europe:hover span { text-decoration: underline; text-underline-offset: 3px; } }
 .about-europe svg { flex: none; }
 .about-maker { display: flex; flex-direction: column; align-items: center; gap: 6px; margin: 0; font-size: 0.85rem; color: var(--muted); }
 .about-maker img { width: 96px; max-width: 100%; height: auto; }
@@ -5300,7 +5304,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   flex: 1; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
   padding: 6px 4px; border-radius: 14px; border: 2px solid var(--line); background: transparent; color: inherit; cursor: pointer; font: inherit;
 }
-.feel-face:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .feel-face:hover { border-color: var(--ink-3); } }
 .feel-face:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }
 .feel-emoji { font-size: 2rem; line-height: 1; }
 .feel-label { font-size: 0.85rem; color: var(--muted); }
@@ -5380,7 +5384,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   display: flex; align-items: center; min-height: 44px; padding: 6px 10px; cursor: pointer; font-weight: 600;
   border: 2px solid var(--line); border-radius: 10px;
 }
-.kun-details > summary:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .kun-details > summary:hover { border-color: var(--ink-3); } }
 /* On a narrow phone the table is wider than the screen: it scrolls sideways in its own box. */
 .kun-scroll { overflow-x: auto; }
 .kun-table { width: 100%; margin-top: 8px; border-collapse: collapse; font-size: 0.9rem; line-height: 1.35; }
@@ -5579,9 +5583,9 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 }
 /* 2. The speaker beside an option: an icon, no box (the big speaker of the question stays blue). */
 .choice-say { border-color: transparent; background: transparent; }
-.choice-say:hover { background: color-mix(in srgb, var(--blue) 10%, transparent); }
+@media (hover: hover) { .choice-say:hover { background: color-mix(in srgb, var(--blue) 10%, transparent); } }
 .tile-say { background: transparent; }
-.tile-say:hover { background: color-mix(in srgb, var(--blue) 10%, transparent); }
+@media (hover: hover) { .tile-say:hover { background: color-mix(in srgb, var(--blue) 10%, transparent); } }
 /* 3. The kind of exercise ("BETEKENIS | Znaczenie"): a quiet label, the question is the title. */
 .ex-tag .tag { background: transparent; padding-inline: 0; color: var(--ink-3); }
 /* 4. Something picked: the other options step back (softer edge and text) so the pick stands
@@ -5808,7 +5812,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   min-height: 96px; padding: 12px 14px 12px 12px;
   background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow);
 }
-.daily-lead:hover { background: var(--yellow-hover); border-color: var(--on-yellow); }
+@media (hover: hover) { .daily-lead:hover { background: var(--yellow-hover); border-color: var(--on-yellow); } }
 .daily-lead .daily-icon { background: var(--on-yellow); color: var(--yellow); }
 .daily-lead .daily-n { color: var(--on-yellow); }
 .daily-lead-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
@@ -5820,7 +5824,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* The next lesson as the second choice (after "Extra ronde"): a calm card with a small Start,
    never locked; no Bram (he stands by the yellow card). */
 .rb-second .bay-now .bay-card { min-height: 0; padding: 12px 14px; background: var(--card); color: var(--ink); border-color: var(--ink-3); }
-.rb-second .bay-now .bay-card:hover { background: var(--card); border-color: var(--ink); }
+@media (hover: hover) { .rb-second .bay-now .bay-card:hover { background: var(--card); border-color: var(--ink); } }
 .rb-second .bay-now .bay-marker { width: 36px; height: 36px; font-size: 1.25rem; background: var(--card); color: var(--ink); border: 2px solid var(--ink-3); }
 .rb-second .bay-now .bay-title { font-size: 1.15rem; }
 .rb-second .bay-now .bay-title .bi-help, .rb-second .bay-now .bay-goal { color: var(--muted); }
@@ -5841,7 +5845,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: var(--radius);
   text-align: start; font: inherit; cursor: pointer;
 }
-.home-line:hover { border-color: var(--ink-3); }
+@media (hover: hover) { .home-line:hover { border-color: var(--ink-3); } }
 .home-line:active { transform: translateY(1px); }
 @media (max-width: 380px) { .home-line { width: 100%; margin-inline-start: 0; } }
 .home-line-icon { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--yellow); color: var(--on-yellow); }
@@ -6164,3 +6168,12 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .report-sheet a.btn { text-decoration: none; }
 .report-sheet .report-say:empty { display: none; }
 .report-sheet:dir(rtl) .sheet-second-icon svg { transform: scaleX(-1); }
+/* The waybill's lines in the help language too (the UX round, 19 December 2026). */
+.waybill-lines dt { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.waybill-lines dt .waybill-help { font-size: 0.72rem; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--muted); }
+.about-tester-text { display: flex; flex-direction: column; gap: 2px; }
+.about-tester-text .bi-help { font-weight: 500; font-size: 0.8rem; }
+/* "Voor je begeleider" small above the coach card's title: the name of the button that opens it. */
+.kaart-screen .screen-head h1 .kaart-kicker { order: 0; display: flex; flex-direction: column; gap: 1px; font-size: 0.5em; color: var(--muted); }
+.kaart-screen .screen-head h1 .kaart-kicker .bi { font-weight: 600; }
+.kaart-screen .screen-head h1 .kaart-kicker .kaart-kicker-nl { order: 2; font-size: 0.85em; font-weight: 500; }

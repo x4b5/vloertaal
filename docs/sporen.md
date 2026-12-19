@@ -12,8 +12,9 @@ kandidaat weten welk spoor die volgt.
 
 ## Gedaan: fase 0 (9 november 2026, zonder het model te veranderen)
 
-- (Sinds 19 december 2026 staat "Nederlands" altijd bovenaan de talen, met daarna "Hoe goed spreek je
-  Nederlands?"; zie src/components/Screens.tsx DutchLevel.)
+- (Sinds 19 december 2026 staat de kaart "Ik spreek al wat Nederlands" onder de talenlijst, met daarna
+  "Hoe goed spreek je Nederlands?"; zie src/components/Screens.tsx DutchLevel. Die ochtend stond
+  "Nederlands" kort bovenaan in de lijst, maar dat was verwarrend: het leek een hulptaal.)
 - **"Ik spreek al (een beetje) Nederlands" bovenaan** op een telefoon die Nederlands voorop zet
   (`src/lib/langGuess.ts` `dutchFirst`): meteen de talenlijst, met die kaart bovenaan in plaats van
   onderaan. Eerst was dit de vraag "Spreek je Nederlands?", maar die kan juist wie geen Nederlands

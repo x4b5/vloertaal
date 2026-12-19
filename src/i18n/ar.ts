@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'إجاباتك في هذا الدرس لن تُحفظ.',
     keepGoing: { m: 'استمر', f: 'استمري', x: 'متابعة' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     stopLesson: { m: 'أوقف الدرس', f: 'أوقفي الدرس', x: 'إيقاف الدرس' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    stopToets: { m: 'أوقف الاختبار', f: 'أوقفي الاختبار', x: 'إيقاف الاختبار' }, // nieuw, nalezen
+    toetsQuitHint: 'إجاباتك في هذا الاختبار لن تُحفظ.', // nieuw, nalezen
     fullVersion: 'النسخة الكاملة',
     unlockFull: { m: 'افتح النسخة الكاملة', f: 'افتحي النسخة الكاملة', x: 'فتح النسخة الكاملة' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlockHint: { m: 'بالرمز تُفتح كل الدروس. الرمز مجاني. ليس لديك رمز بعد؟ اسأل معلمك أو مرشدك، أو راسلنا:', f: 'بالرمز تُفتح كل الدروس. الرمز مجاني. ليس لديكِ رمز بعد؟ اسألي معلمكِ أو مرشدكِ، أو راسلينا:' },
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'الإبلاغ عن شيء', // nieuw, nalezen
     reportAsk: { m: 'هل رأيت خطأً؟ أرسل لنا بريدًا إلكترونيًا. يمكنك الكتابة بلغتك. مكانك في الدرس مكتوب فيه مسبقًا.', f: 'هل رأيتِ خطأً؟ أرسلي لنا بريدًا إلكترونيًا. يمكنكِ الكتابة بلغتكِ. مكانكِ في الدرس مكتوب فيه مسبقًا.', x: 'هل يوجد خطأ؟ يمكن إرسال بريد إلكتروني إلينا، بأي لغة. مكان الدرس مكتوب فيه مسبقًا.' }, // nieuw, nalezen
     reportWrite: 'كتابة بريد إلكتروني', // nieuw, nalezen
+    reportSwitchOn: 'زر الإبلاغ مُفعَّل في الدروس. اضغط لإيقافه', // nieuw, nalezen
+    reportSwitchOff: 'زر الإبلاغ مُطفأ. اضغط لتفعيله', // nieuw, nalezen
     quitKept: 'تقدّمك محفوظ. يمكنك المتابعة لاحقًا.',
     bestAnswer: 'أفضل إجابة',
     inReview: 'قيد المراجعة',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'أفضّل ألّا أقول',
     langGuessYes: 'نعم',
     langGuessOther: 'لغة أخرى',
+    langGuessDutch: 'أتكلّم بعض الهولندية', // nieuw, nalezen
     settingsLangMe: 'اللغة وتفضيلاتي',
     settingsLessons: 'الدروس',
+    waybillRules: 'القواعد', // nieuw, nalezen
+    waybillStreak: 'أطول سلسلة', // nieuw, nalezen
     settingsPhone: 'هذا الهاتف',
     settingOn: 'تشغيل',
     settingOff: 'إيقاف',
@@ -393,6 +400,7 @@ const lang: HelpLanguageSource = {
     toetsYouNow: 'أنت الآن', // nieuw, nalezen // nagelezen AI 28 nov
     toetsKeepGoing: { m: 'تمرّن قليلاً كل يوم. هكذا تتعلم أكثر فأكثر.', f: 'تمرّني قليلاً كل يوم. هكذا تتعلمين أكثر فأكثر.', x: 'القليل من التمرين كل يوم يعني تعلّماً أكثر فأكثر.' }, // nieuw, nalezen // nagelezen AI 28 nov
     toetsStart: { m: 'ابدأ الاختبار', f: 'ابدئي الاختبار', x: 'بدء الاختبار' }, // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'الاختبار التالي يأتي لاحقًا. سيظهر عندها في الصفحة الرئيسية.', // nieuw, nalezen
     toetsIdk: 'لا أعرف', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMore: 'أكثر من قبل', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'تقريباً كما في السابق', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov

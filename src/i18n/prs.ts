@@ -85,6 +85,8 @@ const lang: HelpLanguageSource = {
     quitHint: 'جواب\u200cهای شما در این درس ذخیره نمی\u200cشود.',
     keepGoing: 'ادامه بدهید',
     stopLesson: 'درس را بس کنید',
+    stopToets: 'توقف آزمون', // nieuw, nalezen
+    toetsQuitHint: 'جواب\u200cهایتان در این آزمون ذخیره نمی\u200cشود.', // nieuw, nalezen
     fullVersion: 'نسخهٔ کامل',
     unlockFull: 'نسخهٔ کامل را باز کنید',
     unlockHint: 'با کد همه درس‌ها باز می‌شوند. کد رایگان است. هنوز کد ندارید؟ از معلم یا رهنمای تان بپرسید، یا به ما ایمیل بفرستید:',
@@ -203,6 +205,8 @@ const lang: HelpLanguageSource = {
     reportLabel: 'گزارش یک مشکل', // nieuw, nalezen
     reportAsk: 'اشتباهی دیدید؟ برای ما ایمیل بفرستید. می‌توانید به زبان خود تان بنویسید. جای شما در درس از قبل در آن نوشته شده است.', // nieuw, nalezen
     reportWrite: 'نوشتن ایمیل', // nieuw, nalezen
+    reportSwitchOn: 'دکمهٔ گزارش در درس\u200cها روشن است. برای خاموش کردن ضربه بزنید', // nieuw, nalezen
+    reportSwitchOff: 'دکمهٔ گزارش خاموش است. برای روشن کردن ضربه بزنید', // nieuw, nalezen
     quitKept: 'پیشرفت شما ذخیره می‌ماند. بعداً می‌توانید ادامه بدهید.',
     bestAnswer: 'بهترین جواب',
     inReview: 'زیر بررسی',
@@ -295,8 +299,11 @@ const lang: HelpLanguageSource = {
     genderNone: 'ترجیح می‌دهم نگویم',
     langGuessYes: 'بلی',
     langGuessOther: 'زبان دیگر',
+    langGuessDutch: 'کمی هالندی بلد هستم', // nieuw, nalezen
     settingsLangMe: 'زبان و من',
     settingsLessons: 'درس‌ها',
+    waybillRules: 'قوانین', // nieuw, nalezen
+    waybillStreak: 'طولانی\u200cترین زنجیره', // nieuw, nalezen
     settingsPhone: 'این تیلفون',
     settingOn: 'روشن',
     settingOff: 'خاموش',
@@ -394,6 +401,7 @@ const lang: HelpLanguageSource = {
     toetsKeepGoing: 'هر روز کمی تمرین کنید. اینطور بیشتر و بیشتر یاد می‌گیرید.', // nieuw, nalezen // nagelezen AI 31 okt
     toetsStart: 'آزمون را شروع کنید', // nieuw, nalezen // nagelezen AI 31 okt
     toetsIdk: 'نمی‌دانم', // nieuw, nalezen // nagelezen AI 28 nov
+    toetsNextLater: 'آزمون بعدی بعداً می\u200cآید. آن را در صفحهٔ اصلی\u200cتان خواهید دید.', // nieuw, nalezen
     toetsMore: 'بیشتر از قبل', // nieuw, nalezen // nagelezen AI 28 nov
     toetsSame: 'تقریباً مثل قبل', // nieuw, nalezen // nagelezen AI 28 nov
     toetsMoreAll: 'همه با هم: حالا بیشتر از قبل می‌دانید.', // nieuw, nalezen // nagelezen AI 28 nov
