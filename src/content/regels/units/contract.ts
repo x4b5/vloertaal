@@ -274,11 +274,14 @@ export const contractUnit: RuleUnit = {
           why: 'Bij oproepwerk krijg je meestal minstens 3 uur loon per oproep, ook als je korter werkt.', whyMore: 'Dat geldt bij een klein contract zonder vaste werktijden.',
         },
         // Redactie: vanaf 1 januari 2028 verdwijnt het nulurencontract voor de meeste mensen (Wet
-        //   meer zekerheid flexwerkers). Vanaf 2028 mogen bedrijven alleen werken met toegelaten
-        //   uitzendbureaus (Wtta). Deze les moet dan worden aangepast. ⚖️
+        //   meer zekerheid flexwerkers). Deze les moet dan worden aangepast. ⚖️
         // ⚖️ check: Een uitzendkracht heeft recht op hetzelfde loon als de vaste mensen die
         //   hetzelfde werk doen ⚖️ (art. 8 Waadi; een cao mag soms afwijken). Eerder stond hier een
         //   nieuwe uitzend-cao "sinds 2026": die datum is niet gecheckt, dus weggehaald.
+        //   De Wet meer zekerheid flexwerkers maakt er "gelijkwaardige arbeidsvoorwaarden" van (meer
+        //   dan alleen het loon). De datum is niet zeker: bronnen noemen 31 december 2026, 1 januari
+        //   2027 en (voor de beloning in het normenkader van de Wtta) 1 juli 2027 (gezocht 19 dec 2026,
+        //   secundaire bronnen). De zin hierboven klopt in elk geval: pas hem aan als de datum vaststaat.
         {
           kind: 'truefalse',
           id: 'r.l.contract.3.tf2',
@@ -289,12 +292,17 @@ export const contractUnit: RuleUnit = {
         // Voor werk betaal je nooit (rapport hiaten, voorstel 3): de tweede vraag naast r.l.zoeken.1.
         // ⚖️ check: Inschrijven bij een uitzendbureau is gratis. Een bureau mag je geen geld vragen
         //   om werk voor je te zoeken ⚖️ (art. 9 Waadi).
+        // ⚖️ check: Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een
+        //   bedrijf alleen werken met een bureau dat die toelating heeft ⚖️ (Wtta: in werking 1-1-2027;
+        //   aanmelden bij de NAU t/m 31-12-2026, aanvragen 1-5 t/m 30-6-2027, openbaar register vanaf
+        //   1-7-2027, handhaving vanaf 1-1-2028, ook boetes voor de inlener; ABU-gids Wtta okt 2026,
+        //   kvk.nl en rijksoverheid.nl via secundaire bronnen; gezocht 19 dec 2026).
         {
           kind: 'truefalse',
           id: 'r.l.contract.3.tf3',
           statement: 'Een uitzendbureau mag je laten betalen om je in te schrijven.',
           answer: false,
-          why: 'Inschrijven bij een uitzendbureau is gratis. Het bureau krijgt geld van het bedrijf waar je werkt.', whyMore: 'Voor echt werk hoef jij zelf niet te betalen. Vraagt een bureau toch geld? Dan klopt er iets niet.',
+          why: 'Inschrijven bij een uitzendbureau is gratis. Het bureau krijgt geld van het bedrijf waar je werkt.', whyMore: 'Voor echt werk hoef jij zelf niet te betalen. Vraagt een bureau toch geld? Dan klopt er iets niet. Vanaf 2027 moet elk uitzendbureau een toelating aanvragen. Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft.',
         },
         {
           kind: 'whoask',
