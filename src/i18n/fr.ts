@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: 'Encore à faire aujourd’hui',
     streakStopped: { one: 'Ta série s’est arrêtée à {n} jour. Recommence aujourd’hui.', many: 'Ta série s’est arrêtée à {n} jours. Recommence aujourd’hui.', other: 'Ta série s’est arrêtée à {n} jours. Recommence aujourd’hui.' },
     recordN: { one: 'Ton record : {n} jour', many: 'Ton record : {n} jours', other: 'Ton record : {n} jours' },
+    welcomeBack: 'Bon retour !', // nieuw, nalezen
+    welcomeBackLine: 'Ça fait plaisir de te revoir. Ce que tu as appris, tu ne l’as pas perdu.', // nieuw, nalezen
     workWeek: 'Ta semaine de travail',
     freeDaysN: { one: 'Jour libre : {n}. Si tu rates un jour, ta série continue.', many: 'Jours libres : {n}. Si tu rates un jour, ta série continue.', other: 'Jours libres : {n}. Si tu rates un jour, ta série continue.' },
     restDay: 'Jour libre',

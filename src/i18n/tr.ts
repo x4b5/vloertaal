@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: 'Bugün yapılacaklar', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     streakStopped: 'Serin {n} günde durdu. Bugün yeniden başla.',
     recordN: 'Rekorun: {n} gün',
+    welcomeBack: 'Tekrar hoş geldin!', // nieuw, nalezen
+    welcomeBackLine: 'Yeniden burada olman güzel. Öğrendiklerin kaybolmadı.', // nieuw, nalezen
     workWeek: 'İş haftan',
     freeDaysN: 'Serbest gün: {n}. Bir gün kaçırırsan serin devam eder.',
     restDay: 'Serbest gün',

@@ -4,7 +4,7 @@ import type { Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
 import { dutchUi } from '../lib/track';
-import { HelpSay } from './HelpSay';
+import { HelpSay, useModeAutoSay } from './HelpSay';
 import { CheckIcon, ChevronIcon } from './Icons';
 import { LogoMark, Wordmark } from './Logo';
 import { SpeakButton } from './SpeakButton';
@@ -119,14 +119,17 @@ export function QuestionSay({ nl, help, lang }: { nl: string; help?: string; lan
  * The calm head of a first-run page: the small logo, the question (help language large, Dutch
  * small) and a hint. `say`: the first-run pages also give the question a speaker (QuestionSay).
  */
-export function QuestionHead({ nl, text, hint, logo = true, say = false, lang }: {
+export function QuestionHead({ nl, text, hint, logo = true, say = false, auto = false, lang }: {
   nl?: string;
   text: Bilingual;
   hint?: Bilingual;
   logo?: boolean;
   say?: boolean;
+  /** In "Voorlezen" (src/lib/readAloud.ts): the question said by itself once in the help language. */
+  auto?: boolean;
   lang?: HelpLanguage;
 }) {
+  useModeAutoSay(auto ? text.help : undefined, lang);
   return (
     <>
       {logo && (

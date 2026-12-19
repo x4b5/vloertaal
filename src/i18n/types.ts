@@ -186,6 +186,8 @@ export const uiEn = {
   stillToDo: 'Still to do today',
   streakStopped: 'Your streak stopped at {n} days. Start again today.',
   recordN: 'Your best: {n} days',
+  welcomeBack: 'Welcome back!',
+  welcomeBackLine: 'Good to see you again. What you learned is still yours.',
   workWeek: 'Your work week',
   freeDaysN: 'Free days: {n}. If you miss one day, your streak keeps going.',
   restDay: 'Free day',

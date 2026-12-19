@@ -425,7 +425,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   readAloud?: boolean;
 }) {
   const persist = resumable && !exercises;
-  // An interrupted run of this lesson (same review mode), less than two days old.
+  // An interrupted run of this lesson (same review mode), less than a week old (src/lib/resume.ts RESUME_MAX_AGE).
   const [saved] = useState(() => {
     const s = persist && !fresh ? loadSave(lesson.id) : null;
     return s && s.review === review ? s : null;

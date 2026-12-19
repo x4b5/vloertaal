@@ -8,9 +8,10 @@ import { STREAK_TIERS, dayKey, emptyProgress, workWeek, type WeekDayState } from
 import { Bi, HelpText } from './Bi';
 import { StreakHero } from './Celebrate';
 import { Character } from './Characters';
-import { FlameIcon, StreakFlame } from './StreakArt';
+import { StreakFlame } from './StreakArt';
 import { CheckIcon, ChevronIcon, CupIcon } from './Icons';
 import { KeepFlow } from './Keep';
+import { ModeSay } from './HelpSay';
 import { NlPair } from './NlPair';
 import { MILESTONE_FACTS } from '../content/facts';
 import { useTapGuard } from './useFreshScreen';
@@ -341,36 +342,47 @@ function TrophyGlyph() {
 }
 
 /**
- * The streak stopped (more than a day missed, no free day left) after a real break (lib/progress.ts
- * stoppedToTell: not with 3 times a week). Shown once, calmly, on the next open: Bram waving, the
- * grey flame, "Je reeks is gestopt bij N. Begin vandaag opnieuw." and the record.
- * No confetti and no red: starting again is normal.
+ * Back after a real break (lib/progress.ts stoppedToTell: the streak stopped, and not with 3 times
+ * a week). Shown once, calmly, on the next open. Since the UX round of 19 December 2026 a welcome,
+ * not a loss (principles 5 and 6: "laten merken dat het blijft", "een gemiste dag is geen ramp"):
+ * Bram waving, "Welkom terug!", "Fijn dat je er weer bent. Wat je geleerd hebt, ben je niet
+ * kwijt.", what is learned so far (`words`, none: left out) and the record. The streak that
+ * stopped is not shown. No confetti and no red. In "Voorlezen" the welcome is said by itself.
  */
-export function StreakStopped({ streak, best, lang, onDone }: {
+export function StreakStopped({ best, words, lang, onDone }: {
+  /** The streak that stopped (kept for the caller; not shown any more). */
   streak: number;
   best: number;
+  /** Words (rules in Werkregels) learned so far: src/content/courses.ts learnedItems. */
+  words?: number;
   lang?: HelpLanguage;
   onDone: () => void;
 }) {
   useEnter(onDone);
+  const title = ui('welcomeBack', lang);
+  const line = ui('welcomeBackLine', lang);
   return (
-    <div className="player milestone-screen streak-stopped">
+    <div className="player milestone-screen streak-stopped welcome-back">
       <div className="player-body milestone">
         <div className="stopped-hero" aria-hidden>
           {/* Bram waves (welcome back), no thumb up: rude in some countries (30 October 2026). */}
           <Character who="bram" mood="wave" size={170} />
-          <span className="stopped-flame"><FlameIcon lit={false} size={64} /></span>
         </div>
-        <div className="streak-count stopped-count" role="img" aria-label={`${streak} ${said(uiCount('dayStreak', streak, lang))}`}>
-          <span className="streak-num" aria-hidden>{streak}</span>
-          <DaysUnit n={streak} lang={lang} />
-        </div>
-        {/* The help language large, English small (the Dutch sentence is only spoken). */}
-        <h1 className="streak-line">
-          {lang?.code !== 'nl' && <span className="sr-only" lang="nl">Je reeks is gestopt bij {streak}. Begin vandaag opnieuw. </span>}
-          <Bi text={fillCount('streakStopped', streak, lang)} />
+        <h1 className="streak-line welcome-title">
+          {lang?.code !== 'nl' && <span className="sr-only" lang="nl">Welkom terug! </span>}
+          <Bi text={title} />
         </h1>
+        <p className="welcome-line">
+          <NlPair nlFirst nl="Fijn dat je er weer bent. Wat je geleerd hebt, ben je niet kwijt." nlClass="welcome-line-nl" text={line} />
+        </p>
+        <ModeSay text={[title.help, line.help].filter(Boolean).join(' ')} lang={lang} auto wrap="say-title" />
         <div className="streak-facts">
+          {words ? (
+            <p className="streak-fact">
+              <span className="fact-tag" lang="nl" aria-hidden><CheckIcon size={16} /> {words}</span>
+              <Bi className="fact-gloss" text={fillCount('wordsLearnedN', words, lang)} />
+            </p>
+          ) : null}
           <p className="streak-fact">
             <span className="fact-tag" lang="nl" aria-hidden><TrophyGlyph /> {best}</span>
             <Bi className="fact-gloss" text={fillCount('recordN', best, lang)} />

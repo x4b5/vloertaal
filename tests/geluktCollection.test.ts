@@ -92,7 +92,7 @@ describe('the collection in the progress (FIELDS, the backup, Voortgang wissen)'
   it('"Ja, gelukt" in the app keeps the sentence and opens the short moment (src/App.tsx)', () => {
     const app = readFileSync('src/App.tsx', 'utf8');
     expect(app).toMatch(/setProgress\(\(p\) => addGelukt\(p, line, today\)\)/);
-    expect(app).toMatch(/replace\(\{ name: 'gelukt-done', n: geluktCount\(addGelukt\(progress, line, today\)\), nl: line\.nl \}\)/);
+    expect(app).toMatch(/replace\(\{ name: 'gelukt-done', n: geluktCount\(addGelukt\(progress, line, today\)\), nl: line\.nl, daily: view\.daily \}\)/);
   });
 });
 

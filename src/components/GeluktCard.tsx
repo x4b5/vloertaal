@@ -8,6 +8,7 @@ import type { WorkTryLine } from '../lib/workTry';
 import { Bi } from './Bi';
 import { Character } from './Characters';
 import { ChromeBack } from './ChromeBack';
+import { ModeSay, SayRow } from './HelpSay';
 import { BubblesIcon, CheckIcon, ChevronIcon } from './Icons';
 import { NlPair } from './NlPair';
 import { SpeakButton } from './SpeakButton';
@@ -26,6 +27,9 @@ import '../melding.css';
  */
 export function GeluktCard({ line, lang, onAnswer }: { line: WorkTryLine; lang?: HelpLanguage; onAnswer: (worked: boolean) => void }) {
   const rtl = lang?.dir === 'rtl';
+  const meaning = gloss(line.id, line.en, lang);
+  const notYet = ui('geluktNotYet', lang);
+  const yes = ui('geluktYes', lang);
   return (
     <section className="notice-card gelukt-card" aria-labelledby="gelukt-title" dir={rtl ? 'rtl' : undefined}>
       <div className="notice-head">
@@ -34,21 +38,28 @@ export function GeluktCard({ line, lang, onAnswer }: { line: WorkTryLine; lang?:
           <NlPair nlFirst nl="Heb je dit op je werk gezegd?" nlClass="notice-nl" className="notice-help" text={ui('geluktAsk', lang)} />
         </h2>
       </div>
+      {/* "Voorlezen" (src/lib/readAloud.ts): the question by itself once, and its listen button under it. */}
+      <ModeSay text={ui('geluktAsk', lang).help} lang={lang} auto wrap="gelukt-ask-say" />
       <div className="notice-text">
         <p className="notice-line">
-          <NlPair nlFirst content dir="ltr" nl={line.nl} nlClass="notice-text-nl" className="notice-text-help" text={gloss(line.id, line.en, lang)} />
+          <NlPair nlFirst content dir="ltr" nl={line.nl} nlClass="notice-text-nl" className="notice-text-help" text={meaning} />
         </p>
         <span className="notice-say">
           <SpeakButton text={line.nl} glyph help={lang} voice={learnerVoice(lang?.gender)} />
+          <ModeSay text={meaning.help} lang={lang} />
         </span>
       </div>
       <div className="notice-actions">
-        <button type="button" className="btn notice-more" onClick={() => onAnswer(false)}>
-          <NlPair nlFirst nl="Nog niet" nlClass="notice-btn-nl" text={ui('geluktNotYet', lang)} />
-        </button>
-        <button type="button" className="btn btn-primary notice-ok" onClick={() => onAnswer(true)}>
-          <NlPair nlFirst nl="Ja, gelukt" nlClass="notice-btn-nl" text={ui('geluktYes', lang)} />
-        </button>
+        <SayRow text={notYet.help} lang={lang}>
+          <button type="button" className="btn notice-more" onClick={() => onAnswer(false)}>
+            <NlPair nlFirst nl="Nog niet" nlClass="notice-btn-nl" text={notYet} />
+          </button>
+        </SayRow>
+        <SayRow text={yes.help} lang={lang}>
+          <button type="button" className="btn btn-primary notice-ok" onClick={() => onAnswer(true)}>
+            <NlPair nlFirst nl="Ja, gelukt" nlClass="notice-btn-nl" text={yes} />
+          </button>
+        </SayRow>
       </div>
     </section>
   );

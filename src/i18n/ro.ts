@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: 'Încă de făcut azi',
     streakStopped: { one: 'Seria ta s-a oprit la {n} zi. Începe din nou azi.', few: 'Seria ta s-a oprit la {n} zile. Începe din nou azi.', other: 'Seria ta s-a oprit la {n} de zile. Începe din nou azi.' },
     recordN: { one: 'Recordul tău: {n} zi', few: 'Recordul tău: {n} zile', other: 'Recordul tău: {n} de zile' },
+    welcomeBack: 'Bine ai revenit!', // nieuw, nalezen
+    welcomeBackLine: 'Ne bucurăm că ești din nou aici. Ce ai învățat nu s-a pierdut.', // nieuw, nalezen
     workWeek: 'Săptămâna ta de lucru',
     freeDaysN: { one: 'Ai {n} zi liberă. Dacă pierzi o zi, seria continuă.', few: 'Ai {n} zile libere. Dacă pierzi o zi, seria continuă.', other: 'Ai {n} de zile libere. Dacă pierzi o zi, seria continuă.' },
     restDay: 'Zi liberă',

@@ -3,6 +3,8 @@ import type { HelpLanguage } from '../i18n/types';
 import type { Country } from '../lib/progress';
 import { ChoiceCards, QuestionHead, type ChoiceOption } from './Choice';
 import { ChromeHead } from './ChromeBack';
+import { ModeSay } from './HelpSay';
+import { readAloudNow } from '../lib/readAloud';
 
 /** The flag of the Netherlands or Belgium, drawn (a flag emoji is two letters on some phones). */
 export const CountryFlag = ({ country }: { country: Country }) => (
@@ -15,10 +17,10 @@ export const CountryFlag = ({ country }: { country: Country }) => (
 );
 
 /** The two cards of "In welk land werk je?" (Settings and the first run): the same everywhere. */
-export const countryOptions = (lang?: HelpLanguage): ChoiceOption<Country>[] => [
+export const countryOptions = (lang?: HelpLanguage): ChoiceOption<Country>[] => ([
   { id: 'nl', nl: 'Nederland', text: ui('countryNl', lang), picture: <CountryFlag country="nl" /> },
   { id: 'be', nl: 'België (Vlaanderen)', text: ui('countryBe', lang), picture: <CountryFlag country="be" /> },
-];
+] as ChoiceOption<Country>[]).map((o) => (readAloudNow() ? { ...o, extra: <ModeSay text={o.text.help} lang={lang} /> } : o));
 
 /**
  * "In welk land werk je?" on a page of its own: in the first run right after the sector (both
@@ -36,7 +38,7 @@ export function CountryScreen({ lang, onDone, onBack }: {
   return (
     <div className="screen onboarding sector-screen country-screen max3-page" dir={lang?.dir}>
       {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-      <QuestionHead nl="In welk land werk je?" text={ui('countryTitle', lang)} hint={ui('countryHint', lang)} say lang={lang} />
+      <QuestionHead nl="In welk land werk je?" text={ui('countryTitle', lang)} hint={ui('countryHint', lang)} say auto lang={lang} />
       <ChoiceCards label={said(ui('countryTitle', lang))} onPick={onDone} options={countryOptions(lang)} dir={lang?.dir} />
     </div>
   );

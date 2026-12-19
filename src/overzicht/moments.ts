@@ -43,14 +43,14 @@ export interface Moment {
 const list = (ns: readonly (number | string)[]) => (ns.length > 1 ? `${ns.slice(0, -1).join(', ')} en ${ns[ns.length - 1]}` : String(ns[0]));
 
 export const MOMENTS: Moment[] = [
-  { id: 'reeks-gestopt', plek: 'openen', naam: 'Je reeks is gestopt', wanneer: 'Na een echte pauze: de reeks was 3 dagen of langer, en de leerling oefende op minder dan 3 van de laatste 7 dagen.', onthoudt: 'Eén keer per gestopte reeks.', code: 'stoppedToTell, src/lib/progress.ts' },
+  { id: 'reeks-gestopt', plek: 'openen', naam: 'Welkom terug', wanneer: 'Na een echte pauze (Bram zwaait: "Welkom terug!", de geleerde woorden en het record; sinds 19 december 2026 niet meer "Je reeks is gestopt"): de reeks was 3 dagen of langer, en de leerling oefende op minder dan 3 van de laatste 7 dagen.', onthoudt: 'Eén keer per gestopte reeks.', code: 'stoppedToTell, src/lib/progress.ts' },
 
   { id: 'melding', key: 'notice', plek: 'thuis-kaart', naam: 'Er is iets veranderd', wanneer: 'Een verandering in rechten, loon, ziekte, uitkering of veiligheid die na de eerste dag van de leerling in het logboek kwam.', onthoudt: 'Eén keer per melding (in de voortgang).', code: 'noticeFor, src/lib/notice.ts' },
   { id: 'werkregels', key: 'bridge', plek: 'thuis-kaart', naam: 'Wil je ook de werkregels leren?', wanneer: `Alleen in Taal, als ${Math.round(BRIDGE_SHARE * 100)}% van het eigen lespad af is.`, onthoudt: 'Eén keer (in de voortgang).', code: 'bridgeDue, src/lib/bridge.ts' },
   { id: 'bewaar', key: 'nudge', plek: 'thuis-kaart', naam: 'Bewaar je voortgang', wanneer: `Alleen op een telefoon die de voortgang kan kwijtraken, na ${NUDGE_FIRST} lessen. Daarna pas weer na ${NUDGE_AGAIN} lessen.`, onthoudt: 'Losse sleutel vloertaal:backup-nudge.', code: 'nudgeDue, src/lib/backupNudge.ts' },
   { id: 'waarom', key: 'reason', plek: 'thuis-kaart', naam: 'Waarom leer jij Nederlands?', wanneer: `Na ${REASON_AFTER} lessen, tot de leerling antwoordt of het wegzet.`, onthoudt: 'Eén keer (in de voortgang).', code: 'reasonDue, src/lib/reason.ts' },
 
-  { id: 'gelukt', plek: 'thuis-regel', naam: 'Gelukt?', wanneer: 'De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer.', onthoudt: 'Losse sleutel vloertaal:work-try-ask.', code: 'geluktDue, src/lib/workTry.ts' },
+  { id: 'gelukt', plek: 'thuis-regel', naam: 'Gelukt?', wanneer: 'De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel).', onthoudt: 'Losse sleutel vloertaal:work-try-ask.', code: 'geluktDue, src/lib/workTry.ts' },
   { id: 'toets', plek: 'thuis-regel', naam: 'Wat ken je al?', wanneer: `De eerste toets: vanaf ${INSTAP_FROM_LESSONS} les tot en met ${INSTAP_UNTIL_LESSONS} lessen. De tweede: na ${END_DAYS} dagen of ${END_UNITS} onderwerpen.`, onthoudt: 'In de voortgang.', code: 'toetsOffer, src/lib/toets.ts' },
 
   { id: 'noodzinnen', key: 'phrases', plek: 'uitslag', naam: 'Naar de noodzinnen', wanneer: 'Op de uitslag van de eerste les.', onthoudt: 'Eén keer (in de voortgang).', code: 'phrases, src/App.tsx' },

@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: 'امروز هنوز مانده',
     streakStopped: 'روزهای پشت سر همِ شما بعد از {n} روز قطع شد. امروز دوباره شروع کنید.',
     recordN: 'بهترین رکورد شما: {n} روز',
+    welcomeBack: 'خوش برگشتی!', // nieuw, nalezen
+    welcomeBackLine: 'خوشحالیم که دوباره آمدی. چیزهایی که یاد گرفتی از دست نرفته‌اند.', // nieuw, nalezen
     workWeek: 'هفتهٔ کاری شما',
     freeDaysN: 'روزهای آزاد: {n}. اگر یک روز جا بیندازید، روزهای پشت سر همِ شما قطع نمی‌شود.',
     restDay: 'روز آزاد',

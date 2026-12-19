@@ -4,12 +4,16 @@ import { KEYS } from './storageKeys';
  * Resume an interrupted lesson. A lesson is built from a seed (buildLesson), so the save keeps
  * the seed instead of the exercises: the same seed rebuilds the same list, and the mistakes that
  * come back are kept as indexes into that list. One save per lesson, in localStorage on this
- * device only; a save older than two days is dropped.
+ * device only; a save older than a week is dropped.
  */
 
 const KEY = KEYS.resume;
-/** A save older than this is not offered any more (and is removed). */
-export const RESUME_MAX_AGE = 2 * 24 * 60 * 60 * 1000;
+/**
+ * A save older than this is not offered any more (and is removed). A week since the UX round of
+ * 19 December 2026 (was two days): someone who practises 3 times a week, or comes back after a
+ * few days off, goes on where they stopped instead of starting the lesson again.
+ */
+export const RESUME_MAX_AGE = 7 * 24 * 60 * 60 * 1000;
 
 export interface LessonSave {
   lessonId: string;

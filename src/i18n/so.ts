@@ -130,6 +130,8 @@ const lang: HelpLanguageSource = {
     stillToDo: "Waxa maanta haray", // nieuw, nalezen // nagelezen AI 28 nov
     streakStopped: { one: "Maalmahaagii isku xigay waxay istaageen {n} maalin. Maanta mar kale bilow.", other: "Maalmahaagii isku xigay waxay istaageen {n} maalmood. Maanta mar kale bilow." }, // nieuw, nalezen // nagelezen AI 28 nov
     recordN: { one: "Kaagii ugu fiicnaa: {n} maalin", other: "Kaagii ugu fiicnaa: {n} maalmood" }, // nieuw, nalezen // nagelezen AI 28 nov
+    welcomeBack: 'Ku soo dhawoow mar kale!', // nieuw, nalezen
+    welcomeBackLine: 'Waan ku faraxsanahay inaad soo noqotay. Waxaad baratay ma lumin.', // nieuw, nalezen
     workWeek: "Toddobaadkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     freeDaysN: { one: "Maalin fasax ah: {n}. Haddii aad hal maalin seegto, maalmahaaga isku xiga way sii socdaan.", other: "Maalmo fasax ah: {n}. Haddii aad hal maalin seegto, maalmahaaga isku xiga way sii socdaan." }, // nieuw, nalezen // nagelezen AI 28 nov
     restDay: "Maalin fasax", // nieuw, nalezen // nagelezen AI 28 nov

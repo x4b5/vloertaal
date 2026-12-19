@@ -1,3 +1,4 @@
+import { setReadAloudNow } from '../lib/readAloud';
 import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
 import { tipForLesson } from '../content/culture';
 import { applyCalm } from '../lib/calm';
@@ -83,6 +84,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   const q = new URLSearchParams(location.search);
   // &listen=available|downloadable|downloading: a mocked on-device SpeechRecognition (see fakeListenApi).
   fakeListenApi(q.get('listen'));
+  // &voorlezen=1: the read-aloud mode (src/lib/readAloud.ts), as App sets it for a learner who has it on.
+  setReadAloudNow(q.get('voorlezen') === '1');
   // &lang=nl: the work-rules track (main.tsx turns RULES_TRACK on and loads its pack, with the
   // real rules course). &stub=1, or no rules units written yet: the small fixed stub course.
   if (lang === 'nl' && (q.get('stub') === '1' || !courseUnits('regels').length)) registerRulesCourse(toCourseUnits(RULES_STUB));
@@ -147,8 +150,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     const p = { ...emptyProgress, streak: n, lastDay: key(0), rest: rest ? [key(1)] : [] };
     return <Milestone streak={n} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} days={workWeek(p, today)} best={Number(q.get('best') ?? n)} freezes={rest ? 1 : 0} />;
   }
-  // The streak stopped at 12 (record 21), shown once on the next open.
-  if (shot === 'stopped') return <StreakStopped streak={12} best={21} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
+  // Back after a break (the streak stopped at 12, record 21, 37 words learned): "Welkom terug!", once on the next open.
+  if (shot === 'stopped') return <StreakStopped streak={12} best={21} words={37} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
   // &ids=w.a,w.b: only those pictures, also ones no lesson uses yet (drawn ahead of their lessons).
   if (shot === 'picgrid') return <PictureGrid q={q} />;
   // The kit's building blocks big, at 120 and at 48 px, light and dark: /?shot=kit&only=Hand&size=240.
