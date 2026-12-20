@@ -14,7 +14,8 @@ const D = 12;
 export default {
   // "de stap": the step (one small part of a task) — a task as three steps up to the tick at the top
   // (done). The boot stands on the step in the middle, its tread yellow: this step, now; the step
-  // below is done, the one above still to come. A memory picture ('hook').
+  // below is done, the one above still to come. A memory picture ('hook'). The tick is blue (drawing
+  // review, 20 December 2026: a green tick reads as "your answer is right" in the app).
   'w.stap': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={54} ry={4} />
@@ -30,7 +31,7 @@ export default {
         </g>
       ))}
       <Boot x={31} y={18} s={0.42} />
-      <Tick x={96} y={20} r={13} color={PAL.ok} shade={PAL.okShade} />
+      <Tick x={96} y={20} r={13} />
       <Shine d="M14 92V102" width={2.6} opacity={0.5} />
     </g>
   ),

@@ -128,6 +128,8 @@ const MOTION_ROUND4 = [
   'w.zwaaien', 'w.omhoog', 'w.omlaag',
   // "Weer en werk" (u.weather, 19 December 2026): the wind blows, a loose thing blows away (motion only).
   'w.waaien', 'w.wegwaaien',
+  // Drawing review (20 December 2026): "dragen" is now putting the hard hat on, and the hat comes down onto her head.
+  'w.dragen',
 ];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */

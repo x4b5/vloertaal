@@ -4,19 +4,6 @@ import { Bust } from './bust';
 
 /** Word pictures, group 6 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
-/** A soft grey rain cloud with drops, centred on (x, y). */
-function RainCloud({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M-14 16L-17 24M0 16L-3 24M14 16L11 24" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={0.7} at={[30, 6, 16, 22]}>
-        <path d="M-20 12A10 10 0 0 1 -18 -6A12 12 0 0 1 2 -14A11 11 0 0 1 20 -4A9 9 0 0 1 20 12Z" fill={PAL.mist} />
-      </Shade>
-      <Shine d="M-16 0A8 8 0 0 1 -8 -8" width={3} opacity={0.7} />
-    </g>
-  );
-}
-
 /** A crescent moon (yellow), centred on (x, y), radius r. */
 function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
   const d =
@@ -62,12 +49,22 @@ export default {
     </g>
   ),
 
-  // "niet fijn": Amina feels down — sad brows, heavy eyes looking down, the head bowed; a little
-  // grey rain cloud over her head
+  // "niet fijn": not nice — drawing review 20 December 2026: before, Amina looked sad under a grey rain
+  // cloud, nearly the same picture as "je zorgen maken" (Amina, worried, a grey cloud). Now something
+  // unpleasant happens TO her: harsh red noise lines come in from the left, and she flinches away from
+  // them, her eyes squeezed shut, a flat hand pressed against the side of her head. No person makes the
+  // noise (an angry person would be "boos" of the same lesson).
   'w.nietfijn': () => (
-    <g>
-      <Bust who="amina" x={54} y={120} scale={0.74} emotion="sad" tilt={7} bold />
-      <RainCloud x={92} y={22} s={0.95} />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Bust who="amina" x={68} y={122} scale={0.76} emotion="pain" tilt={12} bold reach={[
+        { side: 'l', pose: 'side', x: 50, y: 80, rotate: 12, scale: 0.5, elbow: [32, 108] },
+      ]} />
+      {/* The noise, coming in from the left edge */}
+      <g fill="none" stroke={PAL.red} strokeWidth="4.6">
+        <path d="M4 30L12 40L18 30L26 40L32 32" />
+        <path d="M2 56L10 52L14 60L22 54L30 58" />
+        <path d="M4 80L12 74L18 82L26 74L32 78" />
+      </g>
     </g>
   ),
 

@@ -1,5 +1,5 @@
 import type { JSX, ReactNode } from 'react';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import { Arrow, Box, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
@@ -114,16 +114,23 @@ export default {
     </g>
   ),
 
-  // "komen": to come — Jada waves someone over with her open hand; a big arrow comes to her
-  // from the other side. On the intro card the arrow comes in from the left to her.
-  // Once and slowly (someone arrives: it happens once).
+  // "komen": to come — 20 December 2026, drawing review: Henk walks over to Jada, a trail of
+  // footsteps behind him and a big arrow from him to her; Jada, who was waiting, looks up at him.
+  // No hand gesture: Jada's raised open hand (before) read as hello and looked almost the same as
+  // "je hand opsteken"; a beckoning finger calls a dog in many countries.
+  // On the intro card Henk walks in from the left to her (once: he comes once).
   'w.komen': () => (
     <g>
-      <Bust who="jada" x={80} y={120} scale={0.66} expr="pleased" reach={[{ side: 'l', x: 33, y: 70, rotate: -16, scale: 0.6, mirror: true, elbow: [38, 103] }]} />
-      <Motion x={24} y={30} dir={-150} spread={50} n={3} len={6} gap={6} color={PAL.sky} width={3.4} />
-      <Move kind="from" dx={-26} once>
-        <Arrow from={[2, 114]} to={[30, 114]} color={PAL.green} width={8} head={12} />
+      <Ground cx={60} cy={106} rx={54} ry={4} />
+      {/* The footsteps behind him */}
+      <g fill={PAL.steel}>
+        {[6, 15].map((x, i) => <ellipse key={x} cx={x} cy={i % 2 ? 106 : 110} rx="3.4" ry="1.8" />)}
+      </g>
+      <Figure who="jada" x={94} y={105} s={0.86} step={0} left expr="pleased" gaze={[1, -0.3]} />
+      <Move kind="from" dx={-22} once>
+        <Figure who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />
       </Move>
+      <Arrow from={[48, 50]} to={[78, 50]} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 

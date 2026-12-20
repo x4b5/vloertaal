@@ -3,8 +3,9 @@ import { Box, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "scannen": to scan — a hand holds a pistol-grip scanner up to a cardboard box; its red beam lies as
-  // a line across the barcode on the box's label, and a small green tick next to the label says it
-  // worked. On the intro card the scanner comes up to the box, then the beam and the tick appear (two
+  // a line across the barcode on the box's label, and a small blue tick next to the label says it
+  // worked (blue since the drawing review, 20 December 2026: a green tick reads as "your answer is
+  // right" in the app). On the intro card the scanner comes up to the box, then the beam and the tick appear (two
   // rounds: one item after the other).
   'w.scannen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -15,8 +16,8 @@ export default {
       <Move kind="show">
         <path d="M34 82L56 64V72Z" fill={PAL.red} opacity=".25" />
         <path d="M56 67H98" stroke={PAL.red} strokeWidth="2.8" />
-        <circle cx="100" cy="40" r="9" fill={PAL.okShade} />
-        <circle cx="100" cy="38.6" r="9" fill={PAL.ok} />
+        <circle cx="100" cy="40" r="9" fill={PAL.blueShade} />
+        <circle cx="100" cy="38.6" r="9" fill={PAL.blue} />
         <path d="M95.6 38.6L98.8 41.8L104.6 35.6" fill="none" stroke={PAL.white} strokeWidth="2.8" />
       </Move>
       {/* The hand with the scanner */}

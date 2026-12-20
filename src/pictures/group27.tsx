@@ -186,6 +186,12 @@ export default {
 
   // "zaterdag": Saturday — round 8 (5 December 2026): the week strip, all days empty, and the sixth day
   // (the first weekend day) filled in and ringed with a thick red marker ring.
+  // Drawing review 20 December 2026: the sixth column is only Saturday where the week starts on Monday (in
+  // Afghanistan and Iran it starts on Saturday, in many Arab countries on Sunday, and the weekend is not
+  // Saturday and Sunday everywhere; a right-to-left reader counts the columns the other way). No drawing of a
+  // day name is the same in every country, so "zaterdag" is now a memory picture (`picture: 'hook'`,
+  // src/content/cultureUnits.ts): shown on the intro card only, next to the gloss that names the day, never
+  // alone in "which picture is it?". The drawing itself did not change.
   'w.zaterdag': () => (
     <WeekSheet filled={(i) => i === 5} big={5}>
       <ellipse cx={midX(5)} cy={ROW_Y + ROW_H / 2} rx={13} ry={23} fill="none" stroke={PAL.red} strokeWidth="3.4" />

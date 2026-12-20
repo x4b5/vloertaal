@@ -272,27 +272,37 @@ export default {
     </g>
   ),
 
-  // "voordoen": to show how (by doing it first) — round 8 (5 December 2026): Henk, on the left, puts a
-  // box on top of his stack while Jada, on the right, watches him (a dotted line goes from his box to
-  // her); then she does the same on her own stack.
-  // On the intro card Henk puts his top box on first; then Jada puts hers on the same way.
-  // On the intro card it plays once and slowly (it happens once: a little story: first him, then her).
+  // "voordoen": to show how (by doing it first) — 20 December 2026, drawing review: Henk tightens the
+  // nut on a pipe with a spanner, a curved arrow shows the turn; Jada stands by with empty hands and
+  // watches his hands: a dotted line goes from her eyes to the spanner on the nut. The mirror of
+  // "nadoen" (groupHookB.tsx), where Bram holds the same spanner as Henk. Before (round 8), Henk put a
+  // box on a stack and a dotted arc went to Jada: that read as throwing or giving.
+  // On the intro card the spanner turns the nut (once and slowly: he shows it once).
   'w.voordoen': () => (
-    <g>
+    <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
-      <Figure who="henk" x={24} y={104} s={0.8} step={0.3} expr="pleased" near={[[18, -54], [22, -42]]} far={[[4, -56], [20, -48]]} />
-      <Box x={38} y={86} w={24} h={18} depth={8} />
-      <Move kind="from" dy={-22} once>
-        <Box x={38} y={68} w={24} h={18} depth={8} />
-      </Move>
-      <Figure who="jada" x={100} y={104} s={0.76} step={0.2} left expr="thinking" gaze={[1, 0.2]} />
-      <Box x={66} y={86} w={20} h={18} depth={7} />
-      <Move kind="then" dy={-22}>
-        <Box x={66} y={68} w={20} h={18} depth={7} />
-      </Move>
-      {/* She watches him: a dotted line from his box to her */}
-      <path d="M54 56Q72 30 90 34" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
-      <path d="M86 28L93 34.5L84 38" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      {/* The pipe on its foot, with the nut */}
+      <rect x="62" y="16" width="9" height="88" rx="1.6" fill={PAL.steel} />
+      <rect x="67.4" y="16" width="3.6" height="88" rx="1" fill={PAL.steelDark} />
+      <rect x="56" y="98" width="21" height="7" rx="1.4" fill={PAL.slate} />
+      <path d="M60.2 51L66.5 46.6L72.8 51V58L66.5 62.4L60.2 58Z" fill={PAL.slate} />
+      <Figure who="henk" x={28} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[14, -52], [21, -55]]}>
+        {/* The spanner in his hand (drawn in card units), its open end round the nut */}
+        <g transform={`scale(${1 / 0.86}) translate(-28 -105)`}>
+          <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
+            <path d="M44 56.4L57 55.2" stroke={PAL.steelDark} strokeWidth="7.4" />
+            <path d="M44 56.4L57 55.2" stroke={PAL.silver} strokeWidth="4.6" />
+            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.steelDark} strokeWidth="6.4" />
+            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.silver} strokeWidth="3.8" />
+          </Move>
+        </g>
+      </Figure>
+      {/* The turn */}
+      <CurveArrow from={[80, 70]} to={[54, 72]} bend={10} color={PAL.orange} width={4} head={8} />
+      {/* Jada watches his hands, empty-handed: a dotted line from her eyes to the spanner on the nut */}
+      <Figure who="jada" x={98} y={105} s={0.8} step={0} left expr="thinking" gaze={[1, 0.6]} />
+      <path d="M88 37L76 50" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" />
+      <path d="M81.4 49.6L75 52L76.4 45.4" fill="none" stroke={PAL.navy} strokeWidth="3" />
     </g>
   ),
 

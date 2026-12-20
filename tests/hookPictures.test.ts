@@ -23,6 +23,9 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // "veel" (u.basis, 5 December 2026, src/pictures/group35.tsx): a high pile of boxes, which alone
   // could be "de dozen". Owner's choice, 5 December 2026, after the didactics review.
   'w.veel',
+  // "zaterdag" (drawing review, 20 December 2026): the sixth column of the week strip is not Saturday in every
+  // country (the week starts on Saturday or Sunday in some), so the picture needs the gloss.
+  'w.zaterdag',
   // More words with a picture (the owner, 9 December 2026, src/pictures/groupBeeld.tsx): one plain
   // scene each, but a word of the same lesson looks too much like it, or it needs the gloss.
   'w.welkom', 'w.ondervierogen', 'w.uitbetalen', 'w.toeslag', 'w.ontslag', 'w.reisplanner', 'w.achteraan', 'w.vooraan',

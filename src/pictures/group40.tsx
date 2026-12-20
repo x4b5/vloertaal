@@ -79,17 +79,24 @@ export default {
     </g>
   ),
 
-  // "het werkoverleg": the team meeting — Henk and Amina behind a table with a paper on it; a
-  // speech bubble with dots between them.
+  // "het werkoverleg": the team meeting — 20 December 2026, drawing review: a team round one table:
+  // Amina, Henk and Bram side by side behind it, each with a paper in front of them; Henk, in the
+  // middle, talks (one speech bubble with dots). Before, only Henk and Amina sat at the table, and two
+  // people read as "a conversation" (see "het gesprek", w.gesprek), not as the team.
   'w.werkoverleg': () => (
     <g>
-      <Bust who="henk" x={32} y={96} scale={0.5} expr="pleased" />
-      <Bust who="amina" x={88} y={96} scale={0.5} expr="neutral" flip />
-      <Table x={8} y={86} w={104} />
-      <path d="M48 89L72 89L74 85L50 85Z" fill={PAL.paper} />
-      <path d="M53 87H66" stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
-      <Bubble x={42} y={12} w={36} h={22} tail="left">
-        <Dots cx={60} cy={23} gap={8} r={2.8} />
+      <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
+      <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
+      <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
+      <Table x={4} y={90} w={112} />
+      {[[16, 30], [50, 70], [86, 104]].map(([a, b]) => (
+        <g key={a}>
+          <path d={`M${a} 93H${b}L${b + 2} 89.4H${a + 2}Z`} fill={PAL.paper} />
+          <path d={`M${a + 4} 91.2H${b - 5}`} stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
+        </g>
+      ))}
+      <Bubble x={66} y={6} w={40} h={24} tail="left">
+        <Dots cx={86} cy={18} gap={9} r={3} />
       </Bubble>
     </g>
   ),
