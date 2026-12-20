@@ -181,7 +181,9 @@ export default {
     </g>
   ),
 
-  // "maandag": Monday — the week strip, only the first day filled in.
+  // "maandag": Monday — the week strip, only the first day filled in. Drawing review 20 December 2026: as
+  // "zaterdag", a memory picture (`picture: 'hook'`, src/content/work.ts): the first column is Monday only
+  // where the week starts on Monday, so it is shown on the intro card only, next to the gloss.
   'w.maandag': () => <WeekSheet filled={(i) => i === 0} big={0} />,
 
   // "zaterdag": Saturday — round 8 (5 December 2026): the week strip, all days empty, and the sixth day

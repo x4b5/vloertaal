@@ -72,7 +72,7 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // in a warm tint): the six of l.dates, "het weekend", "zaterdag", "overmorgen" and "elke dag".
     // "zaterdag" is a memory picture since the drawing review of 20 December 2026 (the sixth column is
     // not Saturday in every country): see tests/hookPictures.test.ts.
-    const weekWords = ['w.week', 'w.weekend', 'w.maandag', 'w.elkedag', 'w.totenmet', 'w.volgendeweek', 'w.vorigeweek', 'w.overmorgen', 'w.maand'];
+    const weekWords = ['w.week', 'w.weekend', 'w.elkedag', 'w.totenmet', 'w.volgendeweek', 'w.vorigeweek', 'w.overmorgen', 'w.maand'];
     for (const id of weekWords) expect(abstract).not.toContain(id);
     // 184 (2 November 2026, group33): "de deur", "op slot", "het onderdeel", "het cijfer" and "de
     // houdbaarheidsdatum" got a simple drawing.
@@ -181,8 +181,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 467 (19 December 2026): "Straks en morgen" (u.future), 17 time and grammar words without a picture.
     // 469 (19 December 2026): "Op het land" (u.field): "het seizoen" and "de rustdag".
     // 470 (19 December 2026): "Op de vrachtwagen" (u.truck): "de rijtijd".
-    // 471 (20 December 2026, drawing review): "zaterdag" became a memory picture.
-    expect(abstract.length).toBe(471);
+    // 471 (20 December 2026, drawing review): "zaterdag" became a memory picture; 472: "maandag" too.
+    expect(abstract.length).toBe(472);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -217,8 +217,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // portie 5, 21 more (230, 196); portie 6, the last 19 (211, 215).
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
     // "Weer en werk" (u.weather, 19 December 2026): 8 more (223).
-    // Drawing review (20 December 2026): "zaterdag" (224).
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(224);
+    // Drawing review (20 December 2026): "zaterdag" (224) and "maandag" (225).
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(225);
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
     // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).
@@ -325,7 +325,8 @@ describe('time words (group 27, the week strip)', { timeout: 20000 }, () => {
 
   it('each have their own look and a drawing of their own', async () => {
     const { default: words } = await import('../src/pictures/words');
-    expect(timeWords).toHaveLength(10);
+    // 9: "maandag" is a memory picture since the drawing review of 20 December 2026 (no `look` any more).
+    expect(timeWords).toHaveLength(9);
     expect(new Set(timeWords.map(lookKey)).size).toBe(timeWords.length);
     const drawn = timeWords.map((w) => svg(words[w.id]));
     expect(new Set(drawn).size).toBe(timeWords.length);
@@ -358,11 +359,12 @@ describe('time words (group 27, the week strip)', { timeout: 20000 }, () => {
     const { lesson: dates } = findLesson('l.dates')!;
     // maandag (l.dates) and zaterdag (l.agree) are in different units; put them in one lesson.
     const days = ['w.maandag', 'w.zaterdag', 'w.weekend'].map(byId);
-    // Since the drawing review of 20 December 2026 "zaterdag" is a memory picture (the sixth column is not
-    // Saturday in every country): it is never an option of a picture choice, the other two still are.
+    // Since the drawing review of 20 December 2026 "maandag" and "zaterdag" are memory pictures (a column of
+    // the week is not the same day in every country): never an option of a picture choice.
     for (const seed of SEEDS) {
-      const ex = dutchExercise(days[0], { ...dates, words: days }, createRng(seed));
+      const ex = dutchExercise(days[2], { ...dates, words: days }, createRng(seed));
       expect(ex.options.map((o) => o.id), `seed ${seed}`).not.toContain('w.zaterdag');
+      expect(ex.options.map((o) => o.id), `seed ${seed}`).not.toContain('w.maandag');
     }
     const drawn = days.map((d) => svg(words[d.id]));
     expect(new Set(drawn).size).toBe(days.length);

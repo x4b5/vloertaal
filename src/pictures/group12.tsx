@@ -484,10 +484,13 @@ export default {
 
   // "aanraken": to touch — a colleague's hand rests on Amina's shoulder. Since 5 December 2026 the
   // kit's flat hand seen from the side (pose "side"), palm down on the shoulder, about as long as
-  // her face; the colleague's navy sleeve comes in from the right.
+  // her face; the colleague's navy sleeve comes in from the right. Drawing review 20 December 2026:
+  // the hand of a man on a woman stays on purpose, as that is what the lesson is about (l.boundaries,
+  // "Blijf van me af."); her head now turns to the hand and she looks worried, so the touch is the
+  // point of the picture, not a friendly pat.
   'w.aanraken': () => (
     <g>
-      <Bust who="amina" x={48} y={124} scale={0.76} expr="thinking" />
+      <Bust who="amina" x={48} y={124} scale={0.76} emotion="worried" tilt={7} />
       {/* Henk's hand from off the card, flat on her sloping shoulder */}
       <Hand pose="side" x={95} y={105} rotate={-66} scale={0.74} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} mirror />
     </g>
