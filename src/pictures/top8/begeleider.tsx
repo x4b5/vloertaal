@@ -1,39 +1,38 @@
-import { useId, type JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { BUST_TORSO, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { PAL } from '../kit';
+
+/** A round badge with a five-pointed star, centred on (x, y), radius r: "the one who guides you". */
+function StarBadge({ x, y, r }: { x: number; y: number; r: number }) {
+  const star = Array.from({ length: 10 }, (_, i) => {
+    const a = (Math.PI / 5) * i - Math.PI / 2;
+    const k = i % 2 ? r * 0.36 : r * 0.78;
+    return `${(x + Math.cos(a) * k).toFixed(1)} ${(y + Math.sin(a) * k).toFixed(1)}`;
+  });
+  return (
+    <g>
+      <circle cx={x} cy={y} r={r} fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1.4" />
+      <path d={`M${star.join('L')}Z`} fill={PAL.white} />
+    </g>
+  );
+}
 
 export default {
-  // "de begeleider": the guide (the colleague who helps you in your first weeks) — Henk, the older
-  // colleague, stands next to Jada, the new worker, at a machine: he points at its control panel and
-  // explains (mouth open, mid-word); Jada looks at the panel and listens.
-  'w.begeleider': () => {
-    const id = `bg-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        {/* The machine: its body and the control panel */}
-        <path d="M30 22L38 14H86L78 22Z" fill={PAL.mist} />
-        <path d="M78 22L86 14V90L78 98Z" fill={PAL.slate} />
-        <Shade color={PAL.steel} opacity={1} at={[84, 60, 8, 40]}>
-          <rect x="30" y="22" width="48" height="76" rx="2" fill={PAL.mist} />
-        </Shade>
-        <rect x="36" y="28" width="36" height="30" rx="3" fill={PAL.slate} />
-        <rect x="40" y="32" width="18" height="10" rx="1.6" fill={PAL.ice} />
-        <circle cx="45" cy="50" r="4" fill={PAL.ok} />
-        <circle cx="58" cy="50" r="4" fill={PAL.red} />
-        <circle cx="66" cy="38" r="3.4" fill={PAL.yellow} />
-        <Shine d="M33 64V88" width={2.6} opacity={0.6} />
-        {/* Jada, the new worker, looking at the panel */}
-        <g transform="translate(34 126) scale(0.5) translate(-60 -134)">
-          {BUST_TORSO.jada(`${id}-j`)}
-          <CastHead who="jada" expr="thinking" gaze={[1, -0.8]} bold />
-        </g>
-        {/* Henk, explaining, pointing at the panel */}
-        <Bust who="henk" x={84.4} y={128} scale={0.56} expr="pleased" talk bold />
-        {/* His forearm in its sleeve, the kit's pointing hand (pose "press", 5 December 2026): the
-            fingertip on the panel, by the red button */}
-        <Hand pose="press" x={65} y={74.1} rotate={-4} scale={0.48} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={64} />
-      </g>
-    );
-  },
+  // "de begeleider": the guide (the colleague who helps you in your first weeks) — 20 December 2026,
+  // drawing review: ONE fixed person who stands out: Henk, big, in a light ring, with a yellow star
+  // badge on his jacket, his flat hand on the shoulder of Bram, the new worker, who is smaller,
+  // beside him. Before, Henk pointed at a machine and Jada watched, which read the same as
+  // "meelopen" (one points, the other looks) in the same lesson; that is now two people walking one
+  // behind the other.
+  'w.begeleider': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The light ring behind Henk: he is the one */}
+      <circle cx="74" cy="72" r="40" fill={PAL.yellowLight} opacity={0.4} />
+      {/* Bram, the new one, smaller */}
+      <Bust who="bram" x={30} y={124} scale={0.5} expr="pleased" bold />
+      {/* Henk, his flat hand on Bram's shoulder, his arm from his own shoulder */}
+      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 57, y: 106, rotate: -76, scale: 0.46, mirror: true, elbow: [62, 124] }]} />
+      <StarBadge x={88} y={106} r={7} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

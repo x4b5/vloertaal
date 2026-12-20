@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Move, PAL, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Vest } from './gear';
 import { Bust } from './bust';
 
@@ -26,27 +26,82 @@ function Factory({ x, y, w, color, shade }: { x: number; y: number; w: number; c
   );
 }
 
+/**
+ * The building of "de ingang" and "de uitgang" (./group51.tsx): a clay front with a flat roof, two
+ * windows and, in the middle, the open glass doors with the dark inside, an awning over them. The
+ * front stands on the ground at y 98; the doorway is x 30–90, y 28–98. Both words use the same
+ * building, so the only difference is which way the person goes (20 December 2026, drawing review).
+ */
+export function Entrance() {
+  return (
+    <g>
+      <Ground cx={60} cy={99} rx={54} ry={4} />
+      <Shade color={PAL.clayShade} opacity={1} at={[114, 56, 14, 50]}>
+        <rect x="10" y="14" width="100" height="84" rx="3" fill={PAL.clay} />
+      </Shade>
+      <rect x="6" y="8" width="108" height="9" rx="2" fill={PAL.slate} />
+      <rect x="15" y="30" width="10" height="14" rx="1.6" fill={PAL.ice} />
+      <rect x="95" y="30" width="10" height="14" rx="1.6" fill={PAL.ice} />
+      {/* The doorway: dark inside, the glass doors slid open */}
+      <rect x="30" y="28" width="60" height="70" rx="1.6" fill={PAL.slateDark} />
+      <rect x="30" y="28" width="7" height="70" rx="1.2" fill={PAL.ice} />
+      <rect x="83" y="28" width="7" height="70" rx="1.2" fill={PAL.ice} />
+      <rect x="26" y="21" width="68" height="8" rx="2" fill={PAL.yellow} />
+      <rect x="82" y="21" width="12" height="8" rx="2" fill={PAL.yellowShade} />
+      <Shine d="M13 22V56" opacity={0.45} />
+    </g>
+  );
+}
+
+/**
+ * Bram seen from behind, as a whole figure (no face: the back of his hard hat, his neck and ears,
+ * the back of his hi-vis vest with its silver braces and band), in the units of `Figure`: (x, y) is
+ * the ground between his feet, about 104 tall at s = 1. `step` lifts one heel: he walks away from us.
+ */
+function BramFromBehind({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
+  const [skin, skinShade] = SKIN.bram;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`} strokeLinejoin="round">
+      {/* Legs in navy work trousers with a light rim (the doorway behind is dark); the left heel up */}
+      <path d={limb([-6, -46], [-7, -8], 10, 8)} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.4" paintOrder="stroke" />
+      <path d={limb([6, -46], [6.5, -3], 10, 8)} fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.4" paintOrder="stroke" />
+      <rect x="-12" y="-9" width="10" height="6" rx="1.2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      <rect x="1.5" y="-4" width="10" height="5" rx="1.2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      {/* Arms hanging in blue sleeves, the hands below */}
+      <path d={limb([-13, -73], [-17, -48], 8, 6.4)} fill={PAL.blue} />
+      <path d={limb([13, -73], [17, -48], 8, 6.4)} fill={PAL.blueShade} />
+      <path d={limb([-17, -49], [-18, -40], 5.6, 4.4)} fill={skin} />
+      <path d={limb([17, -49], [18, -40], 5.6, 4.4)} fill={skinShade} />
+      {/* The back of the vest, the shade side on the right */}
+      <path d="M-12 -78H12Q15 -77 14.6 -73L12.4 -44H-12.4L-14.6 -73Q-15 -77 -12 -78Z" fill={PAL.orange} />
+      <path d="M6 -78H12Q15 -77 14.6 -73L12.4 -44H6Z" fill={PAL.orangeShade} />
+      <path d="M-7 -78V-46M7 -78V-46" stroke={PAL.silver} strokeWidth="3" />
+      <rect x="-13.6" y="-58" width="27.2" height="3.6" fill={PAL.silver} />
+      <rect x="-13.6" y="-55.2" width="27.2" height="1" fill={PAL.silverShade} />
+      {/* Neck with the blue collar, ears, the back of his head and of the hard hat */}
+      <rect x="-4.6" y="-88" width="9.2" height="11" rx="2" fill={skinShade} />
+      <path d="M-8 -78Q0 -81 8 -78L7 -76Q0 -79 -7 -76Z" fill={PAL.blue} />
+      <circle cx="-9.2" cy="-90" r="2.8" fill={skinShade} />
+      <circle cx="9.2" cy="-90" r="2.8" fill={skinShade} />
+      <path d="M-8.6 -93H8.6V-90Q8.6 -86 0 -86Q-8.6 -86 -8.6 -90Z" fill={PAL.brown} />
+      <path d="M-12 -92C-12 -100 -7 -105 0 -105C7 -105 12 -100 12 -92Z" fill={PAL.yellow} />
+      <path d="M5 -104C9 -102 12 -98 12 -92H8C8 -97 7 -101 5 -104Z" fill={PAL.yellowShade} />
+      <rect x="-14" y="-93.6" width="28" height="3.4" rx="1.2" fill={PAL.yellowShade} />
+    </g>
+  );
+}
+
 export default {
-  // "de ingang": the entrance — a building with its doors open and a big arrow going in
+  // "de ingang": the entrance — 20 December 2026, drawing review: Bram, seen from behind, walks in
+  // through the open doors, into the dark; a big arrow at his side points into the building. "de
+  // uitgang" (./group51.tsx) is the same building with Bram coming out, his face to us. Before,
+  // both were a door with an arrow to the right and read alike.
   'w.ingang': () => (
     <g>
-      <Ground cx={60} cy={105} rx={50} ry={4} />
-      {/* The building, flat roof */}
-      <Shade color={PAL.clayShade} opacity={1} at={[112, 70, 16, 50]}>
-        <rect x="14" y="30" width="92" height="74" rx="3" fill={PAL.clay} />
-      </Shade>
-      <rect x="10" y="24" width="100" height="10" rx="3" fill={PAL.slate} />
-      <rect x="20" y="42" width="14" height="14" rx="2" fill={PAL.ice} />
-      <rect x="86" y="42" width="14" height="14" rx="2" fill={PAL.ice} />
-      {/* The doorway: dark inside, glass doors slid open */}
-      <rect x="38" y="52" width="44" height="52" rx="2" fill={PAL.slateDark} />
-      <rect x="38" y="52" width="9" height="52" rx="1.5" fill={PAL.ice} />
-      <rect x="73" y="52" width="9" height="52" rx="1.5" fill={PAL.ice} />
-      {/* Awning over the door */}
-      <rect x="32" y="44" width="56" height="9" rx="2.5" fill={PAL.yellow} />
-      <rect x="74" y="44" width="14" height="9" rx="2.5" fill={PAL.yellowShade} />
-      <Arrow from={[24, 96]} to={[62, 76]} color={PAL.sky} width={9} head={14} />
-      <Shine d="M18 38V64" opacity={0.45} />
+      <Entrance />
+      <BramFromBehind x={52} y={96} s={0.62} />
+      {/* The arrow goes up from in front of the door into the dark: in */}
+      <Arrow from={[96, 112]} to={[72, 60]} color={PAL.sky} width={9} head={16} />
     </g>
   ),
 
@@ -128,13 +183,15 @@ export default {
     </g>
   ),
 
-  // "de buddy": the colleague who shows you around — Bram, the old hand, puts his hand on the shoulder of
-  // Jada, the new colleague; both pleased: he is her buddy.
+  // "de buddy": the colleague who shows you around — 20 December 2026, drawing review: Amina, the old
+  // hand, rests her flat hand on the shoulder of Jada, the new colleague; both pleased, close together:
+  // the two of them belong together. Two women: before, Bram laid his hand across Jada's chest, which
+  // is improper for many learners (a man's hand on a woman's chest) and was no real gesture either.
   'w.buddy': () => (
     <g>
-      <Bust who="jada" x={35} y={124} scale={0.58} expr="pleased" />
-      {/* His flat hand on her shoulder, his arm from his own shoulder (6 December 2026) */}
-      <Bust who="bram" x={86} y={122} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 58, y: 106, rotate: -96, scale: 0.46, mirror: true, elbow: [62, 121] }]} />
+      <Bust who="jada" x={36} y={120} scale={0.62} expr="pleased" />
+      {/* Her flat hand on Jada's shoulder, palm down, her arm from her own shoulder */}
+      <Bust who="amina" x={86} y={120} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 66, y: 99, rotate: -72, scale: 0.5, mirror: true, elbow: [74, 116] }]} />
     </g>
   ),
 
