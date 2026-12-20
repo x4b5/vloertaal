@@ -67,6 +67,9 @@ op het land, straks en morgen) in de vier Nederlandse stemmen: 718 clips (tak
 Tegoed vooraf 18.282, daarna 15.395. Nog open voor deze lessen: de zinnen (`s.`) en gesprekken
 (`c.`), geschat ± 14.300. Neem in Nederlandse stemmen altijd op met `clips=^(?!be\.)`: zonder
 die filter neemt de workflow ook de `be.`-clips op, die de app daar niet gebruikt.
+Dezelfde dag de zinnen (`s.`) en gesprekken (`c.`) van die lessen: 384 clips (tak
+`stem/zinnen-nieuwe-lessen`, `clips=^(?!be\.)`). `check` schatte 14.336, werkelijk 6.077 (42%).
+Tegoed daarna 9.051. Daarmee hebben de vier Nederlandse stemmen alles behalve de `be.`-clips.
 Later die dag (tak `stem/lichaamstaal-dec`): de twee lessen lichaamstaal (`l.bodylang`) en
 gebaren (`l.handsigns`) in de vier Nederlandse stemmen, 30 clips per stem (woorden, zinnen,
 gesprekje, chat en losse tegels). `check` schatte 2.336, werkelijk 1.072 (46%). Tegoed vooraf
