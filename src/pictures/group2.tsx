@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, CurveArrow, Ground, Hand, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
-import { Bust } from './bust';
+import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
+import { Bust, Figure } from './bust';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -55,27 +55,21 @@ export default {
     </g>
   ),
 
-  // "helpen": to help — Amina sweats under a heavy box; Bram's hand comes in from the right and lifts
-  // it from below. Round 7 (5 December 2026): Amina's face is free above the box, and one helping
-  // hand (palm up, Bram's blue sleeve off the right edge) under her box, so it is not "geholpen"
-  // (two whole figures carrying a box together). On the intro card the box goes up.
-  // On the intro card it plays once and slowly (it happens once: the box is lifted up once).
+  // "helpen": to help — someone helps someone up: Amina sits low on the floor and reaches up, Bram
+  // stands over her and takes her hand; their hands meet in the middle (round 8, the owner, 20 December
+  // 2026: the hand under a box with an arrow up did not read as "helpen"; a hand that pulls someone up
+  // is the picture of help in most countries). On the intro card she comes up a little, once.
   'w.helpen': () => (
     <g>
-      {/* Her hand on the side of the box, her arm from the shoulder (6 December 2026) */}
-      <Bust who="amina" x={36} y={114} scale={0.6} expr="disappointed" reach={[{ side: 'r', pose: 'side', x: 40, y: 110, rotate: 12, scale: 0.5, elbow: [50, 130], hold: (
-        <Move kind="from" dy={18} once><Box x={44} y={86} w={44} h={22} depth={11} /></Move>
-      ) }]} />
-      {/* Amina is straining: sweat drops */}
-      <path d="M12 40Q8 46 12 48Q16 46 12 40ZM58 36Q54 42 58 44Q62 42 58 36Z" fill={PAL.sky} />
-      <Move kind="from" dy={18} once>
-        {/* The helping hand: flat, palm up, under the box */}
-        <Hand pose="side" x={116} y={112} rotate={-92} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      <Ground cx={60} cy={112} rx={50} />
+      <Move kind="from" dy={8} once>
+        <Bust who="amina" x={30} y={138} scale={0.6} expr="disappointed" reach={[{ side: 'r', pose: 'side', x: 50, y: 76, rotate: 40, scale: 0.4, elbow: [40, 106] }]} />
       </Move>
-      <Arrow from={[100, 70]} to={[100, 24]} color={PAL.sky} width={7} head={11} />
+      <Figure who="bram" x={88} y={112} s={1.04} step={0.3} left expr="pleased" near={[[14, -57], [32, -41]]} />
+      {/* Their hands clasped: the kit's handshake, turned up the line from her hand to his */}
+      <Handshake x={53} y={71} s={0.4} rotate={-48} left={SKIN.amina} right={SKIN.bram} />
     </g>
   ),
-
 
   // "waar": where — a location pin with a question mark inside
   'w.waar': () => (
