@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
+import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 
@@ -86,20 +86,32 @@ export default {
     </g>
   ),
 
-  // "dragen": to wear — Amina wears her work gear: hard hat on her headscarf and a hi-vis vest, with a green tick
+  // "dragen": to wear (clothes, gear) — drawing review 20 December 2026: before, Amina simply had her gear
+  // on, with a green tick: that read as "well dressed" or as "het hesje" (the same lesson), and "dragen"
+  // also means "to carry". Now the act of putting it on: Amina, in her hi-vis vest, holds her hard hat by
+  // its brim with both hands and lowers it onto her head (short lines above it: it comes down). No tick,
+  // nothing carried.
+  // On the intro card the hat comes down onto her head.
   'w.dragen': () => (
     <g>
-      <Bust who="amina" x={56} y={116} scale={0.72} expr="joy" />
-      {/* Hi-vis vest over the fleece (drawn in the bust's own coordinates) */}
-      <g transform="translate(56 116) scale(0.72) translate(-60 -134)">
-        <path d="M24 134C24 114 30 104 40 100L50 112L54 134Z" fill={PAL.orange} />
-        <path d="M96 134C96 114 90 104 80 100L70 112L66 134Z" fill={PAL.orange} />
-        <path d="M96 134C96 116 92 108 86 103C88 114 88 124 86 134Z" fill={PAL.orangeShade} />
-        <path d="M24 122H53M67 122H96" stroke={PAL.silver} strokeWidth="7" />
-        <path d="M24 125H53M67 125H96" stroke={PAL.silverShade} strokeWidth="2" />
-      </g>
-      <HardHat x={56} y={48.5} s={0.44} worn />
-      <Tick x={96} y={84} r={14} />
+      <Bust who="amina" x={56} y={118} scale={0.72} expr="pleased" wear={(
+        <g>
+          <path d="M24 134C24 114 30 104 40 100L50 112L54 134Z" fill={PAL.orange} />
+          <path d="M96 134C96 114 90 104 80 100L70 112L66 134Z" fill={PAL.orange} />
+          <path d="M96 134C96 116 92 108 86 103C88 114 88 124 86 134Z" fill={PAL.orangeShade} />
+          <path d="M24 122H53M67 122H96" stroke={PAL.silver} strokeWidth="7" />
+          <path d="M24 125H53M67 125H96" stroke={PAL.silverShade} strokeWidth="2" />
+        </g>
+      )} reach={[
+        { side: 'l', pose: 'side', x: 32, y: 50, rotate: 6, scale: 0.5, elbow: [16, 82], keep: true, hold: (
+          <Move kind="from" dy={-12}>
+            <HardHat x={56} y={37} s={0.54} worn />
+          </Move>
+        ) },
+        { side: 'r', pose: 'side', x: 80, y: 50, rotate: -6, scale: 0.5, mirror: true, elbow: [96, 82] },
+      ]} />
+      {/* Short lines beside the hat: it is coming down */}
+      <path d="M18 10V22M94 10V22" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".75" />
     </g>
   ),
 
@@ -134,20 +146,26 @@ export default {
     </g>
   ),
 
-  // "help": Jada calls for help — both arms up, waving her hands, mouth open in a shout
+  // "help": Jada calls for help — both arms up, waving her hands. Drawing review 20 December 2026: with a
+  // calm face the raised arms read as "hooray"; now her face is afraid (brows pulled up), her mouth wide
+  // open in a shout, and short red shout lines come out of her mouth on both sides.
   'w.help': () => (
     <g>
       {/* Arms raised high in a V, from her shoulders (6 December 2026): the kit's open hands, about
           as long as her face */}
-      <Bust who="jada" x={60} y={124} scale={0.62} expr="thinking" reach={[
+      <Bust who="jada" x={60} y={124} scale={0.62} emotion="afraid" reach={[
         { side: 'l', x: 25, y: 60, rotate: -16, scale: 0.6, elbow: [30, 85] },
         { side: 'r', x: 95, y: 60, rotate: 16, scale: 0.6, mirror: true, elbow: [90, 85] },
       ]} />
-      {/* Mouth a little open: calling out */}
+      {/* The mouth wide open: a shout */}
       <g transform="translate(60 124) scale(0.62) translate(-60 -134)">
-        <ellipse cx="60" cy="76.6" rx="3.4" ry="2.4" fill="#5a2a24" />
+        <path d="M54.6 74.4Q60 72.6 65.4 74.4Q65.4 81.6 60 82.4Q54.6 81.6 54.6 74.4Z" fill="#5a2a24" />
+        <path d="M56.6 80.2Q60 78.4 63.4 80.2Q62 82 60 82.2Q58 82 56.6 80.2Z" fill="#c0605a" />
       </g>
-      {/* Waving / shouting lines */}
+      {/* Shout lines out of her mouth, both sides */}
+      <Motion x={60} y={87} dir={180} spread={40} n={3} len={4.6} gap={14.6} color={PAL.red} width={2.8} />
+      <Motion x={60} y={87} dir={0} spread={40} n={3} len={4.6} gap={14.6} color={PAL.red} width={2.8} />
+      {/* Waving lines by her hands */}
       <Motion x={14} y={26} dir={-150} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
       <Motion x={106} y={26} dir={-30} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
       <ExclaimMark x={60} y={22} size={26} color={PAL.red} />
