@@ -1310,6 +1310,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   .foot-inner { max-width: 592px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
   .foot-actions { flex: 1; justify-content: flex-end; flex-wrap: nowrap; }
   .foot-actions .btn-go { flex: 0 0 260px; }
+  /* Continue alone in the footer (a word card, a tip): as wide as the card above it (the owner,
+     20 December 2026: "niet alleen rechts, over de breedte van de woordkaart"). Beside feedback
+     or a second button it keeps its 260 px. */
+  .foot-inner:not(:has(.feedback)) { width: 100%; }
+  .foot-inner:not(:has(.feedback)) .foot-actions > .btn-go:only-child { flex: 1 1 100%; }
   .foot-actions .btn-ghost { flex: 0 1 auto; margin-inline-end: auto; }
   .feedback { flex: 1; margin: 6px 0; }
   .feedback + .foot-actions { flex: none; }
@@ -6250,6 +6255,14 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .wt-slider input[type='range']:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; border-radius: 8px; }
 .wt-now { margin: 0; text-align: center; font-size: 1.15rem; }
 .wt-now .wt-now-nl { display: block; font-weight: 700; font-size: 1.3rem; }
+/* "Tijd per woord" on a new word's card (IntroCard): a turtle in the card's corner opens the slider
+   under the card. Quiet until tapped (ink-2), blue while open. */
+.intro-card { position: relative; }
+.intro-time-btn { position: absolute; top: 6px; inset-inline-end: 6px; color: var(--ink-2); font-size: 1rem; }
+.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
+.intro-time { margin-top: 12px; }
+/* A card without a picture starts with its meaning: room above it, so a long one never runs under the turtle. */
+.intro-word-only:has(> .intro-time-btn) { padding-top: 44px; }
 .wt-bar { display: flex; gap: 3px; height: 34px; margin: 6px 0 0; }
 .wt-seg { display: flex; align-items: center; justify-content: center; min-width: 26px; border-radius: 8px; transition: flex-grow 0.25s ease; }
 .wt-seg-see, .wt-part-see .wt-dot { background: var(--concrete); color: var(--ink); border: 2px solid var(--line); }

@@ -291,11 +291,13 @@ describe('on the word card', () => {
     expect(out).toContain(ar.ui.sayItQuietly!);
   });
 
-  it('adds no button: the card keeps its one speaker', () => {
+  it('adds no button: the card keeps its one speaker (and the turtle of "Tijd per woord", 20 December 2026)', () => {
     for (const soundOff of [false, true]) {
       const html = card({ lang: pl, soundOff });
       expect(line(html)).not.toMatch(/<button|tabindex|role="button"|<a /);
-      expect(html.match(/<button/g)?.length, String(soundOff)).toBe(1);
+      expect(html.match(/<button/g)?.length, String(soundOff)).toBe(2);
+      expect(html.match(/<button[^>]*class="speak /g)?.length, String(soundOff)).toBe(1);
+      expect(html).toContain('intro-time-btn');
     }
   });
 
