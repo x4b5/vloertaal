@@ -237,27 +237,24 @@ export default {
     </g>
   ),
 
-  // "naast": next to — 20 December 2026, drawing review: a wooden shelf with two things side by side
-  // on it, touching: a cardboard box on the left and, right next to it, a blue crate; a blue bracket
-  // over them joins the two. No arrow any more: the big arrow down onto the crate (round 8)
-  // read as "put down" or "downstairs" ("beneden"); a ring would be "aanwijzen", an arrow "daar".
+  // "naast": next to ("De wc is daar, naast de kantine.") — drawing review 20 December 2026, round 2:
+  // on the floor a big cardboard box and, right against it, a blue crate; the crate is the one meant,
+  // marked with the app's own yellow glow (as "jij" marks the one person meant). No shelf (it read as a
+  // rack, "boven/beneden") and no bracket (it read as a handle); no arrow down ("neerzetten", "beneden"),
+  // no ring ("aanwijzen"), no arrow sideways ("daar").
   'w.naast': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The shelf: two uprights and the board */}
-      <rect x="6" y="20" width="5" height="86" rx="1" fill={PAL.steelDark} />
-      <rect x="109" y="20" width="5" height="86" rx="1" fill={PAL.steelDark} />
-      <rect x="4" y="88" width="112" height="7" rx="1.6" fill={PAL.wood} />
-      <rect x="4" y="93" width="112" height="2.4" fill={PAL.woodShade} />
-      {/* The box on the left */}
-      <Box x={14} y={46} w={44} h={42} depth={12} />
-      {/* The blue crate right next to it, against the box */}
-      <Shade color={PAL.blueShade} opacity={1} at={[100, 70, 10, 40]}>
-        <rect x="60" y="54" width="42" height="34" rx="2" fill={PAL.blue} />
+      <Ground cx={60} cy={100} rx={54} ry={4} />
+      {/* The one meant: the yellow glow behind the crate */}
+      <ellipse cx={86} cy={74} rx={30} ry={32} fill={PAL.yellowLight} opacity=".85" />
+      {/* The big box on the left */}
+      <Box x={10} y={46} w={50} h={54} depth={13} />
+      {/* The blue crate right against it */}
+      <Shade color={PAL.blueShade} opacity={1} at={[104, 80, 10, 36]}>
+        <rect x="62" y="64" width="44" height="36" rx="2" fill={PAL.blue} />
       </Shade>
-      <rect x="60" y="54" width="42" height="5" rx="1.6" fill={PAL.blueLight} />
-      <rect x="72" y="65" width="18" height="6" rx="2" fill={PAL.blueShade} />
-      {/* The bracket over the two: these two belong side by side */}
-      <path d="M34 30V22H81V46" fill="none" stroke={PAL.sky} strokeWidth="5" />
+      <rect x="62" y="64" width="44" height="5" rx="1.6" fill={PAL.blueLight} />
+      <rect x="75" y="76" width="18" height="6" rx="2" fill={PAL.blueShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -4246,7 +4246,7 @@ export const dataUnit = unit('data', 'Numbers and details', 'Getallen en gegeven
     'dates',
     'Days and dates',
     [
-      ['maandag', 'maandag', 'Monday', '📅', { look: 'kalender/maandag' }],
+      ['maandag', 'maandag', 'Monday', '📅', 'hook'],
       ['week', 'de week', 'the week', '🗓️', { look: 'kalender/week' }],
       ['maand', 'de maand', 'the month', '🌙', { look: 'kalender/maand' }],
       ['volgendeweek', 'volgende week', 'next week', '⏭️', { look: 'kalender/volgendeweek' }],
