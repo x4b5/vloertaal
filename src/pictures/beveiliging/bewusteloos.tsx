@@ -1,11 +1,14 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { Bubble, Ground, Hand, Motion, PAL, SKIN, Shade, Shine, QuestionMark } from '../kit';
+import { Bubble, Ground, Motion, PAL, SKIN, Shade, Shine, QuestionMark } from '../kit';
+import { Bust } from '../bust';
 
 export default {
   // "bewusteloos": unconscious (the person does not wake up) — Bram lies on his back on the floor, eyes
-  // closed, an arm limp on the floor; a helper's hand comes down and shakes his shoulder (short lines) and
-  // asks "hello?" (a speech bubble with a question mark), but he does not react.
+  // closed, an arm limp on the floor; Amina kneels behind him, taps his SHOULDER and asks "hello?", and
+  // he does not answer. Drawing review 20 December 2026: before, a hand from above pressed on his chest
+  // with shake lines, the picture of CPR; now it is the same scene as w.aanspreekbaar, without his
+  // open eyes and his answer, so the two words differ in exactly that.
   'w.bewusteloos': () => (
     <g strokeLinejoin="round">
       <Ground cx={62} cy={104} rx={52} ry={4} />
@@ -25,13 +28,14 @@ export default {
       <g transform="translate(44 90) rotate(-90) scale(.56) translate(-60 -96)">
         <CastHead who="bram" emotion="rest" gaze={[0, 0]} />
       </g>
-      {/* The helper's hand shakes his shoulder */}
-      <Hand pose="open" x={58} y={46} rotate={180} scale={0.66} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} />
-      <Motion x={60} y={66} dir={0} spread={40} n={2} len={7} gap={14} color={PAL.line} width={3} />
-      <Motion x={60} y={66} dir={180} spread={40} n={2} len={7} gap={14} color={PAL.line} width={3} />
+      {/* Amina kneels behind him and taps his shoulder with a flat hand, asking (as in w.aanspreekbaar) */}
+      <Bust who="amina" x={90} y={81} scale={0.5} expr="neutral" talk tilt={-8} flip reach={[
+        { side: 'l', pose: 'side', x: 58, y: 84, rotate: -150, scale: 0.42, mirror: true, elbow: [70, 70] },
+      ]} />
+      <Motion x={54} y={74} dir={-110} spread={50} n={2} len={5} gap={4} color={PAL.line} width={2.6} />
       {/* "Hello? Can you hear me?" No answer */}
-      <Bubble x={76} y={14} w={34} h={30} tail="left">
-        <QuestionMark x={93} y={29} size={24} color={PAL.sky} />
+      <Bubble x={74} y={4} w={34} h={26} tail="left">
+        <QuestionMark x={91} y={17} size={20} color={PAL.sky} />
       </Bubble>
     </g>
   ),
