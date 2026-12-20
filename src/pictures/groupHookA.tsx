@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, ExclaimMark, Ground, Hand, Motion, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
+import { Box, Clock, ExclaimMark, Ground, Hand, Motion, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -70,18 +70,24 @@ function Key({ x, y, rotate = 0, s = 1 }: { x: number; y: number; rotate?: numbe
 }
 
 export default {
-  // "je zorgen maken": to worry — Amina with worried brows, a grey cloud over her head that she
-  // carries around (a small thought bubble, nothing in it but the cloud).
+  // "je zorgen maken": to worry — drawing review 20 December 2026: before, Amina with a grey cloud in a
+  // thought bubble, nearly the same as "niet fijn" (Amina, sad, a rain cloud). Now she has something
+  // concrete on her mind: in a light thought cloud the alarm clock with a red "!" (will I make it in
+  // time?), and she rests her cheek against her hand, worried brows: brooding over it.
   'w.zorgenmaken': () => (
     <g>
-      <Bust who="amina" x={50} y={126} scale={0.82} emotion="worried" tilt={-4} bold />
-      <circle cx="80" cy="44" r="3" fill={PAL.line} />
-      <circle cx="87" cy="35" r="4.4" fill={PAL.line} />
+      <Bust who="amina" x={46} y={126} scale={0.82} emotion="worried" tilt={-4} bold reach={[
+        { side: 'l', pose: 'side', x: 31, y: 100, rotate: 16, scale: 0.56, elbow: [22, 128] },
+      ]} />
+      <circle cx="74" cy="50" r="2.6" fill={PAL.line} />
+      <circle cx="80" cy="42" r="3.8" fill={PAL.line} />
+      {/* The thought cloud, light, with the alarm clock and a red "!" in it */}
       <g>
-        <path d="M78 30Q72 30 72 23Q72 16 80 16Q82 7 93 8Q102 4 107 13Q115 14 114 22Q114 30 106 30Z" fill={PAL.steelDark} transform="translate(0 3)" />
-        <path d="M78 30Q72 30 72 23Q72 16 80 16Q82 7 93 8Q102 4 107 13Q115 14 114 22Q114 30 106 30Z" fill={PAL.steel} />
-        <Shine d="M80 19Q84 12 92 12" width={2.6} opacity={0.4} />
+        <path d="M82 40Q72 40 72 31Q72 22 81 21Q82 8 96 8Q108 5 112 16Q118 19 117 28Q117 40 106 40Z" fill={PAL.mist} transform="translate(0 3)" />
+        <path d="M82 40Q72 40 72 31Q72 22 81 21Q82 8 96 8Q108 5 112 16Q118 19 117 28Q117 40 106 40Z" fill="#f2f6f8" />
       </g>
+      <Clock cx={92} cy={26} r={10} hour={8} minute={55} bells />
+      <ExclaimMark x={110} y={26} size={14} color={PAL.red} />
     </g>
   ),
 

@@ -248,13 +248,15 @@ export default {
 
 
   // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark
-  // in her speech bubble.
+  // in her speech bubble. Drawing review 20 December 2026: the raised hand was mirrored, so its thumb
+  // pointed outward; an open hand with the palm to us has its thumb on the side of the head (as in
+  // "je hand opsteken" and "hallo"), so the hand is no longer mirrored.
   // On the intro card her hand goes up, then the bubble with the question mark appears.
   // On the intro card it plays once and slowly (it happens once: one question is asked).
   'w.vraagstellen': () => (
     <g>
       {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, mirror: true, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
       <Move kind="show">
         <Bubble x={8} y={6} w={42} h={34} tail="right">
           <QuestionMark x={29} y={23} size={26} color={PAL.sky} />

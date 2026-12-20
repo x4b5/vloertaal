@@ -1,32 +1,38 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
-import { Bust } from '../bust';
+import { Move, PAL, Shine } from '../kit';
 
 export default {
-  // "de oogdouche": the eye wash — Bram bends over the green eye wash bowl on the wall, holding its rim, and
-  // the two jets of water rise from the nozzles into his eyes. Water going UP into the eyes is what tells it
-  // from eye drops.
-  // On the intro card the water keeps rising along the jets (three rounds).
+  // "de oogdouche": the eye wash — drawing review 20 December 2026: before, Bram stood over the bowl with his
+  // eyes squeezed shut and the water ran down his cheeks, so the picture read as "crying" (and the water did
+  // not come from anywhere). Now it is the green eye wash sign of ISO 7010 (E011) that hangs over every eye
+  // wash on the work floor: a white head in profile, bent forward, and a jet of water that rises from the
+  // nozzle below UP into the open eye, with a little spray where it hits. A sign learners really see at work,
+  // and the water clearly goes into the eye, not out of it.
+  // On the intro card the water keeps rising along the jet (three rounds).
   'w.oogdouche': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* Bram, his face close over the bowl */}
-      <Bust who="bram" x={60} y={142} scale={1} expr="neutral" squint />
-      {/* The bowl in front of his chin */}
-      <Shade color={PAL.greenShade} opacity={1} at={[100, 108, 14, 10]}>
-        <path d="M18 100H102L96 110Q94 116 88 116H32Q26 116 24 110Z" fill={PAL.green} />
-      </Shade>
-      <rect x="16" y="97" width="88" height="6" rx="1.5" fill={PAL.greenShade} />
-      {/* The two nozzles and the jets straight up into his eyes, with a little spray */}
-      <rect x="43" y="89" width="8" height="9" rx="1" fill={PAL.steel} />
-      <rect x="69" y="89" width="8" height="9" rx="1" fill={PAL.steel} />
-      <path d="M47 88Q45 80 48 74M73 88Q75 80 72 74" fill="none" stroke={PAL.ice} strokeWidth="4.6" opacity=".95" />
-      <path d="M47 88Q45 80 48 74M73 88Q75 80 72 74" fill="none" stroke={PAL.sky} strokeWidth="1.6" opacity=".8" />
-      <path d="M43 72L39 69M48 69V65M77 72L81 69M72 69V65" stroke={PAL.sky} strokeWidth="2" />
-      <Move kind="from" dy={12}>
-        <circle cx="45.6" cy="81" r="2" fill={PAL.white} />
-        <circle cx="74.4" cy="81" r="2" fill={PAL.white} />
+      {/* The depth edge and the green plate (as "de EHBO") */}
+      <rect x="12" y="12" width="96" height="96" rx="3" fill={PAL.okShade} transform="translate(0 4)" />
+      <rect x="12" y="12" width="96" height="96" rx="3" fill={PAL.ok} />
+      {/* Shoulders, cut off by the plate's lower edge */}
+      <path d="M16 108V100Q18 86 34 82L50 80Q60 84 66 94L72 108Z" fill={PAL.white} />
+      {/* The head in profile, facing right, bent forward over the jet; the open eye a green almond */}
+      <g transform="rotate(22 56 58)">
+        <path d="M42 90V78C32 74 26 64 26 52C26 34 40 22 56 22C70 22 78 30 80 40L81 45L89 55Q89.6 57.4 86 58.4V61.6L84 63.4L86 66.4Q86 74 78 75L66 76L64 90Z" fill={PAL.white} />
+        <path d="M71 46.4Q76.4 42.6 81.6 46Q76.6 50.6 71 46.4Z" fill={PAL.ok} />
+        <circle cx="77.4" cy="46.2" r="2.1" fill={PAL.okShade} />
+        <path d="M71.4 40.6Q76.4 38.2 81.2 40.4" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
+      </g>
+      {/* The nozzle below, and the jet rising from it, round the nose and into the eye; spray bursts out
+          where it hits */}
+      <rect x="93" y="100" width="14" height="5" rx="1" fill={PAL.white} />
+      <rect x="98" y="93" width="4" height="8" rx="1" fill={PAL.white} />
+      <path d="M100 92Q101.4 57 86 54.4" fill="none" stroke={PAL.white} strokeWidth="4.2" />
+      <path d="M89.6 49.6L92.6 45.4M93 53L98 51.2" stroke={PAL.white} strokeWidth="2.4" />
+      <Move kind="from" dy={18}>
+        <circle cx="99" cy="70" r="1.5" fill={PAL.ok} />
       </Move>
-      <Shine d="M26 106H42" width={2.6} opacity={0.55} />
+      <Shine d="M18 22V40" width={3} opacity={0.4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
