@@ -1,4 +1,4 @@
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -91,7 +91,9 @@ describe('which texts go in a sector file', () => {
 });
 
 describe('the build', () => {
-  const out = mkdtempSync(join(tmpdir(), 'vloertaal-work-'));
+  // The real path: on a Mac the temp folder (/var/folders/…) is a link to /private/var/…, and the
+  // pack's own import of ./registry.js and the test's import would then be two module copies.
+  const out = realpathSync(mkdtempSync(join(tmpdir(), 'vloertaal-work-')));
   afterAll(() => rmSync(out, { recursive: true, force: true }));
 
   it('gives the language’s file the core and a named file per sector, which together are the source', async () => {
