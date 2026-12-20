@@ -337,6 +337,11 @@ The limits:
 - **Short and once**: 0.4–2 s per movement, it plays once and starts just after the word's sound (0.4 s). A tap on
   the card's speaker says the word again and plays the movement again: no extra button (max. 3).
   No loop, at most two plays in a row, no step shorter than 0.4 s, no flashing (WCAG 2.3.1).
+- **It waits for the word** (the owner, 20 December 2026: "in het begin verspreidt het en
+  vervolgens wordt de hele beweging getoond"). Since the meaning comes first and the Dutch word a
+  moment later (14 December 2026), the picture stands at its start (paused, `pic-wait` on the card)
+  until the word is said, and only then moves. Before, it started with the card and started again
+  with the word: half a movement, a jump back, and then the whole movement.
 - **One movement at a time** with "Zeg het hardop" under the card (src/lib/sayAloud.ts, 5 November
   2026): its line appears once the word has sounded, but its three "your turn" dots wait until the
   picture is still (Element.getAnimations), so the picture and the invitation never move together.

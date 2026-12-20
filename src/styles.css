@@ -1913,6 +1913,14 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   62% { opacity: 1; }
   100% { transform: none; opacity: 1; }
 }
+/* Until the word is said (IntroCard's pic-wait: the meaning comes first, the Dutch word a moment
+   later), a moving picture waits at its start, so it moves once, with the word; it does not start
+   on its own and then again with the word (the owner, 20 December 2026: "in het begin verspreidt
+   het en vervolgens wordt de hele beweging getoond"). The word said, the picture is drawn anew
+   (a new key) without pic-wait, and moves. */
+/* Not !important (the reduced-motion rule must win): a selector stronger than every moving rule
+   above ((0,6,0) against at most (0,5,0)), and after them. */
+.card.intro-card.pic-wait .word-pic:has([class*="mv-"]) [class*="mv-"] { animation-play-state: paused; }
 .word-emoji { display: inline-flex; align-items: center; justify-content: center; }
 
 /* Dev page /?shot=pictures */
