@@ -173,3 +173,23 @@ describe('in Settings (Lessen, under Tempo)', () => {
     expect(localStorage.getItem(KEYS.firstTimes)).toBeNull();
   });
 });
+
+describe('on the word card itself (the owner, 20 December 2026)', () => {
+  const pl = getHelpLanguage('pl');
+  // The work-rules track: its screens are Dutch (dutchUi, src/lib/track.ts).
+  const nl = { ...pl, code: 'nl' } as typeof pl;
+  beforeAll(async () => { await loadPictures(); });
+  const card = (props: { lang?: ReturnType<typeof getHelpLanguage>; demo?: boolean }) =>
+    renderToStaticMarkup(createElement(IntroCard, { ex: { kind: 'intro', word: { id: 'w.helm', nl: 'de helm', en: 'the helmet', emoji: '⛑️' } }, locked: false, onAnswer: () => {}, ...props }));
+
+  it('a turtle in the card that opens the slider; closed at first, so the card stays calm', () => {
+    const html = card({ lang: pl });
+    expect(html).toMatch(/<button type="button" class="icon-btn intro-time-btn" aria-expanded="false" aria-controls="intro-time" aria-label="Tijd per woord \(Czas na słowo\)"/);
+    expect(html).not.toContain('type="range"');
+  });
+
+  it('not on the example card in Settings (the slider is there already), nor in the Dutch-only track', () => {
+    expect(card({ lang: pl, demo: true })).not.toContain('intro-time-btn');
+    expect(card({ lang: nl })).not.toContain('intro-time-btn');
+  });
+});

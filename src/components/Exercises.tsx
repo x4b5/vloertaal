@@ -14,13 +14,14 @@ import { breakable, sentences, wordSize } from '../lib/dutch';
 import { SpokenWords, useWordLight } from './SpokenWords';
 import { RecordYourself } from './RecordYourself';
 import { SpeedSlider } from './SpeedSlider';
+import { WordTimeSlider } from './WordTimeSlider';
 import { useSpeakSpeed } from './useSpeakSpeed';
 import { tilesMatchLine } from '../lib/wordLight';
 import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
 import { PointingHand } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
@@ -274,12 +275,18 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   const [play, setPlay] = useState(0);
   // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
   const [nlShown, setNlShown] = useState(false);
+  // "Tijd per woord" on the card itself (the owner, 20 December 2026: the time is set where it is
+  // felt, docs/ontwerpprincipes.md 3): the turtle in the card's corner opens the slider under it.
+  // A new step plays the card again with that time (`run`), so the learner feels the change at once.
+  const [timeOpen, setTimeOpen] = useState(false);
+  const [run, setRun] = useState(0);
+  const timeHere = !demo && !dutchUi(lang);
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
     const t = window.setTimeout(() => setNlShown(true), wordAfterMeaningMs());
     return () => window.clearTimeout(t);
-  }, [word]);
+  }, [word, run]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
   // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
   // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
@@ -294,6 +301,15 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       <Prompt text={ui('tapToHear', lang)} quiet={!hint} />
       {/* Abstract words get no picture (it would mislead): a calm word card, gloss + word + sound. */}
       <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}`}>
+        {timeHere && (
+          <button
+            type="button" className={`icon-btn intro-time-btn${timeOpen ? ' is-open' : ''}`}
+            aria-expanded={timeOpen} aria-controls="intro-time" aria-label={`Tijd per woord${ui('wordTime', lang).help ? ` (${ui('wordTime', lang).help})` : ''}`}
+            onClick={() => setTimeOpen((o) => !o)}
+          >
+            <SlowIcon size={26} />
+          </button>
+        )}
         {introPicture(word) && <WordPicture key={play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
@@ -314,6 +330,11 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
           </span>
         </div>
       </div>
+      {timeHere && timeOpen && (
+        <div className="wt intro-time" id="intro-time">
+          <WordTimeSlider lang={lang} onStep={() => setRun((n) => n + 1)} />
+        </div>
+      )}
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
           once the Dutch word is there (before, its place is kept). */}
       {!dutchUi(lang) && (nlShown

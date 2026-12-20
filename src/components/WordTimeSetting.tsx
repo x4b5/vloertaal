@@ -4,14 +4,15 @@ import type { HelpLanguage, UiKey } from '../i18n/types';
 import type { Word } from '../content/types';
 import { stillMotion } from '../lib/calm';
 import { ECHO_GAP_MS, turnMs } from '../lib/sayAloud';
-import { setWordTimeStep, WORD_TIME_NL, WORD_TIME_STEPS, wordTimeFactor, wordTimeStep } from '../lib/wordTime';
+import { wordTimeFactor, wordTimeStep } from '../lib/wordTime';
 import { Bi } from './Bi';
 import { IntroCard, wordAfterMeaningMs } from './Exercises';
-import { SayIcon, SlowIcon, SpeakerIcon } from './Icons';
+import { SayIcon, SpeakerIcon } from './Icons';
 import { NlPair } from './NlPair';
+import { WordTimeSlider } from './WordTimeSlider';
 
-/** The name of each step ("Tijd per woord", src/lib/wordTime.ts), left (most time) to right. */
-export const WORD_TIME_KEYS: readonly UiKey[] = ['wordTimeLots', 'wordTimeMore', 'tempoNormal', 'wordTimeLess', 'wordTimeLittle'];
+/** The names of the steps: with the slider (src/components/WordTimeSlider.tsx). */
+export { WORD_TIME_KEYS } from './WordTimeSlider';
 
 /** The word of the example and of "Probeer het": a short, first word with a picture. */
 const SAMPLE: Word = { id: 'w.helm', nl: 'de helm', en: 'the helmet', emoji: '⛑️' };
@@ -43,12 +44,6 @@ const EyeIcon = ({ size = 20 }: { size?: number }) => (
     <circle cx="12" cy="12" r="3" fill="currentColor" />
   </svg>
 );
-/** Two arrows forward: "less time", at the fast end of the slider. */
-const FastIcon = ({ size = 28 }: { size?: number }) => (
-  <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
-    <path d="M3.5 6.5L10.5 12l-7 5.5zM12.5 6.5L19.5 12l-7 5.5z" fill="currentColor" stroke="currentColor" strokeWidth="1.6" strokeLinejoin="round" />
-  </svg>
-);
 const PART_ICON: Record<WordTimePart, (size: number) => ReactElement> = {
   see: (s) => <EyeIcon size={s} />,
   hear: (s) => <SpeakerIcon size={s} />,
@@ -72,30 +67,13 @@ export function WordTimeSetting({ lang, soundOff }: { lang?: HelpLanguage; sound
   const total = parts.reduce((n, p) => n + p.ms, 0);
   const tag = lang ? langTag(lang.code) : 'nl';
   const seconds = (ms: number) => `${(ms / 1000).toLocaleString(tag, { maximumFractionDigits: 1 })} s`;
-  const name = ui(WORD_TIME_KEYS[step], lang);
   useEffect(() => {
     if (demo) demoRef.current?.scrollIntoView?.({ block: 'nearest', behavior: stillMotion() ? 'auto' : 'smooth' });
   }, [demo]);
   return (
     <div className="wt">
       <p className="max3-hint max3-hint-top"><Bi text={ui('wordTimeHint', lang)} /></p>
-      <label className="wt-slider" dir="ltr">
-        <span className="sr-only"><Bi text={ui('wordTime', lang)} /></span>
-        <SlowIcon size={30} />
-        <input
-          type="range" min={0} max={WORD_TIME_STEPS - 1} step={1} value={step}
-          aria-valuetext={`${WORD_TIME_NL[step]}${name.help ? ` (${name.help})` : ''}`}
-          onChange={(e) => {
-            const s = Number(e.currentTarget.value);
-            setStep(s);
-            setWordTimeStep(s);
-          }}
-        />
-        <FastIcon size={28} />
-      </label>
-      <p className="wt-now" aria-live="polite">
-        <NlPair nlFirst nl={WORD_TIME_NL[step]} text={name} nlClass="wt-now-nl" />
-      </p>
+      <WordTimeSlider lang={lang} onStep={setStep} />
       {/* The four parts of a word's card, each as wide as it takes; the legend says what they are. */}
       <div className="wt-bar" dir="ltr" aria-hidden>
         {parts.map((p) => (
