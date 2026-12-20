@@ -534,7 +534,7 @@ const lang: HelpLanguageSource = {
     sfeer: "Jawiga", // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: "Deggan", // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: "Ciyaar", // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: "Deggan: waxba ma dhaqaaqaan, dabaaldeg ma jiro. Ciyaar: dhibco, cod iyo dhaqdhaqaaq badan.", // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'Deggan: dabaaldeg ma jiro, dhaqdhaqaaq yar. Caawinta dhawaaqa way sii jirtaa. Ciyaar: dhibco, cod iyo dhaqdhaqaaq badan.', // nieuw, nalezen
     sectorGroupService: "Adeegga iyo ammaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Ka shaqaynta bannaanka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Xannaanada carruurta", // nieuw, nalezen // nagelezen AI 28 nov

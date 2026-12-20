@@ -534,7 +534,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'Атмосфера', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'Спокойно', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'Игра', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'Спокойно: нищо не се движи, няма празнувания. Игра: точки, звуци и много движение.', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'Спокойно: без празнувания, малко движение. Помощта за произношението остава. Игра: точки, звуци и много движение.', // nieuw, nalezen
     sectorGroupService: "Обслужване и охрана", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Работа на открито", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Грижа за деца", // nieuw, nalezen // nagelezen AI 28 nov

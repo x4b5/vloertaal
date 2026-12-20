@@ -534,7 +534,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'Atmosferă', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'Liniște', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'Joc', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'Liniște: nimic nu se mișcă, fără felicitări animate. Joc: puncte, sunete și multă mișcare.', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'Liniște: fără felicitări animate, puțină mișcare. Ajutorul pentru pronunție rămâne. Joc: puncte, sunete și multă mișcare.', // nieuw, nalezen
     sectorGroupService: "Servicii și pază", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Munca în aer liber", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Creșă și grădiniță", // nieuw, nalezen // nagelezen AI 28 nov

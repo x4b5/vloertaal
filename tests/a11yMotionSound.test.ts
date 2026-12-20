@@ -79,8 +79,9 @@ describe('moving word pictures stand still with less motion and "Rustig scherm"'
 
   it('none of them is let back in with less motion; "Rustig scherm" switches them off too', () => {
     for (const b of reduce) expect(b.body, 'reduced motion').not.toMatch(/\.mv-/);
-    // Rustig scherm (src/lib/calm.ts): every animation off on every element.
-    expect(css).toMatch(/:root\[data-calm\] \*, :root\[data-calm\] \*::before, :root\[data-calm\] \*::after \{\s*animation: none !important;/);
+    // Kalm (src/lib/calm.ts): every animation off on every element but the say-it line (the help
+    // stays, the owner, 20 December 2026); a word picture is never in that line.
+    expect(css).toMatch(/:root\[data-calm\] :not\(\.say-aloud, \.say-aloud \*\), :root\[data-calm\] :not\(\.say-aloud \*\)::before, :root\[data-calm\] :not\(\.say-aloud \*\)::after \{\s*animation: none !important;/);
   });
 
   it('switched off, a picture is its still self: every round ends on the still picture (no transform, full opacity)', () => {

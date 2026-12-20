@@ -533,7 +533,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'الجو', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'هادئ', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'لعبة', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'هادئ: لا شيء يتحرك، ولا احتفالات. لعبة: نقاط وأصوات وحركة كثيرة.', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'هادئ: لا احتفالات، وحركة قليلة. المساعدة في النطق تبقى. لعبة: نقاط وأصوات وحركة كثيرة.', // nieuw, nalezen
     sectorGroupService: "الخدمة والأمن", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "العمل في الهواء الطلق", // nieuw, nalezen (was "في الخارج": leest als "in het buitenland", 19 dec 2026)
     sectorChildcare: "رعاية الأطفال", // nieuw, nalezen // nagelezen AI 28 nov

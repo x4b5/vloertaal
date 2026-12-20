@@ -1,5 +1,4 @@
 import { Fragment, useEffect, useState } from 'react';
-import { learnerWantsStill } from '../lib/calm';
 import { breakable } from '../lib/dutch';
 import { followWordLight } from '../lib/followWordLight';
 import { wordsOf } from '../lib/wordLight';
@@ -13,14 +12,14 @@ import { wordsOf } from '../lib/wordLight';
  *    word pieces, such as the tiles of a built sentence.
  *  - <SpokenWords text>: the line written word by word, with the lit one marked.
  * Both follow the sound by its text (src/lib/followWordLight.ts), never by the card it is on: give
- * them the same text the speaker plays. With "Rustig scherm: aan" nothing lights (src/lib/calm.ts),
- * as the mouth of "Hoe zeg je het?" does not move then either.
+ * them the same text the speaker plays. Also with Sfeer "Kalm" (the owner, 20 December 2026: Kalm
+ * takes away the play, not the help), as the mouth of "Hoe zeg je het?" moves then too.
  */
 export function useWordLight(text: string, enabled = true): number {
   const [lit, setLit] = useState(-1);
   useEffect(() => {
     setLit(-1);
-    if (!enabled || learnerWantsStill()) return undefined;
+    if (!enabled) return undefined;
     return followWordLight(text, setLit);
   }, [text, enabled]);
   return lit;

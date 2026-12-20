@@ -534,7 +534,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'ሃዋህው', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'ህዱእ', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'ጸወታ', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'ህዱእ: ዝንቀሳቐስ የለን፡ ጽምብል የለን። ጸወታ: ነጥቢ፡ ድምጽን ብዙሕ ምንቅስቓስን።', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'ህዱእ: ጽምብል የለን፡ ውሑድ ምንቅስቓስ። ሓገዝ ኣደማምጻ ይተርፍ። ጸወታ: ነጥቢ፡ ድምጽን ብዙሕ ምንቅስቓስን።', // nieuw, nalezen
     sectorGroupService: "ኣገልግሎትን ሓለዋን", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "ኣብ ደገ ምስራሕ", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "ክንክን ቈልዑ", // nieuw, nalezen // nagelezen AI 28 nov

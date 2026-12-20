@@ -353,7 +353,11 @@ describe('"Jouw beurt": the label and its bar after the sound (styles.css, sayAl
     const turn = rules.filter((r) => /say-aloud(\.is-turn|-bar)/.test(r.sel) && /animation\s*:/.test(r.body));
     expect(turn.length).toBeGreaterThan(0);
     for (const r of turn) expect(r.body).not.toMatch(/infinite|!important/);
-    expect(rules.some((r) => r.sel.includes('[data-calm] .say-aloud-bar') && /display:\s*none/.test(r.body))).toBe(true);
+    // Kalm keeps it (the owner, 20 December 2026: Kalm takes away the play, not the help); the
+    // phone's "less motion" still hides the bar.
+    expect(rules.some((r) => r.sel.includes('[data-calm] .say-aloud-bar'))).toBe(false);
+    expect(css).toMatch(/:root\[data-calm\] :not\(\.say-aloud, \.say-aloud \*\)/);
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{ \.say-aloud-bar \{ display: none; \} \}/);
   });
   it('the bar starts at once with the sign, no delay of its own', () => {
     expect(TURN_BAR_DELAY_MS).toBe(0);

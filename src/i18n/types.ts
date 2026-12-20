@@ -708,7 +708,7 @@ export const uiEn = {
   sfeer: 'Mood',
   sfeerCalm: 'Calm',
   sfeerGame: 'Game',
-  sfeerHint: 'Calm: nothing moves, no celebrations. Game: points, sounds and lots of movement.',
+  sfeerHint: 'Calm: no celebrations, little movement. The help with saying it stays. Game: points, sounds and lots of movement.',
   playLevel: 'Level',
   playLevel1: 'Starter',
   playLevel2: 'Learner',
