@@ -238,6 +238,20 @@ describe('moving word pictures: the trial', () => {
       expect(html, id).toMatch(/class="mv-/);
     }
   });
+
+  // The owner, 20 December 2026 ("in het begin verspreidt het en vervolgens wordt de hele beweging
+  // getoond"): drawn with the card, the picture started to move before the word came, and started
+  // again when the word was said. It now waits at its start (pic-wait) until the word is said.
+  it('waits at its start until the word is said, then moves once', async () => {
+    const { IntroCard } = await import('../src/components/Exercises');
+    const word = allWords.find((x) => x.id === MOVING[0])!;
+    const html = renderToStaticMarkup(createElement(IntroCard as never, { ex: { kind: 'intro', word }, onAnswer: () => {} } as never));
+    expect(html).toMatch(/class="card intro-card[^"]* pic-wait"/);
+    const wait = all.find((r) => r.sel === '.card.intro-card.pic-wait .word-pic:has([class*="mv-"]) [class*="mv-"]');
+    expect(wait?.body).toMatch(/animation-play-state:\s*paused/);
+    // After every moving rule, so it wins over them (they set the animation shorthand, which says running).
+    expect(css.indexOf('.card.intro-card.pic-wait')).toBeGreaterThan(css.lastIndexOf('.intro-card .word-pic .mv-'));
+  });
 });
 
 describe('moving word pictures: the motion (styles.css)', () => {

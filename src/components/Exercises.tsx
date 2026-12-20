@@ -300,7 +300,10 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
     <div className="exercise">
       <Prompt text={ui('tapToHear', lang)} quiet={!hint} />
       {/* Abstract words get no picture (it would mislead): a calm word card, gloss + word + sound. */}
-      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}`}>
+      {/* A moving picture waits at its start until the word is said (`pic-wait`, styles.css), so it
+          moves once, with the word: drawn at once with the card, it would start moving before
+          the word and start again when the word is said (the owner, 20 December 2026). */}
+      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${play === 0 || !nlShown ? ' pic-wait' : ''}`}>
         {timeHere && (
           <button
             type="button" className={`icon-btn intro-time-btn${timeOpen ? ' is-open' : ''}`}
