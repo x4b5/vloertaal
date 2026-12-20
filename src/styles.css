@@ -3681,7 +3681,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   display: grid; grid-template-columns: auto auto; grid-template-areas: 'face icon' 'face who';
   align-items: center; justify-content: center; justify-items: center; column-gap: 10px; row-gap: 2px;
   min-height: 84px; padding: 10px 8px; background: var(--card); color: var(--ink);
-  border: 2px solid var(--edge); border-radius: var(--radius); cursor: pointer; font: inherit;
+  border: 2px solid var(--edge); border-radius: var(--radius); cursor: pointer;
 }
 .say-play > .icon { grid-area: icon; color: var(--blue); }
 .say-play:active { transform: translateY(1px); }
@@ -4018,7 +4018,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .tile-with-dot { display: inline-flex; align-items: flex-end; gap: 2px; }
 .answer-dot { padding-bottom: 4px; font-size: 1.9rem; font-weight: 800; line-height: 1; color: var(--ink); }
 .answer-say { display: inline-flex; align-items: center; align-self: center; margin-inline-start: auto; }
-.answer-line .tile-placed { display: inline-flex; align-items: center; cursor: default; animation: up 0.16s var(--ease-out) both; }
+.answer-line .tile-placed { display: inline-flex; align-items: center; cursor: pointer; animation: up 0.16s var(--ease-out) both; }
 .tile-next {
   display: inline-block; width: 64px; min-height: 48px; border: 2px dashed var(--ink-3); border-radius: 8px; opacity: 0.7;
 }
@@ -5329,7 +5329,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .feel-faces li { flex: 1 1 0; display: flex; }
 .feel-face {
   flex: 1; min-height: 64px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  padding: 6px 4px; border-radius: 14px; border: 2px solid var(--line); background: transparent; color: inherit; cursor: pointer; font: inherit;
+  padding: 6px 4px; border-radius: 14px; border: 2px solid var(--line); background: transparent; color: inherit; cursor: pointer;
 }
 @media (hover: hover) { .feel-face:hover { border-color: var(--ink-3); } }
 .feel-face:focus-visible { outline: 3px solid var(--focus, currentColor); outline-offset: 2px; }

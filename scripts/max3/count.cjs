@@ -1144,7 +1144,7 @@ function defineRuleStates() {
 function countInPage() {
   // Dutch speakers. `.help-say` (the help language read aloud) is counted apart; `say-play-me`
   // plays the learner's own recording.
-  const SPEAKER_CLS = /(^|\s)(speak|speak-glyph|choice-say|replay-btn|answer-say|tile-say|say-play|max3-say)(\s|$)/;
+  const SPEAKER_CLS = /(^|\s)(speak|speak-glyph|choice-say|replay-btn|answer-say|tile-say|tile-hear|say-play|max3-say)(\s|$)/;
   const W = innerWidth;
   const hiddenByAncestor = (el) => {
     for (let a = el; a && a !== document.documentElement; a = a.parentElement) {

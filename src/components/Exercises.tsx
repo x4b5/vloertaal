@@ -1,4 +1,4 @@
-import { createContext, type RefObject, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
+import { createContext, Fragment, type RefObject, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ChatLine } from '../content/types';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
@@ -1056,7 +1056,7 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
           {sayShown && !byEar && known && <SpeakButton glyph text={bubbleSay} help={lang} voice={voiceFor(who)} />}
         </div>
       </div>
-      {/* The sentence so far (not tappable), with a dashed slot where the next word goes. */}
+      {/* The sentence so far (each word says itself on a tap), with a dashed slot where the next word goes. */}
       <div className={`answer-line ${twoRows ? 'answer-two' : ''} ${verdict ? `answer-${verdict}` : ''}`} aria-live="polite" lang="nl" dir="ltr">
         {verdict === 'wrong' && <WrongStamp lang={lang} />}
         {/* Right: no check here, the feedback below has it ("Vloertaal rustiger": say it once);
@@ -1064,16 +1064,25 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
         {verdict === 'right' && (
           <span className="sr-only" lang={saidLang(ui('correctAnswer', lang))}>{srText(ui('correctAnswer', lang))}</span>
         )}
-        {words.slice(0, at).map((w, i) => (
-          marks[i] ? (
-            // The mark after this word in the sentence ("stil."), once it is placed (wordMarks): kept
-            // with its word, so a new row never starts with it.
-            <span key={i} className="tile-with-dot">
-              <span className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>
-              <span className="answer-dot" aria-hidden>{marks[i]}</span>
-            </span>
-          ) : <span key={i} className={`tile tile-placed${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}>{breakable(w)}</span>
-        ))}
+        {words.slice(0, at).map((w, i) => {
+          // A placed word says itself on a tap (the owner, 20 December 2026: "als ik op een woord
+          // klik wil ik de uitspraak van dat woord zelf kunnen horen"), in the voice of the
+          // exercise and at the speed of the slider. A speaker, not a choice: it changes nothing.
+          const placed = (
+            <button
+              type="button" lang="nl"
+              className={`tile tile-placed tile-hear${i < given && path === 0 ? ' tile-given' : ''}${i === lit ? ' tile-lit' : ''}`}
+              onClick={() => speak(w, false, 'nl', voiceFor(who), speed)}
+            >
+              {breakable(w)}
+            </button>
+          );
+          // The mark after this word in the sentence ("stil."), once it is placed (wordMarks): kept
+          // with its word, so a new row never starts with it.
+          return marks[i]
+            ? <span key={i} className="tile-with-dot">{placed}<span className="answer-dot" aria-hidden>{marks[i]}</span></span>
+            : <Fragment key={i}>{placed}</Fragment>;
+        })}
         {!complete && <span className="tile-next" aria-hidden />}
         {/* The sentence's end mark, there from the start (lib/exercises.ts endMark): a question shows
             it is one. Not a tile; dimmed until the sentence is done. */}
