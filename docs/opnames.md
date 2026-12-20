@@ -60,6 +60,13 @@ antwoorden die hele zinnen werden en app/appen), en `be.s.details.3` in Hans en 
 Daarna is er in geen stem nog iets *outdated*, behalve `be.s.transit.1.front` in de Nederlandse
 stemmen (een `be.`-clip, die nemen we daar niet op). Ook `t.gebroken` van Simon en Iris kwam
 terug van `stem/lessen-nov`. De rest van die tak zijn `be.`-clips in Nederlandse stemmen.
+
+**20 december 2026:** de woorden en tegels van de nieuwe lessen (weer en werk, op de vrachtwagen,
+op het land, straks en morgen) in de vier Nederlandse stemmen: 718 clips (tak
+`stem/nieuwe-lessen-dec`, run met `clips=^(w|t)\.`). `check` schatte 6.412, werkelijk 2.887 (45%).
+Tegoed vooraf 18.282, daarna 15.395. Nog open voor deze lessen: de zinnen (`s.`) en gesprekken
+(`c.`), geschat ± 14.300. Neem in Nederlandse stemmen altijd op met `clips=^(?!be\.)`: zonder
+die filter neemt de workflow ook de `be.`-clips op, die de app daar niet gebruikt.
 Later die dag (tak `stem/lichaamstaal-dec`): de twee lessen lichaamstaal (`l.bodylang`) en
 gebaren (`l.handsigns`) in de vier Nederlandse stemmen, 30 clips per stem (woorden, zinnen,
 gesprekje, chat en losse tegels). `check` schatte 2.336, werkelijk 1.072 (46%). Tegoed vooraf
