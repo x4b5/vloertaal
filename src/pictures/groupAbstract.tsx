@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Box, Bubble, CalPage, Clock, Cross, CurveArrow, Dots, ExclaimMark, PAL, QuestionMark, Shine, Tick } from './kit';
 import { Bust } from './bust';
+import { Forklift } from './gear';
 
 /**
  * Abstract words in five families (the owner, 9 December 2026: "think about picturing abstract
@@ -8,8 +9,10 @@ import { Bust } from './bust';
  * again; within a family only one thing changes, and that change is the word:
  *
  * - Wie (ik, jij, wij, ze): Bram talks to Henk; a yellow glow sits behind who is meant.
- * - Borden (moeten, mogen, verplicht, ik moet, ik mag): the round work-floor signs. Blue says
- *   "you must", green says "you may", as on the signs at work.
+ * - Borden (moeten, verplicht, ik moet): the round blue work-floor signs, "you must", as on the
+ *   signs at work. "mogen" and "ik mag" left the signs (drawing review, 20 December 2026): a green
+ *   tick reads as "your answer is right" in the app, so "mogen" is now a moment of permission (see
+ *   there) and "ik mag" has the blue tick of the drawing set.
  * - Gesprek (dat klopt, de vraag, onderbreken, uitpraten, doorvragen, het misverstand, de uitleg):
  *   the conversation of the app (Bram left, Henk right, a bubble each, as in "vragen").
  * - Tijd (gisteren, vanochtend, nu, meteen, straks, later, al, nog niet, altijd, nooit): the
@@ -67,11 +70,6 @@ function RoundSign({ cx = 60, cy = 59, r = 48, color, shade, children }: { cx?: 
 const MUST = (r?: number, cx?: number, cy?: number) => (
   <RoundSign color={PAL.blue} shade={PAL.blueShade} r={r} cx={cx} cy={cy}>
     <ExclaimMark x={60} y={59} size={52} color={PAL.white} />
-  </RoundSign>
-);
-const MAY = (r?: number, cx?: number, cy?: number) => (
-  <RoundSign color={PAL.ok} shade={PAL.okShade} r={r} cx={cx} cy={cy}>
-    <path d="M38 60L54 76L84 44" fill="none" stroke={PAL.white} strokeWidth="11" strokeLinecap="round" strokeLinejoin="round" />
   </RoundSign>
 );
 
@@ -136,6 +134,29 @@ function Dot({ x, open = false }: { x: number; open?: boolean }) {
   );
 }
 
+/** A lightning flash, `s` tall, centred on (x, y): "at once". */
+function Flash({ x, y, s }: { x: number; y: number; s: number }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s / 104}) translate(-61 -60)`}>
+      <path d="M70 8L28 66H56L44 112L94 46H66L80 8Z" fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="6" strokeLinejoin="round" />
+    </g>
+  );
+}
+
+/** A small sun with short rays: "still today". */
+function SmallSun({ x, y, r }: { x: number; y: number; r: number }) {
+  const rays = Array.from({ length: 8 }, (_, k) => {
+    const a = (k * Math.PI) / 4;
+    return `M${x + Math.cos(a) * (r + 3)} ${y + Math.sin(a) * (r + 3)}L${x + Math.cos(a) * (r + 7)} ${y + Math.sin(a) * (r + 7)}`;
+  });
+  return (
+    <g>
+      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth="3" strokeLinecap="round" />
+      <circle cx={x} cy={y} r={r} fill={PAL.yellow} />
+    </g>
+  );
+}
+
 // ---------------------------------------------------------------------------------- Hoeveelheid
 
 /** A drinking glass, filled to `level` (0 to 1); `mark` draws the line it should be filled to. */
@@ -172,7 +193,24 @@ export default {
 
   // Borden ---------------------------------------------------------------------------
   'w.moeten': () => MUST(),
-  'w.mogen': () => MAY(),
+  // "mogen": a moment of permission (drawing review, 20 December 2026; it was one big green tick,
+  // which reads as "your answer is right"). Bram asks about the forklift; Henk nods and answers
+  // with the blue tick: you may.
+  'w.mogen': () => (
+    <g>
+      <Bust who="henk" x={86} y={124} scale={0.54} flip bold expr="pleased" talk />
+      <Bust who="bram" x={34} y={124} scale={0.54} bold talk />
+      <Bubble x={0} y={0} w={68} h={50} tail="left">
+        <g transform="translate(0 0) scale(0.44)">
+          <Forklift load={false} detail={false} />
+        </g>
+        <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
+      </Bubble>
+      <Bubble x={74} y={10} w={42} h={36} tail="right">
+        <Tick x={95} y={28} r={14} />
+      </Bubble>
+    </g>
+  ),
   // "verplicht": the real sign "helm verplicht", a white hard hat on blue.
   'w.verplicht': () => (
     <RoundSign color={PAL.blue} shade={PAL.blueShade}>
@@ -185,14 +223,17 @@ export default {
     </RoundSign>
   ),
   'w.ikmoet': () => <MeAndSign sign={MUST(26, 90, 34)} />,
-  'w.ikmag': () => <MeAndSign sign={MAY(26, 90, 34)} />,
+  // "ik mag": Bram in the glow of "ik", the blue tick of the drawing set above him (drawing review,
+  // 20 December 2026: the green sign read as "your answer is right").
+  'w.ikmag': () => <MeAndSign sign={<Tick x={90} y={34} r={24} />} />,
 
   // Gesprek --------------------------------------------------------------------------
-  // "dat klopt": Henk's bubble has a green tick.
+  // "dat klopt": Henk's bubble has a tick, blue as in the drawing set (drawing review, 20 December
+  // 2026: a green tick reads as "your answer is right" in the app).
   'w.klopt': () => (
     <Talk henk>
       <Bubble x={58} y={6} w={46} h={40} tail="right">
-        <Tick x={81} y={26} r={14} color={PAL.ok} shade={PAL.okShade} />
+        <Tick x={81} y={26} r={14} />
       </Bubble>
     </Talk>
   ),
@@ -301,18 +342,20 @@ export default {
       <Dot x={NOW} />
     </TimeLine>
   ),
-  // "meteen": the thing comes right after now, fast.
+  // "meteen": the thing is on now, with a flash: at once (drawing review, 20 December 2026: the
+  // end picture was a dot just after now, the same as "straks").
   'w.meteen': () => (
     <TimeLine>
-      <path d={`M62 ${LINE - 18}H72M64 ${LINE - 10}H70`} stroke={PAL.orange} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
-      <Dot x={76} />
+      <Dot x={NOW + 4} />
+      <Flash x={84} y={58} s={34} />
     </TimeLine>
   ),
-  // "straks": a little further on.
+  // "straks": clearly further on the line, but still today: a small sun above it (drawing review,
+  // 20 December 2026).
   'w.straks': () => (
     <TimeLine>
-      <CurveArrow from={[64, 74]} to={[78, 75]} bend={10} color={PAL.orange} width={4} head={7.5} />
-      <Dot x={81} />
+      <Dot x={86} />
+      <SmallSun x={86} y={56} r={9} />
     </TimeLine>
   ),
   // "later": far on.
@@ -329,10 +372,11 @@ export default {
       <Tick x={26} y={62} r={12} />
     </TimeLine>
   ),
-  // "nog niet": the thing is still ahead, not done.
+  // "nog niet": the thing is still ahead, not reached: an open, dashed dot, a little larger than the
+  // dots of "meteen" and "straks" so it reads at 48 px (drawing review, 20 December 2026).
   'w.nogniet': () => (
     <TimeLine>
-      <Dot x={88} open />
+      <circle cx={86} cy={LINE} r={11} fill={PAL.white} stroke={PAL.orange} strokeWidth="4.4" strokeDasharray="6 4" />
     </TimeLine>
   ),
   // "altijd": the thing at every moment, all along the line.

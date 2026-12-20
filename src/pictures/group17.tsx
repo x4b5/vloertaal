@@ -472,13 +472,14 @@ export default {
     </g>
   ),
 
-  // "goed": good — Amina, glad, beside a big green tick, with sparkles (no thumbs-up: that
-  // gesture is rude in some of the learners' cultures).
+  // "goed": good — Amina, glad, beside a big tick, with sparkles (no thumbs-up: that
+  // gesture is rude in some of the learners' cultures). The tick is blue since the drawing review
+  // (20 December 2026): a green tick reads as "your answer is right" in the app.
   'w.kl.goed': () => (
     <g>
       <Bust who="amina" x={43.4} y={124} scale={0.72} expr="joy" squint bold />
-      <circle cx="91" cy="50" r="21" fill={PAL.okShade} transform="translate(0 3)" />
-      <circle cx="91" cy="50" r="21" fill={PAL.ok} />
+      <circle cx="91" cy="50" r="21" fill={PAL.blueShade} transform="translate(0 3)" />
+      <circle cx="91" cy="50" r="21" fill={PAL.blue} />
       <path d="M81 50L88 58L101 42" fill="none" stroke={PAL.white} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
       <Sparkle x={104} y={18} r={8} />
       <Sparkle x={20} y={26} r={6} />

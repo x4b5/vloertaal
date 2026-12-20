@@ -126,40 +126,68 @@ export default {
     </g>
   ),
 
-  // "de baas": Henk stands above his team and points the way; two workers look up at him.
+  // "de baas": the boss in his office (drawing review, 20 December 2026: "de baas" and "de
+  // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in
+  // his tie sits in a high office chair behind a wooden desk with a screen, a window behind him; no
+  // workers, no work gear: the one who runs the firm from his office.
   'w.baas': () => (
     <g>
-      {/* His finger points the way, the arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={58} y={84} scale={0.56} expr="neutral" reach={[{ side: 'r', pose: 'point', x: 97, y: 60, rotate: 36, scale: 0.56, elbow: [88, 77] }]} />
-      <path d="M56.3 70.6H59.7L60.6 73.3L59.1 82H56.9L55.4 73.3Z" fill={PAL.red} />
-      <rect x="55.8" y="69.4" width="4.4" height="3.6" rx="1.2" fill={PAL.redShade} />
-      <Bust who="bram" x={33} y={124} scale={0.42} expr="neutral" />
-      <Bust who="jada" x={88} y={124} scale={0.42} expr="neutral" flip />
+      {/* The window behind him, with its blinds half down */}
+      <rect x="4" y="10" width="30" height="40" rx="2" fill={PAL.ice} opacity=".7" />
+      <path d="M6 16H32M6 22H32M6 28H32" stroke={PAL.white} strokeWidth="3" />
+      <rect x="4" y="10" width="30" height="40" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
+      {/* The high back of his office chair */}
+      <rect x="26" y="6" width="68" height="84" rx="16" fill={PAL.steelDark} />
+      <Shine d="M32 24Q32 14 42 11" width={3} opacity={0.35} />
+      <Bust who="henk" x={60} y={95} scale={0.72} expr="pleased" bold />
+      {/* His tie, in the bust's box */}
+      <g transform="translate(60 95) scale(0.72) translate(-60 -134)">
+        <path d="M57 96H63L64.7 100.7L62 115.7H58L55.3 100.7Z" fill={PAL.red} />
+        <rect x="56.2" y="93.8" width="7.6" height="6.3" rx="2" fill={PAL.redShade} />
+      </g>
+      {/* The screen on the desk, seen from the side */}
+      <path d="M104 86V76" stroke={PAL.steelDark} strokeWidth="3" />
+      <rect x="90" y="56" width="28" height="22" rx="2.4" fill={PAL.slateDark} />
+      <rect x="93" y="59" width="22" height="16" rx="1.2" fill={PAL.sky} opacity=".55" />
+      {/* The desk */}
+      <rect x="18" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
+      <rect x="94" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
+      <path d="M6 88H114L110 82H10Z" fill={PAL.cardLight} />
+      <rect x="4" y="88" width="112" height="8" rx="1.6" fill={PAL.wood} />
+      <path d="M30 85H52" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".9" />
+      <Shine d="M16 85H28" width={2} opacity={0.5} />
     </g>
   ),
 
-  // "de leidinggevende": the team leader on the floor — Henk in a white leader's helmet and a
-  // hi-vis vest, talking into his radio (unlike "de baas", Henk in his suit and tie).
+  // "de leidinggevende": the team leader on the work floor, among his team (drawing review,
+  // 20 December 2026: before it was Henk alone, and "de baas" was Henk above his team). Henk in a
+  // white leader's helmet and a hi-vis vest stands behind two workers in their hard hats, his radio
+  // in his hand (unlike "de baas", Henk in his tie at his desk).
   'w.leidinggevende': () => (
     <g>
-      {/* Hi-vis vest over the jacket; his fingers round the lower end of the radio (the hold pose),
-          his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral"
-        wear={<>
-          <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
-          <path d="M24 118H51M69 118H96" stroke={PAL.silver} strokeWidth="7" />
-          <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
-          <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
-        </>}
-        reach={[{ side: 'r', pose: 'hold', x: 95, y: 93, rotate: -6, scale: 0.6, elbow: [96, 119], hold: <>
-          <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
-          <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
-          <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
-          <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
-        </> }]} />
-      {/* White leader's helmet */}
-      <HardHat x={50} y={60.5} s={0.42} worn color="white" />
-      <Motion x={98} y={36} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
+      <g transform="translate(18 -12) scale(0.8)">
+        {/* Hi-vis vest over the jacket; his fingers round the lower end of the radio (the hold pose),
+            his arm from the shoulder (6 December 2026) */}
+        <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral"
+          wear={<>
+            <path d="M22 134C22 112 30 100 44 96L54 134Z M98 134C98 112 90 100 76 96L66 134Z" fill={PAL.orange} />
+            <path d="M24 118H51M69 118H96" stroke={PAL.silver} strokeWidth="7" />
+            <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
+            <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
+          </>}
+          reach={[{ side: 'r', pose: 'hold', x: 95, y: 93, rotate: -6, scale: 0.6, elbow: [96, 119], hold: <>
+            <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
+            <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
+            <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
+            <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
+          </> }]} />
+        {/* White leader's helmet */}
+        <HardHat x={50} y={60.5} s={0.42} worn color="white" />
+      </g>
+      <Motion x={96} y={16} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
+      {/* His team on the floor, in front of him */}
+      <Bust who="bram" x={26} y={124} scale={0.44} expr="neutral" />
+      <Bust who="jada" x={94} y={124} scale={0.44} expr="neutral" flip />
     </g>
   ),
 
