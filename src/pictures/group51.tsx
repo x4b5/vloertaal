@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
+import { Entrance } from './group18';
 import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, limb } from './kit';
 
 /**
@@ -149,23 +150,24 @@ export default {
     </g>
   ),
 
-  // "storen": to disturb — Henk is busy, on the phone; a finger taps his shoulder.
-  // On the intro card the finger comes to his shoulder, then the tap lines.
+  // "storen": to disturb — 20 December 2026, drawing review: Henk is busy, on the phone; Bram, next
+  // to him, lightly taps his shoulder with a flat hand, and Henk looks up, not pleased. Before, a
+  // finger poked at Henk's face: pointing a finger at someone is rude in many cultures, and the
+  // lesson is about asking politely.
+  // On the intro card Bram's hand comes to the shoulder, then the tap lines.
   'w.storen': () => (
     <g>
       {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={74} y={124} scale={0.64} talk bold reach={[{ side: 'r', pose: 'hold', x: 96, y: 86, rotate: 4, scale: 0.6, elbow: [106, 114], hold: (
-        <g transform="rotate(4 97 74)">
-          <rect x="91" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
-          <rect x="91" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
+      <Bust who="henk" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'hold', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114], hold: (
+        <g transform="rotate(4 101 74)">
+          <rect x="95" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
+          <rect x="95" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
         </g>
       ) }]} />
-      {/* A finger taps his shoulder, seen from the side (5 December 2026, pose "press") */}
-      <Move kind="from" dx={-18} dy={12}>
-        <Hand pose="press" x={13.5} y={113} rotate={70} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} />
-      </Move>
+      {/* Bram's flat hand on Henk's shoulder, palm down, his arm from his own shoulder */}
+      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 44, y: 101, rotate: 76, scale: 0.44, elbow: [40, 120], move: { kind: 'from', dx: -8, dy: 6 } }]} />
       <Move kind="show">
-        <Motion x={45} y={86} dir={-110} spread={70} n={3} len={8} gap={5} color={PAL.orange} width={3.6} />
+        <Motion x={60} y={92} dir={-90} spread={70} n={3} len={7} gap={6} color={PAL.orange} width={3.4} />
       </Move>
     </g>
   ),
@@ -205,22 +207,16 @@ export default {
     </g>
   ),
 
-  // "de uitgang": the exit — the building of "de ingang" (./group18.tsx); the arrow comes OUT of
-  // the open door.
+  // "de uitgang": the exit — 20 December 2026, drawing review: the building of "de ingang"
+  // (./group18.tsx), but now Bram comes OUT of the open doors, his face to us, one step over the
+  // threshold; the big arrow comes out of the dark towards us. "de ingang" has him from behind,
+  // walking in, the arrow going into the dark. Before, both were a door with an arrow to the right.
   'w.uitgang': () => (
     <g>
-      <Ground cx={52} cy={105} rx={46} ry={4} />
-      <Shade color={PAL.clayShade} opacity={1} at={[92, 70, 14, 50]}>
-        <rect x="10" y="30" width="78" height="74" rx="3" fill={PAL.clay} />
-      </Shade>
-      <rect x="6" y="24" width="86" height="10" rx="3" fill={PAL.slate} />
-      <rect x="30" y="54" width="42" height="50" rx="2" fill={PAL.slateDark} />
-      <rect x="30" y="54" width="8" height="50" rx="1.500" fill={PAL.ice} />
-      <rect x="64" y="54" width="8" height="50" rx="1.500" fill={PAL.ice} />
-      <rect x="24" y="46" width="54" height="9" rx="2.500" fill={PAL.yellow} />
-      <rect x="64" y="46" width="14" height="9" rx="2.500" fill={PAL.yellowShade} />
-      <Arrow from={[52, 80]} to={[110, 92]} color={PAL.sky} width={10} head={16} />
-      <Shine d="M14 38V62" opacity={0.45} />
+      <Entrance />
+      <Figure who="bram" x={50} y={106} s={0.72} step={0.45} expr="pleased" />
+      {/* The arrow comes out of the dark, down past him to the front: out */}
+      <Arrow from={[72, 56]} to={[100, 110]} color={PAL.sky} width={9} head={16} />
     </g>
   ),
 
@@ -241,9 +237,10 @@ export default {
     </g>
   ),
 
-  // "naast": next to (round 8, 5 December 2026) — a wooden shelf with two things side by side on it:
-  // a cardboard box on the left and, right next to it, a blue crate; a big arrow comes down onto the
-  // crate: the place next to the box. Before, a locker with an arrow into a bin: it read as "throw away".
+  // "naast": next to — 20 December 2026, drawing review: a wooden shelf with two things side by side
+  // on it, touching: a cardboard box on the left and, right next to it, a blue crate; a blue bracket
+  // over them joins the two. No arrow any more: the big arrow down onto the crate (round 8)
+  // read as "put down" or "downstairs" ("beneden"); a ring would be "aanwijzen", an arrow "daar".
   'w.naast': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The shelf: two uprights and the board */}
@@ -252,14 +249,15 @@ export default {
       <rect x="4" y="88" width="112" height="7" rx="1.6" fill={PAL.wood} />
       <rect x="4" y="93" width="112" height="2.4" fill={PAL.woodShade} />
       {/* The box on the left */}
-      <Box x={14} y={52} w={40} h={36} depth={12} />
-      {/* The blue crate right next to it */}
-      <Shade color={PAL.blueShade} opacity={1} at={[98, 70, 10, 36]}>
-        <rect x="58" y="58" width="42" height="30" rx="2" fill={PAL.blue} />
+      <Box x={14} y={46} w={44} h={42} depth={12} />
+      {/* The blue crate right next to it, against the box */}
+      <Shade color={PAL.blueShade} opacity={1} at={[100, 70, 10, 40]}>
+        <rect x="60" y="54" width="42" height="34" rx="2" fill={PAL.blue} />
       </Shade>
-      <rect x="58" y="58" width="42" height="5" rx="1.6" fill={PAL.blueLight} />
-      <rect x="70" y="67" width="18" height="6" rx="2" fill={PAL.blueShade} />
-      <Arrow from={[79, 6]} to={[79, 50]} color={PAL.sky} width={9} head={15} />
+      <rect x="60" y="54" width="42" height="5" rx="1.6" fill={PAL.blueLight} />
+      <rect x="72" y="65" width="18" height="6" rx="2" fill={PAL.blueShade} />
+      {/* The bracket over the two: these two belong side by side */}
+      <path d="M34 30V22H81V46" fill="none" stroke={PAL.sky} strokeWidth="5" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
