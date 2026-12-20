@@ -1141,3 +1141,30 @@ export function Halo({ cx = 60, cy = 60, r = 52, color = PAL.white, opacity = 0.
     </g>
   );
 }
+
+/** A wall-calendar page with a 4 x 3 grid of days; `cell(i, cx, cy, r)` may draw a cell itself.
+ *  The one of "morgen", "vandaag" and "tot morgen": the same calendar wherever a day is meant. */
+export function CalPage({ x = 14, y = 22, w = 92, h = 80, cell }: {
+  x?: number; y?: number; w?: number; h?: number;
+  cell?: (i: number, cx: number, cy: number, r: number) => ReactNode | null;
+}) {
+  const cw = (w - 14) / 4;
+  const ch = (h - 32) / 3;
+  const r = Math.min(cw, ch) * 0.5;
+  return (
+    <g>
+      <rect x={x} y={y + 5} width={w} height={h} rx="10" fill={PAL.paperShade} />
+      <rect x={x} y={y} width={w} height={h} rx="10" fill={PAL.white} />
+      <path d={`M${x} ${y + 10}A10 10 0 0 1 ${x + 10} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x}Z`} fill={PAL.red} />
+      <path d={`M${x + w * 0.7} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x + w * 0.7}Z`} fill={PAL.redShade} opacity=".6" />
+      <rect x={x + w * 0.24} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
+      <rect x={x + w * 0.76 - 7} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
+      {Array.from({ length: 12 }, (_, i) => {
+        const cx = x + 7 + (i % 4) * cw + cw / 2;
+        const cy = y + 27 + Math.floor(i / 4) * ch + ch / 2;
+        const own = cell?.(i, cx, cy, r);
+        return own ? <g key={i}>{own}</g> : <rect key={i} x={cx - cw * 0.3} y={cy - ch * 0.24} width={cw * 0.6} height={ch * 0.48} rx="2.5" fill={PAL.mist} />;
+      })}
+    </g>
+  );
+}

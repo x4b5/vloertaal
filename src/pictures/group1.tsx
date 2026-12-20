@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Bubble, Cross, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Bubble, CalPage, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -97,19 +97,24 @@ export default {
     </g>
   ),
 
-  // "tot morgen": see you tomorrow — Bram, at the end of his day, waves goodbye; beside him a small
-  // calendar page with tomorrow's day marked by a sun: he comes back tomorrow. On the intro card the
-  // hand waves to and fro around the wrist (the owner, 30 November 2026).
+  // "tot morgen": see you tomorrow — Bram, at the end of his day, waves goodbye; beside him the
+  // calendar of "morgen" (the same in the whole app): today's day ringed, an arrow to tomorrow's,
+  // filled. The sun of before read as "goedemorgen" (drawing review, 20 December 2026). On the intro
+  // card the hand waves to and fro around the wrist (the owner, 30 November 2026).
   'w.totmorgen': () => (
     <g>
-      {/* He waves, his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={44} y={124} scale={0.72} expr="pleased" reach={[{ side: 'r', x: 92, y: 80, rotate: 8, scale: 0.66, elbow: [90, 108], move: { kind: 'wave', turn: 14 } }]} />
-      {/* Tomorrow on the calendar: a small page, the next day's square with a sun */}
-      <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.paperShade} transform="translate(0 2.5)" />
-      <rect x="80" y="12" width="30" height="30" rx="2" fill={PAL.white} />
-      <path d="M80 14A2 2 0 0 1 82 12H108A2 2 0 0 1 110 14V19H80Z" fill={PAL.red} />
-      <path d="M95 22.4V24.6M95 37.4V39.6M86.4 31H88.6M101.4 31H103.6M88.9 24.9L90.5 26.5M99.5 35.5L101.1 37.1M88.9 37.1L90.5 35.5M99.5 26.5L101.1 24.9" stroke={PAL.orangeLight} strokeWidth="2" strokeLinecap="round" />
-      <circle cx="95" cy="31" r="4.8" fill={PAL.yellow} />
+      {/* The picture of "morgen", smaller, top left: today ringed, the arrow, tomorrow filled */}
+      <g transform="translate(-4 2) scale(0.62)">
+        <CalPage
+          cell={(i, cx, cy, r) =>
+            i === 5 ? <circle cx={cx} cy={cy} r={r} fill="none" stroke={PAL.line} strokeWidth="3" /> : i === 6 ? <circle cx={cx} cy={cy} r={r} fill={PAL.sky} /> : null
+          }
+        />
+        <CurveArrow from={[47, 58]} to={[74, 58]} bend={18} color={PAL.orange} width={7} head={12} />
+      </g>
+      {/* He waves goodbye, his arm from the shoulder (6 December 2026) */}
+      <Bust who="bram" x={74} y={124} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 108, y: 74, rotate: 6, scale: 0.62, fore: 24, move: { kind: 'wave', turn: 14 } }]} />
+      <Motion x={112} y={44} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.4} />
     </g>
   ),
 
