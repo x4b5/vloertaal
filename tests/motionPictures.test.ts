@@ -283,7 +283,8 @@ describe('moving word pictures: the motion (styles.css)', () => {
     }
   });
 
-  it('plays three rounds at most (two in two steps), under 5 s in all, never loops, no step under 0.4 s', () => {
+  // Once (the owner, 20 December 2026: the jump back between rounds looked broken, three times too often).
+  it('plays one round, under 5 s in all, never loops, no step under 0.4 s', () => {
     for (const r of oneWay) {
       const decl = /animation\s*:\s*([^;]+)/.exec(r.body)![1];
       expect(decl, r.sel).not.toMatch(/infinite|!important/);
@@ -292,7 +293,7 @@ describe('moving word pictures: the motion (styles.css)', () => {
       // The count: a bare number outside the timing function's brackets.
       const count = decl.replace(/\([^)]*\)/g, '').split(/\s+/).filter((t) => /^\d*\.?\d+$/.test(t)).map(Number);
       expect(count.length, r.sel).toBe(1);
-      expect(count[0], r.sel).toBeLessThanOrEqual(3);
+      expect(count[0], r.sel).toBe(1);
       expect(delay + duration * count[0], `${r.sel}: all rounds`).toBeLessThanOrEqual(5000);
       expect(/animation-iteration-count/.test(r.body), r.sel).toBe(false);
       // The moving part of a round (from its last held start to its first still stop) is 0.4 s or
