@@ -619,7 +619,7 @@ export const uiNl: Record<UiKey, UiText> = {
   sfeer: 'Sfeer',
   sfeerCalm: 'Kalm',
   sfeerGame: 'Spel',
-  sfeerHint: 'Kalm: niets beweegt, geen feestjes. Spel: punten, geluid en veel beweging.',
+  sfeerHint: 'Kalm: geen feestjes, weinig beweging. De hulp bij het uitspreken blijft. Spel: punten, geluid en veel beweging.',
   playLevel: 'Niveau',
   playLevel1: 'Starter',
   playLevel2: 'Leerling',

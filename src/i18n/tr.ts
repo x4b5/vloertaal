@@ -534,7 +534,7 @@ const lang: HelpLanguageSource = {
     sfeer: 'Ortam', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerCalm: 'Sakin', // nieuw, nalezen // nagelezen AI 28 nov
     sfeerGame: 'Oyun', // nieuw, nalezen // nagelezen AI 28 nov
-    sfeerHint: 'Sakin: hiçbir şey hareket etmez, kutlama olmaz. Oyun: puan, ses ve bol hareket.', // nieuw, nalezen // nagelezen AI 28 nov
+    sfeerHint: 'Sakin: kutlama yok, az hareket. Telaffuz yardımı kalır. Oyun: puan, ses ve bol hareket.', // nieuw, nalezen
     sectorGroupService: "Hizmet ve güvenlik", // nieuw, nalezen // nagelezen AI 28 nov
     sectorGroupOutdoor: "Açık havada çalışmak", // nieuw, nalezen // nagelezen AI 28 nov
     sectorChildcare: "Çocuk bakımı", // nieuw, nalezen // nagelezen AI 28 nov

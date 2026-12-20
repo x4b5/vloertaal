@@ -979,7 +979,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 @keyframes say-bar { from { transform: scaleX(0); opacity: 1; } to { transform: scaleX(1); opacity: 1; } }
 @keyframes say-bar-out { to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .say-aloud-bar { display: none; } }
-:root[data-calm] .say-aloud-bar { display: none; }
 
 /* Audio: blue squares (the only blue in the app). */
 .speak {
@@ -5695,8 +5694,14 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* ---- "Vloertaal rustiger", fase 3: "Rustig scherm" (src/lib/calm.ts; data-calm on <html>) ----
    Nothing moves (the settled pose is every animation's base style, as with the phone's "less
    motion"), and the day count and the words leave the home's top bar. */
-:root[data-calm] *, :root[data-calm] *::before, :root[data-calm] *::after {
+/* Kalm takes away the play, not the help (the owner, 20 December 2026: "bij calm alleen geen
+   gamified dingen, wel de functionele instellingen"): the say-it line keeps its turn and its bar.
+   The phone's own "less motion" still stills it (below, and the bar's own rule). */
+:root[data-calm] :not(.say-aloud, .say-aloud *), :root[data-calm] :not(.say-aloud *)::before, :root[data-calm] :not(.say-aloud *)::after {
   animation: none !important; transition: none !important; scroll-behavior: auto !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  :root[data-calm] :is(.say-aloud, .say-aloud *) { animation: none !important; transition: none !important; }
 }
 :root[data-calm] .topbar .stat { display: none; }
 /* The example on its settings page: a piece of the home as it is now; it follows the choice at once. */
