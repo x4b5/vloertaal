@@ -243,6 +243,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Мога да поискам почивен ден за моя празник.", // nieuw, nalezen
     'kjn.u.feast.2': "Мога учтиво да откажа алкохол.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Мога да преместя час в общината.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Мога да кажа в кой бранш търся работа.", // nieuw, nalezen
   },
 };
 

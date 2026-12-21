@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "ስለምንታይ ከም ዘይብላዕ ይሕተት፡ እዚ መልሲ ጾም ከም ዘሎን ድሕሪ ምዕራብ ጸሓይ ከም ዝብላዕን ይነግር።", // nieuw, nalezen
     'c.faithwork.a.why': "ሰዓት ሓደ ክጅመር ይሕተት፡ እዚ መልሲ ድሕሪ መስጊድ ብፈረቓ ከም ዝሓይሽ ይነግር።", // nieuw, nalezen
     'c.colleagueparty.a.why': "ናብ ቦረል ይዕደም፡ እዚ መልሲ እወ ይብል፡ ንቑሩብ ግዜን ብዘይ ኣልኮልን።", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': { m: "ስለምንታይ ከም ዘይነበርካ ተሓቲቱ፡ ሓሚምካ ኔርካ፡ ነቲ ቆጸራ ድማ ሰሪዝካዮ።", f: "ስለምንታይ ከም ዘይነበርኪ ተሓቲቱ፡ ሓሚምኪ ኔርኪ፡ ነቲ ቆጸራ ድማ ሰሪዝክዮ።", x: "ስለምንታይ ከም ዘይነበርኩም ተሓቲቱ፡ ሓሚምኩም ኔርኩም፡ ነቲ ቆጸራ ድማ ሰሪዝኩምዎ።" }, // nieuw, nalezen
+    'c.langroute.a.why': "ትምህርቲ ከመይ ከም ዝኸይድ ተሓቲቱ፡ ጽቡቕ ዝኸይድ ነገር፡ ከቢድ ዝኾነ ነገር ድማ።", // nieuw, nalezen
+    'c.towork.a.why': "ኣብ ኣየናይ ዓውዲ ተሓቲቱ፡ ቴክኒካዊ ስራሕ፡ ቅድሚ ሕጂ ዝነበረ ሞያ ድማ።", // nieuw, nalezen
+    'c.passon.a.why': "ዝተቐየረ ነገር ከም ዘሎ ተሓቲቱ፡ እወ፡ ሕጂ ስራሕ ኣሎ፡ ክንደይ ሰዓት ድማ።", // nieuw, nalezen
   },
 };
 

@@ -458,6 +458,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Neden yemediğin soruluyor: oruçlusun ve güneş batınca yiyorsun.", // nieuw, nalezen
     'c.faithwork.a.why': "Saat birde başlaman soruluyor: buçukta daha iyi, camiden sonra.", // nieuw, nalezen
     'c.colleagueparty.a.why': "İçki buluşmasına çağrılıyorsun: evet, biraz ve alkolsüz.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Neden gelmediğin soruluyor: hastaydın ve iptal ettin.", // nieuw, nalezen
+    'c.langroute.a.why': "Okulun nasıl gittiği soruluyor: neyin iyi gittiği ve neyin zor olduğu.", // nieuw, nalezen
+    'c.towork.a.why': "Hangi sektörde iş aradığın soruluyor: teknik işler ve daha önceki mesleğin.", // nieuw, nalezen
+    'c.passon.a.why': "Bir şeyin değişip değişmediği soruluyor: evet, artık çalışıyorsun ve kaç saat çalıştığın.", // nieuw, nalezen
   },
 };
 

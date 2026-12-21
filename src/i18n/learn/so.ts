@@ -454,6 +454,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Waxaa lagu weydiiyay sababta aadan wax u cunin: waad soomantahay, qorrax-dhaca kadib ayaad wax cuntaa.", // nieuw, nalezen
     'c.faithwork.a.why': "Waxaa lagu weydiiyay inaad bilowdo kowda: badhka ayaa fiican, masjidka kadib.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Waxaa laguu casuumay kulanka cabbitaanka: haa, in yar, aalkolo la'aan.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Waxaa lagu weydiiyay sababta aadan u joogin: waad xanuunsanayd, waadna baajisay.", // nieuw, nalezen
+    'c.langroute.a.why': "Waxaa lagu weydiiyay sida dugsigu u socdo: waxa si fiican u socda, iyo waxa adag.", // nieuw, nalezen
+    'c.towork.a.why': "Waxaa lagu weydiiyay qaybta shaqada: farsamada, iyo shaqadii aad hore u haysay.", // nieuw, nalezen
+    'c.passon.a.why': "Waxaa lagu weydiiyay haddii wax isbeddeleen: haa, hadda waad shaqeysaa, iyo immisa saacadood.", // nieuw, nalezen
   },
 };
 export default t;

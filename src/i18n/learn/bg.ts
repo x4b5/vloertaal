@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Питат защо не ядеш: постиш и ядеш след залез.", // nieuw, nalezen
     'c.faithwork.a.why': "Молят те да започнеш в един: по-добре в един и половина, след джамията.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Канят те на събиране: да, за малко, и без алкохол.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Питат защо те е нямало: боледуваше и отмени часа.", // nieuw, nalezen
+    'c.langroute.a.why': "Питат как върви в училището: какво върви добре и какво е трудно.", // nieuw, nalezen
+    'c.towork.a.why': "Питат в кой бранш: техническия, и каква работа имаше преди.", // nieuw, nalezen
+    'c.passon.a.why': "Питат дали нещо се е променило: да, вече работиш, и колко часа.", // nieuw, nalezen
   },
 };
 

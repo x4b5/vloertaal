@@ -6104,6 +6104,90 @@ const feastUnit = unit('feast', 'Holidays and faith', 'Feestdagen en geloof', '�
   ),
 ]);
 
+// "De klantmanager" (u.caseworker, 21 December 2026, the owner's choice): the talk with the caseworker
+// of the municipality, mostly for people with a residence permit and a social assistance benefit: the
+// invitation and moving the appointment, the civic integration (the learning route, lessons next to
+// work), from benefit to work (a work experience place, a trial placement), and passing on changes and
+// objecting. "Werk kwijt" (u.lost) has the WW and the UWV, and the work-rules track (r.l.geld.2) the
+// rule about new work and bijstand. Already words of other lessons, used here in a sentence, the chat
+// or the tip only: for example "de afspraak", "verzetten", "de tolk", "het examen", "de taalles", "de
+// loonstrook", "doorgeven", "de wijziging" and "het bezwaar". A basis unit in the theme "Leven in
+// Nederland", after "Feestdagen en geloof" (src/content/themes.ts). The drawings: src/pictures/caseworker.
+const caseworkerUnit = unit('caseworker', 'Your caseworker', 'De klantmanager', '🗂️', '#3a6b7e', [
+  lesson(
+    'citytalk',
+    'A talk at the town hall',
+    [
+      ['klantmanager', 'de klantmanager', 'the caseworker (your contact at the town hall for work and benefits)', '🧑‍💼'],
+      ['uitnodiging', 'de uitnodiging', 'the invitation (the letter that says when you must come)', '💌'],
+      ['wachtkamer', 'de wachtkamer', 'the waiting room', '🪑'],
+      ['meenemen', 'meenemen', 'to bring along, to take with you', '🎒', 'hook'],
+      ['kopie', 'de kopie', 'the copy (the same page once more)', '📑'],
+      ['afzeggen', 'afzeggen', 'to cancel (to say that you are not coming)', '📵', 'hook'],
+    ],
+    [
+      ['Ik heb een uitnodiging van mijn klantmanager.', 'I have an invitation from my caseworker.'],
+      ['Kan ik de afspraak verzetten? Ik moet dan werken.', 'Can I move the appointment? I have to work then.'],
+      ['Mag er een tolk bij het gesprek zijn?', 'Can there be an interpreter at the talk?'],
+    ],
+    [['Waarom was u er vorige week niet?', 'Why were you not here last week?'], ['Ik was ziek. Ik heb de afspraak die ochtend afgezegd.', 'I was sick. I cancelled the appointment that morning.']],
+  ),
+  lesson(
+    'langroute',
+    'Your civic integration',
+    [
+      ['taalschool', 'de taalschool', 'the language school', '🏫'],
+      ['avondles', 'de avondles', 'the evening class', '🌙'],
+      ['leerroute', 'de leerroute', 'the learning route (which lessons you take, and up to which level)', '🛤️', 'hook'],
+      ['leerbaarheidstoets', 'de leerbaarheidstoets', 'the learning test (it shows which learning route fits you)', '🧩', 'hook'],
+      ['taalniveau', 'het taalniveau', 'the language level (how well you know the language)', '🪜', 'hook'],
+      ['plan', 'het plan', 'the plan (what you are going to do, step by step)', '📝', 'hook'],
+    ],
+    [
+      ['Is er ook avondles? Overdag werk ik.', 'Is there an evening class too? I work in the daytime.'],
+      ['Welke leerroute past bij mij?', 'Which learning route fits me?'],
+      ['Mag ik werken naast mijn taalles?', 'May I work next to my language class?'],
+    ],
+    [['Hoe gaat het op de taalschool?', 'How is it going at the language school?'], ['Goed. Spreken gaat al beter, maar schrijven is nog moeilijk.', 'Good. Speaking is going better, but writing is still difficult.']],
+  ),
+  lesson(
+    'towork',
+    'From benefit to work',
+    [
+      ['bijstand', 'de bijstand', 'the social assistance benefit (money from the town hall when you have too little income)', '💶', false],
+      ['branche', 'de branche', 'the sector (the kind of work, for example care or construction)', '🏭', false],
+      ['jobcoach', 'de jobcoach', 'the job coach (someone who helps you at your new work)', '🧑‍🏫', 'hook'],
+      ['werkervaringsplek', 'de werkervaringsplek', 'the work experience place (you learn at a company, usually without a wage)', '🧰', 'hook'],
+      ['proefplaatsing', 'de proefplaatsing', 'the trial placement (you show at a company what you can do, usually without a wage)', '🧪', 'hook'],
+      ['bijverdienen', 'bijverdienen', 'to earn something extra (next to your benefit)', '➕', 'hook'],
+    ],
+    [
+      ['Ik wil graag in de zorg werken.', 'I would like to work in care.'],
+      ['Krijg ik loon tijdens de proefplaatsing?', 'Do I get a wage during the trial placement?'],
+      ['Hoeveel mag ik bijverdienen?', 'How much may I earn extra?'],
+    ],
+    [['In welke branche zoekt u werk?', 'In which sector are you looking for work?'], ['In de techniek. In mijn land was ik elektricien.', 'In technical work. In my country I was an electrician.']],
+  ),
+  lesson(
+    'passon',
+    'Passing on changes, and objecting',
+    [
+      ['inkomsten', 'de inkomsten', 'the earnings (all the money that comes in, for example from work)', '💰', 'hook'],
+      ['spaargeld', 'het spaargeld', 'the savings (money you have put aside)', '🐷'],
+      ['partner', 'de partner', 'the partner (your husband, wife, boyfriend or girlfriend)', '💑'],
+      ['samenwonen', 'samenwonen', 'to live together (in one home, as partners)', '🏠', 'hook'],
+      ['termijn', 'de termijn', 'the time limit (you must do it before this date)', '⌛', 'hook'],
+      ['opsturen', 'opsturen', 'to send in (by post or online)', '📮'],
+    ],
+    [
+      ['Ik heb werk gevonden. Ik geef het meteen door.', 'I have found work. I am passing it on right away.'],
+      ['Ik ben het niet eens met deze brief.', 'I do not agree with this letter.'],
+      ['Wat is de termijn voor bezwaar?', 'What is the time limit for an objection?'],
+    ],
+    [['Is er iets veranderd sinds de vorige keer?', 'Has anything changed since last time?'], ['Ja. Sinds maandag werk ik tien uur per week.', 'Yes. Since Monday I work ten hours a week.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -7144,6 +7228,8 @@ export const workUnits: Unit[] = [
   parentUnit,
   // "Feestdagen en geloof" (21 December 2026), a basis unit at the very end (see "Holidays and faith" above).
   feastUnit,
+  // "De klantmanager" (21 December 2026), a basis unit at the very end (see "Your caseworker" above).
+  caseworkerUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

@@ -6616,6 +6616,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Te la bebes, para no llamar la atención.", // nieuw, nalezen
     'c.colleagueparty.o3': "Te vas a casa sin decir nada.", // nieuw, nalezen
     'c.colleagueparty.w': "Aquí mucha gente tampoco bebe alcohol. Un no amable es suficiente; no necesitas dar un motivo.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Tu asesor del ayuntamiento", // nieuw, nalezen
+    'l.citytalk': "Una entrevista en el ayuntamiento", // nieuw, nalezen
+    'w.klantmanager': "el asesor, la asesora (tu contacto en el ayuntamiento para el trabajo y las prestaciones)", // nieuw, nalezen
+    'w.uitnodiging': "la citación (la carta que dice cuándo tienes que ir)", // nieuw, nalezen
+    'w.wachtkamer': "la sala de espera", // nieuw, nalezen
+    'w.meenemen': "traer, llevar contigo", // nieuw, nalezen
+    'w.kopie': "la copia (la misma página otra vez)", // nieuw, nalezen
+    'w.afzeggen': "cancelar (decir que no vas)", // nieuw, nalezen
+    's.citytalk.1': "Tengo una citación de mi asesor.", // nieuw, nalezen
+    's.citytalk.2': "¿Puedo cambiar la cita? Tengo que trabajar a esa hora.", // nieuw, nalezen
+    's.citytalk.3': "¿Puede haber un intérprete en la entrevista?", // nieuw, nalezen
+    'c.citytalk.q': "¿Por qué no vino usted la semana pasada?", // nieuw, nalezen
+    'c.citytalk.a': { m: "Estaba enfermo. Cancelé la cita esa mañana.", f: "Estaba enferma. Cancelé la cita esa mañana.", x: "Me encontraba mal. Cancelé la cita esa mañana." }, // nieuw, nalezen
+    'l.langroute': "Tu integración cívica", // nieuw, nalezen
+    'w.taalschool': "la escuela de idiomas", // nieuw, nalezen
+    'w.avondles': "la clase por la noche", // nieuw, nalezen
+    'w.leerroute': "la ruta de aprendizaje (qué clases haces, y hasta qué nivel)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "la prueba de aprendizaje (muestra qué ruta de aprendizaje te conviene)", // nieuw, nalezen
+    'w.taalniveau': "el nivel de idioma (lo bien que sabes el idioma)", // nieuw, nalezen
+    'w.plan': "el plan (lo que vas a hacer, paso a paso)", // nieuw, nalezen
+    's.langroute.1': "¿Hay también clases por la noche? De día trabajo.", // nieuw, nalezen
+    's.langroute.2': "¿Qué ruta de aprendizaje me conviene?", // nieuw, nalezen
+    's.langroute.3': "¿Puedo trabajar además de ir a mi clase de idioma?", // nieuw, nalezen
+    'c.langroute.q': "¿Cómo le va en la escuela de idiomas?", // nieuw, nalezen
+    'c.langroute.a': "Bien. Hablar ya me va mejor, pero escribir todavía es difícil.", // nieuw, nalezen
+    'l.towork': "De la prestación al trabajo", // nieuw, nalezen
+    'w.bijstand': "la ayuda social (dinero del ayuntamiento cuando tus ingresos son demasiado bajos)", // nieuw, nalezen
+    'w.branche': "el sector (el tipo de trabajo, por ejemplo el cuidado de personas o la construcción)", // nieuw, nalezen
+    'w.jobcoach': "el preparador laboral (alguien que te ayuda en tu nuevo trabajo)", // nieuw, nalezen
+    'w.werkervaringsplek': "el puesto para ganar experiencia (aprendes en una empresa, normalmente sin sueldo)", // nieuw, nalezen
+    'w.proefplaatsing': "la colocación de prueba (muestras en una empresa lo que sabes hacer, normalmente sin sueldo)", // nieuw, nalezen
+    'w.bijverdienen': "ganar algo extra (además de tu prestación)", // nieuw, nalezen
+    's.towork.1': "Me gustaría trabajar en el cuidado de personas.", // nieuw, nalezen
+    's.towork.2': "¿Recibo un sueldo durante la colocación de prueba?", // nieuw, nalezen
+    's.towork.3': "¿Cuánto puedo ganar además de la prestación?", // nieuw, nalezen
+    'c.towork.q': "¿En qué sector busca trabajo?", // nieuw, nalezen
+    'c.towork.a': "En el sector técnico. En mi país era electricista.", // nieuw, nalezen
+    'l.passon': "Comunicar cambios y presentar un recurso", // nieuw, nalezen
+    'w.inkomsten': "los ingresos (todo el dinero que entra, por ejemplo del trabajo)", // nieuw, nalezen
+    'w.spaargeld': "los ahorros (dinero que has guardado)", // nieuw, nalezen
+    'w.partner': "la pareja (tu marido, tu mujer, tu novio o tu novia)", // nieuw, nalezen
+    'w.samenwonen': "convivir (en una casa, como pareja)", // nieuw, nalezen
+    'w.termijn': "el plazo (tienes que hacerlo antes de esta fecha)", // nieuw, nalezen
+    'w.opsturen': "enviar (por correo o por internet)", // nieuw, nalezen
+    's.passon.1': "He encontrado trabajo. Lo comunico enseguida.", // nieuw, nalezen
+    's.passon.2': "No estoy de acuerdo con esta carta.", // nieuw, nalezen
+    's.passon.3': "¿Cuál es el plazo para presentar un recurso?", // nieuw, nalezen
+    'c.passon.q': "¿Ha cambiado algo desde la última vez?", // nieuw, nalezen
+    'c.passon.a': "Sí. Desde el lunes trabajo diez horas a la semana.", // nieuw, nalezen
+    'c.citytalk': "¿No puedes ir? Llama antes de la cita", // nieuw, nalezen
+    'c.citytalk.b': "El asesor (klantmanager) del ayuntamiento te ayuda con tu prestación, tus clases de idioma y la búsqueda de trabajo. La citación dice cuándo y dónde es la entrevista, y qué tienes que llevar. ¿No puedes ir, por ejemplo por enfermedad o porque tienes que trabajar? Llama antes de la cita y pide otra hora. Si no vas sin un buen motivo, el ayuntamiento puede bajar tu prestación durante un tiempo. ¿No entiendes la carta? Pide ayuda a tiempo, o pregunta si puede haber un intérprete. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Mañana no puedo ir. ¿Puede ser otro día?", // nieuw, nalezen
+    'c.citytalk.s': "Mañana por la mañana tienes una entrevista en el ayuntamiento. Ahora tienes que trabajar. ¿Qué haces?", // nieuw, nalezen
+    'c.citytalk.o1': "Llamas hoy y pides otra hora.", // nieuw, nalezen
+    'c.citytalk.o2': "Vas a trabajar y no dices nada.", // nieuw, nalezen
+    'c.citytalk.o3': "Esperas una carta nueva del ayuntamiento.", // nieuw, nalezen
+    'c.citytalk.w': "Si llamas a tiempo, muchas veces se puede cambiar la cita. No ir sin avisar te puede costar dinero.", // nieuw, nalezen
+    'c.langroute': "Tu plan de idioma: pregunta cómo combinar las clases y el trabajo", // nieuw, nalezen
+    'c.langroute.b': "¿Tienes que hacer la integración cívica (inburgering)? Entonces el ayuntamiento primero tiene una entrevista contigo, y haces una prueba de aprendizaje. Después el ayuntamiento hace un plan contigo. El plan dice qué ruta de aprendizaje te conviene, y qué vas a hacer. Así que di lo que quieres y lo que te resulta difícil, por ejemplo que trabajas de día. Cumple los acuerdos del plan, porque si no, te pueden poner una multa. ¿Cambia algo? Díselo enseguida a tu asesor. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "¿Puedo combinar las clases de idioma con mi trabajo?", // nieuw, nalezen
+    'c.langroute.s': "Puedes empezar en un trabajo, pero tus clases de idioma son a la misma hora. ¿Qué haces?", // nieuw, nalezen
+    'c.langroute.o1': "Pides a tu asesor otro horario de clases.", // nieuw, nalezen
+    'c.langroute.o2': "Dejas de ir a las clases y no dices nada.", // nieuw, nalezen
+    'c.langroute.o3': "Dices que no al trabajo sin preguntar a nadie.", // nieuw, nalezen
+    'c.langroute.w': "El trabajo y las clases muchas veces se pueden combinar, por ejemplo con clases por la noche. Si simplemente lo dejas, te pueden poner una multa.", // nieuw, nalezen
+    'c.towork': "Buscar trabajo con una prestación: di lo que sabes y lo que quieres", // nieuw, nalezen
+    'c.towork.b': "Con la ayuda social (bijstand) normalmente tienes que buscar trabajo, y aceptar el trabajo que puedes hacer. Tu asesor te ayuda con esto. Así que cuenta qué trabajo hacías antes, qué se te da bien y qué quieres aprender. A veces puedes empezar con un puesto para ganar experiencia o una colocación de prueba. Entonces normalmente conservas tu prestación y no recibes sueldo. Pregunta cuánto dura, qué vas a aprender, y si tienes posibilidades de conseguir un contrato después. Pide los acuerdos por escrito. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "¿Tengo posibilidades de conseguir un contrato después?", // nieuw, nalezen
+    'c.towork.s': "Tu asesor te ofrece una colocación de prueba en una panadería. ¿Qué haces?", // nieuw, nalezen
+    'c.towork.o1': "Preguntas cuánto dura, y si después puede haber un empleo.", // nieuw, nalezen
+    'c.towork.o2': "No dices nada. Empiezas, y ya verás.", // nieuw, nalezen
+    'c.towork.o3': "Dices que no enseguida, porque no hay sueldo.", // nieuw, nalezen
+    'c.towork.w': "Una colocación de prueba está pensada para llegar a un empleo. Con acuerdos claros por escrito, sabes qué puedes esperar.", // nieuw, nalezen
+    'c.passon': "¿Cambia algo? Comunícalo enseguida", // nieuw, nalezen
+    'c.passon.b': "Con la ayuda social tienes que comunicar los cambios enseguida: trabajo, ingresos, ahorros, una dirección nueva, o una pareja que viene a vivir contigo. Hazlo también cuando nadie pregunta. Si no lo haces, quizás tengas que devolver dinero, y te pueden poner una multa. ¿Recibiste una decisión y no estás de acuerdo? Entonces puedes presentar un recurso por escrito, normalmente en un plazo de 6 semanas. La carta dice cómo. El Juridisch Loket te puede ayudar gratis. Es información general. Para tu situación: pregunta a tu empresa, al sindicato o al Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Quiero comunicar un cambio.", // nieuw, nalezen
+    'c.passon.s': "Tienes una prestación. Ahora has encontrado un trabajo de diez horas a la semana. ¿Qué haces?", // nieuw, nalezen
+    'c.passon.o1': "Lo comunicas enseguida al ayuntamiento.", // nieuw, nalezen
+    'c.passon.o2': "Esperas hasta que el ayuntamiento pregunte.", // nieuw, nalezen
+    'c.passon.o3': "Lo comunicas después de tu primer mes de trabajo.", // nieuw, nalezen
+    'c.passon.w': "Así el ayuntamiento puede calcular a tiempo la cantidad correcta, y no tienes que devolver dinero más tarde.", // nieuw, nalezen
   },
 };
 

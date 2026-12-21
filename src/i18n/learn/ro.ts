@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Te întreabă de ce nu mănânci: postești și mănânci după apusul soarelui.", // nieuw, nalezen
     'c.faithwork.a.why': "Ți se cere să începi la unu: mai bine la unu și jumătate, după moschee.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Te întreabă dacă vii la pahar: da, pentru puțin timp, și fără alcool.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Te întreabă de ce n-ai fost acolo: te-ai îmbolnăvit și ai anulat programarea.", // nieuw, nalezen
+    'c.langroute.a.why': "Te întreabă cum merge la școală: ce merge bine și ce e greu.", // nieuw, nalezen
+    'c.towork.a.why': "Te întreabă în ce domeniu: cel tehnic, și ce meserie aveai înainte.", // nieuw, nalezen
+    'c.passon.a.why': "Te întreabă dacă s-a schimbat ceva: da, acum lucrezi, și câte ore.", // nieuw, nalezen
   },
 };
 

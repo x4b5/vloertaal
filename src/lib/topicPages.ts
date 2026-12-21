@@ -56,6 +56,7 @@ export const HEADINGS: Readonly<Record<string, string>> = {
   'u.weather': 'Hitte, kou, storm en code oranje: weer en werk',
   'u.parent': 'Kind ziek melden, schoolapp, juf: ouder en werk',
   'u.feast': 'Feestdagen, ramadan en de borrel op je werk',
+  'u.caseworker': 'Gesprek met de gemeente: bijstand en inburgering',
   'u.papers': 'BSN, wonen en papieren: Nederlandse woorden',
   'u.pay': 'Loon en loonstrook: Nederlandse woorden',
   'u.house': 'Huisregels op het werk: telefoon, roken, op tijd',

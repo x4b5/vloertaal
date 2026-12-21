@@ -242,6 +242,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "می‌توانم برای عید خود یک روز رخصتی بخواهم.", // nieuw, nalezen
     'kjn.u.feast.2': "می‌توانم با مهربانی به الکول نه بگویم.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "می‌توانم وقت ملاقات خود در شاروالی را تغییر بدهم.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "می‌توانم بگویم که در کدام رشتهٔ کاری دنبال کار هستم.", // nieuw, nalezen
   },
 };
 

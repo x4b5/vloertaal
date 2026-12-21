@@ -240,6 +240,11 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🎆': 'w.oudennieuw',
   '🎊': 'w.suikerfeest',
   '🕊': 'w.bidden',
+  // De klantmanager (u.caseworker, 21 December 2026): each tip shows a word of its own lesson.
+  '💌': 'w.uitnodiging',
+  '🛤': 'w.leerroute',
+  '🚀': 'w.proefplaatsing',
+  '⌛': 'w.termijn',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

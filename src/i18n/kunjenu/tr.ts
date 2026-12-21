@@ -241,6 +241,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Bayramım için izin günü isteyebilirim.", // nieuw, nalezen
     'kjn.u.feast.2': "Alkole kibarca hayır diyebilirim.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Belediyedeki bir randevuyu değiştirebilirim.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Hangi sektörde iş aradığımı söyleyebilirim.", // nieuw, nalezen
   },
 };
 

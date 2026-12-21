@@ -6616,6 +6616,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Trink es, damit du nicht auffällst.", // nieuw, nalezen
     'c.colleagueparty.o3': "Geh nach Hause, ohne etwas zu sagen.", // nieuw, nalezen
     'c.colleagueparty.w': "Viele Menschen hier trinken auch keinen Alkohol. Ein freundliches Nein reicht; du brauchst keinen Grund.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Dein Sachbearbeiter bei der Gemeinde", // nieuw, nalezen
+    'l.citytalk': "Ein Gespräch bei der Gemeinde", // nieuw, nalezen
+    'w.klantmanager': "der Sachbearbeiter / die Sachbearbeiterin (deine Kontaktperson bei der Gemeinde für Arbeit und Sozialleistungen)", // nieuw, nalezen
+    'w.uitnodiging': "die Einladung (der Brief, in dem steht, wann du kommen musst)", // nieuw, nalezen
+    'w.wachtkamer': "das Wartezimmer", // nieuw, nalezen
+    'w.meenemen': "mitbringen, mitnehmen", // nieuw, nalezen
+    'w.kopie': "die Kopie (dieselbe Seite noch einmal)", // nieuw, nalezen
+    'w.afzeggen': "absagen (sagen, dass du nicht kommst)", // nieuw, nalezen
+    's.citytalk.1': "Ich habe eine Einladung von meinem Sachbearbeiter.", // nieuw, nalezen
+    's.citytalk.2': "Kann ich den Termin verschieben? Ich muss dann arbeiten.", // nieuw, nalezen
+    's.citytalk.3': "Kann bei dem Gespräch ein Dolmetscher dabei sein?", // nieuw, nalezen
+    'c.citytalk.q': "Warum waren Sie letzte Woche nicht hier?", // nieuw, nalezen
+    'c.citytalk.a': "Ich war krank. Ich habe den Termin an dem Morgen abgesagt.", // nieuw, nalezen
+    'l.langroute': "Deine Integration", // nieuw, nalezen
+    'w.taalschool': "die Sprachschule", // nieuw, nalezen
+    'w.avondles': "der Abendkurs", // nieuw, nalezen
+    'w.leerroute': "der Lernweg (welchen Unterricht du machst, und bis zu welchem Niveau)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "der Lerntest (er zeigt, welcher Lernweg zu dir passt)", // nieuw, nalezen
+    'w.taalniveau': "das Sprachniveau (wie gut du die Sprache kannst)", // nieuw, nalezen
+    'w.plan': "der Plan (was du machen wirst, Schritt für Schritt)", // nieuw, nalezen
+    's.langroute.1': "Gibt es auch einen Abendkurs? Tagsüber arbeite ich.", // nieuw, nalezen
+    's.langroute.2': "Welcher Lernweg passt zu mir?", // nieuw, nalezen
+    's.langroute.3': "Darf ich neben meinem Sprachkurs arbeiten?", // nieuw, nalezen
+    'c.langroute.q': "Wie läuft es in der Sprachschule?", // nieuw, nalezen
+    'c.langroute.a': "Gut. Sprechen geht schon besser, aber Schreiben ist noch schwierig.", // nieuw, nalezen
+    'l.towork': "Von der Sozialleistung zur Arbeit", // nieuw, nalezen
+    'w.bijstand': "die Sozialhilfe (Geld von der Gemeinde, wenn du zu wenig Einkommen hast)", // nieuw, nalezen
+    'w.branche': "die Branche (die Art von Arbeit, zum Beispiel Pflege oder Bau)", // nieuw, nalezen
+    'w.jobcoach': "der Jobcoach (jemand, der dir bei deiner neuen Arbeit hilft)", // nieuw, nalezen
+    'w.werkervaringsplek': "der Praktikumsplatz für Arbeitserfahrung (du lernst in einem Betrieb, meistens ohne Lohn)", // nieuw, nalezen
+    'w.proefplaatsing': "die Probebeschäftigung (du zeigst in einem Betrieb, was du kannst, meistens ohne Lohn)", // nieuw, nalezen
+    'w.bijverdienen': "dazuverdienen (neben deiner Sozialleistung)", // nieuw, nalezen
+    's.towork.1': "Ich möchte gern in der Pflege arbeiten.", // nieuw, nalezen
+    's.towork.2': "Bekomme ich während der Probebeschäftigung Lohn?", // nieuw, nalezen
+    's.towork.3': "Wie viel darf ich dazuverdienen?", // nieuw, nalezen
+    'c.towork.q': "In welcher Branche suchen Sie Arbeit?", // nieuw, nalezen
+    'c.towork.a': "In der Technik. In meinem Land habe ich im Elektrohandwerk gearbeitet.", // nieuw, nalezen
+    'l.passon': "Änderungen melden und Widerspruch einlegen", // nieuw, nalezen
+    'w.inkomsten': "die Einkünfte (alles Geld, das hereinkommt, zum Beispiel durch Arbeit)", // nieuw, nalezen
+    'w.spaargeld': "die Ersparnisse (Geld, das du zur Seite gelegt hast)", // nieuw, nalezen
+    'w.partner': "der Partner / die Partnerin (dein Mann, deine Frau, dein Freund oder deine Freundin)", // nieuw, nalezen
+    'w.samenwonen': "zusammenwohnen (in einer Wohnung, als Paar)", // nieuw, nalezen
+    'w.termijn': "die Frist (du musst es vor diesem Datum machen)", // nieuw, nalezen
+    'w.opsturen': "einschicken (mit der Post oder online)", // nieuw, nalezen
+    's.passon.1': "Ich habe Arbeit gefunden. Ich melde es sofort.", // nieuw, nalezen
+    's.passon.2': "Ich bin mit diesem Brief nicht einverstanden.", // nieuw, nalezen
+    's.passon.3': "Was ist die Frist für einen Widerspruch?", // nieuw, nalezen
+    'c.passon.q': "Hat sich seit dem letzten Mal etwas geändert?", // nieuw, nalezen
+    'c.passon.a': "Ja. Seit Montag arbeite ich zehn Stunden pro Woche.", // nieuw, nalezen
+    'c.citytalk': "Du kannst nicht kommen? Ruf vor dem Termin an", // nieuw, nalezen
+    'c.citytalk.b': "Der Sachbearbeiter (klantmanager) der Gemeinde hilft dir bei deiner Sozialleistung, deinem Sprachkurs und der Arbeitssuche. In der Einladung steht, wann und wo das Gespräch ist und was du mitbringen musst. Kannst du nicht kommen, zum Beispiel weil du krank bist oder arbeiten musst? Ruf vor dem Termin an und bitte um eine andere Zeit. Wenn du ohne guten Grund wegbleibst, kann die Gemeinde deine Sozialleistung für einige Zeit kürzen. Verstehst du den Brief nicht? Bitte rechtzeitig um Hilfe, oder frag, ob ein Dolmetscher dabei sein kann. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Ich kann morgen nicht kommen. Geht es an einem anderen Tag?", // nieuw, nalezen
+    'c.citytalk.s': "Du hast morgen früh ein Gespräch bei der Gemeinde. Jetzt musst du arbeiten. Was machst du?", // nieuw, nalezen
+    'c.citytalk.o1': "Ruf heute an und bitte um eine andere Zeit.", // nieuw, nalezen
+    'c.citytalk.o2': "Geh zur Arbeit und sag nichts davon.", // nieuw, nalezen
+    'c.citytalk.o3': "Warte auf einen neuen Brief von der Gemeinde.", // nieuw, nalezen
+    'c.citytalk.w': "Wenn du rechtzeitig anrufst, kann man den Termin oft verschieben. Wegbleiben, ohne Bescheid zu sagen, kann dich Geld kosten.", // nieuw, nalezen
+    'c.langroute': "Dein Sprachplan: Frag, wie Kurs und Arbeit zusammenpassen", // nieuw, nalezen
+    'c.langroute.b': "Musst du die Integration (inburgering) machen? Dann führt die Gemeinde zuerst ein Gespräch mit dir, und du machst einen Lerntest. Danach macht die Gemeinde mit dir einen Plan. Darin steht, welcher Lernweg zu dir passt und was du machen wirst. Sag also, was du willst und was für dich schwierig ist, zum Beispiel dass du tagsüber arbeitest. Halte dich an die Abmachungen im Plan, denn sonst kannst du ein Bußgeld bekommen. Ändert sich etwas? Sag es sofort deinem Sachbearbeiter. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Kann ich den Sprachkurs mit meiner Arbeit kombinieren?", // nieuw, nalezen
+    'c.langroute.s': "Du kannst einen Job anfangen, aber dein Sprachkurs ist zur gleichen Zeit. Was machst du?", // nieuw, nalezen
+    'c.langroute.o1': "Frag deinen Sachbearbeiter nach anderen Kurszeiten.", // nieuw, nalezen
+    'c.langroute.o2': "Geh nicht mehr zum Kurs und sag nichts.", // nieuw, nalezen
+    'c.langroute.o3': "Sag Nein zu dem Job, ohne jemanden zu fragen.", // nieuw, nalezen
+    'c.langroute.w': "Arbeit und Kurs passen oft zusammen, zum Beispiel mit einem Abendkurs. Wenn du einfach aufhörst, kannst du ein Bußgeld bekommen.", // nieuw, nalezen
+    'c.towork': "Arbeit suchen mit Sozialleistung: Sag, was du kannst und willst", // nieuw, nalezen
+    'c.towork.b': "Mit Sozialhilfe (bijstand) musst du meistens Arbeit suchen und Arbeit annehmen, die du machen kannst. Dein Sachbearbeiter hilft dir dabei. Erzähl also, welche Arbeit du früher gemacht hast, was du gut kannst und was du lernen willst. Manchmal kannst du mit einem Praktikumsplatz für Arbeitserfahrung oder einer Probebeschäftigung anfangen. Dann behältst du meistens deine Sozialleistung und bekommst keinen Lohn. Frag, wie lange es dauert, was du lernst und ob du danach eine Chance auf einen Vertrag hast. Bitte um die Abmachungen auf Papier. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Habe ich danach eine Chance auf einen Vertrag?", // nieuw, nalezen
+    'c.towork.s': "Dein Sachbearbeiter bietet dir eine Probebeschäftigung in einer Bäckerei an. Was machst du?", // nieuw, nalezen
+    'c.towork.o1': "Frag, wie lange es dauert und ob danach ein Job möglich ist.", // nieuw, nalezen
+    'c.towork.o2': "Sag nichts. Fang einfach an und warte ab.", // nieuw, nalezen
+    'c.towork.o3': "Sag sofort Nein, weil es keinen Lohn gibt.", // nieuw, nalezen
+    'c.towork.w': "Eine Probebeschäftigung soll zu einem Job führen. Mit klaren Abmachungen auf Papier weißt du, was du erwarten kannst.", // nieuw, nalezen
+    'c.passon': "Ändert sich etwas? Melde es sofort", // nieuw, nalezen
+    'c.passon.b': "Mit Sozialhilfe musst du Änderungen sofort melden: Arbeit, Einkünfte, Ersparnisse, eine neue Adresse oder einen Partner, der bei dir einzieht. Mach das auch, wenn niemand danach fragt. Wenn du es nicht machst, musst du vielleicht Geld zurückzahlen, und du kannst ein Bußgeld bekommen. Hast du eine Entscheidung bekommen, mit der du nicht einverstanden bist? Dann kannst du schriftlich Widerspruch einlegen, meistens innerhalb von 6 Wochen. Im Brief steht, wie. Das Juridisch Loket kann dir kostenlos helfen. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Ich möchte eine Änderung melden.", // nieuw, nalezen
+    'c.passon.s': "Du bekommst eine Sozialleistung. Jetzt hast du Arbeit für zehn Stunden pro Woche gefunden. Was machst du?", // nieuw, nalezen
+    'c.passon.o1': "Melde es sofort bei der Gemeinde.", // nieuw, nalezen
+    'c.passon.o2': "Warte, bis die Gemeinde danach fragt.", // nieuw, nalezen
+    'c.passon.o3': "Melde es nach deinem ersten Arbeitsmonat.", // nieuw, nalezen
+    'c.passon.w': "Dann kann die Gemeinde rechtzeitig den richtigen Betrag ausrechnen, und du musst später nichts zurückzahlen.", // nieuw, nalezen
   },
 };
 

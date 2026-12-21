@@ -448,6 +448,13 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.faithwork': L('A', 'A', 'nakijken: de stilteruimte'),
     'l.colleagueparty': L('A', 'A', 'nakijken: de borrel ("de receptie", "het drankje"), het kerstpakket (in Vlaanderen minder gewoon), trakteren'),
   } },
+  // De klantmanager (21 December 2026): wholly about the Netherlands, with no Belgian version yet (BE_TAAL_TODO).
+  'u.caseworker': { kind: 'C', lessons: {
+    'l.citytalk': L('C', 'C', 'de klantmanager van de gemeente → de maatschappelijk werker van het OCMW, of de bemiddelaar van VDAB; andere regels bij een gemiste afspraak'),
+    'l.langroute': L('C', 'C', 'Wet inburgering 2021, leerroute en leerbaarheidstoets → de Vlaamse inburgering (Agentschap Integratie en Inburgering, Atlas, Amal), met een eigen traject en eigen boetes'),
+    'l.towork': L('C', 'C', 'de bijstand → het leefloon (OCMW); proefplaatsing en werkervaringsplek → de beroepsverkennende stage, de IBO, tewerkstelling via artikel 60'),
+    'l.passon': L('C', 'C', 'Participatiewet en Awb → de RMI-wet (leefloon); beroep bij de arbeidsrechtbank in plaats van bezwaar binnen zes weken; Juridisch Loket → justitiehuis'),
+  } },
   'u.parent': { kind: 'A', lessons: {
     'l.callschool': L('A', 'A', 'nakijken: thuisblijven, de luizen, beterschap; "de klas" van je kind ("de klasgroep")'),
     'l.schoolapp': L('A', 'A', 'nakijken: de schoolapp (vaak "Smartschool"), de nieuwsbrief, de studiedag ("de pedagogische studiedag"), het schoolreisje ("de schooluitstap"), de gymspullen ("de turnzak")'),

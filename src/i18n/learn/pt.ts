@@ -457,6 +457,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Perguntam porque não comes: estás a jejuar, e comes depois do pôr do sol.", // nieuw, nalezen
     'c.faithwork.a.why': "Pedem para começares à uma: melhor à uma e meia, depois da mesquita.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Convidam-te para o convívio: sim, um bocadinho, e sem álcool.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Perguntam porque não foste: estavas doente, e desmarcaste.", // nieuw, nalezen
+    'c.langroute.a.why': "Perguntam como vai a escola: o que corre bem, e o que é difícil.", // nieuw, nalezen
+    'c.towork.a.why': "Perguntam em que setor: a área técnica, e o trabalho que tinhas antes.", // nieuw, nalezen
+    'c.passon.a.why': "Perguntam se mudou alguma coisa: sim, agora trabalhas, e quantas horas.", // nieuw, nalezen
   },
 };
 

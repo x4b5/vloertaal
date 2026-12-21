@@ -458,6 +458,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Gefragt, warum du nicht isst: Du fastest und isst nach Sonnenuntergang.", // nieuw, nalezen
     'c.faithwork.a.why': "Gebeten, um eins anzufangen: lieber um halb zwei, nach der Moschee.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Zum Umtrunk eingeladen: ja, kurz, und ohne Alkohol.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Gefragt, warum du nicht da warst: Du warst krank, und du hast abgesagt.", // nieuw, nalezen
+    'c.langroute.a.why': "Gefragt, wie es in der Schule läuft: was gut geht und was schwierig ist.", // nieuw, nalezen
+    'c.towork.a.why': "Gefragt, in welcher Branche: Technik, und der Beruf, den du früher hattest.", // nieuw, nalezen
+    'c.passon.a.why': "Gefragt, ob sich etwas geändert hat: ja, du arbeitest jetzt, und wie viele Stunden.", // nieuw, nalezen
   },
 };
 

@@ -21,6 +21,7 @@ export const UPDATES: Update[] = [
     items: [
       'Nieuw onderwerp: "Ouder en werk". Vier lessen voor werkende ouders: je kind ziek melden bij school, berichten in de schoolapp, een gesprek met de juf of meester, en schooltijden, opvang en vakanties naast je rooster. Je vindt het bij Leven in Nederland.',
       'Nieuw onderwerp: "Feestdagen en geloof". Vier lessen: de feestdagen in Nederland en je rooster, een vrije dag vragen voor je eigen feest, bidden en eten op je werk, en feest met collega\'s: je verjaardag en de borrel. Je vindt het bij Leven in Nederland.',
+      'Nieuw onderwerp: "De klantmanager". Vier lessen over het gesprek bij de gemeente: een afspraak verzetten of afzeggen, je inburgering naast je werk, van bijstand naar werk, en een wijziging doorgeven of bezwaar maken. Je vindt het bij Leven in Nederland.',
     ],
   },
   {

@@ -362,6 +362,10 @@ const PENDING_RECORDING = new Set<string>([
   'Ik vast. Ik eet vanavond, als de zon onder is.',
   'Liever om half twee. Ik ga eerst naar de moskee.',
   'Ja, even. Ik drink geen alcohol.',
+  'Ik was ziek. Ik heb de afspraak die ochtend afgezegd.',  // "De klantmanager" (u.caseworker, 21 December 2026):
+  'Goed. Spreken gaat al beter, maar schrijven is nog moeilijk.',
+  'In de techniek. In mijn land was ik elektricien.',
+  'Ja. Sinds maandag werk ik tien uur per week.',
 ]);
 
 

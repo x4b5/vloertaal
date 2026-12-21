@@ -243,6 +243,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "أستطيع أن أطلب يوم إجازة لعيدي.", // nieuw, nalezen
     'kjn.u.feast.2': "أستطيع أن أقول لا للكحول بلطف.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "أستطيع أن أغيّر وقت موعد في البلدية.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "أستطيع أن أقول في أي قطاع أبحث عن عمل.", // nieuw, nalezen
   },
 };
 

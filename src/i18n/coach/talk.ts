@@ -465,4 +465,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.ownfeast.a.why': 'Gevraagd waarom je niet meeëet: je vast, en je eet na zonsondergang.',
   'c.faithwork.a.why': 'Gevraagd om één uur te beginnen: liever half twee, na de moskee.',
   'c.colleagueparty.a.why': 'Gevraagd voor de borrel: ja, even, en zonder alcohol.',
+  // "De klantmanager" (u.caseworker, 21 December 2026). New, to be read through.
+  'c.citytalk.a.why': 'Gevraagd waarom je er niet was: je was ziek, en je hebt afgezegd.',
+  'c.langroute.a.why': 'Gevraagd hoe het op school gaat: wat goed gaat, en wat moeilijk is.',
+  'c.towork.a.why': 'Gevraagd in welke branche: de techniek, en je vroegere beroep.',
+  'c.passon.a.why': 'Gevraagd of er iets veranderd is: ja, je werkt nu, en hoeveel uur.',
 };

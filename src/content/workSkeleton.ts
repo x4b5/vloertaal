@@ -499,4 +499,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.faithwork", title: "Faith at work" },
       { id: "l.colleagueparty", title: "Celebrating with colleagues" },
   ] },
+  { id: "u.caseworker", title: "Your caseworker", titleNl: "De klantmanager", emoji: "🗂️", color: "#3a6b7e", lessons: [
+      { id: "l.citytalk", title: "A talk at the town hall" },
+      { id: "l.langroute", title: "Your civic integration" },
+      { id: "l.towork", title: "From benefit to work" },
+      { id: "l.passon", title: "Passing on changes, and objecting" },
+  ] },
 ];

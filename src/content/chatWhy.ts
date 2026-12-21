@@ -412,6 +412,11 @@ const reasons: Record<string, string> = {
   'c.ownfeast.a': 'Asked why you do not eat: you are fasting, and eat after sunset.',
   'c.faithwork.a': 'Asked to start at one: better at half past, after the mosque.',
   'c.colleagueparty.a': 'Asked to the drinks: yes, for a while, and without alcohol.',
+  // "De klantmanager" (u.caseworker, 21 December 2026).
+  'c.citytalk.a': 'Asked why you were not there: you were sick, and you cancelled.',
+  'c.langroute.a': 'Asked how school is going: what goes well, and what is hard.',
+  'c.towork.a': 'Asked in which sector: technical work, and the job you had before.',
+  'c.passon.a': 'Asked if anything changed: yes, you work now, and how many hours.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

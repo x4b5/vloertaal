@@ -94,6 +94,7 @@ import groupField from './groupField';
 import groupTruck from './groupTruck';
 import groupParent from './groupParent';
 import groupFeast from './groupFeast';
+import groupCaseworker from './groupCaseworker';
 import groupStock from './groupStock';
 import groupWeather from './groupWeather';
 import group53 from './group53';
@@ -233,6 +234,7 @@ const words: Record<string, () => JSX.Element> = {
   ...groupTruck,
   ...groupParent,
   ...groupFeast,
+  ...groupCaseworker,
   ...groupStock,
   // "Weer en werk" (u.weather, 19 December 2026).
   ...groupWeather,
