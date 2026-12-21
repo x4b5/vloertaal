@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALONE_TAKE, APP_TAKE, CAO_TAKE, minTake, sayAs } from '../src/lib/sayAs';
+import { ALONE_TAKE, APP_TAKE, CAO_TAKE, LETTERS_TAKE, minTake, sayAs } from '../src/lib/sayAs';
 
 describe('sayAs: how a voice is told to pronounce a line', () => {
   it('says "app" like the English word, always "epp" (never "ep.", read as "episode")', () => {
@@ -29,6 +29,24 @@ describe('sayAs: how a voice is told to pronounce a line', () => {
 
   it('leaves other words alone', () => {
     for (const t of ['de appel', 'het apparaat', 'kappen', 'stappen', 'trappen', 'de apotheek', 'happen']) expect(sayAs(t)).toBe(t);
+  });
+});
+
+describe('WW, UWV and OR with the Dutch letter names (the owner, 21 December 2026: "double u double u")', () => {
+  it('says wee-wee, uu-wee-vee and oo-er, also in a sentence and before a hyphen', () => {
+    expect(sayAs('Ik wil WW aanvragen. Wat moet ik doen?')).toBe('Ik wil wee-wee aanvragen. Wat moet ik doen?');
+    expect(sayAs('Ik vraag WW aan bij het UWV.')).toBe('Ik vraag wee-wee aan bij het uu-wee-vee.');
+    expect(sayAs('de WW-uitkering')).toBe('de wee-wee-uitkering');
+    expect(sayAs('Kan de OR daar iets mee?')).toBe('Kan de oo-er daar iets mee?');
+  });
+  it('leaves the same letters in lower case and inside words alone', () => {
+    for (const t of ['of of or', 'de WWW', 'ORDE', 'de order', 'Word']) expect(sayAs(t)).toBe(t);
+  });
+  it('needs take 14: the older clips (English letter names) are not played', () => {
+    expect(minTake('Ik wil WW aanvragen. Wat moet ik doen?')).toBe(LETTERS_TAKE);
+    expect(minTake('het UWV')).toBe(LETTERS_TAKE);
+    expect(minTake('Kan de OR daar iets mee?')).toBe(LETTERS_TAKE);
+    expect(minTake('de order')).toBe(0);
   });
 });
 

@@ -40,6 +40,9 @@ const PENDING_RECORDING = new Set<string>([
   // older clips do not play until they are recorded again.
   'Oké, ik app in de pauze.',
   'Ja, ik reageer meteen in de app.',
+  // Replies with WW, UWV or OR: said with the Dutch letter names from take 14 (src/lib/sayAs.ts
+  // LETTERS_TAKE, 21 December 2026: "double u double u"); the older clips do not play until then.
+  'Ik vraag meteen WW aan.',
   // New lesson "Moet het of mag het?" (l.mustmay, 8 November 2026):
   'Nee, dat is niet nodig. Het is vrijwillig.',
   'Ik ben het niet met je eens.',

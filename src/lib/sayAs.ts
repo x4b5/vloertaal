@@ -47,6 +47,15 @@ const REDO = new Set(['ben', 'heb', 'per', 'trap', 'band']);
 
 const APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/gi;
 
+/**
+ * Abbreviations said letter by letter, with the Dutch names of the letters (the owner, 21 December
+ * 2026: "Ik wil WW aanvragen" was said "double u double u", the English name of the W). Only the
+ * capitals: "or" and "ww" in lower case are other words.
+ */
+const LETTERS: Record<string, string> = { WW: 'wee-wee', UWV: 'uu-wee-vee', OR: 'oo-er' };
+const HAS_LETTERS = /\b(WW|UWV|OR)\b/;
+const LETTERS_ALL = /\b(WW|UWV|OR)\b/g;
+
 /** "app" → "epp", "appen" → "eppen", "groepsapp" → "groepsepp": always the double p, so the
  *  e stays short and "ep." is never read as the short form of "episode" (the owner heard the word and
  *  the sentences said wrong, 10 November 2026). Times,
@@ -56,7 +65,7 @@ export function sayAs(text: string): string {
   if (alone) return alone;
   // "ID" (identity card) is said letter by letter: "ie-dee"; so is "cao" ("cee-aa-oo", the owner,
   // 5 November 2026: the voices said it as one word).
-  return sayNumbers(text).replace(/\bID\b/g, 'ie-dee').replace(/\bcao('s)?\b/gi, (_m, s: string | undefined) => `cee-aa-oo${s ? "'s" : ''}`).replace(APP, (_m, pre: string | undefined, end: string | undefined) => {
+  return sayNumbers(text).replace(/\bID\b/g, 'ie-dee').replace(LETTERS_ALL, (m) => LETTERS[m]).replace(/\bcao('s)?\b/gi, (_m, s: string | undefined) => `cee-aa-oo${s ? "'s" : ''}`).replace(APP, (_m, pre: string | undefined, end: string | undefined) => {
     return `${pre ?? ''}epp${end ?? ''}`;
   });
 }
@@ -76,11 +85,15 @@ export const ALONE_TAKE = 7;
  *  voices were told to speak Dutch (take 7, 8 November 2026): the owner heard it said wrong in the
  *  word and in the sentences (10 November 2026). Older clips stop playing; the phone says "epp". */
 export const APP_TAKE = 9;
+/** Take 14: every line with WW, UWV or OR (LETTERS): said with the English letter names before
+ *  21 December 2026 ("double u"). Older clips stop playing; the phone says "wee-wee". */
+export const LETTERS_TAKE = 14;
 const HAS_APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/i;
 export function minTake(text: string): number {
   const tile = text.trim().toLowerCase();
   if (ALONE[tile] || REDO.has(tile)) return TILE_TAKE[tile] ?? ALONE_TAKE;
   if (TILE_TAKE[tile]) return TILE_TAKE[tile];
+  if (HAS_LETTERS.test(text)) return LETTERS_TAKE;
   if (HAS_APP.test(text)) return APP_TAKE;
   return /\bcao('s)?\b/i.test(text) ? CAO_TAKE : 0;
 }
