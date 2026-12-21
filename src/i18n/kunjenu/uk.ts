@@ -239,6 +239,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "Я можу повідомити школу, що моя дитина захворіла.", // nieuw, nalezen
     'kjn.u.parent.2': "Я можу запитати вчительку, як справи в моєї дитини.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "Я можу попросити вихідний на моє свято.", // nieuw, nalezen
+    'kjn.u.feast.2': "Я можу ввічливо відмовитися від алкоголю.", // nieuw, nalezen
   },
 };
 

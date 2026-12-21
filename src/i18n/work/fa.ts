@@ -6534,6 +6534,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "یک هفته زودتر می‌روی و چیزی نمی‌گویی.", // nieuw, nalezen
     'c.schooltimes.o3': "آن هفته بچه‌ات را مریض اعلام می‌کنی.", // nieuw, nalezen
     'c.schooltimes.w': "بدون اجازه، بچه غیبت کرده است، و مدرسه باید آن را گزارش بدهد. به موقع از مدیر بپرس، یا سفر را در همان تعطیلات مدرسه نگه دار.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "تعطیلات و دین", // nieuw, nalezen
+    'l.feastdays': "تعطیلات رسمی در هلند", // nieuw, nalezen
+    'w.koningsdag': "روز پادشاه (27 آوریل، تولد پادشاه)", // nieuw, nalezen
+    'w.pasen': "عید پاک", // nieuw, nalezen
+    'w.pinksteren': "پنتیکاست (یک عید مسیحی در ماه مه یا ژوئن)", // nieuw, nalezen
+    'w.hemelvaartsdag': "روز عروج (یک عید مسیحی، همیشه روز پنجشنبه)", // nieuw, nalezen
+    'w.bevrijdingsdag': "روز آزادی (5 مه، پایان جنگ در سال 1945)", // nieuw, nalezen
+    'w.oudennieuw': "شب سال نو و روز اول سال نو میلادی", // nieuw, nalezen
+    's.feastdays.1': "روز پادشاه دفتر تعطیل است.", // nieuw, nalezen
+    's.feastdays.2': "دومین روز عید پاک کار می‌کنم؟", // nieuw, nalezen
+    's.feastdays.3': "در پنتیکاست فروشگاه شلوغ است.", // nieuw, nalezen
+    'c.feastdays.q': "روز عروج کار می‌کنی؟", // nieuw, nalezen
+    'c.feastdays.a': "بله، ولی روز بعدش مرخصی هستم.", // nieuw, nalezen
+    'l.ownfeast': "عید خودت", // nieuw, nalezen
+    'w.ramadan': "رمضان (ماه روزه در اسلام)", // nieuw, nalezen
+    'w.vasten': "روزه گرفتن (مدتی چیزی نخوردن و ننوشیدن)", // nieuw, nalezen
+    'w.suikerfeest': "عید فطر (عید پایان رمضان)", // nieuw, nalezen
+    'w.offerfeest': "عید قربان (جشن قربانی)", // nieuw, nalezen
+    'w.moskee': "مسجد", // nieuw, nalezen
+    'w.kerk': "کلیسا", // nieuw, nalezen
+    's.ownfeast.1': "هفتهٔ بعد عید فطر است. می‌توانم یک روز مرخصی بگیرم؟", // nieuw, nalezen
+    's.ownfeast.2': "در رمضان در طول روز چیزی نمی‌خورم.", // nieuw, nalezen
+    's.ownfeast.3': "کریسمس ما هفتم ژانویه است.", // nieuw, nalezen
+    'c.ownfeast.q': "چرا با ما غذا نمی‌خوری؟", // nieuw, nalezen
+    'c.ownfeast.a': "روزه هستم. امشب، وقتی خورشید غروب کرد، غذا می‌خورم.", // nieuw, nalezen
+    'l.faithwork': "دین در محل کار", // nieuw, nalezen
+    'w.bidden': "نماز خواندن، دعا کردن", // nieuw, nalezen
+    'w.stilteruimte': "اتاق سکوت (اتاقی برای نماز یا استراحت در سکوت)", // nieuw, nalezen
+    'w.hoofddoek': "روسری", // nieuw, nalezen
+    'w.halal': "حلال (در اسلام خوردنش مجاز است)", // nieuw, nalezen
+    'w.varkensvlees': "گوشت خوک", // nieuw, nalezen
+    'w.vegetarisch': "گیاهی (بدون گوشت یا ماهی)", // nieuw, nalezen
+    's.faithwork.1': "می‌توانم در وقت استراحتم نماز بخوانم؟", // nieuw, nalezen
+    's.faithwork.2': "جای آرامی برای نماز خواندن هست؟", // nieuw, nalezen
+    's.faithwork.3': "گوشت خوک نمی‌خورم. این حلال است؟", // nieuw, nalezen
+    'c.faithwork.q': "می‌توانی جمعه ساعت یک شروع کنی؟", // nieuw, nalezen
+    'c.faithwork.a': "ترجیح می‌دهم ساعت یک و نیم شروع کنم. اول به مسجد می‌روم.", // nieuw, nalezen
+    'l.colleagueparty': "جشن گرفتن با همکاران", // nieuw, nalezen
+    'w.jarig': "تولد داشتن (امروز روز تولدت است)", // nieuw, nalezen
+    'w.taart': "کیک", // nieuw, nalezen
+    'w.borrel': "دورهمی با نوشیدنی (با همکاران، بعد از کار)", // nieuw, nalezen
+    'w.kerstpakket': "بستهٔ کریسمس (هدیه‌ای از طرف کارفرمایت)", // nieuw, nalezen
+    'w.verjaardagskalender': "تقویم تولدها (با روز تولد همه)", // nieuw, nalezen
+    'w.alcoholvrij': "بی‌الکل (بدون الکل)", // nieuw, nalezen
+    's.colleagueparty.1': "فردا تولدم است. کیک می‌آورم.", // nieuw, nalezen
+    's.colleagueparty.2': "تولدت مبارک!", // nieuw, nalezen
+    's.colleagueparty.3': "چیزی بدون الکل هم هست؟", // nieuw, nalezen
+    'c.colleagueparty.q': "جمعه به دورهمی می‌آیی؟", // nieuw, nalezen
+    'c.colleagueparty.a': "بله، کمی. الکل نمی‌نوشم.", // nieuw, nalezen
+    'c.feastdays': "تعطیلات رسمی: به موقع برنامهٔ کاری‌ات را نگاه کن", // nieuw, nalezen
+    'c.feastdays.b': "در تعطیلات رسمی خیلی از دفترها بسته‌اند، ولی فروشگاه‌ها، بیمارستان‌ها، هتل‌ها، رستوران‌ها و حمل‌ونقل اغلب کار می‌کنند. به موقع برنامهٔ کاری‌ات را نگاه کن، تا بدانی کار داری یا نه. یک روز مرخصی نزدیک یک تعطیلی می‌خواهی؟ زود بخواه: خیلی از همکاران همان روزها را می‌خواهند. مطمئن نیستی شرکت در روز تعطیل چه کار می‌کند؟ از سرپرستت بپرس. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.feastdays.p': "باید روز پادشاه کار کنم؟", // nieuw, nalezen
+    'c.feastdays.s': "در برنامهٔ کاری‌ات آمده که دومین روز عید پاک کار می‌کنی. برنامه داشتی به دیدن خانواده‌ات بروی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.feastdays.o1': "همین حالا از سرپرستت می‌پرسی که می‌توانی جابه‌جا کنی یا نه.", // nieuw, nalezen
+    'c.feastdays.o2': "خیلی ساده آن روز نمی‌آیی.", // nieuw, nalezen
+    'c.feastdays.o3': "آن روز خبر می‌دهی که مریضی.", // nieuw, nalezen
+    'c.feastdays.w': "برنامهٔ کاری چند هفته جلوتر ساخته می‌شود. وقتی زود بپرسی، اغلب جابه‌جایی ممکن است.", // nieuw, nalezen
+    'c.ownfeast': "عید خودت: به موقع روز مرخصی بخواه", // nieuw, nalezen
+    'c.ownfeast.b': "عید فطر، کریسمس ارتدکس یا عید دیگری از دینت اینجا اغلب تعطیل رسمی نیست. می‌توانی بخواهی که برای آن یک روز از مرخصی‌ات را بگیری. به موقع و کتبی بخواه. کارفرما خواستهٔ تو را قبول می‌کند، مگر اینکه دلیل جدی‌ای علیه آن باشد، مثلاً وقتی آن روز همکاران زیادی مرخصی هستند. در رمضان می‌توانی بپرسی که استراحتت در وقت دیگری باشد یا نه. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.", // nieuw, nalezen
+    'c.ownfeast.p': "می‌توانم روز عید فطر یک روز مرخصی بگیرم؟", // nieuw, nalezen
+    'c.ownfeast.s': "سه هفتهٔ دیگر عید فطر است. آن روز را مرخصی می‌خواهی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.ownfeast.o1': "همین حالا روز مرخصی را کتبی می‌خواهی.", // nieuw, nalezen
+    'c.ownfeast.o2': "تا روز قبل از عید فطر صبر می‌کنی.", // nieuw, nalezen
+    'c.ownfeast.o3': "بدون پرسیدن در خانه می‌مانی.", // nieuw, nalezen
+    'c.ownfeast.w': "وقتی زود بپرسی، کارفرما می‌تواند برنامه‌اش را با آن جور کند، و برای «نه» گفتن دلیل جدی لازم است.", // nieuw, nalezen
+    'c.faithwork': "نماز در محل کار: بپرس، و با هم راه‌حلی پیدا کنید", // nieuw, nalezen
+    'c.faithwork.b': "همهٔ محل‌های کار اتاق سکوت ندارند، ولی اغلب جایی هست که می‌توانی در وقت استراحتت از آن استفاده کنی. از سرپرستت بپرس، و بگو چه لازم داری: مثلاً یک استراحت کوتاه در ساعت مشخص، یا جابه‌جا کردن یک شیفت در روز جمعه. ممکن است همکاران از روی کنجکاوی دربارهٔ دینت بپرسند. خودت تصمیم می‌گیری چقدر بگویی. قانون‌ها در هر شرکت فرق دارد: از سرپرستت بپرس قانون‌های محل کارت چیست.", // nieuw, nalezen
+    'c.faithwork.p': "جای آرامی هست که بتوانم در آن نماز بخوانم؟", // nieuw, nalezen
+    'c.faithwork.s': "می‌خواهی سر کار در وقت استراحتت نماز بخوانی، ولی نمی‌دانی کجا. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.faithwork.o1': "از سرپرستت یک جای آرام می‌خواهی.", // nieuw, nalezen
+    'c.faithwork.o2': "در سالن کار، بین دستگاه‌ها نماز می‌خوانی.", // nieuw, nalezen
+    'c.faithwork.o3': "بدون اینکه به کسی بگویی، کارت را ترک می‌کنی.", // nieuw, nalezen
+    'c.faithwork.w': "سرپرستت ساختمان و قانون‌های ایمنی را می‌شناسد. با هم می‌توانید یک جا و یک وقت پیدا کنید.", // nieuw, nalezen
+    'c.colleagueparty': "تولدت: تو کیک می‌آوری", // nieuw, nalezen
+    'c.colleagueparty.b': "در خیلی از محل‌های کار اینجا، روز تولدت همکارانت را مهمان می‌کنی: کیک، بیسکویت یا چیز دیگری می‌آوری تا با هم بخورید. همکاران به تو تبریک می‌گویند، و اغلب یک تقویم تولدها هست. در دورهمی بعد از کار (borrel) لازم نیست الکل بنوشی: معمولاً آب، نوشابه یا آبجوی بی‌الکل هست. گفتن «نه، ممنون» عادی است.", // nieuw, nalezen
+    'c.colleagueparty.p': "نه، ممنون. الکل نمی‌نوشم.", // nieuw, nalezen
+    'c.colleagueparty.s': "در دورهمی یک همکار به تو آبجو می‌دهد. تو الکل نمی‌نوشی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.colleagueparty.o1': "می‌گویی «نه، ممنون» و آب می‌خواهی.", // nieuw, nalezen
+    'c.colleagueparty.o2': "آن را می‌نوشی، تا به چشم نیایی.", // nieuw, nalezen
+    'c.colleagueparty.o3': "بدون اینکه چیزی بگویی، به خانه می‌روی.", // nieuw, nalezen
+    'c.colleagueparty.w': "خیلی از آدم‌های اینجا هم الکل نمی‌نوشند. یک «نه»ی دوستانه کافی است؛ لازم نیست دلیل بیاوری.", // nieuw, nalezen
   },
 };
 

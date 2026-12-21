@@ -6536,6 +6536,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "Jedź tydzień wcześniej i nic nie mów.", // nieuw, nalezen
     'c.schooltimes.o3': "Zgłoś w szkole, że dziecko jest chore w tym tygodniu.", // nieuw, nalezen
     'c.schooltimes.w': "Bez zgody dziecko jest nieobecne w szkole, a szkoła musi to zgłosić. Zapytaj dyrektora na czas albo zaplanuj wyjazd w czasie ferii szkolnych.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "Święta i wiara", // nieuw, nalezen
+    'l.feastdays': "Dni wolne od pracy w Holandii", // nieuw, nalezen
+    'w.koningsdag': "Dzień Króla (27 kwietnia, urodziny króla)", // nieuw, nalezen
+    'w.pasen': "Wielkanoc", // nieuw, nalezen
+    'w.pinksteren': "Zielone Świątki, Zesłanie Ducha Świętego (chrześcijańskie święto w maju albo czerwcu)", // nieuw, nalezen
+    'w.hemelvaartsdag': "Wniebowstąpienie (chrześcijańskie święto, zawsze w czwartek)", // nieuw, nalezen
+    'w.bevrijdingsdag': "Dzień Wyzwolenia (5 maja, koniec wojny w 1945 roku)", // nieuw, nalezen
+    'w.oudennieuw': "Sylwester i Nowy Rok", // nieuw, nalezen
+    's.feastdays.1': "W Dzień Króla biuro jest zamknięte.", // nieuw, nalezen
+    's.feastdays.2': "Czy pracuję w Poniedziałek Wielkanocny?", // nieuw, nalezen
+    's.feastdays.3': "W Zielone Świątki w sklepie jest duży ruch.", // nieuw, nalezen
+    'c.feastdays.q': "Pracujesz we Wniebowstąpienie?", // nieuw, nalezen
+    'c.feastdays.a': "Tak, ale dzień później mam wolne.", // nieuw, nalezen
+    'l.ownfeast': "Twoje własne święto", // nieuw, nalezen
+    'w.ramadan': "ramadan (miesiąc postu w islamie)", // nieuw, nalezen
+    'w.vasten': "pościć (nie jeść i nie pić przez jakiś czas)", // nieuw, nalezen
+    'w.suikerfeest': "Id al-Fitr, Święto Przerwania Postu (święto na koniec ramadanu)", // nieuw, nalezen
+    'w.offerfeest': "Id al-Adha (Święto Ofiarowania)", // nieuw, nalezen
+    'w.moskee': "meczet", // nieuw, nalezen
+    'w.kerk': "kościół", // nieuw, nalezen
+    's.ownfeast.1': "W przyszłym tygodniu jest Id al-Fitr. Czy mogę wziąć dzień urlopu?", // nieuw, nalezen
+    's.ownfeast.2': "W czasie ramadanu nie jem w ciągu dnia.", // nieuw, nalezen
+    's.ownfeast.3': "Nasze Boże Narodzenie jest siódmego stycznia.", // nieuw, nalezen
+    'c.ownfeast.q': "Dlaczego nie jesz z nami?", // nieuw, nalezen
+    'c.ownfeast.a': "Poszczę. Zjem wieczorem, kiedy zajdzie słońce.", // nieuw, nalezen
+    'l.faithwork': "Wiara w pracy", // nieuw, nalezen
+    'w.bidden': "modlić się", // nieuw, nalezen
+    'w.stilteruimte': "pokój ciszy (pomieszczenie do modlitwy albo odpoczynku w ciszy)", // nieuw, nalezen
+    'w.hoofddoek': "chusta na głowę", // nieuw, nalezen
+    'w.halal': "halal (dozwolone do jedzenia w islamie)", // nieuw, nalezen
+    'w.varkensvlees': "wieprzowina", // nieuw, nalezen
+    'w.vegetarisch': "wegetariański (bez mięsa i ryb)", // nieuw, nalezen
+    's.faithwork.1': "Czy mogę się modlić w czasie przerwy?", // nieuw, nalezen
+    's.faithwork.2': "Czy jest tu spokojne miejsce do modlitwy?", // nieuw, nalezen
+    's.faithwork.3': "Nie jem wieprzowiny. Czy to jest halal?", // nieuw, nalezen
+    'c.faithwork.q': "Możesz w piątek zacząć o pierwszej?", // nieuw, nalezen
+    'c.faithwork.a': "Wolę zacząć o wpół do drugiej. Najpierw idę do meczetu.", // nieuw, nalezen
+    'l.colleagueparty': "Świętowanie z kolegami", // nieuw, nalezen
+    'w.jarig': "mieć urodziny (dziś są twoje urodziny)", // nieuw, nalezen
+    'w.taart': "tort", // nieuw, nalezen
+    'w.borrel': "spotkanie przy drinku (z kolegami, po pracy)", // nieuw, nalezen
+    'w.kerstpakket': "paczka świąteczna (prezent od pracodawcy)", // nieuw, nalezen
+    'w.verjaardagskalender': "kalendarz urodzin (z urodzinami wszystkich)", // nieuw, nalezen
+    'w.alcoholvrij': "bezalkoholowy (bez alkoholu)", // nieuw, nalezen
+    's.colleagueparty.1': "Jutro mam urodziny. Przynoszę tort.", // nieuw, nalezen
+    's.colleagueparty.2': "Wszystkiego najlepszego z okazji urodzin!", // nieuw, nalezen
+    's.colleagueparty.3': "Czy jest też coś bez alkoholu?", // nieuw, nalezen
+    'c.colleagueparty.q': "Przyjdziesz w piątek na drinka z kolegami?", // nieuw, nalezen
+    'c.colleagueparty.a': "Tak, na chwilę. Nie piję alkoholu.", // nieuw, nalezen
+    'c.feastdays': "Święta: sprawdź grafik na czas", // nieuw, nalezen
+    'c.feastdays.b': "W święta wiele biur jest zamkniętych, ale sklepy, szpitale, hotele, restauracje i transport często działają dalej. Sprawdź grafik na czas, żeby wiedzieć, czy pracujesz. Chcesz mieć dzień wolny przed świętem albo po nim? Zapytaj wcześnie: wielu kolegów chce tych samych dni. Nie wiesz, co firma robi w święto? Zapytaj przełożonego. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.feastdays.p': "Czy muszę pracować w Dzień Króla?", // nieuw, nalezen
+    'c.feastdays.s': "Według grafiku pracujesz w Poniedziałek Wielkanocny. Masz w planie wizytę u rodziny. Co robisz?", // nieuw, nalezen
+    'c.feastdays.o1': "Zapytaj przełożonego teraz, czy możesz się zamienić.", // nieuw, nalezen
+    'c.feastdays.o2': "Po prostu nie przychodź tego dnia.", // nieuw, nalezen
+    'c.feastdays.o3': "Tego dnia zgłoś chorobę.", // nieuw, nalezen
+    'c.feastdays.w': "Grafik robi się z kilkutygodniowym wyprzedzeniem. Kiedy zapytasz wcześnie, zamiana często jest możliwa.", // nieuw, nalezen
+    'c.ownfeast': "Twoje własne święto: poproś o dzień wolny na czas", // nieuw, nalezen
+    'c.ownfeast.b': "Id al-Fitr, prawosławne Boże Narodzenie albo inne święto twojej wiary często nie jest tu dniem wolnym od pracy. Możesz poprosić, żeby wziąć na nie dzień urlopu. Poproś odpowiednio wcześnie, na piśmie. Pracodawca spełnia twoją prośbę, chyba że ma poważny powód, żeby się nie zgodzić, na przykład kiedy tego dnia zbyt wielu kolegów ma wolne. W czasie ramadanu możesz zapytać, czy twoja przerwa może być o innej porze. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.ownfeast.p': "Czy mogę wziąć dzień urlopu na Id al-Fitr?", // nieuw, nalezen
+    'c.ownfeast.s': "Id al-Fitr jest za trzy tygodnie. Chcesz mieć ten dzień wolny. Co robisz?", // nieuw, nalezen
+    'c.ownfeast.o1': "Poproś o wolny dzień teraz, na piśmie.", // nieuw, nalezen
+    'c.ownfeast.o2': "Poczekaj do dnia przed Id al-Fitr.", // nieuw, nalezen
+    'c.ownfeast.o3': "Zostań w domu, o nic nie pytając.", // nieuw, nalezen
+    'c.ownfeast.w': "Kiedy zapytasz wcześnie, pracodawca może to zaplanować, a odmowa wymaga poważnego powodu.", // nieuw, nalezen
+    'c.faithwork': "Modlitwa w pracy: zapytaj i razem znajdźcie rozwiązanie", // nieuw, nalezen
+    'c.faithwork.b': "Nie w każdym miejscu pracy jest pokój ciszy, ale często jest miejsce, z którego możesz korzystać w czasie przerwy. Zapytaj przełożonego i powiedz, czego potrzebujesz: na przykład krótkiej przerwy o stałej porze albo zamiany zmiany w piątek. Koledzy mogą pytać o twoją wiarę, bo są ciekawi. Ty decydujesz, ile mówisz. Zasady są różne w każdej firmie: zapytaj przełożonego, jakie zasady obowiązują u ciebie w pracy.", // nieuw, nalezen
+    'c.faithwork.p': "Czy jest spokojne miejsce, gdzie mogę się pomodlić?", // nieuw, nalezen
+    'c.faithwork.s': "Chcesz się pomodlić w pracy w czasie przerwy, ale nie wiesz gdzie. Co robisz?", // nieuw, nalezen
+    'c.faithwork.o1': "Poproś przełożonego o spokojne miejsce.", // nieuw, nalezen
+    'c.faithwork.o2': "Módl się między maszynami na hali.", // nieuw, nalezen
+    'c.faithwork.o3': "Odejdź od pracy, nikomu nic nie mówiąc.", // nieuw, nalezen
+    'c.faithwork.w': "Przełożony zna budynek i zasady bezpieczeństwa. Razem możecie znaleźć miejsce i porę.", // nieuw, nalezen
+    'c.colleagueparty': "Twoje urodziny: ty przynosisz tort", // nieuw, nalezen
+    'c.colleagueparty.b': "W wielu miejscach pracy tutaj w swoje urodziny częstujesz kolegów: przynosisz tort, ciastka albo coś innego do podzielenia się. Koledzy składają ci życzenia i często jest kalendarz urodzin. Na borrelu, czyli spotkaniu przy drinku po pracy, nie musisz pić alkoholu: zwykle jest woda, napoje gazowane albo piwo bezalkoholowe. Powiedzieć „nie, dziękuję” to normalna rzecz.", // nieuw, nalezen
+    'c.colleagueparty.p': "Nie, dziękuję. Nie piję alkoholu.", // nieuw, nalezen
+    'c.colleagueparty.s': "Na borrelu kolega daje ci piwo. Nie pijesz alkoholu. Co robisz?", // nieuw, nalezen
+    'c.colleagueparty.o1': "Powiedz „nie, dziękuję” i poproś o wodę.", // nieuw, nalezen
+    'c.colleagueparty.o2': "Wypij, żeby się nie wyróżniać.", // nieuw, nalezen
+    'c.colleagueparty.o3': "Idź do domu, nic nie mówiąc.", // nieuw, nalezen
+    'c.colleagueparty.w': "Wiele osób tutaj też nie pije alkoholu. Wystarczy uprzejme „nie”; nie musisz podawać powodu.", // nieuw, nalezen
   },
 };
 

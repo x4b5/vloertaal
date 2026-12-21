@@ -460,4 +460,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.schoolapp.a.why': 'Gevraagd waarom je op je telefoon kijkt: een bericht van school, en wat erin staat.',
   'c.teachertalk.a.why': 'Gevraagd of je nog vragen hebt: ja, hoe je thuis kunt helpen.',
   'c.schooltimes.a.why': 'Gevraagd om vroeg te beginnen: nog niet zeker, eerst opvang regelen.',
+  // "Feestdagen en geloof" (u.feast, 21 December 2026). New, to be read through.
+  'c.feastdays.a.why': 'Gevraagd of je op een feestdag werkt: ja, maar de dag erna ben je vrij.',
+  'c.ownfeast.a.why': 'Gevraagd waarom je niet meeëet: je vast, en je eet na zonsondergang.',
+  'c.faithwork.a.why': 'Gevraagd om één uur te beginnen: liever half twee, na de moskee.',
+  'c.colleagueparty.a.why': 'Gevraagd voor de borrel: ja, even, en zonder alcohol.',
 };

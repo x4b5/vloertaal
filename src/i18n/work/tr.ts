@@ -6535,6 +6535,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "Bir hafta erken gidersin ve bir şey söylemezsin.", // nieuw, nalezen
     'c.schooltimes.o3': "O hafta çocuğunu hasta diye bildirirsin.", // nieuw, nalezen
     'c.schooltimes.w': "İzin olmadan çocuk okula devamsız sayılır ve okul bunu bildirmek zorundadır. Müdüre zamanında sor ya da yolculuğu okul tatili içinde tut.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "Bayramlar ve inanç", // nieuw, nalezen
+    'l.feastdays': "Hollanda’da resmî tatiller", // nieuw, nalezen
+    'w.koningsdag': "Kral Günü (27 Nisan, kralın doğum günü)", // nieuw, nalezen
+    'w.pasen': "Paskalya", // nieuw, nalezen
+    'w.pinksteren': "Pentekost (mayıs ya da haziranda bir Hristiyan bayramı)", // nieuw, nalezen
+    'w.hemelvaartsdag': "Göğe Yükseliş Günü (bir Hristiyan bayramı, her zaman perşembe günü)", // nieuw, nalezen
+    'w.bevrijdingsdag': "Kurtuluş Günü (5 Mayıs, 1945’te savaşın sonu)", // nieuw, nalezen
+    'w.oudennieuw': "yılbaşı gecesi ve yılbaşı günü", // nieuw, nalezen
+    's.feastdays.1': "Kral Günü’nde ofis kapalı.", // nieuw, nalezen
+    's.feastdays.2': "Paskalya’nın ikinci günü çalışıyor muyum?", // nieuw, nalezen
+    's.feastdays.3': "Pentekost’ta mağaza çok kalabalık.", // nieuw, nalezen
+    'c.feastdays.q': "Göğe Yükseliş Günü’nde çalışıyor musun?", // nieuw, nalezen
+    'c.feastdays.a': "Evet, ama ertesi gün izinliyim.", // nieuw, nalezen
+    'l.ownfeast': "Kendi bayramın", // nieuw, nalezen
+    'w.ramadan': "Ramazan (İslam’da oruç ayı)", // nieuw, nalezen
+    'w.vasten': "oruç tutmak (bir süre yememek ve içmemek)", // nieuw, nalezen
+    'w.suikerfeest': "Ramazan Bayramı (Ramazan’ın sonundaki bayram)", // nieuw, nalezen
+    'w.offerfeest': "Kurban Bayramı (kurban kesilen bayram)", // nieuw, nalezen
+    'w.moskee': "cami", // nieuw, nalezen
+    'w.kerk': "kilise", // nieuw, nalezen
+    's.ownfeast.1': "Gelecek hafta Ramazan Bayramı. Bir izin günü alabilir miyim?", // nieuw, nalezen
+    's.ownfeast.2': "Ramazan’da gündüz yemek yemiyorum.", // nieuw, nalezen
+    's.ownfeast.3': "Bizim Noel’imiz Ocak’ın yedisinde.", // nieuw, nalezen
+    'c.ownfeast.q': "Neden bizimle yemiyorsun?", // nieuw, nalezen
+    'c.ownfeast.a': "Oruçluyum. Bu akşam, güneş batınca yiyeceğim.", // nieuw, nalezen
+    'l.faithwork': "İşte inanç", // nieuw, nalezen
+    'w.bidden': "dua etmek, namaz kılmak", // nieuw, nalezen
+    'w.stilteruimte': "sessiz oda (sessizce dua etmek ya da dinlenmek için bir oda)", // nieuw, nalezen
+    'w.hoofddoek': "başörtüsü", // nieuw, nalezen
+    'w.halal': "helal (İslam’da yenmesine izin verilen)", // nieuw, nalezen
+    'w.varkensvlees': "domuz eti", // nieuw, nalezen
+    'w.vegetarisch': "vejetaryen (et ya da balık olmadan)", // nieuw, nalezen
+    's.faithwork.1': "Molamda dua edebilir miyim?", // nieuw, nalezen
+    's.faithwork.2': "Dua etmek için sakin bir yer var mı?", // nieuw, nalezen
+    's.faithwork.3': "Domuz eti yemiyorum. Bu helal mi?", // nieuw, nalezen
+    'c.faithwork.q': "Cuma günü saat birde başlayabilir misin?", // nieuw, nalezen
+    'c.faithwork.a': "Bir buçukta başlamayı tercih ederim. Önce camiye gidiyorum.", // nieuw, nalezen
+    'l.colleagueparty': "İş arkadaşlarıyla kutlamak", // nieuw, nalezen
+    'w.jarig': "doğum günü olmak (bugün doğum günün)", // nieuw, nalezen
+    'w.taart': "pasta", // nieuw, nalezen
+    'w.borrel': "içki buluşması (iş arkadaşlarıyla, işten sonra)", // nieuw, nalezen
+    'w.kerstpakket': "Noel paketi (işvereninden bir hediye)", // nieuw, nalezen
+    'w.verjaardagskalender': "doğum günü takvimi (herkesin doğum günüyle)", // nieuw, nalezen
+    'w.alcoholvrij': "alkolsüz (alkol olmadan)", // nieuw, nalezen
+    's.colleagueparty.1': "Yarın doğum günüm. Pasta getiriyorum.", // nieuw, nalezen
+    's.colleagueparty.2': "Doğum günün kutlu olsun!", // nieuw, nalezen
+    's.colleagueparty.3': "Alkolsüz bir şey de var mı?", // nieuw, nalezen
+    'c.colleagueparty.q': "Cuma günü içki buluşmasına geliyor musun?", // nieuw, nalezen
+    'c.colleagueparty.a': "Evet, biraz. Alkol içmiyorum.", // nieuw, nalezen
+    'c.feastdays': "Resmî tatiller: çalışma planına zamanında bak", // nieuw, nalezen
+    'c.feastdays.b': "Resmî tatillerde birçok ofis kapalıdır, ama mağazalar, hastaneler, oteller, restoranlar ve ulaşım çoğu zaman devam eder. Çalışıp çalışmadığını bilmek için çalışma planına zamanında bak. Bir tatilin etrafında izin günü mü istiyorsun? Erken sor: birçok iş arkadaşın aynı günleri ister. Şirketin bir tatilde ne yaptığından emin değil misin? Amirine sor. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.feastdays.p': "Kral Günü’nde çalışmak zorunda mıyım?", // nieuw, nalezen
+    'c.feastdays.s': "Çalışma planına göre Paskalya’nın ikinci günü çalışıyorsun. Aileni ziyaret etmeyi planlamıştın. Ne yaparsın?", // nieuw, nalezen
+    'c.feastdays.o1': "Hemen amirine günü değiştirip değiştiremeyeceğini sorarsın.", // nieuw, nalezen
+    'c.feastdays.o2': "O gün öylece işe gelmezsin.", // nieuw, nalezen
+    'c.feastdays.o3': "O gün hasta olduğunu bildirirsin.", // nieuw, nalezen
+    'c.feastdays.w': "Bir çalışma planı haftalar önceden yapılır. Erken sorarsan değişiklik çoğu zaman mümkündür.", // nieuw, nalezen
+    'c.ownfeast': "Kendi bayramın: izin gününü zamanında iste", // nieuw, nalezen
+    'c.ownfeast.b': "Bayram, Ortodoks Noeli ya da inancının başka bir bayramı burada çoğu zaman resmî tatil değildir. Bunun için izin günlerinden birini kullanmak isteyebilirsin. Zamanında ve yazılı olarak iste. İşverenin isteğine uyar, ama buna karşı ciddi bir sebep varsa uymayabilir, örneğin o gün çok fazla iş arkadaşın izinliyse. Ramazan’da molanın başka bir saatte olup olamayacağını sorabilirsin. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.ownfeast.p': "Ramazan Bayramı’nda izin günü alabilir miyim?", // nieuw, nalezen
+    'c.ownfeast.s': "Bayram üç hafta sonra. O gün izinli olmak istiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.ownfeast.o1': "İzin gününü şimdi, yazılı olarak istersin.", // nieuw, nalezen
+    'c.ownfeast.o2': "Bayramdan önceki güne kadar beklersin.", // nieuw, nalezen
+    'c.ownfeast.o3': "Sormadan evde kalırsın.", // nieuw, nalezen
+    'c.ownfeast.w': "Erken sorarsan işverenin buna göre plan yapabilir ve hayır demek için ciddi bir sebep gerekir.", // nieuw, nalezen
+    'c.faithwork': "İşte dua etmek: sor ve birlikte bir çözüm bul", // nieuw, nalezen
+    'c.faithwork.b': "Her iş yerinde sessiz oda yoktur, ama çoğu zaman molanda kullanabileceğin bir yer vardır. Amirine sor ve neye ihtiyacın olduğunu söyle: örneğin belli bir saatte kısa bir mola ya da cuma günü vardiya değişimi. İş arkadaşların merak ettikleri için inancın hakkında soru sorabilir. Ne kadar anlatacağına sen karar verirsin. Kurallar şirketten şirkete değişir: çalıştığın yerde kuralların ne olduğunu amirine sor.", // nieuw, nalezen
+    'c.faithwork.p': "Dua edebileceğim sakin bir yer var mı?", // nieuw, nalezen
+    'c.faithwork.s': "İşte molanda dua etmek istiyorsun, ama nerede edeceğini bilmiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.faithwork.o1': "Amirinden sakin bir yer istersin.", // nieuw, nalezen
+    'c.faithwork.o2': "Yerde, makinelerin arasında dua edersin.", // nieuw, nalezen
+    'c.faithwork.o3': "Kimseye söylemeden işini bırakıp gidersin.", // nieuw, nalezen
+    'c.faithwork.w': "Amirin binayı ve güvenlik kurallarını bilir. Birlikte bir yer ve bir zaman bulabilirsiniz.", // nieuw, nalezen
+    'c.colleagueparty': "Doğum günün: pastayı sen getirirsin", // nieuw, nalezen
+    'c.colleagueparty.b': "Burada birçok iş yerinde doğum gününde iş arkadaşlarına ikram edersin: paylaşmak için pasta, bisküvi ya da başka bir şey getirirsin. İş arkadaşların seni tebrik eder ve çoğu zaman bir doğum günü takvimi vardır. Bir borrel’de, yani işten sonraki içki buluşmasında, alkol içmek zorunda değilsin: genelde su, meşrubat ya da alkolsüz bira vardır. “Hayır, teşekkürler” demek normaldir.", // nieuw, nalezen
+    'c.colleagueparty.p': "Hayır, teşekkürler. Alkol içmiyorum.", // nieuw, nalezen
+    'c.colleagueparty.s': "Borrel’de bir iş arkadaşın sana bir bira veriyor. Sen alkol içmiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.colleagueparty.o1': "“Hayır, teşekkürler” der ve su istersin.", // nieuw, nalezen
+    'c.colleagueparty.o2': "Göze batmamak için içersin.", // nieuw, nalezen
+    'c.colleagueparty.o3': "Bir şey söylemeden eve gidersin.", // nieuw, nalezen
+    'c.colleagueparty.w': "Burada birçok insan da alkol içmez. Kibar bir hayır yeterlidir; bir sebep söylemen gerekmez.", // nieuw, nalezen
   },
 };
 

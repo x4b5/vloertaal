@@ -56,6 +56,7 @@ export const pocketPicks: Record<string, string[]> = {
   // of each lesson, and the lightning that stops the work.
   // Ouder en werk (21 December 2026): the call to school, the talk and the holiday.
   'u.parent': ['c.callschool.p', 's.callschool.2', 's.callschool.3', 'c.teachertalk.p', 's.schooltimes.2'],
+  'u.feast': ['c.feastdays.p', 's.ownfeast.1', 's.faithwork.2', 'c.colleagueparty.p', 's.colleagueparty.3'],
   'u.weather': ['c.windrain.p', 'c.weatheralert.p', 's.heatwork.2', 's.coldwork.2', 's.windrain.3'],
 };
 

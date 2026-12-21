@@ -238,6 +238,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "Je peux prévenir l’école que mon enfant est malade.", // nieuw, nalezen
     'kjn.u.parent.2': "Je peux demander à la maîtresse comment va mon enfant.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "Je peux demander un jour de congé pour ma fête.", // nieuw, nalezen
+    'kjn.u.feast.2': "Je peux dire non à l’alcool de façon aimable.", // nieuw, nalezen
   },
 };
 

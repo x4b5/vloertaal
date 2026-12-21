@@ -438,6 +438,16 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   // de studiedag); the school holidays tip (⚖️): compulsory school from five is the same in Flanders
   // (since 1 September 2020), and a holiday is no valid reason for absence there; only the closing line
   // changes. Flemish words to check.
+  // Feestdagen en geloof (21 December 2026): the public holidays of the Netherlands (Koningsdag,
+  // Bevrijdingsdag) are not those of Belgium (1 May, 21 July, 11 July in Flanders): lesson C, with no
+  // Belgian lesson yet (BE_TAAL_TODO). The other lessons hold in Flanders; the own feast tip (⚖️, a
+  // day of your holiday in agreement with the employer) gets the Belgian closing line only (nakijken).
+  'u.feast': { kind: 'B', lessons: {
+    'l.feastdays': L('C', 'A', 'Belgische feestdagen anders: geen Koningsdag of Bevrijdingsdag, wel 1 mei, 21 juli (nationale feestdag) en 11 juli (Vlaamse feestdag); de tip (rooster) geldt wel'),
+    'l.ownfeast': L('A', 'A', 'vakantiedag in overleg met de werkgever (nakijken); alleen de slotregel'),
+    'l.faithwork': L('A', 'A', 'nakijken: de stilteruimte'),
+    'l.colleagueparty': L('A', 'A', 'nakijken: de borrel ("de receptie", "het drankje"), het kerstpakket (in Vlaanderen minder gewoon), trakteren'),
+  } },
   'u.parent': { kind: 'A', lessons: {
     'l.callschool': L('A', 'A', 'nakijken: thuisblijven, de luizen, beterschap; "de klas" van je kind ("de klasgroep")'),
     'l.schoolapp': L('A', 'A', 'nakijken: de schoolapp (vaak "Smartschool"), de nieuwsbrief, de studiedag ("de pedagogische studiedag"), het schoolreisje ("de schooluitstap"), de gymspullen ("de turnzak")'),

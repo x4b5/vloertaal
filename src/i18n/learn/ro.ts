@@ -454,6 +454,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "Te întreabă de ce te uiți pe telefon: un mesaj de la școală, și ce scrie în el.", // nieuw, nalezen
     'c.teachertalk.a.why': "Te întreabă dacă ai întrebări: da, cum poți ajuta acasă.", // nieuw, nalezen
     'c.schooltimes.a.why': "Ți se cere să începi devreme: încă nu știi, întâi organizezi îngrijirea copilului.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "Te întreabă dacă lucrezi de sărbătoare: da, dar a doua zi ai liber.", // nieuw, nalezen
+    'c.ownfeast.a.why': "Te întreabă de ce nu mănânci: postești și mănânci după apusul soarelui.", // nieuw, nalezen
+    'c.faithwork.a.why': "Ți se cere să începi la unu: mai bine la unu și jumătate, după moschee.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "Te întreabă dacă vii la pahar: da, pentru puțin timp, și fără alcool.", // nieuw, nalezen
   },
 };
 

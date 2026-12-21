@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "Waxaa la weydiiyay sababta aad taleefanka u eegayso: fariin dugsiga ka timid, iyo waxa ay sheegayso.", // nieuw, nalezen
     'c.teachertalk.a.why': "Waxaa la weydiiyay inaad su'aalo qabto: haa, sida guriga looga caawin karo.", // nieuw, nalezen
     'c.schooltimes.a.why': "Waxaa la weydiiyay inaad goor hore bilowdo: weli lama hubo, marka hore daryeel carruureed diyaari.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "Waxaa lagu weydiiyay inaad ciidda shaqeyso: haa, laakiin maalinta ku xigta fasax.", // nieuw, nalezen
+    'c.ownfeast.a.why': "Waxaa lagu weydiiyay sababta aadan wax u cunin: waad soomantahay, qorrax-dhaca kadib ayaad wax cuntaa.", // nieuw, nalezen
+    'c.faithwork.a.why': "Waxaa lagu weydiiyay inaad bilowdo kowda: badhka ayaa fiican, masjidka kadib.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "Waxaa laguu casuumay kulanka cabbitaanka: haa, in yar, aalkolo la'aan.", // nieuw, nalezen
   },
 };
 export default t;

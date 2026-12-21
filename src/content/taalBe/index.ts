@@ -42,6 +42,9 @@ export const BE_TAAL_TODO: readonly string[] = [
   // Werken via een uitzendbureau (23 November 2026): NL-only for now; a Belgian version (interim,
   // PC 322) still to write, with its translations and an expert check.
   'u.uitzend',
+  // Feestdagen en geloof (21 December 2026): its first lesson names the Dutch public holidays; a
+  // Belgian version of that lesson (1 May, 21 July, 11 July) still to write, with drawings and translations.
+  'u.feast',
 ];
 
 /**

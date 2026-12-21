@@ -3348,6 +3348,46 @@ ______________________________________________________________
 
 ---
 
+### c.ownfeast — Your own feast: ask for a day off in time (nieuw, 21 december 2026)
+
+*Unit „Feestdagen en geloof”, les „Your own feast” (`l.ownfeast`)*
+
+**Samenvatting (NL):** Het suikerfeest, het orthodoxe kerstfeest of een ander feest van je geloof is hier vaak geen feestdag. Je kunt vragen om er een vakantiedag voor op te nemen. Vraag het op tijd, op papier. Je werkgever volgt je wens, tenzij er een goede reden is om nee te zeggen, bijvoorbeeld als er die dag te veel collega's vrij zijn. In de ramadan kun je vragen of je pauze op een andere tijd kan. Situatie: over drie weken is het suikerfeest: nu de vrije dag aanvragen, op papier.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Eid, Orthodox Christmas or another feast of your faith is often not a public holiday here. You can ask to take a day of your holiday for it. Ask in good time, in writing. Your employer follows your wish, unless there is a serious reason against it, for example when too many colleagues are off that day. During Ramadan you can ask if your break can be at another time.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 7:638 lid 2 BW (de werkgever stelt de vakantie vast overeenkomstig de wensen van de werknemer, tenzij gewichtige redenen zich daartegen verzetten) en lid 3 (een schriftelijk verzoek waartegen de werkgever niet binnen twee weken schriftelijk bezwaar maakt, is toegestaan; zoals in *c.holiday* en de werkregels, tijd.4). Een religieuze feestdag geeft van de wet geen extra vrije dag; een cao kan dat wel regelen. België: vakantie in overleg met de werkgever (nakijken); alleen de slotregel wordt Belgisch.
+
+**Zeg het zo (Nederlands):** „Mag ik op het suikerfeest een vakantiedag opnemen?” — *May I take a day off on Eid?*
+
+**Situatie in de les:** Eid is in three weeks. You want the day off. What do you do?  
+**Goede antwoord:** Ask for the day off now, in writing.  
+**Uitleg na het antwoord (`c.ownfeast.w`):** When you ask early, your employer can plan around it, and a no needs a serious reason.
+
+**⚠ Getallen en termijnen:**
+- Geen getallen in de tip (de twee weken van lid 3 staan in *c.holiday*).
+
+**Onze eigen vraag hierbij:**
+- „A serious reason”, met als voorbeeld „too many colleagues are off that day”: is dat een eerlijke eenvoudige lezing van „gewichtige redenen”?
+- „Often not a public holiday here”: moeten we noemen dat sommige cao's wel een vrije dag geven voor een eigen religieuze feestdag?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

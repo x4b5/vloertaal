@@ -183,7 +183,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 470 (19 December 2026): "Op de vrachtwagen" (u.truck): "de rijtijd".
     // 471 (20 December 2026, drawing review): "zaterdag" became a memory picture; 472: "maandag" too.
     // 482 (21 December 2026): "Ouder en werk" (u.parent), ten memory pictures.
-    expect(abstract.length).toBe(482);
+    // 492 (21 December 2026): "Feestdagen en geloof" (u.feast), nine memory pictures and "halal".
+    expect(abstract.length).toBe(492);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -221,12 +222,14 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Drawing review (20 December 2026): "zaterdag" (224) and "maandag" (225).
     // Round 7 (21 December 2026): 79 more memory pictures (304).
     // "Ouder en werk" (u.parent, 21 December 2026): 10 more (314).
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(314);
+    // "Feestdagen en geloof" (u.feast, 21 December 2026): 9 more (323).
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(323);
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
     // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).
     // Round 7 (21 December 2026): 79 of them got a memory picture (152).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(152);
+    // "Feestdagen en geloof" (u.feast, 21 December 2026): "halal" (153).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(153);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen', 'w.waaien', 'w.wegwaaien',

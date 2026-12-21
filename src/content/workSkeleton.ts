@@ -493,4 +493,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.teachertalk", title: "A talk with the teacher" },
       { id: "l.schooltimes", title: "School hours and your roster" },
   ] },
+  { id: "u.feast", title: "Holidays and faith", titleNl: "Feestdagen en geloof", emoji: "🎉", color: "#8e44ad", lessons: [
+      { id: "l.feastdays", title: "Public holidays in the Netherlands" },
+      { id: "l.ownfeast", title: "Your own feast" },
+      { id: "l.faithwork", title: "Faith at work" },
+      { id: "l.colleagueparty", title: "Celebrating with colleagues" },
+  ] },
 ];

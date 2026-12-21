@@ -358,6 +358,10 @@ const PENDING_RECORDING = new Set<string>([
   'Er is een bericht van school. Morgen gaan de kinderen op schoolreisje.',
   'Ja. Hoe kan ik thuis helpen met lezen?',
   'Dat weet ik nog niet. Ik moet eerst opvang regelen.',
+  'Ja, maar de dag erna ben ik vrij.',  // "Feestdagen en geloof" (u.feast, 21 December 2026):
+  'Ik vast. Ik eet vanavond, als de zon onder is.',
+  'Liever om half twee. Ik ga eerst naar de moskee.',
+  'Ja, even. Ik drink geen alcohol.',
 ]);
 
 

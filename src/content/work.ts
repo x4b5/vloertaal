@@ -6021,6 +6021,89 @@ const parentUnit = unit('parent', 'Parent and work', 'Ouder en werk', '🎒', '#
   ),
 ]);
 
+// "Feestdagen en geloof" (u.feast, 21 December 2026, the owner's choice): the public holidays of the
+// Netherlands and your roster, the feasts of your own faith and a day off for them, faith at work
+// (praying, food), and celebrating with colleagues (a birthday, the borrel). "Bijzonder verlof"
+// (l.special) has de kerstdagen, vrij vragen and de bruiloft; "Planning your holiday" (l.holiday) has
+// de feestdag. Already words of other lessons, used here in a sentence or the chat only: for example
+// "trakteren", "gefeliciteerd", "de alcohol", "het geloof", "de pauze" and "ruilen". A basis unit in
+// the theme "Leven in Nederland", after "Ouder en werk" (src/content/themes.ts). The drawings:
+// src/pictures/feast.
+const feastUnit = unit('feast', 'Holidays and faith', 'Feestdagen en geloof', '🎉', '#8e44ad', [
+  lesson(
+    'feastdays',
+    'Public holidays in the Netherlands',
+    [
+      ['koningsdag', 'Koningsdag', 'King’s Day (27 April, the birthday of the king)', '👑'],
+      ['pasen', 'Pasen', 'Easter', '🥚'],
+      ['pinksteren', 'Pinksteren', 'Whitsun, Pentecost (a Christian feast in May or June)', '🕊️', 'hook'],
+      ['hemelvaartsdag', 'Hemelvaartsdag', 'Ascension Day (a Christian feast, always on a Thursday)', '☁️', 'hook'],
+      ['bevrijdingsdag', 'Bevrijdingsdag', 'Liberation Day (5 May, the end of the war in 1945)', '🇳🇱', 'hook'],
+      ['oudennieuw', 'oud en nieuw', 'New Year’s Eve and New Year’s Day', '🎆'],
+    ],
+    [
+      ['Op Koningsdag is het kantoor dicht.', 'On King’s Day the office is closed.'],
+      ['Werk ik op tweede paasdag?', 'Do I work on Easter Monday?'],
+      ['Met Pinksteren is het druk in de winkel.', 'At Whitsun it is busy in the shop.'],
+    ],
+    [['Werk je op Hemelvaartsdag?', 'Do you work on Ascension Day?'], ['Ja, maar de dag erna ben ik vrij.', 'Yes, but the day after I am off.']],
+  ),
+  lesson(
+    'ownfeast',
+    'Your own feast',
+    [
+      ['ramadan', 'de ramadan', 'Ramadan (the month of fasting in Islam)', '🌙'],
+      ['vasten', 'vasten', 'to fast (not eat or drink for a time)', '🍽️', 'hook'],
+      ['suikerfeest', 'het suikerfeest', 'Eid al-Fitr (the feast at the end of Ramadan)', '🍬', 'hook'],
+      ['offerfeest', 'het offerfeest', 'Eid al-Adha (the feast of the sacrifice)', '🐑', 'hook'],
+      ['moskee', 'de moskee', 'the mosque', '🕌'],
+      ['kerk', 'de kerk', 'the church', '⛪'],
+    ],
+    [
+      ['Volgende week is het suikerfeest. Mag ik een vakantiedag opnemen?', 'Next week is Eid. May I take a day off?'],
+      ['In de ramadan eet ik overdag niet.', 'During Ramadan I do not eat in the daytime.'],
+      ['Ons kerstfeest is op zeven januari.', 'Our Christmas is on the seventh of January.'],
+    ],
+    [['Waarom eet je niet mee?', 'Why are you not eating with us?'], ['Ik vast. Ik eet vanavond, als de zon onder is.', 'I am fasting. I will eat tonight, when the sun has set.']],
+  ),
+  lesson(
+    'faithwork',
+    'Faith at work',
+    [
+      ['bidden', 'bidden', 'to pray', '🙏'],
+      ['stilteruimte', 'de stilteruimte', 'the quiet room (a room to pray or rest in silence)', '🤫', 'hook'],
+      ['hoofddoek', 'de hoofddoek', 'the headscarf', '🧕'],
+      ['halal', 'halal', 'halal (allowed to eat in Islam)', '✅', false],
+      ['varkensvlees', 'het varkensvlees', 'the pork', '🥓'],
+      ['vegetarisch', 'vegetarisch', 'vegetarian (without meat or fish)', '🥗'],
+    ],
+    [
+      ['Mag ik in mijn pauze bidden?', 'May I pray during my break?'],
+      ['Is er een rustige plek om te bidden?', 'Is there a quiet place to pray?'],
+      ['Ik eet geen varkensvlees. Is dit halal?', 'I do not eat pork. Is this halal?'],
+    ],
+    [['Kun je vrijdag om één uur beginnen?', 'Can you start at one o’clock on Friday?'], ['Liever om half twee. Ik ga eerst naar de moskee.', 'I would rather start at half past one. I am going to the mosque first.']],
+  ),
+  lesson(
+    'colleagueparty',
+    'Celebrating with colleagues',
+    [
+      ['jarig', 'jarig', 'having your birthday (today is your birthday)', '🥳'],
+      ['taart', 'de taart', 'the cake', '🍰'],
+      ['borrel', 'de borrel', 'the drinks (with colleagues, after work)', '🥂'],
+      ['kerstpakket', 'het kerstpakket', 'the Christmas box (a gift from your employer)', '🎁'],
+      ['verjaardagskalender', 'de verjaardagskalender', 'the birthday calendar (with everyone’s birthday)', '📆', 'hook'],
+      ['alcoholvrij', 'alcoholvrij', 'alcohol-free (without alcohol)', '🧃', 'hook'],
+    ],
+    [
+      ['Ik ben morgen jarig. Ik trakteer op taart.', 'It is my birthday tomorrow. I am bringing cake.'],
+      ['Gefeliciteerd met je verjaardag!', 'Happy birthday!'],
+      ['Is er ook iets zonder alcohol?', 'Is there also something without alcohol?'],
+    ],
+    [['Kom je vrijdag naar de borrel?', 'Are you coming to the drinks on Friday?'], ['Ja, even. Ik drink geen alcohol.', 'Yes, for a while. I do not drink alcohol.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -7059,6 +7142,8 @@ export const workUnits: Unit[] = [
   truckUnit,
   // "Ouder en werk" (21 December 2026), a basis unit at the very end (see "Parent and work" above).
   parentUnit,
+  // "Feestdagen en geloof" (21 December 2026), a basis unit at the very end (see "Holidays and faith" above).
+  feastUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

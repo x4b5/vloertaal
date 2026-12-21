@@ -454,6 +454,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "Питають, чому ти дивишся в телефон: повідомлення зі школи і що в ньому.", // nieuw, nalezen
     'c.teachertalk.a.why': "Питають, чи є питання: так, як допомогти вдома.", // nieuw, nalezen
     'c.schooltimes.a.why': "Просять почати рано: ще не знаєш, спершу догляд за дитиною.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "Питають, чи ти працюєш у свято: так, але наступного дня вихідний.", // nieuw, nalezen
+    'c.ownfeast.a.why': "Питають, чому ти не їси: ти постиш і їси після заходу сонця.", // nieuw, nalezen
+    'c.faithwork.a.why': "Просять почати о першій: краще о пів на другу, після мечеті.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "Запрошують на посиденьки: так, ненадовго, і без алкоголю.", // nieuw, nalezen
   },
 };
 
