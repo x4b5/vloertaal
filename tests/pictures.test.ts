@@ -219,12 +219,14 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     for (const id of ['w.zorgenmaken', 'w.ineens', 'w.twijfelen', 'w.vriendelijk', 'w.geduld', 'w.druk', 'w.proberen', 'w.oplossing', 'w.kritiek', 'w.verbeterpunt', 'w.agenda', 'w.beurt', 'w.nadoen', 'w.onveilig', 'w.veilig', 'w.ietsmis', 'w.onbekend', 'w.wegblijven', 'w.keuze', 'w.wijziging', 'w.beschikbaar', 'w.aanvragen', 'w.tijdelijk', 'w.vrij']) expect(allWords.find((w) => w.id === id)?.picture, id).toBe('hook');
     // "Weer en werk" (u.weather, 19 December 2026): 8 more (223).
     // Drawing review (20 December 2026): "zaterdag" (224) and "maandag" (225).
-    // "Ouder en werk" (u.parent, 21 December 2026): 10 more (235).
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(235);
+    // Round 7 (21 December 2026): 79 more memory pictures (304).
+    // "Ouder en werk" (u.parent, 21 December 2026): 10 more (314).
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(314);
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
     // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(231);
+    // Round 7 (21 December 2026): 79 of them got a memory picture (152).
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(152);
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen', 'w.waaien', 'w.wegwaaien',

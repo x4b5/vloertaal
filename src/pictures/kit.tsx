@@ -700,10 +700,10 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
   /** 'rise': start a moment later than the other wisp. */
   late?: boolean;
   /**
-   * The whole picture plays its movement once, slowly, instead of three rounds (styles.css,
-   * docs/tekenstijl.md "Eén keer of drie keer"): for an event that happens once (the sun comes up,
-   * a door opens, a lamp goes on, something falls or fills), where a repeat would look odd. One
-   * part with `once` is enough: every part of that picture then plays once.
+   * Was: the whole picture plays its movement once, slowly, instead of three rounds, for an event
+   * (the sun comes up, a door opens). Since 20 December 2026 every picture plays once, slowly
+   * (styles.css, docs/tekenstijl.md "Eén keer of drie keer"), so this changes nothing any more; it
+   * stays on the pictures as a note of what they show.
    */
   once?: boolean;
   children: ReactNode;

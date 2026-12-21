@@ -497,6 +497,16 @@ object kan zien". Daarom twee dingen:
 
 Kalm en "minder beweging" zetten nog steeds alles stil; de tekening is dan haar stilstaande zelf.
 
+### Altijd één keer (20 december 2026)
+
+De eigenaar zag de helm bij "dragen" op het hoofd zakken, terugspringen, weer zakken en weer
+terugspringen: "Terugspringen" en "Te vaak herhaald". Daarom speelt sinds deze dag **elke** bewegende
+tekening haar beweging **één keer, rustig** (3 s, twee stappen 3,6 s) en blijft dan stil staan op de
+stilstaande tekening. Er is geen sprong terug meer. Heen-en-weer (zwaaien, stoom, geluid) speelde al
+één ronde en blijft zo. Wie het nog eens wil zien, tikt op de luidspreker. `<Move once>` verandert
+sindsdien niets meer; het staat er nog als aantekening van wat de tekening laat zien. De regels
+hieronder (één keer of drie keer) gelden niet meer.
+
 ### Eén keer of drie keer (23 november 2026)
 
 De eigenaar: "bij goedemorgen zie je drie keer de zon omhoog gaan. Dat is nogal vreemd. Ik zou de zon
@@ -727,3 +737,48 @@ against this guide, at 160, 120 and 48 px, light and dark.
   "meerijden" with the Wie glow on the passenger; de eetlust / lusteloos are the lesson's dog at a
   full bowl or flat under the empty battery of "moe"; de dierziekte is the pig with green germs,
   not gory. With this portion every drawable word has a picture, in Belgium too (see portie 4).
+
+### Ronde 7: ook waar het weinig toevoegt (21 December 2026)
+
+The owner: "Kijk nog eens naar woordkaarten die wel een tekening kunnen gebruiken. Waar dit misschien
+niet direct van meerwaarde is maar ook niet tot verwarring leidt", then "maak alles in 1 keer af".
+The bar is lower than in the portions above: a picture no longer has to help much, as long as it
+cannot point to a wrong meaning. All 79 are memory pictures (`'hook'`): only on the intro card, next to
+the gloss, never an answer in a choice or a match, so they cannot mix words up in an exercise.
+One file per word in `src/pictures/beeld2/`, gathered by `groupBeeld2.tsx` (portie 7 to 10).
+
+- **Portie 7, tijd en hoeveelheid** (25): the Tijd family carries on (zo meteen sits between meteen
+  and straks on the time line; geleden marks the stretch from the dot back to now; vanmiddag and
+  vanavond put the sun of vanochtend later on its arc); morgenvroeg is the page of "morgen" with the
+  alarm clock of "de rusttijd"; binnenkort and volgende maand use the week strip and the month sheet.
+  Parttime / fulltime share one week (three or five orange work days); de rustdag is that week with
+  one night-blue day; het seizoen a year sheet with the summer months piled with crates; de rijtijd a
+  green band on a clock behind a steering wheel; de proeftijd the contract with its first month in
+  the glow; de opzegtermijn the cut contract, the weeks still to work, the door. Groter, kleiner,
+  sneller and net zo ... als follow the template of zwaarder and langer (future/compare.tsx): the
+  same two things, only the glow moves. Minder mirrors meer; het totaal is the payslip with only the
+  amounts and the sum in the glow; het aantal counts boxes with tally strokes (no digits).
+- **Portie 8, geld** (23): the Coin, the CoinStack, the payslip and the month sheet the learner
+  knows. A dashed coin means missing or unpaid (het tekort, de nabetaling, de achterstand,
+  inhouden); a green arrow is money coming in, a red one money going out. De stagevergoeding comes
+  from the company badge, not the school: the company pays it.
+- **Portie 9, papieren, gegevens en controle** (18): the contact card of de gegevens (head, house,
+  phone) also serves de klantgegevens, with the customer's photo and bag; het pictogram is a plain
+  square plate that looks like none of the signs of its lesson; anoniem is a report whose sender is
+  a dashed outline; de toestemming uses the Gesprek family with the blue tick.
+- **Portie 10, school en loopbaan** (13): one staircase for niveau 2 (Jada on step two, in the glow)
+  and doorstromen (Jada going up a step); de bbl is the work week with one school day; de herkansing
+  the exam sheet with the round "again" arrow; het parlement a building with a half circle of seats,
+  no flag.
+
+Belgian twins: a Belgian word with the same meaning keeps the drawing (`picture: 'same'`: duaal
+leren, afhouden, de woon-werkvergoeding); one with another meaning stays without (`picture: false`:
+het secundair onderwijs, het volwassenenonderwijs, de VDAB-opleiding, de opzegvergoeding; and, as
+before, terugkrijgen, het barema and de bijdrage).
+
+Still without, on purpose (152 words): the small words and verb forms, words for thinking and
+judging with no plain scene (de mening, logisch, de reden, normaal), rights, laws and bodies (het
+recht, de cao, de wet, de vakbond, het UWV, de WW, de Belastingdienst, the allowances), the heavy
+subjects where a drawing makes light of it or points at someone (geweld, bedreigen, uitschelden,
+discriminatie, mensenhandel, uitbuiting, het slachtoffer, het strafblad, de drugs), and eerlijk (two
+meanings).

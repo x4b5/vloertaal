@@ -45,7 +45,7 @@ const lines: BeTaal['lines'] = {
   's.findwork.2': { nl: 'Is het contract voor bepaalde of onbepaalde tijd?', en: 'Is the contract for a fixed time or open-ended?' },
   // l.contract
   'w.oproepkracht': { nl: 'deeltijds', en: 'part-time', emoji: '⏱️', picture: false },
-  'w.proeftijd': { nl: 'de opzegvergoeding', en: 'the notice pay (your wage for the notice time)', emoji: '💶' },
+  'w.proeftijd': { nl: 'de opzegvergoeding', en: 'the notice pay (your wage for the notice time)', emoji: '💶', picture: false },
   'w.cao': { nl: 'het paritair comité', en: 'the joint committee (it makes the rules of your sector)' },
   's.contract.2': { nl: 'Mijn contract stopt. Wanneer krijg ik mijn C4?', en: 'My contract is ending. When do I get my C4?' },
   's.contract.3': { nl: 'Onder welk paritair comité val ik?', en: 'Which joint committee am I under?' },
