@@ -1802,9 +1802,9 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    A part (src/pictures/kit.tsx Move) is drawn where it ends, and the keyframes only say where it
    comes from, so its base style is the still picture: with "less motion" or "Rustig scherm"
    (animation: none !important, below) that is all there is. It starts just after the word's
-   sound and plays three times, a picture in two steps twice (the owner, 23 November 2026: once was
-   too short to see what a thing is for), always under 5 s in all (WCAG 2.2.2), with the still
-   picture held a moment at the end of each round; a tap on the card's speaker plays it again (a
+   sound and plays once, slowly (the owner, 20 December 2026; before, three times with a jump back
+   between rounds), always under 5 s in all (WCAG 2.2.2), with the still picture held at its end;
+   a tap on the card's speaker plays it again (a
    fresh picture). No step is shorter than 0.4 s: nothing flashes (WCAG 2.3.1). Turns are about a point in the
    picture (a knee, a clock's centre: transform-origin in its units, transform-box view-box);
    growth is from the part's own left edge (fill-box). The second round (the owner's "go on", 5
@@ -1814,43 +1814,29 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .word-pic .mv-turn, .word-pic .mv-tip { transform-box: view-box; }
 .word-pic .mv-grow { transform-box: fill-box; transform-origin: 0 50%; }
 .word-pic .mv-sag { transform-box: fill-box; transform-origin: 50% 100%; }
-.intro-card .word-pic .mv-from { animation: mvA-slide 1.5s cubic-bezier(0.3, 0.6, 0.35, 1) 0.4s 3 backwards; }
-.intro-card .word-pic .mv-slow { animation: mvA-slide 1.5s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 3 backwards; }
-.intro-card .word-pic .mv-fast { animation: mvA-fast 1.5s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 3 backwards; }
-.intro-card .word-pic .mv-steps { animation: mvA-steps 1.5s steps(3, jump-none) 0.4s 3 backwards; }
-.intro-card .word-pic .mv-turn { animation: mvA-turn 1.5s ease-in-out 0.4s 3 backwards; }
-.intro-card .word-pic .mv-grow { animation: mvA-grow 1.5s cubic-bezier(0.25, 0.6, 0.3, 1) 0.4s 3 backwards; }
-.intro-card .word-pic .mv-sag { animation: mvA-sag 1.5s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 3 backwards; }
+/* Once, calmly (the owner, 20 December 2026: the jump back between rounds looked broken, and three
+   times was too often): every picture plays its movement one time, slowly, and then stands still on
+   the still picture. One round of 3 s, the still picture held at its end. Until then an event (Move
+   once: the sun comes up, a door opens) played once and the rest three times, jumping back to the
+   start between rounds; `once` now changes nothing. */
+.intro-card .word-pic :is(.mv-from, .mv-slow) { animation: mvA-slide 3s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-fast { animation: mvA-fast 3s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-steps { animation: mvA-steps 3s steps(3, jump-none) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-turn { animation: mvA-turn 3s ease-in-out 0.4s 1 backwards; }
+.intro-card .word-pic .mv-grow { animation: mvA-grow 3s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-sag { animation: mvA-sag 3s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
 /* A picture in two steps (a second step, a fall, a tip or something that appears after the first):
-   one round of 2.2 s holds both, twice (4.8 s with the start). */
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) :is(.mv-from, .mv-slow) { animation: mvB-slide 2.2s cubic-bezier(0.3, 0.6, 0.35, 1) 0.4s 2 backwards; }
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-steps { animation: mvB-steps 2.2s steps(3, jump-none) 0.4s 2 backwards; }
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-fast { animation: mvB-fast 2.2s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 2 backwards; }
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-turn { animation: mvB-turn 2.2s ease-in-out 0.4s 2 backwards; }
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-grow { animation: mvB-grow 2.2s cubic-bezier(0.25, 0.6, 0.3, 1) 0.4s 2 backwards; }
-.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-sag { animation: mvB-sag 2.2s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 2 backwards; }
-.intro-card .word-pic .mv-then { animation: mvB-then 2.2s cubic-bezier(0.3, 0.6, 0.35, 1) 0.4s 2 backwards; }
-.intro-card .word-pic .mv-drop { animation: mvB-late 2.2s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 2 backwards; }
-.intro-card .word-pic .mv-tip { animation: mvB-late-turn 2.2s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 2 backwards; }
-.intro-card .word-pic .mv-show { animation: mvB-show 2.2s ease-out 0.4s 2 backwards; }
-/* An event that happens once (Move once: the sun comes up, a door opens, a lamp goes on): one slow
-   round instead of three, 3 s (two steps: 3.6 s), the still picture held at its end. */
-.intro-card .word-pic:has(.mv-once) :is(.mv-from, .mv-slow) { animation: mvA-slide 3s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-fast { animation: mvA-fast 3s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-steps { animation: mvA-steps 3s steps(3, jump-none) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-turn { animation: mvA-turn 3s ease-in-out 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-grow { animation: mvA-grow 3s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-sag { animation: mvA-sag 3s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) :is(.mv-from, .mv-slow) { animation: mvB-slide 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-fast { animation: mvB-fast 3.6s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-steps { animation: mvB-steps 3.6s steps(3, jump-none) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-turn { animation: mvB-turn 3.6s ease-in-out 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-grow { animation: mvB-grow 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once):has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-sag { animation: mvB-sag 3.6s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-then { animation: mvB-then 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-drop { animation: mvB-late 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-tip { animation: mvB-late-turn 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
-.intro-card .word-pic:has(.mv-once) .mv-show { animation: mvB-show 3.6s ease-out 0.4s 1 backwards; }
+   one round of 3.6 s holds both. */
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) :is(.mv-from, .mv-slow) { animation: mvB-slide 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-fast { animation: mvB-fast 3.6s cubic-bezier(0.2, 0.7, 0.3, 1) 0.4s 1 backwards; }
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-steps { animation: mvB-steps 3.6s steps(3, jump-none) 0.4s 1 backwards; }
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-turn { animation: mvB-turn 3.6s ease-in-out 0.4s 1 backwards; }
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-grow { animation: mvB-grow 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
+.intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-sag { animation: mvB-sag 3.6s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-then { animation: mvB-then 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-drop { animation: mvB-late 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-tip { animation: mvB-late-turn 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
+.intro-card .word-pic .mv-show { animation: mvB-show 3.6s ease-out 0.4s 1 backwards; }
 /* One round: the part comes from its start (0%), arrives, and the still picture holds for the rest of
    the round, so the eye sees where it ends; then it plays again. The last stop of every round is the
    still picture itself (no transform), the picture's own base style: with "less motion" or Kalm

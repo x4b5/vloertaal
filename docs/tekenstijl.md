@@ -497,6 +497,16 @@ object kan zien". Daarom twee dingen:
 
 Kalm en "minder beweging" zetten nog steeds alles stil; de tekening is dan haar stilstaande zelf.
 
+### Altijd één keer (20 december 2026)
+
+De eigenaar zag de helm bij "dragen" op het hoofd zakken, terugspringen, weer zakken en weer
+terugspringen: "Terugspringen" en "Te vaak herhaald". Daarom speelt sinds deze dag **elke** bewegende
+tekening haar beweging **één keer, rustig** (3 s, twee stappen 3,6 s) en blijft dan stil staan op de
+stilstaande tekening. Er is geen sprong terug meer. Heen-en-weer (zwaaien, stoom, geluid) speelde al
+één ronde en blijft zo. Wie het nog eens wil zien, tikt op de luidspreker. `<Move once>` verandert
+sindsdien niets meer; het staat er nog als aantekening van wat de tekening laat zien. De regels
+hieronder (één keer of drie keer) gelden niet meer.
+
 ### Eén keer of drie keer (23 november 2026)
 
 De eigenaar: "bij goedemorgen zie je drie keer de zon omhoog gaan. Dat is nogal vreemd. Ik zou de zon
