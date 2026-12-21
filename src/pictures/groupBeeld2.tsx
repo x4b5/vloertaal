@@ -141,6 +141,92 @@ import zuurstof from './beeld2/zuurstof';
 import dierziekte from './beeld2/dierziekte';
 import eetlust from './beeld2/eetlust';
 import lusteloos from './beeld2/lusteloos';
+// Portie 7: tijd (the owner, 21 December 2026: "maak alles in 1 keer af").
+import zometeen from './beeld2/zometeen';
+import vanmiddag from './beeld2/vanmiddag';
+import vanavond from './beeld2/vanavond';
+import morgenvroeg from './beeld2/morgenvroeg';
+import binnenkort from './beeld2/binnenkort';
+import volgendemaand from './beeld2/volgendemaand';
+import geleden from './beeld2/geleden';
+import opnieuw from './beeld2/opnieuw';
+import alslaatste from './beeld2/alslaatste';
+import parttime from './beeld2/parttime';
+import fulltime from './beeld2/fulltime';
+import rustdag from './beeld2/rustdag';
+import seizoen from './beeld2/seizoen';
+import rijtijd from './beeld2/rijtijd';
+import proeftijd from './beeld2/proeftijd';
+import opzegtermijn from './beeld2/opzegtermijn';
+// Portie 7: hoeveelheid en vergelijken (the owner, 21 December 2026: "maak alles in 1 keer af").
+import groter from './beeld2/groter';
+import kleiner from './beeld2/kleiner';
+import sneller from './beeld2/sneller';
+import netzo from './beeld2/netzo';
+import minder from './beeld2/minder';
+import hetzelfde from './beeld2/hetzelfde';
+import aantal from './beeld2/aantal';
+import compleet from './beeld2/compleet';
+import totaal from './beeld2/totaal';
+// Portie 8: geld en de loonstrook (the owner, 21 December 2026: "maak alles in 1 keer af").
+import bedrag from './beeld2/bedrag';
+import minimumloon from './beeld2/minimumloon';
+import nabetaling from './beeld2/nabetaling';
+import tekort from './beeld2/tekort';
+import eindafrekening from './beeld2/eindafrekening';
+import loonsverhoging from './beeld2/loonsverhoging';
+import inkomen from './beeld2/inkomen';
+import kosten from './beeld2/kosten';
+import reiskosten from './beeld2/reiskosten';
+import stagevergoeding from './beeld2/stagevergoeding';
+import inhouden from './beeld2/inhouden';
+// Portie 8: lenen, schulden en vaste lasten (the owner, 21 December 2026: "maak alles in 1 keer af").
+import lening from './beeld2/lening';
+import lenen from './beeld2/lenen';
+import rente from './beeld2/rente';
+import terugbetalen from './beeld2/terugbetalen';
+import teruggave from './beeld2/teruggave';
+import achterafbetalen from './beeld2/achterafbetalen';
+import betalingsregeling from './beeld2/betalingsregeling';
+import achterstand from './beeld2/achterstand';
+import abonnement from './beeld2/abonnement';
+import vastelasten from './beeld2/vastelasten';
+import garantie from './beeld2/garantie';
+import premie from './beeld2/premie';
+// Portie 9: papieren en gegevens (the owner, 21 December 2026: "maak alles in 1 keer af").
+import werkvergunning from './beeld2/werkvergunning';
+import verklaring from './beeld2/verklaring';
+import beschrijving from './beeld2/beschrijving';
+import bewijs from './beeld2/bewijs';
+import gegevens from './beeld2/gegevens';
+import klantgegevens from './beeld2/klantgegevens';
+import afkorting from './beeld2/afkorting';
+import pictogram from './beeld2/pictogram';
+import batch from './beeld2/batch';
+// Portie 9: controle en privacy (the owner, 21 December 2026: "maak alles in 1 keer af").
+import controle from './beeld2/controle';
+import controleren from './beeld2/controleren';
+import toestemming from './beeld2/toestemming';
+import privacy from './beeld2/privacy';
+import geheim from './beeld2/geheim';
+import hygiene from './beeld2/hygiene';
+import verdacht from './beeld2/verdacht';
+import anoniem from './beeld2/anoniem';
+import opdracht from './beeld2/opdracht';
+// Portie 10: school, loopbaan en de rest (the owner, 21 December 2026: "maak alles in 1 keer af").
+import bbl from './beeld2/bbl';
+import niveau2 from './beeld2/niveau2';
+import doorstromen from './beeld2/doorstromen';
+import verderkomen from './beeld2/verderkomen';
+import herkansing from './beeld2/herkansing';
+import beoordeling from './beeld2/beoordeling';
+import startkwalificatie from './beeld2/startkwalificatie';
+import taalhuis from './beeld2/taalhuis';
+import aanbod from './beeld2/aanbod';
+import afwijzing from './beeld2/afwijzing';
+import samenwerking from './beeld2/samenwerking';
+import parlement from './beeld2/parlement';
+import beleefd from './beeld2/beleefd';
 
 export default {
   ...calamiteitenverlof,
@@ -274,4 +360,83 @@ export default {
   ...dierziekte,
   ...eetlust,
   ...lusteloos,
+  ...zometeen,
+  ...vanmiddag,
+  ...vanavond,
+  ...morgenvroeg,
+  ...binnenkort,
+  ...volgendemaand,
+  ...geleden,
+  ...opnieuw,
+  ...alslaatste,
+  ...parttime,
+  ...fulltime,
+  ...rustdag,
+  ...seizoen,
+  ...rijtijd,
+  ...proeftijd,
+  ...opzegtermijn,
+  ...groter,
+  ...kleiner,
+  ...sneller,
+  ...netzo,
+  ...minder,
+  ...hetzelfde,
+  ...aantal,
+  ...compleet,
+  ...totaal,
+  ...bedrag,
+  ...minimumloon,
+  ...nabetaling,
+  ...tekort,
+  ...eindafrekening,
+  ...loonsverhoging,
+  ...inkomen,
+  ...kosten,
+  ...reiskosten,
+  ...stagevergoeding,
+  ...inhouden,
+  ...lening,
+  ...lenen,
+  ...rente,
+  ...terugbetalen,
+  ...teruggave,
+  ...achterafbetalen,
+  ...betalingsregeling,
+  ...achterstand,
+  ...abonnement,
+  ...vastelasten,
+  ...garantie,
+  ...premie,
+  ...werkvergunning,
+  ...verklaring,
+  ...beschrijving,
+  ...bewijs,
+  ...gegevens,
+  ...klantgegevens,
+  ...afkorting,
+  ...pictogram,
+  ...batch,
+  ...controle,
+  ...controleren,
+  ...toestemming,
+  ...privacy,
+  ...geheim,
+  ...hygiene,
+  ...verdacht,
+  ...anoniem,
+  ...opdracht,
+  ...bbl,
+  ...niveau2,
+  ...doorstromen,
+  ...verderkomen,
+  ...herkansing,
+  ...beoordeling,
+  ...startkwalificatie,
+  ...taalhuis,
+  ...aanbod,
+  ...afwijzing,
+  ...samenwerking,
+  ...parlement,
+  ...beleefd,
 } as Record<string, () => JSX.Element>;

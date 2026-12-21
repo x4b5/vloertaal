@@ -28,7 +28,7 @@ const lines: BeTaal['lines'] = {
   'w.inchecken': { nl: 'het ticket', en: 'the ticket', emoji: '🎫' },
   'w.uitchecken': { nl: 'het abonnement', en: 'the subscription (season ticket)', emoji: '🗓️' },
   'w.bankpas': { nl: 'de bankkaart', en: 'the bank card', picture: 'same' },
-  'w.reiskosten': { nl: 'de woon-werkvergoeding', en: 'the money for your travel to work (from your employer)', picture: false },
+  'w.reiskosten': { nl: 'de woon-werkvergoeding', en: 'the money for your travel to work (from your employer)', picture: 'same' },
   's.transit.1': { nl: 'Ik betaal in de bus met mijn bankkaart.', en: 'I pay on the bus with my bank card.' },
   's.transit.2': { nl: 'Ik heb een abonnement voor de trein.', en: 'I have a train subscription.' },
   'c.transit.a': { nl: 'Nee, met de bus van De Lijn. Die stopt aan de deur.', en: 'No, by De Lijn bus. It stops at the door.' },

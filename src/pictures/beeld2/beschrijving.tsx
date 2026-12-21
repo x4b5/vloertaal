@@ -1,0 +1,26 @@
+import type { JSX } from 'react';
+import { Bubble, PAL } from '../kit';
+import { Bust } from '../bust';
+import { LostBoy } from '../child';
+
+export default {
+  // "de beschrijving": the description (what someone looks like) — Amina says what the lost boy
+  // looks like: her bubble holds the boy of "verdwaald", and short pointer lines with a grey line of
+  // words go to his cap and his red jacket, one by one. Not "omroepen" (Jada at the microphone with
+  // the boy in her bubble): here the parts of how he looks are pointed out. A memory picture ('hook').
+  'w.beschrijving': () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Bust who="amina" x={30} y={126} scale={0.56} talk bold />
+      <Bubble x={36} y={6} w={76} h={66} tail="left">
+        <LostBoy x={58} y={68} s={0.84} />
+        {/* Pointers: the cap, the red jacket */}
+        <path d="M66 20H80" stroke={PAL.steelDark} strokeWidth="1.8" />
+        <circle cx="66" cy="20" r="2" fill={PAL.steelDark} />
+        <path d="M84 20H104" stroke={PAL.line} strokeWidth="3.6" />
+        <path d="M66 45H80" stroke={PAL.steelDark} strokeWidth="1.8" />
+        <circle cx="66" cy="45" r="2" fill={PAL.steelDark} />
+        <path d="M84 45H104" stroke={PAL.line} strokeWidth="3.6" />
+      </Bubble>
+    </g>
+  ),
+} as Record<string, () => JSX.Element>;
