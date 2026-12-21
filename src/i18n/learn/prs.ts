@@ -453,6 +453,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "می‌پرسند چرا به تیلفون نگاه می‌کنید: پیامی از مکتب، و اینکه چه می‌گوید.", // nieuw, nalezen
     'c.teachertalk.a.why': "می‌پرسند سوالی دارید: بلی، چطور در خانه کمک کنید.", // nieuw, nalezen
     'c.schooltimes.a.why': "می‌خواهند وقت‌تر شروع کنید: هنوز معلوم نیست، اول نگهداری اطفال.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "می‌پرسند در روز رخصتی کار می‌کنید: بلی، ولی روز بعد آن رخصت.", // nieuw, nalezen
+    'c.ownfeast.a.why': "می‌پرسند چرا نان نمی‌خورید: روزه هستید، و بعد از غروب آفتاب نان می‌خورید.", // nieuw, nalezen
+    'c.faithwork.a.why': "می‌خواهند ساعت یک شروع کنید: بهتر یک و نیم، بعد از مسجد.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "شما را به محفل نوشیدنی دعوت می‌کنند: بلی، برای کمی وقت، و بدون الکول.", // nieuw, nalezen
   },
 };
 

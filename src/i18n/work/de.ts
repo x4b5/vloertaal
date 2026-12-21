@@ -6534,6 +6534,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "Fahr eine Woche früher und sag nichts.", // nieuw, nalezen
     'c.schooltimes.o3': "Melde dein Kind in dieser Woche krank.", // nieuw, nalezen
     'c.schooltimes.w': "Ohne Erlaubnis fehlt das Kind unerlaubt in der Schule, und die Schule muss das melden. Frag rechtzeitig den Schulleiter, oder plane die Reise innerhalb der Schulferien.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "Feiertage und Glaube", // nieuw, nalezen
+    'l.feastdays': "Feiertage in den Niederlanden", // nieuw, nalezen
+    'w.koningsdag': "der Königstag (27. April, der Geburtstag des Königs)", // nieuw, nalezen
+    'w.pasen': "Ostern", // nieuw, nalezen
+    'w.pinksteren': "Pfingsten (ein christliches Fest im Mai oder Juni)", // nieuw, nalezen
+    'w.hemelvaartsdag': "Christi Himmelfahrt (ein christliches Fest, immer an einem Donnerstag)", // nieuw, nalezen
+    'w.bevrijdingsdag': "der Befreiungstag (5. Mai, das Ende des Krieges 1945)", // nieuw, nalezen
+    'w.oudennieuw': "Silvester und Neujahr", // nieuw, nalezen
+    's.feastdays.1': "Am Königstag ist das Büro geschlossen.", // nieuw, nalezen
+    's.feastdays.2': "Arbeite ich am Ostermontag?", // nieuw, nalezen
+    's.feastdays.3': "An Pfingsten ist im Laden viel los.", // nieuw, nalezen
+    'c.feastdays.q': "Arbeitest du an Christi Himmelfahrt?", // nieuw, nalezen
+    'c.feastdays.a': "Ja, aber am Tag danach habe ich frei.", // nieuw, nalezen
+    'l.ownfeast': "Dein eigenes Fest", // nieuw, nalezen
+    'w.ramadan': "der Ramadan (der Fastenmonat im Islam)", // nieuw, nalezen
+    'w.vasten': "fasten (eine Zeit lang nicht essen und nicht trinken)", // nieuw, nalezen
+    'w.suikerfeest': "das Zuckerfest (das Fest am Ende des Ramadan)", // nieuw, nalezen
+    'w.offerfeest': "das Opferfest (das islamische Fest des Opfers)", // nieuw, nalezen
+    'w.moskee': "die Moschee", // nieuw, nalezen
+    'w.kerk': "die Kirche", // nieuw, nalezen
+    's.ownfeast.1': "Nächste Woche ist das Zuckerfest. Darf ich einen Urlaubstag nehmen?", // nieuw, nalezen
+    's.ownfeast.2': "Im Ramadan esse ich tagsüber nicht.", // nieuw, nalezen
+    's.ownfeast.3': "Unser Weihnachten ist am siebten Januar.", // nieuw, nalezen
+    'c.ownfeast.q': "Warum isst du nicht mit uns?", // nieuw, nalezen
+    'c.ownfeast.a': "Ich faste. Ich esse heute Abend, wenn die Sonne untergegangen ist.", // nieuw, nalezen
+    'l.faithwork': "Glaube bei der Arbeit", // nieuw, nalezen
+    'w.bidden': "beten", // nieuw, nalezen
+    'w.stilteruimte': "der Raum der Stille (ein Raum, um in Stille zu beten oder sich auszuruhen)", // nieuw, nalezen
+    'w.hoofddoek': "das Kopftuch", // nieuw, nalezen
+    'w.halal': "halal (im Islam zum Essen erlaubt)", // nieuw, nalezen
+    'w.varkensvlees': "das Schweinefleisch", // nieuw, nalezen
+    'w.vegetarisch': "vegetarisch (ohne Fleisch oder Fisch)", // nieuw, nalezen
+    's.faithwork.1': "Darf ich in meiner Pause beten?", // nieuw, nalezen
+    's.faithwork.2': "Gibt es einen ruhigen Ort zum Beten?", // nieuw, nalezen
+    's.faithwork.3': "Ich esse kein Schweinefleisch. Ist das halal?", // nieuw, nalezen
+    'c.faithwork.q': "Kannst du am Freitag um ein Uhr anfangen?", // nieuw, nalezen
+    'c.faithwork.a': "Ich fange lieber um halb zwei an. Ich gehe zuerst in die Moschee.", // nieuw, nalezen
+    'l.colleagueparty': "Feiern mit Kollegen", // nieuw, nalezen
+    'w.jarig': "Geburtstag haben (heute ist dein Geburtstag)", // nieuw, nalezen
+    'w.taart': "der Kuchen", // nieuw, nalezen
+    'w.borrel': "der Umtrunk (mit Kollegen, nach der Arbeit)", // nieuw, nalezen
+    'w.kerstpakket': "das Weihnachtspaket (ein Geschenk von deinem Arbeitgeber)", // nieuw, nalezen
+    'w.verjaardagskalender': "der Geburtstagskalender (mit den Geburtstagen von allen)", // nieuw, nalezen
+    'w.alcoholvrij': "alkoholfrei (ohne Alkohol)", // nieuw, nalezen
+    's.colleagueparty.1': "Morgen habe ich Geburtstag. Ich bringe Kuchen mit.", // nieuw, nalezen
+    's.colleagueparty.2': "Herzlichen Glückwunsch zum Geburtstag!", // nieuw, nalezen
+    's.colleagueparty.3': "Gibt es auch etwas ohne Alkohol?", // nieuw, nalezen
+    'c.colleagueparty.q': "Kommst du am Freitag zum Umtrunk?", // nieuw, nalezen
+    'c.colleagueparty.a': "Ja, kurz. Ich trinke keinen Alkohol.", // nieuw, nalezen
+    'c.feastdays': "Feiertage: Schau rechtzeitig in deinen Dienstplan", // nieuw, nalezen
+    'c.feastdays.b': "An Feiertagen sind viele Büros geschlossen, aber Läden, Krankenhäuser, Hotels, Restaurants und der öffentliche Verkehr laufen oft weiter. Schau rechtzeitig in deinen Dienstplan, damit du weißt, ob du arbeitest. Möchtest du um einen Feiertag herum frei haben? Frag früh: Viele Kollegen wollen dieselben Tage. Bist du nicht sicher, was die Firma an einem Feiertag macht? Frag deinen Vorgesetzten. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.feastdays.p': "Muss ich am Königstag arbeiten?", // nieuw, nalezen
+    'c.feastdays.s': "Laut deinem Dienstplan arbeitest du am Ostermontag. Du hattest einen Besuch bei deiner Familie geplant. Was machst du?", // nieuw, nalezen
+    'c.feastdays.o1': "Frag deinen Vorgesetzten jetzt, ob du tauschen kannst.", // nieuw, nalezen
+    'c.feastdays.o2': "Komm an dem Tag einfach nicht zur Arbeit.", // nieuw, nalezen
+    'c.feastdays.o3': "Melde dich an dem Tag krank.", // nieuw, nalezen
+    'c.feastdays.w': "Ein Dienstplan wird Wochen im Voraus gemacht. Wenn du früh fragst, ist ein Tausch oft möglich.", // nieuw, nalezen
+    'c.ownfeast': "Dein eigenes Fest: Bitte rechtzeitig um einen freien Tag", // nieuw, nalezen
+    'c.ownfeast.b': "Das Zuckerfest, das orthodoxe Weihnachten oder ein anderes Fest deines Glaubens ist hier oft kein Feiertag. Du kannst fragen, ob du dafür einen Tag von deinem Urlaub nehmen kannst. Frag rechtzeitig und schriftlich. Dein Arbeitgeber folgt deinem Wunsch, außer es gibt einen ernsten Grund dagegen, zum Beispiel wenn an dem Tag zu viele Kollegen frei haben. Im Ramadan kannst du fragen, ob deine Pause zu einer anderen Zeit sein kann. Allgemeine Informationen. Für deine Situation: Frag deinen Arbeitgeber, die Gewerkschaft oder das Juridisch Loket.", // nieuw, nalezen
+    'c.ownfeast.p': "Darf ich am Zuckerfest einen Urlaubstag nehmen?", // nieuw, nalezen
+    'c.ownfeast.s': "In drei Wochen ist das Zuckerfest. Du möchtest an dem Tag frei haben. Was machst du?", // nieuw, nalezen
+    'c.ownfeast.o1': "Bitte jetzt schriftlich um den freien Tag.", // nieuw, nalezen
+    'c.ownfeast.o2': "Warte bis zum Tag vor dem Zuckerfest.", // nieuw, nalezen
+    'c.ownfeast.o3': "Bleib zu Hause, ohne zu fragen.", // nieuw, nalezen
+    'c.ownfeast.w': "Wenn du früh fragst, kann dein Arbeitgeber damit planen, und für ein Nein braucht er einen ernsten Grund.", // nieuw, nalezen
+    'c.faithwork': "Beten bei der Arbeit: Frag nach und sucht zusammen eine Lösung", // nieuw, nalezen
+    'c.faithwork.b': "Nicht jeder Arbeitsplatz hat einen Raum der Stille, aber oft gibt es einen Ort, den du in deiner Pause nutzen kannst. Frag deinen Vorgesetzten, und sag, was du brauchst: zum Beispiel eine kurze Pause zu einer festen Zeit, oder am Freitag eine Schicht tauschen. Kollegen fragen vielleicht nach deinem Glauben, weil sie neugierig sind. Du entscheidest, wie viel du erzählst. Die Regeln sind in jeder Firma anders: Frag deinen Vorgesetzten, welche Regeln bei dir gelten.", // nieuw, nalezen
+    'c.faithwork.p': "Gibt es einen ruhigen Ort, wo ich beten kann?", // nieuw, nalezen
+    'c.faithwork.s': "Du möchtest bei der Arbeit in deiner Pause beten, aber du weißt nicht, wo. Was machst du?", // nieuw, nalezen
+    'c.faithwork.o1': "Frag deinen Vorgesetzten nach einem ruhigen Ort.", // nieuw, nalezen
+    'c.faithwork.o2': "Bete auf dem Boden zwischen den Maschinen.", // nieuw, nalezen
+    'c.faithwork.o3': "Verlass deine Arbeit, ohne es jemandem zu sagen.", // nieuw, nalezen
+    'c.faithwork.w': "Dein Vorgesetzter kennt das Gebäude und die Sicherheitsregeln. Zusammen könnt ihr einen Ort und eine Zeit finden.", // nieuw, nalezen
+    'c.colleagueparty': "Dein Geburtstag: Du bringst den Kuchen mit", // nieuw, nalezen
+    'c.colleagueparty.b': "An vielen Arbeitsplätzen hier gibst du deinen Kollegen an deinem Geburtstag etwas aus: Du bringst Kuchen, Kekse oder etwas anderes zum Teilen mit. Kollegen gratulieren dir, und oft gibt es einen Geburtstagskalender. Bei einem borrel, einem Umtrunk nach der Arbeit, musst du keinen Alkohol trinken: Meist gibt es Wasser, Limonade oder alkoholfreies Bier. „Nein, danke“ zu sagen ist normal.", // nieuw, nalezen
+    'c.colleagueparty.p': "Nein, danke. Ich trinke keinen Alkohol.", // nieuw, nalezen
+    'c.colleagueparty.s': "Beim Umtrunk gibt dir ein Kollege ein Bier. Du trinkst keinen Alkohol. Was machst du?", // nieuw, nalezen
+    'c.colleagueparty.o1': "Sag „Nein, danke“ und bitte um Wasser.", // nieuw, nalezen
+    'c.colleagueparty.o2': "Trink es, damit du nicht auffällst.", // nieuw, nalezen
+    'c.colleagueparty.o3': "Geh nach Hause, ohne etwas zu sagen.", // nieuw, nalezen
+    'c.colleagueparty.w': "Viele Menschen hier trinken auch keinen Alkohol. Ein freundliches Nein reicht; du brauchst keinen Grund.", // nieuw, nalezen
   },
 };
 

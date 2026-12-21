@@ -81,7 +81,8 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   'theme.life': {
     // With the regions' units (src/content/regio): only in the path of a learner of that region.
     // "Ouder en werk" (u.parent, 21 December 2026): after "Meedoen" (school, sports, volunteering).
-    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'u.parent', 'rg.zl.u'],
+    // "Feestdagen en geloof" (u.feast, 21 December 2026): after "Ouder en werk".
+    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'u.parent', 'u.feast', 'rg.zl.u'],
     regels: ['r.geld', 'r.digitaal', 'r.meedoen', 'rg.zl.r'],
   },
   'theme.sector': {

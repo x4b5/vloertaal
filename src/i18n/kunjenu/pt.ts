@@ -238,6 +238,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "Consigo avisar a escola de que o meu filho está doente.", // nieuw, nalezen
     'kjn.u.parent.2': "Consigo perguntar à professora como está o meu filho.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "Consigo pedir um dia de folga para a minha festa.", // nieuw, nalezen
+    'kjn.u.feast.2': "Consigo dizer que não ao álcool de forma simpática.", // nieuw, nalezen
   },
 };
 

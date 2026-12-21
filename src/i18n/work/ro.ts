@@ -6535,6 +6535,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "Pleci cu o săptămână mai devreme și nu spui nimic.", // nieuw, nalezen
     'c.schooltimes.o3': "Îți anunți copilul bolnav în săptămâna aceea.", // nieuw, nalezen
     'c.schooltimes.w': "Fără acord, copilul lipsește nemotivat de la școală, iar școala trebuie să raporteze asta. Întreabă-l pe director din timp sau fă călătoria în vacanța școlară.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "Sărbători și credință", // nieuw, nalezen
+    'l.feastdays': "Sărbătorile legale în Olanda", // nieuw, nalezen
+    'w.koningsdag': "Ziua Regelui (27 aprilie, ziua de naștere a regelui)", // nieuw, nalezen
+    'w.pasen': "Paștele", // nieuw, nalezen
+    'w.pinksteren': "Rusaliile (o sărbătoare creștină în mai sau iunie)", // nieuw, nalezen
+    'w.hemelvaartsdag': "Înălțarea Domnului (o sărbătoare creștină, mereu într-o joi)", // nieuw, nalezen
+    'w.bevrijdingsdag': "Ziua Eliberării (5 mai, sfârșitul războiului în 1945)", // nieuw, nalezen
+    'w.oudennieuw': "Revelionul și ziua de Anul Nou", // nieuw, nalezen
+    's.feastdays.1': "De Ziua Regelui biroul e închis.", // nieuw, nalezen
+    's.feastdays.2': "Lucrez a doua zi de Paște?", // nieuw, nalezen
+    's.feastdays.3': "De Rusalii e aglomerat în magazin.", // nieuw, nalezen
+    'c.feastdays.q': "Lucrezi de Înălțarea Domnului?", // nieuw, nalezen
+    'c.feastdays.a': { m: "Da, dar a doua zi sunt liber.", f: "Da, dar a doua zi sunt liberă.", x: "Da, dar a doua zi am liber." }, // nieuw, nalezen
+    'l.ownfeast': "Sărbătoarea ta", // nieuw, nalezen
+    'w.ramadan': "Ramadanul (luna de post în islam)", // nieuw, nalezen
+    'w.vasten': "a posti (a nu mânca și a nu bea o vreme)", // nieuw, nalezen
+    'w.suikerfeest': "Eid al-Fitr (sărbătoarea de la sfârșitul Ramadanului)", // nieuw, nalezen
+    'w.offerfeest': "Eid al-Adha (sărbătoarea sacrificiului)", // nieuw, nalezen
+    'w.moskee': "moscheea", // nieuw, nalezen
+    'w.kerk': "biserica", // nieuw, nalezen
+    's.ownfeast.1': "Săptămâna viitoare e Eid. Pot să-mi iau o zi de concediu?", // nieuw, nalezen
+    's.ownfeast.2': "În Ramadan nu mănânc în timpul zilei.", // nieuw, nalezen
+    's.ownfeast.3': "Crăciunul nostru e pe șapte ianuarie.", // nieuw, nalezen
+    'c.ownfeast.q': "De ce nu mănânci cu noi?", // nieuw, nalezen
+    'c.ownfeast.a': "Postesc. Mănânc diseară, după ce apune soarele.", // nieuw, nalezen
+    'l.faithwork': "Credința la muncă", // nieuw, nalezen
+    'w.bidden': "a se ruga", // nieuw, nalezen
+    'w.stilteruimte': "camera de liniște (o cameră unde te poți ruga sau odihni în liniște)", // nieuw, nalezen
+    'w.hoofddoek': "baticul (pe cap)", // nieuw, nalezen
+    'w.halal': "halal (permis la mâncare în islam)", // nieuw, nalezen
+    'w.varkensvlees': "carnea de porc", // nieuw, nalezen
+    'w.vegetarisch': "vegetarian (fără carne sau pește)", // nieuw, nalezen
+    's.faithwork.1': "Pot să mă rog în pauză?", // nieuw, nalezen
+    's.faithwork.2': "Există un loc liniștit unde să mă rog?", // nieuw, nalezen
+    's.faithwork.3': "Nu mănânc carne de porc. Asta e halal?", // nieuw, nalezen
+    'c.faithwork.q': "Poți să începi vineri la ora unu?", // nieuw, nalezen
+    'c.faithwork.a': "Aș prefera să încep la unu și jumătate. Întâi merg la moschee.", // nieuw, nalezen
+    'l.colleagueparty': "Sărbătorim cu colegii", // nieuw, nalezen
+    'w.jarig': "a-ți fi ziua (azi e ziua ta de naștere)", // nieuw, nalezen
+    'w.taart': "tortul", // nieuw, nalezen
+    'w.borrel': "paharul de după muncă (cu colegii)", // nieuw, nalezen
+    'w.kerstpakket': "coșul de Crăciun (un cadou de la angajatorul tău)", // nieuw, nalezen
+    'w.verjaardagskalender': "calendarul zilelor de naștere (cu ziua fiecăruia)", // nieuw, nalezen
+    'w.alcoholvrij': "fără alcool (nu conține alcool)", // nieuw, nalezen
+    's.colleagueparty.1': "Mâine e ziua mea. Aduc tort.", // nieuw, nalezen
+    's.colleagueparty.2': "La mulți ani!", // nieuw, nalezen
+    's.colleagueparty.3': "Există și ceva fără alcool?", // nieuw, nalezen
+    'c.colleagueparty.q': "Vii vineri la paharul de după muncă?", // nieuw, nalezen
+    'c.colleagueparty.a': "Da, pentru puțin timp. Nu beau alcool.", // nieuw, nalezen
+    'c.feastdays': "Sărbătorile legale: uită-te la timp în programul de lucru", // nieuw, nalezen
+    'c.feastdays.b': "De sărbătorile legale multe birouri sunt închise, dar magazinele, spitalele, hotelurile, restaurantele și transportul merg adesea mai departe. Uită-te la timp în programul de lucru, ca să știi dacă lucrezi. Vrei o zi liberă în jurul unei sărbători? Cere devreme: mulți colegi vor aceleași zile. Nu știi sigur ce face firma de sărbători? Întreabă-l pe șef. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.feastdays.p': "Trebuie să lucrez de Ziua Regelui?", // nieuw, nalezen
+    'c.feastdays.s': "În programul de lucru scrie că lucrezi a doua zi de Paște. Plănuiseși o vizită la familie. Ce faci?", // nieuw, nalezen
+    'c.feastdays.o1': "Îl întrebi acum pe șef dacă poți face schimb.", // nieuw, nalezen
+    'c.feastdays.o2': "Pur și simplu nu vii în ziua aceea.", // nieuw, nalezen
+    'c.feastdays.o3': "În ziua aceea anunți că te-ai îmbolnăvit.", // nieuw, nalezen
+    'c.feastdays.w': "Programul de lucru se face cu săptămâni înainte. Dacă întrebi devreme, un schimb e adesea posibil.", // nieuw, nalezen
+    'c.ownfeast': "Sărbătoarea ta: cere la timp o zi liberă", // nieuw, nalezen
+    'c.ownfeast.b': "Eid, Crăciunul ortodox sau altă sărbătoare a credinței tale de multe ori nu e sărbătoare legală aici. Poți cere să-ți iei o zi de concediu pentru ea. Cere din timp, în scris. Angajatorul îți respectă dorința, doar dacă nu are un motiv serios împotrivă, de exemplu când prea mulți colegi sunt liberi în ziua aceea. În Ramadan poți întreba dacă poți lua pauza la altă oră. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.ownfeast.p': "Pot să-mi iau o zi de concediu de Eid?", // nieuw, nalezen
+    'c.ownfeast.s': "Eid e peste trei săptămâni. Vrei ziua liberă. Ce faci?", // nieuw, nalezen
+    'c.ownfeast.o1': "Ceri ziua liberă acum, în scris.", // nieuw, nalezen
+    'c.ownfeast.o2': "Aștepți până în ziua dinainte de Eid.", // nieuw, nalezen
+    'c.ownfeast.o3': "Stai acasă fără să întrebi.", // nieuw, nalezen
+    'c.ownfeast.w': "Dacă întrebi devreme, angajatorul se poate organiza, iar pentru un refuz e nevoie de un motiv serios.", // nieuw, nalezen
+    'c.faithwork': "Rugăciunea la muncă: întreabă și găsiți împreună o soluție", // nieuw, nalezen
+    'c.faithwork.b': "Nu orice loc de muncă are o cameră de liniște, dar adesea există un loc pe care îl poți folosi în pauză. Întreabă-l pe șef și spune de ce ai nevoie: de exemplu o pauză scurtă la o oră fixă sau un schimb de tură vinerea. Colegii te pot întreba despre credința ta pentru că sunt curioși. Tu decizi cât le spui. Regulile diferă de la o firmă la alta: întreabă-l pe șef care sunt regulile acolo unde lucrezi.", // nieuw, nalezen
+    'c.faithwork.p': "Există un loc liniștit unde mă pot ruga?", // nieuw, nalezen
+    'c.faithwork.s': "Vrei să te rogi la muncă în pauză, dar nu știi unde. Ce faci?", // nieuw, nalezen
+    'c.faithwork.o1': "Îi ceri șefului un loc liniștit.", // nieuw, nalezen
+    'c.faithwork.o2': "Te rogi pe jos, între utilaje.", // nieuw, nalezen
+    'c.faithwork.o3': "Pleci de la lucru fără să spui nimănui.", // nieuw, nalezen
+    'c.faithwork.w': "Șeful cunoaște clădirea și regulile de siguranță. Împreună puteți găsi un loc și o oră.", // nieuw, nalezen
+    'c.colleagueparty': "Ziua ta: tu aduci tortul", // nieuw, nalezen
+    'c.colleagueparty.b': "La multe locuri de muncă de aici, de ziua ta le dai ceva colegilor: aduci tort, biscuiți sau altceva de împărțit. Colegii te felicită și adesea există un calendar cu zilele de naștere. La un borrel, un pahar cu colegii după muncă, nu trebuie să bei alcool: de obicei există apă, răcoritoare sau bere fără alcool. E normal să spui „nu, mulțumesc”.", // nieuw, nalezen
+    'c.colleagueparty.p': "Nu, mulțumesc. Nu beau alcool.", // nieuw, nalezen
+    'c.colleagueparty.s': "La borrel, un coleg îți dă o bere. Tu nu bei alcool. Ce faci?", // nieuw, nalezen
+    'c.colleagueparty.o1': "Spui „nu, mulțumesc” și ceri apă.", // nieuw, nalezen
+    'c.colleagueparty.o2': "O bei, ca să nu ieși în evidență.", // nieuw, nalezen
+    'c.colleagueparty.o3': "Pleci acasă fără să spui nimic.", // nieuw, nalezen
+    'c.colleagueparty.w': "Și aici mulți oameni nu beau alcool. Un refuz prietenos e de ajuns; nu ai nevoie de un motiv.", // nieuw, nalezen
   },
 };
 

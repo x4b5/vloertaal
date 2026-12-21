@@ -235,6 +235,11 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '📲': 'w.schoolapp',
   '🗣': 'w.oudergesprek',
   '⛱': 'w.schoolvakantie',
+  // Feestdagen en geloof (u.feast, 21 December 2026): the fireworks of New Year (public holidays), the
+  // sweets of Eid (your own feast) and praying (faith at work); the birthday (🎂) keeps its cake.
+  '🎆': 'w.oudennieuw',
+  '🎊': 'w.suikerfeest',
+  '🕊': 'w.bidden',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

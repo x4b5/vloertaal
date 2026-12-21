@@ -453,6 +453,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "Neden telefona baktığın soruluyor: okuldan bir mesaj ve ne yazdığı.", // nieuw, nalezen
     'c.teachertalk.a.why': "Sorun olup olmadığı soruluyor: evet, evde nasıl yardım edileceği.", // nieuw, nalezen
     'c.schooltimes.a.why': "Erken başlaman soruluyor: henüz belli değil, önce çocuk bakımını ayarla.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "Tatilde çalışıp çalışmadığın soruluyor: evet, ama ertesi gün izinli.", // nieuw, nalezen
+    'c.ownfeast.a.why': "Neden yemediğin soruluyor: oruçlusun ve güneş batınca yiyorsun.", // nieuw, nalezen
+    'c.faithwork.a.why': "Saat birde başlaman soruluyor: buçukta daha iyi, camiden sonra.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "İçki buluşmasına çağrılıyorsun: evet, biraz ve alkolsüz.", // nieuw, nalezen
   },
 };
 

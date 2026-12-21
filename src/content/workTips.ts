@@ -5902,7 +5902,76 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips].sort(
+// "Feestdagen en geloof" (u.feast, 21 December 2026): one tip per lesson.
+const feastTips: CultureTip[] = [
+  tipFor(
+    'feastdays',
+    '🎆',
+    'Public holidays: look at your roster in time',
+    'On public holidays many offices are closed, but shops, hospitals, hotels, restaurants and transport often go on. Look at your roster in time, so you know if you work. Do you want a day off around a holiday? Ask early: many colleagues want the same days. Are you not sure what the company does on a holiday? Ask your supervisor.',
+    ['Moet ik op Koningsdag werken?', 'Do I have to work on King’s Day?'],
+    'Your roster says you work on Easter Monday. You had planned a visit to your family. What do you do?',
+    [
+      'Ask your supervisor now if you can swap.',
+      'Just do not come to work that day.',
+      'Call in sick that day.',
+    ],
+    'A roster is made weeks ahead. When you ask early, a swap is often possible.',
+    HOUSE_LINE,
+  ),
+  // ⚖️ check: The employer sets your holiday according to your wishes, unless serious reasons go
+  // against it ⚖️ (art. 7:638 lid 2 BW); a written request that gets no objection within two weeks
+  // is granted (lid 3, as in c.holiday and the work-rules track, tijd.4). A feast of your own faith
+  // is no extra day off by law; a cao can give one (nakijken). Belgium: the same idea (a day of your
+  // holiday, in agreement with the employer), nakijken.
+  tipFor(
+    'ownfeast',
+    '🎊',
+    'Your own feast: ask for a day off in time',
+    'Eid, Orthodox Christmas or another feast of your faith is often not a public holiday here. You can ask to take a day of your holiday for it. Ask in good time, in writing. Your employer follows your wish, unless there is a serious reason against it, for example when too many colleagues are off that day. During Ramadan you can ask if your break can be at another time.',
+    ['Mag ik op het suikerfeest een vakantiedag opnemen?', 'May I take a day off on Eid?'],
+    'Eid is in three weeks. You want the day off. What do you do?',
+    [
+      'Ask for the day off now, in writing.',
+      'Wait until the day before Eid.',
+      'Stay at home without asking.',
+    ],
+    'When you ask early, your employer can plan around it, and a no needs a serious reason.',
+    ADVICE_LINE,
+  ),
+  tipFor(
+    'faithwork',
+    '🕊️',
+    'Praying at work: ask, and find a solution together',
+    'Not every workplace has a quiet room, but often there is a place you can use in your break. Ask your supervisor, and say what you need: for example a short break at a set time, or swapping a shift on Friday. Colleagues may ask about your faith because they are curious. You decide how much you tell.',
+    ['Is er een rustige plek waar ik kan bidden?', 'Is there a quiet place where I can pray?'],
+    'You want to pray at work in your break, but you do not know where. What do you do?',
+    [
+      'Ask your supervisor for a quiet place.',
+      'Pray between the machines on the floor.',
+      'Leave your work without telling anyone.',
+    ],
+    'Your supervisor knows the building and the safety rules. Together you can find a place and a time.',
+    HOUSE_LINE,
+  ),
+  tipFor(
+    'colleagueparty',
+    '🎂',
+    'Your birthday: you bring the cake',
+    'In many workplaces here you treat your colleagues on your birthday: you bring cake, biscuits or something else to share. Colleagues congratulate you, and often there is a birthday calendar. At a borrel, drinks after work, you do not have to drink alcohol: there is usually water, soft drinks or alcohol-free beer. Saying "no, thank you" is normal.',
+    ['Nee, dank je. Ik drink geen alcohol.', 'No, thank you. I do not drink alcohol.'],
+    'At the borrel a colleague gives you a beer. You do not drink alcohol. What do you do?',
+    [
+      'Say "no, thank you" and ask for water.',
+      'Drink it, so you do not stand out.',
+      'Go home without saying anything.',
+    ],
+    'Many people here do not drink alcohol either. A friendly no is enough; you do not need a reason.',
+    NONE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips, ...feastTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

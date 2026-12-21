@@ -240,6 +240,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "Pot să anunț școala că copilul meu e bolnav.", // nieuw, nalezen
     'kjn.u.parent.2': "Pot s-o întreb pe învățătoare cum se descurcă copilul meu.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "Pot să cer o zi liberă pentru sărbătoarea mea.", // nieuw, nalezen
+    'kjn.u.feast.2': "Pot să spun nu la alcool într-un mod prietenos.", // nieuw, nalezen
   },
 };
 

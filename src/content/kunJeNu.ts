@@ -371,6 +371,11 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan mijn kind ziek melden bij school.', 'A2', 'spreken', 'I can let the school know that my child is sick.'],
     ['Ik kan de juf vragen hoe het op school gaat.', 'A2', 'gesprekken', 'I can ask the teacher how my child is doing.'],
   ]),
+  // Feestdagen en geloof (21 December 2026): two lines.
+  onderwerp('u.feast', 'Feestdagen en geloof', [
+    ['Ik kan een vrije dag vragen voor mijn feest.', 'A2', 'spreken', 'I can ask for a day off for my feast.'],
+    ['Ik kan vriendelijk nee zeggen tegen alcohol.', 'A1', 'gesprekken', 'I can say no to alcohol in a friendly way.'],
+  ]),
   // Op de vrachtwagen (19 December 2026, the fourth own unit of Logistiek): two lines.
   onderwerp('u.truck', 'Op de vrachtwagen', [
     ['Ik kan zeggen dat mijn rijtijd op is.', 'A1', 'spreken', 'I can say that my driving time is up.'],

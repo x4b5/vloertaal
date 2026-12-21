@@ -452,6 +452,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "On te demande pourquoi tu regardes ton téléphone : un message de l’école, et ce qu’il dit.", // nieuw, nalezen
     'c.teachertalk.a.why': "On te demande si tu as des questions : oui, comment aider à la maison.", // nieuw, nalezen
     'c.schooltimes.a.why': "On te demande de commencer tôt : tu ne sais pas encore, d’abord organiser la garde.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "On te demande si tu travailles un jour férié : oui, mais en congé le lendemain.", // nieuw, nalezen
+    'c.ownfeast.a.why': "On te demande pourquoi tu ne manges pas : tu jeûnes, et tu manges après le coucher du soleil.", // nieuw, nalezen
+    'c.faithwork.a.why': "On te demande de commencer à une heure : plutôt à une heure et demie, après la mosquée.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "On t’invite au pot : oui, un moment, et sans alcool.", // nieuw, nalezen
   },
 };
 

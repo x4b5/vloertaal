@@ -239,6 +239,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "می‌توانم به مکتب خبر بدهم که طفلم مریض است.", // nieuw, nalezen
     'kjn.u.parent.2': "می‌توانم از معلم بپرسم که طفلم چطور است.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "می‌توانم برای عید خود یک روز رخصتی بخواهم.", // nieuw, nalezen
+    'kjn.u.feast.2': "می‌توانم با مهربانی به الکول نه بگویم.", // nieuw, nalezen
   },
 };
 

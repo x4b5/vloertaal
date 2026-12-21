@@ -6534,6 +6534,88 @@ const t: CultureTranslation = {
     'c.schooltimes.o2': "Toddobaad ka hor tag oo waxba ha odhan.", // nieuw, nalezen
     'c.schooltimes.o3': "Toddobaadkaas u sheeg in ilmahaagu xanuunsan yahay.", // nieuw, nalezen
     'c.schooltimes.w': "Oggolaansho la'aan, ilmuhu wuxuu ka maqan yahay dugsiga, dugsiguna waa inuu soo sheegaa. Maamulaha waqti hore weydii, ama safarka ku hay fasaxa dugsiga gudihiisa.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'u.feast': "Ciidaha iyo diinta", // nieuw, nalezen
+    'l.feastdays': "Maalmaha fasaxa rasmiga ah ee Holland", // nieuw, nalezen
+    'w.koningsdag': "Maalinta Boqorka (27 Abriil, dhalashada boqorka)", // nieuw, nalezen
+    'w.pasen': "Easter-ka (ciid Masiixi ah)", // nieuw, nalezen
+    'w.pinksteren': "Pentecost (ciid Masiixi ah oo dhacda Maajo ama Juun)", // nieuw, nalezen
+    'w.hemelvaartsdag': "Maalinta Kor-u-bixidda (ciid Masiixi ah, had iyo jeer Khamiis)", // nieuw, nalezen
+    'w.bevrijdingsdag': "Maalinta Xorriyadda (5 Maajo, dhammaadkii dagaalka 1945)", // nieuw, nalezen
+    'w.oudennieuw': "habeenka sannad-guurka iyo maalinta sannadka cusub", // nieuw, nalezen
+    's.feastdays.1': "Maalinta Boqorka xafiisku waa xiran yahay.", // nieuw, nalezen
+    's.feastdays.2': "Ma shaqeeyaa maalinta labaad ee Easter-ka?", // nieuw, nalezen
+    's.feastdays.3': "Pentecost dukaanku aad buu u mashquul yahay.", // nieuw, nalezen
+    'c.feastdays.q': "Ma shaqeysaa Maalinta Kor-u-bixidda?", // nieuw, nalezen
+    'c.feastdays.a': "Haa, laakiin maalinta ku xigta waan fasaxanahay.", // nieuw, nalezen
+    'l.ownfeast': "Ciiddaada", // nieuw, nalezen
+    'w.ramadan': "Ramadaan (bisha soonka ee Islaamka)", // nieuw, nalezen
+    'w.vasten': "soomid (muddo aan wax la cunin lana cabbin)", // nieuw, nalezen
+    'w.suikerfeest': "Ciidul Fitri (ciidda dhammaadka Ramadaan)", // nieuw, nalezen
+    'w.offerfeest': "Ciidul Adxa (ciidda allabariga)", // nieuw, nalezen
+    'w.moskee': "masjidka", // nieuw, nalezen
+    'w.kerk': "kaniisadda", // nieuw, nalezen
+    's.ownfeast.1': "Toddobaadka soo socda waa Ciidul Fitri. Ma qaadan karaa maalin fasax ah?", // nieuw, nalezen
+    's.ownfeast.2': "Ramadaanka maalintii wax ma cuno.", // nieuw, nalezen
+    's.ownfeast.3': "Kirismaskayagu waa toddobada Janaayo.", // nieuw, nalezen
+    'c.ownfeast.q': "Maxaad nala wax u cuni weyday?", // nieuw, nalezen
+    'c.ownfeast.a': "Waan soomanahay. Caawa ayaan wax cuni doonaa, marka qorraxdu dhacdo.", // nieuw, nalezen
+    'l.faithwork': "Diinta goobta shaqada", // nieuw, nalezen
+    'w.bidden': "tukasho, ducaysi", // nieuw, nalezen
+    'w.stilteruimte': "qolka aamusnaanta (qol lagu tukado ama lagu nasto aamusnaan)", // nieuw, nalezen
+    'w.hoofddoek': "masarka (xijaabka)", // nieuw, nalezen
+    'w.halal': "xalaal (Islaamka waa loo oggol yahay in la cuno)", // nieuw, nalezen
+    'w.varkensvlees': "hilibka doofaarka", // nieuw, nalezen
+    'w.vegetarisch': "fegetaariyan (hilib iyo kalluun la'aan)", // nieuw, nalezen
+    's.faithwork.1': "Ma tukan karaa waqtiga nasashadayda?", // nieuw, nalezen
+    's.faithwork.2': "Ma jirtaa meel xasilloon oo lagu tukado?", // nieuw, nalezen
+    's.faithwork.3': "Hilibka doofaarka ma cuno. Tani ma xalaal baa?", // nieuw, nalezen
+    'c.faithwork.q': "Jimcaha ma bilaabi kartaa saacadda kowda?", // nieuw, nalezen
+    'c.faithwork.a': "Waxaan door bidaa kowda iyo badhka. Marka hore masjidka ayaan aadayaa.", // nieuw, nalezen
+    'l.colleagueparty': "La dabaaldegidda saaxiibbada shaqada", // nieuw, nalezen
+    'w.jarig': "maalinta dhalashada (maanta waa maalinta aad dhalatay)", // nieuw, nalezen
+    'w.taart': "keegga", // nieuw, nalezen
+    'w.borrel': "kulanka cabbitaanka (saaxiibbada shaqada, shaqada kadib)", // nieuw, nalezen
+    'w.kerstpakket': "xirmada Kirismaska (hadiyad uu bixiyo loo-shaqeeyahaagu)", // nieuw, nalezen
+    'w.verjaardagskalender': "kalandarka dhalashada (dhalashada qof walba)", // nieuw, nalezen
+    'w.alcoholvrij': "aalkolo la'aan (aan aalkolo lahayn)", // nieuw, nalezen
+    's.colleagueparty.1': "Berri waa maalinta dhalashadayda. Keeg ayaan keenayaa.", // nieuw, nalezen
+    's.colleagueparty.2': "Hambalyo maalinta dhalashadaada!", // nieuw, nalezen
+    's.colleagueparty.3': "Ma jiraa sidoo kale wax aan aalkolo lahayn?", // nieuw, nalezen
+    'c.colleagueparty.q': "Jimcaha ma imanaysaa kulanka cabbitaanka?", // nieuw, nalezen
+    'c.colleagueparty.a': "Haa, in yar. Aalkolo ma cabbo.", // nieuw, nalezen
+    'c.feastdays': "Maalmaha fasaxa rasmiga ah: waqtiga ku eeg jadwalkaaga shaqada", // nieuw, nalezen
+    'c.feastdays.b': "Maalmaha fasaxa rasmiga ah xafiisyo badan way xiran yihiin, laakiin dukaamada, isbitaalada, hoteelada, maqaayadaha iyo gaadiidku badanaa way sii shaqeeyaan. Jadwalkaaga shaqada waqtiga ku eeg, si aad u ogaato inaad shaqeyso iyo in kale. Ma rabtaa maalin fasax ah oo ku dhow ciid? Goor hore weydii: saaxiibbo shaqo oo badan ayaa doonaya isla maalmahaas. Ma hubtid waxa shirkaddu samayso maalinta fasaxa? Weydii madaxaaga. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.feastdays.p': "Ma waajib baa inaan shaqeeyo Maalinta Boqorka?", // nieuw, nalezen
+    'c.feastdays.s': "Jadwalkaaga shaqada wuxuu sheegayaa inaad shaqeyso maalinta labaad ee Easter-ka. Waxaad qorshaysatay inaad booqato qoyskaaga. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.feastdays.o1': "Hadda weydii madaxaaga haddii aad maalinta beddelan karto.", // nieuw, nalezen
+    'c.feastdays.o2': "Maalintaas uun ha iman.", // nieuw, nalezen
+    'c.feastdays.o3': "Maalintaas sheeg inaad xanuunsan tahay.", // nieuw, nalezen
+    'c.feastdays.w': "Jadwalka shaqada waxaa la sameeyaa toddobaadyo ka hor. Marka aad goor hore weydiiso, isweydaarsi badanaa waa suurtagal.", // nieuw, nalezen
+    'c.ownfeast': "Ciiddaada: waqtiga ku codso maalin fasax ah", // nieuw, nalezen
+    'c.ownfeast.b': "Ciidda, Kirismaska Ortodokska ama ciid kale oo diintaada ah badanaa halkan maaha maalin fasax rasmi ah. Waxaad codsan kartaa inaad u qaadato maalin ka mid ah fasaxaaga. Waqti hore weydii, qoraal ahaan. Loo-shaqeeyahaagu wuu oggolaanayaa rabitaankaaga, haddii aysan jirin sabab culus oo ka soo horjeedda, tusaale ahaan marka saaxiibbo shaqo oo aad u badan ay maalintaas fasax yihiin. Ramadaanka waxaad weydiin kartaa in nasashadaadu noqon karto waqti kale. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.ownfeast.p': "Ma qaadan karaa maalin fasax ah Ciidul Fitriga?", // nieuw, nalezen
+    'c.ownfeast.s': "Ciiddu waa saddex toddobaad kadib. Waxaad rabtaa inaad maalintaas fasax qaadato. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.ownfeast.o1': "Hadda codso maalinta fasaxa, qoraal ahaan.", // nieuw, nalezen
+    'c.ownfeast.o2': "Sug ilaa maalinta ka horreysa Ciidda.", // nieuw, nalezen
+    'c.ownfeast.o3': "Guriga joog adigoon weydiin.", // nieuw, nalezen
+    'c.ownfeast.w': "Marka aad goor hore weydiiso, loo-shaqeeyahaagu wuu u qorshayn karaa, diidmaduna waxay u baahan tahay sabab culus.", // nieuw, nalezen
+    'c.faithwork': "Tukashada goobta shaqada: weydii, oo wada raadiya xal", // nieuw, nalezen
+    'c.faithwork.b': "Goob shaqo kasta ma laha qol aamusnaan, laakiin badanaa waxaa jirta meel aad isticmaali karto waqtiga nasashadaada. Weydii madaxaaga, oo sheeg waxa aad u baahan tahay: tusaale ahaan nasasho gaaban waqti go'an, ama beddelka shiftiga Jimcaha. Saaxiibbada shaqadu waxay kaa weydiin karaan diintaada maxaa yeelay way xiiseeyaan. Adiga ayaa go'aansada inta aad sheegayso. Xeerarku way ku kala duwan yihiin shirkad kasta: weydii madaxaaga waxa ay yihiin xeerarka meesha aad ka shaqeyso.", // nieuw, nalezen
+    'c.faithwork.p': "Ma jirtaa meel xasilloon oo aan ku tukan karo?", // nieuw, nalezen
+    'c.faithwork.s': "Waxaad rabtaa inaad shaqada ku tukato waqtiga nasashadaada, laakiin ma garanaysid meesha. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.faithwork.o1': "Madaxaaga ka codso meel xasilloon.", // nieuw, nalezen
+    'c.faithwork.o2': "Ku tuko dhulka, mashiinnada dhexdooda.", // nieuw, nalezen
+    'c.faithwork.o3': "Shaqadaada ka tag adigoon cidna u sheegin.", // nieuw, nalezen
+    'c.faithwork.w': "Madaxaagu wuu yaqaan dhismaha iyo xeerarka badbaadada. Wada jir ayaad u heli kartaan meel iyo waqti.", // nieuw, nalezen
+    'c.colleagueparty': "Maalinta dhalashadaada: adiga ayaa keena keegga", // nieuw, nalezen
+    'c.colleagueparty.b': "Goobo shaqo oo badan oo halkan ah, maalinta dhalashadaada waxaad martiqaadaa saaxiibbadaada shaqada: waxaad keentaa keeg, buskud ama wax kale oo la wadaago. Saaxiibbada shaqadu way ku hambalyeeyaan, badanaana waxaa jira kalandarka dhalashada. Borrel-ka, kulanka cabbitaanka ee shaqada kadib, waajib kuma aha inaad aalkolo cabto: badanaa waxaa jira biyo, cabbitaanno fudud ama biir aan aalkolo lahayn. In la yiraahdo “maya, mahadsanid” waa caadi.", // nieuw, nalezen
+    'c.colleagueparty.p': "Maya, mahadsanid. Aalkolo ma cabbo.", // nieuw, nalezen
+    'c.colleagueparty.s': "Borrel-ka saaxiib shaqo ayaa ku siinaya biir. Aalkolo ma cabtid. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.colleagueparty.o1': "Dheh “maya, mahadsanid” oo weydiiso biyo.", // nieuw, nalezen
+    'c.colleagueparty.o2': "Cab, si aadan dadka uga duwanaan.", // nieuw, nalezen
+    'c.colleagueparty.o3': "Guriga u tag adigoon waxba odhan.", // nieuw, nalezen
+    'c.colleagueparty.w': "Dad badan oo halkan ah iyaguna aalkolo ma cabbaan. Maya edeb leh ayaa ku filan; sabab uma baahnid.", // nieuw, nalezen
   },
 };
 

@@ -454,6 +454,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "السؤال لماذا النظر إلى الهاتف: رسالة من المدرسة، وماذا تقول.", // nieuw, nalezen
     'c.teachertalk.a.why': "السؤال هل توجد أسئلة: نعم، كيف المساعدة في البيت.", // nieuw, nalezen
     'c.schooltimes.a.why': "طلب البدء مبكراً: ليس مؤكداً بعد، ترتيب رعاية الأطفال أولاً.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "السؤال عن العمل في يوم عطلة: نعم، لكن إجازة في اليوم التالي.", // nieuw, nalezen
+    'c.ownfeast.a.why': "السؤال لماذا لا أكل: صيام، والأكل بعد غروب الشمس.", // nieuw, nalezen
+    'c.faithwork.a.why': "طلب البدء في الواحدة: الأفضل في الواحدة والنصف، بعد المسجد.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "الدعوة إلى جلسة المشروبات: نعم، لبعض الوقت، وبدون كحول.", // nieuw, nalezen
   },
 };
 

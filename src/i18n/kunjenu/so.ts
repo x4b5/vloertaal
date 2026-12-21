@@ -237,6 +237,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "Waan u sheegi karaa dugsiga in ilmahaygu xanuunsan yahay.", // nieuw, nalezen
     'kjn.u.parent.2': "Waan weydiin karaa macallimadda sida ilmahaygu u socdo.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "Waan codsan karaa maalin fasax ah ciiddayda.", // nieuw, nalezen
+    'kjn.u.feast.2': "Waan si edeb leh u diidi karaa aalkolada.", // nieuw, nalezen
   },
 };
 export default t;

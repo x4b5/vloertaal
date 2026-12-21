@@ -453,6 +453,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "Gefragt, warum du auf dein Handy schaust: eine Nachricht von der Schule, und was darin steht.", // nieuw, nalezen
     'c.teachertalk.a.why': "Gefragt, ob du Fragen hast: ja, wie du zu Hause helfen kannst.", // nieuw, nalezen
     'c.schooltimes.a.why': "Gebeten, früh anzufangen: noch nicht sicher, zuerst die Betreuung organisieren.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "Gefragt, ob du an einem Feiertag arbeitest: ja, aber am Tag danach frei.", // nieuw, nalezen
+    'c.ownfeast.a.why': "Gefragt, warum du nicht isst: Du fastest und isst nach Sonnenuntergang.", // nieuw, nalezen
+    'c.faithwork.a.why': "Gebeten, um eins anzufangen: lieber um halb zwei, nach der Moschee.", // nieuw, nalezen
+    'c.colleagueparty.a.why': "Zum Umtrunk eingeladen: ja, kurz, und ohne Alkohol.", // nieuw, nalezen
   },
 };
 

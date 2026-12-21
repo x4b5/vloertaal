@@ -240,6 +240,9 @@ const t: CultureTranslation = {
     // "Ouder en werk" (u.parent, 21 December 2026).
     'kjn.u.parent.1': "أستطيع أن أُخبر المدرسة أن طفلي مريض.", // nieuw, nalezen
     'kjn.u.parent.2': "أستطيع أن أسأل المعلّمة كيف حال طفلي.", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'kjn.u.feast.1': "أستطيع أن أطلب يوم إجازة لعيدي.", // nieuw, nalezen
+    'kjn.u.feast.2': "أستطيع أن أقول لا للكحول بلطف.", // nieuw, nalezen
   },
 };
 

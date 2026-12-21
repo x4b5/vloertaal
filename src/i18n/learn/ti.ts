@@ -454,6 +454,11 @@ const t: CultureTranslation = {
     'c.schoolapp.a.why': "ስለምንታይ ተሌፎን ይርአ ከም ዘሎ ይሕተት፡ እዚ መልሲ ካብ ቤት ትምህርቲ መልእኽቲ ከም ዘሎን እንታይ ከም ዝብልን ይነግር።", // nieuw, nalezen
     'c.teachertalk.a.why': "ሕቶ እንተ ኣሎ ይሕተት፡ እዚ መልሲ «እወ» ይብል፡ ኣብ ገዛ ከመይ ከም ዝሕገዝ ድማ ይሓትት።", // nieuw, nalezen
     'c.schooltimes.a.why': "ኣቐዲሙ ክጅመር ይሕተት፡ እዚ መልሲ ገና ርግጸኛ ከም ዘይኮነን ቅድም ክንክን ቆልዑ ከዳሉ ከም ዘለዎን ይነግር።", // nieuw, nalezen
+    // "Feestdagen en geloof" (u.feast, 21 December 2026).
+    'c.feastdays.a.why': "ብበዓል ዶ ይስራሕ ይሕተት፡ እዚ መልሲ እወ ይብል፡ ንጽባሒቱ ግን ናጻ ከም ዝኾነ ይነግር።", // nieuw, nalezen
+    'c.ownfeast.a.why': "ስለምንታይ ከም ዘይብላዕ ይሕተት፡ እዚ መልሲ ጾም ከም ዘሎን ድሕሪ ምዕራብ ጸሓይ ከም ዝብላዕን ይነግር።", // nieuw, nalezen
+    'c.faithwork.a.why': "ሰዓት ሓደ ክጅመር ይሕተት፡ እዚ መልሲ ድሕሪ መስጊድ ብፈረቓ ከም ዝሓይሽ ይነግር።", // nieuw, nalezen
+    'c.colleagueparty.a.why': "ናብ ቦረል ይዕደም፡ እዚ መልሲ እወ ይብል፡ ንቑሩብ ግዜን ብዘይ ኣልኮልን።", // nieuw, nalezen
   },
 };
 
