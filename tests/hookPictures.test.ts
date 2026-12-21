@@ -67,7 +67,23 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.zuurstof', 'w.beoordelingsgesprek', 'w.voorgezien', 'w.referentie', 'w.contactpersoon', 'w.bijrijder', 'w.dierziekte', 'w.eetlust', 'w.lusteloos',
   // "Weer en werk" (u.weather, 19 December 2026, src/pictures/weather): feelings, states and outcomes of the
   // weather, one plain scene each next to the gloss.
-  'w.dorst', 'w.zonnesteek', 'w.vriezen', 'w.gladheid', 'w.schuilen', 'w.codeoranje', 'w.doorgaan', 'w.afgelast'];
+  'w.dorst', 'w.zonnesteek', 'w.vriezen', 'w.gladheid', 'w.schuilen', 'w.codeoranje', 'w.doorgaan', 'w.afgelast',
+  // Round 7 (the owner, 21 December 2026: "woordkaarten die wel een tekening kunnen gebruiken, ook als
+  // het niet direct van meerwaarde is maar niet tot verwarring leidt"; src/pictures/beeld2):
+  // tijd:
+  'w.zometeen', 'w.vanmiddag', 'w.vanavond', 'w.morgenvroeg', 'w.binnenkort', 'w.volgendemaand', 'w.geleden', 'w.opnieuw', 'w.alslaatste', 'w.parttime', 'w.fulltime', 'w.rustdag', 'w.seizoen', 'w.rijtijd', 'w.proeftijd', 'w.opzegtermijn',
+  // hoeveelheid en vergelijken:
+  'w.groter', 'w.kleiner', 'w.sneller', 'w.netzo', 'w.minder', 'w.hetzelfde', 'w.aantal', 'w.compleet', 'w.totaal',
+  // geld en de loonstrook:
+  'w.bedrag', 'w.minimumloon', 'w.nabetaling', 'w.tekort', 'w.eindafrekening', 'w.loonsverhoging', 'w.inkomen', 'w.kosten', 'w.reiskosten', 'w.stagevergoeding', 'w.inhouden',
+  // lenen, schulden en vaste lasten:
+  'w.lening', 'w.lenen', 'w.rente', 'w.terugbetalen', 'w.teruggave', 'w.achterafbetalen', 'w.betalingsregeling', 'w.achterstand', 'w.abonnement', 'w.vastelasten', 'w.garantie', 'w.premie',
+  // papieren en gegevens:
+  'w.werkvergunning', 'w.verklaring', 'w.beschrijving', 'w.bewijs', 'w.gegevens', 'w.klantgegevens', 'w.afkorting', 'w.pictogram', 'w.batch',
+  // controle en privacy:
+  'w.controle', 'w.controleren', 'w.toestemming', 'w.privacy', 'w.geheim', 'w.hygiene', 'w.verdacht', 'w.anoniem', 'w.opdracht',
+  // school, loopbaan en de rest:
+  'w.bbl', 'w.niveau2', 'w.doorstromen', 'w.verderkomen', 'w.herkansing', 'w.beoordeling', 'w.startkwalificatie', 'w.taalhuis', 'w.aanbod', 'w.afwijzing', 'w.samenwerking', 'w.parlement', 'w.beleefd'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {
