@@ -55,6 +55,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.money', 'r.geld'],
   ['u.lost', 'r.geld'],
   ['u.society', 'r.meedoen'],
+  // Ouder en werk (21 December 2026): children and care in the rules of time and leave.
+  ['u.parent', 'r.tijd'],
   // The sectors' own topics.
   ['u.warehouse', 'r.warehouse'],
   ['u.delivery', 'r.warehouse'],

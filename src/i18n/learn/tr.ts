@@ -448,6 +448,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Bir sefer daha yapman isteniyor: hayır, sürüş süren doldu.", // nieuw, nalezen
     'c.timeslot.a.why': "Geç kaldığın söyleniyor: özür, sebep ve bir soru.", // nieuw, nalezen
     'c.breakdown.a.why': "Nerede olduğun soruluyor: tam yer ve dörtlüler.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Nesi olduğu soruluyor: ateş var ve iyileşince arayacaksın.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Neden telefona baktığın soruluyor: okuldan bir mesaj ve ne yazdığı.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Sorun olup olmadığı soruluyor: evet, evde nasıl yardım edileceği.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Erken başlaman soruluyor: henüz belli değil, önce çocuk bakımını ayarla.", // nieuw, nalezen
   },
 };
 

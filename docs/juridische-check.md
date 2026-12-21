@@ -3308,6 +3308,46 @@ ______________________________________________________________
 
 ---
 
+### c.schooltimes — Holidays: plan them in the school holidays (nieuw, 21 december 2026)
+
+*Unit „Ouder en werk”, les „School hours and your roster” (`l.schooltimes`)*
+
+**Samenvatting (NL):** Je kind moet vanaf vijf jaar naar school. Op vakantie gaan buiten de schoolvakantie mag niet zonder toestemming van de directeur van de school, en die toestemming krijg je zelden. Plan je verlof dus in de schoolvakantie, en vraag het op tijd aan op je werk. Regel ook vroeg opvang voor of na school of op een studiedag. Situatie: een collega zegt dat je je kind gewoon een week eerder van school kunt halen, omdat de tickets dan goedkoper zijn: in de vakantie boeken, of eerst de directeur vragen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Your child must go to school from the age of five. A holiday outside the school holidays is not allowed without permission of the head of the school, and that permission is rare. So plan your leave in the school holidays, and ask for it at work in good time: many colleagues want the same weeks. Do you need care before or after school, or on a study day? Arrange it early: after-school care, a childminder or family.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** Leerplichtwet 1969: art. 2 (leerplichtig vanaf de eerste schooldag van de maand na de vijfde verjaardag), art. 11 onder f en art. 13a (vrijstelling voor vakantie buiten de schoolvakanties alleen wegens de specifieke aard van het beroep van een ouder, eenmaal per schooljaar, ten hoogste tien schooldagen, niet in de eerste twee lesweken; de directeur beslist), art. 14 (gewichtige omstandigheden: tot tien dagen de directeur, daarboven de leerplichtambtenaar) en art. 21 (de directeur meldt ongeoorloofd verzuim). België: leerplicht vanaf vijf jaar sinds 1 september 2020; vakantie is daar geen geldige reden voor afwezigheid (nakijken). Alleen de slotregel wordt Belgisch.
+
+**Zeg het zo (Nederlands):** „Ik wil mijn verlof in de schoolvakantie opnemen.” — *I want to take my leave in the school holiday.*
+
+**Situatie in de les:** Tickets to your home country are cheaper in the week before the school holiday. A colleague says: "Just take your child out of school a week early." What do you do?  
+**Goede antwoord:** Book in the holiday, or ask the head first.  
+**Uitleg na het antwoord (`c.schooltimes.w`):** Without permission, the child is absent from school, and the school must report it. Ask the head in good time, or keep the trip within the school holiday.
+
+**⚠ Getallen en termijnen:**
+- Vanaf vijf jaar naar school.
+
+**Onze eigen vraag hierbij:**
+- „That permission is rare”: is dat een eerlijke samenvatting van art. 13a (alleen bij de specifieke aard van het beroep van een ouder), of te streng voor ouders met seizoenswerk?
+- De tip noemt alleen „the head of the school”. Is het goed dat de leerplichtambtenaar (boven tien dagen) en de boete niet genoemd worden, zodat de tip eenvoudig blijft?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

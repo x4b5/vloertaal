@@ -235,6 +235,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Consigo dizer que o meu tempo de condução acabou.", // nieuw, nalezen
     'kjn.u.truck.2': "Consigo dizer onde tive uma avaria.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Consigo avisar a escola de que o meu filho está doente.", // nieuw, nalezen
+    'kjn.u.parent.2': "Consigo perguntar à professora como está o meu filho.", // nieuw, nalezen
   },
 };
 

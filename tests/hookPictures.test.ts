@@ -67,7 +67,9 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.zuurstof', 'w.beoordelingsgesprek', 'w.voorgezien', 'w.referentie', 'w.contactpersoon', 'w.bijrijder', 'w.dierziekte', 'w.eetlust', 'w.lusteloos',
   // "Weer en werk" (u.weather, 19 December 2026, src/pictures/weather): feelings, states and outcomes of the
   // weather, one plain scene each next to the gloss.
-  'w.dorst', 'w.zonnesteek', 'w.vriezen', 'w.gladheid', 'w.schuilen', 'w.codeoranje', 'w.doorgaan', 'w.afgelast'];
+  'w.dorst', 'w.zonnesteek', 'w.vriezen', 'w.gladheid', 'w.schuilen', 'w.codeoranje', 'w.doorgaan', 'w.afgelast',
+  // "Ouder en werk" (u.parent, 21 December 2026):
+  'w.besmettelijk', 'w.beterschap', 'w.studiedag', 'w.meegeven', 'w.meedoen', 'w.ontwikkeling', 'w.schooltijden', 'w.gastouder', 'w.schoolvakantie', 'w.leerplicht'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

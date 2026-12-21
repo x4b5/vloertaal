@@ -5154,6 +5154,83 @@ const truckTips: CultureTip[] = [
   ),
 ];
 
+/**
+ * The tips of "Ouder en werk" (u.parent, 21 December 2026, src/content/work.ts): tell the school
+ * before school starts, read the school app, go to the parent talk, and plan your leave in the school
+ * holidays (⚖️, compulsory school). Three are habits of school and home, no rule of the company, so
+ * no closing line (NONE); the school holidays are a rule of law (ADVICE_LINE). "From five" and "only
+ * with the head's permission" hold in Belgium too (src/content/taalBe/inventory.ts).
+ */
+const parentTips: CultureTip[] = [
+  tipFor(
+    'callschool',
+    '🤒',
+    'Your child is sick: tell the school before school starts',
+    'Is your child sick? Tell the school before school starts: call, or send a message in the school app. Say your name, the name of your child and the class, and what is wrong. Is it something contagious, like head lice? Tell the school, so that other parents can watch out too. Do you have to stay at home yourself? Then call your work as well.',
+    ['Mijn zoon is ziek. Hij komt vandaag niet.', 'My son is sick. He is not coming today.'],
+    'Your daughter has a fever. School starts at half past eight. What do you do?',
+    [
+      'Tell the school before half past eight.',
+      'Say nothing: the teacher will see she is not there.',
+      'Send her to school anyway.',
+    ],
+    'The school worries when a child is missing without a message. A short message is enough, and a sick child gets better faster at home.',
+    NONE,
+  ),
+  tipFor(
+    'schoolapp',
+    '📲',
+    'Look at the school app every day',
+    'Most schools send their news in an app: a study day, a trip, the gym day, a form to sign. Turn on the notifications and look every day, also on work days. Do you not understand a message? Ask the teacher, or ask another parent to explain it. A translation app can help too.',
+    ['Ik begrijp dit bericht niet. Kunt u het uitleggen?', 'I do not understand this message. Can you explain it?'],
+    'The school app has a long message in difficult Dutch. It may be about tomorrow. What do you do?',
+    [
+      'Ask the teacher or another parent what it means.',
+      'Leave it: it is probably not important.',
+      'Wait until your child tells you.',
+    ],
+    'A message often says what your child needs tomorrow, or when there is no school. Asking takes a minute; missing it can cost you a day off work.',
+    NONE,
+  ),
+  tipFor(
+    'teachertalk',
+    '🗣️',
+    'Go to the parent talk: the teacher wants to hear you too',
+    'Schools here want parents to take part. A few times a year the teacher asks you to come for a short talk about your child. Go, even if your Dutch is not perfect: you may bring someone you trust, or ask the school if an interpreter is possible. Is the time during your work? Ask for another time. Tell the teacher what you see at home, and ask how you can help.',
+    ['Kunnen we het gesprek op een andere tijd doen?', 'Can we have the talk at another time?'],
+    'The teacher asks you to come on Tuesday at three. You work until five. What do you do?',
+    [
+      'Ask the teacher for a time after your work.',
+      'Do not go: work comes first.',
+      'Leave work without telling your supervisor.',
+    ],
+    'Teachers often have other times too. When you ask, you can go to the talk and keep your work.',
+    NONE,
+  ),
+  // ⚖️ check: A child must go to school from the age of five ⚖️ (Leerplichtwet 1969, art. 2: from
+  // the first school day of the month after the fifth birthday). Leave outside the school holidays
+  // only with permission: of the head of the school, for at most ten school days (art. 11 sub f,
+  // 13a: the specific nature of a parent's job, once a school year, not in the first two weeks; 14:
+  // important circumstances), above ten days of the leerplichtambtenaar. The school reports
+  // unauthorised absence (art. 21). Belgium: compulsory school from five too (since 1 September 2020);
+  // a holiday is no valid reason for absence there (nakijken).
+  tipFor(
+    'schooltimes',
+    '⛱️',
+    'Holidays: plan them in the school holidays',
+    'Your child must go to school from the age of five. A holiday outside the school holidays is not allowed without permission of the head of the school, and that permission is rare. So plan your leave in the school holidays, and ask for it at work in good time: many colleagues want the same weeks. Do you need care before or after school, or on a study day? Arrange it early: after-school care, a childminder or family.',
+    ['Ik wil mijn verlof in de schoolvakantie opnemen.', 'I want to take my leave in the school holiday.'],
+    'Tickets to your home country are cheaper in the week before the school holiday. A colleague says: "Just take your child out of school a week early." What do you do?',
+    [
+      'Book in the holiday, or ask the head first.',
+      'Go a week early and say nothing.',
+      'Call your child in sick that week.',
+    ],
+    'Without permission, the child is absent from school, and the school must report it. Ask the head in good time, or keep the trip within the school holiday.',
+    ADVICE_LINE,
+  ),
+];
+
 const lessonOrder = [doUnit, toolsUnit, dataUnit, ...workUnits].flatMap((u) => u.lessons.map((l) => l.id));
 
 /**
@@ -5825,7 +5902,7 @@ const foodintakeStockTips: CultureTip[] = [
 ];
 
 /** One "Zo werkt het hier" tip per lesson of toolsUnit, dataUnit and workUnits, in course order. */
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips].sort(
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

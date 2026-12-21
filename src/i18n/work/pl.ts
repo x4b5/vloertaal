@@ -6454,6 +6454,88 @@ const t: CultureTranslation = {
     'c.breakdown.o2': "Zostań w kabinie i czekaj.", // nieuw, nalezen
     'c.breakdown.o3': "Stań obok ciężarówki i dzwoń.", // nieuw, nalezen
     'c.breakdown.w': "Samochód może uderzyć w pojazd na pasie awaryjnym. Za barierą jesteś z dala od niego.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'u.parent': "Rodzic i praca", // nieuw, nalezen
+    'l.callschool': "Twoje dziecko jest chore: powiedz szkole", // nieuw, nalezen
+    'w.juf': "nauczycielka (kobieta, w szkole podstawowej)", // nieuw, nalezen
+    'w.meester': "nauczyciel (mężczyzna, w szkole podstawowej)", // nieuw, nalezen
+    'w.thuisblijven': "zostać w domu", // nieuw, nalezen
+    'w.besmettelijk': "zaraźliwy (inni mogą się zarazić)", // nieuw, nalezen
+    'w.luizen': "wszy (małe owady we włosach)", // nieuw, nalezen
+    'w.beterschap': "szybkiego powrotu do zdrowia (mówisz to komuś, kto jest chory)", // nieuw, nalezen
+    's.callschool.1': "Dzień dobry, tu mama Sary.", // nieuw, nalezen
+    's.callschool.2': "Sara jest chora. Dziś zostaje w domu.", // nieuw, nalezen
+    's.callschool.3': "Czy można to przekazać nauczycielce?", // nieuw, nalezen
+    'c.callschool.q': "Co mu jest?", // nieuw, nalezen
+    'c.callschool.a': "Ma gorączkę. Zadzwonię, kiedy wyzdrowieje.", // nieuw, nalezen
+    'l.schoolapp': "Wiadomości ze szkoły", // nieuw, nalezen
+    'w.schoolapp': "aplikacja szkolna (szkoła wysyła w niej wiadomości)", // nieuw, nalezen
+    'w.nieuwsbrief': "newsletter (wiadomości ze szkoły)", // nieuw, nalezen
+    'w.studiedag': "dzień szkoleniowy (dzieci nie mają lekcji; nauczyciele się uczą)", // nieuw, nalezen
+    'w.schoolreisje': "wycieczka szkolna", // nieuw, nalezen
+    'w.gymspullen': "strój na WF (ubranie i buty na sport w szkole)", // nieuw, nalezen
+    'w.meegeven': "dać ze sobą (dać dziecku coś do zabrania)", // nieuw, nalezen
+    's.schoolapp.1': "W piątek jest dzień szkoleniowy. Wtedy nie ma szkoły.", // nieuw, nalezen
+    's.schoolapp.2': "We wtorek daj dziecku strój na WF.", // nieuw, nalezen
+    's.schoolapp.3': "Czytam newsletter w aplikacji szkolnej.", // nieuw, nalezen
+    'c.schoolapp.q': "Dlaczego patrzysz w telefon?", // nieuw, nalezen
+    'c.schoolapp.a': "Jest wiadomość ze szkoły. Jutro dzieci jadą na wycieczkę szkolną.", // nieuw, nalezen
+    'l.teachertalk': "Rozmowa z nauczycielem", // nieuw, nalezen
+    'w.oudergesprek': "rozmowa z rodzicami (krótkie spotkanie o twoim dziecku w szkole)", // nieuw, nalezen
+    'w.klas': "klasa (dzieci i ich sala)", // nieuw, nalezen
+    'w.huiswerk': "praca domowa", // nieuw, nalezen
+    'w.rekenen': "liczyć (matematyka w szkole)", // nieuw, nalezen
+    'w.meedoen': "brać udział, uczestniczyć", // nieuw, nalezen
+    'w.ontwikkeling': "rozwój (jak twoje dziecko rośnie i się uczy)", // nieuw, nalezen
+    's.teachertalk.1': "Jak Omarowi idzie w klasie?", // nieuw, nalezen
+    's.teachertalk.2': "Czy mogę przyprowadzić na rozmowę tłumacza?", // nieuw, nalezen
+    's.teachertalk.3': "Pracuję do piątej. Czy rozmowa może być później?", // nieuw, nalezen
+    'c.teachertalk.q': { m: "Ma pan jeszcze jakieś pytania?", f: "Ma pani jeszcze jakieś pytania?", x: "Czy są jeszcze jakieś pytania?" }, // nieuw, nalezen
+    'c.teachertalk.a': "Tak. Jak mogę pomóc w czytaniu w domu?", // nieuw, nalezen
+    'l.schooltimes': "Godziny szkoły i twój grafik", // nieuw, nalezen
+    'w.schooltijden': "godziny lekcji (kiedy szkoła się zaczyna i kończy)", // nieuw, nalezen
+    'w.bso': "świetlica, opieka pozaszkolna (dzieci idą tam po szkole)", // nieuw, nalezen
+    'w.gastouder': "opiekunka dzienna (opiekuje się dziećmi u siebie w domu)", // nieuw, nalezen
+    'w.schoolvakantie': "ferie szkolne, wakacje", // nieuw, nalezen
+    'w.leerplicht': "obowiązek szkolny (twoje dziecko musi chodzić do szkoły)", // nieuw, nalezen
+    'w.directeur': "dyrektor (szkoły)", // nieuw, nalezen
+    's.schooltimes.1': "Po szkole moja córka idzie do świetlicy.", // nieuw, nalezen
+    's.schooltimes.2': { m: "W czasie ferii szkolnych chciałbym mieć wolne.", f: "W czasie ferii szkolnych chciałabym mieć wolne.", x: "W czasie ferii szkolnych proszę o wolne." }, // nieuw, nalezen
+    's.schooltimes.3': "W środę odbieram syna o dwunastej.", // nieuw, nalezen
+    'c.schooltimes.q': "Możesz w przyszłym tygodniu zaczynać wcześnie?", // nieuw, nalezen
+    'c.schooltimes.a': "Jeszcze nie wiem. Najpierw muszę zorganizować opiekę dla dziecka.", // nieuw, nalezen
+    'c.callschool': "Twoje dziecko jest chore: powiedz szkole przed lekcjami", // nieuw, nalezen
+    'c.callschool.b': "Twoje dziecko jest chore? Powiedz szkole przed lekcjami: zadzwoń albo wyślij wiadomość w aplikacji szkolnej. Podaj swoje imię, imię dziecka i klasę, i powiedz, co mu jest. To coś zaraźliwego, na przykład wszy? Powiedz szkole, żeby inni rodzice też mogli uważać. Ty też musisz zostać w domu? Wtedy zadzwoń też do pracy.", // nieuw, nalezen
+    'c.callschool.p': "Mój syn jest chory. Dziś nie przyjdzie.", // nieuw, nalezen
+    'c.callschool.s': "Twoja córka ma gorączkę. Szkoła zaczyna się o wpół do dziewiątej. Co robisz?", // nieuw, nalezen
+    'c.callschool.o1': "Powiedz szkole przed wpół do dziewiątej.", // nieuw, nalezen
+    'c.callschool.o2': "Nic nie mów: nauczycielka zobaczy, że jej nie ma.", // nieuw, nalezen
+    'c.callschool.o3': "Mimo wszystko wyślij ją do szkoły.", // nieuw, nalezen
+    'c.callschool.w': "Szkoła się martwi, kiedy dziecka nie ma bez żadnej wiadomości. Wystarczy krótka wiadomość, a chore dziecko szybciej wyzdrowieje w domu.", // nieuw, nalezen
+    'c.schoolapp': "Codziennie zaglądaj do aplikacji szkolnej", // nieuw, nalezen
+    'c.schoolapp.b': "Większość szkół wysyła swoje wiadomości w aplikacji: dzień szkoleniowy, wycieczka, dzień WF-u, formularz do podpisania. Włącz powiadomienia i patrz codziennie, także w dni pracy. Nie rozumiesz wiadomości? Zapytaj nauczyciela albo poproś innego rodzica, żeby ci ją wyjaśnił. Aplikacja do tłumaczenia też może pomóc.", // nieuw, nalezen
+    'c.schoolapp.p': "Nie rozumiem tej wiadomości. Czy można mi to wyjaśnić?", // nieuw, nalezen
+    'c.schoolapp.s': "W aplikacji szkolnej jest długa wiadomość w trudnym niderlandzkim. Może dotyczyć jutra. Co robisz?", // nieuw, nalezen
+    'c.schoolapp.o1': "Zapytaj nauczyciela albo innego rodzica, co to znaczy.", // nieuw, nalezen
+    'c.schoolapp.o2': "Zostaw to: to pewnie nic ważnego.", // nieuw, nalezen
+    'c.schoolapp.o3': "Poczekaj, aż dziecko ci powie.", // nieuw, nalezen
+    'c.schoolapp.w': "Wiadomość często mówi, czego twoje dziecko potrzebuje jutro albo kiedy nie ma szkoły. Pytanie zajmuje minutę; przegapiona wiadomość może cię kosztować dzień wolny w pracy.", // nieuw, nalezen
+    'c.teachertalk': "Idź na rozmowę z rodzicami: nauczyciel też chce cię usłyszeć", // nieuw, nalezen
+    'c.teachertalk.b': "Szkoły tutaj chcą, żeby rodzice brali udział. Kilka razy w roku nauczyciel zaprasza cię na krótką rozmowę o twoim dziecku. Idź, nawet jeśli twój niderlandzki nie jest idealny: możesz przyprowadzić kogoś, komu ufasz, albo zapytać szkołę, czy może być tłumacz. Termin jest w czasie twojej pracy? Poproś o inny termin. Powiedz nauczycielowi, co widzisz w domu, i zapytaj, jak możesz pomóc.", // nieuw, nalezen
+    'c.teachertalk.p': "Czy możemy przełożyć rozmowę na inny termin?", // nieuw, nalezen
+    'c.teachertalk.s': "Nauczycielka zaprasza cię na rozmowę we wtorek o trzeciej. Pracujesz do piątej. Co robisz?", // nieuw, nalezen
+    'c.teachertalk.o1': "Poproś nauczycielkę o termin po twojej pracy.", // nieuw, nalezen
+    'c.teachertalk.o2': "Nie idź: praca jest najważniejsza.", // nieuw, nalezen
+    'c.teachertalk.o3': "Wyjdź z pracy, nic nie mówiąc przełożonemu.", // nieuw, nalezen
+    'c.teachertalk.w': "Nauczyciele często mają też inne terminy. Kiedy zapytasz, możesz iść na rozmowę i zachować pracę.", // nieuw, nalezen
+    'c.schooltimes': "Urlop: planuj go w czasie ferii szkolnych", // nieuw, nalezen
+    'c.schooltimes.b': "Twoje dziecko musi chodzić do szkoły od ukończenia pięciu lat. Wyjazd na urlop poza feriami szkolnymi jest niedozwolony bez zgody dyrektora szkoły, a taką zgodę dostaje się rzadko. Dlatego planuj urlop w czasie ferii szkolnych i poproś o niego w pracy na czas: wielu kolegów chce tych samych tygodni. Potrzebujesz opieki przed szkołą albo po szkole, albo w dzień szkoleniowy? Zorganizuj ją wcześnie: świetlica, opiekunka dzienna albo rodzina. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.schooltimes.p': "Chcę wziąć urlop w czasie ferii szkolnych.", // nieuw, nalezen
+    'c.schooltimes.s': "Bilety do twojego kraju są tańsze w tygodniu przed feriami szkolnymi. Kolega mówi: „Po prostu zabierz dziecko ze szkoły tydzień wcześniej”. Co robisz?", // nieuw, nalezen
+    'c.schooltimes.o1': "Zarezerwuj w czasie ferii albo najpierw zapytaj dyrektora.", // nieuw, nalezen
+    'c.schooltimes.o2': "Jedź tydzień wcześniej i nic nie mów.", // nieuw, nalezen
+    'c.schooltimes.o3': "Zgłoś w szkole, że dziecko jest chore w tym tygodniu.", // nieuw, nalezen
+    'c.schooltimes.w': "Bez zgody dziecko jest nieobecne w szkole, a szkoła musi to zgłosić. Zapytaj dyrektora na czas albo zaplanuj wyjazd w czasie ferii szkolnych.", // nieuw, nalezen
   },
 };
 

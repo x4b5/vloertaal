@@ -106,6 +106,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.field': ['u.kas', 'u.weather'],
   // Op de vrachtwagen (19 December 2026): the warehouse (loading and unloading) and transport (the road).
   'u.truck': ['u.warehouse', 'u.delivery'],
+  // Ouder en werk (21 December 2026): leave for a sick child, and school in "Meedoen".
+  'u.parent': ['u.leave', 'u.society'],
   // The new sectors Groen and Facilitair (23 November 2026): each other's unit and safety (Groen:
   // working outside, the weather); the facility units with the cleaning work in the same building.
   'u.mowing': ['u.planting', 'u.safety'],
@@ -191,6 +193,8 @@ const relatedWords: Record<string, string[]> = {
   'u.field': ['w.tak', 'w.laarzen'],
   // Op de vrachtwagen (19 December 2026): the waybill and the traffic jam (in its sentences and chats).
   'u.truck': ['w.vrachtbrief', 'w.file'],
+  // Ouder en werk (21 December 2026): the fever and the interpreter (in its chat and sentences).
+  'u.parent': ['w.koorts', 'w.tolk'],
   // Groen: the motor and filling up (Maaien en snoeien), the vest and the municipality (Planten,
   // onkruid en de straat). Facilitair: the parcel and the coffee; the fault and the hand truck.
   'u.mowing': ['w.motor', 'w.tanken'],

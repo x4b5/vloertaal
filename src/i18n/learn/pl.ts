@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Prośba o jeszcze jeden kurs: nie, twój czas jazdy się kończy.", // nieuw, nalezen
     'c.timeslot.a.why': "Informacja, że się spóźniasz: przeprosiny, powód i pytanie.", // nieuw, nalezen
     'c.breakdown.a.why': "Pytanie, gdzie jesteś: dokładne miejsce i światła.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Pytanie, co mu jest: gorączka, i zadzwonisz, kiedy wyzdrowieje.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Pytanie, dlaczego patrzysz w telefon: wiadomość ze szkoły i co w niej jest.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Pytanie, czy masz pytania: tak, jak pomóc w domu.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Prośba, żeby zacząć wcześnie: jeszcze nie wiesz, najpierw opieka dla dziecka.", // nieuw, nalezen
   },
 };
 

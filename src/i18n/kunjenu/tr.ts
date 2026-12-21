@@ -235,6 +235,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Sürüş süremin dolduğunu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.truck.2': "Aracımın nerede arızalandığını söyleyebilirim.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Okula çocuğumun hasta olduğunu bildirebilirim.", // nieuw, nalezen
+    'kjn.u.parent.2': "Öğretmene çocuğumun nasıl olduğunu sorabilirim.", // nieuw, nalezen
   },
 };
 

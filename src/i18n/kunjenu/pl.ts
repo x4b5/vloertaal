@@ -237,6 +237,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Umiem powiedzieć, że skończył mi się czas jazdy.", // nieuw, nalezen
     'kjn.u.truck.2': "Umiem powiedzieć, gdzie mam awarię.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Umiem powiedzieć szkole, że moje dziecko jest chore.", // nieuw, nalezen
+    'kjn.u.parent.2': "Umiem zapytać nauczycielkę, jak idzie mojemu dziecku.", // nieuw, nalezen
   },
 };
 

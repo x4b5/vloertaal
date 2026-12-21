@@ -448,6 +448,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "می‌خواهند یک سفر دیگر هم بروید: نی، وقت دریوری شما تمام است.", // nieuw, nalezen
     'c.timeslot.a.why': "می‌گویند ناوقت آمده‌اید: ببخشید، دلیل، و یک سوال.", // nieuw, nalezen
     'c.breakdown.a.why': "می‌پرسند کجا هستید: جای دقیق، و چراغ‌ها.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "می‌پرسند چه مشکلی دارد: تب، و وقتی جور شد زنگ می‌زنید.", // nieuw, nalezen
+    'c.schoolapp.a.why': "می‌پرسند چرا به تیلفون نگاه می‌کنید: پیامی از مکتب، و اینکه چه می‌گوید.", // nieuw, nalezen
+    'c.teachertalk.a.why': "می‌پرسند سوالی دارید: بلی، چطور در خانه کمک کنید.", // nieuw, nalezen
+    'c.schooltimes.a.why': "می‌خواهند وقت‌تر شروع کنید: هنوز معلوم نیست، اول نگهداری اطفال.", // nieuw, nalezen
   },
 };
 

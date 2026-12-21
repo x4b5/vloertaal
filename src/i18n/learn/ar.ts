@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "طلب رحلة أخرى: لا، وقت القيادة انتهى.", // nieuw, nalezen
     'c.timeslot.a.why': "الإخبار بالتأخير: اعتذار، والسبب، وسؤال.", // nieuw, nalezen
     'c.breakdown.a.why': "السؤال أين المكان: المكان بالضبط، والأضواء.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "السؤال ماذا عنده: حرارة، والاتصال عندما يتحسّن.", // nieuw, nalezen
+    'c.schoolapp.a.why': "السؤال لماذا النظر إلى الهاتف: رسالة من المدرسة، وماذا تقول.", // nieuw, nalezen
+    'c.teachertalk.a.why': "السؤال هل توجد أسئلة: نعم، كيف المساعدة في البيت.", // nieuw, nalezen
+    'c.schooltimes.a.why': "طلب البدء مبكراً: ليس مؤكداً بعد، ترتيب رعاية الأطفال أولاً.", // nieuw, nalezen
   },
 };
 

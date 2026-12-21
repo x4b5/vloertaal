@@ -80,7 +80,8 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   },
   'theme.life': {
     // With the regions' units (src/content/regio): only in the path of a learner of that region.
-    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'rg.zl.u'],
+    // "Ouder en werk" (u.parent, 21 December 2026): after "Meedoen" (school, sports, volunteering).
+    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'u.parent', 'rg.zl.u'],
     regels: ['r.geld', 'r.digitaal', 'r.meedoen', 'rg.zl.r'],
   },
   'theme.sector': {

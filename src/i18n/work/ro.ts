@@ -6453,6 +6453,88 @@ const t: CultureTranslation = {
     'c.breakdown.o2': "Rămâi în cabină și aștepți.", // nieuw, nalezen
     'c.breakdown.o3': "Stai lângă camion și dai telefon.", // nieuw, nalezen
     'c.breakdown.w': "O mașină poate lovi un vehicul de pe banda de urgență. În spatele parapetului nu mai ești în calea ei.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'u.parent': "Părinte și muncă", // nieuw, nalezen
+    'l.callschool': "Copilul tău e bolnav: anunță școala", // nieuw, nalezen
+    'w.juf': "învățătoarea (o femeie, la școala primară)", // nieuw, nalezen
+    'w.meester': "învățătorul (un bărbat, la școala primară)", // nieuw, nalezen
+    'w.thuisblijven': "a sta acasă", // nieuw, nalezen
+    'w.besmettelijk': "contagios (și alții se pot îmbolnăvi)", // nieuw, nalezen
+    'w.luizen': "păduchii (insecte foarte mici în păr)", // nieuw, nalezen
+    'w.beterschap': "însănătoșire grabnică (îi spui asta cuiva care e bolnav)", // nieuw, nalezen
+    's.callschool.1': "Bună dimineața, sunt mama Sarei.", // nieuw, nalezen
+    's.callschool.2': "Sara e bolnavă. Azi rămâne acasă.", // nieuw, nalezen
+    's.callschool.3': "Puteți să-i transmiteți învățătoarei?", // nieuw, nalezen
+    'c.callschool.q': "Ce are?", // nieuw, nalezen
+    'c.callschool.a': "Are febră. Sun când se face bine.", // nieuw, nalezen
+    'l.schoolapp': "Mesaje de la școală", // nieuw, nalezen
+    'w.schoolapp': "aplicația școlii (școala trimite mesaje în ea)", // nieuw, nalezen
+    'w.nieuwsbrief': "buletinul informativ (știri de la școală)", // nieuw, nalezen
+    'w.studiedag': "ziua de studiu (copiii nu au școală; învățătorii învață)", // nieuw, nalezen
+    'w.schoolreisje': "excursia școlară", // nieuw, nalezen
+    'w.gymspullen': "echipamentul de sport (haine și pantofi pentru sport la școală)", // nieuw, nalezen
+    'w.meegeven': "a-i da (copilului) ceva să ia cu el", // nieuw, nalezen
+    's.schoolapp.1': "Vineri e zi de studiu. Atunci nu e școală.", // nieuw, nalezen
+    's.schoolapp.2': "Marți dă-i copilului echipamentul de sport.", // nieuw, nalezen
+    's.schoolapp.3': "Citesc buletinul informativ în aplicația școlii.", // nieuw, nalezen
+    'c.schoolapp.q': "De ce te uiți pe telefon?", // nieuw, nalezen
+    'c.schoolapp.a': "E un mesaj de la școală. Mâine copiii merg în excursie cu școala.", // nieuw, nalezen
+    'l.teachertalk': "O discuție cu învățătoarea", // nieuw, nalezen
+    'w.oudergesprek': "discuția cu părinții (o întâlnire scurtă despre copilul tău la școală)", // nieuw, nalezen
+    'w.klas': "clasa (copiii și sala lor)", // nieuw, nalezen
+    'w.huiswerk': "temele", // nieuw, nalezen
+    'w.rekenen': "a face socoteli (matematica la școală)", // nieuw, nalezen
+    'w.meedoen': "a participa, a lua parte", // nieuw, nalezen
+    'w.ontwikkeling': "dezvoltarea (cum crește și învață copilul tău)", // nieuw, nalezen
+    's.teachertalk.1': "Cum se descurcă Omar în clasă?", // nieuw, nalezen
+    's.teachertalk.2': "Pot să aduc un interpret la discuție?", // nieuw, nalezen
+    's.teachertalk.3': "Lucrez până la cinci. Discuția poate fi după aceea?", // nieuw, nalezen
+    'c.teachertalk.q': "Aveți întrebări?", // nieuw, nalezen
+    'c.teachertalk.a': "Da. Cum pot să ajut acasă la citit?", // nieuw, nalezen
+    'l.schooltimes': "Orele de școală și programul tău", // nieuw, nalezen
+    'w.schooltijden': "orele de școală (când începe și când se termină școala)", // nieuw, nalezen
+    'w.bso': "after-school-ul (copiii merg acolo după școală)", // nieuw, nalezen
+    'w.gastouder': "îngrijitorul de copii (are grijă de copii în propria casă)", // nieuw, nalezen
+    'w.schoolvakantie': "vacanța școlară", // nieuw, nalezen
+    'w.leerplicht': "învățământul obligatoriu (copilul tău trebuie să meargă la școală)", // nieuw, nalezen
+    'w.directeur': "directorul (școlii)", // nieuw, nalezen
+    's.schooltimes.1': "După școală, fiica mea merge la after-school.", // nieuw, nalezen
+    's.schooltimes.2': "În vacanța școlară aș vrea să am liber.", // nieuw, nalezen
+    's.schooltimes.3': "Miercuri îmi iau fiul la douăsprezece.", // nieuw, nalezen
+    'c.schooltimes.q': "Poți să începi devreme săptămâna viitoare?", // nieuw, nalezen
+    'c.schooltimes.a': "Încă nu știu. Întâi trebuie să organizez îngrijirea copilului.", // nieuw, nalezen
+    'c.callschool': "Copilul tău e bolnav: anunță școala înainte să înceapă orele", // nieuw, nalezen
+    'c.callschool.b': "Copilul tău e bolnav? Anunță școala înainte să înceapă orele: sună sau trimite un mesaj în aplicația școlii. Spune-ți numele, numele copilului și clasa, și ce are. E ceva contagios, cum sunt păduchii? Spune-i școlii, ca să fie atenți și ceilalți părinți. Trebuie să rămâi și tu acasă? Atunci anunță și la serviciu.", // nieuw, nalezen
+    'c.callschool.p': "Fiul meu e bolnav. Azi nu vine.", // nieuw, nalezen
+    'c.callschool.s': "Fiica ta are febră. Școala începe la opt și jumătate. Ce faci?", // nieuw, nalezen
+    'c.callschool.o1': "Anunți școala înainte de opt și jumătate.", // nieuw, nalezen
+    'c.callschool.o2': "Nu spui nimic: învățătoarea o să vadă că nu e acolo.", // nieuw, nalezen
+    'c.callschool.o3': "O trimiți oricum la școală.", // nieuw, nalezen
+    'c.callschool.w': "Școala se îngrijorează când un copil lipsește fără niciun mesaj. Un mesaj scurt e de ajuns, iar un copil bolnav se face bine mai repede acasă.", // nieuw, nalezen
+    'c.schoolapp': "Uită-te în aplicația școlii în fiecare zi", // nieuw, nalezen
+    'c.schoolapp.b': "Majoritatea școlilor își trimit noutățile într-o aplicație: o zi de studiu, o excursie, ziua de sport, un formular de semnat. Activează notificările și uită-te în fiecare zi, și în zilele de lucru. Nu înțelegi un mesaj? Întreab-o pe învățătoare sau roagă alt părinte să ți-l explice. Te poate ajuta și o aplicație de traducere.", // nieuw, nalezen
+    'c.schoolapp.p': "Nu înțeleg mesajul acesta. Mi-l puteți explica?", // nieuw, nalezen
+    'c.schoolapp.s': "În aplicația școlii e un mesaj lung, într-o olandeză grea. Poate fi despre ziua de mâine. Ce faci?", // nieuw, nalezen
+    'c.schoolapp.o1': "O întrebi pe învățătoare sau pe alt părinte ce înseamnă.", // nieuw, nalezen
+    'c.schoolapp.o2': "Îl lași: probabil nu e important.", // nieuw, nalezen
+    'c.schoolapp.o3': "Aștepți până îți spune copilul.", // nieuw, nalezen
+    'c.schoolapp.w': "Un mesaj spune des ce îi trebuie copilului tău mâine sau când nu e școală. O întrebare durează un minut; dacă îl ratezi, te poate costa o zi liberă de la muncă.", // nieuw, nalezen
+    'c.teachertalk': "Mergi la discuția cu părinții: și învățătoarea vrea să te audă", // nieuw, nalezen
+    'c.teachertalk.b': "Școlile de aici vor ca părinții să participe. De câteva ori pe an, învățătoarea te cheamă la o discuție scurtă despre copilul tău. Mergi, chiar dacă olandeza ta nu e perfectă: poți lua cu tine pe cineva în care ai încredere sau poți întreba școala dacă se poate un interpret. Ora e în timpul programului tău de lucru? Cere altă oră. Spune-i învățătoarei ce vezi acasă și întreab-o cum poți ajuta.", // nieuw, nalezen
+    'c.teachertalk.p': "Putem face discuția la altă oră?", // nieuw, nalezen
+    'c.teachertalk.s': "Învățătoarea te roagă să vii marți la trei. Tu lucrezi până la cinci. Ce faci?", // nieuw, nalezen
+    'c.teachertalk.o1': "Îi ceri învățătoarei o oră după program.", // nieuw, nalezen
+    'c.teachertalk.o2': "Nu te duci: munca e pe primul loc.", // nieuw, nalezen
+    'c.teachertalk.o3': "Pleci de la muncă fără să-i spui șefului.", // nieuw, nalezen
+    'c.teachertalk.w': "Învățătorii au des și alte ore posibile. Dacă întrebi, poți merge la discuție și îți păstrezi și munca.", // nieuw, nalezen
+    'c.schooltimes': "Concediul: planifică-l în vacanțele școlare", // nieuw, nalezen
+    'c.schooltimes.b': "Copilul tău trebuie să meargă la școală de la cinci ani. Un concediu în afara vacanțelor școlare nu e permis fără acordul directorului școlii, iar acest acord se dă rar. Așa că planifică-ți concediul în vacanțele școlare și cere-l la timp la muncă: mulți colegi vor aceleași săptămâni. Ai nevoie de cineva pentru copil înainte sau după școală, sau într-o zi de studiu? Organizează din timp: after-school, un îngrijitor de copii sau familia. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.schooltimes.p': "Vreau să-mi iau concediul în vacanța școlară.", // nieuw, nalezen
+    'c.schooltimes.s': "Biletele spre țara ta sunt mai ieftine în săptămâna dinaintea vacanței școlare. Un coleg spune: „Scoate-ți pur și simplu copilul de la școală cu o săptămână mai devreme.” Ce faci?", // nieuw, nalezen
+    'c.schooltimes.o1': "Rezervi în vacanță sau îl întrebi întâi pe director.", // nieuw, nalezen
+    'c.schooltimes.o2': "Pleci cu o săptămână mai devreme și nu spui nimic.", // nieuw, nalezen
+    'c.schooltimes.o3': "Îți anunți copilul bolnav în săptămâna aceea.", // nieuw, nalezen
+    'c.schooltimes.w': "Fără acord, copilul lipsește nemotivat de la școală, iar școala trebuie să raporteze asta. Întreabă-l pe director din timp sau fă călătoria în vacanța școlară.", // nieuw, nalezen
   },
 };
 

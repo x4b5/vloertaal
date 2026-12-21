@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Ți se cere încă o cursă: nu, timpul tău de conducere s-a terminat.", // nieuw, nalezen
     'c.timeslot.a.why': "Ți se spune că ai întârziat: scuze, motivul și o întrebare.", // nieuw, nalezen
     'c.breakdown.a.why': "Te întreabă unde ești: locul exact și luminile.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Te întreabă ce are: febră, și suni când se face bine.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Te întreabă de ce te uiți pe telefon: un mesaj de la școală, și ce scrie în el.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Te întreabă dacă ai întrebări: da, cum poți ajuta acasă.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Ți se cere să începi devreme: încă nu știi, întâi organizezi îngrijirea copilului.", // nieuw, nalezen
   },
 };
 

@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-21',
+    items: [
+      'Nieuw onderwerp: "Ouder en werk". Vier lessen voor werkende ouders: je kind ziek melden bij school, berichten in de schoolapp, een gesprek met de juf of meester, en schooltijden, opvang en vakanties naast je rooster. Je vindt het bij Leven in Nederland.',
+    ],
+  },
+  {
     date: '2026-12-19',
     items: [
       'Nieuw onderwerp: "Weer en werk". Vier lessen over hitte, kou en ijs, onweer en storm, en code oranje. Je leert zeggen dat je je niet goed voelt door de hitte, en vragen of het werk doorgaat bij slecht weer. Je vindt het bij Veilig werken.',

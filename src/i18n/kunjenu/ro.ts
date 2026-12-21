@@ -237,6 +237,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Pot să spun că mi s-a terminat timpul de conducere.", // nieuw, nalezen
     'kjn.u.truck.2': "Pot să spun unde am rămas în pană.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Pot să anunț școala că copilul meu e bolnav.", // nieuw, nalezen
+    'kjn.u.parent.2': "Pot s-o întreb pe învățătoare cum se descurcă copilul meu.", // nieuw, nalezen
   },
 };
 

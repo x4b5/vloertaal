@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Искат още един курс: не, времето ти за каране свърши.", // nieuw, nalezen
     'c.timeslot.a.why': "Казват ти, че закъсняваш: извинение, причината и въпрос.", // nieuw, nalezen
     'c.breakdown.a.why': "Питат къде си: точното място и светлините.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Питат какво му е: температура, и ще се обадиш, когато оздравее.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Питат защо гледаш телефона: съобщение от училището и какво пише в него.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Питат дали имаш въпроси: да, как да помагаш вкъщи.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Молят те да започнеш рано: още не знаеш, първо грижата за детето.", // nieuw, nalezen
   },
 };
 

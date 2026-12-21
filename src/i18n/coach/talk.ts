@@ -455,4 +455,9 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.drivetimes.a.why': 'Gevraagd om nog een rit te doen: nee, je rijtijd is op.',
   'c.timeslot.a.why': 'Te horen gekregen dat je te laat bent: sorry, de reden, en een vraag.',
   'c.breakdown.a.why': 'Gevraagd waar je staat: de precieze plek, en de lichten.',
+  // "Ouder en werk" (u.parent, 21 December 2026). New, to be read through.
+  'c.callschool.a.why': 'Gevraagd wat hij heeft: koorts, en je belt als hij beter is.',
+  'c.schoolapp.a.why': 'Gevraagd waarom je op je telefoon kijkt: een bericht van school, en wat erin staat.',
+  'c.teachertalk.a.why': 'Gevraagd of je nog vragen hebt: ja, hoe je thuis kunt helpen.',
+  'c.schooltimes.a.why': 'Gevraagd om vroeg te beginnen: nog niet zeker, eerst opvang regelen.',
 };

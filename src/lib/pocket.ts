@@ -54,6 +54,8 @@ export const pocketPicks: Record<string, string[]> = {
   'u.recreation': ['s.lostchild.1', 's.themepark.2', 's.festival.3', 's.campsite.3', 's.lostchild.3'],
   // Weer en werk (19 December 2026): the heat and ice tips' lines are too long for the card; one line
   // of each lesson, and the lightning that stops the work.
+  // Ouder en werk (21 December 2026): the call to school, the talk and the holiday.
+  'u.parent': ['c.callschool.p', 's.callschool.2', 's.callschool.3', 'c.teachertalk.p', 's.schooltimes.2'],
   'u.weather': ['c.windrain.p', 'c.weatheralert.p', 's.heatwork.2', 's.coldwork.2', 's.windrain.3'],
 };
 

@@ -237,6 +237,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Мога да кажа, че времето ми за каране свърши.", // nieuw, nalezen
     'kjn.u.truck.2': "Мога да кажа къде се е повредил камионът ми.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Мога да съобщя на училището, че детето ми е болно.", // nieuw, nalezen
+    'kjn.u.parent.2': "Мога да попитам учителката как се справя детето ми.", // nieuw, nalezen
   },
 };
 

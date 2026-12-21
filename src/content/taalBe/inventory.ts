@@ -434,6 +434,16 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.fieldbody': L('A', 'A', 'nakijken: de kniebeschermers, de blaar, afwisselen'),
     'l.season': L('A', 'B', 'stukloon en minimumloon → het barema van PC 145, en seizoenswerk als gelegenheidsarbeid; nakijken: het busje, de huisvesting'),
   } },
+  // Ouder en werk (21 December 2026): school and home, the same words in Flanders (de juf, de meester,
+  // de studiedag); the school holidays tip (⚖️): compulsory school from five is the same in Flanders
+  // (since 1 September 2020), and a holiday is no valid reason for absence there; only the closing line
+  // changes. Flemish words to check.
+  'u.parent': { kind: 'A', lessons: {
+    'l.callschool': L('A', 'A', 'nakijken: thuisblijven, de luizen, beterschap; "de klas" van je kind ("de klasgroep")'),
+    'l.schoolapp': L('A', 'A', 'nakijken: de schoolapp (vaak "Smartschool"), de nieuwsbrief, de studiedag ("de pedagogische studiedag"), het schoolreisje ("de schooluitstap"), de gymspullen ("de turnzak")'),
+    'l.teachertalk': L('A', 'A', 'nakijken: het oudergesprek ("het oudercontact"), rekenen ("wiskunde")'),
+    'l.schooltimes': L('A', 'A', 'leerplicht vanaf vijf jaar ook in Vlaanderen; vakantie buiten de schoolvakanties is daar geen geldige afwezigheid (nakijken); alleen de slotregel; nakijken: de bso ("de naschoolse opvang"), de gastouder ("de onthaalouder"), de directeur'),
+  } },
   // Op de vrachtwagen (19 December 2026, the fourth own unit of Logistiek): the driving and rest
   // times, the tachograph and the driver card are EU rules (Regulations 561/2006 and 165/2014), the
   // same in Belgium; the other tips name no rule, right or amount. Flemish words to check.
