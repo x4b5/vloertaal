@@ -444,6 +444,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Waxa lagu weydiiyay inaad wado safar kale: maya, waqtiga wadiddaadu wuu dhammaaday.", // nieuw, nalezen
     'c.timeslot.a.why': "Waxa laguu sheegay inaad daahday: raalli-gelin, sababta, iyo su'aal.", // nieuw, nalezen
     'c.breakdown.a.why': "Waxa lagu weydiiyay meesha aad joogto: meesha saxda ah, iyo nalalka.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Waxaa la weydiiyay waxa uu qabo: qandho, waadna soo wici doontaa marka uu bogsado.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Waxaa la weydiiyay sababta aad taleefanka u eegayso: fariin dugsiga ka timid, iyo waxa ay sheegayso.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Waxaa la weydiiyay inaad su'aalo qabto: haa, sida guriga looga caawin karo.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Waxaa la weydiiyay inaad goor hore bilowdo: weli lama hubo, marka hore daryeel carruureed diyaari.", // nieuw, nalezen
   },
 };
 export default t;

@@ -487,4 +487,10 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.timeslot", title: "At the distribution centre" },
       { id: "l.breakdown", title: "A breakdown on the road" },
   ] },
+  { id: "u.parent", title: "Parent and work", titleNl: "Ouder en werk", emoji: "🎒", color: "#b5651d", lessons: [
+      { id: "l.callschool", title: "Your child is sick: tell the school" },
+      { id: "l.schoolapp", title: "Messages from school" },
+      { id: "l.teachertalk", title: "A talk with the teacher" },
+      { id: "l.schooltimes", title: "School hours and your roster" },
+  ] },
 ];

@@ -237,6 +237,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "أستطيع أن أقول إن وقت قيادتي انتهى.", // nieuw, nalezen
     'kjn.u.truck.2': "أستطيع أن أقول أين توقّفت بسبب عطل.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "أستطيع أن أُخبر المدرسة أن طفلي مريض.", // nieuw, nalezen
+    'kjn.u.parent.2': "أستطيع أن أسأل المعلّمة كيف حال طفلي.", // nieuw, nalezen
   },
 };
 

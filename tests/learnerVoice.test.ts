@@ -354,6 +354,10 @@ const PENDING_RECORDING = new Set<string>([
   'Nee, mijn rijtijd is bijna op. Ik moet nu rusten.',
   'Sorry, ik stond in de file. Kan ik nog lossen?',
   'Op de vluchtstrook, vlak na de afrit. De alarmlichten staan aan.',
+  'Hij heeft koorts. Ik bel als hij weer beter is.',  // "Ouder en werk" (u.parent, 21 December 2026):
+  'Er is een bericht van school. Morgen gaan de kinderen op schoolreisje.',
+  'Ja. Hoe kan ik thuis helpen met lezen?',
+  'Dat weet ik nog niet. Ik moet eerst opvang regelen.',
 ]);
 
 

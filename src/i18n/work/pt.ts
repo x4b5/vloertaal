@@ -6452,6 +6452,88 @@ const t: CultureTranslation = {
     'c.breakdown.o2': "Ficas na cabine e esperas.", // nieuw, nalezen
     'c.breakdown.o3': "Ficas ao lado do camião e telefonas.", // nieuw, nalezen
     'c.breakdown.w': "Um carro pode bater num veículo na berma. Atrás do rail de proteção estás fora do caminho.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'u.parent': "Pais e trabalho", // nieuw, nalezen
+    'l.callschool': "O teu filho está doente: avisa a escola", // nieuw, nalezen
+    'w.juf': "a professora (uma mulher, na escola primária)", // nieuw, nalezen
+    'w.meester': "o professor (um homem, na escola primária)", // nieuw, nalezen
+    'w.thuisblijven': "ficar em casa", // nieuw, nalezen
+    'w.besmettelijk': "contagioso (os outros também podem apanhar)", // nieuw, nalezen
+    'w.luizen': "os piolhos (insetos muito pequenos no cabelo)", // nieuw, nalezen
+    'w.beterschap': "as melhoras (dizes isto a alguém que está doente)", // nieuw, nalezen
+    's.callschool.1': "Bom dia, fala a mãe da Sara.", // nieuw, nalezen
+    's.callschool.2': "A Sara está doente. Hoje fica em casa.", // nieuw, nalezen
+    's.callschool.3': "Pode passar a mensagem à professora?", // nieuw, nalezen
+    'c.callschool.q': "O que é que ele tem?", // nieuw, nalezen
+    'c.callschool.a': "Tem febre. Ligo quando ele estiver melhor.", // nieuw, nalezen
+    'l.schoolapp': "Mensagens da escola", // nieuw, nalezen
+    'w.schoolapp': "a aplicação da escola (a escola envia mensagens nela)", // nieuw, nalezen
+    'w.nieuwsbrief': "o boletim informativo (notícias da escola)", // nieuw, nalezen
+    'w.studiedag': "o dia de formação (não há escola para as crianças; os professores aprendem)", // nieuw, nalezen
+    'w.schoolreisje': "o passeio escolar", // nieuw, nalezen
+    'w.gymspullen': "o equipamento de ginástica (roupa e sapatilhas para o desporto na escola)", // nieuw, nalezen
+    'w.meegeven': "dar (ao teu filho) uma coisa para levar", // nieuw, nalezen
+    's.schoolapp.1': "Na sexta-feira há um dia de formação. Nesse dia não há escola.", // nieuw, nalezen
+    's.schoolapp.2': "Na terça-feira, dá ao teu filho o equipamento de ginástica.", // nieuw, nalezen
+    's.schoolapp.3': "Leio o boletim informativo na aplicação da escola.", // nieuw, nalezen
+    'c.schoolapp.q': "Porque é que estás a olhar para o telemóvel?", // nieuw, nalezen
+    'c.schoolapp.a': "Há uma mensagem da escola. Amanhã as crianças vão ao passeio escolar.", // nieuw, nalezen
+    'l.teachertalk': "Uma conversa com a professora", // nieuw, nalezen
+    'w.oudergesprek': "a reunião individual (um encontro curto sobre o teu filho na escola)", // nieuw, nalezen
+    'w.klas': "a turma (as crianças e a sala delas)", // nieuw, nalezen
+    'w.huiswerk': "os trabalhos de casa", // nieuw, nalezen
+    'w.rekenen': "fazer contas (matemática na escola)", // nieuw, nalezen
+    'w.meedoen': "participar, fazer parte", // nieuw, nalezen
+    'w.ontwikkeling': "o desenvolvimento (como o teu filho cresce e aprende)", // nieuw, nalezen
+    's.teachertalk.1': "Como é que o Omar está na turma?", // nieuw, nalezen
+    's.teachertalk.2': "Posso levar um intérprete à reunião?", // nieuw, nalezen
+    's.teachertalk.3': "Trabalho até às cinco. A reunião pode ser depois disso?", // nieuw, nalezen
+    'c.teachertalk.q': "Tem alguma pergunta?", // nieuw, nalezen
+    'c.teachertalk.a': "Sim. Como posso ajudar com a leitura em casa?", // nieuw, nalezen
+    'l.schooltimes': "O horário da escola e o teu horário de trabalho", // nieuw, nalezen
+    'w.schooltijden': "o horário da escola (quando a escola começa e acaba)", // nieuw, nalezen
+    'w.bso': "o ATL (as crianças vão para lá depois da escola)", // nieuw, nalezen
+    'w.gastouder': "a ama (cuida de crianças na própria casa)", // nieuw, nalezen
+    'w.schoolvakantie': "as férias escolares", // nieuw, nalezen
+    'w.leerplicht': "a escolaridade obrigatória (o teu filho tem de ir à escola)", // nieuw, nalezen
+    'w.directeur': "o diretor (da escola)", // nieuw, nalezen
+    's.schooltimes.1': "Depois da escola, a minha filha vai para o ATL.", // nieuw, nalezen
+    's.schooltimes.2': "Nas férias escolares gostava de estar de folga.", // nieuw, nalezen
+    's.schooltimes.3': "À quarta-feira vou buscar o meu filho ao meio-dia.", // nieuw, nalezen
+    'c.schooltimes.q': "Podes começar cedo na próxima semana?", // nieuw, nalezen
+    'c.schooltimes.a': "Ainda não sei. Primeiro tenho de organizar quem cuida das crianças.", // nieuw, nalezen
+    'c.callschool': "O teu filho está doente: avisa a escola antes de as aulas começarem", // nieuw, nalezen
+    'c.callschool.b': "O teu filho está doente? Avisa a escola antes de as aulas começarem: liga, ou envia uma mensagem na aplicação da escola. Diz o teu nome, o nome do teu filho e a turma, e o que ele tem. É uma coisa contagiosa, como piolhos? Diz à escola, para que os outros pais também tenham cuidado. Tens de ficar em casa também? Então liga também para o trabalho.", // nieuw, nalezen
+    'c.callschool.p': "O meu filho está doente. Hoje não vem.", // nieuw, nalezen
+    'c.callschool.s': "A tua filha tem febre. A escola começa às oito e meia. O que fazes?", // nieuw, nalezen
+    'c.callschool.o1': "Avisas a escola antes das oito e meia.", // nieuw, nalezen
+    'c.callschool.o2': "Não dizes nada: a professora vai ver que ela não está.", // nieuw, nalezen
+    'c.callschool.o3': "Mandas a tua filha à escola na mesma.", // nieuw, nalezen
+    'c.callschool.w': "A escola fica preocupada quando falta uma criança sem aviso. Uma mensagem curta chega, e uma criança doente melhora mais depressa em casa.", // nieuw, nalezen
+    'c.schoolapp': "Vê a aplicação da escola todos os dias", // nieuw, nalezen
+    'c.schoolapp.b': "A maioria das escolas envia as notícias numa aplicação: um dia de formação, um passeio, o dia de ginástica, um papel para assinar. Liga as notificações e vê todos os dias, também nos dias de trabalho. Não percebes uma mensagem? Pergunta à professora, ou pede a outro pai ou mãe que te explique. Uma aplicação de tradução também pode ajudar.", // nieuw, nalezen
+    'c.schoolapp.p': "Não percebo esta mensagem. Pode explicar-me?", // nieuw, nalezen
+    'c.schoolapp.s': "Na aplicação da escola há uma mensagem comprida num neerlandês difícil. Pode ser sobre amanhã. O que fazes?", // nieuw, nalezen
+    'c.schoolapp.o1': "Perguntas à professora ou a outro pai o que quer dizer.", // nieuw, nalezen
+    'c.schoolapp.o2': "Deixas estar: provavelmente não é importante.", // nieuw, nalezen
+    'c.schoolapp.o3': "Esperas até o teu filho te dizer.", // nieuw, nalezen
+    'c.schoolapp.w': "Uma mensagem diz muitas vezes o que o teu filho precisa amanhã, ou quando não há escola. Perguntar demora um minuto; perder a mensagem pode custar-te um dia de folga no trabalho.", // nieuw, nalezen
+    'c.teachertalk': "Vai à reunião: a professora também quer ouvir-te", // nieuw, nalezen
+    'c.teachertalk.b': "Aqui as escolas querem que os pais participem. Algumas vezes por ano, a professora pede-te para ires a uma conversa curta sobre o teu filho. Vai, mesmo que o teu neerlandês não seja perfeito: podes levar alguém de confiança, ou perguntar à escola se é possível ter um intérprete. A hora é durante o teu trabalho? Pede outra hora. Conta à professora o que vês em casa, e pergunta como podes ajudar.", // nieuw, nalezen
+    'c.teachertalk.p': "Podemos fazer a reunião noutra altura?", // nieuw, nalezen
+    'c.teachertalk.s': "A professora pede-te para ires na terça-feira às três. Trabalhas até às cinco. O que fazes?", // nieuw, nalezen
+    'c.teachertalk.o1': "Pedes à professora uma hora depois do trabalho.", // nieuw, nalezen
+    'c.teachertalk.o2': "Não vais: o trabalho está primeiro.", // nieuw, nalezen
+    'c.teachertalk.o3': "Sais do trabalho sem avisar o teu chefe.", // nieuw, nalezen
+    'c.teachertalk.w': "Os professores muitas vezes também têm outras horas. Se perguntares, podes ir à reunião e manter o teu trabalho.", // nieuw, nalezen
+    'c.schooltimes': "Férias: marca-as nas férias escolares", // nieuw, nalezen
+    'c.schooltimes.b': "O teu filho tem de ir à escola a partir dos cinco anos. Férias fora das férias escolares não são permitidas sem autorização do diretor da escola, e essa autorização é rara. Por isso, marca as tuas férias nas férias escolares, e pede-as no trabalho com antecedência: muitos colegas querem as mesmas semanas. Precisas de alguém que cuide do teu filho antes ou depois da escola, ou num dia de formação? Organiza isso cedo: o ATL, uma ama ou a família. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.schooltimes.p': "Quero tirar as minhas férias nas férias escolares.", // nieuw, nalezen
+    'c.schooltimes.s': "Os bilhetes para o teu país são mais baratos na semana antes das férias escolares. Um colega diz: \"Tira o teu filho da escola uma semana mais cedo, e pronto.\" O que fazes?", // nieuw, nalezen
+    'c.schooltimes.o1': "Marcas dentro das férias, ou primeiro perguntas ao diretor.", // nieuw, nalezen
+    'c.schooltimes.o2': "Vais uma semana mais cedo e não dizes nada.", // nieuw, nalezen
+    'c.schooltimes.o3': "Dizes que o teu filho está doente nessa semana.", // nieuw, nalezen
+    'c.schooltimes.w': "Sem autorização, a criança falta à escola sem justificação, e a escola tem de comunicar isso. Pergunta ao diretor com antecedência, ou faz a viagem dentro das férias escolares.", // nieuw, nalezen
   },
 };
 

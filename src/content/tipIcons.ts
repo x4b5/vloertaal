@@ -230,6 +230,11 @@ export const tipIcons: Readonly<Record<string, string>> = {
   // c.drivetimes) and the breakdown (🦺, c.breakdown) keep the drawings those emoji already have.
   '🎗': 'w.spanband',
   '🕙': 'w.tijdslot',
+  // Ouder en werk (u.parent, 21 December 2026): the school app, the parent talk and the school
+  // holiday; the sick child (🤒, c.callschool) keeps the fever drawing that emoji already has.
+  '📲': 'w.schoolapp',
+  '🗣': 'w.oudergesprek',
+  '⛱': 'w.schoolvakantie',
   // The eight new lessons of 26 November 2026: each new tip shows a word of its own lesson
   // (placeholders for now, src/pictures/top8); discrimination keeps the megaphone of "Discriminatie
   // melden" (📣) and the union the ballot box of voting (🗳: the works council is elected).

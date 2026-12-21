@@ -447,6 +447,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "Te piden hacer un viaje más: no, tu tiempo de conducción se ha acabado.", // nieuw, nalezen
     'c.timeslot.a.why': "Te dicen que llegas tarde: perdón, el motivo, y una pregunta.", // nieuw, nalezen
     'c.breakdown.a.why': "Te preguntan dónde estás: el sitio exacto, y las luces.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "Te preguntan qué le pasa: fiebre, y llamarás cuando esté mejor.", // nieuw, nalezen
+    'c.schoolapp.a.why': "Te preguntan por qué miras el móvil: un mensaje de la escuela, y lo que dice.", // nieuw, nalezen
+    'c.teachertalk.a.why': "Te preguntan si tienes preguntas: sí, cómo ayudar en casa.", // nieuw, nalezen
+    'c.schooltimes.a.why': "Te piden empezar temprano: todavía no lo sabes, primero buscas quien cuide a los niños.", // nieuw, nalezen
   },
 };
 

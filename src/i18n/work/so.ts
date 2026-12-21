@@ -6452,6 +6452,88 @@ const t: CultureTranslation = {
     'c.breakdown.o2': "Qolka darawalka ku jir oo sug.", // nieuw, nalezen
     'c.breakdown.o3': "Baabuurka agtiisa istaag oo wac.", // nieuw, nalezen
     'c.breakdown.w': "Gaari ayaa ku dhici kara baabuur jidka cidhifka taagan. Xayndaabka gadaashiisa, jidkiisa waad ka fogtahay.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'u.parent': "Waalid iyo shaqo", // nieuw, nalezen
+    'l.callschool': "Ilmahaagu waa xanuunsan yahay: u sheeg dugsiga", // nieuw, nalezen
+    'w.juf': "macallimadda (haweeney, dugsiga hoose)", // nieuw, nalezen
+    'w.meester': "macallinka (nin, dugsiga hoose)", // nieuw, nalezen
+    'w.thuisblijven': "guriga joogid", // nieuw, nalezen
+    'w.besmettelijk': "faafa (dadka kale way ka qaadi karaan)", // nieuw, nalezen
+    'w.luizen': "injirta (cayayaan aad u yaryar oo timaha ku jira)", // nieuw, nalezen
+    'w.beterschap': "Allaha ku caafiyo (waxaa loo yiraahdaa qof xanuunsan)", // nieuw, nalezen
+    's.callschool.1': "Subax wanaagsan, waa hooyada Sara.", // nieuw, nalezen
+    's.callschool.2': "Sara waa xanuunsan tahay. Maanta guriga ayay joogaysaa.", // nieuw, nalezen
+    's.callschool.3': "Ma u gudbin kartaa macallimadda?", // nieuw, nalezen
+    'c.callschool.q': "Muxuu qabaa?", // nieuw, nalezen
+    'c.callschool.a': "Qandho ayuu qabaa. Waan soo wici doonaa marka uu bogsado.", // nieuw, nalezen
+    'l.schoolapp': "Fariimaha dugsiga", // nieuw, nalezen
+    'w.schoolapp': "app-ka dugsiga (dugsigu fariimo ayuu ku soo diraa)", // nieuw, nalezen
+    'w.nieuwsbrief': "warsidaha (warka dugsiga)", // nieuw, nalezen
+    'w.studiedag': "maalinta tababarka (carruurtu dugsi ma leh; macallimiintu wax bay bartaan)", // nieuw, nalezen
+    'w.schoolreisje': "dalxiiska dugsiga", // nieuw, nalezen
+    'w.gymspullen': "agabka jimicsiga (dhar iyo kabo isboortiga dugsiga loogu talagalay)", // nieuw, nalezen
+    'w.meegeven': "siin (wax aad ilmahaaga siiso si uu u qaato)", // nieuw, nalezen
+    's.schoolapp.1': "Jimcaha waa maalin tababar. Markaas dugsi ma jiro.", // nieuw, nalezen
+    's.schoolapp.2': "Talaadada ilmahaaga sii agabka jimicsiga.", // nieuw, nalezen
+    's.schoolapp.3': "Warsidaha waxaan ku akhriyaa app-ka dugsiga.", // nieuw, nalezen
+    'c.schoolapp.q': "Maxaad taleefankaaga u eegaysaa?", // nieuw, nalezen
+    'c.schoolapp.a': "Fariin baa dugsiga ka timid. Berri carruurtu dalxiis dugsi ayay aadayaan.", // nieuw, nalezen
+    'l.teachertalk': "Wadahadal lala yeesho macallinka", // nieuw, nalezen
+    'w.oudergesprek': "wadahadalka waalidka (kulan gaaban oo ku saabsan ilmahaaga dugsiga)", // nieuw, nalezen
+    'w.klas': "fasalka (carruurta, iyo qolkooda)", // nieuw, nalezen
+    'w.huiswerk': "shaqada guriga", // nieuw, nalezen
+    'w.rekenen': "xisaabin (xisaabta dugsiga)", // nieuw, nalezen
+    'w.meedoen': "ka qaybgalid, ku biirid", // nieuw, nalezen
+    'w.ontwikkeling': "horumarka (sida ilmahaagu u koro oo wax u barto)", // nieuw, nalezen
+    's.teachertalk.1': "Sidee buu Omar fasalka ugu socdaa?", // nieuw, nalezen
+    's.teachertalk.2': "Ma keeni karaa turjubaan wadahadalka?", // nieuw, nalezen
+    's.teachertalk.3': "Waxaan shaqeeyaa ilaa shanta. Wadahadalku ma noqon karaa intaas kadib?", // nieuw, nalezen
+    'c.teachertalk.q': "Su'aalo kale ma qabtaa?", // nieuw, nalezen
+    'c.teachertalk.a': "Haa. Sideen guriga ugu caawin karaa akhriska?", // nieuw, nalezen
+    'l.schooltimes': "Saacadaha dugsiga iyo jadwalka shaqadaada", // nieuw, nalezen
+    'w.schooltijden': "saacadaha dugsiga (goorta dugsigu bilaabmo iyo goorta uu dhammaado)", // nieuw, nalezen
+    'w.bso': "xannaanada dugsiga kadib (carruurtu halkaas ayay aadaan dugsiga kadib)", // nieuw, nalezen
+    'w.gastouder': "xannaaneeyaha guriga (carruur ku xannaaneeya gurigiisa)", // nieuw, nalezen
+    'w.schoolvakantie': "fasaxa dugsiga", // nieuw, nalezen
+    'w.leerplicht': "waxbarashada qasabka ah (ilmahaagu waa inuu dugsi aadaa)", // nieuw, nalezen
+    'w.directeur': "maamulaha (dugsiga)", // nieuw, nalezen
+    's.schooltimes.1': "Dugsiga kadib gabadhaydu waxay aadaa xannaanada dugsiga kadib.", // nieuw, nalezen
+    's.schooltimes.2': "Fasaxa dugsiga waxaan jeclaan lahaa inaan fasax qaato.", // nieuw, nalezen
+    's.schooltimes.3': "Arbacada wiilkayga waxaan soo qaadaa saacadda laba iyo tobanka.", // nieuw, nalezen
+    'c.schooltimes.q': "Toddobaadka soo socda ma goor hore bilaabi kartaa?", // nieuw, nalezen
+    'c.schooltimes.a': "Weli ma garanayo. Marka hore waa inaan daryeel carruureed diyaariyo.", // nieuw, nalezen
+    'c.callschool': "Ilmahaagu waa xanuunsan yahay: u sheeg dugsiga ka hor inta dugsigu bilaabmin", // nieuw, nalezen
+    'c.callschool.b': "Ilmahaagu ma xanuunsan yahay? U sheeg dugsiga ka hor inta dugsigu bilaabmin: wac, ama fariin ku dir app-ka dugsiga. Sheeg magacaaga, magaca ilmahaaga iyo fasalka, iyo waxa uu qabo. Ma wax faafa baa, sida injirta? U sheeg dugsiga, si waalidiinta kale ay iyaguna u feejignaadaan. Adiga laftaadu ma waa inaad guriga joogtaa? Markaas shaqadaada sidoo kale wac.", // nieuw, nalezen
+    'c.callschool.p': "Wiilkaygu waa xanuunsan yahay. Maanta ma imanayo.", // nieuw, nalezen
+    'c.callschool.s': "Gabadhaada qandho ayay qabtaa. Dugsigu wuxuu bilaabmaa siddeed iyo bar. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.callschool.o1': "U sheeg dugsiga ka hor siddeed iyo bar.", // nieuw, nalezen
+    'c.callschool.o2': "Waxba ha odhan: macallimaddu way arki doontaa inaysan joogin.", // nieuw, nalezen
+    'c.callschool.o3': "Si kastaba dugsiga u dir.", // nieuw, nalezen
+    'c.callschool.w': "Dugsigu wuu walwalaa marka ilmo maqan yahay fariin la'aan. Fariin gaaban ayaa ku filan, ilmo xanuunsanna guriga ayuu si dhakhso ah ugu bogsadaa.", // nieuw, nalezen
+    'c.schoolapp': "Maalin walba eeg app-ka dugsiga", // nieuw, nalezen
+    'c.schoolapp.b': "Dugsiyada badankood waxay wararkooda ku soo diraan app: maalin tababar, dalxiis, maalinta jimicsiga, foom la saxiixo. Daar ogeysiisyada oo eeg maalin walba, xitaa maalmaha shaqada. Fariin miyaadan fahmin? Weydii macallinka, ama waalid kale ka codso inuu kuu sharxo. App turjumaad ah ayaa sidoo kale ku caawin kara.", // nieuw, nalezen
+    'c.schoolapp.p': "Fariintan ma fahmin. Ma ii sharxi kartaa?", // nieuw, nalezen
+    'c.schoolapp.s': "App-ka dugsigu wuxuu leeyahay fariin dheer oo Af-Holandiis adag ah. Waxay noqon kartaa mid ku saabsan berri. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.schoolapp.o1': "Weydii macallinka ama waalid kale waxa ay ka dhigan tahay.", // nieuw, nalezen
+    'c.schoolapp.o2': "Iska daa: malaha muhiim ma aha.", // nieuw, nalezen
+    'c.schoolapp.o3': "Sug ilaa ilmahaagu kuu sheego.", // nieuw, nalezen
+    'c.schoolapp.w': "Fariintu badanaa waxay sheegtaa waxa ilmahaagu berri u baahan yahay, ama goorta aan dugsi jirin. Weydiintu waxay qaadataa hal daqiiqo; seegistuna waxay kaa qaadi kartaa maalin fasax ah.", // nieuw, nalezen
+    'c.teachertalk': "Tag wadahadalka waalidka: macallinku adigana wuu doonayaa inuu ku maqlo", // nieuw, nalezen
+    'c.teachertalk.b': "Dugsiyada halkan waxay rabaan in waalidiintu ka qaybgalaan. Dhawr jeer sanadkii macallinku wuxuu kaa codsadaa inaad u timaado wadahadal gaaban oo ku saabsan ilmahaaga. Tag, xitaa haddii Af-Holandiiskaagu aanu dhammaystirnayn: waxaad keeni kartaa qof aad aaminsan tahay, ama dugsiga weydii haddii turjubaan suurtagal yahay. Waqtigu ma inta aad shaqada joogto baa? Weydii waqti kale. U sheeg macallinka waxa aad guriga ku aragto, oo weydii sida aad u caawin karto.", // nieuw, nalezen
+    'c.teachertalk.p': "Wadahadalka ma yeelan karnaa waqti kale?", // nieuw, nalezen
+    'c.teachertalk.s': "Macallinku wuxuu kaa codsanayaa inaad timaado Talaadada saddexda. Waxaad shaqeysaa ilaa shanta. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.teachertalk.o1': "Macallinka weydii waqti shaqadaada kadib ah.", // nieuw, nalezen
+    'c.teachertalk.o2': "Ha tagin: shaqadu ayaa horreysa.", // nieuw, nalezen
+    'c.teachertalk.o3': "Shaqada ka tag adigoon u sheegin madaxaaga.", // nieuw, nalezen
+    'c.teachertalk.w': "Macallimiintu badanaa waqtiyo kale ayay leeyihiin. Marka aad weydiiso, waad aadi kartaa wadahadalka, shaqadaadana waad sii haysan kartaa.", // nieuw, nalezen
+    'c.schooltimes': "Fasaxyada: ku qorshee fasaxyada dugsiga", // nieuw, nalezen
+    'c.schooltimes.b': "Ilmahaagu waa inuu dugsi aadaa laga bilaabo da'da shan sano. Fasax ka baxsan fasaxyada dugsiga lama oggola haddii aanu maamulaha dugsigu oggolaan, oggolaanshahaasna waa dhif. Sidaas darteed fasaxaaga ku qorshee fasaxyada dugsiga, oo shaqada waqti hore ka codso: saaxiibbo shaqo oo badan ayaa doonaya isla toddobaadyada. Ma u baahan tahay daryeel ka hor ama ka dib dugsiga, ama maalin tababar? Goor hore diyaari: xannaanada dugsiga kadib, xannaaneeye guri ama qoys. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.schooltimes.p': "Fasaxayga waxaan rabaa inaan qaato fasaxa dugsiga.", // nieuw, nalezen
+    'c.schooltimes.s': "Tigidhada waddankaaga hooyo ayaa ka jaban toddobaadka ka horreeya fasaxa dugsiga. Saaxiib shaqo ayaa yiri: “Ilmahaaga uun dugsiga ka saar toddobaad ka hor.” Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.schooltimes.o1': "Ku ballanso fasaxa gudihiisa, ama marka hore weydii maamulaha.", // nieuw, nalezen
+    'c.schooltimes.o2': "Toddobaad ka hor tag oo waxba ha odhan.", // nieuw, nalezen
+    'c.schooltimes.o3': "Toddobaadkaas u sheeg in ilmahaagu xanuunsan yahay.", // nieuw, nalezen
+    'c.schooltimes.w': "Oggolaansho la'aan, ilmuhu wuxuu ka maqan yahay dugsiga, dugsiguna waa inuu soo sheegaa. Maamulaha waqti hore weydii, ama safarka ku hay fasaxa dugsiga gudihiisa.", // nieuw, nalezen
   },
 };
 

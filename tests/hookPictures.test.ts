@@ -83,7 +83,9 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // controle en privacy:
   'w.controle', 'w.controleren', 'w.toestemming', 'w.privacy', 'w.geheim', 'w.hygiene', 'w.verdacht', 'w.anoniem', 'w.opdracht',
   // school, loopbaan en de rest:
-  'w.bbl', 'w.niveau2', 'w.doorstromen', 'w.verderkomen', 'w.herkansing', 'w.beoordeling', 'w.startkwalificatie', 'w.taalhuis', 'w.aanbod', 'w.afwijzing', 'w.samenwerking', 'w.parlement', 'w.beleefd'];
+  'w.bbl', 'w.niveau2', 'w.doorstromen', 'w.verderkomen', 'w.herkansing', 'w.beoordeling', 'w.startkwalificatie', 'w.taalhuis', 'w.aanbod', 'w.afwijzing', 'w.samenwerking', 'w.parlement', 'w.beleefd',
+  // "Ouder en werk" (u.parent, 21 December 2026):
+  'w.besmettelijk', 'w.beterschap', 'w.studiedag', 'w.meegeven', 'w.meedoen', 'w.ontwikkeling', 'w.schooltijden', 'w.gastouder', 'w.schoolvakantie', 'w.leerplicht'];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

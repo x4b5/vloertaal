@@ -449,6 +449,11 @@ const t: CultureTranslation = {
     'c.drivetimes.a.why': "ተወሳኺ ጉዕዞ ሕቶ: ኣይፋል፡ ግዜ ምዝዋር ተወዲኡ።", // nieuw, nalezen
     'c.timeslot.a.why': "ምድንጓይ: ይቕሬታ፡ እቲ ምኽንያት፡ ሕቶ ድማ።", // nieuw, nalezen
     'c.breakdown.a.why': "ቦታ ሕቶ: እቲ ልክዕ ቦታ፡ እቲ መብራህቲ ሓደጋ ድማ።", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'c.callschool.a.why': "እንታይ ከም ዘሕመሞ ይሕተት፡ እዚ መልሲ ረስኒ ከም ዘለዎን ምስ ሓወየ ከም ዝድወልን ይነግር።", // nieuw, nalezen
+    'c.schoolapp.a.why': "ስለምንታይ ተሌፎን ይርአ ከም ዘሎ ይሕተት፡ እዚ መልሲ ካብ ቤት ትምህርቲ መልእኽቲ ከም ዘሎን እንታይ ከም ዝብልን ይነግር።", // nieuw, nalezen
+    'c.teachertalk.a.why': "ሕቶ እንተ ኣሎ ይሕተት፡ እዚ መልሲ «እወ» ይብል፡ ኣብ ገዛ ከመይ ከም ዝሕገዝ ድማ ይሓትት።", // nieuw, nalezen
+    'c.schooltimes.a.why': "ኣቐዲሙ ክጅመር ይሕተት፡ እዚ መልሲ ገና ርግጸኛ ከም ዘይኮነን ቅድም ክንክን ቆልዑ ከዳሉ ከም ዘለዎን ይነግር።", // nieuw, nalezen
   },
 };
 

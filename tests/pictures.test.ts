@@ -182,7 +182,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 469 (19 December 2026): "Op het land" (u.field): "het seizoen" and "de rustdag".
     // 470 (19 December 2026): "Op de vrachtwagen" (u.truck): "de rijtijd".
     // 471 (20 December 2026, drawing review): "zaterdag" became a memory picture; 472: "maandag" too.
-    expect(abstract.length).toBe(472);
+    // 482 (21 December 2026): "Ouder en werk" (u.parent), ten memory pictures.
+    expect(abstract.length).toBe(482);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -219,7 +220,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // "Weer en werk" (u.weather, 19 December 2026): 8 more (223).
     // Drawing review (20 December 2026): "zaterdag" (224) and "maandag" (225).
     // Round 7 (21 December 2026): 79 more memory pictures (304).
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(304);
+    // "Ouder en werk" (u.parent, 21 December 2026): 10 more (314).
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(314);
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
     // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).

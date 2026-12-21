@@ -235,6 +235,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Puedo decir que se me ha acabado el tiempo de conducción.", // nieuw, nalezen
     'kjn.u.truck.2': "Puedo decir dónde he tenido una avería.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Puedo avisar a la escuela de que mi hijo está enfermo.", // nieuw, nalezen
+    'kjn.u.parent.2': "Puedo preguntar a la maestra qué tal va mi hijo.", // nieuw, nalezen
   },
 };
 

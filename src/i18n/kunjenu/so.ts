@@ -234,6 +234,9 @@ const t: CultureTranslation = {
     // "Op de vrachtwagen" (u.truck, 19 December 2026).
     'kjn.u.truck.1': "Waan sheegi karaa in waqtiga wadiddaydu dhammaaday.", // nieuw, nalezen
     'kjn.u.truck.2': "Waan sheegi karaa meesha baabuurku iga xumaaday.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'kjn.u.parent.1': "Waan u sheegi karaa dugsiga in ilmahaygu xanuunsan yahay.", // nieuw, nalezen
+    'kjn.u.parent.2': "Waan weydiin karaa macallimadda sida ilmahaygu u socdo.", // nieuw, nalezen
   },
 };
 export default t;

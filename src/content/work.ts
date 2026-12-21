@@ -5938,6 +5938,89 @@ const truckUnit = unit('truck', 'On the lorry', 'Op de vrachtwagen', '🚛', '#7
   ),
 ]);
 
+// "Ouder en werk" (u.parent, 21 December 2026, the owner's choice): working parents and the school
+// of their child. Calling the school when your child is sick, the messages in the school app, a
+// talk with the teacher, and fitting the school hours and the holidays into your roster. "Kinderen
+// en werk" (l.kids, Verlof en ziekte) has the sick child at work and the leave; "School, sports and
+// volunteering" (l.join) has de basisschool, de leraar and de ouderavond. Already words of other
+// lessons, used here in a sentence or the chat only: for example "de koorts", "ophalen", "brengen",
+// "het formulier", "inleveren", "de tolk" and "het rooster". A basis unit in the theme "Leven in
+// Nederland", after "Meedoen" (src/content/themes.ts). The drawings: src/pictures/parent.
+const parentUnit = unit('parent', 'Parent and work', 'Ouder en werk', '🎒', '#b5651d', [
+  lesson(
+    'callschool',
+    'Your child is sick: tell the school',
+    [
+      ['juf', 'de juf', 'the teacher (a woman, at primary school)', '👩‍🏫'],
+      ['meester', 'de meester', 'the teacher (a man, at primary school)', '🧑‍🏫'],
+      ['thuisblijven', 'thuisblijven', 'to stay at home', '🛋️'],
+      ['besmettelijk', 'besmettelijk', 'contagious (others can catch it)', '🦠', 'hook'],
+      ['luizen', 'de luizen', 'the head lice (tiny insects in the hair)', '🪲'],
+      ['beterschap', 'beterschap', 'get well soon (you say it to someone who is sick)', '💐', 'hook'],
+    ],
+    [
+      ['Goedemorgen, met de moeder van Sara.', 'Good morning, this is Sara’s mother.'],
+      ['Sara is ziek. Ze blijft vandaag thuis.', 'Sara is sick. She is staying at home today.'],
+      ['Wilt u het aan de juf doorgeven?', 'Will you pass it on to the teacher?'],
+    ],
+    [['Wat heeft hij?', 'What is wrong with him?'], ['Hij heeft koorts. Ik bel als hij weer beter is.', 'He has a fever. I will call when he is better.']],
+  ),
+  lesson(
+    'schoolapp',
+    'Messages from school',
+    [
+      ['schoolapp', 'de schoolapp', 'the school app (the school sends messages in it)', '📲'],
+      ['nieuwsbrief', 'de nieuwsbrief', 'the newsletter (news from the school)', '📰'],
+      ['studiedag', 'de studiedag', 'the study day (no school for the children; the teachers learn)', '📚', 'hook'],
+      ['schoolreisje', 'het schoolreisje', 'the school trip', '🚌'],
+      ['gymspullen', 'de gymspullen', 'the gym things (clothes and shoes for sport at school)', '👟'],
+      ['meegeven', 'meegeven', 'to give (your child) something to take along', '🎒', 'hook'],
+    ],
+    [
+      ['Vrijdag is er een studiedag. Dan is er geen school.', 'On Friday there is a study day. Then there is no school.'],
+      ['Geef op dinsdag de gymspullen mee.', 'Give your child the gym things on Tuesday.'],
+      ['Ik lees de nieuwsbrief in de schoolapp.', 'I read the newsletter in the school app.'],
+    ],
+    [['Waarom kijk je op je telefoon?', 'Why are you looking at your phone?'], ['Er is een bericht van school. Morgen gaan de kinderen op schoolreisje.', 'There is a message from school. Tomorrow the children are going on a school trip.']],
+  ),
+  lesson(
+    'teachertalk',
+    'A talk with the teacher',
+    [
+      ['oudergesprek', 'het oudergesprek', 'the parent talk (a short meeting about your child at school)', '🗣️'],
+      ['klas', 'de klas', 'the class (the children, and their room)', '🪑'],
+      ['huiswerk', 'het huiswerk', 'the homework', '📒'],
+      ['rekenen', 'rekenen', 'to do sums (maths at school)', '🧮'],
+      ['meedoen', 'meedoen', 'to take part, to join in', '🙋', 'hook'],
+      ['ontwikkeling', 'de ontwikkeling', 'the development (how your child grows and learns)', '🌱', 'hook'],
+    ],
+    [
+      ['Hoe gaat het met Omar in de klas?', 'How is Omar doing in class?'],
+      ['Mag ik een tolk meenemen naar het gesprek?', 'May I bring an interpreter to the talk?'],
+      ['Ik werk tot vijf uur. Kan het gesprek daarna?', 'I work until five. Can the talk be after that?'],
+    ],
+    [['Heeft u nog vragen?', 'Do you have any questions?'], ['Ja. Hoe kan ik thuis helpen met lezen?', 'Yes. How can I help with reading at home?']],
+  ),
+  lesson(
+    'schooltimes',
+    'School hours and your roster',
+    [
+      ['schooltijden', 'de schooltijden', 'the school hours (when school starts and ends)', '🕗', 'hook'],
+      ['bso', 'de bso', 'the after-school care (children go there after school)', '🧩'],
+      ['gastouder', 'de gastouder', 'the childminder (looks after children in their own home)', '🏡', 'hook'],
+      ['schoolvakantie', 'de schoolvakantie', 'the school holiday', '🏖️', 'hook'],
+      ['leerplicht', 'de leerplicht', 'compulsory school (your child must go to school)', '🏫', 'hook'],
+      ['directeur', 'de directeur', 'the head (of the school)', '👔'],
+    ],
+    [
+      ['Na school gaat mijn dochter naar de bso.', 'After school my daughter goes to the after-school care.'],
+      ['In de schoolvakantie wil ik graag vrij.', 'In the school holiday I would like to be off.'],
+      ['Op woensdag haal ik mijn zoon om twaalf uur.', 'On Wednesday I pick up my son at twelve.'],
+    ],
+    [['Kun je volgende week vroeg beginnen?', 'Can you start early next week?'], ['Dat weet ik nog niet. Ik moet eerst opvang regelen.', 'I do not know yet. I first have to arrange childcare.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -6974,6 +7057,8 @@ export const workUnits: Unit[] = [
   fieldUnit,
   // "Op de vrachtwagen" (19 December 2026), the fourth own unit of Logistiek, at the very end (see "On the lorry" above).
   truckUnit,
+  // "Ouder en werk" (21 December 2026), a basis unit at the very end (see "Parent and work" above).
+  parentUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

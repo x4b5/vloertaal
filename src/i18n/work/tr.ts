@@ -6453,6 +6453,88 @@ const t: CultureTranslation = {
     'c.breakdown.o2': "Kabinde kalır ve beklersin.", // nieuw, nalezen
     'c.breakdown.o3': "Kamyonun yanında durur ve telefon edersin.", // nieuw, nalezen
     'c.breakdown.w': "Bir otomobil emniyet şeridindeki bir araca çarpabilir. Bariyerin arkasında onun yolundan uzaktasın.", // nieuw, nalezen
+    // "Ouder en werk" (u.parent, 21 December 2026).
+    'u.parent': "Ebeveyn ve iş", // nieuw, nalezen
+    'l.callschool': "Çocuğun hasta: okula haber ver", // nieuw, nalezen
+    'w.juf': "öğretmen (kadın, ilkokulda)", // nieuw, nalezen
+    'w.meester': "öğretmen (erkek, ilkokulda)", // nieuw, nalezen
+    'w.thuisblijven': "evde kalmak", // nieuw, nalezen
+    'w.besmettelijk': "bulaşıcı (başkalarına geçebilir)", // nieuw, nalezen
+    'w.luizen': "bit (saçta yaşayan çok küçük böcekler)", // nieuw, nalezen
+    'w.beterschap': "geçmiş olsun (hasta birine söylenir)", // nieuw, nalezen
+    's.callschool.1': "Günaydın, ben Sara’nın annesi.", // nieuw, nalezen
+    's.callschool.2': "Sara hasta. Bugün evde kalıyor.", // nieuw, nalezen
+    's.callschool.3': "Öğretmenine iletir misiniz?", // nieuw, nalezen
+    'c.callschool.q': "Nesi var?", // nieuw, nalezen
+    'c.callschool.a': "Ateşi var. İyileşince ararım.", // nieuw, nalezen
+    'l.schoolapp': "Okuldan mesajlar", // nieuw, nalezen
+    'w.schoolapp': "okul uygulaması (okul bununla mesaj gönderir)", // nieuw, nalezen
+    'w.nieuwsbrief': "bülten (okuldan haberler)", // nieuw, nalezen
+    'w.studiedag': "eğitim günü (çocuklar için okul yok; öğretmenler eğitim alır)", // nieuw, nalezen
+    'w.schoolreisje': "okul gezisi", // nieuw, nalezen
+    'w.gymspullen': "spor eşyaları (okulda spor için kıyafet ve ayakkabı)", // nieuw, nalezen
+    'w.meegeven': "yanına vermek (çocuğuna götürmesi için bir şey vermek)", // nieuw, nalezen
+    's.schoolapp.1': "Cuma günü eğitim günü var. O gün okul yok.", // nieuw, nalezen
+    's.schoolapp.2': "Salı günü spor eşyalarını çocuğunuzun yanına verin.", // nieuw, nalezen
+    's.schoolapp.3': "Bülteni okul uygulamasında okuyorum.", // nieuw, nalezen
+    'c.schoolapp.q': "Neden telefonuna bakıyorsun?", // nieuw, nalezen
+    'c.schoolapp.a': "Okuldan bir mesaj var. Yarın çocuklar okul gezisine gidiyor.", // nieuw, nalezen
+    'l.teachertalk': "Öğretmenle görüşme", // nieuw, nalezen
+    'w.oudergesprek': "veli görüşmesi (okulda çocuğun hakkında kısa bir görüşme)", // nieuw, nalezen
+    'w.klas': "sınıf (çocuklar ve odaları)", // nieuw, nalezen
+    'w.huiswerk': "ödev", // nieuw, nalezen
+    'w.rekenen': "hesap yapmak (okulda matematik)", // nieuw, nalezen
+    'w.meedoen': "katılmak", // nieuw, nalezen
+    'w.ontwikkeling': "gelişim (çocuğunun nasıl büyüdüğü ve öğrendiği)", // nieuw, nalezen
+    's.teachertalk.1': "Omar sınıfta nasıl?", // nieuw, nalezen
+    's.teachertalk.2': "Görüşmeye tercüman getirebilir miyim?", // nieuw, nalezen
+    's.teachertalk.3': "Beşe kadar çalışıyorum. Görüşme ondan sonra olabilir mi?", // nieuw, nalezen
+    'c.teachertalk.q': "Başka sorunuz var mı?", // nieuw, nalezen
+    'c.teachertalk.a': "Evet. Evde okumaya nasıl yardım edebilirim?", // nieuw, nalezen
+    'l.schooltimes': "Okul saatleri ve çalışma planın", // nieuw, nalezen
+    'w.schooltijden': "okul saatleri (okulun başladığı ve bittiği saatler)", // nieuw, nalezen
+    'w.bso': "okul sonrası bakım (çocuklar okuldan sonra oraya gider)", // nieuw, nalezen
+    'w.gastouder': "çocuk bakıcısı (çocuklara kendi evinde bakar)", // nieuw, nalezen
+    'w.schoolvakantie': "okul tatili", // nieuw, nalezen
+    'w.leerplicht': "zorunlu eğitim (çocuğun okula gitmek zorunda)", // nieuw, nalezen
+    'w.directeur': "müdür (okulun)", // nieuw, nalezen
+    's.schooltimes.1': "Okuldan sonra kızım okul sonrası bakıma gidiyor.", // nieuw, nalezen
+    's.schooltimes.2': "Okul tatilinde izinli olmak istiyorum.", // nieuw, nalezen
+    's.schooltimes.3': "Çarşamba günü oğlumu saat on ikide alıyorum.", // nieuw, nalezen
+    'c.schooltimes.q': "Gelecek hafta erken başlayabilir misin?", // nieuw, nalezen
+    'c.schooltimes.a': "Henüz bilmiyorum. Önce çocuk bakımı ayarlamam lazım.", // nieuw, nalezen
+    'c.callschool': "Çocuğun hasta: okul başlamadan önce okula haber ver", // nieuw, nalezen
+    'c.callschool.b': "Çocuğun hasta mı? Okul başlamadan önce okula haber ver: ara ya da okul uygulamasından mesaj gönder. Adını, çocuğunun adını, sınıfını ve nesi olduğunu söyle. Bit gibi bulaşıcı bir şey mi? Okula söyle, böylece diğer veliler de dikkat edebilir. Kendin de evde kalmak zorunda mısın? O zaman işini de ara.", // nieuw, nalezen
+    'c.callschool.p': "Oğlum hasta. Bugün gelmiyor.", // nieuw, nalezen
+    'c.callschool.s': "Kızının ateşi var. Okul sekiz buçukta başlıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.callschool.o1': "Sekiz buçuktan önce okula haber verirsin.", // nieuw, nalezen
+    'c.callschool.o2': "Hiçbir şey söylemezsin: öğretmen onun gelmediğini görür.", // nieuw, nalezen
+    'c.callschool.o3': "Onu yine de okula gönderirsin.", // nieuw, nalezen
+    'c.callschool.w': "Bir çocuk haber verilmeden gelmezse okul endişelenir. Kısa bir mesaj yeterlidir ve hasta bir çocuk evde daha çabuk iyileşir.", // nieuw, nalezen
+    'c.schoolapp': "Okul uygulamasına her gün bak", // nieuw, nalezen
+    'c.schoolapp.b': "Çoğu okul haberlerini bir uygulamayla gönderir: bir eğitim günü, bir gezi, spor günü, imzalanacak bir form. Bildirimleri aç ve iş günlerinde de her gün bak. Bir mesajı anlamadın mı? Öğretmene sor ya da başka bir veliden açıklamasını iste. Bir çeviri uygulaması da yardımcı olabilir.", // nieuw, nalezen
+    'c.schoolapp.p': "Bu mesajı anlamıyorum. Açıklayabilir misiniz?", // nieuw, nalezen
+    'c.schoolapp.s': "Okul uygulamasında zor bir Hollandacayla yazılmış uzun bir mesaj var. Yarınla ilgili olabilir. Ne yaparsın?", // nieuw, nalezen
+    'c.schoolapp.o1': "Öğretmene ya da başka bir veliye ne anlama geldiğini sorarsın.", // nieuw, nalezen
+    'c.schoolapp.o2': "Boş verirsin: muhtemelen önemli değildir.", // nieuw, nalezen
+    'c.schoolapp.o3': "Çocuğun sana söyleyene kadar beklersin.", // nieuw, nalezen
+    'c.schoolapp.w': "Bir mesaj çoğu zaman çocuğunun yarın neye ihtiyacı olduğunu ya da ne zaman okul olmadığını söyler. Sormak bir dakika sürer; kaçırmak sana bir izin gününe mal olabilir.", // nieuw, nalezen
+    'c.teachertalk': "Veli görüşmesine git: öğretmen seni de dinlemek ister", // nieuw, nalezen
+    'c.teachertalk.b': "Buradaki okullar velilerin katılmasını ister. Yılda birkaç kez öğretmen seni çocuğun hakkında kısa bir görüşmeye çağırır. Hollandacan mükemmel olmasa da git: güvendiğin birini getirebilirsin ya da okula tercüman mümkün mü diye sorabilirsin. Saat iş saatine mi denk geliyor? Başka bir saat iste. Öğretmene evde ne gördüğünü anlat ve nasıl yardım edebileceğini sor.", // nieuw, nalezen
+    'c.teachertalk.p': "Görüşmeyi başka bir saatte yapabilir miyiz?", // nieuw, nalezen
+    'c.teachertalk.s': "Öğretmen seni salı günü saat üçte çağırıyor. Sen beşe kadar çalışıyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.teachertalk.o1': "Öğretmenden işten sonra bir saat istersin.", // nieuw, nalezen
+    'c.teachertalk.o2': "Gitmezsin: iş önce gelir.", // nieuw, nalezen
+    'c.teachertalk.o3': "Amirine haber vermeden işten çıkıp gidersin.", // nieuw, nalezen
+    'c.teachertalk.w': "Öğretmenlerin çoğu zaman başka saatleri de vardır. Sorarsan hem görüşmeye gidebilir hem de işini koruyabilirsin.", // nieuw, nalezen
+    'c.schooltimes': "Tatil: okul tatillerinde planla", // nieuw, nalezen
+    'c.schooltimes.b': "Çocuğun beş yaşından itibaren okula gitmek zorundadır. Okul tatilleri dışında bir tatil, okul müdürünün izni olmadan yasaktır ve bu izin nadiren verilir. Bu yüzden iznini okul tatillerinde planla ve işte zamanında iste: birçok iş arkadaşın aynı haftaları ister. Okuldan önce ya da sonra veya bir eğitim gününde bakıma ihtiyacın var mı? Bunu erken ayarla: okul sonrası bakım, bir çocuk bakıcısı ya da aile. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.schooltimes.p': "İznimi okul tatilinde kullanmak istiyorum.", // nieuw, nalezen
+    'c.schooltimes.s': "Memleketine biletler okul tatilinden önceki hafta daha ucuz. Bir iş arkadaşın diyor ki: “Çocuğunu okuldan bir hafta erken alıver.” Ne yaparsın?", // nieuw, nalezen
+    'c.schooltimes.o1': "Tatil içinde rezervasyon yaparsın ya da önce müdüre sorarsın.", // nieuw, nalezen
+    'c.schooltimes.o2': "Bir hafta erken gidersin ve bir şey söylemezsin.", // nieuw, nalezen
+    'c.schooltimes.o3': "O hafta çocuğunu hasta diye bildirirsin.", // nieuw, nalezen
+    'c.schooltimes.w': "İzin olmadan çocuk okula devamsız sayılır ve okul bunu bildirmek zorundadır. Müdüre zamanında sor ya da yolculuğu okul tatili içinde tut.", // nieuw, nalezen
   },
 };
 

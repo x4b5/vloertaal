@@ -402,6 +402,11 @@ const reasons: Record<string, string> = {
   'c.drivetimes.a': 'Asked to drive one more trip: no, your driving time is up.',
   'c.timeslot.a': 'Told you are late: sorry, the reason, and a question.',
   'c.breakdown.a': 'Asked where you are: the exact place, and the lights.',
+  // "Ouder en werk" (u.parent, 21 December 2026).
+  'c.callschool.a': 'Asked what is wrong: a fever, and you will call when he is better.',
+  'c.schoolapp.a': 'Asked about your phone: a message from school, and what it says.',
+  'c.teachertalk.a': 'Asked if you have questions: yes, how to help at home.',
+  'c.schooltimes.a': 'Asked to start early: not sure yet, first arrange childcare.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */
