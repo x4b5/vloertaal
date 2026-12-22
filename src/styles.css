@@ -1549,6 +1549,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    settled scene is the base style, so with reduced motion it is complete. */
 @keyframes cel-title { from { transform: translateY(8px); opacity: 0; } }
 .cel-scene { position: relative; width: min(320px, 84vw); aspect-ratio: 320 / 260; margin: 4px 0 6px; }
+/* The hall behind them: scenery in one muted colour, as on the topics' signs (ThemeScene). */
+.cel-place { color: #568f9c; }
 .cel-svg, .streak-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .fig, .fig-arm, .fig-leg, .fig-hand, .fig-head, .lv-bram, .lv-jada, .lv-shadow, .sk-bram, .sk-jump, .sk-idle, .sk-flame { transform-box: view-box; }
 .cel-svg, .streak-svg { animation: calm-up 0.3s var(--ease-out) both; }
@@ -2401,7 +2403,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .keep-btn { flex-direction: column; gap: 0; width: 100%; min-height: 58px; padding: 8px 12px; font-weight: 600; line-height: 1.2; }
 .keep-card .keep-btn .bi { align-items: center; }
 /* House rule: the help language large, the Dutch a small label (buttons, chips, "other time"). */
-.keep-btn > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.keep-btn > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .keep-btn-gloss { font-size: 1.05rem; font-weight: 600; }
 .keep-btn-gloss.bi-swap .bi-help { display: none; }
 .keep-link {
@@ -2416,7 +2418,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .keep-stack, .reset-actions { display: flex; flex-direction: column; gap: 10px; }
 .keep-btn-small, .reset-wipe { flex-direction: row; gap: 10px; min-height: 52px; font-size: 0.95rem; }
 .keep-btn-text, .reset-wipe-text { display: flex; flex-direction: column; align-items: center; }
-.keep-btn-text > span[lang='nl'], .reset-wipe-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.keep-btn-text > span[lang='nl'], .reset-wipe-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .reset-wipe-text > span[lang='nl'] { opacity: 1; }
 .keep-hint-code { color: var(--ink-2); font-weight: 600; }
 .reset-actions { margin-top: 18px; }
@@ -2716,7 +2718,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Path: one Start (the next lesson); other open lessons a chevron. Every card has its picture. */
 .bay-pic { flex: none; width: 48px; height: 48px; }
 .bay-open .bay-pic { opacity: 0.6; }
-.bay-locked .bay-pic { opacity: 0.32; filter: grayscale(1); }
+.bay-locked .bay-pic { opacity: 0.32; }
 .bay-chev { flex: none; color: var(--ink-3); }
 /* The next lesson: Bram is its picture, so the small word picture (often Bram too) is left out;
    it comes back where Bram is hidden (very narrow screens, the all-topics list). */
@@ -2937,7 +2939,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .cert-btn { justify-content: flex-start; gap: 12px; min-height: 66px; padding: 10px 14px; text-align: start; }
 .cert-btn > svg { flex: none; }
 .cert-btn-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; }
-.cert-btn-gloss { font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.cert-btn-gloss { font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .cert-btn-gloss.bi-swap .bi-help { display: none; }
 .btn-primary .cert-btn-gloss { opacity: 1; color: var(--on-yellow-soft); }
 .cert-saved { margin-top: 12px; }
@@ -3132,7 +3134,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .remind-add { flex-direction: row; justify-content: center; gap: 12px; min-height: 62px; }
 .remind-add > svg { flex: none; }
 .remind-add-text { display: flex; flex-direction: column; align-items: center; min-width: 0; }
-.remind-add-nl { font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.remind-add-nl { font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .remind-add-text .bi { align-items: center; }
 /* On the after-day-1 screen Continue is the main button: "add to calendar" is an outline one. */
 .btn-line { background: var(--card); color: var(--ink-strong); border: 2px solid var(--edge); }
@@ -3165,7 +3167,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .cert-screen .screen-head h1 .bi { order: 1; font-size: 1em; font-weight: 600; }
 .cert-screen .screen-head h1 .bi.bi-swap > .bi-help { --help-size: 0.55em; }
 .cert-screen .screen-head h1 .cert-screen-nl { order: 2; font-size: 0.55em; font-weight: 500; color: var(--muted); }
-.cert-btn-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; }
+.cert-btn-text > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; opacity: 0.9; margin-block: -4px; }
 .cert-btn-text > .cert-btn-gloss { order: 1; font-size: 1.08rem; font-weight: 600; opacity: 1; }
 .cert-btn-text > .cert-btn-gloss.bi-swap > .bi-en:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 1.1em; }
 .cert-later > span[lang='nl'] { order: 2; font-size: 0.8rem; font-weight: 500; }
@@ -3525,13 +3527,33 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 
 /* The current block's sign: picture, titles, and a thin "2 / 4 lessons" line. */
 .rb-block {
-  display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 14px; row-gap: 10px; align-items: center;
-  padding: 14px; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 10px; row-gap: 9px; align-items: center;
+  padding: 14px 14px 10px; background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
 }
-.rb-pic {
-  flex: none; width: 72px; height: 72px; padding: 4px; border-radius: 50%;
-  background: var(--bg); border: 2px solid var(--line);
+/* The top of the sign is the topic's place (src/components/ThemeScene.tsx): the title on the left,
+   the topic's picture standing on the floor on the right, with the progress bar as the floor. */
+.rb-block > .rb-titles { grid-area: 1 / 1; z-index: 1; padding-bottom: 12px; }
+.rb-pic { flex: none; grid-area: 1 / 2; z-index: 1; align-self: end; width: 84px; height: 84px; margin-top: -6px; }
+.scene-back {
+  grid-area: 1 / 1 / 2 / -1; align-self: stretch; position: relative; min-width: 0; min-height: 76px;
+  margin: -14px -14px 0; overflow: hidden; border-radius: 14px 14px 0 0; pointer-events: none;
 }
+.scene-back::before { content: ''; position: absolute; top: 0; right: 0; bottom: 0; left: 0; background: currentColor; opacity: 0.2; }
+.scene-back svg {
+  position: absolute; right: 0; bottom: 0; height: 100%; width: auto; min-width: 100%;
+  /* It fades out towards the title, so no line runs through the words. */
+  -webkit-mask-image: linear-gradient(to left, #000 32%, transparent 54%); mask-image: linear-gradient(to left, #000 32%, transparent 54%);
+}
+[dir='rtl'] .scene-back svg { right: auto; left: 0; transform: scaleX(-1); }
+/* One muted colour per theme: scenery, never one of the four signal colours. */
+.scene-start { color: #568f9c; }
+.scene-safe { color: #c87446; }
+.scene-find { color: #6f7fa6; }
+.scene-job { color: #b1803f; }
+.scene-together { color: #b56b76; }
+.scene-rights { color: #8a739f; }
+.scene-life { color: #74965f; }
+.scene-sector { color: #66859a; }
 .rb-titles { display: flex; flex-direction: column; min-width: 0; }
 .rb-title { margin: 0; font-size: 1.35rem; font-weight: 600; line-height: 1.2; overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
 .rb-title .rb-main:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 1.08em; }
@@ -3540,9 +3562,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* On the coach link’s yellow light the faint grey (and in dark the muted ink) is under 4.5:1: the ink. */
 .rb-marked .rb-nl { color: var(--ink); }
 .rb-progress { grid-column: 1 / -1; display: flex; align-items: center; gap: 10px; }
-.rb-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--track); overflow: hidden; }
-.rb-bar-fill { display: block; height: 100%; border-radius: 3px; background: var(--right-ink); }
-/* A block-level fill starts at the inline start on its own: the right in RTL, like the lesson bar. */
+.rb-bar { flex: 1; display: flex; gap: 4px; height: 8px; }
+.rb-bar > span { flex: 1; border-radius: 4px; background: var(--track); }
+.rb-bar > .rb-bar-done { background: var(--right-ink); }
+/* A row of pieces starts at the inline start on its own: the right in RTL, like the lesson bar. */
 .rb-count { flex: none; display: inline-flex; align-items: baseline; gap: 5px; color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
 .rb-count-n { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
 /* A coach link: the block lights up for a moment (the existing unit-mark keyframes). */
@@ -3556,7 +3579,8 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .rb-lessons .bay-done .bay-title { font-size: 0.98rem; font-weight: 500; }
 .rb-lessons .bay-done .bay-marker { width: 30px; height: 30px; }
 .rb-lessons .bay-locked .bay-card { min-height: 44px; }
-.rb-lessons .bay-locked .bay-pic { width: 32px; height: 32px; opacity: 0.55; }
+/* What comes next, in its own colours: something to look forward to, not a switched-off row. */
+.rb-lessons .bay-locked .bay-pic { width: 36px; height: 36px; opacity: 0.9; margin-block: -4px; }
 .rb-lessons .bay-locked .bay-title { font-size: 0.95rem; }
 .rb-lessons .bay-locked .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; }
 
@@ -4174,8 +4198,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* "Without sound" is on: a small muted speaker beside the logo (a sign, not a button). */
 .sound-off-mark { display: inline-grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; color: var(--ink-2); background: var(--concrete-2, var(--bg)); cursor: default; }
 /* The topic page's sign: picture and progress side by side (its name is in the head). */
-.topic-sign { display: flex; align-items: center; gap: 14px; }
-.topic-sign .rb-progress { flex: 1; min-width: 0; }
+.topic-sign .rb-progress, .topic-sign-side { grid-column: 1 / -1; min-width: 0; }
 
 /* All topics: one row per topic, one tap per row (the list exception). */
 .topics { padding: 8px 16px 0; }
@@ -6279,3 +6302,28 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .wt-try .wt-try-help { font-size: 0.9rem; font-weight: 500; }
 .wt-demo { margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .wt-seg { transition: none; } }
+
+/* ---- "Herhaal vandaag": the rest after the words (src/components/Breather.tsx) ---- */
+.breather { display: flex; flex-direction: column; gap: 18px; padding-top: 8px; }
+.breather-top { display: flex; align-items: center; gap: 14px; }
+.breather-bram { flex: none; }
+.breather-title { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin: 0; font-size: 1.35rem; font-weight: 600; outline: none; }
+.breather-n { font-size: 2.6rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.breather-words { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.breather-word {
+  position: relative; display: grid; place-items: center; aspect-ratio: 1; padding: 4px;
+  background: var(--card); border: 2px solid var(--line); border-radius: 12px;
+}
+.breather-word > :first-child { max-width: 100%; height: auto; }
+.breather-check {
+  position: absolute; top: -7px; inset-inline-end: -5px; display: grid; place-items: center; width: 22px; height: 22px;
+  border-radius: 50%; background: var(--right-ink); color: var(--on-green);
+}
+.breather-actions { flex-direction: column; align-items: stretch; }
+.breather-actions .btn { flex: none; width: 100%; }
+.breather-go-text { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; line-height: 1.2; }
+.breather-time { font-size: 0.95rem; font-weight: 500; color: var(--on-yellow-soft); }
+.breather-done { min-height: 56px; gap: 10px; color: var(--ink); border-color: var(--edge); background: var(--card); }
+.daily-due-text { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.daily-due-text .daily-title { flex: none; }
+.daily-time { color: var(--muted); font-size: 0.92rem; line-height: 1.3; }

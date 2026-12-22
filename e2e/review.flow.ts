@@ -1,5 +1,5 @@
 import { expect, test } from '@playwright/test';
-import { finishLesson, openAsLearner, tapUntilChanged } from './helpers';
+import { finishLesson, lessonStep, openAsLearner, progress, tapUntilChanged } from './helpers';
 
 /**
  * Day 2 (the UX round, 19 December 2026): "Herhaal vandaag" fills the home, so the start test's
@@ -35,4 +35,32 @@ test('day 2: after "Herhaal vandaag" the start test is offered', async ({ page }
   }
   await expect(offer).toBeVisible();
   await expect(offer.locator('.toets-do')).toBeVisible();
+});
+
+/**
+ * The rest halfway "Herhaal vandaag" (22 December 2026, src/lib/breather.ts): first all the words,
+ * then go on or be done for today. Done there is done: the result comes at once, and the day counts.
+ */
+test('"Herhaal vandaag": after the words the learner may stop, and the day counts', async ({ page }) => {
+  test.setTimeout(120_000);
+  const now = new Date();
+  const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  const words = ['w.hallo', 'w.goedemorgen', 'w.dankjewel', 'w.ja', 'w.nee'];
+  await openAsLearner(page, {
+    completed: { 'l.hello': { best: 1, times: 1 } },
+    cards: Object.fromEntries(words.map((id) => [id, { box: 1, due: today }])),
+  });
+  await tapUntilChanged(page, page.locator('.home3 .daily-due'));
+  const done = page.locator('.breather-done');
+  for (let i = 0; i < 60 && !(await done.isVisible()); i++) await lessonStep(page);
+  await expect(done).toBeVisible();
+  await expect(page.locator('.breather-word')).toHaveCount(words.length);
+  // A tap right after the last answer is not taken (it may be meant for Continue, which stood there): again.
+  await expect(async () => {
+    if (await done.isVisible()) await done.click();
+    await expect(page.locator('.result-screen')).toBeVisible({ timeout: 1000 });
+  }).toPass({ timeout: 15_000 });
+  const saved = await progress(page);
+  expect(saved.reviewDay).toBe(today);
+  expect(saved.streak).toBe(1);
 });

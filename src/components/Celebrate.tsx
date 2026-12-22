@@ -286,7 +286,15 @@ export function LessonCelebration({ className }: { className?: string }) {
       {/* Room above the taller figures for Bram's bubble (12 December 2026): the scene is drawn 1.1
           times smaller in the same box (the same 320 : 260 shape, the floor where it was). */}
       <svg className="cel-svg" viewBox="-16 -26 352 286" focusable="false">
-        <rect className="cel-floor" x="34" y="246" width="252" height="7" rx="3.5" fill="var(--line)" />
+        {/* Where they stand: the hall, with a rack of boxes and the roller door (22 December 2026). */}
+        <g className="cel-place" fill="currentColor">
+          <rect x="-12" y="78" width="344" height="172" rx="18" opacity=".2" />
+          <path opacity=".2" d="M8 250V112h5v138zM74 250V112h5v138zM16 126h24v18H16zM44 120h22v24H44zM20 172h26v18H20zM50 176h18v14H50zM16 214h22v22H16zM42 208h28v28H42z" />
+          <path opacity=".34" d="M8 144h71v5H8zM8 190h71v5H8zM8 236h71v5H8zM26 126h4v7h-4zM53 120h4v8h-4zM31 172h4v7h-4zM54 208h4v8h-4z" />
+          <path opacity=".2" d="M236 250V118h80v132z" />
+          <path opacity=".34" d="M236 118h80v6h-80zM242 138h68v3h-68zM242 154h68v3h-68zM242 170h68v3h-68zM242 186h68v3h-68zM242 202h68v3h-68zM242 218h68v3h-68zM242 234h68v3h-68z" />
+        </g>
+        <rect className="cel-floor" x="-12" y="246" width="344" height="7" rx="3.5" fill="var(--line)" />
         <ellipse className="lv-shadow" cx="100" cy="247" rx="28" ry="4" fill="#000" opacity=".16" />
         <ellipse className="lv-shadow" cx="178" cy="247" rx="22" ry="3.4" fill="#000" opacity=".16" />
         <g className="lv-jada">

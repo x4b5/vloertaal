@@ -371,6 +371,7 @@ function defineStates(LANG) {
 
   // Home / route
   for (const st of ['new', 'mid', 'finished', 'shelf', 'pick', 'coach', 'done']) add(`route:${st}`, shot(`route&state=${st}`));
+  add('daily:rest', shot('breather'), null, { expect: '.breather-go ~ .breather-done' });
   add('route:daily-due', shot('route&state=mid&daily=due'));
   // Today's review done, a few words left: the small "Extra ronde" button, the lesson yellow.
   add('route:extra-few', shot('route&state=mid&daily=few'), null, { expect: '.daily-done .daily-extra' });

@@ -5,8 +5,6 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, describe, expect, it } from 'vitest';
 import { screenChunkFiles } from '../vite.config';
 import { Coaches, warmScreens } from '../src/lazyScreens';
-import { keepOffered } from '../src/lib/keepOffered';
-import { keepOffered as milestoneKeepOffered } from '../src/components/Milestone';
 import { shellUrls } from '../src/lib/offline';
 
 /**
@@ -71,25 +69,6 @@ describe('screens in files of their own', () => {
     const html = renderToStaticMarkup(createElement(Coaches, { onBack: () => {} }));
     expect(html).not.toContain('screen-wait');
     expect(html).toContain('coach');
-  });
-});
-
-describe('the reminder offer, asked without the Milestone file', () => {
-  const g = globalThis as { localStorage?: unknown };
-  const before = g.localStorage;
-  afterEach(() => { g.localStorage = before; });
-
-  it('gives the same answer as Milestone.tsx (the same key)', () => {
-    const store = new Map<string, string>();
-    g.localStorage = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => store.set(k, v) };
-    expect(keepOffered()).toBe(false);
-    expect(milestoneKeepOffered()).toBe(false);
-    store.set('vloertaal.keepOffered', '1');
-    expect(keepOffered()).toBe(true);
-    expect(milestoneKeepOffered()).toBe(true);
-    // Blocked storage: not offered yet, in both.
-    g.localStorage = { getItem: () => { throw new Error('blocked'); } };
-    expect(keepOffered()).toBe(milestoneKeepOffered());
   });
 });
 

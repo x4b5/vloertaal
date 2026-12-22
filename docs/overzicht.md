@@ -8,7 +8,7 @@ Vijf lijsten, in gewone taal:
 
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
-3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 18 momenten
+3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 19 momenten
 4. [Alle schermen](#4-alle-schermen): 35 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 51 plekken
 
@@ -105,7 +105,7 @@ Achter elkaar, in deze volgorde. Daarna terug naar Route.
 | --- | --- | --- | --- | --- |
 | 1 | **Certificaat behaald** | De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega". | Eén keer per onderwerp (in de voortgang). | `afterLessonSteps, src/lib/afterLesson.ts` |
 | 2 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 3 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm. | Eén keer (losse sleutel vloertaal.keepOffered). | `keepOffered, src/lib/keepOffered.ts` |
+| 3 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
 
 ### In een les of op een onderwerp
 
@@ -113,9 +113,10 @@ Kleine hulp, op het moment zelf.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Zeg het samen** | Voor het opnemen: bij de eerste spreekoefening ooit, of als de leerling 2 spreekoefeningen achter elkaar oversloeg. | In de voortgang. | `chorusDue, src/lib/chorus.ts` |
-| 2 | **Het handje doet het voor** | De eerste keer bij zin bouwen, paren verbinden en typen. | Eén keer per soort oefening (losse sleutel vloertaal:shown-how). | `src/components/ShowHow.tsx` |
-| 3 | **Ik ken dit al: korte check** | Op de pagina van een onderwerp: alleen in Taal, bij een deel van de thema's, na een goede eerste toets, als er nog lessen open zijn. | Eén check per onderwerp (in de voortgang). | `checkOffered, src/lib/instapCheck.ts` |
+| 1 | **Doorgaan of klaar voor vandaag** | Alleen in Taal, halverwege "Herhaal vandaag": na alle woorden (minstens 4), als er daarna nog 3 of meer stappen zijn. Wie stopt, is klaar: de dag telt mee. | Elke herhaling één keer. | `breatherIn, src/lib/breather.ts` |
+| 2 | **Zeg het samen** | Voor het opnemen: bij de eerste spreekoefening ooit, of als de leerling 2 spreekoefeningen achter elkaar oversloeg. | In de voortgang. | `chorusDue, src/lib/chorus.ts` |
+| 3 | **Het handje doet het voor** | De eerste keer bij zin bouwen, paren verbinden en typen. | Eén keer per soort oefening (losse sleutel vloertaal:shown-how). | `src/components/ShowHow.tsx` |
+| 4 | **Ik ken dit al: korte check** | Op de pagina van een onderwerp: alleen in Taal, bij een deel van de thema's, na een goede eerste toets, als er nog lessen open zijn. | Eén check per onderwerp (in de voortgang). | `checkOffered, src/lib/instapCheck.ts` |
 
 Wat voorgaat staat op twee plekken in de code, en de app leest ze zelf: `src/lib/momentOrder.ts` (de kaarten op Route, en de vragen en rijen op de uitslag) en `src/lib/afterLesson.ts` (na de uitslag). Deze lijst volgt die volgorde vanzelf.
 
@@ -244,7 +245,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | --- | --- | --- | --- |
 | De dag waarop Bram voor het laatst groette. | blijft staan | `vloertaal:greeted` | `src/lib/greeting.ts` |
 | Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd. | blijft staan | `vloertaal:gevoel` | `src/lib/feel.ts` |
-| Het aanbod van de herinnering en het beginscherm is getoond. | blijft staan | `vloertaal.keepOffered` | `src/lib/keepOffered.ts` |
+| Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil. | blijft staan | `vloertaal.keepOffered` | `src/lib/keepOffered.ts` |
 | Wanneer "Bewaar je voortgang" is getoond, en of het is weggetikt. | blijft staan | `vloertaal:backup-nudge` | `src/lib/backupNudge.ts` |
 | De dag waarop "Probeer het vandaag op je werk" voor het laatst stond. | blijft staan | `vloertaal:work-try` | `src/lib/workTry.ts` |
 | De zin waar "Gelukt?" nog naar vraagt, en van welke dag. | blijft staan | `vloertaal:work-try-ask` | `src/lib/workTry.ts` |

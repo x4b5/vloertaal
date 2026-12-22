@@ -1,10 +1,12 @@
 import { ShowHow } from './ShowHow';
+import { BreatherCard, BreatherChoices } from './Breather';
+import { breatherIn } from '../lib/breather';
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { goKnown, markGoKnown } from '../lib/goKnown';
 import { stillMotion } from '../lib/calm';
 import { BeNote } from './BeNote';
 import { lessonNlOnly } from '../content/taalBe';
-import type { Lesson, Sentence } from '../content/types';
+import type { Lesson, Sentence, Word } from '../content/types';
 import type { SectorChoice } from '../content/sectors';
 import { gloss, joinUi, said, saidLang, ui, withoutN, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiKey } from '../i18n/types';
@@ -325,6 +327,12 @@ function ButtonBlock({ icon }: { icon: 'check' | 'next' }) {
   );
 }
 
+/** The words asked in these steps, each once, in the order they came. */
+function wordsOf(steps: readonly Exercise[]): Word[] {
+  const words = steps.flatMap((e) => (e.kind === 'meaning' || e.kind === 'dutch' || e.kind === 'listen' || e.kind === 'type' ? [e.word] : []));
+  return words.filter((w, i) => words.findIndex((x) => x.id === w.id) === i);
+}
+
 type PlayerProps = Parameters<typeof LessonRun>[0];
 
 /**
@@ -370,7 +378,7 @@ export function LessonPlayer(props: PlayerProps) {
   return <LessonRun {...props} />;
 }
 
-function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false }: {
+function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false, breather: mayRest = false }: {
   lesson: Lesson;
   review: boolean;
   /** Fixed exercise list (used by the screenshot harness); normally built from the lesson. */
@@ -399,6 +407,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
    * answer (a mis-tap on "Start again" followed by Stop loses nothing).
    */
   fresh?: boolean;
+  /** "Herhaal vandaag" of the language course: a rest after the words, to go on or be done for today (src/lib/breather.ts). */
+  breather?: boolean;
   /** The learner's sector: later exercise kinds follow the place on their own path. */
   sector?: SectorChoice;
   /** The first lesson of "Uitdrukkingen en gezegden" is done: a lesson with a saying of its own shows it. */
@@ -484,6 +494,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [resumed] = useState(() => (saved ? restoreSave(saved, initial, (e, at) => forRetry(e, lesson, seed + at)) : null));
   const [queue, setQueue] = useState<Exercise[]>(() => resumed?.queue ?? [...initial, ...(repeats ?? [])]);
   const [index, setIndex] = useState(() => resumed?.index ?? startAt);
+  /** Where today's review rests (null: nowhere), and whether it rests now, with `index` already on the step after it. */
+  const [rest] = useState(() => (mayRest ? breatherIn(initial) : null));
+  const [resting, setResting] = useState(() => rest !== null && startAt === rest.at);
+  /** The rest comes once: when the words are done. */
+  const rested = useRef(resting);
   /** For each exercise queued after the built list: the built exercise it came back from (-1: given
    *  from outside, `repeats`), so the place can be saved (lib/resume.ts makeSave). */
   const retryFrom = useRef<number[]>(resumed ? [...saved!.repeats] : (repeats ?? []).map(() => -1));
@@ -809,17 +824,17 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // A new exercise starts at the top (the last one may have been scrolled to show its feedback).
   useEffect(() => {
     if (window.scrollY > 0) window.scrollTo({ top: 0, behavior: 'auto' });
-  }, [index]);
+  }, [index, resting]);
   // A new exercise: focus its question, so a screen reader starts there (typing keeps the input).
   useEffect(() => {
-    if (queue[index]?.kind === 'type' && document.activeElement?.tagName === 'INPUT') return;
+    if (!resting && queue[index]?.kind === 'type' && document.activeElement?.tagName === 'INPUT') return;
     // A card without a question (a saying) marks its heading with data-prompt.
     const h = slideRef.current?.querySelector<HTMLElement>('.prompt, [data-prompt]');
     if (!h) return;
     h.tabIndex = -1;
     h.focus({ preventScroll: true });
-    // Only the index matters: the queue grows when a mistake is queued, on the same exercise.
-  }, [index]); // eslint-disable-line react-hooks/exhaustive-deps
+    // Only the index (and the rest) matters: the queue grows when a mistake is queued, on the same exercise.
+  }, [index, resting]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** The exercise on screen comes back once at the end, in a new form (lib/exercises.ts forRetry). */
   function queueRetry() {
@@ -990,21 +1005,24 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     } else {
       leave();
       setIndex(i);
+      if (rest && !rested.current && i >= rest.at && i < initial.length) { rested.current = true; setResting(true); }
     }
   }
+  /** On after the rest: the step that waited. */
+  const goOn = () => { reset(); leave(); setResting(false); };
 
   // Offline, a listening step on screen whose clip turned out not to be on the phone (the lesson
   // was opened again on it, or the connection went while it waited): left out like the next ones,
   // as "Without sound" does (counted as skipped). The line "Geen internet" says why.
   useEffect(() => {
-    if (!onPhone || checked || audioOff || !needsAudio(ex) || !cantBeHeard(ex)) return;
+    if (!onPhone || resting || checked || audioOff || !needsAudio(ex) || !cantBeHeard(ex)) return;
     reset();
     if (index < initial.length) skipped.current += 1;
     moveOn(index + 1);
-  }, [onPhone]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [onPhone, resting]); // eslint-disable-line react-hooks/exhaustive-deps
 
   /** The read page this question goes with (lib/exercises.ts readBackAt), while it is unanswered. */
-  const backTo = checked ? null : readBackAt(queue, index, initial.length);
+  const backTo = checked || resting ? null : readBackAt(queue, index, initial.length);
   /** Back to that page to read it again: nothing is graded there, so nothing is lost; its
    *  Continue comes back to this question. */
   function readBack() {
@@ -1051,10 +1069,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }
   const verdict: 'right' | 'wrong' | undefined = checked && answer && isGraded(ex) ? (answer.correct ? 'right' : 'wrong') : undefined;
   const props = { lang, locked: checked, onAnswer, verdict, run, misses };
-  const key = `${index}`;
+  const key = resting ? 'rest' : `${index}`;
   // Continue comes once "Zeg het hardop" is done on a card that asks it (src/lib/goHold.ts): grey until
   // then, then filling in half a second; only the first time the card comes by.
-  const holdId = goHoldId(ex, lang);
+  const holdId = resting ? undefined : goHoldId(ex, lang);
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
   const goHold = useRef<GoHold | null>(null);
@@ -1089,6 +1107,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     if (checked) next();
     else check();
   };
+  /** "Klaar voor vandaag" comes where Continue was: a second, quick tap meant for Continue must not
+   *  end the review. */
+  const restTap = (go: () => void) => { if (performance.now() - footChanged.current >= 600) go(); };
   let body: React.ReactNode;
   switch (ex.kind) {
     // "Zeg het hardop" under a new word's card asks to say it softly without sound (src/lib/sayAloud.ts).
@@ -1273,7 +1294,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const typing = ex.kind === 'type' && !typePick && writingInput(lang) === 'keys';
 
   /** The footer button: Continue after an answer, Check while typing (nothing before a tap). */
-  const showGo = !speakRating && Boolean(checked || answer || typing);
+  const showGo = !resting && !speakRating && Boolean(checked || answer || typing);
   /** The footer button is Continue (not Check): after the answer, or on a step that only goes on. */
   const goIsContinue = (checked && swapped) || autoContinue;
   // A plain right answer where the screen already shows the Dutch and its meaning (the word in
@@ -1416,7 +1437,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       <div className="player-body" ref={bodyRef} inert={askQuit || askReport}>
         <div className="ex-ghost" ref={ghostRef} aria-hidden />
         {/* The first time a kind of exercise comes: a hand shows where to tap, once (ShowHow). */}
-        <ShowHow key={`how-${key}`} kind={!isCheck && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
+        <ShowHow key={`how-${key}`} kind={!isCheck && !resting && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
         <div className={`ex-slide ${entering ? 'ex-enter' : ''}`} key={key} ref={slideRef}>
         {/* A question in parts on more pages: the back arrow to the page before, to read it again. */}
         {backTo !== null && <div className="ex-back"><ChromeBack lang={lang} onBack={readBack} /></div>}
@@ -1427,7 +1448,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         {/* The kind of exercise is not labelled ("BETEKENIS"): the question says it ("Vloertaal
             rustiger", docs/rustiger.md). Only what tells something stays: the mistakes still to
             come back, and a work-rules card's own task ("Reken het uit"). */}
-        {(repeatsLeft > 0 || ex.kind === 'card') && <div className="ex-tag">
+        {!resting && (repeatsLeft > 0 || ex.kind === 'card') && <div className="ex-tag">
           {repeatsLeft > 0 ? (
             <>
               {/* Retry phase: the mistakes come back, and the learner sees how many are left. */}
@@ -1440,9 +1461,9 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             <KindTag kind={typePick ? 'listen' : ex.kind} lang={lang} nlLabel={ex.kind === 'card' ? cardTag(ex.step) : undefined} />
           )}
         </div>}
-        {body}
+        {resting && rest ? <BreatherCard words={wordsOf(initial.slice(0, rest.at))} right={wordResults.current} lang={lang} /> : body}
         {/* The pause sheet's "Zonder geluid", right where it is needed (src/lib/skipSound.ts). */}
-        {offerSkipSound(ex, { checked, soundOff }) && (
+        {!resting && offerSkipSound(ex, { checked, soundOff }) && (
           <button type="button" className="skip-sound" onClick={skipSoundThisLesson}>
             <SpeakerOffIcon size={18} />
             <Bi text={ui('cantListen', lang)} />
@@ -1454,8 +1475,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       </ReadAloudMode.Provider>
       {/* With nothing in it yet (an answer is a tap on an option), the footer takes no room, so it
           never covers the last option; a still chevron (not a button) then says there is more. */}
-      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit || askReport}>
-        {moreBelow && !checked && !showGo && (
+      <footer className={`player-foot ${footStatic ? 'foot-static' : ''} ${moreBelow ? 'foot-more' : ''} ${!showGo && !feedback && !resting ? 'foot-empty' : ''}`} ref={footRef} inert={askQuit || askReport}>
+        {moreBelow && !checked && !showGo && !resting && (
           <span className="foot-more-hint" aria-hidden><ChevronDownIcon size={22} /></span>
         )}
         {/* More of the exercise underneath: a visible "more" chevron (the shadow alone is easy to miss). */}
@@ -1512,7 +1533,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {fbMore && <span className="feedback-more" aria-hidden><ChevronDownIcon size={20} /></span>}
             </div>
           )}
-          <div className="foot-actions">
+          {resting && rest ? <BreatherChoices minutes={rest.minutes} lang={lang} onGo={() => restTap(goOn)} onDone={() => restTap(finish)} /> : <div className="foot-actions">
             {/* One button per exercise. A tap on an option is the answer, so before it there is no
                 button at all; only typing has Check (disabled until something is typed). After
                 the answer it keeps focus and becomes Continue in the outcome's colour. While a
@@ -1536,7 +1557,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
               {held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
-          </div>
+          </div>}
         </div>
       </footer>
       {askReport && <ReportSheet lang={lang} href={reportHref} onBack={() => setAskReport(false)} />}

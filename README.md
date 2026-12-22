@@ -66,7 +66,8 @@ Hulptalen in het spoor Taal:
 - **Lespad**: de app kiest het volgende onderwerp, passend bij je sector. Bij **Alle onderwerpen**
   kies je zelf: op thema of op volgorde.
 - **Herhaal vandaag**: elke dag een korte herhaling van wat je het minst goed kent (gespreid
-  herhalen).
+  herhalen). Eerst alleen je woorden, ongeveer 2 minuten; daarna kies je: doorgaan of klaar voor
+  vandaag.
 - **Certificaat** per afgerond onderwerp, een **zakkaart** met de belangrijkste zinnen, en bij 3, 7,
   14 en 30 dagen op rij een kort **"Wist je dat?"**.
 - **Bram**, de collega met de V op zijn helm: zegt rustig één zin, zonder schuldgevoel en zonder

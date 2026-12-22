@@ -27,7 +27,8 @@ import type { Access } from '../lib/access';
 import { dayKey, emptyProgress, workWeek, type Progress } from '../lib/progress';
 import { Milestone, StreakStopped } from '../components/Milestone';
 import { BootFailed } from '../components/Splash';
-import { askAgainLine, dailyCard, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
+import { breatherIn } from '../lib/breather';
+import { askAgainLine, dailyCard, dailyLesson, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
 import { REVIEW_FIRST_ABOVE } from '../lib/pace';
 import { CAST, Character, type Mood } from '../components/Characters';
 import { getHelpLanguage } from '../i18n';
@@ -388,6 +389,18 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // wrong one the 2nd (a true/false shot uses a true statement). &retry=1: the step comes back
   // as a mistake at the end.
   if (shot === 'rule') return <RuleShot quiet={quiet} lang={getHelpLanguage((lang ?? 'nl') as LangCode, gender)} q={q} />;
+  if (shot === 'breather') {
+    // The rest halfway "Herhaal vandaag" (src/lib/breather.ts): /?shot=breather&lang=pl; &at=0 plays the review from its first word.
+    const words = units.slice(0, 2).flatMap((u) => u.lessons).flatMap((l) => l.words).slice(3, 13);
+    const review = dailyLesson(words.map((w) => w.id));
+    const list = buildLesson(review, { review: true, seed: 1 });
+    return (
+      <QuietLesson
+        quiet={quiet} lesson={review} review breather lang={getHelpLanguage((lang ?? 'pl') as LangCode, gender)}
+        exercises={list} startAt={Number(q.get('at') ?? breatherIn(list)?.at ?? 0)} onQuit={() => {}} onFinish={() => {}}
+      />
+    );
+  }
   // "Herhaal vandaag" of the work-rules track: /?shot=daily&lang=nl, the questions of the first
   // two rules units (at most 6, lib/spaced.ts dailyRuleLesson), best option first; &at=2 the third.
   if (shot === 'daily') {

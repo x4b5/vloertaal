@@ -1,3 +1,4 @@
+import { BREATHER_MINUTES, breatherLikely } from '../lib/breather';
 import { breakable } from '../lib/dutch';
 import { stillMotion } from '../lib/calm';
 import { LessonCelebration } from './Celebrate';
@@ -698,6 +699,8 @@ export function DailyReview({ card, lang, onDaily, lead = false }: { card: Daily
     );
   }
   if (card.state === 'due') {
+    // How short it is (the button's name says "a few minutes" already): the words, after which the review rests (src/lib/breather.ts). Not for the work rules.
+    const time = !dutchUi(lang) && breatherLikely(card.due) ? fillCount('nextMinutesN', BREATHER_MINUTES, lang) : null;
     return (
       <button
         type="button"
@@ -708,7 +711,10 @@ export function DailyReview({ card, lang, onDaily, lead = false }: { card: Daily
       >
         <span className="daily-icon" aria-hidden><CalendarIcon size={28} /></span>
         <span className="daily-n" aria-hidden>{card.due}</span>
-        <Bi className="daily-title" text={ui('reviewToday', lang)} />
+        <span className="daily-due-text">
+          <Bi className="daily-title" text={ui('reviewToday', lang)} />
+          {time && <Bi className="daily-time" text={time} />}
+        </span>
         <ChevronIcon size={26} className="daily-go" />
       </button>
     );
