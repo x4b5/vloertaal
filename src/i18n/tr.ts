@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'Soruların mı var? Danışmanına sor:', // nieuw, nalezen
     workTryWhen: 'Şu durumda:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: 'O zaman şunu söyle:', // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'Haftanın görevi', // nieuw, nalezen
+    weekLesson: 'Dersi yap', // nieuw, nalezen
+    weekSay: 'Bunu bu hafta işte söyle', // nieuw, nalezen
+    weekTell: 'Grubuna anlat', // nieuw, nalezen
     colleagueCard: 'İş arkadaşın için', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: 'Bunu Hollandaca konuşan bir iş arkadaşına göster. Pratik yapmana nasıl yardım edebileceği yazıyor.', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: 'İş arkadaşına gönder', // nieuw, nalezen // nagelezen AI 28 nov

@@ -674,6 +674,11 @@ export const uiEn = {
   /* "Probeer het vandaag": the if-then plan (src/components/WorkTry.tsx): the moment, then the sentence. */
   workTryWhen: 'When:',
   workTryThen: 'Then say:',
+  /* "Weekopdracht" (src/components/Week.tsx): a coach's task for the group: the lesson, the sentence, tell the group. */
+  weekTask: 'Task of the week',
+  weekLesson: 'Do the lesson',
+  weekSay: 'Say this at work this week',
+  weekTell: 'Tell your group',
   /* "Voor je collega" (src/components/ColleagueCard.tsx, the Hulp tab): a card for a Dutch-speaking colleague. */
   colleagueCard: 'For your colleague',
   colleagueCardHint: 'Show this to a colleague who speaks Dutch. It says how they can help you practise.',

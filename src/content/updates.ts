@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-22',
     items: [
+      'Nieuw voor begeleiders met een groep: de weekopdracht. Kies een onderwerp en één zin, en deel de link in jullie groepsapp. Iedereen doet dezelfde les, zegt de zin op het werk en vertelt het de groep. De opdracht staat 7 dagen in de app van de leerling. Er gaat niets naar een server.',
       'Nieuw: een verhaal in tien delen. Jij bent de nieuwe collega en vindt een briefje zonder naam. Wie schrijft de briefjes? Na je eerste les of herhaling van de dag komt er een nieuw deel. Oefen je een dag niet, dan wacht het verhaal op je. Teruglezen kan bij Hulp. In alle hulptalen.',
       '"Herhaal vandaag" begint nu kort: eerst alleen je woorden, ongeveer 2 minuten. Daarna kies je: doorgaan met zinnen en gesprekjes, of klaar voor vandaag. Stop je dan, dan telt je dag gewoon mee.',
       'De lessen zien er vrolijker uit. Elk thema heeft een eigen plek als achtergrond, zoals een bouwplaats, een straat met kantoren of huizen aan de gracht. En de lessen die nog komen, zie je nu in kleur.',

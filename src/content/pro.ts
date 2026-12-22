@@ -36,9 +36,10 @@ export interface ProSection {
   /**
    * What the page itself adds after the texts: the facts with their sources (src/content/facts.ts
    * COACH_FACTS), a link per topic (the app: share it; the site: open it), or the table of "Wat kun
-   * je nu?" (src/content/kunJeNu.ts: topic, sentences, what they fit).
+   * je nu?" (src/content/kunJeNu.ts: topic, sentences, what they fit), or the maker of the
+   * "Weekopdracht" (the app only: src/components/WeekMaker.tsx).
    */
-  extra?: 'facts' | 'topics' | 'kunjenu';
+  extra?: 'facts' | 'topics' | 'kunjenu' | 'week';
   /** The drawer the section folds into (PRO_DRAWERS); none = always open. */
   drawer?: ProDrawerId;
 }
@@ -90,7 +91,7 @@ export const COACH_STEPS_TITLE = 'In drie stappen';
 export const COACH_STEPS: { lead: string; text: string }[] = [
   { lead: 'Stuur de link, of print het briefje.', text: 'Stuur de link in de taal van je kandidaat, bijvoorbeeld vloertaal.nl/pl. Of print op vloertaal.nl/briefje een A4 met een QR-code. Spreekt je kandidaat al Nederlands? Dan is er een briefje in het Nederlands.' },
   { lead: 'Doe samen de eerste les.', text: 'Op de eigen telefoon, het liefst op wifi. Reken de eerste keer op 20 à 30 minuten: je kandidaat kiest eerst taal, werk en land, en doet dan de eerste les. Daarna oefent je kandidaat zelf, liefst elke dag tien minuten.' },
-  { lead: 'Kijk elke week samen naar de kaart.', text: 'Je kandidaat tikt op Hulp en dan op “Voor je begeleider”, en kiest zelf wat je ziet. Praat over wat lukte en wat lastig was. Past een onderwerp bij het werk? Stuur de link van dat onderwerp (bij “Zo zet je het in”). Die werkt in Taal en in Werkregels.' },
+  { lead: 'Kijk elke week samen naar de kaart.', text: 'Je kandidaat tikt op Hulp en dan op “Voor je begeleider”, en kiest zelf wat je ziet. Praat over wat lukte en wat lastig was. Past een onderwerp bij het werk? Stuur de link van dat onderwerp (bij “Zo zet je het in”). Die werkt in Taal en in Werkregels. Heb je een groep? Stuur dan elke week een weekopdracht (ook daar).' },
 ];
 
 export const COACH_PITCH = 'Een gratis app die kandidaten de werkvloer uitlegt, in hun eigen taal.';
@@ -107,6 +108,15 @@ export const COACH_SHARE = {
   // "via=begeleider": an arrival through this link is counted (src/lib/count.ts countArrival).
   url: 'https://vloertaal.nl/voor-begeleiders/?via=begeleider',
 } as const;
+
+/**
+ * "Weekopdracht" (src/lib/week.ts): the message for the group (src/components/WeekMaker.tsx; the link
+ * follows), and what a learner sends back, or not (src/components/Week.tsx). Short and plain: whoever reads
+ * it is learning Dutch.
+ */
+export const weekMessage = (onderwerp: string, zin: string): string =>
+  `Weekopdracht: ${onderwerp}\n\n1. Open de link en doe de les.\n2. Zeg deze zin op je werk: “${zin}”\n3. Gelukt? Vertel het hier in de groep.`;
+export const WEEK_TOLD = 'Gelukt! Ik heb het op mijn werk gezegd: “{zin}”';
 
 /** The same message as a WhatsApp and a mail link (the website has no share sheet of its own). */
 export function coachShareLinks(): { whatsapp: string; mail: string } {
@@ -217,6 +227,17 @@ export const proSections: ProSection[] = [
     drawer: 'background', id: 'p.facts', emoji: '📊', title: 'Waarom Nederlands leren? De feiten',
     body: [],
     extra: 'facts',
+  },
+  {
+    // The group's task of the week (docs/weekopdracht.md, 22 December 2026).
+    drawer: 'use', id: 'p.week', emoji: '🎯', title: 'Weekopdracht voor je groep',
+    body: ['Kies één zin en stuur hem in jullie groepsapp. Iedereen doet dezelfde les en zegt de zin die week op het werk. Praat er aan het eind van de week samen over. In de app van je leerling staat de opdracht 7 dagen klaar, met uitleg in de eigen taal.'],
+    lines: [
+      { lead: 'Meedoen is vrijwillig.', text: 'Vraag wat lukte, niet wie het niet deed. Je ziet alleen wat iemand zelf vertelt of stuurt: er gaat niets naar een server.' },
+      { lead: 'Maak hem in de app.', text: 'Bij Over, Voor begeleiders en werkgevers, in de lade “Zo zet je het in”.' },
+      { lead: 'Een iPhone met Vloertaal op het beginscherm?', text: 'Daar opent de link in de browser, zonder de eigen voortgang. Vraag die leerling om de zin over te nemen en de les in de app te zoeken.' },
+    ],
+    extra: 'week',
   },
   {
     drawer: 'use', id: 'p.group', emoji: '👥', title: 'Zo zet je het in, ook met een groep',

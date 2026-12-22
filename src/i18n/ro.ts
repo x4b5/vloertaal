@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'Ai întrebări? Întreabă-ți îndrumătorul:', // nieuw, nalezen
     workTryWhen: 'Când:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Atunci spune:', // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'Sarcina săptămânii', // nieuw, nalezen
+    weekLesson: 'Fă lecția', // nieuw, nalezen
+    weekSay: 'Spune asta la muncă săptămâna aceasta', // nieuw, nalezen
+    weekTell: 'Spune-i grupului tău', // nieuw, nalezen
     colleagueCard: 'Pentru colegul tău', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: 'Arată asta unui coleg care vorbește olandeză. Scrie cum te poate ajuta să exersezi.', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: 'Trimite-l colegului', // nieuw, nalezen // nagelezen AI 28 nov

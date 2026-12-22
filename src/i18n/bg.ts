@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'Въпроси? Попитай своя наставник:', // nieuw, nalezen
     workTryWhen: 'Кога:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тогава кажи:', // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'Задача на седмицата', // nieuw, nalezen
+    weekLesson: 'Направи урока', // nieuw, nalezen
+    weekSay: 'Кажи това на работа тази седмица', // nieuw, nalezen
+    weekTell: 'Кажи на групата си', // nieuw, nalezen
     colleagueCard: 'За колегата', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: 'Покажи това на колега, който говори нидерландски. Там пише как може да ти помогне да се упражняваш.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     colleagueShare: 'Изпрати на колегата', // nieuw, nalezen // nagelezen AI 28 nov

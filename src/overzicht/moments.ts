@@ -8,6 +8,7 @@ import { KEEP_AGAIN_DAYS } from '../lib/keepOffered';
 import { FLAWLESS_RUN } from '../lib/pace';
 import { STREAK_TIERS } from '../lib/progress';
 import { REASON_AFTER } from '../lib/reason';
+import { WEEK_DAYS } from '../lib/week';
 import { STORY_PARTS } from '../lib/verhaal';
 import { END_DAYS, END_UNITS, INSTAP_FROM_LESSONS, INSTAP_UNTIL_LESSONS } from '../lib/toets';
 
@@ -53,6 +54,7 @@ export const MOMENTS: Moment[] = [
   { id: 'bewaar', key: 'nudge', plek: 'thuis-kaart', naam: 'Bewaar je voortgang', wanneer: `Alleen op een telefoon die de voortgang kan kwijtraken, na ${NUDGE_FIRST} lessen. Daarna pas weer na ${NUDGE_AGAIN} lessen.`, onthoudt: 'Losse sleutel vloertaal:backup-nudge.', code: 'nudgeDue, src/lib/backupNudge.ts' },
   { id: 'waarom', key: 'reason', plek: 'thuis-kaart', naam: 'Waarom leer jij Nederlands?', wanneer: `Na ${REASON_AFTER} lessen, tot de leerling antwoordt of het wegzet.`, onthoudt: 'Eén keer (in de voortgang).', code: 'reasonDue, src/lib/reason.ts' },
 
+  { id: 'week', plek: 'thuis-regel', naam: 'Weekopdracht', wanneer: `Na een link van de begeleider, ${WEEK_DAYS} dagen lang, tot "Ja, gelukt". Staat ook bij Hulp.`, onthoudt: 'Losse sleutel vloertaal:week-task.', code: 'weekHere, src/lib/week.ts' },
   { id: 'gelukt', plek: 'thuis-regel', naam: 'Gelukt?', wanneer: 'De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel).', onthoudt: 'Losse sleutel vloertaal:work-try-ask.', code: 'geluktDue, src/lib/workTry.ts' },
   { id: 'toets', plek: 'thuis-regel', naam: 'Wat ken je al?', wanneer: `De eerste toets: vanaf ${INSTAP_FROM_LESSONS} les tot en met ${INSTAP_UNTIL_LESSONS} lessen. De tweede: na ${END_DAYS} dagen of ${END_UNITS} onderwerpen. Ook na de uitslag van "Herhaal vandaag", als één vraag (anders is op dag 2 geen plek op de startpagina).`, onthoudt: 'In de voortgang.', code: 'toetsOffer, src/lib/toets.ts' },
 

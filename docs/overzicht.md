@@ -8,9 +8,9 @@ Vijf lijsten, in gewone taal:
 
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
-3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
-4. [Alle schermen](#4-alle-schermen): 37 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 51 plekken
+3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 21 momenten
+4. [Alle schermen](#4-alle-schermen): 38 schermen
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 52 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -82,8 +82,9 @@ Alleen zolang er plek is: hooguit drie dingen om op te tikken.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Gelukt?** | De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel). | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
-| 2 | **Wat ken je al?** | De eerste toets: vanaf 1 les tot en met 3 lessen. De tweede: na 28 dagen of 3 onderwerpen. Ook na de uitslag van "Herhaal vandaag", als één vraag (anders is op dag 2 geen plek op de startpagina). | In de voortgang. | `toetsOffer, src/lib/toets.ts` |
+| 1 | **Weekopdracht** | Na een link van de begeleider, 7 dagen lang, tot "Ja, gelukt". Staat ook bij Hulp. | Losse sleutel vloertaal:week-task. | `weekHere, src/lib/week.ts` |
+| 2 | **Gelukt?** | De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel). | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
+| 3 | **Wat ken je al?** | De eerste toets: vanaf 1 les tot en met 3 lessen. De tweede: na 28 dagen of 3 onderwerpen. Ook na de uitslag van "Herhaal vandaag", als één vraag (anders is op dag 2 geen plek op de startpagina). | In de voortgang. | `toetsOffer, src/lib/toets.ts` |
 
 ### Op de uitslag na een les
 
@@ -155,6 +156,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Uitslag van de korte check** | Genoeg goed: de lessen van het onderwerp zijn afgevinkt. | Na de korte check. |
 | **Luister op de werkvloer** | Een geluidsscène om naar te luisteren. | De pagina van een onderwerp. |
 | **Mijn woorden** | De woorden van je lessen per onderwerp: plaatje, betekenis, het woord met luidspreker, en een rondje voor nieuw, bijna of zeker (het vakje in Herhaal vandaag). Alleen lezen. | Een tik op "N woorden" bovenaan de startpagina (taalcursus). |
+| **Weekopdracht** | De opdracht van je begeleider: doe de les, zeg de zin op je werk, vertel het je groep. | De link van de begeleider. Daarna een regel op Route (als er plek is) en een rij bij Hulp, 7 dagen lang. |
 | **Gelukt?** | Heb je de zin van gisteren op je werk gezegd? | De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling). |
 | **Gelukt!** | Bram zegt hoeveel zinnen je al op je werk hebt gezegd. | Na "Ja, gelukt". |
 
@@ -214,7 +216,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 50 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 51 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -242,7 +244,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De anonieme telling uitgezet. | blijft staan | `vloertaal:count-off` | `src/lib/count.ts` |
 | Het niveau van de ingevulde code (volledig, proef of sneak preview). | blijft staan | `vloertaal.access` | `src/lib/access.ts` |
 
-### Al gezien of al gevraagd (12)
+### Al gezien of al gevraagd (13)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
@@ -258,6 +260,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De regel "deze telefoon heeft geen Nederlandse stem" is getoond. | blijft staan | `vloertaal:no-voice-noted` | `src/components/RulesHelp.tsx` |
 | De uitleg bij de knop Melden is getoond. | blijft staan | `vloertaal:report-hint` | `src/lib/report.ts` |
 | Wanneer de browser voor het laatst is gevraagd de voortgang te bewaren. | blijft staan | `vloertaal:persist-asked` | `src/lib/install.ts` |
+| De weekopdracht uit een link: welke les, sinds welke dag (7 dagen lang), en of de zin gezegd is. | blijft staan | `vloertaal:week-task` | `src/lib/week.ts` |
 
 ### Techniek (13)
 

@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'ሕቶ ኣለካ፧ ንመራሒኻ ሕተት፦', // nieuw, nalezen
     workTryWhen: 'ኩነታት:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: { m: 'ሽዑ በል:', f: 'ሽዑ በሊ:', x: 'ሽዑ በሉ:' }, // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'ናይ ሰሙን ዕዮ', // nieuw, nalezen
+    weekLesson: { m: 'ነቲ ትምህርቲ ስርሓዮ', f: 'ነቲ ትምህርቲ ስርሕዮ', x: 'ነቲ ትምህርቲ ስርሕዎ' }, // nieuw, nalezen
+    weekSay: { m: 'ነዚ ኣብዚ ሰሙን ኣብ ስራሕ በሎ', f: 'ነዚ ኣብዚ ሰሙን ኣብ ስራሕ በልዮ', x: 'ነዚ ኣብዚ ሰሙን ኣብ ስራሕ በልዎ' }, // nieuw, nalezen
+    weekTell: { m: 'ንጉጅለኻ ንገሮም', f: 'ንጉጅለኺ ንገርዮም', x: 'ንጉጅለኹም ንገርዎም' }, // nieuw, nalezen
     colleagueCard: 'ንብጻይ ስራሕ', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: { m: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእዮ። ከመይ ጌሩ ክሕግዘካ ከም ዝኽእል ተጻሒፉ ኣሎ።', f: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእይዮ። ከመይ ጌሩ ክሕግዘኪ ከም ዝኽእል ተጻሒፉ ኣሎ።', x: 'እዚ ንሆላንድኛ ዝዛረብ ብጻይ ስራሕ ኣርእዩዎ። ከመይ ጌሩ ክሕግዘኩም ከም ዝኽእል ተጻሒፉ ኣሎ።' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: { m: 'ናብ ብጻይካ ስደዶ', f: 'ናብ ብጻይኪ ስደድዮ', x: 'ናብ ብጻይኩም ስደዱዎ' }, // nieuw, nalezen // nagelezen AI 28 nov

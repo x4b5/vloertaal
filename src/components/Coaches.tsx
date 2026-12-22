@@ -10,6 +10,7 @@ import { CheckIcon, ChevronDownIcon } from './Icons';
 import { loadAccess } from '../lib/access';
 import { demoJustStopped, demoOn, forgetDemoStopped, restartApp, startDemo } from '../lib/demo';
 import { countShare } from '../lib/count';
+import { WeekMaker } from './WeekMaker';
 import { ChromeBack } from './ChromeBack';
 import type { HelpLanguage } from '../i18n/types';
 import { groupByTheme } from '../content/themes';
@@ -31,7 +32,8 @@ import { KUN_REGELS, KUN_TAAL, kunOnderwerpenNu, niveauLabel, type KunOnderwerp 
  * each (a list, the named exception to "at most three"). Shares with the phone's share sheet, or
  * copies the link. Outside the list: the mail address, the demo and "Stuur door aan een collega" (one
  * over the house rule of three, the owner's choice of 9 November 2026: this page is for professionals;
- * the site's other links stay text here). Also straight from the address with #begeleiders (App.tsx), without a language
+ * the site's other links stay text here). "Weekopdracht voor je groep" (WeekMaker.tsx) is a small form in
+ * the closed drawer "Zo zet je het in". Also straight from the address with #begeleiders (App.tsx), without a language
  * choice or code first.
  */
 export function Coaches({ onBack, lang }: { onBack: () => void; /** The learner's help language: the back arrow says Back in it too. */ lang?: HelpLanguage }) {
@@ -89,7 +91,7 @@ export function Coaches({ onBack, lang }: { onBack: () => void; /** The learner'
       <ShowCandidate />
       <ShareWithColleague />
       {proLayout().map((block) => {
-        const section = (s: ProSection) => <Section key={s.id} s={s}>{s.extra === 'topics' ? topics : s.extra === 'facts' ? <Facts /> : s.extra === 'kunjenu' ? <KunTabel /> : null}</Section>;
+        const section = (s: ProSection) => <Section key={s.id} s={s}>{s.extra === 'topics' ? topics : s.extra === 'facts' ? <Facts /> : s.extra === 'kunjenu' ? <KunTabel /> : s.extra === 'week' ? <WeekMaker /> : null}</Section>;
         if (block.kind === 'open') return section(block.section);
         // A drawer: closed at first, its sections inside (the page was about twenty screens long).
         return (

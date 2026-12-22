@@ -45,7 +45,7 @@ function staticGraph(entry: string): Set<string> {
   return new Set([...seen].map((f) => relative(ROOT, f).split('\\').join('/')));
 }
 
-const LAZY = ['Settings', 'PocketCard', 'Milestone', 'Keep', 'Coaches', 'Admin', 'Certificate', 'Scene', 'Verhaal'];
+const LAZY = ['Settings', 'PocketCard', 'Milestone', 'Keep', 'Coaches', 'Admin', 'Certificate', 'Scene', 'Verhaal', 'Week', 'WeekMaker'];
 
 describe('screens in files of their own', () => {
   it('are not in the main file: no static import reaches them from the entry', () => {
@@ -61,7 +61,7 @@ describe('screens in files of their own', () => {
   it('are loaded with import() of a src/components/ file (how the build finds them for offline use)', () => {
     const code = readFileSync(join(ROOT, 'src/lazyScreens.tsx'), 'utf8');
     const targets = [...code.matchAll(/import\('([^']+)'\)/g)].map((m) => m[1]);
-    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Coaches', './components/Milestone', './components/PocketCard', './components/Scene', './components/Settings', './components/Verhaal']);
+    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Coaches', './components/Milestone', './components/PocketCard', './components/Scene', './components/Settings', './components/Verhaal', './components/Week']);
   });
 
   it('render at once, without the waiting screen, once their file is here', async () => {

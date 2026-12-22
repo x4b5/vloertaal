@@ -75,7 +75,7 @@ describe('Voor begeleiders en werkgevers: in the app and on the site, from one s
   const site = coachPage();
 
   it('has the professionals’ sections, in this order', () => {
-    expect(proSections.map((s) => s.id)).toEqual(['p.what', 'p.story', 'p.beta', 'p.who', 'p.voices', 'p.privacy', 'p.facts', 'p.group', 'p.day1', 'p.phone', 'p.comm', 'p.weekplan', 'p.kunjenu', 'p.entree', 'p.contact']);
+    expect(proSections.map((s) => s.id)).toEqual(['p.what', 'p.story', 'p.beta', 'p.who', 'p.voices', 'p.privacy', 'p.facts', 'p.week', 'p.group', 'p.day1', 'p.phone', 'p.comm', 'p.weekplan', 'p.kunjenu', 'p.entree', 'p.contact']);
     // In their Dutch: the mission and for whom (both tracks), not on Over; the story and the test version, as on Over.
     const body = (id: string) => proSections.find((s) => s.id === id)!.body.join(' ') + (proSections.find((s) => s.id === id)!.lines ?? []).map((l) => l.text).join(' ');
     expect(body('p.what')).toContain('aanvulling op een taalcursus of taalcoach, niet als vervanging');
@@ -129,7 +129,11 @@ describe('Voor begeleiders en werkgevers: in the app and on the site, from one s
     // "Stuur door aan een collega" (9 November 2026), four taps with the back arrow (chrome). One
     // over the house rule's three, by the owner's choice (9 November 2026): the rule is for learners,
     // this page is for professionals.
-    const outside = app.replace(/<ul class="coach-links[\s\S]*?<\/ul>(?=<\/section>)/, '');
+    // "Weekopdracht" (22 December 2026) is a form of its own in a closed drawer, with one button.
+    const maker = app.match(/<div class="week-maker">[\s\S]*?<\/button><\/div>/)![0];
+    expect(maker.match(/<button\b/g)).toHaveLength(1);
+    expect(app.indexOf('<details')).toBeLessThan(app.indexOf(maker));
+    const outside = app.replace(maker, '').replace(/<ul class="coach-links[\s\S]*?<\/ul>(?=<\/section>)/, '');
     expect(outside.match(/<a\b/g)).toHaveLength(1);
     expect(outside.match(/<button\b/g) ?? []).toHaveLength(3);
     expect(outside).toContain('Start de demo');

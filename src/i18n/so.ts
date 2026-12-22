@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'Su’aal ma qabtaa? Weydii lataliyahaaga:', // nieuw, nalezen
     workTryWhen: "Goorma:", // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: "Markaas dheh:", // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: "Hawsha toddobaadka", // nieuw, nalezen
+    weekLesson: "Casharka samee", // nieuw, nalezen
+    weekSay: "Toddobaadkan tan shaqada ku dheh", // nieuw, nalezen
+    weekTell: "U sheeg kooxdaada", // nieuw, nalezen
     colleagueCard: "Saaxiibkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: "Tan tus saaxiibka shaqada ee ku hadla Af-Holandiis. Waxay sheegaysaa sida uu kaaga caawin karo tababarka.", // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: "U dir saaxiibkaaga shaqada", // nieuw, nalezen // nagelezen AI 28 nov

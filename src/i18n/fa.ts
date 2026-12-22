@@ -511,6 +511,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'سؤال دارید؟ از راهنمای خود بپرسید:', // nieuw, nalezen
     workTryWhen: 'وقتی:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'آن‌وقت بگویید:', // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'تکلیف هفته', // nieuw, nalezen
+    weekLesson: 'درس را انجام دهید', // nieuw, nalezen
+    weekSay: 'این هفته این را سر کار بگویید', // nieuw, nalezen
+    weekTell: 'به گروهتان بگویید', // nieuw, nalezen
     colleagueCard: 'برای همکارتان', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: 'این را به همکاری که هلندی صحبت می‌کند نشان دهید. در آن نوشته که چطور می‌تواند در تمرین به شما کمک کند.', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: 'برای همکارتان بفرستید', // nieuw, nalezen // nagelezen AI 28 nov

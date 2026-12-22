@@ -48,12 +48,14 @@ const admin = part(() => import('./components/Admin'));
 const certificate = part(() => import('./components/Certificate'));
 /** "Luister op de werkvloer": only opened once a scene's mix is on the server, so not warmed. */
 const scene = part(() => import('./components/Scene'));
+/** "Weekopdracht" (src/components/Week.tsx): only for who got a coach's link. */
+const week = part(() => import('./components/Week'));
 /** "Het verhaal": its screens and the Dutch story itself (src/content/verhaal.ts). */
 const story = part(() => import('./components/Verhaal'));
-const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate, story];
+const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate, story, week];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, week };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -144,6 +146,7 @@ export const CertificateScreen = screen(certificate, (m) => m.CertificateScreen,
 export const CertEarned = screen(certificate, (m) => m.CertEarned, 'CertEarned');
 export const CoachCardScreen = screen(certificate, (m) => m.CoachCardScreen, 'CoachCardScreen');
 export const StoryScreen = screen(story, (m) => m.StoryScreen, 'StoryScreen');
+export const WeekPage = screen(week, (m) => m.WeekPage, 'WeekPage');
 export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
 

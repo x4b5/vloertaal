@@ -45,6 +45,13 @@ van de kaart). Maak het geen verplichting, en gebruik de kaart niet voor een beo
 contract of het loon. Houd je bij wie welk nummer is, bijvoorbeeld voor vloertaal.nl/groep? Dan
 verwerk je persoonsgegevens, en gelden daarvoor de regels van de privacywet (AVG).
 
+## De weekopdracht
+
+Heb je een groepsapp? Stuur aan het begin van de week één opdracht: in de app bij **Over → Voor
+begeleiders en werkgevers → Zo zet je het in → Weekopdracht voor je groep**. Kies een onderwerp en
+één zin. Iedereen doet dezelfde les en zegt de zin die week op het werk. Bespreek aan het eind van de
+week: wat lukte? Meedoen is vrijwillig. Meer: [`weekopdracht.md`](weekopdracht.md).
+
 ## Links naar één onderwerp
 
 Elk onderwerp heeft een eigen link. Met de link opent Vloertaal meteen bij dat onderwerp. Alle

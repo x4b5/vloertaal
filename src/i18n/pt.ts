@@ -512,6 +512,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'Dúvidas? Pergunta ao teu acompanhante:', // nieuw, nalezen
     workTryWhen: 'Quando:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Então diz:', // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'Tarefa da semana', // nieuw, nalezen
+    weekLesson: 'Faz a lição', // nieuw, nalezen
+    weekSay: 'Diz isto no trabalho esta semana', // nieuw, nalezen
+    weekTell: 'Conta ao teu grupo', // nieuw, nalezen
     colleagueCard: 'Para o teu colega', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: 'Mostra isto a um colega que fala neerlandês. Diz como te pode ajudar a praticar.', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: 'Envia ao teu colega', // nieuw, nalezen // nagelezen AI 28 nov

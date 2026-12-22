@@ -43,7 +43,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, WeekPage, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -83,6 +83,8 @@ import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
+import { WeekLine } from './components/WeekLine';
+import { takeWeekLink, weekHere, weekSaid, weekSaidToo, weekShown } from './lib/week';
 import { StoryLink } from './components/StoryLink';
 import { storyDue, storyLater, storyRead } from './lib/verhaal';
 import { regionOf, type RegionChoice } from './content/regio';
@@ -120,6 +122,8 @@ export type View =
   /** "Het verhaal" (src/components/Verhaal.tsx): today's part, after the day's first lesson or review
    *  (`after`: the streak milestone still follows); `again`: read again from the list. */
   | { name: 'story'; part: number; after?: AfterStep[]; again?: boolean }
+  /** "Weekopdracht" (src/components/Week.tsx): a coach's task for the group, from its link, the home or the Hulp tab. */
+  | { name: 'week' }
   /** The parts read so far, from the Hulp tab. */
   | { name: 'stories' }
   /** The reminder and home-screen offer, once, at the end of the first lesson with the code (G4 r5). */
@@ -202,12 +206,14 @@ const restored = (): View => {
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 /** A coach link (?unit=pay) asks to open the path at that unit; read once at start. */
 const linkedUnit = takeLinkedUnit();
+/** A coach's week link (?week=payslip, src/lib/week.ts): its page opens once the first run is done. */
+const linkedWeek = takeWeekLink(dayKey(new Date()));
 // The first screen's own file, when it has one (src/lazyScreens.tsx): main.tsx renders once it is here,
 // so the splash stays up meanwhile. 'stopped': the streak stopped, its page shows on the home first.
 // Only a head start: whatever goes wrong here (the phone's save, the history) must never stop this
 // file from loading, as a broken save did until 4 November 2026 (the splash stayed up for good).
 try {
-  needAtStart(adminRequested() ? 'admin' : coachesRequested() ? 'coaches' : linkedUnit ? 'home' : restored().name, stoppedToTell(loadProgress(), new Date()) ? 'stopped' : '');
+  needAtStart(adminRequested() ? 'admin' : coachesRequested() ? 'coaches' : linkedUnit || linkedWeek ? 'home' : restored().name, stoppedToTell(loadProgress(), new Date()) ? 'stopped' : '');
 } catch {
   // The first screen's file then loads when that screen opens.
 }
@@ -302,6 +308,7 @@ export default function App() {
   // A lesson link's lesson (?les=, the word posters), waiting to open until the home is there
   // (after the first run, the history first steps back to its first entry).
   const [linkLesson, setLinkLesson] = useState<string | null>(null);
+  const [weekWaits, setWeekWaits] = useState(linkedWeek);
   /** "Bewaar je voortgang" on the home (src/lib/backupNudge.ts) was tapped: draw the home again. */
   const [, setNudgeTick] = useState(0);
   // Opened from the home screen: quietly ask the browser to keep the storage (and remember its answer).
@@ -317,7 +324,7 @@ export default function App() {
     setGateAgain(false);
     if (typed !== undefined) typedCode.current = typed;
   };
-  const [view, setView] = useState<View>(() => adminRequested() ? { name: 'admin' } : linkedUnit ? HOME : restored());
+  const [view, setView] = useState<View>(() => adminRequested() ? { name: 'admin' } : linkedUnit || linkedWeek ? HOME : restored());
   /** The full version was just unlocked: "De code is goed" on the topic or home it goes back to, a few seconds. */
   const [unlocked, setUnlocked] = useState(false);
   /** The unit to show first on the path (from a coach link), until the path has shown it. */
@@ -840,6 +847,14 @@ export default function App() {
     go({ name: 'lesson', lessonId: linkLesson, review: false });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [linkLesson, view]);
+  // A coach's week link: its page, once the home is there (as the linked lesson above).
+  useEffect(() => {
+    if (!weekWaits || !access || step !== 'done' || leaving.current || view.name !== 'home') return;
+    setWeekWaits(false);
+    weekShown();
+    go({ name: 'week' });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [weekWaits, access, step, view]);
   // The coach's locked topic is offered on the home until a lesson starts.
   useEffect(() => { if (view.name === 'lesson') setLockedLink(null); }, [view.name]);
 
@@ -898,8 +913,10 @@ export default function App() {
   const region = regionOf(progress.region);
   const mapLink = region ? <SocialMapLink region={region} lang={lang} onOpen={() => go({ name: 'socialmap' })} /> : undefined;
   /** Below the Hulp tab's own content (both tracks): "Meer Nederlands, buiten de app", then the region's map. */
+  const weekNow = tipsReady ? weekHere(dayKey(new Date())) : null;
   const hubAfter = (
     <>
+      {weekNow && <WeekLine row line={weekNow.line} done={weekNow.said} lang={lang} onOpen={() => go({ name: 'week' })} />}
       {me.learnsDutch && Boolean(progress.story?.n) && isStoryTextsLoaded(progress.helpLang) && <StoryLink lang={lang} onOpen={() => go({ name: 'stories' })} />}
       <MoreDutchLink lang={lang} onOpen={() => go({ name: 'moredutch' })} />
       {mapLink}
@@ -1515,7 +1532,27 @@ export default function App() {
       );
     case 'toets-offer':
     case 'gelukt':
+    case 'week':
     default:
+      if (view.name === 'week' && weekNow) {
+        return (
+          <>
+            <WeekPage
+              task={weekNow}
+              lessonDone={Boolean(progress.completed[weekNow.lesson.id])}
+              lang={lang}
+              onBack={back}
+              onLesson={() => go({ name: 'lesson', lessonId: weekNow.lesson.id, review: false })}
+              onSaid={() => {
+                weekSaid(weekNow.line);
+                setProgress((p) => addGelukt(p, weekNow.line, dayKey(new Date())));
+                setNudgeTick((n) => n + 1);
+              }}
+            />
+            <BottomNav current="route" onTab={tab} lang={lang} />
+          </>
+        );
+      }
       if (view.name === 'toets-offer' && stopped === null) {
         const moment = toetsOffer(progress, new Date());
         if (moment) {
@@ -1545,6 +1582,7 @@ export default function App() {
                 onAnswer={(worked) => {
                   const today = dayKey(new Date());
                   answerGelukt(worked ? 'ja' : 'nog-niet', today);
+                  if (worked) weekSaidToo(line, today);
                   setNudgeTick((n) => n + 1);
                   if (!worked) { if (view.daily) replace(dailyView()); else back(); return; }
                   // "Ja, gelukt": the sentence goes into "Gelukt op het werk" (the progress), and a
@@ -1574,7 +1612,9 @@ export default function App() {
       const offered = stopped === null ? toetsOffer(progress, new Date()) : null;
       const gelukt = geluktDue(dayKey(new Date()));
       const lines = [
-        ...(gelukt ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
+        // The week's task, until "Ja, gelukt"; "Gelukt?" about the same sentence is then asked on its page.
+        ...(weekNow && !weekNow.said ? [{ id: 'week', node: <WeekLine line={weekNow.line} lang={lang} onOpen={() => go({ name: 'week' })} /> }] : []),
+        ...(gelukt && gelukt.id !== weekNow?.line.id ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
         ...(offered ? [{ id: 'toets', node: <ToetsHomeLine moment={offered} lang={lang} onOpen={() => go({ name: 'toets-offer', moment: offered })} /> }] : []),
         ...(dutchUi(lang) ? [{ id: 'rules', node: <RulesPathNote lang={lang} country={progress.country} /> }] : []),
       ];

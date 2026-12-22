@@ -371,6 +371,10 @@ function defineStates(LANG) {
 
   // Home / route
   for (const st of ['new', 'mid', 'finished', 'shelf', 'pick', 'coach', 'done']) add(`route:${st}`, shot(`route&state=${st}`));
+  // "Weekopdracht" (src/components/Week.tsx): the lesson first, the question, tell the group.
+  add('week:lesson', shot('week&state=lesson'), null, { expect: '.week-do' });
+  add('week:ask', shot('week&state=ask'), null, { expect: '.week-yes' });
+  add('week:said', shot('week&state=said'), null, { expect: '.week-tell' });
   // "Het verhaal" (src/components/Verhaal.tsx): the cover, a line, the question, the end.
   add('story:cover', shot('story&n=3'), null, { expect: '.story-go' });
   add('story:line', shot('story&n=3&at=1'), null, { expect: '.story-nl' });

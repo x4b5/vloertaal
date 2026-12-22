@@ -511,6 +511,10 @@ const lang: HelpLanguageSource = {
     briefjeCoach: 'لديك سؤال؟ اسأل المرشد:', // nieuw, nalezen
     workTryWhen: 'عندما:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: { m: 'قُل حينها:', f: 'قولي حينها:', x: 'يُقال حينها:' }, // nieuw, nalezen // nagelezen AI 28 nov
+    weekTask: 'مهمة الأسبوع', // nieuw, nalezen
+    weekLesson: { m: 'أكمِل الدرس', f: 'أكمِلي الدرس', x: 'إكمال الدرس' }, // nieuw, nalezen
+    weekSay: { m: 'قُل هذا في العمل هذا الأسبوع', f: 'قولي هذا في العمل هذا الأسبوع', x: 'قول هذه الجملة في العمل هذا الأسبوع' }, // nieuw, nalezen
+    weekTell: { m: 'أخبِر مجموعتك', f: 'أخبِري مجموعتك', x: 'إخبار المجموعة' }, // nieuw, nalezen
     colleagueCard: 'لزميل في العمل', // nieuw, nalezen // nagelezen AI 28 nov
     colleagueCardHint: { m: 'اعرضْ هذا على زميل يتكلّم الهولندية. فيه كيف يمكنه أن يساعدكَ على التمرين.', f: 'اعرضي هذا على زميل يتكلّم الهولندية. فيه كيف يمكنه أن يساعدكِ على التمرين.', x: 'يمكن عرض هذا على زميل يتكلّم الهولندية. فيه كيف يمكنه المساعدة في التمرين.' }, // nieuw, nalezen // nagelezen AI 28 nov
     colleagueShare: { m: 'أرسِلها إلى زميلك', f: 'أرسِليها إلى زميلك', x: 'إرسالها إلى زميل' }, // nieuw, nalezen // nagelezen AI 28 nov

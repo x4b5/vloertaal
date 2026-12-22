@@ -64,6 +64,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   socialmap: { groep: 'hulp', naam: 'Sociale kaart', wat: 'Instanties in de regio. Alleen met een regio gekozen.', via: 'Hulp.' },
   stories: { groep: 'hulp', naam: 'Het verhaal: de delen', wat: 'De delen die je al las, om terug te lezen.', via: 'Hulp, na het eerste deel.' },
   moredutch: { groep: 'hulp', naam: 'Meer Nederlands, buiten de app', wat: 'Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE.', via: 'Hulp.' },
+  week: { groep: 'leren', naam: 'Weekopdracht', wat: 'De opdracht van je begeleider: doe de les, zeg de zin op je werk, vertel het je groep.', via: 'De link van de begeleider. Daarna een regel op Route (als er plek is) en een rij bij Hulp, 7 dagen lang.' },
   gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },
 

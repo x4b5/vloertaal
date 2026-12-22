@@ -51,6 +51,7 @@ export const KEYS = {
   linkedUnit: 'vloertaal.linkedUnit',
   linkedLesson: 'vloertaal:linked-lesson',
   linkOpened: 'vloertaal:link-opened',
+  weekTask: 'vloertaal:week-task',
   offline: 'vloertaal:offline',
   persist: 'vloertaal:persist',
   reminderUid: 'vloertaal:reminder-uid',

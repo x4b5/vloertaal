@@ -6,5 +6,5 @@
 /** The owner's GoatCounter site (count.ts may point elsewhere with VITE_COUNTER_URL). */
 export const COUNTER_SITE = 'https://vloertaal.goatcounter.com';
 
-/** The `via` of the links we share (src/content/pro.ts COACH_SHARE, ColleagueCard's text). */
-export const VIA = ['begeleider', 'collega'] as const;
+/** The `via` of the links we share (src/content/pro.ts COACH_SHARE, ColleagueCard's text, src/lib/week.ts weekLink). */
+export const VIA = ['begeleider', 'collega', 'week'] as const;

@@ -71,8 +71,10 @@ const LESSON_SLUG = /^[a-z]+$/;
 const unitOfLinkedLesson = (lessonId: string) => units.find((u) => u.lessons.some((l) => l.id === lessonId));
 
 /** The lesson a link asks for (its id, e.g. 'l.paint'), or null. */
-export function lessonFromSearch(search: string): string | null {
-  const slug = new URLSearchParams(search).get('les');
+export const lessonFromSearch = (search: string): string | null => knownLinkLesson(new URLSearchParams(search).get('les'));
+
+/** The lesson of the Dutch course a link's slug names ("paint" → 'l.paint'), or null (also src/lib/week.ts). */
+export function knownLinkLesson(slug: string | null): string | null {
   if (!slug) return null;
   const s = slug.trim().toLowerCase();
   if (!LESSON_SLUG.test(s)) return null;
@@ -97,10 +99,19 @@ export function linkOpened(lessonId: string): boolean {
 function rememberLinkedLesson(id: string): void {
   try {
     localStorage.setItem(KEYS.linkedLesson, id);
+  } catch {
+    // Blocked storage: the link lasts until the page is closed.
+  }
+  openByLink(id);
+}
+
+/** This lesson is open on this phone from now on (a poster's, or the week's: src/lib/week.ts). */
+export function openByLink(id: string): void {
+  try {
     const opened = readOpened();
     if (!opened.includes(id)) localStorage.setItem(KEYS.linkOpened, JSON.stringify([...opened, id]));
   } catch {
-    // Blocked storage: the link lasts until the page is closed.
+    // Blocked storage: the lesson keeps its place in the order.
   }
 }
 

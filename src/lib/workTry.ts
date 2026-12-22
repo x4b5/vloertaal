@@ -172,6 +172,16 @@ export function answerGelukt(answer: GeluktAnswer, today?: string): void {
   countRaw(`/e/gelukt/${answer}`, 'gelukt');
 }
 
+/** The question about this sentence (WorkTryLine.id) is answered elsewhere (src/lib/week.ts): not asked again. */
+export function closeAsk(lineId: string): void {
+  try {
+    const asked = JSON.parse(localStorage.getItem(ASK_KEY) ?? 'null') as { lesson?: unknown } | null;
+    if (asked && typeof asked.lesson === 'string' && workTryLine(asked.lesson)?.id === lineId) localStorage.removeItem(ASK_KEY);
+  } catch {
+    // Nothing kept: nothing to close.
+  }
+}
+
 /**
  * "Ja, gelukt": the sentence goes into "Gelukt op het werk" (Progress.gelukt), with the day
  * (`today`, YYYY-MM-DD). A sentence that is there already stays as it was (its first day).

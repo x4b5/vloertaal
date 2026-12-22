@@ -45,9 +45,11 @@ describe('counting sending it on (src/lib/count.ts)', () => {
     setCountEnv(PROD);
     expect(countArrival('?via=begeleider')).toBe(true);
     expect(countArrival('?via=collega&x=1')).toBe(true);
+    // The coach's week task (src/lib/week.ts weekLink).
+    expect(countArrival('?via=week')).toBe(true);
     expect(countArrival('?via=iets-anders')).toBe(false);
     expect(countArrival('')).toBe(false);
-    expect(paths()).toEqual(['/e/via/begeleider', '/e/via/collega']);
+    expect(paths()).toEqual(['/e/via/begeleider', '/e/via/collega', '/e/via/week']);
   });
 
   it('sends nothing when counting is off, outside vloertaal.nl, or in a demo', () => {
