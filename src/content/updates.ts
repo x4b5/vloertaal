@@ -20,6 +20,7 @@ export const UPDATES: Update[] = [
     date: '2026-12-22',
     items: [
       'Voor begeleiders: de tip "Knikken is niet altijd begrijpen" noemt nu ook respect als reden. In veel landen is het niet beleefd om je baas een vraag te stellen. Met een zin die helpt: "Ik leg het vast te snel uit. Wat ga je nu doen?"',
+      'De tip "Vragen stellen is goed", bij de les "Ik begrijp het niet", zegt nu ook waarom vragen lastig kan zijn. In veel landen is het niet beleefd om je baas een vraag te stellen. Hier is dat anders: met een vraag laat je zien dat je het werk goed wilt doen. In alle hulptalen.',
     ],
   },
   {

@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Obchodzisz budynek, żeby znaleźć inne drzwi.',
     'c.arrive.w': 'Domofon jest dla gości i nowych pracowników. Gdy powiesz, kim jesteś, mogą zawołać właściwą osobę.',
     'c.ask': 'Zadawanie pytań jest dobre',
-    'c.ask.b': 'Pytanie pokazuje, że chcesz dobrze wykonać pracę. Kiwanie głową, gdy nie rozumiesz, może prowadzić do błędów albo wypadków. Zapytać jeszcze raz to coś całkiem normalnego.',
+    'c.ask.b': 'W wielu krajach zadawanie pytań szefowi nie jest uprzejme. Tutaj jest inaczej: pytanie pokazuje, że chcesz dobrze wykonać pracę. Kiwanie głową, gdy nie rozumiesz, może prowadzić do błędów albo wypadków. Zapytać jeszcze raz to coś całkiem normalnego.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Przepraszam, nie rozumiem. Wyjaśnisz to jeszcze raz?',
     'c.ask.s': { m: 'Twój przełożony bardzo szybko tłumaczy zadanie. Nie zrozumiałeś. Co robisz?', f: 'Twój przełożony bardzo szybko tłumaczy zadanie. Nie zrozumiałaś. Co robisz?', x: 'Twój przełożony bardzo szybko tłumaczy zadanie. Nie rozumiesz. Co robisz?' }, // x: nieuw, nalezen // nagelezen AI 22 nov
     'c.ask.o1': 'Prosisz o ponowne wyjaśnienie.', // nagelezen (2e lezing) // nagelezen AI 22 nov

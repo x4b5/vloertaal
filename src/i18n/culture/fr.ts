@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Fais le tour du bâtiment pour trouver une autre porte.',
     'c.arrive.w': 'L’interphone est là pour les visiteurs et les nouveaux travailleurs. Quand tu dis qui tu es, ils peuvent appeler la bonne personne.',
     'c.ask': 'Poser des questions, c’est bien',
-    'c.ask.b': 'Poser une question montre que tu veux bien faire ton travail. Faire oui de la tête quand tu ne comprends pas peut causer des erreurs ou des accidents. Redemander, c’est tout à fait normal.',
+    'c.ask.b': 'Dans beaucoup de pays, ce n’est pas poli de poser une question à son chef. Ici, c’est différent : poser une question montre que tu veux bien faire ton travail. Faire oui de la tête quand tu ne comprends pas peut causer des erreurs ou des accidents. Redemander, c’est tout à fait normal.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Pardon, je ne comprends pas. Tu peux me l’expliquer encore une fois ?',
     'c.ask.s': 'Ton responsable explique une tâche très vite. Tu n’as pas compris. Que fais-tu ?',
     'c.ask.o1': 'Demande qu’on t’explique encore une fois.', // nagelezen (2e lezing) // nagelezen AI 22 nov

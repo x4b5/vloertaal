@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Geh um das Gebäude herum und such eine andere Tür.',
     'c.arrive.w': 'Die Gegensprechanlage ist für Besucher und neue Mitarbeiter da. Wenn du sagst, wer du bist, können sie die richtige Person rufen.',
     'c.ask': 'Fragen stellen ist gut',
-    'c.ask.b': 'Eine Frage zeigt, dass du die Arbeit gut machen willst. Wenn du nickst, obwohl du es nicht verstehst, kann das zu Fehlern oder Unfällen führen. Noch einmal fragen ist ganz normal.',
+    'c.ask.b': 'In vielen Ländern ist es nicht höflich, dem Chef eine Frage zu stellen. Hier ist das anders: Eine Frage zeigt, dass du die Arbeit gut machen willst. Wenn du nickst, obwohl du es nicht verstehst, kann das zu Fehlern oder Unfällen führen. Noch einmal fragen ist ganz normal.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Entschuldigung, das verstehe ich nicht. Erklärst du es noch einmal?',
     'c.ask.s': 'Dein Vorgesetzter erklärt eine Aufgabe sehr schnell. Du hast sie nicht verstanden. Was machst du?',
     'c.ask.o1': 'Bitte darum, es noch einmal zu erklären.', // nagelezen (2e lezing) // nagelezen AI 22 nov

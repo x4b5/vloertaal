@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Dás a volta ao edifício à procura de outra porta.',
     'c.arrive.w': 'O intercomunicador existe para visitantes e trabalhadores novos. Quando dizes quem és, podem chamar a pessoa certa.',
     'c.ask': 'Fazer perguntas é bom',
-    'c.ask.b': 'Fazer uma pergunta mostra que queres fazer bem o trabalho. Acenar com a cabeça quando não percebes pode levar a erros ou acidentes. Perguntar outra vez é completamente normal.',
+    'c.ask.b': 'Em muitos países não é educado fazer uma pergunta ao chefe. Aqui é diferente: fazer uma pergunta mostra que queres fazer bem o trabalho. Acenar com a cabeça quando não percebes pode levar a erros ou acidentes. Perguntar outra vez é completamente normal.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Desculpa, não percebo. Podes explicar outra vez?',
     'c.ask.s': 'O teu chefe explica uma tarefa muito depressa. Não percebeste. O que fazes?',
     'c.ask.o1': 'Pedes para te explicarem outra vez.', // nagelezen (2e lezing) // nagelezen AI 22 nov

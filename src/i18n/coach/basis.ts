@@ -35,7 +35,7 @@ export const basisNl: Readonly<Record<string, string>> = {
   'c.arrive.o3': 'Om het gebouw lopen en een andere deur zoeken.',
   'c.arrive.w': 'De intercom is er voor bezoekers en nieuwe medewerkers. Als je zegt wie je bent, kunnen ze de juiste persoon bellen.',
   'c.ask': 'Vragen stellen is goed',
-  'c.ask.b': 'Met een vraag laat je zien dat je het werk goed wilt doen. Knikken terwijl je het niet begrijpt, kan leiden tot fouten of ongelukken. Het nog een keer vragen is heel normaal.',
+  'c.ask.b': 'In veel landen is het niet beleefd om je baas een vraag te stellen. Hier is dat anders: met een vraag laat je zien dat je het werk goed wilt doen. Knikken terwijl je het niet begrijpt, kan leiden tot fouten of ongelukken. Het nog een keer vragen is heel normaal.',
   'c.ask.s': 'Je leidinggevende legt een taak heel snel uit. Je hebt het niet begrepen. Wat doe je?',
   'c.ask.o1': 'Vragen om het nog een keer uit te leggen.',
   'c.ask.o2': 'Knikken en proberen te raden.',

@@ -85,7 +85,7 @@ export const baseTips: CultureTip[] = [
     lessonId: 'l.understand',
     emoji: '🙋',
     title: 'Asking questions is good',
-    body: 'Asking a question shows you want to do the job well. Nodding when you do not understand can lead to mistakes or accidents. Asking again is completely normal.',
+    body: 'In many countries it is not polite to ask your boss a question. Here it is different: asking a question shows you want to do the job well. Nodding when you do not understand can lead to mistakes or accidents. Asking again is completely normal.',
     phrase: { id: 'c.ask.p', nl: 'Sorry, dat begrijp ik niet. Wil je het nog een keer uitleggen?', en: 'Sorry, I do not understand. Will you explain it once more?' },
     situation: { id: 'c.ask.s', en: 'Your supervisor explains a task very fast. You did not understand it. What do you do?' },
     options: [

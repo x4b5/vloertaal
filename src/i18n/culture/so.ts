@@ -39,7 +39,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': "Dhismaha ku wareeg si aad albaab kale u hesho.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.arrive.w': "Intercom-ku wuxuu u yaal martida iyo shaqaalaha cusub. Marka aad sheegto cidda aad tahay, waxay u yeeri karaan qofka saxda ah.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.ask': "Su'aalo weydiintu waa wanaagsan tahay", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.ask.b': "Su'aal weydiintu waxay muujinaysaa inaad rabto inaad shaqada si fiican u qabato. Madax ruxid marka aadan fahmin waxay keeni kartaa khaladaad ama shilal. Mar kale weydiintu gebi ahaanba waa caadi.", // nieuw, nalezen // nagelezen AI 22 nov
+    'c.ask.b': "Dalal badan edeb ma aha inaad madaxaaga su'aal weydiiso. Halkan way ka duwan tahay: su'aal weydiintu waxay muujinaysaa inaad rabto inaad shaqada si fiican u qabato. Madax ruxid marka aadan fahmin waxay keeni kartaa khaladaad ama shilal. Mar kale weydiintu gebi ahaanba waa caadi.", // nieuw, nalezen (22 dec 2026)
     'c.ask.p': "Waan ka xumahay, ma fahmin. Mar kale ma ii sharxi doontaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.ask.s': "Madaxaagu hawl ayuu si aad u dhakhso ah u sharxayaa. Adigu ma fahmin. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.ask.o1': "Codso in mar kale laguu sharxo.", // nieuw, nalezen // nagelezen AI 22 nov
