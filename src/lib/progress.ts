@@ -556,6 +556,39 @@ export function bestStreak(p: Progress): number {
   return Math.max(p.bestStreak ?? 0, p.streak);
 }
 
+/** The day this app was built (vite.config.ts): a phone that says it is earlier has its clock wrong now. */
+const BUILT_ON = (import.meta.env?.VITE_BUILD_DATE as string | undefined) ?? '';
+/** No card waits longer than this (30 days in box 6, a day more per early answer: src/lib/spaced.ts). */
+const CARD_MAX_DAYS = 60;
+
+/**
+ * A save from a phone whose clock once stood in the future (a lesson "done" in 2030): the streak
+ * then stood still until that day came, and the words of that day did not come back before it. Two
+ * days ahead or more is such a clock (one day is travel, or midnight). The streak stays and goes on
+ * from yesterday, days still to come are dropped, and the words come back tomorrow.
+ * Not while the phone's clock is behind now (earlier than this app was built: an empty battery sets
+ * many phones to 1970): then the save is right and the phone is not. (22 December 2026)
+ */
+export function clockCorrected(p: Progress, today: Date, builtOn = BUILT_ON): Progress {
+  const key = dayKey(today);
+  if (key < builtOn) return p;
+  const latest = addDay(key, 1);
+  const ahead = (d?: string | null): boolean => Boolean(d && d > latest);
+  const cardEnd = addDay(key, CARD_MAX_DAYS);
+  const cards = Object.entries(p.cards ?? {});
+  const lateCards = cards.some(([, c]) => c.due > cardEnd);
+  if (![p.lastDay, p.reviewDay, p.lessonDay, p.firstDay, ...(p.days ?? []), ...(p.rest ?? [])].some(ahead) && !lateCards) return p;
+  const next = { ...p };
+  if (ahead(p.lastDay)) next.lastDay = addDay(key, -1);
+  if (ahead(p.reviewDay)) next.reviewDay = undefined;
+  if (ahead(p.lessonDay)) next.lessonDay = undefined;
+  if (ahead(p.firstDay)) next.firstDay = key;
+  if (p.days) next.days = p.days.filter((d) => !ahead(d));
+  if (p.rest) next.rest = p.rest.filter((d) => !ahead(d));
+  if (lateCards) next.cards = Object.fromEntries(cards.map(([id, c]) => [id, c.due > cardEnd ? { ...c, due: latest } : c]));
+  return next;
+}
+
 /**
  * Brings the streak up to date when the app opens (and before practising). Each missed day takes
  * one free day in hand: when there are enough for all the days missed (a weekend off with two),
@@ -563,7 +596,8 @@ export function bestStreak(p: Progress): number {
  * (and the free days stay for the next streak); `broken` is the streak that was lost, so the app
  * can say so once. The record (bestStreak) is kept either way.
  */
-export function settleStreak(p: Progress, today: Date): { progress: Progress; broken?: number } {
+export function settleStreak(saved: Progress, today: Date): { progress: Progress; broken?: number } {
+  const p = clockCorrected(saved, today);
   if (!p.lastDay || p.streak === 0) return { progress: p };
   const key = dayKey(today);
   const gap = daysBetween(p.lastDay, key);
@@ -637,8 +671,9 @@ function practise(p: Progress, today: Date): Progress {
   const s = settleStreak(p, today).progress;
   const gap = s.lastDay ? daysBetween(s.lastDay, key) : Infinity;
   if (gap === 0) return s; // already counted today
-  // The last practised day is later than today (practised abroad ahead of Dutch time, a phone
-  // clock set wrong, a backup from such a phone): the streak stays; today is a practised day too.
+  // The last practised day is later than today (practised abroad ahead of Dutch time; further
+  // ahead only with a clock that is behind now, see clockCorrected): the streak stays; today is a
+  // practised day too.
   if (gap < 0) return { ...s, days: addPractised(s.days, key) };
   const streak = gap === 1 ? s.streak + 1 : 1;
   // One free day per 7 days in a row, and the very first one early (day 3 of the first streak

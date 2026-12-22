@@ -25,6 +25,9 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      # The types, also of the tests, the scripts and the build's settings (tsconfig.tests.json):
+      # vitest and tsx run them without looking at the types.
+      - run: npm run typecheck
       - run: npm test
       # The build fails on a dynamic import that does not split (vite.config.ts,
       # failOnDynamicImportWarnings); then the size of what a phone downloads must stay under its

@@ -20,7 +20,7 @@ import index from '../public/audio-el/voices.json';
  * answer away.
  */
 
-setRecordedIndex(index as ElevenIndex, null);
+setRecordedIndex(index as unknown as ElevenIndex, null);
 /** As the lesson player asks it (LessonPlayer, recordedAtStart): a recording of this line? */
 const recorded = (text: string) => hasClip(text, 'piper:ariel');
 const all = () => true;

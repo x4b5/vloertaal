@@ -22,7 +22,7 @@ import index from '../public/audio-el/voices.json';
  * lesson's "say it", so the lesson keeps its length.
  */
 
-setRecordedIndex(index as ElevenIndex, null);
+setRecordedIndex(index as unknown as ElevenIndex, null);
 const all = () => true;
 type Speak = Extract<Exercise, { kind: 'speak' }>;
 const workOf = (list: Exercise[]) => list.filter((e): e is Speak => e.kind === 'speak' && Boolean(e.work));
@@ -170,7 +170,7 @@ describe('on screen (Speaking.tsx)', () => {
     const { ex, html } = render('l.gear', 'idle');
     expect(html).toContain('Powiedz to po niderlandzku.');
     expect(html).toContain('say-work');
-    expect(html).toContain(pl.ui.workTryWhen as string);
+    expect(html).toContain(pl!.ui.workTryWhen as string);
     const moment = gloss(ex.work!.when!.id, ex.work!.when!.en, pl).help!;
     expect(html).toContain(dropAsk(moment));
     expect(html).not.toContain(ex.item.nl);

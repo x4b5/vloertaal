@@ -89,7 +89,7 @@ describe('"Lees je makkelijk in je eigen taal?" in the first run', () => {
 
   it('shows the question in Dutch and the help language, said aloud, with two answers that can be heard', () => {
     const ar = getHelpLanguage('ar', 'f')!;
-    setHelpIndex({ langs: { ar: { readEasyYes: ar.ui.readEasyYes, readEasyNo: ar.ui.readEasyNo, readEasyTitle: ar.ui.readEasyTitle } } });
+    setHelpIndex({ langs: { ar: { readEasyYes: ar.ui.readEasyYes!, readEasyNo: ar.ui.readEasyNo!, readEasyTitle: ar.ui.readEasyTitle! } } });
     const html = renderToStaticMarkup(createElement(ReadEasyScreen, { lang: ar, onDone: noop, onBack: noop }));
     expect(html).toContain('Lees je makkelijk in je eigen taal?');
     expect(html).toContain(ar.ui.readEasyTitle);
@@ -109,7 +109,7 @@ describe('in a lesson: the help-language texts can be heard', () => {
   const recorded = () => setHelpIndex({ langs: { ar: {
     q: ar.ui.whatDoesThisMean!, a: ar.gloss['w.ja'], b: ar.gloss['w.nee'], c: ar.gloss['w.dankjewel'],
   } } });
-  const inMode = (el: ReturnType<typeof createElement>) => createElement(ReadAloudMode.Provider, { value: { on: true, heard: new Set() } }, el);
+  const inMode = (el: ReturnType<typeof createElement>) => createElement(ReadAloudMode.Provider, { value: { on: true, heard: new Set() } } as never, el);
 
   it('"Wat betekent dit?": the question and every meaning get a listen button, only in the mode', () => {
     recorded();

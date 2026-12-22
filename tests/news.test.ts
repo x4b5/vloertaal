@@ -1,3 +1,4 @@
+import type { UiCode } from '../src/i18n/types';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeAll, describe, expect, it } from 'vitest';
@@ -14,8 +15,8 @@ beforeAll(() => registerPack(nlPack));
 
 const unescape = (html: string) => html.replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&amp;/g, '&');
 const textOf = (html: string) => unescape(html.replace(/<[^>]+>/g, ''));
-const news = (code?: string, all = false) => unescape(renderToStaticMarkup(createElement(News, { lang: code ? getHelpLanguage(code, 'f') : undefined, onBack: () => {}, all })));
-const about = (code?: string) => unescape(renderToStaticMarkup(createElement(About, { lang: code ? getHelpLanguage(code, 'f') : undefined, onCoaches: code === 'nl' ? undefined : () => {}, onNews: () => {} })));
+const news = (code?: UiCode, all = false) => unescape(renderToStaticMarkup(createElement(News, { lang: code ? getHelpLanguage(code, 'f') : undefined, onBack: () => {}, all })));
+const about = (code?: UiCode) => unescape(renderToStaticMarkup(createElement(About, { lang: code ? getHelpLanguage(code, 'f') : undefined, onCoaches: code === 'nl' ? undefined : () => {}, onNews: () => {} })));
 
 describe('Wat is er nieuw?', () => {
   it('says what is new on Over itself', () => {

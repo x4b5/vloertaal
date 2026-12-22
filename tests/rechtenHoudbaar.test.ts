@@ -139,7 +139,7 @@ describe('the law check gets old: the app says it itself after 90 days', () => {
     expect(RULES_STALE_BE).toContain('justitiehuis');
     const help = () => renderToStaticMarkup(createElement(RulesHelp, { lang: nl, onShelf: () => {} }));
     const notice = () => renderToStaticMarkup(createElement(RulesNoticeScreen, { onDone: () => {} }));
-    const disclaimerBe = () => renderToStaticMarkup(createElement(RulesDisclaimer, { be: true }));
+    const disclaimerBe = () => renderToStaticMarkup(RulesDisclaimer({ be: true }));
     expect(at(10, help)).not.toContain(RULES_STALE);
     expect(at(10, notice)).not.toContain(RULES_STALE);
     expect(at(100, help)).toContain(RULES_STALE);

@@ -211,7 +211,7 @@ describe('moving word pictures: the trial', () => {
         for (const review of [false, true]) {
           for (const ex of buildLesson(lesson, { review, seed })) {
             if (ex.kind === 'dutch' && !ex.textOnly) for (const o of ex.options) expect(o.id, `${lessonId} ${seed}`).not.toBe(id);
-            if (ex.kind === 'match' && 'pictures' in ex && ex.pictures) for (const p of ex.pairs ?? []) expect(p.id).not.toBe(id);
+            if (ex.kind === 'match' && 'pictures' in ex && ex.pictures) for (const p of ex.words) expect(p.id).not.toBe(id);
           }
         }
       }

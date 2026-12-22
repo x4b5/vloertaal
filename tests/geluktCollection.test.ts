@@ -161,7 +161,7 @@ describe('Settings › Taal en ik › Gelukt op het werk', () => {
     const pl = getHelpLanguage('pl');
     const out = html(createElement(GeluktList, { entries, lang: pl }));
     expect(out.indexOf('Zin b.')).toBeLessThan(out.indexOf(line.nl));
-    expect(out).toContain(pl.gloss[line.id]);
+    expect(out).toContain(pl!.gloss[line.id]);
     expect((out.match(/class="gelukt-row"/g) ?? []).length).toBe(2);
     expect((out.match(/<button\b/g) ?? []).length).toBe(2); // one speaker per row, nothing else
     const nl = html(createElement(GeluktList, { entries, lang: getHelpLanguage('nl') }));

@@ -15,14 +15,14 @@ const formRank = (f: string) => f.split('.').reduce((n, p) => n * 10 + FORM_ORDE
 /** The rows for one language. Without `alles`: only the texts no person has checked and that carry a mark. */
 export function taalRows(entries: Entry[], lang: Lang, alles = false): Row[] {
   const idx = idIndex();
-  const rows: (Row & { _rank: number; _order: number; _form: number })[] = [];
+  const rows: { row: Row; rank: number; order: number; form: number }[] = [];
   for (const e of entries) {
     if (e.lang !== lang) continue;
     const info = idx.get(e.id);
     for (const f of e.forms) {
       const status = formStatus(e, f.form);
       if (status === 'nagekeken' || (!alles && status === 'ongemarkeerd')) continue;
-      rows.push({
+      const row = {
         id: e.id,
         waar: (info?.waar ?? 'Overig') + (f.wrapped ? ' (de app zet er de vaste slotzin achter)' : ''),
         land: info?.land ?? 'beide',
@@ -34,14 +34,12 @@ export function taalRows(entries: Entry[], lang: Lang, alles = false): Row[] {
         'goed?': '',
         'beter zo': '',
         opmerking: '',
-        _rank: info?.rank ?? 3,
-        _order: info?.order ?? 1e9,
-        _form: formRank(f.form),
-      });
+      };
+      rows.push({ row, rank: info?.rank ?? 3, order: info?.order ?? 1e9, form: formRank(f.form) });
     }
   }
-  rows.sort((a, b) => a._rank - b._rank || a._order - b._order || a.id.localeCompare(b.id) || a._form - b._form);
-  return rows.map(({ _rank, _order, _form, ...r }) => r);
+  rows.sort((a, b) => a.rank - b.rank || a.order - b.order || a.row.id.localeCompare(b.row.id) || a.form - b.form);
+  return rows.map((r) => r.row);
 }
 
 export const taalCsv = (entries: Entry[], lang: Lang, alles = false): string => toCsv(TAAL_COLUMNS, taalRows(entries, lang, alles));

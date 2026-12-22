@@ -41,7 +41,7 @@ describe('the mode as App sets it', () => {
 describe('out of the mode: nothing changes', () => {
   it('ModeSay and SayRow add nothing', () => {
     expect(html(createElement(ModeSay, { text: 'مرحبا', lang: ar, auto: true }))).toBe('');
-    expect(html(createElement(SayRow, { text: 'مرحبا', lang: ar }, createElement('button', null, 'x')))).toBe('<button>x</button>');
+    expect(html(createElement(SayRow, { text: 'مرحبا', lang: ar, children: createElement('button', null, 'x') }))).toBe('<button>x</button>');
   });
   it('the country cards have no extra (their layout stays as it was)', () => {
     expect(countryOptions(ar).every((o) => o.extra === undefined)).toBe(true);

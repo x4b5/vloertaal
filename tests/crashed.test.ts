@@ -14,7 +14,7 @@ describe('a drawing error', () => {
   it('after the learner used the app: the splash with "Try again", not a blank screen', () => {
     // Server rendering has no error boundaries: draw the fallback state directly.
     const guard = new Crashed({ children: createElement(Broken) });
-    guard.state = { failed: true, atStart: false };
+    guard.state = { failed: true, atStart: false, code: undefined };
     const html = renderToStaticMarkup(guard.render() as React.ReactElement);
     expect(html).toContain('boot-retry');
     // Dutch first, with the help language (English before one is chosen).

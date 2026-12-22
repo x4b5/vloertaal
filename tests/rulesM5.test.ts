@@ -293,7 +293,7 @@ describe('the first run in Dutch: language → (no gender) → code → sector �
   });
 
   it('starts who said where they work at the first day, not at "Werk zoeken" (review, 9 November 2026)', () => {
-    const fresh = (sector: Progress['sector']) => currentBlock({ ...emptyProgress, onboarded: true, helpLang: 'nl', sector, completed: {} })?.id;
+    const fresh = (sector: Progress['sector']) => currentBlock({ ...emptyProgress, helpLang: 'nl', sector })?.id;
     expect(fresh('construction')).toBe('r.start');
     expect(fresh('care')).toBe('r.start');
     // "Weet ik nog niet": maybe looking for work, so the course as it is.

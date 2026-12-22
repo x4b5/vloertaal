@@ -1,3 +1,4 @@
+import type { HelpLanguage } from '../src/i18n/types';
 import { readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
@@ -108,7 +109,7 @@ describe('only the first time a card comes by', () => {
 describe('goHoldId: which card holds Continue (the cards that show "Zeg het hardop")', () => {
   beforeAll(async () => { await loadPictures(); });
   const pl = getHelpLanguage('pl');
-  const nl = { code: 'nl', name: 'Dutch', nativeName: 'Nederlands', dir: 'ltr', reviewed: true, ui: uiNl, gloss: {} };
+  const nl = { code: 'nl', name: 'Dutch', nativeName: 'Nederlands', dir: 'ltr', reviewed: true, ui: uiNl, gloss: {} } as unknown as HelpLanguage;
   const hesje = findLesson('l.gear')!.lesson.words[3];
   const tip = cultureTips.find((t) => t.id === 'c.gear')!;
   const step = rulesUnits.flatMap((u) => u.lessons).flatMap((l) => l.steps).find((s) => s.kind === 'model')!;

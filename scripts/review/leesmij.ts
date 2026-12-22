@@ -17,6 +17,7 @@ export const LANG_NL: Record<Lang, string> = {
   pt: 'Portugees',
   fr: 'Frans',
   de: 'Duits',
+  so: 'Somalisch',
 };
 
 const MAIL = 'hoi@vloertaal.nl';

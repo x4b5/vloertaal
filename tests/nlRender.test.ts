@@ -49,7 +49,7 @@ describe('the work-rules track renders in Dutch only', () => {
   });
 
   it('Gate: the track’s own tagline and question, once', () => {
-    const m = html(createElement(Gate, { lang: nl(), onAccess: () => {}, onBack: () => {}, onTry: () => {} }));
+    const m = html(createElement(Gate, { lang: nl(), onAccess: () => {}, onBack: () => {} }));
     noEnglish(m);
     expect(m).toContain('Werken in Nederland: zo gaat het');
     expect(m).not.toContain('Nederlands voor op de werkvloer');

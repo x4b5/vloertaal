@@ -124,7 +124,7 @@ describe('the sentence', () => {
   });
 
   it('is one that can be heard on this phone (a recording in the colleague\'s voice) and has a translation', () => {
-    setRecordedIndex(index as ElevenIndex, null);
+    setRecordedIndex(index as unknown as ElevenIndex, null);
     const pl = getHelpLanguage('pl')!;
     // As the lesson player asks it (LessonPlayer, snapFitsAtStart).
     const fits = (s: { id: string; nl: string }) => hasClip(s.nl, voiceFor(snapColleague(s))) && Boolean(pl.gloss[s.id]);

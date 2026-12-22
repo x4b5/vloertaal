@@ -85,7 +85,7 @@ describe('the Dutch quoted in a situation', () => {
       { en: `A colleague walks up to you: ${said}` },
       { en: 'A colleague walks up to you.' },
     ]) {
-      const html = renderToStaticMarkup(createElement(SituationText, { text, said, who: 'mark' as never, lang: getHelpLanguage('en') }));
+      const html = renderToStaticMarkup(createElement(SituationText, { text, said, who: 'mark' as never, lang: undefined }));
       const quote = html.match(/<span lang="nl" class="situation-nl">.*?<\/span><\/span>/)?.[0] ?? '';
       expect(quote.match(/class="spoken-word"/g)).toHaveLength(4);
       expect(plain(quote)).toBe(said);

@@ -175,7 +175,7 @@ describe('Bram, once: "Fouten mogen"', () => {
 
 describe('"Niemand hoort je" at the microphone and in Settings', () => {
   it('says nobody else hears you, and that nothing is sent', () => {
-    for (const t of [uiNl.micPrivacy, uiNl.speakingHint]) {
+    for (const t of [uiNl.micPrivacy, uiNl.speakingHint] as string[]) {
       expect(t).toContain('Niemand anders hoort je');
       expect(t.toLowerCase()).toContain('we sturen niets door');
     }
@@ -191,10 +191,10 @@ describe('in the lesson player (LessonPlayer)', () => {
     const { LessonPlayer } = await import('../src/components/LessonPlayer');
     const noop = () => {};
     const base = { lesson: hello, review: false, lang: pl, exercises: [sentence, sentence, sentence] as Exercise[], onQuit: noop, onFinish: noop };
-    const on = renderToStaticMarkup(createElement(LessonPlayer, { ...base, speakTogether: true, speakBrave: true, onSpeak: noop }));
+    const on = renderToStaticMarkup(createElement(LessonPlayer, { ...base, speakTogether: true, speakBrave: 'speakBrave', onSpeak: noop }));
     expect(on).toContain('say-chorus');
     expect(on).toContain('say-brave');
-    const off = renderToStaticMarkup(createElement(LessonPlayer, { ...base, speakTogether: false, speakBrave: false }));
+    const off = renderToStaticMarkup(createElement(LessonPlayer, { ...base, speakTogether: false, speakBrave: null }));
     expect(off).not.toContain('say-chorus');
     expect(off).not.toContain('say-brave');
   });

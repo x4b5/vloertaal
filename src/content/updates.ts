@@ -25,6 +25,7 @@ export const UPDATES: Update[] = [
       'De tip "Vragen stellen is goed", bij de les "Ik begrijp het niet", zegt nu ook waarom vragen lastig kan zijn. In veel landen is het niet beleefd om je baas een vraag te stellen. Hier is dat anders: met een vraag laat je zien dat je het werk goed wilt doen. In alle hulptalen.',
       'Staat Vloertaal twee keer open op je telefoon? Dan blijft je voortgang nu goed bewaard. Eerder kon een oud venster je nieuwe lessen wissen.',
       'Is een zin opnieuw opgenomen? Dan hoor je nu ook de nieuwe opname bij lessen die op je telefoon bewaard zijn.',
+      'Stond de datum van je telefoon een keer te ver vooruit? Dan bleef je reeks stilstaan en kwamen je woorden niet terug. Dat herstelt de app nu zelf.',
     ],
   },
   {
@@ -638,7 +639,7 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     law: 'Wet meer zekerheid flexwerkers',
     country: 'nl',
     dates: [
-      { date: '2027-01-01', what: 'Gelijkwaardige beloning voor uitzendkrachten (WAADI): gelijkwaardige arbeidsvoorwaarden als de vaste mensen, niet alleen hetzelfde loon. De datum is niet zeker (gezocht 19 dec 2026): bronnen noemen 31 december 2026, 1 januari 2027, of 1 juli 2027 voor de beloning in het normenkader van de Wtta. De uitzend-cao geeft het volgens bronnen al sinds 2026. De zinnen "hetzelfde loon" (c.agency, r.l.contract.3.tf2) kloppen in elk geval; check in januari het Staatsblad en vul ze dan aan.' },
+      { date: '2026-12-31', what: 'Gelijkwaardige beloning voor uitzendkrachten (WAADI): gelijkwaardige arbeidsvoorwaarden als de vaste mensen, niet alleen hetzelfde loon. Datum: 31 december 2026, volgens rijksoverheid.nl (nieuws 8 juli 2026, "Meer zekerheid voor mensen met een flexcontract"); de andere wijzigingen van de Waadi gaan in op 1 januari 2027 (Stb. 2026, 206). Gezocht 22 dec 2026, via een zoekmachine: de pagina\'s zelf niet geopend. De uitzend-cao geeft het volgens bronnen al sinds 2026. De zinnen "hetzelfde loon" (c.agency, r.l.contract.3.tf2) kunnen blijven, maar zijn dan niet meer volledig: vul ze aan na een blik in het Staatsblad.' },
       { date: '2028-01-01', what: 'Geen nulurencontract en min-max meer, maar een bandbreedtecontract (vaste minimum- en maximumuren). Ketenregeling: langere tussenpoos. Uitzendwerk: kortere fase A.' },
     ],
     change: 'Taal: de tips over proeftijd en oproepwerk (c.contract), uitzendwerk (c.agency), ziek zijn als uitzendkracht (c.illness), de fasen (c.phases) en loon en inhoudingen (c.deductions, unit Werken via een uitzendbureau) herschrijven, met hun situaties en de vertalingen; de ⚖️-comments met "flexwerkers" daarboven bijwerken. Werkregels (contract.ts): de ketenregeling (r.l.contract.2) en oproepwerk en uitzendloon (r.l.contract.3); de comments "Redactie" daar weghalen. Daarna een update met een melding (loon en rechten, NL, beide sporen).',
@@ -652,7 +653,7 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     country: 'nl',
     dates: [
       { date: '2027-07-01', what: 'De Wtta ging in op 1 januari 2027 (al in de app: c.agency en r.l.contract.3.tf3, 19 dec 2026). Aanvragen bij de Normeringsautoriteit Uitleenmarkt (NAU) van 1 mei tot en met 30 juni 2027. Vanaf 1 juli 2027 is er een openbaar register: dan kan een leerling een bureau opzoeken.' },
-      { date: '2028-01-01', what: 'Gepland: de Arbeidsinspectie handhaaft. Een bureau zonder toelating krijgt een boete, en het bedrijf dat mensen van zo\'n bureau laat werken (de inlener) ook.' },
+      { date: '2028-01-01', what: 'Gepland: de Arbeidsinspectie handhaaft. Een bureau zonder toelating krijgt een boete, en het bedrijf dat mensen van zo\'n bureau laat werken (de inlener) ook: in principe 10.000 euro per persoon (rijksoverheid.nl, nieuws 16 dec 2026; gezocht 22 dec 2026, de pagina zelf niet geopend).' },
     ],
     change: 'Op 1 juli 2027: de tip over uitzendwerk (c.agency, met de vertalingen en de NL-tekst in src/i18n/coach/work1.ts) en Werkregels r.l.contract.3.tf3 vertellen hoe je een bureau checkt in het register van de NAU (de link pas als het register er is). Op 1 januari 2028: "Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft" wordt "Een bedrijf mag alleen werken met …". Daarna een update.',
     ids: ['c.agency', 'r.l.contract.3'],

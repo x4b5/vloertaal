@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { completeLesson, emptyProgress, mergeBackup, practisedAt, settleStreak, workWeek, type Progress } from '../src/lib/progress';
+import { clockCorrected, completeLesson, doneToday, emptyProgress, mergeBackup, practisedAt, settleStreak, workWeek, type Progress } from '../src/lib/progress';
 
 /** Noon of a day in October 2026 (local time). */
 const oct = (d: number, h = 12, m = 0) => new Date(2026, 9, d, h, m);
@@ -53,5 +53,52 @@ describe('replacing with a backup', () => {
     expect(replaceLoses(here, { completed: { 'l.hello': { best: 1, times: 1 } }, streak: 1, bestStreak: 2 })).toBe(true);
     // Everything here is in the file: replacing loses nothing.
     expect(replaceLoses(here, { completed: { 'l.hello': { best: 1, times: 1 }, 'l.people': { best: 1, times: 1 } }, streak: 6, bestStreak: 6 })).toBe(false);
+  });
+});
+
+describe('a save from a phone whose clock stood in the future', () => {
+  // The clock said 2030 for one lesson; now it is right again.
+  const wrong: Progress = {
+    ...emptyProgress, streak: 5, lastDay: '2030-01-01', lessonDay: '2030-01-01', reviewDay: '2030-01-01', firstDay: '2030-01-01',
+    days: [...run(24, 27), '2030-01-01'], cards: { 'w.ja': { box: 1, due: '2030-01-02' }, 'w.nee': { box: 6, due: '2026-11-20' } },
+  };
+  // These days are before this build (vite.config.ts VITE_BUILD_DATE), so it is given.
+  const right = clockCorrected(wrong, oct(28), '2026-10-01');
+
+  it('the streak goes on, and a lesson lights the flame again', () => {
+    const p = completeLesson(right, 'l.hello', 1, false, oct(28));
+    expect(p.streak).toBe(6);
+    expect(p.lastDay).toBe('2026-10-28');
+    expect(doneToday(p, oct(28))).toBe(true);
+    expect(p.days).toEqual(run(24, 28));
+  });
+
+  it('the words of that day come back tomorrow, not in 2030; the others keep their day', () => {
+    expect(right.cards).toEqual({ 'w.ja': { box: 1, due: '2026-10-29' }, 'w.nee': { box: 6, due: '2026-11-20' } });
+    expect(right.reviewDay).toBeUndefined();
+    expect(right.lessonDay).toBeUndefined();
+    expect(right.firstDay).toBe('2026-10-28');
+  });
+
+  it('nothing changes one day ahead (travel), nor for a save that is right', () => {
+    const travel: Progress = { ...emptyProgress, streak: 5, lastDay: '2026-10-29', days: run(25, 29) };
+    expect(clockCorrected(travel, oct(28), '2026-10-01')).toBe(travel);
+    expect(clockCorrected(right, oct(28), '2026-10-01')).toBe(right);
+  });
+
+  it('nothing changes while the clock is behind now (an empty battery: 1970)', () => {
+    const p: Progress = { ...emptyProgress, streak: 5, lastDay: '2026-10-28', days: run(24, 28) };
+    expect(clockCorrected(p, new Date(1970, 0, 1, 12), '2026-10-01')).toBe(p);
+    // The same with this build's own date.
+    expect(settleStreak(p, new Date(1970, 0, 1, 12)).progress).toBe(p);
+  });
+
+  it('is done when the app opens (settleStreak)', () => {
+    const now = new Date();
+    const far: Progress = { ...emptyProgress, streak: 5, lastDay: `${now.getFullYear() + 4}-01-01` };
+    const { progress, broken } = settleStreak(far, new Date(now.getFullYear() + 1, 0, 15, 12));
+    expect(broken).toBeUndefined();
+    expect(progress.streak).toBe(5);
+    expect(progress.lastDay).toBe(`${now.getFullYear() + 1}-01-14`);
   });
 });

@@ -267,7 +267,7 @@ describe('on the word card', () => {
     expect(out).toContain('class="say-aloud is-waiting"');
     expect(out).toContain('aria-hidden="true"');
     expect(out).toContain(uiNl.sayItAloud as string);
-    expect(out).toContain(pl.ui.sayItAloud!);
+    expect(out).toContain(pl!.ui.sayItAloud!);
   });
 
   it('without sound: the quiet line, shown at once (with the Dutch word)', () => {
@@ -275,7 +275,7 @@ describe('on the word card', () => {
     expect(out).toMatch(/class="say-aloud "/);
     expect(out).not.toContain('is-waiting');
     expect(out).toContain('Zeg het zachtjes, of in je hoofd.');
-    expect(out).toContain(pl.ui.sayItQuietly!);
+    expect(out).toContain(pl!.ui.sayItQuietly!);
   });
 
   it('English only: Dutch and English', () => {
@@ -288,7 +288,7 @@ describe('on the word card', () => {
     const out = line(sayLine({ lang: ar, soundOff: true }));
     expect(out).toContain('dir="rtl"');
     expect(out).toContain('<span class="say-aloud-nl" lang="nl" dir="ltr">Zeg het zachtjes, of in je hoofd.</span>');
-    expect(out).toContain(ar.ui.sayItQuietly!);
+    expect(out).toContain(ar!.ui.sayItQuietly!);
   });
 
   it('adds no button: the card keeps its one speaker (and the turtle of "Tijd per woord", 20 December 2026)', () => {

@@ -7,6 +7,11 @@
 //  - start file: the app's own file (assets/index-*.js), which every first screen waits for;
 //  - start: everything the first screen downloads before it can draw (the start file, the files it
 //    imports, the stylesheet);
+//  - first home: the start plus the files the home waits for after the language is picked, or that
+//    come right behind it: the word pictures, the lesson texts, the tips, and the biggest help
+//    language (without its sector files). Counted since 22 December 2026: 'start' alone hid that a
+//    first visit is about three times as much. The recorded sound comes on top (the current topic
+//    is saved on the phone, src/lib/offline.ts: about 4 MB for the first one);
 //  - dist: every file of the build except the recorded sound (*.mp3, which grows with each
 //    recording and is fetched per clip), so also the help languages, pictures and site pages;
 //  - tip pages: the workplace tips as web pages in every language (/pl/tip/…, src/lib/tipPages.ts),
@@ -143,6 +148,8 @@ import { gzipSync } from 'node:zlib';
 export const LIMITS = {
   'start file': 280,
   start: 400,
+  // 22 December 2026: measured for the first time, about 5% above what it was.
+  'first home': 1450,
   dist: 7600,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
@@ -152,6 +159,9 @@ export const LIMITS = {
   // 4 December 2026: two new sectors, Dieren and Hotel en recreatie (see above).
   'tip pages': 14500,
 };
+
+/** The files behind 'first home' (assets/<name>-*.js): the word pictures, the lesson texts, the tips. */
+export const FIRST_HOME = ['words', 'work', 'culture'];
 
 /** A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. */
 export const isTipPage = (file) => /^[a-z]{2,3}\/tip\//.test(file);
@@ -180,6 +190,12 @@ export function measure(dist) {
   walk(entry);
   for (const m of html.matchAll(/<link rel="(?:stylesheet|modulepreload)"[^>]*href="\.\/(assets\/[^"]+)"/g)) start.add(m[1]);
   const size = (file) => gz(readFileSync(join(dist, file)));
+  const chunks = readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'));
+  const biggest = (re) => Math.max(0, ...chunks.filter((f) => re.test(f)).map((f) => size(`assets/${f}`)));
+  const startSize = [...start].reduce((a, f) => a + size(f), 0);
+  // One file each, and one help language ("ar-HmQBE_fM.js"; its sector files are "ar-care-….js").
+  const home = FIRST_HOME.map((name) => [name, [...start].some((f) => f.startsWith(`assets/${name}-`)) ? 0 : biggest(new RegExp(`^${name}-[\\w-]{8}\\.js$`))]);
+  home.push(['help language', biggest(/^[a-z]{2,3}-[\w-]{8}\.js$/)]);
   let all = 0;
   let audio = 0;
   let tips = 0;
@@ -204,7 +220,8 @@ export function measure(dist) {
   return {
     entry,
     startFiles: [...start].sort(),
-    sizes: { 'start file': size(entry), start: [...start].reduce((a, f) => a + size(f), 0), dist: all, 'tip pages': tips },
+    sizes: { 'start file': size(entry), start: startSize, 'first home': startSize + home.reduce((a, [, n]) => a + n, 0), dist: all, 'tip pages': tips },
+    home,
     audio,
     largest: files.sort((a, b) => b[1] - a[1]).slice(0, 12),
   };
@@ -221,6 +238,7 @@ if (isMain) {
     console.log(`Start file: ${r.entry}`);
     console.log(`Start (${r.startFiles.length} files): ${r.startFiles.join(', ')}`);
     for (const [k, n] of Object.entries(r.sizes)) console.log(`  ${k.padEnd(10)} ${kb(n).padStart(8)} kB gz   (limit ${LIMITS[k]} kB)`);
+    console.log(`  first home = start + ${r.home.map(([k, n]) => `${k} ${kb(n)}`).join(' + ')}`);
     console.log(`  recorded sound (*.mp3, no limit) ${(r.audio / 1024 / 1024).toFixed(1)} MB`);
     console.log('Largest files (kB gz):');
     for (const [f, n] of r.largest) console.log(`  ${kb(n).padStart(8)}  ${f}`);
