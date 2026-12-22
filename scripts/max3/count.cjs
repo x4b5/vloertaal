@@ -371,6 +371,12 @@ function defineStates(LANG) {
 
   // Home / route
   for (const st of ['new', 'mid', 'finished', 'shelf', 'pick', 'coach', 'done']) add(`route:${st}`, shot(`route&state=${st}`));
+  // "Het verhaal" (src/components/Verhaal.tsx): the cover, a line, the question, the end.
+  add('story:cover', shot('story&n=3'), null, { expect: '.story-go' });
+  add('story:line', shot('story&n=3&at=1'), null, { expect: '.story-nl' });
+  add('story:question', shot('story&n=3&at=3'), null, { expect: '.story-choices' });
+  add('story:answered', shot('story&n=3&at=3&pick=1'), null, { expect: '.story-go' });
+  add('story:end', shot('story&n=3&at=end'), null, { expect: '.story-end' });
   add('daily:rest', shot('breather'), null, { expect: '.breather-go ~ .breather-done' });
   add('route:daily-due', shot('route&state=mid&daily=due'));
   // Today's review done, a few words left: the small "Extra ronde" button, the lesson yellow.

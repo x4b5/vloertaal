@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-22',
     items: [
+      'Nieuw: een verhaal in tien delen. Jij bent de nieuwe collega en vindt een briefje zonder naam. Wie schrijft de briefjes? Na je eerste les of herhaling van de dag komt er een nieuw deel. Oefen je een dag niet, dan wacht het verhaal op je. Teruglezen kan bij Hulp. In alle hulptalen.',
       '"Herhaal vandaag" begint nu kort: eerst alleen je woorden, ongeveer 2 minuten. Daarna kies je: doorgaan met zinnen en gesprekjes, of klaar voor vandaag. Stop je dan, dan telt je dag gewoon mee.',
       'De lessen zien er vrolijker uit. Elk thema heeft een eigen plek als achtergrond, zoals een bouwplaats, een straat met kantoren of huizen aan de gracht. En de lessen die nog komen, zie je nu in kleur.',
       'Vloertaal vraagt vanaf je derde oefendag nog een keer of je elke dag een herinnering wilt. Zeg je dan "Nee, dank je"? Dan vragen we het niet meer. In Instellingen kan het altijd nog.',

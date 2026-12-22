@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { findLesson, playLesson, taalCourseUnits } from './content/curriculum';
-import { ensureLanguage, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isWorkSectorsLoaded, langTag } from './i18n';
+import { ensureLanguage, ensureStoryTexts, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isStoryTextsLoaded, isWorkSectorsLoaded, langTag } from './i18n';
 import { setRulesCountry } from './content/rulesCourse';
 import { Splash } from './components/Splash';
 import { loadPictures, usePicturesLoaded } from './pictures';
@@ -43,7 +43,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -83,6 +83,8 @@ import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
+import { StoryLink } from './components/StoryLink';
+import { storyDue, storyLater, storyRead } from './lib/verhaal';
 import { regionOf, type RegionChoice } from './content/regio';
 import { ensureRegionFor, regionReady } from './lib/region';
 import { ToetsHomeLine, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult } from './components/Toets';
@@ -115,6 +117,11 @@ export type View =
   /** A unit's pocket card ("Spiekkaartje"): its five most useful phrases. */
   | { name: 'pocket'; unit: string; after?: AfterStep[] }
   | { name: 'streak'; streak: number }
+  /** "Het verhaal" (src/components/Verhaal.tsx): today's part, after the day's first lesson or review
+   *  (`after`: the streak milestone still follows); `again`: read again from the list. */
+  | { name: 'story'; part: number; after?: AfterStep[]; again?: boolean }
+  /** The parts read so far, from the Hulp tab. */
+  | { name: 'stories' }
   /** The reminder and home-screen offer, once, at the end of the first lesson with the code (G4 r5). */
   | { name: 'keep' }
   | { name: 'words' }
@@ -185,7 +192,7 @@ const current = (): Entry | null => {
 };
 /** A screen a reload would not bring back: a lesson, its result and what follows it (the reminder
  *  offer too: its calendar file sends the learner away and back), the admin page. */
-const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || v.name === 'keep' || v.name === 'admin'
+const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'keep' || v.name === 'admin'
   || (v.name === 'phrasebook' && Boolean(v.after?.length)) || v.name === 'samen';
 /** After a reload: back on the screen you were on, but a lesson or its result starts over at home. */
 const restored = (): View => {
@@ -486,7 +493,7 @@ export default function App() {
       }
       const v = current()?.view ?? HOME;
       // A finished lesson's entry was replaced by its result; never step back into a lesson.
-      setView(v.name === 'lesson' || v.name === 'result' || v.name === 'streak' || v.name === 'cert-earned' || v.name === 'check' || v.name === 'check-result' ? HOME : v);
+      setView(v.name === 'lesson' || v.name === 'result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'check' || v.name === 'check-result' ? HOME : v);
     };
     window.addEventListener('popstate', onPop);
     return () => window.removeEventListener('popstate', onPop);
@@ -875,7 +882,7 @@ export default function App() {
   const onward = (after?: AfterStep[]) => {
     const step = nextAfter(after);
     if (!step) return afterLesson();
-    replace(step.next.name === 'cert-earned' ? { ...step.next, after: step.rest } : step.next);
+    replace(step.next.name === 'streak' ? step.next : { ...step.next, after: step.rest });
   };
   /** "Wat ken je al?" starts (counted without any result: only that it started, and which version).
    *  `instead`: from the offer's own page, which the test replaces (its end goes back home). */
@@ -893,6 +900,7 @@ export default function App() {
   /** Below the Hulp tab's own content (both tracks): "Meer Nederlands, buiten de app", then the region's map. */
   const hubAfter = (
     <>
+      {me.learnsDutch && Boolean(progress.story?.n) && isStoryTextsLoaded(progress.helpLang) && <StoryLink lang={lang} onOpen={() => go({ name: 'stories' })} />}
       <MoreDutchLink lang={lang} onOpen={() => go({ name: 'moredutch' })} />
       {mapLink}
     </>
@@ -906,6 +914,18 @@ export default function App() {
       <BottomNav current="words" onTab={tab} lang={lang} />
     </>
   );
+
+  // "Het verhaal" in the help language: asked for when a lesson starts on a day with a new part, and
+  // on the Hulp tab and the story's own screens (its row there comes once the texts are here).
+  const [, setStoryHere] = useState(0);
+  const wantStory = me.learnsDutch && Boolean(access) && !isStoryTextsLoaded(progress.helpLang)
+    && (view.name === 'lesson' ? storyDue(progress, dayKey(new Date())) !== undefined : view.name === 'words' || view.name === 'story' || view.name === 'stories' ? Boolean(progress.story?.n) : false);
+  useEffect(() => {
+    if (!wantStory) return;
+    let on = true;
+    ensureStoryTexts(progress.helpLang).then(() => { if (on) setStoryHere((n) => n + 1); }, () => {});
+    return () => { on = false; };
+  }, [wantStory, progress.helpLang]);
 
   // "Keep lessons on this phone" (Settings → This phone): the current topic is kept by itself.
   useAutoOffline(progress, access);
@@ -1088,6 +1108,9 @@ export default function App() {
         // Words learned, or in the rules track rules learned (the rule cards of finished lessons).
         const before = learnedItems(track, progress.completed);
         const words = learnedItems(track, next.completed);
+        // "Het verhaal": today's part, when its texts are here (asked for when the lesson started;
+        // offline without them it simply comes another day).
+        const storyReady = Boolean(access) && me.learnsDutch && isStoryTextsLoaded(progress.helpLang);
         // The next lesson of the current block, for "Volgende:" on the result (none when the block
         // is finished: the home offers the choice of the next one).
         const upNext = daily ? undefined : routeNextLesson(next, acc);
@@ -1102,7 +1125,7 @@ export default function App() {
         // not "+0 new words", under a review title.
         const reviewing = daily || view.review || isMixLesson(found.lesson) || Boolean(found.lesson.repeat);
         replace({
-          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ cert: unitDone?.id, streakUp }),
+          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ cert: unitDone?.id, story: storyReady ? storyDue(progress, today) : undefined, streakUp }),
           kind: daily ? 'daily' : reviewing ? 'review' : 'lesson',
           repeated: daily ? wordResultCount(results) || (found.lesson.steps?.length ?? found.lesson.words.length) : reviewing ? wordResultCount(results) || found.lesson.words.length : undefined,
           stronger: daily ? strongerCount(cards, next.cards) : undefined,
@@ -1187,6 +1210,29 @@ export default function App() {
           workTry={view.workTry}
           play={view.play}
         />
+      );
+    case 'story': {
+      const today = dayKey(new Date());
+      const on = view.again ? back : () => onward(view.after);
+      return (
+        <StoryScreen
+          key={view.part}
+          n={view.part}
+          again={view.again}
+          lang={lang}
+          onSeen={() => setProgress((p) => storyRead(p, view.part, today))}
+          onLater={view.again ? undefined : () => { setProgress((p) => storyLater(p, today)); on(); }}
+          onDone={on}
+          onBack={view.again ? back : undefined}
+        />
+      );
+    }
+    case 'stories':
+      return (
+        <>
+          <StoryList read={progress.story?.n ?? 0} lang={lang} onBack={back} onOpen={(part) => go({ name: 'story', part, again: true })} />
+          <BottomNav current="words" onTab={tab} lang={lang} />
+        </>
       );
     case 'streak':
       return (

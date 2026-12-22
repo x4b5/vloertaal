@@ -60,12 +60,35 @@ const regionLoaders: Partial<Record<UiCode, () => Promise<{ default: RegionTextP
   de: () => import('./packs/regio-de'),
 };
 
+/**
+ * "Het verhaal" (src/content/verhaal.ts) per help language: a file of its own, loaded only for a
+ * learner who gets a part of it today or looks one up again (ensureStoryTexts).
+ */
+const storyLoaders: Partial<Record<UiCode, () => Promise<{ default: RegionTextPack }>>> = {
+  ar: () => import('./packs/verhaal-ar'),
+  ti: () => import('./packs/verhaal-ti'),
+  fa: () => import('./packs/verhaal-fa'),
+  prs: () => import('./packs/verhaal-prs'),
+  so: () => import('./packs/verhaal-so'),
+  uk: () => import('./packs/verhaal-uk'),
+  tr: () => import('./packs/verhaal-tr'),
+  pl: () => import('./packs/verhaal-pl'),
+  ro: () => import('./packs/verhaal-ro'),
+  bg: () => import('./packs/verhaal-bg'),
+  es: () => import('./packs/verhaal-es'),
+  pt: () => import('./packs/verhaal-pt'),
+  fr: () => import('./packs/verhaal-fr'),
+  de: () => import('./packs/verhaal-de'),
+};
+
 const packs = new Map<UiCode, LanguagePack>();
 const sources = new Map<UiCode, HelpLanguageSource>();
 const packUrls = new Map<UiCode, string>();
 const pending = new Map<UiCode, Promise<void>>();
 const regionTexts = new Map<UiCode, RegionTextPack>();
 const regionPending = new Map<UiCode, Promise<void>>();
+const storyTexts = new Map<UiCode, RegionTextPack>();
+const storyPending = new Map<UiCode, Promise<void>>();
 const NO_TEXTS: CultureTranslation = { ui: {}, gloss: {} };
 /** The sector files of the work translations loaded so far, per help language (see ensureWorkSectors). */
 const sectorTexts = new Map<UiCode, Map<SectorId, CultureTranslation>>();
@@ -74,14 +97,14 @@ const sectorPending = new Map<string, Promise<void>>();
 
 /** Workplace-culture, work-and-rights, About, learning and (once loaded) region texts live in their own files; merge them in.
  *  So do the work translations of the sectors loaded so far (`w`, see ensureWorkSectors). */
-function merge(p: LanguagePack, r: CultureTranslation = NO_TEXTS, w: CultureTranslation[] = []): HelpLanguageSource {
+function merge(p: LanguagePack, r: CultureTranslation = NO_TEXTS, w: CultureTranslation[] = [], story: CultureTranslation = NO_TEXTS): HelpLanguageSource {
   const l = p.base;
   const mix = l.ui.mixLesson ?? uiEn.mixLesson;
   return {
     ...l,
     ui: { ...l.ui, ...p.culture.ui, ...p.work.ui, ...p.about.ui, ...p.learn.ui, ...p.sayings.ui, ...p.sounds.ui, ...p.kunJeNu.ui, ...p.be.ui, ...p.notices.ui, ...r.ui },
     gloss: {
-      ...l.gloss, ...p.culture.gloss, ...p.work.gloss, ...Object.assign({}, ...w.map((t) => t.gloss)), ...p.about.gloss, ...p.learn.gloss, ...p.sayings.gloss, ...p.sounds.gloss, ...p.kunJeNu.gloss, ...p.be.gloss, ...p.notices.gloss, ...r.gloss,
+      ...l.gloss, ...p.culture.gloss, ...p.work.gloss, ...Object.assign({}, ...w.map((t) => t.gloss)), ...p.about.gloss, ...p.learn.gloss, ...p.sayings.gloss, ...p.sounds.gloss, ...p.kunJeNu.gloss, ...p.be.gloss, ...p.notices.gloss, ...r.gloss, ...story.gloss,
       // Every unit's "Mixed review" lesson shares one title.
       ...Object.fromEntries([...Object.keys(relatedUnits), ...beTaalUnitIds].map((id) => [mixLessonId(id), isPlural(mix) ? mix.other : mix])),
     },
@@ -102,10 +125,16 @@ export function registerRegionTexts(pack: RegionTextPack): void {
   rebuild(pack.code);
 }
 
+/** Puts a help language's story texts in place (merged into its pack now, or when that loads). */
+export function registerStoryTexts(pack: RegionTextPack): void {
+  storyTexts.set(pack.code, pack);
+  rebuild(pack.code);
+}
+
 function rebuild(code: UiCode): void {
   const pack = packs.get(code);
   if (!pack) return;
-  sources.set(code, merge(pack, regionTexts.get(code)?.texts, [...(sectorTexts.get(code)?.values() ?? [])]));
+  sources.set(code, merge(pack, regionTexts.get(code)?.texts, [...(sectorTexts.get(code)?.values() ?? [])], storyTexts.get(code)?.texts));
   for (const key of [...cache.keys()]) if (key.startsWith(`${code}:`)) cache.delete(key);
 }
 
@@ -204,10 +233,27 @@ export function ensureRegionTexts(code: UiCode | null | undefined): Promise<void
   return p;
 }
 
+/** Are the story's texts in this help language here (or does it need none: English only, the Dutch track)? */
+export function isStoryTextsLoaded(code: UiCode | null | undefined): boolean {
+  return !code || !storyLoaders[code] || storyTexts.has(code);
+}
+
+/** Loads the story's texts in a help language (once; again after a failure, e.g. offline). */
+export function ensureStoryTexts(code: UiCode | null | undefined): Promise<void> {
+  const load = code ? storyLoaders[code] : undefined;
+  if (!code || !load || storyTexts.has(code)) return Promise.resolve();
+  let p = storyPending.get(code);
+  if (!p) {
+    p = load().then((m) => registerStoryTexts(m.default)).finally(() => storyPending.delete(code));
+    storyPending.set(code, p);
+  }
+  return p;
+}
+
 /** The files of the packs loaded on this visit: saved with the app for offline use (src/lib/offline.ts).
  *  The region texts and the sector files of the work translations loaded on this visit too (each is a file of its own). */
 export function loadedPackUrls(): string[] {
-  return [...packUrls.values(), ...sectorUrls.values(), ...[...regionTexts.values()].map((r) => r.url)].filter((u) => /^https?:/.test(u));
+  return [...packUrls.values(), ...sectorUrls.values(), ...[...regionTexts.values(), ...storyTexts.values()].map((r) => r.url)].filter((u) => /^https?:/.test(u));
 }
 
 /** The loaded help languages' sources, in picker order (checks and tests; see src/i18n/all.ts). */

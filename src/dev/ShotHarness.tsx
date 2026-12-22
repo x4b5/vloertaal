@@ -27,6 +27,7 @@ import type { Access } from '../lib/access';
 import { dayKey, emptyProgress, workWeek, type Progress } from '../lib/progress';
 import { Milestone, StreakStopped } from '../components/Milestone';
 import { BootFailed } from '../components/Splash';
+import { StoryShot } from './StoryShot';
 import { breatherIn } from '../lib/breather';
 import { askAgainLine, dailyCard, dailyLesson, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
 import { REVIEW_FIRST_ABOVE } from '../lib/pace';
@@ -173,6 +174,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   if (shot === 'niveau') return <NiveauShot lang={lang} gender={gender} q={q} />;
   // "Oefen samen": /?shot=samen&step=intro|turn|end|result&at=N&swap=1&cu=<lesson> (src/dev/SamenShot.tsx).
   if (shot === 'samen') return <SamenShot lang={lang} gender={gender} q={q} />;
+  // "Het verhaal": /?shot=story&n=3&at=cover|0|1|end|list&pick=K (src/dev/StoryShot.tsx).
+  if (shot === 'story') return <StoryShot lang={lang} gender={gender} q={q} />;
   // "Luister op de werkvloer": /?shot=scene&state=topic|listen|question&id=<scene>&at=N&pick=K (src/dev/SceneShot.tsx).
   if (shot === 'scene') return <SceneShot lang={lang} gender={gender} q={q} />;
   // "Ik ken dit al: korte check": /?shot=instapcheck&state=topic|question&at=N|passed|notyet|checked|route|kaart (src/dev/InstapCheckShot.tsx).

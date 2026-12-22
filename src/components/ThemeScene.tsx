@@ -100,7 +100,11 @@ const SCENES: Record<ThemeId, ReactNode> = {
 };
 
 export function ThemeScene({ unit }: { unit: string }) {
-  const theme = themeOf(unit)?.id ?? 'theme.start';
+  return <ThemeBackdrop theme={themeOf(unit)?.id ?? 'theme.start'} />;
+}
+
+/** The drawing of a theme by itself (also the places of "Het verhaal", src/components/Verhaal.tsx). */
+export function ThemeBackdrop({ theme }: { theme: ThemeId }) {
   return (
     <span className={`scene-back scene-${theme.slice('theme.'.length)}`} aria-hidden>
       <svg viewBox="0 0 360 120" preserveAspectRatio="xMaxYMax slice" focusable="false" fill="currentColor">{SCENES[theme]}</svg>

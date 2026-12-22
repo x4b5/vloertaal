@@ -1,3 +1,4 @@
+import { STORY_PARTS, type StoryPlace } from './verhaal';
 import { KEYS } from './storageKeys';
 import type { Gender, UiCode } from '../i18n/types';
 import { LANG_CODES } from '../i18n/meta';
@@ -184,6 +185,8 @@ export interface Progress {
    * with "Voortgang wissen". Only on this phone. Missing = none yet.
    */
   gelukt?: GeluktEntry[];
+  /** "Het verhaal" (src/lib/verhaal.ts): the parts read, and the day it last came by. Missing = none yet. */
+  story?: StoryPlace;
   /** "Waarom leer jij Nederlands?" (src/lib/reason.ts): the learner's own reasons, as many as fit. On this phone only: not in the backup. */
   reasons?: ReasonId[];
   /** A reason of one's own, typed on the same card (12 December 2026). On this phone only: not in the backup. */
@@ -365,6 +368,7 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   speakMet: (v) => (v === true ? true : undefined),
   speakSkips: (v) => (isCount(v) && v >= 1 ? Math.min(SKIPS_KEEP, Math.floor(v)) : undefined),
   gelukt: readGelukt,
+  story: (v) => (isObject(v) && isCount(v.n) && isDay(v.day) ? { n: Math.min(STORY_PARTS, Math.floor(v.n)), day: v.day } : undefined),
   reasons: readReasons,
   reasonOwn: readReasonOwn,
   reasonAsked: (v) => (v === true ? true : undefined),

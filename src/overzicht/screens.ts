@@ -51,6 +51,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   certificate: { groep: 'na de les', naam: 'Certificaat', wat: 'Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder.', via: 'Certificaat behaald, of Instellingen.' },
   pocket: { groep: 'na de les', naam: 'Spiekkaartje', wat: 'De vijf handigste zinnen van een onderwerp.', via: 'Certificaat behaald.' },
   colleague: { groep: 'na de les', naam: 'Voor je collega', wat: 'Een kaart om aan een collega te laten zien.', via: 'Het eerste certificaat, of Hulp.' },
+  story: { groep: 'na de les', naam: 'Het verhaal', wat: 'Een kort deel van een vervolgverhaal, met een open eind.', via: 'Na de eerste les of herhaling van de dag (alleen Taal).' },
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
   keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug.', via: 'Eén keer, na een les.' },
 
@@ -61,6 +62,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   klanken: { groep: 'hulp', naam: 'Hoe zeg je het?', wat: 'Alle klankkaarten.', via: 'Hulp.' },
   klank: { groep: 'hulp', naam: 'Eén klank', wat: 'Eén klankkaart, met de mond.', via: 'Hoe zeg je het?' },
   socialmap: { groep: 'hulp', naam: 'Sociale kaart', wat: 'Instanties in de regio. Alleen met een regio gekozen.', via: 'Hulp.' },
+  stories: { groep: 'hulp', naam: 'Het verhaal: de delen', wat: 'De delen die je al las, om terug te lezen.', via: 'Hulp, na het eerste deel.' },
   moredutch: { groep: 'hulp', naam: 'Meer Nederlands, buiten de app', wat: 'Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE.', via: 'Hulp.' },
   gelukt: { groep: 'leren', naam: 'Gelukt?', wat: 'Heb je de zin van gisteren op je werk gezegd?', via: 'De regel onder de volgende les op Route, of een tik op "Herhaal vandaag" (eerst Gelukt?, dan de herhaling).' },
   'gelukt-done': { groep: 'leren', naam: 'Gelukt!', wat: 'Bram zegt hoeveel zinnen je al op je werk hebt gezegd.', via: 'Na "Ja, gelukt".' },

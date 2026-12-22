@@ -3749,7 +3749,10 @@ describe('recorded clips (G4 b3)', () => {
     // The regions' lines are in it, also while the regions are off (they are recorded before they go on).
     expect(clips.some((c) => c.id.startsWith('rg.'))).toBe(true);
     expect(clips.find((c) => c.id === 'x.bram')).toEqual({ id: 'x.bram', text: BRAM_HELLO, voices: [BRAM_VOICE] });
-    // Every other clip is recorded in every voice, as before.
-    expect(clips.filter((c) => c.voices).map((c) => c.id)).toEqual(['x.bram']);
+    // "Het verhaal" (v.*): each line only in the voice of who says it. Every other clip in every voice, as before.
+    const own = clips.filter((c) => c.voices);
+    expect(own.filter((c) => !c.id.startsWith('v.')).map((c) => c.id)).toEqual(['x.bram']);
+    expect(clips.filter((c) => c.id.startsWith('v.') && !c.voices)).toEqual([]);
+    expect(own.find((c) => c.id === 'v.1.1')?.voices).toEqual(['daniel', 'hans']); // Henk
   });
 });

@@ -8,6 +8,7 @@ import { KEEP_AGAIN_DAYS } from '../lib/keepOffered';
 import { FLAWLESS_RUN } from '../lib/pace';
 import { STREAK_TIERS } from '../lib/progress';
 import { REASON_AFTER } from '../lib/reason';
+import { STORY_PARTS } from '../lib/verhaal';
 import { END_DAYS, END_UNITS, INSTAP_FROM_LESSONS, INSTAP_UNTIL_LESSONS } from '../lib/toets';
 
 /**
@@ -62,6 +63,7 @@ export const MOMENTS: Moment[] = [
   { id: 'probeer', key: 'workTry', plek: 'uitslag', naam: 'Probeer het vandaag op je werk', wanneer: 'Na een les die de leerling voor het eerst doet.', onthoudt: 'Hooguit één keer per dag (losse sleutel vloertaal:work-try).', code: 'workTryFor, src/lib/workTry.ts' },
 
   { id: 'certificaat', plek: 'na-uitslag', naam: 'Certificaat behaald', wanneer: 'De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega".', onthoudt: 'Eén keer per onderwerp (in de voortgang).', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
+  { id: 'verhaal', plek: 'na-uitslag', naam: 'Het verhaal', wanneer: `Alleen in Taal: na de eerste les of herhaling van de dag een nieuw deel, ${STORY_PARTS} delen in totaal. "Later": hetzelfde deel op de volgende oefendag.`, onthoudt: 'Eén deel per dag (in de voortgang).', code: 'storyDue, src/lib/verhaal.ts' },
   { id: 'dagen-op-rij', plek: 'na-uitslag', naam: 'Dagen op rij', wanneer: `Na de eerste les van de dag, als de reeks omhoog ging. Bij ${list(STREAK_TIERS)} dagen met een "Wist je dat?". Niet met "Rustig scherm".`, onthoudt: 'Elke dag hooguit één keer.', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
   { id: 'blijf-oefenen', plek: 'na-uitslag', naam: 'Zo blijf je oefenen', wanneer: `Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de ${KEEP_AGAIN_DAYS}e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat.`, onthoudt: 'Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered).', code: 'keepDueNow, src/lib/keepOffered.ts' },
 
@@ -97,4 +99,4 @@ export function momentsAt(plek: Place): Moment[] {
 }
 
 /** The moments after the result that are steps of src/lib/afterLesson.ts, by the step's name. */
-export const AFTER_RESULT_STEP: Record<string, string> = { 'cert-earned': 'certificaat', streak: 'dagen-op-rij' };
+export const AFTER_RESULT_STEP: Record<string, string> = { 'cert-earned': 'certificaat', story: 'verhaal', streak: 'dagen-op-rij' };
