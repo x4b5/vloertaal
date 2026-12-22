@@ -693,10 +693,10 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     dates: [
       { date: '2027-07-01', what: 'Gepland: de laatste groep (in de eerste periode, met minstens 5 jaar werk) verliest het recht op een werkloosheidsuitkering. Daarna geldt voor iedereen de nieuwe duur (meestal hooguit 2 jaar).' },
     ],
-    change: 'Werkregels BE (be/units/geld.ts): de les over je werk kwijt (r.be.l.geld.1), vooral de vraag "voor altijd" (r.be.l.geld.1.tf1) en de comment "Redactie". Nakijken: de les zegt "sinds 1 januari 2026", de RVA noemt 1 maart 2026 voor nieuwe dossiers. Nog niet zeker wat de uitspraak van het Grondwettelijk Hof (10 sept 2026) verandert.',
+    change: 'Werkregels BE (be/units/geld.ts): de les over je werk kwijt (r.be.l.geld.1), vooral de vraag "voor altijd" (r.be.l.geld.1.tf1) en de comment "Redactie". Nakijken: de les zegt "sinds 1 januari 2026", de RVA noemt 1 maart 2026 voor nieuwe dossiers. Het Grondwettelijk Hof (arrest 96/2026, 10 sept 2026) liet de beperking grotendeels staan. Alleen in de overgangsregeling geldt nu minstens 12 maanden; de RVA berekende die einddatums in november 2026 opnieuw. De les noemt geen datum en "meestal hooguit 2 jaar" blijft kloppen: hiervoor niets te veranderen.',
     ids: ['r.be.l.geld.1', 'r.be.l.geld.1.tf1'],
     files: ['src/content/regels/be/units/geld.ts'],
-    source: 'onem.be (hervorming van de werkloosheidsverzekering, verwittigingsbrieven), inami.fgov.be. Gezocht 31 okt 2026, de pagina\'s zelf niet geopend: check het Belgisch Staatsblad (programmawet, BS 29 juli 2025).',
+    source: 'onem.be (hervorming van de werkloosheidsverzekering, verwittigingsbrieven), inami.fgov.be. rva.be "Wat verandert er na het arrest van het Grondwettelijk Hof?" en const-court.be (persbericht arrest 96/2026). Gezocht 31 okt en 22 dec 2026, de pagina\'s zelf niet geopend: check het Belgisch Staatsblad (programmawet, BS 29 juli 2025).',
   },
   {
     // ⚖️ check: algemene plicht om de echte werktijd te registreren, gepland per 1-1-2027, overgang tot ongeveer 1-4-2027; nog een voorontwerp (minister Clarinval), advies NAR 30 sept 2026 (securex.be "tijdsregistratie vanaf 2027: waar staan we vandaag"; partena-professional.be "arbeidstijdregistratie vanaf 1 januari 2027"; gezocht 31 okt 2026, secundaire bronnen)
