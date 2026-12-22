@@ -241,6 +241,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Consigo pedir um dia de folga para a minha festa.", // nieuw, nalezen
     'kjn.u.feast.2': "Consigo dizer que não ao álcool de forma simpática.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Consigo mudar uma marcação na câmara municipal.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Consigo dizer em que setor procuro trabalho.", // nieuw, nalezen
   },
 };
 

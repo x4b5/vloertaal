@@ -124,6 +124,8 @@ const FUTURE = ['u.future'];
 const PARENT = ['u.parent'];
 /** "Feestdagen en geloof" (u.feast, 21 December 2026): a basis unit appended after "Ouder en werk", the same way. */
 const FEAST = ['u.feast'];
+/** "De klantmanager" (u.caseworker, 21 December 2026): a basis unit appended after "Feestdagen en geloof", the same way. */
+const CASEWORKER = ['u.caseworker'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
@@ -131,8 +133,8 @@ const expectedOrder = (own: string | string[] | null) => {
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
-    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST];
+    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...CASEWORKER, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST, ...CASEWORKER];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */

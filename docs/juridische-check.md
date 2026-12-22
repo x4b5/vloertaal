@@ -3388,6 +3388,165 @@ ______________________________________________________________
 
 ---
 
+### c.citytalk — Can you not come? Call before the appointment (nieuw, 21 december 2026)
+
+*Unit „De klantmanager”, les „A talk at the town hall” (`l.citytalk`)*
+
+**Samenvatting (NL):** Kun je niet komen bij je klantmanager? Bel vóór de afspraak en vraag om een andere tijd. Wie zonder goede reden wegblijft, kan een tijdje een lagere uitkering krijgen. Situatie: morgen een gesprek bij de gemeente, maar je moet werken: vandaag bellen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> The caseworker (klantmanager) of the municipality helps you with your benefit, your language lessons and finding work. The invitation says when and where the talk is, and what you must bring. Can you not come, for example because you are sick or have to work? Call before the appointment and ask for another time. If you stay away without a good reason, the municipality can lower your benefit for some time. Do you not understand the letter? Ask for help in time, or ask if there can be an interpreter.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 18 lid 2 Participatiewet met de afstemmingsverordening van de gemeente (verlaging van de bijstand als iemand een verplichting niet nakomt, zoals verschijnen op een oproep). De gemeente stemt af op de situatie van de persoon (lid 1). Dat blijft zo in de „Participatiewet in balans” (grootste deel per 1 januari 2027). België: heel anders (OCMW, leefloon, VDAB, Vlaamse inburgering); de les zegt daar „Dit gaat over Nederland. In België is het anders.”
+
+**Zeg het zo (Nederlands):** „Ik kan morgen niet komen. Kan het op een andere dag?” — *I cannot come tomorrow. Is another day possible?*
+
+**Situatie in de les:** You have a talk at the town hall tomorrow morning. Now you have to work. What do you do?  
+**Goede antwoord:** Call today and ask for another time.  
+**Uitleg na het antwoord (`c.citytalk.w`):** When you call in time, the appointment can often be moved. Staying away without a message can cost you money.
+
+**⚠ Getallen en termijnen:**
+- Geen getallen in de tip.
+
+**Onze eigen vraag hierbij:**
+- „Can lower your benefit for some time”: klopt dit ook na 1 januari 2027, en is „for some time” een eerlijke samenvatting van de verlaging?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.langroute — Your language plan: ask how lessons and work fit together (nieuw, 21 december 2026)
+
+*Unit „De klantmanager”, les „Your civic integration” (`l.langroute`)*
+
+**Samenvatting (NL):** Moet je inburgeren? Dan heeft de gemeente eerst een gesprek met je, met een leerbaarheidstoets, en maakt daarna met jou een plan met een leerroute. Zeg wat je wilt en wat moeilijk is, en houd je aan de afspraken: anders kun je een boete krijgen. Situatie: baan en taalles op dezelfde tijd: je klantmanager om andere lestijden vragen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Do you have to do the civic integration (inburgering)? Then the municipality first has a talk with you, and you take a learning test. After that the municipality makes a plan with you. It says which learning route fits you, and what you are going to do. So say what you want and what is hard for you, for example that you work in the daytime. Keep to the agreements in the plan, because otherwise you can get a fine. Does something change? Tell your caseworker right away.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** Wet inburgering 2021: de brede intake met de leerbaarheidstoets (art. 14), het persoonlijk plan inburgering en participatie (PIP, art. 15) en de bestuurlijke boete bij niet meewerken aan de intake of het PIP (art. 22 en 23). Geldt voor wie vanaf 1 januari 2022 inburgeringsplichtig is. België: heel anders (OCMW, leefloon, VDAB, Vlaamse inburgering); de les zegt daar „Dit gaat over Nederland. In België is het anders.”
+
+**Zeg het zo (Nederlands):** „Kan ik de taallessen combineren met mijn werk?” — *Can I combine the language lessons with my work?*
+
+**Situatie in de les:** You can start a job, but your language lessons are at the same time. What do you do?  
+**Goede antwoord:** Ask your caseworker for other lesson times.  
+**Uitleg na het antwoord (`c.langroute.w`):** Work and lessons can often go together, for example with evening classes. If you just stop, you can get a fine.
+
+**⚠ Getallen en termijnen:**
+- Geen getallen in de tip.
+
+**Onze eigen vraag hierbij:**
+- De tip zegt niet wie de lessen betaalt (asielstatushouders: via de gemeente; gezinsmigranten: zelf, soms met een lening). Is het goed om dat weg te laten?
+- Wie onder de oude wet (2013) valt, heeft geen PIP. Is „Do you have to do the civic integration?” dan nog duidelijk genoeg?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.towork — Looking for work with a benefit: say what you can and want (nieuw, 21 december 2026)
+
+*Unit „De klantmanager”, les „From benefit to work” (`l.towork`)*
+
+**Samenvatting (NL):** Met bijstand moet je meestal werk zoeken en werk aannemen dat je kunt doen. Vertel wat je kunt en wilt. Bij een werkervaringsplek of proefplaatsing houd je meestal je uitkering en krijg je geen loon: vraag hoelang het duurt en of er kans is op een contract, op papier. Situatie: een proefplaatsing bij een bakkerij: eerst vragen hoelang het duurt en of er een baan op kan volgen.
+
+**Tekst (Engels, wordt vertaald):**
+
+> With a social assistance benefit (bijstand) you usually have to look for work, and accept work that you can do. Your caseworker helps you with this. So tell what work you did before, what you are good at and what you want to learn. Sometimes you can start with a work experience place or a trial placement. You then usually keep your benefit and get no wage. Ask how long it lasts, what you will learn, and if you have a chance of a contract after it. Ask for the agreements on paper.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 9 lid 1 Participatiewet (algemeen geaccepteerde arbeid verkrijgen, aanvaarden en behouden, en meewerken aan een aangeboden voorziening), met ontheffing in lid 2. Proefplaatsing en werkervaringsplek met behoud van uitkering staan in de re-integratieverordening van de gemeente (art. 7, 8a en 10a Participatiewet); de duur verschilt per gemeente. België: heel anders (OCMW, leefloon, VDAB, Vlaamse inburgering); de les zegt daar „Dit gaat over Nederland. In België is het anders.”
+
+**Zeg het zo (Nederlands):** „Heb ik daarna kans op een contract?” — *Do I have a chance of a contract after that?*
+
+**Situatie in de les:** Your caseworker offers you a trial placement at a bakery. What do you do?  
+**Goede antwoord:** Ask how long it lasts, and if a job can follow.  
+**Uitleg na het antwoord (`c.towork.w`):** A trial placement is meant to lead to a job. With clear agreements on paper, you know what to expect.
+
+**⚠ Getallen en termijnen:**
+- Geen getallen in de tip: de maximale duur verschilt per gemeente (vaak 3 of 6 maanden).
+
+**Onze eigen vraag hierbij:**
+- „Accept work that you can do” voor „algemeen geaccepteerde arbeid”: is dat een eerlijke eenvoudige lezing?
+- Moeten we zeggen wat iemand kan doen als een plek zonder loon te lang duurt of gewoon werk vervangt?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.passon — Something changes? Pass it on right away (nieuw, 21 december 2026)
+
+*Unit „De klantmanager”, les „Passing on changes, and objecting” (`l.passon`)*
+
+**Samenvatting (NL):** Met bijstand geef je veranderingen meteen door: werk, inkomsten, spaargeld, een nieuw adres of een partner die bij je komt wonen, ook als niemand ernaar vraagt. Anders moet je misschien geld terugbetalen en kun je een boete krijgen. Niet eens met een besluit? Dan kun je schriftelijk bezwaar maken, meestal binnen 6 weken. Situatie: werk gevonden voor tien uur per week: meteen doorgeven.
+
+**Tekst (Engels, wordt vertaald):**
+
+> With a social assistance benefit you must pass on changes right away: work, earnings, savings, a new address, or a partner who comes to live with you. Do this also when nobody asks. If you do not, you may have to pay money back, and you can get a fine. Did you get a decision that you do not agree with? Then you can object in writing, usually within 6 weeks. The letter says how. The Juridisch Loket can help you for free.
+>
+> *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
+
+**Grondslag (onze lezing):** art. 17 lid 1 Participatiewet (inlichtingenplicht: op verzoek of onverwijld uit eigen beweging), art. 58 (terugvordering), art. 18a (bestuurlijke boete), en art. 6:4 en 6:7 Awb (bezwaar schriftelijk, binnen zes weken). Per 1 januari 2027 verandert de Wet handhaving sociale zekerheid de boetes (de standaardboete bij te laat melden wordt veel lager) en de terugvordering; de tip noemt daarom geen bedrag en zegt „may” en „can”. België: heel anders (OCMW, leefloon, VDAB, Vlaamse inburgering); de les zegt daar „Dit gaat over Nederland. In België is het anders.”
+
+**Zeg het zo (Nederlands):** „Ik wil een wijziging doorgeven.” — *I want to pass on a change.*
+
+**Situatie in de les:** You have a benefit. Now you have found work for ten hours a week. What do you do?  
+**Goede antwoord:** Pass it on to the municipality right away.  
+**Uitleg na het antwoord (`c.passon.w`):** Then the municipality can work out the right amount in time, and you do not have to pay it back later.
+
+**⚠ Getallen en termijnen:**
+- Bezwaar: „usually within 6 weeks” (6:7 Awb). De termijn begint op de dag na de bekendmaking van het besluit (6:8 Awb); dat staat niet in de tip.
+
+**Onze eigen vraag hierbij:**
+- Klopt „you can get a fine” nog goed na 1 januari 2027, of moeten we zeggen dat de gemeente ook een waarschuwing kan geven?
+- Is het goed om bij „savings” geen grens te noemen (de vermogensgrens)?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
 ## Werkregels: gewijzigde beweringen (17 oktober 2026)
 
 De track **Werkregels** is voor mensen die al Nederlands spreken. De teksten staan alleen in het

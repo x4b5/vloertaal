@@ -6617,6 +6617,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Göze batmamak için içersin.", // nieuw, nalezen
     'c.colleagueparty.o3': "Bir şey söylemeden eve gidersin.", // nieuw, nalezen
     'c.colleagueparty.w': "Burada birçok insan da alkol içmez. Kibar bir hayır yeterlidir; bir sebep söylemen gerekmez.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Belediyedeki danışmanın", // nieuw, nalezen
+    'l.citytalk': "Belediyede bir görüşme", // nieuw, nalezen
+    'w.klantmanager': "danışman (iş ve ödenek için belediyede görüştüğün kişi)", // nieuw, nalezen
+    'w.uitnodiging': "davet mektubu (ne zaman gelmen gerektiğini söyleyen mektup)", // nieuw, nalezen
+    'w.wachtkamer': "bekleme odası", // nieuw, nalezen
+    'w.meenemen': "yanında getirmek, yanına almak", // nieuw, nalezen
+    'w.kopie': "kopya, fotokopi (aynı sayfanın bir tane daha)", // nieuw, nalezen
+    'w.afzeggen': "iptal etmek (gelmeyeceğini söylemek)", // nieuw, nalezen
+    's.citytalk.1': "Danışmanımdan bir davet mektubu aldım.", // nieuw, nalezen
+    's.citytalk.2': "Randevuyu değiştirebilir miyim? O saatte çalışmam gerekiyor.", // nieuw, nalezen
+    's.citytalk.3': "Görüşmede bir tercüman olabilir mi?", // nieuw, nalezen
+    'c.citytalk.q': "Geçen hafta neden gelmediniz?", // nieuw, nalezen
+    'c.citytalk.a': "Hastaydım. Randevuyu o sabah iptal ettim.", // nieuw, nalezen
+    'l.langroute': "Uyum sürecin", // nieuw, nalezen
+    'w.taalschool': "dil okulu", // nieuw, nalezen
+    'w.avondles': "akşam dersi", // nieuw, nalezen
+    'w.leerroute': "öğrenme yolu (hangi dersleri aldığın ve hangi seviyeye kadar)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "öğrenme testi (hangi öğrenme yolunun sana uygun olduğunu gösterir)", // nieuw, nalezen
+    'w.taalniveau': "dil seviyesi (dili ne kadar iyi bildiğin)", // nieuw, nalezen
+    'w.plan': "plan (adım adım ne yapacağın)", // nieuw, nalezen
+    's.langroute.1': "Akşam dersi de var mı? Gündüz çalışıyorum.", // nieuw, nalezen
+    's.langroute.2': "Hangi öğrenme yolu bana uygun?", // nieuw, nalezen
+    's.langroute.3': "Dil dersimin yanında çalışabilir miyim?", // nieuw, nalezen
+    'c.langroute.q': "Dil okulunda nasıl gidiyor?", // nieuw, nalezen
+    'c.langroute.a': "İyi. Konuşmam daha iyi oluyor ama yazmak hâlâ zor.", // nieuw, nalezen
+    'l.towork': "Ödenekten işe", // nieuw, nalezen
+    'w.bijstand': "sosyal yardım (gelirin çok az olduğunda belediyeden gelen para)", // nieuw, nalezen
+    'w.branche': "sektör (işin türü, örneğin bakım ya da inşaat)", // nieuw, nalezen
+    'w.jobcoach': "iş koçu (yeni işinde sana yardım eden kişi)", // nieuw, nalezen
+    'w.werkervaringsplek': "iş deneyimi yeri (bir şirkette öğrenirsin, genelde ücretsiz çalışırsın)", // nieuw, nalezen
+    'w.proefplaatsing': "deneme yerleştirmesi (bir şirkette ne yapabildiğini gösterirsin, genelde ücretsiz çalışırsın)", // nieuw, nalezen
+    'w.bijverdienen': "ek para kazanmak (ödeneğinin yanında)", // nieuw, nalezen
+    's.towork.1': "Bakım sektöründe çalışmak istiyorum.", // nieuw, nalezen
+    's.towork.2': "Deneme yerleştirmesi sırasında ücret alır mıyım?", // nieuw, nalezen
+    's.towork.3': "Ne kadar ek para kazanabilirim?", // nieuw, nalezen
+    'c.towork.q': "Hangi sektörde iş arıyorsunuz?", // nieuw, nalezen
+    'c.towork.a': "Teknik işlerde. Ülkemde elektrikçiydim.", // nieuw, nalezen
+    'l.passon': "Değişiklik bildirmek ve itiraz etmek", // nieuw, nalezen
+    'w.inkomsten': "gelirler (örneğin işten gelen bütün para)", // nieuw, nalezen
+    'w.spaargeld': "birikim (kenara koyduğun para)", // nieuw, nalezen
+    'w.partner': "partner (kocan, karın, erkek arkadaşın ya da kız arkadaşın)", // nieuw, nalezen
+    'w.samenwonen': "birlikte yaşamak (aynı evde, çift olarak)", // nieuw, nalezen
+    'w.termijn': "süre (bunu bu tarihten önce yapman gerekir)", // nieuw, nalezen
+    'w.opsturen': "göndermek (postayla ya da internetten)", // nieuw, nalezen
+    's.passon.1': "İş buldum. Bunu hemen bildiriyorum.", // nieuw, nalezen
+    's.passon.2': "Bu mektuba katılmıyorum.", // nieuw, nalezen
+    's.passon.3': "İtiraz için süre ne kadar?", // nieuw, nalezen
+    'c.passon.q': "Geçen seferden beri bir şey değişti mi?", // nieuw, nalezen
+    'c.passon.a': "Evet. Pazartesiden beri haftada on saat çalışıyorum.", // nieuw, nalezen
+    'c.citytalk': "Gelemiyor musun? Randevudan önce ara", // nieuw, nalezen
+    'c.citytalk.b': "Belediyedeki danışman (klantmanager) sana ödeneğin, dil derslerin ve iş bulman konusunda yardım eder. Davet mektubunda görüşmenin ne zaman ve nerede olduğu ve yanında ne getirmen gerektiği yazar. Örneğin hasta olduğun ya da çalışman gerektiği için gelemiyor musun? Randevudan önce ara ve başka bir saat iste. Geçerli bir sebep olmadan gelmezsen belediye ödeneğini bir süre için düşürebilir. Mektubu anlamıyor musun? Zamanında yardım iste ya da bir tercüman olup olamayacağını sor. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.citytalk.p': "Yarın gelemiyorum. Başka bir gün olabilir mi?", // nieuw, nalezen
+    'c.citytalk.s': "Yarın sabah belediyede bir görüşmen var. Şimdi çalışman gerekiyor. Ne yaparsın?", // nieuw, nalezen
+    'c.citytalk.o1': "Bugün arar ve başka bir saat istersin.", // nieuw, nalezen
+    'c.citytalk.o2': "İşe gider ve bu konuda hiçbir şey söylemezsin.", // nieuw, nalezen
+    'c.citytalk.o3': "Belediyeden yeni bir mektup beklersin.", // nieuw, nalezen
+    'c.citytalk.w': "Zamanında ararsan randevu çoğu zaman değiştirilebilir. Haber vermeden gelmemek sana paraya mal olabilir.", // nieuw, nalezen
+    'c.langroute': "Dil planın: derslerle işin nasıl bir arada olacağını sor", // nieuw, nalezen
+    'c.langroute.b': "Uyum sürecini (inburgering) yapman mı gerekiyor? O zaman belediye önce seninle bir görüşme yapar ve sen bir öğrenme testi yaparsın. Ondan sonra belediye seninle birlikte bir plan yapar. Planda hangi öğrenme yolunun sana uygun olduğu ve ne yapacağın yazar. Bu yüzden ne istediğini ve senin için neyin zor olduğunu söyle, örneğin gündüz çalıştığını. Plandaki anlaşmalara uy, çünkü yoksa para cezası alabilirsin. Bir şey mi değişiyor? Hemen danışmanına söyle. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.langroute.p': "Dil derslerini işimle birlikte yürütebilir miyim?", // nieuw, nalezen
+    'c.langroute.s': "Bir işe başlayabilirsin ama dil derslerin aynı saatte. Ne yaparsın?", // nieuw, nalezen
+    'c.langroute.o1': "Danışmanından başka ders saatleri istersin.", // nieuw, nalezen
+    'c.langroute.o2': "Derslere gitmeyi bırakır ve hiçbir şey söylemezsin.", // nieuw, nalezen
+    'c.langroute.o3': "Kimseye sormadan işe hayır dersin.", // nieuw, nalezen
+    'c.langroute.w': "İş ve dersler çoğu zaman bir arada olabilir, örneğin akşam dersleriyle. Öylece bırakırsan para cezası alabilirsin.", // nieuw, nalezen
+    'c.towork': "Ödenek alırken iş aramak: ne yapabildiğini ve ne istediğini söyle", // nieuw, nalezen
+    'c.towork.b': "Sosyal yardım (bijstand) alıyorsan genelde iş araman ve yapabileceğin işi kabul etmen gerekir. Danışmanın sana bu konuda yardım eder. Bu yüzden daha önce hangi işi yaptığını, neyi iyi yaptığını ve ne öğrenmek istediğini anlat. Bazen bir iş deneyimi yeriyle ya da bir deneme yerleştirmesiyle başlayabilirsin. O zaman genelde ödeneğin devam eder ve ücret almazsın. Ne kadar sürdüğünü, ne öğreneceğini ve sonrasında sözleşme şansın olup olmadığını sor. Anlaşmaları yazılı olarak iste. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.towork.p': "Ondan sonra sözleşme şansım var mı?", // nieuw, nalezen
+    'c.towork.s': "Danışmanın sana bir fırında deneme yerleştirmesi teklif ediyor. Ne yaparsın?", // nieuw, nalezen
+    'c.towork.o1': "Ne kadar sürdüğünü ve sonrasında iş olup olamayacağını sorarsın.", // nieuw, nalezen
+    'c.towork.o2': "Hiçbir şey söylemezsin. Öylece başlar, bekler ve görürsün.", // nieuw, nalezen
+    'c.towork.o3': "Ücret olmadığı için hemen hayır dersin.", // nieuw, nalezen
+    'c.towork.w': "Deneme yerleştirmesinin amacı bir işe götürmesidir. Kâğıt üzerinde net anlaşmalar olursa neyle karşılaşacağını bilirsin.", // nieuw, nalezen
+    'c.passon': "Bir şey mi değişiyor? Hemen bildir", // nieuw, nalezen
+    'c.passon.b': "Sosyal yardım alıyorsan değişiklikleri hemen bildirmek zorundasın: iş, gelir, birikim, yeni bir adres ya da yanına taşınan bir partner. Bunu kimse sormasa da yap. Yapmazsan para geri ödemen gerekebilir ve para cezası alabilirsin. Katılmadığın bir karar mı aldın? O zaman yazılı olarak itiraz edebilirsin, genelde 6 hafta içinde. Nasıl yapacağın mektupta yazar. Juridisch Loket sana ücretsiz yardım edebilir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.passon.p': "Bir değişiklik bildirmek istiyorum.", // nieuw, nalezen
+    'c.passon.s': "Ödenek alıyorsun. Şimdi haftada on saatlik bir iş buldun. Ne yaparsın?", // nieuw, nalezen
+    'c.passon.o1': "Bunu hemen belediyeye bildirirsin.", // nieuw, nalezen
+    'c.passon.o2': "Belediye sorana kadar beklersin.", // nieuw, nalezen
+    'c.passon.o3': "İlk çalışma ayından sonra bildirirsin.", // nieuw, nalezen
+    'c.passon.w': "O zaman belediye doğru tutarı zamanında hesaplayabilir ve sonra geri ödemen gerekmez.", // nieuw, nalezen
   },
 };
 

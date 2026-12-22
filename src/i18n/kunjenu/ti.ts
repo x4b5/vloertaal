@@ -243,6 +243,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "ንበዓለይ መዓልቲ ፍቓድ ክሓትት እኽእል እየ።", // nieuw, nalezen
     'kjn.u.feast.2': "ንኣልኮል ብፍሽክታ ኣይፋል ክብል እኽእል እየ።", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "ኣብ ምምሕዳር ከተማ ዘሎ ቆጸራ ናብ ካልእ ግዜ ክቕይር እኽእል እየ።", // nieuw, nalezen
+    'kjn.u.caseworker.2': "ኣብ ኣየናይ ዓውዲ ስራሕ ከም ዝደሊ ክነግር እኽእል እየ።", // nieuw, nalezen
   },
 };
 

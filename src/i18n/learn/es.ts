@@ -457,6 +457,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Te preguntan por qué no comes: estás ayunando, y comes cuando se pone el sol.", // nieuw, nalezen
     'c.faithwork.a.why': "Te piden empezar a la una: mejor a la una y media, después de la mezquita.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Te invitan a tomar unas copas: sí, un rato, y sin alcohol.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': { m: "Te preguntan por qué no fuiste: estabas enfermo, y cancelaste.", f: "Te preguntan por qué no fuiste: estabas enferma, y cancelaste.", x: "Te preguntan por qué no fuiste: te encontrabas mal, y cancelaste." }, // nieuw, nalezen
+    'c.langroute.a.why': "Te preguntan cómo va la escuela: lo que va bien, y lo que es difícil.", // nieuw, nalezen
+    'c.towork.a.why': "Te preguntan en qué sector: el técnico, y el trabajo que tenías antes.", // nieuw, nalezen
+    'c.passon.a.why': "Te preguntan si ha cambiado algo: sí, ahora trabajas, y cuántas horas.", // nieuw, nalezen
   },
 };
 

@@ -6616,6 +6616,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Cab, si aadan dadka uga duwanaan.", // nieuw, nalezen
     'c.colleagueparty.o3': "Guriga u tag adigoon waxba odhan.", // nieuw, nalezen
     'c.colleagueparty.w': "Dad badan oo halkan ah iyaguna aalkolo ma cabbaan. Maya edeb leh ayaa ku filan; sabab uma baahnid.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Shaqaalaha kiiskaaga", // nieuw, nalezen
+    'l.citytalk': "Wadahadal ka dhacaya dowladda hoose", // nieuw, nalezen
+    'w.klantmanager': "shaqaalaha kiiska (qofka aad dowladda hoose kala xiriirto shaqada iyo gunnada)", // nieuw, nalezen
+    'w.uitnodiging': "casuumadda (warqadda sheegaysa goorta ay tahay inaad timaaddo)", // nieuw, nalezen
+    'w.wachtkamer': "qolka sugitaanka", // nieuw, nalezen
+    'w.meenemen': "soo qaadasho, la imaansho", // nieuw, nalezen
+    'w.kopie': "nuqulka (isla boggii oo mar kale ah)", // nieuw, nalezen
+    'w.afzeggen': "baajin (inaad sheegto inaadan imanayn)", // nieuw, nalezen
+    's.citytalk.1': "Casuumad ayaan ka haystaa shaqaalaha kiiskayga.", // nieuw, nalezen
+    's.citytalk.2': "Ballanta ma u wareejin karaa waqti kale? Waqtigaas waa inaan shaqeeyaa.", // nieuw, nalezen
+    's.citytalk.3': "Turjubaan ma joogi karaa wadahadalka?", // nieuw, nalezen
+    'c.citytalk.q': "Maxaad halkan u joogi weyday toddobaadkii hore?", // nieuw, nalezen
+    'c.citytalk.a': "Waan xanuunsanaa. Subaxdaas ayaan ballanta baajiyay.", // nieuw, nalezen
+    'l.langroute': "Is-dhexgalkaaga", // nieuw, nalezen
+    'w.taalschool': "dugsiga luqadda", // nieuw, nalezen
+    'w.avondles': "fasalka fiidkii", // nieuw, nalezen
+    'w.leerroute': "waddada waxbarashada (casharrada aad qaadato, iyo heerka aad gaarayso)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "imtixaanka waxbarashada (wuxuu muujiyaa waddada waxbarashada ee kugu habboon)", // nieuw, nalezen
+    'w.taalniveau': "heerka luqadda (inta aad luqadda taqaan)", // nieuw, nalezen
+    'w.plan': "qorshaha (waxa aad samayn doonto, tallaabo tallaabo)", // nieuw, nalezen
+    's.langroute.1': "Ma jiraa sidoo kale fasal fiidkii ah? Maalintii waan shaqeeyaa.", // nieuw, nalezen
+    's.langroute.2': "Waddadee waxbarasho ayaa igu habboon?", // nieuw, nalezen
+    's.langroute.3': "Ma la ii oggol yahay inaan shaqeeyo anigoo dhiganaya fasalka luqadda?", // nieuw, nalezen
+    'c.langroute.q': "Sidee wax uga socdaan dugsiga luqadda?", // nieuw, nalezen
+    'c.langroute.a': "Si fiican. Hadalku hadda waa ka fiican yahay, laakiin qoraalku weli waa adag yahay.", // nieuw, nalezen
+    'l.towork': "Gunnada ilaa shaqada", // nieuw, nalezen
+    'w.bijstand': "kaalmada bulshada (lacag dowladda hoose bixiso marka dakhligaagu aad u yar yahay)", // nieuw, nalezen
+    'w.branche': "qaybta shaqada (nooca shaqada, tusaale ahaan daryeelka ama dhismaha)", // nieuw, nalezen
+    'w.jobcoach': "tababaraha shaqada (qof kaa caawiya shaqadaada cusub)", // nieuw, nalezen
+    'w.werkervaringsplek': "booska khibradda shaqada (shirkad ayaad wax ka baranaysaa, badanaa mushahar la'aan)", // nieuw, nalezen
+    'w.proefplaatsing': "shaqada tijaabada ah (shirkad ayaad ku muujinaysaa waxa aad qaban karto, badanaa mushahar la'aan)", // nieuw, nalezen
+    'w.bijverdienen': "kasbashada lacag dheeraad ah (gunnadaada ka sokow)", // nieuw, nalezen
+    's.towork.1': "Waxaan jeclaan lahaa inaan ka shaqeeyo daryeelka.", // nieuw, nalezen
+    's.towork.2': "Mushahar ma helayaa inta lagu jiro shaqada tijaabada ah?", // nieuw, nalezen
+    's.towork.3': "Immisa lacag dheeraad ah ayaa la ii oggol yahay inaan kasbado?", // nieuw, nalezen
+    'c.towork.q': "Qaybtee shaqada ayaad shaqo ka raadinaysaa?", // nieuw, nalezen
+    'c.towork.a': "Shaqada farsamada. Dalkayga waxaan ku ahaa farsamayaqaan koronto.", // nieuw, nalezen
+    'l.passon': "Sheegidda isbeddelka iyo gudbinta diidmo", // nieuw, nalezen
+    'w.inkomsten': "dakhliga soo gala (dhammaan lacagta kuu soo gasha, tusaale ahaan shaqada)", // nieuw, nalezen
+    'w.spaargeld': "lacagta kaydka ah (lacag aad dhinac dhigatay)", // nieuw, nalezen
+    'w.partner': "lammaanaha (ninkaaga, xaaskaaga, ama saaxiibka ama saaxiibadda aad jeceshahay)", // nieuw, nalezen
+    'w.samenwonen': "wada noolaansho (hal guri, lammaane ahaan)", // nieuw, nalezen
+    'w.termijn': "waqtiga kama dambaysta ah (waa inaad samaysaa taariikhdan ka hor)", // nieuw, nalezen
+    'w.opsturen': "dirid (boosta ama internetka)", // nieuw, nalezen
+    's.passon.1': "Shaqo ayaan helay. Isla markiiba waan sheegayaa.", // nieuw, nalezen
+    's.passon.2': "Kuma raacsani warqaddan.", // nieuw, nalezen
+    's.passon.3': "Waa maxay waqtiga kama dambaysta ah ee diidmada?", // nieuw, nalezen
+    'c.passon.q': "Wax ma isbeddeleen tan iyo markii ugu dambaysay?", // nieuw, nalezen
+    'c.passon.a': "Haa. Laga bilaabo Isniintii waxaan shaqeeyaa toban saacadood toddobaadkii.", // nieuw, nalezen
+    'c.citytalk': "Ma iman kartid? Wac ballanta ka hor", // nieuw, nalezen
+    'c.citytalk.b': "Shaqaalaha kiiska (klantmanager) ee dowladda hoose wuxuu kaa caawiyaa gunnadaada, casharradaada luqadda iyo helidda shaqo. Casuumaddu waxay sheegaysaa goorta iyo meesha wadahadalku yahay, iyo waxa ay tahay inaad keento. Ma iman kartid, tusaale ahaan maxaa yeelay waad xanuunsan tahay ama waa inaad shaqeysaa? Wac ballanta ka hor oo weydiiso waqti kale. Haddii aad iman weydo sabab wanaagsan la'aanteed, dowladda hoose waxay gunnadaada dhimi kartaa muddo. Ma fahmaysid warqadda? Waqti hore caawimaad weydiiso, ama weydii in turjubaan joogi karo. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Berri ma iman karo. Maalin kale ma noqon kartaa?", // nieuw, nalezen
+    'c.citytalk.s': "Berri subax waxaad wadahadal ku leedahay dowladda hoose. Hadda waa inaad shaqeysaa. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.citytalk.o1': "Maanta wac oo weydiiso waqti kale.", // nieuw, nalezen
+    'c.citytalk.o2': "Shaqada aad oo waxba ha ka oran.", // nieuw, nalezen
+    'c.citytalk.o3': "Sug warqad cusub oo ka timaadda dowladda hoose.", // nieuw, nalezen
+    'c.citytalk.w': "Marka aad waqti hore wacdo, ballanta badanaa waqti kale ayaa loo wareejin karaa. Imaansho la'aan adigoon soo sheegin lacag ayay kugu kici kartaa.", // nieuw, nalezen
+    'c.langroute': "Qorshahaaga luqadda: weydii sida casharrada iyo shaqadu isu qaban karaan", // nieuw, nalezen
+    'c.langroute.b': "Ma waajib baa kugu ah is-dhexgalka (inburgering)? Markaas dowladda hoose marka hore wadahadal ayay kula yeelataa, adiguna waxaad gashaa imtixaanka waxbarashada. Kadib dowladda hoose qorshe ayay kula samaysaa. Waxaa ku qoran waddada waxbarashada ee kugu habboon, iyo waxa aad samayn doonto. Markaa sheeg waxa aad rabto iyo waxa kugu adag, tusaale ahaan inaad maalintii shaqeyso. Raac heshiisyada qorshaha ku jira, maxaa yeelay haddii kale ganaax ayaad heli kartaa. Wax ma isbeddelayaan? Isla markiiba u sheeg shaqaalaha kiiskaaga. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Casharrada luqadda ma isla wadi karaa shaqadayda?", // nieuw, nalezen
+    'c.langroute.s': "Shaqo ayaad bilaabi kartaa, laakiin casharradaada luqaddu waa isla waqtigaas. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.langroute.o1': "Shaqaalaha kiiskaaga weydiiso waqtiyo kale oo cashar.", // nieuw, nalezen
+    'c.langroute.o2': "Jooji tagista casharrada oo waxba ha oran.", // nieuw, nalezen
+    'c.langroute.o3': "Shaqada diid adigoon cidna weydiin.", // nieuw, nalezen
+    'c.langroute.w': "Shaqada iyo casharradu badanaa way isla socon karaan, tusaale ahaan fasallo fiidkii ah. Haddii aad iska joojiso, ganaax ayaad heli kartaa.", // nieuw, nalezen
+    'c.towork': "Shaqo raadinta adigoo gunno qaata: sheeg waxa aad karto iyo waxa aad rabto", // nieuw, nalezen
+    'c.towork.b': "Marka aad qaadato kaalmada bulshada (bijstand) badanaa waa inaad shaqo raadisaa, oo aad aqbashaa shaqada aad qaban karto. Shaqaalaha kiiskaaga ayaa arrintan kaa caawiya. Markaa sheeg shaqada aad hore u qaban jirtay, waxa aad ku fiican tahay iyo waxa aad rabto inaad barato. Mararka qaar waxaad ku bilaabi kartaa booska khibradda shaqada ama shaqada tijaabada ah. Markaas badanaa gunnadaada waad haysanaysaa oo mushahar ma helaysid. Weydii inta ay socoto, waxa aad baran doonto, iyo haddii aad kadib fursad u leedahay qandaraas. Weydiiso heshiisyada oo warqad ku qoran. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Kadib fursad ma u leeyahay qandaraas?", // nieuw, nalezen
+    'c.towork.s': "Shaqaalaha kiiskaagu wuxuu kuu soo bandhigayaa shaqo tijaabo ah oo rootiile ah. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.towork.o1': "Weydii inta ay socoto, iyo haddii shaqo ka dambayn karto.", // nieuw, nalezen
+    'c.towork.o2': "Waxba ha oran. Iska bilow, oo sug waxa dhaca.", // nieuw, nalezen
+    'c.towork.o3': "Isla markiiba diid, maxaa yeelay mushahar ma jiro.", // nieuw, nalezen
+    'c.towork.w': "Shaqada tijaabada ah waxaa loogu talagalay inay shaqo kuu horseeddo. Heshiisyo cad oo warqad ku qoran, waxaad ku ogaanaysaa waxa aad filan karto.", // nieuw, nalezen
+    'c.passon': "Wax ma isbeddelayaan? Isla markiiba sheeg", // nieuw, nalezen
+    'c.passon.b': "Marka aad qaadato kaalmada bulshada waa inaad isla markiiba sheegtaa isbeddellada: shaqo, dakhli, lacag kayd ah, cinwaan cusub, ama lammaane kula soo degaya. Samee xitaa marka aan cidna ku weydiin. Haddii aadan samayn, waxaa dhici karta inay waajib kugu noqoto inaad lacag dib u bixiso, ganaaxna waad heli kartaa. Ma heshay go'aan aadan ku raacsanayn? Markaas waxaad qoraal ahaan u gudbin kartaa diidmo, badanaa 6 toddobaad gudahood. Warqadda ayaa sheegaysa sida loo sameeyo. Juridisch Loket ayaa bilaash kuu caawin kara. Macluumaad guud. Xaaladdaada gaarka ah: weydii loo-shaqeeyahaaga, ururka shaqaalaha ama Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Waxaan rabaa inaan isbeddel sheego.", // nieuw, nalezen
+    'c.passon.s': "Gunno ayaad qaadataa. Hadda waxaad heshay shaqo toban saacadood ah toddobaadkii. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.passon.o1': "Isla markiiba u sheeg dowladda hoose.", // nieuw, nalezen
+    'c.passon.o2': "Sug ilaa dowladda hoose ay ku weydiiso.", // nieuw, nalezen
+    'c.passon.o3': "Sheeg bishaada ugu horreysa ee shaqada kadib.", // nieuw, nalezen
+    'c.passon.w': "Markaas dowladda hoose waxay waqtigeeda xisaabin kartaa lacagta saxda ah, hadhowna uma baahnaan doontid inaad dib u bixiso.", // nieuw, nalezen
   },
 };
 

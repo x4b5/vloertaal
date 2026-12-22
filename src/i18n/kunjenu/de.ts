@@ -241,6 +241,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Ich kann um einen freien Tag für mein Fest bitten.", // nieuw, nalezen
     'kjn.u.feast.2': "Ich kann freundlich Nein zu Alkohol sagen.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Ich kann einen Termin bei der Gemeinde verschieben.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Ich kann sagen, in welcher Branche ich Arbeit suche.", // nieuw, nalezen
   },
 };
 

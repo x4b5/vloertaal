@@ -243,6 +243,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Umiem poprosić o wolny dzień na moje święto.", // nieuw, nalezen
     'kjn.u.feast.2': "Umiem uprzejmie odmówić alkoholu.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Umiem przełożyć wizytę w urzędzie gminy.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Umiem powiedzieć, w jakiej branży szukam pracy.", // nieuw, nalezen
   },
 };
 

@@ -458,6 +458,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "می‌پرسند چرا غذا نمی‌خوری: روزه‌ای، و بعد از غروب غذا می‌خوری.", // nieuw, nalezen
     'c.faithwork.a.why': "می‌خواهند ساعت یک شروع کنی: بهتر یک و نیم، بعد از مسجد.", // nieuw, nalezen
     'c.colleagueparty.a.why': "به دورهمی دعوتت می‌کنند: بله، کمی، و بدون الکل.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "پرسیده‌اند چرا نبودی: مریض بودی، و قرار را لغو کردی.", // nieuw, nalezen
+    'c.langroute.a.why': "پرسیده‌اند کلاس چطور پیش می‌رود: چیزی که خوب است، و چیزی که سخت است.", // nieuw, nalezen
+    'c.towork.a.why': "پرسیده‌اند در کدام رشتهٔ کاری: کار فنی، و شغلی که قبلاً داشتی.", // nieuw, nalezen
+    'c.passon.a.why': "پرسیده‌اند چیزی تغییر کرده یا نه: بله، حالا کار می‌کنی، و چند ساعت.", // nieuw, nalezen
   },
 };
 

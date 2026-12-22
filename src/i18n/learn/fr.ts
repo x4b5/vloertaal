@@ -457,6 +457,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "On te demande pourquoi tu ne manges pas : tu jeûnes, et tu manges après le coucher du soleil.", // nieuw, nalezen
     'c.faithwork.a.why': "On te demande de commencer à une heure : plutôt à une heure et demie, après la mosquée.", // nieuw, nalezen
     'c.colleagueparty.a.why': "On t’invite au pot : oui, un moment, et sans alcool.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "On te demande pourquoi tu n’étais pas là : tu étais malade, et tu as annulé.", // nieuw, nalezen
+    'c.langroute.a.why': "On te demande comment ça va à l’école : ce qui va bien, et ce qui est difficile.", // nieuw, nalezen
+    'c.towork.a.why': "On te demande dans quel secteur : la technique, et le métier que tu avais avant.", // nieuw, nalezen
+    'c.passon.a.why': "On te demande si quelque chose a changé : oui, tu travailles maintenant, et combien d’heures.", // nieuw, nalezen
   },
 };
 

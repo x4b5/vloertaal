@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Питають, чому ти не їси: ти постиш і їси після заходу сонця.", // nieuw, nalezen
     'c.faithwork.a.why': "Просять почати о першій: краще о пів на другу, після мечеті.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Запрошують на посиденьки: так, ненадовго, і без алкоголю.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Питають, чому тебе не було: хвороба, і зустріч скасовано.", // nieuw, nalezen
+    'c.langroute.a.why': "Питають, як справи в школі: що йде добре, а що важко.", // nieuw, nalezen
+    'c.towork.a.why': "Питають, у якій галузі: у технічній, і яка в тебе була професія.", // nieuw, nalezen
+    'c.passon.a.why': "Питають, чи щось змінилося: так, тепер ти працюєш, і скільки годин.", // nieuw, nalezen
   },
 };
 

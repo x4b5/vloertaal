@@ -45,6 +45,9 @@ export const BE_TAAL_TODO: readonly string[] = [
   // Feestdagen en geloof (21 December 2026): its first lesson names the Dutch public holidays; a
   // Belgian version of that lesson (1 May, 21 July, 11 July) still to write, with drawings and translations.
   'u.feast',
+  // De klantmanager (21 December 2026): the Dutch municipality, bijstand and inburgering. A Belgian version
+  // (OCMW and leefloon, VDAB, the Flemish inburgering) still to write, with Belgian sources and an expert check.
+  'u.caseworker',
 ];
 
 /**

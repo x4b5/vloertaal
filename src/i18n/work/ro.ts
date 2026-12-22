@@ -6617,6 +6617,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "O bei, ca să nu ieși în evidență.", // nieuw, nalezen
     'c.colleagueparty.o3': "Pleci acasă fără să spui nimic.", // nieuw, nalezen
     'c.colleagueparty.w': "Și aici mulți oameni nu beau alcool. Un refuz prietenos e de ajuns; nu ai nevoie de un motiv.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Consilierul tău de la primărie", // nieuw, nalezen
+    'l.citytalk': "O discuție la primărie", // nieuw, nalezen
+    'w.klantmanager': "consilierul (persoana ta de contact de la primărie pentru muncă și indemnizații)", // nieuw, nalezen
+    'w.uitnodiging': "invitația (scrisoarea care spune când trebuie să vii)", // nieuw, nalezen
+    'w.wachtkamer': "sala de așteptare", // nieuw, nalezen
+    'w.meenemen': "a lua cu tine, a aduce", // nieuw, nalezen
+    'w.kopie': "copia (aceeași pagină încă o dată)", // nieuw, nalezen
+    'w.afzeggen': "a anula (a spune că nu vii)", // nieuw, nalezen
+    's.citytalk.1': "Am o invitație de la consilierul meu.", // nieuw, nalezen
+    's.citytalk.2': "Pot să mut programarea? Atunci trebuie să lucrez.", // nieuw, nalezen
+    's.citytalk.3': "Poate fi și un interpret la discuție?", // nieuw, nalezen
+    'c.citytalk.q': "De ce nu ați venit săptămâna trecută?", // nieuw, nalezen
+    'c.citytalk.a': { m: "Eram bolnav. Am anulat programarea în dimineața aceea.", f: "Eram bolnavă. Am anulat programarea în dimineața aceea.", x: "Mă îmbolnăvisem. Am anulat programarea în dimineața aceea." }, // nieuw, nalezen
+    'l.langroute': "Integrarea ta civică", // nieuw, nalezen
+    'w.taalschool': "școala de limbă", // nieuw, nalezen
+    'w.avondles': "ora de seară (o lecție seara)", // nieuw, nalezen
+    'w.leerroute': "traseul de învățare (ce ore faci și până la ce nivel)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "testul de învățare (arată ce traseu de învățare ți se potrivește)", // nieuw, nalezen
+    'w.taalniveau': "nivelul de limbă (cât de bine știi limba)", // nieuw, nalezen
+    'w.plan': "planul (ce o să faci, pas cu pas)", // nieuw, nalezen
+    's.langroute.1': "Există și ore seara? Ziua lucrez.", // nieuw, nalezen
+    's.langroute.2': "Ce traseu de învățare mi se potrivește?", // nieuw, nalezen
+    's.langroute.3': "Am voie să lucrez pe lângă orele de limbă?", // nieuw, nalezen
+    'c.langroute.q': "Cum merge la școala de limbă?", // nieuw, nalezen
+    'c.langroute.a': "Bine. Vorbitul merge deja mai bine, dar scrisul e încă greu.", // nieuw, nalezen
+    'l.towork': "De la indemnizație la muncă", // nieuw, nalezen
+    'w.bijstand': "ajutorul social (bani de la primărie când ai un venit prea mic)", // nieuw, nalezen
+    'w.branche': "domeniul (felul de muncă, de exemplu îngrijire sau construcții)", // nieuw, nalezen
+    'w.jobcoach': "îndrumătorul la locul de muncă (cineva care te ajută la noua ta muncă)", // nieuw, nalezen
+    'w.werkervaringsplek': "locul pentru experiență de muncă (înveți la o firmă, de obicei fără salariu)", // nieuw, nalezen
+    'w.proefplaatsing': "munca de probă (arăți la o firmă ce știi să faci, de obicei fără salariu)", // nieuw, nalezen
+    'w.bijverdienen': "a câștiga ceva în plus (pe lângă indemnizație)", // nieuw, nalezen
+    's.towork.1': "Aș vrea să lucrez în îngrijire.", // nieuw, nalezen
+    's.towork.2': "Primesc salariu în timpul muncii de probă?", // nieuw, nalezen
+    's.towork.3': "Cât am voie să câștig în plus?", // nieuw, nalezen
+    'c.towork.q': "În ce domeniu căutați de lucru?", // nieuw, nalezen
+    'c.towork.a': { m: "În domeniul tehnic. În țara mea eram electrician.", f: "În domeniul tehnic. În țara mea eram electriciană.", x: "În domeniul tehnic. În țara mea aveam meseria de electrician." }, // nieuw, nalezen
+    'l.passon': "Să transmiți schimbările și să faci contestație", // nieuw, nalezen
+    'w.inkomsten': "veniturile (toți banii pe care îi primești, de exemplu din muncă)", // nieuw, nalezen
+    'w.spaargeld': "economiile (bani pe care i-ai pus deoparte)", // nieuw, nalezen
+    'w.partner': "partenerul, partenera (soțul, soția, prietenul sau prietena ta)", // nieuw, nalezen
+    'w.samenwonen': "a locui împreună (în aceeași locuință, ca un cuplu)", // nieuw, nalezen
+    'w.termijn': "termenul (trebuie s-o faci înainte de această dată)", // nieuw, nalezen
+    'w.opsturen': "a trimite (prin poștă sau online)", // nieuw, nalezen
+    's.passon.1': "Mi-am găsit de lucru. Transmit asta imediat.", // nieuw, nalezen
+    's.passon.2': "Nu sunt de acord cu scrisoarea asta.", // nieuw, nalezen
+    's.passon.3': "Care e termenul pentru contestație?", // nieuw, nalezen
+    'c.passon.q': "S-a schimbat ceva de data trecută?", // nieuw, nalezen
+    'c.passon.a': "Da. De luni lucrez zece ore pe săptămână.", // nieuw, nalezen
+    'c.citytalk': "Nu poți să vii? Sună înainte de programare", // nieuw, nalezen
+    'c.citytalk.b': "Consilierul (klantmanager) de la primărie te ajută cu indemnizația, cu orele de limbă și cu găsirea unui loc de muncă. În invitație scrie când și unde e discuția și ce trebuie să aduci. Nu poți să vii, de exemplu pentru că te-ai îmbolnăvit sau trebuie să lucrezi? Sună înainte de programare și cere altă oră. Dacă nu vii și nu ai un motiv serios, primăria îți poate micșora indemnizația pentru un timp. Nu înțelegi scrisoarea? Cere ajutor din timp sau întreabă dacă poate fi și un interpret. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Nu pot să vin mâine. Se poate în altă zi?", // nieuw, nalezen
+    'c.citytalk.s': "Mâine dimineață ai o discuție la primărie. Acum afli că trebuie să lucrezi. Ce faci?", // nieuw, nalezen
+    'c.citytalk.o1': "Suni azi și ceri altă oră.", // nieuw, nalezen
+    'c.citytalk.o2': "Mergi la muncă și nu spui nimic despre asta.", // nieuw, nalezen
+    'c.citytalk.o3': "Aștepți o scrisoare nouă de la primărie.", // nieuw, nalezen
+    'c.citytalk.w': "Când suni la timp, programarea se poate muta de multe ori. Dacă nu vii și nu anunți, te poate costa bani.", // nieuw, nalezen
+    'c.langroute': "Planul tău de limbă: întreabă cum se potrivesc orele cu munca", // nieuw, nalezen
+    'c.langroute.b': "Trebuie să faci integrarea civică (inburgering)? Atunci primăria are întâi o discuție cu tine, iar tu dai un test de învățare. După aceea, primăria face un plan împreună cu tine. În el scrie ce traseu de învățare ți se potrivește și ce o să faci. Așa că spune ce vrei și ce e greu pentru tine, de exemplu că lucrezi ziua. Respectă ce ați stabilit în plan, pentru că altfel poți primi o amendă. Se schimbă ceva? Spune-i imediat consilierului tău. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Pot să combin orele de limbă cu munca mea?", // nieuw, nalezen
+    'c.langroute.s': "Poți începe o slujbă, dar orele tale de limbă sunt la aceeași oră. Ce faci?", // nieuw, nalezen
+    'c.langroute.o1': "Îi ceri consilierului alte ore pentru lecții.", // nieuw, nalezen
+    'c.langroute.o2': "Nu mai mergi la ore și nu spui nimic.", // nieuw, nalezen
+    'c.langroute.o3': "Refuzi slujba fără să întrebi pe nimeni.", // nieuw, nalezen
+    'c.langroute.w': "Munca și orele se pot combina de multe ori, de exemplu cu ore seara. Dacă pur și simplu nu mai mergi, poți primi o amendă.", // nieuw, nalezen
+    'c.towork': "Cauți de lucru și ai o indemnizație: spune ce știi și ce vrei", // nieuw, nalezen
+    'c.towork.b': "Dacă primești ajutor social (bijstand), de obicei trebuie să cauți de lucru și să accepți o muncă pe care o poți face. Consilierul tău te ajută cu asta. Așa că povestește ce ai lucrat înainte, la ce te pricepi și ce vrei să înveți. Uneori poți începe cu un loc pentru experiență de muncă sau cu o muncă de probă. Atunci de obicei îți păstrezi ajutorul social și nu primești salariu. Întreabă cât durează, ce o să înveți și dacă ai șanse la un contract după aceea. Cere ca înțelegerile să fie puse pe hârtie. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Am șanse la un contract după aceea?", // nieuw, nalezen
+    'c.towork.s': "Consilierul tău îți oferă o muncă de probă la o brutărie. Ce faci?", // nieuw, nalezen
+    'c.towork.o1': "Întrebi cât durează și dacă poate urma un loc de muncă.", // nieuw, nalezen
+    'c.towork.o2': "Nu spui nimic. Pur și simplu începi și vezi ce iese.", // nieuw, nalezen
+    'c.towork.o3': "Refuzi imediat, pentru că nu e salariu.", // nieuw, nalezen
+    'c.towork.w': "Munca de probă are scopul să ducă la un loc de muncă. Cu înțelegeri clare pe hârtie, știi la ce să te aștepți.", // nieuw, nalezen
+    'c.passon': "Se schimbă ceva? Transmite asta imediat", // nieuw, nalezen
+    'c.passon.b': "Dacă primești ajutor social, trebuie să transmiți imediat schimbările: muncă, venituri, economii, o adresă nouă sau un partener care vine să locuiască cu tine. Fă asta și când nu te întreabă nimeni. Dacă n-o faci, s-ar putea să trebuiască să dai bani înapoi și poți primi o amendă. Ai primit o decizie cu care nu ești de acord? Atunci poți face contestație în scris, de obicei în cel mult 6 săptămâni. În scrisoare scrie cum. Juridisch Loket te poate ajuta gratuit. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Vreau să transmit o schimbare.", // nieuw, nalezen
+    'c.passon.s': "Primești o indemnizație. Acum ți-ai găsit de lucru pentru zece ore pe săptămână. Ce faci?", // nieuw, nalezen
+    'c.passon.o1': "Îi transmiți asta imediat primăriei.", // nieuw, nalezen
+    'c.passon.o2': "Aștepți până te întreabă primăria.", // nieuw, nalezen
+    'c.passon.o3': "Transmiți asta după prima ta lună de muncă.", // nieuw, nalezen
+    'c.passon.w': "Atunci primăria poate calcula la timp suma corectă, iar tu nu trebuie să dai bani înapoi mai târziu.", // nieuw, nalezen
   },
 };
 

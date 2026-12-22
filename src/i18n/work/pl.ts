@@ -6618,6 +6618,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Wypij, żeby się nie wyróżniać.", // nieuw, nalezen
     'c.colleagueparty.o3': "Idź do domu, nic nie mówiąc.", // nieuw, nalezen
     'c.colleagueparty.w': "Wiele osób tutaj też nie pije alkoholu. Wystarczy uprzejme „nie”; nie musisz podawać powodu.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Twój doradca w gminie", // nieuw, nalezen
+    'l.citytalk': "Rozmowa w urzędzie gminy", // nieuw, nalezen
+    'w.klantmanager': "doradca klienta (twoja osoba kontaktowa w urzędzie gminy w sprawach pracy i zasiłku)", // nieuw, nalezen
+    'w.uitnodiging': "zaproszenie (list, w którym jest napisane, kiedy musisz przyjść)", // nieuw, nalezen
+    'w.wachtkamer': "poczekalnia", // nieuw, nalezen
+    'w.meenemen': "zabrać ze sobą, przynieść", // nieuw, nalezen
+    'w.kopie': "kopia (ta sama strona jeszcze raz)", // nieuw, nalezen
+    'w.afzeggen': "odwołać (powiedzieć, że nie przyjdziesz)", // nieuw, nalezen
+    's.citytalk.1': "Mam zaproszenie od mojego doradcy.", // nieuw, nalezen
+    's.citytalk.2': "Czy mogę przełożyć wizytę? Muszę wtedy pracować.", // nieuw, nalezen
+    's.citytalk.3': "Czy przy rozmowie może być tłumacz?", // nieuw, nalezen
+    'c.citytalk.q': { m: "Dlaczego pana nie było w zeszłym tygodniu?", f: "Dlaczego pani nie było w zeszłym tygodniu?", x: "Skąd ta nieobecność w zeszłym tygodniu?" }, // nieuw, nalezen
+    'c.citytalk.a': { m: "Byłem chory. Tego ranka odwołałem wizytę.", f: "Byłam chora. Tego ranka odwołałam wizytę.", x: "Nie było mnie z powodu choroby. Wizyta została przeze mnie odwołana tego ranka." }, // nieuw, nalezen
+    'l.langroute': "Twoja integracja obywatelska", // nieuw, nalezen
+    'w.taalschool': "szkoła językowa", // nieuw, nalezen
+    'w.avondles': "lekcja wieczorna", // nieuw, nalezen
+    'w.leerroute': "ścieżka nauki (jakie masz lekcje i do jakiego poziomu)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "test zdolności do nauki (pokazuje, która ścieżka nauki do ciebie pasuje)", // nieuw, nalezen
+    'w.taalniveau': "poziom języka (jak dobrze znasz język)", // nieuw, nalezen
+    'w.plan': "plan (co będziesz robić, krok po kroku)", // nieuw, nalezen
+    's.langroute.1': "Czy są też lekcje wieczorne? W dzień pracuję.", // nieuw, nalezen
+    's.langroute.2': "Która ścieżka nauki do mnie pasuje?", // nieuw, nalezen
+    's.langroute.3': "Czy mogę pracować oprócz lekcji języka?", // nieuw, nalezen
+    'c.langroute.q': "Jak idzie w szkole językowej?", // nieuw, nalezen
+    'c.langroute.a': "Dobrze. Mówienie idzie już lepiej, ale pisanie jest jeszcze trudne.", // nieuw, nalezen
+    'l.towork': "Od zasiłku do pracy", // nieuw, nalezen
+    'w.bijstand': "zasiłek socjalny (pieniądze z gminy, kiedy masz za mały dochód)", // nieuw, nalezen
+    'w.branche': "branża (rodzaj pracy, na przykład opieka albo budownictwo)", // nieuw, nalezen
+    'w.jobcoach': "trener pracy (ktoś, kto pomaga ci w nowej pracy)", // nieuw, nalezen
+    'w.werkervaringsplek': "staż dla zdobycia doświadczenia (uczysz się w firmie, zwykle bez wynagrodzenia)", // nieuw, nalezen
+    'w.proefplaatsing': "praca na próbę (pokazujesz w firmie, co umiesz, zwykle bez wynagrodzenia)", // nieuw, nalezen
+    'w.bijverdienen': "dorabiać (do zasiłku)", // nieuw, nalezen
+    's.towork.1': { m: "Chciałbym pracować w opiece.", f: "Chciałabym pracować w opiece.", x: "Chcę pracować w opiece." }, // nieuw, nalezen
+    's.towork.2': "Czy podczas pracy na próbę dostaję wynagrodzenie?", // nieuw, nalezen
+    's.towork.3': "Ile wolno mi dorobić?", // nieuw, nalezen
+    'c.towork.q': { m: "W jakiej branży szuka pan pracy?", f: "W jakiej branży szuka pani pracy?", x: "W jakiej branży ma być ta praca?" }, // nieuw, nalezen
+    'c.towork.a': { m: "W branży technicznej. W moim kraju byłem elektrykiem.", f: "W branży technicznej. W moim kraju byłam elektrykiem.", x: "W branży technicznej. W moim kraju moim zawodem była praca elektryka." }, // nieuw, nalezen
+    'l.passon': "Informowanie o zmianach i sprzeciw", // nieuw, nalezen
+    'w.inkomsten': "dochody, zarobki (wszystkie pieniądze, które dostajesz, na przykład z pracy)", // nieuw, nalezen
+    'w.spaargeld': "oszczędności (odłożone pieniądze)", // nieuw, nalezen
+    'w.partner': "partner, partnerka (twój mąż, żona, chłopak albo dziewczyna)", // nieuw, nalezen
+    'w.samenwonen': "mieszkać razem (w jednym mieszkaniu, jako para)", // nieuw, nalezen
+    'w.termijn': "termin (musisz to zrobić przed tą datą)", // nieuw, nalezen
+    'w.opsturen': "wysłać (pocztą albo przez internet)", // nieuw, nalezen
+    's.passon.1': { m: "Znalazłem pracę. Od razu przekazuję tę informację.", f: "Znalazłam pracę. Od razu przekazuję tę informację.", x: "Mam już pracę. Od razu przekazuję tę informację." }, // nieuw, nalezen
+    's.passon.2': "Nie zgadzam się z tym listem.", // nieuw, nalezen
+    's.passon.3': "Jaki jest termin na złożenie sprzeciwu?", // nieuw, nalezen
+    'c.passon.q': "Czy coś się zmieniło od ostatniego razu?", // nieuw, nalezen
+    'c.passon.a': "Tak. Od poniedziałku pracuję dziesięć godzin w tygodniu.", // nieuw, nalezen
+    'c.citytalk': "Nie możesz przyjść? Zadzwoń przed wizytą", // nieuw, nalezen
+    'c.citytalk.b': "Doradca klienta (klantmanager) w gminie pomaga ci w sprawach zasiłku, lekcji języka i szukania pracy. W zaproszeniu jest napisane, kiedy i gdzie jest rozmowa i co musisz przynieść. Nie możesz przyjść, na przykład z powodu choroby albo dlatego, że musisz pracować? Zadzwoń przed wizytą i poproś o inny termin. Jeśli nie przyjdziesz bez ważnego powodu, gmina może na jakiś czas obniżyć twój zasiłek. Nie rozumiesz listu? Poproś na czas o pomoc albo zapytaj, czy może być tłumacz. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Nie mogę jutro przyjść. Czy możliwy jest inny dzień?", // nieuw, nalezen
+    'c.citytalk.s': "Jutro rano masz rozmowę w urzędzie gminy. Teraz okazuje się, że musisz pracować. Co robisz?", // nieuw, nalezen
+    'c.citytalk.o1': "Zadzwoń dzisiaj i poproś o inny termin.", // nieuw, nalezen
+    'c.citytalk.o2': "Idź do pracy i nic o tym nie mów.", // nieuw, nalezen
+    'c.citytalk.o3': "Czekaj na nowy list z urzędu gminy.", // nieuw, nalezen
+    'c.citytalk.w': "Kiedy zadzwonisz na czas, wizytę często można przełożyć. Nieobecność bez uprzedzenia może cię kosztować pieniądze.", // nieuw, nalezen
+    'c.langroute': "Twój plan nauki języka: zapytaj, jak pogodzić lekcje i pracę", // nieuw, nalezen
+    'c.langroute.b': "Musisz przejść integrację obywatelską (inburgering)? Wtedy gmina najpierw z tobą rozmawia, a ty robisz test zdolności do nauki. Potem gmina układa z tobą plan. Jest w nim napisane, która ścieżka nauki do ciebie pasuje i co będziesz robić. Powiedz więc, czego chcesz i co jest dla ciebie trudne, na przykład że w dzień pracujesz. Trzymaj się ustaleń z planu, bo inaczej możesz dostać karę pieniężną. Coś się zmienia? Od razu powiedz o tym swojemu doradcy. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Czy mogę połączyć lekcje języka z pracą?", // nieuw, nalezen
+    'c.langroute.s': "Możesz zacząć pracę, ale w tym samym czasie masz lekcje języka. Co robisz?", // nieuw, nalezen
+    'c.langroute.o1': "Zapytaj swojego doradcę o inne godziny lekcji.", // nieuw, nalezen
+    'c.langroute.o2': "Przestań chodzić na lekcje i nic nie mów.", // nieuw, nalezen
+    'c.langroute.o3': "Odmów przyjęcia pracy, nikogo nie pytając.", // nieuw, nalezen
+    'c.langroute.w': "Pracę i lekcje często da się pogodzić, na przykład dzięki lekcjom wieczornym. Jeśli po prostu przestaniesz chodzić, możesz dostać karę pieniężną.", // nieuw, nalezen
+    'c.towork': "Szukasz pracy i masz zasiłek: powiedz, co umiesz i czego chcesz", // nieuw, nalezen
+    'c.towork.b': "Kiedy masz zasiłek socjalny (bijstand), zwykle musisz szukać pracy i przyjąć pracę, którą możesz wykonywać. Pomaga ci w tym twój doradca. Opowiedz więc o swojej wcześniejszej pracy, o tym, co dobrze umiesz i czego chcesz się nauczyć. Czasem możesz zacząć od stażu dla zdobycia doświadczenia albo od pracy na próbę. Wtedy zwykle zachowujesz zasiłek i nie dostajesz wynagrodzenia. Zapytaj, jak długo to trwa, czego się nauczysz i czy masz potem szansę na umowę. Poproś o ustalenia na papierze. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Czy mam potem szansę na umowę?", // nieuw, nalezen
+    'c.towork.s': "Twój doradca proponuje ci pracę na próbę w piekarni. Co robisz?", // nieuw, nalezen
+    'c.towork.o1': "Zapytaj, jak długo to trwa i czy potem może być z tego praca.", // nieuw, nalezen
+    'c.towork.o2': "Nic nie mów. Po prostu zacznij i zobacz, co będzie.", // nieuw, nalezen
+    'c.towork.o3': "Od razu odmów, bo nie ma wynagrodzenia.", // nieuw, nalezen
+    'c.towork.w': "Praca na próbę ma prowadzić do zatrudnienia. Kiedy masz jasne ustalenia na papierze, wiesz, czego się spodziewać.", // nieuw, nalezen
+    'c.passon': "Coś się zmienia? Od razu przekaż tę informację", // nieuw, nalezen
+    'c.passon.b': "Kiedy masz zasiłek socjalny, musisz od razu przekazywać informacje o zmianach: praca, dochody, oszczędności, nowy adres albo partner lub partnerka, kiedy zaczynacie razem mieszkać. Rób to także wtedy, kiedy nikt nie pyta. Jeśli tego nie zrobisz, być może trzeba będzie zwrócić pieniądze i możesz dostać karę pieniężną. Masz decyzję, z którą się nie zgadzasz? Wtedy możesz na piśmie złożyć sprzeciw, zwykle w ciągu 6 tygodni. W liście jest napisane, jak to zrobić. Juridisch Loket może ci pomóc za darmo. To ogólne informacje. W twojej sytuacji zapytaj pracodawcę, związek zawodowy albo Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Chcę przekazać informację o zmianie.", // nieuw, nalezen
+    'c.passon.s': "Masz zasiłek. Teraz udało ci się znaleźć pracę na dziesięć godzin w tygodniu. Co robisz?", // nieuw, nalezen
+    'c.passon.o1': "Od razu przekaż to gminie.", // nieuw, nalezen
+    'c.passon.o2': "Czekaj, aż gmina o to zapyta.", // nieuw, nalezen
+    'c.passon.o3': "Przekaż to po pierwszym miesiącu pracy.", // nieuw, nalezen
+    'c.passon.w': "Wtedy gmina może na czas obliczyć właściwą kwotę, a ty nie musisz później oddawać pieniędzy.", // nieuw, nalezen
   },
 };
 

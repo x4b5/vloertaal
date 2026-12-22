@@ -81,8 +81,9 @@ describe('docs/juridische-check.md has every Taal tip with a legal closing line'
   // 59 with c.drivetimes ("Op de vrachtwagen", driving and rest times, the same day).
   // 60 with c.schooltimes ("Ouder en werk", compulsory school and holidays, 21 December 2026).
   // 61 with c.ownfeast ("Feestdagen en geloof", a day off for your own feast, the same day).
-  it('61 tips end with the advice or the abuse line (56 of the work units, c.accident, c.sick, c.talkintime and c.appraisal)', () => {
-    expect(legal).toHaveLength(61);
+  // 65 with the four tips of "De klantmanager" (u.caseworker, the same day).
+  it('65 tips end with the advice or the abuse line (60 of the work units, c.accident, c.sick, c.talkintime and c.appraisal)', () => {
+    expect(legal).toHaveLength(65);
     for (const id of ['c.permit', 'c.kids', 'c.jobends', 'c.harvest', 'c.greensafe', 'c.workshop', 'c.power', 'c.carjob', 'c.backtowork', 'c.road', 'c.talkintime']) expect(legal.map(({ t }) => t.id)).toContain(id);
   });
 
@@ -205,7 +206,7 @@ describe('a Taal tip "about rights": one with a legal closing line', () => {
     setBeTaal(null);
   });
 
-  it('is each of the 61 tips with the advice or abuse line, a region tip with one, and no other', () => {
+  it('is each of the 65 tips with the advice or abuse line, a region tip with one, and no other', () => {
     const rights = cultureTips.filter((t) => rightsTipCountry(t) === 'nl').map((t) => t.id);
     // 33 (5 November 2026): with c.road and c.backtowork; 34 with c.talkintime; 38 with the four tips
     // of "Werken via een uitzendbureau" (23 November 2026).
@@ -213,8 +214,8 @@ describe('a Taal tip "about rights": one with a legal closing line', () => {
     // 49 with c.safetysigns and c.vog (the same day); 50 with c.shiftwork (the same day).
     // 54 with c.debthelp, c.taxes, c.discrimination and c.union (26 November 2026).
     // 57 with c.appraisal, c.forms and c.dentist (27 November 2026). 58 with c.season (19 December 2026). 59 with c.drivetimes (the same day).
-    // 60 with c.schooltimes (21 December 2026). 61 with c.ownfeast (the same day).
-    expect(rights).toHaveLength(61);
+    // 60 with c.schooltimes (21 December 2026). 61 with c.ownfeast (the same day). 65 with c.citytalk, c.langroute, c.towork and c.passon (the same day).
+    expect(rights).toHaveLength(65);
     expect(rights).toEqual(expect.arrayContaining(['c.accident', 'c.sick', 'c.permit', 'c.harvest', 'c.carjob', 'c.gethelp']));
     // House rules ("ask your supervisor") and social norms (no line) are not about rights.
     for (const id of ['c.je', 'c.smoking', 'c.clock', 'c.respect']) expect(rightsTipCountry(cultureTips.find((t) => t.id === id)!), id).toBeNull();

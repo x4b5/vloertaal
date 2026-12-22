@@ -122,6 +122,8 @@ export const unitIcons: Record<string, string> = {
   'u.parent': 'w.juf',
   // Feestdagen en geloof (21 December 2026).
   'u.feast': 'w.oudennieuw',
+  // De klantmanager (21 December 2026).
+  'u.caseworker': 'w.klantmanager',
   'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',

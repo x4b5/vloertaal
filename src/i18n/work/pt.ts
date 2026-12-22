@@ -6616,6 +6616,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Bebes, para não dares nas vistas.", // nieuw, nalezen
     'c.colleagueparty.o3': "Vais para casa sem dizer nada.", // nieuw, nalezen
     'c.colleagueparty.w': "Aqui muitas pessoas também não bebem álcool. Um não simpático chega; não precisas de dar uma razão.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "O teu gestor de caso", // nieuw, nalezen
+    'l.citytalk': "Uma conversa na câmara municipal", // nieuw, nalezen
+    'w.klantmanager': "o gestor de caso, a gestora de caso (o teu contacto na câmara municipal para trabalho e subsídios)", // nieuw, nalezen
+    'w.uitnodiging': "a convocatória (a carta que diz quando tens de ir)", // nieuw, nalezen
+    'w.wachtkamer': "a sala de espera", // nieuw, nalezen
+    'w.meenemen': "trazer, levar contigo", // nieuw, nalezen
+    'w.kopie': "a cópia (a mesma página outra vez)", // nieuw, nalezen
+    'w.afzeggen': "desmarcar (dizer que não vais)", // nieuw, nalezen
+    's.citytalk.1': "Tenho uma convocatória do meu gestor de caso.", // nieuw, nalezen
+    's.citytalk.2': "Posso mudar a marcação? Tenho de trabalhar a essa hora.", // nieuw, nalezen
+    's.citytalk.3': "Pode haver um intérprete na conversa?", // nieuw, nalezen
+    'c.citytalk.q': "Porque é que não veio na semana passada?", // nieuw, nalezen
+    'c.citytalk.a': "Estava doente. Desmarquei nessa manhã.", // nieuw, nalezen
+    'l.langroute': "A tua integração cívica", // nieuw, nalezen
+    'w.taalschool': "a escola de línguas", // nieuw, nalezen
+    'w.avondles': "a aula à noite", // nieuw, nalezen
+    'w.leerroute': "o percurso de aprendizagem (que aulas tens, e até que nível)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "o teste de aprendizagem (mostra que percurso de aprendizagem é adequado para ti)", // nieuw, nalezen
+    'w.taalniveau': "o nível de língua (até que ponto sabes a língua)", // nieuw, nalezen
+    'w.plan': "o plano (o que vais fazer, passo a passo)", // nieuw, nalezen
+    's.langroute.1': "Também há aulas à noite? De dia trabalho.", // nieuw, nalezen
+    's.langroute.2': "Que percurso de aprendizagem é adequado para mim?", // nieuw, nalezen
+    's.langroute.3': "Posso trabalhar além de ir à minha aula de língua?", // nieuw, nalezen
+    'c.langroute.q': "Como vai a escola de línguas?", // nieuw, nalezen
+    'c.langroute.a': "Bem. Falar já vai melhor, mas escrever ainda é difícil.", // nieuw, nalezen
+    'l.towork': "Do subsídio ao trabalho", // nieuw, nalezen
+    'w.bijstand': "o apoio social (dinheiro da câmara municipal quando o teu rendimento é demasiado baixo)", // nieuw, nalezen
+    'w.branche': "o setor (o tipo de trabalho, por exemplo os cuidados ou a construção)", // nieuw, nalezen
+    'w.jobcoach': "o job coach (alguém que te ajuda no teu novo trabalho)", // nieuw, nalezen
+    'w.werkervaringsplek': "o lugar para ganhar experiência (aprendes numa empresa, normalmente sem salário)", // nieuw, nalezen
+    'w.proefplaatsing': "a colocação à experiência (mostras numa empresa o que sabes fazer, normalmente sem salário)", // nieuw, nalezen
+    'w.bijverdienen': "ganhar algum dinheiro extra (além do teu subsídio)", // nieuw, nalezen
+    's.towork.1': "Gostava de trabalhar na área dos cuidados.", // nieuw, nalezen
+    's.towork.2': "Recebo salário durante a colocação à experiência?", // nieuw, nalezen
+    's.towork.3': "Quanto posso ganhar além do subsídio?", // nieuw, nalezen
+    'c.towork.q': "Em que setor procura trabalho?", // nieuw, nalezen
+    'c.towork.a': "Na área técnica. No meu país era eletricista.", // nieuw, nalezen
+    'l.passon': "Comunicar mudanças e reclamar", // nieuw, nalezen
+    'w.inkomsten': "os rendimentos (todo o dinheiro que entra, por exemplo do trabalho)", // nieuw, nalezen
+    'w.spaargeld': "as poupanças (dinheiro que puseste de lado)", // nieuw, nalezen
+    'w.partner': "o companheiro, a companheira (o teu marido, mulher, namorado ou namorada)", // nieuw, nalezen
+    'w.samenwonen': "viver com o companheiro ou a companheira (na mesma casa, como casal)", // nieuw, nalezen
+    'w.termijn': "o prazo (tens de o fazer antes desta data)", // nieuw, nalezen
+    'w.opsturen': "enviar (pelo correio ou pela internet)", // nieuw, nalezen
+    's.passon.1': "Encontrei trabalho. Comunico isso já.", // nieuw, nalezen
+    's.passon.2': "Não concordo com esta carta.", // nieuw, nalezen
+    's.passon.3': "Qual é o prazo para uma reclamação?", // nieuw, nalezen
+    'c.passon.q': "Mudou alguma coisa desde a última vez?", // nieuw, nalezen
+    'c.passon.a': "Sim. Desde segunda-feira trabalho dez horas por semana.", // nieuw, nalezen
+    'c.citytalk': "Não podes ir? Liga antes da hora marcada", // nieuw, nalezen
+    'c.citytalk.b': "O gestor de caso (klantmanager) do município ajuda-te com o teu subsídio, as tuas aulas de língua e a procura de trabalho. A convocatória diz quando e onde é a conversa, e o que tens de levar. Não podes ir, por exemplo porque estás doente ou tens de trabalhar? Liga antes da hora marcada e pede outra hora. Se faltares sem uma boa razão, o município pode baixar o teu subsídio durante algum tempo. Não percebes a carta? Pede ajuda a tempo, ou pergunta se pode haver um intérprete. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Amanhã não posso ir. Pode ser noutro dia?", // nieuw, nalezen
+    'c.citytalk.s': "Amanhã de manhã tens uma conversa na câmara municipal. Agora tens de trabalhar. O que fazes?", // nieuw, nalezen
+    'c.citytalk.o1': "Ligas hoje e pedes outra hora.", // nieuw, nalezen
+    'c.citytalk.o2': "Vais trabalhar e não dizes nada.", // nieuw, nalezen
+    'c.citytalk.o3': "Esperas por uma nova carta da câmara municipal.", // nieuw, nalezen
+    'c.citytalk.w': "Se ligares a tempo, muitas vezes dá para mudar a marcação. Faltar sem avisar pode custar-te dinheiro.", // nieuw, nalezen
+    'c.langroute': "O teu plano de língua: pergunta como conjugar as aulas e o trabalho", // nieuw, nalezen
+    'c.langroute.b': "Tens de fazer a integração cívica (inburgering)? Então o município primeiro tem uma conversa contigo, e tu fazes um teste de aprendizagem. Depois o município faz um plano contigo. O plano diz que percurso de aprendizagem é adequado para ti, e o que vais fazer. Por isso, diz o que queres e o que é difícil para ti, por exemplo que trabalhas de dia. Cumpre os acordos do plano, porque senão podes receber uma multa. Muda alguma coisa? Diz logo ao teu gestor de caso. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Posso conjugar as aulas de língua com o meu trabalho?", // nieuw, nalezen
+    'c.langroute.s': "Podes começar um trabalho, mas as tuas aulas de língua são à mesma hora. O que fazes?", // nieuw, nalezen
+    'c.langroute.o1': "Pedes ao teu gestor de caso outro horário de aulas.", // nieuw, nalezen
+    'c.langroute.o2': "Deixas de ir às aulas e não dizes nada.", // nieuw, nalezen
+    'c.langroute.o3': "Dizes que não ao trabalho sem perguntar a ninguém.", // nieuw, nalezen
+    'c.langroute.w': "O trabalho e as aulas muitas vezes podem conjugar-se, por exemplo com aulas à noite. Se simplesmente desistires, podes receber uma multa.", // nieuw, nalezen
+    'c.towork': "Procurar trabalho com um subsídio: diz o que sabes e o que queres", // nieuw, nalezen
+    'c.towork.b': "Com o apoio social (bijstand) normalmente tens de procurar trabalho, e aceitar o trabalho que consegues fazer. O teu gestor de caso ajuda-te com isso. Por isso, conta que trabalho fazias antes, o que fazes bem e o que queres aprender. Às vezes podes começar com um lugar para ganhar experiência ou uma colocação à experiência. Nesse caso, normalmente manténs o teu subsídio e não recebes salário. Pergunta quanto tempo dura, o que vais aprender, e se tens hipótese de um contrato depois. Pede os acordos por escrito. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Tenho hipótese de um contrato depois disso?", // nieuw, nalezen
+    'c.towork.s': "O teu gestor de caso oferece-te uma colocação à experiência numa padaria. O que fazes?", // nieuw, nalezen
+    'c.towork.o1': "Perguntas quanto tempo dura, e se depois pode haver um emprego.", // nieuw, nalezen
+    'c.towork.o2': "Não dizes nada. Começas, e logo se vê.", // nieuw, nalezen
+    'c.towork.o3': "Dizes logo que não, porque não há salário.", // nieuw, nalezen
+    'c.towork.w': "Uma colocação à experiência serve para chegar a um emprego. Com acordos claros por escrito, sabes o que podes esperar.", // nieuw, nalezen
+    'c.passon': "Muda alguma coisa? Comunica logo", // nieuw, nalezen
+    'c.passon.b': "Com o apoio social tens de comunicar logo as mudanças: trabalho, rendimentos, poupanças, uma nova morada, ou um companheiro ou companheira que vem viver contigo. Faz isso também quando ninguém pergunta. Se não o fizeres, podes ter de devolver dinheiro, e podes receber uma multa. Recebeste uma decisão com que não concordas? Então podes fazer uma reclamação por escrito, normalmente no prazo de 6 semanas. A carta diz como. O Juridisch Loket pode ajudar-te de graça. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Quero comunicar uma mudança.", // nieuw, nalezen
+    'c.passon.s': "Tens um subsídio. Agora encontraste um trabalho de dez horas por semana. O que fazes?", // nieuw, nalezen
+    'c.passon.o1': "Comunicas logo ao município.", // nieuw, nalezen
+    'c.passon.o2': "Esperas até o município perguntar.", // nieuw, nalezen
+    'c.passon.o3': "Comunicas depois do teu primeiro mês de trabalho.", // nieuw, nalezen
+    'c.passon.w': "Assim o município pode calcular a tempo o valor certo, e não tens de devolver dinheiro mais tarde.", // nieuw, nalezen
   },
 };
 

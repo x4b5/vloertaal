@@ -110,6 +110,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.parent': ['u.leave', 'u.society'],
   // Feestdagen en geloof (21 December 2026): leave (holidays, special days off) and working together.
   'u.feast': ['u.leave', 'u.social'],
+  // De klantmanager (21 December 2026): the town hall and your papers, and the benefit after losing your job.
+  'u.caseworker': ['u.papers', 'u.lost'],
   // The new sectors Groen and Facilitair (23 November 2026): each other's unit and safety (Groen:
   // working outside, the weather); the facility units with the cleaning work in the same building.
   'u.mowing': ['u.planting', 'u.safety'],
@@ -199,6 +201,8 @@ const relatedWords: Record<string, string[]> = {
   'u.parent': ['w.koorts', 'w.tolk'],
   // Feestdagen en geloof (21 December 2026): treating and alcohol (in its sentences and chat).
   'u.feast': ['w.trakteren', 'w.alcohol'],
+  // De klantmanager (21 December 2026): the interpreter and passing on (in its sentences).
+  'u.caseworker': ['w.tolk', 'w.doorgeven'],
   // Groen: the motor and filling up (Maaien en snoeien), the vest and the municipality (Planten,
   // onkruid en de straat). Facilitair: the parcel and the coffee; the fault and the hand truck.
   'u.mowing': ['w.motor', 'w.tanken'],

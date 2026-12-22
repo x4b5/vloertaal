@@ -5971,7 +5971,86 @@ const feastTips: CultureTip[] = [
   ),
 ];
 
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips, ...feastTips].sort(
+// "De klantmanager" (u.caseworker, 21 December 2026): one tip per lesson, all four about rights and duties.
+const caseworkerTips: CultureTip[] = [
+  // ⚖️ check: The municipality can lower the bijstand for some time after a missed appointment without a
+  // good reason ⚖️ (art. 18 Participatiewet and the municipality's own afstemmingsverordening). It must
+  // look at the situation of the person (art. 18 lid 1), also under "Participatiewet in balans" (1 January 2027): nakijken.
+  tipFor(
+    'citytalk',
+    '💌',
+    'Can you not come? Call before the appointment',
+    'The caseworker (klantmanager) of the municipality helps you with your benefit, your language lessons and finding work. The invitation says when and where the talk is, and what you must bring. Can you not come, for example because you are sick or have to work? Call before the appointment and ask for another time. If you stay away without a good reason, the municipality can lower your benefit for some time. Do you not understand the letter? Ask for help in time, or ask if there can be an interpreter.',
+    ['Ik kan morgen niet komen. Kan het op een andere dag?', 'I cannot come tomorrow. Is another day possible?'],
+    'You have a talk at the town hall tomorrow morning. Now you have to work. What do you do?',
+    [
+      'Call today and ask for another time.',
+      'Go to work and say nothing about it.',
+      'Wait for a new letter from the town hall.',
+    ],
+    'When you call in time, the appointment can often be moved. Staying away without a message can cost you money.',
+    ADVICE_LINE,
+  ),
+  // ⚖️ check: For who has to do the civic integration under the Wet inburgering 2021: the municipality has a
+  // broad intake with you (with the leerbaarheidstoets) and makes the personal plan (PIP), with the
+  // learning route ⚖️ (art. 14 and 15 Wi2021); who does not cooperate can get a fine ⚖️ (art. 22 and
+  // further). People with a family permit arrange and pay their own lessons: the tip does not say who pays.
+  tipFor(
+    'langroute',
+    '🛤️',
+    'Your language plan: ask how lessons and work fit together',
+    'Do you have to do the civic integration (inburgering)? Then the municipality first has a talk with you, and you take a learning test. After that the municipality makes a plan with you. It says which learning route fits you, and what you are going to do. So say what you want and what is hard for you, for example that you work in the daytime. Keep to the agreements in the plan, because otherwise you can get a fine. Does something change? Tell your caseworker right away.',
+    ['Kan ik de taallessen combineren met mijn werk?', 'Can I combine the language lessons with my work?'],
+    'You can start a job, but your language lessons are at the same time. What do you do?',
+    [
+      'Ask your caseworker for other lesson times.',
+      'Stop going to the lessons and say nothing.',
+      'Say no to the job without asking anyone.',
+    ],
+    'Work and lessons can often go together, for example with evening classes. If you just stop, you can get a fine.',
+    ADVICE_LINE,
+  ),
+  // ⚖️ check: With bijstand you must normally look for work and accept work you can do ⚖️ (art. 9
+  // Participatiewet, "algemeen geaccepteerde arbeid"; the municipality can give an exemption). A trial
+  // placement and a work experience place are with the benefit kept, without a wage ⚖️; how long is in
+  // the municipality's own rules (often up to 3 or 6 months), so the tip names no number.
+  tipFor(
+    'towork',
+    '🚀',
+    'Looking for work with a benefit: say what you can and want',
+    'With a social assistance benefit (bijstand) you usually have to look for work, and accept work that you can do. Your caseworker helps you with this. So tell what work you did before, what you are good at and what you want to learn. Sometimes you can start with a work experience place or a trial placement. You then usually keep your benefit and get no wage. Ask how long it lasts, what you will learn, and if you have a chance of a contract after it. Ask for the agreements on paper.',
+    ['Heb ik daarna kans op een contract?', 'Do I have a chance of a contract after that?'],
+    'Your caseworker offers you a trial placement at a bakery. What do you do?',
+    [
+      'Ask how long it lasts, and if a job can follow.',
+      'Say nothing. Just start, and wait and see.',
+      'Say no at once, because there is no wage.',
+    ],
+    'A trial placement is meant to lead to a job. With clear agreements on paper, you know what to expect.',
+    ADVICE_LINE,
+  ),
+  // ⚖️ check: With bijstand you must pass on changes right away and without being asked ⚖️ (art. 17
+  // Participatiewet, inlichtingenplicht); too much benefit is claimed back (art. 58) and a fine is
+  // possible (art. 18a). From 1 January 2027 the Wet handhaving sociale zekerheid makes the usual fine for a late
+  // report much lower and limits claiming back: the tip says "may" and names no amount (nakijken). An objection: in writing, within six weeks ⚖️ (art. 6:4 and 6:7 Awb).
+  tipFor(
+    'passon',
+    '⌛',
+    'Something changes? Pass it on right away',
+    'With a social assistance benefit you must pass on changes right away: work, earnings, savings, a new address, or a partner who comes to live with you. Do this also when nobody asks. If you do not, you may have to pay money back, and you can get a fine. Did you get a decision that you do not agree with? Then you can object in writing, usually within 6 weeks. The letter says how. The Juridisch Loket can help you for free.',
+    ['Ik wil een wijziging doorgeven.', 'I want to pass on a change.'],
+    'You have a benefit. Now you have found work for ten hours a week. What do you do?',
+    [
+      'Pass it on to the municipality right away.',
+      'Wait until the municipality asks about it.',
+      'Pass it on after your first month of work.',
+    ],
+    'Then the municipality can work out the right amount in time, and you do not have to pay it back later.',
+    ADVICE_LINE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips, ...feastTips, ...caseworkerTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

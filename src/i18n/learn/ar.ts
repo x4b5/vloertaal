@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "السؤال لماذا لا أكل: صيام، والأكل بعد غروب الشمس.", // nieuw, nalezen
     'c.faithwork.a.why': "طلب البدء في الواحدة: الأفضل في الواحدة والنصف، بعد المسجد.", // nieuw, nalezen
     'c.colleagueparty.a.why': "الدعوة إلى جلسة المشروبات: نعم، لبعض الوقت، وبدون كحول.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "السؤال عن سبب الغياب: المرض، والموعد أُلغي.", // nieuw, nalezen
+    'c.langroute.a.why': "السؤال كيف تسير المدرسة: ما يسير جيداً، وما هو صعب.", // nieuw, nalezen
+    'c.towork.a.why': "السؤال عن القطاع: العمل التقني، والمهنة السابقة.", // nieuw, nalezen
+    'c.passon.a.why': "السؤال هل تغيّر شيء: نعم، يوجد عمل الآن، وكم ساعة.", // nieuw, nalezen
   },
 };
 

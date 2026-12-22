@@ -459,6 +459,11 @@ const t: CultureTranslation = {
     'c.ownfeast.a.why': "Pytanie, dlaczego nie jesz: pościsz i jesz po zachodzie słońca.", // nieuw, nalezen
     'c.faithwork.a.why': "Prośba, żeby zacząć o pierwszej: lepiej wpół do drugiej, po meczecie.", // nieuw, nalezen
     'c.colleagueparty.a.why': "Zaproszenie na drinka: tak, na chwilę, i bez alkoholu.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'c.citytalk.a.why': "Pytanie, dlaczego cię nie było: choroba, i wizyta odwołana.", // nieuw, nalezen
+    'c.langroute.a.why': "Pytanie, jak idzie w szkole: co idzie dobrze, a co jest trudne.", // nieuw, nalezen
+    'c.towork.a.why': "Pytanie, w jakiej branży: technicznej, i jaki był twój zawód.", // nieuw, nalezen
+    'c.passon.a.why': "Pytanie, czy coś się zmieniło: tak, teraz pracujesz, i ile godzin.", // nieuw, nalezen
   },
 };
 

@@ -240,6 +240,9 @@ const t: CultureTranslation = {
     // "Feestdagen en geloof" (u.feast, 21 December 2026).
     'kjn.u.feast.1': "Waan codsan karaa maalin fasax ah ciiddayda.", // nieuw, nalezen
     'kjn.u.feast.2': "Waan si edeb leh u diidi karaa aalkolada.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'kjn.u.caseworker.1': "Waan u wareejin karaa ballan dowladda hoose waqti kale.", // nieuw, nalezen
+    'kjn.u.caseworker.2': "Waan sheegi karaa qaybta shaqada ee aan shaqo ka raadinayo.", // nieuw, nalezen
   },
 };
 export default t;

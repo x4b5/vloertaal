@@ -6616,6 +6616,88 @@ const t: CultureTranslation = {
     'c.colleagueparty.o2': "Tu la bois, pour ne pas te faire remarquer.", // nieuw, nalezen
     'c.colleagueparty.o3': "Tu rentres chez toi sans rien dire.", // nieuw, nalezen
     'c.colleagueparty.w': "Beaucoup de gens ici ne boivent pas d’alcool non plus. Un non aimable suffit ; tu n’as pas besoin de donner une raison.", // nieuw, nalezen
+    // "De klantmanager" (u.caseworker, 21 December 2026).
+    'u.caseworker': "Ton conseiller à la mairie", // nieuw, nalezen
+    'l.citytalk': "Un entretien à la mairie", // nieuw, nalezen
+    'w.klantmanager': "le conseiller, la conseillère (ton contact à la mairie pour le travail et les allocations)", // nieuw, nalezen
+    'w.uitnodiging': "la convocation (la lettre qui dit quand tu dois venir)", // nieuw, nalezen
+    'w.wachtkamer': "la salle d’attente", // nieuw, nalezen
+    'w.meenemen': "apporter, prendre avec soi", // nieuw, nalezen
+    'w.kopie': "la copie (la même page encore une fois)", // nieuw, nalezen
+    'w.afzeggen': "annuler (dire que tu ne viens pas)", // nieuw, nalezen
+    's.citytalk.1': "J’ai une convocation de mon conseiller.", // nieuw, nalezen
+    's.citytalk.2': "Je peux déplacer le rendez-vous ? Je dois travailler à ce moment-là.", // nieuw, nalezen
+    's.citytalk.3': "Est-ce qu’il peut y avoir un interprète à l’entretien ?", // nieuw, nalezen
+    'c.citytalk.q': "Pourquoi est-ce que vous n’étiez pas là la semaine dernière ?", // nieuw, nalezen
+    'c.citytalk.a': "J’étais malade. J’ai annulé le rendez-vous ce matin-là.", // nieuw, nalezen
+    'l.langroute': "Ton intégration civique", // nieuw, nalezen
+    'w.taalschool': "l’école de langue", // nieuw, nalezen
+    'w.avondles': "le cours du soir", // nieuw, nalezen
+    'w.leerroute': "le parcours d’apprentissage (quels cours tu suis, et jusqu’à quel niveau)", // nieuw, nalezen
+    'w.leerbaarheidstoets': "le test d’apprentissage (il montre quel parcours te convient)", // nieuw, nalezen
+    'w.taalniveau': "le niveau de langue (à quel point tu connais la langue)", // nieuw, nalezen
+    'w.plan': "le plan (ce que tu vas faire, étape par étape)", // nieuw, nalezen
+    's.langroute.1': "Est-ce qu’il y a aussi des cours du soir ? La journée, je travaille.", // nieuw, nalezen
+    's.langroute.2': "Quel parcours d’apprentissage me convient ?", // nieuw, nalezen
+    's.langroute.3': "J’ai le droit de travailler à côté de mon cours de langue ?", // nieuw, nalezen
+    'c.langroute.q': "Comment ça se passe à l’école de langue ?", // nieuw, nalezen
+    'c.langroute.a': "Bien. Parler, ça va déjà mieux, mais écrire, c’est encore difficile.", // nieuw, nalezen
+    'l.towork': "De l’allocation au travail", // nieuw, nalezen
+    'w.bijstand': "l’aide sociale (de l’argent de la mairie quand tu as trop peu de revenus)", // nieuw, nalezen
+    'w.branche': "le secteur (le type de travail, par exemple les soins ou la construction)", // nieuw, nalezen
+    'w.jobcoach': "le job coach (une personne qui t’aide dans ton nouveau travail)", // nieuw, nalezen
+    'w.werkervaringsplek': "la place pour acquérir de l’expérience (tu apprends dans une entreprise, en général sans salaire)", // nieuw, nalezen
+    'w.proefplaatsing': "le placement à l’essai (tu montres dans une entreprise ce que tu sais faire, en général sans salaire)", // nieuw, nalezen
+    'w.bijverdienen': "gagner un peu d’argent en plus (à côté de ton allocation)", // nieuw, nalezen
+    's.towork.1': "J’aimerais travailler dans les soins.", // nieuw, nalezen
+    's.towork.2': "Est-ce que je reçois un salaire pendant le placement à l’essai ?", // nieuw, nalezen
+    's.towork.3': "Combien j’ai le droit de gagner en plus ?", // nieuw, nalezen
+    'c.towork.q': "Dans quel secteur cherchez-vous du travail ?", // nieuw, nalezen
+    'c.towork.a': { m: "Dans la technique. Dans mon pays, j’étais électricien.", f: "Dans la technique. Dans mon pays, j’étais électricienne.", x: "Dans la technique. Dans mon pays, je travaillais dans l’électricité." }, // nieuw, nalezen
+    'l.passon': "Signaler un changement et contester", // nieuw, nalezen
+    'w.inkomsten': "les revenus (tout l’argent qui rentre, par exemple du travail)", // nieuw, nalezen
+    'w.spaargeld': "les économies (l’argent que tu as mis de côté)", // nieuw, nalezen
+    'w.partner': "le ou la partenaire (ton mari, ta femme, ton copain ou ta copine)", // nieuw, nalezen
+    'w.samenwonen': "vivre ensemble (dans le même logement, en couple)", // nieuw, nalezen
+    'w.termijn': "le délai (tu dois le faire avant cette date)", // nieuw, nalezen
+    'w.opsturen': "envoyer (par la poste ou en ligne)", // nieuw, nalezen
+    's.passon.1': "J’ai trouvé du travail. Je le signale tout de suite.", // nieuw, nalezen
+    's.passon.2': "Je ne suis pas d’accord avec cette lettre.", // nieuw, nalezen
+    's.passon.3': "Quel est le délai pour une contestation ?", // nieuw, nalezen
+    'c.passon.q': "Est-ce que quelque chose a changé depuis la dernière fois ?", // nieuw, nalezen
+    'c.passon.a': "Oui. Depuis lundi, je travaille dix heures par semaine.", // nieuw, nalezen
+    'c.citytalk': "Tu ne peux pas venir ? Appelle avant le rendez-vous", // nieuw, nalezen
+    'c.citytalk.b': "Le conseiller (klantmanager) de la commune t’aide pour ton allocation, tes cours de langue et ta recherche de travail. La convocation dit quand et où a lieu l’entretien, et ce que tu dois apporter. Tu ne peux pas venir, par exemple parce que tu es malade ou que tu dois travailler ? Appelle avant le rendez-vous et demande un autre moment. Si tu ne viens pas sans bonne raison, la commune peut baisser ton allocation pendant un certain temps. Tu ne comprends pas la lettre ? Demande de l’aide à temps, ou demande s’il peut y avoir un interprète. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen
+    'c.citytalk.p': "Je ne peux pas venir demain. C’est possible un autre jour ?", // nieuw, nalezen
+    'c.citytalk.s': "Tu as un entretien à la mairie demain matin. Maintenant, tu dois travailler. Que fais-tu ?", // nieuw, nalezen
+    'c.citytalk.o1': "Tu appelles aujourd’hui et tu demandes un autre moment.", // nieuw, nalezen
+    'c.citytalk.o2': "Tu vas au travail et tu n’en parles pas.", // nieuw, nalezen
+    'c.citytalk.o3': "Tu attends une nouvelle lettre de la mairie.", // nieuw, nalezen
+    'c.citytalk.w': "Quand tu appelles à temps, on peut souvent déplacer le rendez-vous. Ne pas venir sans prévenir peut te coûter de l’argent.", // nieuw, nalezen
+    'c.langroute': "Ton plan de langue : demande comment combiner les cours et le travail", // nieuw, nalezen
+    'c.langroute.b': "Tu dois faire l’intégration civique (inburgering) ? Alors la commune a d’abord un entretien avec toi, et tu passes un test d’apprentissage. Ensuite, la commune fait un plan avec toi. Ce plan dit quel parcours d’apprentissage te convient, et ce que tu vas faire. Alors dis ce que tu veux et ce qui est difficile pour toi, par exemple que tu travailles la journée. Respecte les accords du plan, parce que sinon tu peux recevoir une amende. Quelque chose change ? Dis-le tout de suite à ton conseiller. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen
+    'c.langroute.p': "Je peux combiner les cours de langue avec mon travail ?", // nieuw, nalezen
+    'c.langroute.s': "Tu peux commencer un travail, mais tes cours de langue sont au même moment. Que fais-tu ?", // nieuw, nalezen
+    'c.langroute.o1': "Tu demandes d’autres heures de cours à ton conseiller.", // nieuw, nalezen
+    'c.langroute.o2': "Tu ne vas plus aux cours et tu ne dis rien.", // nieuw, nalezen
+    'c.langroute.o3': "Tu refuses le travail sans demander à personne.", // nieuw, nalezen
+    'c.langroute.w': "Le travail et les cours vont souvent ensemble, par exemple avec des cours du soir. Si tu arrêtes simplement, tu peux recevoir une amende.", // nieuw, nalezen
+    'c.towork': "Chercher du travail avec une allocation : dis ce que tu sais faire et ce que tu veux", // nieuw, nalezen
+    'c.towork.b': "Avec l’aide sociale (bijstand), en général, tu dois chercher du travail et accepter le travail que tu peux faire. Ton conseiller t’aide pour ça. Alors raconte quel travail tu faisais avant, ce que tu sais bien faire et ce que tu veux apprendre. Parfois, tu peux commencer par une place pour acquérir de l’expérience ou par un placement à l’essai. En général, tu gardes alors ton allocation et tu ne reçois pas de salaire. Demande combien de temps ça dure, ce que tu vas apprendre, et si tu as une chance d’avoir un contrat après. Demande les accords sur papier. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen
+    'c.towork.p': "Est-ce que j’ai une chance d’avoir un contrat après ?", // nieuw, nalezen
+    'c.towork.s': "Ton conseiller te propose un placement à l’essai dans une boulangerie. Que fais-tu ?", // nieuw, nalezen
+    'c.towork.o1': "Tu demandes combien de temps ça dure, et si un emploi peut suivre.", // nieuw, nalezen
+    'c.towork.o2': "Tu ne dis rien. Tu commences, et tu verras bien.", // nieuw, nalezen
+    'c.towork.o3': "Tu dis non tout de suite, parce qu’il n’y a pas de salaire.", // nieuw, nalezen
+    'c.towork.w': "Un placement à l’essai est fait pour mener à un emploi. Avec des accords clairs sur papier, tu sais à quoi t’attendre.", // nieuw, nalezen
+    'c.passon': "Quelque chose change ? Signale-le tout de suite", // nieuw, nalezen
+    'c.passon.b': "Avec l’aide sociale, tu dois signaler les changements tout de suite : un travail, des revenus, des économies, une nouvelle adresse, ou un partenaire qui vient vivre avec toi. Fais-le aussi quand personne ne le demande. Si tu ne le fais pas, tu devras peut-être rembourser de l’argent, et tu peux recevoir une amende. Tu as reçu une décision et tu n’es pas d’accord ? Alors tu peux la contester par écrit, en général dans un délai de 6 semaines. La lettre dit comment faire. Le Juridisch Loket peut t’aider gratuitement. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.", // nieuw, nalezen
+    'c.passon.p': "Je veux signaler un changement.", // nieuw, nalezen
+    'c.passon.s': "Tu as une allocation. Maintenant, tu as trouvé un travail de dix heures par semaine. Que fais-tu ?", // nieuw, nalezen
+    'c.passon.o1': "Tu le signales tout de suite à la commune.", // nieuw, nalezen
+    'c.passon.o2': "Tu attends que la commune pose la question.", // nieuw, nalezen
+    'c.passon.o3': "Tu le signales après ton premier mois de travail.", // nieuw, nalezen
+    'c.passon.w': "Comme ça, la commune peut calculer à temps le bon montant, et tu n’as pas à rembourser de l’argent plus tard.", // nieuw, nalezen
   },
 };
 
