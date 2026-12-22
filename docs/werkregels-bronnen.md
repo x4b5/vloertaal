@@ -81,8 +81,10 @@ Belastingdienst (beoordeling arbeidsrelaties, Wet DBA) · FNV Zelfstandigen.
 | 3.3 | Oproepen minstens 4 dagen ⚖️ van tevoren; cao kan verkorten tot minimaal 1 dag ⚖️; later afzeggen = loon. | BW 7:628a; ondernemersplein.overheid.nl "Regels voor oproepkrachten" |
 | 3.3 | Minimaal 3 uur ⚖️ loon per oproep bij contract < 15 uur zonder vaste tijden, nul-uren of min-max ⚖️. | BW 7:628a lid 1 |
 | 3.3 | Uitzendkracht heeft recht op hetzelfde loon als vaste mensen die hetzelfde werk doen ⚖️; een cao mag soms afwijken. (Eerder stond hier een nieuwe uitzend-cao "sinds 2026": die datum is niet gecheckt en staat niet meer in het lespad.) | WAADI art. 8; Cao voor Uitzendkrachten |
+| 3.3 | Vanaf 31 december 2026: ook de andere arbeidsvoorwaarden van een uitzendkracht minstens gelijkwaardig ⚖️. | WAADI art. 8 lid 4; Stb. 2026, 205 en 206 (nagelezen 22 dec 2026) |
 | 3.4 | Zzp'er: geen loon bij ziekte, geen WW. | UWV; Rijksoverheid (zzp) |
 | 3.4 | Bepaalt het bedrijf hoe, wanneer en waar je werkt, dan ben je vaak werknemer ⚖️. | BW 7:610; Hoge Raad Deliveroo (2023); Belastingdienst handhaving Wet DBA |
+| 3.4 | Vanaf 31 december 2026: bij een laag uurtarief kan een zzp'er zich beroepen op een arbeidsovereenkomst; het bedrijf moet het tegendeel bewijzen ⚖️. Het bedrag (38 euro; 39 euro vanaf 1 januari 2027) staat niet in de les. | BW 7:610aa; Stb. 2026, 158 en 207; Stcrt. 2026, 44362 (nagelezen 22 dec 2026) |
 | 3.4 | Stagevergoeding is (nog) geen wettelijk recht ⚖️; bbl = arbeidsovereenkomst met loon. | Rijksoverheid (Kabinet wil stagevergoeding verplichten, 3 juli 2026); Stagepact mbo; Wet educatie en beroepsonderwijs |
 
 ### Unit 4 · Loon en loonstrook
