@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Das la vuelta al edificio para buscar otra puerta.',
     'c.arrive.w': 'El portero automático está para las visitas y los trabajadores nuevos. Si dices quién eres, pueden llamar a la persona correcta.',
     'c.ask': 'Hacer preguntas es bueno',
-    'c.ask.b': 'Hacer una pregunta muestra que quieres hacer bien el trabajo. Decir que sí con la cabeza cuando no entiendes puede llevar a errores o accidentes. Volver a preguntar es totalmente normal.',
+    'c.ask.b': 'En muchos países no es educado hacerle una pregunta al jefe. Aquí es diferente: hacer una pregunta muestra que quieres hacer bien el trabajo. Decir que sí con la cabeza cuando no entiendes puede llevar a errores o accidentes. Volver a preguntar es totalmente normal.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Perdón, no lo entiendo. ¿Me lo explicas otra vez?',
     'c.ask.s': 'Tu encargado te explica una tarea muy rápido. No lo has entendido. ¿Qué haces?',
     'c.ask.o1': 'Pides que te lo expliquen otra vez.', // nagelezen (2e lezing) // nagelezen AI 22 nov

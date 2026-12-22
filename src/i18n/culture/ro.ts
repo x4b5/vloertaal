@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Ocolești clădirea ca să găsești altă ușă.',
     'c.arrive.w': 'Interfonul e pentru vizitatori și pentru angajații noi. Când spui cine ești, pot chema persoana potrivită.',
     'c.ask': 'E bine să pui întrebări',
-    'c.ask.b': 'Când pui o întrebare, arăți că vrei să faci treaba bine. Dacă dai din cap fără să înțelegi, pot apărea greșeli sau accidente. E complet normal să întrebi din nou.',
+    'c.ask.b': 'În multe țări nu e politicos să-i pui șefului o întrebare. Aici e altfel: când pui o întrebare, arăți că vrei să faci treaba bine. Dacă dai din cap fără să înțelegi, pot apărea greșeli sau accidente. E complet normal să întrebi din nou.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Scuze, nu înțeleg. Poți să-mi explici încă o dată?',
     'c.ask.s': 'Șeful tău explică o sarcină foarte repede. Nu ai înțeles. Ce faci?',
     'c.ask.o1': 'Ceri să ți se explice din nou.', // nagelezen (2e lezing) // nagelezen AI 22 nov

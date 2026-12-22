@@ -38,7 +38,7 @@ const t: CultureTranslation = {
     'c.arrive.o3': 'Başka bir kapı bulmak için binanın etrafında dolaşırsın.',
     'c.arrive.w': 'Diyafon ziyaretçiler ve yeni çalışanlar içindir. Kim olduğunu söylediğinde doğru kişiyi çağırabilirler.',
     'c.ask': 'Soru sormak iyidir',
-    'c.ask.b': 'Soru sormak, işi iyi yapmak istediğini gösterir. Anlamadığında başını sallamak hatalara veya kazalara yol açabilir. Tekrar sormak tamamen normaldir.',
+    'c.ask.b': 'Birçok ülkede patronuna soru sormak kibar sayılmaz. Burada durum farklı: soru sormak, işi iyi yapmak istediğini gösterir. Anlamadığında başını sallamak hatalara veya kazalara yol açabilir. Tekrar sormak tamamen normaldir.', // nieuw, nalezen (22 dec 2026)
     'c.ask.p': 'Pardon, anlamadım. Bir kez daha anlatır mısın?',
     'c.ask.s': 'Amirin bir işi çok hızlı anlatıyor. Anlamadın. Ne yaparsın?',
     'c.ask.o1': 'Tekrar açıklamasını istersin.', // nagelezen (2e lezing) // nagelezen AI 22 nov
