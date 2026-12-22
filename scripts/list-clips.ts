@@ -11,6 +11,7 @@ import { allRegionTips, allRegionUnits, isRegionLoaded, REGIONS, registerRegion,
 import zlPack from '../src/content/regio/zuid-limburg-pack';
 import { lessonSayings } from '../src/content/sayings';
 import { FRONT_LINES, PAST_LINES, pastId } from '../src/content/patterns';
+import { VERHAAL } from '../src/content/verhaal';
 import { TOETS_DURF } from '../src/content/toets';
 import { tokenize } from '../src/lib/answers';
 import { minTake, recordAs } from '../src/lib/sayAs';
@@ -65,6 +66,13 @@ for (const f of FRONT_LINES) add(`${f.id}.front`, f.nl);
 // "Zeg dat het klaar is" (src/content/patterns.ts PAST_LINES, 4 December 2026): a line said as done
 // ("Ik heb mijn plek opgeruimd."). Until it is recorded the phone's voice says it.
 for (const p of PAST_LINES) add(pastId(p.id), p.nl);
+// "Het verhaal" (src/content/verhaal.ts, 22 December 2026): each line only in the voice of who says
+// it (and that voice's Flemish twin); the notes and what the learner says in Bram's and Amina's, the
+// learner's two voices. A line that is a clip already plays that one; wrong options are never said.
+const STORY_VOICES: Record<string, string[]> = { bram: ['thijmen', 'philip'], henk: ['daniel', 'hans'], amina: ['ariel', 'evie'], jada: ['noa', 'sare'] };
+const LEARNER_VOICES = [...STORY_VOICES.bram, ...STORY_VOICES.amina];
+for (const a of VERHAAL)
+  for (const r of [...a.regels, { ...a.opties[a.goed], wie: 'ik' }, a.slot]) if (![...clips.values()].includes(r.nl)) add(r.id, r.nl, STORY_VOICES[r.wie] ?? LEARNER_VOICES);
 add('x.sample', VOICE_SAMPLE);
 // "Durf je dit?" at the start of the test (src/content/toets.ts TOETS_DURF, 5 November 2026): the
 // situation of each question. Until it is recorded the phone's voice says it.

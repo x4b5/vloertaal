@@ -104,6 +104,8 @@ Hulptalen in het spoor Taal:
   begeleiderskaart als plaatje (onderwerpen af, dagen geoefend in de laatste 4 weken, laatste les,
   de toets), die de leerling zelf laat zien of deelt. Er gaat niets naar een server. Een voorbeeld
   van vier weken met een groep: [`docs/weekplan.md`](docs/weekplan.md).
+- **Het verhaal**: een vervolgverhaal in tien delen, één per oefendag, na de eerste les of
+  herhaling (`src/content/verhaal.ts`, [`docs/verhaal.md`](docs/verhaal.md)).
 
 ## Toegang
 

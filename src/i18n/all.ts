@@ -26,7 +26,21 @@ import roRegio from './packs/regio-ro';
 import tiRegio from './packs/regio-ti';
 import trRegio from './packs/regio-tr';
 import ukRegio from './packs/regio-uk';
-import { getHelpLanguage, loadedSources, registerPack, registerRegionTexts } from './index';
+import arVerhaal from './packs/verhaal-ar';
+import tiVerhaal from './packs/verhaal-ti';
+import faVerhaal from './packs/verhaal-fa';
+import prsVerhaal from './packs/verhaal-prs';
+import soVerhaal from './packs/verhaal-so';
+import ukVerhaal from './packs/verhaal-uk';
+import trVerhaal from './packs/verhaal-tr';
+import plVerhaal from './packs/verhaal-pl';
+import roVerhaal from './packs/verhaal-ro';
+import bgVerhaal from './packs/verhaal-bg';
+import esVerhaal from './packs/verhaal-es';
+import ptVerhaal from './packs/verhaal-pt';
+import frVerhaal from './packs/verhaal-fr';
+import deVerhaal from './packs/verhaal-de';
+import { getHelpLanguage, loadedSources, registerPack, registerRegionTexts, registerStoryTexts } from './index';
 import type { HelpLanguage, HelpLanguageSource } from './types';
 
 /**
@@ -37,6 +51,7 @@ import type { HelpLanguage, HelpLanguageSource } from './types';
 // first: each pack is then merged once, with them (registerPack), not twice (every test file that
 // imports this file pays for it).
 for (const pack of [arRegio, tiRegio, faRegio, prsRegio, soRegio, ukRegio, trRegio, plRegio, roRegio, bgRegio, esRegio, ptRegio, frRegio, deRegio]) registerRegionTexts(pack);
+for (const pack of [arVerhaal, tiVerhaal, faVerhaal, prsVerhaal, soVerhaal, ukVerhaal, trVerhaal, plVerhaal, roVerhaal, bgVerhaal, esVerhaal, ptVerhaal, frVerhaal, deVerhaal]) registerStoryTexts(pack);
 for (const pack of [ar, ti, fa, prs, so, uk, tr, pl, ro, bg, es, pt, fr, de]) registerPack(pack);
 
 export * from './index';

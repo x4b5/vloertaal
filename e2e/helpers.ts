@@ -53,7 +53,9 @@ export async function openAsLearner(page: Page, extra: Record<string, unknown> =
     localStorage.setItem('vloertaal.access', 'full');
     localStorage.setItem('vloertaal:v1', JSON.stringify({
       onboarded: true, helpLang: 'tr', sector: 'none', country: 'nl', phoneNotice: true, colourAsked: true, completed: {},
-      toets: { v: 1, skipped: day, start: day, unitsAt: 0 }, ...x,
+      toets: { v: 1, skipped: day, start: day, unitsAt: 0 },
+      // "Het verhaal" read already; e2e/story.flow.ts starts it (story: null).
+      story: { n: 10, day }, ...x,
     }));
   }, [extra, today()] as const);
   await page.goto('/');

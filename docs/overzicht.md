@@ -8,8 +8,8 @@ Vijf lijsten, in gewone taal:
 
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
-3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 19 momenten
-4. [Alle schermen](#4-alle-schermen): 35 schermen
+3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
+4. [Alle schermen](#4-alle-schermen): 37 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 51 plekken
 
 ## 1. Wat staat aan en uit
@@ -104,8 +104,9 @@ Achter elkaar, in deze volgorde. Daarna terug naar Route.
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
 | 1 | **Certificaat behaald** | De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega". | Eén keer per onderwerp (in de voortgang). | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 2 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 3 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
+| 2 | **Het verhaal** | Alleen in Taal: na de eerste les of herhaling van de dag een nieuw deel, 10 delen in totaal. "Later": hetzelfde deel op de volgende oefendag. | Eén deel per dag (in de voortgang). | `storyDue, src/lib/verhaal.ts` |
+| 3 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
+| 4 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
 
 ### In een les of op een onderwerp
 
@@ -167,6 +168,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Certificaat** | Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder. | Certificaat behaald, of Instellingen. |
 | **Spiekkaartje** | De vijf handigste zinnen van een onderwerp. | Certificaat behaald. |
 | **Voor je collega** | Een kaart om aan een collega te laten zien. | Het eerste certificaat, of Hulp. |
+| **Het verhaal** | Een kort deel van een vervolgverhaal, met een open eind. | Na de eerste les of herhaling van de dag (alleen Taal). |
 | **Dagen op rij** | De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". | Na de eerste les van de dag. |
 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug. | Eén keer, na een les. |
 
@@ -180,6 +182,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Hoe zeg je het?** | Alle klankkaarten. | Hulp. |
 | **Eén klank** | Eén klankkaart, met de mond. | Hoe zeg je het? |
 | **Sociale kaart** | Instanties in de regio. Alleen met een regio gekozen. | Hulp. |
+| **Het verhaal: de delen** | De delen die je al las, om terug te lezen. | Hulp, na het eerste deel. |
 | **Meer Nederlands, buiten de app** | Tips om ook buiten de app Nederlands te oefenen, met links naar sites. In België ook IK DOE MEE. | Hulp. |
 
 ### Toets
