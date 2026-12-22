@@ -42,7 +42,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.bsn': [0, 5, 6, 9], // ask why they need it; never give your DigiD
   'c.housing': [2, 10, 11, 13], // proof of payment; job ends: advice first (Juridisch Loket)
   'c.jobends': [0, 2, 3, 4], // final pay; agency insurance stops, arrange your own; the rental contract has its own rules (the chat asks about its notice period)
-  'c.agency': [0, 2, 4], // the agency is your employer; the same pay as the company's workers; keep your own list of hours
+  'c.agency': [0, 2, 5], // the agency is your employer; the same pay as the company's workers; keep your own list of hours
   'c.payslip': [0, 1, 3], // check the hours, write down the hours you work
   'c.phone': [0, 3, 4], // urgent call: tell your supervisor first
   'c.smoking': [0, 2, 3], // only outside, in your break

@@ -642,7 +642,7 @@ werkt. Dat geldt bij een klein contract zonder vaste werktijden ⚖️.
 
 **Antwoord: waar.**
 **Waarom:** Dat klopt. Doe je hetzelfde werk als vaste collega's? Dan krijg je hetzelfde loon ⚖️. Zo
-staat het in de wet. Weet je het niet zeker? Vraag het na bij het bureau.
+staat het in de wet. Ook je andere afspraken moeten minstens gelijkwaardig zijn ⚖️. Weet je het niet zeker? Vraag het na bij het bureau.
 
 *Redactie: vanaf 1 januari 2028 verdwijnt het nulurencontract voor de meeste mensen (Wet meer
 zekerheid flexwerkers). Vanaf 2028 mogen bedrijven alleen werken met toegelaten uitzendbureaus
@@ -691,7 +691,10 @@ regelt zelf je belasting, je verzekering en je pensioen. Meer per uur is dus nie
 **Goed antwoord: A.**
 **Waarom:** Bepaalt het bedrijf hoe, wanneer en waar je werkt? Dan ben je vaak gewoon werknemer ⚖️.
 Dan heb je recht op loon bij ziekte en op WW. Iemand die zzp'er heet, maar werknemer is, heet
-schijnzelfstandig.
+schijnzelfstandig. Wat een laag uurtarief is, verandert elk jaar. Vraag het aan het Juridisch Loket.
+
+*Op de regelkaart, sinds 31 december 2026: "Heb je een laag uurtarief? Dan kun je zeggen dat je werknemer
+bent. Het bedrijf moet dan bewijzen dat het niet zo is." ⚖️*
 
 **Vraag 3 · Waar of niet waar?** "Op een stage krijg je altijd het minimumloon."
 
