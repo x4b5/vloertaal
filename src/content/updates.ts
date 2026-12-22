@@ -639,13 +639,24 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     law: 'Wet meer zekerheid flexwerkers',
     country: 'nl',
     dates: [
-      { date: '2026-12-31', what: 'Gelijkwaardige beloning voor uitzendkrachten (WAADI): gelijkwaardige arbeidsvoorwaarden als de vaste mensen, niet alleen hetzelfde loon. Datum: 31 december 2026, volgens rijksoverheid.nl (nieuws 8 juli 2026, "Meer zekerheid voor mensen met een flexcontract"); de andere wijzigingen van de Waadi gaan in op 1 januari 2027 (Stb. 2026, 206). Gezocht 22 dec 2026, via een zoekmachine: de pagina\'s zelf niet geopend. De uitzend-cao geeft het volgens bronnen al sinds 2026. De zinnen "hetzelfde loon" (c.agency, r.l.contract.3.tf2) kunnen blijven, maar zijn dan niet meer volledig: vul ze aan na een blik in het Staatsblad.' },
-      { date: '2028-01-01', what: 'Geen nulurencontract en min-max meer, maar een bandbreedtecontract (vaste minimum- en maximumuren). Ketenregeling: langere tussenpoos. Uitzendwerk: kortere fase A.' },
+      { date: '2026-12-31', what: 'Uitzendkrachten krijgen in de wet recht op minstens gelijkwaardige arbeidsvoorwaarden als de vaste mensen, dus ook verlof en toeslagen, niet alleen hetzelfde loon (Waadi art. 8; nagelezen in Stb. 2026, 205 en 206 op 22 dec 2026). De uitzend-cao geeft het al sinds 1 januari 2026 (abu.nl). De zinnen "hetzelfde loon" (c.agency, r.l.contract.3.tf2) kloppen, maar zijn dan niet meer volledig: vul ze aan.' },
+      { date: '2028-01-01', what: 'Geen nulurencontract en min-max meer, maar een bandbreedtecontract (vaste minimum- en maximumuren). Ketenregeling: langere tussenpoos. Uitzendwerk: kortere fasen (abu.nl: fase B van 3 naar 2 jaar).' },
     ],
     change: 'Taal: de tips over proeftijd en oproepwerk (c.contract), uitzendwerk (c.agency), ziek zijn als uitzendkracht (c.illness), de fasen (c.phases) en loon en inhoudingen (c.deductions, unit Werken via een uitzendbureau) herschrijven, met hun situaties en de vertalingen; de ⚖️-comments met "flexwerkers" daarboven bijwerken. Werkregels (contract.ts): de ketenregeling (r.l.contract.2) en oproepwerk en uitzendloon (r.l.contract.3); de comments "Redactie" daar weghalen. Daarna een update met een melding (loon en rechten, NL, beide sporen).',
     ids: ['c.contract', 'c.agency', 'c.illness', 'c.phases', 'c.deductions', 'r.l.contract.2', 'r.l.contract.3'],
     files: ['src/content/work.ts', 'src/content/workTips.ts', 'src/content/regels/units/contract.ts'],
-    source: 'Stb. 2026, 205; inwerkingtredingsbesluit Stb. 2026, 206 (docs/werkregels-bronnen.md). De datums komen uit secundaire bronnen: check het Staatsblad.',
+    source: 'Stb. 2026, 205; inwerkingtredingsbesluit Stb. 2026, 206 (docs/werkregels-bronnen.md). De datums zijn nagelezen in het Staatsblad op 22 dec 2026.',
+  },
+  {
+    law: 'Rechtsvermoeden van een arbeidsovereenkomst (zzp onder een uurtarief)',
+    country: 'nl',
+    dates: [
+      { date: '2026-12-31', what: 'Werk je als zzp\'er voor een bedrijf en krijg je hooguit 38 euro per uur (39 euro vanaf 1 januari 2027)? Dan gaat de wet ervan uit dat je werknemer bent, als jij je daarop beroept. Het bedrijf moet dan bewijzen dat het anders is. Geldt ook voor werk dat al loopt (nbbu.nl), niet voor werk voor een particulier. De Belastingdienst controleert hier niet op.' },
+    ],
+    change: 'Werkregels: de les over zzp (r.l.contract.4), vooral de regelkaart en de vraag over Jayden (r.l.contract.4.wd1). Taal: de tip over bezorgen (c.road). Noem het bedrag liever niet: het gaat elk jaar omhoog. Daarna een update met een melding (rechten, NL).',
+    ids: ['r.l.contract.4', 'r.l.contract.4.wd1'],
+    files: ['src/content/regels/units/contract.ts', 'src/content/workTips.ts'],
+    source: 'Stb. 2026, 158 (de wet, BW 7:610aa); inwerkingtredingsbesluit Stb. 2026, 207; Stcrt. 2026, 44362 (het bedrag). Nagelezen op 22 dec 2026.',
   },
   {
     // ⚖️ check: Wtta gaat in op 1-1-2027; aanvragen bij de NAU tot 1-7-2027; vanaf 1-1-2028 handhaaft de Arbeidsinspectie en krijgen uitleners zonder toelating en hun inleners een boete (rijksoverheid.nl "aanpak misstanden bij uitzendbureaus en andere uitleners"; kvk.nl "Wtta: strengere regels voor uitzendbureaus"; Eerste Kamer akkoord in nov 2025 (salarisvanmorgen.nl); gezocht 31 okt 2026)
@@ -653,7 +664,7 @@ export const UPCOMING_LAW: UpcomingLaw[] = [
     country: 'nl',
     dates: [
       { date: '2027-07-01', what: 'De Wtta ging in op 1 januari 2027 (al in de app: c.agency en r.l.contract.3.tf3, 19 dec 2026). Aanvragen bij de Normeringsautoriteit Uitleenmarkt (NAU) van 1 mei tot en met 30 juni 2027. Vanaf 1 juli 2027 is er een openbaar register: dan kan een leerling een bureau opzoeken.' },
-      { date: '2028-01-01', what: 'Gepland: de Arbeidsinspectie handhaaft. Een bureau zonder toelating krijgt een boete, en het bedrijf dat mensen van zo\'n bureau laat werken (de inlener) ook: in principe 10.000 euro per persoon (rijksoverheid.nl, nieuws 16 dec 2026; gezocht 22 dec 2026, de pagina zelf niet geopend).' },
+      { date: '2028-01-01', what: 'Gepland: de Arbeidsinspectie handhaaft. Een bureau zonder toelating krijgt een boete, en het bedrijf dat mensen van zo\'n bureau laat werken (de inlener) ook: in principe 10.000 euro per persoon (rijksoverheid.nl, nieuws 16 dec 2026).' },
     ],
     change: 'Op 1 juli 2027: de tip over uitzendwerk (c.agency, met de vertalingen en de NL-tekst in src/i18n/coach/work1.ts) en Werkregels r.l.contract.3.tf3 vertellen hoe je een bureau checkt in het register van de NAU (de link pas als het register er is). Op 1 januari 2028: "Vanaf 2028 mag een bedrijf alleen werken met een bureau dat die toelating heeft" wordt "Een bedrijf mag alleen werken met …". Daarna een update.',
     ids: ['c.agency', 'r.l.contract.3'],
