@@ -1,3 +1,4 @@
+import type { UiCode } from '../src/i18n/types';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeAll, describe, expect, it } from 'vitest';
@@ -114,7 +115,7 @@ describe('the texts of "Oefen samen"', () => {
 
 describe('the screens draw, with at most 3 things to tap', () => {
   const dialogues = samenDialogues(findLesson('l.firstday.mix', 'taal')!.lesson);
-  const draw = (code: string | null, start: SamenStep, gender?: 'f' | 'm' | 'x') =>
+  const draw = (code: UiCode | null, start: SamenStep, gender?: 'f' | 'm' | 'x') =>
     renderToStaticMarkup(createElement(Samen, { dialogues, lang: code ? getHelpLanguage(code, gender) : undefined, onBack: () => {}, onDone: () => {}, start }));
   const buttons = (html: string) => (html.match(/<button[^>]*>/g) ?? []).filter((b) => !b.includes('chrome-back'));
 

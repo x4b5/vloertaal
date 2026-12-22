@@ -22,7 +22,7 @@ describe('"Zet het vooraan": the front words already placed', () => {
       const src = frontSource(l);
       if (!src) continue;
       const ex = frontExercise(src, l, createRng(1));
-      if (!ex?.front) continue;
+      if (ex.kind !== 'build' || !ex.front) continue;
       some++;
       const html = renderToStaticMarkup(createElement(BuildExercise as never, { ex, locked: false, onAnswer: () => {} } as never));
       const line = answerLine(html);
@@ -40,7 +40,7 @@ describe('a placed word says itself on a tap (the owner, 20 December 2026)', () 
       const src = frontSource(l);
       if (!src) continue;
       const ex = frontExercise(src, l, createRng(1));
-      if (!ex?.front) continue;
+      if (ex.kind !== 'build' || !ex.front) continue;
       some++;
       const line = answerLine(renderToStaticMarkup(createElement(BuildExercise as never, { ex, locked: false, onAnswer: () => {} } as never)));
       const buttons = [...line.matchAll(/<button type="button" lang="nl" class="tile tile-placed tile-hear[^"]*"[^>]*>([^<]+)</g)].map((m) => m[1].replace(/­/g, ''));

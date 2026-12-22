@@ -3616,8 +3616,8 @@ const vijfUnitsTips = [
   // ABUSE_LINE where the agency itself may be the problem (deductions, housing). More in
   // docs/juridische-check.md ("Werken via een uitzendbureau").
   // ⚖️ check (23 November 2026): the Wet meer zekerheid flexwerkers (Stb. 2026, 205) changes agency
-  // work: equal terms for agency workers (WAADI) from 1 January 2027, a shorter phase A from 1 January
-  // 2028 (secondary sources; check the Staatsblad). The tips of this unit name no date and no number of
+  // work: equal terms for agency workers (WAADI) from 31 December 2026, shorter phases from 1 January
+  // 2028 (Stb. 2026, 206, read on 22 December 2026). The tips of this unit name no date and no number of
   // weeks; rewrite 'c.phases' and 'c.deductions' before those dates (src/content/updates.ts UPCOMING_LAW).
   // ⚖️ check: The agency is your employer, not the hirer ⚖️ (BW 7:690: de uitzendovereenkomst; the same as c.agency).
   // ⚖️ check: The hirer must keep your work safe, just like for its own workers ⚖️ (Arbowet art. 1 lid 1

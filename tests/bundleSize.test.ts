@@ -44,6 +44,11 @@ describe('the size check after the build', () => {
       writeFileSync(join(dist, 'assets/vendor-VVVV1111.js'), 'export const a=1;');
       writeFileSync(join(dist, 'assets/index-CCCC1111.css'), 'body{}');
       writeFileSync(join(dist, 'assets/Settings-SSSS1111.js'), 'x'.repeat(5000));
+      // Behind the start: the pictures and one help language, not its sector files.
+      writeFileSync(join(dist, 'assets/words-PPPP1111.js'), 'export default "pictures"');
+      writeFileSync(join(dist, 'assets/pl-LLLL1111.js'), 'export default "pl"');
+      writeFileSync(join(dist, 'assets/ar-LLLL1111.js'), `export default "${Array.from({ length: 200 }, (_, i) => i).join()}"`);
+      writeFileSync(join(dist, 'assets/ar-care-LLLL1111.js'), 'export default "sector"');
       writeFileSync(join(dist, 'audio-el/a.mp3'), Buffer.alloc(100_000));
       const r = measure(dist);
       expect(r.entry).toBe('assets/index-AAAA1111.js');
@@ -51,6 +56,10 @@ describe('the size check after the build', () => {
       expect(r.sizes.start).toBeGreaterThan(r.sizes['start file']);
       expect(r.sizes.dist).toBeGreaterThan(r.sizes.start);
       expect(r.sizes.dist).toBeLessThan(100_000);
+      const home = Object.fromEntries(r.home as [string, number][]);
+      expect(home.words).toBeGreaterThan(0);
+      expect(home['help language']).toBeGreaterThan(home.words);
+      expect(r.sizes['first home']).toBe(r.sizes.start + home.words + home['help language']);
       expect(r.audio).toBe(100_000);
     } finally {
       rmSync(dist, { recursive: true, force: true });
@@ -58,7 +67,7 @@ describe('the size check after the build', () => {
   });
 
   it('has a limit for each part, and CI runs it after the build', () => {
-    expect(Object.keys(LIMITS).sort()).toEqual(['dist', 'start', 'start file', 'tip pages']);
+    expect(Object.keys(LIMITS).sort()).toEqual(['dist', 'first home', 'start', 'start file', 'tip pages']);
     const ci = readFileSync('.github/workflows/deploy.yml', 'utf8');
     expect(ci.indexOf('npm run size')).toBeGreaterThan(ci.indexOf('npm run build'));
     expect(JSON.parse(readFileSync('package.json', 'utf8')).scripts.size).toBe('node scripts/bundle-size.mjs');

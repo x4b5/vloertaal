@@ -5,7 +5,7 @@ import { relatedUnits } from '../src/content/review';
 import { themeOf, THEME_UNITS } from '../src/content/themes';
 import { unitIcons } from '../src/content/unitIcons';
 import { earnCertificates, earnedCertificates, unitDone } from '../src/lib/certificate';
-import { emptyProgress } from '../src/lib/progress';
+import { emptyProgress, type Progress } from '../src/lib/progress';
 import { blockDoneCount, currentBlock, homeSuggestions, routeNextLesson, routeOrder } from '../src/lib/route';
 import { TOPIC_PAGES } from '../src/lib/topicPages';
 
@@ -90,7 +90,7 @@ describe('a learner who was busy in "Verlof en ziekte"', () => {
   it('keeps the certificate of "Verlof en ziekte" (now Verlof); Ziekte waits for its new lesson', () => {
     const now = new Date('2026-11-05T10:00:00');
     const old = doneLessons('l.leave', 'l.illness', 'l.kids', 'l.leave.mix');
-    const p = earnCertificates({ ...emptyProgress, completed: old, certs: { 'u.leave': '2026-11-01' } }, now);
+    const p: Progress = earnCertificates({ ...emptyProgress, completed: old, certs: { 'u.leave': '2026-11-01' } }, now);
     expect(p.certs).toEqual({ 'u.leave': '2026-11-01' });
     const earned = earnedCertificates(p, now).map((e) => e.unit.id);
     expect(earned).toContain('u.leave');

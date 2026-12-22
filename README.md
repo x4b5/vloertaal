@@ -24,6 +24,7 @@ Hulptalen in het spoor Taal:
 | Hulptaal | Voor wie |
 |---|---|
 | العربية Arabisch (Modern Standaard) | Syrië, Irak, Marokko: MSA zodat iedereen het begrijpt |
+| Soomaali Somalisch | Somalië |
 | ትግርኛ Tigrinya | Eritrea: vrijwel geen lesmateriaal beschikbaar |
 | فارسی Perzisch | Iran |
 | دری Dari | Afghanistan: eigen variant, niet Iraans Perzisch |
@@ -36,9 +37,11 @@ Hulptalen in het spoor Taal:
 ## Wat zit erin
 
 **Spoor Taal**
-- **40 onderwerpen, 144 lessen** (104 lessen en 40 herhalingen; 624 woorden, 312 zinnen, 104 gesprekjes), in **8 thema's**:
+- **91 onderwerpen, 478 lessen** (387 lessen en 91 herhalingen; 2306 woorden, 1161 zinnen, 387 gesprekjes; geteld op 22 december 2026), in **8 thema's**:
   Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland en
-  Jouw sector (Logistiek, Bouw, Productie, Zorg, Horeca, Schoonmaak, Tuinbouw, Techniek, Garage).
+  Jouw sector (Logistiek, Bouw, Productie, Zorg, Horeca, Schoonmaak, Tuinbouw, Techniek, Garage,
+  Winkel, Groen, Facilitair, Beveiliging, Voedingsindustrie, Afval en recycling, Kinderopvang,
+  Dieren, Hotel en recreatie).
 - Ook: **Klanken** (woordparen als man/maan, pak/bak), **Uitdrukkingen en gezegden** (daarna komt
   in latere lessen een passende uitdrukking terug), **In de winkel**, **Rekenen** (ook getallen: 13 of 30, 47 of 74) en **Slimme apps en AI**
   (AI als hulp, wat je niet deelt, nep of echt, en als een app beslist), en **Getallen en gegevens**
@@ -51,11 +54,11 @@ Hulptalen in het spoor Taal:
 - **Oefeningen**: nieuw woord met plaatje en uitspraak, betekenis kiezen, Nederlands woord kiezen,
   luisteren, paren verbinden, zin bouwen (later op het gehoor), typen, gesprekken en spreken
   (opnemen en vergelijken). Latere onderwerpen worden stap voor stap moeilijker.
-- **Werkvloer-tips** (99): hoe het hier gaat op het werk, en je rechten, met een verwijzing naar
+- **Werkvloer-tips** (375): hoe het hier gaat op het werk, en je rechten, met een verwijzing naar
   vakbond, Juridisch Loket of FairWork bij uitbuiting.
 
 **Spoor Werkregels** (bèta, alleen Nederlands)
-- **28 onderwerpen, 89 lessen**: korte verhalen, regelkaarten, waar-of-niet-waar, "wat doe je?",
+- **36 onderwerpen, 106 lessen** (18 daarvan per sector): korte verhalen, regelkaarten, waar-of-niet-waar, "wat doe je?",
   een getekende loonstrook, rekenen met kaartjes. Per les een "Onthoud"-zin.
 - Hulp-pagina "Wie bel je?" met de juiste instanties.
 

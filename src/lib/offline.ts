@@ -491,10 +491,10 @@ let everyLanguage: Promise<void> | null = null;
 
 /**
  * "Keep lessons on this phone", turned on by the learner (offlineChosen), also keeps all the help
- * languages' files (about 40 kB zipped each), so the help language can be switched without
+ * languages' files (150 to 250 kB zipped each, about 4 MB for all, measured 22 December 2026), so the help language can be switched without
  * internet too. Loads the ones not here yet (once; again after a failure).
  */
-/** The files kept for switching without internet: the nine help languages, plus the Dutch work-rules track while it is offered. */
+/** The files kept for switching without internet: the fourteen help languages, plus the Dutch work-rules track while it is offered. */
 const keptCodes = (): readonly UiCode[] => (rulesTrackOn() ? [...LANG_CODES, 'nl'] : LANG_CODES);
 
 /** A help language's files are here: its pack with every sector file of its work translations (src/i18n/workSectors.ts),

@@ -121,7 +121,7 @@ describe('the lines a lesson plays (fetched ahead)', () => {
       if (ex.kind === 'intro' || ex.kind === 'listen' || ex.kind === 'type') expect(has(ex.word.nl), ex.word.id).toBe(true);
       if (ex.kind === 'meaning') expect(has(ex.word.nl, voiceFor(wordCast(ex.word.id, 'meaning'))), ex.word.id).toBe(true);
       if (ex.kind === 'build') expect(has(ex.sentence.nl, voiceFor(sentenceCast(ex.sentence))), ex.sentence.id).toBe(true);
-      if (ex.kind === 'chat') expect(has(ex.dialogue.prompt.nl) || all.some((l) => l.text === ex.dialogue.prompt.nl.trim()), ex.dialogue.id).toBe(true);
+      if (ex.kind === 'chat') expect(has(ex.dialogue.prompt.nl) || all.some((l) => l.text === ex.dialogue.prompt.nl.trim()), ex.dialogue.prompt.nl).toBe(true);
     }
     // Once each, and the first exercise's line first.
     expect(new Set(all.map((l) => `${l.voice}|${l.text}`)).size).toBe(all.length);

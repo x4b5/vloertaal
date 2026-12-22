@@ -149,7 +149,7 @@ describe('in Settings (Lessen, under Tempo)', () => {
     expect(html).toMatch(/<label class="wt-slider" dir="ltr">/);
     expect(html).toMatch(/type="range" min="0" max="4" step="1"[^>]*value="1"/);
     expect(html).toContain('Meer tijd');
-    expect(html).toContain(pl.ui.wordTimeMore!);
+    expect(html).toContain(pl!.ui.wordTimeMore!);
     expect(html.match(/class="wt-seg /g)).toHaveLength(4);
     for (const key of ['wordTimeSee', 'wordTimeHear', 'wordTimeSay', 'wordTimeHearAgain'] as const) expect(html).toContain(uiNl[key] as string);
     // "Probeer het": one button; the example card only after a tap.

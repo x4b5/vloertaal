@@ -75,7 +75,7 @@ describe('the coach card in Belgium', () => {
     inBelgium();
     const society = courseUnits('taal').find((u) => u.id === 'be.u.society')!;
     expect(society.titleNl).toBe('Meedoen in België');
-    const p: Progress = society.lessons.reduce((q, l, i) => completeLesson(q, l.id, 1, false, new Date(2026, 9, 20 + i, 12)), { ...emptyProgress, onboarded: true });
+    const p: Progress = society.lessons.reduce<Progress>((q, l, i) => completeLesson(q, l.id, 1, false, new Date(2026, 9, 20 + i, 12)), { ...emptyProgress, onboarded: true });
     const d = kaartData(p, '', new Date(2026, 9, 30, 12));
     expect(d.lastUnits).toEqual(['Meedoen in België']);
     expect(d.lastLesson?.text).toMatch(/^Meedoen in België/);

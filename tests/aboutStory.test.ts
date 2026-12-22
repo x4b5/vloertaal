@@ -1,3 +1,4 @@
+import type { UiCode } from '../src/i18n/types';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { beforeAll, describe, expect, it } from 'vitest';
@@ -17,7 +18,7 @@ import { langPage, SECTIONS } from '../src/lib/langPages';
 beforeAll(() => registerPack(nlPack));
 
 const textOf = (html: string) => html.replace(/<[^>]+>/g, '').replace(/&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
-const about = (code?: string, dutch = false) => renderToStaticMarkup(createElement(About, { lang: code ? getHelpLanguage(code, 'f') : undefined, dutch }));
+const about = (code?: UiCode, dutch = false) => renderToStaticMarkup(createElement(About, { lang: code ? getHelpLanguage(code, 'f') : undefined, dutch }));
 
 describe('the owner’s story', () => {
   const story = aboutSection('a.story');
@@ -87,10 +88,10 @@ describe('the owner’s story', () => {
 
   it('is on the language pages and the professionals page, signed and dated', () => {
     const pl = langPage('pl');
-    expect(pl).toContain(getHelpLanguage('pl', 'f').gloss['a.story.b'] as string);
+    expect(pl).toContain(getHelpLanguage('pl', 'f')!.gloss['a.story.b'] as string);
     expect(pl).toContain(`<time datetime="${STORY_DATE}">${updateDate(STORY_DATE, 'pl')}</time>`);
     expect(pl.indexOf('a.story') === -1).toBe(true);
-    expect(pl.indexOf(getHelpLanguage('pl', 'f').gloss['a.story.b'] as string)).toBeLessThan(pl.indexOf(getHelpLanguage('pl', 'f').gloss['a.beta.b'] as string));
+    expect(pl.indexOf(getHelpLanguage('pl', 'f')!.gloss['a.story.b'] as string)).toBeLessThan(pl.indexOf(getHelpLanguage('pl', 'f')!.gloss['a.beta.b'] as string));
     expect(langPage('en')).toContain('31 October 2026');
     const p = proSections.find((s) => s.id === 'p.story')!;
     expect(p.body).toEqual([PRO_STORY, PRO_COSTS, 'Xavier · 31 oktober 2026']);

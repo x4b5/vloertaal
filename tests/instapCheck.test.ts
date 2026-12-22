@@ -62,7 +62,7 @@ describe('instap op niveau: the check', () => {
       const words = ex.flatMap((e) => ('word' in e ? [e.word.nl] : []));
       expect(new Set(words).size).toBe(3);
       // The right answer is always one of the options.
-      for (const e of ex) if ('options' in e && 'word' in e) expect(e.options.some((o) => o.id === e.word.id)).toBe(true);
+      for (const e of ex) if ('options' in e && 'word' in e) expect(e.options!.some((o) => o.id === e.word.id)).toBe(true);
     }
   });
 

@@ -194,7 +194,7 @@ describe('the screens show the themes as plain headers (never a button)', () => 
   });
 
   it('"Jouw sector" without a sector: only the sector topics the learner started count', () => {
-    const none = (completed: Record<string, unknown>) => {
+    const none = (completed: Progress['completed']) => {
       const m = html(createElement(AllTopics, { progress: progress({ completed }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
       return m.match(/<li class="theme-head[^"]*" data-theme="theme.sector"[\s\S]*?<\/li>/)![0];
     };

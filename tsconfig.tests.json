@@ -1,0 +1,11 @@
+{
+  // The type check of what tsconfig.json (the app, src) leaves out: tests, scripts and the build's
+  // own settings. `npm run typecheck` runs both, and so does .github/workflows/deploy.yml.
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "types": ["vite/client", "node"],
+    "noUnusedLocals": false,
+    "noUnusedParameters": false
+  },
+  "include": ["src", "tests", "scripts/**/*.ts", "e2e", "*.ts"]
+}

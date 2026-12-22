@@ -13,7 +13,7 @@ const day = (d: number) => new Date(2026, 11, d, 12);
 
 describe('the test after today\'s review', () => {
   it('on day 2, after lesson 1, the start test is due; "Later" puts it off', () => {
-    const p = completeLesson({ ...emptyProgress, track: 'taal' }, 'l.greet', 1, false, day(1));
+    const p = completeLesson(emptyProgress, 'l.greet', 1, false, day(1));
     expect(toetsOffer(p, day(2))).toBe('instap');
     expect(toetsOffer(toetsLater(p, 'instap', day(2)), day(2))).toBeNull();
   });

@@ -94,7 +94,7 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
   });
 
   it('a recording: the button, also without any voice on the phone, and it plays the file', () => {
-    const text = ti().ui.routeTitle;
+    const text = ti().ui.routeTitle!;
     helpAudio.setHelpIndex({ langs: { ti: { routeTitle: text } } });
     expect(render(text, ti())).toContain('data-source="clip"');
     audio.speakHelp(text, 'ti');
@@ -107,7 +107,7 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
 
   it('the recording wins over the phone\'s voice', () => {
     synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }];
-    const text = ar().ui.langGuessYes;
+    const text = ar().ui.langGuessYes!;
     helpAudio.setHelpIndex({ langs: { ar: { langGuessYes: text } } });
     expect(render(text, ar())).toContain('data-source="clip"');
     audio.speakHelp(text, 'ar');
@@ -117,7 +117,7 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
 
   it('a recording that does not play: the phone\'s voice says it, when there is one', async () => {
     synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }];
-    const text = ar().ui.langGuessYes;
+    const text = ar().ui.langGuessYes!;
     helpAudio.setHelpIndex({ langs: { ar: { langGuessYes: text } } });
     failNext = true;
     audio.speakHelp(text, 'ar');
@@ -132,7 +132,7 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
   });
 
   it('never on the work-rules track (Dutch has its own speaker), and never without a text', () => {
-    helpAudio.setHelpIndex({ langs: { ar: { routeTitle: ar().ui.routeTitle } } });
+    helpAudio.setHelpIndex({ langs: { ar: { routeTitle: ar().ui.routeTitle! } } });
     expect(render(undefined, ar())).toBe('');
   });
 });

@@ -292,7 +292,7 @@ describe('the bridge to Werkregels (src/lib/bridge.ts)', () => {
   it('its texts are in all 13 help languages (and Dutch and English)', () => {
     for (const code of LANG_CODES) {
       const lang = getHelpLanguage(code);
-      for (const key of ['bridgeTitle', 'bridgeText', 'bridgeGo', 'buildFront'] as const) expect(lang.ui[key], `${code} ${key}`).toBeTruthy();
+      for (const key of ['bridgeTitle', 'bridgeText', 'bridgeGo', 'buildFront'] as const) expect(lang!.ui[key], `${code} ${key}`).toBeTruthy();
     }
   });
 });

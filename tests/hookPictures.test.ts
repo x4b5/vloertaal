@@ -116,7 +116,7 @@ describe('memory pictures', () => {
       for (const seed of [1, 2, 3, 7, 42]) {
         for (const ex of buildLesson(lesson, { review: false, seed })) {
           if (ex.kind === 'dutch' && !ex.textOnly) for (const o of ex.options) expect(HOOKS, `${id} ${seed}`).not.toContain(o.id);
-          if (ex.kind === 'match' && 'pictures' in ex && ex.pictures) for (const p of ex.pairs ?? []) expect(HOOKS).not.toContain(p.id);
+          if (ex.kind === 'match' && 'pictures' in ex && ex.pictures) for (const p of ex.words) expect(HOOKS).not.toContain(p.id);
         }
       }
     }

@@ -104,7 +104,7 @@ describe('content and translations', () => {
 
   for (const lang of helpLanguageSources) {
     it(`${lang.code} translates every UI string and every lesson item`, () => {
-      const missingUi = Object.keys(uiEn).filter((k) => !filled(lang.ui[k as keyof typeof uiEn]));
+      const missingUi = Object.keys(uiEn).filter((k) => !filled(lang.ui[k as keyof typeof uiEn] as LangText | undefined));
       // The lessons whose translations follow in a later round (src/content/translationPending.ts).
       const missingGloss = contentIds.filter((id) => !filled(lang.gloss[id]) && !translationPending(id));
       expect(missingUi).toEqual([]);

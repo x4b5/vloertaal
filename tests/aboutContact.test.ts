@@ -1,3 +1,4 @@
+import type { UiCode } from '../src/i18n/types';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -5,7 +6,7 @@ import { aboutSections, CONTACT_EMAIL } from '../src/content/about';
 import { About } from '../src/components/Screens';
 import { getHelpLanguage } from '../src/i18n/all';
 
-const HELP = ['ar', 'ti', 'fa', 'prs', 'uk', 'tr', 'pl', 'ro', 'bg'];
+const HELP: UiCode[] = ['ar', 'ti', 'fa', 'prs', 'uk', 'tr', 'pl', 'ro', 'bg', 'es', 'pt', 'fr', 'de', 'so'];
 const LINK = `<a href="mailto:${CONTACT_EMAIL}" dir="ltr" lang="en"`;
 const links = (html: string) => html.match(/<a href="mailto:/g) ?? [];
 

@@ -1,3 +1,4 @@
+import type { UiCode } from '../src/i18n/types';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -40,9 +41,9 @@ describe('About in Dutch (the "NL" toggle)', () => {
     expect(d.body).toMatch(/general information, not legal advice/);
     expect(d.body).toMatch(/December 2026/);
     expect(d.nl.body).toMatch(/december 2026/);
-    for (const code of ['ar', 'ti', 'fa', 'prs', 'uk', 'tr', 'pl', 'ro', 'bg']) {
+    for (const code of ['ar', 'ti', 'fa', 'prs', 'uk', 'tr', 'pl', 'ro', 'bg', 'es', 'pt', 'fr', 'de', 'so'] as UiCode[]) {
       for (const g of ['m', 'f'] as const) {
-        const body = getHelpLanguage(code, g).gloss['a.disclaimer.b'];
+        const body = getHelpLanguage(code, g)!.gloss['a.disclaimer.b'];
         const text = typeof body === 'string' ? body : body?.[g];
         expect(text, `${code} ${g}`).toContain('Juridisch Loket');
         expect(text, `${code} ${g}`).toMatch(/2026|۲۰۲۶/);
