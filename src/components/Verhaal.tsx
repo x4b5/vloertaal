@@ -62,7 +62,9 @@ export function StoryScreen({ n, again = false, lang, onSeen, onLater, onDone, o
   const line = page === 'cover' ? undefined : page === 'end' ? part.slot : part.regels[page];
   const asking = page === last;
 
-  useEffect(() => stopSpeech, []);
+  useEffect(() => {
+    return stopSpeech;
+  }, []);
   // A new page: it is said by itself (not in "Without sound"), and the focus goes to it.
   useEffect(() => {
     if (line && !answer) autoSpeak(line.nl, false, 'nl', voiceOf(line.wie, lang));

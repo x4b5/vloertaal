@@ -15,6 +15,7 @@ import { KUN_TAAL } from '../../src/content/kunJeNu';
 import { lessonSayings } from '../../src/content/sayings';
 import { PAST_LINES, pastId } from '../../src/content/patterns';
 import { beTaalFiles, beTaalTips, BE_CLOSING_IDS } from '../../src/content/taalBe';
+import { VERHAAL, VERHAAL_UI } from '../../src/content/verhaal';
 import { allRegionTips, allRegionUnits, SOCIAL_CATEGORIES, categoryGlossId, registerRegion } from '../../src/content/regio';
 import zlPack from '../../src/content/regio/zuid-limburg-pack';
 import { uiEn } from '../../src/i18n/types';
@@ -138,6 +139,15 @@ export function idIndex(): Map<string, IdInfo> {
     const nl = klankNl.gloss[klankHowId(k.id)];
     add(klankHowId(k.id), { nl: typeof nl === 'string' ? nl : '', en: k.how, waar: `Hoe zeg je het? › ${k.also ? `${k.letters} / ${k.also}` : k.letters} › uitleg`, rank: 1 });
   }
+
+  // "Het verhaal" (src/content/verhaal.ts): the lines in the order of the story, and its screens' few texts.
+  for (const a of VERHAAL) {
+    const where = (what: string) => `Het verhaal › deel ${a.n}, ${a.titel.nl} › ${what}`;
+    add(a.titel.id, { nl: a.titel.nl, en: a.titel.en, waar: where('titel'), rank: 1 });
+    for (const r of [...a.regels, a.slot]) add(r.id, { nl: r.nl, en: r.en, waar: where(r.wie === 'briefje' ? 'het briefje' : `${r.wie[0].toUpperCase()}${r.wie.slice(1)} zegt`), rank: 1 });
+    a.opties.forEach((o, i) => add(o.id, { nl: o.nl, en: o.en, waar: where(`keuze ${i + 1}${i === a.goed ? ' (de goede)' : ''}`), rank: 1 }));
+  }
+  for (const t of Object.values(VERHAAL_UI)) add(t.id, { nl: t.nl, en: t.en, waar: 'Het verhaal › scherm', rank: 1 });
 
   // Screen texts.
   for (const [key, en] of Object.entries(uiEn)) {
