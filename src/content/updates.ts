@@ -19,6 +19,9 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-22',
     items: [
+      '"Herhaal vandaag" begint nu kort: eerst alleen je woorden, ongeveer 2 minuten. Daarna kies je: doorgaan met zinnen en gesprekjes, of klaar voor vandaag. Stop je dan, dan telt je dag gewoon mee.',
+      'De lessen zien er vrolijker uit. Elk thema heeft een eigen plek als achtergrond, zoals een bouwplaats, een straat met kantoren of huizen aan de gracht. En de lessen die nog komen, zie je nu in kleur.',
+      'Vloertaal vraagt vanaf je derde oefendag nog een keer of je elke dag een herinnering wilt. Zeg je dan "Nee, dank je"? Dan vragen we het niet meer. In Instellingen kan het altijd nog.',
       'Voor begeleiders: de tip "Knikken is niet altijd begrijpen" noemt nu ook respect als reden. In veel landen is het niet beleefd om je baas een vraag te stellen. Met een zin die helpt: "Ik leg het vast te snel uit. Wat ga je nu doen?"',
       'Voor begeleiders: een nieuwe tip voor een groep met verschillende niveaus. Iedereen krijgt dezelfde opdracht, maar niet dezelfde rol: de een wijst aan of doet het voor, de ander legt het uit in eigen woorden.',
       'Voor begeleiders: een nieuwe tip, "Is het wel de taal?". Gaat er iets mis, dan krijgt de taal soms als eerste de schuld. De tip helpt je kijken of het echt de taal is, of iets anders, zoals een onduidelijke afspraak of te weinig tijd.',

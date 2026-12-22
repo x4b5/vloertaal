@@ -44,7 +44,7 @@ import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
 import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StreakStopped, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
-import { keepOffered } from './lib/keepOffered';
+import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
 import type { SectorChoice, SectorId } from './content/sectors';
@@ -843,10 +843,11 @@ export default function App() {
   // "No code?": the sneak preview (the first lesson of each theme), without a code; the code
   // for the full version can still be entered later (Settings, or a locked topic).
   const startFree = () => { typedCode.current = ''; grant('sample'); };
-  /** Set when a lesson is finished with the code and the reminder offer was never shown. The
-   *  streak-1 milestone offers it on day 1, but a learner who tried lesson 1.1 first already has
-   *  that day's streak: for them it comes at the end of the first lesson with the code. */
-  const keepDue = useRef(false);
+  /** Set when a lesson is finished with the code: is the reminder offer due (src/lib/keepOffered.ts)?
+   *  The streak-1 milestone offers it on day 1 (so it is asked again at the end), but a learner who
+   *  tried lesson 1.1 first already has that day's streak: for them it comes at the end of the
+   *  first lesson with the code. Later: from the third day of practising, or with a certificate. */
+  const keepDue = useRef<Parameters<typeof keepDueNow>[0] | null>(null);
   /** "Wat ken je al?" due when today's review ended: offered as one question after its result
    *  (the UX round, 19 December 2026: on day 2 "Herhaal vandaag" filled the home, so the test's
    *  line under the lesson had no room and the start test never came). */
@@ -855,14 +856,15 @@ export default function App() {
    *  Left the screens after a lesson another way (Back, the keep offer): forgotten. */
   const toRoute = useRef(false);
   // Left the screens after a lesson another way (the phone's Back): offered after the next one.
-  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = false; toRoute.current = false; toetsAfterReview.current = null; } }, [view.name]);
+  useEffect(() => { if (['home', 'topic', 'all', 'settings', 'words', 'tips', 'about', 'socialmap', 'moredutch'].includes(view.name)) { keepDue.current = null; toRoute.current = false; toetsAfterReview.current = null; } }, [view.name]);
   /** The end of the screens after a lesson (result, certificate, milestone): home, or the offer. */
   const afterLesson = () => {
     const toets = toetsAfterReview.current;
     toetsAfterReview.current = null;
     if (toets && stopped === null && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
-    if (keepDue.current && !keepOffered()) { keepDue.current = false; replace({ name: 'keep' }); return; }
-    keepDue.current = false;
+    const keep = keepDue.current;
+    keepDue.current = null;
+    if (keep && keepDueNow(keep)) { replace({ name: 'keep' }); return; }
     const route = toRoute.current;
     toRoute.current = false;
     if (route) tab('route'); else back();
@@ -1067,10 +1069,10 @@ export default function App() {
         const played = points !== undefined ? finishPlayLesson(next, points, total > 0 && right === total, today) : undefined;
         setProgress(played?.next ?? next);
         if (played && (played.outcome.levelUp || played.outcome.dayGoal)) playSounds.levelUp();
-        keepDue.current = Boolean(access) && !keepOffered();
         toetsAfterReview.current = daily ? toetsOffer(played?.next ?? next, now) : null;
         // The unit this lesson finished (its last open lesson): a certificate, shown after the result.
         const unitDone = daily ? undefined : unitJustDone(progress.completed, next.completed, view.lessonId, progress.certs);
+        keepDue.current = access ? { days: next.days?.length ?? 0, cert: Boolean(unitDone) } : null;
         const minutes = clockMinutes(lessonClock.current);
         count(daily ? 'review-done' : 'lesson-done', daily ? { minutes } : { lesson: view.lessonId, minutes });
         if (unitDone) count('unit-done');
@@ -1146,6 +1148,7 @@ export default function App() {
           }}
           onFinish={finish}
           resumable={!daily}
+          breather={daily && me.learnsDutch}
           fresh={Boolean(view.fresh)}
           sector={progress.sector}
           sayings={Boolean(progress.completed[SAYINGS_FROM])}

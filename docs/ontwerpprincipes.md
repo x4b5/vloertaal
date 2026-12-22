@@ -46,6 +46,9 @@ dezelfde principes in beeld zien.
 - **Blauw** betekent "luister".
 - **Groen** betekent "goed", altijd met een vinkje. **Rood** betekent "nog niet", altijd met een kruis.
 - **De rest** is warm zand en papier.
+- **Decor mag kleur hebben.** Elk thema heeft een eigen plek achter het plaatje van het onderwerp
+  (`src/components/ThemeScene.tsx`): één gedempte kleur, nooit een van de vier hierboven, zonder
+  beweging en zonder iets om op te tikken. Zo voelt een nieuw onderwerp als een nieuwe plek.
 - **Randen:** de rand is zacht (`--edge`). De inktrand (`--edge-strong`) is alleen voor wat gekozen is,
   wat aan staat of wat focus heeft.
 - **Contrast:** gecontroleerd in `tests/a11yScan.test.ts`.
@@ -59,6 +62,9 @@ Gebaseerd op wat onderzoek zegt over onthouden.
 - **Gespreid herhalen.** "Herhaal vandaag" gebruikt een kaartenbak: een woord komt terug na 1,
   2, 4, 7, 14 en 30 dagen. Fout betekent morgen weer (`src/lib/spaced.ts`; spacing, Cepeda e.a.
   2006).
+- **Klein beginnen.** "Herhaal vandaag" vraagt eerst alleen de woorden, ongeveer 2 minuten. Dan is er
+  een rustpunt: doorgaan, of klaar voor vandaag. Allebei is goed: de dag telt mee, en wat niet
+  gevraagd is, blijft gewoon wachten (`src/lib/breather.ts`).
 - **Eerst herhalen, dan iets nieuws.** Wachten er na de herhaling nog meer dan 15 woorden, dan is
   "Extra ronde" de eerste keuze en de nieuwe les de tweede. De les gaat niet op slot
   (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`).

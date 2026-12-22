@@ -1,8 +1,10 @@
 import { BRIDGE_SHARE } from '../lib/bridge';
 import { NUDGE_AGAIN, NUDGE_FIRST } from '../lib/backupNudge';
+import { BREATHER_REST_MIN, BREATHER_WORDS_MIN } from '../lib/breather';
 import { SHY_AFTER } from '../lib/chorus';
 import { FEEL_AT } from '../lib/feel';
 import { HOME_CARDS, RESULT_QUESTIONS, RESULT_ROW_HIDDEN_BY, type HomeCard, type ResultQuestion, type ResultRow } from '../lib/momentOrder';
+import { KEEP_AGAIN_DAYS } from '../lib/keepOffered';
 import { FLAWLESS_RUN } from '../lib/pace';
 import { STREAK_TIERS } from '../lib/progress';
 import { REASON_AFTER } from '../lib/reason';
@@ -61,8 +63,9 @@ export const MOMENTS: Moment[] = [
 
   { id: 'certificaat', plek: 'na-uitslag', naam: 'Certificaat behaald', wanneer: 'De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega".', onthoudt: 'Eén keer per onderwerp (in de voortgang).', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
   { id: 'dagen-op-rij', plek: 'na-uitslag', naam: 'Dagen op rij', wanneer: `Na de eerste les van de dag, als de reeks omhoog ging. Bij ${list(STREAK_TIERS)} dagen met een "Wist je dat?". Niet met "Rustig scherm".`, onthoudt: 'Elke dag hooguit één keer.', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
-  { id: 'blijf-oefenen', plek: 'na-uitslag', naam: 'Zo blijf je oefenen', wanneer: 'Het aanbod van een herinnering en de app op het beginscherm.', onthoudt: 'Eén keer (losse sleutel vloertaal.keepOffered).', code: 'keepOffered, src/lib/keepOffered.ts' },
+  { id: 'blijf-oefenen', plek: 'na-uitslag', naam: 'Zo blijf je oefenen', wanneer: `Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de ${KEEP_AGAIN_DAYS}e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat.`, onthoudt: 'Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered).', code: 'keepDueNow, src/lib/keepOffered.ts' },
 
+  { id: 'rustpunt', plek: 'in-de-les', naam: 'Doorgaan of klaar voor vandaag', wanneer: `Alleen in Taal, halverwege "Herhaal vandaag": na alle woorden (minstens ${BREATHER_WORDS_MIN}), als er daarna nog ${BREATHER_REST_MIN} of meer stappen zijn. Wie stopt, is klaar: de dag telt mee.`, onthoudt: 'Elke herhaling één keer.', code: 'breatherIn, src/lib/breather.ts' },
   { id: 'zeg-samen', plek: 'in-de-les', naam: 'Zeg het samen', wanneer: `Voor het opnemen: bij de eerste spreekoefening ooit, of als de leerling ${SHY_AFTER} spreekoefeningen achter elkaar oversloeg.`, onthoudt: 'In de voortgang.', code: 'chorusDue, src/lib/chorus.ts' },
   { id: 'handje', plek: 'in-de-les', naam: 'Het handje doet het voor', wanneer: 'De eerste keer bij zin bouwen, paren verbinden en typen.', onthoudt: 'Eén keer per soort oefening (losse sleutel vloertaal:shown-how).', code: 'src/components/ShowHow.tsx' },
   { id: 'ken-dit-al', plek: 'in-de-les', naam: 'Ik ken dit al: korte check', wanneer: 'Op de pagina van een onderwerp: alleen in Taal, bij een deel van de thema\'s, na een goede eerste toets, als er nog lessen open zijn.', onthoudt: 'Eén check per onderwerp (in de voortgang).', code: 'checkOffered, src/lib/instapCheck.ts' },

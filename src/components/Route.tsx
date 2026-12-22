@@ -1,3 +1,4 @@
+import { ThemeScene } from './ThemeScene';
 import { Fragment, useEffect, useRef, useState } from 'react';
 import { stillMotion } from '../lib/calm';
 import { BeNote } from './BeNote';
@@ -297,7 +298,8 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
         // next lesson is the second: a calm card (rb-second), not the yellow one.
         <section className={`rb-current ${dailyDue || first ? 'rb-tight' : ''} ${first ? 'rb-second' : ''}`} aria-label={`${unitIndex(block) + 1}. ${said(unitTitle(block, lang))}`}>
           <div id={`unit-${block.id.slice(2)}`} className={`rb-block ${marked === block.id ? 'rb-marked' : ''}`}>
-            <WordPicture className="rb-pic" id={unitIcon(block.id)} emoji={block.emoji} size={64} />
+            <ThemeScene unit={block.id} />
+            <WordPicture className="rb-pic" id={unitIcon(block.id)} emoji={block.emoji} size={88} />
             <UnitTitle unit={block} lang={lang} heading />
             {unitNlOnly(block.id) && <BeNote lang={lang} className="rb-be-note" />}
             <BlockProgress unit={block} completed={completed} lang={lang} count={false} />
@@ -499,7 +501,8 @@ function BlockProgress({ unit, completed, lang, count = true }: { unit: Unit; co
   return (
     <div className="rb-progress">
       <span className="sr-only" lang={saidLang(uiCount('lessonsUnit', of, lang))}>{n} / {of} {said(uiCount('lessonsUnit', of, lang))}</span>
-      <span className="rb-bar" aria-hidden><span className="rb-bar-fill" style={{ width: `${(n / of) * 100}%` }} /></span>
+      {/* One piece per lesson: how many there are, and how many are done, shows at a glance. */}
+      <span className="rb-bar" aria-hidden>{unit.lessons.map((l, i) => <span key={l.id} className={i < n ? 'rb-bar-done' : ''} />)}</span>
       {count && <LessonCount unit={unit} completed={completed} lang={lang} showDone />}
     </div>
   );
@@ -825,7 +828,8 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
       <div className="path route topic-page" dir={rtl ? 'rtl' : undefined}>
         {/* The topic's sign: its picture and how far the learner is (the name is in the head). */}
         <div className={`rb-block topic-sign ${marked ? 'rb-marked' : ''}`} aria-label={`${u + 1}. ${said(unitTitle(unit, lang))}`} role="group">
-          <WordPicture className="rb-pic" id={unitIcon(unit.id)} emoji={unit.emoji} size={64} />
+          <ThemeScene unit={unit.id} />
+          <WordPicture className="rb-pic" id={unitIcon(unit.id)} emoji={unit.emoji} size={88} />
           {checked ? (
             <div className="topic-sign-side">
               <BlockProgress unit={unit} completed={completed} lang={lang} />
