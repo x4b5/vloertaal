@@ -11,7 +11,7 @@ import { mixLessonFor } from '../content/review';
 import type { Lesson, Unit } from '../content/types';
 import { tokenize } from './answers';
 import { allMatches } from './matches';
-import { clipSrc, clipUrl, recordedIndexReady, voicesIndexUrl } from './audio';
+import { clipSrc, clipUrl, recordedIndexReady, recordedVoices, voicesIndexUrl } from './audio';
 import { castVoices, type VoiceRef } from './voices';
 import { persistStorage } from './install';
 import { dataSaverOn } from './dataSaver';
@@ -110,12 +110,24 @@ export function formatBytes(bytes: number): string {
   return `${mb < 10 ? mb.toFixed(1) : Math.round(mb)} MB`;
 }
 
+/**
+ * Which recordings there are now: the file name of the recorded-voice index, which changes when any
+ * recording does (vite.config.ts voicesIndexFile). A unit saved with another one is saved again;
+ * only the clips that are new are fetched (each is kept at its address with its version, clipSrc).
+ */
+export const recordingsKey = (): string => voicesIndexUrl().split('/').pop() ?? '';
+
+/** Saved with other voices, or before a new recording: not what the app would play now. */
+export const savedStale = (u: Pick<SavedUnit, 'voices' | 'index'>, voices: string, index = recordingsKey()): boolean => u.voices !== voices || u.index !== index;
+
 /* ---- What is saved on this device ---- */
 
 export interface SavedUnit {
   urls: string[];
   bytes: number;
   voices: string;
+  /** The recorded-voice index it was saved with (recordingsKey). Missing: saved before 22 December 2026, without versions. */
+  index?: string;
 }
 interface Saved {
   units: Record<string, SavedUnit>;
@@ -167,7 +179,7 @@ export function offlineState(unitId: string, voices: string): OfflineState {
   const job = jobs.get(unitId);
   if (job) return job;
   const saved = loadSaved().units[unitId];
-  return saved ? { status: 'saved', bytes: saved.bytes, stale: saved.voices !== voices } : { status: 'none' };
+  return saved ? { status: 'saved', bytes: saved.bytes, stale: savedStale(saved, voices) } : { status: 'none' };
 }
 
 export function savedUnitIds(): string[] {
@@ -253,7 +265,7 @@ export function phrasebookTexts(): string[] {
 export async function unitFiles(unit: Unit, voices: VoiceRef[]): Promise<{ shell: string[]; clips: string[] }> {
   await recordedIndexReady();
   const phrases = trackOfId(unit.id) === 'taal' ? clipPaths(phrasebookTexts(), voices.slice(0, 1), clipUrl) : [];
-  return { shell: shellUrls(), clips: [...new Set([...clipPaths(unitTexts(unit), voices, clipUrl), ...phrases])].map(abs) };
+  return { shell: shellUrls(), clips: [...new Set([...clipPaths(unitTexts(unit), voices, clipUrl), ...phrases])].map((p) => abs(clipSrc(p))) };
 }
 
 const isQuota = (e: unknown) => {
@@ -283,13 +295,18 @@ export async function fill(cache: Cache, urls: string[], progress: (n: number) =
   let next = 0;
   let failed: { error: unknown } | undefined;
   const one = async (url: string) => {
-    if (have.has(url)) {
+    // A clip's address has its version (clipSrc): one in the cache is the right one, whoever put it there.
+    const versioned = /\.mp3\?v=/.test(url);
+    if (versioned || have.has(url)) {
       const hit = await cache.match(url);
       if (hit) {
         bytes += (await hit.blob()).size;
         return;
       }
     }
+    // An older recording of this clip goes first: a service worker from before 22 December 2026 would
+    // answer with that one, and it would be kept as the new one.
+    if (versioned) await cache.delete(url, { ignoreSearch: true });
     const res = await fetch(url, { cache: 'no-cache', headers: { 'x-vloertaal-save': '1' }, signal: timeoutSignal(FILE_MS) });
     if (!res.ok || res.status !== 200) throw new Error(`${res.status} ${url}`);
     const blob = await res.clone().blob();
@@ -333,6 +350,8 @@ export async function saveUnitOffline(unit: Unit, voices: VoiceRef[]): Promise<v
     // turned the switch on (by default only the topic: see offlineAuto).
     if (offlineChosen()) await loadEveryLanguage();
     ({ shell, clips } = await unitFiles(unit, voices));
+    // Without the index no clip is known: nothing to save (and what was saved before must stay).
+    if (!recordedVoices().length) throw new Error('no recorded-voice index');
     const total = shell.length + clips.length;
     jobs.set(unit.id, { status: 'saving', done: 0, total });
     emit();
@@ -354,7 +373,7 @@ export async function saveUnitOffline(unit: Unit, voices: VoiceRef[]): Promise<v
     await fill(cache, shell, tick, new Set());
     const bytes = await fill(cache, clips, tick, had);
     const after = loadSaved();
-    after.units[unit.id] = { urls: clips, bytes, voices: voicesKey(voices) };
+    after.units[unit.id] = { urls: clips, bytes, voices: voicesKey(voices), index: recordingsKey() };
     after.shell = shell;
     writeSaved(after);
     jobs.delete(unit.id);
@@ -362,6 +381,14 @@ export async function saveUnitOffline(unit: Unit, voices: VoiceRef[]): Promise<v
     // clips of before (another voice) that no saved unit uses any more.
     if (cache) await prune(cache, after, [...before.shell, ...(before.units[unit.id]?.urls ?? [])]);
   } catch (e) {
+    // A unit saved before: the clips that came stay with it (the ones they replace are gone), and the
+    // next visit goes on from there (it is still stale).
+    const now = loadSaved();
+    const mine = now.units[unit.id];
+    if (cache && mine) {
+      mine.urls = [...new Set([...mine.urls, ...clips])];
+      writeSaved(now);
+    }
     // Undo what this attempt added (files other saved units use stay).
     if (cache) await prune(cache, loadSaved(), [...shell, ...clips].filter((u) => !had.has(u))).catch(() => {});
     jobs.set(unit.id, { status: 'error', reason: isQuota(e) ? 'space' : 'failed' });
@@ -571,7 +598,7 @@ export function setOfflineAuto(on: boolean): void {
 }
 
 export interface AutoOfflinePlan {
-  /** The unit to save now (the current topic, not saved yet or saved with other voices). */
+  /** The unit to save now (the current topic, not saved yet, or saved with other voices or older recordings). */
   save?: string;
   /** Saved units that may go: finished, and not the current topic. */
   release: string[];
@@ -584,7 +611,7 @@ export interface AutoOfflinePlan {
  */
 export function autoOfflinePlan({ current, saved, done, busy = [] }: {
   current: string | null;
-  /** The saved units, and whether each was saved with other voices than the ones chosen now. */
+  /** The saved units, and whether each is not what the app would play now (savedStale). */
   saved: Record<string, { stale: boolean }>;
   /** Whether a unit is finished. */
   done: (unitId: string) => boolean;
@@ -599,7 +626,7 @@ export function autoOfflinePlan({ current, saved, done, busy = [] }: {
 /** The saved units with their voices state, and the units busy now (for autoOfflinePlan). */
 export function offlineSnapshot(voices: string): { saved: Record<string, { stale: boolean }>; busy: string[] } {
   const all = loadSaved().units;
-  const saved = Object.fromEntries(Object.entries(all).map(([id, u]) => [id, { stale: u.voices !== voices }]));
+  const saved = Object.fromEntries(Object.entries(all).map(([id, u]) => [id, { stale: savedStale(u, voices) }]));
   const busy = [...jobs.entries()].filter(([, s]) => s.status === 'saving' || s.status === 'error').map(([id]) => id);
   return { saved, busy };
 }

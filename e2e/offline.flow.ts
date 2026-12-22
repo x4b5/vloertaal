@@ -64,3 +64,29 @@ test('offline after a first visit, a lesson of another sector opens too, in the 
   // No help text in English: the lesson's Turkish came from the phone.
   await expect(page.locator('.player .bi > .bi-en[lang="en"]')).toHaveCount(0);
 });
+
+test('a topic saved with an older recording is saved again, and plays the new one', async ({ page, context }) => {
+  await openAsLearner(page);
+  const saved = () => page.evaluate(() => JSON.parse(localStorage.getItem('vloertaal:offline') ?? '{}').units?.['u.firstday'] as { urls: string[]; index?: string } | undefined);
+  await expect.poll(saved, { timeout: 45_000 }).toBeTruthy();
+  const { urls, index } = (await saved())!;
+  const clip = urls.find((u) => u.includes('/thijmen/w.hallo.mp3'))!;
+  expect(clip).toMatch(/\?v=/);
+  // As a phone from before 22 December 2026 has it: this clip without a version, with other sound.
+  await page.evaluate(async (clip) => {
+    const cache = await caches.open('vloertaal-offline-v1');
+    await cache.delete(clip);
+    await cache.put(clip.split('?')[0], new Response('old take', { headers: { 'Content-Type': 'audio/mpeg' } }));
+    const s = JSON.parse(localStorage.getItem('vloertaal:offline')!);
+    const u = s.units['u.firstday'];
+    u.urls = u.urls.map((x: string) => (x === clip ? x.split('?')[0] : x));
+    delete u.index;
+    localStorage.setItem('vloertaal:offline', JSON.stringify(s));
+  }, clip);
+  await page.reload();
+  await expect.poll(async () => (await saved())?.index, { timeout: 30_000 }).toBe(index);
+  await context.setOffline(true);
+  const size = await page.evaluate(async (u) => (await (await fetch(u)).blob()).size, clip);
+  expect(size).toBeGreaterThan(1000);
+  expect(await page.evaluate(async (u) => Boolean(await (await caches.open('vloertaal-offline-v1')).match(u.split('?')[0])), clip)).toBe(false);
+});

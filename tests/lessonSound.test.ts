@@ -162,7 +162,7 @@ describe('fetching a lesson\'s sound ahead', () => {
   const paths = () => ['./audio-el/thijmen/w.hallo.mp3', './audio-el/thijmen/w.ja.mp3', './audio-el/daniel/w.hallo.mp3'];
 
   it('fetches only what is not on the phone, at the address it plays from, and notes it on the phone', async () => {
-    cached.add(`${BASE}audio-el/thijmen/w.hallo.mp3`); // saved with its topic (plain address)
+    cached.add(new URL(audio.clipSrc('./audio-el/thijmen/w.hallo.mp3'), BASE).href); // saved with its topic, this version
     const n = await clipsLib.warmClips(paths());
     expect(n).toBe(2);
     expect(fetched.map((u) => u.replace(BASE, ''))).toEqual(paths().slice(1).map((p) => audio.clipSrc(p).replace('./', '')));

@@ -432,6 +432,37 @@ export function savedProgressText(): string | null {
 }
 
 /**
+ * The app open twice on one phone (two tabs, or a tab beside the app on the home screen): both keep
+ * the whole progress in the same place, so the one open longest wrote its old copy over what the
+ * other had learned (until 22 December 2026: a text size changed there lost the lessons done here).
+ * Now each takes over what another one saved before it goes on (src/App.tsx).
+ * `seenText`: the save this page read or wrote last.
+ */
+let seenText: string | null = null;
+/** The progress taken over from another page as it is: not written back (that could undo what the other did since). */
+let takenOver: Progress | null = null;
+
+/** The app read the saved progress just now (its start). */
+export function markProgressSeen(): void {
+  seenText = savedProgressText();
+}
+
+/** What another page of the app saved since this one last read or wrote; null: nothing new, or nothing that can be read. */
+export function progressFromOtherPage(): Progress | null {
+  const raw = savedProgressText();
+  if (raw === null || raw === seenText) return null;
+  try {
+    const saved: unknown = JSON.parse(raw);
+    if (!isObject(saved)) return null;
+    seenText = raw;
+    takenOver = progressFrom(saved);
+    return takenOver;
+  } catch {
+    return null;
+  }
+}
+
+/**
  * "Opnieuw beginnen" when the app cannot start (src/components/Splash.tsx BootFailed): the saved
  * progress goes, so the app starts as on a new phone. Only that: the small notes beside it stay
  * (among them "Anoniem meetellen" switched off, src/lib/count.ts).
@@ -466,8 +497,11 @@ export function onSaveFailed(fn: (p: Progress) => void): () => void {
  * learner hears about it once per visit (onSaveFailed), with what to do.
  */
 export function saveProgress(p: Progress): boolean {
+  if (p === takenOver) return true;
   try {
-    localStorage.setItem(KEY, JSON.stringify(p));
+    const text = JSON.stringify(p);
+    localStorage.setItem(KEY, text);
+    seenText = text;
     return true;
   } catch {
     if (saveFailedTold) return false;

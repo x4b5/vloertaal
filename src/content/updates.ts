@@ -23,6 +23,8 @@ export const UPDATES: Update[] = [
       'Voor begeleiders: een nieuwe tip voor een groep met verschillende niveaus. Iedereen krijgt dezelfde opdracht, maar niet dezelfde rol: de een wijst aan of doet het voor, de ander legt het uit in eigen woorden.',
       'Voor begeleiders: een nieuwe tip, "Is het wel de taal?". Gaat er iets mis, dan krijgt de taal soms als eerste de schuld. De tip helpt je kijken of het echt de taal is, of iets anders, zoals een onduidelijke afspraak of te weinig tijd.',
       'De tip "Vragen stellen is goed", bij de les "Ik begrijp het niet", zegt nu ook waarom vragen lastig kan zijn. In veel landen is het niet beleefd om je baas een vraag te stellen. Hier is dat anders: met een vraag laat je zien dat je het werk goed wilt doen. In alle hulptalen.',
+      'Staat Vloertaal twee keer open op je telefoon? Dan blijft je voortgang nu goed bewaard. Eerder kon een oud venster je nieuwe lessen wissen.',
+      'Is een zin opnieuw opgenomen? Dan hoor je nu ook de nieuwe opname bij lessen die op je telefoon bewaard zijn.',
     ],
   },
   {
