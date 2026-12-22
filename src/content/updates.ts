@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-22',
+    items: [
+      'Voor begeleiders: de tip "Knikken is niet altijd begrijpen" noemt nu ook respect als reden. In veel landen is het niet beleefd om je baas een vraag te stellen. Met een zin die helpt: "Ik leg het vast te snel uit. Wat ga je nu doen?"',
+    ],
+  },
+  {
     date: '2026-12-21',
     items: [
       'Nieuw onderwerp: "Ouder en werk". Vier lessen voor werkende ouders: je kind ziek melden bij school, berichten in de schoolapp, een gesprek met de juf of meester, en schooltijden, opvang en vakanties naast je rooster. Je vindt het bij Leven in Nederland.',
