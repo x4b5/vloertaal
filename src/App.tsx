@@ -60,7 +60,7 @@ import { rulesTwinOf, trackTwin } from './content/trackTwins';
 import { oneAppOn } from './lib/oneApp';
 import { learnerOf } from './lib/learner';
 import { oneDailyCard, oneDailyIds, oneDailyLesson } from './lib/oneReview';
-import { type Country, type Progress, bestStreak, completeDaily, completeLesson, currentStreak, dayKey, daysBetween, doneToday, emptyProgress, knownLessons, loadProgress, saveProgress, practisedAt, settleStreak, stoppedToTell, streakWentUp, switchTrack, withFirstDay, workWeek } from './lib/progress';
+import { type Country, type Progress, bestStreak, completeDaily, completeLesson, currentStreak, dayKey, daysBetween, doneToday, emptyProgress, knownLessons, loadProgress, markProgressSeen, progressFromOtherPage, saveProgress, practisedAt, settleStreak, stoppedToTell, streakWentUp, switchTrack, withFirstDay, workWeek } from './lib/progress';
 import { DAILY_ID, addLessonItems, addLessonWords, applyReview, dailyCard, dailyLesson, dayNumber, dailyRuleIds, dailyRuleLesson, dueIds, gradedStepIds, seedCards, strongerCount, keptCount, addLessonSentences, dailyIds, reviewResults, seedSentenceCards, wordResultCount } from './lib/spaced';
 import { gloss } from './i18n';
 import { isInstalled, keepStorageAgain, persistStorage } from './lib/install';
@@ -212,6 +212,7 @@ try {
  */
 function startProgress() {
   const saved = loadProgress();
+  markProgressSeen();
   const { progress } = settleStreak(saved, new Date());
   // The first day on this phone (a notice only shows when it is newer: src/lib/notice.ts).
   return { progress: withFirstDay(progress, new Date()), stopped: stoppedToTell(saved, new Date()) ?? null };
@@ -246,14 +247,33 @@ export default function App() {
     const onVis = () => {
       // (Not during a lesson: one begun yesterday still counts for yesterday when it is finished.)
       if (document.visibilityState !== 'visible' || viewRef.current.name === 'lesson') return;
-      const { progress: settled } = settleStreak(progressRef.current, new Date());
+      // (Another page of the app may have saved more since: that is what is brought up to date.)
+      const now = progressFromOtherPage() ?? progressRef.current;
+      const { progress: settled } = settleStreak(now, new Date());
       if (settled === progressRef.current) return;
-      const told = stoppedToTell(progressRef.current, new Date());
+      const told = stoppedToTell(now, new Date());
       setProgress(settled);
       if (told) setStopped(told);
     };
     document.addEventListener('visibilitychange', onVis);
     return () => document.removeEventListener('visibilitychange', onVis);
+  }, []);
+  // The app open twice on this phone: what the other page saved is taken over at once, and when this
+  // page comes back into view (one put to sleep in the background may miss the event).
+  useEffect(() => {
+    const takeOver = () => {
+      const other = progressFromOtherPage();
+      if (other) setProgress(other);
+    };
+    const onVis = () => { if (document.visibilityState === 'visible') takeOver(); };
+    window.addEventListener('storage', takeOver);
+    window.addEventListener('pageshow', takeOver);
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      window.removeEventListener('storage', takeOver);
+      window.removeEventListener('pageshow', takeOver);
+      document.removeEventListener('visibilitychange', onVis);
+    };
   }, []);
   /** The lesson just finished: the path scrolls to the next one and stamps this one in. */
   const [arrived, setArrived] = useState<string | null>(null);

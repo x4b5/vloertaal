@@ -60,12 +60,10 @@ export async function checkOnPhone(paths: readonly string[]): Promise<void> {
 
 /**
  * This version of the clip is on the phone already: played or fetched before (kept at the address
- * it plays from, with its version), or saved with its topic (src/lib/offline.ts keeps it at its
- * plain address, and the service worker plays that one first).
+ * it plays from, with its version), or saved with its topic (src/lib/offline.ts, at that address too).
  */
 async function haveNow(path: string): Promise<boolean> {
-  const exact = await caches.match(abs(clipSrc(path))).catch(() => undefined);
-  return Boolean(exact || (await caches.match(abs(path)).catch(() => undefined)));
+  return Boolean(await caches.match(abs(clipSrc(path))).catch(() => undefined));
 }
 
 /**
