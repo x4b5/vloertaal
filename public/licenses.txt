@@ -30,7 +30,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-vite 8.3.3 (MIT): a small piece of loading code in the site
+vite 8.4.5 (MIT): a small piece of loading code in the site
 The "Vite core license" from node_modules/vite/LICENSE.md. The rest of that file is about the tools Vite itself is built with; they are not in the site.
 ==============================================================================
 
@@ -60,7 +60,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ==============================================================================
-rolldown 1.2.12 (MIT): the small helpers that join the site's code together
+rolldown 1.5.1 (MIT): the small helpers that join the site's code together
 From node_modules/rolldown/LICENSE.
 ==============================================================================
 
