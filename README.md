@@ -162,7 +162,7 @@ beveiliging en bewaartijden staan in `public/_headers`, doorsturen in `public/_r
 Actions draait de tests
 (`.github/workflows/deploy.yml`). Nieuwe of gewijzigde Nederlandse zinnen neem je op met **Actions
 → Record ElevenLabs voices**. Zie [`docs/livegang.md`](docs/livegang.md) voor de checklist, ook
-voor het aanzetten van de regio's.
+voor de open punten van de regio's.
 
 **Logboek**: wat er verandert, staat in `src/content/updates.ts` ("Wat is er nieuw?"). Een
 verandering in rechten, loon, ziekte, uitkering of veiligheid krijgt een melding die de leerling
@@ -176,7 +176,7 @@ zonder het logboek krijgt een waarschuwing (`.github/workflows/logboek.yml`). Zi
 src/content/          spoor Taal: curriculum.ts, work.ts (onderwerpen en tips), culture.ts,
                       sectors.ts, themes.ts, sounds.ts, sayings.ts, facts.ts, updates.ts, about.ts
 src/content/regels/   spoor Werkregels
-src/content/regio/    regio Zuid-Limburg (staat nog uit)
+src/content/regio/    regio Zuid-Limburg (alleen voor wie die regio kiest)
 src/i18n/             per hulptaal: UI-teksten (<taal>.ts) en vertalingen per onderdeel
 src/lib/              oefeningen, lespad, herhalen, voortgang, audio, toegang, telling, offline
 src/components/       schermen en oefeningen
@@ -218,7 +218,7 @@ gemaakt met `node scripts/licenses.mjs`).
   [`docs/werkregels-bronnen.md`](docs/werkregels-bronnen.md).
 - **Uitdrukkingen**: [`docs/uitdrukkingen.md`](docs/uitdrukkingen.md).
 - **Regio Zuid-Limburg**: de sociale kaart en de regels, zie
-  [`docs/regio-controle.md`](docs/regio-controle.md). Pas daarna aanzetten.
+  [`docs/regio-controle.md`](docs/regio-controle.md). Staat aan sinds 23 december 2026; open punten in `docs/livegang.md`.
 - **Rechten op de stemmen**: volgens `docs/livegang.md` en `voices.json` zijn de opnames gemaakt
   met een betaald ElevenLabs-abonnement (commercieel gebruik). Bevestig dat dit ook geldt voor de
   oudste opnames (zie [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)).
