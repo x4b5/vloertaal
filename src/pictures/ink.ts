@@ -1,7 +1,7 @@
 import { SKIN } from './kit';
 
 /**
- * The colours of "Inkt en kleur" (src/lib/inkStyle.ts), for a trial on one topic: the drawing itself
+ * The colours of "Inkt en kleur" (src/lib/inkStyle.ts), for every picture but the safety signs: the drawing itself
  * stays as it is, and its colours are turned a step toward the app's sand when it comes on screen.
  * If the style goes to every picture, these become the colours of PAL (kit.tsx) and this file goes.
  */

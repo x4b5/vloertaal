@@ -380,14 +380,15 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
     </g>
   );
   const arm = ([e, h]: FigureArm, back: boolean) => {
-    const shoulder: Joint = back ? [-9.6, -72.4] : [9.6, -72.4];
+    const shoulder: Joint = back ? [-9.4, -71.6] : [9.4, -71.6];
     const bare = who === 'jada';
     const cloth = back ? backSleeve : sleeve;
     const k = 0.42;
     return (
       <>
-        <path d={limb(shoulder, e, 7.4, 6.2)} fill={cloth} />
-        <path d={limb(e, h, 6.2, 5)} fill={bare ? (back ? skinShade : skin) : cloth} />
+        <path d={limb(shoulder, e, 8.2, 6.4)} fill={cloth} />
+        <circle cx={r1(e[0])} cy={r1(e[1])} r="3.2" fill={cloth} />
+        <path d={limb(e, h, 6.4, 5)} fill={bare ? (back ? skinShade : skin) : cloth} />
         {!bare && <path d={limb([h[0] - (h[0] - e[0]) * 0.16, h[1] - (h[1] - e[1]) * 0.16], h, 5.6, 5.2)} fill={back ? PAL.slate : (who === 'henk' ? PAL.navy : topShade)} opacity={back ? 0.35 : 0.5} />}
         {/* The hand: a tapered mitten along the forearm */}
         <path d={limb(h, [h[0] + (h[0] - e[0]) * k, h[1] + (h[1] - e[1]) * k], 5.2, 3.8)} fill={back ? skinShade : skin} />
@@ -448,6 +449,13 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       </g>
       {children}
       {arm(nearArm, false)}
+      {/* The vest over the top of an arm beside the body: the sleeve comes out of its armhole */}
+      {who === 'bram' && nearArm[0][0] > 9 && (
+        <>
+          <path d="M4.8 -77.3L10.8 -75.3Q8.7 -70 8.9 -60H5.6Z" fill={PAL.orangeShade} />
+          <path d="M7.4 -76.2L7 -60" stroke={PAL.silver} strokeWidth="2.4" />
+        </>
+      )}
     </g>
   );
 }
