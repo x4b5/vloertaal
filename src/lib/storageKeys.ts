@@ -38,6 +38,7 @@ export const KEYS = {
   feel: 'vloertaal:gevoel',
   keepOffered: 'vloertaal.keepOffered',
   backupNudge: 'vloertaal:backup-nudge',
+  homeAsked: 'vloertaal:home-asked',
   workTry: 'vloertaal:work-try',
   workTryAsk: 'vloertaal:work-try-ask',
   firstTimes: 'vloertaal:first-times',

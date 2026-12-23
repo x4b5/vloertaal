@@ -88,7 +88,10 @@ describe('the help languages', () => {
 
 describe('when a part comes', () => {
   it('one a day, the next one the next day of practising, also after days off', () => {
-    let p = emptyProgress;
+    // Not on the first day of practising (the owner, 23 December 2026), however many lessons.
+    expect(storyDue(emptyProgress, '2026-12-21')).toBeUndefined();
+    let p = { ...emptyProgress, lastDay: '2026-12-21' };
+    expect(storyDue(p, '2026-12-21')).toBeUndefined();
     expect(storyDue(p, '2026-12-22')).toBe(1);
     p = storyRead(p, 1, '2026-12-22');
     expect(storyDue(p, '2026-12-22')).toBeUndefined();

@@ -137,7 +137,7 @@ export const uiEn = {
   cultureTipsHint: "How things usually go at a Dutch workplace. Tap a tip to read it again.",
   about: 'About Vloertaal',
   sector: 'Your work',
-  chooseSector: 'Where do you work?',
+  chooseSector: 'What sector do you work in?',
   countryTitle: 'Which country do you work in?',
   countryHint: 'You get the words and tips of that country.',
   onePhoneTitle: 'What you learn is only on this phone.',
@@ -156,6 +156,9 @@ export const uiEn = {
   reviewToday: 'Review today',
   reviewTodayN: 'Words to practise again: {n} · a few minutes',
   notSureYet: 'Not sure yet',
+  /** "In welke sector werk je?": who learns for daily life, not for a job (src/content/sectors.ts LIFE); its country question. */
+  lifeChoice: 'I am learning for daily life',
+  countryLiveTitle: 'Which country do you live in?',
   sectorLogistics: 'Logistics',
   sectorConstruction: 'Construction',
   sectorProduction: 'Production',

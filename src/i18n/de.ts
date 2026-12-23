@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Der Code stimmt nicht. Versuch es noch einmal.',
     unlock: 'Freischalten',
     sector: 'Deine Arbeit',
-    chooseSector: 'Wo arbeitest du?',
+    chooseSector: 'In welcher Branche arbeitest du?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'In welchem Land arbeitest du?',
     countryHint: 'Dann bekommst du die Wörter und Tipps dieses Landes.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Heute wiederholen',
     reviewTodayN: { one: '{n} Wort zum Wiederholen · ein paar Minuten', other: '{n} Wörter zum Wiederholen · ein paar Minuten' },
     notSureYet: 'Weiß ich noch nicht',
+    lifeChoice: 'Ich lerne für den Alltag', // nieuw, nalezen
+    countryLiveTitle: 'In welchem Land wohnst du?', // nieuw, nalezen
     sectorLogistics: 'Logistik',
     sectorConstruction: 'Bau',
     sectorProduction: 'Produktion',

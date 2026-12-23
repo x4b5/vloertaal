@@ -9,8 +9,8 @@ Vijf lijsten, in gewone taal:
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 7 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
-4. [Alle schermen](#4-alle-schermen): 37 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 53 plekken
+4. [Alle schermen](#4-alle-schermen): 38 schermen
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 54 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -67,9 +67,9 @@ In plaats van Route, één keer.
 | --- | --- | --- | --- | --- |
 | 1 | **Welkom terug** | Na een echte pauze (Bram zwaait: "Welkom terug!", de geleerde woorden en het record; sinds 19 december 2026 niet meer "Je reeks is gestopt"): de reeks was 3 dagen of langer, en de leerling oefende op minder dan 3 van de laatste 7 dagen. | Eén keer per gestopte reeks. | `stoppedToTell, src/lib/progress.ts` |
 
-### Op Route: een kaart in plaats van de volgende les
+### Op Route: een vraag, als regel onder de volgende les
 
-Eén kaart tegelijk. De bovenste in deze lijst gaat voor.
+Hooguit één per dag (losse sleutel vloertaal:home-asked). De bovenste in deze lijst gaat voor. Een tik opent de vraag op een eigen pagina; de volgende les blijft altijd staan.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
@@ -78,9 +78,9 @@ Eén kaart tegelijk. De bovenste in deze lijst gaat voor.
 | 3 | **Bewaar je voortgang** | Alleen op een telefoon die de voortgang kan kwijtraken, na 3 lessen. Daarna pas weer na 30 lessen. | Losse sleutel vloertaal:backup-nudge. | `nudgeDue, src/lib/backupNudge.ts` |
 | 4 | **Waarom leer jij Nederlands?** | Na 3 lessen, tot de leerling antwoordt of het wegzet. | Eén keer (in de voortgang). | `reasonDue, src/lib/reason.ts` |
 
-### Op Route: een regel onder de volgende les
+### Op Route: een oefening, als regel onder de volgende les
 
-Alleen zolang er plek is: hooguit drie dingen om op te tikken.
+Alleen zolang er plek is: hooguit drie dingen om op te tikken. Niet als er al een vraag staat.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ Achter elkaar, in deze volgorde. Daarna terug naar Route.
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
 | 1 | **Certificaat behaald** | De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega". | Eén keer per onderwerp (in de voortgang). | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 2 | **Het verhaal** | Alleen in Taal: na de eerste les of herhaling van de dag een nieuw deel, 10 delen in totaal. "Later": hetzelfde deel op de volgende oefendag. | Eén deel per dag (in de voortgang). | `storyDue, src/lib/verhaal.ts` |
+| 2 | **Het verhaal** | Alleen in Taal, vanaf de tweede oefendag: na de eerste les of herhaling van de dag een nieuw deel, 10 delen in totaal. "Later": hetzelfde deel op de volgende oefendag. | Eén deel per dag (in de voortgang). | `storyDue, src/lib/verhaal.ts` |
 | 3 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
 | 4 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
 
@@ -140,8 +140,8 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
 3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen). Voorlezen werkt ook buiten de les: bij sector, land, herinnering, Gelukt?, Probeer het vandaag en Welkom terug zegt de app de vraag één keer vanzelf, en elk antwoord heeft een voorleesknop.
 4. De code. Staat uit zolang alles open is voor iedereen.
-5. In welke sector werk je (of wil je werken)?
-6. In welk land werk je: Nederland of België?
+5. In welke sector werk je (of wil je werken)? Bovenaan staat ook "Ik leer voor het dagelijks leven": dan komen eerst de lessen over je familie, de dokter, boodschappen en huis zoeken. Bij "Weet ik nog niet" staan de lessen van losse sectoren niet in de route, maar bij Andere sectoren.
+6. In welk land werk je: Nederland of België? Wie voor het dagelijks leven leert, leest: "In welk land woon je?"
 7. Geen vraag maar een mededeling met één knop: wat je leert, staat alleen op deze telefoon.
 8. Klaar: de app opent het lespad.
 
@@ -149,7 +149,8 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 | Scherm | Wat er staat | Hoe je er komt |
 | --- | --- | --- |
-| **Route (thuis)** | De volgende les, de herhaling van vandaag, en hooguit één kaart of regel met een aanbod. | De app opent hier. |
+| **Route (thuis)** | De volgende les, de herhaling van vandaag, en daaronder hooguit één regel met een vraag of aanbod. | De app opent hier. |
+| **Een vraag van de startpagina** | Er is iets veranderd, De werkregels, Bewaar je voortgang of Waarom leer jij Nederlands?, op een eigen pagina. | De regel onder de volgende les op Route. |
 | **Alle onderwerpen** | Elk onderwerp, op thema of op volgorde. | De link onderaan Route. |
 | **Een onderwerp** | De lessen van één onderwerp. | Alle onderwerpen, of een link van de begeleider. |
 | **Een les** | De oefeningen van één les, of de herhaling van vandaag. | Route of een onderwerp. |
@@ -170,7 +171,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | **Certificaat** | Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder. | Certificaat behaald, of Instellingen. |
 | **Spiekkaartje** | De vijf handigste zinnen van een onderwerp. | Certificaat behaald. |
 | **Voor je collega** | Een kaart om aan een collega te laten zien. | Het eerste certificaat, of Hulp. |
-| **Het verhaal** | Een kort deel van een vervolgverhaal, met een open eind. | Na de eerste les of herhaling van de dag (alleen Taal). |
+| **Het verhaal** | Een kort deel van een vervolgverhaal, met een open eind. | Vanaf de tweede oefendag, na de eerste les of herhaling van de dag (alleen Taal). |
 | **Dagen op rij** | De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". | Na de eerste les van de dag. |
 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug. | Eén keer, na een les. |
 
@@ -216,7 +217,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 52 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 53 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -244,7 +245,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De anonieme telling uitgezet. | blijft staan | `vloertaal:count-off` | `src/lib/count.ts` |
 | Het niveau van de ingevulde code (volledig, proef of sneak preview). | blijft staan | `vloertaal.access` | `src/lib/access.ts` |
 
-### Al gezien of al gevraagd (13)
+### Al gezien of al gevraagd (14)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
@@ -252,6 +253,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De dag waarop het welkomstgeluid voor het laatst klonk. | blijft staan | `vloertaal:welkom` | `src/lib/welcome.ts` |
 | Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd. | blijft staan | `vloertaal:gevoel` | `src/lib/feel.ts` |
 | Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil. | blijft staan | `vloertaal.keepOffered` | `src/lib/keepOffered.ts` |
+| De dag waarop de leerling voor het laatst een vraag op de startpagina beantwoordde (hooguit één per dag). | blijft staan | `vloertaal:home-asked` | `src/lib/momentOrder.ts` |
 | Wanneer "Bewaar je voortgang" is getoond, en of het is weggetikt. | blijft staan | `vloertaal:backup-nudge` | `src/lib/backupNudge.ts` |
 | De dag waarop "Probeer het vandaag op je werk" voor het laatst stond. | blijft staan | `vloertaal:work-try` | `src/lib/workTry.ts` |
 | De zin waar "Gelukt?" nog naar vraagt, en van welke dag. | blijft staan | `vloertaal:work-try-ask` | `src/lib/workTry.ts` |

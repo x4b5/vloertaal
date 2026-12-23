@@ -5965,8 +5965,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .home-line-time { padding: 1px 8px; font-size: 0.8rem; }
 .home-line-go { flex: none; color: var(--ink-3); }
 /* Their pages: the card under a back arrow. */
-.toets-offer-page, .gelukt-page { padding: 0 16px 120px; }
-.toets-offer-page .toets-offer, .gelukt-page .gelukt-card { margin-top: 8px; }
+.toets-offer-page, .gelukt-page, .offer-page { padding: 0 16px 120px; }
+.toets-offer-page .toets-offer, .gelukt-page .gelukt-card, .offer-page .notice-card { margin-top: 8px; }
 /* After the first lesson: the first day's streak and the reminder's question on one screen
    (Milestone.tsx FirstDayHead in KeepFlow): the board smaller, no podium, no week. */
 .keep-streak { display: flex; flex-direction: column; align-items: center; }

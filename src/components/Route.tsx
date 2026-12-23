@@ -67,9 +67,8 @@ import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
 const CARD_IN_SIGHT = 88;
 export function Route({ progress, lang, access = 'full', daily, onDaily, onStart, onRestart, onPick, onAll, onUpgrade, arrived, onArrived, focusUnit, onFocused, lockedLink, note, lines, unlocked = false, offer }: {
   progress: Progress;
-  /** A card in the place of the block and today's review, with two buttons ("Er is iets veranderd",
-   *  "Wil je ook de werkregels leren?", "Bewaar je voortgang"): with "Other topic" that is three
-   *  things to tap, so no `lines` then. */
+  /** The home's one question of the day (src/components/HomeOffer.tsx), as a line under the lesson.
+   *  Unlike `lines` it always shows: with no room left it takes the place of "Other topic". */
   offer?: React.ReactNode;
   /** Small things to tap under the lesson, most important first, each one of the three; only those
    *  that fit show. */
@@ -187,7 +186,9 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
   // The learner's own work, early (after two lessons of the first topic): before the other lines.
   const ownWork = ownWorkEarly(progress, block);
   const ownShown = ownWork && blockPlayable(ownWork, completed, access) ? ownWork : undefined;
+  const offerFits = taps < 3;
   const extras = [
+    ...(offer && offerFits ? [{ id: 'offer', node: offer }] : []),
     ...(linked ? [{ id: 'linked', node: <LinkedLocked unit={linked} lang={lang} onUpgrade={onUpgrade} /> }] : []),
     ...(lines ?? []),
   ].slice(0, Math.max(0, 3 - taps));
@@ -277,16 +278,6 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
       <ChevronIcon size={18} />
     </button>
   );
-  if (offer) {
-    return (
-      <div className="path route home3 home-offer" ref={ref} dir={rtl ? 'rtl' : undefined}>
-        {offer}
-        {note}
-        {otherTopic}
-      </div>
-    );
-  }
-
   return (
     <div className="path route home3" ref={ref} dir={rtl ? 'rtl' : undefined}>
       {unlocked && <UnlockedNote lang={lang} />}
@@ -365,8 +356,9 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
       {/* One link for every other topic: All topics (it replaces "choose another topic"). While the
           learner's own work is offered early, that topic takes its place: it is the other topic
           that matters most then, and the three things to tap stay three. The link to All topics
-          comes back once that topic is started or the first topic is finished. */}
-      {ownShown ? <OwnWorkLine unit={ownShown} lang={lang} onOpen={() => pick(ownShown)} /> : otherTopic}
+          comes back once that topic is started or the first topic is finished. The home's question
+          of the day takes the same place when the three are full, until it is answered. */}
+      {offer && !offerFits ? offer : ownShown ? <OwnWorkLine unit={ownShown} lang={lang} onOpen={() => pick(ownShown)} /> : otherTopic}
     </div>
   );
 }

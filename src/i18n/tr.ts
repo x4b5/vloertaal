@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Kod doğru değil. Tekrar dene.',
     unlock: 'Aç',
     sector: 'İşin',
-    chooseSector: 'Nerede çalışıyorsun?',
+    chooseSector: 'Hangi sektörde çalışıyorsun?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'Hangi ülkede çalışıyorsun?',
     countryHint: 'O ülkenin kelimelerini ve ipuçlarını görürsün.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Bugünün tekrarı',
     reviewTodayN: 'Tekrar edilecek kelimeler: {n} · birkaç dakika',
     notSureYet: 'Henüz bilmiyorum',
+    lifeChoice: 'Günlük hayat için öğreniyorum', // nieuw, nalezen
+    countryLiveTitle: 'Hangi ülkede yaşıyorsun?', // nieuw, nalezen
     sectorLogistics: 'Lojistik',
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',

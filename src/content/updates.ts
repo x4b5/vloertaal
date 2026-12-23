@@ -19,6 +19,10 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Nieuw bij de start: "Ik leer voor het dagelijks leven". Dan komen eerst de lessen over je familie, de dokter, boodschappen en een huis zoeken. Wie "Weet ik nog niet" kiest, krijgt geen lessen van losse sectoren meer in de route. Die staan nu bij Andere sectoren.',
+      'De vraag "Waar werk je?" heet nu "In welke sector werk je?". Zo lijkt ze niet meer op de vraag naar het land waar je werkt.',
+      'Na de eerste les ben je sneller bij de volgende les: het verhaal begint nu op de tweede dag dat je oefent.',
+      'Op de startpagina blijft de volgende les altijd staan. Een vraag van de app, zoals "Bewaar je voortgang", staat er als regel onder. Er komt hooguit één vraag per dag.',
       'Vloertaal heeft een nieuw icoon: Bram zwaait naar je. Staat Vloertaal al op je beginscherm en zie je nog het oude icoon? Haal het dan weg en zet het er opnieuw op.',
       'Het eerste scherm is mooier. Amina, Bram, Jada en Henk komen tevoorschijn en Bram zwaait naar je. Daarbij hoor je één keer per dag een warm welkomstgeluid. Laat je telefoon nog geen geluid toe? Dan hoor je het bij je eerste tik. Wil je dat niet? Zet dan bij Instellingen het geluid of de beweging uit.',
       'Nieuw: lessen over Zuid-Limburg. Woon of werk je daar? Kies dan bij Instellingen, bij "Waar woon je?", voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',

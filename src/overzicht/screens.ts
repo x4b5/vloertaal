@@ -30,14 +30,15 @@ export const START_STEPS: Record<OnbStep, string> = {
   gender: 'Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.',
   read: 'Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen). Voorlezen werkt ook buiten de les: bij sector, land, herinnering, Gelukt?, Probeer het vandaag en Welkom terug zegt de app de vraag één keer vanzelf, en elk antwoord heeft een voorleesknop.',
   gate: 'De code. Staat uit zolang alles open is voor iedereen.',
-  sector: 'In welke sector werk je (of wil je werken)?',
-  country: 'In welk land werk je: Nederland of België?',
+  sector: 'In welke sector werk je (of wil je werken)? Bovenaan staat ook "Ik leer voor het dagelijks leven": dan komen eerst de lessen over je familie, de dokter, boodschappen en huis zoeken. Bij "Weet ik nog niet" staan de lessen van losse sectoren niet in de route, maar bij Andere sectoren.',
+  country: 'In welk land werk je: Nederland of België? Wie voor het dagelijks leven leert, leest: "In welk land woon je?"',
   phone: 'Geen vraag maar een mededeling met één knop: wat je leert, staat alleen op deze telefoon.',
   done: 'Klaar: de app opent het lespad.',
 };
 
 export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
-  home: { groep: 'leren', naam: 'Route (thuis)', wat: 'De volgende les, de herhaling van vandaag, en hooguit één kaart of regel met een aanbod.', via: 'De app opent hier.' },
+  home: { groep: 'leren', naam: 'Route (thuis)', wat: 'De volgende les, de herhaling van vandaag, en daaronder hooguit één regel met een vraag of aanbod.', via: 'De app opent hier.' },
+  offer: { groep: 'leren', naam: 'Een vraag van de startpagina', wat: 'Er is iets veranderd, De werkregels, Bewaar je voortgang of Waarom leer jij Nederlands?, op een eigen pagina.', via: 'De regel onder de volgende les op Route.' },
   all: { groep: 'leren', naam: 'Alle onderwerpen', wat: 'Elk onderwerp, op thema of op volgorde.', via: 'De link onderaan Route.' },
   topic: { groep: 'leren', naam: 'Een onderwerp', wat: 'De lessen van één onderwerp.', via: 'Alle onderwerpen, of een link van de begeleider.' },
   lesson: { groep: 'leren', naam: 'Een les', wat: 'De oefeningen van één les, of de herhaling van vandaag.', via: 'Route of een onderwerp.' },
@@ -51,7 +52,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
   certificate: { groep: 'na de les', naam: 'Certificaat', wat: 'Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder.', via: 'Certificaat behaald, of Instellingen.' },
   pocket: { groep: 'na de les', naam: 'Spiekkaartje', wat: 'De vijf handigste zinnen van een onderwerp.', via: 'Certificaat behaald.' },
   colleague: { groep: 'na de les', naam: 'Voor je collega', wat: 'Een kaart om aan een collega te laten zien.', via: 'Het eerste certificaat, of Hulp.' },
-  story: { groep: 'na de les', naam: 'Het verhaal', wat: 'Een kort deel van een vervolgverhaal, met een open eind.', via: 'Na de eerste les of herhaling van de dag (alleen Taal).' },
+  story: { groep: 'na de les', naam: 'Het verhaal', wat: 'Een kort deel van een vervolgverhaal, met een open eind.', via: 'Vanaf de tweede oefendag, na de eerste les of herhaling van de dag (alleen Taal).' },
   streak: { groep: 'na de les', naam: 'Dagen op rij', wat: 'De reeks ging omhoog. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?".', via: 'Na de eerste les van de dag.' },
   keep: { groep: 'na de les', naam: 'Zo blijf je oefenen', wat: 'Het aanbod van een herinnering en de app op het beginscherm. Op Android eerst drie plaatjes voor de agenda: hij gaat open, tik op Opslaan, kom terug.', via: 'Eén keer, na een les.' },
 

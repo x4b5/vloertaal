@@ -137,7 +137,7 @@ export const uiNl: Record<UiKey, UiText> = {
   cultureTipsHint: 'De regels uit je lessen. Tik op een regel om hem nog eens te lezen.', // regels
   about: 'Over Vloertaal',
   sector: 'Je werk',
-  chooseSector: 'Waar werk je?',
+  chooseSector: 'In welke sector werk je?',
   countryTitle: 'In welk land werk je?',
   countryHint: 'Je krijgt de werkregels van dat land.',
   onePhoneTitle: 'Wat je leert, staat alleen op deze telefoon.',
@@ -154,6 +154,8 @@ export const uiNl: Record<UiKey, UiText> = {
   reviewToday: 'Herhaal vandaag',
   reviewTodayN: 'Vragen om te herhalen: {n} · een paar minuten', // regels: the review asks questions of finished lessons
   notSureYet: 'Weet ik nog niet',
+  lifeChoice: 'Ik leer voor het dagelijks leven',
+  countryLiveTitle: 'In welk land woon je?',
   sectorLogistics: 'Logistiek',
   sectorConstruction: 'Bouw',
   sectorProduction: 'Productie',
