@@ -71,6 +71,7 @@ const KEY_LINES: Record<KeyName, Line> = {
   countOff: { store: 'telefoon', kind: 'keuze', file: 'src/lib/count.ts', wat: 'De anonieme telling uitgezet.' },
   access: { store: 'telefoon', kind: 'keuze', file: 'src/lib/access.ts', wat: 'Het niveau van de ingevulde code (volledig, proef of sneak preview).' },
   greeted: { store: 'telefoon', kind: 'gezien', file: 'src/lib/greeting.ts', wat: 'De dag waarop Bram voor het laatst groette.' },
+  welcomed: { store: 'telefoon', kind: 'gezien', file: 'src/lib/welcome.ts', wat: 'De dag waarop het welkomstgeluid voor het laatst klonk.' },
   feel: { store: 'telefoon', kind: 'gezien', file: 'src/lib/feel.ts', wat: 'Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd.' },
   keepOffered: { store: 'telefoon', kind: 'gezien', file: 'src/lib/keepOffered.ts', wat: 'Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil.' },
   backupNudge: { store: 'telefoon', kind: 'gezien', file: 'src/lib/backupNudge.ts', wat: 'Wanneer "Bewaar je voortgang" is getoond, en of het is weggetikt.' },

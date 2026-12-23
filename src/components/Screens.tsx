@@ -67,6 +67,7 @@ import { FlameIcon } from './StreakArt';
 import { PhraseList } from './Phrases';
 import { KlankHubIcon } from './KlankScreens';
 import { ChromeBack, ChromeHead } from './ChromeBack';
+import { Crew } from './Crew';
 import { MissingLanguage } from './MissingLanguage';
 import { ScrollBox } from './ScrollBox';
 import { pushSubStep } from '../lib/onbHistory';
@@ -232,6 +233,22 @@ function LangMark({ code }: { code: UiCode | null }) {
   );
 }
 
+/** The first screen of this open has shown its way in (once: Back to it shows it standing). */
+let cameIn = false;
+
+/** The name on its sign with the four colleagues behind it, as on the splash (src/components/Splash.tsx),
+ *  which it takes over from: on the first screen it slides from the middle up to its place. */
+function CrewSign() {
+  const [first] = useState(!cameIn);
+  useEffect(() => { cameIn = true; }, []);
+  return (
+    <div className={`crew-sign ${first ? 'crew-sign-in' : ''}`}>
+      <Crew />
+      <h1 className="crew-board"><Wordmark /></h1>
+    </div>
+  );
+}
+
 /**
  * First run, before anything else: the language you get help in (the owner's choice, 1 November
  * 2026: without it the rest is not clear). The phone's own languages give a guess ("Polski?"
@@ -328,8 +345,8 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
     return (
       <div className="screen onboarding max3-page onb-lang-list">
         {g && !listNow && <ChromeHead onBack={() => ((history.state as { langList?: number } | null)?.langList ? history.back() : setList(false))} />}
-        <div className="hero">
-          <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
+        <div className="hero hero-crew">
+          <CrewSign />
           <p className="tagline" lang="en">{ui('appTagline').en}</p>
         </div>
         <h2 className="onboarding-title" lang="en">{ui('chooseLanguage').en}</h2>
@@ -367,8 +384,8 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   const q = g.dir === 'rtl' ? '\u061f' : '?';
   return (
     <div className="screen onboarding max3-page lang-guess">
-      <div className="hero">
-        <h1 className="hero-logo"><LogoMark size={52} /><Wordmark /></h1>
+      <div className="hero hero-crew">
+        <CrewSign />
         {/* What the app is, in the guessed language (large), the English small under it. */}
         <p className="tagline onb-tagline"><Bi text={ui('appTagline', g)} /></p>
       </div>

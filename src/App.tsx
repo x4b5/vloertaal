@@ -3,6 +3,7 @@ import { findLesson, playLesson, taalCourseUnits } from './content/curriculum';
 import { ensureLanguage, ensureStoryTexts, ensureWorkSectors, getHelpLanguage, isLanguageLoaded, isStoryTextsLoaded, isWorkSectorsLoaded, langTag } from './i18n';
 import { setRulesCountry } from './content/rulesCourse';
 import { Splash } from './components/Splash';
+import { welcomeOnFirstTap } from './lib/welcome';
 import { loadPictures, usePicturesLoaded } from './pictures';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
@@ -939,6 +940,12 @@ export default function App() {
   useEffect(() => {
     const cancel = whenIdle(unpackIndexSoon, 300);
     return cancel;
+  }, []);
+
+  // The warm welcome, with the first tap of the day (src/lib/welcome.ts).
+  useEffect(() => {
+    const stop = welcomeOnFirstTap();
+    return stop;
   }, []);
 
   if (coachDirect && view.name !== 'admin') {

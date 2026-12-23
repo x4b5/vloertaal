@@ -10,7 +10,7 @@ Vijf lijsten, in gewone taal:
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
 4. [Alle schermen](#4-alle-schermen): 37 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 52 plekken
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 53 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -216,7 +216,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 51 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 52 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -244,11 +244,12 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De anonieme telling uitgezet. | blijft staan | `vloertaal:count-off` | `src/lib/count.ts` |
 | Het niveau van de ingevulde code (volledig, proef of sneak preview). | blijft staan | `vloertaal.access` | `src/lib/access.ts` |
 
-### Al gezien of al gevraagd (12)
+### Al gezien of al gevraagd (13)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
 | De dag waarop Bram voor het laatst groette. | blijft staan | `vloertaal:greeted` | `src/lib/greeting.ts` |
+| De dag waarop het welkomstgeluid voor het laatst klonk. | blijft staan | `vloertaal:welkom` | `src/lib/welcome.ts` |
 | Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd. | blijft staan | `vloertaal:gevoel` | `src/lib/feel.ts` |
 | Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil. | blijft staan | `vloertaal.keepOffered` | `src/lib/keepOffered.ts` |
 | Wanneer "Bewaar je voortgang" is getoond, en of het is weggetikt. | blijft staan | `vloertaal:backup-nudge` | `src/lib/backupNudge.ts` |
