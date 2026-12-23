@@ -6188,6 +6188,441 @@ const caseworkerUnit = unit('caseworker', 'Your caseworker', 'De klantmanager', 
   ),
 ]);
 
+// The eight topics that were still missing (23 December 2026, the owner's choice): everyday Dutch
+// next to the work floor. "Jezelf en je familie", "Boodschappen en kleren" and "Tijd, maanden en
+// getallen" come early in the course (after "Feedback en overleg"), because beginners need them
+// first; "Bij de dokter", "Een huis zoeken en houden", "DigiD en toeslagen", "Veilig thuis" and
+// "Noodsituaties" at the end of the basis units. Words that other lessons already teach (the numbers
+// 1 to 20, "de huisarts", "de apotheek", "de huur", "de borg", "112") come back in the sentences and
+// tips only. The drawings: src/pictures/<unit>; the plan: docs/dagelijks-leven.md.
+// Jezelf en je familie (u.family): who you are, your family, and your partner, children and friends.
+const familyUnit = unit('family', 'You and your family', 'Jezelf en je familie', '👪', '#b0506a', [
+  lesson(
+    'aboutme',
+    'About you',
+    [
+      ['wonen', 'wonen', 'to live (somewhere)', '🏘️', 'hook'],
+      ['taal', 'de taal', 'the language', '🗣️', 'hook'],
+      ['hobby', 'de hobby', 'the hobby (what you like to do in your free time)', '🎨', 'hook'],
+      ['muziek', 'de muziek', 'the music', '🎵'],
+      ['voetballen', 'voetballen', 'to play football', '⚽'],
+      ['leeftijd', 'de leeftijd', 'the age (how old you are)', '🎂', 'hook'],
+    ],
+    [
+      ['Ik woon in Utrecht.', 'I live in Utrecht.'],
+      ['Ik spreek twee talen.', 'I speak two languages.'],
+      ['Mijn hobby is muziek.', 'My hobby is music.'],
+    ],
+    [['Waar kom je vandaan?', 'Where do you come from?'], ['Uit Marokko. Nu woon ik in Breda.', 'From Morocco. Now I live in Breda.']],
+  ),
+  lesson(
+    'myfamily',
+    'Your family',
+    [
+      ['moeder', 'de moeder', 'the mother', '👩'],
+      ['vader', 'de vader', 'the father', '👨'],
+      ['broer', 'de broer', 'the brother', '👦', 'hook'],
+      ['zus', 'de zus', 'the sister', '👧', 'hook'],
+      ['zoon', 'de zoon', 'the son', '🧒', 'hook'],
+      ['dochter', 'de dochter', 'the daughter', '👧🏽', 'hook'],
+    ],
+    [
+      ['Mijn zus woont in Polen.', 'My sister lives in Poland.'],
+      ['Mijn broer werkt in de bouw.', 'My brother works in construction.'],
+      ['Mijn dochter is vijf jaar.', 'My daughter is five years old.'],
+    ],
+    [['Heb je broers of zussen?', 'Do you have brothers or sisters?'], ['Ja, één broer en twee zussen.', 'Yes, one brother and two sisters.']],
+  ),
+  lesson(
+    'together',
+    'Partner, children and friends',
+    [
+      ['getrouwd', 'getrouwd', 'married', '💍'],
+      ['gescheiden', 'gescheiden', 'divorced', '💔', 'hook'],
+      ['vriend', 'de vriend', 'the friend (a man; also: the boyfriend)', '🧑‍🤝‍🧑', 'hook'],
+      ['kinderen', 'de kinderen', 'the children', '🧒👧'],
+      ['baby', 'de baby', 'the baby', '👶'],
+      ['oma', 'de oma', 'the grandmother', '👵'],
+    ],
+    [
+      ['Ik ben getrouwd.', 'I am married.'],
+      ['Wij hebben drie kinderen.', 'We have three children.'],
+      ['Mijn oma woont bij ons.', 'My grandmother lives with us.'],
+    ],
+    [['Wat ga je dit weekend doen?', 'What are you going to do this weekend?'], ['Ik ga naar een vriend. Hij heeft een baby.', 'I am going to see a friend. He has a baby.']],
+  ),
+]);
+
+// Boodschappen en kleren (u.groceries): food, the supermarket and clothes, as a customer.
+const groceriesUnit = unit('groceries', 'Food and clothes', 'Boodschappen en kleren', '🧺', '#5a8f3c', [
+  lesson(
+    'foodday',
+    'Food every day',
+    [
+      ['brood', 'het brood', 'the bread', '🍞'],
+      ['melk', 'de melk', 'the milk', '🥛'],
+      ['kaas', 'de kaas', 'the cheese', '🧀'],
+      ['groente', 'de groente', 'the vegetables', '🥦'],
+      ['fruit', 'het fruit', 'the fruit', '🍎'],
+      ['rijst', 'de rijst', 'the rice', '🍚'],
+    ],
+    [
+      ['Ik neem brood mee.', 'I am bringing bread.'],
+      ['Wil je ook wat fruit?', 'Would you like some fruit too?'],
+      ['Er is geen melk meer.', 'There is no milk left.'],
+    ],
+    [['Wat eet jij in de pauze?', 'What do you eat in the break?'], ['Brood met kaas. En jij?', 'Bread with cheese. And you?']],
+  ),
+  lesson(
+    'supermarket',
+    'In the supermarket',
+    [
+      ['supermarkt', 'de supermarkt', 'the supermarket', '🏪'],
+      ['boodschappen', 'de boodschappen', 'the groceries (the things you buy for at home)', '🛍️'],
+      ['boodschappenlijstje', 'het boodschappenlijstje', 'the shopping list', '📝'],
+      ['mandje', 'het mandje', 'the basket', '🧺'],
+      ['zelfscankassa', 'de zelfscankassa', 'the self-checkout (you scan and pay yourself)', '🤖'],
+      ['goedkoop', 'goedkoop', 'cheap', '🪙', 'hook'],
+    ],
+    [
+      ['Waar ligt de rijst?', 'Where is the rice?'],
+      ['Ik doe boodschappen na mijn werk.', 'I do the shopping after work.'],
+      ['Deze kaas is goedkoop.', 'This cheese is cheap.'],
+    ],
+    [['Wilt u de bon mee?', 'Would you like the receipt?'], ['Ja, graag. En een tas, alstublieft.', 'Yes, please. And a bag, please.']],
+  ),
+  lesson(
+    'clothes',
+    'Buying clothes',
+    [
+      ['kleren', 'de kleren', 'the clothes', '👚'],
+      ['broek', 'de broek', 'the trousers', '👖'],
+      ['trui', 'de trui', 'the sweater', '🧶'],
+      ['schoenen', 'de schoenen', 'the shoes', '👞'],
+      ['sokken', 'de sokken', 'the socks', '🧦'],
+      ['shirt', 'het shirt', 'the shirt, the T-shirt', '👕'],
+    ],
+    [
+      ['Ik zoek een zwarte broek.', 'I am looking for black trousers.'],
+      ['Heeft u deze trui een maat groter?', 'Do you have this sweater one size bigger?'],
+      ['Deze schoenen zijn te klein.', 'These shoes are too small.'],
+    ],
+    [['Kan ik u ergens mee helpen?', 'Can I help you with something?'], ['Ja, ik zoek een warme trui.', 'Yes, I am looking for a warm sweater.']],
+  ),
+]);
+
+// Tijd, maanden en getallen (u.clock): the clock, the months and the numbers above twenty.
+const clockUnit = unit('clock', 'Time, months and numbers', 'Tijd, maanden en getallen', '🕗', '#3f6fa8', [
+  lesson(
+    'clocktime',
+    'What time is it?',
+    [
+      ['klok', 'de klok', 'the clock', '🕰️'],
+      ['kwartover', 'kwart over acht', 'a quarter past eight (8:15)', '🕣'],
+      ['kwartvoor', 'kwart voor negen', 'a quarter to nine (8:45)', '🕘'],
+      ['halfacht', 'half acht', 'half past seven (7:30)', '🕢'],
+      ['ochtend', 'de ochtend', 'the morning', '🌅'],
+      ['avond', 'de avond', 'the evening', '🌆'],
+    ],
+    [
+      ['Hoe laat is het?', 'What time is it?'],
+      ['Het is half acht.', 'It is half past seven.'],
+      ['Ik begin om kwart over acht.', 'I start at a quarter past eight.'],
+    ],
+    [['Hoe laat begin je morgen?', 'What time do you start tomorrow?'], ['Om half acht. Ik kom met de bus.', 'At half past seven. I am coming by bus.']],
+  ),
+  lesson(
+    'months1',
+    'January to June',
+    [
+      ['januari', 'januari', 'January', '❄️', 'hook'],
+      ['februari', 'februari', 'February', '⛸️', 'hook'],
+      ['maart', 'maart', 'March', '🌱', 'hook'],
+      ['april', 'april', 'April', '🌷', 'hook'],
+      ['mei', 'mei', 'May', '🌳', 'hook'],
+      ['juni', 'juni', 'June', '☀️', 'hook'],
+    ],
+    [
+      ['Ik ben jarig in maart.', 'My birthday is in March.'],
+      ['In mei heb ik een week vrij.', 'In May I have a week off.'],
+      ['Mijn contract begint op één juni.', 'My contract starts on the first of June.'],
+    ],
+    [['In welke maand ben je jarig?', 'In which month is your birthday?'], ['In april. En jij?', 'In April. And you?']],
+  ),
+  lesson(
+    'months2',
+    'July to December',
+    [
+      ['juli', 'juli', 'July', '🏖️', 'hook'],
+      ['augustus', 'augustus', 'August', '🌻', 'hook'],
+      ['september', 'september', 'September', '🍂', 'hook'],
+      ['oktober', 'oktober', 'October', '🎃', 'hook'],
+      ['november', 'november', 'November', '🌧️', 'hook'],
+      ['december', 'december', 'December', '🎄', 'hook'],
+    ],
+    [
+      ['In augustus ga ik op vakantie.', 'In August I am going on holiday.'],
+      ['In december is het druk.', 'In December it is busy.'],
+      ['Mijn contract stopt in oktober.', 'My contract ends in October.'],
+    ],
+    [['Wanneer ga je op vakantie?', 'When are you going on holiday?'], ['In juli, twee weken.', 'In July, for two weeks.']],
+  ),
+  lesson(
+    'bignumbers',
+    'Big numbers',
+    [
+      ['veertig', 'veertig', 'forty (40)', '4️⃣', 'hook'],
+      ['vijftig', 'vijftig', 'fifty (50)', '5️⃣', 'hook'],
+      ['zestig', 'zestig', 'sixty (60)', '6️⃣', 'hook'],
+      ['negentig', 'negentig', 'ninety (90)', '9️⃣', 'hook'],
+      ['honderd', 'honderd', 'hundred (100)', '💯', 'hook'],
+      ['duizend', 'duizend', 'thousand (1,000)', '🔢', 'hook'],
+    ],
+    [
+      ['Er staan honderd dozen.', 'There are a hundred boxes.'],
+      ['Dat kost vijftig euro.', 'That costs fifty euros.'],
+      ['Er kwamen duizend mensen.', 'A thousand people came.'],
+    ],
+    [['Hoeveel zijn het er?', 'How many are there?'], ['Tachtig. Ik heb ze twee keer geteld.', 'Eighty. I counted them twice.']],
+  ),
+]);
+
+// Bij de dokter (u.doctor): what is wrong, the GP, and having a baby.
+const doctorUnit = unit('doctor', 'At the doctor\'s', 'Bij de dokter', '🩺', '#2f8f8a', [
+  lesson(
+    'symptoms',
+    'Saying what is wrong',
+    [
+      ['hoesten', 'hoesten', 'to cough', '😷'],
+      ['keelpijn', 'de keelpijn', 'the sore throat', '🧣'],
+      ['oorpijn', 'de oorpijn', 'the earache', '👂'],
+      ['jeuk', 'de jeuk', 'the itch', '🐜'],
+      ['pijnstiller', 'de pijnstiller', 'the painkiller (a medicine against pain)', '💊'],
+      ['allergisch', 'allergisch', 'allergic (your body reacts badly to something)', '🤧', 'hook'],
+    ],
+    [
+      ['Ik hoest al twee weken.', 'I have been coughing for two weeks.'],
+      ['Ik heb jeuk aan mijn arm.', 'I have an itch on my arm.'],
+      ['Ik ben allergisch voor noten.', 'I am allergic to nuts.'],
+    ],
+    [['Sinds wanneer heeft u last?', 'Since when has it bothered you?'], ['Sinds drie dagen. Het wordt erger.', 'For three days. It is getting worse.']],
+  ),
+  lesson(
+    'gpvisit',
+    'At the GP\'s',
+    [
+      ['doktersassistente', 'de doktersassistente', 'the doctor\'s assistant', '👩‍⚕️'],
+      ['verwijzing', 'de verwijzing', 'the referral (a letter from your GP for the hospital)', '📨', 'hook'],
+      ['specialist', 'de specialist', 'the specialist (a doctor in the hospital for one kind of problem)', '🫀', 'hook'],
+      ['bloedprikken', 'bloed prikken', 'to take blood (for a test)', '🩸'],
+      ['bijsluiter', 'de bijsluiter', 'the leaflet (the paper in the box of medicine)', '📃'],
+      ['onderzoek', 'het onderzoek', 'the examination (the doctor looks what is wrong)', '🔬'],
+    ],
+    [
+      ['Heb ik een verwijzing nodig?', 'Do I need a referral?'],
+      ['Hoe vaak moet ik dit medicijn nemen?', 'How often must I take this medicine?'],
+      ['Kunt u het nog een keer uitleggen?', 'Could you explain it once more?'],
+    ],
+    [['Gebruikt u medicijnen?', 'Do you use any medicines?'], ['Ja, elke ochtend één pil.', 'Yes, one pill every morning.']],
+  ),
+  lesson(
+    'pregnancy',
+    'Having a baby',
+    [
+      ['zwangerschap', 'de zwangerschap', 'the pregnancy', '🤰'],
+      ['verloskundige', 'de verloskundige', 'the midwife (she helps you in the pregnancy and at the birth)', '👩‍🍼'],
+      ['echo', 'de echo', 'the ultrasound (a picture of the baby in the belly)', '🖥️'],
+      ['bevallen', 'bevallen', 'to give birth', '🏥', 'hook'],
+      ['kraamzorg', 'de kraamzorg', 'the maternity care (help at home in the first days after the birth)', '🍼', 'hook'],
+      ['consultatiebureau', 'het consultatiebureau', 'the child health centre (they check how your baby is growing)', '⚖️', 'hook'],
+    ],
+    [
+      ['Mijn vrouw is zwanger.', 'My wife is pregnant.'],
+      ['Wanneer is de volgende echo?', 'When is the next ultrasound?'],
+      ['Hoe regel ik kraamzorg?', 'How do I arrange maternity care?'],
+    ],
+    [['Wanneer komt de baby?', 'When is the baby due?'], ['In september. Het is onze eerste.', 'In September. It is our first.']],
+  ),
+]);
+
+// Een huis zoeken en houden (u.findhome): looking for a home, a problem with it, and the energy bill.
+const findhomeUnit = unit('findhome', 'Finding and keeping a home', 'Een huis zoeken en houden', '🔑', '#8a6a3f', [
+  lesson(
+    'homesearch',
+    'Looking for a home',
+    [
+      ['appartement', 'het appartement', 'the flat, the apartment', '🏢'],
+      ['woningcorporatie', 'de woningcorporatie', 'the housing association (an organisation that rents out affordable homes)', '🏘️', false],
+      ['socialehuur', 'de sociale huur', 'the social housing (homes with a lower rent)', '🏠', false],
+      ['wachtlijst', 'de wachtlijst', 'the waiting list', '📋', 'hook'],
+      ['makelaar', 'de makelaar', 'the estate agent (someone who sells or rents out homes)', '🤵'],
+      ['bezichtiging', 'de bezichtiging', 'the viewing (you go and look at the home)', '👀'],
+    ],
+    [
+      ['Ik zoek een appartement met twee kamers.', 'I am looking for a flat with two rooms.'],
+      ['Hoe lang is de wachtlijst?', 'How long is the waiting list?'],
+      ['Wanneer is de bezichtiging?', 'When is the viewing?'],
+    ],
+    [['Staat u al op de wachtlijst?', 'Are you on the waiting list already?'], ['Ja, sinds vorig jaar.', 'Yes, since last year.']],
+  ),
+  lesson(
+    'rentproblem',
+    'A problem with your home',
+    [
+      ['verhuurder', 'de verhuurder', 'the landlord (the person or company you rent from)', '🧑‍💼', 'hook'],
+      ['huurverhoging', 'de huurverhoging', 'the rent increase', '📈', 'hook'],
+      ['huurcommissie', 'de Huurcommissie', 'the rent tribunal (it decides when you and your landlord disagree)', '⚖️', false],
+      ['servicekosten', 'de servicekosten', 'the service costs (money on top of the rent, for example for cleaning the stairs)', '🧹', false],
+      ['onderhoud', 'het onderhoud', 'the maintenance (keeping something in good condition)', '🔧'],
+      ['buren', 'de buren', 'the neighbours', '👋🏠'],
+    ],
+    [
+      ['De verwarming doet het niet.', 'The heating is not working.'],
+      ['Wanneer komt u het repareren?', 'When are you coming to repair it?'],
+      ['Ik begrijp de huurverhoging niet.', 'I do not understand the rent increase.'],
+    ],
+    [['Wat is het probleem met de woning?', 'What is the problem with the home?'], ['Er is schimmel in de slaapkamer. Ik heb foto\'s.', 'There is mould in the bedroom. I have photos.']],
+  ),
+  lesson(
+    'energybill',
+    'The energy bill',
+    [
+      ['energierekening', 'de energierekening', 'the energy bill (for electricity and gas)', '🧾'],
+      ['gas', 'het gas', 'the gas (for cooking and heating)', '🔥'],
+      ['energiecontract', 'het energiecontract', 'the energy contract', '🖊️', false],
+      ['termijnbedrag', 'het termijnbedrag', 'the monthly amount (what you pay in advance each month)', '💶', 'hook'],
+      ['verbruik', 'het verbruik', 'the usage (how much you use)', '📊', 'hook'],
+      ['zuinig', 'zuinig', 'economical (you use only what you need)', '💡', 'hook'],
+    ],
+    [
+      ['Doe het licht uit, dat is zuinig.', 'Turn off the light, that saves energy.'],
+      ['Mijn termijnbedrag is te hoog.', 'My monthly amount is too high.'],
+      ['Hoeveel gas verbruiken wij?', 'How much gas do we use?'],
+    ],
+    [['Waarom is je rekening zo hoog?', 'Why is your bill so high?'], ['Het was een koude winter.', 'It was a cold winter.']],
+  ),
+]);
+
+// DigiD en toeslagen (u.digid): the DigiD, child benefit and the allowances.
+const digidUnit = unit('digid', 'DigiD and allowances', 'DigiD en toeslagen', '🔐', '#c4622d', [
+  lesson(
+    'digidlogin',
+    'Your DigiD',
+    [
+      ['digid', 'de DigiD', 'the DigiD (your login for the government)', '🔐', 'hook'],
+      ['activeren', 'activeren', 'to activate (to make it work)', '▶️', 'hook'],
+      ['activeringscode', 'de activeringscode', 'the activation code (it comes in a letter)', '🔢✉️', 'hook'],
+      ['machtigen', 'machtigen', 'to authorise (to let someone arrange something for you)', '🤝📄', 'hook'],
+      ['loket', 'het loket', 'the counter (where you get help at an office)', '🏛️'],
+      ['berichtenbox', 'de Berichtenbox', 'the message box (where you read digital mail from the government)', '📥', 'hook'],
+    ],
+    [
+      ['Ik wil DigiD aanvragen.', 'I want to apply for DigiD.'],
+      ['De activeringscode is nog niet binnen.', 'The activation code has not come yet.'],
+      ['Bij welk loket moet ik zijn?', 'Which counter do I need?'],
+    ],
+    [['Mag ik jouw DigiD even gebruiken?', 'May I use your DigiD for a moment?'], ['Nee, die is alleen van mij.', 'No, that is only mine.']],
+  ),
+  lesson(
+    'childmoney',
+    'Child benefit and allowances',
+    [
+      ['kinderbijslag', 'de kinderbijslag', 'the child benefit (money for parents from the SVB)', '👧💶', false],
+      ['kinderopvangtoeslag', 'de kinderopvangtoeslag', 'the childcare allowance (help with the costs of childcare)', '🧸', false],
+      ['kwartaal', 'het kwartaal', 'the quarter (three months)', '📆', 'hook'],
+      ['schatten', 'schatten', 'to estimate (to say about how much it is)', '🤔', 'hook'],
+      ['stopzetten', 'stopzetten', 'to stop (an allowance or a subscription)', '⏹️', 'hook'],
+      ['ouders', 'de ouders', 'the parents', '👨‍👩‍👧'],
+    ],
+    [
+      ['Heb ik recht op een toeslag?', 'Do I have a right to an allowance?'],
+      ['Ik wil kinderbijslag aanvragen.', 'I want to apply for child benefit.'],
+      ['Mijn inkomen is hoger geworden.', 'My income has gone up.'],
+    ],
+    [['Hoeveel verdient u dit jaar?', 'How much do you earn this year?'], ['Ik weet het niet precies. Ik schat het.', 'I do not know exactly. I am estimating it.']],
+  ),
+]);
+
+// Veilig thuis (u.safehome): violence at home and where to get help.
+const safehomeUnit = unit('safehome', 'Safe at home', 'Veilig thuis', '🏡', '#7a5a9e', [
+  lesson(
+    'homesafe',
+    'When home is not safe',
+    [
+      ['ruzie', 'de ruzie', 'the argument, the fight (with words)', '🗯️'],
+      ['slaan', 'slaan', 'to hit', '✋', false],
+      ['verbieden', 'verbieden', 'to forbid (to say that something is not allowed)', '🚫', 'hook'],
+      ['opsluiten', 'opsluiten', 'to lock someone in', '🔒', false],
+      ['huilen', 'huilen', 'to cry', '😢'],
+      ['huiselijkgeweld', 'het huiselijk geweld', 'the domestic violence (violence by your partner or family)', '🏚️', false],
+    ],
+    [
+      ['Ik ben bang om naar huis te gaan.', 'I am afraid to go home.'],
+      ['Het is niet mijn schuld.', 'It is not my fault.'],
+      ['Kan ik met iemand praten?', 'Can I talk to someone?'],
+    ],
+    [['Gaat het wel goed thuis?', 'Is everything all right at home?'], ['Nee, niet goed. Ik wil graag praten.', 'No, not good. I would like to talk.']],
+  ),
+  lesson(
+    'safehelp',
+    'Getting help',
+    [
+      ['wijkteam', 'het wijkteam', 'the neighbourhood team (it helps with problems at home, for free)', '🫂', false],
+      ['maatschappelijkwerker', 'de maatschappelijk werker', 'the social worker (someone who helps you with problems)', '🧑‍💻', 'hook'],
+      ['opvang', 'de opvang', 'the shelter (a safe place to stay for some time)', '🛏️', 'hook'],
+      ['scheiding', 'de scheiding', 'the divorce, the separation', '✂️', 'hook'],
+      ['aangiftedoen', 'aangifte doen', 'to report a crime (to the police)', '👮'],
+      ['steunen', 'steunen', 'to support', '🤗', 'hook'],
+    ],
+    [
+      ['Is dit gesprek geheim?', 'Is this talk secret?'],
+      ['Ik wil aangifte doen.', 'I want to report a crime.'],
+      ['Waar kan ik vannacht slapen?', 'Where can I sleep tonight?'],
+    ],
+    [['Wilt u dat er iemand meegaat?', 'Would you like someone to come with you?'], ['Ja, graag. Ik ga liever niet alleen.', 'Yes, please. I would rather not go alone.']],
+  ),
+]);
+
+// Noodsituaties (u.alert): the NL-Alert and the emergency kit.
+const alertUnit = unit('alert', 'In an emergency', 'Noodsituaties', '📢', '#c0392b', [
+  lesson(
+    'nlalert',
+    'A warning on your phone',
+    [
+      ['nlalert', 'de NL-Alert', 'the NL-Alert (a warning from the government on your phone)', '📳'],
+      ['binnenblijven', 'binnenblijven', 'to stay inside', '🏠⬅️', 'hook'],
+      ['nieuws', 'het nieuws', 'the news', '📰📺'],
+      ['evacueren', 'evacueren', 'to evacuate (to leave a dangerous area)', '🚌💨', 'hook'],
+      ['ramp', 'de ramp', 'the disaster', '🌋', 'hook'],
+      ['overstroming', 'de overstroming', 'the flood', '🌊'],
+    ],
+    [
+      ['Blijf binnen en doe de ramen dicht.', 'Stay inside and close the windows.'],
+      ['Wat staat er in het bericht?', 'What does the message say?'],
+      ['Waarschuw ook de buren.', 'Warn the neighbours too.'],
+    ],
+    [['Mijn telefoon maakt veel lawaai. Wat is dat?', 'My phone is making a lot of noise. What is that?'], ['Dat is een NL-Alert. Lees het bericht.', 'That is an NL-Alert. Read the message.']],
+  ),
+  lesson(
+    'emergencykit',
+    'Ready for three days',
+    [
+      ['noodpakket', 'het noodpakket', 'the emergency kit (things for when there is no power or water)', '🎒🔦'],
+      ['stroomuitval', 'de stroomuitval', 'the power cut', '🔌'],
+      ['radio', 'de radio', 'the radio', '📻'],
+      ['deken', 'de deken', 'the blanket', '🧣🛌'],
+      ['houdbaar', 'houdbaar', 'that keeps for a long time (it does not go bad quickly)', '🥫', 'hook'],
+      ['powerbank', 'de powerbank', 'the power bank (it charges your phone without a socket)', '🔋'],
+    ],
+    [
+      ['De stroom is uitgevallen.', 'The power has gone out.'],
+      ['Heb jij een zaklamp?', 'Do you have a torch?'],
+      ['We hebben water voor drie dagen.', 'We have water for three days.'],
+    ],
+    [['Heb je thuis een noodpakket?', 'Do you have an emergency kit at home?'], ['Ja, met water, eten en een radio.', 'Yes, with water, food and a radio.']],
+  ),
+]);
+
 // "Waarom? Een reden geven" (u.reason, 4 December 2026): the course asks "waarom?" 36 times, but
 // until now no line had "want", "omdat" or "daarom", so a learner could not give a reason. Four
 // lessons, from easy to harder word order: "want" keeps the order of a normal sentence; "omdat" and
@@ -7121,6 +7556,10 @@ export const workUnits: Unit[] = [
   // Only their place changed: their ids, and so saved progress, are the same.
   pastUnit,
   reasonUnit,
+  // Everyday Dutch for beginners (23 December 2026): yourself, shopping, and time and numbers.
+  familyUnit,
+  groceriesUnit,
+  clockUnit,
   applyUnit,
   { ...byId('u.contract'), lessons: [...byId('u.contract').lessons, ...contractMore] },
   // "Werken via een uitzendbureau" (23 November 2026, the owner's request): a basis unit right after
@@ -7230,6 +7669,12 @@ export const workUnits: Unit[] = [
   feastUnit,
   // "De klantmanager" (21 December 2026), a basis unit at the very end (see "Your caseworker" above).
   caseworkerUnit,
+  // Daily life in the Netherlands (23 December 2026), five basis units at the very end.
+  doctorUnit,
+  findhomeUnit,
+  digidUnit,
+  safehomeUnit,
+  alertUnit,
   // The basis units at four lessons (23 November 2026): their two new lessons at the end (basisFour above).
   // The eight new lessons of 26 November 2026 (topEight above): at the end of their unit too.
   // The four new lessons of 27 November 2026 (extraFour above): the same.

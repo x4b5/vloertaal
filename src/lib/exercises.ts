@@ -686,6 +686,14 @@ export function courseNames(): Set<string> {
       if (/^\p{Lu}\p{Ll}/u.test(w)) names!.add(w);
     });
   }
+  // A word the course also teaches with a small letter is no name: "het loket" (l.digidlogin)
+  // next to "het Juridisch Loket" (l.rights).
+  for (const l of [...allLessons, ...region]) {
+    for (const { nl } of l.words) {
+      const noun = nl.replace(/^(?:de|het) /, '');
+      if (noun !== nl && /^\p{Ll}/u.test(noun)) names.delete(noun.charAt(0).toUpperCase() + noun.slice(1));
+    }
+  }
   return names;
 }
 

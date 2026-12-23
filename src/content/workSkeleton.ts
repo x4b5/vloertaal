@@ -42,6 +42,22 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.thatswhy", title: "That is why" },
       { id: "l.askwhy", title: "May I ask why?" },
   ] },
+  { id: "u.family", title: "You and your family", titleNl: "Jezelf en je familie", emoji: "👪", color: "#b0506a", lessons: [
+      { id: "l.aboutme", title: "About you" },
+      { id: "l.myfamily", title: "Your family" },
+      { id: "l.together", title: "Partner, children and friends" },
+  ] },
+  { id: "u.groceries", title: "Food and clothes", titleNl: "Boodschappen en kleren", emoji: "🧺", color: "#5a8f3c", lessons: [
+      { id: "l.foodday", title: "Food every day" },
+      { id: "l.supermarket", title: "In the supermarket" },
+      { id: "l.clothes", title: "Buying clothes" },
+  ] },
+  { id: "u.clock", title: "Time, months and numbers", titleNl: "Tijd, maanden en getallen", emoji: "🕗", color: "#3f6fa8", lessons: [
+      { id: "l.clocktime", title: "What time is it?" },
+      { id: "l.months1", title: "January to June" },
+      { id: "l.months2", title: "July to December" },
+      { id: "l.bignumbers", title: "Big numbers" },
+  ] },
   { id: "u.apply", title: "Applying for a job", titleNl: "Solliciteren", emoji: "📨", color: "#4a6fa5", lessons: [
       { id: "l.cv", title: "Your CV and letter" },
       { id: "l.interview", title: "The job interview" },
@@ -504,5 +520,27 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.langroute", title: "Your civic integration" },
       { id: "l.towork", title: "From benefit to work" },
       { id: "l.passon", title: "Passing on changes, and objecting" },
+  ] },
+  { id: "u.doctor", title: "At the doctor's", titleNl: "Bij de dokter", emoji: "🩺", color: "#2f8f8a", lessons: [
+      { id: "l.symptoms", title: "Saying what is wrong" },
+      { id: "l.gpvisit", title: "At the GP's" },
+      { id: "l.pregnancy", title: "Having a baby" },
+  ] },
+  { id: "u.findhome", title: "Finding and keeping a home", titleNl: "Een huis zoeken en houden", emoji: "🔑", color: "#8a6a3f", lessons: [
+      { id: "l.homesearch", title: "Looking for a home" },
+      { id: "l.rentproblem", title: "A problem with your home" },
+      { id: "l.energybill", title: "The energy bill" },
+  ] },
+  { id: "u.digid", title: "DigiD and allowances", titleNl: "DigiD en toeslagen", emoji: "🔐", color: "#c4622d", lessons: [
+      { id: "l.digidlogin", title: "Your DigiD" },
+      { id: "l.childmoney", title: "Child benefit and allowances" },
+  ] },
+  { id: "u.safehome", title: "Safe at home", titleNl: "Veilig thuis", emoji: "🏡", color: "#7a5a9e", lessons: [
+      { id: "l.homesafe", title: "When home is not safe" },
+      { id: "l.safehelp", title: "Getting help" },
+  ] },
+  { id: "u.alert", title: "In an emergency", titleNl: "Noodsituaties", emoji: "📢", color: "#c0392b", lessons: [
+      { id: "l.nlalert", title: "A warning on your phone" },
+      { id: "l.emergencykit", title: "Ready for three days" },
   ] },
 ];

@@ -291,6 +291,15 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '🤗': 'w.welkomterug',
   // "Stay calm, also when it is hard" (c.calm, 5 November 2026): a slow breath out (group39).
   '😮‍💨': 'w.ademhalen',
+  // Daily life (23 December 2026): each from a word of the tip's own lesson.
+  '🎨': 'w.hobby',
+  '🥪': 'w.brood',
+  '🛒': 'w.zelfscankassa',
+  '👕': 'w.shirt',
+  '🕢': 'w.halfacht',
+  '🌷': 'w.april',
+  '🤰': 'w.zwangerschap',
+  '📳': 'w.nlalert',
 };
 
 const bare = (emoji: string): string => emoji.replace(/️/g, '');

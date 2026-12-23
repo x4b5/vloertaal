@@ -455,6 +455,45 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.towork': L('C', 'C', 'de bijstand → het leefloon (OCMW); proefplaatsing en werkervaringsplek → de beroepsverkennende stage, de IBO, tewerkstelling via artikel 60'),
     'l.passon': L('C', 'C', 'Participatiewet en Awb → de RMI-wet (leefloon); beroep bij de arbeidsrechtbank in plaats van bezwaar binnen zes weken; Juridisch Loket → justitiehuis'),
   } },
+  // Daily life (23 December 2026): the everyday units are neutral; the other five are about Dutch offices and rules, with no Belgian version yet (BE_TAAL_TODO).
+  'u.family': { kind: 'A', lessons: {
+    'l.aboutme': L('A', 'A'),
+    'l.myfamily': L('A', 'A'),
+    'l.together': L('A', 'A', 'nakijken: "de vriend" (in Vlaanderen ook "de lief")'),
+  } },
+  'u.groceries': { kind: 'A', lessons: {
+    'l.foodday': L('A', 'A'),
+    'l.supermarket': L('A', 'A', 'nakijken: "de bon" ("het kasticket"), "de zelfscankassa"'),
+    'l.clothes': L('A', 'A', 'nakijken: "de trui", "de sokken" ("de kousen"); bedenktijd bij online kopen is ook 14 dagen'),
+  } },
+  'u.clock': { kind: 'A', lessons: {
+    'l.clocktime': L('A', 'A'),
+    'l.months1': L('A', 'A'),
+    'l.months2': L('A', 'A', 'nakijken: "week 32" is in Vlaanderen minder gewoon'),
+    'l.bignumbers': L('A', 'A'),
+  } },
+  'u.doctor': { kind: 'C', lessons: {
+    'l.symptoms': L('B', 'B', 'de assistente aan de telefoon: in Vlaanderen neemt de huisarts vaak zelf op'),
+    'l.gpvisit': L('C', 'C', 'verwijzing verplicht en eigen risico → geen verplichte verwijzing, remgeld en de derdebetaler'),
+    'l.pregnancy': L('C', 'C', 'verloskundige, kraamzorg, consultatiebureau → vroedvrouw of gynaecoloog, kraamzorg via het ziekenhuis, Kind en Gezin'),
+  } },
+  'u.findhome': { kind: 'C', lessons: {
+    'l.homesearch': L('C', 'C', 'woningcorporatie en inschrijven → de woonmaatschappij'),
+    'l.rentproblem': L('C', 'C', 'Huurcommissie → de vrederechter; het Vlaams Woninghuurdecreet'),
+    'l.energybill': L('B', 'B', 'leverancier of gemeente → leverancier, OCMW of CAW; "de energierekening" ("de factuur")'),
+  } },
+  'u.digid': { kind: 'C', lessons: {
+    'l.digidlogin': L('C', 'C', 'DigiD en Berichtenbox → itsme, eID en de eBox'),
+    'l.childmoney': L('C', 'C', 'toeslagen en kinderbijslag van de SVB → het Groeipakket en de sociale toeslag'),
+  } },
+  'u.safehome': { kind: 'C', lessons: {
+    'l.homesafe': L('B', 'C', 'Veilig Thuis → 1712'),
+    'l.safehelp': L('C', 'C', 'wijkteam en Veilig Thuis → CAW en 1712; de eigen verblijfsregels voor slachtoffers in België'),
+  } },
+  'u.alert': { kind: 'C', lessons: {
+    'l.nlalert': L('C', 'C', 'NL-Alert → BE-Alert'),
+    'l.emergencykit': L('B', 'B', 'de regels en de lijst van het noodpakket: Nationaal Crisiscentrum'),
+  } },
   'u.parent': { kind: 'A', lessons: {
     'l.callschool': L('A', 'A', 'nakijken: thuisblijven, de luizen, beterschap; "de klas" van je kind ("de klasgroep")'),
     'l.schoolapp': L('A', 'A', 'nakijken: de schoolapp (vaak "Smartschool"), de nieuwsbrief, de studiedag ("de pedagogische studiedag"), het schoolreisje ("de schooluitstap"), de gymspullen ("de turnzak")'),

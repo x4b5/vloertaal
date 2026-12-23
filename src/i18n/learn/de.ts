@@ -463,6 +463,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Gefragt, wie es in der Schule läuft: was gut geht und was schwierig ist.", // nieuw, nalezen
     'c.towork.a.why': "Gefragt, in welcher Branche: Technik, und der Beruf, den du früher hattest.", // nieuw, nalezen
     'c.passon.a.why': "Gefragt, ob sich etwas geändert hat: ja, du arbeitest jetzt, und wie viele Stunden.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Gefragt, woher du kommst: dein Land, und wo du jetzt wohnst.", // nieuw, nalezen
+    'c.myfamily.a.why': "Gefragt nach Geschwistern: ja, und wie viele.", // nieuw, nalezen
+    'c.together.a.why': "Gefragt nach deinem Wochenende: wen du besuchst, und was es Neues gibt.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Gefragt, was du isst: Du sagst es und fragst das Gleiche zurück.", // nieuw, nalezen
+    'c.supermarket.a.why': "Gefragt, ob du den Bon willst: ja, und du bittest um eine Tüte.", // nieuw, nalezen
+    'c.clothes.a.why': "Gefragt, ob du Hilfe brauchst: ja, und was du suchst.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Gefragt, wann du anfängst: die Uhrzeit, und wie du kommst.", // nieuw, nalezen
+    'c.months1.a.why': "Gefragt nach deinem Geburtstag: der Monat, und du fragst zurück.", // nieuw, nalezen
+    'c.months2.a.why': "Gefragt, wann dein Urlaub ist: der Monat, und wie lange.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Gefragt, wie viele es sind: die Zahl, und dass du nachgezählt hast.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Gefragt, seit wann: wie viele Tage, und dass es schlimmer wird.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Gefragt nach Medikamenten: ja, wie viele und wann.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Gefragt, wann das Baby kommt: der Monat, und dass es das erste ist.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Gefragt, ob du auf der Liste stehst: ja, und seit wann.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Gefragt, was das Problem ist: was du siehst und wo, mit Fotos.", // nieuw, nalezen
+    'c.energybill.a.why': "Gefragt, warum die Rechnung hoch ist: Du nennst den Grund.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Gefragt nach deiner DigiD: nein, denn sie gehört nur dir.", // nieuw, nalezen
+    'c.childmoney.a.why': "Gefragt nach deinem Einkommen: Du weißt es nicht genau, also schätzt du es.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Gefragt, wie es zu Hause ist: nicht gut, und du möchtest reden.", // nieuw, nalezen
+    'c.safehelp.a.why': "Gefragt, ob jemand mitgehen soll: ja, du willst nicht allein gehen.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Gefragt, was der Lärm ist: eine Warnung, und was jetzt zu tun ist.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Gefragt nach einem Notfallpaket: ja, und was drin ist.", // nieuw, nalezen
   },
 };
 

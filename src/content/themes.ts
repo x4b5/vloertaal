@@ -52,7 +52,8 @@ export const THEMES: Theme[] = [
 export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   'theme.start': {
     // "Basis" (u.basis, 5 December 2026): the small words and the numbers 1 to 20, after "Hulp vragen".
-    taal: ['u.firstday', 'u.help', 'u.basis', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
+    // "Jezelf en je familie" (u.family) and "Tijd, maanden en getallen" (u.clock), 23 December 2026: after "Basis".
+    taal: ['u.firstday', 'u.help', 'u.basis', 'u.family', 'u.clock', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
     regels: ['r.start'],
   },
   'theme.safe': {
@@ -83,7 +84,9 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
     // "Ouder en werk" (u.parent, 21 December 2026): after "Meedoen" (school, sports, volunteering).
     // "Feestdagen en geloof" (u.feast, 21 December 2026): after "Ouder en werk".
     // "De klantmanager" (u.caseworker, 21 December 2026): after "Feestdagen en geloof".
-    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'u.parent', 'u.feast', 'u.caseworker', 'rg.zl.u'],
+    // Daily life (docs/dagelijks-leven.md, 23 December 2026): the shop first, then the doctor, the home,
+    // DigiD, a safe home and emergencies, after "De klantmanager".
+    taal: ['u.papers', 'u.health', 'u.money', 'u.travel', 'u.society', 'u.parent', 'u.feast', 'u.caseworker', 'u.groceries', 'u.doctor', 'u.findhome', 'u.digid', 'u.safehome', 'u.alert', 'rg.zl.u'],
     regels: ['r.geld', 'r.digitaal', 'r.meedoen', 'rg.zl.r'],
   },
   'theme.sector': {

@@ -6699,6 +6699,462 @@ const t: CultureTranslation = {
     'c.passon.o2': "Чекай, поки муніципалітет про це запитає.", // nieuw, nalezen
     'c.passon.o3': "Передай це після першого місяця роботи.", // nieuw, nalezen
     'c.passon.w': "Тоді муніципалітет може вчасно порахувати правильну суму, і тобі не доведеться потім повертати гроші.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "Ти і твоя родина", // nieuw, nalezen
+    'l.aboutme': "Про тебе", // nieuw, nalezen
+    'w.wonen': "жити, мешкати", // nieuw, nalezen
+    'w.taal': "мова", // nieuw, nalezen
+    'w.hobby': "хобі (що ти любиш робити у вільний час)", // nieuw, nalezen
+    'w.muziek': "музика", // nieuw, nalezen
+    'w.voetballen': "грати у футбол", // nieuw, nalezen
+    'w.leeftijd': "вік (скільки тобі років)", // nieuw, nalezen
+    's.aboutme.1': "Я живу в Утрехті.", // nieuw, nalezen
+    's.aboutme.2': "Я розмовляю двома мовами.", // nieuw, nalezen
+    's.aboutme.3': "Моє хобі — музика.", // nieuw, nalezen
+    'c.aboutme.q': "Звідки ти?", // nieuw, nalezen
+    'c.aboutme.a': "З Марокко. Тепер я живу в Бреді.", // nieuw, nalezen
+    'c.aboutme': "Постав запитання у відповідь", // nieuw, nalezen
+    'c.aboutme.b': "Люди, з якими ти знайомишся, часто питають, звідки ти або що ти любиш робити. Це приємний спосіб почати розмову. Дай коротку відповідь, а потім теж щось запитай. Так ви пізнаєте одне одного.", // nieuw, nalezen
+    'c.aboutme.p': "А ти? Що ти любиш робити?", // nieuw, nalezen
+    'c.aboutme.s': "На перерві хтось питає, яке в тебе хобі. Що ти робиш?", // nieuw, nalezen
+    'c.aboutme.o1': "Коротко розповідаєш і питаєш те саме.", // nieuw, nalezen
+    'c.aboutme.o2': "Кажеш лише «так» і знову дивишся в телефон.", // nieuw, nalezen
+    'c.aboutme.o3': "Кажеш, що це ненормальне запитання.", // nieuw, nalezen
+    'c.aboutme.w': "Запитання у відповідь показує, що тобі цікаво. Тоді розмова йде далі сама.", // nieuw, nalezen
+    'l.myfamily': "Твоя родина", // nieuw, nalezen
+    'w.moeder': "мати", // nieuw, nalezen
+    'w.vader': "батько", // nieuw, nalezen
+    'w.broer': "брат", // nieuw, nalezen
+    'w.zus': "сестра", // nieuw, nalezen
+    'w.zoon': "син", // nieuw, nalezen
+    'w.dochter': "донька", // nieuw, nalezen
+    's.myfamily.1': "Моя сестра живе в Польщі.", // nieuw, nalezen
+    's.myfamily.2': "Мій брат працює на будівництві.", // nieuw, nalezen
+    's.myfamily.3': "Моїй доньці п’ять років.", // nieuw, nalezen
+    'c.myfamily.q': "Чи є в тебе брати або сестри?", // nieuw, nalezen
+    'c.myfamily.a': "Так, один брат і дві сестри.", // nieuw, nalezen
+    'c.myfamily': "Ти вирішуєш, що розповідати", // nieuw, nalezen
+    'c.myfamily.b': "Багато людей говорять на перерві про родину. Запитання про твою родину зазвичай доброзичливе. Але ти не мусиш розповідати все. Це особисте або болить? Тоді скажи про це спокійно.", // nieuw, nalezen
+    'c.myfamily.p': "Я краще не говоритиму про це.", // nieuw, nalezen
+    'c.myfamily.s': "Хтось питає про твою родину. Ти не хочеш про це говорити. Що ти робиш?", // nieuw, nalezen
+    'c.myfamily.o1': "Привітно кажеш, що краще не говорити про це.", // nieuw, nalezen
+    'c.myfamily.o2': "Сердишся, бо це нікого не стосується.", // nieuw, nalezen
+    'c.myfamily.o3': "Розповідаєш усе, бо треба відповісти.", // nieuw, nalezen
+    'c.myfamily.w': "Ти вирішуєш, чим ділитися. Досить одного доброго речення, і люди це поважають.", // nieuw, nalezen
+    'l.together': "Партнер, діти і друзі", // nieuw, nalezen
+    'w.getrouwd': "одружений, заміжня", // nieuw, nalezen
+    'w.gescheiden': "розлучений, розлучена", // nieuw, nalezen
+    'w.vriend': "друг (також: хлопець, партнер)", // nieuw, nalezen
+    'w.kinderen': "діти", // nieuw, nalezen
+    'w.baby': "немовля", // nieuw, nalezen
+    'w.oma': "бабуся", // nieuw, nalezen
+    's.together.1': { m: "Я одружений.", f: "Я заміжня.", x: "Я в шлюбі." }, // nieuw, nalezen
+    's.together.2': "У нас троє дітей.", // nieuw, nalezen
+    's.together.3': "Моя бабуся живе з нами.", // nieuw, nalezen
+    'c.together.q': "Що ти робиш на вихідних?", // nieuw, nalezen
+    'c.together.a': "Я йду до друга. У нього народилася дитина.", // nieuw, nalezen
+    'c.together': "Народилася дитина: привітай і запитай, коли можна прийти", // nieuw, nalezen
+    'c.together.b': "У когось народилася дитина? Скажи «gefeliciteerd» або надішли листівку. У Нідерландах не приходять без попередження: спершу запитай, коли можна прийти. Часто тебе пригощають сухариком із цукровими кульками: рожевими, блакитними або білими. Маленький подарунок — це приємно, але не обов’язково.", // nieuw, nalezen
+    'c.together.p': "Вітаю! Коли можна зайти?", // nieuw, nalezen
+    'c.together.s': "У друга вчора народилася дитина. Ти хочеш побачити малюка. Що ти робиш?", // nieuw, nalezen
+    'c.together.o1': "Вітаєш і питаєш, коли буде зручно.", // nieuw, nalezen
+    'c.together.o2': "Ідеш туди сьогодні ввечері з усією родиною.", // nieuw, nalezen
+    'c.together.o3': "Нічого не кажеш, доки ви не побачитеся.", // nieuw, nalezen
+    'c.together.w': "Перші дні насичені й утомливі. Якщо домовитися, для тебе справді матимуть час.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "Покупки й одяг", // nieuw, nalezen
+    'l.foodday': "Їжа на щодень", // nieuw, nalezen
+    'w.brood': "хліб", // nieuw, nalezen
+    'w.melk': "молоко", // nieuw, nalezen
+    'w.kaas': "сир", // nieuw, nalezen
+    'w.groente': "овочі", // nieuw, nalezen
+    'w.fruit': "фрукти", // nieuw, nalezen
+    'w.rijst': "рис", // nieuw, nalezen
+    's.foodday.1': "Я принесу хліб.", // nieuw, nalezen
+    's.foodday.2': "Хочеш ще фруктів?", // nieuw, nalezen
+    's.foodday.3': "Молока вже немає.", // nieuw, nalezen
+    'c.foodday.q': "Що ти їси на перерві?", // nieuw, nalezen
+    'c.foodday.a': "Хліб із сиром. А ти?", // nieuw, nalezen
+    'c.foodday': "Обід тут часто холодний", // nieuw, nalezen
+    'c.foodday.b': "Багато людей у Нідерландах їдять удень хліб, часто із сиром. Гаряча їжа зазвичай увечері, близько шостої. Звісно, ти можеш їсти, що хочеш. Перед їжею люди кажуть одне одному «eet smakelijk».", // nieuw, nalezen
+    'c.foodday.p': "Смачного!", // nieuw, nalezen
+    'c.foodday.s': "Ти сідаєш за стіл. Інші саме починають їсти. Що ти робиш?", // nieuw, nalezen
+    'c.foodday.o1': "Кажеш «eet smakelijk», а потім їси.", // nieuw, nalezen
+    'c.foodday.o2': "Чекаєш, доки всі доїдять.", // nieuw, nalezen
+    'c.foodday.o3': "Береш свою їжу й сідаєш окремо.", // nieuw, nalezen
+    'c.foodday.w': "Це маленька приємна звичка. Часто у відповідь кажуть «jij ook» або «dank je».", // nieuw, nalezen
+    'l.supermarket': "У супермаркеті", // nieuw, nalezen
+    'w.supermarkt': "супермаркет", // nieuw, nalezen
+    'w.boodschappen': "покупки (те, що ти купуєш додому)", // nieuw, nalezen
+    'w.boodschappenlijstje': "список покупок", // nieuw, nalezen
+    'w.mandje': "кошик", // nieuw, nalezen
+    'w.zelfscankassa': "каса самообслуговування (скануєш і платиш без касира)", // nieuw, nalezen
+    'w.goedkoop': "дешевий", // nieuw, nalezen
+    's.supermarket.1': "Де рис?", // nieuw, nalezen
+    's.supermarket.2': "Я роблю покупки після роботи.", // nieuw, nalezen
+    's.supermarket.3': "Цей сир дешевий.", // nieuw, nalezen
+    'c.supermarket.q': "Вам потрібен чек?", // nieuw, nalezen
+    'c.supermarket.a': "Так, будь ласка. І пакет теж.", // nieuw, nalezen
+    'c.supermarket': "Перевірка на касі самообслуговування — це нормально", // nieuw, nalezen
+    'c.supermarket.b': "У багатьох супермаркетах можна сканувати й платити без касира. Іноді працівник перевіряє кілька твоїх товарів. Це випадково й буває з усіма. Щось пішло не так під час сканування? Скажи одразу, і ви разом це вирішите.", // nieuw, nalezen
+    'c.supermarket.p': "Можете допомогти мені зі скануванням?", // nieuw, nalezen
+    'c.supermarket.s': "На касі самообслуговування ти бачиш, що один товар не відсканований. Що ти робиш?", // nieuw, nalezen
+    'c.supermarket.o1': "Просиш працівника допомогти, перш ніж платити.", // nieuw, nalezen
+    'c.supermarket.o2': "Платиш і йдеш далі, бо це лише один товар.", // nieuw, nalezen
+    'c.supermarket.o3': "Залишаєш усі свої речі й ідеш.", // nieuw, nalezen
+    'c.supermarket.w': "Кожен іноді помиляється. Якщо сказати про це одразу, проблеми немає.", // nieuw, nalezen
+    'l.clothes': "Купувати одяг", // nieuw, nalezen
+    'w.kleren': "одяг", // nieuw, nalezen
+    'w.broek': "штани", // nieuw, nalezen
+    'w.trui': "светр", // nieuw, nalezen
+    'w.schoenen': "взуття", // nieuw, nalezen
+    'w.sokken': "шкарпетки", // nieuw, nalezen
+    'w.shirt': "футболка", // nieuw, nalezen
+    's.clothes.1': "Я шукаю чорні штани.", // nieuw, nalezen
+    's.clothes.2': "Чи є цей светр на розмір більший?", // nieuw, nalezen
+    's.clothes.3': "Це взуття замале.", // nieuw, nalezen
+    'c.clothes.q': "Вам допомогти?", // nieuw, nalezen
+    'c.clothes.a': "Так, я шукаю теплий светр.", // nieuw, nalezen
+    'c.clothes': "Запитай про обмін, перш ніж платити", // nieuw, nalezen
+    'c.clothes.b': "Удома одяг не підійшов? У багатьох магазинах його можна обміняти, але магазин не зобов’язаний це робити, якщо немає браку. Тому запитай, перш ніж платити. Збережи чек і не зрізай цінник. Купуєш онлайн? Тоді зазвичай маєш 14 днів на роздуми.", // nieuw, nalezen
+    'c.clothes.p': "Чи можна обміняти, якщо не підійде?", // nieuw, nalezen
+    'c.clothes.s': "Ти купуєш штани для сина. Щодо розміру є сумніви. Що ти робиш?", // nieuw, nalezen
+    'c.clothes.o1': "Питаєш, чи можна обміняти, і зберігаєш чек.", // nieuw, nalezen
+    'c.clothes.o2': "Зрізаєш цінник і викидаєш чек.", // nieuw, nalezen
+    'c.clothes.o3': "Купуєш три розміри, бо їх прийме кожен магазин.", // nieuw, nalezen
+    'c.clothes.w': "Кожен магазин має свої правила. Чек показує, де й коли зроблено покупку.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "Час, місяці й числа", // nieuw, nalezen
+    'l.clocktime': "Котра година?", // nieuw, nalezen
+    'w.klok': "годинник", // nieuw, nalezen
+    'w.kwartover': "чверть на дев’яту (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "за чверть дев’ята (8:45)", // nieuw, nalezen
+    'w.halfacht': "пів на восьму (7:30)", // nieuw, nalezen
+    'w.ochtend': "ранок", // nieuw, nalezen
+    'w.avond': "вечір", // nieuw, nalezen
+    's.clocktime.1': "Котра година?", // nieuw, nalezen
+    's.clocktime.2': "Пів на восьму.", // nieuw, nalezen
+    's.clocktime.3': "Я починаю о чверть на дев’яту.", // nieuw, nalezen
+    'c.clocktime.q': "О котрій ти завтра починаєш?", // nieuw, nalezen
+    'c.clocktime.a': "О пів на восьму. Приїду автобусом.", // nieuw, nalezen
+    'c.clocktime': "«Half acht» — це 7:30, а не 8:30", // nieuw, nalezen
+    'c.clocktime.b': "Нідерландською «half acht» означає: на півдорозі до восьмої, тобто 7:30. Українською так само: пів на восьму. Але в багатьох мовах навпаки, тому люди іноді приходять на годину пізніше. Є сумніви? Назви час цифрами й запитай, чи правильно.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht, це сьома тридцять?", // nieuw, nalezen
+    'c.clocktime.s': "Хтось каже: «We beginnen om half negen.» О котрій ти починаєш?", // nieuw, nalezen
+    'c.clocktime.o1': "О 8:30.", // nieuw, nalezen
+    'c.clocktime.o2': "О 9:30.", // nieuw, nalezen
+    'c.clocktime.o3': "О 9:00.", // nieuw, nalezen
+    'c.clocktime.w': "«Half negen» — це на півдорозі до дев’ятої. Отже, 8:30.", // nieuw, nalezen
+    'l.months1': "Від січня до червня", // nieuw, nalezen
+    'w.januari': "січень", // nieuw, nalezen
+    'w.februari': "лютий", // nieuw, nalezen
+    'w.maart': "березень", // nieuw, nalezen
+    'w.april': "квітень", // nieuw, nalezen
+    'w.mei': "травень", // nieuw, nalezen
+    'w.juni': "червень", // nieuw, nalezen
+    's.months1.1': "Мій день народження в березні.", // nieuw, nalezen
+    's.months1.2': "У травні в мене вільний тиждень.", // nieuw, nalezen
+    's.months1.3': "Мій договір починається першого червня.", // nieuw, nalezen
+    'c.months1.q': "У якому місяці в тебе день народження?", // nieuw, nalezen
+    'c.months1.a': "У квітні. А в тебе?", // nieuw, nalezen
+    'c.months1': "Спершу день, потім місяць", // nieuw, nalezen
+    'c.months1.b': "У Нідерландах спершу пишуть день, потім місяць, а потім рік. 3-5 — це третє травня, а не п’яте березня. Назви місяців нідерландською пишуть з малої літери. Є сумніви щодо дати? Назви місяць словом.", // nieuw, nalezen
+    'c.months1.p': "Це третє травня чи п’яте березня?", // nieuw, nalezen
+    'c.months1.s': "У листі написано, що твій прийом 4-6. Коли це?", // nieuw, nalezen
+    'c.months1.o1': "Четвертого червня.", // nieuw, nalezen
+    'c.months1.o2': "Шостого квітня.", // nieuw, nalezen
+    'c.months1.o3': "Між четвертою і шостою годиною.", // nieuw, nalezen
+    'c.months1.w': "День тут завжди перший. 4-6 — це четверте червня.", // nieuw, nalezen
+    'l.months2': "Від липня до грудня", // nieuw, nalezen
+    'w.juli': "липень", // nieuw, nalezen
+    'w.augustus': "серпень", // nieuw, nalezen
+    'w.september': "вересень", // nieuw, nalezen
+    'w.oktober': "жовтень", // nieuw, nalezen
+    'w.november': "листопад", // nieuw, nalezen
+    'w.december': "грудень", // nieuw, nalezen
+    's.months2.1': "У серпні я їду у відпустку.", // nieuw, nalezen
+    's.months2.2': "У грудні багато роботи.", // nieuw, nalezen
+    's.months2.3': "Мій договір закінчується в жовтні.", // nieuw, nalezen
+    'c.months2.q': "Коли ти їдеш у відпустку?", // nieuw, nalezen
+    'c.months2.a': "У липні, на два тижні.", // nieuw, nalezen
+    'c.months2': "Що таке «week 32»?", // nieuw, nalezen
+    'c.months2.b': "Нідерландці часто говорять номерами тижнів. Кожен тиждень року має номер, від 1 до 52 або 53. Ти чуєш це на роботі, у школі й тоді, коли домовляються про посилку чи ремонт. Номер є в календарі твого телефону. Або просто запитай дату.", // nieuw, nalezen
+    'c.months2.p': "Яка це дата?", // nieuw, nalezen
+    'c.months2.s': "Хтось каже: «Ik kom in week 32.» Ти не знаєш, коли це. Що ти робиш?", // nieuw, nalezen
+    'c.months2.o1': "Питаєш, яка це дата.", // nieuw, nalezen
+    'c.months2.o2': "Рахуєш 32 дні від сьогодні.", // nieuw, nalezen
+    'c.months2.o3': "Кажеш «так» і чекаєш.", // nieuw, nalezen
+    'c.months2.w': "Нідерландці теж шукають номери тижнів. Запитати дату — цілком нормально.", // nieuw, nalezen
+    'l.bignumbers': "Великі числа", // nieuw, nalezen
+    'w.veertig': "сорок (40)", // nieuw, nalezen
+    'w.vijftig': "п’ятдесят (50)", // nieuw, nalezen
+    'w.zestig': "шістдесят (60)", // nieuw, nalezen
+    'w.negentig': "дев’яносто (90)", // nieuw, nalezen
+    'w.honderd': "сто (100)", // nieuw, nalezen
+    'w.duizend': "тисяча (1000)", // nieuw, nalezen
+    's.bignumbers.1': "Там стоїть сто коробок.", // nieuw, nalezen
+    's.bignumbers.2': "Це коштує п’ятдесят євро.", // nieuw, nalezen
+    's.bignumbers.3': "Прийшла тисяча людей.", // nieuw, nalezen
+    'c.bignumbers.q': "Скільки їх?", // nieuw, nalezen
+    'c.bignumbers.a': { m: "Вісімдесят. Я порахував їх двічі.", f: "Вісімдесят. Я порахувала їх двічі.", x: "Вісімдесят. Я рахую їх двічі." }, // nieuw, nalezen
+    'c.bignumbers': "45: спершу п’ять, потім сорок", // nieuw, nalezen
+    'c.bignumbers.b': "Нідерландською спершу називають останню цифру: 45 — це «vijfenveertig». Тому легко сплутати 45 і 54. Ідеться про гроші, час або адресу? Запиши число й покажи. Або попроси іншу людину записати.", // nieuw, nalezen
+    'c.bignumbers.p': "Можете записати це число?", // nieuw, nalezen
+    'c.bignumbers.s': "Ти чуєш: «Het kost vijfenzestig euro.» Скільки це?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 євро.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 євро.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 євро.", // nieuw, nalezen
+    'c.bignumbers.w': "Спершу чуєш п’ять, а потім шістдесят. Разом це 65.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "У лікаря", // nieuw, nalezen
+    'l.symptoms': "Сказати, що болить", // nieuw, nalezen
+    'w.hoesten': "кашляти", // nieuw, nalezen
+    'w.keelpijn': "біль у горлі", // nieuw, nalezen
+    'w.oorpijn': "біль у вусі", // nieuw, nalezen
+    'w.jeuk': "свербіж", // nieuw, nalezen
+    'w.pijnstiller': "знеболювальне", // nieuw, nalezen
+    'w.allergisch': "маю алергію (твоє тіло погано на щось реагує)", // nieuw, nalezen
+    's.symptoms.1': "Я вже два тижні кашляю.", // nieuw, nalezen
+    's.symptoms.2': "У мене свербить рука.", // nieuw, nalezen
+    's.symptoms.3': "У мене алергія на горіхи.", // nieuw, nalezen
+    'c.symptoms.q': "Відколи у вас скарги?", // nieuw, nalezen
+    'c.symptoms.a': "Уже три дні. Стає гірше.", // nieuw, nalezen
+    'c.symptoms': "Асистентка питає, чому ти телефонуєш", // nieuw, nalezen
+    'c.symptoms.b': "З більшістю скарг спершу телефонують своєму сімейному лікарю (huisarts). Асистентка питає, що з тобою і відколи. Це нормально: так вона знає, чи це терміново. Вона теж мусить зберігати таємницю. Скажи, що це особисте, якщо не хочеш розповідати все телефоном.", // nieuw, nalezen
+    'c.symptoms.p': "Я хочу записатися до сімейного лікаря.", // nieuw, nalezen
+    'c.symptoms.s': "Ти телефонуєш лікарю. Асистентка питає, що сталося. Що ти робиш?", // nieuw, nalezen
+    'c.symptoms.o1': "Коротко кажеш, що сталося і відколи.", // nieuw, nalezen
+    'c.symptoms.o2': "Кладеш слухавку і їдеш одразу до лікарні.", // nieuw, nalezen
+    'c.symptoms.o3': "Кажеш, що це її не стосується.", // nieuw, nalezen
+    'c.symptoms.w': "Коротка відповідь допоможе їй краще допомогти тобі й зрозуміти, як швидко тебе треба прийняти.", // nieuw, nalezen
+    'l.gpvisit': "На прийомі", // nieuw, nalezen
+    'w.doktersassistente': "асистентка лікаря", // nieuw, nalezen
+    'w.verwijzing': "направлення (лист від сімейного лікаря до лікарні)", // nieuw, nalezen
+    'w.specialist': "лікар-спеціаліст (лікар у лікарні для певних скарг)", // nieuw, nalezen
+    'w.bloedprikken': "здати кров (на аналіз)", // nieuw, nalezen
+    'w.bijsluiter': "інструкція до ліків (папірець в упаковці)", // nieuw, nalezen
+    'w.onderzoek': "огляд, обстеження (лікар дивиться, що з тобою)", // nieuw, nalezen
+    's.gpvisit.1': "Чи потрібне мені направлення?", // nieuw, nalezen
+    's.gpvisit.2': "Як часто мені приймати ці ліки?", // nieuw, nalezen
+    's.gpvisit.3': "Можете пояснити ще раз?", // nieuw, nalezen
+    'c.gpvisit.q': "Ви приймаєте ліки?", // nieuw, nalezen
+    'c.gpvisit.a': "Так, одну таблетку щоранку.", // nieuw, nalezen
+    'c.gpvisit': "Спершу сімейний лікар, потім лікарня", // nieuw, nalezen
+    'c.gpvisit.b': "До спеціаліста в лікарні зазвичай потрібне направлення від сімейного лікаря. Прийом у сімейного лікаря не входить у твою франшизу (eigen risico). Але за аналіз крові, ліки чи лікарню, можливо, треба платити, доки франшизу не вичерпано. Тому запитай заздалегідь. Це невідкладний випадок? Тоді направлення не потрібне.", // nieuw, nalezen
+    'c.gpvisit.p': "Чи входить це в мою франшизу?", // nieuw, nalezen
+    'c.gpvisit.s': "У тебе тижнями болить коліно, і ти хочеш до спеціаліста. Що ти робиш?", // nieuw, nalezen
+    'c.gpvisit.o1': "Спершу записуєшся до свого сімейного лікаря.", // nieuw, nalezen
+    'c.gpvisit.o2': "Їдеш уночі до відділення невідкладної допомоги.", // nieuw, nalezen
+    'c.gpvisit.o3': "Телефонуєш 112 і просиш спеціаліста.", // nieuw, nalezen
+    'c.gpvisit.w': "Сімейний лікар часто вже може допомогти, а якщо ні, дасть направлення.", // nieuw, nalezen
+    'l.pregnancy': "Народження дитини", // nieuw, nalezen
+    'w.zwangerschap': "вагітність", // nieuw, nalezen
+    'w.verloskundige': "акушерка (допомагає під час вагітності й пологів)", // nieuw, nalezen
+    'w.echo': "УЗД (зображення дитини в животі)", // nieuw, nalezen
+    'w.bevallen': "народжувати", // nieuw, nalezen
+    'w.kraamzorg': "допомога вдома після пологів (у перші дні)", // nieuw, nalezen
+    'w.consultatiebureau': "дитяча консультація (там дивляться, як росте твоя дитина)", // nieuw, nalezen
+    's.pregnancy.1': "Моя дружина вагітна.", // nieuw, nalezen
+    's.pregnancy.2': "Коли наступне УЗД?", // nieuw, nalezen
+    's.pregnancy.3': "Як організувати допомогу після пологів?", // nieuw, nalezen
+    'c.pregnancy.q': "Коли народиться дитина?", // nieuw, nalezen
+    'c.pregnancy.a': "У вересні. Це наша перша.", // nieuw, nalezen
+    'c.pregnancy': "Чекаєте на дитину? Рано зателефонуй акушерці", // nieuw, nalezen
+    'c.pregnancy.b': "У Нідерландах зі звичайною вагітністю йдуть до акушерки (verloskundige). Їй можна телефонувати напряму, направлення не потрібне. У перші дні після пологів до вас додому приходить помічниця (kraamzorg). Подбай про це рано, бо місць може не бути. Потім ти ходиш із дитиною до consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.p': "Я хочу записатися до акушерки.", // nieuw, nalezen
+    'c.pregnancy.s': "Ти або твоя партнерка чекаєте на дитину. Що ти робиш спершу?", // nieuw, nalezen
+    'c.pregnancy.o1': "Телефонуєш акушерці й записуєшся на прийом.", // nieuw, nalezen
+    'c.pregnancy.o2': "Чекаєш, доки дитина майже народиться.", // nieuw, nalezen
+    'c.pregnancy.o3': "Одразу йдеш до consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.w': "Акушерка рано перевіряє, чи все добре, і каже, що треба організувати.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "Знайти і зберегти житло", // nieuw, nalezen
+    'l.homesearch': "Шукати житло", // nieuw, nalezen
+    'w.appartement': "квартира", // nieuw, nalezen
+    'w.woningcorporatie': "житлова корпорація (здає недороге житло)", // nieuw, nalezen
+    'w.socialehuur': "соціальне житло (з нижчою орендою)", // nieuw, nalezen
+    'w.wachtlijst': "список очікування", // nieuw, nalezen
+    'w.makelaar': "ріелтор (продає або здає житло)", // nieuw, nalezen
+    'w.bezichtiging': "огляд житла (ти приходиш його подивитися)", // nieuw, nalezen
+    's.homesearch.1': "Я шукаю квартиру на дві кімнати.", // nieuw, nalezen
+    's.homesearch.2': "Наскільки довгий список очікування?", // nieuw, nalezen
+    's.homesearch.3': "Коли огляд?", // nieuw, nalezen
+    'c.homesearch.q': "Ви вже в списку очікування?", // nieuw, nalezen
+    'c.homesearch.a': "Так, від минулого року.", // nieuw, nalezen
+    'c.homesearch': "Зареєструйся сьогодні, ніколи не плати до огляду", // nieuw, nalezen
+    'c.homesearch.b': "На соціальне житло часто чекають роками. Тож зареєструйся якомога раніше, навіть якщо поки не хочеш переїжджати. Кожен регіон має свій сайт. Обережно з житлом у соцмережах: ніколи не плати, доки не побачиш житло й не матимеш договору. Хто спершу просить гроші, часто шахрай.", // nieuw, nalezen
+    'c.homesearch.p': "Я хочу зареєструватися для пошуку житла.", // nieuw, nalezen
+    'c.homesearch.s': "В інтернеті ти бачиш дешеву квартиру. Заставу треба сплатити сьогодні, до огляду. Що ти робиш?", // nieuw, nalezen
+    'c.homesearch.o1': "Нічого не платиш і просиш спершу її показати.", // nieuw, nalezen
+    'c.homesearch.o2': "Швидко платиш, бо інакше її візьме хтось інший.", // nieuw, nalezen
+    'c.homesearch.o3': "Платиш половину зараз, а решту після огляду.", // nieuw, nalezen
+    'c.homesearch.w': "Справжній орендодавець спершу покаже житло. Якщо заплатити раніше, гроші часто зникають.", // nieuw, nalezen
+    'l.rentproblem': "Проблема з твоїм житлом", // nieuw, nalezen
+    'w.verhuurder': "орендодавець (людина або фірма, у якої ти винаймаєш)", // nieuw, nalezen
+    'w.huurverhoging': "підвищення оренди", // nieuw, nalezen
+    'w.huurcommissie': "комісія з оренди (вирішує, якщо ти й орендодавець не згодні)", // nieuw, nalezen
+    'w.servicekosten': "витрати на обслуговування (гроші понад оренду, наприклад за прибирання сходів)", // nieuw, nalezen
+    'w.onderhoud': "утримання (щоб щось було в доброму стані)", // nieuw, nalezen
+    'w.buren': "сусіди", // nieuw, nalezen
+    's.rentproblem.1': "Опалення не працює.", // nieuw, nalezen
+    's.rentproblem.2': "Коли ви прийдете це полагодити?", // nieuw, nalezen
+    's.rentproblem.3': "Я не розумію підвищення оренди.", // nieuw, nalezen
+    'c.rentproblem.q': "Яка проблема з житлом?", // nieuw, nalezen
+    'c.rentproblem.a': "У спальні пліснява. У мене є фото.", // nieuw, nalezen
+    'c.rentproblem': "Щось зламалося? Повідом орендодавця письмово", // nieuw, nalezen
+    'c.rentproblem.b': "Є пліснява, протікання або зламане опалення? Повідом орендодавця електронною поштою або листом, з фото й датою. Збережи копію. Попроси полагодити за шість тижнів, а якщо терміново, то швидше. Нічого не відбувається? Для багатьох помешкань можна звернутися до Huurcommissie. Не припиняй просто платити оренду, бо можна втратити житло. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або Juridisch Loket.", // nieuw, nalezen
+    'c.rentproblem.p': "Сьогодні я надішлю вам листа з фото.", // nieuw, nalezen
+    'c.rentproblem.s': "Опалення не працює вже тиждень. Дзвінок не допоміг. Що ти робиш?", // nieuw, nalezen
+    'c.rentproblem.o1': "Надсилаєш листа з датою і зберігаєш копію.", // nieuw, nalezen
+    'c.rentproblem.o2': "Не платиш оренду, доки знову не стане тепло.", // nieuw, nalezen
+    'c.rentproblem.o3': "Чекаєш до весни, бо тоді потеплішає.", // nieuw, nalezen
+    'c.rentproblem.w': "Письмово можна довести, коли ти про це повідомляєш. Це потрібно, якщо пізніше просити допомоги.", // nieuw, nalezen
+    'l.energybill': "Рахунок за енергію", // nieuw, nalezen
+    'w.energierekening': "рахунок за енергію (за світло і газ)", // nieuw, nalezen
+    'w.gas': "газ (для готування й опалення)", // nieuw, nalezen
+    'w.energiecontract': "договір на енергію", // nieuw, nalezen
+    'w.termijnbedrag': "щомісячний внесок (платиш наперед щомісяця)", // nieuw, nalezen
+    'w.verbruik': "споживання (скільки ти використовуєш)", // nieuw, nalezen
+    'w.zuinig': "ощадливий (використовує лише потрібне)", // nieuw, nalezen
+    's.energybill.1': "Вимкни світло, це ощадливо.", // nieuw, nalezen
+    's.energybill.2': "Мій щомісячний внесок зависокий.", // nieuw, nalezen
+    's.energybill.3': "Скільки газу ми використовуємо?", // nieuw, nalezen
+    'c.energybill.q': "Чому твій рахунок такий високий?", // nieuw, nalezen
+    'c.energybill.a': "Була холодна зима.", // nieuw, nalezen
+    'c.energybill': "Рахунок, який ти не можеш сплатити? Телефонуй одразу", // nieuw, nalezen
+    'c.energybill.b': "За газ і світло щомісяця платиш однакову суму. Раз на рік видно, скільки енергії справді витрачено. Тоді тобі повертають гроші або треба доплатити. Забагато за один раз? Одразу зателефонуй енергетичній компанії й запитай, чи можна платити частинами. Мерія теж може допомогти безкоштовно.", // nieuw, nalezen
+    'c.energybill.p': "Чи можна сплатити частинами?", // nieuw, nalezen
+    'c.energybill.s': "Треба доплатити 400 євро за енергію. У тебе стільки немає. Що ти робиш?", // nieuw, nalezen
+    'c.energybill.o1': "Одразу телефонуєш і питаєш про оплату частинами.", // nieuw, nalezen
+    'c.energybill.o2': "Відкладаєш лист і не відкриваєш наступний.", // nieuw, nalezen
+    'c.energybill.o3': "Швидко позичаєш гроші в когось в інтернеті.", // nieuw, nalezen
+    'c.energybill.w': "Компанії часто погоджуються на оплату частинами. Якщо чекати, додаються витрати.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD і допомоги", // nieuw, nalezen
+    'l.digidlogin': "Твій DigiD", // nieuw, nalezen
+    'w.digid': "DigiD (твій вхід до державних служб)", // nieuw, nalezen
+    'w.activeren': "активувати (зробити так, щоб працювало)", // nieuw, nalezen
+    'w.activeringscode': "код активації (приходить у листі)", // nieuw, nalezen
+    'w.machtigen': "уповноважити (дозволити комусь зробити щось за тебе)", // nieuw, nalezen
+    'w.loket': "віконце (де тебе обслуговують в установі)", // nieuw, nalezen
+    'w.berichtenbox': "скринька повідомлень (де ти читаєш цифрові листи від держави)", // nieuw, nalezen
+    's.digidlogin.1': "Я хочу подати заявку на DigiD.", // nieuw, nalezen
+    's.digidlogin.2': "Код активації ще не прийшов.", // nieuw, nalezen
+    's.digidlogin.3': "До якого віконця мені йти?", // nieuw, nalezen
+    'c.digidlogin.q': "Можна на хвилинку твій DigiD?", // nieuw, nalezen
+    'c.digidlogin.a': "Ні, він лише для мене.", // nieuw, nalezen
+    'c.digidlogin': "Потрібна допомога? Уповноваж когось, не давай свій DigiD", // nieuw, nalezen
+    'c.digidlogin.b': "Через DigiD ти входиш до державних служб, податкової й медичного страхування. Хто має твій DigiD, може змінити твої допомоги й бачити твої дані. Тому не давай його нікому, навіть родині. Хочеш, щоб хтось допоміг? Цю людину можна уповноважити (machtigen): тоді вона користується власним DigiD. Багато бібліотек теж допомагають безкоштовно.", // nieuw, nalezen
+    'c.digidlogin.p': "Я нікому не даю свій DigiD.", // nieuw, nalezen
+    'c.digidlogin.s': "Друг хоче заповнити за тебе форму й просить пароль від DigiD. Що ти робиш?", // nieuw, nalezen
+    'c.digidlogin.o1': "Входиш без його допомоги, і ви робите це разом.", // nieuw, nalezen
+    'c.digidlogin.o2': "Надсилаєш пароль у повідомленні.", // nieuw, nalezen
+    'c.digidlogin.o3': "Записуєш його на папірці на потім.", // nieuw, nalezen
+    'c.digidlogin.w': "Так ти контролюєш свої дані й однаково маєш допомогу.", // nieuw, nalezen
+    'l.childmoney': "Допомога на дітей та інші допомоги", // nieuw, nalezen
+    'w.kinderbijslag': "допомога на дітей (гроші для батьків від SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "допомога на догляд за дітьми (на частину витрат)", // nieuw, nalezen
+    'w.kwartaal': "квартал (три місяці)", // nieuw, nalezen
+    'w.schatten': "оцінити приблизно", // nieuw, nalezen
+    'w.stopzetten': "припинити, скасувати (допомогу або підписку)", // nieuw, nalezen
+    'w.ouders': "батьки", // nieuw, nalezen
+    's.childmoney.1': "Чи маю я право на допомогу?", // nieuw, nalezen
+    's.childmoney.2': "Я хочу подати заявку на допомогу на дітей.", // nieuw, nalezen
+    's.childmoney.3': "Мій дохід зріс.", // nieuw, nalezen
+    'c.childmoney.q': "Скільки ви заробите цього року?", // nieuw, nalezen
+    'c.childmoney.a': "Точно не знаю. Можу сказати приблизно.", // nieuw, nalezen
+    'c.childmoney': "Більший дохід? Повідом, інакше доведеться повертати", // nieuw, nalezen
+    'c.childmoney.b': "Допомога (toeslag) покриває частину витрат, як-от оренду, медичне страхування чи догляд за дітьми. Сума залежить від твого доходу і від того, хто живе з тобою. Зароблятимеш більше або хтось переїжджає до тебе? Повідом про це за чотири тижні, інакше пізніше, можливо, треба буде багато повернути. Допомога на дітей — це інше: заявку подають у SVB, і вона не залежить від доходу. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або Juridisch Loket.", // nieuw, nalezen
+    'c.childmoney.p': "Я хочу повідомити про свій новий дохід.", // nieuw, nalezen
+    'c.childmoney.s': "Ти працюватимеш більше годин. Ти отримуєш допомогу на оренду. Що ти робиш?", // nieuw, nalezen
+    'c.childmoney.o1': "Одразу повідомляєш про новий дохід.", // nieuw, nalezen
+    'c.childmoney.o2': "Чекаєш листа з податкової.", // nieuw, nalezen
+    'c.childmoney.o3': "Повідомляєш про це наприкінці року.", // nieuw, nalezen
+    'c.childmoney.w': "Тоді сума знову правильна, і пізніше не буде великого рахунку.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "Безпечно вдома", // nieuw, nalezen
+    'l.homesafe': "Коли вдома небезпечно", // nieuw, nalezen
+    'w.ruzie': "сварка", // nieuw, nalezen
+    'w.slaan': "бити", // nieuw, nalezen
+    'w.verbieden': "забороняти (казати, що щось не можна)", // nieuw, nalezen
+    'w.opsluiten': "замкнути когось", // nieuw, nalezen
+    'w.huilen': "плакати", // nieuw, nalezen
+    'w.huiselijkgeweld': "домашнє насильство (насильство від партнера або родини)", // nieuw, nalezen
+    's.homesafe.1': "Я боюся йти додому.", // nieuw, nalezen
+    's.homesafe.2': "Це не моя вина.", // nieuw, nalezen
+    's.homesafe.3': "Чи можна з кимось поговорити?", // nieuw, nalezen
+    'c.homesafe.q': "Удома все добре?", // nieuw, nalezen
+    'c.homesafe.a': "Ні, не добре. Я хочу поговорити.", // nieuw, nalezen
+    'c.homesafe': "Небезпечно вдома? Veilig Thuis вислухає вдень і вночі", // nieuw, nalezen
+    'c.homesafe.b': "Бити, погрожувати, замикати когось або забирати гроші ніколи не можна, навіть партнеру чи родині. Це не твоя вина. Можна безкоштовно зателефонувати до Veilig Thuis, вдень і вночі: 0800-2000. Ім’я називати не обов’язково. Небезпека просто зараз? Телефонуй 112.", // nieuw, nalezen
+    'c.homesafe.p': "Мені потрібна допомога. Я в небезпеці.", // nieuw, nalezen
+    'c.homesafe.s': "Подруга розповідає, що партнер її б’є. Що ти робиш?", // nieuw, nalezen
+    'c.homesafe.o1': "Слухаєш і розповідаєш їй про Veilig Thuis.", // nieuw, nalezen
+    'c.homesafe.o2': "Кажеш, що це особиста справа.", // nieuw, nalezen
+    'c.homesafe.o3': "Ідеш до її партнера й сердишся.", // nieuw, nalezen
+    'c.homesafe.w': "Вона вирішує, що робити. Ти допомагаєш, коли слухаєш і знаєш, де є допомога. Ти теж можеш зателефонувати по пораду.", // nieuw, nalezen
+    'l.safehelp': "Отримати допомогу", // nieuw, nalezen
+    'w.wijkteam': "команда району (безкоштовно допомагає з проблемами вдома)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "соціальний працівник, соціальна працівниця", // nieuw, nalezen
+    'w.opvang': "притулок (безпечне місце на якийсь час)", // nieuw, nalezen
+    'w.scheiding': "розлучення", // nieuw, nalezen
+    'w.aangiftedoen': "подати заяву (в поліцію)", // nieuw, nalezen
+    'w.steunen': "підтримувати", // nieuw, nalezen
+    's.safehelp.1': "Ця розмова таємна?", // nieuw, nalezen
+    's.safehelp.2': "Я хочу подати заяву.", // nieuw, nalezen
+    's.safehelp.3': "Де мені можна переночувати?", // nieuw, nalezen
+    'c.safehelp.q': "Хочете, щоб хтось пішов із вами?", // nieuw, nalezen
+    'c.safehelp.a': "Так, будь ласка. Я краще піду з кимось.", // nieuw, nalezen
+    'c.safehelp': "Боїшся за дозвіл на проживання? Спершу запитай поради", // nieuw, nalezen
+    'c.safehelp.b': "Дехто залишається з партнером-кривдником, бо від нього залежить дозвіл на проживання. Для жертв домашнього насильства є особливі правила: іноді можна отримати власний дозвіл. Тож не дозволяй себе цим лякати. Запитай Veilig Thuis або адвоката, що стосується тебе. Притулок може дати безпечне місце для сну, також із дітьми. Це загальна інформація. Щодо твоєї ситуації запитай роботодавця, профспілку або Juridisch Loket.", // nieuw, nalezen
+    'c.safehelp.p': "Чи можна поговорити з адвокатом?", // nieuw, nalezen
+    'c.safehelp.s': "Хтось удома каже: «Якщо підеш, тебе вишлють із країни». Що ти робиш?", // nieuw, nalezen
+    'c.safehelp.o1': "Питаєш Veilig Thuis або адвоката, чи це правда.", // nieuw, nalezen
+    'c.safehelp.o2': "Віриш цьому й більше про це не говориш.", // nieuw, nalezen
+    'c.safehelp.o3': "Віддаєш паспорт, щоб було спокійно.", // nieuw, nalezen
+    'c.safehelp.w': "Погроза — це не закон. Хто знає правила, скаже, що ти можеш зробити.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "У надзвичайній ситуації", // nieuw, nalezen
+    'l.nlalert': "Попередження в телефоні", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (попередження від уряду в телефоні)", // nieuw, nalezen
+    'w.binnenblijven': "залишатися всередині", // nieuw, nalezen
+    'w.nieuws': "новини", // nieuw, nalezen
+    'w.evacueren': "евакуювати (залишити небезпечне місце)", // nieuw, nalezen
+    'w.ramp': "катастрофа, лихо", // nieuw, nalezen
+    'w.overstroming': "повінь", // nieuw, nalezen
+    's.nlalert.1': "Залишайтеся всередині й зачиніть вікна.", // nieuw, nalezen
+    's.nlalert.2': "Що написано в повідомленні?", // nieuw, nalezen
+    's.nlalert.3': "Попередь і сусідів.", // nieuw, nalezen
+    'c.nlalert.q': "Мій телефон дуже шумить. Що це?", // nieuw, nalezen
+    'c.nlalert.a': "Це NL-Alert. Прочитай повідомлення.", // nieuw, nalezen
+    'c.nlalert': "NL-Alert каже, що сталося і що тобі робити", // nieuw, nalezen
+    'c.nlalert.b': "Поруч небезпека, наприклад дим від великої пожежі? Тоді телефон голосно звучить і показує повідомлення: NL-Alert. Там написано, що сталося і що робити. Зроби це одразу й допоможи тим, хто не може прочитати. Іноді це тест: тоді написано, що робити нічого не треба.", // nieuw, nalezen
+    'c.nlalert.p': "Що нам тепер робити?", // nieuw, nalezen
+    'c.nlalert.s': "Ти отримуєш NL-Alert, але не розумієш нідерландської. Що ти робиш?", // nieuw, nalezen
+    'c.nlalert.o1': "Одразу питаєш когось або перекладаєш.", // nieuw, nalezen
+    'c.nlalert.o2': "Закриваєш його, бо це точно реклама.", // nieuw, nalezen
+    'c.nlalert.o3': "Телефонуєш 112 і питаєш, що це означає.", // nieuw, nalezen
+    'c.nlalert.w': "Повідомлення може бути важливим для твоєї безпеки. 112 — лише тоді, коли комусь негайно потрібна допомога.", // nieuw, nalezen
+    'l.emergencykit': "Запас на три дні", // nieuw, nalezen
+    'w.noodpakket': "аварійний набір (речі на випадок, коли немає світла або води)", // nieuw, nalezen
+    'w.stroomuitval': "відключення світла", // nieuw, nalezen
+    'w.radio': "радіо", // nieuw, nalezen
+    'w.deken': "ковдра", // nieuw, nalezen
+    'w.houdbaar': "довго зберігається (не псується швидко)", // nieuw, nalezen
+    'w.powerbank': "павербанк (заряджає телефон без розетки)", // nieuw, nalezen
+    's.emergencykit.1': "Немає світла.", // nieuw, nalezen
+    's.emergencykit.2': "Чи є в тебе ліхтарик?", // nieuw, nalezen
+    's.emergencykit.3': "У нас є вода на три дні.", // nieuw, nalezen
+    'c.emergencykit.q': "Чи є в тебе вдома аварійний набір?", // nieuw, nalezen
+    'c.emergencykit.a': "Так, з водою, їжею і радіо.", // nieuw, nalezen
+    'c.emergencykit': "Вода і їжа на три дні", // nieuw, nalezen
+    'c.emergencykit.b': "Уряд просить усіх мати запас на три дні без світла чи води. Збери вдома: воду (три літри на людину на день), їжу, що довго зберігається, ліхтарик, радіо на батарейках, теплі ковдри й трохи готівки. Не треба купувати все одразу. Домовся з родиною, де ви зустрінетеся.", // nieuw, nalezen
+    'c.emergencykit.p': "Чи досить у нас води вдома?", // nieuw, nalezen
+    'c.emergencykit.s': "Ти хочеш зібрати аварійний набір, але грошей мало. Що ти робиш?", // nieuw, nalezen
+    'c.emergencykit.o1': "Починаєш із води й щотижня купуєш одну річ.", // nieuw, nalezen
+    'c.emergencykit.o2': "Позичаєш гроші й купуєш усе цього тижня.", // nieuw, nalezen
+    'c.emergencykit.o3': "Нічого не робиш, бо тут такого не буває.", // nieuw, nalezen
+    'c.emergencykit.w': "Часто вдома вже багато чого є. Кожен маленький крок допомагає.", // nieuw, nalezen
   },
 };
 

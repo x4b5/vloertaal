@@ -6698,6 +6698,462 @@ const t: CultureTranslation = {
     'c.passon.o2': "صبر می‌کنی تا شهرداری درباره‌اش بپرسد.", // nieuw, nalezen
     'c.passon.o3': "بعد از اولین ماه کارت خبر می‌دهی.", // nieuw, nalezen
     'c.passon.w': "آن وقت شهرداری می‌تواند مبلغ درست را به موقع حساب کند، و لازم نیست بعداً آن را پس بدهی.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "تو و خانواده‌ات", // nieuw, nalezen
+    'l.aboutme': "دربارهٔ خودت", // nieuw, nalezen
+    'w.wonen': "زندگی کردن (در جایی)", // nieuw, nalezen
+    'w.taal': "زبان", // nieuw, nalezen
+    'w.hobby': "سرگرمی (کاری که در وقت آزاد دوست داری)", // nieuw, nalezen
+    'w.muziek': "موسیقی", // nieuw, nalezen
+    'w.voetballen': "فوتبال بازی کردن", // nieuw, nalezen
+    'w.leeftijd': "سن", // nieuw, nalezen
+    's.aboutme.1': "من در اوترخت زندگی می‌کنم.", // nieuw, nalezen
+    's.aboutme.2': "من به دو زبان حرف می‌زنم.", // nieuw, nalezen
+    's.aboutme.3': "سرگرمی من موسیقی است.", // nieuw, nalezen
+    'c.aboutme.q': "اهل کجایی؟", // nieuw, nalezen
+    'c.aboutme.a': "مراکش. حالا در بردا زندگی می‌کنم.", // nieuw, nalezen
+    'c.aboutme': "تو هم یک سؤال بپرس", // nieuw, nalezen
+    'c.aboutme.b': "آدم‌هایی که با آن‌ها آشنا می‌شوی اغلب می‌پرسند اهل کجایی یا چه کاری دوست داری. این راهی دوستانه برای شروع گفت‌وگو است. یک جواب کوتاه بده و بعد خودت هم چیزی بپرس. این‌طوری با هم آشنا می‌شوید.", // nieuw, nalezen
+    'c.aboutme.p': "تو چطور؟ چه کاری دوست داری؟", // nieuw, nalezen
+    'c.aboutme.s': "در وقت استراحت کسی می‌پرسد سرگرمی‌ات چیست. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.aboutme.o1': "کوتاه چیزی می‌گویی و همان را می‌پرسی.", // nieuw, nalezen
+    'c.aboutme.o2': "فقط می‌گویی «بله» و دوباره به گوشی‌ات نگاه می‌کنی.", // nieuw, nalezen
+    'c.aboutme.o3': "می‌گویی این سؤال عادی نیست.", // nieuw, nalezen
+    'c.aboutme.w': "سؤال پرسیدن نشان می‌دهد که برایت جالب است. آن وقت گفت‌وگو خودش ادامه پیدا می‌کند.", // nieuw, nalezen
+    'l.myfamily': "خانواده‌ات", // nieuw, nalezen
+    'w.moeder': "مادر", // nieuw, nalezen
+    'w.vader': "پدر", // nieuw, nalezen
+    'w.broer': "برادر", // nieuw, nalezen
+    'w.zus': "خواهر", // nieuw, nalezen
+    'w.zoon': "پسر (فرزند)", // nieuw, nalezen
+    'w.dochter': "دختر (فرزند)", // nieuw, nalezen
+    's.myfamily.1': "خواهرم در لهستان زندگی می‌کند.", // nieuw, nalezen
+    's.myfamily.2': "برادرم در کار ساختمان است.", // nieuw, nalezen
+    's.myfamily.3': "دخترم پنج سال دارد.", // nieuw, nalezen
+    'c.myfamily.q': "خواهر یا برادر داری؟", // nieuw, nalezen
+    'c.myfamily.a': "بله، یک برادر و دو خواهر.", // nieuw, nalezen
+    'c.myfamily': "خودت انتخاب می‌کنی چه بگویی", // nieuw, nalezen
+    'c.myfamily.b': "خیلی‌ها در وقت استراحت از خانواده‌شان حرف می‌زنند. سؤال دربارهٔ خانواده‌ات معمولاً دوستانه است. اما لازم نیست همه چیز را بگویی. خصوصی است یا ناراحتت می‌کند؟ پس دوستانه بگو.", // nieuw, nalezen
+    'c.myfamily.p': "ترجیح می‌دهم دربارهٔ آن حرف نزنم.", // nieuw, nalezen
+    'c.myfamily.s': "کسی از خانواده‌ات می‌پرسد. نمی‌خواهی دربارهٔ آن حرف بزنی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.myfamily.o1': "دوستانه می‌گویی ترجیح می‌دهی حرف نزنی.", // nieuw, nalezen
+    'c.myfamily.o2': "عصبانی می‌شوی، چون به کسی مربوط نیست.", // nieuw, nalezen
+    'c.myfamily.o3': "همه چیز را می‌گویی، چون باید جواب بدهی.", // nieuw, nalezen
+    'c.myfamily.w': "تو تصمیم می‌گیری چه چیزی را بگویی. یک جملهٔ دوستانه کافی است و مردم به آن احترام می‌گذارند.", // nieuw, nalezen
+    'l.together': "همسر، بچه‌ها و دوستان", // nieuw, nalezen
+    'w.getrouwd': "متأهل", // nieuw, nalezen
+    'w.gescheiden': "طلاق‌گرفته", // nieuw, nalezen
+    'w.vriend': "دوست (همچنین: دوست‌پسر)", // nieuw, nalezen
+    'w.kinderen': "بچه‌ها", // nieuw, nalezen
+    'w.baby': "نوزاد", // nieuw, nalezen
+    'w.oma': "مادربزرگ", // nieuw, nalezen
+    's.together.1': "من متأهل هستم.", // nieuw, nalezen
+    's.together.2': "ما سه بچه داریم.", // nieuw, nalezen
+    's.together.3': "مادربزرگم با ما زندگی می‌کند.", // nieuw, nalezen
+    'c.together.q': "آخر هفته چه کار می‌کنی؟", // nieuw, nalezen
+    'c.together.a': "به خانهٔ یک دوست می‌روم. بچه‌دار شده است.", // nieuw, nalezen
+    'c.together': "نوزاد به دنیا آمد: تبریک بگو و بپرس کی می‌توانی بیایی", // nieuw, nalezen
+    'c.together.b': "کسی بچه‌دار شده است؟ بگو «gefeliciteerd» یا یک کارت بفرست. در هلند بی‌خبر به خانهٔ کسی نمی‌روند: اول بپرس کی می‌توانی بیایی. اغلب به تو نان خشک با دانه‌های کوچک شکر صورتی، آبی یا سفید می‌دهند. یک هدیهٔ کوچک خوب است، اما لازم نیست.", // nieuw, nalezen
+    'c.together.p': "مبارک باشد! کی می‌توانم سر بزنم؟", // nieuw, nalezen
+    'c.together.s': "دوستی دیروز بچه‌دار شده است. می‌خواهی نوزاد را ببینی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.together.o1': "تبریک می‌گویی و می‌پرسی کی مناسب است.", // nieuw, nalezen
+    'c.together.o2': "امشب با تمام خانواده‌ات به آنجا می‌روی.", // nieuw, nalezen
+    'c.together.o3': "تا دیدار بعدی چیزی نمی‌گویی.", // nieuw, nalezen
+    'c.together.w': "روزهای اول شلوغ و خسته‌کننده است. اگر قرار بگذارید، واقعاً برایت وقت دارند.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "خرید و لباس", // nieuw, nalezen
+    'l.foodday': "غذای هر روز", // nieuw, nalezen
+    'w.brood': "نان", // nieuw, nalezen
+    'w.melk': "شیر", // nieuw, nalezen
+    'w.kaas': "پنیر", // nieuw, nalezen
+    'w.groente': "سبزیجات", // nieuw, nalezen
+    'w.fruit': "میوه", // nieuw, nalezen
+    'w.rijst': "برنج", // nieuw, nalezen
+    's.foodday.1': "من نان می‌آورم.", // nieuw, nalezen
+    's.foodday.2': "میوه هم می‌خواهی؟", // nieuw, nalezen
+    's.foodday.3': "شیر تمام شده است.", // nieuw, nalezen
+    'c.foodday.q': "در وقت استراحت چه می‌خوری؟", // nieuw, nalezen
+    'c.foodday.a': "نان و پنیر. تو چطور؟", // nieuw, nalezen
+    'c.foodday': "ناهار اینجا اغلب سرد است", // nieuw, nalezen
+    'c.foodday.b': "خیلی‌ها در هلند ظهر نان می‌خورند، اغلب با پنیر. غذای گرم معمولاً شب است، حدود ساعت شش. البته تو می‌توانی هر چه می‌خواهی بخوری. قبل از غذا مردم به هم می‌گویند «eet smakelijk».", // nieuw, nalezen
+    'c.foodday.p': "نوش جان!", // nieuw, nalezen
+    'c.foodday.s': "سر یک میز می‌نشینی. بقیه تازه شروع به خوردن می‌کنند. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.foodday.o1': "می‌گویی «eet smakelijk» و بعد می‌خوری.", // nieuw, nalezen
+    'c.foodday.o2': "صبر می‌کنی تا همه غذایشان را تمام کنند.", // nieuw, nalezen
+    'c.foodday.o3': "غذایت را برمی‌داری و جای دیگری می‌نشینی.", // nieuw, nalezen
+    'c.foodday.w': "این یک عادت کوچک و دوستانه است. اغلب جواب می‌شنوی «jij ook» یا «dank je».", // nieuw, nalezen
+    'l.supermarket': "در سوپرمارکت", // nieuw, nalezen
+    'w.supermarkt': "سوپرمارکت", // nieuw, nalezen
+    'w.boodschappen': "خرید (چیزهایی که برای خانه می‌خری)", // nieuw, nalezen
+    'w.boodschappenlijstje': "فهرست خرید", // nieuw, nalezen
+    'w.mandje': "سبد خرید", // nieuw, nalezen
+    'w.zelfscankassa': "صندوق خودکار (خودت اسکن و پرداخت می‌کنی)", // nieuw, nalezen
+    'w.goedkoop': "ارزان", // nieuw, nalezen
+    's.supermarket.1': "برنج کجاست؟", // nieuw, nalezen
+    's.supermarket.2': "بعد از کار خرید می‌کنم.", // nieuw, nalezen
+    's.supermarket.3': "این پنیر ارزان است.", // nieuw, nalezen
+    'c.supermarket.q': "رسید می‌خواهید؟", // nieuw, nalezen
+    'c.supermarket.a': "بله، لطفاً. و یک کیسه هم لطفاً.", // nieuw, nalezen
+    'c.supermarket': "بازرسی در صندوق خودکار عادی است", // nieuw, nalezen
+    'c.supermarket.b': "در خیلی از سوپرمارکت‌ها می‌توانی خودت اسکن و پرداخت کنی. گاهی یک کارمند چند تا از چیزهایت را نگاه می‌کند. این تصادفی است و برای همه پیش می‌آید. موقع اسکن اشتباهی شد؟ فوراً بگو تا با هم حلش کنید.", // nieuw, nalezen
+    'c.supermarket.p': "می‌شود در اسکن کردن کمکم کنید؟", // nieuw, nalezen
+    'c.supermarket.s': "در صندوق خودکار می‌بینی که یک چیز را اسکن نکرده‌ای. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.supermarket.o1': "قبل از پرداخت از کارمند کمک می‌خواهی.", // nieuw, nalezen
+    'c.supermarket.o2': "پرداخت می‌کنی و می‌روی، چون فقط یک چیز است.", // nieuw, nalezen
+    'c.supermarket.o3': "همهٔ چیزهایت را می‌گذاری و می‌روی.", // nieuw, nalezen
+    'c.supermarket.w': "هر کسی گاهی اشتباه می‌کند. اگر خودت بگویی، مشکلی نیست.", // nieuw, nalezen
+    'l.clothes': "خرید لباس", // nieuw, nalezen
+    'w.kleren': "لباس", // nieuw, nalezen
+    'w.broek': "شلوار", // nieuw, nalezen
+    'w.trui': "پلیور", // nieuw, nalezen
+    'w.schoenen': "کفش", // nieuw, nalezen
+    'w.sokken': "جوراب", // nieuw, nalezen
+    'w.shirt': "تی‌شرت", // nieuw, nalezen
+    's.clothes.1': "دنبال یک شلوار سیاه می‌گردم.", // nieuw, nalezen
+    's.clothes.2': "این پلیور را یک سایز بزرگ‌تر دارید؟", // nieuw, nalezen
+    's.clothes.3': "این کفش‌ها خیلی کوچک است.", // nieuw, nalezen
+    'c.clothes.q': "می‌توانم کمکتان کنم؟", // nieuw, nalezen
+    'c.clothes.a': "بله، دنبال یک پلیور گرم می‌گردم.", // nieuw, nalezen
+    'c.clothes': "قبل از پرداخت دربارهٔ تعویض بپرس", // nieuw, nalezen
+    'c.clothes.b': "در خانه اندازه نیست؟ در خیلی از مغازه‌ها می‌توانی لباس را عوض کنی، اما اگر جنس عیبی نداشته باشد، مغازه مجبور نیست. پس قبل از پرداخت بپرس. رسید را نگه دار و برچسب قیمت را جدا نکن. اینترنتی می‌خری؟ آن وقت معمولاً ۱۴ روز فرصت فکر کردن داری.", // nieuw, nalezen
+    'c.clothes.p': "اگر اندازه نبود، می‌توانم عوضش کنم؟", // nieuw, nalezen
+    'c.clothes.s': "برای پسرت شلوار می‌خری. از سایز مطمئن نیستی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.clothes.o1': "می‌پرسی می‌شود عوض کرد، و رسید را نگه می‌داری.", // nieuw, nalezen
+    'c.clothes.o2': "برچسب قیمت را می‌بُری و رسید را دور می‌اندازی.", // nieuw, nalezen
+    'c.clothes.o3': "سه سایز می‌خری، چون هر مغازه‌ای پس می‌گیرد.", // nieuw, nalezen
+    'c.clothes.w': "هر مغازه قاعدهٔ خودش را دارد. با رسید نشان می‌دهی کجا و کی خریده‌ای.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "ساعت، ماه‌ها و عددها", // nieuw, nalezen
+    'l.clocktime': "ساعت چند است؟", // nieuw, nalezen
+    'w.klok': "ساعت", // nieuw, nalezen
+    'w.kwartover': "هشت و ربع (۸:۱۵)", // nieuw, nalezen
+    'w.kwartvoor': "یک ربع به نه (۸:۴۵)", // nieuw, nalezen
+    'w.halfacht': "هفت و نیم (۷:۳۰)", // nieuw, nalezen
+    'w.ochtend': "صبح", // nieuw, nalezen
+    'w.avond': "شب، عصر", // nieuw, nalezen
+    's.clocktime.1': "ساعت چند است؟", // nieuw, nalezen
+    's.clocktime.2': "ساعت هفت و نیم است.", // nieuw, nalezen
+    's.clocktime.3': "من ساعت هشت و ربع شروع می‌کنم.", // nieuw, nalezen
+    'c.clocktime.q': "فردا ساعت چند شروع می‌کنی؟", // nieuw, nalezen
+    'c.clocktime.a': "هفت و نیم. با اتوبوس می‌آیم.", // nieuw, nalezen
+    'c.clocktime': "«Half acht» یعنی ۷:۳۰، نه ۸:۳۰", // nieuw, nalezen
+    'c.clocktime.b': "در هلندی «half acht» یعنی نیمهٔ راه تا ساعت هشت، پس ۷:۳۰. در فارسی برعکس است. برای همین بعضی‌ها یک ساعت دیر می‌آیند. مطمئن نیستی؟ ساعت را با عدد بگو و بپرس درست است یا نه.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht، یعنی هفت و سی دقیقه؟", // nieuw, nalezen
+    'c.clocktime.s': "کسی می‌گوید: «We beginnen om half negen». ساعت چند شروع می‌کنی؟", // nieuw, nalezen
+    'c.clocktime.o1': "ساعت ۸:۳۰.", // nieuw, nalezen
+    'c.clocktime.o2': "ساعت ۹:۳۰.", // nieuw, nalezen
+    'c.clocktime.o3': "ساعت ۹:۰۰.", // nieuw, nalezen
+    'c.clocktime.w': "«Half negen» نیمهٔ راه تا ساعت نه است. پس ۸:۳۰.", // nieuw, nalezen
+    'l.months1': "ژانویه تا ژوئن", // nieuw, nalezen
+    'w.januari': "ژانویه", // nieuw, nalezen
+    'w.februari': "فوریه", // nieuw, nalezen
+    'w.maart': "مارس", // nieuw, nalezen
+    'w.april': "آوریل", // nieuw, nalezen
+    'w.mei': "مه", // nieuw, nalezen
+    'w.juni': "ژوئن", // nieuw, nalezen
+    's.months1.1': "تولد من در مارس است.", // nieuw, nalezen
+    's.months1.2': "در ماه مه یک هفته تعطیل هستم.", // nieuw, nalezen
+    's.months1.3': "قراردادم اول ژوئن شروع می‌شود.", // nieuw, nalezen
+    'c.months1.q': "تولدت در کدام ماه است؟", // nieuw, nalezen
+    'c.months1.a': "در آوریل. تو چطور؟", // nieuw, nalezen
+    'c.months1': "اول روز، بعد ماه", // nieuw, nalezen
+    'c.months1.b': "در هلند اول روز را می‌نویسند، بعد ماه و بعد سال. پس 3-5 سوم مه است، نه پنجم مارس. نام ماه‌ها در هلندی با حرف کوچک نوشته می‌شود. دربارهٔ یک تاریخ مطمئن نیستی؟ نام ماه را بگو.", // nieuw, nalezen
+    'c.months1.p': "این سوم مه است یا پنجم مارس؟", // nieuw, nalezen
+    'c.months1.s': "در نامه‌ای نوشته قرارت 4-6 است. کی است؟", // nieuw, nalezen
+    'c.months1.o1': "چهارم ژوئن.", // nieuw, nalezen
+    'c.months1.o2': "ششم آوریل.", // nieuw, nalezen
+    'c.months1.o3': "بین ساعت چهار و شش.", // nieuw, nalezen
+    'c.months1.w': "اینجا همیشه روز اول می‌آید. پس 4-6 چهارم ژوئن است.", // nieuw, nalezen
+    'l.months2': "ژوئیه تا دسامبر", // nieuw, nalezen
+    'w.juli': "ژوئیه", // nieuw, nalezen
+    'w.augustus': "اوت", // nieuw, nalezen
+    'w.september': "سپتامبر", // nieuw, nalezen
+    'w.oktober': "اکتبر", // nieuw, nalezen
+    'w.november': "نوامبر", // nieuw, nalezen
+    'w.december': "دسامبر", // nieuw, nalezen
+    's.months2.1': "در ماه اوت به تعطیلات می‌روم.", // nieuw, nalezen
+    's.months2.2': "در دسامبر کار زیاد است.", // nieuw, nalezen
+    's.months2.3': "قراردادم در اکتبر تمام می‌شود.", // nieuw, nalezen
+    'c.months2.q': "کی به تعطیلات می‌روی؟", // nieuw, nalezen
+    'c.months2.a': "در ژوئیه، دو هفته.", // nieuw, nalezen
+    'c.months2': "«Week 32» یعنی چه؟", // nieuw, nalezen
+    'c.months2.b': "هلندی‌ها اغلب با شمارهٔ هفته حرف می‌زنند. هر هفتهٔ سال یک شماره دارد، از ۱ تا ۵۲ یا ۵۳. این را سر کار، در مدرسه و وقتی بسته یا تعمیری برنامه‌ریزی می‌شود می‌شنوی. شماره در تقویم گوشی‌ات هست. یا خیلی ساده تاریخ را بپرس.", // nieuw, nalezen
+    'c.months2.p': "این چه تاریخی است؟", // nieuw, nalezen
+    'c.months2.s': "کسی می‌گوید: «Ik kom in week 32». نمی‌دانی کی است. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.months2.o1': "می‌پرسی چه تاریخی است.", // nieuw, nalezen
+    'c.months2.o2': "از امروز ۳۲ روز می‌شماری.", // nieuw, nalezen
+    'c.months2.o3': "می‌گویی بله و منتظر می‌مانی.", // nieuw, nalezen
+    'c.months2.w': "هلندی‌ها هم شمارهٔ هفته را نگاه می‌کنند. پرسیدن تاریخ کاملاً عادی است.", // nieuw, nalezen
+    'l.bignumbers': "عددهای بزرگ", // nieuw, nalezen
+    'w.veertig': "چهل (۴۰)", // nieuw, nalezen
+    'w.vijftig': "پنجاه (۵۰)", // nieuw, nalezen
+    'w.zestig': "شصت (۶۰)", // nieuw, nalezen
+    'w.negentig': "نود (۹۰)", // nieuw, nalezen
+    'w.honderd': "صد (۱۰۰)", // nieuw, nalezen
+    'w.duizend': "هزار (۱۰۰۰)", // nieuw, nalezen
+    's.bignumbers.1': "آنجا صد جعبه هست.", // nieuw, nalezen
+    's.bignumbers.2': "این پنجاه یورو می‌شود.", // nieuw, nalezen
+    's.bignumbers.3': "هزار نفر آمدند.", // nieuw, nalezen
+    'c.bignumbers.q': "چند تا است؟", // nieuw, nalezen
+    'c.bignumbers.a': "هشتاد تا. دو بار شمردم.", // nieuw, nalezen
+    'c.bignumbers': "۴۵: اول پنج، بعد چهل", // nieuw, nalezen
+    'c.bignumbers.b': "در هلندی اول رقم آخر را می‌گویند: ۴۵ یعنی «vijfenveertig». برای همین ۴۵ و ۵۴ راحت اشتباه می‌شود. موضوع پول، ساعت یا نشانی است؟ عدد را بنویس و نشان بده. یا از طرف مقابل بخواه آن را بنویسد.", // nieuw, nalezen
+    'c.bignumbers.p': "می‌شود عدد را بنویسید؟", // nieuw, nalezen
+    'c.bignumbers.s': "می‌شنوی: «Het kost vijfenzestig euro». این چند است؟", // nieuw, nalezen
+    'c.bignumbers.o1': "۶۵ یورو.", // nieuw, nalezen
+    'c.bignumbers.o2': "۵۶ یورو.", // nieuw, nalezen
+    'c.bignumbers.o3': "۵۶۰ یورو.", // nieuw, nalezen
+    'c.bignumbers.w': "اول پنج را می‌شنوی و بعد شصت را. با هم می‌شود ۶۵.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "پیش پزشک", // nieuw, nalezen
+    'l.symptoms': "بگویی چه مشکلی داری", // nieuw, nalezen
+    'w.hoesten': "سرفه کردن", // nieuw, nalezen
+    'w.keelpijn': "گلودرد", // nieuw, nalezen
+    'w.oorpijn': "گوش‌درد", // nieuw, nalezen
+    'w.jeuk': "خارش", // nieuw, nalezen
+    'w.pijnstiller': "مسکّن (داروی ضد درد)", // nieuw, nalezen
+    'w.allergisch': "حساسیت داشتن (بدنت به چیزی واکنش بد نشان می‌دهد)", // nieuw, nalezen
+    's.symptoms.1': "دو هفته است که سرفه می‌کنم.", // nieuw, nalezen
+    's.symptoms.2': "بازویم می‌خارد.", // nieuw, nalezen
+    's.symptoms.3': "به مغزها و آجیل حساسیت دارم.", // nieuw, nalezen
+    'c.symptoms.q': "از کی این مشکل را دارید؟", // nieuw, nalezen
+    'c.symptoms.a': "سه روز است. بدتر می‌شود.", // nieuw, nalezen
+    'c.symptoms': "منشی پزشک می‌پرسد چرا زنگ می‌زنی", // nieuw, nalezen
+    'c.symptoms.b': "برای بیشتر مشکل‌ها اول به پزشک خانواده‌ات (huisarts) زنگ می‌زنی. منشی می‌پرسد چه مشکلی داری و از کی. این عادی است: این‌طوری می‌داند چقدر فوری است. او هم باید آن را پیش خودش نگه دارد. اگر نمی‌خواهی همه چیز را پشت تلفن بگویی، بگو خصوصی است.", // nieuw, nalezen
+    'c.symptoms.p': "می‌خواهم از پزشک خانواده وقت بگیرم.", // nieuw, nalezen
+    'c.symptoms.s': "به پزشک زنگ می‌زنی. منشی می‌پرسد چه شده. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.symptoms.o1': "کوتاه می‌گویی چه مشکلی داری و از کی.", // nieuw, nalezen
+    'c.symptoms.o2': "قطع می‌کنی و مستقیم به بیمارستان می‌روی.", // nieuw, nalezen
+    'c.symptoms.o3': "می‌گویی به او مربوط نیست.", // nieuw, nalezen
+    'c.symptoms.w': "با یک جواب کوتاه بهتر می‌تواند کمکت کند و ببیند چقدر زود باید بیایی.", // nieuw, nalezen
+    'l.gpvisit': "پیش پزشک خانواده", // nieuw, nalezen
+    'w.doktersassistente': "منشی و دستیار پزشک", // nieuw, nalezen
+    'w.verwijzing': "ارجاع (نامه‌ای از پزشک خانواده برای بیمارستان)", // nieuw, nalezen
+    'w.specialist': "پزشک متخصص (پزشک بیمارستان برای یک نوع مشکل)", // nieuw, nalezen
+    'w.bloedprikken': "خون گرفتن (برای آزمایش)", // nieuw, nalezen
+    'w.bijsluiter': "برگهٔ راهنمای دارو", // nieuw, nalezen
+    'w.onderzoek': "معاینه (پزشک نگاه می‌کند چه مشکلی داری)", // nieuw, nalezen
+    's.gpvisit.1': "آیا نامهٔ ارجاع لازم دارم؟", // nieuw, nalezen
+    's.gpvisit.2': "این دارو را چند وقت یک بار باید بخورم؟", // nieuw, nalezen
+    's.gpvisit.3': "می‌شود یک بار دیگر توضیح بدهید؟", // nieuw, nalezen
+    'c.gpvisit.q': "دارو مصرف می‌کنید؟", // nieuw, nalezen
+    'c.gpvisit.a': "بله، هر صبح یک قرص.", // nieuw, nalezen
+    'c.gpvisit': "اول پزشک خانواده، بعد بیمارستان", // nieuw, nalezen
+    'c.gpvisit.b': "برای پزشک متخصص در بیمارستان معمولاً نامهٔ ارجاع از پزشک خانواده لازم است. رفتن پیش پزشک خانواده جزو سهم خودت (eigen risico) حساب نمی‌شود. اما آزمایش خون، دارو یا بیمارستان می‌تواند برایت هزینه داشته باشد، تا وقتی سهم خودت تمام شود. پس از قبل بپرس. اورژانسی است؟ آن وقت نامهٔ ارجاع لازم نیست.", // nieuw, nalezen
+    'c.gpvisit.p': "این جزو سهم خودم حساب می‌شود؟", // nieuw, nalezen
+    'c.gpvisit.s': "زانویت چند هفته است درد می‌کند و می‌خواهی پیش متخصص بروی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.gpvisit.o1': "اول از پزشک خانواده‌ات وقت می‌گیری.", // nieuw, nalezen
+    'c.gpvisit.o2': "شب به اورژانس می‌روی.", // nieuw, nalezen
+    'c.gpvisit.o3': "به ۱۱۲ زنگ می‌زنی و متخصص می‌خواهی.", // nieuw, nalezen
+    'c.gpvisit.w': "پزشک خانواده اغلب خودش می‌تواند کمک کند، وگرنه نامهٔ ارجاع می‌دهد.", // nieuw, nalezen
+    'l.pregnancy': "بچه‌دار شدن", // nieuw, nalezen
+    'w.zwangerschap': "بارداری", // nieuw, nalezen
+    'w.verloskundige': "ماما (در بارداری و زایمان کمکت می‌کند)", // nieuw, nalezen
+    'w.echo': "سونوگرافی (عکس بچه در شکم)", // nieuw, nalezen
+    'w.bevallen': "زایمان کردن", // nieuw, nalezen
+    'w.kraamzorg': "مراقبت در خانه بعد از زایمان (در روزهای اول)", // nieuw, nalezen
+    'w.consultatiebureau': "مرکز بهداشت کودک (نگاه می‌کنند بچه‌ات چطور رشد می‌کند)", // nieuw, nalezen
+    's.pregnancy.1': "همسرم باردار است.", // nieuw, nalezen
+    's.pregnancy.2': "سونوگرافی بعدی کی است؟", // nieuw, nalezen
+    's.pregnancy.3': "مراقبت بعد از زایمان را چطور هماهنگ کنم؟", // nieuw, nalezen
+    'c.pregnancy.q': "بچه کی به دنیا می‌آید؟", // nieuw, nalezen
+    'c.pregnancy.a': "در سپتامبر. بچهٔ اول ماست.", // nieuw, nalezen
+    'c.pregnancy': "بچه در راه است؟ زود به ماما زنگ بزن", // nieuw, nalezen
+    'c.pregnancy.b': "در هلند برای بارداری عادی پیش ماما (verloskundige) می‌روی. می‌توانی مستقیم به او زنگ بزنی و نامهٔ ارجاع لازم نیست. در روزهای اول بعد از زایمان کسی برای کمک به خانه‌تان می‌آید (kraamzorg). آن را زود هماهنگ کن، چون ممکن است جا نباشد. بعد با بچه‌ات به consultatiebureau می‌روی.", // nieuw, nalezen
+    'c.pregnancy.p': "می‌خواهم از ماما وقت بگیرم.", // nieuw, nalezen
+    'c.pregnancy.s': "تو یا همسرت باردار هستید. اول چه کار می‌کنی؟", // nieuw, nalezen
+    'c.pregnancy.o1': "به یک ماما زنگ می‌زنی و وقت می‌گیری.", // nieuw, nalezen
+    'c.pregnancy.o2': "صبر می‌کنی تا بچه تقریباً به دنیا بیاید.", // nieuw, nalezen
+    'c.pregnancy.o3': "فوراً به consultatiebureau می‌روی.", // nieuw, nalezen
+    'c.pregnancy.w': "ماما زود نگاه می‌کند که همه چیز خوب است و می‌گوید چه چیزی را باید هماهنگ کنی.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "پیدا کردن و نگه داشتن خانه", // nieuw, nalezen
+    'l.homesearch': "دنبال خانه گشتن", // nieuw, nalezen
+    'w.appartement': "آپارتمان", // nieuw, nalezen
+    'w.woningcorporatie': "شرکت مسکن (خانه‌های ارزان‌تر اجاره می‌دهد)", // nieuw, nalezen
+    'w.socialehuur': "خانه‌های اجتماعی (با اجارهٔ کمتر)", // nieuw, nalezen
+    'w.wachtlijst': "فهرست انتظار", // nieuw, nalezen
+    'w.makelaar': "مشاور املاک (خانه می‌فروشد یا اجاره می‌دهد)", // nieuw, nalezen
+    'w.bezichtiging': "بازدید خانه (می‌روی خانه را ببینی)", // nieuw, nalezen
+    's.homesearch.1': "دنبال یک آپارتمان دو اتاقه می‌گردم.", // nieuw, nalezen
+    's.homesearch.2': "فهرست انتظار چقدر طولانی است؟", // nieuw, nalezen
+    's.homesearch.3': "بازدید کی است؟", // nieuw, nalezen
+    'c.homesearch.q': "در فهرست انتظار هستید؟", // nieuw, nalezen
+    'c.homesearch.a': "بله، از سال گذشته.", // nieuw, nalezen
+    'c.homesearch': "امروز ثبت‌نام کن، قبل از بازدید هرگز پول نده", // nieuw, nalezen
+    'c.homesearch.b': "برای خانهٔ اجتماعی اغلب سال‌ها منتظر می‌مانی. پس هر چه زودتر ثبت‌نام کن، حتی اگر هنوز نمی‌خواهی جابه‌جا شوی. هر منطقه سایت خودش را دارد. مراقب خانه‌ها در شبکه‌های اجتماعی باش: قبل از دیدن خانه و داشتن قرارداد هرگز پول نده. کسی که اول پول می‌خواهد اغلب کلاهبردار است.", // nieuw, nalezen
+    'c.homesearch.p': "می‌خواهم برای پیدا کردن خانه ثبت‌نام کنم.", // nieuw, nalezen
+    'c.homesearch.s': "در اینترنت یک آپارتمان ارزان می‌بینی. باید پول پیش را امروز، قبل از بازدید بدهی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.homesearch.o1': "پولی نمی‌دهی و می‌خواهی اول خانه را ببینی.", // nieuw, nalezen
+    'c.homesearch.o2': "زود پول می‌دهی، وگرنه کس دیگری می‌گیرد.", // nieuw, nalezen
+    'c.homesearch.o3': "نصف را حالا و بقیه را بعد از بازدید می‌دهی.", // nieuw, nalezen
+    'c.homesearch.w': "صاحبخانهٔ واقعی اول خانه را نشان می‌دهد. اگر از قبل پول بدهی، پولت اغلب از دست می‌رود.", // nieuw, nalezen
+    'l.rentproblem': "یک مشکل با خانه‌ات", // nieuw, nalezen
+    'w.verhuurder': "صاحبخانه (شخص یا شرکتی که خانه را به تو اجاره می‌دهد)", // nieuw, nalezen
+    'w.huurverhoging': "افزایش اجاره", // nieuw, nalezen
+    'w.huurcommissie': "کمیسیون اجاره (وقتی تو و صاحبخانه توافق ندارید تصمیم می‌گیرد)", // nieuw, nalezen
+    'w.servicekosten': "هزینهٔ شارژ (پولی علاوه بر اجاره، مثلاً برای نظافت راه‌پله)", // nieuw, nalezen
+    'w.onderhoud': "نگهداری (چیزی را در وضع خوب نگه داشتن)", // nieuw, nalezen
+    'w.buren': "همسایه‌ها", // nieuw, nalezen
+    's.rentproblem.1': "گرمایش کار نمی‌کند.", // nieuw, nalezen
+    's.rentproblem.2': "کی می‌آیید آن را تعمیر کنید؟", // nieuw, nalezen
+    's.rentproblem.3': "افزایش اجاره را نمی‌فهمم.", // nieuw, nalezen
+    'c.rentproblem.q': "مشکل خانه چیست؟", // nieuw, nalezen
+    'c.rentproblem.a': "در اتاق خواب کپک هست. عکس دارم.", // nieuw, nalezen
+    'c.rentproblem': "چیزی خراب شده؟ کتبی به صاحبخانه خبر بده", // nieuw, nalezen
+    'c.rentproblem.b': "کپک یا نشت آب هست یا گرمایش خراب است؟ با ایمیل یا نامه، با عکس و تاریخ، به صاحبخانه خبر بده. یک نسخه نگه دار. بخواه در شش هفته تعمیر کند، یا اگر فوری است زودتر. اتفاقی نمی‌افتد؟ برای خیلی از خانه‌ها می‌توانی به Huurcommissie بروی. پرداخت اجاره را همین‌طوری قطع نکن، چون ممکن است خانه‌ات را از دست بدهی. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.", // nieuw, nalezen
+    'c.rentproblem.p': "امروز یک ایمیل با عکس برایتان می‌فرستم.", // nieuw, nalezen
+    'c.rentproblem.s': "گرمایش یک هفته است خراب است. زنگ زده‌ای، اما اتفاقی نمی‌افتد. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.rentproblem.o1': "ایمیلی با تاریخ می‌فرستی و یک نسخه نگه می‌داری.", // nieuw, nalezen
+    'c.rentproblem.o2': "تا گرم شدن خانه دیگر اجاره نمی‌دهی.", // nieuw, nalezen
+    'c.rentproblem.o3': "تا بهار صبر می‌کنی، چون هوا گرم می‌شود.", // nieuw, nalezen
+    'c.rentproblem.w': "با نوشته می‌توانی ثابت کنی کی خبر داده‌ای. اگر بعداً کمک بخواهی، لازم می‌شود.", // nieuw, nalezen
+    'l.energybill': "قبض انرژی", // nieuw, nalezen
+    'w.energierekening': "قبض انرژی (برای برق و گاز)", // nieuw, nalezen
+    'w.gas': "گاز (برای آشپزی و گرمایش)", // nieuw, nalezen
+    'w.energiecontract': "قرارداد انرژی", // nieuw, nalezen
+    'w.termijnbedrag': "مبلغ ماهانه (که هر ماه از پیش می‌پردازی)", // nieuw, nalezen
+    'w.verbruik': "مصرف (چقدر استفاده می‌کنی)", // nieuw, nalezen
+    'w.zuinig': "صرفه‌جو (فقط به اندازهٔ لازم استفاده می‌کند)", // nieuw, nalezen
+    's.energybill.1': "چراغ را خاموش کن، صرفه‌جویی است.", // nieuw, nalezen
+    's.energybill.2': "مبلغ ماهانهٔ من خیلی زیاد است.", // nieuw, nalezen
+    's.energybill.3': "چقدر گاز مصرف می‌کنیم؟", // nieuw, nalezen
+    'c.energybill.q': "چرا قبضت این‌قدر زیاد است؟", // nieuw, nalezen
+    'c.energybill.a': "زمستان سردی بود.", // nieuw, nalezen
+    'c.energybill': "قبضی که نمی‌توانی بپردازی؟ فوراً زنگ بزن", // nieuw, nalezen
+    'c.energybill.b': "برای گاز و برق هر ماه مبلغ ثابتی می‌پردازی. سالی یک بار می‌بینی واقعاً چقدر مصرف کرده‌ای. آن وقت پول پس می‌گیری یا باید بیشتر بپردازی. یک‌جا زیاد است؟ فوراً به شرکت انرژی زنگ بزن و بپرس می‌توانی قسطی بپردازی. شهرداری هم می‌تواند رایگان کمکت کند.", // nieuw, nalezen
+    'c.energybill.p': "می‌توانم قسطی بپردازم؟", // nieuw, nalezen
+    'c.energybill.s': "باید ۴۰۰ یورو بیشتر برای انرژی بپردازی. این‌قدر پول نداری. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.energybill.o1': "فوراً زنگ می‌زنی و دربارهٔ قسط می‌پرسی.", // nieuw, nalezen
+    'c.energybill.o2': "نامه را کنار می‌گذاری و بعدی را باز نمی‌کنی.", // nieuw, nalezen
+    'c.energybill.o3': "زود از کسی در اینترنت پول قرض می‌کنی.", // nieuw, nalezen
+    'c.energybill.w': "شرکت‌ها اغلب قسطی را قبول می‌کنند. اگر صبر کنی، هزینه‌ها بیشتر می‌شود.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD و کمک‌هزینه‌ها", // nieuw, nalezen
+    'l.digidlogin': "DigiD تو", // nieuw, nalezen
+    'w.digid': "DigiD (حساب ورود تو به اداره‌های دولتی)", // nieuw, nalezen
+    'w.activeren': "فعال کردن (کاری کنی که کار کند)", // nieuw, nalezen
+    'w.activeringscode': "کد فعال‌سازی (با نامه می‌آید)", // nieuw, nalezen
+    'w.machtigen': "وکالت دادن (بگذاری کسی کاری را به جای تو انجام دهد)", // nieuw, nalezen
+    'w.loket': "باجه (جایی که در اداره کمکت می‌کنند)", // nieuw, nalezen
+    'w.berichtenbox': "صندوق پیام (جایی که نامه‌های دیجیتال دولت را می‌خوانی)", // nieuw, nalezen
+    's.digidlogin.1': "می‌خواهم DigiD درخواست کنم.", // nieuw, nalezen
+    's.digidlogin.2': "کد فعال‌سازی هنوز نیامده است.", // nieuw, nalezen
+    's.digidlogin.3': "به کدام باجه باید بروم؟", // nieuw, nalezen
+    'c.digidlogin.q': "می‌شود کمی از DigiD تو استفاده کنم؟", // nieuw, nalezen
+    'c.digidlogin.a': "نه، فقط مال خودم است.", // nieuw, nalezen
+    'c.digidlogin': "کمک لازم داری؟ وکالت بده، DigiD خودت را نده", // nieuw, nalezen
+    'c.digidlogin.b': "با DigiD به سایت‌های دولت، ادارهٔ مالیات و بیمهٔ درمانی وارد می‌شوی. هر کس DigiD تو را داشته باشد می‌تواند کمک‌هزینه‌هایت را تغییر دهد و اطلاعاتت را ببیند. پس آن را به کسی نده، حتی به خانواده. می‌خواهی کسی کمکت کند؟ می‌توانی به او وکالت بدهی (machtigen): آن وقت از DigiD خودش استفاده می‌کند. خیلی از کتابخانه‌ها هم رایگان کمک می‌کنند.", // nieuw, nalezen
+    'c.digidlogin.p': "DigiD خودم را به کسی نمی‌دهم.", // nieuw, nalezen
+    'c.digidlogin.s': "دوستی می‌خواهد فرمی را برایت پر کند و رمز DigiD تو را می‌خواهد. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.digidlogin.o1': "خودت وارد می‌شوی و با هم انجام می‌دهید.", // nieuw, nalezen
+    'c.digidlogin.o2': "رمز را در یک پیام می‌فرستی.", // nieuw, nalezen
+    'c.digidlogin.o3': "آن را برای بعد روی کاغذ می‌نویسی.", // nieuw, nalezen
+    'c.digidlogin.w': "این‌طوری اطلاعاتت دست خودت می‌ماند و باز هم کمک می‌گیری.", // nieuw, nalezen
+    'l.childmoney': "کمک‌هزینهٔ فرزند و کمک‌های دیگر", // nieuw, nalezen
+    'w.kinderbijslag': "کمک‌هزینهٔ فرزند (پول برای پدر و مادر از SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "کمک‌هزینهٔ مهدکودک (برای بخشی از هزینه‌ها)", // nieuw, nalezen
+    'w.kwartaal': "سه‌ماهه (سه ماه)", // nieuw, nalezen
+    'w.schatten': "تخمین زدن (بگویی تقریباً چقدر است)", // nieuw, nalezen
+    'w.stopzetten': "قطع کردن، لغو کردن (کمک‌هزینه یا اشتراک)", // nieuw, nalezen
+    'w.ouders': "پدر و مادر", // nieuw, nalezen
+    's.childmoney.1': "آیا حق گرفتن کمک‌هزینه دارم؟", // nieuw, nalezen
+    's.childmoney.2': "می‌خواهم کمک‌هزینهٔ فرزند درخواست کنم.", // nieuw, nalezen
+    's.childmoney.3': "درآمدم بیشتر شده است.", // nieuw, nalezen
+    'c.childmoney.q': "امسال چقدر درآمد دارید؟", // nieuw, nalezen
+    'c.childmoney.a': "دقیق نمی‌دانم. تخمین می‌زنم.", // nieuw, nalezen
+    'c.childmoney': "درآمد بیشتر؟ خبر بده، وگرنه بعداً باید پس بدهی", // nieuw, nalezen
+    'c.childmoney.b': "کمک‌هزینه (toeslag) برای هزینه‌هایی مثل اجاره، بیمهٔ درمانی یا مهدکودک است. اینکه چقدر می‌گیری به درآمدت و به کسانی که با تو زندگی می‌کنند بستگی دارد. درآمدت بیشتر می‌شود یا کسی پیش تو می‌آید؟ در چهار هفته خبر بده، وگرنه شاید بعداً پول زیادی پس بدهی. کمک‌هزینهٔ فرزند چیز دیگری است: آن را از SVB درخواست می‌کنی و به درآمدت بستگی ندارد. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.", // nieuw, nalezen
+    'c.childmoney.p': "می‌خواهم درآمد جدیدم را خبر بدهم.", // nieuw, nalezen
+    'c.childmoney.s': "قرار است ساعت‌های بیشتری کار کنی. کمک‌هزینهٔ اجاره می‌گیری. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.childmoney.o1': "درآمد جدیدت را فوراً خبر می‌دهی.", // nieuw, nalezen
+    'c.childmoney.o2': "منتظر نامهٔ ادارهٔ مالیات می‌مانی.", // nieuw, nalezen
+    'c.childmoney.o3': "آخر سال خبر می‌دهی.", // nieuw, nalezen
+    'c.childmoney.w': "آن وقت مبلغ دوباره درست است و بعداً قبض بزرگی نمی‌آید.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "امنیت در خانه", // nieuw, nalezen
+    'l.homesafe': "وقتی خانه امن نیست", // nieuw, nalezen
+    'w.ruzie': "دعوا (با حرف)", // nieuw, nalezen
+    'w.slaan': "کتک زدن", // nieuw, nalezen
+    'w.verbieden': "ممنوع کردن (بگویی چیزی اجازه نیست)", // nieuw, nalezen
+    'w.opsluiten': "زندانی کردن کسی، در را به روی کسی قفل کردن", // nieuw, nalezen
+    'w.huilen': "گریه کردن", // nieuw, nalezen
+    'w.huiselijkgeweld': "خشونت خانگی (خشونت از طرف همسر یا خانواده)", // nieuw, nalezen
+    's.homesafe.1': "می‌ترسم به خانه بروم.", // nieuw, nalezen
+    's.homesafe.2': "تقصیر من نیست.", // nieuw, nalezen
+    's.homesafe.3': "می‌توانم با کسی حرف بزنم؟", // nieuw, nalezen
+    'c.homesafe.q': "در خانه همه چیز خوب است؟", // nieuw, nalezen
+    'c.homesafe.a': "نه، خوب نیست. می‌خواهم حرف بزنم.", // nieuw, nalezen
+    'c.homesafe': "در خانه امنیت نداری؟ Veilig Thuis شب و روز گوش می‌دهد", // nieuw, nalezen
+    'c.homesafe.b': "کتک زدن، تهدید کردن، زندانی کردن کسی یا گرفتن پولش هیچ وقت مجاز نیست، حتی از طرف همسر یا خانواده. تقصیر تو نیست. می‌توانی شب و روز رایگان به Veilig Thuis زنگ بزنی: 0800-2000. لازم نیست نامت را بگویی. همین حالا خطر هست؟ به ۱۱۲ زنگ بزن.", // nieuw, nalezen
+    'c.homesafe.p': "کمک لازم دارم. در امان نیستم.", // nieuw, nalezen
+    'c.homesafe.s': "یک دوست زن تعریف می‌کند که شریکش او را کتک می‌زند. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.homesafe.o1': "گوش می‌دهی و دربارهٔ Veilig Thuis به او می‌گویی.", // nieuw, nalezen
+    'c.homesafe.o2': "می‌گویی این خصوصی است.", // nieuw, nalezen
+    'c.homesafe.o3': "پیش شریکش می‌روی و عصبانی می‌شوی.", // nieuw, nalezen
+    'c.homesafe.w': "او تصمیم می‌گیرد چه کار کند. تو با گوش دادن و دانستن جای کمک، کمک می‌کنی. تو هم می‌توانی برای مشورت زنگ بزنی.", // nieuw, nalezen
+    'l.safehelp': "کمک گرفتن", // nieuw, nalezen
+    'w.wijkteam': "گروه محله (در مشکل‌های خانه رایگان کمک می‌کند)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "مددکار اجتماعی", // nieuw, nalezen
+    'w.opvang': "خانهٔ امن (جای امن برای مدتی)", // nieuw, nalezen
+    'w.scheiding': "طلاق، جدایی", // nieuw, nalezen
+    'w.aangiftedoen': "شکایت کردن (پیش پلیس)", // nieuw, nalezen
+    'w.steunen': "حمایت کردن", // nieuw, nalezen
+    's.safehelp.1': "آیا این گفت‌وگو محرمانه است؟", // nieuw, nalezen
+    's.safehelp.2': "می‌خواهم شکایت کنم.", // nieuw, nalezen
+    's.safehelp.3': "امشب کجا می‌توانم بخوابم؟", // nieuw, nalezen
+    'c.safehelp.q': "می‌خواهید کسی با شما بیاید؟", // nieuw, nalezen
+    'c.safehelp.a': "بله، لطفاً. ترجیح می‌دهم تنها نروم.", // nieuw, nalezen
+    'c.safehelp': "نگران اجازهٔ اقامتت هستی؟ اول مشورت بگیر", // nieuw, nalezen
+    'c.safehelp.b': "بعضی‌ها پیش همسر خشن می‌مانند، چون اجازهٔ اقامتشان به او بستگی دارد. برای قربانیان خشونت خانگی قانون‌های ویژه‌ای هست: گاهی می‌توانی اجازهٔ اقامت مستقل بگیری. پس نگذار با این موضوع تو را بترسانند. از Veilig Thuis یا یک وکیل بپرس برای تو چه چیزی درست است. خانهٔ امن می‌تواند جای خواب امن به تو بدهد، با بچه‌هایت هم. اطلاعات کلی. برای وضعیت خودت: از کارفرما، اتحادیهٔ کارگری یا Juridisch Loket بپرس.", // nieuw, nalezen
+    'c.safehelp.p': "می‌توانم با یک وکیل حرف بزنم؟", // nieuw, nalezen
+    'c.safehelp.s': "کسی در خانه می‌گوید: «اگر بروی، از کشور بیرونت می‌کنند». چه کار می‌کنی؟", // nieuw, nalezen
+    'c.safehelp.o1': "از Veilig Thuis یا وکیل می‌پرسی درست است یا نه.", // nieuw, nalezen
+    'c.safehelp.o2': "باور می‌کنی و دیگر دربارهٔ آن حرف نمی‌زنی.", // nieuw, nalezen
+    'c.safehelp.o3': "گذرنامه‌ات را می‌دهی تا آرامش بماند.", // nieuw, nalezen
+    'c.safehelp.w': "تهدید با قانون فرق دارد. کسی که قانون‌ها را می‌داند می‌گوید چه کار می‌توانی بکنی.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "در وضع اضطراری", // nieuw, nalezen
+    'l.nlalert': "هشدار روی گوشی‌ات", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (هشدار دولت روی گوشی‌ات)", // nieuw, nalezen
+    'w.binnenblijven': "داخل ماندن", // nieuw, nalezen
+    'w.nieuws': "خبرها", // nieuw, nalezen
+    'w.evacueren': "تخلیه کردن (ترک کردن جای خطرناک)", // nieuw, nalezen
+    'w.ramp': "فاجعه", // nieuw, nalezen
+    'w.overstroming': "سیل", // nieuw, nalezen
+    's.nlalert.1': "داخل بمانید و پنجره‌ها را ببندید.", // nieuw, nalezen
+    's.nlalert.2': "در پیام چه نوشته است؟", // nieuw, nalezen
+    's.nlalert.3': "به همسایه‌ها هم خبر بده.", // nieuw, nalezen
+    'c.nlalert.q': "گوشی‌ام خیلی سروصدا می‌کند. این چیست؟", // nieuw, nalezen
+    'c.nlalert.a': "این NL-Alert است. پیام را بخوان.", // nieuw, nalezen
+    'c.nlalert': "NL-Alert می‌گوید چه شده و چه باید بکنی", // nieuw, nalezen
+    'c.nlalert.b': "نزدیکت خطری هست، مثلاً دود یک آتش‌سوزی بزرگ؟ آن وقت گوشی‌ات صدای بلندی می‌دهد و پیامی نشان می‌دهد: NL-Alert. در آن نوشته چه شده و چه باید بکنی. فوراً انجامش بده و به کسانی که نمی‌توانند بخوانند کمک کن. گاهی آزمایشی است: آن وقت نوشته که لازم نیست کاری بکنی.", // nieuw, nalezen
+    'c.nlalert.p': "حالا باید چه کار کنیم؟", // nieuw, nalezen
+    'c.nlalert.s': "یک NL-Alert می‌گیری، اما هلندی‌اش را نمی‌فهمی. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.nlalert.o1': "فوراً از کسی می‌پرسی یا ترجمه‌اش می‌کنی.", // nieuw, nalezen
+    'c.nlalert.o2': "آن را می‌بندی، چون حتماً تبلیغ است.", // nieuw, nalezen
+    'c.nlalert.o3': "به ۱۱۲ زنگ می‌زنی و معنی پیام را می‌پرسی.", // nieuw, nalezen
+    'c.nlalert.w': "پیام می‌تواند برای ایمنی تو مهم باشد. ۱۱۲ فقط برای وقتی است که کسی فوراً کمک لازم دارد.", // nieuw, nalezen
+    'l.emergencykit': "آماده برای سه روز", // nieuw, nalezen
+    'w.noodpakket': "بستهٔ اضطراری (چیزهایی برای وقتی که برق یا آب نیست)", // nieuw, nalezen
+    'w.stroomuitval': "قطع برق", // nieuw, nalezen
+    'w.radio': "رادیو", // nieuw, nalezen
+    'w.deken': "پتو", // nieuw, nalezen
+    'w.houdbaar': "ماندگار (زود خراب نمی‌شود)", // nieuw, nalezen
+    'w.powerbank': "پاوربانک (گوشی را بدون پریز شارژ می‌کند)", // nieuw, nalezen
+    's.emergencykit.1': "برق رفته است.", // nieuw, nalezen
+    's.emergencykit.2': "چراغ‌قوه داری؟", // nieuw, nalezen
+    's.emergencykit.3': "برای سه روز آب داریم.", // nieuw, nalezen
+    'c.emergencykit.q': "در خانه بستهٔ اضطراری داری؟", // nieuw, nalezen
+    'c.emergencykit.a': "بله، با آب، غذا و یک رادیو.", // nieuw, nalezen
+    'c.emergencykit': "آب و غذا برای سه روز", // nieuw, nalezen
+    'c.emergencykit.b': "دولت از همه می‌خواهد برای سه روز بدون برق یا آب آماده باشند. این‌ها را در خانه جمع کن: آب (سه لیتر برای هر نفر در روز)، غذای ماندگار، چراغ‌قوه، رادیوی باتری‌دار، پتوی گرم و کمی پول نقد. لازم نیست همه را یک‌باره بخری. با خانواده هم قرار بگذار که کجا همدیگر را ببینید.", // nieuw, nalezen
+    'c.emergencykit.p': "به اندازهٔ کافی آب در خانه داریم؟", // nieuw, nalezen
+    'c.emergencykit.s': "می‌خواهی بستهٔ اضطراری درست کنی، اما پول کم داری. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.emergencykit.o1': "با آب شروع می‌کنی و هر هفته یک چیز می‌خری.", // nieuw, nalezen
+    'c.emergencykit.o2': "پول قرض می‌کنی و همه را این هفته می‌خری.", // nieuw, nalezen
+    'c.emergencykit.o3': "کاری نمی‌کنی، چون اینجا هیچ وقت پیش نمی‌آید.", // nieuw, nalezen
+    'c.emergencykit.w': "اغلب خیلی چیزها را در خانه داری. هر قدم کوچک کمک می‌کند.", // nieuw, nalezen
   },
 };
 

@@ -48,6 +48,12 @@ export const BE_TAAL_TODO: readonly string[] = [
   // De klantmanager (21 December 2026): the Dutch municipality, bijstand and inburgering. A Belgian version
   // (OCMW and leefloon, VDAB, the Flemish inburgering) still to write, with Belgian sources and an expert check.
   'u.caseworker',
+  // Daily life (23 December 2026): Belgian versions still to write, with Belgian sources and an expert check.
+  'u.doctor', // referrals and the eigen risico, maternity care and the consultatiebureau; in Belgium: remgeld, the vroedvrouw and Kind en Gezin
+  'u.findhome', // the woningcorporatie and the Huurcommissie; in Belgium: the woonmaatschappij and the vrederechter
+  'u.digid', // DigiD, the Berichtenbox and Dutch allowances; in Belgium: itsme, the eBox and the Groeipakket
+  'u.safehome', // Veilig Thuis and the wijkteam; in Belgium: 1712 and the CAW
+  'u.alert', // NL-Alert; in Belgium: BE-Alert
 ];
 
 /**

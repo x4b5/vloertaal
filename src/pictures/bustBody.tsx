@@ -208,6 +208,8 @@ export interface Reach {
   hold?: ReactNode;
   /** Drawn just after the hand (a thing that lies on the fingers). */
   over?: ReactNode;
+  /** Another hand than the kit's, drawn at the wrist in its place (a thumb down). */
+  ownHand?: ReactNode;
   /** The held thing keeps its place and size on the card when the hand is fitted to the body (see
    *  FIT_HAND): it is sized to the scene, not to the hand (a sheet of paper, a jumper on someone). */
   keep?: boolean;
@@ -289,7 +291,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const hand = (
     <>
       {held(a.hold)}
-      <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />
+      {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />}
       {held(a.over)}
     </>
   );

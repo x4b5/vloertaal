@@ -463,6 +463,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Okulun nasıl gittiği soruluyor: neyin iyi gittiği ve neyin zor olduğu.", // nieuw, nalezen
     'c.towork.a.why': "Hangi sektörde iş aradığın soruluyor: teknik işler ve daha önceki mesleğin.", // nieuw, nalezen
     'c.passon.a.why': "Bir şeyin değişip değişmediği soruluyor: evet, artık çalışıyorsun ve kaç saat çalıştığın.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Nereli olduğunu soruyorlar: ülken ve şimdi nerede oturduğun.", // nieuw, nalezen
+    'c.myfamily.a.why': "Kardeşlerini soruyorlar: evet, ve kaç tane.", // nieuw, nalezen
+    'c.together.a.why': "Hafta sonunu soruyorlar: kime gittiğin ve haber.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Ne yediğini soruyorlar: söylersin ve aynısını sorarsın.", // nieuw, nalezen
+    'c.supermarket.a.why': "Fişi isteyip istemediğini soruyorlar: evet, ve bir poşet istersin.", // nieuw, nalezen
+    'c.clothes.a.why': "Yardım isteyip istemediğini soruyorlar: evet, ve ne aradığın.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Saat kaçta başladığını soruyorlar: saat ve nasıl geldiğin.", // nieuw, nalezen
+    'c.months1.a.why': "Doğum gününü soruyorlar: ay, ve aynısını sorarsın.", // nieuw, nalezen
+    'c.months2.a.why': "Tatilinin ne zaman olduğunu soruyorlar: ay ve ne kadar.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Kaç tane olduğunu soruyorlar: sayı ve kontrol ettiğin.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Ne zamandan beri olduğunu soruyorlar: kaç gün, ve kötüleştiği.", // nieuw, nalezen
+    'c.gpvisit.a.why': "İlaç kullanıp kullanmadığını soruyorlar: evet, kaç tane ve ne zaman.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Bebeğin ne zaman geleceğini soruyorlar: ay, ve ilk olduğu.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Listede olup olmadığını soruyorlar: evet, ve ne zamandan beri.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Sorunun ne olduğunu soruyorlar: ne gördüğün ve nerede, fotoğrafla.", // nieuw, nalezen
+    'c.energybill.a.why': "Faturanın neden yüksek olduğunu soruyorlar: nedenini söylersin.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "DigiD’ini istiyorlar: hayır, çünkü o sadece senin.", // nieuw, nalezen
+    'c.childmoney.a.why': "Gelirini soruyorlar: tam bilmiyorsun, o yüzden tahmin ediyorsun.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Evde durumun nasıl olduğunu soruyorlar: iyi değil, konuşmak istiyorsun.", // nieuw, nalezen
+    'c.safehelp.a.why': "Birinin gelip gelmeyeceğini soruyorlar: evet, yalnız gitmek istemezsin.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Bu sesin ne olduğunu soruyorlar: bir uyarı, ve şimdi ne yapılacağı.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Acil durum çantasını soruyorlar: evet, ve içinde ne olduğu.", // nieuw, nalezen
   },
 };
 

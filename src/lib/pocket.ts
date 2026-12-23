@@ -58,6 +58,15 @@ export const pocketPicks: Record<string, string[]> = {
   'u.parent': ['c.callschool.p', 's.callschool.2', 's.callschool.3', 'c.teachertalk.p', 's.schooltimes.2'],
   'u.feast': ['c.feastdays.p', 's.ownfeast.1', 's.faithwork.2', 'c.colleagueparty.p', 's.colleagueparty.3'],
   'u.caseworker': ['c.citytalk.p', 's.citytalk.3', 'c.langroute.p', 'c.passon.p', 's.passon.2'],
+  // Daily life (23 December 2026): what you say yourself, one line of each lesson at least.
+  'u.family': ['s.aboutme.1', 's.aboutme.2', 'c.aboutme.p', 's.myfamily.3', 'c.together.p'],
+  'u.groceries': ['s.supermarket.1', 's.clothes.1', 's.clothes.2', 's.foodday.2', 'c.foodday.p'],
+  'u.clock': ['s.clocktime.1', 'c.clocktime.p', 'c.months2.p', 'c.bignumbers.p', 's.months2.1'],
+  'u.doctor': ['s.symptoms.1', 's.symptoms.3', 's.gpvisit.1', 'c.gpvisit.p', 's.pregnancy.3'],
+  'u.findhome': ['s.homesearch.2', 's.rentproblem.1', 's.rentproblem.2', 'c.energybill.p', 's.homesearch.3'],
+  'u.digid': ['c.digidlogin.p', 's.digidlogin.1', 's.digidlogin.3', 's.childmoney.1', 's.childmoney.2'],
+  'u.safehome': ['s.homesafe.3', 's.homesafe.1', 's.safehelp.2', 's.safehelp.3', 'c.safehelp.p'],
+  'u.alert': ['c.nlalert.p', 's.nlalert.2', 's.nlalert.3', 's.emergencykit.1', 's.emergencykit.2'],
   'u.weather': ['c.windrain.p', 'c.weatheralert.p', 's.heatwork.2', 's.coldwork.2', 's.windrain.3'],
 };
 

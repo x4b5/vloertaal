@@ -246,6 +246,31 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Мога да преместя час в общината.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Мога да кажа в кой бранш търся работа.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Мога да кажа откъде съм и къде живея.", // nieuw, nalezen
+    'kjn.u.family.2': "Мога да разкажа нещо за семейството си.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Мога да попитам в магазин къде е нещо.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Мога да поискам друг размер.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Мога да кажа колко е часът.", // nieuw, nalezen
+    'kjn.u.clock.2': "Мога да разбера дата с ден и месец.", // nieuw, nalezen
+    'kjn.u.clock.3': "Мога да разбера числа до хиляда.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Мога да кажа на лекаря какво ми е.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Мога да си запиша час при лекаря.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Мога да кажа какво е счупено в жилището ми.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Мога да попитам дали може да плащам на части.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Мога да кажа, че доходът ми се е променил.", // nieuw, nalezen
+    'kjn.u.digid.2': "Мога да кажа, че не давам своя код.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Мога да кажа, че ми трябва помощ.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Мога да попитам дали един разговор е таен.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Мога да попитам какво пише в едно предупреждение.", // nieuw, nalezen
+    'kjn.u.alert.2': "Мога да кажа какво има в авариен пакет.", // nieuw, nalezen
   },
 };
 

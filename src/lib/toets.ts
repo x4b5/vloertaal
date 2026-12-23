@@ -117,7 +117,7 @@ export function toetsLater(p: Progress, moment: ToetsMoment, today: Date, unitsD
  * A finished lesson took the start past its last day on offer (INSTAP_UNTIL_LESSONS lessons) and
  * the test was neither done nor put off: it was passed over, as with "Later", so the end still
  * comes after END_DAYS days or END_UNITS topics. Since 4 November 2026 the home offers the test
- * as a line under the next lesson (src/components/Toets.tsx ToetsHomeLine), not as a card in its
+ * as a line under the next lesson (src/components/ToetsHomeLine.tsx), not as a card in its
  * place that had to be answered first, so many learners go on with their lessons instead; without
  * this they would never be offered the end. `after`: the progress with the lesson in it.
  */

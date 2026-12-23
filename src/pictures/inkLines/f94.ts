@@ -1,0 +1,21 @@
+// Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
+export default {
+  'w.allergisch': '~Xv.wryu1ywzw7uywwzwvww0s2qxoxjykujsgplonolhmcnmegonnhqhxdwlwo ~Y/~X&5t1wyyw4sxq0tvrvn0oun1lxt78w1t0vwvtvuysxt;qtfsotApUtQqiropgrppsXseujvjwmvp5o9lsqskljokmauXpnrhuiuo0l ~X:~Y7vtuvy,qxntJuopqornuovkbfpmrptmwotr+2yj',
+  'w.bevallen': '~ZI#0s2xwwuxu4q1pwnvgygufpjmkkmgrltkxg2j ~X?~X&0ryuxxw10ut~Xt0oysxvx0+t4wxxux+ssXsntowqvstttws?q)pwlvmppppmshIr~WbqMtOpWsp3pvmtmqpppmrFsQqOsJsmwntrvsuususy2o9oyixo',
+  'w.bijsluiter': '~Ye+~Xtt~Xvqussus~Xwp~X.s7quotPfS1q-Z5pvhr~WisMqVroprIsSrQwp9d$q,rr~WfsNsptq',
+  'w.bloedprikken': '~Y%.vs&7swi3pv3vvuwrvvtrusturuwwutwotr/zs9m5puordkhnokanYkknlmY-oumtorjnh38v*z>zyuwx:xtuwttvrzpwmtYpqssupumtXmjsjq~VsWprqxovktnpnoplrnZonpppr~Wkspvp2r8wtmuowptsvsuutvqw~Xw52amnooqlso0f=~Wgwl ~Y>~X=ovxxuk',
+  'w.consultatiebureau': '~ZV#/rwtsvr8s-q~X:s:q&pwnsXsnpqpqoreppunqcpksorbpoumrkripmsosbpotmsapnsprmhrr~XrqvptktnopmqAhrnqpornsn+Xwovs35sqsatn ~YN~Xuxssupu0vyyx2s2p4o0nukunwlsopoogqjoonomooplrnvmugwgvn2mtn ~YQ~Yh0ttu6yxzu79j#dvssssvqtovj(dx2:quesEqWsRrEpqp2KcnlPnoqntovq#59zucumwn6krptq',
+  'w.doktersassistente': '~ZK$4uxvwxx0t3q1l1lvjwetfplokkliqhrlujwkwm2l ~YG_4s3wxywzu1s1wpwqwtuutwu&xqysturvtstupwtvqutzo0ws5-)qvtuvq1pvltr4pucrRqTs~VuqpprelppnrisnvowrsVsowo4ruo0ntm2dsmofqbrZuduiyj0m ~Ys~Ydn4xyss',
+  'w.echo': '~Yf!_t8qwswvuyp~Xr2kypwsxuwvtum&p+qumtr6owu0q7j(n0ntornopnsowptluhtcriqlonnpq9ovpuktTsMqq7rv(rvstwszpvntNrIsTqnqqnrisovp&psZ~Wbqnpopojsbq~WDsOtkwnwq$q_t ~ZQ~YQq.1urhmqqo',
+  'w.hoesten': '~YL~Xw1r3u1yuxu2qypur3s2p5o1oxlxrustuqtsuvuttt9v0uyyw0tzu<qxesptQsLq~Wlsiqontilomknipfsgumuoxo1q+k5ntakinhoqomokrmumtXvdvnwnyo ~Zh~X]wsuypwmuoroqpoqntm ~Zh~Y>wtvypxltlqoksmuo',
+  'w.jeuk': '~Yi8~Xr4ttb~Xunvmsu4r>(q6m0pwusupw%oyxuvpuotquptnsqupsWwesjxVy~WnzTxQv~Wp1hroqqorbqJtowq6q~Xwl.pnppnrnunnmrnspvormsouowg0frqmoqmxXvRso',
+  'w.keelpijn': '~Yf>2s1wtuutvwvtvzv4r#oxosprqxn+m0mys3<2xpwqzvwvsv2,qus1qxpxmufsjnqtqs~WksIq~WnsoqqpuYpouVwfykyo:juhsgieptnrooposnknmgrmqmslrmtmrktoukuosnxnsp4lvrxovs',
+  'w.kraamzorg': '~Yf0uswt:$~X9_0xvypypumtlqils%q*s,q@lsYqXuhqjqYqptnr~WfsSqppjrpqqPtOq~WZixltknpksmuo5g&b#b(b8d',
+  'w.onderzoek': '~ZN#usuvr9v7w0yzxUsiobsmspvqwtswt1s9p4o1m0m:f>o1Z*g7uxuuupur)4sunyosGqqrqognVsHqDs~WqrpqqoscvOtjunxn9ltr9lvXigoipqoopjrltnrikmpntnwprltkwiwlzmzo5q5vywwxvyv44wvwqvnuWsr2s3n+oxj1u25wytsq9xwuvwu0t1vtwnzfyg3MvhzDdZkaoescsn',
+  'w.oorpijn': '~Yb@2r5x0zuxu0r11xvwrwntksdop#k/lzmvq1-z1pmlkbkesmqmujxpyu2!tnuqusy5t0q0vtwy5:szl3lujqjpbglls/rvptSsAqIsRptFslviwmyn4ltr4ououqwetkkgpinoomrjuktkmlrltpvqvcyk2l',
+  'w.pijnstiller': '~YG#ysuttv1_w-y)x;oxlu~WQ6ormppppnoXlUmQgBpXulxo?j ~ZU~YV/sutn>r;o!ptFsfrpooKrRnMsptq$s ~Yf~ZG1szuvvu0oynuhvlsjqhnnookviuozn',
+  'w.specialist': '~Yi8{s~Xwqwtuws~Xzq*r-qvptmtQsUqv1s43-sxoznvntfsbmpsbjs0u+pwpsNpDtNqophqqmsfqmvXukvm0n3p5mtZljnsnpqornmonfsoposmqmtnrmviupsnwoto2mzpurvr1t3zz4u2s7oxmsn/o0mxt1%yxoxr$zphnmnqqmonsnomunYqmoqmsFq~WQsmuo',
+  'w.verloskundige': '~YQ?vrwqvtvq2w43w0v3q#nxmsrxn+n0lys3xs*k2s0uyyu0s4o24xyzp5qtpsfrkqryotgrrtpsOsWrOqAsoqqpiqopuYpotVxfwm0m:isquYieptnrnpqnrnlnnfqXtmrlunsmvmtnzj2nvr',
+  'w.verwijzing': '~Ys]ts01zx58ruZuRtpqqpwcfofsjulvh0h4ntnqoppmrmyg2ezm2l3p7s2utl ~Zm~X]1rtsstq2qsosq~X0t:p*psbs~WRqkrppp~WDtOnqrqrfsq9q~X2s ~X(~YN-swtsvrwr~X0ot~WfrMsoqqlsaqPshtnvq&s',
+  'w.zwangerschap': '~YLvvrwuwwtxr4o4styxruwsvutxry1vxxv0tyxvtwpwovotmrmvjwmsisp)s&p9tu4wtyquosYroqntdrnqlsmppouXsXvarVoropnnolmXqhvVufunwpsowlqerhtkwk ~Y]~X*yrxwwnwqysuttwq0ozj0jypsmneeojqkuk',
+} as Record<string, string>;
