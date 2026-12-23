@@ -296,6 +296,11 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
   // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
   // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
+  // Bram beside "Zeg het hardop" (Xavier, 23 December 2026): he says the word, opens his hands to the
+  // learner for as long as the bar runs, then says it once more.
+  const [myTurn, setMyTurn] = useState(false);
+  const bramTalks = useTalking([word.nl], false);
+  useEffect(() => { setMyTurn(false); }, [word, run]);
   const sayWord = useCallback(() => {
     setPlay((n) => n + 1);
     autoSpeak(word.nl);
@@ -343,9 +348,14 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       </div>
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
           once the Dutch word is there (before, its place is kept). */}
-      {!dutchUi(lang) && (nlShown
-        ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} />
-        : <SayAloudLine shown={null} pulse={0} lang={lang} />)}
+      {!dutchUi(lang) && (
+        <div className="intro-say">
+          <Character who="bram" className="intro-bram" mood={myTurn ? 'yourTurn' : 'tells'} talking={bramTalks && !myTurn} size={84} />
+          {nlShown
+            ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} onTurn={setMyTurn} />
+            : <SayAloudLine shown={null} pulse={0} lang={lang} />}
+        </div>
+      )}
       {/* Under "Zeg het hardop", so the bar that gets more time stays in view (23 December 2026; it
           stood above it and pushed it under the footer). */}
       {timeHere && timeOpen && (
@@ -365,13 +375,20 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
  * says the word: called here, right after the line starts to follow it (the effects of one
  * component run in order), so the line always hears the word start, also when an effect runs twice.
  */
-export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void }) {
+export function IntroSayLine({ text, soundOff, card, lang, onSayDone, onStart, onTurn }: { text: string; soundOff: boolean; card: RefObject<HTMLDivElement | null>; lang?: HelpLanguage; onSayDone?: () => void; onStart?: () => void; onTurn?: (mine: boolean) => void }) {
   const mode = sayMode(soundOff, surelySilent(text));
   // "Tijd per woord" (src/lib/wordTime.ts): the turn and the pause before the echo, read once per card.
   const [factor] = useState(wordTimeFactor);
   const say = useSayAloud(text, mode, () => stillInMs(card.current?.querySelector('.word-pic')), false, factor);
   useEffect(() => { onStart?.(); }, [text]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => { if (say.done) onSayDone?.(); }, [say.done]); // eslint-disable-line react-hooks/exhaustive-deps
+  // The learner's turn: from the "your turn" sign until the bar is full (Bram's open hands, IntroCard).
+  useEffect(() => {
+    if (!say.pulse) return undefined;
+    onTurn?.(true);
+    const id = setTimeout(() => onTurn?.(false), say.turn);
+    return () => clearTimeout(id);
+  }, [say.pulse]); // eslint-disable-line react-hooks/exhaustive-deps
   return <SayAloudLine {...say} lang={lang} />;
 }
 

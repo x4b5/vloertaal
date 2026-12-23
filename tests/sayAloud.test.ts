@@ -662,3 +662,17 @@ describe('Continue waits until the voice has said the word again (Xavier, 23 Dec
     vi.useRealTimers();
   });
 });
+
+describe('Bram on the word card (Xavier, 23 December 2026)', () => {
+  const src = readFileSync('src/components/Exercises.tsx', 'utf8');
+  it('stands beside "Zeg het hardop" from the start, arms at rest, in place of the lips', () => {
+    const word = findLesson('l.gear')!.lesson.words[0];
+    const out = renderToStaticMarkup(createElement(IntroCard, { ex: { kind: 'intro', word }, lang: getHelpLanguage('pl'), onAnswer: () => {} } as never));
+    expect(out).toMatch(/<div class="intro-say"><svg class="ch ch-bram ch-tells/);
+    expect(readFileSync('src/styles.css', 'utf8')).toMatch(/\.intro-say > \.say-aloud > \.icon \{ display: none; \}/);
+  });
+  it('opens his hands exactly as long as the bar runs, and never talks meanwhile', () => {
+    expect(src).toMatch(/onTurn\?\.\(true\);\s+const id = setTimeout\(\(\) => onTurn\?\.\(false\), say\.turn\);/);
+    expect(src).toContain('talking={bramTalks && !myTurn}');
+  });
+});

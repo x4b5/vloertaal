@@ -29,7 +29,7 @@ export type CharacterId = 'bram' | 'amina' | 'henk' | 'jada';
  * `sad` (disappointed) change the face only; `happy` and `cheer` add one calm nod (a thumb for
  * Bram and Jada). `talking` is idle with a moving mouth (or pass `talking` to any mood).
  */
-export type Mood = 'idle' | 'talking' | 'thinking' | 'pleased' | 'happy' | 'sad' | 'cheer' | 'wave';
+export type Mood = 'idle' | 'talking' | 'thinking' | 'pleased' | 'happy' | 'sad' | 'cheer' | 'wave' | 'tells' | 'yourTurn';
 
 export const CAST: CharacterId[] = ['bram', 'amina', 'henk', 'jada'];
 
@@ -128,6 +128,18 @@ interface Pose {
 const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> = {
   // Bram: eager, weight on the back foot, fist on his hip, points at what he's saying.
   bram: {
+    // The word card (Exercises.tsx, Xavier, 23 December 2026): arms at rest while he says the word...
+    tells: {
+      lean: 0, tilt: 3, turn: 0.8,
+      l: { a: 108, e: 70, w: 70, hand: 'open' },
+      r: { a: 72, e: 110, w: 110, hand: 'open' },
+    },
+    // ...then both arms open, palms up, towards the learner: "nu jij". No pointing finger.
+    yourTurn: {
+      lean: 0, tilt: 5, turn: 0,
+      l: { a: 104, e: 214, w: 200, hand: 'open' },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: 2.5, tilt: 6, turn: 1.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
@@ -406,6 +418,7 @@ function exprFor(mood: Mood): Expr {
     case 'wave':
     case 'happy':
     case 'cheer':
+    case 'yourTurn':
       return 'pleased';
     case 'sad':
       return 'disappointed';
