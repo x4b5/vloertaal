@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'با دهن نیمه‌باز و لب‌های گرد شروع کنید. بعد لب‌ها را خورد کنید، تا «uu». لب‌ها گرد می‌مانند.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'با دهن نیمه‌باز و لب‌های کشیده شروع کنید. بعد دهن را تقریباً ببندید، تا «ie».', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'با دهن باز شروع کنید. بعد لب‌ها را خورد و گرد کنید، تا «oe».', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "به «{k}» توجه کنید: لب‌ها تا آخر گرد می‌مانند.", // nieuw, nalezen
+    'k.tip.eu': "به «{k}» توجه کنید: لب‌ها گرد، زبان پیش.", // nieuw, nalezen
+    'k.tip.uu': "به «{k}» توجه کنید: لب‌ها مثل بوسیدن، زبان پیش.", // nieuw, nalezen
+    'k.tip.ij': "به «{k}» توجه کنید: لب‌ها کشیده، مثل لبخند.", // nieuw, nalezen
+    'k.tip.g': "به «{k}» توجه کنید: از آخر دهن، با هوا.", // nieuw, nalezen
   },
 };
 export default t;

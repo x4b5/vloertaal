@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Zacznij z półotwartymi ustami i okrągłymi wargami. Potem zmniejsz otwór warg aż do „uu”. Wargi cały czas są okrągłe.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Zacznij z półotwartymi ustami i szerokimi wargami. Potem prawie zamknij usta, aż do „ie”.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Zacznij z otwartymi ustami. Potem zrób wargi małe i okrągłe, aż do „oe”.', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "Uwaga na „{k}”: wargi są okrągłe aż do końca.", // nieuw, nalezen
+    'k.tip.eu': "Uwaga na „{k}”: wargi okrągłe, język z przodu.", // nieuw, nalezen
+    'k.tip.uu': "Uwaga na „{k}”: wargi jak do pocałunku, język z przodu.", // nieuw, nalezen
+    'k.tip.ij': "Uwaga na „{k}”: wargi szerokie, jak przy uśmiechu.", // nieuw, nalezen
+    'k.tip.g': "Uwaga na „{k}”: z tyłu ust, z powietrzem.", // nieuw, nalezen
   },
 };
 export default t;

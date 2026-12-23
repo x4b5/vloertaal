@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Commence la bouche mi-ouverte, les lèvres rondes. Puis rends les lèvres petites, jusqu’à « uu ». Elles restent rondes.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Commence la bouche mi-ouverte, les lèvres étirées. Puis ferme presque la bouche, jusqu’à « ie ».', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Commence la bouche ouverte. Puis rends les lèvres petites et rondes, jusqu’à « oe ».', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "Attention au « {k} » : les lèvres restent rondes jusqu’à la fin.", // nieuw, nalezen
+    'k.tip.eu': "Attention au « {k} » : lèvres rondes, langue en avant.", // nieuw, nalezen
+    'k.tip.uu': "Attention au « {k} » : lèvres comme pour un bisou, langue en avant.", // nieuw, nalezen
+    'k.tip.ij': "Attention au « {k} » : lèvres étirées, comme pour un sourire.", // nieuw, nalezen
+    'k.tip.g': "Attention au « {k} » : au fond de la bouche, avec de l’air.", // nieuw, nalezen
   },
 };
 export default t;

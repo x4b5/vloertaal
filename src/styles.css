@@ -918,6 +918,12 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .intro-nl.is-in { animation: intro-nl-in 0.25s var(--ease-out) both; }
 @keyframes intro-nl-in { from { opacity: 0; transform: translateY(6px); } }
 @media (prefers-reduced-motion: reduce) { .intro-nl.is-in { animation: none; } }
+/* The hard sound in the word (src/lib/wordKlank.ts): its letters marked as on the cards of "Hoe zeg
+   je het?" (klank.css .klank-mark), and one line about it under the word. */
+.intro-klank-mark { color: var(--right-ink); font-weight: inherit; text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.intro-klank { margin: 0; max-width: 24rem; line-height: 1.3; color: var(--ink-2); }
+.intro-klank .bi-help { --help-size: 1rem; }
+.intro-klank.is-waiting { visibility: hidden; }
 /* "Zeg het hardop" under a new word's card (src/lib/sayAloud.ts; the owner's request, 5 November
    2026): a calm line, not a button. Its place is kept while it waits for the word's sound
    (visibility, not display), so nothing below it moves when it appears. The lips speak and their
