@@ -10,7 +10,7 @@ import type { BeTaal } from '../types';
  *    opzegtermijn and opzegvergoeding, deeltijds with a variabel uurrooster instead of de
  *    oproepkracht, het paritair comité instead of de cao, and the C4.
  *  - l.agency: de interimkracht, de consulent, the dagcontract; tip: the interim office is your
- *    employer (Uitzendarbeidswet), same pay, a contract within 2 working days.
+ *    employer (Uitzendarbeidswet), same pay, a contract in writing when the job starts.
  *  - l.permit: de zelfstandige; tip: inburgering in Flanders, the Dimona, schijnzelfstandigheid.
  * The facts are the ones of the Belgian Werkregels unit contract (src/content/regels/be/units/
  * contract.ts), so both tracks say the same. Translations: src/i18n/be/units/contract.ts.
@@ -124,7 +124,7 @@ const tips = [
   // ⚖️ check: Through an interim office, the office is your employer; you have an interim contract
   // with it, not with the company where you work (the gebruiker) ⚖️ (Uitzendarbeidswet 24 juli 1987,
   // art. 7; federgon.be).
-  // ⚖️ check: The interim contract must be in writing, within 2 working days after the start ⚖️
+  // ⚖️ check: The interim contract must be in writing, at the latest at the start (werk.belgie.be, "Arbeidsovereenkomst voor uitzendarbeid") ⚖️
   // (Uitzendarbeidswet art. 8; Werkregels contract.ts: "nakijken").
   // ⚖️ check: An interim worker gets at least the same pay and benefits as a permanent worker of the
   // company in the same job ⚖️ (Uitzendarbeidswet art. 10).
@@ -141,7 +141,7 @@ const tips = [
       lessonId: 'l.agency',
       emoji: '🏢',
       title: 'Your interim office is your employer',
-      body: `If you work through an interim office (interimkantoor), the office is your employer, not the company where you work. Your contract and your pay come from the office. Your contract must be on paper, at the latest 2 working days after you start. You have a right to at least the same pay as workers of the company who do the same work. Signing up is free: an interim office may never ask you for money. Many day contracts (dagcontracten) in a row are only allowed with a good reason. Keep your own list of the hours you worked, and check them on your payslip (loonbrief). ${BE_ADVICE}`,
+      body: `If you work through an interim office (interimkantoor), the office is your employer, not the company where you work. Your contract and your pay come from the office. Your contract must be on paper, at the latest when you start. You have a right to at least the same pay as workers of the company who do the same work. Signing up is free: an interim office may never ask you for money. Many day contracts (dagcontracten) in a row are only allowed with a good reason. Keep your own list of the hours you worked, and check them on your payslip (loonbrief). ${BE_ADVICE}`,
       phrase: ['Op mijn loonbrief staan te weinig uren.', 'My payslip shows too few hours.'],
       situation: 'Your payslip (loonbrief) shows 32 hours, but you worked 38. What do you do?',
       options: [

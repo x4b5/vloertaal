@@ -562,6 +562,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: 'Bu ipuçları hakkında', // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: 'Ses yok mu, yoksa ses yanlış mı? Telefonunun ayarlarını aç, “metin okuma” diye ara ve dilini indir.', // nieuw, nalezen
     tipsNotChecked: 'Bu açıklama henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Kaynak', // nieuw, nalezen
+    sourceUpdated: 'Sayfanın güncellenme tarihi: {date}', // nieuw, nalezen
+    sourceChecked: 'Kontrol ettiğimiz tarih: {date}', // nieuw, nalezen
     lawStale: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: Juridisch Loket veya Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: justitiehuis veya werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Vloertaal hakkında daha fazla', // nieuw, nalezen // nagelezen AI 28 nov

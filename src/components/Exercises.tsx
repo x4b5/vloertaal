@@ -19,6 +19,7 @@ import { useSpeakSpeed } from './useSpeakSpeed';
 import { tilesMatchLine } from '../lib/wordLight';
 import { Bi, CoachLine, HelpText, withTerms } from './Bi';
 import { InfoMore } from './InfoMore';
+import { SourceNote } from './SourceNote';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
 import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
@@ -1762,6 +1763,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
         <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} /></p>
         {notes.notChecked && <p className="tips-note tips-not-checked"><Bi text={notes.notChecked} /></p>}
       </InfoMore>
+      <SourceNote id={tip.id} lang={lang} />
     </div>
   );
 }
