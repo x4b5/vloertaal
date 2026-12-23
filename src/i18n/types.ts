@@ -671,6 +671,8 @@ export const uiEn = {
   briefjeCoach: 'Questions? Ask your coach:',
   /* "Probeer het vandaag op je werk": one sentence of the lesson on its result (src/components/WorkTry.tsx). */
   workTry: 'Try it at work today',
+  /* The same card with a sentence for a moment that is not every day (TODAY in src/lib/workTry.ts). */
+  workKeep: 'Remember this for when you need it',
   /* "Probeer het vandaag": the if-then plan (src/components/WorkTry.tsx): the moment, then the sentence. */
   workTryWhen: 'When:',
   workTryThen: 'Then say:',

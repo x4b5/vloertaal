@@ -508,6 +508,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'درس‌های کوتاه روی گوشی خود، با توضیح به زبان خود. بدون حساب کاربری.', // nieuw, nalezen (AI-correctie 15 dec 2026)
     briefjeOpen: 'روی گوشی خود باز کنید:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'امروز سر کار امتحانش کنید', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
+    workKeep: 'این جمله را برای وقتی که لازم شد به خاطر بسپارید', // nieuw, nalezen
     briefjeCoach: 'سؤال دارید؟ از راهنمای خود بپرسید:', // nieuw, nalezen
     workTryWhen: 'وقتی:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'آن‌وقت بگویید:', // nieuw, nalezen // nagelezen AI 28 nov

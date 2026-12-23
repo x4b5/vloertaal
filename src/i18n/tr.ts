@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Kendi telefonunda kısa dersler, kendi dilinde yardımla. Hesap yok.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Telefonunda aç:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Bugün işte dene', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Bu cümleyi gerektiğinde kullanmak için aklında tut', // nieuw, nalezen
     briefjeCoach: 'Soruların mı var? Danışmanına sor:', // nieuw, nalezen
     workTryWhen: 'Şu durumda:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: 'O zaman şunu söyle:', // nieuw, nalezen // nagelezen AI 28 nov
