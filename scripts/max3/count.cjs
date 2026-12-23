@@ -243,10 +243,10 @@ function defineStates(LANG) {
   add('flow:sector', '/', firstRun({ gender: 'm' }), { list: true, expect: '.sector-groups' });
   // Back from the sector: the page before it (no password page, OPEN_TO_ALL).
   add('flow:sector-back', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.chrome-back'); await settle(p); }, gendered ? { expect: '.gender-screen' } : { list: true, expect: '.onb-lang-list' });
-  add('flow:sector-step2', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 0); await settle(p); }, { expect: '.sector-step-2' });
+  add('flow:sector-step2', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="build"]'); await settle(p); }, { expect: '.sector-step-2' });
   // Back from step 2: the list again, the focus on the row of the group that was open.
-  add('flow:sector-step2-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 0); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups [data-group="build"]:focus' });
-  add('flow:sector-step2-phone-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row', 1); await settle(p); await p.goBack(); await settle(p); }, { list: true, expect: '.sector-groups [data-group="make"]:focus' });
+  add('flow:sector-step2-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="build"]'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups [data-group="build"]:focus' });
+  add('flow:sector-step2-phone-back', '/', async (p) => { await firstRun({ gender: 'm' })(p); await tap(p, '.sector-group-row[data-group="make"]'); await settle(p); await p.goBack(); await settle(p); }, { list: true, expect: '.sector-groups [data-group="make"]:focus' });
   // The first run: after "Weet ik nog niet" the country page, its back arrow to the sector.
   add('flow:country', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.sector-group-row[data-group="none"]'); await settle(p, 900); }, { expect: '.country-screen .chrome-back' });
   add('flow:country-back', '/', async (p) => { await firstRun({ gender: 'm', genderAsked: true })(p); await tap(p, '.sector-group-row[data-group="none"]'); await settle(p, 900); await tap(p, '.chrome-back'); await settle(p); }, { list: true, expect: '.sector-groups' });
@@ -360,7 +360,7 @@ function defineStates(LANG) {
   add('flow:settings-me', '/', async (p) => { await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p); }, { list: true });
   add('flow:settings-sector', '/', async (p) => {
     await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p);
-    await tapText(p, '.set-row', 'In welke sector werk je'); await settle(p); await tap(p, '.sector-group-row', 1); await settle(p);
+    await tapText(p, '.set-row', 'In welke sector werk je'); await settle(p); await tap(p, '.sector-group-row[data-group="make"]'); await settle(p);
   }, { expect: '.sector-step-2' });
   // The bottom bar from deep pages: Route always lands on the home, Settings on the Settings menu,
   // and the phone's Back from a tab goes home.
