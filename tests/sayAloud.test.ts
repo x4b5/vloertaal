@@ -686,6 +686,10 @@ describe('Bram on the word card (Xavier, 23 December 2026)', () => {
     const css = readFileSync('src/styles.css', 'utf8');
     expect(src).toContain("intro-say${myTurn ? ' is-mine' : ''}");
     expect(css).toMatch(/\.intro-say\.is-mine > \.intro-bram \{ transform: [^}]*scale\(0\.7\)/);
+    expect(css).toMatch(/\n\.ch-yourTurn \{ filter: brightness\(0\.7\)/);
+    // The word card is his speech balloon: its point goes on the learner's turn (Xavier).
+    expect(css).toContain(".intro-say::before { content: ''");
+    expect(css).toContain('.intro-say.is-mine::before { scale: 0; }');
     expect(css).toMatch(/\.intro-say:not\(\.is-mine\) > \.say-aloud \{ scale: 0\.92/);
   });
 });

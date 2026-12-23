@@ -141,7 +141,8 @@ aangetoond. Daarom steunen ze de gewoonte, en nooit ten koste van rust of eerlij
 - Mensen zijn altijd de vaste personages: Bram, Amina, Henk en Jada.
 - **Open handen betekenen "nu jij"** (pose `yourTurn`): alleen waar de leerling zelf iets hardop zegt, en
   zo lang als zijn beurt duurt (het tempo van "Meer tijd" telt mee). Nooit een wijzende vinger.
-  Wie aan de beurt is staat vooraan: de collega stapt naar voren als hij praat en terug als de leerling mag.
+  Wie aan de beurt is staat vooraan: de collega stapt naar voren als hij praat en terug, wat donkerder, als de leerling mag.
+  De woordkaart is de tekstballon van Bram: het puntje naar hem is er niet zolang de leerling aan de beurt is.
 - Een tekening moet te herkennen zijn op 48 px.
 
 ## 11. Bescheiden en eerlijk
