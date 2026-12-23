@@ -1,6 +1,7 @@
 import type { Bilingual } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { splitQuote } from '../lib/dutch';
+import { cutDutch } from '../lib/tips';
 import { voiceFor } from '../lib/voices';
 import { Bi, CoachLine, HelpText } from './Bi';
 import type { CharacterId } from './Characters';
@@ -31,7 +32,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
         {quote}
         <span className="help-say-row">
           <Bi text={text} />
-          <HelpSay text={text.help} en={text.en} lang={lang} />
+          <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ said })} />
         </span>
       </>
     );
@@ -52,7 +53,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
         {text.help && <span className="bi-help" lang="en" dir={rtl ? 'ltr' : undefined}>{text.en}</span>}
         {text.lang?.code !== 'nl' && <CoachLine nl={coach || undefined} />}
       </span>
-      <HelpSay text={text.help} en={text.en} lang={lang} />
+      <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ said })} />
     </span>
   );
 }

@@ -3,6 +3,7 @@ import type { CultureTip } from '../content/culture';
 import { isTaalBeId } from '../content/taalBe/ids';
 import { gloss } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
+import { cutDutch } from '../lib/tips';
 import { Bi } from './Bi';
 import { HelpSay } from './HelpSay';
 import { GlobeIcon } from './Icons';
@@ -20,7 +21,7 @@ export function AbroadLine({ tip, lang }: { tip: CultureTip; lang?: HelpLanguage
     <p className="tip-abroad" role="note">
       <GlobeIcon size={22} />
       <span className="tip-abroad-text"><Bi text={text} /></span>
-      <HelpSay text={text.help} lang={lang} />
+      <HelpSay text={text.help} lang={lang} cut={cutDutch({ tip })} />
     </p>
   );
 }

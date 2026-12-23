@@ -9,7 +9,7 @@ import { aboutRules, aboutSections, CONTACT_EMAIL, PRO_TITLE, STORY_DATE } from 
 import { dateLocale, updateDate } from '../content/updateDate';
 import { useUpdates } from '../content/updatesLive';
 import type { CultureTip } from '../content/tipTypes';
-import { taalTips } from '../lib/tips';
+import { taalTips, cutDutch } from '../lib/tips';
 import { taalBeActive, tipNlOnly } from '../content/taalBe';
 import { rightsTipNotes, tipBody } from '../lib/tipText';
 import { BeNote } from './BeNote';
@@ -647,7 +647,7 @@ function WorkContacts({ lang }: { lang?: HelpLanguage }) {
     <section className="work-contacts" aria-labelledby="work-contacts-title">
       <h2 id="work-contacts-title" className="rh-title"><Bi text={ui('whoToCall', lang)} /></h2>
       {/* Read aloud in the help language: what each place is for, after its Dutch name. */}
-      <HelpSay text={workContacts(learnerCountry()).map(({ when, row }) => `${row.name}: ${ui(when, lang).help ?? ''}`).join('. ')} lang={lang} />
+      <HelpSay text={workContacts(learnerCountry()).map(({ when, row }) => `${row.name}: ${ui(when, lang).help ?? ''}`).join('. ')} lang={lang} cut={cutDutch({ words: workContacts(learnerCountry()).map(({ row }) => row.name) })} />
       <ul className="rh-rows">
         {workContacts(learnerCountry()).map(({ id, when, row }) => {
           // 112 has no link: the number is shown, not dialled with one tap (src/content/regels/help.ts).
@@ -1393,7 +1393,7 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
               <div className="tips-body">
                 {tipNlOnly(t) && <BeNote lang={lang} />}
                 <p><Bi text={tipBody(t, lang)} /></p>
-                <HelpSay text={tipBody(t, lang).help} en={tipBody(t, lang).en} lang={lang} terms={t.terms} onSay={voiceTip.onSay} />
+                <HelpSay text={tipBody(t, lang).help} en={tipBody(t, lang).en} lang={lang} cut={cutDutch({ tip: t })} onSay={voiceTip.onSay} />
                 {voiceTip.line}
                 <AbroadLine tip={t} lang={lang} />
                 <RightsTipNotes tip={t} lang={lang} />
