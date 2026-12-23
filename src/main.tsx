@@ -15,6 +15,7 @@ import { watchForUpdates } from './lib/appUpdate';
 import { applyTheme } from './lib/theme';
 import { applyTextSize } from './lib/textSize';
 import { applyCalm } from './lib/calm';
+import { welcomeAtStart } from './lib/welcome';
 import { watchScreenCut } from './lib/screenCut';
 import { applyEnglish } from './lib/english';
 import { refreshOfflineShell, warmLanguageCache, warmPhrases } from './lib/offline';
@@ -54,6 +55,8 @@ applyTheme(import.meta.env.DEV && params.get('shot') ? 'auto' : loadProgress().t
 applyTextSize(import.meta.env.DEV && params.get('shot') ? (params.get('text') as 'large' | 'xl' | null) ?? 'normal' : loadProgress().textSize);
 // "Rustig scherm" too (screenshots: &calm=on|off).
 applyCalm(import.meta.env.DEV && params.get('shot') ? (params.get('calm') as 'on' | 'off' | null) ?? 'off' : loadProgress().calm);
+// The warm welcome, as the four colleagues come up on the splash (where the browser allows sound already).
+if (!(import.meta.env.DEV && params.get('shot'))) void welcomeAtStart(Boolean(loadProgress().quiet));
 // An iPhone home-screen app whose window reaches past the screen's bottom (iOS 26): lift the bottom bars.
 watchScreenCut();
 

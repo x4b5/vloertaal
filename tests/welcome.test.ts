@@ -1,5 +1,6 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { welcomeDue } from '../src/lib/welcome';
+import * as audio from '../src/lib/audio';
+import { welcomeAtStart, welcomeDue } from '../src/lib/welcome';
 
 describe('the welcome sound: once a day', () => {
   const store = new Map<string, string>();
@@ -18,5 +19,23 @@ describe('the welcome sound: once a day', () => {
   it('stays away where nothing can be kept (never on every open)', () => {
     vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => { throw new Error('full'); } });
     expect(welcomeDue()).toBe(false);
+  });
+
+  it('sounds at the start where the browser allows it, once, and waits for the tap where it does not', async () => {
+    vi.stubGlobal('document', { hidden: false });
+    const own = {} as AudioContext;
+    const allowed = vi.spyOn(audio, 'soundBeforeTap').mockResolvedValue(undefined);
+    const play = vi.spyOn(audio, 'playWelcome').mockImplementation(() => {});
+    await welcomeAtStart(false);
+    expect(play).not.toHaveBeenCalled();
+    expect(store.size).toBe(0); // Still due at the first tap.
+    allowed.mockResolvedValue(own);
+    await welcomeAtStart(true);
+    expect(play).not.toHaveBeenCalled(); // "Without sound".
+    await welcomeAtStart(false);
+    await welcomeAtStart(false);
+    expect(play).toHaveBeenCalledTimes(1);
+    expect(play).toHaveBeenCalledWith(own);
+    vi.restoreAllMocks();
   });
 });
