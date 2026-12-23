@@ -58,11 +58,10 @@ export default {
       <g transform="translate(6 0) scale(0.9)">
         <Bubble x={36} y={8} w={48} h={30} tail="none"><TownHall x={60} y={33} s={0.94} /></Bubble>
       </g>
-      <g transform="translate(-13 -20) scale(1.22)">
-        <Bust who="amina" x={26} y={116} scale={0.6} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 52, y: 98, rotate: 84, scale: 0.5, elbow: [46, 112] }]} />
-        <Bust who="bram" x={94} y={116} scale={0.6} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 78, y: 104, rotate: -80, scale: 0.46, elbow: [82, 114], }]} />
-        <Key x={57} y={86} s={0.74} rot={10} />
-      </g>
+      {/* Her hand gives the key, his takes it: both arms from the shoulders */}
+      <Bust who="amina" x={22} y={120} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 47, y: 102, rotate: 68, scale: 0.46, elbow: [43, 117] }]} />
+      <Bust who="bram" x={98} y={120} scale={0.66} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 76, y: 110, rotate: -72, scale: 0.46, elbow: [82, 121] }]} />
+      <Key x={55} y={92} s={0.8} rot={10} />
     </g>
   ),
 
@@ -120,9 +119,9 @@ export default {
   'w.ouders': () => (
     <g>
       <Ground cx={60} cy={107} rx={44} ry={4} />
-      <Figure who="henk" x={28} y={107} s={0.98} step={0} expr="joy" near={[[15, -57], [20, -44]]} />
-      <Figure who="amina" x={92} y={107} s={0.94} step={0} left expr="joy" near={[[15, -57], [20, -44]]} />
-      <Child x={60} y={107} s={1.06} skin={SKIN.amina} hair="short" tone="dark" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.red, PAL.redShade]} near={[[10, -36], [13, -42]]} far={[[-10, -36], [-13, -42]]} expr="joy" bold />
+      <Figure who="henk" x={28} y={107} s={0.98} step={0} expr="joy" near={[[13, -58], [22, -44]]} />
+      <Figure who="amina" x={92} y={107} s={0.94} step={0} left expr="joy" near={[[14, -58], [21, -45.5]]} />
+      <Child x={60} y={107} s={1.06} skin={SKIN.amina} hair="short" tone="dark" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.red, PAL.redShade]} near={[[9, -37], [11.6, -41]]} far={[[-9, -37], [-10.4, -41]]} expr="joy" bold />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

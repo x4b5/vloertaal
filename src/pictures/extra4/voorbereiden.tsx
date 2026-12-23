@@ -12,7 +12,7 @@ export default {
       {/* The small table and the notepad (spiral top, three points with a dot and a line) stand
           under her forearm; her hand with the pen, its tip at the end of the third
           point (pose "pinch"), her arm from her own shoulder, the forearm on the table (6 December 2026) */}
-      <Bust who="amina" x={36} y={93} scale={0.6} expr="thinking" bold reach={[{ side: 'l', pose: 'pinch', x: 44.9, y: 96.3, rotate: 50, scale: 0.6, elbow: [21, 99], move: { kind: 'turn', turn: -10 }, under: <>
+      <Bust who="amina" x={36} y={93} scale={0.6} expr="thinking" bold reach={[{ side: 'l', pose: 'pinch', x: 44.9, y: 96.3, rotate: 50, scale: 0.6, elbow: [20, 94], move: { kind: 'turn', turn: -10 }, under: <>
         <rect x="20" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />
         <rect x="98" y="98" width="7" height="12" rx="2" fill={PAL.cardDark} />
         <rect x="12" y="92" width="102" height="9" rx="3" fill={PAL.wood} />

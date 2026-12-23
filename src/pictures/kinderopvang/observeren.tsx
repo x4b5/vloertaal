@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, SKIN, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shine } from '../kit';
 import { Child } from '../child';
 import { Bust } from '../bust';
 
@@ -10,21 +10,24 @@ export default {
   'w.observeren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={88} cy={106} rx={22} ry={3} />
-      <Bust who="henk" x={44.9} y={116} scale={0.74} expr="thinking" bold />
-      {/* The clipboard */}
-      <rect x="14" y="70" width="38" height="44" rx="4" fill={PAL.cardDark} transform="rotate(-8 33 92)" />
-      <rect x="12" y="68" width="38" height="44" rx="4" fill={PAL.card} transform="rotate(-8 31 90)" />
-      <g transform="rotate(-8 31 90)">
-        <rect x="16" y="74" width="30" height="34" rx="1.5" fill={PAL.white} />
-        <rect x="24" y="64" width="14" height="7" rx="2.5" fill={PAL.steel} />
-        <path d="M20 82H42M20 90H42M20 98H34" stroke={PAL.line} strokeWidth="2.2" />
-        {/* The pen, writing along the last line */}
-        <Move kind="fast" dx={-20}>
-          <path d="M36 98L52 82" stroke={PAL.sky} strokeWidth="4.4" />
-          <path d="M36 98L33.6 100.6" stroke={PAL.ink} strokeWidth="2.2" />
-        </Move>
-      </g>
-      {/* The toddler (child.tsx) sitting on the floor, putting a block on its stack */}
+      {/* Henk holds the clipboard and writes on it, both arms from his shoulders */}
+      <Bust who="henk" x={44.9} y={116} scale={0.74} expr="thinking" bold reach={[
+        { side: 'l', pose: 'hold', x: 12, y: 114, rotate: 8, scale: 0.46, mirror: true, elbow: [14, 130], under: (
+          <g>
+            {/* The clipboard */}
+          <rect x="14" y="70" width="38" height="44" rx="4" fill={PAL.cardDark} transform="rotate(-8 33 92)" />
+          <rect x="12" y="68" width="38" height="44" rx="4" fill={PAL.card} transform="rotate(-8 31 90)" />
+          <g transform="rotate(-8 31 90)">
+            <rect x="16" y="74" width="30" height="34" rx="1.5" fill={PAL.white} />
+            <rect x="24" y="64" width="14" height="7" rx="2.5" fill={PAL.steel} />
+            <path d="M20 82H42M20 90H42M20 98H34" stroke={PAL.line} strokeWidth="2.2" />
+          </g>
+          </g>
+        ) },
+        { side: 'r', pose: 'pinch', x: 62, y: 103, rotate: -58, scale: 0.5, mirror: true, elbow: [76, 114], move: { kind: 'fast', dx: -10 },
+          hold: <path d="M38 98L54 86" stroke={PAL.sky} strokeWidth="4.4" /> },
+      ]} />
+            {/* The toddler (child.tsx) sitting on the floor, putting a block on its stack */}
       <rect x="88" y="88" width="11" height="11" rx="1.6" fill={PAL.red} />
       <rect x="88" y="88" width="11" height="2.8" rx="1" fill={PAL.redLight} opacity=".6" />
       <Child

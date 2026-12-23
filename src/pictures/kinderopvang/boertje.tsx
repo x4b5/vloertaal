@@ -13,7 +13,7 @@ export default {
       {/* Her hand patting the baby's back, her arm from the shoulder (6 December 2026); the baby (the
           style-B baby of child.tsx) against her shoulder, between her body and her hand: its romper,
           its arm over her shoulder, then its head with the eyes shut and the mouth round */}
-      <Bust who="amina" x={46} y={128} scale={0.84} expr="pleased" bold reach={[{ side: 'r', pose: 'open', x: 80, y: 122, rotate: 6, scale: 0.5, elbow: [84, 142], move: { kind: 'fast', dy: -20 }, under: (
+      <Bust who="amina" x={46} y={128} scale={0.84} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 95, y: 104, rotate: -66, scale: 0.5, elbow: [108, 120], move: { kind: 'fast', turn: 14 }, under: (
         <g transform="translate(-6 6)">
           <Shade color={PAL.sky} opacity={0.55} at={[98, 92, 7, 26]}>
             <path d="M73.4 80Q73.8 73.4 80 72.8H88Q94.2 73.4 94.6 80L95.8 106Q96 112 90 112H78.2Q72.2 112 72.4 106Z" fill={PAL.ice} />

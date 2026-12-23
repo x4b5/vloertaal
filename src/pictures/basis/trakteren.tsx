@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Move, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A cupcake: paper case, pink icing, a cherry. (x, y) is the bottom middle. */
@@ -18,18 +18,18 @@ export default {
   // "trakteren": to treat (bring something nice for everyone) — Bram, smiling, holds out a tray with four
   // cupcakes to his colleagues. On the intro card he brings the tray forward (once).
   'w.trakteren': () => (
-    <g>
-      <Bust who="bram" x={60} y={92} scale={0.6} expr="joy" squint />
-      <Move kind="from" dy={20} once>
-        {/* Tray with its rim */}
-        <rect x="12" y="96" width="96" height="10" rx="4" fill={PAL.steel} />
-        <rect x="12" y="94" width="96" height="7" rx="3.5" fill={PAL.mist} />
-        {[26, 48, 70, 92].map((x) => <Cupcake key={x} x={x} y={96} />)}
-        {/* His hands round the tray's ends: a fist round the rim, the thumb in front (hands of 5
-            December 2026, pose "grip"), in his shirt's blue sleeves */}
-        <Hand pose="grip" x={17} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} mirror />
-        <Hand pose="grip" x={103} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
-      </Move>
-    </g>
+    <Move kind="from" dy={20} once>
+      {/* His arms from his shoulders, the elbows down, a fist round each end of the tray */}
+      <Bust who="bram" x={60} y={120} scale={0.68} expr="joy" squint reach={[
+        { side: 'l', pose: 'grip', x: 23, y: 117, rotate: 4, scale: 0.52, mirror: true, elbow: [22, 138], under: (
+          <g transform="translate(0 8)">
+            <rect x="16" y="98" width="88" height="10" rx="4" fill={PAL.steel} />
+            <rect x="16" y="96" width="88" height="7" rx="3.5" fill={PAL.mist} />
+            {[34, 60, 86].map((x) => <g key={x} transform={`translate(${x} 98) scale(.74)`}><Cupcake x={0} y={0} /></g>)}
+          </g>
+        ) },
+        { side: 'r', pose: 'grip', x: 97, y: 117, rotate: -4, scale: 0.52, elbow: [98, 138] },
+      ]} />
+    </Move>
   ),
 } as Record<string, () => JSX.Element>;

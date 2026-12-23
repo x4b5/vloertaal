@@ -56,7 +56,7 @@ export default {
   'w.dankjewel': () => (
     <g>
       {/* Jada's hand on her heart, her arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} reach={[{ side: 'l', pose: 'side', x: 33, y: 113, rotate: 58, scale: 0.64, elbow: [13, 127] }]} />
+      <Bust who="jada" x={46} y={124} scale={0.8} expr="joy" squint tilt={-5} reach={[{ side: 'l', pose: 'side', x: 33, y: 113, rotate: 58, mirror: true, scale: 0.64, elbow: [13, 127] }]} />
       {/* The coffee, small, held out by Bram's hand */}
       <g transform="translate(96 62) scale(0.56) translate(-86 -66)">
         <Move kind="rise" dy={12}>
@@ -71,7 +71,7 @@ export default {
         </Shade>
         <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
         {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
-        <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={80} mirror />
+        <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={140} mirror />
       </g>
     </g>
   ),

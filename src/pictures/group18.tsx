@@ -1,3 +1,4 @@
+import { Fingers } from './samen';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Vest } from './gear';
@@ -189,9 +190,10 @@ export default {
   // is improper for many learners (a man's hand on a woman's chest) and was no real gesture either.
   'w.buddy': () => (
     <g>
-      <Bust who="jada" x={36} y={120} scale={0.62} expr="pleased" />
-      {/* Her flat hand on Jada's shoulder, palm down, her arm from her own shoulder */}
-      <Bust who="amina" x={86} y={120} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 66, y: 99, rotate: -72, scale: 0.5, mirror: true, elbow: [74, 116] }]} />
+      {/* Her arm round Jada: behind her back, the fingers on the far shoulder */}
+      <Bust who="amina" x={84} y={122} scale={0.72} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 24, y: 106, scale: 0.4, mirror: true, elbow: [44, 107] }]} />
+      <Bust who="jada" x={33} y={122} scale={0.66} expr="pleased" />
+      <Fingers x={12.6} y={102} turn={-24} skin={SKIN.amina} />
     </g>
   ),
 

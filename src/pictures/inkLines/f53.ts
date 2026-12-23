@@ -25,7 +25,7 @@ export default {
   'w.tegel': '~Zn~X;ussuq7d/g3M_psjrOq~V=snqqpscto/O<~Wq~X#q~Xtt',
   'w.tegelkruisje': '~Yh.?t]qwtuutws8q~X_s-q$pwoumtEsDpHtCqmpooomritJqTrQqNsLvlvotq~X8s',
   'w.tegellijm': '~X/[~Xss~X&rvsuttwq3quouruu>r~Xsn;xnwpyvvw0vvwuxr0pves~Wmrpqqpsl~WVsdpdnnMp~Wpt~Wcpoqmrgtmvo',
-  'w.tegelplaat': '~Yg~X7ysxvvtstquuutvq3uu1nuryuyyz4$!tvtyrwnzlvi,?outsuqyqtsup5oviponqnbufsiokkr1ovkroqoskriqpmtluowpsqoUnmskumubrlqpqrl1qwP[i7otXrRq~Wnspqqpsesp1Y7Yze?q;s5q3Wtmqjspqpknmmnljupqroumpmrntlun',
+  'w.tegelplaat': '~Yg~X7ysxvvtstquuutvq3uu1nuryuyyz4$!tvtyrwnzlvi,?outsuqyqtsup5oviponqnbufsiokkr1ovkroqoskriqpmtluowpsqoUnmskumubrlqpl1pwP[i7otXrRq~Wnspqqpsesp1Y7Yze?q;s5q3Ztjqjspqpknmmnljupqroumpmrntlun',
   'w.tegelsnijder': '~Zf~X,zsuuuxoylwOy6rvtystur81stsr5Y)d6Bt~WGq~Wmsnqqprfsp4brKxjulup;q~Xxs0g7r/mvnup9n ~X@~YdQsry=s*qrk ~Y-~Ydmsmy#s0rsi',
   'w.troffel': '~Zd~Xs0uvwuxrzpwa6X!psnokpnwh;y#r2nxlujtFtZrHkPiqpuoppqqsp)X2l5l@g#pztugvj1ionsp/Y7awo',
   'w.verf': '~Yd7%rtsutuw(1ywxxy1v1t9s#uypxnvr~Xuq6pwnulvYxSuYrOscpRilonopmtRqGnopltmtppUsgxdygykzl1m5otovn ~YG?Zyjwlxnvn1o2r07k!m!p,r0s(x7xrgnelhjkdjgpmtjrJr',

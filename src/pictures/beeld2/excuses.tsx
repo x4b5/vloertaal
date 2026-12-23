@@ -10,7 +10,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={30} y={124} scale={0.5} expr="neutral" bold />
       <Bust who="bram" x={80} y={124} scale={0.72} emotion="sad" tilt={-12} bold flip
-        reach={[{ side: 'l', pose: 'side', x: 64, y: 122, rotate: 36, scale: 0.62, mirror: true, elbow: [54, 140] }]} />
+        reach={[{ side: 'l', pose: 'side', x: 66, y: 114, rotate: 44, scale: 0.62, mirror: true, elbow: [54, 128] }]} />
       <Bubble x={10} y={10} w={46} h={28} tail="right">
         <Dots cx={33} cy={24} gap={11} r={3.8} />
       </Bubble>

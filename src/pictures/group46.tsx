@@ -1,3 +1,4 @@
+import { Fingers } from './samen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
@@ -285,15 +286,15 @@ export default {
         <path d="M44 52H52L56 74H46Z" fill={PAL.redShade} />
         <path d="M18 52H52L50 56H20Z" fill={PAL.redShade} />
         <Shine d="M20 60L18 70" color={PAL.redLight} width={2.4} opacity={0.8} />
-        {/* The thief, his near hand in the bag */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
-        {thief}
         {/* The wallet, coming out of the bag in his hand */}
-        <g transform="rotate(-14 46 44)">
+        <g transform="translate(3 11) rotate(-14 46 44)">
           <rect x="36" y="36" width="22" height="15" rx="2" fill={PAL.cardDark} />
           <rect x="36" y="36" width="22" height="5" rx="1.5" fill={PAL.brown} />
           <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
         </g>
+        {/* The thief, his near hand in the bag */}
+        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
       </g>
     );
@@ -306,7 +307,7 @@ export default {
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
   'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
+    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-13.4, -61], [-7.6, -51]]} />;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -330,7 +331,7 @@ export default {
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>
           <Tin x={72} y={55} w={13} h={18} />
-          <Hand pose="grip" x={78.5} y={45} rotate={180} scale={0.44} skin={SKIN.henk} sleeve={JAS} arm={9} />
+          <Fingers x={78.5} y={53} s={0.5} skin={SKIN.henk} />
         </Move>
         <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.6" paintOrder="stroke" />
       </g>

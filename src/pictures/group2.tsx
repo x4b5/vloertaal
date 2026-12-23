@@ -10,7 +10,10 @@ export default {
   // with both palms up; a question in her bubble
   'w.begrijpniet': () => (
     <g>
-      <Bust who="amina" x={42} y={122} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
+      <Bust who="amina" x={48} y={122} scale={0.62} emotion="confused" reach={[
+        { side: 'l', pose: 'side', x: 13, y: 103, rotate: -64, scale: 0.46, mirror: true, elbow: [22, 119] },
+        { side: 'r', pose: 'side', x: 83, y: 103, rotate: 64, scale: 0.46, elbow: [74, 119] },
+      ]} tilt={9} bold />
       <Bubble x={62} y={8} w={48} h={40} tail="left">
         <QuestionMark x={86} y={28} size={30} color={PAL.sky} />
       </Bubble>

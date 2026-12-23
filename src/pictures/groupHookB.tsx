@@ -108,7 +108,7 @@ const pictures: Record<string, () => JSX.Element> = {
           <path d={`M75 ${y}H${[98, 93, 96][i]}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
         </g>
       ))}
-      <Bust who="henk" x={28} y={124} scale={0.6} expr="pleased" talk reach={[{ side: 'r', pose: 'point', x: 52, y: 78, rotate: 62, scale: 0.46, elbow: [48, 104] }]} />
+      <Bust who="henk" x={28} y={124} scale={0.6} expr="pleased" talk reach={[{ side: 'r', pose: 'point', x: 52, y: 78, rotate: 62, scale: 0.46, elbow: [54, 104] }]} />
     </g>
   ),
 

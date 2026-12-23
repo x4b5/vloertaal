@@ -1,8 +1,8 @@
+import { ShakeHands } from '../samen';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import type { CharacterId } from '../../components/Characters';
-import { Bubble, Handshake, PAL, SKIN } from '../kit';
-import { Bust } from '../bust';
+import { Bubble, PAL } from '../kit';
 
 /** A small name card (the badge of "de naam") with the speaker's own face and two name lines,
  *  its top-left corner at (x, y), 30 x 20. */
@@ -37,19 +37,7 @@ export default {
           <NameCard x={76} y={16.6} who="bram" />
         </Bubble>
       </g>
-      <g transform="translate(-13 -24) scale(1.22)">
-        <Bust who="amina" x={34} y={124} scale={0.6} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 103, rotate: 60, scale: 0.38, elbow: [49, 122] }]} />
-        <Bust who="bram" x={86} y={124} scale={0.6} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 74, y: 103, rotate: -60, scale: 0.38, mirror: true, elbow: [71, 122], over: (
-          <>
-            <defs>
-              <clipPath id="kennismaken-hands"><rect x="45" y="80" width="30" height="40" /></clipPath>
-            </defs>
-            <g clipPath="url(#kennismaken-hands)">
-              <Handshake x={60} y={98} s={0.66} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.blue, PAL.blueShade]} />
-            </g>
-          </>
-        ) }]} />
-      </g>
+      <ShakeHands left="amina" right="bram" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

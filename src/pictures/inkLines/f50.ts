@@ -9,7 +9,7 @@ export default {
   'w.buurthuis': '7^)z1t~Xrx%s~X0m~Xvfusswhvh!prpqjdksstj5~Xuqtsttnwq/r~X2s-r3qtc2kt~WmrFpCtOpTsnqpmqQsNr~Wmnqopqktnup1guq.sleqokpk7pspqiWgnqptn ~X.~X+k20ryqnh ~Y;~X+nsn0zsyrlg ~YQ~X#nyysvqok ~Yt~X#nyxrwrnk',
   'w.buurvrouw': '~Y]$vr83~Xr=twrtpvntmrq~X)s;p<YtOqTss7qtWtHp~WitpqqptcroYrppornppntmspxprnlppnrosnxosk3h32syurrk1htqtr00tlocqOthvfzi2m5ryuwurchroqomsn>P',
   'w.gemeenteraad': '~Yh4us&susr$Qs!/stqvmtr2~Xrsts13supvlsr+ytzxuwuys2o3ouqvotornvs1rs1u6qvutvq~Xrqtbr~WmqNtIp~WltMqpppetLtnuqzq0gqGtkvltpznsVkqqprp1dtq~Xrrremqrnto/YqUtn ~X{~Y[hro0vwyxzp5msipo ~Y:~Y[Qsmzsv4v0uyr3oslonnk',
-  'w.kennismaken': '_8]svttutvs%q+pwpuntKqlwV8nrqprWpopnrjsFsouovp ~ZX8!rvtuvstr!s&qwour/qtpsUZkmKsoqnopnrksFtlxo ~ZE~YA4s3xyzvzszustvqwmvrxsxqypvnun2mws5sv6utr1uxvvvuvs(pwLr~WoqMtoqojoanppto8oyps~V!rppqQtmwn2mtk0ftnpjpIsiujvkxk0mzp1r1vxww1u5s/p7n6st9lsnwo<swtuwzxr3zpthkiohpfsZarnppnum3mslviyjyn',
+  'w.kennismaken': '_8]svttutvs%q+pwpuntKqlwV8nrqprWpopnrjsFsouovp ~ZX8!rvtuvstr!s&qwour/qtpsUZkmKsoqnopnrksFtlxo ~ZV~YJ2sxuxux2u1vustqvmvs6ovouo0nxrvt1/xvtt[rvptLr~Woqbspqkinsptoshphsnpooi2Ct~WiqppqUsZspwprotnzfodrWsgthwlxm1n0rwrzvxwtwu3t/p4m5xzzwtwvqxswtvxzpunup(sustvwnvpwqvs%ltinmoknbsccppqqoto1mthumvmyn',
   'w.leraar': '~Yf!~Xstwsvws2r~X1vwuzt1q0uyo0mvn1mxs5ss2v8vyuvvtuu0v>ot~WiqItYqlrppsSgsfojkolrgyVukxorlol~WZqoqppqosmqmqhsPqIsStntpvp-q~Xrt ~YZ~Y4h!uvrun01u0o6mskkgoe',
   'w.ouderavond': '~Xz~X71s0wwyx3tzr1q4m/#q-n*rvtsut5yptlkemZsaporktkwk2m4q3vxwvzt2r0syp0nun0mxs4,0wvwxr~XsptEs~WCqDtLpFsiqqpsUrYroxk1ntmyiumpdpXrfuhukxk1m',
   'w.overlast': '~YJ!vs2rtrstq!stqvr9tupuq9tvptt9svqtq9svqvr7svqtr9stqvr!ptSsmoqorZqptnqbqlsprZqntprlm3nvsxp(ptceccWsoppmqItmvp8swq,Rutr3vtvzrjqpsnsZqnspqZqnspsZun1r ~Yi~X;uqvttux9u9r5o7l/puosornqpmwXtSqalXsn ~ZE~Yj0s0wvoxuuwu9s4uty7v4w/qwhzs1quBrYqVtpqqpsglnokrnul2EspuprhvWyktrvuym ~ZY~ZElzrvszxtxs ~Y-~ZIm9xqvqsl',
@@ -20,6 +20,6 @@ export default {
   'w.stempas': '~Y<#xrtsz1t_u+)7vwrupurysurtpurvs_q)qunumr~WBq~WksVqbrnpqoqQsJrfpprotorkppqnsp$dnRpIsotpyp~Xwo,n',
   'w.straat': '~X]~Xzvsty4lusrzr$)rsMuq4xtkuq~X7-50stn2r~Xzs;q9puw1ptPsVq~V+sOqTsoqqpspxjpoqIsQqCofuo8h',
   'w.verkiezing': '~X04vrwtsurz.ssgvpvrusturz&qwusuq~X/<rwxs~Xr;ry0usrst)q&owosas~WGqRrmoqosTqSZrRpYsmoqoq~WBsGuouq%qritp',
-  'w.vrijwilliger': '~YI~X!0rzt0vwvvwuuw1v7q3oxmtn/m1mxt28v-~WgomkXsnwousvywRtovruutlvpwtrtrvtpurutsvpxuqvsswh.oxlxg$Z<vxu1t7qvr5AtLp~WmtfqpqrmsiqouWvh0k7n8ltYkinsmoqosnmomfqnqnsmqluhwjuotmvptnxptp',
+  'w.vrijwilliger': '~ZU~X+vrttsvvpustvrxuquttum/p5pwmzr7t%q2m4i1rvfvVts5q5OtLp~WmtfqpqrmsiqouWvh0k7n8ltYkinsmoqosnopooqmomqnqnsmqltnsnwhuotmvptn1m1ovsvqyt1vwvvwuuw1v7p5pvmtn/m1mxt2(yupxp#psVuRljhYrntnwqxxtQsptqvssssl',
   'w.vrijwilligerswerk': '~X:~X!wsvqvstr3wtuutuwuttwuvrwuvrxsyquswnxnsl%oymyt2,0xpsntplpporOqmtownsGyixmwwz0r%vkwn1o0supvtvvtxt0)rutstq>quc1osoqZqruqtmvnrpuQsy&r6ptmtYuqvpsCp~WntHqqpriqnwUvhwnxo6o8lsYlhmsnoqprmoqonnhrnqnslqmtnrlunsmvotmvpunwptp',
 } as Record<string, string>;

@@ -11,9 +11,9 @@ import { crease, dark, dist, fold, mix, tube, type Profile } from './vorm';
  */
 
 /** A small hand at the end of an arm: the palm, the fingers a little curled, the thumb in front. */
-export function Handje({ at, dir, skin, shade, grip = false }: { at: Pt; dir: number; skin: string; shade: string; grip?: boolean }) {
+export function Handje({ at, dir, skin, shade, grip = false, flip = false }: { at: Pt; dir: number; skin: string; shade: string; grip?: boolean; flip?: boolean }) {
   return (
-    <g transform={`translate(${r1(at[0])} ${r1(at[1])}) rotate(${r1(dir)})`}>
+    <g transform={`translate(${r1(at[0])} ${r1(at[1])}) rotate(${r1(dir)})${flip ? ' scale(-1 1)' : ''}`}>
       {/* Pointing down: the wrist at 0, the thumb to the front (+x) */}
       {grip ? (
         <>
@@ -37,8 +37,10 @@ const BARE: Profile = [[0, 7.4], [0.16, 7.8], [0.46, 5.4], [0.62, 5.8], [1, 3.9]
 const LEG: Profile = [[0, 11.8], [0.2, 11.4], [0.48, 8.7], [0.66, 8.6], [0.9, 7.2], [1, 7.6]];
 
 /** An arm: shoulder, elbow, wrist. `bare` (skin) is the forearm out of a short sleeve. */
-export function Arm({ joints, cloth, shade, cuff, skin, bare = false, grip = false, hand: withHand = true, scale = 1 }: {
+export function Arm({ joints, cloth, shade, cuff, skin, bare = false, grip = false, hand: withHand = true, flip, scale = 1 }: {
   joints: [Pt, Pt, Pt]; cloth: string; shade: string; cuff?: string; skin: [string, string]; bare?: boolean; grip?: boolean; hand?: boolean;
+  /** The thumb on the other side: the arm that hangs on the picture's right has it towards the body. */
+  flip?: boolean;
   /** How thick, against a whole figure's arm. */
   scale?: number;
 }) {
@@ -49,7 +51,7 @@ export function Arm({ joints, cloth, shade, cuff, skin, bare = false, grip = fal
   const dir = (Math.atan2(h[1] - e[1], h[0] - e[0]) * 180) / Math.PI - 90;
   const [a, b] = dark(joints);
   // A relaxed wrist: the hand bends a little further than the forearm
-  const hand = <Handje at={h} dir={dir + (grip ? 0 : -8)} skin={skin[0]} shade={skin[1]} grip={grip} />;
+  const hand = <Handje at={h} dir={dir + (grip ? 0 : -8)} skin={skin[0]} shade={skin[1]} grip={grip} flip={flip} />;
   return (
     <>
       {withHand && hand}

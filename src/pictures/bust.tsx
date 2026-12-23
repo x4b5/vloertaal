@@ -151,7 +151,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const farArm = armLength(farS, far ?? [[-13.4 - 1 * st, -59.8], [-11.4 - 4.6 * st, -48]]);
   const nearUp = !side && isRaised(nearS, nearArm);
   const farUp = !side && isRaised(farS, farArm);
-  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} />;
+  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} flip={!near} />;
   const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!far && !open} />;
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';

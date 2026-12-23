@@ -91,7 +91,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const bare = who === 'jada';
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} grip={!!(far ? farArm : nearArm)} />
+      shade={back ? backSleeve : who === 'bram' ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.

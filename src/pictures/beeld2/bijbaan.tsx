@@ -42,7 +42,7 @@ export default {
         scale={0.7}
         expr="pleased"
         bold
-        reach={[{ side: 'r', pose: 'side', x: 78, y: 90, rotate: 80, mirror: true, scale: 0.56, elbow: [82, 118],
+        reach={[{ side: 'r', pose: 'side', x: 78, y: 90, rotate: 74, mirror: true, scale: 0.56, elbow: [70, 113],
           hold: <Box x={72} y={56} w={32} h={26} depth={10} />, keep: true }]}
       />
       <g transform="translate(0 6)">

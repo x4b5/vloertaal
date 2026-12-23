@@ -40,7 +40,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 56, y: 90, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
       <path d="M82 58L96 50M84 66H102M82 74L96 82" stroke={PAL.sky} strokeWidth="4.6" />
       <circle cx="104" cy="46" r="3" fill={PAL.sky} /><circle cx="109" cy="60" r="2.6" fill={PAL.sky} /><circle cx="104" cy="88" r="3" fill={PAL.sky} />
     </g>
@@ -198,13 +198,14 @@ export default {
   'w.verloskundige': () => (
     <g strokeLinejoin="round">
       <Bust who="jada" x={56} y={116} scale={0.88} expr="joy" bold
-        wear={TUNIC} />
+        wear={TUNIC}
+        reach={[{ side: 'r', pose: 'side', x: 100, y: 108, rotate: -70, scale: 0.56, elbow: [106, 126], under: (
       <g transform="rotate(-14 62 98)">
         <path d="M30 92Q30 82 44 82H86Q100 84 98 98Q96 110 82 110H42Q30 108 30 92Z" fill={PAL.yellowLight} />
         <path d="M42 110Q32 108 30 98Q60 106 98 98Q96 110 82 110Z" fill={PAL.yellowShade} />
         <g transform="translate(43 97) scale(.92)"><circle cx="0" cy="0" r="12" fill={SKIN.bram[0]} /><path d="M-12 -2A12 12 0 0 1 12 -2Q0 -8 -12 -2Z" fill={PAL.ice} /><path d="M-6 3Q-4 5 -2 3M2 3Q4 5 6 3" stroke={PAL.ink} strokeWidth="1.8" fill="none" strokeLinecap="round" /><path d="M-2 7.4Q0 8.8 2 7.4" stroke="#9a5a48" strokeWidth="1.6" fill="none" strokeLinecap="round" /></g>
       </g>
-      <Hand pose="side" x={104} y={108} rotate={-78} scale={0.58} skin={SKIN.jada} />
+      ) }]} />
     </g>
   ),
 

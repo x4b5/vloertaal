@@ -195,6 +195,14 @@ hand of your own.
   `open`, `hold`, `point`, `press`, `fist` and `grip`; `side` and `pinch` can turn either way with the palm.
   `ThumbUp` with the fingers in sight is a left hand too; an arm that crosses the own chest shows the back
   of the hand (`back`), and so does a thumb down.
+- **An arm grows out of the shoulder and stays whole** (23 December 2026, the owner: "laat iemand kritisch
+  kijken naar alle armen"). Use `reach` on a `Bust`; no loose `Hand` or `limb` beside a bust whose own arm
+  still hangs, because that makes a third arm. The elbow is beside or below the body, not on the chest, and
+  the hand bends at most about 45 degrees against the forearm. A hand on one's own body or face is `side`
+  (its back to us), not `open`. An arm round someone goes behind their back: draw the holder first, then the
+  other, then `Fingers` on the far shoulder; two people shake hands with `ShakeHands` (`samen.tsx`).
+- **A heart only for love** (23 December 2026, the owner): a couple, parents and children, a wedding. Not for
+  friendship, colleagues, care or thanks. A heart that is meant literally (the organ, a like) may stay.
 - **A tool in use shows what it works on**, away from the person's own body: the hammer comes down on a
   nail ("werk"), never over his own shoulder.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face

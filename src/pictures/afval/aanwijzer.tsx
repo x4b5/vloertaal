@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade, limb } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -28,14 +28,11 @@ export default {
       <circle cx="16" cy="96" r="3" fill={PAL.steel} />
       <circle cx="44" cy="96" r="8" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" paintOrder="stroke" />
       <circle cx="44" cy="96" r="3" fill={PAL.steel} />
-      {/* Bram, guiding: both forearms up, open hands to the lorry */}
-      <Bust who="bram" x={86} y={124} scale={0.56} expr="neutral" />
-      <path d={limb([102, 108], [106, 80], 8.4, 6.8)} fill={PAL.blue} />
-      <Hand pose="open" x={106} y={80} rotate={8} scale={0.5} skin={SKIN.bram} />
-      <path d={limb([70, 108], [64, 78], 8.4, 6.8)} fill={PAL.blue} />
-      <Move kind="wave" turn={-18} at={[64, 78]}>
-        <Hand pose="open" x={64} y={78} rotate={-14} scale={0.56} skin={SKIN.bram} mirror />
-      </Move>
+      {/* Bram, guiding: both arms up from his shoulders, open hands to the lorry */}
+      <Bust who="bram" x={88} y={124} scale={0.56} expr="neutral" reach={[
+        { side: 'r', pose: 'open', x: 111, y: 78, rotate: 6, scale: 0.46, elbow: [114, 101] },
+        { side: 'l', pose: 'open', x: 65, y: 78, rotate: -6, scale: 0.46, mirror: true, elbow: [62, 101], move: { kind: 'wave', turn: -18 } },
+      ]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

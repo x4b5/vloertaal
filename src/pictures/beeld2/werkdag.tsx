@@ -18,7 +18,7 @@ export default {
   'w.werkdag': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="bram" x={40} y={128} scale={0.78} expr="pleased" bold
-        reach={[{ side: 'r', pose: 'side', x: 80, y: 98, rotate: 80, mirror: true, scale: 0.56, elbow: [86, 124],
+        reach={[{ side: 'r', pose: 'side', x: 80, y: 98, rotate: 74, mirror: true, scale: 0.56, elbow: [71, 119],
           hold: <Box x={70} y={66} w={34} h={28} depth={10} />, keep: true }]} />
       <Clock cx={84} cy={32} r={25} hour={8} minute={0} face={<path d={hours(84, 32, 20, 8, 5)} fill={PAL.orangeLight} />} />
     </g>

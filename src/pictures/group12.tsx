@@ -1,6 +1,7 @@
+import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
+import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
 import { Bust } from './bust';
 import { WritingHand } from './handwerk';
 
@@ -173,19 +174,15 @@ export default {
 
   // "luisteren": to listen — Henk cups his hand behind his ear; sound waves come in.
   // On the intro card the sound waves come in from the left to his ear.
-  'w.luisteren': () => {
-    const [ex, ey] = onBust(68, 122, 0.74, 39.6, 61);
-    return (
-      <g>
-        {/* His flat hand seen from the side, palm forward behind his ear (pose "side") */}
-        <Hand pose="side" x={ex - 8} y={ey + 22} rotate={8} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-        <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" />
-        <Move kind="from" dx={-20}>
-          <Waves x={4} y={ey - 6} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
-        </Move>
-      </g>
-    );
-  },
+  'w.luisteren': () => (
+    <g>
+      {/* His hand behind his ear, the arm from his own shoulder */}
+      <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 43, y: 84, rotate: 8, scale: 0.6, elbow: [28, 110] }]} />
+      <Move kind="from" dx={-20}>
+        <Waves x={4} y={62} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
+      </Move>
+    </g>
+  ),
 
   // "de opleiding": the education, the training — a graduation cap on a rolled-up diploma.
   'w.opleiding': () => (
@@ -212,25 +209,7 @@ export default {
   // "begroeten": to greet — Amina and Henk shake hands.
   // On the intro card their hands come up and meet in the middle.
   // On the intro card it plays once and slowly (it happens once: one handshake).
-  'w.begroeten': () => (
-    <g transform="translate(-18 -30) scale(1.3)">
-      {/* Their arms from the shoulders, the elbows down, into the clasped hands in the middle (6 December
-          2026, like w.zand): only the hands and wrists of the kit's handshake, over their own forearms */}
-      <Bust who="amina" x={34} y={120} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 99, rotate: 60, scale: 0.36, elbow: [49, 118] }]} />
-      <Bust who="henk" x={86} y={120} scale={0.56} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 74, y: 99, rotate: -60, scale: 0.36, mirror: true, elbow: [71, 118], over: (
-        <>
-          <defs>
-            <clipPath id="begroeten-hands"><rect x="45.4" y="76" width="29.2" height="40" /></clipPath>
-          </defs>
-          <g clipPath="url(#begroeten-hands)">
-            <Move kind="from" dy={6} once>
-              <Handshake x={60} y={94} s={0.62} left={SKIN.amina} right={SKIN.henk} leftSleeve={[PAL.green, PAL.greenShade]} rightSleeve={[PAL.navyLight, PAL.navy]} />
-            </Move>
-          </g>
-        </>
-      ) }]} />
-    </g>
-  ),
+  'w.begroeten': () => <ShakeHands left="amina" right="henk" once />,
 
 
   // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark

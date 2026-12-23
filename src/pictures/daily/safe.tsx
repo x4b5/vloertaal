@@ -1,7 +1,8 @@
+import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
-import { Bubble, Dots, Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble, Dots, Ground, PAL, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
 import { Desk, Sheet } from './parts';
 
@@ -83,9 +84,10 @@ export default {
   // "steunen": to support (memory picture) — a hand on the shoulder of someone who has a hard time.
   'w.steunen': () => (
     <g>
-      <Bust who="jada" x={86} y={114} scale={0.64} expr="pleased" flip bold />
-      <Bust who="bram" x={42} y={116} scale={0.72} emotion="sad" bold tilt={6} />
-      <Hand pose="side" x={80} y={93} rotate={-80} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={16} mirror />
+      {/* Her arm round him: behind his back, the fingers on the far shoulder */}
+      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, scale: 0.4, mirror: true, elbow: [50, 100] }]} />
+      <Bust who="bram" x={39} y={116} scale={0.72} emotion="sad" bold tilt={6} />
+      <Fingers x={16.6} y={94.6} turn={-24} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

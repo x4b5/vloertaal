@@ -21,8 +21,8 @@ export default {
       <CurveArrow from={[40, 14]} to={[80, 14]} bend={-12} color={PAL.sky} width={5.4} head={10} />
       {/* The hands, palm up, their arms from the shoulders, the elbows down (6 December 2026): his
           gives, hers takes; the vest lies on them */}
-      <Bust who="bram" x={27} y={114} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 42, y: 106, rotate: 80, mirror: true, scale: 0.46, elbow: [50, 118] }]} />
-      <Bust who="jada" x={93} y={114} scale={0.7} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 78, y: 106, rotate: -80, scale: 0.46, elbow: [70, 118], over: (
+      <Bust who="bram" x={22} y={116} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 47, y: 107, rotate: 70, mirror: true, scale: 0.46, elbow: [41, 117] }]} />
+      <Bust who="jada" x={98} y={116} scale={0.68} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 74, y: 108, rotate: -72, scale: 0.46, elbow: [80, 118], over: (
         <Move kind="slow" dx={-10} once>
           {vest(60, 91)}
         </Move>

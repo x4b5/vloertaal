@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.beeldscherm': '~Yo,.t{qyuvvzxt.q:r~X9rtpsfvQqOscrs5!sxusvsxpvptnt~WmqOslppmrjtotpvq!rsb~WGspqqkpnqmq~V@sTtkupyo~X)s',
-  'w.bewegingsmelder': '%9vrvsuy?ryswtuvv1q?ozmxkvksjoikatq~X#t,p$pvksnqpmqKsOq~WGsBsn ~ZJ~X1xuuxp5o0wvyttu0$t4vttvp0otoqoqonkdq4qtps2,v/zuttsxqtptgrpqntmqqpsjmfndnmk5j4wxqzoshoopprnppqqo3Szfuaqpnqqspspwmrnkqgh2fznsoqpnrptn7dxjuluerhodrotowowuu0s52nupromirksnumwp',
+  'w.bewegingsmelder': '%9vrvsuy?ryswtuvv1q?ozmxkvksjoikatq~X#t,p$pvksnqpmqKsOq~WGsBsn ~ZJ~X1xuuxp5o0wvyttu0$u6tyrwouprjopnsmnjq4qtps2,v/zuttsxqtptgrpqntmqqpsjmfndnmk5j4vwsxpuosgnqqprloqo3Szfuaqpnqqspspwmrnkqgh2fznsoqpnrptn7dxjuluerhodrotowowuu0s52nupromirksnumwp',
   'w.camerabeelden': '~YW1tr0uzr:39wxuvrsesnvpvrtttvq/pwmtirm3lvltbmHemngoomxWto ~Y3~X&]t#qwt00tyq~X/s;q-mykuLqOs~WjqJsOpnqhhqlqPsOqNsCvlzo?s',
   'w.draaihek': '~X(=urxt3%/stsstl5svswpuptw0xszuwwuw]v<sysxwsvrvovntSqLnSqnwmumtksrsm1r~Xroy6s~X8qslskuour%9uxqvlya4nsnpqoqfLs~WSrmpooqnsmWqcrlpppolrdsLr~Wbnlqmumtp8d)pjbsptl',
   'w.hek': '<*4ryvtwrxn1v0wgvputv2wgvputv2wgvputw2vhvptty7yavqusv2xguqusw1vhvqusw3vfvqusv3qgomqlslvmyp(rxtuutxqxoxs&q,r]s[q7pxmvUsnpmnqmrlpwoslroqqopunslroqqpptnslrmonulrmoqorkoqq2psotjqpoouoslrnpmulrnppoquoslroponquntqxmvUslqpoplqNsQqPsQqHokrltlvnwq ~Yh~YVs3srsg ~Yh~Y$rzurrj',

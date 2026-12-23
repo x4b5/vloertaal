@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, limb } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -7,13 +7,14 @@ export default {
   // tissues with one sticking out.
   'w.verkouden': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={52} y={126} scale={0.8} emotion="sick" bold />
-      {/* The tissue at her nose, her flat hand over it (5 December 2026, pose "side") */}
-      <path d="M50 64Q49 57 56 55Q63 52 70 55Q77 57 76 64Q75 71 63 72Q51 72 50 64Z" fill={PAL.paperShade} transform="translate(1 3)" />
-      <path d="M50 64Q49 57 56 55Q63 52 70 55Q77 57 76 64Q75 71 63 72Q51 72 50 64Z" fill={PAL.white} />
-      <path d="M57 59Q63 62 69 59" fill="none" stroke={PAL.mist} strokeWidth="1.8" strokeLinecap="round" />
-      <path d={limb([85.6, 91.6], [98, 122], 9, 13)} fill={SKIN.jada[0]} />
-      <Hand pose="side" x={85.6} y={91.6} rotate={-32} scale={0.66} skin={SKIN.jada} mirror />
+      {/* The tissue at her nose, her flat hand under it, her arm from her own shoulder */}
+      <Bust who="jada" x={50} y={126} scale={0.8} emotion="sick" bold reach={[{ side: 'l', pose: 'side', x: 40, y: 96, rotate: 38, mirror: true, scale: 0.6, elbow: [20, 114], keep: true, hold: (
+        <g transform="translate(-7 10)">
+          <path d="M50 64Q49 57 56 55Q63 52 70 55Q77 57 76 64Q75 71 63 72Q51 72 50 64Z" fill={PAL.paperShade} transform="translate(1 3)" />
+          <path d="M50 64Q49 57 56 55Q63 52 70 55Q77 57 76 64Q75 71 63 72Q51 72 50 64Z" fill={PAL.white} />
+          <path d="M57 59Q63 62 69 59" fill="none" stroke={PAL.mist} strokeWidth="1.8" strokeLinecap="round" />
+        </g>
+      ) }]} />
       {/* The box of tissues */}
       <path d="M86 86L94 81H112L104 86Z" fill={PAL.ice} />
       <path d="M104 86L112 81V102L104 107Z" fill={PAL.skyShade} />

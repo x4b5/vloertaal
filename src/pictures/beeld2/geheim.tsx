@@ -33,7 +33,7 @@ export default {
       <Padlock x={88.5} y={92} w={26} />
       <Shine d="M71 62V72" width={2.6} opacity={0.5} />
       {/* Amina, a finger on her lips */}
-      <Bust who="amina" x={38} y={124} scale={0.66} bold expr="neutral" reach={[{ side: 'r', pose: 'point', x: 41.6, y: 105, rotate: 0, scale: 0.475, elbow: [60, 128] }]} />
+      <Bust who="amina" x={38} y={124} scale={0.66} bold expr="neutral" reach={[{ side: 'r', pose: 'point', x: 42.4, y: 99.6, rotate: 0, scale: 0.475, elbow: [60, 128] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

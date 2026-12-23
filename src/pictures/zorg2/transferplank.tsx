@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />
       {/* Amina behind the bed */}
-      <Bust who="amina" x={100} y={78} scale={0.42} expr="pleased" />
+      <Bust who="amina" x={101} y={72} scale={0.44} expr="pleased" />
       {/* The bed's end */}
       <rect x="76" y="66" width="40" height="14" rx="5" fill={PAL.mist} />
       <rect x="76" y="66" width="40" height="5" rx="2.5" fill={PAL.paper} />
@@ -37,7 +37,7 @@ export default {
       <ellipse cx="48" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
       <ellipse cx="64" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
       {/* Amina's hand at his shoulder */}
-      <Hand pose="open" x={88} y={58} rotate={-100} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
+      <Hand pose="side" x={83} y={59} mirror rotate={-88} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
       <Arrow from={[40, 12]} to={[78, 12]} width={5} head={10} />
     </g>
   ),

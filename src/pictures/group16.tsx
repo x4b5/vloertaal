@@ -136,8 +136,8 @@ export default {
       <Move kind="from" dy={16} once>
         <Box x={44} y={46} w={34} h={22} depth={10} />
       </Move>
-      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[14, -58], [25.4, -62]]} far={[[14, -58], [22, -64]]} />
-      <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[16, -58], [22, -62]]} />
+      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7, -52], [14, -41]]} far={[[12, -52], [18, -42]]} />
+      <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8, -53], [17, -46]]} far={[[12, -54], [20, -48]]} />
       <Arrow from={[60, 38]} to={[60, 8]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
@@ -543,18 +543,18 @@ export default {
   // empty, the last coin drops out; beside her a calendar page whose last day, the end of the month, is still far off.
   'zg.eindjes': () => (
     <g>
-      <Bust who="amina" x={36} y={124} scale={0.62} emotion="worried" />
-      {/* The calendar, the month's last day ringed */}
-      <Calendar x={76} y={14} w={34} h={36} mark={11} />
-      {/* The wallet held open upside down: empty, the last coin dropping out */}
-      <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
-      <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
-      <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
-      <rect x="92" y="70" width="10" height="8" rx="1" fill={PAL.brass} />
-      <circle cx="86" cy="101" r="5.6" fill={PAL.yellowShade} />
-      <circle cx="85.4" cy="100.4" r="5" fill={PAL.yellow} />
-      <path d="M78 96L76 93M94 96L96 93" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <Hand pose="hold" x={64} y={96} rotate={30} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* She holds her wallet open upside down: empty, the last coin dropping out */}
+      <Calendar x={78} y={10} w={34} h={36} mark={11} />
+      <Bust who="amina" x={36} y={124} scale={0.66} emotion="worried" reach={[{ side: 'r', pose: 'grip', x: 68, y: 91, rotate: 20, scale: 0.5, elbow: [62, 116], keep: true, hold: (
+        <g transform="translate(6 -6)">
+          <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
+          <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
+          <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
+          <rect x="92" y="70" width="10" height="8" rx="1" fill={PAL.brass} />
+          <circle cx="88" cy="101" r="5.6" fill={PAL.yellowShade} />
+          <circle cx="87.4" cy="100.4" r="5" fill={PAL.yellow} />
+        </g>
+      ) }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -2,7 +2,7 @@ import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { limb, Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
 import { WritingHand } from './handwerk';
@@ -265,6 +265,19 @@ const pt = (cx: number, cy: number, r: number, t: number): [number, number] => {
   const a = (t * Math.PI) / 180;
   return [r1(cx + Math.sin(a) * r), r1(cy - Math.cos(a) * r)];
 };
+
+/** The training's control panel with a green and a red button. */
+function Panel() {
+  return (
+    <g>
+      <rect x="32" y="74" width="56" height="38" rx="2" fill={PAL.steelDark} transform="translate(2 3)" />
+      <rect x="32" y="74" width="56" height="38" rx="2" fill={PAL.steel} />
+      <rect x="36" y="78" width="48" height="30" rx="1" fill={PAL.mist} />
+      <circle cx="60" cy="87" r="6" fill={PAL.ok} />
+      <circle cx="60" cy="101" r="6" fill={PAL.red} />
+    </g>
+  );
+}
 
 export default {
   // "het sollicitatiegesprek": the job interview — Amina and Henk face each other across a
@@ -557,6 +570,7 @@ export default {
         <StrangerBust x={98} y={124} scale={0.54} emotion="angry" trui={JAS} />
         <Move kind="from" dx={-30} dy={20} once>
           <Passport cx={72} cy={66} s={0.38} rot={8} />
+          <path d={limb([80, 109], [75, 122], 10, 9)} fill={JAS[1]} />
           <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={20} />
         </Move>
         <Move kind="show">
@@ -680,18 +694,12 @@ export default {
   // at the control panel of a machine, each with a finger on a button: Henk shows how it goes and Bram
   // does it with him: he learns by doing it.
   'w.training': () => (
-    <g transform="translate(-8 -16) scale(1.14)">
-      <Bust who="henk" x={28} y={104} scale={0.52} expr="pleased" />
-      <Bust who="bram" x={92} y={104} scale={0.52} expr="thinking" flip />
-      {/* The control panel between them, in front */}
-      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steelDark} transform="translate(2 3)" />
-      <rect x="22" y="82" width="76" height="30" rx="2" fill={PAL.steel} />
-      <rect x="26" y="86" width="68" height="22" rx="1" fill={PAL.mist} />
-      <circle cx="46" cy="97" r="6" fill={PAL.ok} />
-      <circle cx="74" cy="97" r="6" fill={PAL.red} />
-      {/* Henk's finger on the green button, Bram's on the red one: he does it with him */}
-      <Hand pose="press" x={42} y={124} rotate={12} scale={0.52} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={12} />
-      <Hand pose="press" x={76} y={124} rotate={-12} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={12} mirror />
+    <g transform="translate(-8 -8) scale(1.14)">
+      <Panel />
+      {/* Henk's finger on the green button, Bram's on the red one: he does it with him; each arm from
+          its own shoulder */}
+      <Bust who="henk" x={19} y={112} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'press', x: 44, y: 95, rotate: 62, scale: 0.42, elbow: [33, 110] }]} />
+      <Bust who="bram" x={101} y={112} scale={0.56} expr="thinking" flip reach={[{ side: 'l', pose: 'press', x: 77, y: 105, rotate: -76, scale: 0.42, mirror: true, elbow: [88, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
