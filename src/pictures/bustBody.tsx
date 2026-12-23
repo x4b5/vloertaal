@@ -71,7 +71,20 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
       </g>
       {/* The upper arms over the torso, so the round of the shoulder shows and the arm grows out of it
           (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
-      {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
+      {parts.map((p, i) => {
+        if (!p.outward) return <g key={i}>{p.upper}</g>;
+        const place = `translate(${r1(x)} ${r1(y)}) scale(${reaches[i].side === 'r' ? scale : -scale} ${scale}) translate(-60 -134)`;
+        const hole = (n: number) => <clipPath id={`${id}-hole${i}${n}`}><path d={ARMHOLE} transform={`${place} translate(${n * 1.4} 0)`} /></clipPath>;
+        // The arm in the seam's shade, and over it the arm itself a line's width further out.
+        return (
+          <g key={i}>
+            {hole(0)}
+            {hole(1)}
+            <path d={p.round} fill={BUST_SLEEVE[who][1]} clipPath={`url(#${id}-hole${i}0)`} />
+            <g clipPath={`url(#${id}-hole${i}1)`}>{p.upper}</g>
+          </g>
+        );
+      })}
       <g transform={box}>
         {(hangL || hangR) && <HangArms who={who} id={id} left={hangL} right={hangR} />}
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
@@ -164,6 +177,10 @@ function flankClip(left: boolean, right: boolean) {
   const l = left ? `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40` : 'L-40 180L-40 -40';
   return `M60 -40${r}${l}Z`;
 }
+/** The armhole on the box's right: where a reaching arm that goes outward or up meets the body. The arm
+ *  ends in this seam, at the same place as the hanging arm's fold. With its own round end over the
+ *  chest, the shoulder seemed to sit on the chest (the owner, 23 December 2026). */
+const ARMHOLE = 'M160 -90L60 -90L82 94.6Q87.2 98 87.6 106Q87.6 111 86.8 116L86.2 180L160 180Z';
 /** The shade along the flank on the right (light from the top left), over the clothes' own detail. */
 const FLANK_SHADE = 'M87 98.6L91 98L93.4 134H88.2Q88.8 114 87 98.6Z';
 /** Henk's navy rim along a cut flank (his jacket's rim, so the flank reads on the dark card). */
@@ -238,7 +255,11 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // not stand up above the shoulder line (a raised or a level arm keeps the shoulder point).
   const d0 = Math.hypot(E[0] - S0[0], E[1] - S0[1]) || 1;
   const down = Math.max(0, (E[1] - S0[1]) / d0);
-  const S: Pt = [S0[0] + (a.side === 'l' ? -1 : 1) * down * 1.2 * k, S0[1] + down * (wS / 2 - 6.2 * k)];
+  const out = a.side === 'l' ? -1 : 1;
+  // The arm goes away from the chest: the armhole cuts its top (see ARMHOLE). An arm that hangs down and
+  // in keeps its outside on the line of the hanging arm, so the shoulder does not stand out as a ball.
+  const outward = out * (E[0] - S0[0]) > -4 * k;
+  const S: Pt = [S0[0] + out * down * (outward ? 1.2 * k : Math.min(1.2 * k, 6.9 * k - wS / 2)), S0[1] + down * (wS / 2 - 6.2 * k)];
   // Jada's short T-shirt sleeve over the top of the arm: cut off straight, with a hem in its shade,
   // so it reads apart from her body (not a ball on the shoulder).
   // One curved arm through the shoulder, the elbow and the wrist, thicker at the shoulder and just below
@@ -275,5 +296,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const m = a.move;
   const moved = (part: ReactNode) => (m ? <Move kind={m.kind} turn={m.turn} dx={m.dx} dy={m.dy} once={m.once} at={pivot}>{part}</Move> : part);
   // `front` (a table edge, a counter) lies between the forearm and the hand and stands still.
-  return { upper, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
+  /** The arm's top as one shape, for the seam at the armhole. */
+  const round = bare ? tube(joints, wide, { round: true, t1: sl }) : tube(joints, w, { round: true, t1: 0.62 });
+  return { upper, outward, round, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
 }

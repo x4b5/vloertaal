@@ -32,7 +32,7 @@ export function Handje({ at, dir, skin, shade, grip = false }: { at: Pt; dir: nu
   );
 }
 
-const ARM: Profile = [[0, 7.8], [0.16, 8.6], [0.44, 6.6], [0.62, 7], [1, 5.4]];
+const ARM: Profile = [[0, 8], [0.16, 8.2], [0.44, 6.6], [0.62, 7], [1, 5.4]];
 const BARE: Profile = [[0, 7.4], [0.16, 7.8], [0.46, 5.4], [0.62, 5.8], [1, 3.9]];
 const LEG: Profile = [[0, 11.8], [0.2, 11.4], [0.48, 8.7], [0.66, 8.6], [0.9, 7.2], [1, 7.6]];
 
@@ -94,8 +94,13 @@ export function armLength(S: Pt, [e, h]: [Pt, Pt]): [Pt, Pt] {
 export const isSide = (near?: [Pt, Pt], far?: [Pt, Pt]) => !!near && !!far && near[1][0] > 5 && far[1][0] > 5;
 /** The shoulder comes forward with a hand that reaches far. */
 export const shoulderTo = (S: Pt, h: Pt): Pt => mix(S, h, Math.min(3, Math.max(0, dist(S, h) - UPPER - FORE)) / (dist(S, h) || 1));
+/**
+ * A raised arm (the elbow above the shoulder) comes out from behind the torso, so the round of its
+ * shoulder does not lie on the chest; not one whose hand is at the face. In the torso's own directions.
+ */
+export const isRaised = (S: Pt, [e, h]: [Pt, Pt]) => e[1] < S[1] - 2 && !(Math.abs(h[0]) < 12 && h[1] > S[1] - 23);
 /** The x of the near and the far shoulder, and how wide the torso is drawn. */
-export const SHOULDERS = { side: [-2.6, 4.6], front: [9.6, -9.6] } as const;
+export const SHOULDERS = { side: [-2, 4.6], front: [9.6, -9.6] } as const;
 export const SIDE_ON = 0.86;
 
 /** A leg in work trousers, with a break in the cloth above the shoe. */
@@ -146,7 +151,11 @@ const BUILD: Record<CharacterId | 'stranger', [number, number, number, number]> 
  * the cast's own clothes on it. The back (left) shoulder is a little higher: the weight is on the
  * front leg.
  */
-export function Romp({ who, own, top, shade, sway = 0 }: { who: CharacterId | 'stranger'; own: boolean; top: string; shade: string; sway?: number }) {
+export function Romp({ who, own, top, shade, sway = 0, side = false }: {
+  who: CharacterId | 'stranger'; own: boolean; top: string; shade: string; sway?: number;
+  /** Side-on (both hands in front): the front of the clothes is at the front edge, and the near arm covers the middle. */
+  side?: boolean;
+}) {
   const [s, w, h, belly] = BUILD[who];
   const k = sway;
   const R = r1;
@@ -165,7 +174,30 @@ export function Romp({ who, own, top, shade, sway = 0 }: { who: CharacterId | 's
     <>
       <path d={d} fill={top} stroke={own && who === 'henk' ? PAL.navyRim : own && who === 'stranger' ? PAL.steelDark : undefined} strokeWidth="1.6" paintOrder="stroke" />
       <path d={dim} fill={shade} opacity=".85" />
-      {own && who === 'bram' && (
+      {side && own && who === 'bram' && (
+        <>
+          <path d="M1 -77.6C2.4 -72 5.4 -68 8.6 -64C9.6 -68 9.4 -72 7 -75.4L4.2 -77.8Z" fill={PAL.blue} />
+          <path d="M8.6 -64C9.2 -57 9 -50 8.4 -42.8" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
+          <path d="M-2.4 -77.2C-1.2 -66 -1.4 -54 -1.7 -43.6" fill="none" stroke={PAL.silver} strokeWidth="2.4" />
+          {band(-54.6)}
+        </>
+      )}
+      {side && own && who === 'henk' && (
+        <>
+          <path d="M8 -72C9.4 -60 9.8 -50 9 -42.8" fill="none" stroke={PAL.navyShade} strokeWidth="1.2" />
+          {band(-54)}
+        </>
+      )}
+      {side && own && who === 'amina' && <path d="M7.4 -73C7.8 -62 7.8 -50 8 -42.8" fill="none" stroke={PAL.greenShade} strokeWidth="1.2" />}
+      {side && own && who === 'jada' && (
+        <>
+          <path d={`M-1 -61C4 -62 7 -62.4 ${R(w + 0.6)} -62C${R(w)} -58 ${R(w)} -56 ${R(w)} -54C${R(w)} -51 ${R(h)} -48 ${R(h + 0.2)} -43.2Q0 -41.6 ${R(-h - 0.2)} -43.6C${R(-h)} -49 ${R(-w)} -52 ${R(-w)} -55C-6 -56 -2.4 -57 -1 -61Z`} fill={PAL.blue} />
+          <path d="M5 -61C6.4 -55 5.4 -49 4.8 -42.4Q7.6 -42.7 9.9 -43.2C9.8 -48 8.3 -51 8.3 -54C8.2 -56.4 8 -58 8 -61Z" fill={PAL.blueShade} opacity=".7" />
+          <path d="M-1.6 -77C-1 -71 .4 -66 1.4 -60.6M7.4 -75.4C8.6 -70 8.4 -66 7.8 -61.6" fill="none" stroke={PAL.blue} strokeWidth="2.4" />
+          <circle cx="7.4" cy="-61" r="1.2" fill={PAL.brass} />
+        </>
+      )}
+      {!side && own && who === 'bram' && (
         <>
           <path d="M-4 -77.6C-2.6 -72 -.2 -66 2.4 -61C3.4 -66 4.4 -72 4.2 -77.6Z" fill={PAL.blue} />
           <path d="M2.4 -61C2.8 -55 2.8 -48 2.6 -42.6" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
@@ -173,21 +205,21 @@ export function Romp({ who, own, top, shade, sway = 0 }: { who: CharacterId | 's
           {band(-54.6)}
         </>
       )}
-      {own && who === 'henk' && (
+      {!side && own && who === 'henk' && (
         <>
           <path d="M2 -70C3.4 -60 3.2 -50 2.8 -42.6" fill="none" stroke={PAL.navyShade} strokeWidth="1.2" />
           {band(-54)}
           <path d="M5 -66.6H9.4V-62.4H5Z" fill={PAL.navyLight} />
         </>
       )}
-      {own && who === 'amina' && (
+      {!side && own && who === 'amina' && (
         <>
           <path d="M1.4 -72C2.6 -62 2.4 -50 2 -42.4" fill="none" stroke={PAL.greenShade} strokeWidth="1.2" />
           <path d="M-7 -50L-3.6 -48.4M8 -50L5.6 -48.4" stroke={PAL.greenShade} strokeWidth="1" strokeLinecap="round" />
           <rect x="5" y="-67" width="4.2" height="3" rx=".5" fill={PAL.white} />
         </>
       )}
-      {own && who === 'jada' && (
+      {!side && own && who === 'jada' && (
         <>
           <path d={`M-6.2 -62.4H8C8 -58 ${R(w)} -56 ${R(w)} -54C${R(w)} -51 ${R(h)} -48 ${R(h + 0.2)} -43.2Q0 -41.6 ${R(-h - 0.2)} -43.6C${R(-h)} -49 ${R(-w)} -52 ${R(-w)} -55C-7 -57 -6.2 -59 -6.2 -62.4Z`} fill={PAL.blue} />
           <path d="M5 -61C6.4 -55 5.4 -49 4.8 -42.4Q7.6 -42.7 9.9 -43.2C9.8 -48 8.3 -51 8.3 -54C8.2 -56.4 8 -58 8 -61Z" fill={PAL.blueShade} opacity=".7" />

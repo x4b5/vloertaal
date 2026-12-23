@@ -3,7 +3,7 @@ import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { BustBody, CAST_SIZE } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
-import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
 export { BUST_HANG, type Reach } from './bustBody';
@@ -134,6 +134,10 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const farS = shoulderTo([farX, -71.6], far?.[1] ?? [farX, -47]);
   const nearArm = armLength(nearS, near ?? [[12.8 + 1.4 * st, -59.4], [12 + 6 * st, -47.6]]);
   const farArm = armLength(farS, far ?? [[-13.4 - 1 * st, -59.8], [-11.4 - 4.6 * st, -48]]);
+  const nearUp = !side && isRaised(nearS, nearArm);
+  const farUp = !side && isRaised(farS, farArm);
+  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={own === 'jada'} grip={!!near} hand={hand} />;
+  const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={own === 'jada'} grip={!!far} />;
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';
   return (
@@ -143,9 +147,11 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       <Been joints={farLeg} cloth={legsShade} shade={legsShade} />
       <Schoen at={nearLeg[2]} turn={-4 * st} />
       <Been joints={nearLeg} cloth={legs} shade={legsShade} />
+      {farUp && farArt}
+      {nearUp && nearArt}
       <g transform={`rotate(${r1(lean)} 0 -50)`}>
         <g transform={side ? `scale(${SIDE_ON} 1)` : hx ? `translate(${r1(hx * 0.6)} 0)` : undefined}>
-          <Romp who={who} own={!!own} top={top} shade={topShade} sway={0.8 * rest + 0.3} />
+          <Romp who={who} own={!!own} top={top} shade={topShade} sway={0.8 * rest + 0.3} side={side} />
       {own === 'stranger' && (
         <>
           {/* A long coat over the suit: the white shirt, the tie, the lapels */}
@@ -163,11 +169,11 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           {head ?? (who === 'stranger' ? <StrangerHead /> : <Kop who={who} expr={expr} gaze={gaze[0] || gaze[1] ? [gaze[0] * 0.6, gaze[1] * 0.8] : undefined} collar={!clothes} />)}
         </Hoofd>
       </g>
-      {!side && <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={bare} grip={!!far} />}
+      {!side && !farUp && farArt}
       {children}
-      <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={bare} grip={!!near} hand={hand} />
+      {!nearUp && nearArt}
       {/* The sleeve comes out of the armhole of the vest */}
-      {own === 'bram' && !side && nearArm[0][0] > 8 && (
+      {own === 'bram' && !side && !nearUp && nearArm[0][0] > 8 && (
         <g transform={`translate(${r1(hx * 0.6)} 0) rotate(${r1(lean)} 0 -50)`}>
           <path d="M4.6 -77.4C6.4 -75.8 8.4 -75.2 10.2 -74.4C8.6 -71 8.2 -66 8.8 -60H5.4Z" fill={PAL.orangeShade} />
           <path d="M7.7 -75.2C7.4 -70 7.3 -65 7.3 -60" stroke={PAL.silver} strokeWidth="2.3" />

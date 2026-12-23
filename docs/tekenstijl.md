@@ -325,6 +325,11 @@ never draw an own head, arm or leg next to them.
   units in a figure (the wrist of a hanging arm is at the hip). `Figure` and `Pose` place the elbow for that
   length, but a hand you put further away still stretches the arm: keep the hand within about 29 of the
   shoulder, and bring the person or the thing nearer, or let them bend (`lean`), instead.
+- **Where an arm meets the body** (the owner: "de schouder zit nog altijd niet zo goed"): never a round arm
+  end lying on the chest. On a `Bust`, an arm that goes out or up ends in the armhole (`ARMHOLE`). A figure
+  with a raised arm has it behind the torso. A figure that stands side-on wears its clothes side-on as well
+  (`side` on `Romp`). The parts do this by themselves; you give only the hand and the elbow. Keep the
+  elbow of a raised arm at or below the shoulder and outside the body, and never below the bust's lower edge.
 - **Two people next to each other** keep their hands apart, unless the word is about holding hands (the owner
   on "begeleiden": they seemed to hold hands).
 

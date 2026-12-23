@@ -3,7 +3,7 @@ import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Kop, type Gevoel } from './leven/kop';
 import { CAST_SIZE } from './bustBody';
-import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { PAL, SKIN, r1, type Pt } from './kit';
 
 /*
@@ -97,7 +97,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   // People keep their head level: it turns back against the lean.
   const body = (
     <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
-      <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own top={top} shade={topShade} sway={0.4} /></g>
+      <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own top={top} shade={topShade} sway={0.4} side={side} /></g>
       <Hoofd tilt={tilt - Math.max(-14, Math.min(14, lean * 0.35))}>
         <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} collar />
       </Hoofd>
@@ -109,6 +109,9 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const G: [Pt, Pt, Pt] = [farHip, ...far];
   const rim = legs === PAL.navy || legs === PAL.navyLight ? <><Been joints={G} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /><Been joints={L} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /></> : null;
   return {
+    /** A raised arm is behind the torso. */
+    nearUp: !side && isRaised([nearX, -26.6], [rot(nearA[0], -lean), rot(nearA[1], -lean)]),
+    farUp: !side && isRaised([farX, -26.6], [rot(farA[0], -lean), rot(farA[1], -lean)]),
     /** Both hands in front: the far arm is behind the torso. Otherwise it lies over it. */
     side,
     /** The trousers' rim: draw it first, under everything. */
@@ -140,16 +143,17 @@ export function Pose(props: PoseProps) {
   return (
     <PoseFrame x={props.x} y={props.y} s={props.s} left={props.left}>
       {p.legRim}
-      {p.side && p.farArm}
+      {(p.side || p.farUp) && p.farArm}
+      {p.nearUp && p.nearArm}
       {p.farShoe}
       {p.farThigh}
       {p.nearShoe}
       {!front && p.nearThigh}
       {p.body}
-      {!p.side && p.farArm}
+      {!p.side && !p.farUp && p.farArm}
       {front && p.nearThigh}
       {props.children}
-      {p.nearArm}
+      {!p.nearUp && p.nearArm}
     </PoseFrame>
   );
 }

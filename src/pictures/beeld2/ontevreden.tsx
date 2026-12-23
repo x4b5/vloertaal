@@ -7,7 +7,7 @@ export default {
   'w.ontevreden': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={46} y={124} scale={0.78} expr="disappointed" bold
-        reach={[{ side: 'r', pose: 'thumb', x: 99, y: 70, rotate: 180, scale: 0.66, elbow: [84, 84] }]} />
+        reach={[{ side: 'r', pose: 'thumb', x: 99, y: 82, rotate: 174, scale: 0.66, elbow: [97, 58] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

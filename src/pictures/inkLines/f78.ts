@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.aankloppen': '~Xz4?s>q_s&qtss=p.t,q(s%p-t$qtps~WXqkry&quosQpWspqqopURqVrppqLsOq~WGsNrStp',
-  'w.afgeven': '~X7~Xvxrzuwvvyu5s5q3n5ux0yrv1qvkum1j0ovstgspuq{rtwq.vq8qqpsmvp+tyuywrtq7isysuvr&r<punsKs~WCq~WmsLqLsmroqpnsRqJtouq0rtkulwowotnzhsonRrhthvkxk0n ~Yv~Ytk0mvmrnsqtrs~Xzr!qkkrptnVqXtoq',
+  'w.afgeven': '~X7~Xvxrzuwvvyu5s5q3n5ux0ysvzsxg0hznvrvstfupur^rtwq.vq8qqpsmvp+tyuywrtq7isysuvr&r<punsKs~WCq~WmsLqLsmroqpnsRqJtouq0rtkulwowotnzhsonRrhthvkxk0n ~Yv~Ytk0mvmrnsptss~Xzr!qkkrptnVqXtoq',
   'w.buffet': '~X+^xstwrw3wyyx6t9usurtXwg0i3mrltnuq1rvssvsx3vxzwzu3sbrhmirotq7q7ssts4xsxtuutxq<pwlw0[r7s*ptiuergofugrioiugrfoitgrfpiujslqioftgripgthppOravetjqptnpnsptquimpposlsowpsYvjumzk3mrltn ~Zl~X.r.vrqM',
   'w.dekken': '~Za~X*1rzs0vxxvmtqssstq;qsoqomUwdrTpoqppnqopbvVts3wrwttvrv.twqupvrvt#r6;wuv1q*oxmtmqppqmqWVp~Wqt~V_qPsq!pwlumqpoqnqPtktnwpydyZtqurrotRbpoosp-ss7p9~XutpmsovoyqrfQojpinooqnrlsovn2m1p-p.t0u3x&rsrnqpprosouo',
   'w.droger': '~Y5~X8>s$qvsttsvq~X<s-q-quos~WmsDpZtVrDqpqppqXtNp~V^towo~X]r',

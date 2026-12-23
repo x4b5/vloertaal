@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.aanvraag': '~Y64vrvsutsus5u%w~X(5r0u2xxyx0w3s4qzl5h5kwevbsgpjmhiVsgtQvPrkqonnTrRnOpQnPp~Wqtnvo(o]p%n',
-  'w.aanvragen': '~X03+rxuuutxs/q,nxmtQrW7d2oqpouPplrgsFvlvp ~YP~YF~Xruwtuutwn@p<pwnumtirpusuovquotnwuwrtq$pvpsWp~WOsbrqmrhthxj1m8nsfnmojnnqmrotnrnmmrnuqsjulxkupypzq0twvwxv3yttbtPum ~ZM~Yo2uwwuzu7surupxnunznvs3#wvtvutvuyt/pt~WlrVqStpqqprmubtkwnzn/lsmkfofsbqmsltlwn1n ~X{~Y&hss3o0n1nwtxss+wzrwttqrfsihpknpm',
+  'w.aanvragen': '~X03+rxuuutxs/q,nxmtQrW7d2oqpouPplrgsFvlvp ~YP~YF~Xruwtuutwn@p<pwnumtirpusuovquotnwuwrtq$pvpsWp~WOsbrqmrhthxj1m8nsfnmojnnqmrotnrnmmrnuqsjulxkupypzq0twvwxv3yttbtPum ~ZM~Yo2uwwuzu7surupxnunznvs3#wvtvutvuyt/pt~WlrVqStpqqprmubtkwnzn/lsmkfofsbqmsltlwn1n ~X{~Y&hss3o0n1nwtxss/wwqxuuqrfsihpknpm',
   'w.begrafenis': '~Yc(5t2w82yyy0z6w7t4o+j+j3b62=pwmtmpfKjuy*qtorlkjyqprpoUmrl)orllgyoqkunopnsoxRhlilaWkaoUtZvf0d4c2j3m5o ~YQ~X+cvkvkymypzq6v7vxxyyv0vyszr6mymxlwkujtcpkojgdknjnkq ~ZY~YVvsw3r0mzrxztuvs(q)qunujsgqooqosVpNulzqrlnjrjujtm',
   'w.bruiloft': '~Yu>wrvtuutwszn2h2d2oqhkhhlgqlrmulxoxqzuxuzm ~X]~YF2rys2v2w1n2pyr3t4w3ywvyzx5u5q5n3h2e0dwctiqhoaiTzfskqhncklmmllbqdsfwf0g1j4k ~YA~Yfduiyi0ozq0vy1zzu1s5pmdrcuhxdmq ~Y+~Yjkrv3r5o5l29v5p0nxktlrkpknkmlmnhn ~Yh~Ytnxoysyuxunviqk',
   'w.calamiteitenverlof': '_8ysturv,ssltpvrtusw#rutsuq~X$t5=Kxqoerhxezh3l2p1szv0zwzv1s6pym0h0kvjtmshp86##suquotfss&q;owotCr~Wnqoponr~Wceqpprm~WOsnpqoq~WNsNsoup!rsl',
@@ -11,7 +11,7 @@ export default {
   'w.goedkeuren': '~Y64vrvsutsus5u%w~X(5r0u2xxyx0w3s3q0l5h4jxfubsgpjmhjVsgtQvPrkqonnTrRnOpQnPp~Wqtnvo(o]p%n',
   'w.kerstdagen': '~Yf4vsu2tuuu2ustptdwpv/%&:qtpsfs5977suqtpsYq!/)qwutyq,qvntCrnqomsZMsq8ptmrXqqqrZOrkss8ownscqasnqpnqdrgtnwp6r(Qbqop.Gfroqqpsp~Xt~Wfnmenqpsp4ntoug',
   'w.kinderopvang': '~YR~Xuzsxuwzsyn0kws5qyo0l0ix42wqyuvvuxu1rwqxpvpumsnrnzxvvutwrxpvoufxnrjrjnnnksmqnvkuhrfoopmmpmukunznojmsmpoopksfxgxkxpus2hjkmkojpgtfloooplrlwiuoypvqyuvtuvypyqysytwm ~ZT~Yjwrtstur:7suus+r7pue0LrmpotksSqmoqorLsp3hyqsU1hup',
-  'w.ophalen': '~X=~Xvvrwtxysyrvoun3wvvttuutvvuwv129utwk1omlokskukuoyoyuuuvyrznynvrs0utuyrtus+qvmts5$Vxovu#!wvsurvpthsq%ptGrqprRirnpptt4p6osOqpprmtoupo~Wlnshnpnllqlmillp2t6rsmtrsz*u$uuyuuwrtptfsmrksoqqnsjneqgi!0xtvqwntnrhooplqpptitnubvhuWqoqrpwntoqonolrVubwhvoypvnqnoqolpjujun',
+  'w.ophalen': '~X=~Xvvrwtxysyrvoun384x2tx29utwk1omlokskukuoyoyuuuvyrznynvrs0utuyrtus+qvmts5$Vxovu#!wvsurvpthsq%ptGrqprRirnpptt4p6osOqpprmtoupo~Wlnshnpnllqlmillp2t6rsmtrsz*u$uuyuuwrtptfsmrksoqqnsjneqgi!0xtvqwntnrhooplqpptitnubvhuWqoqrpwntoqonolrVubvhup0ovnqnoqolpjujun',
   'w.ouderschapsverlof': '~ZSoyrusrtq&syquotw$r)owqwpupuntqrk5m1lwjut(qwmxr2t0xuuvtwruqtXskrooQrqdtgmnoislsR~WUrRroqpnqfsCqRsTtntq!rrmtoxqutsx,ssltpvrtusw#rutsur;0h2mvqztzuvvuwu0s5qtpso2ovkupurv9v1XqosmvnqfpuospronqfsjtlwjoppnrknRtp ~Yc~YFs%2ouqrljmmk',
   'w.vakantiedagen': '~X98vtttu0*s@prmtowovrvut09swsxwtwtwp%6q1t2xyyv0t2s3q1qtorllkoiuhjo/p&n%p$7t0utwpujvbsLqinqmtotq2o5qtbiu~WcrSsRpYsiplnolqlsSq~WGsTujwl0o5rslsouo',
   'w.verlof': '~X68vrvut1=rshvpvqvtssstqy)svut*r~Xr4rxtwwu15qwsxvuys[q)owmwlsirSsJqjooopmpO~WFrmpqnrcq~WItGtouq(rrh ~Y,~Yeisrtxs0rqn',
@@ -21,5 +21,5 @@ export default {
   'w.ziekkind': '~ZS=wqutvtuutwrvo1supuosoxstquosnzttrsqtosozsvrxpvnxivkrhmmkriuk0l$~Wi ~X@~X_1sxvwsuutvqvv5rxquwwtvsvry~X@rxuuvsvwutusus4q.qwmujsmnpmsf~WZrRrRsRpesq3nxmtkqoqooqmqPsPrDsmvowpvrwtuutws7vowosgugun2j ~Xt~Y,r12rlm',
   'w.zomervakantie': '~Y>]0s3wyyvzs0p2n0lyjwkthrkpilmmmjpipuotv2qupsknjpirfxjomqq2o!6r_q(srfunuqwsttsur2<qxsvtttsxr$s*r9ozmvltFq~WhrAs~WmploolqSsNratktpxq[qtPjwkokrhtfzprqp1Txi1h0l1myo1q4u1vzxyy1sttsuugwi1kyo',
   'w.zorgverlof': '_8ysturv,ssltpvrtusw#rutsuq~X!s34l4r1uvuxz(t4usrtpuq:tsuqyn!Onoqpniwmtdqmqrwoxnvn1nxqxt0*zzwwwv0s0r2otJqHtPpRrqnsavitnymwp1p+msjnlmhobtiqm~V[rnpqoqYsRqOsOsoup!rsl ~ZF~Y+usvyu0tzoyoumtjponplwcvj',
-  'w.zwanger': '~YT9trxtwwu0q1o2yxstqupswz1u1yzzvzswq5l1hyZxq2r*q4tt2vtwqwpsXqesbrpqpoubsaubtPrpnotUnUrktjqowjqgsfxi ~ZX~X$ysuutxrxnzf5psnngfoksltmwnxrvt',
+  'w.zwanger': '~YT9trxtwwu0q1o2yxstovwz1u1yzzvzswq5l1hyZxq2r*q4tt2vtwqwpsXqesbrpqpoubsaubtPrpnotUnUrktjqowjqgsfxi ~ZX~X$ysuutxrxnzf5psnngfoksltmwnxrvt',
 } as Record<string, string>;

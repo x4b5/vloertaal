@@ -1,9 +1,9 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.aanwijzen': '~Zi~YOwsttsvrvotq<s/qtmvbzpplrBtkppor~Wjqosp!e#r)rsm ~X!~Yx:svuttqxmuMvtwrtoxo1qtnuosmplvormposornqomgnornwospqpUsatqtruwvs)j',
-  'w.begrijpniet': '~Yp3]s{qyutttyr!s*r!qvnwkuTrVrL&osoqqprjtblmplr~WnqUtkuo ~YB~YI2s0wzzuzsyr4l/l5wzvv0vwvvk2kvstt2mwuttpyowc0jun8s1qtnsowmtnrmoonTqFsovmtnrnqnlorqpshlakodhnlqmspwo2wtpvq2yvxvn2opnsm1htorYtcvcvkwnxn',
+  'w.begrijpniet': '~Yp3]s{qyutttyr!s*r!qvnwkuTrVrL&osoqqprjtblmplr~WnqUtkuo ~YB~YV2r1wxwv1sxq6m/l5w0uu1vwvwk1kustu3mwttvpwowc0kum8rxqtpsirFpEtXqqpslmagnfjomqmsnwp3wsovq2yvywn3nnnsn1hunqfsgtcvgvlvm',
   'w.daar': '~ZI#zszuxyxzuzrxqxm1i13vtutvpvkwfuirgrgplopopntntoxp1pgcnjqnrktjvlxlzn ~ZU~YBtuqtxqtqrr ~Y3~YV0ruttssvk?nunqhha4S#4vyxtvrvpvkxcwcuXpVogmmnqnqntmvn3m8p!qslun.T6dkiqotlvq ~X9~ZNYtgumuzv2uys5r%nzpupgmbo',
-  'w.helpen': '~Y%!vryuvutwurstpwuxrtn3svws3qyuxx2!w8vzpwpults<s1w3tzu*quotmroqotlsgshpWsoqqmtl3mnUrZsXufjbmjmllxnwswoxa1ovf4nsl3lyuutvu93v0kupwrvurui8ptpzotjnaqispppocuZqlomlnqqfp0swpxmumrmppnsmtnwAxezlqprowkqkscvixnzqxtuuuxsxq1o3yxyt0yvnrnvk0h0o9Uzbvmzmuktqqpllojqljsoospvnrmuktp ~ZV~ZTs8uqsqrq',
+  'w.helpen': '~Y%!vryuvutwurstpwuxrtn3svws3pwtyz3!w8vzpwpults<s1w3tzu*quotmroqotlsgshpWsoqqmtl3mnUrZsXufjbmjmllxnwswoxa1ovf4nsl3lyuutvu93v0luowrvurui8ptpzotjnaqispppocuZqlomlnqqfp0swpxmumrmppnsmtnsYvTwf0kqprowkqkscvixnzqxtuuuxsxq1o3yxws1zwnrnvk0h0o9Uwgyhynvjtqqpllojqljsoospvnrmuktp ~ZV~ZTs8uqsqrq',
   'w.hier': '~Yf@yr1t/0zz4/w3u0ryq0o3j7d%/w8y0zuvsxozowlwjvH0ZtZrHoXnhmejmlpksltm1k%h$nfZbOpdsayYvkykxmzn6n ~YM~ZGNviujvmvtuzvzt_y%r>l1p2muoilZmZpouzuvxqvnujvhsKrfnopqmsovnzo1ppo',
   'w.klopt': '~ZVzyrvtuutyq+s,r#oymvt3r2pupspqLSgrKqlponpmqYsPqUsmvmyp~Xus ~X!~Ykyrzuvtxxv3yuttsuptmtjss3p1nzowsx/xzxw0s1szqtpsapZs~WfroptZvhzm!msfnmoknmpntlrmnoqototqsiulyl ~Y?~Ytwq0twuvwv1s8oxotoynws2$yzwu0t7qvpsBrdqHtpqqptbvgvnyo/lsmkhoescqprkukunxo',
   'w.kwijt': '~ZA$zrztvtxxw1s5qxnyjyjvp3pult0utwtxoxoumslqmoolrmumvowqlponqksjwj1kuosmqjppnqlrnsovr0pvptmukqnnqnrjvgyizn ~X.~X_vrxtvvtzo0nuktnrlpoopiujuo ~YQ~Yfwttv00supwntnqmmookvnspqonsnymwm ~Y*~Y&ustvqwmxtvqwptmsmoihqosntpuqwsyl ~ZB~ZCwrtvrvlyttsvpununqpphhqmspvourut',
@@ -11,8 +11,8 @@ export default {
   'w.makkelijk': '~Y6~X!>s/qtstuq+s&qugyuzrxtus(q>qvoumt~Wk0t2qurxqtpsBp~WqtNqoprlqovYvhwnxo4p4nsjriljnspqpnrnnnnipjriuizexlxo0nzrxs1v12z7qvsup4ptnsp6ozk1t09x1t!o;or~WpKqnqqpmrlmqmtnoqpnsRreqoso',
   'w.moeilijk': '~Yl3~Xrs@q0ryutttyr!s[q8pulwbsErK&psnqlsgqs8p3n2mxszts5wtr2uzxvytxt8rxqtpsQrYp~WSspqqpuTwguowo+mzpspsdmlnhnnoitmrlmnpotnuptixhwm0n3pxsyu0zvzuz0urqtempooplq~WMtkuo',
   'w.naast': '~Y4~X*wsstr~Xy9r_quttuq/s*q/ouos~WRrgropmuppnrStJpKsoqqoqXsMq~Wd3j7h!s',
-  'w.nogeenkeer': '~Yv3<s@q0ryutttyr#s*pyoumtTqTrM&ntpqrwsvtqutuvt(umvpvsstsvm7m1z077y1quouc1prlohit/qtlsCpDtTqpptdpmuZvhwnxo1p+lsimmojnXlopmrisjujvj2hynzp0r0vxuuvusuwuusvuvsvsVlnoksTqRtkuo ~YX~Y#owt7zuusmi',
-  'w.storen': '~ZV~YU7twutwp!swpur$1-v9rvn0kxmsgnrxotGqHtRqqqqntTosp2n4pslqrups~WJrpqqpsbtkxl%ksgnmolooporltnronnqovoufwl1mzqztxvwyu0zvtuqvpsnsjrr3pzn0nwtx6vqhsozput2n/mytwttvqt2nslnnojobraqoqjujwmznzp0szvxwvytzupvrsYso ~ZK~Y&ownun0nxrvs07w0tnbmqppuf',
+  'w.nogeenkeer': '~Yv3<s@q0ryutttyr#s*pyoumtTqTrM&ntpqrwsvtqutuvt(umvpvsstsvm7m13454rtwyquouc1prkoiit/qtlsCpDtTqpptdpmuZvhwnxo1p+lsimmojnXlopmrisjujvj2hynzp0r0vxuuvusuwuusvuvsvsVlnoksTqRtkuo ~YX~Y#owt7zuusmi',
+  'w.storen': '~ZV~YU7twutwp!swpur$1-w/m1kylshnrxotGqHtRqqqqntTosp2o4nsmqrups~WJrpqqpsbtkxl%ksgnmolooporltnronnqovoufwl1mzqztxvwyu0zvtuqvpsnsjrr3pzn0nwtx6vqhsozput2n/mytwttvqt2nslnnojobraqoqjujwmznzp0szvxwvytzupvrsYso ~ZK~Y&ownun0nxrvs07wztsrnbmqppuf',
   'w.tijd': '~Yl~X:(tvtuxwv~X8q8tt;q,r+ptNsNqarmwowluTsepjrmqoopnmnJrpzmtjsmpZrZppTsTqQsVtp=qwpzsustvsx=pwovluq',
   'w.twijfelen': '~Yi~YV0rztwuwvv0v6rvsup1puntm7oxkyrx7w0tzuuvuxu!pt~WesVpLspqqouYulvn1m!nsqujsjmjosnoposoooqoojtdxcxkxnzo ~X0~Y36qutstr8q.qtZ2ppNsdroqqorcqPqosp+g ~ZQ~Y3~Xwrsss~XymvgzorpqAroqqorWrVpoun',
   'w.uitgang': '~Xz4[s-q~Xus[q8swtsvr2ovmss@q~X<s,r2nwjtm%qtmtAZpnsouoqqDrsuzutttuquosdrksoosiqnlrquwvtwpvosYopmtjVpMtmppopnresOq~WEsNkpqnrhtmvp',

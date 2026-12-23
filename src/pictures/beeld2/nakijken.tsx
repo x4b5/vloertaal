@@ -23,7 +23,7 @@ export default {
     <g>
       <Ground cx={36} cy={106} rx={30} ry={4} />
       <Box x={10} y={62} w={44} h={42} depth={12} label />
-      <Bust who="henk" x={88} y={128} scale={0.6} bold expr="thinking" flip reach={[{ side: 'l', pose: 'hold', x: 60, y: 84, rotate: -30, scale: 0.44, elbow: [80, 112], keep: true, hold: <Magnifier cx={40} cy={52} r={16} /> }]} />
+      <Bust who="henk" x={88} y={128} scale={0.6} bold expr="thinking" flip reach={[{ side: 'l', pose: 'hold', x: 60, y: 84, rotate: -30, scale: 0.44, elbow: [69, 112], keep: true, hold: <Magnifier cx={40} cy={52} r={16} /> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -11,7 +11,7 @@ export default {
   'w.maand': '~X99vrvuu0)s,p[srntmupuqxuu0&ryuwxv0s&q~X?s;q+nzjyjtcrbq~V/sMqhpklojqMsNqNr~WTvjykzo$rslso',
   'w.maandag': '~X+@vrvutz~Xrs~Xxruitpvqvsuttwrv&r0vvwuyswq~X@s;nzkxhtar~WLqOtNpWshpklojqisLqOr~Wkwizmxp%rti',
   'w.postcode': '~Yf!~Xstwsuutwrzr~YJznws@:uusuqvptntmpq-qtCrnxluKq~WasQqbrlppqpkqKsOq~WFsKtltpxp&q_t',
-  'w.spellen': '~Ye7~Xvs~Xxqyutttvs~X8q6mxlufrPqCsX6b1rsytvustqujujrs6n6l1sx+zxpwr*4tcrfumnnqorBupwtstt9wsvqutvsuvryrvm1vutzqsotr7q5m1kxoscsclglr0qtprbqAtNqoptYtltlvowo6o0osdnnnhnnqnrnsnrmmoqpsnupsjvjvnwnzozr2uyxvxrcirmpmopnsQqPsWwluq',
+  'w.spellen': '~Ye7~Xvs~Xxqyutttvs~X8q6mxlufrPqCsX6b1rsytvustqujujrs6n6l1sx+zxpxr)4tcrfumnnqorBupwtstt9wsvqutvsuvrxrwm1vutzqsotr7q3o0jzntbsdmgkr0qtprbqAtNqoptYtltlvowo6o0osdnnnhnnqnrnsnrmmoqpsnupsjvjvnwnzozr2uyxvxrcirmpmopnsQqPsWwluq',
   'w.telefoonnummer': '~Yg4@s1wy1s1r;r~X=r~XuqwnymwjuFrFsjolkomqjqKsRqUsLqPsYuhxkzo',
   'w.totenmet': '~Yg4wsyuzzt1ryoz*ruivovrwutwrv$q2wvwtvtwryq~X=s*qxoxkxhtAsBqHsOpQsknllplqesOq~WKuivn1n(qtitpvpvsuutz*sogsktkyjyo',
   'w.vakje': '~Yi&[t~X2qxttttxs?q~X?s<q6nwot~WasDpItIpSslpppplqRsNq~WBsSvlvp*q~Xwt',

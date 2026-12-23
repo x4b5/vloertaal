@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.afpakken': '~Yf,tqvt/9swquX8ntnqppqoriesIqoqomqptmuovq~Xtsrguo ~Y1~X>{yyutxsvm;zsvuvvw0u/qwpuoyovjxrwxs$xxuxvwys+ot~WJqNtpqqosiuiwk0lqnsouqjZoerloqqrpuwtsupug!jzuup7pzoxgunrkorwpsZs~WYropscslulxnxornzgpcsZtgtlyj1nyrwtwuxxv0t3p6n8wwyvtuxrqpvlwpokodsovoustvxauptrtstpuptWy~Wqtn ~Y]~ZMqzusuvtrsrsm',
+  'w.afpakken': '~Yf,tqvt/9swquX8ntnqppqoriesIqoqomqptmuovq~Xtsrguo ~Y1~X>{yyutxsvm;zsvuvvw0u/qwpuoyovjxrwxs$xxuxvwys+ot~WJqNtpqqosiuiwk0lqnsouqjZoerloqqrpuwtsupug!jzuup7pznxhunrkorwpsZs~WYropscslulxnxornzgpcsZtgtlyj1nyrwtwuxxv0t3p6n8wwyvtuxrqpvlwpokodsovoustvxauptrtstpuptWy~Wqtn ~Y]~ZMqzusuvtrsrsm',
   'w.anoniem': '~Yf!~X.swuuxs!q;s*q)s,q(s+pxnwksbrQsTr~WWrepmnpnpPtLqRsOpOtTqctkvnxp~Xst',
   'w.bang': '~ZE{vswzv1tzozoujujoooojthye ~Ye~X&3t0wz1w6xsxuuvrwntaur/o/n0nwu09yurtt1trQuqvrrntovqtstpvquttuvtturum+xnvssvqulxnymwn;PqLtLp~WqtpqpmqPllfdsnuptqwuoXspvqtrsntptrvuvpustxurutstq+rx3nur7msZkinjopoopitkqjoqnoqmtnuqsgvjum1j2n',
   'w.controle': '~Y8%3xt$_O4xs$ytt3q~X{s;q#pvoslrrwqtpsTjJsownsz5uuquPtnoptpsSp~WqtKqpprcudtmxlzn+nwpsqrfmkoinoplrmsnrgskujzk4nyrxsyvwwq~Waspyrwo)W ~YI~Y_l1rxtsws',
@@ -12,5 +12,5 @@ export default {
   'w.politie': '~YK~X0;svstttz4r3uzwxx/-+swtuwsyr:s#qxnxktdrmymxlvjskrinlknkjs~Wgrnymxkujtkpinllnlgriooooms~Wgtiuovq/q9Fwmyoxp1rrntmuo',
   'w.rente': '~Y2{xu3+txrtpvXziunppnuifqithvb2f1ospsnpomrnsp+a5j3m6p6swg ~Y?~YN7s4uyvwzpvrysupvrzstqvsysvqurysvquq%nxlvhtgsarioknpppmqUqosnskpntprmpksorkpntnrlqnuluowo4o ~X5~Yb4r4u1xwypzsvstqvrztupurytupvr$quowluhuiseqZmlnomrUqotnrkqntprnpjsprjqnuluo3m',
   'w.tolk': '~Xs%~Xusxtuutxs.q#pvnus41tzp0r1uxqtdlkqhr~Wqtkupyp5r~X5qyutttys[r2oyptktEsvtsxf&nunpkgdwt4r%n6wyzxru0wvxu2r&AtNpNsqqqmrcudulvnzntnxjumoerdsdufUjhnilpnsnJrkponqmqLsZtltoyp',
-  'w.tussenpersoon': '~ZZ~X5vqwtytxvvvuzs1wssuqtmvlspuo0uusurw4~Xsrvl8f(x2t4qwbr~WnqKtTqppsbvjylritmjqprrvptkqv!rxpxptoslqosrwItBqpjsktktmzm9ntprhnmosooqnpqnirftkwkwl2l2sxuzyvxtyr3punto5l0stsv7vpVspvpsmtp4r9vyvuvwrwrxuwxyqrmloonnkqnqppnrnsnsbxgwnzo4syuxzv1r3tvqvpvpso0lynurxwr7w7ImRnbomskonqleppokqmnrpsowrtgwizl',
+  'w.tussenpersoon': '~ZZ~X5vqwtytxvvvuzs1wssuqtmvlspuo0uusuqwz*v$o6e(x2t4qwbr~WnqKtTqppsbvjylrodsn&pujtquqsHsDqpjsktktmzm9ntprhnmosooqnpqokqlrjtkxivn2lyr1v0zw3r3punto5l0stsv8vsrvdtqtrsm4o!pyvwrxuwxyqrmloonnkqnqppnrnsnsbxgwnzo4syuxzv1r3tvqvpvpso0lynurxwr7w0ZujskripanZomrotoonpkeppokqmnrpsowrtgwizl',
 } as Record<string, string>;

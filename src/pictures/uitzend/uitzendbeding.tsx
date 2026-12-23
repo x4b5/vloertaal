@@ -25,8 +25,8 @@ export default {
       </g>
       <path d="M4 62L58 6" stroke={PAL.red} strokeWidth="6" />
       {/* Bram walking out, to the left, his box in his arms */}
-      <Figure who="bram" x={62} y={104} s={0.78} step={0.6} left expr="disappointed" near={[[14, -58], [20, -54]]} far={[[-4, -58], [8, -56]]}>
-        <Box x={4} y={-70} w={22} h={17} depth={7} tape={false} open />
+      <Figure who="bram" x={62} y={104} s={0.78} step={0.6} left expr="disappointed" near={[[6, -58], [18, -50]]} far={[[12, -58], [20, -49]]}>
+        <Box x={6} y={-64} w={20} h={15} depth={7} tape={false} open />
       </Figure>
     </g>
   ),

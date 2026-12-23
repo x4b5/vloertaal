@@ -10,7 +10,7 @@ export default {
   // with both palms up; a question in her bubble
   'w.begrijpniet': () => (
     <g>
-      <Bust who="amina" x={42} y={116} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
+      <Bust who="amina" x={42} y={122} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
       <Bubble x={62} y={8} w={48} h={40} tail="left">
         <QuestionMark x={86} y={28} size={30} color={PAL.sky} />
       </Bubble>
