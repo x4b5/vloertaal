@@ -4,8 +4,8 @@ import { KEYS } from './storageKeys';
 /**
  * The welcome sound (the owner's request, 23 December 2026): once a day, as the four colleagues
  * come up on the start screen. Many browsers let a page make no sound until someone touches it (an
- * iPhone always); there it comes with the first tap, and the colleagues on the screen come up with
- * it once more. "Without sound" keeps it silent (src/lib/audio.ts playWelcome).
+ * iPhone always); there the first open of the day shows the name with a start button (index.html
+ * data-tap, src/App.tsx tapFirst), and that tap lets the colleagues and the sound start together. "Without sound" keeps it silent (src/lib/audio.ts playWelcome).
  */
 
 /** The day on this phone's own clock, as 2026-12-23. */
@@ -36,24 +36,13 @@ export async function welcomeAtStart(quiet: boolean): Promise<void> {
   playWelcome(c);
 }
 
-/** The colleagues on the start screen come up from behind the name again (index.html .crew-enter). */
-function crewAgain(): void {
-  const crew = document.querySelector<HTMLElement>('.crew-sign .crew');
-  if (!crew) return;
-  crew.classList.remove('crew-enter');
-  void crew.offsetWidth; // Without this the browser sees no change and starts nothing.
-  crew.classList.add('crew-enter');
-}
-
 /** Waits for the first tap or key on a button. Returns a stop. */
 export function welcomeOnFirstTap(): () => void {
   // A click, not a pointerdown: iOS allows sound only from the end of a tap.
   const onTap = () => {
     stop();
     // After the tap's own work: a tap that starts a voice has no welcome over it.
-    if (!welcomeDue()) return;
-    playWelcome();
-    crewAgain();
+    if (welcomeDue()) playWelcome();
   };
   const stop = () => window.removeEventListener('click', onTap);
   window.addEventListener('click', onTap);

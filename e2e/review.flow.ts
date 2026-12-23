@@ -18,6 +18,9 @@ test('day 2: after "Herhaal vandaag" the start test is offered', async ({ page }
   // The next day: the review of lesson 1's words is due.
   await page.clock.setSystemTime(new Date(day1.getTime() + 24 * 3600 * 1000));
   await page.goto('/');
+  // The first open of a new day: the start button, for the welcome sound (src/App.tsx tapFirst).
+  // (force: the button moves gently all the time, and Playwright waits for a still one.)
+  await page.locator('.boot-start').click({ force: true });
   await tapUntilChanged(page, page.locator('.home3 .daily-card').first());
   // "Gelukt?" comes first when the result asked to try a sentence at work: "Nog niet" starts the review.
   const notYet = page.locator('.gelukt-page .notice-more');
