@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Move, PAL, SKIN } from '../kit';
+import { WritingHand } from '../handwerk';
 
 export default {
   // "afvinken": to tick off — close up on one line of a list: a big check box with the job's line
@@ -21,14 +22,7 @@ export default {
       </Move>
       {/* The hand with the pen, its tip at the end of the tick */}
       <Move kind="from" dx={-26} dy={18}>
-        <g transform="rotate(-30 54 36)">
-          <rect x="50" y="36" width="8" height="44" rx="3" fill={PAL.blue} />
-          <path d="M50 40L54 29L58 40Z" fill={PAL.paperShade} />
-          <path d="M52.8 32.4L54 29L55.2 32.4Z" fill={PAL.ink} />
-          <rect x="50" y="70" width="8" height="10" rx="3" fill={PAL.blueShade} />
-        </g>
-        {/* The pen between thumb and index finger (the pinch pose of 5 December 2026) */}
-        <Hand pose="pinch" x={54.1} y={72.4} rotate={-2.3} scale={0.72} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={72} />
+        <WritingHand x={53} y={36} scale={0.72} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} rotate={18} arm={90} />
       </Move>
     </g>
   ),

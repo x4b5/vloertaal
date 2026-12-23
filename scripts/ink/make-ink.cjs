@@ -3,26 +3,31 @@
  * Vloertaal: the ink line of "Inkt en kleur" (src/lib/inkStyle.ts), made beforehand, so that a phone
  * only draws one more path per picture and never runs a filter.
  *
- * Draws each picture of a topic in Chromium, takes its silhouette (without the ground shadow),
+ * Draws the pictures in Chromium, takes its silhouette (without the ground shadow),
  * leaves out what is thin (arrows, motion lines: a line round those clogs at 48 px), makes it a
- * little bigger with an uneven edge, and writes that outline to src/pictures/inkLines.ts.
- * Run it again after a change to one of these drawings.
+ * little bigger with an uneven edge, and writes that outline to src/pictures/inkLines/ (a small file
+ * per topic; src/pictures/inkStore.ts reads them). Run it again after a change to a drawing or a new
+ * one: it only draws what changed (tests/inkStyle.test.ts fails until then).
  *
  *   npx vite                                    # dev server on :5173
- *   node scripts/ink/make-ink.cjs               # the first topic, u.firstday
+ *   node scripts/ink/make-ink.cjs               # what changed; --all for every picture
  *
  * Needs Playwright with Chromium.
  */
 let playwright;
 try { playwright = require('playwright'); } catch { playwright = require('/opt/node22/lib/node_modules/playwright'); }
-const { writeFileSync } = require('node:fs');
+const { existsSync, readFileSync, readdirSync, rmSync, writeFileSync } = require('node:fs');
+const { createHash } = require('node:crypto');
 const { join } = require('node:path');
 const { gzipSync } = require('node:zlib');
 
 const argv = process.argv.slice(2);
 const opt = (name, def) => { const i = argv.indexOf(name); return i < 0 ? def : argv[i + 1]; };
 const BASE = opt('--base', 'http://localhost:5173');
-const UNIT = opt('--unit', 'u.firstday');
+const ALL = argv.includes('--all');
+const DIR = join(__dirname, '../../src/pictures/inkLines');
+const HASHES = join(__dirname, '../../tests/fixtures/inkHashes.json');
+const PAGES = 4;
 
 /** Runs in the page: the outline of every picture on it. */
 async function outlines() {
@@ -48,6 +53,7 @@ async function outlines() {
     return d;
   };
   const noise = (x, y) => (Math.sin(x * 0.19 + 1.3 * Math.sin(y * 0.11)) + Math.sin(y * 0.23 + 1.7 * Math.sin(x * 0.13 + 2))) / 2;
+  const CODE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/!#$%&()*,-.:;<=>?@[]^_{|}';
   const out = {};
   for (const svg of document.querySelectorAll('svg.word-pic')) {
     const id = svg.parentElement.querySelector('span')?.textContent;
@@ -67,7 +73,7 @@ async function outlines() {
     const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
     const px = g.getImageData(0, 0, N, N).data;
     const solid = new Uint8Array(N * N);
-    for (let i = 0; i < solid.length; i++) solid[i] = px[i * 4 + 3] > 140 ? 1 : 0;
+    for (let i = 0; i < solid.length; i++) solid[i] = px[i * 4 + 3] > 235 ? 1 : 0; // see-through parts (a glow, glass) get no ink: it would show through
     // Loose parts, and how thick each is at its thickest.
     const inside = distance((i) => !solid[i]);
     const seen = new Uint8Array(N * N);
@@ -101,7 +107,7 @@ async function outlines() {
       let area = 0;
       loop.forEach((p, i) => { const q = loop[(i + 1) % loop.length]; area += p[0] * q[1] - q[0] * p[1]; });
       if (Math.abs(area) / 2 < 6 * S * S) continue; // a speck
-      // Fewer points (Douglas-Peucker), then one decimal, relative.
+      // Fewer points (Douglas-Peucker), then half units, relative, one character per step (inkStore.ts, inkPath).
       const thin = (p, eps) => {
         if (p.length < 3) return p;
         const [a, b] = [p[0], p[p.length - 1]]; const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1e-9; let far = 0, at = 0;
@@ -109,10 +115,10 @@ async function outlines() {
         return far <= eps ? [a, b] : [...thin(p.slice(0, at + 1), eps).slice(0, -1), ...thin(p.slice(at), eps)];
       };
       const half = loop.length >> 1;
-      const pts = [...thin(loop.slice(0, half + 1), 0.22 * S).slice(0, -1), ...thin([...loop.slice(half), loop[0]], 0.22 * S).slice(0, -1)].map(([x, y]) => [Math.round((x / S - PAD + 0.5 / S) * 10), Math.round((y / S - PAD + 0.5 / S) * 10)]);
-      const num = (v) => String(v / 10).replace(/^(-?)0\./, '$1.');
-      let [X, Y] = pts[0]; d += `M${num(X)} ${num(Y)}l`;
-      d += pts.slice(1).map(([x, y]) => { const s = `${num(x - X)} ${num(y - Y)}`; X = x; Y = y; return s; }).join(' ').replace(/ -/g, '-') + 'z';
+      const pts = [...thin(loop.slice(0, half + 1), 0.35 * S).slice(0, -1), ...thin([...loop.slice(half), loop[0]], 0.35 * S).slice(0, -1)].map(([x, y]) => [Math.round((x / S - PAD + 0.5 / S) * 2), Math.round((y / S - PAD + 0.5 / S) * 2)]);
+      const step = (v) => (Math.abs(v) <= 43 ? CODE[v + 43] : `~${CODE[Math.floor((v + 2000) / 87)]}${CODE[(v + 2000) % 87]}`);
+      let X = 0, Y = 0;
+      d += (d ? ' ' : '') + pts.map(([x, y]) => { const s = step(x - X) + step(y - Y); X = x; Y = y; return s; }).join('');
     }
     if (d) out[id] = d;
   }
@@ -121,28 +127,61 @@ async function outlines() {
 
 (async () => {
   const browser = await playwright.chromium.launch();
-  const open = async (query) => {
+  const open = async () => {
     const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
-    await page.goto(`${BASE}/?shot=picgrid&${query}`, { waitUntil: 'load' });
+    await page.goto(`${BASE}/?shot=picgrid&ids=w.helm`, { waitUntil: 'load' });
     await page.waitForSelector('svg.word-pic');
     return page;
   };
-  const start = await open('ids=w.helm');
-  const ids = await start.evaluate(async (unit) => {
+  const start = await open();
+  // Every picture as text (its hash says whether it changed) and the file its line goes in: that of
+  // the first topic with the word, else one for the rest.
+  const { markup, fileOf } = await start.evaluate(async () => {
     const { units } = await import('/src/content/curriculum.ts');
     const art = await import('/src/pictures/index.ts');
-    await art.loadPictures();
-    const { pictures, iconPictures } = art;
+    const { SIGNS } = await import('/src/pictures/inkStore.ts');
+    const { pictureMarkup } = await import('/src/dev/pictureMarkup.ts');
     const { emojiIconId } = await import('/src/content/tipIcons.ts');
-    const u = units.find((x) => x.id === unit);
-    const all = [emojiIconId(u.emoji), ...u.lessons.flatMap((l) => [l.emoji && emojiIconId(l.emoji), ...l.words.map((w) => w.id)])];
-    return [...new Set(all)].filter((id) => id && (pictures[id] || iconPictures[id])).sort();
-  }, UNIT);
+    await art.loadPictures();
+    const all = { ...art.iconPictures, ...art.pictures };
+    const markup = {}, fileOf = {};
+    for (const id of Object.keys(all)) if (!SIGNS.has(id)) markup[id] = pictureMarkup(all[id]);
+    units.forEach((u, i) => {
+      for (const id of u.lessons.flatMap((l) => [l.emoji && emojiIconId(l.emoji), ...l.words.map((w) => w.id)])) if (id && markup[id]) fileOf[id] ??= `f${i}`;
+    });
+    return { markup, fileOf };
+  });
   await start.close();
-  const page = await open(`ids=${ids.join(',')}`);
-  const lines = await page.evaluate(outlines);
+  const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 8);
+  const old = !ALL && existsSync(HASHES) ? JSON.parse(readFileSync(HASHES, 'utf8')) : {};
+  const hashes = Object.fromEntries(Object.keys(markup).sort().map((id) => [id, hash(markup[id])]));
+  const lines = {};
+  if (existsSync(DIR)) for (const f of readdirSync(DIR)) if (f !== 'index.ts') for (const m of readFileSync(join(DIR, f), 'utf8').matchAll(/^  '([^']+)': '([^']+)',$/gm)) lines[m[1]] = m[2];
+  const todo = Object.keys(hashes).filter((id) => old[id] !== hashes[id]);
+  for (const id of Object.keys(lines)) if (!hashes[id] || todo.includes(id)) delete lines[id];
+  const parts = [];
+  for (let i = 0; i < todo.length; i += 40) parts.push(todo.slice(i, i + 40));
+  await Promise.all(Array.from({ length: Math.min(PAGES, parts.length) }, async () => {
+    for (let ids = parts.shift(); ids; ids = parts.shift()) {
+      const page = await browser.newPage({ viewport: { width: 1200, height: 900 } });
+      await page.goto(`${BASE}/?shot=picgrid&inkt=0&ids=${ids.join(',')}`, { waitUntil: 'load' });
+      await page.waitForSelector('svg.word-pic');
+      Object.assign(lines, await page.evaluate(outlines));
+      await page.close();
+    }
+  }));
   await browser.close();
-  const body = Object.keys(lines).sort().map((id) => `  '${id}': '${lines[id]}',`).join('\n');
-  console.log(`${Object.keys(lines).length} pictures, ${Math.round(body.length / 1024)} kB, ${Math.round(gzipSync(body, { level: 9 }).length / 1024)} kB gzip`);
-  writeFileSync(join(__dirname, '../../src/pictures/inkLines.ts'), `// Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.\nexport default {\n${body}\n} as Record<string, string>;\n`);
+  const HEAD = '// Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.\n';
+  const files = {};
+  for (const id of Object.keys(lines).sort()) (files[fileOf[id] ?? 'fx'] ??= []).push(id);
+  if (existsSync(DIR)) for (const f of readdirSync(DIR)) rmSync(join(DIR, f));
+  let kb = 0;
+  for (const [file, ids] of Object.entries(files)) {
+    const body = ids.map((id) => `  '${id}': '${lines[id]}',`).join('\n');
+    kb += gzipSync(body, { level: 9 }).length / 1024;
+    writeFileSync(join(DIR, `${file}.ts`), `${HEAD}export default {\n${body}\n} as Record<string, string>;\n`);
+  }
+  writeFileSync(join(DIR, 'index.ts'), `${HEAD}export default {\n${Object.entries(files).map(([f, ids]) => `  ${f}: '${ids.join(' ')}',`).join('\n')}\n} as Record<string, string>;\n`);
+  writeFileSync(HASHES, `${JSON.stringify(hashes, null, 0).replace(/,/g, ',\n')}\n`);
+  console.log(`${todo.length} drawn, ${Object.keys(lines).length} lines in ${Object.keys(files).length} files, ${Math.round(kb)} kB gzip`);
 })().catch((e) => { console.error(e); process.exit(1); });

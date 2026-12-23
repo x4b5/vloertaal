@@ -4,6 +4,7 @@ import type { CharacterId } from '../components/Characters';
 import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 10 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -108,22 +109,6 @@ function PersonIcon({ x, y, s = 1, color = PAL.navy }: { x: number; y: number; s
     <g transform={`translate(${x} ${y}) scale(${s})`} fill={color}>
       <circle cx="0" cy="-22" r="9" />
       <path d="M-16 0C-16 -8 -9 -12 0 -12C9 -12 16 -8 16 0Z" />
-    </g>
-  );
-}
-
-/** A pen: tip at (x, y), lying at `angle` degrees (0 = body to the right of the tip). */
-function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueShade }: {
-  x: number; y: number; angle?: number; len?: number; color?: string; shade?: string;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <path d="M0 0L9 -4V4Z" fill={PAL.card} stroke={PAL.card} strokeWidth="1.5" strokeLinejoin="round" />
-      <path d="M0 0L3.4 -1.5V1.5Z" fill={PAL.ink} />
-      <rect x="8" y="-4.5" width={len - 8} height="9" rx="3" fill={color} />
-      <rect x="8" y="0.5" width={len - 8} height="4" rx="2" fill={shade} />
-      <rect x={len - 10} y="-5" width="10" height="10" rx="3" fill={PAL.slate} />
-      <rect x={len - 20} y="-7.5" width="14" height="3" rx="1.5" fill={PAL.steel} />
     </g>
   );
 }
@@ -477,9 +462,7 @@ export default {
       <rect x="4" y="80" width="112" height="9" rx="3" fill={PAL.card} />
       <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
       <Move kind="from" dx={-6} dy={-24} once>
-        <Pen x={62} y={58} angle={58} len={40} />
-        {/* The pen between thumb and index finger (hands of 5 December 2026) */}
-        <Hand pose="pinch" x={64.6} y={98.1} rotate={-4} scale={0.75} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+        <WritingHand x={62} y={58} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       </Move>
     </g>
   ),

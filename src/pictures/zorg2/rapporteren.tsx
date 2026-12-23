@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Move, PAL, SKIN, Shine } from '../kit';
+import { WritingHand } from '../handwerk';
 
 export default {
   // "rapporteren": to report (write down what you saw) — the carer's hand writes with a pen on a report
@@ -21,10 +22,7 @@ export default {
       </g>
       {/* The hand with the pen, at the end of the last line */}
       <Move kind="fast" dx={-22}>
-        <path d="M52 84L76 56" stroke={PAL.navy} strokeWidth="5" />
-        <path d="M52 84L49 87.6" stroke={PAL.ink} strokeWidth="2.6" />
-        {/* The pen between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
-        <Hand pose="pinch" x={88} y={68.5} rotate={-111.4} scale={0.68} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        <WritingHand x={50} y={86} scale={0.74} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={90} />
       </Move>
     </g>
   ),

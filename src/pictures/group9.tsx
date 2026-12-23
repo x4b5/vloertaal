@@ -1,9 +1,10 @@
 import type { JSX, ReactNode } from 'react';
 import { CastHead, type CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, PINCH, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 9 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -546,13 +547,8 @@ export default {
         <rect x="26" y="50" width="54" height="9" rx="3" fill={PAL.red} />
         <path d="M33 68H70M33 78H64M33 88H58" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </g>
-      {/* Pen in the right hand, between thumb and index finger, its tip on the pad (hands of 5 December 2026) */}
-      <g transform={`translate(89.3 111.2) rotate(-24) scale(0.78) translate(${PINCH[0]} ${PINCH[1]}) rotate(62.3)`}>
-        <rect x="-15" y="-4.6" width="40" height="9.2" rx="3" fill={PAL.blue} />
-        <rect x="-15" y="0.6" width="40" height="4" rx="2" fill={PAL.blueShade} />
-        <path d="M-15 -4.6L-25 0L-15 4.6Z" fill={PAL.slate} />
-      </g>
-      <Hand pose="pinch" x={89.3} y={111.2} rotate={-24} scale={0.78} skin={SKIN.bram} sleeve={[PAL.ink, PAL.slateDark]} />
+      {/* The right hand writing, the pen's tip on the pad */}
+      <WritingHand x={60} y={89} scale={0.7} skin={SKIN.bram} sleeve={[PAL.ink, PAL.slateDark]} arm={90} />
     </g>
   ),
 

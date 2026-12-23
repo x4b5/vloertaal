@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
-import { Arrow, Bubble, CurveArrow, Ground, Hand, HardHat, PAL, QuestionMark, SKIN, Shade, limb, r1 } from '../kit';
+import { Arrow, Bubble, CurveArrow, Ground, HardHat, PAL, QuestionMark, SKIN, Shade, limb, r1 } from '../kit';
 import { Bust } from '../bust';
+import { ThumbUp } from '../handwerk';
 
 /** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
 function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {
@@ -95,7 +96,7 @@ export default {
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bubble x={52} y={5} w={46} h={35} tail="right">
-        <Hand pose="thumb" x={77} y={36} scale={0.6} skin={SKIN.amina} />
+        <ThumbUp x={64} y={25} scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
       </Bubble>
       <Bust who="amina" x={90} y={116} scale={0.6} bold expr="pleased" talk flip />
       <Bust who="bram" x={35} y={105} scale={0.6} bold expr="pleased" />

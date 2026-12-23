@@ -1,10 +1,14 @@
+import { createHash } from 'node:crypto';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { units } from '../src/content/curriculum';
 import { INK_LIVE, inkOn, readInkParam } from '../src/lib/inkStyle';
 import { warm } from '../src/pictures/ink';
-import inkLines from '../src/pictures/inkLines';
+import icons from '../src/pictures/icons';
+import index from '../src/pictures/inkLines/index';
+import { SIGNS, inkPath } from '../src/pictures/inkStore';
 import { SKIN } from '../src/pictures/kit';
 import words from '../src/pictures/words';
+import { pictureMarkup } from '../src/dev/pictureMarkup';
+import hashes from './fixtures/inkHashes.json';
 
 describe('"Inkt en kleur" (src/lib/inkStyle.ts)', () => {
   const store = new Map<string, string>();
@@ -26,10 +30,24 @@ describe('"Inkt en kleur" (src/lib/inkStyle.ts)', () => {
     expect(inkOn()).toBe(true);
   });
 
-  it('has a line for every drawn word of the first topic, and none without a drawing', () => {
-    const first = units.find((u) => u.id === 'u.firstday')!.lessons.flatMap((l) => l.words.map((w) => w.id)).filter((id) => words[id]);
-    expect(first.filter((id) => !inkLines[id])).toEqual([]);
-    expect(Object.keys(inkLines).filter((id) => !words[id])).toEqual([]);
+  it('has an up-to-date ink line for every picture (else run node scripts/ink/make-ink.cjs)', () => {
+    const all = { ...icons, ...words };
+    const drawn = Object.fromEntries(Object.keys(all).filter((id) => !SIGNS.has(id)).map((id) => [id, createHash('sha1').update(pictureMarkup(all[id])).digest('hex').slice(0, 8)]));
+    const known: Record<string, string> = hashes;
+    expect(Object.keys(drawn).filter((id) => known[id] !== drawn[id])).toEqual([]);
+    expect(Object.keys(known).filter((id) => !drawn[id])).toEqual([]);
+  });
+
+  it('keeps the signs without ink, and every sign in the list is a picture', () => {
+    const inked = new Set(Object.values(index).flatMap((ids) => ids.split(' ')));
+    expect([...SIGNS].filter((id) => inked.has(id))).toEqual([]);
+    expect([...SIGNS].filter((id) => !words[id] && !icons[id])).toEqual([]);
+  });
+
+  it('reads a stored line back as a path', () => {
+    // To (1, 1), then 1 right, then 50 down (a long step).
+    expect(inkPath('tttrr~YM')).toBe('M1 1l1 0 0 50z');
+    expect(inkPath('tttr ttrt')).toBe('M1 1l1 0zM1 1l0 1z');
   });
 
   it('warms the colours, but never skin or what is not a colour', () => {
