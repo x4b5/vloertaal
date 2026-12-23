@@ -42,9 +42,10 @@ export type Exercise =
    *  learner knows it and `front.phrase` the words to put first. `past` ("Zeg dat het klaar is",
    *  PROGRESSION.past): `sentence` is a course line said as done (src/content/patterns.ts PAST_LINES;
    *  its own id and meaning), `past.nl` the line as the learner knows it and `past.verb` its verb's
-   *  words, marked there. A lesson has one of the two at most.
+   *  words, marked there. A lesson has one of the two at most. `preview` (the very first sentence of
+   *  the course): the whole sentence is seen and heard first, then built.
    *  `earlier`: that line is not one of this lesson but of one before it; the screen says so. */
-  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask; earlier?: true }
+  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask; preview?: true; earlier?: true }
   /** Type what you hear. `options` (the word and two others): for a learner who reads only a
    *  non-Latin script, the same exercise becomes "hear and pick the written word" (see
    *  lib/writing.ts); without them it is always typed. `pick` (the first units, PROGRESSION.type):
@@ -1002,7 +1003,7 @@ export function forRetry(ex: Exercise, lesson: Lesson, seed: number): Exercise {
     case 'situation':
       return { ...ex, options: reorder(ex.options, rng, ex.tip.options.find((o) => o.best)?.id) };
     case 'build':
-      return { ...ex, salt: (ex.salt ?? 0) + 1 };
+      return { ...ex, salt: (ex.salt ?? 0) + 1, preview: undefined };
     case 'match':
       return { ...ex, words: reorder(ex.words, rng, ex.words[0]?.id) };
     // A rules question keeps its own options (another step's would be off-topic), in another
@@ -1291,6 +1292,9 @@ export function klankStepsFor(lesson: Lesson, review: boolean): Exercise[] {
   return klankenForLesson(lesson.id).slice(0, KLANK_STEPS_MAX).map((k) => ({ kind: 'klank', klank: k.id }));
 }
 
+/** The course's very first lesson ("Say hello"), in the Netherlands and in Belgium. */
+export const FIRST_LESSON_ID = 'l.hello';
+
 /** This many sentences to build in a row at most, when the lesson has a chat to put between them. */
 export const BUILDS_IN_A_ROW = 2;
 
@@ -1482,6 +1486,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
 
   sentences.forEach((sentence, k) => {
     const build: Exercise = { kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) };
+    // The first sentence a beginner ever builds ("Hallo, ik ben nieuw."): three of its words were
+    // not taught before, so it is seen and heard first (the test with a beginner, 23 December 2026).
+    if (first && k === 0 && lesson.id === FIRST_LESSON_ID) build.preview = true;
     // Later units: the last sentence is built by ear (never without sound).
     if (later(PROGRESSION.audioBuild) && !opts.quiet && !easy && k === sentences.length - 1 && sentences.length > 1) build.audio = true;
     // Later still: the other sentences in full order, all their tiles at once, where they fit.
