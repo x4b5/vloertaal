@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: "Casharro gaagaaban oo taleefankaaga ku jira, iyo caawimaad luqaddaada ah. Akoon looma baahna.", // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: "Ku fur taleefankaaga:", // nieuw, nalezen // nagelezen AI 15 dec
     workTry: "Maanta shaqada ku tijaabi", // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: "Xusuuso weedhan marka aad u baahato", // nieuw, nalezen
     briefjeCoach: 'Su’aal ma qabtaa? Weydii lataliyahaaga:', // nieuw, nalezen
     workTryWhen: "Goorma:", // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: "Markaas dheh:", // nieuw, nalezen // nagelezen AI 28 nov

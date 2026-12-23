@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Lecții scurte pe telefonul tău, cu ajutor în limba ta. Fără cont.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Deschide pe telefon:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Încearcă azi la muncă', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Ține minte propoziția asta pentru când ai nevoie de ea', // nieuw, nalezen
     briefjeCoach: 'Ai întrebări? Întreabă-ți îndrumătorul:', // nieuw, nalezen
     workTryWhen: 'Când:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Atunci spune:', // nieuw, nalezen // nagelezen AI 28 nov
