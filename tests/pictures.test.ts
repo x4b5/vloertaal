@@ -185,7 +185,8 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // 482 (21 December 2026): "Ouder en werk" (u.parent), ten memory pictures.
     // 492 (21 December 2026): "Feestdagen en geloof" (u.feast), nine memory pictures and "halal".
     // 507 (21 December 2026): "De klantmanager" (u.caseworker), 13 memory pictures, "de bijstand" and "de branche".
-    expect(abstract.length).toBe(507);
+    // 576 (23 December 2026): daily life (eight units), 58 memory pictures and 11 without a picture.
+    expect(abstract.length).toBe(576);
     // Of the 191 (5 November 2026, the owner's trial of moving pictures, tests/motionPictures.test.ts):
     // 178 with no picture at all, 11 memory pictures ('hook') and 2 moving pictures ('motion':
     // "ontruimen" and "bijna", which were abstract). The 2 still never stand in a picture choice.
@@ -224,13 +225,13 @@ describe('abstract words (no picture)', { timeout: 40000 }, () => {
     // Round 7 (21 December 2026): 79 more memory pictures (304).
     // "Ouder en werk" (u.parent, 21 December 2026): 10 more (314).
     // "Feestdagen en geloof" (u.feast, 21 December 2026): 9 more (323).
-    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(336); // with "De klantmanager" (u.caseworker, 21 December 2026): 13 more
+    expect(allWords.filter((w) => w.picture === 'hook')).toHaveLength(394); // daily life (23 December 2026): 58 more; with "De klantmanager" (u.caseworker, 21 December 2026): 13 more
     // "Straks en morgen" (u.future, 19 December 2026): 17 more (228).
     // "Op het land" (u.field, 19 December 2026): 2 more (230).
     // "Op de vrachtwagen" (u.truck, 19 December 2026): 1 more (231).
     // Round 7 (21 December 2026): 79 of them got a memory picture (152).
     // "Feestdagen en geloof" (u.feast, 21 December 2026): "halal" (153).
-    expect(allWords.filter((w) => w.picture === false)).toHaveLength(155); // with "de bijstand" and "de branche" (u.caseworker, 21 December 2026)
+    expect(allWords.filter((w) => w.picture === false)).toHaveLength(166); // daily life (23 December 2026): 11 more; with "de bijstand" and "de branche" (u.caseworker, 21 December 2026)
     expect(allWords.filter((w) => w.picture === 'motion').map((w) => w.id).sort()).toEqual([
       'w.automatisch', 'w.bijna', 'w.daarna', 'w.doorgeven', 'w.eerst', 'w.kiezen', 'w.ontruimen', 'w.ruilen',
       'w.tellen', 'w.uitloggen', 'w.verbeteren', 'w.verlengen', 'w.versturen', 'w.voordoen', 'w.waaien', 'w.wegwaaien',

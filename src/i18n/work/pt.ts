@@ -6698,6 +6698,462 @@ const t: CultureTranslation = {
     'c.passon.o2': "Esperas até o município perguntar.", // nieuw, nalezen
     'c.passon.o3': "Comunicas depois do teu primeiro mês de trabalho.", // nieuw, nalezen
     'c.passon.w': "Assim o município pode calcular a tempo o valor certo, e não tens de devolver dinheiro mais tarde.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "Tu e a tua família", // nieuw, nalezen
+    'l.aboutme': "Sobre ti", // nieuw, nalezen
+    'w.wonen': "morar, viver (num sítio)", // nieuw, nalezen
+    'w.taal': "a língua", // nieuw, nalezen
+    'w.hobby': "o passatempo, o hobby (o que gostas de fazer no tempo livre)", // nieuw, nalezen
+    'w.muziek': "a música", // nieuw, nalezen
+    'w.voetballen': "jogar futebol", // nieuw, nalezen
+    'w.leeftijd': "a idade", // nieuw, nalezen
+    's.aboutme.1': "Moro em Utrecht.", // nieuw, nalezen
+    's.aboutme.2': "Falo duas línguas.", // nieuw, nalezen
+    's.aboutme.3': "O meu passatempo é a música.", // nieuw, nalezen
+    'c.aboutme.q': "De onde vens?", // nieuw, nalezen
+    'c.aboutme.a': "De Marrocos. Agora moro em Breda.", // nieuw, nalezen
+    'c.aboutme': "Faz uma pergunta de volta", // nieuw, nalezen
+    'c.aboutme.b': "As pessoas que conheces perguntam muitas vezes de onde vens ou o que gostas de fazer. É uma maneira simpática de começar uma conversa. Dá uma resposta curta e depois pergunta também alguma coisa. Assim ficam a conhecer-se.", // nieuw, nalezen
+    'c.aboutme.p': "E tu? O que gostas de fazer?", // nieuw, nalezen
+    'c.aboutme.s': "No intervalo, alguém pergunta qual é o teu passatempo. O que fazes?", // nieuw, nalezen
+    'c.aboutme.o1': "Contas algo curto e perguntas o mesmo.", // nieuw, nalezen
+    'c.aboutme.o2': "Dizes só «sim» e voltas a olhar para o telemóvel.", // nieuw, nalezen
+    'c.aboutme.o3': "Dizes que essa pergunta não é normal.", // nieuw, nalezen
+    'c.aboutme.w': "Uma pergunta de volta mostra interesse. Assim a conversa continua sozinha.", // nieuw, nalezen
+    'l.myfamily': "A tua família", // nieuw, nalezen
+    'w.moeder': "a mãe", // nieuw, nalezen
+    'w.vader': "o pai", // nieuw, nalezen
+    'w.broer': "o irmão", // nieuw, nalezen
+    'w.zus': "a irmã", // nieuw, nalezen
+    'w.zoon': "o filho", // nieuw, nalezen
+    'w.dochter': "a filha", // nieuw, nalezen
+    's.myfamily.1': "A minha irmã mora na Polónia.", // nieuw, nalezen
+    's.myfamily.2': "O meu irmão trabalha na construção.", // nieuw, nalezen
+    's.myfamily.3': "A minha filha tem cinco anos.", // nieuw, nalezen
+    'c.myfamily.q': "Tens irmãos ou irmãs?", // nieuw, nalezen
+    'c.myfamily.a': "Sim, um irmão e duas irmãs.", // nieuw, nalezen
+    'c.myfamily': "Tu escolhes o que contas", // nieuw, nalezen
+    'c.myfamily.b': "Muitas pessoas falam da família no intervalo. Uma pergunta sobre a tua família é normalmente simpática. Mas não tens de contar tudo. É privado ou dói? Então diz isso com simpatia.", // nieuw, nalezen
+    'c.myfamily.p': "Prefiro não falar disso.", // nieuw, nalezen
+    'c.myfamily.s': "Alguém pergunta pela tua família. Não queres falar disso. O que fazes?", // nieuw, nalezen
+    'c.myfamily.o1': "Dizes com simpatia que preferes não falar disso.", // nieuw, nalezen
+    'c.myfamily.o2': "Zangas-te, porque ninguém tem nada com isso.", // nieuw, nalezen
+    'c.myfamily.o3': "Contas tudo, porque é preciso responder.", // nieuw, nalezen
+    'c.myfamily.w': "Tu decides o que partilhas. Uma frase simpática chega, e as pessoas respeitam isso.", // nieuw, nalezen
+    'l.together': "Companheiro, filhos e amigos", // nieuw, nalezen
+    'w.getrouwd': "casado, casada", // nieuw, nalezen
+    'w.gescheiden': "divorciado, divorciada", // nieuw, nalezen
+    'w.vriend': "o amigo (também: o namorado)", // nieuw, nalezen
+    'w.kinderen': "as crianças, os filhos", // nieuw, nalezen
+    'w.baby': "o bebé", // nieuw, nalezen
+    'w.oma': "a avó", // nieuw, nalezen
+    's.together.1': { m: "Sou casado.", f: "Sou casada.", x: "Tenho marido ou mulher." }, // nieuw, nalezen
+    's.together.2': "Temos três filhos.", // nieuw, nalezen
+    's.together.3': "A minha avó mora connosco.", // nieuw, nalezen
+    'c.together.q': "O que vais fazer este fim de semana?", // nieuw, nalezen
+    'c.together.a': "Vou a casa de um amigo. Ele tem um bebé.", // nieuw, nalezen
+    'c.together': "Nasceu um bebé: dá os parabéns e pergunta quando podes ir", // nieuw, nalezen
+    'c.together.b': "Alguém teve um bebé? Diz «gefeliciteerd» ou manda um cartão. Nos Países Baixos não se aparece sem avisar: pergunta primeiro quando podes ir. Muitas vezes dão-te uma tosta com bolinhas de açúcar cor-de-rosa, azuis ou brancas. Um presente pequeno é simpático, mas não é obrigatório.", // nieuw, nalezen
+    'c.together.p': "Parabéns! Quando posso fazer uma visita?", // nieuw, nalezen
+    'c.together.s': "Um amigo teve um bebé ontem. Queres ver o bebé. O que fazes?", // nieuw, nalezen
+    'c.together.o1': "Dás os parabéns e perguntas quando dá jeito.", // nieuw, nalezen
+    'c.together.o2': "Vais lá hoje à noite com toda a família.", // nieuw, nalezen
+    'c.together.o3': "Não dizes nada até se verem outra vez.", // nieuw, nalezen
+    'c.together.w': "Os primeiros dias são cheios e cansativos. Com hora combinada, há mesmo tempo para ti.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "Compras e roupa", // nieuw, nalezen
+    'l.foodday': "Comida de todos os dias", // nieuw, nalezen
+    'w.brood': "o pão", // nieuw, nalezen
+    'w.melk': "o leite", // nieuw, nalezen
+    'w.kaas': "o queijo", // nieuw, nalezen
+    'w.groente': "os legumes", // nieuw, nalezen
+    'w.fruit': "a fruta", // nieuw, nalezen
+    'w.rijst': "o arroz", // nieuw, nalezen
+    's.foodday.1': "Eu levo pão.", // nieuw, nalezen
+    's.foodday.2': "Também queres fruta?", // nieuw, nalezen
+    's.foodday.3': "Já não há leite.", // nieuw, nalezen
+    'c.foodday.q': "O que comes no intervalo?", // nieuw, nalezen
+    'c.foodday.a': "Pão com queijo. E tu?", // nieuw, nalezen
+    'c.foodday': "Aqui o almoço é muitas vezes frio", // nieuw, nalezen
+    'c.foodday.b': "Muitas pessoas nos Países Baixos comem pão ao almoço, muitas vezes com queijo. A refeição quente é normalmente à noite, por volta das seis. Claro que podes comer o que quiseres. Antes de começar, as pessoas dizem «eet smakelijk» umas às outras.", // nieuw, nalezen
+    'c.foodday.p': "Bom apetite!", // nieuw, nalezen
+    'c.foodday.s': "Sentas-te a uma mesa. Os outros estão mesmo a começar a comer. O que fazes?", // nieuw, nalezen
+    'c.foodday.o1': "Dizes «eet smakelijk» e depois comes.", // nieuw, nalezen
+    'c.foodday.o2': "Esperas até todos acabarem de almoçar.", // nieuw, nalezen
+    'c.foodday.o3': "Pegas na comida e sentas-te noutro lugar.", // nieuw, nalezen
+    'c.foodday.w': "É um hábito pequeno e simpático. Muitas vezes respondem «jij ook» ou «dank je».", // nieuw, nalezen
+    'l.supermarket': "No supermercado", // nieuw, nalezen
+    'w.supermarkt': "o supermercado", // nieuw, nalezen
+    'w.boodschappen': "as compras (o que compras para casa)", // nieuw, nalezen
+    'w.boodschappenlijstje': "a lista de compras", // nieuw, nalezen
+    'w.mandje': "o cesto", // nieuw, nalezen
+    'w.zelfscankassa': "a caixa self-service (tu lês os códigos e pagas)", // nieuw, nalezen
+    'w.goedkoop': "barato", // nieuw, nalezen
+    's.supermarket.1': "Onde está o arroz?", // nieuw, nalezen
+    's.supermarket.2': "Faço as compras depois do trabalho.", // nieuw, nalezen
+    's.supermarket.3': "Este queijo é barato.", // nieuw, nalezen
+    'c.supermarket.q': "Quer o talão?", // nieuw, nalezen
+    'c.supermarket.a': "Sim, por favor. E um saco, por favor.", // nieuw, nalezen
+    'c.supermarket': "Um controlo na caixa self-service é normal", // nieuw, nalezen
+    'c.supermarket.b': "Em muitos supermercados podes passar os produtos e pagar sem ajuda. Às vezes um empregado verifica algumas das tuas coisas. É ao acaso e acontece a toda a gente. Alguma coisa correu mal? Diz logo, e resolvem isso juntos.", // nieuw, nalezen
+    'c.supermarket.p': "Pode ajudar-me a passar os produtos?", // nieuw, nalezen
+    'c.supermarket.s': "Na caixa self-service vês que não passaste uma coisa. O que fazes?", // nieuw, nalezen
+    'c.supermarket.o1': "Pedes ajuda a um empregado antes de pagares.", // nieuw, nalezen
+    'c.supermarket.o2': "Pagas e segues, porque é só uma coisa.", // nieuw, nalezen
+    'c.supermarket.o3': "Deixas lá todas as tuas coisas e vais embora.", // nieuw, nalezen
+    'c.supermarket.w': "Toda a gente se engana às vezes. Se fores tu a dizer, não há problema.", // nieuw, nalezen
+    'l.clothes': "Comprar roupa", // nieuw, nalezen
+    'w.kleren': "a roupa", // nieuw, nalezen
+    'w.broek': "as calças", // nieuw, nalezen
+    'w.trui': "a camisola", // nieuw, nalezen
+    'w.schoenen': "os sapatos", // nieuw, nalezen
+    'w.sokken': "as meias", // nieuw, nalezen
+    'w.shirt': "a t-shirt", // nieuw, nalezen
+    's.clothes.1': "Procuro umas calças pretas.", // nieuw, nalezen
+    's.clothes.2': "Tem esta camisola num tamanho acima?", // nieuw, nalezen
+    's.clothes.3': "Estes sapatos são pequenos demais.", // nieuw, nalezen
+    'c.clothes.q': "Posso ajudar?", // nieuw, nalezen
+    'c.clothes.a': "Sim, procuro uma camisola quente.", // nieuw, nalezen
+    'c.clothes': "Pergunta pelas trocas antes de pagares", // nieuw, nalezen
+    'c.clothes.b': "Em casa não serve? Em muitas lojas podes trocar a roupa, mas a loja não é obrigada a isso se a peça não tiver defeito. Por isso, pergunta antes de pagares. Guarda o talão e deixa ficar a etiqueta do preço. Compras online? Então tens normalmente 14 dias para pensar.", // nieuw, nalezen
+    'c.clothes.p': "Posso trocar se não servir?", // nieuw, nalezen
+    'c.clothes.s': "Compras umas calças para o teu filho. Tens dúvidas sobre o tamanho. O que fazes?", // nieuw, nalezen
+    'c.clothes.o1': "Perguntas se podes trocar, e guardas o talão.", // nieuw, nalezen
+    'c.clothes.o2': "Cortas a etiqueta do preço e deitas fora o talão.", // nieuw, nalezen
+    'c.clothes.o3': "Compras três tamanhos, porque todas as lojas os aceitam.", // nieuw, nalezen
+    'c.clothes.w': "Cada loja tem as suas regras. Com o talão mostras onde e quando compraste.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "Horas, meses e números", // nieuw, nalezen
+    'l.clocktime': "Que horas são?", // nieuw, nalezen
+    'w.klok': "o relógio", // nieuw, nalezen
+    'w.kwartover': "oito e um quarto (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "um quarto para as nove (8:45)", // nieuw, nalezen
+    'w.halfacht': "sete e meia (7:30)", // nieuw, nalezen
+    'w.ochtend': "a manhã", // nieuw, nalezen
+    'w.avond': "a noite (as horas antes de dormir)", // nieuw, nalezen
+    's.clocktime.1': "Que horas são?", // nieuw, nalezen
+    's.clocktime.2': "São sete e meia.", // nieuw, nalezen
+    's.clocktime.3': "Começo às oito e um quarto.", // nieuw, nalezen
+    'c.clocktime.q': "A que horas começas amanhã?", // nieuw, nalezen
+    'c.clocktime.a': "Às sete e meia. Vou de autocarro.", // nieuw, nalezen
+    'c.clocktime': "«Half acht» são 7:30, não 8:30", // nieuw, nalezen
+    'c.clocktime.b': "Em neerlandês, «half acht» quer dizer: a meio caminho para as oito, ou seja, 7:30. Em português é ao contrário. Por isso, às vezes as pessoas chegam uma hora atrasadas. Tens dúvidas? Diz a hora em números e pergunta se está certo.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht, são sete e trinta?", // nieuw, nalezen
+    'c.clocktime.s': "Alguém diz: «We beginnen om half negen.» A que horas começas?", // nieuw, nalezen
+    'c.clocktime.o1': "Às 8:30.", // nieuw, nalezen
+    'c.clocktime.o2': "Às 9:30.", // nieuw, nalezen
+    'c.clocktime.o3': "Às 9:00.", // nieuw, nalezen
+    'c.clocktime.w': "«Half negen» é a meio caminho para as nove. Portanto, 8:30.", // nieuw, nalezen
+    'l.months1': "De janeiro a junho", // nieuw, nalezen
+    'w.januari': "janeiro", // nieuw, nalezen
+    'w.februari': "fevereiro", // nieuw, nalezen
+    'w.maart': "março", // nieuw, nalezen
+    'w.april': "abril", // nieuw, nalezen
+    'w.mei': "maio", // nieuw, nalezen
+    'w.juni': "junho", // nieuw, nalezen
+    's.months1.1': "Faço anos em março.", // nieuw, nalezen
+    's.months1.2': "Em maio tenho uma semana livre.", // nieuw, nalezen
+    's.months1.3': "O meu contrato começa no dia um de junho.", // nieuw, nalezen
+    'c.months1.q': "Em que mês fazes anos?", // nieuw, nalezen
+    'c.months1.a': "Em abril. E tu?", // nieuw, nalezen
+    'c.months1': "Primeiro o dia, depois o mês", // nieuw, nalezen
+    'c.months1.b': "Nos Países Baixos escreve-se primeiro o dia, depois o mês e depois o ano. 3-5 é três de maio, e não cinco de março. Em neerlandês, os meses não levam maiúscula. Tens dúvidas sobre uma data? Diz o mês por palavras.", // nieuw, nalezen
+    'c.months1.p': "É três de maio ou cinco de março?", // nieuw, nalezen
+    'c.months1.s': "Numa carta diz que a tua marcação é no dia 4-6. Quando é?", // nieuw, nalezen
+    'c.months1.o1': "No dia quatro de junho.", // nieuw, nalezen
+    'c.months1.o2': "No dia seis de abril.", // nieuw, nalezen
+    'c.months1.o3': "Entre as quatro e as seis horas.", // nieuw, nalezen
+    'c.months1.w': "Aqui o dia vem sempre primeiro. 4-6 é quatro de junho.", // nieuw, nalezen
+    'l.months2': "De julho a dezembro", // nieuw, nalezen
+    'w.juli': "julho", // nieuw, nalezen
+    'w.augustus': "agosto", // nieuw, nalezen
+    'w.september': "setembro", // nieuw, nalezen
+    'w.oktober': "outubro", // nieuw, nalezen
+    'w.november': "novembro", // nieuw, nalezen
+    'w.december': "dezembro", // nieuw, nalezen
+    's.months2.1': "Em agosto vou de férias.", // nieuw, nalezen
+    's.months2.2': "Em dezembro há muito movimento.", // nieuw, nalezen
+    's.months2.3': "O meu contrato acaba em outubro.", // nieuw, nalezen
+    'c.months2.q': "Quando vais de férias?", // nieuw, nalezen
+    'c.months2.a': "Em julho, duas semanas.", // nieuw, nalezen
+    'c.months2': "O que é «week 32»?", // nieuw, nalezen
+    'c.months2.b': "Os neerlandeses falam muitas vezes em números de semana. Cada semana do ano tem um número, de 1 a 52 ou 53. Ouves isso no trabalho, na escola e quando se marca uma encomenda ou uma reparação. O número está no calendário do teu telemóvel. Ou pergunta simplesmente a data.", // nieuw, nalezen
+    'c.months2.p': "Que data é essa?", // nieuw, nalezen
+    'c.months2.s': "Alguém diz: «Ik kom in week 32.» Não sabes quando é. O que fazes?", // nieuw, nalezen
+    'c.months2.o1': "Perguntas que data é.", // nieuw, nalezen
+    'c.months2.o2': "Contas 32 dias a partir de hoje.", // nieuw, nalezen
+    'c.months2.o3': "Dizes que sim e esperas.", // nieuw, nalezen
+    'c.months2.w': "Os neerlandeses também procuram os números das semanas. Perguntar a data é muito normal.", // nieuw, nalezen
+    'l.bignumbers': "Números grandes", // nieuw, nalezen
+    'w.veertig': "quarenta (40)", // nieuw, nalezen
+    'w.vijftig': "cinquenta (50)", // nieuw, nalezen
+    'w.zestig': "sessenta (60)", // nieuw, nalezen
+    'w.negentig': "noventa (90)", // nieuw, nalezen
+    'w.honderd': "cem (100)", // nieuw, nalezen
+    'w.duizend': "mil (1000)", // nieuw, nalezen
+    's.bignumbers.1': "Estão ali cem caixas.", // nieuw, nalezen
+    's.bignumbers.2': "Isso custa cinquenta euros.", // nieuw, nalezen
+    's.bignumbers.3': "Vieram mil pessoas.", // nieuw, nalezen
+    'c.bignumbers.q': "Quantos são?", // nieuw, nalezen
+    'c.bignumbers.a': "Oitenta. Contei duas vezes.", // nieuw, nalezen
+    'c.bignumbers': "45: primeiro o cinco, depois o quarenta", // nieuw, nalezen
+    'c.bignumbers.b': "Em neerlandês diz-se primeiro o último algarismo: 45 é «vijfenveertig». Por isso é fácil trocar 45 e 54. É dinheiro, uma hora ou uma morada? Escreve o número e mostra-o. Ou pede à outra pessoa para o escrever.", // nieuw, nalezen
+    'c.bignumbers.p': "Pode escrever o número?", // nieuw, nalezen
+    'c.bignumbers.s': "Ouves: «Het kost vijfenzestig euro.» Quanto é?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 euros.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 euros.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 euros.", // nieuw, nalezen
+    'c.bignumbers.w': "Primeiro ouves o cinco e depois o sessenta. Juntos são 65.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "No médico", // nieuw, nalezen
+    'l.symptoms': "Dizer o que tens", // nieuw, nalezen
+    'w.hoesten': "tossir", // nieuw, nalezen
+    'w.keelpijn': "a dor de garganta", // nieuw, nalezen
+    'w.oorpijn': "a dor de ouvidos", // nieuw, nalezen
+    'w.jeuk': "a comichão", // nieuw, nalezen
+    'w.pijnstiller': "o analgésico (um medicamento para as dores)", // nieuw, nalezen
+    'w.allergisch': "alérgico, alérgica (o teu corpo reage mal a alguma coisa)", // nieuw, nalezen
+    's.symptoms.1': "Tenho tosse há duas semanas.", // nieuw, nalezen
+    's.symptoms.2': "Tenho comichão no braço.", // nieuw, nalezen
+    's.symptoms.3': "Tenho alergia a nozes.", // nieuw, nalezen
+    'c.symptoms.q': "Desde quando tem queixas?", // nieuw, nalezen
+    'c.symptoms.a': "Há três dias. Está a piorar.", // nieuw, nalezen
+    'c.symptoms': "A assistente pergunta porque ligas", // nieuw, nalezen
+    'c.symptoms.b': "Para a maior parte dos problemas, ligas primeiro ao teu médico de família (huisarts). A assistente pergunta o que tens e desde quando. É normal: assim sabe se é urgente. Ela também tem de guardar segredo. Diz que é privado se não quiseres contar tudo ao telefone.", // nieuw, nalezen
+    'c.symptoms.p': "Queria uma consulta com o médico de família.", // nieuw, nalezen
+    'c.symptoms.s': "Ligas ao médico. A assistente pergunta o que tens. O que fazes?", // nieuw, nalezen
+    'c.symptoms.o1': "Dizes em poucas palavras o que tens e desde quando.", // nieuw, nalezen
+    'c.symptoms.o2': "Desligas e vais logo para o hospital.", // nieuw, nalezen
+    'c.symptoms.o3': "Dizes que ela não tem nada com isso.", // nieuw, nalezen
+    'c.symptoms.w': "Com uma resposta curta, ela pode ajudar-te melhor e ver quando tens de ir.", // nieuw, nalezen
+    'l.gpvisit': "No consultório", // nieuw, nalezen
+    'w.doktersassistente': "a assistente do médico", // nieuw, nalezen
+    'w.verwijzing': "a carta para o especialista (do teu médico para o hospital)", // nieuw, nalezen
+    'w.specialist': "o especialista (um médico do hospital para um tipo de problema)", // nieuw, nalezen
+    'w.bloedprikken': "tirar sangue (para uma análise)", // nieuw, nalezen
+    'w.bijsluiter': "o folheto (o papel na caixa do medicamento)", // nieuw, nalezen
+    'w.onderzoek': "o exame (o médico vê o que tens)", // nieuw, nalezen
+    's.gpvisit.1': "Preciso de uma carta para o especialista?", // nieuw, nalezen
+    's.gpvisit.2': "Quantas vezes tenho de tomar este medicamento?", // nieuw, nalezen
+    's.gpvisit.3': "Pode explicar mais uma vez?", // nieuw, nalezen
+    'c.gpvisit.q': "Toma medicamentos?", // nieuw, nalezen
+    'c.gpvisit.a': "Sim, um comprimido todas as manhãs.", // nieuw, nalezen
+    'c.gpvisit': "Primeiro o teu médico, depois o hospital", // nieuw, nalezen
+    'c.gpvisit.b': "Para um especialista no hospital precisas normalmente de uma carta do teu médico de família. A consulta no médico de família não conta para a tua franquia (eigen risico). Uma análise ao sangue, medicamentos ou o hospital podem custar-te dinheiro, até a franquia acabar. Por isso, pergunta antes. É urgente? Então não precisas de carta.", // nieuw, nalezen
+    'c.gpvisit.p': "Isto conta para a minha franquia?", // nieuw, nalezen
+    'c.gpvisit.s': "Dói-te o joelho há semanas e queres ir a um especialista. O que fazes?", // nieuw, nalezen
+    'c.gpvisit.o1': "Marcas primeiro uma consulta com o teu médico.", // nieuw, nalezen
+    'c.gpvisit.o2': "Vais às urgências durante a noite.", // nieuw, nalezen
+    'c.gpvisit.o3': "Ligas para o 112 e pedes um especialista.", // nieuw, nalezen
+    'c.gpvisit.w': "Muitas vezes o médico de família já te pode ajudar, e se não, dá-te uma carta.", // nieuw, nalezen
+    'l.pregnancy': "Ter um bebé", // nieuw, nalezen
+    'w.zwangerschap': "a gravidez", // nieuw, nalezen
+    'w.verloskundige': "a parteira (ajuda-te na gravidez e no parto)", // nieuw, nalezen
+    'w.echo': "a ecografia (uma imagem do bebé na barriga)", // nieuw, nalezen
+    'w.bevallen': "dar à luz", // nieuw, nalezen
+    'w.kraamzorg': "a ajuda em casa depois do parto (nos primeiros dias)", // nieuw, nalezen
+    'w.consultatiebureau': "o centro de saúde infantil (veem como o teu bebé cresce)", // nieuw, nalezen
+    's.pregnancy.1': "A minha mulher está grávida.", // nieuw, nalezen
+    's.pregnancy.2': "Quando é a próxima ecografia?", // nieuw, nalezen
+    's.pregnancy.3': "Como trato da ajuda depois do parto?", // nieuw, nalezen
+    'c.pregnancy.q': "Quando nasce o bebé?", // nieuw, nalezen
+    'c.pregnancy.a': "Em setembro. É o nosso primeiro.", // nieuw, nalezen
+    'c.pregnancy': "Vem aí um bebé? Liga cedo à parteira", // nieuw, nalezen
+    'c.pregnancy.b': "Nos Países Baixos, numa gravidez normal vais a uma parteira (verloskundige). Podes ligar-lhe diretamente, não precisas de carta do médico. Nos primeiros dias depois do parto, vem alguém ajudar em tua casa (kraamzorg). Trata disso cedo, porque pode estar cheio. Depois vais com o bebé ao consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.p': "Queria uma consulta com a parteira.", // nieuw, nalezen
+    'c.pregnancy.s': "Tu ou a tua companheira espera um bebé. O que fazes primeiro?", // nieuw, nalezen
+    'c.pregnancy.o1': "Ligas a uma parteira e marcas uma consulta.", // nieuw, nalezen
+    'c.pregnancy.o2': "Esperas até o bebé estar quase a nascer.", // nieuw, nalezen
+    'c.pregnancy.o3': "Vais logo ao consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.w': "A parteira vê cedo se está tudo bem, e diz-te o que tens de tratar.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "Encontrar e manter uma casa", // nieuw, nalezen
+    'l.homesearch': "Procurar casa", // nieuw, nalezen
+    'w.appartement': "o apartamento", // nieuw, nalezen
+    'w.woningcorporatie': "a associação de habitação (arrenda casas a bom preço)", // nieuw, nalezen
+    'w.socialehuur': "a habitação social (casas com uma renda mais baixa)", // nieuw, nalezen
+    'w.wachtlijst': "a lista de espera", // nieuw, nalezen
+    'w.makelaar': "o agente imobiliário (vende ou arrenda casas)", // nieuw, nalezen
+    'w.bezichtiging': "a visita (vais ver a casa)", // nieuw, nalezen
+    's.homesearch.1': "Procuro um apartamento com duas divisões.", // nieuw, nalezen
+    's.homesearch.2': "A lista de espera é muito longa?", // nieuw, nalezen
+    's.homesearch.3': "Quando é a visita?", // nieuw, nalezen
+    'c.homesearch.q': "Já está na lista de espera?", // nieuw, nalezen
+    'c.homesearch.a': "Sim, desde o ano passado.", // nieuw, nalezen
+    'c.homesearch': "Inscreve-te hoje, nunca pagues antes da visita", // nieuw, nalezen
+    'c.homesearch.b': "Para uma habitação social espera-se muitas vezes anos. Por isso, inscreve-te o mais cedo possível, mesmo que ainda não queiras mudar de casa. Cada região tem o seu site. Cuidado com casas nas redes sociais: nunca pagues antes de veres a casa e teres um contrato. Quem pede dinheiro primeiro é muitas vezes um burlão.", // nieuw, nalezen
+    'c.homesearch.p': "Quero inscrever-me para procurar casa.", // nieuw, nalezen
+    'c.homesearch.s': "Na internet vês um apartamento barato. Tens de pagar a caução hoje, antes da visita. O que fazes?", // nieuw, nalezen
+    'c.homesearch.o1': "Não pagas nada, e pedes para o ver primeiro.", // nieuw, nalezen
+    'c.homesearch.o2': "Pagas depressa, porque senão outra pessoa fica com ele.", // nieuw, nalezen
+    'c.homesearch.o3': "Pagas metade agora e o resto depois da visita.", // nieuw, nalezen
+    'c.homesearch.w': "Um senhorio verdadeiro mostra-te primeiro a casa. Se pagares antes, muitas vezes ficas sem o dinheiro.", // nieuw, nalezen
+    'l.rentproblem': "Um problema na tua casa", // nieuw, nalezen
+    'w.verhuurder': "o senhorio (a pessoa ou empresa que te arrenda a casa)", // nieuw, nalezen
+    'w.huurverhoging': "o aumento da renda", // nieuw, nalezen
+    'w.huurcommissie': "a comissão de rendas (decide quando tu e o senhorio não concordam)", // nieuw, nalezen
+    'w.servicekosten': "as despesas de serviço (dinheiro além da renda, por exemplo para limpar as escadas)", // nieuw, nalezen
+    'w.onderhoud': "a manutenção (manter algo em bom estado)", // nieuw, nalezen
+    'w.buren': "os vizinhos", // nieuw, nalezen
+    's.rentproblem.1': "O aquecimento não funciona.", // nieuw, nalezen
+    's.rentproblem.2': "Quando vem arranjar?", // nieuw, nalezen
+    's.rentproblem.3': "Não percebo o aumento da renda.", // nieuw, nalezen
+    'c.rentproblem.q': "Qual é o problema da casa?", // nieuw, nalezen
+    'c.rentproblem.a': "Há bolor no quarto. Tenho fotografias.", // nieuw, nalezen
+    'c.rentproblem': "Alguma coisa avariada? Avisa o senhorio por escrito", // nieuw, nalezen
+    'c.rentproblem.b': "Há bolor, uma fuga de água, ou o aquecimento está avariado? Avisa o senhorio por e-mail ou carta, com fotografias e a data. Guarda uma cópia. Pede a reparação no prazo de seis semanas, ou mais depressa se for urgente. Não acontece nada? Com muitas casas podes ir à Huurcommissie. Não deixes simplesmente de pagar a renda, porque podes perder a casa. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.rentproblem.p': "Mando-lhe hoje um e-mail com fotografias.", // nieuw, nalezen
+    'c.rentproblem.s': "O aquecimento está avariado há uma semana. Ligaste, mas nada acontece. O que fazes?", // nieuw, nalezen
+    'c.rentproblem.o1': "Mandas um e-mail com a data e guardas uma cópia.", // nieuw, nalezen
+    'c.rentproblem.o2': "Não pagas mais renda até a casa estar quente.", // nieuw, nalezen
+    'c.rentproblem.o3': "Esperas pela primavera, porque vai ficar quente.", // nieuw, nalezen
+    'c.rentproblem.w': "Por escrito podes provar quando avisaste. Precisas disso se mais tarde pedires ajuda.", // nieuw, nalezen
+    'l.energybill': "A conta da energia", // nieuw, nalezen
+    'w.energierekening': "a conta da energia (da luz e do gás)", // nieuw, nalezen
+    'w.gas': "o gás (para cozinhar e aquecer)", // nieuw, nalezen
+    'w.energiecontract': "o contrato de energia", // nieuw, nalezen
+    'w.termijnbedrag': "o valor mensal (o que pagas adiantado todos os meses)", // nieuw, nalezen
+    'w.verbruik': "o consumo (quanto gastas)", // nieuw, nalezen
+    'w.zuinig': "poupado (usas só o que precisas)", // nieuw, nalezen
+    's.energybill.1': "Apaga a luz, assim poupamos.", // nieuw, nalezen
+    's.energybill.2': "O meu valor mensal é alto demais.", // nieuw, nalezen
+    's.energybill.3': "Quanto gás gastamos?", // nieuw, nalezen
+    'c.energybill.q': "Porque é que a tua conta é tão alta?", // nieuw, nalezen
+    'c.energybill.a': "Foi um inverno frio.", // nieuw, nalezen
+    'c.energybill': "Uma conta que não consegues pagar? Liga logo", // nieuw, nalezen
+    'c.energybill.b': "Pelo gás e pela luz pagas um valor fixo todos os meses. Uma vez por ano vês o que gastaste mesmo. Então recebes dinheiro de volta, ou tens de pagar mais. É demasiado de uma vez? Liga logo à tua empresa de energia e pergunta se podes pagar em prestações. A câmara municipal também te pode ajudar de graça.", // nieuw, nalezen
+    'c.energybill.p': "Posso pagar em prestações?", // nieuw, nalezen
+    'c.energybill.s': "Tens de pagar mais 400 euros de energia. Não tens esse dinheiro. O que fazes?", // nieuw, nalezen
+    'c.energybill.o1': "Ligas logo e pedes para pagar em prestações.", // nieuw, nalezen
+    'c.energybill.o2': "Arrumas a carta e não abres a próxima.", // nieuw, nalezen
+    'c.energybill.o3': "Pedes dinheiro emprestado a alguém na internet.", // nieuw, nalezen
+    'c.energybill.w': "As empresas aceitam muitas vezes prestações. Se esperares, há mais custos.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD e apoios", // nieuw, nalezen
+    'l.digidlogin': "O teu DigiD", // nieuw, nalezen
+    'w.digid': "o DigiD (o teu acesso aos serviços do Estado)", // nieuw, nalezen
+    'w.activeren': "ativar (fazer com que funcione)", // nieuw, nalezen
+    'w.activeringscode': "o código de ativação (vem numa carta)", // nieuw, nalezen
+    'w.machtigen': "autorizar (deixar alguém tratar de uma coisa por ti)", // nieuw, nalezen
+    'w.loket': "o balcão (onde te atendem num serviço)", // nieuw, nalezen
+    'w.berichtenbox': "a caixa de mensagens (onde lês o correio digital do Estado)", // nieuw, nalezen
+    's.digidlogin.1': "Quero pedir o DigiD.", // nieuw, nalezen
+    's.digidlogin.2': "O código de ativação ainda não chegou.", // nieuw, nalezen
+    's.digidlogin.3': "A que balcão tenho de ir?", // nieuw, nalezen
+    'c.digidlogin.q': "Posso usar o teu DigiD por um momento?", // nieuw, nalezen
+    'c.digidlogin.a': "Não, é só meu.", // nieuw, nalezen
+    'c.digidlogin': "Precisas de ajuda? Autoriza alguém, não partilhes o DigiD", // nieuw, nalezen
+    'c.digidlogin.b': "Com o DigiD entras nos sites do Estado, das Finanças e do teu seguro de saúde. Quem tem o teu DigiD pode mudar os teus apoios e ver os teus dados. Por isso, não o dês a ninguém, nem à família. Queres que alguém te ajude? Podes autorizar essa pessoa (machtigen): assim ela usa o seu próprio DigiD. Muitas bibliotecas também ajudam de graça.", // nieuw, nalezen
+    'c.digidlogin.p': "Não dou o meu DigiD a ninguém.", // nieuw, nalezen
+    'c.digidlogin.s': "Um amigo quer preencher um formulário por ti e pede a palavra-passe do teu DigiD. O que fazes?", // nieuw, nalezen
+    'c.digidlogin.o1': "Entras tu e fazem isso juntos.", // nieuw, nalezen
+    'c.digidlogin.o2': "Mandas a palavra-passe numa mensagem.", // nieuw, nalezen
+    'c.digidlogin.o3': "Escreves num papel para mais tarde.", // nieuw, nalezen
+    'c.digidlogin.w': "Assim continuas a controlar os teus dados, e tens ajuda na mesma.", // nieuw, nalezen
+    'l.childmoney': "Abono de família e apoios", // nieuw, nalezen
+    'w.kinderbijslag': "o abono de família (dinheiro para os pais, da SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "o apoio para a creche (ajuda a pagar os custos)", // nieuw, nalezen
+    'w.kwartaal': "o trimestre (três meses)", // nieuw, nalezen
+    'w.schatten': "calcular mais ou menos, estimar", // nieuw, nalezen
+    'w.stopzetten': "parar, cancelar (um apoio ou uma assinatura)", // nieuw, nalezen
+    'w.ouders': "os pais", // nieuw, nalezen
+    's.childmoney.1': "Tenho direito a um apoio?", // nieuw, nalezen
+    's.childmoney.2': "Quero pedir o abono de família.", // nieuw, nalezen
+    's.childmoney.3': "O meu rendimento aumentou.", // nieuw, nalezen
+    'c.childmoney.q': "Quanto ganha este ano?", // nieuw, nalezen
+    'c.childmoney.a': "Não sei ao certo. Calculo mais ou menos.", // nieuw, nalezen
+    'c.childmoney': "Mais rendimento? Comunica, ou depois tens de devolver", // nieuw, nalezen
+    'c.childmoney.b': "Um apoio (toeslag) ajuda com custos como a renda, o seguro de saúde ou a creche. Quanto recebes depende do teu rendimento e de quem mora contigo. Vais ganhar mais, ou alguém vai morar contigo? Comunica isso em quatro semanas, senão talvez tenhas de devolver muito dinheiro mais tarde. O abono de família é outra coisa: pedes à SVB, e não depende do teu rendimento. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.childmoney.p': "Quero comunicar o meu novo rendimento.", // nieuw, nalezen
+    'c.childmoney.s': "Vais trabalhar mais horas. Recebes o subsídio de renda. O que fazes?", // nieuw, nalezen
+    'c.childmoney.o1': "Comunicas logo o teu novo rendimento.", // nieuw, nalezen
+    'c.childmoney.o2': "Esperas por uma carta das Finanças.", // nieuw, nalezen
+    'c.childmoney.o3': "Comunicas isso no fim do ano.", // nieuw, nalezen
+    'c.childmoney.w': "Assim o valor volta a estar certo, e não recebes depois uma conta alta.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "Segurança em casa", // nieuw, nalezen
+    'l.homesafe': "Quando a casa não é segura", // nieuw, nalezen
+    'w.ruzie': "a discussão", // nieuw, nalezen
+    'w.slaan': "bater", // nieuw, nalezen
+    'w.verbieden': "proibir (dizer que algo não é permitido)", // nieuw, nalezen
+    'w.opsluiten': "fechar alguém à chave", // nieuw, nalezen
+    'w.huilen': "chorar", // nieuw, nalezen
+    'w.huiselijkgeweld': "a violência doméstica (violência do companheiro ou da família)", // nieuw, nalezen
+    's.homesafe.1': "Tenho medo de ir para casa.", // nieuw, nalezen
+    's.homesafe.2': "A culpa não é minha.", // nieuw, nalezen
+    's.homesafe.3': "Posso falar com alguém?", // nieuw, nalezen
+    'c.homesafe.q': "Está tudo bem em casa?", // nieuw, nalezen
+    'c.homesafe.a': "Não, não está bem. Gostava de falar.", // nieuw, nalezen
+    'c.homesafe': "Sem segurança em casa? A Veilig Thuis ouve, dia e noite", // nieuw, nalezen
+    'c.homesafe.b': "Bater, ameaçar, fechar alguém à chave ou tirar-lhe o dinheiro nunca é permitido, nem ao companheiro nem à família. A culpa não é tua. Podes ligar de graça para a Veilig Thuis, dia e noite: 0800-2000. Não tens de dizer o teu nome. Há perigo agora? Liga para o 112.", // nieuw, nalezen
+    'c.homesafe.p': "Preciso de ajuda. Não estou em segurança.", // nieuw, nalezen
+    'c.homesafe.s': "Uma amiga conta que o companheiro lhe bate. O que fazes?", // nieuw, nalezen
+    'c.homesafe.o1': "Ouves, e falas-lhe da Veilig Thuis.", // nieuw, nalezen
+    'c.homesafe.o2': "Dizes que é um assunto privado.", // nieuw, nalezen
+    'c.homesafe.o3': "Vais ter com o companheiro dela e zangas-te.", // nieuw, nalezen
+    'c.homesafe.w': "É ela que decide o que faz. Tu ajudas ao ouvir e ao saber onde há ajuda. Tu também podes ligar para pedir conselho.", // nieuw, nalezen
+    'l.safehelp': "Pedir ajuda", // nieuw, nalezen
+    'w.wijkteam': "a equipa do bairro (ajuda de graça com problemas em casa)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "o assistente social, a assistente social", // nieuw, nalezen
+    'w.opvang': "o abrigo (um lugar seguro durante algum tempo)", // nieuw, nalezen
+    'w.scheiding': "o divórcio, a separação", // nieuw, nalezen
+    'w.aangiftedoen': "apresentar queixa (na polícia)", // nieuw, nalezen
+    'w.steunen': "apoiar", // nieuw, nalezen
+    's.safehelp.1': "Esta conversa é secreta?", // nieuw, nalezen
+    's.safehelp.2': "Quero apresentar queixa.", // nieuw, nalezen
+    's.safehelp.3': "Onde posso dormir esta noite?", // nieuw, nalezen
+    'c.safehelp.q': "Quer que alguém vá consigo?", // nieuw, nalezen
+    'c.safehelp.a': "Sim, por favor. Prefiro ir com alguém.", // nieuw, nalezen
+    'c.safehelp': "Medo pela autorização de residência? Pede primeiro conselho", // nieuw, nalezen
+    'c.safehelp.b': "Algumas pessoas ficam com um companheiro violento porque a autorização de residência depende dele. Para vítimas de violência doméstica há regras especiais: às vezes podes ter uma autorização própria. Por isso, não deixes que te assustem com isso. Pergunta à Veilig Thuis ou a um advogado o que vale para ti. Um abrigo pode dar-te um lugar seguro para dormir, também com os teus filhos. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.", // nieuw, nalezen
+    'c.safehelp.p': "Posso falar com um advogado?", // nieuw, nalezen
+    'c.safehelp.s': "Alguém em casa diz: «Se saíres, mandam-te embora do país.» O que fazes?", // nieuw, nalezen
+    'c.safehelp.o1': "Perguntas à Veilig Thuis ou a um advogado se é verdade.", // nieuw, nalezen
+    'c.safehelp.o2': "Acreditas e não falas mais disso.", // nieuw, nalezen
+    'c.safehelp.o3': "Entregas o teu passaporte, para haver calma.", // nieuw, nalezen
+    'c.safehelp.w': "Uma ameaça não é o mesmo que a lei. Quem conhece as regras pode dizer-te o que podes fazer.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "Numa emergência", // nieuw, nalezen
+    'l.nlalert': "Um aviso no teu telemóvel", // nieuw, nalezen
+    'w.nlalert': "o NL-Alert (um aviso do governo no teu telemóvel)", // nieuw, nalezen
+    'w.binnenblijven': "ficar dentro de casa", // nieuw, nalezen
+    'w.nieuws': "as notícias", // nieuw, nalezen
+    'w.evacueren': "evacuar (sair de uma zona perigosa)", // nieuw, nalezen
+    'w.ramp': "a catástrofe", // nieuw, nalezen
+    'w.overstroming': "a inundação", // nieuw, nalezen
+    's.nlalert.1': "Fique dentro de casa e feche as janelas.", // nieuw, nalezen
+    's.nlalert.2': "O que diz a mensagem?", // nieuw, nalezen
+    's.nlalert.3': "Avisa também os vizinhos.", // nieuw, nalezen
+    'c.nlalert.q': "O meu telemóvel faz muito barulho. O que é isso?", // nieuw, nalezen
+    'c.nlalert.a': "É um NL-Alert. Lê a mensagem.", // nieuw, nalezen
+    'c.nlalert': "Um NL-Alert diz o que se passa e o que tens de fazer", // nieuw, nalezen
+    'c.nlalert.b': "Há perigo perto de ti, por exemplo fumo de um grande incêndio? Então o teu telemóvel faz um som forte e mostra uma mensagem: um NL-Alert. Diz o que se passa e o que tens de fazer. Faz isso logo, e ajuda quem não consegue ler. Às vezes é um teste: então a mensagem diz que não tens de fazer nada.", // nieuw, nalezen
+    'c.nlalert.p': "O que temos de fazer agora?", // nieuw, nalezen
+    'c.nlalert.s': "Recebes um NL-Alert, mas não percebes o neerlandês. O que fazes?", // nieuw, nalezen
+    'c.nlalert.o1': "Perguntas logo a alguém, ou traduzes a mensagem.", // nieuw, nalezen
+    'c.nlalert.o2': "Fechas a mensagem, porque de certeza é publicidade.", // nieuw, nalezen
+    'c.nlalert.o3': "Ligas para o 112 para perguntar o que diz.", // nieuw, nalezen
+    'c.nlalert.w': "A mensagem pode ser importante para a tua segurança. O 112 é só para quando alguém precisa logo de ajuda.", // nieuw, nalezen
+    'l.emergencykit': "Preparar três dias", // nieuw, nalezen
+    'w.noodpakket': "o kit de emergência (coisas para quando não há luz nem água)", // nieuw, nalezen
+    'w.stroomuitval': "a falha de energia", // nieuw, nalezen
+    'w.radio': "o rádio", // nieuw, nalezen
+    'w.deken': "o cobertor", // nieuw, nalezen
+    'w.houdbaar': "que dura muito tempo (não se estraga depressa)", // nieuw, nalezen
+    'w.powerbank': "a bateria externa (carrega o telemóvel sem tomada)", // nieuw, nalezen
+    's.emergencykit.1': "Faltou a luz.", // nieuw, nalezen
+    's.emergencykit.2': "Tens uma lanterna?", // nieuw, nalezen
+    's.emergencykit.3': "Temos água para três dias.", // nieuw, nalezen
+    'c.emergencykit.q': "Tens em casa um kit de emergência?", // nieuw, nalezen
+    'c.emergencykit.a': "Sim, com água, comida e um rádio.", // nieuw, nalezen
+    'c.emergencykit': "Água e comida para três dias", // nieuw, nalezen
+    'c.emergencykit.b': "O governo pede a todos que se preparem para três dias sem luz ou água. Junta em casa: água (três litros por pessoa por dia), comida que dure, uma lanterna, um rádio com pilhas, cobertores quentes e algum dinheiro vivo. Não tens de comprar tudo de uma vez. Combina também com a família onde se encontram.", // nieuw, nalezen
+    'c.emergencykit.p': "Temos água suficiente em casa?", // nieuw, nalezen
+    'c.emergencykit.s': "Queres fazer um kit de emergência, mas tens pouco dinheiro. O que fazes?", // nieuw, nalezen
+    'c.emergencykit.o1': "Começas com água e compras uma coisa por semana.", // nieuw, nalezen
+    'c.emergencykit.o2': "Pedes dinheiro emprestado e compras tudo esta semana.", // nieuw, nalezen
+    'c.emergencykit.o3': "Não fazes nada, porque aqui isso nunca acontece.", // nieuw, nalezen
+    'c.emergencykit.w': "Muitas vezes já tens muita coisa em casa. Cada pequeno passo ajuda.", // nieuw, nalezen
   },
 };
 

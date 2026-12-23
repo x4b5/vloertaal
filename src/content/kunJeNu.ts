@@ -381,6 +381,47 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan een afspraak bij de gemeente verzetten.', 'A2', 'spreken', 'I can move an appointment at the town hall.'],
     ['Ik kan vertellen in welke branche ik werk zoek.', 'A2', 'gesprekken', 'I can say in which sector I am looking for work.'],
   ]),
+  // Jezelf en je familie (23 December 2026).
+  onderwerp('u.family', 'Jezelf en je familie', [
+    ['Ik kan mijn land en mijn woonplaats noemen.', 'A1', 'spreken', 'I can say where I come from and where I live.'],
+    ['Ik kan iets vertellen over mijn familie.', 'A1', 'gesprekken', 'I can say something about my family.'],
+  ]),
+  // Boodschappen en kleren (23 December 2026).
+  onderwerp('u.groceries', 'Boodschappen en kleren', [
+    ['Ik kan in de winkel vragen waar iets ligt.', 'A1', 'spreken', 'I can ask in a shop where something is.'],
+    ['Ik kan vragen om een andere maat.', 'A1', 'gesprekken', 'I can ask for another size.'],
+  ]),
+  // Tijd, maanden en getallen (23 December 2026).
+  onderwerp('u.clock', 'Tijd, maanden en getallen', [
+    ['Ik kan zeggen hoe laat het is.', 'A1', 'spreken', 'I can say what time it is.'],
+    ['Ik kan een datum met dag en maand verstaan.', 'A1', 'luisteren', 'I can understand a date with the day and the month.'],
+    ['Ik kan getallen tot duizend verstaan.', 'A1', 'luisteren', 'I can understand numbers up to a thousand.'],
+  ]),
+  // Bij de dokter (23 December 2026).
+  onderwerp('u.doctor', 'Bij de dokter', [
+    ['Ik kan bij de dokter zeggen wat mijn klacht is.', 'A2', 'spreken', 'I can tell the doctor what is wrong.'],
+    ['Ik kan een afspraak met de huisarts maken.', 'A2', 'gesprekken', 'I can make an appointment with the GP.'],
+  ]),
+  // Een huis zoeken en houden (23 December 2026).
+  onderwerp('u.findhome', 'Een huis zoeken en houden', [
+    ['Ik kan zeggen wat er kapot is in mijn woning.', 'A2', 'spreken', 'I can say what is broken in my home.'],
+    ['Ik kan vragen of ik in delen mag betalen.', 'A2', 'gesprekken', 'I can ask if I can pay in parts.'],
+  ]),
+  // DigiD en toeslagen (23 December 2026).
+  onderwerp('u.digid', 'DigiD en toeslagen', [
+    ['Ik kan vertellen dat mijn inkomen is veranderd.', 'A2', 'spreken', 'I can say that my income has changed.'],
+    ['Ik kan zeggen dat ik mijn code niet deel.', 'A2', 'gesprekken', 'I can say that I do not share my code.'],
+  ]),
+  // Veilig thuis (23 December 2026).
+  onderwerp('u.safehome', 'Veilig thuis', [
+    ['Ik kan zeggen dat ik hulp nodig heb.', 'A1', 'spreken', 'I can say that I need help.'],
+    ['Ik kan vragen of een gesprek geheim is.', 'A2', 'gesprekken', 'I can ask if a talk is secret.'],
+  ]),
+  // Noodsituaties (23 December 2026).
+  onderwerp('u.alert', 'Noodsituaties', [
+    ['Ik kan vragen wat er in een waarschuwing staat.', 'A2', 'spreken', 'I can ask what a warning says.'],
+    ['Ik kan zeggen wat er in een noodpakket zit.', 'A2', 'gesprekken', 'I can say what is in an emergency kit.'],
+  ]),
   // Op de vrachtwagen (19 December 2026, the fourth own unit of Logistiek): two lines.
   onderwerp('u.truck', 'Op de vrachtwagen', [
     ['Ik kan zeggen dat mijn rijtijd op is.', 'A1', 'spreken', 'I can say that my driving time is up.'],

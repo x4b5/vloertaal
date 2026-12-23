@@ -464,6 +464,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "ትምህርቲ ከመይ ከም ዝኸይድ ተሓቲቱ፡ ጽቡቕ ዝኸይድ ነገር፡ ከቢድ ዝኾነ ነገር ድማ።", // nieuw, nalezen
     'c.towork.a.why': "ኣብ ኣየናይ ዓውዲ ተሓቲቱ፡ ቴክኒካዊ ስራሕ፡ ቅድሚ ሕጂ ዝነበረ ሞያ ድማ።", // nieuw, nalezen
     'c.passon.a.why': "ዝተቐየረ ነገር ከም ዘሎ ተሓቲቱ፡ እወ፡ ሕጂ ስራሕ ኣሎ፡ ክንደይ ሰዓት ድማ።", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "ሕቶ ብዛዕባ መበቆል፡ እታ ሃገርን ሕጂ ዝንበረሉ ቦታን።", // nieuw, nalezen
+    'c.myfamily.a.why': "ሕቶ ብዛዕባ ኣሕዋት፡ እወ፡ ክንደይ ምዃኖም ድማ።", // nieuw, nalezen
+    'c.together.a.why': "ሕቶ ብዛዕባ ቀዳመ ሰንበት፡ ናብ መን ምብጻሕ፡ ሓድሽ ወረ ድማ።", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "ሕቶ ብዛዕባ ምግቢ፡ መልሲ፡ ድሕሪኡ ተመሳሳሊ ሕቶ።", // nieuw, nalezen
+    'c.supermarket.a.why': "ሕቶ ብዛዕባ ቅብሊት፡ እወ፡ ፌስታል እውን ምሕታት።", // nieuw, nalezen
+    'c.clothes.a.why': "ሕቶ ብዛዕባ ሓገዝ፡ እወ፡ እንታይ ከም ዝድለ ድማ።", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "ሕቶ ብዛዕባ መጀመርታ ሰዓት፡ እቲ ሰዓትን ብኸመይ ምምጻእን።", // nieuw, nalezen
+    'c.months1.a.why': "ሕቶ ብዛዕባ ዕለተ ልደት፡ እቲ ወርሒ፡ ድሕሪኡ ተመሳሳሊ ሕቶ።", // nieuw, nalezen
+    'c.months2.a.why': "ሕቶ ብዛዕባ ዕረፍቲ፡ እቲ ወርሒን ክንደይ ግዜን።", // nieuw, nalezen
+    'c.bignumbers.a.why': "ሕቶ ብዛዕባ ብዝሒ፡ እቲ ቁጽሪ፡ ከም እተረጋገጸ ድማ።", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "ሕቶ ካብ መዓስ፡ ክንደይ መዓልቲ፡ ይገድድ ከም ዘሎ ድማ።", // nieuw, nalezen
+    'c.gpvisit.a.why': "ሕቶ ብዛዕባ መድሃኒት፡ እወ፡ ክንደይን መዓስን።", // nieuw, nalezen
+    'c.pregnancy.a.why': "ሕቶ እቲ ህጻን መዓስ ከም ዝውለድ፡ እቲ ወርሒ፡ ቀዳማይ ምዃኑ ድማ።", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "ሕቶ ብዛዕባ እቲ ዝርዝር፡ እወ፡ ካብ መዓስ ድማ።", // nieuw, nalezen
+    'c.rentproblem.a.why': "ሕቶ ብዛዕባ እቲ ጸገም፡ እንታይ ከም ዝርአን ኣበይን፡ ምስ ስእልታት።", // nieuw, nalezen
+    'c.energybill.a.why': "ሕቶ ስለምንታይ እቲ ሕሳብ ብዙሕ ከም ዝኾነ፡ ምኽንያቱ ምንጋር።", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "ሕቶ ብዛዕባ DigiD፡ ኣይፋል፡ ምኽንያቱ ናይ ገዛእ ርእሲ ጥራይ እዩ።", // nieuw, nalezen
+    'c.childmoney.a.why': "ሕቶ ብዛዕባ እቶት፡ ብልክዕ ስለ ዘይፍለጥ ይግመት።", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "ሕቶ ብዛዕባ ኩነታት ገዛ፡ ጽቡቕ ኣይኮነን፡ ምዝራብ ድማ ይድለ።", // nieuw, nalezen
+    'c.safehelp.a.why': "ሕቶ ሓደ ሰብ ክኸይድ፡ እወ፡ ብዘይ ሰብ ምኻድ ኣይድለን።", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "ሕቶ እቲ ድምጺ እንታይ ምዃኑ፡ መጠንቀቕታ፡ ሕጂ እንታይ ከም ዝግበር ድማ።", // nieuw, nalezen
+    'c.emergencykit.a.why': "ሕቶ ብዛዕባ ናይ ህጹጽ ግዜ ኣቕሑ፡ እወ፡ እንታይ ከም ዘለዎ ድማ።", // nieuw, nalezen
   },
 };
 

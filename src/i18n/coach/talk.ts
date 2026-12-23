@@ -470,4 +470,34 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.langroute.a.why': 'Gevraagd hoe het op school gaat: wat goed gaat, en wat moeilijk is.',
   'c.towork.a.why': 'Gevraagd in welke branche: de techniek, en je vroegere beroep.',
   'c.passon.a.why': 'Gevraagd of er iets veranderd is: ja, je werkt nu, en hoeveel uur.',
+  // "Jezelf en je familie" (u.family, 23 December 2026).
+  'c.aboutme.a.why': 'Gevraagd waar je vandaan komt: je land, en waar je nu woont.',
+  'c.myfamily.a.why': 'Gevraagd naar broers of zussen: ja, en hoeveel.',
+  'c.together.a.why': 'Gevraagd naar je weekend: bij wie je op bezoek gaat, en het nieuws.',
+  // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+  'c.foodday.a.why': 'Gevraagd wat je eet: noem het, en vraag hetzelfde terug.',
+  'c.supermarket.a.why': 'Gevraagd of je de bon wilt: ja, en je vraagt om een tas.',
+  'c.clothes.a.why': 'Gevraagd of je hulp nodig hebt: ja, en wat je zoekt.',
+  // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+  'c.clocktime.a.why': 'Gevraagd hoe laat je begint: de tijd, en hoe je komt.',
+  'c.months1.a.why': 'Gevraagd naar je verjaardag: de maand, en je vraagt het terug.',
+  'c.months2.a.why': 'Gevraagd wanneer je vakantie is: de maand, en hoelang.',
+  'c.bignumbers.a.why': 'Gevraagd hoeveel het er zijn: het getal, en dat je het nagekeken hebt.',
+  // "Bij de dokter" (u.doctor, 23 December 2026).
+  'c.symptoms.a.why': 'Gevraagd sinds wanneer: hoeveel dagen, en dat het erger wordt.',
+  'c.gpvisit.a.why': 'Gevraagd naar medicijnen: ja, hoeveel en wanneer.',
+  'c.pregnancy.a.why': 'Gevraagd wanneer de baby komt: de maand, en dat het de eerste is.',
+  // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+  'c.homesearch.a.why': 'Gevraagd of je op de lijst staat: ja, en sinds wanneer.',
+  'c.rentproblem.a.why': 'Gevraagd wat het probleem is: wat je ziet en waar, met foto\'s.',
+  'c.energybill.a.why': 'Gevraagd waarom de rekening hoog is: je geeft de reden.',
+  // "DigiD en toeslagen" (u.digid, 23 December 2026).
+  'c.digidlogin.a.why': 'Gevraagd om je DigiD: nee, want die is alleen van jou.',
+  'c.childmoney.a.why': 'Gevraagd naar je inkomen: je weet het niet precies, dus je schat het.',
+  // "Veilig thuis" (u.safehome, 23 December 2026).
+  'c.homesafe.a.why': 'Gevraagd hoe het thuis gaat: niet goed, en je wilt praten.',
+  'c.safehelp.a.why': 'Gevraagd of er iemand mee moet: ja, je wilt niet alleen gaan.',
+  // "Noodsituaties" (u.alert, 23 December 2026).
+  'c.nlalert.a.why': 'Gevraagd wat het lawaai is: een waarschuwing, en wat je nu doet.',
+  'c.emergencykit.a.why': 'Gevraagd naar een noodpakket: ja, en wat erin zit.',
 };

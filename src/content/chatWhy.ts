@@ -417,6 +417,36 @@ const reasons: Record<string, string> = {
   'c.langroute.a': 'Asked how school is going: what goes well, and what is hard.',
   'c.towork.a': 'Asked in which sector: technical work, and the job you had before.',
   'c.passon.a': 'Asked if anything changed: yes, you work now, and how many hours.',
+  // "Jezelf en je familie" (u.family, 23 December 2026).
+  'c.aboutme.a': 'Asked where you come from: your country, and where you live now.',
+  'c.myfamily.a': 'Asked about brothers or sisters: yes, and how many.',
+  'c.together.a': 'Asked about your weekend: who you will visit, and the news.',
+  // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+  'c.foodday.a': 'Asked what you eat: name it, and ask the same back.',
+  'c.supermarket.a': 'Asked if you want the receipt: yes, and you ask for a bag.',
+  'c.clothes.a': 'Asked if you need help: yes, and what you are looking for.',
+  // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+  'c.clocktime.a': 'Asked what time you start: the time, and how you come.',
+  'c.months1.a': 'Asked about your birthday: the month, and you ask it back.',
+  'c.months2.a': 'Asked when your holiday is: the month, and how long.',
+  'c.bignumbers.a': 'Asked how many: the number, and that you checked it.',
+  // "Bij de dokter" (u.doctor, 23 December 2026).
+  'c.symptoms.a': 'Asked since when: how many days, and that it is getting worse.',
+  'c.gpvisit.a': 'Asked about medicines: yes, how many and when.',
+  'c.pregnancy.a': 'Asked when the baby is due: the month, and that it is the first.',
+  // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+  'c.homesearch.a': 'Asked if you are on the list: yes, and since when.',
+  'c.rentproblem.a': 'Asked what the problem is: what you see and where, with photos.',
+  'c.energybill.a': 'Asked why the bill is high: you give the reason.',
+  // "DigiD en toeslagen" (u.digid, 23 December 2026).
+  'c.digidlogin.a': 'Asked for your DigiD: no, because it is only yours.',
+  'c.childmoney.a': 'Asked about your income: you do not know exactly, so you estimate.',
+  // "Veilig thuis" (u.safehome, 23 December 2026).
+  'c.homesafe.a': 'Asked how things are at home: not good, and you want to talk.',
+  'c.safehelp.a': 'Asked if someone should come along: yes, you do not want to go alone.',
+  // "Noodsituaties" (u.alert, 23 December 2026).
+  'c.nlalert.a': 'Asked what the noise is: a warning, and what to do now.',
+  'c.emergencykit.a': 'Asked about an emergency kit: yes, and what is in it.',
 };
 
 /** Why the right reply of a chat fits, with its translation id; undefined when there is none. */

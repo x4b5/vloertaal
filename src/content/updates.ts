@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Nieuw: acht onderwerpen over het dagelijks leven, met 22 korte lessen en 132 woorden. Jezelf en je familie, boodschappen en kleren, de klok en grote getallen, de dokter en een baby, een huis zoeken, DigiD en toeslagen, veilig thuis, en noodsituaties zoals een NL-Alert. In alle hulptalen.',
       'Nieuw op de site: "Nederlands leren en verbeteren", in het Nederlands, Engels en alle 14 hulptalen. Voor wie zijn Nederlands beter wil maken, ook zonder werk. Met tips en antwoorden op veelgestelde vragen.',
       'Nieuw op de site: woordenlijsten met vertaling, in elke hulptaal. Over 25 onderwerpen, zoals gezondheid, geld en solliciteren, en over 8 sectoren. Zo vinden mensen Vloertaal ook als ze in hun eigen taal zoeken.',
     ],

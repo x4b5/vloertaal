@@ -244,6 +244,31 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Belediyedeki bir randevuyu değiştirebilirim.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Hangi sektörde iş aradığımı söyleyebilirim.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Nereli olduğumu ve nerede oturduğumu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.family.2': "Ailem hakkında bir şey anlatabilirim.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Mağazada bir şeyin nerede olduğunu sorabilirim.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Başka bir beden isteyebilirim.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Saatin kaç olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.clock.2': "Gün ve ay yazan bir tarihi anlayabilirim.", // nieuw, nalezen
+    'kjn.u.clock.3': "Bine kadar sayıları anlayabilirim.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Doktora neyim olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Doktordan randevu alabilirim.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Evimde neyin bozuk olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Taksitle ödeyip ödeyemeyeceğimi sorabilirim.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Gelirimin değiştiğini söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.digid.2': "Kodumu paylaşmadığımı söyleyebilirim.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Yardıma ihtiyacım olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Bir görüşmenin gizli olup olmadığını sorabilirim.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Bir uyarıda ne yazdığını sorabilirim.", // nieuw, nalezen
+    'kjn.u.alert.2': "Acil durum çantasında ne olduğunu söyleyebilirim.", // nieuw, nalezen
   },
 };
 

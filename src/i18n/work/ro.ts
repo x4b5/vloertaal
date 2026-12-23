@@ -6699,6 +6699,462 @@ const t: CultureTranslation = {
     'c.passon.o2': "Aștepți până te întreabă primăria.", // nieuw, nalezen
     'c.passon.o3': "Transmiți asta după prima ta lună de muncă.", // nieuw, nalezen
     'c.passon.w': "Atunci primăria poate calcula la timp suma corectă, iar tu nu trebuie să dai bani înapoi mai târziu.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "Tu și familia ta", // nieuw, nalezen
+    'l.aboutme': "Despre tine", // nieuw, nalezen
+    'w.wonen': "a locui", // nieuw, nalezen
+    'w.taal': "limba (pe care o vorbești)", // nieuw, nalezen
+    'w.hobby': "hobby-ul (ce îți place să faci în timpul liber)", // nieuw, nalezen
+    'w.muziek': "muzica", // nieuw, nalezen
+    'w.voetballen': "a juca fotbal", // nieuw, nalezen
+    'w.leeftijd': "vârsta (câți ani ai)", // nieuw, nalezen
+    's.aboutme.1': "Locuiesc în Utrecht.", // nieuw, nalezen
+    's.aboutme.2': "Vorbesc două limbi.", // nieuw, nalezen
+    's.aboutme.3': "Hobby-ul meu este muzica.", // nieuw, nalezen
+    'c.aboutme.q': "De unde ești?", // nieuw, nalezen
+    'c.aboutme.a': "Din Maroc. Acum locuiesc în Breda.", // nieuw, nalezen
+    'c.aboutme': "Pune și tu o întrebare", // nieuw, nalezen
+    'c.aboutme.b': "Oamenii pe care îi cunoști te întreabă des de unde ești sau ce îți place să faci. Este un mod prietenos de a începe o conversație. Dă un răspuns scurt, apoi întreabă și tu ceva. Așa vă cunoașteți.", // nieuw, nalezen
+    'c.aboutme.p': "Dar tu? Ce îți place să faci?", // nieuw, nalezen
+    'c.aboutme.s': "În pauză, cineva te întreabă ce hobby ai. Ce faci?", // nieuw, nalezen
+    'c.aboutme.o1': "Povestești ceva pe scurt și întrebi același lucru.", // nieuw, nalezen
+    'c.aboutme.o2': "Spui doar „da” și te uiți din nou la telefon.", // nieuw, nalezen
+    'c.aboutme.o3': "Spui că aceasta nu este o întrebare normală.", // nieuw, nalezen
+    'c.aboutme.w': "O întrebare înapoi arată interes. Atunci conversația merge mai departe singură.", // nieuw, nalezen
+    'l.myfamily': "Familia ta", // nieuw, nalezen
+    'w.moeder': "mama", // nieuw, nalezen
+    'w.vader': "tata", // nieuw, nalezen
+    'w.broer': "fratele", // nieuw, nalezen
+    'w.zus': "sora", // nieuw, nalezen
+    'w.zoon': "fiul", // nieuw, nalezen
+    'w.dochter': "fiica", // nieuw, nalezen
+    's.myfamily.1': "Sora mea locuiește în Polonia.", // nieuw, nalezen
+    's.myfamily.2': "Fratele meu lucrează în construcții.", // nieuw, nalezen
+    's.myfamily.3': "Fiica mea are cinci ani.", // nieuw, nalezen
+    'c.myfamily.q': "Ai frați sau surori?", // nieuw, nalezen
+    'c.myfamily.a': "Da, un frate și două surori.", // nieuw, nalezen
+    'c.myfamily': "Tu alegi ce povestești", // nieuw, nalezen
+    'c.myfamily.b': "Mulți oameni vorbesc în pauză despre familie. O întrebare despre familia ta este de obicei prietenoasă. Dar nu trebuie să povestești tot. Este ceva personal sau te doare? Atunci spune asta cu blândețe.", // nieuw, nalezen
+    'c.myfamily.p': "Prefer să nu vorbesc despre asta.", // nieuw, nalezen
+    'c.myfamily.s': "Cineva te întreabă despre familia ta. Nu vrei să vorbești despre asta. Ce faci?", // nieuw, nalezen
+    'c.myfamily.o1': "Spui prietenos că preferi să nu vorbești despre asta.", // nieuw, nalezen
+    'c.myfamily.o2': "Te superi, pentru că nu privește pe nimeni.", // nieuw, nalezen
+    'c.myfamily.o3': "Povestești tot, pentru că trebuie să răspunzi.", // nieuw, nalezen
+    'c.myfamily.w': "Tu hotărăști ce împarți cu alții. O propoziție prietenoasă ajunge, iar oamenii respectă asta.", // nieuw, nalezen
+    'l.together': "Partener, copii și prieteni", // nieuw, nalezen
+    'w.getrouwd': "căsătorit, căsătorită", // nieuw, nalezen
+    'w.gescheiden': "divorțat, divorțată", // nieuw, nalezen
+    'w.vriend': "prietenul (și: iubitul)", // nieuw, nalezen
+    'w.kinderen': "copiii", // nieuw, nalezen
+    'w.baby': "bebelușul", // nieuw, nalezen
+    'w.oma': "bunica", // nieuw, nalezen
+    's.together.1': { m: "Sunt căsătorit.", f: "Sunt căsătorită.", x: "Am soț sau soție." }, // nieuw, nalezen
+    's.together.2': "Avem trei copii.", // nieuw, nalezen
+    's.together.3': "Bunica mea locuiește cu noi.", // nieuw, nalezen
+    'c.together.q': "Ce faci în weekend?", // nieuw, nalezen
+    'c.together.a': "Merg la un prieten. Are un bebeluș.", // nieuw, nalezen
+    'c.together': "S-a născut un bebeluș: felicită și întreabă când poți veni", // nieuw, nalezen
+    'c.together.b': "Cineva are un bebeluș? Spune „gefeliciteerd” sau trimite o felicitare. În Țările de Jos nu se merge în vizită fără să anunți: întreabă mai întâi când poți veni. De multe ori primești un pesmet cu bobițe de zahăr roz, albastre sau albe. Un cadou mic este frumos, dar nu este obligatoriu.", // nieuw, nalezen
+    'c.together.p': "Felicitări! Când pot să trec pe la voi?", // nieuw, nalezen
+    'c.together.s': "Un prieten are de ieri un bebeluș. Vrei să vezi bebelușul. Ce faci?", // nieuw, nalezen
+    'c.together.o1': "Feliciți și întrebi când este un moment bun.", // nieuw, nalezen
+    'c.together.o2': "Mergi acolo diseară cu toată familia.", // nieuw, nalezen
+    'c.together.o3': "Nu spui nimic până vă vedeți din nou.", // nieuw, nalezen
+    'c.together.w': "Primele zile sunt pline și obositoare. Dacă stabiliți o oră, au cu adevărat timp pentru tine.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "Cumpărături și haine", // nieuw, nalezen
+    'l.foodday': "Mâncare de zi cu zi", // nieuw, nalezen
+    'w.brood': "pâinea", // nieuw, nalezen
+    'w.melk': "laptele", // nieuw, nalezen
+    'w.kaas': "brânza, cașcavalul", // nieuw, nalezen
+    'w.groente': "legumele", // nieuw, nalezen
+    'w.fruit': "fructele", // nieuw, nalezen
+    'w.rijst': "orezul", // nieuw, nalezen
+    's.foodday.1': "Aduc eu pâine.", // nieuw, nalezen
+    's.foodday.2': "Vrei și niște fructe?", // nieuw, nalezen
+    's.foodday.3': "Nu mai este lapte.", // nieuw, nalezen
+    'c.foodday.q': "Ce mănânci în pauză?", // nieuw, nalezen
+    'c.foodday.a': "Pâine cu cașcaval. Dar tu?", // nieuw, nalezen
+    'c.foodday': "Aici prânzul este adesea rece", // nieuw, nalezen
+    'c.foodday.b': "Mulți oameni din Țările de Jos mănâncă la prânz pâine, adesea cu cașcaval. Masa caldă este de obicei seara, pe la ora șase. Sigur că poți mânca ce vrei. Înainte de masă, oamenii își spun „eet smakelijk”.", // nieuw, nalezen
+    'c.foodday.p': "Poftă bună!", // nieuw, nalezen
+    'c.foodday.s': "Te așezi la o masă. Ceilalți tocmai încep să mănânce. Ce faci?", // nieuw, nalezen
+    'c.foodday.o1': "Spui „eet smakelijk” și apoi mănânci.", // nieuw, nalezen
+    'c.foodday.o2': "Aștepți până termină toți de mâncat.", // nieuw, nalezen
+    'c.foodday.o3': "Îți iei mâncarea și te așezi în altă parte.", // nieuw, nalezen
+    'c.foodday.w': "Este un obicei mic și prietenos. De multe ori ți se răspunde „jij ook” sau „dank je”.", // nieuw, nalezen
+    'l.supermarket': "La supermarket", // nieuw, nalezen
+    'w.supermarkt': "supermarketul", // nieuw, nalezen
+    'w.boodschappen': "cumpărăturile (ce cumperi pentru acasă)", // nieuw, nalezen
+    'w.boodschappenlijstje': "lista de cumpărături", // nieuw, nalezen
+    'w.mandje': "coșul de cumpărături", // nieuw, nalezen
+    'w.zelfscankassa': "casa de autoservire (scanezi și plătești fără casier)", // nieuw, nalezen
+    'w.goedkoop': "ieftin", // nieuw, nalezen
+    's.supermarket.1': "Unde este orezul?", // nieuw, nalezen
+    's.supermarket.2': "Fac cumpărături după serviciu.", // nieuw, nalezen
+    's.supermarket.3': "Acest cașcaval este ieftin.", // nieuw, nalezen
+    'c.supermarket.q': "Doriți bonul?", // nieuw, nalezen
+    'c.supermarket.a': "Da, vă rog. Și o pungă, vă rog.", // nieuw, nalezen
+    'c.supermarket': "Un control la casa de autoservire este normal", // nieuw, nalezen
+    'c.supermarket.b': "În multe supermarketuri poți scana și plăti fără casier. Uneori un angajat verifică vreo câteva produse. Este la întâmplare și i se întâmplă oricui. Ceva nu a mers la scanare? Spune imediat și rezolvați împreună.", // nieuw, nalezen
+    'c.supermarket.p': "Mă puteți ajuta să scanez?", // nieuw, nalezen
+    'c.supermarket.s': "La casa de autoservire vezi că un produs nu este scanat. Ce faci?", // nieuw, nalezen
+    'c.supermarket.o1': "Ceri ajutorul unui angajat înainte să plătești.", // nieuw, nalezen
+    'c.supermarket.o2': "Plătești și pleci, pentru că este un singur produs.", // nieuw, nalezen
+    'c.supermarket.o3': "Lași acolo toate lucrurile și pleci.", // nieuw, nalezen
+    'c.supermarket.w': "Oricine greșește uneori. Dacă spui chiar tu, nu este nicio problemă.", // nieuw, nalezen
+    'l.clothes': "Să cumperi haine", // nieuw, nalezen
+    'w.kleren': "hainele", // nieuw, nalezen
+    'w.broek': "pantalonii", // nieuw, nalezen
+    'w.trui': "puloverul", // nieuw, nalezen
+    'w.schoenen': "pantofii, încălțămintea", // nieuw, nalezen
+    'w.sokken': "șosetele", // nieuw, nalezen
+    'w.shirt': "tricoul", // nieuw, nalezen
+    's.clothes.1': "Caut niște pantaloni negri.", // nieuw, nalezen
+    's.clothes.2': "Aveți puloverul acesta cu o mărime mai mare?", // nieuw, nalezen
+    's.clothes.3': "Pantofii aceștia sunt prea mici.", // nieuw, nalezen
+    'c.clothes.q': "Vă pot ajuta?", // nieuw, nalezen
+    'c.clothes.a': "Da, caut un pulover gros.", // nieuw, nalezen
+    'c.clothes': "Întreabă despre schimb înainte să plătești", // nieuw, nalezen
+    'c.clothes.b': "Acasă nu ți se potrivește? În multe magazine poți schimba hainele, dar magazinul nu este obligat dacă produsul nu are defecte. De aceea, întreabă înainte să plătești. Păstrează bonul și nu scoate eticheta cu prețul. Cumperi online? Atunci ai de obicei 14 zile de gândire.", // nieuw, nalezen
+    'c.clothes.p': "Pot să schimb dacă nu se potrivește?", // nieuw, nalezen
+    'c.clothes.s': "Cumperi pantaloni pentru fiul tău. Ai îndoieli la mărime. Ce faci?", // nieuw, nalezen
+    'c.clothes.o1': "Întrebi dacă se poate schimba și păstrezi bonul.", // nieuw, nalezen
+    'c.clothes.o2': "Tai eticheta și arunci bonul.", // nieuw, nalezen
+    'c.clothes.o3': "Cumperi trei mărimi, pentru că orice magazin le ia înapoi.", // nieuw, nalezen
+    'c.clothes.w': "Fiecare magazin are regulile lui. Cu bonul arăți unde și când ai cumpărat.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "Ora, lunile și numerele", // nieuw, nalezen
+    'l.clocktime': "Cât este ceasul?", // nieuw, nalezen
+    'w.klok': "ceasul", // nieuw, nalezen
+    'w.kwartover': "opt și un sfert (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "nouă fără un sfert (8:45)", // nieuw, nalezen
+    'w.halfacht': "șapte și jumătate (7:30)", // nieuw, nalezen
+    'w.ochtend': "dimineața", // nieuw, nalezen
+    'w.avond': "seara", // nieuw, nalezen
+    's.clocktime.1': "Cât este ceasul?", // nieuw, nalezen
+    's.clocktime.2': "Este șapte și jumătate.", // nieuw, nalezen
+    's.clocktime.3': "Încep la opt și un sfert.", // nieuw, nalezen
+    'c.clocktime.q': "La ce oră începi mâine?", // nieuw, nalezen
+    'c.clocktime.a': "La șapte și jumătate. Vin cu autobuzul.", // nieuw, nalezen
+    'c.clocktime': "„Half acht” este 7:30, nu 8:30", // nieuw, nalezen
+    'c.clocktime.b': "În neerlandeză, „half acht” înseamnă: la jumătatea drumului spre ora opt, adică 7:30. În română este invers. De aceea oamenii ajung uneori cu o oră mai târziu. Ai îndoieli? Spune ora în cifre și întreabă dacă este corect.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht, adică șapte treizeci?", // nieuw, nalezen
+    'c.clocktime.s': "Cineva spune: „We beginnen om half negen.” La ce oră începi?", // nieuw, nalezen
+    'c.clocktime.o1': "La 8:30.", // nieuw, nalezen
+    'c.clocktime.o2': "La 9:30.", // nieuw, nalezen
+    'c.clocktime.o3': "La 9:00.", // nieuw, nalezen
+    'c.clocktime.w': "„Half negen” este la jumătatea drumului spre ora nouă. Adică 8:30.", // nieuw, nalezen
+    'l.months1': "Din ianuarie până în iunie", // nieuw, nalezen
+    'w.januari': "ianuarie", // nieuw, nalezen
+    'w.februari': "februarie", // nieuw, nalezen
+    'w.maart': "martie", // nieuw, nalezen
+    'w.april': "aprilie", // nieuw, nalezen
+    'w.mei': "mai (luna)", // nieuw, nalezen
+    'w.juni': "iunie", // nieuw, nalezen
+    's.months1.1': "Ziua mea este în martie.", // nieuw, nalezen
+    's.months1.2': "În mai am o săptămână liberă.", // nieuw, nalezen
+    's.months1.3': "Contractul meu începe la întâi iunie.", // nieuw, nalezen
+    'c.months1.q': "În ce lună este ziua ta?", // nieuw, nalezen
+    'c.months1.a': "În aprilie. Dar a ta?", // nieuw, nalezen
+    'c.months1': "Mai întâi ziua, apoi luna", // nieuw, nalezen
+    'c.months1.b': "În Țările de Jos se scrie mai întâi ziua, apoi luna și apoi anul. 3-5 este trei mai, nu cinci martie. În neerlandeză, lunile se scriu cu literă mică. Ai îndoieli la o dată? Spune luna în cuvinte.", // nieuw, nalezen
+    'c.months1.p': "Este trei mai sau cinci martie?", // nieuw, nalezen
+    'c.months1.s': "Într-o scrisoare scrie că programarea ta este pe 4-6. Când este?", // nieuw, nalezen
+    'c.months1.o1': "Pe patru iunie.", // nieuw, nalezen
+    'c.months1.o2': "Pe șase aprilie.", // nieuw, nalezen
+    'c.months1.o3': "Între orele patru și șase.", // nieuw, nalezen
+    'c.months1.w': "Aici ziua este mereu prima. 4-6 este patru iunie.", // nieuw, nalezen
+    'l.months2': "Din iulie până în decembrie", // nieuw, nalezen
+    'w.juli': "iulie", // nieuw, nalezen
+    'w.augustus': "august", // nieuw, nalezen
+    'w.september': "septembrie", // nieuw, nalezen
+    'w.oktober': "octombrie", // nieuw, nalezen
+    'w.november': "noiembrie", // nieuw, nalezen
+    'w.december': "decembrie", // nieuw, nalezen
+    's.months2.1': "În august plec în concediu.", // nieuw, nalezen
+    's.months2.2': "În decembrie este mult de lucru.", // nieuw, nalezen
+    's.months2.3': "Contractul meu se termină în octombrie.", // nieuw, nalezen
+    'c.months2.q': "Când pleci în concediu?", // nieuw, nalezen
+    'c.months2.a': "În iulie, două săptămâni.", // nieuw, nalezen
+    'c.months2': "Ce este „week 32”?", // nieuw, nalezen
+    'c.months2.b': "Neerlandezii vorbesc des în numere de săptămâni. Fiecare săptămână din an are un număr, de la 1 la 52 sau 53. Auzi asta la serviciu, la școală și când se programează un colet sau o reparație. Numărul este în calendarul din telefon. Sau întreabă pur și simplu data.", // nieuw, nalezen
+    'c.months2.p': "Ce dată este asta?", // nieuw, nalezen
+    'c.months2.s': "Cineva spune: „Ik kom in week 32.” Nu știi când este. Ce faci?", // nieuw, nalezen
+    'c.months2.o1': "Întrebi ce dată este.", // nieuw, nalezen
+    'c.months2.o2': "Numeri 32 de zile de azi înainte.", // nieuw, nalezen
+    'c.months2.o3': "Spui da și aștepți.", // nieuw, nalezen
+    'c.months2.w': "Și neerlandezii caută numerele săptămânilor. Să întrebi data este foarte normal.", // nieuw, nalezen
+    'l.bignumbers': "Numere mari", // nieuw, nalezen
+    'w.veertig': "patruzeci (40)", // nieuw, nalezen
+    'w.vijftig': "cincizeci (50)", // nieuw, nalezen
+    'w.zestig': "șaizeci (60)", // nieuw, nalezen
+    'w.negentig': "nouăzeci (90)", // nieuw, nalezen
+    'w.honderd': "o sută (100)", // nieuw, nalezen
+    'w.duizend': "o mie (1000)", // nieuw, nalezen
+    's.bignumbers.1': "Acolo sunt o sută de cutii.", // nieuw, nalezen
+    's.bignumbers.2': "Costă cincizeci de euro.", // nieuw, nalezen
+    's.bignumbers.3': "Au venit o mie de oameni.", // nieuw, nalezen
+    'c.bignumbers.q': "Câte sunt?", // nieuw, nalezen
+    'c.bignumbers.a': "Optzeci. Le-am numărat de două ori.", // nieuw, nalezen
+    'c.bignumbers': "45: mai întâi cinci, apoi patruzeci", // nieuw, nalezen
+    'c.bignumbers.b': "În neerlandeză se spune mai întâi ultima cifră: 45 este „vijfenveertig”. De aceea se încurcă ușor 45 și 54. Este vorba de bani, de o oră sau de o adresă? Scrie numărul și arată-l. Sau roagă cealaltă persoană să îl scrie.", // nieuw, nalezen
+    'c.bignumbers.p': "Puteți să scrieți numărul?", // nieuw, nalezen
+    'c.bignumbers.s': "Auzi: „Het kost vijfenzestig euro.” Cât este?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 de euro.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 de euro.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 de euro.", // nieuw, nalezen
+    'c.bignumbers.w': "Auzi mai întâi cinci, apoi șaizeci. Împreună este 65.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "La doctor", // nieuw, nalezen
+    'l.symptoms': "Să spui ce ai", // nieuw, nalezen
+    'w.hoesten': "a tuși", // nieuw, nalezen
+    'w.keelpijn': "durerea în gât", // nieuw, nalezen
+    'w.oorpijn': "durerea de urechi", // nieuw, nalezen
+    'w.jeuk': "mâncărimea", // nieuw, nalezen
+    'w.pijnstiller': "calmantul (medicament contra durerii)", // nieuw, nalezen
+    'w.allergisch': "alergic, alergică (corpul tău reacționează rău la ceva)", // nieuw, nalezen
+    's.symptoms.1': "Tușesc de două săptămâni.", // nieuw, nalezen
+    's.symptoms.2': "Mă mănâncă brațul.", // nieuw, nalezen
+    's.symptoms.3': "Am alergie la nuci.", // nieuw, nalezen
+    'c.symptoms.q': "De când aveți probleme?", // nieuw, nalezen
+    'c.symptoms.a': "De trei zile. Se agravează.", // nieuw, nalezen
+    'c.symptoms': "Asistenta te întreabă de ce suni", // nieuw, nalezen
+    'c.symptoms.b': "Pentru cele mai multe probleme suni mai întâi la medicul tău de familie (huisarts). Asistenta te întreabă ce ai și de când. Este normal: așa știe cât de urgent este. Și ea trebuie să păstreze secretul. Spune că este ceva personal dacă nu vrei să povestești tot la telefon.", // nieuw, nalezen
+    'c.symptoms.p': "Aș vrea o programare la medicul de familie.", // nieuw, nalezen
+    'c.symptoms.s': "Suni la medic. Asistenta te întreabă ce ai. Ce faci?", // nieuw, nalezen
+    'c.symptoms.o1': "Spui pe scurt ce ai și de când.", // nieuw, nalezen
+    'c.symptoms.o2': "Închizi și mergi direct la spital.", // nieuw, nalezen
+    'c.symptoms.o3': "Spui că nu o privește.", // nieuw, nalezen
+    'c.symptoms.w': "Cu un răspuns scurt te poate ajuta mai bine și vede cât de repede trebuie să vii.", // nieuw, nalezen
+    'l.gpvisit': "La medicul de familie", // nieuw, nalezen
+    'w.doktersassistente': "asistenta medicului", // nieuw, nalezen
+    'w.verwijzing': "trimiterea (o scrisoare de la medicul tău pentru spital)", // nieuw, nalezen
+    'w.specialist': "medicul specialist (medic la spital pentru un fel de probleme)", // nieuw, nalezen
+    'w.bloedprikken': "a lua sânge (pentru analize)", // nieuw, nalezen
+    'w.bijsluiter': "prospectul (hârtia din cutia medicamentului)", // nieuw, nalezen
+    'w.onderzoek': "examinarea (medicul se uită ce ai)", // nieuw, nalezen
+    's.gpvisit.1': "Am nevoie de trimitere?", // nieuw, nalezen
+    's.gpvisit.2': "Cât de des trebuie să iau acest medicament?", // nieuw, nalezen
+    's.gpvisit.3': "Puteți să explicați încă o dată?", // nieuw, nalezen
+    'c.gpvisit.q': "Luați medicamente?", // nieuw, nalezen
+    'c.gpvisit.a': "Da, o pastilă în fiecare dimineață.", // nieuw, nalezen
+    'c.gpvisit': "Mai întâi medicul tău, apoi spitalul", // nieuw, nalezen
+    'c.gpvisit.b': "Pentru un medic specialist la spital ai de obicei nevoie de o trimitere de la medicul de familie. Vizita la medicul de familie nu intră în franșiza ta (eigen risico). Însă analizele de sânge, medicamentele sau spitalul te pot costa bani, până se termină franșiza. De aceea, întreabă înainte. Este o urgență? Atunci nu ai nevoie de trimitere.", // nieuw, nalezen
+    'c.gpvisit.p': "Asta intră în franșiza mea?", // nieuw, nalezen
+    'c.gpvisit.s': "Te doare genunchiul de câteva săptămâni și vrei la un specialist. Ce faci?", // nieuw, nalezen
+    'c.gpvisit.o1': "Faci mai întâi o programare la medicul tău de familie.", // nieuw, nalezen
+    'c.gpvisit.o2': "Mergi noaptea la urgențe.", // nieuw, nalezen
+    'c.gpvisit.o3': "Suni la 112 și ceri un specialist.", // nieuw, nalezen
+    'c.gpvisit.w': "Medicul de familie te poate ajuta adesea deja, iar dacă nu, îți dă o trimitere.", // nieuw, nalezen
+    'l.pregnancy': "Să ai un bebeluș", // nieuw, nalezen
+    'w.zwangerschap': "sarcina", // nieuw, nalezen
+    'w.verloskundige': "moașa (te ajută în sarcină și la naștere)", // nieuw, nalezen
+    'w.echo': "ecografia (o imagine a bebelușului în burtă)", // nieuw, nalezen
+    'w.bevallen': "a naște", // nieuw, nalezen
+    'w.kraamzorg': "îngrijirea acasă după naștere (în primele zile)", // nieuw, nalezen
+    'w.consultatiebureau': "centrul pentru sănătatea copiilor (se uită cum crește bebelușul tău)", // nieuw, nalezen
+    's.pregnancy.1': "Soția mea este însărcinată.", // nieuw, nalezen
+    's.pregnancy.2': "Când este următoarea ecografie?", // nieuw, nalezen
+    's.pregnancy.3': "Cum aranjez îngrijirea după naștere?", // nieuw, nalezen
+    'c.pregnancy.q': "Când vine bebelușul?", // nieuw, nalezen
+    'c.pregnancy.a': "În septembrie. Este primul nostru copil.", // nieuw, nalezen
+    'c.pregnancy': "Așteptați un bebeluș? Sună devreme la moașă", // nieuw, nalezen
+    'c.pregnancy.b': "În Țările de Jos, la o sarcină normală mergi la o moașă (verloskundige). O poți suna direct, nu ai nevoie de trimitere. În primele zile după naștere vine cineva acasă să ajute (kraamzorg). Aranjează asta devreme, pentru că locurile se pot termina. Apoi mergi cu bebelușul la consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.p': "Aș vrea o programare la moașă.", // nieuw, nalezen
+    'c.pregnancy.s': "Tu sau partenera ta așteptați un bebeluș. Ce faci mai întâi?", // nieuw, nalezen
+    'c.pregnancy.o1': "Suni la o moașă și faci o programare.", // nieuw, nalezen
+    'c.pregnancy.o2': "Aștepți până când bebelușul aproape vine.", // nieuw, nalezen
+    'c.pregnancy.o3': "Mergi imediat la consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.w': "Moașa verifică devreme dacă totul este bine și îți spune ce trebuie să aranjezi.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "Să găsești și să păstrezi o locuință", // nieuw, nalezen
+    'l.homesearch': "Să cauți o locuință", // nieuw, nalezen
+    'w.appartement': "apartamentul", // nieuw, nalezen
+    'w.woningcorporatie': "corporația de locuințe (închiriază locuințe la preț bun)", // nieuw, nalezen
+    'w.socialehuur': "locuințele sociale (cu chirie mai mică)", // nieuw, nalezen
+    'w.wachtlijst': "lista de așteptare", // nieuw, nalezen
+    'w.makelaar': "agentul imobiliar (vinde sau închiriază locuințe)", // nieuw, nalezen
+    'w.bezichtiging': "vizionarea (mergi să vezi locuința)", // nieuw, nalezen
+    's.homesearch.1': "Caut un apartament cu două camere.", // nieuw, nalezen
+    's.homesearch.2': "Cât de lungă este lista de așteptare?", // nieuw, nalezen
+    's.homesearch.3': "Când este vizionarea?", // nieuw, nalezen
+    'c.homesearch.q': "Sunteți deja pe lista de așteptare?", // nieuw, nalezen
+    'c.homesearch.a': "Da, de anul trecut.", // nieuw, nalezen
+    'c.homesearch': "Înscrie-te azi, nu plăti niciodată înainte de vizionare", // nieuw, nalezen
+    'c.homesearch.b': "Pentru o locuință socială se așteaptă adesea ani de zile. De aceea, înscrie-te cât mai devreme, chiar dacă nu vrei încă să te muți. Fiecare regiune are site-ul ei. Atenție la locuințele de pe rețelele sociale: nu plăti niciodată înainte să vezi locuința și să ai un contract. Cine cere bani mai întâi este adesea un escroc.", // nieuw, nalezen
+    'c.homesearch.p': "Vreau să mă înscriu pentru o locuință.", // nieuw, nalezen
+    'c.homesearch.s': "Pe internet vezi un apartament ieftin. Trebuie să plătești garanția azi, înainte de vizionare. Ce faci?", // nieuw, nalezen
+    'c.homesearch.o1': "Nu plătești nimic și ceri să îl vezi mai întâi.", // nieuw, nalezen
+    'c.homesearch.o2': "Plătești repede, altfel îl ia altcineva.", // nieuw, nalezen
+    'c.homesearch.o3': "Plătești jumătate acum și restul după vizionare.", // nieuw, nalezen
+    'c.homesearch.w': "Un proprietar adevărat îți arată mai întâi locuința. Dacă plătești înainte, banii sunt adesea pierduți.", // nieuw, nalezen
+    'l.rentproblem': "O problemă cu locuința ta", // nieuw, nalezen
+    'w.verhuurder': "proprietarul (persoana sau firma de la care închiriezi)", // nieuw, nalezen
+    'w.huurverhoging': "mărirea chiriei", // nieuw, nalezen
+    'w.huurcommissie': "comisia pentru chirii (hotărăște dacă tu și proprietarul nu sunteți de acord)", // nieuw, nalezen
+    'w.servicekosten': "costurile de întreținere a blocului (bani în plus față de chirie, de exemplu pentru curățenia scării)", // nieuw, nalezen
+    'w.onderhoud': "întreținerea (să păstrezi ceva în stare bună)", // nieuw, nalezen
+    'w.buren': "vecinii", // nieuw, nalezen
+    's.rentproblem.1': "Încălzirea nu funcționează.", // nieuw, nalezen
+    's.rentproblem.2': "Când veniți să o reparați?", // nieuw, nalezen
+    's.rentproblem.3': "Nu înțeleg mărirea chiriei.", // nieuw, nalezen
+    'c.rentproblem.q': "Care este problema cu locuința?", // nieuw, nalezen
+    'c.rentproblem.a': "Este mucegai în dormitor. Am fotografii.", // nieuw, nalezen
+    'c.rentproblem': "S-a stricat ceva? Anunță proprietarul în scris", // nieuw, nalezen
+    'c.rentproblem.b': "Este mucegai, o scurgere sau s-a stricat încălzirea? Anunță proprietarul prin e-mail sau scrisoare, cu fotografii și dată. Păstrează o copie. Cere reparația în șase săptămâni, sau mai repede dacă este urgent. Nu se întâmplă nimic? Pentru multe locuințe poți merge la Huurcommissie. Nu înceta pur și simplu să plătești chiria, pentru că poți pierde locuința. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.rentproblem.p': "Vă trimit azi un e-mail cu fotografii.", // nieuw, nalezen
+    'c.rentproblem.s': "Încălzirea este stricată de o săptămână. Ai sunat, dar nu se întâmplă nimic. Ce faci?", // nieuw, nalezen
+    'c.rentproblem.o1': "Trimiți un e-mail cu data și păstrezi o copie.", // nieuw, nalezen
+    'c.rentproblem.o2': "Nu mai plătești chiria până când este din nou cald.", // nieuw, nalezen
+    'c.rentproblem.o3': "Aștepți primăvara, pentru că se face cald.", // nieuw, nalezen
+    'c.rentproblem.w': "În scris poți dovedi când ai anunțat. Ai nevoie de asta dacă mai târziu ceri ajutor.", // nieuw, nalezen
+    'l.energybill': "Factura de energie", // nieuw, nalezen
+    'w.energierekening': "factura de energie (pentru curent și gaz)", // nieuw, nalezen
+    'w.gas': "gazul (pentru gătit și încălzire)", // nieuw, nalezen
+    'w.energiecontract': "contractul de energie", // nieuw, nalezen
+    'w.termijnbedrag': "plata lunară în avans", // nieuw, nalezen
+    'w.verbruik': "consumul (cât folosești)", // nieuw, nalezen
+    'w.zuinig': "economic (folosește doar cât trebuie)", // nieuw, nalezen
+    's.energybill.1': "Stinge lumina, așa facem economie.", // nieuw, nalezen
+    's.energybill.2': "Plata mea lunară este prea mare.", // nieuw, nalezen
+    's.energybill.3': "Cât gaz consumăm?", // nieuw, nalezen
+    'c.energybill.q': "De ce este factura ta așa de mare?", // nieuw, nalezen
+    'c.energybill.a': "A fost o iarnă rece.", // nieuw, nalezen
+    'c.energybill': "O factură pe care nu o poți plăti? Sună imediat", // nieuw, nalezen
+    'c.energybill.b': "Pentru gaz și curent plătești în fiecare lună o sumă fixă. O dată pe an vezi cât ai consumat de fapt. Atunci primești bani înapoi sau mai ai de plătit. Este prea mult dintr-odată? Sună imediat la firma de energie și întreabă dacă poți plăti în rate. Și primăria te poate ajuta gratuit.", // nieuw, nalezen
+    'c.energybill.p': "Pot să plătesc în rate?", // nieuw, nalezen
+    'c.energybill.s': "Mai ai de plătit 400 de euro pentru energie. Nu ai atâția bani. Ce faci?", // nieuw, nalezen
+    'c.energybill.o1': "Suni imediat și întrebi dacă poți plăti în rate.", // nieuw, nalezen
+    'c.energybill.o2': "Pui scrisoarea deoparte și nu o deschizi pe următoarea.", // nieuw, nalezen
+    'c.energybill.o3': "Împrumuți repede bani de la cineva de pe internet.", // nieuw, nalezen
+    'c.energybill.w': "Firmele acceptă adesea plata în rate. Dacă aștepți, se adaugă costuri.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD și ajutoare", // nieuw, nalezen
+    'l.digidlogin': "DigiD-ul tău", // nieuw, nalezen
+    'w.digid': "DigiD (contul tău pentru instituțiile statului)", // nieuw, nalezen
+    'w.activeren': "a activa (a face să funcționeze)", // nieuw, nalezen
+    'w.activeringscode': "codul de activare (vine într-o scrisoare)", // nieuw, nalezen
+    'w.machtigen': "a împuternici (a lăsa pe cineva să facă ceva pentru tine)", // nieuw, nalezen
+    'w.loket': "ghișeul (unde primești ajutor la o instituție)", // nieuw, nalezen
+    'w.berichtenbox': "căsuța de mesaje (unde citești poșta digitală de la stat)", // nieuw, nalezen
+    's.digidlogin.1': "Vreau să cer un DigiD.", // nieuw, nalezen
+    's.digidlogin.2': "Codul de activare nu a venit încă.", // nieuw, nalezen
+    's.digidlogin.3': "La ce ghișeu trebuie să merg?", // nieuw, nalezen
+    'c.digidlogin.q': "Pot să folosesc puțin DigiD-ul tău?", // nieuw, nalezen
+    'c.digidlogin.a': "Nu, este doar al meu.", // nieuw, nalezen
+    'c.digidlogin': "Ai nevoie de ajutor? Împuternicește pe cineva, nu da DigiD-ul", // nieuw, nalezen
+    'c.digidlogin.b': "Cu DigiD intri pe site-urile statului, la fisc și la asigurarea de sănătate. Cine are DigiD-ul tău îți poate schimba ajutoarele și îți poate vedea datele. De aceea, nu îl da nimănui, nici familiei. Vrei să te ajute cineva? Poți împuternici acea persoană (machtigen): atunci își folosește propriul DigiD. Și multe biblioteci te ajută gratuit.", // nieuw, nalezen
+    'c.digidlogin.p': "Nu dau nimănui DigiD-ul meu.", // nieuw, nalezen
+    'c.digidlogin.s': "Un prieten vrea să completeze un formular pentru tine și îți cere parola de la DigiD. Ce faci?", // nieuw, nalezen
+    'c.digidlogin.o1': "Intri tu în cont și o faceți împreună.", // nieuw, nalezen
+    'c.digidlogin.o2': "Trimiți parola într-un mesaj.", // nieuw, nalezen
+    'c.digidlogin.o3': "O scrii pe o hârtie pentru mai târziu.", // nieuw, nalezen
+    'c.digidlogin.w': "Așa păstrezi controlul asupra datelor tale și primești totuși ajutor.", // nieuw, nalezen
+    'l.childmoney': "Alocația pentru copii și ajutoare", // nieuw, nalezen
+    'w.kinderbijslag': "alocația pentru copii (bani pentru părinți de la SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "ajutorul pentru îngrijirea copiilor (pentru o parte din costuri)", // nieuw, nalezen
+    'w.kwartaal': "trimestrul (trei luni)", // nieuw, nalezen
+    'w.schatten': "a estima (a spune cam cât este)", // nieuw, nalezen
+    'w.stopzetten': "a opri, a anula (un ajutor sau un abonament)", // nieuw, nalezen
+    'w.ouders': "părinții", // nieuw, nalezen
+    's.childmoney.1': "Am dreptul la un ajutor?", // nieuw, nalezen
+    's.childmoney.2': "Vreau să cer alocația pentru copii.", // nieuw, nalezen
+    's.childmoney.3': "Venitul meu a crescut.", // nieuw, nalezen
+    'c.childmoney.q': "Cât câștigați anul acesta?", // nieuw, nalezen
+    'c.childmoney.a': "Nu știu exact. Estimez.", // nieuw, nalezen
+    'c.childmoney': "Venit mai mare? Anunță, altfel dai bani înapoi mai târziu", // nieuw, nalezen
+    'c.childmoney.b': "Un ajutor (toeslag) te ajută la costuri precum chiria, asigurarea de sănătate sau îngrijirea copiilor. Cât primești depinde de venitul tău și de cine locuiește cu tine. Vei câștiga mai mult sau se mută cineva la tine? Anunță în patru săptămâni, altfel poate vei avea de dat înapoi mulți bani. Alocația pentru copii este altceva: o ceri la SVB și nu depinde de venitul tău. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.childmoney.p': "Vreau să anunț noul meu venit.", // nieuw, nalezen
+    'c.childmoney.s': "Vei lucra mai multe ore. Primești ajutor pentru chirie. Ce faci?", // nieuw, nalezen
+    'c.childmoney.o1': "Anunți imediat noul tău venit.", // nieuw, nalezen
+    'c.childmoney.o2': "Aștepți o scrisoare de la fisc.", // nieuw, nalezen
+    'c.childmoney.o3': "Anunți la sfârșitul anului.", // nieuw, nalezen
+    'c.childmoney.w': "Atunci suma este din nou corectă și nu primești mai târziu o factură mare.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "În siguranță acasă", // nieuw, nalezen
+    'l.homesafe': "Când acasă nu este sigur", // nieuw, nalezen
+    'w.ruzie': "cearta", // nieuw, nalezen
+    'w.slaan': "a lovi", // nieuw, nalezen
+    'w.verbieden': "a interzice (a spune că ceva nu este permis)", // nieuw, nalezen
+    'w.opsluiten': "a încuia pe cineva", // nieuw, nalezen
+    'w.huilen': "a plânge", // nieuw, nalezen
+    'w.huiselijkgeweld': "violența în familie (violență din partea partenerului sau a familiei)", // nieuw, nalezen
+    's.homesafe.1': "Mi-e frică să merg acasă.", // nieuw, nalezen
+    's.homesafe.2': "Nu este vina mea.", // nieuw, nalezen
+    's.homesafe.3': "Pot să vorbesc cu cineva?", // nieuw, nalezen
+    'c.homesafe.q': "Totul este bine acasă?", // nieuw, nalezen
+    'c.homesafe.a': "Nu, nu este bine. Aș vrea să vorbesc.", // nieuw, nalezen
+    'c.homesafe': "Nu este sigur acasă? Veilig Thuis te ascultă, zi și noapte", // nieuw, nalezen
+    'c.homesafe.b': "Nu este permis niciodată ca cineva să te lovească, să te amenințe, să te încuie sau să îți ia banii, nici partenerul sau familia. Nu este vina ta. Poți suna gratuit la Veilig Thuis, zi și noapte: 0800-2000. Nu trebuie să îți spui numele. Este pericol acum? Sună la 112.", // nieuw, nalezen
+    'c.homesafe.p': "Am nevoie de ajutor. Nu sunt în siguranță.", // nieuw, nalezen
+    'c.homesafe.s': "O prietenă îți povestește că partenerul o lovește. Ce faci?", // nieuw, nalezen
+    'c.homesafe.o1': "Asculți și îi spui despre Veilig Thuis.", // nieuw, nalezen
+    'c.homesafe.o2': "Spui că este o problemă personală.", // nieuw, nalezen
+    'c.homesafe.o3': "Mergi la partenerul ei și te superi.", // nieuw, nalezen
+    'c.homesafe.w': "Ea hotărăște ce face. Tu ajuți când asculți și știi unde este ajutor. Și tu poți suna pentru un sfat.", // nieuw, nalezen
+    'l.safehelp': "Să primești ajutor", // nieuw, nalezen
+    'w.wijkteam': "echipa de cartier (ajută gratuit la probleme acasă)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "asistentul social, asistenta socială", // nieuw, nalezen
+    'w.opvang': "adăpostul (un loc sigur pentru o vreme)", // nieuw, nalezen
+    'w.scheiding': "divorțul, despărțirea", // nieuw, nalezen
+    'w.aangiftedoen': "a depune plângere (la poliție)", // nieuw, nalezen
+    'w.steunen': "a sprijini", // nieuw, nalezen
+    's.safehelp.1': "Discuția aceasta este secretă?", // nieuw, nalezen
+    's.safehelp.2': "Vreau să depun plângere.", // nieuw, nalezen
+    's.safehelp.3': "Unde pot să dorm în noaptea asta?", // nieuw, nalezen
+    'c.safehelp.q': "Vreți să meargă cineva cu dumneavoastră?", // nieuw, nalezen
+    'c.safehelp.a': "Da, vă rog. Prefer să merg cu cineva.", // nieuw, nalezen
+    'c.safehelp': "Teamă pentru permisul de ședere? Cere mai întâi un sfat", // nieuw, nalezen
+    'c.safehelp.b': "Unii oameni rămân cu un partener violent pentru că permisul lor de ședere depinde de el. Pentru victimele violenței în familie există reguli speciale: uneori poți primi un permis propriu. De aceea, nu lăsa pe nimeni să te sperie cu asta. Întreabă la Veilig Thuis sau un avocat ce este valabil pentru tine. Un adăpost îți poate da un loc sigur de dormit, și cu copiii tăi. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.", // nieuw, nalezen
+    'c.safehelp.p': "Pot să vorbesc cu un avocat?", // nieuw, nalezen
+    'c.safehelp.s': "Cineva de acasă îți spune: „Dacă pleci, te dau afară din țară.” Ce faci?", // nieuw, nalezen
+    'c.safehelp.o1': "Întrebi la Veilig Thuis sau un avocat dacă este adevărat.", // nieuw, nalezen
+    'c.safehelp.o2': "Crezi asta și nu mai vorbești despre ea.", // nieuw, nalezen
+    'c.safehelp.o3': "Îți dai pașaportul, ca să fie liniște.", // nieuw, nalezen
+    'c.safehelp.w': "O amenințare nu este același lucru cu legea. Cine știe regulile îți poate spune ce poți face.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "În caz de urgență", // nieuw, nalezen
+    'l.nlalert': "Un avertisment pe telefonul tău", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (un avertisment de la guvern pe telefonul tău)", // nieuw, nalezen
+    'w.binnenblijven': "a rămâne înăuntru", // nieuw, nalezen
+    'w.nieuws': "știrile", // nieuw, nalezen
+    'w.evacueren': "a evacua (a pleca dintr-o zonă periculoasă)", // nieuw, nalezen
+    'w.ramp': "dezastrul", // nieuw, nalezen
+    'w.overstroming': "inundația", // nieuw, nalezen
+    's.nlalert.1': "Rămâneți înăuntru și închideți ferestrele.", // nieuw, nalezen
+    's.nlalert.2': "Ce scrie în mesaj?", // nieuw, nalezen
+    's.nlalert.3': "Avertizează și vecinii.", // nieuw, nalezen
+    'c.nlalert.q': "Telefonul meu face mult zgomot. Ce este?", // nieuw, nalezen
+    'c.nlalert.a': "Este un NL-Alert. Citește mesajul.", // nieuw, nalezen
+    'c.nlalert': "Un NL-Alert spune ce se întâmplă și ce trebuie să faci", // nieuw, nalezen
+    'c.nlalert.b': "Este pericol aproape de tine, de exemplu fum de la un incendiu mare? Atunci telefonul face un sunet puternic și arată un mesaj: un NL-Alert. Scrie ce se întâmplă și ce trebuie să faci. Fă asta imediat și ajută oamenii care nu îl pot citi. Uneori este un test: atunci scrie că nu trebuie să faci nimic.", // nieuw, nalezen
+    'c.nlalert.p': "Ce trebuie să facem acum?", // nieuw, nalezen
+    'c.nlalert.s': "Primești un NL-Alert, dar nu înțelegi neerlandeza. Ce faci?", // nieuw, nalezen
+    'c.nlalert.o1': "Întrebi imediat pe cineva sau îl traduci.", // nieuw, nalezen
+    'c.nlalert.o2': "Îl închizi, pentru că sigur este reclamă.", // nieuw, nalezen
+    'c.nlalert.o3': "Suni la 112 și întrebi ce înseamnă mesajul.", // nieuw, nalezen
+    'c.nlalert.w': "Mesajul poate fi important pentru siguranța ta. 112 este doar pentru când cineva are nevoie imediat de ajutor.", // nieuw, nalezen
+    'l.emergencykit': "Provizii pentru trei zile", // nieuw, nalezen
+    'w.noodpakket': "pachetul de urgență (lucruri pentru când nu este curent sau apă)", // nieuw, nalezen
+    'w.stroomuitval': "pana de curent", // nieuw, nalezen
+    'w.radio': "radioul", // nieuw, nalezen
+    'w.deken': "pătura", // nieuw, nalezen
+    'w.houdbaar': "care ține mult (nu se strică repede)", // nieuw, nalezen
+    'w.powerbank': "bateria externă (încarcă telefonul fără priză)", // nieuw, nalezen
+    's.emergencykit.1': "S-a oprit curentul.", // nieuw, nalezen
+    's.emergencykit.2': "Ai o lanternă?", // nieuw, nalezen
+    's.emergencykit.3': "Avem apă pentru trei zile.", // nieuw, nalezen
+    'c.emergencykit.q': "Ai acasă un pachet de urgență?", // nieuw, nalezen
+    'c.emergencykit.a': "Da, cu apă, mâncare și un radio.", // nieuw, nalezen
+    'c.emergencykit': "Apă și mâncare pentru trei zile", // nieuw, nalezen
+    'c.emergencykit.b': "Guvernul roagă pe toată lumea să se poată descurca trei zile fără curent sau apă. Strânge acasă: apă (trei litri de persoană pe zi), mâncare care ține mult, o lanternă, un radio cu baterii, pături groase și niște bani cash. Nu trebuie să cumperi totul dintr-odată. Stabilește și cu familia unde vă întâlniți.", // nieuw, nalezen
+    'c.emergencykit.p': "Avem destulă apă în casă?", // nieuw, nalezen
+    'c.emergencykit.s': "Vrei să faci un pachet de urgență, dar ai puțini bani. Ce faci?", // nieuw, nalezen
+    'c.emergencykit.o1': "Începi cu apă și cumperi câte un lucru pe săptămână.", // nieuw, nalezen
+    'c.emergencykit.o2': "Împrumuți bani și cumperi totul săptămâna aceasta.", // nieuw, nalezen
+    'c.emergencykit.o3': "Nu faci nimic, pentru că aici nu se întâmplă.", // nieuw, nalezen
+    'c.emergencykit.w': "De multe ori ai deja multe lucruri acasă. Fiecare pas mic ajută.", // nieuw, nalezen
   },
 };
 

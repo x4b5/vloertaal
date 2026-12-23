@@ -126,15 +126,19 @@ const PARENT = ['u.parent'];
 const FEAST = ['u.feast'];
 /** "De klantmanager" (u.caseworker, 21 December 2026): a basis unit appended after "Feestdagen en geloof", the same way. */
 const CASEWORKER = ['u.caseworker'];
+/** Daily life (23 December 2026): five units about the home, the doctor and the government, appended after "De klantmanager", the same way. */
+const DAILY = ['u.doctor', 'u.findhome', 'u.digid', 'u.safehome', 'u.alert'];
+/** Daily life for beginners (23 December 2026): with the basics, right after "Feedback" (u.feedback). */
+const EVERYDAY = ['u.family', 'u.groceries', 'u.clock'];
 const expectedOrder = (own: string | string[] | null) => {
-  const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id));
+  const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id === 'u.feedback' ? [id, ...EVERYDAY] : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));
   const late = [...LATE_SECTOR_UNITS, ...LATE_OWN, ...NEWEST_SECTOR_UNITS, ...NEWEST_AFTER_BASIS, ...DIEREN, ...RECREATIE, ...DERDE, ...FIELD, ...TRUCK].filter((id) => !main.includes(id));
   // "In de winkel" became the own unit of Winkel (31 October 2026): with a sector it now waits with
   // the other sectors' units (in its course place, after Schoonmaak), unless it is the own one.
   return own
-    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...CASEWORKER, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
-    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST, ...CASEWORKER];
+    ? [...main, ...APPENDED.filter((id) => id !== SHOP), ...LATE_BASIS.filter((id) => !LATE_OWN.includes(id)), ...NEWEST_BASIS, ...PAST, ...WEATHER, ...FUTURE, ...PARENT, ...FEAST, ...CASEWORKER, ...DAILY, ...[...rest, SHOP].filter((id) => !main.includes(id)), ...late]
+    : [...main, ...rest, ...APPENDED, ...LATE_SECTOR_UNITS, ...LATE_BASIS, ...NEWEST_SECTOR_UNITS, ...NEWEST_BASIS, ...NEWEST_AFTER_BASIS, ...PAST, ...DIEREN, ...RECREATIE, ...DERDE, ...WEATHER, ...FUTURE, ...FIELD, ...TRUCK, ...PARENT, ...FEAST, ...CASEWORKER, ...DAILY];
 };
 
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */

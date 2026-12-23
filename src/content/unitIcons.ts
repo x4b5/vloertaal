@@ -124,6 +124,15 @@ export const unitIcons: Record<string, string> = {
   'u.feast': 'w.oudennieuw',
   // De klantmanager (21 December 2026).
   'u.caseworker': 'w.klantmanager',
+  // Daily life (23 December 2026).
+  'u.family': 'w.moeder',
+  'u.groceries': 'w.boodschappen',
+  'u.clock': 'w.klok',
+  'u.doctor': 'w.onderzoek',
+  'u.findhome': 'w.appartement',
+  'u.digid': 'w.loket',
+  'u.safehome': 'w.steunen',
+  'u.alert': 'w.nlalert',
   'u.animalcare': 'w.hond',
   // Veiligheid op het werk (23 November 2026; a placeholder drawing for now).
   'u.safework': 'w.hoogspanning',

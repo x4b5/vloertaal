@@ -246,6 +246,31 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Pot să mut o programare la primărie.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Pot să spun în ce domeniu caut de lucru.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Pot să spun de unde sunt și unde locuiesc.", // nieuw, nalezen
+    'kjn.u.family.2': "Pot să povestesc ceva despre familia mea.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Pot să întreb într-un magazin unde este ceva.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Pot să cer altă mărime.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Pot să spun cât este ceasul.", // nieuw, nalezen
+    'kjn.u.clock.2': "Pot să înțeleg o dată cu ziua și luna.", // nieuw, nalezen
+    'kjn.u.clock.3': "Pot să înțeleg numerele până la o mie.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Pot să îi spun medicului ce am.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Pot să fac o programare la medic.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Pot să spun ce este stricat în locuința mea.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Pot să întreb dacă pot plăti în rate.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Pot să spun că venitul meu s-a schimbat.", // nieuw, nalezen
+    'kjn.u.digid.2': "Pot să spun că nu dau altora codul meu.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Pot să spun că am nevoie de ajutor.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Pot să întreb dacă o discuție este secretă.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Pot să întreb ce scrie într-un avertisment.", // nieuw, nalezen
+    'kjn.u.alert.2': "Pot să spun ce este într-un pachet de urgență.", // nieuw, nalezen
   },
 };
 

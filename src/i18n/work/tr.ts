@@ -6699,6 +6699,462 @@ const t: CultureTranslation = {
     'c.passon.o2': "Belediye sorana kadar beklersin.", // nieuw, nalezen
     'c.passon.o3': "İlk çalışma ayından sonra bildirirsin.", // nieuw, nalezen
     'c.passon.w': "O zaman belediye doğru tutarı zamanında hesaplayabilir ve sonra geri ödemen gerekmez.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "Sen ve ailen", // nieuw, nalezen
+    'l.aboutme': "Kendini anlat", // nieuw, nalezen
+    'w.wonen': "oturmak, yaşamak (bir yerde)", // nieuw, nalezen
+    'w.taal': "dil (konuşulan)", // nieuw, nalezen
+    'w.hobby': "hobi (boş zamanında yapmayı sevdiğin şey)", // nieuw, nalezen
+    'w.muziek': "müzik", // nieuw, nalezen
+    'w.voetballen': "futbol oynamak", // nieuw, nalezen
+    'w.leeftijd': "yaş (kaç yaşındasın)", // nieuw, nalezen
+    's.aboutme.1': "Utrecht’te oturuyorum.", // nieuw, nalezen
+    's.aboutme.2': "İki dil konuşuyorum.", // nieuw, nalezen
+    's.aboutme.3': "Hobim müzik.", // nieuw, nalezen
+    'c.aboutme.q': "Nerelisin?", // nieuw, nalezen
+    'c.aboutme.a': "Faslıyım. Şimdi Breda’da oturuyorum.", // nieuw, nalezen
+    'c.aboutme': "Sen de bir soru sor", // nieuw, nalezen
+    'c.aboutme.b': "Tanıştığın insanlar sık sık nereli olduğunu ya da ne yapmayı sevdiğini sorar. Bu, sohbete başlamanın dostça bir yoludur. Kısa bir cevap ver, sonra sen de bir şey sor. Böylece birbirinizi tanırsınız.", // nieuw, nalezen
+    'c.aboutme.p': "Ya sen? Sen ne yapmayı seversin?", // nieuw, nalezen
+    'c.aboutme.s': "Molada biri hobinin ne olduğunu soruyor. Ne yaparsın?", // nieuw, nalezen
+    'c.aboutme.o1': "Kısaca anlatır ve aynısını sorarsın.", // nieuw, nalezen
+    'c.aboutme.o2': "Sadece “evet” der ve yine telefonuna bakarsın.", // nieuw, nalezen
+    'c.aboutme.o3': "Bunun normal bir soru olmadığını söylersin.", // nieuw, nalezen
+    'c.aboutme.w': "Soru sormak ilgi gösterir. O zaman sohbet kendiliğinden devam eder.", // nieuw, nalezen
+    'l.myfamily': "Ailen", // nieuw, nalezen
+    'w.moeder': "anne", // nieuw, nalezen
+    'w.vader': "baba", // nieuw, nalezen
+    'w.broer': "erkek kardeş", // nieuw, nalezen
+    'w.zus': "kız kardeş", // nieuw, nalezen
+    'w.zoon': "oğul", // nieuw, nalezen
+    'w.dochter': "kız (evlat)", // nieuw, nalezen
+    's.myfamily.1': "Kız kardeşim Polonya’da oturuyor.", // nieuw, nalezen
+    's.myfamily.2': "Erkek kardeşim inşaatta çalışıyor.", // nieuw, nalezen
+    's.myfamily.3': "Kızım beş yaşında.", // nieuw, nalezen
+    'c.myfamily.q': "Kardeşin var mı?", // nieuw, nalezen
+    'c.myfamily.a': "Evet, bir erkek ve iki kız kardeşim var.", // nieuw, nalezen
+    'c.myfamily': "Ne anlatacağını sen seçersin", // nieuw, nalezen
+    'c.myfamily.b': "Birçok insan molada ailesinden konuşur. Ailenle ilgili soru çoğu zaman iyi niyetlidir. Ama her şeyi anlatmak zorunda değilsin. Özel mi ya da canını mı acıtıyor? O zaman bunu nazikçe söyle.", // nieuw, nalezen
+    'c.myfamily.p': "Bundan konuşmamayı tercih ederim.", // nieuw, nalezen
+    'c.myfamily.s': "Biri aileni soruyor. Bundan konuşmak istemiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.myfamily.o1': "Nazikçe, konuşmamayı tercih ettiğini söylersin.", // nieuw, nalezen
+    'c.myfamily.o2': "Kızarsın, çünkü bu kimseyi ilgilendirmez.", // nieuw, nalezen
+    'c.myfamily.o3': "Her şeyi anlatırsın, çünkü cevap vermen gerekir.", // nieuw, nalezen
+    'c.myfamily.w': "Ne paylaşacağına sen karar verirsin. Nazik bir cümle yeter ve insanlar buna saygı duyar.", // nieuw, nalezen
+    'l.together': "Eş, çocuklar ve arkadaşlar", // nieuw, nalezen
+    'w.getrouwd': "evli", // nieuw, nalezen
+    'w.gescheiden': "boşanmış", // nieuw, nalezen
+    'w.vriend': "arkadaş (ayrıca: erkek arkadaş)", // nieuw, nalezen
+    'w.kinderen': "çocuklar", // nieuw, nalezen
+    'w.baby': "bebek", // nieuw, nalezen
+    'w.oma': "büyükanne", // nieuw, nalezen
+    's.together.1': "Evliyim.", // nieuw, nalezen
+    's.together.2': "Üç çocuğumuz var.", // nieuw, nalezen
+    's.together.3': "Büyükannem bizimle oturuyor.", // nieuw, nalezen
+    'c.together.q': "Bu hafta sonu ne yapıyorsun?", // nieuw, nalezen
+    'c.together.a': "Bir arkadaşıma gidiyorum. Bebeği oldu.", // nieuw, nalezen
+    'c.together': "Bebek doğdu: kutla ve ne zaman gelebileceğini sor", // nieuw, nalezen
+    'c.together.b': "Birinin bebeği mi oldu? “Gefeliciteerd” de ya da bir kart gönder. Hollanda’da habersiz gidilmez: önce ne zaman gelebileceğini sor. Çoğu zaman sana üstünde pembe, mavi ya da beyaz küçük şekerler olan bir peksimet verirler. Küçük bir hediye hoştur ama şart değildir.", // nieuw, nalezen
+    'c.together.p': "Tebrikler! Ne zaman uğrayabilirim?", // nieuw, nalezen
+    'c.together.s': "Bir arkadaşının dün bebeği oldu. Bebeği görmek istiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.together.o1': "Kutlar ve ne zaman uygun olduğunu sorarsın.", // nieuw, nalezen
+    'c.together.o2': "Bu akşam bütün ailenle oraya gidersin.", // nieuw, nalezen
+    'c.together.o3': "Tekrar görüşene kadar hiçbir şey söylemezsin.", // nieuw, nalezen
+    'c.together.w': "İlk günler yoğun ve yorucudur. Randevulaşırsanız sana gerçekten vakit ayırabilirler.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "Alışveriş ve giysiler", // nieuw, nalezen
+    'l.foodday': "Her günkü yemek", // nieuw, nalezen
+    'w.brood': "ekmek", // nieuw, nalezen
+    'w.melk': "süt", // nieuw, nalezen
+    'w.kaas': "peynir", // nieuw, nalezen
+    'w.groente': "sebze", // nieuw, nalezen
+    'w.fruit': "meyve", // nieuw, nalezen
+    'w.rijst': "pirinç, pilav", // nieuw, nalezen
+    's.foodday.1': "Ben ekmek getiririm.", // nieuw, nalezen
+    's.foodday.2': "Meyve de ister misin?", // nieuw, nalezen
+    's.foodday.3': "Süt kalmadı.", // nieuw, nalezen
+    'c.foodday.q': "Molada ne yiyorsun?", // nieuw, nalezen
+    'c.foodday.a': "Peynirli ekmek. Ya sen?", // nieuw, nalezen
+    'c.foodday': "Burada öğle yemeği çoğu zaman soğuktur", // nieuw, nalezen
+    'c.foodday.b': "Hollanda’da birçok insan öğlen ekmek yer, çoğu zaman peynirle. Sıcak yemek genellikle akşam, saat altı civarındadır. Tabii istediğini yiyebilirsin. Yemekten önce insanlar birbirine “eet smakelijk” der.", // nieuw, nalezen
+    'c.foodday.p': "Afiyet olsun!", // nieuw, nalezen
+    'c.foodday.s': "Bir masaya oturuyorsun. Diğerleri yeni yemeye başlıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.foodday.o1': "“Eet smakelijk” der, sonra yersin.", // nieuw, nalezen
+    'c.foodday.o2': "Herkes yemeğini bitirene kadar beklersin.", // nieuw, nalezen
+    'c.foodday.o3': "Yemeğini alır ve ayrı bir yere oturursun.", // nieuw, nalezen
+    'c.foodday.w': "Bu küçük ve dostça bir alışkanlıktır. Çoğu zaman “jij ook” ya da “dank je” cevabını duyarsın.", // nieuw, nalezen
+    'l.supermarket': "Süpermarkette", // nieuw, nalezen
+    'w.supermarkt': "süpermarket", // nieuw, nalezen
+    'w.boodschappen': "alışveriş (ev için aldıkların)", // nieuw, nalezen
+    'w.boodschappenlijstje': "alışveriş listesi", // nieuw, nalezen
+    'w.mandje': "sepet", // nieuw, nalezen
+    'w.zelfscankassa': "self servis kasa (kendin okutur ve ödersin)", // nieuw, nalezen
+    'w.goedkoop': "ucuz", // nieuw, nalezen
+    's.supermarket.1': "Pirinç nerede?", // nieuw, nalezen
+    's.supermarket.2': "İşten sonra alışveriş yapıyorum.", // nieuw, nalezen
+    's.supermarket.3': "Bu peynir ucuz.", // nieuw, nalezen
+    'c.supermarket.q': "Fişi ister misiniz?", // nieuw, nalezen
+    'c.supermarket.a': "Evet, lütfen. Bir de poşet lütfen.", // nieuw, nalezen
+    'c.supermarket': "Self servis kasada kontrol normaldir", // nieuw, nalezen
+    'c.supermarket.b': "Birçok süpermarkette ürünleri kendin okutup ödeyebilirsin. Bazen bir çalışan birkaç ürününe bakar. Bu rastgeledir ve herkesin başına gelir. Okuturken bir şey ters mi gitti? Hemen söyle, birlikte çözersiniz.", // nieuw, nalezen
+    'c.supermarket.p': "Okuturken bana yardım eder misiniz?", // nieuw, nalezen
+    'c.supermarket.s': "Self servis kasada bir ürünü okutmadığını görüyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.supermarket.o1': "Ödemeden önce bir çalışandan yardım istersin.", // nieuw, nalezen
+    'c.supermarket.o2': "Öder ve gidersin, çünkü sadece bir ürün.", // nieuw, nalezen
+    'c.supermarket.o3': "Bütün eşyalarını bırakır ve gidersin.", // nieuw, nalezen
+    'c.supermarket.w': "Herkes bazen hata yapar. Kendin söylersen sorun olmaz.", // nieuw, nalezen
+    'l.clothes': "Giysi almak", // nieuw, nalezen
+    'w.kleren': "giysiler", // nieuw, nalezen
+    'w.broek': "pantolon", // nieuw, nalezen
+    'w.trui': "kazak", // nieuw, nalezen
+    'w.schoenen': "ayakkabılar", // nieuw, nalezen
+    'w.sokken': "çoraplar", // nieuw, nalezen
+    'w.shirt': "tişört", // nieuw, nalezen
+    's.clothes.1': "Siyah bir pantolon arıyorum.", // nieuw, nalezen
+    's.clothes.2': "Bu kazağın bir beden büyüğü var mı?", // nieuw, nalezen
+    's.clothes.3': "Bu ayakkabılar çok küçük.", // nieuw, nalezen
+    'c.clothes.q': "Yardımcı olabilir miyim?", // nieuw, nalezen
+    'c.clothes.a': "Evet, sıcak tutan bir kazak arıyorum.", // nieuw, nalezen
+    'c.clothes': "Ödemeden önce değişimi sor", // nieuw, nalezen
+    'c.clothes.b': "Evde olmadı mı? Birçok mağazada giysiyi değiştirebilirsin, ama üründe kusur yoksa mağaza buna mecbur değildir. O yüzden ödemeden önce sor. Fişi sakla ve fiyat etiketini koparma. İnternetten mi alıyorsun? O zaman genellikle 14 gün düşünme süren vardır.", // nieuw, nalezen
+    'c.clothes.p': "Olmazsa bunu değiştirebilir miyim?", // nieuw, nalezen
+    'c.clothes.s': "Oğluna pantolon alıyorsun. Bedenden emin değilsin. Ne yaparsın?", // nieuw, nalezen
+    'c.clothes.o1': "Değiştirilip değiştirilmediğini sorar, fişi saklarsın.", // nieuw, nalezen
+    'c.clothes.o2': "Etiketi keser ve fişi atarsın.", // nieuw, nalezen
+    'c.clothes.o3': "Üç beden alırsın, çünkü her mağaza geri alır.", // nieuw, nalezen
+    'c.clothes.w': "Her mağazanın kendi kuralları vardır. Fişle nerede ve ne zaman aldığını gösterirsin.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "Saat, aylar ve sayılar", // nieuw, nalezen
+    'l.clocktime': "Saat kaç?", // nieuw, nalezen
+    'w.klok': "saat (duvardaki)", // nieuw, nalezen
+    'w.kwartover': "sekizi çeyrek geçe (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "dokuza çeyrek kala (8:45)", // nieuw, nalezen
+    'w.halfacht': "yedi buçuk (7:30)", // nieuw, nalezen
+    'w.ochtend': "sabah", // nieuw, nalezen
+    'w.avond': "akşam", // nieuw, nalezen
+    's.clocktime.1': "Saat kaç?", // nieuw, nalezen
+    's.clocktime.2': "Saat yedi buçuk.", // nieuw, nalezen
+    's.clocktime.3': "Sekizi çeyrek geçe başlıyorum.", // nieuw, nalezen
+    'c.clocktime.q': "Yarın saat kaçta başlıyorsun?", // nieuw, nalezen
+    'c.clocktime.a': "Yedi buçukta. Otobüsle geliyorum.", // nieuw, nalezen
+    'c.clocktime': "“Half acht” 7:30’dur, 8:30 değil", // nieuw, nalezen
+    'c.clocktime.b': "Hollandaca “half acht” şu demek: saat sekize giden yolun yarısı, yani 7:30. Türkçede tam tersidir. Bu yüzden insanlar bazen bir saat geç gelir. Emin değil misin? Saati rakamla söyle ve doğru mu diye sor.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht, yani yedi otuz mu?", // nieuw, nalezen
+    'c.clocktime.s': "Biri “We beginnen om half negen” diyor. Saat kaçta başlarsın?", // nieuw, nalezen
+    'c.clocktime.o1': "8:30’da.", // nieuw, nalezen
+    'c.clocktime.o2': "9:30’da.", // nieuw, nalezen
+    'c.clocktime.o3': "9:00’da.", // nieuw, nalezen
+    'c.clocktime.w': "“Half negen” saat dokuza giden yolun yarısıdır. Yani 8:30.", // nieuw, nalezen
+    'l.months1': "Ocaktan hazirana", // nieuw, nalezen
+    'w.januari': "ocak", // nieuw, nalezen
+    'w.februari': "şubat", // nieuw, nalezen
+    'w.maart': "mart", // nieuw, nalezen
+    'w.april': "nisan", // nieuw, nalezen
+    'w.mei': "mayıs", // nieuw, nalezen
+    'w.juni': "haziran", // nieuw, nalezen
+    's.months1.1': "Doğum günüm martta.", // nieuw, nalezen
+    's.months1.2': "Mayısta bir hafta izinliyim.", // nieuw, nalezen
+    's.months1.3': "Sözleşmem bir haziranda başlıyor.", // nieuw, nalezen
+    'c.months1.q': "Doğum günün hangi ayda?", // nieuw, nalezen
+    'c.months1.a': "Nisanda. Ya seninki?", // nieuw, nalezen
+    'c.months1': "Önce gün, sonra ay", // nieuw, nalezen
+    'c.months1.b': "Hollanda’da önce gün, sonra ay, sonra yıl yazılır. Yani 3-5 üç mayıstır, beş mart değil. Hollandacada aylar küçük harfle yazılır. Bir tarihten emin değil misin? Ayı kelimeyle söyle.", // nieuw, nalezen
+    'c.months1.p': "Bu üç mayıs mı, beş mart mı?", // nieuw, nalezen
+    'c.months1.s': "Bir mektupta randevunun 4-6’da olduğu yazıyor. Ne zaman?", // nieuw, nalezen
+    'c.months1.o1': "Dört haziranda.", // nieuw, nalezen
+    'c.months1.o2': "Altı nisanda.", // nieuw, nalezen
+    'c.months1.o3': "Saat dörtle altı arasında.", // nieuw, nalezen
+    'c.months1.w': "Burada gün hep önce gelir. Yani 4-6 dört hazirandır.", // nieuw, nalezen
+    'l.months2': "Temmuzdan aralığa", // nieuw, nalezen
+    'w.juli': "temmuz", // nieuw, nalezen
+    'w.augustus': "ağustos", // nieuw, nalezen
+    'w.september': "eylül", // nieuw, nalezen
+    'w.oktober': "ekim", // nieuw, nalezen
+    'w.november': "kasım", // nieuw, nalezen
+    'w.december': "aralık", // nieuw, nalezen
+    's.months2.1': "Ağustosta tatile çıkıyorum.", // nieuw, nalezen
+    's.months2.2': "Aralıkta iş çok yoğun.", // nieuw, nalezen
+    's.months2.3': "Sözleşmem ekimde bitiyor.", // nieuw, nalezen
+    'c.months2.q': "Ne zaman tatile çıkıyorsun?", // nieuw, nalezen
+    'c.months2.a': "Temmuzda, iki hafta.", // nieuw, nalezen
+    'c.months2': "“Week 32” ne demek?", // nieuw, nalezen
+    'c.months2.b': "Hollandalılar sık sık hafta numarasıyla konuşur. Yılın her haftasının bir numarası vardır, 1’den 52 ya da 53’e kadar. Bunu işte, okulda ve bir paket ya da tamir planlanırken duyarsın. Numara telefonundaki takvimdedir. Ya da sadece tarihi sor.", // nieuw, nalezen
+    'c.months2.p': "Bu hangi tarih?", // nieuw, nalezen
+    'c.months2.s': "Biri “Ik kom in week 32” diyor. Ne zaman olduğunu bilmiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.months2.o1': "Hangi tarih olduğunu sorarsın.", // nieuw, nalezen
+    'c.months2.o2': "Bugünden 32 gün sayarsın.", // nieuw, nalezen
+    'c.months2.o3': "Evet der ve beklersin.", // nieuw, nalezen
+    'c.months2.w': "Hollandalılar da hafta numaralarına bakar. Tarihi sormak çok normaldir.", // nieuw, nalezen
+    'l.bignumbers': "Büyük sayılar", // nieuw, nalezen
+    'w.veertig': "kırk (40)", // nieuw, nalezen
+    'w.vijftig': "elli (50)", // nieuw, nalezen
+    'w.zestig': "altmış (60)", // nieuw, nalezen
+    'w.negentig': "doksan (90)", // nieuw, nalezen
+    'w.honderd': "yüz (100)", // nieuw, nalezen
+    'w.duizend': "bin (1000)", // nieuw, nalezen
+    's.bignumbers.1': "Orada yüz kutu var.", // nieuw, nalezen
+    's.bignumbers.2': "Bu elli euro.", // nieuw, nalezen
+    's.bignumbers.3': "Bin kişi geldi.", // nieuw, nalezen
+    'c.bignumbers.q': "Kaç tane var?", // nieuw, nalezen
+    'c.bignumbers.a': "Seksen. İki kez saydım.", // nieuw, nalezen
+    'c.bignumbers': "45: önce beş, sonra kırk", // nieuw, nalezen
+    'c.bignumbers.b': "Hollandacada önce son rakam söylenir: 45 “vijfenveertig” demektir. Bu yüzden 45 ile 54 kolayca karışır. Para, saat ya da adres mi söz konusu? Sayıyı yaz ve göster. Ya da karşındaki kişiden yazmasını iste.", // nieuw, nalezen
+    'c.bignumbers.p': "Sayıyı yazar mısınız?", // nieuw, nalezen
+    'c.bignumbers.s': "Şunu duyuyorsun: “Het kost vijfenzestig euro.” Bu kaç?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 euro.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 euro.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 euro.", // nieuw, nalezen
+    'c.bignumbers.w': "Önce beşi, sonra altmışı duyarsın. İkisi birlikte 65 eder.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "Doktorda", // nieuw, nalezen
+    'l.symptoms': "Neyin olduğunu söylemek", // nieuw, nalezen
+    'w.hoesten': "öksürmek", // nieuw, nalezen
+    'w.keelpijn': "boğaz ağrısı", // nieuw, nalezen
+    'w.oorpijn': "kulak ağrısı", // nieuw, nalezen
+    'w.jeuk': "kaşıntı", // nieuw, nalezen
+    'w.pijnstiller': "ağrı kesici", // nieuw, nalezen
+    'w.allergisch': "alerjik (vücudun bir şeye kötü tepki verir)", // nieuw, nalezen
+    's.symptoms.1': "İki haftadır öksürüyorum.", // nieuw, nalezen
+    's.symptoms.2': "Kolum kaşınıyor.", // nieuw, nalezen
+    's.symptoms.3': "Fındık ve cevize alerjim var.", // nieuw, nalezen
+    'c.symptoms.q': "Ne zamandan beri şikâyetiniz var?", // nieuw, nalezen
+    'c.symptoms.a': "Üç gündür. Kötüleşiyor.", // nieuw, nalezen
+    'c.symptoms': "Asistan neden aradığını sorar", // nieuw, nalezen
+    'c.symptoms.b': "Çoğu şikâyette önce kendi aile hekimini (huisarts) ararsın. Asistan neyin olduğunu ve ne zamandan beri olduğunu sorar. Bu normaldir: böylece ne kadar acil olduğunu bilir. O da bunu gizli tutmak zorundadır. Telefonda her şeyi anlatmak istemiyorsan bunun özel olduğunu söyle.", // nieuw, nalezen
+    'c.symptoms.p': "Aile hekiminden randevu almak istiyorum.", // nieuw, nalezen
+    'c.symptoms.s': "Doktoru arıyorsun. Asistan neyin olduğunu soruyor. Ne yaparsın?", // nieuw, nalezen
+    'c.symptoms.o1': "Neyin olduğunu ve ne zamandır sürdüğünü kısaca söylersin.", // nieuw, nalezen
+    'c.symptoms.o2': "Telefonu kapatır ve doğrudan hastaneye gidersin.", // nieuw, nalezen
+    'c.symptoms.o3': "Bunun onu ilgilendirmediğini söylersin.", // nieuw, nalezen
+    'c.symptoms.w': "Kısa bir cevapla sana daha iyi yardım edebilir ve ne kadar çabuk gelmen gerektiğini görür.", // nieuw, nalezen
+    'l.gpvisit': "Aile hekiminde", // nieuw, nalezen
+    'w.doktersassistente': "doktor asistanı", // nieuw, nalezen
+    'w.verwijzing': "sevk (aile hekiminden hastane için mektup)", // nieuw, nalezen
+    'w.specialist': "uzman doktor (hastanede tek bir alana bakan doktor)", // nieuw, nalezen
+    'w.bloedprikken': "kan almak (tahlil için)", // nieuw, nalezen
+    'w.bijsluiter': "prospektüs (ilaç kutusundaki kâğıt)", // nieuw, nalezen
+    'w.onderzoek': "muayene (doktor neyin olduğuna bakar)", // nieuw, nalezen
+    's.gpvisit.1': "Sevke ihtiyacım var mı?", // nieuw, nalezen
+    's.gpvisit.2': "Bu ilacı ne sıklıkla almalıyım?", // nieuw, nalezen
+    's.gpvisit.3': "Bir kez daha açıklar mısınız?", // nieuw, nalezen
+    'c.gpvisit.q': "İlaç kullanıyor musunuz?", // nieuw, nalezen
+    'c.gpvisit.a': "Evet, her sabah bir hap.", // nieuw, nalezen
+    'c.gpvisit': "Önce aile hekimin, sonra hastane", // nieuw, nalezen
+    'c.gpvisit.b': "Hastanedeki bir uzman için genellikle aile hekiminden sevk gerekir. Aile hekimine gitmek kendi payına (eigen risico) sayılmaz. Ama kan tahlili, ilaç ya da hastane, kendi payın bitene kadar sana para ödetebilir. Bu yüzden önceden sor. Acil bir durum mu? O zaman sevk gerekmez.", // nieuw, nalezen
+    'c.gpvisit.p': "Bu benim kendi payıma sayılır mı?", // nieuw, nalezen
+    'c.gpvisit.s': "Dizin haftalardır ağrıyor ve bir uzmana gitmek istiyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.gpvisit.o1': "Önce aile hekiminden randevu alırsın.", // nieuw, nalezen
+    'c.gpvisit.o2': "Gece acil servise gidersin.", // nieuw, nalezen
+    'c.gpvisit.o3': "112’yi arar ve bir uzman istersin.", // nieuw, nalezen
+    'c.gpvisit.w': "Aile hekimi çoğu zaman zaten yardım edebilir, edemezse sevk verir.", // nieuw, nalezen
+    'l.pregnancy': "Bebek beklemek", // nieuw, nalezen
+    'w.zwangerschap': "gebelik", // nieuw, nalezen
+    'w.verloskundige': "ebe (gebelikte ve doğumda sana yardım eder)", // nieuw, nalezen
+    'w.echo': "ultrason (karındaki bebeğin görüntüsü)", // nieuw, nalezen
+    'w.bevallen': "doğum yapmak", // nieuw, nalezen
+    'w.kraamzorg': "doğumdan sonra evde bakım (ilk günlerde)", // nieuw, nalezen
+    'w.consultatiebureau': "bebek sağlığı merkezi (bebeğinin nasıl büyüdüğüne bakarlar)", // nieuw, nalezen
+    's.pregnancy.1': "Eşim hamile.", // nieuw, nalezen
+    's.pregnancy.2': "Bir sonraki ultrason ne zaman?", // nieuw, nalezen
+    's.pregnancy.3': "Doğum sonrası bakımı nasıl ayarlarım?", // nieuw, nalezen
+    'c.pregnancy.q': "Bebek ne zaman geliyor?", // nieuw, nalezen
+    'c.pregnancy.a': "Eylülde. Bu ilk çocuğumuz.", // nieuw, nalezen
+    'c.pregnancy': "Bebek mi bekliyorsunuz? Ebeyi erken ara", // nieuw, nalezen
+    'c.pregnancy.b': "Hollanda’da normal bir gebelikte ebeye (verloskundige) gidilir. Onu doğrudan arayabilirsin, sevk gerekmez. Doğumdan sonraki ilk günlerde evine yardım için biri gelir (kraamzorg). Bunu erken ayarla, çünkü yer kalmayabilir. Sonra bebeğinle consultatiebureau’ya gidersin.", // nieuw, nalezen
+    'c.pregnancy.p': "Ebeden randevu almak istiyorum.", // nieuw, nalezen
+    'c.pregnancy.s': "Sen ya da eşin hamile. Önce ne yaparsın?", // nieuw, nalezen
+    'c.pregnancy.o1': "Bir ebeyi arar ve randevu alırsın.", // nieuw, nalezen
+    'c.pregnancy.o2': "Bebek neredeyse gelene kadar beklersin.", // nieuw, nalezen
+    'c.pregnancy.o3': "Hemen consultatiebureau’ya gidersin.", // nieuw, nalezen
+    'c.pregnancy.w': "Ebe her şeyin iyi olup olmadığına erken bakar ve ne ayarlaman gerektiğini söyler.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "Ev bulmak ve evini korumak", // nieuw, nalezen
+    'l.homesearch': "Ev aramak", // nieuw, nalezen
+    'w.appartement': "daire, apartman dairesi", // nieuw, nalezen
+    'w.woningcorporatie': "konut kurumu (uygun fiyatlı ev kiralar)", // nieuw, nalezen
+    'w.socialehuur': "sosyal konut (kirası daha düşük evler)", // nieuw, nalezen
+    'w.wachtlijst': "bekleme listesi", // nieuw, nalezen
+    'w.makelaar': "emlakçı (ev satar ya da kiralar)", // nieuw, nalezen
+    'w.bezichtiging': "ev gezme (eve bakmaya gidersin)", // nieuw, nalezen
+    's.homesearch.1': "İki odalı bir daire arıyorum.", // nieuw, nalezen
+    's.homesearch.2': "Bekleme listesi ne kadar uzun?", // nieuw, nalezen
+    's.homesearch.3': "Eve ne zaman bakabilirim?", // nieuw, nalezen
+    'c.homesearch.q': "Bekleme listesinde misiniz?", // nieuw, nalezen
+    'c.homesearch.a': "Evet, geçen yıldan beri.", // nieuw, nalezen
+    'c.homesearch': "Bugün kaydol, evi görmeden asla ödeme", // nieuw, nalezen
+    'c.homesearch.b': "Sosyal konut için çoğu zaman yıllarca beklenir. Bu yüzden henüz taşınmak istemesen bile olabildiğince erken kaydol. Her bölgenin kendi sitesi vardır. Sosyal medyadaki evlere dikkat et: evi görmeden ve sözleşme olmadan asla ödeme. Önce para isteyen kişi çoğu zaman dolandırıcıdır.", // nieuw, nalezen
+    'c.homesearch.p': "Ev arayan olarak kaydolmak istiyorum.", // nieuw, nalezen
+    'c.homesearch.s': "İnternette ucuz bir daire görüyorsun. Depozitoyu bugün, evi görmeden ödemen gerekiyor. Ne yaparsın?", // nieuw, nalezen
+    'c.homesearch.o1': "Hiçbir şey ödemez, önce evi görmek istersin.", // nieuw, nalezen
+    'c.homesearch.o2': "Çabuk ödersin, yoksa başkası alır.", // nieuw, nalezen
+    'c.homesearch.o3': "Yarısını şimdi, kalanını evi görünce ödersin.", // nieuw, nalezen
+    'c.homesearch.w': "Gerçek bir ev sahibi evi önce gösterir. Önceden ödersen paran çoğu zaman gider.", // nieuw, nalezen
+    'l.rentproblem': "Evinle ilgili bir sorun", // nieuw, nalezen
+    'w.verhuurder': "ev sahibi (evi sana kiralayan kişi ya da şirket)", // nieuw, nalezen
+    'w.huurverhoging': "kira artışı", // nieuw, nalezen
+    'w.huurcommissie': "kira komisyonu (sen ve ev sahibi anlaşamazsanız karar verir)", // nieuw, nalezen
+    'w.servicekosten': "aidat (kiranın dışında ödenen para, örneğin merdiven temizliği için)", // nieuw, nalezen
+    'w.onderhoud': "bakım (bir şeyi iyi durumda tutmak)", // nieuw, nalezen
+    'w.buren': "komşular", // nieuw, nalezen
+    's.rentproblem.1': "Isıtma çalışmıyor.", // nieuw, nalezen
+    's.rentproblem.2': "Tamir etmeye ne zaman geliyorsunuz?", // nieuw, nalezen
+    's.rentproblem.3': "Kira artışını anlamıyorum.", // nieuw, nalezen
+    'c.rentproblem.q': "Evdeki sorun nedir?", // nieuw, nalezen
+    'c.rentproblem.a': "Yatak odasında küf var. Fotoğraflarım var.", // nieuw, nalezen
+    'c.rentproblem': "Bir şey mi bozuldu? Ev sahibine yazılı bildir", // nieuw, nalezen
+    'c.rentproblem.b': "Küf, su sızıntısı ya da bozuk ısıtma mı var? Ev sahibine e-posta ya da mektupla, fotoğraf ve tarihle bildir. Bir kopyasını sakla. Altı hafta içinde, acilse daha çabuk tamir iste. Hiçbir şey olmuyor mu? Birçok evde Huurcommissie’ye gidebilirsin. Kirayı ödemeyi öylece bırakma, çünkü evini kaybedebilirsin. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.rentproblem.p': "Bugün size fotoğraflı bir e-posta gönderiyorum.", // nieuw, nalezen
+    'c.rentproblem.s': "Isıtma bir haftadır bozuk. Aradın ama hiçbir şey olmuyor. Ne yaparsın?", // nieuw, nalezen
+    'c.rentproblem.o1': "Tarihli bir e-posta gönderir, kopyasını saklarsın.", // nieuw, nalezen
+    'c.rentproblem.o2': "Ev tekrar ısınana kadar kira ödemezsin.", // nieuw, nalezen
+    'c.rentproblem.o3': "Baharı beklersin, çünkü hava ısınacak.", // nieuw, nalezen
+    'c.rentproblem.w': "Yazılı olunca ne zaman bildirdiğini kanıtlayabilirsin. Daha sonra yardım istersen buna ihtiyacın olur.", // nieuw, nalezen
+    'l.energybill': "Enerji faturası", // nieuw, nalezen
+    'w.energierekening': "enerji faturası (elektrik ve gaz için)", // nieuw, nalezen
+    'w.gas': "gaz (yemek pişirmek ve ısınmak için)", // nieuw, nalezen
+    'w.energiecontract': "enerji sözleşmesi", // nieuw, nalezen
+    'w.termijnbedrag': "aylık ön ödeme (her ay önceden ödediğin tutar)", // nieuw, nalezen
+    'w.verbruik': "tüketim (ne kadar kullandığın)", // nieuw, nalezen
+    'w.zuinig': "tutumlu (sadece gerektiği kadar kullanan)", // nieuw, nalezen
+    's.energybill.1': "Işığı kapat, tasarruf olur.", // nieuw, nalezen
+    's.energybill.2': "Aylık ön ödemem çok yüksek.", // nieuw, nalezen
+    's.energybill.3': "Ne kadar gaz kullanıyoruz?", // nieuw, nalezen
+    'c.energybill.q': "Faturan neden bu kadar yüksek?", // nieuw, nalezen
+    'c.energybill.a': "Soğuk bir kıştı.", // nieuw, nalezen
+    'c.energybill': "Ödeyemediğin bir fatura mı var? Hemen ara", // nieuw, nalezen
+    'c.energybill.b': "Gaz ve elektrik için her ay sabit bir tutar ödersin. Yılda bir kez gerçekte ne kadar kullandığını görürsün. O zaman para geri alırsın ya da ek ödeme yaparsın. Bir kerede çok mu fazla? Hemen enerji şirketini ara ve taksitle ödeyip ödeyemeyeceğini sor. Belediye de sana ücretsiz yardım edebilir.", // nieuw, nalezen
+    'c.energybill.p': "Taksitle ödeyebilir miyim?", // nieuw, nalezen
+    'c.energybill.s': "Enerji için 400 euro daha ödemen gerekiyor. O kadar paran yok. Ne yaparsın?", // nieuw, nalezen
+    'c.energybill.o1': "Hemen arar ve taksitle ödemeyi sorarsın.", // nieuw, nalezen
+    'c.energybill.o2': "Mektubu kaldırır ve sonrakini açmazsın.", // nieuw, nalezen
+    'c.energybill.o3': "İnternette birinden çabucak borç alırsın.", // nieuw, nalezen
+    'c.energybill.w': "Şirketler taksidi çoğu zaman kabul eder. Beklersen üstüne masraf eklenir.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD ve yardımlar", // nieuw, nalezen
+    'l.digidlogin': "DigiD’in", // nieuw, nalezen
+    'w.digid': "DigiD (devlet kurumları için giriş hesabın)", // nieuw, nalezen
+    'w.activeren': "etkinleştirmek (çalışır hale getirmek)", // nieuw, nalezen
+    'w.activeringscode': "etkinleştirme kodu (mektupla gelir)", // nieuw, nalezen
+    'w.machtigen': "yetki vermek (birinin senin yerine iş yapmasına izin vermek)", // nieuw, nalezen
+    'w.loket': "gişe (bir kurumda sana yardım edilen yer)", // nieuw, nalezen
+    'w.berichtenbox': "mesaj kutusu (devletten gelen dijital postayı okuduğun yer)", // nieuw, nalezen
+    's.digidlogin.1': "DigiD başvurusu yapmak istiyorum.", // nieuw, nalezen
+    's.digidlogin.2': "Etkinleştirme kodu henüz gelmedi.", // nieuw, nalezen
+    's.digidlogin.3': "Hangi gişeye gitmeliyim?", // nieuw, nalezen
+    'c.digidlogin.q': "DigiD’ini biraz kullanabilir miyim?", // nieuw, nalezen
+    'c.digidlogin.a': "Hayır, o sadece benim.", // nieuw, nalezen
+    'c.digidlogin': "Yardım mı lazım? Yetki ver, DigiD’ini paylaşma", // nieuw, nalezen
+    'c.digidlogin.b': "DigiD ile devlet kurumlarına, vergi dairesine ve sağlık sigortana giriş yaparsın. DigiD’in kimdeyse yardımlarını değiştirebilir ve bilgilerini görebilir. Bu yüzden onu kimseye verme, ailene bile. Birinin yardım etmesini mi istiyorsun? O kişiye yetki verebilirsin (machtigen): o zaman kendi DigiD’ini kullanır. Birçok kütüphane de ücretsiz yardım eder.", // nieuw, nalezen
+    'c.digidlogin.p': "DigiD’imi kimseye vermem.", // nieuw, nalezen
+    'c.digidlogin.s': "Bir arkadaşın senin için form doldurmak istiyor ve DigiD şifreni soruyor. Ne yaparsın?", // nieuw, nalezen
+    'c.digidlogin.o1': "Kendin giriş yaparsın ve birlikte yaparsınız.", // nieuw, nalezen
+    'c.digidlogin.o2': "Şifreyi mesajla gönderirsin.", // nieuw, nalezen
+    'c.digidlogin.o3': "Sonrası için bir kâğıda yazarsın.", // nieuw, nalezen
+    'c.digidlogin.w': "Böylece bilgilerin senin kontrolünde kalır ve yine de yardım alırsın.", // nieuw, nalezen
+    'l.childmoney': "Çocuk parası ve yardımlar", // nieuw, nalezen
+    'w.kinderbijslag': "çocuk parası (SVB’nin anne babalara verdiği para)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "çocuk bakımı yardımı (masrafların bir kısmı için)", // nieuw, nalezen
+    'w.kwartaal': "üç aylık dönem", // nieuw, nalezen
+    'w.schatten': "tahmin etmek (aşağı yukarı ne kadar olduğunu söylemek)", // nieuw, nalezen
+    'w.stopzetten': "durdurmak, iptal etmek (bir yardımı ya da aboneliği)", // nieuw, nalezen
+    'w.ouders': "anne baba", // nieuw, nalezen
+    's.childmoney.1': "Yardım alma hakkım var mı?", // nieuw, nalezen
+    's.childmoney.2': "Çocuk parası için başvurmak istiyorum.", // nieuw, nalezen
+    's.childmoney.3': "Gelirim arttı.", // nieuw, nalezen
+    'c.childmoney.q': "Bu yıl ne kadar kazanıyorsunuz?", // nieuw, nalezen
+    'c.childmoney.a': "Tam bilmiyorum. Tahmin ediyorum.", // nieuw, nalezen
+    'c.childmoney': "Gelirin mi arttı? Bildir, yoksa sonra geri ödersin", // nieuw, nalezen
+    'c.childmoney.b': "Yardım (toeslag), kira, sağlık sigortası ya da çocuk bakımı gibi masraflar içindir. Ne kadar aldığın gelirine ve seninle kimin oturduğuna bağlıdır. Daha çok mu kazanacaksın ya da yanına biri mi taşınıyor? Bunu dört hafta içinde bildir, yoksa sonra çok para geri ödemen gerekebilir. Çocuk parası başkadır: ona SVB’den başvurursun ve gelirine bağlı değildir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.childmoney.p': "Yeni gelirimi bildirmek istiyorum.", // nieuw, nalezen
+    'c.childmoney.s': "Daha çok saat çalışacaksın. Kira yardımı alıyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.childmoney.o1': "Yeni gelirini hemen bildirirsin.", // nieuw, nalezen
+    'c.childmoney.o2': "Vergi dairesinden mektup beklersin.", // nieuw, nalezen
+    'c.childmoney.o3': "Bunu yılın sonunda bildirirsin.", // nieuw, nalezen
+    'c.childmoney.w': "O zaman tutar yine doğru olur ve sonra yüksek bir fatura gelmez.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "Evde güvende", // nieuw, nalezen
+    'l.homesafe': "Ev güvenli değilse", // nieuw, nalezen
+    'w.ruzie': "kavga, tartışma", // nieuw, nalezen
+    'w.slaan': "vurmak, dövmek", // nieuw, nalezen
+    'w.verbieden': "yasaklamak (bir şeye izin olmadığını söylemek)", // nieuw, nalezen
+    'w.opsluiten': "birini kilitlemek", // nieuw, nalezen
+    'w.huilen': "ağlamak", // nieuw, nalezen
+    'w.huiselijkgeweld': "ev içi şiddet (eşinden ya da ailenden gelen şiddet)", // nieuw, nalezen
+    's.homesafe.1': "Eve gitmeye korkuyorum.", // nieuw, nalezen
+    's.homesafe.2': "Bu benim suçum değil.", // nieuw, nalezen
+    's.homesafe.3': "Biriyle konuşabilir miyim?", // nieuw, nalezen
+    'c.homesafe.q': "Evde her şey yolunda mı?", // nieuw, nalezen
+    'c.homesafe.a': "Hayır, iyi değil. Konuşmak istiyorum.", // nieuw, nalezen
+    'c.homesafe': "Evde güvende değil misin? Veilig Thuis gece gündüz dinler", // nieuw, nalezen
+    'c.homesafe.b': "Vurmak, tehdit etmek, birini kilitlemek ya da parasını almak asla yasal değildir, bunu yapan eşin ya da ailen olsa bile. Bu senin suçun değil. Veilig Thuis’i gece gündüz ücretsiz arayabilirsin: 0800-2000. Adını söylemek zorunda değilsin. Şu anda tehlike mi var? 112’yi ara.", // nieuw, nalezen
+    'c.homesafe.p': "Yardıma ihtiyacım var. Güvende değilim.", // nieuw, nalezen
+    'c.homesafe.s': "Bir kadın arkadaşın, eşinin onu dövdüğünü anlatıyor. Ne yaparsın?", // nieuw, nalezen
+    'c.homesafe.o1': "Dinler ve ona Veilig Thuis’ten söz edersin.", // nieuw, nalezen
+    'c.homesafe.o2': "Bunun özel bir konu olduğunu söylersin.", // nieuw, nalezen
+    'c.homesafe.o3': "Eşine gider ve ona kızarsın.", // nieuw, nalezen
+    'c.homesafe.w': "Ne yapacağına o karar verir. Dinleyerek ve yardımın nerede olduğunu bilerek yardım edersin. Sen de danışmak için arayabilirsin.", // nieuw, nalezen
+    'l.safehelp': "Yardım almak", // nieuw, nalezen
+    'w.wijkteam': "mahalle ekibi (evdeki sorunlarda ücretsiz yardım eder)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "sosyal hizmet uzmanı", // nieuw, nalezen
+    'w.opvang': "sığınma evi (bir süre için güvenli yer)", // nieuw, nalezen
+    'w.scheiding': "boşanma", // nieuw, nalezen
+    'w.aangiftedoen': "şikâyetçi olmak (poliste)", // nieuw, nalezen
+    'w.steunen': "destek olmak", // nieuw, nalezen
+    's.safehelp.1': "Bu görüşme gizli mi?", // nieuw, nalezen
+    's.safehelp.2': "Şikâyetçi olmak istiyorum.", // nieuw, nalezen
+    's.safehelp.3': "Bu gece nerede uyuyabilirim?", // nieuw, nalezen
+    'c.safehelp.q': "Birinin sizinle gelmesini ister misiniz?", // nieuw, nalezen
+    'c.safehelp.a': "Evet, lütfen. Yalnız gitmek istemem.", // nieuw, nalezen
+    'c.safehelp': "Oturma iznin için mi korkuyorsun? Önce danış", // nieuw, nalezen
+    'c.safehelp.b': "Bazı insanlar, oturma izinleri ona bağlı olduğu için şiddet uygulayan eşiyle kalır. Ev içi şiddet mağdurları için özel kurallar vardır: bazen kendi iznini alabilirsin. Bu yüzden bununla seni korkutmalarına izin verme. Senin için neyin geçerli olduğunu Veilig Thuis’e ya da bir avukata sor. Sığınma evi sana, çocuklarınla birlikte de, güvenli bir uyuma yeri verebilir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
+    'c.safehelp.p': "Bir avukatla konuşabilir miyim?", // nieuw, nalezen
+    'c.safehelp.s': "Evde biri “Gidersen seni ülkeden atarlar” diyor. Ne yaparsın?", // nieuw, nalezen
+    'c.safehelp.o1': "Doğru mu diye Veilig Thuis’e ya da avukata sorarsın.", // nieuw, nalezen
+    'c.safehelp.o2': "Buna inanır ve artık bundan söz etmezsin.", // nieuw, nalezen
+    'c.safehelp.o3': "Huzur olsun diye pasaportunu verirsin.", // nieuw, nalezen
+    'c.safehelp.w': "Tehdit, yasa demek değildir. Kuralları bilen biri sana ne yapabileceğini söyler.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "Acil durumda", // nieuw, nalezen
+    'l.nlalert': "Telefonunda bir uyarı", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (telefonuna gelen devlet uyarısı)", // nieuw, nalezen
+    'w.binnenblijven': "içeride kalmak", // nieuw, nalezen
+    'w.nieuws': "haberler", // nieuw, nalezen
+    'w.evacueren': "tahliye etmek (tehlikeli bir yerden çıkmak)", // nieuw, nalezen
+    'w.ramp': "felaket", // nieuw, nalezen
+    'w.overstroming': "sel, su baskını", // nieuw, nalezen
+    's.nlalert.1': "İçeride kalın ve pencereleri kapatın.", // nieuw, nalezen
+    's.nlalert.2': "Mesajda ne yazıyor?", // nieuw, nalezen
+    's.nlalert.3': "Komşuları da uyar.", // nieuw, nalezen
+    'c.nlalert.q': "Telefonum çok ses çıkarıyor. Bu ne?", // nieuw, nalezen
+    'c.nlalert.a': "Bu bir NL-Alert. Mesajı oku.", // nieuw, nalezen
+    'c.nlalert': "NL-Alert ne olduğunu ve ne yapacağını söyler", // nieuw, nalezen
+    'c.nlalert.b': "Yakınında tehlike mi var, örneğin büyük bir yangından duman mı? O zaman telefonun yüksek bir ses çıkarır ve bir mesaj gösterir: NL-Alert. Mesajda ne olduğu ve ne yapman gerektiği yazar. Bunu hemen yap ve okuyamayan insanlara yardım et. Bazen bu bir testtir: o zaman bir şey yapmana gerek olmadığı yazar.", // nieuw, nalezen
+    'c.nlalert.p': "Şimdi ne yapmalıyız?", // nieuw, nalezen
+    'c.nlalert.s': "NL-Alert alıyorsun ama Hollandacayı anlamıyorsun. Ne yaparsın?", // nieuw, nalezen
+    'c.nlalert.o1': "Hemen birine sorar ya da çevirirsin.", // nieuw, nalezen
+    'c.nlalert.o2': "Kapatırsın, çünkü kesin reklamdır.", // nieuw, nalezen
+    'c.nlalert.o3': "112’yi arar ve mesajın anlamını sorarsın.", // nieuw, nalezen
+    'c.nlalert.w': "Mesaj güvenliğin için önemli olabilir. 112 yalnızca birinin hemen yardıma ihtiyacı olduğunda içindir.", // nieuw, nalezen
+    'l.emergencykit': "Üç gün için hazırlık", // nieuw, nalezen
+    'w.noodpakket': "acil durum çantası (elektrik ya da su olmadığında gereken şeyler)", // nieuw, nalezen
+    'w.stroomuitval': "elektrik kesintisi", // nieuw, nalezen
+    'w.radio': "radyo", // nieuw, nalezen
+    'w.deken': "battaniye", // nieuw, nalezen
+    'w.houdbaar': "uzun süre dayanan (çabuk bozulmayan)", // nieuw, nalezen
+    'w.powerbank': "taşınabilir şarj cihazı (telefonu prizsiz şarj eder)", // nieuw, nalezen
+    's.emergencykit.1': "Elektrik kesildi.", // nieuw, nalezen
+    's.emergencykit.2': "El fenerin var mı?", // nieuw, nalezen
+    's.emergencykit.3': "Üç günlük suyumuz var.", // nieuw, nalezen
+    'c.emergencykit.q': "Evinde acil durum çantası var mı?", // nieuw, nalezen
+    'c.emergencykit.a': "Evet, içinde su, yemek ve radyo var.", // nieuw, nalezen
+    'c.emergencykit': "Üç günlük su ve yemek", // nieuw, nalezen
+    'c.emergencykit.b': "Devlet herkesten elektriksiz ya da susuz üç güne hazır olmasını istiyor. Evde şunları hazırla: su (kişi başı günde üç litre), uzun süre dayanan yiyecek, el feneri, pilli radyo, sıcak battaniyeler ve biraz nakit para. Hepsini bir kerede almak zorunda değilsin. Ailenle nerede buluşacağınızı da kararlaştır.", // nieuw, nalezen
+    'c.emergencykit.p': "Evde yeterince suyumuz var mı?", // nieuw, nalezen
+    'c.emergencykit.s': "Acil durum çantası hazırlamak istiyorsun ama paran az. Ne yaparsın?", // nieuw, nalezen
+    'c.emergencykit.o1': "Suyla başlar ve her hafta bir şey alırsın.", // nieuw, nalezen
+    'c.emergencykit.o2': "Borç alır ve bu hafta her şeyi alırsın.", // nieuw, nalezen
+    'c.emergencykit.o3': "Hiçbir şey yapmazsın, çünkü burada olmaz.", // nieuw, nalezen
+    'c.emergencykit.w': "Çoğu zaman evinde zaten çok şey vardır. Her küçük adım işe yarar.", // nieuw, nalezen
   },
 };
 
