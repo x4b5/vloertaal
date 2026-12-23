@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Hand, Move, PAL, SKIN, Shade } from '../kit';
 
 /** A rising curl of steam (a wavy line) from (x, y) upwards. */
@@ -25,7 +25,7 @@ export default {
       <path d="M44 88V120M96 88V120M60 76Q70 84 80 76" fill="none" stroke={PAL.navyShade} strokeWidth="2" />
       <path d="M56 74H84L80 80H60Z" fill={PAL.slate} />
       <g transform="translate(70 76) scale(0.52) translate(-60 -96)">
-        <CastHead who="jada" expr="pleased" squint gaze={[0, 0]} bold />
+        <Kop who="jada" bare expr="pleased" gaze={[0, 0]} />
       </g>
       {/* The knitted hat */}
       <path d="M53 40Q53 18 70 18Q87 18 87 40Z" fill={PAL.red} />

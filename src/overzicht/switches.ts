@@ -28,7 +28,7 @@ export const SWITCHES: Switch[] = [
   { naam: 'Tekenstijl "Inkt en kleur"', on: INK_LIVE, file: 'src/lib/inkStyle.ts (INK_LIVE)', aan: 'De tekeningen hebben een inktlijn, warmere kleuren en geen glans. Veiligheidsborden blijven zoals ze zijn.', uit: 'Alle tekeningen zijn in de gewone stijl.', proef: 'vloertaal.nl/?inkt=0 (weer aan met ?inkt=1)' },
   { naam: 'België: spoor Taal', on: BE_TAAL_LIVE, file: 'src/content/taalBe/live.ts (BE_TAAL_LIVE)', aan: 'Wie België kiest, krijgt Vlaamse woorden en tips.', uit: 'Iedereen krijgt de Nederlandse woorden.' },
   { naam: 'België: spoor Werkregels', on: BE_RULES_LIVE, file: 'src/content/regels/be/live.ts (BE_RULES_LIVE)', aan: 'Wie België kiest, krijgt de Belgische regels.', uit: 'Iedereen krijgt de Nederlandse regels.' },
-  { naam: 'Regio Zuid-Limburg', on: REGIONS_LIVE, file: 'src/content/regio/index.ts (REGIONS_LIVE)', aan: 'In Instellingen is de regio te kiezen, met de sociale kaart.', uit: 'De regio is niet te kiezen. Wacht op controle (docs/regio-controle.md).' },
+  { naam: 'Regio Zuid-Limburg', on: REGIONS_LIVE, file: 'src/content/regio/index.ts (REGIONS_LIVE)', aan: 'In Instellingen is de regio te kiezen, met de sociale kaart.', uit: 'De regio is niet te kiezen.' },
 ];
 
 /** What an address can switch on or open, on vloertaal.nl. */

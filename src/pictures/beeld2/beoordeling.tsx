@@ -35,7 +35,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={34} cy={105} rx={26} ry={3.5} />
       <Figure who="jada" x={26} y={104} s={0.86} step={0.5} expr="pleased" gaze={[1, 0.1]}
-        near={[[13, -55], [21, -45]]} far={[[5, -56], [15, -48]]}>
+        near={[[8, -57], [18.6, -46.6]]} far={[[5, -56], [15, -48]]}>
         <Box x={8} y={-66} w={26} h={22} depth={8} />
       </Figure>
       <Bust who="henk" x={92} y={122} scale={0.62} expr="thinking" flip bold reach={[

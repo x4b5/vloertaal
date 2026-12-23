@@ -46,7 +46,7 @@ export default {
       <Ground cx={56} cy={104} rx={40} ry={3.6} />
       <Pose who="amina" x={60} y={71} s={1.3} lean={2} expr="neutral" gaze={[1, 0.1]}
         near={[[5, 21], [-16, 21.6]]} far={[[1, 21], [-19, 21.6]]} nearFoot={160} farFoot={160}
-        nearArm={[[12, -12], [17, 3]]} farArm={[[8, -12], [13, 3]]}
+        nearArm={[[8, -13], [13, -1.6]]} farArm={[[11, -13], [10, -0.4]]}
       />
     </g>
   ),
@@ -96,7 +96,7 @@ export default {
       <Ground cx={60} cy={104} rx={24} ry={3.6} />
       <Pose who="bram" x={60} y={66.5} s={0.88} lean={-12} tilt={-14} expr="pleased" gaze={[0.5, -1]}
         near={[[4, 21], [5, 40.5]]} far={[[-2, 21], [-3, 40.5]]}
-        nearArm={[[2, -44], [4, -58]]} farArm={[[-12, -41], [-16, -55]]}
+        nearArm={[[2, -44], [4, -56]]} farArm={[[-12, -41], [-15.4, -52.6]]}
       />
     </g>
   ),

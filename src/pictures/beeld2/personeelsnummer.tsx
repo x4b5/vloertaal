@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 
 /** The number as a short barcode (no digits: docs/tekenstijl.md "No text in pictures"), from (x, y), h tall. */
 function Code({ x, y, h, k = 1 }: { x: number; y: number; h: number; k?: number }) {
@@ -40,7 +40,7 @@ export default {
         <path d="M42 64A4 4 0 0 1 46 60H104A4 4 0 0 1 108 64V71H42Z" fill={PAL.orange} />
         <rect x="47" y="75" width="25" height="27" rx="2.5" fill="#e3f5ff" />
         <g transform={`translate(47 75) scale(${25 / 106}) translate(-7 2)`}>
-          <CastHead who="bram" expr="pleased" />
+          <Kop who="bram" expr="pleased" />
         </g>
         {glow(90, 88, 16, 12.5)}
         <Code x={78} y={79} h={18} k={0.86} />

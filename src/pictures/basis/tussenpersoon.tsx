@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust, StrangerBust } from '../bust';
-import { Hand, Move, PAL, SKIN, limb } from '../kit';
+import { Hand, Move, PAL, SKIN } from '../kit';
+import { tube } from '../leven/vorm';
 import { HardHat } from '../gear';
 
 /** A gold coin, seen a little from the side. */
@@ -21,9 +22,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The middleman: his far arm, bent, holds up the hard hat, the other hand open for the money */}
       <StrangerBust x={82} y={124} scale={0.58} />
-      <path d={limb([101, 108], [112, 84], 10, 8.6)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <path d={limb([112, 84], [105, 58], 8.6, 7)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <circle cx="112" cy="84" r="4.2" fill={PAL.slate} />
+      <path d={tube([[101, 108], [112, 86], [105, 58]], [[0, 10], [0.5, 9.4], [1, 7]], { round: true })} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
       <HardHat x={101} y={46.5} s={0.34} />
       <Hand pose="grip" x={105} y={56} rotate={-10} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={8} />
       <Hand pose="side" x={84} y={113} rotate={-86} scale={0.5} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={30} />
@@ -32,7 +31,7 @@ export default {
         {coin(66, 102)}
       </Move>
       {/* Jada, who pays: her fingers just letting go of the coin */}
-      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 43, y: 92, rotate: 100, scale: 0.42, elbow: [47, 116] }]} />
+      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 47, y: 98, rotate: 84, scale: 0.42, elbow: [43, 119] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

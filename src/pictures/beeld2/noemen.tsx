@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Bubble, PAL } from '../kit';
 import { Bust } from '../bust';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 
 export default {
   // "noemen": to say, to name (your name, your number) — Jada talks; in her speech bubble is a small
@@ -13,7 +13,7 @@ export default {
         <rect x="52" y="16" width="52" height="38" rx="3" fill={PAL.white} />
         <rect x="55" y="19" width="23" height="32" rx="2" fill={PAL.yellowLight} />
         <g transform={`translate(55 19) scale(${23 / 106}) translate(-7 6)`}>
-          <CastHead who="jada" expr="pleased" />
+          <Kop who="jada" expr="pleased" />
         </g>
         <path d="M83 28H99M83 38H95" stroke={PAL.line} strokeWidth="3.4" />
       </Bubble>

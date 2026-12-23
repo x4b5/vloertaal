@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, Hand, Motion, Move, PAL, SKIN, Shade, limb } from '../kit';
 import { Lying } from '../liggend';
 
@@ -24,10 +24,10 @@ export default {
           <path d="M50.4 38.6L52 82M69.6 38.6L68 82" stroke={PAL.silver} strokeWidth="3" />
         </Move>
         {/* Henk on his back, eyes closed */}
-        <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<CastHead who="henk" emotion="rest" gaze={[0, 0]} />} />
+        <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<Kop who="henk" emotion="rest" gaze={[0, 0]} />} />
         <Move kind="fast" dy={-20}>
           <g transform="translate(60 39) scale(.42) translate(-60 -96)">
-            <CastHead who="bram" expr="neutral" gaze={[0, 1]} bold collar />
+            <Kop who="bram" expr="neutral" gaze={[0, 1]} collar />
           </g>
           {/* His arms straight down from both shoulders, the two flat hands on the chest, one on the other */}
           <path d={limb([46.6, 44.6], [55, 74], 9.4, 7.4)} fill={PAL.blue} />

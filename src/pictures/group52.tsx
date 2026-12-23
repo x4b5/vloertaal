@@ -153,7 +153,7 @@ export default {
       <Ground cx={40} cy={105} rx={26} ry={3.5} />
       <Move kind="from" dx={-26} once>
         {/* Jada walks with the box in her arms (style B: the cast's whole figure) */}
-        <Figure who="jada" x={36} y={105} s={0.86} step={0.7} near={[[15, -60], [22, -55]]} far={[[-6, -60], [4, -57]]}>
+        <Figure who="jada" x={36} y={105} s={0.86} step={0.7} near={[[6, -59], [18, -54]]} far={[[12, -59], [22, -53]]}>
           <Box x={2} y={-71} w={23} h={18} depth={7} />
         </Figure>
       </Move>

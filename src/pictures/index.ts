@@ -1,6 +1,6 @@
 import { createElement, isValidElement, useSyncExternalStore, type CSSProperties, type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Bust, Figure } from './bust';
+import { CAST_SIZE } from './bustBody';
 import units from './units';
 import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
@@ -125,8 +125,7 @@ export function pictureCast(id: string): CharacterId | undefined {
     if (Array.isArray(node)) { node.forEach(walk); return; }
     if (!isValidElement(node)) return;
     const props = node.props as { who?: CharacterId | 'stranger'; scale?: number; s?: number; children?: unknown };
-    // A whole figure (Figure, style B) counts as a bust of about half its scale: the same person.
-    const scale = node.type === Bust ? props.scale ?? 0.7 : node.type === Figure ? (props.s ?? 1) / 2 : 0;
+    const scale = CAST_SIZE.get(node.type)?.(props) ?? 0;
     if (scale && props.who && props.who !== 'stranger' && (!best || scale > best.scale)) best = { who: props.who, scale };
     walk(props.children);
   };

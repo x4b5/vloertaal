@@ -1,5 +1,5 @@
 import { useId, type JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, Hand, PAL, SKIN, Shine, limb } from '../kit';
 
 /** The bust's torso outline (as kit.tsx BUST), in the bust's own 120 x 140 box. */
@@ -40,7 +40,7 @@ export default {
             <path d="M50 105L60 122M70 105L60 122M60 122V134" fill="none" stroke={PAL.paperShade} strokeWidth="2.4" />
             <rect x="66" y="112" width="3" height="9" rx="1.4" fill={PAL.blue} />
           </g>
-          <CastHead who="amina" expr="pleased" bold gaze={[0, 0]} />
+          <Kop who="amina" expr="pleased" gaze={[0, 0]} />
         </g>
         {/* Her hand with the mirror */}
         <g transform="translate(-12 8) rotate(-30 70 64)">

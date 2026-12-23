@@ -67,8 +67,8 @@ describe('regions: the model', () => {
     for (const id of ['rg.zl.u', 'rg.zl.l.1', 'rg.zl.w.grens', 'rg.zl.c.1.p', 'rg.zl.k.ggd', 'u.pay', 'l.hello']) expect(trackOfId(id), id).toBe('taal');
   });
 
-  it('is offered in Settings only where it is on (off in production until the map is checked)', () => {
-    expect(REGIONS_LIVE).toBe(false);
+  it('is offered in Settings only where it is on (on for everyone since 23 December 2026)', () => {
+    expect(REGIONS_LIVE).toBe(true);
     const ctx = { helpLang: true, gender: true, preview: false, install: false, offline: false };
     expect(settingsRows('me', ctx)).not.toContain('region');
     expect(settingsRows('me', { ...ctx, region: true })).toEqual(['language', 'gender', 'sector', 'region', 'country', 'english', 'certificates', 'kaart']);
@@ -340,8 +340,8 @@ describe('Sociale kaart Zuid-Limburg', () => {
     expect(by('rg.zl.k.refugeeteam')).toMatchObject({ area: ['mh'] });
     expect(by('rg.zl.k.refugeeteam').when).toContain('Maastricht en het Heuvelland');
     expect(by('rg.zl.k.buurtteamsheerlen').name).toBe('Buurtteams Heerlen');
-    expect(by('rg.zl.k.adelante')).toMatchObject({ category: 'zorg' });
-    expect(by('rg.zl.k.adelante').when).toMatch(/alleen met een verwijzing/i);
+    // Not on the map while their sites cannot be opened to check them (docs/regio-controle.md, fourth round).
+    for (const id of ['rg.zl.k.adelante', 'rg.zl.k.domijnen']) expect(by(id), id).toBeUndefined();
     // No corporation by name (the map sends to thuisinlimburg.nl), no "Werkplein".
     const all = zlSocialMap.map((e) => `${e.name} ${e.when}`).join(' ');
     for (const name of ['Maasvallei', 'Wonen Limburg', 'ZOwonen', 'Woonpunt', 'Servatius', 'HEEMwonen', 'Weller', 'Krijtland', 'Werkplein']) expect(all).not.toContain(name);
@@ -364,9 +364,8 @@ describe('Sociale kaart Zuid-Limburg', () => {
     ).toEqual([]);
   });
 
-  it('only goes live when every row is checked on its own site', () => {
-    if (REGIONS_LIVE) expect(zlSocialMap.filter((e) => e.source !== 'official').map((e) => e.id)).toEqual([]);
-    else expect(zlSocialMap.some((e) => e.source === 'other')).toBe(true);
+  it('has only rows that were checked on their own site', () => {
+    expect(zlSocialMap.filter((e) => e.source !== 'official').map((e) => e.id)).toEqual([]);
   });
 });
 
@@ -377,8 +376,8 @@ describe('the screens', () => {
   it('the map: a list of category headers (never a button) and rows of at most one tap, dated at the top', () => {
     for (const lang of [pl(), nl()]) {
       const m = html(createElement(SocialMap, { region: zuidLimburg, lang, onBack: () => {} }));
-      expect(m).toContain(`Gecontroleerd: 15 oktober 2026`);
-      expect(mapChecked(zuidLimburg)).toBe('2026-10-15');
+      expect(m).toContain(`Gecontroleerd: 14 november 2026`);
+      expect(mapChecked(zuidLimburg)).toBe('2026-11-14');
       expect(m.match(/<ul /g)).toHaveLength(1);
       for (const li of m.match(/<li class="sm-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
       expect(m.match(/<li class="sm-head/g)).toHaveLength(SOCIAL_CATEGORIES.length);

@@ -144,7 +144,7 @@ Light comes from the **top left**.
 
 ## People, hands and faces
 
-- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (from `CastHead`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
+- People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (`Kop`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
 - Hands come from `<Hand pose="open|point|thumb|fist|hold|side|press|pinch|grip" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture. See "Handen" below.
 - Feelings come from the cast expressions (`neutral`, `thinking`, `pleased`, `disappointed`, `joy`), with `squint` for laughing. Don't use emoji-style yellow smiley heads.
 
@@ -217,7 +217,7 @@ hand of your own.
 
 The owner approved the four from the comparison sheet: adult proportions, a small head on broad
 shoulders, the palette above, and the detail that tells who it is. One drawing everywhere: the rigged
-`Character` in the lessons, `CastHead` and `Bust` in the pictures, the celebrations, the logo, the
+`Character` in the lessons, `Kop` and `Bust` in the pictures, the celebrations, the logo, the
 splash and the app icons.
 
 - **Bram**: the hard hat of the work gear with the stencil V, short sideburns, a squarer jaw with a
@@ -237,7 +237,7 @@ splash and the app icons.
     keeps its small size, so the faces stay calm and adult.
   - **The mouth** sits about a third of the way from the nose to the chin, also in the enlarged
     (`bold`) faces of the word pictures (6 December 2026).
-- **The shapes**: one face (`facePath`: straight cheeks, a jaw corner, a narrow chin) and one pair
+- **The shapes**: one turned face (`FACE_D` in `src/components/Kop.tsx`) and one pair
   of shoulders (`BUST` in the kit) for all four. The neck base is at (60, 96) of the 120 × 140
   character box, the eyes at y 60, the chin at y 86, as before: a hat, a hand or a bubble placed at a
   head still lines up. The head is narrower (about 35 wide) and the shoulders broader (about 101 at
@@ -276,7 +276,7 @@ splash and the app icons.
 - **Whole figures** (`Figure` in `src/pictures/bust.tsx`, 2 December 2026): when a word needs the whole
   person (walking, getting on a bus, carrying, pregnant), use `Figure`, never an own blob body: the
   cast's own head on adult proportions (the head about a sixth of the height), the clothes of their
-  bust, tapered arms and legs (`limb`), work shoes with a sole, `step` for the stride and `near`/`far`
+  bust, curved arms and legs, work shoes with a sole, `step` for the stride and `near`/`far`
   for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
   (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
   an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
@@ -301,6 +301,37 @@ splash and the app icons.
   `reach` arm lies over the torso so its shoulder shows, and a hand on a bust is up to 0.84 times the
   bust's scale (about three quarters of the face; it was under two thirds). Two people in one picture
   are the same size unless one stands clearly in front.
+
+### More life in the figures (23 December 2026)
+
+The owner: "het lijkt nu nog te veel op houten poppetjes": a natural posture, a face that shows
+something, a little more realistic, and still simple. Every person is drawn from these shared parts;
+never draw an own head, arm or leg next to them.
+
+- **The head** (`Kop`): turned a little to the side, one ear, a cheekbone; the brows, the lids, the eyes
+  and the mouth work together. `src/components/Kop.tsx` has the calm faces and is on the first screen;
+  the word pictures use `src/pictures/leven/kop.tsx`, which adds the feelings (also `tired`), `look` ("l" or
+  "r") and `bare` (without the helmet or the glasses). A `Bust` looks to the middle of the card by itself;
+  give `look` when what it is about is on the other side (a phone at the ear). Children have the same
+  features through `Gezicht`.
+- **The body** (`src/pictures/leven/lijf.tsx`): an arm or a leg is one curve along its joints, thicker at the
+  muscle, with a shade and a fold at the bend; the weight is on one leg and the arms swing against the legs.
+- **Whose shoulder** (the owner on "opstaan" and "zwaar werk": "de schouder lijkt de verkeerde schouder te
+  zijn"): a figure faces right, so the shoulder near to us is the one at the back of the card. `Figure` and
+  `Pose` choose it by themselves. Both hands in front of the body (x over 5): the figure stands side-on,
+  the near arm starts in the middle of the torso and lies over it, the far arm comes from behind it. One
+  hand in front: that is the arm at the front shoulder, and the other one hangs at the back.
+- **How long an arm is** (the owner on "helpen": "de arm van Bram is te lang"): shoulder to wrist is about 26
+  units in a figure (the wrist of a hanging arm is at the hip). `Figure` and `Pose` place the elbow for that
+  length, but a hand you put further away still stretches the arm: keep the hand within about 29 of the
+  shoulder, and bring the person or the thing nearer, or let them bend (`lean`), instead.
+- **Where an arm meets the body** (the owner: "de schouder zit nog altijd niet zo goed"): never a round arm
+  end lying on the chest. On a `Bust`, an arm that goes out or up ends in the armhole (`ARMHOLE`). A figure
+  with a raised arm has it behind the torso. A figure that stands side-on wears its clothes side-on as well
+  (`side` on `Romp`). The parts do this by themselves; you give only the hand and the elbow. Keep the
+  elbow of a raised arm at or below the shoulder and outside the body, and never below the bust's lower edge.
+- **Two people next to each other** keep their hands apart, unless the word is about holding hands (the owner
+  on "begeleiden": they seemed to hold hands).
 
 ### Kinderen (5 December 2026)
 

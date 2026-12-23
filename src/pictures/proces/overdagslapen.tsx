@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, PAL, Shine } from '../kit';
 
 export default {
@@ -28,7 +28,7 @@ export default {
       <rect x="16" y="74" width="30" height="6" rx="3" fill={PAL.paperShade} />
       {/* Jada asleep, her head on the pillow, with the sleep mask */}
       <g transform="translate(50 73) rotate(-78) scale(0.58) translate(-60 -96)">
-        <CastHead who="jada" expr="neutral" gaze={[0, 0]} bold />
+        <Kop who="jada" emotion="rest" bare gaze={[0, 0]} />
         <rect x="36" y="49" width="48" height="15" rx="6.5" fill={PAL.purple} />
         <path d="M42 54H78" stroke={PAL.purpleLight} strokeWidth="3" />
       </g>

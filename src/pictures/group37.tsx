@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Tick, Cross, type Pt } from './kit';
 import { HardHat } from './gear';
@@ -21,7 +22,7 @@ import { Figure } from './bust';
 function Head({ who, x, y, s, expr = 'pleased', collar = false }: { who: CharacterId; x: number; y: number; s: number; expr?: Expr; collar?: boolean }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>
-      <CastHead who={who} expr={expr} gaze={[0, 0]} collar={collar} />
+      <Kop who={who} expr={expr} gaze={[0, 0]} collar={collar} />
     </g>
   );
 }

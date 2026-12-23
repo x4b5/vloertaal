@@ -22,7 +22,7 @@ Vijf lijsten, in gewone taal:
 | Tekenstijl "Inkt en kleur" | **aan** | De tekeningen hebben een inktlijn, warmere kleuren en geen glans. Veiligheidsborden blijven zoals ze zijn. | vloertaal.nl/?inkt=0 (weer aan met ?inkt=1) | `src/lib/inkStyle.ts (INK_LIVE)` |
 | België: spoor Taal | **aan** | Wie België kiest, krijgt Vlaamse woorden en tips. | kan niet | `src/content/taalBe/live.ts (BE_TAAL_LIVE)` |
 | België: spoor Werkregels | **aan** | Wie België kiest, krijgt de Belgische regels. | kan niet | `src/content/regels/be/live.ts (BE_RULES_LIVE)` |
-| Regio Zuid-Limburg | **uit** | De regio is niet te kiezen. Wacht op controle (docs/regio-controle.md). | kan niet | `src/content/regio/index.ts (REGIONS_LIVE)` |
+| Regio Zuid-Limburg | **aan** | In Instellingen is de regio te kiezen, met de sociale kaart. | kan niet | `src/content/regio/index.ts (REGIONS_LIVE)` |
 
 Omzetten: verander `true` of `false` in het bestand uit de laatste kolom, en zet een regel in het logboek (`src/content/updates.ts`).
 

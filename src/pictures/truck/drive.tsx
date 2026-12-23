@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, PAL, Shade, Shine, Sparkle } from '../kit';
 
 /**
@@ -125,7 +125,7 @@ export default {
           {/* The photo */}
           <rect x="78" y="40" width="24" height="30" rx="1.5" fill="#e3f5ff" />
           <g transform="translate(78 40) scale(0.226) translate(-7 2)">
-            <CastHead who="jada" expr="neutral" />
+            <Kop who="jada" expr="neutral" />
           </g>
           {/* A line below the symbol (the holder's details, no letters) */}
           <path d="M44 72H70M44 78H62" stroke={PAL.blueLight} strokeWidth="2.4" />

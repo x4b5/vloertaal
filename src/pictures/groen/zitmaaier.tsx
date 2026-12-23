@@ -28,7 +28,7 @@ export default {
         <path d="M14 46Q14 43 17 43H21Q23 43 23 45V62H14Z" fill={PAL.yellowShade} />
         <path d="M16 60H44Q46 60 46 62V66Q46 68 44 68H16Q14 68 14 66V62Q14 60 16 60Z" fill={PAL.yellow} />
         {/* Bram on the seat, hands on the wheel, feet on the footboard */}
-        <Pose who="bram" x={30} y={55.4} s={0.82} lean={6} expr="pleased" gaze={[1, -0.2]} thighFront
+        <Pose who="bram" x={30} y={55.4} s={0.82} lean={13} expr="pleased" gaze={[1, -0.2]} thighFront
           near={[[21, -1.4], [27, 17.4]]} far={[[19, -1], [24.6, 17.6]]}
           nearArm={[[22, -16], [33, -18.6]]} farArm={[[18, -20], [30, -20.6]]}
           nearFoot={-6} farFoot={-6}

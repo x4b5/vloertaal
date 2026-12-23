@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
 import { Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
@@ -27,7 +28,7 @@ function Person({ who, torso, hat, x = 60, y = 110, scale = 0.7, expr = 'neutral
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
       {torso}
       <path d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" fill="#000" opacity=".13" />
-      <CastHead who={who} expr={expr} emotion={emotion} bold gaze={[0, 0]} />
+      <Kop who={who} expr={expr} emotion={emotion} bare={!!hat} />
       {hat}
     </g>
   );

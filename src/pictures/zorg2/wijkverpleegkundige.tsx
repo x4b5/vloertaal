@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { PAL } from '../kit';
 
 export default {
@@ -17,7 +17,7 @@ export default {
         {/* The house badge */}
         <rect x="66" y="110" width="18" height="16" rx="3" fill={PAL.sky} />
         <path d="M69 118L75 112.5L81 118V123H69Z" fill={PAL.white} />
-        <CastHead who="amina" expr="pleased" />
+        <Kop who="amina" expr="pleased" />
       </g>
       {/* The care bag beside her */}
       <path d="M86 84Q96 72 106 84" fill="none" stroke={PAL.navyShade} strokeWidth="4" />

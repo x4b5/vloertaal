@@ -1,6 +1,7 @@
+import { Kop } from './leven/kop';
 import type { JSX } from 'react';
-import { CastHead } from '../components/Characters';
-import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Pose } from './poses';
+import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -83,15 +84,6 @@ function WetSign({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   );
 }
 
-/** A small drawn figure (cast head on a simple body) for full-body scenes. Head centre (hx, hy). */
-function Head({ who, x, y, s, expr = 'neutral', squint = false }: { who: 'bram' | 'amina' | 'henk' | 'jada'; x: number; y: number; s: number; expr?: 'neutral' | 'joy' | 'pleased' | 'disappointed' | 'thinking'; squint?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>
-      <CastHead who={who} expr={expr} squint={squint} />
-    </g>
-  );
-}
-
 /** A wall time clock: a dark box with a clock face on top and a card slot; top-left at (x, y). */
 function TimeClock({ x, y, s = 1, card = true, hour = 8 }: { x: number; y: number; s?: number; card?: boolean; hour?: number }) {
   return (
@@ -123,7 +115,7 @@ function StaffCard({ x, y, w = 40, h = 26, who = 'jada' as const, rotate = 0 }: 
       <path d={`M${x} ${y + 4}A4 4 0 0 1 ${x + 4} ${y}H${x + w - 4}A4 4 0 0 1 ${x + w} ${y + 4}V${y + h * 0.22}H${x}Z`} fill={PAL.orange} />
       <rect x={x + w * 0.08} y={y + h * 0.32} width={w * 0.36} height={h * 0.58} rx="2.5" fill="#e3f5ff" />
       <g transform={`translate(${x + w * 0.08} ${y + h * 0.32}) scale(${(w * 0.36) / 106}) translate(-7 2)`}>
-        <CastHead who={who} expr="pleased" />
+        <Kop who={who} expr="pleased" />
       </g>
       <path d={`M${x + w * 0.54} ${y + h * 0.42}V${y + h * 0.82}M${x + w * 0.62} ${y + h * 0.42}V${y + h * 0.82}M${x + w * 0.72} ${y + h * 0.42}V${y + h * 0.82}M${x + w * 0.8} ${y + h * 0.42}V${y + h * 0.82}M${x + w * 0.88} ${y + h * 0.42}V${y + h * 0.82}`} stroke={PAL.slate} strokeWidth={w * 0.045} />
     </g>
@@ -272,27 +264,9 @@ const pictures: Record<string, () => JSX.Element> = {
       <WetSign x={96} y={104} s={0.5} />
       {/* The slipping figure: legs fly forward, arms up */}
       <Move kind="tip" turn={20} at={[46, 100]} once>
-        <Move kind="tip" turn={36} at={[40, 74]}>
-          <path d="M40 74L60 82L72 74" stroke={PAL.navy} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-          <rect x="70" y="66" width="12" height="9" rx="4" fill={PAL.slateDark} transform="rotate(-30 76 70)" />
-        </Move>
-        <path d="M40 74L30 90L44 98" stroke={PAL.navyShade} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
-        {/* The arms fly up as he slips */}
-        <Move kind="tip" turn={-110} at={[34, 56]}>
-          <path d={limb([17, 43], [10.6, 38], 5.6, 4)} fill={SKIN.bram[0]} />
-          <path d={limb([34, 56], [18, 43.8], 8.6, 6.4)} fill={PAL.blue} />
-        </Move>
-        <Move kind="tip" turn={105} at={[38, 54]}>
-          <path d={limb([57, 39], [63, 33.6], 5.6, 4)} fill={SKIN.bram[0]} />
-          <path d={limb([38, 54], [56, 40], 8.6, 6.4)} fill={PAL.blue} />
-        </Move>
-        <rect x="40" y="94" width="12" height="9" rx="4" fill={PAL.slateDark} transform="rotate(10 46 98)" />
-        {/* Neck (hidden behind the raised arms in the still picture, seen while the arms come up) */}
-        <path d="M28.5 41L32.5 50" stroke={SKIN.bram[1]} strokeWidth="6.5" strokeLinecap="round" />
-        <path d="M32 50Q30 66 40 76L48 70Q42 60 44 50Z" fill={PAL.orange} />
-        <rect x="28" y="48" width="18" height="28" rx="8" fill={PAL.orange} transform="rotate(-24 37 62)" />
-        <path d="M33 54L41 74" stroke={PAL.silver} strokeWidth="3.4" strokeLinecap="round" />
-        <Head who="bram" x={26} y={32} s={0.32} expr="disappointed" />
+        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" thighFront
+          near={[[20, -4], [36, -14]]} nearFoot={-62} far={[[13, 13], [28, 22]]} farFoot={-28}
+          nearArm={[[2, -31], [10, -44]]} farArm={[[-27, -25], [-33, -38]]} />
       </Move>
       <Move kind="show">
         <Motion x={60} y={98} dir={0} spread={30} n={2} len={8} gap={6} color={PAL.sky} width={3.2} />

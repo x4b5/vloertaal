@@ -1,6 +1,9 @@
 import type { ReactNode } from 'react';
-import { FACES, type Emotion, type Expr } from '../components/Faces';
-import { Hand, PAL, SKIN, Shade, limb, r1, type HandPose, type Pt } from './kit';
+import type { Emotion, Expr } from '../components/Faces';
+import { Gezicht } from './leven/kop';
+import { Handje } from './leven/lijf';
+import { dark, tube, type Profile } from './leven/vorm';
+import { Hand, PAL, SKIN, Shade, r1, type HandPose, type Pt } from './kit';
 
 /**
  * Children in style B (5 December 2026, docs/tekenstijl.md "Kinderen"). Children have no cast
@@ -55,8 +58,9 @@ const HEADS: Record<ChildAge, { h: number; top: number; chin: number; face: stri
 /** How far the whole head sits lower than its drawing, so the neck is short (the neck base stays at (60, 96)). */
 const DROP = 8.6;
 /** The cast's features drawn a little smaller on a child's face; the mouth a little higher. */
-const FEAT = 0.9;
-const MOUTH_UP = 2.6;
+const FEAT = 0.88;
+/** The lips per skin (SKIN's own order: a light and two dark ones). */
+const lipOf = (skin: string) => (skin === SKIN.jada[0] ? '#54271d' : skin === SKIN.amina[0] ? '#7c3d33' : '#a45a4c');
 
 const ln = (d: string, stroke: string, w: number, opacity?: number) => (
   <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={opacity} />
@@ -139,16 +143,13 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
   const [sk, sh] = skin;
   const hc = HAIR[tone];
   const art = hairArt(hair, h, top);
-  const kit = lash ? FACES.amina : FACES.bram;
-  const feel = emotion ? kit.emote(emotion, hc.brow, sh) : null;
-  const eyes = feel ? feel.eyes : kit.eyes(expr, sh);
-  const brows = feel ? feel.brows : kit.brows(expr, hc.brow);
-  const mouthArt = mouth === 'o' ? kit.talk(3) : mouth === 'open' ? kit.talk(2) : feel ? feel.mouth : kit.mouth(expr);
+  const own = { brow: hc.brow, bw: age === 'baby' ? 1.2 : 1.8, iris: skin === SKIN.bram || skin === SKIN.henk ? '#4f7a96' : '#4a2d1a', lip: lipOf(sk), lash, child: true };
   const L = 60 - h;
   const R = 60 + h;
   const rim = hc.rim;
-  const k = bold ? FEAT * 1.18 : FEAT;
-  const feat = `translate(60 61.4) scale(${r1(k * 100) / 100}) translate(-60 -60.4)`;
+  const k = bold ? FEAT * 1.12 : FEAT;
+  // The head is turned a little to the right: the features sit off the middle of the round face
+  const feat = `translate(63.4 62.4) scale(${r1(k * 100) / 100}) translate(-63.6 -61.4)`;
   return (
     <g>
       {neck && age !== 'baby' && (
@@ -168,20 +169,16 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
         )}
         {art.ties && <path d={art.ties} fill={PAL.red} />}
         {rim && art.front && hair !== 'curls' && <path d={art.front} fill="none" stroke={rim} strokeWidth="2.6" strokeLinejoin="round" />}
-        {/* The ears, at the height of the eyes and the nose */}
-        <rect x={r1(L - 3)} y="57.4" width="5.2" height="10.4" rx="2.2" fill={sk} />
-        <rect x={r1(R - 2.2)} y="57.4" width="5.2" height="10.4" rx="2.2" fill={sh} />
-        {ln(`M${r1(L - 0.8)} 60.4Q${r1(L + 0.4)} 62.6 ${r1(L - 0.6)} 65`, sh, 1.3)}
+        {/* The ear on the near side (the other one is behind the turned head) */}
+        <path d={`M${r1(L + 3)} 57.4C${r1(L - 1.4)} 55 ${r1(L - 4)} 58 ${r1(L - 3.4)} 62C${r1(L - 2.8)} 66 ${r1(L - 0.4)} 69 ${r1(L + 3.4)} 68.4Z`} fill={sk} />
+        {ln(`M${r1(L - 0.8)} 60.4Q${r1(L - 1)} 63.6 ${r1(L + 1.2)} 65.4`, sh, 1.3)}
         {/* The face and its one shade on the right */}
         <Shade color={sh} opacity={0.7} at={[R + 2.8, 62, 8.4, 28]}>
           <path d={face} fill={sk} />
         </Shade>
-        {/* The cast's own features, a little smaller; a short, small nose; the mouth a little higher */}
+        {/* The cast's own way of drawing a face, a little smaller */}
         <g transform={feat}>
-          <g transform={look ? `translate(${r1(look[0] * 1.3)} ${r1(look[1] * 0.8)})` : undefined}>{eyes}</g>
-          {age === 'baby' ? <g opacity=".45">{brows}</g> : brows}
-          {ln('M61 63.4L61.9 66.6Q61 67.8 59.2 67.5', sh, 1.5)}
-          <g transform={`translate(0 ${-MOUTH_UP})`}>{mouthArt}</g>
+          <Gezicht own={own} shade={sh} expr={expr} emotion={emotion} mouth={mouth} gaze={look} />
         </g>
         {/* The hair over the forehead */}
         {art.front && (
@@ -235,8 +232,10 @@ export const CHILD_BUST = 'M24 134L25.2 119Q26.8 105.4 38.6 101.4L52.4 96.6H67.6
  * bottom edge; at scale 1 it is 72 wide and about 111 tall. `shirt` is [colour, shade]; `rim` an
  * outline one step lighter for a dark shirt (as Henk's navy jacket).
  */
-export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, shirt = [PAL.sky, PAL.skyShade], rim, lap, ...look }: ChildLook & {
+export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, turn = x > 62 ? 'l' : 'r', shirt = [PAL.sky, PAL.skyShade], rim, lap, ...look }: ChildLook & {
   x?: number; y?: number; scale?: number; flip?: boolean; shirt?: [string, string]; rim?: string;
+  /** Which way the head is turned on the card (default: to the middle). */
+  turn?: 'l' | 'r';
   /** Crossed legs in front, in [colour, shade]: a child sitting on the floor (the bust's bottom edge is then at y + 5 × scale). */
   lap?: [string, string];
 }) {
@@ -252,7 +251,9 @@ export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, shirt = 
           <path d={CHILD_BUST} fill={c} />
         </Shade>
       </g>
-      <ChildHeadArt {...look} />
+      <g transform={(turn === 'l') !== flip ? 'translate(120 0) scale(-1 1)' : undefined}>
+        <ChildHeadArt {...look} />
+      </g>
       {/* The round neck of the T-shirt in front of the neck */}
       <path d="M52.4 96.2Q60 101.6 67.6 96.2Z" fill={sh} />
       <path d="M53.4 96.2Q60 100 66.6 96.2V95H53.4Z" fill={sk} />
@@ -334,11 +335,14 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     ? [[-3.4, hipY + 2.6], [-3.4, hipY + 3.6], [-3.6, -3.6]]
     : sit
     ? [[-1.4, hipY + 0.4], [-1.4 + 11 * lk, -6.4], [-1.4 + 21 * lk, -5.8]]
-    : [[-2.8, hipY], [-2.8 - 4 * st, B.knee + 0.4], [-2.8 - 9 * st, -3.6 - 1.8 * st]];
+    : [[-2.8, hipY], [-3.6 - 4 * st, B.knee + 0.4], [-3.8 - 9 * st, -3.6 - 1.8 * st]];
+  const at3 = (p: Pt[]) => [p[0], p[1], p[2]] as [Pt, Pt, Pt];
+  const legW: Profile = [[0, B.leg[0] * 1.04], [0.25, B.leg[0]], [0.5, B.leg[1]], [0.7, B.leg[1]], [1, B.leg[2] * 1.06]];
+  const armW: Profile = [[0, B.arm[0]], [0.18, B.arm[0] * 1.08], [0.48, B.arm[1]], [0.64, B.arm[1] * 1.04], [1, B.arm[2]]];
   const leg = (p: Pt[], fill: string) => (
     <>
-      <path d={limb(p[0], p[1], B.leg[0], B.leg[1])} fill={fill} />
-      <path d={limb(p[1], p[2], B.leg[1], B.leg[2])} fill={fill} />
+      <path d={tube(at3(p), legW, { round: true, calf: 0.4 })} fill={fill} />
+      <path d={tube(at3(p), legW, { from: dark(at3(p))[0], to: dark(at3(p))[1], t0: 0.1 })} fill={ls} opacity=".6" />
     </>
   );
   /** A small shoe, heel at the ankle, toe forward; `tip` turns it about the ankle. From the front: a round toe cap. */
@@ -363,19 +367,22 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     const shoulder = back ? shoulderF : shoulderN;
     const pose = back ? farHand : nearHand;
     const cloth = back ? cs : c;
-    const k = 0.48;
-    const tip: Pt = [hnd[0] + (hnd[0] - e[0]) * k, hnd[1] + (hnd[1] - e[1]) * k];
+    const joints: [Pt, Pt, Pt] = [shoulder, e, hnd];
+    const [d0, d1] = dark(joints);
+    const short = sleeves === 'short';
     return (
       <>
-        <path d={limb(shoulder, e, B.arm[0], B.arm[1])} fill={cloth} />
-        <path d={limb(e, hnd, B.arm[1], B.arm[2])} fill={sleeves === 'short' ? (back ? skShade : sk) : cloth} />
-        {sleeves === 'short' && <path d={limb(shoulder, [shoulder[0] + (e[0] - shoulder[0]) * 0.62, shoulder[1] + (e[1] - shoulder[1]) * 0.62], B.arm[0] + 0.6, B.arm[1] + 0.8)} fill={cloth} />}
-        {sleeves === 'long' && <path d={limb([hnd[0] - (hnd[0] - e[0]) * 0.2, hnd[1] - (hnd[1] - e[1]) * 0.2], hnd, B.arm[2] + 0.5, B.arm[2] + 0.4)} fill={cs} opacity={back ? 0.6 : 1} />}
-        {/* The hand: a small tapered mitten along the forearm, or a kit hand */}
+        <path d={tube(joints, armW, { round: true })} fill={short ? (back ? skShade : sk) : cloth} />
+        <path d={tube(joints, armW, { from: d0, to: d1, t0: 0.12 })} fill={short ? skShade : cs} opacity=".6" />
+        {short && <path d={tube(joints, armW.map(([t, w]) => [t, w + 0.8]), { round: true, t1: 0.36 })} fill={cloth} />}
+        {!short && <path d={tube(joints, armW, { t0: 0.88 })} fill={cs} opacity={back ? 0.6 : 1} />}
+        {/* The hand: a small one along the forearm, or a kit hand */}
         {pose ? (
           <Hand pose={pose} x={r1(hnd[0])} y={r1(hnd[1])} rotate={r1((Math.atan2(hnd[1] - e[1], hnd[0] - e[0]) * 180) / Math.PI + 90)} scale={age === 'toddler' ? 0.15 : 0.17} skin={back ? [skShade, skShade] : look.skin ?? SKIN.bram} />
         ) : (
-          <path d={limb(hnd, tip, B.arm[2] + 0.2, B.arm[2] - 0.9)} fill={back ? skShade : sk} />
+          <g transform={`translate(${r1(hnd[0])} ${r1(hnd[1])}) scale(.72)`}>
+            <Handje at={[0, 0]} dir={r1((Math.atan2(hnd[1] - e[1], hnd[0] - e[0]) * 180) / Math.PI - 90)} skin={back ? skShade : sk} shade={skShade} />
+          </g>
         )}
       </>
     );
@@ -385,11 +392,11 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const bw = B.bw;
   const by = coat ? hipY + 4.4 : hipY + 1.6;
   // The torso: small sloping shoulders, a little wider at the belly for a toddler, small corners
-  const torso = `M-3.6 ${r1(shY - 0.8)}L${r1(-sw + 1)} ${r1(shY)}Q${r1(-sw - 0.6)} ${r1(shY + 0.6)} ${r1(-sw - 0.4)} ${r1(shY + 2.6)}L${r1(-bw)} ${r1(by - 1.6)}Q${r1(-bw)} ${r1(by)} ${r1(-bw + 1.6)} ${r1(by)}H${r1(bw - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw)} ${r1(by - 1.6)}L${r1(sw + 0.4)} ${r1(shY + 2.6)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw - 1)} ${r1(shY)}L3.6 ${r1(shY - 0.8)}Z`;
+  const torso = `M-3.6 ${r1(shY - 0.8)}L${r1(-sw + 1)} ${r1(shY)}Q${r1(-sw - 0.6)} ${r1(shY + 0.6)} ${r1(-sw - 0.4)} ${r1(shY + 2.6)}Q${r1(-bw + 1)} ${r1((shY + by) / 2)} ${r1(-bw)} ${r1(by - 1.6)}Q${r1(-bw)} ${r1(by)} ${r1(-bw + 1.6)} ${r1(by)}H${r1(bw - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw)} ${r1(by - 1.6)}Q${r1(bw - 0.4)} ${r1((shY + by) / 2)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw - 1)} ${r1(shY)}L3.6 ${r1(shY - 0.8)}Z`;
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
   const topRim = rimOf(c);
   const head = (
-    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.38 : 0.28}) translate(-60 -96)${left ? ' translate(120 0) scale(-1 1)' : ''}`}>
+    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.38 : 0.28}) translate(-60 -96)`}>
       <ChildHeadArt bold {...look} age={age} />
     </g>
   );
@@ -400,8 +407,7 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     <g fill="none" stroke={legRim} strokeWidth="1.6" strokeLinejoin="round">
       {[farLeg, nearLeg].map((p, i) => (
         <g key={i}>
-          <path d={limb(p[0], p[1], B.leg[0], B.leg[1])} />
-          <path d={limb(p[1], p[2], B.leg[1], B.leg[2])} />
+          <path d={tube(at3(p), legW, { round: true, calf: 0.4 })} />
         </g>
       ))}
     </g>

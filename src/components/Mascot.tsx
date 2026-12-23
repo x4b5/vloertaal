@@ -1,4 +1,4 @@
-import { CastHead } from './Characters';
+import { Kop } from './Kop';
 import { limb } from '../pictures/kit';
 
 /**
@@ -7,7 +7,7 @@ import { limb } from '../pictures/kit';
  *  - limbs taper (style B) and start inside the torso, so shoulders and hips attach cleanly with no
  *    seams;
  *  - hands are the word pictures' hands (src/pictures/kit.tsx), boots slim, squarish blocks;
- *  - the head is the cast's own flat, oval head (CastHead) with a calm closed smile.
+ *  - the head is the cast's own flat, oval head (Kop) with a calm closed smile.
  */
 
 export type V = [number, number];
@@ -49,7 +49,7 @@ const SKIN: Record<HeadId, [string, string]> = {
 
 /**
  * A mascot head with the neck base at (0, 0), head centred near (0, -24): the cast's own head
- * (CastHead, so the celebrations show exactly the colleagues from the lessons), scaled down, with
+ * (Kop, so the celebrations show exactly the colleagues from the lessons), scaled down, with
  * a calm closed smile. `gaze` shifts the eyes a little (-1..1 each way); `shout` is kept for the
  * callers but shows the same calm smile (no open mouths).
  */
@@ -65,7 +65,7 @@ export function MascotHead({ who, gaze = [0, 0], blink }: {
     <g className="mascot-head">
       <rect x="-5.6" y="-14" width="11.2" height="16" fill={shade} />
       <g transform="translate(-49.8 -74.6) scale(.83)">
-        <CastHead who={who} expr="pleased" blink={blink} bold gaze={gaze} neck={false} />
+        <Kop who={who} expr="pleased" blink={blink} gaze={gaze} neck={false} />
       </g>
     </g>
   );
