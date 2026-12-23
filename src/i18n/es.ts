@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Lecciones cortas en tu propio teléfono, con ayuda en tu idioma. Sin cuenta.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Ábrelo en tu teléfono:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Pruébalo hoy en el trabajo', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Recuerda esta frase para cuando la necesites', // nieuw, nalezen
     briefjeCoach: '¿Preguntas? Pregunta a tu acompañante:', // nieuw, nalezen
     workTryWhen: 'Cuando:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Entonces di:', // nieuw, nalezen // nagelezen AI 28 nov

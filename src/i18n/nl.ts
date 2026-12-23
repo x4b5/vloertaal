@@ -595,6 +595,7 @@ export const uiNl: Record<UiKey, UiText> = {
   briefjeOpen: 'Open op je telefoon:',
   briefjeCoach: 'Vragen? Vraag je begeleider:',
   workTry: 'Probeer het vandaag op je werk',
+  workKeep: 'Onthoud deze zin voor als het nodig is',
   workTryWhen: 'Als:',
   workTryThen: 'Zeg dan:',
   colleagueCard: 'Voor je collega',

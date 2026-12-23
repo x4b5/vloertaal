@@ -5493,6 +5493,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Probeer het vandaag op je werk" (src/components/WorkTry.tsx): the "Onthoud" label of a rules
    result, with the meaning under the sentence and the speaker beside all three lines. */
 .result-worktry .worktry-label-nl { font-weight: 600; }
+/* "Onthoud deze zin voor als het nodig is" takes two lines: evenly, no word alone on the second. */
+.result-worktry .result-remember-label { text-wrap: balance; }
 /* Under the title now (above the cards): it comes in with them, not a second later. */
 .result-worktry { animation-delay: 0.2s; margin-top: 10px; }
 .result-worktry .worktry-gloss { grid-column: 1; --help-size: 0.9rem; color: var(--ink); }
