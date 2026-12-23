@@ -104,6 +104,9 @@ node scripts/voices/missing.mjs --counts --voice philip    # één Vlaamse stem
 - Klinkt een tegel fout door de spelling, geef hem een uitspraak in `src/lib/sayAs.ts`
   (`ALONE`: "tot" → "tot!", want "tot." werd "total"). Was het pech, zet hem in `REDO`.
   Beide verhogen de take, zodat de volgende run hem opnieuw maakt en de oude niet meer speelt.
+- De tegel "de" komt niet uit ElevenLabs maar uit een opname die de stem al heeft ("de boor"):
+  `uv run --with praat-parselmouth python scripts/voices/tile-de.py`, zonder credits. Draai het na de
+  eerste opnames van een nieuwe stem (`--only <stem>`), anders houdt die de oude, afgekapte "de".
 - Controleren zonder credits: laat Whisper de mp3's uitschrijven en luister alleen wat afwijkt.
   Reken op veel vals alarm bij losse woordjes (van 70 verdachte tegels waren er 6 echt fout).
 - Een Vlaamse stem neemt alleen op als je hem noemt: `voices` = `philip,hans,evie,sare`. Een run

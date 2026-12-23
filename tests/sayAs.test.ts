@@ -84,7 +84,7 @@ describe('a word that reads as an abbreviation when it stands alone (the owner, 
   it('gives the phone voice "duh" for the tile "de", not the letter "dee" (the owner, 9 December 2026)', () => {
     expect(sayAs('de')).toBe('duh');
     expect(sayAs('De')).toBe('duh');
-    expect(minTake('de')).toBe(13); // cut from "De tas.", stretched (12 December 2026)
+    expect(minTake('de')).toBe(15); // from a line the voice already has (23 December 2026)
     expect(sayAs('de helm')).toBe('de helm');
     expect(minTake('Pak de helm.')).toBe(0);
   });
@@ -113,7 +113,7 @@ describe('the tiles "de" and "we" (the owner, 12 December 2026: "Duhhh", cut off
     const { recordAs, minTake } = await import('../src/lib/sayAs');
     expect(recordAs('de')).toEqual({ say: 'De tas.', cutAt: 3, length: 0.43 });
     expect(recordAs('We')).toEqual({ say: 'We gaan.', cutAt: 3 });
-    expect(minTake('de')).toBe(13);
+    expect(minTake('de')).toBe(15);
     expect(minTake('we')).toBe(10);
     expect(recordAs('Ik ben er.').cutAt).toBeUndefined();
   });
