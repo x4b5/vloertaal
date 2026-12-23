@@ -1,6 +1,8 @@
 import { useEffect, useId, useLayoutEffect, useState } from 'react';
 import { stillMotion } from '../lib/calm';
-import { onSpeech, onSpeechLength } from '../lib/audio';
+import { lastSaying, onSpeech, onSpeechLength } from '../lib/audio';
+import { spokenMs } from '../lib/clipTime';
+import { mouthNow } from '../lib/mouthBeats';
 import type { Expr, TalkFrame } from './Faces';
 import { Kop } from './Kop';
 import { BUST_SLEEVE, BUST_TORSO, Hand, limb, type HandPose } from '../pictures/kit';
@@ -445,20 +447,25 @@ function exprFor(mood: Mood): Expr {
   }
 }
 
-/** Mouth shapes while talking, one every ~105 ms: never the same twice in a row. */
-const TALK_SEQUENCE: TalkFrame[] = [1, 2, 0, 1, 3, 0, 2, 1, 0, 3, 1, 0];
-const TALK_STEP_MS = 105;
+/** With no sound to follow (a colleague who appears with a line, "Zonder geluid"): two calm movements. */
+const QUIET_TALK: TalkFrame[] = [1, 1, 1, 0, 0, 2, 2, 2, 0];
+const TALK_STEP_MS = 60;
 
+/** The mouth while talking: one opening per syllable of the line that sounds (src/lib/mouthBeats.ts). */
 function useTalkFrame(on: boolean): TalkFrame | null {
-  const [i, setI] = useState(0);
+  const [frame, setFrame] = useState<TalkFrame>(1);
   useEffect(() => {
-    if (!on) return;
-    setI(0);
-    if (prefersReducedMotion()) return; // a still, slightly open mouth
-    const t = window.setInterval(() => setI((n) => (n + 1) % TALK_SEQUENCE.length), TALK_STEP_MS);
+    if (!on || prefersReducedMotion()) return; // a still, slightly open mouth
+    let n = 0;
+    const step = () => {
+      const line = lastSaying();
+      setFrame(line ? mouthNow(...line) : QUIET_TALK[n++] ?? 0);
+    };
+    step();
+    const t = window.setInterval(step, TALK_STEP_MS);
     return () => window.clearInterval(t);
   }, [on]);
-  return on ? TALK_SEQUENCE[i] : null;
+  return on ? frame : null;
 }
 
 export function Character({ who, mood = 'idle', talking: talkingProp, size = 120, flip = false, crop, className }: {
@@ -584,7 +591,7 @@ export function talkMs(text: string, slow: boolean, speed = 1): number {
 
 /**
  * True while a character should move its mouth: for ~1.5 s when the exercise appears
- * (`intro`), and while one of its `lines` is being spoken aloud.
+ * (`intro`; the voice takes over as soon as it starts), and while one of its `lines` is being spoken aloud.
  * Never true with reduced motion, so the static pose stays calm.
  */
 export function useTalking(lines: string[], intro = true): boolean {
@@ -593,7 +600,7 @@ export function useTalking(lines: string[], intro = true): boolean {
   useEffect(() => {
     if (prefersReducedMotion()) return;
     const mine = new Set(key.split('\n'));
-    const introEnd = intro ? Date.now() + 1500 : 0;
+    let introEnd = intro ? Date.now() + 1500 : 0;
     let until = introEnd;
     let timer: number | undefined;
     const update = () => {
@@ -603,22 +610,24 @@ export function useTalking(lines: string[], intro = true): boolean {
       if (left > 0) timer = window.setTimeout(update, left);
     };
     update();
-    const off = onSpeech((text, on, slow, speed) => {
+    const off = onSpeech((text, on, slow, speed, loading) => {
       if (!mine.has(text)) return;
       const now = Date.now();
       if (on) {
         // Roughly how long the line takes at its speed; the end event cuts it short when it arrives.
-        until = Math.max(until, now + talkMs(text, slow, speed));
+        // A recording that still loads starts when it sounds (below): no moving mouth before the voice.
+        introEnd = 0;
+        until = loading ? 0 : now + talkMs(text, slow, speed);
       } else {
-        // The line ended (or failed to play): stop soon, but always finish the intro line.
-        until = Math.max(introEnd, Math.min(until, now + 150));
+        // The line ended (or failed to play): stop. An intro that no voice took over goes on.
+        until = Math.max(introEnd, Math.min(until, now));
       }
       update();
     });
-    // A recorded clip has started: its real length at the speed it plays replaces the guess.
+    // A recorded clip has started: its spoken length at the speed it plays (not its silent end).
     const offLength = onSpeechLength((text, clipSeconds, rate) => {
       if (!mine.has(text)) return;
-      until = Math.max(introEnd, Date.now() + (clipSeconds / (rate || 1)) * 1000);
+      until = Date.now() + spokenMs(clipSeconds, rate);
       update();
     });
     return () => {
