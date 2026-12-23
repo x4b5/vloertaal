@@ -560,6 +560,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Bir ders ya da bugünün tekrarı', // nieuw, nalezen
     infoMore: 'Daha fazla açıklama', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Bu ipuçları hakkında', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Ses yok mu, yoksa ses yanlış mı? Telefonunun ayarlarını aç, “metin okuma” diye ara ve dilini indir.', // nieuw, nalezen
     tipsNotChecked: 'Bu açıklama henüz bir uzman tarafından kontrol edilmedi.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: Juridisch Loket veya Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Bu açıklamanın tarihi: {month}. En yeni kurallar için: justitiehuis veya werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov

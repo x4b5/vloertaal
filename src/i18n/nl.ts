@@ -635,6 +635,7 @@ export const uiNl: Record<UiKey, UiText> = {
   playDayGoalWhat: 'Eén les of de herhaling',
   infoMore: 'Meer uitleg',
   tipsAbout: 'Over deze tips',
+  voiceTip: 'Geen geluid, of een verkeerde stem? Open de instellingen van je telefoon, zoek ‘tekst-naar-spraak’ en download je taal.',
   tipsNotChecked: 'Deze uitleg is nog niet nagekeken door een expert.',
   lawStale: 'Deze uitleg is van {month}. Kijk voor de laatste regels bij het Juridisch Loket of Work in NL.',
   lawStaleBe: 'Deze uitleg is van {month}. Kijk voor de laatste regels bij het justitiehuis of op werk.belgie.be.',

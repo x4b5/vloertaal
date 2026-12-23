@@ -560,6 +560,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Один урок або повторення на сьогодні', // nieuw, nalezen
     infoMore: 'Більше пояснень', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'Немає звуку або голос не той? Відкрий налаштування телефона, знайди «синтез мовлення» і завантаж свою мову.', // nieuw, nalezen
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: 'Дата цього пояснення: {month}. Найновіші правила перевір у Juridisch Loket або на Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Дата цього пояснення: {month}. Найновіші правила перевір у justitiehuis або на werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov

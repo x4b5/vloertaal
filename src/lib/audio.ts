@@ -5,6 +5,7 @@ import { minTake, sayAs } from './sayAs';
 import { sentences } from './dutch';
 import { deviceRateFor, paceOf, recordedRateFor, type Pace, type Tempo } from './tempo';
 import { helpClipUrl } from './helpAudio';
+import { helpParts } from './helpParts';
 import { unpackVoices, type PackedVoices } from './voicesIndex';
 
 /** Dutch text-to-speech through the browser, plus small feedback sounds. */
@@ -1050,44 +1051,66 @@ export const playSounds = {
   },
 };
 
+/** The three-letter codes Firefox on Android gives its voices ("pol-POL-f000"), per help language. */
+const VOICE_CODES: Record<string, readonly string[]> = {
+  en: ['eng'], ar: ['ara'], ti: ['tir'], fa: ['fas', 'per'], so: ['som'], uk: ['ukr'], tr: ['tur'], pl: ['pol'],
+  ro: ['ron', 'rum'], bg: ['bul'], es: ['spa'], pt: ['por'], fr: ['fra', 'fre'], de: ['deu', 'ger'],
+};
+/** The region whose accent the app's texts are written in, where a phone has more than one. */
+const VOICE_REGION: Record<string, RegExp> = { en: /gb/, es: /es/, pt: /pt|prt/, fr: /fr/, de: /de/ };
+/** Apple's joke and robot voices, which an iPhone lists between the real ones (Readium's lists of
+ *  voices to leave out): only when there is no other. */
+const ODD_VOICE = /^(Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Eddy|Flo|Fred|Grandma|Grandpa|Jacques|Junior|Kathy|Ralph|Reed|Rocko|Sandy|Shelley|eSpeak)\b/i;
+
 /**
- * The device's own voice for a help language (Tigrinya, Arabic, ...), or null when the phone has
- * none: then no "read aloud" button is shown. Dari may use a Persian voice. No recordings needed.
+ * The device's own voice for a help language (Tigrinya, Arabic, ...) or English ('en'), or null
+ * when the phone has none: then no "read aloud" button is shown. Dari may use a Persian voice.
+ * No recordings needed.
  */
 export function helpVoice(code: string): SpeechSynthesisVoice | null {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return null;
-  const want = code === 'prs' ? ['prs', 'fa'] : [code];
-  const voices = window.speechSynthesis.getVoices();
-  return voices.find((v) => want.some((w) => v.lang.toLowerCase().replace('_', '-').split('-')[0] === w)) ?? null;
+  const want = code === 'prs' ? ['prs', 'fa', ...VOICE_CODES.fa] : [code, ...(VOICE_CODES[code] ?? [])];
+  const parts = (v: SpeechSynthesisVoice) => v.lang.toLowerCase().replace(/_/g, '-').split('-');
+  const rank = (v: SpeechSynthesisVoice) => (ODD_VOICE.test(v.name) ? 2 : 0) + (VOICE_REGION[code] && !VOICE_REGION[code].test(parts(v)[1] ?? '') ? 1 : 0);
+  let best: SpeechSynthesisVoice | null = null;
+  for (const v of window.speechSynthesis.getVoices()) {
+    if (want.includes(parts(v)[0]) && (!best || rank(v) < rank(best))) best = v;
+  }
+  return best;
 }
 
 /**
  * Reads a help-language text aloud (a tap; plays even when quiet): its recording when there is one
  * (src/lib/helpAudio.ts, at its own speed), else the device's voice for that language. A recording
- * that does not play lets the device's voice say it, when the phone has one.
+ * that does not play lets the device's voice say it, when the phone has one. `terms`: the Dutch
+ * words in it (a tip's key terms), which the phone's Dutch voice says (src/lib/helpParts.ts).
  */
-export function speakHelp(text: string, code: string): void {
+export function speakHelp(text: string, code: string, terms?: readonly string[]): void {
   const url = helpClipUrl(code, text);
   if (url) {
     playClip(url, text, false, 'en', 1, (noNet) => {
       if (noNet && !helpVoice(code)) soundNeedsInternet();
-      speakHelpDevice(text, code);
+      speakHelpDevice(text, code, terms);
     }, 'real');
     return;
   }
-  speakHelpDevice(text, code);
+  speakHelpDevice(text, code, terms);
 }
 
-function speakHelpDevice(text: string, code: string): void {
+function speakHelpDevice(text: string, code: string, terms: readonly string[] = []): void {
   const voice = helpVoice(code);
   // Also without a voice: a recording that failed is no longer "being said".
   stopAll();
   if (!voice) return;
-  const u = new SpeechSynthesisUtterance(text);
-  u.voice = voice;
-  u.lang = voice.lang;
-  u.rate = 0.95;
-  window.speechSynthesis.speak(u);
+  const dutch = terms.length ? dutchVoice(deviceUriFor(ownVoice())) : undefined;
+  // No Dutch voice on the phone: the whole text in the one voice, as before.
+  for (const part of dutch ? helpParts(text, terms) : [{ text, nl: false }]) {
+    const u = new SpeechSynthesisUtterance(part.nl ? sayAs(part.text) : part.text);
+    u.voice = part.nl ? dutch! : voice;
+    u.lang = part.nl ? 'nl-NL' : voice.lang;
+    u.rate = 0.95;
+    window.speechSynthesis.speak(u);
+  }
 }
 
 /** Nothing of ours is being said right now (no line started and not yet ended). */

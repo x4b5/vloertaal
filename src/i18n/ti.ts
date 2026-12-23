@@ -560,6 +560,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'ሓደ ትምህርቲ ወይ ናይ ሎሚ ድግግም', // nieuw, nalezen
     infoMore: 'ተወሳኺ መብርሂ', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'ብዛዕባ እዞም ምኽርታት', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'ድምጺ የለን ድዩ፡ ወይስ ድምጺ ጌጋ እዩ? ኣብ ቅጥዕታት ተሌፎን “text-to-speech” ምድላይን ቋንቋኹም ምውራድን ይከኣል።', // nieuw, nalezen
     tipsNotChecked: 'እዚ መብርሂ ገና ብክኢላ ኣይተፈተሸን።', // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: 'ዕለት እዚ መብርሂ፡ {month}። ዝሓደሱ ሕግታት ኣብ Juridisch Loket ወይ Work in NL ይርከቡ።', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'ዕለት እዚ መብርሂ፡ {month}። ዝሓደሱ ሕግታት ኣብ justitiehuis ወይ werk.belgie.be ይርከቡ።', // nieuw, nalezen // nagelezen AI 28 nov

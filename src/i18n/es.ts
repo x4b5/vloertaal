@@ -560,6 +560,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Una lección o el repaso de hoy', // nieuw, nalezen
     infoMore: 'Más explicación', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'Sobre estos consejos', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: '¿No se oye nada o la voz no es la correcta? Abre los ajustes del teléfono, busca «síntesis de voz» y descarga tu idioma.', // nieuw, nalezen
     tipsNotChecked: 'Un experto todavía no ha revisado esta explicación.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: 'Fecha de esta explicación: {month}. Para ver las reglas más nuevas, consulta el Juridisch Loket o Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Fecha de esta explicación: {month}. Para ver las reglas más nuevas, consulta el justitiehuis o werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov

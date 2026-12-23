@@ -31,7 +31,7 @@ import { PlayName, SpeakButton } from './SpeakButton';
 import { letterSteps } from '../lib/letters';
 import { createRng } from '../lib/random';
 import { typeAsPick, writingInput } from '../lib/writing';
-import { HelpSay } from './HelpSay';
+import { HelpSay, useVoiceTip } from './HelpSay';
 import { SituationText } from './SituationText';
 import { useFitText } from './useFitText';
 import { BeNote } from './BeNote';
@@ -1759,7 +1759,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
           tip about rights also that no expert has checked it yet. Text only: nothing more to tap. */}
       <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}>
         {/* Read aloud in the help language too, as on the "Zo werkt het hier" page. */}
-        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} lang={lang} /></p>
+        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} /></p>
         {notes.notChecked && <p className="tips-note tips-not-checked"><Bi text={notes.notChecked} /></p>}
       </InfoMore>
     </div>
@@ -1882,6 +1882,7 @@ export function shortTip(text: Bilingual, n = TIP_SENTENCES, lead?: readonly num
 function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLanguage; terms?: readonly string[] }) {
   // The Dutch key terms in bold, once on the page, in the large text only (not in the small English).
   const seen = new Set<string>();
+  const voiceTip = useVoiceTip(lang);
   return (
     <div className="tip-body">
       <div className="help-say-row">
@@ -1911,8 +1912,9 @@ function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLangu
             </span>
           )}
         </p>
-        <HelpSay text={text.help} lang={lang} />
+        <HelpSay text={text.help} en={text.en} lang={lang} terms={terms} onSay={voiceTip.onSay} />
       </div>
+      {voiceTip.line}
     </div>
   );
 }
@@ -1969,7 +1971,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // Much help-language text: the device reads it aloud when it has a voice for it.
             <span className="help-say-row">
               <Bi text={text} />
-              <HelpSay text={text.help} lang={lang} />
+              <HelpSay text={text.help} en={text.en} lang={lang} />
             </span>
           )}
         </div>
@@ -1988,7 +1990,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // voice; HelpSay), beside the card and outside its tap area, as the Dutch speakers of
             // a chat: a learner who reads little can follow three answers of ten words each. A
             // tap on it only reads; it never picks the answer (the UX evaluation, 4 November 2026).
-            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} lang={lang} />}
+            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} en={o.en} lang={lang} />}
             render={(o) => <Bi text={gloss(o.id, o.en, lang)} />}
           />
         </div>
