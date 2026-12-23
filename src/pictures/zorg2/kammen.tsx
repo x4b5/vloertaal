@@ -8,12 +8,12 @@ export default {
   // On the intro card the comb goes through his hair from the left (three rounds).
   'w.kammen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* He combs his own hair: the teeth down in the hair, the handle in his fist */}
-      <Bust who="henk" x={50} y={148} scale={0.95} expr="pleased" bold reach={[{ side: 'r', pose: 'grip', x: 90, y: 66, rotate: 20, scale: 0.8, elbow: [107, 98], move: { kind: 'turn', turn: 9 }, keep: true, hold: (
-        <g transform="translate(94 54) rotate(20)">
-          <path d="M-46 1H12" stroke={PAL.orangeShade} strokeWidth="8" />
-          <path d="M-46 0H12" stroke={PAL.orange} strokeWidth="6" />
-          <path d="M-46 4V13M-41 4V14M-36 4V14M-31 4V14M-26 4V14M-21 4V14M-16 4V13" stroke={PAL.orange} strokeWidth="2.6" />
+      {/* He combs his own hair: the handle upright in his fist, his thumb along it, the teeth in the hair */}
+      <Bust who="henk" x={50} y={148} scale={0.95} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 93, y: 78, rotate: -46, scale: 0.8, elbow: [107, 106], move: { kind: 'turn', turn: 9 }, keep: true, hold: (
+        <g transform="translate(93 78) rotate(-46)">
+          <path d="M-1 0V-62" stroke={PAL.orangeShade} strokeWidth="8" />
+          <path d="M-2 0V-62" stroke={PAL.orange} strokeWidth="6" />
+          <path d="M-5 -62H-14M-5 -57H-15M-5 -52H-15M-5 -47H-15M-5 -42H-15M-5 -37H-14" stroke={PAL.orange} strokeWidth="2.6" />
         </g>
       ) }]} />
     </g>

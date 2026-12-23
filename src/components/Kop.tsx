@@ -219,19 +219,24 @@ const COLLAR: Record<CharacterId, ReactNode> = {
   jada: ln('M49.4 94.4C53 100.4 66 101.4 70.6 94.2', PAL.yellowShade, 2),
 };
 
+/** The hard hat's shell, the ridge over it and the rim all round (for the logo as well). */
+export const SHELL_D = 'M39 44C38 28 47 19.5 60 19C74 19 82.4 28.5 82 43.6Z';
+export const RIDGE_D = 'M53.8 20Q53.8 16.2 57.4 16L67 16.4Q70 16.6 71 19.8C74.4 27 75.4 35 75.2 43H58.6C58 33 56.8 26 53.8 20Z';
+export const RIM_D = 'M34.6 42.6C46 39.8 72 39.4 85 41.6C88.8 42.4 89 45.8 86.8 47.2Q60 51.4 35.6 48C32.8 47 32.6 43.6 34.6 42.6Z';
 const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
-/** The hard hat, its peak pointing where he looks: Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
+/** The hard hat: a raised ridge over the shell and a rim all round (a long peak to one side read as a cap, the owner, 23 December 2026). Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
 export function Helm({ hat = HAT }: { hat?: string[] }) {
   return (
     <>
-      <path d={DOME_D} fill={hat[0]} />
-      <path d="M71.8 24.2C78.2 28 81.5 34.6 81.6 43.4L75.4 43.8C75.8 36.4 74.8 29.4 71.8 24.2Z" fill={hat[1]} />
-      {ln('M51.4 23.8C46.8 29.6 44.8 36.6 44.8 44.4M62.8 21.8C59.4 28 58 35.6 58.2 43.8M70.2 23.6C74 29 75.8 36 75.8 43.4', hat[1], 1.3)}
-      {hat === HAT && <path d="M0 0H4.6L6.55 6.4V12.5H4.7ZM14 0H9.4L7.45 6.4V12.5H9.3Z" transform="translate(62.2 28.2) scale(.72 .8)" fill="#1e2226" />}
-      <path d={BRIM_D} fill={hat[0]} />
-      <path d="M77.4 41.2C85.6 42 91.5 44.8 91 47C90.2 49 83.8 49 77.4 48.7Z" fill={hat[1]} />
-      {ln('M39 48.6C50 49.8 63 48.2 77.4 48.9C83 49.2 88 49 90.2 47.8', hat[2], 1.4)}
-      {ln('M44.4 36.4Q45.6 29.8 50.8 26.2', hat[3], 2.4, 0.9)}
+      <path d={SHELL_D} fill={hat[0]} />
+      <path d="M72 21C79.6 25.4 82.4 34 82 43.6H75Z" fill={hat[1]} />
+      <path d={RIDGE_D} fill={hat[0]} />
+      {ln('M53.8 20C56.8 26 58 33 58.6 42M71 19.8C74.4 27 75.4 35 75.2 42M46.6 25.6C43.8 30.4 43 35.6 43 41M48.6 37.4H52.4', hat[1], 1.4)}
+      {hat === HAT && <path d="M0 0H4.6L6.55 6.4V12.5H4.7ZM14 0H9.4L7.45 6.4V12.5H9.3Z" transform="translate(61.8 26.8) scale(.72 .8)" fill="#1e2226" />}
+      <path d={RIM_D} fill={hat[0]} />
+      <path d="M77.4 40.7L85 41.6C88.8 42.4 89 45.8 86.8 47.2L77.4 48.7Z" fill={hat[1]} />
+      {ln('M35.6 47.8Q60 51.2 86.8 47.2', hat[2], 1.4)}
+      {ln('M46.6 33.4Q47.8 28 51 25', hat[3], 2.2, 0.9)}
     </>
   );
 }

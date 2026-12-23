@@ -106,7 +106,7 @@ interface ArmPose {
   w: number;
   hand: HandKind;
   prop?: Prop;
-  /** Mirror the hand (thumb on the other side). */
+  /** The hand seen from its palm side, as a hand held up is: the thumb and the index finger on the side of the head. */
   m?: boolean;
   /** CSS reaction on this arm (ch-act-<name>). */
   act?: string;
@@ -139,13 +139,13 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     // ...then both arms open, palms up, towards the learner: "nu jij". No pointing finger.
     yourTurn: {
       lean: 0, tilt: 5, turn: 0,
-      l: { a: 104, e: 214, w: 200, hand: 'open' },
-      r: { a: 76, e: -34, w: -20, hand: 'open' },
+      l: { a: 104, e: 214, w: 200, hand: 'open', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
     },
     idle: {
       lean: 2.5, tilt: 6, turn: 1.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 58, e: -100, w: -78, hand: 'point', beat: true },
+      r: { a: 58, e: -100, w: -78, hand: 'point', m: true, beat: true },
     },
     // Right: a calm thumb up, hip hand stays.
     happy: {
@@ -157,7 +157,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     sad: {
       lean: 2, tilt: 2, turn: 0.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 58, e: -100, w: -78, hand: 'point' },
+      r: { a: 58, e: -100, w: -78, hand: 'point', m: true },
     },
     pleased: {
       lean: 2, tilt: 5, turn: 1.4,
@@ -173,7 +173,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     thinking: {
       lean: 0, tilt: -6, turn: -1.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 150, e: -110, w: -100, hand: 'fist' },
+      r: { a: 150, e: -110, w: -100, hand: 'fist', m: true },
     },
     cheer: {
       lean: 2, tilt: 5, turn: 1.4,
@@ -187,7 +187,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     yourTurn: {
       lean: 0, tilt: 4, turn: 1,
       l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open' },
+      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
     },
     idle: {
       lean: -2, tilt: -6, turn: 1.2,
@@ -228,39 +228,39 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     yourTurn: {
       lean: 0, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open' },
+      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
     },
     idle: {
       lean: -2.5, tilt: -4, turn: 1.2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', beat: true },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true, beat: true },
     },
     // Right: lifts his mug a little to you and nods.
     happy: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
     },
     pleased: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
     },
     // Wrong: the head tilts a little.
     sad: {
       lean: -2.5, tilt: -7, turn: 0.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug' },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
     },
     thinking: {
       lean: -2.5, tilt: -8, turn: -2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug' },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
     },
     cheer: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
     },
   },
   // Jada: hip out, hand on that hip, scanner propped up, side-eye and a smirk.
@@ -269,7 +269,7 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     yourTurn: {
       lean: 1, tilt: 3, turn: 1.6,
       l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open' },
+      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
     },
     idle: {
       lean: 4, tilt: -8, turn: 2.2,
@@ -320,10 +320,11 @@ const HAND_POSE: Record<HandKind, HandPose> = { fist: 'fist', open: 'open', poin
 /**
  * A rig hand: the word pictures' hand (src/pictures/kit.tsx, style B: tapered fingers, no mittens),
  * small, with the wrist at (0, 0) and the hand pointing along +x, thumb towards +y. A thumb up
- * stands upright on the wrist whatever way the forearm points.
+ * stands upright on the wrist whatever way the forearm points, and is always the viewer's right arm:
+ * the character's left hand, which is the kit's hand as it is (see docs/tekenstijl.md, "Left or right hand").
  */
 function RigHand({ kind, skin }: { kind: HandKind; skin: [string, string] }) {
-  return <Hand pose={HAND_POSE[kind]} x={0} y={0} rotate={kind === 'thumb' ? 0 : 90} scale={0.4} skin={skin} mirror />;
+  return <Hand pose={HAND_POSE[kind]} x={0} y={0} rotate={kind === 'thumb' ? 0 : 90} scale={0.4} skin={skin} mirror={kind !== 'thumb'} />;
 }
 
 /** Props, drawn upright around the hand's centre. */
