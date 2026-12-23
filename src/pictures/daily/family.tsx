@@ -123,7 +123,7 @@ export default {
     <g strokeLinecap="round">
       <path d="M8 101H112V110H8Z" fill={PAL.leaf} />
       <path d="M8 107H112V110H8Z" fill={PAL.leafShade} />
-      <Pose who="bram" x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[-12, -22], [-22, -10]]} farArm={[[14, -26], [26, -34]]} expr="joy" />
+      <Pose who="bram" x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
       <Ball x={96} y={80} r={14} />
       <path d="M70 100L78 95M66 92L74 88" stroke={PAL.line} strokeWidth="3" />
     </g>

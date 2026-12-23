@@ -42,13 +42,13 @@ export default {
   'w.zwaarwerk': () => (
     <g>
       <Ground cx={56} cy={105} rx={34} ry={4} />
-      <Pose who="bram" x={48} y={64} s={0.98} lean={-8} emotion="pain" gaze={[1, 0]}
+      <Pose who="bram" x={48} y={64} s={0.98} lean={-6} emotion="pain" gaze={[1, 0]}
         near={[[9, 19], [5, 40]]} far={[[-6, 19], [-9, 40]]}
-        nearArm={[[18, -10], [30, -6]]} farArm={[[14, -14], [26, -12]]}
+        nearArm={[[4, -14], [18, -5]]} farArm={[[14, -14], [22, -4]]}
       >
-        <rect x="12" y="-30" width="34" height="30" rx="1" fill={PAL.card} />
-        <rect x="38" y="-30" width="8" height="30" fill={PAL.cardShade} />
-        <rect x="25" y="-30" width="6" height="10" fill={PAL.tape} />
+        <rect x="8" y="-30" width="31" height="30" rx="1" fill={PAL.card} />
+        <rect x="32" y="-30" width="7" height="30" fill={PAL.cardShade} />
+        <rect x="18" y="-30" width="6" height="10" fill={PAL.tape} />
       </Pose>
       {/* The sweat */}
       <path d="M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12ZM16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z" fill={PAL.sky} />

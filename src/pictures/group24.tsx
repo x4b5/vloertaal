@@ -1,7 +1,6 @@
 import { useId, type JSX, type ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
-import type { Emotion, Expr } from '../components/Faces';
-import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb, type Pt } from './kit';
+import { Pose } from './poses';
+import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { Bust, Figure } from './bust';
 import { Child, ChildBust, ChildHead } from './child';
 
@@ -32,18 +31,6 @@ import { Child, ChildBust, ChildHead } from './child';
  */
 
 const TINT = '#e3f5ff';
-const TROUSERS = PAL.blueShade;
-
-/** A cast member's own head (no bust), its neck base at (x, y), `s` times the bust's size. */
-function Head({ who, x, y, s = 0.5, rot = 0, expr = 'neutral', emotion }: {
-  who: CharacterId; x: number; y: number; s?: number; rot?: number; expr?: Expr; emotion?: Emotion;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s}) translate(-60 -96)`}>
-      <CastHead who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
-    </g>
-  );
-}
 
 /** A tomato centred on (x, y): red (or still green), a green star of a calyx and a highlight. */
 function Tomato({ x, y, r = 8, ripe = true }: { x: number; y: number; r?: number; ripe?: boolean }) {
@@ -94,18 +81,6 @@ function House({ x, y, w, wall = PAL.paper, roof = PAL.clay, roofShade = PAL.cla
       <path d={`M${x - 3} ${y - h + 2}L${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}Z`} fill={roof} stroke={roof} strokeWidth="3" strokeLinejoin="round" />
       <path d={`M${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}H${x + w / 2}Z`} fill={roofShade} />
       <rect x={x + w * 0.38} y={y - h * 0.55} width={w * 0.26} height={h * 0.55} rx="1.5" fill={PAL.wood} />
-    </g>
-  );
-}
-
-/**
- * A joint drawn bent by `a` degrees around `at` (a knee, a hip). On the intro card it bends from
- * straight into this pose (docs/tekenstijl.md "Beweging"): the Move turns it back by `a` first.
- */
-function Bend({ a, at, children }: { a: number; at: Pt; children: ReactNode }) {
-  return (
-    <g transform={`rotate(${a} ${at[0]} ${at[1]})`}>
-      <Move kind="turn" turn={-a} at={at}>{children}</Move>
     </g>
   );
 }
@@ -586,7 +561,7 @@ export default {
   // "moe": tired — Bram, eyes half shut and his head a little down, and an empty battery
   'w.moe': () => (
     <g>
-      <Bust who="bram" x={50} y={124} scale={0.74} emotion="sad" tilt={-10} bold />
+      <Bust who="bram" x={50} y={124} scale={0.74} emotion="tired" tilt={-9} bold />
       {/* Battery, nearly empty */}
       <rect x="92" y="14" width="10" height="6" rx="2" fill={PAL.slate} />
       <rect x="85" y="18" width="24" height="44" rx="5" fill={PAL.slate} />
@@ -867,33 +842,9 @@ export default {
       <Move kind="show" once>
         <Arrow from={[18, 30]} to={[18, 62]} color={PAL.sky} width={5} head={9} />
       </Move>
-      {/* Ankle → shin → knee → thigh → hip → back → neck and head; and the arm */}
-      <Bend a={60} at={[52, 100]}>
-        <path d="M52 100L52 80" stroke={TROUSERS} strokeWidth="11" strokeLinecap="round" />
-        <Bend a={-145} at={[52, 80]}>
-          <Bend a={125} at={[52, 60]}>
-            <Bend a={-25} at={[52, 34]}>
-              <path d="M52 26V36" stroke={SKIN.amina[1]} strokeWidth="8" strokeLinecap="round" />
-              <Head who="amina" x={52} y={34.4} s={0.34} expr="neutral" />
-            </Bend>
-            <Shade color={PAL.greenShade} opacity={1} at={[64, 48, 6, 22]}>
-              <rect x="42" y="31" width="20" height="33" rx="9" fill={PAL.green} />
-            </Shade>
-            <Bend a={-70} at={[54, 40]}>
-              <path d="M54 40L54 62" stroke="#357646" strokeWidth="8" strokeLinecap="round" />
-              <circle cx="54" cy="65" r="4.6" fill={SKIN.amina[0]} />
-            </Bend>
-          </Bend>
-        </Bend>
-      </Bend>
-      {/* The thigh once more, on top (the same joints): squatting, it lies in front of the body */}
-      <Bend a={60} at={[52, 100]}>
-        <Bend a={-145} at={[52, 80]}>
-          <path d="M52 80L52 63" stroke={TROUSERS} strokeWidth="12" strokeLinecap="round" />
-        </Bend>
-      </Bend>
-      {/* The shoe stays on the floor */}
-      <rect x="47" y="98" width="20" height="8" rx="4" fill={PAL.slateDark} />
+      <Pose who="amina" x={48} y={86} s={1.08} lean={46} expr="neutral" gaze={[1, 1]} thighFront
+        near={[[17, -7], [9, 14]]} far={[[13, -6], [3, 13.6]]}
+        nearArm={[[21, -8], [31, 6]]} farArm={[[18, -9], [28, 4]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

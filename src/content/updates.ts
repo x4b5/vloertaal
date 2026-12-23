@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Nieuw: lessen over Zuid-Limburg. Woon of werk je daar? Kies dan bij Instellingen, bij "Waar woon je?", voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',
       'Nieuw: acht onderwerpen over het dagelijks leven, met 22 korte lessen en 132 woorden. Jezelf en je familie, boodschappen en kleren, de klok en grote getallen, de dokter en een baby, een huis zoeken, DigiD en toeslagen, veilig thuis, en noodsituaties zoals een NL-Alert. In alle hulptalen.',
       'Na een les staat niet meer altijd "Probeer het vandaag op je werk". Gaat de zin over iets wat niet elke dag gebeurt, zoals ziek zijn of een baan die stopt? Dan staat er "Onthoud deze zin voor als het nodig is". De app vraagt de dag erna dan ook niet of het gelukt is.',
       'Nieuw op de site: "Nederlands leren en verbeteren", in het Nederlands, Engels en alle 14 hulptalen. Voor wie zijn Nederlands beter wil maken, ook zonder werk. Met tips en antwoorden op veelgestelde vragen.',

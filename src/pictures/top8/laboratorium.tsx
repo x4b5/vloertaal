@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { PAL, Shade, Shine } from '../kit';
 
 /** A small sample pot on the bench at x: a clear jar with coloured contents and a cap. */
@@ -26,7 +26,7 @@ export default {
       <path d="M82 47L88 58L84 62L78 50ZM94 47L88 58L92 62L98 50Z" fill={PAL.paperShade} />
       <path d="M88 60V80" stroke={PAL.mist} strokeWidth="1.8" />
       <g transform="translate(88 48) scale(0.36) translate(-60 -96)">
-        <CastHead who="jada" expr="thinking" gaze={[-1, 0.4]} bold />
+        <Kop who="jada" look="l" expr="thinking" gaze={[-1, 0.4]} />
       </g>
       {/* The bench: top, front with doors */}
       <path d="M6 82L12 76H114L108 82Z" fill={PAL.paperShade} />

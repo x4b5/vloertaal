@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
-import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN, limb } from './kit';
-import { Bust, Figure } from './bust';
-import { CastHead } from '../components/Characters';
+import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
+import { Bust } from './bust';
+import { Pose } from './poses';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -10,7 +10,7 @@ export default {
   // with both palms up; a question in her bubble
   'w.begrijpniet': () => (
     <g>
-      <Bust who="amina" x={42} y={116} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
+      <Bust who="amina" x={42} y={122} scale={0.62} emotion="confused" arms="shrug" tilt={9} bold />
       <Bubble x={62} y={8} w={48} h={40} tail="left">
         <QuestionMark x={86} y={28} size={30} color={PAL.sky} />
       </Bubble>
@@ -21,7 +21,7 @@ export default {
   'w.nogeenkeer': () => (
     <g>
       {/* Hand cupped behind the ear, the elbow down and out (6 December 2026) */}
-      <Bust who="jada" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 67, y: 90, rotate: -12, scale: 0.62, mirror: true, elbow: [86, 112] }]} />
+      <Bust who="jada" look="l" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 67, y: 90, rotate: -12, scale: 0.62, mirror: true, elbow: [86, 112] }]} />
       {/* Sound arriving at the ear */}
       <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
       {/* Her question: "again?" — a bubble with a loop-back arrow */}
@@ -65,27 +65,17 @@ export default {
       <Ground cx={60} cy={112} rx={50} />
       {/* Amina sits on the floor, as big as Bram: her leg out behind, the near knee up (23 December
           2026: she was a head and shoulders nearly twice his size) */}
-      <path d={limb([26, 104], [44, 107], 10, 8)} fill={PAL.navy} />
-      <path d={limb([44, 107], [59, 109], 8, 6.4)} fill={PAL.navy} />
-      <path d="M57.4 106.6L61 101.4Q63.4 100.6 64.2 103L64.4 112.4H58Z" fill={PAL.slateDark} />
-      <path d={limb([29, 104], [43.6, 90.6], 10.6, 8.4)} fill={PAL.navyLight} />
-      <Move kind="from" dy={4} once>
-        {/* Her other hand on the floor beside her, behind her body */}
-        <path d={limb([20.4, 80], [13.6, 92], 7.6, 6.6)} fill={PAL.greenShade} />
-        <path d={limb([13.6, 92], [12.4, 104], 6.6, 5.4)} fill={PAL.greenShade} />
-        <path d={limb([12.4, 104], [11.4, 110], 5, 4)} fill={SKIN.amina[0]} />
-        <path d="M18.4 78.4Q19.4 76.2 22 75.6L30 75.4Q34.6 76 35.6 79.4L35.4 106Q35.2 109.4 32 109.6H20.4Q17 109.4 17 106Z" fill={PAL.green} />
-        <path d="M31.4 75.5Q34.8 76.2 35.6 79.4L35.4 106Q35.2 109.4 32 109.6H30.4Z" fill={PAL.greenShade} />
-        <g transform="translate(27 76.4) rotate(6) scale(0.34) translate(-60 -96)">
-          <CastHead who="amina" expr="neutral" gaze={[1, -1]} bold collar />
-        </g>
-        <path d={limb([33, 80.4], [44.4, 83.4], 7.6, 6.8)} fill={PAL.greenShade} />
+      {/* Bram bends to her, so his arm keeps its own length */}
+      <Pose who="bram" x={97} y={65.4} s={1.04} left lean={24} expr="pleased" gaze={[1, 0.8]}
+        near={[[6.6, 21], [4.4, 40.6]]} far={[[-4, 21.4], [-9.6, 39.6]]} farFoot={4}
+        nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
+      <Move kind="turn" turn={-3} at={[28, 108]} once>
+        <Pose who="amina" x={28} y={104.6} lean={-3} tilt={4} s={1} expr="neutral" gaze={[1, -1]} thighFront
+          far={[[15, 0], [30, 3.4]]} farFoot={-62} near={[[15.6, -15.4], [19.4, 3]]}
+          farArm={[[-14.6, -13], [-16.4, 0.6]]} nearArm={[[17, -20.4], [22, -28.4]]} />
+        {/* Their hands clasped: the kit's handshake, turned up the line from her elbow to his hand */}
+        <Handshake x={53.4} y={71.4} s={0.33} rotate={-46} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.greenShade, '#2a5e38']} rightSleeve={[PAL.blue, PAL.blueShade]} />
       </Move>
-      <path d={limb([43.6, 90.6], [47.4, 107], 8.4, 6.4)} fill={PAL.navyLight} />
-      <path d="M43.8 105.4H50.6Q56 106.4 56.6 110V112.4H43.8Z" fill={PAL.slate} />
-      <Figure who="bram" x={88} y={112} s={1.04} step={0.3} left expr="pleased" near={[[18.6, -48.7], [27, -43.2]]} />
-      {/* Their hands clasped: the kit's handshake, turned up the line from her elbow to his hand */}
-      <Handshake x={53.4} y={71.4} s={0.33} rotate={-46} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.greenShade, '#2a5e38']} rightSleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 

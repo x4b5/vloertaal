@@ -69,7 +69,7 @@ export default {
       <path d="M60 97l4 -1M70 92l4 1M74 99l4 -2M58 102l3 -1M84 99l2 2" stroke={PAL.cardDark} strokeWidth="2.6" />
       <path d="M66 99l3 1M78 94l3 -1" stroke={PAL.cardLight} strokeWidth="2.6" />
       {/* Amina with the feed pusher: a long handle, a rubber blade on the floor */}
-      <Figure who="amina" x={20} y={104} s={0.86} step={1} expr="pleased" near={[[19, -54], [30, -42]]} far={[[8, -60], [22, -54]]}>
+      <Figure who="amina" x={20} y={104} s={0.86} step={1} expr="pleased" near={[[10, -59], [18.4, -55.6]]} far={[[16, -58], [22.6, -45.6]]}>
         <path d="M14 -66L40 -4" stroke={PAL.wood} strokeWidth="3.4" />
         <path d="M40 -15V0" stroke={PAL.slate} strokeWidth="6" strokeLinecap="butt" />
       </Figure>

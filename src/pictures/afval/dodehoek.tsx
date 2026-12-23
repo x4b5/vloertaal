@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Figure } from '../bust';
 
@@ -25,7 +25,7 @@ export default {
         <path d="M14 46Q15 32 28 32H48V52H14Z" fill={PAL.ice} />
         {/* The driver in the window: Henk's own head */}
         <g transform="translate(37 52.4) scale(0.24) translate(-60 -96)">
-          <CastHead who="henk" expr="neutral" gaze={[1, 0.4]} bold />
+          <Kop who="henk" expr="neutral" gaze={[1, 0.4]} />
         </g>
         {/* The mirror */}
         <path d="M54 34H60" stroke={PAL.slateDark} strokeWidth="3" />

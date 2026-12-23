@@ -1,5 +1,6 @@
 import { useId, type JSX, type ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Bubble, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
@@ -92,13 +93,13 @@ function Envelope({ x, y, w, h, fill = PAL.white, shade = PAL.paperShade, depth 
 }
 
 /** A cast head on custom clothes, in the kit's 120 x 134 bust box. */
-function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', bold = false, flip = false }: {
-  who: CharacterId; torso: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; bold?: boolean; flip?: boolean;
+function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', flip = false }: {
+  who: CharacterId; torso: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; flip?: boolean;
 }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
       {torso}
-      <CastHead who={who} expr={expr} bold={bold} />
+      <Kop who={who} expr={expr} />
     </g>
   );
 }
@@ -518,7 +519,7 @@ export default {
     <g>
       {/* Phone held to the ear, his fingers round its back (pose "hold"); his arm from the shoulder,
           the elbow down and out (6 December 2026) */}
-      <Bust who="bram" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118], hold: (
+      <Bust who="bram" look="l" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118], hold: (
         <g transform="translate(3 2) rotate(6 66 66)">
           <rect x="58" y="46" width="15" height="32" rx="4" fill={PAL.slateDark} />
           <rect x="56" y="44" width="15" height="32" rx="4" fill={PAL.slate} />

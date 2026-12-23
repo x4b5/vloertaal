@@ -2,7 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
 import { Bubble, Calendar, Dots, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
-import { CastHead } from '../components/Characters';
+import { Kop } from './leven/kop';
 
 /**
  * Pictures, group 32 (keyed by id): drawings for emoji that the app still showed as emoji
@@ -327,7 +327,7 @@ export default {
       {/* The photo of the holder */}
       <rect x="14" y="30" width="24" height="30" rx="1.5" fill={PAL.lime} />
       <g transform="translate(26 62) scale(0.27) translate(-60 -134)">
-        <CastHead who="jada" expr="neutral" gaze={[0, 0]} collar />
+        <Kop who="jada" expr="neutral" gaze={[0, 0]} collar />
       </g>
       <BusMark x={46} y={32} k={1.2} window={PAL.greenShade} />
       <path d="M46 62H70M46 70H62" stroke={PAL.white} strokeWidth="3.2" strokeLinecap="round" opacity=".7" />

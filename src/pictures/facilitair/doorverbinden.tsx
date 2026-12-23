@@ -10,7 +10,7 @@ export default {
   'w.doorverbinden': () => (
     <g strokeLinejoin="round">
       {/* Henk with the handset at his ear */}
-      <Bust who="henk" x={82} y={124} scale={0.62} expr="pleased" bold />
+      <Bust who="henk" look="l" x={82} y={124} scale={0.62} expr="pleased" bold />
       <path d="M100 58Q108 58 108 66V82Q108 90 100 90" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
       <rect x="96" y="52" width="10" height="12" rx="4" fill={PAL.slate} />
       <rect x="96" y="84" width="10" height="12" rx="4" fill={PAL.slate} />

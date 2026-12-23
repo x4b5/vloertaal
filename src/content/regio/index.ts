@@ -37,13 +37,12 @@ export function regionMetaOf(choice: string | null | undefined): RegionMeta | un
 export const isRegionUnitId = (id: string): boolean => id.startsWith('rg.');
 
 /**
- * The regions offered in Settings. Off in production until every row of the Sociale kaart is
- * checked on its own site (`source: 'official'`, tests/regio.test.ts) and the ⚖️ facts of the
- * lessons are checked (docs/livegang.md). On in development (the browser) and wherever
- * setRegionsOn(true) turns it on (tests, screenshots). While it is off, a saved region is dropped
- * on load (src/lib/progress.ts), so switching it off again also removes the region unit and map.
+ * The regions offered in Settings. On since 23 December 2026 (docs/livegang.md says what was still
+ * open then). Every row of the Sociale kaart must be checked on its own site (`source: 'official'`,
+ * tests/regio.test.ts). setRegionsOn(false) turns it off (tests). While it is off, a saved region is
+ * dropped on load (src/lib/progress.ts), so switching it off again also removes the region unit and map.
  */
-export const REGIONS_LIVE: boolean = false;
+export const REGIONS_LIVE: boolean = true;
 let forced: boolean | null = null;
 export function setRegionsOn(on: boolean | null): void {
   forced = on;

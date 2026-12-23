@@ -143,9 +143,9 @@ export default {
       <Bust who="henk" x={70} y={128} scale={0.74} emotion="sick" tilt={-6} bold />
       {/* The flushed face: red cheeks and forehead, in the bust's own box */}
       <g transform="translate(70 128) scale(0.74) translate(-60 -134) rotate(-6 60 96)" fill={PAL.red} opacity=".45">
-        <ellipse cx="47" cy="73" rx="7" ry="5" />
-        <ellipse cx="73" cy="73" rx="7" ry="5" />
-        <ellipse cx="60" cy="47" rx="11" ry="4.5" />
+        <ellipse cx="69" cy="69.8" rx="6" ry="4.6" />
+        <ellipse cx="46.6" cy="69" rx="3.2" ry="4.2" />
+        <ellipse cx="57" cy="47" rx="9.5" ry="4.5" />
       </g>
       {/* The sun and its long rays on his head */}
       {sun(24, 24, 13, 6, 4)}

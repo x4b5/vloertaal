@@ -11,7 +11,7 @@ export default {
   'w.gereedschapskist': '~X?/xrxuuxrwqwnvZyw+w71rrZsouotr&r!qxu5Qwovrvtuutvrve,pwkuqt;s9rusrtr~X7s)puc2f2pspqns~WWqOtNpWsmqpopnrgsPrGtnpp,S1qhNawmrlopopmsmvkwp ~YT~X.r2*rtqqh',
   'w.kamernummer': '~Yf!9rvutvq~Yh/g~X7quvr7s.r0puX3oq~Wfqoqqpqwos~WbtKqVrnqpmqKsOq~WFsGsnwp,q_t ~ZI^=susuws.q9qvmtOsIrnppmqHsesnwp',
   'w.lekkage': '~Yj;7rutuutz~Xwq%svutws#ozkuVq~Wmrp0nuSqfslqonpkIqGsnpomqStmupvq#s,p/rtlvowp ~Yf~Yivsx1uxuzo0nultmrmponokvgzd ~X{~Y/usy1u0oxpuktnqmnokuiyh ~Y!~Y/tsy1u0oyptkukpoopkvh ~Ye~ZJ&r9u/wwuuvrvpudwVvPrRsXpbmknonrnvo7m9n',
-  'w.melding': '~Ye7~Xvs~Xtqyutttyr9s,q{qwovku~WcqX7c1qrporVkoq2ptnro0mzr38v6yvwtvt6t/rtos~V$qoptLvjxl-hrgnmngnqoorfspuorpnpmnrmtqwquhzfvr0oyr4u03qJsHvlvo',
+  'w.melding': '~Ye7~Xvs~Xtqyutttyr9s,q{qwovku~WcqX7c1oorVkoonqmprr6n9l1sy-1xwuxv=qtps~V!qpptMtjtoym)jtdmkoknnpnqktormnnqntouqsjxhvm1n1p1uxvxzqMsHvlvo',
   'w.nachtslot': '^5vsstj1p1v0zywsxqzotsst~Xws[qwtuyr~X.rctmtpr~Wfsnwp(q1rwutvr3q~X;s:q>qyqsntHqoqomrIooqor[pwnucs~WjqJsTqZskoplsVqMsTqQsPqTtlupvqysogrltjxi',
   'w.plattegrond': '~Yo,.t~X0qxttttxs;q~X<s:q&pxptlu~V-qCsQqbrlpopqlqMsOq~WEsRtmuowp~X,s',
   'w.raam': '~Yf!~Xrt?qxsuxwutxs.q~X>s~Xrxrtsstj7rypt~V:q~WlsPqarpprljbup5qpltLqSrRqNsQrctltpxo~X2t',
