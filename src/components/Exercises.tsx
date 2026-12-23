@@ -1719,6 +1719,14 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
   const sayDone = recordReady && (!listenFirst || sayLine.done);
   useEffect(() => { if (part === 'say' && sayDone) onSayDone?.(); }, [part, sayDone]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
+  // Said: the colleague opens a hand to the learner while the bar runs, as Bram does on a word card.
+  const [myTurn, setMyTurn] = useState(false);
+  useEffect(() => {
+    if (part !== 'say' || !sayLine.pulse) return undefined;
+    setMyTurn(true);
+    const id = setTimeout(() => setMyTurn(false), sayLine.turn);
+    return () => clearTimeout(id);
+  }, [part, sayLine.pulse, sayLine.turn]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).
   const fitRef = useRef<HTMLDivElement>(null);
@@ -1737,7 +1745,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
     <div className={`tip-say ${part === 'say' ? 'tip-say-page' : ''}`}>
       <span className="tip-say-label"><Bi text={ui('sayThis', lang)} /></span>
       <div className="tip-say-row">
-        <span className="tip-char"><Character who={tipCast(tip, lang?.gender)} talking={talking} size={part === 'say' ? 120 : 96} /></span>
+        <span className="tip-char"><Character who={tipCast(tip, lang?.gender)} mood={myTurn ? 'yourTurn' : 'idle'} talking={talking && !myTurn} size={part === 'say' ? 120 : 96} /></span>
         <div className="speaker-bubble tip-bubble">
           <span className="tip-phrase">
             <NlPair content nlFirst nl={<SpokenWords text={tip.phrase.nl} />} nlClass="tip-phrase-nl" text={gloss(tip.phrase.id, tip.phrase.en, lang)} />

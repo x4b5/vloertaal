@@ -181,6 +181,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Amina: shy, head tilted away, cradles her seedling pot with both hands.
   amina: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 0, tilt: 4, turn: 1,
+      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: -2, tilt: -6, turn: 1.2,
       l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
@@ -216,6 +222,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Henk: leans back, clipboard under one arm, his coffee mug in the other hand.
   henk: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 0, tilt: 3, turn: 1.4,
+      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: -2.5, tilt: -4, turn: 1.2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
@@ -251,6 +263,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Jada: hip out, hand on that hip, scanner propped up, side-eye and a smirk.
   jada: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 1, tilt: 3, turn: 1.6,
+      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: 4, tilt: -8, turn: 2.2,
       l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true, beat: true },

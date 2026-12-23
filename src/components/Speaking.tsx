@@ -19,7 +19,7 @@ import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { NlPair } from './NlPair';
-import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId } from './Characters';
+import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId, useTalking } from './Characters';
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';
@@ -454,6 +454,16 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // sentence of "Probeer het vandaag" the Dutch quoted in its situation, if any.
   const opening = turn ? turn.prompt.nl : work ? work.said : item.nl;
   const openingVoice = asks ? themVoice : voice;
+  // The colleague's mouth moves with their line; then it is the learner's turn (asksMood). Without
+  // a line, or when its end is never told, after a short wait. Before the effect that says it.
+  const askTalking = useTalking([asks && opening ? opening : ''], false);
+  const [asked, setAsked] = useState(false);
+  useEffect(() => {
+    if (!asks) return undefined;
+    const id = window.setTimeout(() => setAsked(true), opening ? 2000 + opening.length * 90 : 1000);
+    const off = onSpeech((text, on) => { if (text === opening) setAsked(!on); });
+    return () => { window.clearTimeout(id); off(); };
+  }, [asks, opening]);
   useEffect(() => {
     alive.current = true;
     if (!phaseForShot && opening) autoSpeak(opening, false, 'nl', openingVoice);
@@ -656,6 +666,9 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // "Wat zeg je?": the reply is shown once the learner has said it (recorded, or out loud and then
   // "Hear the answer").
   const revealed = phase === 'review' || shown;
+  // The colleague who asks opens a hand to the learner ("nu jij", as Bram on a word card) once the
+  // line has sounded, until the reply is said (Xavier, 23 December 2026).
+  const asksMood = asked && !revealed ? 'yourTurn' : 'idle';
   // On the sentence of "Probeer het vandaag": its moment as on the card ("When: …", without the
   // closing question of the situation), or, with none, its meaning (then not again under the Dutch).
   const when = work?.when ? gloss(work.when.id, work.when.en, lang) : undefined;
@@ -677,7 +690,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
       {turn && them ? (
         <div className="chat say-turn-chat">
           <div className="chat-row chat-them">
-            <span className="chat-char"><Character who={them} /></span>
+            <span className="chat-char"><Character who={them} mood={asksMood} talking={askTalking && !recording} /></span>
             <div className="chat-bubble">
               {/* Hidden while recording (its sound would be recorded too), its place kept. */}
               <span className="chat-line" lang="nl"><SpokenWords text={turn.prompt.nl} /></span>
@@ -696,7 +709,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             // The moment, as the tip's "What do you do?" showed it: the person in it, the situation
             // in the help language (read aloud where the phone can), its Dutch quote with a speaker.
             <div className="chat-row chat-them">
-              <span className="chat-char"><Character who={them} /></span>
+              <span className="chat-char"><Character who={them} mood={asksMood} talking={askTalking && !recording} /></span>
               <div className="chat-bubble situation-text say-work-when">
                 <span className="say-work-kicker"><Bi text={ui('workTryWhen', lang)} /></span>
                 {work.said ? <SituationText text={moment} said={work.said} who={them} lang={lang} /> : (

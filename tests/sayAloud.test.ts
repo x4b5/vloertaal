@@ -675,4 +675,11 @@ describe('Bram on the word card (Xavier, 23 December 2026)', () => {
     expect(src).toMatch(/onTurn\?\.\(true\);\s+const id = setTimeout\(\(\) => onTurn\?\.\(false\), say\.turn\);/);
     expect(src).toContain('talking={bramTalks && !myTurn}');
   });
+  it('the colleague of "Zeg het zo" and of "Wat zeg je?" makes the same sign, each in a pose of their own', () => {
+    expect(src).toContain("mood={myTurn ? 'yourTurn' : 'idle'} talking={talking && !myTurn}");
+    const speaking = readFileSync('src/components/Speaking.tsx', 'utf8');
+    expect(speaking).toContain("asked && !revealed ? 'yourTurn' : 'idle'");
+    const poses = readFileSync('src/components/Characters.tsx', 'utf8').split('const POSES:')[1].split('function poseFor')[0];
+    expect(poses.match(/yourTurn: \{/g)).toHaveLength(4);
+  });
 });
