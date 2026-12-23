@@ -233,6 +233,8 @@ function startProgress() {
 const STALLED_MS = 15_000;
 /** The first visit: how long (from the page's start) the start screen shows before the language page. */
 const INTRO_MS = 1800;
+/** After the tap on the start button: the colleagues are up and Bram has waved. */
+const WELCOME_MS = 1900;
 
 export default function App() {
   const [start] = useState(startProgress);
@@ -698,6 +700,13 @@ export default function App() {
     const t = window.setTimeout(() => setIntroDone(true), Math.max(0, INTRO_MS - performance.now()));
     return () => window.clearTimeout(t);
   }, [introDone]);
+  // The first open of the day in a browser that holds sound back until a tap (index.html, data-tap):
+  // the name with a start button. The tap lets the colleagues come up, with the welcome sound.
+  const [tapFirst, setTapFirst] = useState(() => document.documentElement.dataset.tap === '1');
+  const startWelcome = () => {
+    delete document.documentElement.dataset.tap;
+    window.setTimeout(() => setTapFirst(false), WELCOME_MS);
+  };
   const lang = getHelpLanguage(progress.helpLang, progress.gender);
   // The page's language is the help language (Dutch without one). The direction is set where the
   // layout is mirrored (the lesson player and the path), so Dutch never inherits right-to-left.
@@ -1012,6 +1021,13 @@ export default function App() {
     // Back leaves the coaches' page for the app itself (a learner on this phone, or its first run).
     const leave = () => { history.replaceState({ view: HOME, depth: 0 } satisfies Entry, '', location.pathname + location.search); setCoachDirect(false); setView(HOME); };
     return <Coaches onBack={leave} lang={langReady && progress.onboarded ? lang : undefined} />;
+  }
+  if (tapFirst && !langFailed && !stalled && view.name !== 'admin') {
+    return (
+      <Splash enter lang={progress.helpLang}>
+        <button type="button" className="boot-start" aria-label="Start" lang="nl" onClick={startWelcome}><svg viewBox="0 0 24 24" width="44" height="44" aria-hidden><path d="M8 4.5v15l12-7.5z" fill="currentColor" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></svg></button>
+      </Splash>
+    );
   }
   if ((!langReady || !textsReady || (progress.onboarded && (!picsReady || !tipsReady || !beReady)) || !introDone) && view.name !== 'admin') return <Splash failed={langFailed || stalled} onRetry={() => location.reload()} lang={progress.helpLang} />;
   // The admin page opens lessons too: it waits for the lesson texts (a moment, they load from the start).

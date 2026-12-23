@@ -9,6 +9,9 @@ import { defineConfig, devices } from '@playwright/test';
  */
 const PORT = Number(process.env.E2E_PORT ?? 4317);
 const CI = Boolean(process.env.CI);
+// Welcomed today already: the start button of the day's first open (src/App.tsx tapFirst) is not in the way.
+// (PORT + 61: the second server of e2e/update.flow.ts.)
+const TODAY = new Date().toLocaleDateString('sv');
 
 export default defineConfig({
   testDir: 'e2e',
@@ -29,6 +32,7 @@ export default defineConfig({
     browserName: 'chromium',
     locale: 'nl-NL',
     serviceWorkers: 'allow',
+    storageState: { cookies: [], origins: [PORT, PORT + 61].map((port) => ({ origin: `http://127.0.0.1:${port}`, localStorage: [{ name: 'vloertaal:welkom', value: TODAY }] })) },
     trace: CI ? 'retain-on-failure' : 'off',
   },
   webServer: {
