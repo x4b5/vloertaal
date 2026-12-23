@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
-import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
+import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN, limb } from './kit';
 import { Bust, Figure } from './bust';
+import { CastHead } from '../components/Characters';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -62,12 +63,29 @@ export default {
   'w.helpen': () => (
     <g>
       <Ground cx={60} cy={112} rx={50} />
-      <Move kind="from" dy={8} once>
-        <Bust who="amina" x={30} y={138} scale={0.6} expr="disappointed" reach={[{ side: 'r', pose: 'side', x: 50, y: 76, rotate: 40, scale: 0.4, elbow: [40, 106] }]} />
+      {/* Amina sits on the floor, as big as Bram: her leg out behind, the near knee up (23 December
+          2026: she was a head and shoulders nearly twice his size) */}
+      <path d={limb([26, 104], [44, 107], 10, 8)} fill={PAL.navy} />
+      <path d={limb([44, 107], [59, 109], 8, 6.4)} fill={PAL.navy} />
+      <path d="M57.4 106.6L61 101.4Q63.4 100.6 64.2 103L64.4 112.4H58Z" fill={PAL.slateDark} />
+      <Move kind="from" dy={4} once>
+        <path d="M18.4 78.4Q19.4 76.2 22 75.6L30 75.4Q34.6 76 35.6 79.4L35.4 106Q35.2 109.4 32 109.6H20.4Q17 109.4 17 106Z" fill={PAL.green} />
+        <path d="M31.4 75.5Q34.8 76.2 35.6 79.4L35.4 106Q35.2 109.4 32 109.6H30.4Z" fill={PAL.greenShade} />
+        {/* Her other hand on the floor beside her */}
+        <path d={limb([20.4, 80], [13.6, 92], 7.6, 6.6)} fill={PAL.greenShade} />
+        <path d={limb([13.6, 92], [12.4, 104], 6.6, 5.4)} fill={PAL.greenShade} />
+        <path d={limb([12.4, 104], [11.4, 110], 5, 4)} fill={SKIN.amina[0]} />
+        <g transform="translate(27 76.4) rotate(6) scale(0.34) translate(-60 -96)">
+          <CastHead who="amina" expr="neutral" gaze={[1, -1]} bold collar />
+        </g>
+        <path d={limb([33, 80.4], [44.4, 83.4], 7.6, 6.8)} fill={PAL.greenShade} />
       </Move>
+      <path d={limb([29, 104], [43.6, 90.6], 10.6, 8.4)} fill={PAL.navyLight} />
+      <path d={limb([43.6, 90.6], [47.4, 107], 8.4, 6.4)} fill={PAL.navyLight} />
+      <path d="M43.8 105.4H50.6Q56 106.4 56.6 110V112.4H43.8Z" fill={PAL.slate} />
       <Figure who="bram" x={88} y={112} s={1.04} step={0.3} left expr="pleased" near={[[14, -57], [32, -41]]} />
-      {/* Their hands clasped: the kit's handshake, turned up the line from her hand to his */}
-      <Handshake x={53} y={71} s={0.4} rotate={-48} left={SKIN.amina} right={SKIN.bram} />
+      {/* Their hands clasped: the kit's handshake, turned up the line from her elbow to his hand */}
+      <Handshake x={53.4} y={71.4} s={0.33} rotate={-46} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.greenShade, '#2a5e38']} />
     </g>
   ),
 

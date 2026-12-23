@@ -19,7 +19,7 @@ Vijf lijsten, in gewone taal:
 | Alles open voor iedereen | **aan** | Geen codepagina. Elke telefoon heeft de volledige versie. | kan niet | `src/lib/access.ts (OPEN_TO_ALL)` |
 | Spoor Werkregels | **aan** | Wie "Nederlands" kiest, krijgt de Werkregels. | kan niet | `src/lib/track.ts (RULES_TRACK)` |
 | Eén app | **uit** | Taal en Werkregels zijn twee aparte sporen. | vloertaal.nl/?nieuw=1 (uit met ?nieuw=0) | `src/lib/oneApp.ts (ONE_APP_LIVE)` |
-| Tekenstijl "Inkt en kleur" | **uit** | Alle tekeningen zijn in de gewone stijl. | vloertaal.nl/?inkt=1 (uit met ?inkt=0) | `src/lib/inkStyle.ts (INK_LIVE)` |
+| Tekenstijl "Inkt en kleur" | **aan** | De tekeningen van "Eerste werkdag" hebben een inktlijn, warmere kleuren en geen glans. | vloertaal.nl/?inkt=0 (weer aan met ?inkt=1) | `src/lib/inkStyle.ts (INK_LIVE)` |
 | België: spoor Taal | **aan** | Wie België kiest, krijgt Vlaamse woorden en tips. | kan niet | `src/content/taalBe/live.ts (BE_TAAL_LIVE)` |
 | België: spoor Werkregels | **aan** | Wie België kiest, krijgt de Belgische regels. | kan niet | `src/content/regels/be/live.ts (BE_RULES_LIVE)` |
 | Regio Zuid-Limburg | **uit** | De regio is niet te kiezen. Wacht op controle (docs/regio-controle.md). | kan niet | `src/content/regio/index.ts (REGIONS_LIVE)` |

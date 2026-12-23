@@ -691,7 +691,7 @@ export default {
       <rect x={24} y={52} width={72} height={22} rx="11" fill={PAL.white} />
       {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder,
           the elbow under the blanket (6 December 2026) */}
-      <Bust who="henk" x={54} y={112} scale={0.52} expr="disappointed" reach={[{ side: 'r', pose: 'hold', x: 70.9, y: 74.9, rotate: 16, scale: 0.46, elbow: [66, 96], hold: (
+      <Bust who="henk" x={54} y={107} scale={0.52} expr="disappointed" reach={[{ side: 'r', pose: 'hold', x: 70.9, y: 74.9, rotate: 16, scale: 0.46, elbow: [66, 96], hold: (
         <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
       ) }]} />
       <Waves x={86} y={46} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />

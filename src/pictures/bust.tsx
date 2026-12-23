@@ -49,11 +49,11 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
   const hang = BUST_HANG;
   const hangL = hang && !cutL;
   const hangR = hang && !cutR;
+  const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
   const shadeFlank = reaches.some((a) => a.side === 'r');
   return (
     <g>
-      {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
-      <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
+      <g transform={box}>
         {cutR || cutL || hang ? (
           <>
             <defs>
@@ -65,6 +65,11 @@ export function Bust({ who, x = 60, y = 110, scale = 0.7, expr = 'neutral', emot
             {who === 'henk' && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
           </>
         ) : <>{BUST_TORSO[who](id)}{wear}</>}
+      </g>
+      {/* The upper arms over the torso, so the round of the shoulder shows and the arm grows out of it
+          (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
+      {parts.map((p, i) => <g key={i}>{p.upper}</g>)}
+      <g transform={box}>
         {(hangL || hangR) && <HangArms who={who} id={id} left={hangL} right={hangR} />}
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           <CastHead who={who} expr={expr} emotion={emotion} squint={squint} talk={talk} bold={bold} gaze={[0, 0]} collar />
@@ -92,7 +97,7 @@ function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
  * drawn at this size); FIT_ARM the arm's least width at the shoulder and at the elbow, in the
  * bust's own units (the hanging arm is 15 and 13 there).
  */
-const FIT_HAND = 0.72;
+const FIT_HAND = 0.84;
 const FIT_ARM: [number, number] = [17, 15.5];
 
 /** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
@@ -104,21 +109,29 @@ export const BUST_HANG = true;
  */
 function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
   const [[ax, ay], [bx, by]] = FLANK;
-  const r = right === 'hang' ? 'L76 -40L76 92.6Q93 94 96.6 102.4L95.4 180' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180`;
-  const l = left === 'hang' ? 'L24.6 180L23.4 102.4Q27 94 44 92.6L44 -40' : `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
+  const r = right === 'hang' ? 'L76 -40L76 92.6Q92 95 95 104L95 180' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180`;
+  const l = left === 'hang' ? 'L25 180L25 104Q28 95 44 92.6L44 -40' : `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
   return `M60 -40${r}${l}Z`;
 }
 
-/** The upper arms hanging from the shoulders, a little in front of the flanks, cut at the bust's lower edge. */
+/**
+ * The upper arms hanging from the shoulders, cut at the bust's lower edge. The outside runs on from
+ * the shoulder line in one curve, the inside is a fold from the armpit down, so the arm is part of
+ * the body (as a loose rounded bar it read as a doll's arm stuck on: the owner on the proportions,
+ * 23 December 2026). The shoulders are about 2.3 faces wide.
+ */
 function HangArms({ who, id, left, right }: { who: CharacterId; id: string; left: boolean; right: boolean }) {
   const [sleeve, cuff] = BUST_SLEEVE[who];
   const [skin, shade] = SKIN[who];
   const bare = who === 'jada';
-  const arm = (sx: number, ex: number) => (
-    <g key={sx}>
-      <path d={limb([sx, 102.4], [ex, 142], 15, 13)} fill={bare ? skin : sleeve} stroke={bare ? shade : cuff} strokeWidth="1.3" paintOrder="stroke" />
-      {bare && <path d={limb([sx, 102.4], [sx + (ex - sx) * 0.42, 118.6], 16.6, 15.6)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />}
-    </g>
+  const arm = (
+    <>
+      {bare && <path d="M20.4 114L17.2 142H31L33 114Z" fill={skin} stroke={shade} strokeWidth="1.3" paintOrder="stroke" />}
+      <path d={bare ? 'M36 96.6Q22.4 98.8 20 109L18.4 121.6L33.4 123.4L33.4 113Q32.4 103 36 96.6Z' : 'M36 96.6Q22.4 98.8 20 109L17 142H31L33.4 113Q32.4 103 36 96.6Z'} fill={sleeve} stroke={who === 'henk' ? PAL.navyRim : 'none'} strokeWidth="2.4" paintOrder="stroke" />
+      {bare && <path d="M18.7 119.2L18.4 121.6L33.4 123.4L33.4 121Z" fill={cuff} />}
+      {/* The fold between the arm and the body; Bram's runs up along the armhole of his vest */}
+      <path d={who === 'bram' ? 'M36 96.6Q32.4 103 33.4 113L31 142' : bare ? 'M33 106Q33 109 33.4 113V122' : 'M33 106Q33 109 33.4 113L31 142'} fill="none" stroke={cuff} strokeWidth="1.3" strokeLinecap="round" />
+    </>
   );
   return (
     <>
@@ -126,16 +139,16 @@ function HangArms({ who, id, left, right }: { who: CharacterId; id: string; left
         <clipPath id={`${id}-arms`}><rect x="-20" y="60" width="160" height="74" /></clipPath>
       </defs>
       <g clipPath={`url(#${id}-arms)`}>
-        {left && arm(30.4, 27.6)}
-        {right && arm(89.6, 92.4)}
+        {left && arm}
+        {right && <g transform="translate(120 0) scale(-1 1)">{arm}</g>}
       </g>
     </>
   );
 }
 
 /** The body's flank under the armpit on the box's right, where a reaching arm takes the shoulder:
- *  from the shoulder line at x 88.6 a little outward to x 91.8 at the bottom edge. */
-const FLANK: [Pt, Pt] = [[88.6, 98], [91.8, 134]];
+ *  from the shoulder line at x 91 a little outward to x 93.4 at the bottom edge. */
+const FLANK: [Pt, Pt] = [[91, 98], [93.4, 134]];
 /** The torso in the box without the round shoulder on the side(s) that reach (see Bust). */
 function flankClip(left: boolean, right: boolean) {
   const [[ax, ay], [bx, by]] = FLANK;
@@ -144,9 +157,9 @@ function flankClip(left: boolean, right: boolean) {
   return `M60 -40${r}${l}Z`;
 }
 /** The shade along the flank on the right (light from the top left), over the clothes' own detail. */
-const FLANK_SHADE = 'M84.6 98.6L88.6 98L91.8 134H86.6Q86.8 114 84.6 98.6Z';
+const FLANK_SHADE = 'M87 98.6L91 98L93.4 134H88.2Q88.8 114 87 98.6Z';
 /** Henk's navy rim along a cut flank (his jacket's rim, so the flank reads on the dark card). */
-const FLANK_RIM = 'M89.3 98.2L92.5 134';
+const FLANK_RIM = 'M91.7 98.2L94.1 134';
 
 /** One arm of a bust that reaches out to a hand (see Bust's `reach`). */
 export interface Reach {
@@ -202,7 +215,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const [sleeve, cuff] = BUST_SLEEVE[who];
   const skin = SKIN[who];
   const bare = who === 'jada';
-  const S0: Pt = [bx + ((a.side === 'l' ? 29 : 91) - 60) * k, by + (101 - 134) * k];
+  const S0: Pt = [bx + ((a.side === 'l' ? 26.4 : 93.6) - 60) * k, by + (104 - 134) * k];
   const W0: Pt = [a.x, a.y];
   const along = a.elbow ? (Math.atan2(W0[0] - a.elbow[0], a.elbow[1] - W0[1]) * 180) / Math.PI : 0;
   const rot = a.rotate ?? along;
@@ -222,14 +235,14 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // A sleeve ends under the hand's own cuff; a bare forearm (Jada's T-shirt) tapers to the wrist.
   const back = bare ? 1.5 * hs : 6 * hs;
   const into: Pt = [W[0] - Math.sin(rad) * back, W[1] + Math.cos(rad) * back];
-  const wW = (bare ? 15 : 22) * hs;
+  const wW = (bare ? 14.4 : 21) * hs;
   const wE = Math.max(wW * (bare ? 1.2 : 1.04), (bare ? FIT_ARM[1] - 1 : FIT_ARM[1]) * k);
   const wS = Math.max(wE * 1.08, (bare ? FIT_ARM[0] - 1 : FIT_ARM[0]) * k);
   // An arm that hangs down starts a little lower, so its round top is the shoulder itself and does
   // not stand up above the shoulder line (a raised or a level arm keeps the shoulder point).
   const d0 = Math.hypot(E[0] - S0[0], E[1] - S0[1]) || 1;
   const down = Math.max(0, (E[1] - S0[1]) / d0);
-  const S: Pt = [S0[0] + (a.side === 'l' ? -1 : 1) * down * 1.2 * k, S0[1] + down * (wS / 2 - 3.2 * k)];
+  const S: Pt = [S0[0] + (a.side === 'l' ? -1 : 1) * down * 1.2 * k, S0[1] + down * (wS / 2 - 6.2 * k)];
   // Jada's short T-shirt sleeve over the top of the arm: cut off straight, with a hem in its shade,
   // so it reads apart from her body (not a ball on the shoulder).
   const upperLen = Math.hypot(E[0] - S[0], E[1] - S[1]);

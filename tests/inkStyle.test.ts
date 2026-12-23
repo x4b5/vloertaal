@@ -14,16 +14,16 @@ describe('"Inkt en kleur" (src/lib/inkStyle.ts)', () => {
   });
   afterEach(() => { vi.unstubAllGlobals(); });
 
-  it('is off unless this phone turned it on, and goes off again', () => {
-    expect(INK_LIVE).toBe(false);
-    readInkParam('?unit=pay');
-    expect(inkOn()).toBe(false);
-    readInkParam('?inkt=1');
-    expect(inkOn()).toBe(true);
+  it('is the standard, and one phone can turn it off and on again', () => {
+    expect(INK_LIVE).toBe(true);
     readInkParam('?unit=pay');
     expect(inkOn()).toBe(true);
     readInkParam('?inkt=0');
     expect(inkOn()).toBe(false);
+    readInkParam('?unit=pay');
+    expect(inkOn()).toBe(false);
+    readInkParam('?inkt=1');
+    expect(inkOn()).toBe(true);
   });
 
   it('has a line for every drawn word of the first topic, and none without a drawing', () => {
