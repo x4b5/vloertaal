@@ -1,17 +1,19 @@
 import { useId } from 'react';
+import { BRIM_D, DOME_D, EAR_D, FACE_D, NECK_SHADE_D, SIDE_D } from './Kop';
 
 const SKIN = '#efc19b';
 const SHADE = '#d29c74';
 const HAIR = '#5a3a24';
 const HAT = '#ecb23c';
 const HAT_DARK = '#cf8f26';
-const COLLAR = '#fff6e8';
+const COLLAR = '#7fa9cb';
 const INK = '#2b2620';
 
 /**
- * The Vloertaal logo: Bram, the mascot, as a quiet portrait. Upright, a calm smile, navy work
- * clothes with a light collar, on plain sand. The owner's choice, 23 December 2026: the waving
- * Bram before the sun was too childish; light, friendly and warm, but businesslike. His face and
+ * The Vloertaal logo: Bram, the mascot, as a quiet portrait. Upright, a calm smile, an orange
+ * hi-vis vest over navy work clothes, on plain sand. The owner's choice, 23 December 2026: the
+ * waving Bram before the sun was too childish; light, friendly and warm, but businesslike. The vest
+ * is his wish too: without it Bram seemed to wear a suit. His face and
  * hard hat have the outline of the character (Characters.tsx), with fewer lines and quieter
  * colours, so this drawing is its own and does not move. His hard hat carries the V.
  *
@@ -40,16 +42,19 @@ export function LogoMark({ size = 40, variant, shape = 'round' }: {
       <g clipPath={`url(#${clip})`}>
         <rect width="120" height="120" fill="#f8e8cb" />
         <g transform={shape === 'mask' ? 'translate(10.8 14) scale(.82)' : undefined}>
-          <g transform={full ? 'translate(-17.9 -12) scale(1.26)' : 'translate(-20.4 -14.8) scale(1.3)'}>
+          <g transform={full ? 'translate(-6.4 -11.5) scale(1.06)' : 'translate(-9.5 -13.8) scale(1.11)'}>
             {/* Shoulders, neck and collar */}
             <path d="M8 150C9 118 20 106 47 95.5H73C100 106 110 118 111 150Z" fill="#34506b" />
+            {/* The hi-vis vest: orange, with the reflective bands over the shoulders and across the chest */}
+            <path d="M46.5 95.7C38 99 31 101.5 25 105.5C28 114 28 130 27 150H93C92 130 92 114 95 105.5C89 101.5 82 99 73.5 95.7L60 116Z" fill="#ee7a26" />
+            <path d="M36.5 99.8L35.5 150M83.5 99.8L84.5 150M27.6 119H92.4" fill="none" stroke="#e9ece8" strokeWidth="5" />
             <path d="M50.4 70C51 80 50.6 88 47.6 98H72C69.2 91 68.6 86 68.6 80Z" fill={SKIN} />
-            <path d="M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z" fill={SHADE} />
+            <path d={NECK_SHADE_D} fill={SHADE} />
             <path d="M49.4 90.5L46 95L52 109L61 102C56 99.4 52 95.4 49.4 90.5ZM70 90.5L74 94.6L70 108L61 102C65 99.4 68.4 95.6 70 90.5Z" fill={COLLAR} />
             {/* Ear and face, the far side in shade */}
-            <path d="M45.6 55.6C41.6 53.2 38.6 56 39.2 60.4C39.8 64.6 42 68 45.6 67.4Z" fill={SKIN} />
-            <path d="M43.4 52C42.8 59 43.2 65.6 44.6 70C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C73.2 79 75.2 74.4 75.8 69.2C76 66.8 77 65.2 77.2 62.4C77.4 60 76.4 58 76.6 55C77.2 43 72 34 60 34C49 34 43.8 41 43.4 52Z" fill={SKIN} />
-            <path d="M71 37.4C75 42 77 48 76.6 55C76.4 58 77.4 60 77.2 62.4C77 65.2 76 66.8 75.8 69.2C75.2 74.4 73.2 79 69.8 83C67.8 85.3 65.2 86.4 62.4 86C68 82.6 71.2 77 72 70.6C72.2 68 73.4 66 73.6 63C73.8 60 72.8 58 73 55C73.4 48 72.8 42 71 37.4Z" fill={SHADE} opacity=".55" />
+            <path d={EAR_D} fill={SKIN} />
+            <path d={FACE_D} fill={SKIN} />
+            <path d={SIDE_D} fill={SHADE} opacity=".55" />
             <g fill="none" strokeLinecap="round" strokeLinejoin="round">
               {full ? (
                 <>
@@ -64,10 +69,10 @@ export function LogoMark({ size = 40, variant, shape = 'round' }: {
               <path d="M57.6 75.4C60.6 78.9 66.4 79 69.6 75" stroke="#8a4a3a" strokeWidth={full ? 2 : 3} />
               {/* Hair and the hard hat with the V */}
               <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill={HAIR} />
-              <path d="M39.6 45C38.8 30.4 47.6 21.6 60.4 21.4C73.4 21.4 81.4 30 81.6 43.4Z" fill={HAT} />
+              <path d={DOME_D} fill={HAT} />
               <path d="M71.8 24.2C78.2 28 81.5 34.6 81.6 43.4L75.4 43.8C75.8 36.4 74.8 29.4 71.8 24.2Z" fill={HAT_DARK} />
               {full && <path d="M51.4 23.8C46.8 29.6 44.8 36.6 44.8 42M61 21.8C57.6 28 56.2 35.6 56.4 41" stroke={HAT_DARK} strokeWidth="1.3" />}
-              <path d="M37.4 43.4C48 40.6 70 40 81 41.6C87.4 42.8 91.4 45.2 91 47C90.2 49 83.8 49 77.4 48.7C63 48 50 49.6 39 48.4C35.4 47.6 35 44.6 37.4 43.4Z" fill={HAT} />
+              <path d={BRIM_D} fill={HAT} />
               <path d="M77.4 41.2C85.6 42 91.5 44.8 91 47C90.2 49 83.8 49 77.4 48.7Z" fill={HAT_DARK} />
               <path d="M39 48.4C50 49.6 63 48 77.4 48.7C83 49 88 48.8 90.2 47.6" stroke={HAT_DARK} strokeWidth="1.4" />
               <path d="M63.4 30.2L66.8 37.6L70.2 30.2" stroke={INK} strokeWidth={full ? 2.5 : 3.2} />
