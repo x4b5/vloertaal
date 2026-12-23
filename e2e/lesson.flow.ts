@@ -34,6 +34,9 @@ test('"Ik leer voor het dagelijks leven": the first lesson is about you and your
   await page.goto('/');
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
   await answerReadEasy(page);
+  // The kinds of work come first: the last two rows are daily life and "Weet ik nog niet".
+  await expect(page.locator('.sector-group-row').nth(-2)).toHaveAttribute('data-group', 'life');
+  await expect(page.locator('.sector-group-row').last()).toHaveAttribute('data-group', 'none');
   await tapUntilChanged(page, page.locator('.sector-group-row[data-group="life"]'));
   await expect(page.locator('.country-screen')).toContainText('Waar woon je?');
   await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
