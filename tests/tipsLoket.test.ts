@@ -12,7 +12,7 @@ import { loadTips, taalTips, tipForLesson, tipsLoaded } from '../src/lib/tips';
 const SRC = join(__dirname, '..', 'src');
 
 /** The register and the files with the tips' texts (and chatWhy, which comes with them since 29 November 2026). */
-const TIP_FILES = /from '(?:\.\.?\/)+(?:content\/)?(?:culture|workTips|cultureTipsBase|chatWhy)'/;
+const TIP_FILES = /from '(?:\.\.?\/)+(?:content\/)?(?:culture|workTips|cultureTipsBase|chatWhy|sources)'/;
 
 /** May name them: the tips' own files, the pages built for the website (vite.config.ts, never in the app), and the dev screenshots. */
 const ALLOWED = [
@@ -20,7 +20,9 @@ const ALLOWED = [
   'content/workTips.ts',
   'content/cultureTipsBase.ts',
   'content/chatWhy.ts',
+  'content/sources/',
   'lib/tipPages.ts',
+  'lib/rulesPages.ts',
   'dev/',
 ];
 

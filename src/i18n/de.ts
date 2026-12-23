@@ -562,6 +562,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: 'Über diese Tipps', // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: 'Kein Ton oder die falsche Stimme? Öffne die Einstellungen des Handys, suche „Sprachausgabe“ und lade deine Sprache herunter.', // nieuw, nalezen
     tipsNotChecked: 'Eine Fachperson hat diese Erklärung noch nicht geprüft.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Quelle', // nieuw, nalezen
+    sourceUpdated: 'Seite aktualisiert: {date}', // nieuw, nalezen
+    sourceChecked: 'Von uns geprüft: {date}', // nieuw, nalezen
     lawStale: 'Stand dieser Erklärung: {month}. Die neuesten Regeln findest du beim Juridisch Loket oder bei Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Stand dieser Erklärung: {month}. Die neuesten Regeln findest du beim Justitiehuis oder auf werk.belgie.be.', // nieuw, nalezen // nagelezen AI 15 dec
     aboutMore: 'Mehr über Vloertaal lesen', // nieuw, nalezen // nagelezen AI 28 nov

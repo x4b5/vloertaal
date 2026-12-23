@@ -13,6 +13,7 @@
     "e2e": "playwright test",
     "typecheck": "tsc -b && tsc -p tsconfig.tests.json",
     "size": "node scripts/bundle-size.mjs",
+    "sources": "node scripts/check-sources.mjs",
     "clips": "tsx scripts/list-clips.ts",
     "voices:missing": "tsx scripts/list-clips.ts && node scripts/voices/missing.mjs",
     "help:clips": "tsx scripts/list-help-clips.ts",

@@ -2,6 +2,8 @@
 
 *Bij [`werkregels-curriculum.md`](werkregels-curriculum.md). Stand: 15 oktober 2026.*
 
+Welke officiële pagina's de leerling ziet onder "Bron", staat in [`bronnen.md`](bronnen.md).
+
 Dit document is voor de deskundige die het lespad nakijkt. Het noemt per unit:
 
 - de officiële bronnen en wetsartikelen om te checken;

@@ -23,6 +23,8 @@ export const UPDATES: Update[] = [
       'Na een les staat niet meer altijd "Probeer het vandaag op je werk". Gaat de zin over iets wat niet elke dag gebeurt, zoals ziek zijn of een baan die stopt? Dan staat er "Onthoud deze zin voor als het nodig is". De app vraagt de dag erna dan ook niet of het gelukt is.',
       'Nieuw op de site: "Nederlands leren en verbeteren", in het Nederlands, Engels en alle 14 hulptalen. Voor wie zijn Nederlands beter wil maken, ook zonder werk. Met tips en antwoorden op veelgestelde vragen.',
       'Nieuw op de site: woordenlijsten met vertaling, in elke hulptaal. Over 25 onderwerpen, zoals gezondheid, geld en solliciteren, en over 8 sectoren. Zo vinden mensen Vloertaal ook als ze in hun eigen taal zoeken.',
+      'Onder veel tips en werkregels staat nu "Bron". Tik erop en je ziet de officiële pagina, bijvoorbeeld van de Rijksoverheid, met de datum van die pagina en de dag waarop wij hem nakeken. Staat er geen "Bron"? Dan vonden we geen officiële pagina.',
+      'Verbeterd: fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken. En in België krijg je je interimcontract uiterlijk als je begint met werken, niet twee dagen later.',
     ],
   },
   {
