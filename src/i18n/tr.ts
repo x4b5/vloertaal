@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: 'Tekrar edilecek kelimeler: {n} · birkaç dakika',
     notSureYet: 'Henüz bilmiyorum',
     lifeChoice: 'Günlük hayat için öğreniyorum', // nieuw, nalezen
-    countryLiveTitle: 'Hangi ülkede yaşıyorsun?', // nieuw, nalezen
+    homeTitle: 'Nerede yaşıyorsun?',
+    homeHint: 'O yer için ev, sağlık ve para derslerini görürsün.', // nieuw, nalezen
+    borderNote: 'Yaşadığın ülke ile çalıştığın ülke farklı. Bu senin için farklı olabilir. GrensInfoPunt’tan ücretsiz tavsiye iste.', // nieuw, nalezen
     sectorLogistics: 'Lojistik',
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',

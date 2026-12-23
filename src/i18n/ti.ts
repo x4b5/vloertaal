@@ -112,7 +112,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: 'ንምድጋም ዘለዋ ቃላት: {n} · ቁሩብ ደቓይቕ',
     notSureYet: 'ገና ኣይፈለጥኩን',
     lifeChoice: 'ንመዓልታዊ ህይወት እመሃር ኣለኹ', // nieuw, nalezen
-    countryLiveTitle: { m: 'ኣብ ኣየናይ ሃገር ኢኻ ትነብር?', f: 'ኣብ ኣየናይ ሃገር ኢኺ ትነብሪ?', x: 'ኣብ ኣየናይ ሃገር ኢኹም ትነብሩ?' }, // nieuw, nalezen
+    homeTitle: { m: 'ኣበይ ኢኻ ትነብር?', f: 'ኣበይ ኢኺ ትነብሪ?', x: 'ኣበይ ኢኹም ትነብሩ?' },
+    homeHint: { m: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረክብ ኢኻ።', f: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረኽቢ ኢኺ።', x: 'ትምህርቲ ብዛዕባ ገዛን ጥዕናን ገንዘብን ናይቲ ቦታ ክትረኽቡ ኢኹም።' }, // nieuw, nalezen
+    borderNote: { m: 'ትነብረሉን ትሰርሓሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኻ ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተት።', f: 'ትነብርሉን ትሰርሕሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኺ ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተቲ።', x: 'ትነብሩሉን ትሰርሑሉን ሃገር ዝተፈላለየ እዩ። እዚ ንዓኹም ዝተፈልየ ክኸውን ይኽእል። ካብ GrensInfoPunt ብነጻ ምኽሪ ሕተቱ።' }, // nieuw, nalezen
     sectorLogistics: 'መኽዘንን መጓዓዝያን',
     sectorConstruction: 'ስራሕ ህንጻ',
     sectorProduction: 'ምፍራይ',

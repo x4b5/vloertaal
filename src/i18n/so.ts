@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: { one: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo", other: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo" }, // nieuw, nalezen // nagelezen AI 28 nov
     notSureYet: "Weli ma hubo", // nieuw, nalezen // nagelezen AI 28 nov
     lifeChoice: 'Waxaan u baranayaa nolol maalmeedka', // nieuw, nalezen
-    countryLiveTitle: 'Dalkee ayaad ku nooshahay?', // nieuw, nalezen
+    homeTitle: 'Xaggee ku nooshahay?',
+    homeHint: 'Waxaad helaysaa casharrada guriga, caafimaadka iyo lacagta ee meeshaas.', // nieuw, nalezen
+    borderNote: 'Dalka aad ku nooshahay iyo dalka aad ka shaqayso way kala duwan yihiin. Arrintani way kuu duwanaan kartaa. Talo bilaash ah weydii GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: "Saadka iyo bakhaarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov

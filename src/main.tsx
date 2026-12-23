@@ -29,8 +29,8 @@ import { setDeviceRate } from './lib/audio';
 import { loadPictures } from './pictures';
 import { loadTips } from './lib/tips';
 import { loadLessonTexts } from './content/lessonTexts';
-import { loadBeTaal } from './content/taalBe';
-import { beTaalOn } from './content/taalBe/live';
+import { beTaalWanted, loadBeTaal } from './content/taalBe';
+import { homeOf } from './content/country';
 import { ensureUpdates } from './content/updatesLive';
 import '@fontsource-variable/lexend';
 import '@fontsource/big-shoulders-stencil-display/800';
@@ -84,7 +84,7 @@ void loadLessonTexts().catch(() => {});
 const newsBoot = loadProgress().onboarded ? ensureUpdates().catch(() => {}) : null;
 // The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
 // Belgium, whose first screen waits for them (App.tsx beReady).
-const beBoot = loadProgress().country === 'be' && beTaalOn() ? loadBeTaal().catch(() => {}) : null;
+const beBoot = beTaalWanted(loadProgress().country, homeOf(loadProgress())) ? loadBeTaal().catch(() => {}) : null;
 // The stylesheet loads without blocking the splash (vite.config.ts): React waits for it. Its link
 // notes a failure itself (data-failed), as it may come before this script runs.
 const appCss = document.querySelector<HTMLLinkElement>('link[data-app-css]');

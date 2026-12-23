@@ -91,8 +91,7 @@ describe('regions: loading on demand', () => {
     setRegionsOn(false);
     expect(isRegionLoaded('zl')).toBe(true);
     expect(regionReady('zl', 'pl')).toBe(true);
-    expect(regionReady('zl', 'pl', true)).toBe(true);
-    await ensureRegionFor('zl', 'pl', true);
+    await ensureRegionFor('zl', 'pl');
     expect(regionOf('zl')).toBeUndefined();
     expect(allRegionUnits()).toEqual([]);
     expect(isRegionTextsLoaded('pl')).toBe(false);
@@ -119,7 +118,7 @@ describe('regions: loading on demand', () => {
     expect(routeOrder('none', 'taal', 'zl').map((u) => u.id)).toContain('rg.zl.u');
     // Merged into the help language already loaded.
     expect(getHelpLanguage('pl')!.gloss['rg.zl.u']).toBeTruthy();
-    expect(getHelpLanguage('pl')!.ui.regionTitle).toBeTruthy();
+    expect(getHelpLanguage('pl')!.ui.socialMap).toBeTruthy();
     // Loaded once: again is at once.
     await ensureRegion('zl');
     await ensureRegionTexts('pl');

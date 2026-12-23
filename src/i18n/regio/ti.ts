@@ -7,13 +7,6 @@ import type { CultureTranslation } from '../culture/types';
  */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: { m: 'ኣበይ ኢኻ ትነብር?', f: 'ኣበይ ኢኺ ትነብሪ?', x: 'ኣበይ ኢኹም ትነብሩ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    regionHint: {
-      m: 'ኣብ Zuid-Limburg ትነብር ወይ ትሰርሕ ዲኻ? ሽዑ ብዛዕባ ዞባኻ ተወሳኺ ትምህርቲ ትረኽብ።',
-      f: 'ኣብ Zuid-Limburg ትነብሪ ወይ ትሰርሒ ዲኺ? ሽዑ ብዛዕባ ዞባኺ ተወሳኺ ትምህርቲ ትረኽቢ።', x: 'ኣብ Zuid-Limburg ትነብሩ ወይ ትሰርሑ ዲኹም? ሽዑ ብዛዕባ ዞባኹም ተወሳኺ ትምህርቲ ትረኽቡ።',
-    }, // nieuw, nalezen // nagelezen AI 15 dec
-    regionOther: 'ካልእ ቦታ / ክገልጾ ኣይደልን',
-    regionNone: 'ኣይተመርጸን',
     socialMap: 'ቦታታት ሓገዝ',
     socialMapHint: {
       m: 'ንምንታይ ናበይ ከም ትኸይድ። ክትድውል ወይ ነቲ ወብሳይት ክትከፍት ሓደ መስመር ጠውቕ።',

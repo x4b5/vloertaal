@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: 'کلمه‌ها برای تمرین دوباره: {n} · چند دقیقه',
     notSureYet: 'هنوز نمی‌دانم',
     lifeChoice: 'برای زندگی روزمره یاد می‌گیرم', // nieuw, nalezen
-    countryLiveTitle: 'در کدام کشور زندگی می‌کنید؟', // nieuw, nalezen
+    homeTitle: 'در کجا زندگی می‌کنید؟',
+    homeHint: 'درس‌های خانه، صحت و پول برای همان جا را می‌بینید.', // nieuw, nalezen
+    borderNote: 'شما در یک کشور زندگی و در کشور دیگری کار می‌کنید. این موضوع شاید برای شما فرق داشته باشد. از GrensInfoPunt مشورهٔ رایگان بگیرید.', // nieuw, nalezen
     sectorLogistics: 'لوجستیک',
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',

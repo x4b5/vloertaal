@@ -8,8 +8,8 @@ import type { Area, Region, RegionChoice, RegionId, RegionMeta, RegionPack, Soci
 export type { Area, Region, RegionChoice, RegionId, RegionMeta, RegionPack, SocialCategory, SocialMapEntry } from './types';
 
 /**
- * The regions (docs/regio-zuid-limburg.md): asked only in Settings ("Waar woon je?", under "Taal
- * en ik"), never in the first run, and kept on the phone only (Progress.region). A region switches
+ * The regions (docs/regio-zuid-limburg.md): chosen at "Waar woon je?" (src/lib/home.ts: before
+ * the first lesson about living, and in Settings), always as a part of the Netherlands, and kept on the phone only (Progress.region). A region switches
  * its units on: with a region, its unit of the learner's track comes into the path right after
  * REGION_SLOT; without one (or 'none') the course is exactly as it was.
  *

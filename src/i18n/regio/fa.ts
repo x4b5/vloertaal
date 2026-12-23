@@ -7,10 +7,6 @@ import type { CultureTranslation } from '../culture/types';
  */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: 'کجا زندگی می‌کنید؟',
-    regionHint: 'در Zuid-Limburg زندگی یا کار می‌کنید؟ پس درس‌های بیشتری دربارهٔ منطقهٔ خودتان می‌گیرید.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    regionOther: 'جای دیگر / ترجیح می‌دهم نگویم',
-    regionNone: 'انتخاب نشده',
     socialMap: 'نشانی‌های کمک',
     socialMapHint: 'برای هر کاری کجا بروید. روی یک ردیف بزنید تا تماس بگیرید یا سایت را باز کنید.',
     socialMapNote: 'اطلاعات کلی است، نه مشاوره. نام‌ها، شماره‌ها و سایت‌ها ممکن است تغییر کنند.',

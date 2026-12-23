@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: 'كلمات للتمرين مرة أخرى: {n} · بضع دقائق',
     notSureYet: { m: 'لست متأكداً بعد', f: 'لست متأكدة بعد', x: 'لا أعرف بعد' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     lifeChoice: 'أتعلّم للحياة اليومية', // nieuw, nalezen
-    countryLiveTitle: { m: 'في أي بلد تعيش؟', f: 'في أي بلد تعيشين؟', x: 'بلد الإقامة' }, // nieuw, nalezen
+    homeTitle: { m: 'أين تسكن؟', f: 'أين تسكنين؟', x: 'مكان السكن' },
+    homeHint: { m: 'ستحصل على دروس السكن والرعاية والمال لهذا المكان.', f: 'ستحصلين على دروس السكن والرعاية والمال لهذا المكان.', x: 'تكون دروس السكن والرعاية والمال عن هذا المكان.' }, // nieuw, nalezen
+    borderNote: 'بلد السكن وبلد العمل مختلفان. قد يكون هذا الأمر مختلفاً في هذه الحالة. النصيحة مجانية لدى GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'الخدمات اللوجستية',
     sectorConstruction: 'البناء',
     sectorProduction: 'الإنتاج',

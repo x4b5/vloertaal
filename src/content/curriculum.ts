@@ -5,6 +5,7 @@ import { soundsUnit } from './sounds';
 import { addMixLessons, isMixLesson, mixLessonFor } from './review';
 import type { ChatLine, Dialogue, Lesson, Sentence, Unit, Word } from './types';
 import { rulesCourseUnits } from './rulesCourse';
+import { countryOfUnit, crossBorder, learnerCountry } from './country';
 import { beTaalCourse, beTaalLoaded, taalBeActive } from './taalBe';
 import { allRegionUnits, regionTaalLessons } from './regio';
 import type { Track } from '../lib/track';
@@ -1002,8 +1003,13 @@ export function beTaalUnits(): Unit[] {
  * same in both is the same object.
  */
 export function taalCourseUnits(): Unit[] {
-  return taalBeActive() ? beTaalUnits() : units;
+  if (!taalBeActive()) return units;
+  const be = beTaalUnits();
+  if (!crossBorder()) return be;
+  // Lives in one country, works in the other: each unit from its own country (same order in both).
+  return (mixedCourses[learnerCountry()] ??= units.map((u, i) => (countryOfUnit(u.id) === 'be' ? be[i] : u)));
 }
+const mixedCourses: { nl?: Unit[]; be?: Unit[] } = {};
 
 /** Both countries' language units, each once: the course that plays now first (lookups by id). */
 export function allCountriesTaalUnits(): Unit[] {
@@ -1072,7 +1078,9 @@ export function findLesson(id: string, track?: Track): { unit: Unit; lesson: Les
 export function playLesson(id: string, completed: Record<string, unknown>, turn = 0): { unit: Unit; lesson: Lesson } | undefined {
   const found = findLesson(id);
   if (!found || !isMixLesson(found.lesson)) return found;
-  const course = beTaalUnits().includes(found.unit) && !units.includes(found.unit) ? beTaalUnits() : taalCourseUnits();
+  // (The course that plays now, or the Belgian one for a Belgian unit that is not in it.)
+  const here = taalCourseUnits();
+  const course = here.includes(found.unit) || units.includes(found.unit) ? here : beTaalUnits();
   return { unit: found.unit, lesson: mixLessonFor(found.unit, course, completed, turn) };
 }
 

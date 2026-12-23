@@ -1,5 +1,5 @@
 import type { CultureTip } from '../culture';
-import { learnerCountry } from '../country';
+import { countryOfUnit, homeCountry, learnerCountry } from '../country';
 import { isMixLesson, mixLesson } from '../review';
 import type { Dialogue, Lesson, Unit } from '../types';
 import { isTaalBeId, setSamePicture, taalBeId, taalNlId } from './ids';
@@ -137,14 +137,18 @@ export function onBeTaal(fn: () => void): () => void {
 
 /* ---- On or off ---- */
 
-/**
- * Does this learner play the Belgian language course: in Belgium, with the switch on, and its file
- * here (the app waits for it, so a learner in Belgium never sees the Dutch course meanwhile)?
- */
-export const taalBeActive = (): boolean => learnerCountry() === 'be' && beTaalOn() && beTaalLoaded();
+/** Does a learner with this work and living country need the Belgian lessons' file (with the switch on)? */
+export const beTaalWanted = (work: 'nl' | 'be' = learnerCountry(), home: 'nl' | 'be' = homeCountry()): boolean => (work === 'be' || home === 'be') && beTaalOn();
 
-/** Does this learner need the Belgian lessons' file: in Belgium, with the switch on? */
-export const beTaalWanted = (): boolean => learnerCountry() === 'be' && beTaalOn();
+/**
+ * Does this learner play Belgian language lessons: works or lives in Belgium, with the switch on,
+ * and their file here (the app waits for it, so a learner in Belgium never sees the Dutch course
+ * meanwhile)? Which units: taalBeUnit.
+ */
+export const taalBeActive = (): boolean => beTaalWanted() && beTaalLoaded();
+
+/** Does this learner get the Belgian version of this unit: about living, for who lives in Belgium; else for who works there? */
+export const taalBeUnit = (unitId: string): boolean => taalBeActive() && countryOfUnit(unitId) === 'be';
 
 /* ---- The course ---- */
 
@@ -202,6 +206,12 @@ export const beTipFor = (lessonId: string): CultureTip | undefined => beTaalTips
 const lessonInventory = new Map(Object.values(TAAL_BE_INVENTORY).flatMap((u) => Object.entries(u.lessons)));
 const unitOfLessonId = new Map(Object.entries(TAAL_BE_INVENTORY).flatMap(([unit, u]) => Object.keys(u.lessons).map((l) => [l, unit] as const)));
 
+/** The country whose version of a lesson (a Dutch or a Belgian id) this learner gets. */
+export const countryOfLesson = (lessonId: string): 'nl' | 'be' => countryOfUnit(lessonId.startsWith('rg.') ? lessonId : unitOfLessonId.get(taalNlId(lessonId)) ?? '');
+
+/** The same as taalBeUnit, for a lesson (or the lesson of a tip). */
+export const taalBeLesson = (lessonId: string): boolean => taalBeActive() && countryOfLesson(lessonId) === 'be';
+
 /** Has this Dutch unit no Belgian version in the course that plays now (so it is still Dutch there)? */
 const stillDutch = (nlUnitId: string): boolean => !taalBeActive() || !BY_NL[nlUnitId];
 
@@ -212,7 +222,7 @@ const stillDutch = (nlUnitId: string): boolean => !taalBeActive() || !BY_NL[nlUn
  * no Belgian file yet). Also while the switch is off: it only needs the country.
  */
 export function lessonNlOnly(lessonId: string): boolean {
-  if (learnerCountry() !== 'be' || isTaalBeId(lessonId)) return false;
+  if (isTaalBeId(lessonId) || countryOfLesson(lessonId) !== 'be') return false;
   const inv = lessonInventory.get(lessonId);
   const unit = unitOfLessonId.get(lessonId);
   return Boolean(inv && unit && (inv.items !== 'A' || (inv.tip !== 'A' && inv.tip !== '-')) && (stillDutch(unit) || BE_LESSON_TODO.includes(lessonId)));
@@ -220,7 +230,7 @@ export function lessonNlOnly(lessonId: string): boolean {
 
 /** Does a Dutch tip get that line (its lesson's tip is B or C, and it plays in its Dutch version)? */
 export function tipNlOnly(tip: Pick<CultureTip, 'id' | 'lessonId'>): boolean {
-  if (learnerCountry() !== 'be' || isTaalBeId(tip.id)) return false;
+  if (isTaalBeId(tip.id) || countryOfLesson(tip.lessonId) !== 'be') return false;
   const inv = lessonInventory.get(tip.lessonId);
   const unit = unitOfLessonId.get(tip.lessonId);
   return Boolean(inv && unit && inv.tip !== 'A' && inv.tip !== '-' && (stillDutch(unit) || BE_LESSON_TODO.includes(tip.lessonId)));
@@ -228,7 +238,7 @@ export function tipNlOnly(tip: Pick<CultureTip, 'id' | 'lessonId'>): boolean {
 
 /** Does a Dutch unit get that line (a C unit: the whole topic is about the Netherlands)? */
 export function unitNlOnly(unitId: string): boolean {
-  if (learnerCountry() !== 'be' || isTaalBeId(unitId)) return false;
+  if (isTaalBeId(unitId) || countryOfUnit(unitId) !== 'be') return false;
   return TAAL_BE_INVENTORY[unitId]?.kind === 'C' && stillDutch(unitId);
 }
 
@@ -247,7 +257,7 @@ export function beSkippable(lessonId: string): boolean {
  * The theme "Leven in Nederland" (theme.life) in Belgium: "Leven in België" once the Belgian course
  * plays; with the switch off its name stays, with the line that it is about the Netherlands.
  */
-export const lifeThemeHere = (): 'nl' | 'be' | 'nl-marked' => (learnerCountry() !== 'be' ? 'nl' : taalBeActive() ? 'be' : 'nl-marked');
+export const lifeThemeHere = (): 'nl' | 'be' | 'nl-marked' => (homeCountry() !== 'be' ? 'nl' : taalBeActive() ? 'be' : 'nl-marked');
 
 /* ---- Translations ---- */
 

@@ -2,7 +2,7 @@ import type { UiKey } from '../i18n/types';
 import type { ThemeId } from './themes';
 import { THEME_UNITS } from './themes';
 import { nlId } from './regels/be/ids';
-import { beTaalOf, taalBeActive } from './taalBe';
+import { beTaalOf, taalBeUnit } from './taalBe';
 
 /**
  * "Wat kun je nu?": per onderwerp 2 of 3 korte can-do-zinnen in de ik-vorm (werkplan stap 2.6,
@@ -763,7 +763,7 @@ export function kunOnderwerpenNu(lijst: KunOnderwerp[], cursus: { id: string; ti
     const zinnen = kunJeNu(o.unit);
     // A B unit with a Belgian Dutch title ("Elektrisch, de keuring en de fiets", `titleNl` in
     // src/content/taalBe) keeps its id and shows that title.
-    const titel = (!o.unit.startsWith('r.') && taalBeActive() && beTaalOf(o.unit)?.titleNl) || o.titel;
+    const titel = (!o.unit.startsWith('r.') && taalBeUnit(o.unit) && beTaalOf(o.unit)?.titleNl) || o.titel;
     return zinnen.some((z, i) => z !== o.zinnen[i]) || titel !== o.titel ? { ...o, titel, zinnen } : o;
   });
 }
@@ -819,7 +819,7 @@ export function kunGlossIds(): string[] {
  * Flemish sentence. Read at call time, so the Belgian files load first.
  */
 function beKun(unitId: string, zinnen: KunZin[]): KunZin[] {
-  if (unitId.startsWith('r.') || !taalBeActive()) return zinnen;
+  if (unitId.startsWith('r.') || !taalBeUnit(unitId)) return zinnen;
   const kun = beTaalOf(unitId)?.kun;
   return kun ? zinnen.map((z) => (kun[z.id] ? { ...z, nl: kun[z.id] } : z)) : zinnen;
 }

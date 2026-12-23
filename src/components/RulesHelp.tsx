@@ -2,7 +2,8 @@ import { KEYS } from '../lib/storageKeys';
 import { useEffect, useRef, useState } from 'react';
 import { courseUnits, ruleCards } from '../content/courses';
 import { withRegion } from '../content/regio';
-import { RULES_BE_NOTE, RULES_COUNTRY, RULES_DISCLAIMER, RULES_DISCLAIMER_BE, RULES_NOTICE, RULES_NOTICE_BE, RULES_PATH_NOTE, RULES_PATH_NOTE_BE, RULES_PATH_NOTE_BE_OWN, RULES_PATH_NOTE_BE_PART, ruleAdviceLine, rulesStaleLine, ruleStaleLine } from '../content/regels/disclaimer';
+import { crossBorder } from '../content/country';
+import { RULES_BE_NOTE, RULES_COUNTRY, RULES_DISCLAIMER, RULES_DISCLAIMER_BE, RULES_NOTICE, RULES_NOTICE_BE, RULES_PATH_NOTE, RULES_PATH_NOTE_BE, RULES_PATH_NOTE_BE_OWN, RULES_PATH_NOTE_BE_PART, RULES_PATH_NOTE_BORDER, ruleAdviceLine, rulesStaleLine, ruleStaleLine } from '../content/regels/disclaimer';
 import { isBeId } from '../content/regels/be/ids';
 import { rulesCountry } from '../content/rulesCourse';
 import { helpRowsFor, helpRowText, helpShow, type HelpRow } from '../content/regels/help';
@@ -136,6 +137,7 @@ export function RulesPathNote({ lang, country }: { lang?: HelpLanguage; country?
  * units are still the Dutch ones (BE_TODO), that it is not all Belgian yet.
  */
 export function rulesPathNote(country?: 'nl' | 'be'): string {
+  if (crossBorder() && courseUnits('regels').some((u) => isBeId(u.id))) return RULES_PATH_NOTE_BORDER[country ?? 'nl'];
   if (country !== 'be') return RULES_PATH_NOTE;
   if (rulesCountry() !== 'be') return RULES_PATH_NOTE_BE;
   return courseUnits('regels').every((u) => isBeId(u.id)) ? RULES_PATH_NOTE_BE_OWN : RULES_PATH_NOTE_BE_PART;
