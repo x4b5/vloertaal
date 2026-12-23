@@ -91,7 +91,7 @@ spelelementen oefenen (`src/lib/play.ts`). De lessen blijven hetzelfde; alleen d
 - **Punten**: 10 voor elk goed antwoord, ×2 vanaf 3 op rij en ×3 vanaf 5 op rij. "Bijna goed" telt de
   helft. Een fout breekt alleen de reeks: er gaan geen punten af. De teller staat bovenin de les; de
   winst zweeft er even boven.
-- **Geluid**: een helderder geluidje dat bij elk goed antwoord op rij een toon hoger klinkt, een korte
+- **Geluid**: een levendiger geluidje dat bij elk goed antwoord op rij een toon hoger klinkt, een korte
   fanfare bij 3, 5 en 8 op rij en aan het eind van de les. "Zonder geluid" zet ze uit.
 - **Beweging**: verende knoppen, de teller springt, confetti op de uitslag (één keer, ongeveer 2 s).
 - **De uitslag** toont de punten van de les en al je punten.
