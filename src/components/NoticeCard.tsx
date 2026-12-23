@@ -8,8 +8,8 @@ import { SpeakButton } from './SpeakButton';
 import '../melding.css';
 
 /**
- * "Er is iets veranderd" (src/lib/notice.ts): a calm card at the top of the home, once, in the
- * block's place (like "Wat ken je al?": with "Ander onderwerp" under it, three things to tap). Not a
+ * "Er is iets veranderd" (src/lib/notice.ts): a calm card, once, on its own page behind a line
+ * under the next lesson (src/components/HomeOffer.tsx). Not a
  * pop-up: nothing covers the page, nothing moves, the focus stays where it is. An icon, the title
  * and the notice's line in Dutch and in the help language (the Dutch with its speaker, the help
  * language's read-aloud as elsewhere), then [Lees meer] ("Wat is er nieuw?") and [Oké].

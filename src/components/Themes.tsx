@@ -143,7 +143,7 @@ export function SectorBlockRow({ block, lang, completed, open, onToggle }: {
 }
 
 /**
- * A kind of work ("soort werk") above its sectors: the six kinds of work of "Waar werk je?"
+ * A kind of work ("soort werk") above its sectors: the six kinds of work of "In welke sector werk je?"
  * ("Bouw en techniek" above Bouw, Techniek and Garage; the owner's choice and name, 6 December
  * 2026). A plain header like a theme's, never a button: it costs no tap, it only shows which
  * sectors belong together.

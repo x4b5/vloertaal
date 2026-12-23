@@ -390,6 +390,14 @@ export const TentIcon = (p: IconProps) => (
 );
 
 /** A question mark in a circle: "not sure yet". */
+/** A house: "Ik leer voor het dagelijks leven" (src/components/Sector.tsx). */
+export const HouseIcon = (p: IconProps) => (
+  <Svg {...p}>
+    <path d="M4 11.5 12 4.5l8 7" {...stroke} strokeWidth={2.2} />
+    <path d="M6.3 10v9.2h11.4V10" {...stroke} strokeWidth={2.2} />
+    <path d="M10 19v-5h4v5" {...stroke} strokeWidth={2} />
+  </Svg>
+);
 export const QuestionIcon = (p: IconProps) => (
   <Svg {...p}>
     <circle cx="12" cy="12" r="9" {...stroke} strokeWidth={2} />

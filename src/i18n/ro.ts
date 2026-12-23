@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Codul nu este corect. Încearcă din nou.',
     unlock: 'Deblochează',
     sector: 'Munca ta',
-    chooseSector: 'Unde lucrezi?',
+    chooseSector: 'În ce sector lucrezi?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'În ce țară lucrezi?',
     countryHint: 'Primești cuvintele și sfaturile din acea țară.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Recapitularea de azi',
     reviewTodayN: { one: '{n} cuvânt de repetat · câteva minute', few: '{n} cuvinte de repetat · câteva minute', other: '{n} de cuvinte de repetat · câteva minute' },
     notSureYet: 'Nu știu încă',
+    lifeChoice: 'Învăț pentru viața de zi cu zi', // nieuw, nalezen
+    countryLiveTitle: 'În ce țară locuiești?', // nieuw, nalezen
     sectorLogistics: 'Logistică',
     sectorConstruction: 'Construcții',
     sectorProduction: 'Producție',

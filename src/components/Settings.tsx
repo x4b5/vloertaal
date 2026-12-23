@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { stillMotion } from '../lib/calm';
-import { NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
+import { LIFE, NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
 import { REGIONS, regionMetaOf, regionsOn, type RegionChoice } from '../content/regio';
 import { ensureLanguage, hasGender, isLanguageLoaded, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiCode } from '../i18n/types';
@@ -166,13 +166,13 @@ const ROWS: Record<SettingsPage, { nl: string; key: Parameters<typeof ui>[0]; ic
   switch: { nl: 'Naar Werkregels?', key: 'switchTitle', icon: null },
   language: { nl: 'Hulptaal', key: 'helpLanguage', icon: <GlobeIcon size={24} /> },
   gender: { nl: 'Vrouw of man?', key: 'genderTitle', icon: <NeutralIcon size={24} /> },
-  sector: { nl: 'Waar werk je?', key: 'chooseSector', icon: <SectorIcon id="logistics" size={24} /> },
-  'sector-build': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
-  'sector-make': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
-  'sector-care': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
-  'sector-shop': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
-  'sector-outdoor': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
-  'sector-service': { nl: 'Waar werk je?', key: 'chooseSector', icon: null },
+  sector: { nl: 'In welke sector werk je?', key: 'chooseSector', icon: <SectorIcon id="logistics" size={24} /> },
+  'sector-build': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
+  'sector-make': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
+  'sector-care': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
+  'sector-shop': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
+  'sector-outdoor': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
+  'sector-service': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
   region: { nl: 'Waar woon je?', key: 'regionTitle', icon: <PinIcon size={24} /> },
   country: { nl: 'In welk land werk je?', key: 'countryTitle', icon: <FlagIcon size={24} /> },
   english: { nl: 'Ook Engels tonen', key: 'showEnglish', icon: <span className="set-en" lang="en">EN</span> },
@@ -375,7 +375,7 @@ export function Settings({
       case 'gender': return progress.gender ? <Value text={say(progress.gender === 'f' ? 'genderWoman' : progress.gender === 'm' ? 'genderMan' : 'genderNone')} /> : null;
       case 'sector': {
         const s = sectors.find((x) => x.id === progress.sector);
-        return progress.sector ? <Value text={say(s ? s.key : NOT_SURE.key)} /> : null;
+        return progress.sector ? <Value text={say(s ? s.key : progress.sector === 'life' ? LIFE.key : NOT_SURE.key)} /> : null;
       }
       case 'region': {
         const r = regionMetaOf(progress.region);
@@ -509,13 +509,14 @@ export function Settings({
       case 'gender':
         return <GenderPicker current={progress.gender} lang={lang} onPick={(g) => { onGender(g); answered(); }} />;
       case 'sector':
-        // A list (one kind of row): the three kinds of work, then "Weet ik nog niet" ('none').
+        // A list (one kind of row): the three kinds of work, then "Weet ik nog niet" ('none'); in the language course "Ik leer voor het dagelijks leven" ('life') first.
         return (
           <SectorGroupList
             current={progress.sector}
             lang={lang}
             onGroup={(g) => onPage(`sector-${g}`)}
             onNotSure={() => { onSector('none'); answered(); }}
+            onLife={lang?.code === 'nl' ? undefined : () => { onSector('life'); answered(); }}
           />
         );
       case 'sector-build':

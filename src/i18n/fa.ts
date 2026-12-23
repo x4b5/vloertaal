@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'کد درست نیست. دوباره امتحان کنید.',
     unlock: 'باز کنید',
     sector: 'کار شما',
-    chooseSector: 'کجا کار می‌کنید؟',
+    chooseSector: 'در کدام بخش کاری کار می‌کنید؟', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'در کدام کشور کار می‌کنید؟',
     countryHint: 'کلمات و نکته‌های همان کشور را می‌بینید.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'مرور امروز',
     reviewTodayN: 'کلمه‌ها برای تمرین دوباره: {n} · چند دقیقه',
     notSureYet: 'هنوز نمی‌دانم',
+    lifeChoice: 'برای زندگی روزمره یاد می‌گیرم', // nieuw, nalezen
+    countryLiveTitle: 'در کدام کشور زندگی می‌کنید؟', // nieuw, nalezen
     sectorLogistics: 'انبار و لجستیک',
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',

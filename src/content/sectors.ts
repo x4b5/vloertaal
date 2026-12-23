@@ -5,6 +5,7 @@ import { courseUnits } from './courses';
 import { taalCourseUnits } from './curriculum';
 import type { Lesson, Unit } from './types';
 import { withRegion } from './regio';
+import { taalNlId } from './taalBe/ids';
 
 /**
  * Sectors: the kind of work the learner does. The choice only sets the focus of the lesson
@@ -16,8 +17,11 @@ export type SectorId =
   | 'technical' | 'garage' | 'retail' | 'green' | 'facility' | 'security' | 'food' | 'waste' | 'childcare'
   | 'animals' | 'recreation';
 
-/** What is stored: a sector, or 'none' for "not sure yet" (= the whole course as one path). */
-export type SectorChoice = SectorId | 'none';
+/**
+ * What is stored: a sector, 'none' for "not sure yet" (the basis units; every sector's units wait
+ * under "Andere sectoren"), or 'life' for who learns for daily life (LIFE_FIRST first).
+ */
+export type SectorChoice = SectorId | 'none' | 'life';
 
 export interface Sector {
   id: SectorId;
@@ -131,6 +135,27 @@ export const sectors: Sector[] = [
 /** A sector's own units and focus units in one track. */
 const ofTrack = (s: Sector, track: Track) => (track === 'regels' ? s.rules : s);
 
+/**
+ * "Ik leer voor het dagelijks leven" (the owner, 23 December 2026: who learns without a job could
+ * only say "Weet ik nog niet", and met "Jezelf en je familie" as topic 17 and the doctor as topic
+ * 95). The first row of "In welke sector werk je?", in the language course only.
+ */
+export const LIFE = { nl: 'Ik leer voor het dagelijks leven', key: 'lifeChoice' as UiKey };
+
+/**
+ * The path of 'life': these topics first, in this order (who you are, asking for help, the small
+ * words, the clock and the shop, then the doctor, money, the home and the offices); the other basis
+ * units (about work) follow in course order. Dutch ids; a Belgian unit counts as its Dutch twin.
+ */
+export const LIFE_FIRST: readonly string[] = [
+  'u.family', 'u.help', 'u.basis', 'u.clock', 'u.groceries', 'u.sounds',
+  'u.health', 'u.doctor', 'u.emergency', 'u.money', 'u.papers', 'u.findhome', 'u.digid',
+  'u.social', 'u.travel', 'u.society', 'u.parent', 'u.feast', 'u.alert', 'u.safehome', 'u.caseworker',
+];
+
+/** A real sector (not "not sure yet", not daily life). */
+export const hasSector = (s: SectorChoice | undefined): s is SectorId => s !== undefined && s !== 'none' && s !== 'life';
+
 /** "Weet ik nog niet": shown as the last card. */
 export const NOT_SURE = { nl: 'Weet ik nog niet', key: 'notSureYet' as UiKey };
 
@@ -145,9 +170,9 @@ export function unitSector(unitId: string): SectorId | undefined {
 
 export const isSectorId = (v: unknown): v is SectorId => sectors.some((s) => s.id === v);
 
-/** Is this unit another sector's (so it goes to "Andere sectoren")? Never with no sector chosen. */
+/** Is this unit another sector's (so it goes to "Andere sectoren")? Never before the choice is made. */
 export function isOtherSector(unitId: string, sector: SectorChoice | undefined): boolean {
-  if (!sector || sector === 'none') return false;
+  if (!sector) return false;
   const own = unitSector(unitId);
   return own !== undefined && own !== sector;
 }
@@ -160,7 +185,8 @@ const RULES_SLOT_AFTER = 'r.veilig';
 /**
  * The path for a sector: `main` (basis units, with the learner's own sector unit(s) early, in the
  * warehouse's slot right after Safety) and `other` (the other sectors' units, in course order).
- * With no sector chosen, or 'none': the whole course in its own order.
+ * Before the choice: the whole course in its own order. With 'none' or 'life' (since 23 December
+ * 2026) no sector's units are in `main`: all of them are in `other`.
  * In the work-rules track the same, with the own sector's rules unit(s) right after r.veilig (at
  * the end of the basis units if r.veilig is not there).
  */
@@ -174,9 +200,13 @@ export function coursePlan(sector: SectorChoice | undefined, track: Track = 'taa
   if (track === 'regels') return rulesPlan(sector);
   // The language course of the learner's country (src/content/taalBe: the Belgian one in Belgium).
   const units = taalCourseUnits();
-  if (!sector || sector === 'none') return { main: units, other: [] };
+  if (!sector) return { main: units, other: [] };
   const own = units.filter((u) => unitSector(u.id) === sector);
   const basis = units.filter((u) => unitSector(u.id) === undefined);
+  if (sector === 'life') {
+    const first = LIFE_FIRST.map((id) => basis.find((u) => taalNlId(u.id) === id)).filter((u): u is Unit => Boolean(u));
+    return { main: [...first, ...basis.filter((u) => !first.includes(u))], other: units.filter((u) => isOtherSector(u.id, sector)) };
+  }
   const at = units.slice(0, units.findIndex((u) => u.id === SECTOR_SLOT)).filter((u) => unitSector(u.id) === undefined).length;
   return {
     main: [...basis.slice(0, at), ...own, ...basis.slice(at)],
@@ -186,13 +216,15 @@ export function coursePlan(sector: SectorChoice | undefined, track: Track = 'taa
 
 /** "Werk zoeken" opens the rules course. Who said where they work starts with the first day
  *  instead, as in the language course, and meets "Werk zoeken" after this unit (review,
- *  9 November 2026: "Waar werk je? Bouw" was followed by "Waar vind je werk?"). */
+ *  9 November 2026: "In welke sector werk je? Bouw" was followed by "Waar vind je werk?"). */
 const RULES_SEARCH = 'r.zoeken';
 const RULES_SEARCH_AFTER = 'r.samen';
 
 function rulesPlan(sector: SectorChoice | undefined): { main: Unit[]; other: Unit[] } {
   const all = courseUnits('regels');
-  if (!sector || sector === 'none') return { main: all, other: [] };
+  if (!sector) return { main: all, other: [] };
+  // No work named: the basis units in course order ("Werk zoeken" first), the sectors' units apart.
+  if (!hasSector(sector)) return { main: all.filter((u) => unitSector(u.id) === undefined), other: all.filter((u) => isOtherSector(u.id, sector)) };
   const own = all.filter((u) => unitSector(u.id) === sector);
   const search = all.filter((u) => nlId(u.id) === RULES_SEARCH);
   const rest = all.filter((u) => unitSector(u.id) === undefined && nlId(u.id) !== RULES_SEARCH);

@@ -146,12 +146,14 @@ function shownOn(): string | null {
 
 /**
  * The card for a finished lesson, or undefined. `first`: the lesson's first time (no review).
- * Showing it marks the day (`today`, YYYY-MM-DD), so the next lesson today has none.
+ * `life`: a learner without a job (sector 'life'). Showing it marks the day (`today`, YYYY-MM-DD), so the next lesson today has none.
  */
-export function workTryFor(lessonId: string, first: boolean, today: string): WorkTryLine | undefined {
+export function workTryFor(lessonId: string, first: boolean, today: string, life = false): WorkTryLine | undefined {
   if (!first || shownOn() === today) return undefined;
-  const line = workTryLine(lessonId);
-  if (!line) return undefined;
+  const found = workTryLine(lessonId);
+  if (!found) return undefined;
+  // Learns for daily life: no "op je werk", so a sentence to remember.
+  const line: WorkTryLine = life ? { ...found, today: undefined } : found;
   dayMemory = today;
   try {
     localStorage.setItem(KEY, today);

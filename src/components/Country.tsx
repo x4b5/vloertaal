@@ -29,17 +29,20 @@ export const countryOptions = (lang?: HelpLanguage): ChoiceOption<Country>[] => 
  * and nothing else to tap (the back arrow only in the first run). The choice can change later in
  * Settings.
  */
-export function CountryScreen({ lang, onDone, onBack }: {
+export function CountryScreen({ lang, onDone, onBack, life = false }: {
   lang?: HelpLanguage;
   onDone: (c: Country) => void;
   /** First run only: back to the sector. */
   onBack?: () => void;
+  /** Learns for daily life (no job named): "In welk land woon je?". */
+  life?: boolean;
 }) {
+  const title = ui(life ? 'countryLiveTitle' : 'countryTitle', lang);
   return (
     <div className="screen onboarding sector-screen country-screen max3-page" dir={lang?.dir}>
       {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-      <QuestionHead nl="In welk land werk je?" text={ui('countryTitle', lang)} hint={ui('countryHint', lang)} say auto lang={lang} />
-      <ChoiceCards label={said(ui('countryTitle', lang))} onPick={onDone} options={countryOptions(lang)} dir={lang?.dir} />
+      <QuestionHead nl={life ? 'In welk land woon je?' : 'In welk land werk je?'} text={title} hint={ui('countryHint', lang)} say auto lang={lang} />
+      <ChoiceCards label={said(title)} onPick={onDone} options={countryOptions(lang)} dir={lang?.dir} />
     </div>
   );
 }

@@ -70,6 +70,7 @@ describe('what the phone remembers', () => {
         "KEYS.firstTimes": "vloertaal:first-times",
         "KEYS.goKnown": "vloertaal:go-known",
         "KEYS.greeted": "vloertaal:greeted",
+        "KEYS.homeAsked": "vloertaal:home-asked",
         "KEYS.ink": "vloertaal:inkt",
         "KEYS.keepOffered": "vloertaal.keepOffered",
         "KEYS.learnWriting": "vloertaal:learn-writing",

@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Кодът не е верен. Опитай пак.',
     unlock: 'Отключи',
     sector: 'Твоята работа',
-    chooseSector: 'Къде работиш?',
+    chooseSector: 'В кой сектор работиш?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'В коя държава работиш?',
     countryHint: 'Ще получиш думите и съветите за тази страна.', // nieuw, nalezen // nagelezen AI 15 dec
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Преговор за днес',
     reviewTodayN: { one: '{n} дума за преговор · няколко минути', other: '{n} думи за преговор · няколко минути' },
     notSureYet: 'Още не знам',
+    lifeChoice: 'Уча за всекидневния живот', // nieuw, nalezen
+    countryLiveTitle: 'В коя държава живееш?', // nieuw, nalezen
     sectorLogistics: 'Логистика',
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',

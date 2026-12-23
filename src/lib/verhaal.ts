@@ -3,7 +3,7 @@ import type { Progress } from './progress';
 /**
  * "Het verhaal" (src/content/verhaal.ts): which part, and when. One new part a day, after the first
  * lesson or "Herhaal vandaag" of that day, in the language course; the next one the next day the
- * learner practises. A day off costs nothing: the story waits where it was.
+ * learner practises. The first part comes on the second day of practising. A day off costs nothing: the story waits where it was.
  *
  * Kept in the progress (`story`): how many parts were read, and the day it last came by. "Later"
  * only notes the day, so the same part is offered again on the next day of practising.
@@ -19,8 +19,11 @@ export interface StoryPlace {
 export const STORY_PARTS = 10;
 
 /** The part to offer today, or undefined: the story is finished, or it came by today already. */
-export function storyDue(p: Pick<Progress, 'story'>, today: string): number | undefined {
+export function storyDue(p: Pick<Progress, 'story' | 'lastDay'>, today: string): number | undefined {
   const { n, day } = p.story ?? { n: 0, day: '' };
+  // Not on the first day of practising (the owner, 23 December 2026): after the very first lesson it
+  // took ten taps to reach lesson 2. `p` is the progress before the lesson that was just finished.
+  if (!n && (!p.lastDay || p.lastDay === today)) return undefined;
   return n < STORY_PARTS && day !== today ? n + 1 : undefined;
 }
 

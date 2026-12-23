@@ -92,7 +92,7 @@ export interface Progress {
   /** "Welke kleur wil je?" was answered in the first run. That page is gone (5 November 2026; the
    *  colour is only in Settings): kept so older saves still read, no longer used. */
   colourAsked?: boolean;
-  /** The learner's sector ('none' = not sure yet); undefined = not asked yet (first run). */
+  /** The learner's sector ('none' = not sure yet, 'life' = daily life, no job); undefined = not asked yet (first run). */
   sector?: SectorChoice;
   /**
    * "Waar woon je?" in Settings (src/content/regio): a region switches its own lessons on in the
@@ -335,7 +335,7 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   genderAsked: bool,
   colourAsked: bool,
   // Older saves have no sector (asked once after the password).
-  sector: (v) => (v === 'none' || isSectorId(v) ? v : undefined),
+  sector: (v) => (v === 'none' || v === 'life' || isSectorId(v) ? v : undefined),
   region: (v) => (isRegionChoice(v) ? v : undefined),
   country: (v) => (isCountry(v) ? v : undefined),
   rulesNotice: bool,

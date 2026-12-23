@@ -1,3 +1,5 @@
+import { KEYS } from './storageKeys';
+
 /**
  * Which moment goes first where two could show at once: one place for the app (src/App.tsx) and
  * for the overview (docs/overzicht.md, src/overzicht/moments.ts). Before 11 November 2026 the
@@ -7,7 +9,8 @@
  */
 
 /**
- * The cards in the place of the next lesson on the home: one at a time, the first that is due.
+ * The home's own questions, each a line under the next lesson: one at a time, the first that is
+ * due, and at most one a day (askedToday).
  *  - notice: "Er is iets veranderd" (src/lib/notice.ts);
  *  - bridge: "Wil je ook de werkregels leren?" (src/lib/bridge.ts);
  *  - nudge: "Bewaar je voortgang" (src/lib/backupNudge.ts);
@@ -15,6 +18,28 @@
  */
 export const HOME_CARDS = ['notice', 'bridge', 'nudge', 'reason'] as const;
 export type HomeCard = (typeof HOME_CARDS)[number];
+
+/** The day the learner last answered a question on the home (one of HOME_CARDS or "Wat ken je al?"). */
+let askedMemory: string | null = null;
+
+/** Was a question of the home answered today? Then the next one waits for another day. */
+export function askedToday(today: string): boolean {
+  try {
+    return localStorage.getItem(KEYS.homeAsked) === today;
+  } catch {
+    return askedMemory === today;
+  }
+}
+
+/** The learner answered one (any button, also "Later"). `today`: YYYY-MM-DD. */
+export function markAsked(today: string): void {
+  askedMemory = today;
+  try {
+    localStorage.setItem(KEYS.homeAsked, today);
+  } catch {
+    // Private mode: remembered for this visit only.
+  }
+}
 
 /**
  * The questions on a lesson's result: one question a screen, the first that is due.

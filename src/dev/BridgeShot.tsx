@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { BridgeOffer } from '../components/BridgeOffer';
 import { Route } from '../components/Route';
 import { RulesPathNote } from '../components/RulesHelp';
+import { HomeOfferLine, HomeOfferPage } from '../components/HomeOffer';
 import { BottomNav, TopBar } from '../components/Screens';
 import { mainLessons } from '../content/sectors';
 import { getHelpLanguage } from '../i18n';
@@ -12,10 +13,11 @@ import { emptyProgress, type Progress } from '../lib/progress';
 /**
  * "Wil je ook de werkregels leren?" (src/lib/bridge.ts), for screenshots and the max-3 counter:
  * /?shot=bridge (&lang=pl|ar): the home of a learner with most of the language course done
- * (BRIDGE_SHARE of it), the card in the block's place; [Later] closes it (the home as usual);
+ * (BRIDGE_SHARE of it), its line under the next lesson; the line
+ * opens the card (&state=page: the card at once); [Later] closes it (the home as usual);
  * [Ja, laat zien] in the app opens Settings › "Wat wil je leren?" (here: the home without it).
  */
-export function BridgeShot({ lang: code, gender }: { lang: string | null; gender?: Gender }) {
+export function BridgeShot({ lang: code, gender, page = false }: { lang: string | null; gender?: Gender; page?: boolean }) {
   const lang = getHelpLanguage(code as LangCode, gender);
   const [progress, setProgress] = useState<Progress>(() => {
     const lessons = mainLessons('none', 'taal');
@@ -26,15 +28,16 @@ export function BridgeShot({ lang: code, gender }: { lang: string | null; gender
       completed: Object.fromEntries(done.map((l) => [l.id, { best: 1, times: 1 }])),
     };
   });
+  const [open, setOpen] = useState(page);
+  const done = () => { setProgress(seeBridge); setOpen(false); };
+  if (open) return <HomeOfferPage lang={lang} onBack={() => setOpen(false)}><BridgeOffer lang={lang} onGo={done} onLater={done} /></HomeOfferPage>;
   return (
     <>
       <TopBar streak={3} done={false} words={400} lang={lang} />
       <Route
         progress={progress} lang={lang} access="full" onStart={() => {}} onPick={() => {}} onAll={() => {}}
         lines={lang?.code === 'nl' ? [{ id: 'rules', node: <RulesPathNote lang={lang} country={progress.country} /> }] : undefined}
-        offer={bridgeDue(progress) ? (
-          <BridgeOffer lang={lang} onGo={() => setProgress(seeBridge)} onLater={() => setProgress(seeBridge)} />
-        ) : undefined}
+        offer={bridgeDue(progress) ? <HomeOfferLine card="bridge" lang={lang} onOpen={() => setOpen(true)} /> : undefined}
       />
       <BottomNav current="route" onTab={() => {}} lang={lang} />
     </>
