@@ -7,10 +7,12 @@ import { CheckIcon, MailIcon } from './Icons';
 /**
  * The first run's "Is your language missing?" page (src/lib/missingLang.ts): one field, one
  * button that opens the mail app, and the address as text for a phone without one. In English,
- * like the language list: no help language is chosen yet. After the tap: thanks, and back to
- * the list to choose a language they know for now.
+ * like the language list: no help language is chosen yet. After the tap: thanks, it says the
+ * language is not there yet, and one button goes on in English. Until 23 December 2026 the only
+ * way on was the same list again (a test with a beginner: "thanks, and back in the queue"); the
+ * list is still there, as the second choice.
  */
-export function MissingLanguage({ onBack }: { onBack: () => void }) {
+export function MissingLanguage({ onBack, onEnglish }: { onBack: () => void; onEnglish: () => void }) {
   const [typed, setTyped] = useState('');
   const [sent, setSent] = useState(false);
   const field = useRef<HTMLInputElement>(null);
@@ -23,8 +25,9 @@ export function MissingLanguage({ onBack }: { onBack: () => void }) {
       {sent ? (
         <>
           <p className="missing-thanks"><CheckIcon size={24} /> Thank you!</p>
-          <p className="muted missing-note">Send the mail in your mail app. Until we add your language, choose a language you know, or English.</p>
-          <button type="button" className="btn btn-dark missing-go" onClick={onBack}>Choose a language</button>
+          <p className="missing-note"><strong dir="auto">{name}</strong> is not in Vloertaal yet. Send the mail, then start in English.</p>
+          <button type="button" className="btn btn-primary missing-go" onClick={onEnglish}>Start in English</button>
+          <button type="button" className="btn btn-ghost missing-go" onClick={onBack}>Other language</button>
         </>
       ) : (
         <>

@@ -34,6 +34,7 @@ const beforeTime = baseTips.findIndex((t) => t.lessonId === 'l.shift');
  * the English sentences, including the closing advice line (src/content/workTips.ts).
  */
 export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
+  'c.je': [0], // the first lesson: one sentence, the rest behind "Meer uitleg" (BRIEF_TIPS)
   'c.accident': [0, 1, 2, 3], // tell your supervisor; through an agency: tell the agency too; 112 first
   'c.translate': [0, 4, 5, 6, 8], // ask first; ask a person to explain important papers
   'c.understood': [0, 2, 4], // say back: "Dus ik moet eerst …?"
@@ -170,6 +171,13 @@ export const TIP_TERMS: Readonly<Record<string, readonly string[]>> = {
   'c.road': ['zelfstandig', 'in loondienst'],
 };
 
+/**
+ * Tips that show only their lead, with the other sentences one tap away under "Meer uitleg": the
+ * very first tip, read after six words of Dutch (the test with a beginner, 23 December 2026: a
+ * slow reader skipped its three sentences).
+ */
+export const BRIEF_TIPS: ReadonlySet<string> = new Set(['c.je']);
+
 /** All tips in course order: the ones above (with the Smart tools tips after "Asking for help" and the Numbers and details tips before "Time and schedule"), then those of the work-and-rights units (src/content/work.ts). */
 export const cultureTips: CultureTip[] = [
   ...baseTips.slice(0, afterHelp),
@@ -181,6 +189,7 @@ export const cultureTips: CultureTip[] = [
 ].map((t) => ({
   ...t,
   ...(TIP_LEADS[t.id] ? { lead: TIP_LEADS[t.id] } : {}),
+  ...(BRIEF_TIPS.has(t.id) ? { brief: true as const } : {}),
   ...(TIP_TERMS[t.id] ? { terms: TIP_TERMS[t.id] } : {}),
 }));
 
