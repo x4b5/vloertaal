@@ -564,6 +564,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: 'À propos de ces conseils', // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: 'Pas de son, ou une mauvaise voix ? Ouvre les paramètres du téléphone, cherche « synthèse vocale » et télécharge ta langue.', // nieuw, nalezen
     tipsNotChecked: 'Un expert n’a pas encore vérifié cette explication.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Source', // nieuw, nalezen
+    sourceUpdated: 'Page mise à jour : {date}', // nieuw, nalezen
+    sourceChecked: 'Vérifiée par nous : {date}', // nieuw, nalezen
     lawStale: 'Date de cette explication : {month}. Pour les règles les plus récentes, consulte le Juridisch Loket ou Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Date de cette explication : {month}. Pour les règles les plus récentes, consulte le justitiehuis ou werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'En savoir plus sur Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

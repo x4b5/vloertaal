@@ -564,6 +564,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: 'Sobre estos consejos', // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: '¿No se oye nada o la voz no es la correcta? Abre los ajustes del teléfono, busca «síntesis de voz» y descarga tu idioma.', // nieuw, nalezen
     tipsNotChecked: 'Un experto todavía no ha revisado esta explicación.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Fuente', // nieuw, nalezen
+    sourceUpdated: 'Página actualizada: {date}', // nieuw, nalezen
+    sourceChecked: 'Revisada por nosotros: {date}', // nieuw, nalezen
     lawStale: 'Fecha de esta explicación: {month}. Para ver las reglas más nuevas, consulta el Juridisch Loket o Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Fecha de esta explicación: {month}. Para ver las reglas más nuevas, consulta el justitiehuis o werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Leer más sobre Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov

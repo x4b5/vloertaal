@@ -564,6 +564,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: "Cod ma jiro, mise codku waa khalad? Fur dejinta taleefankaaga, raadi ‘text-to-speech’ oo soo deji luqaddaada.", // nieuw, nalezen
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Isha xogta', // nieuw, nalezen
+    sourceUpdated: 'Bogga la cusbooneysiiyey: {date}', // nieuw, nalezen
+    sourceChecked: 'Annagu waxaan hubinnay: {date}', // nieuw, nalezen
     lawStale: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg Juridisch Loket ama Work in NL.", // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg justitiehuis ama werk.belgie.be.", // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: "Wax badan ka akhri Vloertaal", // nieuw, nalezen // nagelezen AI 28 nov

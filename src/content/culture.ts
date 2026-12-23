@@ -3,7 +3,9 @@ import { dataUnit, doUnit, toolsUnit } from './work';
 import { baseTips } from './cultureTipsBase';
 import { workTips } from './workTips';
 import { allRegionTips } from './regio';
-import { beTaalTips, beTipFor, taalBeActive } from './taalBe';
+import { learnerCountry } from './country';
+import { sourcesOf, type Source } from './sources';
+import { beTaalTips, beTipFor, taalBeActive, tipNlOnly } from './taalBe';
 
 /**
  * "Zo werkt het hier": Dutch workplace customs, norms and values, one per lesson.
@@ -214,6 +216,17 @@ export const cultureIds: string[] = baseTips.flatMap((t) => [
   ...t.options.map((o) => o.id),
   t.why.id,
 ]);
+
+/**
+ * The official pages behind a tip or a rule card ("Bron", src/content/sources), for the learner's
+ * country. A tip that says "Dit gaat over Nederland" in Belgium keeps its Dutch pages: that is what
+ * it is about.
+ */
+export function sourcesHere(id: string): Source[] {
+  const tip = cultureTips.find((t) => t.id === id);
+  if (!tip) return sourcesOf(id); // a rule card or a Belgian tip: written for one country
+  return sourcesOf(id, learnerCountry() === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
+}
 
 /** This file's address: the app loads it apart from the start (src/lib/tips.ts) and keeps it for offline use. */
 export const url: string = import.meta.url;

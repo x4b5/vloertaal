@@ -451,7 +451,7 @@ export const horecaUnit: RuleUnit = {
           ],
         },
         // ⚖️ check: Een restaurant moet weten welke allergenen in het eten zitten ⚖️.
-        // ⚖️ check: Fooi telt niet mee voor je minimumloon ⚖️.
+        // ⚖️ check: Fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken ⚖️ (rijksoverheid.nl, "Wat telt mee voor mijn minimumloon?").
         {
           kind: 'rule',
           id: 'r.l.horeca.2.ru1',
@@ -460,7 +460,7 @@ export const horecaUnit: RuleUnit = {
           body: [
             'Een restaurant moet weten welke allergenen in het eten zitten.',
             'Raad nooit. Vraag het na in de keuken.',
-            'Fooi telt niet mee voor je minimumloon.',
+            'Fooi telt alleen mee voor je minimumloon als je dat hebt afgesproken.',
             'Vraag hoe de fooi wordt verdeeld.',
           ],
           rule: 'geschreven',
@@ -479,13 +479,13 @@ export const horecaUnit: RuleUnit = {
           why: 'Sommige mensen worden heel ziek van noten, melk of gluten. Raad dus nooit.', whyMore: 'Dat heet een allergie. Een restaurant moet weten welke allergenen in het eten zitten. Het gaat om 14 allergenen. Vraag het na.',
         },
         // ⚖️ check: Je werkgever betaalt je gewoon minstens het minimumloon ⚖️.
-        // ⚖️ check: Fooi mag hij daar niet bij optellen ⚖️.
+        // ⚖️ check: Fooi mag hij daar alleen bij optellen als dat is afgesproken ⚖️.
         {
           kind: 'truefalse',
           id: 'r.l.horeca.2.tf1',
-          statement: 'Fooi telt mee voor je minimumloon.',
+          statement: 'Fooi telt altijd mee voor je minimumloon.',
           answer: false,
-          why: 'Fooi is extra. Je werkgever mag fooi niet bij je minimumloon optellen.', whyMore: 'Fooi komt van de gasten. Je werkgever betaalt je gewoon minstens het minimumloon. Vraag hoe de fooi in jullie team wordt verdeeld.',
+          why: 'Fooi telt alleen mee als je dat met je werkgever hebt afgesproken.', whyMore: 'Fooi komt van de gasten. Staat er niets over in je contract? Dan betaalt je werkgever minstens het minimumloon, zonder de fooi. Vraag hoe de fooi in jullie team wordt verdeeld.',
         },
         {
           kind: 'whatdo',

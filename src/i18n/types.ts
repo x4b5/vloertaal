@@ -734,6 +734,11 @@ export const uiEn = {
      an expert yet, and, once the law check is more than 90 days old (src/content/lawAge.ts), its
      month ({month}: "October 2026") and where to find the latest rules (in Belgium: lawStaleBe). */
   tipsNotChecked: 'An expert has not checked this explanation yet.',
+  /* The official page behind a tip or a rule (src/components/SourceNote.tsx): only this word; a tap
+     shows the page, its own date and the day we compared our text with it ({date}: "23 December 2026"). */
+  source: 'Source',
+  sourceUpdated: 'Page updated: {date}',
+  sourceChecked: 'Checked by us: {date}',
   lawStale: 'This explanation is from {month}. For the latest rules, check the Juridisch Loket or Work in NL.',
   lawStaleBe: 'This explanation is from {month}. For the latest rules, check the justitiehuis or werk.belgie.be.',
   aboutMore: 'Read more about Vloertaal',
