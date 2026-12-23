@@ -716,7 +716,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
                 {work.said ? <SituationText text={moment} said={work.said} who={them} lang={lang} /> : (
                   <span className="help-say-row">
                     <Bi text={moment} />
-                    <HelpSay text={moment.help} lang={lang} cut={cutDutch()} />
+                    <HelpSay text={moment.help} en={moment.en} lang={lang} cut={cutDutch()} />
                   </span>
                 )}
               </div>
@@ -726,7 +726,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             <div className="card say-work-meaning">
               <span className="help-say-row">
                 <Bi text={meaning} />
-                <HelpSay text={meaning.help} lang={lang} />
+                <HelpSay text={meaning.help} en={meaning.en} lang={lang} />
               </span>
             </div>
           )}

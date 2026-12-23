@@ -336,11 +336,22 @@ function wordsOf(steps: readonly Exercise[]): Word[] {
 
 type PlayerProps = Parameters<typeof LessonRun>[0];
 
+/** A line on where the verb stands, under a sentence: the rule in Dutch and in the help language, with its listen button. */
+function VerbLine({ nl, text, lang }: { nl: string; text: Bilingual; lang?: HelpLanguage }) {
+  return (
+    <p className="feedback-verb">
+      <NlPair nlFirst nl={nl} nlClass="feedback-verb-nl" text={text} />
+      <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ words: ['heb', 'ben', 'gaan', 'komen', 'beginnen'] })} />
+    </p>
+  );
+}
+
 /**
  * The why on the feedback label (a situation; a chat after a wrong pick): the help language large,
  * the English small. It is the longest help-language text after the answer (about rights and
  * manners), so it can be heard in the help language too, as the situation above it (HelpSay; the
- * UX evaluation, 4 November 2026): hidden when there is no recording and no phone voice for it.
+ * UX evaluation, 4 November 2026), in English too for who chose no help language (the owner, 23
+ * December 2026): hidden when there is no recording and no phone voice for it.
  */
 export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguage; rtl: boolean }) {
   return (
@@ -351,7 +362,7 @@ export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguag
         {/* The coach's Dutch line (the "NL" button in a lesson). */}
         {why.lang?.code !== 'nl' && <CoachLine nl={why.nl} />}
       </div>
-      <HelpSay text={why.help} lang={lang} cut={cutDutch()} />
+      <HelpSay text={why.help} en={why.en} lang={lang} cut={cutDutch()} />
     </div>
   );
 }
@@ -1241,23 +1252,14 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       {/* A built sentence's meaning is in the bubble right above (the task): not again here. */}
       {ex.kind !== 'build' && pairHelp && lang && <HelpText className="pair-gloss" text={pairHelp} lang={lang} />}
       {ex.kind !== 'build' && <span className={`pair-en ${pairHelp && lang ? 'en-support' : ''}`} lang="en" dir={rtl ? 'ltr' : undefined}>{pair.meaning.en}</span>}
-      {verbAt >= 0 && frontGroup && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl="Woorden die bij elkaar horen, tellen samen als één plek." nlClass="feedback-verb-nl" text={ui('verbPlaceGroup', lang)} />
-          <HelpSay text={lang?.ui.verbPlaceGroup} lang={lang} />
-        </p>
-      )}
-      {verbAt >= 0 && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl="Het werkwoord staat op plek 2." nlClass="feedback-verb-nl" text={ui('verbSecond', lang)} />
-          <HelpSay text={lang?.ui.verbSecond} lang={lang} />
-        </p>
-      )}
+      {verbAt >= 0 && frontGroup && <VerbLine nl="Woorden die bij elkaar horen, tellen samen als één plek." text={ui('verbPlaceGroup', lang)} lang={lang} />}
+      {verbAt >= 0 && <VerbLine nl="Het werkwoord staat op plek 2." text={ui('verbSecond', lang)} lang={lang} />}
       {clampAt.length > 0 && (
-        <p className="feedback-verb">
-          <NlPair nlFirst nl={withBen ? 'Klaar: heb of ben op plek 2, het werkwoord aan het eind. Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.'} nlClass="feedback-verb-nl" text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)} />
-          <HelpSay text={lang ? (withBen ? `${lang.ui.pastRule} ${lang.ui.pastRuleBen}` : lang.ui.pastRule) : undefined} lang={lang} cut={cutDutch({ words: ['heb', 'ben', 'gaan', 'komen', 'beginnen'] })} />
-        </p>
+        <VerbLine
+          nl={`Klaar: heb of ben op plek 2, het werkwoord aan het eind.${withBen ? ' Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : ''}`}
+          text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)}
+          lang={lang}
+        />
       )}
     </div>
   ) : pair && (
