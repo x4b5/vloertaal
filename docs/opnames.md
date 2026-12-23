@@ -204,7 +204,7 @@ Een nieuwe zin zonder opname? Zet hem in `PENDING_RECORDING`, anders faalt de ee
 
 De eerste schermen hebben een luisterknop in de hulptaal (de wereldbol met een tekstballon):
 de route ("Wat wil je leren?"), de taalraad ("Polski?") en de vragen en uitleg bij
-"Vrouw of man?", "Waar werk je?" en "In welk land werk je?".
+"Vrouw of man?", "In welke sector werk je?" en "In welk land werk je?".
 
 De knop speelt eerst een **opname** af. Is er geen opname, dan leest **de stem van de telefoon**
 het voor. Heeft de telefoon geen stem voor die taal (Tigrinya bijna altijd, Perzisch en Dari soms),

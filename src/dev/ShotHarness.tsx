@@ -187,7 +187,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // "Voor je collega" (the Hulp tab): /?shot=colleague&lang=pl.
   if (shot === 'colleague') return <ColleagueCard lang={getHelpLanguage((lang ?? 'en') as LangCode, gender)} onBack={() => {}} />;
   // "Wil je ook de werkregels leren?" on the home, most of the course done (src/dev/BridgeShot.tsx).
-  if (shot === 'bridge') return <BridgeShot lang={lang} gender={gender} />;
+  if (shot === 'bridge') return <BridgeShot lang={lang} gender={gender} page={q.get('state') === 'page'} />;
   // "Hoe zeg je het?", the pilot with a mouth per sound: /?shot=klanken, klank&k=uu, klankstrip (src/dev/KlankShot.tsx).
   if (shot === 'klank' || shot === 'klanken' || shot === 'klankstrip' || shot === 'klankwoord') return <KlankShot shot={shot} lang={lang} gender={gender} />;
   // The app icon in every variant (scripts/icons/make-icons.cjs reads these): /?shot=logo&px=512

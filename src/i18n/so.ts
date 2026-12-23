@@ -97,7 +97,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: "Koodhkaasi sax ma aha. Mar kale isku day.", // nieuw, nalezen // nagelezen AI 28 nov
     unlock: "Fur", // nieuw, nalezen // nagelezen AI 28 nov
     sector: "Shaqadaada", // nieuw, nalezen // nagelezen AI 28 nov
-    chooseSector: "Xaggee ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: 'Waaxdee ayaad ka shaqaysaa?', // nieuw, nalezen
     countryTitle: "Dalkee ayaad ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     countryHint: 'Waxaad helaysaa erayada iyo talooyinka dalkaas.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
     onePhoneTitle: "Waxa aad baranayso waxay ku jiraan taleefankan oo keliya.", // nieuw, nalezen (één telefoon, 20 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: "Maanta ku celi", // nieuw, nalezen // nagelezen AI 28 nov
     reviewTodayN: { one: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo", other: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo" }, // nieuw, nalezen // nagelezen AI 28 nov
     notSureYet: "Weli ma hubo", // nieuw, nalezen // nagelezen AI 28 nov
+    lifeChoice: 'Waxaan u baranayaa nolol maalmeedka', // nieuw, nalezen
+    countryLiveTitle: 'Dalkee ayaad ku nooshahay?', // nieuw, nalezen
     sectorLogistics: "Saadka iyo bakhaarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov

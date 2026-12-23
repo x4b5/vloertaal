@@ -1,5 +1,5 @@
 import { nlId } from './regels/be/ids';
-import { sectorGroups, unitSector, type SectorChoice, type SectorId } from './sectors';
+import { hasSector, sectorGroups, unitSector, type SectorChoice, type SectorId } from './sectors';
 import type { Track } from '../lib/track';
 import type { Unit } from './types';
 
@@ -194,7 +194,7 @@ export function planGroups(plan: { main: Unit[]; other: Unit[] }, sector?: Secto
   const groups = groupByTheme(plan.main).map((g): ThemeGroup => {
     if (g.key !== 'theme.sector') return g;
     // With a sector: "Jouw sector · Bouw". With none ("Weet ik nog niet"): every sector a block of its own.
-    if (sector && sector !== 'none') return { ...g, sector };
+    if (hasSector(sector)) return { ...g, sector };
     return { ...g, blocks: sectorBlocks(g.units) };
   });
   if (plan.other.length) groups.push({ key: 'other', units: plan.other, blocks: sectorBlocks(plan.other) });
@@ -212,7 +212,7 @@ export function groupOf(groups: ThemeGroup[], unitId: string): ThemeGroup | unde
  * holds all six sector topics: there only the ones they started count, so a learner who did one
  * sector topic is not held to all six. (A learner with a sector has only their own one there.)
  */
-export function countedUnits(group: ThemeGroup, sector: string | undefined, completed: Record<string, unknown>): Unit[] {
-  if (group.key !== 'theme.sector' || (sector && sector !== 'none')) return group.units;
+export function countedUnits(group: ThemeGroup, sector: SectorChoice | undefined, completed: Record<string, unknown>): Unit[] {
+  if (group.key !== 'theme.sector' || hasSector(sector)) return group.units;
   return group.units.filter((u) => u.lessons.some((l) => completed[l.id]));
 }

@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Код неправильний. Спробуй ще раз.',
     unlock: 'Відкрити',
     sector: 'Твоя робота',
-    chooseSector: 'Де ти працюєш?',
+    chooseSector: 'У якій галузі ти працюєш?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'У якій країні ти працюєш?',
     countryHint: 'Ти отримаєш слова й поради цієї країни.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Повторення на сьогодні',
     reviewTodayN: { one: '{n} слово для повторення · кілька хвилин', few: '{n} слова для повторення · кілька хвилин', many: '{n} слів для повторення · кілька хвилин', other: '{n} слів для повторення · кілька хвилин' },
     notSureYet: 'Ще не знаю',
+    lifeChoice: 'Я вчуся для щоденного життя', // nieuw, nalezen
+    countryLiveTitle: 'У якій країні ти живеш?', // nieuw, nalezen
     sectorLogistics: 'Логістика',
     sectorConstruction: 'Будівництво',
     sectorProduction: 'Виробництво',

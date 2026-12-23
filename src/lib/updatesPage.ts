@@ -33,7 +33,7 @@ export function updatesPage(updates: Update[], upcoming: string[] = []): string 
 <meta property="og:title" content="Wat is er nieuw? · Vloertaal" />
 <meta property="og:description" content="Nieuwe lessen, talen en verbeteringen in Vloertaal, de nieuwste eerst." />
 <meta property="og:url" content="https://vloertaal.nl/nieuw/" />
-<meta property="og:image" content="https://vloertaal.nl/og-image.png" />
+<meta property="og:image" content="https://vloertaal.nl/og-image.png?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />

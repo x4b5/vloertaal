@@ -74,6 +74,7 @@ const KEY_LINES: Record<KeyName, Line> = {
   welcomed: { store: 'telefoon', kind: 'gezien', file: 'src/lib/welcome.ts', wat: 'De dag waarop het welkomstgeluid voor het laatst klonk.' },
   feel: { store: 'telefoon', kind: 'gezien', file: 'src/lib/feel.ts', wat: 'Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd.' },
   keepOffered: { store: 'telefoon', kind: 'gezien', file: 'src/lib/keepOffered.ts', wat: 'Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil.' },
+  homeAsked: { store: 'telefoon', kind: 'gezien', file: 'src/lib/momentOrder.ts', wat: 'De dag waarop de leerling voor het laatst een vraag op de startpagina beantwoordde (hooguit één per dag).' },
   backupNudge: { store: 'telefoon', kind: 'gezien', file: 'src/lib/backupNudge.ts', wat: 'Wanneer "Bewaar je voortgang" is getoond, en of het is weggetikt.' },
   workTry: { store: 'telefoon', kind: 'gezien', file: 'src/lib/workTry.ts', wat: 'De dag waarop "Probeer het vandaag op je werk" voor het laatst stond.' },
   workTryAsk: { store: 'telefoon', kind: 'gezien', file: 'src/lib/workTry.ts', wat: 'De zin waar "Gelukt?" nog naar vraagt, en van welke dag.' },

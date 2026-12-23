@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
-import { isSectorGroupId, NOT_SURE, sectorGroupOf, sectorGroups, sectors, type SectorChoice, type SectorGroupId, type SectorId } from '../content/sectors';
+import { isSectorGroupId, LIFE, NOT_SURE, sectorGroupOf, sectorGroups, sectors, type SectorChoice, type SectorGroupId, type SectorId } from '../content/sectors';
 import { ui, said } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { Bi } from './Bi';
 import {
-  BinIcon, CareIcon, CarIcon, CartIcon, CheckIcon, ChevronIcon, ConveyorIcon, CupIcon, DeskBellIcon, ForkliftIcon, HelmetIcon, LoafIcon, PawIcon, QuestionIcon, RattleIcon, ShieldIcon, SproutIcon, SprayIcon, TentIcon, TreeIcon, WrenchIcon,
+  BinIcon, CareIcon, CarIcon, CartIcon, CheckIcon, ChevronIcon, ConveyorIcon, CupIcon, DeskBellIcon, ForkliftIcon, HelmetIcon, LoafIcon, PawIcon, QuestionIcon, RattleIcon, ShieldIcon, HouseIcon, SproutIcon, SprayIcon, TentIcon, TreeIcon, WrenchIcon,
 } from './Icons';
 import { WordPicture } from '../pictures';
 import { ChoiceCards, QuestionHead, type ChoiceOption } from './Choice';
@@ -15,7 +15,7 @@ import { NlPair } from './NlPair';
 import { useFreshCards } from './useFreshScreen';
 import { pushSubStep } from '../lib/onbHistory';
 
-const ICONS: Record<SectorId | 'none', typeof ForkliftIcon> = {
+const ICONS: Record<SectorChoice, typeof ForkliftIcon> = {
   logistics: ForkliftIcon,
   construction: HelmetIcon,
   production: ConveyorIcon,
@@ -35,6 +35,7 @@ const ICONS: Record<SectorId | 'none', typeof ForkliftIcon> = {
   animals: PawIcon,
   recreation: TentIcon,
   none: QuestionIcon,
+  life: HouseIcon,
 };
 
 export function SectorIcon({ id, size = 24 }: { id: SectorChoice; size?: number }) {
@@ -85,15 +86,18 @@ const back = { group: null as SectorGroupId | null, at: 0, picked: false };
 const BACK_MS = 2000;
 
 /**
- * Step 1: one list of one kind of row (the list exception of max 3): the six kinds of work,
+ * Step 1: one list of one kind of row (the list exception of max 3): "Ik leer voor het dagelijks
+ * leven" (the choice 'life' at once), the six kinds of work,
  * each shown by its sectors' pictures and leading on (›, mirrored right to left), and "Weet ik
  * nog niet", which is the choice 'none' at once. The row of the current choice is marked.
  */
-export function SectorGroupList({ current, lang, onGroup, onNotSure }: {
+export function SectorGroupList({ current, lang, onGroup, onNotSure, onLife }: {
   current?: SectorChoice;
   lang?: HelpLanguage;
   onGroup: (g: SectorGroupId) => void;
   onNotSure: () => void;
+  /** "Ik leer voor het dagelijks leven": the first row (left out in the work-rules track). */
+  onLife?: () => void;
 }) {
   const list = useRef<HTMLUListElement>(null);
   // A double tap on the second step's back arrow must not open a group at once.
@@ -104,8 +108,8 @@ export function SectorGroupList({ current, lang, onGroup, onNotSure }: {
     if (!g || performance.now() - back.at > BACK_MS) return;
     list.current?.querySelector<HTMLElement>(`[data-group="${g}"]`)?.focus({ preventScroll: true });
   }, []);
-  const mine = current === 'none' ? 'none' : sectorGroupOf(current);
-  const row = (id: SectorGroupId | 'none', nl: string, text: ReturnType<typeof ui>, pic: ReactNode, onTap: () => void) => {
+  const mine = current === 'none' || current === 'life' ? current : sectorGroupOf(current);
+  const row = (id: SectorGroupId | 'none' | 'life', nl: string, text: ReturnType<typeof ui>, pic: ReactNode, onTap: () => void) => {
     const picked = mine === id;
     return (
       <li key={id}>
@@ -120,7 +124,7 @@ export function SectorGroupList({ current, lang, onGroup, onNotSure }: {
           <span className="set-row-names">
             <NlPair className="set-row-help" text={text} nl={nl} nlClass="set-row-nl" />
           </span>
-          {id === 'none'
+          {id === 'none' || id === 'life'
             ? picked && <CheckIcon size={22} className="set-row-chev" />
             : <ChevronIcon size={22} className="set-row-chev" />}
         </button>
@@ -131,6 +135,7 @@ export function SectorGroupList({ current, lang, onGroup, onNotSure }: {
   };
   return (
     <ul ref={list} className="set-rows sector-groups sector-step" aria-label={said(ui('chooseSector', lang))}>
+      {onLife && row('life', LIFE.nl, ui(LIFE.key, lang), <span className="max3-trio">{['w.familie', 'w.boodschappen', 'w.huisarts'].map((w) => <span key={w}><WordPicture id={w} emoji="" size={44} /></span>)}</span>, onLife)}
       {sectorGroups.map((g) => row(
         g.id, g.nl, ui(g.key, lang),
         <span className="max3-trio">{g.sectors.map((s) => <span key={s}>{sectorPicture(s, 44)}</span>)}</span>,
@@ -220,15 +225,15 @@ export function SectorScreen({ lang, onDone, onBack, initialGroup }: {
         <>
           {/* Back to the kind of work (the phone's Back button does the same). */}
           <ChromeHead lang={lang} onBack={() => (history.state?.sectorStep ? history.back() : setGroup(null))} />
-          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} say lang={lang} />
+          <QuestionHead nl="In welke sector werk je?" text={ui('chooseSector', lang)} say lang={lang} />
           <SectorGroupHead group={g.id} lang={lang} />
           <SectorCards group={g.id} lang={lang} onPick={onDone} />
         </>
       ) : (
         <>
           {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say auto lang={lang} />
-          <SectorGroupList lang={lang} onGroup={open} onNotSure={() => onDone('none')} />
+          <QuestionHead nl="In welke sector werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say auto lang={lang} />
+          <SectorGroupList lang={lang} onGroup={open} onNotSure={() => onDone('none')} onLife={lang?.code === 'nl' ? undefined : () => onDone('life')} />
         </>
       )}
     </div>
