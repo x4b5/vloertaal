@@ -98,7 +98,7 @@ export default {
   // "de borrel": drinks after work — Bram (a beer) and Jada (orange juice) raise their glasses at a
   // standing table with a bowl of bitterballen.
   'w.borrel': () => (
-    <g transform="translate(-9 -16.2) scale(1.15)">
+    <g transform="translate(-9 -16) scale(1.15)">
       <Bust who="bram" x={27} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 52, y: 52, rotate: 8, scale: 0.43, elbow: [46, 84], keep: true, hold: (
         <g transform="rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}

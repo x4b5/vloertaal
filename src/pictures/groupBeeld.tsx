@@ -199,8 +199,8 @@ export default {
       <rect x="46" y="10" width="28" height="64" rx="1.6" fill={PAL.wood} />
       <circle cx="69" cy="44" r="2.4" fill={PAL.slate} />
       <path d="M38 74H82" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <Bust who="henk" x={19.5} y={125.7} scale={0.68} />
-      <Bust who="jada" x={100.5} y={125.7} scale={0.68} flip />
+      <Bust who="henk" x={20} y={126} scale={0.68} />
+      <Bust who="jada" x={100} y={126} scale={0.68} flip />
     </g>
   ),
 
@@ -322,7 +322,7 @@ export default {
   // "aanwezig": present — the trainee at the desk.
   'w.aanwezig': () => (
     <g>
-      <g transform="translate(-7.8 -3) scale(1.15)">
+      <g transform="translate(-8 -3) scale(1.15)">
         <Bust who="amina" x={52} y={70} scale={0.56} expr="pleased" />
         <Desk />
       </g>

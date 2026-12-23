@@ -10,7 +10,7 @@ export default {
   // learn), and between them lies a sheet with a stepped line going up and a little seedling: growing,
   // not a mark. No tick. ("het beoordelingsgesprek": Henk holds up a sheet with stars, Jada listens.)
   'w.functioneringsgesprek': () => (
-    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-15 -26.5) scale(1.25)">
+    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-15 -26) scale(1.25)">
       <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={91} y={100} scale={0.5} expr="pleased" talk bold flip />
       {/* The table */}

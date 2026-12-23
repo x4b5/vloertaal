@@ -192,7 +192,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38.12} y={126} scale={0.75} expr="pleased" talk />
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk />
       <g transform="translate(8 -2)">
         <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
       </g>
@@ -323,7 +323,7 @@ export default {
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
     <g>
-      <g transform="translate(-6.3 -15) scale(1.15)">
+      <g transform="translate(-6 -15) scale(1.15)">
         <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
         {/* Desk */}
         <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
@@ -471,8 +471,8 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={39.12} y={126} scale={0.75} expr="pleased" talk />
-      <g transform="translate(13.92 0.24) scale(0.88)">
+      <Bust who="bram" x={39} y={126} scale={0.75} expr="pleased" talk />
+      <g transform="translate(14 0) scale(0.88)">
         <Bubble x={54} y={8} w={58} h={50} tail="left">
           <Move kind="turn" turn={-180} at={[83, 35]}>
             <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
@@ -487,7 +487,7 @@ export default {
   // On the intro card she lifts the phone up to Henk, then the lines show.
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
-    <g transform="translate(-12 -20.4) scale(1.2)">
+    <g transform="translate(-12 -20) scale(1.2)">
       <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
@@ -593,7 +593,7 @@ export default {
   // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
   // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
-    <g transform="translate(-13.2 -24.64) scale(1.22)">
+    <g transform="translate(-13 -25) scale(1.22)">
       <Bust who="henk" x={19} y={124} scale={0.62} expr="joy" squint />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
       <Bust who="bram" x={38} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
@@ -614,8 +614,8 @@ export default {
       <g transform="translate(0 -6)">
         <path d="M60 36Q60 30 54.6 30Q50 30 50 35Q50 40 60 47Q70 40 70 35Q70 30 65.4 30Q60 30 60 36Z" fill={PAL.red} />
       </g>
-      <Bust who="amina" x={24.16} y={127.36} scale={0.72} expr="neutral" talk />
-      <Bust who="henk" x={95.84} y={127.36} scale={0.72} expr="pleased" flip />
+      <Bust who="amina" x={24} y={127} scale={0.72} expr="neutral" talk />
+      <Bust who="henk" x={96} y={127} scale={0.72} expr="pleased" flip />
     </g>
   ),
 

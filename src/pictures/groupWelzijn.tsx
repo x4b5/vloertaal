@@ -42,10 +42,10 @@ export default {
   // "de familie": the family — two parents and their child, close together under a red heart.
   'w.familie': () => (
     <g>
-      <Bust who="jada" x={30.62} y={130.5} scale={0.72} expr="pleased" bold />
-      <Bust who="henk" x={89.38} y={130.5} scale={0.72} expr="pleased" bold />
+      <Bust who="jada" x={31} y={130} scale={0.72} expr="pleased" bold />
+      <Bust who="henk" x={89} y={130} scale={0.72} expr="pleased" bold />
       {/* Their child (child.tsx) in front, between them */}
-      <ChildBust x={60} y={130.5} scale={0.62} skin={SKIN.amina} hair="tails" tone="dark" expr="pleased" shirt={[PAL.leaf, PAL.leafShade]} />
+      <ChildBust x={60} y={130} scale={0.62} skin={SKIN.amina} hair="tails" tone="dark" expr="pleased" shirt={[PAL.leaf, PAL.leafShade]} />
       <g transform="translate(60 26) scale(0.62) translate(-60 -28)">
         <Shade color={PAL.redShade} opacity={1} at={[78, 30, 8, 22]}>
           <path d="M60 46C54 40 40 33 40 22C40 15 45 11 50.5 11C55 11 58.4 14 60 17.4C61.6 14 65 11 69.5 11C75 11 80 15 80 22C80 33 66 40 60 46Z" fill={PAL.red} />

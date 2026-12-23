@@ -85,7 +85,7 @@ export default {
   // people read as "a conversation" (see "het gesprek", w.gesprek), not as the team.
   'w.werkoverleg': () => (
     <g>
-      <g transform="translate(-7.2 -12.48) scale(1.12)">
+      <g transform="translate(-7 -12) scale(1.12)">
         <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
         <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
         <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
@@ -97,7 +97,7 @@ export default {
           </g>
         ))}
       </g>
-      <g transform="translate(10 0.2) scale(0.9)">
+      <g transform="translate(10 0) scale(0.9)">
         <Bubble x={66} y={6} w={40} h={24} tail="left">
           <Dots cx={86} cy={18} gap={9} r={3} />
         </Bubble>

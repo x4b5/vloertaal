@@ -22,9 +22,9 @@ export default {
   // four eyes.
   'w.vierogenprincipe': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={20.96} y={120.04} scale={0.68} expr="pleased" bold />
-      <Bust who="jada" x={99.04} y={120.04} scale={0.68} expr="pleased" flip bold />
-      <ChildBust x={60} y={124.92} scale={0.56} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" expr="joy" shirt={[PAL.red, PAL.redShade]} />
+      <Bust who="amina" x={21} y={120} scale={0.68} expr="pleased" bold />
+      <Bust who="jada" x={99} y={120} scale={0.68} expr="pleased" flip bold />
+      <ChildBust x={60} y={125} scale={0.56} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" expr="joy" shirt={[PAL.red, PAL.redShade]} />
       <g transform="translate(0 -3)">
         {eyes(28, 22)}
         {eyes(92, 22)}

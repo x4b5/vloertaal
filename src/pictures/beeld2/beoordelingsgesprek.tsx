@@ -31,7 +31,7 @@ export default {
   // judgement: he holds up the score sheet (stars, two of three yellow) towards Jada, and Jada listens
   // (no bubbles: one person judges, the other hears it). In "het functioneringsgesprek" both talk.
   'w.beoordelingsgesprek': () => (
-    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13.2 -23.76) scale(1.22)">
+    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13 -24) scale(1.22)">
       <Bust who="jada" x={29} y={104} scale={0.52} expr="neutral" bold />
       <Bust who="henk" x={91} y={104} scale={0.52} expr="neutral" talk bold flip reach={[
         { side: 'l', pose: 'hold', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },

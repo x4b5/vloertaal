@@ -203,8 +203,8 @@ export default {
       <path d="M56 31.5H92" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
       {/* A bracket from the last name over all three of them */}
       <path d="M18 58V51H102V58M74 51V41" fill="none" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      <Bust who="amina" x={22.5} y={126} scale={0.62} expr="pleased" bold />
-      <Bust who="bram" x={97.5} y={126} scale={0.62} expr="pleased" bold />
+      <Bust who="amina" x={22} y={126} scale={0.62} expr="pleased" bold />
+      <Bust who="bram" x={98} y={126} scale={0.62} expr="pleased" bold />
       <ChildBust x={60} y={126} scale={0.53} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),
@@ -213,7 +213,7 @@ export default {
   // blocks with a dot between each (no letters drawn: no text in pictures), and his finger up: one by one.
   'w.spellen': () => (
     <g>
-      <g transform="translate(13.44 0.24) scale(0.88)">
+      <g transform="translate(13 0) scale(0.88)">
         <Bubble x={40} y={10} w={72} h={40} tail="left">
           {[54, 76, 98].map((cx) => (
             <g key={cx}>
@@ -226,7 +226,7 @@ export default {
           <circle cx="87" cy="30" r="2" fill={PAL.line} />
         </Bubble>
       </g>
-      <g transform="translate(-7.2 -20.52) scale(1.18)">
+      <g transform="translate(-7 -21) scale(1.18)">
         {/* His finger up, the arm from the shoulder (6 December 2026) */}
         <Bust who="bram" x={36} y={124} scale={0.6} talk bold reach={[{ side: 'r', pose: 'point', x: 80, y: 92, rotate: -4, scale: 0.56, elbow: [78, 118] }]} />
       </g>

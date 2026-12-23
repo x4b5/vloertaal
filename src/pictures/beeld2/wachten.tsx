@@ -8,7 +8,7 @@ export default {
   // the clock above: time goes by ("Tafel zes wacht op het eten").
   'w.wachten': () => (
     <g>
-      <g transform="translate(-7.5 -15) scale(1.15)">
+      <g transform="translate(-8 -15) scale(1.15)">
         <Bust who="amina" x={54} y={88} scale={0.66} expr="neutral" bold />
         <g transform="translate(8 42) scale(0.82)">{group44['w.tafel']()}</g>
       </g>

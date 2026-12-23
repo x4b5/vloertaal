@@ -7,8 +7,8 @@ export default {
   // it: the idea comes, she understands.
   'w.snappen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="amina" x={60} y={125.6} scale={0.78} expr="pleased" />
-      <g transform="translate(13.2 0.88) scale(0.78)">
+      <Bust who="amina" x={60} y={126} scale={0.78} expr="pleased" />
+      <g transform="translate(13 1) scale(0.78)">
         {/* The rays of the lit bulb */}
         <Motion x={60} y={28} dir={-90} spread={180} n={5} len={6} gap={19} color={PAL.yellowShade} width={3.4} />
         {/* The bulb: glass, then the screw base */}

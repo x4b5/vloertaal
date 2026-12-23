@@ -11,7 +11,7 @@ export default {
       {/* The quarrel's cloud, breaking up */}
       <path d="M44 22Q44 14 52 14Q56 8 62 12Q70 10 72 18Q78 20 74 26H48Q42 26 44 22Z" fill={PAL.mist} />
       <path d="M38 32H48M74 32H84M54 34H66" stroke={PAL.mist} strokeWidth="3" />
-      <g transform="translate(-15 -27.5) scale(1.25)">
+      <g transform="translate(-15 -28) scale(1.25)">
         {/* Their arms from the shoulders, the elbows down (6 December 2026), into the clasped hands (only
             the hands and wrists of the kit's handshake, over their own forearms) */}
         <Bust who="amina" x={34} y={124} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 103, rotate: 60, scale: 0.36, elbow: [49, 122] }]} />

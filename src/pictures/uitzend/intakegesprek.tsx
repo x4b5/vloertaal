@@ -8,14 +8,14 @@ export default {
   // desk between them lies the form she fills in, with a pen.
   'w.intakegesprek': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={30.96} y={98.4} scale={0.67} expr="pleased" talk bold />
-      <Bust who="bram" x={89.04} y={98.4} scale={0.67} expr="neutral" flip bold />
-      <g transform="translate(9.3 0.3) scale(0.85)">
+      <Bust who="amina" x={31} y={98} scale={0.67} expr="pleased" talk bold />
+      <Bust who="bram" x={89} y={98} scale={0.67} expr="neutral" flip bold />
+      <g transform="translate(9 0) scale(0.85)">
         <Bubble x={42} y={6} w={40} h={22} tail="left">
           <Dots cx={62} cy={17} gap={10} r={3.4} />
         </Bubble>
       </g>
-      <g transform="translate(-12 -21.6) scale(1.2)">
+      <g transform="translate(-12 -22) scale(1.2)">
         {/* The desk */}
         <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
         <rect x="6" y="102" width="108" height="4" rx="2" fill={PAL.cardShade} />

@@ -95,12 +95,12 @@ export default {
   // ('hook'). Not "de begeleiding" (Henk points at the scanner) or "de stagebegeleider" (the school badge).
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="translate(7.8 0) scale(0.9)">
+      <g transform="translate(8 0) scale(0.9)">
         <Bubble x={52} y={5} w={46} h={35} tail="right">
           <ThumbUp x={86} y={25} mirror scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
         </Bubble>
       </g>
-      <g transform="translate(-9 -15.9) scale(1.15)">
+      <g transform="translate(-9 -16) scale(1.15)">
         <Bust who="amina" x={90} y={116} scale={0.6} bold expr="pleased" talk flip />
         <Bust who="bram" x={35} y={105} scale={0.6} bold expr="pleased" />
         <Bench x={4} y={98} w={62} to={116} />
@@ -119,14 +119,13 @@ export default {
   ),
 
   // "de werkervaringsplek": the work experience place — Jada learns at a workbench: she drives a nail
-  // into a plank with a hammer; her colleague Henk stands next to her. Above them a star with a green
-  // arrow up: her experience grows. No money: usually there is no wage. A memory picture ('hook').
+  // into a plank with a hammer; her colleague Henk stands next to her. Above them a star: her
+  // experience grows. No money: usually there is no wage. A memory picture ('hook').
   'w.werkervaringsplek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={starPath(54, 21, 17)} fill={PAL.yellowShade} transform="translate(1.4 2)" />
-      <path d={starPath(54, 21, 17)} fill={PAL.yellow} />
-      <Arrow from={[84, 34]} to={[84, 6]} color={PAL.green} width={7} head={12} />
-      <g transform="translate(-7.2 -13.44) scale(1.12)">
+      <path d={starPath(62, 21, 17)} fill={PAL.yellowShade} transform="translate(1.4 2)" />
+      <path d={starPath(62, 21, 17)} fill={PAL.yellow} />
+      <g transform="translate(-7 -13) scale(1.12)">
         <Bust who="henk" x={89} y={110} scale={0.56} bold expr="pleased" flip />
         <Bust who="jada" x={33} y={112} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 62, y: 84, rotate: 6, scale: 0.43, elbow: [55, 102], keep: true, hold: <Hammer x={63} y={77} /> }]} />
         <Bench x={3} y={97} w={114} />

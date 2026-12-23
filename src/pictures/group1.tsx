@@ -121,8 +121,8 @@ export default {
   // "de collega": two co-workers side by side, both in work clothes.
   'w.collega': () => (
     <g>
-      <Bust who="jada" x={92.67} y={125.2} scale={0.76} expr="pleased" flip />
-      <Bust who="bram" x={27.33} y={125.2} scale={0.76} expr="pleased" />
+      <Bust who="jada" x={93} y={125} scale={0.76} expr="pleased" flip />
+      <Bust who="bram" x={27} y={125} scale={0.76} expr="pleased" />
     </g>
   ),
 

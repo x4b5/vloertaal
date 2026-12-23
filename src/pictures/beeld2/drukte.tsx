@@ -40,7 +40,7 @@ export default {
       <Box x={14} y={32} w={26} h={20} depth={7} />
       <Box x={40} y={32} w={22} h={20} depth={7} label />
       <Box x={22} y={12} w={26} h={20} depth={7} />
-      <g transform="translate(-19.6 -23.2) scale(1.2)">
+      <g transform="translate(-20 -23) scale(1.2)">
         <Bust who="jada" x={86} y={126} scale={0.58} emotion="worried" bold />
         <Sweat x={106} y={52} s={0.9} />
       </g>

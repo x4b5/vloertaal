@@ -16,7 +16,7 @@ export default {
       <rect x="70" y="24" width="7" height="10" rx="1.4" fill={PAL.steelDark} />
       <path d="M96 18.6V39.4" stroke={PAL.steel} strokeWidth="2" />
       <path d="M102 21Q106 29 102 37M107 16Q114 29 107 42" fill="none" stroke={PAL.sky} strokeWidth="3" />
-      <g transform="translate(-7.2 -20.88) scale(1.18)">
+      <g transform="translate(-7 -21) scale(1.18)">
         {/* Jada at the microphone */}
         <Bust who="jada" x={42} y={122} scale={0.6} talk />
         <path d="M80 120V104Q80 94 70 90L62 87" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
@@ -24,7 +24,7 @@ export default {
         <path d="M56.6 84.4L64 87.6" stroke={PAL.slateDark} strokeWidth="5.6" />
         <circle cx="56" cy="84" r="3.4" fill={PAL.steel} />
       </g>
-      <g transform="translate(0.9 0.3) scale(0.85)">
+      <g transform="translate(1 0) scale(0.85)">
         {/* What it is about: the lost boy */}
         <Bubble x={8} y={6} w={40} h={38} tail="right">
           <LostBoy x={28} y={42} s={0.5} sad />

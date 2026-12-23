@@ -7,7 +7,7 @@ import { PAL, Shine } from '../kit';
  * three lines of text, the closing line and the blue send button. Only one thing changes per word: a
  * yellow glow behind the part that is meant (docs/tekenstijl.md "Abstracte woorden in families").
  */
-function MailWindow({ right = 108 }: { right?: number }) {
+export function MailWindow({ right = 108 }: { right?: number }) {
   const w = right - 12;
   return (
     <g strokeLinecap="round" strokeLinejoin="round">

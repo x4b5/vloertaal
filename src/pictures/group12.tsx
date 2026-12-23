@@ -488,9 +488,9 @@ export default {
   // exclamation mark and a line; Amina, who hears it, does not like it.
   'w.opmerking': () => (
     <g>
-      <Bust who="bram" x={23.6} y={127.6} scale={0.73} expr="neutral" talk />
-      <Bust who="amina" x={99} y={127.6} scale={0.65} expr="disappointed" flip />
-      <g transform="translate(9 0.3) scale(0.85)">
+      <Bust who="bram" x={24} y={128} scale={0.73} expr="neutral" talk />
+      <Bust who="amina" x={99} y={128} scale={0.65} expr="disappointed" flip />
+      <g transform="translate(9 0) scale(0.85)">
         <Bubble x={36} y={8} w={58} h={40} tail="left">
           <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
           <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
@@ -536,7 +536,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it ends done, with the tick).
   'w.uitleggen': () => (
     <g>
-      <g transform="translate(-13.2 -24.64) scale(1.22)">
+      <g transform="translate(-13 -25) scale(1.22)">
         <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
         {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
         <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, elbow: [63, 124] }]} />

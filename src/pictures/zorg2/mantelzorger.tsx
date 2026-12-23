@@ -14,7 +14,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d={heart(60, 22, 0.95)} fill={PAL.redShade} transform="translate(1.5 2)" />
       <path d={heart(60, 22, 0.95)} fill={PAL.red} />
-      <g transform="translate(-18 -33.6) scale(1.3)">
+      <g transform="translate(-18 -34) scale(1.3)">
         {/* Henk, the client, in his cardigan */}
         <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
           <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.purple} />

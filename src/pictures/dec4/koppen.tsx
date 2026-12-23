@@ -8,8 +8,8 @@ export default {
   'w.koppen': () => (
     <g>
       <Bust who="henk" x={60} y={102} scale={0.74} expr="thinking" />
-      <Bust who="amina" x={33.6} y={126} scale={0.72} tilt={14} expr="thinking" />
-      <Bust who="jada" x={86.4} y={126} scale={0.72} tilt={-14} expr="thinking" flip />
+      <Bust who="amina" x={34} y={126} scale={0.72} tilt={14} expr="thinking" />
+      <Bust who="jada" x={86} y={126} scale={0.72} tilt={-14} expr="thinking" flip />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

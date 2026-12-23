@@ -173,7 +173,7 @@ export default {
   // "de koorts": the fever — a big thermometer, the red column high; next to it a small flushed Henk.
   'w.koorts': () => (
     <g>
-      <g transform="translate(-26.4 -27) scale(1.3)">
+      <g transform="translate(-26 -27) scale(1.3)">
         <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
         <OnBust x={84} y={114} scale={0.56}>
           <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />

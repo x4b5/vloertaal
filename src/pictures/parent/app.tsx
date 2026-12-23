@@ -104,7 +104,7 @@ export default {
           <path d={`M${hx} 19V27Q${hx} 31 ${hx + 4} 30`} fill="none" stroke={PAL.steel} strokeWidth="3" />
         </g>
       ))}
-      <g transform="translate(-10.8 -19.44) scale(1.18)">
+      <g transform="translate(-11 -19) scale(1.18)">
         {/* The two teachers */}
         <Bust who="henk" x={36} y={100} scale={0.52} expr="thinking" bold />
         <Bust who="jada" x={84} y={100} scale={0.52} expr="pleased" flip bold />

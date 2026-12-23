@@ -9,7 +9,7 @@ export default {
   // A memory picture ('hook').
   'w.agressief': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <g transform="translate(-12 -22.8) scale(1.2)">
+      <g transform="translate(-12 -23) scale(1.2)">
         {/* Bram leans away, afraid */}
         <Bust who="bram" x={95} y={124} scale={0.5} emotion="afraid" tilt={10} flip />
         {/* The aggressive man: an angry face (the owner, 23 December 2026: no friendly person at this word), his fist up */}

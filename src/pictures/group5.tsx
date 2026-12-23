@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Clock, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Box, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -92,25 +92,22 @@ export default {
   // the start (8:00, as on "op tijd") is a red wedge on the dial. Bram since 5 November 2026 (was
   // Jada), so "op tijd" and "te laat" are one scene with another time. On the intro card
   // (docs/tekenstijl.md "Beweging") the hands run on from 8:00 while Bram comes in, and the wedge
-  // and the "!" come when they stop.
+  // comes when they stop.
   // On the intro card it plays once and slowly (it happens once: time passes and he arrives).
   'w.telaat': () => (
     <g>
-      <g transform="translate(-8.5 -24.25) scale(1.25)">
+      <g transform="translate(-8 -24) scale(1.25)">
         <Move kind="from" dx={-34} once>
           <Bust who="bram" x={36} y={118} scale={0.56} expr="disappointed" />
         </Move>
       </g>
-      <g transform="translate(11 1.6) scale(0.9)">
+      <g transform="translate(11 2) scale(0.9)">
         <Clock
           cx={80} cy={44} r={26} hour={8} minute={25} rim={PAL.red} rimShade={PAL.redShade} bells ran={25}
           face={<Move kind="show"><path d="M80 44V25A19 19 0 0 1 89.5 60.5Z" fill={PAL.redLight} /></Move>}
         />
         <Motion x={80} y={44} dir={-90} spread={150} n={4} len={6} gap={36} color={PAL.red} width={3.4} />
       </g>
-      <Move kind="show">
-        <ExclaimMark x={104} y={88} size={26} />
-      </Move>
     </g>
   ),
 

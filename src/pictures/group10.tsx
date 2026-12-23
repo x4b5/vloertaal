@@ -270,7 +270,7 @@ export default {
   // "het sollicitatiegesprek": the job interview — Amina and Henk face each other across a
   // table; Henk has her CV in front of him.
   'w.sollicitatiegesprek': () => (
-    <g transform="translate(-13.2 -23.32) scale(1.22)">
+    <g transform="translate(-13 -23) scale(1.22)">
       <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
       <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip />
       <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
@@ -333,7 +333,7 @@ export default {
   // reaches for it with an open hand.
   // On the intro card her hand brings the CV over to Henk, once and slowly (it happens once).
   'w.solliciteren': () => (
-    <g transform="translate(-7.2 -13.68) scale(1.12)">
+    <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
       {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
       <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 86, y: 96, rotate: -90, scale: 0.5, elbow: [106, 99] }]} />
@@ -551,7 +551,7 @@ export default {
   // last round) the passport goes from her hand away to his, at an even pace, once and slowly.
   'w.afpakken': () => (
     <g>
-      <g transform="translate(-15 -28.5) scale(1.25)">
+      <g transform="translate(-15 -28) scale(1.25)">
         {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
         <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
         <StrangerBust x={98} y={124} scale={0.54} emotion="angry" trui={JAS} />
@@ -680,7 +680,7 @@ export default {
   // at the control panel of a machine, each with a finger on a button: Henk shows how it goes and Bram
   // does it with him: he learns by doing it.
   'w.training': () => (
-    <g transform="translate(-8.4 -15.68) scale(1.14)">
+    <g transform="translate(-8 -16) scale(1.14)">
       <Bust who="henk" x={28} y={104} scale={0.52} expr="pleased" />
       <Bust who="bram" x={92} y={104} scale={0.52} expr="thinking" flip />
       {/* The control panel between them, in front */}

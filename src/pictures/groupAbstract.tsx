@@ -198,9 +198,9 @@ export default {
   // with the blue tick: you may.
   'w.mogen': () => (
     <g>
-      <Bust who="henk" x={93.8} y={127.6} scale={0.7} flip bold expr="pleased" talk />
-      <Bust who="bram" x={26.2} y={127.6} scale={0.7} bold talk />
-      <g transform="translate(2.4 0.3) scale(0.85)">
+      <Bust who="henk" x={94} y={128} scale={0.7} flip bold expr="pleased" talk />
+      <Bust who="bram" x={26} y={128} scale={0.7} bold talk />
+      <g transform="translate(2 0) scale(0.85)">
         <Bubble x={0} y={0} w={68} h={50} tail="left">
           <g transform="translate(0 0) scale(0.44)">
             <Forklift load={false} detail={false} />
@@ -208,7 +208,7 @@ export default {
           <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
         </Bubble>
       </g>
-      <g transform="translate(15.6 0.3) scale(0.85)">
+      <g transform="translate(16 0) scale(0.85)">
         <Bubble x={74} y={10} w={42} h={36} tail="right">
           <Tick x={95} y={28} r={14} />
         </Bubble>
@@ -287,22 +287,22 @@ export default {
   // "het misverstand": Bram means a box, Henk hears tools; the two do not match.
   'w.misverstand': () => (
     <g>
-      <Bust who="henk" x={97.8} y={127.5} scale={0.68} flip bold />
-      <Bust who="bram" x={22.2} y={127.5} scale={0.68} bold talk />
-      <g transform="translate(2.1 0.3) scale(0.85)">
+      <Bust who="henk" x={98} y={128} scale={0.68} flip bold />
+      <Bust who="bram" x={22} y={128} scale={0.68} bold talk />
+      <g transform="translate(2 0) scale(0.85)">
         <Bubble x={4} y={8} w={46} h={40} tail="left">
           <g transform="translate(-2 -6)">
             <Box x={14} y={28} w={22} h={18} depth={8} />
           </g>
         </Bubble>
       </g>
-      <g transform="translate(15.9 0.3) scale(0.85)">
+      <g transform="translate(16 0) scale(0.85)">
         <Bubble x={70} y={8} w={46} h={40} tail="right" fill="#fdeceb" depth={PAL.redLight}>
           <path d="M80 40L96 18M88 26L100 34" stroke={PAL.steelDark} strokeWidth="5" strokeLinecap="round" />
           <path d="M78 42L84 34" stroke={PAL.woodShade} strokeWidth="6" strokeLinecap="round" />
         </Bubble>
       </g>
-      <g transform="translate(9 0.3) scale(0.85)">
+      <g transform="translate(9 0) scale(0.85)">
         <Cross x={60} y={30} r={10} />
       </g>
     </g>

@@ -55,10 +55,10 @@ export default {
   // "machtigen": to authorise (memory picture) — Amina gives a key to Bram: he may do it for her now.
   'w.machtigen': () => (
     <g>
-      <g transform="translate(6 0.2) scale(0.9)">
+      <g transform="translate(6 0) scale(0.9)">
         <Bubble x={36} y={8} w={48} h={30} tail="none"><TownHall x={60} y={33} s={0.94} /></Bubble>
       </g>
-      <g transform="translate(-13.2 -20.24) scale(1.22)">
+      <g transform="translate(-13 -20) scale(1.22)">
         <Bust who="amina" x={26} y={116} scale={0.6} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 52, y: 98, rotate: 84, scale: 0.5, elbow: [46, 112] }]} />
         <Bust who="bram" x={94} y={116} scale={0.6} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 78, y: 104, rotate: -80, scale: 0.46, elbow: [82, 114], }]} />
         <Key x={57} y={86} s={0.74} rot={10} />

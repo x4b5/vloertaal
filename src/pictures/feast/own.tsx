@@ -108,13 +108,13 @@ export default {
   ),
 
   // "het suikerfeest": the Sugar Feast (Eid al-Fitr) — Amina and Jada smile behind a festive table
-  // with a dish of dates and sugared biscuits and a wrapped gift; a small crescent hangs above them.
+  // with a dish of dates and sugared biscuits; a small crescent hangs above them.
   'w.suikerfeest': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The decoration: a crescent and a star on threads */}
-      <path d="M60 4V17M75 4V13" stroke={PAL.line} strokeWidth="1.4" />
+      {/* The decoration: a crescent on a thread */}
+      <path d="M60 4V17" stroke={PAL.line} strokeWidth="1.4" />
       <Moon x={58} y={25} r={8.5} />
-      <g transform="translate(-10.8 -19.08) scale(1.18)">
+      <g transform="translate(-11 -19) scale(1.18)">
         <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
         <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
         {/* The table */}
@@ -138,11 +138,6 @@ export default {
             <path d={`M${x - 3.5} ${y - 1.4}Q${x} ${y - 2.8} ${x + 3} ${y - 1.6}`} stroke={PAL.clayShade} strokeWidth="1.3" fill="none" />
           </g>
         ))}
-        {/* The gift */}
-        <rect x="88" y="78" width="22" height="16" rx="1.5" fill={PAL.purple} />
-        <rect x="101" y="78" width="9" height="16" rx="1.5" fill={PAL.purpleShade} />
-        <path d="M99 78V94M88 85H110" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="butt" />
-        <path d="M99 78Q91 70 93 69Q98 70 99 78Q102 69 106 70Q107 73 99 78Z" fill={PAL.yellow} />
       </g>
     </g>
   ),

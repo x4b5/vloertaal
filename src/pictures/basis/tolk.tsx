@@ -8,13 +8,13 @@ export default {
   // the words from one to the other through her.
   'w.tolk': () => (
     <g>
-      <Bust who="amina" x={60} y={125.5} scale={0.75} talk />
-      <g transform="translate(0.3 1.2) scale(0.85)">
+      <Bust who="amina" x={60} y={126} scale={0.75} talk />
+      <g transform="translate(0 1) scale(0.85)">
         <Bubble x={6} y={14} w={44} h={30} tail="right">
           <path d="M14 25Q17 21 20 25T26 25T32 25T38 25M14 33Q17 29 20 33T26 33T32 33" stroke={PAL.sky} strokeWidth="2.6" fill="none" strokeLinecap="round" />
         </Bubble>
       </g>
-      <g transform="translate(17.7 1.2) scale(0.85)">
+      <g transform="translate(18 1) scale(0.85)">
         <Bubble x={70} y={14} w={44} h={30} tail="left" fill="#fff3d6" depth={PAL.yellowLight}>
           <path d="M78 22H86M82 22V30M78 30H86M90 22V30H98M98 22V30M90 26H98M78 36H84V40M80 36V40M88 36H98" stroke={PAL.orangeShade} strokeWidth="2.4" fill="none" strokeLinecap="round" />
         </Bubble>

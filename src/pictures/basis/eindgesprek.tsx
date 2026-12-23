@@ -14,7 +14,7 @@ export default {
   // "het eindgesprek": the final talk (at the end of the placement) — Henk and Jada face each other over a table
   // with the evaluation sheet between them: lines and a row of three yellow stars; Henk is talking.
   'w.eindgesprek': () => (
-    <g transform="translate(-13.2 -21.56) scale(1.22)">
+    <g transform="translate(-13 -22) scale(1.22)">
       <Bust who="henk" x={29} y={88} scale={0.49} talk expr="pleased" />
       <Bust who="jada" x={91} y={88} scale={0.49} expr="pleased" flip />
       {/* Table */}

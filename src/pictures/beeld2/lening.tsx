@@ -8,7 +8,7 @@ import { PAL, Shade, Shine, r1, type Pt } from '../kit';
  * the yellow glow of "what is meant". The other money words of this portion import them from here.
  */
 
-function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
+export function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
   const w = width ?? Math.max(2.4, s * 0.32);
   const ox = cx + s * 0.2;
   const a = (55 * Math.PI) / 180;

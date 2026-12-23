@@ -55,7 +55,7 @@ export default {
   // sit across a small table on its legs; the child's report
   // (a blue folder, lines and a star) lies open between them.
   'w.oudergesprek': () => (
-    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(-12 -20.8) scale(1.2)">
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(-12 -21) scale(1.2)">
       <Ground cx={60} cy={106} rx={44} ry={3.6} />
       <Bust who="jada" x={31} y={85.6} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />

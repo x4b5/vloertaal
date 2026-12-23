@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, Move, PAL } from '../kit';
+import { Ground, Move, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** The dust: small grey dots rising from the heap and drifting to his face. */
@@ -11,8 +11,7 @@ const DOTS: [number, number, number][] = [
 
 export default {
   // "het kwartsstof": the quartz dust — a heap of light sand at the bottom left; a cloud of fine grey dust
-  // rises from it and drifts to the face of Bram (the kit's Bust), who wears no mask; a red exclamation
-  // mark: it is dangerous to breathe. On the intro card the dust keeps drifting from the heap to his
+  // rises from it and drifts to the face of Bram (the kit's Bust), who wears no mask: he feels sick from it. On the intro card the dust keeps drifting from the heap to his
   // face (three rounds).
   'w.kwartsstof': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -23,7 +22,7 @@ export default {
       <circle cx="18" cy="96" r="1.6" fill={PAL.cardDark} />
       <circle cx="28" cy="90" r="1.6" fill={PAL.cardDark} />
       <circle cx="36" cy="98" r="1.6" fill={PAL.cardDark} />
-      <Bust who="bram" x={79.5} y={124.5} scale={0.75} emotion="sick" bold />
+      <Bust who="bram" x={80} y={124} scale={0.75} emotion="sick" bold />
       {/* The dust drifting to his face */}
       <Move kind="from" dx={-20} dy={22}>
         {/* The haze of the fine dust, and its grains */}
@@ -32,9 +31,6 @@ export default {
           <circle key={i} cx={x} cy={y} r={r} fill={PAL.steel} />
         ))}
       </Move>
-      <g transform="translate(6 -10)">
-        <ExclaimMark x={101} y={30} size={26} />
-      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -138,7 +138,7 @@ export default {
   // dashed line goes from her eyes to his. On the intro card the line goes from her to him.
   // Once and slowly (she looks at him: it happens once).
   'w.aankijken': () => (
-    <g transform="translate(-21 -33.25) scale(1.35)">
+    <g transform="translate(-21 -33) scale(1.35)">
       {/* Style B (2 December 2026): Jada looks Henk in the eye, a dashed line from her eyes to his */}
       <Bust who="jada" x={35} y={118} scale={0.52} expr="pleased" />
       <Bust who="henk" x={85} y={118} scale={0.52} expr="pleased" flip />

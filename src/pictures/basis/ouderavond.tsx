@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The evening: a crescent moon */}
       <path d="M66 10A13 13 0 1 0 74 34A10 10 0 1 1 66 10Z" fill={PAL.yellow} />
-      <g transform="translate(-12 -21.2) scale(1.2)">
+      <g transform="translate(-12 -21) scale(1.2)">
         <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold />
         <Bust who="henk" x={88} y={104} scale={0.56} expr="pleased" talk flip bold />
         {/* The table */}

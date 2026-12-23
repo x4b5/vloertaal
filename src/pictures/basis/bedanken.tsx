@@ -11,8 +11,8 @@ export default {
   // floats between them. On the intro card the flowers go from her to him (once).
   'w.bedanken': () => (
     <g>
-      <Bust who="jada" x={24.9} y={123.4} scale={0.73} expr="pleased" />
-      <Bust who="henk" x={99} y={123.4} scale={0.73} expr="joy" flip />
+      <Bust who="jada" x={25} y={123} scale={0.73} expr="pleased" />
+      <Bust who="henk" x={99} y={123} scale={0.73} expr="joy" flip />
       <path d={heart(60, 13, 8)} fill={PAL.red} />
       <g transform="translate(-18 -30) scale(1.3)">
         {/* The flowers, wrapped in paper */}

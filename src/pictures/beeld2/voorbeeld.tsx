@@ -35,7 +35,7 @@ export default {
   // stacked the right way. This is how it must look. A memory picture ('hook'): "voor" + "beeld", a
   // picture held up in front of you.
   'w.voorbeeld': () => (
-    <g transform="translate(-7.2 -13.44) scale(1.12)">
+    <g transform="translate(-7 -13) scale(1.12)">
       <Bust who="bram" x={27} y={126} scale={0.52} bold expr="thinking" />
       <Bust who="henk" x={93} y={126} scale={0.52} bold flip talk reach={[{ side: 'l', mirror: true, pose: 'hold', x: 61, y: 78, rotate: -4, scale: 0.4, elbow: [76, 106], keep: true, hold: <ExampleCard x={36} y={27} /> }]} />
     </g>

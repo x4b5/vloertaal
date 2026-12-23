@@ -113,9 +113,9 @@ export default {
   // turned to him.
   'w.vragen': () => (
     <g>
-      <Bust who="henk" x={93.28} y={127.6} scale={0.7} flip bold />
-      <Bust who="bram" x={26.72} y={127.6} scale={0.7} talk bold />
-      <g transform="translate(8.4 0.3) scale(0.85)">
+      <Bust who="henk" x={93} y={128} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={128} scale={0.7} talk bold />
+      <g transform="translate(8 0) scale(0.85)">
         <Bubble x={34} y={6} w={46} h={40} tail="left">
           <QuestionMark x={57} y={26} size={30} color={PAL.sky} />
         </Bubble>

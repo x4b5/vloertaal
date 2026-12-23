@@ -11,7 +11,7 @@ export default {
   'w.beschrijving': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={31} y={129} scale={0.7} talk bold />
-      <g transform="translate(13.92 0.24) scale(0.88)">
+      <g transform="translate(14 0) scale(0.88)">
         <Bubble x={36} y={6} w={76} h={66} tail="left">
           <LostBoy x={58} y={68} s={0.84} />
           {/* Pointers: the cap, the red jacket */}

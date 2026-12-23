@@ -92,7 +92,7 @@ export default {
           </Sheet>
         ) }]} />
       </g>
-      <g transform="translate(0.6 0.3) scale(0.85)">
+      <g transform="translate(1 0) scale(0.85)">
         <Bubble x={6} y={8} w={34} h={28} tail="left">
           <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
         </Bubble>
@@ -132,7 +132,7 @@ export default {
       <HardHat x={46} y={50} s={0.34} />
       <circle cx="96" cy="24" r="12" fill={PAL.yellow} />
       <path d="M96 4V8M96 40V44M76 24H80M112 24H116M82 10L85 13M107 35L110 38M110 10L107 13M85 35L82 38" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round" />
-      <Bust who="amina" x={78.2} y={127.6} scale={0.73} expr="joy" />
+      <Bust who="amina" x={78} y={128} scale={0.73} expr="joy" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
