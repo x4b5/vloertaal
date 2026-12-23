@@ -999,6 +999,61 @@ export const sounds = {
   },
 };
 
+/** The welcome that sounds now: its volume, to let it fade when a voice starts. */
+let welcomeOut: { c: AudioContext; gain: GainNode } | null = null;
+
+/**
+ * The welcome (src/lib/welcome.ts): a warm chord that opens up, C G C E G, each note a round
+ * sine with a little of its octave through a lowpass, over in about 2.5 s. No recording: it costs no
+ * download and no voice credits. A voice that starts takes over: the chord fades at once.
+ */
+export function playWelcome(): void {
+  if (quietAudio || sounding.size > 0) return;
+  const c = audioCtx();
+  if (!c) return;
+  try {
+    // Two calls per connection: the old prefixed Web Audio returns nothing from connect().
+    const gain = c.createGain();
+    const filter = c.createBiquadFilter();
+    filter.type = 'lowpass';
+    filter.frequency.value = 1500;
+    filter.connect(gain);
+    gain.connect(c.destination);
+    const t = c.currentTime + 0.03;
+    const tone = (freq: number, at: number, dur: number, peak: number) => {
+      const osc = c.createOscillator();
+      const g = c.createGain();
+      osc.frequency.value = freq;
+      g.gain.setValueAtTime(0.0001, at);
+      g.gain.exponentialRampToValueAtTime(peak, at + 0.035);
+      g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+      osc.connect(g);
+      g.connect(filter);
+      osc.start(at);
+      osc.stop(at + dur + 0.02);
+    };
+    [130.81, 196, 261.63, 329.63, 392].forEach((freq, i) => {
+      const at = t + i * 0.13;
+      const dur = 2.4 - i * 0.13;
+      tone(freq, at, dur, i === 0 ? 0.08 : 0.065);
+      tone(freq * 2, at, dur * 0.45, 0.018);
+    });
+    const now = { c, gain };
+    welcomeOut = now;
+    window.setTimeout(() => { if (welcomeOut === now) welcomeOut = null; }, 2700);
+  } catch {
+    // No sound: the screen says welcome too.
+  }
+}
+
+/** A voice starts: the welcome makes room (0.15 s). */
+onSpeech((_text, speaking) => {
+  if (!speaking || !welcomeOut) return;
+  const { c, gain } = welcomeOut;
+  welcomeOut = null;
+  gain.gain.setTargetAtTime(0, c.currentTime, 0.05);
+});
+
 /** A major scale from C5, for the game mode's chime that climbs with the run. */
 const PLAY_STEPS = [523.25, 587.33, 659.25, 698.46, 783.99, 880, 987.77, 1046.5];
 

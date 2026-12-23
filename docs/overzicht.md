@@ -10,7 +10,7 @@ Vijf lijsten, in gewone taal:
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
 4. [Alle schermen](#4-alle-schermen): 38 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 53 plekken
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 54 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -217,7 +217,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 52 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 53 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -245,11 +245,12 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | De anonieme telling uitgezet. | blijft staan | `vloertaal:count-off` | `src/lib/count.ts` |
 | Het niveau van de ingevulde code (volledig, proef of sneak preview). | blijft staan | `vloertaal.access` | `src/lib/access.ts` |
 
-### Al gezien of al gevraagd (13)
+### Al gezien of al gevraagd (14)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
 | De dag waarop Bram voor het laatst groette. | blijft staan | `vloertaal:greeted` | `src/lib/greeting.ts` |
+| De dag waarop het welkomstgeluid voor het laatst klonk. | blijft staan | `vloertaal:welkom` | `src/lib/welcome.ts` |
 | Bij welke lessen "Wat vind je van Vloertaal?" al is gevraagd. | blijft staan | `vloertaal:gevoel` | `src/lib/feel.ts` |
 | Hoe vaak het aanbod van de herinnering en het beginscherm is getoond, of dat de leerling het niet meer wil. | blijft staan | `vloertaal.keepOffered` | `src/lib/keepOffered.ts` |
 | De dag waarop de leerling voor het laatst een vraag op de startpagina beantwoordde (hooguit één per dag). | blijft staan | `vloertaal:home-asked` | `src/lib/momentOrder.ts` |

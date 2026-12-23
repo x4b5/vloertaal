@@ -116,13 +116,13 @@ export function introPage(questions: IntroQuestion[]): string {
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
+<link rel="icon" href="/icon.svg?v=5" type="image/svg+xml" />
 <style>${STYLE}</style>
 </head>
 <body>
 <div class="stripe" aria-hidden="true"></div>
 <main>
-<header><img src="/icon.svg?v=4" alt="" width="44" height="44" /><a href="/">vloertaal.</a></header>
+<header><img src="/icon.svg?v=5" alt="" width="44" height="44" /><a href="/">vloertaal.</a></header>
 <section aria-labelledby="start">
 <h1 id="start" tabindex="-1">${esc(TITLE)}</h1>
 <p>Drie korte vragen, één minuut. Daarna zie je waarom Vloertaal er is.</p>

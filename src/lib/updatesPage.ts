@@ -38,7 +38,7 @@ export function updatesPage(updates: Update[], upcoming: string[] = []): string 
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
 <link rel="canonical" href="https://vloertaal.nl/nieuw/" />
-<link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
+<link rel="icon" href="/icon.svg?v=5" type="image/svg+xml" />
 <style>
   :root { color-scheme: light dark; --bg: #e7e3dc; --card: #fffdf8; --ink: #1e2226; --ink2: #4a4f55; --yellow: #ffc414; --line: #d6cfc3; }
   @media (prefers-color-scheme: dark) { :root { --bg: #16191c; --card: #1f2327; --ink: #eceae6; --ink2: #b6b2ab; --line: #343a40; } }
@@ -66,7 +66,7 @@ export function updatesPage(updates: Update[], upcoming: string[] = []): string 
 <body>
 <div class="stripe" aria-hidden="true"></div>
 <main>
-<header><img src="/icon.svg?v=4" alt="" width="48" height="48" /><a href="/">vloertaal.</a></header>
+<header><img src="/icon.svg?v=5" alt="" width="48" height="48" /><a href="/">vloertaal.</a></header>
 <h1>Wat is er nieuw?</h1>
 <p class="sub">Laatst bijgewerkt: <time datetime="${LAST_UPDATE}">${esc(updateDate(LAST_UPDATE))}</time>. Vloertaal is gratis en nog in de testfase.</p>
 ${soon}${days}
