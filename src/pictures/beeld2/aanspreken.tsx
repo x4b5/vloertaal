@@ -8,11 +8,14 @@ export default {
   // has not said anything yet. A memory picture ('hook').
   'w.aanspreken': () => (
     <g>
-      <Bubble x={10} y={10} w={46} h={28} tail="left">
-        <Dots cx={33} cy={24} gap={11} r={4} />
-      </Bubble>
-      <Bust who="bram" x={34} y={126} scale={0.6} expr="pleased" talk bold reach={[{ side: 'r', pose: 'side', x: 58, y: 100, rotate: 70, mirror: true, scale: 0.44, elbow: [48, 112] }]} />
-      <StrangerBust x={92} y={126} scale={0.6} flip />
+      <g transform="translate(1 0) scale(0.85)">
+        <Bubble x={10} y={10} w={46} h={28} tail="left">
+          <Dots cx={33} cy={24} gap={11} r={4} />
+        </Bubble>
+      </g>
+      {/* His hand on the other's near shoulder */}
+      <StrangerBust x={95} y={124} scale={0.68} flip />
+      <Bust who="bram" x={26} y={124} scale={0.68} expr="pleased" talk bold reach={[{ side: 'r', pose: 'side', x: 62, y: 108, rotate: 62, scale: 0.44, elbow: [51, 120] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

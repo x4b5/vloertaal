@@ -1062,14 +1062,13 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
   );
   switch (arms) {
     case 'crossed':
-      // With the sloping shoulders (Bust's BUST_HANG): the forearms from the elbows at the bottom of
-      // the hanging upper arms, the fist round the left upper arm.
+      // With the sloping shoulders: the forearms cross, one hand tucked in, the other flat on the upper arm.
       if (hang) return (
         <g>
-          {fore([24, 130], [90, 118], 15)}
-          <path d="M33 119L96 127L96 133L33 125Z" fill="#000" opacity=".18" />
-          {fore([96, 124], [35, 112], 15)}
-          {hand('grip', [96, 124], [35, 112], 0.74, true)}
+          {fore([23, 129], [80, 116], 15)}
+          <path d="M90 121L50 112" stroke={bare ? skin[1] : cuff} strokeWidth="3" />
+          {fore([97, 129], [44, 117], 15)}
+          {hand('side', [97, 134], [44, 117], 0.62)}
         </g>
       );
       return (
@@ -1109,7 +1108,7 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
         <g>
           {hang ? fore([24, 127], [88, 116], 13) : fore([20, 134], [91, 126], 13)}
           {/* The fingers round the outside of the other upper arm, the thumb in front of it */}
-          <Hand pose="hold" x={hang ? 89 : 92} y={hang ? 116 : 126} rotate={28} scale={0.74} skin={skin} />
+          <Hand pose="hold" x={hang ? 89 : 92} y={hang ? 116 : 126} rotate={28} scale={0.74} skin={skin} mirror />
         </g>
       );
     case 'raised':
@@ -1118,8 +1117,8 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
         <g>
           {fore([hang ? 25 : 16, 136], [hang ? 21 : 23, 104], 13)}
           {fore([hang ? 95 : 104, 136], [hang ? 99 : 97, 104], 13)}
-          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} />
-          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} mirror />
+          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} mirror />
+          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} />
         </g>
       );
   }

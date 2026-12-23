@@ -18,7 +18,7 @@ export default {
         <path d="M36 34Q30 28 36 22Q42 16 36 8" />
         <path d="M52 38Q46 32 52 26Q58 20 52 12" />
       </g>
-      <Bust who="jada" x={90} y={120} scale={0.58} emotion="worried" />
+      <Bust who="jada" x={88} y={124} scale={0.72} emotion="worried" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -118,8 +118,7 @@ function Cat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 export default {
-  // "het huisdier": the pet — the brown dog and the grey cat sit side by side on a soft pet cushion,
-  // a red heart above them.
+  // "het huisdier": the pet — the brown dog and the grey cat sit side by side on a soft pet cushion.
   'w.huisdier': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The cushion: the raised rim and the soft bed */}
@@ -128,8 +127,6 @@ export default {
       <ellipse cx="60" cy="96" rx="40" ry="6" fill={PAL.purpleLight} />
       <SitDog x={40} y={98} s={0.58} />
       <Cat x={86} y={98} s={0.66} />
-      {/* The heart */}
-      <path d="M60 30C55 25 47 22 47 15.6C47 11.6 50 9 53.4 9C56.4 9 58.6 10.8 60 13C61.4 10.8 63.6 9 66.6 9C70 9 73 11.6 73 15.6C73 22 65 25 60 30Z" fill={PAL.red} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

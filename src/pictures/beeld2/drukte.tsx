@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Ground, Motion, PAL } from '../kit';
+import { Box, Ground, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A wooden pallet seen from the front, the top-left corner of its deck at (x, y). */
@@ -27,7 +27,7 @@ function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 
 export default {
   // "de drukte": the busy time (a lot of work) — a pallet piled high with boxes, more boxes waiting
-  // beside it, and Jada in front of it, worried and sweating: so much work at once.
+  // beside it, and Jada in front of it, worried, a drop of sweat by her: so much work at once.
   // (Kin of "druk", Amina between two piles of boxes: here the pile is the subject.)
   'w.drukte': () => (
     <g>
@@ -40,9 +40,10 @@ export default {
       <Box x={14} y={32} w={26} h={20} depth={7} />
       <Box x={40} y={32} w={22} h={20} depth={7} label />
       <Box x={22} y={12} w={26} h={20} depth={7} />
-      <Bust who="jada" x={86} y={126} scale={0.58} emotion="worried" bold />
-      <Sweat x={106} y={52} s={0.9} />
-      <Motion x={86} y={50} dir={-90} spread={110} n={3} len={8} gap={22} width={3.2} />
+      <g transform="translate(-20 -23) scale(1.2)">
+        <Bust who="jada" x={86} y={126} scale={0.58} emotion="worried" bold />
+        <Sweat x={106} y={52} s={0.9} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

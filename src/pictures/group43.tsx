@@ -147,7 +147,7 @@ export default {
       {/* The hand flat over the mouth, its back to us, the fingers across it (the kit's open hand,
           5 December 2026), his arm from the shoulder, the elbow down (6 December 2026); the green
           cheeks under it */}
-      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'open', x: 77.9, y: 85.7, rotate: -74, scale: 0.77, elbow: [92, 124], under: (
+      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'side', x: 79, y: 90, rotate: -58, scale: 0.77, elbow: [92, 124], under: (
         <OnBust x={54} y={128} scale={0.92}>
           <ellipse cx="50.4" cy="69.6" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
           <ellipse cx="73.4" cy="68" rx="3" ry="4.4" fill={PAL.leaf} opacity=".75" />
@@ -161,7 +161,7 @@ export default {
   'w.benauwd': () => (
     <g>
       {/* Her hand flat on her chest, her arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold reach={[{ side: 'r', pose: 'open', x: 68.9, y: 110.4, rotate: -80, scale: 0.59, elbow: [84, 125] }]} />
+      <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold reach={[{ side: 'r', pose: 'side', x: 73, y: 113, rotate: -66, scale: 0.59, elbow: [84, 125] }]} />
       {/* Breath: three short puffs going out from the mouth */}
       <g fill="none" stroke={PAL.blueLight} strokeWidth="4.6" strokeLinecap="round">
         <path d="M82 79L91 73M84 89H94M82 99L91 105" />
@@ -173,11 +173,13 @@ export default {
   // "de koorts": the fever — a big thermometer, the red column high; next to it a small flushed Henk.
   'w.koorts': () => (
     <g>
-      <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
-      <OnBust x={84} y={114} scale={0.56}>
-        <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
-        <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
-      </OnBust>
+      <g transform="translate(-26 -27) scale(1.3)">
+        <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
+        <OnBust x={84} y={114} scale={0.56}>
+          <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
+          <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
+        </OnBust>
+      </g>
       <path d="M104 26Q109 34 109 38A5 5 0 0 1 99 38Q99 34 104 26Z" fill={PAL.ice} />
       {/* The thermometer */}
       <path d="M22 22A12 12 0 0 1 46 22V76A17 17 0 1 1 22 76Z" fill={PAL.mist} />

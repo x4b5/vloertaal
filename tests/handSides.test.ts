@@ -1,0 +1,32 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { describe, expect, it } from 'vitest';
+
+/**
+ * A left hand on a left arm, a right hand on a right arm (the owner, 23 December 2026: "dit lijkt de
+ * linkerhand maar moet rechterhand zijn"). An unmirrored `Hand` is a left hand; a person is seen from the
+ * front, so the arm on the right of the picture (`side: 'r'`) is the left one. `side` and `pinch` are left
+ * out: with the palm turned they can be either way round. See docs/tekenstijl.md, "Left or right hand".
+ */
+const ROOT = join(process.cwd(), 'src/pictures');
+const files = readdirSync(ROOT, { recursive: true, encoding: 'utf8' }).filter((f) => f.endsWith('.tsx'));
+
+describe('hands on arms', () => {
+  it('every reach has the hand of its own arm', () => {
+    const wrong: string[] = [];
+    let seen = 0;
+    for (const file of files) {
+      const source = readFileSync(join(ROOT, file), 'utf8');
+      for (const m of source.matchAll(/\{ side: '([lr])'([^{}]*)/g)) {
+        const pose = /pose: '(\w+)'/.exec(m[2])?.[1] ?? 'open';
+        if (pose === 'side' || pose === 'pinch' || m[2].includes('ownHand')) continue;
+        seen++;
+        if (m[2].includes('mirror: true') !== (m[1] === 'l')) {
+          wrong.push(`${file}:${source.slice(0, m.index).split('\n').length} (${pose})`);
+        }
+      }
+    }
+    expect(seen).toBeGreaterThan(50);
+    expect(wrong).toEqual([]);
+  });
+});

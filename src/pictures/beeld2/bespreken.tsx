@@ -27,10 +27,12 @@ export default {
   // (not "het gesprek", the table with two mugs; not "het misverstand", two bubbles that differ).
   'w.bespreken': () => (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold talk />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} bold talk />
-      <SharedBubble x={18} y={4} w={84} h={36} lx={38} rx={82} ty={52} />
-      <Box x={46} y={12} w={24} h={19} depth={8} />
+      <Bust who="henk" x={93} y={128} scale={0.7} flip bold talk />
+      <Bust who="bram" x={27} y={128} scale={0.7} bold talk />
+      <g transform="translate(9 0) scale(0.85)">
+        <SharedBubble x={18} y={4} w={84} h={36} lx={38} rx={82} ty={52} />
+        <Box x={46} y={12} w={24} h={19} depth={8} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

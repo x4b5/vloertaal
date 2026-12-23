@@ -20,7 +20,7 @@ export default {
       {/* Henk, pointing at the board */}
       {/* His arm from the shoulder up to the kit's pointing hand (pose "press", 6 December 2026): the
           fingertip on the chalk lines */}
-      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold reach={[{ side: 'l', pose: 'press', x: 47, y: 80, scale: 0.6, elbow: [40, 100] }]} />
+      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold reach={[{ side: 'l', mirror: true, pose: 'press', x: 47, y: 80, scale: 0.6, elbow: [40, 100] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

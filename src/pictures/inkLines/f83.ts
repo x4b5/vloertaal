@@ -10,7 +10,7 @@ export default {
   'w.deurbel': 'zw&s*q*s~X@r-q:ts1r7suqur3s5suquq(suqur(tupuq9szsuqus(y5s;otTrpqnlHqBsGqDs~WnrpqqprhsOqOsRqOsRqPsQqXsp',
   'w.filter': '~Yd8~Xvs~Xzrvtsvutsur9s.q!quntEss~Xvq#ovksqzk3vustp>LtmqqnwPrltovplgsklq~WXrrvk4rtvtuuu!s4ruftTqpprTqguouqkiqprhopqnopqosYq~WTsowo<s?rqTtLtotq',
   'w.gasleiding': '~X+uwt!s)qvqvs~Xwsuput*q!tvttur[r1tvquq;r7tvpuq;s6twquq~XvovmtKrpypsZrppql~WqsotmpXqPrmtoq~WormpnmsDrjontnr~WmpompqhsfzprQontns~Wmsown,s+q',
-  'w.harnas': '~Yhtzrwuuttxqxrzpzoyyrtusvyuuuw4v%q7uutxnvqxntmqnlmtxttvqvlvr2u9r$uuzvtwsvpupscropotkrpqqpsdnbm7ywsvqxptfqnpntlqpmvduUwdreoropqntmmomjlUrlskl1m+q5t5qur5twvrrmvnvquusxozlwjrkpooojrZobretgxaze1irnun6kvmysrnjeshuiup',
+  'w.harnas': '~Yhtzrwuuttxqxrzpzoyyrtusvyuuuw4v%p8txrxoxnunqqwlvrtr0u9r$uuzvtwsvpupscropotkrpqqpsdnbm7ywsvqxptfqnpntkpqnvctYxbrdoropqntmoqnnolqlpnoasil1m+q5t5qur5twvrrmvnvquusxozlwjrkpooojrZobretgxaze1irnun6kvmysrnjeshuiup',
   'w.kruipruimte': '~Yopwrtsrvx0x)ovlrr%tuq3mthrhroqporhsosZonsmpoqntnqntnqjwhrn ~X34uty28+#,rugvszttrw9s:qsmtpqisptq[t;p3rtsr2tvrunxr)q*t*q.qtotRsEq~V-sOqNsnpqosTqOsRqJnjsntpsh/p@s(q~Wq~Wjqpsp',
   'w.meubels': '~X%=#sussuryqtptq/s-p-t~X(pwlsqxpthqqprmbpaslrqyispqrkopqoqOsQqOr~WVpqqorksouq ~Y0~YK~X:rvutur8zttttuq,t!pwmvmrq2mskprdfqqylss!psjrpqrprY~Wnrp!qsjrqpqXprqyhrqglroponqatKtl0orcsotowq',
   'w.omvormer': '~Xz4[s-q~Xus[q!swtsvr=s1suquq.r6tupuq?s0tupuq@puotSsNqgsptosnroojrptosmqqofrlrquosnqoojsptmsmoBqPsmopnsZqYqosnsPqaqosnsNrcposos~Wotnvp',

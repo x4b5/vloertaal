@@ -35,16 +35,15 @@ export default {
     </g>
   ),
 
-  // "praten": two co-workers face each other and talk — dots in both speech bubbles
+  // "praten": two co-workers face each other and talk — dots in the bubble
+  // of the one who talks, her hand open
   'w.praten': () => (
     <g>
-      <Bust who="amina" x={32.7} y={118} scale={0.5} expr="pleased" />
-      <Bust who="henk" x={87.2} y={118} scale={0.5} expr="neutral" flip />
-      <Bubble x={10} y={12} w={46} h={28} tail="left">
-        <Dots cx={33} cy={26} gap={10} r={3.6} color={PAL.skyShade} />
-      </Bubble>
-      <Bubble x={64} y={24} w={46} h={28} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
-        <Dots cx={87} cy={38} gap={10} r={3.6} color={PAL.yellowShade} />
+      <Bust who="henk" x={92} y={128} scale={0.74} expr="pleased" tilt={5} flip />
+      <Bust who="amina" x={31} y={128} scale={0.74} expr="pleased" talk
+        reach={[{ side: 'r', x: 59, y: 112, rotate: 62, scale: 0.52, elbow: [46, 126] }]} />
+      <Bubble x={36} y={4} w={48} h={27} tail="left">
+        <Dots cx={60} cy={17.5} gap={11} r={3.9} color={PAL.skyShade} />
       </Bubble>
     </g>
   ),
@@ -115,14 +114,18 @@ export default {
   // "het oneens zijn": to disagree — one says yes (tick), the other says no (cross)
   'w.oneens': () => (
     <g>
-      <Bust who="bram" x={32.7} y={118} scale={0.5} expr="neutral" />
-      <Bust who="jada" x={87.2} y={118} scale={0.5} expr="disappointed" flip />
-      <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
-        <Tick x={31} y={30} r={11} />
-      </Bubble>
-      <Bubble x={68} y={14} w={42} h={34} tail="right" fill="#ffe3e3" depth={PAL.redLight}>
-        <Cross x={89} y={30} r={11} />
-      </Bubble>
+      <Bust who="bram" x={23} y={126} scale={0.68} expr="neutral" />
+      <Bust who="jada" x={97} y={126} scale={0.68} expr="disappointed" flip />
+      <g transform="translate(3 0) scale(0.85)">
+        <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
+          <Tick x={31} y={30} r={11} />
+        </Bubble>
+      </g>
+      <g transform="translate(15 0) scale(0.85)">
+        <Bubble x={68} y={14} w={42} h={34} tail="right" fill="#ffe3e3" depth={PAL.redLight}>
+          <Cross x={89} y={30} r={11} />
+        </Bubble>
+      </g>
     </g>
   ),
 

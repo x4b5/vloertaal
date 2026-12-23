@@ -8,7 +8,7 @@ export default {
   // not the hand over the mouth of "misselijk": only a bit unwell. A memory picture ('hook').
   'w.nietlekker': () => (
     <g>
-      <Bust who="henk" x={52} y={124} scale={0.86} emotion="sick" tilt={-4} bold reach={[{ side: 'r', pose: 'open', x: 78, y: 113, rotate: -86, scale: 0.62, elbow: [96, 128] }]} />
+      <Bust who="henk" x={52} y={124} scale={0.86} emotion="sick" tilt={-4} bold reach={[{ side: 'r', pose: 'side', x: 83, y: 114, rotate: -72, scale: 0.62, elbow: [96, 128] }]} />
       <path d="M90 34Q95 28 100 34T110 34M92 46Q96 41 100 46T108 46" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),

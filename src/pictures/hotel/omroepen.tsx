@@ -16,16 +16,20 @@ export default {
       <rect x="70" y="24" width="7" height="10" rx="1.4" fill={PAL.steelDark} />
       <path d="M96 18.6V39.4" stroke={PAL.steel} strokeWidth="2" />
       <path d="M102 21Q106 29 102 37M107 16Q114 29 107 42" fill="none" stroke={PAL.sky} strokeWidth="3" />
-      {/* Jada at the microphone */}
-      <Bust who="jada" x={42} y={122} scale={0.6} talk />
-      <path d="M80 120V104Q80 94 70 90L62 87" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
-      <rect x="72" y="114" width="16" height="6" rx="1.4" fill={PAL.slate} />
-      <path d="M56.6 84.4L64 87.6" stroke={PAL.slateDark} strokeWidth="5.6" />
-      <circle cx="56" cy="84" r="3.4" fill={PAL.steel} />
-      {/* What it is about: the lost boy */}
-      <Bubble x={8} y={6} w={40} h={38} tail="right">
-        <LostBoy x={28} y={42} s={0.5} sad />
-      </Bubble>
+      <g transform="translate(-7 -21) scale(1.18)">
+        {/* Jada at the microphone */}
+        <Bust who="jada" x={42} y={122} scale={0.6} talk />
+        <path d="M80 120V104Q80 94 70 90L62 87" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
+        <rect x="72" y="114" width="16" height="6" rx="1.4" fill={PAL.slate} />
+        <path d="M56.6 84.4L64 87.6" stroke={PAL.slateDark} strokeWidth="5.6" />
+        <circle cx="56" cy="84" r="3.4" fill={PAL.steel} />
+      </g>
+      <g transform="translate(1 0) scale(0.85)">
+        {/* What it is about: the lost boy */}
+        <Bubble x={8} y={6} w={40} h={38} tail="right">
+          <LostBoy x={28} y={42} s={0.5} sad />
+        </Bubble>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

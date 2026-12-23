@@ -104,14 +104,16 @@ export default {
           <path d={`M${hx} 19V27Q${hx} 31 ${hx + 4} 30`} fill="none" stroke={PAL.steel} strokeWidth="3" />
         </g>
       ))}
-      {/* The two teachers */}
-      <Bust who="henk" x={36} y={100} scale={0.52} expr="thinking" bold />
-      <Bust who="jada" x={84} y={100} scale={0.52} expr="pleased" flip bold />
-      {/* The table with the open books */}
-      <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
-      <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
-      {book(36, 94, PAL.red)}
-      {book(84, 94, PAL.blue)}
+      <g transform="translate(-11 -19) scale(1.18)">
+        {/* The two teachers */}
+        <Bust who="henk" x={36} y={100} scale={0.52} expr="thinking" bold />
+        <Bust who="jada" x={84} y={100} scale={0.52} expr="pleased" flip bold />
+        {/* The table with the open books */}
+        <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
+        <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
+        {book(36, 94, PAL.red)}
+        {book(84, 94, PAL.blue)}
+      </g>
     </g>
   ),
 

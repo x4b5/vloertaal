@@ -43,7 +43,7 @@ export default {
         scale={0.76}
         bold
         emotion="worried"
-        reach={[{ side: 'l', pose: 'side', x: at(34), y: 134 - 83 * K, rotate: 80, scale: 0.8 * K, elbow: [at(22), 134 - 30 * K] }]}
+        reach={[{ side: 'l', pose: 'side', x: at(34), y: 134 - 83 * K, rotate: 72, mirror: true, scale: 0.8 * K, elbow: [at(22), 134 - 30 * K] }]}
       />
       <List mid="empty" />
       <ExclaimMark x={24} y={30} size={24} color={PAL.red} />

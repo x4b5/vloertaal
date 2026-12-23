@@ -53,9 +53,13 @@ export default {
   // marked: her first day. A memory picture ('hook').
   'w.inwerken': () => (
     <g>
-      <FirstDayCalendar x={77} y={12} />
-      <Bust who="jada" x={90} y={124} scale={0.56} bold expr="thinking" flip />
-      <Bust who="bram" x={31} y={122} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 58, y: 88, rotate: 8, scale: 0.42, elbow: [60, 118], keep: true, hold: <Scanner x={47} y={46} s={0.92} /> }]} />
+      <g transform="translate(3 -6)">
+        <FirstDayCalendar x={77} y={12} />
+      </g>
+      <g transform="translate(-12 -22) scale(1.2)">
+        <Bust who="jada" x={90} y={124} scale={0.56} bold expr="thinking" flip />
+        <Bust who="bram" x={31} y={122} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 58, y: 88, rotate: 8, scale: 0.42, elbow: [60, 118], keep: true, hold: <Scanner x={47} y={46} s={0.92} /> }]} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

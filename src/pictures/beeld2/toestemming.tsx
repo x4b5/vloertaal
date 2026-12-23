@@ -25,16 +25,20 @@ export default {
   // A memory picture ('hook').
   'w.toestemming': () => (
     <g>
-      <Bust who="amina" x={86} y={124} scale={0.54} flip bold expr="pleased" talk />
-      <Bust who="bram" x={34} y={124} scale={0.54} bold talk />
-      <Bubble x={2} y={2} w={68} h={46} tail="left">
-        <Camera cx={28} cy={26} w={34} />
-        <QuestionMark x={58} y={24} size={24} color={PAL.sky} />
-      </Bubble>
-      <Shine d="M8 12Q10 7 16 6" width={2.6} opacity={0.8} />
-      <Bubble x={76} y={10} w={40} h={34} tail="right">
-        <Tick x={96} y={27} r={12} />
-      </Bubble>
+      <Bust who="amina" x={94} y={128} scale={0.7} flip bold expr="pleased" talk />
+      <Bust who="bram" x={26} y={128} scale={0.7} bold talk />
+      <g transform="translate(3 0) scale(0.82)">
+        <Bubble x={2} y={2} w={68} h={46} tail="left">
+          <Camera cx={28} cy={26} w={34} />
+          <QuestionMark x={58} y={24} size={24} color={PAL.sky} />
+        </Bubble>
+        <Shine d="M8 12Q10 7 16 6" width={2.6} opacity={0.8} />
+      </g>
+      <g transform="translate(16 0) scale(0.85)">
+        <Bubble x={76} y={10} w={40} h={34} tail="right">
+          <Tick x={96} y={27} r={12} />
+        </Bubble>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -175,7 +175,7 @@ export default {
       <path d={limb([69, 100], [73, 91], 7.4, 6)} fill={PAL.clayShade} />
       <path d="M76 85.4H90" stroke={PAL.yellow} strokeWidth="3.4" />
       <circle cx="75" cy="85.4" r="5" fill="none" stroke={PAL.yellow} strokeWidth="3.4" />
-      <path d={limb([73, 91], [75.4, 86.4], 5.6, 4.6)} fill={SKIN.henk[0]} />
+      <Hand pose="grip" x={74} y={93} rotate={8} scale={0.3} skin={SKIN.henk} />
     </g>
   ),
 

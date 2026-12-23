@@ -144,6 +144,12 @@ Light comes from the **top left**.
 
 ## People, hands and faces
 
+- **People large, one thing per picture** (23 December 2026, the owner chose this for every picture with
+  small people): two people talking are at a scale of about 0.7 (heads from y 50, the shoulders cut off by the
+  sides of the card), one person about 0.8, people behind a table about 0.62. Above them comes **one** thing:
+  a bubble, a sign or an object, in y 4–45. No loose sparkles, no second symbol that says the same, and
+  nothing in front of a face.
+
 - People are **the cast**: `<Bust who="bram|amina|henk|jada" expr=… />` gives their real heads (`Kop`) on their own shoulders and clothes. Don't draw new faces. Pick the person who fits (Henk = supervisor/boss, Amina = greenhouse, Jada = order picking, Bram = warehouse/building).
 - Hands come from `<Hand pose="open|point|thumb|fist|hold|side|press|pinch|grip" />`, with an optional sleeve in a cast colour. A hand is the main way to show a gesture. See "Handen" below.
 - Feelings come from the cast expressions (`neutral`, `thinking`, `pleased`, `disappointed`, `joy`), with `squint` for laughing. Don't use emoji-style yellow smiley heads.
@@ -182,6 +188,21 @@ hand of your own.
 - **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
   23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
   `WritingHand` the place of the pen's point; it brings its own pen.
+- **Left or right hand** (23 December 2026, the owner, on a thumb up: "dit lijkt de linkerhand maar moet
+  rechterhand zijn"): an unmirrored `Hand` is a **left** hand, `mirror` makes a right one. We see people from
+  the front, so a `reach` with `side: 'r'` (the person's left arm) stays unmirrored and `side: 'l'` gets
+  `mirror`: the thumb of a raised hand is on the side of the head. `tests/handSides.test.ts` checks this for
+  `open`, `hold`, `point`, `press`, `fist` and `grip`; `side` and `pinch` can turn either way with the palm.
+  `ThumbUp` with the fingers in sight is a left hand too; an arm that crosses the own chest shows the back
+  of the hand (`back`), and so does a thumb down.
+- **An arm grows out of the shoulder and stays whole** (23 December 2026, the owner: "laat iemand kritisch
+  kijken naar alle armen"). Use `reach` on a `Bust`; no loose `Hand` or `limb` beside a bust whose own arm
+  still hangs, because that makes a third arm. The elbow is beside or below the body, not on the chest, and
+  the hand bends at most about 45 degrees against the forearm. A hand on one's own body or face is `side`
+  (its back to us), not `open`. An arm round someone goes behind their back: draw the holder first, then the
+  other, then `Fingers` on the far shoulder; two people shake hands with `ShakeHands` (`samen.tsx`).
+- **A heart only for love** (23 December 2026, the owner): a couple, parents and children, a wedding. Not for
+  friendship, colleagues, care or thanks. A heart that is meant literally (the organ, a like) may stay.
 - **A tool in use shows what it works on**, away from the person's own body: the hammer comes down on a
   nail ("werk"), never over his own shoulder.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face

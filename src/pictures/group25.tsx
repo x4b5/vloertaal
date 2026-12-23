@@ -844,12 +844,11 @@ export default {
   // "de afzender": the sender — Bram sends an envelope off (the e-mail comes from him)
   'w.afzender': () => (
     <g>
-      <Bust who="bram" x={37.8} y={118} scale={0.6} expr="pleased" />
+      <Bust who="bram" x={38} y={125} scale={0.78} expr="pleased" />
       <CurveArrow from={[56, 64]} to={[70, 40]} bend={-6} color={PAL.sky} width={5} head={9} />
       <g transform="rotate(-12 86 32)">
         <Envelope x={64} y={14} w={44} h={32} />
       </g>
-      <Motion x={70} y={52} dir={150} spread={40} n={2} len={7} gap={2} color={PAL.line} width={2.8} />
     </g>
   ),
 

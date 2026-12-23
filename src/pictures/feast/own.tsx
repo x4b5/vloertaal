@@ -108,41 +108,37 @@ export default {
   ),
 
   // "het suikerfeest": the Sugar Feast (Eid al-Fitr) — Amina and Jada smile behind a festive table
-  // with a dish of dates and sugared biscuits and a wrapped gift; a small crescent hangs above them.
+  // with a dish of dates and sugared biscuits; a small crescent hangs above them.
   'w.suikerfeest': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The decoration: a crescent and a star on threads */}
-      <path d="M60 4V17M75 4V13" stroke={PAL.line} strokeWidth="1.4" />
+      {/* The decoration: a crescent on a thread */}
+      <path d="M60 4V17" stroke={PAL.line} strokeWidth="1.4" />
       <Moon x={58} y={25} r={8.5} />
-      <Sparkle x={75} y={18} r={5} color={PAL.yellowLight} />
-      <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
-      <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
-      {/* The table */}
-      <rect x="6" y="90" width="108" height="16" rx="2" fill={PAL.redLight} />
-      <rect x="6" y="100" width="108" height="6" rx="1.5" fill={PAL.red} opacity=".55" />
-      {/* The dish on a low foot */}
-      <path d="M44 96H62L60 91H46Z" fill={PAL.paperShade} />
-      <ellipse cx="53" cy="89" rx="24" ry="5" fill={PAL.paperShade} />
-      <ellipse cx="53" cy="88" rx="24" ry="4.4" fill={PAL.white} />
-      {/* Sugared biscuits (round, domed) and dates (brown ovals) */}
-      {[[38, 84], [66, 84], [52, 76]].map(([x, y]) => (
-        <g key={`b${x}`}>
-          <path d={`M${x - 8} ${y + 3}Q${x - 8} ${y - 6} ${x} ${y - 6}Q${x + 8} ${y - 6} ${x + 8} ${y + 3}Z`} fill={PAL.cardLight} />
-          <path d={`M${x + 2} ${y + 3}Q${x + 8} ${y + 3} ${x + 8} ${y + 3}Q${x + 8} ${y - 4} ${x + 3} ${y - 5.5}Q${x + 5} ${y - 1} ${x + 2} ${y + 3}Z`} fill={PAL.card} />
-          <path d={`M${x - 4.5} ${y - 2}Q${x - 2} ${y - 4.5} ${x + 1} ${y - 4.5}`} stroke={PAL.white} strokeWidth="2" fill="none" opacity=".9" />
-        </g>
-      ))}
-      {[[46, 86, -20], [59, 86, 15], [43, 78, 25], [62, 78, -25]].map(([x, y, a]) => (
-        <g key={`d${x}${y}`} transform={`rotate(${a} ${x} ${y})`}>
-          <ellipse cx={x} cy={y} rx="6.2" ry="3.6" fill={PAL.brown} />
-          <path d={`M${x - 3.5} ${y - 1.4}Q${x} ${y - 2.8} ${x + 3} ${y - 1.6}`} stroke={PAL.clayShade} strokeWidth="1.3" fill="none" />
-        </g>
-      ))}
-      {/* The gift */}
-      <rect x="88" y="78" width="22" height="16" rx="1.5" fill={PAL.purple} />
-      <rect x="101" y="78" width="9" height="16" rx="1.5" fill={PAL.purpleShade} />
-      <path d="M99 78V94M88 85H110" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="butt" />
-      <path d="M99 78Q91 70 93 69Q98 70 99 78Q102 69 106 70Q107 73 99 78Z" fill={PAL.yellow} />
+      <g transform="translate(-11 -19) scale(1.18)">
+        <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
+        <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
+        {/* The table */}
+        <rect x="6" y="90" width="108" height="16" rx="2" fill={PAL.redLight} />
+        <rect x="6" y="100" width="108" height="6" rx="1.5" fill={PAL.red} opacity=".55" />
+        {/* The dish on a low foot */}
+        <path d="M44 96H62L60 91H46Z" fill={PAL.paperShade} />
+        <ellipse cx="53" cy="89" rx="24" ry="5" fill={PAL.paperShade} />
+        <ellipse cx="53" cy="88" rx="24" ry="4.4" fill={PAL.white} />
+        {/* Sugared biscuits (round, domed) and dates (brown ovals) */}
+        {[[38, 84], [66, 84], [52, 76]].map(([x, y]) => (
+          <g key={`b${x}`}>
+            <path d={`M${x - 8} ${y + 3}Q${x - 8} ${y - 6} ${x} ${y - 6}Q${x + 8} ${y - 6} ${x + 8} ${y + 3}Z`} fill={PAL.cardLight} />
+            <path d={`M${x + 2} ${y + 3}Q${x + 8} ${y + 3} ${x + 8} ${y + 3}Q${x + 8} ${y - 4} ${x + 3} ${y - 5.5}Q${x + 5} ${y - 1} ${x + 2} ${y + 3}Z`} fill={PAL.card} />
+            <path d={`M${x - 4.5} ${y - 2}Q${x - 2} ${y - 4.5} ${x + 1} ${y - 4.5}`} stroke={PAL.white} strokeWidth="2" fill="none" opacity=".9" />
+          </g>
+        ))}
+        {[[46, 86, -20], [59, 86, 15], [43, 78, 25], [62, 78, -25]].map(([x, y, a]) => (
+          <g key={`d${x}${y}`} transform={`rotate(${a} ${x} ${y})`}>
+            <ellipse cx={x} cy={y} rx="6.2" ry="3.6" fill={PAL.brown} />
+            <path d={`M${x - 3.5} ${y - 1.4}Q${x} ${y - 2.8} ${x + 3} ${y - 1.6}`} stroke={PAL.clayShade} strokeWidth="1.3" fill="none" />
+          </g>
+        ))}
+      </g>
     </g>
   ),
 

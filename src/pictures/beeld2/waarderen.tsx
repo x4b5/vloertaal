@@ -53,7 +53,7 @@ export default {
         scale={0.6}
         expr="thinking"
         flip
-        reach={[{ side: 'l', pose: 'hold', x: 70, y: 92, scale: 0.5, elbow: [82, 112],
+        reach={[{ side: 'l', mirror: true, pose: 'hold', x: 70, y: 92, scale: 0.5, elbow: [82, 112],
           hold: <Magnifier cx={46} cy={56} r={15} />, keep: true }]}
       />
     </g>

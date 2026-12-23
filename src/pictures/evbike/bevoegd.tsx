@@ -26,7 +26,7 @@ export default {
             ),
           },
           {
-            side: 'l', pose: 'hold', x: 24, y: 92, rotate: -6, scale: 0.6, elbow: [12, 116],
+            side: 'l', pose: 'hold', x: 24, y: 92, rotate: -6, scale: 0.6, mirror: true, elbow: [12, 116],
             hold: <Glove x={25} y={70} s={0.44} rotate={-6} kind="rubber" />,
           },
         ]}

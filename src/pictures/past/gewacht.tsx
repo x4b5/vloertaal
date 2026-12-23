@@ -26,8 +26,8 @@ export default {
         <path d="M50 98H64V104H48V100Q48 98 50 98Z" fill={PAL.slate} />
         <Bust who="amina" x={45} y={74} scale={0.54} expr="neutral" />
         {/* Her forearms on her knees, the hands resting on them */}
-        <path d={limb([19, 68], [33, 75], 8, 7)} fill={sleeve} />
-        <path d={limb([71, 68], [57, 75], 8, 7)} fill={sleeve} />
+        <path d={limb([24, 67], [33, 75], 8, 7)} fill={sleeve} />
+        <path d={limb([66, 67], [57, 75], 8, 7)} fill={sleeve} />
         <path d={limb([30, 73.6], [33, 75], 7.4, 7)} fill={cuff} />
         <path d={limb([60, 73.6], [57, 75], 7.4, 7)} fill={cuff} />
         <path d={limb([34, 75.4], [40, 77], 7, 5.6)} fill={skin} />

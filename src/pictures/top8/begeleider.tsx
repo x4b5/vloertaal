@@ -1,6 +1,7 @@
+import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { PAL } from '../kit';
+import { SKIN, PAL } from '../kit';
 
 /** A round badge with a five-pointed star, centred on (x, y), radius r: "the one who guides you". */
 function StarBadge({ x, y, r }: { x: number; y: number; r: number }) {
@@ -28,10 +29,11 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The light ring behind Henk: he is the one */}
       <circle cx="74" cy="72" r="40" fill={PAL.yellowLight} opacity={0.4} />
+      {/* Henk, his arm round Bram: behind his back, his fingers on the far shoulder */}
+      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 26, y: 112, scale: 0.4, mirror: true, elbow: [42, 114] }]} />
       {/* Bram, the new one, smaller */}
       <Bust who="bram" x={30} y={124} scale={0.5} expr="pleased" bold />
-      {/* Henk, his flat hand on Bram's shoulder, his arm from his own shoulder */}
-      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 57, y: 106, rotate: -76, scale: 0.46, mirror: true, elbow: [62, 124] }]} />
+      <Fingers x={15.5} y={111} turn={-24} s={0.7} skin={SKIN.henk} />
       <StarBadge x={88} y={106} r={7} />
     </g>
   ),

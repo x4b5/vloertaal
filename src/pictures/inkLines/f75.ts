@@ -12,7 +12,7 @@ export default {
   'w.klantenkaart': '[=xrzvywvwswsypznx~X&e$m:myryuwwuzt+y?w?pznwjuisctLyFxGyaskonomioOlSlHrmukknnmmirmsjxi0k ?~Xsmtnvpxrxuwuuwuxrvqwntlrlploolo',
   'w.kluis': '~Yi&@t,q*rsus]q~X@s,qtS6qrpqq2qtnsfrnqpnqkDrDsYqrypvnsfqnpporllrmoporntKqSrRqLsVtmrp%a_s',
   'w.koelvak': '~Yd8~Xvs{qxtuusws~Xuq~X;s;q!pwpult~WhrLq~Wos~WmqmnpnqVsJq~WDsTrctltpxp$q@t',
-  'w.overval': '~Y:~YC5s2wxxw3szq0twrwozntn1lyr0sy9w2srXtowrrpunurtstptqvtsvurssr4q1str1kzp9s2rupsWr~WlqKtKp~WXsRrqpretdunvmxo8ntprimiohqTsgxgym2m2r0wvvw1u2r00r0utuqwwrtvsuuqutr+rusr,isllhlVsWpnrktjwkym',
+  'w.overval': '~Y:~YC5s2wxxw3szq0twrwozntn1lyrxs0!xqnsnuqwssbspuqvssotpvssvvqtsstrvusssr1o7n0qyq5s2rupsWr~WlqLtJp~WYsQrqpretdunvmxo8ntprimiohqTsgxgym2m0r1vwww1u2r08tuvrtustvvqtssts9vovstuqwsr/ksllhlVsWpnrktjwkym',
   'w.personeelsaankoop': '~ZY~Xu0tzwxzu0rypxnxlwsun)vsstr#u=r)qtesFrrtpts8ptKsJpAtRqqprmtfppuVujwlyn.iudrmqqlintnppnsnlnmgsnpmtnqktornumtm1e3kurxpusvqzt0vxvyzvzu2rvsvqxsvnynso9oyi4u1!xtVrTsptq0rsculwl3n6srpmmojqmsiukvmzm ~Y]~YSntnuqtr43ryrtYoq',
   'w.rolluik': '~Yi&[t~X(quti+t*q,r~Xxs;p#ms~WasBpJtIpOsmpqnqLsPq~WCrjtoiWup_q~Xut',
   'w.schapkaartje': '~Yw8>swusur2r@s!yrsWpIsdsnwp5q#swtsvq#t*q<qssur7q,t)qvluFpr2pxptltUsDpGtPqmpoopmrmqmOroqomqXsSqQsbtp1qqNsUrbsnwp,qyrwusvs#q;s6xqsZqMsXsnwp7s/pvtuwq%r~Xtzrq~WQtm',

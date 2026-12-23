@@ -1,3 +1,4 @@
+import { Fingers } from './samen';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Vest } from './gear';
@@ -189,9 +190,10 @@ export default {
   // is improper for many learners (a man's hand on a woman's chest) and was no real gesture either.
   'w.buddy': () => (
     <g>
-      <Bust who="jada" x={36} y={120} scale={0.62} expr="pleased" />
-      {/* Her flat hand on Jada's shoulder, palm down, her arm from her own shoulder */}
-      <Bust who="amina" x={86} y={120} scale={0.62} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 66, y: 99, rotate: -72, scale: 0.5, mirror: true, elbow: [74, 116] }]} />
+      {/* Her arm round Jada: behind her back, the fingers on the far shoulder */}
+      <Bust who="amina" x={84} y={122} scale={0.72} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 24, y: 106, scale: 0.4, mirror: true, elbow: [44, 107] }]} />
+      <Bust who="jada" x={33} y={122} scale={0.66} expr="pleased" />
+      <Fingers x={12.6} y={102} turn={-24} skin={SKIN.amina} />
     </g>
   ),
 
@@ -219,7 +221,7 @@ export default {
   'w.taak': () => (
     <g>
       {/* The clipboard and its one job, his hand round its corner, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip reach={[{ side: 'l', pose: 'hold', x: 70, y: 105, rotate: -2, scale: 0.5, elbow: [62, 127], hold: <>
+      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'hold', x: 70, y: 105, rotate: -2, scale: 0.5, elbow: [62, 127], hold: <>
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
         <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
@@ -295,7 +297,7 @@ export default {
       <Factory x={8} y={46} w={30} color={PAL.blue} shade={PAL.blueShade} />
       <Factory x={82} y={46} w={30} color={PAL.green} shade={PAL.greenShade} />
       <CurveArrow from={[30, 22]} to={[90, 22]} bend={12} color={PAL.orange} width={6} head={11} />
-      <Bust who="bram" x={60} y={116} scale={0.6} expr="pleased" bold />
+      <Bust who="bram" x={60} y={122} scale={0.78} expr="pleased" bold />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -177,7 +177,7 @@ export default {
           <Sun cx={midX(i)} cy={38.5} r={3.4} />
         </g>
       ))}
-      <Bust who="bram" x={86} y={128} scale={0.58} expr="joy" squint />
+      <Bust who="bram" x={30} y={127} scale={0.72} expr="joy" squint />
     </g>
   ),
 

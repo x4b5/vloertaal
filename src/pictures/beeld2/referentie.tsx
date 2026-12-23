@@ -10,7 +10,7 @@ export default {
   'w.referentie': () => (
     <g>
       <g transform="translate(30 21.8) scale(0.8)">
-        <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, mirror: true, elbow: [94, 121], hold: (
+        <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], hold: (
           <g transform="rotate(4 76 60)">
             <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
             <rect x="70.6" y="42" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />

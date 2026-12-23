@@ -85,19 +85,23 @@ export default {
   // people read as "a conversation" (see "het gesprek", w.gesprek), not as the team.
   'w.werkoverleg': () => (
     <g>
-      <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
-      <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
-      <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
-      <Table x={4} y={90} w={112} />
-      {[[16, 30], [50, 70], [86, 104]].map(([a, b]) => (
-        <g key={a}>
-          <path d={`M${a} 93H${b}L${b + 2} 89.4H${a + 2}Z`} fill={PAL.paper} />
-          <path d={`M${a + 4} 91.2H${b - 5}`} stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
-        </g>
-      ))}
-      <Bubble x={66} y={6} w={40} h={24} tail="left">
-        <Dots cx={86} cy={18} gap={9} r={3} />
-      </Bubble>
+      <g transform="translate(-7 -12) scale(1.12)">
+        <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
+        <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
+        <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
+        <Table x={4} y={90} w={112} />
+        {[[16, 30], [50, 70], [86, 104]].map(([a, b]) => (
+          <g key={a}>
+            <path d={`M${a} 93H${b}L${b + 2} 89.4H${a + 2}Z`} fill={PAL.paper} />
+            <path d={`M${a + 4} 91.2H${b - 5}`} stroke={PAL.line} strokeWidth="1.3" strokeLinecap="round" />
+          </g>
+        ))}
+      </g>
+      <g transform="translate(10 0) scale(0.9)">
+        <Bubble x={66} y={6} w={40} h={24} tail="left">
+          <Dots cx={86} cy={18} gap={9} r={3} />
+        </Bubble>
+      </g>
     </g>
   ),
 

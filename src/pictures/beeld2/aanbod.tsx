@@ -23,7 +23,7 @@ export default {
   // of "de baan" (the sheet with the hard hat), and Jada, smiling, reaches out to take it. A memory
   // picture ('hook'): "de baan" is Jada with the card in a bubble; here it is handed over.
   'w.aanbod': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
+    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13 -25) scale(1.22)">
       <Bust who="jada" x={28} y={106} scale={0.54} emotion="proud" bold reach={[
         { side: 'r', pose: 'pinch', x: 50, y: 80, rotate: 30, scale: 0.4, elbow: [44, 100] },
       ]} />

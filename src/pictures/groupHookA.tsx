@@ -127,7 +127,7 @@ export default {
   'w.vriendelijk': () => (
     <g>
       <Bust who="bram" x={26} y={128} scale={0.74} expr="pleased" />
-      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 68, y: 100, rotate: -90, scale: 0.54, elbow: [86, 122], mirror: true, hold: <Mug x={62} y={103} s={0.95} /> }]} />
+      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 68, y: 107, rotate: -16, scale: 0.54, elbow: [64, 126], mirror: true, hold: <Mug x={62} y={100} s={0.95} /> }]} />
     </g>
   ),
 

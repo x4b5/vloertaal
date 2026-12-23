@@ -31,7 +31,7 @@ export default {
         {coin(66, 102)}
       </Move>
       {/* Jada, who pays: her fingers just letting go of the coin */}
-      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 47, y: 98, rotate: 84, scale: 0.42, elbow: [43, 119] }]} />
+      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 47, y: 98, rotate: 72, scale: 0.42, elbow: [37, 111] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

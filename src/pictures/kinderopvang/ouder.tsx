@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round">
       {/* The toddler on her arm (body, then head); her arm from the shoulder under the child and her
           flat hand on its back, seen from the side (pose "side", 6 December 2026) */}
-      <Bust who="jada" x={47.9} y={120} scale={0.8} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 92, y: 110, rotate: -78, scale: 0.6, elbow: [103, 112], under: (
+      <Bust who="jada" x={47.9} y={120} scale={0.8} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 97, y: 108, rotate: -66, scale: 0.6, elbow: [106, 123], under: (
         <ChildBust x={82} y={112} scale={0.62} age="toddler" skin={SKIN.bram} hair="bob" tone="light" lash shirt={[PAL.red, PAL.redShade]} expr="joy" />
       ) }]} />
       {/* The child's arm round her neck */}

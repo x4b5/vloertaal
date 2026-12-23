@@ -2,16 +2,12 @@ import type { JSX } from 'react';
 import { Bubble, Dots, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
-/** A heart, centred near (x, y), `s` times 1 (as on the tabard of "de vrijwilliger"). */
-const heart = (x: number, y: number, s: number) =>
-  `M${x} ${y - 4 * s}C${x} ${y - 12 * s} ${x - 14 * s} ${y - 12 * s} ${x - 14 * s} ${y - 2 * s}C${x - 14 * s} ${y + 6 * s} ${x} ${y + 12 * s} ${x} ${y + 14 * s}C${x} ${y + 12 * s} ${x + 14 * s} ${y + 6 * s} ${x + 14 * s} ${y - 2 * s}C${x + 14 * s} ${y - 12 * s} ${x} ${y - 12 * s} ${x} ${y - 4 * s}Z`;
-
-/** The lime tabard of "de vrijwilliger" with its red heart, in the bust's own box. */
+/** The lime tabard of "de vrijwilliger" with its white band, in the bust's own box. */
 const TABARD = (
   <g>
     <path d="M31 134L32 108Q34 97 46 94L54 94L60 112L66 94L74 94Q86 97 88 108L89 134Z" fill={PAL.lime} />
     <path d="M76 95Q86 98 88 108L89 134L78 134Z" fill={PAL.leaf} opacity=".7" />
-    <path d={heart(60, 121, 0.62)} fill={PAL.red} />
+    <path d="M33 119H89V126H33Z" fill={PAL.white} />
   </g>
 );
 

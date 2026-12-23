@@ -1,9 +1,10 @@
+import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
-import { Bubble, Dots, Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble, Dots, Ground, PAL, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
-import { Desk, Heart, Sheet } from './parts';
+import { Desk, Sheet } from './parts';
 
 export default {
   // "de ruzie": the argument — two people with angry faces, over them two jagged red clouds that clash.
@@ -12,8 +13,8 @@ export default {
       <path d="M10 14L20 18L28 9L34 18L46 11L46 22L56 26L47 32L50 42L38 38L32 48L26 39L13 43L17 32L7 26L17 23Z" fill={PAL.red} />
       <path d="M110 14L100 18L92 9L86 18L74 11L74 22L64 26L73 32L70 42L82 38L88 48L94 39L107 43L103 32L113 26L103 23Z" fill={PAL.orange} />
       <path d="M25 29H39M81 29H95" stroke={PAL.white} strokeWidth="5" />
-      <Bust who="bram" x={30} y={116} scale={0.58} emotion="angry" talk bold tilt={5} />
-      <Bust who="jada" x={90} y={116} scale={0.58} emotion="angry" flip talk bold tilt={-5} />
+      <Bust who="bram" x={22} y={124} scale={0.72} emotion="angry" talk bold tilt={5} />
+      <Bust who="jada" x={98} y={124} scale={0.72} emotion="angry" flip talk bold tilt={-5} />
     </g>
   ),
 
@@ -38,7 +39,6 @@ export default {
   'w.maatschappelijkwerker': () => (
     <g strokeLinecap="round">
       <Bubble x={12} y={10} w={46} h={28} tail="left"><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
-      <Heart x={88} y={13} w={18} color={PAL.ok} />
       <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
       <Bust who="henk" x={88} y={102} scale={0.58} expr="pleased" flip bold />
       <Desk y={92} color={PAL.card} shade={PAL.cardShade} />
@@ -51,7 +51,6 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M16 50V106H104V50L60 18Z" fill={PAL.yellowShine} />
       <path d="M8 52L60 13L112 52" fill="none" stroke={PAL.ok} strokeWidth="9" />
-      <Heart x={60} y={28} w={14} />
       <Bust who="amina" x={42} y={106} scale={0.48} expr="pleased" bold />
       <ChildBust x={66} y={106} scale={0.4} skin={SKIN.amina} hair="bob" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="pleased" bold />
       <path d="M80 72V106M80 98H102" stroke={PAL.woodShade} strokeWidth="4" /><rect x="82" y="86" width="21" height="11" rx="2" fill={PAL.sky} /><rect x="82" y="80" width="11" height="8" rx="2.4" fill={PAL.white} />
@@ -82,13 +81,13 @@ export default {
     </g>
   ),
 
-  // "steunen": to support (memory picture) — a hand on the shoulder of someone who has a hard time, a heart over them.
+  // "steunen": to support (memory picture) — a hand on the shoulder of someone who has a hard time.
   'w.steunen': () => (
     <g>
-      <Bust who="jada" x={86} y={114} scale={0.64} expr="pleased" flip bold />
-      <Bust who="bram" x={42} y={116} scale={0.72} emotion="sad" bold tilt={6} />
-      <Hand pose="side" x={80} y={93} rotate={-80} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={16} mirror />
-      <Heart x={66} y={12} w={20} />
+      {/* Her arm round him: behind his back, the fingers on the far shoulder */}
+      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, scale: 0.4, mirror: true, elbow: [50, 100] }]} />
+      <Bust who="bram" x={39} y={116} scale={0.72} emotion="sad" bold tilt={6} />
+      <Fingers x={16.6} y={94.6} turn={-24} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
