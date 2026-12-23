@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Започни с полуотворена уста и кръгли устни. После направи устните малки, до „uu“. Устните остават кръгли.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Започни с полуотворена уста и широки устни. После почти затвори уста, до „ie“.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Започни с отворена уста. После направи устните малки и кръгли, до „oe“.', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "Внимавай с „{k}“: устните остават кръгли до края.", // nieuw, nalezen
+    'k.tip.eu': "Внимавай с „{k}“: устните кръгли, езикът напред.", // nieuw, nalezen
+    'k.tip.uu': "Внимавай с „{k}“: устните като за целувка, езикът напред.", // nieuw, nalezen
+    'k.tip.ij': "Внимавай с „{k}“: устните широки, като при усмивка.", // nieuw, nalezen
+    'k.tip.g': "Внимавай с „{k}“: отзад в устата, с въздух.", // nieuw, nalezen
   },
 };
 export default t;

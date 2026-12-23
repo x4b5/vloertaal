@@ -28,6 +28,7 @@ import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon }
 import { PointingHand } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
+import { klankTip, klankTipDue, type WordKlank } from '../lib/wordKlank';
 import { WordPicture } from '../pictures';
 import { hasPicture, introPicture } from '../lib/wordPicture';
 import { PlayName, SpeakButton } from './SpeakButton';
@@ -277,6 +278,8 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
   // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
   const [play, setPlay] = useState(0);
+  // A hard Dutch sound in the word (ui in "huis"): marked, with one short tip (src/lib/wordKlank.ts).
+  const [klank] = useState(() => (demo || dutchUi(lang) ? undefined : klankTipDue(word.nl)));
   // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
   const [nlShown, setNlShown] = useState(false);
   // "Tijd per woord" on the card itself (the owner, 20 December 2026: the time is set where it is
@@ -341,12 +344,14 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
         )}
         {/* The Dutch word, under its meaning, once the meaning has been seen; its place kept until then. */}
         <div className={`intro-nl ${wordSize(word.nl)} ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}>
-          <span lang="nl">{breakable(word.nl)}</span>
+          <span lang="nl">{klank ? <KlankWord nl={word.nl} klank={klank} /> : breakable(word.nl)}</span>
           {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
           <span className="intro-sounds" onClickCapture={() => setPlay((n) => n + 1)}>
             <SpeakButton text={word.nl} help={lang} />
           </span>
         </div>
+        {/* Comes with the word, its place kept until then, and stays for the learner's turn and the echo. */}
+        {klank && <p className={`intro-klank ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}><Bi text={klankTip(klank, lang)} /></p>}
       </div>
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
           once the Dutch word is there (before, its place is kept). */}
@@ -370,6 +375,16 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
           without a recording). It stays on a tip's "Zeg het zo": a whole sentence. */}
     </div>
   );
+}
+
+/** The word with the letters of its hard sound marked, broken at its seams as without the mark. */
+function KlankWord({ nl, klank }: { nl: string; klank: WordKlank }) {
+  const shown = breakable(nl);
+  // Where the letters are in the shown text: past the soft hyphens before them.
+  let at = 0;
+  for (let n = 0; n < klank.at || shown[at] === '\u00ad'; at++) if (shown[at] !== '\u00ad') n++;
+  const end = at + klank.letters.length;
+  return <>{shown.slice(0, at)}<b className="intro-klank-mark">{shown.slice(at, end)}</b>{shown.slice(end)}</>;
 }
 
 /**

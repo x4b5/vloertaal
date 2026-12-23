@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Începe cu gura pe jumătate deschisă și buzele rotunde. Apoi fă buzele mici, până la „uu”. Buzele rămân rotunde.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Începe cu gura pe jumătate deschisă și buzele întinse. Apoi închide gura aproape de tot, până la „ie”.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Începe cu gura deschisă. Apoi fă buzele mici și rotunde, până la „oe”.', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "Atenție la „{k}”: buzele rămân rotunde până la sfârșit.", // nieuw, nalezen
+    'k.tip.eu': "Atenție la „{k}”: buzele rotunde, limba în față.", // nieuw, nalezen
+    'k.tip.uu': "Atenție la „{k}”: buzele ca pentru un sărut, limba în față.", // nieuw, nalezen
+    'k.tip.ij': "Atenție la „{k}”: buzele întinse, ca la un zâmbet.", // nieuw, nalezen
+    'k.tip.g': "Atenție la „{k}”: în spatele gurii, cu aer.", // nieuw, nalezen
   },
 };
 export default t;
