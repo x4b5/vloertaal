@@ -915,20 +915,31 @@ if (speechAvailable()) {
 
 let ctx: AudioContext | undefined;
 
-/** A short note with a soft attack and decay (no click at either end). */
-function note(c: AudioContext, freq: number, at: number, dur: number, peak: number, type: OscillatorType = 'sine'): void {
-  const osc = c.createOscillator();
-  const gain = c.createGain();
-  osc.type = type;
-  osc.frequency.value = freq;
-  gain.gain.setValueAtTime(0.0001, at);
-  gain.gain.exponentialRampToValueAtTime(peak, at + Math.min(0.012, dur / 3));
-  gain.gain.exponentialRampToValueAtTime(0.0001, at + dur);
-  // Two calls: the old prefixed Web Audio of iOS (before 14.5) returns nothing from connect().
-  osc.connect(gain);
-  gain.connect(c.destination);
-  osc.start(at);
-  osc.stop(at + dur + 0.02);
+/**
+ * A short, round note, struck like a wooden bar: a sine that fades from its first moment, with a
+ * little of its octave that is gone sooner (also what a small phone speaker gives of a low note).
+ * The welcome chord has the same colour (playWelcome).
+ */
+function note(c: AudioContext, freq: number, at: number, dur: number, peak: number): void {
+  for (const [f, len, top] of [[freq, dur, peak], [freq * 2, dur * 0.45, peak * 0.25]]) {
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.frequency.value = f;
+    gain.gain.setValueAtTime(0.0001, at);
+    gain.gain.exponentialRampToValueAtTime(top, at + Math.min(0.012, len / 3));
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + len);
+    // Two calls: the old prefixed Web Audio of iOS (before 14.5) returns nothing from connect().
+    osc.connect(gain);
+    gain.connect(c.destination);
+    osc.start(at);
+    osc.stop(at + len + 0.02);
+  }
+}
+
+/** Notes one after the other, from now: frequency, start (s), length (s), peak. Silent in "Without sound". */
+function play(notes: number[][]): void {
+  const c = quietAudio ? undefined : audioCtx();
+  if (c) for (const [freq, at, dur, peak] of notes) note(c, freq, c.currentTime + at, dur, peak);
 }
 
 function audioCtx(): AudioContext | undefined {
@@ -944,62 +955,20 @@ function audioCtx(): AudioContext | undefined {
 }
 
 /**
- * Effect sounds; all silent in "Without sound".
- *  - tap: a tiny 1800 Hz click when an option is picked.
- *  - correct: two soft notes, 660 then 880 Hz, 80 ms apart, always the same (a run is shown by
- *    the run label, not by a rising pitch).
- *  - wrong: a low sine sliding 196 → 165 Hz through a lowpass, so it sounds like "hmm", not a buzzer.
+ * Effect sounds; all silent in "Without sound". All in C major, like the welcome, and none above
+ * 1050 Hz: higher notes get sharp on a phone, and these are heard dozens of times a lesson.
+ *  - tap: a tiny soft knock when an option is picked.
+ *  - correct: two notes going up, C5 then G5, always the same (a run is shown by the run label,
+ *    not by a rising pitch).
+ *  - wrong: two quiet low notes going down, E4 then C4: "not quite", no buzzer, and softer than
+ *    correct. Over before the right answer is said (450 ms, LessonPlayer).
+ *  - done: the lesson is done, G4 then C5, no fanfare.
  */
 export const sounds = {
-  tap: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (c) note(c, 1800, c.currentTime, 0.03, 0.04, 'triangle');
-  },
-  correct: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
-    note(c, 660, t, 0.14, 0.09);
-    note(c, 880, t + 0.08, 0.18, 0.08);
-  },
-  wrong: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    try {
-      const t = c.currentTime;
-      const osc = c.createOscillator();
-      const filter = c.createBiquadFilter();
-      const gain = c.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(196, t);
-      osc.frequency.exponentialRampToValueAtTime(165, t + 0.26);
-      filter.type = 'lowpass';
-      filter.frequency.value = 900;
-      gain.gain.setValueAtTime(0.0001, t);
-      gain.gain.exponentialRampToValueAtTime(0.08, t + 0.03);
-      gain.gain.setValueAtTime(0.08, t + 0.16);
-      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.26);
-      osc.connect(filter);
-      filter.connect(gain);
-      gain.connect(c.destination);
-      osc.start(t);
-      osc.stop(t + 0.28);
-    } catch {
-      // Ignore: the visual feedback says it all.
-    }
-  },
-  /** Lesson done: a short, soft two-note confirmation (G4 then C5), no fanfare. */
-  done: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
-    note(c, 392, t, 0.18, 0.09);
-    note(c, 523, t + 0.12, 0.26, 0.08);
-  },
+  tap: () => play([[523.25, 0, 0.05, 0.04]]),
+  correct: () => play([[523.25, 0, 0.2, 0.08], [783.99, 0.08, 0.3, 0.07]]),
+  wrong: () => play([[329.63, 0, 0.2, 0.06], [261.63, 0.12, 0.3, 0.06]]),
+  done: () => play([[392, 0, 0.3, 0.09], [523.25, 0.12, 0.5, 0.08]]),
 };
 
 /**
@@ -1079,56 +1048,25 @@ onSpeech((_text, speaking) => {
   gain.gain.setTargetAtTime(0, c.currentTime, 0.05);
 });
 
-/** A major scale from C5, for the game mode's chime that climbs with the run. */
-const PLAY_STEPS = [523.25, 587.33, 659.25, 698.46, 783.99, 880, 987.77, 1046.5];
+/** C major without its half steps, G4 to C6, for the game mode's chime that climbs with the run. */
+const PLAY_STEPS = [392, 440, 523.25, 587.33, 659.25, 783.99, 880, 1046.5];
 
 /**
- * The game mode's sounds ("Spelmodus", src/lib/play.ts): brighter than `sounds`, still short and
- * soft (no sound over 0.7 s, peaks below the voice). "Without sound" stops them, as every effect.
+ * The game mode's sounds ("Spelmodus", src/lib/play.ts): livelier than `sounds`, in the same soft
+ * notes, below the voice. "Without sound" stops them, as every effect.
  */
 export const playSounds = {
   /** A right answer: two notes, one step higher with every answer in the run (from the run's start). */
   correct: (run: number) => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
     const i = Math.min(PLAY_STEPS.length - 2, Math.max(0, run - 1));
-    note(c, PLAY_STEPS[i], t, 0.12, 0.08, 'triangle');
-    note(c, PLAY_STEPS[i + 1] * 1.5, t + 0.07, 0.2, 0.07, 'triangle');
+    play([[PLAY_STEPS[i], 0, 0.18, 0.08], [PLAY_STEPS[i + 1], 0.07, 0.28, 0.07]]);
   },
-  /** 3, 5 or 8 in a row: a short rising fanfare (three notes, the last held). */
-  combo: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime + 0.18;
-    note(c, 659.25, t, 0.12, 0.07, 'triangle');
-    note(c, 783.99, t + 0.1, 0.12, 0.07, 'triangle');
-    note(c, 1046.5, t + 0.2, 0.36, 0.08, 'triangle');
-  },
-  /** A new level or the day's goal: a bigger fanfare, after the lesson's own (G C E G, the last one long). */
-  levelUp: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime + 0.95;
-    note(c, 783.99, t, 0.12, 0.07, 'triangle');
-    note(c, 1046.5, t + 0.11, 0.12, 0.07, 'triangle');
-    note(c, 1318.5, t + 0.22, 0.12, 0.07, 'triangle');
-    note(c, 1568, t + 0.33, 0.55, 0.08, 'triangle');
-  },
+  /** 3, 5 or 8 in a row: a short rising fanfare (E G C, the last held). */
+  combo: () => play([[659.25, 0.18, 0.16, 0.06], [783.99, 0.28, 0.16, 0.06], [1046.5, 0.38, 0.4, 0.06]]),
+  /** A new level or the day's goal: after the lesson's own fanfare, G C E up to a held G with the C below. */
+  levelUp: () => play([[392, 0.95, 0.2, 0.07], [523.25, 1.06, 0.2, 0.07], [659.25, 1.17, 0.2, 0.07], [783.99, 1.28, 0.7, 0.07], [523.25, 1.28, 0.7, 0.05]]),
   /** The lesson is done: a little fanfare (C E G C, the last one long). */
-  done: () => {
-    if (quietAudio) return;
-    const c = audioCtx();
-    if (!c) return;
-    const t = c.currentTime;
-    note(c, 523.25, t, 0.14, 0.08, 'triangle');
-    note(c, 659.25, t + 0.12, 0.14, 0.08, 'triangle');
-    note(c, 783.99, t + 0.24, 0.14, 0.08, 'triangle');
-    note(c, 1046.5, t + 0.36, 0.5, 0.09, 'triangle');
-  },
+  done: () => play([[523.25, 0, 0.2, 0.08], [659.25, 0.12, 0.2, 0.08], [783.99, 0.24, 0.2, 0.08], [1046.5, 0.36, 0.6, 0.07]]),
 };
 
 /** The three-letter codes Firefox on Android gives its voices ("pol-POL-f000"), per help language. */
