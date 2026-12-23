@@ -65,7 +65,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // "de kritiek": the criticism — Henk says the work is not good: in his bubble a crooked box with a
   // red cross; Bram, who did it, hears it (a little let down).
   'w.kritiek': () => (
-    <Pair bram={{ expr: 'disappointed' }} henk={{ talk: true }}>
+    <Pair bram={{ expr: 'disappointed' }} henk={{ talk: true, emotion: 'worried' }}>
       <Bubble x={48} y={6} w={64} h={42} tail="right" fill="#fdeceb" depth={PAL.redLight}>
         <CrookedBox cx={68} cy={30} />
         <Cross x={97} y={24} r={10} />

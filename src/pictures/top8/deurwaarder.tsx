@@ -4,7 +4,7 @@ import { Ground, PAL } from '../kit';
 
 export default {
   // "de deurwaarder": the bailiff (an official who collects a debt, often after a judge has decided) — a
-  // man in a long dark coat (no face: a stranger, not one of the cast) stands calmly at a front door,
+  // man in a long dark coat (a stranger, not one of the cast) stands calmly at a front door,
   // a briefcase in one hand and in the other an official paper with a red seal, held out to the door.
   'w.deurwaarder': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -17,7 +17,7 @@ export default {
       <rect x="20" y="58" width="18" height="4" rx="2" fill={PAL.slateDark} />
       <circle cx="42" cy="68" r="3" fill={PAL.yellow} />
       <rect x="6" y="102" width="52" height="5" rx="2" fill={PAL.steel} />
-      {/* The bailiff (style B: the stranger, standing, no face), facing the door: the official
+      {/* The bailiff (style B: the stranger, standing), facing the door: the official
           paper held out in one hand, the briefcase in the other */}
       <Figure who="stranger" x={84} y={104} s={0.82} step={0.15} left near={[[15, -64], [22, -66]]} far={[[-13.4, -59], [-14.4, -46]]}>
         <path d="M-12.6 -44V-47Q-12.6 -49.6 -15 -49.6H-18.4Q-20.8 -49.6 -20.8 -47V-44" fill="none" stroke={PAL.brown} strokeWidth="1.8" />

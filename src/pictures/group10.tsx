@@ -1,3 +1,4 @@
+import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
@@ -544,7 +545,7 @@ export default {
     </g>
   ),
 
-  // "afpakken": to take away — two people: a man in a dark suit (the faceless stranger) has taken
+  // "afpakken": to take away — two people: a man in a dark jumper (the stranger) has taken
   // Amina's passport out of her hand and holds it up, away from her; her empty hand still reaches for
   // it, and one red arrow says where it went. On the intro card (docs/tekenstijl.md "Beweging", the
   // last round) the passport goes from her hand away to his, at an even pace, once and slowly.
@@ -552,10 +553,10 @@ export default {
     <g>
       {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
       <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
-      <StrangerBust x={94} y={124} scale={0.54} />
+      <StrangerBust x={94} y={124} scale={0.54} emotion="angry" trui={JAS} />
       <Move kind="from" dx={-30} dy={20} once>
         <Passport cx={80} cy={62} s={0.46} rot={8} />
-        <Hand pose="pinch" x={80} y={98} rotate={-12} scale={0.6} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={20} />
+        <Hand pose="pinch" x={80} y={98} rotate={-12} scale={0.6} skin={SKIN.henk} sleeve={JAS} arm={20} />
       </Move>
       <Move kind="show">
         <Motion x={60} y={62} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />
