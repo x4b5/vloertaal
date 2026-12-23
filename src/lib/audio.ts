@@ -516,6 +516,9 @@ export function sayingNow(text: string): SayingNow | undefined {
   return saying.get(text);
 }
 
+/** The line that started last and still sounds (the cast's mouths follow it: src/lib/mouthBeats.ts). */
+export const lastSaying = (): [string, SayingNow] | undefined => [...saying].pop();
+
 /** The lines that started and did not end yet: a stop ends them (a talking mouth, a speaker button). */
 const sounding = new Map<string, boolean>();
 function emitSpeech(text: string, speaking: boolean, slow: boolean, speed = 1, loading = false): void {
