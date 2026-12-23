@@ -14,7 +14,7 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
 // came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
 // "we" from a short line (RECORD_CUT).
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 13, we: 10 };
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 15, we: 10 };
 /**
  * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
  * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
@@ -26,6 +26,10 @@ const TILE_TAKE: Record<string, number> = { wc: 8, de: 13, we: 10 };
 // 2026); a "t" starts with a moment of silence, and the cut is made at the first silence after the
 // word. "de" is then stretched to 0.43 s of sound (the owner chose that length of three; take 13:
 // a fixed factor gave each recording another length).
+// Take 15 (the owner, 23 December 2026: "de" is still not right): that stretch made the hum before the
+// d as long as the vowel, and the "t" cut the vowel off. "de" now comes from a line the voice already
+// has ("de boor"), with only its vowel made longer: scripts/voices/tile-de.py. What is recorded here
+// is a first version for a new voice: run that script after it.
 const RECORD_CUT: Record<string, { line: string; length?: number }> = {
   de: { line: 'De tas.', length: 0.43 },
   we: { line: 'We gaan.' },
