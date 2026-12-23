@@ -334,17 +334,15 @@ export default {
     </g>
   ),
 
-  // "zwanger": pregnant — Amina side on (her whole figure), her big round belly under the long
+  // "zwanger": pregnant — Amina side on (her whole figure), her belly under the long
   // fleece, a hand on top and one under it
   'w.zwanger': () => (
     <g>
       <Ground cx={58} cy={106} rx={30} ry={4} />
-      <Figure who="amina" x={56} y={106} s={1.06} step={0.12} expr="pleased" near={[[14.5, -61], [17.5, -55.5]]} far={[[-7, -58], [12, -46]]}>
-        {/* The big round belly under the long fleece, well to the front */}
-        <path d="M8 -70Q26 -66 27 -52Q27.6 -40 12 -37L-6 -37L-8 -47Z" fill={PAL.green} />
-        <path d="M18 -66Q27 -61 27 -52Q27.6 -40 12 -37H6Q20 -42 20 -52Q20 -60 14 -67Z" fill={PAL.greenShade} />
-        <path d="M-8 -45.6Q2 -36 12 -37" fill="none" stroke={PAL.greenShade} strokeWidth="1.3" />
-        <path d="M11 -64Q19 -61 21 -55" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".4" />
+      <Figure who="amina" x={56} y={106} s={1.06} step={0.12} expr="pleased" near={[[11, -64], [15.4, -55]]} far={[[8, -62], [7, -53]]}>
+        {/* The belly: out of the chest in one flowing line, fullest low down, and back in at the hem */}
+        <path d="M5 -68C10.4 -66.4 14 -63.6 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 0 -42.4L0 -60Z" fill={PAL.green} />
+        <path d="M12.2 -64.6C14 -63.2 15.6 -61.4 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 2 -41.7C11 -43.4 16.6 -46.4 17 -51C17.2 -56 14.4 -60.4 12.2 -64.6Z" fill={PAL.greenShade} opacity=".8" />
       </Figure>
     </g>
   ),

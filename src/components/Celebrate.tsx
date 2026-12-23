@@ -183,7 +183,7 @@ function Arm({ o, pose, side, cls, seg }: { o: Outfit; pose: ActionPose; side: '
       <g className="fig-hand" style={origin(W)}>
         <g transform={`translate(${r1(W[0])} ${r1(W[1])}) rotate(${spec.e}) scale(1 ${spec.flip ? -1 : 1})`}>
           {/* The word pictures' hand: along the forearm, thumb up for a thumb up whatever the arm does */}
-          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * HAND_SIZE[spec.hand])} skin={[o.skin, o.shade]} mirror />
+          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * HAND_SIZE[spec.hand])} skin={[o.skin, o.shade]} mirror={spec.hand !== 'thumb'} />
         </g>
       </g>
     </g>

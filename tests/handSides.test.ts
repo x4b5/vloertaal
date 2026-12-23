@@ -29,4 +29,15 @@ describe('hands on arms', () => {
     expect(seen).toBeGreaterThan(50);
     expect(wrong).toEqual([]);
   });
+
+  // The rigged cast (the owner, 23 December 2026, on Bram's pointing finger: "moet de wijsvinger niet aan
+  // de andere kant"): a hand held up shows its palm, so the thumb and the index finger are at the head's side.
+  it('the rigged cast holds up the hand of its own arm', () => {
+    const source = readFileSync('src/components/Characters.tsx', 'utf8');
+    const arms = [...source.matchAll(/\b[lr]: \{ a: -?\d+, e: (-?\d+), w: (-?\d+), hand: '(\w+)'([^}]*)\}/g)];
+    const up = arms.filter(([, e, w, hand]) => hand !== 'thumb' && hand !== 'grip' && (Math.sin((+e * Math.PI) / 180) < -0.5 || Math.sin((+w * Math.PI) / 180) < -0.3));
+    expect(up.length).toBeGreaterThan(10);
+    for (const [arm] of up) expect(arm).toContain('m: true');
+    expect(source).toContain("mirror={kind !== 'thumb'}");
+  });
 });

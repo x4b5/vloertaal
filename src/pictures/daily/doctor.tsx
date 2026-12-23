@@ -187,8 +187,9 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1.06} step={0.1} expr="joy" near={[[8, -56], [21, -52]]}>
-        <path d="M5 -68C18 -69 25 -61 24 -53C23 -44 14 -41 5 -43Z" fill={PAL.green} /><path d="M10 -44C17 -44 23 -47 24 -53C22 -49 14 -47 6 -48Z" fill={PAL.greenShade} />
+      <Figure who="amina" x={56} y={108} s={1.06} step={0.1} expr="joy" near={[[11, -62], [17.4, -52]]}>
+        <path d="M5 -68C10.4 -66.4 14 -63.6 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 0 -42.4L0 -60Z" fill={PAL.green} />
+        <path d="M12.2 -64.6C14 -63.2 15.6 -61.4 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 2 -41.7C11 -43.4 16.6 -46.4 17 -51C17.2 -56 14.4 -60.4 12.2 -64.6Z" fill={PAL.greenShade} opacity=".8" />
       </Figure>
     </g>
   ),
