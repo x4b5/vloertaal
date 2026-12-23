@@ -139,6 +139,8 @@ aangetoond. Daarom steunen ze de gewoonte, en nooit ten koste van rust of eerlij
 - Alleen eigen SVG-tekeningen, in één stijl: plat, zonder lijnen eromheen, licht van linksboven.
   Zie `docs/tekenstijl.md`.
 - Mensen zijn altijd de vaste personages: Bram, Amina, Henk en Jada.
+- **Open handen betekenen "nu jij"** (pose `yourTurn`): alleen waar de leerling zelf iets hardop zegt, en
+  zo lang als zijn beurt duurt (het tempo van "Meer tijd" telt mee). Nooit een wijzende vinger.
 - Een tekening moet te herkennen zijn op 48 px.
 
 ## 11. Bescheiden en eerlijk

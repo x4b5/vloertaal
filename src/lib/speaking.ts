@@ -14,6 +14,20 @@ import { createRng } from './random';
 
 const KEY = KEYS.speaking;
 
+/** From this many words on, a line said from memory starts with a help: its first words. */
+export const LONG_LINE_WORDS = 9;
+const START_WORDS = 3;
+
+/**
+ * The first words of a long line to say from memory ("Pak de brede …"), or undefined for a short
+ * one (Xavier, 23 December 2026: almost 3 in 10 of these lines have 9 words or more, seen one
+ * screen earlier; that is much to keep in mind).
+ */
+export function lineStart(nl: string): string | undefined {
+  const words = nl.trim().split(/\s+/);
+  return words.length >= LONG_LINE_WORDS ? `${words.slice(0, START_WORDS).join(' ').replace(/[.,!?]+$/, '')} …` : undefined;
+}
+
 /** The Settings switch "Speaking practice": on unless the learner turned it off (this device). */
 /** The switch while storage is blocked (private mode): it holds for this visit. */
 let memory: boolean | null = null;

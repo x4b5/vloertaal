@@ -479,6 +479,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Con una palabra nueva: ¿cuánto tiempo para mirar, escuchar y decirla tú?', // nieuw, nalezen
     wordTimeLots: 'Mucho tiempo', // nieuw, nalezen
     wordTimeMore: 'Más tiempo', // nieuw, nalezen
+    fromEarlier: 'De una lección anterior', // nieuw, nalezen
     wordTimeLess: 'Menos tiempo', // nieuw, nalezen
     wordTimeLittle: 'Poco tiempo', // nieuw, nalezen
     wordTimeSee: 'Aparece la palabra', // nieuw, nalezen
