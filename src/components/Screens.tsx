@@ -243,7 +243,9 @@ function CrewSign() {
   const [first] = useState(!cameIn);
   useEffect(() => { cameIn = true; }, []);
   return (
-    <div className={`crew-sign ${first ? 'crew-sign-in' : ''}`}>
+    // An empty onClick: an iPhone reports a tap on a drawing only when something there listens, and
+    // the welcome (src/lib/welcome.ts) waits for the first tap.
+    <div className={`crew-sign ${first ? 'crew-sign-in' : ''}`} onClick={() => {}}>
       <Crew />
       <h1 className="crew-board"><Wordmark /></h1>
     </div>

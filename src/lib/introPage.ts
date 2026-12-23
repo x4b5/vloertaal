@@ -112,7 +112,7 @@ export function introPage(questions: IntroQuestion[]): string {
 <meta property="og:title" content="${esc(TITLE)}" />
 <meta property="og:description" content="Drie korte vragen, één minuut. Daarna zie je waarom Vloertaal er is." />
 <meta property="og:url" content="https://vloertaal.nl/intro/" />
-<meta property="og:image" content="https://vloertaal.nl/og-image.png" />
+<meta property="og:image" content="https://vloertaal.nl/og-image.png?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />

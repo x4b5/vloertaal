@@ -999,6 +999,27 @@ export const sounds = {
   },
 };
 
+/**
+ * A context that may sound before anyone touched the page (an installed app on Android or a
+ * computer, a site the browser knows well), else undefined. A context of its own, closed again: one
+ * made before a tap would stay silent on an iPhone, and the effect sounds with it.
+ */
+export async function soundBeforeTap(): Promise<AudioContext | undefined> {
+  try {
+    const c = new AudioContext();
+    // Blocked: resume() waits for a tap, so it gets a moment only.
+    if (c.state !== 'running') await Promise.race([c.resume(), new Promise((done) => window.setTimeout(done, 300))]);
+    if (c.state === 'running') {
+      window.setTimeout(() => { void c.close(); }, 5000);
+      return c;
+    }
+    void c.close();
+  } catch {
+    // No Web Audio: the first tap tries again.
+  }
+  return undefined;
+}
+
 /** The welcome that sounds now: its volume, to let it fade when a voice starts. */
 let welcomeOut: { c: AudioContext; gain: GainNode } | null = null;
 
@@ -1006,10 +1027,11 @@ let welcomeOut: { c: AudioContext; gain: GainNode } | null = null;
  * The welcome (src/lib/welcome.ts): a warm chord that opens up, C G C E G, each note a round
  * sine with a little of its octave through a lowpass, over in about 2.5 s. No recording: it costs no
  * download and no voice credits. A voice that starts takes over: the chord fades at once.
+ * `own`: the context to use, when the browser already lets it sound before any tap.
  */
-export function playWelcome(): void {
+export function playWelcome(own?: AudioContext): void {
   if (quietAudio || sounding.size > 0) return;
-  const c = audioCtx();
+  const c = own ?? audioCtx();
   if (!c) return;
   try {
     // Two calls per connection: the old prefixed Web Audio returns nothing from connect().
