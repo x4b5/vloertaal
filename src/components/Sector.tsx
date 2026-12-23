@@ -86,17 +86,18 @@ const back = { group: null as SectorGroupId | null, at: 0, picked: false };
 const BACK_MS = 2000;
 
 /**
- * Step 1: one list of one kind of row (the list exception of max 3): "Ik leer voor het dagelijks
- * leven" (the choice 'life' at once), the six kinds of work,
- * each shown by its sectors' pictures and leading on (›, mirrored right to left), and "Weet ik
- * nog niet", which is the choice 'none' at once. The row of the current choice is marked.
+ * Step 1: one list of one kind of row (the list exception of max 3): the six kinds of work, each
+ * shown by its sectors' pictures and leading on (›, mirrored right to left), then "Ik leer voor
+ * het dagelijks leven" (the choice 'life' at once) and "Weet ik nog niet" (the choice 'none' at
+ * once). Work comes first: the owner wants people to pick a sector (23 December 2026). The row
+ * of the current choice is marked.
  */
 export function SectorGroupList({ current, lang, onGroup, onNotSure, onLife }: {
   current?: SectorChoice;
   lang?: HelpLanguage;
   onGroup: (g: SectorGroupId) => void;
   onNotSure: () => void;
-  /** "Ik leer voor het dagelijks leven": the first row (left out in the work-rules track). */
+  /** "Ik leer voor het dagelijks leven": after the kinds of work (left out in the work-rules track). */
   onLife?: () => void;
 }) {
   const list = useRef<HTMLUListElement>(null);
@@ -135,12 +136,12 @@ export function SectorGroupList({ current, lang, onGroup, onNotSure, onLife }: {
   };
   return (
     <ul ref={list} className="set-rows sector-groups sector-step" aria-label={said(ui('chooseSector', lang))}>
-      {onLife && row('life', LIFE.nl, ui(LIFE.key, lang), <span className="max3-trio">{['w.familie', 'w.boodschappen', 'w.huisarts'].map((w) => <span key={w}><WordPicture id={w} emoji="" size={44} /></span>)}</span>, onLife)}
       {sectorGroups.map((g) => row(
         g.id, g.nl, ui(g.key, lang),
         <span className="max3-trio">{g.sectors.map((s) => <span key={s}>{sectorPicture(s, 44)}</span>)}</span>,
         () => onGroup(g.id),
       ))}
+      {onLife && row('life', LIFE.nl, ui(LIFE.key, lang), <span className="max3-trio">{['w.familie', 'w.boodschappen', 'w.huisarts'].map((w) => <span key={w}><WordPicture id={w} emoji="" size={44} /></span>)}</span>, onLife)}
       {row('none', NOT_SURE.nl, ui(NOT_SURE.key, lang), <QuestionIcon size={30} />, onNotSure)}
     </ul>
   );

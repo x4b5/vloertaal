@@ -139,7 +139,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 2. Man of vrouw: alleen in talen waar de aanspreekvorm verschilt.
 3. Lees je makkelijk in je eigen taal? Alleen met een hulptaal die de telefoon kan voorlezen. "Nee" zet Voorlezen aan (ook in Instellingen > Lessen). Voorlezen werkt ook buiten de les: bij sector, land, herinnering, Gelukt?, Probeer het vandaag en Welkom terug zegt de app de vraag één keer vanzelf, en elk antwoord heeft een voorleesknop.
 4. De code. Staat uit zolang alles open is voor iedereen.
-5. In welke sector werk je (of wil je werken)? Bovenaan staat ook "Ik leer voor het dagelijks leven": dan komen eerst de lessen over je familie, de dokter, boodschappen en huis zoeken. Bij "Weet ik nog niet" staan de lessen van losse sectoren niet in de route, maar bij Andere sectoren.
+5. In welke sector werk je (of wil je werken)? Onder de sectoren staat ook "Ik leer voor het dagelijks leven": dan komen eerst de lessen over je familie, de dokter, boodschappen en huis zoeken. Bij "Weet ik nog niet" staan de lessen van losse sectoren niet in de route, maar bij Andere sectoren.
 6. In welk land werk je: Nederland of België? Wie voor het dagelijks leven leert, krijgt "Waar woon je?" (Nederland, Zuid-Limburg of België). Wie voor werk leert, krijgt die vraag één keer vlak voor de eerste les over wonen
 7. Geen vraag maar een mededeling met één knop: wat je leert, staat alleen op deze telefoon.
 8. Klaar: de app opent het lespad.
