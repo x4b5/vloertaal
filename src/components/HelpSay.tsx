@@ -1,7 +1,7 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { said, saidLang, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
-import { autoSpeakHelp, helpVoice, speakHelp } from '../lib/audio';
+import { autoSpeakHelp, helpVoice, speakHelp, type HelpCut } from '../lib/audio';
 import { helpClipUrl, helpSource, loadHelpIndex, onHelpIndex, type HelpSource } from '../lib/helpAudio';
 import { readAloudNow } from '../lib/readAloud';
 import { Bi } from './Bi';
@@ -36,10 +36,11 @@ export function useHelpSource(code?: string, text?: string): HelpSource {
  *
  * `en`: the same text in English, for the learner without a help language ("English only"): the
  * tips ("Zo werkt het hier") pass it, so they can be heard in English too (the owner, 23 December
- * 2026). `terms`: the Dutch words in the text, said by the phone's Dutch voice. `onSay`: tapped,
+ * 2026). `cut`: finds the Dutch in the text (cutDutch, src/lib/tips.ts), said by the
+ * phone's Dutch voice. `onSay`: tapped,
  * and where the sound comes from.
  */
-export function HelpSay({ text: help, en, lang, terms, onSay }: { text?: string; en?: string; lang?: HelpLanguage; terms?: readonly string[]; onSay?: (source: HelpSource) => void }) {
+export function HelpSay({ text: help, en, lang, cut, onSay }: { text?: string; en?: string; lang?: HelpLanguage; cut?: HelpCut; onSay?: (source: HelpSource) => void }) {
   const text = lang ? help : en;
   const code = lang ? lang.code : en ? 'en' : undefined;
   const source = useHelpSource(code, text);
@@ -54,7 +55,7 @@ export function HelpSay({ text: help, en, lang, terms, onSay }: { text?: string;
       lang={saidLang(label)}
       title={said(label)}
       data-source={source}
-      onClick={() => { speakHelp(text, code, terms); onSay?.(source); }}
+      onClick={() => { speakHelp(text, code, cut); onSay?.(source); }}
     >
       {/* A globe and a speech bubble (no flag): never the Dutch speaker's look. */}
       <GlobeIcon size={18} />

@@ -5,7 +5,7 @@ import { minTake, sayAs } from './sayAs';
 import { sentences } from './dutch';
 import { deviceRateFor, paceOf, recordedRateFor, type Pace, type Tempo } from './tempo';
 import { helpClipUrl } from './helpAudio';
-import { helpParts } from './helpParts';
+import type { HelpPart } from './helpParts';
 import { unpackVoices, type PackedVoices } from './voicesIndex';
 
 /** Dutch text-to-speech through the browser, plus small feedback sounds. */
@@ -1156,32 +1156,35 @@ export function helpVoice(code: string): SpeechSynthesisVoice | null {
   return best;
 }
 
+/** Cuts a help-language text at the Dutch in it (src/lib/tips.ts cutDutch); undefined: not known yet. */
+export type HelpCut = (text: string) => HelpPart[] | undefined;
+
 /**
  * Reads a help-language text aloud (a tap; plays even when quiet): its recording when there is one
  * (src/lib/helpAudio.ts, at its own speed), else the device's voice for that language. A recording
- * that does not play lets the device's voice say it, when the phone has one. `terms`: the Dutch
- * words in it (a tip's key terms), which the phone's Dutch voice says (src/lib/helpParts.ts).
+ * that does not play lets the device's voice say it, when the phone has one. `cut`: finds the
+ * Dutch in it, which the phone's Dutch voice says.
  */
-export function speakHelp(text: string, code: string, terms?: readonly string[]): void {
+export function speakHelp(text: string, code: string, cut?: HelpCut): void {
   const url = helpClipUrl(code, text);
   if (url) {
     playClip(url, text, false, 'en', 1, (noNet) => {
       if (noNet && !helpVoice(code)) soundNeedsInternet();
-      speakHelpDevice(text, code, terms);
+      speakHelpDevice(text, code, cut);
     }, 'real');
     return;
   }
-  speakHelpDevice(text, code, terms);
+  speakHelpDevice(text, code, cut);
 }
 
-function speakHelpDevice(text: string, code: string, terms: readonly string[] = []): void {
+function speakHelpDevice(text: string, code: string, cut?: HelpCut): void {
   const voice = helpVoice(code);
   // Also without a voice: a recording that failed is no longer "being said".
   stopAll();
   if (!voice) return;
-  const dutch = terms.length ? dutchVoice(deviceUriFor(ownVoice())) : undefined;
+  const dutch = cut ? dutchVoice(deviceUriFor(ownVoice())) : undefined;
   // No Dutch voice on the phone: the whole text in the one voice, as before.
-  for (const part of dutch ? helpParts(text, terms) : [{ text, nl: false }]) {
+  for (const part of (dutch && cut?.(text)) || [{ text, nl: false }]) {
     const u = new SpeechSynthesisUtterance(part.nl ? sayAs(part.text) : part.text);
     u.voice = part.nl ? dutch! : voice;
     u.lang = part.nl ? 'nl-NL' : voice.lang;

@@ -22,6 +22,7 @@ import { NlPair } from './NlPair';
 import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId, useTalking } from './Characters';
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
+import { cutDutch } from '../lib/tips';
 import { SituationText } from './SituationText';
 import { LockIcon, SpeakerIcon } from './Icons';
 import { SpeakButton } from './SpeakButton';
@@ -715,7 +716,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
                 {work.said ? <SituationText text={moment} said={work.said} who={them} lang={lang} /> : (
                   <span className="help-say-row">
                     <Bi text={moment} />
-                    <HelpSay text={moment.help} lang={lang} />
+                    <HelpSay text={moment.help} lang={lang} cut={cutDutch()} />
                   </span>
                 )}
               </div>

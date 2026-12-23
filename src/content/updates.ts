@@ -25,6 +25,8 @@ export const UPDATES: Update[] = [
       'De vraag "Waar werk je?" heet nu "In welke sector werk je?". Zo lijkt ze niet meer op de vraag naar het land waar je werkt.',
       'Na de eerste les ben je sneller bij de volgende les: het verhaal begint nu op de tweede dag dat je oefent.',
       'Op de startpagina blijft de volgende les altijd staan. Een vraag van de app, zoals "Bewaar je voortgang", staat er als regel onder. Er komt hooguit één vraag per dag.',
+      'De eerste les is makkelijker. Je ziet en hoort de zin "Hallo, ik ben nieuw" nu eerst. Daarna maak je hem zelf. En de tip over "jij" en "u" is kort: één zin, met de rest onder "Meer uitleg".',
+      'Staat jouw taal niet in de lijst? Dan zegt Vloertaal nu duidelijk dat we die taal nog niet hebben. Daarna kun je meteen beginnen in het Engels.',
       'Vloertaal heeft een nieuw icoon: Bram zwaait naar je. Staat Vloertaal al op je beginscherm en zie je nog het oude icoon? Haal het dan weg en zet het er opnieuw op.',
       'Het eerste scherm is mooier. Amina, Bram, Jada en Henk komen tevoorschijn en Bram zwaait naar je. Daarbij hoor je één keer per dag een warm welkomstgeluid. Laat je telefoon nog geen geluid toe? Dan tik je eerst op de gele startknop. Wil je dat niet? Zet dan bij Instellingen het geluid of de beweging uit.',
       'Nieuw: lessen over Zuid-Limburg. Woon je daar? Kies dan bij "Waar woon je?" voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',

@@ -1,3 +1,5 @@
+import type { HelpPart } from '../lib/helpParts';
+import type { DutchHints } from './tipDutch';
 import type { CultureTip } from './tipTypes';
 import { dataUnit, doUnit, toolsUnit } from './work';
 import { baseTips } from './cultureTipsBase';
@@ -34,6 +36,7 @@ const beforeTime = baseTips.findIndex((t) => t.lessonId === 'l.shift');
  * the English sentences, including the closing advice line (src/content/workTips.ts).
  */
 export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
+  'c.je': [0], // the first lesson: one sentence, the rest behind "Meer uitleg" (BRIEF_TIPS)
   'c.accident': [0, 1, 2, 3], // tell your supervisor; through an agency: tell the agency too; 112 first
   'c.translate': [0, 4, 5, 6, 8], // ask first; ask a person to explain important papers
   'c.understood': [0, 2, 4], // say back: "Dus ik moet eerst …?"
@@ -170,6 +173,13 @@ export const TIP_TERMS: Readonly<Record<string, readonly string[]>> = {
   'c.road': ['zelfstandig', 'in loondienst'],
 };
 
+/**
+ * Tips that show only their lead, with the other sentences one tap away under "Meer uitleg": the
+ * very first tip, read after six words of Dutch (the test with a beginner, 23 December 2026: a
+ * slow reader skipped its three sentences).
+ */
+export const BRIEF_TIPS: ReadonlySet<string> = new Set(['c.je']);
+
 /** All tips in course order: the ones above (with the Smart tools tips after "Asking for help" and the Numbers and details tips before "Time and schedule"), then those of the work-and-rights units (src/content/work.ts). */
 export const cultureTips: CultureTip[] = [
   ...baseTips.slice(0, afterHelp),
@@ -181,6 +191,7 @@ export const cultureTips: CultureTip[] = [
 ].map((t) => ({
   ...t,
   ...(TIP_LEADS[t.id] ? { lead: TIP_LEADS[t.id] } : {}),
+  ...(BRIEF_TIPS.has(t.id) ? { brief: true as const } : {}),
   ...(TIP_TERMS[t.id] ? { terms: TIP_TERMS[t.id] } : {}),
 }));
 
@@ -225,6 +236,17 @@ export function sourcesHere(id: string): Source[] {
   const tip = cultureTips.find((t) => t.id === id);
   if (!tip) return sourcesOf(id); // a rule card or a Belgian tip: written for one country
   return sourcesOf(id, countryOfLesson(tip.lessonId) === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
+}
+
+let dutch: typeof import('./tipDutch') | undefined;
+/** The list of the Dutch in the tips, in a file of its own; tried again when asked for and not there. */
+const loadDutch = (): Promise<void> => import('./tipDutch').then((m) => { dutch = m; }, () => {});
+void loadDutch();
+
+/** A tip's text cut at its Dutch, for its listen button; undefined (one voice) while the list is not there. */
+export function cutDutch(text: string, hints?: DutchHints): HelpPart[] | undefined {
+  if (!dutch) void loadDutch();
+  return dutch?.cutDutch(text, hints);
 }
 
 /** This file's address: the app loads it apart from the start (src/lib/tips.ts) and keeps it for offline use. */
