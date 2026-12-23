@@ -144,13 +144,17 @@ import { gzipSync } from 'node:zlib';
  * werken; Zorg, kinderen en dieren; Service en veiligheid; Winkel, horeca en recreatie: 12 topics in
  * 14 help languages, with their pictures) add about 150 kB of dist each. Raised once for the four
  * of them; a phone loads one help language, never all of dist.
+ * dist 7600 -> 7900 (23 December 2026): the eight topics about daily life the owner asked for (22 lessons
+ * with tips in 14 help languages, 121 word pictures, docs/dagelijks-leven.md) put dist at 7703.7 kB.
+ * The start came to 400.3 kB with them, 0.3 kB over: instead of raising that limit, the test "Wat ken
+ * je al?" (src/components/Toets.tsx) is a file of its own now (src/lazyScreens.tsx): 396.0 kB.
  */
 export const LIMITS = {
   'start file': 280,
   start: 400,
   // 22 December 2026: measured for the first time, about 5% above what it was.
   'first home': 1450,
-  dist: 7600,
+  dist: 7900,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).

@@ -112,6 +112,15 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.feast': ['u.leave', 'u.social'],
   // De klantmanager (21 December 2026): the town hall and your papers, and the benefit after losing your job.
   'u.caseworker': ['u.papers', 'u.lost'],
+  // Daily life (23 December 2026).
+  'u.family': ['u.social', 'u.basis'],
+  'u.groceries': ['u.shop', 'u.time'],
+  'u.clock': ['u.time', 'u.numbers'],
+  'u.doctor': ['u.health', 'u.sick'],
+  'u.findhome': ['u.papers', 'u.money'],
+  'u.digid': ['u.online', 'u.money'],
+  'u.safehome': ['u.exploit', 'u.emergency'],
+  'u.alert': ['u.emergency', 'u.weather'],
   // The new sectors Groen and Facilitair (23 November 2026): each other's unit and safety (Groen:
   // working outside, the weather); the facility units with the cleaning work in the same building.
   'u.mowing': ['u.planting', 'u.safety'],
@@ -203,6 +212,23 @@ const relatedWords: Record<string, string[]> = {
   'u.feast': ['w.trakteren', 'w.alcohol'],
   // De klantmanager (21 December 2026): the interpreter and passing on (in its sentences).
   'u.caseworker': ['w.tolk', 'w.doorgeven'],
+  // Daily life (23 December 2026):
+  // Jezelf en je familie: the weekend and three.
+  'u.family': ['w.weekend', 'w.drie'],
+  // Boodschappen en kleren: the bag and the break.
+  'u.groceries': ['w.tas', 'w.pauze'],
+  // Tijd, maanden en getallen: starting and counting.
+  'u.clock': ['w.beginnen', 'w.tellen'],
+  // Bij de dokter: the GP and the headache.
+  'u.doctor': ['w.huisarts', 'w.hoofdpijn'],
+  // Een huis zoeken en houden: the home and paying in parts.
+  'u.findhome': ['w.woning', 'w.betalingsregeling'],
+  // DigiD en toeslagen: the login code and the income.
+  'u.digid': ['w.inlogcode', 'w.inkomen'],
+  // Veilig thuis: help and the emergency services.
+  'u.safehome': ['w.hulp', 'w.hulpdiensten'],
+  // Noodsituaties: the alarm and the storm.
+  'u.alert': ['w.alarm', 'w.storm'],
   // Groen: the motor and filling up (Maaien en snoeien), the vest and the municipality (Planten,
   // onkruid en de straat). Facilitair: the parcel and the coffee; the fault and the hand truck.
   'u.mowing': ['w.motor', 'w.tanken'],

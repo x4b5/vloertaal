@@ -463,6 +463,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "پرسیده‌اند کلاس چطور پیش می‌رود: چیزی که خوب است، و چیزی که سخت است.", // nieuw, nalezen
     'c.towork.a.why': "پرسیده‌اند در کدام رشتهٔ کاری: کار فنی، و شغلی که قبلاً داشتی.", // nieuw, nalezen
     'c.passon.a.why': "پرسیده‌اند چیزی تغییر کرده یا نه: بله، حالا کار می‌کنی، و چند ساعت.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "می‌پرسند اهل کجایی: کشورت، و حالا کجا زندگی می‌کنی.", // nieuw, nalezen
+    'c.myfamily.a.why': "از خواهر و برادرت می‌پرسند: بله، و چند تا.", // nieuw, nalezen
+    'c.together.a.why': "از آخر هفته‌ات می‌پرسند: پیش چه کسی می‌روی، و خبر تازه.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "می‌پرسند چه می‌خوری: می‌گویی و همان را می‌پرسی.", // nieuw, nalezen
+    'c.supermarket.a.why': "می‌پرسند رسید می‌خواهی: بله، و یک کیسه می‌خواهی.", // nieuw, nalezen
+    'c.clothes.a.why': "می‌پرسند کمک می‌خواهی: بله، و دنبال چه می‌گردی.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "می‌پرسند ساعت چند شروع می‌کنی: ساعت، و چطور می‌آیی.", // nieuw, nalezen
+    'c.months1.a.why': "از تولدت می‌پرسند: ماه، و همان را می‌پرسی.", // nieuw, nalezen
+    'c.months2.a.why': "می‌پرسند تعطیلاتت کی است: ماه، و چه مدت.", // nieuw, nalezen
+    'c.bignumbers.a.why': "می‌پرسند چند تا است: عدد، و اینکه دوباره شمرده‌ای.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "می‌پرسند از کی: چند روز، و اینکه بدتر می‌شود.", // nieuw, nalezen
+    'c.gpvisit.a.why': "از دارو می‌پرسند: بله، چند تا و کی.", // nieuw, nalezen
+    'c.pregnancy.a.why': "می‌پرسند بچه کی به دنیا می‌آید: ماه، و اینکه اولی است.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "می‌پرسند در فهرست هستی: بله، و از کی.", // nieuw, nalezen
+    'c.rentproblem.a.why': "می‌پرسند مشکل چیست: چه می‌بینی و کجا، با عکس.", // nieuw, nalezen
+    'c.energybill.a.why': "می‌پرسند چرا قبض زیاد است: دلیلش را می‌گویی.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "DigiD تو را می‌خواهند: نه، چون فقط مال توست.", // nieuw, nalezen
+    'c.childmoney.a.why': "از درآمدت می‌پرسند: دقیق نمی‌دانی، پس تخمین می‌زنی.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "می‌پرسند وضع خانه چطور است: خوب نیست، و می‌خواهی حرف بزنی.", // nieuw, nalezen
+    'c.safehelp.a.why': "می‌پرسند کسی با تو بیاید: بله، نمی‌خواهی تنها بروی.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "می‌پرسند این صدا چیست: هشدار، و حالا چه باید کرد.", // nieuw, nalezen
+    'c.emergencykit.a.why': "از بستهٔ اضطراری می‌پرسند: بله، و چه چیزی در آن است.", // nieuw, nalezen
   },
 };
 

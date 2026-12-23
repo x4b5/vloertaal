@@ -244,6 +244,31 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Puedo cambiar una cita en el ayuntamiento.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Puedo decir en qué sector busco trabajo.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Puedo decir de dónde vengo y dónde vivo.", // nieuw, nalezen
+    'kjn.u.family.2': "Puedo contar algo sobre mi familia.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Puedo preguntar en una tienda dónde está algo.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Puedo pedir otra talla.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Puedo decir qué hora es.", // nieuw, nalezen
+    'kjn.u.clock.2': "Puedo entender una fecha con el día y el mes.", // nieuw, nalezen
+    'kjn.u.clock.3': "Puedo entender números hasta mil.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Puedo decirle al médico qué me pasa.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Puedo pedir una cita con el médico.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Puedo decir qué está roto en mi casa.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Puedo preguntar si puedo pagar a plazos.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Puedo decir que mis ingresos han cambiado.", // nieuw, nalezen
+    'kjn.u.digid.2': "Puedo decir que no comparto mi código.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Puedo decir que necesito ayuda.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Puedo preguntar si una conversación es secreta.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Puedo preguntar qué dice un aviso.", // nieuw, nalezen
+    'kjn.u.alert.2': "Puedo decir qué hay en un kit de emergencia.", // nieuw, nalezen
   },
 };
 

@@ -89,7 +89,17 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   // "Feestdagen en geloof" (u.feast, 21 December 2026):
   'w.pinksteren', 'w.hemelvaartsdag', 'w.bevrijdingsdag', 'w.vasten', 'w.suikerfeest', 'w.offerfeest', 'w.stilteruimte', 'w.verjaardagskalender', 'w.alcoholvrij',
   // "De klantmanager" (u.caseworker, 21 December 2026):
-  'w.meenemen', 'w.afzeggen', 'w.leerroute', 'w.leerbaarheidstoets', 'w.taalniveau', 'w.plan', 'w.jobcoach', 'w.werkervaringsplek', 'w.proefplaatsing', 'w.bijverdienen', 'w.inkomsten', 'w.samenwonen', 'w.termijn'];
+  'w.meenemen', 'w.afzeggen', 'w.leerroute', 'w.leerbaarheidstoets', 'w.taalniveau', 'w.plan', 'w.jobcoach', 'w.werkervaringsplek', 'w.proefplaatsing', 'w.bijverdienen', 'w.inkomsten', 'w.samenwonen', 'w.termijn',
+  // Daily life (eight units, 23 December 2026):
+  'w.wonen', 'w.taal', 'w.hobby', 'w.leeftijd', 'w.broer', 'w.zus', 'w.zoon', 'w.dochter', 'w.gescheiden', 'w.vriend',
+  'w.goedkoop',
+  'w.januari', 'w.februari', 'w.maart', 'w.april', 'w.mei', 'w.juni', 'w.juli', 'w.augustus', 'w.september', 'w.oktober', 'w.november', 'w.december', 'w.veertig', 'w.vijftig', 'w.zestig', 'w.negentig', 'w.honderd', 'w.duizend',
+  'w.allergisch', 'w.verwijzing', 'w.specialist', 'w.bevallen', 'w.kraamzorg', 'w.consultatiebureau',
+  'w.wachtlijst', 'w.verhuurder', 'w.huurverhoging', 'w.termijnbedrag', 'w.verbruik', 'w.zuinig',
+  'w.digid', 'w.activeren', 'w.activeringscode', 'w.machtigen', 'w.berichtenbox', 'w.kwartaal', 'w.schatten', 'w.stopzetten',
+  'w.verbieden', 'w.maatschappelijkwerker', 'w.opvang', 'w.scheiding', 'w.steunen',
+  'w.binnenblijven', 'w.evacueren', 'w.ramp', 'w.houdbaar',
+];
 
 describe('memory pictures', () => {
   it('the hard words have one, and each has its drawing', async () => {

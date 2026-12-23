@@ -6700,6 +6700,462 @@ const t: CultureTranslation = {
     'c.passon.o2': { m: "انتظر حتى تسأل البلدية عن ذلك.", f: "انتظري حتى تسأل البلدية عن ذلك.", x: "الانتظار حتى تسأل البلدية عن ذلك." }, // nieuw, nalezen
     'c.passon.o3': { m: "أبلغ عن ذلك بعد أول شهر لك في العمل.", f: "أبلغي عن ذلك بعد أول شهر لكِ في العمل.", x: "الإبلاغ عن ذلك بعد أول شهر في العمل." }, // nieuw, nalezen
     'c.passon.w': { m: "عندها تستطيع البلدية أن تحسب المبلغ الصحيح في الوقت المناسب، ولا يلزمك أن تُرجعه لاحقاً.", f: "عندها تستطيع البلدية أن تحسب المبلغ الصحيح في الوقت المناسب، ولا يلزمكِ أن تُرجعيه لاحقاً.", x: "عندها تستطيع البلدية أن تحسب المبلغ الصحيح في الوقت المناسب، ولا حاجة إلى إرجاعه لاحقاً." }, // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "التعريف بالنفس والعائلة", // nieuw, nalezen
+    'l.aboutme': "الحديث عن النفس", // nieuw, nalezen
+    'w.wonen': "يسكن", // nieuw, nalezen
+    'w.taal': "اللغة", // nieuw, nalezen
+    'w.hobby': "الهواية (ما يحب الشخص فعله في وقت الفراغ)", // nieuw, nalezen
+    'w.muziek': "الموسيقى", // nieuw, nalezen
+    'w.voetballen': "لعب كرة القدم", // nieuw, nalezen
+    'w.leeftijd': "العمر", // nieuw, nalezen
+    's.aboutme.1': "أسكن في أوترخت.", // nieuw, nalezen
+    's.aboutme.2': "أتكلم لغتين.", // nieuw, nalezen
+    's.aboutme.3': "هوايتي هي الموسيقى.", // nieuw, nalezen
+    'c.aboutme.q': "من أي بلد أصلك؟", // nieuw, nalezen
+    'c.aboutme.a': "من المغرب. الآن أسكن في بريدا.", // nieuw, nalezen
+    'c.aboutme': "سؤال في المقابل", // nieuw, nalezen
+    'c.aboutme.b': "كثيرًا ما يسأل الناس عند التعارف عن البلد أو عن الهواية. هذه طريقة لطيفة لبدء الحديث. يكفي جواب قصير، ثم سؤال في المقابل. هكذا يتم التعارف.", // nieuw, nalezen
+    'c.aboutme.p': "وماذا عنك؟ ما هوايتك؟", // nieuw, nalezen
+    'c.aboutme.s': "في الاستراحة يسأل شخص عن هوايتك. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.aboutme.o1': "حكاية قصيرة ثم السؤال نفسه في المقابل.", // nieuw, nalezen
+    'c.aboutme.o2': "قول «نعم» فقط والعودة إلى الهاتف.", // nieuw, nalezen
+    'c.aboutme.o3': "القول إن هذا السؤال غير عادي.", // nieuw, nalezen
+    'c.aboutme.w': "السؤال في المقابل يدل على الاهتمام. عندها يستمر الحديث وحده.", // nieuw, nalezen
+    'l.myfamily': "العائلة", // nieuw, nalezen
+    'w.moeder': "الأم", // nieuw, nalezen
+    'w.vader': "الأب", // nieuw, nalezen
+    'w.broer': "الأخ", // nieuw, nalezen
+    'w.zus': "الأخت", // nieuw, nalezen
+    'w.zoon': "الابن", // nieuw, nalezen
+    'w.dochter': "الابنة", // nieuw, nalezen
+    's.myfamily.1': "أختي تسكن في بولندا.", // nieuw, nalezen
+    's.myfamily.2': "أخي يعمل في البناء.", // nieuw, nalezen
+    's.myfamily.3': "عمر ابنتي خمس سنوات.", // nieuw, nalezen
+    'c.myfamily.q': "هل لديك إخوة أو أخوات؟", // nieuw, nalezen
+    'c.myfamily.a': "نعم، أخ واحد وأختان.", // nieuw, nalezen
+    'c.myfamily': "لك حرية اختيار ما يقال", // nieuw, nalezen
+    'c.myfamily.b': "كثير من الناس يتحدثون عن عائلاتهم في الاستراحة. السؤال عن العائلة يكون لطيفًا في العادة. لكن لا يجب الحديث عن كل شيء. هل الموضوع خاص أو مؤلم؟ يمكن قول ذلك بلطف.", // nieuw, nalezen
+    'c.myfamily.p': "أفضّل عدم الحديث عن هذا.", // nieuw, nalezen
+    'c.myfamily.s': "يسأل شخص عن عائلتك. لا رغبة لديك في الحديث عن ذلك. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.myfamily.o1': "القول بلطف إن عدم الحديث عن ذلك أفضل.", // nieuw, nalezen
+    'c.myfamily.o2': "الغضب، لأن هذا لا يخص أحدًا.", // nieuw, nalezen
+    'c.myfamily.o3': "الحديث عن كل شيء، لأن الجواب واجب.", // nieuw, nalezen
+    'c.myfamily.w': "القرار لك فيما يقال للآخرين. جملة لطيفة تكفي، والناس يحترمون ذلك.", // nieuw, nalezen
+    'l.together': "الشريك والأطفال والأصدقاء", // nieuw, nalezen
+    'w.getrouwd': "متزوج، متزوجة", // nieuw, nalezen
+    'w.gescheiden': "مطلق، مطلقة", // nieuw, nalezen
+    'w.vriend': "الصديق (وأيضًا: الحبيب)", // nieuw, nalezen
+    'w.kinderen': "الأطفال", // nieuw, nalezen
+    'w.baby': "الرضيع", // nieuw, nalezen
+    'w.oma': "الجدة", // nieuw, nalezen
+    's.together.1': { m: "أنا متزوج.", f: "أنا متزوجة.", x: "لدي زوج أو زوجة." }, // nieuw, nalezen
+    's.together.2': "لدينا ثلاثة أطفال.", // nieuw, nalezen
+    's.together.3': "جدتي تسكن معنا.", // nieuw, nalezen
+    'c.together.q': "ما خطتك في عطلة نهاية الأسبوع؟", // nieuw, nalezen
+    'c.together.a': "سأزور صديقًا. لديه رضيع.", // nieuw, nalezen
+    'c.together': "وُلد طفل: تهنئة وسؤال عن موعد الزيارة", // nieuw, nalezen
+    'c.together.b': "هل رُزق شخص بطفل؟ يمكن قول «gefeliciteerd» أو إرسال بطاقة. في هولندا لا تكون الزيارة دون موعد: السؤال أولًا متى تكون الزيارة ممكنة. كثيرًا ما تُقدَّم قطعة خبز جاف عليها حبات سكر صغيرة وردية أو زرقاء أو بيضاء. هدية صغيرة شيء لطيف، لكنها ليست واجبة.", // nieuw, nalezen
+    'c.together.p': "مبروك! متى يمكنني أن أزوركم؟", // nieuw, nalezen
+    'c.together.s': "رُزق صديق بطفل أمس. هناك رغبة في رؤية الطفل. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.together.o1': "تقديم التهنئة والسؤال عن وقت مناسب.", // nieuw, nalezen
+    'c.together.o2': "الذهاب هذا المساء مع كل العائلة.", // nieuw, nalezen
+    'c.together.o3': "عدم قول أي شيء حتى اللقاء القادم.", // nieuw, nalezen
+    'c.together.w': "الأيام الأولى مزدحمة ومتعبة. مع الموعد يكون هناك وقت حقيقي للزيارة.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "المشتريات والملابس", // nieuw, nalezen
+    'l.foodday': "طعام كل يوم", // nieuw, nalezen
+    'w.brood': "الخبز", // nieuw, nalezen
+    'w.melk': "الحليب", // nieuw, nalezen
+    'w.kaas': "الجبن", // nieuw, nalezen
+    'w.groente': "الخضروات", // nieuw, nalezen
+    'w.fruit': "الفاكهة", // nieuw, nalezen
+    'w.rijst': "الأرز", // nieuw, nalezen
+    's.foodday.1': "سأحضر الخبز معي.", // nieuw, nalezen
+    's.foodday.2': { m: "هل تريد فاكهة أيضًا؟", f: "هل تريدين فاكهة أيضًا؟", x: "هل هناك رغبة في الفاكهة أيضًا؟" }, // nieuw, nalezen
+    's.foodday.3': "لم يبقَ حليب.", // nieuw, nalezen
+    'c.foodday.q': { m: "ماذا تأكل في الاستراحة؟", f: "ماذا تأكلين في الاستراحة؟", x: "ما طعامك في الاستراحة؟" }, // nieuw, nalezen
+    'c.foodday.a': "خبزًا مع الجبن. وماذا عنك؟", // nieuw, nalezen
+    'c.foodday': "الغداء هنا بارد في الغالب", // nieuw, nalezen
+    'c.foodday.b': "كثير من الناس في هولندا يأكلون الخبز في الظهر، غالبًا مع الجبن. الوجبة الساخنة تكون عادة في المساء، نحو الساعة السادسة. وبالطبع لكل شخص حرية اختيار طعامه. قبل الأكل يقول الناس بعضهم لبعض «eet smakelijk».", // nieuw, nalezen
+    'c.foodday.p': "بالهناء والشفاء!", // nieuw, nalezen
+    'c.foodday.s': "الجميع جالسون إلى الطاولة. يبدأ الآخرون الآن بالأكل. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.foodday.o1': "قول «eet smakelijk» ثم الأكل.", // nieuw, nalezen
+    'c.foodday.o2': "الانتظار حتى ينتهي الجميع من الأكل.", // nieuw, nalezen
+    'c.foodday.o3': "أخذ الطعام والجلوس في مكان بعيد.", // nieuw, nalezen
+    'c.foodday.w': "هذه عادة صغيرة ولطيفة. كثيرًا ما يكون الرد «jij ook» أو «dank je».", // nieuw, nalezen
+    'l.supermarket': "في السوبرماركت", // nieuw, nalezen
+    'w.supermarkt': "السوبرماركت", // nieuw, nalezen
+    'w.boodschappen': "المشتريات (ما يُشترى للبيت)", // nieuw, nalezen
+    'w.boodschappenlijstje': "قائمة المشتريات", // nieuw, nalezen
+    'w.mandje': "السلة", // nieuw, nalezen
+    'w.zelfscankassa': "صندوق الدفع الذاتي (المسح والدفع بلا موظف)", // nieuw, nalezen
+    'w.goedkoop': "رخيص", // nieuw, nalezen
+    's.supermarket.1': "أين الأرز؟", // nieuw, nalezen
+    's.supermarket.2': "أشتري الحاجات بعد العمل.", // nieuw, nalezen
+    's.supermarket.3': "هذا الجبن رخيص.", // nieuw, nalezen
+    'c.supermarket.q': { m: "هل تريد الفاتورة؟", f: "هل تريدين الفاتورة؟", x: "هل الفاتورة مطلوبة؟" }, // nieuw, nalezen
+    'c.supermarket.a': "نعم، من فضلك. وكيسًا أيضًا.", // nieuw, nalezen
+    'c.supermarket': "التفتيش عند صندوق الدفع الذاتي أمر عادي", // nieuw, nalezen
+    'c.supermarket.b': "في كثير من المتاجر يمكن مسح المشتريات والدفع بلا موظف. أحيانًا يفحص موظف بعض المشتريات. هذا بالصدفة ويحدث للجميع. هل حدث خطأ أثناء المسح؟ من الأفضل قول ذلك فورًا، ثم يكون الحل معًا.", // nieuw, nalezen
+    'c.supermarket.p': "هل يمكن مساعدتي في المسح؟", // nieuw, nalezen
+    'c.supermarket.s': "عند صندوق الدفع الذاتي يتضح أن شيئًا واحدًا لم يُمسح. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.supermarket.o1': "طلب المساعدة من موظف قبل الدفع.", // nieuw, nalezen
+    'c.supermarket.o2': "الدفع والمغادرة، لأنه شيء واحد فقط.", // nieuw, nalezen
+    'c.supermarket.o3': "ترك كل المشتريات والمغادرة.", // nieuw, nalezen
+    'c.supermarket.w': "كل شخص يخطئ أحيانًا. عند قول ذلك مباشرة لا توجد مشكلة.", // nieuw, nalezen
+    'l.clothes': "شراء الملابس", // nieuw, nalezen
+    'w.kleren': "الملابس", // nieuw, nalezen
+    'w.broek': "البنطلون", // nieuw, nalezen
+    'w.trui': "الكنزة", // nieuw, nalezen
+    'w.schoenen': "الحذاء", // nieuw, nalezen
+    'w.sokken': "الجوارب", // nieuw, nalezen
+    'w.shirt': "القميص القصير، التيشيرت", // nieuw, nalezen
+    's.clothes.1': "أبحث عن بنطلون أسود.", // nieuw, nalezen
+    's.clothes.2': "هل توجد هذه الكنزة بمقاس أكبر؟", // nieuw, nalezen
+    's.clothes.3': "هذا الحذاء صغير جدًا.", // nieuw, nalezen
+    'c.clothes.q': "هل يمكنني المساعدة؟", // nieuw, nalezen
+    'c.clothes.a': "نعم، أبحث عن كنزة دافئة.", // nieuw, nalezen
+    'c.clothes': "السؤال عن الاستبدال قبل الدفع", // nieuw, nalezen
+    'c.clothes.b': "المقاس غير مناسب في البيت؟ في كثير من المتاجر يمكن استبدال الملابس، لكن المتجر غير ملزم بذلك إذا لم يكن هناك عيب. لذلك من الأفضل السؤال قبل الدفع. من المهم الاحتفاظ بالفاتورة وببطاقة السعر. هل الشراء عبر الإنترنت؟ عندها توجد عادة مهلة 14 يومًا للتفكير.", // nieuw, nalezen
+    'c.clothes.p': "هل يمكنني استبداله إذا لم يكن مناسبًا؟", // nieuw, nalezen
+    'c.clothes.s': "المطلوب شراء بنطلون لابنك. المقاس غير مؤكد. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.clothes.o1': "السؤال عن الاستبدال والاحتفاظ بالفاتورة.", // nieuw, nalezen
+    'c.clothes.o2': "قص بطاقة السعر ورمي الفاتورة.", // nieuw, nalezen
+    'c.clothes.o3': "شراء ثلاثة مقاسات، لأن كل متجر يقبل إعادتها.", // nieuw, nalezen
+    'c.clothes.w': "لكل متجر قواعده. والفاتورة تثبت مكان الشراء ووقته.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "الوقت والشهور والأرقام", // nieuw, nalezen
+    'l.clocktime': "كم الساعة؟", // nieuw, nalezen
+    'w.klok': "الساعة", // nieuw, nalezen
+    'w.kwartover': "الثامنة والربع (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "التاسعة إلا ربعًا (8:45)", // nieuw, nalezen
+    'w.halfacht': "السابعة والنصف (7:30)", // nieuw, nalezen
+    'w.ochtend': "الصباح", // nieuw, nalezen
+    'w.avond': "المساء", // nieuw, nalezen
+    's.clocktime.1': "كم الساعة؟", // nieuw, nalezen
+    's.clocktime.2': "الساعة السابعة والنصف.", // nieuw, nalezen
+    's.clocktime.3': "أبدأ في الثامنة والربع.", // nieuw, nalezen
+    'c.clocktime.q': { m: "في أي ساعة تبدأ غدًا؟", f: "في أي ساعة تبدئين غدًا؟", x: "متى يبدأ عملك غدًا؟" }, // nieuw, nalezen
+    'c.clocktime.a': "في السابعة والنصف. سآتي بالحافلة.", // nieuw, nalezen
+    'c.clocktime': "«Half acht» تعني 7:30 وليس 8:30", // nieuw, nalezen
+    'c.clocktime.b': "في الهولندية تعني «half acht» منتصف الطريق إلى الثامنة، أي 7:30. في العربية الأمر بالعكس. لذلك يصل بعض الناس متأخرين ساعة كاملة. هل هناك شك؟ من الأفضل قول الوقت بالأرقام والسؤال هل هو صحيح.", // nieuw, nalezen
+    'c.clocktime.p': "Half acht، هل هي السابعة وثلاثون دقيقة؟", // nieuw, nalezen
+    'c.clocktime.s': "يقول شخص: «We beginnen om half negen». متى البداية؟", // nieuw, nalezen
+    'c.clocktime.o1': "في 8:30.", // nieuw, nalezen
+    'c.clocktime.o2': "في 9:30.", // nieuw, nalezen
+    'c.clocktime.o3': "في 9:00.", // nieuw, nalezen
+    'c.clocktime.w': "«Half negen» هي منتصف الطريق إلى التاسعة. أي أن البداية في 8:30.", // nieuw, nalezen
+    'l.months1': "من يناير إلى يونيو", // nieuw, nalezen
+    'w.januari': "يناير", // nieuw, nalezen
+    'w.februari': "فبراير", // nieuw, nalezen
+    'w.maart': "مارس", // nieuw, nalezen
+    'w.april': "أبريل", // nieuw, nalezen
+    'w.mei': "مايو", // nieuw, nalezen
+    'w.juni': "يونيو", // nieuw, nalezen
+    's.months1.1': "عيد ميلادي في مارس.", // nieuw, nalezen
+    's.months1.2': "في مايو لدي أسبوع إجازة.", // nieuw, nalezen
+    's.months1.3': "يبدأ عقدي في الأول من يونيو.", // nieuw, nalezen
+    'c.months1.q': "في أي شهر عيد ميلادك؟", // nieuw, nalezen
+    'c.months1.a': "في أبريل. وماذا عنك؟", // nieuw, nalezen
+    'c.months1': "اليوم أولًا ثم الشهر", // nieuw, nalezen
+    'c.months1.b': "في هولندا يُكتب اليوم أولًا، ثم الشهر، ثم السنة. إذن 3-5 هو الثالث من مايو، وليس الخامس من مارس. وتُكتب أسماء الشهور بحرف صغير في الهولندية. هل هناك شك في تاريخ؟ من الأفضل قول اسم الشهر.", // nieuw, nalezen
+    'c.months1.p': "هل هذا الثالث من مايو أم الخامس من مارس؟", // nieuw, nalezen
+    'c.months1.s': "في رسالة مكتوب أن موعدك في 4-6. متى هذا؟", // nieuw, nalezen
+    'c.months1.o1': "في الرابع من يونيو.", // nieuw, nalezen
+    'c.months1.o2': "في السادس من أبريل.", // nieuw, nalezen
+    'c.months1.o3': "بين الساعة الرابعة والسادسة.", // nieuw, nalezen
+    'c.months1.w': "هنا يأتي اليوم أولًا دائمًا. إذن 4-6 هو الرابع من يونيو.", // nieuw, nalezen
+    'l.months2': "من يوليو إلى ديسمبر", // nieuw, nalezen
+    'w.juli': "يوليو", // nieuw, nalezen
+    'w.augustus': "أغسطس", // nieuw, nalezen
+    'w.september': "سبتمبر", // nieuw, nalezen
+    'w.oktober': "أكتوبر", // nieuw, nalezen
+    'w.november': "نوفمبر", // nieuw, nalezen
+    'w.december': "ديسمبر", // nieuw, nalezen
+    's.months2.1': "في أغسطس أسافر في إجازة.", // nieuw, nalezen
+    's.months2.2': "في ديسمبر يكون العمل كثيرًا.", // nieuw, nalezen
+    's.months2.3': "ينتهي عقدي في أكتوبر.", // nieuw, nalezen
+    'c.months2.q': "متى إجازتك؟", // nieuw, nalezen
+    'c.months2.a': "في يوليو، لمدة أسبوعين.", // nieuw, nalezen
+    'c.months2': "ما معنى «week 32»؟", // nieuw, nalezen
+    'c.months2.b': "كثيرًا ما يستخدم الهولنديون أرقام الأسابيع. لكل أسبوع في السنة رقم، من 1 إلى 52 أو 53. يُسمع هذا في العمل وفي المدرسة وعند تحديد موعد طرد أو تصليح. الرقم موجود في تقويم الهاتف. ويمكن أيضًا السؤال عن التاريخ.", // nieuw, nalezen
+    'c.months2.p': "أي تاريخ هذا؟", // nieuw, nalezen
+    'c.months2.s': "يقول شخص: «Ik kom in week 32». التاريخ غير واضح. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.months2.o1': "السؤال عن التاريخ.", // nieuw, nalezen
+    'c.months2.o2': "عد 32 يومًا من اليوم.", // nieuw, nalezen
+    'c.months2.o3': "قول نعم والانتظار.", // nieuw, nalezen
+    'c.months2.w': "الهولنديون أيضًا يبحثون عن أرقام الأسابيع. السؤال عن التاريخ أمر عادي جدًا.", // nieuw, nalezen
+    'l.bignumbers': "الأرقام الكبيرة", // nieuw, nalezen
+    'w.veertig': "أربعون (40)", // nieuw, nalezen
+    'w.vijftig': "خمسون (50)", // nieuw, nalezen
+    'w.zestig': "ستون (60)", // nieuw, nalezen
+    'w.negentig': "تسعون (90)", // nieuw, nalezen
+    'w.honderd': "مئة (100)", // nieuw, nalezen
+    'w.duizend': "ألف (1000)", // nieuw, nalezen
+    's.bignumbers.1': "يوجد هناك مئة صندوق.", // nieuw, nalezen
+    's.bignumbers.2': "ثمن هذا خمسون يورو.", // nieuw, nalezen
+    's.bignumbers.3': "جاء ألف شخص.", // nieuw, nalezen
+    'c.bignumbers.q': "كم العدد؟", // nieuw, nalezen
+    'c.bignumbers.a': "ثمانون. عددتها مرتين.", // nieuw, nalezen
+    'c.bignumbers': "45: الخمسة أولًا ثم الأربعون", // nieuw, nalezen
+    'c.bignumbers.b': "في الهولندية يُقال الرقم الأخير أولًا، كما في العربية: 45 هو «vijfenveertig». لكن من السهل الخلط بين 45 و54 بالهولندية. هل يتعلق الأمر بمبلغ أو وقت أو عنوان؟ من الأفضل كتابة الرقم وإظهاره. ويمكن أيضًا طلب كتابته.", // nieuw, nalezen
+    'c.bignumbers.p': "هل يمكن كتابة الرقم من فضلك؟", // nieuw, nalezen
+    'c.bignumbers.s': "الجملة المسموعة: «Het kost vijfenzestig euro». كم هذا؟", // nieuw, nalezen
+    'c.bignumbers.o1': "65 يورو.", // nieuw, nalezen
+    'c.bignumbers.o2': "56 يورو.", // nieuw, nalezen
+    'c.bignumbers.o3': "560 يورو.", // nieuw, nalezen
+    'c.bignumbers.w': "تُسمع الخمسة أولًا ثم الستون. معًا يكون العدد 65.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "عند الطبيب", // nieuw, nalezen
+    'l.symptoms': "وصف الأعراض", // nieuw, nalezen
+    'w.hoesten': "السعال", // nieuw, nalezen
+    'w.keelpijn': "ألم الحلق", // nieuw, nalezen
+    'w.oorpijn': "ألم الأذن", // nieuw, nalezen
+    'w.jeuk': "الحكة", // nieuw, nalezen
+    'w.pijnstiller': "مسكن الألم", // nieuw, nalezen
+    'w.allergisch': "لديه حساسية (الجسم يتفاعل بشكل سيئ مع شيء ما)", // nieuw, nalezen
+    's.symptoms.1': "أسعل منذ أسبوعين.", // nieuw, nalezen
+    's.symptoms.2': "ذراعي يحكّني.", // nieuw, nalezen
+    's.symptoms.3': "لدي حساسية من المكسرات.", // nieuw, nalezen
+    'c.symptoms.q': "منذ متى هذه الأعراض؟", // nieuw, nalezen
+    'c.symptoms.a': "منذ ثلاثة أيام. الحالة تسوء.", // nieuw, nalezen
+    'c.symptoms': "المساعدة تسأل عن سبب الاتصال", // nieuw, nalezen
+    'c.symptoms.b': "في معظم الأعراض يكون الاتصال أولًا بطبيب العائلة (huisarts). تسأل المساعدة عن المشكلة ومنذ متى بدأت. هذا أمر عادي: هكذا تعرف مدى الاستعجال. وهي أيضًا يجب أن تحفظ السر. ويمكن القول إن الموضوع خاص، إذا كان الحديث عن كل شيء بالهاتف غير مريح.", // nieuw, nalezen
+    'c.symptoms.p': "أريد موعدًا مع طبيب العائلة.", // nieuw, nalezen
+    'c.symptoms.s': "هناك اتصال هاتفي بالطبيب. تسأل المساعدة عن المشكلة. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.symptoms.o1': "قول المشكلة باختصار ومنذ متى بدأت.", // nieuw, nalezen
+    'c.symptoms.o2': "إنهاء المكالمة والذهاب مباشرة إلى المستشفى.", // nieuw, nalezen
+    'c.symptoms.o3': "القول إن هذا لا يخصها.", // nieuw, nalezen
+    'c.symptoms.w': "الجواب القصير يساعدها على تقديم مساعدة أفضل ومعرفة سرعة الموعد.", // nieuw, nalezen
+    'l.gpvisit': "عند طبيب العائلة", // nieuw, nalezen
+    'w.doktersassistente': "مساعدة الطبيب", // nieuw, nalezen
+    'w.verwijzing': "الإحالة (رسالة من طبيب العائلة إلى المستشفى)", // nieuw, nalezen
+    'w.specialist': "الطبيب المختص (طبيب في المستشفى لنوع واحد من المشاكل)", // nieuw, nalezen
+    'w.bloedprikken': "سحب الدم (للتحليل)", // nieuw, nalezen
+    'w.bijsluiter': "النشرة (الورقة داخل علبة الدواء)", // nieuw, nalezen
+    'w.onderzoek': "الفحص (الطبيب يرى ما المشكلة)", // nieuw, nalezen
+    's.gpvisit.1': "هل أحتاج إلى إحالة؟", // nieuw, nalezen
+    's.gpvisit.2': "كم مرة يجب أن آخذ هذا الدواء؟", // nieuw, nalezen
+    's.gpvisit.3': "هل يمكن الشرح مرة أخرى؟", // nieuw, nalezen
+    'c.gpvisit.q': { m: "هل تستخدم أدوية؟", f: "هل تستخدمين أدوية؟", x: "هل هناك أدوية مستخدمة؟" }, // nieuw, nalezen
+    'c.gpvisit.a': "نعم، حبة واحدة كل صباح.", // nieuw, nalezen
+    'c.gpvisit': "طبيب العائلة أولًا ثم المستشفى", // nieuw, nalezen
+    'c.gpvisit.b': "لزيارة طبيب مختص في المستشفى يجب عادة الحصول على إحالة من طبيب العائلة. زيارة طبيب العائلة لا تُحسب من التحمّل الذاتي (eigen risico). لكن تحليل الدم أو الدواء أو المستشفى قد يكلف مالًا إلى أن ينتهي مبلغ التحمّل. لذلك من الأفضل السؤال مسبقًا. هل الحالة طارئة؟ عندها لا حاجة إلى إحالة.", // nieuw, nalezen
+    'c.gpvisit.p': "هل يُحسب هذا من التحمّل الذاتي؟", // nieuw, nalezen
+    'c.gpvisit.s': "الركبة تؤلم منذ أسابيع، والمطلوب زيارة طبيب مختص. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.gpvisit.o1': "طلب موعد مع طبيب العائلة أولًا.", // nieuw, nalezen
+    'c.gpvisit.o2': "الذهاب ليلًا إلى قسم الطوارئ.", // nieuw, nalezen
+    'c.gpvisit.o3': "الاتصال بالرقم 112 وطلب طبيب مختص.", // nieuw, nalezen
+    'c.gpvisit.w': "كثيرًا ما يستطيع طبيب العائلة المساعدة، وإلا فإنه يكتب إحالة.", // nieuw, nalezen
+    'l.pregnancy': "انتظار مولود", // nieuw, nalezen
+    'w.zwangerschap': "الحمل", // nieuw, nalezen
+    'w.verloskundige': "القابلة (تساعد أثناء الحمل والولادة)", // nieuw, nalezen
+    'w.echo': "التصوير بالموجات (صورة للجنين في البطن)", // nieuw, nalezen
+    'w.bevallen': "الولادة", // nieuw, nalezen
+    'w.kraamzorg': "رعاية ما بعد الولادة في البيت (في الأيام الأولى)", // nieuw, nalezen
+    'w.consultatiebureau': "مركز رعاية الأطفال (يتابع نمو الطفل)", // nieuw, nalezen
+    's.pregnancy.1': "زوجتي حامل.", // nieuw, nalezen
+    's.pregnancy.2': "متى التصوير القادم؟", // nieuw, nalezen
+    's.pregnancy.3': "كيف أرتب رعاية ما بعد الولادة؟", // nieuw, nalezen
+    'c.pregnancy.q': "متى يولد الطفل؟", // nieuw, nalezen
+    'c.pregnancy.a': "في سبتمبر. إنه طفلنا الأول.", // nieuw, nalezen
+    'c.pregnancy': "مولود في الطريق؟ الاتصال بالقابلة مبكرًا", // nieuw, nalezen
+    'c.pregnancy.b': "في هولندا تتابع القابلة (verloskundige) الحمل العادي. يمكن الاتصال بها مباشرة دون إحالة. وفي الأيام الأولى بعد الولادة تأتي ممرضة إلى البيت للمساعدة (kraamzorg). يجب ترتيب ذلك مبكرًا، فقد لا يبقى مكان. وبعد ذلك تكون زيارة consultatiebureau مع الطفل.", // nieuw, nalezen
+    'c.pregnancy.p': "أريد موعدًا مع القابلة.", // nieuw, nalezen
+    'c.pregnancy.s': "هناك حمل جديد في العائلة. ما أول خطوة؟", // nieuw, nalezen
+    'c.pregnancy.o1': "الاتصال بقابلة وطلب موعد.", // nieuw, nalezen
+    'c.pregnancy.o2': "الانتظار حتى يقترب موعد الولادة.", // nieuw, nalezen
+    'c.pregnancy.o3': "الذهاب فورًا إلى consultatiebureau.", // nieuw, nalezen
+    'c.pregnancy.w': "القابلة تفحص مبكرًا هل كل شيء بخير، وتشرح ما يجب ترتيبه.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "إيجاد بيت والحفاظ عليه", // nieuw, nalezen
+    'l.homesearch': "البحث عن بيت", // nieuw, nalezen
+    'w.appartement': "الشقة", // nieuw, nalezen
+    'w.woningcorporatie': "شركة الإسكان (تؤجر بيوتًا بسعر مناسب)", // nieuw, nalezen
+    'w.socialehuur': "السكن الاجتماعي (بيوت بإيجار أقل)", // nieuw, nalezen
+    'w.wachtlijst': "قائمة الانتظار", // nieuw, nalezen
+    'w.makelaar': "وسيط العقارات (يبيع أو يؤجر البيوت)", // nieuw, nalezen
+    'w.bezichtiging': "معاينة البيت (زيارة لرؤية البيت)", // nieuw, nalezen
+    's.homesearch.1': "أبحث عن شقة من غرفتين.", // nieuw, nalezen
+    's.homesearch.2': "كم طول قائمة الانتظار؟", // nieuw, nalezen
+    's.homesearch.3': "متى المعاينة؟", // nieuw, nalezen
+    'c.homesearch.q': "هل اسمك في قائمة الانتظار؟", // nieuw, nalezen
+    'c.homesearch.a': "نعم، منذ السنة الماضية.", // nieuw, nalezen
+    'c.homesearch': "التسجيل اليوم، ولا دفع أبدًا قبل المعاينة", // nieuw, nalezen
+    'c.homesearch.b': "الانتظار للسكن الاجتماعي يستمر سنوات في الغالب. لذلك من الأفضل التسجيل في أقرب وقت، حتى دون رغبة في الانتقال الآن. لكل منطقة موقع خاص. ويجب الحذر من البيوت المعروضة على وسائل التواصل: لا دفع أبدًا قبل رؤية البيت ووجود عقد. من يطلب المال أولًا يكون في الغالب محتالًا.", // nieuw, nalezen
+    'c.homesearch.p': "أريد التسجيل للبحث عن بيت.", // nieuw, nalezen
+    'c.homesearch.s': "في الإنترنت شقة رخيصة. مبلغ الضمان مطلوب اليوم قبل المعاينة. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.homesearch.o1': "عدم الدفع، وطلب رؤية الشقة أولًا.", // nieuw, nalezen
+    'c.homesearch.o2': "الدفع بسرعة، وإلا يأخذها شخص آخر.", // nieuw, nalezen
+    'c.homesearch.o3': "دفع النصف الآن والباقي بعد المعاينة.", // nieuw, nalezen
+    'c.homesearch.w': "صاحب البيت الحقيقي يعرض البيت أولًا. ومن يدفع قبل ذلك يخسر ماله في الغالب.", // nieuw, nalezen
+    'l.rentproblem': "مشكلة في البيت", // nieuw, nalezen
+    'w.verhuurder': "صاحب البيت (الشخص أو الشركة التي تؤجر البيت)", // nieuw, nalezen
+    'w.huurverhoging': "زيادة الإيجار", // nieuw, nalezen
+    'w.huurcommissie': "لجنة الإيجارات (تقرر عند الخلاف مع صاحب البيت)", // nieuw, nalezen
+    'w.servicekosten': "رسوم الخدمات (مبلغ فوق الإيجار، مثلًا لتنظيف الدرج)", // nieuw, nalezen
+    'w.onderhoud': "الصيانة (إبقاء الشيء في حالة جيدة)", // nieuw, nalezen
+    'w.buren': "الجيران", // nieuw, nalezen
+    's.rentproblem.1': "التدفئة لا تعمل.", // nieuw, nalezen
+    's.rentproblem.2': "متى موعد التصليح؟", // nieuw, nalezen
+    's.rentproblem.3': "لا أفهم زيادة الإيجار.", // nieuw, nalezen
+    'c.rentproblem.q': "ما المشكلة في البيت؟", // nieuw, nalezen
+    'c.rentproblem.a': "يوجد عفن في غرفة النوم. لدي صور.", // nieuw, nalezen
+    'c.rentproblem': "شيء معطل؟ إبلاغ صاحب البيت كتابيًا", // nieuw, nalezen
+    'c.rentproblem.b': { m: "هل يوجد عفن أو تسرب أو تدفئة معطلة؟ يجب إبلاغ صاحب البيت بالبريد الإلكتروني أو برسالة، مع صور وتاريخ. من المهم الاحتفاظ بنسخة. ويمكن طلب التصليح خلال ستة أسابيع، أو أسرع في الحالات العاجلة. لا يحدث شيء؟ في كثير من البيوت يمكن اللجوء إلى Huurcommissie. ولا يجوز التوقف ببساطة عن دفع الإيجار، فقد يؤدي ذلك إلى فقدان البيت. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو Juridisch Loket.", f: "هل يوجد عفن أو تسرب أو تدفئة معطلة؟ يجب إبلاغ صاحب البيت بالبريد الإلكتروني أو برسالة، مع صور وتاريخ. من المهم الاحتفاظ بنسخة. ويمكن طلب التصليح خلال ستة أسابيع، أو أسرع في الحالات العاجلة. لا يحدث شيء؟ في كثير من البيوت يمكن اللجوء إلى Huurcommissie. ولا يجوز التوقف ببساطة عن دفع الإيجار، فقد يؤدي ذلك إلى فقدان البيت. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو Juridisch Loket.", x: "هل يوجد عفن أو تسرب أو تدفئة معطلة؟ يجب إبلاغ صاحب البيت بالبريد الإلكتروني أو برسالة، مع صور وتاريخ. من المهم الاحتفاظ بنسخة. ويمكن طلب التصليح خلال ستة أسابيع، أو أسرع في الحالات العاجلة. لا يحدث شيء؟ في كثير من البيوت يمكن اللجوء إلى Huurcommissie. ولا يجوز التوقف ببساطة عن دفع الإيجار، فقد يؤدي ذلك إلى فقدان البيت. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو Juridisch Loket." }, // nieuw, nalezen
+    'c.rentproblem.p': "سأرسل اليوم رسالة إلكترونية مع صور.", // nieuw, nalezen
+    'c.rentproblem.s': "التدفئة معطلة منذ أسبوع. تم الاتصال، لكن لم يحدث شيء. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.rentproblem.o1': "إرسال بريد إلكتروني بتاريخ والاحتفاظ بنسخة.", // nieuw, nalezen
+    'c.rentproblem.o2': "عدم دفع الإيجار حتى يعود الدفء.", // nieuw, nalezen
+    'c.rentproblem.o3': "الانتظار حتى الربيع، لأن الجو سيدفأ.", // nieuw, nalezen
+    'c.rentproblem.w': "الكتابة تثبت وقت الإبلاغ. وهذا مهم عند طلب المساعدة لاحقًا.", // nieuw, nalezen
+    'l.energybill': "فاتورة الطاقة", // nieuw, nalezen
+    'w.energierekening': "فاتورة الطاقة (للكهرباء والغاز)", // nieuw, nalezen
+    'w.gas': "الغاز (للطبخ والتدفئة)", // nieuw, nalezen
+    'w.energiecontract': "عقد الطاقة", // nieuw, nalezen
+    'w.termijnbedrag': "الدفعة الشهرية (تُدفع مقدمًا كل شهر)", // nieuw, nalezen
+    'w.verbruik': "الاستهلاك (كم يُستخدم)", // nieuw, nalezen
+    'w.zuinig': "موفّر، مقتصد (يستخدم ما يلزم فقط)", // nieuw, nalezen
+    's.energybill.1': { m: "أطفئ الضوء، هذا يوفّر.", f: "أطفئي الضوء، هذا يوفّر.", x: "يجب إطفاء الضوء، هذا يوفّر." }, // nieuw, nalezen
+    's.energybill.2': "دفعتي الشهرية مرتفعة جدًا.", // nieuw, nalezen
+    's.energybill.3': "كم نستهلك من الغاز؟", // nieuw, nalezen
+    'c.energybill.q': "لماذا فاتورتك مرتفعة هكذا؟", // nieuw, nalezen
+    'c.energybill.a': "كان شتاءً باردًا.", // nieuw, nalezen
+    'c.energybill': "فاتورة لا يمكن دفعها؟ الاتصال فورًا", // nieuw, nalezen
+    'c.energybill.b': "يُدفع كل شهر مبلغ ثابت للغاز والكهرباء. ومرة في السنة يظهر الاستهلاك الحقيقي. عندها يُعاد جزء من المال أو يجب دفع مبلغ إضافي. هل المبلغ كبير دفعة واحدة؟ يجب الاتصال فورًا بشركة الطاقة والسؤال عن الدفع بالتقسيط. البلدية أيضًا يمكنها المساعدة مجانًا.", // nieuw, nalezen
+    'c.energybill.p': "هل يمكنني الدفع بالتقسيط؟", // nieuw, nalezen
+    'c.energybill.s': "يجب دفع 400 يورو إضافية للطاقة. المبلغ غير متوفر. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.energybill.o1': "الاتصال فورًا والسؤال عن التقسيط.", // nieuw, nalezen
+    'c.energybill.o2': "وضع الرسالة جانبًا وعدم فتح الرسالة التالية.", // nieuw, nalezen
+    'c.energybill.o3': "اقتراض المال بسرعة من شخص في الإنترنت.", // nieuw, nalezen
+    'c.energybill.w': "كثيرًا ما توافق الشركات على التقسيط. ومع الانتظار تزيد التكاليف.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiD والإعانات", // nieuw, nalezen
+    'l.digidlogin': "حساب DigiD", // nieuw, nalezen
+    'w.digid': "DigiD (حساب الدخول إلى الدوائر الحكومية)", // nieuw, nalezen
+    'w.activeren': "التفعيل (جعله يعمل)", // nieuw, nalezen
+    'w.activeringscode': "رمز التفعيل (يصل في رسالة)", // nieuw, nalezen
+    'w.machtigen': "التوكيل (السماح لشخص بإنجاز أمر نيابة عن شخص آخر)", // nieuw, nalezen
+    'w.loket': "الشباك (مكان المساعدة في الدائرة)", // nieuw, nalezen
+    'w.berichtenbox': "صندوق الرسائل (لقراءة البريد الرقمي من الحكومة)", // nieuw, nalezen
+    's.digidlogin.1': "أريد طلب DigiD.", // nieuw, nalezen
+    's.digidlogin.2': "رمز التفعيل لم يصل بعد.", // nieuw, nalezen
+    's.digidlogin.3': "إلى أي شباك يجب أن أذهب؟", // nieuw, nalezen
+    'c.digidlogin.q': "هل يمكنني استخدام DigiD الخاص بك قليلًا؟", // nieuw, nalezen
+    'c.digidlogin.a': "لا، إنه لي وحدي.", // nieuw, nalezen
+    'c.digidlogin': "هل المساعدة مطلوبة؟ التوكيل أفضل من مشاركة DigiD", // nieuw, nalezen
+    'c.digidlogin.b': "بواسطة DigiD يمكن الدخول إلى الدوائر الحكومية والضرائب والتأمين الصحي. من لديه DigiD الخاص بك يستطيع تغيير إعاناتك ورؤية بياناتك. لذلك لا يجوز إعطاؤه لأحد، حتى للعائلة. هل المطلوب مساعدة من شخص؟ يمكن توكيله (machtigen)، وعندها يستخدم DigiD الخاص به. وكثير من المكتبات تساعد مجانًا.", // nieuw, nalezen
+    'c.digidlogin.p': "لا أعطي DigiD الخاص بي لأحد.", // nieuw, nalezen
+    'c.digidlogin.s': "صديق يريد ملء استمارة نيابة عنك ويطلب كلمة سر DigiD. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.digidlogin.o1': "الدخول دون إعطاء كلمة السر، ثم ملؤها معًا.", // nieuw, nalezen
+    'c.digidlogin.o2': "إرسال كلمة السر في رسالة.", // nieuw, nalezen
+    'c.digidlogin.o3': "كتابتها على ورقة لوقت لاحق.", // nieuw, nalezen
+    'c.digidlogin.w': "هكذا تبقى البيانات تحت سيطرتك، ومع ذلك تأتي المساعدة.", // nieuw, nalezen
+    'l.childmoney': "إعانة الأطفال والإعانات الأخرى", // nieuw, nalezen
+    'w.kinderbijslag': "إعانة الأطفال (مال للوالدين من SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "إعانة رعاية الأطفال (لجزء من التكاليف)", // nieuw, nalezen
+    'w.kwartaal': "ربع السنة (ثلاثة أشهر)", // nieuw, nalezen
+    'w.schatten': "التقدير (قول المبلغ تقريبًا)", // nieuw, nalezen
+    'w.stopzetten': "الإيقاف، الإلغاء (لإعانة أو اشتراك)", // nieuw, nalezen
+    'w.ouders': "الوالدان", // nieuw, nalezen
+    's.childmoney.1': "هل لدي حق في إعانة؟", // nieuw, nalezen
+    's.childmoney.2': "أريد طلب إعانة الأطفال.", // nieuw, nalezen
+    's.childmoney.3': "ارتفع دخلي.", // nieuw, nalezen
+    'c.childmoney.q': "كم دخلك هذه السنة؟", // nieuw, nalezen
+    'c.childmoney.a': "لا أعرف بالضبط. أقدّره.", // nieuw, nalezen
+    'c.childmoney': "دخل أعلى؟ يجب الإبلاغ، وإلا يُطلب المال لاحقًا", // nieuw, nalezen
+    'c.childmoney.b': { m: "الإعانة (toeslag) تساعد في تكاليف مثل الإيجار أو التأمين الصحي أو رعاية الأطفال. يتوقف مبلغها على الدخل وعلى من يسكن في البيت. هل سيزيد الدخل أو سينتقل شخص إلى البيت؟ يجب الإبلاغ خلال أربعة أسابيع، وإلا فقد يجب إرجاع مبلغ كبير لاحقًا. إعانة الأطفال شيء آخر: تُطلب من SVB ولا تتوقف على الدخل. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو Juridisch Loket.", f: "الإعانة (toeslag) تساعد في تكاليف مثل الإيجار أو التأمين الصحي أو رعاية الأطفال. يتوقف مبلغها على الدخل وعلى من يسكن في البيت. هل سيزيد الدخل أو سينتقل شخص إلى البيت؟ يجب الإبلاغ خلال أربعة أسابيع، وإلا فقد يجب إرجاع مبلغ كبير لاحقًا. إعانة الأطفال شيء آخر: تُطلب من SVB ولا تتوقف على الدخل. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو Juridisch Loket.", x: "الإعانة (toeslag) تساعد في تكاليف مثل الإيجار أو التأمين الصحي أو رعاية الأطفال. يتوقف مبلغها على الدخل وعلى من يسكن في البيت. هل سيزيد الدخل أو سينتقل شخص إلى البيت؟ يجب الإبلاغ خلال أربعة أسابيع، وإلا فقد يجب إرجاع مبلغ كبير لاحقًا. إعانة الأطفال شيء آخر: تُطلب من SVB ولا تتوقف على الدخل. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو Juridisch Loket." }, // nieuw, nalezen
+    'c.childmoney.p': "أريد الإبلاغ عن دخلي الجديد.", // nieuw, nalezen
+    'c.childmoney.s': "ساعات عملك ستزيد. لديك إعانة إيجار. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.childmoney.o1': "الإبلاغ فورًا عن الدخل الجديد.", // nieuw, nalezen
+    'c.childmoney.o2': "انتظار رسالة من دائرة الضرائب.", // nieuw, nalezen
+    'c.childmoney.o3': "الإبلاغ في نهاية السنة.", // nieuw, nalezen
+    'c.childmoney.w': "عندها يعود المبلغ صحيحًا، ولا تأتي لاحقًا فاتورة كبيرة.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "الأمان في البيت", // nieuw, nalezen
+    'l.homesafe': "عندما لا يكون البيت آمنًا", // nieuw, nalezen
+    'w.ruzie': "الشجار (بالكلام)", // nieuw, nalezen
+    'w.slaan': "الضرب", // nieuw, nalezen
+    'w.verbieden': "المنع (قول إن شيئًا ما غير مسموح)", // nieuw, nalezen
+    'w.opsluiten': "حبس شخص", // nieuw, nalezen
+    'w.huilen': "البكاء", // nieuw, nalezen
+    'w.huiselijkgeweld': "العنف المنزلي (عنف من الشريك أو العائلة)", // nieuw, nalezen
+    's.homesafe.1': "أخاف من العودة إلى البيت.", // nieuw, nalezen
+    's.homesafe.2': "هذا ليس ذنبي.", // nieuw, nalezen
+    's.homesafe.3': "هل يمكنني التحدث مع شخص؟", // nieuw, nalezen
+    'c.homesafe.q': "هل كل شيء بخير في البيت؟", // nieuw, nalezen
+    'c.homesafe.a': "لا، ليس بخير. أريد أن أتحدث.", // nieuw, nalezen
+    'c.homesafe': "البيت غير آمن؟ Veilig Thuis تستمع ليلًا ونهارًا", // nieuw, nalezen
+    'c.homesafe.b': "الضرب أو التهديد أو حبس شخص أو أخذ ماله غير مسموح أبدًا، حتى من الشريك أو العائلة. هذا ليس ذنبك. يمكن الاتصال مجانًا بـ Veilig Thuis ليلًا ونهارًا: 0800-2000. لا يجب ذكر الاسم. هل يوجد خطر الآن؟ يجب الاتصال بالرقم 112.", // nieuw, nalezen
+    'c.homesafe.p': "أحتاج إلى مساعدة. لست في أمان.", // nieuw, nalezen
+    'c.homesafe.s': "صديقة تحكي أن شريكها يضربها. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.homesafe.o1': "الاستماع إليها وإخبارها عن Veilig Thuis.", // nieuw, nalezen
+    'c.homesafe.o2': "القول إن هذا أمر خاص.", // nieuw, nalezen
+    'c.homesafe.o3': "الذهاب إلى شريكها والغضب عليه.", // nieuw, nalezen
+    'c.homesafe.w': "القرار لها فيما تفعل. الاستماع ومعرفة مكان المساعدة يساعدان كثيرًا. ويمكنك أيضًا الاتصال لطلب نصيحة.", // nieuw, nalezen
+    'l.safehelp': "الحصول على مساعدة", // nieuw, nalezen
+    'w.wijkteam': "فريق الحي (يساعد مجانًا في مشاكل البيت)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "الأخصائي الاجتماعي، الأخصائية الاجتماعية", // nieuw, nalezen
+    'w.opvang': "الملجأ (مكان آمن لفترة)", // nieuw, nalezen
+    'w.scheiding': "الطلاق، الانفصال", // nieuw, nalezen
+    'w.aangiftedoen': "تقديم بلاغ (عند الشرطة)", // nieuw, nalezen
+    'w.steunen': "الدعم", // nieuw, nalezen
+    's.safehelp.1': "هل هذا الحديث سري؟", // nieuw, nalezen
+    's.safehelp.2': "أريد تقديم بلاغ.", // nieuw, nalezen
+    's.safehelp.3': "أين يمكنني أن أنام هذه الليلة؟", // nieuw, nalezen
+    'c.safehelp.q': { m: "هل تريد أن يذهب معك شخص؟", f: "هل تريدين أن يذهب معكِ شخص؟", x: "هل هناك رغبة في ذهاب شخص معك؟" }, // nieuw, nalezen
+    'c.safehelp.a': "نعم، من فضلك. لا أفضّل الذهاب وحدي.", // nieuw, nalezen
+    'c.safehelp': "خوف على تصريح الإقامة؟ طلب النصيحة أولًا", // nieuw, nalezen
+    'c.safehelp.b': { m: "يبقى بعض الناس مع شريك عنيف لأن تصريح إقامتهم مرتبط به. توجد قواعد خاصة لضحايا العنف المنزلي: أحيانًا يمكن الحصول على تصريح مستقل. لذلك لا يجوز أن يكون هذا سببًا للتخويف. يمكن سؤال Veilig Thuis أو المحامي عما ينطبق على حالتك. والملجأ يمكن أن يوفر مكانًا آمنًا للنوم، مع الأطفال أيضًا. معلومات عامة. لوضعك أنت: اسأل صاحب العمل أو النقابة أو Juridisch Loket.", f: "يبقى بعض الناس مع شريك عنيف لأن تصريح إقامتهم مرتبط به. توجد قواعد خاصة لضحايا العنف المنزلي: أحيانًا يمكن الحصول على تصريح مستقل. لذلك لا يجوز أن يكون هذا سببًا للتخويف. يمكن سؤال Veilig Thuis أو المحامي عما ينطبق على حالتك. والملجأ يمكن أن يوفر مكانًا آمنًا للنوم، مع الأطفال أيضًا. معلومات عامة. لوضعك أنت: اسألي صاحب العمل أو النقابة أو Juridisch Loket.", x: "يبقى بعض الناس مع شريك عنيف لأن تصريح إقامتهم مرتبط به. توجد قواعد خاصة لضحايا العنف المنزلي: أحيانًا يمكن الحصول على تصريح مستقل. لذلك لا يجوز أن يكون هذا سببًا للتخويف. يمكن سؤال Veilig Thuis أو المحامي عما ينطبق على حالتك. والملجأ يمكن أن يوفر مكانًا آمنًا للنوم، مع الأطفال أيضًا. معلومات عامة. للوضع الشخصي: يمكن سؤال صاحب العمل أو النقابة أو Juridisch Loket." }, // nieuw, nalezen
+    'c.safehelp.p': "هل يمكنني التحدث مع محامٍ؟", // nieuw, nalezen
+    'c.safehelp.s': "يقول شخص في البيت: «المغادرة تعني الطرد من البلد». ما التصرف الجيد؟", // nieuw, nalezen
+    'c.safehelp.o1': "سؤال Veilig Thuis أو محامٍ هل هذا صحيح.", // nieuw, nalezen
+    'c.safehelp.o2': "تصديق ذلك وعدم الحديث عنه بعد الآن.", // nieuw, nalezen
+    'c.safehelp.o3': "تسليم جواز السفر حتى يبقى الجو هادئًا.", // nieuw, nalezen
+    'c.safehelp.w': "التهديد ليس مثل القانون. من يعرف القواعد يستطيع أن يشرح ما الممكن.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "في حالة الطوارئ", // nieuw, nalezen
+    'l.nlalert': "تحذير على الهاتف", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (تحذير من الحكومة على الهاتف)", // nieuw, nalezen
+    'w.binnenblijven': "البقاء في الداخل", // nieuw, nalezen
+    'w.nieuws': "الأخبار", // nieuw, nalezen
+    'w.evacueren': "الإخلاء (مغادرة مكان خطير)", // nieuw, nalezen
+    'w.ramp': "الكارثة", // nieuw, nalezen
+    'w.overstroming': "الفيضان", // nieuw, nalezen
+    's.nlalert.1': "يجب البقاء في الداخل وإغلاق النوافذ.", // nieuw, nalezen
+    's.nlalert.2': "ماذا في الرسالة؟", // nieuw, nalezen
+    's.nlalert.3': "يجب تحذير الجيران أيضًا.", // nieuw, nalezen
+    'c.nlalert.q': "هاتفي يصدر صوتًا عاليًا. ما هذا؟", // nieuw, nalezen
+    'c.nlalert.a': "هذا NL-Alert. يجب قراءة الرسالة.", // nieuw, nalezen
+    'c.nlalert': "يخبر NL-Alert بما يحدث وبما يجب فعله", // nieuw, nalezen
+    'c.nlalert.b': "هل يوجد خطر قريب، مثل دخان حريق كبير؟ عندها يصدر الهاتف صوتًا عاليًا وتظهر رسالة: NL-Alert. فيها ما يحدث وما يجب فعله. يجب التنفيذ فورًا ومساعدة من لا يستطيع القراءة. أحيانًا يكون الأمر تجربة، وعندها تقول الرسالة إنه لا يجب فعل شيء.", // nieuw, nalezen
+    'c.nlalert.p': "ماذا يجب أن نفعل الآن؟", // nieuw, nalezen
+    'c.nlalert.s': "وصل NL-Alert، لكن النص الهولندي غير مفهوم. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.nlalert.o1': "سؤال شخص فورًا أو ترجمة النص.", // nieuw, nalezen
+    'c.nlalert.o2': "إغلاقه، لأنه بالتأكيد إعلان.", // nieuw, nalezen
+    'c.nlalert.o3': "الاتصال بالرقم 112 والسؤال عن معنى الرسالة.", // nieuw, nalezen
+    'c.nlalert.w': "قد تكون الرسالة مهمة للسلامة. والرقم 112 فقط عندما يحتاج شخص إلى مساعدة فورية.", // nieuw, nalezen
+    'l.emergencykit': "الاستعداد لثلاثة أيام", // nieuw, nalezen
+    'w.noodpakket': "حقيبة الطوارئ (أشياء لوقت انقطاع الكهرباء أو الماء)", // nieuw, nalezen
+    'w.stroomuitval': "انقطاع الكهرباء", // nieuw, nalezen
+    'w.radio': "الراديو", // nieuw, nalezen
+    'w.deken': "البطانية", // nieuw, nalezen
+    'w.houdbaar': "طويل الصلاحية (لا يفسد بسرعة)", // nieuw, nalezen
+    'w.powerbank': "الشاحن المتنقل (يشحن الهاتف دون مقبس)", // nieuw, nalezen
+    's.emergencykit.1': "انقطعت الكهرباء.", // nieuw, nalezen
+    's.emergencykit.2': "هل لديك مصباح يدوي؟", // nieuw, nalezen
+    's.emergencykit.3': "لدينا ماء لثلاثة أيام.", // nieuw, nalezen
+    'c.emergencykit.q': "هل لديك حقيبة طوارئ في البيت؟", // nieuw, nalezen
+    'c.emergencykit.a': "نعم، فيها ماء وطعام وراديو.", // nieuw, nalezen
+    'c.emergencykit': "ماء وطعام لثلاثة أيام", // nieuw, nalezen
+    'c.emergencykit.b': "تطلب الحكومة من الجميع الاستعداد لثلاثة أيام دون كهرباء أو ماء. من الأفضل جمع هذه الأشياء في البيت: ماء (ثلاثة لترات للشخص في اليوم)، وطعام طويل الصلاحية، ومصباح يدوي، وراديو ببطاريات، وبطانيات دافئة وبعض النقود. لا يجب شراء كل شيء دفعة واحدة. ومن الجيد الاتفاق مع العائلة على مكان للقاء.", // nieuw, nalezen
+    'c.emergencykit.p': "هل لدينا ماء كافٍ في البيت؟", // nieuw, nalezen
+    'c.emergencykit.s': "المطلوب تجهيز حقيبة طوارئ، لكن المال قليل. ما التصرف الجيد؟", // nieuw, nalezen
+    'c.emergencykit.o1': "البدء بالماء وشراء شيء واحد كل أسبوع.", // nieuw, nalezen
+    'c.emergencykit.o2': "اقتراض المال وشراء كل شيء هذا الأسبوع.", // nieuw, nalezen
+    'c.emergencykit.o3': "عدم فعل شيء، لأن هذا لا يحدث هنا أبدًا.", // nieuw, nalezen
+    'c.emergencykit.w': "كثيرًا ما تكون أشياء عديدة موجودة في البيت. كل خطوة صغيرة تساعد.", // nieuw, nalezen
   },
 };
 

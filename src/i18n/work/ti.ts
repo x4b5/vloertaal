@@ -6699,6 +6699,462 @@ const t: CultureTranslation = {
     'c.passon.o2': { m: "ምምሕዳር ከተማ ብዛዕብኡ ክሳብ ዝሓትት ተጸበ።", f: "ምምሕዳር ከተማ ብዛዕብኡ ክሳብ ዝሓትት ተጸበዪ።", x: "ምምሕዳር ከተማ ብዛዕብኡ ክሳብ ዝሓትት ተጸበዩ።" }, // nieuw, nalezen
     'c.passon.o3': { m: "ድሕሪ እታ ናይ መጀመርታ ወርሒ ስራሕካ ሓብር።", f: "ድሕሪ እታ ናይ መጀመርታ ወርሒ ስራሕኪ ሓብሪ።", x: "ድሕሪ እታ ናይ መጀመርታ ወርሒ ስራሕኩም ሓብሩ።" }, // nieuw, nalezen
     'c.passon.w': { m: "ሽዑ ምምሕዳር ከተማ ነቲ ትኽክለኛ መጠን ብግዜኡ ክጽብጽቦ ይኽእል፡ ደሓር ድማ ክትመልሶ ኣየድልየካን።", f: "ሽዑ ምምሕዳር ከተማ ነቲ ትኽክለኛ መጠን ብግዜኡ ክጽብጽቦ ይኽእል፡ ደሓር ድማ ክትመልስዮ ኣየድልየክን።", x: "ሽዑ ምምሕዳር ከተማ ነቲ ትኽክለኛ መጠን ብግዜኡ ክጽብጽቦ ይኽእል፡ ደሓር ድማ ክትመልስዎ ኣየድልየኩምን።" }, // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'u.family': "ብዛዕባ ርእስን ስድራቤትን", // nieuw, nalezen
+    'l.aboutme': "ብዛዕባ ርእሲ ምዝራብ", // nieuw, nalezen
+    'w.wonen': "ምንባር (ኣብ ሓደ ቦታ)", // nieuw, nalezen
+    'w.taal': "ቋንቋ", // nieuw, nalezen
+    'w.hobby': "ትርፊ ግዜ ስራሕ (ኣብ ትርፊ ግዜ ደስ ዝብል ነገር)", // nieuw, nalezen
+    'w.muziek': "ሙዚቃ", // nieuw, nalezen
+    'w.voetballen': "ኩዕሶ እግሪ ምጽዋት", // nieuw, nalezen
+    'w.leeftijd': "ዕድመ", // nieuw, nalezen
+    's.aboutme.1': "ኣብ ኡትረኽት እነብር።", // nieuw, nalezen
+    's.aboutme.2': "ክልተ ቋንቋ እዛረብ።", // nieuw, nalezen
+    's.aboutme.3': "ኣብ ትርፊ ግዜይ ሙዚቃ እፈቱ።", // nieuw, nalezen
+    'c.aboutme.q': { m: "ካበይ ኢኻ?", f: "ካበይ ኢኺ?", x: "ካበይ ኢኹም?" }, // nieuw, nalezen
+    'c.aboutme.a': "ካብ ሞሮኮ። ሕጂ ኣብ ብረዳ እነብር።", // nieuw, nalezen
+    'c.aboutme': "ሕቶ ብሕቶ ምምላስ", // nieuw, nalezen
+    'c.aboutme.b': "ሓደስቲ ሰባት መብዛሕትኡ ግዜ ብዛዕባ ሃገርን ትርፊ ግዜን ይሓቱ። እዚ ዕላል ንምጅማር ጽቡቕ መንገዲ እዩ። ሓጺር መልሲ ምሃብ፡ ድሕሪኡ ድማ ተመሳሳሊ ሕቶ ምሕታት ይከኣል። ከምዚ ሰባት ይፋለጡ።", // nieuw, nalezen
+    'c.aboutme.p': { m: "ንስኻኸ? እንታይ ምግባር ትፈቱ?", f: "ንስኺኸ? እንታይ ምግባር ትፈትዊ?", x: "ንስኹምከ? እንታይ ምግባር ትፈትዉ?" }, // nieuw, nalezen
+    'c.aboutme.s': "ኣብ ዕረፍቲ ሓደ ሰብ ብዛዕባ ትርፊ ግዜ ይሓትት። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.aboutme.o1': "ሓጺር ነገር ምንጋርን ተመሳሳሊ ሕቶ ምሕታትን።", // nieuw, nalezen
+    'c.aboutme.o2': "«እወ» ጥራይ ኢልካ ናብ ተሌፎን ምምላስ።", // nieuw, nalezen
+    'c.aboutme.o3': "እዚ ንቡር ሕቶ ኣይኮነን ምባል።", // nieuw, nalezen
+    'c.aboutme.w': "ሕቶ ምምላስ ተገዳስነት የርኢ። ሽዑ እቲ ዕላል ባዕሉ ይቕጽል።", // nieuw, nalezen
+    'l.myfamily': "ስድራቤት", // nieuw, nalezen
+    'w.moeder': "ኣደ", // nieuw, nalezen
+    'w.vader': "ኣቦ", // nieuw, nalezen
+    'w.broer': "ሓው", // nieuw, nalezen
+    'w.zus': "ሓፍቲ", // nieuw, nalezen
+    'w.zoon': "ወዲ (ውላድ)", // nieuw, nalezen
+    'w.dochter': "ጓል (ውላድ)", // nieuw, nalezen
+    's.myfamily.1': "ሓፍተይ ኣብ ፖላንድ ትነብር።", // nieuw, nalezen
+    's.myfamily.2': "ሓወይ ኣብ ህንጻ ይሰርሕ።", // nieuw, nalezen
+    's.myfamily.3': "ጓለይ ሓሙሽተ ዓመታ እዩ።", // nieuw, nalezen
+    'c.myfamily.q': { m: "ኣሕዋት ኣለዉኻ ዶ?", f: "ኣሕዋት ኣለዉኺ ዶ?", x: "ኣሕዋት ኣለዉኹም ዶ?" }, // nieuw, nalezen
+    'c.myfamily.a': "እወ፡ ሓደ ሓውን ክልተ ኣሓትን።", // nieuw, nalezen
+    'c.myfamily': "እንታይ ከም ዝንገር ናይ ገዛእ ርእሲ ምርጫ እዩ", // nieuw, nalezen
+    'c.myfamily.b': "ብዙሓት ሰባት ኣብ ዕረፍቲ ብዛዕባ ስድራቤቶም ይዛረቡ። ሕቶ ብዛዕባ ስድራቤት መብዛሕትኡ ግዜ ብሕያውነት እዩ። ግን ኩሉ ክንገር ግድን ኣይኮነን። ብሕታዊ ድዩ ወይ የቐንዙ? ሽዑ ብሕያውነት ምንጋሩ ይከኣል።", // nieuw, nalezen
+    'c.myfamily.p': "ብዛዕባኡ እንተ ዘይተዛረብኩ ይሓይሸኒ።", // nieuw, nalezen
+    'c.myfamily.s': "ሓደ ሰብ ብዛዕባ ስድራቤት ይሓትት። ብዛዕባኡ ምዝራብ ኣይድለን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.myfamily.o1': "ብዛዕባኡ ዘይምዝራብ ከም ዝሓይሽ ብሕያውነት ምንጋር።", // nieuw, nalezen
+    'c.myfamily.o2': "ምቑጣዕ፡ ምኽንያቱ ንማንም ኣይምልከቶን።", // nieuw, nalezen
+    'c.myfamily.o3': "ኩሉ ምንጋር፡ ምኽንያቱ መልሲ ግድን እዩ።", // nieuw, nalezen
+    'c.myfamily.w': "እንታይ ከም ዝካፈል ውሳነ ናይ ዝንገሮ ሰብ እዩ። ሓንቲ ሕያወይቲ ምሉእ ሓሳብ ትኣክል፡ ሰባት ድማ የኽብርዋ።", // nieuw, nalezen
+    'l.together': "መጻምዲ፡ ቆልዑን ኣዕሩኽን", // nieuw, nalezen
+    'w.getrouwd': "ምርዑው፡ ምርዕውቲ", // nieuw, nalezen
+    'w.gescheiden': "ዝተፋትሐ፡ ዝተፋትሐት", // nieuw, nalezen
+    'w.vriend': "ዓርኪ (ከምኡ'ውን፡ ናይ ፍቕሪ ዓርኪ)", // nieuw, nalezen
+    'w.kinderen': "ቆልዑ", // nieuw, nalezen
+    'w.baby': "ህጻን", // nieuw, nalezen
+    'w.oma': "ዓባይ (ኣደ ኣደ ወይ ኣደ ኣቦ)", // nieuw, nalezen
+    's.together.1': { m: "ምርዑው እየ።", f: "ምርዕውቲ እየ።", x: "ሓዳር ኣሎኒ።" }, // nieuw, nalezen
+    's.together.2': "ሰለስተ ደቂ ኣለዉና።", // nieuw, nalezen
+    's.together.3': "ዓባየይ ምሳና ትነብር።", // nieuw, nalezen
+    'c.together.q': { m: "ኣብ ቀዳመ ሰንበት እንታይ ትገብር?", f: "ኣብ ቀዳመ ሰንበት እንታይ ትገብሪ?", x: "ኣብ ቀዳመ ሰንበት እንታይ ትገብሩ?" }, // nieuw, nalezen
+    'c.together.a': "ናብ ሓደ ዓርከይ እኸይድ። ህጻን ወሊዱ።", // nieuw, nalezen
+    'c.together': "ህጻን ተወሊዱ፡ እንቋዕ ደስ በለካ ምባልን መዓስ ምምጻእ ከም ዝከኣል ምሕታትን", // nieuw, nalezen
+    'c.together.b': "ሓደ ሰብ ህጻን ወሊዱ? «gefeliciteerd» ምባል ወይ ካርድ ምስዳድ ይከኣል። ኣብ ሆላንድ ከይሓበርካ ኣይብጻሕን፡ መጀመርታ መዓስ ምምጻእ ከም ዝከኣል ምሕታት ይሓይሽ። መብዛሕትኡ ግዜ ደረቕ ባኒ ምስ ቀያሕቲ፡ ሰማያውያን ወይ ጸዓዱ ናእሽቱ ሽኮር ይቐርብ። ንእሽቶ ህያብ ጽቡቕ እዩ፡ ግን ግድን ኣይኮነን።", // nieuw, nalezen
+    'c.together.p': "እንቋዕ ደስ በለኩም! መዓስ ክመጽእ እኽእል?", // nieuw, nalezen
+    'c.together.s': "ሓደ ዓርኪ ትማሊ ህጻን ወሊዱ። እቲ ህጻን ክትርእይዎ ደስ ይብል። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.together.o1': "እንቋዕ ደስ በለኩም ምባልን ጽቡቕ ግዜ ምሕታትን።", // nieuw, nalezen
+    'c.together.o2': "ሎሚ ምሸት ምስ ምሉእ ስድራቤት ምኻድ።", // nieuw, nalezen
+    'c.together.o3': "ክሳብ ዳግማይ ርክብ ምንም ዘይምባል።", // nieuw, nalezen
+    'c.together.w': "እተን ቀዳሞት መዓልታት ስራሕ ዝበዝሐንን ኣድከምትን እየን። ብቖጸራ ብሓቂ ግዜ ይህሉ።", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'u.groceries': "ኣስቤዛን ክዳንን", // nieuw, nalezen
+    'l.foodday': "ናይ መዓልታዊ ምግቢ", // nieuw, nalezen
+    'w.brood': "ባኒ", // nieuw, nalezen
+    'w.melk': "ጸባ", // nieuw, nalezen
+    'w.kaas': "ፎርማጆ", // nieuw, nalezen
+    'w.groente': "ኣሕምልቲ", // nieuw, nalezen
+    'w.fruit': "ፍሩታ", // nieuw, nalezen
+    'w.rijst': "ሩዝ", // nieuw, nalezen
+    's.foodday.1': "ባኒ ከምጽእ እየ።", // nieuw, nalezen
+    's.foodday.2': { m: "ፍሩታ እውን ትደሊ ዶ?", f: "ፍሩታ እውን ትደልዪ ዶ?", x: "ፍሩታ እውን ትደልዩ ዶ?" }, // nieuw, nalezen
+    's.foodday.3': "ጸባ ተወዲኡ።", // nieuw, nalezen
+    'c.foodday.q': { m: "ኣብ ዕረፍቲ እንታይ ትበልዕ?", f: "ኣብ ዕረፍቲ እንታይ ትበልዒ?", x: "ኣብ ዕረፍቲ እንታይ ትበልዑ?" }, // nieuw, nalezen
+    'c.foodday.a': { m: "ባኒ ምስ ፎርማጆ። ንስኻኸ?", f: "ባኒ ምስ ፎርማጆ። ንስኺኸ?", x: "ባኒ ምስ ፎርማጆ። ንስኹምከ?" }, // nieuw, nalezen
+    'c.foodday': "ምሳሕ ኣብዚ መብዛሕትኡ ግዜ ዝሑል እዩ", // nieuw, nalezen
+    'c.foodday.b': "ብዙሓት ሰባት ኣብ ሆላንድ ኣብ ምሳሕ ባኒ ይበልዑ፡ መብዛሕትኡ ግዜ ምስ ፎርማጆ። ውዑይ ምግቢ መብዛሕትኡ ግዜ ምሸት እዩ፡ ከባቢ ሰዓት ሽዱሽተ። ብርግጽ ዝተደልየ ምግቢ ምብላዕ ይከኣል። ቅድሚ ምብላዕ ሰባት ንሓድሕዶም «eet smakelijk» ይብሉ።", // nieuw, nalezen
+    'c.foodday.p': "ጥዑም መግቢ!", // nieuw, nalezen
+    'c.foodday.s': "ኣብ ጣውላ ኮፍ ተባሂሉ ኣሎ። እቶም ካልኦት ሕጂ ምብላዕ ይጅምሩ ኣለዉ። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.foodday.o1': "«eet smakelijk» ምባል፡ ድሕሪኡ ምብላዕ።", // nieuw, nalezen
+    'c.foodday.o2': "ክሳብ ኩሎም ምብላዕ ዝውድኡ ምጽባይ።", // nieuw, nalezen
+    'c.foodday.o3': "ነቲ ምግቢ ሒዝካ ኣብ ካልእ ቦታ ኮፍ ምባል።", // nieuw, nalezen
+    'c.foodday.w': "እዚ ንእሽቶን ሕያወይን ልምዲ እዩ። መብዛሕትኡ ግዜ «jij ook» ወይ «dank je» ይምለስ።", // nieuw, nalezen
+    'l.supermarket': "ኣብ ሱፐርማርከት", // nieuw, nalezen
+    'w.supermarkt': "ሱፐርማርከት", // nieuw, nalezen
+    'w.boodschappen': "ኣስቤዛ (ንገዛ ዝግዛእ ነገር)", // nieuw, nalezen
+    'w.boodschappenlijstje': "ዝርዝር ኣስቤዛ", // nieuw, nalezen
+    'w.mandje': "ዘንቢል", // nieuw, nalezen
+    'w.zelfscankassa': "ናይ ገዛእ ርእሲ ካሳ (ብዘይ ሰራሕተኛ ምስካንን ምኽፋልን)", // nieuw, nalezen
+    'w.goedkoop': "ሕሳር", // nieuw, nalezen
+    's.supermarket.1': "ሩዝ ኣበይ ኣሎ?", // nieuw, nalezen
+    's.supermarket.2': "ድሕሪ ስራሕ ኣስቤዛ እገብር።", // nieuw, nalezen
+    's.supermarket.3': "እዚ ፎርማጆ ሕሳር እዩ።", // nieuw, nalezen
+    'c.supermarket.q': { m: "ቅብሊት ትደሊ ዶ?", f: "ቅብሊት ትደልዪ ዶ?", x: "ቅብሊት ትደልዩ ዶ?" }, // nieuw, nalezen
+    'c.supermarket.a': "እወ በጃኹም። ፌስታል እውን በጃኹም።", // nieuw, nalezen
+    'c.supermarket': "ኣብ ናይ ገዛእ ርእሲ ካሳ ምርመራ ንቡር እዩ", // nieuw, nalezen
+    'c.supermarket.b': "ኣብ ብዙሓት ሱፐርማርከት ብዘይ ሰራሕተኛ ምስካንን ምኽፋልን ይከኣል። ሓደ ሓደ ግዜ ሓደ ሰራሕተኛ ንገለ ኣቕሑ ይርኢ። እዚ ብኣጋጣሚ እዩ፡ ንኹሉ ሰብ ድማ የጋጥም። ኣብ ምስካን ጌጋ ኣጋጢሙ? ብቕጽበት ምንጋሩ ይሓይሽ፡ ሽዑ ብሓባር ይፍታሕ።", // nieuw, nalezen
+    'c.supermarket.p': "ኣብ ምስካን ክትሕግዙኒ ትኽእሉ ዶ?", // nieuw, nalezen
+    'c.supermarket.s': "ኣብ ናይ ገዛእ ርእሲ ካሳ ሓደ ነገር ከም ዘይተሰከነ ይርአ። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.supermarket.o1': "ቅድሚ ምኽፋል ካብ ሰራሕተኛ ሓገዝ ምሕታት።", // nieuw, nalezen
+    'c.supermarket.o2': "ከፊልካ ምኻድ፡ ምኽንያቱ ሓደ ነገር ጥራይ እዩ።", // nieuw, nalezen
+    'c.supermarket.o3': "ኩሉ ኣቕሑ ገዲፍካ ምኻድ።", // nieuw, nalezen
+    'c.supermarket.w': "ነፍሲ ወከፍ ሰብ ሓደ ሓደ ግዜ ይጋገ። ብቕጽበት እንተ ተነጊሩ ጸገም የለን።", // nieuw, nalezen
+    'l.clothes': "ክዳን ምግዛእ", // nieuw, nalezen
+    'w.kleren': "ክዳን", // nieuw, nalezen
+    'w.broek': "ስረ", // nieuw, nalezen
+    'w.trui': "ጎልፎ", // nieuw, nalezen
+    'w.schoenen': "ጫማ", // nieuw, nalezen
+    'w.sokken': "ካልሲ", // nieuw, nalezen
+    'w.shirt': "ማልያ", // nieuw, nalezen
+    's.clothes.1': "ጸሊም ስረ እደሊ ኣለኹ።", // nieuw, nalezen
+    's.clothes.2': "እዚ ጎልፎ ብሓደ ዓቐን ዝዓቢ ኣለኩም ዶ?", // nieuw, nalezen
+    's.clothes.3': "እዚ ጫማ ኣዝዩ ንእሽቶ እዩ።", // nieuw, nalezen
+    'c.clothes.q': { m: "ክሕግዘካ ዶ?", f: "ክሕግዘኪ ዶ?", x: "ክሕግዘኩም ዶ?" }, // nieuw, nalezen
+    'c.clothes.a': "እወ፡ ምዉቕ ጎልፎ እደሊ ኣለኹ።", // nieuw, nalezen
+    'c.clothes': "ቅድሚ ምኽፋል ብዛዕባ ምቕያር ምሕታት", // nieuw, nalezen
+    'c.clothes.b': "ኣብ ገዛ ዓቐኑ ኣይኮነን? ኣብ ብዙሕ ድኳናት ክዳን ምቕያር ይከኣል፡ ግን እቲ ኣቕሓ ጉድለት እንተ ዘይብሉ፡ እቲ ድኳን ግድን ኣይኮነን። ስለዚ ቅድሚ ምኽፋል ምሕታት ይሓይሽ። ቅብሊት ምዕቃብ፡ ናይ ዋጋ ወረቐት እውን ዘይምቑራጽ ጽቡቕ እዩ። ብኢንተርነት ዝተገዝአ ድዩ? ሽዑ መብዛሕትኡ ግዜ 14 መዓልቲ ናይ ምሕሳብ ግዜ ኣሎ።", // nieuw, nalezen
+    'c.clothes.p': "ዓቐኑ እንተ ዘይኮይኑ ክቕይሮ እኽእል ዶ?", // nieuw, nalezen
+    'c.clothes.s': "ንወዲ ስረ ይግዛእ ኣሎ። እቲ ዓቐን ግን ርግጸኛ ኣይኮነን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.clothes.o1': "ምቕያር ከም ዝከኣል ምሕታትን ቅብሊት ምዕቃብን።", // nieuw, nalezen
+    'c.clothes.o2': "ናይ ዋጋ ወረቐት ምቑራጽን ቅብሊት ምድርባይን።", // nieuw, nalezen
+    'c.clothes.o3': "ሰለስተ ዓቐን ምግዛእ፡ ምኽንያቱ ኩሉ ድኳን ይቕበሎ።", // nieuw, nalezen
+    'c.clothes.w': "ነፍሲ ወከፍ ድኳን ናቱ ሕጊ ኣለዎ። ቅብሊት ኣበይን መዓስን ከም ዝተገዝአ የርኢ።", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'u.clock': "ሰዓት፡ ኣዋርሕን ቁጽርታትን", // nieuw, nalezen
+    'l.clocktime': "ሰዓት ክንደይ እዩ?", // nieuw, nalezen
+    'w.klok': "ሰዓት", // nieuw, nalezen
+    'w.kwartover': "ሸሞንተን ርብዕን (8:15)", // nieuw, nalezen
+    'w.kwartvoor': "ትሽዓተ ርብዒ ጎደል (8:45)", // nieuw, nalezen
+    'w.halfacht': "ሸውዓተን ፈረቓን (7:30)", // nieuw, nalezen
+    'w.ochtend': "ንጉሆ", // nieuw, nalezen
+    'w.avond': "ምሸት", // nieuw, nalezen
+    's.clocktime.1': "ሰዓት ክንደይ እዩ?", // nieuw, nalezen
+    's.clocktime.2': "ሰዓት ሸውዓተን ፈረቓን እዩ።", // nieuw, nalezen
+    's.clocktime.3': "ሰዓት ሸሞንተን ርብዕን እጅምር።", // nieuw, nalezen
+    'c.clocktime.q': { m: "ጽባሕ ሰዓት ክንደይ ትጅምር?", f: "ጽባሕ ሰዓት ክንደይ ትጅምሪ?", x: "ጽባሕ ሰዓት ክንደይ ትጅምሩ?" }, // nieuw, nalezen
+    'c.clocktime.a': "ሰዓት ሸውዓተን ፈረቓን። ብኣውቶቡስ እመጽእ።", // nieuw, nalezen
+    'c.clocktime': "«Half acht» 7:30 እዩ፡ 8:30 ኣይኮነን", // nieuw, nalezen
+    'c.clocktime.b': "ብሆላንድኛ «half acht» ማለት ፈረቓ መንገዲ ናብ ሰዓት ሸሞንተ እዩ፡ ስለዚ 7:30። ብትግርኛ ግን ብተገልባጡ እዩ። ስለዚ ሰባት ሓደ ሓደ ግዜ ሓደ ሰዓት ይድንጉዩ። ርግጸኛ ኣይኮነን? ነቲ ሰዓት ብቑጽሪ ምንጋርን ልክዕ ምዃኑ ምሕታትን ይሓይሽ።", // nieuw, nalezen
+    'c.clocktime.p': "Half acht፡ ሰዓት ሸውዓተን ሰላሳን ድዩ?", // nieuw, nalezen
+    'c.clocktime.s': "ሓደ ሰብ «We beginnen om half negen» ይብል። ሰዓት ክንደይ ይጅመር?", // nieuw, nalezen
+    'c.clocktime.o1': "ሰዓት 8:30።", // nieuw, nalezen
+    'c.clocktime.o2': "ሰዓት 9:30።", // nieuw, nalezen
+    'c.clocktime.o3': "ሰዓት 9:00።", // nieuw, nalezen
+    'c.clocktime.w': "«Half negen» ፈረቓ መንገዲ ናብ ሰዓት ትሽዓተ እዩ። ስለዚ 8:30።", // nieuw, nalezen
+    'l.months1': "ጥሪ ክሳብ ሰነ", // nieuw, nalezen
+    'w.januari': "ጥሪ", // nieuw, nalezen
+    'w.februari': "ለካቲት", // nieuw, nalezen
+    'w.maart': "መጋቢት", // nieuw, nalezen
+    'w.april': "ሚያዝያ", // nieuw, nalezen
+    'w.mei': "ግንቦት", // nieuw, nalezen
+    'w.juni': "ሰነ", // nieuw, nalezen
+    's.months1.1': "ዕለተ ልደተይ ኣብ መጋቢት እዩ።", // nieuw, nalezen
+    's.months1.2': "ኣብ ግንቦት ሓደ ሰሙን ዕረፍቲ ኣሎኒ።", // nieuw, nalezen
+    's.months1.3': "ውዕለይ ኣብ ቀዳማይ ሰነ ይጅምር።", // nieuw, nalezen
+    'c.months1.q': { m: "ዕለተ ልደትካ ኣብ ኣየናይ ወርሒ እዩ?", f: "ዕለተ ልደትኪ ኣብ ኣየናይ ወርሒ እዩ?", x: "ዕለተ ልደትኩም ኣብ ኣየናይ ወርሒ እዩ?" }, // nieuw, nalezen
+    'c.months1.a': { m: "ኣብ ሚያዝያ። ናትካኸ?", f: "ኣብ ሚያዝያ። ናትኪኸ?", x: "ኣብ ሚያዝያ። ናትኩምከ?" }, // nieuw, nalezen
+    'c.months1': "መጀመርታ መዓልቲ፡ ድሕሪኡ ወርሒ", // nieuw, nalezen
+    'c.months1.b': "ኣብ ሆላንድ መጀመርታ መዓልቲ፡ ድሕሪኡ ወርሒ፡ ድሕሪኡ ዓመት ይጽሓፍ። ስለዚ 3-5 ሳልሳይ ግንቦት እዩ። ሓሙሻይ መጋቢት ኣይኮነን። ብሆላንድኛ ኣዋርሕ ብንእሽቶ ፊደል ይጽሓፋ። ዕለት ርግጸኛ እንተ ዘይኮይኑ፡ ነቲ ወርሒ ብቓል ምንጋር ይሓይሽ።", // nieuw, nalezen
+    'c.months1.p': "እዚ ሳልሳይ ግንቦት ድዩ ወይስ ሓሙሻይ መጋቢት?", // nieuw, nalezen
+    'c.months1.s': "ኣብ ሓደ ደብዳቤ ቆጸራ ኣብ 4-6 ከም ዝኾነ ተጻሒፉ። መዓስ እዩ?", // nieuw, nalezen
+    'c.months1.o1': "ኣብ ራብዓይ ሰነ።", // nieuw, nalezen
+    'c.months1.o2': "ኣብ ሻድሻይ ሚያዝያ።", // nieuw, nalezen
+    'c.months1.o3': "ኣብ መንጎ ሰዓት ኣርባዕተን ሽዱሽተን።", // nieuw, nalezen
+    'c.months1.w': "ኣብዚ መዓልቲ ኩሉ ግዜ ይቕድም። ስለዚ 4-6 ራብዓይ ሰነ እዩ።", // nieuw, nalezen
+    'l.months2': "ሓምለ ክሳብ ታሕሳስ", // nieuw, nalezen
+    'w.juli': "ሓምለ", // nieuw, nalezen
+    'w.augustus': "ነሓሰ", // nieuw, nalezen
+    'w.september': "መስከረም", // nieuw, nalezen
+    'w.oktober': "ጥቅምቲ", // nieuw, nalezen
+    'w.november': "ሕዳር", // nieuw, nalezen
+    'w.december': "ታሕሳስ", // nieuw, nalezen
+    's.months2.1': "ኣብ ነሓሰ ዕረፍቲ እወጽእ።", // nieuw, nalezen
+    's.months2.2': "ኣብ ታሕሳስ ብዙሕ ስራሕ ኣሎ።", // nieuw, nalezen
+    's.months2.3': "ውዕለይ ኣብ ጥቅምቲ ይውዳእ።", // nieuw, nalezen
+    'c.months2.q': { m: "መዓስ ዕረፍቲ ትወጽእ?", f: "መዓስ ዕረፍቲ ትወጺ?", x: "መዓስ ዕረፍቲ ትወጹ?" }, // nieuw, nalezen
+    'c.months2.a': "ኣብ ሓምለ፡ ንክልተ ሰሙን።", // nieuw, nalezen
+    'c.months2': "«Week 32» እንታይ ማለት እዩ?", // nieuw, nalezen
+    'c.months2.b': "ሰብ ሆላንድ መብዛሕትኡ ግዜ ብቑጽሪ ሰሙን ይዛረቡ። ነፍሲ ወከፍ ሰሙን ናይ ዓመት ቁጽሪ ኣለዎ፡ ካብ 1 ክሳብ 52 ወይ 53። እዚ ኣብ ስራሕ፡ ኣብ ቤት ትምህርትን ጥቕሉል ወይ ጽገና ምስ ዝውጠንን ይስማዕ። እቲ ቁጽሪ ኣብ ናይ ተሌፎን ዓውደ ኣዋርሕ ኣሎ። ወይ ከኣ ነቲ ዕለት ብቐሊሉ ምሕታት ይከኣል።", // nieuw, nalezen
+    'c.months2.p': "እዚ ኣየናይ ዕለት እዩ?", // nieuw, nalezen
+    'c.months2.s': "ሓደ ሰብ «Ik kom in week 32» ይብል። መዓስ ከም ዝኾነ ኣይፍለጥን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.months2.o1': "ኣየናይ ዕለት ምዃኑ ምሕታት።", // nieuw, nalezen
+    'c.months2.o2': "ካብ ሎሚ 32 መዓልቲ ምቑጻር።", // nieuw, nalezen
+    'c.months2.o3': "እወ ኢልካ ምጽባይ።", // nieuw, nalezen
+    'c.months2.w': "ሰብ ሆላንድ እውን ቁጽሪ ሰሙን ይርእዩ። ዕለት ምሕታት ኣዝዩ ንቡር እዩ።", // nieuw, nalezen
+    'l.bignumbers': "ዓበይቲ ቁጽርታት", // nieuw, nalezen
+    'w.veertig': "ኣርብዓ (40)", // nieuw, nalezen
+    'w.vijftig': "ሓምሳ (50)", // nieuw, nalezen
+    'w.zestig': "ስሳ (60)", // nieuw, nalezen
+    'w.negentig': "ተስዓ (90)", // nieuw, nalezen
+    'w.honderd': "ሚእቲ (100)", // nieuw, nalezen
+    'w.duizend': "ሽሕ (1000)", // nieuw, nalezen
+    's.bignumbers.1': "ኣብኡ ሚእቲ ሳንዱቕ ኣሎ።", // nieuw, nalezen
+    's.bignumbers.2': "እዚ ሓምሳ ዩሮ ይኸፍል።", // nieuw, nalezen
+    's.bignumbers.3': "ሽሕ ሰባት መጺኦም።", // nieuw, nalezen
+    'c.bignumbers.q': "ክንደይ እዩ?", // nieuw, nalezen
+    'c.bignumbers.a': "ሰማንያ። ክልተ ግዜ ቆጺረዮ።", // nieuw, nalezen
+    'c.bignumbers': "45፡ መጀመርታ ሓሙሽተ፡ ድሕሪኡ ኣርብዓ", // nieuw, nalezen
+    'c.bignumbers.b': "ብሆላንድኛ መጀመርታ ናይ መወዳእታ ቁጽሪ ይብሃል፡ 45 «vijfenveertig» እዩ። ስለዚ 45ን 54ን ብቐሊሉ ይሕወሱ። ብዛዕባ ገንዘብ፡ ሰዓት ወይ ኣድራሻ ድዩ? ነቲ ቁጽሪ ጽሒፍካ ምርኣይ ይሓይሽ። ወይ ከኣ ነቲ ካልእ ሰብ ክጽሕፎ ምሕታት ይከኣል።", // nieuw, nalezen
+    'c.bignumbers.p': "ነቲ ቁጽሪ ክትጽሕፍዎ ትኽእሉ ዶ?", // nieuw, nalezen
+    'c.bignumbers.s': "«Het kost vijfenzestig euro» ይስማዕ። ክንደይ እዩ?", // nieuw, nalezen
+    'c.bignumbers.o1': "65 ዩሮ።", // nieuw, nalezen
+    'c.bignumbers.o2': "56 ዩሮ።", // nieuw, nalezen
+    'c.bignumbers.o3': "560 ዩሮ።", // nieuw, nalezen
+    'c.bignumbers.w': "መጀመርታ ሓሙሽተ፡ ድሕሪኡ ስሳ ይስማዕ። ብሓባር 65 እዩ።", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'u.doctor': "ኣብ ሓኪም", // nieuw, nalezen
+    'l.symptoms': "ሕማም ምንጋር", // nieuw, nalezen
+    'w.hoesten': "ምስዓል", // nieuw, nalezen
+    'w.keelpijn': "ቃንዛ ጎሮሮ", // nieuw, nalezen
+    'w.oorpijn': "ቃንዛ እዝኒ", // nieuw, nalezen
+    'w.jeuk': "ምሕካኽ", // nieuw, nalezen
+    'w.pijnstiller': "መቐነሲ ቃንዛ (መድሃኒት)", // nieuw, nalezen
+    'w.allergisch': "ኣለርጂ ዘለዎ (ኣካላት ንሓደ ነገር ሕማቕ ግብረ መልሲ ይህብ)", // nieuw, nalezen
+    's.symptoms.1': "ንክልተ ሰሙን እስዕል ኣለኹ።", // nieuw, nalezen
+    's.symptoms.2': "ኢደይ ይሕከኽ ኣሎ።", // nieuw, nalezen
+    's.symptoms.3': "ንለውዝ ኣለርጂ ኣሎኒ።", // nieuw, nalezen
+    'c.symptoms.q': "እዚ ሕማም ካብ መዓስ ጀሚሩ?", // nieuw, nalezen
+    'c.symptoms.a': "ካብ ሰለስተ መዓልቲ ኣትሒዙ። እናገደደ ይኸይድ ኣሎ።", // nieuw, nalezen
+    'c.symptoms': "እታ ሓጋዚት ሓኪም ምኽንያት ናይ ምድዋል ትሓትት", // nieuw, nalezen
+    'c.symptoms.b': "ንመብዛሕትኡ ሕማም መጀመርታ ናብ ሓኪም ስድራ (huisarts) ይድወል። እታ ሓጋዚት እንታይ ከም ዘሎን ካብ መዓስን ትሓትት። እዚ ንቡር እዩ፡ ክሳብ ክንደይ ህጹጽ ምዃኑ ትፈልጥ። ንሳ እውን ምስጢር ክትሕሉ ኣለዋ። ብተሌፎን ኩሉ ምንጋር እንተ ዘይተደልየ፡ ብሕታዊ እዩ ምባል ይከኣል።", // nieuw, nalezen
+    'c.symptoms.p': "ምስ ሓኪም ስድራ ቆጸራ እደሊ።", // nieuw, nalezen
+    'c.symptoms.s': "ናብ ሓኪም ይድወል። እታ ሓጋዚት እንታይ ከም ዘሎ ትሓትት። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.symptoms.o1': "እንታይ ከም ዘሎን ካብ መዓስን ብሓጺሩ ምንጋር።", // nieuw, nalezen
+    'c.symptoms.o2': "ተሌፎን ዓጺኻ ብቐጥታ ናብ ሆስፒታል ምኻድ።", // nieuw, nalezen
+    'c.symptoms.o3': "እዚ ንዓኣ ኣይምልከታን ምባል።", // nieuw, nalezen
+    'c.symptoms.w': "ሓጺር መልሲ ብዝሓሸ ንክትሕግዝን ክሳብ ክንደይ ቅልጡፍ ከም ዘድሊ ንክትርእን ይሕግዛ።", // nieuw, nalezen
+    'l.gpvisit': "ኣብ ሓኪም ስድራ", // nieuw, nalezen
+    'w.doktersassistente': "ሓጋዚት ሓኪም", // nieuw, nalezen
+    'w.verwijzing': "ናይ ምልኣኽ ደብዳቤ (ካብ ሓኪም ስድራ ናብ ሆስፒታል)", // nieuw, nalezen
+    'w.specialist': "ፍሉይ ሓኪም (ኣብ ሆስፒታል ንሓደ ዓይነት ሕማም)", // nieuw, nalezen
+    'w.bloedprikken': "ደም ምውሳድ (ንምርመራ)", // nieuw, nalezen
+    'w.bijsluiter': "ናይ መድሃኒት መግለጺ ወረቐት", // nieuw, nalezen
+    'w.onderzoek': "ምርመራ (እቲ ሓኪም እንታይ ከም ዘሎ ይርኢ)", // nieuw, nalezen
+    's.gpvisit.1': "ናይ ምልኣኽ ደብዳቤ የድልየኒ ዶ?", // nieuw, nalezen
+    's.gpvisit.2': "እዚ መድሃኒት ክንደይ ግዜ ክወስድ ኣሎኒ?", // nieuw, nalezen
+    's.gpvisit.3': "ሓንሳብ ደጊምኩም ክትገልጹለይ ትኽእሉ ዶ?", // nieuw, nalezen
+    'c.gpvisit.q': { m: "መድሃኒት ትወስድ ዶ?", f: "መድሃኒት ትወስዲ ዶ?", x: "መድሃኒት ትወስዱ ዶ?" }, // nieuw, nalezen
+    'c.gpvisit.a': "እወ፡ ነፍሲ ወከፍ ንጉሆ ሓደ ከኒና።", // nieuw, nalezen
+    'c.gpvisit': "መጀመርታ ሓኪም ስድራ፡ ድሕሪኡ ሆስፒታል", // nieuw, nalezen
+    'c.gpvisit.b': "ንፍሉይ ሓኪም ኣብ ሆስፒታል መብዛሕትኡ ግዜ ካብ ሓኪም ስድራ ናይ ምልኣኽ ደብዳቤ የድሊ። ሓኪም ስድራ ምርኣይ ኣብ ናይ ገዛእ ርእሲ ክፍሊት (eigen risico) ኣይሕሰብን። ምርመራ ደም፡ መድሃኒት ወይ ሆስፒታል ግን ክሳብ እቲ ክፍሊት ዝውዳእ ገንዘብ ከኽፍል ይኽእል። ስለዚ ኣቐዲምካ ምሕታት ይሓይሽ። ህጹጽ ድዩ? ሽዑ ደብዳቤ ኣየድልን።", // nieuw, nalezen
+    'c.gpvisit.p': "እዚ ኣብ ናይ ገዛእ ርእሰይ ክፍሊት ይሕሰብ ዶ?", // nieuw, nalezen
+    'c.gpvisit.s': "ብርኪ ንሰሙናት የቐንዙ ኣሎ፡ ፍሉይ ሓኪም ድማ ይድለ። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.gpvisit.o1': "መጀመርታ ምስ ሓኪም ስድራ ቆጸራ ምግባር።", // nieuw, nalezen
+    'c.gpvisit.o2': "ብለይቲ ናብ ክፍሊ ህጹጽ ረድኤት ምኻድ።", // nieuw, nalezen
+    'c.gpvisit.o3': "ናብ 112 ደዊልካ ፍሉይ ሓኪም ምሕታት።", // nieuw, nalezen
+    'c.gpvisit.w': "ሓኪም ስድራ መብዛሕትኡ ግዜ ባዕሉ ክሕግዝ ይኽእል፡ እንተ ዘይኮነ ደብዳቤ ይህብ።", // nieuw, nalezen
+    'l.pregnancy': "ህጻን ምውላድ", // nieuw, nalezen
+    'w.zwangerschap': "ጥንሲ", // nieuw, nalezen
+    'w.verloskundige': "መሕረሲት (ኣብ ጥንስን ሕርስን ትሕግዝ)", // nieuw, nalezen
+    'w.echo': "ኤኮ (ስእሊ ናይ ህጻን ኣብ ከብዲ)", // nieuw, nalezen
+    'w.bevallen': "ምውላድ", // nieuw, nalezen
+    'w.kraamzorg': "ድሕሪ ሕርሲ ኣብ ገዛ ዝወሃብ ክንክን (ኣብተን ቀዳሞት መዓልታት)", // nieuw, nalezen
+    'w.consultatiebureau': "ማእከል ጥዕና ህጻናት (ዕቤት ህጻን ይከታተሉ)", // nieuw, nalezen
+    's.pregnancy.1': "ሰበይተይ ጥንስቲ እያ።", // nieuw, nalezen
+    's.pregnancy.2': "እቲ ዝቕጽል ኤኮ መዓስ እዩ?", // nieuw, nalezen
+    's.pregnancy.3': "ንድሕሪ ሕርሲ ክንክን ብኸመይ የዳልዎ?", // nieuw, nalezen
+    'c.pregnancy.q': "እቲ ህጻን መዓስ ይውለድ?", // nieuw, nalezen
+    'c.pregnancy.a': "ኣብ መስከረም። ቀዳማይና እዩ።", // nieuw, nalezen
+    'c.pregnancy': "ህጻን ይመጽእ ኣሎ? ናብ መሕረሲት ቀልጢፍካ ምድዋል", // nieuw, nalezen
+    'c.pregnancy.b': "ኣብ ሆላንድ ንንቡር ጥንሲ ናብ መሕረሲት (verloskundige) ይኽየድ። ብቐጥታ ምድዋል ይከኣል፡ ደብዳቤ ኣየድልን። ኣብተን ቀዳሞት መዓልታት ድሕሪ ሕርሲ ሓደ ሰብ ንምሕጋዝ ናብ ገዛ ይመጽእ (kraamzorg)። ቦታ ክውዳእ ስለ ዝኽእል ኣቐዲምካ ምድላው ይሓይሽ። ድሕሪኡ ምስቲ ህጻን ናብ consultatiebureau ይኽየድ።", // nieuw, nalezen
+    'c.pregnancy.p': "ምስ መሕረሲት ቆጸራ እደሊ።", // nieuw, nalezen
+    'c.pregnancy.s': "ኣብ ስድራ ሓድሽ ጥንሲ ኣሎ። መጀመርታ እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.pregnancy.o1': "ናብ መሕረሲት ደዊልካ ቆጸራ ምግባር።", // nieuw, nalezen
+    'c.pregnancy.o2': "እቲ ህጻን ክሳብ ክውለድ ዝቐርብ ምጽባይ።", // nieuw, nalezen
+    'c.pregnancy.o3': "ብቕጽበት ናብ consultatiebureau ምኻድ።", // nieuw, nalezen
+    'c.pregnancy.w': "እታ መሕረሲት ኩሉ ጽቡቕ ምዃኑ ኣቐዲማ ትርኢ፡ እንታይ ክዳሎ ከም ዘለዎ ድማ ትነግር።", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'u.findhome': "ገዛ ምርካብን ምሓዝን", // nieuw, nalezen
+    'l.homesearch': "ገዛ ምድላይ", // nieuw, nalezen
+    'w.appartement': "ኣፓርትመንት", // nieuw, nalezen
+    'w.woningcorporatie': "ማሕበር ኣባይቲ (ብርትዓዊ ዋጋ ገዛ የካሪ)", // nieuw, nalezen
+    'w.socialehuur': "ማሕበራዊ ኣባይቲ (ትሑት ክራይ ዘለወን)", // nieuw, nalezen
+    'w.wachtlijst': "ዝርዝር ተጸበይቲ", // nieuw, nalezen
+    'w.makelaar': "ደላላ ኣባይቲ (ገዛ ይሸይጥ ወይ የካሪ)", // nieuw, nalezen
+    'w.bezichtiging': "ገዛ ምርኣይ (ነቲ ገዛ ንምርኣይ ምኻድ)", // nieuw, nalezen
+    's.homesearch.1': "ክልተ ክፍሊ ዘለዎ ኣፓርትመንት እደሊ ኣለኹ።", // nieuw, nalezen
+    's.homesearch.2': "እቲ ዝርዝር ተጸበይቲ ክንደይ ነዊሕ እዩ?", // nieuw, nalezen
+    's.homesearch.3': "ገዛ ምርኣይ መዓስ እዩ?", // nieuw, nalezen
+    'c.homesearch.q': { m: "ኣብ ዝርዝር ተጸበይቲ ኣለኻ ዶ?", f: "ኣብ ዝርዝር ተጸበይቲ ኣለኺ ዶ?", x: "ኣብ ዝርዝር ተጸበይቲ ኣለኹም ዶ?" }, // nieuw, nalezen
+    'c.homesearch.a': "እወ፡ ካብ ዓሚ።", // nieuw, nalezen
+    'c.homesearch': "ሎሚ ምምዝጋብ፡ ቅድሚ ምርኣይ ፍጹም ዘይምኽፋል", // nieuw, nalezen
+    'c.homesearch.b': "ንማሕበራዊ ገዛ መብዛሕትኡ ግዜ ንዓመታት ይጽበ። ስለዚ ገና ምግዓዝ እንተ ዘይተደልየ እውን፡ ብዝተኻእለ ቅልጡፍ ምምዝጋብ ይሓይሽ። ነፍሲ ወከፍ ዞባ ናቱ መርበብ ሓበሬታ ኣለዎ። ኣብ ማሕበራዊ ሚድያ ካብ ዝርአ ኣባይቲ ምጥንቃቕ የድሊ፡ ገዛ ከይተራእየን ውዕል ከይሃለወን ፍጹም ኣይክፈልን። መጀመርታ ገንዘብ ዝሓትት ሰብ መብዛሕትኡ ግዜ ተታላሊ እዩ።", // nieuw, nalezen
+    'c.homesearch.p': "ገዛ ንምድላይ ክምዝገብ እደሊ።", // nieuw, nalezen
+    'c.homesearch.s': "ኣብ ኢንተርነት ሕሳር ኣፓርትመንት ኣሎ። ዋሕስ ገንዘብ ሎሚ፡ ቅድሚ ምርኣይ ክኽፈል ይሕተት። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.homesearch.o1': "ምንም ዘይምኽፋል፡ መጀመርታ ክርአ ምሕታት።", // nieuw, nalezen
+    'c.homesearch.o2': "ቀልጢፍካ ምኽፋል፡ እንተ ዘይኮነ ካልእ ሰብ ይወስዶ።", // nieuw, nalezen
+    'c.homesearch.o3': "ፍርቂ ሕጂ፡ ዝተረፈ ድሕሪ ምርኣይ ምኽፋል።", // nieuw, nalezen
+    'c.homesearch.w': "ናይ ብሓቂ ዋና ገዛ መጀመርታ ነቲ ገዛ የርኢ። ኣቐዲምካ ዝተኸፍለ ገንዘብ መብዛሕትኡ ግዜ ይጠፍእ።", // nieuw, nalezen
+    'l.rentproblem': "ናይ ገዛ ጸገም", // nieuw, nalezen
+    'w.verhuurder': "ዋና ገዛ (እቲ ዘካሪ ሰብ ወይ ትካል)", // nieuw, nalezen
+    'w.huurverhoging': "ወሰኽ ክራይ", // nieuw, nalezen
+    'w.huurcommissie': "ኮሚሽን ክራይ (ምስ ዋና ገዛ ስምምዕ ምስ ዘይህሉ ይውስን)", // nieuw, nalezen
+    'w.servicekosten': "ናይ ኣገልግሎት ክፍሊት (ልዕሊ ክራይ፡ ንኣብነት ንምጽራይ መደያይቦ)", // nieuw, nalezen
+    'w.onderhoud': "ጽገናን ክንክንን (ሓደ ነገር ኣብ ጽቡቕ ኩነታት ምሓዝ)", // nieuw, nalezen
+    'w.buren': "ጎረባብቲ", // nieuw, nalezen
+    's.rentproblem.1': "እቲ መውዓዪ ገዛ ኣይሰርሕን እዩ።", // nieuw, nalezen
+    's.rentproblem.2': "መዓስ ክትጽግንዎ ትመጹ?", // nieuw, nalezen
+    's.rentproblem.3': "እቲ ወሰኽ ክራይ ኣይተረድኣንን።", // nieuw, nalezen
+    'c.rentproblem.q': "እቲ ናይ ገዛ ጸገም እንታይ እዩ?", // nieuw, nalezen
+    'c.rentproblem.a': "ኣብ መደቀሲ ክፍሊ ሻገት ኣሎ። ስእልታት ኣሎኒ።", // nieuw, nalezen
+    'c.rentproblem': "ዝተበላሸወ ነገር ኣሎ? ንዋና ገዛ ብጽሑፍ ምሕባር", // nieuw, nalezen
+    'c.rentproblem.b': { m: "ሻገት፡ ዝነጥብ ማይ ወይ ዝተበላሸወ መውዓዪ ኣሎ? ንዋና ገዛ ብኢመይል ወይ ደብዳቤ፡ ምስ ስእልታትን ዕለትን ምሕባር የድሊ። ቅዳሕ ምዕቃብ እውን። ኣብ ውሽጢ ሽዱሽተ ሰሙን፡ ህጹጽ እንተ ኾይኑ ድማ ብዝቐልጠፈ ጽገና ምሕታት ይከኣል። ምንም ኣይግበርን? ንብዙሓት ኣባይቲ ናብ Huurcommissie ምኻድ ይከኣል። ክራይ ምኽፋል ብቐሊሉ ደው ኣይበልን፡ ምኽንያቱ እቲ ገዛ ክስኣን ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።", f: "ሻገት፡ ዝነጥብ ማይ ወይ ዝተበላሸወ መውዓዪ ኣሎ? ንዋና ገዛ ብኢመይል ወይ ደብዳቤ፡ ምስ ስእልታትን ዕለትን ምሕባር የድሊ። ቅዳሕ ምዕቃብ እውን። ኣብ ውሽጢ ሽዱሽተ ሰሙን፡ ህጹጽ እንተ ኾይኑ ድማ ብዝቐልጠፈ ጽገና ምሕታት ይከኣል። ምንም ኣይግበርን? ንብዙሓት ኣባይቲ ናብ Huurcommissie ምኻድ ይከኣል። ክራይ ምኽፋል ብቐሊሉ ደው ኣይበልን፡ ምኽንያቱ እቲ ገዛ ክስኣን ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።", x: "ሻገት፡ ዝነጥብ ማይ ወይ ዝተበላሸወ መውዓዪ ኣሎ? ንዋና ገዛ ብኢመይል ወይ ደብዳቤ፡ ምስ ስእልታትን ዕለትን ምሕባር የድሊ። ቅዳሕ ምዕቃብ እውን። ኣብ ውሽጢ ሽዱሽተ ሰሙን፡ ህጹጽ እንተ ኾይኑ ድማ ብዝቐልጠፈ ጽገና ምሕታት ይከኣል። ምንም ኣይግበርን? ንብዙሓት ኣባይቲ ናብ Huurcommissie ምኻድ ይከኣል። ክራይ ምኽፋል ብቐሊሉ ደው ኣይበልን፡ ምኽንያቱ እቲ ገዛ ክስኣን ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።" }, // nieuw, nalezen
+    'c.rentproblem.p': "ሎሚ ምስ ስእልታት ኢመይል ክሰደልኩም እየ።", // nieuw, nalezen
+    'c.rentproblem.s': "እቲ መውዓዪ ንሓደ ሰሙን ተበላሽዩ። ተደዊሉ፡ ግን ምንም ኣይተገብረን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.rentproblem.o1': "ዕለት ዘለዎ ኢመይል ምስዳድን ቅዳሕ ምዕቃብን።", // nieuw, nalezen
+    'c.rentproblem.o2': "ክሳብ ዳግማይ ዝመውቕ ክራይ ዘይምኽፋል።", // nieuw, nalezen
+    'c.rentproblem.o3': "ክሳብ ጽድያ ምጽባይ፡ ምኽንያቱ ሽዑ ክመውቕ እዩ።", // nieuw, nalezen
+    'c.rentproblem.w': "ጽሑፍ መዓስ ከም ዝተሓበረ የረጋግጽ። ደሓር ሓገዝ እንተ ተሓቲቱ የድሊ።", // nieuw, nalezen
+    'l.energybill': "ናይ ጸዓት ሕሳብ", // nieuw, nalezen
+    'w.energierekening': "ናይ ጸዓት ሕሳብ (ንኤለክትሪክን ጋዝን)", // nieuw, nalezen
+    'w.gas': "ጋዝ (ንምኽሻንን ንምውዓይን)", // nieuw, nalezen
+    'w.energiecontract': "ናይ ጸዓት ውዕል", // nieuw, nalezen
+    'w.termijnbedrag': "ወርሓዊ ክፍሊት (ነፍሲ ወከፍ ወርሒ ኣቐዲሙ ዝኽፈል)", // nieuw, nalezen
+    'w.verbruik': "ኣጠቓቕማ (ክንደይ ከም ዝጥቀሙ)", // nieuw, nalezen
+    'w.zuinig': "ቆጣቢ (ዘድሊ ጥራይ ዝጥቀም)", // nieuw, nalezen
+    's.energybill.1': { m: "መብራህቲ ኣጥፍእ፡ ይቑጥብ እዩ።", f: "መብራህቲ ኣጥፍኢ፡ ይቑጥብ እዩ።", x: "መብራህቲ ኣጥፍኡ፡ ይቑጥብ እዩ።" }, // nieuw, nalezen
+    's.energybill.2': "ወርሓዊ ክፍሊተይ ኣዝዩ ብዙሕ እዩ።", // nieuw, nalezen
+    's.energybill.3': "ክንደይ ጋዝ ንጥቀም?", // nieuw, nalezen
+    'c.energybill.q': { m: "ሕሳብካ ስለምንታይ ክንድዚ ብዙሕ?", f: "ሕሳብኪ ስለምንታይ ክንድዚ ብዙሕ?", x: "ሕሳብኩም ስለምንታይ ክንድዚ ብዙሕ?" }, // nieuw, nalezen
+    'c.energybill.a': "ዝሑል ክረምቲ ነይሩ።", // nieuw, nalezen
+    'c.energybill': "ክኽፈል ዘይከኣል ሕሳብ? ብቕጽበት ምድዋል", // nieuw, nalezen
+    'c.energybill.b': "ንጋዝን ኤለክትሪክን ነፍሲ ወከፍ ወርሒ ሓደ ዓይነት መጠን ይኽፈል። ኣብ ዓመት ሓንሳብ ብሓቂ ክንደይ ከም እተጠቕመ ይርአ። ሽዑ ገንዘብ ይምለስ ወይ ተወሳኺ ይኽፈል። ብሓንሳብ ኣዝዩ ብዙሕ ድዩ? ብቕጽበት ናብቲ ናይ ጸዓት ትካል ደዊልካ ብኽፋል ምኽፋል ከም ዝከኣል ምሕታት ይሓይሽ። ምምሕዳር ከተማ እውን ብናጻ ክሕግዝ ይኽእል።", // nieuw, nalezen
+    'c.energybill.p': "ብኽፋል ክኸፍል እኽእል ዶ?", // nieuw, nalezen
+    'c.energybill.s': "ንጸዓት ተወሳኺ 400 ዩሮ ክኽፈል ኣለዎ። ክንድኡ ገንዘብ ግን የለን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.energybill.o1': "ብቕጽበት ደዊልካ ብዛዕባ ብኽፋል ምኽፋል ምሕታት።", // nieuw, nalezen
+    'c.energybill.o2': "ነቲ ደብዳቤ ምንባር፡ ነቲ ዝቕጽል እውን ዘይምኽፋት።", // nieuw, nalezen
+    'c.energybill.o3': "ኣብ ኢንተርነት ካብ ሓደ ሰብ ቀልጢፍካ ገንዘብ ምልቃሕ።", // nieuw, nalezen
+    'c.energybill.w': "ትካላት መብዛሕትኡ ግዜ ብኽፋል ምኽፋል ይቕበላ። ምጽባይ ተወሳኺ ወጻኢታት የምጽእ።", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'u.digid': "DigiDን ሓገዛትን", // nieuw, nalezen
+    'l.digidlogin': "ናይ ገዛእ ርእሲ DigiD", // nieuw, nalezen
+    'w.digid': "DigiD (መእተዊ ናብ ናይ መንግስቲ ኣገልግሎታት)", // nieuw, nalezen
+    'w.activeren': "ምንጣፍ (ከም ዝሰርሕ ምግባር)", // nieuw, nalezen
+    'w.activeringscode': "ኮድ መንጠፊ (ብደብዳቤ ይመጽእ)", // nieuw, nalezen
+    'w.machtigen': "ውክልና ምሃብ (ካልእ ሰብ ክገብረልካ ምፍቃድ)", // nieuw, nalezen
+    'w.loket': "መስኮት ኣገልግሎት (ኣብ ቤት ጽሕፈት ሓገዝ ዝወሃበሉ)", // nieuw, nalezen
+    'w.berichtenbox': "ሳጹን መልእኽቲ (ዲጂታላዊ ደብዳቤታት መንግስቲ ዝንበበሉ)", // nieuw, nalezen
+    's.digidlogin.1': "DigiD ከመልክት እደሊ።", // nieuw, nalezen
+    's.digidlogin.2': "እቲ ኮድ መንጠፊ ገና ኣይመጸን።", // nieuw, nalezen
+    's.digidlogin.3': "ናብ ኣየናይ መስኮት ክኸይድ ኣሎኒ?", // nieuw, nalezen
+    'c.digidlogin.q': { m: "ንDigiD ናትካ ቁሩብ ክጥቀመሉ ዶ?", f: "ንDigiD ናትኪ ቁሩብ ክጥቀመሉ ዶ?", x: "ንDigiD ናትኩም ቁሩብ ክጥቀመሉ ዶ?" }, // nieuw, nalezen
+    'c.digidlogin.a': "ኣይፋል፡ ናተይ ጥራይ እዩ።", // nieuw, nalezen
+    'c.digidlogin': "ሓገዝ የድሊ ዶ? ውክልና ምሃብ፡ DigiD ዘይምክፋል", // nieuw, nalezen
+    'c.digidlogin.b': "ብDigiD ናብ ናይ መንግስቲ፡ ግብርን መድሕን ጥዕናን ይእቶ። ነቲ DigiD ዝሓዘ ሰብ ሓገዛት ክቕይርን ሓበሬታ ክርእን ይኽእል። ስለዚ ንማንም ኣይወሃብን፡ ንስድራ እውን። ሓገዝ ናይ ካልእ ሰብ ይድለ ዶ? ንዕኡ ውክልና ምሃብ (machtigen) ይከኣል፡ ሽዑ ናይ ገዛእ ርእሱ DigiD ይጥቀም። ብዙሓት ቤተ መጻሕፍቲ እውን ብናጻ ይሕግዙ።", // nieuw, nalezen
+    'c.digidlogin.p': "ንDigiD ናተይ ንማንም ኣይህቦን።", // nieuw, nalezen
+    'c.digidlogin.s': "ሓደ ዓርኪ ቅጥዒ ክመልእ ይደሊ፡ ናይ DigiD ቃለ ምስጢር ድማ ይሓትት። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.digidlogin.o1': "ብናይ ገዛእ ርእሲ ቃለ ምስጢር ምእታው፡ ድሕሪኡ ብሓባር ምግባሩ።", // nieuw, nalezen
+    'c.digidlogin.o2': "ነቲ ቃለ ምስጢር ብመልእኽቲ ምስዳድ።", // nieuw, nalezen
+    'c.digidlogin.o3': "ንደሓር ኣብ ወረቐት ምጽሓፍ።", // nieuw, nalezen
+    'c.digidlogin.w': "ከምዚ እቲ ሓበሬታ ኣብ ኢድ ዋንኡ ይተርፍ፡ ሓገዝ እውን ይርከብ።", // nieuw, nalezen
+    'l.childmoney': "ገንዘብ ቆልዑን ካልኦት ሓገዛትን", // nieuw, nalezen
+    'w.kinderbijslag': "ገንዘብ ቆልዑ (ንወለዲ ካብ SVB)", // nieuw, nalezen
+    'w.kinderopvangtoeslag': "ሓገዝ መውዓሊ ህጻናት (ንገለ ክፋል ወጻኢታት)", // nieuw, nalezen
+    'w.kwartaal': "ርብዒ ዓመት (ሰለስተ ወርሒ)", // nieuw, nalezen
+    'w.schatten': "ምግማት (ብግምት ክንደይ ከም ዝኾነ ምንጋር)", // nieuw, nalezen
+    'w.stopzetten': "ደው ምባል፡ ምስራዝ (ሓገዝ ወይ ኣባልነት)", // nieuw, nalezen
+    'w.ouders': "ወለዲ", // nieuw, nalezen
+    's.childmoney.1': "ሓገዝ ናይ ምርካብ መሰል ኣሎኒ ዶ?", // nieuw, nalezen
+    's.childmoney.2': "ገንዘብ ቆልዑ ከመልክት እደሊ።", // nieuw, nalezen
+    's.childmoney.3': "እቶተይ ወሲኹ።", // nieuw, nalezen
+    'c.childmoney.q': { m: "ሎሚ ዓመት ክንደይ እቶት ኣለካ?", f: "ሎሚ ዓመት ክንደይ እቶት ኣለኪ?", x: "ሎሚ ዓመት ክንደይ እቶት ኣለኩም?" }, // nieuw, nalezen
+    'c.childmoney.a': "ብልክዕ ኣይፈልጦን። እግምቶ።", // nieuw, nalezen
+    'c.childmoney': "ዝወሰኸ እቶት? ምሕባር፡ እንተ ዘይኮነ ደሓር ይምለስ", // nieuw, nalezen
+    'c.childmoney.b': { m: "ሓገዝ (toeslag) ንወጻኢታት ከም ክራይ፡ መድሕን ጥዕና ወይ መውዓሊ ህጻናት ይሕግዝ። እቲ መጠን ኣብ እቶትን ኣብቲ ገዛ ዝነብሩ ሰባትን ይምርኮስ። እቶት ክውስኽ ድዩ፡ ወይ ሓደ ሰብ ናብቲ ገዛ ይኣቱ? ኣብ ውሽጢ ኣርባዕተ ሰሙን ምሕባር የድሊ፡ እንተ ዘይኮነ ደሓር ብዙሕ ገንዘብ ክምለስ ይኽእል። ገንዘብ ቆልዑ ግን ካልእ እዩ፡ ካብ SVB ይምልከት፡ ኣብ እቶት ድማ ኣይምርኮስን። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።", f: "ሓገዝ (toeslag) ንወጻኢታት ከም ክራይ፡ መድሕን ጥዕና ወይ መውዓሊ ህጻናት ይሕግዝ። እቲ መጠን ኣብ እቶትን ኣብቲ ገዛ ዝነብሩ ሰባትን ይምርኮስ። እቶት ክውስኽ ድዩ፡ ወይ ሓደ ሰብ ናብቲ ገዛ ይኣቱ? ኣብ ውሽጢ ኣርባዕተ ሰሙን ምሕባር የድሊ፡ እንተ ዘይኮነ ደሓር ብዙሕ ገንዘብ ክምለስ ይኽእል። ገንዘብ ቆልዑ ግን ካልእ እዩ፡ ካብ SVB ይምልከት፡ ኣብ እቶት ድማ ኣይምርኮስን። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።", x: "ሓገዝ (toeslag) ንወጻኢታት ከም ክራይ፡ መድሕን ጥዕና ወይ መውዓሊ ህጻናት ይሕግዝ። እቲ መጠን ኣብ እቶትን ኣብቲ ገዛ ዝነብሩ ሰባትን ይምርኮስ። እቶት ክውስኽ ድዩ፡ ወይ ሓደ ሰብ ናብቲ ገዛ ይኣቱ? ኣብ ውሽጢ ኣርባዕተ ሰሙን ምሕባር የድሊ፡ እንተ ዘይኮነ ደሓር ብዙሕ ገንዘብ ክምለስ ይኽእል። ገንዘብ ቆልዑ ግን ካልእ እዩ፡ ካብ SVB ይምልከት፡ ኣብ እቶት ድማ ኣይምርኮስን። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።" }, // nieuw, nalezen
+    'c.childmoney.p': "ሓድሽ እቶተይ ክሕብር እደሊ።", // nieuw, nalezen
+    'c.childmoney.s': "ሰዓታት ስራሕ ክውስኽ እዩ። ሓገዝ ክራይ ድማ ይውሰድ ኣሎ። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.childmoney.o1': "ነቲ ሓድሽ እቶት ብቕጽበት ምሕባር።", // nieuw, nalezen
+    'c.childmoney.o2': "ካብ ቤት ጽሕፈት ግብሪ ደብዳቤ ምጽባይ።", // nieuw, nalezen
+    'c.childmoney.o3': "ኣብ መወዳእታ ዓመት ምሕባር።", // nieuw, nalezen
+    'c.childmoney.w': "ሽዑ እቲ መጠን ዳግማይ ልክዕ ይኸውን፡ ደሓር ድማ ዓቢ ሕሳብ ኣይመጽእን።", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'u.safehome': "ውሕስነት ኣብ ገዛ", // nieuw, nalezen
+    'l.homesafe': "ገዛ ውሑስ ምስ ዘይከውን", // nieuw, nalezen
+    'w.ruzie': "ባእሲ (ብዘረባ)", // nieuw, nalezen
+    'w.slaan': "ምውቃዕ", // nieuw, nalezen
+    'w.verbieden': "ምኽልካል (ኣይፍቀድን ምባል)", // nieuw, nalezen
+    'w.opsluiten': "ንሰብ ኣብ ውሽጢ ምዕጻው", // nieuw, nalezen
+    'w.huilen': "ምብካይ", // nieuw, nalezen
+    'w.huiselijkgeweld': "ዓመጽ ኣብ ገዛ (ብመጻምዲ ወይ ስድራ)", // nieuw, nalezen
+    's.homesafe.1': "ናብ ገዛ ምኻድ እፈርሕ።", // nieuw, nalezen
+    's.homesafe.2': "ናተይ ጌጋ ኣይኮነን።", // nieuw, nalezen
+    's.homesafe.3': "ምስ ሓደ ሰብ ክዛረብ እኽእል ዶ?", // nieuw, nalezen
+    'c.homesafe.q': "ኣብ ገዛ ኩሉ ጽቡቕ ድዩ?", // nieuw, nalezen
+    'c.homesafe.a': "ኣይፋል፡ ጽቡቕ ኣይኮነን። ክዛረብ እደሊ።", // nieuw, nalezen
+    'c.homesafe': "ገዛ ውሑስ ኣይኮነን? Veilig Thuis ለይትን መዓልትን ይሰምዕ", // nieuw, nalezen
+    'c.homesafe.b': "ምውቃዕ፡ ምፍርራሕ፡ ንሰብ ምዕጻው ወይ ገንዘቡ ምውሳድ ፍጹም ኣይፍቀድን፡ ብመጻምዲ ወይ ስድራ እውን። ጌጋ ናይቲ ዝተጎድአ ሰብ ኣይኮነን። ናብ Veilig Thuis ለይትን መዓልትን ብናጻ ምድዋል ይከኣል፡ 0800-2000። ስም ምንጋር ግድን ኣይኮነን። ሕጂ ሓደጋ ኣሎ? ናብ 112 ምድዋል።", // nieuw, nalezen
+    'c.homesafe.p': "ሓገዝ የድልየኒ። ኣብ ውሕስነት ኣይኮንኩን።", // nieuw, nalezen
+    'c.homesafe.s': "ሓንቲ ዓርኪ መጻምዳ ከም ዝወቕዓ ትነግር። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.homesafe.o1': "ምስማዕ፡ ብዛዕባ Veilig Thuis ድማ ምንጋራ።", // nieuw, nalezen
+    'c.homesafe.o2': "እዚ ብሕታዊ ጉዳይ እዩ ምባል።", // nieuw, nalezen
+    'c.homesafe.o3': "ናብ መጻምዳ ከይድካ ምቑጣዕ።", // nieuw, nalezen
+    'c.homesafe.w': "እንታይ ከም እትገብር ባዕላ ትውስን። ምስማዕን ሓገዝ ኣበይ ከም ዘሎ ምፍላጥን ይሕግዛ። ምኽሪ ንምሕታት ካልእ ሰብ እውን ክድውል ይኽእል።", // nieuw, nalezen
+    'l.safehelp': "ሓገዝ ምርካብ", // nieuw, nalezen
+    'w.wijkteam': "ጉጅለ ከባቢ (ንናይ ገዛ ጸገማት ብናጻ ይሕግዝ)", // nieuw, nalezen
+    'w.maatschappelijkwerker': "ማሕበራዊ ሰራሕተኛ", // nieuw, nalezen
+    'w.opvang': "መዕቆቢ (ንገለ ግዜ ውሑስ ቦታ)", // nieuw, nalezen
+    'w.scheiding': "ፍትሕ፡ ምፍልላይ", // nieuw, nalezen
+    'w.aangiftedoen': "ክሲ ምቕራብ (ኣብ ፖሊስ)", // nieuw, nalezen
+    'w.steunen': "ምድጋፍ", // nieuw, nalezen
+    's.safehelp.1': "እዚ ዝርርብ ምስጢር ድዩ?", // nieuw, nalezen
+    's.safehelp.2': "ክሲ ከቕርብ እደሊ።", // nieuw, nalezen
+    's.safehelp.3': "ሎሚ ለይቲ ኣበይ ክድቅስ እኽእል?", // nieuw, nalezen
+    'c.safehelp.q': { m: "ሓደ ሰብ ምሳኻ ክኸይድ ትደሊ ዶ?", f: "ሓደ ሰብ ምሳኺ ክኸይድ ትደልዪ ዶ?", x: "ሓደ ሰብ ምሳኹም ክኸይድ ትደልዩ ዶ?" }, // nieuw, nalezen
+    'c.safehelp.a': "እወ በጃኹም። በይነይ ክኸይድ ኣይደልን።", // nieuw, nalezen
+    'c.safehelp': "ፍርሒ ብዛዕባ ፍቓድ መንበሪ? መጀመርታ ምኽሪ ምሕታት", // nieuw, nalezen
+    'c.safehelp.b': { m: "ገለ ሰባት ምስ ዓመጸኛ መጻምዲ ይተርፉ፡ ምኽንያቱ ፍቓድ መንበሪኦም ኣብኡ ይምርኮስ። ንግዳያት ዓመጽ ኣብ ገዛ ፍሉይ ሕግታት ኣሎ፡ ሓደ ሓደ ግዜ ናይ ገዛእ ርእሲ ፍቓድ ምርካብ ይከኣል። ስለዚ እዚ መፈራርሒ ክኸውን የብሉን። ንVeilig Thuis ወይ ንጠበቓ ምሕታት ይሓይሽ። መዕቆቢ ምስ ቆልዑ እውን ውሑስ መደቀሲ ቦታ ክህብ ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትካ፡ ንኣስራሒኻ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተት።", f: "ገለ ሰባት ምስ ዓመጸኛ መጻምዲ ይተርፉ፡ ምኽንያቱ ፍቓድ መንበሪኦም ኣብኡ ይምርኮስ። ንግዳያት ዓመጽ ኣብ ገዛ ፍሉይ ሕግታት ኣሎ፡ ሓደ ሓደ ግዜ ናይ ገዛእ ርእሲ ፍቓድ ምርካብ ይከኣል። ስለዚ እዚ መፈራርሒ ክኸውን የብሉን። ንVeilig Thuis ወይ ንጠበቓ ምሕታት ይሓይሽ። መዕቆቢ ምስ ቆልዑ እውን ውሑስ መደቀሲ ቦታ ክህብ ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኪ፡ ንኣስራሒኺ፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቲ።", x: "ገለ ሰባት ምስ ዓመጸኛ መጻምዲ ይተርፉ፡ ምኽንያቱ ፍቓድ መንበሪኦም ኣብኡ ይምርኮስ። ንግዳያት ዓመጽ ኣብ ገዛ ፍሉይ ሕግታት ኣሎ፡ ሓደ ሓደ ግዜ ናይ ገዛእ ርእሲ ፍቓድ ምርካብ ይከኣል። ስለዚ እዚ መፈራርሒ ክኸውን የብሉን። ንVeilig Thuis ወይ ንጠበቓ ምሕታት ይሓይሽ። መዕቆቢ ምስ ቆልዑ እውን ውሑስ መደቀሲ ቦታ ክህብ ይኽእል። ሓፈሻዊ ሓበሬታ እዩ። ብዛዕባ ኩነታትኩም፡ ንኣስራሒኹም፡ ንማሕበር ሰራሕተኛታት ወይ ንJuridisch Loket ሕተቱ።" }, // nieuw, nalezen
+    'c.safehelp.p': "ምስ ጠበቓ ክዛረብ እኽእል ዶ?", // nieuw, nalezen
+    'c.safehelp.s': "ኣብ ገዛ ሓደ ሰብ «ምኻድ ካብ ሃገር ምስጓግ ማለት እዩ» ይብል። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.safehelp.o1': "ንVeilig Thuis ወይ ንጠበቓ ሓቂ ምዃኑ ምሕታት።", // nieuw, nalezen
+    'c.safehelp.o2': "ምእማኑን ድሕሪኡ ብዛዕባኡ ዘይምዝራብን።", // nieuw, nalezen
+    'c.safehelp.o3': "ህድኣት ክህሉ ፓስፖርት ምሃብ።", // nieuw, nalezen
+    'c.safehelp.w': "ምፍርራሕ ሕጊ ኣይኮነን። ነቲ ሕግታት ዝፈልጥ ሰብ እንታይ ከም ዝከኣል ክነግር ይኽእል።", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'u.alert': "ኣብ ህጹጽ ኩነታት", // nieuw, nalezen
+    'l.nlalert': "መጠንቀቕታ ኣብ ተሌፎን", // nieuw, nalezen
+    'w.nlalert': "NL-Alert (ናይ መንግስቲ መጠንቀቕታ ኣብ ተሌፎን)", // nieuw, nalezen
+    'w.binnenblijven': "ኣብ ውሽጢ ምጽናሕ", // nieuw, nalezen
+    'w.nieuws': "ዜና", // nieuw, nalezen
+    'w.evacueren': "ምልቃቕ (ካብ ሓደገኛ ቦታ ምውጻእ)", // nieuw, nalezen
+    'w.ramp': "ዓቢ ሓደጋ፡ መቕዘፍቲ", // nieuw, nalezen
+    'w.overstroming': "ውሕጅ", // nieuw, nalezen
+    's.nlalert.1': "ኣብ ውሽጢ ጽንሑ፡ መሳኹቲ ድማ ዕጸዉ።", // nieuw, nalezen
+    's.nlalert.2': "ኣብቲ መልእኽቲ እንታይ ተጻሒፉ?", // nieuw, nalezen
+    's.nlalert.3': { m: "ንጎረባብቲ እውን ኣጠንቅቕ።", f: "ንጎረባብቲ እውን ኣጠንቅቒ።", x: "ንጎረባብቲ እውን ኣጠንቅቑ።" }, // nieuw, nalezen
+    'c.nlalert.q': "ተሌፎነይ ብዙሕ ድምጺ ይገብር ኣሎ። እንታይ እዩ?", // nieuw, nalezen
+    'c.nlalert.a': { m: "እዚ NL-Alert እዩ። ነቲ መልእኽቲ ኣንብቦ።", f: "እዚ NL-Alert እዩ። ነቲ መልእኽቲ ኣንብብዮ።", x: "እዚ NL-Alert እዩ። ነቲ መልእኽቲ ኣንብብዎ።" }, // nieuw, nalezen
+    'c.nlalert': "NL-Alert እንታይ ከም ዘሎን እንታይ ከም ዝግበርን ይነግር", // nieuw, nalezen
+    'c.nlalert.b': "ኣብ ቀረባ ሓደጋ ኣሎ፡ ንኣብነት ትኪ ናይ ዓቢ ሓዊ? ሽዑ እቲ ተሌፎን ዓው ዝበለ ድምጺ ይገብር፡ መልእኽቲ ድማ የርኢ፡ NL-Alert። ኣብኡ እንታይ ከም ዘሎን እንታይ ክግበር ከም ዘለዎን ተጻሒፉ ኣሎ። ብቕጽበት ምግባሩ፡ ነቶም ከንብቡ ዘይክእሉ ድማ ምሕጋዝ የድሊ። ሓደ ሓደ ግዜ ፈተነ እዩ፡ ሽዑ ምንም ክግበር ከም ዘየድሊ ይጽሓፍ።", // nieuw, nalezen
+    'c.nlalert.p': "ሕጂ እንታይ ክንገብር ኣለና?", // nieuw, nalezen
+    'c.nlalert.s': "NL-Alert መጺኡ፡ ግን እቲ ሆላንድኛ ኣይተረድአን። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.nlalert.o1': "ብቕጽበት ንሓደ ሰብ ምሕታት ወይ ምትርጓም።", // nieuw, nalezen
+    'c.nlalert.o2': "ምዕጻዉ፡ ምኽንያቱ ብርግጽ ረክላም እዩ።", // nieuw, nalezen
+    'c.nlalert.o3': "ናብ 112 ደዊልካ ትርጉም ናይቲ መልእኽቲ ምሕታት።", // nieuw, nalezen
+    'c.nlalert.w': "እቲ መልእኽቲ ንውሕስነት ኣገዳሲ ክኸውን ይኽእል። 112 ሓደ ሰብ ብቕጽበት ሓገዝ ምስ ዘድልዮ ጥራይ እዩ።", // nieuw, nalezen
+    'l.emergencykit': "ንሰለስተ መዓልቲ ድሉው ምዃን", // nieuw, nalezen
+    'w.noodpakket': "ናይ ህጹጽ ግዜ ኣቕሑ (ኤለክትሪክ ወይ ማይ ምስ ዘይህሉ)", // nieuw, nalezen
+    'w.stroomuitval': "ምቁራጽ ኤለክትሪክ", // nieuw, nalezen
+    'w.radio': "ሬድዮ", // nieuw, nalezen
+    'w.deken': "ኮቦርታ", // nieuw, nalezen
+    'w.houdbaar': "ንነዊሕ ዝጸንሕ (ቀልጢፉ ዘይበላሾ)", // nieuw, nalezen
+    'w.powerbank': "ፓወርባንክ (ንተሌፎን ብዘይ ሶኬት ቻርጅ ይገብር)", // nieuw, nalezen
+    's.emergencykit.1': "ኤለክትሪክ ተቛሪጹ።", // nieuw, nalezen
+    's.emergencykit.2': { m: "ላምፓዲና ኣለካ ዶ?", f: "ላምፓዲና ኣለኪ ዶ?", x: "ላምፓዲና ኣለኩም ዶ?" }, // nieuw, nalezen
+    's.emergencykit.3': "ንሰለስተ መዓልቲ ዝኣክል ማይ ኣሎና።", // nieuw, nalezen
+    'c.emergencykit.q': { m: "ኣብ ገዛ ናይ ህጹጽ ግዜ ኣቕሑ ኣለካ ዶ?", f: "ኣብ ገዛ ናይ ህጹጽ ግዜ ኣቕሑ ኣለኪ ዶ?", x: "ኣብ ገዛ ናይ ህጹጽ ግዜ ኣቕሑ ኣለኩም ዶ?" }, // nieuw, nalezen
+    'c.emergencykit.a': "እወ፡ ምስ ማይ፡ ምግብን ሬድዮን።", // nieuw, nalezen
+    'c.emergencykit': "ማይን ምግብን ንሰለስተ መዓልቲ", // nieuw, nalezen
+    'c.emergencykit.b': "መንግስቲ ንኹሉ ሰብ ንሰለስተ መዓልቲ ብዘይ ኤለክትሪክ ወይ ማይ ድሉው ክኸውን ይሓትት። ኣብ ገዛ እዚኦም ምእካብ ይሓይሽ፡ ማይ (ንሓደ ሰብ ኣብ መዓልቲ ሰለስተ ሊትሮ)፡ ንነዊሕ ዝጸንሕ ምግቢ፡ ላምፓዲና፡ ሬድዮ ምስ ባትሪ፡ ምዉቕ ኮቦርታን ቁሩብ ጥረ ገንዘብን። ኩሉ ብሓንሳብ ምግዛእ ኣየድልን። ምስ ስድራ ኣበይ ከም ዝራኸቡ ምስምማዕ እውን ጽቡቕ እዩ።", // nieuw, nalezen
+    'c.emergencykit.p': "ኣብ ገዛ እኹል ማይ ኣሎና ዶ?", // nieuw, nalezen
+    'c.emergencykit.s': "ናይ ህጹጽ ግዜ ኣቕሑ ምድላው ይድለ፡ ግን ገንዘብ ውሑድ እዩ። እንታይ ምግባር ይሓይሽ?", // nieuw, nalezen
+    'c.emergencykit.o1': "ብማይ ምጅማር፡ ነፍሲ ወከፍ ሰሙን ድማ ሓደ ነገር ምግዛእ።", // nieuw, nalezen
+    'c.emergencykit.o2': "ገንዘብ ተለቂሕካ ኩሉ ኣብዚ ሰሙን ምግዛእ።", // nieuw, nalezen
+    'c.emergencykit.o3': "ምንም ዘይምግባር፡ ምኽንያቱ ኣብዚ ፍጹም ኣየጋጥምን።", // nieuw, nalezen
+    'c.emergencykit.w': "መብዛሕትኡ ግዜ ብዙሕ ነገር ኣብ ገዛ ኣሎ። ነፍሲ ወከፍ ንእሽቶ ስጉምቲ ይሕግዝ።", // nieuw, nalezen
   },
 };
 

@@ -244,6 +244,31 @@ const t: CultureTranslation = {
     // "De klantmanager" (u.caseworker, 21 December 2026).
     'kjn.u.caseworker.1': "Consigo mudar uma marcação na câmara municipal.", // nieuw, nalezen
     'kjn.u.caseworker.2': "Consigo dizer em que setor procuro trabalho.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'kjn.u.family.1': "Consigo dizer de onde venho e onde moro.", // nieuw, nalezen
+    'kjn.u.family.2': "Consigo contar alguma coisa sobre a minha família.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'kjn.u.groceries.1': "Consigo perguntar numa loja onde está alguma coisa.", // nieuw, nalezen
+    'kjn.u.groceries.2': "Consigo pedir outro tamanho.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'kjn.u.clock.1': "Consigo dizer que horas são.", // nieuw, nalezen
+    'kjn.u.clock.2': "Consigo perceber uma data com o dia e o mês.", // nieuw, nalezen
+    'kjn.u.clock.3': "Consigo perceber números até mil.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'kjn.u.doctor.1': "Consigo dizer ao médico o que tenho.", // nieuw, nalezen
+    'kjn.u.doctor.2': "Consigo marcar uma consulta com o médico.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'kjn.u.findhome.1': "Consigo dizer o que está avariado na minha casa.", // nieuw, nalezen
+    'kjn.u.findhome.2': "Consigo perguntar se posso pagar em prestações.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'kjn.u.digid.1': "Consigo dizer que o meu rendimento mudou.", // nieuw, nalezen
+    'kjn.u.digid.2': "Consigo dizer que não partilho o meu código.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'kjn.u.safehome.1': "Consigo dizer que preciso de ajuda.", // nieuw, nalezen
+    'kjn.u.safehome.2': "Consigo perguntar se uma conversa é secreta.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'kjn.u.alert.1': "Consigo perguntar o que diz um aviso.", // nieuw, nalezen
+    'kjn.u.alert.2': "Consigo dizer o que há num kit de emergência.", // nieuw, nalezen
   },
 };
 

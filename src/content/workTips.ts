@@ -25,10 +25,10 @@ const tip = (t: CultureTip, end = ADVICE_LINE): CultureTip => ({ ...t, body: end
 
 /** Closing line: ADVICE_LINE for rights and rules set by law, ABUSE_LINE where the employer may be the problem, HOUSE_LINE for company rules, '' for social norms. */
 /** Dutch said aloud in a situation (a speaker plays it in the character's voice). */
-const SAID: Record<string, string> = { interview: 'Heb je nog vragen?', hours: 'Morgen begin je om half negen.', counting: 'Ga naar gang zevenenveertig.' };
+const SAID: Record<string, string> = { interview: 'Heb je nog vragen?', hours: 'Morgen begin je om half negen.', counting: 'Ga naar gang zevenenveertig.', clocktime: 'We beginnen om half negen.', months2: 'Ik kom in week 32.', bignumbers: 'Het kost vijfenzestig euro.' };
 
 /** The heading of a situation that does not ask "What do you do?" (see SituationAsk). */
-const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay', thatswhy: 'whatsay', vegetables: 'which' };
+const ASK: Record<string, SituationAsk> = { texting: 'which', diploma: 'which', hours: 'which', counting: 'which', measures: 'whatsay', dates: 'which', body: 'whatsay', mychoice: 'whatsay', email: 'which', council: 'which', voicemail: 'whatsay', thatswhy: 'whatsay', vegetables: 'which', clocktime: 'which', months1: 'which', bignumbers: 'which' };
 
 const tipFor = (
   slug: string,
@@ -6050,7 +6050,361 @@ const caseworkerTips: CultureTip[] = [
   ),
 ];
 
-export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips, ...feastTips, ...caseworkerTips].sort(
+// The eight topics of daily life (23 December 2026): one tip per lesson. Three are about rights and
+// duties with the advice line (the home, the allowances, the residence permit); other facts to check
+// are marked too.
+const dailyLifeTips: CultureTip[] = [
+  tipFor(
+    'aboutme',
+    '🎨',
+    'Ask something back',
+    'People you meet often ask where you come from or what you like to do. It is a friendly way to start a talk. Give a short answer and then ask something back. That way you get to know each other.',
+    ['En jij? Wat doe jij graag?', 'And you? What do you like to do?'],
+    'In the break someone asks what your hobby is. What do you do?',
+    [
+      'Tell something short and ask the same back.',
+      'Say only "yes" and look at your phone again.',
+      'Say that this is not a normal question to ask.',
+    ],
+    'A question back shows interest. Then the talk goes on by itself.',
+    NONE,
+  ),
+  tipFor(
+    'myfamily',
+    '💬',
+    'You choose what you tell',
+    'Many people talk about their family in the break. A question about your family is usually meant kindly. But you do not have to tell everything. Is it private or painful? Then say so in a friendly way.',
+    ['Daar praat ik liever niet over.', 'I would rather not talk about that.'],
+    'Someone asks about your family. You do not want to talk about it. What do you do?',
+    [
+      'Say kindly that you would rather not talk about it.',
+      'Get angry, because it is nobody\'s business at all.',
+      'Tell everything, because you have to give an answer.',
+    ],
+    'You decide what you share. A friendly sentence is enough, and people respect that.',
+    NONE,
+  ),
+  tipFor(
+    'together',
+    '👶',
+    'A baby is born: congratulate and ask when you can visit',
+    'Has someone had a baby? Say "gefeliciteerd", or send a card. In the Netherlands you do not just drop by: first ask when you can visit. You often get a biscuit with small pink, blue or white sweets on it. A small present is nice, but you do not have to bring one.',
+    ['Gefeliciteerd! Wanneer mag ik langskomen?', 'Congratulations! When can I visit?'],
+    'A friend had a baby yesterday. You want to see the baby. What do you do?',
+    [
+      'Send your congratulations and ask when it suits.',
+      'Go there tonight with your whole family.',
+      'Say nothing until you see each other again.',
+    ],
+    'The first days are busy and tiring. With an agreed time, there is really time for you.',
+    NONE,
+  ),
+  tipFor(
+    'foodday',
+    '🥪',
+    'Lunch is often cold here',
+    'Many people in the Netherlands eat bread for lunch, often with cheese. The warm meal is usually in the evening, around six o\'clock. Of course you can eat what you like. Before you start, people say "eet smakelijk" to each other.',
+    ['Eet smakelijk!', 'Enjoy your meal!'],
+    'You sit down at a table. The others are just starting to eat. What do you do?',
+    [
+      'Say "eet smakelijk" and then start eating.',
+      'Wait until everyone has finished their lunch.',
+      'Take your food and go and sit alone.',
+    ],
+    'It is a small and friendly custom. You will often get "jij ook" or "dank je" back.',
+    NONE,
+  ),
+  tipFor(
+    'supermarket',
+    '🛒',
+    'A check at the self-checkout is normal',
+    'In many supermarkets you can scan and pay yourself. Sometimes an employee checks a few of your things. That is by chance and it happens to everyone. Did something go wrong with scanning? Say it right away, then you can solve it together.',
+    ['Kunt u mij even helpen met scannen?', 'Could you help me with scanning?'],
+    'At the self-checkout you see that you did not scan one thing. What do you do?',
+    [
+      'Ask an employee for help before you pay.',
+      'Pay and walk on, because it is only one thing.',
+      'Leave all your things there and walk out.',
+    ],
+    'Everyone makes a mistake now and then. If you say it yourself, there is no problem.',
+    NONE,
+  ),
+  // ⚖️ check: a shop need not take back something without a defect; when buying online there are 14 days to
+  // change your mind ⚖️ (art. 6:230o BW), with exceptions (made to order, sealed underwear).
+  tipFor(
+    'clothes',
+    '👕',
+    'Ask about exchanging before you pay',
+    'Does it not fit at home? Many shops let you exchange clothes, but a shop does not have to do that if nothing is wrong with them. So ask before you pay. Keep the receipt, and leave the price tag on. Do you buy online? Then you usually have 14 days to change your mind.',
+    ['Mag ik dit ruilen als het niet past?', 'Can I exchange this if it does not fit?'],
+    'You buy trousers for your son. You are not sure about the size. What do you do?',
+    [
+      'Ask if you can exchange them, and keep the receipt.',
+      'Cut off the price tag and throw the receipt away.',
+      'Buy three sizes, because every shop takes them back.',
+    ],
+    'Each shop has its own rules. With the receipt you can show when and where you bought it.',
+    NONE,
+  ),
+  tipFor(
+    'clocktime',
+    '🕢',
+    '"Half acht" is 7:30, not 8:30',
+    'In Dutch, "half acht" means halfway to eight: 7:30. In many other languages it is the other way round. That is why people sometimes come an hour late. Not sure? Say the time in numbers and ask if it is right.',
+    ['Half acht, is dat zeven uur dertig?', 'Half acht, is that seven thirty?'],
+    'Someone says: "We beginnen om half negen." What time do you start?',
+    [
+      'At 8:30.',
+      'At 9:30.',
+      'At 9:00.',
+    ],
+    '"Half negen" is halfway to nine. So it is 8:30.',
+    NONE,
+  ),
+  tipFor(
+    'months1',
+    '🌷',
+    'First the day, then the month',
+    'In the Netherlands you write the day first, then the month, then the year. So 3-5 is the third of May, not the fifth of March. The months have no capital letter in Dutch. Are you not sure about a date? Say the month as a word.',
+    ['Is dat drie mei of vijf maart?', 'Is that the third of May or the fifth of March?'],
+    'A letter says that your appointment is on 4-6. When is it?',
+    [
+      'On the fourth of June.',
+      'On the sixth of April.',
+      'Between four and six o\'clock.',
+    ],
+    'The day always comes first here. So 4-6 is the fourth of June.',
+    NONE,
+  ),
+  tipFor(
+    'months2',
+    '🗓️',
+    'What is "week 32"?',
+    'Dutch people often talk about week numbers. Each week of the year has a number, from 1 to 52 or 53. You hear it at work, at school and when a parcel or a repair is planned. You can find the number in the calendar on your phone. Or just ask for the date.',
+    ['Welke datum is dat?', 'Which date is that?'],
+    'Someone says: "Ik kom in week 32." You do not know when that is. What do you do?',
+    [
+      'Ask which date that is.',
+      'Count 32 days from today.',
+      'Say yes and wait and see.',
+    ],
+    'Even Dutch people look up week numbers. Asking for the date is quite normal.',
+    NONE,
+  ),
+  tipFor(
+    'bignumbers',
+    '🔢',
+    '45: first the five, then the forty',
+    'In Dutch you say the last number first: 45 is "vijfenveertig", five and forty. That makes it easy to mix up 45 and 54. Is it about money, a time or an address? Write the number down and show it. Or ask the other person to write it.',
+    ['Kunt u het getal opschrijven?', 'Could you write the number down?'],
+    'You hear: "Het kost vijfenzestig euro." How much is it?',
+    [
+      '65 euros.',
+      '56 euros.',
+      '560 euros.',
+    ],
+    'First you hear the five, then the sixty. Together that is 65.',
+    NONE,
+  ),
+  // Medical secrecy also holds for the assistant (art. 7:457 BW, WGBO: "hulppersonen").
+  tipFor(
+    'symptoms',
+    '☎️',
+    'The assistant asks why you call',
+    'For most problems you first call your own GP (huisarts). The assistant asks what is wrong and since when. That is normal: this way she knows how urgent it is. She also has to keep it secret. Say it is private if you do not want to tell everything on the phone.',
+    ['Ik wil graag een afspraak met de huisarts.', 'I would like an appointment with the GP.'],
+    'You call the GP. The assistant asks what is wrong. What do you do?',
+    [
+      'Say briefly what is wrong and since when.',
+      'Hang up and go straight to the hospital.',
+      'Say that it is none of her business.',
+    ],
+    'With a short answer she can help you better and see how soon you must come.',
+    NONE,
+  ),
+  // ⚖️ check: the GP does not count for the eigen risico; blood tests, medicines and the hospital can ⚖️
+  // (art. 19 Zvw and the Besluit zorgverzekering). No amounts: they change every year. To be checked by an expert.
+  tipFor(
+    'gpvisit',
+    '📨',
+    'First your GP, then the hospital',
+    'For a specialist in the hospital you usually need a referral from your GP. A visit to the GP does not come out of your own risk (eigen risico). A blood test, medicine or the hospital can cost you money, until your own risk is used up. So ask about it first. Is it an emergency? Then you do not need a referral.',
+    ['Valt dit onder mijn eigen risico?', 'Does this come out of my own risk?'],
+    'You have had a sore knee for weeks and want to see a specialist. What do you do?',
+    [
+      'Make an appointment with your GP first.',
+      'Go to the emergency department at night.',
+      'Call 112 and ask for a specialist.',
+    ],
+    'The GP can often help you already, and otherwise gives you a referral.',
+    NONE,
+  ),
+  tipFor(
+    'pregnancy',
+    '🤰',
+    'Expecting a baby? Call the midwife early',
+    'In the Netherlands you go to a midwife (verloskundige) for a normal pregnancy. You can call her yourself, you do not need a referral. In the first days after the birth, a maternity nurse (kraamzorg) comes to your home to help. Arrange that early, because it can be full. After that you go to the child health centre with your baby.',
+    ['Ik wil graag een afspraak met de verloskundige.', 'I would like an appointment with the midwife.'],
+    'You or your partner is pregnant. What do you do?',
+    [
+      'Call a midwife and make an appointment.',
+      'Wait until the baby is almost there.',
+      'Go to the child health centre right away.',
+    ],
+    'The midwife checks early if all is well, and tells you what you have to arrange.',
+    NONE,
+  ),
+  // Registering for social housing differs per region (Woningnet and others); the tip names no website.
+  tipFor(
+    'homesearch',
+    '🔑',
+    'Register today, never pay before the viewing',
+    'For social housing you often wait for years. So register as soon as you can, also if you do not want to move yet. Each region has its own website. Be careful with homes on social media: never pay before you have seen the home and have a contract. Someone who asks for money first is often a scammer.',
+    ['Ik wil me inschrijven als woningzoekende.', 'I want to register as someone looking for a home.'],
+    'Online you see a cheap flat. You must pay the deposit today, before the viewing. What do you do?',
+    [
+      'Pay nothing, and ask to see the flat first.',
+      'Pay quickly, because otherwise someone else gets it.',
+      'Pay half now, and the other half after the viewing.',
+    ],
+    'A real landlord lets you see the home first. If you pay before that, your money is often gone.',
+    NONE,
+  ),
+  // ⚖️ check: tell the landlord about a defect in writing; after six weeks the tenant of a home with a
+  // regulated rent can go to the Huurcommissie ⚖️ (art. 7:207 and 7:222 BW, art. 16 Uhw). For other homes the
+  // options are smaller, so the tip says "for many homes". Not paying rent can end in losing the home.
+  tipFor(
+    'rentproblem',
+    '✉️',
+    'Something broken? Tell your landlord in writing',
+    'Is there mould or a leak, or is the heating broken? Tell your landlord by e-mail or letter, with photos and the date. Keep a copy. Ask to have it repaired within six weeks, or sooner if it is urgent. Does nothing happen? With many homes you can go to the Huurcommissie. Do not just stop paying the rent, because then you can lose your home.',
+    ['Ik stuur u vandaag een mail met foto\'s.', 'I will send you an e-mail with photos today.'],
+    'The heating has been broken for a week. You called, but nothing happens. What do you do?',
+    [
+      'Send an e-mail with the date, and keep a copy.',
+      'Stop paying the rent until it is warm again.',
+      'Wait until spring, because then it gets warm.',
+    ],
+    'On paper you can prove when you reported it. You need that if you ask for help later.',
+    ADVICE_LINE,
+  ),
+  // Arrangements and help with debts: the energy company, and the municipality (Wgs, early signals).
+  tipFor(
+    'energybill',
+    '🧾',
+    'A bill you cannot pay? Call at once',
+    'For gas and electricity you pay a fixed amount every month. Once a year you see what you really used. Then you get money back, or you have to pay extra. Is that too much at once? Call your energy company right away and ask if you can pay in parts. The municipality can also help you for free.',
+    ['Kan ik in delen betalen?', 'Can I pay in parts?'],
+    'You have to pay 400 euros extra for energy. You do not have that much. What do you do?',
+    [
+      'Call right away and ask to pay in parts.',
+      'Put the letter away and do not open the next.',
+      'Borrow the money quickly from someone online.',
+    ],
+    'Companies often agree to payments in parts. If you wait, extra costs come on top.',
+    NONE,
+  ),
+  // The DigiD is personal; helping someone goes through DigiD Machtigen (Logius).
+  tipFor(
+    'digidlogin',
+    '🔐',
+    'Need help? Authorise someone, do not share your DigiD',
+    'With DigiD you log in at the government, the tax office and your health insurer. Whoever has your DigiD can change your allowances and see your data. So do not give it to anyone, not even to family. Do you want someone to help you? You can authorise that person (machtigen): then they use their own DigiD. Many libraries also help you for free.',
+    ['Ik geef mijn DigiD aan niemand.', 'I do not give my DigiD to anyone.'],
+    'A friend wants to fill in a form for you and asks for your DigiD password. What do you do?',
+    [
+      'Log in yourself and do it together.',
+      'Send the password in a message.',
+      'Write it on a note for later.',
+    ],
+    'You stay in charge of your data, and you still get help.',
+    NONE,
+  ),
+  // ⚖️ check: pass on a change for an allowance within four weeks ⚖️ (art. 17 Awir and its regulation); too
+  // much is claimed back (art. 26 Awir). Kinderbijslag does not depend on the income (AKW).
+  tipFor(
+    'childmoney',
+    '💸',
+    'More income? Pass it on, or you pay back later',
+    'An allowance (toeslag) is help with costs such as rent, health insurance or childcare. How much you get depends on your income and who lives with you. Do you earn more, or does someone come to live with you? Pass it on within four weeks, otherwise you may have to pay back a lot later. Child benefit is something else: you apply for that at the SVB, and it does not depend on your income.',
+    ['Ik wil mijn nieuwe inkomen doorgeven.', 'I want to pass on my new income.'],
+    'You are going to work more hours. You get a rent allowance. What do you do?',
+    [
+      'Pass on your new income right away.',
+      'Wait for a letter from the tax office.',
+      'Pass it on at the end of the year.',
+    ],
+    'Then the amount is right again, and you do not get a high bill later.',
+    ADVICE_LINE,
+  ),
+  // Veilig Thuis: 0800-2000, free, day and night; anonymous advice is possible (the same number as in
+  // src/content/regels/help.ts). To be checked by an expert.
+  tipFor(
+    'homesafe',
+    '👂',
+    'Not safe at home? Veilig Thuis listens, day and night',
+    'Hitting, threatening, locking someone in or taking away their money is never allowed, also not by your partner or family. It is not your fault. You can call Veilig Thuis for free, day and night: 0800-2000. You do not have to say your name. Is there danger right now? Call 112.',
+    ['Ik heb hulp nodig. Ik ben niet veilig.', 'I need help. I am not safe.'],
+    'A friend tells you that her partner hits her. What do you do?',
+    [
+      'Listen, and tell her about Veilig Thuis.',
+      'Say that it is a private matter.',
+      'Go to her partner and get angry.',
+    ],
+    'She decides what she does. You help by listening and by knowing where there is help. You can call for advice too.',
+    NONE,
+  ),
+  // ⚖️ check: a victim of domestic violence with a dependent residence permit can sometimes get a permit of
+  // their own ⚖️ (art. 3.51 Vb and the IND's rules). The tip says "sometimes" and sends to Veilig Thuis or a lawyer.
+  tipFor(
+    'safehelp',
+    '🪪',
+    'Afraid for your residence permit? Ask for advice first',
+    'Some people stay with a violent partner because their residence permit depends on that partner. There are special rules for victims of domestic violence: you can sometimes get a permit of your own. So do not let anyone frighten you with this. Ask Veilig Thuis or a lawyer what applies to you. A shelter can give you a safe place to sleep, also with your children.',
+    ['Kan ik met een advocaat praten?', 'Can I talk to a lawyer?'],
+    'Someone at home says: "If you leave, you will be sent out of the country." What do you do?',
+    [
+      'Ask Veilig Thuis or a lawyer if that is true.',
+      'Believe it and do not talk about it anymore.',
+      'Give your passport away, so that it stays calm.',
+    ],
+    'A threat is not the same as the law. Someone who knows the rules can tell you what you can do.',
+    ADVICE_LINE,
+  ),
+  tipFor(
+    'nlalert',
+    '📳',
+    'An NL-Alert says what is going on and what to do',
+    'Is there danger near you, for example smoke from a big fire? Then your phone gives a loud sound and shows a message: an NL-Alert. It says what is going on and what you must do. Do that right away, and help people who cannot read it. Sometimes it is a test: then the message says that you do not have to do anything.',
+    ['Wat moeten we nu doen?', 'What must we do now?'],
+    'You get an NL-Alert, but you do not understand the Dutch. What do you do?',
+    [
+      'Ask someone right away, or translate it.',
+      'Click it away, because it is probably an advert.',
+      'Call 112 to ask what the message means.',
+    ],
+    'The message can be important for your safety. 112 is only for when someone needs help at once.',
+    NONE,
+  ),
+  // The government's advice (Denk vooruit, 2025): 72 hours, three litres of water a person a day.
+  tipFor(
+    'emergencykit',
+    '🔦',
+    'Water and food for three days',
+    'The government asks everyone to be ready for three days without power or water. Put these things together at home: water (three litres per person per day), food that keeps, a torch, a radio with batteries, warm blankets and some cash. You do not have to buy it all at once. Also agree with your family where you will meet.',
+    ['Hebben we genoeg water in huis?', 'Do we have enough water at home?'],
+    'You want to make an emergency kit, but you have little money. What do you do?',
+    [
+      'Start with water and buy one thing each week.',
+      'Borrow money and buy everything this week.',
+      'Do nothing, because it will never happen here.',
+    ],
+    'You often have many things at home already. Every small step helps.',
+    NONE,
+  ),
+];
+
+export const workTips: CultureTip[] = [...doTips, ...toolsTips, ...coreTips, ...applyTips, ...houseTips, ...socialTips, ...laterTips, ...sectorTips, ...shopNumbersTips, ...aiTips, ...kasTips, ...sayingsTips, ...dataTips, ...moreTips, ...entreeTips, ...deliveryTips, ...sectorFourTips, ...afbouwTips, ...bouwMoreTips, ...machinesTips, ...installTips, ...montageTips, ...kweekServiceTips, ...groenFacilitairTips, ...vierSectorenTips, ...vijfUnitsTips, ...basisFourTips, ...safeworkTips, ...processTips, ...topEightTips, ...extraFourTips, ...pastTips, ...reasonTips, ...futureTips, ...customersTips, ...animalsTips, ...recreationTips, ...homeinstallEvbikeTips, ...foodintakeStockTips, ...weatherTips, ...fieldTips, ...truckTips, ...parentTips, ...feastTips, ...caseworkerTips, ...dailyLifeTips].sort(
   (a, b) => lessonOrder.indexOf(a.lessonId) - lessonOrder.indexOf(b.lessonId),
 );
 

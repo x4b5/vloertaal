@@ -37,7 +37,7 @@ Hulptalen in het spoor Taal:
 ## Wat zit erin
 
 **Spoor Taal**
-- **91 onderwerpen, 478 lessen** (387 lessen en 91 herhalingen; 2306 woorden, 1161 zinnen, 387 gesprekjes; geteld op 22 december 2026), in **8 thema's**:
+- **99 onderwerpen, 508 lessen** (409 lessen en 99 herhalingen; 2438 woorden, 1227 zinnen, 409 gesprekjes; geteld op 23 december 2026), in **8 thema's**:
   Starten, Veilig werken, Werk vinden, Je baan, Samenwerken, Je rechten, Leven in Nederland en
   Jouw sector (Logistiek, Bouw, Productie, Zorg, Horeca, Schoonmaak, Tuinbouw, Techniek, Garage,
   Winkel, Groen, Facilitair, Beveiliging, Voedingsindustrie, Afval en recycling, Kinderopvang,
