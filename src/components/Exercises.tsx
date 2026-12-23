@@ -25,7 +25,7 @@ import { SourceNote } from './SourceNote';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
 import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
-import { PointingHand } from './ShowHow';
+import { TapHere } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
 import { klankTip, klankTipDue, type WordKlank } from '../lib/wordKlank';
@@ -1808,7 +1808,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
           <span className="tip-speak">
             <SpeakButton glyph text={tip.phrase.nl} help={lang} voice={voiceFor(tipCast(tip, lang?.gender))} speed={part === 'say' ? speed : undefined} />
             {/* "Tap here first": until the phrase is played, on the "Zeg het zo" page with sound. */}
-            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <span className="tip-speak-hand" aria-hidden><PointingHand width={38} /></span>}
+            {part === 'say' && listenFirst && !tapped && !dutchUi(lang) && <TapHere className="tip-speak-hand" width={38} />}
           </span>
         </div>
       </div>

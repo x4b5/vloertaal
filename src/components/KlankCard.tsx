@@ -10,6 +10,7 @@ import { Mouth, MouthAnimation, useMouthMotion } from './Mouth';
 import { MouthSide } from './MouthSide';
 import { KlankCues } from './KlankCues';
 import { PlayName, SpeakButton } from './SpeakButton';
+import { TapHere } from './ShowHow';
 import { SpeakerIcon } from './Icons';
 import { useVoices } from './useVoices';
 import { useSpeakSpeed } from './useSpeakSpeed';
@@ -112,8 +113,8 @@ export { SPEED_MIN, SPEED_STEP, speedLabel };
  *    letters lit. Let go and you hear the word, at the chosen speed.
  * Both run left to right in every language (the word is Dutch, and read that way).
  */
-/** `onHeard`: the learner played the sound or the word (the speaker, the mouth, the word slider). */
-export function KlankCard({ klank, lang, deviceSound = false, compact = false, onHeard }: { klank: Klank; lang?: HelpLanguage; deviceSound?: boolean; compact?: boolean; onHeard?: () => void }) {
+/** `onHeard`: the learner played the sound or the word (the speaker, the mouth, the word slider). `hand`: a white hand points at the word's speaker ("tap here first"). */
+export function KlankCard({ klank, lang, deviceSound = false, compact = false, hand = false, onHeard }: { klank: Klank; lang?: HelpLanguage; deviceSound?: boolean; compact?: boolean; hand?: boolean; onHeard?: () => void }) {
   useVoices();
   const voice = klankVoice();
   const sound = soundText(klank, voice, deviceSound);
@@ -181,7 +182,10 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
       <div className="klank-word" dir="ltr">
         <WordPicture id={klank.word.id} emoji={klank.word.emoji} size={compact ? 48 : 64} />
         <span className="klank-word-nl"><MarkedWord word={klank.word.nl} klank={klank} now={motion.part} /></span>
-        <SpeakButton text={klank.word.nl} help={lang} voice={voice} speed={speed} onPlay={onHeard} />
+        <span className="klank-word-say">
+          <SpeakButton text={klank.word.nl} help={lang} voice={voice} speed={speed} onPlay={onHeard} />
+          {hand && <TapHere width={44} />}
+        </span>
       </div>
       <SpeedSlider lang={lang} />
     </div>

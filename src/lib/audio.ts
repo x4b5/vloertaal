@@ -954,6 +954,15 @@ function audioCtx(): AudioContext | undefined {
   }
 }
 
+/** A tap readies the effects: an iPhone lets a sound without a tap of its own (the hand's blob) play only then. */
+if (typeof window !== 'undefined') {
+  window.addEventListener?.('click', () => {
+    if (quietAudio) return;
+    const c = audioCtx();
+    if (c && c.state !== 'running') void c.resume?.()?.catch(() => {});
+  }, true);
+}
+
 /**
  * Effect sounds; all silent in "Without sound". All in C major, like the welcome, and none above
  * 1050 Hz: higher notes get sharp on a phone, and these are heard dozens of times a lesson.
@@ -963,12 +972,30 @@ function audioCtx(): AudioContext | undefined {
  *  - wrong: two quiet low notes going down, E4 then C4: "not quite", no buzzer, and softer than
  *    correct. Over before the right answer is said (450 ms, LessonPlayer).
  *  - done: the lesson is done, G4 then C5, no fanfare.
+ *  - blob: the pointing hand pops up (src/components/ShowHow.tsx): one short tone sliding up. Not over
+ *    a voice, and not kept for later when the phone does not let it sound yet.
  */
 export const sounds = {
   tap: () => play([[523.25, 0, 0.05, 0.04]]),
   correct: () => play([[523.25, 0, 0.2, 0.08], [783.99, 0.08, 0.3, 0.07]]),
   wrong: () => play([[329.63, 0, 0.2, 0.06], [261.63, 0.12, 0.3, 0.06]]),
   done: () => play([[392, 0, 0.3, 0.09], [523.25, 0.12, 0.5, 0.08]]),
+  blob: () => {
+    const c = quietAudio || sounding.size > 0 ? undefined : audioCtx();
+    if (!c || c.state !== 'running') return;
+    const t = c.currentTime;
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.frequency.setValueAtTime(190, t);
+    osc.frequency.exponentialRampToValueAtTime(620, t + 0.11);
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(0.16, t + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.17);
+    osc.connect(gain);
+    gain.connect(c.destination);
+    osc.start(t);
+    osc.stop(t + 0.19);
+  },
 };
 
 /**

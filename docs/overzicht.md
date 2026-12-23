@@ -117,7 +117,7 @@ Kleine hulp, op het moment zelf.
 | --- | --- | --- | --- | --- |
 | 1 | **Doorgaan of klaar voor vandaag** | Alleen in Taal, halverwege "Herhaal vandaag": na alle woorden (minstens 4), als er daarna nog 3 of meer stappen zijn. Wie stopt, is klaar: de dag telt mee. | Elke herhaling één keer. | `breatherIn, src/lib/breather.ts` |
 | 2 | **Zeg het samen** | Voor het opnemen: bij de eerste spreekoefening ooit, of als de leerling 2 spreekoefeningen achter elkaar oversloeg. | In de voortgang. | `chorusDue, src/lib/chorus.ts` |
-| 3 | **Het handje doet het voor** | De eerste keer bij zin bouwen, paren verbinden en typen. | Eén keer per soort oefening (losse sleutel vloertaal:shown-how). | `src/components/ShowHow.tsx` |
+| 3 | **Het handje doet het voor** | De eerste keer bij zin bouwen, paren verbinden en typen. Ook op de eerste klankkaart in een les: daar wijst het naar de luidspreker bij het woord, tot je hebt geluisterd. | Eén keer per soort oefening (losse sleutel vloertaal:shown-how). | `src/components/ShowHow.tsx` |
 | 4 | **Ik ken dit al: korte check** | Op de pagina van een onderwerp: alleen in Taal, bij een deel van de thema's, na een goede eerste toets, als er nog lessen open zijn. | Eén check per onderwerp (in de voortgang). | `checkOffered, src/lib/instapCheck.ts` |
 
 Wat voorgaat staat op twee plekken in de code, en de app leest ze zelf: `src/lib/momentOrder.ts` (de kaarten op Route, en de vragen en rijen op de uitslag) en `src/lib/afterLesson.ts` (na de uitslag). Deze lijst volgt die volgorde vanzelf.
