@@ -1,5 +1,5 @@
 import { useId } from 'react';
-import { BRIM_D, DOME_D, EAR_D, FACE_D, NECK_SHADE_D, SIDE_D } from './Kop';
+import { EAR_D, FACE_D, NECK_SHADE_D, RIDGE_D, RIM_D, SHELL_D, SIDE_D } from './Kop';
 
 const SKIN = '#efc19b';
 const SHADE = '#d29c74';
@@ -42,12 +42,12 @@ export function LogoMark({ size = 40, variant, shape = 'round' }: {
       <g clipPath={`url(#${clip})`}>
         <rect width="120" height="120" fill="#f8e8cb" />
         <g transform={shape === 'mask' ? 'translate(10.8 14) scale(.82)' : undefined}>
-          <g transform={full ? 'translate(-6.4 -11.5) scale(1.06)' : 'translate(-9.5 -13.8) scale(1.11)'}>
+          <g transform={full ? 'translate(-2.2 -4.8) scale(1.02)' : 'translate(-5.3 -7) scale(1.07)'}>
             {/* Shoulders, neck and collar */}
             <path d="M8 150C9 118 20 106 47 95.5H73C100 106 110 118 111 150Z" fill="#34506b" />
             {/* The hi-vis vest: orange, with the reflective bands over the shoulders and across the chest */}
             <path d="M46.5 95.7C38 99 31 101.5 25 105.5C28 114 28 130 27 150H93C92 130 92 114 95 105.5C89 101.5 82 99 73.5 95.7L60 116Z" fill="#ee7a26" />
-            <path d="M36.5 99.8L35.5 150M83.5 99.8L84.5 150M27.6 119H92.4" fill="none" stroke="#e9ece8" strokeWidth="5" />
+            <path d="M36.5 99.8L35.5 150M83.5 99.8L84.5 150M27.6 117.5H92.4" fill="none" stroke="#e9ece8" strokeWidth="5" />
             <path d="M50.4 70C51 80 50.6 88 47.6 98H72C69.2 91 68.6 86 68.6 80Z" fill={SKIN} />
             <path d={NECK_SHADE_D} fill={SHADE} />
             <path d="M49.4 90.5L46 95L52 109L61 102C56 99.4 52 95.4 49.4 90.5ZM70 90.5L74 94.6L70 108L61 102C65 99.4 68.4 95.6 70 90.5Z" fill={COLLAR} />
@@ -69,13 +69,14 @@ export function LogoMark({ size = 40, variant, shape = 'round' }: {
               <path d="M57.6 75.4C60.6 78.9 66.4 79 69.6 75" stroke="#8a4a3a" strokeWidth={full ? 2 : 3} />
               {/* Hair and the hard hat with the V */}
               <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill={HAIR} />
-              <path d={DOME_D} fill={HAT} />
-              <path d="M71.8 24.2C78.2 28 81.5 34.6 81.6 43.4L75.4 43.8C75.8 36.4 74.8 29.4 71.8 24.2Z" fill={HAT_DARK} />
-              {full && <path d="M51.4 23.8C46.8 29.6 44.8 36.6 44.8 42M61 21.8C57.6 28 56.2 35.6 56.4 41" stroke={HAT_DARK} strokeWidth="1.3" />}
-              <path d={BRIM_D} fill={HAT} />
-              <path d="M77.4 41.2C85.6 42 91.5 44.8 91 47C90.2 49 83.8 49 77.4 48.7Z" fill={HAT_DARK} />
-              <path d="M39 48.4C50 49.6 63 48 77.4 48.7C83 49 88 48.8 90.2 47.6" stroke={HAT_DARK} strokeWidth="1.4" />
-              <path d="M63.4 30.2L66.8 37.6L70.2 30.2" stroke={INK} strokeWidth={full ? 2.5 : 3.2} />
+              <path d={SHELL_D} fill={HAT} />
+              <path d="M72 21C79.6 25.4 82.4 34 82 43.6H75Z" fill={HAT_DARK} />
+              <path d={RIDGE_D} fill={HAT} />
+              <path d={`M53.8 20C56.8 26 58 33 58.6 42M71 19.8C74.4 27 75.4 35 75.2 42${full ? 'M46.6 25.6C43.8 30.4 43 35.6 43 41' : ''}`} stroke={HAT_DARK} strokeWidth={full ? 1.4 : 2} />
+              <path d={RIM_D} fill={HAT} />
+              <path d="M77.4 40.7L85 41.6C88.8 42.4 89 45.8 86.8 47.2L77.4 48.7Z" fill={HAT_DARK} />
+              <path d="M35.6 47.8Q60 51.2 86.8 47.2" stroke={HAT_DARK} strokeWidth="1.6" />
+              <path d="M63.4 28.2L66.8 35.6L70.2 28.2" stroke={INK} strokeWidth={full ? 2.5 : 3.2} />
             </g>
           </g>
         </g>
