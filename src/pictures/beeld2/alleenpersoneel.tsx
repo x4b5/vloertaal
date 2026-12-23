@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { Bust } from '../bust';
 import { Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
@@ -19,12 +20,7 @@ export default {
       {/* The sign: a white plate with a worker on it */}
       <rect x="20" y="22" width="42" height="36" rx="2" fill={PAL.paperShade} />
       <rect x="20" y="19" width="42" height="36" rx="2" fill={PAL.white} />
-      <path d="M27 55V50Q27 42 41 42Q55 42 55 50V55Z" fill={PAL.orange} />
-      <path d="M36 42.4L34 55M46 42.4L48 55" stroke={PAL.silver} strokeWidth="3" />
-      <rect x="38" y="40" width="6" height="4" fill={SKIN.bram[1]} />
-      <circle cx="41" cy="34" r="6.4" fill={SKIN.bram[0]} />
-      <path d="M32.6 31Q33 22 41 22Q49 22 49.4 31Z" fill={PAL.yellow} />
-      <rect x="31" y="30" width="20" height="3" rx="1" fill={PAL.yellowShade} />
+      <Bust who="bram" x={41} y={55} scale={0.32} expr="neutral" />
       {/* The card reader with its light, green */}
       <rect x="84" y="30" width="22" height="40" rx="3" fill={PAL.slateDark} transform="translate(2 2)" />
       <rect x="84" y="30" width="22" height="40" rx="3" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke" />

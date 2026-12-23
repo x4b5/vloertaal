@@ -9,8 +9,8 @@ import { DARK, FACE as CALM, Features, Kop as AppKop, ln, teeth, under, type Fac
 
 const closed = (d: string, w = 1.7) => (lip: string) => ln(d, lip, w);
 
-/** What a head can feel: the app's own list, and tired (heavy lids, the brows up to keep them open). */
-export type Gevoel = Emotion | 'tired';
+/** What a head can feel: the app's own list, tired (heavy lids, the brows up to keep them open) and serious (a straight mouth, level brows). */
+export type Gevoel = Emotion | 'tired' | 'serious';
 
 const FACE: Record<Expr | Gevoel | 'talk', Face> = {
   ...CALM,
@@ -26,6 +26,7 @@ const FACE: Record<Expr | Gevoel | 'talk', Face> = {
   sick: { brow: [-9.6, -7, 0, -9.6, -6.8, 0], open: 0.5, look: [0, 0.8], mouth: closed('M60.4 78.4C62.2 76.4 65.6 76.4 67.6 78', 1.8) },
   worried: { brow: [-11.4, -7, -0.4, -11.6, -6.8, -0.4], open: 1.1, mouth: closed('M59 78C60.8 75.6 62.8 76.2 64.4 77.2C66 78.2 67.6 77.6 69 76', 1.8) },
   sad: { brow: [-11, -6.4, 0.2, -11, -6.2, 0.2], open: 0.6, look: [0, 0.9], mouth: (l) => <>{ln('M59 79.2C61.2 75.4 66.4 75.2 68.8 78.4', l, 1.9)}{under(l)}</> },
+  serious: { brow: [-6.6, -8, -0.8, -6.8, -7.8, -0.8], open: 0.92, mouth: (l) => <>{ln('M59.4 77.2C62 76.8 65.8 76.7 68.6 76.6', l, 1.8)}{under(l)}</> },
   confused: { brow: [-6, -7.6, -0.6, -11.6, -9.4, -2.6], open: 1.02, look: [0.5, -0.3], mouth: closed('M59.6 78.4C62 77.8 65.4 76.8 68 74.8', 1.9) },
   rest: { brow: [-7.6, -6.6, -1.4, -7.8, -6.4, -1.2], open: 1, shut: 1.9, mouth: closed('M60 76C62 77.6 65.8 77.6 68 75.6', 1.7) },
   tired: { brow: [-10, -7.4, -1, -10.2, -7.2, -1], open: 0.42, look: [0, 0.7], cheeks: 0.35, mouth: (l) => <>{ln('M59.6 77.4C61.8 76.4 65.8 76.2 68 77.4', l, 1.8)}{under(l)}</> },

@@ -38,26 +38,26 @@ De module leert wat de landelijke lessen niet kunnen leren, omdat het per plek a
 
 ### Voor wie, en wie het ziet
 
-Alleen voor leerlingen die bij **Instellingen → "Waar woon je?"** kiezen voor **Zuid-Limburg**.
-Wie niets kiest, of "Andere plek / zeg ik liever niet" kiest, ziet de module niet. Voor die
+Alleen voor leerlingen die bij **"Waar woon je?"** kiezen voor **Nederland, in Zuid-Limburg**.
+Wie iets anders kiest, ziet de module niet. Zuid-Limburg hoort altijd bij Nederland, nooit bij België. Voor die
 leerlingen verandert er niets.
 
-De vraag staat **alleen in Instellingen**, niet in de eerste stappen van de app (onboarding). Zo
-hoeft niemand te zeggen waar hij woont. De pilot kan de leerlingen er wel op wijzen: "Woon of
-werk je in Zuid-Limburg? Kies dat bij Instellingen."
+Sinds 23 december 2026 vraagt de app dit één keer, vlak voor de eerste les over wonen (`src/lib/home.ts`).
+Wie voor het dagelijks leven leert, krijgt de vraag bij de start. De keuze staat ook in Instellingen.
+Het antwoord bepaalt ook of de lessen over wonen over Nederland of België gaan (docs/taal-belgie.md).
 
 ### De rij in Instellingen
 
 | | |
 |---|---|
 | **Lijst** | "Taal en ik" (`me`), na "Sector". In beide tracks. |
-| **Rij** | "Waar woon je?" Daaronder klein de huidige keuze: "Zuid-Limburg" of "Niet gekozen". |
-| **Pagina** | Nieuwe `SettingsPage` `'region'`, met `SETTINGS_PARENT.region = 'me'`. Twee knoppen (de regel is: hooguit 3): **Zuid-Limburg** · **Andere plek / zeg ik liever niet**. |
-| **Uitleg op de pagina** | "Woon of werk je in Zuid-Limburg? Dan krijg je extra lessen over je regio. Dit blijft op je telefoon. We sturen het nergens heen." |
-| **Opslag** | In de bestaande voortgang op de telefoon (`localStorage`, sleutel `vloertaal:v1`, `src/lib/progress.ts`), als `region?: RegionChoice`. Geen server, geen telling, geen analytics. Een back-up (`backup`) mag het meenemen, want die blijft ook bij de leerling. |
+| **Rij** | "Waar woon je?" Daaronder klein de huidige keuze: "Nederland", "Zuid-Limburg" of "België (Vlaanderen)". |
+| **Pagina** | Nieuwe `SettingsPage` `'region'`, met `SETTINGS_PARENT.region = 'me'`. Drie knoppen: **Nederland** · **Nederland, in Zuid-Limburg** · **België (Vlaanderen)**. |
+| **Uitleg op de pagina** | "Je krijgt de lessen over wonen, zorg en geld van die plek." Het antwoord blijft op de telefoon. |
+| **Opslag** | In de bestaande voortgang op de telefoon (`localStorage`, sleutel `vloertaal:v1`, `src/lib/progress.ts`), als `region?: RegionChoice` (en het land als `home`). Geen server, geen telling, geen analytics. Een back-up (`backup`) mag het meenemen, want die blijft ook bij de leerling. |
 | **Taal van de knoppen** | In de Taal-track vertaald (2 nieuwe UI-sleutels × 9 talen); "Zuid-Limburg" blijft een naam en wordt niet vertaald. In de Werkregels-track alleen Nederlands. |
 
-Kies je later "Andere plek", dan verdwijnt de module uit je lespad. Je voortgang blijft bewaard.
+Kies je later een andere plek, dan verdwijnt de module uit je lespad. Je voortgang blijft bewaard.
 Kies je opnieuw Zuid-Limburg, dan staat alles er weer.
 
 ### Datamodel: zo kunnen er later regio's bij

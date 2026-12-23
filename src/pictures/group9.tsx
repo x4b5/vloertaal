@@ -1,3 +1,4 @@
+import { Capuchon } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
@@ -353,16 +354,12 @@ export default {
   // fishing line: he is fishing for your bank card
   'w.oplichter': () => (
     <g>
-      {/* Hooded figure, in a grey hoodie: a slate one was lost on the dark card; the face stays dark */}
+      {/* Hooded figure, in a grey hoodie: a slate one was lost on the dark card */}
       <path d="M8 118C8 92 22 80 40 80C58 80 72 92 72 118Z" fill={PAL.steel} />
       <path d="M58 86C66 92 72 102 72 118H60C62 104 61 94 58 86Z" fill={HOOD_SHADE} />
       <path d="M33 86L40 98L47 86" fill="none" stroke={HOOD_SHADE} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M36 96V108M44 96V108" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      <path d="M12 86C10 52 22 26 40 26C58 26 70 52 68 86Q54 92 40 92Q26 92 12 86Z" fill={PAL.steel} />
-      <path d="M56 36C64 48 68 66 68 86Q62 89 56 90C60 70 60 50 56 36Z" fill={HOOD_SHADE} />
-      <ellipse cx="40" cy="62" rx="17" ry="21" fill={PAL.slateDark} />
-      <path d="M26 72Q40 86 54 72Q52 84 40 84Q28 84 26 72Z" fill={SKIN.henk[1]} opacity=".7" />
-      <Shine d="M18 60Q19 40 32 31" width={3} opacity={0.3} />
+      <g transform="translate(40 88) scale(.92) translate(-60 -96)"><Capuchon c={[PAL.steel, HOOD_SHADE]} emotion="angry" /></g>
       {/* Phone in his hand, with a fishing line and hook */}
       <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
       <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />

@@ -86,7 +86,7 @@ function House({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 export default {
-  // "de huur": the rent — a house, and in front of it the landlord (the faceless stranger, not one of the
+  // "de huur": the rent — a house, and in front of it the landlord (the stranger, not one of the
   // cast) holding out his open hand; a coin drops into it: you pay him for living in the house.
   'w.huur': () => (
     <g>

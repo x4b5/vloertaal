@@ -16,7 +16,7 @@ export default {
       <path d="M51 19L64 24V100L51 105Z" fill={PAL.card} />
       <path d="M60 22.5L64 24V100L60 101.6Z" fill={PAL.cardShade} />
       {/* The parent (Henk) in the doorway, waving: his navy coat with its lighter rim, his sleeve and open hand */}
-      <Figure who="henk" x={35} y={105} s={0.86} step={0.1} expr="pleased" near={[[13, -58], [12, -46]]} far={[[-15.4, -74], [-17, -86]]} />
+      <Figure who="henk" x={35} y={105} s={0.86} step={0.1} expr="pleased" near={[[13, -58], [12, -46]]} far={[[-15.4, -74], [-17, -86]]} open />
       {/* The toddler (child.tsx), turned to the door, waving back with its hand up high */}
       <Child
         x={88} y={104} s={1.22} age="toddler" left skin={SKIN.amina} hair="curls" tone="dark"

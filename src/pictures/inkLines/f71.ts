@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.adrenalinepen': '~X:%wryuxxtvtyrxqupsp0mystuvtqvttxrjvmqhtnwp3rusttsur1uttvq$s&pwrutvruyyw2t5q9vv0uuutwqwosEqpnsdpVpsq]qtgrqprIqm~Whrq]qshsppqcsSkpomsjsnr~WQtouqzrvusuq/t%q#5quXrinWrhvjzltnrnpomqompkqjvjtovn',
+  'w.adrenalinepen': '~X:%wryuxxtvtyrxqupsp0mystuvtqvttxrjvmqhtnwp3rusttsur1uttvq$s&pwrutvruyyw2t5q92yuzqwpsHqpptdoTpsq]qtgrqprFqp~Whrq]qshsppqcsSkpomsjsnr~WQtouqzrvusuq/t%q#5quXrinWrhvjzltnrnpomqompkqjvjtovn',
   'w.afscheid': ',(~X=ruttus16xt~X@q~X)otdwpumtSsKpVsmpppqnqQsOq~WEsLulup ~Y_~X!usuqvturutustuuttuttuyqvstryozqtmsnvkurx2tuutvv#r4swqvoxlts1rvpurxptmrKroprnsnuouprhpinktMjjletZtpphsntqspxotouptoyo ~Y(~YXryyyuqtrrmjn',
   'w.allergielijst': '~Yg4/swutw;s3wxzs6q-s.q&s*q(r8p0oultFsHq~WdsnplnlpnlpmqctKqSrQqLsEtnvmzo-swluq',
   'w.bult': '~Y2~Xuwryuvwuwsxo1y!tyr3pwpso7m3lxgxrvnsqs+zvtwyw2tzs*ptOs~WgqWspqqpuPtjviyiyn4ltnhohlmlojklolqnqlvksiufvgyfziwoxo0o2q4txo',
@@ -23,5 +23,5 @@ export default {
   'w.verslikken': '~Y/~X4wsvuyqwttvwqvtuwvrvsuwruvsvusurwvtturwquwxrupwuypwnuswqwmurwpwluqvounskqjyiviskrm2rsvtsuqu42z0v3s0~WptJp~WSsPrppro4e6fziupvtsp1b/Uvqtrwousvqvtsuruswquh2#qsotqwsveklmlmiqhmpomrnuooopmtntoqnroumuqrlsoupwpsmtovpurtntpuqxrunuqtqwt ~Zo~Y?xsvuuvtxozoukumqnpnmpltltnvo',
   'w.vierogenprincipe': '^(:rzuuvuwtxpzlymtmsLrhmnhsitmun ~ZI(9rzuvwu1o1mxktbrZrlplmojsiumvoyo ~ZH~YLzq4wz0v0t3pyoznustqvnsprmxs2ss#xzxtxt6qws1ptSsMqTsqwqtpscrEqpprlNsRqRsoqqnshuatlunzmtn0isooYqdskukyhwoyo3swtwvv1t5r/n5xyxwsuxuuuuxtyxpsptqqnlommmqnjqksnrovjzjyntrvpxqxtzvy0vzrusvqyozltnvkurvuuwtufwm0o9nskonnjpdoppnqfujwhxm',
   'w.vingerstrip': 'ro>t;p~Xts~X]q_tt7p,s&q-t(q-s~X@qvos~WKqItMp~Wmt~WlqpqqWsLqNsSqRsOqNsRqVsp',
-  'w.wennen': '~ZB]vrvsvvtuswq1p0wxrtvtuuu0u4r0l+owmvq9t4r/s3oulrUsirooqotntp1npbqBmqrqrlufqla;nvmss+pvovrzt1ytttt0otZrmqrkomqkpmn0uuttsvqvVvoqqorgvhppokqWtewe4nqlkomlpqpnqnufxhvmvpzpxsxuvwvytzrxptq1nwluqw4uvnsl1cyauoxqrmxmohshukuo ~X)^wtuwq)s*q(s*q)s&ovntQpQtlppmq~VNtnwp)r',
+  'w.wennen': '~ZB]vrvsvvtuswq1p0wxrtvtuuu0u4r0l+owmvq9t4r!t2oumrpqpsgrprpserppqmtm0mpcqBmqrqrlufqla;nvmss+pvovrzt1ytttt0otXroqqqslomqkpmn0uuttsvqvVvoqqorgvhppokqWtewe4nqlkomlpqpnqnufxhvmvpzpxsxuvwvytzrxptq1nwluqw4uvnsl1cyauoxqrmxmohshukuo ~X)^wtuwq)s*q(s*q)s&ovntQpQtlppmq~VNtnwp)r',
 } as Record<string, string>;

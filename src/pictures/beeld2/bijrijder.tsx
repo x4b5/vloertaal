@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { Bust } from '../bust';
 import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
@@ -27,15 +28,9 @@ export default {
         <ellipse cx="43" cy="47" rx="18" ry="19" fill={PAL.yellowLight} />
         <ellipse cx="43" cy="47" rx="12" ry="13" fill={PAL.yellowShine} opacity=".7" />
       </g>
-      {/* Jada (the passenger, left) */}
-      <path d="M30 60Q31 50 44 50Q57 50 58 60Z" fill={PAL.orange} />
-      <circle cx="44" cy="42" r="8" fill={SKIN.jada[0]} />
-      <path d="M35.4 41Q35 32 44 32Q53 32 52.6 41Q48 36 35.4 41Z" fill={PAL.brown} />
-      <path d="M40 45Q44 48.5 48 45" fill="none" stroke={PAL.ink} strokeWidth="1.6" />
-      {/* Henk (the driver, right) with the wheel */}
-      <path d="M62 60Q63 50 76 50Q89 50 90 60Z" fill={PAL.navy} />
-      <circle cx="76" cy="42" r="8" fill={SKIN.henk[0]} />
-      <path d="M67.4 40Q67.6 33 76 33Q84.4 33 84.6 40Q80 37 67.4 40Z" fill={PAL.steel} />
+      {/* Jada rides along (left), Henk drives (right), the wheel in front of him */}
+      <Bust who="jada" x={44} y={60} scale={0.27} expr="pleased" look="r" />
+      <Bust who="henk" x={75} y={60} scale={0.27} expr="pleased" look="l" />
       <path d="M65 60A11 7 0 0 1 87 60" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
       <circle cx="68" cy="56" r="3" fill={SKIN.henk[0]} />
       <circle cx="84" cy="56" r="3" fill={SKIN.henk[0]} />

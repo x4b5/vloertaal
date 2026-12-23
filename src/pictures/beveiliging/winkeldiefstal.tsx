@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, PAL, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { Capuchon } from '../leven/vreemde';
+import { ExclaimMark, Ground, PAL } from '../kit';
 
 export default {
   // "de winkeldiefstal": the shoplifting — a shop (red-and-white awning over a window with full shelves)
@@ -26,23 +28,13 @@ export default {
       <path d="M6 22H70L66 36H10Z" fill={PAL.red} />
       <path d="M14 22H22L21 36H13ZM30 22H38L37.5 36H30ZM46 22H54L54.5 36H47ZM62 22H70L67 36H63Z" fill={PAL.white} />
       <path d="M10 36H66" stroke={PAL.redShade} strokeWidth="3" strokeLinecap="round" />
-      {/* The thief hurrying away, goods under the arm */}
-      <path d="M84 74L74 100M88 74L100 98" stroke={PAL.slateDark} strokeWidth="8.5" strokeLinecap="round" />
-      <ellipse cx="72" cy="101" rx="6" ry="3.2" fill={PAL.ink} />
-      <ellipse cx="103" cy="99" rx="6" ry="3.2" fill={PAL.ink} />
-      <Shade color={PAL.slate} opacity={0.5} at={[102, 60, 8, 24]}>
-        <path d="M76 52Q76 42 86 42Q96 42 98 52L96 78H78Z" fill={PAL.steel} />
-      </Shade>
-      <circle cx="90" cy="34" r="10" fill={PAL.steel} />
-      <circle cx="94" cy="35" r="6.4" fill="#ebb590" />
-      <path d="M94 31A6 6 0 0 1 100 37" fill="none" stroke={PAL.slate} strokeWidth="2" />
-      {/* The goods: a box and a bottle under the arm */}
-      <rect x="90" y="52" width="16" height="14" rx="2" fill={PAL.yellow} />
-      <rect x="99" y="52" width="7" height="14" rx="2" fill={PAL.yellowShade} />
-      <rect x="84" y="44" width="7" height="20" rx="3" fill={PAL.blue} />
-      <path d="M84 56L98 62" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      <Shine d="M80 50Q82 46 86 45" width={2.6} opacity={0.5} />
-      <ExclaimMark x={100} y={20} size={24} color={PAL.red} />
+      {/* The thief hurrying away in a hoodie, goods under his arm */}
+      <Figure who="stranger" x={90} y={104} s={0.76} step={1} trui={[PAL.steel, PAL.steelDark]} headSize={0.35} near={[[12, -58], [10, -52]]}
+        head={<Capuchon c={[PAL.steel, PAL.steelDark]} emotion="worried" />}>
+        <rect x="2" y="-64" width="17" height="15" rx="2" fill={PAL.yellow} />
+        <rect x="13" y="-64" width="6" height="15" rx="2" fill={PAL.yellowShade} />
+      </Figure>
+      <ExclaimMark x={109} y={20} size={22} color={PAL.red} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

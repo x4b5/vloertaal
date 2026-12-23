@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { stillMotion } from '../lib/calm';
 import { LIFE, NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
-import { REGIONS, regionMetaOf, regionsOn, type RegionChoice } from '../content/regio';
+import { regionMetaOf } from '../content/regio';
+import { homeOf } from '../content/country';
+import { homeChoiceOf, type HomeChoice } from '../lib/home';
 import { ensureLanguage, hasGender, isLanguageLoaded, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiCode } from '../i18n/types';
 import { dutchUi, rulesTrackOn } from '../lib/track';
@@ -41,12 +43,12 @@ import { CertificatesCard } from './Certificate';
 import { GeluktList } from './GeluktCard';
 import { ChoiceCards, type ChoiceOption } from './Choice';
 import { colourOptions, shownColour } from './Colour';
-import { countryOptions } from './Country';
+import { countryOptions, homeOptions } from './Country';
 import { ChromeBack } from './ChromeBack';
 import { UpgradeCard } from './Gate';
 import { GenderPicker, NeutralIcon } from './Gender';
 import {
-  AlertIcon, AutoThemeIcon, BubblesIcon, CalendarIcon, CheckIcon, ChevronIcon, CloseIcon, CrateIcon, GlobeIcon, KeyboardIcon,
+  AlertIcon, AutoThemeIcon, BubblesIcon, CalendarIcon, CheckIcon, ChevronIcon, CloseIcon, CrateIcon, GlobeIcon, KeyboardIcon, PinIcon,
   LettersIcon, LockIcon, PencilIcon, RouteIcon, SpeakerIcon, SpeakerOffIcon,
   PlayIcon, HelpVoiceIcon,
 } from './Icons';
@@ -71,13 +73,6 @@ const PhoneIcon = ({ size = 24 }: { size?: number }) => (
   <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
     <rect x="6.5" y="2.5" width="11" height="19" rx="2.6" fill="none" stroke="currentColor" strokeWidth="2.3" />
     <path d="M10.5 18.2h3" stroke="currentColor" strokeWidth="2.3" strokeLinecap="round" />
-  </svg>
-);
-/** A map pin, for "Waar woon je?" (the region). */
-const PinIcon = ({ size = 24 }: { size?: number }) => (
-  <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
-    <path d="M12 21.2s-6.6-6.1-6.6-11.2a6.6 6.6 0 0 1 13.2 0c0 5.1-6.6 11.2-6.6 11.2Z" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinejoin="round" />
-    <circle cx="12" cy="10" r="2.4" fill="currentColor" />
   </svg>
 );
 /** A flag on a pole, for "In welk land werk je?". */
@@ -173,7 +168,7 @@ const ROWS: Record<SettingsPage, { nl: string; key: Parameters<typeof ui>[0]; ic
   'sector-shop': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
   'sector-outdoor': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
   'sector-service': { nl: 'In welke sector werk je?', key: 'chooseSector', icon: null },
-  region: { nl: 'Waar woon je?', key: 'regionTitle', icon: <PinIcon size={24} /> },
+  region: { nl: 'Waar woon je?', key: 'homeTitle', icon: <PinIcon size={24} /> },
   country: { nl: 'In welk land werk je?', key: 'countryTitle', icon: <FlagIcon size={24} /> },
   english: { nl: 'Ook Engels tonen', key: 'showEnglish', icon: <span className="set-en" lang="en">EN</span> },
   certificates: { nl: 'Mijn certificaten', key: 'myCertificates', icon: <CertIcon size={24} /> },
@@ -224,7 +219,7 @@ function Head({ page, lang, onBack }: { page: SettingsPage | null; lang?: HelpLa
 }
 
 export function Settings({
-  progress, lang, page, onPage, onReturn, onLang, onGender, onSector, onRegion, onCountry, onTheme, onTextSize, onSfeer, onVoice, onQuiet, onTempo, onReset,
+  progress, lang, page, onPage, onReturn, onLang, onGender, onSector, onHome, onCountry, onTheme, onTextSize, onSfeer, onVoice, onQuiet, onTempo, onReset,
   onRestore, access = 'full', onAccess, onCertificate, onFaster, onReadAloud,
 }: {
   progress: Progress;
@@ -238,8 +233,8 @@ export function Settings({
   onLang: (code: UiCode | null) => void;
   onGender: (gender: Gender) => void;
   onSector: (sector: SectorChoice) => void;
-  /** "Waar woon je?": a region, or 'none' ("Andere plek / zeg ik liever niet"). */
-  onRegion?: (region: RegionChoice) => void;
+  /** "Waar woon je?": the Netherlands, there in Zuid-Limburg, or Belgium (src/lib/home.ts). */
+  onHome?: (home: HomeChoice) => void;
   /** "In welk land werk je?": the Netherlands or Belgium (Vlaanderen). */
   onCountry?: (country: Country) => void;
   onTheme: (theme: ThemeChoice) => void;
@@ -356,8 +351,7 @@ export function Settings({
     // with "Geen: ik spreek Nederlands" as its last choice.
     routes: rulesTrackOn() && !oneAppOn(),
     recorded: recorded.length > 0,
-    // Only when the regions are offered (src/content/regio regionsOn) and the app can store one.
-    region: regionsOn() && Boolean(onRegion),
+    region: Boolean(onHome),
     gelukt: Boolean(progress.gelukt?.length),
   };
   const writing = nonLatinHelp(lang) && !wantsWriting() ? 'pick' : writingInput(lang);
@@ -379,7 +373,7 @@ export function Settings({
       }
       case 'region': {
         const r = regionMetaOf(progress.region);
-        return r ? <span className="set-row-value" lang="nl">{r.nl}</span> : <Value text={say('regionNone')} />;
+        return r ? <span className="set-row-value" lang="nl">{r.nl}</span> : <Value text={say(homeOf(progress) === 'be' ? 'countryBe' : 'countryNl')} />;
       }
       case 'country': return <Value text={say(progress.country === 'be' ? 'countryBe' : 'countryNl')} />;
       case 'english': return <Value text={say(wantsEnglish() ? 'settingOn' : 'settingOff')} />;
@@ -533,26 +527,19 @@ export function Settings({
           </>
         );
       }
-      case 'region': {
-        // Two cards (at most three): the region by its name (a name, never translated) and
-        // "Andere plek / zeg ik liever niet". Asked here only, never in the first run.
-        const zl = REGIONS[0];
+      case 'region':
+        // Three cards: the Netherlands, there in Zuid-Limburg, or Belgium (src/lib/home.ts).
         return (
           <>
-            <p className="max3-hint max3-hint-top"><Bi text={say('regionHint')} /></p>
+            <p className="max3-hint max3-hint-top"><Bi text={say('homeHint')} /></p>
             <ChoiceCards
-              label={said(ui('regionTitle', lang))}
-              current={progress.region === 'none' ? 'none' : regionMetaOf(progress.region)?.id ?? null}
-              onPick={(id) => { onRegion?.(id); answered(); }}
-              options={[
-                { id: zl.id, text: { en: zl.nl, lang }, picture: <PinIcon size={28} /> },
-                { id: 'none', nl: 'Andere plek / zeg ik liever niet', text: say('regionOther'), picture: <GlobeIcon size={28} /> },
-              ]}
+              label={said(ui('homeTitle', lang))}
+              current={homeChoiceOf(progress) ?? homeOf(progress)}
+              onPick={(id) => { onHome?.(id); answered(); }}
+              options={homeOptions(lang)}
             />
-            <p className="max3-hint region-places" lang="nl">{zl.places.join(' · ')}</p>
           </>
         );
-      }
       case 'country':
         // Two cards: the Netherlands (also when nothing is chosen) and Belgium (Vlaanderen).
         return (

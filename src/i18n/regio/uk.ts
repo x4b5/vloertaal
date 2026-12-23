@@ -7,10 +7,6 @@ import type { CultureTranslation } from '../culture/types';
  */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: 'Де ти живеш?',
-    regionHint: 'Ти живеш або працюєш у регіоні Zuid-Limburg? Тоді отримаєш додаткові уроки про свій регіон.', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    regionOther: 'В іншому місці / не хочу казати',
-    regionNone: 'Не вибрано',
     socialMap: 'Де знайти допомогу',
     socialMapHint: 'Куди звертатися і з чим. Торкнися рядка, щоб подзвонити або відкрити сайт.',
     socialMapNote: 'Загальна інформація, не порада. Назви, номери й сайти можуть змінюватися.',

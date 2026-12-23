@@ -104,8 +104,11 @@ describe('the start, counted once per device', () => {
     const app = readFileSync('src/App.tsx', 'utf8');
     // New: no help language chosen yet. Not on the coaches' page or the owner's (#begeleiders, #beheer).
     expect(app).toContain('if (!coachesRequested() && !adminRequested()) countFirstOpen(!start.progress.onboarded);');
-    const country = app.split('\n').find((l) => l.includes("if (step === 'country') return <CountryScreen"))!;
-    expect(country).toContain('onDone={(country) => { setCountry(country); countStartDone(); }}');
+    const country = app.slice(app.indexOf("if (step === 'country')"), app.indexOf("if (step === 'phone')"));
+    // The country of work, or for who learns for daily life "Waar woon je?": both end the start.
+    expect(country).toContain('(choice: T) => { save(choice); countStartDone(); }');
+    expect(country).toContain('onDone={ended(setLifeHome)}');
+    expect(country).toContain('onDone={ended(setCountry)}');
     expect(app.match(/countStartDone\(\)/g)).toHaveLength(1);
   });
 

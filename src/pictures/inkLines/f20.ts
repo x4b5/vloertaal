@@ -2,7 +2,7 @@
 export default {
   'w.contract': '~X.yvstuxs;s~Xuw8rytvxswq9n-r*p%q)n%q#pwj0msYsMs~WYwjopopnoKrVoLrOoTqCtmwn9psmtmupyp',
   'w.intercedent': '~Ye+6s4w4122x6x!t+r3qtotornpqppPofmdhckmhnZofrhufyi3k2n2p2r2vyrzr3nzvywv0utotmlOrescvcxgzl5m2rzs0w00v2u5s!p6m8pxtvxx2ytw,qusxxtur68qvtuwq5pwotosasPqs5ptCsCqFspqqpsddrTroqomrbtmvpzr;ssiulxjrnulilljmjkoolsVvlvqscuezV1f2k$j',
-  'w.opdracht': '~X3!xsxttuuytsvlvo9s%pututsy8z313lvtuvl)ovosOhpmsm0mjlknr<pwotntRroxoujtmpp(qtms2;u#swss3wrIsNwq0i/dup0vstr7,V0vstr2rx8c4j0wt~X,q#qtos~WZsCpasoqithrpqjspqposhlYpfd*0zsurvqsoscnoqprkppotkvkve0ZtVpoqqosqwptormonjqRvZwfup5muprnlgslppqptotlto ~X,{psrwpxnxwxxtqR',
+  'w.opdracht': '~X3!xsxttuuytsvlvo9s%pututsy8z313lvtuvl)ovosOhpmsm0mjlknr<pwotntRroxoujtmpp(qtms2;v)0vsttwsCsOwq4f9e1vstr7,V0vstrwr38c2kuqzwt~X,q#qtosYs~WqrDpbsoqppqtpsesoqispqqoshlYpfm3j6stvvstrzmshonqprkppozT2WtVpoqqosqwptormonjqRvZwfup2nxornlgslppqptotlto ~X,{psrwpxnxwxxtqR',
   'w.oproepkracht': '~ZVz$sxvtvr-s,q~Xspvptku~Wiqa4o5uwqvtwj8mxuvs@quothrqtosSp~WPsppsftYvlunyo6o1nsjmkngphsddqnpqoum0mtlwh1j1p1s1wwvw2tytsufvlr~WXqStkuoyp{s ~YP~Y,m0nxrzsy4vusulurplrjmpoopkpo',
   'w.opzegtermijn': '~Yy~X1wqvtturyzrvtuttxr~YRpxou/6swqua5ntnqppqnrlKqAtMpTrnoqosouovq,s;q,s@qrlsn~WYqmnplqVsNqMsVsotnvp2qsjvovrvtt15rsjto ~Zl~X,1rvusuq*r~Xws,q/quntWsfqopqosTpMt~WPrpvp &~YAwsuusurwuvwnqmspuoxqwvstrx7tvtsul(n(ozluYpqpvVshopnjozpsoqt=ptZunqonl~Wpqbtpvpspvotrusvqtltp ,~YRpts7ssrqvf ~Xt~YRptqvu1uc',
   'w.papieren': '~YU(#s*w(s6tuutwr2o6zrwtuttvq-uvsxn[s)q#lsptmt~WPrYqJtNpcsmqoomrqpqRsUmEtluoqFslvn1qtkwp(m-oug',

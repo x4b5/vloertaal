@@ -284,8 +284,8 @@ export default {
         <path d="M30 36H66M30 46H62M30 56H66" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </Sheet>
       <Sheet x={48} y={16} w={50} h={64} rot={6} fill={TINT}>
-        <rect x="55" y="24" width="15" height="19" rx="2" fill={PAL.purple} />
-        <circle cx="62.5" cy="31" r="4" fill={SKIN.amina[0]} />
+        <rect x="54" y="23" width="18" height="21" rx="2" fill={PAL.ice} />
+        <Bust who="amina" x={63} y={44} scale={0.175} expr="neutral" />
         <path d="M76 28H90M76 36H88M56 52H90M56 60H84" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </Sheet>
       {/* Front flap */}

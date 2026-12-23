@@ -1,5 +1,6 @@
 import { allWords, beOnlyTaalLessons, taalCourseUnits, teachingLessons } from '../content/curriculum';
 import { isMixLesson } from '../content/review';
+import { homeCountry, learnerCountry } from '../content/country';
 import { beTaalLoaded, taalBeActive } from '../content/taalBe';
 import { courseUnits } from '../content/courses';
 import { allRegionUnits, regionTaalLessons } from '../content/regio';
@@ -555,7 +556,7 @@ function sentenceById(): Map<string, Sentence> {
 let workIndex: { key: string; byId: Map<string, Sentence> } | null = null;
 function workLineById(): Map<string, Sentence> {
   const lessons = [...teachingLessons, ...beOnlyTaalLessons().filter((l) => !isMixLesson(l)), ...regionTaalLessons()];
-  const key = `${lessons.length}:${taalBeActive()}`;
+  const key = `${lessons.length}:${taalBeActive()}:${learnerCountry()}:${homeCountry()}`;
   if (workIndex?.key !== key) {
     const byId = new Map<string, Sentence>();
     for (const l of lessons) {

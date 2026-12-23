@@ -1,9 +1,10 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
-import { BustBody, CAST_SIZE } from './bustBody';
+import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
-import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { VreemdeKop } from './leven/vreemde';
+import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
 export { BUST_HANG, type Reach } from './bustBody';
@@ -28,28 +29,17 @@ export function Bust({ expr = 'neutral', emotion, talk, ...body }: Omit<Paramete
   return <BustBody {...body} kop={(look) => <Kop who={body.who} expr={expr} emotion={emotion} talk={talk} collar look={look} />} />;
 }
 
-/**
- * A stranger, not one of the cast (style B, 2 December 2026): a grown man in a dark suit, a white
- * shirt and a tie, with an adult head (straight cheeks, a narrow chin, ears, short dark hair with a
- * lighter rim for the dark card) but no face: he is nobody we know (the middleman, the bailiff).
- * Drawn in the character box (120 x 140, the neck base at (60, 96)), like the cast's own head.
- */
-function StrangerHead() {
-  const [skin, shade] = SKIN.henk;
-  return (
-    <g>
-      <rect x="54" y="78" width="12" height="18" fill={shade} />
-      <ellipse cx="42.6" cy="62" rx="3.4" ry="5.2" fill={shade} />
-      <ellipse cx="77.4" cy="62" rx="3.4" ry="5.2" fill={shade} />
-      <path d="M42.6 56C42.6 41 50 34 60 34C70 34 77.4 41 77.4 56V66C77.4 76 70.4 83.6 60 86C49.6 83.6 42.6 76 42.6 66Z" fill={skin} />
-      <path d="M70 37.6C74.6 41.6 77.4 47.8 77.4 56V66C77.4 76 70.4 83.6 60 86C66.6 82 70.4 75 70.4 66V56C70.4 48 70.6 42 70 37.6Z" fill={shade} opacity=".7" />
-      <path d="M41.6 58C40.6 40 48 30.4 60 30.4C72 30.4 79.4 40 78.4 58L76.8 58.4C76.2 49 72.8 44 66.6 42.8Q60 41.6 53.4 42.8C47.2 44 43.8 49 43.2 58.4Z" fill="#33261f" stroke="#6b5446" strokeWidth="2.4" paintOrder="stroke" strokeLinejoin="round" />
-    </g>
-  );
-}
-
 /** The stranger's suit on the cast's shoulders (BUST), in the character box. */
-function strangerTorso(id: string) {
+function strangerTorso(id: string, trui?: [string, string]) {
+  if (trui) {
+    return (
+      <>
+        <path d={BUST} fill={trui[0]} />
+        <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={trui[1]} />
+        <path d="M45.6 94.6C50 104.6 70 105 74.6 94.4" fill="none" stroke={trui[1]} strokeWidth="4" />
+      </>
+    );
+  }
   return (
     <>
       {/* The dark suit's rim, one step lighter, so it reads on the dark card (as Henk's navy) */}
@@ -68,13 +58,27 @@ function strangerTorso(id: string) {
   );
 }
 
-/** The stranger as a bust, placed like `Bust` ((x, y) the middle of the bottom edge). */
-export function StrangerBust({ x = 60, y = 110, scale = 0.7, flip = false }: { x?: number; y?: number; scale?: number; flip?: boolean }) {
+/**
+ * A stranger, not one of the cast: a grown man in a dark suit, a white shirt and a tie (the middleman,
+ * the bailiff), with a face of his own (`VreemdeKop`). Placed like `Bust`: (x, y) is the middle of the
+ * bottom edge, and he looks to the middle of the card unless `look` is given. `flip` mirrors the suit.
+ */
+export function StrangerBust({ x = 60, y = 110, scale = 0.7, flip = false, look = x > 62 ? 'l' : 'r', expr, emotion, tilt = 0, trui, head }: {
+  x?: number; y?: number; scale?: number; flip?: boolean; look?: 'l' | 'r'; expr?: Expr; emotion?: Gevoel; tilt?: number;
+  /** A jumper in this colour and its shade instead of the suit (TRUI, JAS): he is not at the office. */
+  trui?: [string, string];
+  /** Another head (a balaclava), facing right, in the character box. */
+  head?: ReactNode;
+}) {
   const id = `sb-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {strangerTorso(id)}
-      <StrangerHead />
+      <clipPath id={`${id}-cut`}><path d={shoulderClip('hang', 'hang')} /></clipPath>
+      <g clipPath={`url(#${id}-cut)`}>{strangerTorso(id, trui)}</g>
+      <HangArms who="stranger" id={id} left right trui={trui} />
+      <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
+        {head ?? <VreemdeKop expr={expr} emotion={emotion} look={(look === 'l') !== flip ? 'l' : 'r'} />}
+      </g>
     </g>
   );
 }
@@ -92,6 +96,8 @@ const FIG_CLOTHES: Record<CharacterId | 'stranger', FigureClothes> = {
   jada: [PAL.yellow, PAL.yellowShade, PAL.yellow, PAL.yellowShade, PAL.blue, PAL.blueShade],
   stranger: [PAL.slate, PAL.slateDark, PAL.slate, PAL.slateDark, PAL.slateDark, '#1b2329'],
 };
+/** A colleague's work clothes: the orange vest over a grey shirt. */
+const WERK: FigureClothes = [PAL.orange, PAL.orangeShade, PAL.steelDark, PAL.slate, PAL.slate, PAL.slateDark];
 
 /**
  * A cast member as a whole figure, standing or walking (style B, 2 December 2026): adult
@@ -106,21 +112,30 @@ const FIG_CLOTHES: Record<CharacterId | 'stranger', FigureClothes> = {
  * positive; the shoulders are at (±10, -73)). `children` are drawn in the same units between the
  * body and the near arm, so a carried box sits in the hands.
  */
-export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = 'pleased', gaze = [1, 0], clothes, wear, head, headSize = 0.32, hand = true, children }: {
-  /** A cast member, or 'stranger' (the man in the suit of StrangerBust, without a face). */
+export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = who === 'stranger' ? 'neutral' : 'pleased', emotion, gaze = [1, 0], clothes, wear, head, headSize = 0.32, hand = true, werk = false, trui, open = false, children }: {
+  /** A cast member, or 'stranger' (the man in the suit of StrangerBust). */
   who: CharacterId | 'stranger'; x: number; y: number; s?: number; step?: number; left?: boolean;
-  near?: FigureArm; far?: FigureArm; expr?: Expr; gaze?: [number, number]; children?: ReactNode;
+  near?: FigureArm; far?: FigureArm; expr?: Expr;
+  /** A clear feeling instead of the calm `expr` (a stranger only). */
+  emotion?: Gevoel; gaze?: [number, number]; children?: ReactNode;
   /** Other clothes than their own (a uniform, a tunic), as a row of FIG_CLOTHES, with `wear` drawn on the torso. */
   clothes?: FigureClothes; wear?: ReactNode;
   /** Another head than the cast's (a cap on it, eyes closed), in the character box (neck base at (60, 96)); `headSize` is its scale. */
   head?: ReactNode; headSize?: number;
   /** Off: the near arm ends at the cuff, for a hand of the kit drawn there. */
   hand?: boolean;
+  /** A colleague at work who is not one of the cast (a stranger only): a hi-vis vest and a hard hat instead of the suit. */
+  werk?: boolean;
+  /** A stranger's jumper (colour, shade) instead of the suit: a customer, a passer-by. */
+  trui?: [string, string];
+  /** The hands of `near` and `far` open (waving) instead of closed round something. */
+  open?: boolean;
 }) {
   const skin = SKIN[who === 'stranger' ? 'henk' : who];
-  const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? FIG_CLOTHES[who];
+  const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? (werk ? WERK : trui ? [...trui, ...trui, PAL.navyLight, PAL.navy] : FIG_CLOTHES[who]);
   // Whose own clothes these are: nobody's when others are given
-  const own = clothes ? undefined : who;
+  const own = clothes || werk || trui ? undefined : who;
+  const strap = own === 'bram' || werk ? PAL.silver : own === 'jada' ? PAL.blue : undefined;
   const st = step;
   // Standing (a small step), the weight is on the front leg: the hips go over it, the shoulders tilt the
   // other way and the back knee is loose. Walking, the arms swing against the legs.
@@ -136,14 +151,14 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const farArm = armLength(farS, far ?? [[-13.4 - 1 * st, -59.8], [-11.4 - 4.6 * st, -48]]);
   const nearUp = !side && isRaised(nearS, nearArm);
   const farUp = !side && isRaised(farS, farArm);
-  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={own === 'jada'} grip={!!near} hand={hand} />;
-  const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : topShade} skin={skin} bare={own === 'jada'} grip={!!far} />;
+  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} />;
+  const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!far && !open} />;
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${left ? -s : s} ${s})`}>
       {side && <Arm joints={[farS, ...farArm]} cloth={backSleeve} shade={backSleeve} skin={[skin[1], skin[1]]} bare={bare} grip />}
-      <Schoen at={farLeg[2]} turn={20 * st} short={rest > 0} />
+      <Schoen at={farLeg[2]} turn={20 * st} short={rest > 0} far />
       <Been joints={farLeg} cloth={legsShade} shade={legsShade} />
       <Schoen at={nearLeg[2]} turn={-4 * st} />
       <Been joints={nearLeg} cloth={legs} shade={legsShade} />
@@ -151,7 +166,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       {nearUp && nearArt}
       <g transform={`rotate(${r1(lean)} 0 -50)`}>
         <g transform={side ? `scale(${SIDE_ON} 1)` : hx ? `translate(${r1(hx * 0.6)} 0)` : undefined}>
-          <Romp who={who} own={!!own} top={top} shade={topShade} sway={0.8 * rest + 0.3} side={side} />
+          <Romp who={werk ? 'bram' : who} own={!!own || werk} top={top} shade={topShade} sway={0.8 * rest + 0.3} side={side} shirt={werk ? sleeve : undefined} />
       {own === 'stranger' && (
         <>
           {/* A long coat over the suit: the white shirt, the tie, the lapels */}
@@ -163,20 +178,19 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           <path d="M6.2 -46H10.6L11.6 -36H6.4Z" fill={PAL.slateDark} />
         </>
       )}
+        {trui && <path d="M-4.6 -76.8C-3 -73.4 3 -73.2 4.8 -76.8" fill="none" stroke={topShade} strokeWidth="1.5" />}
         {wear}
         </g>
         <Hoofd size={headSize} tilt={-lean * 0.6}>
-          {head ?? (who === 'stranger' ? <StrangerHead /> : <Kop who={who} expr={expr} gaze={gaze[0] || gaze[1] ? [gaze[0] * 0.6, gaze[1] * 0.8] : undefined} collar={!clothes} />)}
+          {head ?? (who === 'stranger' ? <VreemdeKop expr={expr} emotion={emotion} gaze={gaze} helm={werk} /> : <Kop who={who} expr={expr} gaze={gaze[0] || gaze[1] ? [gaze[0] * 0.6, gaze[1] * 0.8] : undefined} collar={!clothes} />)}
         </Hoofd>
       </g>
       {!side && !farUp && farArt}
       {children}
       {!nearUp && nearArt}
-      {/* The sleeve comes out of the armhole of the vest */}
-      {own === 'bram' && !side && !nearUp && nearArm[0][0] > 8 && (
-        <g transform={`translate(${r1(hx * 0.6)} 0) rotate(${r1(lean)} 0 -50)`}>
-          <path d="M4.6 -77.4C6.4 -75.8 8.4 -75.2 10.2 -74.4C8.6 -71 8.2 -66 8.8 -60H5.4Z" fill={PAL.orangeShade} />
-          <path d="M7.7 -75.2C7.4 -70 7.3 -65 7.3 -60" stroke={PAL.silver} strokeWidth="2.3" />
+      {strap && !side && !wear && (
+        <g transform={`rotate(${r1(lean)} 0 -50)${hx ? ` translate(${r1(hx * 0.6)} 0)` : ''}`}>
+          <Armsgat near={!nearUp && nearArm[0][0] > 8} far={!farUp && farArm[0][0] < -8} top={top} shade={topShade} strap={strap} />
         </g>
       )}
     </g>

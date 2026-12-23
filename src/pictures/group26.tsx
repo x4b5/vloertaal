@@ -296,7 +296,7 @@ export default {
   ),
 
 
-  // "de rechter": the judge — a man we do not know (the faceless stranger, not one of the cast) in the
+  // "de rechter": the judge — a man we do not know (the stranger, not one of the cast) in the
   // black gown with the white bands (the Dutch judge's toga and bef), behind a table with a case file on
   // it. No gavel: Dutch judges don't use one.
   'w.rechter': () => (
