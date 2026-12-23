@@ -726,6 +726,7 @@ export const uiEn = {
   /* An ⓘ that opens a side matter in place (src/components/InfoMore.tsx): its label says what is behind it. */
   infoMore: 'More explanation',
   tipsAbout: 'About these tips',
+  voiceTip: 'No sound, or the wrong voice? Open your phone’s settings, search for “text-to-speech” and download your language.',
   /* A tip about rights (src/lib/tipText.ts rightsTipNotes; fase 4, 4 November 2026): not checked by
      an expert yet, and, once the law check is more than 90 days old (src/content/lawAge.ts), its
      month ({month}: "October 2026") and where to find the latest rules (in Belgium: lawStaleBe). */

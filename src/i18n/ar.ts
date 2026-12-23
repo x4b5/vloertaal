@@ -559,6 +559,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'درس واحد أو مراجعة اليوم', // nieuw, nalezen
     infoMore: 'مزيد من الشرح', // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: 'عن هذه النصائح', // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: 'لا يوجد صوت، أو الصوت غير صحيح؟ في إعدادات الهاتف يمكن البحث عن «تحويل النص إلى كلام» وتنزيل اللغة العربية.', // nieuw, nalezen
     tipsNotChecked: 'لم يراجع خبيرٌ هذا الشرح بعد.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى Juridisch Loket أو Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'تاريخ هذا الشرح: {month}. أحدث القواعد موجودة لدى justitiehuis أو على werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov

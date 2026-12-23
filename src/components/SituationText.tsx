@@ -31,7 +31,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
         {quote}
         <span className="help-say-row">
           <Bi text={text} />
-          <HelpSay text={text.help} lang={lang} />
+          <HelpSay text={text.help} en={text.en} lang={lang} />
         </span>
       </>
     );
@@ -52,7 +52,7 @@ export function SituationText({ text, said, who, lang }: { text: Bilingual; said
         {text.help && <span className="bi-help" lang="en" dir={rtl ? 'ltr' : undefined}>{text.en}</span>}
         {text.lang?.code !== 'nl' && <CoachLine nl={coach || undefined} />}
       </span>
-      <HelpSay text={text.help} lang={lang} />
+      <HelpSay text={text.help} en={text.en} lang={lang} />
     </span>
   );
 }

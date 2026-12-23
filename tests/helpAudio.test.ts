@@ -137,6 +137,59 @@ describe('the fallback order: recording, then the phone\'s voice, then nothing',
   });
 });
 
+describe('the phone\'s voice for the tips (the owner, 23 December 2026)', () => {
+  const v = (lang: string, name = lang) => ({ lang, name, voiceURI: `${name}|${lang}` });
+  const say = (props: Parameters<typeof HelpSay>[0]) => renderToStaticMarkup(createElement(HelpSay, props));
+
+  it('English only: a tip\'s text gets the button too, where the English is passed on', () => {
+    synth.voices = [v('en-US'), v('nl-NL')];
+    expect(say({ en: 'Keep your payslips.' })).toContain('data-source="voice"');
+    expect(say({ en: 'Keep your payslips.' })).toContain('aria-label="Read aloud"');
+    expect(say({ text: undefined })).toBe('');
+    synth.voices = [v('nl-NL')];
+    expect(say({ en: 'Keep your payslips.' })).toBe('');
+  });
+
+  it('with a help language the English never stands in for it', () => {
+    synth.voices = [v('en-US')];
+    expect(say({ text: ti().ui.tipsNote, en: 'These tips', lang: ti() })).toBe('');
+    expect(say({ en: 'These tips', lang: ti() })).toBe('');
+    expect(say({ text: 'Bewaar je loonstrook.', en: 'Keep it', lang: { ...ti(), code: 'nl' } })).toBe('');
+  });
+
+  it('knows the voice codes of Chrome (pl_PL) and Firefox (pol-POL-f000) on Android', () => {
+    synth.voices = [v('en_US'), v('pl_PL')];
+    expect(audio.helpVoice('pl')?.lang).toBe('pl_PL');
+    synth.voices = [v('eng-GBR-f000'), v('pol-POL-f000'), v('fas-IRN-f000')];
+    expect(audio.helpVoice('pl')?.lang).toBe('pol-POL-f000');
+    expect(audio.helpVoice('prs')?.lang).toBe('fas-IRN-f000');
+    expect(audio.helpVoice('ti')).toBeNull();
+  });
+
+  it('takes an ordinary voice before a joke voice, and the texts\' own region first', () => {
+    synth.voices = [v('en-US', 'Albert'), v('en-US', 'Samantha'), v('en-GB', 'Rocko (English (UK))'), v('en-GB', 'Daniel')];
+    expect(audio.helpVoice('en')?.name).toBe('Daniel');
+    synth.voices = [v('de-DE', 'Eddy (Deutsch)'), v('de-DE', 'Anna')];
+    expect(audio.helpVoice('de')?.name).toBe('Anna');
+    synth.voices = [v('pt-BR', 'Luciana'), v('pt-PT', 'Joana')];
+    expect(audio.helpVoice('pt')?.name).toBe('Joana');
+    synth.voices = [v('de-DE', 'Eddy (Deutsch)')];
+    expect(audio.helpVoice('de')?.name).toBe('Eddy (Deutsch)');
+  });
+
+  it('a Dutch key term is said by the Dutch voice, the rest by the help language\'s', () => {
+    synth.voices = [v('ar-001', 'Majed'), v('nl-NL', 'Xander')];
+    audio.speakHelp('اطلب مرجعاً (referentie). احتفظ بعقدك.', 'ar', ['referentie']);
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['ar-001', 'اطلب مرجعاً'], ['nl-NL', 'referentie'], ['ar-001', 'احتفظ بعقدك.']]);
+  });
+
+  it('no Dutch voice on the phone: the whole text in one voice', () => {
+    synth.voices = [v('en-GB', 'Daniel')];
+    audio.speakHelp('Ask for a reference (referentie).', 'en', ['referentie']);
+    expect(synth.spoken.map((u) => u.text)).toEqual(['Ask for a reference (referentie).']);
+  });
+});
+
 describe('the list of lines to record (scripts/help-clips-list.ts)', () => {
   const list = helpClipList();
 
