@@ -503,7 +503,7 @@ export function Settings({
       case 'gender':
         return <GenderPicker current={progress.gender} lang={lang} onPick={(g) => { onGender(g); answered(); }} />;
       case 'sector':
-        // A list (one kind of row): the three kinds of work, then "Weet ik nog niet" ('none'); in the language course "Ik leer voor het dagelijks leven" ('life') first.
+        // A list (one kind of row): the kinds of work, then (in the language course) "Ik leer voor het dagelijks leven" ('life') and "Weet ik nog niet" ('none').
         return (
           <SectorGroupList
             current={progress.sector}
