@@ -3,7 +3,7 @@ import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
 import { Bubble, Dots, Ground, Hand, PAL, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
-import { Desk, Heart, Sheet } from './parts';
+import { Desk, Sheet } from './parts';
 
 export default {
   // "de ruzie": the argument — two people with angry faces, over them two jagged red clouds that clash.
@@ -38,7 +38,6 @@ export default {
   'w.maatschappelijkwerker': () => (
     <g strokeLinecap="round">
       <Bubble x={12} y={10} w={46} h={28} tail="left"><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
-      <Heart x={88} y={13} w={18} color={PAL.ok} />
       <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
       <Bust who="henk" x={88} y={102} scale={0.58} expr="pleased" flip bold />
       <Desk y={92} color={PAL.card} shade={PAL.cardShade} />
@@ -51,7 +50,6 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M16 50V106H104V50L60 18Z" fill={PAL.yellowShine} />
       <path d="M8 52L60 13L112 52" fill="none" stroke={PAL.ok} strokeWidth="9" />
-      <Heart x={60} y={28} w={14} />
       <Bust who="amina" x={42} y={106} scale={0.48} expr="pleased" bold />
       <ChildBust x={66} y={106} scale={0.4} skin={SKIN.amina} hair="bob" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="pleased" bold />
       <path d="M80 72V106M80 98H102" stroke={PAL.woodShade} strokeWidth="4" /><rect x="82" y="86" width="21" height="11" rx="2" fill={PAL.sky} /><rect x="82" y="80" width="11" height="8" rx="2.4" fill={PAL.white} />
@@ -82,13 +80,12 @@ export default {
     </g>
   ),
 
-  // "steunen": to support (memory picture) — a hand on the shoulder of someone who has a hard time, a heart over them.
+  // "steunen": to support (memory picture) — a hand on the shoulder of someone who has a hard time.
   'w.steunen': () => (
     <g>
       <Bust who="jada" x={86} y={114} scale={0.64} expr="pleased" flip bold />
       <Bust who="bram" x={42} y={116} scale={0.72} emotion="sad" bold tilt={6} />
       <Hand pose="side" x={80} y={93} rotate={-80} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={16} mirror />
-      <Heart x={66} y={12} w={20} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

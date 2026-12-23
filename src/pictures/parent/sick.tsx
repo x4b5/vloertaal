@@ -3,12 +3,6 @@ import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
 
-/** A heart with its point at the bottom, (x, y) the dip at the top, w wide. */
-function heartPath(x: number, y: number, w: number) {
-  const h = w * 0.9;
-  return `M${x} ${y + h}C${x - w * 0.12} ${y + h * 0.82} ${x - w / 2} ${y + h * 0.55} ${x - w / 2} ${y + h * 0.22}C${x - w / 2} ${y - h * 0.06} ${x - w * 0.2} ${y - h * 0.14} ${x} ${y + h * 0.06}C${x + w * 0.2} ${y - h * 0.14} ${x + w / 2} ${y - h * 0.06} ${x + w / 2} ${y + h * 0.22}C${x + w / 2} ${y + h * 0.55} ${x + w * 0.12} ${y + h * 0.82} ${x} ${y + h}Z`;
-}
-
 /** A germ: a green blob with short round-tipped spikes. */
 function Germ({ x, y, r }: { x: number; y: number; r: number }) {
   const n = 7;
@@ -165,7 +159,7 @@ export default {
     </g>
   ),
 
-  // "beterschap": get well soon — a get-well card with a red heart on its front, and a bunch of
+  // "beterschap": get well soon — a get-well card with a yellow sun on its front, and a bunch of
   // flowers in paper next to it.
   'w.beterschap': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -175,9 +169,8 @@ export default {
       <Shade color={PAL.paperShade} opacity={1} at={[110, 66, 10, 40]}>
         <path d="M58 32L96 38V104L58 100Z" fill={PAL.white} />
       </Shade>
-      <path d={heartPath(77, 54, 28)} fill={PAL.redShade} transform="translate(1 2)" />
-      <path d={heartPath(77, 54, 28)} fill={PAL.red} />
-      <Shine d="M68 60Q68 56 72 55" width={2.6} opacity={0.6} />
+      <path d="M77 47V52M77 84V89M56 68H61M93 68H98M62 53L66 57M92 53L88 57M62 83L66 79M92 83L88 79" stroke={PAL.yellow} strokeWidth="3.4" />
+      <circle cx="77" cy="68" r="10.5" fill={PAL.yellow} />
       {/* The bunch of flowers */}
       <path d="M30 70L22 50M34 68L34 44M38 70L48 52" stroke={PAL.greenShade} strokeWidth="2.6" />
       <path d="M26 62Q18 60 16 52Q24 52 28 60Z" fill={PAL.green} />

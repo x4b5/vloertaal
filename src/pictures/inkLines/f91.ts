@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.besmettelijk': '~Y5~YLvtswvpwtrunxwtrvounqqsrwpuornnmvnqpotmlqposnxprqomsovqvutqsm ~X5~YTyrzvxxw0u0s1pvq1m0hxrvtstt+yxww3u+rvot~WqsSqYsoqrnuVujumxn9lvormilminopktlsgxgzi ~ZH~Yayrzuyxv0wruswxtwrxnzmwnpptnynvkurwtrtt8xwuuuv1t#otcsIqLspqqptWwgyl8ltptrrmlollpmplqrrvotoqnomdtosoqptovrwovtulwlym ~YY~Ydvsswwputsuqtptuttupvkrsvpunrpnqrnuoqqotoppnrqospvqrpoosntqwusn ~Yo~Y6vsswupvtruovvtsuounrsupuosonqqnvopqptnqqnrqprpvpsqonsouquutm',
-  'w.beterschap': '~ZW~Xxwrsuq:s)q*s*p?lsqupsXp~WmtqpqlkqqVrRqNsSqunvqwttpvmwjumsps6rutZ~X7l#psirgqqqgLmXiPsptq1qlnnnlfnnrmsnpktmvouqvrxoxsrlvlvpvrxovrvtuuswwutxqvvsxnxtvtsxwvsurQsnvq4t8n*m ~X+~YDpynuqwoux2swursK ~X<~YFmtr.xrsorqppspxmspnqnmrmsn',
+  'w.beterschap': '~ZW~Xxwrsuq:s)q*s*p?lsqupsXp~WmtqpqlkqqXrDmqpmtovpsLqunvqwttpvmwjumsps6rutb~X2j)psirgqqqgLmXiPsptq1qlnnnlfnnrmsnpktmvouqvrxoxsrlvlvpvrxovrvtuuswwutxqvvsxnxtvtsxwvsurQsnvq4t8n*m ~X+~YDpynuqwoux2swursK ~X<~YFmtr.xrsorqppspxmspnqnmrmsn',
   'w.bso': '~ZS4$rwusvr%s%pwmtQpSsnqqpporlsBtovo ~Yi&+ruttvqwotcsvwxtuws7q/pwmtSrmqpoqtmuYriqpqpnpupshrXsoppoqXsZumypwlbrpqonrotouq&q~Xyt ~YK@isuvyututoypwl ~Xw@wxystuuovpsrun ~ZE~X:2uzyw0t2q5o4svyzswxuvuvysxyttvs6qtmsYrr$pskrmqqpsVnq~Wnt~WZrUpbsp$gsppqWerppqbumuqyrumxo3mtpronpmmmpnjrgulwlvo1m1szuwwv2r2pzptnsnwntrsttxt*syptpropqiropsUuiulxoypxsxtxxv2s8qztstvtpwptnxnwlnepdshtivkwmyp',
   'w.directeur': '_!~Xutvtrtt(q*qunuYqdqKtopppqprbsFsovp ~Yr~Xt2t0vxxuys2r0surwqxpuosn1nxs47xzs1wtpofrospupvtv6vavpustvn7uws99svtsus1quptmsp.bsQqWsFq~WksPqWrprqprOmponrhumuq%sxU[qypzp8kslnmokoarYqnqjviwn1m',
   'w.gastouder': '~Yf7tryu$9+4!6(730twpwnudrq~Xrs-utsvr2ptosr6rtls~WmrHq~WlsHqnoqpqfoqqprhsnupscr~Wacrnppnsl4i-X!b)b5f',

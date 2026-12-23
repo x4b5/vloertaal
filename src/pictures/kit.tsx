@@ -1062,14 +1062,13 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
   );
   switch (arms) {
     case 'crossed':
-      // With the sloping shoulders (Bust's BUST_HANG): the forearms from the elbows at the bottom of
-      // the hanging upper arms, the fist round the left upper arm.
+      // With the sloping shoulders: the two forearms cross, each flat hand on the other upper arm.
       if (hang) return (
         <g>
-          {fore([24, 130], [90, 118], 15)}
-          <path d="M33 119L96 127L96 133L33 125Z" fill="#000" opacity=".18" />
-          {fore([96, 124], [35, 112], 15)}
-          {hand('grip', [96, 124], [35, 112], 0.74, true)}
+          {fore([23, 129], [73, 119], 15)}
+          {hand('side', [23, 137], [73, 119], 0.62)}
+          {fore([97, 129], [47, 117], 15)}
+          {hand('side', [97, 137], [47, 117], 0.62, true)}
         </g>
       );
       return (

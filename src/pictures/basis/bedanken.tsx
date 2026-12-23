@@ -2,18 +2,13 @@ import type { JSX } from 'react';
 import { Move, PAL } from '../kit';
 import { Bust } from '../bust';
 
-/** A heart centred on (x, y), about 2r wide. */
-const heart = (x: number, y: number, r: number) =>
-  `M${x} ${y + r}C${x - r * 1.6} ${y - r * 0.1} ${x - r * 1.1} ${y - r * 1.4} ${x} ${y - r * 0.55}C${x + r * 1.1} ${y - r * 1.4} ${x + r * 1.6} ${y - r * 0.1} ${x} ${y + r}Z`;
-
 export default {
-  // "bedanken": to thank — Jada, smiling, gives Henk a bunch of flowers at the end of her time there; a red heart
-  // floats between them. On the intro card the flowers go from her to him (once).
+  // "bedanken": to thank — Jada, smiling, gives Henk a bunch of flowers at the end of her time there.
+  // On the intro card the flowers go from her to him (once).
   'w.bedanken': () => (
     <g>
       <Bust who="jada" x={25} y={123} scale={0.73} expr="pleased" />
       <Bust who="henk" x={99} y={123} scale={0.73} expr="joy" flip />
-      <path d={heart(60, 13, 8)} fill={PAL.red} />
       <g transform="translate(-18 -30) scale(1.3)">
         {/* The flowers, wrapped in paper */}
         <Move kind="from" dx={-22} once>

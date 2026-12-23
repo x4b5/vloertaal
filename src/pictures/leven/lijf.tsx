@@ -87,8 +87,8 @@ export function armLength(S: Pt, [e, h]: [Pt, Pt]): [Pt, Pt] {
  * Which shoulder an arm belongs to (the owner, 23 December 2026, on "opstaan" and "zwaar werk": "de
  * schouder lijkt de verkeerde schouder te zijn"). The figure faces right, so the shoulder near to us
  * is the back one on the card (left) and the far one the front one (right). With both hands in front
- * of the body it stands more side-on: the near arm starts in the middle of the narrower torso and
- * lies over it, the far arm comes from behind it (`side`). With one hand in front, that is the arm at
+ * of the body it stands more side-on: the near arm starts at the back edge of the narrower torso (not in
+ * the middle: that looked like an arm out of the chest) and lies over it, the far arm comes from behind it (`side`). With one hand in front, that is the arm at
  * the front shoulder, and the other one hangs at the back shoulder, over the torso as well.
  */
 export const isSide = (near?: [Pt, Pt], far?: [Pt, Pt]) => !!near && !!far && near[1][0] > 5 && far[1][0] > 5;
@@ -100,7 +100,7 @@ export const shoulderTo = (S: Pt, h: Pt): Pt => mix(S, h, Math.min(3, Math.max(0
  */
 export const isRaised = (S: Pt, [e, h]: [Pt, Pt]) => e[1] < S[1] - 2 && !(Math.abs(h[0]) < 12 && h[1] > S[1] - 23);
 /** The x of the near and the far shoulder, and how wide the torso is drawn. */
-export const SHOULDERS = { side: [-2, 4.6], front: [9.6, -9.6] } as const;
+export const SHOULDERS = { side: [-4.8, 4.6], front: [9.6, -9.6] } as const;
 export const SIDE_ON = 0.86;
 
 /** A leg in work trousers, with a break in the cloth above the shoe. */

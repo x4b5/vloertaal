@@ -3,7 +3,7 @@ import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
 import { Bubble, CurveArrow, Ground, PAL, SKIN, Shade, r1 } from '../kit';
 import { Pose } from '../poses';
-import { Grandma, Heart, House } from './parts';
+import { Grandma, House } from './parts';
 
 type Kid = { hair: ChildHair; tone: HairTone; lash?: boolean; shirt: [string, string]; skin?: [string, string] };
 const BOY: Kid = { hair: 'short', tone: 'dark', shirt: [PAL.sky, PAL.skyShade], skin: SKIN.amina };
@@ -46,13 +46,12 @@ const Ball = ({ x, y, r }: { x: number; y: number; r: number }) => {
 };
 
 export default {
-  // "wonen": to live somewhere (memory picture) — a house with a red heart over the door and Amina
+  // "wonen": to live somewhere (memory picture) — a house and Amina
   // at home in front of it, her hand up in a greeting.
   'w.wonen': () => (
     <g>
       <Ground cx={60} cy={106} rx={48} ry={4} />
       <House x={48} y={106} w={78} />
-      <Heart x={48} y={33} w={14} />
       <Figure who="amina" x={90} y={106} s={0.66} step={0} left near={[[15, -64], [17, -80]]} expr="joy" />
     </g>
   ),
@@ -196,9 +195,6 @@ export default {
     <g>
       <Bust who="bram" x={28} y={101} scale={0.71} expr="joy" bold tilt={4} />
       <Bust who="henk" x={92} y={101} scale={0.71} expr="joy" flip bold tilt={-4} />
-      <g transform="translate(0 -3)">
-        <Heart x={60} y={14} w={17} color={PAL.orange} />
-      </g>
       <g transform="translate(-11 -19) scale(1.18)">
         <rect x="8" y="98" width="104" height="10" rx="2" fill={PAL.wood} />
         <rect x="8" y="104" width="104" height="4" rx="1" fill={PAL.woodShade} />

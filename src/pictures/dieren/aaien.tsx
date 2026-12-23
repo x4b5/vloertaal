@@ -8,7 +8,7 @@ const HEAD = 'translate(40 66) rotate(-6) scale(2)';
 
 export default {
   // "aaien": to stroke, to pet — a hand laid flat on the brown dog's head, stroking it from the brow
-  // back over the crown; the dog is calm, its eyes shut, a small smile; a small red heart.
+  // back over the crown; the dog is calm, its eyes shut, a small smile.
   'w.aaien': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The neck, cut off at the bottom, with its collar */}
@@ -30,8 +30,6 @@ export default {
       <Hand pose="side" x={76} y={39} rotate={-96} scale={0.7} skin={SKIN.bram} sleeve={[PAL.green, PAL.greenShade]} mirror />
       <path d="M32 24Q46 18 60 22" fill="none" stroke={PAL.line} strokeWidth="2.6" />
       <path d="M32 24L36.6 19.8M32 24L37.6 26.4" fill="none" stroke={PAL.line} strokeWidth="2.6" />
-      {/* The heart */}
-      <path d="M98 34C94.6 30.6 89 28.4 89 24C89 21.2 91 19.4 93.4 19.4C95.6 19.4 97 20.6 98 22.2C99 20.6 100.4 19.4 102.6 19.4C105 19.4 107 21.2 107 24C107 28.4 101.4 30.6 98 34Z" fill={PAL.red} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

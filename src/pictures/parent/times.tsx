@@ -85,7 +85,7 @@ export default {
     </g>
   ),
 
-  // "de gastouder": the childminder — under the roof of a house with a heart in its gable, a woman
+  // "de gastouder": the childminder — under the roof of a house with a round window in its gable, a woman
   // (Jada) at her kitchen table with two small children: care in someone's own home.
   'w.gastouder': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -94,7 +94,7 @@ export default {
       <rect x="84" y="44" width="20" height="62" fill={PAL.paperShade} />
       <path d="M8 48L60 12L112 48Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="5" />
       <path d="M60 12L112 48H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="5" />
-      <path d="M60 41Q49 33 52 27Q56 22 60 28Q64 22 68 27Q71 33 60 41Z" fill={PAL.red} />
+      <circle cx="60" cy="33" r="6" fill={PAL.ice} />
       {/* Jada and two toddlers at the table */}
       <Bust who="jada" x={60} y={96} scale={0.48} expr="pleased" bold />
       <ChildBust x={30} y={96} scale={0.36} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} expr="joy" bold />
