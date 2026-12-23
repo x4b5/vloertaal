@@ -84,6 +84,8 @@ export function turnMs(text: string, factor = 1): number {
  */
 // 400 -> 200 (12 December 2026): sooner, before the learner moves on.
 export const ECHO_GAP_MS = 200;
+/** The echo has this long to start sounding before Continue stops waiting for it. */
+export const ECHO_START_MS = 1500;
 /** The bar's own delay in styles.css (.say-aloud-bar: say-bar ... 0s; 0.15 s until 12 December 2026). */
 export const TURN_BAR_DELAY_MS = 0;
 
@@ -124,6 +126,12 @@ export interface SayEvents {
   shown: (mode: SayMode) => void;
   /** The "your turn" sign plays once more (the line is shown). */
   pulse: () => void;
+  /**
+   * The echo will not come any more, or its voice is still: told once per card (at once when there
+   * is no echo). Continue waits for it (Exercises.tsx useSayAloud, src/lib/goHold.ts), so a quick
+   * tap no longer cuts the word off halfway (Xavier, 23 December 2026).
+   */
+  echoOver?: () => void;
 }
 
 export interface SayEnv {
@@ -178,13 +186,22 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   let echoTimer: unknown;
   /** The echo is sounding now: its start and end are not the learner's play. */
   let echoing = false;
+  let echoStarted = false;
+  let told = false;
+  const echoOver = () => {
+    if (told) return;
+    told = true;
+    on.echoOver?.();
+  };
   const dropEcho = () => {
     if (echo !== 'due') return;
+    echoOver();
     echo = 'over';
     e.clearTimeout(echoTimer);
     timers.delete(echoTimer);
   };
   const planEcho = () => {
+    if (echo === 'over') echoOver();
     if (echo !== 'none') return;
     echo = 'due';
     const id = e.setTimeout(() => {
@@ -193,7 +210,9 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
       echo = 'over';
       echoing = true;
       // A voice that never reports its end: the next play counts as the learner's again.
-      later(SAY_FALLBACK_MS, () => { echoing = false; });
+      later(SAY_FALLBACK_MS, () => { echoing = false; echoOver(); });
+      // It never started (no internet, a phone without the voice): do not wait for it.
+      later(ECHO_START_MS, () => { if (!echoStarted) echoOver(); });
       e.speak(text);
     }, echoAfterMs(text, e.factor));
     echoTimer = id;
@@ -209,7 +228,11 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
     on.pulse();
     planEcho();
   };
-  if (wasShown) on.shown(mode);
+  if (wasShown) {
+    on.shown(mode);
+    // Sound switched off on the card: no echo to wait for.
+    if (mode === 'quiet') echoOver();
+  }
   else if (mode === 'quiet') show('quiet');
   // The word never even started (a clip that never plays): the line shows anyway. A word that did
   // start has its own guard below, so the turn never comes twice.
@@ -217,7 +240,7 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   const offSpeech = e.onSpeech((said, speaking) => {
     // Another sound (the meaning read out, a next card): no echo over it.
     if (said !== text) { if (speaking) dropEcho(); return; }
-    if (echoing) { if (!speaking) echoing = false; return; }
+    if (echoing) { if (speaking) echoStarted = true; else { echoing = false; echoOver(); } return; }
     if (speaking) {
       dropEcho();
       sounding = true;
@@ -239,7 +262,10 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
   // A recording that starts to play tells its length: the turn comes when its voice is still,
   // not after the silence at its end (15 December 2026). The phone's own voice tells nothing.
   const offLength = e.onSpeechLength((said, clipSeconds, rate, measured) => {
-    if (said !== text || echoing || !sounding) return;
+    if (said !== text) return;
+    // The echo: over when its voice is still, not after the silence at its end.
+    if (echoing) { later(voiceStillMs(clipSeconds, rate, measured), echoOver); return; }
+    if (!sounding) return;
     const start = starts;
     later(voiceStillMs(clipSeconds, rate, measured), () => {
       if (sounding && start === starts && turned !== start) { turned = start; show(mode); }
@@ -250,6 +276,7 @@ export function followSayAloud(text: string, mode: SayMode, on: SayEvents, env: 
     if (shown) return;
     shown = true;
     echo = 'over';
+    echoOver();
     on.shown('quiet');
     later(e.stillIn(), on.pulse);
   });

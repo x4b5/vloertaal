@@ -42,8 +42,9 @@ export type Exercise =
    *  learner knows it and `front.phrase` the words to put first. `past` ("Zeg dat het klaar is",
    *  PROGRESSION.past): `sentence` is a course line said as done (src/content/patterns.ts PAST_LINES;
    *  its own id and meaning), `past.nl` the line as the learner knows it and `past.verb` its verb's
-   *  words, marked there. A lesson has one of the two at most. */
-  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask }
+   *  words, marked there. A lesson has one of the two at most.
+   *  `earlier`: that line is not one of this lesson but of one before it; the screen says so. */
+  | { kind: 'build'; sentence: Sentence; tiles: string[]; salt?: number; audio?: true; all?: true; front?: FrontTask; past?: PastTask; earlier?: true }
   /** Type what you hear. `options` (the word and two others): for a learner who reads only a
    *  non-Latin script, the same exercise becomes "hear and pick the written word" (see
    *  lib/writing.ts); without them it is always typed. `pick` (the first units, PROGRESSION.type):
@@ -1290,6 +1291,29 @@ export function klankStepsFor(lesson: Lesson, review: boolean): Exercise[] {
   return klankenForLesson(lesson.id).slice(0, KLANK_STEPS_MAX).map((k) => ({ kind: 'klank', klank: k.id }));
 }
 
+/** This many sentences to build in a row at most, when the lesson has a chat to put between them. */
+export const BUILDS_IN_A_ROW = 2;
+
+/**
+ * The lesson's chat between the sentences to build (Xavier, 23 December 2026): most lessons had
+ * four of those in a row, and the chat only after them. Now two, the chat, then the rest. Only the
+ * order changes: the same exercises and draws. Done before the speaking exercises get their place,
+ * so "Wat zeg je?" follows its chat (withTurn) and the "say it" never repeats the sentence just
+ * built (speakPlacement). A topic's review keeps its order.
+ */
+export function spreadBuilds(list: Exercise[], lesson: Lesson): Exercise[] {
+  const from = list.findIndex((_, i) => {
+    const row = list.slice(i, i + BUILDS_IN_A_ROW + 1);
+    return row.length > BUILDS_IN_A_ROW && row.every((e) => e.kind === 'build');
+  });
+  if (from < 0) return list;
+  const at = from + BUILDS_IN_A_ROW;
+  const chat = list.findIndex((e, i) => i > at && e.kind === 'chat' && !e.reverse && lesson.dialogues?.includes(e.dialogue));
+  if (chat < 0) return list;
+  const rest = list.filter((_, i) => i !== chat);
+  return [...rest.slice(0, at), list[chat], ...rest.slice(at)];
+}
+
 /** At most this many sound cards open a lesson (the lesson and the path stay about as long). */
 export const KLANK_STEPS_MAX = 2;
 
@@ -1465,8 +1489,10 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     out.push(build);
   });
   // From its own generator, so nothing else in the lesson changes with it.
-  if (front) out.push(frontExercise(front, lesson, createRng(((opts.seed ?? 0) ^ 0xf40e7) >>> 0)));
-  if (past) out.push(pastExercise(past, lesson, createRng(((opts.seed ?? 0) ^ 0x9a57d) >>> 0)));
+  const own = new Set(linesOf(lesson).map((l) => l.id));
+  const notOwn = (id: string) => (own.has(id) ? {} : { earlier: true as const });
+  if (front) out.push({ ...frontExercise(front, lesson, createRng(((opts.seed ?? 0) ^ 0xf40e7) >>> 0)), ...notOwn(front.line.id) });
+  if (past) out.push({ ...pastExercise(past, lesson, createRng(((opts.seed ?? 0) ^ 0x9a57d) >>> 0)), ...notOwn(past.line.id) });
 
   // Complete the conversation: use the words in a real exchange with a colleague. In a later
   // unit's mixed review the last chat goes the other way round (pick the question).
@@ -1506,9 +1532,10 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   out.push(opts.quiet ? { kind: 'meaning', word: t1, options: options(t1, lesson, rng) }
     : typable(t1) ? { kind: 'type', word: t1, options: options(t1, lesson, pickRng) }
     : { kind: 'listen', word: t1, options: options(t1, lesson, pickRng) });
+  const ordered = mix || lesson.repeat ? out : spreadBuilds(out, lesson);
   // Speaking practice (Settings, on by default; never "Without sound"): one "say it" near the
   // end, placed after the rest is built so the other exercises stay the same with or without it.
-  if (!opts.speak || opts.quiet) return unwritten(out);
+  if (!opts.speak || opts.quiet) return unwritten(ordered);
   // The sentence of "Probeer het vandaag" (workTurn): said from memory as the last exercise, in
   // the place of the "say it" (the lesson keeps its length).
   const work = !mix && !easy ? workTurn(lesson, opts.recorded) : undefined;
@@ -1517,7 +1544,7 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
   const pick = work && opts.recorded ? workPick(work, lesson, opts.recorded, opts.seed ?? 0) : undefined;
   // It finds its place last (withWorkPick), so the turns after the chats keep theirs.
   const picked = (list: Exercise[]) => (pick && work ? withWorkPick(list, pick, work, [secondListen, pictureChoice, turnedChat]) : list);
-  const spoken = work ? [...out, work] : withSpeaking<Exercise>(out, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
+  const spoken = work ? [...ordered, work] : withSpeaking<Exercise>(ordered, lesson, (item) => ({ kind: 'speak', item }), opts.seed ?? 0);
   // "Wat zeg je?" after a chat: in a lesson of its own (not a review of a topic, not today's
   // review, not the shorter lesson after many mistakes), for a chat whose two lines are recorded.
   const both = (d: Dialogue) => opts.recorded!(d.prompt.nl) && opts.recorded!(d.reply.nl);

@@ -1130,7 +1130,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     // "Laat de telefoon luisteren (proef)": the Dutch course only (never Werkregels); src/lib/listen.ts.
     // "Toen en nu" (src/lib/firstVoice.ts): the lessons keep a sentence's first recording on the phone.
     // "Zeg het samen" and Bram's "Fouten mogen" (src/lib/chorus.ts): when the lesson says so.
-    case 'speak': body = <SpeakExercise key={key} ex={ex} lang={lang} onAnswer={onAnswer} onRating={setSpeakRating} listen={!dutchUi(lang) && listenOn()} together={speakTogether} brave={speakBrave} onSpeak={onSpeak} thenNow />; break;
+    case 'speak': body = <SpeakExercise key={key} ex={ex} lang={lang} onAnswer={onAnswer} onRating={setSpeakRating} listen={!dutchUi(lang) && listenOn()} together={speakTogether} brave={speakBrave} onSpeak={onSpeak} startHelp thenNow />; break;
     case 'scene': body = <SceneCard key={key} ex={ex} {...props} />; break;
     case 'rule': body = <RuleCard key={key} ex={ex} {...props} />; break;
     case 'truefalse': body = <TrueFalse key={key} ex={ex} {...props} />; break;

@@ -7,6 +7,7 @@ import type { Exercise } from '../lib/exercises';
 import { sentencePicture } from '../lib/exercises';
 import {
   canRecord, isWord, MAX_RECORD_MS, MIC_RETRIES, micBlocked, micRefusedNow, recordMime, setMicBlocked, setMicRefused, SILENCE_MS, speakMode,
+  lineStart,
 } from '../lib/speaking';
 import { MIC_STEPS, micPlatform, micRefusedError, micSteps, watchMicPermission } from '../lib/micHelp';
 import { firstDayText, keepFirstVoice, markThenPlayed, thenVoice } from '../lib/firstVoice';
@@ -18,7 +19,7 @@ import { hasPicture } from '../lib/wordPicture';
 import { pictureCast, WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { NlPair } from './NlPair';
-import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId } from './Characters';
+import { castFor, Character, colleaguesOf, sentenceCast, MeAvatar, tipCast, type CharacterId, useTalking } from './Characters';
 import { dropAsk } from '../lib/dropAsk';
 import { HelpSay } from './HelpSay';
 import { SituationText } from './SituationText';
@@ -131,7 +132,7 @@ const RING_C = 2 * Math.PI * RING_R;
  *
  * `phaseForShot` fixes the phase for the screenshot harness (no microphone used).
  */
-export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepNote, phaseForShot = shotPhase, listen = false, heardForShot = shotHeard, thenNow = false, thenForShot = shotThen, together = false, chorusForShot = shotChorus, brave = shotBrave, onSpeak }: {
+export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepNote, phaseForShot = shotPhase, listen = false, heardForShot = shotHeard, thenNow = false, startHelp = false, thenForShot = shotThen, together = false, chorusForShot = shotChorus, brave = shotBrave, onSpeak }: {
   ex: Extract<Exercise, { kind: 'speak' }>;
   lang?: HelpLanguage;
   onAnswer: (a: { correct: boolean } | null) => void;
@@ -153,6 +154,9 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
    *  the phone, and once it is a week old, "Luister naar jezelf" becomes "Toen en nu" (that one, then
    *  this one). Off in "Wat ken je al?", which has its own "Jij toen / Jij nu". */
   thenNow?: boolean;
+  /** The lessons: a long line to say from memory shows its first words (lib/speaking.ts lineStart).
+   *  Off in "Wat ken je al?": a test gives nothing away. */
+  startHelp?: boolean;
   /** Screenshot harness only: the time of a first recording to show "Toen en nu" with (no sound). */
   thenForShot?: number;
   /** "Zeg het samen" first (the lessons; src/lib/chorus.ts chorusDue): the voice says it slowly and
@@ -450,6 +454,16 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // sentence of "Probeer het vandaag" the Dutch quoted in its situation, if any.
   const opening = turn ? turn.prompt.nl : work ? work.said : item.nl;
   const openingVoice = asks ? themVoice : voice;
+  // The colleague's mouth moves with their line; then it is the learner's turn (asksMood). Without
+  // a line, or when its end is never told, after a short wait. Before the effect that says it.
+  const askTalking = useTalking([asks && opening ? opening : ''], false);
+  const [asked, setAsked] = useState(false);
+  useEffect(() => {
+    if (!asks) return undefined;
+    const id = window.setTimeout(() => setAsked(true), opening ? 2000 + opening.length * 90 : 1000);
+    const off = onSpeech((text, on) => { if (text === opening) setAsked(!on); });
+    return () => { window.clearTimeout(id); off(); };
+  }, [asks, opening]);
   useEffect(() => {
     alive.current = true;
     if (!phaseForShot && opening) autoSpeak(opening, false, 'nl', openingVoice);
@@ -652,10 +666,15 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // "Wat zeg je?": the reply is shown once the learner has said it (recorded, or out loud and then
   // "Hear the answer").
   const revealed = phase === 'review' || shown;
+  // The colleague who asks opens a hand to the learner ("nu jij", as Bram on a word card) once the
+  // line has sounded, until the reply is said (Xavier, 23 December 2026).
+  const asksMood = asked && !revealed ? 'yourTurn' : 'idle';
   // On the sentence of "Probeer het vandaag": its moment as on the card ("When: …", without the
   // closing question of the situation), or, with none, its meaning (then not again under the Dutch).
   const when = work?.when ? gloss(work.when.id, work.when.en, lang) : undefined;
   const moment = when && mapText(when, dropAsk);
+  // A long line starts with its first words (not in the test "Wat ken je al?": startHelp is off there).
+  const firstWords = startHelp ? lineStart(item.nl) : undefined;
   const yours = revealed ? (
     <>
       {/* Your line, to hear again (after recording, the example and your try played by themselves). */}
@@ -663,7 +682,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
       <SpeakButton glyph text={item.nl} help={lang} voice={voice} />
       {!(work && !moment) && <span className="chat-hint"><Bi text={meaning} /></span>}
     </>
-  ) : <span className="chat-blank" aria-hidden />;
+  ) : firstWords ? <span className="chat-line chat-start" lang="nl" dir="ltr">{firstWords}</span> : <span className="chat-blank" aria-hidden />;
 
   return (
     <div className={`exercise say-ex say-is-${phase} ${asks ? 'say-turn' : ''} ${work ? 'say-work' : ''}`} ref={box}>
@@ -671,7 +690,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
       {turn && them ? (
         <div className="chat say-turn-chat">
           <div className="chat-row chat-them">
-            <span className="chat-char"><Character who={them} /></span>
+            <span className="chat-char"><Character who={them} mood={asksMood} talking={askTalking && !recording} /></span>
             <div className="chat-bubble">
               {/* Hidden while recording (its sound would be recorded too), its place kept. */}
               <span className="chat-line" lang="nl"><SpokenWords text={turn.prompt.nl} /></span>
@@ -690,7 +709,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
             // The moment, as the tip's "What do you do?" showed it: the person in it, the situation
             // in the help language (read aloud where the phone can), its Dutch quote with a speaker.
             <div className="chat-row chat-them">
-              <span className="chat-char"><Character who={them} /></span>
+              <span className="chat-char"><Character who={them} mood={asksMood} talking={askTalking && !recording} /></span>
               <div className="chat-bubble situation-text say-work-when">
                 <span className="say-work-kicker"><Bi text={ui('workTryWhen', lang)} /></span>
                 {work.said ? <SituationText text={moment} said={work.said} who={them} lang={lang} /> : (

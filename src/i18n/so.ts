@@ -479,6 +479,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: "Eray cusub: intee waqti ah ayaad u haysaa inaad eegto, dhegeysato oo adigu dhahdo?", // nieuw, nalezen
     wordTimeLots: "Waqti badan", // nieuw, nalezen
     wordTimeMore: "Waqti dheeraad ah", // nieuw, nalezen
+    fromEarlier: 'Cashar hore ayay ka timid', // nieuw, nalezen
     wordTimeLess: "Waqti ka yar", // nieuw, nalezen
     wordTimeLittle: "Waqti yar", // nieuw, nalezen
     wordTimeSee: "Erayga ayaa soo baxa", // nieuw, nalezen

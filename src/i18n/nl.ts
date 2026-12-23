@@ -538,6 +538,7 @@ export const uiNl: Record<UiKey, UiText> = {
   wordTimeHint: 'Hoeveel tijd krijg je bij een nieuw woord? Om te kijken, te luisteren en het zelf te zeggen.',
   wordTimeLots: 'Veel tijd',
   wordTimeMore: 'Meer tijd',
+  fromEarlier: 'Uit een eerdere les',
   wordTimeLess: 'Minder tijd',
   wordTimeLittle: 'Weinig tijd',
   wordTimeSee: 'Het woord verschijnt',

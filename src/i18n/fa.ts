@@ -479,6 +479,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'برای یک کلمهٔ جدید: چقدر وقت داری که نگاه کنی، گوش کنی و خودت آن را بگویی؟', // nieuw, nalezen
     wordTimeLots: 'وقت زیاد', // nieuw, nalezen
     wordTimeMore: 'وقت بیشتر', // nieuw, nalezen
+    fromEarlier: 'از یک درس قبلی', // nieuw, nalezen
     wordTimeLess: 'وقت کمتر', // nieuw, nalezen
     wordTimeLittle: 'وقت کم', // nieuw, nalezen
     wordTimeSee: 'کلمه ظاهر می‌شود', // nieuw, nalezen

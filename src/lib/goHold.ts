@@ -9,7 +9,9 @@ import { wordTimeFactor } from './wordTime';
  * inclined to say it, and only after that is Continue there. A soft nudge, never a lock:
  *  - Continue waits until "Zeg het hardop" is done: the bar under the line that gives the time to
  *    say it (turnMs, 1.6 to 6 s) is full (the owner, 14 December 2026: "pas vullen als zeg het
- *    hardop klaar is"). Then it fills in GO_DELAY_MS (half a second: "heel snel") and can be tapped;
+ *    hardop klaar is") and the voice has said the word again (Xavier, 23 December 2026: a quick
+ *    tap cut that second time off). Then it fills in GO_DELAY_MS (half a second: "heel snel") and
+ *    can be tapped;
  *  - at the latest GO_HOLD_MAX_MS after the card came, so nobody is ever stuck (a sound that never
  *    ends, no "Zeg het hardop" at all);
  *  - only the first time a card comes by: a repeat, or going back to it, has Continue at once;
@@ -18,11 +20,12 @@ import { wordTimeFactor } from './wordTime';
  * (src/components/GoFill.tsx). Nothing moves.
  */
 // 23 November 2026: 1500 -> 800 ms after the line, at most 3 s. 14 December 2026 (the owner): only
-// once "Zeg het hardop" is done, then quickly: 500 ms after its bar is full.
+// once "Zeg het hardop" is done, then quickly: 500 ms after its bar is full. 23 December 2026: after the voice's second time too (sayAloud.ts echoOver).
 export const GO_DELAY_MS = 500;
 /**
  * The longest wait: the line shows by itself after a sound that never ends (SAY_FALLBACK_MS, 8 s),
- * and its bar takes at most 6 s (turnMs): Continue is there by then in any case.
+ * and its bar takes at most 6 s (turnMs): Continue is there by then in any case, also when the
+ * voice's second time is still to come.
  */
 export const GO_HOLD_MAX_MS = 15_000;
 
