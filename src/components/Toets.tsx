@@ -19,7 +19,7 @@ import { Bi } from './Bi';
 import { sentenceCast } from './Characters';
 import { ChromeBack } from './ChromeBack';
 import { type Answer, BuildExercise, ChatExercise, ChoiceGrid, TypeExercise } from './Exercises';
-import { HelpSay } from './HelpSay';
+import { HelpSay, SayToggle } from './HelpSay';
 import { ArrowIcon, BubblesIcon, ChevronIcon, CloseIcon, EarIcon, HourglassIcon, PictureIcon, SpeakerIcon } from './Icons';
 import { NlPair } from './NlPair';
 import { SpeakExercise } from './Speaking';
@@ -397,6 +397,7 @@ export function ToetsPlayer({ moment, lang, onQuit, onDone, startAt, durfAt, see
           </div>
         </div>
         <h1 className="sr-only"><NlPair nlFirst nl="Wat ken je al?" text={ui('toetsTitle', lang)} /></h1>
+        <SayToggle lang={lang} />
       </header>
       <div className="player-body" inert={askQuit}>
         <div className="ex-slide" key={step} ref={slide}>

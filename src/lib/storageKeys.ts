@@ -26,6 +26,7 @@ export const KEYS = {
   topicsOrder: 'vloertaal:topicsOrder',
   aboutNl: 'vloertaal:aboutNl',
   coachNl: 'vloertaal:coach-nl',
+  sayOff: 'vloertaal:say-off',
   samenHelp: 'vloertaal:samen-help',
   reminderTime: 'vloertaal:reminder-time',
   offlineAuto: 'vloertaal:offline-auto',

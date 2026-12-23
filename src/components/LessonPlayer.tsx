@@ -47,7 +47,7 @@ import { castFor, colleaguesOf, sentenceCast, snapColleague, tipCast, type Chara
 import { Bi, CoachLine, HelpText } from './Bi';
 import { PlayName } from './SpeakButton';
 import { NlPair } from './NlPair';
-import { HelpSay } from './HelpSay';
+import { HelpSay, SayToggle } from './HelpSay';
 import { FlameIcon } from './StreakArt';
 import {
   BlocksIcon, BubblesIcon, BulbIcon, CheckIcon, ChevronDownIcon, ChevronIcon, CloseIcon, EarIcon, FlagIcon, KeyboardIcon, ListIcon, PairIcon,
@@ -1394,6 +1394,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         <span className="lesson-name" aria-hidden>
           <Bi text={gloss(lesson.titleId ?? lesson.id, lesson.title, lang)} />
         </span>
+        <SayToggle lang={lang} />
         {/* "NL", for the coach who reads along: the Dutch under every question and button
             (src/lib/coachDutch.ts). Not in the work-rules track: its screens are Dutch already. */}
         {!dutchUi(lang) && <CoachNl langCode={lang?.code} onLoaded={() => setCoachNl((n) => n + 1)} />}

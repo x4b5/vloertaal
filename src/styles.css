@@ -38,7 +38,6 @@
   /* Speaker buttons and icons: a calm work-trouser blue, still clearly "listen". White on it
      6.2:1, the icon 5:1 on its own tint (was #1179b6: 4.7 and 3.9). Dark keeps #1592db. */
   --blue: #2c6690;
-  --orange: #ff7a00;
 
   /* Semantic */
   --bg: var(--concrete);
@@ -82,14 +81,8 @@
   --disabled-bg: var(--concrete-2);
   --disabled-ink: var(--ink-3);
   --input-bg: var(--paper);
-  --pick-bg: var(--paper);
   --pick-ink: var(--ink);
-  --gold: var(--yellow);
   --gold-ink: #6b4a00;      /* yellow-family text on concrete */
-  --on-gold: var(--on-yellow);
-  --on-tone: var(--paper);
-  --on-accent: var(--paper);
-  --locked-shadow: #d6cbb9;
   /* Edge of an answer card: 3:1 or more against the floor. */
   --choice-edge: #8a7e6c;
   --repeat-bg: var(--kraft);
@@ -106,7 +99,6 @@
   --ease-in: cubic-bezier(.4, 0, 1, 1);
   /* Calm: the "pop" is a gentle ease-out too (no overshoot, nothing scales above 1.02). Motion
      confirms, it does not perform: 120–240 ms for UI, 400 ms at most for one movement. */
-  --ease-pop: cubic-bezier(.25, .8, .35, 1);
   /* Continue after Check, and the icon on the feedback label: white on these is 6.5:1 or more,
      in light and dark. */
   --go-right: #0f6a4a;
@@ -162,9 +154,6 @@
     --red-bg: #3a2420;
     --red-line: #6a3a30;
     --gold-ink: var(--yellow);
-    --on-tone: #16191c;
-    --on-accent: #16191c;
-    --locked-shadow: #23272b;
     --choice-edge: #6b7178;
     --repeat-bg: #e8c48f;
     /* Night shift: the signal yellow with near-black on it, and a quiet done fill. */
@@ -208,9 +197,6 @@
   --red-bg: #3a2420;
   --red-line: #6a3a30;
   --gold-ink: var(--yellow);
-  --on-tone: #16191c;
-  --on-accent: #16191c;
-  --locked-shadow: #23272b;
   --choice-edge: #6b7178;
   --repeat-bg: #e8c48f;
   /* Night shift: the signal yellow with near-black on it, and a quiet done fill. */
@@ -249,7 +235,6 @@
   --edge: #6a878d;
   --choice-edge: #6a878d;
   --tag-bg: #d6ecec;
-  --locked-shadow: #c3d4d6;
   --solid: #0f4c55;
   --gold-ink: #6b5300;
   color-scheme: light;
@@ -281,7 +266,6 @@
   --edge: #73839a;
   --choice-edge: #73839a;
   --tag-bg: #dfe6ee;
-  --locked-shadow: #c5cfdb;
   --solid: #1b3354;
   --gold-ink: #a84300;
   color-scheme: light;
@@ -451,7 +435,6 @@ h2 { font-size: 1.25rem; }
 .hero h1 { font-size: 2.4rem; color: var(--ink); margin: 0; letter-spacing: -0.02em; }
 .tagline { font-weight: 500; font-size: 1.05rem; color: var(--muted); margin: 6px 0 0; }
 .onboarding-title { margin: 36px 0 4px; font-size: 1.45rem; font-weight: 600; text-align: center; }
-@keyframes bob { 50% { transform: translateY(-2px); } }
 
 .lang-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 16px 0; }
 .lang-btn {
@@ -563,7 +546,6 @@ h2 { font-size: 1.25rem; }
 /* A 360-px phone keeps the units ("0 gün", "0 kelime"): a flame and a crate with a bare 0 tell a
    new learner nothing (the UX critic, 5 December 2026). Tighter gaps and a smaller unit instead. */
 @media (max-width: 400px) { .topbar { gap: 10px; padding-inline: 12px; } .stat { gap: 4px; } .stat-unit { font-size: 0.8rem; } }
-@media (min-width: 560px) { .topbar-wordmark { display: inline; } }
 
 /* Learning path: the warehouse aisle. Units are ink signs, lessons are bays along a track. */
 .path { padding: 8px 16px 80px; }
@@ -699,6 +681,9 @@ h2 { font-size: 1.25rem; }
 @media (max-width: 430px) {
   .player-top:has(.lesson-nl) .lesson-report-label { display: none; }
   .player-top:has(.lesson-nl) .lesson-report { padding: 6px 8px; }
+  /* With the listen-buttons button (SayToggle) too: the progress bar goes under the buttons. */
+  .player-top:has(.lesson-nl + .lesson-nl) { flex-wrap: wrap; row-gap: 6px; }
+  .player-top:has(.lesson-nl + .lesson-nl) .bar-wrap { order: 5; flex-basis: 100%; }
 }
 .lesson-report-label { font-size: 0.85rem; font-weight: 600; line-height: 1; }
 /* Once: what "Melden" is for, a note under the header at the flag's end (not tappable). */
@@ -791,7 +776,7 @@ h2 { font-size: 1.25rem; }
 /* The question takes focus on a new exercise (for screen readers); it is not a control, so no ring. */
 .prompt:focus { outline: none; }
 /* A screen's heading gets the focus after a screen change (App.tsx): no ring around a heading. */
-h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head[tabindex="-1"]:focus { outline: none; }
+h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none; }
 
 /* Kraft tag above the question: what kind of exercise, and where you are in the lesson. */
 .ex-tag { display: flex; align-items: center; gap: 12px; margin: 0 0 6px; }
@@ -1280,7 +1265,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
 .stat-card:first-child { rotate: -0.8deg; }
 .stat-green { --tone-ink: var(--right-ink); animation-delay: 0.2s; }
 .stat-orange { --tone-ink: var(--kraft-dark); animation-delay: 0.2s; }
-@keyframes cel-card { from { transform: translateY(8px); opacity: 0; } }
 .stat-card-head { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; font-size: 0.85rem; font-weight: 500; color: var(--muted); line-height: 1.2; }
 .stat-card-head .bi { align-items: flex-start; }
 .stat-card-head .bi-help { --help-size: 0.9em; }
@@ -1556,7 +1540,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    Calm and professional: the colleagues stand on the floor (Bram with a thumb up), the scene
    fades up 8 px once (300 ms) and then only blinks. No confetti, bursts, leaps or loops. The
    settled scene is the base style, so with reduced motion it is complete. */
-@keyframes cel-title { from { transform: translateY(8px); opacity: 0; } }
 .cel-scene { position: relative; width: min(320px, 84vw); aspect-ratio: 320 / 260; margin: 4px 0 6px; }
 /* The hall behind them: scenery in one muted colour, as on the topics' signs (ThemeScene). */
 .cel-place { color: #568f9c; }
@@ -2646,6 +2629,7 @@ svg.emoji-xl { width: 140px; height: 140px; }
   border: 2px dashed var(--ink-3); border-radius: 999px;
   background: var(--card); color: var(--ink-2);
 }
+:root.no-help-say .help-say { display: none; }
 .help-say:active { transform: translateY(1px); filter: brightness(0.94); }
 .help-say-row { display: flex; align-items: flex-start; gap: 8px; }
 .help-say-row > :not(.help-say) { flex: 1; min-width: 0; }
@@ -3191,7 +3175,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Result and streak: the Continue button is there from the start (a tap guard in the code
    ignores taps for 700 ms). Both stat cards pop in together, so no card is ever alone. */
 .result-go { animation: none; }
-.result .stat-card, .result .stat-green, .result .stat-orange { animation-delay: 0.2s; }
+.result .stat-card { animation-delay: 0.2s; }
 .streak-unit-help { font-family: inherit; text-transform: none; font-size: 1.35rem; font-weight: 600; letter-spacing: 0; color: var(--ink-2); }
 /* The week without weekday names in the help language: a dot per day, today ringed. */
 .week-dot { display: block; width: 8px; height: 8px; margin: 4px 0 3px; border-radius: 50%; background: var(--ink-3); }
@@ -3313,10 +3297,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 
 /* Streak board: the flame, the number and the unit come in together as one board (no empty
    board with a lone unit); then the number pops to the new day. */
-.milestone .streak-count:not(.stopped-count) { animation: calm-up 0.3s 0.2s var(--ease-out) both; }
+.milestone .streak-count { animation: calm-up 0.3s 0.2s var(--ease-out) both; }
 .milestone .streak-flame-wrap { animation-delay: 0.2s; animation-duration: 0.3s; }
 .milestone .streak-num:not(.streak-num-new) { animation: none; }
-@media (prefers-reduced-motion: reduce) { .milestone .streak-count:not(.stopped-count), .milestone .streak-flame-wrap { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .milestone .streak-count, .milestone .streak-flame-wrap { animation: none; } }
 
 /* ---- Gauntlet loop 4: letter tiles, lesson-only skip, toasts under the header, RTL player ---- */
 
@@ -3735,13 +3719,10 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .say-play > .icon { grid-area: icon; color: var(--blue); }
 .say-play:active { transform: translateY(1px); }
 .say-play.is-playing { border-color: var(--blue); box-shadow: inset 0 0 0 2px var(--blue); }
-.say-face { grid-area: face; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--track); overflow: hidden; }
 .say-who { grid-area: who; font-weight: 600; font-size: 1.05rem; text-align: center; }
 .say-who .bi-help { --help-size: 0.8em; font-weight: 400; color: var(--muted); }
 
 /* Rate yourself: no score, no stamp. "Sounds the same" goes on; "again" listens and tries again. */
-.say-rate { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
-.say-same { background: var(--green-bg); border-color: var(--green); color: var(--right-ink); }
 .say-again { background: var(--card); border-color: var(--choice-edge); color: var(--ink); }
 
 /* No microphone (refused, or none on this phone): a calm note, and the lesson goes on. */
@@ -3760,7 +3741,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   .say-nl { font-size: 1.25rem; }
   .say-mic { width: 84px; height: 84px; }
   .say-mic-area { margin-top: 18px; }
-  .say-face { width: 46px; height: 46px; }
   .say-compare { margin-top: 12px; }
   .say-is-review .say-pic { width: 48px; height: 48px; }
 }
@@ -3776,8 +3756,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* Long words may break rather than run off a narrow screen (320 px, the phone's own larger text):
    only a word that fits no line breaks, so the normal layout stays as it is. */
 :is(h1, h2, h3, p, li, button, label) { overflow-wrap: break-word; }
-/* Long words may break rather than run off a narrow screen at the larger sizes. */
-:root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label) { overflow-wrap: break-word; }
 /* Larger text in a narrow column: a long word is split with a hyphen where the language allows it
    (every text has its lang), not anywhere ("veiligheid / sschoenen"). */
 :root:is([data-text='large'], [data-text='xl']) :is(h1, h2, h3, p, li, button, label, .choice-nl, .chat-line, .rh-name, .pocket-nl, .say-nl, .max3-names, .coach-title, .tips-head, .tip-phrase-nl) {
@@ -3809,8 +3787,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   :root[data-text='xl'] .bay-with-char .bay-card { padding-inline: 12px; }
   /* Speaking: the word gets the card's width (the picture is on the card before it too). */
   :root[data-text='xl'] .say-card .say-pic { display: none; }
-  /* "The same" and "Say it again" one above the other: side by side a word would break. */
-  :root[data-text='xl'] .say-rate { grid-template-columns: minmax(0, 1fr); }
 }
 /* The colour of its tile (ink; dark ink on the yellow picked tile, also in dark mode). */
 .text-size-a { font-weight: 600; line-height: 1; color: inherit; }
@@ -6146,7 +6122,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   54% { transform: translateX(-5px) rotate(-0.8deg); }
   72% { transform: translateX(3px); }
 }
-@keyframes sq-press { 50% { transform: scale(1.08, 0.86); } }
 :root[data-play] .play-hit :is(.choice.right:not(.reveal), .match.match-hit, .answer-line) { animation: sq-jelly 0.6s cubic-bezier(0.3, 0.7, 0.4, 1) 1 both; }
 :root[data-play] .play-miss :is(.choice.wrong, .answer-line) { animation: sq-wobble 0.45s ease-out 1 both; }
 :root[data-play] .play-hit .stamp:not(.stamp-wrong) { animation: sq-slam 0.42s cubic-bezier(0.3, 0.7, 0.4, 1) 0.06s 1 both; }

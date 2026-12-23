@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Nieuw: een knop bovenaan de les en bij "Zo werkt het hier" om de luisterknoppen van je eigen taal te verbergen of weer te tonen. Vloertaal onthoudt je keuze.',
       'Nieuw: een tip bij lastige klanken. Zit er in een nieuw woord een ui, eu, uu, ij, ei, g of ch? Dan is die klank gekleurd en onderstreept, met één korte tip in je eigen taal, zoals "Let op de ui: houd je lippen rond, tot het eind". Je krijgt de tip bij de eerste drie woorden met die klank. De volledige uitleg met de mond staat bij Hulp, bij "Hoe zeg je het?".',
       'Het einde van de eerste les is rustiger: de noodzinnen staan daar niet meer. Je vindt ze altijd bij Hulp.',
       'Bij de eerste klankkaart ("Hoe zeg je het?") in een les wijst een wit handje naar de luidspreker bij het woord. Zo zie je dat je daar eerst op tikt. Alle handjes komen nu na een korte pauze tevoorschijn, met een zacht geluidje, en ze bewegen duidelijker.',
