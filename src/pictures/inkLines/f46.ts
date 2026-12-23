@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.aanwezig': '~ZY8zsyu0yw1t4p3oxnvkwltkriqglkjojqlshtkvm0jyo ~Yf~X_xr0uxwx4t9+s^qtty1vusuq3nukss8q;qvntjrnpqpsRpRBqyzswxuuvuwu&r0pscsIq~WlsnqrlvNxjxosmxkVrXqr&q*qsosjsoqpnqXtMhqonsfvoygtq%q?tsYvhvmxn',
+  'w.aanwezig': '~ZY8zsyu0yw1t4p3oxnvkwltkriqglkjojqlshtkvm0jyo ~YO9yr1uwxv1s3r+p413swyvvwuws57r[qtty1uttuq4nukss8q;qvntjrnpqpsRpR~WgqSrBsVqr&q*qsosjsoqpnqStRjrnoqpsgtotpzg%qseumumynul0hpcqZsluiumwl',
   'w.afwezig': '~X=~Yhxtru~Xtqxotstt/s~Xrqwsy2vusuq3nukss8q;qvntjrnpqpsSpQNqNrpspqjrTrovpsmnZrYqr&q*qsosjsoqpnqXtMjrnoqpsfvoygtq$q!s',
   'w.bedanken': '~Yq*xttvrxpymxg0kmkkokqjtoxovrxuxo ~YW~X{xqwtwvuxwovrwsxvvxswo1vqzo1rzuutw0t5ttsts1pvnsnxmyr1)zxwvyt)rvpskrosBqKsmqMpBtNqppuPujxmvp#mqfmkorppqmopoiqkrkwe0ixoyp0stnwnwozsrnvlvo ~YK~Y-psqwotormyr2&0xwu1tysgwi',
   'w.begeleiding': '~YT~Yd3rtvvrxtwwsuq&yswztxpxvuuxpvt53nrimkoknrpnrgvnsgwhvmzo1r0uvwuyt5vvr2punsmznxr1/w0uvvv0u9ot~WUqVtnqiYslvloUmsqtruqtqyowx,qwpsRp~WqtGqopqmtfviwnwp$mqemjosopqorpooojrctmujumxmznxqxrxtyuxxvwsktntpvpzqrn ~X{~ZAqxosormzr27wwtxqmYkopm',
@@ -12,7 +12,7 @@ export default {
   'w.herkansing': '~Y@$vrturtl;pvnsjmoypyt2x00xxsxr3n0itiqfnkfgpmtkxouqwu2zz3v5r3l7h4iwbvdqcmmolkt/t(t38PvqyuuvruP~X1d2psppshXsHxPsnqppqmnopnpHnTpNlIsjtnuq/o*n~Xwnvuswwwwkmksn',
   'w.leerbedrijf': '~X>~Xy4xstr,~XvH4wstr,(Y+auq4xstr3r~X>s*r8q0qvns~WfsCpEtOpVsnpqoqTsNr~Wbtoxr*W9c',
   'w.leerdoel': '~Zcuvstvt/9wtsruX$psnqhfW+040!u2r5o+l7j1h4c21/qwmupsnphWavRrj6muprmppnrpydXfdfjejYoesXvXwe0f5eylzo6m/p8t0t5y3z/Xmkrpso/W',
-  'w.leerling': '~Yd75s1w1217zq0vwxuzq3qynxjyoqoppumsn1nwjxjvrzwtsuxuxfuqxvstoxtttvzs+1uq1rts<sttr%pterq$pwnscs~WerNqEsIpSsnqpmqRukxp*stjxixk2mvlxqvu1ototqtrrgknjlmmnjmqoomtjkmgpguixi0nzswh0i4i',
+  'w.leerling': '~Yd75s1w1217zq0vwxuzq3qynxjyoqoppumsn1nwjxjvrzwtsuusulurwtsvwsuw4w%1yswtvvuywvtwq(qvntZs~WorJqAsIpSsnqpmqRukxp*stjxixk2mvlxqvu1ototqtrrgknjlmmnjmqoomtjkmgpguixi0nzswh0i4i',
   'w.portfolio': '~Ya?vtttvpur*u?uxtvxp33swtsvsvq-vstutwn^p:p6owmtmr~WLr~WhsQpYslpomoXpHnMukxoq~Wpsmunxp0svn&m',
   'w.praktijkopleider': '~Y#1zr4t4wxvzzy3u1t2q8i+mxmweyuwvyu8tstur2pvmsnzlzr1-0yxw0t&pt~Wnr~WmscqpptSwivoyn&jqhnlnhnqpnrgsouqrdujunkogkgcniojqirfyXvkwl1k3m ~Xz~Yjyqxtzvz0uwu0r3n0otqwptnqmzr3+vyuvuuwtwt3qzptCr~Wjroprjsfwi0m#lqfmkoropqpsonopjrftjulumxm',
   'w.school': '~Yf!yt~X6~Xt<$zytvqvptctq>s-q.qt~WlsApHt~WkppTtPq~Wncrnppntn#a$b$Z%c4g',

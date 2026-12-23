@@ -332,7 +332,8 @@ type Joint = [number, number];
 export type FigureArm = [Joint, Joint];
 
 /** The clothes of the cast on a whole figure, as on their bust: [top, top shade, sleeve, back sleeve, trousers, trousers shade]. */
-const FIG_CLOTHES: Record<CharacterId | 'stranger', [string, string, string, string, string, string]> = {
+export type FigureClothes = [string, string, string, string, string, string];
+const FIG_CLOTHES: Record<CharacterId | 'stranger', FigureClothes> = {
   bram: [PAL.orange, PAL.orangeShade, PAL.blue, PAL.blueShade, PAL.navy, PAL.navyShade],
   amina: [PAL.green, PAL.greenShade, PAL.green, PAL.greenShade, PAL.navyLight, PAL.navy],
   henk: [PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.steelDark, PAL.slate],
@@ -353,13 +354,19 @@ const FIG_CLOTHES: Record<CharacterId | 'stranger', [string, string, string, str
  * positive; the shoulders are at (±10, -73)). `children` are drawn in the same units between the
  * body and the near arm, so a carried box sits in the hands.
  */
-export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = 'pleased', gaze = [1, 0], children }: {
+export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = 'pleased', gaze = [1, 0], clothes, wear, head, headSize = 0.32, children }: {
   /** A cast member, or 'stranger' (the man in the suit of StrangerBust, without a face). */
   who: CharacterId | 'stranger'; x: number; y: number; s?: number; step?: number; left?: boolean;
   near?: FigureArm; far?: FigureArm; expr?: Expr; gaze?: [number, number]; children?: ReactNode;
+  /** Other clothes than their own (a uniform, a tunic), as a row of FIG_CLOTHES, with `wear` drawn on the torso. */
+  clothes?: FigureClothes; wear?: ReactNode;
+  /** Another head than the cast's (a cap on it, eyes closed), in the character box (neck base at (60, 96)); `headSize` is its scale. */
+  head?: ReactNode; headSize?: number;
 }) {
   const [skin, skinShade] = SKIN[who === 'stranger' ? 'henk' : who];
-  const [top, topShade, sleeve, backSleeve, legs, legsShade] = FIG_CLOTHES[who];
+  const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? FIG_CLOTHES[who];
+  // Whose own clothes these are: nobody's when others are given
+  const own = clothes ? undefined : who;
   const st = step;
   // Legs: hip, knee, ankle. The near leg forward, the far leg back with the heel up.
   const nearLeg: Joint[] = [[3, -45], [3 + 6.5 * st, -24], [3 + 12 * st, -4.5]];
@@ -381,7 +388,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   );
   const arm = ([e, h]: FigureArm, back: boolean) => {
     const shoulder: Joint = back ? [-9.4, -71.6] : [9.4, -71.6];
-    const bare = who === 'jada';
+    const bare = own === 'jada';
     const cloth = back ? backSleeve : sleeve;
     const k = 0.42;
     return (
@@ -389,7 +396,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
         <path d={limb(shoulder, e, 8.2, 6.4)} fill={cloth} />
         <circle cx={r1(e[0])} cy={r1(e[1])} r="3.2" fill={cloth} />
         <path d={limb(e, h, 6.4, 5)} fill={bare ? (back ? skinShade : skin) : cloth} />
-        {!bare && <path d={limb([h[0] - (h[0] - e[0]) * 0.16, h[1] - (h[1] - e[1]) * 0.16], h, 5.6, 5.2)} fill={back ? PAL.slate : (who === 'henk' ? PAL.navy : topShade)} opacity={back ? 0.35 : 0.5} />}
+        {!bare && <path d={limb([h[0] - (h[0] - e[0]) * 0.16, h[1] - (h[1] - e[1]) * 0.16], h, 5.6, 5.2)} fill={back ? PAL.slate : (own === 'henk' ? PAL.navy : topShade)} opacity={back ? 0.35 : 0.5} />}
         {/* The hand: a tapered mitten along the forearm */}
         <path d={limb(h, [h[0] + (h[0] - e[0]) * k, h[1] + (h[1] - e[1]) * k], 5.2, 3.8)} fill={back ? skinShade : skin} />
       </>
@@ -403,9 +410,9 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       {leg(nearLeg, legs)}
       {shoe(nearLeg[2], 0)}
       {/* The torso: square shoulders, a little narrower at the waist, small corners */}
-      <path d="M-4.6 -77.4L-11 -75.2Q-13 -74.4 -12.8 -72.2L-10.4 -46.6Q-10.2 -44.4 -8 -44.4H8Q10.2 -44.4 10.4 -46.6L12.8 -72.2Q13 -74.4 11 -75.2L4.6 -77.4Z" fill={top} stroke={who === 'henk' ? PAL.navyRim : who === 'stranger' ? PAL.steelDark : 'none'} strokeWidth="1.6" strokeLinejoin="round" />
+      <path d="M-4.6 -77.4L-11 -75.2Q-13 -74.4 -12.8 -72.2L-10.4 -46.6Q-10.2 -44.4 -8 -44.4H8Q10.2 -44.4 10.4 -46.6L12.8 -72.2Q13 -74.4 11 -75.2L4.6 -77.4Z" fill={top} stroke={own === 'henk' ? PAL.navyRim : own === 'stranger' ? PAL.steelDark : 'none'} strokeWidth="1.6" strokeLinejoin="round" />
       <path d="M6.4 -76.4L11 -75.2Q13 -74.4 12.8 -72.2L10.4 -46.6Q10.2 -44.4 8 -44.4H6.2Z" fill={topShade} />
-      {who === 'bram' && (
+      {own === 'bram' && (
         <>
           {/* The blue shirt in the open front of the vest, the braces and the silver band */}
           <path d="M-4.4 -77.2L0 -63L4.4 -77.2Z" fill={PAL.blue} />
@@ -414,15 +421,15 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           <rect x="-11.8" y="-52.8" width="23.6" height=".9" fill={PAL.silverShade} />
         </>
       )}
-      {who === 'henk' && (
+      {own === 'henk' && (
         <>
           <path d="M0 -68V-44.6" stroke={PAL.navyShade} strokeWidth="1.3" />
           <rect x="-11.8" y="-54" width="23.6" height="3" fill={PAL.silver} />
           <rect x="-11.8" y="-51.8" width="23.6" height=".9" fill={PAL.silverShade} />
         </>
       )}
-      {who === 'amina' && <path d="M0 -71V-44.6" stroke={PAL.greenShade} strokeWidth="1.3" />}
-      {who === 'stranger' && (
+      {own === 'amina' && <path d="M0 -71V-44.6" stroke={PAL.greenShade} strokeWidth="1.3" />}
+      {own === 'stranger' && (
         <>
           {/* A long coat over the suit: the white shirt, the tie, the lapels */}
           <path d="M-4.4 -77.2L0 -64L4.4 -77.2Z" fill={PAL.white} />
@@ -433,7 +440,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           <path d="M6.2 -46H10.6L11.6 -36H6.4Z" fill={PAL.slateDark} />
         </>
       )}
-      {who === 'jada' && (
+      {own === 'jada' && (
         <>
           {/* Dungarees: the bib, the straps and their brass buttons */}
           <path d="M-8 -61H8V-44.4H-8Z" fill={PAL.blue} />
@@ -443,14 +450,15 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           <path d="M-10.4 -47.4H10.4V-44.4H-10.4Z" fill={PAL.blue} />
         </>
       )}
+      {wear}
       {/* The cast's own head, its neck base on the shoulders */}
-      <g transform="translate(0 -76.4) scale(0.32) translate(-60 -96)">
-        {who === 'stranger' ? <StrangerHead /> : <CastHead who={who} expr={expr} gaze={gaze} bold collar />}
+      <g transform={`translate(0 -76.4) scale(${headSize}) translate(-60 -96)`}>
+        {head ?? (who === 'stranger' ? <StrangerHead /> : <CastHead who={who} expr={expr} gaze={gaze} bold collar={!clothes} />)}
       </g>
       {children}
       {arm(nearArm, false)}
       {/* The vest over the top of an arm beside the body: the sleeve comes out of its armhole */}
-      {who === 'bram' && nearArm[0][0] > 9 && (
+      {own === 'bram' && nearArm[0][0] > 9 && (
         <>
           <path d="M4.8 -77.3L10.8 -75.3Q8.7 -70 8.9 -60H5.6Z" fill={PAL.orangeShade} />
           <path d="M7.4 -76.2L7 -60" stroke={PAL.silver} strokeWidth="2.4" />

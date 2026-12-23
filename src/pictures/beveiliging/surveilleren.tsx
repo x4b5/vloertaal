@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { Arrow, Ground, Move, PAL, SKIN, Shade } from '../kit';
+import { Figure } from '../bust';
+import { Arrow, Ground, Move, PAL } from '../kit';
 
 export default {
   // "surveilleren": to patrol (to walk around and watch) — a guard (Jada, in a navy uniform with a peaked
@@ -13,30 +14,26 @@ export default {
       <path d="M16 104H82" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" strokeDasharray="7 6" />
       <Arrow from={[84, 104]} to={[105, 104]} color={PAL.sky} width={6} head={11} />
       <Move kind="slow" dx={-34} once>
-        {/* The legs mid-step */}
-        <path d="M50 76L42 101M56 76L66 101" stroke={PAL.slateDark} strokeWidth="9" strokeLinecap="round" />
-        <ellipse cx="40" cy="102" rx="6" ry="3.2" fill={PAL.ink} />
-        <ellipse cx="69" cy="102" rx="6" ry="3.2" fill={PAL.ink} />
         {/* The beam of the torch */}
-        <path d="M76 58L106 45V75Z" fill={PAL.yellowShine} opacity=".85" />
-        {/* The navy jacket, the badge */}
-        <Shade color={PAL.navyShade} opacity={1} at={[70, 62, 7, 24]}>
-          <rect x="40" y="42" width="27" height="38" rx="9" fill={PAL.navy} />
-        </Shade>
-        <path d="M43 47L54 47" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
-        <rect x="45" y="52" width="8" height="9" rx="2" fill={PAL.yellow} />
-        {/* The arm with the torch */}
-        <path d="M60 50L68 62L76 60" fill="none" stroke={PAL.navy} strokeWidth="7.5" strokeLinecap="round" strokeLinejoin="round" />
-        <circle cx="76" cy="60" r="4.2" fill={SKIN.jada[0]} />
-        <rect x="70" y="55" width="12" height="7" rx="2.5" fill={PAL.slate} transform="rotate(-18 76 58)" />
-        <rect x="80" y="51" width="4" height="10" rx="1.5" fill={PAL.yellow} transform="rotate(-18 82 56)" />
-        {/* The head and the peaked cap */}
-        <g transform="translate(53 44) scale(0.44) translate(-60 -96)">
-          <CastHead who="jada" expr="neutral" gaze={[0.6, 0]} bold />
-        </g>
-        <path d="M41 19Q42 9 53 9Q64 9 65 19Z" fill={PAL.navy} />
-        <path d="M40 19H70Q70 23 64 23H41Z" fill={PAL.slateDark} />
-        <rect x="50" y="11" width="6" height="5" rx="1.5" fill={PAL.yellow} />
+        <path d="M76 61L106 48V78Z" fill={PAL.yellowShine} opacity=".85" />
+        {/* The guard: the cast's whole figure in a navy uniform, the badge on her chest, the near arm out */}
+        <Figure who="jada" x={52} y={105} s={0.89} step={0.9} near={[[17, -58], [25, -49]]} clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.slate, PAL.slateDark]}
+          wear={<rect x="-7.6" y="-69" width="6" height="7" rx="1.6" fill={PAL.yellow} />}
+          head={(
+            <>
+              <CastHead who="jada" expr="neutral" gaze={[0.6, 0]} bold collar />
+              <path d="M33 42Q34 18 60 18Q86 18 87 42Z" fill={PAL.navy} />
+              <path d="M32 41H92Q100 43 100 50H34Z" fill={PAL.slateDark} />
+              <rect x="54" y="24" width="13" height="11" rx="3" fill={PAL.yellow} />
+            </>
+          )}
+        >
+          {/* The torch in her hand */}
+          <g transform="translate(27.6 -47.6) rotate(-14)">
+            <rect x="-5" y="-3" width="12" height="6" rx="2" fill={PAL.slate} />
+            <path d="M6 -3L11 -4.8V4.8L6 3Z" fill={PAL.yellow} />
+          </g>
+        </Figure>
       </Move>
     </g>
   ),

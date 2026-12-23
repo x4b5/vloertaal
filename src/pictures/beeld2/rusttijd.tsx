@@ -16,10 +16,10 @@ export default {
       <g transform="translate(20 66) rotate(-90)">
         <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
       </g>
-      <path d="M48 54Q48 45 56 45H104Q110 45 110 51V94H48Z" fill={PAL.blueLight} />
-      <path d="M48 54Q48 45 56 45H62V94H48Z" fill={PAL.ice} />
-      <path d="M88 45H104Q110 45 110 51V94H88Z" fill={PAL.blue} opacity=".35" />
-      <HardHat x={84} y={45} s={0.3} worn />
+      <path d="M48 56Q48 45 58 45C72 45.6 84 57 102 60Q110 61.4 110 68V94H48Z" fill={PAL.blueLight} />
+      <path d="M48 56Q48 45 58 45H62V94H48Z" fill={PAL.ice} />
+      <path d="M88 56.6L102 60Q110 61.4 110 68V94H88Z" fill={PAL.blue} opacity=".35" />
+      <HardHat x={92} y={58.6} s={0.3} worn />
       <Clock cx={96} cy={21} r={11} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
     </g>
   ),

@@ -320,7 +320,7 @@ export default {
       <JobCard x={14} y={10} icon="hat" rot={-4} />
       <JobCard x={46} y={8} icon="box" />
       <JobCard x={78} y={10} icon="leaf" rot={4} />
-      <Bust who="amina" x={42} y={98} scale={0.42} expr="pleased" />
+      <Bust who="amina" x={40} y={87} scale={0.44} expr="pleased" />
       <rect x="70" y="58" width="34" height="24" rx="3" fill={PAL.slate} />
       <rect x="73" y="61" width="28" height="18" rx="2" fill={TINT} />
       <rect x="84" y="81" width="6" height="6" fill={PAL.slateDark} />
@@ -335,7 +335,7 @@ export default {
     <g>
       {/* Henk behind his desk */}
       {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
-      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 82, y: 90, rotate: -90, scale: 0.5, elbow: [103, 96] }]} />
+      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 86, y: 96, rotate: -90, scale: 0.5, elbow: [106, 99] }]} />
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}

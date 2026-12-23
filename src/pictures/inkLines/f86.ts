@@ -20,7 +20,7 @@ export default {
   'w.rot': '~ZJ/tr1vvuuxrvyzv0szpymxotjrjnllojphsoomqlyd ~Ya~X6wsturu5q0uzytwqtnsfrdmkno1q5ouorts3r0n3o3r2t3w2yyzv0u3t4p2qwl1h3kxkvgwdtarjomrZvfrfnagijkgndpYtewf2gzm0n7q0t1vqoqntavhum',
   'w.rustdag': '~X+<wsuttz^s~X0ruitpvqvsuttz&s0wvvuys1q~X?s,r3nzkxhtZrNsCpHtNpashpllnjqasLqOr~Wgwizmxp%rrntmtp',
   'w.seizoen': '~X99vrvuu0)s,p[srntmupuqxuu0&ryuwxv0s&q<r~Xws,q8nzlxhucr~WNq~WlsIqhpklojqQsNqNr~WTvjykzo$rslso',
-  'w.seizoenswerker': '~YCp+rvtyxtwtz8wtsturuptmtWpnwrunsquqxwsupustuxwv3wrtvtoupusuqytvrupustrutuxwrttkxr/pvpsdrKrqvoss~X#3wux~X?sxttutxsxptcs~WgrGqAsOqNspqqpsmulunxoxq)t+prlsptqt~WaqkoqqmpJoctmvotnuqvtvqrnpoopnjWtloqntotq9oudxk ~YM~Y=o8vstr',
+  'w.seizoenswerker': '~YK0yrzuvutvu36vustuqvmtWpozorqvqvvtvptstuutuuu2vruvtntqusuqxtvrupwstrvyvrttqtmvr+pupsdsNrquots~X81vvx~X:r0svttuuzqwPt~WHqAsPqMspqqpsmulunxoxq)t/prlsqtqt~WZrpoqpmpZqXqltlvosoupvtuqrppmoqokXtmoqntotq7ntkvjym ~YM~Y@p6tstr',
   'w.steken': '~ZH,ws4x48vovryv4xssq~XsprIYonrmnqitmpouovosh/wsvtvx:~X78@ptas~WXqQrAsMpRtpqqo4Q5S8Gye0n3rvnviupwpxvw0ww;q4Spntnrmpqpornunqltnwprptnwpum',
   'w.stukloon': '~Y,~X^vssv/ssts9ztzv01vxw5s#o4l1jxgzduergnksJqNtFpTsnpqoqRsPqLxguosovquutptqtnqpspvqusspspusstwoutrutsxqsnuqvsvqvuuqusuqusvotsttvoutruusxqroupvtwpuuuqutupvsuovt',
   'w.uitrekken': '~Yo6wttuq3o$v&rxt8sxtyqus0pwr1s:r%0vtwsvqtpsBqp~WdrZopohooqkhQwYojmpqptoqksovnpauowsstx5wutuuqssstovutuwpvrytvurqZugsdue',
