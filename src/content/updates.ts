@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Vloertaal heeft een nieuw icoon: Bram zwaait naar je. Staat Vloertaal al op je beginscherm en zie je nog het oude icoon? Haal het dan weg en zet het er opnieuw op.',
       'Het eerste scherm is mooier. Amina, Bram, Jada en Henk komen tevoorschijn en Bram zwaait naar je. Bij je eerste tik van de dag hoor je een warm welkomstgeluid. Wil je dat niet? Zet dan bij Instellingen het geluid of de beweging uit.',
       'Nieuw: lessen over Zuid-Limburg. Woon of werk je daar? Kies dan bij Instellingen, bij "Waar woon je?", voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',
       'Nieuw: acht onderwerpen over het dagelijks leven, met 22 korte lessen en 132 woorden. Jezelf en je familie, boodschappen en kleren, de klok en grote getallen, de dokter en een baby, een huis zoeken, DigiD en toeslagen, veilig thuis, en noodsituaties zoals een NL-Alert. In alle hulptalen.',

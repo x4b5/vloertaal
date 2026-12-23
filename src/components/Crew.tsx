@@ -12,15 +12,16 @@ const CREW: readonly { who: CharacterId; mood: Mood }[] = [
 /** One gabled house of the skyline, its foot on the ground line (y 150). */
 const house = (x: number, w: number, h: number) => `M${x} 150V${150 - h}L${x + w / 2} ${150 - h - w * 0.55}L${x + w} ${150 - h}V150Z`;
 
-/** Behind the four: a low sun and a Dutch street with a mill and a crane, in one quiet tone (decor: nothing to tap). */
+/** Behind the four: a low sun and a Dutch street with a mill and a factory, in one quiet tone (decor: nothing to tap). */
 function Skyline() {
   return (
     <svg className="crew-back" viewBox="0 -44 360 194" aria-hidden focusable="false">
       <circle className="crew-sun" cx="180" cy="64" r="96" />
       <g className="crew-town">
-        <path d={house(4, 34, 72) + house(38, 30, 92) + house(118, 32, 104) + house(150, 28, 122) + house(178, 34, 100) + house(212, 30, 116) + house(242, 32, 92)} />
-        {/* The crane */}
-        <path d="M314 150V-18H320V150ZM276 -12H354V-7H276ZM314 -18L317 -32L320 -18ZM286 -7H288V22H286ZM282 22H292V30H282ZM340 -7H351V5H340Z" />
+        <path d={house(4, 34, 72) + house(38, 30, 92) + house(118, 32, 104) + house(150, 28, 122) + house(178, 34, 100) + house(212, 30, 116) + house(240, 16, 88)} />
+        {/* The factory: a saw-tooth roof with a skylight in each tooth, and a row of windows (no
+            chimney: the owner's choice, 23 December 2026) */}
+        <path fillRule="evenodd" d="M256 150V10L288 -22V10L320 -22V10L352 -22V150ZM272 5L283 -6V5ZM304 5L315 -6V5ZM336 5L347 -6V5ZM264 24V40H278V24ZM330 24V40H344V24ZM330 50V66H344V50ZM264 50V66H278V50Z" />
         {/* The mill: a tapering body, a cap, and four sails that turn */}
         <path d="M68 150L79 20H101L112 150ZM77 20Q90 -2 103 20Z" />
         <g className="crew-sails">

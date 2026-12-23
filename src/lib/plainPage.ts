@@ -106,15 +106,15 @@ ${head.links ? `${head.links}\n` : ''}<meta property="og:type" content="website"
 <meta property="og:image:alt" content="${esc(head.ogAlt ?? 'Vloertaal: Bram met gele helm, Nederlands voor op de werkvloer')}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#e7e3dc" />
-<link rel="icon" href="/favicon.ico?v=4" sizes="48x48" />
-<link rel="icon" href="/icon.svg?v=4" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4" />
+<link rel="icon" href="/favicon.ico?v=5" sizes="48x48" />
+<link rel="icon" href="/icon.svg?v=5" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=5" />
 ${data}<link rel="stylesheet" href="/${SITE_CSS.fileName}" />
 </head>
 <body>
 <div class="stripe" aria-hidden="true"></div>
 <main>
-<header><img src="/icon.svg?v=4" alt="" width="48" height="48" /><a href="/" lang="nl" dir="ltr">vloertaal.</a></header>
+<header><img src="/icon.svg?v=5" alt="" width="48" height="48" /><a href="/" lang="nl" dir="ltr">vloertaal.</a></header>
 ${body}
 </main>
 </body>
