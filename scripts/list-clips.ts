@@ -121,13 +121,14 @@ writeFileSync(
   'public/audio/clips.json',
   JSON.stringify(
     [...clips].map(([id, text]) => {
-      const { say, cutAt, length } = recordAs(text);
+      const { say, cutAt, cutFrom } = recordAs(text);
       return {
         id,
         text,
         ...(say !== text ? { say, take: takeFor(text) } : minTake(text) ? { take: minTake(text) } : {}),
-        // Cut from a short line up to this letter (src/lib/sayAs.ts RECORD_CUT: "de", "we").
-        ...(cutAt ? { cutAt, take: minTake(text), ...(length ? { length } : {}) } : {}),
+        // Cut from a line, up to this letter ("we") or from it ("de"): src/lib/sayAs.ts RECORD_CUT.
+        ...(cutAt ? { cutAt, take: minTake(text) } : {}),
+        ...(cutFrom ? { cutFrom, take: minTake(text) } : {}),
         ...(onlyVoices.has(id) ? { voices: onlyVoices.get(id) } : {}),
       };
     }),
