@@ -11,7 +11,7 @@ export default {
   'w.linnenkamer': '~Yd8~Xvs~Xvqysttr&s.q~X;s:q>psbsQqQsQq~WcsPqaspqqpr~WosQq~WEs~Wotq;q^t',
   'w.minibar': '~Zg~Xuvstvr3q~X[t,q~XrpvpsmrTkOlosLqFtOpbqnppmqVtOp~WGtlupwp~YAs%pus(l',
   'w.nietstoren': '~Xz4?s>q_s&qtss=p.t,q(s%p-t$qtpsYqpvls~WQrnqpoXrTpWspqqLsNq~WGsNrStp',
-  'w.op': '~Zh)wtttswrtg6izzrtsst7~YFtzuupus4pwmtPp~Wmt~V]qJsmppmrfpnumvdvSwYuRvbtq~YAr)q/s#U1h',
+  'w.op': ')~X18rwtuttxr&yqsiugvkwo)ququt9r3rupus[sxwvyv9!qxuuyrvovluXsn7k20t3xyzw1t0q3n1kzhzfufpfmihlfqkriwflnh5pspqfff1psoqadrgfrlmlgpelrs$pxotltbrmpopplq~WStluo ~Y)~Yxr2zlxn',
   'w.oplader': '~Xu!vrvusur26qshsovpvrtstut37ruus$p^g3psesp1mss)q7tztwvvyvyt+r;rzpqmZrnqnoolp~WktNqOsZsmtnwovq!s@qxvvxr3q)t)q&s,q1nxluWrrwm1nvjvdsTqOsjpinlmnkniohq~WqnppnrleqpqqpsmqJsWsnzjqbsn',
   'w.portemonnee': '~YI?~YIyvsuvn;zswttvr3usstr~Xts-q!owkt~WarPqJtNpbskpomqZsPrAsmuorbunvppZtoup.l+psiso',
   'w.roerei': '~Zk)xtttsxpvc/usst7~YFtzuupus4pwmtOp~Wot~WDqbrSslppmrfpnumvdvSwYuRvbtq~YAr*q*s3b5b',

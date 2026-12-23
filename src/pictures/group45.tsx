@@ -1,3 +1,4 @@
+import { Splash } from './verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
 
@@ -18,35 +19,6 @@ import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
  *    (`Splash`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
  *    cloth nor the block of the sponge, and neither of those two has one of the four colours.
  */
-
-/** A splat of paint with loose drops round it: the same shape for every colour word. */
-function Splash({ color, shade, shine = PAL.white }: { color: string; shade: string; shine?: string }) {
-  const blobs = (
-    <g>
-      <circle cx="60" cy="60" r="34" />
-      <circle cx="32" cy="41" r="12" />
-      <circle cx="54" cy="27" r="13" />
-      <circle cx="83" cy="35" r="14" />
-      <circle cx="95" cy="61" r="11" />
-      <circle cx="81" cy="85" r="14" />
-      <circle cx="54" cy="94" r="12" />
-      <circle cx="31" cy="79" r="13" />
-      <circle cx="22" cy="59" r="8" />
-      <circle cx="101" cy="22" r="5" />
-      <circle cx="18" cy="24" r="4" />
-      <circle cx="102" cy="98" r="5.5" />
-      <circle cx="20" cy="102" r="4" />
-    </g>
-  );
-  return (
-    <g>
-      {/* The darker rim on the lower right: the same splat, a little lower */}
-      <g fill={shade} transform="translate(1.5 3)">{blobs}</g>
-      <g fill={color} transform="translate(-1.5 -2)">{blobs}</g>
-      <Shine d="M36 54Q38 40 52 35" color={shine} width={5} opacity={0.6} />
-    </g>
-  );
-}
 
 /** A door in a side wall of the corridor, as a quad (the wall runs to the vanishing point). */
 const DOORS_LEFT = ['18 41.4 32 45.9 32 89.9 18 101.4', '36 47.2 42 49.1 42 81.6 36 86.6'];

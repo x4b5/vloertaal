@@ -6,25 +6,22 @@ export default {
   // blue fill has run all the way along to a red end line, and there it stops. On the intro card the
   // marker runs along the bar to the red line, once (it happens once: the contract runs out).
   'w.aflopen': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" strokeLinecap="round">
       {/* The contract */}
-      <rect x="30" y="14" width="44" height="52" rx="3" fill={PAL.mist} />
-      <Shade color={PAL.paperShade} opacity={1} at={[76, 38, 8, 40]}>
-        <rect x="30" y="10" width="44" height="52" rx="3" fill={PAL.paper} />
+      <rect x="11" y="17" width="58" height="80" rx="3" fill={PAL.mist} />
+      <Shade color={PAL.paperShade} opacity={1} at={[72, 54, 9, 60]}>
+        <rect x="11" y="13" width="58" height="80" rx="3" fill={PAL.paper} />
       </Shade>
-      <path d="M37 20H60M37 28H66M37 36H56" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-      <path d="M38 51c2 -6 4 -7 5 -3s-2 5 1 3 3 -5 5 -3 2 3 5 0" fill="none" stroke={PAL.navy} strokeWidth="2" strokeLinecap="round" />
-      {/* The bar: the track, the blue fill up to the end */}
-      <rect x="10" y="78" width="88" height="16" rx="5" fill={PAL.mist} />
-      <rect x="10" y="78" width="88" height="16" rx="5" fill={PAL.blue} />
-      <rect x="10" y="89" width="88" height="5" rx="2.5" fill={PAL.blueShade} />
-      {/* The red end line */}
-      <rect x="99" y="70" width="8" height="32" rx="2.4" fill={PAL.red} />
-      {/* The marker that runs to the end */}
-      <Move kind="slow" dx={-76} once>
-        <circle cx="92" cy="86" r="10" fill={PAL.navy} />
-        <circle cx="92" cy="86" r="5.6" fill={PAL.white} />
-      </Move>
+      <path d="M20 26H46M20 37H58M20 47H58M20 57H48" stroke={PAL.line} strokeWidth="3" />
+      <path d="M21 78c3 -9 6 -10 7 -4s-3 7 2 4 5 -7 8 -4 3 4 7 0" fill="none" stroke={PAL.navy} strokeWidth="2.4" />
+      {/* The hourglass: the last sand runs down */}
+      <path d="M62 44H100Q100 62 86 73Q100 84 100 102H62Q62 84 76 73Q62 62 62 44Z" fill={PAL.ice} />
+      <path d="M74.6 62H87.4Q85 68 81 72Q77 68 74.6 62Z" fill={PAL.yellow} />
+      <Move kind="slow" dy={-14} once><path d="M81 72V92" stroke={PAL.yellow} strokeWidth="2.6" /></Move>
+      <path d="M64 100Q66 88 81 83Q96 88 98 100Z" fill={PAL.yellow} />
+      <path d="M81 83Q96 88 98 100H86Q90 90 81 83Z" fill={PAL.yellowShade} />
+      <path d="M58 42H104M58 104H104" stroke={PAL.wood} strokeWidth="8" />
+      <path d="M58 45H104M58 107H104" stroke={PAL.woodShade} strokeWidth="2.6" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

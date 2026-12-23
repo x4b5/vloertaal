@@ -188,6 +188,10 @@ hand of your own.
 - **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
   23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
   `WritingHand` the place of the pen's point; it brings its own pen.
+- **Clear at a glance** (23 December 2026, all 2334 pictures looked through, 22 redrawn): the outline alone
+  must not read as another thing. A splash with fat lobes was a bush, a progress bar with an end line a hammer,
+  a dug hole in a ring of earth a toilet seat, smoke as one thick tube a trunk. Smoke is see-through and stops
+  short of the nose. The colour words share one splash (`Splash` in `src/pictures/verf.tsx`).
 - **Left or right hand** (23 December 2026, the owner, on a thumb up: "dit lijkt de linkerhand maar moet
   rechterhand zijn"): an unmirrored `Hand` is a **left** hand, `mirror` makes a right one. We see people from
   the front, so a `reach` with `side: 'r'` (the person's left arm) stays unmirrored and `side: 'l'` gets

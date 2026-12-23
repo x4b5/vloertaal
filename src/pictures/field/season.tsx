@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, r1 } from '../kit';
+import { SKIN, Ground, PAL, Shade, Shine, r1 } from '../kit';
 import { Figure } from '../bust';
 import { Pose } from '../poses';
 
@@ -208,6 +208,8 @@ export default {
           <rect x="3" y="-74" width="8" height="4" rx="1" fill={PAL.steelDark} />
           <path d="M3 -64H11M3 -59H10M3 -54H9" stroke={PAL.line} strokeWidth="1.4" />
         </g>
+        {/* His finger to the row */}
+        <path d="M36 -77.6L41.6 -78.6" stroke={SKIN.henk[0]} strokeWidth="2.6" />
       </Figure>
     </g>
   ),

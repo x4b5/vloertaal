@@ -10,6 +10,6 @@ export default {
   'w.overstroming': '~Yk!+swss~Xt32+7vwqvntdrr=xeylwq#q0wy0uzt0s;q=ptYsPqPsGq~WnsPqWspqqpsXqDwn1oq~Wodrnqqosn!Y#Z/Z!atqus%/qVso',
   'w.powerbank': '~Xr%~X2swtvuuys-q)s,r~XznykvmtXrrxwv2v5s0owmuhp~WfyEvdwfvk1j3nwrwtsvr5utstr2=qwtuutwsvr=q%t-q+n0kw~WXrnqmoonplq~WSq/s&q2m3mwmubwjrgqkoknonnklpqkXsjplmoitVp~WFtOtjvmxp ~Y-~X7lvnvl1qusrwqzrqhsoup',
   'w.radio': '~Zl6vtutswrtovnuf$f8k4,rxttuuwr:r)s:q3pwnvjt~WksCpGtHpfslqlmpmqVsOqFseultoxp)ssZtnwq~X8r.qwttvsur5wr4W1Z2Zthuo ~X*~X>rx~X-rtqqn',
-  'w.ramp': '~Yj/vstu:t~X0qxvuwqwowmu~WLrrt~X$qyvuxrvoxntosWqRsjs-t8qvtuutvrvnxmu~WSrmoomqmtnuovp5qVqlnonrnTonqqnto+etmuovpuq ~Y2~YJ~XvrvtvvtyoxkuXrPsopnopmrnvl ~X%~YKtrsuw$$3stqtjuz)x*ptew~Wj3ltnqc~Whjtopqo?~Whuq4wqisq ~Y6~Yh>rxvuyumupus92rwnxotZjnnountVqdsnpnnpkul ~Y_~Y5wryuuxrvpvotmuYsmrknplrntntpwp ~Zg~Y=vs52ttp;TtZqqnsPpvountbrnpnppmrmvlxo7swuuxsosr2y0d',
+  'w.ramp': '~Y65:r+t)xttq5n+l6e8m9h;q0q3i%l7nvmroppktbqhqnsnpdplposnojjVjgbWkdUopqqptm/esf7l ~X%~YKtrsuw$$3stqtjuz)x*ptew~Wj3ltnqc~Whjtopqo?~Whuq4wqisq ~ZW~Ylxu60rwnxotlpcirmuk ~Zg~Y=vs52ttq:ptOsgqpprItp2y0d',
   'w.stroomuitval': '~X166stqvs7s:p{s~Xtqyuuutyr9s*q;r~Xvs-q$pyountgscq~WPr~WksSqcrkpoopkqKsPq~WDsEulxo',
 } as Record<string, string>;

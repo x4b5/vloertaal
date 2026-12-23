@@ -17,5 +17,5 @@ export default {
   'w.specialist': '~Yi8{s~Xwqwtuws~Xyq~X8ovmt~Wpruwqvtuquptqx2&tyrvoznvntfsbmpsbjs0u+pwpsNpDtNqophqqpscqmvXtlvmzm5p5mtZljnsnpqornmonfsoposmqmtnrmviupsnwoto2mzpurvr1t3zz4u2s7oxmsn/o0mxt1%yxoxr$zpkromfmbXqmoqmsFq~WQsmuo',
   'w.verloskundige': '~YQ?vrwqvtvq2w43w0v3q#nxmsrxn+n0lys3xs&l0qztyuvvvyt3qy18susv5#uyqtpsNroqgYorpor7qtIsBqAsoqqpiqopuYpotVxfwm0m:isquYieptnrnpqnrnlnnfqXtmrlunsmvmtnzj2nvr',
   'w.verwijzing': '~Ys]ts01zx58ruZuRtpqqpwcfofsjulvh0h4ntnqoppmrmyg2ezm2l3p7s2utl ~Zm~X]1rtsstq2qsosq~X0t:p*psbs~WRqkrppp~WDtOnqrqrfsq9q~X2s ~X(~YN-swtsvrwr~X0ot~WfrMsoqqlsaqPshtnvq&s',
-  'w.zwangerschap': '~YLvvrwuwwtxr4o4styxruwsvutxry1vxxv0tyxvtwpwovotmrmvjwmsisp)s&p9uuxtuvtxpuosdropotnsfrnpltmpppuWsXvarVoropnnolmXqhvVufunwpsowlqerhtkwk ~Y]~X*yrxwwnwqysuttwq0ozj0jypsmneeojqkuk',
+  'w.zwangerschap': '~YWvwrxuvwuxr4n5ssywrvwsvuuxrx0xxxwzsyxvswqwovosmrmwjvdup,s$p9utxuvwsvquqtordrnpptnrfrnqpsnrmqppuWsXvarUoroqmkjUqhvVveuowpsoxlpirdtkwkwp',
 } as Record<string, string>;

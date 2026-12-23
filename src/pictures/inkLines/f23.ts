@@ -17,7 +17,7 @@ export default {
   'w.pensioen': '~X8~X4_r3susvxr3pvmuRsNpWtmppppmrhvlwp ~X@~YRyq3tzvuwrvsupvmuhtqu6uusuvqwsupukw0vvwqvsuqvnukuywstqvsu*irqsmnnojnZsbpnqlsmulxm4m1szuwuvwvzu(oynunzmxs2su!x2wxwsvu0t8qvpt~WhqHtTqpprYvdfukrkpkoiufrfqjonlsoqnsoxnkopopnsoqotnvp0ojlposoqnspwmzpopomshto1n1pzszo',
   'w.personeelsnummer': '~Yu!ytuusvv=s(u(!u?sxtuws1p9r!n@oyluOoQqHnRrmpoopnsjZrZtnpnnpeqQoPpVnKqJulxp]n(q',
   'w.tekort': '~X10?swutvs_r~Xyq(qulvFrHrnppoqoqYsNqOsFsltpwp7s ~Yr~Ytxsyuvvvywm0nzq0vwwy0o3x1quos+v0wwu25vus,otdpPrIicpmppppmlponrnmoqlsnxpulxq~Xx0fnqnslktjqimnmixhsjpkmooojrjtkumvmwo',
-  'w.toeslag': '~X/#vssuussth5n2rztyuzuwzv2t4rxpxottqvup5q2szt4x0y01x3v3t2r1p2m4j5i1jxewftfrfpdljmllkgiXqgtWxZjrkompijhhmkojpirktk1Z3gyn ~ZU{xsxs1yz1uxsyp4l4kxmultmshpeknonkoeseujvm0jyo',
+  'w.toeslag': '~ZT<yrttrtkxm0q1tzxywt1t1otssupuovjwhujrioknnnnmoiqfwd1i ~X$~Xy2s1v2yyyvyv3t9q13rsgtmtoxpxtuutwr24sutuusyquoumsfsr3qwountmqmoplqggrp3t3r0ryn0i7h0bxhrjqZjgikeoiqjsetkpfreskqfrbuiwh0i9i ~ZX~Yf2t1ywwuxu2q6m3mwlultislqjolommlhqiseukvl0kzn',
   'w.totaal': '~Yg4~X6sxtvwsvs8p=t-r~Xvp-s&pyouktOsOq~Wcslponokq~WCtMp~WRukvnxp,s',
   'w.uurloon': '~YL)7r6w2x85y3y!t5p68v2y12v0u1t7p4j6i2gyeubsgnejihkcpfgtdrepblfheclinfoXscveze5b1kzn0o',
   'w.vakantiegeld': '~ZI(2tyvvwvxtzqxqxowmvfwgrglrwpulxntw9wsvswwswu&2r0uzwyzv0tzr1ozl0lxjwithqgnmoli~WmuTuHrjnolqjmnplmSgErluntpxo.l~X]Uuqxtuttvxlxrnloksjvhzjyo',
