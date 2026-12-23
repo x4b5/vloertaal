@@ -143,7 +143,7 @@ export const twinkle = (x: number, y: number, r: number) => {
 /** Soft shadow on the ground under an object (always the first thing drawn). */
 export function Ground({ cx = 60, cy = 106, rx = 34, ry = 5 }: { cx?: number; cy?: number; rx?: number; ry?: number }) {
   return (
-    <g>
+    <g className="pic-ground">
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill="#000" opacity=".14" />
     </g>
   );
@@ -175,7 +175,7 @@ export function Shade({ children, color = '#000', opacity = 0.14, at = [104, 60,
 /** Highlight stroke on the top left of a shape (a curved line, round caps). */
 export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d: string; color?: string; width?: number; opacity?: number }) {
   return (
-    <g>
+    <g className="pic-shine">
       <path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" opacity={opacity} />
     </g>
   );

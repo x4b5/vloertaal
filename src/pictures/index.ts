@@ -5,6 +5,8 @@ import units from './units';
 import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
+import { inkOn } from '../lib/inkStyle';
+import { warmDrawing } from './ink';
 
 /**
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
@@ -16,6 +18,8 @@ import { emojiIconId } from '../content/tipIcons';
  * drawn before then is an empty square of its size, never a different picture.
  */
 export let pictures: Record<string, () => JSX.Element> = {};
+/** The ink line per picture ("Inkt en kleur", src/lib/inkStyle.ts): empty unless that is on. */
+let inkLines: Record<string, string> = {};
 let picturesUrl: string | undefined;
 let loading: Promise<void> | undefined;
 const waiting = new Set<() => void>();
@@ -27,8 +31,10 @@ export function picturesLoaded(): boolean {
 /** Loads the word pictures (once; again after a failure). */
 export function loadPictures(): Promise<void> {
   if (picturesUrl !== undefined) return Promise.resolve();
-  loading ??= import('./words').then(
-    (m) => {
+  // The ink lines are an extra: without them the pictures come as usual.
+  const ink = inkOn() ? import('./inkLines').then((m) => { inkLines = m.default; }, () => {}) : undefined;
+  loading ??= Promise.all([import('./words'), ink]).then(
+    ([m]) => {
       pictures = m.default;
       picturesUrl = m.url;
       waiting.forEach((fn) => fn());
@@ -88,18 +94,21 @@ export function WordPicture({ id, emoji, size = 96, className }: {
     const style: CSSProperties = { display: 'inline-block', width: size, height: size };
     return createElement('span', { className: `word-pic word-pic-none ${className ?? ''}`, 'aria-hidden': true, style, 'data-emoji': emoji || undefined });
   }
+  const key = id && pictures[pictureIdOf(id)] ? pictureIdOf(id) : id && iconPictures[id] ? id : art;
+  const line = inkLines[key];
   return createElement(
     'svg',
     {
       // Fine detail (class pic-fine: knuckle creases, nails ...) is hidden at icon size (styles.css).
-      className: `word-pic${size <= 64 ? ' word-pic-small' : ''} ${className ?? ''}`,
+      className: `word-pic${size <= 64 ? ' word-pic-small' : ''}${line ? ' word-pic-inked' : ''} ${className ?? ''}`,
       viewBox: '0 0 120 120',
       width: size,
       height: size,
       'aria-hidden': true,
       focusable: 'false',
     },
-    createElement(draw),
+    line ? createElement('path', { className: 'pic-ink', d: line, fillRule: 'evenodd' }) : null,
+    line ? createElement('g', { ref: warmDrawing }, createElement(draw)) : createElement(draw),
   );
 }
 
