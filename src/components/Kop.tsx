@@ -40,9 +40,9 @@ export const teeth = (d: string) => <path d={d} fill="#fff" />;
 export const under = (lip: string) => ln('M61.8 81.4Q64.4 82.2 66.6 81.2', lip, 1.2, 0.35);
 
 export const FACE: Record<Expr | 'talk', Face> = {
-  neutral: { brow: [-8.6, -7.6, -1.6, -8.8, -7.4, -1.4], open: 1, mouth: (l) => <>{ln('M59.2 76.4C61.4 77.9 66 77.8 68.6 75.9', l, 1.7)}{under(l)}</> },
+  neutral: { brow: [-9.2, -8, -1.8, -9.4, -7.8, -1.6], open: 1.12, mouth: (l) => <>{ln('M59.2 76.4C61.4 77.9 66 77.8 68.6 75.9', l, 1.7)}{under(l)}</> },
   thinking: { brow: [-7, -7.4, -0.8, -11, -9.2, -2], open: 0.95, look: [1, -1], mouth: (l) => <>{ln('M60.6 77.6C62.4 76.2 65.4 76.8 67.6 75.4', l, 1.8)}{under(l)}</> },
-  pleased: { brow: [-9.4, -8, -2, -9.6, -7.8, -1.8], open: 0.9, low: 0.55, cheeks: 0.55, mouth: (l) => <>{ln('M57.8 74.8C60.2 79 66.8 79.2 69.8 74.2', l, 1.9)}{ln('M56.9 74.9Q57.4 73.9 58.5 73.8', l, 1.3, 0.7)}{under(l)}</> },
+  pleased: { brow: [-9.4, -8, -2, -9.6, -7.8, -1.8], open: 1.08, low: 0.4, cheeks: 0.55, mouth: (l) => <>{ln('M57.8 74.8C60.2 79 66.8 79.2 69.8 74.2', l, 1.9)}{ln('M56.9 74.9Q57.4 73.9 58.5 73.8', l, 1.3, 0.7)}{under(l)}</> },
   joy: {
     brow: [-10.4, -8.6, -2.4, -10.6, -8.4, -2.2], open: 0.8, low: 0.8, cheeks: 0.75,
     mouth: (
@@ -116,7 +116,7 @@ export function Features({ own, shade, f, look, moustache = false, blink = 4.2 }
       </g>
       {/* The lid's crease, and the lower lid that a smile pushes up */}
       {f.shut === undefined && f.open > 0.65 && ln(`M${N - 3} ${r1(Y - 3.3 * f.open)}Q${N} ${r1(Y - 4.9 * f.open)} ${N + 3.2} ${r1(Y - 3.2 * f.open)}M${F - 2.6} ${r1(Y - 3.3 * f.open)}Q${F} ${r1(Y - 4.8 * f.open)} ${F + 2.4} ${r1(Y - 3.2 * f.open)}`, shade, 1)}
-      {(older || smile > 0) && ln(`M${N - 2.6} 63.7Q${N} 64.8 ${N + 2.6} 63.7M${F - 2.2} 63.5Q${F} 64.5 ${F + 2.2} 63.4`, shade, 1.1, 0.8)}
+      {(older || smile > 0.6) && ln(`M${N - 2.6} 63.7Q${N} 64.8 ${N + 2.6} 63.7M${F - 2.2} 63.5Q${F} 64.5 ${F + 2.2} 63.4`, shade, 1.1, 0.8)}
       {/* The brows, thicker at the nose */}
       {ln(`M${N - 4.8} ${r1(Y + no)}Q${N - 0.6} ${r1(Y + (ni + no) / 2 + na)} ${N + 4.2} ${r1(Y + ni)}`, brow, bw)}
       {ln(`M${F - 3.2} ${r1(Y + fi)}Q${F + 0.6} ${r1(Y + (fi + fo) / 2 + fa)} ${F + 3.8} ${r1(Y + fo)}`, brow, bw)}
@@ -139,7 +139,7 @@ export function Features({ own, shade, f, look, moustache = false, blink = 4.2 }
 const FACE_D = 'M43.4 52C42.8 59 43.2 65.6 44.6 70C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C73.2 79 75.2 74.4 75.8 69.2C76 66.8 77 65.2 77.2 62.4C77.4 60 76.4 58 76.6 55C77.2 43 72 34 60 34C49 34 43.8 41 43.4 52Z';
 
 /** The skull behind the face: the back of the head on the left. */
-function Skin({ who }: { who: CharacterId }) {
+export function Skin({ who }: { who: CharacterId }) {
   const [skin, shade] = SKIN[who];
   return (
     <>
@@ -149,7 +149,7 @@ function Skin({ who }: { who: CharacterId }) {
   );
 }
 
-function Ear({ who }: { who: CharacterId }) {
+export function Ear({ who }: { who: CharacterId }) {
   const [skin, shade] = SKIN[who];
   return (
     <>
@@ -159,7 +159,7 @@ function Ear({ who }: { who: CharacterId }) {
   );
 }
 
-function Neck({ who }: { who: CharacterId }) {
+export function Neck({ who }: { who: CharacterId }) {
   const [skin, shade] = SKIN[who];
   return (
     <>
@@ -213,6 +213,23 @@ const COLLAR: Record<CharacterId, ReactNode> = {
   jada: ln('M49.4 94.4C53 100.4 66 101.4 70.6 94.2', PAL.yellowShade, 2),
 };
 
+const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
+/** The hard hat, its peak pointing where he looks: Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
+export function Helm({ hat = HAT }: { hat?: string[] }) {
+  return (
+    <>
+      <path d="M39.6 45C38.8 30.4 47.6 21.6 60.4 21.4C73.4 21.4 81.4 30 81.6 43.4Z" fill={hat[0]} />
+      <path d="M71.8 24.2C78.2 28 81.5 34.6 81.6 43.4L75.4 43.8C75.8 36.4 74.8 29.4 71.8 24.2Z" fill={hat[1]} />
+      {ln('M51.4 23.8C46.8 29.6 44.8 36.6 44.8 44.4M62.8 21.8C59.4 28 58 35.6 58.2 43.8M70.2 23.6C74 29 75.8 36 75.8 43.4', hat[1], 1.3)}
+      {hat === HAT && <path d="M0 0H4.6L6.55 6.4V12.5H4.7ZM14 0H9.4L7.45 6.4V12.5H9.3Z" transform="translate(62.2 28.2) scale(.72 .8)" fill="#1e2226" />}
+      <path d="M37.4 43.4C48 40.6 70 40 81 41.6C87.4 42.8 91.4 45.2 91 47C90.2 49 83.8 49 77.4 48.7C63 48 50 49.6 39 48.4C35.4 47.6 35 44.6 37.4 43.4Z" fill={hat[0]} />
+      <path d="M77.4 41.2C85.6 42 91.5 44.8 91 47C90.2 49 83.8 49 77.4 48.7Z" fill={hat[1]} />
+      {ln('M39 48.6C50 49.8 63 48.2 77.4 48.9C83 49.2 88 49 90.2 47.8', hat[2], 1.4)}
+      {ln('M44.4 36.4Q45.6 29.8 50.8 26.2', hat[3], 2.4, 0.9)}
+    </>
+  );
+}
+
 function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
   if (who === 'bram') {
     if (bare) return bare;
@@ -221,15 +238,7 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
         <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill="#6b3f22" />
         {/* A little stubble */}
         <path d="M44.4 68.6C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C72.6 79.7 74.5 76 75.3 71.8C72.8 72 72.6 74.6 70.6 77C67 82.6 61 83 56.6 79.6C51.6 77.4 47.4 74 44.4 68.6Z" fill="#6b3f22" opacity=".13" />
-        {/* The hard hat, its peak pointing where he looks */}
-        <path d="M39.6 45C38.8 30.4 47.6 21.6 60.4 21.4C73.4 21.4 81.4 30 81.6 43.4Z" fill={PAL.yellow} />
-        <path d="M71.8 24.2C78.2 28 81.5 34.6 81.6 43.4L75.4 43.8C75.8 36.4 74.8 29.4 71.8 24.2Z" fill={PAL.yellowShade} />
-        {ln('M51.4 23.8C46.8 29.6 44.8 36.6 44.8 44.4M62.8 21.8C59.4 28 58 35.6 58.2 43.8M70.2 23.6C74 29 75.8 36 75.8 43.4', PAL.yellowShade, 1.3)}
-        <path d="M0 0H4.6L6.55 6.4V12.5H4.7ZM14 0H9.4L7.45 6.4V12.5H9.3Z" transform="translate(62.2 28.2) scale(.72 .8)" fill="#1e2226" />
-        <path d="M37.4 43.4C48 40.6 70 40 81 41.6C87.4 42.8 91.4 45.2 91 47C90.2 49 83.8 49 77.4 48.7C63 48 50 49.6 39 48.4C35.4 47.6 35 44.6 37.4 43.4Z" fill={PAL.yellow} />
-        <path d="M77.4 41.2C85.6 42 91.5 44.8 91 47C90.2 49 83.8 49 77.4 48.7Z" fill={PAL.yellowShade} />
-        {ln('M39 48.6C50 49.8 63 48.2 77.4 48.9C83 49.2 88 49 90.2 47.8', PAL.yellowDark, 1.4)}
-        {ln('M44.4 36.4Q45.6 29.8 50.8 26.2', PAL.yellowShine, 2.4, 0.9)}
+        <Helm />
       </>
     );
   }

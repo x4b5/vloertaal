@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { Capuchon } from '../leven/vreemde';
 import { Figure } from '../bust';
 import { Ground, PAL, Shine } from '../kit';
 
@@ -20,13 +21,7 @@ export default {
       <Shine d="M25 44Q28 36 35 33" width={2.6} opacity={0.5} />
       {/* The banned person walks off */}
       <Figure who="stranger" x={90} y={104} s={0.92} step={0.8} clothes={[PAL.steel, PAL.steelDark, PAL.steel, PAL.steelDark, PAL.slate, PAL.slateDark]} headSize={0.34}
-        head={(
-          <>
-            {/* Seen from behind: the hood */}
-            <path d="M36 98Q34 82 34 62Q34 28 60 28Q86 28 86 62Q86 82 84 98Q60 106 36 98Z" fill={PAL.steel} />
-            <path d="M72 31Q86 38 86 62Q86 82 84 98Q79 100 74 101Q80 66 72 31Z" fill={PAL.steelDark} />
-          </>
-        )}
+        head={<Capuchon c={[PAL.steel, PAL.steelDark]} emotion="sad" />}
       />
     </g>
   ),

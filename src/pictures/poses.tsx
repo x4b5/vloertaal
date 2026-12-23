@@ -3,7 +3,7 @@ import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Kop, type Gevoel } from './leven/kop';
 import { CAST_SIZE } from './bustBody';
-import { Arm, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { PAL, SKIN, r1, type Pt } from './kit';
 
 /*
@@ -108,10 +108,13 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const L: [Pt, Pt, Pt] = [nearHip, ...near];
   const G: [Pt, Pt, Pt] = [farHip, ...far];
   const rim = legs === PAL.navy || legs === PAL.navyLight ? <><Been joints={G} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /><Been joints={L} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /></> : null;
+  const strap = who === 'bram' ? PAL.silver : who === 'jada' ? PAL.blue : undefined;
+  const nearUp = !side && isRaised([nearX, -26.6], [rot(nearA[0], -lean), rot(nearA[1], -lean)]);
+  const farUp = !side && isRaised([farX, -26.6], [rot(farA[0], -lean), rot(farA[1], -lean)]);
   return {
     /** A raised arm is behind the torso. */
-    nearUp: !side && isRaised([nearX, -26.6], [rot(nearA[0], -lean), rot(nearA[1], -lean)]),
-    farUp: !side && isRaised([farX, -26.6], [rot(farA[0], -lean), rot(farA[1], -lean)]),
+    nearUp,
+    farUp,
     /** Both hands in front: the far arm is behind the torso. Otherwise it lies over it. */
     side,
     /** The trousers' rim: draw it first, under everything. */
@@ -121,12 +124,18 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
     /** The leg in two, for a pose that moves about the knee. */
     farUpper: <Been joints={G} cloth={legsShade} shade={legsShade} part="thigh" />,
     farShin: <Been joints={G} cloth={legsShade} shade={legsShade} part="shin" />,
-    farShoe: <Schoen at={far[1]} turn={farFoot} />,
+    farShoe: <Schoen at={far[1]} turn={farFoot} far />,
     nearThigh: <Been joints={L} cloth={legs} shade={legsShade} />,
     nearUpper: <Been joints={L} cloth={legs} shade={legsShade} part="thigh" />,
     nearShin: <Been joints={L} cloth={legs} shade={legsShade} part="shin" />,
     nearShoe: <Schoen at={near[1]} turn={nearFoot} />,
     body,
+    /** The edge of the clothes over the sleeves: draw it last. */
+    armhole: !side && strap && (
+      <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
+        <Armsgat near={!nearUp && rot(nearA[0], -lean)[0] > 8} far={!farUp && rot(farA[0], -lean)[0] < -8} top={top} shade={topShade} strap={strap} />
+      </g>
+    ),
     nearArm: arm(nearA, false),
   };
 }
@@ -154,6 +163,7 @@ export function Pose(props: PoseProps) {
       {front && p.nearThigh}
       {props.children}
       {!p.nearUp && p.nearArm}
+      {p.armhole}
     </PoseFrame>
   );
 }

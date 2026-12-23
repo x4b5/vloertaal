@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.beeldscherm': '~Yo,.t{qyuvvzxt.q:r~X9rtpsfvQqOscrs5!sxusvsxpvptnt~WmqOslppmrjtotpvq!rsb~WGspqqkpnqmq~V@sTtkupyo~X)s',
-  'w.bewegingsmelder': '%9vrvsuy?ryswtuvv1q?ozmxkvksjoikatq~X#t,p$pvksnqpmqKsOq~WGsBsn ~ZF~X3wrxvtws0nynvvsut0x0&t3vttvp0psoslnkdq0s4qtz$u6tt1utwquotespqntmqqorjngndnmc)xxswqvnsXjoo3Sxhugrrkqrlotprpqojrie4hxnsoqpnrptn7dxjuluerhodrotowowuu0s4up3nppnjsktkuo',
+  'w.bewegingsmelder': '%9vrvsuy?ryswtuvv1q?ozmxkvksjoikatq~X#t,p$pvksnqpmqKsOq~WGsBsn ~ZJ~X1xuuxp5o0wvyttu0$t4vttvp0otoqoqonkdq4qtps2,v/zuttsxqtptgrpqntmqqpsjmfndnmk5j4wxqzoshoopprnppqqo3Szfuaqpnqqspspwmrnkqgh2fznsoqpnrptn7dxjuluerhodrotowowuu0s52nupromirksnumwp',
   'w.camerabeelden': '~YW1tr0uzr:39wxuvrsesnvpvrtttvq/pwmtirm3lvltbmHemngoomxWto ~Y3~X&]t#qwt00tyq~X/s;q-mykuLqOs~WjqJsOpnqhhqlqPsOqNsCvlzo?s',
   'w.draaihek': '~X(=urxt3%/stsstl5svswpuptw0xszuwwuw]v<sysxwsvrvovntSqLnSqnwmumtksrsm1r~Xroy6s~X8qslskuour%9uxqvlya4nsnpqoqfLs~WSrmpooqnsmWqcrlpppolrdsLr~Wbnlqmumtp8d)pjbsptl',
   'w.hek': '<*4ryvtwrxn1v0wgvputv2wgvputv2wgvputw2vhvptty7yavqusv2xguqusw1vhvqusw3vfvqusv3qgomqlslvmyp(rxtuutxqxoxs&q,r]s[q7pxmvUsnpmnqmrlpwoslroqqopunslroqqpptnslrmonulrmoqorkoqq2psotjqpoouoslrnpmulrnppoquoslroponquntqxmvUslqpoplqNsQqPsQqHokrltlvnwq ~Yh~YVs3srsg ~Yh~Y$rzurrj',
@@ -17,11 +17,11 @@ export default {
   'w.portofoon': '~YB1vrxuxxsys)+srhumwp1svsstt3xsyuwxvzsys9q~YOpzovlwlulsMqJslplnmmpmqjq~WpmmokrLvjvntVujunqbtWsnvmxo',
   'w.rapport': '~Yf!~X3tusuvxvsuwrvtuutwq3n%r(n*r9vowsusxxrwrtkxb3r&oyptntNpmtoqppbr~WmsWqmpnmmnpmqbtQqPsSpOtRqasluoxp~Xut',
   'w.slagboom': '~ZO5vt16ruov~Wl<E%a4pwouq6t~X!$s~YNqvtttsvqvlu~WesCpAtQpUsmppmsnvoyqqftPqDnmrltmvp+r4p~X.~Wk',
-  'w.surveilleren': '~YR6yrxtvvuzwtuwqtpsirqvotqynz0zvrwuy0w1y1z40p0mtrw+qtpshpltkvipniihkenop3u9rxqtnt5^v#uu7wutxoxq8rtdvnvs%/uvqxe3f1lspqpnqeUpmpmunrcqmnpuosYrnoluZsmootnsaqoppopuotYrpqoprlumtq+sustuuotq3rzbyZyewTpnnqnvqvptosmoojqZrhyUwhuoyq1lroppnpnhrgukwlyo ~X[~YSn6tttf ~YR~Y;m5f!wwvswussvo3rqmkYog',
+  'w.surveilleren': '~YR6yrxtvvuzwtuwqtpsirqvotqynz0zvrwuy0w1y1z40p0mtrw+qtpshpltkvipniihkenop3u9rxqtnt5^v#0vuuxrvuxoxq8rtdvnvs%/uvqxe3f1lspqpnqeUpmpmunrcqoqpopuosYrnoluZsmootnsaqoppopuotYrpqoprlumtq+sustuuotq3rzbyZyewTpnnqnvqvptosmoojqZrhyUwhuoyq1lroppnpnhrgukwlyo ~X[~YSn6tttf ~YR~Y;m5f!wxvrwvwo4riWpe',
   'w.terrein': '~Y+~X4,stss~Xs0ruovruttz1#vtsuryy7ssvrttsts7q!qtpsquqs~WRsBpMtGpGtpqrnoqqoqHsptpxqvkwiqksowp2Vsktqvrut/psOpqro*e)s ~Xx~YYsz9rrk ~ZI~YYqzyrsrrk',
   'w.tijdstip': '~ZM/zrzu0zvwuzs3q2pxnvkxhuksy8u7n,o0nyf7e3b0gvbuVrcodjaejjhYlZpcsfwVzc4c4g2m3n#o6s6v6yugzh1k',
   'w.toegang': '~Ys2yszuxvvxv0s0qzn1)tvtsut^q~YB.rvusvquqtmtcs~WmrFpCtFqZroqpqposlxn=t!prMHpYslpooplsmvkxo~X3rqEsNsounvp)snjpkqjuhukxlzn',
   'w.toegangspas': '~Yz&!t=qzu12u1s8q~YKpyovhvVqLtkqkmkjomqlqLcutzuxqwuusupxuvpxptp1rwwsuuv84<qtosAphCrotnupojkeohnWrhujnfkHvlxo~X2erhujwm ~YD~Yqitrvsr0qrm',
-  'w.verdachte': '~YLuwrztvvvxu2q!p1wtuuw0v5qxpxgzs7qunsszq/s#r8tt1vtttyotWrgshslplsnpqmuascwYsOormsjrlqmnpktXqbsmxlyqtnxmpisfteuhwmxo ~Zm,wrwuuwrwpwg1O915tvqtnunrLohponroxQwcvpws25!b ~YL~ZJo0utsssp',
+  'w.verdachte': '~YKuvrxtwvtutwsxq1n5wzrtytuuw0v5qxpxgzs7qunsszq/s#r8yuuutzqupsdqpqntisirlplsnqqnucsWwasOormsjrlqmnpktXqbsmxlyqvkwovipfshtlukuo ~Zm,wrwuuwrwpwg1O915tvqtnunrLohponroxQwcvpws25!b ~YL~ZJo0uttsrp',
   'w.zaklamp': '~Y%~X9urvtux+~X_rxqulvjrmopnSgcupqqmkuTyYvbuYulplonkobrkvkuowp~Xxgqmtnwo7pvttywtrk7n8Wrntmup',
 } as Record<string, string>;

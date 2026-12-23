@@ -280,8 +280,13 @@ styles are in `index.html`; after a change: `npm run splash`).
   cast's own head on adult proportions (the head about a sixth of the height), the clothes of their
   bust, curved arms and legs, work shoes with a sole, `step` for the stride and `near`/`far`
   for the arms; `children` sit between the body and the near arm (a box in the hands). A stranger
-  (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a man in a dark suit with
-  an adult head but no face, never a new face. Two hands shaking are the kit's `Handshake`.
+  (the middleman, the bailiff) is `Figure who="stranger"` or `StrangerBust`: a grown man with his own
+  face (`VreemdeKop`, src/pictures/leven/vreemde.tsx). **Nobody is without a face** (the owner, 23
+  December 2026), also small in a car or on a pass: a `Bust`; a hood is `Capuchon`, a balaclava
+  `Bivakmuts`. Only someone seen from behind and the far rows of a crowd have none. **Clothes fit the
+  role**: a suit is for the office (lawyer, mayor, bailiff, director, a business visitor); a colleague at
+  work has a hard hat and a vest (`werk`); a customer or a passer-by a jumper (`trui`).
+  Shoes are brown leather with a sole and a heel (`Schoen`). A waving hand is `open`, never a fist. Two hands shaking are the kit's `Handshake`.
 - **Arms joined to the body** (owner's choice, 6 December 2026: "de arm staat los van het lijf"): a
   cast member's own hand on a bust picture is drawn with `Bust reach`, never as a loose `Hand` with a
   sleeve stub next to the bust. The arm runs from the shoulder: the upper arm under the clothes'

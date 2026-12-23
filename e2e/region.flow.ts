@@ -12,7 +12,7 @@ for (const { helpLang, unit } of [{ helpLang: 'pl', unit: 'Jouw regio: Zuid-Limb
     await nav.nth(2).click();
     await page.getByText('Taal en ik').first().click();
     await page.getByText('Waar woon je?').first().click();
-    await tapUntilChanged(page, page.getByRole('radio', { name: 'Zuid-Limburg' }));
+    await tapUntilChanged(page, page.getByRole('radio', { name: /Zuid-Limburg/ }));
     await expect.poll(async () => (await progress(page)).region).toBe('zl');
     await nav.nth(1).click();
     await page.getByText(/Sociale kaart/).first().click();

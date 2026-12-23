@@ -14,7 +14,7 @@ export default {
       {/* The doorway, the parent in it waving a small goodbye */}
       <rect x="6" y="22" width="32" height="84" rx="2" fill={PAL.cardShade} />
       <rect x="10" y="26" width="24" height="80" fill={PAL.ice} />
-      <Figure who="henk" x={22} y={104} s={0.62} step={0} expr="pleased" near={[[17, -80], [19, -94]]} />
+      <Figure who="henk" x={22} y={104} s={0.62} step={0} expr="pleased" near={[[17, -80], [19, -94]]} open />
       {/* Amina, facing the child, her hand down to hold its hand */}
       <Figure who="amina" x={88} y={104} s={0.84} step={0} left expr="pleased" gaze={[1, 0.4]} near={[[15, -60], [22, -47]]} />
       {/* The toddler, holding her hand, looking back at the door */}

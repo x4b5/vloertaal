@@ -225,6 +225,12 @@ export const RULES_PATH_NOTE_BE_OWN = 'Regels van België · Algemene informatie
 /** The same while some lessons are still the Dutch ones (BE_TODO in src/content/regels/be). */
 export const RULES_PATH_NOTE_BE_PART = 'Regels van België, sommige lessen nog van Nederland · Algemene informatie, geen juridisch advies.';
 
+/** For who lives in one country and works in the other: the units about living are the other country's. */
+export const RULES_PATH_NOTE_BORDER = {
+  nl: 'Werk: regels van Nederland. Wonen: regels van België · Algemene informatie, geen juridisch advies.',
+  be: 'Werk: regels van België. Wonen: regels van Nederland · Algemene informatie, geen juridisch advies.',
+} as const;
+
 /** At the top of a Dutch lesson in the Belgian course (one not written for Belgium yet). */
 export const RULES_NL_LESSON_NOTE = 'Deze les gaat nog over Nederland.';
 

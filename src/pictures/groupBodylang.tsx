@@ -76,7 +76,7 @@ export default {
   // "serieus": serious — Amina close up, a calm face without a smile, looking straight at you.
   'w.serieus': () => (
     <g>
-      <Bust who="amina" x={60} y={128} scale={0.86} expr="neutral" />
+      <Bust who="amina" x={60} y={128} scale={0.86} emotion="serious" />
     </g>
   ),
 

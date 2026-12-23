@@ -3,7 +3,7 @@ import type { Unit } from '../types';
 
 /**
  * Regional modules (docs/regio-zuid-limburg.md): lessons and a "Sociale kaart" for one region,
- * only for learners who chose that region in Settings ("Waar woon je?"). Like a sector, but a
+ * only for learners who chose that region at "Waar woon je?". Like a sector, but a
  * region switches units on or off instead of reordering them: a learner without a region (or
  * "Andere plek / zeg ik liever niet") sees exactly the course as it was.
  *

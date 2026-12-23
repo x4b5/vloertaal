@@ -110,7 +110,7 @@ export interface SettingsContext {
   /** The two learning routes are offered (src/lib/track.ts rulesTrackOn): "Wat wil je leren?" first.
    *  Missing = not offered. */
   routes?: boolean;
-  /** "Waar woon je?" is offered (src/content/regio regionsOn). Missing = not offered. */
+  /** "Waar woon je?" is offered (src/lib/home.ts). Missing = not offered. */
   region?: boolean;
   /** This phone can recognise Dutch on the device, or download it (src/lib/listen.ts
    *  localStatus): "Laat de telefoon luisteren (proef)" is offered. Missing = not offered. */

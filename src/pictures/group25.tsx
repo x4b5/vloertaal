@@ -643,9 +643,7 @@ export default {
       <rect x="10" y="26" width="100" height="12" rx="6" fill={PAL.purpleLight} opacity=".6" />
       {/* The photo */}
       <rect x="18" y="44" width="30" height="38" rx="3" fill="#e3f5ff" />
-      <circle cx="33" cy="58" r="7.5" fill={SKIN.amina[0]} />
-      <path d="M20 82Q20 68 33 68Q46 68 46 82Z" fill={PAL.green} />
-      <path d="M25 56Q25 48 33 48Q41 48 41 56L41 62Q36 52 25 60Z" fill={PAL.purple} />
+      <Bust who="amina" x={33} y={82} scale={0.29} expr="neutral" />
       {/* A small car, and the details as lines */}
       <g transform="translate(78 58) scale(0.38)">
         <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={PAL.purple} />
@@ -797,7 +795,7 @@ export default {
   ),
 
   // "de agent": the police officer — round 8 (5 December 2026): not one of the cast (Henk is the boss),
-  // but the faceless stranger in a dark-blue police uniform: a peaked cap with a badge, a light-blue
+  // but the stranger in a dark-blue police uniform: a peaked cap with a badge, a light-blue
   // shirt collar, a gold badge on the chest and a shoulder patch (neutral, no weapon).
   'w.agent': () => <PoliceOfficer />,
 

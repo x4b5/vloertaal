@@ -7,9 +7,10 @@ import { welcomeOnFirstTap } from './lib/welcome';
 import { loadPictures, usePicturesLoaded } from './pictures';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
-import { beTaalLoaded, loadBeTaal, onBeTaal } from './content/taalBe';
+import { beTaalLoaded, beTaalWanted, loadBeTaal, onBeTaal } from './content/taalBe';
 import { isTaalBeId } from './content/taalBe/ids';
-import { beTaalOn } from './content/taalBe/live';
+import { homeOf } from './content/country';
+import { asksHome, homeFields, lessonHere, type HomeChoice } from './lib/home';
 import { workNeedFor } from './lib/workNeed';
 import { warmLanguageCache } from './lib/offline';
 import type { UiCode } from './i18n/types';
@@ -37,7 +38,7 @@ import { NoVoiceNote, RulesHelp, RulesNoticeScreen, RulesPathNote, RulesShelf } 
 import { GenderScreen } from './components/Gender';
 import { shouldAskGender } from './lib/askGender';
 import { onboardingStep, previousStep, shouldAskCountry, stepIndex, trialLessonAllowed, type OnbStep } from './lib/onboarding';
-import { CountryScreen } from './components/Country';
+import { CountryScreen, HomeCountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
 import { ReadEasyScreen } from './components/ReadEasy';
 import { readAloudOn, setReadAloudNow } from './lib/readAloud';
@@ -45,7 +46,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -87,13 +88,12 @@ import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
 import { StoryLink } from './components/StoryLink';
 import { storyDue, storyLater, storyRead } from './lib/verhaal';
-import { regionOf, type RegionChoice } from './content/regio';
+import { regionOf } from './content/regio';
 import { ensureRegionFor, regionReady } from './lib/region';
 import { ToetsHomeLine } from './components/ToetsHomeLine';
 import { recordToets, toetsAfterLesson, toetsLater, toetsOffer, versionOf, type ToetsMoment } from './lib/toets';
 import { forgetVoices, keepVoice } from './lib/toetsVoice';
 import { forgetFirstVoices } from './lib/firstVoice';
-import { Samen } from './components/Samen';
 import { CheckResult } from './components/Check';
 import { checkExercises, checkLesson, checkOffered, checkPassed, recordCheck, undoCheck } from './lib/instapCheck';
 import { isUnlocked, type Exercise } from './lib/exercises';
@@ -239,9 +239,9 @@ export default function App() {
   const [progress, setProgress] = useState(start.progress);
   const progressRef = useRef(progress);
   progressRef.current = progress;
-  // The work-rules course of the learner's country (src/content/rulesCourse.ts): set before
-  // anything below reads the course.
-  setRulesCountry(progress.country);
+  // The countries the learner works and lives in (src/content/country.ts): set before anything
+  // below reads the course.
+  setRulesCountry(progress.country, homeOf(progress));
   // The start, counted once per device and without anything else (src/lib/count.ts): the first
   // open of a device that has not begun the first run. Not the coaches' page or the owner's
   // (#begeleiders, #beheer): a coach's look is not a new learner.
@@ -334,6 +334,8 @@ export default function App() {
   const calmRef = useRef(false);
   /** Set while the app itself goes back out of a lesson, so that Back is not intercepted. */
   const leaving = useRef(false);
+  /** "Waar woon je?" is shown in the place of a lesson: Back then just goes back, there is no lesson to pause. */
+  const beforeLesson = useRef(false);
   /** The check on screen ("Ik ken dit al"): its questions, made once per start (view.seed). */
   const checkRun = useRef<{ key: string; exercises: Exercise[]; lesson: ReturnType<typeof checkLesson> } | null>(null);
 
@@ -481,7 +483,7 @@ export default function App() {
     const onPop = () => {
       goingBack.current = false;
       if (adminRequested()) return; // #beheer: the hashchange handler opens the admin page
-      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check' || viewRef.current.name === 'toets') && !leaving.current) {
+      if ((viewRef.current.name === 'lesson' || viewRef.current.name === 'check' || viewRef.current.name === 'toets') && !leaving.current && !beforeLesson.current) {
         // Stay in the lesson or the test (put its entry back) and open its pause sheet.
         const lesson = viewRef.current;
         history.pushState({ view: lesson, depth: (current()?.depth ?? 0) + 1 } satisfies Entry, '');
@@ -586,25 +588,23 @@ export default function App() {
     return () => window.removeEventListener('online', back);
   }, [langFailed]);
   // The learner's region (src/content/regio): its own file and its texts in the help language load
-  // on demand, only while the regions are on (src/lib/region.ts); the texts also while Settings is
-  // open (its row "Waar woon je?"). Until they are here the app works without them: the path
+  // on demand, only while the regions are on (src/lib/region.ts). Until they are here the app works without them: the path
   // without the region's unit, the Hulp tab without the map. At start main.tsx waits for them.
   const [, setRegionTry] = useState(0);
   /** Bumped when the connection comes back after the region's file failed: it is asked again. */
   const [regionRetry, setRegionRetry] = useState(0);
-  const askingRegion = view.name === 'settings';
-  const regionHere = regionReady(progress.region, progress.helpLang, askingRegion);
+  const regionHere = regionReady(progress.region, progress.helpLang);
   useEffect(() => {
     if (regionHere) return;
     let live = true;
     const again = () => { if (live) setRegionRetry((n) => n + 1); };
-    ensureRegionFor(progress.region, progress.helpLang, askingRegion).then(
+    ensureRegionFor(progress.region, progress.helpLang).then(
       () => { if (live) setRegionTry((n) => n + 1); },
       // Not loaded (offline, a bad connection): asked again when the connection comes back.
       () => { if (live) window.addEventListener('online', again, { once: true }); },
     );
     return () => { live = false; window.removeEventListener('online', again); };
-  }, [progress.region, progress.helpLang, askingRegion, regionHere, regionRetry]);
+  }, [progress.region, progress.helpLang, regionHere, regionRetry]);
   // The word pictures (their own file, loading since the start): every screen after the language page has them.
   const picsReady = usePicturesLoaded();
   useEffect(() => {
@@ -630,17 +630,27 @@ export default function App() {
     loadLessonTexts().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [textsReady, langTry]);
   // The Belgian lessons (their own file, src/content/taalBe loadBeTaal): only for a learner in
-  // Belgium (or with cards of the Belgian course from before a move), and every screen after the
+  // Belgium, who works or lives there (or with cards of the Belgian course from before a move), and every screen after the
   // first-run pages waits for them, so the Belgian course never shows as the Dutch one meanwhile.
   // main.tsx starts them for a returning learner in Belgium.
   const beHere = useSyncExternalStore(onBeTaal, beTaalLoaded, beTaalLoaded);
-  const beWanted = progress.onboarded && ((progress.country === 'be' && beTaalOn()) || Object.keys(progress.cards ?? {}).some(isTaalBeId));
+  const beWanted = progress.onboarded && (beTaalWanted() || Object.keys(progress.cards ?? {}).some(isTaalBeId));
   const beReady = beHere || !beWanted;
   useEffect(() => {
     if (beReady) return;
     setLangFailed(false);
     loadBeTaal().catch((e: unknown) => { void recoverFromLoadError(e).then((reloading) => { if (!reloading) setLangFailed(true); }); });
   }, [beReady, langTry]);
+  // A lesson about living, before the learner said where they live (src/lib/home.ts), and after the
+  // answer the same lesson as it is in that country: its entry takes the place of the one asked for.
+  const ownLesson = view.name === 'lesson' && !view.admin && view.lessonId !== DAILY_ID ? view.lessonId : null;
+  const askHome = ownLesson !== null && asksHome(progress, ownLesson);
+  beforeLesson.current = askHome;
+  const here = ownLesson !== null && !askHome && beReady ? lessonHere(ownLesson) : ownLesson;
+  const lessonTwin = here !== ownLesson ? here : null;
+  useEffect(() => {
+    if (lessonTwin && view.name === 'lesson') replace({ ...view, lessonId: lessonTwin });
+  }, [lessonTwin]);
   // The work translations of the sectors' own units (a file per sector in the build,
   // scripts/workSectors.ts): the home waits for the learner's own sector and the sectors of the
   // lessons they finished (loaded with the first screen, src/main.tsx), a lesson, a list or a
@@ -940,8 +950,10 @@ export default function App() {
     return <ReasonCard lang={lang} onDone={(ids, own) => answered(() => { setProgress((p) => withReasons(p, ids, own)); back(); })()} />;
   };
   const setSector = (sector: SectorChoice) => setProgress((p) => ({ ...p, sector }));
-  /** "Waar woon je?" (Settings only): the region's lessons come in or go out of the path. */
-  const setRegion = (region: RegionChoice) => setProgress((p) => ({ ...p, region }));
+  /** "Waar woon je?": the lessons about living become that country's, and the region's come in or go out of the path. */
+  const setHome = (choice: HomeChoice) => setProgress((p) => ({ ...p, ...homeFields(choice) }));
+  /** Who learns for daily life says at the start where they live, not where they work: that country counts for both. */
+  const setLifeHome = (choice: HomeChoice) => setProgress((p) => ({ ...p, ...homeFields(choice), country: homeFields(choice).home }));
   const setCountry = (country: Country) => setProgress((p) => ({ ...p, country }));
   /** The learner's region (src/content/regio), for its Sociale kaart on the Hulp tab (once its file is here). */
   const region = regionOf(progress.region);
@@ -1063,7 +1075,12 @@ export default function App() {
   // The colour is not asked here: Settings > Weergave. The country is the last question, and the
   // end of the start as it is counted, once per device (src/lib/count.ts countStartDone; the
   // privacy statement says "tot en met het land").
-  if (step === 'country') return <CountryScreen lang={lang} life={progress.sector === 'life'} onDone={(country) => { setCountry(country); countStartDone(); }} onBack={onbBack} />;
+  if (step === 'country') {
+    const ended = <T,>(save: (choice: T) => void) => (choice: T) => { save(choice); countStartDone(); };
+    return progress.sector === 'life'
+      ? <HomeCountryScreen lang={lang} onDone={ended(setLifeHome)} onBack={onbBack} />
+      : <CountryScreen lang={lang} onDone={ended(setCountry)} onBack={onbBack} />;
+  }
   // Not a question: "use this one phone", a page with one button (there is no back end, so what a
   // learner does lives on this device). Not counted.
   if (step === 'phone') {
@@ -1075,7 +1092,9 @@ export default function App() {
     return <GenderScreen lang={lang} onDone={(gender) => setProgress((p) => ({ ...p, gender, genderAsked: true }))} />;
   }
   // A learner from before the country question: asked once on opening the home, without a way back.
-  if (view.name === 'home' && shouldAskCountry(progress)) return <CountryScreen lang={lang} life={progress.sector === 'life'} onDone={setCountry} />;
+  if (view.name === 'home' && shouldAskCountry(progress)) {
+    return progress.sector === 'life' ? <HomeCountryScreen lang={lang} onDone={setLifeHome} /> : <CountryScreen lang={lang} onDone={setCountry} />;
+  }
   // The work-rules track, the first time it opens: "Goed om te weten" on its own page, once.
   if (view.name === 'home' && me.learnsRules && !progress.rulesNotice) {
     return <RulesNoticeScreen country={progress.country} lang={lang} onDone={() => setProgress((p) => ({ ...p, rulesNotice: true }))} />;
@@ -1088,6 +1107,10 @@ export default function App() {
   switch (view.name) {
     case 'lesson': {
       const daily = view.lessonId === DAILY_ID;
+      // The first lesson about living: "Waar woon je?" comes first, once (src/lib/home.ts). Then the
+      // lesson as it is where they live (a Belgian or a Dutch one).
+      if (askHome) return <HomeCountryScreen lang={lang} onDone={setHome} onBack={() => { leaving.current = true; back(); }} />;
+      if (lessonTwin) return null;
       // Today's review of the learner's track: words (the language course) or questions (the rules course).
       const found = daily
         ? { lesson: me.review === 'rules' ? dailyRuleLesson(view.ids ?? []) : (me.review === 'both' ? oneDailyLesson : dailyLesson)(view.ids ?? [], progress.cards ?? {}, dayKey(new Date()), { extra: progress.reviewDay === dayKey(new Date()) }) }
@@ -1418,7 +1441,7 @@ export default function App() {
             onLang={setLang}
             onGender={(gender) => setProgress((p) => ({ ...p, gender, genderAsked: true }))}
             onSector={setSector}
-            onRegion={setRegion}
+            onHome={setHome}
             onCountry={setCountry}
             onTheme={(theme) => setProgress((p) => ({ ...p, theme }))}
             onSfeer={(sfeer) => setProgress((p) => withSfeer(p, sfeer))}
@@ -1439,7 +1462,7 @@ export default function App() {
               void forgetFirstVoices();
               setProgress((p) => ({
                 ...emptyProgress, onboarded: p.onboarded, helpLang: p.helpLang, theme: p.theme, voice: p.voice, quiet: p.quiet,
-                sector: p.sector, region: p.region, country: p.country, rulesNotice: p.rulesNotice, textSize: p.textSize, tempo: p.tempo, gender: p.gender, genderAsked: p.genderAsked,
+                sector: p.sector, region: p.region, country: p.country, home: p.home, rulesNotice: p.rulesNotice, textSize: p.textSize, tempo: p.tempo, gender: p.gender, genderAsked: p.genderAsked,
                 // "Voorlezen" is a setting too (src/lib/readAloud.ts).
                 readAloud: p.readAloud, readAsked: p.readAsked,
                 // The first day and the notices seen stay: wiping the lessons does not make old notices new.

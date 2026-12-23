@@ -1,6 +1,9 @@
 import { said, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import type { Country } from '../lib/progress';
+import type { HomeChoice } from '../lib/home';
+import { REGIONS, regionsOn } from '../content/regio';
+import { PinIcon } from './Icons';
 import { ChoiceCards, QuestionHead, type ChoiceOption } from './Choice';
 import { ChromeHead } from './ChromeBack';
 import { ModeSay } from './HelpSay';
@@ -23,25 +26,51 @@ export const countryOptions = (lang?: HelpLanguage): ChoiceOption<Country>[] => 
 ] as ChoiceOption<Country>[]).map((o) => (readAloudNow() ? { ...o, extra: <ModeSay text={o.text.help} lang={lang} /> } : o));
 
 /**
+ * The three cards of "Waar woon je?" (src/lib/home.ts): the Netherlands, the Netherlands in
+ * Zuid-Limburg (while the regions are offered; the region's name is never translated), and Belgium.
+ */
+export function homeOptions(lang?: HelpLanguage): ChoiceOption<HomeChoice>[] {
+  const [nl, be] = countryOptions(lang);
+  const regions = regionsOn() ? REGIONS : [];
+  return [nl, ...regions.map((r): ChoiceOption<HomeChoice> => ({
+    ...nl, id: r.id, nl: `Nederland, in ${r.nl}`, text: { ...nl.text, en: `${nl.text.en}, ${r.nl}`, ...(nl.text.help ? { help: `${nl.text.help}${lang?.dir === 'rtl' ? '،' : ','} ${r.nl}` } : {}) }, picture: <PinIcon size={28} />,
+  })), be];
+}
+
+/**
+ * "Waar woon je?" on a page of its own: once, right before the first lesson about living
+ * (src/lib/home.ts asksHome), and as the last question of the start for who learns for daily life
+ * (no job, so no "In welk land werk je?"). Three cards and the back arrow.
+ */
+export function HomeCountryScreen({ lang, onDone, onBack }: { lang?: HelpLanguage; onDone: (c: HomeChoice) => void; onBack?: () => void }) {
+  const title = ui('homeTitle', lang);
+  return (
+    <div className="screen onboarding sector-screen country-screen home-country max3-page" dir={lang?.dir}>
+      {onBack && <ChromeHead lang={lang} onBack={onBack} />}
+      <QuestionHead nl="Waar woon je?" text={title} hint={ui('homeHint', lang)} say auto lang={lang} />
+      <ChoiceCards label={said(title)} onPick={onDone} options={homeOptions(lang)} dir={lang?.dir} />
+    </div>
+  );
+}
+
+/**
  * "In welk land werk je?" on a page of its own: in the first run right after the sector (both
  * tracks: the work rules and some tips differ per country), and once on opening the home for a
  * learner who started before the question existed (src/lib/onboarding.ts askCountry). Two cards
  * and nothing else to tap (the back arrow only in the first run). The choice can change later in
  * Settings.
  */
-export function CountryScreen({ lang, onDone, onBack, life = false }: {
+export function CountryScreen({ lang, onDone, onBack }: {
   lang?: HelpLanguage;
   onDone: (c: Country) => void;
   /** First run only: back to the sector. */
   onBack?: () => void;
-  /** Learns for daily life (no job named): "In welk land woon je?". */
-  life?: boolean;
 }) {
-  const title = ui(life ? 'countryLiveTitle' : 'countryTitle', lang);
+  const title = ui('countryTitle', lang);
   return (
     <div className="screen onboarding sector-screen country-screen max3-page" dir={lang?.dir}>
       {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-      <QuestionHead nl={life ? 'In welk land woon je?' : 'In welk land werk je?'} text={title} hint={ui('countryHint', lang)} say auto lang={lang} />
+      <QuestionHead nl="In welk land werk je?" text={title} hint={ui('countryHint', lang)} say auto lang={lang} />
       <ChoiceCards label={said(title)} onPick={onDone} options={countryOptions(lang)} dir={lang?.dir} />
     </div>
   );

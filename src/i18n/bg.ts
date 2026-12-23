@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: { one: '{n} дума за преговор · няколко минути', other: '{n} думи за преговор · няколко минути' },
     notSureYet: 'Още не знам',
     lifeChoice: 'Уча за всекидневния живот', // nieuw, nalezen
-    countryLiveTitle: 'В коя държава живееш?', // nieuw, nalezen
+    homeTitle: 'Къде живееш?',
+    homeHint: 'Ще получиш уроците за жилище, здраве и пари за това място.', // nieuw, nalezen
+    borderNote: 'Живееш и работиш в различни държави. При теб това може да е различно. Поискай безплатен съвет от GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Логистика',
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',

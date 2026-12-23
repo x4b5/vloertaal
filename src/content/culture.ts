@@ -3,9 +3,8 @@ import { dataUnit, doUnit, toolsUnit } from './work';
 import { baseTips } from './cultureTipsBase';
 import { workTips } from './workTips';
 import { allRegionTips } from './regio';
-import { learnerCountry } from './country';
 import { sourcesOf, type Source } from './sources';
-import { beTaalTips, beTipFor, taalBeActive, tipNlOnly } from './taalBe';
+import { beTaalTips, beTipFor, countryOfLesson, taalBeActive, taalBeLesson, tipNlOnly } from './taalBe';
 
 /**
  * "Zo werkt het hier": Dutch workplace customs, norms and values, one per lesson.
@@ -198,7 +197,7 @@ export function tipForLesson(lessonId: string): CultureTip | undefined {
   // In Belgium (the Belgian course on): the Belgian tip of the lesson first (src/content/taalBe);
   // a Belgian lesson ("be.l.council") has only a Belgian tip, in either country.
   const be = beTipFor(lessonId);
-  if (be && (taalBeActive() || lessonId.startsWith('be.'))) return be;
+  if (be && (taalBeLesson(lessonId) || lessonId.startsWith('be.'))) return be;
   // A region's lessons have their own tips (src/content/regio), kept apart from the course's.
   return cultureTips.find((t) => t.lessonId === lessonId) ?? allRegionTips().find((t) => t.lessonId === lessonId);
 }
@@ -212,7 +211,7 @@ export function taalTips(): CultureTip[] {
   if (!taalBeActive()) return cultureTips;
   return cultureTips.flatMap((t) => {
     const twin = beTaalTips.find((b) => b.id === `be.${t.id}`);
-    return twin ? [twin] : [t];
+    return twin && taalBeLesson(t.lessonId) ? [twin] : [t];
   });
 }
 
@@ -234,7 +233,7 @@ export const cultureIds: string[] = baseTips.flatMap((t) => [
 export function sourcesHere(id: string): Source[] {
   const tip = cultureTips.find((t) => t.id === id);
   if (!tip) return sourcesOf(id); // a rule card or a Belgian tip: written for one country
-  return sourcesOf(id, learnerCountry() === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
+  return sourcesOf(id, countryOfLesson(tip.lessonId) === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
 }
 
 /** This file's address: the app loads it apart from the start (src/lib/tips.ts) and keeps it for offline use. */

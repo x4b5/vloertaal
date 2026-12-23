@@ -1,5 +1,5 @@
 import { allDialogues, allLessons, allReplies, allWords, beOnlyTaalLessons } from '../content/curriculum';
-import { taalBeActive } from '../content/taalBe';
+import { taalBeActive, taalBeLesson } from '../content/taalBe';
 import { taalBeId } from '../content/taalBe/ids';
 import { TOETS_FORM, TOETS_PARTS, TOETS_SPEAK, TOETS_VERSIONS, type ToetsItem, type ToetsPart, type ToetsVersion } from '../content/toets';
 import type { ChatLine, Dialogue, Lesson, Sentence, Word } from '../content/types';
@@ -149,6 +149,7 @@ export function inCountry<T extends { id: string }>(x: T): T {
   if (!taalBeActive()) return x;
   const id = taalBeId(x.id);
   for (const l of beOnlyTaalLessons()) {
+    if (!taalBeLesson(l.id)) continue;
     const hit = [...l.words, ...l.sentences, ...(l.dialogues ?? []).flatMap((d) => [d.prompt, d.reply])].find((y) => y.id === id);
     if (hit) return { ...x, ...hit } as T;
   }
