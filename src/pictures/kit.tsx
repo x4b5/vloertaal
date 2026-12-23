@@ -201,17 +201,31 @@ export function fingerPath(x: number, base: number, top: number, w0: number, w1:
   return `M${r1(x - w0 / 2)} ${r1(base)}L${r1(x - t)} ${r1(top + t)}A${r1(t)} ${r1(t)} 0 0 1 ${r1(x + t)} ${r1(top + t)}L${r1(x + w0 / 2)} ${r1(base)}Z`;
 }
 
-/** A curled finger seen from the fingers' side: a round knuckle on top at `top`, down to its tucked tip at `bottom`. */
-const knuckle = (x: number, top: number, w: number, bottom: number) => {
-  const r = w / 2;
-  return `M${r1(x - r + 0.3)} ${r1(bottom)}L${r1(x - r)} ${r1(top + r)}A${r1(r)} ${r1(r)} 0 0 1 ${r1(x + r)} ${r1(top + r)}L${r1(x + r - 0.3)} ${r1(bottom)}Q${r1(x)} ${r1(bottom + 1.4)} ${r1(x - r + 0.3)} ${r1(bottom)}Z`;
-};
+/**
+ * A finger or a thumb that bends (23 December 2026): from `a` to its round tip at `b`, curving by way
+ * of `c`, tapering from `w0` to `w1`, as one smooth outline without corners at the joints.
+ */
+function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
+  const N = 8;
+  const near: string[] = [];
+  const far: string[] = [];
+  for (let i = 0; i <= N; i++) {
+    const t = i / N;
+    const x = (1 - t) ** 2 * a[0] + 2 * t * (1 - t) * c[0] + t * t * b[0];
+    const y = (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * c[1] + t * t * b[1];
+    const dx = (1 - t) * (c[0] - a[0]) + t * (b[0] - c[0]);
+    const dy = (1 - t) * (c[1] - a[1]) + t * (b[1] - c[1]);
+    const h = (w0 + (w1 - w0) * t) / 2 / (Math.hypot(dx, dy) || 1);
+    near.push(`${r1(x - dy * h)} ${r1(y + dx * h)}`);
+    far.unshift(`${r1(x + dy * h)} ${r1(y - dx * h)}`);
+  }
+  return `M${near.join('L')}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${far.join('L')}A${r1(w0 / 2)} ${r1(w0 / 2)} 0 0 0 ${near[0]}Z`;
+}
 
-/** A finger lying across the front of a held thing (pose "hold"): from the back of the hand at (kx, yc), `h` tall, tapering to a round tip at x `tx`, a little lower. */
-const heldFinger = (yc: number, h: number, tx: number, kx: number) => {
-  const rt = (h * 0.8) / 2;
-  const ty = yc + 0.8;
-  return `M${r1(kx)} ${r1(yc - h / 2)}L${r1(tx + rt)} ${r1(ty - rt)}A${r1(rt)} ${r1(rt)} 0 0 0 ${r1(tx + rt)} ${r1(ty + rt)}L${r1(kx)} ${r1(yc + h / 2)}Z`;
+/** The four fingers of 'hold' and 'thumb', folded over the front: [middle y, thickness, tip x, knuckle x]. */
+const FOLDED: Record<'hold' | 'thumb', [number, number, number, number][]> = {
+  hold: [[-31.4, 7.2, -4.4, 8.6], [-24.4, 7.2, -6.6, 9.8], [-17.5, 6.9, -5.4, 9.6], [-11, 6.3, -2.6, 8.2]],
+  thumb: [[-21.6, 6.4, -9.4, 9], [-15.6, 6.4, -10.6, 9.8], [-9.9, 6, -9.8, 9.4], [-4.8, 5.4, -7.2, 7.8]],
 };
 
 /**
@@ -266,21 +280,22 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   let body: ReactNode;
   switch (pose) {
     case 'open': {
-      // 5 December 2026: longer, slimmer fingers, a little fanned so a sliver of air shows between
-      // the tips (no glove), a palm as long as it is wide, the thumb from low on the side.
-      const fan: [number, number, number, number, number][] = [[-8.1, -46, 5.8, 5, -5], [-2.4, -50.5, 6.2, 5.4, -1.5], [3.3, -48, 5.8, 5, 2], [8.7, -41.4, 5, 4.4, 6]];
+      // Slim fingers a little fanned, on knuckles in an arc; the palm narrows in a curve to the wrist.
+      const fan: [Pt, Pt, Pt, number, number][] = [
+        [[-8.4, -23], [-9.4, -34], [-11, -43.4], 6.8, 5.5],
+        [[-2.7, -24], [-3, -37], [-3.5, -48], 7, 5.8],
+        [[3.2, -23.6], [3.8, -35], [4.4, -45.6], 6.8, 5.5],
+        [[8.6, -21.6], [10, -30], [11.6, -38], 6, 4.9],
+      ];
       body = (
         <>
-          {fan.map(([fx, top, w0, w1, turn]) => <path key={fx} d={fingerPath(fx, -22, top, w0, w1)} fill={s} transform={`rotate(${turn} ${fx} -22)`} />)}
-          <path d="M-9.8 -26.4H9.8Q11.8 -26.4 11.9 -24.4L12.1 -10Q12 -5 8.4 0.6H-8L-12.4 -6V-24.4Q-12.2 -26.4 -9.8 -26.4Z" fill={s} />
-          {/* The thumb, from low on the side of the palm, out and up. One shape with the ball of the
-              thumb: its outer edge runs in a curve into the wrist. As a straight finger laid over the
-              palm, its flat end stuck out next to the palm's cut corner and read as a bite out of
-              the hand (9 December 2026). */}
-          <path d="M-15.9 -5.9L-22 -18.7A3.2 3.2 0 0 1 -16.4 -21.9L-5.7 -6.4L-8 0.6C-11 0.6 -14 -1.9 -15.9 -5.9Z" fill={s} />
-          {crease('M-5.4 -30V-25.6M0.6 -31.4V-26M6.2 -29.4V-25.4', 1.1, 0.6, true)}
-          {crease('M-7 -20Q-4 -10 0 -4', 1.4, 0.7)}
-          {crease('M-9.8 -38.4Q-8.4 -37.9 -7 -38.5M-3.8 -41Q-2.4 -40.5 -1 -41.1M2.4 -39.5Q3.8 -39 5.2 -39.4M8.2 -34.6Q9.5 -34 10.6 -34.3', 1.1, 0.45, true)}
+          {fan.map(([a, c, b, w0, w1]) => <path key={a[0]} d={digit(a, c, b, w0, w1)} fill={s} />)}
+          <path d="M-7.2 1.2C-7.4 -2 -10.6 -5 -11.4 -10C-12 -14 -11.8 -19 -11.6 -23.4Q-11.2 -26.6 -8 -26.8L6.4 -26.2Q11.2 -25.6 11.5 -21.4C11.9 -14 11.2 -8 9 -4.4C7.8 -2.4 7.3 -0.8 7.2 1.2Z" fill={s} />
+          {/* The thumb with its ball, one curve from the wrist out to the tip */}
+          <path d="M-7.2 1.2C-8.4 -1.8 -12.6 -3.4 -15 -8.4C-16.8 -12.2 -18.6 -15.6 -21.8 -19.4C-24.2 -22.6 -20.2 -26 -17.4 -23.4C-14 -20.2 -12.4 -17.4 -9.6 -15.6L-2 -8L-3 1Z" fill={s} />
+          {crease('M-5.5 -27.4V-25M0.2 -28V-25.4M5.9 -27V-24.4', 0.9, 0.7, true)}
+          {crease('M-8.8 -17.2C-4.6 -14.6 -2.8 -9.4 -4 -3.6', 1.1, 0.7)}
+          {crease('M-8.4 -20.6C-4 -18.4 1.6 -18.2 6.6 -21.4', 0.9, 0.45, true)}
         </>
       );
       break;
@@ -288,23 +303,20 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
     case 'side': {
       // The four fingers from the side and a little from above: the little finger at the back
       // (left), the index finger in front (right); each one hides part of the one behind it.
-      const f: [number, number, number, number][] = [[-6.2, -39.5, 5.4, 4.6], [-3.2, -44.6, 6, 5], [0, -47.6, 6.2, 5.2], [3.4, -45, 6.4, 5.4]];
-      shadeAt = downX ? [15, -16, 7.4, 34] : [-14.6, -22, 6, 34];
+      const f: [number, number, number, number][] = [[-6.2, -38.6, 5.2, 4.4], [-3.2, -44, 5.8, 4.8], [0, -47.4, 6, 5], [3.4, -44.6, 6.2, 5.2]];
+      shadeAt = downX ? [15.6, -14, 5.4, 26] : [-14.6, -22, 6, 34];
       body = (
         <>
           {f.map(([fx, top, w0, w1]) => <path key={fx} d={fingerPath(fx, -20, top, w0, w1)} fill={s} />)}
-          {/* The back of the hand and the palm, from the knuckles to a narrow wrist */}
-          <path d="M-6.2 1.4C-6.8 -6 -8.4 -14 -9 -20.6Q-9 -24.6 -5.6 -25.2L3.6 -25.8Q7.4 -25.6 7.6 -21.6C8.6 -15 9 -8 6.6 1.4Z" fill={s} />
-          {/* The thumb, from low on the palm side, along the fingers with a gap */}
-          <g transform="rotate(12 5.4 -2)">
-            <path d={fingerPath(5.4, -2, -27.4, 9.4, 5.8)} fill={s} />
-            {crease(`M${r1(5.4 - 4.7)} -10L${r1(5.4 - 2.9)} -24.5`, 1.2, 0.8)}
-            {nail(6.6, -24, 1.3, 2)}
-          </g>
+          {/* The back of the hand and the palm, in one curve from the knuckles to a narrow wrist */}
+          <path d="M-6.4 1.4C-6.4 -4 -9.1 -9 -8.9 -16L-8.7 -23.4L6.5 -23.4C6.6 -18 9 -8 6.4 1.4Z" fill={s} />
+          {/* The thumb with its ball, from the wrist along the palm side, with a gap at the fingers */}
+          <path d="M6.4 1.4C8.6 -1.4 11.6 -4.4 12.8 -10C13.6 -14.4 13.9 -18.6 13.9 -23.4C13.8 -27 8.9 -27.2 8.6 -23.8C8.3 -20 7.6 -17.2 6.2 -14.4L0 -4Z" fill={s} />
+          {crease('M7.2 -16.4C6 -12.8 4.6 -10.6 3 -8.8', 1.1, 0.8)}
+          {nail(12, -23, 1.1, 1.9)}
           {/* Where each finger meets the one behind it */}
-          {crease(f.slice(1).map(([fx, top, w0, w1]) => `M${r1(fx - w0 / 2 + 0.3)} -27L${r1(fx - w1 / 2)} ${r1(top + w1 / 2)}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 1 ${r1(fx - 0.4)} ${r1(top + 0.2)}`).join(''), 1.1, 0.75, true)}
-          {nail(-0.9, -43.6, 1.3, 2.1)}
-          {nail(2.4, -41, 1.4, 2.2)}
+          {crease(f.slice(1).map(([fx, top, w0, w1]) => `M${r1(fx - w0 / 2 + 0.3)} -23.6L${r1(fx - w1 / 2)} ${r1(top + w1 / 2)}`).join(''), 0.9, 0.8, true)}
+          {nail(3.8, -41, 1.3, 2.1)}
         </>
       );
       break;
@@ -312,76 +324,65 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
     case 'press':
     case 'pinch': {
       const press = pose === 'press';
-      shadeAt = downX ? [17, -16, 5, 24] : [-14.6, -22, 6, 34];
+      shadeAt = downX ? [16.4, -14, 5, 24] : [-14.6, -22, 6, 34];
       // The thumb from low on the palm side: along the index finger (press) or up to its tip (pinch)
-      const thumb: [Pt, Pt] = press ? [[6.4, -3], [3.2, -27.4]] : [[6, -3], [10.4, -32.6]];
+      const thumb: [Pt, Pt, Pt] = press ? [[4, -5], [9, -14], [2.4, -25.6]] : [[4, -5], [9.6, -16], [9.6, -33]];
+      // The other three fingers, curled into the palm: their middle joints, one under the other
+      const curled: [number, number, number][] = [[-22.4, 10.2, 6.8], [-16.2, 10.8, 6.6], [-10.6, 9.6, 6]];
       body = (
         <>
-          {/* The back of the hand, from a narrow wrist to the knuckles */}
-          <path d="M-6.2 1.4C-6.8 -6 -8.6 -14 -9.2 -20.6Q-9.2 -24.8 -5.4 -25.4L0 -26.4L4 -24L9.4 -10C8.6 -5 7.6 -2 6.6 1.4Z" fill={s} />
-          {/* The other three fingers curled into the palm: their bent middle joints, one under the other */}
-          {([[-24.2, 12.4, 6.8], [-18, 12.8, 6.6], [-12, 11.4, 6.2]] as const).map(([cy, ex, w]) => <path key={cy} d={limb([-1, cy], [ex - w / 2, cy + 1.2], w, w)} fill={s} />)}
-          {crease('M5 -21.2Q8.6 -20.2 11.4 -19.6M5 -15Q8.2 -14 10.4 -13.8', 1.1, 0.7)}
+          {curled.map(([cy, ex, w]) => <path key={cy} d={digit([-2, cy - 1], [ex - 4, cy - 1.6], [ex, cy + 0.8], w, w)} fill={s} />)}
+          {/* The back of the hand and its heel, in one curve to a narrow wrist */}
+          <path d="M-6.4 1.4C-6.4 -4 -9.4 -9 -9.1 -17L-8.9 -21L-7.4 -26L2 -25.4L7 -10.6C8.8 -7 7 -2.6 6.4 1.4Z" fill={s} />
+          {crease('M6.6 -19.4Q9.4 -19.2 12 -17.8M7 -13.3Q9.4 -13.2 11.8 -12', 0.9, 0.8)}
           {press ? (
             <>
               {/* The index finger, straight out along the back of the hand */}
-              <path d={fingerPath(-5.2, -18, -47, 7.2, 6)} fill={s} />
-              {nail(-6.6, -42.6, 1.4, 2.2)}
-              {crease('M-8.4 -33.4Q-6.4 -32.4 -4 -33.2', 1.1, 0.55, true)}
+              <path d={digit([-5.2, -20], [-5.4, -32], [-4.6, -44.2], 7.4, 5.8)} fill={s} />
+              {nail(-5.4, -43.4, 1.4, 2.2)}
+              {crease('M-6.6 -32.6Q-5 -32 -3.4 -32.6', 0.9, 0.6, true)}
             </>
           ) : (
             <>
               {/* The index finger, bent forward at its middle joint down onto the thumb */}
-              <path d={limb([-5.4, -19], [-1.4, -33.6], 7.2, 6.6)} fill={s} />
-              <path d={limb([-1.4, -33.6], [7.6, -39.4], 6.6, 5.6)} fill={s} />
-              {nail(6, -41.4, 2.1, 1.4, -32)}
+              <path d={digit([-5.2, -21], [-6.6, -40.4], [8, -39.2], 7.6, 5.4)} fill={s} />
+              {nail(7, -40.4, 2.1, 1.3, 2)}
             </>
           )}
-          {/* The thumb, over the curled fingers, with its edges as creases */}
-          <path d={limb(thumb[0], thumb[1], 8.6, 6)} fill={s} />
-          {crease(press ? 'M10.4 -6Q8.4 -16 6.2 -26.4M2.2 -4.6Q0.6 -14 0.2 -24.6' : 'M10.2 -6.4Q12.2 -18 13.4 -31M1.8 -5Q4.2 -17 7.4 -30.2', 1.25, 0.85)}
-          {nail(thumb[1][0] + (press ? -0.6 : 0.8), thumb[1][1] + 2.4, 1.4, 2, press ? -8 : 10)}
+          {/* The thumb over the curled fingers, with a thin shadow beside it */}
+          <path d={digit([thumb[0][0] + 1.3, thumb[0][1] - 2], [thumb[1][0] + 1.3, thumb[1][1]], [thumb[2][0] + 1.1, thumb[2][1] + 0.5], 8, 5.6)} fill={sh} opacity={0.8} />
+          <path d={digit(...thumb, 8.8, 5.8)} fill={s} />
+          {nail(thumb[2][0] + (press ? 0.2 : 0.4), thumb[2][1] + 0.6, 1.4, 2, press ? -26 : 0)}
         </>
       );
       break;
     }
-    case 'thumb': {
-      // Second pass (5 December 2026): the curled fingers as the fingers of 'hold' (round tips on
-      // the left, knuckle bumps on the right), drawn shorter and tucked in; the thumb straight up.
-      const f: [number, number, number][] = [[-20.4, 6.6, -12.2], [-14, 6.4, -12.8], [-7.8, 6, -10.8]];
-      body = (
-        <>
-          <path d={fingerPath(-5.4, -16, -42, 10.4, 8.2)} fill={s} transform="rotate(-6 -5.4 -16)" />
-          <path d="M-6 -24.4Q8.6 -25.4 10.6 -23Q13 -20.4 11 -17.2Q13 -14 11 -10.8Q12.6 -7.6 10.6 -4.8L8.4 0.6H-8L-11.4 -4.4Z" fill={s} />
-          {f.map(([yc, h, tx]) => <path key={yc} d={heldFinger(yc, h, tx, 6)} fill={s} />)}
-          {crease(f.map(([yc, h, tx]) => `M${r1(tx + 2.2)} ${r1(yc - h * 0.4 + 0.8)}Q${r1(1)} ${r1(yc - h / 2 - 0.2)} ${r1(10.4)} ${r1(yc - h / 2)}`).join(''), 1.2, 0.8, true)}
-          {crease('M-10 -32.6Q-7.2 -34.4 -4.4 -32.8', 1.2, 0.7, true)}
-          {nail(-4.6, -37.6, 2, 2.6, -6)}
-        </>
-      );
-      break;
-    }
+    case 'thumb':
     case 'hold': {
-      // Second pass (5 December 2026): fingers round something held up in front, the thing behind
-      // the hand over the gap at y -20. The back of the hand on the right, its knuckles a row of
-      // bumps along the thing's right edge; the four fingers lie across its front, tapered, with
-      // round tips, the middle one longest; the thumb stands up on the left, apart from them, so the
-      // thing shows between thumb and fingertips and above the index finger.
-      const f: [number, number, number][] = [[-31.6, 7.2, -4], [-24.5, 7, -6.4], [-17.5, 7, -5.2], [-10.9, 6.4, -2.4]];
-      const thumbD = fingerPath(-7.2, -2, -31.4, 9.6, 7);
+      // The four fingers folded over the front, their knuckles a row of soft bumps on the right and
+      // their tips on the left; the thumb straight up ('thumb'), or standing apart on the left of the
+      // held thing ('hold'), which passes behind the fingers.
+      const hold = pose === 'hold';
+      const f = FOLDED[pose];
       body = (
         <>
-          {/* The back of the hand with its knuckles, and the heel down to the wrist */}
-          <path d="M1 -35.2Q8.6 -36 10.4 -33.6Q12.6 -31.2 10.8 -28Q12.8 -24.6 11 -21Q12.8 -17.6 10.8 -14.2Q12.2 -11 10.6 -7.6L8.4 0.6H-8Q-11 0.2 -11.8 -1.6L-11.8 -3.6Q-11.4 -9.4 -6.4 -9.8L1 -10Z" fill={s} />
-          {f.map(([yc, h, tx]) => <path key={yc} d={heldFinger(yc, h, tx, 6)} fill={s} />)}
-          {/* The gaps between the fingers, and the nails (fine detail) */}
-          {crease(f.slice(1).map(([yc, h, tx]) => `M${r1(tx + 2.4)} ${r1(yc - h * 0.4 + 0.8)}Q${r1(2)} ${r1(yc - h / 2 - 0.2)} ${r1(10.4)} ${r1(yc - h / 2)}`).join(''), 1.2, 0.8, true)}
-          {f.map(([yc, , tx]) => <ellipse key={yc} className="pic-fine" cx={r1(tx + 3)} cy={r1(yc + 0.6)} rx={1.6} ry={1.2} fill="#fff" opacity=".18" />)}
-          {/* The thumb, up along the left edge of the thing, apart from the fingertips */}
-          <g transform="rotate(-16 -7.2 -2)">
-            <path d={thumbD} fill={s} />
-            {nail(-7.2, -27, 1.6, 2.3)}
-          </g>
+          {hold ? (
+            <>
+              <path d="M7.2 1.2C7.4 -2.4 10.6 -4 11 -9L10.6 -30Q9.6 -34.6 3 -34.6L3 -11Q-3 -9 -7.6 -9.6L-7.2 1.2Z" fill={s} />
+              <path d="M-7.2 1.2C-7.8 -1.6 -10.8 -3.4 -11.8 -8C-13 -14 -14.6 -19.4 -16.8 -26.2C-17.8 -30.2 -12.2 -32 -10.8 -28C-8.8 -22 -7.2 -16.4 -3.6 -10.6L0 0Z" fill={s} />
+            </>
+          ) : (
+            <>
+              <path d={digit([-3.4, -14], [-2.6, -28], [-6.4, -39], 10, 7.4)} fill={s} />
+              <path d="M7.2 1.2C7.4 -1.4 9.6 -2.6 10.2 -6L10.4 -21Q9 -24.8 2 -24.8L-6 -22L-6.4 -4C-7 -2 -7.2 -0.6 -7.2 1.2Z" fill={s} />
+            </>
+          )}
+          {f.map(([yc, h, tx, kx]) => <path key={yc} d={digit([kx, yc], [2, yc - 1.2], [tx + 1, yc + 0.6], h, h * 0.86)} fill={s} />)}
+          {/* A thin shadow under each finger, and under the fingertips on the palm */}
+          {crease(f.slice(1).map(([yc, h, tx, kx]) => `M${r1(tx + 1.6)} ${r1(yc - h * 0.43)}Q2 ${r1(yc - h / 2 - 1.1)} ${r1(kx + 0.6)} ${r1(yc - h / 2 + 0.1)}`).join(''), 0.95, 0.85, true)}
+          {hold && f.map(([yc, , tx]) => <ellipse key={yc} className="pic-fine" cx={r1(tx + 0.8)} cy={r1(yc + 0.5)} rx={1.7} ry={1.3} fill="#fff" opacity=".18" />)}
+          {hold ? nail(-14, -27, 1.4, 2.1, -17) : nail(-6.6, -38.4, 1.9, 2.6, -16)}
+          {!hold && crease('M-6.8 -30.6Q-4.4 -31.6 -2 -30.6', 0.9, 0.6, true)}
         </>
       );
       break;
@@ -389,35 +390,26 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
     case 'grip':
     case 'point':
     default: {
-      shadeAt = [20.4, -16, 12.6, 60];
-      // Second pass (5 December 2026): the fist seen from the fingers' side. The curled fingers
-      // stand side by side, each with a round knuckle on top (a scalloped row, not bars), the
-      // middle one highest; their tips tuck in under the bar. The thumb comes from low on the left
-      // and lies across the front of the index and middle fingers, with a shadow under it so it
-      // reads as a thumb. 'point' is the same fist with the index finger straight up.
+      shadeAt = [20.4, -16, 11, 60];
+      // The fist seen from the fingers' side: four fingers folded down side by side, round knuckles on
+      // top (the middle one highest), their tips on the palm; the thumb bends from low on the left
+      // over the front of them. 'point' is the same fist with the index finger straight up.
       const point = pose === 'point';
-      const fist = pose === 'fist';
-      const curled: [number, number, number][] = point
-        ? [[-1.4, -26.2, 6.8], [5, -25, 6.4], [10.6, -22.2, 5.6]]
-        : [[-8.1, -25.4, 6.6], [-1.6, -27, 6.8], [4.8, -25.8, 6.4], [10.6, -22.8, 5.6]];
-      const thumbD = fingerPath(-11.4, -3.4, -22.8, 8.6, 6.8);
+      // [x, top, width, bottom]
+      const curled: [number, number, number, number][] = [[-8.2, -24.8, 6.8, -8], [-1.8, -26.6, 6.8, -7], [4.6, -25.6, 6.6, -7.2], [10.2, -22.8, 5.8, -8.4]].slice(point ? 1 : 0) as [number, number, number, number][];
       body = (
         <>
-          {/* The heel of the hand, from the curled fingers to the wrist */}
-          <path d="M-8 0.6H8.4L11.6 -6.4Q12.6 -10.4 9.6 -10.6H-9.4Q-13.6 -10.4 -13.6 -7.2Z" fill={s} />
-          {point && <path d={fingerPath(-8, -9, -48, 7, 5.8)} fill={s} />}
-          {[...curled].reverse().map(([fx, top, w]) => <path key={fx} d={knuckle(fx, top, w, -6.4)} fill={s} />)}
-          {/* Where the fingers meet, and where each turns over the bar (fine detail) */}
-          {crease(curled.slice(1).map(([fx, top, w]) => `M${r1(fx - w / 2 + 0.2)} ${r1(top + 3.4)}V-8.6`).join(''), 1.2, 0.8, true)}
-          {crease(curled.map(([fx, , w]) => `M${r1(fx - w / 2 + 1.2)} -15.6Q${r1(fx)} -14.2 ${r1(fx + w / 2 - 1.2)} -15.6`).join(''), 1.1, 0.55, true)}
-          {point && crease('M-10.6 -33.6Q-8.6 -32.8 -6.4 -33.6M-10.4 -24.6Q-8.4 -23.8 -6.2 -24.6', 1.1, 0.55, true)}
-          {point && <path d="M-4.6 -8.6V-19.4" fill="none" stroke={sh} strokeWidth={1.2} strokeLinecap="round" opacity={0.8} className="pic-fine" />}
-          {/* The thumb, from low on the left over the front of the fingers, its shadow under it */}
-          <g transform={`rotate(${fist ? 72 : 60} -11.4 -3.4)`}>
-            <path d={thumbD} fill={sh} transform="translate(1.6 0.4)" opacity={0.9} />
-            <path d={thumbD} fill={s} />
-            {nail(-11.4, -19.8, 1.7, 2.3)}
-          </g>
+          {/* The palm and its heel, in one curve to the wrist */}
+          <path d="M-7.2 1.2C-7.4 -1.8 -11 -3.6 -11.8 -8.4L-11.2 -20H12.4C13 -14 12.6 -9 10.6 -5.4C8.8 -2.6 7.4 -1.2 7.2 1.2Z" fill={s} />
+          {curled.map(([fx, top, w, low]) => <path key={fx} d={digit([fx, low - w / 2], [fx - 0.3, (top + low) / 2], [fx, top + w / 2], w, w)} fill={s} />)}
+          {crease(curled.slice(-1).map(([fx, , w, low]) => `M${r1(fx - w / 2 + 0.9)} ${r1(low - 1.4)}Q${r1(fx)} ${r1(low + 0.9)} ${r1(fx + w / 2 - 0.7)} ${r1(low - 1.4)}`).join(''), 0.95, 0.85, true)}
+          {crease(curled.slice(1).map(([fx, top, w, low]) => `M${r1(fx - w / 2 + 0.1)} ${r1(top + 3.6)}V${r1(low - 2.4)}`).join(''), 0.95, 0.85, true)}
+          {point && <path d={digit([-8, -10], [-8.6, -30], [-8, -45.2], 7.4, 5.8)} fill={s} />}
+          {point && crease('M-9.8 -34Q-8.2 -33.4 -6.6 -34M-10 -24.6Q-8.2 -24 -6.4 -24.6M-4.8 -12V-21', 0.9, 0.65, true)}
+          {/* The thumb, bending over the front of the fingers, with its shadow under it */}
+          <path d={digit([-6, -6.6], [-3.4, -13], [4.7, -11.6], 7.6, 6.2)} fill={sh} opacity={0.85} />
+          <path d={digit([-8.2, -7.4], [-5.4, -14.4], [4.2, -12.8], 8, 6.2)} fill={s} />
+          {nail(4.6, -13.2, 2.2, 1.5, 8)}
         </>
       );
       break;
@@ -425,13 +417,13 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   }
   // The sleeve (5 December 2026): the forearm in its sleeve widens a little away from the hand, the
   // cuff has round corners, and a strip of wrist shows between the hand and the cuff.
-  const cw = side ? 10.4 : 12.4;
+  const cw = side ? 10.2 : 11.6;
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && (
         <>
           <path d={`M${-cw + 0.6} 6L${r1(-cw - 0.4 - arm / 22)} ${arm}H${r1(cw + 0.4 + arm / 22)}L${cw - 0.6} 6Z`} fill={sleeve[0]} />
-          <path d={side ? 'M-6.4 -2L-6.6 5H6.8L6.6 -2Z' : 'M-7.6 -2L-7.4 5H7.8L8 -2Z'} fill={s} />
+          <path d={side ? 'M-6.4 0L-6.6 5H6.6L6.4 0Z' : 'M-7.2 0L-7.4 5H7.4L7.2 0Z'} fill={s} />
           <rect x={-cw} y={3} width={cw * 2} height={8.6} rx={3} fill={sleeve[1]} />
         </>
       )}
@@ -487,12 +479,12 @@ export function Handshake({ x = 60, y = 70, s = 1, rotate = 0, left = SKIN.henk,
     <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${s})`}>
       {/* The right arm and the heel of its hand (behind) */}
       {arm([54, 12], [22, 3], right, rightSleeve)}
-      <path d="M23.6 -7.4L12 -9.6Q6 -10 5.4 -5L5 7.4Q5.4 12 10 12L23.6 10.6Z" fill={right[0]} />
-      <path d="M23.6 5.4L10 7Q7 7.4 6.6 9.6Q7.4 12 10 12L23.6 10.6Z" fill={right[1]} opacity=".7" />
+      <path d="M26 -3C21 -5.4 17 -9.4 11 -9.8Q6 -10 5.4 -5L5 7.4Q5.4 12.4 10 12.6C15 12.8 19 11.6 25 11.6Z" fill={right[0]} />
+      <path d="M25.4 7.6C19 7.6 15 8 10 8Q7 8.2 6.6 10.4Q7.4 12.6 10 12.6C15 12.8 19 11.6 25 11.6Z" fill={right[1]} opacity=".7" />
       {/* The left arm and the back of its hand (in front), from the wrist to the knuckles */}
       {arm([-54, 12], [-22, 3], left, leftSleeve)}
       <Shade color={left[1]} opacity={0.8} at={[4, 16, 30, 7]}>
-        <path d="M-24.4 -5.4C-17 -7.8 -10 -9.8 -3 -9.8L7.6 -9.4Q11.6 -9 11.4 -5.6Q12.6 -2.6 11.4 0.6Q12.4 3.6 11 6.6Q11.8 9.6 9.2 10.4L-24.4 10.4Z" fill={left[0]} />
+        <path d="M-26 -3C-19 -5.4 -12 -9.8 -3 -9.8L7.6 -9.4Q11.6 -9 11.4 -5.6Q12.6 -2.6 11.4 0.6Q12.4 3.6 11 6.6Q11.8 9.6 9.2 10.6C-2 11.6 -14 11.4 -25 11.6Z" fill={left[0]} />
       </Shade>
       {/* The right hand's four fingers round under the front hand, curled up onto its back */}
       {fingers.map(([bx, tx, ty], i) => curl([bx, 11.8], [tx, ty], 6.2, 5.2, `f${i}`))}

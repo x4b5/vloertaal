@@ -5,10 +5,11 @@ import { KEYS } from './storageKeys';
  * the drawings can look more hand-made. With it on, the pictures of the first topic get an uneven
  * ink line round their outside, warmer colours and no gloss, and that topic's place is drawn in ink.
  *
- * OFF on vloertaal.nl until the owner turns it on (INK_LIVE): a trial on one topic. One phone tries
- * it with vloertaal.nl/?inkt=1 (remembered on that phone) and stops with ?inkt=0.
+ * The standard on vloertaal.nl since 23 December 2026 (the owner: "ik wil dat de nieuwe stijl
+ * standaard is"), so far for the first topic. One phone goes back with vloertaal.nl/?inkt=0
+ * (remembered on that phone) and returns with ?inkt=1.
  */
-export const INK_LIVE: boolean = false;
+export const INK_LIVE: boolean = true;
 
 const KEY = KEYS.ink;
 
@@ -25,10 +26,11 @@ export function readInkParam(search: string): void {
 
 /** Is the ink style on for this phone? */
 export function inkOn(): boolean {
-  if (INK_LIVE) return true;
   try {
-    return localStorage.getItem(KEY) === '1';
+    const own = localStorage.getItem(KEY);
+    if (own !== null) return own === '1';
   } catch {
-    return false;
+    // Blocked storage: the site's own setting.
   }
+  return INK_LIVE;
 }

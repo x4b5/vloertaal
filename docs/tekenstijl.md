@@ -44,11 +44,11 @@ A sign and the thing it stands for get different pictures: "de EHBO" is the gree
 running to the door; "pas op" is the warning triangle, "gevaarlijk" the skull on a plate with hazard
 stripes.
 
-## Trial: "Inkt en kleur" (23 December 2026)
+## "Inkt en kleur" (23 December 2026)
 
-The owner asked for drawings that look more hand-made and chose direction C of the study. It is a
-trial on the first topic (u.firstday), OFF on the site (`INK_LIVE` in `src/lib/inkStyle.ts`); one
-phone tries it with `vloertaal.nl/?inkt=1`. With it on:
+The owner asked for drawings that look more hand-made and chose direction C of the study. It is
+the standard since 23 December 2026 (`INK_LIVE` in `src/lib/inkStyle.ts`), so far for the first topic
+(u.firstday); one phone goes back with `vloertaal.nl/?inkt=0`. In this style:
 
 - **An ink line round the outside only**, uneven like a pen line. Not round every part: that shows how
   a figure is put together, and a dog becomes a jointed puppet. Light on the dark card
@@ -60,7 +60,7 @@ phone tries it with `vloertaal.nl/?inkt=1`. With it on:
 - **Safety signs stay as they are**: a learner has to know the sign on the wall.
 - A moving picture gets its line when the movement has ended.
 
-Not in the trial: the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
+Not in this style yet: the other topics, the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
 
 ## Canvas
 
@@ -170,6 +170,10 @@ hand of your own.
 - **Which way round** (`side`, `press`, `pinch`): unmirrored the palm is on the hand's right. So
   `rotate={90}` (fingers to the right) is palm down and `rotate={-90}` (fingers to the left) palm up;
   `mirror` turns that round. The shade goes by itself to the side that ends up below or right.
+- **Redrawn (23 December 2026**, the owner: the hands look strange and the proportions are off): every
+  finger that bends and every thumb is one curve (`digit` in the kit), and the palm runs in a curve into
+  the wrist: no cut corners there, no thick stripes past the edge. The poses, boxes and holding points
+  are the same.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face
   of the person it belongs to (the face of a `Bust` at scale 0.76 is about 32: a hand at scale about
   0.65–0.75). A hand that comes in from the edge of the card on its own is about 40–55 long (scale
@@ -275,7 +279,11 @@ splash and the app icons.
   a side that already has an arm: make it that side's `reach` (a hand on the heart is a `reach` with
   the elbow under the card's edge). Put a badge, strap or tool against the chest or the hanging
   arm, not where the old broad shoulder was; an arm that comes in from the card's edge (a
-  handshake) starts at the person's own shoulder, not past it.
+  handshake) starts at the person's own shoulder, not past it. Since 23 December 2026 the shoulders are
+  about 2.3 faces wide and run into the arm in one curve (no loose rounded bar beside the body), a
+  `reach` arm lies over the torso so its shoulder shows, and a hand on a bust is up to 0.84 times the
+  bust's scale (about three quarters of the face; it was under two thirds). Two people in one picture
+  are the same size unless one stands clearly in front.
 
 ### Kinderen (5 December 2026)
 
