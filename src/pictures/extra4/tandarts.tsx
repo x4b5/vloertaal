@@ -1,6 +1,6 @@
 import { useId, type JSX } from 'react';
 import { CastHead } from '../../components/Characters';
-import { Ground, Hand, PAL, SKIN, Shine } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shine, limb } from '../kit';
 
 /** The bust's torso outline (as kit.tsx BUST), in the bust's own 120 x 140 box. */
 const BUST = 'M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z';
@@ -48,6 +48,8 @@ export default {
           <circle cx="70.2" cy="44" r="6" fill={PAL.steel} />
           <circle cx="69.4" cy="43.2" r="4.2" fill={PAL.ice} />
         </g>
+        {/* Her upper arm, from the shoulder to the elbow below the card's edge */}
+        <path d={limb([62.6, 108], [51, 124], 13, 12)} fill={PAL.paperShade} />
         {/* The mirror's handle between index finger and thumb (5 December 2026, pose "pinch") */}
         <Hand pose="pinch" x={50.9} y={100} rotate={10} scale={0.66} skin={SKIN.amina} sleeve={[PAL.paperShade, PAL.steel]} arm={30} />
         <Shine d="M14 64L20 77" width={2.6} opacity={0.6} />

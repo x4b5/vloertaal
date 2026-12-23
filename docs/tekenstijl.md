@@ -266,6 +266,13 @@ splash and the app icons.
   overlap by at most half a shoulder (a shoulder is 37 × the scale). Two busts on one card fit at
   scale 0.56 with their middles at x 35.8 and 84.2. A group in depth (a back row higher up, one person
   in front: "de baas", "pesten", "de ploegleider") may overlap more.
+- **The check of 23 December 2026** (the owner: "de handen, de benen, het lichaam") looked at every picture
+  with a person or a hand in it. What was wrong came down to four things, so check a new picture for them:
+  a body with an arm missing (draw both; a `Figure` always has two); a sleeve or a hand that starts in
+  the air or at the card's edge while its owner is in the picture (start it at their shoulder); a hand
+  over someone's face; a bust that sticks out under a table top (end it at the top's edge).
+  Someone in other clothes (a uniform, a tunic) is `Figure` with `clothes`, `wear` and `head`; someone
+  lying on the floor is `Lying`, someone kneeling behind them has `KneelingLegs` (`src/pictures/liggend.tsx`).
 - **Whole figures** (`Figure` in `src/pictures/bust.tsx`, 2 December 2026): when a word needs the whole
   person (walking, getting on a bus, carrying, pregnant), use `Figure`, never an own blob body: the
   cast's own head on adult proportions (the head about a sixth of the height), the clothes of their

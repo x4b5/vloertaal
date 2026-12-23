@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Figure } from '../bust';
 import { Arrow, Ground, Move, PAL } from '../kit';
 
 export default {
@@ -11,14 +11,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={64} cy={105} rx={52} ry={4} />
       {/* The carer, standing straight */}
-      <path d="M22 68L20 102M30 68L32 102" stroke={PAL.navy} strokeWidth="8" />
-      <ellipse cx="19" cy="103" rx="5.6" ry="3" fill={PAL.slateDark} />
-      <ellipse cx="34" cy="103" rx="5.6" ry="3" fill={PAL.slateDark} />
-      <rect x="14" y="34" width="24" height="38" rx="8" fill={PAL.sky} />
-      <rect x="30" y="34" width="8" height="38" rx="4" fill={PAL.skyShade} />
-      <g transform="translate(26 36) scale(0.4) translate(-60 -96)">
-        <CastHead who="henk" expr="pleased" />
-      </g>
+      <Figure who="henk" x={24} y={104} s={0.98} step={0.2} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]} />
       {/* The bed's base and lift */}
       <rect x="48" y="94" width="62" height="6" rx="3" fill={PAL.steel} />
       <circle cx="54" cy="101" r="4.4" fill={PAL.slateDark} />

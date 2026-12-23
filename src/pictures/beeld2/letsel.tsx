@@ -1,5 +1,5 @@
 import type { JSX, ReactNode } from 'react';
-import { PAL, SKIN } from '../kit';
+import { PAL, SKIN, limb, Hand } from '../kit';
 import { Bust } from '../bust';
 
 /** Draws in the bust's own box (120 x 134, the neck base at (60, 96)). */
@@ -21,22 +21,17 @@ export default {
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(40)" />
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(-40)" />
         </g>
-        {/* Sling strap round the neck, down to both ends of the sling */}
-        <path d="M30 104L47 95M90 104L73 95" stroke={PAL.navy} strokeWidth="6" strokeLinecap="round" />
-        {/* The fingers out of the cast, on the right: four finger ends and the thumb on top */}
-        <path d="M94 97H104Q109 97 109 102Q109 107 104 107H94Z" fill={SKIN.bram[0]} />
-        <path d="M94 103H106Q109 104 107 107H94Z" fill={SKIN.bram[1]} />
-        <path d="M96 97Q95 91 99 91Q102 91 102 97Z" fill={SKIN.bram[0]} />
-        {/* The cast: the forearm across the chest, the elbow on the left */}
-        <rect x="18" y="98" width="80" height="22" rx="6" fill={PAL.paperShade} transform="translate(0 2)" />
-        <rect x="18" y="96" width="80" height="22" rx="6" fill={PAL.white} />
-        <path d="M80 96H92Q98 96 98 102V112Q98 118 92 118H80Z" fill={PAL.paper} />
-        <path d="M24 100Q40 98 56 99" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" opacity=".7" />
-        {/* The blue sling cradling it */}
-        {/* Navy, not the blue of his shirt, so the sling stands apart from his clothes (review, 16 December 2026) */}
-        <path d="M24 108H90L88 118Q60 134 28 118Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
-        <path d="M70 108H90L88 118Q80 124 70 127Z" fill={PAL.navyShade} />
-        <path d="M36 118Q58 126 80 118" fill="none" stroke={PAL.navyLight} strokeWidth="1.8" strokeLinecap="round" className="pic-fine" />
+        {/* The sling's straps, from the neck down to both ends of the cloth */}
+        <path d="M47 95L30 116M73 95L88 104" stroke={PAL.navy} strokeWidth="6" strokeLinecap="round" />
+        {/* His hand out of the cast */}
+        <Hand pose="side" x={90} y={106} rotate={76} scale={0.6} skin={SKIN.bram} mirror />
+        {/* The cast: the forearm across the chest, a little up to the hand, the elbow on the left */}
+        <path d={limb([32, 122], [90, 106], 20, 15)} fill={PAL.white} />
+        <path d={limb([34, 126.6], [90, 110.4], 10, 6)} fill={PAL.paperShade} />
+        {/* The cloth of the sling, folded up round the elbow and under the arm */}
+        <path d="M24 112Q50 112 84 101.6L82 116Q62 134 34 136Q22 134 20 122Q20 114 24 112Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.4" paintOrder="stroke" />
+        <path d="M84 101.6L82 116Q62 134 34 136Q62 124 72 105.4Z" fill={PAL.navyShade} />
+        <path d="M30 118Q34 126 44 129" fill="none" stroke={PAL.navyLight} strokeWidth="1.8" strokeLinecap="round" className="pic-fine" />
       </InBust>
     </g>
   ),

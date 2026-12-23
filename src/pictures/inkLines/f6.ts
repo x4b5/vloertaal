@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.aandelijn': '~ZL!-qyutttyr7s&q0nxktMqV8twt!w!rwowszq5vuux6{qvqsMrjkqylsYrOp~WfspqrovOtnwlzn*irflknimqpnsdspupsbwfwm2o4syuxwv0tvs5utstq5pumsn2mxr4ur&ywrrplknfriumkAukvowqsosbomqjs~Wqtntpvp',
-  'w.aanspreekbaar': '~ZSv9rvuvxs~Xvqunvktsxr0o9o1y1xvwxsvt&ptfsLqu1$qytvowpwsvttuuwrvoxl0numtaqqwovktlpQq~Wpnmpfshmkhnrkwjuqvpshropqqorqvovpsorqpqmhoikodtczl4osluqwwswvrrpup1quttuzuxwurwj0nyq9r6Vzkwpzspnsn2irdskd1pqposPqlr~Wpuntpvp ~X$>/svtuwt0q~XrquovmtXrY,prpqqjuWQrmpooplrFrgunxn',
+  'w.aanspreekbaar': '~ZRr:sxtuutuswq^pvptmtTsd0d2r8l/y1yuvwsvt#+rtlvlzoust~Xvqtpseqqrqpmq~WTupt2rutturupuosgtTunsKgonnckrmumuqtpsksnonyprpqpnjomnoisgspwn1osotptsuxtrsptryqttstxtvuxrwdun-ixmvlxnqnto1jsSvevlun0pwryus~Wetkxn ~X$>/svtuwt0q~XrquovmtXrY,prpqqjuWQrmpooplrFrgunxn',
   'w.alarm': '~Yf!&rxututwqtnxmthss%0uyu11xzx3v5w&r2xtwvtynylvKtbrrzoxnvjthpnnoisl~WkrnpoopktkwnwpuJuhydxhzj0m3mrShrlqooqnrptmuouq',
   'w.bhver': '~Yi~Xwyrztzwwww4t&vttuq/nunrm4i4s!8r4y10w0tzt;otTqOtarVpBtpqqouLugwkzjzmyp7rrVkhlclqoopYtnvptZvewixm1o',
   'w.bloeden': 'r~Xy$twuuwzr!l2r&s[uvtsuvstvr60+surzoxnvltjrloompksjwgvjrjLqlstwrvoxp0pwlvormpluosloqposnrnnpninlqorpwmuUspqqpsVqUsp ~Yz~Yuusx2w0syqwovjvmqmpoopjsjujyh ~Yz~ZQ9r#v2vutsvovcwZuZrBniopppotm0m9o',
@@ -19,6 +19,6 @@ export default {
   'w.trap': '~ZP8xsuwqwjyq.*qwttvpxotq6r~X5s:q,pscs~WEq~WqsXqMrppqWopqnsmspvq6rsMnsnppnsm{K,W ~ZC~XrR!F(Y6~Wq;r@0rrirmpopotmtp2q*rscnpqorptnuq>qscopqotlup?rrcopqmtnyq',
   'w.verband': '~X=~X$urwtvvsvt7tivmzqvsuvsur+s3uhuoypxuuyo%$nrgvgzk3m1r1u0zyzu1q3m1kzkvmthqhoHvr4q-s&qtbyhuap~WotmqqmtSbSfaqoqmumznyt21slwqnHqOulwouswsuuuysWun',
   'w.vluchtroute': '~ZI(<rvssvs~Xrq~X<s:pvntTpNsoqppnqqprcLqBsq7s#r6qtpsZrUppFtQqRsltpvp2q[s:q-srBspvqqYtQrpvp',
-  'w.wond': '+~X^@twttusx3r5s~X418xsv4p7q/svstuxttuuttvrsquotqtnuSstvrupvoseriphmJ0DxStqsrvpvlu~WpspqqprmsPqNsStp',
+  'w.wond': '+~X^@twttusy0r+u~Xt04vut/o*r3suttuvrustvwutwpuntqvntNtuxqupvosXpfoglbwFzNurxpvlu~WpspqqprmsPqNsStp',
   'w.ziekenhuis': '~Yg4*ryuvvtzt?!s%qwutvq~X:s<q&qvptmt~WirKq~Wps~WqpnppoqTsMq~WFsotpvp~XssrYsYujuowp',
 } as Record<string, string>;

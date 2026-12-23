@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { Arrow, Ground, PAL, SKIN } from '../kit';
 
 export default {
   // "de verdachte": the suspect — a plain person (no face: a small figure, as the walkers elsewhere) in a
@@ -8,24 +9,25 @@ export default {
   'w.verdachte': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={50} cy={105} rx={26} ry={4} />
-      {/* The legs */}
-      <path d="M44 78L42 101M56 78L58 101" stroke={PAL.navy} strokeWidth="10" />
-      <ellipse cx="40" cy="103" rx="7" ry="3.4" fill={PAL.slateDark} />
-      <ellipse cx="61" cy="103" rx="7" ry="3.4" fill={PAL.slateDark} />
       {/* The backpack behind him */}
-      <rect x="27" y="42" width="12" height="30" rx="5" fill={PAL.slateDark} />
-      {/* The hoodie, the front pocket */}
-      <Shade color={PAL.slateDark} opacity={0.8} at={[68, 62, 8, 30]}>
-        <rect x="34" y="38" width="32" height="44" rx="11" fill={PAL.slate} />
-      </Shade>
-      <path d="M40 66H60L58 76H42Z" fill={PAL.slateDark} opacity=".6" />
-      <path d="M44 42L46 52M56 42L54 52" stroke={PAL.mist} strokeWidth="1.6" />
-      {/* The hood with the face in its shadow */}
-      <path d="M36 30Q36 12 50 12Q64 12 64 30Q64 42 50 42Q36 42 36 30Z" fill={PAL.slate} />
-      <ellipse cx="51" cy="29" rx="9.5" ry="10.5" fill={SKIN.henk[0]} />
-      <ellipse cx="55" cy="31" rx="6" ry="8" fill={SKIN.henk[1]} opacity=".55" />
-      <path d="M41 24Q44 17 51 17Q58 17 61 24" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
-      <Shine d="M40 24Q41 18 45 16" width={2.4} opacity={0.35} />
+      <rect x="29" y="33" width="14" height="28" rx="5" fill={PAL.slateDark} />
+      {/* His body in proportion, the hands in the front pocket, the hood with a face without features */}
+      <Figure who="stranger" x={50} y={104} s={1} step={0.2} clothes={[PAL.slate, PAL.slateDark, PAL.slate, PAL.slateDark, PAL.navyLight, PAL.navy]}
+        near={[[15, -59.6], [7.4, -52.6]]} far={[[-15, -59.6], [-9, -53]]} headSize={0.36}
+        head={(
+          <>
+            <path d="M34 98Q30 82 32 62Q32 26 60 26Q88 26 88 62Q90 82 86 98Q60 108 34 98Z" fill={PAL.slate} />
+            <path d="M74 29.6Q88 38 88 62Q90 82 86 98Q80 100 75 101Q82 66 74 29.6Z" fill={PAL.slateDark} />
+            <path d="M42 62Q42 38 60 38Q78 38 78 62Q78 84 60 90Q42 84 42 62Z" fill={PAL.slateDark} />
+            <path d="M45 62Q45 45 60 45Q75 45 75 62Q75 80 60 86Q45 80 45 62Z" fill={SKIN.henk[0]} />
+            <path d="M45 62Q45 45 60 45Q75 45 75 62Q60 52 45 62Z" fill={SKIN.henk[1]} />
+          </>
+        )}
+      >
+        <path d="M-3 -74L-2.6 -66M3 -74L2.6 -66" stroke={PAL.mist} strokeWidth="1.5" />
+      </Figure>
+      {/* The front pocket over his hands */}
+      <path d="M43.4 47H56.6L59 58H41Z" fill={PAL.slateDark} />
       {/* The arrow at him */}
       <Arrow from={[108, 20]} to={[74, 44]} color={PAL.red} width={9} head={16} />
     </g>

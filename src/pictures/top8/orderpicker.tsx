@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
-import { Ground, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de orderpicker": the order picker (the worker who collects the orders; also the small truck you stand
@@ -28,19 +28,12 @@ export default {
       {/* The cage with Jada, lifted up */}
       <Move kind="from" dy={40} once>
         <g transform="translate(0 10)">
-        <path d="M44 40L50 58" stroke="#f0bb22" strokeWidth="6.5" />
-        <path d="M37 44L37 58M47 44L47 58" stroke={PAL.navy} strokeWidth="7" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[52, 30, 5, 16]}>
-          <rect x="31" y="16" width="20" height="30" rx="7" fill="#f0bb22" />
-        </Shade>
-        <g transform="translate(41 17) scale(0.34) translate(-60 -96)">
-          <CastHead who="jada" expr="pleased" gaze={[1, -0.4]} bold />
-        </g>
-        {/* Her arm out with the hand scanner */}
-        <path d="M48 24L64 26" stroke={SKIN.jada[0]} strokeWidth="5.5" />
-        <rect x="62" y="20" width="14" height="9" rx="2.6" fill={PAL.slate} />
-        <rect x="64" y="28" width="5" height="7" rx="1.6" fill={PAL.slateDark} />
-        <rect x="72" y="22" width="3" height="5" rx="1" fill={PAL.red} />
+        {/* Jada standing in the cage, her arm out with the hand scanner */}
+        <Figure who="jada" x={41} y={57} s={0.62} step={0.1} near={[[21, -64], [33, -66]]}>
+          <rect x="34" y="-73" width="17" height="10" rx="2.6" fill={PAL.slate} />
+          <rect x="36.6" y="-64" width="6" height="9" rx="1.6" fill={PAL.slateDark} />
+          <rect x="47" y="-71" width="3.6" height="6" rx="1" fill={PAL.red} />
+        </Figure>
         {/* The cage: floor and railing */}
         <rect x="26" y="56" width="34" height="6" rx="1.6" fill={PAL.yellowShade} />
         <path d="M28 56V40H58V56" fill="none" stroke={PAL.yellow} strokeWidth="3.2" />

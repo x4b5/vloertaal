@@ -19,18 +19,20 @@ export default {
   // On the intro card the coin goes from her hand into his (once: she pays him).
   'w.tussenpersoon': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The middleman: the hard hat held up, the other hand open for the money */}
-      <StrangerBust x={84} y={124} scale={0.58} />
-      <path d={limb([102, 104], [104, 54], 9, 7.4)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <HardHat x={100} y={46.5} s={0.34} />
-      <Hand pose="grip" x={104} y={54} scale={0.46} skin={SKIN.henk} />
-      <Hand pose="side" x={100} y={98} rotate={-90} scale={0.62} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={14} />
-      {/* Jada, who pays: her hand over his, palm down */}
-      <Bust who="jada" x={28} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 44, y: 80, rotate: 90, scale: 0.5, elbow: [50, 112] }]} />
+      {/* The middleman: his far arm, bent, holds up the hard hat, the other hand open for the money */}
+      <StrangerBust x={82} y={124} scale={0.58} />
+      <path d={limb([101, 108], [112, 84], 10, 8.6)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      <path d={limb([112, 84], [105, 58], 8.6, 7)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      <circle cx="112" cy="84" r="4.2" fill={PAL.slate} />
+      <HardHat x={101} y={46.5} s={0.34} />
+      <Hand pose="grip" x={105} y={56} rotate={-10} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={8} />
+      <Hand pose="side" x={84} y={113} rotate={-86} scale={0.5} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={30} />
       {/* The coin, going from her fingers into his hand */}
-      <Move kind="slow" dx={-4} dy={-12} once>
-        {coin(70, 90)}
+      <Move kind="slow" dx={-6} dy={-8} once>
+        {coin(66, 102)}
       </Move>
+      {/* Jada, who pays: her fingers just letting go of the coin */}
+      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 43, y: 92, rotate: 100, scale: 0.42, elbow: [47, 116] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

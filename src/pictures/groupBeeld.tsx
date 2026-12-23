@@ -322,7 +322,7 @@ export default {
   // "aanwezig": present — the trainee at the desk.
   'w.aanwezig': () => (
     <g>
-      <Bust who="amina" x={60} y={108} scale={0.6} />
+      <Bust who="amina" x={52} y={70} scale={0.56} expr="pleased" />
       <Desk />
       <Tick x={100} y={24} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>

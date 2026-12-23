@@ -21,8 +21,9 @@ export default {
         <path d="M59 80L59 96" stroke={PAL.mist} strokeWidth="1.6" />
         <path d="M33 85H54M32 90H52M65 85H84" stroke={PAL.line} strokeWidth="1.6" />
         {/* Her arm from the shoulder, the elbow on the desk, her hand writing with the pencil */}
-        <path d={limb([83, 78], [106, 90], 9, 9)} fill={PAL.skyShade} />
-        <WritingHand x={66} y={92} scale={0.52} rotate={-20} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={78} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+        <path d={limb([81, 78], [102.6, 88], 11, 10.4)} fill={PAL.skyShade} />
+        <circle cx="102.8" cy="87" r="5.9" fill={PAL.sky} />
+        <WritingHand x={63} y={92} scale={0.48} rotate={-18} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={29} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       </g>
     );
   },

@@ -11,9 +11,9 @@ export default {
       {/* The forearm (a sleeve at the left) and the hand */}
       <rect x="2" y="62" width="22" height="38" rx="4" fill={PAL.green} />
       <rect x="20" y="62" width="6" height="38" rx="2" fill={PAL.greenShade} />
-      <path d="M24 64Q54 66 84 72V92Q54 100 24 98Z" fill={SK} />
-      <path d="M24 90Q54 92 84 88V92Q54 100 24 98Z" fill={SKS} />
-      <Hand pose="side" x={82} y={82} rotate={90} scale={0.8} skin={SKIN.amina} />
+      <path d="M24 64Q52 66 78 74V89.6Q52 97 24 98Z" fill={SK} />
+      <path d="M24 90Q52 91 78 85.4V89.6Q52 97 24 98Z" fill={SKS} />
+      <Hand pose="side" x={76} y={81.6} rotate={90} scale={0.92} skin={SKIN.amina} />
       <Shine d="M30 68Q46 68 62 71" color={PAL.white} width={2.4} opacity={0.35} />
       {/* The patch of skin, ringed, with its fine lines */}
       <circle cx="50" cy="80" r="11" fill="none" stroke={PAL.sky} strokeWidth="2.6" />
