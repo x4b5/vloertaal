@@ -7,7 +7,7 @@ export default {
   'w.halvedagen': '~X,(urvutwsy(s~Xwrrjtnvovrvttus1)r0vvwv0r0q~X?s,r2nzkwhubr~WUqKtCqhpjjolrksLq~WGsewizmwq&pthto',
   'w.herstellen': '~Zp(us#+s5qtpskssxr6m]g~Xrovotr^owntfrnppomrOsIq~WnsMqhrqunsfsmppmsMqXsQqNsTtmvp4rvutw4n:k#p1p5t&u[2sotouq3qvstvs#seqUcsooqnvg6T',
   'w.hoofdpijn': '~Yh~X,yrytxuwxw0v3t2q3srtovqtstuutsvvtv(q$wrssvz19w4uvqvpsUzZqQtarVpHsbmknppsotowd0aujtqwrpZwMuosnvpsptqtrussutrqYskujwk1i1n',
-  'w.letsel': '~Yk~Xz7u0xvvuyv74wvvqwntjtfrr#k&k3t2wq6zurtt1u+kvtstqu9myvsvquownsquWyt/r1qtQqGtIp~WltpqqpvLsmwj0l5lur0owowqrqtZnmnqonqnupqolkokqltmrkkmqnrpunvpsjujulwl2k',
+  'w.letsel': '~Yk~Xz7u0xvvuyv74wvvqwntjtfrr#k&k3t2wq6zurtt1t1pursvvsswuuqvswovt+r1qtJqStDp~WltpqqpvLsmwj0l5lur0owowqrqtZlimfnoomphtmrkkmqnrpunvpsjujulwl2k',
   'w.lichtwerk': '~X^~YD0r0vyyy4t1r0p+n8suxxxvuvvqxr%5tgrnppsltnvpmipajrooqKqosp9g~Xyrtuq[rtb0psnqquruqvqyl1vtsuryotr#qzpyjyiugqbmhks+qtpsHp~WntWqqluOtltmuo2mslziulpgoOsjtkxhwlzn',
   'w.naarhuis': '~Y*7urut0:qxntWueqopqmxhgohrgsWzsxqvoum4xvyuwyx%s3v0rwpvosorpnnqqpskrnldq0t6qsntw3x/v#zvttszptUuoprnrjjNc(stvutvrvquosdlosnqoo0S0buWpoprpsownsnpoitVtirlvgun1oxornppnqojrksnumuoxovrtmxp:i1q6t4wxi ~Y?~X;urut-%%!uwrtpwnsgrs~Xrq&qumvIqCrnoporcq~Whhqoqpoqnvk~XzA',
   'w.nietlekker': '~YK~X/0s3vyxu0s0rwptv/ryo9l3owt1ssvr$y1v0swuwx4$0$otJqCtQp~WUsopvItkukwnyn4o#jrbkkmflnnirmtnqmrguhujyixnyp',

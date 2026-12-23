@@ -13,29 +13,6 @@ import { Pose } from './poses';
  * See docs/tekenstijl.md and ./kit.tsx.
  */
 
-/** A forearm coming up from below, its sleeve rolled up (wrist at x, y): for "de handen uit de mouwen". */
-function RolledArm({ x, y, rotate, skin, sleeve, mirror = false }: {
-  x: number; y: number; rotate: number; skin: [string, string]; sleeve: [string, string, string]; mirror?: boolean;
-}) {
-  const [cloth, roll, rollShade] = sleeve;
-  return (
-    <g>
-      <g transform={`translate(${x} ${y}) rotate(${rotate})`}>
-        {/* The sleeve, down to the edge */}
-        <rect x="-15" y="34" width="30" height="60" rx="3" fill={cloth} />
-        {/* Bare forearm: a limb that tapers to the wrist (hands of 5 December 2026: no thick bar) */}
-        <Shade color={skin[1]} opacity={0.9} at={[13, 18, 5, 30]}>
-          <path d={limb([0, -1], [0, 36], 13.6, 20)} fill={skin[0]} />
-        </Shade>
-        {/* The rolled-up cuff: a fat band with a fold */}
-        <rect x="-16.5" y="28" width="33" height="14" rx="3" fill={roll} />
-        <path d="M-12 35.5H12" stroke={rollShade} strokeWidth="2" strokeLinecap="round" />
-      </g>
-      <Hand pose="open" x={x} y={y} rotate={rotate} scale={0.9} skin={skin} mirror={mirror} />
-    </g>
-  );
-}
-
 /** A thermometer standing upright, bulb at the bottom (x = middle, y = bottom of the bulb). */
 function Thermometer({ x, y, h = 66 }: { x: number; y: number; h?: number }) {
   return (
@@ -116,14 +93,20 @@ export default {
   // forearm (an arrow along it shows the sleeve going up); beside him the stack of work waiting.
   'w.mouwen': () => (
     <g>
-      <Ground cx={92} cy={105} rx={20} ry={3.6} />
-      <Box x={76} y={80} w={26} h={24} depth={8} />
-      <Box x={78} y={58} w={24} h={22} depth={8} />
-      <Bust who="bram" x={40} y={126} scale={0.66} expr="pleased" />
-      <g transform="translate(70 62) scale(0.6) translate(-70 -62)">
-        <RolledArm x={70} y={62} rotate={14} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueLight, PAL.blue]} mirror />
-      </g>
-      <Arrow from={[58, 58]} to={[62, 36]} color={PAL.sky} width={5} head={9} />
+      {/* He rolls up his sleeve: to work */}
+      <Bust who="bram" x={50} y={124} scale={0.9} expr="pleased" reach={[
+        { side: 'r', x: 98, y: 60, rotate: 6, scale: 0.76, elbow: [95, 100], ownHand: (
+          <>
+            <path d={limb([97.4, 66], [95.6, 88], 18.4, 18.4)} fill={SKIN.bram[0]} />
+            <path d={limb([98, 56], [98.6, 69], 10, 15)} fill={SKIN.bram[0]} />
+            <path d={limb([104.4, 70], [102.4, 86], 3.4, 4.6)} fill={SKIN.bram[1]} opacity=".7" />
+            <path d="M88.6 86.4Q96 90 104 87" fill="none" stroke={PAL.blueShade} strokeWidth="10" strokeLinecap="round" />
+            <path d="M88.6 84.8Q96 88.4 104 85.4" fill="none" stroke={PAL.blueLight} strokeWidth="6.4" strokeLinecap="round" />
+            <Hand pose="fist" x={98} y={60} rotate={6} scale={0.76} skin={SKIN.bram} />
+          </>
+        ) },
+        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [36, 116] },
+      ]} />
     </g>
   ),
 
@@ -218,7 +201,6 @@ export default {
       <path d="M92 28Q96 34 96 36A4 4 0 0 1 88 36Q88 34 92 28Z" fill={PAL.ice} />
       <path d="M100 42Q103 46.6 103 48A3 3 0 0 1 97 48Q97 46.6 100 42Z" fill={PAL.ice} />
       <path d="M66 14Q69 18.6 69 20A3 3 0 0 1 63 20Q63 18.6 66 14Z" fill={PAL.ice} />
-      <Motion x={22} y={92} dir={180} spread={30} n={2} len={8} gap={4} color={PAL.line} width={3} />
     </g>
   ),
 

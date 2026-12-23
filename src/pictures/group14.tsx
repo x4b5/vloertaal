@@ -411,24 +411,20 @@ export default {
   // "het gat": the hole — a deep hole dug in the ground on the building site, red-and-white
   // tape behind it
   'w.gat': () => (
-    <g>
-      {/* Posts and tape behind */}
-      <rect x="16" y="22" width="6" height="56" rx="3" fill={PAL.slate} />
-      <rect x="98" y="22" width="6" height="56" rx="3" fill={PAL.slate} />
-      <path d="M19 32L101 32" stroke={PAL.red} strokeWidth="7" />
-      <path d="M19 32L101 32" stroke={PAL.white} strokeWidth="7" strokeDasharray="8 8" strokeDashoffset="4" />
-      {/* Ground */}
-      <path d="M6 76Q18 60 50 62Q84 58 106 66Q118 80 106 96Q72 108 30 104Q2 94 6 76Z" fill={PAL.card} />
-      <path d="M106 66Q118 80 106 96Q72 108 30 104Q14 100 8 90Q40 100 76 94Q104 88 106 66Z" fill={PAL.cardShade} />
-      {/* Heap of dug-out earth */}
-      <path d="M98 64L101 24" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
-      <path d="M95 24H107" stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
-      <path d="M93 54H107L105 68Q100 74 95 68Z" fill={PAL.steel} />
-      <path d="M80 72Q90 50 104 58Q114 64 112 76Z" fill={PAL.cardDark} />
-      {/* The hole: far wall, then the dark depth */}
-      <path d="M24 80Q26 68 54 67Q86 66 90 78Q92 92 60 94Q24 94 24 80Z" fill={PAL.cardDark} />
-      <path d="M28 84Q34 76 58 76Q84 76 86 84Q84 92 60 93Q30 93 28 84Z" fill={PAL.ink} />
-      <path d="M32 74Q44 68 58 68" fill="none" stroke={PAL.brown} strokeWidth="2.4" strokeLinecap="round" opacity=".7" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The heap of dug-out earth with the shovel in it */}
+      <path d="M99 52L104 13" stroke={PAL.wood} strokeWidth="4.6" />
+      <path d="M97.6 12H110.4" stroke={PAL.ink} strokeWidth="5" />
+      <path d="M78 58Q84 38 97 37Q112 40 115 58Z" fill={PAL.cardDark} />
+      <path d="M97 37Q112 40 115 58H102Q106 46 97 37Z" fill={PAL.brown} />
+      {/* The ground, cut through, with the deep hole in it */}
+      <path d="M4 56H116V108H4Z" fill={PAL.wood} />
+      <path d="M22 56H74Q74 78 70 96Q48 102 26 96Q22 78 22 56Z" fill={PAL.ink} />
+      <path d="M22 56H31Q30 78 34 97.6L26 96Q22 78 22 56Z" fill={PAL.brown} />
+      <path d="M4 56H22M74 56H116" stroke={PAL.green} strokeWidth="7" />
+      <path d="M9 72H14M82 70H88M98 80H105M84 92H90M10 94H16M104 98H109" stroke={PAL.woodShade} strokeWidth="3.4" />
+      {/* Into the hole */}
+      <Arrow from={[48, 14]} to={[48, 46]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 

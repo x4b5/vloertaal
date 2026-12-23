@@ -2,7 +2,7 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
-import { CareCross, Desk, Envelope, Forearm, Heart, Hurt } from './parts';
+import { CareCross, Desk, Envelope, Forearm, Hurt } from './parts';
 
 /** Red spots of a rash. */
 const Spots = ({ at }: { at: [number, number][] }) => <g fill={PAL.red} opacity=".85">{at.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="2.6" />)}</g>;
@@ -187,10 +187,9 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={50} y={108} s={1.06} step={0.1} expr="joy" near={[[8, -56], [21, -52]]}>
+      <Figure who="amina" x={56} y={108} s={1.06} step={0.1} expr="joy" near={[[8, -56], [21, -52]]}>
         <path d="M5 -68C18 -69 25 -61 24 -53C23 -44 14 -41 5 -43Z" fill={PAL.green} /><path d="M10 -44C17 -44 23 -47 24 -53C22 -49 14 -47 6 -48Z" fill={PAL.greenShade} />
       </Figure>
-      <Heart x={92} y={38} w={20} />
     </g>
   ),
 

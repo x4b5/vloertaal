@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Arrow, Bubble, Dots, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Tick, twinkle } from './kit';
-import { Bust } from './bust';
+import { Figure, Bust } from './bust';
 
 /**
  * Word pictures, group 23 (keyed by id): "Slimme apps en AI" (u.ai). The words of one lesson are
@@ -366,8 +366,8 @@ export default {
   // "de mens": one person, warm and friendly (next to the robot of de AI)
   'w.mens': () => (
     <g>
-      <Bust who="bram" x={60} y={114} scale={0.78} expr="pleased" />
-      <path d="M96 28C96 22 103 20 106 25C109 20 116 22 116 28C116 35 106 40 106 40C106 40 96 35 96 28Z" fill={PAL.red} transform="translate(-4 2)" />
+      <Ground cx={60} cy={108} rx={26} ry={3.6} />
+      <Figure who="amina" x={60} y={109} s={1.07} step={0.12} expr="joy" near={[[14, -65], [12.6, -52]]} far={[[-15, -65], [-13, -52]]} />
     </g>
   ),
 

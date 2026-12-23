@@ -15,23 +15,25 @@ export default {
   'w.trappen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={48} cy={104} rx={34} ry={4} />
-      <g transform="translate(52 104) scale(0.86)">
-        {/* The far legs, a step darker: a foreleg and the standing hind leg */}
-        <path d={limb([-14, -34], [-12, -3], 9, 6.4)} fill={HORSE.shade} />
-        {hoof(-12, 0)}
-        <path d={limb([12, -40], [20, -18], 15, 7.6)} fill={HORSE.shade} />
-        <path d={limb([20, -18], [16, -3], 7, 6.2)} fill={HORSE.shade} />
-        {hoof(16, 0)}
+      <g transform="translate(50 105) scale(0.9)">
+        {/* It stands on its forelegs; the far one a step darker */}
+        <path d={limb([-12, -36], [-7, -3], 9, 6.4)} fill={HORSE.shade} />
+        {hoof(-7, 0)}
+        {/* The rump goes up and both hind legs kick out backwards */}
+        <g transform="rotate(-20 -21 -38)">
+        <path d={limb([16, -40], [34, -26], 17, 8.4)} fill={HORSE.shade} />
+        <path d={limb([34, -26], [56, -29], 7.8, 6)} fill={HORSE.shade} />
+        {hoof(60, -29.6, -98)}
         {/* The tail, flung up behind */}
-        <path d="M26 -52Q38 -58 42 -48Q43 -38 38 -30Q36 -40 28 -42Z" fill={HORSE.mane} stroke={HORSE.rim} strokeWidth="2.4" paintOrder="stroke" />
-        {/* The kicking hind leg: the thigh, the cannon back and up, the hoof's sole out */}
-        <path d={limb([16, -44], [34, -34], 17, 9)} fill={HORSE.coat} />
-        <path d={limb([34, -34], [48, -50], 8.4, 6.4)} fill={HORSE.coat} />
-        {hoof(51.4, -53.4, -138)}
+        <path d="M22 -54Q30 -72 46 -70Q56 -68 58 -60Q48 -63 42 -58Q36 -53 28 -47Z" fill={HORSE.mane} stroke={HORSE.rim} strokeWidth="2.4" paintOrder="stroke" />
+        <path d={limb([17, -44], [37, -38], 20, 9.6)} fill={HORSE.coat} />
+        <path d={limb([37, -38], [59, -44], 9, 6.6)} fill={HORSE.coat} />
+        {hoof(63, -45, -106)}
         {/* The body: the barrel, the round rump, the chest */}
         <Shade color={HORSE.shade} opacity={0.8} at={[2, -24, 34, 8]}>
           <path d="M-20 -56H12Q28 -56 29 -44Q29 -32 18 -31H-16Q-27 -32 -27 -43Q-27 -56 -20 -56Z" fill={HORSE.coat} />
         </Shade>
+        </g>
         {/* The near foreleg */}
         <path d={limb([-21, -36], [-21, -3], 10, 6.8)} fill={HORSE.coat} />
         {hoof(-21, 0)}
@@ -43,7 +45,7 @@ export default {
         <circle cx="-39.4" cy="-52" r="1.8" fill={PAL.ink} />
         <path d="M-49 -37L-46.6 -37.4" stroke={PAL.ink} strokeWidth="1.6" />
         {/* The kick: lines bursting from the hoof */}
-        <Motion x={54} y={-58} dir={-40} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.4} />
+        <Motion x={62} y={-60} dir={-20} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.4} />
       </g>
     </g>
   ),

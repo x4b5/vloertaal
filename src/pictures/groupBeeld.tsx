@@ -206,25 +206,31 @@ export default {
 
   // "uitbetalen": to pay out — coins falling into an open hand.
   'w.uitbetalen': () => (
-    <g>
-      <Hand pose="open" x={60} y={112} rotate={0} scale={0.8} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={18} />
-      <Coin cx={44} cy={22} r={11} />
-      <Coin cx={72} cy={40} r={11} />
-      <Coin cx={54} cy={58} r={11} />
-      <path d="M30 8V14M86 24V30M40 44V50" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The money goes from one hand into the other */}
+      <Hand pose="side" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
+      <Coin cx={58} cy={74} r={11} />
+      <Coin cx={58} cy={64} r={11} />
+      <g transform="rotate(-12 70 36)">
+        <rect x="42" y="26" width="48" height="25" rx="2" fill={PAL.okShade} transform="translate(-3 5)" />
+        <rect x="42" y="26" width="48" height="25" rx="2" fill={'#8fc48a'} />
+        <circle cx="66" cy="38.5" r="7.4" fill={PAL.green} />
+      </g>
+      <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
     </g>
   ),
 
   // "de toeslag": the extra pay — a coin, the moon of night work, and a green plus: more money for it.
   'w.toeslag': () => (
-    <g>
-      <path d="M36 14A22 22 0 1 0 58 44A17 17 0 1 1 36 14Z" fill={PAL.navy} />
-      <path d="M36 14A22 22 0 1 0 58 44A17 17 0 1 1 36 14Z" fill={PAL.yellowLight} transform="translate(-2 -2)" />
-      <Sparkle x={62} y={16} r={5} color={PAL.yellow} />
-      <Coin cx={64} cy={74} r={30} />
-      <circle cx="98" cy="40" r="15" fill={PAL.okShade} />
-      <circle cx="98" cy="38" r="15" fill={PAL.ok} />
-      <path d="M98 30V46M90 38H106" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {/* The wage, plus the extra for the night */}
+      <Coin cx={34} cy={82} r={23} />
+      <Coin cx={34} cy={66} r={23} />
+      <Coin cx={34} cy={50} r={23} />
+      <path d="M69 53V75M58 64H80" stroke={PAL.ok} strokeWidth="8" />
+      <Coin cx={99} cy={76} r={15} />
+      <path d="M101 18A15 15 0 1 0 112 41A12.6 12.6 0 0 1 101 18Z" fill={PAL.yellowLight} />
+      <Sparkle x={82} y={18} r={5} color={PAL.yellow} />
     </g>
   ),
 
@@ -333,11 +339,13 @@ export default {
   // "afwezig": absent — the same desk, and only a dashed outline where the trainee would sit.
   'w.afwezig': () => (
     <g>
-      <g transform="translate(18 36) scale(0.6)">
-        <circle cx="60" cy="52" r="24" fill="none" stroke={PAL.line} strokeWidth="4" strokeDasharray="7 6" />
-        <path d="M14 116Q16 86 44 80H76Q104 86 106 116" fill="none" stroke={PAL.line} strokeWidth="4" strokeDasharray="7 6" />
+      {/* As "aanwezig", but nobody behind the desk: only the outline of who should be there */}
+      <g transform="translate(-8 -3) scale(1.15)">
+        <path d="M22 72Q22 56 40 53L45 50V46Q38 40 38 29A14.5 15.5 0 0 1 67 29Q67 40 60 46V50L65 53Q83 56 83 72Z" fill={PAL.mist} opacity=".55" />
+        <path d="M22 72Q22 56 40 53L45 50V46Q38 40 38 29A14.5 15.5 0 0 1 67 29Q67 40 60 46V50L65 53Q79 55 81.6 62" fill="none" stroke={PAL.steel} strokeWidth="2.8" strokeDasharray="5.4 4.6" strokeLinecap="round" />
+        <Desk />
       </g>
-      <Desk />
+      <Cross x={102} y={26} r={14} />
     </g>
   ),
 
@@ -351,19 +359,20 @@ export default {
   // "op": used up — the buffet tray of "het roerei", empty: only a few crumbs and the spoon.
   'w.op': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M8 84L18 32H102L112 84Z" fill={PAL.steel} />
-      <path d="M8 84H112V92Q112 94 110 94H10Q8 94 8 92Z" fill={PAL.steelDark} />
-      <path d="M8 84H112" stroke={PAL.mist} strokeWidth="1.6" />
-      <path d="M14 80L22 36H98L106 80Z" fill={PAL.mist} />
-      <path d="M22 36H98L99 41H21Z" fill={PAL.steel} opacity=".7" />
-      <circle cx="40" cy="70" r="2.4" fill={PAL.yellow} />
-      <circle cx="50" cy="74" r="1.8" fill={PAL.yellow} />
-      <circle cx="36" cy="58" r="1.6" fill={PAL.yellow} />
-      <path d="M58 66L104 18" stroke={PAL.slate} strokeWidth="6.4" />
-      <path d="M58 66L104 18" stroke={PAL.steel} strokeWidth="4.4" />
-      <Shade color={PAL.steelDark} opacity={0.9} at={[64, 76, 8, 12]}>
-        <ellipse cx="54" cy="72" rx="12" ry="8" fill={PAL.white} transform="rotate(-40 54 72)" />
+      {/* The holder on the wall, and on it the bare cardboard roll: only a last torn scrap left */}
+      <g transform="translate(0 6)">
+      <rect x="10" y="22" width="16" height="42" rx="4" fill={PAL.steelDark} />
+      <path d="M22 43H108" stroke={PAL.steel} strokeWidth="8" />
+      <path d="M44 58H78V72L73 68L67 76L60 69L53 75L44 68Z" fill={PAL.white} />
+      <Shade color={PAL.cardDark} opacity={0.6} at={[64, 66, 40, 9]}>
+        <path d="M38 24H90A7 19 0 0 1 90 62H38A7 19 0 0 1 38 24Z" fill={PAL.card} />
       </Shade>
+      <ellipse cx="90" cy="43" rx="7.4" ry="19" fill={PAL.cardLight} />
+      <ellipse cx="90.6" cy="43" rx="5" ry="15" fill={PAL.ink} />
+      <path d="M90 43H108" stroke={PAL.steel} strokeWidth="8" />
+      <path d="M52 24.6Q47 43 52 61.4M70 24.6Q65 43 70 61.4" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
+      </g>
+      <Cross x={92} y={86} r={17} />
     </g>
   ),
 

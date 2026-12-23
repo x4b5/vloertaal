@@ -4,17 +4,11 @@ import { Kop } from '../leven/kop';
 import { Bust } from '../bust';
 import { SKIN, PAL } from '../kit';
 
-/** A heart, centred near (x, y), `s` times 1. */
-const heart = (x: number, y: number, s: number) =>
-  `M${x} ${y - 4 * s}C${x} ${y - 12 * s} ${x - 14 * s} ${y - 12 * s} ${x - 14 * s} ${y - 2 * s}C${x - 14 * s} ${y + 6 * s} ${x} ${y + 12 * s} ${x} ${y + 14 * s}C${x} ${y + 12 * s} ${x + 14 * s} ${y + 6 * s} ${x + 14 * s} ${y - 2 * s}C${x + 14 * s} ${y - 12 * s} ${x} ${y - 12 * s} ${x} ${y - 4 * s}Z`;
-
 export default {
   // "de mantelzorger": the family carer — Amina, in her own clothes (no uniform), stands close beside her
-  // old father Henk in his purple cardigan, her hand on his shoulder; a red heart above them.
+  // old father Henk in his purple cardigan, her hand on his shoulder. No heart (the owner, 23 December 2026).
   'w.mantelzorger': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={heart(60, 22, 0.95)} fill={PAL.redShade} transform="translate(1.5 2)" />
-      <path d={heart(60, 22, 0.95)} fill={PAL.red} />
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(59.5 127) scale(1.06) translate(-61 -127)">
       {/* Amina, his daughter, her arm round him: behind his back, her fingers over his far shoulder */}
       <Bust who="amina" x={31} y={127} scale={0.73} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 92, y: 112, elbow: [74, 113], scale: 0.4 }]} />
       {/* Henk, her old father, in his cardigan */}

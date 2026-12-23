@@ -1,3 +1,4 @@
+import { Splash } from './verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
@@ -24,38 +25,6 @@ import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } f
 
 /** The rag: a red shop rag, crumpled (its fold in the red shade, a turned-over corner lighter). */
 const RAG = { base: PAL.blue, shade: PAL.blueShade, light: PAL.blueLight } as const;
-
-/**
- * A splat of paint with loose drops round it: the shape of the colour words in ./group45.tsx
- * ("rood", "blauw", "geel", "groen"), copied one to one so the colours form one family. Keep the
- * two in step.
- */
-function Splash({ color, shade, shine = PAL.white }: { color: string; shade: string; shine?: string }) {
-  const blobs = (
-    <g>
-      <circle cx="60" cy="60" r="34" />
-      <circle cx="32" cy="41" r="12" />
-      <circle cx="54" cy="27" r="13" />
-      <circle cx="83" cy="35" r="14" />
-      <circle cx="95" cy="61" r="11" />
-      <circle cx="81" cy="85" r="14" />
-      <circle cx="54" cy="94" r="12" />
-      <circle cx="31" cy="79" r="13" />
-      <circle cx="22" cy="59" r="8" />
-      <circle cx="101" cy="22" r="5" />
-      <circle cx="18" cy="24" r="4" />
-      <circle cx="102" cy="98" r="5.5" />
-      <circle cx="20" cy="102" r="4" />
-    </g>
-  );
-  return (
-    <g>
-      <g fill={shade} transform="translate(1.5 3)">{blobs}</g>
-      <g fill={color} transform="translate(-1.5 -2)">{blobs}</g>
-      <Shine d="M36 54Q38 40 52 35" color={shine} width={5} opacity={0.6} />
-    </g>
-  );
-}
 
 /** A lightning bolt, `s` tall, centred on (x, y). */
 function Bolt({ x, y, s, color = PAL.yellow, shade = PAL.yellowShade }: { x: number; y: number; s: number; color?: string; shade?: string }) {

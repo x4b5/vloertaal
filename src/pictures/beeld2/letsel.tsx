@@ -17,14 +17,14 @@ export default {
       <Bust who="bram" x={60} y={126} scale={0.88} emotion="pain" bold />
       <InBust x={60} y={126} scale={0.88}>
         {/* Crossed plaster on his cheek */}
-        <g transform="translate(50 70) scale(.8)">
-          <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(40)" />
-          <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(-40)" />
+        <g transform="translate(53 71) scale(.66)">
+          <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill={PAL.white} stroke={PAL.line} strokeWidth="1.2" transform="rotate(40)" />
+          <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill={PAL.white} stroke={PAL.line} strokeWidth="1.2" transform="rotate(-40)" />
         </g>
         {/* The sling's straps, from the neck down to both ends of the cloth */}
         <path d="M47 95L30 116M73 95L88 104" stroke={PAL.navy} strokeWidth="6" strokeLinecap="round" />
         {/* His hand out of the cast */}
-        <Hand pose="side" x={90} y={106} rotate={76} scale={0.6} skin={SKIN.bram} mirror />
+        <Hand pose="fist" x={88} y={106.6} rotate={74} scale={0.56} skin={SKIN.bram} mirror />
         {/* The cast: the forearm across the chest, a little up to the hand, the elbow on the left */}
         <path d={limb([32, 122], [90, 106], 20, 15)} fill={PAL.white} />
         <path d={limb([34, 126.6], [90, 110.4], 10, 6)} fill={PAL.paperShade} />
