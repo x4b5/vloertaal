@@ -100,7 +100,7 @@ ${head.links ? `${head.links}\n` : ''}<meta property="og:type" content="website"
 <meta property="og:title" content="${esc(head.title)}" />
 <meta property="og:description" content="${esc(head.description)}" />
 <meta property="og:url" content="${url}" />
-<meta property="og:image" content="${SITE}/og-image.png" />
+<meta property="og:image" content="${SITE}/og-image.png?v=2" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="${esc(head.ogAlt ?? 'Vloertaal: Bram met gele helm, Nederlands voor op de werkvloer')}" />
