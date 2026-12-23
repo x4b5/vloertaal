@@ -10,7 +10,7 @@ Vijf lijsten, in gewone taal:
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 19 momenten
 4. [Alle schermen](#4-alle-schermen): 37 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 54 plekken
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 55 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -215,7 +215,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 53 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 54 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -223,7 +223,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | --- | --- | --- | --- |
 | Alles van de leerling in één bestand: hulptaal, sector, land, lessen die af zijn, woorden om te herhalen, dagen op rij, certificaten, de toets, en de meeste instellingen (kleur, lettergrootte, stem, tempo, rustig scherm). | blijft staan | `vloertaal:v1` | `src/lib/progress.ts` |
 
-### Keuzes van de leerling (15)
+### Keuzes van de leerling (16)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
@@ -237,6 +237,7 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | Alle onderwerpen: op thema of op volgorde. | blijft staan | `vloertaal:topicsOrder` | `src/lib/topicsOrder.ts` |
 | De pagina Over in eenvoudig Nederlands lezen. | blijft staan | `vloertaal:aboutNl` | `src/lib/aboutDutch.ts` |
 | In de les ook de Nederlandse tekst tonen, voor de begeleider die meeleest. | blijft staan | `vloertaal:coach-nl` | `src/lib/coachDutch.ts` |
+| De luisterknoppen voor de hulptaal verbergen (de knop bovenaan de les en de tips). | blijft staan | `vloertaal:say-off` | `src/components/HelpSay.tsx` |
 | Oefen samen: de vertaling onder elke zin aan of uit. | blijft staan | `vloertaal:samen-help` | `src/components/Samen.tsx` |
 | Het tijdstip van de herinnering in de agenda. | blijft staan | `vloertaal:reminder-time` | `src/lib/reminder.ts` |
 | "Lessen op deze telefoon" aan of uit. | blijft staan | `vloertaal:offline-auto` | `src/lib/offline.ts` |

@@ -72,7 +72,7 @@ import { Crew } from './Crew';
 import { MissingLanguage } from './MissingLanguage';
 import { ScrollBox } from './ScrollBox';
 import { pushSubStep } from '../lib/onbHistory';
-import { HelpSay, useVoiceTip } from './HelpSay';
+import { HelpSay, SayToggle, useVoiceTip } from './HelpSay';
 import { emojiIconId } from '../content/tipIcons';
 import { PRIVACY_PATH } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
@@ -1342,6 +1342,7 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
       <div className="screen-head">
         <ChromeBack lang={lang} onBack={onBack} />
         <h1><Bi text={ui('cultureTips', lang)} /></h1>
+        <SayToggle lang={lang} />
       </div>
       <p className="muted"><Bi text={ui('cultureTipsHint', lang)} /><HelpSay text={ui('cultureTipsHint', lang).help} en={ui('cultureTipsHint', lang).en} lang={lang} /></p>
       <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}><p className="tips-note"><Bi text={ui('tipsNote', lang)} /><HelpSay text={ui('tipsNote', lang).help} en={ui('tipsNote', lang).en} lang={lang} /></p></InfoMore>

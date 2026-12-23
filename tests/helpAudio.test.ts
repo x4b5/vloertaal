@@ -55,6 +55,7 @@ class FakeAudio {
 let helpAudio: typeof import('../src/lib/helpAudio');
 let audio: typeof import('../src/lib/audio');
 let HelpSay: typeof import('../src/components/HelpSay').HelpSay;
+let say: typeof import('../src/components/HelpSay');
 const ar = () => getHelpLanguage('ar')!;
 const ti = () => getHelpLanguage('ti')!;
 
@@ -64,7 +65,8 @@ beforeAll(async () => {
   vi.stubGlobal('Audio', FakeAudio);
   helpAudio = await import('../src/lib/helpAudio');
   audio = await import('../src/lib/audio');
-  ({ HelpSay } = await import('../src/components/HelpSay'));
+  say = await import('../src/components/HelpSay');
+  ({ HelpSay } = say);
 });
 afterAll(() => vi.unstubAllGlobals());
 beforeEach(() => {
@@ -76,6 +78,39 @@ beforeEach(() => {
 });
 
 const render = (text: string | undefined, lang: HelpLanguage) => renderToStaticMarkup(createElement(HelpSay, { text, lang }));
+
+describe('the button at the top that shows or hides the listen buttons (SayToggle)', () => {
+  const toggle = (lang?: HelpLanguage) => renderToStaticMarkup(createElement(say.SayToggle, { lang }));
+
+  it('is there only when the language can be heard on this phone, also in English only', () => {
+    expect(toggle(ar())).toBe('');
+    synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }, { lang: 'en-US', name: 'Samantha', voiceURI: 'en' }];
+    expect(toggle(ar())).toContain('aria-pressed="true"');
+    expect(toggle()).toContain('aria-pressed="true"');
+    expect(toggle(ti())).toBe('');
+  });
+
+  it('is not on the work-rules track (all Dutch)', () => {
+    synth.voices = [{ lang: 'nl-NL', name: 'Xander', voiceURI: 'nl' }];
+    expect(toggle({ ...ar(), code: 'nl' as LangCode })).toBe('');
+  });
+
+  it('keeps the choice on this phone and marks the page, and turns back', () => {
+    synth.voices = [{ lang: 'ar-SA', name: 'Maged', voiceURI: 'ar' }];
+    const kept = new Map<string, string>();
+    const classes = new Set<string>();
+    vi.stubGlobal('localStorage', { setItem: (k: string, v: string) => kept.set(k, v), getItem: (k: string) => kept.get(k) ?? null });
+    vi.stubGlobal('document', { documentElement: { classList: { toggle: (c: string, on: boolean) => (on ? classes.add(c) : classes.delete(c)) } } });
+    say.setSayHidden(true);
+    expect(toggle(ar())).toContain('aria-pressed="false"');
+    expect(kept.get('vloertaal:say-off')).toBe('1');
+    expect(classes.has('no-help-say')).toBe(true);
+    say.setSayHidden(false);
+    expect(toggle(ar())).toContain('aria-pressed="true"');
+    expect(kept.get('vloertaal:say-off')).toBe('');
+    expect(classes.has('no-help-say')).toBe(false);
+  });
+});
 
 describe('the fallback order: recording, then the phone\'s voice, then nothing', () => {
   it('helpSource picks the recording first, the voice second, else null', () => {

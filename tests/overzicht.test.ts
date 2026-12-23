@@ -92,6 +92,7 @@ describe('what the phone remembers', () => {
         "KEYS.resume": "vloertaal:resume",
         "KEYS.rules": "vloertaal:rules",
         "KEYS.samenHelp": "vloertaal:samen-help",
+        "KEYS.sayOff": "vloertaal:say-off",
         "KEYS.showEnglish": "vloertaal:show-english",
         "KEYS.shownHow": "vloertaal:shown-how",
         "KEYS.speaking": "vloertaal:speaking",

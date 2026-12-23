@@ -41,6 +41,7 @@ import { onboardingStep, previousStep, shouldAskCountry, stepIndex, type OnbStep
 import { CountryScreen, HomeCountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
 import { ReadEasyScreen } from './components/ReadEasy';
+import { setSayHidden } from './components/HelpSay';
 import { readAloudOn, setReadAloudNow } from './lib/readAloud';
 import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
@@ -1442,7 +1443,7 @@ export default function App() {
             onTheme={(theme) => setProgress((p) => ({ ...p, theme }))}
             onSfeer={(sfeer) => setProgress((p) => withSfeer(p, sfeer))}
             onTextSize={(textSize) => setProgress((p) => ({ ...p, textSize }))}
-            onReadAloud={(on) => setProgress((p) => ({ ...p, readAloud: on ? true : undefined }))}
+            onReadAloud={(on) => { if (on) setSayHidden(false); setProgress((p) => ({ ...p, readAloud: on ? true : undefined })); }}
             onVoice={(voice) => setProgress((p) => ({ ...p, voice }))}
             onQuiet={setQuiet}
             onTempo={(tempo) => setProgress((p) => ({ ...p, tempo }))}
