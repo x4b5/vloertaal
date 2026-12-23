@@ -12,7 +12,8 @@ const has = (text: string, term: string) =>
 const shown = (id: string) => {
   const t = cultureTips.find((x) => x.id === id)!;
   const parts = sentences(t.body);
-  return (t.lead ?? [0, 1, 2]).map((i) => parts[i] ?? '').join(' ');
+  // A brief tip has its other sentences on the page too, under "Meer uitleg".
+  return (t.brief ? parts.map((_, i) => i) : t.lead ?? [0, 1, 2]).map((i) => parts[i] ?? '').join(' ');
 };
 
 describe('the Dutch key terms of a tip, in bold (8 November 2026)', () => {

@@ -328,7 +328,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
   // The guess page needs only its few strings (src/i18n/meta.ts): no pack to wait for.
   const gMeta = langMeta(guess);
   const g = gMeta ? getHelpLanguage(gMeta.code) ?? metaLanguage(gMeta) : undefined;
-  if (missing) return <MissingLanguage onBack={closeMissing} />;
+  if (missing) return <MissingLanguage onBack={closeMissing} onEnglish={() => onDone(null)} />;
   if (level) {
     return (
       <DutchLevel

@@ -27,7 +27,7 @@ describe('a missing language', () => {
   });
 
   it('its page: a labelled field, Send off until something is typed, the address as text', () => {
-    const m = html(createElement(MissingLanguage, { onBack: () => {} }));
+    const m = html(createElement(MissingLanguage, { onBack: () => {}, onEnglish: () => {} }));
     expect(m).toContain('<label class="missing-label" for="missing-name">');
     expect(m).toMatch(/<button[^>]*disabled=""[^>]*>.*Send<\/button>/);
     expect(m).toContain('hoi@vloertaal.nl');

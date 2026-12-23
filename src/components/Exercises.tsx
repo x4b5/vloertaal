@@ -926,7 +926,45 @@ export function frontGiven(nl: string, front: { phrase: string } | undefined): n
   return fits ? phrase.length : 0;
 }
 
-export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
+/** A sentence to build. With `preview` it is seen and heard first; a tap goes on to the tiles. */
+export function BuildExercise(props: Props<'build'>) {
+  const [seen, setSeen] = useState(!props.ex.preview);
+  return seen || props.verdict || props.locked
+    ? <BuildSteps {...props} />
+    : <BuildPreview ex={props.ex} lang={props.lang} onReady={() => setSeen(true)} />;
+}
+
+/**
+ * The sentence before it is built (the first one of the course): the Dutch, its meaning and its
+ * voice, played once by itself. Then "Make this sentence" shows the tiles.
+ */
+function BuildPreview({ ex, lang, onReady }: Pick<Props<'build'>, 'ex' | 'lang'> & { onReady: () => void }) {
+  const { sentence } = ex;
+  const who = sentenceCast(sentence);
+  const pic = useMemo(() => sentencePicture(sentence), [sentence]);
+  useEffect(() => { autoSpeak(sentence.nl, false, 'nl', voiceFor(who)); }, [sentence, who]);
+  return (
+    <div className="exercise build-preview">
+      <Prompt text={ui('tagListen', lang)} />
+      <div className="speaker speaker-build">
+        <Speaker who={who} lines={[sentence.nl]} />
+        <div className="speaker-bubble build-bubble">
+          {pic && <WordPicture className="build-pic" id={pic.id} emoji={pic.emoji} size={56} />}
+          <span className="tip-phrase">
+            <NlPair content nlFirst nl={<SpokenWords text={sentence.nl} />} nlClass="tip-phrase-nl" text={gloss(sentence.id, sentence.en, lang)} />
+          </span>
+          <SpeakButton glyph text={sentence.nl} help={lang} voice={voiceFor(who)} />
+        </div>
+      </div>
+      <button type="button" className="btn situation-show" onClick={onReady}>
+        <Bi text={ui('buildSentence', lang)} />
+        <ChevronDownIcon size={24} />
+      </button>
+    </div>
+  );
+}
+
+function BuildSteps({ ex, lang, locked, onAnswer, verdict, run, misses }: Props<'build'>) {
   // One voice per exercise: the speaker says the words and, when it is done, the whole sentence.
   const who = sentenceCast(ex.sentence);
   const pic = useMemo(() => sentencePicture(ex.sentence), [ex.sentence]);
@@ -1738,6 +1776,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
   // A tip about rights: "not checked by an expert yet" with who can help, and once the law check is
   // more than 90 days old, how old it is (src/lib/tipText.ts rightsTipNotes; fase 4).
   const notes = rightsTipNotes(tip, lang);
+  const rest = tip.brief && part === 'read' ? noEllipsis(shortTip(text.body, TIP_SENTENCES, sentences(text.body.en).map((_, i) => i).filter((i) => !tip.lead?.includes(i)))) : null;
   return (
     <div ref={fitRef} className={`exercise tip ${part === 'read' ? 'tip-page-read' : ''}`}>
       {badge}
@@ -1758,7 +1797,9 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
       {notes.stale && <p className="be-note be-note-beta tip-law-stale" role="note"><Bi text={notes.stale} /></p>}
       {/* Who can help (the tip's closing line, cut off above) or else what these tips are; with a
           tip about rights also that no expert has checked it yet. Text only: nothing more to tap. */}
-      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}>
+      <InfoMore className="tips-note-more" label={ui(rest ? 'infoMore' : 'tipsAbout', lang)}>
+        {/* The very first tip shows one sentence (tip.brief); the others are here. */}
+        {rest && <TipBody text={rest} lang={lang} terms={tip.terms} />}
         {/* Read aloud in the help language too, as on the "Zo werkt het hier" page. */}
         <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} /></p>
         {notes.notChecked && <p className="tips-note tips-not-checked"><Bi text={notes.notChecked} /></p>}
