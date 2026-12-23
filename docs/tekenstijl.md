@@ -188,6 +188,10 @@ hand of your own.
 - **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
   23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
   `WritingHand` the place of the pen's point; it brings its own pen.
+- **Bram's hard hat** (23 December 2026, the owner: "het lijkt meer op een pet"): a raised ridge over the shell
+  that shows in the outline, and a rim all round, not a long peak to one side (`Helm` in `src/components/Kop.tsx`).
+- **The moving figures' hands** (23 December 2026): a hand held up shows its palm, so the index finger and the
+  thumb are on the head's side (`m: true` in `POSES`, guarded by `tests/handSides.test.ts`).
 - **Clear at a glance** (23 December 2026, all 2334 pictures looked through, 22 redrawn): the outline alone
   must not read as another thing. A splash with fat lobes was a bush, a progress bar with an end line a hammer,
   a dug hole in a ring of earth a toilet seat, smoke as one thick tube a trunk. Smoke is see-through and stops

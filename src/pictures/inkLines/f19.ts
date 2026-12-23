@@ -17,6 +17,6 @@ export default {
   'w.sollicitatiebrief': '~Yf!~Xysusuttwrxr=r[7M2Swpvrvtuwquoyg!d,wustqtsxs.q:r0twpuhtKsGq~WlsJqhoqotnqWsPrUtlqprp+hscqRrSrbsmuovq^t',
   'w.sollicitatiegesprek': '~Xw~X1zryuwvwzv4t6p5m8xzzwsvtsnKtkuoxp8q9nwrwtxyt1u.,islnlokndsZqmrlsmxk2l2r0tyxwztyq4tvqwpwnuo1nwr3)0vur_qwpsr#pupthrmpporVVq~WqsppjsoqqnMqprruptbsPpHtq$quluksnpomsToqqqqHumuo1nsm1dpbpUsjvhvlwnxo',
   'w.teleurgesteld': '~YF~X&0r3wyxx3x7t5r+n/uuyxzvyKtnvp&u*vxusxp(j~XyoumsUnkqr4qt~WqsLp~WmtdqqqqluUtevnvm3n0atnnflJreugwhyj0m',
-  'w.vertellen': '~Ye7~Xvs~Xsqvsvttttyr8s>q%pvlvfsPqRsN#ovlsgrt7o5j3sy3v4vzwuvtyu/sxqtosYqcq~WQspqqpuSvhvnvp/mwqrqsdmkoknnqmrmsormllsnupskwixk1n1q0uyvwxu0swvsschoonpmr~WmsRtlwnvp ~ZI~Y#0syuvvwytxp2owptquotprovrutw5vyvuys1rxotQrEroprmtdvl/lsnmjqhnpqnriulvluo',
+  'w.vertellen': '~Ye7~Xvs~Xtqyutttyr9s-q(qwovkulrMqRsV8fzbst8o5j3sy3v4vzwuvu0t!suqtosKp~WPsopuTvfvnvp%ltorfmkoknnqmrmsormlqpoqpsmwotjwiwmynvmuq4rvtxyq~WktOvlup ~YP~YYv6urse ~ZI~Y#0syuvvwytxp2owptquotprovrutw5vyvuys1rxotQrEroprmtdvl/lsnmjqhnpqnriulvluo',
   'w.vraagstellen': '~X1z^sxwtus~Xzq3mxs&zwwxv0t3q0ovoso8oynwsz/x+h9nxovfz~WjlikerntotqvsuusWuowssntpvstwtpvstuqxuqussto8q2k6o_o3l4i3lvgxqtXykst4qwlsMp~Wotgqpqpivbukvnvp2o4mtkrkmknrnpqproopqondsoqntivkzh0mxqwrgjdfGskoppokrgr~Wnuktpvp',
 } as Record<string, string>;
