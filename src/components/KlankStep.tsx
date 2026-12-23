@@ -15,7 +15,7 @@ import { howShown, markShown } from './ShowHow';
  * word (the owner's request, 5 November 2026: first listen, then go on). With the sound off there is
  * nothing to hear, so Continue is there at once. The card has the sound, its word's speaker and the
  * speed slider (no word slider here); with Continue three things to tap and one speaker.
- * On the first card ever a white hand points at the mouth's speaker, until the learner has listened
+ * On the first card ever a white hand points at the word's speaker, until the learner has listened
  * (the owner's request, 23 December 2026: show that this is the first tap).
  */
 export function KlankStep({ ex, lang, onAnswer, soundOff = false }: { ex: Extract<Exercise, { kind: 'klank' }>; lang?: HelpLanguage; onAnswer: (a: Answer | null) => void; soundOff?: boolean }) {

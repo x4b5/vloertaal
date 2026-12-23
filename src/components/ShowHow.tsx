@@ -1,6 +1,7 @@
 import { KEYS } from '../lib/storageKeys';
-import { useEffect, useState, type RefObject } from 'react';
+import { useEffect, useRef, useState, type RefObject } from 'react';
 import { sounds } from '../lib/audio';
+import { stillMotion } from '../lib/calm';
 
 /**
  * Showing how, once: the first time a learner meets a kind of exercise whose way of answering is
@@ -87,12 +88,17 @@ export function ShowHow({ kind, root }: { kind: HowKind | null; root: RefObject<
  * "blob" and keeps tapping, with a ring at its fingertip. Still with less motion or "Rustig scherm".
  */
 export function TapHere({ className = '', width }: { className?: string; width: number }) {
+  const ref = useRef<HTMLSpanElement>(null);
   useEffect(() => {
-    const id = window.setTimeout(sounds.blob, HAND_DELAY_MS);
+    const id = window.setTimeout(() => {
+      // A small phone: the speaker may lie under the footer; bring it into view with its hand.
+      ref.current?.parentElement?.scrollIntoView?.({ block: 'nearest', behavior: stillMotion() ? 'auto' : 'smooth' });
+      sounds.blob();
+    }, HAND_DELAY_MS);
     return () => window.clearTimeout(id);
   }, []);
   return (
-    <span className={`tap-here ${className}`} aria-hidden>
+    <span ref={ref} className={`tap-here ${className}`} aria-hidden>
       <span className="tap-here-ring" />
       <PointingHand width={width} />
     </span>

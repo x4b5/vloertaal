@@ -317,12 +317,12 @@ describe('in the Klanken lessons', () => {
     expect(exerciseLines({ kind: 'klank', klank: 'uu' }).map((l) => l.text)).toEqual(['u', 'muur']);
   });
 
-  it('points a hand at the mouth\'s speaker on the first card only, and not with the sound off', () => {
+  it('points a hand at the word\'s speaker on the first card only, and not with the sound off', () => {
     const el = (soundOff: boolean) => createElement(KlankStep, { ex: { kind: 'klank', klank: 'oe' }, onAnswer: () => {}, soundOff });
     const first = html(el(false));
-    // On the first speaker (the mouth), inside its button, so a tap on the hand plays too.
-    expect(first.indexOf('tap-here')).toBeGreaterThan(first.indexOf('klank-play-cue'));
-    expect(first.indexOf('tap-here')).toBeLessThan(first.indexOf('</button>'));
+    // With the word's own speaker, not the mouth's (the owner, 23 December 2026).
+    expect(first.indexOf('tap-here')).toBeGreaterThan(first.indexOf('klank-word-say'));
+    expect(first.split('tap-here"').length + first.split('tap-here ').length).toBe(3);
     expect(html(el(true))).not.toContain('tap-here');
     markShown('klank');
     expect(html(el(false))).not.toContain('tap-here');

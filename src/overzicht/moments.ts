@@ -68,7 +68,7 @@ export const MOMENTS: Moment[] = [
 
   { id: 'rustpunt', plek: 'in-de-les', naam: 'Doorgaan of klaar voor vandaag', wanneer: `Alleen in Taal, halverwege "Herhaal vandaag": na alle woorden (minstens ${BREATHER_WORDS_MIN}), als er daarna nog ${BREATHER_REST_MIN} of meer stappen zijn. Wie stopt, is klaar: de dag telt mee.`, onthoudt: 'Elke herhaling één keer.', code: 'breatherIn, src/lib/breather.ts' },
   { id: 'zeg-samen', plek: 'in-de-les', naam: 'Zeg het samen', wanneer: `Voor het opnemen: bij de eerste spreekoefening ooit, of als de leerling ${SHY_AFTER} spreekoefeningen achter elkaar oversloeg.`, onthoudt: 'In de voortgang.', code: 'chorusDue, src/lib/chorus.ts' },
-  { id: 'handje', plek: 'in-de-les', naam: 'Het handje doet het voor', wanneer: 'De eerste keer bij zin bouwen, paren verbinden en typen. Ook op de eerste klankkaart in een les: daar wijst het naar de luidspreker, tot je hebt geluisterd.', onthoudt: 'Eén keer per soort oefening (losse sleutel vloertaal:shown-how).', code: 'src/components/ShowHow.tsx' },
+  { id: 'handje', plek: 'in-de-les', naam: 'Het handje doet het voor', wanneer: 'De eerste keer bij zin bouwen, paren verbinden en typen. Ook op de eerste klankkaart in een les: daar wijst het naar de luidspreker bij het woord, tot je hebt geluisterd.', onthoudt: 'Eén keer per soort oefening (losse sleutel vloertaal:shown-how).', code: 'src/components/ShowHow.tsx' },
   { id: 'ken-dit-al', plek: 'in-de-les', naam: 'Ik ken dit al: korte check', wanneer: 'Op de pagina van een onderwerp: alleen in Taal, bij een deel van de thema\'s, na een goede eerste toets, als er nog lessen open zijn.', onthoudt: 'Eén check per onderwerp (in de voortgang).', code: 'checkOffered, src/lib/instapCheck.ts' },
 ];
 
