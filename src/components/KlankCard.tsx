@@ -10,6 +10,7 @@ import { Mouth, MouthAnimation, useMouthMotion } from './Mouth';
 import { MouthSide } from './MouthSide';
 import { KlankCues } from './KlankCues';
 import { PlayName, SpeakButton } from './SpeakButton';
+import { TapHere } from './ShowHow';
 import { SpeakerIcon } from './Icons';
 import { useVoices } from './useVoices';
 import { useSpeakSpeed } from './useSpeakSpeed';
@@ -112,8 +113,8 @@ export { SPEED_MIN, SPEED_STEP, speedLabel };
  *    letters lit. Let go and you hear the word, at the chosen speed.
  * Both run left to right in every language (the word is Dutch, and read that way).
  */
-/** `onHeard`: the learner played the sound or the word (the speaker, the mouth, the word slider). */
-export function KlankCard({ klank, lang, deviceSound = false, compact = false, onHeard }: { klank: Klank; lang?: HelpLanguage; deviceSound?: boolean; compact?: boolean; onHeard?: () => void }) {
+/** `onHeard`: the learner played the sound or the word (the speaker, the mouth, the word slider). `hand`: a white hand points at the mouth's speaker ("tap here first"). */
+export function KlankCard({ klank, lang, deviceSound = false, compact = false, hand = false, onHeard }: { klank: Klank; lang?: HelpLanguage; deviceSound?: boolean; compact?: boolean; hand?: boolean; onHeard?: () => void }) {
   useVoices();
   const voice = klankVoice();
   const sound = soundText(klank, voice, deviceSound);
@@ -153,7 +154,7 @@ export function KlankCard({ klank, lang, deviceSound = false, compact = false, o
         </span>
         {/* The mouth is the button: a blue speaker with the letters says so (the UX critic,
             5 December 2026: without it, nobody tapped the mouth). Part of the one button, not a second one. */}
-        <span className="klank-play-cue" aria-hidden><SpeakerIcon size={24} /><span className="klank-play-cue-letters" lang="nl">{klank.letters}</span></span>
+        <span className="klank-play-cue" aria-hidden><SpeakerIcon size={24} /><span className="klank-play-cue-letters" lang="nl">{klank.letters}</span>{hand && <TapHere width={44} />}</span>
       </button>
       {!compact && (
         <label className="klank-slider klank-scrub" dir="ltr">

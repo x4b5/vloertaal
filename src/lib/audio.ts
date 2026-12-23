@@ -943,9 +943,20 @@ function audioCtx(): AudioContext | undefined {
   }
 }
 
+/** A tap readies the effects: an iPhone lets a sound without a tap of its own (the hand's blob) play only then. */
+if (typeof window !== 'undefined') {
+  window.addEventListener?.('click', () => {
+    if (quietAudio) return;
+    const c = audioCtx();
+    if (c && c.state !== 'running') void c.resume?.()?.catch(() => {});
+  }, true);
+}
+
 /**
  * Effect sounds; all silent in "Without sound".
  *  - tap: a tiny 1800 Hz click when an option is picked.
+ *  - blob: the pointing hand pops up (src/components/ShowHow.tsx): a round, short "blob". Not over a
+ *    voice, and not kept for later when the phone does not let it sound yet.
  *  - correct: two soft notes, 660 then 880 Hz, 80 ms apart, always the same (a run is shown by
  *    the run label, not by a rising pitch).
  *  - wrong: a low sine sliding 196 → 165 Hz through a lowpass, so it sounds like "hmm", not a buzzer.
@@ -955,6 +966,23 @@ export const sounds = {
     if (quietAudio) return;
     const c = audioCtx();
     if (c) note(c, 1800, c.currentTime, 0.03, 0.04, 'triangle');
+  },
+  blob: () => {
+    if (quietAudio || sounding.size > 0) return;
+    const c = audioCtx();
+    if (!c || c.state !== 'running') return;
+    const t = c.currentTime;
+    const osc = c.createOscillator();
+    const gain = c.createGain();
+    osc.frequency.setValueAtTime(190, t);
+    osc.frequency.exponentialRampToValueAtTime(620, t + 0.11);
+    gain.gain.setValueAtTime(0.0001, t);
+    gain.gain.exponentialRampToValueAtTime(0.16, t + 0.02);
+    gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.17);
+    osc.connect(gain);
+    gain.connect(c.destination);
+    osc.start(t);
+    osc.stop(t + 0.19);
   },
   correct: () => {
     if (quietAudio) return;

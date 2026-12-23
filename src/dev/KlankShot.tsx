@@ -5,6 +5,7 @@ import { applyTheme } from '../lib/theme';
 import type { ThemeChoice } from '../lib/progress';
 import { findKlank, KLANKEN, partLetters, wordSegments } from '../content/klankMond';
 import { KlankCard, KlankLetters } from '../components/KlankCard';
+import { KlankStep } from '../components/KlankStep';
 import { KlankOverview } from '../components/KlankScreens';
 import { Mouth, MouthAnimation, type MouthFrame } from '../components/Mouth';
 import { MouthSide } from '../components/MouthSide';
@@ -18,6 +19,7 @@ import '../klank.css';
  *
  *   /?shot=klanken&lang=pl         the overview (as under Hulp); a tap opens its card
  *   /?shot=klank&k=uu&lang=pl      one card (k = any id of src/content/klankMond.ts); the back arrow: the overview
+ *   /?shot=klank&k=oe&step=1       the same card as a step of a lesson (the first time with the hand)
  *   /?shot=klankwoord              for review: per sound its example word, the mouth in each of its sounds (m – uu – r)
  *                                  (&side=1 also the side view, &side=only the side view alone; &size=150 larger)
  *   /?shot=klankstrip&lang=pl      for review: per sound the mouth at rest and in its position
@@ -42,6 +44,7 @@ export function KlankShot({ shot, lang: code, gender }: { shot: string; lang: st
   };
   if (shot === 'klank') {
     const k = findKlank(q.get('k')) ?? findKlank('uu')!;
+    if (q.get('step') === '1') return <div className="player-body" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}><KlankStep ex={{ kind: 'klank', klank: k.id }} lang={lang} onAnswer={() => {}} /></div>;
     return (
       <div className="screen klank-screen" dir={lang?.dir === 'rtl' ? 'rtl' : undefined}>
         <div className="screen-head">

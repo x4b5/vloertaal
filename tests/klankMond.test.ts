@@ -12,6 +12,7 @@ import { KlankCard, klankText, MarkedWord, soundText, SPEED_MIN, speedLabel } fr
 import { RIDGE, sideGeometry, tonguePoints, VELUM } from '../src/components/MouthSide';
 import { KlankOverview, KlankPage } from '../src/components/KlankScreens';
 import { KlankStep } from '../src/components/KlankStep';
+import { markShown } from '../src/components/ShowHow';
 import { WordsHub } from '../src/components/Screens';
 import { exerciseLines } from '../src/components/lessonLines';
 import { getHelpLanguage, helpLanguageSources } from '../src/i18n/all';
@@ -314,6 +315,17 @@ describe('in the Klanken lessons', () => {
     expect(exerciseLines({ kind: 'klank', klank: 'a' }).map((l) => l.text)).toEqual(['man']);
     setRecordedIndex(index, null);
     expect(exerciseLines({ kind: 'klank', klank: 'uu' }).map((l) => l.text)).toEqual(['u', 'muur']);
+  });
+
+  it('points a hand at the mouth\'s speaker on the first card only, and not with the sound off', () => {
+    const el = (soundOff: boolean) => createElement(KlankStep, { ex: { kind: 'klank', klank: 'oe' }, onAnswer: () => {}, soundOff });
+    const first = html(el(false));
+    // On the first speaker (the mouth), inside its button, so a tap on the hand plays too.
+    expect(first.indexOf('tap-here')).toBeGreaterThan(first.indexOf('klank-play-cue'));
+    expect(first.indexOf('tap-here')).toBeLessThan(first.indexOf('</button>'));
+    expect(html(el(true))).not.toContain('tap-here');
+    markShown('klank');
+    expect(html(el(false))).not.toContain('tap-here');
   });
 
   it('in Belgium the same: the Klanken unit has no Belgian version (the vowels are the same)', () => {

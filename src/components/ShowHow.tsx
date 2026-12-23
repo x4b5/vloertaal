@@ -1,5 +1,6 @@
 import { KEYS } from '../lib/storageKeys';
 import { useEffect, useState, type RefObject } from 'react';
+import { sounds } from '../lib/audio';
 
 /**
  * Showing how, once: the first time a learner meets a kind of exercise whose way of answering is
@@ -13,8 +14,10 @@ import { useEffect, useState, type RefObject } from 'react';
  *
  * The exercise marks its first right tile with `data-demo` (src/components/Exercises.tsx). With
  * the calm screen or reduced motion the hand stands still on the tile (the global rule stops it).
+ * `klank` (the first sound card) is remembered here, but its hand stays until the learner has
+ * listened: Continue comes only then (src/components/KlankStep.tsx).
  */
-export type HowKind = 'build' | 'match' | 'type';
+export type HowKind = 'build' | 'match' | 'type' | 'klank';
 
 const KEY = KEYS.shownHow;
 let memory: string[] = [];
@@ -28,7 +31,7 @@ function shown(): string[] {
   }
 }
 
-function markShown(kind: HowKind): void {
+export function markShown(kind: HowKind): void {
   const next = [...new Set([...shown(), kind])];
   memory = next;
   try {
@@ -43,8 +46,9 @@ export const howShown = (kind: HowKind) => shown().includes(kind);
 
 /** How long the hand stays (ms): two taps, then it goes. */
 export const SHOW_HOW_MS = 3200;
-/** Wait for the exercise to settle (its entrance, the word said) before the hand comes. */
-const SHOW_HOW_DELAY = 700;
+/** Every hand waits a moment, so the learner sees the screen first and then the hand pop up, with a
+ *  "blob" (the owner, 23 December 2026). The same wait is in styles.css (.tap-here). */
+export const HAND_DELAY_MS = 1200;
 
 export function ShowHow({ kind, root }: { kind: HowKind | null; root: RefObject<HTMLElement | null> }) {
   const [at, setAt] = useState<{ x: number; y: number } | null>(null);
@@ -57,10 +61,11 @@ export function ShowHow({ kind, root }: { kind: HowKind | null; root: RefObject<
       if (!alive || !el) return;
       const r = el.getBoundingClientRect();
       setAt({ x: r.left + r.width / 2, y: r.top + r.height / 2 });
+      sounds.blob();
       markShown(kind);
       window.addEventListener('pointerdown', hide, { once: true });
-    }, SHOW_HOW_DELAY);
-    const end = window.setTimeout(hide, SHOW_HOW_DELAY + SHOW_HOW_MS);
+    }, HAND_DELAY_MS);
+    const end = window.setTimeout(hide, HAND_DELAY_MS + SHOW_HOW_MS);
     return () => {
       alive = false;
       window.clearTimeout(start);
@@ -73,6 +78,23 @@ export function ShowHow({ kind, root }: { kind: HowKind | null; root: RefObject<
     <span className="show-how" style={{ left: at.x, top: at.y }} aria-hidden>
       <span className="show-how-ring" />
       <PointingHand className="show-how-hand" />
+    </span>
+  );
+}
+
+/**
+ * "Tap here first": the hand at a speaker, until the learner taps. It pops up after a moment with a
+ * "blob" and keeps tapping, with a ring at its fingertip. Still with less motion or "Rustig scherm".
+ */
+export function TapHere({ className = '', width }: { className?: string; width: number }) {
+  useEffect(() => {
+    const id = window.setTimeout(sounds.blob, HAND_DELAY_MS);
+    return () => window.clearTimeout(id);
+  }, []);
+  return (
+    <span className={`tap-here ${className}`} aria-hidden>
+      <span className="tap-here-ring" />
+      <PointingHand width={width} />
     </span>
   );
 }
