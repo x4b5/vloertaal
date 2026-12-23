@@ -143,6 +143,7 @@ aangetoond. Daarom steunen ze de gewoonte, en nooit ten koste van rust of eerlij
   zo lang als zijn beurt duurt (het tempo van "Meer tijd" telt mee). Nooit een wijzende vinger.
   Wie aan de beurt is staat vooraan: de collega stapt naar voren als hij praat en terug, wat donkerder, als de leerling mag.
   De woordkaart is de tekstballon van Bram: het puntje naar hem is er niet zolang de leerling aan de beurt is.
+  Een pratende mond gaat één keer open per lettergreep, zolang de stem klinkt (`src/lib/mouthBeats.ts`).
 - Een tekening moet te herkennen zijn op 48 px.
 
 ## 11. Bescheiden en eerlijk
