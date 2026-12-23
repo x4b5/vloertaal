@@ -14,7 +14,7 @@ export default {
   'w.parkeren': '~X=+vsttxs=p,svovstu[q2uwztys;q~X=s<q8m1hxCq~Wmr~WlsKqlqmomkpkqUsNq~WDtQujunzo8q&s',
   'w.planner': '~ZM~Xw%swtxzs7p~X)pwoumufsWrr=3rwtuxqvpumsDsjqoqnoqntmvo5qqYscOqmoooomqVtQqGtnvnzo ~X=~X=zsyvwvu0rzpts9m8m0sx*0ywuxtxt,otjrps~WntEppqiroprntRvhzl4n5msfmkpkmnpmuVvhwmzn',
   'w.retour': '~X{twstvr6.p>t/qzszuzvxyw0u3s1qyl3g2ewMsAqStknolrnvkxpwr~YArzpvnsmsgoimnlp~WMpdsr4pvmunpbhYdonrptnwo ~X)~YU~Xts~X*rtsstr~Xsq.qtK#nqJp~WptLqopqpqZsHrapoun',
-  'w.rijden': '~Yf=1r3u!z2x87150!v8us01trtnvpyrtsstp~Xrprdooormmsfwl1Z!c2WzfufrdrfodnknilaakimgemnrqsqxqtktjspqqpqfsM0pvttvsruqyjvpwVyazg3e3i2m4n ~Ya~X&ksgvezf4nzn3;twlzn1oys0u0z<sqmjamjkmilcljq ~Y8~Y7mrk0r,zo0l4gzfpl ~YB~Y7Xspw1731yu0urNjj',
+  'w.rijden': '~Yf=4s6v7x6133150!v7utz1urtnvpuryt~Xtw5strrto7o%o2or~Wccjqnoqlordxl1Z!c2WzfudrfrfodnknilaakimgdmorqxpunsSvH2nsnqqnoVmSsptq.p,oypwrtttvtr0ivpwVzY0f3f1k4l2o ~Ya~X&ksgvezf4nzn3;twlzn1oys0u0z<sqmjamjkmilcljq ~Y8~Y7mrk0r,zo0l4gzfpl ~YB~Y7Xspw1731yu0urNjj',
   'w.route': '~Y]40r2wyyy31otssts>q~X=s.r6qt~WZ7orFhMmXvbvTypqqpqJsNq~WGtZ~X8a(x-xrktkxi0kyo',
   'w.schade': '~X+03s1xzzv2s5m3jyfvgrgnjjnerdvgzj ~Yu~X.7qtsstrwstsv#syuww8=u0s~Xtqtpseqo0nxhvkslomoonoi~WjrfrpypwnuivkrjmmlnjbrpqqlsMrPpotorKvkzo!s',
   'w.spiegel': '^8zrwtuuswq~X8t(r#+rqIsHwfxkvo1o0p+q~Xts3v1zx1t1q+s,q(s*rxpyk3mxlvltjs~WUrkpgmkhnfqXZrp<s9oxluOslpooplsaqQsRqNsTqMsOtltovq',

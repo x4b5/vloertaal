@@ -31,7 +31,8 @@ const PAGES = 4;
 
 /** Runs in the page: the outline of every picture on it. */
 async function outlines() {
-  const S = 5, PAD = 4, N = (120 + 2 * PAD) * S;
+  const S = 5;
+  let PAD = 4, N = (120 + 2 * PAD) * S;
   const LINE = 1.25;   // how far the ink reaches outside the drawing, in picture units
   const WOBBLE = 0.45; // how much that varies
   const THIN = 2.6;    // a loose part that is nowhere wider than twice this gets no line
@@ -54,17 +55,36 @@ async function outlines() {
   };
   const noise = (x, y) => (Math.sin(x * 0.19 + 1.3 * Math.sin(y * 0.11)) + Math.sin(y * 0.23 + 1.7 * Math.sin(x * 0.13 + 2))) / 2;
   const CODE = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/!#$%&()*,-.:;<=>?@[]^_{|}';
+  /** Does the still picture go on outside its own square, left, right or above? */
+  const sticksOut = async (svg) => {
+    const c = svg.cloneNode(true);
+    c.querySelectorAll('.pic-ground, .pic-ink').forEach((e) => e.remove());
+    c.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    c.setAttribute('viewBox', '-80 -24 280 144'); c.setAttribute('width', 280); c.setAttribute('height', 144);
+    const img = new Image();
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(c));
+    await img.decode();
+    const cv = document.createElement('canvas'); cv.width = 280; cv.height = 144;
+    const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
+    const px = g.getImageData(0, 0, 280, 144).data;
+    for (let i = 0; i < 280 * 144; i++) { const x = i % 280, y = Math.floor(i / 280); if (px[i * 4 + 3] > 40 && (y < 23 || x < 79 || x > 200)) return true; }
+    return false;
+  };
   const out = {};
   for (const svg of document.querySelectorAll('svg.word-pic')) {
     const id = svg.parentElement.querySelector('span')?.textContent;
     if (!id) continue;
+    // On the intro card a picture that moves is not cut off at its own square (styles.css, "The card
+    // is the frame"), so its line goes on outside it: an arm that comes in from the side.
+    const moves = !!svg.querySelector('[class*="mv-"]') && await sticksOut(svg);
+    PAD = moves ? 84 : 4; N = (120 + 2 * PAD) * S;
     const copy = svg.cloneNode(true);
     copy.querySelectorAll('.pic-ground, .pic-ink').forEach((e) => e.remove());
     copy.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
     copy.setAttribute('viewBox', `${-PAD} ${-PAD} ${120 + 2 * PAD} ${120 + 2 * PAD}`);
     copy.setAttribute('width', N); copy.setAttribute('height', N);
-    // The picture is cut off at its own box, as in the app.
-    const box = `<clipPath id="own"><path d="M0 0h120v120H0z"/></clipPath><g clip-path="url(#own)">${copy.innerHTML}</g>`;
+    // Otherwise the picture is cut off at its own box, as in the app.
+    const box = `<clipPath id="own"><path d="${moves ? 'M-80 -24h280v156H-80z' : 'M0 0h120v120H0z'}"/></clipPath><g clip-path="url(#own)">${copy.innerHTML}</g>`;
     copy.innerHTML = box;
     const img = new Image();
     img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(copy));
@@ -88,7 +108,7 @@ async function outlines() {
     }
     if (!solid.includes(1)) continue;
     const away = distance((i) => solid[i]);
-    const f = (x, y) => (x < 0 || y < 0 || x >= N || y >= N ? -9 : (LINE + WOBBLE * noise(x / S, y / S)) * S - away[y * N + x]);
+    const f = (x, y) => (x < 0 || y < 0 || x >= N || y >= N || away[y * N + x] > 3 * S ? -9 : (LINE + WOBBLE * noise(x / S - PAD + 4, y / S - PAD + 4)) * S - away[y * N + x]);
     // Marching squares: directed edges, walked into closed loops.
     const next = new Map();
     const cut = (x1, y1, x2, y2) => { const a = f(x1, y1), b = f(x2, y2), t = a / (a - b); return [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t]; };

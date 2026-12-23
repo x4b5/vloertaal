@@ -17,7 +17,7 @@ export default {
   'w.peuter': '~Yc)1s1wz0z6tzr5oup4nylwluov0syvy1uzqtuyryozk5rvqvntorptqyyuutuzquotRqRsoqrmsmpktenjhfojrltkro0axn5prpiojnnmomnnplqlulshsjwhyj3k',
   'w.schaafwond': '~X10>s~Xzq[tx;t*qsWsq*m:s.q/wvwzu1qyntcsMqnorltntjtmwmqNnNqmqRpYkplcl6ktp<syn1r[q/wvuww4qynuSrWqnorltntjumwmm~WenhsboPXrpqqpwStUue ~Zo~YCxs50tvrvh/d$l3ounsmpdjomrn$C0d',
   'w.schriftje': '~Yf~Xwtrvt-u)v.uwssuyss0q~X<s-r8ptnsbs~WoxFviqhymumsqtpsXvpqqpsp2bSmQqfoqPsOq~WKspypsptq!q>l<o',
-  'w.temperaturen': '~Y#~Xxyuwrusutuuurwuvxvsuutyvttusurvuttvswqvtwrvoxsxpvovrupwlwkrnykwdyq3sstqutrv#0xvwxwxv1szs3ot~WpqHt~Wqpqpsatkviwlxn%gsmwqsflpfknnnknslor7oxlvgss~XwqxprZsfprnorpprcopovntiqbtmqrprNto4r7svustuqsgqonopiqUrVtmsoxp>q0ttmuorntntouqtkvovpulxpurvnwpwsxnvrvt',
+  'w.temperaturen': '~Y#~Xxyuwrusutuuurwuvxvsuutyvttusurvuuuwqytwrvoxsxpvovrupwlwkrnykwdyq3sstqutrv(3xwvxw0tzs?ptdsAq~WRspqqltdsZvcwjxl(fsmwqsfoqkojmnnnknslor7oxlvgss~XwqxprZsfprnorpprcopovntiqHuorqpsJsp~XutusuvuqsgqonopiqUrVtkuqvp?qzttmuorntntouqtkvovpulxpurvnwpwsxnvrvt',
   'w.toezicht': '~X.~YExrxtwuvvx4s4umuo0nvrytwvuwtxs0n2numtrwzsyv1ywxvdwoyqrnmoljosnopnrlsnuptpvsukuo0nxsytvvuwusvtuxrxovnvoqoxkvqu1u3y4sustur3tuo8qupskpkskpXtiomuptntoqpojrhpgss5rtps~WTrHqqpsTuftovnzotmxkulnQrhthwiwlyn ~YO~Y7n6uvxoxqrmmp ~ZY~ZHrzwrso',
   'w.traphekje': '~ZX6vttsrxf+i4<qttttr8p~X[d0V0~Wn%r0quosgropGtRqPrknrlmpqorkspvpsFronqqpqksovqsmwo^q4lrYsp/irYsp!h-q7s%G ?~Y1q%s3trsdrbrl',
   'w.verslikken': '~Y/~X4wsvuyqwttvwqvtuwvrvsuwruvsvusurwvtturwquwxrupwuypwnuswqwmurwpwluqvounskqjyiviskrm2rsvtsuqu42z0v3s0~WptJp~WSsPrppro4e6fziupvtsp1b/Uvqtrwousvqvtsuruswquh2#qsotqwsveklmlmiqhmpomrnuooopmtntoqnroumuqrlsoupwpsmtovpurtntpuqxrunuqtqwt ~Zo~Y?xsvuuvtxozoukumqnpnmpltltnvo',

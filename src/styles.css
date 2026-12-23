@@ -1931,6 +1931,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   62% { opacity: 1; }
   100% { transform: none; opacity: 1; }
 }
+/* The card is the frame, not the picture's own square (the owner, 23 December 2026: a waving hand
+   was cut off at the picture's edge): what moves may go outside the square, up to the card's edge;
+   at the bottom only as far as the text (the card's 12 px gap). */
+.intro-card { overflow: hidden; }
+.intro-card .word-pic:has([class*="mv-"]) { overflow: visible; clip-path: inset(-24px -50vw -12px); pointer-events: none; }
 /* Until the word is said (IntroCard's pic-wait: the meaning comes first, the Dutch word a moment
    later), a moving picture waits at its start, so it moves once, with the word; it does not start
    on its own and then again with the word (the owner, 20 December 2026: "in het begin verspreidt

@@ -194,7 +194,7 @@ export default {
         <path d="M24 25H96" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
       </Move>
       {/* Handheld terminal (on the intro card it comes up to the label) */}
-      <Move kind="from" dy={16}>
+      <Move kind="from" dy={13}>
       <Shade color={PAL.yellowShade} opacity={1} at={[90, 86, 12, 40]}>
         <rect x="36" y="52" width="48" height="64" rx="12" fill={PAL.yellow} />
       </Shade>

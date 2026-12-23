@@ -8,7 +8,7 @@ export default {
   'w.dunschiller': '~ZK]wrwu9#twrvowfz~Wl]ntmrmopsf0pxnwR#D,ntirkomnolqlslul~X#~Wiyoxr6gqksmun*U,V ~Y3~Y,ur0vwyrvpxxqtrtsuwsvovkuksgrhnlmnkqkujvnwp',
   'w.gaar': '~ZQ-zsyt0yuxuyt1p1m1hxkulrirkomnljnjqlshukvm0jyo ~Yg~X[6s7u8x/3vxqvuv6034v2s3p2mzjzY1cwZwXtZsTrZoipMehmjjlhpisfukvk1h6jvh0h1l1n+n',
   'w.glutenvrij': '~X.//s#x1xww58w5t1r5qzo2o0l02r/t5v2wyzvyuzs0q:ps~WlsCpVtpqqpsIueksZrkpflejlljhlhnbqbsdxe3c4g4k',
-  'w.hakken': '~ZSozrussvn(p*o#q0sxqtmv1qxtuutwtwqwpwouevmunqmuopVwmrt1qx~Xvq2szuwwuzs+q7ovnviv~V=q~WnsVqbrionnolqNsjunxmyq0r0h3j~X#Ownwqvstsuyxo3owiorpnraqZsOpOup',
+  'w.hakken': '~Y:c@susstq8o(p%n(s2qtmv1qxtuutvt1oxouevntmrmuopVwmrt1qx~Xvq2szuwwuzs-n0nvlugs~WdrQq~Wns~WopnpnnpnpItkwlyp3r0h3j~X#Ownwqvstsuyxo3owiorpnraqZsOpJrj',
   'w.hoofdgerecht': '~Y4~X%ytzzwqxt10!030z1v1s5p0l3h2gwQ2YvetAqcoOiekgjigohqdthwj0i3j4l8l3o-ouoyowtvuvl ~Yf~Zaytuutxpyptktkppppktluo ~YI~Zcwttttwpwptltmpnktmuo ~Y4~Zcwttttwoymtornppktl',
   'w.kleurcode': '~ZJ?)s1yutsvt$q~X>s;r2pwku~Wds~WppKtNpbsarnopmqXtmupuqsgq~V@satkwowp%rxs0wunzo)t3yvlyo)t3yvl',
   'w.koksmes': '~ZU~X/1r1t6ysuj7f6h1J/N6H7osnpol~Wg%fxnrnooolcqnsmunvo~XzUxpvrnjrntn0nmgso,k~Xrc:i',
