@@ -19,7 +19,7 @@ stond hij op het gratis Vercel Hobby-plan (VS).
 | ⏳ | Vertalingen laten nakijken door moedertaalsprekers | zie `vertaalcontrole.md` |
 | ⏳ | Werkvloer-tips laten nakijken door FNV / Juridisch Loket / FairWork | zie `juridische-check.md` |
 | ✅ | Werkregels staat aan als bèta (16 oktober 2026); de controle door een deskundige loopt nog | bèta, zie hieronder |
-| ⏳ | Regio Zuid-Limburg aanzetten (`REGIONS_LIVE`) | na controle van de sociale kaart, zie hieronder |
+| ✅ | Regio Zuid-Limburg staat aan (`REGIONS_LIVE`, 23 december 2026) | open punten: zie hieronder |
 
 ## Domein koppelen (vloertaal.nl)
 
@@ -119,30 +119,19 @@ In GoatCounter verschijnt het spoor als taal `lang-nl`.
 
 ## Regio's aanzetten
 
-De regio Zuid-Limburg (wonen en werken in de regio, met de sociale kaart) staat in productie nog
-**uit**. Zolang hij uit staat, wordt het bestand van de regio nooit opgehaald. In ontwikkeling zie je
-hem wel.
+De regio Zuid-Limburg (wonen en werken in de regio, met de sociale kaart) staat sinds 23 december
+2026 **aan** (`REGIONS_LIVE` in `src/content/regio/index.ts`). Alleen wie bij Instellingen → "Waar woon
+je?" Zuid-Limburg kiest, ziet de lessen en de kaart. Weer uitzetten: `REGIONS_LIVE` op `false`, de test
+in `tests/regio.test.ts` mee, en `npm run overzicht`.
 
-**De wijziging (één regel)** in `src/content/regio/index.ts`:
-
-```ts
-export const REGIONS_LIVE: boolean = true;   // was: false
-```
-
-**Eerst afvinken:**
-
-- **Stand 5 december 2026:** 43 van de 45 regels van de sociale kaart staan op `official`
-  (op de eigen sites: `docs/regio-controle.md`). Open: Adelante en De Domijnen (hun sites werken
-  niet).
-- [ ] Elke regel van de sociale kaart (`src/content/regio/zuid-limburg.ts`) is nagekeken: naam,
-      telefoonnummer, website en wanneer je er terecht kunt. Zet daarna bij elke regel
-      `source: 'official'`. Een test laat de regio pas aangaan als dat bij alle regels zo is.
-- [ ] De ⚖️ in de regiolessen (`src/content/regio/zuid-limburg-regels.ts` en `zuid-limburg.ts`) zijn
-      nagekeken, net als bij Werkregels.
-- [ ] De dialectwoorden zijn nagekeken (bijvoorbeeld door Mestreechter Taol).
-- [ ] In `tests/regio.test.ts` staat een test die controleert dat de regio's nog uit staan
-      (`expect(REGIONS_LIVE).toBe(false)`). Pas die in dezelfde wijziging aan.
-- [ ] Draai **Record ElevenLabs voices**: de zinnen van de regio worden altijd al meegenomen.
+- [x] Elke regel van de sociale kaart is nagekeken op de site van de organisatie zelf. Adelante en De
+      Domijnen staan er niet op: hun sites openen niet (`docs/regio-controle.md`, vierde ronde).
+- [x] De zinnen van het spoor Taal zijn ingesproken en vertaald in alle hulptalen.
+- [ ] De juridische feiten in de regiolessen (⚖️ in `zuid-limburg-regels.ts` en `zuid-limburg.ts`) zijn
+      nog niet door een jurist nagekeken: belasting en sociale zekerheid bij grenswerk, vakantiedagen bij
+      sluiting met carnaval, schuldhulp. Net als bij Werkregels staat er een adviesregel bij.
+- [ ] De dialectwoorden zijn nog niet nagekeken (bijvoorbeeld door Mestreechter Taol of Veldeke).
+- [ ] De vertalingen van de regio zijn nog niet nagelezen door moedertaalsprekers.
 
 ## Na elke merge naar main
 
