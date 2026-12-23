@@ -4716,7 +4716,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .week-letter[lang='ti'] { white-space: nowrap; font-size: 1rem; letter-spacing: -0.02em; }
 
 /* ---- Bram logo & mascot ---- */
-/* The logo is Bram before the sun (src/components/Logo.tsx). A logo stands still: no blink, no wave. */
+/* The logo is a quiet portrait of Bram (src/components/Logo.tsx). A logo stands still: no blink, no wave. */
 .logo-mark * { animation: none !important; }
 /* The start that failed (src/components/Splash.tsx BootFailed): its words and two ways out under
    the name (the words' own style, .boot-failed, is in index.html with the splash's). */

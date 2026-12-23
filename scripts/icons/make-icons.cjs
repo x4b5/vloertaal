@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Makes the app icons from the logo in src/components/Logo.tsx (Bram before the sun, the V on his hat).
+ * Makes the app icons from the logo in src/components/Logo.tsx (a quiet portrait of Bram, the V on his hat).
  *
  * Opens /?shot=logo on the dev server, takes each variant's SVG as React draws it, strips the
  * app-only bits (classes, inline styles, aria), and writes:
