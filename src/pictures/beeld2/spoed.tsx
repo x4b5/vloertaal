@@ -19,7 +19,7 @@ export default {
   // phone: "Het heeft spoed." (The person calling of "bellen", with the alarm of the call.)
   'w.spoed': () => (
     <g>
-      <Bust who="bram" x={48} y={126} scale={0.8} emotion="worried" talk bold reach={[{ side: 'r', pose: 'hold', x: 79, y: 94, rotate: 2, scale: 0.72, mirror: true, elbow: [92, 123], hold: (
+      <Bust who="bram" look="l" x={48} y={126} scale={0.8} emotion="worried" talk bold reach={[{ side: 'r', pose: 'hold', x: 79, y: 94, rotate: 2, scale: 0.72, mirror: true, elbow: [92, 123], hold: (
         <g transform="rotate(4 74 62)">
           <rect x="66" y="40" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
           <rect x="68.6" y="44" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />

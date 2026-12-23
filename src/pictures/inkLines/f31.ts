@@ -8,7 +8,7 @@ export default {
   'w.blauweenvelop': '~Yv~X;~X1t4.3^6@tyq7ptTs~WkrIqcrMsNpMtpqqpsbwY2TxV1S0Q',
   'w.brief': '~Yj;<s8rxsxvuutxp&s9&7uvrtowq.s.q%qxowmums~WDq~WgsRpmqooomqYsIrHopqnum%cqWrQtmtoxp~Xtr',
   'w.controleren': '~Yd84rzv12uzt!q,x4tzp6l7rw~Xx~XxtyqxnvkunqopLMq&pxmxkvls~WGqioegomplrYsPq~WFsJuiwkzovq~Xut',
-  'w.deurwaarder': ',(~X.ruttssur{s2z~Xuqwjtrvr~X5wttxquqthsJsNqSsnpppqmtnyoqRsOq~WGsJtmvq ~Y?~Xsyuuttwr2n0ou4vwuy&r3xut0uruttzpus3pupsRrq$s0tur2qsPseroosmtnvoxqqWsUnrppsdpfqfnrfllnqountq4tultmtp3nurnnnjsiukuo',
+  'w.deurwaarder': ',(~X.ruttssur{s2z~Xuqwjtrvr~X5wttxquqthsJsNqSsnpppqmtnyoqRsOq~WGsJtmvq ~Y=~Xtxrwtsutws1nzou3vuuy5u8rzwtt0xst0pus3puksVrx^qvptlqjtdrdqpqpotmtpyptppZtRnrppsdqTqplshmlqppqmtnupxrvuwrtnwmznunuqlhrkvi',
   'w.garantie': '~Y!=uqut0/uxruquotPymoqnvhiplqjrdvW0ezmtlopmsmtp6h0m7l/p4q7vxi ~Zb~X2zs2xvwv0ryqwnzmwfxlrlptvwtuw5tvtwwsvr~XwmymtksuttvqyovosAsSqnqpnrksnvpuqsewGdknesptq7xtltosotoup-rkkplpkskuiwlyn ~X%~YPyrvstwvuuw4rxtvutxr1+sttsutum>n%orpomtoonunnnunpqtntYrUpRsnqpmqltnyowOsWdjnfrpuq8ysmunsnto ~YA~Yqu{urrlxNrlqq ~Ze~Yrr6u(xrrqsXrX',
   'w.herinnering': '~ZL8ytuuswrywvxyv4r1o5ryu5qvntqso:p(o&q7pyluJpFmJqlpooqlpqjyjmpqjzqqpkptqqppobnMa~V{smuq*n<kukyo~X7w1hyozqtluo',
   'w.inkomen': '~X14yryuzuxvwwx2tyt1yttupviwrupvnulqonZsXscppqppjpkmposnupwrthvhviwn2l ~Y%~X81s0v0zvwu3r1n2lx*qxtuusxrwusstr+s<q&pymuisMqQs~V{rnoomrLrCsluoqhtnupxp$s6qqqfrlqakllihqosmvpvr/64wtrokrptnvq&yutsuk85rmipkrdtmujwlxo',

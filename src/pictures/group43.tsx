@@ -118,13 +118,13 @@ function Rising() {
   return (
     <PoseFrame x={h[0]} y={h[1]} s={SIT_S}>
       {body(p.farArm)}
-      {thigh(p.farThigh)}
-      {shin(p.farShin)}
       {p.farShoe}
-      {shin(p.nearShin)}
+      {thigh(p.farUpper)}
+      {shin(p.farShin)}
       {p.nearShoe}
+      {shin(p.nearShin)}
       {body(p.body)}
-      {thigh(p.nearThigh)}
+      {thigh(p.nearUpper)}
       {body(p.nearArm)}
     </PoseFrame>
   );
@@ -149,8 +149,8 @@ export default {
           cheeks under it */}
       <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'open', x: 77.9, y: 85.7, rotate: -74, scale: 0.77, elbow: [92, 124], under: (
         <OnBust x={54} y={128} scale={0.92}>
-          <ellipse cx="49" cy="70.5" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
-          <ellipse cx="71" cy="68" rx="5.4" ry="4.4" fill={PAL.leaf} opacity=".75" />
+          <ellipse cx="50.4" cy="69.6" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
+          <ellipse cx="73.4" cy="68" rx="3" ry="4.4" fill={PAL.leaf} opacity=".75" />
         </OnBust>
       ) }]} />
       <path d="M90 24Q95 18 100 24T110 24M92 36Q96 31 100 36T108 36" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
@@ -175,8 +175,8 @@ export default {
     <g>
       <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
       <OnBust x={84} y={114} scale={0.56}>
-        <ellipse cx="42" cy="68" rx="9" ry="6" fill={PAL.red} opacity=".55" />
-        <ellipse cx="78" cy="68" rx="9" ry="6" fill={PAL.red} opacity=".55" />
+        <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
+        <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
       </OnBust>
       <path d="M104 26Q109 34 109 38A5 5 0 0 1 99 38Q99 34 104 26Z" fill={PAL.ice} />
       {/* The thermometer */}

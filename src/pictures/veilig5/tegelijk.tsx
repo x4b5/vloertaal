@@ -8,9 +8,9 @@ export default {
   'w.tegelijk': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />
-      <Box x={30} y={58} w={56} h={14} depth={7} />
-      <Figure who="jada" x={20} y={105} s={0.84} step={0.35} expr="pleased" near={[[13, -55], [17, -42]]} far={[[4, -56], [14, -45]]} />
-      <Figure who="bram" x={100} y={105} s={0.84} step={0.35} left expr="pleased" near={[[13, -55], [17, -42]]} far={[[4, -56], [14, -45]]} />
+      <Box x={30} y={55} w={56} h={14} depth={7} />
+      <Figure who="jada" x={22.6} y={105} s={0.84} step={0.35} expr="pleased" near={[[8, -57], [14, -45]]} far={[[12, -58], [12, -47]]} />
+      <Figure who="bram" x={97.4} y={105} s={0.84} step={0.35} left expr="pleased" near={[[8, -57], [14, -45]]} far={[[12, -58], [12, -47]]} />
       {/* Up, both at once */}
       <Arrow from={[42, 50]} to={[42, 26]} color={PAL.sky} width={5.4} head={10} />
       <Arrow from={[76, 50]} to={[76, 26]} color={PAL.sky} width={5.4} head={10} />

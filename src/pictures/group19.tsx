@@ -1,5 +1,6 @@
 import { useId, type JSX, type ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
 import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
@@ -29,7 +30,7 @@ function Person({ who, torso, over, x = 60, y = 110, scale = 0.7, expr = 'neutra
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
       {torso}
       <path d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" fill="#000" opacity=".13" />
-      <CastHead who={who} expr={expr} emotion={emotion} bold gaze={[0, 0]} />
+      <Kop who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
       {over}
     </g>
   );
@@ -120,7 +121,7 @@ export default {
       <Bust who="jada" x={60} y={124} scale={0.86} emotion="pain" bold />
       <InBust x={60} y={124} scale={0.86}>
         {/* Crossed plaster on her cheek (one on the forehead sat over her brow: left out) */}
-        <g transform="translate(73 71)">
+        <g transform="translate(50 69.6) scale(.8)">
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(40)" />
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(-40)" />
         </g>

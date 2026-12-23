@@ -41,7 +41,6 @@ export default {
             {p.legRim}
             {p.farArm}
             {p.farThigh}
-            {p.farShin}
             {p.farShoe}
           </PoseFrame>
           {/* The frame (a step-through city bike), the fork, the crank */}
@@ -55,7 +54,6 @@ export default {
           <PoseFrame x={HIP[0]} y={HIP[1]} s={S}>
             {p.body}
             {p.nearThigh}
-            {p.nearShin}
             {p.nearShoe}
             {p.nearArm}
           </PoseFrame>

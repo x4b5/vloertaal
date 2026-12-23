@@ -1,5 +1,6 @@
 import { useId } from 'react';
-import { CastHead, SOLID_V, type CharacterId } from './Characters';
+import { SOLID_V, type CharacterId } from './Characters';
+import { Kop } from './Kop';
 import { BUST_TORSO } from '../pictures/kit';
 
 /**
@@ -7,7 +8,7 @@ import { BUST_TORSO } from '../pictures/kit';
  * (the V of Vloertaal; he wears it on his hat in every lesson too).
  *
  *  - `full` (56 px and up, and the 192/512 app icons): Bram's own bust from the lessons
- *    (CastHead on BUST_TORSO, calm closed smile), the vest and collar at the bottom edge.
+ *    (Kop on BUST_TORSO, calm closed smile), the vest and collar at the bottom edge.
  *  - `small` (under 56 px: top bar, favicon): a drawing of its own for small sizes, not the head
  *    scaled down: Bram in style B in big shapes. The hat and the V fill the top half, the face has
  *    small eyes under a lid line and a calm smile, and the V has no bridge gap (it would only blur
@@ -52,13 +53,13 @@ function FullBust({ who, vest }: { who: CharacterId; vest: string }) {
     <g transform="translate(-27 -24) scale(1.45)">
       {/* The person's own clothes and collar, cut off by the bottom edge. */}
       {BUST_TORSO[who](vest)}
-      <CastHead who={who} expr="pleased" collar />
+      <Kop who={who} expr="pleased" collar />
     </g>
   );
 }
 
 /**
- * The small-size drawing, Bram in style B as in the lessons (CastHead): a big hard hat with the V
+ * The small-size drawing, Bram in style B as in the lessons (Kop): a big hard hat with the V
  * (shade, side ribs, a brim with its dark underside), a longer face with a jaw and a narrower chin,
  * small eyes under a lid line, a calm closed smile, and the hi-vis vest with its silver braces over
  * the blue shirt. Still only big shapes, so it reads at 16 and 32 px.

@@ -147,7 +147,7 @@ export default {
         {/* Bram kneeling at the board, setting the next tile */}
         <Pose who="bram" x={88} y={76} s={0.9} left lean={48} expr="pleased" gaze={[1, 0.6]}
           near={[[8, 30], [-14, 27]]} far={[[18, 12], [17, 31]]} nearFoot={85}
-          nearArm={[[22, 2], [39, 10]]} farArm={[[12, 2], [20, 10]]} />
+          nearArm={[[22, 2], [37, 9.4]]} farArm={[[12, 2], [20, 10]]} />
         <g transform="translate(-6 43) scale(.62)">{tile(49, 23, T + 10)}</g>
       </g>
     );

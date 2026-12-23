@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round">
       {/* The phone at his ear, in his hand: the flat hand behind it, seen from the side (pose "side"),
           the phone in front of the fingers; his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="henk" x={50} y={124} scale={0.7} expr="thinking" bold reach={[{ side: 'r', pose: 'side', x: 80, y: 96, rotate: -8, scale: 0.62, mirror: true, elbow: [88, 120], over: (
+      <Bust who="henk" look="l" x={50} y={124} scale={0.7} expr="thinking" bold reach={[{ side: 'r', pose: 'side', x: 80, y: 96, rotate: -8, scale: 0.62, mirror: true, elbow: [88, 120], over: (
         <g transform="rotate(-8 76 70)">
           <rect x="70" y="52" width="14" height="30" rx="3.5" fill={PAL.slateDark} />
           <rect x="72" y="55" width="10" height="23" rx="2" fill={PAL.slate} />

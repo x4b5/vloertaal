@@ -158,7 +158,7 @@ export default {
   'w.storen': () => (
     <g>
       {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'hold', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114], hold: (
+      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'hold', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114], hold: (
         <g transform="rotate(4 101 74)">
           <rect x="95" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
           <rect x="95" y="54" width="4" height="38" rx="2" fill={PAL.steel} />

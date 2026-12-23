@@ -4,7 +4,7 @@ export default {
   'w.afzuiging': '~ZV7{rtsttp.EsVrctivnxys47%&w0rvpwmuOrYstvyryvuwtvrvoyovlttwruox6stsuvr0!r+qvsuusur3ovmt~WbsKq~WpsNqUroponrhsntowp;s~Xyrritnuq/qolrltnxnolorlpnmpnrnukOqRroqooqnrnwi?Duqzqtixevkwmzn5m7p ~YL~Ynvruw3)rvqtltfnkzfyS1lrmoqltm+i4kimqosnuo',
   'w.bout': '~ZD~Xrxrwt$;typumvqvouoqkwpwnspqkvoxmrnuntrtqupsnqlwoxmrlwnwpsoqX5qsvwsvnwsvqyouX6kwlsmplhaWSFpnrosnyl(bwrwtxputwx)Ztmxrymtmtqvrxmtmuqurwnvluqvrwntmvqus',
   'w.brandwond': '~YD=xswwu0s8sdvmwpvrvsuusvr@ucsovoxpwtuuswj~X1r(p3o0l3ozrzwrvtuutvs$qtpslrBpRsqqpTvkxoursojgedgWkgkipksnunxowrwu57rhpbqNoVtmuovpwrvtuusvszrUuk',
-  'w.elektricien': '~ZI%zsztxvxxz4t7p2k3jylukulrdplomnnnmjojqksgsmzexlxozo ~YD~X$0ryt1wttutuwvtx8rwtwpvsvpzpvnurtpvotnqj2r7:zwuwv$Bwnwr5Pvouswusurwd(twqyY<l3ovlskoszrts7qtqsTsCqDsWqqqqptbrpsZviwmxo.hrckgnsnnrmnonhphvbwiuoso0kyn',
+  'w.elektricien': '~ZI%zsztxvxxz4t7p2k3jylukulrdplomnnnmjojqksgsmzexlxozo ~YB~X$zqztyvywtvutx7t9pwlvn9i6t19w3twuwv$Cwnwr5Pvouswusurwd(twqyd%l3m1ovlslpsxqws2qvptUsCqDsXqpqrmsfqntZujzkxo1p7msosdljnrnpqornmomfsoposmrmtnrowh1f1l',
   'w.gehoorbescherming': '~Yf+4s5v601zy2w2w9v90uyyvxtzr*s$p0mzjxjvaskqlpgioslpoopls~WYsnuoxpusyk0nrpnXmhmjlllmanorovcwgyh1k6q5zvyyuqxutttvr~X5rvpxmvlrlxgwargpjnkjojrQrTsktlvlyl0nwPvgxewlxl0l9k',
   'w.gereedschap': '~Yc)8t)xusuvswqznylsepk:rt2rvstswx6Dolrltlwnwqtsstpwwstmtqutuxrynxlud^pvptsx,q0uuutzs~X#m0kvCs~WppFtEqjonopmqbsPrUslwmwo(qjFtkuokOsmspwqvsttv4v9wsvvy#uq&tyEcnopqnuduo ~YR~YThrr21rzqth ~Yu~YTp12rsrsh',
   'w.kabel': '~Zcyvstuo4s4o5l4Y$xzw1u0syr5p1n2m0514x2r3lvstwqtmvtwvustruotkqjtkrgoZjbec2bybuYtjriqiohmXfklkijZnYsczY1d7e/h7n7r5s6u6x3z4dxethrksnngsnupvsv1truh ~Yh~YSksjukvkxnwoxqxrxw3126xyt1r1ozn4ixfriqlolkjaiip',

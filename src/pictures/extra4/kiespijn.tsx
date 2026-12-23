@@ -14,7 +14,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The swollen cheek: a round bulge over the face's edge, a little red; his hand laid flat
           against it, the palm on the cheek (the kit's "side"), the elbow down and out (6 December 2026) */}
-      <Bust who="henk" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold reach={[{ side: 'r', pose: 'side', x: 76, y: 104, rotate: -9, scale: 0.72, mirror: true, elbow: [88, 130], hold: <>
+      <Bust who="henk" look="l" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold reach={[{ side: 'r', pose: 'side', x: 76, y: 104, rotate: -9, scale: 0.72, mirror: true, elbow: [88, 130], hold: <>
         <ellipse cx="62.5" cy="81" rx="9" ry="10.5" fill={SKIN.henk[0]} />
         <ellipse cx="61.5" cy="82" rx="6.2" ry="7" fill={PAL.blush} opacity=".55" />
       </> }]} />

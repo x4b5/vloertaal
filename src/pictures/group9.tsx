@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { CastHead, type CharacterId } from '../components/Characters';
+import type { CharacterId } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Arrow, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
@@ -59,7 +60,7 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
   return (
     <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
       {torso}
-      <CastHead who={who} expr={expr} />
+      <Kop who={who} expr={expr} />
     </g>
   );
 }

@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { PAL } from '../kit';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Bust } from '../bust';
 
 export default {
@@ -25,7 +25,7 @@ export default {
         <g transform="translate(64.6 2) scale(0.46)">
           <path d="M20 134C20 110 38 98 60 98C82 98 100 110 100 134Z" fill={PAL.orange} />
           <path d="M44 98L52 134M76 98L68 134" stroke={PAL.silver} strokeWidth="6" />
-          <CastHead who="bram" expr="pleased" bold />
+          <Kop who="bram" expr="pleased" />
         </g>
       </g>
     </g>

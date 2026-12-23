@@ -208,9 +208,9 @@ export default {
         <Motion x={14} y={70} dir={180} spread={24} n={2} len={8} gap={4} color={PAL.line} width={3} />
       </Move>
       <Move kind="from" dx={-46}>
-        <CastFigure who="jada" x={30} y={104} s={0.62} step={0.9} />
-        <CastFigure who="amina" x={52} y={104} s={0.62} step={0.9} />
-        <CastFigure who="bram" x={74} y={104} s={0.62} step={0.9} />
+        <CastFigure who="jada" x={27} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
+        <CastFigure who="amina" x={51} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
+        <CastFigure who="bram" x={75} y={104} s={0.62} step={0.9} near={[[13, -59], [13.6, -64]]} far={[[-12, -60], [-13, -48.6]]} />
       </Move>
     </g>
   ),

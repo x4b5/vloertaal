@@ -22,8 +22,8 @@ export default {
       <Arrow from={[46, 34]} to={[36, 34]} color={PAL.white} width={3.6} head={6.4} />
       <circle cx="30" cy="34" r="3.4" fill={PAL.white} />
       {/* The boy and Jada, hand in hand */}
-      <LostBoy x={64} y={104} s={0.74} reach={[19, -36]} />
-      <Figure who="jada" x={94} y={104} s={0.8} step={0} left expr="pleased" gaze={[-1, 0.4]} near={[[14, -54], [16.4, -36.6]]} />
+      <LostBoy x={64} y={104} s={0.74} reach={[19.6, -41]} />
+      <Figure who="jada" x={94} y={104} s={0.8} step={0} left expr="pleased" gaze={[-1, 0.4]} near={[[14, -54], [16, -42.4]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

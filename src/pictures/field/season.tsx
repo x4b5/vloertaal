@@ -112,7 +112,7 @@ export default {
       <FieldPlant x={100} y={98} />
       <Ground cx={52} cy={99} rx={20} ry={2.6} />
       <Figure who="jada" x={50} y={99} s={0.88} step={0.25} expr="pleased" gaze={[1, 0]}
-        near={[[15, -57], [25, -54]]} far={[[8, -59], [18, -56]]}
+        near={[[10, -58], [23.4, -54]]} far={[[8, -59], [18, -56]]}
       >
         <FruitBox x={8} y={-60} w={30} h={13} />
       </Figure>
@@ -192,14 +192,14 @@ export default {
       <FieldPlant x={102} y={70} s={0.6} />
       <Pose who="amina" x={72} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
-        nearArm={[[30, 6], [32, 19]]} farArm={[[26, 6], [27, 19]]} />
+        nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
       <Pose who="bram" x={98} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
-        nearArm={[[30, 6], [32, 19]]} farArm={[[26, 6], [27, 19]]} />
+        nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
       {/* Henk in front */}
       <Ground cx={36} cy={105} rx={22} ry={3} />
       <Figure who="henk" x={34} y={105} s={0.96} step={0.2} expr="neutral" gaze={[1, 0]}
-        near={[[22, -70], [34, -76]]} far={[[6, -58], [12, -52]]}
+        near={[[4, -58], [13, -52]]} far={[[18, -72], [30.4, -76]]}
       >
         {/* The clipboard held against his chest */}
         <g transform="rotate(-8 6 -60)">

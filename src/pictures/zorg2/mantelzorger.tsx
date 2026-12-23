@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
 
@@ -26,7 +26,7 @@ export default {
           shoulder (pose "side", 6 December 2026) */}
       <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 83.6, y: 90.9, rotate: 130, scale: 0.56, fore: 15 }]} />
       <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
-        <CastHead who="henk" expr="pleased" />
+        <Kop who="henk" expr="pleased" />
       </g>
     </g>
   ),

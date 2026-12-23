@@ -130,7 +130,7 @@ export default {
     <g>
       {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge); his
           arm from the shoulder brings it up, the elbow down and out (6 December 2026) */}
-      <Bust who="henk" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, mirror: true, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true }, hold: (
+      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, mirror: true, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true }, hold: (
         <g transform="rotate(4 76 60)">
           <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
           <rect x="70.6" y="42" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />
