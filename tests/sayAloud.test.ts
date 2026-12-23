@@ -682,4 +682,10 @@ describe('Bram on the word card (Xavier, 23 December 2026)', () => {
     const poses = readFileSync('src/components/Characters.tsx', 'utf8').split('const POSES:')[1].split('function poseFor')[0];
     expect(poses.match(/yourTurn: \{/g)).toHaveLength(4);
   });
+  it('steps back on the learner\'s turn, and the line comes forward (Xavier: "een stap terug")', () => {
+    const css = readFileSync('src/styles.css', 'utf8');
+    expect(src).toContain("intro-say${myTurn ? ' is-mine' : ''}");
+    expect(css).toMatch(/\.intro-say\.is-mine > \.intro-bram \{ transform: [^}]*scale\(0\.7\)/);
+    expect(css).toMatch(/\.intro-say:not\(\.is-mine\) > \.say-aloud \{ scale: 0\.92/);
+  });
 });

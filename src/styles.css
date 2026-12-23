@@ -6339,11 +6339,20 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* The button has its own row: the picture never runs under it. */
 .intro-card:has(> .intro-time-btn) { padding-top: 58px; }
 /* Bram, small, under the picture at the start side, with "Zeg het hardop" beside him as what he says.
-   He stands in for the lips there, so the line has one sign. */
-.intro-say { display: flex; align-items: center; gap: 10px; margin-top: 10px; padding-inline-start: 6px; }
-.intro-bram { flex: none; }
-.intro-say > .say-aloud { flex: 1 1 auto; margin: 0; max-width: none; justify-content: flex-start; }
+   He stands in for the lips there, so the line has one sign.
+   Who has the turn stands in front (Xavier, 23 December 2026: "een stap terug"): he steps forward to
+   say the word; on the learner's turn he steps back and the line comes forward; then he steps
+   forward again and says it once more, and the line steps back. */
+.intro-say { display: flex; align-items: center; gap: 10px; margin-top: 8px; padding-inline-start: 4px; }
+.intro-bram { flex: none; transform-origin: 50% 70%; transition: transform 0.4s var(--ease-out); }
+.intro-say > .say-aloud { flex: 1 1 auto; margin: 0; max-width: none; justify-content: flex-start; border: 2px solid transparent; transition: scale 0.4s var(--ease-out), opacity 0.4s var(--ease-out), border-color 0.4s var(--ease-out); }
 .intro-say > .say-aloud > .icon { display: none; }
+.intro-say.is-mine > .intro-bram { transform: translateY(-8px) scale(0.7); }
+.intro-say.is-mine > .say-aloud { border-color: var(--yellow); }
+.intro-say:not(.is-mine) > .say-aloud { scale: 0.92; opacity: 0.75; }
+/* The colleague of "Zeg het zo" and "Wat zeg je?" takes the same step back on the learner's turn. */
+:is(.tip-char, .say-turn-chat .chat-them .chat-char) > .ch { transform-origin: 50% 70%; transition: transform 0.4s var(--ease-out); }
+:is(.tip-char, .say-turn-chat .chat-them .chat-char) > .ch-yourTurn { transform: translateY(-4px) scale(0.8); }
 .build-earlier { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0 0 4px; font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
 .build-earlier-nl { font-size: 0.82rem; font-weight: 400; }
 .icon-btn.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
@@ -6354,7 +6363,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   .intro-card { gap: 7px; }
   .intro-card:has(> .intro-time-btn) { padding-top: 54px; padding-bottom: 12px; }
   .intro-say { margin-top: 6px; }
-  .intro-bram { width: 58px; height: 68px; }
+  .intro-bram { width: 72px; height: 84px; }
   .intro-card svg.emoji-xl { width: 88px; height: 88px; }
 }
 .wt-bar { display: flex; gap: 3px; height: 34px; margin: 6px 0 0; }

@@ -351,8 +351,8 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
           once the Dutch word is there (before, its place is kept). */}
       {!dutchUi(lang) && (
-        <div className="intro-say">
-          <Character who="bram" className="intro-bram" mood={myTurn ? 'yourTurn' : 'tells'} talking={bramTalks && !myTurn} size={84} />
+        <div className={`intro-say${myTurn ? ' is-mine' : ''}`}>
+          <Character who="bram" className="intro-bram" mood={myTurn ? 'yourTurn' : 'tells'} talking={bramTalks && !myTurn} size={104} />
           {nlShown
             ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} onTurn={setMyTurn} />
             : <SayAloudLine shown={null} pulse={0} lang={lang} />}
