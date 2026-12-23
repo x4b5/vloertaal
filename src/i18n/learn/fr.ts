@@ -462,6 +462,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "On te demande comment ça va à l’école : ce qui va bien, et ce qui est difficile.", // nieuw, nalezen
     'c.towork.a.why': "On te demande dans quel secteur : la technique, et le métier que tu avais avant.", // nieuw, nalezen
     'c.passon.a.why': "On te demande si quelque chose a changé : oui, tu travailles maintenant, et combien d’heures.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "On te demande d’où tu viens : ton pays, et où tu habites maintenant.", // nieuw, nalezen
+    'c.myfamily.a.why': "On te demande si tu as des frères ou des sœurs : oui, et combien.", // nieuw, nalezen
+    'c.together.a.why': "On te demande ce que tu fais ce week-end : chez qui tu vas, et la nouvelle.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "On te demande ce que tu manges : tu le dis, et tu demandes la même chose.", // nieuw, nalezen
+    'c.supermarket.a.why': "On te demande si tu veux le ticket : oui, et tu demandes un sac.", // nieuw, nalezen
+    'c.clothes.a.why': "On te demande si tu as besoin d’aide : oui, et ce que tu cherches.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "On te demande à quelle heure tu commences : l’heure, et comment tu viens.", // nieuw, nalezen
+    'c.months1.a.why': "On te demande ton anniversaire : le mois, et tu demandes la même chose.", // nieuw, nalezen
+    'c.months2.a.why': "On te demande quand sont tes vacances : le mois, et combien de temps.", // nieuw, nalezen
+    'c.bignumbers.a.why': "On te demande combien il y en a : le nombre, et que tu as vérifié.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "On te demande depuis quand : combien de jours, et que ça empire.", // nieuw, nalezen
+    'c.gpvisit.a.why': "On te demande si tu prends des médicaments : oui, combien et quand.", // nieuw, nalezen
+    'c.pregnancy.a.why': "On te demande quand le bébé arrive : le mois, et que c’est le premier.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "On te demande si tu es sur la liste : oui, et depuis quand.", // nieuw, nalezen
+    'c.rentproblem.a.why': "On te demande quel est le problème : ce que tu vois et où, avec des photos.", // nieuw, nalezen
+    'c.energybill.a.why': "On te demande pourquoi la facture est élevée : tu donnes la raison.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "On te demande ton DigiD : non, parce qu’il est seulement à toi.", // nieuw, nalezen
+    'c.childmoney.a.why': "On te demande ton revenu : tu ne sais pas exactement, donc tu l’estimes.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "On te demande si ça va à la maison : non, et tu veux parler.", // nieuw, nalezen
+    'c.safehelp.a.why': { m: "On te demande si quelqu’un doit venir : oui, tu préfères ne pas être seul.", f: "On te demande si quelqu’un doit venir : oui, tu préfères ne pas être seule.", x: "On te demande si quelqu’un doit venir : oui, tu préfères ne pas être sans personne." }, // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "On te demande ce qu’est ce bruit : une alerte, et ce qu’il faut faire.", // nieuw, nalezen
+    'c.emergencykit.a.why': "On te demande si tu as un kit d’urgence : oui, et ce qu’il y a dedans.", // nieuw, nalezen
   },
 };
 

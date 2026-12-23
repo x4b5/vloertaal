@@ -61,6 +61,8 @@ export const TRACK_TWINS: readonly (readonly [taal: string, regels: string])[] =
   ['u.feast', 'r.tijd'],
   // De klantmanager (21 December 2026): bijstand and new work in the rules of money.
   ['u.caseworker', 'r.geld'],
+  // DigiD en toeslagen (23 December 2026): the allowances in the rules of money.
+  ['u.digid', 'r.geld'],
   // The sectors' own topics.
   ['u.warehouse', 'r.warehouse'],
   ['u.delivery', 'r.warehouse'],

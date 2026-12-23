@@ -7,7 +7,7 @@ import { LOAD_ERROR } from './lib/errors';
  * Screens a learner does not need on the first open, each in a file of its own, so the app's
  * main file is smaller on a slow phone connection: Settings, the pocket card, the day-streak
  * milestone with the reminder and home-screen pages and the backup (Milestone, Keep), the
- * coaches' page and the owner's admin page.
+ * coaches' page, the test "Wat ken je al?" and the owner's admin page.
  *
  * Calm, never a spinner:
  *  - main.tsx renders the first screen once its file is here (with the help language), so the
@@ -50,10 +50,12 @@ const certificate = part(() => import('./components/Certificate'));
 const scene = part(() => import('./components/Scene'));
 /** "Het verhaal": its screens and the Dutch story itself (src/content/verhaal.ts). */
 const story = part(() => import('./components/Verhaal'));
-const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate, story];
+/** "Wat ken je al?": the test, its offer, result and page; its line on the home is in ToetsHomeLine.tsx. */
+const toets = part(() => import('./components/Toets'));
+const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate, story, toets];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -146,6 +148,10 @@ export const CoachCardScreen = screen(certificate, (m) => m.CoachCardScreen, 'Co
 export const StoryScreen = screen(story, (m) => m.StoryScreen, 'StoryScreen');
 export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
+export const ToetsOfferPage = screen(toets, (m) => m.ToetsOfferPage, 'ToetsOfferPage');
+export const ToetsPage = screen(toets, (m) => m.ToetsPage, 'ToetsPage');
+export const ToetsPlayer = screen(toets, (m) => m.ToetsPlayer, 'ToetsPlayer');
+export const ToetsResult = screen(toets, (m) => m.ToetsResult, 'ToetsResult');
 
 let start: Promise<void> = Promise.resolve();
 

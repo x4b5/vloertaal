@@ -30,9 +30,10 @@ const DIGIT: Readonly<Record<string, string>> = {
   '9': 'M9 -4Q9 4 0 4Q-9 4 -9 -4.5Q-9 -13 0 -13Q9 -13 9 -4V3Q9 13 0 13Q-5 13 -8 10',
 };
 
-/** A yellow label with a number in big dark digits (two digits). */
-function NumberLabel({ digits }: { digits: string }) {
-  const gap = 34;
+/** A yellow label with a number in big dark digits (two digits; three or four a little smaller). */
+export function NumberLabel({ digits }: { digits: string }) {
+  const gap = [34, 34, 34, 29, 22][digits.length] ?? 34;
+  const size = [1.55, 1.55, 1.55, 1.3, 0.98][digits.length] ?? 1.55;
   const x0 = 60 - ((digits.length - 1) * gap) / 2;
   return (
     <g>
@@ -44,7 +45,7 @@ function NumberLabel({ digits }: { digits: string }) {
         <path
           key={i}
           d={DIGIT[d]}
-          transform={`translate(${x0 + i * gap} 61) scale(1.55)`}
+          transform={`translate(${x0 + i * gap} 61) scale(${size})`}
           fill="none"
           stroke={PAL.ink}
           strokeWidth="5.2"

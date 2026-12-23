@@ -464,6 +464,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Питат как върви в училището: какво върви добре и какво е трудно.", // nieuw, nalezen
     'c.towork.a.why': "Питат в кой бранш: техническия, и каква работа имаше преди.", // nieuw, nalezen
     'c.passon.a.why': "Питат дали нещо се е променило: да, вече работиш, и колко часа.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Питат те откъде си: твоята страна и къде живееш сега.", // nieuw, nalezen
+    'c.myfamily.a.why': "Питат те имаш ли братя или сестри: да, и колко.", // nieuw, nalezen
+    'c.together.a.why': "Питат те за уикенда: при кого отиваш и каква е новината.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Питат те какво ядеш: казваш го и питаш същото.", // nieuw, nalezen
+    'c.supermarket.a.why': "Питат те искаш ли бележката: да, и молиш за торбичка.", // nieuw, nalezen
+    'c.clothes.a.why': "Питат те трябва ли ти помощ: да, и какво търсиш.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Питат те кога започваш: часът и как идваш.", // nieuw, nalezen
+    'c.months1.a.why': "Питат те за рождения ти ден: месецът, и питаш същото.", // nieuw, nalezen
+    'c.months2.a.why': "Питат те кога е почивката ти: месецът и колко време.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Питат те колко са: числото, и че е проверено.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Питат те откога: колко дни, и че става по-зле.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Питат те вземаш ли лекарства: да, колко и кога.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Питат те кога ще се роди бебето: месецът, и че е първо.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Питат те дали си в списъка: да, и откога.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Питат те какъв е проблемът: какво виждаш и къде, със снимки.", // nieuw, nalezen
+    'c.energybill.a.why': "Питат те защо сметката е висока: казваш причината.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Искат ти DigiD: не, защото е само твой.", // nieuw, nalezen
+    'c.childmoney.a.why': "Питат те за дохода ти: не знаеш точно, затова го преценяваш.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Питат те как е вкъщи: не е добре и искаш да говориш.", // nieuw, nalezen
+    'c.safehelp.a.why': "Питат те дали някой да дойде с теб: да, предпочиташ да си с някого.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Питат те какъв е шумът: предупреждение, и какво да се прави.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Питат те за авариен пакет: да, и какво има в него.", // nieuw, nalezen
   },
 };
 

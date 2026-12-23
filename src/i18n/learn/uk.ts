@@ -464,6 +464,36 @@ const t: CultureTranslation = {
     'c.langroute.a.why': "Питають, як справи в школі: що йде добре, а що важко.", // nieuw, nalezen
     'c.towork.a.why': "Питають, у якій галузі: у технічній, і яка в тебе була професія.", // nieuw, nalezen
     'c.passon.a.why': "Питають, чи щось змінилося: так, тепер ти працюєш, і скільки годин.", // nieuw, nalezen
+    // "Jezelf en je familie" (u.family, 23 December 2026).
+    'c.aboutme.a.why': "Питають, звідки ти: твоя країна і де ти живеш тепер.", // nieuw, nalezen
+    'c.myfamily.a.why': "Питають про братів і сестер: так, і скільки.", // nieuw, nalezen
+    'c.together.a.why': "Питають про твої вихідні: до кого ти йдеш і яка новина.", // nieuw, nalezen
+    // "Boodschappen en kleren" (u.groceries, 23 December 2026).
+    'c.foodday.a.why': "Питають, що ти їси: кажеш і питаєш те саме.", // nieuw, nalezen
+    'c.supermarket.a.why': "Питають, чи потрібен чек: так, і просиш пакет.", // nieuw, nalezen
+    'c.clothes.a.why': "Питають, чи потрібна допомога: так, і що ти шукаєш.", // nieuw, nalezen
+    // "Tijd, maanden en getallen" (u.clock, 23 December 2026).
+    'c.clocktime.a.why': "Питають, о котрій ти починаєш: година і як ти приїдеш.", // nieuw, nalezen
+    'c.months1.a.why': "Питають про твій день народження: місяць, і питаєш те саме.", // nieuw, nalezen
+    'c.months2.a.why': "Питають, коли твоя відпустка: місяць і як довго.", // nieuw, nalezen
+    'c.bignumbers.a.why': "Питають, скільки їх: число, і що ти його перевіряєш.", // nieuw, nalezen
+    // "Bij de dokter" (u.doctor, 23 December 2026).
+    'c.symptoms.a.why': "Питають, відколи: скільки днів, і що стає гірше.", // nieuw, nalezen
+    'c.gpvisit.a.why': "Питають, чи приймаєш ти ліки: так, скільки й коли.", // nieuw, nalezen
+    'c.pregnancy.a.why': "Питають, коли народиться дитина: місяць, і що вона перша.", // nieuw, nalezen
+    // "Een huis zoeken en houden" (u.findhome, 23 December 2026).
+    'c.homesearch.a.why': "Питають, чи ти в списку: так, і відколи.", // nieuw, nalezen
+    'c.rentproblem.a.why': "Питають, яка проблема: що ти бачиш і де, з фото.", // nieuw, nalezen
+    'c.energybill.a.why': "Питають, чому рахунок високий: ти називаєш причину.", // nieuw, nalezen
+    // "DigiD en toeslagen" (u.digid, 23 December 2026).
+    'c.digidlogin.a.why': "Просять твій DigiD: ні, бо він лише твій.", // nieuw, nalezen
+    'c.childmoney.a.why': "Питають про твій дохід: точно не знаєш, тож кажеш приблизно.", // nieuw, nalezen
+    // "Veilig thuis" (u.safehome, 23 December 2026).
+    'c.homesafe.a.why': "Питають, як удома: не добре, і ти хочеш поговорити.", // nieuw, nalezen
+    'c.safehelp.a.why': "Питають, чи хтось має піти з тобою: так, краще піти з кимось.", // nieuw, nalezen
+    // "Noodsituaties" (u.alert, 23 December 2026).
+    'c.nlalert.a.why': "Питають, що це за шум: попередження, і що робити зараз.", // nieuw, nalezen
+    'c.emergencykit.a.why': "Питають про аварійний набір: так, і що в ньому є.", // nieuw, nalezen
   },
 };
 

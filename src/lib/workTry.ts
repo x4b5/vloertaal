@@ -50,6 +50,8 @@ export const TODAY: ReadonlySet<string> = new Set([
   'l.hello', 'l.understand', 'l.howto', 'l.mayask', 'l.putdown', 'l.fillempty', 'l.order', 'l.translate', 'l.understood',
   'l.keeplearning', 'l.lift', 'l.task', 'l.donetoday', 'l.listen', 'l.getfeedback', 'l.easy', 'l.plain', 'l.mustmay', 'l.diploma',
   'l.goingto', 'l.checklist', 'l.review', 'rg.zl.l.2',
+  // Daily life (23 December 2026): the break, the canteen, a time and a week number.
+  'l.aboutme', 'l.foodday', 'l.clocktime', 'l.months2',
   // The sectors: something that comes up on most days.
   'l.directions', 'l.loading', 'l.shovel', 'l.goodsin', 'l.truckload', 'l.drivetimes',
   'l.measure', 'l.measures', 'l.tiletools', 'l.brick', 'l.wood', 'l.square', 'l.screw', 'l.fix', 'l.packing', 'l.metalwork', 'l.tyres', 'l.brakes',
