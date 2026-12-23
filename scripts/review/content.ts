@@ -24,6 +24,7 @@ import type { Lesson, Unit } from '../../src/content/types';
 import { ADVICE_LINE, ABUSE_LINE } from '../../src/content/workTips';
 import { BE_ADVICE_LINE, BE_ABUSE_LINE } from '../../src/lib/tipText';
 import { KLANKEN, klankHowId } from '../../src/content/klankMond';
+import { HARD, klankTipId, TIPS } from '../../src/lib/wordKlank';
 import klankNl from '../../src/i18n/sounds/nl';
 
 // The region's own file, as if a learner had chosen it (the app loads it only then).
@@ -138,6 +139,11 @@ export function idIndex(): Map<string, IdInfo> {
   for (const k of KLANKEN) {
     const nl = klankNl.gloss[klankHowId(k.id)];
     add(klankHowId(k.id), { nl: typeof nl === 'string' ? nl : '', en: k.how, waar: `Hoe zeg je het? › ${k.also ? `${k.letters} / ${k.also}` : k.letters} › uitleg`, rank: 1 });
+  }
+  // The one-line tip about a hard sound on a word card (src/lib/wordKlank.ts); {k} is the letters in the word.
+  for (const sound of HARD) {
+    const nl = klankNl.gloss[klankTipId(sound)];
+    add(klankTipId(sound), { nl: typeof nl === 'string' ? nl : '', en: TIPS[sound], waar: `Woordkaart › tip bij de klank ${sound}`, rank: 1 });
   }
 
   // "Het verhaal" (src/content/verhaal.ts): the lines in the order of the story, and its screens' few texts.

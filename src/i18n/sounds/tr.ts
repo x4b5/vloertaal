@@ -74,6 +74,12 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Ağzın yarı açık, dudakların yuvarlak başla. Sonra dudaklarını küçült, “uu” sesine kadar. Dudakların yuvarlak kalır.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Ağzın yarı açık, dudakların yayvan başla. Sonra ağzını neredeyse kapat, “ie” sesine kadar.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Ağzın açık başla. Sonra dudaklarını küçük ve yuvarlak yap, “oe” sesine kadar.', // nieuw, nalezen // nagelezen AI 28 nov
+    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
+    'k.tip.ui': "“{k}” sesine dikkat: dudakların sonuna kadar yuvarlak kalır.", // nieuw, nalezen
+    'k.tip.eu': "“{k}” sesine dikkat: dudaklar yuvarlak, dil önde.", // nieuw, nalezen
+    'k.tip.uu': "“{k}” sesine dikkat: dudaklar öpücük verir gibi, dil önde.", // nieuw, nalezen
+    'k.tip.ij': "“{k}” sesine dikkat: dudaklar yayvan, gülümser gibi.", // nieuw, nalezen
+    'k.tip.g': "“{k}” sesine dikkat: ağzın arkasında, hava ile.", // nieuw, nalezen
   },
 };
 export default t;
