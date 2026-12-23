@@ -31,9 +31,9 @@ export default {
       <g transform="translate(20 66) rotate(-90)">
         <Bust who="amina" x={0} y={44} scale={0.56} emotion="worried" bold />
       </g>
-      <path d="M50 62Q50 54 58 54H104Q110 54 110 60V94H50Z" fill={PAL.purpleLight} />
-      <path d="M50 62Q50 54 58 54H64V94H50Z" fill={PAL.white} opacity=".35" />
-      <path d="M88 54H104Q110 54 110 60V94H88Z" fill={PAL.purple} opacity=".35" />
+      <path d="M50 63Q50 53 59 53C74 53.6 86 62 102 65Q110 66.4 110 72V94H50Z" fill={PAL.purpleLight} />
+      <path d="M50 63Q50 53 59 53H64V94H50Z" fill={PAL.white} opacity=".35" />
+      <path d="M88 61.6L102 65Q110 66.4 110 72V94H88Z" fill={PAL.purple} opacity=".35" />
       <Clock cx={84} cy={30} r={17} hour={3} minute={0} />
       <path d="M30 12A11 11 0 1 0 40 30A8.6 8.6 0 1 1 30 12Z" fill={PAL.yellow} />
     </g>

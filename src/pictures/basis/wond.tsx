@@ -10,10 +10,10 @@ export default {
     <g>
       {/* The hand at the end of the arm, flat, seen from the side, palm down, fingers to the right
           (5 December 2026, pose "side") */}
-      <Hand pose="side" x={80} y={66} rotate={90} scale={0.76} skin={SK} />
+      <Hand pose="side" x={74} y={66} rotate={90} scale={0.9} skin={SK} />
       {/* The forearm, tapering to the wrist */}
       <Shade color={SK[1]} opacity={0.9} at={[56, 84, 66, 9]}>
-        <path d="M22 50Q52 50 82 58L82 74Q52 82 22 82Z" fill={SK[0]} />
+        <path d="M22 50Q50 51 76 58.8L76 73Q50 81 22 82Z" fill={SK[0]} />
       </Shade>
       {/* Sleeve with cuff */}
       <path d="M6 44H26V88H6Z" fill={PAL.blue} />

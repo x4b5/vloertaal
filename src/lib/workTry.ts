@@ -20,6 +20,11 @@ import { joinGelukt, type Progress } from './progress';
  * - Werkregels: the lesson's "Zo zeg je het" sentence (one without a name); the moment is its
  *   context (Dutch only).
  * Never a sentence with someone's name in it (hasName).
+ *
+ * Only a sentence of an ordinary working day is one to try "today" (TODAY). The others (calling in
+ * sick, a fire, the last day of a job, the doctor) say "Onthoud deze zin voor als het nodig is" on
+ * the same card, and "Gelukt?" does not ask about them (the owner, 23 December 2026: "Your job ends
+ * on Friday" under "Try it at work today" read as strange, and as bad news).
  */
 export interface WorkTryLine {
   id: string;
@@ -30,7 +35,36 @@ export interface WorkTryLine {
   when?: { id: string; en: string };
   /** The moment in Werkregels, in Dutch (the model step's context). */
   whenNl?: string;
+  /** Fits an ordinary working day (TODAY): "Probeer het vandaag". Without it: "Onthoud deze zin". */
+  today?: true;
 }
+
+/**
+ * The lessons whose moment and sentence both fit an ordinary working day, with nothing gone wrong:
+ * asking for help, a new task, a customer with a question. A lesson that is not here gets "Onthoud
+ * deze zin", so a new lesson is never wrong by default. A Belgian rules lesson ("r.be.l.…")
+ * follows its Dutch twin.
+ */
+export const TODAY: ReadonlySet<string> = new Set([
+  // Any work: understanding, asking, the next task.
+  'l.hello', 'l.understand', 'l.howto', 'l.mayask', 'l.putdown', 'l.fillempty', 'l.order', 'l.translate', 'l.understood',
+  'l.keeplearning', 'l.lift', 'l.task', 'l.donetoday', 'l.listen', 'l.getfeedback', 'l.easy', 'l.plain', 'l.mustmay', 'l.diploma',
+  'l.goingto', 'l.checklist', 'l.review', 'rg.zl.l.2',
+  // Daily life (23 December 2026): the break, the canteen, a time and a week number.
+  'l.aboutme', 'l.foodday', 'l.clocktime', 'l.months2',
+  // The sectors: something that comes up on most days.
+  'l.directions', 'l.loading', 'l.shovel', 'l.goodsin', 'l.truckload', 'l.drivetimes',
+  'l.measure', 'l.measures', 'l.tiletools', 'l.brick', 'l.wood', 'l.square', 'l.screw', 'l.fix', 'l.packing', 'l.metalwork', 'l.tyres', 'l.brakes',
+  'l.client', 'l.washing', 'l.nappies', 'l.mealtime', 'l.petowner',
+  'l.kitchen', 'l.service', 'l.rush', 'l.rawcooked', 'l.pass', 'l.bill', 'l.buffet', 'l.linen', 'l.knock',
+  'l.cleaning', 'l.dosing', 'l.shophelp', 'l.returns', 'l.facing', 'l.greetvisitor', 'l.checkfirst',
+  'l.reception', 'l.visitors', 'l.moving', 'l.access', 'l.sowing', 'l.vegetables',
+  // Werkregels.
+  'r.l.start.3', 'r.l.afronden.1', 'r.l.stage.2', 'r.l.samen.1', 'r.l.samen.2', 'r.l.duurzaam.1', 'r.l.digitaal.3',
+  'r.l.care.1', 'r.l.care.2', 'r.l.horeca.2', 'r.l.techniek.2', 'r.l.winkel.1', 'r.l.winkel.2', 'r.l.afval.1', 'rg.zl.r.l.4',
+]);
+
+const forToday = (lessonId: string) => (TODAY.has(lessonId.replace(/^r\.be\.l\./, 'r.l.')) ? { today: true as const } : {});
 
 /** A sentence short enough to keep in mind for the day (one or two short sentences). */
 export const WORK_TRY_MAX_WORDS = 12;
@@ -91,11 +125,11 @@ export function workTryLine(lessonId: string): WorkTryLine | undefined {
     const line = tipLine(lessonId, tip.phrase, tip.id);
     if (!line || !fits(line.nl)) return undefined;
     // "Which is right?" situations ask about the meaning of a line, not a moment to speak.
-    return { id: line.id, nl: line.nl, en: line.en, ...(situation.ask === 'which' ? {} : { when: { id: situation.id, en: situation.en } }) };
+    return { id: line.id, nl: line.nl, en: line.en, ...(situation.ask === 'which' ? {} : { when: { id: situation.id, en: situation.en } }), ...forToday(lessonId) };
   }
   const steps = findLesson(lessonId, 'regels')?.lesson.steps ?? [];
   const model = steps.find((s): s is Extract<typeof s, { kind: 'model' }> => s.kind === 'model' && fits(s.nl) && !hasName(s.nl));
-  return model ? { id: model.id, nl: model.nl, en: '', whenNl: model.context } : undefined;
+  return model ? { id: model.id, nl: model.nl, en: '', whenNl: model.context, ...forToday(lessonId) } : undefined;
 }
 
 /** The day the card last showed, on this device only (a lost value only shows it once more). */
@@ -121,7 +155,8 @@ export function workTryFor(lessonId: string, first: boolean, today: string): Wor
   dayMemory = today;
   try {
     localStorage.setItem(KEY, today);
-    localStorage.setItem(ASK_KEY, JSON.stringify({ lesson: lessonId, day: today }));
+    // A sentence to remember is not asked about, and leaves an earlier question as it is.
+    if (line.today) localStorage.setItem(ASK_KEY, JSON.stringify({ lesson: lessonId, day: today }));
   } catch {
     // Private mode: remembered for this visit only (and no "Gelukt?" on a later day).
   }
@@ -150,7 +185,9 @@ export function geluktDue(today: string): WorkTryLine | undefined {
     return undefined;
   }
   if (!asked || typeof asked.lesson !== 'string' || typeof asked.day !== 'string' || asked.day >= today) return undefined;
-  return workTryLine(asked.lesson);
+  // A question kept from before 23 December 2026 can be about a sentence that is not for "today".
+  const line = workTryLine(asked.lesson);
+  return line?.today ? line : undefined;
 }
 
 /**

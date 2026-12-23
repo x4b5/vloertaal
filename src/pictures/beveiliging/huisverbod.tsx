@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Figure } from '../bust';
+import { Ground, PAL, Shine } from '../kit';
 
 export default {
   // "het huisverbod": the ban (you may not come in here any more) — a shop's glass entrance door with a
@@ -18,16 +19,15 @@ export default {
       <rect x="27" y="47" width="26" height="10" rx="2" fill={PAL.white} />
       <Shine d="M25 44Q28 36 35 33" width={2.6} opacity={0.5} />
       {/* The banned person walks off */}
-      <path d="M86 76L80 102M92 76L100 102" stroke={PAL.slateDark} strokeWidth="8.5" strokeLinecap="round" />
-      <ellipse cx="79" cy="103" rx="6" ry="3" fill={PAL.ink} />
-      <ellipse cx="103" cy="103" rx="6" ry="3" fill={PAL.ink} />
-      <Shade color={PAL.slate} opacity={0.5} at={[104, 62, 8, 24]}>
-        <path d="M76 56Q76 44 89 44Q102 44 102 56V80H76Z" fill={PAL.steel} />
-      </Shade>
-      <Shade color={PAL.slate} opacity={0.45} at={[100, 34, 6, 14]}>
-        <circle cx="89" cy="34" r="11" fill={PAL.steel} />
-      </Shade>
-      <path d="M78 58L74 76" stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
+      <Figure who="stranger" x={90} y={104} s={0.92} step={0.8} clothes={[PAL.steel, PAL.steelDark, PAL.steel, PAL.steelDark, PAL.slate, PAL.slateDark]} headSize={0.34}
+        head={(
+          <>
+            {/* Seen from behind: the hood */}
+            <path d="M36 98Q34 82 34 62Q34 28 60 28Q86 28 86 62Q86 82 84 98Q60 106 36 98Z" fill={PAL.steel} />
+            <path d="M72 31Q86 38 86 62Q86 82 84 98Q79 100 74 101Q80 66 72 31Z" fill={PAL.steelDark} />
+          </>
+        )}
+      />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

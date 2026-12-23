@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -279,12 +279,12 @@ const pictures: Record<string, () => JSX.Element> = {
         <path d="M40 74L30 90L44 98" stroke={PAL.navyShade} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" fill="none" />
         {/* The arms fly up as he slips */}
         <Move kind="tip" turn={-110} at={[34, 56]}>
-          <path d="M34 56L18 44" stroke={PAL.orange} strokeWidth="7.5" strokeLinecap="round" />
-          <circle cx="16" cy="42" r="4.6" fill={SKIN.bram[0]} />
+          <path d={limb([17, 43], [10.6, 38], 5.6, 4)} fill={SKIN.bram[0]} />
+          <path d={limb([34, 56], [18, 43.8], 8.6, 6.4)} fill={PAL.blue} />
         </Move>
         <Move kind="tip" turn={105} at={[38, 54]}>
-          <path d="M38 54L56 40" stroke={PAL.orange} strokeWidth="7.5" strokeLinecap="round" />
-          <circle cx="58" cy="38" r="4.6" fill={SKIN.bram[0]} />
+          <path d={limb([57, 39], [63, 33.6], 5.6, 4)} fill={SKIN.bram[0]} />
+          <path d={limb([38, 54], [56, 40], 8.6, 6.4)} fill={PAL.blue} />
         </Move>
         <rect x="40" y="94" width="12" height="9" rx="4" fill={PAL.slateDark} transform="rotate(10 46 98)" />
         {/* Neck (hidden behind the raised arms in the still picture, seen while the arms come up) */}

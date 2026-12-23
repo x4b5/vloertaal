@@ -84,7 +84,7 @@ Alleen zolang er plek is: hooguit drie dingen om op te tikken.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Gelukt?** | De dag na "Probeer het vandaag op je werk". Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel). | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
+| 1 | **Gelukt?** | De dag na "Probeer het vandaag op je werk" (niet na "Onthoud deze zin"). Na "Nog niet" de dag erna nog één keer. Ook als eerste kaart van "Herhaal vandaag" (dan is er op de startpagina vaak geen plek voor de regel). | Losse sleutel vloertaal:work-try-ask. | `geluktDue, src/lib/workTry.ts` |
 | 2 | **Wat ken je al?** | De eerste toets: vanaf 1 les tot en met 3 lessen. De tweede: na 28 dagen of 3 onderwerpen. Ook na de uitslag van "Herhaal vandaag", als één vraag (anders is op dag 2 geen plek op de startpagina). | In de voortgang. | `toetsOffer, src/lib/toets.ts` |
 
 ### Op de uitslag na een les
@@ -97,7 +97,7 @@ Hooguit één vraag per scherm: van de vragen gaat de bovenste voor. De rijen er
 | 2 | **Wil je sneller?** | Alleen in Taal, na 3 lessen achter elkaar zonder fout. | Eén keer (in de voortgang). | `paceAfterLesson, src/lib/pace.ts` |
 | 3 | **Wat vind je van Vloertaal?** | Na de 3e en 15e les, met drie gezichtjes. | Losse sleutel vloertaal:gevoel. | `feelDue, src/lib/feel.ts` |
 | 4 | **Oefen samen** | Alleen in Taal, na een les met gesprekjes. Maakt plaats voor "Naar de noodzinnen" en "Wat vind je van Vloertaal?". | Elke keer. | `hasSamen, src/lib/samen.ts` |
-| 5 | **Probeer het vandaag op je werk** | Na een les die de leerling voor het eerst doet. Maakt plaats voor "Wil je sneller?" en "Wat vind je van Vloertaal?". | Hooguit één keer per dag (losse sleutel vloertaal:work-try). | `workTryFor, src/lib/workTry.ts` |
+| 5 | **Probeer het vandaag op je werk** | Na een les die de leerling voor het eerst doet. Past de zin niet op een gewone werkdag (ziek, brand, ontslag), dan staat er "Onthoud deze zin voor als het nodig is". Maakt plaats voor "Wil je sneller?" en "Wat vind je van Vloertaal?". | Hooguit één keer per dag (losse sleutel vloertaal:work-try). | `workTryFor, src/lib/workTry.ts` |
 
 ### Na de uitslag
 

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 import { Bust, StrangerBust } from '../bust';
 
 export default {
@@ -15,15 +15,10 @@ export default {
         <path d="M14 30V24Q14 17 22 17Q30 17 30 24V30Z" fill={PAL.sky} />
         <path d="M23 17Q30 18 30 24V30H23Z" fill={PAL.skyShade} />
         <rect x="11" y="29" width="22" height="6" rx="2" fill={PAL.slate} />
-        {/* Henk, the guard */}
-        <Bust who="henk" x={84} y={122} scale={0.65} expr="neutral" bold />
         {/* The person he holds: a stranger (no face), not one of the cast */}
-        <StrangerBust x={36} y={124} scale={0.64} />
-        {/* Henk's arm and hand round the upper arm */}
-        <Move kind="from" dx={24} once>
-          {/* The kit's gripping hand (5 December 2026), the fingers round the person's upper arm */}
-          <Hand pose="grip" x={76.2} y={101} rotate={-80} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={30} />
-        </Move>
+        <StrangerBust x={38} y={124} scale={0.64} />
+        {/* Henk, the guard: his arm from his own shoulder, his hand round the person's upper arm */}
+        <Bust who="henk" x={88} y={122} scale={0.62} expr="neutral" bold reach={[{ side: 'l', pose: 'grip', x: 68, y: 110, rotate: -84, scale: 0.52, elbow: [86, 114], move: { kind: 'from', dx: 16, once: true } }]} />
       </g>
     );
   },

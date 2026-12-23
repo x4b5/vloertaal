@@ -79,10 +79,12 @@ export default {
   'w.eigenaar': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={84} cy={106} rx={30} ry={4} />
-      <StrangerBust x={38} y={126} scale={0.74} />
-      <SitDog x={96} y={106} s={0.66} flip up />
+      <StrangerBust x={36} y={126} scale={0.72} />
+      <path d={limb([59.4, 107], [73, 113], 12.4, 11)} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
+      <SitDog x={99} y={106} s={0.66} flip up />
       {/* His hand on the dog's head */}
-      <Hand pose="side" x={66} y={80} rotate={48} scale={0.52} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={26} />
+      <path d={limb([73, 113], [80, 92], 10.6, 9)} fill={PAL.slate} />
+      <Hand pose="side" x={81} y={88} rotate={18} scale={0.48} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

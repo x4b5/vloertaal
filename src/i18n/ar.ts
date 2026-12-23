@@ -508,6 +508,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'دروس قصيرة على هاتفك، مع شرح بلغتك. بدون حساب.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'افتح الرابط على هاتفك:', f: 'افتحي الرابط على هاتفك:', x: 'يُرجى فتح الرابط على الهاتف:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'جرّبها اليوم في عملك', f: 'جرّبيها اليوم في عملك', x: 'للتجربة اليوم في العمل' }, // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: { m: 'تذكّر هذه الجملة لوقت الحاجة', f: 'تذكّري هذه الجملة لوقت الحاجة', x: 'جملة للتذكّر عند الحاجة' }, // nieuw, nalezen
     briefjeCoach: 'لديك سؤال؟ اسأل المرشد:', // nieuw, nalezen
     workTryWhen: 'عندما:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: { m: 'قُل حينها:', f: 'قولي حينها:', x: 'يُقال حينها:' }, // nieuw, nalezen // nagelezen AI 28 nov

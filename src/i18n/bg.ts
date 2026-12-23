@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'Кратки уроци на твоя телефон, с помощ на твоя език. Без акаунт.', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: 'Отвори на телефона си:', // nieuw, nalezen // nagelezen AI 15 dec
     workTry: 'Опитай днес на работа', // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: 'Запомни това изречение за момента, когато ще ти трябва', // nieuw, nalezen
     briefjeCoach: 'Въпроси? Попитай своя наставник:', // nieuw, nalezen
     workTryWhen: 'Кога:', // nieuw, nalezen // nagelezen AI 28 nov
     workTryThen: 'Тогава кажи:', // nieuw, nalezen // nagelezen AI 28 nov

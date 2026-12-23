@@ -321,7 +321,7 @@ export default {
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
     <g>
-      <Bust who="amina" x={46} y={100} scale={0.58} expr="thinking" />
+      <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
       {/* Desk */}
       <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
       <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />

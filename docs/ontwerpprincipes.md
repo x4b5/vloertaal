@@ -90,6 +90,8 @@ Gebaseerd op wat onderzoek zegt over onthouden.
 - **Meteen feedback, en fouten komen terug** in dezelfde les, tot je het weet.
 - **Naar het werk.** Een zin om vandaag op je werk te proberen, als als-dan-plan ("Als: …
   Zeg dan: …"), en de dag erna de vraag of het gelukt is (bij "Nog niet" nog één keer).
+  Alleen zinnen van een gewone werkdag; bij de andere (ziek, brand, ontslag) staat "Onthoud deze
+  zin voor als het nodig is", zonder vraag erna (`TODAY` in `src/lib/workTry.ts`).
   Als-dan-plannen helpen om een voornemen echt uit te voeren (Gollwitzer & Sheeran 2006).
 - **Eerlijk meten.** De toets "Wat ken je al?" haalt gokken uit de score en laat groei zien.
 

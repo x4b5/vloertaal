@@ -509,6 +509,7 @@ const lang: HelpLanguageSource = {
     briefjeHow: 'ሓጸርቲ ትምህርትታት ኣብ ተሌፎን፡ ብትግርኛ ሓገዝ። ኣካውንት የለን።', // nieuw, nalezen // nagelezen AI 15 dec
     briefjeOpen: { m: 'ኣብ ተሌፎንካ ክፈት:', f: 'ኣብ ተሌፎንኪ ክፈቲ:', x: 'ኣብ ተሌፎንኩም ክፈቱ:' }, // nieuw, nalezen // nagelezen AI 15 dec
     workTry: { m: 'ሎሚ ኣብ ስራሕካ ፈትኖ', f: 'ሎሚ ኣብ ስራሕኪ ፈትንዮ', x: 'ሎሚ ኣብ ስራሕ ፈትንዎ' }, // nieuw, nalezen // nagelezen AI 28 nov
+    workKeep: { m: 'ነዛ ምሉእ ሓሳብ ንዘድልየካ ግዜ ዘክራ', f: 'ነዛ ምሉእ ሓሳብ ንዘድልየኪ ግዜ ዘክርያ', x: 'ነዛ ምሉእ ሓሳብ ንዘድልየኩም ግዜ ዘክርዋ' }, // nieuw, nalezen
     briefjeCoach: 'ሕቶ ኣለካ፧ ንመራሒኻ ሕተት፦', // nieuw, nalezen
     workTryWhen: 'ኩነታት:', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     workTryThen: { m: 'ሽዑ በል:', f: 'ሽዑ በሊ:', x: 'ሽዑ በሉ:' }, // nieuw, nalezen // nagelezen AI 28 nov

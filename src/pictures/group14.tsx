@@ -801,13 +801,14 @@ export default {
       <Bust who="amina" x={26} y={126} scale={0.46} expr="pleased" flip reach={[{ side: 'r', pose: 'hold', x: 38, y: 118, rotate: 20, scale: 0.5, elbow: [36, 136], keep: true, hold: (
         <Move kind="from" dy={-22} once>
           <g transform="translate(0 20)">
-            {/* The sleeves hanging down, still empty */}
-            <path d="M37 78L45 82L42 96L32 94Z" fill={PAL.clayShade} />
-            <path d="M107 78L99 82L102 96L112 94Z" fill={PAL.clayShade} />
-            <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clayShade} transform="translate(0 2.5)" />
-            <path d="M44 66Q72 58 100 66L108 76L104 86Q72 78 40 86L36 76Z" fill={PAL.clay} />
-            <path d="M62 64Q72 70 82 64" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
-            <path d="M40 84Q72 76 104 84" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
+            {/* Pulled over his head, his arms still inside: the empty sleeves hang beside him, the hem on his chest */}
+            <path d="M47 70Q39.6 73 38.4 81L35.4 96.4L45.6 98L49.6 80Z" fill={PAL.clay} />
+            <path d="M97 70Q104.4 73 105.6 81L108.6 96.4L98.4 98L94.4 80Z" fill={PAL.clayShade} />
+            <path d="M35.8 94L35.4 96.4L45.6 98L46.2 95.4ZM108.2 94L108.6 96.4L98.4 98L97.8 95.4Z" fill="#8f4a33" />
+            <path d="M60 64.4Q52 67.6 47 70L49 86Q72 81 95 86L97 70Q92 67.6 84 64.4Q72 72 60 64.4Z" fill={PAL.clay} />
+            <path d="M84 64.4Q92 67.6 97 70L95 86Q90 84.8 85.6 84.2Q88 74 84 64.4Z" fill={PAL.clayShade} />
+            <path d="M60 65Q72 73.4 84 65" fill="none" stroke={PAL.clayShade} strokeWidth="3.4" strokeLinecap="round" />
+            <path d="M49.4 84.6Q72 79.6 94.6 84.6" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
           </g>
         </Move>
       ) }]} />
