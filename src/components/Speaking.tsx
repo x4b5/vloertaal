@@ -7,6 +7,7 @@ import type { Exercise } from '../lib/exercises';
 import { sentencePicture } from '../lib/exercises';
 import {
   canRecord, isWord, MAX_RECORD_MS, MIC_RETRIES, micBlocked, micRefusedNow, recordMime, setMicBlocked, setMicRefused, SILENCE_MS, speakMode,
+  lineStart,
 } from '../lib/speaking';
 import { MIC_STEPS, micPlatform, micRefusedError, micSteps, watchMicPermission } from '../lib/micHelp';
 import { firstDayText, keepFirstVoice, markThenPlayed, thenVoice } from '../lib/firstVoice';
@@ -131,7 +132,7 @@ const RING_C = 2 * Math.PI * RING_R;
  *
  * `phaseForShot` fixes the phase for the screenshot harness (no microphone used).
  */
-export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepNote, phaseForShot = shotPhase, listen = false, heardForShot = shotHeard, thenNow = false, thenForShot = shotThen, together = false, chorusForShot = shotChorus, brave = shotBrave, onSpeak }: {
+export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepNote, phaseForShot = shotPhase, listen = false, heardForShot = shotHeard, thenNow = false, startHelp = false, thenForShot = shotThen, together = false, chorusForShot = shotChorus, brave = shotBrave, onSpeak }: {
   ex: Extract<Exercise, { kind: 'speak' }>;
   lang?: HelpLanguage;
   onAnswer: (a: { correct: boolean } | null) => void;
@@ -153,6 +154,9 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
    *  the phone, and once it is a week old, "Luister naar jezelf" becomes "Toen en nu" (that one, then
    *  this one). Off in "Wat ken je al?", which has its own "Jij toen / Jij nu". */
   thenNow?: boolean;
+  /** The lessons: a long line to say from memory shows its first words (lib/speaking.ts lineStart).
+   *  Off in "Wat ken je al?": a test gives nothing away. */
+  startHelp?: boolean;
   /** Screenshot harness only: the time of a first recording to show "Toen en nu" with (no sound). */
   thenForShot?: number;
   /** "Zeg het samen" first (the lessons; src/lib/chorus.ts chorusDue): the voice says it slowly and
@@ -656,6 +660,8 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
   // closing question of the situation), or, with none, its meaning (then not again under the Dutch).
   const when = work?.when ? gloss(work.when.id, work.when.en, lang) : undefined;
   const moment = when && mapText(when, dropAsk);
+  // A long line starts with its first words (not in the test "Wat ken je al?": startHelp is off there).
+  const firstWords = startHelp ? lineStart(item.nl) : undefined;
   const yours = revealed ? (
     <>
       {/* Your line, to hear again (after recording, the example and your try played by themselves). */}
@@ -663,7 +669,7 @@ export function SpeakExercise({ ex, lang, onAnswer, onRating, onRecording, keepN
       <SpeakButton glyph text={item.nl} help={lang} voice={voice} />
       {!(work && !moment) && <span className="chat-hint"><Bi text={meaning} /></span>}
     </>
-  ) : <span className="chat-blank" aria-hidden />;
+  ) : firstWords ? <span className="chat-line chat-start" lang="nl" dir="ltr">{firstWords}</span> : <span className="chat-blank" aria-hidden />;
 
   return (
     <div className={`exercise say-ex say-is-${phase} ${asks ? 'say-turn' : ''} ${work ? 'say-work' : ''}`} ref={box}>

@@ -475,6 +475,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'La un cuvânt nou: cât timp să privești, să asculți și să-l spui tu?', // nieuw, nalezen
     wordTimeLots: 'Mult timp', // nieuw, nalezen
     wordTimeMore: 'Mai mult timp', // nieuw, nalezen
+    fromEarlier: 'Dintr-o lecție anterioară', // nieuw, nalezen
     wordTimeLess: 'Mai puțin timp', // nieuw, nalezen
     wordTimeLittle: 'Puțin timp', // nieuw, nalezen
     wordTimeSee: 'Apare cuvântul', // nieuw, nalezen

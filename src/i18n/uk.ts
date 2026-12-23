@@ -475,6 +475,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Для нового слова: скільки часу, щоб подивитися, послухати й сказати його самостійно?', // nieuw, nalezen
     wordTimeLots: 'Багато часу', // nieuw, nalezen
     wordTimeMore: 'Більше часу', // nieuw, nalezen
+    fromEarlier: 'З попереднього уроку', // nieuw, nalezen
     wordTimeLess: 'Менше часу', // nieuw, nalezen
     wordTimeLittle: 'Мало часу', // nieuw, nalezen
     wordTimeSee: 'Слово з’являється', // nieuw, nalezen

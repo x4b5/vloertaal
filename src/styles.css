@@ -1373,6 +1373,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    light yellow, the colour of "your choice" in the app; not green, which means "right" here. */
 .chat-bubble-me, .chat-bubble-me::before { background: color-mix(in srgb, var(--yellow) 22%, var(--card)); }
 .chat-blank { display: block; width: 110px; height: 2px; margin-top: 22px; background: var(--ink-3); border-radius: 2px; }
+.chat-start { display: block; color: var(--ink-2); font-weight: 600; }
 .chat-bubble-me.right, .chat-bubble-me.right::before { border-color: var(--green); }
 .chat-bubble-me.right .chat-line { color: var(--right-ink); }
 .chat-bubble-me.wrong, .chat-bubble-me.wrong::before { border-color: var(--red); }
@@ -6319,11 +6320,28 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Tijd per woord" on a new word's card (IntroCard): a turtle in the card's corner opens the slider
    under the card. Quiet until tapped (ink-2), blue while open. */
 .intro-card { position: relative; }
-.intro-time-btn { position: absolute; top: 6px; inset-inline-end: 6px; color: var(--ink-2); font-size: 1rem; }
+.icon-btn.intro-time-btn {
+  position: absolute; top: 8px; inset-inline-end: 8px; width: auto; height: auto; min-height: 44px; max-width: calc(100% - 16px);
+  display: flex; align-items: center; gap: 8px; padding: 4px 10px; border: 2px solid var(--line); border-radius: 12px;
+  color: var(--ink-2); font-size: 1rem; text-align: start;
+}
+.intro-time-btn > .icon { flex: none; }
+.intro-time-text { display: flex; flex-direction: column; line-height: 1.15; font-size: 0.9rem; font-weight: 600; color: var(--ink); }
+.intro-time-text .bi-help { --help-size: 1em; }
+.intro-time-nl { font-size: 0.78rem; font-weight: 400; color: var(--ink-2); }
+/* The button has its own row: the picture never runs under it. */
+.intro-card:has(> .intro-time-btn) { padding-top: 58px; }
+.build-earlier { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0 0 4px; font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
+.build-earlier-nl { font-size: 0.82rem; font-weight: 400; }
 .intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
-.intro-time { margin-top: 12px; }
-/* A card without a picture starts with its meaning: room above it, so a long one never runs under the turtle. */
-.intro-word-only:has(> .intro-time-btn) { padding-top: 44px; }
+/* scroll-margin: opened, it comes above the footer (Exercises.tsx). */
+.intro-time { margin-top: 6px; scroll-margin-bottom: 104px; }
+/* A short phone (iPhone SE in the browser): a smaller picture, so "Zeg het hardop" and its bar stay above Continue. */
+@media (max-height: 640px) {
+  .intro-card { gap: 7px; }
+  .intro-card:has(> .intro-time-btn) { padding-top: 54px; padding-bottom: 12px; }
+  .intro-card svg.emoji-xl { width: 88px; height: 88px; }
+}
 .wt-bar { display: flex; gap: 3px; height: 34px; margin: 6px 0 0; }
 .wt-seg { display: flex; align-items: center; justify-content: center; min-width: 26px; border-radius: 8px; transition: flex-grow 0.25s ease; }
 .wt-seg-see, .wt-part-see .wt-dot { background: var(--concrete); color: var(--ink); border: 2px solid var(--line); }

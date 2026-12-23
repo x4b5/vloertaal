@@ -475,6 +475,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'Yeni bir kelimede: bakmak, dinlemek ve kendin söylemek için ne kadar süre?', // nieuw, nalezen
     wordTimeLots: 'Çok zaman', // nieuw, nalezen
     wordTimeMore: 'Daha fazla zaman', // nieuw, nalezen
+    fromEarlier: 'Önceki bir dersten', // nieuw, nalezen
     wordTimeLess: 'Daha az zaman', // nieuw, nalezen
     wordTimeLittle: 'Az zaman', // nieuw, nalezen
     wordTimeSee: 'Kelime görünür', // nieuw, nalezen

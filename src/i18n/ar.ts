@@ -475,6 +475,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'لكل كلمة جديدة: كم من الوقت للنظر والاستماع ونطقها بنفسك؟', // nieuw, nalezen
     wordTimeLots: 'وقت كثير', // nieuw, nalezen
     wordTimeMore: 'وقت أكثر', // nieuw, nalezen
+    fromEarlier: 'من درس سابق', // nieuw, nalezen
     wordTimeLess: 'وقت أقل', // nieuw, nalezen
     wordTimeLittle: 'وقت قليل', // nieuw, nalezen
     wordTimeSee: 'تظهر الكلمة', // nieuw, nalezen

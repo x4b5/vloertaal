@@ -7,6 +7,7 @@ import { checkTyped, nextTileOrder, orderLine, sentenceOrders, tokenize, typoMar
 import { autoSpeak, autoSpeakAt, autoSpeakHelp, onSpeech, sounds, speak, surelySilent } from '../lib/audio';
 import { followSayAloud, sayMode, stillInMs, turnMs, type SayMode } from '../lib/sayAloud';
 import { wordTimeFactor } from '../lib/wordTime';
+import { stillMotion } from '../lib/calm';
 import { dutchUi } from '../lib/track';
 import { allTiles, buildSteps, endMark, choicePictures, frontSteps, matchAsked, pastSteps, sentencePicture, tileLabel, typedLookalikes, type Exercise } from '../lib/exercises';
 import { shuffle } from '../lib/random';
@@ -277,11 +278,15 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
   const [nlShown, setNlShown] = useState(false);
   // "Tijd per woord" on the card itself (the owner, 20 December 2026: the time is set where it is
-  // felt, docs/ontwerpprincipes.md 3): the turtle in the card's corner opens the slider under it.
+  // felt, docs/ontwerpprincipes.md 3): the turtle ("Meer tijd") in the card's corner opens the slider.
   // A new step plays the card again with that time (`run`), so the learner feels the change at once.
   const [timeOpen, setTimeOpen] = useState(false);
   const [run, setRun] = useState(0);
   const timeHere = !demo && !dutchUi(lang);
+  const timePanel = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (timeOpen) timePanel.current?.scrollIntoView?.({ block: 'nearest', behavior: stillMotion() ? 'auto' : 'smooth' });
+  }, [timeOpen]);
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
@@ -312,6 +317,8 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
             onClick={() => setTimeOpen((o) => !o)}
           >
             <SlowIcon size={26} />
+            {/* What it gives, in words (Xavier, 23 December 2026: a turtle alone did not say it). */}
+            <span className="intro-time-text"><NlPair nl="Meer tijd" nlClass="intro-time-nl" text={ui('wordTimeMore', lang)} /></span>
           </button>
         )}
         {introPicture(word) && <WordPicture key={play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
@@ -334,16 +341,18 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
           </span>
         </div>
       </div>
-      {timeHere && timeOpen && (
-        <div className="wt intro-time" id="intro-time">
-          <WordTimeSlider lang={lang} onStep={() => setRun((n) => n + 1)} />
-        </div>
-      )}
       {/* Not in the work-rules track (it has no word cards; its screens are Dutch only). Followed
           once the Dutch word is there (before, its place is kept). */}
       {!dutchUi(lang) && (nlShown
         ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} />
         : <SayAloudLine shown={null} pulse={0} lang={lang} />)}
+      {/* Under "Zeg het hardop", so the bar that gets more time stays in view (23 December 2026; it
+          stood above it and pushed it under the footer). */}
+      {timeHere && timeOpen && (
+        <div ref={timePanel} className="wt intro-time" id="intro-time">
+          <WordTimeSlider lang={lang} onStep={() => setRun((n) => n + 1)} />
+        </div>
+      )}
       {/* No "Neem jezelf op" on a word card since 12 December 2026 (the owner: the screen got too
           busy, and the word said once more after the bar, "Klopte het?", lets the learner compare
           without a recording). It stays on a tip's "Zeg het zo": a whole sentence. */}
@@ -375,6 +384,7 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
   // once, and the "your turn" sign plays after the learner has heard it (the owner, 5 November 2026).
   const [shown, setShown] = useState<SayMode | null>(mode === 'quiet' || atOnce ? mode : null);
   const [pulse, setPulse] = useState(0);
+  const [echoOver, setEchoOver] = useState(false);
   const still = useRef(stillIn);
   still.current = stillIn;
   const up = useRef(shown !== null);
@@ -385,18 +395,20 @@ export function useSayAloud(text: string, mode: SayMode, stillIn: () => number, 
     // The sound switched on or off while the line is up: it keeps its place, its text follows.
     const was = (atOnce && before.current === null) || (up.current && before.current !== null && before.current !== mode);
     before.current = mode;
-    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1) }, { stillIn: () => still.current(), factor }, was);
+    return followSayAloud(text, mode, { shown: setShown, pulse: () => setPulse((n) => n + 1), echoOver: () => setEchoOver(true) }, { stillIn: () => still.current(), factor }, was);
   }, [text, mode, atOnce, factor]);
-  // Done: the bar of the first "your turn" is full (Continue starts to fill then, src/lib/goHold.ts).
+  // Done: the bar of the first "your turn" is full and the word was said once more ("Klopte het?"),
+  // or no echo comes (Continue starts to fill then, src/lib/goHold.ts). Until 23 December 2026 the
+  // full bar was enough: Continue came while the voice was speaking, and a quick tap cut it off.
   // A replay (a new pulse) does not start it again.
-  const [done, setDone] = useState(false);
+  const [barFull, setBarFull] = useState(false);
   const turned = pulse > 0;
   useEffect(() => {
-    if (!turned || done) return undefined;
-    const id = setTimeout(() => setDone(true), turnMs(text, factor));
+    if (!turned || barFull) return undefined;
+    const id = setTimeout(() => setBarFull(true), turnMs(text, factor));
     return () => clearTimeout(id);
-  }, [turned, done, text, factor]);
-  return { shown, pulse, turn: turnMs(text, factor), done };
+  }, [turned, barFull, text, factor]);
+  return { shown, pulse, turn: turnMs(text, factor), done: barFull && echoOver };
 }
 
 /** The Dutch of the two lines, written here (as NlPair's nl elsewhere): importing src/i18n/nl.ts
@@ -1041,6 +1053,7 @@ export function BuildExercise({ ex, lang, locked, onAnswer, verdict, run, misses
   return (
     // data-nl: the sentence, for the tap counter (scripts/max3) now that its speaker waits.
     <div className="exercise build-steps" data-nl={ex.sentence.nl}>
+      {ex.earlier && <p className="build-earlier"><NlPair nl="Uit een eerdere les" nlClass="build-earlier-nl" text={ui('fromEarlier', lang)} /></p>}
       <Prompt text={ui(front ? 'buildFront' : past ? 'buildPast' : byEar ? 'buildListen' : 'buildSentence', lang)} />
       <div className={`speaker speaker-build ${byEar ? 'build-by-ear' : ''} ${known ? 'build-front' : ''}`}>
         <Speaker who={who} lines={[bubbleSay, ...words]} verdict={verdict} run={run} misses={misses} />
@@ -1684,8 +1697,10 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
     const id = setTimeout(() => setRecordReady(true), sayLine.turn);
     return () => clearTimeout(id);
   }, [heard, recordReady, sayLine.turn]);
-  // "Zeg het hardop" is done when its bar is full, the moment "Neem jezelf op" comes (recordReady).
-  useEffect(() => { if (part === 'say' && recordReady) onSayDone?.(); }, [part, recordReady]); // eslint-disable-line react-hooks/exhaustive-deps
+  // "Zeg het hardop" is done when its bar is full ("Neem jezelf op" comes then, recordReady) and the
+  // phrase was said once more; without sound there is no echo to wait for.
+  const sayDone = recordReady && (!listenFirst || sayLine.done);
+  useEffect(() => { if (part === 'say' && sayDone) onSayDone?.(); }, [part, sayDone]); // eslint-disable-line react-hooks/exhaustive-deps
   const talking = useTalking([tip.phrase.nl]);
   useEffect(() => { onAnswer({ correct: true }); }, [tip, part, onAnswer]);
   // On its own page the explanation grows into the room above Continue (src/components/useFitText.ts).

@@ -475,6 +475,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'При нова дума: колко време да гледаш, да слушаш и да я повториш?', // nieuw, nalezen
     wordTimeLots: 'Много време', // nieuw, nalezen
     wordTimeMore: 'Повече време', // nieuw, nalezen
+    fromEarlier: 'От предишен урок', // nieuw, nalezen
     wordTimeLess: 'По-малко време', // nieuw, nalezen
     wordTimeLittle: 'Малко време', // nieuw, nalezen
     wordTimeSee: 'Думата се появява', // nieuw, nalezen

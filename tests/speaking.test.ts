@@ -3,7 +3,7 @@ import { allLessons, findLesson } from '../src/content/curriculum';
 import { tokenize } from '../src/lib/answers';
 import { buildLesson, isGraded, needsAudio, type Exercise } from '../src/lib/exercises';
 import { kindsOf, makeSave, restoreSave } from '../src/lib/resume';
-import { isWord, shortSentence, speakPlacement, withSpeaking } from '../src/lib/speaking';
+import { isWord, lineStart, LONG_LINE_WORDS, shortSentence, speakPlacement, withSpeaking } from '../src/lib/speaking';
 
 /** The ids an exercise is about, as speakPlacement sees them. */
 function about(ex: Exercise): string[] {
@@ -91,5 +91,14 @@ describe('speaking practice placement', () => {
     const ex = buildLesson(lesson, { review: false, seed: 1, speak: true }).find((e) => e.kind === 'speak')!;
     expect(isGraded(ex)).toBe(false);
     expect(needsAudio(ex)).toBe(false);
+  });
+});
+
+describe('a long line to say from memory shows its first words (Xavier, 23 December 2026)', () => {
+  it('three words from nine words on, without the mark at the end; a short line shows nothing', () => {
+    expect(lineStart('Pak de brede kwast en begin bij het raam.')).toBe('Pak de brede …');
+    expect(lineStart('Ja, dat klopt, ik kom morgen om acht uur.')).toBe('Ja, dat klopt …');
+    expect(lineStart('Ik begin morgen om acht uur.')).toBeUndefined();
+    expect('Pak de brede kwast en begin bij het raam.'.split(' ')).toHaveLength(LONG_LINE_WORDS);
   });
 });

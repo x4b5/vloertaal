@@ -607,6 +607,8 @@ export const uiEn = {
   wordTimeHint: 'For a new word: how much time to look, listen and say it yourself?',
   wordTimeLots: 'Lots of time',
   wordTimeMore: 'More time',
+  /** Above a sentence to build that comes from a lesson before this one. */
+  fromEarlier: 'From an earlier lesson',
   wordTimeLess: 'Less time',
   wordTimeLittle: 'Little time',
   wordTimeSee: 'The word appears',
