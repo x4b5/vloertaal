@@ -24,9 +24,12 @@ function pageSignature(): string {
 
 /** Taps until the page changes (a few tries: see the top of this file). */
 export async function tapUntilChanged(page: Page, target: Locator, tries = 8): Promise<void> {
+  const before = await page.evaluate(pageSignature);
   for (let i = 0; i < tries; i++) {
-    const before = await page.evaluate(pageSignature);
-    await target.click();
+    // On a slow machine the first tap may only show after the wait below, and take the button away:
+    // a tap again then has nothing to tap, and the page has changed after all.
+    if (i === 0) await target.click();
+    else await target.click({ timeout: 2000 }).catch(() => {});
     const changed = await page
       .waitForFunction(`(${pageSignature.toString()})() !== ${JSON.stringify(before)}`, undefined, { timeout: 600, polling: 50 })
       .then(() => true, () => false);
