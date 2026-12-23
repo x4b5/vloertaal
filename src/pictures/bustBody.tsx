@@ -124,7 +124,7 @@ export const BUST_HANG = true;
  * The torso in the box with sloping shoulders: each side either ends in a rounded shoulder that a
  * hanging arm covers ('hang'), or in the flank under a reaching arm ('reach').
  */
-function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
+export function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
   const [[ax, ay], [bx, by]] = FLANK;
   const r = right === 'hang' ? 'L76 -40L76 92.6Q92 95 95 104L95 180' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180`;
   const l = left === 'hang' ? 'L25 180L25 104Q28 95 44 92.6L44 -40' : `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
@@ -137,9 +137,9 @@ function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
  * the body (as a loose rounded bar it read as a doll's arm stuck on: the owner on the proportions,
  * 23 December 2026). The shoulders are about 2.3 faces wide.
  */
-function HangArms({ who, id, left, right }: { who: CharacterId; id: string; left: boolean; right: boolean }) {
-  const [sleeve, cuff] = BUST_SLEEVE[who];
-  const [skin, shade] = SKIN[who];
+export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 'stranger'; id: string; left: boolean; right: boolean; /** A stranger's jumper instead of his suit. */ trui?: [string, string] }) {
+  const [sleeve, cuff] = who === 'stranger' ? trui ?? [PAL.slate, PAL.slateDark] : BUST_SLEEVE[who];
+  const [skin, shade] = SKIN[who === 'stranger' ? 'henk' : who];
   const bare = who === 'jada';
   const outer = 'M36 96.6C27 97.4 21.4 101.4 19.8 109C18.4 116 18.6 124 16.6 142H31.4C32.6 132 34.2 122 33.6 113Q32.6 103 36 96.6Z';
   /** `lit`: the arm on the light side; the other one has its shade along the outside. */
@@ -147,7 +147,7 @@ function HangArms({ who, id, left, right }: { who: CharacterId; id: string; left
     <>
       {bare && <path d="M20.4 114C18.8 122 18.8 130 17.6 142H30.6C31.6 132 33 122 33 114Z" fill={skin} stroke={shade} strokeWidth="1.3" paintOrder="stroke" />}
       {bare && !lit && <path d="M20.4 114C18.8 122 18.8 130 17.6 142H22C22.6 130 23 122 24.6 114Z" fill={shade} opacity=".7" />}
-      <path d={bare ? 'M36 96.6C27 97.4 21.4 101.4 19.8 109L17.6 122.2C22 124.6 29 125 33.8 123.4L33.4 113Q32.4 103 36 96.6Z' : outer} fill={sleeve} stroke={who === 'henk' ? PAL.navyRim : 'none'} strokeWidth="2.4" paintOrder="stroke" />
+      <path d={bare ? 'M36 96.6C27 97.4 21.4 101.4 19.8 109L17.6 122.2C22 124.6 29 125 33.8 123.4L33.4 113Q32.4 103 36 96.6Z' : outer} fill={sleeve} stroke={who === 'henk' ? PAL.navyRim : who === 'stranger' && !trui ? PAL.steelDark : 'none'} strokeWidth="2.4" paintOrder="stroke" />
       {!lit && <path d={bare ? 'M28 98.6C23.4 100.6 20.8 104 19.8 109L17.6 122.2L22.4 123.7C22.6 114 23.6 106 28 98.6Z' : 'M28 98.6C23.4 100.6 20.8 104 19.8 109C18.4 116 18.6 124 16.6 142H22.4C23.6 126 22.6 110 28 98.6Z'} fill={cuff} opacity=".75" />}
       {/* The fold between the arm and the body, and the creases of a sleeve at the elbow */}
       <path d={who === 'bram' ? 'M36 96.6Q32.4 103 33.6 113C34 122 32.6 132 31.4 142' : bare ? 'M33 106Q33 109 33.4 113V122' : 'M33 106C34.2 116 32.8 130 31.4 142'} fill="none" stroke={cuff} strokeWidth="1.4" strokeLinecap="round" />

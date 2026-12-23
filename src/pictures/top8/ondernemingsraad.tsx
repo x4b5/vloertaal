@@ -5,7 +5,7 @@ import { Bust, StrangerBust } from '../bust';
 export default {
   // "de ondernemingsraad": the works council (the OR: colleagues chosen to talk with the director) — three
   // colleagues (Amina, Bram, Jada) side by side at one end of a table; across the table, on the right, the
-  // director in a dark suit and tie (no face: not one of the cast), a little apart from them.
+  // director in a dark suit and tie (not one of the cast), a little apart from them.
   'w.ondernemingsraad': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="amina" x={15} y={90} scale={0.52} expr="neutral" bold />

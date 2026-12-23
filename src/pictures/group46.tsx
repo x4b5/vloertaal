@@ -1,3 +1,4 @@
+import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, r1 } from './kit';
@@ -19,7 +20,7 @@ import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine,
  *  - "Difficult moments" (l.shoptrouble): two people, two acts, a sound and money.
  *    The store manager (Amina with a name badge, holding up the key of the shop: "de baas" is
  *    Henk above his team), the security guard (Henk in a grey jacket with yellow shoulder bands,
- *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (the faceless stranger
+ *    a yellow badge and an earpiece; no cap, so not "de agent"), the thief (the stranger
  *    pulls a wallet out of a handbag on a bench), to steal (a hand takes a tin off a shop shelf, a red cross on it:
  *    a shelf, not a coat), to shout (Jada, mouth wide open, three big red jagged lines) and money
  *    back (a green banknote on an open hand, under a blue arrow that turns round and comes back:
@@ -264,12 +265,12 @@ export default {
     </g>
   ),
 
-  // "de dief": the thief (round 7, 5 December 2026) — the faceless stranger in his dark coat (a man
+  // "de dief": the thief (round 7, 5 December 2026) — the stranger in his dark jacket (a man
   // we do not know) reaches into a red handbag left on a bench and pulls out a brown wallet, motion
   // lines at his hand. His silhouette has a rim in PAL.steel (the figure drawn once more under itself
   // with a stroke), for the dark card. Before, a grey coat with a hand: no person, no deed.
   'w.dief': () => {
-    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left near={[[20, -57], [27.8, -48]]} far={[[-8, -58], [-6, -46]]} />;
+    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left trui={JAS} emotion="serious" near={[[20, -57], [27.8, -48]]} far={[[-8, -58], [-6, -46]]} />;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -299,13 +300,13 @@ export default {
   },
 
 
-  // "stelen": to steal (round 8, 5 December 2026) — in the shop the faceless stranger in his dark
-  // coat stands at the shelf and slides a red tin into his coat pocket, his eyes to the side (is
+  // "stelen": to steal (round 8, 5 December 2026) — in the shop the stranger in his dark
+  // coat stands at the shelf and slides a red tin into the pocket on his trousers, his eyes to the side (is
   // anyone looking?); up in the corner a camera watches him. Before, a hand took a tin under a red cross:
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
   'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left expr="neutral" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
+    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-12, -60], [-11, -56]]} />;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -329,9 +330,9 @@ export default {
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>
           <Tin x={72} y={55} w={13} h={18} />
-          <Hand pose="grip" x={78.5} y={45} rotate={180} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={18} />
+          <Hand pose="grip" x={78.5} y={45} rotate={180} scale={0.44} skin={SKIN.henk} sleeve={JAS} arm={9} />
         </Move>
-        <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
+        <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.6" paintOrder="stroke" />
       </g>
     );
   },

@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { JAS, TRUI } from '../leven/vreemde';
 import { PAL } from '../kit';
 import { Bust, StrangerBust } from '../bust';
 
@@ -18,9 +19,9 @@ export default {
       {/* The back of the crowd, plain silhouettes */}
       {[[14, 56], [30, 54], [46, 56], [62, 53], [78, 56], [94, 54], [108, 56]].map(([x, y], i) => far(x, y, 0.72, i % 2 ? PAL.steel : PAL.line))}
       {/* The middle row */}
-      <StrangerBust x={34} y={91} scale={0.36} />
+      <StrangerBust x={34} y={91} scale={0.36} trui={TRUI} />
       <Bust who="bram" x={60} y={89} scale={0.36} expr="neutral" />
-      <StrangerBust x={86} y={91} scale={0.36} flip />
+      <StrangerBust x={86} y={91} scale={0.36} flip trui={JAS} />
       {/* The front row */}
       <Bust who="jada" x={28} y={122} scale={0.46} expr="pleased" />
       <Bust who="henk" x={92} y={122} scale={0.46} expr="neutral" flip />

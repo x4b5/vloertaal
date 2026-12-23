@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Bust } from '../bust';
+import { Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "het vervoer": the transport (the bus or van to work) — a white minibus with an orange stripe, the
@@ -25,11 +26,9 @@ export default {
         <rect x="14" y="46" width="18" height="18" rx="3" fill={PAL.ice} />
         <rect x="36" y="46" width="18" height="18" rx="3" fill={PAL.ice} />
         <path d="M58 46H63L74 64H58Z" fill={PAL.ice} />
-        <circle cx="23" cy="57" r="5.4" fill={SKIN.amina[0]} />
-        <path d="M17.6 56Q17.6 50 23 50Q28.4 50 28.4 56Q24 53.4 17.6 56Z" fill={PAL.purple} />
-        <circle cx="45" cy="57" r="5.4" fill={SKIN.bram[0]} />
-        <path d="M39.6 56Q40 50 45 50Q50 50 50.4 56Z" fill={PAL.yellow} />
-        <circle cx="64" cy="58" r="4.6" fill={SKIN.henk[0]} />
+        <Bust who="amina" x={23} y={64} scale={0.165} expr="pleased" />
+        <Bust who="jada" x={45} y={64} scale={0.165} expr="pleased" look="r" />
+        <Bust who="henk" x={64} y={64} scale={0.14} expr="neutral" look="r" />
         <rect x="80" y="70" width="6" height="5" rx="1.6" fill={PAL.yellowLight} />
         <Shine d="M12 52Q12 45 17 44" width={2.4} opacity={0.6} />
         {/* Wheels */}

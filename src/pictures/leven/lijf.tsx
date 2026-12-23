@@ -124,16 +124,23 @@ export function Been({ joints, cloth, shade, rim, part }: {
   );
 }
 
-/** A work shoe: a round toe, a heel and a sole; the ankle at (x, y), turned about it. */
-export function Schoen({ at: [x, y], turn = 0, short = false }: { at: Pt; turn?: number; short?: boolean }) {
+/**
+ * A work shoe (redrawn 23 December 2026, the owner: "hun schoenen zien er heel vreemd uit": it was long and
+ * flat, as a slipper): a high toe, laces on the instep, a sole with a heel; the ankle at (x, y), turned
+ * about it. `short`: the back foot of someone who stands, turned a little to us.
+ */
+export function Schoen({ at: [x, y], turn = 0, short = false, far = short }: { at: Pt; turn?: number; short?: boolean; /** The foot at the back, in the shade. */ far?: boolean }) {
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(turn)})${short ? ' scale(.86 1)' : ''}`}>
-      <path d="M-4 -3H3.6C4.4 -1.4 6.6 -.8 8.6 -.2C10.6 .4 11.4 1.8 11.4 3.4H-4.6C-4.8 1 -4.4 -1 -4 -3Z" fill={PAL.slate} />
-      <path className="pic-fine" d="M4.2 -1.2L2.9 .2M6 -.6L4.8 .7" stroke={PAL.steel} strokeWidth=".8" strokeLinecap="round" />
-      <path d="M-4.8 2.7H11.5C11.7 3.9 11.2 4.7 10.2 4.7H1.4L.8 4.2H-.4L-.8 4.7H-4C-4.7 4.7 -4.9 3.7 -4.8 2.7Z" fill={PAL.slateDark} />
+    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(turn)})${short ? ' scale(.88 1)' : ''}`}>
+      <path d="M-3.6 -3H3.4C3.8 -2 4.6 -1.6 5.8 -1.3C8.4 -.8 9.7 .7 9.6 3.4H-4.4C-4.7 1.6 -4.4 -.8 -3.6 -3Z" fill={far ? SHOE[1] : SHOE[0]} />
+      <path d="M5.9 -1.3C8.4 -.8 9.7 .7 9.6 3.4H5.4C5 1.6 5.2 0 5.9 -1.3Z" fill={SHOE[1]} />
+      <path className="pic-fine" d="M4.4 -2L2.6 -.9M5.4 -1.1L3.8 .3" stroke={PAL.cardLight} strokeWidth=".9" strokeLinecap="round" />
+      <path d="M-4.7 2.8H9.7C10 3.9 9.6 4.7 8.8 4.7H1.8L1 4H-.6V4.7H-4.1C-4.9 4.7 -5 3.8 -4.7 2.8Z" fill={PAL.slateDark} />
     </g>
   );
 }
+/** Brown leather and its shade: apart from the dark trousers and from the sole. */
+const SHOE = ['#80553a', '#63402a'];
 
 export type Clothes = [string, string, string, string, string, string];
 
@@ -151,10 +158,12 @@ const BUILD: Record<CharacterId | 'stranger', [number, number, number, number]> 
  * the cast's own clothes on it. The back (left) shoulder is a little higher: the weight is on the
  * front leg.
  */
-export function Romp({ who, own, top, shade, sway = 0, side = false }: {
+export function Romp({ who, own, top, shade, sway = 0, side = false, shirt = PAL.blue }: {
   who: CharacterId | 'stranger'; own: boolean; top: string; shade: string; sway?: number;
   /** Side-on (both hands in front): the front of the clothes is at the front edge, and the near arm covers the middle. */
   side?: boolean;
+  /** The shirt under the vest. */
+  shirt?: string;
 }) {
   const [s, w, h, belly] = BUILD[who];
   const k = sway;
@@ -176,7 +185,7 @@ export function Romp({ who, own, top, shade, sway = 0, side = false }: {
       <path d={dim} fill={shade} opacity=".85" />
       {side && own && who === 'bram' && (
         <>
-          <path d="M1 -77.6C2.4 -72 5.4 -68 8.6 -64C9.6 -68 9.4 -72 7 -75.4L4.2 -77.8Z" fill={PAL.blue} />
+          <path d="M1 -77.6C2.4 -72 5.4 -68 8.6 -64C9.6 -68 9.4 -72 7 -75.4L4.2 -77.8Z" fill={shirt} />
           <path d="M8.6 -64C9.2 -57 9 -50 8.4 -42.8" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
           <path d="M-2.4 -77.2C-1.2 -66 -1.4 -54 -1.7 -43.6" fill="none" stroke={PAL.silver} strokeWidth="2.4" />
           {band(-54.6)}
@@ -199,7 +208,7 @@ export function Romp({ who, own, top, shade, sway = 0, side = false }: {
       )}
       {!side && own && who === 'bram' && (
         <>
-          <path d="M-4 -77.6C-2.6 -72 -.2 -66 2.4 -61C3.4 -66 4.4 -72 4.2 -77.6Z" fill={PAL.blue} />
+          <path d="M-4 -77.6C-2.6 -72 -.2 -66 2.4 -61C3.4 -66 4.4 -72 4.2 -77.6Z" fill={shirt} />
           <path d="M2.4 -61C2.8 -55 2.8 -48 2.6 -42.6" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
           <path d="M-7.6 -75.9C-6.4 -66 -6.2 -54 -6.6 -43M7.7 -75.2C7.4 -66 7.4 -54 7.6 -42.8" fill="none" stroke={PAL.silver} strokeWidth="2.3" />
           {band(-54.6)}
@@ -228,8 +237,28 @@ export function Romp({ who, own, top, shade, sway = 0, side = false }: {
           <path d="M-2 -57H4.4V-53.4Q1.2 -52 -2 -53.4Z" fill={PAL.blueShade} opacity=".6" />
         </>
       )}
-      {/* Folds: from the armpits, and where the cloth gathers at the waist */}
-      {fold(`M${R(-s + 1.6)} -66.4Q${R(-s + 3.4)} -65 ${R(-s + 5)} -65M${R(-w + 0.6)} -56.6Q${R(-w + 2.4)} -57.8 ${R(-w + 4)} -57.6M${R(-w + 0.6)} -49Q${R(-w + 3)} -50.6 ${R(-w + 4.6)} -50.4`, shade)}
+      {/* Folds: from the armpits, and where the cloth gathers at the waist; not over the tape of a vest */}
+      {!(own && (who === 'bram' || who === 'jada')) && fold(`M${R(-s + 1.6)} -66.4Q${R(-s + 3.4)} -65 ${R(-s + 5)} -65M${R(-w + 0.6)} -56.6Q${R(-w + 2.4)} -57.8 ${R(-w + 4)} -57.6M${R(-w + 0.6)} -49Q${R(-w + 3)} -50.6 ${R(-w + 4.6)} -50.4`, shade)}
+    </>
+  );
+}
+
+/**
+ * The armhole: the edge of the clothes over the inside of a sleeve, so an arm comes out of the
+ * shoulder and does not lie on the chest as a ball. For a vest or dungarees,
+ * whose tape or strap (`strap`) runs over it.
+ */
+export function Armsgat({ near, far, top, shade, strap }: { near: boolean; far: boolean; top: string; shade: string; strap: string }) {
+  const side = (fill: string, d: string) => (
+    <>
+      <path d="M4.6 -77.4C6.4 -75.8 8.4 -75.2 10.2 -74.4C8.6 -71 8.2 -66 8.8 -60H5.4Z" fill={fill} />
+      <path d={d} fill="none" stroke={strap} strokeWidth="2.3" />
+    </>
+  );
+  return (
+    <>
+      {far && <g transform="translate(0 -.6) scale(-1 1)">{side(top, 'M7.6 -75.3C7 -70 6.6 -65 6.4 -59.6')}</g>}
+      {near && side(shade, 'M7.7 -75.2C7.4 -70 7.3 -65 7.3 -60')}
     </>
   );
 }
