@@ -225,14 +225,14 @@ export function SectorScreen({ lang, onDone, onBack, initialGroup }: {
         <>
           {/* Back to the kind of work (the phone's Back button does the same). */}
           <ChromeHead lang={lang} onBack={() => (history.state?.sectorStep ? history.back() : setGroup(null))} />
-          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} say lang={lang} />
+          <QuestionHead nl="In welke sector werk je?" text={ui('chooseSector', lang)} say lang={lang} />
           <SectorGroupHead group={g.id} lang={lang} />
           <SectorCards group={g.id} lang={lang} onPick={onDone} />
         </>
       ) : (
         <>
           {onBack && <ChromeHead lang={lang} onBack={onBack} />}
-          <QuestionHead nl="Waar werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say auto lang={lang} />
+          <QuestionHead nl="In welke sector werk je?" text={ui('chooseSector', lang)} hint={ui('sectorHint', lang)} say auto lang={lang} />
           <SectorGroupList lang={lang} onGroup={open} onNotSure={() => onDone('none')} onLife={lang?.code === 'nl' ? undefined : () => onDone('life')} />
         </>
       )}

@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: { m: 'الرمز غير صحيح. حاول مرة أخرى.', f: 'الرمز غير صحيح. حاولي مرة أخرى.', x: 'الرمز غير صحيح. يُرجى المحاولة مرة أخرى.' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlock: { m: 'افتح', f: 'افتحي', x: 'فتح' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sector: 'عملك',
-    chooseSector: { m: 'أين تعمل؟', f: 'أين تعملين؟', x: 'مجال عملك' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: { m: 'في أي قطاع تعمل؟', f: 'في أي قطاع تعملين؟', x: 'قطاع عملك' }, // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: { m: 'في أي بلد تعمل؟', f: 'في أي بلد تعملين؟', x: 'بلد العمل' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     countryHint: { m: 'ستحصل على كلمات ونصائح هذا البلد.', f: 'ستحصلين على كلمات ونصائح هذا البلد.', x: 'اختيار بلد العمل يعطي كلمات ونصائح هذا البلد.' }, // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov

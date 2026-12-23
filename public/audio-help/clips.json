@@ -42,17 +42,17 @@
   },
   {
    "id": "chooseSector",
-   "text": "مجال عملك",
+   "text": "قطاع عملك",
    "page": "werk"
   },
   {
    "id": "chooseSector.f",
-   "text": "أين تعملين؟",
+   "text": "في أي قطاع تعملين؟",
    "page": "werk"
   },
   {
    "id": "chooseSector.m",
-   "text": "أين تعمل؟",
+   "text": "في أي قطاع تعمل؟",
    "page": "werk"
   },
   {
@@ -819,17 +819,17 @@
   },
   {
    "id": "chooseSector",
-   "text": "ኣበይ ኢኹም ትሰርሑ?",
+   "text": "ኣብ ኣየናይ ዓይነት ስራሕ ኢኹም ትሰርሑ?",
    "page": "werk"
   },
   {
    "id": "chooseSector.f",
-   "text": "ኣበይ ኢኺ ትሰርሒ?",
+   "text": "ኣብ ኣየናይ ዓይነት ስራሕ ኢኺ ትሰርሒ?",
    "page": "werk"
   },
   {
    "id": "chooseSector.m",
-   "text": "ኣበይ ኢኻ ትሰርሕ?",
+   "text": "ኣብ ኣየናይ ዓይነት ስራሕ ኢኻ ትሰርሕ?",
    "page": "werk"
   },
   {
@@ -1676,7 +1676,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "کجا کار می‌کنید؟",
+   "text": "در کدام بخش کاری کار می‌کنید؟",
    "page": "werk"
   },
   {
@@ -2343,7 +2343,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "در کجا کار می‌کنید؟",
+   "text": "در کدام بخش کاری کار می‌کنید؟",
    "page": "werk"
   },
   {
@@ -3010,7 +3010,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Xaggee ka shaqaysaa?",
+   "text": "Waaxdee ayaad ka shaqaysaa?",
    "page": "werk"
   },
   {
@@ -3682,7 +3682,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Де ти працюєш?",
+   "text": "У якій галузі ти працюєш?",
    "page": "werk"
   },
   {
@@ -4354,7 +4354,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Nerede çalışıyorsun?",
+   "text": "Hangi sektörde çalışıyorsun?",
    "page": "werk"
   },
   {
@@ -5026,7 +5026,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Gdzie pracujesz?",
+   "text": "W jakiej branży pracujesz?",
    "page": "werk"
   },
   {
@@ -5693,7 +5693,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Unde lucrezi?",
+   "text": "În ce sector lucrezi?",
    "page": "werk"
   },
   {
@@ -6360,7 +6360,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Къде работиш?",
+   "text": "В кой сектор работиш?",
    "page": "werk"
   },
   {
@@ -7027,7 +7027,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "¿Dónde trabajas?",
+   "text": "¿En qué sector trabajas?",
    "page": "werk"
   },
   {
@@ -7699,7 +7699,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Onde trabalhas?",
+   "text": "Em que setor trabalhas?",
    "page": "werk"
   },
   {
@@ -8381,7 +8381,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Où travailles-tu ?",
+   "text": "Dans quel secteur travailles-tu ?",
    "page": "werk"
   },
   {
@@ -9053,7 +9053,7 @@
   },
   {
    "id": "chooseSector",
-   "text": "Wo arbeitest du?",
+   "text": "In welcher Branche arbeitest du?",
    "page": "werk"
   },
   {

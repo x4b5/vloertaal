@@ -97,7 +97,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: "Koodhkaasi sax ma aha. Mar kale isku day.", // nieuw, nalezen // nagelezen AI 28 nov
     unlock: "Fur", // nieuw, nalezen // nagelezen AI 28 nov
     sector: "Shaqadaada", // nieuw, nalezen // nagelezen AI 28 nov
-    chooseSector: "Xaggee ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: 'Waaxdee ayaad ka shaqaysaa?', // nieuw, nalezen
     countryTitle: "Dalkee ayaad ka shaqaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     countryHint: 'Waxaad helaysaa erayada iyo talooyinka dalkaas.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
     onePhoneTitle: "Waxa aad baranayso waxay ku jiraan taleefankan oo keliya.", // nieuw, nalezen (één telefoon, 20 nov 2026) // nagelezen AI 28 nov

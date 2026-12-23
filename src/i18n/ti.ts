@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: { m: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምካ ፈትን።', f: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምኪ ፈትኒ።', x: 'እቲ ኮድ ቅኑዕ ኣይኮነን። ደጊምኩም ፈትኑ።' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     unlock: { m: 'ክፈት', f: 'ክፈቲ', x: 'ክፈቱ' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     sector: { m: 'ስራሕካ', f: 'ስራሕኪ', x: 'ስራሕኩም' }, // x: nieuw, nalezen // nagelezen AI 28 nov
-    chooseSector: { m: 'ኣበይ ኢኻ ትሰርሕ?', f: 'ኣበይ ኢኺ ትሰርሒ?', x: 'ኣበይ ኢኹም ትሰርሑ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    chooseSector: { m: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኻ ትሰርሕ?', f: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኺ ትሰርሒ?', x: 'ኣብ ኣየናይ ዓይነት ስራሕ ኢኹም ትሰርሑ?' }, // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: { m: 'ኣብ ኣየናይ ሃገር ኢኻ ትሰርሕ?', f: 'ኣብ ኣየናይ ሃገር ኢኺ ትሰርሒ?', x: 'ኣብ ኣየናይ ሃገር ኢኹም ትሰርሑ?' }, // x: nieuw, nalezen // nagelezen AI 28 nov
     // nagelezen (2e lezing)

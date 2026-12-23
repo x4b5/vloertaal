@@ -138,7 +138,7 @@ const ofTrack = (s: Sector, track: Track) => (track === 'regels' ? s.rules : s);
 /**
  * "Ik leer voor het dagelijks leven" (the owner, 23 December 2026: who learns without a job could
  * only say "Weet ik nog niet", and met "Jezelf en je familie" as topic 17 and the doctor as topic
- * 95). The first row of "Waar werk je?", in the language course only.
+ * 95). The first row of "In welke sector werk je?", in the language course only.
  */
 export const LIFE = { nl: 'Ik leer voor het dagelijks leven', key: 'lifeChoice' as UiKey };
 
@@ -216,7 +216,7 @@ export function coursePlan(sector: SectorChoice | undefined, track: Track = 'taa
 
 /** "Werk zoeken" opens the rules course. Who said where they work starts with the first day
  *  instead, as in the language course, and meets "Werk zoeken" after this unit (review,
- *  9 November 2026: "Waar werk je? Bouw" was followed by "Waar vind je werk?"). */
+ *  9 November 2026: "In welke sector werk je? Bouw" was followed by "Waar vind je werk?"). */
 const RULES_SEARCH = 'r.zoeken';
 const RULES_SEARCH_AFTER = 'r.samen';
 

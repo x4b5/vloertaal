@@ -360,7 +360,7 @@ function defineStates(LANG) {
   add('flow:settings-me', '/', async (p) => { await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p); }, { list: true });
   add('flow:settings-sector', '/', async (p) => {
     await realHome(p); await navTab(p, 2); await settle(p); await tap(p, '.set-row', 0); await settle(p);
-    await tapText(p, '.set-row', 'Waar werk je'); await settle(p); await tap(p, '.sector-group-row', 1); await settle(p);
+    await tapText(p, '.set-row', 'In welke sector werk je'); await settle(p); await tap(p, '.sector-group-row', 1); await settle(p);
   }, { expect: '.sector-step-2' });
   // The bottom bar from deep pages: Route always lands on the home, Settings on the Settings menu,
   // and the phone's Back from a tab goes home.

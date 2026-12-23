@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Codul nu este corect. Încearcă din nou.',
     unlock: 'Deblochează',
     sector: 'Munca ta',
-    chooseSector: 'Unde lucrezi?',
+    chooseSector: 'În ce sector lucrezi?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: 'În ce țară lucrezi?',
     countryHint: 'Primești cuvintele și sfaturile din acea țară.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov

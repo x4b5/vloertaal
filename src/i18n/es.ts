@@ -96,7 +96,7 @@ const lang: HelpLanguageSource = {
     wrongPassword: 'Ese código no es correcto. Inténtalo otra vez.',
     unlock: 'Desbloquear',
     sector: 'Tu trabajo',
-    chooseSector: '¿Dónde trabajas?',
+    chooseSector: '¿En qué sector trabajas?', // nieuw, nalezen
     // nagelezen (2e lezing) (land: Nederland of België)
     countryTitle: '¿En qué país trabajas?',
     countryHint: 'Así recibes las palabras y los consejos de ese país.', // nieuw, nalezen (taal: woorden en tips, 9 nov 2026) // nagelezen AI 28 nov
