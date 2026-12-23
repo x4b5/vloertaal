@@ -136,7 +136,13 @@ export function Features({ own, shade, f, look, moustache = false, blink = 4.2 }
   );
 }
 
-const FACE_D = 'M43.4 52C42.8 59 43.2 65.6 44.6 70C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C73.2 79 75.2 74.4 75.8 69.2C76 66.8 77 65.2 77.2 62.4C77.4 60 76.4 58 76.6 55C77.2 43 72 34 60 34C49 34 43.8 41 43.4 52Z';
+export const FACE_D = 'M43.4 52C42.8 59 43.2 65.6 44.6 70C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C73.2 79 75.2 74.4 75.8 69.2C76 66.8 77 65.2 77.2 62.4C77.4 60 76.4 58 76.6 55C77.2 43 72 34 60 34C49 34 43.8 41 43.4 52Z';
+/** More outlines of Bram's head, shared with the logo (Logo.tsx). */
+export const SIDE_D = 'M71 37.4C75 42 77 48 76.6 55C76.4 58 77.4 60 77.2 62.4C77 65.2 76 66.8 75.8 69.2C75.2 74.4 73.2 79 69.8 83C67.8 85.3 65.2 86.4 62.4 86C68 82.6 71.2 77 72 70.6C72.2 68 73.4 66 73.6 63C73.8 60 72.8 58 73 55C73.4 48 72.8 42 71 37.4Z';
+export const EAR_D = 'M45.6 55.6C41.6 53.2 38.6 56 39.2 60.4C39.8 64.6 42 68 45.6 67.4Z';
+export const NECK_SHADE_D = 'M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z';
+export const DOME_D = 'M39.6 45C38.8 30.4 47.6 21.6 60.4 21.4C73.4 21.4 81.4 30 81.6 43.4Z';
+export const BRIM_D = 'M37.4 43.4C48 40.6 70 40 81 41.6C87.4 42.8 91.4 45.2 91 47C90.2 49 83.8 49 77.4 48.7C63 48 50 49.6 39 48.4C35.4 47.6 35 44.6 37.4 43.4Z';
 
 /** The skull behind the face: the back of the head on the left. */
 export function Skin({ who }: { who: CharacterId }) {
@@ -144,7 +150,7 @@ export function Skin({ who }: { who: CharacterId }) {
   return (
     <>
       <path d={FACE_D} fill={skin} />
-      <path d="M71 37.4C75 42 77 48 76.6 55C76.4 58 77.4 60 77.2 62.4C77 65.2 76 66.8 75.8 69.2C75.2 74.4 73.2 79 69.8 83C67.8 85.3 65.2 86.4 62.4 86C68 82.6 71.2 77 72 70.6C72.2 68 73.4 66 73.6 63C73.8 60 72.8 58 73 55C73.4 48 72.8 42 71 37.4Z" fill={shade} opacity=".6" />
+      <path d={SIDE_D} fill={shade} opacity=".6" />
     </>
   );
 }
@@ -153,7 +159,7 @@ export function Ear({ who }: { who: CharacterId }) {
   const [skin, shade] = SKIN[who];
   return (
     <>
-      <path d="M45.6 55.6C41.6 53.2 38.6 56 39.2 60.4C39.8 64.6 42 68 45.6 67.4Z" fill={skin} />
+      <path d={EAR_D} fill={skin} />
       {ln('M42 58.2C40.8 60.4 42 63.6 44 64.8M42.4 60.8Q43.8 60.2 44.4 61.6', shade, 1.2)}
     </>
   );
@@ -164,7 +170,7 @@ export function Neck({ who }: { who: CharacterId }) {
   return (
     <>
       <path d="M50.4 72C51 80 50.6 88 47.6 96.6H71.6C69.2 91 68.6 86 68.6 80Z" fill={skin} />
-      <path d="M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z" fill={shade} />
+      <path d={NECK_SHADE_D} fill={shade} />
     </>
   );
 }
