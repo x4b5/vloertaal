@@ -218,7 +218,9 @@ hand of your own.
 The owner approved the four from the comparison sheet: adult proportions, a small head on broad
 shoulders, the palette above, and the detail that tells who it is. One drawing everywhere: the rigged
 `Character` in the lessons, `Kop` and `Bust` in the pictures, the celebrations, the logo, the
-splash and the app icons.
+splash and the app icons. The splash and the language choice share one scene: the four behind the
+name on its sign, with a mill, houses and a factory in one quiet tone (`src/components/Crew.tsx`; its
+styles are in `index.html`; after a change: `npm run splash`).
 
 - **Bram**: the hard hat of the work gear with the stencil V, short sideburns, a squarer jaw with a
   little stubble; an orange hi-vis vest with silver braces and band over a blue work shirt.

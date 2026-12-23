@@ -34,6 +34,7 @@ export const KEYS = {
 
   // Seen or asked already.
   greeted: 'vloertaal:greeted',
+  welcomed: 'vloertaal:welkom',
   feel: 'vloertaal:gevoel',
   keepOffered: 'vloertaal.keepOffered',
   backupNudge: 'vloertaal:backup-nudge',

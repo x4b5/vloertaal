@@ -207,34 +207,34 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     idle: {
       lean: -2.5, tilt: -4, turn: 1.2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'grip', prop: 'mug', beat: true },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', beat: true },
     },
     // Right: lifts his mug a little to you and nods.
     happy: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'grip', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
     },
     pleased: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'grip', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
     },
     // Wrong: the head tilts a little.
     sad: {
       lean: -2.5, tilt: -7, turn: 0.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'grip', prop: 'mug' },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug' },
     },
     thinking: {
       lean: -2.5, tilt: -8, turn: -2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'grip', prop: 'mug' },
+      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug' },
     },
     cheer: {
       lean: -1, tilt: 3, turn: 1.4,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'grip', prop: 'mug' },
+      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug' },
     },
   },
   // Jada: hip out, hand on that hip, scanner propped up, side-eye and a smirk.
@@ -298,16 +298,18 @@ function RigHand({ kind, skin }: { kind: HandKind; skin: [string, string] }) {
 function PropArt({ prop }: { prop: Prop }) {
   switch (prop) {
     case 'mug':
-      // Henk's coffee: a big white mug with a red band and steam, his fingers round it.
+      // Henk's coffee: a big white mug with a red band and steam. It stands on the body's side of his
+      // hand, and his fist closes round its handle (the owner, 23 December 2026: he held it oddly,
+      // with his fingers over the mug and the handle sticking out on the other side).
       return (
-        <g transform="translate(-3 -2)">
-          <path d="M-2 -9H15L14 8Q13.6 10.4 11 10.4H2Q-0.6 10.4 -1 8Z" fill="#f4f7f9" />
-          <path d="M10.6 -9H15L14 8Q13.6 10.4 11 10.4H9.6Q11.6 2 10.6 -9Z" fill="#cfd8de" />
-          <path d="M15 -5Q20.4 -5 20.4 0Q20.4 5 14.4 5" fill="none" stroke="#dfe6ec" strokeWidth="2.6" />
-          <rect x="-1.6" y="-3.6" width="16.2" height="3.4" fill="#c2412d" />
-          <ellipse cx="6.5" cy="-9" rx="8.5" ry="2.2" fill="#6b3f22" />
-          <ellipse cx="6.5" cy="-9" rx="8.5" ry="2.2" fill="none" stroke="#f4f7f9" strokeWidth="1.2" />
-          <path d="M3.6 -13.4Q2 -16.6 4 -19.4M9.4 -13.8Q7.8 -17.2 9.8 -20" fill="none" stroke="#c9d3da" strokeWidth="1.5" strokeLinecap="round" opacity=".8" />
+        <g transform="translate(-13.5 -1)">
+          <path d="M6.6 -5.4H11.4Q15 -5.4 15 -1.6V2.4Q15 6.2 11.4 6.2H6.2" fill="none" stroke="#dfe6ec" strokeWidth="2.8" />
+          <path d="M-9 -9H8L7 8Q6.6 10.4 4 10.4H-5Q-7.6 10.4 -8 8Z" fill="#f4f7f9" />
+          <path d="M3.6 -9H8L7 8Q6.6 10.4 4 10.4H2.6Q4.6 2 3.6 -9Z" fill="#cfd8de" />
+          <path d="M-8.7 -3.6H7.7L7.5 -0.2H-8.5Z" fill="#c2412d" />
+          <ellipse cx="-0.5" cy="-9" rx="8.5" ry="2.2" fill="#6b3f22" />
+          <ellipse cx="-0.5" cy="-9" rx="8.5" ry="2.2" fill="none" stroke="#f4f7f9" strokeWidth="1.2" />
+          <path d="M-3.4 -13.4Q-5 -16.6 -3 -19.4M2.4 -13.8Q0.8 -17.2 2.8 -20" fill="none" stroke="#c9d3da" strokeWidth="1.5" strokeLinecap="round" opacity=".8" />
         </g>
       );
     case 'clipboard':
