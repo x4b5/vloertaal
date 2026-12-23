@@ -19,13 +19,14 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-23',
     items: [
+      'Woon je in het ene land en werk je in het andere? Dan kloppen de lessen nu allebei. De lessen over werk gaan over het land waar je werkt. De lessen over wonen, zorg en geld gaan over het land waar je woont. Vloertaal vraagt "Waar woon je?" vlak voor je eerste les over wonen: in Nederland, in Zuid-Limburg of in België. Je kunt het later veranderen bij Instellingen. Bij lessen over zorgverzekering, belasting en uitkering staat waar je gratis advies krijgt: bij het GrensInfoPunt.',
       'Nieuw bij de start: "Ik leer voor het dagelijks leven". Dan komen eerst de lessen over je familie, de dokter, boodschappen en een huis zoeken. Wie "Weet ik nog niet" kiest, krijgt geen lessen van losse sectoren meer in de route. Die staan nu bij Andere sectoren.',
       'De vraag "Waar werk je?" heet nu "In welke sector werk je?". Zo lijkt ze niet meer op de vraag naar het land waar je werkt.',
       'Na de eerste les ben je sneller bij de volgende les: het verhaal begint nu op de tweede dag dat je oefent.',
       'Op de startpagina blijft de volgende les altijd staan. Een vraag van de app, zoals "Bewaar je voortgang", staat er als regel onder. Er komt hooguit één vraag per dag.',
       'Vloertaal heeft een nieuw icoon: Bram zwaait naar je. Staat Vloertaal al op je beginscherm en zie je nog het oude icoon? Haal het dan weg en zet het er opnieuw op.',
       'Het eerste scherm is mooier. Amina, Bram, Jada en Henk komen tevoorschijn en Bram zwaait naar je. Daarbij hoor je één keer per dag een warm welkomstgeluid. Laat je telefoon nog geen geluid toe? Dan hoor je het bij je eerste tik. Wil je dat niet? Zet dan bij Instellingen het geluid of de beweging uit.',
-      'Nieuw: lessen over Zuid-Limburg. Woon of werk je daar? Kies dan bij Instellingen, bij "Waar woon je?", voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',
+      'Nieuw: lessen over Zuid-Limburg. Woon je daar? Kies dan bij "Waar woon je?" voor Zuid-Limburg. Je krijgt extra lessen over de gemeente, een huis zoeken, werken over de grens, carnaval en dialect. En een Sociale kaart: waar je hulp vindt in jouw streek.',
       'Nieuw: acht onderwerpen over het dagelijks leven, met 22 korte lessen en 132 woorden. Jezelf en je familie, boodschappen en kleren, de klok en grote getallen, de dokter en een baby, een huis zoeken, DigiD en toeslagen, veilig thuis, en noodsituaties zoals een NL-Alert. In alle hulptalen.',
       'Na een les staat niet meer altijd "Probeer het vandaag op je werk". Gaat de zin over iets wat niet elke dag gebeurt, zoals ziek zijn of een baan die stopt? Dan staat er "Onthoud deze zin voor als het nodig is". De app vraagt de dag erna dan ook niet of het gelukt is.',
       'Nieuw op de site: "Nederlands leren en verbeteren", in het Nederlands, Engels en alle 14 hulptalen. Voor wie zijn Nederlands beter wil maken, ook zonder werk. Met tips en antwoorden op veelgestelde vragen.',

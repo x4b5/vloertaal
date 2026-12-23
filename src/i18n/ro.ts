@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: { one: '{n} cuvânt de repetat · câteva minute', few: '{n} cuvinte de repetat · câteva minute', other: '{n} de cuvinte de repetat · câteva minute' },
     notSureYet: 'Nu știu încă',
     lifeChoice: 'Învăț pentru viața de zi cu zi', // nieuw, nalezen
-    countryLiveTitle: 'În ce țară locuiești?', // nieuw, nalezen
+    homeTitle: 'Unde locuiești?',
+    homeHint: 'Primești lecțiile despre locuință, sănătate și bani pentru acel loc.', // nieuw, nalezen
+    borderNote: 'Locuiești și lucrezi în țări diferite. Pentru tine poate fi altfel. Cere un sfat gratuit la GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Logistică',
     sectorConstruction: 'Construcții',
     sectorProduction: 'Producție',

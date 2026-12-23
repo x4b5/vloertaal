@@ -95,11 +95,17 @@ export interface Progress {
   /** The learner's sector ('none' = not sure yet, 'life' = daily life, no job); undefined = not asked yet (first run). */
   sector?: SectorChoice;
   /**
-   * "Waar woon je?" in Settings (src/content/regio): a region switches its own lessons on in the
-   * path; 'none' = "Andere plek / zeg ik liever niet". Undefined = not chosen (the same as 'none').
+   * "Waar woon je?" (src/content/regio): a region switches its own lessons on in the
+   * path; 'none' = no region. Undefined = not chosen (the same as 'none').
    * Only on this phone: never sent anywhere, never counted.
    */
   region?: RegionChoice;
+  /**
+   * The country the learner lives in ("Waar woon je?": Nederland, Zuid-Limburg or België): the lessons
+   * about living are that country's (src/content/country.ts homeOf). Undefined = not asked yet.
+   * Only on this phone, as the region.
+   */
+  home?: Country;
   /**
    * "In welk land werk je?" in Settings: 'be' (Vlaanderen) shows that the work rules are about
    * the Netherlands and gives the Belgian help in the Hulp tab (docs/belgie-vlaanderen-plan.md).
@@ -338,6 +344,7 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   sector: (v) => (v === 'none' || v === 'life' || isSectorId(v) ? v : undefined),
   region: (v) => (isRegionChoice(v) ? v : undefined),
   country: (v) => (isCountry(v) ? v : undefined),
+  home: (v) => (isCountry(v) ? v : undefined),
   rulesNotice: bool,
   phoneNotice: bool,
   xp: count,

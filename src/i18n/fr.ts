@@ -111,7 +111,9 @@ const lang: HelpLanguageSource = {
     reviewTodayN: { one: 'Mot à revoir : {n} · quelques minutes', many: 'Mots à revoir : {n} · quelques minutes', other: 'Mots à revoir : {n} · quelques minutes' },
     notSureYet: 'Je ne sais pas encore',
     lifeChoice: 'J’apprends pour la vie de tous les jours', // nieuw, nalezen
-    countryLiveTitle: 'Dans quel pays habites-tu ?', // nieuw, nalezen
+    homeTitle: 'Où habites-tu ?',
+    homeHint: 'Tu reçois alors les leçons sur le logement, la santé et l’argent de cet endroit.', // nieuw, nalezen
+    borderNote: 'Tu n’habites pas et ne travailles pas dans le même pays. Pour toi, cela peut être différent. Demande un conseil gratuit au GrensInfoPunt.', // nieuw, nalezen
     sectorLogistics: 'Logistique',
     sectorConstruction: 'Construction',
     sectorProduction: 'Production',

@@ -6,6 +6,7 @@ import { goKnown, markGoKnown } from '../lib/goKnown';
 import { stillMotion } from '../lib/calm';
 import { BeNote } from './BeNote';
 import { lessonNlOnly } from '../content/taalBe';
+import { borderLesson } from '../content/country';
 import type { Lesson, Sentence, Word } from '../content/types';
 import type { SectorChoice } from '../content/sectors';
 import { gloss, joinUi, said, saidLang, ui, withoutN, type Bilingual } from '../i18n';
@@ -1445,6 +1446,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         {index === 0 && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
         {/* The language course in Belgium: a Dutch lesson that differs there says so (docs/taal-belgie.md). */}
         {index === 0 && !lesson.steps?.length && lessonNlOnly(lesson.id) && <BeNote lang={lang} className="rule-country-note" />}
+        {/* Lives in one country, works in the other: insurance, tax and benefits can be different. */}
+        {index === 0 && borderLesson(lesson.id) && <BeNote lang={lang} kind="border" className="rule-country-note" />}
         {/* The kind of exercise is not labelled ("BETEKENIS"): the question says it ("Vloertaal
             rustiger", docs/rustiger.md). Only what tells something stays: the mistakes still to
             come back, and a work-rules card's own task ("Reken het uit"). */}

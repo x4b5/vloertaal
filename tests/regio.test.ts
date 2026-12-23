@@ -402,27 +402,26 @@ describe('the screens', () => {
     expect(m).toContain('Gdzie szukać pomocy');
   });
 
-  it('Settings › "Waar woon je?": two cards, the name never translated', () => {
+  it('Settings › "Waar woon je?": three cards, the name never translated', () => {
     setRegionsOn(true);
     const page = (lang = pl(), region?: Progress['region']) => html(createElement(Settings, {
       progress: { ...emptyProgress, onboarded: true, helpLang: lang.code, sector: 'none', region },
       lang, page: 'region', onPage: () => {}, onReturn: () => {}, onLang: () => {}, onGender: () => {}, onSector: () => {},
-      onRegion: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
+      onHome: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
       onRestore: () => {}, onCertificate: () => {},
     }));
     const m = page(pl(), 'zl');
-    expect(m.match(/class="max3-card /g)).toHaveLength(2);
+    expect(m.match(/class="max3-card /g)).toHaveLength(3);
     expect(m).toContain('Gdzie mieszkasz?');
-    expect(m).toContain('>Zuid-Limburg<');
-    expect(m).toContain('Gdzie indziej / wolę nie mówić');
+    expect(m).toContain('Nederland, in Zuid-Limburg');
     expect(m).toMatch(/aria-checked="true"[^>]*>[\s\S]*?Zuid-Limburg/);
     const d = page(nl());
-    expect(d).toContain('Andere plek / zeg ik liever niet');
+    expect(d).toContain('België (Vlaanderen)');
     expect(d).not.toContain('lang="en"');
     const list = html(createElement(Settings, {
       progress: { ...emptyProgress, onboarded: true, helpLang: 'pl', sector: 'none', region: 'zl' },
       lang: pl(), page: 'me', onPage: () => {}, onReturn: () => {}, onLang: () => {}, onGender: () => {}, onSector: () => {},
-      onRegion: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
+      onHome: () => {}, onTheme: () => {}, onTextSize: () => {}, onVoice: () => {}, onQuiet: () => {}, onReset: () => {},
       onRestore: () => {}, onCertificate: () => {},
     }));
     expect(list).toContain('Waar woon je?');

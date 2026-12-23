@@ -158,7 +158,9 @@ export const uiEn = {
   notSureYet: 'Not sure yet',
   /** "In welke sector werk je?": who learns for daily life, not for a job (src/content/sectors.ts LIFE); its country question. */
   lifeChoice: 'I am learning for daily life',
-  countryLiveTitle: 'Which country do you live in?',
+  homeTitle: 'Where do you live?',
+  homeHint: 'You get the lessons about housing, health and money for that place.',
+  borderNote: 'You live and work in different countries. For you this can be different. Ask the GrensInfoPunt for free advice.',
   sectorLogistics: 'Logistics',
   sectorConstruction: 'Construction',
   sectorProduction: 'Production',
@@ -413,10 +415,6 @@ export const uiEn = {
   sectorGroupService: 'Service & security',
   sectorGroupBuild: 'Building & technical',
   /* The regions (src/content/regio): Settings › "Waar woon je?" and the Sociale kaart on the Hulp tab. */
-  regionTitle: 'Where do you live?',
-  regionHint: 'Do you live or work in South Limburg? Then you get extra lessons about your region.',
-  regionOther: 'Somewhere else / I’d rather not say',
-  regionNone: 'Not chosen',
   socialMap: 'Where to get help',
   socialMapHint: 'Where to go for what. Tap a row to call or to open the website.',
   socialMapNote: 'General information, not advice. Names, numbers and websites can change.',

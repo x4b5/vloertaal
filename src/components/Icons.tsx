@@ -623,3 +623,11 @@ export const PlayIcon = ({ size = 24, on = true }: { size?: number; on?: boolean
     {on && <path d="M20.5 3v2.4M19.3 4.2h2.4M3.5 17.5v2.4M2.3 18.7h2.4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />}
   </svg>
 );
+
+/** A map pin, for "Waar woon je?" (the region). */
+export const PinIcon = ({ size = 24 }: { size?: number }) => (
+  <svg className="icon" viewBox="0 0 24 24" width={size} height={size} aria-hidden focusable="false">
+    <path d="M12 21.2s-6.6-6.1-6.6-11.2a6.6 6.6 0 0 1 13.2 0c0 5.1-6.6 11.2-6.6 11.2Z" fill="none" stroke="currentColor" strokeWidth="2.3" strokeLinejoin="round" />
+    <circle cx="12" cy="10" r="2.4" fill="currentColor" />
+  </svg>
+);

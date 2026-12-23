@@ -1,6 +1,6 @@
 import type { CultureTip } from '../content/culture';
 import { lawCheckMonth, lawCheckStale } from '../content/lawAge';
-import { taalBeActive } from '../content/taalBe';
+import { taalBeLesson } from '../content/taalBe';
 import { isTaalBeId } from '../content/taalBe/ids';
 import { dateLocale } from '../content/updateDate';
 import { ABUSE_LINE, ADVICE_LINE } from '../content/adviceLine';
@@ -66,7 +66,7 @@ function coachClosing(coach: string | undefined, ids: string[]): string | undefi
 /** A tip's body as shown, in English and the help language: in the Belgian course with the Belgian closing line. */
 export function tipBody(tip: CultureTip, lang?: HelpLanguage): Bilingual {
   const text = gloss(`${tip.id}.b`, tip.body, lang);
-  return taalBeActive() ? { ...text, ...beClosing(text.en, text.help, lang, text.nl) } : text;
+  return taalBeLesson(tip.lessonId) ? { ...text, ...beClosing(text.en, text.help, lang, text.nl) } : text;
 }
 
 /** The closing lines a tip can end with (in English) and the ids of their help-language text. */
@@ -111,7 +111,7 @@ export function splitClosing(text: Bilingual, lang?: HelpLanguage): { body: Bili
  * places the line names, or null.
  */
 export function rightsTipCountry(tip: CultureTip): 'nl' | 'be' | null {
-  const en = taalBeActive() ? beClosing(tip.body, undefined).en : tip.body;
+  const en = taalBeLesson(tip.lessonId) ? beClosing(tip.body, undefined).en : tip.body;
   if (en.endsWith(BE_ADVICE_LINE) || en.endsWith(BE_ABUSE_LINE)) return 'be';
   if (en.endsWith(ADVICE_LINE) || en.endsWith(ABUSE_LINE)) return 'nl';
   return null;

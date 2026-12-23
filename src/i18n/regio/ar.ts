@@ -7,13 +7,6 @@ import type { CultureTranslation } from '../culture/types';
  */
 const t: CultureTranslation = {
   ui: {
-    regionTitle: { m: 'أين تسكن؟', f: 'أين تسكنين؟' },
-    regionHint: {
-      m: 'هل تسكن أو تعمل في Zuid-Limburg؟ عندها تحصل على دروس إضافية عن منطقتك.',
-      f: 'هل تسكنين أو تعملين في Zuid-Limburg؟ عندها تحصلين على دروس إضافية عن منطقتك.',
-    }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
-    regionOther: 'مكان آخر / أفضّل ألّا أقول',
-    regionNone: 'لم يتم الاختيار',
     socialMap: 'جهات المساعدة',
     socialMapHint: { m: 'إلى أين تذهب ولأي أمر. اضغط على سطر لتتصل أو لتفتح الموقع.', f: 'إلى أين تذهبين ولأي أمر. اضغطي على سطر لتتصلي أو لتفتحي الموقع.' },
     socialMapNote: 'معلومات عامة، وليست نصيحة. الأسماء والأرقام والمواقع قد تتغير.',

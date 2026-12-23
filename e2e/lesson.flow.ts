@@ -35,7 +35,7 @@ test('"Ik leer voor het dagelijks leven": the first lesson is about you and your
   await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
   await answerReadEasy(page);
   await tapUntilChanged(page, page.locator('.sector-group-row[data-group="life"]'));
-  await expect(page.locator('.country-screen')).toContainText('In welk land woon je?');
+  await expect(page.locator('.country-screen')).toContainText('Waar woon je?');
   await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
   await tapUntilChanged(page, page.locator('.one-phone .one-phone-ok'));
   await expect(page.locator('.home3 #unit-family')).toBeVisible();

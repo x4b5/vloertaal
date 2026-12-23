@@ -1,3 +1,4 @@
+import { homeFields } from '../lib/home';
 import { setReadAloudNow } from '../lib/readAloud';
 import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
 import { tipForLesson } from '../content/culture';
@@ -770,7 +771,7 @@ function SettingsShot({ progress: start, access }: { progress: Progress; access:
       onLang={(helpLang) => set({ helpLang })}
       onGender={(gender) => set({ gender })}
       onSector={(sector) => set({ sector })}
-      onRegion={(region) => set({ region })}
+      onHome={(choice) => set(homeFields(choice))}
       onTheme={(theme) => set({ theme })}
       onTextSize={pickSize}
       onReadAloud={(on) => set({ readAloud: on ? true : undefined })}
