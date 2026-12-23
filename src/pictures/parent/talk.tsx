@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
-import { Arrow, Bubble, Dots, Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { Arrow, Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
 import { WritingHand } from '../handwerk';
 
 /** Hair colours for a child seen from the back (as child.tsx's HAIR, with the rim of the dark ones). */
@@ -52,18 +52,11 @@ const Desk = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }) =>
 
 export default {
   // "het oudergesprek": the talk between parent and teacher — a mother (Jada) and the teacher (Henk)
-  // sit across a small table on its legs, each with a speech bubble over the head; the child's report
+  // sit across a small table on its legs; the child's report
   // (a blue folder, lines and a star) lies open between them.
   'w.oudergesprek': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(-12 -20.8) scale(1.2)">
       <Ground cx={60} cy={106} rx={44} ry={3.6} />
-      {/* One speech bubble each */}
-      <Bubble x={8} y={6} w={42} h={20} tail="right">
-        <Dots cx={29} cy={16} gap={9.4} r={3.2} />
-      </Bubble>
-      <Bubble x={70} y={6} w={42} h={20} tail="left" fill={PAL.yellowShine} depth={PAL.yellowLight}>
-        <Dots cx={91} cy={16} gap={9.4} r={3.2} color={PAL.yellowShade} />
-      </Bubble>
       <Bust who="jada" x={31} y={85.6} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
       {/* The small table on its legs */}

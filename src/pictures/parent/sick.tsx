@@ -53,7 +53,7 @@ export default {
       {[69, 79].map((cx) => <circle key={cx} cx={cx} cy="44" r="3.6" fill={PAL.white} opacity=".9" />)}
       <path d="M60 54Q65 50 70 54T80 54T90 54T100 54" fill="none" stroke={PAL.white} strokeWidth="2.4" opacity=".75" />
       {/* Jada, pointing at the dots */}
-      <Bust who="jada" x={38} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'press', x: 76, y: 76, scale: 0.6, mirror: true, elbow: [88, 102] }]} />
+      <Bust who="jada" x={38} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'press', x: 76, y: 76, scale: 0.6, elbow: [88, 102] }]} />
     </g>
   ),
 

@@ -61,14 +61,18 @@ export default {
   // ones and square ones, two languages.
   'w.taal': () => (
     <g>
-      <Bubble x={10} y={12} w={48} h={32} tail="left">
-        <path d="M18 28Q22 20 26 28T34 28T42 28T50 28" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-      </Bubble>
-      <Bubble x={64} y={22} w={46} h={32} tail="right" fill={PAL.yellowShine} depth={PAL.yellow}>
-        <path d="M71 43V33H79V43H87V33H95V43H103V33" fill="none" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      </Bubble>
-      <Bust who="jada" x={34} y={116} scale={0.5} expr="pleased" talk bold />
-      <Bust who="henk" x={86} y={116} scale={0.46} expr="pleased" flip bold />
+      <g transform="translate(2.7 0.3) scale(0.85)">
+        <Bubble x={10} y={12} w={48} h={32} tail="left">
+          <path d="M18 28Q22 20 26 28T34 28T42 28T50 28" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
+        </Bubble>
+      </g>
+      <g transform="translate(15.3 0.3) scale(0.85)">
+        <Bubble x={64} y={22} w={46} h={32} tail="right" fill={PAL.yellowShine} depth={PAL.yellow}>
+          <path d="M71 43V33H79V43H87V33H95V43H103V33" fill="none" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+        </Bubble>
+      </g>
+      <Bust who="jada" x={23.6} y={125.6} scale={0.7} expr="pleased" talk bold />
+      <Bust who="henk" x={96.4} y={125.6} scale={0.64} expr="pleased" flip bold />
     </g>
   ),
 
@@ -179,8 +183,8 @@ export default {
   // "gescheiden": divorced (memory picture) — the two apart, each turned away, the broken heart between.
   'w.gescheiden': () => (
     <g strokeLinejoin="round">
-      <Bust who="henk" x={27} y={114} scale={0.52} emotion="sad" bold tilt={-7} />
-      <Bust who="jada" x={93} y={114} scale={0.52} emotion="sad" bold tilt={7} />
+      <Bust who="henk" x={21} y={123.6} scale={0.68} emotion="sad" bold tilt={-7} />
+      <Bust who="jada" x={99} y={123.6} scale={0.68} emotion="sad" bold tilt={7} />
       <path d="M60 60V112" stroke={PAL.line} strokeWidth="3.4" strokeDasharray="7 7" strokeLinecap="round" />
       <path d="M56 19C52 11 38 13 38 25C38 36 48 42 56 49L60 40L53 33L59 26Z" fill={PAL.red} />
       <path d="M64 19C68 11 82 13 82 25C82 36 72 42 64 49L67 40L60 33L66 26Z" fill={PAL.redShade} />
@@ -190,18 +194,22 @@ export default {
   // "de vriend": the friend (memory picture) — Bram and Henk laugh together over a cup of coffee.
   'w.vriend': () => (
     <g>
-      <Bust who="bram" x={33} y={102} scale={0.6} expr="joy" bold tilt={4} />
-      <Bust who="henk" x={87} y={102} scale={0.6} expr="joy" flip bold tilt={-4} />
-      <Heart x={60} y={14} w={17} color={PAL.orange} />
-      <rect x="8" y="98" width="104" height="10" rx="2" fill={PAL.wood} />
-      <rect x="8" y="104" width="104" height="4" rx="1" fill={PAL.woodShade} />
-      {[46, 74].map((cx) => (
-        <g key={cx}>
-          <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />
-          <path d={`M${cx + 6.4} 87Q${cx + 12} 87 ${cx + 11} 91Q${cx + 10} 95 ${cx + 5.6} 94`} fill="none" stroke={PAL.sky} strokeWidth="2.4" />
-          <ellipse cx={cx} cy="84" rx="7" ry="2" fill={PAL.brown} />
-        </g>
-      ))}
+      <Bust who="bram" x={28.14} y={101.28} scale={0.71} expr="joy" bold tilt={4} />
+      <Bust who="henk" x={91.86} y={101.28} scale={0.71} expr="joy" flip bold tilt={-4} />
+      <g transform="translate(0 -3)">
+        <Heart x={60} y={14} w={17} color={PAL.orange} />
+      </g>
+      <g transform="translate(-10.8 -19.08) scale(1.18)">
+        <rect x="8" y="98" width="104" height="10" rx="2" fill={PAL.wood} />
+        <rect x="8" y="104" width="104" height="4" rx="1" fill={PAL.woodShade} />
+        {[46, 74].map((cx) => (
+          <g key={cx}>
+            <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />
+            <path d={`M${cx + 6.4} 87Q${cx + 12} 87 ${cx + 11} 91Q${cx + 10} 95 ${cx + 5.6} 94`} fill="none" stroke={PAL.sky} strokeWidth="2.4" />
+            <ellipse cx={cx} cy="84" rx="7" ry="2" fill={PAL.brown} />
+          </g>
+        ))}
+      </g>
     </g>
   ),
 

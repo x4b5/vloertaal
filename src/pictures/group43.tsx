@@ -173,11 +173,13 @@ export default {
   // "de koorts": the fever — a big thermometer, the red column high; next to it a small flushed Henk.
   'w.koorts': () => (
     <g>
-      <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
-      <OnBust x={84} y={114} scale={0.56}>
-        <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
-        <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
-      </OnBust>
+      <g transform="translate(-26.4 -27) scale(1.3)">
+        <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
+        <OnBust x={84} y={114} scale={0.56}>
+          <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
+          <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
+        </OnBust>
+      </g>
       <path d="M104 26Q109 34 109 38A5 5 0 0 1 99 38Q99 34 104 26Z" fill={PAL.ice} />
       {/* The thermometer */}
       <path d="M22 22A12 12 0 0 1 46 22V76A17 17 0 1 1 22 76Z" fill={PAL.mist} />

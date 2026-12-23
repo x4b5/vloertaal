@@ -22,5 +22,5 @@ export default {
   'w.valbeveiliging': '~Zj8ysvtsur!qumulsoponqhfsp2lzq{wstttvrxo+nvlrn(l/k8vwtys:GtIp~WntpqqpvPtjum0l6mxnwssosdlkojpppopjtkrllnqpsnvoskuitozlwozqzq2uxvxyx62wturuqtmtdss7o3m3mxt0usuq1qytvr2KwUqjrbumsLremnpkriLsPqNsGqp3nulrnqpmrXtmvqyrvttv~X7s;q;suruovpwqwtuv8qum',
   'w.vallen': '~Y0#wrvvtwqxptjuU5nvmykz14#43l6m1s+x1kwrwttvl7ptrtn0nsknSmlw6516srxpwsxwtvqtnvjwltpvnupsoqnlgggccpgomvOZWmmvfwmsjqknddlpnnpkumtpvpvrvtvx+52htkrlpnoocpmlprnpqpspnkrlukvnznxrzvwpurtupvnvxwuwu2zoxmvk2f9f+iun',
   'w.waterpas': ',~X?.t~X]p~Xws8qxtvvtyr~X4nzku~V=r~WnsDqnqmnplr~Wdujuo',
-  'w.weigeren': '~ZQ7xstt)~XtuypxpsmtSpKsmopmuk)~Wptp ~X{~YDztzvxv03v1szpwsvnwnso+nzmxt0$yyowr(2wEnesYpcvovsslsouqwstotqwsuurttrusuvm&vovqtsuvpvnxl1jyq3r)p0m2hwlskqotiofms7qtpsGp~WntVqqpskqpuYvhwnwp1p8msordlknrnpqosnmonhpisormskwivlyl1mwp',
+  'w.weigeren': '~ZQ7xstt)~XtuypxpsmtSpKsmopmuk)~Wptp ~X{~YDztzvxv03v1szpwsvnwnso+nzmxt0$yyowr(2wFljmfmjtmvrywqRsovqvssmvpvstvuqvstwrvtqvstvm/q6m0p3r-p0m2iwkskqotiofms7qtpsGp~WntVqqpskqpuYvhwnwp1p8msordlknrnpqosnmonhpisormskwivlyl1mwp',
 } as Record<string, string>;

@@ -96,14 +96,18 @@ export default {
   // On the intro card it plays once and slowly (it happens once: time passes and he arrives).
   'w.telaat': () => (
     <g>
-      <Move kind="from" dx={-34} once>
-        <Bust who="bram" x={36} y={118} scale={0.56} expr="disappointed" />
-      </Move>
-      <Clock
-        cx={80} cy={44} r={26} hour={8} minute={25} rim={PAL.red} rimShade={PAL.redShade} bells ran={25}
-        face={<Move kind="show"><path d="M80 44V25A19 19 0 0 1 89.5 60.5Z" fill={PAL.redLight} /></Move>}
-      />
-      <Motion x={80} y={44} dir={-90} spread={150} n={4} len={6} gap={36} color={PAL.red} width={3.4} />
+      <g transform="translate(-8.5 -24.25) scale(1.25)">
+        <Move kind="from" dx={-34} once>
+          <Bust who="bram" x={36} y={118} scale={0.56} expr="disappointed" />
+        </Move>
+      </g>
+      <g transform="translate(11 1.6) scale(0.9)">
+        <Clock
+          cx={80} cy={44} r={26} hour={8} minute={25} rim={PAL.red} rimShade={PAL.redShade} bells ran={25}
+          face={<Move kind="show"><path d="M80 44V25A19 19 0 0 1 89.5 60.5Z" fill={PAL.redLight} /></Move>}
+        />
+        <Motion x={80} y={44} dir={-90} spread={150} n={4} len={6} gap={36} color={PAL.red} width={3.4} />
+      </g>
       <Move kind="show">
         <ExclaimMark x={104} y={88} size={26} />
       </Move>
@@ -130,7 +134,7 @@ export default {
     <g>
       {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge); his
           arm from the shoulder brings it up, the elbow down and out (6 December 2026) */}
-      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, mirror: true, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true }, hold: (
+      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true }, hold: (
         <g transform="rotate(4 76 60)">
           <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
           <rect x="70.6" y="42" width="11.8" height="28" rx="1.4" fill={PAL.skyShade} />

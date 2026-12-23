@@ -382,8 +382,10 @@ const pictures: Record<string, () => JSX.Element> = {
           <path d="M42 50Q48 42 42 34" />
         </g>
       </Move>
-      {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
-      <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'pinch', x: 104.2, y: 100.8, rotate: -50, scale: 0.46, mirror: true, elbow: [114, 118] }]} />
+      <g transform="translate(-29.4 -34.8) scale(1.3)">
+        {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
+        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'pinch', x: 104.2, y: 100.8, rotate: -50, scale: 0.46, mirror: true, elbow: [114, 118] }]} />
+      </g>
     </g>
   ),
 
@@ -623,7 +625,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // "op tijd": on time — Bram arrives as the clock shows exactly the start time; green tick
   'w.optijd': () => (
     <g>
-      <Bust who="bram" x={38} y={120} scale={0.56} expr="pleased" />
+      <Bust who="bram" x={39.2} y={126} scale={0.73} expr="pleased" />
       <Clock cx={82} cy={44} r={26} hour={8} minute={0} rim={PAL.ok} rimShade={PAL.okShade} />
       <Tick x={98} y={80} r={13} />
     </g>

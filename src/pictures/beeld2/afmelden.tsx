@@ -9,20 +9,24 @@ export default {
   // the gloss says the meaning.
   'w.afmelden': () => (
     <g>
-      <Bust who="henk" x={86} y={124} scale={0.56} flip bold expr="pleased" />
-      <Bust
-        who="bram"
-        x={38}
-        y={124}
-        scale={0.56}
-        bold
-        talk
-        expr="pleased"
-        reach={[{ side: 'l', x: 19, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
-      />
-      <Bubble x={38} y={8} w={50} h={38} tail="left">
-        <Tick x={63} y={26} r={13} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="henk" x={86} y={124} scale={0.56} flip bold expr="pleased" />
+        <Bust
+          who="bram"
+          x={38}
+          y={124}
+          scale={0.56}
+          bold
+          talk
+          expr="pleased"
+          reach={[{ side: 'l', mirror: true, x: 19, y: 76, rotate: -8, scale: 0.5, fore: 18 }]}
+        />
+      </g>
+      <g transform="translate(10.5 0.3) scale(0.85)">
+        <Bubble x={38} y={8} w={50} h={38} tail="left">
+          <Tick x={63} y={26} r={13} />
+        </Bubble>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -55,10 +55,14 @@ export default {
   // "machtigen": to authorise (memory picture) — Amina gives a key to Bram: he may do it for her now.
   'w.machtigen': () => (
     <g>
-      <Bubble x={36} y={8} w={48} h={30} tail="none"><TownHall x={60} y={33} s={0.94} /></Bubble>
-      <Bust who="amina" x={26} y={116} scale={0.6} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 52, y: 98, rotate: 84, scale: 0.5, elbow: [46, 112] }]} />
-      <Bust who="bram" x={94} y={116} scale={0.6} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 78, y: 104, rotate: -80, scale: 0.46, elbow: [82, 114], }]} />
-      <Key x={57} y={86} s={0.74} rot={10} />
+      <g transform="translate(6 0.2) scale(0.9)">
+        <Bubble x={36} y={8} w={48} h={30} tail="none"><TownHall x={60} y={33} s={0.94} /></Bubble>
+      </g>
+      <g transform="translate(-13.2 -20.24) scale(1.22)">
+        <Bust who="amina" x={26} y={116} scale={0.6} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 52, y: 98, rotate: 84, scale: 0.5, elbow: [46, 112] }]} />
+        <Bust who="bram" x={94} y={116} scale={0.6} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 78, y: 104, rotate: -80, scale: 0.46, elbow: [82, 114], }]} />
+        <Key x={57} y={86} s={0.74} rot={10} />
+      </g>
     </g>
   ),
 
@@ -95,7 +99,7 @@ export default {
   // "schatten": to estimate (memory picture) — Amina thinks: about how many coins are in the jar?
   'w.schatten': () => (
     <g strokeLinecap="round">
-      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', pose: 'point', x: 24, y: 96, rotate: 14, scale: 0.5, elbow: [16, 112] }]} />
+      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', mirror: true, pose: 'point', x: 24, y: 96, rotate: 14, scale: 0.5, elbow: [16, 112] }]} />
       <path d="M72 50H106Q112 56 112 64V102Q112 107 107 107H71Q66 107 66 102V64Q66 56 72 50Z" fill={PAL.ice} opacity=".7" stroke={PAL.blueLight} strokeWidth="1.8" /><rect x="70" y="42" width="38" height="9" rx="2" fill={PAL.steel} />
       {[[76, 98], [90, 99], [103, 97], [80, 87], [95, 86], [105, 82], [74, 78], [88, 75]].map(([x, y]) => <Coin key={x} x={x} y={y} r={7.4} />)}
       <path d="M60 20Q66 12 72 20T84 20M60 30Q66 22 72 30T84 30" stroke={PAL.sky} strokeWidth="5" fill="none" />

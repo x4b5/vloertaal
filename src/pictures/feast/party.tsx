@@ -98,7 +98,7 @@ export default {
   // "de borrel": drinks after work — Bram (a beer) and Jada (orange juice) raise their glasses at a
   // standing table with a bowl of bitterballen.
   'w.borrel': () => (
-    <g>
+    <g transform="translate(-9 -16.2) scale(1.15)">
       <Bust who="bram" x={27} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 52, y: 52, rotate: 8, scale: 0.43, elbow: [46, 84], keep: true, hold: (
         <g transform="rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}
@@ -115,7 +115,6 @@ export default {
           <path d="M70.4 31H74.4L73.6 52H69.6Z" fill={PAL.orangeShade} />
         </g>
       ) }]} />
-      <Sparkle x={60} y={14} r={6} />
       {/* Standing table */}
       <Ground cx={60} cy={107} rx={20} ry={3} />
       <rect x="57" y="96" width="6" height="10" fill={PAL.slate} />

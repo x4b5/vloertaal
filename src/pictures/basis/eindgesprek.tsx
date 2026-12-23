@@ -14,15 +14,15 @@ export default {
   // "het eindgesprek": the final talk (at the end of the placement) — Henk and Jada face each other over a table
   // with the evaluation sheet between them: lines and a row of three yellow stars; Henk is talking.
   'w.eindgesprek': () => (
-    <g>
-      <Bust who="henk" x={32} y={88} scale={0.49} talk expr="pleased" />
-      <Bust who="jada" x={88} y={88} scale={0.49} expr="pleased" flip />
+    <g transform="translate(-13.2 -21.56) scale(1.22)">
+      <Bust who="henk" x={29} y={88} scale={0.49} talk expr="pleased" />
+      <Bust who="jada" x={91} y={88} scale={0.49} expr="pleased" flip />
       {/* Table */}
       <rect x="6" y="84" width="108" height="10" rx="3" fill={PAL.cardShade} />
       <rect x="6" y="80" width="108" height="8" rx="3" fill={PAL.card} />
       <path d="M16 94V108M104 94V108" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
       {/* The evaluation sheet, standing up a little */}
-      <g transform="rotate(-4 60 60)">
+      <g transform="translate(15.6 21.8) scale(0.74) rotate(-4 60 60)">
         <rect x="38" y="36" width="44" height="48" rx="3" fill={PAL.paperShade} transform="translate(2 2)" />
         <rect x="38" y="36" width="44" height="48" rx="3" fill={PAL.paper} />
         {[48, 60, 72].map((x, i) => <path key={x} d={star(x, 49, 6.4)} fill={i < 3 ? PAL.yellow : PAL.mist} />)}

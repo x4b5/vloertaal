@@ -31,7 +31,7 @@ export default {
       <rect x="14" y="70" width="5" height="36" rx="1" fill={PAL.steelDark} />
       {/* Bram, startled, his left elbow at the end of the table, the hand up */}
       <Bust who="bram" x={82} y={128} scale={0.68} emotion="afraid" bold
-        reach={[{ side: 'l', pose: 'open', x: 62, y: 70, rotate: -8, scale: 0.56, elbow: [50, 96] }]} />
+        reach={[{ side: 'l', mirror: true, pose: 'open', x: 62, y: 70, rotate: -8, scale: 0.56, elbow: [50, 96] }]} />
       {/* Where his elbow bumped it */}
       <Motion x={46} y={84} dir={-170} spread={60} n={3} len={6} gap={7} color={PAL.line} width={3} />
       {/* The mug knocked off the edge: tipping in the air, the coffee flying out */}

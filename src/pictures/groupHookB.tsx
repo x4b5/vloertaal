@@ -22,8 +22,8 @@ function Pair({ bram = {}, henk = {}, children }: {
 }) {
   return (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold {...henk} />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} bold {...bram} />
+      <Bust who="henk" x={93} y={128} scale={0.7} flip bold {...henk} />
+      <Bust who="bram" x={27} y={128} scale={0.7} bold {...bram} />
       {children}
     </g>
   );
@@ -55,10 +55,12 @@ const pictures: Record<string, () => JSX.Element> = {
   // out as one straight line: the problem is solved (not "het idee", the lamp that lights up).
   'w.oplossing': () => (
     <Pair bram={{ talk: true, expr: 'pleased' }} henk={{ expr: 'pleased' }}>
-      <Bubble x={8} y={6} w={100} h={44} tail="left">
-        <path d="M16 34C12 16 36 8 36 22C36 38 14 40 18 24C22 10 50 12 44 30C40 44 20 38 28 22C34 12 52 18 50 28C48 38 34 34 36 26C38 20 50 22 56 28" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-        <Arrow from={[56, 28]} to={[102, 28]} color={PAL.ok} width={5} head={10} />
-      </Bubble>
+      <g transform="translate(7.5 0.3) scale(0.85)">
+        <Bubble x={8} y={6} w={100} h={44} tail="left">
+          <path d="M16 34C12 16 36 8 36 22C36 38 14 40 18 24C22 10 50 12 44 30C40 44 20 38 28 22C34 12 52 18 50 28C48 38 34 34 36 26C38 20 50 22 56 28" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+          <Arrow from={[56, 28]} to={[102, 28]} color={PAL.ok} width={5} head={10} />
+        </Bubble>
+      </g>
     </Pair>
   ),
 
@@ -66,10 +68,12 @@ const pictures: Record<string, () => JSX.Element> = {
   // red cross; Bram, who did it, hears it (a little let down).
   'w.kritiek': () => (
     <Pair bram={{ expr: 'disappointed' }} henk={{ talk: true, emotion: 'worried' }}>
-      <Bubble x={48} y={6} w={64} h={42} tail="right" fill="#fdeceb" depth={PAL.redLight}>
-        <CrookedBox cx={68} cy={30} />
-        <Cross x={97} y={24} r={10} />
-      </Bubble>
+      <g transform="translate(12.6 0.3) scale(0.85)">
+        <Bubble x={48} y={6} w={64} h={42} tail="right" fill="#fdeceb" depth={PAL.redLight}>
+          <CrookedBox cx={68} cy={30} />
+          <Cross x={97} y={24} r={10} />
+        </Bubble>
+      </g>
     </Pair>
   ),
 
@@ -77,11 +81,13 @@ const pictures: Record<string, () => JSX.Element> = {
   // arrow to the box standing straight: this can be better (no cross: it is a tip, not "wrong").
   'w.verbeterpunt': () => (
     <Pair bram={{ expr: 'thinking' }} henk={{ talk: true, expr: 'pleased' }}>
-      <Bubble x={24} y={6} w={88} h={42} tail="right">
-        <CrookedBox cx={42} cy={30} />
-        <Arrow from={[58, 26]} to={[76, 26]} color={PAL.orange} width={4.4} head={8.5} />
-        <Box x={80} y={20} w={22} h={17} depth={7} />
-      </Bubble>
+      <g transform="translate(9.6 0.3) scale(0.85)">
+        <Bubble x={24} y={6} w={88} h={42} tail="right">
+          <CrookedBox cx={42} cy={30} />
+          <Arrow from={[58, 26]} to={[76, 26]} color={PAL.orange} width={4.4} head={8.5} />
+          <Box x={80} y={20} w={22} h={17} depth={7} />
+        </Bubble>
+      </g>
     </Pair>
   ),
 
@@ -110,11 +116,15 @@ const pictures: Record<string, () => JSX.Element> = {
   // turn to speak.
   'w.beurt': () => (
     <g>
-      <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 96, rotate: -90, scale: 0.46, elbow: [76, 112] }]} />
-      <Bust who="bram" x={30} y={124} scale={0.54} bold talk />
-      <Bubble x={6} y={8} w={56} h={36} tail="left">
-        <Dots cx={34} cy={26} gap={13} r={4.2} />
-      </Bubble>
+      <g transform="translate(-18 -33.6) scale(1.3)">
+        <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 96, rotate: -90, scale: 0.46, elbow: [76, 112] }]} />
+        <Bust who="bram" x={30} y={124} scale={0.54} bold talk />
+      </g>
+      <g transform="translate(3 0.3) scale(0.85)">
+        <Bubble x={6} y={8} w={56} h={36} tail="left">
+          <Dots cx={34} cy={26} gap={13} r={4.2} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -122,8 +132,10 @@ const pictures: Record<string, () => JSX.Element> = {
   // same spanner in the same way (the dotted line from Henk's spanner to Bram's).
   'w.nadoen': () => (
     <g>
-      <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.9} /> }]} />
-      <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.9} /> }]} />
+      <g transform="translate(-10 -17.4) scale(1.14)">
+        <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.9} /> }]} />
+        <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.9} /> }]} />
+      </g>
       <path d="M58 40Q80 18 98 38" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
       <path d="M93 32L99 40L89 42" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
     </g>

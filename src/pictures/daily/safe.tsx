@@ -12,8 +12,8 @@ export default {
       <path d="M10 14L20 18L28 9L34 18L46 11L46 22L56 26L47 32L50 42L38 38L32 48L26 39L13 43L17 32L7 26L17 23Z" fill={PAL.red} />
       <path d="M110 14L100 18L92 9L86 18L74 11L74 22L64 26L73 32L70 42L82 38L88 48L94 39L107 43L103 32L113 26L103 23Z" fill={PAL.orange} />
       <path d="M25 29H39M81 29H95" stroke={PAL.white} strokeWidth="5" />
-      <Bust who="bram" x={30} y={116} scale={0.58} emotion="angry" talk bold tilt={5} />
-      <Bust who="jada" x={90} y={116} scale={0.58} emotion="angry" flip talk bold tilt={-5} />
+      <Bust who="bram" x={22.5} y={123.75} scale={0.72} emotion="angry" talk bold tilt={5} />
+      <Bust who="jada" x={97.5} y={123.75} scale={0.72} emotion="angry" flip talk bold tilt={-5} />
     </g>
   ),
 

@@ -32,7 +32,7 @@ export default {
       {row(84, true)}
       <Shine d="M18 28H30" width={2.4} opacity={0.7} />
       {/* Bram, put out */}
-      <Bust who="bram" x={90} y={124} scale={0.56} expr="disappointed" />
+      <Bust who="bram" x={88.4} y={126.4} scale={0.67} expr="disappointed" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

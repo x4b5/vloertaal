@@ -16,12 +16,14 @@ export default {
   // face each other; between their eyes a dashed line with an arrow head at both ends, and an eye over it.
   'w.oogcontact': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={36} y={112} scale={0.56} expr="neutral" />
-      <Bust who="bram" x={84} y={112} scale={0.56} expr="neutral" flip />
-      {/* The line of sight between their eyes, both ways */}
-      <path d="M44 68H76" stroke={PAL.sky} strokeWidth="4" strokeDasharray="2 7" />
-      <path d="M48 62L41 68L48 74" fill="none" stroke={PAL.sky} strokeWidth="4" />
-      <path d="M72 62L79 68L72 74" fill="none" stroke={PAL.sky} strokeWidth="4" />
+      <g transform="translate(-18 -24) scale(1.3)">
+        <Bust who="henk" x={33} y={112} scale={0.56} expr="neutral" />
+        <Bust who="bram" x={87} y={112} scale={0.56} expr="neutral" flip />
+        {/* The line of sight between their eyes, both ways */}
+        <path d="M54 68H66" stroke={PAL.sky} strokeWidth="3" strokeDasharray="1 5.5" />
+        <path d="M53 64L48.5 68L53 72" fill="none" stroke={PAL.sky} strokeWidth="4" />
+        <path d="M67 64L71.5 68L67 72" fill="none" stroke={PAL.sky} strokeWidth="4" />
+      </g>
       {eye(60, 22)}
     </g>
   ),

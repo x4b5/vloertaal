@@ -136,11 +136,13 @@ const pictures: Record<string, () => JSX.Element> = {
   // (the conversation of "vragen" and the Gesprek family).
   'w.ietsmis': () => (
     <g>
-      <Bust who="henk" x={85.6} y={124} scale={0.54} flip bold />
-      <Bust who="bram" x={34.4} y={124} scale={0.54} bold emotion="worried" talk />
-      <Bubble x={10} y={6} w={40} h={34} tail="left">
-        <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
-      </Bubble>
+      <Bust who="henk" x={93.28} y={127.6} scale={0.7} flip bold />
+      <Bust who="bram" x={26.72} y={127.6} scale={0.7} bold emotion="worried" talk />
+      <g transform="translate(3.9 0.3) scale(0.85)">
+        <Bubble x={10} y={6} w={40} h={34} tail="left">
+          <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -177,7 +179,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.keuze': () => (
     <g>
       <Bust who="jada" x={60} y={126} scale={0.78} expr="thinking" reach={[
-        { side: 'l', pose: 'hold', x: 19, y: 86, rotate: -6, scale: 0.66, elbow: [16, 120], hold: (
+        { side: 'l', mirror: true, pose: 'hold', x: 19, y: 86, rotate: -6, scale: 0.66, elbow: [16, 120], hold: (
           <g>
             <circle cx="19" cy="67" r="13" fill={PAL.redShade} />
             <Shade color={PAL.redShade} opacity={1} at={[33, 67, 6, 15]}>
@@ -187,7 +189,7 @@ const pictures: Record<string, () => JSX.Element> = {
             <Shine d="M11 62Q12 58 16 57" width={2.6} opacity={0.6} />
           </g>
         ) },
-        { side: 'r', pose: 'hold', x: 101, y: 86, rotate: 6, scale: 0.66, mirror: true, elbow: [104, 120], hold: (
+        { side: 'r', pose: 'hold', x: 101, y: 86, rotate: 6, scale: 0.66, elbow: [104, 120], hold: (
           <g>
             <Shade color={PAL.leafShade} opacity={1} at={[116, 68, 6, 20]}>
               <path d="M101 46Q107 46 107 54Q107 58 110 62Q114 69 109 74Q101 79 93 74Q88 69 92 62Q95 58 95 54Q95 46 101 46Z" fill={PAL.leaf} />

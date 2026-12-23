@@ -1118,8 +1118,8 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
         <g>
           {fore([hang ? 25 : 16, 136], [hang ? 21 : 23, 104], 13)}
           {fore([hang ? 95 : 104, 136], [hang ? 99 : 97, 104], 13)}
-          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} />
-          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} mirror />
+          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} mirror />
+          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} />
         </g>
       );
   }

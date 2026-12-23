@@ -40,7 +40,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', pose: 'fist', x: 56, y: 90, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 56, y: 90, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
       <path d="M82 58L96 50M84 66H102M82 74L96 82" stroke={PAL.sky} strokeWidth="4.6" />
       <circle cx="104" cy="46" r="3" fill={PAL.sky} /><circle cx="109" cy="60" r="2.6" fill={PAL.sky} /><circle cx="104" cy="88" r="3" fill={PAL.sky} />
     </g>
@@ -138,7 +138,7 @@ export default {
       <path d="M80 28V18M88 28Q88 18 95 18" stroke={PAL.sky} strokeWidth="5" fill="none" strokeLinecap="round" />
       <Bust who="jada" x={38} y={116} scale={0.74} expr="pleased" bold
         wear={TUNIC}
-        reach={[{ side: 'r', pose: 'press', x: 80, y: 84, scale: 0.56, mirror: true, elbow: [86, 104] }]} />
+        reach={[{ side: 'r', pose: 'press', x: 80, y: 84, scale: 0.56, elbow: [86, 104] }]} />
     </g>
   ),
 

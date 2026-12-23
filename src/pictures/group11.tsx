@@ -2,7 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
-import { WritingHand } from './handwerk';
+import { ThumbUp, WritingHand } from './handwerk';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -192,9 +192,11 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={37.7} y={120} scale={0.6} expr="pleased" talk />
-      <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
-      <g transform="rotate(8 88 66)">
+      <Bust who="jada" x={38.12} y={126} scale={0.75} expr="pleased" talk />
+      <g transform="translate(8 -2)">
+        <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
+      </g>
+      <g transform="translate(6 0) rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
           <rect x={76} y={40} width={24} height={20} rx="6" fill={PAL.white} />
           <path d="M80 50V50M84 46V54M88 43V57M92 47V53M96 49V51" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
@@ -321,27 +323,29 @@ export default {
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
     <g>
-      <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
-      {/* Desk */}
-      <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
-      <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />
-      <rect x={10} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
-      <rect x={102} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
-      {/* Test paper on the desk */}
-      <g transform="rotate(-6 50 76)">
-        <Sheet x={26} y={56} w={46} h={30} rx={3}>
-          <rect x={31} y={61} width="6" height="6" rx="1.5" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-          <path d="M32 64L34 66L38 61" fill="none" stroke={PAL.ok} strokeWidth="2" strokeLinecap="round" />
-          <path d="M41 64H66" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-          <rect x={31} y={73} width="6" height="6" rx="1.5" fill="none" stroke={PAL.line} strokeWidth="1.8" />
-          <path d="M41 76H62" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </Sheet>
-      </g>
-      {/* Pencil */}
-      <g transform="rotate(-40 74 70)">
-        <rect x={70} y={50} width="7" height="26" rx="1.5" fill={PAL.yellow} />
-        <rect x={70} y={48} width="7" height="5" rx="2" fill={PAL.redLight} />
-        <path d="M70 76L73.5 84L77 76Z" fill={PAL.card} />
+      <g transform="translate(-6.3 -15) scale(1.15)">
+        <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
+        {/* Desk */}
+        <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
+        <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />
+        <rect x={10} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
+        <rect x={102} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
+        {/* Test paper on the desk */}
+        <g transform="rotate(-6 50 76)">
+          <Sheet x={26} y={56} w={46} h={30} rx={3}>
+            <rect x={31} y={61} width="6" height="6" rx="1.5" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
+            <path d="M32 64L34 66L38 61" fill="none" stroke={PAL.ok} strokeWidth="2" strokeLinecap="round" />
+            <path d="M41 64H66" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+            <rect x={31} y={73} width="6" height="6" rx="1.5" fill="none" stroke={PAL.line} strokeWidth="1.8" />
+            <path d="M41 76H62" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+          </Sheet>
+        </g>
+        {/* Pencil */}
+        <g transform="rotate(-40 74 70)">
+          <rect x={70} y={50} width="7" height="26" rx="1.5" fill={PAL.yellow} />
+          <rect x={70} y={48} width="7" height="5" rx="2" fill={PAL.redLight} />
+          <path d="M70 76L73.5 84L77 76Z" fill={PAL.card} />
+        </g>
       </g>
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
@@ -467,13 +471,15 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={37.7} y={120} scale={0.6} expr="pleased" talk />
-      <Bubble x={54} y={8} w={58} h={50} tail="left">
-        <Move kind="turn" turn={-180} at={[83, 35]}>
-          <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
-          <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />
-        </Move>
-      </Bubble>
+      <Bust who="bram" x={39.12} y={126} scale={0.75} expr="pleased" talk />
+      <g transform="translate(13.92 0.24) scale(0.88)">
+        <Bubble x={54} y={8} w={58} h={50} tail="left">
+          <Move kind="turn" turn={-180} at={[83, 35]}>
+            <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
+            <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />
+          </Move>
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -481,7 +487,7 @@ export default {
   // On the intro card she lifts the phone up to Henk, then the lines show.
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
-    <g>
+    <g transform="translate(-12 -20.4) scale(1.2)">
       <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
@@ -572,28 +578,25 @@ export default {
     </g>
   ),
 
-  // "het compliment": the compliment — Henk says something nice (a star in his bubble); Amina
-  // smiles, proud, with sparkles. (No thumbs-up: that gesture is rude in some cultures.)
+  // "het compliment": the compliment — Henk says something nice, his right thumb up; Amina
+  // smiles, proud; one star. (Without the thumb until 23 December 2026: in some cultures it is rude.)
   'w.compliment': () => (
     <g>
-      <Bust who="henk" x={33.5} y={122} scale={0.52} expr="pleased" talk bold />
-      <Bubble x={8} y={16} w={46} h={34} tail="left">
-        <Sparkle x={31} y={33} r={11} />
-      </Bubble>
-      <Bust who="amina" x={82.4} y={122} scale={0.6} emotion="proud" tilt={-4} bold flip />
-      <Sparkle x={66} y={24} r={8} />
-      <Sparkle x={112} y={30} r={6} />
-      <Sparkle x={108} y={10} r={4} color={PAL.yellowShade} />
+      <Bust who="amina" x={90} y={128} scale={0.76} emotion="proud" tilt={-5} flip />
+      {/* His own right hand, across his chest: the back of the hand is in sight */}
+      <Bust who="henk" x={33} y={128} scale={0.74} expr="joy" talk
+        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={46} y={108} scale={0.6} rotate={-12} skin={SKIN.henk} back /> }]} />
+      <Sparkle x={62} y={22} r={11} />
     </g>
   ),
 
   // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
   // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
-    <g>
-      <Bust who="henk" x={22} y={104} scale={0.42} expr="joy" squint />
+    <g transform="translate(-13.2 -24.64) scale(1.22)">
+      <Bust who="henk" x={19} y={124} scale={0.62} expr="joy" squint />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={36} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
+      <Bust who="bram" x={38} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
       <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
     </g>
@@ -608,9 +611,11 @@ export default {
       <rect x={42} y={12} width={36} height={86} rx="1.6" fill={PAL.wood} />
       <rect x={68} y={12} width={10} height={86} fill={PAL.cardDark} opacity=".35" />
       <circle cx={72} cy={58} r={2.6} fill={PAL.yellow} />
-      <path d="M60 36Q60 30 54.6 30Q50 30 50 35Q50 40 60 47Q70 40 70 35Q70 30 65.4 30Q60 30 60 36Z" fill={PAL.red} />
-      <Bust who="amina" x={32} y={124} scale={0.56} expr="neutral" talk />
-      <Bust who="henk" x={88} y={124} scale={0.56} expr="pleased" flip />
+      <g transform="translate(0 -6)">
+        <path d="M60 36Q60 30 54.6 30Q50 30 50 35Q50 40 60 47Q70 40 70 35Q70 30 65.4 30Q60 30 60 36Z" fill={PAL.red} />
+      </g>
+      <Bust who="amina" x={24.16} y={127.36} scale={0.72} expr="neutral" talk />
+      <Bust who="henk" x={95.84} y={127.36} scale={0.72} expr="pleased" flip />
     </g>
   ),
 

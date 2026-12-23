@@ -12,7 +12,7 @@ export default {
       <Bust who="amina" x={37} y={124} scale={0.78} expr="disappointed" bold look="r"
         reach={[{ side: 'r', x: 93, y: 97, scale: 0.57, elbow: [72, 113], ownHand: (
           <g transform="translate(93 97) scale(1 -1)">
-            <ThumbUp x={0} y={0} rotate={27} scale={0.52} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={8} />
+            <ThumbUp x={0} y={0} rotate={27} scale={0.52} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={8} back />
           </g>
         ) }]} />
     </g>

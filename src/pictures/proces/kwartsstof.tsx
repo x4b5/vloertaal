@@ -23,7 +23,7 @@ export default {
       <circle cx="18" cy="96" r="1.6" fill={PAL.cardDark} />
       <circle cx="28" cy="90" r="1.6" fill={PAL.cardDark} />
       <circle cx="36" cy="98" r="1.6" fill={PAL.cardDark} />
-      <Bust who="bram" x={82} y={122} scale={0.6} emotion="sick" bold />
+      <Bust who="bram" x={79.5} y={124.5} scale={0.75} emotion="sick" bold />
       {/* The dust drifting to his face */}
       <Move kind="from" dx={-20} dy={22}>
         {/* The haze of the fine dust, and its grains */}
@@ -32,7 +32,9 @@ export default {
           <circle key={i} cx={x} cy={y} r={r} fill={PAL.steel} />
         ))}
       </Move>
-      <ExclaimMark x={101} y={30} size={26} />
+      <g transform="translate(6 -10)">
+        <ExclaimMark x={101} y={30} size={26} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

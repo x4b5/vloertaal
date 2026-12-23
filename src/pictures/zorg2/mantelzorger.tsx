@@ -14,19 +14,21 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d={heart(60, 22, 0.95)} fill={PAL.redShade} transform="translate(1.5 2)" />
       <path d={heart(60, 22, 0.95)} fill={PAL.red} />
-      {/* Henk, the client, in his cardigan */}
-      <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
-        <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.purple} />
-        <path d="M50 92L60 116L70 92Z" fill={PAL.paper} />
-        <path d="M50 92L60 116L70 92" fill="none" stroke={PAL.purpleShade} strokeWidth="3" />
-        <path d="M86 102C95 108 102 118 102 134H86Z" fill={PAL.purpleShade} opacity=".6" />
-      </g>
-      {/* Amina, his daughter */}
-      {/* Her arm round his shoulders, from her own shoulder, behind his head, her flat hand on his far
-          shoulder (pose "side", 6 December 2026) */}
-      <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 83.6, y: 90.9, rotate: 130, scale: 0.56, fore: 15 }]} />
-      <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
-        <Kop who="henk" expr="pleased" />
+      <g transform="translate(-18 -33.6) scale(1.3)">
+        {/* Henk, the client, in his cardigan */}
+        <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
+          <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.purple} />
+          <path d="M50 92L60 116L70 92Z" fill={PAL.paper} />
+          <path d="M50 92L60 116L70 92" fill="none" stroke={PAL.purpleShade} strokeWidth="3" />
+          <path d="M86 102C95 108 102 118 102 134H86Z" fill={PAL.purpleShade} opacity=".6" />
+        </g>
+        {/* Amina, his daughter */}
+        {/* Her arm round his shoulders, from her own shoulder, behind his head, her flat hand on his far
+            shoulder (pose "side", 6 December 2026) */}
+        <Bust who="amina" x={35.8} y={124} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 83.6, y: 90.9, rotate: 130, scale: 0.56, fore: 15 }]} />
+        <g transform="translate(84.2 124) scale(0.56) translate(-60 -134)">
+          <Kop who="henk" expr="pleased" />
+        </g>
       </g>
     </g>
   ),

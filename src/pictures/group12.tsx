@@ -213,7 +213,7 @@ export default {
   // On the intro card their hands come up and meet in the middle.
   // On the intro card it plays once and slowly (it happens once: one handshake).
   'w.begroeten': () => (
-    <g>
+    <g transform="translate(-18 -30) scale(1.3)">
       {/* Their arms from the shoulders, the elbows down, into the clasped hands in the middle (6 December
           2026, like w.zand): only the hands and wrists of the kit's handshake, over their own forearms */}
       <Bust who="amina" x={34} y={120} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 46, y: 99, rotate: 60, scale: 0.36, elbow: [49, 118] }]} />
@@ -345,13 +345,17 @@ export default {
   // a little apart and further back, does not hear it: they talk about her.
   'w.roddelen': () => (
     <g>
-      <Bust who="amina" x={94} y={116} scale={0.44} expr="neutral" />
-      <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
-      {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
-      <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
-        <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="amina" x={96} y={122} scale={0.48} expr="neutral" />
+        <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
+        {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
+        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
+      </g>
+      <g transform="translate(9 13) scale(0.9)">
+        <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
+          <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -484,12 +488,14 @@ export default {
   // exclamation mark and a line; Amina, who hears it, does not like it.
   'w.opmerking': () => (
     <g>
-      <Bust who="bram" x={32} y={124} scale={0.56} expr="neutral" talk />
-      <Bust who="amina" x={90} y={124} scale={0.5} expr="disappointed" flip />
-      <Bubble x={36} y={8} w={58} h={40} tail="left">
-        <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
-        <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
-      </Bubble>
+      <Bust who="bram" x={23.6} y={127.6} scale={0.73} expr="neutral" talk />
+      <Bust who="amina" x={99} y={127.6} scale={0.65} expr="disappointed" flip />
+      <g transform="translate(9 0.3) scale(0.85)">
+        <Bubble x={36} y={8} w={58} h={40} tail="left">
+          <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
+          <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -530,19 +536,23 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it ends done, with the tick).
   'w.uitleggen': () => (
     <g>
-      <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
-      {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, mirror: true, elbow: [63, 124] }]} />
-      <Bubble x={40} y={6} w={72} h={40} tail="left">
-        <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
-        <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
-        <Move kind="grow" grow={0.15} once>
-          <Arrow from={[68, 24]} to={[84, 24]} color={PAL.orange} width={5} head={8} />
-        </Move>
-        <Move kind="show">
-          <Tick x={96} y={24} r={9} />
-        </Move>
-      </Bubble>
+      <g transform="translate(-13.2 -24.64) scale(1.22)">
+        <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
+        {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
+        <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, elbow: [63, 124] }]} />
+      </g>
+      <g transform="translate(6 3) scale(0.9)">
+        <Bubble x={40} y={6} w={72} h={40} tail="left">
+          <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
+          <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
+          <Move kind="grow" grow={0.15} once>
+            <Arrow from={[68, 24]} to={[84, 24]} color={PAL.orange} width={5} head={8} />
+          </Move>
+          <Move kind="show">
+            <Tick x={96} y={24} r={9} />
+          </Move>
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -573,7 +583,7 @@ export default {
   'w.neezeggen': () => (
     <g>
       {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, mirror: true, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
+      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
       <Bubble x={64} y={8} w={46} h={38} tail="left" fill="#ffe1db" depth={PAL.redLight}>
         <Move kind="show" once>

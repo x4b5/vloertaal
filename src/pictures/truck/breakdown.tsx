@@ -71,7 +71,7 @@ export default {
         <circle cx="97" cy="36" r="8.5" />
         <circle cx="88" cy="22" r="9" />
       </g>
-      <Bust who="bram" x={30} y={122} scale={0.48} emotion="worried" bold />
+      <Bust who="bram" x={32.8} y={124.8} scale={0.65} emotion="worried" bold />
     </g>
   ),
 

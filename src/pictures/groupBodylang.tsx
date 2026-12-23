@@ -83,7 +83,7 @@ export default {
   // "de duim omhoog": thumbs up — one big hand in a yellow sleeve, the thumb up; a sparkle by it.
   'w.duimomhoog': () => (
     <g>
-      <ThumbUp x={41} y={69} scale={1.42} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <ThumbUp x={79} y={69} mirror scale={1.42} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Sparkle x={94} y={30} r={9} color={PAL.yellow} />
     </g>
   ),
@@ -102,7 +102,7 @@ export default {
   // to it from the right.
   'w.verstaan': () => (
     <g>
-      <Bust who="bram" look="l" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 70, y: 82, rotate: -8, scale: 0.6, pose: 'open', mirror: true, elbow: [80, 116] }]} />
+      <Bust who="bram" look="l" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 72, y: 82, rotate: -8, scale: 0.6, pose: 'open', elbow: [80, 116] }]} />
       <SoundIn x={88} y={62} />
     </g>
   ),

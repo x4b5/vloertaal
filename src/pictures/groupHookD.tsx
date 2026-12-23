@@ -80,19 +80,23 @@ export default {
   // asks (the question mark): may I have these days?
   'w.aanvragen': () => (
     <g>
-      <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
-      <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'pinch', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
-        <Sheet x={46} y={48} w={30} h={40} rot={6}>
-          <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
-          <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
-          <circle cx="65" cy="64" r="2.6" fill={PAL.green} />
-          <path d="M54 63.5H59M54 65.5H58" stroke={PAL.mist} strokeWidth="1.6" />
-          <path d="M51 75H70M51 81H64" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </Sheet>
-      ) }]} />
-      <Bubble x={6} y={8} w={34} h={28} tail="left">
-        <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
-      </Bubble>
+      <g transform="translate(-15 -28) scale(1.25)">
+        <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
+        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'pinch', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
+          <Sheet x={46} y={48} w={30} h={40} rot={6}>
+            <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
+            <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
+            <circle cx="65" cy="64" r="2.6" fill={PAL.green} />
+            <path d="M54 63.5H59M54 65.5H58" stroke={PAL.mist} strokeWidth="1.6" />
+            <path d="M51 75H70M51 81H64" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+          </Sheet>
+        ) }]} />
+      </g>
+      <g transform="translate(0.6 0.3) scale(0.85)">
+        <Bubble x={6} y={8} w={34} h={28} tail="left">
+          <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
+        </Bubble>
+      </g>
     </g>
   ),
 
@@ -128,7 +132,7 @@ export default {
       <HardHat x={46} y={50} s={0.34} />
       <circle cx="96" cy="24" r="12" fill={PAL.yellow} />
       <path d="M96 4V8M96 40V44M76 24H80M112 24H116M82 10L85 13M107 35L110 38M110 10L107 13M85 35L82 38" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round" />
-      <Bust who="amina" x={80} y={124} scale={0.56} expr="joy" />
+      <Bust who="amina" x={78.2} y={127.6} scale={0.73} expr="joy" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

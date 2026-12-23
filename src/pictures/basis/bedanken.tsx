@@ -11,24 +11,26 @@ export default {
   // floats between them. On the intro card the flowers go from her to him (once).
   'w.bedanken': () => (
     <g>
-      <Bust who="jada" x={35.8} y={118} scale={0.56} expr="pleased" />
-      <Bust who="henk" x={84.2} y={118} scale={0.56} expr="joy" flip />
-      <path d={heart(60, 22, 8)} fill={PAL.red} />
-      {/* The flowers, wrapped in paper */}
-      <Move kind="from" dx={-22} once>
-        <g transform="translate(4 0) rotate(-18 60 80)">
-          {[[50, 54, PAL.yellow], [62, 50, PAL.red], [72, 58, PAL.purple], [56, 64, PAL.clay], [68, 68, PAL.yellow]].map(([x, y, c]) => (
-            <g key={`${x}`}>
-              <circle cx={x as number} cy={y as number} r="7" fill={c as string} />
-              <circle cx={x as number} cy={y as number} r="2.6" fill={PAL.yellowShade} />
-            </g>
-          ))}
-          <path d="M48 70L74 70L64 104H58Z" fill={PAL.green} />
-          <path d="M44 66L78 66L66 104H56Z" fill="#e3f5ff" />
-          <path d="M61 66L78 66L66 104Z" fill={PAL.ice} opacity=".7" />
-          <path d="M56 86H66" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
-        </g>
-      </Move>
+      <Bust who="jada" x={24.9} y={123.4} scale={0.73} expr="pleased" />
+      <Bust who="henk" x={99} y={123.4} scale={0.73} expr="joy" flip />
+      <path d={heart(60, 13, 8)} fill={PAL.red} />
+      <g transform="translate(-18 -30) scale(1.3)">
+        {/* The flowers, wrapped in paper */}
+        <Move kind="from" dx={-22} once>
+          <g transform="translate(3 27) scale(0.82) rotate(-10 60 80)">
+            {[[50, 54, PAL.yellow], [62, 50, PAL.red], [72, 58, PAL.purple], [56, 64, PAL.clay], [68, 68, PAL.yellow]].map(([x, y, c]) => (
+              <g key={`${x}`}>
+                <circle cx={x as number} cy={y as number} r="7" fill={c as string} />
+                <circle cx={x as number} cy={y as number} r="2.6" fill={PAL.yellowShade} />
+              </g>
+            ))}
+            <path d="M48 70L74 70L64 104H58Z" fill={PAL.green} />
+            <path d="M44 66L78 66L66 104H56Z" fill="#e3f5ff" />
+            <path d="M61 66L78 66L66 104Z" fill={PAL.ice} opacity=".7" />
+            <path d="M56 86H66" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
+          </g>
+        </Move>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.account': '~Yf!~Xrt~Xtputvttxs]q~X>s=q9pxpult~WhrJq~Wqs~WmqmnpnqSsMq~WDsHtmtpwp#q_t',
-  'w.afzender': '~Zb+xtux4~X0quoxku~Wi2kunrisj4kyiyjtfrs7o6k1sx1v7wyxv2u%rwosMpCtOqoprnuQvjunvp&lsdmmoinnqnrnsnrnmnqpsnuptkvixl1n0q0t0xv0tzus8cwljponsn2gjHskunxp,n',
+  'w.afzender': '~Zb+xtux4~X0quoxku~Wi2kunrism0h2iynsmqomsmvomrr/m/k3s06xvssq3v1xvzu2t+qxpserKp~WPsdrppsWthukwlvo6mur6nsosbmjnhmopmqjtmrlmmqpsnvoufwhyl3m2q3uzwvww0t12wwljppoqo3ejHskunxp,n',
   'w.bestand': '~Yg$_s~Xvqwtxwuyt[p,r~X0pznvkvMpDsu75rxvtvrxpvmvEqGtnppoqnrktoxn5rvb~WOrkonnojsdp~WFuPwjwo$q~Xus',
   'w.bijlage': '~X_51r2wwxuz+s%u#svstttvo*q*p%q)n-q.punuWrKnPrUpfpnmrWuHsQvIrcqmtmsTtmxovkvn ~YB*nspt2swsrqnn',
   'w.gebruikersnaam': '~Yf!~Xrt~Xtputvttxs]q~X>s=q9pxpult~WhrJq~Wqs~WmqmnpnqSsMq~WDsHtmtpwp#q_t',

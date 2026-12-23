@@ -8,7 +8,7 @@ export default {
   'w.waarschuwen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The raised hand, palm out, his arm from the shoulder, the elbow down and out (6 December 2026) */}
-      <Bust who="bram" x={40} y={124} scale={0.62} talk bold reach={[{ side: 'r', pose: 'open', x: 82.4, y: 93, rotate: 12, scale: 0.56, mirror: true, elbow: [76, 118] }]} />
+      <Bust who="bram" x={40} y={124} scale={0.62} talk bold reach={[{ side: 'r', pose: 'open', x: 82.4, y: 93, rotate: 12, scale: 0.56, elbow: [76, 118] }]} />
       {/* Calling: short lines from the mouth side */}
       <Motion x={20} y={84} dir={-170} spread={60} n={3} len={6} gap={5} color={PAL.red} width={3} />
       {/* The speech bubble with the warning in it */}

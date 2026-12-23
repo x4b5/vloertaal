@@ -349,12 +349,12 @@ export default {
       {/* Two fists round the rim, low on both sides (the grip pose, as in "rijden"), his arms from the
           shoulders (6 December 2026) */}
       <Bust who="bram" x={60} y={98} scale={0.62} expr="pleased" reach={[
-        { side: 'l', pose: 'grip', x: 32.6, y: 107.8, rotate: 26.6, scale: 0.55, elbow: [26, 124], hold: <>
+        { side: 'l', mirror: true, pose: 'grip', x: 32.6, y: 107.8, rotate: 26.6, scale: 0.55, elbow: [26, 124], hold: <>
           <ellipse cx="60" cy="92" rx="31" ry="13" fill="none" stroke={PAL.slate} strokeWidth="8" />
           <path d="M31 92H89M60 92V104" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
           <ellipse cx="60" cy="92" rx="9" ry="5" fill={PAL.steel} />
         </> },
-        { side: 'r', pose: 'grip', x: 87.4, y: 107.8, rotate: -26.6, scale: 0.55, mirror: true, elbow: [94, 124] },
+        { side: 'r', pose: 'grip', x: 87.4, y: 107.8, rotate: -26.6, scale: 0.55, elbow: [94, 124] },
       ]} />
     </g>
   ),

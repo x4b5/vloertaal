@@ -21,7 +21,7 @@ export default {
   'w.nogeenkeer': () => (
     <g>
       {/* Hand cupped behind the ear, the elbow down and out (6 December 2026) */}
-      <Bust who="jada" look="l" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 67, y: 90, rotate: -12, scale: 0.62, mirror: true, elbow: [86, 112] }]} />
+      <Bust who="jada" look="l" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', x: 71, y: 91, rotate: -12, scale: 0.62, elbow: [86, 112] }]} />
       {/* Sound arriving at the ear */}
       <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
       {/* Her question: "again?" — a bubble with a loop-back arrow */}

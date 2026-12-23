@@ -154,8 +154,8 @@ export default {
       {/* Arms raised high in a V, from her shoulders (6 December 2026): the kit's open hands, about
           as long as her face */}
       <Bust who="jada" x={60} y={124} scale={0.62} emotion="afraid" reach={[
-        { side: 'l', x: 25, y: 60, rotate: -16, scale: 0.6, elbow: [30, 85] },
-        { side: 'r', x: 95, y: 60, rotate: 16, scale: 0.6, mirror: true, elbow: [90, 85] },
+        { side: 'l', mirror: true, x: 25, y: 60, rotate: -16, scale: 0.6, elbow: [30, 85] },
+        { side: 'r', x: 95, y: 60, rotate: 16, scale: 0.6, elbow: [90, 85] },
       ]} />
       {/* The mouth wide open: a shout */}
       <g transform="translate(60 124) scale(0.62) translate(-60 -134)">

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Sparkle } from '../kit';
+import { Hand, Move, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 /** A cupcake: paper case, pink icing, a cherry. (x, y) is the bottom middle. */
@@ -16,7 +16,7 @@ function Cupcake({ x, y }: { x: number; y: number }) {
 
 export default {
   // "trakteren": to treat (bring something nice for everyone) — Bram, smiling, holds out a tray with four
-  // cupcakes to his colleagues, with sparkles. On the intro card he brings the tray forward (once).
+  // cupcakes to his colleagues. On the intro card he brings the tray forward (once).
   'w.trakteren': () => (
     <g>
       <Bust who="bram" x={60} y={92} scale={0.6} expr="joy" squint />
@@ -27,11 +27,9 @@ export default {
         {[26, 48, 70, 92].map((x) => <Cupcake key={x} x={x} y={96} />)}
         {/* His hands round the tray's ends: a fist round the rim, the thumb in front (hands of 5
             December 2026, pose "grip"), in his shirt's blue sleeves */}
-        <Hand pose="grip" x={17} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
-        <Hand pose="grip" x={103} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} mirror />
+        <Hand pose="grip" x={17} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} mirror />
+        <Hand pose="grip" x={103} y={107.8} scale={0.52} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
       </Move>
-      <Sparkle x={16} y={34} r={7} />
-      <Sparkle x={104} y={30} r={6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
