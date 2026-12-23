@@ -5,6 +5,7 @@ import type { RuleUnit } from '../content/regels/types';
 import { type SectorId, sectorGroups, sectors } from '../content/sectors';
 import type { Unit } from '../content/types';
 import { languageNav } from './langPages';
+import { wordAlternates } from './learnPages';
 import { appLink, COACH_PATH, RULES_PATH } from './paths';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { unitSections } from './unitContent';
@@ -58,7 +59,7 @@ const rulesUnit = (id: string): RuleUnit => {
   return u;
 };
 
-const HELP_LANGS = 'Arabisch, Tigrinya, Perzisch, Dari, Oekraïens, Turks, Pools, Roemeens, Bulgaars, Spaans, Portugees, Frans en Duits';
+const HELP_LANGS = 'Arabisch, Tigrinya, Perzisch, Dari, Somalisch, Oekraïens, Turks, Pools, Roemeens, Bulgaars, Spaans, Portugees, Frans en Duits';
 
 /** The other sector pages and /werkregels: one tap to the neighbour pages. */
 export function sectorNav(current?: string, label = "Sectorpagina's"): string {
@@ -105,7 +106,7 @@ export function sectorPage(id: SectorId): string {
     breadcrumbs({ name: page.name, path: page.path }),
   ];
   return plainPage(
-    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
+    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', links: wordAlternates(page.path), data },
     `<h1>Nederlands leren voor ${esc(page.phrase)}</h1>
 <p class="lead">Vloertaal is een gratis app om Nederlands te leren voor je werk. Voor ${esc(page.phrase)} is er een apart onderwerp, ${names}, met de woorden en zinnen die je daar elke dag hoort. Met uitleg in je eigen taal (${HELP_LANGS}), of in eenvoudig Engels.</p>
 <a class="cta" href="${appLink(own[0].id)}">Oefen ${names} in Vloertaal →</a>

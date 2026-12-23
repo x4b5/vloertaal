@@ -16,6 +16,7 @@ import { INTRO_QUESTIONS } from './src/content/intro';
 import { introPage } from './src/lib/introPage';
 import { THEME_BAR } from './src/lib/theme';
 import { hreflangLinks, LANG_PAGES, langPage } from './src/lib/langPages';
+import { LEARN_PAGES, learnPage, WORD_PAGES, wordsPage } from './src/lib/learnPages';
 import { askPage, coachPage } from './src/lib/coachPage';
 import { rulesPage, SECTOR_PAGES, sectorPage } from './src/lib/sectorPages';
 import { notFoundPage, siteLinks } from './src/lib/siteLinks';
@@ -181,7 +182,8 @@ function introPagePlugin(): Plugin {
 /**
  * vloertaal.nl/pl, /ar, /uk … /en: what Vloertaal is, in each help language (src/lib/langPages.ts);
  * /bouw, /logistiek … and /werkregels in Dutch (src/lib/sectorPages.ts); /onderwerpen and a page per
- * topic (src/lib/topicPages.ts); the workplace tips per language, /pl/tip/… (src/lib/tipPages.ts); /voor-begeleiders and its /groep (src/lib/groepPage.ts); /belgie and /llms.txt (src/lib/geoPages.ts);
+ * topic (src/lib/topicPages.ts); the workplace tips per language, /pl/tip/… (src/lib/tipPages.ts);
+ * learning Dutch and word lists per language, /nederlands-leren and /pl/learn-dutch/… (src/lib/learnPages.ts); /voor-begeleiders and its /groep (src/lib/groepPage.ts); /belgie and /llms.txt (src/lib/geoPages.ts);
  * a 404 page; and the sitemap that lists them all (src/lib/sitemap.ts).
  */
 function langPagesPlugin(): Plugin {
@@ -194,6 +196,8 @@ function langPagesPlugin(): Plugin {
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/index.html`, source: langPage(p.code) });
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/tip/index.html`, source: tipsIndexPage(p.code) });
       for (const t of TIP_PAGES) this.emitFile({ type: 'asset', fileName: `${t.path.slice(1)}index.html`, source: tipPage(t.code, t.tip) });
+      for (const p of LEARN_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: learnPage(p.code) });
+      for (const p of WORD_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: wordsPage(p.code, p.topic) });
       for (const p of SECTOR_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: sectorPage(p.id) });
       this.emitFile({ type: 'asset', fileName: 'werkregels/index.html', source: rulesPage() });
       this.emitFile({ type: 'asset', fileName: 'belgie/index.html', source: belgiumPage() });

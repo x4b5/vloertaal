@@ -163,8 +163,12 @@ export const LIMITS = {
 /** The files behind 'first home' (assets/<name>-*.js): the word pictures, the lesson texts, the tips. */
 export const FIRST_HOME = ['words', 'work', 'culture'];
 
-/** A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. */
-export const isTipPage = (file) => /^[a-z]{2,3}\/tip\//.test(file);
+/**
+ * A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. Also the word
+ * lists for search (/pl/learn-dutch/…, src/lib/learnPages.ts, 23 December 2026): site pages too, that no
+ * phone downloads with the app.
+ */
+export const isTipPage = (file) => /^[a-z]{2,3}\/(tip|learn-dutch)\//.test(file);
 
 const gz = (buf) => gzipSync(buf, { level: 9 }).length;
 const kb = (n) => (n / 1024).toFixed(1);

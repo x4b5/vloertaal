@@ -1,6 +1,7 @@
 import { aboutSection, STORY_DATE } from '../content/about';
 import { dateLocale, updateDate } from '../content/updateDate';
 import { units } from '../content/curriculum';
+import { LEARN } from '../content/learn';
 import { THEME_UNITS, THEMES } from '../content/themes';
 import { APP_DATA, esc, ORG_DATA, plainPage, SITE } from './plainPage';
 import { languageMeta } from '../i18n/meta';
@@ -147,10 +148,10 @@ function signed(code: PageCode): string {
 export function langPage(code: PageCode): string {
   const page = LANG_PAGES.find((p) => p.code === code)!;
   const t = texts(code);
-  // Persian and Dari share a script and much of the words: the name tells the two pages apart.
-  const title = `${t.tagline}${code === 'fa' || code === 'prs' ? ` (${page.nativeName})` : ''} – Vloertaal`;
-  // What it is, then (when it fits) that it is free and in your own language: the mission's first sentence.
-  const description = describe(`${describe(t.body('a.what'), 160)} ${t.body('a.mission')}`);
+  // With the words people search with (src/content/learn.ts); the heading stays the app's own tagline.
+  const learn = LEARN[code];
+  const title = `${learn.workTitle} – Vloertaal`;
+  const description = learn.workDesc;
   const sections = SECTIONS.map(
     (id, i) => `<section aria-labelledby="s${i}"><h2 id="s${i}">${esc(t.title(id))}</h2><p>${esc(t.body(id))}</p>${id === 'a.story' ? signed(code) : ''}</section>`,
   ).join('\n');
@@ -178,6 +179,7 @@ export function langPage(code: PageCode): string {
 <a class="cta" href="${app}">${esc(t.start)} ${arrow}</a>
 ${sections}
 ${topicsSection(t, page.dir)}
+<section aria-labelledby="learn"><h2 id="learn"><a href="/${code}/learn-dutch/">${esc(learn.h1)}</a></h2><p>${esc(learn.what)}</p></section>
 <section aria-labelledby="tips"><h2 id="tips">${esc(t.tips)}</h2><p>${esc(firstSentence(t.tipsHint))}</p><p><a href="/${code}/tip/">${esc(t.tips)} ${arrow}</a></p></section>
 <a class="cta" href="${app}">${esc(t.start)} ${arrow}</a>
 <footer>

@@ -6,6 +6,7 @@ import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { linkRows } from './linkRows';
 import { appLink, TOPICS_PATH } from './paths';
 import { SECTOR_PAGES } from './sectorPages';
+import { wordAlternates } from './learnPages';
 import { unitItems, unitSections } from './unitContent';
 
 /**
@@ -158,7 +159,7 @@ export function topicPage(page: TopicPage): string {
     breadcrumbs({ name: 'Onderwerpen', path: TOPICS_PATH }, { name: unit.titleNl, path: page.path }),
   ];
   return plainPage(
-    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
+    { path: page.path, lang: 'nl', title, description, ogLocale: 'nl_NL', links: wordAlternates(page.path), data },
     `<h1>${esc(heading)}</h1>
 <p class="lead">Dit is het onderwerp ‘${esc(unit.titleNl)}’ van Vloertaal, de gratis app om Nederlands te leren voor je werk. Het hoort bij het thema <a href="${TOPICS_PATH}#${theme.id.slice(6)}">‘${esc(theme.titleNl)}’</a> en heeft ${COUNT[lessons] ?? lessons} korte lessen. Je luistert, tikt het goede antwoord aan, maakt zinnen en oefent korte gesprekjes, met uitleg in je eigen taal.</p>
 <a class="cta" href="${appLink(unit.id)}">Oefen in Vloertaal →</a>

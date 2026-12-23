@@ -9,6 +9,7 @@ import { notFoundPage, siteLinks } from '../src/lib/siteLinks';
 import { HEADINGS, slugOf, TOPIC_PAGES, topicPage, topicsIndexPage } from '../src/lib/topicPages';
 import { unitFromSearch } from '../src/lib/unitLink';
 import { sitemap } from '../src/lib/sitemap';
+import { learnPage } from '../src/lib/learnPages';
 import { tipsIndexPage } from '../src/lib/tipPages';
 import { belgiumPage } from '../src/lib/geoPages';
 
@@ -188,8 +189,8 @@ describe('the page for coaches (docs/seo-plan.md, step 5)', () => {
 describe('links from the start page, before any script', () => {
   const links = siteLinks();
 
-  it('reach every plain page, the topics through their list, the work-rules topics through /werkregels and /belgie, the tips through their language', () => {
-    const reach = links + topicsIndexPage() + rulesPage() + belgiumPage() + LANG_PAGES.map((p) => langPage(p.code) + tipsIndexPage(p.code)).join('');
+  it('reach every plain page, the topics through their list, the work-rules topics through /werkregels and /belgie, the tips and the word lists through their language', () => {
+    const reach = links + topicsIndexPage() + rulesPage() + belgiumPage() + LANG_PAGES.map((p) => langPage(p.code) + tipsIndexPage(p.code) + learnPage(p.code)).join('');
     for (const path of sitemap().match(/<loc>[^<]+<\/loc>/g)!.map((l) => l.slice(5 + 'https://vloertaal.nl'.length, -6))) {
       if (path === '/') continue;
       expect(reach).toContain(`href="${path}"`);

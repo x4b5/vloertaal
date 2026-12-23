@@ -29,7 +29,16 @@ export interface PackText {
   gloss: (id: string) => string | undefined;
 }
 
+/** Made once per language: thousands of pages ask for the same texts, and a pack is big. */
+const made = new Map<LangCode, PackText>();
+
 export function packText(code: LangCode): PackText {
+  let t = made.get(code);
+  if (!t) made.set(code, (t = makePackText(code)));
+  return t;
+}
+
+function makePackText(code: LangCode): PackText {
   const p = PACKS[code];
   const ui: Record<string, UiText> = { ...p.base.ui, ...p.culture.ui, ...p.work.ui, ...p.about.ui, ...p.learn.ui };
   const gloss: Record<string, UiText> = { ...p.base.gloss, ...p.culture.gloss, ...p.work.gloss, ...p.sayings.gloss, ...p.about.gloss, ...p.learn.gloss };
