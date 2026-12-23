@@ -1,3 +1,5 @@
+import type { HelpPart } from '../lib/helpParts';
+import type { DutchHints } from './tipDutch';
 import type { CultureTip } from './tipTypes';
 import { dataUnit, doUnit, toolsUnit } from './work';
 import { baseTips } from './cultureTipsBase';
@@ -234,6 +236,17 @@ export function sourcesHere(id: string): Source[] {
   const tip = cultureTips.find((t) => t.id === id);
   if (!tip) return sourcesOf(id); // a rule card or a Belgian tip: written for one country
   return sourcesOf(id, countryOfLesson(tip.lessonId) === 'be' && !tipNlOnly(tip) ? 'be' : 'nl');
+}
+
+let dutch: typeof import('./tipDutch') | undefined;
+/** The list of the Dutch in the tips, in a file of its own; tried again when asked for and not there. */
+const loadDutch = (): Promise<void> => import('./tipDutch').then((m) => { dutch = m; }, () => {});
+void loadDutch();
+
+/** A tip's text cut at its Dutch, for its listen button; undefined (one voice) while the list is not there. */
+export function cutDutch(text: string, hints?: DutchHints): HelpPart[] | undefined {
+  if (!dutch) void loadDutch();
+  return dutch?.cutDutch(text, hints);
 }
 
 /** This file's address: the app loads it apart from the start (src/lib/tips.ts) and keeps it for offline use. */

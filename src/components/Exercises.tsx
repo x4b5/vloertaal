@@ -1,5 +1,6 @@
 import { createContext, Fragment, type RefObject, useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react';
 import type { ChatLine } from '../content/types';
+import type { CultureTip } from '../content/tipTypes';
 import { sayingQuestion } from '../content/sayings';
 import { gloss, langTag, mapText, said as srText, saidLang, ui, type Bilingual } from '../i18n';
 import type { HelpLanguage, UiKey } from '../i18n/types';
@@ -34,6 +35,7 @@ import { letterSteps } from '../lib/letters';
 import { createRng } from '../lib/random';
 import { typeAsPick, writingInput } from '../lib/writing';
 import { HelpSay, useVoiceTip } from './HelpSay';
+import { cutDutch } from '../lib/tips';
 import { SituationText } from './SituationText';
 import { useFitText } from './useFitText';
 import { BeNote } from './BeNote';
@@ -1407,7 +1409,7 @@ function ChatForward({ ex, lang, locked, onAnswer, verdict, run, misses }: Props
               {prompt.nl ? <SituationText text={moment} said={prompt.nl} who={them} lang={lang} /> : (
                 <span className="help-say-row">
                   <Bi text={moment} />
-                  <HelpSay text={moment.help} lang={lang} />
+                  <HelpSay text={moment.help} lang={lang} cut={cutDutch()} />
                 </span>
               )}
             </div>
@@ -1829,7 +1831,7 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
       {isTaalBeId(tip.id) && <BeNote lang={lang} kind="beta" />}
       {/* The first sentences (the lead); the whole tip is in Hulp › Zo werkt het hier. On a page of
           its own (part 'read') without the "…": that only made the learner look for more here. */}
-      <TipBody text={say ? shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl) : noEllipsis(shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl))} lang={lang} terms={tip.terms} />
+      <TipBody text={say ? shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl) : noEllipsis(shortTip(text.body, TIP_SENTENCES, tip.lead, tip.phrase.nl))} lang={lang} tip={tip} />
       {/* For who came from another country (src/content/abroad.ts): sick and home, WW abroad, A1. */}
       <AbroadLine tip={tip} lang={lang} />
       {say && phrase}
@@ -1839,9 +1841,9 @@ export function TipCard({ ex, lang, onAnswer, soundOff = false, onSayDone }: Pro
           tip about rights also that no expert has checked it yet. Text only: nothing more to tap. */}
       <InfoMore className="tips-note-more" label={ui(rest ? 'infoMore' : 'tipsAbout', lang)}>
         {/* The very first tip shows one sentence (tip.brief); the others are here. */}
-        {rest && <TipBody text={rest} lang={lang} terms={tip.terms} />}
+        {rest && <TipBody text={rest} lang={lang} tip={tip} />}
         {/* Read aloud in the help language too, as on the "Zo werkt het hier" page. */}
-        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} /></p>
+        <p className="tips-note"><Bi text={text.closing ?? ui('tipsNote', lang)} /><HelpSay text={(text.closing ?? ui('tipsNote', lang)).help} en={(text.closing ?? ui('tipsNote', lang)).en} lang={lang} cut={cutDutch({ tip })} /></p>
         {notes.notChecked && <p className="tips-note tips-not-checked"><Bi text={notes.notChecked} /></p>}
       </InfoMore>
       <SourceNote id={tip.id} lang={lang} />
@@ -1962,7 +1964,8 @@ export function shortTip(text: Bilingual, n = TIP_SENTENCES, lead?: readonly num
 }
 
 /** The tip's text (no "more" button: Continue is the only choice on a tip). */
-function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLanguage; terms?: readonly string[] }) {
+function TipBody({ text, lang, tip }: { text: Bilingual; lang?: HelpLanguage; tip: CultureTip }) {
+  const terms = tip.terms ?? [];
   // The Dutch key terms in bold, once on the page, in the large text only (not in the small English).
   const seen = new Set<string>();
   const voiceTip = useVoiceTip(lang);
@@ -1995,7 +1998,7 @@ function TipBody({ text, lang, terms = [] }: { text: Bilingual; lang?: HelpLangu
             </span>
           )}
         </p>
-        <HelpSay text={text.help} en={text.en} lang={lang} terms={terms} onSay={voiceTip.onSay} />
+        <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ tip })} onSay={voiceTip.onSay} />
       </div>
       {voiceTip.line}
     </div>
@@ -2054,7 +2057,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // Much help-language text: the device reads it aloud when it has a voice for it.
             <span className="help-say-row">
               <Bi text={text} />
-              <HelpSay text={text.help} en={text.en} lang={lang} />
+              <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ tip })} />
             </span>
           )}
         </div>
@@ -2073,7 +2076,7 @@ export function SituationExercise({ ex, lang, locked, onAnswer, verdict }: Props
             // voice; HelpSay), beside the card and outside its tap area, as the Dutch speakers of
             // a chat: a learner who reads little can follow three answers of ten words each. A
             // tap on it only reads; it never picks the answer (the UX evaluation, 4 November 2026).
-            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} en={o.en} lang={lang} />}
+            side={(o) => <HelpSay text={gloss(o.id, o.en, lang).help} en={o.en} lang={lang} cut={cutDutch({ tip })} />}
             render={(o) => <Bi text={gloss(o.id, o.en, lang)} />}
           />
         </div>

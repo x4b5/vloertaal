@@ -217,6 +217,10 @@ worden niet opgenomen. Een Nederlands woord in een tip ("referentie") zegt de Ne
 telefoon. Op Android toont de browser ook talen waarvan de stem nog niet is gedownload; daarom staat
 bij de eerste tik onder de tip waar je de stem vindt (`voiceTip`).
 
+Nederlandse woorden en zinnen in zo'n tekst zegt de telefoon met haar **Nederlandse stem**. Welke dat zijn
+staat in `src/content/tipDutch.ts`. Citeert een nieuwe tip Nederlands dat daar nog niet in staat, dan faalt
+`tests/tipDutch.test.ts` met de woorden die erbij moeten.
+
 - De lijst: `public/audio-help/clips.json` (per taal 12 tot 19 korte zinnen, ongeveer 5.800 tekens).
   Maken: `npm run help:clips` (geen sleutel nodig). De teksten komen uit `scripts/help-clips-list.ts`.
 - De opnames: `public/audio-help/<taal>/<naam>.mp3`, bijvoorbeeld `public/audio-help/ar/routeTitle.mp3`.
