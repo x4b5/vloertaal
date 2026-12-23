@@ -29,7 +29,7 @@ export type CharacterId = 'bram' | 'amina' | 'henk' | 'jada';
  * `sad` (disappointed) change the face only; `happy` and `cheer` add one calm nod (a thumb for
  * Bram and Jada). `talking` is idle with a moving mouth (or pass `talking` to any mood).
  */
-export type Mood = 'idle' | 'talking' | 'thinking' | 'pleased' | 'happy' | 'sad' | 'cheer' | 'wave';
+export type Mood = 'idle' | 'talking' | 'thinking' | 'pleased' | 'happy' | 'sad' | 'cheer' | 'wave' | 'tells' | 'yourTurn';
 
 export const CAST: CharacterId[] = ['bram', 'amina', 'henk', 'jada'];
 
@@ -128,6 +128,18 @@ interface Pose {
 const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> = {
   // Bram: eager, weight on the back foot, fist on his hip, points at what he's saying.
   bram: {
+    // The word card (Exercises.tsx, Xavier, 23 December 2026): arms at rest while he says the word...
+    tells: {
+      lean: 0, tilt: 3, turn: 0.8,
+      l: { a: 108, e: 70, w: 70, hand: 'open' },
+      r: { a: 72, e: 110, w: 110, hand: 'open' },
+    },
+    // ...then both arms open, palms up, towards the learner: "nu jij". No pointing finger.
+    yourTurn: {
+      lean: 0, tilt: 5, turn: 0,
+      l: { a: 104, e: 214, w: 200, hand: 'open' },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: 2.5, tilt: 6, turn: 1.6,
       l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
@@ -169,6 +181,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Amina: shy, head tilted away, cradles her seedling pot with both hands.
   amina: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 0, tilt: 4, turn: 1,
+      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: -2, tilt: -6, turn: 1.2,
       l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
@@ -204,6 +222,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Henk: leans back, clipboard under one arm, his coffee mug in the other hand.
   henk: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 0, tilt: 3, turn: 1.4,
+      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: -2.5, tilt: -4, turn: 1.2,
       l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
@@ -239,6 +263,12 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
   },
   // Jada: hip out, hand on that hip, scanner propped up, side-eye and a smirk.
   jada: {
+    // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
+    yourTurn: {
+      lean: 1, tilt: 3, turn: 1.6,
+      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 76, e: -34, w: -20, hand: 'open' },
+    },
     idle: {
       lean: 4, tilt: -8, turn: 2.2,
       l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true, beat: true },
@@ -406,6 +436,7 @@ function exprFor(mood: Mood): Expr {
     case 'wave':
     case 'happy':
     case 'cheer':
+    case 'yourTurn':
       return 'pleased';
     case 'sad':
       return 'disappointed';
