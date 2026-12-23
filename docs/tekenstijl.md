@@ -47,20 +47,25 @@ stripes.
 ## "Inkt en kleur" (23 December 2026)
 
 The owner asked for drawings that look more hand-made and chose direction C of the study. It is
-the standard since 23 December 2026 (`INK_LIVE` in `src/lib/inkStyle.ts`), so far for the first topic
-(u.firstday); one phone goes back with `vloertaal.nl/?inkt=0`. In this style:
+the standard since 23 December 2026 (`INK_LIVE` in `src/lib/inkStyle.ts`), for every
+picture; one phone goes back with `vloertaal.nl/?inkt=0`. In this style:
 
 - **An ink line round the outside only**, uneven like a pen line. Not round every part: that shows how
   a figure is put together, and a dog becomes a jointed puppet. Light on the dark card
   (`--pic-ink`), so black things stand out there.
-- **Made beforehand** (`scripts/ink/make-ink.cjs` writes `src/pictures/inkLines.ts`; run it again after
-  a change to one of those drawings). A live SVG filter took two to three times as long to draw.
+- **Made beforehand.** After a new or changed drawing (also a change to `Hand`, `Bust` and other shared
+  blocks) run `node scripts/ink/make-ink.cjs` with the dev server on: it draws only what changed, and
+  `tests/inkStyle.test.ts` fails until then. It writes one small file per topic in
+  `src/pictures/inkLines/` (never by hand), and a phone fetches a file when it shows that topic. A live SVG filter took two to three times as long to draw.
 - **No line round thin loose parts** (arrows, motion lines): they clog at 48 px.
 - **A little warmer and calmer** (`src/pictures/ink.ts`), and no `<Shine>`. Skin keeps its colour.
-- **Safety signs stay as they are**: a learner has to know the sign on the wall.
+- **Safety signs stay as they are** (`SIGNS` in `src/pictures/inkStore.ts`): a learner has to know the
+  sign on the wall. A new picture that is a sign goes in that list.
 - A moving picture gets its line when the movement has ended.
 
-Not in this style yet: the other topics, the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
+- **See-through parts** (a glow, glass) get no ink: it would show through them.
+
+Not in this style yet: the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
 
 ## Canvas
 
@@ -174,6 +179,11 @@ hand of your own.
   finger that bends and every thumb is one curve (`digit` in the kit), and the palm runs in a curve into
   the wrist: no cut corners there, no thick stripes past the edge. The poses, boxes and holding points
   are the same.
+- **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
+  23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
+  `WritingHand` the place of the pen's point; it brings its own pen.
+- **A tool in use shows what it works on**, away from the person's own body: the hammer comes down on a
+  nail ("werk"), never over his own shoulder.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face
   of the person it belongs to (the face of a `Bust` at scale 0.76 is about 32: a hand at scale about
   0.65–0.75). A hand that comes in from the edge of the card on its own is about 40–55 long (scale

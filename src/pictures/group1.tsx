@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { CastHead } from '../components/Characters';
-import { Bubble, CalPage, Cross, CurveArrow, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -195,17 +195,25 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      {/* His fist round the handle (pose "grip"), the handle straight across the fist. A real elbow by
-          his side (before, the elbow sat in the shoulder and the whole arm turned from the chest:
-          owner, 6 December 2026); the forearm swings the hammer about it. */}
-      <Bust who="bram" x={42} y={116} scale={0.68} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 100, y: 92, scale: 0.62, elbow: [80, 104], move: { kind: 'turn', turn: 14 }, hold: (
-        <g transform="rotate(-31 108 87.2)">
-          <path d="M108 94V36" stroke={PAL.wood} strokeWidth="8" strokeLinecap="round" />
-          <rect x="90" y="24" width="36" height="15" rx="4" fill={PAL.slate} />
-          <rect x="90" y="24" width="12" height="15" rx="4" fill={PAL.steel} />
+      {/* He hammers a nail into a block of wood beside him, the hammer away from his body (23 December
+          2026, the owner: with the hammer over his shoulder he seemed to hit his own head). His fist
+          round the end of the handle (pose "grip"), the forearm turns about the elbow. */}
+      <Ground cx={92} cy={112} rx={24} ry={3.4} />
+      <rect x={74} y={100} width={36} height={12} rx="1.4" fill={PAL.wood} />
+      <rect x={74} y={107} width={36} height={5} rx="1.4" fill={PAL.woodShade} />
+      <path d="M97.4 88.4H104.6" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
+      <path d="M101 89V101" stroke={PAL.steelDark} strokeWidth="3" />
+      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 70, y: 88, rotate: -10, scale: 0.52, elbow: [70, 109], move: { kind: 'turn', turn: -34 }, keep: true, hold: (
+        <g transform="translate(68.6 80.2) rotate(-6)">
+          <path d="M-8 0H30" stroke={PAL.wood} strokeWidth="6" strokeLinecap="round" />
+          <path d="M-8 1.8H30" stroke={PAL.woodShade} strokeWidth="2" strokeLinecap="round" />
+          <g transform="rotate(6 34 0)">
+            <rect x="28" y="-12" width="12" height="20" rx="2" fill={PAL.slate} />
+            <rect x="26.6" y="7" width="14.8" height="8" rx="2" fill={PAL.steel} />
+          </g>
         </g>
       ) }]} />
-      <Motion x={70} y={28} dir={-150} spread={60} len={8} gap={8} color={PAL.sky} width={3.6} />
+      <Motion x={106} y={58} dir={-60} spread={60} len={7} gap={7} color={PAL.sky} width={3.4} />
     </g>
   ),
 

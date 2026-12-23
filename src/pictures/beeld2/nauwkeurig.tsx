@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { WritingHand } from '../handwerk';
 
 /** A strip of measuring tape from x0 to x1 (top at y), short and long marks (as "de rolmaat"). */
 function Tape({ x0, x1, y, h, step }: { x0: number; x1: number; y: number; h: number; step: number }) {
@@ -35,14 +36,8 @@ export default {
       <Shine d="M12 52Q14 48 20 47.6" color={PAL.yellowShine} width={3} opacity={0.85} />
       {/* The pencil line on the plank, exactly under one long mark of the tape */}
       <path d="M84 76V90" stroke={PAL.ink} strokeWidth="2.4" />
-      {/* The pencil, its tip at the end of the line, held from the top right */}
-      <g transform="translate(84 76) rotate(-66)">
-        <path d="M0 0L9 -4V4Z" fill={PAL.cardLight} />
-        <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-        <rect x={9} y={-4} width={44} height={8} rx="1.5" fill={PAL.red} />
-        <rect x={9} y={1} width={44} height={3} fill={PAL.redShade} />
-      </g>
-      <Hand pose="pinch" x={114} y={22} rotate={-146} scale={0.72} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} mirror />
+      {/* The pencil in his writing hand, its tip at the end of the line */}
+      <WritingHand x={84} y={77} scale={0.66} rotate={-34} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={90} pen={[PAL.red, PAL.redShade]} tip={PAL.cardLight} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

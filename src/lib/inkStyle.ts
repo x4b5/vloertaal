@@ -2,11 +2,12 @@ import { KEYS } from './storageKeys';
 
 /**
  * "Inkt en kleur" (docs/tekenstijl.md, 23 December 2026): the owner's choice from the study of how
- * the drawings can look more hand-made. With it on, the pictures of the first topic get an uneven
- * ink line round their outside, warmer colours and no gloss, and that topic's place is drawn in ink.
+ * the drawings can look more hand-made. With it on, the pictures get an uneven ink line round their
+ * outside (src/pictures/inkStore.ts), warmer colours and no gloss, and the first topic's place is
+ * drawn in ink. Safety signs stay as they are on the wall.
  *
  * The standard on vloertaal.nl since 23 December 2026 (the owner: "ik wil dat de nieuwe stijl
- * standaard is"), so far for the first topic. One phone goes back with vloertaal.nl/?inkt=0
+ * standaard is"). One phone goes back with vloertaal.nl/?inkt=0
  * (remembered on that phone) and returns with ?inkt=1.
  */
 export const INK_LIVE: boolean = true;

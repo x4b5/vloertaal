@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
 import { Bust } from './bust';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 12 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -99,21 +100,6 @@ function Bulb({ cx, cy, r = 12 }: { cx: number; cy: number; r?: number }) {
       <rect x={cx - r * 0.52} y={cy + r * 0.92} width={r * 1.04} height={r * 0.62} rx={r * 0.2} fill={PAL.steel} />
       <rect x={cx - r * 0.34} y={cy + r * 1.5} width={r * 0.68} height={r * 0.3} rx={r * 0.15} fill={PAL.slate} />
       <Shine d={`M${cx - r * 0.6} ${cy - r * 0.2}A${r * 0.62} ${r * 0.62} 0 0 1 ${cx - r * 0.2} ${cy - r * 0.62}`} color={PAL.yellowShine} width={Math.max(2.2, r * 0.18)} opacity={1} />
-    </g>
-  );
-}
-
-/** A pen: tip at (x, y), lying at `angle` degrees (0 = body to the right of the tip). */
-function Pen({ x, y, angle = -45, len = 40, color = PAL.blue, shade = PAL.blueShade }: {
-  x: number; y: number; angle?: number; len?: number; color?: string; shade?: string;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <path d="M0 0L9 -4V4Z" fill={PAL.card} stroke={PAL.card} strokeWidth="1.5" strokeLinejoin="round" />
-      <path d="M0 0L3.4 -1.5V1.5Z" fill={PAL.ink} />
-      <rect x="8" y="-4.5" width={len - 8} height="9" rx="3" fill={color} />
-      <rect x="8" y="0.5" width={len - 8} height="4" rx="2" fill={shade} />
-      <rect x={len - 10} y="-5" width="10" height="10" rx="3" fill={PAL.slate} />
     </g>
   );
 }
@@ -285,9 +271,7 @@ export default {
         />
       </Move>
       <Move kind="from" dx={-42}>
-        <Pen x={64} y={86} angle={-62} len={50} />
-        {/* The pen between thumb and index finger (pose "pinch") */}
-        <Hand pose="pinch" x={101.3} y={59.1} rotate={-124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+        <WritingHand x={64} y={86} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
       </Move>
     </g>
   ),

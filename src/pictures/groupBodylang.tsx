@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Hand, Handshake, Motion, Move, PAL, SKIN, Sparkle } from './kit';
+import { ThumbUp } from './handwerk';
 
 /**
  * Word pictures of "Lichaamstaal" (l.bodylang) and "Gebaren op de werkvloer" (l.handsigns), in
@@ -82,7 +83,7 @@ export default {
   // "de duim omhoog": thumbs up — one big hand in a yellow sleeve, the thumb up; a sparkle by it.
   'w.duimomhoog': () => (
     <g>
-      <Hand pose="thumb" x={58} y={112} scale={1.5} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <ThumbUp x={41} y={69} scale={1.42} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Sparkle x={94} y={30} r={9} color={PAL.yellow} />
     </g>
   ),

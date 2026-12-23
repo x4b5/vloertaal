@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
+import { WritingHand } from './handwerk';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -566,15 +567,7 @@ export default {
       </Sheet>
       {/* Hand holding the pencil, tip on the end of the written line */}
       <Move kind="from" dx={-26}>
-      <g transform="translate(53 63) rotate(38.8)">
-        <path d="M0 0L9 -4V4Z" fill={PAL.card} />
-        <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-        <rect x={9} y={-4} width={46} height={8} rx="1.5" fill={PAL.yellow} />
-        <rect x={9} y={1} width={46} height={3} fill={PAL.yellowShade} />
-        <rect x={53} y={-4} width={8} height={8} rx="2" fill={PAL.redLight} />
-      </g>
-      {/* The pencil between thumb and index finger (5 December 2026, pose "pinch"), the arm in from the right */}
-      <Hand pose="pinch" x={101.2} y={73.3} rotate={-78} scale={0.9} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
+      <WritingHand x={53} y={63} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} arm={90} />
       </Move>
     </g>
   ),

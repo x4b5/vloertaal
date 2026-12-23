@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Move, PAL, SKIN, Shine } from '../kit';
+import { WritingHand } from '../handwerk';
 
 export default {
   // "afschrijven": to write off (to register a product as lost) — a clipboard list of products (a small
@@ -31,13 +32,8 @@ export default {
         <path d="M24 77H78" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
       </Move>
       <Shine d="M20 24V44" width={2.6} opacity={0.4} />
-      {/* The hand with the pen at the end of the line */}
-      <g>
-        <path d="M78 77L100 51" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-        <path d="M78 77L81 73" stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
-        {/* The pen between finger and thumb (5 December 2026, pose "pinch"), the arm from the right */}
-        <Hand pose="pinch" x={109.2} y={71.4} rotate={-93} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      </g>
+      {/* The hand with the pen at the end of the line, the arm from the right */}
+      <WritingHand x={78} y={77} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={80} pen={[PAL.slate, PAL.slateDark]} end={PAL.steelDark} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

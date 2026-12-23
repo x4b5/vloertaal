@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Shade } from '../kit';
+import { PAL, SKIN, Shade } from '../kit';
+import { WritingHand } from '../handwerk';
 
 /** A five-pointed star centred on (cx, cy), outer radius r (as on the sheet of "het beoordelingsgesprek"). */
 function star(cx: number, cy: number, r: number) {
@@ -49,15 +50,7 @@ export default {
         <path d="M26 79C29 67 34 64 34 71S30 82 37 77 43 68 46 74 49 80 53 75 57 71 60 76" fill="none" stroke={PAL.navy} strokeWidth="3.2" />
       </g>
       {/* The pen, its tip at the end of the signature (as in "invullen") */}
-      <g transform="translate(61 74) rotate(38.8)">
-        <path d="M0 0L9 -4V4Z" fill={PAL.mist} />
-        <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-        <rect x="9" y="-4.2" width="44" height="8.4" rx="2" fill={PAL.blue} />
-        <rect x="9" y="0.8" width="44" height="3.4" rx="1.4" fill={PAL.blueShade} />
-        <rect x="50" y="-4.6" width="9" height="9.2" rx="2.4" fill={PAL.slate} />
-      </g>
-      {/* The pen between thumb and index finger (pose "pinch"), the arm in from the right */}
-      <Hand pose="pinch" x={109.2} y={84.3} rotate={-78} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={30} mirror />
+      <WritingHand x={61} y={74} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       <EyeBadge cx={93} cy={23} r={16} />
     </g>
   ),

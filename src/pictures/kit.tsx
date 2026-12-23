@@ -205,7 +205,7 @@ export function fingerPath(x: number, base: number, top: number, w0: number, w1:
  * A finger or a thumb that bends (23 December 2026): from `a` to its round tip at `b`, curving by way
  * of `c`, tapering from `w0` to `w1`, as one smooth outline without corners at the joints.
  */
-function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
+export function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
   const N = 8;
   const near: string[] = [];
   const far: string[] = [];

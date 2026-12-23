@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
-import { Arrow, Bubble, Dots, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { Arrow, Bubble, Dots, Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { WritingHand } from '../handwerk';
 
 /** Hair colours for a child seen from the back (as child.tsx's HAIR, with the rim of the dark ones). */
 const BACK_HAIR = {
@@ -125,14 +126,9 @@ export default {
       <path d="M38 76H94L98 92H34Z" fill={PAL.white} />
       <path d="M66 76V92" stroke={PAL.mist} strokeWidth="1.6" />
       <path d="M41 81H62M40 86H60M70 81H90" stroke={PAL.line} strokeWidth="1.6" />
-      {/* The pencil in his hand */}
-      <path d={limb([88, 78], [106, 74], 8, 7)} fill={PAL.redShade} />
-      <g transform="rotate(14 77 86)">
-        <path d="M97 62L77 86" stroke={PAL.yellow} strokeWidth="5" />
-        <path d="M77 86L74 91L80 88Z" fill={PAL.ink} />
-        <path d="M97 62L100 58" stroke={PAL.redLight} strokeWidth="5" />
-        <Hand pose="pinch" x={96.9} y={69.6} rotate={-140} scale={0.5} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={22} />
-      </g>
+      {/* His arm from the shoulder, the elbow on the table, his hand writing with the pencil */}
+      <path d={limb([86, 78], [106, 90], 8, 8)} fill={PAL.redShade} />
+      <WritingHand x={72} y={91} scale={0.48} rotate={-20} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={74} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
     </g>
   ),
 
