@@ -2731,11 +2731,12 @@ planken en messen. Was je handen na rauw vlees.
 restaurant moet weten welke allergenen in het eten zitten ⚖️. Het gaat om 14 allergenen ⚖️. Raad
 nooit. Vraag het na.
 
-**Vraag 2 · Waar of niet waar?** "Fooi telt mee voor je minimumloon."
+**Vraag 2 · Waar of niet waar?** "Fooi telt altijd mee voor je minimumloon."
 
 **Antwoord: niet waar.**
-**Waarom:** Fooi is extra, van de gasten. Je werkgever betaalt je gewoon minstens het minimumloon ⚖️.
-Fooi mag hij daar niet bij optellen ⚖️. Vraag hoe de fooi in jullie team wordt verdeeld.
+**Waarom:** Fooi telt alleen mee als je dat met je werkgever hebt afgesproken ⚖️. Fooi komt van de
+gasten. Staat er niets over in je contract? Dan betaalt je werkgever minstens het minimumloon, zonder
+de fooi. Vraag hoe de fooi in jullie team wordt verdeeld.
 
 **Vraag 3 · Wat is het beste?** Esra werkt er al 2 maanden. Ze hoort niets over de fooi. Wat kan Esra het beste doen?
 

@@ -321,7 +321,7 @@ export const be: BeUnit = {
           },
           // ⚖️ check: een interimkracht krijgt minstens hetzelfde loon en dezelfde voordelen als een
           //   vaste werknemer bij de gebruiker, in dezelfde functie (Uitzendarbeidswet 24 juli 1987, art. 10)
-          // ⚖️ check: het interimcontract moet schriftelijk zijn, binnen 2 werkdagen na het begin (Uitzendarbeidswet art. 8; nakijken)
+          // ⚖️ check: het interimcontract moet schriftelijk zijn, uiterlijk als het werk begint (werk.belgie.be, "Arbeidsovereenkomst voor uitzendarbeid"; Uitzendarbeidswet art. 8)
           {
             kind: 'truefalse',
             id: 'r.be.l.contract.3.tf2',

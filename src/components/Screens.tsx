@@ -32,6 +32,7 @@ import type { Access } from '../lib/access';
 import type { Progress } from '../lib/progress';
 import { Bi, HelpText, isolateLatin } from './Bi';
 import { InfoMore } from './InfoMore';
+import { SourceNote } from './SourceNote';
 import { LogoMark, Wordmark } from './Logo';
 import { WordPicture } from '../pictures';
 import { hasPicture } from '../lib/wordPicture';
@@ -1394,6 +1395,7 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
                 {voiceTip.line}
                 <AbroadLine tip={t} lang={lang} />
                 <RightsTipNotes tip={t} lang={lang} />
+                <SourceNote id={t.id} lang={lang} />
                 <div className="phrase">
                   <div className="phrase-text">
                     <NlPair content nlFirst nl={breakable(t.phrase.nl)} nlClass="phrase-nl" text={gloss(t.phrase.id, t.phrase.en, lang)} />

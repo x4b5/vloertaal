@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from 'react';
+import type { Source } from '../content/sources';
 import type { CultureTip } from '../content/tipTypes';
 
 /**
@@ -74,4 +75,12 @@ export function taalTips(): CultureTip[] {
  */
 export function chatWhy(replyId: string): { id: string; en: string } | undefined {
   return register?.chatWhy(replyId);
+}
+
+/**
+ * The official pages behind a tip or a rule card (src/content/sources), for "Bron"
+ * (src/components/SourceNote.tsx). They come with the tips, which every lesson waits for.
+ */
+export function sourcesOf(id: string): Source[] {
+  return register?.sourcesHere(id) ?? [];
 }

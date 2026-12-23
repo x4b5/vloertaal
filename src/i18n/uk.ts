@@ -562,6 +562,9 @@ const lang: HelpLanguageSource = {
     tipsAbout: 'Про ці поради', // nieuw, nalezen // nagelezen AI 28 nov
     voiceTip: 'Немає звуку або голос не той? Відкрий налаштування телефона, знайди «синтез мовлення» і завантаж свою мову.', // nieuw, nalezen
     tipsNotChecked: 'Експерт ще не перевірив це пояснення.', // nieuw, nalezen // nagelezen AI 28 nov
+    source: 'Джерело', // nieuw, nalezen
+    sourceUpdated: 'Сторінку оновлено: {date}', // nieuw, nalezen
+    sourceChecked: 'Ми перевірили: {date}', // nieuw, nalezen
     lawStale: 'Дата цього пояснення: {month}. Найновіші правила перевір у Juridisch Loket або на Work in NL.', // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: 'Дата цього пояснення: {month}. Найновіші правила перевір у justitiehuis або на werk.belgie.be.', // nieuw, nalezen // nagelezen AI 28 nov
     aboutMore: 'Більше про Vloertaal', // nieuw, nalezen // nagelezen AI 28 nov
