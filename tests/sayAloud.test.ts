@@ -690,6 +690,10 @@ describe('Bram on the word card (Xavier, 23 December 2026)', () => {
     // The word card is his speech balloon: its point goes on the learner's turn (Xavier).
     expect(css).toContain(".intro-say::before { content: ''");
     expect(css).toContain('.intro-say.is-mine::before { scale: 0; }');
+    // The line itself is full yellow then (Xavier: "wat meer kleur"), with the ink that belongs on it.
+    expect(css).toMatch(/\.intro-say\.is-mine > \.say-aloud \{[^}]*background: var\(--yellow\)/);
+    expect(css).toContain('8%, 80% { background: var(--yellow); }');
+    expect(css).toContain('.intro-say.is-mine .say-aloud-text { color: var(--on-yellow); }');
     expect(css).toMatch(/\.intro-say:not\(\.is-mine\) > \.say-aloud \{ scale: 0\.92/);
   });
 });
