@@ -44,6 +44,24 @@ A sign and the thing it stands for get different pictures: "de EHBO" is the gree
 running to the door; "pas op" is the warning triangle, "gevaarlijk" the skull on a plate with hazard
 stripes.
 
+## Trial: "Inkt en kleur" (23 December 2026)
+
+The owner asked for drawings that look more hand-made and chose direction C of the study. It is a
+trial on the first topic (u.firstday), OFF on the site (`INK_LIVE` in `src/lib/inkStyle.ts`); one
+phone tries it with `vloertaal.nl/?inkt=1`. With it on:
+
+- **An ink line round the outside only**, uneven like a pen line. Not round every part: that shows how
+  a figure is put together, and a dog becomes a jointed puppet. Light on the dark card
+  (`--pic-ink`), so black things stand out there.
+- **Made beforehand** (`scripts/ink/make-ink.cjs` writes `src/pictures/inkLines.ts`; run it again after
+  a change to one of those drawings). A live SVG filter took two to three times as long to draw.
+- **No line round thin loose parts** (arrows, motion lines): they clog at 48 px.
+- **A little warmer and calmer** (`src/pictures/ink.ts`), and no `<Shine>`. Skin keeps its colour.
+- **Safety signs stay as they are**: a learner has to know the sign on the wall.
+- A moving picture gets its line when the movement has ended.
+
+Not in the trial: the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.

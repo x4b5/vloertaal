@@ -6,11 +6,11 @@
 
 Vijf lijsten, in gewone taal:
 
-1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 6 schakelaars
+1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 7 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
 3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
 4. [Alle schermen](#4-alle-schermen): 37 schermen
-5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 51 plekken
+5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 52 plekken
 
 ## 1. Wat staat aan en uit
 
@@ -19,6 +19,7 @@ Vijf lijsten, in gewone taal:
 | Alles open voor iedereen | **aan** | Geen codepagina. Elke telefoon heeft de volledige versie. | kan niet | `src/lib/access.ts (OPEN_TO_ALL)` |
 | Spoor Werkregels | **aan** | Wie "Nederlands" kiest, krijgt de Werkregels. | kan niet | `src/lib/track.ts (RULES_TRACK)` |
 | Eén app | **uit** | Taal en Werkregels zijn twee aparte sporen. | vloertaal.nl/?nieuw=1 (uit met ?nieuw=0) | `src/lib/oneApp.ts (ONE_APP_LIVE)` |
+| Tekenstijl "Inkt en kleur" | **uit** | Alle tekeningen zijn in de gewone stijl. | vloertaal.nl/?inkt=1 (uit met ?inkt=0) | `src/lib/inkStyle.ts (INK_LIVE)` |
 | België: spoor Taal | **aan** | Wie België kiest, krijgt Vlaamse woorden en tips. | kan niet | `src/content/taalBe/live.ts (BE_TAAL_LIVE)` |
 | België: spoor Werkregels | **aan** | Wie België kiest, krijgt de Belgische regels. | kan niet | `src/content/regels/be/live.ts (BE_RULES_LIVE)` |
 | Regio Zuid-Limburg | **uit** | De regio is niet te kiezen. Wacht op controle (docs/regio-controle.md). | kan niet | `src/content/regio/index.ts (REGIONS_LIVE)` |
@@ -31,6 +32,7 @@ Omzetten: verander `true` of `false` in het bestand uit de laatste kolom, en zet
 | --- | --- |
 | `?test` | Zet de knop Melden aan op deze telefoon. Uit met ?test=0. |
 | `?nieuw=1` | Zet "Eén app" aan op deze telefoon. Uit met ?nieuw=0. |
+| `?inkt=1` | Zet de tekenstijl "Inkt en kleur" aan op deze telefoon. Uit met ?inkt=0. |
 | `?taal=nl` | Opent de start meteen op "Hoe goed spreek je Nederlands?" (Werkregels). |
 | `?unit=pay` | Opent het lespad bij één onderwerp (een link van de begeleider). |
 | `#begeleiders` | Opent de pagina voor begeleiders. |
@@ -214,7 +216,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 
 Alles blijft op de telefoon. Er gaat niets naar een server.
 
-**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 50 plekken gaan niet mee naar een nieuwe telefoon.
+**In de reservekopie zit alleen de voortgang** (`vloertaal:v1`). De andere 51 plekken gaan niet mee naar een nieuwe telefoon.
 
 ### De voortgang (1)
 
@@ -284,12 +286,13 @@ Alles blijft op de telefoon. Er gaat niets naar een server.
 | Welke oefendagen (1, 2, 7, 14, 28) al zijn geteld. | blijft staan | `vloertaal:count-dagen` | `src/lib/count.ts` |
 | Of "voor het eerst geopend" en "start af" al zijn geteld. | blijft staan | `vloertaal:count-eerste` | `src/lib/count.ts` |
 
-### Voor testers en begeleiders (8)
+### Voor testers en begeleiders (9)
 
 | Wat de telefoon onthoudt | Hoe lang | Sleutel | Waar |
 | --- | --- | --- | --- |
 | De knop Melden aan (met ?test). | blijft staan | `vloertaal:tester` | `src/lib/report.ts` |
 | "Eén app" aan op deze telefoon (met ?nieuw=1). | blijft staan | `vloertaal:nieuw` | `src/lib/oneApp.ts` |
+| De tekenstijl "Inkt en kleur" aan op deze telefoon (met ?inkt=1). | blijft staan | `vloertaal:inkt` | `src/lib/inkStyle.ts` |
 | De beheerpagina is geopend met het wachtwoord. | blijft staan | `vloertaal:admin` | `src/lib/adminLock.ts` |
 | België aan tijdens het ontwikkelen (met ?be=1). | tot het tabblad sluit | `vloertaal:be` | `src/content/regels/be/live.ts` |
 | Werkregels aan tijdens het ontwikkelen (met ?rules=1). | tot het tabblad sluit | `vloertaal:rules` | `src/lib/track.ts` |
