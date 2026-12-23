@@ -9,7 +9,7 @@ export default {
   'w.proeftijd': '~Yj8xrvtsury,ttgtpxrutstrz8rvttttvs4q<s[pxotltNqPtcro7p]pumwmtlsasOrUtnppppnpVrOoLqItntpvp0rtl0mustt~XutsQtnxo7prkso ~ZH~Y(wqxtvuvvuzr7pvotn0rz7wwtvvu0r0pshr~WlqUtpqpoirpqontSqZsovpwqspuq3russtxsutsus%1osoomokqjsgpjtlvn',
   'w.solliciteren': '~YM~YD_uztvvsvq!tmuo2myr1sxuuuv0s8sxpyounynwr17s0s1vuv2sussuq4t,ot~WJqHtEpCtDqppqlsftlun0m+msqrgnmornpqmooojrftkxgwm3l2s3yz3t4qzmvn5l1sxss9vwqwsrfuflpnopmrmwGtMum ~Y#~Ylo!q,1susmlqlpftbpp ~Yg~ZJp1wrrqsnun',
   'w.taalles': '~Yg4~Xvs[q4svstwr(s.q=qvntgsGqKsGqw4s1r(m8tv32svzuvvvztYnlqjr~Wptkuoyp/s~Xurxvtys~XxpxouktIsM&osprs3qtpsFp~WmtTqpqqptdskukylznsmyiumoaqRtfvkxk0mxp3tr~WbtMtpup',
-  'w.tekenen': '#~X^=t)p)s~YLrzttutyr~X+0xtoztstrxq=qroqotgmqzrvpvovktIqNs~VyrkpnnpksYqOsSqHrkukwn',
+  'w.tekenen': '#~X^=t)p)s~YLrxsvvtyr~X+0xspuq5wtsst3w~X$&)0yurtb[qrenBYLfXhnpotgmq0pxovkuIqNs~VyrkpnnpksYqOsSqHrkukwn',
   'w.tijdelijk': '~Y75trxuvyv-s*t%3t5xvu11v0u2s6q5l2f5hyhuhtkqcmnrUsUuTtUrmpmlpbrPoNpQoNqBtmtoxp#p;q-n',
   'w.uitbetalen': '~X{!0szvvwv2q2n0lxjumriplonnmjqksixh0l ~Y3~X20t0wvwu2q2n0lxjunrnrlplonmnjqisjwjzl ~YQ~YFzrwtyuvww2q2n0mvmuttsxvnvruttvr0upuruttvn&q+l7rtvtuur0qtpsirTqnqqjsnwprphhdTsmtpvqvsxyoGtoupwsturktomqlqlnnnnjqhskvjxm',
   'w.uitzendbureau': '~Yg4+rxuuutxs~X0oyountAru0r3m9wwwvsuxututxt8.q6srnYsmppoqnqKrmtouovq*s*qvsuutwq>rvoumtXqrv$q/sustus3qvouosmsq#pvntlrmopnsVjr~V%sQpZsp&ntksnqpnqVjoonqetnvp(statlumxpsowksopiritbTtlnolpdrWqWsnuovp1p)qvrwtuutxu!s,tsqLsWtmunvp ~Y>8?tytuvsvr:o%nyjuFplonmqlsfvCtnup',

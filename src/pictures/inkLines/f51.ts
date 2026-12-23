@@ -10,7 +10,7 @@ export default {
   'w.inlogcode': '~ZY8zswt01txs[q?m0r.s<q9pxmvls~WjrIq~WqsOqZqnoplqRsOq~WFsGtlyo7q~Xvt=p;tvowp',
   'w.installeren': '~Ye6~X0svsyvzzuxsyq?t-r~Xxp(s#qxpwmvhv~Wls~Whrnqmpmmmjojq~WIsNqQsFulun0n)r',
   'w.klantgegevens': '~Zfqurvstwrxm8txttw~Xuoxnslrs%q,s:q,qxptku~WIq~WqsQqYrmqoppkqPsOq~WCulyo9r*q~Xts^qtauptjvkphsmwotrvttvs0vtvpxquesp',
-  'w.klikken': '~X]_!r6u5xzx01w6t3r&0y*8~Xu;rvr/Y&prnpXYWYSWl0gzcyctdrgoaiiinjmgpdr~Wisjxd0g2l',
+  'w.klikken': '~X]_!r6u5xzx01w6t3r&0y)8~Xv;1zssquO?orZbRTSWl0gzcyctdrgoaijjjboiqir~Wisjxd0g2l',
   'w.onlinezetten': '~Y?%1s1txu0y00w5u4o2m5i1mwivauYoflfdkYq!t-q(ytyrxpxnelqlsotp=futuvy-rvquotordklylvgvYrp:ozmvntnt~WprWqhnihniqQtPp~WHtmvlwoxo]p%sxs0wyzw0skxazixmzn',
   'w.scherm': '~Yi&[t~Xwq1uuvuzs<q-r*q*pxowhuOqEsu57sxuuxpykuApEtnqnnqkvlwq7rvb~WRshonnpmqmscqRsPqNtVtnunyo$q~Xwt',
   'w.uitloggen': '~Yi&[t;q0tvvu0s5r~X$q)nzlvlt~WLq~WlsTqionnoirBqLtItnxmyo~Xzt ~X#~Y<~YXs(q!sttrvrtpsg)Cr~WcqMtOpRspqhRpqqpsltq%s',

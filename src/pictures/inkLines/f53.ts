@@ -14,7 +14,7 @@ export default {
   'w.potlood': '~ZM~X3usuu04rxow~WR~XxU5c2ntqtJ1hvpqqp,F~X1G:T(a',
   'w.rei': '~Yi&[t~Xuqusuws?q/0rutr)qthzq#s-q*owotYqrypuFrprqoslOqlsoqQsqzpsYsYpqprkjrmpqnqVsMrVfpqXsi3jqVsDtmvq~X#s',
   'w.roerstok': '~Ysx%xwptsrun+o)n88wyvuvsxpvmwmu/yvuusuvpwnwn$l&n$oykvBq~Wisjopopmd~WRmhrntp2lzonoqntoxopnrpvl1nzo8o6rvSwIslsp ~YY~YAcurzxt3ste ~Y9~YDpz2pvp',
-  'w.schuren': '~Xy8wssttur3~Xrs@qrgtmwpus0084swquZ7hynqopqnrgXrBsXqq2qvntmqUXppqoum!Y ~Z!~X[tsstq6t#qtHuoqood1s2<tstr7f1Z2c2gs~WfrRsTqCrppqa(Z/cxqtd%Y&runwqsovp$n6p(stnvo',
+  'w.schuren': '~Xy8wssttur3~Xrs@qrgtmwpus0084swquZ7hynqopqnrgXrBsXqq2qvntmqUXppqoum!Y ~aC~X=vru5u/q1YtIsgtmqoojymur2<tstr6qtjyW4c2gs~WfrSsXq~Worppqbso!e%Zxqtd%Y&runwqsovp$n6p(stnvo',
   'w.schuurpapier': '~X,-!s!u5wvuvwsws7r~YL=l9nwryuttuxtstuquy+qusvpukuLuRsMs~WhwpqqplUsneojonpnmqlr~WXqOtRtmuo1m4m',
   'w.spackmes': '~Yj;<s~Xxrvstus2o6l$p3pwptju~Wmro2uutup&r%p#n0oviukrlqlpnnokpJqFtnupnfHrfqkonllXmNrhtowp[q:s',
   'w.sponsspaan': '~Yb~X-6s1uzu10wzw0u1u+=rsus=r3c9qqmsQs~WopLtMpQspqonqZtP3a$qsfugujygzi1m3n ~YW~YIktmuizl3o6/s#p-soglbkjfm',

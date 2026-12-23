@@ -277,7 +277,7 @@ export default {
       <Move kind="show" once>
         <path d="M78 16V28M90 12V26M102 16V28" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
       </Move>
-      <Move kind="drop" dy={-44}>
+      <Move kind="drop" dy={-20}>
         <Move kind="tip" turn={50} at={[62, 62]}>
           {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
           <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" gaze={[0, -1]}

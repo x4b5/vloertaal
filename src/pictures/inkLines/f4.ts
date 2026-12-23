@@ -13,7 +13,7 @@ export default {
   'w.luisteren': '?~X^urut03x3t0p5n2l1kxnspqomsnxktmvdqhpkollkpotm ~Yr~X_0r2uzwvyv2q6tzo0nuo1mys53w+xxuvwvztxs4s7otGqItWqIrippo2~WqsjtovppUyMvosnvotouqvsxzo)spvpqhrcpktiulxl 7~YUwtuutwsyrvoxnuosmqonrovlnkqnvm ~Ya~Y*o1pxj0xq3nsqsk',
   'w.oefenen': '~ZJ?3ryuy0uyq~YDs?pxnvktfr9.v1qvpsAqZsckswqtosMp~WntKqqnsbtlwiwnxo3p6mtgrllknhnnojtjqlmnqntnuptjwgwnymzo2p3vwvxyw1sx2vuuswpuktdqs+p3o0k1s0&00owr+0tjwpeqkpjipkr~WlsPr~Wgtnuovp',
   'w.ondertiteling': '~X#~Xw~Xys~X^qwsyu01w1q;q~Xxs9rwnyiwksPr~VhriniiolqlsYq~WHsnukwnxp',
-  'w.opschrijven': '~Yf6trvttz1rtkvptrvtsz0syuvyr+y0rukyr/=%vpts5wtu5wsur+r9ptQgntnpgmpngogws~X2oyoumt~V=sQqkponpoqPsLq~WFsItluouqyqtjvptqvuty1stjvptrvusy3rtkuptrvtsy2rtj',
+  'w.opschrijven': '~Yf6trvttz1rtkvptrvtsz2svtuttxr+y0rukyr/!650wp6xtu~YW^supvd:ps~V$~Wpntloinpngngxs~X2oyount~V*sTpnqonplqTsKq~WGsHtluouqyqtjvptqvuty1stjvptrvusy3rtkuptrvtsy2rtj',
   'w.plaatje': '~Yg8xtuttz~X2?6rxux2txq~X+s<q$pyouku~WJq~WesRplnolonpmritJqTrQqRtlunwp6r&Z-aspsntn ~Ya?P+b0~X6s#q/sekKVms',
   'w.scheur': '~Yi&[t~Xzqvtsus]q~X>s<q.quou~V=q~WgsUpbsopqoqJsLq~WEsGsoup%q~Xwt',
   'w.spreken': '~YF~X.3uxvy0uzty1uvwrwothsjrs9l+k3t07x3t1wvwuzu/r5otTsNp~WQspqqpuLtlvlvnxp4o6msamlngooomqktmqlmnqosospvpufvkvnzlyp ~Y[~YLvrut12vxz+t2r2q4h!l2kxptnrnqpnrntn0hwivfrdqgnflfjjqotl ~Y%~Yburusz0y5u3r1m6k4mwntmqppporotnzgvfsiofmkmmporotn ~Yz~Yrwrwvvzuzs0p0nynvosornponslvmukpjliroso',

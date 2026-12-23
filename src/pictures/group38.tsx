@@ -61,8 +61,8 @@ export default {
   'w.welkomterug': () => (
     <g>
       {/* He waves, his arm raised from the shoulder (6 December 2026, as "hallo") */}
-      <Bust who="henk" x={54} y={120} scale={0.7} expr="joy" squint reach={[{ side: 'r', x: 104, y: 62, rotate: 6, scale: 0.72, fore: 26, move: { kind: 'wave', turn: -14 } }]} />
-      <Motion x={108} y={26} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      <Bust who="henk" x={50} y={120} scale={0.7} expr="joy" squint reach={[{ side: 'r', x: 100, y: 62, rotate: 6, scale: 0.72, fore: 26, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={103} y={26} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
       <CurveArrow from={[14, 14]} to={[12, 50]} bend={30} color={PAL.green} width={6} head={11} />
       <Sparkle x={76} y={16} r={6} />
     </g>

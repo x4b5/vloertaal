@@ -1932,6 +1932,11 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
   62% { opacity: 1; }
   100% { transform: none; opacity: 1; }
 }
+/* The card is the frame, not the picture's own square (the owner, 23 December 2026: a waving hand
+   was cut off at the picture's edge): what moves may go outside the square, up to the card's edge;
+   at the bottom only as far as the text (the card's 12 px gap). */
+.intro-card { overflow: hidden; }
+.intro-card .word-pic:has([class*="mv-"]) { overflow: visible; clip-path: inset(-50vw -50vw -12px); pointer-events: none; }
 /* Until the word is said (IntroCard's pic-wait: the meaning comes first, the Dutch word a moment
    later), a moving picture waits at its start, so it moves once, with the word; it does not start
    on its own and then again with the word (the owner, 20 December 2026: "in het begin verspreidt
@@ -6320,7 +6325,9 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Tijd per woord" on a new word's card (IntroCard): a turtle in the card's corner opens the slider
    under the card. Quiet until tapped (ink-2), blue while open. */
 .intro-card { position: relative; }
+/* z-index: above an arm that a moving picture lifts out of its square. */
 .icon-btn.intro-time-btn {
+  z-index: 1; background: var(--card);
   position: absolute; top: 8px; inset-inline-end: 8px; width: auto; height: auto; min-height: 44px; max-width: calc(100% - 16px);
   display: flex; align-items: center; gap: 8px; padding: 4px 10px; border: 2px solid var(--line); border-radius: 12px;
   color: var(--ink-2); font-size: 1rem; text-align: start;
@@ -6339,7 +6346,7 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .intro-say > .say-aloud > .icon { display: none; }
 .build-earlier { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0 0 4px; font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
 .build-earlier-nl { font-size: 0.82rem; font-weight: 400; }
-.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
+.icon-btn.intro-time-btn.is-open { color: var(--blue); background: var(--concrete-2); }
 /* scroll-margin: opened, it comes above the footer (Exercises.tsx). */
 .intro-time { margin-top: 6px; scroll-margin-bottom: 104px; }
 /* A short phone (iPhone SE in the browser): a smaller picture, so "Zeg het hardop" and its bar stay above Continue. */

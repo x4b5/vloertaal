@@ -4,7 +4,7 @@ export default {
   'w.baardnetje': '~Yc~X35r4wzxuyt2qzpvt%m#n20kygtrsturscvXspuqurturtl/r9p3l#yrxtvtuvuyvwv0u4s4rzqtarUqItLp~WltkqppvJviumwivnzo+tkWqLlarmsovqussutfuexhvm2m ~X]~Ypr0urrpurqn',
   'w.bacterie': '~YV#4r4uzv/40zwyx2w2x!s7j)j5]]uxsyoyovkukqmoPOefdzWxSriqioYhhkjijfjZnasTwazd5b6fzn3n',
   'w.bevroren': '~ZQxwstvr65jtruusuqud04ztwpvnsdjr22sttqtP+s~X*q[pxnultl6psoqmbSro1prqrnhJsVqprm5pspqmdgqmoqnqftQqSrRqTsp-W~X+s.q;sqfdympqpsn4ifiqnsovq5yrctn',
-  'w.desinfecteren': '~Xx.~X!s2wwvwyswquovnslpllmolqYsq)1szuxxu0t*q*r.q0n1jyjtUrXpimljphtQqOsIujxlzo1rqPgqnopmrptl ~Yr~YTustwwxuxt3qvoxnumslqmoonpltkyg ~Z!~Y2trstr=ptPtmoooSvHuopqpkqpnnppntnuptmuq)poormtouq+qwsyt1xsowoyr',
+  'w.desinfecteren': '~Xx.~X!s2wwvwyswquovnslpllmolqYsq)1szuxxu0t*q*r.q0n1jyjtUrXpimljphtQqOsIujxlzo1rqPgqnopmrptl ~Yr~YTustwwxuxt3qvoxnumslqmoonpltkyg ~aH~Yxussst8s$otbr~WptmoooSvHuopqpornpponppntnupsnvp)poormtouq+qwsyt1xsowo1r',
   'w.glasbreuk': '~Yd84rtsstm]qtirppqYnWsp ~Yh~X+xsuutwpwounslpppomtmuo ~YW~X[ts5%3atqts+)stq+t*q.pwnvkuKqKtlqlnomqmqYiudlqp8Zussut1r~Wq5Ouqus2/3M ~ZM~Y+us08qtosdsjspp4Z {~ZDut2(ptYsgspqrp2a ~Zj~ZGvsstu$quFrlrprqpwS',
   'w.gluten': '~X67trtss4vuuxtvrywqvtutsxrznztutwrxo1ttsxrxm1uuswrzpyxqzevmzl3n8o/r%x4y01v2u4r+p!~WgsSrrxptAskqqpsMklokrmqrp*s#pvospqnpq~Whjomnnkokrltmtoojrjtmtpmgrltltpnhrlwkwqwsrgukvnrgrp',
   'w.graden': '~YS7yr0vxxv0,sttvjxlxnzpysyu00uyswp3owmwhvgrhmlnomplrmNs6rutsvqtotutttpwpstsswov4rutsvpupsOr6rtstupwpscqrs6rutsvpupscqrs6rutstqvpt2rvtstqvpsesuvpvptmrytstqvpses5stuqvpscs,rutsvpupsOrrvx2szo3mzmwjwfuiqjnnplknkqfshwgsFpQsQrHvhxlzm ~ZL<osnvqurvsuvvtswrvptotkpnoopq',

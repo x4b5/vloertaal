@@ -29,8 +29,8 @@ export default {
   // as a real wave (the owner, 30 November 2026: it used to snap back to the side between rounds).
   'w.hallo': () => (
     <g>
-      <Bust who="bram" x={48} y={112} scale={0.72} expr="joy" reach={[{ side: 'r', x: 101, y: 60, rotate: 6, scale: 0.74, fore: 27, move: { kind: 'wave', turn: -14 } }]} />
-      <Motion x={106} y={22} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
+      <Bust who="bram" x={44} y={112} scale={0.72} expr="joy" reach={[{ side: 'r', x: 97, y: 60, rotate: 6, scale: 0.74, fore: 27, move: { kind: 'wave', turn: -14 } }]} />
+      <Motion x={101} y={22} dir={-40} spread={70} len={8} gap={8} color={PAL.sky} width={3.8} />
     </g>
   ),
 
@@ -42,8 +42,8 @@ export default {
         <Sun cx={30} cy={36} r={15} />
       </Move>
       {/* She waves, her arm raised from the shoulder (6 December 2026, as "hallo") */}
-      <Bust who="amina" x={50} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 100, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
-      <Motion x={106} y={22} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
+      <Bust who="amina" x={48} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 98, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
+      <Motion x={103} y={22} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.6} />
     </g>
   ),
 
@@ -113,8 +113,8 @@ export default {
         <CurveArrow from={[47, 58]} to={[74, 58]} bend={18} color={PAL.orange} width={7} head={12} />
       </g>
       {/* He waves goodbye, his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={74} y={124} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 108, y: 74, rotate: 6, scale: 0.62, fore: 24, move: { kind: 'wave', turn: 14 } }]} />
-      <Motion x={112} y={44} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.4} />
+      <Bust who="bram" x={68} y={124} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 102, y: 74, rotate: 6, scale: 0.62, fore: 24, move: { kind: 'wave', turn: 14 } }]} />
+      <Motion x={104} y={44} dir={-40} spread={70} len={7} gap={7} color={PAL.sky} width={3.4} />
     </g>
   ),
 

@@ -92,9 +92,9 @@ export default {
   // intro card the hand waves.
   'w.zwaaien': () => (
     <g>
-      <Bust who="amina" x={48} y={122} scale={0.7} expr="pleased" reach={[{ side: 'r', x: 99, y: 62, rotate: 6, scale: 0.72, fore: 27, move: { kind: 'wave', turn: -16 } }]} />
-      <Motion x={92} y={22} dir={-150} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
-      <Motion x={114} y={30} dir={-30} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
+      <Bust who="amina" x={44} y={122} scale={0.7} expr="pleased" reach={[{ side: 'r', x: 95, y: 62, rotate: 6, scale: 0.72, fore: 27, move: { kind: 'wave', turn: -16 } }]} />
+      <Motion x={88} y={22} dir={-150} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
+      <Motion x={102} y={30} dir={-30} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
     </g>
   ),
 
