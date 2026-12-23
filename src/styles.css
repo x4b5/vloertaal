@@ -4530,11 +4530,11 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   text-transform: none; white-space: normal; text-align: center; overflow-wrap: anywhere;
 }
 .tier-stamp-sub:is([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 0.8rem; }
-/* The first lesson's result, once: a row to the emergency phrases (as on the Hulp tab). */
-.result-phrases { width: 100%; max-width: 420px; min-height: 72px; margin: 18px 0 0; padding: 10px 12px; gap: 12px; }
-.result-phrases .hub-icon { width: 48px; height: 48px; color: var(--wrong-ink); }
-.result-phrases .hub-nl { font-size: 1rem; color: var(--muted); font-weight: 600; }
-.result-phrases .hub-text .bi { align-items: flex-start; text-align: start; color: var(--ink); font-weight: 600; font-size: 1.1rem; }
+/* A row on a lesson's result ("Oefen samen"), as on the Hulp tab. */
+.result-row { width: 100%; max-width: 420px; min-height: 72px; margin: 18px 0 0; padding: 10px 12px; gap: 12px; }
+.result-row .hub-icon { width: 48px; height: 48px; color: var(--wrong-ink); }
+.result-row .hub-nl { font-size: 1rem; color: var(--muted); font-weight: 600; }
+.result-row .hub-text .bi { align-items: flex-start; text-align: start; color: var(--ink); font-weight: 600; font-size: 1.1rem; }
 /* The reminder's "Kies zelf": a row like the two times, with the phone's own time field at its end. */
 .keep3-own { cursor: pointer; }
 .keep3-own-input {

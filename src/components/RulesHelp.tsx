@@ -36,7 +36,7 @@ import { WordPicture } from '../pictures';
  * your own vertrouwenspersoon) has one speaker instead, which is not counted, and is hidden when
  * nothing can say it. Outside the list: the one link to the shelf.
  */
-export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
+export function RulesHelp({ lang, country, onShelf, onCoach, after }: {
   lang?: HelpLanguage;
   /** Works in Belgium ('be'): a note that the rules are the Netherlands', and the Belgian rows. */
   country?: 'nl' | 'be';
@@ -46,15 +46,12 @@ export function RulesHelp({ lang, country, onShelf, onCoach, onBack, after }: {
   onCoach?: () => void;
   /** One more link below it (the region's Sociale kaart, src/components/SocialMap.tsx). */
   after?: React.ReactNode;
-  /** Opened from the first lesson's result (not the tab): a back arrow. */
-  onBack?: () => void;
 }) {
   // The Belgian course plays (src/content/rulesCourse.ts): its own lines, no "the rules are Dutch" note.
   const beCourse = country === 'be' && rulesCountry() === 'be';
   return (
     <div className="screen rules-help" lang="nl">
       <div className="screen-head">
-        {onBack && <ChromeBack lang={lang} onBack={onBack} />}
         <h1>Hulp</h1>
       </div>
       {/* "Wie bel je?" first: who opens Hulp in trouble looks for a number (112 is the first row),

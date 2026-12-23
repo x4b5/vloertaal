@@ -58,7 +58,6 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
 
   mywords: { groep: 'leren', naam: 'Mijn woorden', wat: 'De woorden van je lessen per onderwerp: plaatje, betekenis, het woord met luidspreker, en een rondje voor nieuw, bijna of zeker (het vakje in Herhaal vandaag). Alleen lezen.', via: 'Een tik op "N woorden" bovenaan de startpagina (taalcursus).' },
   words: { groep: 'hulp', naam: 'Hulp', wat: 'Het begin van het tabblad Hulp. In Werkregels: "Wie bel je?".', via: 'Het tabblad Hulp.' },
-  phrasebook: { groep: 'hulp', naam: 'Noodzinnen', wat: 'Zinnen voor als het misgaat.', via: 'Hulp, of de uitslag van de eerste les.' },
   tips: { groep: 'hulp', naam: 'Werkvloer-tips', wat: 'Hoe het hier gaat op het werk, en je rechten.', via: 'Hulp.' },
   klanken: { groep: 'hulp', naam: 'Hoe zeg je het?', wat: 'Alle klankkaarten.', via: 'Hulp.' },
   klank: { groep: 'hulp', naam: 'Eén klank', wat: 'Eén klankkaart, met de mond.', via: 'Hoe zeg je het?' },

@@ -26,7 +26,7 @@ import { GeluktDonePage, GeluktLine, GeluktPage } from './components/GeluktCard'
 import { ColleagueCard } from './components/ColleagueCard';
 import { applyTheme } from './lib/theme';
 import { LessonPlayer, type LessonResult } from './components/LessonPlayer';
-import { About, BottomNav, Onboarding, Phrasebook, Result, Tips, TopBar, WordsHub, type Tab } from './components/Screens';
+import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub, type Tab } from './components/Screens';
 import { News } from './components/News';
 import { NoticeCard } from './components/NoticeCard';
 import { HomeOfferLine, HomeOfferPage } from './components/HomeOffer';
@@ -37,7 +37,7 @@ import { noticeFor, seeNotice } from './lib/notice';
 import { NoVoiceNote, RulesHelp, RulesNoticeScreen, RulesPathNote, RulesShelf } from './components/RulesHelp';
 import { GenderScreen } from './components/Gender';
 import { shouldAskGender } from './lib/askGender';
-import { onboardingStep, previousStep, shouldAskCountry, stepIndex, trialLessonAllowed, type OnbStep } from './lib/onboarding';
+import { onboardingStep, previousStep, shouldAskCountry, stepIndex, type OnbStep } from './lib/onboarding';
 import { CountryScreen, HomeCountryScreen } from './components/Country';
 import { OnePhoneScreen } from './components/OnePhone';
 import { ReadEasyScreen } from './components/ReadEasy';
@@ -106,9 +106,8 @@ export type View =
   /** fresh: "Start again" (the saved place is kept until the first answer, see LessonPlayer). */
   | { name: 'lesson'; lessonId: string; review: boolean; ids?: string[]; fresh?: boolean; admin?: boolean }
   /** after: the screens that follow this result, in order (src/lib/afterLesson.ts). A screen opened
-   *  on the way (samen, phrasebook, certificate, pocket, colleague) carries what is left in `after`. */
-  /** phrases: the first lesson's result, once: a row to the emergency phrases. */
-  | { name: 'result'; play?: PlayOutcome; right: number; total: number; newWords: number; words: number; remember?: string; after: AfterStep[]; repeated?: number; stronger?: number; kept?: { right: number; of: number }; waiting?: number; next?: string; nextMinutes?: number; skipped?: number; kind?: 'lesson' | 'daily' | 'review'; phrases?: boolean; askFaster?: boolean; feel?: FeelAt; easier?: boolean; samen?: string; workTry?: WorkTryLine }
+   *  on the way (samen, certificate, pocket, colleague) carries what is left in `after`. */
+  | { name: 'result'; play?: PlayOutcome; right: number; total: number; newWords: number; words: number; remember?: string; after: AfterStep[]; repeated?: number; stronger?: number; kept?: { right: number; of: number }; waiting?: number; next?: string; nextMinutes?: number; skipped?: number; kind?: 'lesson' | 'daily' | 'review'; askFaster?: boolean; feel?: FeelAt; easier?: boolean; samen?: string; workTry?: WorkTryLine }
   /** "Oefen samen" (src/components/Samen.tsx): a lesson's chats, two people on one phone, from its
    *  result; after: the certificate or the streak milestone still follows. */
   | { name: 'samen'; lessonId: string; after?: AfterStep[] }
@@ -129,9 +128,6 @@ export type View =
   | { name: 'words' }
   /** "Mijn woorden" (src/components/MyWords.tsx): from the word count at the top of the home. */
   | { name: 'mywords' }
-  /** The emergency phrases. after: opened from the first lesson's result, so the
-   *  certificate or the streak milestone still follows. */
-  | { name: 'phrasebook'; after?: AfterStep[] }
   | { name: 'tips' }
   /** after: opened from the first "Certificaat behaald" (also when nothing is left: an empty
    *  list), so the day-streak milestone still follows; without it: opened from the Hulp tab. */
@@ -197,7 +193,7 @@ const current = (): Entry | null => {
 /** A screen a reload would not bring back: a lesson, its result and what follows it (the reminder
  *  offer too: its calendar file sends the learner away and back), the admin page. */
 const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'keep' || v.name === 'admin'
-  || (v.name === 'phrasebook' && Boolean(v.after?.length)) || v.name === 'samen';
+  || v.name === 'samen';
 /** After a reload: back on the screen you were on, but a lesson or its result starts over at home. */
 const restored = (): View => {
   const v = current()?.view;
@@ -900,8 +896,8 @@ export default function App() {
     if (route) tab('route'); else back();
   };
   /** On from a screen after a lesson: the next of the list (src/lib/afterLesson.ts), which takes
-   *  the rest along, or the end. Also the way back of a certificate, pocket card or emergency
-   *  phrases opened from elsewhere: nothing waits then, so it is the end (afterLesson: back). */
+   *  the rest along, or the end. Also the way back of a certificate or pocket card
+   *  opened from elsewhere: nothing waits then, so it is the end (afterLesson: back). */
   const onward = (after?: AfterStep[]) => {
     const step = nextAfter(after);
     if (!step) return afterLesson();
@@ -1153,10 +1149,6 @@ export default function App() {
         if (!daily && !progress.completed[view.lessonId] && trackOfId(view.lessonId) === track) next.currentUnit = blockAfterLesson(progress.currentUnit, view.lessonId, next.completed);
         // "Wat ken je al?" left on its line under the lesson until its last day on offer: passed over (as "Later").
         if (!daily) { const passed = toetsAfterLesson(progress, next, now); if (passed !== next) next.toets = passed.toets; }
-        // The very first lesson: its result shows, once, where the emergency phrases are.
-        // (A phone that did the old trial lesson before a code shows it after its next lesson.)
-        const phrases = !daily && !progress.phrasesShown && Object.keys(progress.completed).every((id) => trialLessonAllowed(id, track));
-        if (phrases) next.phrasesShown = true;
         // The pace (src/lib/pace.ts): a lesson of the language track, not today's review.
         const paced = !daily && me.learnsDutch && !found.lesson.steps?.length ? paceAfterLesson(progress.pace, right, total, today) : undefined;
         if (paced) {
@@ -1164,13 +1156,11 @@ export default function App() {
           // Many mistakes: what went wrong comes back in today's review already.
           if (paced.easier) next.cards = reviewSoon(next.cards ?? {}, results, today);
         }
-        // "Wil je sneller?" is not asked on the result that shows the emergency phrases (one more thing to tap).
         // "Wat vind je van Vloertaal?" (src/lib/feel.ts): after the 3rd and the 15th finished lesson,
-        // a lesson done for the first time; not with the emergency phrases or "Wil je sneller?".
+        // a lesson done for the first time; not with "Wil je sneller?".
         // One question a screen: the first that is due, in the order of src/lib/momentOrder.ts.
         const due: { feel?: FeelAt } = {};
         const question = firstDue(RESULT_QUESTIONS, {
-          phrases: () => phrases,
           faster: () => paced?.ask,
           feel: () => (due.feel = !daily && !progress.completed[view.lessonId] ? feelDue(Object.keys(next.completed).length) : undefined),
         });
@@ -1234,13 +1224,12 @@ export default function App() {
           // played: sound, sector, speaking practice and the pace after this lesson.
           nextMinutes: upNext ? lessonMinutes(upNext, { quiet: Boolean(next.quiet), sector: next.sector, speak: me.learnsDutch && speakingOn(), ...(me.learnsDutch ? lessonPace(next) : {}) }) : undefined,
           skipped: skipped || undefined,
-          phrases: phrases || undefined,
           askFaster: askFaster || undefined,
           feel,
           easier: paced?.easier || undefined,
-          // "Oefen samen": after a lesson of the language track with chats (not after the first
-          // lesson: its row to the emergency phrases is enough for one screen).
-          samen: !daily && rowFits('samen', question) && me.learnsDutch && hasSamen(found.lesson) ? view.lessonId : undefined,
+          // "Oefen samen": after a lesson of the language track with chats (not after the very
+          // first lesson: that result stays calm, Xavier, 23 December 2026).
+          samen: !daily && Object.keys(progress.completed).length > 0 && rowFits('samen', question) && me.learnsDutch && hasSamen(found.lesson) ? view.lessonId : undefined,
           // A rules lesson: its "Onthoud" line under the numbers.
           remember: daily ? undefined : found.lesson.rule?.remember,
           // "Probeer het vandaag op je werk": after a lesson's first time, once a day, in both
@@ -1296,7 +1285,6 @@ export default function App() {
           next={view.next ? nextTitle(view.next, lang, view.nextMinutes) : undefined}
           lang={lang}
           onDone={() => onward(view.after)}
-          onPhrases={view.phrases ? () => replace({ name: 'phrasebook', after: view.after }) : undefined}
           easier={view.easier}
           onFaster={view.askFaster ? (yes) => setProgress((p) => setFaster(p, yes, dayKey(new Date()))) : undefined}
           onFeel={view.feel ? (face) => countFeel(view.feel!, face) : undefined}
@@ -1435,14 +1423,6 @@ export default function App() {
       const dialogues = samenDialogues(findLesson(view.lessonId, 'taal')?.lesson);
       if (!dialogues.length) return null;
       return <Samen dialogues={dialogues} lang={lang} onBack={on} onDone={on} />;
-    }
-    case 'phrasebook': {
-      // From the first lesson's result: back goes on to the certificate or the streak milestone.
-      const on = () => onward(view.after);
-      // The work-rules track: its Hulp page ("Wie bel je?") instead of the emergency phrases.
-      return me.help === 'whoToCall'
-        ? <RulesHelp lang={lang} country={progress.country} onBack={on} onShelf={() => go({ name: 'tips' })} />
-        : <Phrasebook lang={lang} onBack={on} />;
     }
     case 'settings': {
       const up = view.up ?? 0;

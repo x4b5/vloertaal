@@ -66,11 +66,11 @@
 }
 
 /* The row on a lesson's result (src/components/Screens.tsx Result), under the numbers. Loaded with
-   App (which imports Samen); the row has the look of the emergency-phrases row (.result-phrases). */
-.result-samen.result-phrases .hub-icon { background: var(--tag-bg); color: var(--tag-ink); }
-.result-samen.result-phrases .hub-nl { font-size: 1.1rem; color: var(--ink); font-weight: 600; }
-.result-samen.result-phrases .hub-text .bi { font-size: 1rem; font-weight: 600; }
-.result-samen.result-phrases .hub-text .bi.result-samen-hint { font-size: 0.9rem; font-weight: 400; color: var(--ink-2); }
+   App (which imports Samen); the base of the row is .result-row there. */
+.result-samen.result-row .hub-icon { background: var(--tag-bg); color: var(--tag-ink); }
+.result-samen.result-row .hub-nl { font-size: 1.1rem; color: var(--ink); font-weight: 600; }
+.result-samen.result-row .hub-text .bi { font-size: 1rem; font-weight: 600; }
+.result-samen.result-row .hub-text .bi.result-samen-hint { font-size: 0.9rem; font-weight: 400; color: var(--ink-2); }
 
 /* Larger text: the two tools stack instead of breaking a word in the middle ("Posłuc / haj"), and
    the Dutch line to read aloud is never hyphenated ("be- / gin"), as in the chat bubbles. */
