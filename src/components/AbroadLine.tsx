@@ -21,7 +21,7 @@ export function AbroadLine({ tip, lang }: { tip: CultureTip; lang?: HelpLanguage
     <p className="tip-abroad" role="note">
       <GlobeIcon size={22} />
       <span className="tip-abroad-text"><Bi text={text} /></span>
-      <HelpSay text={text.help} lang={lang} cut={cutDutch({ tip })} />
+      <HelpSay text={text.help} en={text.en} lang={lang} cut={cutDutch({ tip })} />
     </p>
   );
 }

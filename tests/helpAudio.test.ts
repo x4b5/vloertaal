@@ -151,6 +151,18 @@ describe('the phone\'s voice for the tips (the owner, 23 December 2026)', () => 
     expect(say({ en: 'Keep your payslips.' })).toBe('');
   });
 
+  it('English only: the why after an answer and "uit een ander land" have the button too', async () => {
+    const { WhyLine } = await import('../src/components/LessonPlayer');
+    const { AbroadLine } = await import('../src/components/AbroadLine');
+    const { cultureTips } = await import('../src/content/culture');
+    const why = () => renderToStaticMarkup(createElement(WhyLine, { why: { en: cultureTips[0].why.en }, rtl: false }));
+    synth.voices = [v('en-GB'), v('nl-NL')];
+    expect(why()).toContain('data-source="voice"');
+    expect(renderToStaticMarkup(createElement(AbroadLine, { tip: cultureTips.find((t) => t.id === 'c.ww')! }))).toContain('data-source="voice"');
+    synth.voices = [];
+    expect(why()).not.toContain('help-say"');
+  });
+
   it('with a help language the English never stands in for it', () => {
     synth.voices = [v('en-US')];
     expect(say({ text: ti().ui.tipsNote, en: 'These tips', lang: ti() })).toBe('');
