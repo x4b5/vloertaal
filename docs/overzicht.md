@@ -8,8 +8,8 @@ Vijf lijsten, in gewone taal:
 
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 7 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
-3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
-4. [Alle schermen](#4-alle-schermen): 38 schermen
+3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 19 momenten
+4. [Alle schermen](#4-alle-schermen): 37 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 54 plekken
 
 ## 1. Wat staat aan en uit
@@ -93,11 +93,10 @@ Hooguit één vraag per scherm: van de vragen gaat de bovenste voor. De rijen er
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Naar de noodzinnen** | Op de uitslag van de eerste les. | Eén keer (in de voortgang). | `phrases, src/App.tsx` |
-| 2 | **Wil je sneller?** | Alleen in Taal, na 3 lessen achter elkaar zonder fout. | Eén keer (in de voortgang). | `paceAfterLesson, src/lib/pace.ts` |
-| 3 | **Wat vind je van Vloertaal?** | Na de 3e en 15e les, met drie gezichtjes. | Losse sleutel vloertaal:gevoel. | `feelDue, src/lib/feel.ts` |
-| 4 | **Oefen samen** | Alleen in Taal, na een les met gesprekjes. Maakt plaats voor "Naar de noodzinnen" en "Wat vind je van Vloertaal?". | Elke keer. | `hasSamen, src/lib/samen.ts` |
-| 5 | **Probeer het vandaag op je werk** | Na een les die de leerling voor het eerst doet. Past de zin niet op een gewone werkdag (ziek, brand, ontslag), dan staat er "Onthoud deze zin voor als het nodig is". Maakt plaats voor "Wil je sneller?" en "Wat vind je van Vloertaal?". | Hooguit één keer per dag (losse sleutel vloertaal:work-try). | `workTryFor, src/lib/workTry.ts` |
+| 1 | **Wil je sneller?** | Alleen in Taal, na 3 lessen achter elkaar zonder fout. | Eén keer (in de voortgang). | `paceAfterLesson, src/lib/pace.ts` |
+| 2 | **Wat vind je van Vloertaal?** | Na de 3e en 15e les, met drie gezichtjes. | Losse sleutel vloertaal:gevoel. | `feelDue, src/lib/feel.ts` |
+| 3 | **Oefen samen** | Alleen in Taal, na een les met gesprekjes. Maakt plaats voor "Wat vind je van Vloertaal?". | Elke keer. | `hasSamen, src/lib/samen.ts` |
+| 4 | **Probeer het vandaag op je werk** | Na een les die de leerling voor het eerst doet. Past de zin niet op een gewone werkdag (ziek, brand, ontslag), dan staat er "Onthoud deze zin voor als het nodig is". Maakt plaats voor "Wil je sneller?" en "Wat vind je van Vloertaal?". | Hooguit één keer per dag (losse sleutel vloertaal:work-try). | `workTryFor, src/lib/workTry.ts` |
 
 ### Na de uitslag
 
@@ -180,7 +179,6 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | Scherm | Wat er staat | Hoe je er komt |
 | --- | --- | --- |
 | **Hulp** | Het begin van het tabblad Hulp. In Werkregels: "Wie bel je?". | Het tabblad Hulp. |
-| **Noodzinnen** | Zinnen voor als het misgaat. | Hulp, of de uitslag van de eerste les. |
 | **Werkvloer-tips** | Hoe het hier gaat op het werk, en je rechten. | Hulp. |
 | **Hoe zeg je het?** | Alle klankkaarten. | Hulp. |
 | **Eén klank** | Eén klankkaart, met de mond. | Hoe zeg je het? |

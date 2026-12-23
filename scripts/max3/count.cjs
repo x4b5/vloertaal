@@ -730,8 +730,6 @@ function defineStates(LANG) {
   add('after:result', shot('result'));
   add('after:result-perfect', shot('result&perfect=1'));
   add('after:result-review', shot('result&review=1'));
-  // The first lesson's result, once: Continue and the row to the emergency phrases.
-  add('after:result-phrases', shot('result&phrases=1'));
   // "Probeer het vandaag op je werk" (src/components/WorkTry.tsx): a sentence with a speaker, no button.
   add('after:result-worktry', shot('result&worktry=l.arrive'), null, { expect: '.result-worktry' });
   // "Type what you hear" in the first units (PROGRESSION.type): hear and pick, for a Latin script too.

@@ -989,19 +989,6 @@ function lastUpdatedText(day: string, lang?: HelpLanguage): Bilingual {
   };
 }
 
-export function Phrasebook({ lang, onBack }: { lang?: HelpLanguage; onBack: () => void }) {
-  return (
-    <div className="screen">
-      <div className="screen-head">
-        <ChromeBack lang={lang} onBack={onBack} />
-        <h1><Bi text={ui('phrasebook', lang)} /></h1>
-      </div>
-      <p className="muted"><Bi text={ui('phrasebookHint', lang)} /></p>
-      <PhraseList lang={lang} />
-    </div>
-  );
-}
-
 export function StatCard({ tone, label, icon, value, final, done, foot }: {
   tone: 'gold' | 'green' | 'orange';
   label: Bilingual;
@@ -1038,7 +1025,7 @@ const FEEL_FACES: readonly [Face, string, 'feelBad' | 'feelOk' | 'feelGood'][] =
 /** From this many words still due after a review, the result says they come in the next days. */
 export const REVIEW_WAITING_MIN = 3;
 
-export function Result({ right, total, newWords, words, lang, onDone, repeated, stronger, kept, waiting = 0, next, skipped = 0, kind = 'lesson', onPhrases, remember, onSamen, onFaster, onFeel, feltShot, easier = false, workTry, play }: {
+export function Result({ right, total, newWords, words, lang, onDone, repeated, stronger, kept, waiting = 0, next, skipped = 0, kind = 'lesson', remember, onSamen, onFaster, onFeel, feltShot, easier = false, workTry, play }: {
   /** "Spelmodus" (src/lib/play.ts): the lesson's points, all points, and its moments (a perfect
    *  lesson, a new level, the day's goal, a new tool in the box); with them, confetti. */
   play?: PlayOutcome;
@@ -1052,8 +1039,7 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
    *  of the lesson, with a speaker. Not a button. */
   workTry?: WorkTryLine;
   /** After a lesson of the language track with chats: a calm row to "Oefen samen" (never
-   *  needed: Continue goes on as always). Hidden while "Wil je sneller?" asks and the row to the
-   *  emergency phrases is there too (Ja, Nee and two rows would be four things to tap). */
+   *  needed: Continue goes on as always). Hidden while "Wil je sneller?" asks. */
   onSamen?: () => void;
   /** "Wil je sneller?" (src/lib/pace.ts), once after 3 lessons in a row without a mistake: Ja and
    *  Nee take the place of Continue (each goes on), so the screen keeps two things to tap (three
@@ -1067,8 +1053,6 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   /** After today's review: words still due (many after a long absence); a calm line says they
    *  come back in the next days. Not a button. */
   waiting?: number;
-  /** After the very first lesson, once: a row to the emergency phrases (Hulp → Noodzinnen). */
-  onPhrases?: () => void;
   /** 'daily': after today's review; 'review': after a mixed review or a lesson done again
    *  (words practised instead of new words, and a review title). */
   kind?: 'lesson' | 'daily' | 'review';
@@ -1137,7 +1121,7 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
   const nextPic = next?.id ? findLesson(next.id)?.lesson.words.find(hasPicture) : undefined;
   // Today's review is not the day's end (the next lesson waits): "Review finished!", not "Done for today".
   const title = kind === 'lesson' ? ui('lessonComplete', lang) : ui('reviewComplete', lang);
-  // More under the pinned Continue (the day's goal, the row to the emergency phrases): a shadow on
+  // More under the pinned Continue (the day's goal, "Oefen samen"): a shadow on
   // the footer's edge and a "more" chevron that scrolls, as in a lesson; at the end of the page
   // the footer sits under the last row, never over it.
   const moreBelow = useMoreBelow();
@@ -1225,10 +1209,8 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
           </p>
         )}
         {/* What comes next: an arrow, the lesson's picture and its title (no Dutch "Volgende:"). */}
-        {/* (Not while "Wil je sneller?" asks: the question needs the room. Not with the row to the
-            emergency phrases after the first lesson either: on a small phone that row went half
-            under Verder; the home shows the next lesson anyway.) */}
-        {next && !onFaster && !onPhrases && !onFeel && (
+        {/* (Not while "Wil je sneller?" asks: the question needs the room.) */}
+        {next && !onFaster && !onFeel && (
           <p className="result-line result-next" dir={rtl ? 'rtl' : undefined}>
             {/* Said, not shown (no aria-label on a <p>): "Next:" before the title. */}
             <span className="sr-only" lang={saidLang(ui('nextUp', lang))}>{`${said(ui('nextUp', lang))}: `}</span>
@@ -1248,27 +1230,11 @@ export function Result({ right, total, newWords, words, lang, onDone, repeated, 
             <NlPair nlFirst nlClass="result-pair-nl" nl="De volgende les is wat korter." text={ui('easierNext', lang)} />
           </p>
         )}
-        {/* Once, after the first lesson: where the emergency phrases are (the Hulp tab). */}
-        {onPhrases && (
-          <button
-            type="button"
-            className="hub-card result-phrases"
-            dir={rtl ? 'rtl' : undefined}
-            onClick={() => { if (ready.current) onPhrases(); }}
-            aria-label={dutchUi(lang) ? said(ui('phrasebook', lang)) : `Noodzinnen · ${said(ui('phrasebook', lang))}`}
-          >
-            <span className="hub-icon" aria-hidden>{dutchUi(lang) ? <CallIcon size={26} /> : <AlertIcon size={26} />}</span>
-            <span className="hub-text" aria-hidden>
-              <NlPair nlFirst nl="Noodzinnen" nlClass="hub-nl" text={ui('phrasebook', lang)} />
-            </span>
-            <ChevronIcon size={24} />
-          </button>
-        )}
         {/* After a lesson with chats: practise them with someone else, on this phone. */}
         {showSamen && (
           <button
             type="button"
-            className="hub-card result-phrases result-samen"
+            className="hub-card result-row result-samen"
             dir={rtl ? 'rtl' : undefined}
             onClick={() => { if (ready.current) onSamen?.(); }}
           >

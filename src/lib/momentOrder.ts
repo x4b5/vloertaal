@@ -43,11 +43,10 @@ export function markAsked(today: string): void {
 
 /**
  * The questions on a lesson's result: one question a screen, the first that is due.
- *  - phrases: the row to the emergency phrases, on the first lesson's result;
  *  - faster: "Wil je sneller?" (src/lib/pace.ts);
  *  - feel: "Wat vind je van Vloertaal?" (src/lib/feel.ts).
  */
-export const RESULT_QUESTIONS = ['phrases', 'faster', 'feel'] as const;
+export const RESULT_QUESTIONS = ['faster', 'feel'] as const;
 export type ResultQuestion = (typeof RESULT_QUESTIONS)[number];
 
 /**
@@ -56,7 +55,7 @@ export type ResultQuestion = (typeof RESULT_QUESTIONS)[number];
  *  - workTry: "Probeer het vandaag op je werk" (src/lib/workTry.ts).
  */
 export const RESULT_ROW_HIDDEN_BY = {
-  samen: ['phrases', 'feel'],
+  samen: ['feel'],
   workTry: ['faster', 'feel'],
 } as const satisfies Record<string, readonly ResultQuestion[]>;
 export type ResultRow = keyof typeof RESULT_ROW_HIDDEN_BY;

@@ -11,7 +11,7 @@ import { sayingForLesson, sayingQuestion } from '../content/sayings';
 import { findLesson } from '../content/curriculum';
 import { useState } from 'react';
 import { LessonPlayer } from '../components/LessonPlayer';
-import { About, BottomNav, Onboarding, Phrasebook, Result, Tips, TopBar, WordsHub } from '../components/Screens';
+import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub } from '../components/Screens';
 import { Settings } from '../components/Settings';
 import { Coaches } from '../components/Coaches';
 import { News } from '../components/News';
@@ -97,7 +97,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   const gender: Gender | undefined = gp === 'f' || gp === 'm' || gp === 'x' ? gp : undefined;
   // Lesson complete: 9 of 11 right the first time, 6 new words (24 in all), next lesson named.
   // &perfect=1: 11 of 11 (FOUTLOOS); &review=1: after "Herhaal vandaag" (8 words, 5 stronger);
-  // &phrases=1: the first lesson's one-time row to the emergency phrases; &waiting=42: words still
+  // &waiting=42: words still
   // due after the review (back after a long absence).
   // &lang=nl: after a rules lesson (one new rule, five in all, its "Onthoud" line; &lesson=
   // another lesson); &review=1 after "Herhaal vandaag" of that track (6 questions, 4 stronger).
@@ -133,7 +133,6 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
         waiting={Number(q.get('waiting') ?? 0)}
         kind={review ? 'daily' : q.get('mix') === '1' ? 'review' : 'lesson'}
         next={!review && next ? { en: next.title, help: l?.gloss[next.id], lang: l, id: next.id, minutes: lessonMinutes(next, { speak: true }) } : undefined}
-        onPhrases={q.get('phrases') === '1' ? () => {} : undefined}
         // &worktry=l.arrive: "Probeer het vandaag op je werk" with that lesson's sentence.
         workTry={q.get('worktry') ? workTryLine(q.get('worktry')!) : undefined}
         // &play=1: "Spelmodus" (110 points, the day's goal reached, a tool: &tool=w.hammer); &easier=1:
@@ -307,7 +306,6 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // (&gender=f shows it picked; Settings has the same cards: /?shot=settings&lang=pl&gender=f).
   if (shot === 'gender') return <GenderShot lang={(lang as LangCode) ?? 'pl'} gender={gender} greet={q.get('greet') === '1'} />;
   if (shot === 'rulesnotice') return <RulesNoticeScreen country={q.get('country') === 'be' ? 'be' : undefined} lang={getHelpLanguage(lang as LangCode, gender)} onDone={() => {}} />;
-  if (shot === 'phrasebook') return <Phrasebook lang={getHelpLanguage(lang as LangCode, gender)} onBack={() => {}} />;
   if (shot === 'admin') return <Admin onLesson={() => {}} onBack={() => {}} />;
   // &novoice=1 (the work-rules track): the line that this phone has no Dutch voice, on the home
   // and on Settings › Geluid, whatever the browser has.

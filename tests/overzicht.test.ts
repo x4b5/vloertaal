@@ -152,7 +152,7 @@ describe('what the app shows of its own accord', () => {
     expect(momentsAt('uitslag').map((m) => m.key)).toEqual([...RESULT_QUESTIONS, ...Object.keys(RESULT_ROW_HIDDEN_BY)]);
     // Each of those names is one moment, and a row says which questions it makes room for.
     for (const key of [...HOME_CARDS, ...RESULT_QUESTIONS, ...Object.keys(RESULT_ROW_HIDDEN_BY)]) expect(MOMENTS.filter((m) => m.key === key), key).toHaveLength(1);
-    expect(momentsAt('uitslag').find((m) => m.key === 'samen')!.wanneer).toMatch(/Maakt plaats voor "Naar de noodzinnen" en "Wat vind je van Vloertaal\?"\.$/);
+    expect(momentsAt('uitslag').find((m) => m.key === 'samen')!.wanneer).toMatch(/Maakt plaats voor "Wat vind je van Vloertaal\?"\.$/);
   });
 
   it('the screens after the result are in the order of src/lib/afterLesson.ts', () => {

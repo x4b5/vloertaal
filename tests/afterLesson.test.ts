@@ -62,7 +62,7 @@ describe('App.tsx', () => {
   });
 
   it('every screen after a lesson goes on the same way', () => {
-    // The result, Oefen samen, the emergency phrases, Certificaat behaald (and its certificate), the pocket card, Voor je collega, Het verhaal.
-    expect(app.match(/onward\(view\.after\)/g)?.length).toBe(7);
+    // The result, Oefen samen, Certificaat behaald (and its certificate), the pocket card, Voor je collega, Het verhaal.
+    expect(app.match(/onward\(view\.after\)/g)?.length).toBe(6);
   });
 });

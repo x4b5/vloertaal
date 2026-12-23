@@ -153,8 +153,6 @@ export interface Progress {
   /** The days practised (YYYY-MM-DD, most recent last, the last DAYS_KEEP), for the week row and
    *  the coach card's "days practised in the last 4 weeks". */
   days?: string[];
-  /** The one-time emergency-phrases row on the first lesson's result was shown. */
-  phrasesShown?: boolean;
   /**
    * The other track's own place (src/lib/track.ts), put away while this one is on: its block,
    * its day of "Herhaal vandaag", its one-time pointer. Swapped back when the help language
@@ -215,15 +213,14 @@ export interface TrackPlace {
   currentUnit?: string;
   pickedUnit?: string;
   reviewDay?: string;
-  phrasesShown?: boolean;
 }
 
 /** A new help language: when it changes track, this track's place is put away and the other's comes back. */
 export function switchTrack(p: Progress, helpLang: UiCode | null): Progress {
   if (trackOfLang(helpLang) === trackOf(p)) return { ...p, helpLang };
   const back = p.parked ?? {};
-  const away: TrackPlace = { currentUnit: p.currentUnit, pickedUnit: p.pickedUnit, reviewDay: p.reviewDay, phrasesShown: p.phrasesShown };
-  return { ...p, helpLang, currentUnit: back.currentUnit, pickedUnit: back.pickedUnit, reviewDay: back.reviewDay, phrasesShown: back.phrasesShown, parked: away };
+  const away: TrackPlace = { currentUnit: p.currentUnit, pickedUnit: p.pickedUnit, reviewDay: p.reviewDay };
+  return { ...p, helpLang, currentUnit: back.currentUnit, pickedUnit: back.pickedUnit, reviewDay: back.reviewDay, parked: away };
 }
 
 export const emptyProgress: Progress = {
@@ -307,7 +304,7 @@ export function joinGelukt(...lists: (readonly GeluktEntry[] | undefined)[]): Ge
 }
 
 /** The other track's place (switchTrack). */
-const readPlace: Check<TrackPlace> = (v) => (isObject(v) ? { currentUnit: str(v.currentUnit), pickedUnit: str(v.pickedUnit), reviewDay: day(v.reviewDay), phrasesShown: v.phrasesShown === true || undefined } : undefined);
+const readPlace: Check<TrackPlace> = (v) => (isObject(v) ? { currentUnit: str(v.currentUnit), pickedUnit: str(v.pickedUnit), reviewDay: day(v.reviewDay) } : undefined);
 
 /**
  * Every field of Progress with its check (the type asks for one for each field, so a new field
@@ -363,7 +360,6 @@ const FIELDS: { [K in keyof Progress]-?: Check<Progress[K]> } = {
   pickedUnit: str,
   // Saved before the practised days were kept: none (the week row then counts the streak back).
   days: (v) => dayList(v, DAYS_KEEP, true),
-  phrasesShown: bool,
   parked: readPlace,
   // The test's results and the pace (added later): kept when they can be read.
   toets: readToets,

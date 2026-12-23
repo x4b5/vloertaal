@@ -112,7 +112,7 @@ describe('a save with a broken field', () => {
       ...good,
       theme: 'haven', voice: 'piper:nl_NL-mls-medium', quiet: true, textSize: 'large', calm: 'on', tempo: 'normal',
       rulesNotice: true, reviewDay: '2026-11-03', lessonDay: '2026-11-03', lastLesson: 'l.people', freezes: 1, rest: ['2026-10-30'],
-      certs: { 'u.firstday': '2026-11-01' }, currentUnit: 'u.firstday', pickedUnit: 'u.firstday', phrasesShown: true,
+      certs: { 'u.firstday': '2026-11-01' }, currentUnit: 'u.firstday', pickedUnit: 'u.firstday',
       parked: { reviewDay: '2026-11-01', currentUnit: 'r.zoeken' }, noticesSeen: ['n1'], bridgeSeen: true,
       completed: { ...good.completed, 'l.shift': { best: 0, times: 0, check: '2026-11-02' } },
     }, today);

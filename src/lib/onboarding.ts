@@ -10,8 +10,8 @@ import type { Track } from './track';
 
 /**
  * Lesson 1.1. It was the one trial lesson before a code ("Try one lesson first", until 16 October
- * 2026; since then "No code?" opens the sneak preview). The first lesson's result still shows
- * where the emergency phrases are when only this lesson was done before (App).
+ * 2026; since then "No code?" opens the sneak preview). It is still the first
+ * lesson a new learner plays.
  */
 export const TRY_LESSON_ID = units[0].lessons[0].id;
 
