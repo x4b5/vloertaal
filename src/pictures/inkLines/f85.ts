@@ -23,5 +23,5 @@ export default {
   'w.tht': '~ZA-zrxuwtwwvwuzs1qxpxmylwhwesr>r~X.qvmu~WopPtXrRpnppoqYtRqPsPpOtUsouq)p_s?rvmyl0n',
   'w.vleeshaak': '~Yf2vrwuuttw-t~X9qvtsur4ptJs~WVqqypurzquoucunurytvyt1suut7yo7rvsuttwrxqzpuw324w5s1r7pznyiziwdufsUrgokokmonoetexevm0i+euhxjqnmmpmqehpkommpjrhvizn3opmrkGsLqMrqrqpretnuq@q^t5qtmto',
   'w.vleeszaag': '~Yf!{t)qxtttsws+q.s-q<7ststurypvotdrq(s$qtpsDrEqGspqqpsQqVJqbrkqpnrktotqrchqnqpnrpsnvp1ssispuqvrutszylxo0p0qzr4vzyuzqxoypvlw#srmotooxkoroovloqpospvnnpqordTrapp~WRsptq=t ~Ym~YGr8oumsq.=r1rr~Wj =~Yvq20rtrlm',
-  'w.vooraan': '~YR~X)xsvvsvr64rutstqwe8kyntmpVUqnsntovq2rrcvl ~Zs~Ye+yrzquW1Y3T2b0qzpuU5WqdzS4v1rypt~WNrpqqhvkzn8nqjomoloqporjtnsrknqnsowqvhwm0qxq0uxztywstuptkvrsuvrzqtnsozovrzsksp9hq~Woqoto1l5k>p)stur8~XyQ',
+  'w.vooraan': '~YR~X)xsvvsvr64rutstqwe8kyntmpVUqnsntovq2rrcvl ~Zs~Ye+yrzquW1Y3T2b0qzpuU5WqdzS4vzsxqvUt~Wiqpprfwlyo5oshieplslooqnsotqsnvkxm2o2tzyu0yurWqosp&d>p)stur8~XyQ ~X#~ZDntisr2n58i',
 } as Record<string, string>;

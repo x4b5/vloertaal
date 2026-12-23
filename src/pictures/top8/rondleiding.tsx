@@ -1,12 +1,13 @@
 import { useId, type JSX } from 'react';
-import { CastHead, type CharacterId } from '../../components/Characters';
+import type { CharacterId } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Arrow, BUST_TORSO, Hand, PAL, SKIN } from '../kit';
 
 /** A cast member as a bust (as Bust in ../bust), but with the eyes turned to where they look. */
 const looking = (id: string, who: CharacterId, x: number, y: number, s: number, gaze: [number, number]) => (
   <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -134)`}>
     {BUST_TORSO[who](`${id}-${who}`)}
-    <CastHead who={who} expr="pleased" gaze={gaze} bold />
+    <Kop who={who} expr="pleased" gaze={gaze} />
   </g>
 );
 

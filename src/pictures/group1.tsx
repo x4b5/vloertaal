@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../components/Characters';
+import { Kop } from './leven/kop';
 import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
@@ -228,7 +228,7 @@ export default {
       <rect x="51" y="44" width="18" height="4" rx="2" fill={PAL.white} opacity=".9" />
       <rect x="28" y="58" width="32" height="36" rx="5" fill="#e3f5ff" />
       <g transform="translate(28 58) scale(0.3) translate(7 2)">
-        <CastHead who="amina" expr="pleased" />
+        <Kop who="amina" expr="pleased" />
       </g>
       <path d="M66 66H92M66 78H86M66 88H90" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
     </g>

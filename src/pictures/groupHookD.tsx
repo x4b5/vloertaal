@@ -71,8 +71,8 @@ export default {
   // where one day is marked: that day he can come and work.
   'w.beschikbaar': () => (
     <g>
-      <Calendar x={56} y={18} w={58} h={58} mark={6} header={PAL.orange} headerShade={PAL.orangeShade} />
-      <Bust who="bram" x={38} y={124} scale={0.62} expr="joy" bold reach={[{ side: 'r', x: 58, y: 54, rotate: 4, scale: 0.6, fore: 24 }]} />
+      <Calendar x={60} y={12} w={56} h={56} mark={6} header={PAL.orange} headerShade={PAL.orangeShade} />
+      <Bust who="bram" x={36} y={124} scale={0.62} expr="joy" bold reach={[{ side: 'r', x: 68, y: 76, rotate: 6, scale: 0.6, elbow: [72, 99] }]} />
     </g>
   ),
 

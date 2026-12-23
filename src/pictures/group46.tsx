@@ -269,7 +269,7 @@ export default {
   // lines at his hand. His silhouette has a rim in PAL.steel (the figure drawn once more under itself
   // with a stroke), for the dark card. Before, a grey coat with a hand: no person, no deed.
   'w.dief': () => {
-    const thief = <Figure who="stranger" x={84} y={105} s={0.98} step={0.35} left near={[[20, -57], [33, -48]]} far={[[-8, -58], [-6, -46]]} />;
+    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left near={[[20, -57], [27.8, -48]]} far={[[-8, -58], [-6, -46]]} />;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -340,8 +340,7 @@ export default {
   // On the intro card the jagged lines shoot out from her mouth.
   'w.schreeuwen': () => (
     <g>
-      <Bust who="jada" x={44.4} y={124} scale={0.74} emotion="angry" bold />
-      <ellipse cx="40" cy="82.4" rx="5.4" ry="6.4" fill={PAL.mouth} />
+      <Bust who="jada" x={44.4} y={124} scale={0.74} emotion="angry" talk />
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.red} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M66 64L78 50L82 60L98 40" />

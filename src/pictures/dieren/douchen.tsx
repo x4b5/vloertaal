@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { BUST, PAL, SKIN, Shine } from '../kit';
 
 /** A falling drop of water, its tip up, its round bottom at (x, y). */
@@ -20,7 +20,7 @@ export default {
         <g transform="translate(56 122) scale(0.62) translate(-60 -134)">
           <path d={BUST} fill={skin} />
           <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={shade} />
-          <CastHead who="henk" expr="pleased" squint />
+          <Kop who="henk" expr="pleased" />
         </g>
         {/* The shower head: a bell on the arm, its face with the holes */}
         <path d="M50 14H62L70 27H42Z" fill={PAL.steel} />

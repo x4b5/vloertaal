@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import type { CharacterId } from '../../components/Characters';
 import { Bubble, Handshake, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
@@ -14,7 +14,7 @@ function NameCard({ x, y, who }: { x: number; y: number; who: CharacterId }) {
       <rect x={x} y={y} width="30" height="4.4" rx="1.6" fill={PAL.sky} />
       <rect x={x + 3} y={y + 6.4} width="11" height="11.6" rx="1.2" fill="#e3f5ff" />
       <g transform={`translate(${x + 3} ${y + 6.4}) scale(0.11) translate(2 -6)`}>
-        <CastHead who={who} expr="pleased" />
+        <Kop who={who} expr="pleased" />
       </g>
       <path d={`M${x + 17} ${y + 9.6}H${x + 27}M${x + 17} ${y + 14.6}H${x + 24}`} stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
     </g>

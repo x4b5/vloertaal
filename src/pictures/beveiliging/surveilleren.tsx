@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Figure } from '../bust';
 import { Arrow, Ground, Move, PAL } from '../kit';
 
@@ -21,7 +21,7 @@ export default {
           wear={<rect x="-7.6" y="-69" width="6" height="7" rx="1.6" fill={PAL.yellow} />}
           head={(
             <>
-              <CastHead who="jada" expr="neutral" gaze={[0.6, 0]} bold collar />
+              <Kop who="jada" expr="neutral" gaze={[0.6, 0]} collar />
               <path d="M33 42Q34 18 60 18Q86 18 87 42Z" fill={PAL.navy} />
               <path d="M32 41H92Q100 43 100 50H34Z" fill={PAL.slateDark} />
               <rect x="54" y="24" width="13" height="11" rx="3" fill={PAL.yellow} />

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Bubble, Dots, Ground, Hand, Motion, PAL, SKIN, QuestionMark, limb } from '../kit';
 import { Bust } from '../bust';
 import { KneelingLegs, Lying } from '../liggend';
@@ -17,7 +17,7 @@ export default {
       {/* Amina kneels behind him and taps his shoulder with a flat hand, asking; he lies in front of her knees */}
       <KneelingLegs x={76} y={76} floor={98} cloth={[PAL.navyLight, PAL.navy]} />
       <Bust who="amina" x={74} y={83} scale={0.46} expr="neutral" talk tilt={-8} flip />
-      <Lying who="bram" head={<CastHead who="bram" expr="neutral" talk gaze={[0, 0]} collar />} />
+      <Lying who="bram" head={<Kop who="bram" expr="neutral" talk gaze={[0, 0]} collar />} />
       <path d={limb([61.4, 71], [52, 78], 7.6, 7)} fill={PAL.green} />
       <Hand pose="side" x={49.6} y={79.8} rotate={-128} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={14} mirror />
       <Motion x={54} y={74} dir={-110} spread={50} n={2} len={5} gap={4} color={PAL.line} width={2.6} />

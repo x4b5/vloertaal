@@ -26,7 +26,7 @@ describe('the file that stays the same between deploys', () => {
     const kit = readFileSync('src/pictures/kit.tsx', 'utf8');
     const values = [...kit.matchAll(/^import (?!type )[^;]*?from '([^']+)';/gm)].map((m) => m[1]);
     expect(values).toEqual(['react']);
-    expect(kit).not.toMatch(/\bCastHead\b/);
+    expect(kit).not.toMatch(/\bKop\b/);
     expect(readFileSync('src/pictures/bust.tsx', 'utf8')).toContain('export function Bust(');
   });
 });

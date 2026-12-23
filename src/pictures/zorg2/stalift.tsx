@@ -25,7 +25,7 @@ export default {
       {castor(92, 101)}
       <rect x="34" y="86" width="34" height="7" rx="2" fill={PAL.slate} />
       {/* The client, standing on the plate, hands forward on the grip */}
-      <Figure who="henk" x={48} y={90} s={0.74} step={0} expr="pleased" near={[[18, -58], [30, -64]]} far={[[14, -58], [26, -64]]} />
+      <Figure who="henk" x={50} y={90} s={0.74} step={0} expr="pleased" near={[[14, -60], [26.4, -64]]} far={[[14, -60], [23.4, -64]]} />
       {/* The column and the knee pad */}
       <path d="M76 96V12" stroke={PAL.skyShade} strokeWidth="11" />
       <path d="M74 94V14" stroke={PAL.sky} strokeWidth="7" />

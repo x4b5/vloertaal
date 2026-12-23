@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { CastHead } from '../../components/Characters';
+import { Kop } from '../leven/kop';
 import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
@@ -34,7 +34,7 @@ export default {
       {/* Bram, sitting sideways */}
       <rect x="26" y="58" width="18" height="18" rx="6" fill={PAL.orange} />
       <g transform="translate(35 60) scale(0.32) translate(-60 -96)">
-        <CastHead who="bram" expr="pleased" gaze={[0, 0]} bold />
+        <Kop who="bram" expr="pleased" gaze={[0, 0]} />
       </g>
       {/* The body of the truck */}
       <Shade color={PAL.blueShade} opacity={1} at={[60, 90, 8, 16]}>

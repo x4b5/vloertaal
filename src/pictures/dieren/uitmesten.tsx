@@ -22,7 +22,7 @@ export default {
       <path d="M68 92Q72 88 78 88M80 96Q86 92 92 94" fill="none" stroke={LIGHT} strokeWidth="2.6" />
       <path d="M70 98l6 -2M84 88l5 2M90 98l5 -1" stroke={PAL.yellowLight} strokeWidth="1.8" />
       {/* Jada with the scraper */}
-      <Figure who="jada" x={20} y={104} s={0.86} step={1} expr="neutral" near={[[19, -54], [30, -42]]} far={[[8, -60], [22, -54]]}>
+      <Figure who="jada" x={20} y={104} s={0.86} step={1} expr="neutral" near={[[10, -59], [18.4, -55.6]]} far={[[16, -58], [22.6, -45.6]]}>
         <path d="M14 -66L44 -6" stroke={PAL.wood} strokeWidth="3.4" />
         <path d="M44 -16V0" stroke={PAL.slate} strokeWidth="6.4" strokeLinecap="butt" />
         <path d="M41 -10H48" stroke={PAL.steelDark} strokeWidth="3" />

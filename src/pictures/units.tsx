@@ -1,11 +1,18 @@
 import type { JSX } from 'react';
 import { Box, Bubble, Clock, Ground, Halo, Hand, HardHat, Motion, PAL, QuestionMark, SKIN, Sparkle } from './kit';
-import { Bust } from './bust';
+import { Kop } from '../components/Kop';
+import { BustBody, CAST_SIZE } from './bustBody';
 
 /**
  * Pictures for the coloured unit banners on the learning path. Each sits on its unit colour,
  * so it starts with a light halo and keeps its own main colour away from the banner's.
  */
+
+/** A bust with the calm head of the app (not ./bust.tsx: these pictures are on the first screen). */
+const Bust = (p: Omit<Parameters<typeof BustBody>[0], 'kop'>) => (
+  <BustBody {...p} kop={(look) => <g transform={look === 'l' ? 'translate(120 0) scale(-1 1)' : undefined}><Kop who={p.who} collar /></g>} />
+);
+CAST_SIZE.set(Bust, (p) => p.scale ?? 0.7);
 
 const unitPictures: Record<string, () => JSX.Element> = {
   // First day: Bram waves hello.
@@ -13,7 +20,7 @@ const unitPictures: Record<string, () => JSX.Element> = {
     <g>
       <Halo />
       {/* His waving hand is his own arm, from the shoulder (the hanging bust, 6 December 2026) */}
-      <Bust who="bram" x={50} y={113} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'open', x: 95, y: 64, rotate: 16, scale: 0.74, fore: 27 }]} />
+      <Bust who="bram" x={50} y={113} scale={0.74} reach={[{ side: 'r', pose: 'open', x: 95, y: 64, rotate: 16, scale: 0.74, fore: 27 }]} />
       <Motion x={98} y={20} dir={-30} spread={70} len={8} gap={6} color={PAL.white} width={3.8} />
     </g>
   ),
@@ -66,8 +73,8 @@ const unitPictures: Record<string, () => JSX.Element> = {
   'u.teamwork': () => (
     <g>
       <Halo />
-      <Bust who="jada" x={84.2} y={114} scale={0.56} expr="pleased" flip />
-      <Bust who="amina" x={35.8} y={114} scale={0.56} expr="pleased" />
+      <Bust who="jada" x={84.2} y={114} scale={0.56} flip />
+      <Bust who="amina" x={35.8} y={114} scale={0.56} />
       <Sparkle x={60} y={18} r={9} color={PAL.white} />
       <Sparkle x={16} y={30} r={5} color={PAL.white} />
       <Sparkle x={104} y={30} r={5} color={PAL.white} />

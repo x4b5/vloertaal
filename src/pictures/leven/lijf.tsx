@@ -1,0 +1,240 @@
+import type { ReactNode } from 'react';
+import type { CharacterId } from '../../components/Characters';
+import { PAL, SKIN, r1, type Pt } from '../kit';
+import { crease, dark, dist, fold, mix, tube, type Profile } from './vorm';
+
+/**
+ * A body with more life (the owner, 23 December 2026: "nog te veel houten poppetjes"). The parts of
+ * `Figure` and `Pose` in one hand: an arm or a leg is one curved shape along its joints (shoulder,
+ * elbow, wrist), thicker where the muscle is, with a shade along its dark side and folds where it
+ * bends, instead of two straight bars; the torso has a neck line, a waist and a hem.
+ */
+
+/** A small hand at the end of an arm: the palm, the fingers a little curled, the thumb in front. */
+export function Handje({ at, dir, skin, shade, grip = false }: { at: Pt; dir: number; skin: string; shade: string; grip?: boolean }) {
+  return (
+    <g transform={`translate(${r1(at[0])} ${r1(at[1])}) rotate(${r1(dir)})`}>
+      {/* Pointing down: the wrist at 0, the thumb to the front (+x) */}
+      {grip ? (
+        <>
+          <path d="M-2 -1.6H2.1C2.4 -.2 3.6 .8 3.8 2.6C4 4.8 2.8 6.4 .6 6.5C-1.8 6.6 -3.1 5.2 -3 3C-2.9 1.4 -2.2 .2 -2 -1.6Z" fill={skin} />
+          <path className="pic-fine" d="M-2.6 3.6H.6M-2.2 5.1H.6" stroke={shade} strokeWidth=".6" strokeLinecap="round" />
+          <path d="M2.2 .2C3.6 .8 3.9 2.4 3 3.4C2.2 4.2 .8 4 .4 3.2" fill="none" stroke={shade} strokeWidth=".8" strokeLinecap="round" />
+        </>
+      ) : (
+        <>
+          <path d="M-2 -1.6H2C2.3 .4 3 1.4 2.9 3.4C2.8 5.4 2.9 6.6 2.2 8C1.5 9.4 -.2 9.5 -.8 8.6C-1.8 7.6 -2.6 5.6 -2.7 3.6C-2.8 1.8 -2.2 .4 -2 -1.6Z" fill={skin} />
+          <path d="M1.8 .2C3.4 1 4.5 2.6 4.5 4.4C4.5 5.8 3 6 2.7 4.8C2.5 3.8 1.8 3.2 1 2.6Z" fill={skin} />
+          <path className="pic-fine" d="M2.5 4.6C2.2 3.8 1.8 3.4 1.2 3M.2 8.6L-.2 5.8M1.4 8.2L1.1 6" fill="none" stroke={shade} strokeWidth=".6" strokeLinecap="round" />
+        </>
+      )}
+    </g>
+  );
+}
+
+const ARM: Profile = [[0, 8], [0.16, 8.2], [0.44, 6.6], [0.62, 7], [1, 5.4]];
+const BARE: Profile = [[0, 7.4], [0.16, 7.8], [0.46, 5.4], [0.62, 5.8], [1, 3.9]];
+const LEG: Profile = [[0, 11.8], [0.2, 11.4], [0.48, 8.7], [0.66, 8.6], [0.9, 7.2], [1, 7.6]];
+
+/** An arm: shoulder, elbow, wrist. `bare` (skin) is the forearm out of a short sleeve. */
+export function Arm({ joints, cloth, shade, cuff, skin, bare = false, grip = false, hand: withHand = true, scale = 1 }: {
+  joints: [Pt, Pt, Pt]; cloth: string; shade: string; cuff?: string; skin: [string, string]; bare?: boolean; grip?: boolean; hand?: boolean;
+  /** How thick, against a whole figure's arm. */
+  scale?: number;
+}) {
+  const [, e, h] = joints;
+  const wide = (p: Profile): Profile => (scale === 1 ? p : p.map(([t, w]) => [t, w * scale]));
+  const sleeve = wide(ARM);
+  const skinW = wide(BARE);
+  const dir = (Math.atan2(h[1] - e[1], h[0] - e[0]) * 180) / Math.PI - 90;
+  const [a, b] = dark(joints);
+  // A relaxed wrist: the hand bends a little further than the forearm
+  const hand = <Handje at={h} dir={dir + (grip ? 0 : -8)} skin={skin[0]} shade={skin[1]} grip={grip} />;
+  return (
+    <>
+      {withHand && hand}
+      {bare && <path d={tube(joints, skinW, { round: true })} fill={skin[0]} />}
+      {bare && <path d={tube(joints, skinW, { from: a, to: b, t0: 0.3 })} fill={skin[1]} opacity=".6" />}
+      <path d={tube(joints, sleeve, { round: true, t1: bare ? 0.36 : 1 })} fill={cloth} />
+      <path d={tube(joints, sleeve, { from: a, to: b, t0: 0.1, t1: bare ? 0.36 : 1 })} fill={shade} opacity=".75" />
+      {!bare && cuff && <path d={tube(joints, sleeve, { t0: 0.88 })} fill={cuff} />}
+      {!bare && crease(joints, 6.6, shade)}
+    </>
+  );
+}
+
+/** The upper arm and the forearm of a whole figure: the wrist of a hanging arm comes to the hip. */
+const UPPER = 13.2;
+const FORE = 12.8;
+
+/**
+ * An arm of its own length (the owner, 23 December 2026, on "helpen": "de arm van Bram is te lang"):
+ * the hand stays where it is, the elbow comes nearer when the upper arm or the forearm was longer
+ * than an arm is. An arm that lies partly towards us may be shorter.
+ */
+export function armLength(S: Pt, [e, h]: [Pt, Pt]): [Pt, Pt] {
+  if (dist(S, e) <= UPPER * 1.06 && dist(e, h) <= FORE * 1.06) return [e, h];
+  const d = dist(S, h);
+  if (d >= UPPER + FORE) return [mix(S, h, UPPER / (UPPER + FORE)), h];
+  const a = (UPPER * UPPER - FORE * FORE + d * d) / (2 * d);
+  const out = Math.sqrt(Math.max(0, UPPER * UPPER - a * a));
+  const u: Pt = [(h[0] - S[0]) / d, (h[1] - S[1]) / d];
+  const side = (e[0] - S[0]) * -u[1] + (e[1] - S[1]) * u[0] < 0 ? -1 : 1;
+  return [[S[0] + u[0] * a - u[1] * out * side, S[1] + u[1] * a + u[0] * out * side], h];
+}
+
+/**
+ * Which shoulder an arm belongs to (the owner, 23 December 2026, on "opstaan" and "zwaar werk": "de
+ * schouder lijkt de verkeerde schouder te zijn"). The figure faces right, so the shoulder near to us
+ * is the back one on the card (left) and the far one the front one (right). With both hands in front
+ * of the body it stands more side-on: the near arm starts in the middle of the narrower torso and
+ * lies over it, the far arm comes from behind it (`side`). With one hand in front, that is the arm at
+ * the front shoulder, and the other one hangs at the back shoulder, over the torso as well.
+ */
+export const isSide = (near?: [Pt, Pt], far?: [Pt, Pt]) => !!near && !!far && near[1][0] > 5 && far[1][0] > 5;
+/** The shoulder comes forward with a hand that reaches far. */
+export const shoulderTo = (S: Pt, h: Pt): Pt => mix(S, h, Math.min(3, Math.max(0, dist(S, h) - UPPER - FORE)) / (dist(S, h) || 1));
+/**
+ * A raised arm (the elbow above the shoulder) comes out from behind the torso, so the round of its
+ * shoulder does not lie on the chest; not one whose hand is at the face. In the torso's own directions.
+ */
+export const isRaised = (S: Pt, [e, h]: [Pt, Pt]) => e[1] < S[1] - 2 && !(Math.abs(h[0]) < 12 && h[1] > S[1] - 23);
+/** The x of the near and the far shoulder, and how wide the torso is drawn. */
+export const SHOULDERS = { side: [-2, 4.6], front: [9.6, -9.6] } as const;
+export const SIDE_ON = 0.86;
+
+/** A leg in work trousers, with a break in the cloth above the shoe. */
+export function Been({ joints, cloth, shade, rim, part }: {
+  joints: [Pt, Pt, Pt]; cloth: string; shade: string; rim?: string;
+  /** Only the thigh or the shin (they overlap at the knee), for a leg that moves about it. */
+  part?: 'thigh' | 'shin';
+}) {
+  const [a, b] = dark(joints);
+  const [, k, h] = joints;
+  const hem = mix(h, k, 0.16);
+  const t0 = part === 'shin' ? 0.44 : 0;
+  const t1 = part === 'thigh' ? 0.6 : 1;
+  return (
+    <>
+      <path d={tube(joints, LEG, { round: part !== 'shin', calf: 0.9, t0, t1 })} fill={cloth} stroke={rim} strokeWidth={rim ? 1.4 : undefined} paintOrder="stroke" />
+      <path d={tube(joints, LEG, { from: a, to: b, t0: part === 'shin' ? t0 : 0.1, t1 })} fill={shade} opacity=".7" />
+      {part !== 'shin' && crease(joints, 8.6, shade)}
+      {part !== 'thigh' && fold(`M${r1(hem[0] - 2.8)} ${r1(hem[1] + 0.8)}Q${r1(hem[0])} ${r1(hem[1] + 2)} ${r1(hem[0] + 2.2)} ${r1(hem[1] + 0.4)}`, shade)}
+    </>
+  );
+}
+
+/** A work shoe: a round toe, a heel and a sole; the ankle at (x, y), turned about it. */
+export function Schoen({ at: [x, y], turn = 0, short = false }: { at: Pt; turn?: number; short?: boolean }) {
+  return (
+    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(turn)})${short ? ' scale(.86 1)' : ''}`}>
+      <path d="M-4 -3H3.6C4.4 -1.4 6.6 -.8 8.6 -.2C10.6 .4 11.4 1.8 11.4 3.4H-4.6C-4.8 1 -4.4 -1 -4 -3Z" fill={PAL.slate} />
+      <path className="pic-fine" d="M4.2 -1.2L2.9 .2M6 -.6L4.8 .7" stroke={PAL.steel} strokeWidth=".8" strokeLinecap="round" />
+      <path d="M-4.8 2.7H11.5C11.7 3.9 11.2 4.7 10.2 4.7H1.4L.8 4.2H-.4L-.8 4.7H-4C-4.7 4.7 -4.9 3.7 -4.8 2.7Z" fill={PAL.slateDark} />
+    </g>
+  );
+}
+
+export type Clothes = [string, string, string, string, string, string];
+
+/** How each of the cast is built: shoulders, waist, hips, belly (in the figure's units). */
+const BUILD: Record<CharacterId | 'stranger', [number, number, number, number]> = {
+  bram: [12.6, 9.6, 9.6, 0.4],
+  amina: [11.2, 8.6, 10.4, 0],
+  henk: [12.2, 10.6, 10.4, 2],
+  jada: [11, 8.3, 9.8, 0],
+  stranger: [12.8, 9.8, 9.8, 0.4],
+};
+
+/**
+ * The torso in the figure's units (the hip line at y -45, the neck base at (0, -76.4)). `own` draws
+ * the cast's own clothes on it. The back (left) shoulder is a little higher: the weight is on the
+ * front leg.
+ */
+export function Romp({ who, own, top, shade, sway = 0, side = false }: {
+  who: CharacterId | 'stranger'; own: boolean; top: string; shade: string; sway?: number;
+  /** Side-on (both hands in front): the front of the clothes is at the front edge, and the near arm covers the middle. */
+  side?: boolean;
+}) {
+  const [s, w, h, belly] = BUILD[who];
+  const k = sway;
+  const R = r1;
+  // Left (back) and right (front) edge, from the shoulder to the hem
+  const left = `C${R(-s - 0.4)} ${R(-73.6 - k)} ${R(-s - 0.6)} -70 ${R(-s + 0.6)} -65.6C${R(-w - 0.6)} -61.6 ${R(-w)} -58.6 ${R(-w)} -56C${R(-w)} -52 ${R(-h)} -49 ${R(-h - 0.2)} -43.6`;
+  const right = `L${R(h + 0.2)} -43.2C${R(h + 0.2)} -48 ${R(w + belly)} -51 ${R(w + belly)} -55.4C${R(w + belly * 0.7)} -59 ${R(w + 1)} -62 ${R(s - 0.6)} -65.4C${R(s + 0.7)} -69.6 ${R(s + 0.4)} ${R(-73 + k)} ${R(s - 2.4)} ${R(-74.4 + k)}`;
+  const d = `M-4.4 -78C-5 -76.8 -7.4 ${R(-76 - k)} ${R(-s + 2.4)} ${R(-75 - k)}${left}Q0 -41.6 ${R(h + 0.2)} -43.2${right}C7.4 ${R(-75.6 + k)} 5 -76.6 4.4 -78Z`;
+  const dim = `M6.6 ${R(-75.8 + k)}L${R(s - 2.4)} ${R(-74.4 + k)}C${R(s + 0.4)} ${R(-73 + k)} ${R(s + 0.7)} -69.6 ${R(s - 0.6)} -65.4C${R(w + 1)} -62 ${R(w + belly * 0.7)} -59 ${R(w + belly)} -55.4C${R(w + belly)} -51 ${R(h + 0.2)} -48 ${R(h + 0.2)} -43.2Q7 -42.6 4.6 -42.3C6.4 -49 5 -54 6 -60C6.8 -66 8.4 -70 6.6 ${R(-75.8 + k)}Z`;
+  const band = (y: number) => (
+    <>
+      <path d={`M${R(-w - 0.1)} ${y}Q1 ${y + 2.6} ${R(w + belly)} ${y + 0.5}V${y + 3.6}Q1 ${y + 5.7} ${R(-w - 0.1)} ${y + 3.1}Z`} fill={PAL.silver} />
+      <path d={`M${R(-w - 0.1)} ${y + 2.2}Q1 ${y + 4.8} ${R(w + belly)} ${y + 2.7}V${y + 3.6}Q1 ${y + 5.7} ${R(-w - 0.1)} ${y + 3.1}Z`} fill={PAL.silverShade} />
+    </>
+  );
+  return (
+    <>
+      <path d={d} fill={top} stroke={own && who === 'henk' ? PAL.navyRim : own && who === 'stranger' ? PAL.steelDark : undefined} strokeWidth="1.6" paintOrder="stroke" />
+      <path d={dim} fill={shade} opacity=".85" />
+      {side && own && who === 'bram' && (
+        <>
+          <path d="M1 -77.6C2.4 -72 5.4 -68 8.6 -64C9.6 -68 9.4 -72 7 -75.4L4.2 -77.8Z" fill={PAL.blue} />
+          <path d="M8.6 -64C9.2 -57 9 -50 8.4 -42.8" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
+          <path d="M-2.4 -77.2C-1.2 -66 -1.4 -54 -1.7 -43.6" fill="none" stroke={PAL.silver} strokeWidth="2.4" />
+          {band(-54.6)}
+        </>
+      )}
+      {side && own && who === 'henk' && (
+        <>
+          <path d="M8 -72C9.4 -60 9.8 -50 9 -42.8" fill="none" stroke={PAL.navyShade} strokeWidth="1.2" />
+          {band(-54)}
+        </>
+      )}
+      {side && own && who === 'amina' && <path d="M7.4 -73C7.8 -62 7.8 -50 8 -42.8" fill="none" stroke={PAL.greenShade} strokeWidth="1.2" />}
+      {side && own && who === 'jada' && (
+        <>
+          <path d={`M-1 -61C4 -62 7 -62.4 ${R(w + 0.6)} -62C${R(w)} -58 ${R(w)} -56 ${R(w)} -54C${R(w)} -51 ${R(h)} -48 ${R(h + 0.2)} -43.2Q0 -41.6 ${R(-h - 0.2)} -43.6C${R(-h)} -49 ${R(-w)} -52 ${R(-w)} -55C-6 -56 -2.4 -57 -1 -61Z`} fill={PAL.blue} />
+          <path d="M5 -61C6.4 -55 5.4 -49 4.8 -42.4Q7.6 -42.7 9.9 -43.2C9.8 -48 8.3 -51 8.3 -54C8.2 -56.4 8 -58 8 -61Z" fill={PAL.blueShade} opacity=".7" />
+          <path d="M-1.6 -77C-1 -71 .4 -66 1.4 -60.6M7.4 -75.4C8.6 -70 8.4 -66 7.8 -61.6" fill="none" stroke={PAL.blue} strokeWidth="2.4" />
+          <circle cx="7.4" cy="-61" r="1.2" fill={PAL.brass} />
+        </>
+      )}
+      {!side && own && who === 'bram' && (
+        <>
+          <path d="M-4 -77.6C-2.6 -72 -.2 -66 2.4 -61C3.4 -66 4.4 -72 4.2 -77.6Z" fill={PAL.blue} />
+          <path d="M2.4 -61C2.8 -55 2.8 -48 2.6 -42.6" fill="none" stroke={PAL.orangeShade} strokeWidth="1" />
+          <path d="M-7.6 -75.9C-6.4 -66 -6.2 -54 -6.6 -43M7.7 -75.2C7.4 -66 7.4 -54 7.6 -42.8" fill="none" stroke={PAL.silver} strokeWidth="2.3" />
+          {band(-54.6)}
+        </>
+      )}
+      {!side && own && who === 'henk' && (
+        <>
+          <path d="M2 -70C3.4 -60 3.2 -50 2.8 -42.6" fill="none" stroke={PAL.navyShade} strokeWidth="1.2" />
+          {band(-54)}
+          <path d="M5 -66.6H9.4V-62.4H5Z" fill={PAL.navyLight} />
+        </>
+      )}
+      {!side && own && who === 'amina' && (
+        <>
+          <path d="M1.4 -72C2.6 -62 2.4 -50 2 -42.4" fill="none" stroke={PAL.greenShade} strokeWidth="1.2" />
+          <path d="M-7 -50L-3.6 -48.4M8 -50L5.6 -48.4" stroke={PAL.greenShade} strokeWidth="1" strokeLinecap="round" />
+          <rect x="5" y="-67" width="4.2" height="3" rx=".5" fill={PAL.white} />
+        </>
+      )}
+      {!side && own && who === 'jada' && (
+        <>
+          <path d={`M-6.2 -62.4H8C8 -58 ${R(w)} -56 ${R(w)} -54C${R(w)} -51 ${R(h)} -48 ${R(h + 0.2)} -43.2Q0 -41.6 ${R(-h - 0.2)} -43.6C${R(-h)} -49 ${R(-w)} -52 ${R(-w)} -55C-7 -57 -6.2 -59 -6.2 -62.4Z`} fill={PAL.blue} />
+          <path d="M5 -61C6.4 -55 5.4 -49 4.8 -42.4Q7.6 -42.7 9.9 -43.2C9.8 -48 8.3 -51 8.3 -54C8.2 -56.4 8 -58 8 -61Z" fill={PAL.blueShade} opacity=".7" />
+          <path d="M-7.8 -75.9C-7 -71 -5.8 -66 -5 -61.6M7.8 -75.2C7.6 -70 7.2 -66 6.8 -61.6" fill="none" stroke={PAL.blue} strokeWidth="2.4" />
+          <circle cx="-4.8" cy="-61.2" r="1.2" fill={PAL.brass} /><circle cx="6.7" cy="-61.2" r="1.2" fill={PAL.brass} />
+          <path d="M-2 -57H4.4V-53.4Q1.2 -52 -2 -53.4Z" fill={PAL.blueShade} opacity=".6" />
+        </>
+      )}
+      {/* Folds: from the armpits, and where the cloth gathers at the waist */}
+      {fold(`M${R(-s + 1.6)} -66.4Q${R(-s + 3.4)} -65 ${R(-s + 5)} -65M${R(-w + 0.6)} -56.6Q${R(-w + 2.4)} -57.8 ${R(-w + 4)} -57.6M${R(-w + 0.6)} -49Q${R(-w + 3)} -50.6 ${R(-w + 4.6)} -50.4`, shade)}
+    </>
+  );
+}
+
+export const skinOf = (who: CharacterId | 'stranger') => SKIN[who === 'stranger' ? 'henk' : who];
+export const Hoofd = ({ size = 0.32, tilt = 0, children }: { size?: number; tilt?: number; children: ReactNode }) => (
+  <g transform={`${tilt ? `rotate(${r1(tilt)} 0 -76.4) ` : ''}translate(0 -76.4) scale(${size}) translate(-60 -96)`}>{children}</g>
+);

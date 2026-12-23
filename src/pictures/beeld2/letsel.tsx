@@ -17,7 +17,7 @@ export default {
       <Bust who="bram" x={60} y={126} scale={0.88} emotion="pain" bold />
       <InBust x={60} y={126} scale={0.88}>
         {/* Crossed plaster on his cheek */}
-        <g transform="translate(74 72)">
+        <g transform="translate(50 70) scale(.8)">
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(40)" />
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2" fill="#f0c48a" transform="rotate(-40)" />
         </g>

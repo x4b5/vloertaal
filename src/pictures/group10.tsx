@@ -1,5 +1,5 @@
 import type { JSX, ReactNode } from 'react';
-import { CastHead } from '../components/Characters';
+import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
@@ -171,7 +171,7 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
       <g clipPath={`url(#${id})`}>
         <g transform={`translate(${r1(px + pw / 2 - 60 * s)} ${r1(py + ph - 92 * s)}) scale(${r1(s * 100) / 100})`}>
           <path d="M18 134C18 108 36 96 60 96C84 96 102 108 102 134Z" fill={who === 'henk' ? PAL.navy : who === 'amina' ? PAL.green : who === 'bram' ? PAL.orange : PAL.sky} />
-          <CastHead who={who} expr="pleased" />
+          <Kop who={who} expr="pleased" />
         </g>
       </g>
       <Lines x={lx} y0={py + ph * 0.18} widths={[lw]} color={PAL.navy} width={Math.max(2.6, w * 0.06)} />
@@ -340,7 +340,7 @@ export default {
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
       <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
-        <CvSheet x={46} y={40} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
+        <CvSheet x={45} y={47} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
       ) }]} />
     </g>
   ),
@@ -396,7 +396,7 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={39.6} y={122} scale={0.64} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 63, y: 95, rotate: 14, scale: 0.5, elbow: [62, 121], hold: (
+      <Bust who="bram" look="l" x={39.6} y={122} scale={0.64} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 63, y: 95, rotate: 14, scale: 0.5, elbow: [62, 121], hold: (
         <Move kind="turn" turn={-25} at={[59, 84]}>
           <g transform="rotate(14 62 72)">
             <Phone x={54} y={54} w={16} h={30} />

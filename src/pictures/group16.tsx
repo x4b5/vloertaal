@@ -136,7 +136,7 @@ export default {
       <Move kind="from" dy={16} once>
         <Box x={44} y={46} w={34} h={22} depth={10} />
       </Move>
-      <Figure who="bram" x={30} y={104} s={0.94} step={0.2} expr="neutral" near={[[18, -58], [28, -62]]} far={[[6, -58], [20, -64]]} />
+      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[14, -58], [25.4, -62]]} far={[[14, -58], [22, -64]]} />
       <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[16, -58], [22, -62]]} />
       <Arrow from={[60, 38]} to={[60, 8]} color={PAL.sky} width={6} head={10} />
     </g>
@@ -148,9 +148,9 @@ export default {
   'w.knie': () => (
     <g>
       <Ground cx={62} cy={103} rx={50} ry={4} />
-      <Pose who="bram" x={36} y={74} s={1.16} lean={32} expr="pleased" gaze={[1, 0.4]}
+      <Pose who="bram" x={36} y={74} s={1.16} lean={52} expr="pleased" gaze={[1, 0.4]}
         near={[[7, 21], [-14, 21.6]]} far={[[21, -1], [22, 20.4]]} nearFoot={160}
-        nearArm={[[30, -3], [38, 15]]} farArm={[[24, -5], [31, 12]]}
+        nearArm={[[31, -3], [34, 13.6]]} farArm={[[27, -3], [27, 11]]}
       >
         {/* The tile he lays, in the row */}
         <path d="M28 25L33 19.6H56L51 25Z" fill={PAL.paper} />
@@ -159,7 +159,7 @@ export default {
         <path d="M2.6 15.6Q7.6 12.6 12.4 16.4L12.6 24.2Q7.6 25.6 2.8 24.2Z" fill={PAL.orange} />
         <path d="M9.6 14.8Q12.4 16 12.4 18.6L12.6 24.2Q11 24.8 9.8 24.8Z" fill={PAL.orangeShade} />
       </Pose>
-      <Tick x={96} y={30} r={17} />
+      <Tick x={102} y={24} r={14} />
     </g>
   ),
 
@@ -214,7 +214,7 @@ export default {
       <Ground cx={58} cy={105} rx={34} ry={4} />
       <Pose who="jada" x={54} y={64} s={1.02} lean={24} tilt={18} emotion="sad"
         near={[[8, 20], [9, 40.5]]} far={[[-2, 21], [-8, 39]]} farFoot={14}
-        nearArm={[[20, -8], [24, 10]]} farArm={[[12, -8], [16, 10]]} />
+        nearArm={[[14, -14], [15, -1]]} farArm={[[20, -9], [22, 3]]} />
       <path d="M92 28Q96 34 96 36A4 4 0 0 1 88 36Q88 34 92 28Z" fill={PAL.ice} />
       <path d="M100 42Q103 46.6 103 48A3 3 0 0 1 97 48Q97 46.6 100 42Z" fill={PAL.ice} />
       <path d="M66 14Q69 18.6 69 20A3 3 0 0 1 63 20Q63 18.6 66 14Z" fill={PAL.ice} />

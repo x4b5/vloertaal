@@ -12,7 +12,7 @@ export default {
   'w.opladen': '~X)^[s~X$rzsvtvvw2r5wrwststws:oymulrp6pynvjwlr~WSrLss5x1yx5u~Xzrsmtnwnwq+sxtvu8qwuswovosbqr17qusuvqvmuarnvntTrnpoppmqm~WeqiqkojlhemgpdVphlnkpjq~WXshwjvnwoyp',
   'w.pakket': '~Zm~X.xssuq~X*s%qvW2V5op~WeqMtMpWskqporZsPr~Wpqoso_S~X=q{t',
   'w.parkeren': '~X=+vsttxs=p,svovstu[q2uwztys;q~X=s<q8m1hxCq~Wmr~WlsKqlqmomkpkqUsNq~WDtQujunzo8q&s',
-  'w.planner': '~ZM~Xw%swtxzs7p~X)pwoumufsWrr=3rwtuxqvpumsDsjqoqnoqntmvo5qqYscOqmoooomqVtQqGtnvnzo ~X<~X>wrvsxuuuw2s5vvq2punsn1nxr1(zxuvvuwswt-ptjrps~WqtBppqirpprnsRtmtnwmxo&jsgmlnjnqpnrgvntewgvnvp',
+  'w.planner': '~ZM~Xw%swtxzs7p~X)pwoumufsWrr=3rwtuxqvpumsDsjqoqnoqntmvo5qqYscOqmoooomqVtQqGtnvnzo ~X=~X=zsyvwvu0rzpts9m8m0sx*0ywuxtxt,otjrps~WntEppqiroprntRvhzl4n5msfmkpkmnpmuVvhwmzn',
   'w.retour': '~X{twstvr6.p>t/qzszuzvxyw0u3s1qyl3g2ewMsAqStknolrnvkxpwr~YArzpvnsmsgoimnlp~WMpdsr4pvmunpbhYdonrptnwo ~X)~YU~Xts~X*rtsstr~Xsq.qtK#nqJp~WptLqopqpqZsHrapoun',
   'w.rijden': '~Yf=1r3u!z2x87150!v8us01trtnvpyrtsstp~Xrprdooormmsfwl1Z!c2WzfufrdrfodnknilaakimgemnrqsqxqtktjspqqpqfsM0pvttvsruqyjvpwVyazg3e3i2m4n ~Ya~X&ksgvezf4nzn3;twlzn1oys0u0z<sqmjamjkmilcljq ~Y8~Y7mrk0r,zo0l4gzfpl ~YB~Y7Xspw1731yu0urNjj',
   'w.route': '~Y]40r2wyyy31otssts>q~X=s.r6qt~WZ7orFhMmXvbvTypqqpqJsNq~WGtZ~X8a(x-xrktkxi0kyo',

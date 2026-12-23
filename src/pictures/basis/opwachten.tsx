@@ -14,7 +14,7 @@ export default {
       <rect x="15" y="35" width="28" height="70" fill={PAL.slate} />
       <Clock cx={29} cy={17} r={11} hour={9} minute={0} />
       {/* Bram in front of the door, his hand raised */}
-      <Figure who="bram" x={38} y={104} s={0.92} step={0} expr="pleased" near={[[19, -82], [22, -98]]} />
+      <Figure who="bram" x={38} y={104} s={0.92} step={0} expr="pleased" near={[[19, -82], [20.6, -96.4]]} />
       {/* The visitor walking up */}
       <Move kind="from" dx={36} once>
         <Figure who="stranger" x={88} y={104} s={0.92} step={0.8} left />
