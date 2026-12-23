@@ -179,6 +179,11 @@ hand of your own.
   finger that bends and every thumb is one curve (`digit` in the kit), and the palm runs in a curve into
   the wrist: no cut corners there, no thick stripes past the edge. The poses, boxes and holding points
   are the same.
+- **A hand that writes** is `<WritingHand>` and a **thumbs-up** is `<ThumbUp>` (`src/pictures/handwerk.tsx`,
+  23 December 2026), not a turned `Hand`: the owner found the pen in a `pinch` held in a strange way. Give
+  `WritingHand` the place of the pen's point; it brings its own pen.
+- **A tool in use shows what it works on**, away from the person's own body: the hammer comes down on a
+  nail ("werk"), never over his own shoulder.
 - **Proportions**: a hand from the wrist to the tip of the middle finger is about as long as the face
   of the person it belongs to (the face of a `Bust` at scale 0.76 is about 32: a hand at scale about
   0.65–0.75). A hand that comes in from the edge of the card on its own is about 40–55 long (scale

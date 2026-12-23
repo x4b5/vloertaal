@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, limb } from '../kit';
+import { PAL, SKIN, limb } from '../kit';
 import { ChildBust } from '../child';
+import { WritingHand } from '../handwerk';
 
 export default {
   // "de leerling": the student (at school) — a school child (the style-B child of child.tsx) with the straps of a backpack, at a
@@ -19,15 +20,9 @@ export default {
         <path d="M30 80H88L92 96H26Z" fill={PAL.white} />
         <path d="M59 80L59 96" stroke={PAL.mist} strokeWidth="1.6" />
         <path d="M33 85H54M32 90H52M65 85H84" stroke={PAL.line} strokeWidth="1.6" />
-        {/* The pencil between thumb and index finger (5 December 2026, pose "pinch"), the arm in her sleeve */}
-        {/* Her near arm rests on the desk: the upper arm from her shoulder, then the hand */}
-        <path d={limb([84, 79], [104, 76], 9, 8)} fill={PAL.skyShade} />
-        <g transform="rotate(14 71 88)">
-          <path d="M91 64L71 88" stroke={PAL.yellow} strokeWidth="5" />
-          <path d="M71 88L68 93L74 90Z" fill={PAL.ink} />
-          <path d="M91 64L94 60" stroke={PAL.redLight} strokeWidth="5" />
-          <Hand pose="pinch" x={90.9} y={71.6} rotate={-140} scale={0.55} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={24} />
-        </g>
+        {/* Her arm from the shoulder, the elbow on the desk, her hand writing with the pencil */}
+        <path d={limb([83, 78], [106, 90], 9, 9)} fill={PAL.skyShade} />
+        <WritingHand x={66} y={92} scale={0.52} rotate={-20} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={78} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       </g>
     );
   },

@@ -11,7 +11,7 @@ export default {
   'w.huurcontract': '~Yw7=rxtvyt7r>u&s,t%r-t/pvovktNtOrTuJtkooloJrVoLrWoLrVqYtmtoyo>r:n',
   'w.identiteitsbewijs': '~X#~Xw~Xys~YEqzuxwuzsxq~X@s<l1hwGr~WaqMtOpVshomnojqgsMqNs~Wiwjyn',
   'w.inhouden': '~ZI)vswu@>tvowoslrq>pvotmrUqLsopporGhqomsnwn[I ~X$~Xs)swtuwq~X_t>vn0ozr0uvWtlwllftmvqur#xuutuqti$ptnsnpolp1q6nxqrtyqxo2lyfwgqknnnmirhGqFtjqmnpmqasRqPsQqMvmvp-s',
-  'w.inschrijven': '~Yd8_syvuvsur9r~X@r*,r.tutsts!q-pwotosXsNqRss6ruetYrmqqprZ~WmsPqUslppoqnsWqNsowo:spQtOpRtPqZtkvnxp@t',
+  'w.inschrijven': '~Yd8_syvvyr:ykvqyxstpva8ruxsyt.#squr4wtt0vsyq*psWjqsorfmqnhoiweus4:q(svusts%q)pwluWsOq~V+sQqTslppoqnsWqNsowo:spQtOpRtPqZtkvnxp@t',
   'w.kamer': '~Yf!~Xrt~Xspxtwvuxs]q~X{pyuur+r2oznvju~WhrJq~Wos~WnpnqnnpmqSrjtoqkrdq~WCsRuiuozp!q_t',
   'w.meterstand': '~X##5ruttst+r#vtt1~XxqrmtnvosItmupuq5rwusurzr-vusurxxtwusn5guqtssuq~X;s)r8qta1pqqonums~WQqHtFpmqnnpmqmtLq~WTtmunxp2rrlsospvqrFum',
   'w.naambordje': '~Yg6vt[s5ruput.qvtutswr$tupus-suquqzr#tupur)rusuqus-suquq6qvptotksGqWsotopdq~WUsQqZspqqpr~WosQq~WEs~Wotq;q{t!p',

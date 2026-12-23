@@ -12,7 +12,7 @@ export default {
   'w.herkansing': '~Y@$vrturtl;pvnsjmoypyt2x00xxsxr3n0itiqfnkfgpmtkxouqwu2zz3v5r3l7h4iwbvdqcmmolkt/t(t38PvqyuuvruP~X1d2psppshXsHxPsnqppqmnopnpHnTpNlIsjtnuq/o*n~Xwnvuswwwwkmksn',
   'w.leerbedrijf': '~X>~Xy4xstr,~XvH4wstr,(Y+auq4xstr3r~X>s*r8q0qvns~WfsCpEtOpVsnpqoqTsNr~Wbtoxr*W9c',
   'w.leerdoel': '~Zcuvstvt/9wtsruX$psnqhfW+040!u2r5o+l7j1h4c21/qwmupsnphWavRrj6muprmppnrpydXfdfjejYoesXvXwe0f5eylzo6m/p8t0t5y3z/Xmkrpso/W',
-  'w.leerling': '~Yd75s1w1217zq0vwxuzq3qynxjyoqoppumsn1nwjxjvrzwtsu1vupvqvutvxt(Xwpwu4!o0ptkuaupttx*qvsuutwrwq!qvmt~Wlr~WhrAsLpUsnqpnqQukxp*stjxixk2mvlxqvu1ototqtrrgknjlmmnjmqoomtjkmgpguixi0nzswh0i4i',
+  'w.leerling': '~Yd75s1w1217zq0vwxuzq3qynxjyoqoppumsn1nwjxjvrzwtsuxuxfuqxvstoxtttvzs+1uq1rts<sttr%pterq$pwnscs~WerNqEsIpSsnqpmqRukxp*stjxixk2mvlxqvu1ototqtrrgknjlmmnjmqoomtjkmgpguixi0nzswh0i4i',
   'w.portfolio': '~Ya?vtttvpur*u?uxtvxp33swtsvsvq-vstutwn^p:p6owmtmr~WLr~WhsQpYslpomoXpHnMukxoq~Wpsmunxp0svn&m',
   'w.praktijkopleider': '~Y#1zr4t4wxvzzy3u1t2q8i+mxmweyuwvyu8tstur2pvmsnzlzr1-0yxw0t&pt~Wnr~WmscqpptSwivoyn&jqhnlnhnqpnrgsouqrdujunkogkgcniojqirfyXvkwl1k3m ~Xz~Yjyqxtzvz0uwu0r3n0otqwptnqmzr3+vyuvuuwtwt3qzptCr~Wjroprjsfwi0m#lqfmkoropqpsonopjrftjulumxm',
   'w.school': '~Yf!yt~X6~Xt<$zytvqvptctq>s-q.qt~WlsApHt~WkppTtPq~Wncrnppntn#a$b$Z%c4g',

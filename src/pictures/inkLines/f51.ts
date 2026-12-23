@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.accuboor': '~Ym_~X2q0s0wwvuxu0s2p5n2mylujthru{7sxvtvr3pusur/pwnt~WAqkroqqoposYopqnrfsnuoxq7roZlrppnlqfsllqlpopnmXropopqoqiSsoqnoqltmtovq&srjumvp!rujxnxq',
-  'w.aftekenen': '~Z!-trstr[rzluornqqra8h0r6qt~Wg~X&~WZrRqHtpqqprXsnsp0h7Vsotp%Mupvr;t-q5N5Supur1wttswk4vstnuqvqvt3oqmtn0m',
+  'w.aftekenen': '~ZY~X!vtttuusvqtg0j01stw.%vtupurstp^psdkqneopumtgvfrgnT:qrArZrSqLtlqqisa4b4Zsotp$Mvp@t~Xyq#Yzh',
   'w.baksteen': '~X-~YJ^t~Xtp~X3ssur#q#Z7R/isZs~WDqEspqqntA{G',
   'w.bevestigen': '~ZY/xrwswuxww0t4qxpzkzkvlseqs.r~Xxp;V/muoqEqtzqtnsJuooqhWqcqSsppqJsPq~WFrS*V~Xxt=p=t(q',
   'w.bitje': '~Y{@~Xruuuruqttvqti4f4h3psdlT2j)ZzWzN6cxmrVjbLpkvlzY>c2luq%g5m&2$gxd ~Ze~Y1wrwu0+p1pwluZybymrkoV0pwntltnphavi0muqut!htlvm$g',

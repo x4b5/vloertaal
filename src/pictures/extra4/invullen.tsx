@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Move, PAL, SKIN } from '../kit';
+import { WritingHand } from '../handwerk';
 
 const TINT = '#e3f5ff';
 
@@ -37,15 +38,7 @@ export default {
       </Move>
       <Move kind="from" dx={-26}>
         {/* The pen, its tip on the end of the written line */}
-        <g transform="translate(53 67) rotate(38.8)">
-          <path d="M0 0L9 -4V4Z" fill={PAL.mist} />
-          <path d="M0 0L3 -1.4V1.4Z" fill={PAL.ink} />
-          <rect x="9" y="-4.2" width="44" height="8.4" rx="2" fill={PAL.blue} />
-          <rect x="9" y="0.8" width="44" height="3.4" rx="1.4" fill={PAL.blueShade} />
-          <rect x="50" y="-4.6" width="9" height="9.2" rx="2.4" fill={PAL.slate} />
-        </g>
-        {/* The pen between thumb and index finger (5 December 2026, pose "pinch"), the arm in from the right */}
-        <Hand pose="pinch" x={101.2} y={77.3} rotate={-78} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={30} mirror />
+        <WritingHand x={53} y={67} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       </Move>
     </g>
   ),
