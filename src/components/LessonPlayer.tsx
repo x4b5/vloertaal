@@ -38,7 +38,7 @@ import { deviceLabel, firstReportHint, reportAsks, reportMail } from '../lib/rep
 import { dutchUi } from '../lib/track';
 import { CoachNl } from './CoachNl';
 import { sayingQuestion } from '../content/sayings';
-import { chatWhy } from '../lib/tips';
+import { chatWhy, cutDutch } from '../lib/tips';
 import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
 import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/resume';
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
@@ -351,7 +351,7 @@ export function WhyLine({ why, lang, rtl }: { why: Bilingual; lang?: HelpLanguag
         {/* The coach's Dutch line (the "NL" button in a lesson). */}
         {why.lang?.code !== 'nl' && <CoachLine nl={why.nl} />}
       </div>
-      <HelpSay text={why.help} lang={lang} />
+      <HelpSay text={why.help} lang={lang} cut={cutDutch()} />
     </div>
   );
 }
@@ -1256,7 +1256,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       {clampAt.length > 0 && (
         <p className="feedback-verb">
           <NlPair nlFirst nl={withBen ? 'Klaar: heb of ben op plek 2, het werkwoord aan het eind. Ben bij gaan, komen en beginnen, en als je naar een andere plek gaat.' : 'Klaar: heb of ben op plek 2, het werkwoord aan het eind.'} nlClass="feedback-verb-nl" text={withBen ? joinUi(ui('pastRule', lang), ui('pastRuleBen', lang)) : ui('pastRule', lang)} />
-          <HelpSay text={lang ? (withBen ? `${lang.ui.pastRule} ${lang.ui.pastRuleBen}` : lang.ui.pastRule) : undefined} lang={lang} />
+          <HelpSay text={lang ? (withBen ? `${lang.ui.pastRule} ${lang.ui.pastRuleBen}` : lang.ui.pastRule) : undefined} lang={lang} cut={cutDutch({ words: ['heb', 'ben', 'gaan', 'komen', 'beginnen'] })} />
         </p>
       )}
     </div>

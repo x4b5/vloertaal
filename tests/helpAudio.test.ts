@@ -4,6 +4,7 @@ import { renderToStaticMarkup } from 'react-dom/server';
 import { afterAll, beforeAll, beforeEach, describe, expect, it, vi } from 'vitest';
 import { getHelpLanguage, ui } from '../src/i18n/all';
 import { languageMeta } from '../src/i18n/meta';
+import { helpParts } from '../src/lib/helpParts';
 import type { HelpLanguage, LangCode } from '../src/i18n/types';
 import { FIRST_PAGES, HELP_CLIP_KEYS, helpClipList, helpClipsFor } from '../scripts/help-clips-list';
 // @ts-expect-error: a plain .mjs script without types
@@ -179,13 +180,28 @@ describe('the phone\'s voice for the tips (the owner, 23 December 2026)', () => 
 
   it('a Dutch key term is said by the Dutch voice, the rest by the help language\'s', () => {
     synth.voices = [v('ar-001', 'Majed'), v('nl-NL', 'Xander')];
-    audio.speakHelp('اطلب مرجعاً (referentie). احتفظ بعقدك.', 'ar', ['referentie']);
+    audio.speakHelp('اطلب مرجعاً (referentie). احتفظ بعقدك.', 'ar', (t) => helpParts(t, ['referentie']));
     expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['ar-001', 'اطلب مرجعاً'], ['nl-NL', 'referentie'], ['ar-001', 'احتفظ بعقدك.']]);
+  });
+
+  it('a Dutch sentence in quotes is said by the Dutch voice, a word like it outside quotes is not', () => {
+    synth.voices = [v('en-GB', 'Daniel'), v('nl-NL', 'Xander')];
+    audio.speakHelp('Your new supervisor says: "Zeg maar jij, hoor!" What does she mean?', 'en', (t) => helpParts(t, [], ['Zeg maar jij, hoor']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['en-GB', 'Your new supervisor says:'], ['nl-NL', 'Zeg maar jij, hoor!'], ['en-GB', 'What does she mean?']]);
+    synth.spoken = [];
+    audio.speakHelp('Do you want half? Say "half".', 'en', (t) => helpParts(t, [], ['half', 'want']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['en-GB', 'Do you want half? Say'], ['nl-NL', 'half']]);
+  });
+
+  it('a web address stays whole, and an Arabic article may stand against the Dutch', () => {
+    synth.voices = [v('ar-001', 'Majed'), v('nl-NL', 'Xander')];
+    audio.speakHelp('اطلب الـVCA على uwv.nl.', 'ar', (t) => helpParts(t, ['VCA', 'UWV']));
+    expect(synth.spoken.map((u) => [u.lang, u.text])).toEqual([['ar-001', 'اطلب الـ'], ['nl-NL', 'VCA'], ['ar-001', 'على uwv.nl.']]);
   });
 
   it('no Dutch voice on the phone: the whole text in one voice', () => {
     synth.voices = [v('en-GB', 'Daniel')];
-    audio.speakHelp('Ask for a reference (referentie).', 'en', ['referentie']);
+    audio.speakHelp('Ask for a reference (referentie).', 'en', (t) => helpParts(t, ['referentie']));
     expect(synth.spoken.map((u) => u.text)).toEqual(['Ask for a reference (referentie).']);
   });
 });
