@@ -243,3 +243,19 @@ Uit de SEO/GEO-check van 10 november: de basis was sterk, maar elke hulptaal had
 - Alles opnieuw sturen, veranderd of niet: Actions › IndexNow › Run workflow, vink "Alle pagina's" aan.
 
 **Webfilters (10 november 2026).** Op een werklaptop blokkeerde Microsoft Defender vloertaal.nl, omdat de site nog geen categorie had. Begeleiders en werkgevers lopen daar ook tegenaan. Hoe je vloertaal.nl bij elk filterbedrijf de categorie *Education* geeft, staat met een checklist in `docs/webfilters.md`.
+
+## Ook voor wie alleen beter Nederlands wil, in elke hulptaal (23 december 2026)
+
+De vraag van Xavier: ook mensen vinden die niet voor werk zoeken, maar gewoon hun Nederlands willen verbeteren, in hun eigen taal. Wat ontbrak: elke pagina ging over werk, de woordenlijsten stonden alleen op Nederlandse pagina's, en de titels gebruikten het woord van de app in plaats van het woord waarop mensen zoeken. Tests: `tests/learnPages.test.ts`.
+
+- **`/nederlands-leren/` en `/<taal>/learn-dutch/`** (16 pagina's, `src/lib/learnPages.ts`, teksten in `src/content/learn.ts`): wat je oefent, vier stappen om je Nederlands te verbeteren, en zes vragen met antwoord (ook als `FAQPage`). Eerlijk over het niveau: van nul naar A1, op weg naar A2, geen examentraining, en een cursus blijft nodig.
+- **`/<taal>/learn-dutch/<onderwerp>/`** (33 onderwerpen × 15 talen = 495 pagina's): woorden, zinnen en gesprekjes, Nederlands naast de vertaling uit de app. De keuze staat in `src/lib/wordTopics.ts`: 25 onderwerpen en de 8 grootste sectoren, niet alles. Google waarschuwt voor veel pagina's met weinig waarde; er staan er al ruim 4.700. Onderwerpen over rechten wachten op de controle door een expert.
+- **Titels en beschrijvingen van `/pl/`, `/ar/` …** zijn nu geschreven voor zoekers. Dit vervangt de tabel "Nog te doen: zoekwoorden in de eigen taal" hierboven. De kop op de pagina bleef de tagline van de app.
+- **Zoekwoord en appwoord**: Pools *holenderski* (app: *niderlandzki*), Bulgaars *холандски* (*нидерландски*), Spaans *holandés* (*neerlandés*), Portugees *holandês* (*neerlandês*). Oekraïens, Turks, Duits en Dari noemen het tweede woord (*голландська*, *Felemenkçe*, *Holländisch*, *هلندی*) in de beschrijving. Elke pagina legt uit dat het dezelfde taal is. Gekozen op basis van wat andere sites in de zoekresultaten gebruiken en taalkennis, niet op gemeten zoekvolume.
+- **hreflang**: elke versie van een pagina noemt alle andere, ook de Nederlandse onderwerp- en sectorpagina's.
+- **AI-zoekmachines**: een vraag erbij op de voorpagina ("Kan ik mijn Nederlands verbeteren als ik geen werk zoek?"), en `llms.txt` noemt de nieuwe pagina's.
+
+**Nog te doen (Xavier):**
+- De teksten in `src/content/learn.ts` laten nalezen door moedertaalsprekers, Tigrinya en Somalisch eerst. Ze zijn met AI geschreven; op elke pagina in een hulptaal staat dat de vertaling nog niet gecontroleerd is.
+- Search Console en Bing (stap 1), als dat nog niet gedaan is. Na 4 tot 6 weken per taal kijken op welke woorden mensen komen.
+- Links van andere sites (stap 6): dat weegt nu het zwaarst.

@@ -71,9 +71,9 @@ describe('/llms.txt', () => {
     expect(txt.startsWith('# Vloertaal\n\n> ')).toBe(true);
   });
 
-  it('links every page of the sitemap (the tips through their list per language)', () => {
+  it('links every page of the sitemap (the tips and the word lists through their list per language)', () => {
     for (const p of PAGES) {
-      if (/^\/[a-z]{2,3}\/tip\/[^/]+\/$/.test(p)) expect(txt).toContain(`(https://vloertaal.nl${p.replace(/[^/]+\/$/, '')})`);
+      if (/^\/[a-z]{2,3}\/(tip|learn-dutch)\/[^/]+\/$/.test(p)) expect(txt).toContain(`(https://vloertaal.nl${p.replace(/[^/]+\/$/, '')})`);
       else if (p === '/intro/' || p === '/nieuw/' || p === '/') expect(txt).toContain(`https://vloertaal.nl${p})`);
       else expect(txt).toContain(`(https://vloertaal.nl${p})`);
     }

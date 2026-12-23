@@ -4,6 +4,8 @@ export const COACH_PATH = '/voor-begeleiders/';
 /** The short page a poster points to: the question, what Vloertaal is and why (noindex, not in the sitemap). */
 export const ASK_PATH = '/meekijken/';
 export const TOPICS_PATH = '/onderwerpen/';
+/** Learn or improve Dutch, for work or not (src/lib/learnPages.ts); in the other languages /pl/learn-dutch/ … */
+export const LEARN_PATH = '/nederlands-leren/';
 
 /** The app's link to a topic (src/lib/unitLink.ts): "?unit=pay" for u.pay. */
 export const appLink = (unitId: string) => `/?unit=${encodeURIComponent(unitId.slice(2))}`;

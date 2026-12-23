@@ -27,10 +27,11 @@ export const STYLE = `
   .lead { margin: 0 0 8px; }
   ul.words { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
   ul.words li { padding: 4px 10px; border: 1px solid var(--line); border-radius: 8px; }
-  ul.lines { margin: 0; padding-inline-start: 1.2em; }
-  ul.lines li { margin: 4px 0; }
+  ul.lines, ol.lines { margin: 0; padding-inline-start: 1.2em; }
+  ul.lines li, ol.lines li { margin: 4px 0; }
   table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
   th, td { padding: 6px 8px; border: 1px solid var(--line); text-align: start; vertical-align: top; }
+  table.pairs { table-layout: fixed; }
   details.drawer { margin: 0 0 16px; }
   details.drawer > summary { cursor: pointer; padding: 14px 20px; background: var(--card); border: 2px solid var(--line); border-radius: 12px; font-size: 1.2rem; font-weight: 700; }
   details.drawer[open] > summary { margin-bottom: 12px; }
