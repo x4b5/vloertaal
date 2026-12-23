@@ -7,7 +7,7 @@ import { units } from '../src/content/curriculum';
 import { getHelpLanguage, helpLanguages, ui } from '../src/i18n/all';
 import { uiNl } from '../src/i18n/nl';
 import { uiEn } from '../src/i18n/types';
-import { NUDGE_AGAIN, NUDGE_FIRST, NUDGE_KEY, nudgeClosed, nudgeDue, nudgeEnv, nudgeRecord, nudgeShown, progressAtRisk, type NudgeEnv } from '../src/lib/backupNudge';
+import { NUDGE_AGAIN, NUDGE_FIRST, NUDGE_KEY, nudgeClosed, nudgeDue, nudgeEnv, nudgeRecord, progressAtRisk, type NudgeEnv } from '../src/lib/backupNudge';
 import { backupName, canShareBackup, sendBackup } from '../src/lib/backupShare';
 import { PERSIST_ANSWER_KEY, keepStorageAgain, persistAnswer, persistStorage } from '../src/lib/install';
 import { backupFile, emptyProgress, knownLessons, mergeBackup, parseBackup, replaceWithBackup, type Progress } from '../src/lib/progress';
@@ -120,30 +120,20 @@ describe('when the card comes, and when not', () => {
     expect(nudgeDue(500, null, false)).toBe(false);
   });
 
-  it('once: shown, it stays on the home until a tap or the next lesson, then waits many lessons', () => {
-    nudgeShown(3);
-    expect(nudgeRecord()).toEqual({ at: 3, closed: false });
-    // Back on the home before the next lesson: still there.
-    expect(nudgeDue(3, nudgeRecord(), true)).toBe(true);
-    // Left for a lesson without a tap: gone.
-    expect(nudgeDue(4, nudgeRecord(), true)).toBe(false);
-    expect(nudgeDue(3 + NUDGE_AGAIN - 1, nudgeRecord(), true)).toBe(false);
-    // Many lessons later: once more.
-    expect(nudgeDue(3 + NUDGE_AGAIN, nudgeRecord(), true)).toBe(true);
-    expect(NUDGE_AGAIN).toBeGreaterThanOrEqual(20);
-  });
-
-  it('a second mount for the same lessons does not move the record', () => {
-    nudgeShown(3);
-    nudgeShown(3);
-    expect(nudgeRecord()).toEqual({ at: 3, closed: false });
+  it('not answered: it stays, also after the next lesson (the line is not in the lesson\'s place)', () => {
+    expect(nudgeDue(4, nudgeRecord(), true)).toBe(true);
+    // A record from before 23 December 2026, shown and never answered.
+    store.set(NUDGE_KEY, JSON.stringify({ at: 3, closed: false }));
+    expect(nudgeDue(4, nudgeRecord(), true)).toBe(true);
   });
 
   it('tapped (Bewaar nu or Later): gone at once, back only after many lessons', () => {
-    nudgeShown(3);
     nudgeClosed(3);
+    expect(nudgeRecord()).toEqual({ at: 3, closed: true });
     expect(nudgeDue(3, nudgeRecord(), true)).toBe(false);
+    expect(nudgeDue(3 + NUDGE_AGAIN - 1, nudgeRecord(), true)).toBe(false);
     expect(nudgeDue(3 + NUDGE_AGAIN, nudgeRecord(), true)).toBe(true);
+    expect(NUDGE_AGAIN).toBeGreaterThanOrEqual(20);
   });
 
   it('a backup made in Settings (before the card) also counts', () => {
@@ -159,16 +149,15 @@ describe('when the card comes, and when not', () => {
     expect(nudgeRecord()).toBeNull();
     vi.stubGlobal('localStorage', { getItem: () => { throw new Error('blocked'); }, setItem: () => { throw new Error('blocked'); } });
     expect(nudgeRecord()).toBeNull();
-    expect(() => nudgeShown(3)).not.toThrow();
     expect(() => nudgeClosed(3)).not.toThrow();
   });
 });
 
-describe('the card on the home', () => {
+describe('the card on its page', () => {
   const draw = (lang?: ReturnType<typeof getHelpLanguage>) =>
-    renderToStaticMarkup(createElement(BackupNudge, { lang, lessons: 3, onKeep: () => {}, onLater: () => {} }));
+    renderToStaticMarkup(createElement(BackupNudge, { lang, onKeep: () => {}, onLater: () => {} }));
 
-  it('has two buttons (with "Ander onderwerp" under it: three), in every language', () => {
+  it('has two buttons, in every language', () => {
     for (const l of [undefined, getHelpLanguage('nl'), ...helpLanguages]) {
       const html = draw(l);
       expect(html.match(/<button/g)?.length, l?.code).toBe(2);

@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: "Maanta ku celi", // nieuw, nalezen // nagelezen AI 28 nov
     reviewTodayN: { one: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo", other: "Erayada aad mar kale ku celcelinayso: {n} · dhowr daqiiqo" }, // nieuw, nalezen // nagelezen AI 28 nov
     notSureYet: "Weli ma hubo", // nieuw, nalezen // nagelezen AI 28 nov
+    lifeChoice: 'Waxaan u baranayaa nolol maalmeedka', // nieuw, nalezen
+    countryLiveTitle: 'Dalkee ayaad ku nooshahay?', // nieuw, nalezen
     sectorLogistics: "Saadka iyo bakhaarka", // nieuw, nalezen // nagelezen AI 28 nov
     sectorConstruction: "Dhismaha", // nieuw, nalezen // nagelezen AI 28 nov
     sectorProduction: "Wax soo saarka", // nieuw, nalezen // nagelezen AI 28 nov

@@ -9,10 +9,10 @@ const pad = (n: number) => String(n).padStart(2, '0');
 const key = (d: Date) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 const words = ['w.hallo', 'w.goedemorgen', 'w.dankjewel', 'w.ja', 'w.nee'];
 
-/** Today's review, stopped at the rest halfway: the shortest way to a result. */
+/** Today's review of a learner who practised on an earlier day (no part on the first day), stopped at the rest halfway: the shortest way to a result. */
 async function review(page: Page, story: unknown): Promise<string> {
   const today = key(new Date());
-  await openAsLearner(page, { completed: { 'l.hello': { best: 1, times: 1 } }, cards: Object.fromEntries(words.map((id) => [id, { box: 1, due: today }])), story });
+  await openAsLearner(page, { completed: { 'l.hello': { best: 1, times: 1 } }, cards: Object.fromEntries(words.map((id) => [id, { box: 1, due: today }])), lastDay: '2020-01-01', story });
   await tapUntilChanged(page, page.locator('.home3 .daily-due'));
   const done = page.locator('.breather-done');
   for (let i = 0; i < 60 && !(await done.isVisible()); i++) await lessonStep(page);

@@ -275,19 +275,22 @@ function defineStates(LANG) {
   add('flow:home-new', '/', (p) => realHome(p), { expect: '.home3' });
   add('flow:home-quiet', '/', (p) => realHome(p, { quiet: true }), { expect: '.sound-off-mark' });
   // "Bewaar je voortgang" (src/components/BackupNudge.tsx): 3 lessons done on a phone whose browser
-  // said no to keeping the storage: the card in the block's place ([Bewaar nu] [Later], "Ander
-  // onderwerp"); Later closes it; Bewaar nu opens Settings › Bewaar je voortgang (with a share sheet).
+  // said no to keeping the storage: a line under the next lesson; it opens the card on its own page
+  // ([Bewaar nu] [Later], the back arrow); Later closes it; Bewaar nu opens Settings › Bewaar je voortgang (with a share sheet).
   const atRisk = async (p) => {
     await p.evaluate(() => localStorage.setItem('vloertaal:persist', 'denied'));
     await realHome(p, { completed: { 'l.hello': { best: 1, times: 1 }, 'l.people': { best: 1, times: 1 }, 'l.understand': { best: 1, times: 1 } } });
   };
-  add('flow:bewaar-home', '/', atRisk, { expect: '.home-offer .bewaar-card .bewaar-go' });
+  const toBewaar = async (p) => { await atRisk(p); await tap(p, '.offer-line-nudge'); await settle(p); };
+  add('flow:bewaar-home', '/', atRisk, { expect: '.home3 .rb-current ~ .offer-line-nudge' });
+  add('flow:bewaar-page', '/', toBewaar, { expect: '.offer-page .bewaar-card .bewaar-go' });
   // Stap 3: "Wil je ook de werkregels leren?" (src/components/BridgeOffer.tsx), most of the course done.
-  add('home:bridge', shot('bridge'), null, { expect: '.home-offer .bridge-card .bridge-go' });
-  add('home:bridge-later', shot('bridge'), async (p) => { await tap(p, '.bridge-later'); await settle(p); }, { expect: '.home3:not(.home-offer)' });
-  add('flow:bewaar-later', '/', async (p) => { await atRisk(p); await tap(p, '.bewaar-later'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('home:bridge', shot('bridge'), null, { expect: '.home3 .rb-current ~ .offer-line-bridge' });
+  add('home:bridge-page', shot('bridge&state=page'), null, { expect: '.offer-page .bridge-card .bridge-go' });
+  add('home:bridge-later', shot('bridge&state=page'), async (p) => { await tap(p, '.bridge-later'); await settle(p); }, { expect: '.home3:not(:has(.offer-line))' });
+  add('flow:bewaar-later', '/', async (p) => { await toBewaar(p); await tap(p, '.bewaar-later'); await settle(p); }, { expect: '.home3 .bay-now' });
   add('flow:bewaar-go', '/', async (p) => {
-    await atRisk(p);
+    await toBewaar(p);
     await p.evaluate(() => { navigator.share = () => Promise.resolve(); navigator.canShare = () => true; });
     await tap(p, '.bewaar-go'); await settle(p);
   }, { expect: '.waybill .keep-hint-share' });
@@ -815,8 +818,8 @@ function defineStates(LANG) {
   // page it opens (since 4 November 2026: the card no longer takes the lesson's place), a question
   // of each part (and one picked: no colour, no Continue), the speaking task, both results, its
   // Settings page, and the real way from a new learner's home into the test.
-  add('toets:offer', shot('toets&state=offer'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-instap' });
-  add('toets:offer-eind', shot('toets&state=offer-eind'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-eind' });
+  add('toets:offer', shot('toets&state=offer'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-instap' });
+  add('toets:offer-eind', shot('toets&state=offer-eind'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-eind' });
   add('toets:offer-page', shot('toets&state=offer-page'), null, { voices: true, expect: '.toets-offer-page .toets-offer-instap .toets-do' });
   add('toets:offer-eind-page', shot('toets&state=offer-eind-page'), null, { expect: '.toets-offer-page .toets-offer-eind .toets-do' });
   add('toets:offer-open', shot('toets&state=offer'), async (p) => { await tap(p, '.toets-line-home'); await settle(p); }, { expect: '.toets-offer-page .chrome-back' });
@@ -870,7 +873,7 @@ function defineStates(LANG) {
   const afterFirst = { toets: undefined, completed: { 'l.hello': { best: 1, times: 1 } }, cards: { 'w.hallo': { box: 1, due: tomorrow }, 'w.ja': { box: 1, due: tomorrow } } };
   const toToetsPage = async (p) => { await realHome(p, afterFirst); await tap(p, '.toets-line-home'); await settle(p, 900); };
   add('flow:toets-none-first', '/', (p) => realHome(p, { toets: undefined }), { expect: '.home3 .bay-now' });
-  add('flow:toets-offer', '/', (p) => realHome(p, afterFirst), { expect: '.home3:not(.home-offer) .rb-current ~ .toets-line-instap' });
+  add('flow:toets-offer', '/', (p) => realHome(p, afterFirst), { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .toets-line-instap' });
   add('flow:toets-page', '/', toToetsPage, { expect: '.toets-offer-page .toets-do' });
   add('flow:toets-page-back', '/', async (p) => { await toToetsPage(p); await tap(p, '.chrome-back'); await settle(p, 900); }, { expect: '.home3 .toets-line-home' });
   add('flow:toets-page-phone-back', '/', async (p) => { await toToetsPage(p); await p.goBack(); await settle(p, 900); }, { expect: '.home3 .toets-line-home' });
@@ -949,10 +952,11 @@ function defineStates(LANG) {
 /** The notice's states, in both tracks (the shot's `lang` is the configuration's). */
 function meldingStates(add, shot) {
   // With device voices: the Dutch speaker and the help language's read-aloud are on the card.
-  add('melding:home', shot('melding'), null, { voices: true, expect: '.home-offer .notice-card .notice-ok' });
-  add('melding:ok', shot('melding'), async (p) => { await tap(p, '.notice-ok'); await settle(p); }, { expect: '.home3 .bay-now' });
-  add('melding:more', shot('melding'), async (p) => { await tap(p, '.notice-more'); await settle(p); }, { expect: '.news .chrome-back' });
-  add('melding:back', shot('melding'), async (p) => { await tap(p, '.notice-more'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('melding:home', shot('melding'), null, { expect: '.home3 .rb-current ~ .offer-line-notice' });
+  add('melding:page', shot('melding&state=page'), null, { voices: true, expect: '.offer-page .notice-card .notice-ok' });
+  add('melding:ok', shot('melding&state=page'), async (p) => { await tap(p, '.notice-ok'); await settle(p); }, { expect: '.home3 .bay-now' });
+  add('melding:more', shot('melding&state=page'), async (p) => { await tap(p, '.notice-more'); await settle(p); }, { expect: '.news .chrome-back' });
+  add('melding:back', shot('melding&state=page'), async (p) => { await tap(p, '.notice-more'); await settle(p); await tap(p, '.chrome-back'); await settle(p); }, { expect: '.home3 .bay-now' });
   add('melding:be', shot('melding&country=be'), null, { expect: '.home3 .bay-now' });
   add('melding:new', shot('melding&state=new'), null, { expect: '.home3 .bay-now' });
   // "Gelukt?" a day after the work sentence (since 4 November 2026, verbeterplan fase 2): a line
@@ -961,8 +965,8 @@ function meldingStates(add, shot) {
   // arrow; "Nog niet" gives the home without the line, Back keeps it. With words due there is
   // no room: the line waits. Since 5 November 2026 "Ja, gelukt" first gives a short moment
   // (Bram: "Al 4 zinnen gelukt op het werk", one button Verder), then the home without the line.
-  const noLine = '.home3:not(.home-offer):not(:has(.gelukt-line)) .bay-now';
-  add('gelukt:home', shot('gelukt'), null, { expect: '.home3:not(.home-offer) .rb-current ~ .gelukt-line' });
+  const noLine = '.home3:not(:has(.offer-line)):not(:has(.gelukt-line)) .bay-now';
+  add('gelukt:home', shot('gelukt'), null, { expect: '.home3:not(:has(.offer-line)) .rb-current ~ .gelukt-line' });
   add('gelukt:page', shot('gelukt&state=page'), null, { voices: true, expect: '.gelukt-page .gelukt-card .notice-ok' });
   add('gelukt:open', shot('gelukt'), async (p) => { await tap(p, '.gelukt-line'); await settle(p); }, { voices: true, expect: '.gelukt-page .gelukt-card .notice-ok' });
   add('gelukt:ja', shot('gelukt'), async (p) => { await tap(p, '.gelukt-line'); await settle(p); await tap(p, '.gelukt-card .notice-ok'); await settle(p); }, { expect: '.gelukt-done-page .gelukt-done-go' });

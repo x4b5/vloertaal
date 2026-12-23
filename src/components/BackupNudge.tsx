@@ -1,7 +1,5 @@
-import { useEffect } from 'react';
 import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
-import { nudgeShown } from '../lib/backupNudge';
 import { HelpSay } from './HelpSay';
 import { CrateIcon } from './Icons';
 import { NlPair } from './NlPair';
@@ -18,11 +16,9 @@ export const NUDGE_NL = 'Je telefoon kan je voortgang soms wissen. Bewaar daarom
  * language, then [Bewaar nu] (Settings › "Bewaar je voortgang") and [Later]; with "Ander
  * onderwerp" under it, three things to tap.
  */
-export function BackupNudge({ lang, lessons, onKeep, onLater }: { lang?: HelpLanguage; lessons: number; onKeep: () => void; onLater: () => void }) {
+export function BackupNudge({ lang, onKeep, onLater }: { lang?: HelpLanguage; onKeep: () => void; onLater: () => void }) {
   const rtl = lang?.dir === 'rtl';
   const text = ui('bewaarNudge', lang);
-  // Shown: remembered once, so it does not come back after the next lesson.
-  useEffect(() => { nudgeShown(lessons); }, [lessons]);
   return (
     <section className="notice-card bewaar-card" aria-labelledby="bewaar-title" dir={rtl ? 'rtl' : undefined}>
       <div className="notice-head">

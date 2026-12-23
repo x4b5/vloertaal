@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { stillMotion } from '../lib/calm';
-import { NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
+import { LIFE, NOT_SURE, sectorGroups, sectors, type SectorChoice } from '../content/sectors';
 import { REGIONS, regionMetaOf, regionsOn, type RegionChoice } from '../content/regio';
 import { ensureLanguage, hasGender, isLanguageLoaded, langTag, mapText, said, saidLang, ui, type Bilingual } from '../i18n';
 import type { Gender, HelpLanguage, UiCode } from '../i18n/types';
@@ -375,7 +375,7 @@ export function Settings({
       case 'gender': return progress.gender ? <Value text={say(progress.gender === 'f' ? 'genderWoman' : progress.gender === 'm' ? 'genderMan' : 'genderNone')} /> : null;
       case 'sector': {
         const s = sectors.find((x) => x.id === progress.sector);
-        return progress.sector ? <Value text={say(s ? s.key : NOT_SURE.key)} /> : null;
+        return progress.sector ? <Value text={say(s ? s.key : progress.sector === 'life' ? LIFE.key : NOT_SURE.key)} /> : null;
       }
       case 'region': {
         const r = regionMetaOf(progress.region);
@@ -509,13 +509,14 @@ export function Settings({
       case 'gender':
         return <GenderPicker current={progress.gender} lang={lang} onPick={(g) => { onGender(g); answered(); }} />;
       case 'sector':
-        // A list (one kind of row): the three kinds of work, then "Weet ik nog niet" ('none').
+        // A list (one kind of row): the three kinds of work, then "Weet ik nog niet" ('none'); in the language course "Ik leer voor het dagelijks leven" ('life') first.
         return (
           <SectorGroupList
             current={progress.sector}
             lang={lang}
             onGroup={(g) => onPage(`sector-${g}`)}
             onNotSure={() => { onSector('none'); answered(); }}
+            onLife={lang?.code === 'nl' ? undefined : () => { onSector('life'); answered(); }}
           />
         );
       case 'sector-build':

@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Révision du jour',
     reviewTodayN: { one: 'Mot à revoir : {n} · quelques minutes', many: 'Mots à revoir : {n} · quelques minutes', other: 'Mots à revoir : {n} · quelques minutes' },
     notSureYet: 'Je ne sais pas encore',
+    lifeChoice: 'J’apprends pour la vie de tous les jours', // nieuw, nalezen
+    countryLiveTitle: 'Dans quel pays habites-tu ?', // nieuw, nalezen
     sectorLogistics: 'Logistique',
     sectorConstruction: 'Construction',
     sectorProduction: 'Production',

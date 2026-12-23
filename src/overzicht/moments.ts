@@ -22,8 +22,8 @@ export type Place = 'openen' | 'thuis-kaart' | 'thuis-regel' | 'uitslag' | 'na-u
 
 export const PLACES: Record<Place, { titel: string; regel: string }> = {
   openen: { titel: 'Bij het openen van de app', regel: 'In plaats van Route, één keer.' },
-  'thuis-kaart': { titel: 'Op Route: een kaart in plaats van de volgende les', regel: 'Eén kaart tegelijk. De bovenste in deze lijst gaat voor.' },
-  'thuis-regel': { titel: 'Op Route: een regel onder de volgende les', regel: 'Alleen zolang er plek is: hooguit drie dingen om op te tikken.' },
+  'thuis-kaart': { titel: 'Op Route: een vraag, als regel onder de volgende les', regel: 'Hooguit één per dag (losse sleutel vloertaal:home-asked). De bovenste in deze lijst gaat voor. Een tik opent de vraag op een eigen pagina; de volgende les blijft altijd staan.' },
+  'thuis-regel': { titel: 'Op Route: een oefening, als regel onder de volgende les', regel: 'Alleen zolang er plek is: hooguit drie dingen om op te tikken. Niet als er al een vraag staat.' },
   uitslag: { titel: 'Op de uitslag na een les', regel: 'Hooguit één vraag per scherm: van de vragen gaat de bovenste voor. De rijen eronder zijn geen vragen; bij elke rij staat voor welke vraag ze plaatsmaakt.' },
   'na-uitslag': { titel: 'Na de uitslag', regel: 'Achter elkaar, in deze volgorde. Daarna terug naar Route.' },
   'in-de-les': { titel: 'In een les of op een onderwerp', regel: 'Kleine hulp, op het moment zelf.' },
@@ -63,7 +63,7 @@ export const MOMENTS: Moment[] = [
   { id: 'probeer', key: 'workTry', plek: 'uitslag', naam: 'Probeer het vandaag op je werk', wanneer: 'Na een les die de leerling voor het eerst doet. Past de zin niet op een gewone werkdag (ziek, brand, ontslag), dan staat er "Onthoud deze zin voor als het nodig is".', onthoudt: 'Hooguit één keer per dag (losse sleutel vloertaal:work-try).', code: 'workTryFor, src/lib/workTry.ts' },
 
   { id: 'certificaat', plek: 'na-uitslag', naam: 'Certificaat behaald', wanneer: 'De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega".', onthoudt: 'Eén keer per onderwerp (in de voortgang).', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
-  { id: 'verhaal', plek: 'na-uitslag', naam: 'Het verhaal', wanneer: `Alleen in Taal: na de eerste les of herhaling van de dag een nieuw deel, ${STORY_PARTS} delen in totaal. "Later": hetzelfde deel op de volgende oefendag.`, onthoudt: 'Eén deel per dag (in de voortgang).', code: 'storyDue, src/lib/verhaal.ts' },
+  { id: 'verhaal', plek: 'na-uitslag', naam: 'Het verhaal', wanneer: `Alleen in Taal, vanaf de tweede oefendag: na de eerste les of herhaling van de dag een nieuw deel, ${STORY_PARTS} delen in totaal. "Later": hetzelfde deel op de volgende oefendag.`, onthoudt: 'Eén deel per dag (in de voortgang).', code: 'storyDue, src/lib/verhaal.ts' },
   { id: 'dagen-op-rij', plek: 'na-uitslag', naam: 'Dagen op rij', wanneer: `Na de eerste les van de dag, als de reeks omhoog ging. Bij ${list(STREAK_TIERS)} dagen met een "Wist je dat?". Niet met "Rustig scherm".`, onthoudt: 'Elke dag hooguit één keer.', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
   { id: 'blijf-oefenen', plek: 'na-uitslag', naam: 'Zo blijf je oefenen', wanneer: `Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de ${KEEP_AGAIN_DAYS}e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat.`, onthoudt: 'Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered).', code: 'keepDueNow, src/lib/keepOffered.ts' },
 

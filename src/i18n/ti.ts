@@ -111,6 +111,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'ናይ ሎሚ ድግግም',
     reviewTodayN: 'ንምድጋም ዘለዋ ቃላት: {n} · ቁሩብ ደቓይቕ',
     notSureYet: 'ገና ኣይፈለጥኩን',
+    lifeChoice: 'ንመዓልታዊ ህይወት እመሃር ኣለኹ', // nieuw, nalezen
+    countryLiveTitle: { m: 'ኣብ ኣየናይ ሃገር ኢኻ ትነብር?', f: 'ኣብ ኣየናይ ሃገር ኢኺ ትነብሪ?', x: 'ኣብ ኣየናይ ሃገር ኢኹም ትነብሩ?' }, // nieuw, nalezen
     sectorLogistics: 'መኽዘንን መጓዓዝያን',
     sectorConstruction: 'ስራሕ ህንጻ',
     sectorProduction: 'ምፍራይ',

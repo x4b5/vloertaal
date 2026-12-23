@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Repaso de hoy',
     reviewTodayN: { one: '{n} palabra para practicar otra vez · unos minutos', many: '{n} palabras para practicar otra vez · unos minutos', other: '{n} palabras para practicar otra vez · unos minutos' },
     notSureYet: 'Todavía no lo sé',
+    lifeChoice: 'Aprendo para la vida diaria', // nieuw, nalezen
+    countryLiveTitle: '¿En qué país vives?', // nieuw, nalezen
     sectorLogistics: 'Logística',
     sectorConstruction: 'Construcción',
     sectorProduction: 'Producción',

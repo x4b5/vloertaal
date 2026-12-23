@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Recapitularea de azi',
     reviewTodayN: { one: '{n} cuvânt de repetat · câteva minute', few: '{n} cuvinte de repetat · câteva minute', other: '{n} de cuvinte de repetat · câteva minute' },
     notSureYet: 'Nu știu încă',
+    lifeChoice: 'Învăț pentru viața de zi cu zi', // nieuw, nalezen
+    countryLiveTitle: 'În ce țară locuiești?', // nieuw, nalezen
     sectorLogistics: 'Logistică',
     sectorConstruction: 'Construcții',
     sectorProduction: 'Producție',

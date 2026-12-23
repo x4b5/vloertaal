@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'مرور امروز',
     reviewTodayN: 'کلمه‌ها برای تمرین دوباره: {n} · چند دقیقه',
     notSureYet: 'هنوز نمی‌دانم',
+    lifeChoice: 'برای زندگی روزمره یاد می‌گیرم', // nieuw, nalezen
+    countryLiveTitle: 'در کدام کشور زندگی می‌کنید؟', // nieuw, nalezen
     sectorLogistics: 'لوجستیک',
     sectorConstruction: 'ساختمان‌سازی',
     sectorProduction: 'تولید',

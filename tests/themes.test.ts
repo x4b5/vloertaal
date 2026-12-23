@@ -8,8 +8,8 @@ import { registerRulesCourse } from '../src/content/courses';
 import { units } from '../src/content/curriculum';
 import { rulesUnits, sectorRulesUnits } from '../src/content/regels';
 import { toCourseUnits } from '../src/content/regels/course';
-import { coursePlan, sectorGroups, sectors, type SectorChoice } from '../src/content/sectors';
-import { EMPTY_ON_PURPOSE, groupByTheme, planGroups, SECTOR_ORDER, sectorBlocks, THEME_UNITS, THEMES, themeOf, type ThemeId } from '../src/content/themes';
+import { coursePlan, hasSector, sectorGroups, sectors, type SectorChoice } from '../src/content/sectors';
+import { countedUnits, EMPTY_ON_PURPOSE, groupByTheme, planGroups, SECTOR_ORDER, sectorBlocks, THEME_UNITS, THEMES, themeOf, type ThemeId } from '../src/content/themes';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { getHelpLanguage, helpLanguageSources, registerPack } from '../src/i18n/all';
 import nlPack from '../src/i18n/packs/nl';
@@ -63,7 +63,7 @@ describe('themes ("hoofdstukken"): every unit in exactly one theme', () => {
 });
 
 describe('grouping keeps the course order inside a theme, and changes no route', () => {
-  const SECTORS: (SectorChoice | undefined)[] = [undefined, 'none', ...sectors.map((s) => s.id)];
+  const SECTORS: (SectorChoice | undefined)[] = [undefined, 'none', 'life', ...sectors.map((s) => s.id)];
   beforeAll(() => registerRulesCourse(toCourseUnits([...rulesUnits, ...sectorRulesUnits])));
   afterAll(() => registerRulesCourse(toCourseUnits(RULES_STUB)));
 
@@ -98,10 +98,11 @@ describe('grouping keeps the course order inside a theme, and changes no route',
           expect(g.blocks.flatMap((b) => b.units.map((u) => u.id)).sort(), `${track} ${sector} ${g.key}`).toEqual(g.units.map((u) => u.id).sort());
           const order = g.blocks.map((b) => SECTOR_ORDER.indexOf(b.sector));
           expect(order).toEqual([...order].sort((a, b) => a - b));
-          if (sector && sector !== 'none') expect(g.blocks.map((b) => b.sector)).not.toContain(sector);
+          if (hasSector(sector)) expect(g.blocks.map((b) => b.sector)).not.toContain(sector);
         }
         const own = planGroups(plan, sector).find((g) => g.key === 'theme.sector');
-        if (sector && sector !== 'none') expect(own?.sector, `${track} ${sector}`).toBe(sector);
+        if (hasSector(sector)) expect(own?.sector, `${track} ${sector}`).toBe(sector);
+        else if (sector) expect(own, `${track} ${sector}`).toBeUndefined();
         else expect(own?.blocks?.length, `${track} ${sector}`).toBe(sectors.filter((s) => (track === 'regels' ? s.rules.units : s.units).length).length);
       }
     }
@@ -131,18 +132,20 @@ describe('theme names in every help language', () => {
 describe('the screens show the themes as plain headers (never a button)', () => {
   const pl = () => getHelpLanguage('pl')!;
   const progress = (extra: Partial<Progress> = {}): Progress => ({ ...emptyProgress, onboarded: true, helpLang: 'pl', sector: 'none', ...extra });
+  /** With "Weet ik nog niet" there is no "Jouw sector": every sector waits under "Andere sectoren". */
+  const NO_SECTOR = THEMES.filter((t) => t.id !== 'theme.sector').map((t) => t.id);
   const headers = (m: string) => [...m.matchAll(/<li class="theme-head[^"]*" data-theme="([^"]+)"/g)].map((x) => x[1]);
   /** No header holds a button or a link. */
   const plain = (m: string) => {
     for (const li of m.match(/<li class="theme-head[\s\S]*?<\/li>/g) ?? []) expect(li).not.toMatch(/<(button|a)\b/);
   };
 
-  it('All topics (pl): one list, the eight headers in order with "x / y", every topic row once', () => {
+  it('All topics (pl): one list, the headers in order with "x / y", every topic row once', () => {
     const m = html(createElement(AllTopics, { progress: progress({ completed: done('u.firstday', 'u.help') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
-    expect(headers(m)).toEqual(THEMES.map((t) => t.id));
+    expect(headers(m)).toEqual([...NO_SECTOR, 'other']);
     plain(m);
     expect(m.match(/<ul /g)).toHaveLength(1);
-    // With no sector chosen, "Jouw sector" holds every sector as a row of its own (the owner's
+    // With no sector chosen, "Andere sectoren" holds every sector as a row of its own (the owner's
     // choice, 6 December 2026), closed: their topics show once the row is tapped.
     const sectorUnits = units.filter((u) => sectors.some((x) => x.units.includes(u.id)));
     expect(m.match(/class="topic-row/g)).toHaveLength(units.length - sectorUnits.length);
@@ -194,16 +197,10 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     expect(start).toContain('aria-label="Pierwsze kroki · Starten · 9 / 9 tematów"');
   });
 
-  it('"Jouw sector" without a sector: only the sector topics the learner started count', () => {
-    const none = (completed: Progress['completed']) => {
-      const m = html(createElement(AllTopics, { progress: progress({ completed }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
-      return m.match(/<li class="theme-head[^"]*" data-theme="theme.sector"[\s\S]*?<\/li>/)![0];
-    };
-    expect(none({})).not.toContain('theme-check');
-    expect(none({})).not.toMatch(/ 6 /);
-    const one = none(done('u.warehouse'));
-    expect(one).toContain('theme-check');
-    expect(one).toMatch(/· 1 \/ 1 /);
+  it('"Jouw sector": a check once the own topics are done; before the choice only the started sector topics count', () => {
+    const whole = groupByTheme(units).find((g) => g.key === 'theme.sector')!;
+    expect(countedUnits(whole, undefined, {})).toEqual([]);
+    expect(countedUnits(whole, undefined, done('u.warehouse')).map((u) => u.id)).toEqual(['u.warehouse']);
     // With a sector, "Jouw sector" holds only the own topics (Bouw has three since 20 November 2026:
     // "Op de bouw", "Tegels, stuc en verf" and "Metselen, hout en vastmaken").
     const m = html(createElement(AllTopics, { progress: progress({ sector: 'construction', completed: done('u.build', 'u.afbouw', 'u.ruwbouw') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
@@ -265,11 +262,11 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     afterAll(() => registerRulesCourse(toCourseUnits(RULES_STUB)));
     const nlProgress = (extra: Partial<Progress> = {}) => progress({ helpLang: 'nl', ...extra });
 
-    it('All topics: the eight headers with their Dutch names, no English', () => {
+    it('All topics: the headers with their Dutch names, no English', () => {
       const m = html(createElement(AllTopics, { progress: nlProgress({ completed: done('r.start') }), lang: getHelpLanguage('nl'), onBack: () => {}, onOpen: () => {} }));
-      expect(headers(m)).toEqual(THEMES.map((t) => t.id));
+      expect(headers(m)).toEqual([...NO_SECTOR, 'other']);
       plain(m);
-      for (const t of THEMES) expect(m).toContain(`>${t.titleNl}<`);
+      for (const t of THEMES.filter((x) => x.id !== 'theme.sector')) expect(m).toContain(`>${t.titleNl}<`);
       expect(m).toContain('aria-label="Starten · 1 / 1 onderwerp"');
       expect(m).not.toContain('lang="en"');
       expect(m).not.toContain('Getting started');

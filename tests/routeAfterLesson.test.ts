@@ -2,6 +2,7 @@ import { createElement, type ReactElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest';
 import { GeluktLine, GeluktPage } from '../src/components/GeluktCard';
+import { HomeOfferLine } from '../src/components/HomeOffer';
 import { Milestone } from '../src/components/Milestone';
 import { Route } from '../src/components/Route';
 import { RulesPathNote } from '../src/components/RulesHelp';
@@ -14,6 +15,7 @@ import { registerRulesCourse } from '../src/content/courses';
 import { toCourseUnits } from '../src/content/regels/course';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { ui } from '../src/i18n';
+import { HOME_CARDS, askedToday, markAsked } from '../src/lib/momentOrder';
 import { emptyProgress, type Progress } from '../src/lib/progress';
 import type { DailyCard } from '../src/lib/spaced';
 import { INSTAP_UNTIL_LESSONS, toetsAfterLesson, toetsLater, toetsOffer } from '../src/lib/toets';
@@ -53,7 +55,7 @@ afterEach(() => setRulesTrack(null));
 describe('the test and "Gelukt?" under the lesson, not in its place', () => {
   it('after the first lesson: lesson 1.2 is the yellow card, the test a line under it (3 things to tap)', () => {
     const m = route(afterFirst(), { daily: card('first'), lines: [toetsLine] });
-    expect(m).not.toContain('home-offer');
+    expect(m).not.toContain('offer-line');
     expect(m).toMatch(/<button type="button" class="bay-card" aria-label="1\.2 [^"]+ · Start"/);
     expect(m).toContain('bay-char');
     expect(m.indexOf('rb-current')).toBeLessThan(m.indexOf('toets-line-home'));
@@ -74,13 +76,28 @@ describe('the test and "Gelukt?" under the lesson, not in its place', () => {
     expect(taps(due)).toBe(3);
   });
 
-  it('a card in the block\'s place (two buttons) leaves no room for a line', () => {
-    const offer = createElement('section', { className: 'notice-card' }, createElement('button', { type: 'button' }, 'a'), createElement('button', { type: 'button' }, 'b'));
-    const m = route(afterFirst(), { offer, lines: [geluktLine, toetsLine] });
-    expect(m).toContain('home-offer');
-    expect(m).not.toContain('gelukt-line');
-    expect(m).not.toContain('toets-line-home');
-    expect(taps(m)).toBe(3);
+  it('a question of the home is a line too: the next lesson always stays, never more than 3 things to tap', () => {
+    for (const c of HOME_CARDS) {
+      const offer = createElement(HomeOfferLine, { card: c, lang: pl(), onOpen: noop });
+      const m = route(afterFirst(), { offer });
+      expect(m, c).toMatch(/class="bay-card" aria-label="1\.2 /);
+      expect(m.indexOf('rb-current')).toBeLessThan(m.indexOf(`offer-line-${c}`));
+      expect(m).toContain('rb-other');
+      expect(taps(m)).toBe(3);
+      // The three are full: it goes before the lines, or takes the place of "Ander onderwerp".
+      const full = route(afterFirst(), { offer, daily: card('due'), lines: [geluktLine] });
+      expect(full, c).toContain('bay-card');
+      expect(full).toContain(`offer-line-${c}`);
+      expect(full).not.toContain('rb-other');
+      expect(taps(full)).toBe(3);
+    }
+  });
+
+  it('one question a day: after an answer the others wait for tomorrow', () => {
+    expect(askedToday('2026-12-23')).toBe(false);
+    markAsked('2026-12-23');
+    expect(askedToday('2026-12-23')).toBe(true);
+    expect(askedToday('2026-12-24')).toBe(false);
   });
 
   it('Werkregels: "Over deze regels" is the last line, so it makes room for "Gelukt?" and for "Herhaal vandaag"', () => {

@@ -67,7 +67,7 @@ const betaNote = (code: LearnCode) => (code === 'nl' || code === 'en' ? '' : `<p
 
 /** The questions with the app's own names of the buttons filled in. */
 export const learnFaq = (code: LearnCode): { q: string; a: string }[] =>
-  LEARN[code].faq.map(([q, a]) => ({ q, a: a.replace('{all}', ui(code, 'allTopics')).replace('{unsure}', ui(code, 'notSureYet')) }));
+  LEARN[code].faq.map(([q, a]) => ({ q, a: a.replace('{all}', ui(code, 'allTopics')).replace('{unsure}', ui(code, 'lifeChoice')) }));
 
 const unitsOf = (t: WordTopic): Unit[] =>
   ('unit' in t ? [t.unit] : sectors.find((s) => s.id === t.sector)!.units).map((id) => {

@@ -27,6 +27,7 @@ import { LessonPlayer, type LessonResult } from './components/LessonPlayer';
 import { About, BottomNav, Onboarding, Phrasebook, Result, Tips, TopBar, WordsHub, type Tab } from './components/Screens';
 import { News } from './components/News';
 import { NoticeCard } from './components/NoticeCard';
+import { HomeOfferLine, HomeOfferPage } from './components/HomeOffer';
 import { ReasonCard } from './components/ReasonCard';
 import { reasonDue, withReasons } from './lib/reason';
 import { setCastCountry } from './lib/voices';
@@ -53,7 +54,7 @@ import { restedYesterday } from './lib/greeting';
 import { accessFromIntro, higherAccess, type Access, lessonAllowed, loadAccess, saveAccess, unitAllowed } from './lib/access';
 import { blockAfterLesson, pickBlock, routeNextLesson } from './lib/route';
 import { type AfterStep, afterLessonSteps, nextAfter } from './lib/afterLesson';
-import { HOME_CARDS, RESULT_QUESTIONS, firstDue, rowFits } from './lib/momentOrder';
+import { type HomeCard, HOME_CARDS, RESULT_QUESTIONS, askedToday, firstDue, markAsked, rowFits } from './lib/momentOrder';
 import { forgetLinkedLesson, forgetLinkedUnit, takeLinkedLesson, takeLinkedUnit } from './lib/unitLink';
 import { countFeel, feelDue, type FeelAt, markFeelAsked } from './lib/feel';
 import { rulesTwinOf, trackTwin } from './content/trackTwins';
@@ -161,6 +162,8 @@ export type View =
   | { name: 'toets-page' }
   /** The test offered (Doe de toets, Later), from its line under the next lesson on the home. */
   | { name: 'toets-offer'; moment: ToetsMoment }
+  /** One of the home's own questions on its page (src/components/HomeOffer.tsx), from its line under the next lesson. */
+  | { name: 'offer'; card: HomeCard }
   /**
    * "Gelukt?" (src/components/GeluktCard.tsx), from its line under the next lesson on the home, or
    * as the first card of "Herhaal vandaag" (`daily`: after the answer, the review starts).
@@ -868,7 +871,7 @@ export default function App() {
   const afterLesson = () => {
     const toets = toetsAfterReview.current;
     toetsAfterReview.current = null;
-    if (toets && stopped === null && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
+    if (toets && stopped === null && !askedToday(dayKey(new Date())) && toetsOffer(progress, new Date()) === toets) { replace({ name: 'toets-offer', moment: toets }); return; }
     const keep = keepDue.current;
     keepDue.current = null;
     if (keep && keepDueNow(keep)) { replace({ name: 'keep' }); return; }
@@ -887,8 +890,53 @@ export default function App() {
   /** "Wat ken je al?" starts (counted without any result: only that it started, and which version).
    *  `instead`: from the offer's own page, which the test replaces (its end goes back home). */
   const startToets = (moment: ToetsMoment, instead = false) => {
+    markAsked(dayKey(new Date()));
     count('toets-start', { lesson: versionOf(moment).toLowerCase() });
     (instead ? replace : go)({ name: 'toets', moment });
+  };
+  /** The home's question due now (HOME_CARDS), or null: at most one answered a day. */
+  const homeCard = (): HomeCard | null => {
+    if (askedToday(dayKey(new Date()))) return null;
+    const lessonsDone = knownLessons(progress.completed);
+    return firstDue(HOME_CARDS, {
+      notice: () => noticeFor(progress, new Date()),
+      bridge: () => bridgeDue(progress),
+      // Only where the phone may lose the progress.
+      nudge: () => nudgeDue(lessonsDone, nudgeRecord(), progressAtRisk(nudgeEnv())),
+      reason: () => reasonDue(progress, lessonsDone),
+    });
+  };
+  /** The page of a home question: the card with its answers. Each answer marks the day. */
+  const offerCard = (card: HomeCard) => {
+    const answered = (then: () => void) => () => { markAsked(dayKey(new Date())); then(); };
+    if (card === 'notice') {
+      const notice = noticeFor(progress, new Date());
+      const seen = () => { if (notice) setProgress((p) => seeNotice(p, notice.id, new Date())); };
+      return notice && <NoticeCard notice={notice} lang={lang} onMore={answered(() => { seen(); replace({ name: 'news' }); })} onOk={answered(() => { seen(); back(); })} />;
+    }
+    if (card === 'bridge') {
+      const beside = me.rulesBeside && rulesHere;
+      return (
+        <BridgeOffer
+          lang={lang}
+          one={beside}
+          // "Eén app": no switch of track, but a topic with its "Zo werkt het hier" lessons.
+          onGo={answered(() => { setProgress((p) => seeBridge(p)); const unit = beside ? bridgeTopic(progress.completed) : undefined; replace(unit ? { name: 'topic', unit } : { name: 'settings', page: 'route' }); })}
+          onLater={answered(() => { setProgress((p) => seeBridge(p)); back(); })}
+        />
+      );
+    }
+    const lessonsDone = knownLessons(progress.completed);
+    if (card === 'nudge') {
+      return (
+        <BackupNudge
+          lang={lang}
+          onKeep={answered(() => { nudgeClosed(lessonsDone); replace({ name: 'settings', page: 'backup' }); })}
+          onLater={answered(() => { nudgeClosed(lessonsDone); back(); })}
+        />
+      );
+    }
+    return <ReasonCard lang={lang} onDone={(ids, own) => answered(() => { setProgress((p) => withReasons(p, ids, own)); back(); })()} />;
   };
   const setSector = (sector: SectorChoice) => setProgress((p) => ({ ...p, sector }));
   /** "Waar woon je?" (Settings only): the region's lessons come in or go out of the path. */
@@ -1008,7 +1056,7 @@ export default function App() {
   // The colour is not asked here: Settings > Weergave. The country is the last question, and the
   // end of the start as it is counted, once per device (src/lib/count.ts countStartDone; the
   // privacy statement says "tot en met het land").
-  if (step === 'country') return <CountryScreen lang={lang} onDone={(country) => { setCountry(country); countStartDone(); }} onBack={onbBack} />;
+  if (step === 'country') return <CountryScreen lang={lang} life={progress.sector === 'life'} onDone={(country) => { setCountry(country); countStartDone(); }} onBack={onbBack} />;
   // Not a question: "use this one phone", a page with one button (there is no back end, so what a
   // learner does lives on this device). Not counted.
   if (step === 'phone') {
@@ -1020,7 +1068,7 @@ export default function App() {
     return <GenderScreen lang={lang} onDone={(gender) => setProgress((p) => ({ ...p, gender, genderAsked: true }))} />;
   }
   // A learner from before the country question: asked once on opening the home, without a way back.
-  if (view.name === 'home' && shouldAskCountry(progress)) return <CountryScreen lang={lang} onDone={setCountry} />;
+  if (view.name === 'home' && shouldAskCountry(progress)) return <CountryScreen lang={lang} life={progress.sector === 'life'} onDone={setCountry} />;
   // The work-rules track, the first time it opens: "Goed om te weten" on its own page, once.
   if (view.name === 'home' && me.learnsRules && !progress.rulesNotice) {
     return <RulesNoticeScreen country={progress.country} lang={lang} onDone={() => setProgress((p) => ({ ...p, rulesNotice: true }))} />;
@@ -1151,7 +1199,7 @@ export default function App() {
           remember: daily ? undefined : found.lesson.rule?.remember,
           // "Probeer het vandaag op je werk": after a lesson's first time, once a day, in both
           // tracks (lib/workTry.ts); not while "Wil je sneller?" needs the room.
-          workTry: daily || reviewing || !rowFits('workTry', question) ? undefined : workTryFor(view.lessonId, !progress.completed[view.lessonId], today),
+          workTry: daily || reviewing || !rowFits('workTry', question) ? undefined : workTryFor(view.lessonId, !progress.completed[view.lessonId], today, progress.sector === 'life'),
         });
       };
       return (
@@ -1515,6 +1563,7 @@ export default function App() {
       );
     case 'toets-offer':
     case 'gelukt':
+    case 'offer':
     default:
       if (view.name === 'toets-offer' && stopped === null) {
         const moment = toetsOffer(progress, new Date());
@@ -1526,12 +1575,20 @@ export default function App() {
                 lang={lang}
                 onBack={back}
                 onDo={() => startToets(moment, true)}
-                onLater={() => { setProgress((p) => toetsLater(p, moment, new Date())); back(); }}
+                onLater={() => { markAsked(dayKey(new Date())); setProgress((p) => toetsLater(p, moment, new Date())); back(); }}
               />
               <BottomNav current="route" onTab={tab} lang={lang} />
             </>
           );
         }
+      }
+      if (view.name === 'offer' && stopped === null && homeCard() === view.card) {
+        return (
+          <>
+            <HomeOfferPage lang={lang} onBack={back}>{offerCard(view.card)}</HomeOfferPage>
+            <BottomNav current="route" onTab={tab} lang={lang} />
+          </>
+        );
       }
       if (view.name === 'gelukt') {
         const line = geluktDue(dayKey(new Date()));
@@ -1571,28 +1628,20 @@ export default function App() {
       // "Gelukt?" never came), so "Gelukt?" is also the first card of the review: a tap on
       // "Herhaal vandaag" asks it first, the review starts after the answer.
       // "Wat ken je al?" likewise comes after the review's result, as one question (toetsAfterReview).
-      const offered = stopped === null ? toetsOffer(progress, new Date()) : null;
-      const gelukt = geluktDue(dayKey(new Date()));
+      const today = dayKey(new Date());
+      const gelukt = geluktDue(today);
+      // The home's own questions (src/lib/momentOrder.ts HOME_CARDS) are a line too, one at a time and
+      // at most one a day (the owner, 23 December 2026): the next lesson always stays in sight. The
+      // start of "Wat ken je al?" (until lesson 3 only) goes before all but a notice.
+      const asked = askedToday(today);
+      const offered = asked ? null : toetsOffer(progress, new Date());
+      const due = homeCard();
+      const card = offered === 'instap' && due !== 'notice' ? null : due;
       const lines = [
-        ...(gelukt ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
-        ...(offered ? [{ id: 'toets', node: <ToetsHomeLine moment={offered} lang={lang} onOpen={() => go({ name: 'toets-offer', moment: offered })} /> }] : []),
+        ...(gelukt && !card ? [{ id: 'gelukt', node: <GeluktLine line={gelukt} lang={lang} onOpen={() => go({ name: 'gelukt' })} /> }] : []),
+        ...(offered && !card ? [{ id: 'toets', node: <ToetsHomeLine moment={offered} lang={lang} onOpen={() => go({ name: 'toets-offer', moment: offered })} /> }] : []),
         ...(dutchUi(lang) ? [{ id: 'rules', node: <RulesPathNote lang={lang} country={progress.country} /> }] : []),
       ];
-      // The cards in the block's place, one at a time (each with two buttons): "Er is iets
-      // veranderd" (src/lib/notice.ts) once; "Wil je ook de werkregels leren?" (src/lib/bridge.ts)
-      // once, most of the course done; "Bewaar je voortgang" (src/lib/backupNudge.ts) only where the
-      // phone may lose the progress, after 3 lessons, once. (No longer after the test and "Gelukt?":
-      // a line can wait for days, a card is closed with one tap.)
-      const notice = noticeFor(progress, new Date());
-      const lessonsDone = knownLessons(progress.completed);
-      // "Waarom leer jij Nederlands?" (src/lib/reason.ts): after 3 lessons, once, when no other card waits.
-      // Which goes first: the order of src/lib/momentOrder.ts (HOME_CARDS).
-      const card = firstDue(HOME_CARDS, {
-        notice: () => notice,
-        bridge: () => bridgeDue(progress),
-        nudge: () => nudgeDue(lessonsDone, nudgeRecord(), progressAtRisk(nudgeEnv())),
-        reason: () => reasonDue(progress, lessonsDone),
-      });
       // "Eén app": the language course's review counts the rule questions of "Zo werkt het hier" too.
       const daily = Object.keys(progress.completed).length || progress.reviewDay
         ? (me.review === 'both' ? oneDailyCard(progress.cards ?? {}, dayKey(new Date()), progress.reviewDay) : dailyCard(progress.cards ?? {}, dayKey(new Date()), progress.reviewDay, track))
@@ -1627,31 +1676,7 @@ export default function App() {
             note={<NoVoiceNote lang={lang} once />}
             lines={lines}
             unlocked={unlockedShown}
-            offer={card === 'notice' && notice ? (
-              <NoticeCard
-                notice={notice}
-                lang={lang}
-                onMore={() => { setProgress((p) => seeNotice(p, notice.id, new Date())); go({ name: 'news' }); }}
-                onOk={() => setProgress((p) => seeNotice(p, notice.id, new Date()))}
-              />
-            ) : card === 'bridge' ? (
-              <BridgeOffer
-                lang={lang}
-                one={me.rulesBeside && rulesHere}
-                // "Eén app": no switch of track, but a topic with its "Zo werkt het hier" lessons.
-                onGo={() => { setProgress((p) => seeBridge(p)); const unit = me.rulesBeside && rulesHere ? bridgeTopic(progress.completed) : undefined; go(unit ? { name: 'topic', unit } : { name: 'settings', page: 'route' }); }}
-                onLater={() => setProgress((p) => seeBridge(p))}
-              />
-            ) : card === 'nudge' ? (
-              <BackupNudge
-                lang={lang}
-                lessons={lessonsDone}
-                onKeep={() => { nudgeClosed(lessonsDone); go({ name: 'settings', page: 'backup' }); }}
-                onLater={() => { nudgeClosed(lessonsDone); setNudgeTick((n) => n + 1); }}
-              />
-            ) : card === 'reason' ? (
-              <ReasonCard lang={lang} onDone={(ids, own) => setProgress((p) => withReasons(p, ids, own))} />
-            ) : undefined}
+            offer={card ? <HomeOfferLine card={card} lang={lang} onOpen={() => go({ name: 'offer', card })} /> : undefined}
           />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>

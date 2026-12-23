@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'مراجعة اليوم',
     reviewTodayN: 'كلمات للتمرين مرة أخرى: {n} · بضع دقائق',
     notSureYet: { m: 'لست متأكداً بعد', f: 'لست متأكدة بعد', x: 'لا أعرف بعد' }, // x: nieuw, nalezen // nagelezen AI 28 nov
+    lifeChoice: 'أتعلّم للحياة اليومية', // nieuw, nalezen
+    countryLiveTitle: { m: 'في أي بلد تعيش؟', f: 'في أي بلد تعيشين؟', x: 'بلد الإقامة' }, // nieuw, nalezen
     sectorLogistics: 'الخدمات اللوجستية',
     sectorConstruction: 'البناء',
     sectorProduction: 'الإنتاج',

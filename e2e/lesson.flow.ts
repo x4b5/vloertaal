@@ -24,9 +24,39 @@ test('a first start, to lesson 1.1 finished', async ({ page }) => {
   await expect(page.locator('.player .lbar')).toBeVisible();
   await finishLesson(page);
   expect(Object.keys((await progress(page)).completed)).toEqual(['l.hello']);
-  // On from the result: the app goes on (the screens after a first lesson), no error.
+  // On from the result: the app goes on (the day streak, no story on the first day), no error.
   await tapUntilChanged(page, page.locator('.result-screen .result-go'));
   await expect(page.locator('.player .lbar')).toHaveCount(0);
+  await expect(page.locator('.milestone-screen')).toBeVisible();
+});
+
+test('"Ik leer voor het dagelijks leven": the first lesson is about you and your family', async ({ page }) => {
+  await page.goto('/');
+  await tapUntilChanged(page, page.locator('.onb-lang-list .lang-btn', { hasText: 'Türkçe' }));
+  await answerReadEasy(page);
+  await tapUntilChanged(page, page.locator('.sector-group-row[data-group="life"]'));
+  await expect(page.locator('.country-screen')).toContainText('In welk land woon je?');
+  await tapUntilChanged(page, page.locator('.country-screen .max3-card').first());
+  await tapUntilChanged(page, page.locator('.one-phone .one-phone-ok'));
+  await expect(page.locator('.home3 #unit-family')).toBeVisible();
+  expect((await progress(page)).sector).toBe('life');
+});
+
+test('after lesson 3: the next lesson stays, one question a day as a line under it', async ({ page }) => {
+  const did = { best: 1, times: 1 };
+  await page.addInitScript(() => localStorage.setItem('vloertaal:persist', 'denied'));
+  await openAsLearner(page, { completed: { 'l.hello': did, 'l.people': did, 'l.understand': did } });
+  const line = page.locator('.home3 .offer-line-nudge');
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+  await expect(line).toContainText('Bewaar je voortgang');
+  // The arrow back leaves the question open.
+  await tapUntilChanged(page, line);
+  await tapUntilChanged(page, page.locator('.offer-page .chrome-back'));
+  await tapUntilChanged(page, line);
+  await tapUntilChanged(page, page.locator('.offer-page .bewaar-later'));
+  // "Waarom leer jij Nederlands?" is due too, but waits for another day.
+  await expect(page.locator('.home3 button.bay-card')).toBeVisible();
+  await expect(page.locator('.offer-line')).toHaveCount(0);
 });
 
 test('a reload in the middle of a lesson goes on where it was', async ({ page }) => {

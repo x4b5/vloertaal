@@ -138,7 +138,7 @@ describe('regions: the path', () => {
     expect(tipForLesson('rg.zl.l.2')?.id).toBe('rg.zl.c.2');
     // Numbered in the region's path (pocket card): right after u.travel.
     const travel = units.findIndex((u) => u.id === 'u.travel');
-    expect(unitIndex(zlTaalUnit, 'none')).toBe(travel + 1);
+    expect(unitIndex(zlTaalUnit, undefined)).toBe(travel + 1);
     // A unit after it, for a learner of the region: the number on their path (certificate, pocket card).
     for (const sector of ['none', 'construction'] as const) {
       const order = routeOrder(sector, 'taal', 'zl');

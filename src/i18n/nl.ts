@@ -154,6 +154,8 @@ export const uiNl: Record<UiKey, UiText> = {
   reviewToday: 'Herhaal vandaag',
   reviewTodayN: 'Vragen om te herhalen: {n} · een paar minuten', // regels: the review asks questions of finished lessons
   notSureYet: 'Weet ik nog niet',
+  lifeChoice: 'Ik leer voor het dagelijks leven',
+  countryLiveTitle: 'In welk land woon je?',
   sectorLogistics: 'Logistiek',
   sectorConstruction: 'Bouw',
   sectorProduction: 'Productie',

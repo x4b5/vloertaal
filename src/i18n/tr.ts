@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Bugünün tekrarı',
     reviewTodayN: 'Tekrar edilecek kelimeler: {n} · birkaç dakika',
     notSureYet: 'Henüz bilmiyorum',
+    lifeChoice: 'Günlük hayat için öğreniyorum', // nieuw, nalezen
+    countryLiveTitle: 'Hangi ülkede yaşıyorsun?', // nieuw, nalezen
     sectorLogistics: 'Lojistik',
     sectorConstruction: 'İnşaat',
     sectorProduction: 'Üretim',

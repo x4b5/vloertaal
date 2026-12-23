@@ -110,6 +110,8 @@ const lang: HelpLanguageSource = {
     reviewToday: 'Преговор за днес',
     reviewTodayN: { one: '{n} дума за преговор · няколко минути', other: '{n} думи за преговор · няколко минути' },
     notSureYet: 'Още не знам',
+    lifeChoice: 'Уча за всекидневния живот', // nieuw, nalezen
+    countryLiveTitle: 'В коя държава живееш?', // nieuw, nalezen
     sectorLogistics: 'Логистика',
     sectorConstruction: 'Строителство',
     sectorProduction: 'Производство',

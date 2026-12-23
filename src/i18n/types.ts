@@ -156,6 +156,9 @@ export const uiEn = {
   reviewToday: 'Review today',
   reviewTodayN: 'Words to practise again: {n} · a few minutes',
   notSureYet: 'Not sure yet',
+  /** "Waar werk je?": who learns for daily life, not for a job (src/content/sectors.ts LIFE); its country question. */
+  lifeChoice: 'I am learning for daily life',
+  countryLiveTitle: 'Which country do you live in?',
   sectorLogistics: 'Logistics',
   sectorConstruction: 'Construction',
   sectorProduction: 'Production',

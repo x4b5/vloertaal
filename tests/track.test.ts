@@ -3,7 +3,7 @@ import { units } from '../src/content/curriculum';
 import { allCourseUnits, courseUnits, findLessonIn, isPlayable, registerRulesCourse } from '../src/content/courses';
 import { findLesson } from '../src/content/curriculum';
 import { toCourseUnits } from '../src/content/regels/course';
-import { coursePlan, sectors, type SectorChoice } from '../src/content/sectors';
+import { coursePlan, sectors, type SectorChoice, unitSector } from '../src/content/sectors';
 import { RULES_STUB } from '../src/dev/rulesStub';
 import { lessonAllowed, OPEN_TO_ALL, previewUnits, unitAllowed } from '../src/lib/access';
 import { earnCertificates, earnedCertificates, unitIndex } from '../src/lib/certificate';
@@ -144,7 +144,8 @@ const expectedOrder = (own: string | string[] | null) => {
 /** routeOrder for every sector, written out from the course as it was before the work-rules track. */
 const TAAL_ORDER: Record<string, string[]> = {
   undefined: expectedOrder(null),
-  none: expectedOrder(null),
+  // "Weet ik nog niet" (23 December 2026): the basis first, then every sector's units.
+  none: [...expectedOrder(null).filter((id) => !unitSector(id)), ...expectedOrder(null).filter((id) => unitSector(id))],
   logistics: expectedOrder(['u.warehouse', 'u.delivery', 'u.stock', 'u.truck']),
   construction: expectedOrder(['u.build', 'u.afbouw', 'u.ruwbouw']),
   production: expectedOrder(['u.factory', 'u.machines', 'u.montage', 'u.process']),
@@ -311,8 +312,8 @@ describe("the work-rules track ('regels')", () => {
     // Another sector: r.build goes to "Andere sectoren".
     expect(ids(coursePlan('care', 'regels').main)).toEqual(['r.start', 'r.veilig', 'r.loon']);
     expect(ids(coursePlan('care', 'regels').other)).toEqual(['r.build']);
-    // No sector: the course in its own order.
-    expect(ids(routeOrder('none', 'regels'))).toEqual(['r.start', 'r.veilig', 'r.build', 'r.loon']);
+    // No sector: the basis in course order, the sectors' units at the end.
+    expect(ids(routeOrder('none', 'regels'))).toEqual(['r.start', 'r.veilig', 'r.loon', 'r.build']);
     expect(unitIndex(courseUnits('regels')[3], 'care')).toBe(2);
   });
 
@@ -398,8 +399,12 @@ describe("the work-rules track ('regels')", () => {
       }
       expect(ids(coursePlan('technical', 'regels').main)).toContain('r.techniek');
       expect(ids(coursePlan('garage', 'regels').main)).toContain('r.werkplaats');
-      // With no sector chosen (or "Weet ik nog niet") they are in the whole course.
-      for (const id of ['r.techniek', 'r.werkplaats']) expect(ids(coursePlan('none', 'regels').main)).toContain(id);
+      // Before the choice they are in the whole course; with "Weet ik nog niet" under "Andere sectoren".
+      for (const id of ['r.techniek', 'r.werkplaats']) {
+        expect(ids(coursePlan(undefined, 'regels').main)).toContain(id);
+        expect(ids(coursePlan('none', 'regels').main)).not.toContain(id);
+        expect(ids(coursePlan('none', 'regels').other)).toContain(id);
+      }
       // The preview and the trial lesson follow the course's first unit.
       expect(previewUnits('regels')).toEqual([course[0].id]);
       expect(tryLessonId('regels')).toBe(course[0].lessons[0].id);
