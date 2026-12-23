@@ -1936,7 +1936,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus, .cert-name-head
    was cut off at the picture's edge): what moves may go outside the square, up to the card's edge;
    at the bottom only as far as the text (the card's 12 px gap). */
 .intro-card { overflow: hidden; }
-.intro-card .word-pic:has([class*="mv-"]) { overflow: visible; clip-path: inset(-24px -50vw -12px); pointer-events: none; }
+.intro-card .word-pic:has([class*="mv-"]) { overflow: visible; clip-path: inset(-50vw -50vw -12px); pointer-events: none; }
 /* Until the word is said (IntroCard's pic-wait: the meaning comes first, the Dutch word a moment
    later), a moving picture waits at its start, so it moves once, with the word; it does not start
    on its own and then again with the word (the owner, 20 December 2026: "in het begin verspreidt
@@ -6325,7 +6325,8 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 /* "Tijd per woord" on a new word's card (IntroCard): a turtle in the card's corner opens the slider
    under the card. Quiet until tapped (ink-2), blue while open. */
 .intro-card { position: relative; }
-.icon-btn.intro-time-btn {
+/* z-index: above an arm that a moving picture lifts out of its square. */
+.icon-btn.intro-time-btn { z-index: 1;
   position: absolute; top: 8px; inset-inline-end: 8px; width: auto; height: auto; min-height: 44px; max-width: calc(100% - 16px);
   display: flex; align-items: center; gap: 8px; padding: 4px 10px; border: 2px solid var(--line); border-radius: 12px;
   color: var(--ink-2); font-size: 1rem; text-align: start;
