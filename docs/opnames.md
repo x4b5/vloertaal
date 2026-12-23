@@ -211,6 +211,12 @@ het voor. Heeft de telefoon geen stem voor die taal (Tigrinya bijna altijd, Perz
 dan is er **geen knop**. Een opname is er pas als de eigenaar hem maakt. Zonder opnames werkt
 alles zoals vroeger.
 
+De tips van "Zo werkt het hier" (in de les en in Hulp) hebben dezelfde knop, ook voor wie alleen
+Engels koos. De eigenaar koos op 23 december 2026 voor de tips alleen de stem van de telefoon: ze
+worden niet opgenomen. Een Nederlands woord in een tip ("referentie") zegt de Nederlandse stem van de
+telefoon. Op Android toont de browser ook talen waarvan de stem nog niet is gedownload; daarom staat
+bij de eerste tik onder de tip waar je de stem vindt (`voiceTip`).
+
 - De lijst: `public/audio-help/clips.json` (per taal 12 tot 19 korte zinnen, ongeveer 5.800 tekens).
   Maken: `npm run help:clips` (geen sleutel nodig). De teksten komen uit `scripts/help-clips-list.ts`.
 - De opnames: `public/audio-help/<taal>/<naam>.mp3`, bijvoorbeeld `public/audio-help/ar/routeTitle.mp3`.

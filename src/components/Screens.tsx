@@ -70,7 +70,7 @@ import { ChromeBack, ChromeHead } from './ChromeBack';
 import { MissingLanguage } from './MissingLanguage';
 import { ScrollBox } from './ScrollBox';
 import { pushSubStep } from '../lib/onbHistory';
-import { HelpSay } from './HelpSay';
+import { HelpSay, useVoiceTip } from './HelpSay';
 import { emojiIconId } from '../content/tipIcons';
 import { PRIVACY_PATH } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
@@ -1346,6 +1346,7 @@ function RightsTipNotes({ tip, lang }: { tip: CultureTip; lang?: HelpLanguage })
 /** All "Zo werkt het hier" tips, to read again. Tips of lessons not reached yet stay hidden. */
 export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Progress; lang?: HelpLanguage; onBack: () => void; access?: Access }) {
   const [open, setOpen] = useState<string | null>(null);
+  const voiceTip = useVoiceTip(lang);
   // A tip shows once its lesson is done, or when its lesson is the next one on the own course.
   // With the tips of the learner's region (src/content/regio), once their lesson is done.
   const visible = [...taalTips(), ...regionTips(progress.region)].filter((t) =>
@@ -1356,8 +1357,8 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
         <ChromeBack lang={lang} onBack={onBack} />
         <h1><Bi text={ui('cultureTips', lang)} /></h1>
       </div>
-      <p className="muted"><Bi text={ui('cultureTipsHint', lang)} /><HelpSay text={ui('cultureTipsHint', lang).help} lang={lang} /></p>
-      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}><p className="tips-note"><Bi text={ui('tipsNote', lang)} /><HelpSay text={ui('tipsNote', lang).help} lang={lang} /></p></InfoMore>
+      <p className="muted"><Bi text={ui('cultureTipsHint', lang)} /><HelpSay text={ui('cultureTipsHint', lang).help} en={ui('cultureTipsHint', lang).en} lang={lang} /></p>
+      <InfoMore className="tips-note-more" label={ui('tipsAbout', lang)}><p className="tips-note"><Bi text={ui('tipsNote', lang)} /><HelpSay text={ui('tipsNote', lang).help} en={ui('tipsNote', lang).en} lang={lang} /></p></InfoMore>
       {/* The Belgian course is a beta (docs/taal-belgie.md). */}
       {taalBeActive() && <BeNote lang={lang} kind="beta" />}
       <ul className="tips-list">
@@ -1372,7 +1373,8 @@ export function Tips({ progress, lang, onBack, access = 'full' }: { progress: Pr
               <div className="tips-body">
                 {tipNlOnly(t) && <BeNote lang={lang} />}
                 <p><Bi text={tipBody(t, lang)} /></p>
-                <HelpSay text={tipBody(t, lang).help} lang={lang} />
+                <HelpSay text={tipBody(t, lang).help} en={tipBody(t, lang).en} lang={lang} terms={t.terms} onSay={voiceTip.onSay} />
+                {voiceTip.line}
                 <AbroadLine tip={t} lang={lang} />
                 <RightsTipNotes tip={t} lang={lang} />
                 <div className="phrase">

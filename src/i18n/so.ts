@@ -560,6 +560,7 @@ const lang: HelpLanguageSource = {
     playDayGoalWhat: 'Hal cashar ama ku celinta maanta', // nieuw, nalezen
     infoMore: "Sharax dheeraad ah", // nieuw, nalezen // nagelezen AI 28 nov
     tipsAbout: "Ku saabsan talooyinkan", // nieuw, nalezen // nagelezen AI 28 nov
+    voiceTip: "Cod ma jiro, mise codku waa khalad? Fur dejinta taleefankaaga, raadi ‘text-to-speech’ oo soo deji luqaddaada.", // nieuw, nalezen
     tipsNotChecked: "Khabiir weli ma hubin sharraxaaddan.", // nieuw, nalezen // nagelezen AI 28 nov
     lawStale: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg Juridisch Loket ama Work in NL.", // nieuw, nalezen // nagelezen AI 28 nov
     lawStaleBe: "Sharraxaaddan waxay ka timid {month}. Xeerarka ugu dambeeyay, eeg justitiehuis ama werk.belgie.be.", // nieuw, nalezen // nagelezen AI 28 nov
