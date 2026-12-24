@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Kop } from '../leven/kop';
+import { Pose } from '../poses';
 import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
@@ -30,12 +30,11 @@ export default {
         <rect x="88" y="16" width="7" height="8" fill="#f6dcae" />
       </Move>
       {/* The cab guard */}
-      <path d="M14 64V42H52" fill="none" stroke={PAL.slate} strokeWidth="3.6" />
-      {/* Bram, sitting sideways */}
-      <rect x="26" y="58" width="18" height="18" rx="6" fill={PAL.orange} />
-      <g transform="translate(35 60) scale(0.32) translate(-60 -96)">
-        <Kop who="bram" expr="pleased" gaze={[0, 0]} />
-      </g>
+      <path d="M13 72V22H52" fill="none" stroke={PAL.slate} strokeWidth="3.6" />
+      {/* Bram sits in it, his hands on the lever */}
+      <path d="M44 72L47 58" stroke={PAL.slateDark} strokeWidth="3" />
+      <Pose who="bram" x={27} y={74} s={0.72} expr="pleased" thighFront near={[[20, 2], [21, 20]]} far={[[19, 2], [20, 20]]}
+        nearArm={[[9, -13], [25, -20]]} farArm={[[9, -13], [26, -20]]} />
       {/* The body of the truck */}
       <Shade color={PAL.blueShade} opacity={1} at={[60, 90, 8, 16]}>
         <path d="M10 100V76Q10 70 16 70H54V100Z" fill={PAL.blue} />

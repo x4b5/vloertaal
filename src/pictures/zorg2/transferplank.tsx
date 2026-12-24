@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />
       {/* Amina behind the bed */}
-      <Bust who="amina" x={101} y={72} scale={0.44} expr="pleased" />
+      <Bust who="amina" x={96} y={72} scale={0.44} expr="pleased" />
       {/* The bed's end */}
       <rect x="76" y="66" width="40" height="14" rx="5" fill={PAL.mist} />
       <rect x="76" y="66" width="40" height="5" rx="2.5" fill={PAL.paper} />
@@ -33,10 +33,12 @@ export default {
       <Bust who="henk" x={56} y={71} scale={0.46} expr="pleased" trui={[PAL.clay, PAL.clayShade]} />
       {([[49, PAL.steelDark, PAL.slate], [63, PAL.slate, PAL.slateDark]] as [number, string, string][]).map(([x, c, d]) => (
         <g key={x}>
-          <path d={`M${x - 5} 76H${x + 5}L${x + 4} 97H${x - 4}Z`} fill={d} />
-          <path d={`M${x - 6} 103.4Q${x - 6.4} 95.6 ${x} 95.4Q${x + 6.4} 95.6 ${x + 6} 103.4Z`} fill={PAL.brown} />
-          <path d={`M${x - 6.2} 103H${x + 6.2}V105H${x - 6.2}Z`} fill={PAL.slateDark} />
-          <path d={`M${x - 6.6} 66H${x + 6.6}V77Q${x + 6.6} 83 ${x} 83Q${x - 6.6} 83 ${x - 6.6} 77Z`} fill={c} stroke={PAL.steelDark} strokeWidth="1" />
+          <path d={`M${x - 5.4} 74H${x + 5.4}L${x + 3.8} 98H${x - 3.8}Z`} fill={c} />
+          <path d={`M${x + 1} 80L${x + 5} 80L${x + 3.8} 98H${x + 1}Z`} fill={d} />
+          <path d={`M${x - 5} 103.4Q${x - 5.4} 96.6 ${x} 96.4Q${x + 5.4} 96.6 ${x + 5} 103.4Z`} fill={PAL.brown} />
+          <path d={`M${x - 5.2} 103H${x + 5.2}V105H${x - 5.2}Z`} fill={PAL.slateDark} />
+          <path d={`M${x - 6.8} 72Q${x - 6.8} 65 ${x} 65Q${x + 6.8} 65 ${x + 6.8} 72Q${x + 6.6} 80.6 ${x} 80.6Q${x - 6.6} 80.6 ${x - 6.8} 72Z`} fill={c} />
+          <path d={`M${x - 4.6} 78Q${x} 82.4 ${x + 4.6} 78`} fill="none" stroke={PAL.slateDark} strokeWidth="1.2" />
         </g>
       ))}
       {/* Amina's hand at his shoulder */}

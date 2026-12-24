@@ -32,7 +32,7 @@ export default {
         { side: 'l', pose: 'side', x: 63, y: 111, rotate: 12, scale: 0.5, elbow: [44, 124], hold: MUG, keep: true },
         { side: 'r', pose: 'side', x: 93, y: 111, rotate: -12, scale: 0.5, mirror: true, elbow: [100, 124] },
       ]} />
-      <g transform="translate(62 84) scale(1.14) translate(-70 -76)">
+      <g transform="translate(62 90) scale(1.16) translate(-70 -76)">
       {/* The knitted hat */}
       <path d="M53 40Q53 18 70 18Q87 18 87 40Z" fill={PAL.red} />
       <path d="M77 20Q87 24 87 40H78Z" fill={PAL.redShade} />

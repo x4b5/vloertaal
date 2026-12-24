@@ -523,16 +523,17 @@ export default {
   // "de elektricien": the electrician — Jada, with a lightning bolt badge and a tester screwdriver
   'w.elektricien': () => (
     <g>
-      <Bust who="jada" x={48} y={116} scale={0.74} expr="pleased" />
-      <Badge x={92} y={30} r={17} fill={PAL.navy} depth={PAL.navyShade}>
-        <Bolt x={92} y={30} s={24} />
+      <Badge x={95} y={24} r={15} fill={PAL.navy} depth={PAL.navyShade}>
+        <Bolt x={95} y={24} s={21} />
       </Badge>
-      {/* Tester screwdriver, its handle against her arm (the narrower bust, 6 December 2026) */}
-      <g transform="translate(-6 0) rotate(28 96 82)">
-        <rect x="93.5" y="52" width="5" height="22" rx="2" fill={PAL.steel} />
-        <rect x="90" y="70" width="12" height="34" rx="4" fill={PAL.red} />
-        <rect x="93" y="76" width="6" height="12" rx="2" fill={PAL.redLight} />
-      </g>
+      {/* The tester screwdriver upright in her fist */}
+      <Bust who="jada" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 98, rotate: 4, scale: 0.6, elbow: [84, 118], keep: true, hold: (
+        <g transform="translate(-3 -9) rotate(4 96 82)">
+          <rect x="93.5" y="54" width="5" height="22" rx="2" fill={PAL.steel} />
+          <rect x="89.5" y="70" width="13" height="34" rx="4" fill={PAL.red} />
+          <rect x="93" y="74" width="6" height="9" rx="2" fill={PAL.redLight} />
+        </g>
+      ) }]} />
     </g>
   ),
 
@@ -603,11 +604,13 @@ export default {
   // Jada with a lightning badge)
   'w.monteur': () => (
     <g>
-      <Bust who="amina" x={50} y={116} scale={0.74} expr="pleased" />
-      <Badge x={93} y={30} r={17} fill={PAL.mist} depth={PAL.steel}>
-        <Tyre x={93} y={30} r={12} />
+      <Badge x={95} y={22} r={15} fill={PAL.mist} depth={PAL.steel}>
+        <Tyre x={95} y={22} r={11} />
       </Badge>
-      <Wrench x={92} y={78} rotate={-62} len={62} color={PAL.steel} shade={PAL.slate} />
+      {/* The wrench upright in her fist */}
+      <Bust who="amina" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 100, rotate: 4, scale: 0.6, elbow: [84, 119], keep: true, hold: (
+        <Wrench x={94} y={77} rotate={-86} len={54} color={PAL.steel} shade={PAL.slate} />
+      ) }]} />
     </g>
   ),
 
@@ -682,18 +685,20 @@ export default {
   // mentor at the company, explains something.
   'w.stage': () => (
     <g>
-      <Bust who="henk" x={90} y={104} scale={0.5} expr="pleased" talk flip />
-      <Bust who="jada" x={44} y={126} scale={0.66} expr="pleased" />
+      <Bust who="henk" x={93} y={122} scale={0.58} expr="pleased" talk flip bold />
+      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
+        <g transform="translate(1 -5) rotate(5 64 100)">
+          <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
+          <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
+          <path d="M58 95H72M58 101H72M58 107H67" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
+        </g>
+      ) }]} />
       {/* The learner badge: a mortarboard on green, on her chest (in from the hanging arm, 6 December 2026) */}
+      <g transform="translate(-8 -3)">
       <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.okShade} transform="translate(0 1.5)" />
       <rect x="29" y="99" width="15" height="11" rx="1.4" fill={PAL.ok} />
       <path d="M31 103.6L36.5 101L42 103.6L36.5 106.2Z" fill={PAL.white} />
       <path d="M33.6 105V107.6Q36.5 109 39.4 107.6V105" fill={PAL.white} />
-      {/* Her notebook */}
-      <g transform="rotate(-8 64 100)">
-        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
-        <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
-        <path d="M58 95H72M58 101H72M58 107H67" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       </g>
     </g>
   ),

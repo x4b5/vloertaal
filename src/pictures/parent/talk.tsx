@@ -100,7 +100,7 @@ export default {
   // tablecloth), writing in an open exercise book under a desk lamp.
   'w.huiswerk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <ChildBust x={66} y={102} scale={0.8} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.red, PAL.redShade]} />
+      <ChildBust x={64} y={95} scale={0.8} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.red, PAL.redShade]} />
       {/* The checked tablecloth */}
       <rect x="8" y="86" width="104" height="20" rx="2" fill={PAL.white} />
       {[8, 24, 40, 56, 72, 88, 104].map((x) => <rect key={x} x={x} y="86" width="8" height="20" fill={PAL.red} opacity=".55" />)}
@@ -115,14 +115,14 @@ export default {
       <path d="M30 50L18 42L24 46Z" fill={PAL.skyShade} />
       <ellipse cx="24.5" cy="46.4" rx="5.4" ry="2" transform="rotate(34 24.5 46.4)" fill={PAL.yellowLight} />
       {/* The exercise book */}
-      <path d="M38 76H94L98 92H34Z" fill={PAL.paperShade} transform="translate(0 2)" />
-      <path d="M38 76H94L98 92H34Z" fill={PAL.white} />
-      <path d="M66 76V92" stroke={PAL.mist} strokeWidth="1.6" />
-      <path d="M41 81H62M40 86H60M70 81H90" stroke={PAL.line} strokeWidth="1.6" />
+      <path d="M38 80H94L98 93H34Z" fill={PAL.paperShade} transform="translate(0 2)" />
+      <path d="M38 80H94L98 93H34Z" fill={PAL.white} />
+      <path d="M66 80V93" stroke={PAL.mist} strokeWidth="1.6" />
+      <path d="M41 84H62M40 88H60M70 84H90" stroke={PAL.line} strokeWidth="1.6" />
       {/* His arm from the shoulder, the elbow on the table, his hand writing with the pencil */}
-      <path d={limb([84, 80], [104.2, 86.2], 9.4, 9.4)} fill={PAL.redShade} />
-      <circle cx="104.4" cy="85.4" r="5.4" fill={PAL.red} />
-      <WritingHand x={68} y={90} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={29} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+      <path d={limb([84, 72.6], [103, 85.4], 12, 10)} fill={PAL.redShade} />
+      <circle cx="104.4" cy="85.4" r="5" fill={PAL.redShade} />
+      <WritingHand x={68} y={92} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={29} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
     </g>
   ),
 

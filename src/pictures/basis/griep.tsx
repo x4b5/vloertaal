@@ -7,7 +7,7 @@ export default {
   // shiver lines on both sides); he holds a mug of hot tea in front of him.
   'w.griep': () => (
     <g strokeLinejoin="round">
-      <Bust who="bram" x={56} y={128} scale={0.78} emotion="sick" bold />
+      <Bust who="bram" x={56} y={128} scale={0.78} emotion="sick" bold bare />
       {/* The blanket round his shoulders and over his arms, closed at the front (the sloping
           shoulders, 6 December 2026) */}
       <Shade color={PAL.purpleShade} opacity={1} at={[92, 108, 14, 34]}>

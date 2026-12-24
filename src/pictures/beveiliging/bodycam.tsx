@@ -9,7 +9,7 @@ export default {
     <g strokeLinejoin="round">
       <Bust who="henk" x={56} y={126} scale={0.86} expr="neutral" bold />
       {/* The clip */}
-      <g transform="translate(-14 0)">
+      <g transform="translate(26 37) scale(0.62)">
         <rect x="72" y="82" width="10" height="10" rx="2" fill={PAL.slateDark} />
         {/* The camera on the chest (moved in off the hanging arm, 6 December 2026) */}
         <rect x="64" y="88" width="28" height="32" rx="6" fill={PAL.ink} transform="translate(2 2)" />

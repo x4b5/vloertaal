@@ -346,15 +346,14 @@ export default {
   // the wheel and two hands, no face).
   'w.chauffeur': () => (
     <g>
-      {/* Two fists round the rim, low on both sides (the grip pose, as in "rijden"), his arms from the
-          shoulders (6 December 2026) */}
-      <Bust who="bram" x={60} y={98} scale={0.62} expr="pleased" reach={[
-        { side: 'l', mirror: true, pose: 'grip', x: 32.6, y: 107.8, rotate: 26.6, scale: 0.55, elbow: [26, 124], hold: <>
-          <ellipse cx="60" cy="92" rx="31" ry="13" fill="none" stroke={PAL.slate} strokeWidth="8" />
-          <path d="M31 92H89M60 92V104" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-          <ellipse cx="60" cy="92" rx="9" ry="5" fill={PAL.steel} />
-        </> },
-        { side: 'r', pose: 'grip', x: 87.4, y: 107.8, rotate: -26.6, scale: 0.55, elbow: [94, 124] },
+      {/* The wheel in front of him, a fist round the rim on each side */}
+      <Bust who="bram" x={60} y={103} scale={0.7} expr="pleased" reach={[
+        { side: 'l', mirror: true, pose: 'grip', x: 33.4, y: 100, rotate: 74, scale: 0.5, elbow: [22, 114], hold: <>
+          <circle cx="60" cy="97" r="19" fill="none" stroke={PAL.slate} strokeWidth="5.6" />
+          <path d="M43 96H77M60 97V115" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
+          <circle cx="60" cy="97" r="6.4" fill={PAL.steel} />
+        </>, keep: true },
+        { side: 'r', pose: 'grip', x: 86.6, y: 100, rotate: -74, scale: 0.5, elbow: [98, 114] },
       ]} />
     </g>
   ),

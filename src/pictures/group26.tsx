@@ -1,8 +1,7 @@
-import { Arm } from './leven/lijf';
 import type { JSX } from 'react';
-import { Kop } from './leven/kop';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
+import { Pose } from './poses';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -77,31 +76,14 @@ function BackView() {
  * blue overalls), her face tight with pain, red lines at both sides of the belly.
  */
 function BellyView() {
-  const [skin, skinShade] = SKIN.jada;
   return (
     <g>
-      {/* Yellow shirt, the blue bib of the overalls over the belly, straps */}
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[96, 84, 12, 44]}>
-        <path d="M50 49.4C46 53 38 53.4 33 57C31 66 37 74 37.4 84C37.6 98 33 110 32 124H88C87 110 82.4 98 82.6 84C83 74 89 66 87 57C82 53.4 74 53 70 49.4Z" fill="#f0bb22" />
-      </Shade>
-      <path d="M42 72H78C79.6 90 85 106 86 124H34C35 106 40.4 90 42 72Z" fill={PAL.sky} />
-      <path d="M72 72H78C79.6 90 85 106 86 124H79C79 106 74 90 72 72Z" fill={PAL.skyShade} />
-      <path d="M43 52L44 74M77 52L76 74" stroke={PAL.sky} strokeWidth="5.5" />
-      <rect x="41.4" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
-      <rect x="73.6" y="70" width="5" height="5" rx="1" fill={PAL.yellow} />
-      {/* Her arms: short sleeves, the bare forearms in to the belly */}
-      <Arm joints={[[34, 60], [28.6, 80], [33, 97]]} scale={1.9} cloth="#f0bb22" shade={PAL.yellowShade} skin={[skin, skinShade]} bare hand={false} />
-      <Arm joints={[[86, 60], [91.4, 80], [87, 97]]} scale={1.9} cloth={PAL.yellowShade} shade={PAL.yellowShade} skin={[skinShade, skinShade]} bare hand={false} />
-      {/* Both hands flat on the belly, fingers together pointing in, thumbs up (the kit's "side") */}
-      <Hand pose="side" x={32} y={97} rotate={78} scale={0.56} skin={SKIN.jada} mirror />
-      <Hand pose="side" x={88} y={97} rotate={-78} scale={0.56} skin={SKIN.jada} />
-      {/* Head */}
-      <g transform="translate(60 54) scale(.56) translate(-60 -96)">
-        <Kop who="jada" emotion="pain" />
-      </g>
+      <Ground cx={58} cy={107} rx={34} ry={3.6} />
+      <Pose who="jada" x={52} y={60} s={1.08} lean={14} tilt={4} emotion="pain"
+        near={[[5, 21], [1, 40]]} far={[[1, 21], [-5, 40]]}
+        nearArm={[[15, -11], [9.6, -8.6]]} farArm={[[18, -13], [11, -11]]} />
       {/* Where it hurts */}
-      <Motion x={20} y={90} dir={180} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
-      <Motion x={100} y={90} dir={0} spread={80} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
+      <Motion x={72} y={50} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
     </g>
   );
 }

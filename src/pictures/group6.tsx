@@ -39,9 +39,9 @@ export default {
   // of the one who talks, her hand open
   'w.praten': () => (
     <g>
-      <Bust who="henk" x={92} y={128} scale={0.74} expr="pleased" tilt={5} flip />
-      <Bust who="amina" x={31} y={128} scale={0.74} expr="pleased" talk
-        reach={[{ side: 'r', x: 59, y: 112, rotate: 62, scale: 0.52, elbow: [46, 126] }]} />
+      <Bust who="henk" x={95} y={128} scale={0.7} expr="pleased" flip />
+      <Bust who="amina" x={27} y={128} scale={0.7} expr="pleased" talk
+        reach={[{ side: 'r', x: 60, y: 111, rotate: 8, scale: 0.46, elbow: [57, 128] }]} />
       <Bubble x={36} y={4} w={48} h={27} tail="left">
         <Dots cx={60} cy={17.5} gap={11} r={3.9} color={PAL.skyShade} />
       </Bubble>

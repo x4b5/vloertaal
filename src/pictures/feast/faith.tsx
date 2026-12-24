@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
 import { Bust } from '../bust';
+import { Pose } from '../poses';
 
 /** Raw pork: pale pink meat, its shade, and the creamy fat rim (not white: it must read on the card). */
 const MEAT = '#e8a197';
@@ -43,13 +44,10 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={111} rx={48} ry={3.5} />
       <Mat x={10} y={92} w={92} h={18} skew={8} />
-      <Bust
-        who="jada" x={60} y={104} scale={0.74} emotion="rest" bold
-        reach={[
-          { side: 'l', pose: 'side', x: 57.6, y: 101, rotate: 4, scale: 0.5, elbow: [38, 108] },
-          { side: 'r', pose: 'side', x: 62.4, y: 101, rotate: -4, scale: 0.5, mirror: true, elbow: [82, 108] },
-        ]}
-      />
+      {/* She sits on her heels, the hands together in front of her */}
+      <Pose who="jada" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
+        near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
+        nearArm={[[9, -13], [18.6, -22]]} farArm={[[11, -13], [19.4, -23]]} />
     </g>
   ),
 

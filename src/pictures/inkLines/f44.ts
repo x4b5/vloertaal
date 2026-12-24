@@ -4,7 +4,7 @@ export default {
   'w.achteraan': '~ZT$xsvusvr52susttsvpwi2f2psnqppYWomtnup4qrdsnuo ~Zp~YAyrtsr.4wswqwV2Y3T2U4J7W4T3vzsxqvSt~Wjqqpqhtnuoxo7nshoooloopkslnppnrpsovqslvkvoxotnzrxs11uxswvtsurspvitr3n5>Y~YK~WkeqoopNqoto6i',
   'w.bedrijfsleider': '^8~Xyt/pwutvq#r/utsxxvwyv3u1s9q1o3n6wxyEvo5uuozrrYtnxppnsZsnwp)pwsvttwqyr2ow1ssttur!r+puotXtq9m*q4s2pyxuswotGqihr0ptPsLp~WmtfqpqqnuNuhtnwm3msl1dNpPtmopnsfopqnrgsotpsJomqfsotpsBsnwp',
   'w.bestellen': '^8~Xxt/qzuxytyq~X+s.q~X$o0kxstvqut9&qupsfrPplhqpumnolnormp~WqphnnkqlqXsOq~WDtMtkvmzo ~ZQ~X0(rtts+q/c1oqMqoqporgf1lwnpoorjioonrnumuqwqrltnwovs76rkpoto4j',
-  'w.beveiliger': '~Yh%yryt1xzzw4r1pxrur(m$m1lzs3/wulxlsprqllpmrmxhppjmpltmwnvrwvtwqvuwsxpvlzttxwtvrupxkyqu0s3wvvxxv4v>s5qtpscqptPqLtJp~WotopdqpqqquWsOujvk0j2m>itfshigmgkmoirlulqhscweyjxn0n',
+  'w.beveiliger': '~Yh%yryt1xzzw4r1pxrur(m$m1lzs3^12xxxuwu1w~XxqtpscqptQqEtPp~WotopdqopuWsTsjukwkyl2m7mokskwhqnlkpltkqmtmtprjulqbubxizj7k ~X_~YVouquvztxrxnyrvuxvrxqtfshig',
   'w.bonnetje': '~Yf!~Xwsttrvxrttr_s~X=q,r%l4prprolpsowosqqolpsowpspqokospxprprojqslypqojoupwpsprojmzpspqolpsowpsoqpmoroqmeqEsSqRsOqNsStp&s',
   'w.contant': '~Y;^ys000^0swtz3q5n%q&qynvnt~Wmoeou1r2o1lxkumsfpnomnohozmwfwjrnqillkolpesmwixlnhkjpmlKjOsluowp ~YE~Y_tyrxtmxk',
   'w.dief': '~Y#6zrxuwzt4k3ruxuxrwtuttxn=m8rxn0t%v4t8v/quotTunqosPqnoqltkvnxprprZwBopqorOj2szpveuqtu!0russuq3ksr3q=qthrppq~WnIsPps%q%pthrppqYsPlrpqrfuoxqtZwTtpzrrivguowp2p0uwvw3&mzdzi3l0kneqctmvo ~X9~X^msptpvq12q0rtnrpplqpmp',

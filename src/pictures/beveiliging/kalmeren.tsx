@@ -13,9 +13,9 @@ export default {
       <path d="M12 22L18 14L24 28L30 14L36 28L40 22" fill="none" stroke={PAL.red} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
       <Arrow from={[48, 21]} to={[68, 21]} color={PAL.line} width={4.4} head={9} />
       <path d="M78 21H108" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-      <Bust who="amina" x={94} y={122} scale={0.66} emotion="rest" flip bold />
+      <Bust who="amina" x={97} y={122} scale={0.62} emotion="rest" flip bold />
       {/* Bram's flat hand, palm down, going down: easy now */}
-      <Bust who="bram" x={28} y={122} scale={0.68} expr="neutral" talk bold reach={[{ side: 'r', pose: 'side', x: 58, y: 103, rotate: 84, scale: 0.5, elbow: [51, 119], move: { kind: 'slow', turn: -14 } }]} />
+      <Bust who="bram" x={25} y={122} scale={0.66} expr="neutral" talk bold reach={[{ side: 'r', pose: 'side', x: 53, y: 99, rotate: 84, scale: 0.46, elbow: [46, 117], move: { kind: 'slow', turn: -14 } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

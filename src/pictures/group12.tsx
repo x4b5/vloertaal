@@ -516,9 +516,9 @@ export default {
   'w.uitleggen': () => (
     <g>
       <g transform="translate(-13 -25) scale(1.22)">
-        <Bust who="jada" x={90.7} y={124} scale={0.44} expr="thinking" flip />
+        <Bust who="jada" x={95} y={124} scale={0.44} expr="thinking" flip />
         {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
-        <Bust who="henk" x={36.4} y={124} scale={0.58} expr="pleased" talk reach={[{ side: 'r', x: 68, y: 106, rotate: 24, scale: 0.5, elbow: [63, 124] }]} />
+        <Bust who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
       </g>
       <g transform="translate(6 3) scale(0.9)">
         <Bubble x={40} y={6} w={72} h={40} tail="left">

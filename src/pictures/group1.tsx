@@ -179,7 +179,10 @@ export default {
   // in his hand (unlike "de baas", Henk in his tie at his desk).
   'w.leidinggevende': () => (
     <g>
-      <g transform="translate(18 -12) scale(0.8)">
+      {/* His team behind him, on either side */}
+      <Bust who="bram" x={11} y={124} scale={0.5} expr="neutral" />
+      <Bust who="jada" x={107} y={124} scale={0.5} expr="neutral" flip />
+      <g transform="translate(4 5) scale(0.96)">
         {/* Hi-vis vest over the jacket; his fingers round the lower end of the radio (the hold pose),
             his arm from the shoulder (6 December 2026) */}
         <Bust who="henk" x={50} y={120} scale={0.7} expr="neutral"
@@ -189,19 +192,16 @@ export default {
             <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
             <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
           </>}
-          reach={[{ side: 'r', pose: 'hold', x: 95, y: 93, rotate: -6, scale: 0.6, elbow: [96, 119], hold: <>
+          reach={[{ side: 'r', pose: 'hold', x: 82, y: 104, rotate: 2, scale: 0.56, elbow: [90, 124], hold: <g transform="translate(-13 11)">
             <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
             <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
             <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />
             <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
-          </> }]} />
+          </g> }]} />
         {/* White leader's helmet */}
         <HardHat x={50} y={60.5} s={0.42} worn color="white" />
       </g>
-      <Motion x={96} y={16} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
-      {/* His team on the floor, in front of him */}
-      <Bust who="bram" x={26} y={124} scale={0.44} expr="neutral" />
-      <Bust who="jada" x={94} y={124} scale={0.44} expr="neutral" flip />
+      <Motion x={86} y={46} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
   ),
 
