@@ -12,7 +12,7 @@ export default {
   'w.kerstdagen': '~Yf4vsu2tuuu2ustptdwpv/%&:qtpsfs5977suqtpsYq!/)qwutyq,qvntCrnqomsZMsq8ptmrXqqqrZOrkss8ownscqasnqpnqdrgtnwp6r(Qbqop.Gfroqqpsp~Xt~Wfnmenqpsp4ntoug',
   'w.kinderopvang': '~YR~Xuzsxuwzsyn0kws5qyo0l0ix42wqyuvvuxu1rwqxpvpumsnrnzxvvutwrxpvoufxnrjrjnnnksmqnvkuhrfoopmmpmukunznojmsmpoopksfxgxkxpus2hjkmkojpgtfloooplrlwiuoypvqyuvtuvypyqysytwm ~ZT~Yjwrtstur:7suus+r7pue0LrmpotksSqmoqorLsp3hyqsU1hup',
   'w.ophalen': '~X=~Xvvrwtxysyrvoun31ystxvx2tx29utwk1omlokskukuoyoyuuuvyrznynvrs0utuyrtus+qvmts5$Vxovu#!wvsurvpthsq%ptGrqprRirnpptt4p6osUqlrpqskvno~Wlnshnpnllqlmillp2t6rsmtrsz*u$zwtxrupsgtoqlsnqqosineqgi!xvstsyqtotjplprqkqoowftfwduWqoqrpwntoqonolrVubvhtp0ownqnoqolpjujun',
-  'w.ouderschapsverlof': '~ZSoyrusrtq&syquotw$r)owqwpupuntqrk5m1lwjut(qwmxr2t0xuuvtwruqtXskrooQrqdtgmnoislsR~WUrRroqpnqfsCqRsTtntq!rrmtoxqutsx,ssltpvrtusw#rutsur;0h2mvqztzuvvuwu0s5qtpso2ovkupurv9v1XqosmvnqfpuospronqfsjtlwjoppnrknRtp ~Yc~YFs%2ouqrljmmk',
+  'w.ouderschapsverlof': '~ZSoyrusrtq&syquotw$r)owqwpupuntqrk5m1lwjut(qwmxrzt3xuvwsyouSrooQrqdtgmnoislsR~V@rnpqoqYsRqOsOsoup!rskvpurutsx,srmuoxssy#rtstvq~X!t!yozqrmmomlppqnrgtjumwnznxr0uvwv0tyrxoup0oulurv+v1XqosmvnqfpuospronqfsjtlwjoppnrknRtp',
   'w.vakantiedagen': '~X98vtttu0*s@prmtowovrvut09swsxwtwtwp%6q1t2xyyv0t2s3q1qtorllkoiuhjo/p&n%p$7t0utwpujvbsLqinqmtotq2o5qtbiu~WcrSsRpYsiplnolqlsSq~WGsTujwl0o5rslsouo',
   'w.verlof': '~X68vrvut1=rshvpvqvtssstqy)svut*r~Xr4rxtwwu15qwsxvuys[q)owmwlsirSsJqjooopmpO~WFrmpqnrcq~WItGtouq(rrh ~Y,~Yeisrtxs0rqn',
   'w.verlopen': '~ZC_vrxtvutxt(w.s+24y8t5q0o0oxg5fyeubrkpknhjljnlojqjKuPuNvlpmnojqTmIpRqfrktmvnxp!q.m^p',

@@ -70,5 +70,11 @@ export function Gezicht({ own, shade, expr = 'pleased', emotion, mouth, gaze }: 
   const f = { ...FACE[emotion ?? expr], ...(mouth ? { mouth: mouth === 'o' ? FACE.afraid.mouth : FACE.talk.mouth } : {}) };
   // A child's eyes are larger and rounder
   if (own.child && f.open > 0.6) f.open = Math.max(1.2, f.open * 1.25);
+  // A child's lower face is short: the mouth a little smaller, higher and nearer the middle, or it hangs
+  // over the chin (the owner, 24 December 2026)
+  if (own.child) {
+    const m = f.mouth;
+    f.mouth = (lip) => <g transform="translate(62.8 74.6) scale(.8) translate(-64.2 -77.4)">{typeof m === 'function' ? m(lip) : m}</g>;
+  }
   return <Features own={own} shade={shade} f={f} look={f.look ?? gaze ?? [0.4, 0]} />;
 }

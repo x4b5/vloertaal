@@ -213,9 +213,9 @@ export default {
   'w.kinderen': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Child x={26} y={105} s={1.3} skin={SKIN.jada} hair="curls" tone="dark" top={[PAL.sky, PAL.skyShade]} near={[[11, -31], [17.4, -20]]} expr="joy" bold />
-      <Child x={94} y={105} s={1.3} left skin={SKIN.bram} hair="tails" tone="blond" lash top={[PAL.red, PAL.redShade]} near={[[11, -31], [17.4, -20]]} expr="joy" bold />
-      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9, -24], [10.4, -20.6]]} far={[[-9, -24], [-10.4, -20.6]]} expr="joy" bold />
+      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9.4, -24], [12, -25]]} far={[[-9.4, -24], [-12, -25]]} expr="joy" bold />
+      <Child x={26} y={105} s={1.3} skin={SKIN.jada} hair="curls" tone="dark" top={[PAL.sky, PAL.skyShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
+      <Child x={94} y={105} s={1.3} left skin={SKIN.bram} hair="tails" tone="blond" lash top={[PAL.red, PAL.redShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
     </g>
   ),
 

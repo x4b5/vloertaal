@@ -659,7 +659,7 @@ export default {
       {/* Her fingers round the mug (the hold pose), her arm from the shoulder (6 December 2026);
           the bust leans, the mug and the hand stand upright */}
       <g transform="rotate(-7 50 122)">
-        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'hold', x: 86.2, y: 114.4, rotate: 7, scale: 0.66, elbow: [92, 138], hold: (
+        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'grip', x: 109, y: 104, rotate: -48, scale: 0.56, elbow: [98, 130], hold: (
           <g transform="rotate(7 50 122)">
             <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
             <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />

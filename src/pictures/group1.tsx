@@ -69,13 +69,13 @@ export default {
         <Move kind="rise" dy={12} late>
           <path d="M92 40Q88 34 92 28Q96 22 92 18" fill="none" stroke={PAL.mist} strokeWidth="4.6" strokeLinecap="round" />
         </Move>
-        <path d="M74 58Q66 58 66 66Q66 74 74 74" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
+        <path d="M98 56Q108 55 107 65Q106 75 97 75" fill="none" stroke={PAL.skyShade} strokeWidth="5" strokeLinecap="round" />
         <Shade color={PAL.skyShade} opacity={1} at={[102, 66, 9, 30]}>
           <path d="M72 46H100L97 84Q96 88 92 88H80Q76 88 75 84Z" fill={PAL.sky} />
         </Shade>
         <ellipse cx="86" cy="47" rx="13" ry="3" fill={PAL.brown} />
-        {/* Bram's fingers round the cup (the hold pose), his arm from the bottom right edge */}
-        <Hand pose="hold" x={95} y={96} rotate={-24} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={140} mirror />
+        {/* Bram's fist round the handle, his arm from the bottom right edge */}
+        <Hand pose="grip" x={117} y={74} rotate={-50} scale={0.72} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={140} mirror />
       </g>
     </g>
   ),

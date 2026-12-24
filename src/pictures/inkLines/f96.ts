@@ -4,7 +4,7 @@ export default {
   'w.bevallen': '~ZI#0s2xwwuxu4q1pwnvgygufpjmkkmgrltkxg2j ~X?~X&0ryuxxw10ut~Xt0oysxvx0+t4wxxux+ssXsntowqvstttws?q)pwlvmppppmshIr~WbqMtOpWsp3pvmtmqpppmrFsQqOsJsmwntrvsuususy2o9oyixo',
   'w.bijsluiter': '~Ye+~Xtt~Xvqussus~Xwp~X.s7quotPfS1q-Z5pvhr~WisMqVroprIsSrQwp9d$q,rr~WfsNsptq',
   'w.bloedprikken': '~Y%.vs&7swi3pv3vvuwrvvtrusturuwwutwotr/zs9m5puordkhnokanYkknlmY-oumtorjnh38v*z>zyuwx:xtuwttvrzpwmtYpqssupumtXmjsjq~VsWprqxovktnpnoplrnZonpppr~Wkspvp2r8wtmuowptsvsuutvqw~Xw52amnooqlso0f=~Wgwl ~Y>~X=ovxxuk',
-  'w.consultatiebureau': '~ZV#/rwtsvr8s-q~X:s:q&pwnsXsnpqpqoreppunqcpksorbpoumrkripmsosbpotmsapnsprmhrr~XrqvptktnopmqAhrnqpornsn+Xwovs35sqsatn ~YN~Xuxssupu0vyyx2s2p4o0nukunwlsopoogqjoonomooplrnvmugwgvn2mtn ~YQ~Yh0ttu6yxzu79j#dvssssvqtovj(dx2:quesEqWsRrEpqp2KcnlPnoqntovq#59zucumwn6krptq',
+  'w.consultatiebureau': '~ZV#/rwtsvr8s-q~X:s:q&pwnsXsnpqpqoreppunqcpksorbpoumrkripmsosbpotmsapnsprmhrr~XrqvptktnopmqAhrnqpornsn+Xwovs35sqsatn ~YN~Xuxssupu0vyyx2s2p4pynwjvdsepjoonomooplrnvmugwgvn2mtn ~YQ~Yh0ttu6yxzu79j#dvssssvqtovj(dx2:quesEqWsRrEpqp2KcnlPnoqntovq#59zucumwn6krptq',
   'w.doktersassistente': '~ZK$4uxvwxx0t3q1l1lvjwetfplokkliqhrlujwkwm2l ~YG_4s3wxywzu1s1wpwqwtuutwu&xqysturvtstupwtvqutzo0ws5-)qvtuvq1pvltr4pucrRqTs~VuqpprelppnrisnvowrsVsowo4ruo0ntm2dsmofqbrZuduiyj0m ~Ys~Ydn4xyss',
   'w.echo': '~Yf!_t8qwswvuyp~Xr2kypwsxuwvtum&p+qumtr6owu0q7j(n0ntornopnsowptluhtcriqlonnpq9ovpuktTsMqq7rv(rvstwszpvntNrIsTqnqqnrisovp&psZ~Wbqnpopojsbq~WDsOtkwnwq$q_t ~ZQ~YQq.1urhmqqo',
   'w.hoesten': '~YL~Xw1r3u1yuxu1qzpur3s2n#wutwn9&yyvuvw0tzu<qxesptOsHq~Wqslroppotimpoomjokqesksnunwo4o+k5ntakinhoqomokrmumtXvdvnwnyo ~Zh~X]wsuypwmuoroqpoqntm ~Zh~Y>wtvypxltlqoksmuo',

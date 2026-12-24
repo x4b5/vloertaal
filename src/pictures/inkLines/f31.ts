@@ -3,7 +3,7 @@ export default {
   'w.bedrijfsarts': '~X^~YJ2t0vxxvzrzpvr+n+pvmxsy(yxtxwsZxIuNtmupwp5tsnxo8tyutx1txuuwrum-p*n%mxosmr~Wpkjqmpu3s5s1otYsMp~WntUqqpvOtjumvoxo1p8lselloimmqlrmsorcvfxkzn',
   'w.bedrijfsongeval': '~Y38xtuu8*7*#<8.twp2mvjtw1wrtstumzqsrwovmsmpXyavjsppksjopospxoqpEveuetPuTunoqososovp0qqlqqisnqnmrounvp7q^kdrlpooqnrh(~Wo:~Wk5Rum ~Yt~Y_htsxts1pqk ~YW~ZChsszrq3qqk ~X{~ZFgssz2p ~X8~ZIitszur1ppj',
   'w.betermelden': '[%wrzuxyt0qznxmwitlrknllpithwlyn ~YF~X?xtvw0wy1uzswwttsubspuoxq4txtttstrwl[l1qwpxtt1/uhvm0k0n1q0vxuy0v1q3m3mymvmtisiqimpqi0iwlqhls2qtpsCp~WktgqpqrltTwguoxo1otr6msnsmlknfphsadpplrpunwptjvi1fxn ~Yh~Y+lwo0mxs0sy8wwtolkpopuiwonj',
-  'w.griep': '~YU~YA4s1vxwv0s1q0r+o7m31lwiuqvsuv8rytwtuyq6t&pwoupzq2ptXqLtYqbq~WjtpqqpqTtavfyfyjymtmuqwsw0ywyurolknhmnpkqmumrVuiyj0n',
+  'w.griep': '~YW~X.2s1vyzu0s3pwt+l/ozmxru2xuvwQtotqus612206v8s9p+ptPqKtXqcq~WotcqqprWqctayf4d7fuqusuvs+t0trtn0lsfljninoojrmtmqjrfwgxj0n',
   'w.halvedagen': '~X,(urvutwsy(s~Xwrrjtnvovrvttus1)r0vvwv0r0q~X?s,r2nzkwhubr~WUqKtCqhpjjolrksLq~WGsewizmwq&pthto',
   'w.herstellen': '~Ze<trwu$!tusupuoteur$o=k[oxntnrmpolroyKvCraqpcsopqm6Svm ~X{~X41r0vyxuz&v/ytmtpuq1sutstr2s~X5p,s:rwqumujrnqpp~WRrRrFqkrpuntjrmppmsQqNsRqQtQwo1qvusw9m&nsrvivmxo',
   'w.hoofdpijn': '~Yh~X,yrytxuwxw0v3t2q3srtovqtstuutsvvtv(q$wrssvz19w4uvqvpsUzZqQtarVpHsbmknppsotowd0aujtqwrpZwMuosnvpsptqtrussutrqYskujwk1i1n',
