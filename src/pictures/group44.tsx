@@ -243,7 +243,8 @@ export default {
           <circle cx="50" cy="116" r="2.6" /><circle cx="70" cy="116" r="2.6" />
           <circle cx="50" cy="127" r="2.6" /><circle cx="70" cy="127" r="2.6" />
         </g>
-        {/* The hat */}
+        {/* The hat, as wide as his head */}
+        <g transform="translate(60 38) scale(.82) translate(-60 -39)">
         <Shade color={PAL.mist} opacity={1} at={[98, 6, 24, 50]}>
           <g fill={PAL.paperShade}>
             <circle cx="40" cy="-4" r="17" />
@@ -256,6 +257,7 @@ export default {
         <rect x="74" y="22" width="15" height="17" rx="3" fill={PAL.steel} opacity=".55" />
         <path d="M47 4V18M60 0V18" stroke={PAL.mist} strokeWidth="2.6" strokeLinecap="round" />
         <Shine d="M30 -8Q34 -18 44 -19" width={4} opacity={0.9} />
+        </g>
       </g>
     </g>
   ),

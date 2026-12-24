@@ -300,12 +300,15 @@ export default {
   // "lezen": to read — Jada reads an open book
   'w.lezen': () => (
     <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" />
+      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'l', pose: 'pinch', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, under: (
+        <>
       {/* The open book in front of her */}
       <path d="M20 84Q40 76 60 84Q80 76 100 84V112H20Z" fill={PAL.blueShade} />
       <path d="M24 82Q42 74 59 82V108Q42 100 24 106Z" fill={PAL.white} />
       <path d="M61 82Q78 74 96 82V106Q78 100 61 108Z" fill={PAL.paperShade} />
       <path d="M31 87Q41 83 52 87M31 94Q41 90 52 94M68 87Q78 83 89 87M68 94Q78 90 89 94" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+        </>
+      ) }, { side: 'r', pose: 'pinch', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128] }]} />
     </g>
   ),
 
