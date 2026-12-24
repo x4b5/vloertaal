@@ -178,7 +178,7 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
         </Shade>
         {/* The cast's own way of drawing a face, a little smaller */}
         <g transform={feat}>
-          <Gezicht own={own} shade={sh} expr={expr} emotion={emotion} mouth={mouth} gaze={look} />
+          <Gezicht own={own} skin={sk} expr={expr} emotion={emotion} mouth={mouth} gaze={look} />
         </g>
         {/* The hair over the forehead */}
         {art.front && (

@@ -27,9 +27,8 @@ export function lit(hex: string): [string, string, string] {
 let defs: SVGDefsElement | undefined;
 const made = new Set<string>();
 
-function gradient(hex: string): string {
-  const id = `licht-${hex.slice(1)}`;
-  if (made.has(id)) return id;
+/** The one hidden svg that holds every gradient. */
+function holder(): SVGDefsElement {
   if (!defs) {
     const svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('aria-hidden', 'true');
@@ -39,6 +38,31 @@ function gradient(hex: string): string {
     svg.appendChild(defs);
     document.body.appendChild(svg);
   }
+  return defs;
+}
+
+/** A spot of this colour that fades out to its edge: the fill of a soft light or shade. */
+export function soft(hex: string): string {
+  const id = `gloed-${hex.slice(1)}`;
+  if (!made.has(id) && typeof document !== 'undefined') {
+    const run = document.createElementNS(NS, 'radialGradient');
+    run.id = id;
+    for (const [offset, opacity] of [['0', '1'], ['.5', '.55'], ['1', '0']]) {
+      const stop = document.createElementNS(NS, 'stop');
+      stop.setAttribute('offset', offset);
+      stop.setAttribute('stop-color', hex);
+      stop.setAttribute('stop-opacity', opacity);
+      run.appendChild(stop);
+    }
+    holder().appendChild(run);
+    made.add(id);
+  }
+  return `url(#${id})`;
+}
+
+function gradient(hex: string): string {
+  const id = `licht-${hex.slice(1)}`;
+  if (made.has(id)) return id;
   const run = document.createElementNS(NS, 'linearGradient');
   run.id = id;
   for (const [k, v] of [['x1', '.2'], ['y1', '0'], ['x2', '.75'], ['y2', '1']]) run.setAttribute(k, v);
@@ -48,7 +72,7 @@ function gradient(hex: string): string {
     stop.setAttribute('stop-color', c);
     run.appendChild(stop);
   });
-  defs.appendChild(run);
+  holder().appendChild(run);
   made.add(id);
   return id;
 }
