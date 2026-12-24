@@ -252,12 +252,17 @@ export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, turn = x
         </Shade>
       </g>
       <g transform={(turn === 'l') !== flip ? 'translate(120 0) scale(-1 1)' : undefined}>
-        <ChildHeadArt {...look} />
+        {/* A baby has no neck: the head sits on the shoulders, not above them */}
+        {look.age === 'baby' ? <g transform="translate(0 9)"><ChildHeadArt {...look} /></g> : <ChildHeadArt {...look} />}
       </g>
       {/* The round neck of the T-shirt in front of the neck */}
-      <path d="M52.4 96.2Q60 101.6 67.6 96.2Z" fill={sh} />
-      <path d="M53.4 96.2Q60 100 66.6 96.2V95H53.4Z" fill={sk} />
-      {ln('M51.6 96.6Q60 102.4 68.4 96.6', cs, 2)}
+      {look.age !== 'baby' && (
+        <>
+          <path d="M52.4 96.2Q60 101.6 67.6 96.2Z" fill={sh} />
+          <path d="M53.4 96.2Q60 100 66.6 96.2V95H53.4Z" fill={sk} />
+          {ln('M51.6 96.6Q60 102.4 68.4 96.6', cs, 2)}
+        </>
+      )}
       {lap && (
         <>
           {/* Crossed legs: the knees out to the sides, the shins crossing in front, the soles in the middle */}
@@ -403,7 +408,7 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
   const topRim = rimOf(c);
   const head = (
-    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.38 : 0.28}) translate(-60 -96)`}>
+    <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.3 : 0.28}) translate(-60 -96)`}>
       <ChildHeadArt bold {...look} age={age} />
     </g>
   );

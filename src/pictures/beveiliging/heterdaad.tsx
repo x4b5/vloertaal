@@ -29,7 +29,7 @@ export default {
         <rect x="72" y="70" width="16" height="6" fill={PAL.white} opacity=".85" />
         <Shine d="M75 76V82" width={2.2} opacity={0.5} />
         {/* The fingers closed round the top of the can, from above (the hold pose over the can) */}
-        <Hand pose="hold" x={80} y={40} rotate={180} scale={0.74} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} />
+        <Hand pose="hold" x={80} y={40} rotate={180} scale={0.74} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} arm={71} />
       </Move>
       {/* The bag's front edge over the can */}
       <path d="M56 84H104L102 106H58Z" fill={PAL.purple} />

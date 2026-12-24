@@ -45,9 +45,9 @@ export default {
       <Ground cx={60} cy={111} rx={48} ry={3.5} />
       <Mat x={10} y={92} w={92} h={18} skew={8} />
       {/* She sits on her heels, the hands together in front of her */}
-      <Pose who="jada" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
+      <Pose who="amina" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
         near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
-        nearArm={[[9, -13], [18.6, -22]]} farArm={[[11, -13], [19.4, -23]]} />
+        nearArm={[[8, -15], [17, -24]]} farArm={[[12, -16], [21, -25]]} />
     </g>
   ),
 

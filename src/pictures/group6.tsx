@@ -114,8 +114,8 @@ export default {
   // "het oneens zijn": to disagree — one says yes (tick), the other says no (cross)
   'w.oneens': () => (
     <g>
-      <Bust who="bram" x={23} y={126} scale={0.68} expr="neutral" />
-      <Bust who="jada" x={97} y={126} scale={0.68} expr="disappointed" flip />
+      <Bust who="bram" x={23} y={132} scale={0.68} expr="neutral" />
+      <Bust who="jada" x={97} y={132} scale={0.68} expr="disappointed" flip />
       <g transform="translate(3 0) scale(0.85)">
         <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
           <Tick x={31} y={30} r={11} />

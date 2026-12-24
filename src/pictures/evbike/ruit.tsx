@@ -19,7 +19,7 @@ export default {
       {/* The cloth under the hand */}
       <path d="M48 46Q58 36 76 40Q88 48 84 62Q72 72 56 68Q44 60 48 46Z" fill={PAL.yellow} />
       <path d="M72 42Q86 50 80 64" fill="none" stroke={PAL.yellowShade} strokeWidth="2.4" />
-      <Hand pose="side" x={84} y={86} rotate={-30} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="side" x={84} y={86} rotate={-30} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={63} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

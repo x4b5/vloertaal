@@ -33,7 +33,7 @@ export default {
         <path d={heart(84, 83)} fill={PAL.green} />
         <circle cx="84" cy="79" r="3.6" fill={PAL.greenShade} />
         {/* The knob between thumb and index finger (the pinch pose of 5 December 2026) */}
-        <Hand pose="pinch" x={101.9} y={60.3} rotate={-150} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="pinch" x={101.9} y={60.3} rotate={-150} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={73} />
       </Move>
     </g>
   ),

@@ -161,11 +161,13 @@ export default {
   // small paper held between them: both look at it.
   'w.meekijken': () => (
     <g>
-      <Bust who="amina" x={34} y={124} scale={0.62} tilt={14} expr="thinking" />
-      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" />
-      <g transform="rotate(-4 60 96)">
-        <Paper x={44} y={86} w={32} h={24} lines={3} />
-      </g>
+      <Bust who="amina" x={34} y={124} scale={0.62} tilt={14} expr="thinking" reach={[{ side: 'l', pose: 'pinch', x: 37.1, y: 115.5, rotate: 52, scale: 0.42, elbow: [12, 122], mirror: true }]} />
+      {/* The sheet between them: each holds an edge, both look at it */}
+      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], under: (
+        <g transform="rotate(-4 60 96)">
+          <Paper x={44} y={90} w={32} h={24} lines={3} />
+        </g>
+      ) }]} />
     </g>
   ),
 

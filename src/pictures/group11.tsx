@@ -1,6 +1,6 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
@@ -194,11 +194,9 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk />
-      <g transform="translate(8 -2)">
-        <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
-      </g>
-      <g transform="translate(6 0) rotate(8 88 66)">
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'pinch', x: 87.0, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], under: (
+        <>
+      <g transform="translate(6 -8) rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
           <rect x={76} y={40} width={24} height={20} rx="6" fill={PAL.white} />
           <path d="M80 50V50M84 46V54M88 43V57M92 47V53M96 49V51" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
@@ -206,6 +204,11 @@ export default {
           <rect x={85.5} y={69.5} width="5" height="9" rx="2.5" fill={PAL.white} />
           <path d="M83.5 76Q83.5 81 88 81Q92.5 81 92.5 76M88 81V83.5" fill="none" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
         </Phone>
+      </g>
+        </>
+      ) }]} />
+      <g transform="translate(8 -2)">
+        <Waves x={52} y={74} dir={1} n={2} r0={6} gap={7} />
       </g>
     </g>
   ),
@@ -305,7 +308,7 @@ export default {
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
       {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={91.3} y={84} scale={0.42} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 64, y: 70, rotate: -52, scale: 0.44, mirror: true, elbow: [67, 85] }]} />
+      <Bust who="henk" x={95} y={104} scale={0.52} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 72, y: 70, rotate: -40, scale: 0.42, mirror: true, elbow: [72, 92] }]} />
       {/* Learners from behind */}
       <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
       <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
@@ -314,10 +317,6 @@ export default {
       <rect x={82.5} y={88} width={11} height={14} fill={SKIN.bram[1]} />
       <path d="M76 92C76 81 81 75 88 75C95 75 100 81 100 92Z" fill={PAL.yellow} />
       <rect x={73} y={90} width={30} height={4.4} rx="1.2" fill={PAL.yellowShade} />
-      {/* Open book between them */}
-      <path d="M46 108L60 104L74 108V116L60 112L46 116Z" fill={PAL.paperShade} />
-      <path d="M47 106L60 102V110L47 114Z" fill={PAL.white} />
-      <path d="M73 106L60 102V110L73 114Z" fill={PAL.paper} />
     </g>
   ),
 
@@ -327,26 +326,18 @@ export default {
     <g>
       <g transform="translate(-6 -15) scale(1.15)">
         <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
-        {/* Desk */}
-        <Voorkant x0={10} x1={110} y={88} floor={109} />
-        <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
-        <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />
-        {/* Test paper on the desk */}
-        <g transform="rotate(-6 50 76)">
-          <Sheet x={26} y={56} w={46} h={30} rx={3}>
-            <rect x={31} y={61} width="6" height="6" rx="1.5" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-            <path d="M32 64L34 66L38 61" fill="none" stroke={PAL.ok} strokeWidth="2" strokeLinecap="round" />
-            <path d="M41 64H66" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-            <rect x={31} y={73} width="6" height="6" rx="1.5" fill="none" stroke={PAL.line} strokeWidth="1.8" />
-            <path d="M41 76H62" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-          </Sheet>
-        </g>
-        {/* Pencil */}
-        <g transform="rotate(-40 74 70)">
-          <rect x={70} y={50} width="7" height="26" rx="1.5" fill={PAL.yellow} />
-          <rect x={70} y={48} width="7" height="5" rx="2" fill={PAL.redLight} />
-          <path d="M70 76L73.5 84L77 76Z" fill={PAL.card} />
-        </g>
+        {/* The desk, the test paper flat on it, her arm from the shoulder, the hand writing */}
+        <Voorkant x0={10} x1={110} y={90} floor={109} />
+        <rect x={6} y={86} width={108} height={7} rx="3" fill={PAL.cardShade} />
+        <rect x={6} y={73} width={108} height={16} rx="3" fill={PAL.card} />
+        <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.paperShade} transform="translate(0 1.6)" />
+        <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.white} />
+        <path d="M31 78.6L32.6 80.2L36 76.8" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
+        <path d="M39 78.6H62M39 83.4H50" stroke={PAL.line} strokeWidth="2" />
+        <rect x="28.4" y="81.6" width="4" height="3.6" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.3" />
+        <path d={limb([60.6, 62], [79, 77], 11.6, 9.6)} fill={PAL.greenShade} />
+        <circle cx="79.6" cy="77" r="4.9" fill={PAL.greenShade} />
+        <WritingHand x={50} y={83.6} scale={0.4} rotate={-18} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={26} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       </g>
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
@@ -472,7 +463,7 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={39} y={126} scale={0.75} expr="pleased" talk />
+      <Bust who="bram" x={39} y={132} scale={0.75} expr="pleased" talk />
       <g transform="translate(14 0) scale(0.88)">
         <Bubble x={54} y={8} w={58} h={50} tail="left">
           <Move kind="turn" turn={-180} at={[83, 35]}>
@@ -594,12 +585,14 @@ export default {
   // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
   // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
-    <g transform="translate(-13 -25) scale(1.22)">
-      <Bust who="henk" x={19} y={124} scale={0.62} expr="joy" squint />
+    <g>
+      <Bust who="henk" x={22} y={122} scale={0.68} expr="joy" squint />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={38} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
-      <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
+      <Bust who="bram" x={50} y={126} scale={0.56} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 74, y: 105, rotate: 66, scale: 0.46, elbow: [72, 122] }]} />
+      <Bust who="jada" x={100} y={125} scale={0.6} expr="disappointed" tilt={8} />
+      <g transform="translate(-13 -25.6) scale(1.22)">
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
+      </g>
     </g>
   ),
 
@@ -659,12 +652,12 @@ export default {
       {/* Her fingers round the mug (the hold pose), her arm from the shoulder (6 December 2026);
           the bust leans, the mug and the hand stand upright */}
       <g transform="rotate(-7 50 122)">
-        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'hold', x: 86.2, y: 114.4, rotate: 7, scale: 0.66, elbow: [92, 138], hold: (
+        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'grip', x: 109, y: 104, rotate: -48, scale: 0.56, elbow: [98, 130], hold: (
           <g transform="rotate(7 50 122)">
             <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
-            <rect x={74} y={78} width={24} height={28} rx="5" fill={PAL.white} />
-            <rect x={90} y={78} width={8} height={28} rx="4" fill={PAL.paperShade} />
-            <ellipse cx={86} cy={80} rx={11} ry={3} fill={PAL.brown} />
+            <rect x={76} y={84} width={21} height={22} rx="4" fill={PAL.white} />
+            <rect x={90} y={84} width={7} height={22} rx="4" fill={PAL.paperShade} />
+            <ellipse cx={86.5} cy={86} rx={9.4} ry={2.6} fill={PAL.brown} />
             {/* The steam, with the mug (it is as large as the hand lets the mug be) */}
             <Move kind="rise" dy={14}>
               <path d="M80 72Q76 66 80 60Q84 54 80 48M90 70Q86 64 90 58Q94 52 90 46" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
@@ -706,17 +699,12 @@ export default {
   // holding a work file with a hard hat on it.
   'w.bedrijfsarts': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" />
-      {/* White coat and stethoscope, in the bust's own coordinates */}
-      <g transform="translate(44 122) scale(0.68) translate(-60 -134)">
-        <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={PAL.white} />
-        <path d="M88 100C97 107 102 118 102 134H86C88 120 89 110 88 100Z" fill={PAL.paperShade} />
-        <path d="M49 92L60 116L71 92Z" fill={PAL.sky} />
-        <path d="M44 94L56 122M76 94L64 122" stroke={PAL.paperShade} strokeWidth="3" strokeLinecap="round" />
-        <path d="M42 96Q36 120 50 128M78 96Q84 112 76 118" fill="none" stroke={PAL.slate} strokeWidth="4.5" strokeLinecap="round" />
-        <circle cx="76" cy="122" r="6" fill={PAL.steel} />
-      </g>
-      {/* Clipboard with a hard hat */}
+      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'pinch', x: 83.5, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], under: (
+        <>
+          {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
+          <path d="M33 90Q31 108 40 112M55 90Q59 102 54 108" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
+          <circle cx="54" cy="111" r="4" fill={PAL.steel} />
+          <g transform="translate(0 -9)">
       <g transform="rotate(8 92 80)">
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />
         <rect x={78} y={62} width={28} height={38} rx="2" fill={PAL.white} />
@@ -724,6 +712,9 @@ export default {
         <HardHat x={92} y={76} s={0.26} />
         <path d="M82 88H102M82 94H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       </g>
+          </g>
+        </>
+      ) }]} />
     </g>
   ),
 

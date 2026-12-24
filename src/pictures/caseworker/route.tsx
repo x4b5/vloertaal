@@ -119,10 +119,10 @@ export default {
       <path d="M110 40H80L73 48L80 56H110Z" fill={PAL.orange} />
       <path d="M106 40H110V56H106Z" fill={PAL.orangeShade} />
       <path d="M76 62H104L111 69L104 76H76Z" fill={PAL.steel} />
-      <Bust who="jada" x={40} y={118} scale={0.72} expr="pleased" bold reach={[
-        { side: 'l', pose: 'hold', x: 13, y: 107, rotate: 10, scale: 0.5, mirror: true, elbow: [12, 122], keep: true },
-        { side: 'r', pose: 'hold', x: 70, y: 107, rotate: -8, scale: 0.5, elbow: [72, 122], keep: true, under: (
-          <g transform="translate(0 4) rotate(-3 40 94)">
+      <Bust who="jada" x={40} y={112} scale={0.72} expr="pleased" bold reach={[
+        { side: 'l', pose: 'hold', x: 13, y: 111, rotate: 10, scale: 0.5, mirror: true, elbow: [12, 122], keep: true },
+        { side: 'r', pose: 'hold', x: 70, y: 111, rotate: -8, scale: 0.5, elbow: [72, 122], keep: true, under: (
+          <g transform="translate(0 9) rotate(-3 40 94)">
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.line} transform="translate(1 2)" />
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.white} />
             <circle cx="28" cy="86" r="5" fill={PAL.sky} />

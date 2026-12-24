@@ -9,7 +9,7 @@ export default {
     <g>
       {/* The certificate, held up by its lower edge between thumb and index finger (pose "pinch"), her
           arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={120} scale={0.66} expr="joy" squint reach={[{ side: 'r', pose: 'pinch', x: 67.7, y: 91.6, rotate: 8, scale: 0.64, elbow: [72, 116], hold: (
+      <Bust who="jada" x={44} y={120} scale={0.66} expr="joy" squint reach={[{ side: 'r', pose: 'pinch', x: 67.7, y: 91.6, rotate: 8, scale: 0.64, elbow: [80, 122], hold: (
         <g transform="rotate(8 86 46)">
           <rect x="66" y="22" width="40" height="50" rx="3" fill={PAL.paperShade} transform="translate(2 3)" />
           <rect x="66" y="22" width="40" height="50" rx="3" fill={PAL.paper} />

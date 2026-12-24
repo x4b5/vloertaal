@@ -4,7 +4,7 @@ import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../k
 import { Pose } from '../poses';
 
 /** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */
-const EDGE = 79;
+const EDGE = 77;
 const HS = 0.58;
 /** The wrist of a "grip" hand turned `turn` degrees, so the bar runs through its GRIP at (x, EDGE). */
 const wrist = (x: number, turn: number): Pt => {
@@ -39,8 +39,8 @@ export default {
         <rect x="16" y="58" width="24" height="10" rx="3.4" fill={PAL.white} />
         <Move kind="from" dx={22}>
           {/* The slide sheet: a shiny blue double layer on the mattress, its near edge rolled */}
-          <rect x="30" y="66" width="76" height="8" rx="2" fill={PAL.skyShade} />
-          <rect x="30" y="65" width="76" height="5" rx="2" fill={PAL.sky} />
+          <path d="M26 65H106L109 78H23Z" fill={PAL.sky} />
+          <path d="M24.6 72H107.4L109 78H23Z" fill={PAL.skyShade} />
           {/* The client, lying on his back on it */}
           <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]} bare
             clothes={[...PYJAMA, ...PYJAMA, ...PYJAMA]}
@@ -52,8 +52,7 @@ export default {
           <path d="M71 66V56Q73 50.6 80 51Q92 52 103 51.6Q111 52 111 60V66Z" fill={PAL.blueLight} />
           <path d="M71 66V56Q73 50.6 80 51Q77 57 77.6 66Z" fill={PAL.white} />
           <path d="M100 51.7L103 51.6Q111 52 111 60V66H101Q103 58 100 51.7Z" fill={PAL.blue} opacity=".4" />
-          <path d={`M28 ${EDGE}H108`} stroke={PAL.skyShade} strokeWidth="7" />
-          <path d={`M28 ${EDGE - 1.4}H108`} stroke={PAL.sky} strokeWidth="4" />
+          <path d={`M24 ${EDGE}H108`} stroke={PAL.sky} strokeWidth="3" />
           <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />
           {/* The carer's hands round the rolled edge (pose "grip": the edge runs through the fists) */}
           <Hand pose="grip" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />

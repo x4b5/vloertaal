@@ -19,7 +19,7 @@ export default {
       <circle cx="50" cy="80" r="11" fill="none" stroke={PAL.sky} strokeWidth="2.6" />
       <path d="M42 77Q46 75 50 77Q54 79 58 77M42 83Q46 81 50 83Q54 85 58 83" fill="none" stroke={SKS} strokeWidth="1.4" />
       {/* The finger pointing at it */}
-      <Hand pose="point" x={50} y={40} rotate={180} scale={0.6} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={20} />
+      <Hand pose="point" x={50} y={40} rotate={180} scale={0.6} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={86} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

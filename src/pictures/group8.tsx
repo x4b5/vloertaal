@@ -310,7 +310,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <path d="M36 74Q34 64 42 60Q50 56 58 60Q66 62 64 74Z" fill={PAL.yellow} />
         <path d="M56 60Q66 62 64 74H56Q60 66 56 60Z" fill={PAL.yellowShade} />
         <path d="M42 68Q48 64 54 68" fill="none" stroke={PAL.yellowShade} strokeWidth="2" />
-        <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={50} />
+        <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
       </Move>
     </g>
   ),

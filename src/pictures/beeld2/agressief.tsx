@@ -14,9 +14,9 @@ export default {
         <Bust who="bram" x={95} y={124} scale={0.5} emotion="afraid" tilt={10} flip />
         {/* The aggressive man: an angry face (the owner, 23 December 2026: no friendly person at this word), his fist up */}
         <StrangerBust x={31} y={124} scale={0.62} emotion="angry" trui={TRUI} />
-        <path d={limb([50, 109], [58, 117], 10.6, 9.6)} fill={TRUI[0]} />
-        <path d={limb([58, 117], [61, 98], 9.6, 8)} fill={TRUI[0]} />
-        <Hand pose="fist" x={61} y={92} rotate={6} scale={0.46} skin={SKIN.henk} sleeve={TRUI} arm={10} />
+        <path d={limb([50, 109], [63, 114], 10.6, 9.6)} fill={TRUI[0]} />
+        <path d={limb([63, 114], [64, 98], 9.6, 8)} fill={TRUI[0]} />
+        <Hand pose="fist" x={64} y={92} rotate={2} scale={0.46} skin={SKIN.henk} sleeve={TRUI} arm={10} />
       </g>
       <g transform="translate(-3 -10)">
         <path d="M10 34L16 42L9 46L15 54" fill="none" stroke={PAL.red} strokeWidth="4.2" />

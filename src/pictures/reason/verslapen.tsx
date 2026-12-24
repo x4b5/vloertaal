@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Ground, PAL, Shine } from '../kit';
+import { Ground, PAL, Shine, Clock } from '../kit';
 
 export default {
   // "zich verslapen": to oversleep — Jada still asleep in bed, her head on the pillow, the blanket
@@ -15,6 +15,8 @@ export default {
       <rect x="55" y="48" width="56" height="4" rx="1" fill={PAL.steelDark} />
       <circle cx="94" cy="26" r="6.6" fill={PAL.yellow} />
       <path d="M94 15.4V17.4M94 34.6V36.6M84.6 26H86.4M101.6 26H103.4M87.4 19.4L88.6 20.6M99.4 31.4L100.6 32.6M87.4 32.6L88.6 31.4M99.4 20.6L100.6 19.4" stroke={PAL.yellowShade} strokeWidth="2.2" />
+      {/* The alarm clock rings, long past the time */}
+      <Clock cx={29} cy={32} r={15} hour={10} minute={0} bells rim={PAL.red} rimShade={PAL.redShade} />
       <Ground cy={106} rx={52} ry={3.5} />
       {/* The bed: headboard, frame, legs */}
       <rect x="8" y="56" width="7" height="48" rx="1.4" fill={PAL.woodShade} />

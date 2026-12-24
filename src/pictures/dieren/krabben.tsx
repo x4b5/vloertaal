@@ -1,3 +1,4 @@
+import { KrabHand } from '../handen';
 import type { JSX } from 'react';
 import { Hand, Motion, PAL, SKIN, limb } from '../kit';
 
@@ -24,7 +25,7 @@ export default {
           <circle cx="40" cy="90" r="1.8" />
         </g>
         {/* The scratching hand from above, the curled fingers' nails on the skin */}
-        <Hand pose="fist" x={68} y={42} rotate={160} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
+        <KrabHand x={56} y={82} s={0.78} rotate={16} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
         <Motion x={32} y={70} dir={200} spread={30} n={2} len={8} gap={6} color={PAL.line} width={3} />
         <Motion x={80} y={62} dir={-20} spread={30} n={2} len={8} gap={6} color={PAL.line} width={3} />
       </g>

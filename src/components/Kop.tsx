@@ -214,10 +214,11 @@ export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }:
           <ellipse cx="50" cy="39" rx="3" ry="1.8" fill={h.diep} opacity=".65" />
         </>
       )}
-      <g transform={moustache ? 'translate(0 5)' : undefined}>
+      {/* A child's lower face is short: a smaller mouth, higher and nearer the middle, or it hangs over the chin */}
+      <g transform={moustache ? 'translate(0 5)' : child ? 'translate(27 53) scale(.8) translate(-33 -66)' : undefined}>
         <Lippen m={f.mouth} own={own} h={h} />
       </g>
-      <Gloed x={34} y={99} rx={20} ry={5} c={h.schaduw} o={0.55} />
+      {!child && <Gloed x={34} y={99} rx={20} ry={5} c={h.schaduw} o={0.55} />}
       {/* The folds of a smile, and the lines of someone older */}
       {(smile > 0 || older) && ln('M17 40C7 45 -1 53 -4 63M64 40C69 46 71 53 70 59', h.schaduw, older ? 3 : 2.4, older ? 0.75 : r1(smile * 0.75))}
       {older && ln('M-24 -10L-34 -15M-24 -4L-36 -3M-23 2L-33 8M-14 -62C6 -69 40 -69 64 -62M-6 -76C14 -82 38 -82 58 -76', h.schaduw, 2.4, 0.6)}

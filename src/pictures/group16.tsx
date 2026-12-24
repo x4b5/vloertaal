@@ -105,7 +105,7 @@ export default {
             <Hand pose="fist" x={98} y={60} rotate={6} scale={0.76} skin={SKIN.bram} />
           </>
         ) },
-        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [36, 116] },
+        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [27, 124] },
       ]} />
     </g>
   ),
@@ -246,7 +246,6 @@ export default {
   // drawn under the cloud, so they come out from behind it.
   'w.pijpenstelen': () => (
     <g>
-      <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
       <Move kind="from" dy={-26}>
         <g stroke={PAL.sky} strokeWidth="3" strokeLinecap="round">
           {[14, 24, 34, 44, 54, 64, 74, 84, 94, 104].map((x, i) => (
@@ -254,6 +253,8 @@ export default {
           ))}
         </g>
       </Move>
+      {/* In front of the rain: no stroke over his face */}
+      <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
       <g>
         <circle cx="38" cy="28" r="15" fill={PAL.slate} />
         <circle cx="62" cy="20" r="18" fill={PAL.slate} />
@@ -320,7 +321,7 @@ export default {
   // with the red high.
   'zg.lekker': () => (
     <g>
-      <Bust who="bram" x={46} y={122} scale={0.74} emotion="sick" tilt={-8} bold />
+      <Bust who="bram" x={46} y={122} scale={0.74} emotion="sick" tilt={-8} bold bare trui={[PAL.ice, PAL.blueLight]} />
       <Thermometer x={94} y={100} h={70} />
       <Motion x={94} y={28} dir={-90} spread={90} n={3} len={6} gap={6} color={PAL.red} width={3.4} />
     </g>

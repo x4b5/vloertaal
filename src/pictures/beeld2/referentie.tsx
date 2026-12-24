@@ -9,7 +9,7 @@ export default {
   // he tells about her work.
   'w.referentie': () => (
     <g>
-      <g transform="translate(30 21.8) scale(0.8)">
+      <g transform="translate(37 23) scale(0.8)">
         <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 81, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], hold: (
           <g transform="rotate(4 76 60)">
             <rect x="68" y="38" width="17" height="38" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.4" />
@@ -17,11 +17,11 @@ export default {
           </g>
         ) }]} />
       </g>
-      <Bubble x={10} y={8} w={60} h={42} tail="right">
-        <g transform="translate(-1 -2) scale(0.5)">
+      <Bubble x={4} y={4} w={60} h={39} tail="right">
+        <g transform="translate(-7 -7) scale(0.5)">
           <Kop who="jada" expr="pleased" />
         </g>
-        <Box x={41} y={26} w={20} h={18} depth={7} />
+        <Box x={35} y={21} w={20} h={18} depth={7} />
       </Bubble>
     </g>
   ),

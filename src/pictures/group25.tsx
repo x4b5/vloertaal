@@ -276,12 +276,15 @@ export default {
   // "lezen": to read — Jada reads an open book
   'w.lezen': () => (
     <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" />
+      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'l', pose: 'pinch', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, under: (
+        <>
       {/* The open book in front of her */}
       <path d="M20 84Q40 76 60 84Q80 76 100 84V112H20Z" fill={PAL.blueShade} />
       <path d="M24 82Q42 74 59 82V108Q42 100 24 106Z" fill={PAL.white} />
       <path d="M61 82Q78 74 96 82V106Q78 100 61 108Z" fill={PAL.paperShade} />
       <path d="M31 87Q41 83 52 87M31 94Q41 90 52 94M68 87Q78 83 89 87M68 94Q78 90 89 94" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+        </>
+      ) }, { side: 'r', pose: 'pinch', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128] }]} />
     </g>
   ),
 
@@ -324,7 +327,7 @@ export default {
       <Move kind="from" dy={-30} once>
         <Wrench x={66} y={42} rotate={-90} len={44} />
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
-        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={44} />
+        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={70} />
       </Move>
       <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
         <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
@@ -332,7 +335,7 @@ export default {
       <rect x="44" y="74" width="32" height="8" rx="4" fill={PAL.blueShade} />
       <Shine d="M24 68H46" opacity={0.45} width={3} />
       <Move kind="show">
-        <Sparkle x={100} y={40} r={8} />
+        <Sparkle x={104} y={16} r={8} />
         <Sparkle x={16} y={42} r={5} color={PAL.yellowLight} />
       </Move>
     </g>
@@ -646,7 +649,7 @@ export default {
       <Move kind="turn" turn={-30} at={[38, 46]}>
         <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
-        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
+        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
       </Move>
       <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
@@ -818,7 +821,7 @@ export default {
         <Motion x={54} y={50} dir={-90} spread={100} n={3} len={6} gap={20} color={PAL.ice} width={2.6} />
       </Move>
       {/* The index finger on the padlock, seen from the side (5 December 2026, pose "press") */}
-      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} mirror />
+      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={61} mirror />
     </g>
   ),
 
@@ -877,19 +880,19 @@ export default {
   'w.ictafdeling': () => (
     <g>
       <Ground cy={108} rx={46} ry={4} />
-      <Bust who="amina" x={60} y={96} scale={0.62} expr="pleased" />
-      {/* Headset */}
-      <path d="M38 44Q38 22 60 22Q82 22 82 44" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
-      <rect x="33" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <rect x="78" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <path d="M37 54Q38 64 48 66" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
+      <Bust who="amina" x={60} y={92} scale={0.66} expr="pleased" />
+      {/* The headset, close on the headscarf, the microphone at her mouth */}
+      <path d="M43.4 43Q42.6 18.6 60 18.6Q77.4 18.6 76.6 43" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
+      <rect x="40" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
+      <rect x="72.6" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
+      <path d="M43.6 50Q45 57.6 54 57.4" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* The laptop, seen from the back */}
       {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
-      <Shade color={PAL.steel} opacity={1} at={[104, 88, 10, 30]}>
-        <path d="M22 70Q22 66 26 66H94Q98 66 98 70L100 104H20Z" fill={PAL.mist} />
+      <Shade color={PAL.steel} opacity={1} at={[98, 92, 10, 26]}>
+        <path d="M28 80Q28 76 32 76H88Q92 76 92 80L94 104H26Z" fill={PAL.mist} />
       </Shade>
       <rect x="14" y="102" width="92" height="6" rx="3" fill={PAL.steel} />
-      <Gear x={60} y={85} r={11} color={PAL.sky} hole={PAL.mist} />
+      <Gear x={60} y={90} r={9} color={PAL.sky} hole={PAL.mist} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

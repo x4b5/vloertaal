@@ -1,5 +1,6 @@
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
-import { Bubble, Dots, PAL, Shade } from '../kit';
+import { Bubble, Dots, PAL, Shade, limb, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -26,8 +27,10 @@ export default {
         </Shade>
         <path d="M48 83H58M47 87.5H70M46 92H66" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
         <rect x="60" y="81" width="6" height="3.6" rx="1" fill={PAL.sky} />
-        {/* The pen */}
-        <path d="M70 92L84 84" stroke={PAL.blue} strokeWidth="3.6" strokeLinecap="round" />
+        {/* Bram fills it in, his arm from the shoulder */}
+        <path d={limb([70, 80], [87, 92], 11.4, 9.6)} fill={PAL.blueShade} />
+        <circle cx="87.6" cy="92" r="4.9" fill={PAL.blueShade} />
+        <WritingHand x={61} y={93} scale={0.38} rotate={-18} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={29} />
       </g>
     </g>
   ),

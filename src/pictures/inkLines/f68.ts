@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.allergeen': '~Y3,4s5t1u0w32vxy4u2r7p2n3nzf4jwgweudsfpgmjnnnfekendqetjwcwjzi4h4l ~Y9~Xueuiw+8yi1m1r0vxww0r2o0lwlv22vjveriqkmhmkjkingo ~Yb~X%k3p0sxu5z31zzv1v0s0p4lmldei0fwipimonplrhwgzk ~X#~Y%9s$x0wwvswrvpxoujvXxhshrSpbninnmpmrntmyl,i',
-  'w.baardnetje': '~Yc~X35r4wzxuyt2qzpvt%m#n20kygtrsturscvXspuqurturtl/r9p3l#yrxtvtuvuyvwv0u4s4rzqtarUqItLp~WltkqppvJviumwivnzo+tkWqLlarmsovqussutfuexhvm2m ~X]~Ypr0urrpurqn',
+  'w.baardnetje': '~Yc~X30r3t0wxxuzszq1ptt%n7tqtttrrcspvquuo>n98r1vuvvzwzw5s8rzqtEqbsWsMp~WitnqppvJviumwivnzo8tncpiqMtotqqmtlrcvcxhykzo ~X[~Yns2upsrvyog',
   'w.bacterie': '~YV#4r4uzv/40zwyx2w2x!s7j)j5]]uxsyoyovkukqmoPOefdzWxSriqioYhhkjijfjZnasTwazd5b6fzn3n',
   'w.bevroren': '~ZQxwstvr65jtruusuqud04ztwpvnsdjr22sttqtP+s~X*q[pxnultl6psoqmbSro1prqrnhJsVqprm5pspqmdgqmoqnqftQqSrRqTsp-W~X+s.q;sqfdympqpsn4ifiqnsovq5yrctn',
   'w.desinfecteren': '~Xx.~X!s2wwvwyswquovnslpllmolqYsq)1szuxxu0t*q*r.q0n1jyjtUrXpimljphtQqOsIujxlzo1rqPgqnopmrptl ~Yr~YTustwwxuxt3qvoxnumslqmoonpltkyg ~aH~Yxussst8s$otbr~WptmoooSvHuopqpornpponppntnupsnvp)poormtouq+qwsyt1xsowo1r',
@@ -18,7 +18,7 @@ export default {
   'w.pinda': '~X?]zs0uyyvww2t2r0p4y1080n0p3t4xzz2o0uyvwyuzs0o3lxhycxfslpdoflkkkflzlvhvcuipinkmmknenarcsjlhiZqnrfwfzi5l2o',
   'w.ploegleider': '~Yb~X&4r3vyxw1r3pws$l$oymxt0zt-1zyx0trtklhocmpqnreujxixn0nzswsyvxwx3s3qxozourwntornwrysv!zt.ot~WJqItWq~V$rppqNuo5oxprqsgnmokoopnqmtnromqpoqntowqslwgvnxovn5rus12u0swwttvpxgss5n4l1syvswh0k>ftakiogmonirmtmqirkvgxh2k',
   'w.sesam': '~Yg~X5$t5v4x2z66z5x6u6t>qzoymwhvPs~WmrGsGplqkonmokqjuItfzW1a7d+h9m ~ZA~ZYysxvturuquntkrnpooqlso ~X8~Zaxsuvruquoumtnsnppnsmuo ~Y&~Zcurwtturvquptltnsnpppqpsktq ~X>~Zcvswtvwsvqvmunrmpnmqprmuo ~Yg~Zhyttsswowktkpomsmtq',
-  'w.splinter': '~Zm3urwsxxswrupuovktmq~Wd,L5nrnopnrnX6]~Ynot~WZ!pspqqpjLlcjSY~Wdpiqiskujxmym5m3pxtzvwwxz+crmwm/l)k~Xtdvn ~Yq~X3dvru',
+  'w.splinter': '~Z/wurstr#qt~Wq9WzT1N2nrnopmroX6!~X$.~YDqtpslrFpQspqmgiKlclUiSfHpgskslulxk1m6nyqxtzvwwxz+crosnvo&i)k_c ~Y3~XzRyqsru',
   'w.temperatuur': '~YX8zs0vxyw50rutstqwoshrs1zsturtpujsr10russuqwoshrr10sturtpujsr10russuqvotirq1ysuupvjtrzx3sxqzl3iyfwfrgnjjmfqdtkvmrMqMs~Wbvhxmym ~ZM-vrzuvwv1pznwlulsnrinnlpkslumun ~ZP~Y3urvuvrutruqtmwrt4lvtsupwhx1xuvqvmudjrvxvsvqtpsnpovoropqpntpqqpsoymqmdznorn4iglomsovp4xrpmmpntptpvs',
   'w.thermokleding': '~ZX6trutwzwiuqvsturum01ruurupufswzsvpuosmpnjm0osmqpmwiirnorntn3rmhsn ~Yi&$sztvwt9+1zxuvy6x/z~Xxvvvtttr0p5rsurustxe+p5ntSkqowRkppnqltmpir:qxpvsvrxquSxoqqpqfRrEsjpooolrWpzltVsoqnmpfwZvRxTuWwevm0j/hrctltpyp',
   'w.vervuild': '~ZR(3t1xz3uyt2p1l2jymtkulseohlnnmkojqktfvjumylwoyp ~YG~X*%r%t0utunvjtAt1x0rzuuxtyvytxo1kzpxowjvlrkpiwlrjomls7r+nvoqppoYrRoVrJjppoto2o ~X$~X_t32lxo',

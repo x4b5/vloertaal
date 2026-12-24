@@ -25,8 +25,8 @@ export default {
       <path d="M62 24V96" stroke={PAL.steel} strokeWidth="2" />
       <CurveArrow from={[98, 62]} to={[72, 62]} bend={-16} color={PAL.sky} width={5.4} head={10} />
       {/* The two hands holding the corners */}
-      <Hand pose="pinch" x={58.2} y={23.4} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
-      <Hand pose="pinch" x={58.2} y={96.6} rotate={-90} mirror scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={40} />
+      <Hand pose="pinch" x={58.2} y={23.4} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={100} />
+      <Hand pose="pinch" x={58.2} y={96.6} rotate={-90} mirror scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={100} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

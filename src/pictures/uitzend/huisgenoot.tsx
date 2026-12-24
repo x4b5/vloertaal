@@ -13,7 +13,7 @@ export default {
       <path d="M8 52L60 14L112 52Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="6" />
       <path d="M60 14L112 52H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="6" />
       <Shine d="M20 45L50 23" width={3} opacity={0.4} />
-      <Bust who="bram" x={35.8} y={122} scale={0.56} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.red, PAL.redShade]} x={35.8} y={122} scale={0.56} expr="pleased" bold />
       <Bust who="jada" x={84.2} y={122} scale={0.56} expr="pleased" flip bold />
     </g>
   ),

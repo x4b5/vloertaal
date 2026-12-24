@@ -25,7 +25,7 @@ export default {
         }
       />
       {/* Her shopping bag of "de klant", on a clip at the top right of the card */}
-      <g strokeLinecap="round">
+      <g strokeLinecap="round" transform="translate(4 4)">
         <path d="M84 20Q85 10 90 10Q95 10 96 20M92 20Q93 10 98 10Q103 10 104 20" fill="none" stroke={PAL.orangeShade} strokeWidth="2.6" />
         <path d="M90 16L88 4" stroke={PAL.card} strokeWidth="5" />
         <path d="M101 16L104 3" stroke={PAL.leaf} strokeWidth="5" />

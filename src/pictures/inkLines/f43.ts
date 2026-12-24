@@ -19,7 +19,7 @@ export default {
   'w.schoonmaakmiddel': '~Yj;~Xttvsuvzsuwqxquqtlsqwpwltcsn4qtosrxov+.r~X,p0muktgqXrDskopopmqAsK9Nolrjtnuprpjfrismwk0lzp',
   'w.spoelen': '~X,e7rxtuwqwovmtnrqz6sxtyux0u0q7uvsvqvnusvr;6o0qskvkzkyp&q/uurumuq=r!purt;qxqtpsWpWocsoqomnslvovosnqmtprnpnsnqdsq!n&ptlppsov?s*qztuutxpxoultm1lzhxau~WirBscqhohmjjlgmpooplsoumwp_q(rndsZvZworAmopmrnvmqdmpKspvoteslopmrVtmxn1rwsvxwrrllqoqolrotnvo ~Y>~YEjvqw0q ~YS~Y:msosysyr',
   'w.spons': '~Y+~X4,s<qwusur1q~X:s+qulyb5f4osnqmsgs~WopYtarBpmqnnpmqhsNrPsLqoso;Nvp~X5s',
-  'w.stoffen': '!<$7,9uvrv+y,9svvuswtuqwouuzr2vpvrtpllomrltkvnyoxrvsnkskmumsnpoopnrntnvnyqwtvyqxupwowsvtuuuwqwpvoumujqvyr0pwouhutu6rtpuquu4qvtrDtnvq#rvssvr,q5wsutr9Ztq$pwnsXrnqqnrptouq5qqaYqRsMq~WgsSqs85tutsvpuosXsnqomsTZspqqprksjsovp~X1qrivivmyneionnhosorlnThQdrowg4Y ~ZA~Yevrvtuxrvpwlunroppppnqntn',
+  'w.stoffen': 'f40w~Xr.:+uvrv+y*8turtvuswtuqwouuzr2vpvrtpllomrltkvnyoxrvsnkskmumsnpoopnrntnvnyqwtvyqxupwowsvtuuuwqwpvoumujqvyr0pwouhutu6rtpuquu4qvtrDtnvq#rvssvr,q5xstus7ptasq$pwnsXrnqqnrptouq5qqaYqRsMq~WgsSqs85tutsvpuosXsnqomsTZspqqprksjsovp~X1qrivivmyneionnhosorkmRg~WcOrpso9M ~ZA~Yevrvtuxrvpwlunroppppnqntn',
   'w.stofzuiger': '~Y-@vrvstutvt5oy$~YFv85rwuuttzq2qumt~Wismoqorgtkuovp7srqkSmSd~Whqnkookjrjukvmxmym1m!rx5zvvw0v7r3qzvutxpxmulsqwpwoumtlsknpqpmrlIqpsrwpwoujtjpooomqnlqnnplrptmuprfvWviwlzl7l0p6sscxazb2f5i0oyp1s',
   'w.toiletpapier': '~Yo,,t+qxsyvwwvxx6t7r#n8n1j1s#p*s#qvmtOsGqfrooqor~WUKrjojllgnfoUrhtfxdxgykxowr-s',
   'w.verdieping': '~Yi&[t~Xsqvstttwrxovnuq{rxxutwr~Xrpwmur8q;owmt~WGpDtmpppqnrYqOnpnlrXV+mtoqpoqggrnpnnrltnvp4rsgvnws$9rZvlvpsgqGlnqmrlunwp,s',

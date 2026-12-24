@@ -401,7 +401,7 @@ export default {
       <path d="M46 80Q54 74 60 80M50 70Q58 66 64 70" fill="none" stroke={RAG.shade} strokeWidth="2.2" />
       <path d="M42 86L36 94L46 92Z" fill={RAG.light} />
       {/* The hand flat on it, palm down, the arm from the top left */}
-      <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={50} />
+      <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={76} />
     </g>
   ),
 

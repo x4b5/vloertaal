@@ -382,9 +382,9 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={40} ry={3.6} />
       <HeightBoard />
-      <LostBoy x={46} y={104} s={1.24} />
-      <rect x="30" y="46" width="42" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
-      <rect x="30" y="46" width="42" height="6" rx="1.4" fill={PAL.red} />
+      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
+      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.red} />
+      <LostBoy x={40} y={104} s={1.24} />
       <Tick x={104} y={22} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),

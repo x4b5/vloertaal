@@ -1,7 +1,7 @@
+import { BabyInDoek } from '../baby';
 import type { JSX } from 'react';
-import { Calendar, PAL, SKIN, Shade } from '../kit';
+import { Calendar, PAL } from '../kit';
 import { Bust } from '../bust';
-import { ChildHead } from '../child';
 
 /**
  * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top
@@ -20,18 +20,11 @@ export default {
   'w.geboorteverlof': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <LeaveCalendar />
-      <Bust who="bram" x={82} y={120} scale={0.66} expr="joy" bold reach={[{ side: 'l', pose: 'side', x: 84, y: 113, rotate: 80, scale: 0.56, elbow: [56, 116], over: (
-        <g>
-          {/* The baby in its blanket, lying across the arm, the head on the elbow side */}
-          <g transform="translate(-2 6) rotate(-6 70 100)">
-            <Shade color={PAL.skyShade} opacity={0.5} at={[96, 106, 10, 18]}>
-              <path d="M50 100Q50 90 62 89H88Q96 90 96 100Q96 110 88 111H62Q50 110 50 100Z" fill={PAL.ice} />
-            </Shade>
-            <path d="M66 89Q74 98 70 111" fill="none" stroke={PAL.sky} strokeWidth="1.8" opacity=".7" />
-          </g>
-          <ChildHead x={57} y={111} s={0.5} age="baby" hair="baby" tone="brown" skin={SKIN.bram} emotion="rest" bold rot={-40} />
-        </g>
-      ) }]} />
+      {/* The baby in the crook of his arm: one forearm under it, the other hand on it */}
+      <Bust who="bram" bare trui={[PAL.green, PAL.greenShade]} x={78} y={120} scale={0.72} expr="joy" bold reach={[
+        { side: 'l', pose: 'side', x: 80, y: 116, rotate: 82, scale: 0.46, elbow: [52, 115], under: <BabyInDoek x={78} y={102} /> },
+        { side: 'r', pose: 'side', x: 103, y: 108, rotate: -76, scale: 0.42, elbow: [108, 121] },
+      ]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

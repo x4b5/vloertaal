@@ -3,7 +3,7 @@ export default {
   'w.accuboor': '~Ym_~X2q0s0wwvuxu0s2p5n2mylujthru{7sxvtvr3pusur/pwnt~WAqkroqqoposYopqnrfsnuoxq7roZlrppnlqfsllqlpopnmXropopqoqiSsoqnoqltmtovq&srjumvp!rujxnxq',
   'w.aftekenen': '~ZY~X!vtttuusvqtg0j01stwxv#9yvspuqzuyusu~Xy/{53wttd>qtpsWh~WCIosdkqnoqhppukufuirgnZ&mxpsIrRrSqItoqqprZsk1g7Vsotp%Mupvr<t~Xyq#Yzh',
   'w.baksteen': '~X-~YJ^t~Xtp~X3ssur#q#Z7R/isZs~WDqEspqqntA{G',
-  'w.bevestigen': '~ZY/xrwswuxww0t4qxpzkzkvlseqs.r~Xxp;V/muoqEqtzqtnsJuooqhWqcqSsppqJsPq~WFrS*V~Xxt=p=t(q',
+  'w.bevestigen': '~ZY/xrwswuxww0t4qxpzkzkvlseqs.r~Xxp;V/muoq~Wlq$%stqtnuBppqlidZXpQsppqJsPq~WFrS*V~Xxt=p=t(q',
   'w.bitje': '~Y{@~Xruuuruqttvqti4f4h3psdlT2j)ZzWzN6cxmrVjbLpkvlzY>c2luq%g5m&2$gxd ~Ze~Y1wrwu0+p1pwluZybymrkoV0pwntltnphavi0muqut!htlvm$g',
   'w.boormachine': '~Yk)<t.qxrzvwwvyt0szq3qxl2mxlultfro(p(pvktq0nvr1n0kycyiuRwXsiqRjmpmmplrgvmym!lzq9r!v-4sinnqinoqomTkropooqnrftmuobrlplookXqopnlqlOslopltkvo-rslsnuoup!svlymzp',
   'w.cement': '~Yt~Xwxr1x1oyt0yxtvwt1uux:s{o+utxyyuwvuwt0rypt~WUspqqpsncr~WmscpSlmXp~Wlz~Wksouqtiwmznwmxpyrzvwnyo3s',
@@ -33,7 +33,7 @@ export default {
   'w.timmermanshamer': '~Xx~X^truwur57uxv5~X[Q?fvrvtzxvzryoxfwH1ZxXzRydxtyustuvtstx8qvpuZybwmrpqpnoqqpkZsmvpZ~Wcrbqfsp',
   'w.vastzetten': '~X=8ws!%~Xurwttwxusvq~X:s!~Xz=uuuypynxjvnsjnRYlnqymt~WmrPsPpTtmopmlopnrksNq~WEsZunuq)r2l2otf ~ZU/xrxtvtxwx4s0p3mzmvmthsjqhmmnologsixfxmvo',
   'w.verstekhaak': '~Y4=urts01~Xrq)svusts#q.r,q&s7quosisq0oumtYp~WmtKqmpppqlqn~WAslrmoqorjsQqOsRqLtnvp*t<p@s+r',
-  'w.voegijzer': '~YCu]qtssuq0o>ouosrtx05qxuvvszpznvnsjssv~X]r6rtts*p,t)p;Jt~WDq~WksMqJsoqqpsSqOsQqRrisptq~Xst;p,snpmtmnXsmoonpmrkwkzo3qwjqqnopprSpW',
+  'w.voegijzer': '~YAQ{rutm~X:ounstvwy5qxuvvszpznvnsjssv~X]r6rtts*p,t)p;Jt~WFq~WisMqJsoqqpsSqOsQqRrisptq~Xst;p,snpmtmnXsmoonpmrkwkzo3qwjqqnoppsMmCrn',
   'w.winkelhaak': '~Yk6xtxvuwpxi5~X)q-svusts#q.r*q(s6qvntZrQpYsp1ptmt~Wir~WYroqooqiTrmoqorjsQqOsRqLtnvp^sraunvq/survxr57syh1Y',
   'w.zwaaihaak': '~YX*0u81ttru~X4q;stsuvs%q,r,q&s6qunufrq0ouos~WDrBsSpVsoqoonrmpppomkroqomsHqPsRqLsowo*t;p*s',
 } as Record<string, string>;

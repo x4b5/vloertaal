@@ -3,29 +3,21 @@ import { JAS, TRUI } from '../leven/vreemde';
 import { PAL } from '../kit';
 import { Bust, StrangerBust } from '../bust';
 
-/** A head and shoulders far back in the crowd: a plain grey silhouette, (x, y) the middle of the shoulders, the body running on down behind the people in front. */
-const far = (x: number, y: number, s: number, fill: string) => (
-  <g key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${s})`} fill={fill}>
-    <path d="M-14 40V-8Q-14 -15 -6 -16H6Q14 -15 14 -8V40Z" />
-    <circle cx="0" cy="-23" r="7" />
-  </g>
-);
-
 export default {
   // "de menigte": the crowd — many people close together: in front Jada, Amina and Henk, behind them
-  // Bram and two strangers, and at the back a row of grey heads and shoulders that goes on.
+  // Bram and two strangers, and at the back a third row of faces.
   'w.menigte': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The back of the crowd, plain silhouettes */}
-      {[[14, 56], [30, 54], [46, 56], [62, 53], [78, 56], [94, 54], [108, 56]].map(([x, y], i) => far(x, y, 0.72, i % 2 ? PAL.steel : PAL.line))}
-      {/* The middle row */}
-      <StrangerBust x={34} y={91} scale={0.36} trui={TRUI} />
-      <Bust who="bram" x={60} y={89} scale={0.36} expr="neutral" />
-      <StrangerBust x={86} y={91} scale={0.36} flip trui={JAS} />
-      {/* The front row */}
-      <Bust who="jada" x={28} y={122} scale={0.46} expr="pleased" />
-      <Bust who="henk" x={92} y={122} scale={0.46} expr="neutral" flip />
-      <Bust who="amina" x={60} y={124} scale={0.48} expr="pleased" />
+      {/* Each row fills the gaps of the one in front, whose shoulders cover where it ends */}
+      <StrangerBust x={46} y={96} scale={0.38} expr="neutral" trui={[PAL.purple, PAL.purpleShade]} />
+      <StrangerBust x={74} y={96} scale={0.38} expr="pleased" flip trui={[PAL.green, PAL.greenShade]} />
+      <StrangerBust x={32} y={110} scale={0.42} trui={TRUI} />
+      <Bust who="bram" x={60} y={109} scale={0.42} expr="neutral" />
+      <StrangerBust x={88} y={110} scale={0.42} flip trui={JAS} />
+      <Bust who="henk" x={102} y={124} scale={0.46} expr="neutral" flip />
+      <Bust who="jada" x={18} y={124} scale={0.46} expr="pleased" />
+      <Bust who="amina" x={46} y={125} scale={0.46} expr="pleased" />
+      <StrangerBust x={74} y={125} scale={0.46} expr="neutral" trui={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

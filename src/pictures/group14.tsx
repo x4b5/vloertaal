@@ -421,9 +421,9 @@ export default {
         nearArm={[[9, -12.6], [17, -5.4]]} farArm={[[-1, -13], [11, -6.6]]} />
       {/* Her fingers over his shoulder */}
       <Fingers x={51.6} y={44.4} turn={-16} s={0.62} skin={SKIN.amina} />
-      {/* The near side of the chair, with its arm rest, in front of his hip */}
-      <path d="M40 74Q40 69 45 69H71Q77 69 77 74.6Q77 79 73 80V99H41Z" fill={PAL.green} />
-      <path d="M41 90H73V99H41ZM45 78H73V80H45Z" fill={PAL.greenShade} />
+      {/* The near side of the chair: the seat's side under his thigh and a slim arm rest behind his hand */}
+      <path d="M40 88H77V99H41Z" fill={PAL.green} />
+      <path d="M41 93H77V99H41Z" fill={PAL.greenShade} />
     </g>
   ),
 
@@ -444,8 +444,8 @@ export default {
       {/* The two hands rubbing it */}
       <Move kind="from" dx={-12}>
         <Move kind="then" dx={12}>
-          <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} />
-          <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
+          <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} />
+          <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} mirror />
         </Move>
       </Move>
       <Move kind="show">
@@ -683,13 +683,13 @@ export default {
   // vest; Amina does up the buttons. On the intro card her hand comes to the button, once.
   'w.aankleden': () => (
     <g>
-      <Bust who="henk" x={78} y={122} scale={0.8} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
+      <Bust who="henk" x={84} y={122} scale={0.74} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
         <path d="M46 88H74L70 136H50Z" fill={SKIN.henk[0]} />
         <path d="M49 88L50 100Q60 112 70 100L71 88L76 90L71 136H49L44 90Z" fill={PAL.white} />
         <path d="M44 90L49 136M76 90L71 136" stroke={PAL.clayShade} strokeWidth="4" fill="none" />
         {[108, 119, 130].map((y) => <circle key={y} cx={73.4} cy={y} r="2" fill={PAL.paper} />)}
       </>} />
-      <Bust who="amina" x={26} y={126} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 56, y: 117, rotate: 62, scale: 0.46, elbow: [44, 126], move: { kind: 'from', dx: -8, once: true } }]} />
+      <Bust who="amina" x={28} y={122} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 60, y: 104, rotate: 74, scale: 0.46, elbow: [47, 118], move: { kind: 'from', dx: -8, once: true } }]} />
     </g>
   ),
 

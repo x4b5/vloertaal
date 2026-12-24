@@ -41,7 +41,7 @@ export default {
           </g>
         ))}
         {/* The fist round the stem (5 December 2026, pose "grip"), the sleeve off to the right */}
-        <Hand pose="grip" x={63.2} y={60} rotate={-90} scale={0.75} skin={['#b47b55', '#976244']} sleeve={['#357646', '#2a5e38']} arm={66} />
+        <Hand pose="grip" x={63.2} y={60} rotate={-90} scale={0.75} skin={['#b47b55', '#976244']} sleeve={['#357646', '#2a5e38']} arm={92} />
       </Move>
     </g>
   ),

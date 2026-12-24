@@ -27,8 +27,8 @@ export default {
           <path d="M24 42Q36 46 38 58L30 60Q32 50 24 42Z" fill={PAL.cardShade} />
           <Shine d="M10 56Q14 48 20 46" color={PAL.cardLight} width={2.6} opacity={0.9} />
           {/* The two hands round the shaft, the sleeves running off the card */}
-          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
+          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
         </g>
       </Move>
       {/* Grains falling back from the blade */}

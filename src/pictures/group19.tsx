@@ -126,13 +126,13 @@ export default {
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(40)" />
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(-40)" />
         </g>
-        {/* The sling: straps from the neck, her forearm in the cloth, a little up to the hand */}
-        <path d="M47 95L30 116M73 95L88 104" stroke={PAL.paperShade} strokeWidth="6" strokeLinecap="round" />
-        <Hand pose="fist" x={88} y={106.6} rotate={74} scale={0.56} skin={SKIN.jada} mirror />
-        <path d={limb([32, 122], [90, 106], 18, 13)} fill={SKIN.jada[0]} />
-        <path d="M24 112Q50 112 84 101.6L82 116Q62 134 34 136Q22 134 20 122Q20 114 24 112Z" fill={PAL.white} stroke={PAL.paperShade} strokeWidth="2.4" paintOrder="stroke" />
-        <path d="M84 101.6L82 116Q62 134 34 136Q62 124 72 105.4Z" fill={PAL.paperShade} />
-        <path d="M44 116Q48 112 52 115Q58 114 57 119Q59 124 54 125Q50 129 46 125Q41 125 42 120Q40 117 44 116Z" fill={PAL.red} />
+        {/* The sling: a cloth round her neck, her forearm level in it, the hand out at the end */}
+        <path d="M46 95L25 110M74 95L83 107" stroke={PAL.paperShade} strokeWidth="6" strokeLinecap="round" />
+        <path d={limb([24, 119], [86, 114], 15, 11)} fill={SKIN.jada[0]} />
+        <Hand pose="fist" x={84} y={114} rotate={86} scale={0.5} skin={SKIN.jada} mirror />
+        <path d="M20 107Q50 113 85 104L82 122Q56 133 24 132Q15 131 15.6 120Z" fill={PAL.white} stroke={PAL.paperShade} strokeWidth="2.2" paintOrder="stroke" />
+        <path d="M85 104L82 122Q56 133 24 132Q60 127 74 107Z" fill={PAL.paperShade} />
+        <path d="M44 114Q48 110 52 113Q58 112 57 117Q59 122 54 123Q50 127 46 123Q41 123 42 118Q40 115 44 114Z" fill={PAL.red} />
       </InBust>
     </g>
   ),
@@ -263,19 +263,17 @@ export default {
         }
         over={
           <>
-            <path d="M36 58Q33 20 61 20Q88 20 85 58" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-            <rect x="30" y="52" width="12" height="19" rx="5" fill={PAL.slateDark} />
-            <rect x="80" y="52" width="9" height="19" rx="4" fill={PAL.slateDark} />
-            <path d="M36 70Q38 86 56 85" fill="none" stroke={PAL.slate} strokeWidth="3.2" strokeLinecap="round" />
-            <circle cx="57" cy="84.6" r="3.4" fill={PAL.slateDark} />
+            <path d="M37.4 52Q36 17 58.4 17Q81 17 79.4 52" fill="none" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
+            <rect x="33" y="46" width="9" height="16" rx="4" fill={PAL.slateDark} />
+            <rect x="75.6" y="46" width="9" height="16" rx="4" fill={PAL.slateDark} />
+            <path d="M37 60Q38 71 51 71" fill="none" stroke={PAL.slate} strokeWidth="2.6" strokeLinecap="round" />
+            <circle cx="52" cy="71" r="2.6" fill={PAL.slateDark} />
           </>
         }
       />
       <Voorkant x0={11} x1={109} y={104} floor={117} />
       <rect x="6" y="96" width="108" height="12" rx="3" fill={PAL.wood} />
       <rect x="6" y="96" width="108" height="4" rx="2" fill={PAL.card} />
-      <rect x="68" y="86" width="34" height="11" rx="2" fill={PAL.orangeShade} />
-      <rect x="66" y="84" width="34" height="11" rx="2" fill={PAL.orange} />
     </g>
   ),
 

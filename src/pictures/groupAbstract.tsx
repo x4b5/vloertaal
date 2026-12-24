@@ -198,9 +198,9 @@ export default {
   // with the blue tick: you may.
   'w.mogen': () => (
     <g>
-      <Bust who="henk" x={94} y={128} scale={0.7} flip bold expr="pleased" talk />
-      <Bust who="bram" x={26} y={128} scale={0.7} bold talk />
-      <g transform="translate(2 0) scale(0.85)">
+      <Bust who="henk" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
+      <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
+      <g transform="translate(2 1.4) scale(0.82)">
         <Bubble x={0} y={0} w={68} h={50} tail="left">
           <g transform="translate(0 0) scale(0.44)">
             <Forklift load={false} detail={false} />
@@ -273,22 +273,22 @@ export default {
   // "doorvragen": a question, an answer, and one more question.
   'w.doorvragen': () => (
     <Talk bram>
-      <Bubble x={2} y={2} w={38} h={26} tail="left">
-        <QuestionMark x={21} y={15} size={18} color={PAL.sky} />
+      <Bubble x={4} y={14} w={32} h={24} tail="left">
+        <QuestionMark x={20} y={26} size={16} color={PAL.sky} />
       </Bubble>
-      <Bubble x={62} y={10} w={40} h={26} tail="right">
-        <Dots cx={82} cy={23} gap={10} r={3.4} />
+      <Bubble x={74} y={16} w={36} h={24} tail="right">
+        <Dots cx={92} cy={28} gap={9} r={3} />
       </Bubble>
-      <Bubble x={22} y={33} w={38} h={22} tail="left" fill="#ffe9d6" depth={PAL.orangeLight}>
-        <QuestionMark x={41} y={44} size={16} color={PAL.orange} />
+      <Bubble x={39} y={4} w={30} h={24} tail="left" fill="#ffe9d6" depth={PAL.orangeLight}>
+        <QuestionMark x={54} y={16} size={16} color={PAL.orange} />
       </Bubble>
     </Talk>
   ),
   // "het misverstand": Bram means a box, Henk hears tools; the two do not match.
   'w.misverstand': () => (
     <g>
-      <Bust who="henk" x={98} y={128} scale={0.68} flip bold />
-      <Bust who="bram" x={22} y={128} scale={0.68} bold talk />
+      <Bust who="henk" x={98} y={134} scale={0.68} flip bold />
+      <Bust who="bram" x={22} y={134} scale={0.68} bold talk />
       <g transform="translate(2 0) scale(0.85)">
         <Bubble x={4} y={8} w={46} h={40} tail="left">
           <g transform="translate(-2 -6)">
@@ -461,8 +461,8 @@ export default {
     <g>
       <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
       <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
-      <Box x={2} y={78} w={24} h={24} depth={8} />
-      <Box x={88} y={78} w={24} h={24} depth={8} label />
+      <Box x={5} y={78} w={24} h={24} depth={8} />
+      <Box x={83} y={78} w={24} h={24} depth={8} label />
       <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
     </g>
   ),

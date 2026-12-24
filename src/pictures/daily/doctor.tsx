@@ -1,7 +1,9 @@
+import { KrabHand } from '../handen';
+import { BabyInDoek } from '../baby';
 import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { ChildBust } from '../child';
+import { ChildBust, ChildHead } from '../child';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Forearm, Hurt } from './parts';
 
@@ -41,7 +43,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [19, 108] }]} />
       <path d="M82 58L96 50M84 66H102M82 74L96 82" stroke={PAL.sky} strokeWidth="4.6" />
       <circle cx="104" cy="46" r="3" fill={PAL.sky} /><circle cx="109" cy="60" r="2.6" fill={PAL.sky} /><circle cx="104" cy="88" r="3" fill={PAL.sky} />
     </g>
@@ -57,7 +59,7 @@ export default {
   // "de oorpijn": the earache — Bram holds his hand at his ear, which throbs red.
   'w.oorpijn': () => (
     <g strokeLinecap="round">
-      <Bust who="bram" x={52} y={114} scale={0.84} emotion="pain" bold tilt={8} reach={[{ side: 'r', pose: 'side', x: 88, y: 82, rotate: -26, scale: 0.62, elbow: [100, 108] }]} />
+      <Bust who="bram" look="l" x={52} y={114} scale={0.84} emotion="pain" bold tilt={8} reach={[{ side: 'r', pose: 'side', x: 88, y: 82, rotate: -26, scale: 0.62, elbow: [100, 108] }]} />
       <Hurt x={82} y={50} r={10} />
       <path d="M96 40L104 33M100 50L111 48" stroke={PAL.red} strokeWidth="4.4" />
     </g>
@@ -66,11 +68,11 @@ export default {
   // "de jeuk": the itch — a hand scratches a forearm with red spots on it.
   'w.jeuk': () => (
     <g strokeLinecap="round">
-      <Forearm from={[4, 88]} to={[84, 76]} skin={SKIN.bram} />
+      <Forearm from={[-12, 90]} to={[84, 76]} skin={SKIN.bram} />
       <Hand pose="side" x={82} y={76} rotate={82} scale={0.72} skin={SKIN.bram} mirror />
       <Spots at={[[26, 80], [34, 90], [44, 78], [54, 88], [62, 78], [20, 92]]} />
-      <Hand pose="hold" x={64} y={41} rotate={196} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={34} />
-      <path d="M22 60L28 70M34 56L38 67M90 54L84 63" stroke={PAL.red} strokeWidth="3.6" />
+      <KrabHand x={52} y={79} s={0.8} rotate={16} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <path d="M22 62L28 71M13 68L20 75M86 58L80 66" stroke={PAL.red} strokeWidth="3.6" />
     </g>
   ),
 
@@ -103,7 +105,7 @@ export default {
         <path d="M20 26L26 36M26 23L31 32M34 46L42 56M40 45L47 53" stroke={PAL.cardDark} strokeWidth="2.2" />
       </g>
       <Bust who="henk" x={78} y={114} scale={0.74} emotion="worried" bold />
-      <Spots at={[[66, 60], [70, 68], [90, 58], [88, 67], [76, 48], [83, 78], [71, 77], [79, 92]]} />
+      <Spots at={[[68, 67], [83, 68], [73, 47], [81, 75], [70, 75], [75, 84]]} />
       <Arrow from={[22, 78]} to={[42, 92]} color={PAL.red} width={7} head={12} />
     </g>
   ),
@@ -203,13 +205,10 @@ export default {
     <g strokeLinejoin="round">
       <Bust who="jada" x={56} y={116} scale={0.88} expr="joy" bold
         wear={TUNIC}
-        reach={[{ side: 'r', pose: 'side', x: 100, y: 108, rotate: -70, scale: 0.56, elbow: [106, 126], under: (
-      <g transform="rotate(-14 62 98)">
-        <path d="M30 92Q30 82 44 82H86Q100 84 98 98Q96 110 82 110H42Q30 108 30 92Z" fill={PAL.yellowLight} />
-        <path d="M42 110Q32 108 30 98Q60 106 98 98Q96 110 82 110Z" fill={PAL.yellowShade} />
-        <g transform="translate(43 97) scale(.92)"><circle cx="0" cy="0" r="12" fill={SKIN.bram[0]} /><path d="M-12 -2A12 12 0 0 1 12 -2Q0 -8 -12 -2Z" fill={PAL.ice} /><path d="M-6 3Q-4 5 -2 3M2 3Q4 5 6 3" stroke={PAL.ink} strokeWidth="1.8" fill="none" strokeLinecap="round" /><path d="M-2 7.4Q0 8.8 2 7.4" stroke="#9a5a48" strokeWidth="1.6" fill="none" strokeLinecap="round" /></g>
-      </g>
-      ) }]} />
+        reach={[
+          { side: 'l', pose: 'side', x: 62, y: 112, rotate: 82, scale: 0.56, elbow: [27, 112], under: <BabyInDoek x={62} y={96} s={1.2} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-10} /> },
+          { side: 'r', pose: 'side', x: 93, y: 103, rotate: -76, scale: 0.5, elbow: [99, 122] },
+        ]} />
     </g>
   ),
 
@@ -232,8 +231,7 @@ export default {
       <CareCross x={92} y={26} r={13} /><circle cx="92" cy="26" r="13" fill="none" stroke={PAL.redLight} strokeWidth="2" />
       <path d="M12 42V106M108 74V106" stroke={PAL.steel} strokeWidth="6" />
       <path d="M16 46Q34 38 58 46V84H16Z" fill={PAL.paperShade} />
-      <BedBust who="amina" x={42} y={98} scale={0.58} expr="joy" bold />
-      <g transform="translate(66 78)"><ellipse cx="8" cy="7" rx="19" ry="10" fill={PAL.yellowLight} /><circle cx="-2" cy="0" r="9.4" fill={SKIN.amina[0]} /><path d="M-6 1Q-4.4 2.6 -3 1M0 1Q1.6 2.6 3 1" stroke={PAL.ink} strokeWidth="1.6" fill="none" /><path d="M-9 -4Q-2 -12 6 -4Q-2 -7 -9 -4Z" fill={PAL.brown} /></g>
+      <BedBust who="amina" x={42} y={98} scale={0.58} expr="joy" bold reach={[{ side: 'r', pose: 'side', x: 70, y: 88, rotate: -84, scale: 0.4, elbow: [74, 97], under: <BabyInDoek x={57} y={80} s={0.8} skin={SKIN.amina} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-14} /> }]} />
       <path d="M14 86Q36 82 62 90Q86 82 108 86V100H14Z" fill={PAL.sky} /><path d="M14 94H108V100H14Z" fill={PAL.skyShade} />
     </g>
   ),
@@ -244,8 +242,9 @@ export default {
       <path d="M8 46L60 10L112 46" fill="none" stroke={PAL.clay} strokeWidth="8" />
       <path d="M16 46V106H104V46L60 16Z" fill="#fbf1e2" />
       <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
-      <path d="M62 72Q62 56 80 58L80 78H62Z" fill={PAL.purpleLight} />
-      <circle cx="78" cy="76" r="8" fill={SKIN.jada[0]} /><path d="M74 77Q75.6 78.6 77 77M80 77Q81.6 78.6 83 77" stroke={PAL.ink} strokeWidth="1.5" fill="none" />
+      <path d="M60 80Q56 60 72 57Q90 55 94 80Z" fill={PAL.purpleLight} />
+      <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
+      <ChildHead x={78} y={83} s={0.36} rot={-14} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
       <path d="M62 78H104L98 98H68Z" fill={PAL.card} /><path d="M94 78H104L98 98H90Z" fill={PAL.cardShade} /><path d="M66 84H102" stroke={PAL.white} strokeWidth="4" />
       <path d="M64 100Q83 110 102 100" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />
     </g>
@@ -256,7 +255,8 @@ export default {
   'w.consultatiebureau': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={52} cy={106} rx={44} ry={4} />
-      <ChildBust x={50} y={86} scale={0.62} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.white, PAL.paperShade]} expr="joy" bold />
+      <ChildBust x={50} y={86} scale={0.62} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
+      <path d="M32 72L22 64M68 72L78 64" stroke={PAL.sky} strokeWidth="6.4" /><circle cx="20.6" cy="62.6" r="3.4" fill={SKIN.amina[0]} /><circle cx="79.4" cy="62.6" r="3.4" fill={SKIN.amina[0]} />
       <path d="M10 70Q50 100 90 70L86 86Q50 98 14 86Z" fill={PAL.ice} /><path d="M10 70Q50 100 90 70" fill="none" stroke={PAL.blueLight} strokeWidth="3" />
       <path d="M22 88H78L84 106H16Z" fill={PAL.mist} /><path d="M70 88H78L84 106H74Z" fill={PAL.steel} opacity=".5" />
       <circle cx="50" cy="98" r="7" fill={PAL.white} stroke={PAL.steelDark} strokeWidth="1.8" /><path d="M50 98L53.6 94.4" stroke={PAL.red} strokeWidth="2.4" />

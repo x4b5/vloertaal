@@ -30,12 +30,12 @@ export default {
       <path d="M56 70V66Q56 62 60 62Q64 62 64 66V70" fill="none" stroke={PAL.mist} strokeWidth="2.4" />
       <rect x="54" y="69" width="12" height="10" rx="1.6" fill={PAL.yellow} />
       {/* The strikers with their signs */}
-      {sign(22, 92, -8)}
-      {sign(98, 92, 8)}
-      {sign(60, 84, 0)}
-      <Bust who="henk" x={22} y={124} scale={0.48} expr="neutral" />
-      <Bust who="amina" x={98} y={124} scale={0.48} expr="neutral" flip />
-      <Bust who="jada" x={60} y={124} scale={0.54} expr="neutral" />
+      {sign(39, 98, -4)}
+      {sign(81, 98, 4)}
+      <Bust who="jada" x={60} y={122} scale={0.5} expr="neutral" />
+      {/* Henk and Amina each have a fist round the stick */}
+      <Bust who="henk" x={17} y={124} scale={0.52} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 38.7, y: 92.3, rotate: -6, scale: 0.42, elbow: [43, 112] }]} />
+      <Bust who="amina" x={103} y={124} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'grip', x: 81.3, y: 92.3, rotate: 6, scale: 0.42, elbow: [77, 112], mirror: true }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -8,7 +8,7 @@ export default {
   'w.onderhandelen': '~Y5~Xrwrvzx8qupumsXuoqonvilrkrdvcznrnoqltnvp1m4m6q6tvj .~Xy7swu00tvu1rxytuupyosgss9n6k3sz$wzvxxv2~Xzqvgylzn&jtlnlolnarcplrhvhxmzm4q2uwuvvv0u2q+pwpuoto0nwqtrws0/xtsr%r?ptGs~WCq~WlsMpEtpqqpsNqPsptq/ntgqmmlojmnpnrksnrmmqpoqntnwqtgvhwnznto ~YQ~YEwrutsvnywsyr1o#hxttvqxjwexbvhrgolznspqhTsntpvq',
   'w.ondernemingsraad': '~ZX~X9yr0vwww4q9pwovoznws1%zxwr@mudsrzpuntmss3qvot~V[q~WjsRqXroqprqnsfjpposckqppqWrdroupsmyhoYsftgwgxmyp2szwuuuxtmvnxospvo0rws00wm3myr1v0zvys1rzovpsp4oyovsw8xxuvv0l#ksmlfofrfpnriukwlxo ~YD~Ycn4nzru1pzpsfnlor ~Xz~Ygpy0zsrronn',
   'w.ontslag': '~ZI(?rvstvs~Xsq,r~Xxs.q(quqtnsbsRqZsmopnrCtNpNqtq)s;r5qtM9ppdsTsQpUsoqqoqasNrTfOtotr#rqbrnvguntqtsy3#qxmxntsstsxwridtlwovrvuz3xyqltouq,0sCtovp ~Y#~YCn0rtwp',
-  'w.rust': '~X:~X_zrvt2zxxz8rvswpwnts!p0oxv0*wypvrrbukyn2q6rztvusuzvwxuzqzoxmxkuoxmtnrow1#qtqserZrmlorqupsduHp~WmthqpqpktWvhyl2n7jodkllsopplnpljmgpjspqmxbyixnymxp ~ZV~ZDq4tqtnro',
+  'w.rust': '~X:~X_zrvt2zxxz8rvswpwnts!p0oxv0*wypxrritnuo3p/stoupxryu11y5nxwtstn4o#mzpsHrklkmnqkkt6otjtisJp~WmtiqpqpktWvhyl2n7jodkllsopplnpljmgpjspqmxbyixnymxp ~ZX~Zfpsnxnslrvwwv',
   'w.veilig': '~ZS4)sttr,s.q~X;s:q)ptLrnqpnr~V4Z{f>i!owtwrypvnsbrnoqorktowpsmTroxtwrypvntbrnppnrktmwp4L2SyY0W0S2Qvovryvtxo2#szXsRun [~X00r2xwxu0swq1m2lxiulsfplommmgqhsiwi1l ~Y:~X=Xsm3ws+qxe ~Ys~YTn4$rwf ~Y2~YvWsl4ur#rwd ~YW~Y:m5%rwe',
   'w.werktijden': '~Yf<1r5u!z416718y8t6q4k*l2a9e2dybwcrWqbnfkXajhiXnepbtXxYye6b1i2l7m',
 } as Record<string, string>;

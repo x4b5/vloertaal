@@ -187,8 +187,11 @@ export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
   'w.voornaam': () => (
     <g>
-      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold />
-      <NameCard x={60} y={78} w={46} h={30} band={PAL.red} rot={-8} />
+      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.1, y: 106.0, rotate: 0, scale: 0.54, elbow: [96, 124], under: (
+        <>
+      <NameCard x={67} y={62} w={46} h={30} band={PAL.red} rot={-8} />
+        </>
+      ) }]} />
     </g>
   ),
 
@@ -206,7 +209,7 @@ export default {
       {/* A bracket from the last name over all three of them */}
       <path d="M18 58V51H102V58M74 51V41" fill="none" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       <Bust who="amina" x={22} y={126} scale={0.62} expr="pleased" bold />
-      <Bust who="bram" x={98} y={126} scale={0.62} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={98} y={126} scale={0.62} expr="pleased" bold />
       <ChildBust x={60} y={126} scale={0.53} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),

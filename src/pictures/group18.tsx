@@ -109,7 +109,7 @@ export default {
   // "de receptie": the reception desk — a smiling receptionist behind a counter with a desk bell
   'w.receptie': () => (
     <g>
-      <Bust who="amina" x={50} y={96} scale={0.66} expr="pleased" bold />
+      <Bust who="amina" x={46} y={88} scale={0.66} expr="pleased" bold />
       {/* The counter: light top, wooden front */}
       <Ground cx={60} cy={106} rx={52} ry={4} />
       <Shade color={PAL.cardShade} opacity={1} at={[116, 92, 16, 26]}>

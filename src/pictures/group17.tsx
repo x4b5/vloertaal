@@ -1,8 +1,9 @@
+import { ArmErbij } from './handen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
+import { Ground, Motion, PAL, Shade, Shine, Sparkle, SKIN } from './kit';
 import { Bust } from './bust';
 import { eieren, ui } from './echt/eten';
 
@@ -294,6 +295,8 @@ export default {
           </g>
         }
       />
+      {/* His hand round the pitchfork's handle */}
+      <ArmErbij from={[72, 103]} elbow={[84, 116]} to={[90, 92]} w={13} pose="grip" rotate={48} scale={0.5} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} />
     </g>
   ),
 

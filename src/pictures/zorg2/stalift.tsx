@@ -32,9 +32,9 @@ export default {
       <rect x="62" y="62" width="9" height="18" rx="2" fill={PAL.slateDark} />
       {/* The arm, the grip and the belt round his back */}
       <Move kind="turn" turn={-28} at={[76, 12]} once>
-        <path d="M76 12L34 8" stroke={PAL.sky} strokeWidth="7" />
-        <path d="M34 8V50" stroke={PAL.purpleShade} strokeWidth="3" />
-        <rect x="34" y="48" width="30" height="9" rx="2" fill={PAL.purple} stroke={PAL.purpleShade} strokeWidth="1.6" paintOrder="stroke" />
+        <path d="M76 12L42 8" stroke={PAL.sky} strokeWidth="7" />
+        <path d="M42 8V46" stroke={PAL.purpleShade} strokeWidth="3" />
+        <rect x="39" y="45" width="21" height="8" rx="2" fill={PAL.purple} stroke={PAL.purpleShade} strokeWidth="1.6" paintOrder="stroke" />
       </Move>
       {/* Amina behind the column, working it */}
       <Figure who="amina" x={102} y={104} s={0.82} step={0.1} left expr="pleased" near={[[16, -60], [22, -70]]} />

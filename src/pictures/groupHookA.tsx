@@ -115,7 +115,7 @@ export default {
   'w.vriendelijk': () => (
     <g>
       <Bust who="bram" x={26} y={128} scale={0.74} expr="pleased" />
-      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 68, y: 107, rotate: -16, scale: 0.54, elbow: [64, 126], mirror: true, hold: <Mug x={62} y={100} s={0.95} /> }]} />
+      <Bust who="jada" x={94} y={128} scale={0.76} expr="joy" flip reach={[{ side: 'l', pose: 'grip', x: 81, y: 98, rotate: -50, scale: 0.5, elbow: [84, 126], mirror: true, hold: <Mug x={60} y={98} s={0.95} /> }]} />
     </g>
   ),
 
@@ -159,7 +159,7 @@ export default {
       <Key x={46} y={88} rotate={100} s={0.7} />
       <Key x={54} y={86} rotate={68} s={0.7} />
       <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} />
+      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={63} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,20 +1,6 @@
+import { Child } from '../child';
 import type { JSX } from 'react';
 import { PAL, SKIN } from '../kit';
-import { ChildBust, ChildHead, type ChildLook } from '../child';
-
-/**
- * A toddler sitting cross-legged on the floor (ChildBust with `lap`), its head drawn again a size
- * bigger and a little lower over the bust's own: a big round head on small shoulders, hardly any neck.
- */
-function Toddler({ x, y, s, shirt, lap, ...look }: ChildLook & { x: number; y: number; s: number; shirt: [string, string]; lap: [string, string] }) {
-  const neck = y - 38 * s;
-  return (
-    <g>
-      <ChildBust x={x} y={y} scale={s} age="toddler" shirt={shirt} lap={lap} {...look} hair="none" />
-      <ChildHead x={x} y={neck + 7.4 * s} s={s * 1.3} age="toddler" bold neck={false} {...look} />
-    </g>
-  );
-}
 
 export default {
   // "de groep": the group (the children who are together every day) — three toddlers (the style-B
@@ -25,9 +11,10 @@ export default {
       {/* The mat */}
       <ellipse cx="60" cy="96" rx="54" ry="12" fill={PAL.greenShade} />
       <ellipse cx="60" cy="94" rx="54" ry="11" fill={PAL.green} />
-      <Toddler x={60} y={88} s={0.56} skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} lap={[PAL.navyLight, PAL.navy]} />
-      <Toddler x={27} y={100} s={0.58} skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.red, PAL.redShade]} lap={[PAL.blue, PAL.blueShade]} />
-      <Toddler x={93} y={100} s={0.58} skin={SKIN.bram} hair="short" tone="red" shirt={[PAL.yellow, PAL.yellowShade]} lap={[PAL.blue, PAL.blueShade]} />
+      {/* Three toddlers sitting on it, whole, their arms on their legs */}
+      <Child x={52} y={92} s={1.02} age="toddler" sit skin={SKIN.henk} hair="tails" tone="blond" lash expr="joy" top={[PAL.purple, PAL.purpleShade]} legs={[PAL.navyLight, PAL.navy]} near={[[10, -14], [15, -8.6]]} far={[[4, -14], [11, -9.6]]} />
+      <Child x={20} y={101} s={1.12} age="toddler" sit skin={SKIN.jada} hair="curls" tone="dark" expr="pleased" top={[PAL.red, PAL.redShade]} legs={[PAL.blue, PAL.blueShade]} near={[[10, -14], [15, -8.6]]} far={[[4, -14], [11, -9.6]]} />
+      <Child x={100} y={101} s={1.12} left age="toddler" sit skin={SKIN.bram} hair="short" tone="red" expr="pleased" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.blue, PAL.blueShade]} near={[[10, -14], [15, -8.6]]} far={[[4, -14], [11, -9.6]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
