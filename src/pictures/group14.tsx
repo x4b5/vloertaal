@@ -6,6 +6,7 @@ import { Fingers } from './samen';
 import { bus, trein } from './echt/voertuigen';
 import { ladder } from './echt/gereedschap';
 import { hamer } from './echt/spullen';
+import { fiets, rolstoel } from './echt/rijwielen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -110,36 +111,7 @@ export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through
   // frame, chain guard, mudguards and a rack on the back
   // On the intro card the bike rides in from the left and stops, its wheels turning (once, slowly).
-  'w.fiets': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Move kind="slow" dx={-40} once>
-      <Move kind="turn" turn={-120} at={[29, 80]}><Wheel cx={29} cy={80} r={21} /></Move>
-      <Move kind="turn" turn={-120} at={[91, 80]}><Wheel cx={91} cy={80} r={21} /></Move>
-      {/* Mudguards */}
-      <path d="M8 76A21 21 0 0 1 44 64M76 64A21 21 0 0 1 112 76" fill="none" stroke={PAL.blueShade} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Rack */}
-      <path d="M14 54H48M18 54L29 80" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Frame: chain stay, seat stay, seat tube, step-through tubes, fork */}
-      <path d="M29 80L58 82L50 46M29 80L49 52" fill="none" stroke={PAL.blue} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M58 82Q66 60 84 52M55 72Q66 54 83 46" fill="none" stroke={PAL.blue} strokeWidth="5" strokeLinecap="round" />
-      <path d="M83 44L91 80" stroke={PAL.blueShade} strokeWidth="5" strokeLinecap="round" />
-      {/* Chain guard */}
-      <path d="M26 76H58Q64 80 58 86H26Q22 81 26 76Z" fill={PAL.slateDark} />
-      <circle cx="58" cy="82" r="5" fill={PAL.slate} />
-      {/* Stem, handlebar and grip */}
-      <path d="M83 46L80 32Q74 28 66 32" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M68 31L60 34" stroke={PAL.ink} strokeWidth="6" strokeLinecap="round" />
-      {/* Saddle and post */}
-      <path d="M50 46L49 40" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M38 38Q46 34 56 37Q56 41 49 41Q42 42 38 38Z" fill={PAL.brown} />
-      {/* Front lamp */}
-      <rect x="86" y="46" width="9" height="7" rx="2.4" fill={PAL.slate} />
-      <circle cx="95" cy="49.5" r="2.6" fill={PAL.yellow} />
-      <Shine d="M54 75Q60 62 72 56" width={2} opacity={0.5} />
-      </Move>
-    </g>
-  ),
+  'w.fiets': fiets,
 
   // "het slot": the bike lock — a heavy U-lock clamped through a bike wheel, the key still in it
   'w.slot': () => (
@@ -462,26 +434,7 @@ export default {
   ),
 
   // "de rolstoel": the wheelchair — an empty wheelchair from the side
-  'w.rolstoel': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={46} ry={4} />
-      {/* Frame */}
-      <path d="M78 22H90M78 22V64H34L26 92M40 64L28 100M34 50H72" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M86 22H94" stroke={PAL.ink} strokeWidth="6" strokeLinecap="round" />
-      {/* Back rest and seat */}
-      <rect x="70" y="26" width="10" height="40" rx="4" fill={PAL.blue} />
-      <rect x="32" y="58" width="48" height="10" rx="4" fill={PAL.blueShade} />
-      <rect x="32" y="56" width="46" height="8" rx="4" fill={PAL.blue} />
-      <rect x="40" y="46" width="34" height="6" rx="3" fill={PAL.slate} />
-      {/* Footrest */}
-      <rect x="16" y="90" width="18" height="5" rx="2.5" fill={PAL.slate} />
-      {/* Big wheel and small front wheel */}
-      <Wheel cx={66} cy={78} r={27} spokes={8} />
-      <circle cx="66" cy="78" r="20" fill="none" stroke={PAL.mist} strokeWidth="2.4" />
-      <circle cx="28" cy="100" r="6" fill={PAL.slate} />
-      <circle cx="28" cy="100" r="2" fill={PAL.steel} />
-    </g>
-  ),
+  'w.rolstoel': rolstoel,
 
   // "de datum": the date (round 7, 5 December 2026) — a wall calendar with one day circled in red
   // and a blue pen whose tip points at that day. Before, a date sticker with the digits 18 and 06:

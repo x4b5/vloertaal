@@ -264,6 +264,10 @@ export class Teken {
   v(d: string, fill: string, draw: () => void): this {
     return this.p(d, fill).in(d, draw);
   }
+  /** Something ready-made, such as a part that moves. */
+  los(el: JSX.Element): this {
+    return this.add(el);
+  }
   art(): JSX.Element {
     return (
       <g className="echt" transform="scale(.25)">
