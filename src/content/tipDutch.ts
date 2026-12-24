@@ -97,6 +97,8 @@ export const DUTCH_WORDS: readonly string[] = [
 const DUTCH_IN_TIP: Readonly<Record<string, readonly string[]>> = {
   'c.counting': ['vier', 'acht', 'tien', 'elf'],
   'c.dates': ['juni'],
+  'c.illness': ['ABU', 'NBBU'],
+  'c.deductions': ['polis'], // "police" in Turkish
   'be.c.letters': ['CAW'],
   'be.c.housing': ['CAW'],
 };

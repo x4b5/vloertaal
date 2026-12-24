@@ -1263,8 +1263,8 @@ waar je werkt. Vraag aan het begin hoe het moet.
 - Dat kan tot 2 jaar ⚖️ duren.
 - In het eerste jaar krijg je minstens het minimumloon ⚖️. Een cao geeft vaak meer.
 - Heb je een tijdelijk contract? Dan stopt je loon op de einddatum ⚖️.
-- Werk je via een uitzendbureau? Soms stopt je contract dan al als je ziek wordt ⚖️. Kijk in je contract.
-- Vraag dan UWV naar de Ziektewet.
+- Werk je via een uitzendbureau van de ABU of de NBBU? Dan stopt je contract niet omdat je ziek bent ⚖️. Bij een ander bureau kan dat soms wel ⚖️.
+- Is je contract gestopt en ben je nog ziek? Vraag UWV naar de Ziektewet.
 
 **Vraag 1 · Waar of niet waar?** "Als je ziek bent, krijg je geen loon."
 
@@ -1306,8 +1306,8 @@ Pas deze vraag dan aan.*
 
 **Onthoud:** Ziek? Je krijgt meestal minstens 70 procent ⚖️ van je loon.
 
-**Wie kan je helpen:** de bedrijfsarts · UWV (heb je geen werkgever meer, of werk je via een
-uitzendbureau? Vraag naar de Ziektewet) · een vakbond · het Juridisch Loket.
+**Wie kan je helpen:** de bedrijfsarts · UWV (heb je geen werkgever meer?
+Vraag naar de Ziektewet) · een vakbond · het Juridisch Loket.
 
 ---
 

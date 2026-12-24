@@ -2241,7 +2241,7 @@ describe('pocket card phrases', () => {
       'Dat wil ik eerst op papier zien.',
       'We houden de kosten van de bus in op je loon.',
       'Mag dat? Dat vraag ik eerst na.',
-      'Waarvoor is deze inhouding?',
+      'Ben ik via het bureau verzekerd?',
       'de huisvesting',
       'de huisgenoot',
       'de huisregels',

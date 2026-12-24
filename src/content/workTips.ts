@@ -279,13 +279,15 @@ const coreTips: CultureTip[] = [
   // place of the oproepovereenkomst and a shorter agency phase A from 1 January 2028 (secondary sources;
   // check the Staatsblad). The text below is right until then; rewrite it before those dates.
   // ⚖️ check: 70%, up to 2 years, first year at least the minimum wage, at most 2 wachtdagen ⚖️ (BW 7:629);
-  // uitzendbeding ⚖️ (BW 7:691 lid 2). More in docs/juridische-check.md.
+  // uitzendbeding ⚖️ (BW 7:691 lid 2). An agency of the ABU or NBBU may not end the contract during illness,
+  // with or without the uitzendbeding; it pays until the end date at most ⚖️ (UWV, "Uitzendkracht en ziek",
+  // 30 June 2025; Cao voor Uitzendkrachten 2026-2028, art. 18). More in docs/juridische-check.md.
   tip({
     id: 'c.illness',
     lessonId: 'l.illness',
     emoji: '👩‍⚕️',
     title: 'Your rights when you are sick',
-    body: 'When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency? If your contract has an agency clause (uitzendbeding), it can end when you get sick. Then ask UWV about the Ziektewet, or ask a union.',
+    body: 'When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency that is a member of the ABU or NBBU? Then your contract does not stop because you are sick, only on its end date. With another agency it can stop, if it has an agency clause (uitzendbeding). Has your contract stopped and are you still sick? Ask the agency or UWV about the Ziektewet, or ask a union.',
     phrase: { id: 'c.illness.p', nl: 'Ik ben weer beter. Ik kom morgen werken.', en: 'I am better again. I will come to work tomorrow.' },
     situation: { id: 'c.illness.s', en: 'You are sick for a week. Your employer sends you to the company doctor. What do you do?' },
     options: [
@@ -3684,12 +3686,15 @@ const vijfUnitsTips = [
   // ⚖️ check: Other costs, like transport, work clothes, fines or a fee for finding you a job, may not
   // come off the minimum wage ⚖️ (the same: only those two may come off; a fee for the job is never
   // allowed, Waadi art. 9 lid 1; protective clothing is free, Arbobesluit art. 8.1 and Arbowet art. 8).
+  // ⚖️ check: Not insured? Arrange it yourself quickly ⚖️ (who works here must have Dutch health insurance,
+  // Zvw art. 2; within 4 months, Rijksoverheid, 4 March 2026; the number is left out on purpose). The agency
+  // may offer a policy, the worker may choose another (Cao voor Uitzendkrachten 2026-2028, art. 49).
   tipFor(
     'deductions',
     '➖',
     'What may come off your pay?',
-    'You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing.',
-    ['Waarvoor is deze inhouding?', 'What is this deduction for?'],
+    'You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing. Health insurance does not always come with the job. Ask the agency if you are insured through them, and ask for the policy (polis). Not insured? Arrange it yourself quickly.',
+    ['Ben ik via het bureau verzekerd?', 'Am I insured through the agency?'],
     'The agency takes money off your pay for the bus to work. You earn the minimum wage. What do you do?',
     [
       'Ask about it: this is not allowed.',
