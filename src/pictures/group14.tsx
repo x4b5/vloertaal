@@ -3,8 +3,9 @@ import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
-import { Bust } from './bust';
-import { SittingLegs } from './zitten';
+import { Bust, Figure } from './bust';
+import { Pose } from './poses';
+import { Fingers } from './samen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -116,15 +117,6 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
     </g>
   );
 }
-
-/** The two arm rests of the client's armchair, from the front: rolled at the top, down to the seat's edge. */
-const ARM_RESTS = (
-  <g>
-    <path d="M12 80Q12 71 21 71Q30 71 30 80V102Q30 104 28 104H16Q14 104 14 102Z" fill={PAL.green} />
-    <path d="M100 80Q100 71 91 71Q82 71 82 80V102Q82 104 84 104H96Q98 104 98 102Z" fill={PAL.green} />
-    <path d="M24 72Q30 73 30 80V102Q30 104 28 104H25Q27 90 24 72ZM94 72Q100 73 100 80L98 102Q98 104 96 104H93Q96 90 94 72Z" fill={PAL.greenShade} />
-  </g>
-);
 
 export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through
@@ -503,31 +495,34 @@ export default {
     </g>
   ),
 
-  // "de cliënt": the client — an older man sitting in his armchair; the carer's hand rests on his
-  // shoulder. The whole chair and his legs, so he sits in it (24 December 2026: only the green back
-  // behind him, it read as a wall).
+  // "de cliënt": the client — an older man sits in his armchair, seen from the side; the carer stands
+  // behind it in a blue tunic with her hand on his shoulder, and they are both whole people (24 December
+  // 2026, the owner: from the front, with short legs and a loose hand from the card's edge, it looked odd).
   'w.client': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={56} cy={110} rx={48} ry={4} />
-      {/* The armchair: its feet, the back with its two wings, the seat */}
-      <path d="M22 100H30L28.6 110H23.4ZM82 100H90L88.6 110H83.4Z" fill={PAL.woodShade} />
-      <path d="M22 88V32Q22 18 36 17Q56 14 76 17Q90 18 90 32V88Z" fill={PAL.greenShade} />
-      <path d="M31 88V34Q31 24.6 40 24Q56 22 72 24Q81 24.6 81 34V88Z" fill={PAL.green} />
-      <rect x="24" y="78" width="64" height="24" rx="3" fill={PAL.greenShade} />
-      <path d="M28 78Q56 73 84 78V87H28Z" fill={PAL.green} />
-      <SittingLegs x={56} y={86} floor={110} cloth={[PAL.steelDark, PAL.slate]} shoe={PAL.clayShade} />
-      <Bust who="henk" x={56} y={84} scale={0.6} expr="pleased" bold trui={[PAL.purple, PAL.purpleShade]}
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(5 1)">
+      <Ground cx={54} cy={106} rx={50} ry={4} />
+      {/* The carer behind the chair */}
+      <Figure who="amina" x={25} y={105} s={1.02} step={0.1} expr="pleased" gaze={[1, 0.5]} hand
+        clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]}
+        near={[[15, -61], [27, -59]]} />
+      {/* The armchair: feet, back, seat */}
+      <path d="M40 98H46L45 106H41ZM76 98H82L81 106H77Z" fill={PAL.woodShade} />
+      <path d="M33 47Q32 38 40 37Q48 36.4 50 44L56 84H40Z" fill={PAL.green} />
+      <path d="M33 47Q32 38 40 37Q36.6 41 38 48L45 98H39Z" fill={PAL.greenShade} />
+      <rect x="42" y="80" width="43" height="12" rx="3" fill={PAL.green} />
+      <Pose who="henk" x={60} y={78} s={1.1} expr="pleased" thighFront
+        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, PAL.steelDark, PAL.slate]}
         wear={<>
-          <path d="M49 92L60 118L71 92Z" fill={PAL.paper} />
-          <path d="M49 92L60 118L71 92M60 118V134" fill="none" stroke={PAL.purpleShade} strokeWidth="3" />
-          <circle cx="64.4" cy="126" r="2.2" fill={PAL.purpleShade} />
+          <path d="M-3.6 -77.4L2.4 -62L7 -77.4Z" fill={PAL.paper} />
+          <path d="M-3.6 -77.4L2.4 -62L7 -77.4M2.4 -62V-44" fill="none" stroke={PAL.clayShade} strokeWidth="1.6" />
         </>}
-        reach={[
-          { side: 'l', pose: 'side', x: 43, y: 83, rotate: 96, scale: 0.46, elbow: [34, 80], under: ARM_RESTS },
-          { side: 'r', pose: 'side', x: 69, y: 83, rotate: -96, scale: 0.46, elbow: [78, 80], mirror: true },
-        ]} />
-      {/* The carer's flat hand laid on his shoulder, seen from the side (5 December 2026, pose "side") */}
-      <Hand pose="side" x={98} y={55} rotate={-108} scale={0.6} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={44} mirror />
+        near={[[22, 0.4], [23, 20.4]]} far={[[20, 1], [20.6, 20.4]]}
+        nearArm={[[9, -12.6], [17, -5.4]]} farArm={[[-1, -13], [11, -6.6]]} />
+      {/* Her fingers over his shoulder */}
+      <Fingers x={51.6} y={44.4} turn={-16} s={0.62} skin={SKIN.amina} />
+      {/* The near side of the chair, with its arm rest, in front of his hip */}
+      <path d="M40 74Q40 69 45 69H71Q77 69 77 74.6Q77 79 73 80V99H41Z" fill={PAL.green} />
+      <path d="M41 90H73V99H41ZM45 78H73V80H45Z" fill={PAL.greenShade} />
     </g>
   ),
 

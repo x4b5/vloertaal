@@ -66,6 +66,9 @@ export type PoseProps = {
    * the viewer in front of the body). Off: the torso overlaps the top of the legs, as standing.
    */
   thighFront?: boolean;
+  /** Other clothes than their own, as a row of CLOTHES, with `wear` drawn on the torso (Figure's units). */
+  clothes?: [string, string, string, string, string, string];
+  wear?: ReactNode;
   /** Drawn in the figure's units between the body and the near arm (a box in the hands). */
   children?: ReactNode;
 };
@@ -76,9 +79,9 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0] }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
-  const [top, topShade, sleeve, backSleeve, legs, legsShade] = CLOTHES[who];
+  const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
   const farHip: Pt = [-2, 0];
   const side = isSide(nearArm, farArm);
@@ -88,18 +91,18 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const nearA = armLength(nearS, nearArm ?? [rot([12.4, -14], lean), rot([12.6, -1.5], lean)]);
   const farA = armLength(farS, farArm ?? [rot([-12.4, -14], lean), rot([-12.6, -1.5], lean)]);
 
-  const bare = who === 'jada';
+  const bare = who === 'jada' && !clothes;
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.
   const body = (
     <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
-      <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own top={top} shade={topShade} sway={0.4} side={side} /></g>
+      <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>
       <Hoofd tilt={tilt - Math.max(-14, Math.min(14, lean * 0.35))}>
-        <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} collar />
+        <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} collar={!clothes} />
       </Hoofd>
     </g>
   );
@@ -108,7 +111,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const L: [Pt, Pt, Pt] = [nearHip, ...near];
   const G: [Pt, Pt, Pt] = [farHip, ...far];
   const rim = legs === PAL.navy || legs === PAL.navyLight ? <><Been joints={G} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /><Been joints={L} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /></> : null;
-  const strap = who === 'bram' ? PAL.silver : who === 'jada' ? PAL.blue : undefined;
+  const strap = clothes ? undefined : who === 'bram' ? PAL.silver : who === 'jada' ? PAL.blue : undefined;
   const nearUp = !side && isRaised([nearX, -26.6], [rot(nearA[0], -lean), rot(nearA[1], -lean)]);
   const farUp = !side && isRaised([farX, -26.6], [rot(farA[0], -lean), rot(farA[1], -lean)]);
   return {
