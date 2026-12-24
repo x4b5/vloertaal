@@ -763,11 +763,9 @@ export default {
     </g>
   ),
 
-  // "aankleden": helping someone get dressed — Amina (on the left) pulls a jumper down over Henk's
-  // head: her hand has its hem, his head is already through the neck, the jumper still bunched on his
-  // shoulders over his white vest; an arrow beside him points down.
-  // On the intro card: her hand pulls the jumper down from above to over his head.
-  // Once and slowly (it is put on: it happens once).
+  // "aankleden": helping someone get dressed — Amina (on the left) pulls Henk's jumper down by its hem:
+  // his arms are in the sleeves, his white vest still shows under it; an arrow beside him points down.
+  // On the intro card: her hand pulls the hem down, once and slowly (it is put on: it happens once).
   'w.aankleden': () => (
     <g>
       {/* The jumper is on, his arms in the sleeves; under it his white vest still shows */}
@@ -777,8 +775,8 @@ export default {
         <path d="M22 121Q60 113 98 121" fill="none" stroke={PAL.clayShade} strokeWidth="4.6" />
       </>} />
       {/* Her hand pulls its hem down */}
-      <Bust who="amina" x={26} y={126} scale={0.5} expr="pleased" flip reach={[{ side: 'r', pose: 'pinch', x: 50, y: 120, rotate: 30, scale: 0.44, elbow: [42, 128] }]} />
-      <Arrow from={[113, 66]} to={[113, 98]} color={PAL.sky} width={5} head={8} />
+      <Bust who="amina" x={26} y={126} scale={0.5} expr="pleased" flip reach={[{ side: 'r', pose: 'pinch', x: 50, y: 120, rotate: 30, scale: 0.44, elbow: [42, 128], move: { kind: 'from', dy: -10, once: true } }]} />
+      <Arrow from={[109, 48]} to={[109, 78]} color={PAL.sky} width={5} head={8} />
     </g>
   ),
 
