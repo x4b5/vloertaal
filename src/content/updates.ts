@@ -27,6 +27,8 @@ export const UPDATES: Update[] = [
       'Vloertaal start sneller op een langzame verbinding.',
       'Op de startpagina kun je altijd een ander onderwerp kiezen, ook als er een herhaling klaarstaat.',
       'De herinnering in je agenda begint nu met Vloertaal en staat in je eigen taal. Een herinnering die je al hebt, verandert niet vanzelf.',
+      'Verbeterd: ben je ziek en werk je via een uitzendbureau? Bij een bureau van de ABU of de NBBU stopt je contract niet omdat je ziek bent. Eerder stond er dat het wel kon stoppen. Dat is nu goed in de taalcursus (Je rechten als je ziek bent) en in Werkregels.',
+      'Nieuw in de les "Loon en inhoudingen", bij "Werken via een uitzendbureau": de vraag "Ben ik via het bureau verzekerd?", met uitleg over je zorgverzekering.',
     ],
   },
   {

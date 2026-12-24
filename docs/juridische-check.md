@@ -1000,11 +1000,11 @@ ______________________________________________________________
 
 *Unit „Ziekte” (tot 5 november 2026 in „Verlof en ziekte”), les „Sick at home” (`l.illness`)*
 
-**Samenvatting (NL):** Bij ziekte min. 70% van het loon, tot 2 jaar; cao vaak meer; max. 2 wachtdagen zonder loon, alleen als contract of cao dat zegt; de baas mag niet vragen welke ziekte; gezondheid bespreek je met de bedrijfsarts; beter melden; in het eerste jaar minstens het minimumloon; een tijdelijk contract stopt op de einddatum, ook bij ziekte; via een uitzendbureau met een uitzendbeding kan het contract stoppen als je ziek wordt, vraag dan UWV naar de Ziektewet. Uitleg: de bedrijfsarts geeft geen medische details door, alleen wat je kunt.
+**Samenvatting (NL):** Bij ziekte min. 70% van het loon, tot 2 jaar; cao vaak meer; max. 2 wachtdagen zonder loon, alleen als contract of cao dat zegt; de baas mag niet vragen welke ziekte; gezondheid bespreek je met de bedrijfsarts; beter melden; in het eerste jaar minstens het minimumloon; een tijdelijk contract stopt op de einddatum, ook bij ziekte; werk je via een uitzendbureau van de ABU of NBBU, dan stopt het contract niet omdat je ziek bent, alleen op de einddatum; bij een ander bureau kan het met een uitzendbeding wel; is het contract gestopt en ben je nog ziek, vraag het bureau of UWV naar de Ziektewet. Uitleg: de bedrijfsarts geeft geen medische details door, alleen wat je kunt.
 
 **Tekst (Engels, wordt vertaald):**
 
-> When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency? If your contract has an agency clause (uitzendbeding), it can end when you get sick. Then ask UWV about the Ziektewet, or ask a union.
+> When you are sick, your employer must pay at least 70% of your wage, for up to 2 years. A cao often gives more. There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so. Your boss may not ask what illness you have. You talk about your health and your work with the company doctor (bedrijfsarts). Call your employer when you are better (betermelden). In the first year you get at least the minimum wage. A temporary contract stops on its end date, also when you are sick. Working through an agency that is a member of the ABU or NBBU? Then your contract does not stop because you are sick, only on its end date. With another agency it can stop, if it has an agency clause (uitzendbeding). Has your contract stopped and are you still sick? Ask the agency or UWV about the Ziektewet, or ask a union.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
@@ -1021,7 +1021,7 @@ ______________________________________________________________
 - There can be up to 2 waiting days (wachtdagen) without pay, but only if your contract or cao says so.
 - In the first year you get at least the minimum wage.
 
-**Onze eigen vraag hierbij:** Klopt de zin over het uitzendbeding (art. 7:691 lid 2 BW)? Werkregels (les 6.2) zegt nu hetzelfde: tijdelijk contract stopt op de einddatum, via een uitzendbureau kan het contract soms al stoppen bij ziekte, en dan Ziektewet via UWV.
+**Onze eigen vraag hierbij:** Aangepast op 24 december 2026: een bureau van de ABU of NBBU mag het contract niet stoppen bij ziekte, met of zonder uitzendbeding (UWV, „Uitzendkracht en ziek”, 30 juni 2025; Cao voor Uitzendkrachten 2026-2028, art. 18). Eerder zei de tip dat het met een uitzendbeding altijd kon. Klopt het zo, ook voor bureaus zonder deze cao (art. 7:691 lid 2 BW)? Werkregels (les 6.2) zegt hetzelfde.
 
 **Oordeel deskundige:**
 
@@ -2100,17 +2100,17 @@ ______________________________________________________________
 
 *Unit „Werken via een uitzendbureau”, les „Pay and deductions” (`l.deductions`)*
 
-**Samenvatting (NL):** Je hebt recht op minstens hetzelfde loon als werknemers van de inlener die hetzelfde werk doen. Een inhouding moet op je loonstrook staan. Belasting en premies gaan er volgens de wet af. Daarnaast mag het bureau van het minimumloon maar twee kosten inhouden: huur voor je huisvesting en de premie van je zorgverzekering, en alleen als je daar schriftelijk mee instemde. Andere kosten (vervoer, werkkleding, boetes, geld voor het vinden van werk) mogen niet van het minimumloon af. Snap je een inhouding niet? Vraag het bureau om schriftelijke uitleg.
+**Samenvatting (NL):** Je hebt recht op minstens hetzelfde loon als werknemers van de inlener die hetzelfde werk doen. Een inhouding moet op je loonstrook staan. Belasting en premies gaan er volgens de wet af. Daarnaast mag het bureau van het minimumloon maar twee kosten inhouden: huur voor je huisvesting en de premie van je zorgverzekering, en alleen als je daar schriftelijk mee instemde. Andere kosten (vervoer, werkkleding, boetes, geld voor het vinden van werk) mogen niet van het minimumloon af. Snap je een inhouding niet? Vraag het bureau om schriftelijke uitleg. Een zorgverzekering hoort niet altijd bij het werk: vraag of je via het bureau verzekerd bent en vraag om de polis; niet verzekerd, regel het dan snel zelf.
 
 **Tekst (Engels, wordt vertaald):**
 
-> You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing.
+> You have a right to at least the same pay as workers of the hirer who do the same work. Money that is taken off your pay (inhouding) must be on your payslip. Tax and premiums come off by law. Apart from those, the agency may only take off two costs from the minimum wage: rent for your housing and the premium for health insurance, and only if you agreed to it in writing. Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage. Do not understand a deduction? Ask the agency to explain it in writing. Health insurance does not always come with the job. Ask the agency if you are insured through them, and ask for the policy (polis). Not insured? Arrange it yourself quickly.
 >
 > *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
 
 **Grondslag (onze lezing):** Gelijk loon: Waadi art. 8 lid 1 (minstens het loon en de vergoedingen van werknemers in een gelijke of gelijkwaardige functie bij de inlener) en de inlenersbeloning in de uitzend-cao; dezelfde zin als c.agency. Vanaf 1 januari 2027 gelijkwaardige arbeidsvoorwaarden (Wet meer zekerheid flexwerkers; secundaire bronnen). Inhouding op de loonstrook: BW 7:626 lid 2. Belasting en premies: de wettelijke inhoudingen (WML art. 13 lid 1). Alleen huur en zorgverzekering van het minimumloon, met schriftelijke toestemming: WML art. 13 en het besluit over inhoudingen en verrekeningen op het minimumloon, sinds 1 januari 2017 (Wet aanpak schijnconstructies): huur hooguit 25% van het minimumloon en alleen voor huisvesting die aan de kwaliteitseisen voldoet, zorgverzekering hooguit de premie zelf (beide getallen staan bewust niet in de tip). Geen geld voor het vinden van werk: Waadi art. 9 lid 1. Beschermende werkkleding is gratis: Arbowet art. 8 en Arbobesluit art. 8.1. Gepland: geen huur meer van het minimumloon per 1 juli 2028 (Kamerbrief SZW 10 september 2026; `UPCOMING_LAW` in `src/content/updates.ts`).
 
-**Zeg het zo (Nederlands):** „Waarvoor is deze inhouding?” — *What is this deduction for?*
+**Zeg het zo (Nederlands):** „Ben ik via het bureau verzekerd?” — *Am I insured through the agency?*
 
 **Situatie in de les:** The agency takes money off your pay for the bus to work. You earn the minimum wage. What do you do?  
 **Goede antwoord:** Ask about it: this is not allowed.  
@@ -2125,6 +2125,7 @@ ______________________________________________________________
 - „Other costs, like transport, work clothes, fines or a fee for finding you a job, may not come off the minimum wage”: juist? Boven het minimumloon mag meer, met afspraken: is de tip zo niet misleidend voor wie meer verdient dan het minimumloon?
 - „Tax and premiums come off by law”: is dit genoeg, of moeten pensioenpremie (StiPP) en loonbeslag ook genoemd worden?
 - De situatie gaat over kosten voor de bus van het minimumloon. Is het goede antwoord „this is not allowed” zo stellig houdbaar?
+- Nieuw op 24 december 2026, de zorgverzekering (Zvw art. 2; Rijksoverheid, 4 maart 2026: binnen 4 maanden, bewust niet als getal in de tip; Cao voor Uitzendkrachten 2026-2028, art. 49). Klopt „Health insurance does not always come with the job” en „arrange it yourself quickly”, ook voor wie kort in Nederland werkt?
 
 **Oordeel deskundige:**
 
