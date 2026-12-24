@@ -20,6 +20,6 @@ export default {
   'w.taalschool': '~X03=s7rytuttyq/s#oymvs8vs9qrqsbmnpkqBtkuoyp;s=qzryutttyr!s!pyouktWqVrW73sustuqzqv]q!ststurzqumtr#s^q/pt~WXsEpEtMpOsqpqLsOqVnpporjsovp#s@qqhsnvp1rYbAskpnnqlrmsGtktpvp',
   'w.termijn': '~ZI3wssst1-rvustr9s,q,r~Xxs:rypvmu~V&qXss/rtpuMtUqTsopqorhsosmqJsQpIsnvq,rrLrSrasnsqvp-ssivovrvus1.p:t8qsiuo &~Yuq+s[xfxiylkkmk',
   'w.uitnodiging': '~Yd8~Xvs.qzvtws>q)s#0xtvr.s?q/qvptntjr~WFq~Wls~WoqoppoqPsLrNto5iqJtQqTsnvpuq~Xut',
-  'w.wachtkamer': '~Xz4[s-q~Xus[q+svstttwq%t*q,r)q&t:p%pumtUsZqLsIq~WosMqQsmqpopmsaqRsNpctIqLsKumwp',
+  'w.wachtkamer': '~Xz4[s-q~Xus[q+svstttwq%t*q,r)q&t:p%pumtUsaqKsIq~WosMqQsmqpopmsaqQsRqOsRqLsMumwp',
   'w.werkervaringsplek': '~Ykxtsuvy79uusqtutssb7w/qupspqbhpqa2ornkwYefomrpur+ozY ~Xz~X.0rxsyuxvxxuxu1rvsvpvrvownsp9o0nwsz&zwqurumvjnktdtnuqurwRnqhtppvfwlvq(wupurwstuvnvo2owr3uwvwyu1t+oynuoznxs2%yxvwwv0tuq/szqtpsrvquosNsIqIsDqFsUqQsnqolsgoqqptXwqvixlxpyq7ntksikjnsooqprononipjsnqntnrnvivlxmxo ~Y-~YWpwpskrnnmqqsn&stustuq1k1n30rwo0orpoqposnvp2rusturtptvrslnlngqirZ',
 } as Record<string, string>;

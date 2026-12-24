@@ -1,3 +1,4 @@
+import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
 import { Arrow, Box, Cross, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
@@ -127,8 +128,7 @@ function HeightBoard() {
 function Desk() {
   return (
     <g>
-      <rect x="16" y="76" width="7" height="30" rx="1.4" fill={PAL.woodShade} />
-      <rect x="97" y="76" width="7" height="30" rx="1.4" fill={PAL.woodShade} />
+      <Voorkant x0={14} x1={106} y={76} floor={105} />
       <path d="M12 70H108L104 64H16Z" fill={PAL.cardLight} />
       <rect x="10" y="70" width="100" height="8" rx="1.6" fill={PAL.wood} />
       <Shine d="M20 67H70" color={PAL.white} width={2} opacity={0.5} />

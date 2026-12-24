@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Clock, Ground, PAL, SKIN, Shade, Shine, r1 } from '../kit';
 import { Bust } from '../bust';
@@ -76,8 +77,7 @@ export default {
       {/* The low table with a puzzle and blocks */}
       <rect x="8" y="86" width="108" height="8" rx="1.5" fill={PAL.wood} />
       <rect x="8" y="92" width="108" height="3" fill={PAL.woodShade} />
-      <rect x="16" y="95" width="5" height="12" fill={PAL.woodShade} />
-      <rect x="99" y="95" width="5" height="12" fill={PAL.woodShade} />
+      <Voorkant x0={12} x1={112} y={95} floor={107} />
       <rect x="32" y="80" width="12" height="7" rx="1" fill={PAL.red} />
       <rect x="44" y="80" width="12" height="7" rx="1" fill={PAL.yellow} />
       <rect x="60" y="76" width="9" height="11" rx="1" fill={PAL.sky} />
@@ -102,8 +102,7 @@ export default {
       {/* The kitchen table */}
       <rect x="14" y="90" width="92" height="7" rx="1.5" fill={PAL.wood} />
       <rect x="14" y="95" width="92" height="2" fill={PAL.woodShade} />
-      <rect x="20" y="97" width="5" height="9" fill={PAL.woodShade} />
-      <rect x="95" y="97" width="5" height="9" fill={PAL.woodShade} />
+      <Voorkant x0={18} x1={102} y={97} floor={106} />
       <rect x="52" y="84" width="8" height="7" rx="1" fill={PAL.white} />
       <rect x="57" y="84" width="3" height="7" fill={PAL.paperShade} />
     </g>

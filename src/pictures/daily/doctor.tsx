@@ -1,3 +1,4 @@
+import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
@@ -174,12 +175,15 @@ export default {
 
   // "het onderzoek": the examination — the stethoscope on Bram's chest: the doctor listens.
   'w.onderzoek': () => (
-    <g strokeLinecap="round">
-      <Bust who="bram" x={42} y={116} scale={0.86} expr="neutral" bold />
-      <path d="M58 98Q74 116 88 96T106 44" fill="none" stroke={PAL.slate} strokeWidth="4.6" />
-      <path d="M106 44Q92 34 94 14M106 44Q114 32 110 14" fill="none" stroke={PAL.steelDark} strokeWidth="4" />
-      <circle cx="54" cy="97" r="9" fill={PAL.steelDark} /><circle cx="53" cy="96" r="7" fill={PAL.silver} />
-      <Hand pose="pinch" x={84} y={114} rotate={-58} scale={0.7} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={26} />
+    <g strokeLinecap="round" strokeLinejoin="round">
+      <Bust who="bram" x={34} y={118} scale={0.72} expr="neutral" bold bare trui={[PAL.sky, PAL.skyShade]} />
+      {/* The doctor listens: the tube runs from her ears to the disc on his chest */}
+      <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'l', pose: 'pinch', x: 63, y: 107, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
+        <g>
+          <path d="M84 78Q82 96 92 97Q102 96 103 78M92 97Q90 112 72 108Q58 104 48 102" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          <circle cx="45" cy="102" r="7" fill={PAL.steelDark} /><circle cx="44.4" cy="101.4" r="5.2" fill={PAL.silver} />
+        </g>
+      ), keep: true }]} />
     </g>
   ),
 
@@ -228,7 +232,7 @@ export default {
       <CareCross x={92} y={26} r={13} /><circle cx="92" cy="26" r="13" fill="none" stroke={PAL.redLight} strokeWidth="2" />
       <path d="M12 42V106M108 74V106" stroke={PAL.steel} strokeWidth="6" />
       <path d="M16 46Q34 38 58 46V84H16Z" fill={PAL.paperShade} />
-      <Bust who="amina" x={42} y={98} scale={0.58} expr="joy" bold />
+      <BedBust who="amina" x={42} y={98} scale={0.58} expr="joy" bold />
       <g transform="translate(66 78)"><ellipse cx="8" cy="7" rx="19" ry="10" fill={PAL.yellowLight} /><circle cx="-2" cy="0" r="9.4" fill={SKIN.amina[0]} /><path d="M-6 1Q-4.4 2.6 -3 1M0 1Q1.6 2.6 3 1" stroke={PAL.ink} strokeWidth="1.6" fill="none" /><path d="M-9 -4Q-2 -12 6 -4Q-2 -7 -9 -4Z" fill={PAL.brown} /></g>
       <path d="M14 86Q36 82 62 90Q86 82 108 86V100H14Z" fill={PAL.sky} /><path d="M14 94H108V100H14Z" fill={PAL.skyShade} />
     </g>

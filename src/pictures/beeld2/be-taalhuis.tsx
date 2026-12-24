@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bubble, Dots, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -29,9 +30,9 @@ export default {
       <Bust who="amina" x={34} y={98} scale={0.5} bold talk expr="pleased" />
       <Bust who="bram" x={86} y={98} scale={0.5} bold talk expr="pleased" flip />
       {/* The table */}
+      <Voorkant x0={12} x1={108} y={94} floor={109} />
       <rect x="8" y="88" width="104" height="10" rx="2" fill={PAL.cardShade} />
       <rect x="8" y="84" width="104" height="8" rx="2" fill={PAL.card} />
-      <path d="M18 98V108M102 98V108" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
       <Shine d="M14 86H32" width={2.4} opacity={0.5} />
       <Cup x={46} y={86} />
       <Cup x={76} y={86} flip />

@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.alleen': '~X/~Xryr1wxxtxrypxt+o4mznwsy8w2t40rYsm3mzpzrzt1wttr?qsnsrx3srknqqqsF6k3pzt3yr@qsnsrx2swtsvs4pvnthrq9quotksnoqorhrierr9pumsoqqorZhrs9pultopqoraZrq9qtmspqporZ~WXrZrp!nulrnpqoqZiroppqqooqqprbtfvfxkwp&jtfmjoknooltXvgxj0n ~Yx~Y*ry5qrl ~ZM~Y,rx3qtrrm',
+  'w.alleen': '~X/~Xryr1wxxtxrypxt+o4mznwsy8w2t40rYsm3mzpzrzt1wttr?qsnsrx3srknqqqsF2lzozryt2wtur?qsnsrx5tttsvs3ovktq9pvos~WasGqAsOqWrnqqnqZkppnoqqprbtcwhxl,htfmjoknooltXvgxj0n ~Yx~Y*ry5qrl ~ZM~Y,rx3qtrrm',
   'w.ambulance': '~X$~Xs!swutz*s:qwsvutvs&(rwszxwy6*r%s#pzovmtfrj2oujvmrkrinopomnk~WQsnymxhvkrmqinllnlfqmppoomrjsOqNs~Wmtmyn-rslunwo',
   'w.apotheek': '~Yi36rwvtuq((rwusur]qumuRrs(qtovoshrq~X5q4a4NsRqeqoppoqUt~Wn8e~XusporRRsmnqoqDvluq(ssPwn ~Y1~Yp#t$qvstttws6qtosq_6juqusutuwqwpuotZ1lqoomsOskooopkqUsToqqqqctmuo',
   'w.arm': '~Y-~Xyurvuxqustuvquttus8m4n[r+n-pymyhvTuCqNnpvovltXvbrgpoqqprbqNsRspzo1q9s0tzvvvvx_x;v3~WaoopnpSvmuqvrtp',

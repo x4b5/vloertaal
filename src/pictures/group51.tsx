@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
-import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, limb } from './kit';
+import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 51 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -89,20 +89,14 @@ export default {
   // "makkelijk": easy (round 7, 5 December 2026) — Jada, pleased, holds a box up high on one flat
   // hand, as if it weighs nothing: no effort at all. Before, a green line in a bubble, which said
   // nothing. ("moeilijk" is Bram with the knot in his bubble.)
-  'w.makkelijk': () => {
-    const [skin, skinShade] = SKIN.jada;
-    return (
-      <g>
-        <Bust who="jada" x={40} y={124} scale={0.7} expr="pleased" bold />
-        {/* Her arm: the yellow sleeve to the elbow, the bare forearm up to the flat hand */}
-        <path d={limb([64, 104], [94, 100], 11, 9)} fill={PAL.yellowShade} />
-        <path d={limb([94, 100], [94, 66], 9, 7)} fill={skin} />
-        <path d="M97.4 98L97 70" stroke={skinShade} strokeWidth="2.4" strokeLinecap="round" />
-        <Box x={64} y={40} w={28} h={22} depth={9} />
-        <Hand pose="side" x={95} y={66} rotate={-90} scale={0.62} skin={SKIN.jada} />
-      </g>
-    );
-  },
+  'w.makkelijk': () => (
+    <g>
+      {/* One arm from the shoulder, the elbow low and bent, the box light on the flat hand */}
+      <Bust who="jada" x={42} y={122} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 80, y: 82, rotate: 74, mirror: true, scale: 0.6, elbow: [73, 109],
+        hold: <Box x={76} y={48} w={30} h={25} depth={9} />, keep: true }]} />
+      <Motion x={94} y={34} dir={-90} spread={60} n={3} len={6} gap={2} />
+    </g>
+  ),
 
 
   /* ---------------------------------------------------------------------------------------

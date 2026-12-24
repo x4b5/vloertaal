@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
@@ -18,9 +19,9 @@ export default {
       <Bust who="henk" x={29} y={88} scale={0.49} talk expr="pleased" />
       <Bust who="jada" x={91} y={88} scale={0.49} expr="pleased" flip />
       {/* Table */}
+      <Voorkant x0={11} x1={109} y={90} floor={109} />
       <rect x="6" y="84" width="108" height="10" rx="3" fill={PAL.cardShade} />
       <rect x="6" y="80" width="108" height="8" rx="3" fill={PAL.card} />
-      <path d="M16 94V108M104 94V108" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
       {/* The evaluation sheet, standing up a little */}
       <g transform="translate(15.6 21.8) scale(0.74) rotate(-4 60 60)">
         <rect x="38" y="36" width="44" height="48" rx="3" fill={PAL.paperShade} transform="translate(2 2)" />

@@ -1062,24 +1062,13 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
   );
   switch (arms) {
     case 'crossed':
-      // With the sloping shoulders: the forearms cross, one hand tucked in, the other flat on the upper arm.
-      if (hang) return (
-        <g>
-          {fore([23, 129], [80, 116], 15)}
-          <path d="M90 121L50 112" stroke={bare ? skin[1] : cuff} strokeWidth="3" />
-          {fore([97, 129], [44, 117], 15)}
-          {hand('side', [97, 134], [44, 117], 0.62)}
-        </g>
-      );
+      // The lower arm's hand is tucked under the other arm; the upper one's lies on the upper arm there.
       return (
         <g>
-          {/* The lower arm (from the left), its hand tucked out of sight under the other arm */}
-          {fore([14, 128], [88, 118], 15)}
-          {/* The upper arm (from the right) over it, with a crisp shadow underneath */}
-          <path d="M30 119L104 127L104 133L30 125Z" fill="#000" opacity=".18" />
-          {fore([106, 123], [36, 112], 15)}
-          {/* Its hand round the other upper arm, the knuckles at the side of the body */}
-          {hand('grip', [106, 123], [36, 112], 0.74, true)}
+          {fore([24, 130], [84, 113], 15)}
+          <path d="M92 119L46 106" stroke={bare ? skin[1] : cuff} strokeWidth="3" />
+          {fore([97, 130], [38, 113], 15)}
+          {hand('grip', [97, 124], [38, 113], 0.6, true)}
         </g>
       );
     case 'shrug':

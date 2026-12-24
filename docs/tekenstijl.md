@@ -374,14 +374,20 @@ never draw an own head, arm or leg next to them.
 The owner on "de baas": he seems to sit on a chair, but it does not look like it, the grey slab behind
 him is more like a television; and the bed of "slapen" looked odd as well.
 
-- **A chair is more than its back.** A plain slab behind a bust reads as a screen or a wall. Show what
-  makes it a chair: a back no wider than the shoulders need and not above the head, arm rests or a seat,
-  and under an open table the seat, the legs (`SittingLegs`, `src/pictures/zitten.tsx`) and the chair's feet.
+- **Someone who sits is a whole person from the side** (`Pose` in `src/pictures/poses.tsx`, with `clothes`
+  and `wear`), as in "gaan zitten", "de cliënt" and "de baas": the back against the chair, the thighs level,
+  the feet on the floor, in one line. The owner turned down both from the front with legs drawn under the bust:
+  short stumps of arms, balls for shoulders, legs that hang from the desk.
+- **A chair is more than its back.** A plain slab behind a bust reads as a screen or a wall: show the seat,
+  the feet or wheels, and a back no higher than the head.
 - **Lying in bed** is `SideBed` with `LyingHead` (`src/pictures/bed.tsx`): the head on the pillow, the
   blanket from the chin over a low shoulder to the feet. Never a `Bust` turned on its side: its upright
   shoulder stands up like a tent.
 - **Sitting up in bed** is `BedHead`, `BedBust` and `Lap`: the chest shows above the blanket.
 - **No work clothes in bed**: no helmet, glasses or jacket. `Bust` has `trui` (other clothes) and `bare`.
+- People behind a table or a desk: close its front (`Voorkant`, `src/pictures/zitten.tsx`). Between open legs you see
+  that nobody is there. A plain chair from the side is `Zijstoel`; a child on a seat is `Child` with `sit="side"`.
+- Folded arms end in a fist against the other upper arm, not in a flat hand sticking out past the body.
 
 ### Kinderen (5 December 2026)
 

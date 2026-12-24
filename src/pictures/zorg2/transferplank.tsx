@@ -29,13 +29,16 @@ export default {
         <path d="M24 66L96 68Q100 68 100 71Q100 74 96 74L24 72Q20 72 20 69Q20 66 24 66Z" fill={PAL.card} />
       </Shade>
       <Shine d="M28 68L50 68.6" color={PAL.white} width={1.6} opacity={0.6} />
-      {/* Henk on the board, facing us: upper body, his lap, his legs hanging down */}
-      <Bust who="henk" x={56} y={72} scale={0.44} expr="pleased" />
-      <rect x="42" y="66" width="28" height="12" rx="5" fill={PAL.steelDark} />
-      <rect x="44" y="74" width="10" height="24" rx="3" fill={PAL.steelDark} />
-      <rect x="58" y="74" width="10" height="24" rx="3" fill={PAL.slate} />
-      <ellipse cx="48" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
-      <ellipse cx="64" cy="100" rx="7" ry="3.4" fill={PAL.slateDark} />
+      {/* Henk on the board, facing us: his thighs come towards us, the knees over the board's edge, the shins down */}
+      <Bust who="henk" x={56} y={71} scale={0.46} expr="pleased" trui={[PAL.clay, PAL.clayShade]} />
+      {([[49, PAL.steelDark, PAL.slate], [63, PAL.slate, PAL.slateDark]] as [number, string, string][]).map(([x, c, d]) => (
+        <g key={x}>
+          <path d={`M${x - 5} 76H${x + 5}L${x + 4} 97H${x - 4}Z`} fill={d} />
+          <path d={`M${x - 6} 103.4Q${x - 6.4} 95.6 ${x} 95.4Q${x + 6.4} 95.6 ${x + 6} 103.4Z`} fill={PAL.brown} />
+          <path d={`M${x - 6.2} 103H${x + 6.2}V105H${x - 6.2}Z`} fill={PAL.slateDark} />
+          <path d={`M${x - 6.6} 66H${x + 6.6}V77Q${x + 6.6} 83 ${x} 83Q${x - 6.6} 83 ${x - 6.6} 77Z`} fill={c} stroke={PAL.steelDark} strokeWidth="1" />
+        </g>
+      ))}
       {/* Amina's hand at his shoulder */}
       <Hand pose="side" x={83} y={59} mirror rotate={-88} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
       <Arrow from={[40, 12]} to={[78, 12]} width={5} head={10} />

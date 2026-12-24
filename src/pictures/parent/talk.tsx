@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
@@ -60,8 +61,7 @@ export default {
       <Bust who="jada" x={31} y={85.6} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
       {/* The small table on its legs */}
-      <rect x="18" y="84" width="6" height="22" fill={PAL.woodShade} />
-      <rect x="96" y="84" width="6" height="22" fill={PAL.woodShade} />
+      <Voorkant x0={13} x1={107} y={84} floor={106} />
       <rect x="8" y="78" width="104" height="9" rx="1.6" fill={PAL.wood} />
       <rect x="8" y="83.6" width="104" height="3.4" rx="1" fill={PAL.woodShade} />
       {/* The child's report: an open blue folder with lines and a gold star */}

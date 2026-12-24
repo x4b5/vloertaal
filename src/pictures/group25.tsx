@@ -844,11 +844,13 @@ export default {
   // "de afzender": the sender — Bram sends an envelope off (the e-mail comes from him)
   'w.afzender': () => (
     <g>
-      <Bust who="bram" x={38} y={125} scale={0.78} expr="pleased" />
-      <CurveArrow from={[56, 64]} to={[70, 40]} bend={-6} color={PAL.sky} width={5} head={9} />
-      <g transform="rotate(-12 86 32)">
-        <Envelope x={64} y={14} w={44} h={32} />
-      </g>
+      {/* He sends it: the envelope still between his fingers, the arrow away from him */}
+      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
+        <g transform="rotate(-8 90 42)">
+          <Envelope x={68} y={35} w={42} h={29} />
+        </g>
+      ) }]} />
+      <CurveArrow from={[66, 22]} to={[110, 20]} bend={12} color={PAL.sky} width={5} head={10} />
     </g>
   ),
 

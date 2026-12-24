@@ -1,3 +1,4 @@
+import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
@@ -327,10 +328,9 @@ export default {
       <g transform="translate(-6 -15) scale(1.15)">
         <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
         {/* Desk */}
+        <Voorkant x0={10} x1={110} y={88} floor={109} />
         <rect x={6} y={84} width={108} height={8} rx="3" fill={PAL.cardShade} />
         <rect x={6} y={80} width={108} height={7} rx="3" fill={PAL.card} />
-        <rect x={10} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
-        <rect x={102} y={92} width={8} height={18} rx="2" fill={PAL.cardDark} />
         {/* Test paper on the desk */}
         <g transform="rotate(-6 50 76)">
           <Sheet x={26} y={56} w={46} h={30} rx={3}>

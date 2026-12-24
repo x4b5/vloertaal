@@ -69,6 +69,8 @@ export type PoseProps = {
   /** Other clothes than their own, as a row of CLOTHES, with `wear` drawn on the torso (Figure's units). */
   clothes?: [string, string, string, string, string, string];
   wear?: ReactNode;
+  /** Without the hard hat or the glasses: in bed. */
+  bare?: boolean;
   /** Drawn in the figure's units between the body and the near arm (a box in the hands). */
   children?: ReactNode;
 };
@@ -79,7 +81,7 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
@@ -102,7 +104,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
     <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
       <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>
       <Hoofd tilt={tilt - Math.max(-14, Math.min(14, lean * 0.35))}>
-        <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} collar={!clothes} />
+        <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} bare={bareHead} collar={!clothes} />
       </Hoofd>
     </g>
   );

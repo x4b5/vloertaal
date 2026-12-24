@@ -1,3 +1,4 @@
+import { Voorkant } from './zitten';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
@@ -183,12 +184,11 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
   );
 }
 
-/** A table seen from the front: wooden top with a light edge, two legs. */
+/** A table seen from the front: wooden top with a light edge, a closed front. */
 function Table({ x0, x1, y }: { x0: number; x1: number; y: number }) {
   return (
     <g>
-      <rect x={x0 + 6} y={y + 6} width="7" height={110 - y - 6} rx="2" fill={PAL.cardDark} />
-      <rect x={x1 - 13} y={y + 6} width="7" height={110 - y - 6} rx="2" fill={PAL.cardDark} />
+      <Voorkant x0={x0 + 5} x1={x1 - 5} y={y + 6} />
       <rect x={x0} y={y} width={x1 - x0} height="10" rx="3" fill={PAL.wood} />
       <rect x={x0} y={y} width={x1 - x0} height="3.5" rx="1.75" fill={PAL.card} />
     </g>

@@ -17,14 +17,14 @@ export default {
       <Shine d="M24 50V80" width={3.4} opacity={0.5} />
       <Bust who="bram" x={60} y={124} scale={0.78} expr="pleased" />
       {/* The buckle at his hip, with its red button */}
-      <rect x="22" y="96" width="16" height="20" rx="4" fill={PAL.slateDark} />
-      <rect x="26" y="100" width="8" height="6" rx="1.6" fill={PAL.red} />
-      {/* The belt, from the ring by his shoulder down across his chest to the buckle */}
-      <Move kind="turn" turn={-42} at={[92, 64]} once>
-        <path d="M92 64L40 100" stroke={PAL.slateDark} strokeWidth="10" />
-        <path d="M88 69L48 97" stroke={PAL.slate} strokeWidth="2.2" opacity=".9" />
-        <path d="M42 99L33 105" stroke={PAL.steel} strokeWidth="9" />
-        <circle cx="92" cy="64" r="6" fill={PAL.steel} />
+      <rect x="22" y="104" width="16" height="20" rx="4" fill={PAL.slateDark} />
+      <rect x="26" y="112" width="8" height="6" rx="1.6" fill={PAL.red} />
+      {/* The belt, from the ring over his shoulder, under his chin, across his chest to the buckle */}
+      <Move kind="turn" turn={-42} at={[96, 82]} once>
+        <path d="M96 82Q78 88 40 111" stroke={PAL.slateDark} strokeWidth="10" />
+        <path d="M91 86Q76 92 48 108.6" stroke={PAL.slate} strokeWidth="2.2" opacity=".9" />
+        <path d="M42 110L34 115" stroke={PAL.steel} strokeWidth="9" />
+        <circle cx="96" cy="82" r="6" fill={PAL.steel} />
       </Move>
       <Move kind="show">
         <Motion x={20} y={92} dir={-135} spread={70} n={3} len={8} gap={5} color={PAL.orange} width={3.4} />

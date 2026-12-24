@@ -3,19 +3,12 @@ import { Kop } from './leven/kop';
 import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
-import { SittingLegs } from './zitten';
+import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
-/** The brown leather of the boss's chair, and the top of his desk with a sheet of paper on it. */
+/** The brown leather of the boss's chair. */
 const LEATHER = ['#8a5632', PAL.brown];
-const DESK = (
-  <g>
-    <path d="M9 68H111L115 75H5Z" fill={PAL.cardLight} />
-    <rect x="4" y="75" width="112" height="7" rx="1.4" fill={PAL.wood} />
-    <rect x="4" y="79.6" width="112" height="2.4" rx="1" fill={PAL.woodShade} />
-  </g>
-);
 
 /** A round sun with short rays, centred on (cx, cy). */
 function Sun({ cx = 60, cy = 60, r = 16 }: { cx?: number; cy?: number; r?: number }) {
@@ -138,49 +131,45 @@ export default {
   ),
 
   // "de baas": the boss in his office (drawing review, 20 December 2026: "de baas" and "de
-  // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in
-  // his tie sits behind a wooden desk with a screen, a window behind him; no workers, no work gear: the
-  // one who runs the firm from his office. Since 24 December 2026 he really sits (the owner: the grey
-  // slab behind him read as a television): a leather office chair with a back below his head and two
-  // arm rests, his hands on the desk, and under the open desk the seat, his legs and the wheels.
+  // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in a
+  // suit and tie sits in a leather office chair at his desk with a screen, a window behind him; no
+  // workers, no work gear: the one who runs the firm from his office. From the side, as in "gaan zitten"
+  // (24 December 2026, the owner: from the front the chair's back read as a television, and with the legs
+  // under the desk and the hands folded on it he still looked odd): one line from his back to his feet.
   'w.baas': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={111} rx={54} ry={4} />
-      {/* The window behind him, with its blinds half down */}
-      <rect x="4" y="8" width="25" height="32" rx="2" fill={PAL.ice} opacity=".7" />
-      <path d="M6 14H27M6 19.6H27M6 25.2H27" stroke={PAL.white} strokeWidth="2.6" />
-      <rect x="4" y="8" width="25" height="32" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
-      {/* The chair: the star base with its wheels, the gas lift, the seat */}
-      <path d="M60 99L35 107M60 99L85 107M60 99V108" stroke={PAL.slate} strokeWidth="4.4" strokeLinecap="round" />
-      {[34, 60, 86].map((x) => <circle key={x} cx={x} cy="108.4" r="3.6" fill={PAL.slateDark} />)}
-      <rect x="56.6" y="86" width="6.8" height="14" fill={PAL.steel} />
-      <rect x="34" y="80" width="52" height="10" rx="3" fill={LEATHER[1]} />
-      {/* Its back: narrower at the top, a seam round the padding, and the arm rests */}
-      <path d="M39 28Q40 22 46 21.4Q60 19.4 74 21.4Q80 22 81 28L87 58V80H33V58Z" fill={LEATHER[0]} />
-      <path d="M72 21.2L74 21.4Q80 22 81 28L87 58V80H79V58Z" fill={LEATHER[1]} />
-      <path d="M44.6 30Q45 26.6 48.6 26.2Q60 24.8 71.4 26.2Q75 26.6 75.4 30L80 58V78H40V58Z" fill="none" stroke={LEATHER[1]} strokeWidth="1.6" />
-      <path d="M30 78V62M90 78V62" stroke={PAL.slate} strokeWidth="4" />
-      <rect x="24.6" y="56" width="11" height="6.4" rx="2.4" fill={LEATHER[1]} />
-      <rect x="84.4" y="56" width="11" height="6.4" rx="2.4" fill={LEATHER[1]} />
-      {/* His legs under the desk */}
-      <SittingLegs x={60} y={88} floor={110} s={0.86} cloth={[PAL.steelDark, PAL.slate]} />
-      {/* The desk: open underneath, so the chair and the legs show */}
-      <rect x="8" y="78" width="7" height="33" rx="1.4" fill={PAL.woodShade} />
-      <rect x="105" y="78" width="7" height="33" rx="1.4" fill={PAL.woodShade} />
-      {/* The screen on the desk */}
-      <path d="M103 74V62" stroke={PAL.steelDark} strokeWidth="3" />
-      <rect x="90" y="42" width="26" height="21" rx="2" fill={PAL.slateDark} />
-      <rect x="92.6" y="44.6" width="20.8" height="15.8" rx="1" fill={PAL.sky} opacity=".55" />
-      <Bust who="henk" x={60} y={76} scale={0.54} expr="pleased" bold
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={60} cy={107} rx={54} ry={3.8} />
+      {/* The window, with its blinds half down */}
+      <rect x="68" y="8" width="38" height="25" rx="2" fill={PAL.ice} />
+      <path d="M70 13H104M70 18H104M70 23H104" stroke={PAL.white} strokeWidth="2.4" />
+      <rect x="68" y="8" width="38" height="25" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
+      {/* The chair from the side: the star base with its wheels, the gas lift, the back, the seat */}
+      <path d="M44 97L28 102.6M44 97L60 102.6M44 97V102" stroke={PAL.slate} strokeWidth="4" />
+      {[27.4, 44, 60.6].map((x) => <circle key={x} cx={x} cy="104" r="3.2" fill={PAL.slateDark} />)}
+      <rect x="41.4" y="86" width="5.2" height="12" fill={PAL.steel} />
+      <path d="M22 33Q22.6 28 27.6 28.4Q32 29 32.4 34L35.4 62Q36.4 74 38 83H28.6Q25 70 24 58Z" fill={LEATHER[0]} />
+      <path d="M22 33Q22.6 28 27.6 28.4Q25.4 30 25.8 35L28 58Q29 71 32 83H28.6Q25 70 24 58Z" fill={LEATHER[1]} />
+      <path d="M28 81Q28 79 31 79H61Q65 79 65 83Q65 87.6 61 87.6H33Q28.6 87.6 28 81Z" fill={LEATHER[0]} />
+      <path d="M29 84.6H64.8Q64 87.6 61 87.6H33Q30 87.6 29 84.6Z" fill={LEATHER[1]} />
+      <Pose who="henk" x={43} y={74.6} s={1.15} expr="pleased" thighFront
+        clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.steelDark, PAL.slate]}
         wear={<>
-          {/* His tie */}
-          <path d="M57 96H63L64.7 100.7L63.4 134H56.6L55.3 100.7Z" fill={PAL.red} />
-          <rect x="56.2" y="93.8" width="7.6" height="6.3" rx="2" fill={PAL.redShade} />
+          <path d="M-1.6 -77.4L4 -60L8 -77.4Z" fill={PAL.white} />
+          <path d="M3 -76.6H5.8L6.6 -64L4.2 -60.4L2.2 -64.6Z" fill={PAL.red} />
+          <path d="M-1.6 -77.4L4 -60V-44" fill="none" stroke={PAL.navyRim} strokeWidth="1.5" />
         </>}
-        reach={[
-          { side: 'l', pose: 'side', x: 47, y: 69.6, rotate: 88, scale: 0.44, elbow: [35, 69], under: DESK },
-          { side: 'r', pose: 'side', x: 73, y: 69.6, rotate: -88, scale: 0.44, elbow: [85, 69], mirror: true },
-        ]} />
+        near={[[21, 0.8], [22.4, 22]]} far={[[19, 1.4], [20, 22]]}
+        nearArm={[[6.4, -9.4], [20.6, -13.2]]} farArm={[[5, -10], [24.6, -13.4]]} />
+      {/* The desk: the top, the far side closed, a drawer, a leg by his knees */}
+      <rect x="86" y="69" width="26" height="36" rx="1.4" fill={PAL.wood} />
+      <path d="M104 69H112V103.6Q112 105 110.6 105H104Z" fill={PAL.woodShade} />
+      <path d="M89.6 80H101M89.6 92H101" stroke={PAL.woodShade} strokeWidth="2" />
+      <rect x="58" y="63" width="57" height="6.4" rx="1.4" fill={PAL.card} />
+      <rect x="58" y="67.2" width="57" height="2.2" rx="1" fill={PAL.cardShade} />
+      {/* The screen */}
+      <path d="M100 62V54M94 62.4H106" stroke={PAL.steelDark} strokeWidth="3" />
+      <rect x="85" y="37" width="30" height="20" rx="1.8" fill={PAL.slateDark} />
+      <rect x="87.4" y="39.4" width="25.2" height="15.2" rx="1" fill={PAL.sky} opacity=".55" />
     </g>
   ),
 
