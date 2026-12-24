@@ -90,6 +90,14 @@ const wagen = teken('vrachtLos', (p) => vrachtauto(p, '#d0352b', (q) => q.p('M14
 /** The truck as a block, placed as `Auto`. */
 const Vracht = ({ x = 60, y = 104, s = 1 }: Plaats) => <g transform={`translate(${r1(x - 60 * s)} ${r1(y - 104 * s)}) scale(${s})`}>{wagen()}</g>;
 
+/** Two trucks beside each other on the rest stop. */
+export const Rustend = () => (
+  <g>
+    <Vracht x={90} y={92} s={0.5} />
+    <Vracht x={72} y={104} s={0.62} />
+  </g>
+);
+
 /** Waiting time: the truck before a closed door of the hall. */
 export const Wachtend = () => <Vracht x={72} y={105} s={0.66} />;
 /** The trip: the truck under way. */

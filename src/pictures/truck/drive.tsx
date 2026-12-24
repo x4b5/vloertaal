@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { PAL, Shade, Shine } from '../kit';
-import { Onderweg, overnachten } from '../echt/weg';
+import { Onderweg, overnachten, Rustend } from '../echt/weg';
 import { Kruin } from '../echt/groen';
 
 /**
@@ -32,32 +32,6 @@ function LorrySymbol({ x, y, k = 1, color, bg }: { x: number; y: number; k?: num
       <path d="M18.5 10V3H23L26 6.5V10Z" fill={color} />
       <circle cx="5" cy="11.5" r="2.6" fill={color} stroke={bg} strokeWidth="1.2" />
       <circle cx="21.5" cy="11.5" r="2.6" fill={color} stroke={bg} strokeWidth="1.2" />
-    </g>
-  );
-}
-
-/** The front of a lorry cab seen head on, the trailer's top behind it; bottom middle at (x, y), 30 wide. */
-function CabFront({ x, y, body, shade }: { x: number; y: number; body: string; shade: string }) {
-  const l = x - 15;
-  return (
-    <g>
-      {/* The trailer behind, higher than the cab */}
-      <rect x={l - 1} y={y - 60} width="32" height="14" rx="1.5" fill={PAL.mist} />
-      <rect x={l + 23} y={y - 60} width="8" height="14" rx="1" fill={PAL.steel} opacity=".7" />
-      {/* The wheels under the cab */}
-      <rect x={l + 1} y={y - 8} width="7" height="10" rx="1.5" fill={PAL.tyre} />
-      <rect x={l + 22} y={y - 8} width="7" height="10" rx="1.5" fill={PAL.tyre} />
-      <Shade color={shade} opacity={1} at={[x + 18, y - 24, 6, 30]}>
-        <path d={`M${l} ${y - 4}V${y - 46}Q${l} ${y - 50} ${l + 4} ${y - 50}H${l + 26}Q${l + 30} ${y - 50} ${l + 30} ${y - 46}V${y - 4}Z`} fill={body} />
-      </Shade>
-      {/* The windscreen, the grille, the lights and the bumper */}
-      <rect x={l + 3} y={y - 45} width="24" height="15" rx="1.5" fill={PAL.ice} />
-      <path d={`M${l + 6} ${y - 42}L${l + 12} ${y - 33}`} stroke={PAL.white} strokeWidth="2" opacity=".7" />
-      <rect x={l + 8} y={y - 25} width="14" height="10" rx="1" fill={PAL.slate} />
-      <path d={`M${l + 10} ${y - 22}H${l + 20}M${l + 10} ${y - 18}H${l + 20}`} stroke={PAL.steelDark} strokeWidth="1.4" />
-      <rect x={l + 2} y={y - 14} width="6" height="4" rx="1" fill={PAL.yellowLight} />
-      <rect x={l + 22} y={y - 14} width="6" height="4" rx="1" fill={PAL.yellowLight} />
-      <rect x={l - 1} y={y - 8} width="32" height="5" rx="1.5" fill={PAL.slate} />
     </g>
   );
 }
@@ -143,8 +117,7 @@ export default {
       <rect x="10" y="94" width="36" height="3.4" rx="1" fill={PAL.woodShade} />
       <rect x="12" y="86" width="32" height="5" rx="1" fill={PAL.wood} />
       {/* Two lorries parked side by side */}
-      <CabFront x={66} y={102} body={PAL.red} shade={PAL.redShade} />
-      <CabFront x={99} y={102} body={PAL.blue} shade={PAL.blueShade} />
+      <Rustend />
     </g>
   ),
 

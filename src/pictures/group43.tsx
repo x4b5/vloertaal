@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
 import { Arrow, Ground, Move, PAL, Shade, Shine, Sparkle, r1, type Pt } from './kit';
 import { Pose, PoseFrame, poseParts } from './poses';
+import { bed } from './echt/kamer';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -249,30 +250,7 @@ export default {
   ),
 
   // "het bed": the bed — a care bed from the side: the head end raised, a pillow, a green blanket, wheels.
-  'w.bed': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={50} ry={4} />
-      <rect x="20" y="78" width="6" height="20" rx="2" fill={PAL.steel} />
-      <rect x="94" y="78" width="6" height="20" rx="2" fill={PAL.steel} />
-      <Castor cx={23} cy={101} r={5.5} />
-      <Castor cx={97} cy={101} r={5.5} />
-      <path d="M34 76L28 58" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
-      {/* Head and foot board, frame */}
-      <rect x="9" y="26" width="8" height="58" rx="3.5" fill={PAL.wood} />
-      <rect x="103" y="50" width="8" height="34" rx="3.5" fill={PAL.cardDark} />
-      <rect x="12" y="72" width="96" height="9" rx="3" fill={PAL.slate} />
-      {/* Mattress: flat part and the raised head end */}
-      <rect x="48" y="60" width="56" height="13" rx="4" fill={PAL.mist} />
-      <path d="M52 66.5L22 40" stroke={PAL.mist} strokeWidth="13" strokeLinecap="round" />
-      <path d="M40 46L26 33.5" stroke="#e3f5ff" strokeWidth="11" strokeLinecap="round" />
-      <path d="M41 51L27 38.5" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" opacity=".7" />
-      {/* Blanket */}
-      <Shade color={PAL.greenShade} opacity={1} at={[108, 64, 14, 16]}>
-        <path d="M60 55H100Q104 55 104 59V73H56V59Q56 55 60 55Z" fill={PAL.green} />
-      </Shade>
-      <rect x="56" y="55" width="12" height="18" rx="3" fill={PAL.lime} />
-    </g>
-  ),
+  'w.bed': bed,
 
   // "opstaan": to get up — Henk gets up from the chair: his hips off the seat, the body forward, the
   // hands pushing on the knees; a green arrow up. On the intro card he rises from the seat (the pose

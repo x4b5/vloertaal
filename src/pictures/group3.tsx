@@ -36,8 +36,8 @@ export default {
   // back (dipped fingertips, knuckle pads), the right one its palm with the grey grip coating
   'w.handschoenen': () => (
     <g>
-      <Glove x={39} y={100} rotate={-12} s={1.2} />
-      <Glove x={81} y={100} rotate={12} s={1.2} side="palm" mirror />
+      <Glove x={36} y={95} rotate={-4} s={1.06} />
+      <Glove x={84} y={95} rotate={4} s={1.06} side="palm" mirror />
     </g>
   ),
 

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { r1, teken, tint } from './teken';
+import { bovenop, kijk, voor, zij } from './ruimte';
+import { at, blok, r1, teken, tint, type Plane } from './teken';
 
 /** Trees and bushes in "Echt licht". */
 
@@ -89,3 +90,29 @@ export const struik = () => (
     />
   </g>
 );
+
+/** A trimmed hedge from its corner: leaves on the front, the end and the top. */
+export const heg = teken('heg', (p) => {
+  const r = kijk(440, 130, 210, { hoek: 28, neer: 16, ver: 1800 }, [8, 472, 420]);
+  const [mx, my] = r(220, 65, 0);
+  p.grond(mx, my, 226, 36, 0.42);
+  for (const x of [50, 160, 270, 390]) p.l(`M${at(r(x, 24, 0))}L${at(r(x, 24, 40))}`, '#6b4a2e', 14);
+  let zaad = 11;
+  const kans = () => (zaad = (zaad * 16807) % 2147483647) / 2147483647;
+  const kant = (m: Plane, x0: number, y0: number, w: number, h: number, kleur: string) =>
+    p.op(m, () => {
+      p.p(blok(x0, y0, w, h, 10), p.lin(x0, y0, x0, y0 + h, [0, kleur], [1, tint(kleur, -0.3)]));
+      for (const k of [-0.4, -0.15, 0.15, 0.4]) {
+        let d = '';
+        for (let i = 0; i < (w * h) / 420; i++) {
+          const [x, y, t] = [x0 + kans() * w, y0 + kans() * h, kans() * Math.PI];
+          const [u, v] = [Math.cos(t) * 17, Math.sin(t) * 17];
+          d += `M${r1(x)} ${r1(y)}Q${r1(x + u * 0.5 - v * 0.4)} ${r1(y + v * 0.5 + u * 0.4)} ${r1(x + u)} ${r1(y + v)}Q${r1(x + u * 0.5 + v * 0.4)} ${r1(y + v * 0.5 - u * 0.4)} ${r1(x)} ${r1(y)}Z`;
+        }
+        p.p(d, tint(kleur, k));
+      }
+    });
+  kant(bovenop(r, 210), 0, 0, 440, 130, '#6db356');
+  kant(voor(r, 210, 440), 0, 0, 130, 186, '#28693a');
+  kant(zij(r, 210, 0), 0, 0, 440, 186, GROEN);
+});
