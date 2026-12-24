@@ -36,7 +36,7 @@ export default {
   'w.uitpraten': '_7~Xws%qvtuutvq~X6rwpuoultOsUqkrM&otpqpotVjopppnqCsXtktpyo ~X/~Ye4svt02uzsxwttuqwgus4n4m1rusu/xzxw0t7qvpsapTs~WlroptZvhzm1q2nsfnmoknoqorlsormmqoltowqshuk ~Y?~Ytwq0twuvwv1s8oxotoynws2$yzwu0t7qvpsBrdqHtpqqptbvgvnyo/lsmkhoescqprkukunxo',
   'w.verstaan': '~YC~X)yrvtuwwuzxw1u4trqounvqtstuvpvsttsxwqutsuq/s6p2wusutxqu0,t6qumwizltmqooqxpsZrTp~WRspptOululzm6n7mspsjkinhpfsYcopkumxptivhvmwnvlxp ~Yd~Y/n1myt8#yurpioqqprksnupmnig',
   'w.voicemail': '~Y^1vszuxxt0rwoznvluq$s~X>q*s%qwpumwhv~WHqlqmnlipkpJr~WksMr~Wqskxjzo#s*p)syjyo',
-  'w.wegblijven': '~Xy(vrvtzwuwswqz+rutstqzosr?q3nsKscqbrnqqpr~Wooqqnrltptq#spjtivlzo ~Y)~X7urvt66~X2~Xxuvqwnuast~Xrq/pumuGrnwsz8wuwsyptQqOtnqqmujxo4nsoniHrloqor~WVcroromsm6c9c?F',
+  'w.wegblijven': '~Xy(vrvtzwuwswqz+rutstqzosr?q3nsKscqbrnqqpr~Wooqqnrltptq#spjtivlzo ~Y)~X7urvt66~X2~Xxuvqwnuast~Xrq/pumuIrswqtgsiskpqprmHrloqor~WVcroromsm6c9c?F',
   'w.zorgenmaken': '~ZX31s0vwyvyxxu1s7q1oxnwiv~Wqrlrovltnqnopmmmolqetktmun3mwdxm0m ~X[~X,0r3vyyvyx5v9r9l&zz4zsuqw0uxxvzu0r%qsLtPq~WOrqqpppgqWuivnvp2qtlzgukj~Wpseufxhxk0m',
   'w.zwaaien': '~ZQ~X7wstvuqvstvqxtqvstvm9q4k5utsuryruprr/pzl2Z+b1X1lst+qwjsMp~WntUqqotbtctmwj2nrotnyjukpfpVrfskwhyi0mzpzs1v01w1tys2o!m9xz1y+f+ktotmuUqoskuoupkijcqmuovqxwtRupwtrm',
 } as Record<string, string>;

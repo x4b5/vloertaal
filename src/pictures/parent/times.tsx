@@ -141,13 +141,8 @@ export default {
   'w.leerplicht': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />
-      {/* The school's front with its open door */}
-      <Shade color={PAL.yellowShade} opacity={1} at={[112, 70, 10, 50]}>
-        <rect x="80" y="36" width="32" height="70" rx="1.5" fill={PAL.yellow} />
-      </Shade>
-      <rect x="77" y="30" width="38" height="8" rx="2" fill={PAL.sky} />
-      <rect x="86" y="62" width="20" height="44" rx="1.5" fill={PAL.slate} />
-      <path d="M86 62L80 66V106L86 106Z" fill={PAL.red} />
+      {/* The school, with its clock and door */}
+      <School x={64} y={105} w={50} />
       {/* The calendar: one week, five days ticked, the weekend free */}
       <rect x="8" y="14" width="62" height="34" rx="2" fill={PAL.paperShade} />
       <rect x="8" y="11" width="62" height="34" rx="2" fill={PAL.white} />
@@ -160,7 +155,7 @@ export default {
       <rect x="53" y="28" width="6" height="7" rx="1" fill={PAL.mist} />
       <rect x="61" y="28" width="6" height="7" rx="1" fill={PAL.mist} />
       {/* The child walking to the door, the bag on its back */}
-      <Child x={50} y={104.4} s={1.05} step={0.6} skin={SKIN.henk} hair="short" tone="red" expr="pleased"
+      <Child x={32} y={104.4} s={1.05} step={0.6} skin={SKIN.henk} hair="short" tone="red" expr="pleased"
         top={[PAL.green, PAL.greenShade]} legs={[PAL.navy, PAL.navyShade]} shoes={PAL.slateDark}>
         <path d="M-12.2 -42.4H-4.6V-27.6H-12.2Q-14 -27.6 -14 -29.4V-40.6Q-14 -42.4 -12.2 -42.4Z" fill={PAL.orange} />
         <path d="M-14 -33.4H-4.6V-27.6H-12.2Q-14 -27.6 -14 -29.4Z" fill={PAL.orangeShade} />
