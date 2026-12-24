@@ -5,6 +5,7 @@ import { Pose } from './poses';
 import { Fingers } from './samen';
 import { bus, trein } from './echt/voertuigen';
 import { ladder } from './echt/gereedschap';
+import { hamer } from './echt/spullen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -270,34 +271,7 @@ export default {
 
   // "de hamer": the hammer — a claw hammer about to hit a nail into a plank
   // On the intro card: the hammer swings down from high up onto the nail, then the strike lines.
-  'w.hamer': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={46} ry={4} />
-      {/* Plank and nail */}
-      <rect x="14" y="90" width="92" height="14" rx="3" fill={PAL.cardDark} />
-      <rect x="14" y="88" width="92" height="11" rx="3" fill={PAL.card} />
-      <rect x="31" y="74" width="4" height="16" rx="1.5" fill={PAL.steel} />
-      <rect x="27" y="72" width="12" height="4" rx="2" fill={PAL.slate} />
-      <Move kind="show">
-        <Motion x={33} y={66} dir={-90} spread={110} n={3} len={6} gap={10} color={PAL.orange} width={3.2} />
-      </Move>
-      {/* Hammer: it turns round the grip (93, 90) */}
-      <Move kind="turn" turn={40} at={[93, 90]}>
-      <g transform="rotate(-30 70 50)">
-        <rect x="64" y="38" width="12" height="62" rx="5" fill={PAL.wood} />
-        <rect x="64" y="70" width="12" height="30" rx="5" fill={PAL.ink} />
-        <path d="M71 42V66" stroke={PAL.card} strokeWidth="2.4" strokeLinecap="round" />
-        {/* Head: striking face (left), claw (right) */}
-        <rect x="38" y="24" width="12" height="22" rx="3" fill={PAL.slate} />
-        <Shade color={PAL.slate} opacity={0.6} at={[80, 50, 30, 8]}>
-          <path d="M46 26H80Q96 28 104 42Q90 36 80 40H46Z" fill={PAL.steel} />
-        </Shade>
-        <path d="M80 40Q92 37 104 42" fill="none" stroke={PAL.slate} strokeWidth="2" strokeLinecap="round" />
-        <Shine d="M50 29H74" width={2.6} opacity={0.6} />
-      </g>
-      </Move>
-    </g>
-  ),
+  'w.hamer': hamer,
 
   // "het gat": the hole — a deep hole dug in the ground on the building site, red-and-white
   // tape behind it

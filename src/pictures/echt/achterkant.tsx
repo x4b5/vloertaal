@@ -232,7 +232,7 @@ export const lossen = () => (
     <Move kind="from" dx={-26} dy={-10}>
       {losPallet()}
     </Move>
-    <Arrow from={[96, 26]} to={[112, 58]} bend={-10} color={PAL.sky} width={6} head={11} />
+    <Arrow from={[96, 26]} to={[112, 58]} color={PAL.sky} width={6} head={11} />
   </g>
 );
 

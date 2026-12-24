@@ -3,6 +3,7 @@ import { Handshake } from './handen';
 import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
+import { wc } from './echt/spullen';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -98,23 +99,5 @@ export default {
   ),
 
   // "de wc": the toilet — a white toilet bowl with its cistern
-  'w.wc': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={34} ry={5} />
-      {/* Cistern */}
-      <rect x="30" y="12" width="56" height="34" rx="6" fill={PAL.paperShade} />
-      <rect x="30" y="12" width="46" height="34" rx="6" fill={PAL.paper} />
-      <rect x="62" y="8" width="14" height="7" rx="3" fill={PAL.steel} />
-      {/* Pedestal */}
-      <path d="M42 70H78L74 100Q74 104 70 104H50Q46 104 46 100Z" fill={PAL.paperShade} />
-      <path d="M42 70H66L64 104H50Q46 104 46 100Z" fill={PAL.paper} />
-      {/* Bowl and seat */}
-      <path d="M20 58H98Q98 80 74 84H44Q20 80 20 58Z" fill={PAL.mist} />
-      <path d="M20 58H86Q84 78 64 84H44Q20 80 20 58Z" fill={PAL.paper} />
-      <rect x="16" y="48" width="86" height="12" rx="6" fill={PAL.sky} />
-      <rect x="16" y="54" width="86" height="6" rx="3" fill={PAL.skyShade} />
-      <Shine d="M26 66Q30 76 40 79" width={3.5} color={PAL.mist} opacity={1} />
-      <Shine d="M36 18H54" width={3.5} color={PAL.white} opacity={1} />
-    </g>
-  ),
+  'w.wc': wc,
 } as Record<string, () => JSX.Element>;

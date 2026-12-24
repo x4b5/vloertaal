@@ -5,6 +5,7 @@ import type { Expr } from '../components/Faces';
 import { Bubble, Dots, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
 import { ambulance, politie } from './echt/voertuigen';
+import { koffie } from './echt/spullen';
 
 /** Word pictures, group 13 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -288,33 +289,7 @@ export default {
 
   // "de koffie": coffee — a coffee jug pouring a brown stream into a cup on a saucer
   // On the intro card the coffee streams from the jug into the cup (three rounds: a liquid flows).
-  'w.koffie': () => (
-    <g>
-      <Ground cx={70} cy={107} rx={34} ry={4} />
-      <Move kind="grow" grow={0.1}>
-        {/* Stream */}
-        <path d="M48 40Q62 44 66 70" fill="none" stroke={PAL.brown} strokeWidth="5" strokeLinecap="round" />
-      </Move>
-      {/* Jug, tilted */}
-      <g transform="rotate(-38 30 34)">
-        <path d="M14 20H46L44 52Q44 56 40 56H20Q16 56 16 52Z" fill={PAL.ice} opacity=".6" />
-        <path d="M15 34H45L44 52Q44 56 40 56H20Q16 56 16 52Z" fill={PAL.brown} />
-        <rect x="12" y="14" width="36" height="9" rx="3" fill={PAL.slate} />
-        <path d="M46 24Q58 26 56 38Q55 46 45 46" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-        <Shine d="M20 26V48" width={2.8} opacity={0.6} />
-      </g>
-      {/* Saucer and cup */}
-      <ellipse cx="70" cy="102" rx="34" ry="7" fill={PAL.steel} />
-      <ellipse cx="70" cy="99" rx="34" ry="7" fill={PAL.white} />
-      <path d="M96 78Q110 78 108 88Q106 96 94 94" fill="none" stroke={PAL.paperShade} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.paperShade} opacity={1} at={[104, 86, 14, 30]}>
-        <path d="M44 72H96V84Q96 100 80 100H60Q44 100 44 84Z" fill={PAL.white} />
-      </Shade>
-      <ellipse cx="70" cy="72" rx="26" ry="6" fill={PAL.paperShade} />
-      <ellipse cx="70" cy="73" rx="22" ry="4.4" fill={PAL.brown} />
-      <Shine d="M50 80Q50 90 56 95" width={3} opacity={0.4} color={PAL.paperShade} />
-    </g>
-  ),
+  'w.koffie': koffie,
 
   // "het weer": the weather — sun, a cloud and rain together (what is it like outside?)
   // On the intro card the rain falls from the cloud (three rounds: it keeps raining).

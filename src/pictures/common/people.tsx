@@ -6,6 +6,7 @@ import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
 import { Oor, Uitsnede } from '../echt/gezicht';
 import { Verfplas } from '../echt/verf';
 import { Kop } from '../leven/kop';
+import { jurk } from '../echt/spullen';
 
 /** A face cut out large on a round card, for the parts of the head: the yellow ring says which one. */
 const Ring = ({ x, y, r }: { x: number; y: number; r: number }) => (
@@ -242,14 +243,7 @@ export default {
   'w.grijs': () => <Verfplas kleur={PAL.steel} />,
   'w.bruin': () => <Verfplas kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
-  'w.jurk': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M44 12L48 12Q52 26 60 26T72 12L76 12Q78 24 84 30L76 50L98 98Q80 108 60 108T22 98L44 50L36 30Q42 24 44 12Z" fill={PAL.purple} />
-      <path d="M72 12L76 12Q78 24 84 30L76 50L98 98Q86 105 74 107Q78 76 68 50Z" fill={PAL.purpleShade} />
-      <path d="M44 48H76V56H44Z" fill={PAL.yellow} />
-      {[[40, 82], [56, 72], [60, 94], [76, 84], [36, 98]].map(([x, y]) => <circle key={y} cx={x} cy={y} r="3.6" fill={PAL.purpleLight} />)}
-    </g>
-  ),
+  'w.jurk': jurk,
   'w.hemd': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d="M44 14L60 24L76 14L98 24L112 84L96 88L88 52V108H32V52L24 88L8 84L22 24Z" fill={PAL.ice} />

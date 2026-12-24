@@ -3,6 +3,7 @@ import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Auto } from './echt/voertuigen';
 import { motorkap } from './echt/weg';
+import { lamp, stoel } from './echt/spullen';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -137,31 +138,7 @@ export default {
   // "the car" and was lost on the dark card.
   // On the intro card: the lamp goes on, the bulb's bright centre and the rays appear.
   // On the intro card it plays once and slowly (it happens once: the light goes on).
-  'w.lamp': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The light falling down from it */}
-      <Move kind="show" once>
-        <path d="M44 56L18 104H102L76 56Z" fill={PAL.yellowShine} opacity=".55" />
-      </Move>
-      {/* The cord and the fitting */}
-      <path d="M60 4V24" stroke={PAL.slate} strokeWidth="2.6" />
-      <rect x="55" y="20" width="10" height="10" rx="1.5" fill={PAL.steelDark} />
-      {/* The enamel shade: green outside, white inside, its rim */}
-      <path d="M30 56Q30 30 60 26Q90 30 90 56Z" fill={PAL.green} />
-      <path d="M74 28.6Q90 33 90 56H76Q78 40 74 28.6Z" fill={PAL.greenShade} />
-      <path d="M30 56Q44 50 60 50Q76 50 90 56Z" fill={PAL.paper} />
-      <path d="M28 54.4H92V57.6H28Z" fill={PAL.greenShade} />
-      <Shine d="M38 46Q40 36 50 31" width={3} opacity={0.5} />
-      {/* The bulb */}
-      <circle cx="60" cy="64" r="11" fill={PAL.yellow} />
-      <Move kind="show" once>
-        <circle cx="57.4" cy="61.4" r="5.4" fill={PAL.yellowShine} />
-      </Move>
-      <Move kind="show">
-        <Motion x={60} y={64} dir={90} spread={150} n={5} len={9} gap={17} color={PAL.yellowShade} width={4} />
-      </Move>
-    </g>
-  ),
+  'w.lamp': lamp,
 
 
   // "de ruitenwisser": the windscreen wiper — a windscreen with raindrops on it; one wiper has
@@ -193,29 +170,7 @@ export default {
   ),
 
   // "de stoel": the seat — a tan car seat from the side: seat, back and headrest, on its rails.
-  'w.stoel': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={40} ry={4.5} />
-      <rect x="24" y="94" width="66" height="7" rx="3" fill={PAL.slate} />
-      <rect x="30" y="99" width="8" height="6" rx="2" fill={PAL.slateDark} />
-      <rect x="76" y="99" width="8" height="6" rx="2" fill={PAL.slateDark} />
-      <Shade color={PAL.cardShade} opacity={1} at={[108, 60, 22, 60]}>
-        <g fill={PAL.card}>
-          <g transform="rotate(11 77 90)">
-            <rect x="74.500" y="26" width="5" height="12" fill={PAL.steel} />
-            <rect x="66" y="12" width="22" height="18" rx="7" />
-            <rect x="65" y="34" width="24" height="58" rx="10" />
-          </g>
-          <path d="M22 82Q20 70 32 70H76Q84 70 84 78V88Q84 94 78 94H30Q23 94 22 86Z" />
-        </g>
-      </Shade>
-      <path d="M32 82H68" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M77 46L73 66" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M28 76Q30 73 36 73" opacity={0.6} width={3} />
-      {/* Belt buckle */}
-      <rect x="86" y="78" width="7" height="13" rx="2.5" fill={PAL.red} />
-    </g>
-  ),
+  'w.stoel': stoel,
 
   /* ---------------------------------------------------------------------------------------
    * l.carsafe: petrol, gas and power

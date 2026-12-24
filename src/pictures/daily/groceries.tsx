@@ -3,6 +3,7 @@ import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin } from './parts';
 import { brood, kaas, melk } from '../echt/eten';
 import { schoenen } from '../echt/kleding';
+import { sokken } from '../echt/spullen';
 
 /** An apple with its stem and leaf. */
 function Apple({ x, y, r = 10, color = PAL.red, shade = PAL.redShade }: { x: number; y: number; r?: number; color?: string; shade?: string }) {
@@ -36,15 +37,6 @@ const Baguette = ({ x, y, rot = 0 }: { x: number; y: number; rot?: number }) => 
   <g transform={`rotate(${rot} ${x} ${y})`} strokeLinecap="round">
     <rect x={x - 6} y={y - 46} width="12" height="50" rx="6" fill={PAL.card} />
     <path d={`M${x - 3} ${y - 34}L${x + 3} ${y - 38}M${x - 3} ${y - 24}L${x + 3} ${y - 28}M${x - 3} ${y - 14}L${x + 3} ${y - 18}`} stroke={PAL.cardDark} strokeWidth="2.2" />
-  </g>
-);
-
-const Sock = ({ x, y, c, sh, stripe }: { x: number; y: number; c: string; sh: string; stripe: string }) => (
-  <g transform={`translate(${x} ${y})`} strokeLinejoin="round">
-    <path d="M0 0H24V48Q25 54 32 58L42 64Q50 70 44 78Q38 84 28 80L8 70Q-1 65 0 54Z" fill={c} />
-    <path d="M17 0H24V48Q25 54 32 58L42 64Q50 70 44 78Q42 80 39 81Q42 72 32 66Q17 58 17 48Z" fill={sh} />
-    <rect x="-1.4" y="-3" width="26.8" height="10" rx="2" fill={stripe} />
-    <rect x="0" y="14" width="24" height="5" fill={stripe} /><rect x="0" y="25" width="24" height="5" fill={stripe} />
   </g>
 );
 
@@ -259,12 +251,7 @@ export default {
   'w.schoenen': schoenen,
 
   // "de sokken": the socks — a pair of striped socks.
-  'w.sokken': () => (
-    <g>
-      <g transform="translate(58 14) scale(1.04)"><Sock x={0} y={0} c={PAL.green} sh={PAL.greenShade} stripe={PAL.yellowLight} /></g>
-      <g transform="translate(16 24) scale(1.04)"><Sock x={0} y={0} c={PAL.leaf} sh={PAL.leafShade} stripe={PAL.yellowLight} /></g>
-    </g>
-  ),
+  'w.sokken': sokken,
 
   // "het shirt": the T-shirt — a plain short-sleeved shirt with a round neck.
   'w.shirt': () => (
