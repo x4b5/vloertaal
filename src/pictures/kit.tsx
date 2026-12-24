@@ -463,66 +463,6 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   );
 }
 
-/**
- * Two hands shaking, seen from the side, centred on (x, y), about 100 wide at s = 1 (second pass,
- * 5 December 2026: two hands clasped, no bars). The left person's hand is in front: we see its back,
- * from the wrist to its knuckles. The right person's hand is behind it, palm to palm: its thumb lies
- * over the top of the front hand and its four fingers come round under the front hand and curl up
- * onto its back, each with a shadow under it, so the clasp reads at once. Forearms with a sleeve
- * and a darker cuff from both sides.
- */
-export function Handshake({ x = 60, y = 70, s = 1, rotate = 0, left = SKIN.henk, right = SKIN.jada, leftSleeve, rightSleeve }: {
-  x?: number; y?: number; s?: number; rotate?: number;
-  /** Skin [base, shade] of the hand from the left (in front) and from the right (behind). */
-  left?: [string, string]; right?: [string, string];
-  /** Sleeve [cloth, cuff] of each arm; omitted = a bare forearm. */
-  leftSleeve?: [string, string]; rightSleeve?: [string, string];
-}) {
-  const arm = (a: Pt, b: Pt, skin: [string, string], sleeve?: [string, string]) => (
-    <>
-      <path d={limb(a, b, 17, 14.6)} fill={sleeve ? sleeve[0] : skin[0]} />
-      {sleeve && <path d={limb([b[0] + (a[0] - b[0]) * 0.18, b[1] + (a[1] - b[1]) * 0.18], b, 15.6, 15)} fill={sleeve[1]} />}
-    </>
-  );
-  // The right hand's fingers round the front hand: [base x, tip x, tip y], from the index finger
-  const fingers: [number, number, number][] = [[7, -0.6, 2.4], [1.6, -6.6, 0.4], [-3.8, -12, 1.6], [-9, -16.2, 4.4]];
-  /** A finger (or the thumb) from a to its round tip at b, with a shadow on the front hand under it and a nail. */
-  const curl = (a: Pt, b: Pt, w0: number, w1: number, k: string) => {
-    const d = limb(a, b, w0, w1);
-    const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    const u: Pt = [(b[0] - a[0]) / len, (b[1] - a[1]) / len];
-    return (
-      <g key={k}>
-        <g transform="translate(-0.6 1.6)" opacity=".9">
-          <path d={d} fill={left[1]} />
-          <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={left[1]} />
-        </g>
-        <path d={d} fill={right[0]} />
-        <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={right[0]} />
-        {k !== 't' && <circle cx={r1(a[0])} cy={r1(a[1])} r={r1(w0 / 2)} fill={right[0]} />}
-        <ellipse className="pic-fine" cx={r1(b[0] - u[0] * 1.6)} cy={r1(b[1] - u[1] * 1.6)} rx={r1(w1 * 0.26)} ry={r1(w1 * 0.36)} fill="#fff" opacity=".2" transform={`rotate(${r1((Math.atan2(u[1], u[0]) * 180) / Math.PI + 90)} ${r1(b[0] - u[0] * 1.6)} ${r1(b[1] - u[1] * 1.6)})`} />
-      </g>
-    );
-  };
-  return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${rotate}) scale(${s})`}>
-      {/* The right arm and the heel of its hand (behind) */}
-      {arm([54, 12], [22, 3], right, rightSleeve)}
-      <path d="M26 -3C21 -5.4 17 -9.4 11 -9.8Q6 -10 5.4 -5L5 7.4Q5.4 12.4 10 12.6C15 12.8 19 11.6 25 11.6Z" fill={right[0]} />
-      <path d="M25.4 7.6C19 7.6 15 8 10 8Q7 8.2 6.6 10.4Q7.4 12.6 10 12.6C15 12.8 19 11.6 25 11.6Z" fill={right[1]} opacity=".7" />
-      {/* The left arm and the back of its hand (in front), from the wrist to the knuckles */}
-      {arm([-54, 12], [-22, 3], left, leftSleeve)}
-      <Shade color={left[1]} opacity={0.8} at={[4, 16, 30, 7]}>
-        <path d="M-26 -3C-19 -5.4 -12 -9.8 -3 -9.8L7.6 -9.4Q11.6 -9 11.4 -5.6Q12.6 -2.6 11.4 0.6Q12.4 3.6 11 6.6Q11.8 9.6 9.2 10.6C-2 11.6 -14 11.4 -25 11.6Z" fill={left[0]} />
-      </Shade>
-      {/* The right hand's four fingers round under the front hand, curled up onto its back */}
-      {fingers.map(([bx, tx, ty], i) => curl([bx, 11.8], [tx, ty], 6.2, 5.2, `f${i}`))}
-      {/* The right hand's thumb over the top of the front hand */}
-      {curl([13.6, -8.4], [-6.4, -9.8], 7.4, 6.2, 't')}
-    </g>
-  );
-}
-
 /* ------------------------------------------------------------------------------------------
  * Objects
  * ---------------------------------------------------------------------------------------- */

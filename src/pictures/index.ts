@@ -7,7 +7,7 @@ import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
 import { SIGNS } from './borden';
 import { lightDrawing, turned } from './licht';
-import { platen } from './platen';
+import type { Plaat } from './platen';
 
 /**
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
@@ -23,6 +23,7 @@ export let pictures: Record<string, () => JSX.Element> = {};
 /** What is here: nothing, the first topics' pictures, or all of them. */
 export type PicturesHere = 'none' | 'first' | 'all';
 let here: PicturesHere = 'none';
+let platen: ReadonlyMap<string, Plaat> = new Map();
 const urls = new Set<string>();
 let loadingFirst: Promise<void> | undefined;
 let loading: Promise<void> | undefined;
@@ -40,7 +41,10 @@ export const picturesHere = (): PicturesHere => here;
 /** Loads the pictures of the first topics (once; again after a failure). */
 export function loadFirstPictures(): Promise<void> {
   loadingFirst ??= import('./wordsFirst').then(
-    (m) => arrived(m, 'first'),
+    (m) => {
+      platen = m.platen;
+      arrived(m, 'first');
+    },
     (e) => {
       loadingFirst = undefined;
       throw e;

@@ -22,4 +22,6 @@ const first: Record<string, () => JSX.Element> = {
   ...groupAbstract,
 };
 export default first;
+/** Which drawings get depth: with the first pictures, so it is not in the start file. */
+export { platen } from './platen';
 export const url: string = import.meta.url;

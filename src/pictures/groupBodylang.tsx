@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Arrow, Hand, Handshake, Motion, Move, PAL, SKIN, Sparkle } from './kit';
+import { Handshake } from './handen';
+import { Arrow, Hand, Motion, Move, PAL, SKIN, Sparkle } from './kit';
 import { ThumbUp } from './handwerk';
 
 /**

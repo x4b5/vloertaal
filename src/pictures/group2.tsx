@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, CurveArrow, Ground, Handshake, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
+import { Handshake } from './handen';
+import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
 

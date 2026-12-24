@@ -1,4 +1,5 @@
-import { Handshake, Move, PAL, SKIN } from './kit';
+import { Handshake } from './handen';
+import { Move, PAL, SKIN } from './kit';
 import { Bust } from './bust';
 
 // Two people who touch (the owner, 23 December 2026, on "mantelzorger": "die arm zit niet goed om
