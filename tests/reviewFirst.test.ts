@@ -202,7 +202,8 @@ const noop = () => {};
 const afterFirst = (extra: Partial<Progress> = {}): Progress => ({ ...emptyProgress, onboarded: true, helpLang: 'pl', sector: 'none', completed: { 'l.hello': { best: 1, times: 1 } }, ...extra });
 const daily = (state: DailyCard['state'], extra = 0): DailyCard => ({ state, due: state === 'due' ? 6 : 0, tomorrow: 0, extra });
 /** The things to tap on the home (as the max-3 counter: buttons and the rules' summary). */
-const taps = (m: string) => (m.match(/<button\b/g) ?? []).length + (m.match(/<summary\b/g) ?? []).length;
+// Without the fold with the other lessons' titles (`.rb-more`): the owner's choice, 24 December 2026.
+const taps = (m: string) => (m.match(/<button\b/g) ?? []).length + (m.match(/<summary\b/g) ?? []).length - (m.match(/class="rb-more"/g) ?? []).length;
 const route = (p: Progress, props: Partial<Parameters<typeof Route>[0]> = {}) =>
   html(createElement(Route, { progress: p, lang: pl(), onStart: noop, onPick: noop, onAll: noop, onDaily: noop, ...props }));
 beforeAll(() => {

@@ -36,7 +36,8 @@ const afterFirst = (extra: Partial<Progress> = {}): Progress => ({ ...emptyProgr
 const card = (state: DailyCard['state'], extra = 0): DailyCard => ({ state, due: state === 'due' ? 6 : 0, tomorrow: 0, extra });
 const line: WorkTryLine = { id: 's.hello.1', nl: 'Goedemorgen, ik ben nieuw.', en: 'Good morning, I am new.' };
 /** The things to tap on the home (the same as the max-3 counter: buttons and the rules' summary). */
-const taps = (m: string) => (m.match(/<button\b/g) ?? []).length + (m.match(/<summary\b/g) ?? []).length;
+// Without the fold with the other lessons' titles (`.rb-more`): the owner's choice, 24 December 2026.
+const taps = (m: string) => (m.match(/<button\b/g) ?? []).length + (m.match(/<summary\b/g) ?? []).length - (m.match(/class="rb-more"/g) ?? []).length;
 const route = (p: Progress, props: Partial<Parameters<typeof Route>[0]> = {}) =>
   html(createElement(Route, { progress: p, lang: pl(), onStart: noop, onPick: noop, onAll: noop, onDaily: noop, ...props }));
 const toetsLine = { id: 'toets', node: createElement(ToetsHomeLine, { moment: 'instap', lang: pl(), onOpen: noop }) };

@@ -45,6 +45,8 @@ import { FoundWords } from '../lazyScreens';
  *  - Working in a block: [Start] on its next lesson and [Other topic], plus [Herhaal vandaag]
  *    when words are due. Done lessons are a calm tick, not a button (practising again lives in
  *    "Herhaal vandaag" and All topics).
+ *    The titles of the other lessons fold out under the card (`.rb-more`): closed it is one quiet
+ *    row, left out of the three (the owner chose the sketch with it, 24 December 2026).
  *  - A lesson stopped halfway: [Continue] [Start again] [Other topic]. With words due as well:
  *    [Herhaal vandaag] [Continue] [Other topic], and "Start again" moves to the topic page (Other
  *    topic > the topic), so spaced repetition never waits for a half-done lesson.
@@ -204,75 +206,92 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
     window.scrollTo({ top: 0 });
   };
 
-  /** The block's lessons: only the next one is a button (the big yellow card); the rest is calm text. */
+  /**
+   * The block's lessons (the owner, 24 December 2026: "too busy"): only the next one in sight, the
+   * big yellow card. The lessons after it are a row of numbers; a tap on that row folds out every
+   * lesson with its title, as calm rows.
+   */
   const lessons = (unit: Unit) => {
     const u = unitIndex(unit);
-    return (
-      <ol className="bays rb-lessons">
-        {unit.lessons.map((lesson, i) => {
-          const state = homeLessonState(unit, lesson.id, completed, access);
-          const icon = lessonIcon(lesson);
-          const title = gloss(lesson.titleId ?? lesson.id, lesson.title, lang);
-          const saved = state === 'now' && saves[lesson.id]?.review === false ? saves[lesson.id] : undefined;
-          const css = state === 'later' ? 'locked' : state;
-          const body = (
-            <>
-              {icon && <WordPicture className="bay-pic" id={icon.id} emoji={icon.emoji} size={48} />}
-              <span className="bay-text" dir={rtl ? 'rtl' : undefined}>
+    const rows = unit.lessons.map((lesson, i) => ({ lesson, n: i + 1, state: homeLessonState(unit, lesson.id, completed, access), title: gloss(lesson.titleId ?? lesson.id, lesson.title, lang) }));
+    const now = rows.find((r) => r.state === 'now');
+    const card = now && (() => {
+      const { lesson, n, title } = now;
+      const icon = lessonIcon(lesson);
+      const saved = saves[lesson.id]?.review === false ? saves[lesson.id] : undefined;
+      return (
+        <div className={`bay-now ${saved ? 'bay-saved' : ''} ${justDone ? 'bay-pop' : ''} ${first ? '' : 'bay-with-char'}`}>
+          <button
+            type="button"
+            className="bay-card"
+            onClick={() => onStart(lesson.id, false)}
+            aria-label={`${u + 1}.${n} ${said(title)} · ${saved ? resumeLabel(saved, lang) : said(ui('start', lang))}`}
+          >
+            {icon && <WordPicture className="bay-pic" id={icon.id} emoji={icon.emoji} size={48} />}
+            <span className="bay-text" dir={rtl ? 'rtl' : undefined}>
+              <span className="bay-head">
+                {rows.length > 1 && <span className="bay-n" aria-hidden>{n}</span>}
                 <Bi className="bay-title" text={title} />
-                {/* About how long it takes ("± 6 min", src/lib/lessonTime.ts; the owner's request,
-                    5 November 2026): only on the yellow card, not for a lesson stopped halfway (its
-                    chip says what is left), and not in the compact block under "Herhaal vandaag". */}
-                {state === 'now' && !saved && !first && !dailyDue && (
-                  <Bi className="bay-goal bay-time" text={fillCount('nextMinutesN', lessonMinutes(lesson, { quiet: Boolean(progress.quiet), sector, speak: learnsDutch(progress) && speakingOn(), ...(learnsDutch(progress) ? lessonPace(progress) : {}) }), lang)} />
-                )}
-                {/* In Belgium: a Dutch lesson that differs there (docs/taal-belgie.md). */}
-                {lessonNlOnly(lesson.id) && <BeNote lang={lang} inline className="bay-goal bay-note" />}
-                {saved && <ResumeChip save={saved} lang={lang} count={false} />}
-                {state === 'now' && !saved && (
-                  <span className="bay-start">
-                    <Bi className="bay-start-label" text={ui('start', lang)} />
-                    <ChevronIcon size={22} />
-                  </span>
-                )}
               </span>
-              {/* Bram stands by the yellow card only (not by a lesson that comes second). */}
-              {state === 'now' && !first && <span className="bay-char" aria-hidden><Character who="bram" mood="idle" size={118} /></span>}
-            </>
-          );
-          // (Not next to either daily card, "Herhaal vandaag" or "Extra ronde": as counted in `taps`.)
-          const restart = saved && onRestart && lesson.id === resumeId && restartShown;
-          return (
-            <li
-              key={lesson.id}
-              className={`bay bay-${css} ${saved ? 'bay-saved' : ''} ${justDone && state === 'done' && lesson.id === justDone ? 'bay-arrived' : ''} ${justDone && state === 'now' ? 'bay-pop' : ''} ${state === 'now' && !first ? 'bay-with-char' : ''}`}
-            >
-              <span className="bay-marker" aria-hidden>{state === 'done' ? <CheckIcon size={18} /> : i + 1}</span>
-              {state === 'now' ? (
-                <button
-                  type="button"
-                  className="bay-card"
-                  onClick={() => onStart(lesson.id, false)}
-                  aria-label={`${u + 1}.${i + 1} ${said(title)} · ${saved ? resumeLabel(saved, lang) : said(ui('start', lang))}`}
-                >
-                  {body}
-                </button>
-              ) : (
-                <div className="bay-card bay-still">
-                  {body}
-                  {/* What a screen reader hears beside the title: done, or not yet to start (after
-                      the lesson before it, or only in the full version), as on the topic page. */}
-                  {(() => {
-                    const note = ui(state === 'done' ? 'stampDone' : unitAllowed(unit.id, access) && lessonAllowed(lesson.id, access) ? 'locked' : 'fullVersion', lang);
-                    return <span className="sr-only" lang={saidLang(note)}>{` · ${said(note)}`}</span>;
-                  })()}
-                </div>
+              {/* About how long it takes ("± 6 min", src/lib/lessonTime.ts; the owner's request,
+                  5 November 2026): not for a lesson stopped halfway (its chip says what is left),
+                  and not in the compact block under "Herhaal vandaag". */}
+              {!saved && !first && !dailyDue && (
+                <Bi className="bay-goal bay-time" text={fillCount('nextMinutesN', lessonMinutes(lesson, { quiet: Boolean(progress.quiet), sector, speak: learnsDutch(progress) && speakingOn(), ...(learnsDutch(progress) ? lessonPace(progress) : {}) }), lang)} />
               )}
-              {restart && <RestartButton lang={lang} onRestart={() => onRestart(lesson.id)} />}
-            </li>
-          );
-        })}
-      </ol>
+              {/* In Belgium: a Dutch lesson that differs there (docs/taal-belgie.md). */}
+              {lessonNlOnly(lesson.id) && <BeNote lang={lang} inline className="bay-goal bay-note" />}
+              {saved ? <ResumeChip save={saved} lang={lang} count={false} /> : (
+                <span className="bay-start">
+                  <Bi className="bay-start-label" text={ui('start', lang)} />
+                  <ChevronIcon size={22} />
+                </span>
+              )}
+            </span>
+            {/* Bram stands by the yellow card only (not by a lesson that comes second). */}
+            {!first && <span className="bay-char" aria-hidden><Character who="bram" mood="idle" size={118} /></span>}
+          </button>
+          {/* (Not next to either daily card, "Herhaal vandaag" or "Extra ronde": as counted in `taps`.) */}
+          {saved && onRestart && lesson.id === resumeId && restartShown && <RestartButton lang={lang} onRestart={() => onRestart(lesson.id)} />}
+        </div>
+      );
+    })();
+    return (
+      <>
+        {card}
+        {rows.length > 1 && (
+          <details className="rb-more">
+            <summary>
+              <span className="rb-dots" aria-hidden>{rows.filter((r) => r.state === 'later').map((r) => <span key={r.n} className="bay-marker">{r.n}</span>)}</span>
+              <span className="rb-more-label">
+                <span dir="ltr">{rows.length}</span> <Bi text={uiCount('lessonsUnit', rows.length, lang)} />
+                <ChevronIcon size={18} />
+              </span>
+            </summary>
+            <ol className="bays rb-lessons">
+              {rows.map(({ lesson, n, state, title }) => {
+                const icon = lessonIcon(lesson);
+                // What a screen reader hears beside the title: done, or not yet to start (after the
+                // lesson before it, or only in the full version), as on the topic page.
+                const note = state === 'now' ? undefined : ui(state === 'done' ? 'stampDone' : unitAllowed(unit.id, access) && lessonAllowed(lesson.id, access) ? 'locked' : 'fullVersion', lang);
+                return (
+                  <li key={lesson.id} className={`bay bay-${state === 'later' ? 'locked' : state === 'now' ? 'here' : state}`} aria-current={state === 'now' ? 'step' : undefined}>
+                    <span className="bay-marker" aria-hidden>{state === 'done' ? <CheckIcon size={18} /> : n}</span>
+                    <div className="bay-card bay-still">
+                      {icon && <WordPicture className="bay-pic" id={icon.id} emoji={icon.emoji} size={48} />}
+                      <span className="bay-text" dir={rtl ? 'rtl' : undefined}>
+                        <Bi className="bay-title" text={title} />
+                        {lessonNlOnly(lesson.id) && <BeNote lang={lang} inline className="bay-goal bay-note" />}
+                      </span>
+                      {note && <span className="sr-only" lang={saidLang(note)}>{` · ${said(note)}`}</span>}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </details>
+        )}
+      </>
     );
   };
 
@@ -289,16 +308,14 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
       {dailyShown && daily && <DailyReview card={daily} lang={lang} onDaily={onDaily} lead={first} />}
 
       {block && (
-        // With "Herhaal vandaag" above it, the block is compact (no picture, no done lessons), so
+        // With "Herhaal vandaag" above it, the block is compact, so
         // its Start stays in view on a small phone. After "Extra ronde" as the first choice, the
         // next lesson is the second: a calm card (rb-second), not the yellow one.
         <section className={`rb-current ${dailyDue || first ? 'rb-tight' : ''} ${first ? 'rb-second' : ''}`} aria-label={`${unitIndex(block) + 1}. ${said(unitTitle(block, lang))}`}>
           <div id={`unit-${block.id.slice(2)}`} className={`rb-block ${marked === block.id ? 'rb-marked' : ''}`}>
-            <ThemeScene unit={block.id} />
-            <WordPicture className="rb-pic" id={unitIcon(block.id)} emoji={block.emoji} size={88} />
             <UnitTitle unit={block} lang={lang} heading />
             {unitNlOnly(block.id) && <BeNote lang={lang} className="rb-be-note" />}
-            <BlockProgress unit={block} completed={completed} lang={lang} count={false} />
+            <BlockProgress unit={block} completed={completed} lang={lang} count={false} fresh={Boolean(justDone)} />
           </div>
           {!blockPlayable(block, completed, access) && <FullOnly lang={lang} onUpgrade={onUpgrade} big />}
           {lessons(block)}
@@ -494,14 +511,14 @@ function UnitTitle({ unit, lang, heading = false }: { unit: Unit; lang?: HelpLan
 }
 
 /** "2 / 4 lessons" with a thin line under the block's title. */
-function BlockProgress({ unit, completed, lang, count = true }: { unit: Unit; completed: Record<string, unknown>; lang?: HelpLanguage; /** "1 / 3 lessons" beside the bar (the home: the bar only, the lessons under it show the rest). */ count?: boolean }) {
+function BlockProgress({ unit, completed, lang, count = true, fresh = false }: { unit: Unit; completed: Record<string, unknown>; lang?: HelpLanguage; /** Just back from a lesson: its piece is stamped once. */ fresh?: boolean; /** "1 / 3 lessons" beside the bar (the home: the bar only, the lessons under it show the rest). */ count?: boolean }) {
   const n = blockDoneCount(unit, completed);
   const of = unit.lessons.length;
   return (
     <div className="rb-progress">
       <span className="sr-only" lang={saidLang(uiCount('lessonsUnit', of, lang))}>{n} / {of} {said(uiCount('lessonsUnit', of, lang))}</span>
       {/* One piece per lesson: how many there are, and how many are done, shows at a glance. */}
-      <span className="rb-bar" aria-hidden>{unit.lessons.map((l, i) => <span key={l.id} className={i < n ? 'rb-bar-done' : ''} />)}</span>
+      <span className="rb-bar" aria-hidden>{unit.lessons.map((l, i) => <span key={l.id} className={i < n ? `rb-bar-done ${fresh && i === n - 1 ? 'rb-bar-new' : ''}` : ''} />)}</span>
       {count && <LessonCount unit={unit} completed={completed} lang={lang} showDone />}
     </div>
   );
