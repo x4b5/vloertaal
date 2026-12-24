@@ -4,6 +4,7 @@ import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { SittingLegs } from './zitten';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -116,16 +117,13 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
   );
 }
 
-/** Henk as an older client: a soft cardigan over a light shirt. */
-const CARDIGAN = (color: string, shade: string): ReactNode => (
-  <>
-    <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={color} />
-    <path d="M50 92L60 116L70 92Z" fill={PAL.paper} />
-    <path d="M50 92L60 116L70 92" fill="none" stroke={shade} strokeWidth="3" strokeLinejoin="round" />
-    <path d="M60 116V134" stroke={shade} strokeWidth="2.4" />
-    <circle cx="64" cy="124" r="2.6" fill={shade} />
-    <path d="M86 102C95 108 102 118 102 134H86Z" fill={shade} opacity=".6" />
-  </>
+/** The two arm rests of the client's armchair, from the front: rolled at the top, down to the seat's edge. */
+const ARM_RESTS = (
+  <g>
+    <path d="M12 80Q12 71 21 71Q30 71 30 80V102Q30 104 28 104H16Q14 104 14 102Z" fill={PAL.green} />
+    <path d="M100 80Q100 71 91 71Q82 71 82 80V102Q82 104 84 104H96Q98 104 98 102Z" fill={PAL.green} />
+    <path d="M24 72Q30 73 30 80V102Q30 104 28 104H25Q27 90 24 72ZM94 72Q100 73 100 80L98 102Q98 104 96 104H93Q96 90 94 72Z" fill={PAL.greenShade} />
+  </g>
 );
 
 export default {
@@ -505,18 +503,31 @@ export default {
     </g>
   ),
 
-  // "de cliënt": the client — an older man in his armchair; the carer's hand rests on his shoulder
+  // "de cliënt": the client — an older man sitting in his armchair; the carer's hand rests on his
+  // shoulder. The whole chair and his legs, so he sits in it (24 December 2026: only the green back
+  // behind him, it read as a wall).
   'w.client': () => (
-    <g>
-      {/* Armchair back */}
-      <path d="M18 112V50Q18 26 42 26H78Q102 26 102 50V112Z" fill={PAL.greenShade} />
-      <path d="M24 112V52Q24 32 44 32H76Q96 32 96 52V112Z" fill={PAL.green} />
-      <Person who="henk" x={60} y={124} scale={0.74} expr="pleased" torso={CARDIGAN(PAL.purple, PAL.purpleShade)} />
-      {/* Arm rests */}
-      <rect x="8" y="88" width="20" height="26" rx="8" fill={PAL.greenShade} />
-      <rect x="92" y="88" width="20" height="26" rx="8" fill={PAL.greenShade} />
+    <g strokeLinejoin="round">
+      <Ground cx={56} cy={110} rx={48} ry={4} />
+      {/* The armchair: its feet, the back with its two wings, the seat */}
+      <path d="M22 100H30L28.6 110H23.4ZM82 100H90L88.6 110H83.4Z" fill={PAL.woodShade} />
+      <path d="M22 88V32Q22 18 36 17Q56 14 76 17Q90 18 90 32V88Z" fill={PAL.greenShade} />
+      <path d="M31 88V34Q31 24.6 40 24Q56 22 72 24Q81 24.6 81 34V88Z" fill={PAL.green} />
+      <rect x="24" y="78" width="64" height="24" rx="3" fill={PAL.greenShade} />
+      <path d="M28 78Q56 73 84 78V87H28Z" fill={PAL.green} />
+      <SittingLegs x={56} y={86} floor={110} cloth={[PAL.steelDark, PAL.slate]} shoe={PAL.clayShade} />
+      <Bust who="henk" x={56} y={84} scale={0.6} expr="pleased" bold trui={[PAL.purple, PAL.purpleShade]}
+        wear={<>
+          <path d="M49 92L60 118L71 92Z" fill={PAL.paper} />
+          <path d="M49 92L60 118L71 92M60 118V134" fill="none" stroke={PAL.purpleShade} strokeWidth="3" />
+          <circle cx="64.4" cy="126" r="2.2" fill={PAL.purpleShade} />
+        </>}
+        reach={[
+          { side: 'l', pose: 'side', x: 43, y: 83, rotate: 96, scale: 0.46, elbow: [34, 80], under: ARM_RESTS },
+          { side: 'r', pose: 'side', x: 69, y: 83, rotate: -96, scale: 0.46, elbow: [78, 80], mirror: true },
+        ]} />
       {/* The carer's flat hand laid on his shoulder, seen from the side (5 December 2026, pose "side") */}
-      <Hand pose="side" x={105.9} y={88.5} rotate={-112} scale={0.7} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
+      <Hand pose="side" x={98} y={55} rotate={-108} scale={0.6} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={44} mirror />
     </g>
   ),
 

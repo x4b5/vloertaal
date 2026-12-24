@@ -369,6 +369,20 @@ never draw an own head, arm or leg next to them.
 - **Two people next to each other** keep their hands apart, unless the word is about holding hands (the owner
   on "begeleiden": they seemed to hold hands).
 
+### Sitting and lying (24 December 2026)
+
+The owner on "de baas": he seems to sit on a chair, but it does not look like it, the grey slab behind
+him is more like a television; and the bed of "slapen" looked odd as well.
+
+- **A chair is more than its back.** A plain slab behind a bust reads as a screen or a wall. Show what
+  makes it a chair: a back no wider than the shoulders need and not above the head, arm rests or a seat,
+  and under an open table the seat, the legs (`SittingLegs`, `src/pictures/zitten.tsx`) and the chair's feet.
+- **Lying in bed** is `SideBed` with `LyingHead` (`src/pictures/bed.tsx`): the head on the pillow, the
+  blanket from the chin over a low shoulder to the feet. Never a `Bust` turned on its side: its upright
+  shoulder stands up like a tent.
+- **Sitting up in bed** is `BedHead`, `BedBust` and `Lap`: the chest shows above the blanket.
+- **No work clothes in bed**: no helmet, glasses or jacket. `Bust` has `trui` (other clothes) and `bare`.
+
 ### Kinderen (5 December 2026)
 
 Children have no cast member, but they are drawn like the cast: never an own round head with dot

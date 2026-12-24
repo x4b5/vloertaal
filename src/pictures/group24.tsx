@@ -1,8 +1,9 @@
 import { useId, type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
+import { LyingHead, SideBed } from './bed';
 import { Bust, Figure } from './bust';
-import { Child, ChildBust, ChildHead } from './child';
+import { Child, ChildBust, ChildHeadArt } from './child';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -420,23 +421,17 @@ export default {
     </g>
   ),
 
-  // "een ziek kind": a sick child — a child in bed with red cheeks, a cool cloth, a thermometer
+  // "een ziek kind": a sick child — a child lying in bed, a cool cloth on its forehead, a thermometer
   'w.ziekkind': () => (
     <g>
-      <Ground cy={108} rx={48} ry={3.5} />
-      {/* Bed: headboard, frame and legs */}
-      <rect x="12" y="52" width="10" height="56" rx="4" fill={PAL.cardDark} />
-      <rect x="100" y="80" width="8" height="28" rx="3" fill={PAL.cardDark} />
-      <rect x="16" y="86" width="90" height="12" rx="3" fill={PAL.wood} />
-      {/* Pillow, the child, the blanket */}
-      <rect x="22" y="64" width="36" height="20" rx="10" fill={PAL.paperShade} />
-      <rect x="22" y="62" width="36" height="19" rx="9.5" fill={PAL.white} />
-      <ChildHead x={42} y={77} s={0.56} skin={SKIN.bram} hair="short" tone="brown" emotion="sick" />
-      <rect x="31" y="47" width="22" height="7" rx="3.5" fill={PAL.ice} transform="rotate(-4 42 50)" />
-      <path d="M30 80Q30 74 36 74H98Q104 74 104 80V90Q104 94 100 94H34Q30 94 30 90Z" fill={PAL.purpleLight} />
-      <path d="M30 80Q30 74 36 74H62V94H34Q30 94 30 90Z" fill={PAL.white} opacity=".35" />
-      <path d="M84 74H98Q104 74 104 80V90Q104 94 100 94H84Z" fill={PAL.purple} opacity=".35" />
-      <Thermometer x={86} y={52} rot={24} len={36} />
+      <SideBed child blanket={[PAL.white, PAL.purpleLight, PAL.purple]} head={(
+        <g transform="scale(0.62) translate(-60 -60)">
+          <ChildHeadArt skin={SKIN.bram} hair="short" tone="brown" emotion="sick" />
+          <path d="M40 45Q60 41 81 46L80 57Q60 51.6 41 56Z" fill={PAL.ice} />
+          <path d="M40.8 52.6Q60 48.2 80.4 53.6L80 57Q60 51.6 41 56Z" fill={PAL.blueLight} />
+        </g>
+      )} />
+      <Thermometer x={84} y={40} rot={24} len={36} />
     </g>
   ),
 
@@ -502,22 +497,13 @@ export default {
     </g>
   ),
 
-  // "slapen": to sleep — Henk lies asleep, head on the pillow, the blanket up; the moon and a star
+  // "slapen": to sleep — Henk lies asleep in his bed, his head on the pillow, the blanket up to his chin;
+  // the moon and a star
   'w.slapen': () => (
     <g>
-      <Ground cy={106} rx={50} ry={3.5} />
-      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
-      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
-      <g transform="translate(20 66) rotate(-90)">
-        <Bust who="henk" x={0} y={44} scale={0.56} emotion="rest" />
-      </g>
-      {/* The blanket up over his shoulders (the sloping bust's upper arm, 6 December 2026) */}
-      <path d="M48 56Q48 45 58 45C72 45.6 84 57 102 60Q110 61.4 110 68V94H48Z" fill={PAL.blueLight} />
-      <path d="M48 56Q48 45 58 45H62V94H48Z" fill={PAL.ice} />
-      <path d="M88 56.6L102 60Q110 61.4 110 68V94H88Z" fill={PAL.blue} opacity=".35" />
-      <path d="M92 14A14 14 0 1 0 104 36A11 11 0 1 1 92 14Z" fill={PAL.yellow} />
-      <Sparkle x={74} y={22} r={6} color={PAL.yellowLight} />
+      <SideBed head={<LyingHead who="henk" emotion="rest" />} />
+      <path d="M92 10A14 14 0 1 0 104 32A11 11 0 1 1 92 10Z" fill={PAL.yellow} />
+      <Sparkle x={66} y={24} r={6} color={PAL.yellowLight} />
     </g>
   ),
 

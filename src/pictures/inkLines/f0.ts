@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.baas': '~YW0=r7s3w0yy2t2p:t;]svtuvr+q7pwnsZtruzsz1vutur1punuUqs[qvprothqnpqorE~WBrbsMqs[pvktkqnqqpqDVqnoqfrovo0g$r2qpjpXsPEsnpooqnrZqPsPsnuouq~X3rxoyp 4&rt^rsp /?krrt.sxqsp )~Xwerrs$t4qrp =~X8Wsq;7r#rqJ ~ZO~Y*qt4rsp',
+  'w.baas': '~Yf>xr0u8tyuuuuy2~X3urrVsotp~Xupvttvr=qvmtasrw2rts09r2otnrs$q-quntjsnpppsTqNKqq1pvmtZsp7-0vusxpwptmtmpmmfnoqsxqtpsaqoumtnpnojshqqpqldwnxnspsnqnoqnqptlxo*iqbYqmponqiNqors$p;ntjsnppnsXqLlqpnritovmxhsq=qrlnqqpqjsovo4qyLuUvjvowp+q ~ZL~Yosx5rrm',
   'w.buddy': '~Y<~X_2t1wzyvztzs3p)p4uxz0sx1uxyu3u)qvWr~WnqKtKp~WqtCqoprkqktjoirnunxqto1ntrtpvqvs1otmrgmjmsppqpsnmolcrhtkvj1g6lyqxs1v01x7r6pwnto7n0nwrusw/x7mystnzlyjrqlOrbsivgwixmvp',
   'w.collega': '~Xw~X&7rwtvxzxvxuys2ytsusupwbus/p4n2lzrytv8vtr4wxvvxtxu8xVyi0m*kthllojoUpsmoposmpnsmrnugvkykwnzozpvsvqwtur1vzyvxv2rutxquswqvrvn0ouotswpuosmrl0t8&xzwuut?rvptLr~WoqJtlroqosXp~Wnt~WjqqpqWtXxn3lts7mtgskljninookqmtmrkjqomrntnyqskthxivo0num',
   'w.dankjewel': '~X@~X(zr1vywtvvttwuvsvuwrvtvqxtxowmto#n2owsyuw/x1tyuxxw1t2s0pys5psRtLqIrgrkwkvltkqmpnmnhrkpqqpzKtluovpxpzt,irajjosnponrnmoliogsnrksornumsluosnvoto1kurwovr ~ZL~YJ3r2us5o#t+ut6*4)5(quXznsqrpnW~WggQrnoonknroppnqkjnomqitnuowpqjso',

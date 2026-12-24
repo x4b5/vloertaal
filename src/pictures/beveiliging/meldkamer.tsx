@@ -25,12 +25,12 @@ export default {
       {/* The guard */}
       <Bust who="henk" x={60} y={116} scale={0.6} expr="neutral" bold />
       {/* The headset: the band, the ear cups, the microphone */}
-      <path d="M44 58Q44 38 60 38Q76 38 76 58" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <rect x="40" y="55" width="7" height="12" rx="3" fill={PAL.slateDark} />
-      <rect x="73" y="55" width="7" height="12" rx="3" fill={PAL.slateDark} />
-      <path d="M43 66Q44 76 54 78" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
-      <circle cx="55" cy="78" r="2.8" fill={PAL.slateDark} />
-      {/* The desk */}
+      <path d="M49.4 74C46 60 51 50.6 60.6 50.6C68 50.6 72.4 55 73 63" fill="none" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
+      <rect x="45.6" y="69" width="6.6" height="11" rx="2.4" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.2" />
+      <path d="M49 79Q51 86.6 59 86.4" fill="none" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
+      <circle cx="59.6" cy="86.2" r="2.2" fill={PAL.slateDark} />
+      {/* The desk, closed in front: his body does not come out under it */}
+      <rect x="16" y="106" width="88" height="12" rx="1.6" fill={PAL.woodShade} />
       <rect x="10" y="98" width="100" height="12" rx="3" fill={PAL.card} />
       <rect x="10" y="106" width="100" height="4" rx="2" fill={PAL.cardShade} />
     </g>

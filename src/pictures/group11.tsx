@@ -2,6 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
+import { BedBust, BedHead, Lap } from './bed';
 import { ThumbUp, WritingHand } from './handwerk';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -674,28 +675,16 @@ export default {
     </g>
   ),
 
-  // "ziek melden": to call in sick — Henk sits up in bed, under the blanket, and phones in.
+  // "ziek melden": to call in sick — Henk sits up in bed in his pyjamas, under the blanket, and phones in.
   'w.ziekmelden': () => (
     <g>
-      <Ground cy={110} rx={50} ry={4} />
-      {/* Bed: headboard with posts, pillow */}
-      <path d="M16 90V44Q60 26 104 44V90Z" fill={PAL.wood} />
-      <path d="M84 34Q96 38 104 44V90H84Z" fill={PAL.cardDark} opacity=".45" />
-      <rect x={10} y={38} width={10} height={72} rx="4" fill={PAL.cardDark} />
-      <rect x={100} y={38} width={10} height={72} rx="4" fill={PAL.cardDark} />
-      <rect x={24} y={54} width={72} height={24} rx="11" fill={PAL.paperShade} />
-      <rect x={24} y={52} width={72} height={22} rx="11" fill={PAL.white} />
-      {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder,
-          the elbow under the blanket (6 December 2026) */}
-      <Bust who="henk" look="l" x={54} y={107} scale={0.52} expr="disappointed" reach={[{ side: 'r', pose: 'hold', x: 70.9, y: 74.9, rotate: 16, scale: 0.46, elbow: [66, 96], hold: (
-        <rect x={70} y={46} width={12} height={22} rx="3" fill={PAL.slate} transform="rotate(16 76 57)" />
+      <BedHead x={8} w={104} />
+      {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder */}
+      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'hold', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84], hold: (
+        <rect x={65.6} y={35} width={11} height={22} rx="2" fill={PAL.slate} transform="rotate(6 71 46)" />
       ) }]} />
-      <Waves x={86} y={46} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
-      {/* Blanket */}
-      <path d="M14 90Q14 84 20 84H100Q106 84 106 90V104Q106 108 102 108H18Q14 108 14 104Z" fill={PAL.blueLight} />
-      <path d="M14 90Q14 84 20 84H100Q106 84 106 90V93H14Z" fill={PAL.white} />
-      <path d="M86 93H106V104Q106 108 102 108H86Z" fill={PAL.blue} opacity=".35" />
-      <path d="M26 24Q32 34 32 38A6 6 0 0 1 20 38Q20 34 26 24Z" fill={PAL.ice} />
+      <Waves x={84} y={40} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
+      <Lap x={8} w={104} />
     </g>
   ),
 
