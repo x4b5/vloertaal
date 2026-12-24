@@ -1,13 +1,13 @@
+import { Move } from '../kit';
 import { plane, r1, teken, vak, type Opt, type Pt } from './teken';
 
 /** Tools and building gear in "Echt licht". */
 
 /** A cordless drill: the chuck, the grip and the battery are what tells it from other machines. */
-export const boormachine = teken('boormachine', (p) => {
+const machine = teken('boormachine', (p) => {
   p.grond(300, 424, 140, 18, 0.4);
   // bit
   p.p('M22 158L40 148H132V168H40Z', p.lin(0, 146, 0, 170, [0, '#eef2f4'], [0.5, '#a9b3ba'], [1, '#5f6a72']));
-  for (let x = 44; x < 122; x += 17) p.p(`M${x} 148H${x + 7}L${x + 17} 168H${x + 9}Z`, '#4d5860', { o: 0.75 });
   // chuck
   const chuck = 'M126 142L150 122H206V194H150L126 174Z';
   p.p(chuck, p.lin(0, 120, 0, 196, [0, '#5b646b'], [0.3, '#3a4248'], [1, '#171b1e']));
@@ -43,6 +43,20 @@ export const boormachine = teken('boormachine', (p) => {
   p.text(314, 396, 21, '18V', '#ffffff');
   for (let i = 0; i < 4; i++) p.e(372 + i * 12, 388, 3.6, 3.6, i < 3 ? '#7fd36b' : '#59636a');
 });
+
+/** The flutes of the bit, long enough to run along it while it turns. */
+const groeven = teken('boormachine-groeven', (p) => {
+  for (let x = -58; x < 122; x += 17) p.p(`M${x} 148H${x + 7}L${x + 17} 168H${x + 9}Z`, '#4d5860', { o: 0.75 });
+});
+export const boormachine = () => (
+  <g>
+    <clipPath id="boormachine-boor"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
+    {machine()}
+    <g clipPath="url(#boormachine-boor)">
+      <Move kind="slow" dx={-24}>{groeven()}</Move>
+    </g>
+  </g>
+);
 
 export const ladder = teken('ladder', (p) => {
   // wall

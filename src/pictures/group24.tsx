@@ -1,3 +1,5 @@
+import { Uitsnede } from './echt/gezicht';
+import { Kop } from './leven/kop';
 import { useId, type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
@@ -490,15 +492,9 @@ export default {
 
   // "het oog": the eye — one big eye with its brow
   'w.oog': () => (
-    <g>
-      <Shade color={SKIN.jada[1]} opacity={1} at={[112, 66, 26, 52]}>
-        <ellipse cx="60" cy="62" rx="52" ry="42" fill={SKIN.jada[0]} />
-      </Shade>
-      <path d="M22 30Q58 8 98 28" fill="none" stroke="#1e1512" strokeWidth="7" strokeLinecap="round" />
-      <Eye />
-      <path d="M14 64Q60 22 106 64" fill="none" stroke={PAL.ink} strokeWidth="4" strokeLinecap="round" />
-      <path d="M30 51L24 44M44 43L40 35M60 41V32M76 43L80 35M90 51L96 44" stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
-    </g>
+    <Uitsnede x={57} y={57} zoom={6.6}>
+      <Kop who="jada" expr="neutral" gaze={[0, 0]} />
+    </Uitsnede>
   ),
 
   // "slapen": to sleep — Henk lies asleep in his bed, his head on the pillow, the blanket up to his chin;
