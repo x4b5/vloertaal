@@ -60,10 +60,13 @@ const myWords = part(() => import('./components/MyWords'));
 const gesprek = part(() => import('./components/GesprekScreen'));
 /** "Dit ken ik al": how the short check of a topic went. */
 const check = part(() => import('./components/Check'));
-const PARTS: Part<unknown>[] = [check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
+/** "Wat is er nieuw?" (from Over) and the card for a colleague: out of the start (24 December 2026). */
+const news = part(() => import('./components/News'));
+const colleague = part(() => import('./components/ColleagueCard'));
+const PARTS: Part<unknown>[] = [news, colleague, check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, news, colleague, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -158,6 +161,8 @@ export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
 export const Samen = screen(samen, (m) => m.Samen, 'Samen');
 export const Gesprek = screen(gesprek, (m) => m.GesprekScreen, 'Gesprek');
 export const CheckResult = screen(check, (m) => m.CheckResult, 'CheckResult');
+export const News = screen(news, (m) => m.News, 'News');
+export const ColleagueCard = screen(colleague, (m) => m.ColleagueCard, 'ColleagueCard');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
 export const MyWords = screen(myWords, (m) => m.MyWords, 'MyWords');
 export const FoundWords = screen(myWords, (m) => m.FoundWords, 'FoundWords', () => null);

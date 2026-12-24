@@ -8,7 +8,8 @@
  * "NL" button in the lesson's header `.lesson-nl` (the Dutch under every text, for who reads along; the
  * owner, 14 December 2026: a header tool like the ✕ and the flag, not a choice), and the small
  * way out "Ik kan nu niet luisteren" `.skip-sound`, owner's choice 31 October 2026, and its twin in the test
- * "Wat ken je al?", "Ik weet het niet" `.toets-idk`, stap 3) and speaker/play buttons, and
+ * "Wat ken je al?", "Ik weet het niet" `.toets-idk`, stap 3, and the small links under the first page
+ * `.onb-pro-links a`: the privacy statement, 24 December 2026) and speaker/play buttons, and
  * prints screen -> count -> elements with PASS/FAIL against the limit.
  *
  * A state FAILS when
@@ -1252,7 +1253,7 @@ function countInPage() {
     // Fixed chrome: the lesson ✕ and the back arrow (same component, same corner everywhere), and
     // the "Iets melden" flag (a tool, not a step of the lesson; src/lib/report.ts), and its
     // switch at the bottom of Over (after the credits, like the flag a tool).
-    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.lesson-nl') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.toets-idk') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
+    if (el.matches('.lesson-close') || el.matches('.lesson-report') || el.matches('.lesson-nl') || el.matches('.about-tester') || el.matches('.skip-sound') || el.matches('.onb-pro-links a') || el.matches('.toets-idk') || (el.closest('.player-top') && el.getAttribute('aria-label') === 'Quit lesson') || el.matches('.chrome-back')) { chrome.push(item); continue; }
     if (transparent(el)) { hiddenTappables.push(item); continue; }
     const al = el.getAttribute('aria-label') || '';
     if (/(^|\s)help-say(\s|$)/.test(cls)) { helpSpeakers.push(item); continue; }

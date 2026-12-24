@@ -23,6 +23,7 @@ export const UPDATES: Update[] = [
       'Nieuw: 60 gewone woorden, zoals blij, honger, nacht, kopen, neus en wit. Ze staan in twee nieuwe onderwerpen: "Mensen, gevoel en lichaam" en "Dag, stad en vrije tijd". Een opname volgt later; tot dan zegt de stem van je telefoon ze.',
       'Nieuw: een woord opzoeken. Typ bij "Alle onderwerpen" een woord in het Nederlands of in je eigen taal. Je ziet de tekening en de betekenis, en je hoort het woord.',
       'Het begin is rustiger. Kleine woorden zoals ik, jij, hebben en zijn komen nu al op je eerste dag. Moeilijke woorden zoals zelfstandig komen later.',
+      'De privacyverklaring is duidelijker over het tellen. De teller GoatCounter haalt uit je verbinding en je browser in welk land je bent en wat voor telefoon of computer je hebt. Wij zien daarvan alleen totalen, niet wie je bent. Op het eerste scherm staat nu een link naar de privacyverklaring in je eigen taal.',
       'Vloertaal start sneller op een langzame verbinding.',
       'Op de startpagina kun je altijd een ander onderwerp kiezen, ook als er een herhaling klaarstaat.',
       'De herinnering in je agenda begint nu met Vloertaal en staat in je eigen taal. Een herinnering die je al hebt, verandert niet vanzelf.',

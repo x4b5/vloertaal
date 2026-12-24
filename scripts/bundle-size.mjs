@@ -151,6 +151,8 @@ import { gzipSync } from 'node:zlib';
  * start 400 -> 402 and first home 1450 -> 1455 (23 December 2026): the one-line tip about a hard sound
  * on the word card (src/lib/wordKlank.ts) put them at 400.5 and 1450.4 kB; the start was 399.7 before.
  * The next step is to move something out of the start again, not to raise these once more.
+ * (24 December 2026: the privacy link on the first page, in 14 languages, came to 402.1 kB; "Wat is er
+ * nieuw?" and the card for a colleague are files of their own now, src/lazyScreens.tsx.)
  * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
  * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
  * behind them. Lowered to about 5% above what it is now, so it stays that way.
