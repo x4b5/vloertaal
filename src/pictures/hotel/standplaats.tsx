@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** The ridge tent of "de tent" (./tent.tsx), front view, in its own 120 box (the ground at y 100). */
 function Tent() {
@@ -26,39 +27,7 @@ export default {
       <path d="M30 50H90L108 100H12Z" fill={PAL.leaf} />
       <path d="M50 50H70L74 100H46Z" fill={PAL.lime} opacity=".45" />
       {/* The hedge round the back and the sides: a row of clipped bushes */}
-      <g fill={PAL.greenShade}>
-        <circle cx="30" cy="46" r="6" />
-        <circle cx="40" cy="46" r="6" />
-        <circle cx="50" cy="46" r="6" />
-        <circle cx="60" cy="46" r="6" />
-        <circle cx="70" cy="46" r="6" />
-        <circle cx="80" cy="46" r="6" />
-        <circle cx="90" cy="46" r="6" />
-      </g>
-      <rect x="26" y="44" width="68" height="8" fill={PAL.greenShade} />
-      <g fill={PAL.green}>
-        <circle cx="30" cy="44.6" r="5" />
-        <circle cx="40" cy="44.6" r="5" />
-        <circle cx="50" cy="44.6" r="5" />
-        <circle cx="60" cy="44.6" r="5" />
-        <circle cx="70" cy="44.6" r="5" />
-        <circle cx="80" cy="44.6" r="5" />
-        <circle cx="90" cy="44.6" r="5" />
-      </g>
-      <g fill={PAL.green}>
-        <circle cx="26" cy="52" r="5.2" />
-        <circle cx="23" cy="60.6" r="5.6" />
-        <circle cx="20" cy="69.2" r="6" />
-        <circle cx="17" cy="77.8" r="6.4" />
-        <circle cx="14" cy="86.4" r="6.8" />
-      </g>
-      <g fill={PAL.greenShade}>
-        <circle cx="94" cy="52" r="5.2" />
-        <circle cx="97" cy="60.6" r="5.6" />
-        <circle cx="100" cy="69.2" r="6" />
-        <circle cx="103" cy="77.8" r="6.4" />
-        <circle cx="106" cy="86.4" r="6.8" />
-      </g>
+      <Kruin bollen={[30, 40, 50, 60, 70, 80, 90].map((x): readonly [number, number, number] => [x, 47, 6.4]).concat([26, 23, 20, 17, 14].flatMap((x, i) => [[x, 52 + i * 8.6, 5.4 + i * 0.4] as const, [120 - x, 52 + i * 8.6, 5.4 + i * 0.4] as const]))} />
       {/* The tent on the pitch */}
       <ellipse cx="60" cy="86" rx="28" ry="3" fill="#000" opacity=".16" />
       <g transform="translate(60 86) scale(0.52) translate(-60 -100)">

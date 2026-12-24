@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { aardbei, appel } from '../echt/eten';
+import { Kruin } from '../echt/groen';
 
 /**
  * Word pictures of "Picking fruit" (u.field, l.fruit). The six are shown side by side as answer
@@ -50,11 +51,7 @@ const tree = (x: number, y: number, s: number, far = false) => (
     <ellipse cx="0" cy="0" rx="13" ry="2.6" fill="#000" opacity=".14" />
     <path d="M-2.6 0L-2.2 -16H2.2L2.6 0Z" fill={far ? PAL.woodShade : PAL.wood} />
     <path d="M0 -14L-6 -22M0 -15L6 -23" stroke={far ? PAL.woodShade : PAL.wood} strokeWidth="2.6" strokeLinecap="round" />
-    <Shade color={far ? PAL.okShade : PAL.greenShade} opacity={1} at={[14, -26, 9, 18]}>
-      <circle cx="0" cy="-32" r="15" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="-9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-    </Shade>
+    <Kruin bollen={[[0, -32, 14], [-9, -24, 9], [9, -24, 9]]} kleur={far ? '#2c6e38' : '#3a8a45'} />
     {[[-7, -36], [5, -40], [8, -27], [-6, -24], [0, -30]].map(([ax, ay]) => (
       <circle key={`${ax}${ay}`} cx={ax} cy={ay} r="3.3" fill={PAL.red} />
     ))}

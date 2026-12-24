@@ -3,6 +3,7 @@ import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
 import { CalPage, Ground, Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
+import { Kruin } from '../echt/groen';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
 const View = ({ sky, land = PAL.leaf, children }: { sky: string; land?: string; children?: ReactNode }) => (
@@ -22,13 +23,12 @@ const Sun = ({ x, y, r = 13 }: { x: number; y: number; r?: number }) => (
 
 const CROWN = [[60, 34, 22], [38, 50, 18], [82, 50, 18], [60, 56, 22]] as const;
 /** The same tree in the four seasons. */
-const Season = ({ ground, crown, shade, children }: { ground: string; crown?: string; shade?: string; children?: ReactNode }) => (
+const Season = ({ ground, crown, children }: { ground: string; crown?: string; children?: ReactNode }) => (
   <g strokeLinecap="round" strokeLinejoin="round">
     <ellipse cx="60" cy="103" rx="48" ry="8" fill={ground} />
     <path d="M54 104Q57 84 55 62H65Q63 84 66 104Z" fill={PAL.brown} />
     <path d="M59 68L40 44M61 66L80 42M60 62V28M48 54L36 54M72 52L86 54M60 44L70 32M60 48L50 34" fill="none" stroke={PAL.brown} strokeWidth="4.4" />
-    {crown && CROWN.map(([x, y, r]) => <circle key={`${x}${y}`} cx={x} cy={y} r={r} fill={crown} />)}
-    {shade && <path d="M100 50A18 18 0 0 1 80 68A22 22 0 0 1 46 73Q72 70 78 44Q84 32 82 32A18 18 0 0 1 100 50Z" fill={shade} />}
+    {crown && <Kruin bollen={CROWN} kleur={crown} />}
     {children}
   </g>
 );
@@ -87,14 +87,14 @@ export default {
 
   // The four seasons: one tree, in blossom, in full leaf, losing its leaves, bare in the snow.
   'w.lente': () => (
-    <Season ground={PAL.leaf} crown="#f2b8c6" shade="#dc93a6">
+    <Season ground={PAL.leaf} crown="#f2b8c6">
       {[[52, 30], [70, 40], [36, 46], [84, 54], [60, 60]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="3.4" fill={PAL.white} />)}
       {[[22, 100], [96, 100]].map(([x, y]) => <g key={x}><path d={`M${x} ${y}V${y - 12}`} stroke={PAL.greenShade} strokeWidth="3" /><path d={`M${x - 6} ${y - 22}L${x - 3} ${y - 18}L${x} ${y - 23}L${x + 3} ${y - 18}L${x + 6} ${y - 22}Q${x + 6} ${y - 11} ${x} ${y - 11}T${x - 6} ${y - 22}Z`} fill={PAL.red} /></g>)}
     </Season>
   ),
-  'w.zomer': () => <Season ground={PAL.leaf} crown={PAL.green} shade={PAL.greenShade}><Sun x={98} y={24} r={10} /></Season>,
+  'w.zomer': () => <Season ground={PAL.leaf} crown="#3a8a45"><Sun x={98} y={24} r={10} /></Season>,
   'w.herfst': () => (
-    <Season ground={PAL.cardShade} crown={PAL.orange} shade={PAL.orangeShade}>
+    <Season ground={PAL.cardShade} crown={PAL.orange}>
       {[[24, 78, PAL.orange], [94, 82, PAL.red], [36, 98, PAL.yellow], [84, 101, PAL.orange], [18, 100, PAL.red], [104, 98, PAL.yellow]].map(([x, y, c]) => <path key={x as number} d={`M${x} ${(y as number) - 6}q7 4 0 12q-7 -8 0 -12Z`} fill={c as string} transform={`rotate(${(x as number) * 3} ${x} ${y})`} />)}
     </Season>
   ),
@@ -282,7 +282,7 @@ export default {
   'w.tuin': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {[8, 22, 36, 50, 64, 78, 92].map((x) => <path key={x} d={`M${x} 80V46L${x + 6} 40L${x + 12} 46V80Z`} fill={PAL.cardLight} />)}<path d="M6 54H110M6 70H110" stroke={PAL.cardShade} strokeWidth="4" />
-      <path d="M88 82V50" stroke={PAL.brown} strokeWidth="7" /><circle cx="88" cy="34" r="22" fill={PAL.green} /><path d="M100 16A22 22 0 0 1 78 54Q100 46 100 16Z" fill={PAL.greenShade} />
+      <path d="M88 82V50" stroke={PAL.brown} strokeWidth="7" /><Kruin bollen={[[78, 36, 14], [98, 36, 14], [88, 22, 14], [88, 42, 13]]} />
       <path d="M4 78H116V106H4Z" fill={PAL.leaf} /><path d="M4 98H116V106H4Z" fill={PAL.leafShade} />
       {([[18, 74, PAL.red], [34, 70, PAL.yellow], [50, 75, PAL.purple]] as const).map(([x, y, c]) => <g key={x}><path d={`M${x} ${y}V${y + 22}`} stroke={PAL.greenShade} strokeWidth="3.4" />{[0, 90, 180, 270].map((a) => <circle key={a} cx={x} cy={y - 5} r="5" fill={c} transform={`rotate(${a} ${x} ${y})`} />)}<circle cx={x} cy={y} r="3.4" fill={PAL.white} /></g>)}
     </g>
@@ -291,7 +291,7 @@ export default {
   'w.wandelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d="M4 88Q34 80 60 86T116 82V108H4Z" fill={PAL.leaf} /><path d="M10 108Q50 92 116 94V102Q70 100 48 108Z" fill={PAL.tape} />
-      <path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><circle cx="94" cy="50" r="19" fill={PAL.green} /><path d="M104 34A19 19 0 0 1 86 67Q106 58 104 34Z" fill={PAL.greenShade} />
+      <path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} />
       <Figure who="henk" x={46} y={103} s={0.92} step={0.95} />
     </g>
   ),

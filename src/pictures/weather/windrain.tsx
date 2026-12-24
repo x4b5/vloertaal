@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shade, Shine, twinkle } from '../kit';
 import { Bust } from '../bust';
+import { Kruin } from '../echt/groen';
 
 /**
  * "Wind, regen en onweer" (l.windrain, u.weather, 19 December 2026). Six pictures that must not look
@@ -96,13 +97,7 @@ export default {
       <path d="M30 106Q30 84 50 68Q58 63 66 62L68 68Q60 70 54 74Q42 86 42 106Z" fill={PAL.wood} />
       <path d="M38 106Q38 88 50 76" fill="none" stroke={PAL.woodShade} strokeWidth="2.4" />
       {/* The crown, blown out flat to the right */}
-      <Shade color={PAL.greenShade} opacity={1} at={[110, 74, 26, 14]}>
-        <g fill={PAL.green}>
-          <ellipse cx="82" cy="64" rx="26" ry="11" transform="rotate(10 82 64)" />
-          <ellipse cx="66" cy="58" rx="12" ry="9" />
-          <ellipse cx="92" cy="74" rx="14" ry="7" transform="rotate(16 92 74)" />
-        </g>
-      </Shade>
+      <Kruin bollen={[[64, 58, 10], [78, 60, 11], [92, 65, 11], [102, 72, 8], [86, 72, 7]]} />
       {/* The torn-off branch and leaves flying */}
       <g transform="rotate(-24 100 90)">
         <path d="M88 90H110" stroke={PAL.woodShade} strokeWidth="3" />

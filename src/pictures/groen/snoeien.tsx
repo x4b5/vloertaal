@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade } from '../kit';
+import { Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right). */
 const leaf = (x: number, y: number, len: number, deg: number, c: string) => (
@@ -23,15 +24,7 @@ export default {
       {/* The branch up out of the bush, cut at the shears */}
       <path d="M38 70L46 44" stroke={PAL.wood} strokeWidth="6" />
       {/* The bush */}
-      <Shade color={PAL.greenShade} opacity={1} at={[62, 90, 14, 26]}>
-        <g fill={PAL.green}>
-          <circle cx="22" cy="78" r="15" />
-          <circle cx="38" cy="70" r="17" />
-          <circle cx="52" cy="84" r="14" />
-          <rect x="8" y="78" width="56" height="24" rx="11" />
-        </g>
-      </Shade>
-      <path d="M24 76Q28 72 32 76M40 90Q44 86 48 90" fill="none" stroke={PAL.greenShade} strokeWidth="2" />
+      <Kruin bollen={[[24, 78, 15], [40, 71, 16], [54, 84, 14], [20, 90, 12], [38, 90, 13]]} />
       {/* The cut-off top: it falls from the branch and lies on the ground */}
       <Move kind="drop" dx={-34} dy={-66} once>
         <Move kind="tip" turn={-55} at={[84, 94]}>

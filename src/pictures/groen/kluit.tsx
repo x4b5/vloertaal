@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
+import { Kruin } from '../echt/groen';
 
 export default {
   // "de kluit": the root ball (the soil around the roots) — a young tree standing on a big round ball of
@@ -9,9 +10,7 @@ export default {
       <Ground cx={60} cy={104} rx={34} ry={4.5} />
       {/* The trunk and the small crown */}
       <rect x="57" y="26" width="7" height="38" rx="3" fill={PAL.cardDark} />
-      <circle cx="48" cy="26" r="12" fill={PAL.greenShade} />
-      <circle cx="72" cy="24" r="12" fill={PAL.green} />
-      <circle cx="60" cy="16" r="12" fill={PAL.leaf} />
+      <Kruin bollen={[[47, 26, 12], [73, 25, 12], [60, 16, 12], [60, 28, 11]]} />
       {/* Roots poking out under the ball */}
       <path d="M44 98L38 106M60 102V110M76 98L82 106" stroke={PAL.card} strokeWidth="2.8" strokeLinecap="round" />
       {/* The ball of soil in jute */}

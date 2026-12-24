@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
+import { Kruin } from '../echt/groen';
 
 export default {
   // "de boompaal": the tree stake (a pole that holds a young tree) — a thick wooden pole stuck in the grass
@@ -9,9 +10,7 @@ export default {
       <Ground cx={60} cy={104} rx={36} ry={4.5} />
       {/* The young tree: a thin trunk and a small crown */}
       <path d="M68 104Q66 70 70 36" fill="none" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="62" cy="30" r="15" fill={PAL.greenShade} />
-      <circle cx="84" cy="28" r="14" fill={PAL.green} />
-      <circle cx="74" cy="15" r="13" fill={PAL.leaf} />
+      <Kruin bollen={[[62, 30, 14], [84, 28, 14], [74, 15, 13]]} />
       {/* The stake: a thick round pole, lit on the left, its top sawn off */}
       <rect x="40" y="20" width="16" height="86" rx="4" fill={PAL.wood} />
       <rect x="49" y="20" width="7" height="86" rx="3" fill={PAL.cardDark} />

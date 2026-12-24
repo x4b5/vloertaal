@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { PAL, Shade, Shine } from '../kit';
 import { Onderweg, overnachten } from '../echt/weg';
+import { Kruin } from '../echt/groen';
 
 /**
  * Word pictures of "Driving and rest times" (u.truck, l.drive): de tachograaf, de chauffeurskaart,
@@ -135,9 +136,7 @@ export default {
       <path d="M48 106L50 88M82 106L82 88" stroke={PAL.mist} strokeWidth="2.4" />
       {/* The tree */}
       <rect x="24" y="56" width="7" height="38" rx="1.5" fill={PAL.brown} />
-      <circle cx="27" cy="40" r="18" fill={PAL.green} />
-      <circle cx="38" cy="48" r="11" fill={PAL.greenShade} />
-      <circle cx="18" cy="50" r="10" fill={PAL.green} />
+      <Kruin bollen={[[27, 34, 14], [38, 46, 11], [17, 46, 11]]} />
       <Shine d="M15 34Q19 26 27 24" color={PAL.lime} width={3} opacity={0.6} />
       {/* The picnic table: top, benches, legs */}
       <path d="M14 100L18 92M40 100L36 92" stroke={PAL.woodShade} strokeWidth="2.6" />
