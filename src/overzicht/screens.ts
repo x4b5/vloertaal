@@ -48,6 +48,7 @@ export const SCREENS: Record<View['name'], ScreenLine & { groep: Group }> = {
 
   result: { groep: 'na de les', naam: 'Uitslag', wat: 'Hoeveel goed, nieuwe woorden, de volgende les, en hooguit één vraag of aanbod.', via: 'Na elke les.' },
   samen: { groep: 'na de les', naam: 'Oefen samen', wat: 'De gesprekjes van de les, met z\'n tweeën op één telefoon.', via: 'De uitslag.' },
+  gesprek: { groep: 'na de les', naam: 'Een gesprek', wat: 'Een gesprek van 4 tot 6 zinnen uit de lessen. De ander zegt een zin, jij zegt jouw zin hardop. De tweede keer uit je hoofd. Er wordt niets opgenomen.', via: 'Na de uitslag van de laatste les van een onderwerp, of onderaan de pagina van een onderwerp dat af is.' },
   'cert-earned': { groep: 'na de les', naam: 'Certificaat behaald', wat: 'Het onderwerp is af.', via: 'Na de uitslag van de laatste les van een onderwerp.' },
   certificate: { groep: 'na de les', naam: 'Certificaat', wat: 'Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder.', via: 'Certificaat behaald, of Instellingen.' },
   pocket: { groep: 'na de les', naam: 'Spiekkaartje', wat: 'De vijf handigste zinnen van een onderwerp.', via: 'Certificaat behaald.' },

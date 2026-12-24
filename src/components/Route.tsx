@@ -759,7 +759,7 @@ function RulesTwinLessons({ unit, completed, access, lang, onStart }: {
   );
 }
 
-export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', onBack, onStart, onRestart, onPocket, onCertificate, onUpgrade, onCheck, onUndoCheck, onScene, focus = false, unlocked = false }: {
+export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', onBack, onStart, onRestart, onPocket, onCertificate, onUpgrade, onCheck, onUndoCheck, onScene, onTalk, focus = false, unlocked = false }: {
   unit: Unit;
   /** "Eén app" (src/lib/oneApp.ts): the work-rules topic beside this language topic, its lessons
    *  under "Zo werkt het hier" (in plain Dutch, with a voice), playable from here. */
@@ -781,6 +781,8 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
   onUndoCheck?: (unitId: string) => void;
   /** "Luister op de werkvloer" (src/components/Scene.tsx): a sound scene after this topic. */
   onScene?: (sceneId: string, url: string) => void;
+  /** "Een gesprek" of this topic, offered once its lessons are done; undefined: it has none. */
+  onTalk?: () => void;
   /** From a coach link: mark the topic for a moment. */
   focus?: boolean;
   /** The full version was unlocked a moment ago (from this page): the code was right. */
@@ -938,6 +940,18 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
             );
           })}
           {/* After the lessons, as one more row of the same kind (the list, not a fourth tool). */}
+          {onTalk && allowed && unitDone(unit, completed) && (
+            <li className="bay bay-open bay-scene">
+              <span className="bay-marker" aria-hidden>💬</span>
+              <button type="button" className="bay-card talk-open" onClick={onTalk}>
+                <span className="bay-text" dir={rtl ? 'rtl' : undefined}>
+                  <Bi className="bay-title" text={ui('gesprekTitle', lang)} />
+                  <span className="bay-goal" lang="nl">Een gesprek</span>
+                </span>
+                <ChevronIcon size={22} className="bay-chev" />
+              </button>
+            </li>
+          )}
           {onScene && scenes.map((scene) => (
             <li key={scene.id} className="bay bay-open bay-scene">
               <span className="bay-marker" aria-hidden><EarIcon size={20} /></span>

@@ -929,6 +929,17 @@ function defineStates(LANG) {
     for (let i = 0; i < 4; i++) await tap(p, '.samen-next');
     await tap(p, '.samen-swap');
   }, { expect: '.samen-turn-them .samen-badge-2' });
+  // "Een gesprek" (src/components/Gesprek.tsx): the first page (Start, Later), a turn (two speakers,
+  // Volgende), the round from memory, the end of both rounds, and the way through to the second round.
+  add('gesprek:intro', shot('gesprek'), null, { expect: '.gp-go' });
+  add('gesprek:turn', shot('gesprek&step=turn&at=2'), null, { expect: '.gp-next' });
+  add('gesprek:heart', shot('gesprek&step=turn&at=0&heart=1'), null, { expect: '.gp-help-only' });
+  add('gesprek:end', shot('gesprek&step=end'), null, { expect: '.gp-again' });
+  add('gesprek:through', shot('gesprek'), async (p) => {
+    await tap(p, '.gp-go');
+    for (let i = 0; i < 3; i++) await tap(p, '.gp-next');
+    await tap(p, '.gp-again');
+  }, { expect: '.gp-help-only' });
   add('samen:no-help', shot('samen&step=turn&at=0'), async (p) => { await tap(p, '.samen-help-toggle'); }, { expect: '.samen-help-toggle[aria-pressed="false"]' });
   // "Ik ken dit al: korte check" (src/lib/instapCheck.ts): the topic page with the button, each
   // of the 5 questions, the end (passed: Afvinken / Toch de lessen doen; not passed: Verder), the

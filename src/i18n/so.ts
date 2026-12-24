@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: "Si fiican! Ma is-weydaarsanaysaan doorarka oo mar kale ma samaynaysaan?", // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: "Is-weydaarsada doorarka", // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: "Dhammaaday", // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Wada hadal', // nieuw, nalezen
+    gesprekIntro: 'Waxaad maqlaysaa qofka kale. Kadib jumladdaada cod dheer ku dheh.', // nieuw, nalezen
+    gesprekAgain: 'Mar kale, xusuusta ka dheh', // nieuw, nalezen
+    gesprekEnd: 'Waxaad wada hadal dhan ku samaysay af-Hollandiis!', // nieuw, nalezen
     checkStart: "Tan waan aqaan: hubin gaaban", // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: "Tan horey ayaad u taqaan. Mawduucan ma calaamadinaysaa?", // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: "Markaas weli shahaado ma jirto. Waxaad heli doontaa casharrada kadib.", // nieuw, nalezen // nagelezen AI 28 nov

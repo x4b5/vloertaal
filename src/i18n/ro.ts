@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Bravo! Schimbați rolurile și mai faceți o dată?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Schimbați rolurile', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Gata', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'O conversație', // nieuw, nalezen
+    gesprekIntro: 'Auzi cealaltă persoană. Apoi spune propoziția ta cu voce tare.', // nieuw, nalezen
+    gesprekAgain: 'Încă o dată, din memorie', // nieuw, nalezen
+    gesprekEnd: 'Ai purtat o conversație întreagă în neerlandeză!', // nieuw, nalezen
     checkStart: 'Știu asta: verificare scurtă', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Știi deja asta. Bifezi acest subiect?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Atunci nu ai încă certificat. Îl primești după lecții.', // nieuw, nalezen // nagelezen AI 28 nov

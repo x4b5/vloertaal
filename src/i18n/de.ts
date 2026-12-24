@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Gut gemacht! Rollen tauschen und noch einmal?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Rollen tauschen', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Fertig', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Ein Gespräch', // nieuw, nalezen
+    gesprekIntro: 'Du hörst die andere Person. Sag danach deinen Satz laut.', // nieuw, nalezen
+    gesprekAgain: 'Noch einmal, auswendig', // nieuw, nalezen
+    gesprekEnd: 'Du hast ein ganzes Gespräch auf Niederländisch geführt!', // nieuw, nalezen
     checkStart: 'Kenne ich schon: kurzer Check', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Das kennst du schon. Dieses Thema abhaken?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'Dann gibt es noch kein Zertifikat. Das bekommst du nach den Lektionen.', // nieuw, nalezen // nagelezen AI 28 nov

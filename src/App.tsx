@@ -48,7 +48,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, Gesprek, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -98,6 +98,7 @@ import { forgetFirstVoices } from './lib/firstVoice';
 import { CheckResult } from './components/Check';
 import { checkExercises, checkLesson, checkOffered, checkPassed, recordCheck, undoCheck } from './lib/instapCheck';
 import { isUnlocked, type Exercise } from './lib/exercises';
+import { hasGesprek } from './lib/gesprek';
 import { hasSamen, samenDialogues } from './lib/samen';
 import { KlankOverview, KlankPage } from './components/KlankScreens';
 
@@ -112,6 +113,9 @@ export type View =
   /** "Oefen samen" (src/components/Samen.tsx): a lesson's chats, two people on one phone, from its
    *  result; after: the certificate or the streak milestone still follows. */
   | { name: 'samen'; lessonId: string; after?: AfterStep[] }
+  /** "Een gesprek" (src/components/Gesprek.tsx): a topic's conversation, after its last lesson
+   *  (`after`: what still follows) or from the topic's page. */
+  | { name: 'gesprek'; unit: string; after?: AfterStep[] }
   /** "Certificaat behaald": once, after the result of a unit's last lesson (then the streak, if it went up). */
   | { name: 'cert-earned'; unit: string; after?: AfterStep[] }
   /** A unit's certificate; after: opened from "Certificaat behaald", the streak milestone still follows. */
@@ -194,7 +198,7 @@ const current = (): Entry | null => {
 /** A screen a reload would not bring back: a lesson, its result and what follows it (the reminder
  *  offer too: its calendar file sends the learner away and back), the admin page. */
 const passing = (v: View) => v.name === 'lesson' || v.name === 'result' || v.name === 'check' || v.name === 'check-result' || v.name === 'toets' || v.name === 'toets-result' || v.name === 'streak' || v.name === 'cert-earned' || (v.name === 'story' && !v.again) || v.name === 'keep' || v.name === 'admin'
-  || v.name === 'samen';
+  || v.name === 'samen' || (v.name === 'gesprek' && Boolean(v.after));
 /** After a reload: back on the screen you were on, but a lesson or its result starts over at home. */
 const restored = (): View => {
   const v = current()?.view;
@@ -1198,6 +1202,8 @@ export default function App() {
         // "Het verhaal": today's part, when its texts are here (asked for when the lesson started;
         // offline without them it simply comes another day).
         const storyReady = Boolean(access) && me.learnsDutch && isStoryTextsLoaded(progress.helpLang);
+        // The finished topic's conversation. The story then waits for the next lesson: one of the two.
+        const talk = me.learnsDutch && unitDone && hasGesprek(unitDone.id) ? unitDone.id : undefined;
         // The next lesson of the current block, for "Volgende:" on the result (none when the block
         // is finished: the home offers the choice of the next one).
         const upNext = daily ? undefined : routeNextLesson(next, acc);
@@ -1212,7 +1218,7 @@ export default function App() {
         // not "+0 new words", under a review title.
         const reviewing = daily || view.review || isMixLesson(found.lesson) || Boolean(found.lesson.repeat);
         replace({
-          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ cert: unitDone?.id, story: storyReady ? storyDue(progress, today) : undefined, streakUp }),
+          name: 'result', right, total, newWords: words - before, words, ...(played ? { play: played.outcome } : {}), after: afterLessonSteps({ talk, cert: unitDone?.id, story: storyReady && !talk ? storyDue(progress, today) : undefined, streakUp }),
           kind: daily ? 'daily' : reviewing ? 'review' : 'lesson',
           repeated: daily ? wordResultCount(results) || (found.lesson.steps?.length ?? found.lesson.words.length) : reviewing ? wordResultCount(results) || found.lesson.words.length : undefined,
           stronger: daily ? strongerCount(cards, next.cards) : undefined,
@@ -1380,6 +1386,7 @@ export default function App() {
             onUpgrade={() => go({ name: 'settings', upgrade: true })}
             onCheck={(id) => go({ name: 'check', unit: id, seed: Date.now() >>> 0 })}
             onUndoCheck={(id) => setProgress((p) => { const u = findUnit(id); return u ? undoCheck(p, u) : p; })}
+            onTalk={me.learnsDutch && hasGesprek(unit.id) ? () => go({ name: 'gesprek', unit: unit.id }) : undefined}
             onScene={(id, url) => go({ name: 'scene', id, url })}
             unlocked={unlockedShown}
           />
@@ -1420,6 +1427,10 @@ export default function App() {
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
+    case 'gesprek': {
+      const on = () => (view.after ? onward(view.after) : back());
+      return <Gesprek key={view.unit} unitId={view.unit} lang={lang} onBack={on} onDone={on} />;
+    }
     case 'samen': {
       // From a lesson's result: back and "Klaar" go on to the certificate or the streak milestone.
       const on = () => onward(view.after);

@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: '¡Muy bien! ¿Cambiar los papeles y hacerlo otra vez?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     samenSwap: 'Cambiar los papeles', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Terminar', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Una conversación', // nieuw, nalezen
+    gesprekIntro: 'Oyes a la otra persona. Después di tu frase en voz alta.', // nieuw, nalezen
+    gesprekAgain: 'Otra vez, de memoria', // nieuw, nalezen
+    gesprekEnd: '¡Has tenido una conversación entera en neerlandés!', // nieuw, nalezen
     checkStart: 'Ya lo sé: prueba corta', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Ya conoces esto. ¿Marcar este tema como hecho?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'Entonces todavía no hay certificado. Lo recibes después de las lecciones.', // nieuw, nalezen // nagelezen AI 28 nov

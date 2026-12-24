@@ -642,6 +642,11 @@ export const uiEn = {
   samenEnd: 'Well done! Swap roles and do it again?',
   samenSwap: 'Swap roles',
   samenStop: 'Done',
+  /* "Een gesprek" (src/components/Gesprek.tsx): a topic's conversation, the learner says their own lines. */
+  gesprekTitle: 'A conversation',
+  gesprekIntro: 'You hear the other person. Then say your line aloud.',
+  gesprekAgain: 'Once more, from memory',
+  gesprekEnd: 'You had a whole conversation in Dutch!',
   /* "Ik ken dit al: korte check" (src/lib/instapCheck.ts): tick off a first topic after the start test. */
   checkStart: 'I know this: short check',
   checkPassed: 'You know this already. Tick off this topic?',

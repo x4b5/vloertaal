@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Brawo! Zamieńcie się rolami i zróbcie to jeszcze raz?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Zamieńcie się rolami', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Gotowe', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Rozmowa', // nieuw, nalezen
+    gesprekIntro: 'Słyszysz drugą osobę. Potem powiedz swoje zdanie na głos.', // nieuw, nalezen
+    gesprekAgain: 'Jeszcze raz, z pamięci', // nieuw, nalezen
+    gesprekEnd: 'Cała rozmowa po niderlandzku za tobą!', // nieuw, nalezen
     checkStart: 'Znam to: krótki test', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Już to znasz. Odhaczyć ten temat?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'Wtedy nie ma jeszcze certyfikatu. Dostaniesz go po lekcjach.', // nieuw, nalezen // nagelezen AI 28 nov

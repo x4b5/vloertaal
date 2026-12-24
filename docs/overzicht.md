@@ -8,8 +8,8 @@ Vijf lijsten, in gewone taal:
 
 1. [Wat staat aan en uit](#1-wat-staat-aan-en-uit): 7 schakelaars
 2. [Wie krijgt wat](#2-wie-krijgt-wat): 3 soorten leerlingen
-3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 19 momenten
-4. [Alle schermen](#4-alle-schermen): 37 schermen
+3. [Wat de app uit zichzelf laat zien](#3-wat-de-app-uit-zichzelf-laat-zien): 20 momenten
+4. [Alle schermen](#4-alle-schermen): 38 schermen
 5. [Wat de telefoon onthoudt](#5-wat-de-telefoon-onthoudt): 55 plekken
 
 ## 1. Wat staat aan en uit
@@ -104,10 +104,11 @@ Achter elkaar, in deze volgorde. Daarna terug naar Route.
 
 |  | Wat de leerling leest | Wanneer | Hoe vaak | In de code |
 | --- | --- | --- | --- | --- |
-| 1 | **Certificaat behaald** | De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega". | Eén keer per onderwerp (in de voortgang). | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 2 | **Het verhaal** | Alleen in Taal, vanaf de tweede oefendag: na de eerste les of herhaling van de dag een nieuw deel, 10 delen in totaal. "Later": hetzelfde deel op de volgende oefendag. | Eén deel per dag (in de voortgang). | `storyDue, src/lib/verhaal.ts` |
-| 3 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
-| 4 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
+| 1 | **Een gesprek** | Alleen in Taal: de les maakte een onderwerp af dat een gesprek heeft. Het verhaal wacht dan op de volgende les. | Eén keer per onderwerp; daarna op de pagina van het onderwerp. | `hasGesprek, src/lib/gesprek.ts` |
+| 2 | **Certificaat behaald** | De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega". | Eén keer per onderwerp (in de voortgang). | `afterLessonSteps, src/lib/afterLesson.ts` |
+| 3 | **Het verhaal** | Alleen in Taal, vanaf de tweede oefendag: na de eerste les of herhaling van de dag een nieuw deel, 10 delen in totaal. "Later": hetzelfde deel op de volgende oefendag. | Eén deel per dag (in de voortgang). | `storyDue, src/lib/verhaal.ts` |
+| 4 | **Dagen op rij** | Na de eerste les van de dag, als de reeks omhoog ging. Bij 3, 7, 14 en 30 dagen met een "Wist je dat?". Niet met "Rustig scherm". | Elke dag hooguit één keer. | `afterLessonSteps, src/lib/afterLesson.ts` |
+| 5 | **Zo blijf je oefenen** | Het aanbod van een herinnering en de app op het beginscherm: na de eerste les, en nog een keer vanaf de 3e oefendag of bij een certificaat. Niet als er al een herinnering in de agenda staat. | Hooguit drie keer. "Nee, dank je" op de eerste dag is "nu niet"; daarna is het voorgoed (losse sleutel vloertaal.keepOffered). | `keepDueNow, src/lib/keepOffered.ts` |
 
 ### In een les of op een onderwerp
 
@@ -166,6 +167,7 @@ Niet in deze lijst, want altijd aanwezig: de zin van Bram, de herhaling van vand
 | --- | --- | --- |
 | **Uitslag** | Hoeveel goed, nieuwe woorden, de volgende les, en hooguit één vraag of aanbod. | Na elke les. |
 | **Oefen samen** | De gesprekjes van de les, met z'n tweeën op één telefoon. | De uitslag. |
+| **Een gesprek** | Een gesprek van 4 tot 6 zinnen uit de lessen. De ander zegt een zin, jij zegt jouw zin hardop. De tweede keer uit je hoofd. Er wordt niets opgenomen. | Na de uitslag van de laatste les van een onderwerp, of onderaan de pagina van een onderwerp dat af is. |
 | **Certificaat behaald** | Het onderwerp is af. | Na de uitslag van de laatste les van een onderwerp. |
 | **Certificaat** | Het certificaat van één onderwerp, om te laten zien of te delen. Vanuit Certificaat behaald met een gele Verder. | Certificaat behaald, of Instellingen. |
 | **Spiekkaartje** | De vijf handigste zinnen van een onderwerp. | Certificaat behaald. |
