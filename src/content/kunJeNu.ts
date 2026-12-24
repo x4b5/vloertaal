@@ -395,6 +395,15 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan een datum met dag en maand verstaan.', 'A1', 'luisteren', 'I can understand a date with the day and the month.'],
     ['Ik kan getallen tot duizend verstaan.', 'A1', 'luisteren', 'I can understand numbers up to a thousand.'],
   ]),
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  onderwerp('u.peoplebody', 'Mensen, gevoel en lichaam', [
+    ['Ik kan vertellen wie iemand is.', 'A1', 'spreken', 'I can say who someone is.'],
+    ['Ik kan zeggen waar het pijn doet.', 'A1', 'spreken', 'I can say where it hurts.'],
+  ]),
+  onderwerp('u.dayandtown', 'Dag, stad en vrije tijd', [
+    ['Ik kan zeggen wanneer ik werk: dag, middag of nacht.', 'A1', 'spreken', 'I can say when I work: in the day, in the afternoon or at night.'],
+    ['Ik kan zeggen wat ik in mijn vrije tijd doe.', 'A1', 'spreken', 'I can tell what I like to do in my free time.'],
+  ]),
   // Bij de dokter (23 December 2026).
   onderwerp('u.doctor', 'Bij de dokter', [
     ['Ik kan bij de dokter zeggen wat mijn klacht is.', 'A2', 'spreken', 'I can tell the doctor what is wrong.'],

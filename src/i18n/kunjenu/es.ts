@@ -253,6 +253,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Puedo decir qué hora es.", // nieuw, nalezen
     'kjn.u.clock.2': "Puedo entender una fecha con el día y el mes.", // nieuw, nalezen
     'kjn.u.clock.3': "Puedo entender números hasta mil.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Sé decir quién es alguien.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Sé decir dónde me duele.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Sé decir cuándo trabajo: de día, por la tarde o de noche.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Sé contar qué me gusta hacer en mi tiempo libre.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Puedo decirle al médico qué me pasa.", // nieuw, nalezen
     'kjn.u.doctor.2': "Puedo pedir una cita con el médico.", // nieuw, nalezen

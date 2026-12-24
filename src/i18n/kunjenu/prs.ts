@@ -254,6 +254,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "گفته می‌توانم که ساعت چند است.", // nieuw, nalezen
     'kjn.u.clock.2': "تاریخ با روز و ماه را فهمیده می‌توانم.", // nieuw, nalezen
     'kjn.u.clock.3': "عددها را تا هزار فهمیده می‌توانم.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "می‌توانم بگویم کسی کی است.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "می‌توانم بگویم کجا درد می‌کند.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "می‌توانم بگویم چه وقت کار می‌کنم: روز، بعد از چاشت یا شب.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "می‌توانم قصه کنم در وقت آزادم چه کار را خوش دارم.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "به داکتر گفته می‌توانم که چه تکلیف دارم.", // nieuw, nalezen
     'kjn.u.doctor.2': "از داکتر خانوادگی وقت گرفته می‌توانم.", // nieuw, nalezen

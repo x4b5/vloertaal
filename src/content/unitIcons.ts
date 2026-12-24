@@ -128,6 +128,8 @@ export const unitIcons: Record<string, string> = {
   'u.family': 'w.moeder',
   'u.groceries': 'w.boodschappen',
   'u.clock': 'w.klok',
+  'u.peoplebody': 'w.blij',
+  'u.dayandtown': 'w.stad',
   'u.doctor': 'w.onderzoek',
   'u.findhome': 'w.appartement',
   'u.digid': 'w.loket',

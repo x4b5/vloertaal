@@ -255,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Pot să spun cât este ceasul.", // nieuw, nalezen
     'kjn.u.clock.2': "Pot să înțeleg o dată cu ziua și luna.", // nieuw, nalezen
     'kjn.u.clock.3': "Pot să înțeleg numerele până la o mie.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Pot spune cine este cineva.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Pot spune unde mă doare.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Pot spune când lucrez: ziua, după-amiaza sau noaptea.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Pot povesti ce îmi place să fac în timpul liber.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Pot să îi spun medicului ce am.", // nieuw, nalezen
     'kjn.u.doctor.2': "Pot să fac o programare la medic.", // nieuw, nalezen

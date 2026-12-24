@@ -476,6 +476,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Doğum gününü soruyorlar: ay, ve aynısını sorarsın.", // nieuw, nalezen
     'c.months2.a.why': "Tatilinin ne zaman olduğunu soruyorlar: ay ve ne kadar.", // nieuw, nalezen
     'c.bignumbers.a.why': "Kaç tane olduğunu soruyorlar: sayı ve kontrol ettiğin.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Onun kim olduğunu soruyorlar: senin neyin olduğu ve adı.", // nieuw, nalezen
+    'c.feelings.a.why': "Neden güldüğünüzü soruyorlar: sebebini söylüyorsun.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Kırık mı diye soruyorlar: hayır, ama ağrıdığını söylüyorsun.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Yeterince kalın mı diye soruyorlar: hayır, ve nedeni.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Rengini soruyorlar: rengi söylüyorsun.", // nieuw, nalezen
+    'c.daynight.a.why': "Geceyi soruyorlar: hayır, ve ne zaman çalıştığın.", // nieuw, nalezen
+    'c.seasons.a.why': "Kışı soruyorlar: evet, ve biraz daha fazlası.", // nieuw, nalezen
+    'c.intown.a.why': "Nerede diye soruyorlar: yeri söylüyorsun.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Şeker ister misin diye soruyorlar: hayır, kibarca.", // nieuw, nalezen
+    'c.freetime.a.why': "Sporunu soruyorlar: söylüyorsun ve bir şey daha ekliyorsun.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Ne zamandan beri olduğunu soruyorlar: kaç gün, ve kötüleştiği.", // nieuw, nalezen
     'c.gpvisit.a.why': "İlaç kullanıp kullanmadığını soruyorlar: evet, kaç tane ve ne zaman.", // nieuw, nalezen

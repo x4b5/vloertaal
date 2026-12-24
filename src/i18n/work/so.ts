@@ -6904,6 +6904,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 yuuro.", // nieuw, nalezen
     'c.bignumbers.o3': "560 yuuro.", // nieuw, nalezen
     'c.bignumbers.w': "Marka hore shan ayaad maqashaa, kadib lixdan. Wadajir waa 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Dadka, dareenka iyo jirka", // nieuw, nalezen
+    'l.peoplearound': "Dadka kugu xeeran", // nieuw, nalezen
+    'w.jongen': "wiilka", // nieuw, nalezen
+    'w.meisje': "gabadha yar", // nieuw, nalezen
+    'w.vrouw': "naagta, haweeneyda", // nieuw, nalezen
+    'w.vriendin': "saaxiibadda", // nieuw, nalezen
+    'w.buurman': "deriska (nin)", // nieuw, nalezen
+    'w.heten': "la yiraahdo, magaciisu yahay", // nieuw, nalezen
+    's.peoplearound.1': "Wiilku dibadda ayuu ku ciyaarayaa.", // nieuw, nalezen
+    's.peoplearound.2': "Deriskaygu waa qof fiican.", // nieuw, nalezen
+    's.peoplearound.3': "Magaceedu waa Sara.", // nieuw, nalezen
+    'c.peoplearound.q': "Waa ayo haweeneydaas?", // nieuw, nalezen
+    'c.peoplearound.a': "Waa saaxiibadday. Magaceedu waa Dewi.", // nieuw, nalezen
+    'l.feelings': "Sidee baad dareemaysaa?", // nieuw, nalezen
+    'w.blij': "faraxsan", // nieuw, nalezen
+    'w.verdrietig': "murugaysan", // nieuw, nalezen
+    'w.honger': "gaajada", // nieuw, nalezen
+    'w.lachen': "qoslid", // nieuw, nalezen
+    'w.voelen': "dareemid", // nieuw, nalezen
+    'w.denken': "fikirid", // nieuw, nalezen
+    's.feelings.1': "Gabadhaydu way faraxsan tahay.", // nieuw, nalezen
+    's.feelings.2': "Waan gaajaysanahay.", // nieuw, nalezen
+    's.feelings.3': "Waxaan ka fikirayaa qoyskayga.", // nieuw, nalezen
+    'c.feelings.q': "Maxaad u qoslaysaan?", // nieuw, nalezen
+    'c.feelings.a': "Waan faraxsannahay. Shaqadii way dhammaatay.", // nieuw, nalezen
+    'l.headtotoe': "Jirkaaga", // nieuw, nalezen
+    'w.neus': "sanka", // nieuw, nalezen
+    'w.oor': "dhegta", // nieuw, nalezen
+    'w.mond': "afka", // nieuw, nalezen
+    'w.tand': "ilkaha (hal ilig)", // nieuw, nalezen
+    'w.been': "lugta", // nieuw, nalezen
+    'w.voet': "cagta", // nieuw, nalezen
+    's.headtotoe.1': "Cagta ayaa i xanuunaysa.", // nieuw, nalezen
+    's.headtotoe.2': "Dhegtan waxba kama maqlo.", // nieuw, nalezen
+    's.headtotoe.3': "Ilmuhu wuxuu leeyahay ilig cusub.", // nieuw, nalezen
+    'c.headtotoe.q': "Lugtaadu ma jaban tahay?", // nieuw, nalezen
+    'c.headtotoe.a': "Maya, laakiin way i xanuunaysaa.", // nieuw, nalezen
+    'l.howitlooks': "Sidee buu u eg yahay?", // nieuw, nalezen
+    'w.mooi': "qurux badan", // nieuw, nalezen
+    'w.lelijk': "fool xun", // nieuw, nalezen
+    'w.klein': "yar", // nieuw, nalezen
+    'w.vuil': "wasakh ah", // nieuw, nalezen
+    'w.dik': "dhumuc weyn, buuran", // nieuw, nalezen
+    'w.dun': "khafiif ah, caato ah", // nieuw, nalezen
+    's.howitlooks.1': "Guri qurux badan!", // nieuw, nalezen
+    's.howitlooks.2': "Jaakaddani aad bay u yar tahay.", // nieuw, nalezen
+    's.howitlooks.3': "Dabaqu wuu wasakhaysan yahay.", // nieuw, nalezen
+    'c.howitlooks.q': "Funaanaddan dhaxameed ma ku filan tahay dhumucdeedu?", // nieuw, nalezen
+    'c.howitlooks.a': "Maya, aad bay u khafiif tahay. Dibaddu way qabow tahay.", // nieuw, nalezen
+    'l.whatcolour': "Caddaan, madow iyo cawl", // nieuw, nalezen
+    'w.wit': "caddaan", // nieuw, nalezen
+    'w.zwart': "madow", // nieuw, nalezen
+    'w.grijs': "cawl", // nieuw, nalezen
+    'w.bruin': "bunni", // nieuw, nalezen
+    'w.jurk': "dharka dumarka, toobka", // nieuw, nalezen
+    'w.hemd': "shaadhka", // nieuw, nalezen
+    's.whatcolour.1': "Derbigu waa caddaan.", // nieuw, nalezen
+    's.whatcolour.2': "Waxaan raadinayaa surwaal madow.", // nieuw, nalezen
+    's.whatcolour.3': "Waxay xiran tahay toob qurux badan.", // nieuw, nalezen
+    'c.whatcolour.q': "Waa maxay midabka baabuurku?", // nieuw, nalezen
+    'c.whatcolour.a': "Cawl, oo leh albaab cad.", // nieuw, nalezen
+    'u.dayandtown': "Maalinta, magaalada iyo waqtiga firaaqada", // nieuw, nalezen
+    'l.daynight': "Maalin iyo habeen", // nieuw, nalezen
+    'w.dag': "maalinta", // nieuw, nalezen
+    'w.middag': "galabta", // nieuw, nalezen
+    'w.nacht': "habeenka", // nieuw, nalezen
+    'w.jaar': "sanadka", // nieuw, nalezen
+    'w.soms': "mararka qaarkood", // nieuw, nalezen
+    'w.vaak': "inta badan", // nieuw, nalezen
+    's.daynight.1': "Mararka qaarkood habeenkii ayaan shaqeeyaa.", // nieuw, nalezen
+    's.daynight.2': "Galabtii guriga ayaan joogaa.", // nieuw, nalezen
+    's.daynight.3': "Halkan hal sano ayaan degganahay.", // nieuw, nalezen
+    'c.daynight.q': "Ma inta badan habeenkii ayaad shaqaysaa?", // nieuw, nalezen
+    'c.daynight.a': "Maya, inta badan galabtii ayaan shaqeeyaa.", // nieuw, nalezen
+    'l.seasons': "Afarta xilli", // nieuw, nalezen
+    'w.lente': "guga", // nieuw, nalezen
+    'w.zomer': "xagaaga", // nieuw, nalezen
+    'w.herfst': "dayrta", // nieuw, nalezen
+    'w.winter': "jiilaalka", // nieuw, nalezen
+    'w.warm': "diirran", // nieuw, nalezen
+    'w.droog': "qallalan", // nieuw, nalezen
+    's.seasons.1': "Xagaaga waa diirran tahay.", // nieuw, nalezen
+    's.seasons.2': "Dayrta inta badan roob ayaa da'a.", // nieuw, nalezen
+    's.seasons.3': "Dharka la dhaqay way qallalan yihiin.", // nieuw, nalezen
+    'c.seasons.q': "Halkan ma qabow tahay jiilaalka?", // nieuw, nalezen
+    'c.seasons.a': "Haa, mararka qaarkood baraf ayaa jira.", // nieuw, nalezen
+    'l.intown': "Magaalada dhexdeeda", // nieuw, nalezen
+    'w.kopen': "iibsasho", // nieuw, nalezen
+    'w.winkel': "dukaanka", // nieuw, nalezen
+    'w.markt': "suuqa", // nieuw, nalezen
+    'w.stad': "magaalada", // nieuw, nalezen
+    'w.dorp': "tuulada", // nieuw, nalezen
+    'w.fietsen': "baaskiil wadid", // nieuw, nalezen
+    's.intown.1': "Miraha waxaan ka iibsadaa suuqa.", // nieuw, nalezen
+    's.intown.2': "Waxaan deggenahay tuulo yar.", // nieuw, nalezen
+    's.intown.3': "Magaalada baaskiil ayaan ku tagaynaa.", // nieuw, nalezen
+    'c.intown.q': "Xaggee ku yaal dukaan fiican?", // nieuw, nalezen
+    'c.intown.a': "Magaalada, suuqa agtiisa.", // nieuw, nalezen
+    'l.lunchtime': "Karinta iyo qadada", // nieuw, nalezen
+    'w.koken': "karin", // nieuw, nalezen
+    'w.water': "biyaha", // nieuw, nalezen
+    'w.thee': "shaaha", // nieuw, nalezen
+    'w.suiker': "sonkorta", // nieuw, nalezen
+    'w.zout': "cusbada", // nieuw, nalezen
+    'w.lunch': "qadada", // nieuw, nalezen
+    's.lunchtime.1': "Caawa bariis ayaan karinayaa.", // nieuw, nalezen
+    's.lunchtime.2': "Biyuhu way kulul yihiin.", // nieuw, nalezen
+    's.lunchtime.3': "Cusbo badan ayaa ku jirta.", // nieuw, nalezen
+    'c.lunchtime.q': "Shaah sonkor leh?", // nieuw, nalezen
+    'c.lunchtime.a': "Maya, sonkor la'aan, mahadsanid.", // nieuw, nalezen
+    'l.freetime': "Waqtiga firaaqada", // nieuw, nalezen
+    'w.boek': "buugga", // nieuw, nalezen
+    'w.film': "filimka", // nieuw, nalezen
+    'w.sport': "isboortiga", // nieuw, nalezen
+    'w.vogel': "shimbirta", // nieuw, nalezen
+    'w.tuin': "beerta guriga", // nieuw, nalezen
+    'w.wandelen': "socod, lugayn", // nieuw, nalezen
+    's.freetime.1': "Buuggani waa fiican yahay.", // nieuw, nalezen
+    's.freetime.2': "Filim ayaan daawanaynaa.", // nieuw, nalezen
+    's.freetime.3': "Shimbir ayaa beerta ku jirta.", // nieuw, nalezen
+    'c.freetime.q': "Waa maxay isboortiga aad ugu jeceshahay?", // nieuw, nalezen
+    'c.freetime.a': "Kubbadda cagta. Socodkana waan jeclahay.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "Dhakhtarka", // nieuw, nalezen
     'l.symptoms': "Sheeg waxa ku haya", // nieuw, nalezen

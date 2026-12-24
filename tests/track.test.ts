@@ -129,7 +129,7 @@ const CASEWORKER = ['u.caseworker'];
 /** Daily life (23 December 2026): five units about the home, the doctor and the government, appended after "De klantmanager", the same way. */
 const DAILY = ['u.doctor', 'u.findhome', 'u.digid', 'u.safehome', 'u.alert'];
 /** Daily life for beginners (23 December 2026): with the basics, right after "Feedback" (u.feedback). */
-const EVERYDAY = ['u.family', 'u.groceries', 'u.clock'];
+const EVERYDAY = ['u.family', 'u.groceries', 'u.clock', 'u.peoplebody', 'u.dayandtown'];
 const expectedOrder = (own: string | string[] | null) => {
   const main = BASIS.flatMap((id) => (id === '<own>' ? own ?? 'u.warehouse' : id === 'u.feedback' ? [id, ...EVERYDAY] : id));
   const rest = SECTOR_UNITS.filter((id) => !main.includes(id));

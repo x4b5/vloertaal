@@ -253,6 +253,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Saatin kaç olduğunu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.clock.2': "Gün ve ay yazan bir tarihi anlayabilirim.", // nieuw, nalezen
     'kjn.u.clock.3': "Bine kadar sayıları anlayabilirim.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Birinin kim olduğunu söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Neresinin ağrıdığını söyleyebilirim.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Ne zaman çalıştığımı söyleyebilirim: gündüz, öğleden sonra ya da gece.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Boş zamanımda ne yapmayı sevdiğimi anlatabilirim.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Doktora neyim olduğunu söyleyebilirim.", // nieuw, nalezen
     'kjn.u.doctor.2': "Doktordan randevu alabilirim.", // nieuw, nalezen

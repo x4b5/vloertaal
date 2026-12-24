@@ -483,6 +483,17 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.months1.a.why': 'Gevraagd naar je verjaardag: de maand, en je vraagt het terug.',
   'c.months2.a.why': 'Gevraagd wanneer je vakantie is: de maand, en hoelang.',
   'c.bignumbers.a.why': 'Gevraagd hoeveel het er zijn: het getal, en dat je het nagekeken hebt.',
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  'c.peoplearound.a.why': 'Gevraagd wie zij is: wat ze van je is, en haar naam.',
+  'c.feelings.a.why': 'Gevraagd waarom jullie lachen: je geeft de reden.',
+  'c.headtotoe.a.why': 'Gevraagd of het gebroken is: nee, maar je zegt dat het pijn doet.',
+  'c.howitlooks.a.why': 'Gevraagd of hij dik genoeg is: nee, en waarom.',
+  'c.whatcolour.a.why': 'Gevraagd naar de kleur: je noemt de kleur.',
+  'c.daynight.a.why': 'Gevraagd naar de nacht: nee, en wanneer je wel werkt.',
+  'c.seasons.a.why': 'Gevraagd naar de winter: ja, en nog iets erbij.',
+  'c.intown.a.why': 'Gevraagd waar: je noemt de plek.',
+  'c.lunchtime.a.why': 'Gevraagd of je suiker wilt: nee, beleefd gezegd.',
+  'c.freetime.a.why': 'Gevraagd naar jouw sport: je noemt hem, en zegt nog iets.',
   // "Bij de dokter" (u.doctor, 23 December 2026).
   'c.symptoms.a.why': 'Gevraagd sinds wanneer: hoeveel dagen, en dat het erger wordt.',
   'c.gpvisit.a.why': 'Gevraagd naar medicijnen: ja, hoeveel en wanneer.',

@@ -61,7 +61,7 @@ describe('screens in files of their own', () => {
   it('are loaded with import() of a src/components/ file (how the build finds them for offline use)', () => {
     const code = readFileSync(join(ROOT, 'src/lazyScreens.tsx'), 'utf8');
     const targets = [...code.matchAll(/import\('([^']+)'\)/g)].map((m) => m[1]);
-    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Coaches', './components/GesprekScreen', './components/Milestone', './components/MyWords', './components/PocketCard', './components/Samen', './components/Scene', './components/Settings', './components/Toets', './components/Verhaal']);
+    expect(targets.sort()).toEqual(['./components/Admin', './components/Certificate', './components/Check', './components/Coaches', './components/GesprekScreen', './components/Milestone', './components/MyWords', './components/PocketCard', './components/Samen', './components/Scene', './components/Settings', './components/Toets', './components/Verhaal']);
   });
 
   it('render at once, without the waiting screen, once their file is here', async () => {

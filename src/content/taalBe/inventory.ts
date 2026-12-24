@@ -472,6 +472,20 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.months2': L('A', 'A', 'nakijken: "week 32" is in Vlaanderen minder gewoon'),
     'l.bignumbers': L('A', 'A'),
   } },
+  'u.peoplebody': { kind: 'A', lessons: {
+    'l.peoplearound': L('A', '-'),
+    'l.feelings': L('A', '-'),
+    'l.headtotoe': L('A', '-'),
+    'l.howitlooks': L('A', '-'),
+    'l.whatcolour': L('A', '-'),
+  } },
+  'u.dayandtown': { kind: 'A', lessons: {
+    'l.daynight': L('A', '-'),
+    'l.seasons': L('A', '-'),
+    'l.intown': L('A', '-'),
+    'l.lunchtime': L('A', '-'),
+    'l.freetime': L('A', '-'),
+  } },
   'u.doctor': { kind: 'C', lessons: {
     'l.symptoms': L('B', 'B', 'de assistente aan de telefoon: in Vlaanderen neemt de huisarts vaak zelf op'),
     'l.gpvisit': L('C', 'C', 'verwijzing verplicht en eigen risico → geen verplichte verwijzing, remgeld en de derdebetaler'),

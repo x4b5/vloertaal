@@ -430,6 +430,17 @@ const reasons: Record<string, string> = {
   'c.months1.a': 'Asked about your birthday: the month, and you ask it back.',
   'c.months2.a': 'Asked when your holiday is: the month, and how long.',
   'c.bignumbers.a': 'Asked how many: the number, and that you checked it.',
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  'c.peoplearound.a': 'Asked who she is: what she is to you, and her name.',
+  'c.feelings.a': 'Asked why you are laughing: you give the reason.',
+  'c.headtotoe.a': 'Asked if it is broken: no, but you say that it hurts.',
+  'c.howitlooks.a': 'Asked if it is thick enough: no, and why.',
+  'c.whatcolour.a': 'Asked about the colour: you say the colour.',
+  'c.daynight.a': 'Asked about the night: no, and when you do work.',
+  'c.seasons.a': 'Asked about the winter: yes, and one thing more.',
+  'c.intown.a': 'Asked where: you name the place.',
+  'c.lunchtime.a': 'Asked if you want sugar: no, said politely.',
+  'c.freetime.a': 'Asked about your sport: you name it, and say one thing more.',
   // "Bij de dokter" (u.doctor, 23 December 2026).
   'c.symptoms.a': 'Asked since when: how many days, and that it is getting worse.',
   'c.gpvisit.a': 'Asked about medicines: yes, how many and when.',

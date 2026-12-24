@@ -48,7 +48,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, Gesprek, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CheckResult, CoachCardScreen, Coaches, Gesprek, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -95,7 +95,6 @@ import { ToetsHomeLine } from './components/ToetsHomeLine';
 import { recordToets, toetsAfterLesson, toetsLater, toetsOffer, versionOf, type ToetsMoment } from './lib/toets';
 import { forgetVoices, keepVoice } from './lib/toetsVoice';
 import { forgetFirstVoices } from './lib/firstVoice';
-import { CheckResult } from './components/Check';
 import { checkExercises, checkLesson, checkOffered, checkPassed, recordCheck, undoCheck } from './lib/instapCheck';
 import { isUnlocked, type Exercise } from './lib/exercises';
 import { hasGesprek } from './lib/gesprek';

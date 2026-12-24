@@ -255,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Мога да кажа колко е часът.", // nieuw, nalezen
     'kjn.u.clock.2': "Мога да разбера дата с ден и месец.", // nieuw, nalezen
     'kjn.u.clock.3': "Мога да разбера числа до хиляда.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Мога да кажа кой е някой.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Мога да кажа къде боли.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Мога да кажа кога работя: през деня, следобед или през нощта.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Мога да разкажа какво обичам да правя в свободното време.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Мога да кажа на лекаря какво ми е.", // nieuw, nalezen
     'kjn.u.doctor.2': "Мога да си запиша час при лекаря.", // nieuw, nalezen

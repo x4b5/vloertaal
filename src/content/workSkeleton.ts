@@ -58,6 +58,20 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.months2", title: "July to December" },
       { id: "l.bignumbers", title: "Big numbers" },
   ] },
+  { id: "u.peoplebody", title: "People, feelings and body", titleNl: "Mensen, gevoel en lichaam", emoji: "🙂", color: "#a8562f", lessons: [
+      { id: "l.peoplearound", title: "People around you" },
+      { id: "l.feelings", title: "How do you feel?" },
+      { id: "l.headtotoe", title: "Your body" },
+      { id: "l.howitlooks", title: "What does it look like?" },
+      { id: "l.whatcolour", title: "White, black and grey" },
+  ] },
+  { id: "u.dayandtown", title: "Day, town and free time", titleNl: "Dag, stad en vrije tijd", emoji: "🏙️", color: "#2f7a8f", lessons: [
+      { id: "l.daynight", title: "Day and night" },
+      { id: "l.seasons", title: "The four seasons" },
+      { id: "l.intown", title: "In town" },
+      { id: "l.lunchtime", title: "Cooking and lunch" },
+      { id: "l.freetime", title: "Free time" },
+  ] },
   { id: "u.apply", title: "Applying for a job", titleNl: "Solliciteren", emoji: "📨", color: "#4a6fa5", lessons: [
       { id: "l.cv", title: "Your CV and letter" },
       { id: "l.interview", title: "The job interview" },

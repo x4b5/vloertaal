@@ -6906,6 +6906,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 يورو.", // nieuw, nalezen
     'c.bignumbers.o3': "560 يورو.", // nieuw, nalezen
     'c.bignumbers.w': "تُسمع الخمسة أولًا ثم الستون. معًا يكون العدد 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "الناس والمشاعر والجسم", // nieuw, nalezen
+    'l.peoplearound': "الناس من حولك", // nieuw, nalezen
+    'w.jongen': "الولد", // nieuw, nalezen
+    'w.meisje': "البنت", // nieuw, nalezen
+    'w.vrouw': "المرأة", // nieuw, nalezen
+    'w.vriendin': "الصديقة", // nieuw, nalezen
+    'w.buurman': "الجار", // nieuw, nalezen
+    'w.heten': "اسمه، يُدعى", // nieuw, nalezen
+    's.peoplearound.1': "الولد يلعب في الخارج.", // nieuw, nalezen
+    's.peoplearound.2': "جاري لطيف.", // nieuw, nalezen
+    's.peoplearound.3': "اسمها سارة.", // nieuw, nalezen
+    'c.peoplearound.q': "من تلك المرأة؟", // nieuw, nalezen
+    'c.peoplearound.a': "إنها صديقتي. اسمها ديوي.", // nieuw, nalezen
+    'l.feelings': { m: "كيف تشعر؟", f: "كيف تشعرين؟", x: "كيف الشعور؟" }, // nieuw, nalezen
+    'w.blij': "سعيد", // nieuw, nalezen
+    'w.verdrietig': "حزين", // nieuw, nalezen
+    'w.honger': "الجوع", // nieuw, nalezen
+    'w.lachen': "يضحك", // nieuw, nalezen
+    'w.voelen': "يشعر", // nieuw, nalezen
+    'w.denken': "يفكر", // nieuw, nalezen
+    's.feelings.1': "ابنتي سعيدة.", // nieuw, nalezen
+    's.feelings.2': "أشعر بالجوع.", // nieuw, nalezen
+    's.feelings.3': "أفكر في عائلتي.", // nieuw, nalezen
+    'c.feelings.q': "لماذا تضحكون؟", // nieuw, nalezen
+    'c.feelings.a': "نحن سعداء. انتهى العمل.", // nieuw, nalezen
+    'l.headtotoe': "الجسم", // nieuw, nalezen
+    'w.neus': "الأنف", // nieuw, nalezen
+    'w.oor': "الأذن", // nieuw, nalezen
+    'w.mond': "الفم", // nieuw, nalezen
+    'w.tand': "السن", // nieuw, nalezen
+    'w.been': "الساق", // nieuw, nalezen
+    'w.voet': "القدم", // nieuw, nalezen
+    's.headtotoe.1': "قدمي تؤلمني.", // nieuw, nalezen
+    's.headtotoe.2': "لا أسمع شيئًا بهذه الأذن.", // nieuw, nalezen
+    's.headtotoe.3': "عند الطفل سن جديدة.", // nieuw, nalezen
+    'c.headtotoe.q': "هل ساقك مكسورة؟", // nieuw, nalezen
+    'c.headtotoe.a': "لا، لكنها تؤلمني.", // nieuw, nalezen
+    'l.howitlooks': "كيف يبدو؟", // nieuw, nalezen
+    'w.mooi': "جميل", // nieuw, nalezen
+    'w.lelijk': "قبيح", // nieuw, nalezen
+    'w.klein': "صغير", // nieuw, nalezen
+    'w.vuil': "متسخ", // nieuw, nalezen
+    'w.dik': "سميك، سمين", // nieuw, nalezen
+    'w.dun': "رقيق، نحيف", // nieuw, nalezen
+    's.howitlooks.1': "ما أجمل هذا البيت!", // nieuw, nalezen
+    's.howitlooks.2': "هذه السترة صغيرة جدًا.", // nieuw, nalezen
+    's.howitlooks.3': "الأرضية متسخة.", // nieuw, nalezen
+    'c.howitlooks.q': "هل هذه الكنزة سميكة بما يكفي؟", // nieuw, nalezen
+    'c.howitlooks.a': "لا، إنها رقيقة جدًا. الجو بارد في الخارج.", // nieuw, nalezen
+    'l.whatcolour': "أبيض وأسود ورمادي", // nieuw, nalezen
+    'w.wit': "أبيض", // nieuw, nalezen
+    'w.zwart': "أسود", // nieuw, nalezen
+    'w.grijs': "رمادي", // nieuw, nalezen
+    'w.bruin': "بني", // nieuw, nalezen
+    'w.jurk': "الفستان", // nieuw, nalezen
+    'w.hemd': "القميص", // nieuw, nalezen
+    's.whatcolour.1': "الجدار أبيض.", // nieuw, nalezen
+    's.whatcolour.2': "أبحث عن بنطال أسود.", // nieuw, nalezen
+    's.whatcolour.3': "هي ترتدي فستانًا جميلًا.", // nieuw, nalezen
+    'c.whatcolour.q': "ما لون السيارة؟", // nieuw, nalezen
+    'c.whatcolour.a': "رمادية، ولها باب أبيض.", // nieuw, nalezen
+    'u.dayandtown': "اليوم والمدينة ووقت الفراغ", // nieuw, nalezen
+    'l.daynight': "النهار والليل", // nieuw, nalezen
+    'w.dag': "اليوم، النهار", // nieuw, nalezen
+    'w.middag': "بعد الظهر", // nieuw, nalezen
+    'w.nacht': "الليل", // nieuw, nalezen
+    'w.jaar': "السنة", // nieuw, nalezen
+    'w.soms': "أحيانًا", // nieuw, nalezen
+    'w.vaak': "كثيرًا، غالبًا", // nieuw, nalezen
+    's.daynight.1': "أعمل أحيانًا في الليل.", // nieuw, nalezen
+    's.daynight.2': "بعد الظهر أكون في البيت.", // nieuw, nalezen
+    's.daynight.3': "أسكن هنا منذ سنة.", // nieuw, nalezen
+    'c.daynight.q': { m: "هل تعمل كثيرًا في الليل؟", f: "هل تعملين كثيرًا في الليل؟", x: "هل العمل في الليل يتكرر كثيرًا؟" }, // nieuw, nalezen
+    'c.daynight.a': "لا، أعمل غالبًا بعد الظهر.", // nieuw, nalezen
+    'l.seasons': "الفصول الأربعة", // nieuw, nalezen
+    'w.lente': "الربيع", // nieuw, nalezen
+    'w.zomer': "الصيف", // nieuw, nalezen
+    'w.herfst': "الخريف", // nieuw, nalezen
+    'w.winter': "الشتاء", // nieuw, nalezen
+    'w.warm': "دافئ", // nieuw, nalezen
+    'w.droog': "جاف", // nieuw, nalezen
+    's.seasons.1': "في الصيف يكون الجو دافئًا.", // nieuw, nalezen
+    's.seasons.2': "في الخريف تمطر كثيرًا.", // nieuw, nalezen
+    's.seasons.3': "الغسيل جاف.", // nieuw, nalezen
+    'c.seasons.q': "هل الجو بارد هنا في الشتاء؟", // nieuw, nalezen
+    'c.seasons.a': "نعم، وأحيانًا مع ثلج.", // nieuw, nalezen
+    'l.intown': "في المدينة", // nieuw, nalezen
+    'w.kopen': "يشتري", // nieuw, nalezen
+    'w.winkel': "المتجر", // nieuw, nalezen
+    'w.markt': "السوق", // nieuw, nalezen
+    'w.stad': "المدينة", // nieuw, nalezen
+    'w.dorp': "القرية", // nieuw, nalezen
+    'w.fietsen': "يركب الدراجة", // nieuw, nalezen
+    's.intown.1': "أشتري الفاكهة من السوق.", // nieuw, nalezen
+    's.intown.2': "أسكن في قرية صغيرة.", // nieuw, nalezen
+    's.intown.3': "نذهب إلى المدينة بالدراجة.", // nieuw, nalezen
+    'c.intown.q': "أين يوجد متجر جيد؟", // nieuw, nalezen
+    'c.intown.a': "في المدينة، بجانب السوق.", // nieuw, nalezen
+    'l.lunchtime': "الطبخ والغداء", // nieuw, nalezen
+    'w.koken': "يطبخ", // nieuw, nalezen
+    'w.water': "الماء", // nieuw, nalezen
+    'w.thee': "الشاي", // nieuw, nalezen
+    'w.suiker': "السكر", // nieuw, nalezen
+    'w.zout': "الملح", // nieuw, nalezen
+    'w.lunch': "الغداء", // nieuw, nalezen
+    's.lunchtime.1': "سأطبخ الأرز هذا المساء.", // nieuw, nalezen
+    's.lunchtime.2': "الماء ساخن.", // nieuw, nalezen
+    's.lunchtime.3': "فيه ملح كثير جدًا.", // nieuw, nalezen
+    'c.lunchtime.q': "شاي بالسكر؟", // nieuw, nalezen
+    'c.lunchtime.a': "لا، بدون سكر، شكرًا.", // nieuw, nalezen
+    'l.freetime': "وقت الفراغ", // nieuw, nalezen
+    'w.boek': "الكتاب", // nieuw, nalezen
+    'w.film': "الفيلم", // nieuw, nalezen
+    'w.sport': "الرياضة", // nieuw, nalezen
+    'w.vogel': "الطائر", // nieuw, nalezen
+    'w.tuin': "الحديقة", // nieuw, nalezen
+    'w.wandelen': "يتمشى", // nieuw, nalezen
+    's.freetime.1': "هذا الكتاب ممتع.", // nieuw, nalezen
+    's.freetime.2': "نشاهد فيلمًا.", // nieuw, nalezen
+    's.freetime.3': "يوجد طائر في الحديقة.", // nieuw, nalezen
+    'c.freetime.q': "ما رياضتك المفضلة؟", // nieuw, nalezen
+    'c.freetime.a': "كرة القدم. وأحب المشي أيضًا.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "عند الطبيب", // nieuw, nalezen
     'l.symptoms': "وصف الأعراض", // nieuw, nalezen

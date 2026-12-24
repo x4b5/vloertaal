@@ -254,6 +254,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Я можу сказати, котра година.", // nieuw, nalezen
     'kjn.u.clock.2': "Я можу зрозуміти дату з днем і місяцем.", // nieuw, nalezen
     'kjn.u.clock.3': "Я можу зрозуміти числа до тисячі.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Я вмію сказати, хто це.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Я вмію сказати, де болить.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Я вмію сказати, коли працюю: вдень, після обіду чи вночі.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Я вмію розповісти, що люблю робити у вільний час.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Я можу сказати лікарю, що в мене болить.", // nieuw, nalezen
     'kjn.u.doctor.2': "Я можу записатися до лікаря.", // nieuw, nalezen

@@ -6905,6 +6905,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 евро.", // nieuw, nalezen
     'c.bignumbers.o3': "560 евро.", // nieuw, nalezen
     'c.bignumbers.w': "Първо чуваш пет, а после шестдесет. Заедно е 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Хора, чувства и тяло", // nieuw, nalezen
+    'l.peoplearound': "Хората около теб", // nieuw, nalezen
+    'w.jongen': "момчето", // nieuw, nalezen
+    'w.meisje': "момичето", // nieuw, nalezen
+    'w.vrouw': "жената", // nieuw, nalezen
+    'w.vriendin': "приятелката", // nieuw, nalezen
+    'w.buurman': "съседът", // nieuw, nalezen
+    'w.heten': "казвам се", // nieuw, nalezen
+    's.peoplearound.1': "Момчето играе навън.", // nieuw, nalezen
+    's.peoplearound.2': "Моят съсед е мил.", // nieuw, nalezen
+    's.peoplearound.3': "Тя се казва Сара.", // nieuw, nalezen
+    'c.peoplearound.q': "Коя е тази жена?", // nieuw, nalezen
+    'c.peoplearound.a': "Това е моята приятелка. Казва се Деви.", // nieuw, nalezen
+    'l.feelings': "Как се чувстваш?", // nieuw, nalezen
+    'w.blij': "радостен, щастлив", // nieuw, nalezen
+    'w.verdrietig': "тъжен", // nieuw, nalezen
+    'w.honger': "гладът", // nieuw, nalezen
+    'w.lachen': "смея се", // nieuw, nalezen
+    'w.voelen': "чувствам", // nieuw, nalezen
+    'w.denken': "мисля", // nieuw, nalezen
+    's.feelings.1': "Дъщеря ми е щастлива.", // nieuw, nalezen
+    's.feelings.2': "Яде ми се.", // nieuw, nalezen
+    's.feelings.3': "Мисля за семейството си.", // nieuw, nalezen
+    'c.feelings.q': "Защо се смеете?", // nieuw, nalezen
+    'c.feelings.a': "Радваме се. Работата е готова.", // nieuw, nalezen
+    'l.headtotoe': "Твоето тяло", // nieuw, nalezen
+    'w.neus': "носът", // nieuw, nalezen
+    'w.oor': "ухото", // nieuw, nalezen
+    'w.mond': "устата", // nieuw, nalezen
+    'w.tand': "зъбът", // nieuw, nalezen
+    'w.been': "кракът (от бедрото надолу)", // nieuw, nalezen
+    'w.voet': "стъпалото", // nieuw, nalezen
+    's.headtotoe.1': "Боли ме стъпалото.", // nieuw, nalezen
+    's.headtotoe.2': "Не чувам нищо с това ухо.", // nieuw, nalezen
+    's.headtotoe.3': "Детето има нов зъб.", // nieuw, nalezen
+    'c.headtotoe.q': "Счупен ли е кракът ти?", // nieuw, nalezen
+    'c.headtotoe.a': "Не, но боли.", // nieuw, nalezen
+    'l.howitlooks': "Как изглежда?", // nieuw, nalezen
+    'w.mooi': "красив", // nieuw, nalezen
+    'w.lelijk': "грозен", // nieuw, nalezen
+    'w.klein': "малък", // nieuw, nalezen
+    'w.vuil': "мръсен", // nieuw, nalezen
+    'w.dik': "дебел", // nieuw, nalezen
+    'w.dun': "тънък, слаб", // nieuw, nalezen
+    's.howitlooks.1': "Каква красива къща!", // nieuw, nalezen
+    's.howitlooks.2': "Това яке е твърде малко.", // nieuw, nalezen
+    's.howitlooks.3': "Подът е мръсен.", // nieuw, nalezen
+    'c.howitlooks.q': "Този пуловер достатъчно дебел ли е?", // nieuw, nalezen
+    'c.howitlooks.a': "Не, твърде тънък е. Навън е студено.", // nieuw, nalezen
+    'l.whatcolour': "Бяло, черно и сиво", // nieuw, nalezen
+    'w.wit': "бял", // nieuw, nalezen
+    'w.zwart': "черен", // nieuw, nalezen
+    'w.grijs': "сив", // nieuw, nalezen
+    'w.bruin': "кафяв", // nieuw, nalezen
+    'w.jurk': "роклята", // nieuw, nalezen
+    'w.hemd': "ризата", // nieuw, nalezen
+    's.whatcolour.1': "Стената е бяла.", // nieuw, nalezen
+    's.whatcolour.2': "Търся черен панталон.", // nieuw, nalezen
+    's.whatcolour.3': "Тя носи красива рокля.", // nieuw, nalezen
+    'c.whatcolour.q': "Какъв цвят е колата?", // nieuw, nalezen
+    'c.whatcolour.a': "Сива, с бяла врата.", // nieuw, nalezen
+    'u.dayandtown': "Денят, градът и свободното време", // nieuw, nalezen
+    'l.daynight': "Ден и нощ", // nieuw, nalezen
+    'w.dag': "денят", // nieuw, nalezen
+    'w.middag': "следобедът", // nieuw, nalezen
+    'w.nacht': "нощта", // nieuw, nalezen
+    'w.jaar': "годината", // nieuw, nalezen
+    'w.soms': "понякога", // nieuw, nalezen
+    'w.vaak': "често", // nieuw, nalezen
+    's.daynight.1': "Понякога работя през нощта.", // nieuw, nalezen
+    's.daynight.2': "Следобед съм вкъщи.", // nieuw, nalezen
+    's.daynight.3': "Живея тук от една година.", // nieuw, nalezen
+    'c.daynight.q': "Често ли работиш през нощта?", // nieuw, nalezen
+    'c.daynight.a': "Не, често работя следобед.", // nieuw, nalezen
+    'l.seasons': "Четирите сезона", // nieuw, nalezen
+    'w.lente': "пролетта", // nieuw, nalezen
+    'w.zomer': "лятото", // nieuw, nalezen
+    'w.herfst': "есента", // nieuw, nalezen
+    'w.winter': "зимата", // nieuw, nalezen
+    'w.warm': "топъл", // nieuw, nalezen
+    'w.droog': "сух", // nieuw, nalezen
+    's.seasons.1': "През лятото е топло.", // nieuw, nalezen
+    's.seasons.2': "През есента често вали.", // nieuw, nalezen
+    's.seasons.3': "Прането е сухо.", // nieuw, nalezen
+    'c.seasons.q': "Студено ли е тук през зимата?", // nieuw, nalezen
+    'c.seasons.a': "Да, понякога със сняг.", // nieuw, nalezen
+    'l.intown': "В града", // nieuw, nalezen
+    'w.kopen': "купувам", // nieuw, nalezen
+    'w.winkel': "магазинът", // nieuw, nalezen
+    'w.markt': "пазарът", // nieuw, nalezen
+    'w.stad': "градът", // nieuw, nalezen
+    'w.dorp': "селото", // nieuw, nalezen
+    'w.fietsen': "карам колело", // nieuw, nalezen
+    's.intown.1': "Купувам плодове от пазара.", // nieuw, nalezen
+    's.intown.2': "Живея в малко село.", // nieuw, nalezen
+    's.intown.3': "Отиваме с колело в града.", // nieuw, nalezen
+    'c.intown.q': "Къде има хубав магазин?", // nieuw, nalezen
+    'c.intown.a': "В града, до пазара.", // nieuw, nalezen
+    'l.lunchtime': "Готвене и обяд", // nieuw, nalezen
+    'w.koken': "готвя", // nieuw, nalezen
+    'w.water': "водата", // nieuw, nalezen
+    'w.thee': "чаят", // nieuw, nalezen
+    'w.suiker': "захарта", // nieuw, nalezen
+    'w.zout': "солта", // nieuw, nalezen
+    'w.lunch': "обядът", // nieuw, nalezen
+    's.lunchtime.1': "Довечера готвя ориз.", // nieuw, nalezen
+    's.lunchtime.2': "Водата е гореща.", // nieuw, nalezen
+    's.lunchtime.3': "Има твърде много сол.", // nieuw, nalezen
+    'c.lunchtime.q': "Чай със захар?", // nieuw, nalezen
+    'c.lunchtime.a': "Не, без захар, благодаря.", // nieuw, nalezen
+    'l.freetime': "Свободно време", // nieuw, nalezen
+    'w.boek': "книгата", // nieuw, nalezen
+    'w.film': "филмът", // nieuw, nalezen
+    'w.sport': "спортът", // nieuw, nalezen
+    'w.vogel': "птицата", // nieuw, nalezen
+    'w.tuin': "градината", // nieuw, nalezen
+    'w.wandelen': "разхождам се", // nieuw, nalezen
+    's.freetime.1': "Тази книга е хубава.", // nieuw, nalezen
+    's.freetime.2': "Гледаме филм.", // nieuw, nalezen
+    's.freetime.3': "В градината има птица.", // nieuw, nalezen
+    'c.freetime.q': "Кой е любимият ти спорт?", // nieuw, nalezen
+    'c.freetime.a': "Футболът. И обичам да се разхождам.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "При лекаря", // nieuw, nalezen
     'l.symptoms': "Да кажеш какво ти е", // nieuw, nalezen

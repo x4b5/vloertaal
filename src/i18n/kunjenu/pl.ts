@@ -255,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Umiem powiedzieć, która jest godzina.", // nieuw, nalezen
     'kjn.u.clock.2': "Umiem zrozumieć datę z dniem i miesiącem.", // nieuw, nalezen
     'kjn.u.clock.3': "Umiem zrozumieć liczby do tysiąca.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Umiem powiedzieć, kim ktoś jest.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Umiem powiedzieć, gdzie boli.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Umiem powiedzieć, kiedy pracuję: w dzień, po południu czy w nocy.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Umiem opowiedzieć, co lubię robić w wolnym czasie.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Umiem powiedzieć lekarzowi, co mi dolega.", // nieuw, nalezen
     'kjn.u.doctor.2': "Umiem umówić się na wizytę u lekarza.", // nieuw, nalezen

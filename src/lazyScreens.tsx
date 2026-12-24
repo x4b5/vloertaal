@@ -58,10 +58,12 @@ const samen = part(() => import('./components/Samen'));
 const myWords = part(() => import('./components/MyWords'));
 /** "Een gesprek": a topic's conversation, with the conversations themselves (src/content/gesprekken.ts). */
 const gesprek = part(() => import('./components/GesprekScreen'));
-const PARTS: Part<unknown>[] = [myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
+/** "Dit ken ik al": how the short check of a topic went. */
+const check = part(() => import('./components/Check'));
+const PARTS: Part<unknown>[] = [check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -155,6 +157,7 @@ export const StoryScreen = screen(story, (m) => m.StoryScreen, 'StoryScreen');
 export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
 export const Samen = screen(samen, (m) => m.Samen, 'Samen');
 export const Gesprek = screen(gesprek, (m) => m.GesprekScreen, 'Gesprek');
+export const CheckResult = screen(check, (m) => m.CheckResult, 'CheckResult');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
 export const MyWords = screen(myWords, (m) => m.MyWords, 'MyWords');
 export const FoundWords = screen(myWords, (m) => m.FoundWords, 'FoundWords', () => null);

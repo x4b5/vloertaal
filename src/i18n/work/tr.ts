@@ -6905,6 +6905,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 euro.", // nieuw, nalezen
     'c.bignumbers.o3': "560 euro.", // nieuw, nalezen
     'c.bignumbers.w': "Önce beşi, sonra altmışı duyarsın. İkisi birlikte 65 eder.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "İnsanlar, duygular ve vücut", // nieuw, nalezen
+    'l.peoplearound': "Çevrendeki insanlar", // nieuw, nalezen
+    'w.jongen': "erkek çocuk", // nieuw, nalezen
+    'w.meisje': "kız çocuk", // nieuw, nalezen
+    'w.vrouw': "kadın", // nieuw, nalezen
+    'w.vriendin': "kız arkadaş", // nieuw, nalezen
+    'w.buurman': "komşu (erkek)", // nieuw, nalezen
+    'w.heten': "adı ... olmak", // nieuw, nalezen
+    's.peoplearound.1': "Çocuk dışarıda oynuyor.", // nieuw, nalezen
+    's.peoplearound.2': "Komşum iyi biri.", // nieuw, nalezen
+    's.peoplearound.3': "Onun adı Sara.", // nieuw, nalezen
+    'c.peoplearound.q': "Şu kadın kim?", // nieuw, nalezen
+    'c.peoplearound.a': "O benim arkadaşım. Adı Dewi.", // nieuw, nalezen
+    'l.feelings': "Nasıl hissediyorsun?", // nieuw, nalezen
+    'w.blij': "mutlu", // nieuw, nalezen
+    'w.verdrietig': "üzgün", // nieuw, nalezen
+    'w.honger': "açlık", // nieuw, nalezen
+    'w.lachen': "gülmek", // nieuw, nalezen
+    'w.voelen': "hissetmek", // nieuw, nalezen
+    'w.denken': "düşünmek", // nieuw, nalezen
+    's.feelings.1': "Kızım mutlu.", // nieuw, nalezen
+    's.feelings.2': "Karnım aç.", // nieuw, nalezen
+    's.feelings.3': "Ailemi düşünüyorum.", // nieuw, nalezen
+    'c.feelings.q': "Neden gülüyorsunuz?", // nieuw, nalezen
+    'c.feelings.a': "Mutluyuz. İş bitti.", // nieuw, nalezen
+    'l.headtotoe': "Vücudun", // nieuw, nalezen
+    'w.neus': "burun", // nieuw, nalezen
+    'w.oor': "kulak", // nieuw, nalezen
+    'w.mond': "ağız", // nieuw, nalezen
+    'w.tand': "diş", // nieuw, nalezen
+    'w.been': "bacak", // nieuw, nalezen
+    'w.voet': "ayak", // nieuw, nalezen
+    's.headtotoe.1': "Ayağım ağrıyor.", // nieuw, nalezen
+    's.headtotoe.2': "Bu kulağımla hiçbir şey duymuyorum.", // nieuw, nalezen
+    's.headtotoe.3': "Çocuğun yeni bir dişi var.", // nieuw, nalezen
+    'c.headtotoe.q': "Bacağın kırık mı?", // nieuw, nalezen
+    'c.headtotoe.a': "Hayır, ama ağrıyor.", // nieuw, nalezen
+    'l.howitlooks': "Nasıl görünüyor?", // nieuw, nalezen
+    'w.mooi': "güzel", // nieuw, nalezen
+    'w.lelijk': "çirkin", // nieuw, nalezen
+    'w.klein': "küçük", // nieuw, nalezen
+    'w.vuil': "kirli", // nieuw, nalezen
+    'w.dik': "kalın, şişman", // nieuw, nalezen
+    'w.dun': "ince, zayıf", // nieuw, nalezen
+    's.howitlooks.1': "Ne güzel bir ev!", // nieuw, nalezen
+    's.howitlooks.2': "Bu ceket çok küçük.", // nieuw, nalezen
+    's.howitlooks.3': "Yer kirli.", // nieuw, nalezen
+    'c.howitlooks.q': "Bu kazak yeterince kalın mı?", // nieuw, nalezen
+    'c.howitlooks.a': "Hayır, çok ince. Dışarısı soğuk.", // nieuw, nalezen
+    'l.whatcolour': "Beyaz, siyah ve gri", // nieuw, nalezen
+    'w.wit': "beyaz", // nieuw, nalezen
+    'w.zwart': "siyah", // nieuw, nalezen
+    'w.grijs': "gri", // nieuw, nalezen
+    'w.bruin': "kahverengi", // nieuw, nalezen
+    'w.jurk': "elbise", // nieuw, nalezen
+    'w.hemd': "gömlek", // nieuw, nalezen
+    's.whatcolour.1': "Duvar beyaz.", // nieuw, nalezen
+    's.whatcolour.2': "Siyah bir pantolon arıyorum.", // nieuw, nalezen
+    's.whatcolour.3': "O güzel bir elbise giyiyor.", // nieuw, nalezen
+    'c.whatcolour.q': "Araba ne renk?", // nieuw, nalezen
+    'c.whatcolour.a': "Gri, bir kapısı beyaz.", // nieuw, nalezen
+    'u.dayandtown': "Gün, şehir ve boş zaman", // nieuw, nalezen
+    'l.daynight': "Gündüz ve gece", // nieuw, nalezen
+    'w.dag': "gün", // nieuw, nalezen
+    'w.middag': "öğleden sonra", // nieuw, nalezen
+    'w.nacht': "gece", // nieuw, nalezen
+    'w.jaar': "yıl", // nieuw, nalezen
+    'w.soms': "bazen", // nieuw, nalezen
+    'w.vaak': "sık sık", // nieuw, nalezen
+    's.daynight.1': "Bazen gece çalışıyorum.", // nieuw, nalezen
+    's.daynight.2': "Öğleden sonra evdeyim.", // nieuw, nalezen
+    's.daynight.3': "Bir yıldır burada oturuyorum.", // nieuw, nalezen
+    'c.daynight.q': "Sık sık gece çalışır mısın?", // nieuw, nalezen
+    'c.daynight.a': "Hayır, sık sık öğleden sonra çalışırım.", // nieuw, nalezen
+    'l.seasons': "Dört mevsim", // nieuw, nalezen
+    'w.lente': "ilkbahar", // nieuw, nalezen
+    'w.zomer': "yaz", // nieuw, nalezen
+    'w.herfst': "sonbahar", // nieuw, nalezen
+    'w.winter': "kış", // nieuw, nalezen
+    'w.warm': "sıcak, ılık", // nieuw, nalezen
+    'w.droog': "kuru", // nieuw, nalezen
+    's.seasons.1': "Yazın hava sıcak.", // nieuw, nalezen
+    's.seasons.2': "Sonbaharda sık sık yağmur yağar.", // nieuw, nalezen
+    's.seasons.3': "Çamaşır kuru.", // nieuw, nalezen
+    'c.seasons.q': "Burası kışın soğuk mu?", // nieuw, nalezen
+    'c.seasons.a': "Evet, bazen karlı.", // nieuw, nalezen
+    'l.intown': "Şehirde", // nieuw, nalezen
+    'w.kopen': "satın almak", // nieuw, nalezen
+    'w.winkel': "dükkân, mağaza", // nieuw, nalezen
+    'w.markt': "pazar", // nieuw, nalezen
+    'w.stad': "şehir", // nieuw, nalezen
+    'w.dorp': "köy", // nieuw, nalezen
+    'w.fietsen': "bisiklet sürmek", // nieuw, nalezen
+    's.intown.1': "Pazardan meyve alıyorum.", // nieuw, nalezen
+    's.intown.2': "Küçük bir köyde oturuyorum.", // nieuw, nalezen
+    's.intown.3': "Şehre bisikletle gidiyoruz.", // nieuw, nalezen
+    'c.intown.q': "İyi bir dükkân nerede?", // nieuw, nalezen
+    'c.intown.a': "Şehirde, pazarın yanında.", // nieuw, nalezen
+    'l.lunchtime': "Yemek pişirmek ve öğle yemeği", // nieuw, nalezen
+    'w.koken': "yemek pişirmek", // nieuw, nalezen
+    'w.water': "su", // nieuw, nalezen
+    'w.thee': "çay", // nieuw, nalezen
+    'w.suiker': "şeker", // nieuw, nalezen
+    'w.zout': "tuz", // nieuw, nalezen
+    'w.lunch': "öğle yemeği", // nieuw, nalezen
+    's.lunchtime.1': "Bu akşam pilav pişiriyorum.", // nieuw, nalezen
+    's.lunchtime.2': "Su çok sıcak.", // nieuw, nalezen
+    's.lunchtime.3': "İçinde çok fazla tuz var.", // nieuw, nalezen
+    'c.lunchtime.q': "Çay şekerli mi olsun?", // nieuw, nalezen
+    'c.lunchtime.a': "Hayır, şekersiz, teşekkürler.", // nieuw, nalezen
+    'l.freetime': "Boş zaman", // nieuw, nalezen
+    'w.boek': "kitap", // nieuw, nalezen
+    'w.film': "film", // nieuw, nalezen
+    'w.sport': "spor", // nieuw, nalezen
+    'w.vogel': "kuş", // nieuw, nalezen
+    'w.tuin': "bahçe", // nieuw, nalezen
+    'w.wandelen': "yürüyüş yapmak", // nieuw, nalezen
+    's.freetime.1': "Bu kitap güzel.", // nieuw, nalezen
+    's.freetime.2': "Film izliyoruz.", // nieuw, nalezen
+    's.freetime.3': "Bahçede bir kuş var.", // nieuw, nalezen
+    'c.freetime.q': "En sevdiğin spor ne?", // nieuw, nalezen
+    'c.freetime.a': "Futbol. Yürüyüş yapmayı da severim.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "Doktorda", // nieuw, nalezen
     'l.symptoms': "Neyin olduğunu söylemek", // nieuw, nalezen

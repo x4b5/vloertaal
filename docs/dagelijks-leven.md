@@ -49,7 +49,26 @@ De werklessen zijn de weg naar je baan. Deze lessen zijn het huis waar je 's och
 | Noodsituaties (`u.alert`) | `nlalert` | de NL-Alert, binnenblijven, het nieuws, evacueren, de ramp, de overstroming |
 | | `emergencykit` | het noodpakket, de stroomuitval, de radio, de deken, houdbaar, de powerbank |
 
-Elke les heeft drie zinnen, een gesprekje en een tip van "Zo werkt het hier".
+### Gewone woorden (24 december 2026)
+
+Twee onderwerpen met 60 woorden die iedereen elke dag nodig heeft en die nog in geen les stonden. Ze
+staan in de cursus na "Tijd, maanden en getallen". Deze lessen hebben geen tip: het zijn alleen woorden,
+drie zinnen en een gesprekje.
+
+| Onderwerp | Les | Woorden |
+|---|---|---|
+| Mensen, gevoel en lichaam (`u.peoplebody`) | `peoplearound` | de jongen, het meisje, de vrouw, de vriendin, de buurman, heten |
+| | `feelings` | blij, verdrietig, de honger, lachen, voelen, denken |
+| | `headtotoe` | de neus, het oor, de mond, de tand, het been, de voet |
+| | `howitlooks` | mooi, lelijk, klein, vuil, dik, dun |
+| | `whatcolour` | wit, zwart, grijs, bruin, de jurk, het hemd |
+| Dag, stad en vrije tijd (`u.dayandtown`) | `daynight` | de dag, de middag, de nacht, het jaar, soms, vaak |
+| | `seasons` | de lente, de zomer, de herfst, de winter, warm, droog |
+| | `intown` | kopen, de winkel, de markt, de stad, het dorp, fietsen |
+| | `lunchtime` | koken, het water, de thee, de suiker, het zout, de lunch |
+| | `freetime` | het boek, de film, de sport, de vogel, de tuin, wandelen |
+
+De andere lessen hebben elk drie zinnen, een gesprekje en een tip van "Zo werkt het hier".
 
 De eerste drie onderwerpen zijn voor beginners. Ze staan in de cursus na "Feedback", bij de
 basisonderwerpen. De andere vijf staan achteraan, na "De klantmanager". De volgorde van de bestaande

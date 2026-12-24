@@ -6904,6 +6904,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 euros.", // nieuw, nalezen
     'c.bignumbers.o3': "560 euros.", // nieuw, nalezen
     'c.bignumbers.w': "Primeiro ouves o cinco e depois o sessenta. Juntos são 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Pessoas, sentimentos e corpo", // nieuw, nalezen
+    'l.peoplearound': "As pessoas à tua volta", // nieuw, nalezen
+    'w.jongen': "o rapaz", // nieuw, nalezen
+    'w.meisje': "a rapariga", // nieuw, nalezen
+    'w.vrouw': "a mulher", // nieuw, nalezen
+    'w.vriendin': "a amiga, a namorada", // nieuw, nalezen
+    'w.buurman': "o vizinho", // nieuw, nalezen
+    'w.heten': "chamar-se", // nieuw, nalezen
+    's.peoplearound.1': "O rapaz brinca lá fora.", // nieuw, nalezen
+    's.peoplearound.2': "O meu vizinho é simpático.", // nieuw, nalezen
+    's.peoplearound.3': "Ela chama-se Sara.", // nieuw, nalezen
+    'c.peoplearound.q': "Quem é aquela mulher?", // nieuw, nalezen
+    'c.peoplearound.a': "É a minha amiga. Chama-se Dewi.", // nieuw, nalezen
+    'l.feelings': "Como te sentes?", // nieuw, nalezen
+    'w.blij': "contente", // nieuw, nalezen
+    'w.verdrietig': "triste", // nieuw, nalezen
+    'w.honger': "a fome", // nieuw, nalezen
+    'w.lachen': "rir", // nieuw, nalezen
+    'w.voelen': "sentir", // nieuw, nalezen
+    'w.denken': "pensar", // nieuw, nalezen
+    's.feelings.1': "A minha filha está contente.", // nieuw, nalezen
+    's.feelings.2': "Tenho fome.", // nieuw, nalezen
+    's.feelings.3': "Penso na minha família.", // nieuw, nalezen
+    'c.feelings.q': "Porque é que se riem?", // nieuw, nalezen
+    'c.feelings.a': "Estamos contentes. O trabalho está pronto.", // nieuw, nalezen
+    'l.headtotoe': "O teu corpo", // nieuw, nalezen
+    'w.neus': "o nariz", // nieuw, nalezen
+    'w.oor': "a orelha, o ouvido", // nieuw, nalezen
+    'w.mond': "a boca", // nieuw, nalezen
+    'w.tand': "o dente", // nieuw, nalezen
+    'w.been': "a perna", // nieuw, nalezen
+    'w.voet': "o pé", // nieuw, nalezen
+    's.headtotoe.1': "Dói-me o pé.", // nieuw, nalezen
+    's.headtotoe.2': "Não ouço nada com este ouvido.", // nieuw, nalezen
+    's.headtotoe.3': "A criança tem um dente novo.", // nieuw, nalezen
+    'c.headtotoe.q': "Tens a perna partida?", // nieuw, nalezen
+    'c.headtotoe.a': "Não, mas dói.", // nieuw, nalezen
+    'l.howitlooks': "Como é?", // nieuw, nalezen
+    'w.mooi': "bonito", // nieuw, nalezen
+    'w.lelijk': "feio", // nieuw, nalezen
+    'w.klein': "pequeno", // nieuw, nalezen
+    'w.vuil': "sujo", // nieuw, nalezen
+    'w.dik': "grosso, gordo", // nieuw, nalezen
+    'w.dun': "fino, magro", // nieuw, nalezen
+    's.howitlooks.1': "Que casa bonita!", // nieuw, nalezen
+    's.howitlooks.2': "Este casaco é demasiado pequeno.", // nieuw, nalezen
+    's.howitlooks.3': "O chão está sujo.", // nieuw, nalezen
+    'c.howitlooks.q': "Esta camisola é bastante grossa?", // nieuw, nalezen
+    'c.howitlooks.a': "Não, é demasiado fina. Lá fora está frio.", // nieuw, nalezen
+    'l.whatcolour': "Branco, preto e cinzento", // nieuw, nalezen
+    'w.wit': "branco", // nieuw, nalezen
+    'w.zwart': "preto", // nieuw, nalezen
+    'w.grijs': "cinzento", // nieuw, nalezen
+    'w.bruin': "castanho", // nieuw, nalezen
+    'w.jurk': "o vestido", // nieuw, nalezen
+    'w.hemd': "a camisa", // nieuw, nalezen
+    's.whatcolour.1': "A parede é branca.", // nieuw, nalezen
+    's.whatcolour.2': "Procuro umas calças pretas.", // nieuw, nalezen
+    's.whatcolour.3': "Ela usa um vestido bonito.", // nieuw, nalezen
+    'c.whatcolour.q': "De que cor é o carro?", // nieuw, nalezen
+    'c.whatcolour.a': "Cinzento, com uma porta branca.", // nieuw, nalezen
+    'u.dayandtown': "O dia, a cidade e os tempos livres", // nieuw, nalezen
+    'l.daynight': "O dia e a noite", // nieuw, nalezen
+    'w.dag': "o dia", // nieuw, nalezen
+    'w.middag': "a tarde", // nieuw, nalezen
+    'w.nacht': "a noite", // nieuw, nalezen
+    'w.jaar': "o ano", // nieuw, nalezen
+    'w.soms': "às vezes", // nieuw, nalezen
+    'w.vaak': "muitas vezes", // nieuw, nalezen
+    's.daynight.1': "Às vezes trabalho de noite.", // nieuw, nalezen
+    's.daynight.2': "À tarde estou em casa.", // nieuw, nalezen
+    's.daynight.3': "Moro aqui há um ano.", // nieuw, nalezen
+    'c.daynight.q': "Trabalhas muitas vezes de noite?", // nieuw, nalezen
+    'c.daynight.a': "Não, trabalho muitas vezes à tarde.", // nieuw, nalezen
+    'l.seasons': "As quatro estações", // nieuw, nalezen
+    'w.lente': "a primavera", // nieuw, nalezen
+    'w.zomer': "o verão", // nieuw, nalezen
+    'w.herfst': "o outono", // nieuw, nalezen
+    'w.winter': "o inverno", // nieuw, nalezen
+    'w.warm': "quente", // nieuw, nalezen
+    'w.droog': "seco", // nieuw, nalezen
+    's.seasons.1': "No verão está calor.", // nieuw, nalezen
+    's.seasons.2': "No outono chove muitas vezes.", // nieuw, nalezen
+    's.seasons.3': "A roupa está seca.", // nieuw, nalezen
+    'c.seasons.q': "Aqui faz frio no inverno?", // nieuw, nalezen
+    'c.seasons.a': "Sim, às vezes com neve.", // nieuw, nalezen
+    'l.intown': "Na cidade", // nieuw, nalezen
+    'w.kopen': "comprar", // nieuw, nalezen
+    'w.winkel': "a loja", // nieuw, nalezen
+    'w.markt': "o mercado", // nieuw, nalezen
+    'w.stad': "a cidade", // nieuw, nalezen
+    'w.dorp': "a aldeia", // nieuw, nalezen
+    'w.fietsen': "andar de bicicleta", // nieuw, nalezen
+    's.intown.1': "Compro fruta no mercado.", // nieuw, nalezen
+    's.intown.2': "Moro numa aldeia pequena.", // nieuw, nalezen
+    's.intown.3': "Vamos de bicicleta para a cidade.", // nieuw, nalezen
+    'c.intown.q': "Onde há uma boa loja?", // nieuw, nalezen
+    'c.intown.a': "Na cidade, ao lado do mercado.", // nieuw, nalezen
+    'l.lunchtime': "Cozinhar e almoçar", // nieuw, nalezen
+    'w.koken': "cozinhar", // nieuw, nalezen
+    'w.water': "a água", // nieuw, nalezen
+    'w.thee': "o chá", // nieuw, nalezen
+    'w.suiker': "o açúcar", // nieuw, nalezen
+    'w.zout': "o sal", // nieuw, nalezen
+    'w.lunch': "o almoço", // nieuw, nalezen
+    's.lunchtime.1': "Hoje à noite faço arroz.", // nieuw, nalezen
+    's.lunchtime.2': "A água está muito quente.", // nieuw, nalezen
+    's.lunchtime.3': "Tem sal a mais.", // nieuw, nalezen
+    'c.lunchtime.q': "Chá com açúcar?", // nieuw, nalezen
+    'c.lunchtime.a': "Não, sem açúcar, por favor.", // nieuw, nalezen
+    'l.freetime': "Tempos livres", // nieuw, nalezen
+    'w.boek': "o livro", // nieuw, nalezen
+    'w.film': "o filme", // nieuw, nalezen
+    'w.sport': "o desporto", // nieuw, nalezen
+    'w.vogel': "o pássaro", // nieuw, nalezen
+    'w.tuin': "o jardim", // nieuw, nalezen
+    'w.wandelen': "passear", // nieuw, nalezen
+    's.freetime.1': "Este livro é bom.", // nieuw, nalezen
+    's.freetime.2': "Vemos um filme.", // nieuw, nalezen
+    's.freetime.3': "Há um pássaro no jardim.", // nieuw, nalezen
+    'c.freetime.q': "Qual é o teu desporto preferido?", // nieuw, nalezen
+    'c.freetime.a': "Futebol. E gosto de passear.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "No médico", // nieuw, nalezen
     'l.symptoms': "Dizer o que tens", // nieuw, nalezen

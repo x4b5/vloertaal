@@ -472,6 +472,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Waxaa lagu weydiiyay dhalashadaada: bisha, isla su'aashana waad celisaa.", // nieuw, nalezen
     'c.months2.a.why': "Waxaa lagu weydiiyay fasaxaaga: bisha, iyo muddada.", // nieuw, nalezen
     'c.bignumbers.a.why': "Waxaa lagu weydiiyay tirada: nambarka, iyo inaad hubisay.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Waxaa lagu weydiiyay cidda ay tahay: waxa ay kuu tahay, iyo magaceeda.", // nieuw, nalezen
+    'c.feelings.a.why': "Waxaa la idin weydiiyay sababta aad u qoslaysaan: waxaad sheegaysaa sababta.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Waxaa lagu weydiiyay inay jaban tahay: maya, laakiin waxaad sheegaysaa inay xanuunayso.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Waxaa lagu weydiiyay inay ku filan tahay: maya, iyo sababta.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Waxaa lagu weydiiyay midabka: waxaad sheegaysaa midabka.", // nieuw, nalezen
+    'c.daynight.a.why': "Waxaa lagu weydiiyay habeenka: maya, iyo goorta aad shaqayso.", // nieuw, nalezen
+    'c.seasons.a.why': "Waxaa lagu weydiiyay jiilaalka: haa, iyo wax dheeraad ah.", // nieuw, nalezen
+    'c.intown.a.why': "Waxaa lagu weydiiyay xagga: waxaad sheegaysaa meesha.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Waxaa lagu weydiiyay sonkor: maya, si edeb leh.", // nieuw, nalezen
+    'c.freetime.a.why': "Waxaa lagu weydiiyay isboortigaaga: waad sheegaysaa, wax kalena waad ku dartaa.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Waxaa lagu weydiiyay goorta ay bilaabatay: maalmaha, iyo inay ka sii darayso.", // nieuw, nalezen
     'c.gpvisit.a.why': "Waxaa lagu weydiiyay dawooyinka: haa, immisa iyo goorma.", // nieuw, nalezen
