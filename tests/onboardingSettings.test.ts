@@ -88,7 +88,7 @@ describe('the first-run language guess', () => {
       const m = languageMeta.find((x) => x.code === l.code)!;
       expect({ name: m.name, nativeName: m.nativeName, dir: m.dir, reviewed: m.reviewed, gendered: m.gendered }, l.code)
         .toEqual({ name: l.name, nativeName: l.nativeName, dir: l.dir, reviewed: l.reviewed, gendered: (GENDERED_LANGS as readonly string[]).includes(l.code) });
-      expect(m.ui, l.code).toEqual({ chooseLanguage: l.ui.chooseLanguage, langGuessYes: l.ui.langGuessYes, langGuessOther: l.ui.langGuessOther, langGuessDutch: l.ui.langGuessDutch, privacyLink: l.ui.privacyLink, appTagline: l.ui.appTagline, loadFailed: l.ui.loadFailed, retry: l.ui.retry, routeTitle: l.ui.routeTitle, routeLearn: l.ui.routeLearn, routeRules: l.ui.routeRules });
+      expect(m.ui, l.code).toEqual({ chooseLanguage: l.ui.chooseLanguage, langGuessYes: l.ui.langGuessYes, langGuessOther: l.ui.langGuessOther, langGuessDutch: l.ui.langGuessDutch, appTagline: l.ui.appTagline, loadFailed: l.ui.loadFailed, retry: l.ui.retry, routeTitle: l.ui.routeTitle, routeLearn: l.ui.routeLearn, routeRules: l.ui.routeRules });
     }
   });
   it('the route page asks a question in every language ("Wat wil je leren?", not "leerroute")', () => {

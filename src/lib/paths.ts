@@ -13,6 +13,8 @@ export const appLink = (unitId: string) => `/?unit=${encodeURIComponent(unitId.s
 export const BELGIUM_PATH = '/belgie/';
 /** The privacy statement (src/lib/privacyPage.ts). */
 export const PRIVACY_PATH = '/privacy/';
+/** The same in short, in a help language (src/lib/privacyShortPage.ts). */
+export const privacyShortPath = (code: string) => `/${code}/privacy/`;
 /** The group overview for coaches (src/lib/groepPage.ts): totals from the coach cards, nothing sent (noindex, not in the sitemap). */
 export const GROEP_PATH = '/groep/';
 /** The printed note for day 1 (src/lib/briefjePage.ts): a page per language, for coaches to print (noindex, not in the sitemap). */

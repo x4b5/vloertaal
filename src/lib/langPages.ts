@@ -8,6 +8,7 @@ import { languageMeta } from '../i18n/meta';
 import { uiNl } from '../i18n/nl';
 import { type LangCode, uiEn } from '../i18n/types';
 import { packText } from './pageTexts';
+import { privacyShortPath } from './paths';
 
 /**
  * The pages vloertaal.nl/pl, /ar, /uk … and /en: what Vloertaal is, in that language, for whoever
@@ -153,7 +154,7 @@ export function langPage(code: PageCode): string {
   const title = `${learn.workTitle} – Vloertaal`;
   const description = learn.workDesc;
   const sections = SECTIONS.map(
-    (id, i) => `<section aria-labelledby="s${i}"><h2 id="s${i}">${esc(t.title(id))}</h2><p>${esc(t.body(id))}</p>${id === 'a.story' ? signed(code) : ''}</section>`,
+    (id, i) => `<section aria-labelledby="s${i}"><h2 id="s${i}">${id === 'a.free' ? `<a href="${privacyShortPath(code)}">${esc(t.title(id))}</a>` : esc(t.title(id))}</h2><p>${esc(t.body(id))}</p>${id === 'a.story' ? signed(code) : ''}</section>`,
   ).join('\n');
   // The help languages' own button opens the guess page with this language ("Polski?"); English
   // has no guess, so the app's own list of languages shows.

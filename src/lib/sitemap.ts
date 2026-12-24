@@ -1,6 +1,7 @@
 import { LAST_UPDATE } from '../content/updates';
 import { PRIVACY_DATE } from './privacyPage';
 import { LANG_PAGES } from './langPages';
+import { PRIVACY_SHORT_PAGES } from './privacyShortPage';
 import { LEARN_PAGES, WORD_PAGES } from './learnPages';
 import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH } from './paths';
 import { SECTOR_PAGES } from './sectorPages';
@@ -12,7 +13,7 @@ import { TIP_PAGES, tipsIndexPath } from './tipPages';
  * vloertaal.nl/sitemap.xml, made at build time: every page a search engine should read. The app
  * itself is one address (/); the plain pages beside it are made by vite.config.ts.
  */
-export const PAGES: readonly string[] = ['/', '/intro/', '/nieuw/', ...LANG_PAGES.map((p) => p.path), ...LEARN_PAGES.map((p) => p.path), ...WORD_PAGES.map((p) => p.path), ...SECTOR_PAGES.map((p) => p.path), RULES_PATH, BELGIUM_PATH, COACH_PATH, TOPICS_PATH, ...TOPIC_PAGES.map((t) => t.path), ...RULES_TOPIC_PAGES.map((p) => p.path), ...LANG_PAGES.map((p) => tipsIndexPath(p.code)), ...TIP_PAGES.map((t) => t.path), PRIVACY_PATH];
+export const PAGES: readonly string[] = ['/', '/intro/', '/nieuw/', ...LANG_PAGES.map((p) => p.path), ...LEARN_PAGES.map((p) => p.path), ...WORD_PAGES.map((p) => p.path), ...SECTOR_PAGES.map((p) => p.path), RULES_PATH, BELGIUM_PATH, COACH_PATH, TOPICS_PATH, ...TOPIC_PAGES.map((t) => t.path), ...RULES_TOPIC_PAGES.map((p) => p.path), ...LANG_PAGES.map((p) => tipsIndexPath(p.code)), ...TIP_PAGES.map((t) => t.path), PRIVACY_PATH, ...PRIVACY_SHORT_PAGES.map((p) => p.path)];
 
 /**
  * When a page last changed, where that is known for sure (/nieuw: its newest entry). Left out

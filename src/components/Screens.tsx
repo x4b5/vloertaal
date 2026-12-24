@@ -74,7 +74,7 @@ import { ScrollBox } from './ScrollBox';
 import { pushSubStep } from '../lib/onbHistory';
 import { HelpSay, SayToggle, useVoiceTip } from './HelpSay';
 import { emojiIconId } from '../content/tipIcons';
-import { PRIVACY_PATH } from '../lib/paths';
+import { PRIVACY_PATH, privacyShortPath } from '../lib/paths';
 import { AboutFooter } from './AboutFooter';
 import { aboutDutchRemembered, rememberAboutDutch } from '../lib/aboutDutch';
 import { WorkTry } from './WorkTry';
@@ -415,7 +415,7 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
       />
       {/* The privacy statement on the very first page, in the guessed language: one quiet line,
           no pop-up (the owner's request, 24 December 2026). The list has the same link. */}
-      <p className="onb-pro-links" lang={langTag(g.code)} dir={g.dir}><a href={PRIVACY_PATH}>{g.ui.privacyLink}</a></p>
+      <p className="onb-pro-links" lang={langTag(g.code)} dir={g.dir}><a href={privacyShortPath(g.code)}>{langMeta(g.code)?.privacy}</a></p>
     </div>
   );
 }
