@@ -21,5 +21,5 @@ export default {
   'w.ziekkind': '~ZP1vrvtusuvtwrvn1suquospwswqtnsoystqsqtprn0s1oynvjviqkmnkqiukvnvo%~Wjuo ~Xw~YD1u2p1ttv0uvvuxuyysyp3s5u/xzqxrxuyyzw8xsrrftnuqzrustvq#t.q$qtnujroqpnqi~Wpr~WhqLtOpQsq0pvosjsoqomsbqOsSqPrdtovpzrvtsts>tpvoqhtjvlyluk',
   'w.zomervakantie': '~Y>]0s3wyyvzs0p2n0lyjwkthrkpilmmmjpipuotv2qupsknjpirfxjomqq2o!6r_q(srfunuqwsttsur2<qxsvtttsxr$s*r9ozmvltFq~WhrAs~WmploolqSsNratktpxq[qtPjwkokrhtfzprqp1Txi1h0l1myo1q4u1vzxyy1sttsuugwi1kyo',
   'w.zorgverlof': '_8ysturv,ssltpvrtusw#rutsuq~X!s34l4r1uvuxz(t4usrtpuq2t/rvssxq$ptOmmroqpniwmtdqmqrwoxnvn1nxr5,0xuxwv0tyr6otJqHtPpRrqnsavitnymwp1p+msjnlmhobtiqm~V[rnpqoqYsRqOsOsoup!rsl ~ZF~Y+usvyu0tzoyoumtjponplwcvj',
-  'w.zwanger': '~YUsyrvsvuuvtzr0rxo0zzpvqrvzt1wuxx26tvq3pwnwhvhsr5p7t!p9ttxtuut0oubropptlrerpqoslroqqpuYsWvdsjrQnormuVlMuiqoyhpdrktkvk',
+  'w.zwanger': '~YW3wrwtwwt0r3o2ywsuovvztz1014tur1n0ovkugsrxq$r!q6ttxtuutyqupscrnpptaroqjspqppuZsZvasMoqqqtQnWrhtlqospwlqbshumtn',
 } as Record<string, string>;

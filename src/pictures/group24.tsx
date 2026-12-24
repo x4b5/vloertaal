@@ -343,7 +343,7 @@ export default {
   'w.zwanger': () => (
     <g>
       <Ground cx={58} cy={106} rx={30} ry={4} />
-      <Figure who="amina" x={56} y={106} s={1.06} step={0.12} expr="pleased" near={[[11, -64], [15.4, -55]]} far={[[8, -62], [7, -53]]}>
+      <Figure who="amina" x={56} y={106} s={1} step={0.12} expr="pleased" near={[[11, -64], [15.4, -55]]} far={[[8, -62], [7, -53]]}>
         {/* The belly: out of the chest in one flowing line, fullest low down, and back in at the hem */}
         <path d="M5 -68C10.4 -66.4 14 -63.6 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 0 -42.4L0 -60Z" fill={PAL.green} />
         <path d="M12.2 -64.6C14 -63.2 15.6 -61.4 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 2 -41.7C11 -43.4 16.6 -46.4 17 -51C17.2 -56 14.4 -60.4 12.2 -64.6Z" fill={PAL.greenShade} opacity=".8" />

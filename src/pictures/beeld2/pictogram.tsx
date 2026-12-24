@@ -17,7 +17,7 @@ export default {
       <path d="M46 36V52M46 39L35 47M46 39L57 47M46 52L39 65M46 52L53 65" fill="none" stroke={PAL.slate} strokeWidth="5" />
       <Shine d="M17 22V40" color={PAL.steel} width={2.4} opacity={0.6} />
       {/* The hand points at it */}
-      <Hand pose="point" x={92} y={118} rotate={-28} scale={1.05} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+      <Hand pose="point" x={88} y={108} rotate={-28} scale={0.9} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} arm={50} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

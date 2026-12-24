@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
-import { Heart, House } from '../daily/parts';
+import { House } from '../daily/parts';
 import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
 import { Splash } from '../verf';
 
@@ -42,7 +42,17 @@ export default {
     <g>
       <Bust who="jada" x={35} y={114} scale={0.66} expr="joy" bold />
       <Bust who="amina" x={85} y={114} scale={0.66} expr="joy" flip bold />
-      <Heart x={60} y={22} w={22} />
+      <g transform="translate(0 7)">
+        <rect x="8" y="98" width="104" height="13" rx="2" fill={PAL.wood} />
+        <rect x="8" y="106" width="104" height="5" rx="1" fill={PAL.woodShade} />
+        {[46, 74].map((cx, i) => (
+          <g key={cx}>
+            <path d={`M${cx - 8} 82H${cx + 8}L${cx + 6} 99H${cx - 6}Z`} fill={i ? PAL.orange : PAL.sky} />
+            <path d={`M${cx + 7.4} 86Q${cx + 13.6} 86 ${cx + 12.6} 90.6Q${cx + 11.6} 95 ${cx + 6.6} 94`} fill="none" stroke={i ? PAL.orange : PAL.sky} strokeWidth="2.6" />
+            <ellipse cx={cx} cy="82" rx="8" ry="2.2" fill={PAL.brown} />
+          </g>
+        ))}
+      </g>
     </g>
   ),
   // "de buurman": the man next door, waving over the hedge in front of his house.

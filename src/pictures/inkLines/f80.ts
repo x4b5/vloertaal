@@ -7,7 +7,7 @@ export default {
   'w.klagen': '~Ye7~Xvs@qyutttys^r8pwovkuPrTrL&osoqritalpooplqTsJtktpvo ~X.~YTzsyuwwwzu4s7p7o2uw1zsvyvwwu1u9ubulxm!ksmmingsdiqpnsnwptivkzjuq1qustvwtwvvxs0vsturtpvntsxqwovptnyovt2#yvutvtzs5rvps~WfqOtopotMp~WntPqqosgtdtlwj0nsn0hsnpeqQtfvjxlyo',
   'w.levertijd': '~Y]&yqyt2vywyywzw2s1q1ozm1lzlwiwitkrs>q(qtY4Y2oqcqNtYrZpSsoqqoqYsLrHposp[U%q_rpdsiuhyfxlyn2n',
   'w.linksaf': '~Yp+truu+~X4[t*pvtrvquq/r4tvptrxps~Wjry80;3:pvosnokr~WprmvmskqlnhrJsZqotopro9~WZkjcgUprmposmqjtZrlpnsoup#r$Yvpwtuur81r/~Wbvqus3r',
-  'w.momentje': '~X_~YVvrututtwr+s[xpvrwtuvxoxrxuuxvqurvtuutwr*pxptn1otfrKpXsooqjs~WqqMuXrZtm',
+  'w.momentje': '~YL~X.vrutuxs~Xtxpwtvtvqxruuvwwqvuuws%ruk4j3rvurvttttxs,qsnsRsNppqsapdwlyprnlhnppjsms~WmqVscsmtn',
   'w.ontevreden': '~X)~X<1r2vxww0w7s2p&m/wy41stqu1pyu247gokto2nutvoxixk6lvqvusuvsuxvutuquvxqwptfxy2txrvpvntlqpomikklpjsuwovR/hwjslqils1qtosPp~WmtDqpqqnrcuetlyi2ltk0ivknTqfrevevhyj0m',
   'w.overschoen': '>^2suurz)p*stsuwrzpvszuxouszuuxuuvsuqvpsx1wu~Xv03x10vyw3s5s5oxptmtjsIrBqDtTpbrkqooomqiuDrTshnpqntmvovpwrqMopqosZ',
   'w.prijs': '$%ws4z#!/j/l~Xy#%3-4tvrvk+V~Xu5tyvsxq9r9quot~WjsoppnqSSg~WqYajjXlX9Bfcllhkhlqpso',
