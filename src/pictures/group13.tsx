@@ -4,6 +4,7 @@ import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Bubble, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { ambulance, politie } from './echt/voertuigen';
 
 /** Word pictures, group 13 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -439,33 +440,7 @@ export default {
   // "de politie": the police — a Dutch police car: white, with blue and red-orange stripes and
   // a blue light on the roof
   // On the intro card the police car drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
-  'w.politie': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={4.5} />
-      <Move kind="from" dx={-40} once>
-        {/* Light bar and flashes */}
-        <Motion x={56} y={30} dir={-90} spread={120} n={5} len={8} gap={14} color={PAL.sky} width={3.6} />
-        <rect x="46" y="28" width="22" height="8" rx="3" fill={PAL.blue} />
-        <rect x="57" y="28" width="11" height="8" rx="3" fill={PAL.blueShade} />
-        {/* Body */}
-        <path d="M30 40Q34 34 42 34H76Q84 34 90 42L98 56H108Q112 56 112 62V86Q112 92 106 92H14Q8 92 8 86V64Q8 58 14 58H22Z" fill={PAL.mist} transform="translate(0 3)" />
-        <Shade color={PAL.paperShade} opacity={1} at={[118, 80, 20, 30]}>
-          <path d="M30 40Q34 34 42 34H76Q84 34 90 42L98 56H108Q112 56 112 62V86Q112 92 106 92H14Q8 92 8 86V64Q8 58 14 58H22Z" fill={PAL.white} />
-        </Shade>
-        {/* Windows */}
-        <path d="M33 56L38 43Q40 40 44 40H56V56Z" fill={PAL.slate} />
-        <path d="M62 40H74Q80 40 84 45L92 56H62Z" fill={PAL.slate} />
-        <path d="M40 46L44 42" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
-        {/* Stripes */}
-        <path d="M8 66H112V76H8Z" fill={PAL.blue} />
-        <path d="M8 76H112V81H8Z" fill={PAL.red} />
-        {/* Bumper lamp */}
-        <rect x="104" y="60" width="7" height="5" rx="2" fill={PAL.yellowLight} />
-        <Wheel cx={32} cy={92} r={12} />
-        <Wheel cx={88} cy={92} r={12} />
-      </Move>
-    </g>
-  ),
+  'w.politie': politie,
 
   // "de hulp": the help — a red-and-white life ring (help for someone in trouble)
   'w.hulp': () => {
@@ -631,35 +606,7 @@ export default {
   // "de ambulance": the ambulance — a Dutch yellow ambulance with the blue-and-yellow check
   // band, a blue light on the roof and the blue star of life
   // On the intro card the ambulance drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
-  'w.ambulance': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={4.5} />
-      <Move kind="from" dx={-40} once>
-        <Motion x={36} y={28} dir={-90} spread={120} n={5} len={8} gap={12} color={PAL.sky} width={3.6} />
-        <rect x="28" y="24" width="18" height="8" rx="3" fill={PAL.blue} />
-        {/* Body: box at the back (left), cab at the front (right) */}
-        <path d="M14 30H78Q82 30 82 34V46H96Q100 46 103 50L110 62Q112 65 112 69V86Q112 92 106 92H14Q8 92 8 86V36Q8 30 14 30Z" fill={PAL.yellowShade} transform="translate(0 3)" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[120, 80, 18, 34]}>
-          <path d="M14 30H78Q82 30 82 34V46H96Q100 46 103 50L110 62Q112 65 112 69V86Q112 92 106 92H14Q8 92 8 86V36Q8 30 14 30Z" fill={PAL.yellow} />
-        </Shade>
-        {/* Cab window */}
-        <path d="M86 52H96Q99 52 101 55L106 64H86Z" fill={PAL.slate} />
-        {/* Check band */}
-        {Array.from({ length: 13 }, (_, i) => (
-          <rect key={i} x={8 + i * 8} y={i % 2 ? 72 : 66} width="8" height="6" fill={PAL.blue} />
-        ))}
-        {Array.from({ length: 13 }, (_, i) => (
-          <rect key={`b${i}`} x={8 + i * 8} y={i % 2 ? 66 : 72} width="8" height="6" fill={PAL.yellowLight} />
-        ))}
-        {/* Star of life */}
-        <circle cx="40" cy="48" r="13" fill={PAL.white} />
-        <StarOfLife cx={40} cy={48} r={10} />
-        <Shine d="M13 44V38Q13 35 16 35" width={3} opacity={0.6} color={PAL.yellowShine} />
-        <Wheel cx={30} cy={92} r={12} />
-        <Wheel cx={90} cy={92} r={12} />
-      </Move>
-    </g>
-  ),
+  'w.ambulance': ambulance,
 
   // "de brief": the letter — an opened envelope with the letter (a page of text) coming out
   'w.brief': () => (

@@ -3,6 +3,8 @@ import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, Qu
 import { Bust, Figure } from './bust';
 import { Pose } from './poses';
 import { Fingers } from './samen';
+import { bus, trein } from './echt/voertuigen';
+import { ladder } from './echt/gereedschap';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -185,77 +187,11 @@ export default {
 
   // "de bus": the bus — a city bus from the side, big front window, doors, route number on top
   // On the intro card the bus drives in from the right and stops (once, slowly).
-  'w.bus': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={52} ry={4} />
-      <Move kind="slow" dx={44} once>
-      <rect x="30" y="20" width="58" height="10" rx="4" fill={PAL.mist} />
-      <rect x="8" y="27" width="104" height="66" rx="11" fill={PAL.redShade} transform="translate(0 2)" />
-      <Shade color={PAL.redShade} opacity={1} at={[60, 98, 70, 14]}>
-        <rect x="8" y="27" width="104" height="66" rx="11" fill={PAL.red} />
-      </Shade>
-      {/* Front window and route display */}
-      <path d="M10 44Q10 36 18 36H26V72H10Z" fill={PAL.ice} />
-      <rect x="12" y="30" width="22" height="5" rx="2" fill={PAL.slateDark} />
-      <Digits x={16} y={30.6} h={3.8} text="12" color={PAL.yellowLight} width={1.3} />
-      {/* Door */}
-      <rect x="30" y="38" width="16" height="52" rx="2.5" fill={PAL.slate} />
-      <rect x="32" y="40" width="5.4" height="46" rx="1.6" fill={PAL.ice} />
-      <rect x="38.6" y="40" width="5.4" height="46" rx="1.6" fill={PAL.ice} />
-      {/* Side windows */}
-      <rect x="50" y="38" width="58" height="26" rx="4" fill={PAL.ice} />
-      <path d="M70 38V64M90 38V64" stroke={PAL.red} strokeWidth="3" />
-      <Shine d="M54 42L60 42" width={2.4} opacity={0.8} />
-      {/* Stripe, headlight */}
-      <rect x="50" y="70" width="60" height="5" rx="2.5" fill={PAL.white} opacity=".85" />
-      <rect x="9" y="78" width="8" height="6" rx="2.4" fill={PAL.yellowLight} />
-      {/* Wheels */}
-      <circle cx="30" cy="93" r="12" fill={PAL.redShade} />
-      <circle cx="90" cy="93" r="12" fill={PAL.redShade} />
-      <circle cx="30" cy="94" r="10" fill={PAL.ink} />
-      <circle cx="90" cy="94" r="10" fill={PAL.ink} />
-      <circle cx="30" cy="94" r="4" fill={PAL.steel} />
-      <circle cx="90" cy="94" r="4" fill={PAL.steel} />
-      </Move>
-    </g>
-  ),
+  'w.bus': bus,
 
   // "de trein": the train — a yellow Dutch train on the rails, with its pantograph on the overhead wire
   // On the intro card the train drives in from the right under the wire and stops (once, slowly).
-  'w.trein': () => (
-    <g>
-      {/* Overhead wire and pantograph */}
-      <path d="M8 13H112" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" />
-      <Move kind="slow" dx={44} once>
-      <path d="M64 31L76 22L66 14M58 14H74" fill="none" stroke={PAL.slate} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Body */}
-      <path d="M12 86L16 52Q20 33 40 31H110V86Z" fill={PAL.yellowShade} transform="translate(0 2)" />
-      <Shade color={PAL.yellowShade} opacity={1} at={[60, 92, 70, 12]}>
-        <path d="M12 86L16 52Q20 33 40 31H110V86Z" fill={PAL.yellow} />
-      </Shade>
-      {/* Windscreen, side windows, door */}
-      <path d="M16 52Q19 39 34 37V56H15.4Z" fill={PAL.slateDark} />
-      <rect x="40" y="40" width="20" height="16" rx="3" fill={PAL.slateDark} />
-      <rect x="84" y="40" width="22" height="16" rx="3" fill={PAL.slateDark} />
-      <rect x="64" y="38" width="16" height="44" rx="2" fill={PAL.yellowShade} />
-      <rect x="66.5" y="41" width="11" height="15" rx="2" fill={PAL.slateDark} />
-      {/* Blue band and red front */}
-      <rect x="40" y="64" width="70" height="7" fill={PAL.blue} />
-      <path d="M13.6 72L14.5 64H34V72Z" fill={PAL.red} />
-      <rect x="18" y="66" width="7" height="4" rx="2" fill={PAL.white} />
-      <Shine d="M22 44Q26 38 32 37" width={2.4} opacity={0.4} />
-      {/* Bogies and rails */}
-      <rect x="22" y="86" width="24" height="7" rx="3" fill={PAL.slate} />
-      <rect x="80" y="86" width="24" height="7" rx="3" fill={PAL.slate} />
-      <circle cx="28" cy="94" r="5" fill={PAL.slateDark} />
-      <circle cx="40" cy="94" r="5" fill={PAL.slateDark} />
-      <circle cx="86" cy="94" r="5" fill={PAL.slateDark} />
-      <circle cx="98" cy="94" r="5" fill={PAL.slateDark} />
-      </Move>
-      <path d="M14 104V100M30 104V100M46 104V100M62 104V100M78 104V100M94 104V100M110 104V100" stroke={PAL.wood} strokeWidth="5" strokeLinecap="round" />
-      <path d="M6 99.5H114" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-    </g>
-  ),
+  'w.trein': trein,
 
   // "zoeken": to look for — a big magnifying glass sweeps around, a question mark in the lens
   // On the intro card: the magnifying glass sweeps in along its dotted trail from the bottom left.
@@ -330,27 +266,7 @@ export default {
   ),
 
   // "de ladder": the ladder — an orange ladder leaning against a wall
-  'w.ladder': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={40} ry={4} />
-      {/* Wall */}
-      <rect x="92" y="8" width="18" height="98" rx="2" fill={PAL.clay} />
-      <rect x="104" y="8" width="6" height="98" fill={PAL.clayShade} />
-      <path d="M92 26H110M92 46H110M92 66H110M92 86H110M100 8V26M100 46V66M104 26V46M104 66V86" stroke={PAL.clayShade} strokeWidth="1.6" />
-      {/* Rails and rungs */}
-      <path d="M33 101L48 41M38 42L62 49M33 56L57 63" stroke="none" />
-      {[0, 1, 2, 3, 4, 5].map((i) => {
-        const t = (i + 0.6) / 6.4;
-        const ax = 26 + (68 - 26) * t;
-        const ay = 102 - 90 * t;
-        return <path key={i} d={`M${r1(ax)} ${r1(ay)}H${r1(ax + 24)}`} stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />;
-      })}
-      <path d="M26 102L68 12" stroke={PAL.orange} strokeWidth="7" strokeLinecap="round" />
-      <path d="M50 102L92 12" stroke={PAL.orangeShade} strokeWidth="7" strokeLinecap="round" />
-      <rect x="20" y="99" width="12" height="7" rx="3" fill={PAL.ink} />
-      <rect x="44" y="99" width="12" height="7" rx="3" fill={PAL.ink} />
-    </g>
-  ),
+  'w.ladder': ladder,
 
   // "de hamer": the hammer — a claw hammer about to hit a nail into a plank
   // On the intro card: the hammer swings down from high up onto the nail, then the strike lines.

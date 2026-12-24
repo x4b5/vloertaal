@@ -4,6 +4,7 @@ import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move
 import { LyingHead, SideBed } from './bed';
 import { Bust, Figure } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
+import { personenbusje } from './echt/voertuigen';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -621,32 +622,7 @@ export default {
 
   // "het busje": the van — a small van seen from the side
   // Moves: the van drives in from the left and stops where it is drawn (once).
-  'w.busje': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Move kind="from" dx={-40} once>
-      <Shade color={PAL.skyShade} opacity={1} at={[60, 106, 70, 20]}>
-        <path d="M10 92V38Q10 30 18 30H76Q82 30 86 36L100 58Q110 60 110 70V92Z" fill={PAL.sky} />
-      </Shade>
-      {/* Windows */}
-      <path d="M80 38H84L96 58H80Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="54" y="38" width="20" height="18" rx="3" fill={TINT} />
-      <rect x="18" y="38" width="30" height="18" rx="3" fill={TINT} />
-      {/* Sliding door, handle and stripe */}
-      <path d="M51 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <path d="M77 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <rect x="56" y="62" width="8" height="3" rx="1.5" fill={PAL.skyShade} />
-      <rect x="10" y="68" width="100" height="6" fill={PAL.white} opacity=".85" />
-      <rect x="100" y="76" width="10" height="6" rx="2" fill={PAL.yellow} />
-      <Shine d="M15 36Q16 33 20 33" opacity={0.6} width={3} />
-      {/* Wheels */}
-      <circle cx="32" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="32" cy="92" r="4.6" fill={PAL.steel} />
-      <circle cx="88" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="88" cy="92" r="4.6" fill={PAL.steel} />
-      </Move>
-    </g>
-  ),
+  'w.busje': personenbusje,
 
   // "het gewas": the crop (the plants that grow) — three young plants growing in the soil
   'w.gewas': () => (

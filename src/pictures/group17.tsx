@@ -4,6 +4,7 @@ import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
 import { Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { eieren, ui } from './echt/eten';
 
 /**
  * Word pictures, group 17 (keyed by id): "Klanken" (src/content/sounds.ts). The words come in
@@ -183,33 +184,10 @@ export default {
   ),
 
   // "de ui": the onion — a red onion with its pointed top, dry roots and a green shoot.
-  'w.kl.ui': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={30} ry={4.5} />
-      <path d="M60 30Q56 18 48 12M60 30Q64 18 72 13" fill="none" stroke={PAL.leaf} strokeWidth="5" strokeLinecap="round" />
-      <path d="M55 100L51 106M60 101V107M65 100L69 106" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[96, 74, 18, 34]}>
-        <path d="M60 26C66 40 94 46 94 70C94 90 79 101 60 101C41 101 26 90 26 70C26 46 54 40 60 26Z" fill={PAL.purple} />
-      </Shade>
-      <path d="M58 34C46 50 40 78 50 98M62 34C74 50 80 78 70 98M60 36V100" fill="none" stroke={PAL.purpleShade} strokeWidth="2" strokeLinecap="round" opacity=".8" />
-      <Shine d="M34 66Q36 54 46 47" color={PAL.purpleLight} width={4} opacity={0.9} />
-    </g>
-  ),
+  'w.kl.ui': ui,
 
   // "het ei": the egg — two plain eggs side by side, a white one and a brown one (no egg cup).
-  'w.kl.ei': () => (
-    <g>
-      <Ground cx={60} cy={103} rx={44} ry={5} />
-      <Shade color={PAL.mist} opacity={1} at={[64, 68, 12, 40]}>
-        <path d={egg(42, 20, 46, 82)} fill={PAL.paper} />
-      </Shade>
-      <Shine d="M30 44Q26 54 26 64" width={4} opacity={0.9} color={PAL.white} />
-      <Shade color={PAL.cardShade} opacity={1} at={[100, 80, 12, 30]}>
-        <path d={egg(80, 40, 40, 64)} fill={PAL.card} />
-      </Shade>
-      <Shine d="M70 56Q66 64 66 72" width={3.6} opacity={0.6} />
-    </g>
-  ),
+  'w.kl.ei': eieren,
 
   /* ---------------------------------------------------------------------------------------
    * Lesson l.roundsounds: uu, oe and eu

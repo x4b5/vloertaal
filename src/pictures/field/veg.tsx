@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { aardappel } from '../echt/eten';
 
 /**
  * Word pictures of "Vegetables from the field" (u.field, l.veg). Shown side by side as answer
@@ -150,32 +151,7 @@ export default {
 
   // "de aardappel": the potato — a big knobbly tan potato with its eyes, and in front of it a half
   // potato showing its pale-yellow flesh.
-  'w.aardappel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={58} cy={104} rx={46} ry={4.5} />
-      <Shade color={PAL.cardShade} opacity={1} at={[96, 78, 26, 36]}>
-        <path d="M22 66Q16 46 34 38Q50 30 70 34Q92 34 98 52Q104 70 90 84Q76 98 52 94Q28 92 22 66Z" fill={PAL.card} />
-      </Shade>
-      {/* Eyes and dents */}
-      <g fill="none" stroke={PAL.cardDark} strokeWidth="2">
-        <path d="M38 50Q41 48 44 50" />
-        <path d="M66 44Q69 42 72 44" />
-        <path d="M54 66Q57 64 60 66" />
-        <path d="M82 62Q85 60 88 62" />
-        <path d="M34 76Q37 74 40 76" />
-      </g>
-      <g fill={PAL.cardShade}>
-        <circle cx="48" cy="58" r="1.6" />
-        <circle cx="76" cy="54" r="1.6" />
-        <circle cx="64" cy="80" r="1.6" />
-      </g>
-      <Shine d="M28 60Q30 46 44 40" color={PAL.cardLight} width={4} opacity={0.9} />
-      {/* The half potato: skin round the edge, the yellow flesh */}
-      <ellipse cx="84" cy="90" rx="22" ry="14" fill={PAL.cardShade} />
-      <ellipse cx="83" cy="89" rx="19" ry="11.5" fill={PAL.yellowShine} />
-      <ellipse cx="83" cy="89" rx="12" ry="6.5" fill="none" stroke={PAL.yellowLight} strokeWidth="1.6" opacity=".8" />
-    </g>
-  ),
+  'w.aardappel': aardappel,
 
   // "de modder": the mud — a green rubber boot sunk to the ankle in a wide brown puddle of mud,
   // mud on the boot, thick brown splashes flying up.

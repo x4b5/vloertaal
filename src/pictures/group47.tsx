@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
 import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
+import { tomaat } from './echt/eten';
 
 /**
  * Word pictures, group 47 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -197,12 +198,7 @@ export default {
   ),
 
   // "de tomaat": the tomato — one big red tomato with its green crown
-  'w.tomaat': () => (
-    <g>
-      <Ground cy={104} rx={30} ry={4.5} />
-      <Tomato x={60} y={66} r={39} />
-    </g>
-  ),
+  'w.tomaat': tomaat,
 
   // "rijp": ripe — a big red tomato with a tick; the small one next to it is still green
   'w.rijp': () => (

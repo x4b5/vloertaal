@@ -6,7 +6,7 @@ import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
 import { inkOn } from '../lib/inkStyle';
-import { warmDrawing } from './ink';
+import { lightDrawing } from './licht';
 import { SIGNS, loadInkIndex, useInkLine } from './inkStore';
 
 /**
@@ -123,8 +123,7 @@ export function WordPicture({ id, emoji, size = 96, className }: {
       'aria-hidden': true,
       focusable: 'false',
     },
-    inked && line ? createElement('path', { className: 'pic-ink', d: line, fillRule: 'evenodd' }) : null,
-    inked ? createElement('g', { ref: warmDrawing }, createElement(draw)) : createElement(draw),
+    inked ? createElement('g', { ref: lightDrawing }, createElement(draw)) : createElement(draw),
   );
 }
 

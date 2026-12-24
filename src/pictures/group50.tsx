@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
+import { vrachtwagen } from './echt/voertuigen';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -316,31 +317,7 @@ export default {
   // "de vrachtwagen": the truck — a long grey trailer with a blue stripe behind a red cab, on
   // three wheels (not the white van of "de bestelbus").
   // On the intro card: the lorry drives in from the left and stops (once, slowly).
-  'w.vrachtwagen': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={54} ry={4} />
-      <Move kind="slow" dx={-44} once>
-      <rect x="8" y="82" width="104" height="7" rx="2" fill={PAL.slate} />
-      {/* Trailer */}
-      <Shade color={PAL.steel} opacity={0.5} at={[40, 92, 50, 16]}>
-        <rect x="6" y="26" width="70" height="58" rx="4" fill={PAL.mist} />
-      </Shade>
-      <path d="M29 30V56M53 30V56" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-      <rect x="6" y="58" width="70" height="8" fill={PAL.sky} />
-      <rect x="6" y="63.500" width="70" height="2.500" fill={PAL.skyShade} />
-      <Shine d="M12 32H34" opacity={0.8} width={3} />
-      {/* Cab */}
-      <Shade color={PAL.redShade} opacity={1} at={[114, 70, 12, 30]}>
-        <path d="M80 86V46Q80 40 86 40H97Q102 40 104 45L112 62V86Z" fill={PAL.red} />
-      </Shade>
-      <path d="M86 46H96L103 62H86Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="106" y="71" width="6" height="7" rx="2" fill={PAL.yellow} />
-      <Wheel cx={22} cy={92} />
-      <Wheel cx={44} cy={92} />
-      <Wheel cx={95} cy={92} />
-      </Move>
-    </g>
-  ),
+  'w.vrachtwagen': vrachtwagen,
 
   // "de chauffeur": the driver — Bram behind the steering wheel, both hands on it ("rijden" is
   // the wheel and two hands, no face).

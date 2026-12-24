@@ -1,6 +1,8 @@
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin } from './parts';
+import { brood, kaas, melk } from '../echt/eten';
+import { schoenen } from '../echt/kleding';
 
 /** An apple with its stem and leaf. */
 function Apple({ x, y, r = 10, color = PAL.red, shade = PAL.redShade }: { x: number; y: number; r?: number; color?: string; shade?: string }) {
@@ -59,50 +61,13 @@ const Sock = ({ x, y, c, sh, stripe }: { x: number; y: number; c: string; sh: st
 
 export default {
   // "het brood": the bread — a brown loaf with two slices cut off, on a board.
-  'w.brood': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={102} rx={50} ry={4} />
-      <rect x="10" y="90" width="100" height="10" rx="3" fill={PAL.wood} />
-      <rect x="10" y="96" width="100" height="4" rx="2" fill={PAL.woodShade} />
-      <path d="M44 90V52Q36 44 44 36Q50 30 62 30H92Q108 30 110 44Q110 50 105 54V90Z" fill={PAL.cardDark} />
-      <path d="M56 38L64 46M70 34L78 42M86 34L94 42" stroke={PAL.card} strokeWidth="4" />
-      <path d="M94 32Q108 32 110 44Q110 50 105 54V90H94Z" fill={PAL.brown} opacity=".35" />
-      {[28, 12].map((x) => (
-        <g key={x} transform={`translate(${x} 0)`}>
-          <path d="M4 90V56Q-3 50 2 42Q6 37 18 37T34 42Q39 50 32 56V90Z" fill={PAL.cardDark} />
-          <path d="M8 86V55Q2 50 6 45Q9 41 18 41T30 45Q34 50 28 55V86Z" fill={PAL.tape} />
-          <circle cx="14" cy="56" r="1.6" fill={PAL.card} /><circle cx="22" cy="66" r="1.6" fill={PAL.card} /><circle cx="14" cy="76" r="1.6" fill={PAL.card} />
-        </g>
-      ))}
-    </g>
-  ),
+  'w.brood': brood,
 
   // "de melk": the milk — a carton with a drop on it and a full glass of milk.
-  'w.melk': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={44} ry={4} />
-      <Carton x={16} y={104} s={1.36} />
-      <path d="M74 54H108L103 104H79Z" fill={PAL.ice} opacity=".75" stroke={PAL.blueLight} strokeWidth="1.6" strokeLinejoin="round" />
-      <path d="M76 66H106L102.4 101H79.6Z" fill={PAL.white} />
-      <path d="M97 66H106L102.4 101H94Z" fill={PAL.paperShade} />
-      <ellipse cx="91" cy="66" rx="15" ry="3" fill={PAL.paper} />
-    </g>
-  ),
+  'w.melk': melk,
 
   // "de kaas": the cheese — a yellow Dutch cheese wheel with a wedge cut out in front, holes in it.
-  'w.kaas': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={103} rx={50} ry={4} />
-      <path d="M14 46V76Q14 94 58 94T102 76V46Z" fill={PAL.yellowShade} />
-      <ellipse cx="58" cy="46" rx="44" ry="20" fill={PAL.yellow} />
-      <path d="M58 46L36 64Q20 58 14 46Z" fill={PAL.yellowLight} opacity=".5" />
-      {/* The wedge in front */}
-      <path d="M52 76L108 62V88L52 102Z" fill={PAL.yellow} />
-      <path d="M52 76L108 62L80 52Z" fill={PAL.yellowLight} />
-      <path d="M52 76V102L46 96V72L80 52Z" fill={PAL.orange} />
-      <circle cx="66" cy="87" r="5" fill={PAL.yellowShade} /><circle cx="84" cy="80" r="4" fill={PAL.yellowShade} /><circle cx="97" cy="80" r="5" fill={PAL.yellowShade} /><circle cx="78" cy="92" r="2.6" fill={PAL.yellowShade} />
-    </g>
-  ),
+  'w.kaas': kaas,
 
   // "de groente": the vegetables — broccoli, carrots and a pepper side by side.
   'w.groente': () => (
@@ -302,13 +267,7 @@ export default {
   ),
 
   // "de schoenen": the shoes — a pair of brown lace-up shoes.
-  'w.schoenen': () => (
-    <g>
-      <Ground cx={60} cy={94} rx={50} ry={5} />
-      <g transform="translate(26 74) scale(1.5)"><Shoe x={0} y={0} c={PAL.cardShade} sh={PAL.cardDark} /></g>
-      <g transform="translate(12 92) scale(1.6)"><Shoe x={0} y={0} c={PAL.cardDark} sh={PAL.brown} /></g>
-    </g>
-  ),
+  'w.schoenen': schoenen,
 
   // "de sokken": the socks — a pair of striped socks.
   'w.sokken': () => (
