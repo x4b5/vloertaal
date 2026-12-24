@@ -125,7 +125,7 @@ export const uiEn = {
   byTheme: "By theme",
   inOrder: "In order",
   /* The search bar on "Alle onderwerpen" (src/lib/topicSearch.ts). */
-  searchTopics: "Search a topic",
+  searchTopics: "Search a word or topic",
   searchNone: "No topic with this word.",
   tagSaying: "Saying",
   literally: "Literally:",

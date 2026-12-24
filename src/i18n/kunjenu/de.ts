@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Ich kann sagen, dass der Druck zu hoch ist.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Ich kann bei der Übergabe erzählen, was passiert ist.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Ich kann jemanden bitten, es mir noch einmal zu zeigen.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Ich kann sagen, dass ich anders behandelt werde.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Ich kann um eine Ratenzahlung bitten.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Ich kann sagen, dass ich ohne Schulung keinen Schubmaststapler fahre.", // nieuw, nalezen // nagelezen AI 28 nov

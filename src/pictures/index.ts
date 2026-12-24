@@ -13,29 +13,46 @@ import { SIGNS, loadInkIndex, useInkLine } from './inkStore';
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
  * Each picture is a function returning the inside of a 120 x 120 <svg>; WordPicture wraps it.
  *
- * They are about a third of the app's code, so they come in a file of their own (./words.ts),
- * loaded right after the start (loadPictures, from src/main.tsx) while the learner picks a
- * language. The app waits for them before any screen with pictures (App.tsx), and a picture
- * drawn before then is an empty square of its size, never a different picture.
+ * They are about a third of the app's code, so they come in files of their own, loaded right after
+ * the start (src/main.tsx) while the learner picks a language: first the small file of the first
+ * topics (./wordsFirst.ts), then all the others (./wordsRest.ts). The app waits for the first file
+ * before any screen with pictures, and for all of them where others are needed (App.tsx). A picture
+ * drawn before its file is here is an empty square of its size, never a different picture.
  */
 export let pictures: Record<string, () => JSX.Element> = {};
-let picturesUrl: string | undefined;
+/** What is here: nothing, the first topics' pictures, or all of them. */
+export type PicturesHere = 'none' | 'first' | 'all';
+let here: PicturesHere = 'none';
+const urls = new Set<string>();
+let loadingFirst: Promise<void> | undefined;
 let loading: Promise<void> | undefined;
 const waiting = new Set<() => void>();
 
-export function picturesLoaded(): boolean {
-  return picturesUrl !== undefined;
+function arrived(m: { default: typeof pictures; url: string }, now: PicturesHere): void {
+  urls.add(m.url);
+  pictures = { ...pictures, ...m.default };
+  here = now;
+  waiting.forEach((fn) => fn());
 }
 
-/** Loads the word pictures (once; again after a failure). */
-export function loadPictures(): Promise<void> {
-  if (picturesUrl !== undefined) return Promise.resolve();
-  loading ??= Promise.all([import('./words'), loadInkIndex()]).then(
-    ([m]) => {
-      pictures = m.default;
-      picturesUrl = m.url;
-      waiting.forEach((fn) => fn());
+export const picturesHere = (): PicturesHere => here;
+
+/** Loads the pictures of the first topics (once; again after a failure). */
+export function loadFirstPictures(): Promise<void> {
+  loadingFirst ??= Promise.all([import('./wordsFirst'), loadInkIndex()]).then(
+    ([m]) => arrived(m, 'first'),
+    (e) => {
+      loadingFirst = undefined;
+      throw e;
     },
+  );
+  return loadingFirst;
+}
+
+/** Loads every word picture (once; again after a failure). */
+export function loadPictures(): Promise<void> {
+  loading ??= Promise.all([import('./wordsRest'), loadFirstPictures()]).then(
+    ([m]) => arrived(m, 'all'),
     (e) => {
       loading = undefined;
       throw e;
@@ -44,9 +61,9 @@ export function loadPictures(): Promise<void> {
   return loading;
 }
 
-/** The pictures' file, when loaded on this visit (saved with the app for offline use). */
-export function loadedPicturesUrl(): string | undefined {
-  return picturesUrl && /^https?:/.test(picturesUrl) ? picturesUrl : undefined;
+/** The pictures' files loaded on this visit (saved with the app for offline use). */
+export function loadedPictureUrls(): string[] {
+  return [...urls].filter((u) => /^https?:/.test(u));
 }
 
 const subscribe = (fn: () => void) => {
@@ -54,9 +71,9 @@ const subscribe = (fn: () => void) => {
   return () => { waiting.delete(fn); };
 };
 
-/** Re-renders when the pictures arrive. */
-export function usePicturesLoaded(): boolean {
-  return useSyncExternalStore(subscribe, picturesLoaded, picturesLoaded);
+/** Re-renders when pictures arrive. */
+export function usePicturesHere(): PicturesHere {
+  return useSyncExternalStore(subscribe, picturesHere, picturesHere);
 }
 
 /** Own unit icons for abstract topics (i.*), next to the word pictures in WordPicture. */
@@ -78,7 +95,7 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   size?: number;
   className?: string;
 }): JSX.Element {
-  const ready = usePicturesLoaded();
+  const ready = usePicturesHere() === 'all';
   const art = emoji ? emojiIconId(emoji) : '';
   const key = id && pictures[pictureIdOf(id)] ? pictureIdOf(id) : id && iconPictures[id] ? id : art;
   // "Inkt en kleur" (src/lib/inkStyle.ts): warmer colours at once, the ink line as soon as it is here.

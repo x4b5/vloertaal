@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Kop } from './leven/kop';
-import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 
@@ -231,6 +231,23 @@ export default {
         <Kop who="amina" expr="pleased" />
       </g>
       <path d="M66 66H92M66 78H86M66 88H90" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
+    </g>
+  ),
+  'w.nieuw': () => (
+    <g>
+      <Ground cy={104} rx={36} />
+      <HardHat x={56} y={83.2} s={0.8} />
+      {/* Tag on a string */}
+      <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <g transform="rotate(18 100 66)">
+        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.okShade} transform="translate(0 3)" />
+        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.ok} />
+        <circle cx={100} cy={59} r="2.4" fill={PAL.white} />
+        <path d="M96 68H104M96 74H102" stroke={PAL.lime} strokeWidth="2.2" strokeLinecap="round" />
+      </g>
+      <Sparkle x={20} y={34} r={12} />
+      <Sparkle x={58} y={18} r={8} />
+      <Sparkle x={86} y={28} r={6} color={PAL.yellowShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

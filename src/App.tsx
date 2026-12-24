@@ -4,7 +4,8 @@ import { ensureLanguage, ensureStoryTexts, ensureWorkSectors, getHelpLanguage, i
 import { setRulesCountry } from './content/rulesCourse';
 import { Splash } from './components/Splash';
 import { welcomeOnFirstTap } from './lib/welcome';
-import { loadPictures, usePicturesLoaded } from './pictures';
+import { loadPictures, usePicturesHere } from './pictures';
+import { firstPicturesEnough } from './pictures/firstTopics';
 import { loadTips, useTipsLoaded } from './lib/tips';
 import { loadLessonTexts, useLessonTextsLoaded } from './content/lessonTexts';
 import { beTaalLoaded, beTaalWanted, loadBeTaal, onBeTaal } from './content/taalBe';
@@ -47,7 +48,7 @@ import type { SettingsPage } from './lib/settingsMenu';
 import { AllTopics, Route, TopicPage } from './components/Route';
 import { useAutoOffline } from './components/Offline';
 // Screens in files of their own (loaded when needed, and in the background after the start).
-import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
+import { Admin, CertEarned, CertificateScreen, CoachCardScreen, Coaches, KeepScreen, Milestone, MyWords, PocketCardScreen, Samen, SceneScreen, Settings, StoryList, StoryScreen, StreakStopped, ToetsOfferPage, ToetsPage, ToetsPlayer, ToetsResult, needAtStart, warmScreensLater, whenIdle } from './lazyScreens';
 import { keepDueNow } from './lib/keepOffered';
 import { Gate } from './components/Gate';
 import { SectorScreen } from './components/Sector';
@@ -83,7 +84,6 @@ import { applyTextSize } from './lib/textSize';
 import { applyCalm, calmOn } from './lib/calm';
 import { applyPlay, finishPlayLesson, playOn, withSfeer, type PlayOutcome } from './lib/play';
 import { PlayStrip } from './components/PlayStrip';
-import { MyWords } from './components/MyWords';
 import { applyEnglish, englishLangFor } from './lib/english';
 import { SocialMap, SocialMapLink } from './components/SocialMap';
 import { MoreDutch, MoreDutchLink } from './components/MoreDutch';
@@ -604,8 +604,10 @@ export default function App() {
     );
     return () => { live = false; window.removeEventListener('online', again); };
   }, [progress.region, progress.helpLang, regionHere, regionRetry]);
-  // The word pictures (their own file, loading since the start): every screen after the language page has them.
-  const picsReady = usePicturesLoaded();
+  // The word pictures (their own files, loading since the start): every screen after the language page
+  // has them. A new learner only waits for the small file of the first topics (src/pictures/firstTopics.ts).
+  const picsHere = usePicturesHere();
+  const picsReady = picsHere === 'all' || (picsHere === 'first' && firstPicturesEnough(progress.completed, view.name === 'lesson' ? view.lessonId : undefined));
   useEffect(() => {
     if (picsReady || !progress.onboarded) return;
     setLangFailed(false);
@@ -1704,6 +1706,7 @@ export default function App() {
             lines={lines}
             unlocked={unlockedShown}
             offer={card ? <HomeOfferLine card={card} lang={lang} onOpen={() => go({ name: 'offer', card })} /> : undefined}
+            offerWaits={card === 'reason' || card === 'bridge'}
           />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>

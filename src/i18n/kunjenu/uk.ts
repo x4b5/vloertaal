@@ -190,7 +190,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Я можу сказати, що тиск занадто високий.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Я можу розповісти на передачі зміни, що сталося.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Я можу попросити когось показати ще раз.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Я можу сказати, що до мене ставляться інакше.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Я можу попросити про розстрочку.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Я можу сказати, що без навчання не керую річтраком.", // nieuw, nalezen // nagelezen AI 28 nov

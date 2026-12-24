@@ -125,7 +125,7 @@ export const uiNl: Record<UiKey, UiText> = {
   switchGo: 'Ja, naar Werkregels', // nieuw, nalezen
   byTheme: 'Op thema',
   inOrder: 'Op volgorde',
-  searchTopics: 'Zoek een onderwerp',
+  searchTopics: 'Zoek een woord of onderwerp',
   searchNone: 'Geen onderwerp met dit woord.',
   tagSaying: 'Gezegde',
   literally: 'Letterlijk:',

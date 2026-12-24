@@ -63,8 +63,6 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.firstday', 'Eerste werkdag', [
     ['Ik kan mezelf voorstellen aan een collega.', 'A1', 'gesprekken', 'I can introduce myself to a colleague.'],
     ['Ik kan vragen bij wie ik me moet melden.', 'A1', 'spreken', 'I can ask who I need to report to.'],
-    // l.firstweeks "Inwerken" (26 November 2026).
-    ['Ik kan vragen of iemand het opnieuw laat zien.', 'A1', 'spreken', 'I can ask someone to show it again.'],
   ]),
   onderwerp('u.help', 'Hulp vragen', [
     ['Ik kan zeggen dat ik het niet begrijp.', 'A1', 'gesprekken', 'I can say that I do not understand.'],

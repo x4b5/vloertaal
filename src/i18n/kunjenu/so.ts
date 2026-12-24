@@ -188,7 +188,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Waan ka codsan karaa qof inuu mar kale i tuso.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Waan sheegi karaa in si ka duwan la iila dhaqmo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Waan weydiisan karaa qorshe lacag-bixineed.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Waan sheegi karaa inaanan reachtruck kaxayn tababar la'aan.", // nieuw, nalezen // nagelezen AI 28 nov

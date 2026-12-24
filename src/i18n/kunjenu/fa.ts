@@ -190,7 +190,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "می‌توانم بگویم که فشار خیلی بالاست.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "می‌توانم موقع تحویل شیفت تعریف کنم که چه اتفاقی افتاده.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "می‌توانم از کسی بخواهم دوباره نشانم بدهد.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "می‌توانم بگویم که با من رفتار متفاوتی می‌شود.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "می‌توانم قسط‌بندی بخواهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "می‌توانم بگویم که بدون آموزش با ریچ‌تراک کار نمی‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov

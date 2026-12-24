@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Basıncın çok yüksek olduğunu söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Devir teslimde ne olduğunu anlatabilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Birinden bunu tekrar göstermesini isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Bana farklı davranıldığını söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Bir ödeme planı isteyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Eğitim almadan reach truck kullanmadığımı söyleyebilirim.", // nieuw, nalezen // nagelezen AI 28 nov

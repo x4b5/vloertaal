@@ -258,7 +258,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'እወ፡ ናብ Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'ብክፍልታት',
     inOrder: 'ብቕደም ሰዓብ',
-    searchTopics: 'ምድላይ ኣርእስቲ', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'ቃል ወይ ኣርእስቲ ምድላይ', // nieuw, nalezen
     searchNone: 'በዚ ቃል ዝኾነ ኣርእስቲ የለን።', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ትምህርትታት',
     lessonsUnitOne: 'ትምህርቲ',

@@ -74,6 +74,32 @@ export const units: Unit[] = [
           },
         ],
       },
+      // "Ik, jij, wij, zij" and "ik ben, ik heb" (5 December 2026, first in "Basis"): here since 24
+      // December 2026, the owner's choice after a fresh walk through the app. The small words every
+      // sentence uses came only in lesson 11, after hard words such as "het notitieboekje" and
+      // "zelfstandig" ("Inwerken", l.firstweeks, now in "Samenwerken", src/content/cultureUnits.ts).
+      {
+        id: 'l.pronouns',
+        title: 'I, you, we, they',
+        words: [
+          { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: 'hook' },
+          { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: 'hook' },
+          { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: 'hook' },
+          // "zij" as the form to learn, "ze" as the short one (the owner, 12 December 2026), as jij/je and wij/we.
+          { id: 'w.ze', nl: 'zij', en: 'they (also: ze)', emoji: '👫', picture: 'hook' },
+        ],
+        sentences: [
+          { id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?', en: 'I am Jada. Who are you?' },
+          { id: 's.pronouns.2', nl: 'Wij zijn collega’s.', en: 'We are colleagues.' },
+          { id: 's.pronouns.3', nl: 'Zij helpen mij.', en: 'They help me.' },
+        ],
+        dialogues: [
+          {
+            prompt: { id: 'c.pronouns.q', nl: 'Zijn zij nieuw?', en: 'Are they new?' },
+            reply: { id: 'c.pronouns.a', nl: 'Ja. Wij helpen ze.', en: 'Yes. We are helping them.' },
+          },
+        ],
+      },
       {
         // "melden" (w.melden, l.gethelp: "to report") and "nieuw" (w.nieuw, l.people) are already
         // words of other lessons: here they come in the sentences and the chat ("me melden" is
@@ -101,33 +127,26 @@ export const units: Unit[] = [
           },
         ],
       },
-      // "Inwerken" (l.firstweeks, 26 November 2026, the owner's choice: eight new lessons in existing
-      // units). The first weeks: the tour, the colleague who guides you, asking to be shown again, and
-      // the trial period in plain words (the tip: "some contracts", which holds in Belgium too). Already
-      // words of other lessons, used here in a sentence, the chat or the tip only: "laten zien" and
-      // "opschrijven" (l.understood), "nog een keer" (l.understand), "de kantine" and "de buddy"
-      // (l.arrive), "voordoen" (l.notyet), "inwerken" and "nadoen" (l.newcolleague) and "de proeftijd"
-      // (l.contract). The tip is in cultureTipsBase.ts (c.firstweeks).
       {
-        id: 'l.firstweeks',
-        title: 'Your first weeks',
+        id: 'l.haveandbe',
+        title: 'I am, I have',
         words: [
-          { id: 'w.rondleiding', nl: 'de rondleiding', en: 'the tour (someone shows you around the building)', emoji: '🚶' },
-          { id: 'w.begeleider', nl: 'de begeleider', en: 'the guide (the colleague who helps you in your first weeks)', emoji: '🧑‍🏫' },
-          { id: 'w.notitieboekje', nl: 'het notitieboekje', en: 'the notebook', emoji: '📒' },
-          { id: 'w.meelopen', nl: 'meelopen', en: 'to go along with a colleague (and watch how they work)', emoji: '👣' },
-          { id: 'w.onthouden', nl: 'onthouden', en: 'to remember', emoji: '🧠', picture: 'hook' },
-          { id: 'w.zelfstandig', nl: 'zelfstandig', en: 'on your own (without help)', emoji: '🧍', picture: 'hook' },
+          { id: 'w.ikben', nl: 'ik ben', en: 'I am (from zijn: to be)', emoji: '🧍', picture: false },
+          { id: 'w.ikheb', nl: 'ik heb', en: 'I have (from hebben: to have)', emoji: '🤲', picture: false },
+          { id: 'w.niet', nl: 'niet', en: 'not', emoji: '🚫', picture: false },
+          { id: 'w.geen', nl: 'geen', en: 'no, not a (before a thing: geen tijd = no time)', emoji: '0️⃣', picture: false },
         ],
         sentences: [
-          { id: 's.firstweeks.1', nl: 'Wil je het nog een keer laten zien?', en: 'Will you show it once more?' },
-          { id: 's.firstweeks.2', nl: 'Vandaag loop ik mee met Sara.', en: 'Today I am going along with Sara.', alt: ['Ik loop vandaag mee met Sara.'] },
-          { id: 's.firstweeks.3', nl: 'Ik schrijf het op in mijn notitieboekje.', en: 'I write it down in my notebook.' },
+          { id: 's.haveandbe.1', nl: 'Ik heb geen tijd.', en: 'I have no time.' },
+          { id: 's.haveandbe.2', nl: 'Ik ben niet de baas.', en: 'I am not the boss.' },
+          { id: 's.haveandbe.3', nl: 'Ik ben nieuw. Ik heb nog geen buddy.', en: 'I am new. I do not have a buddy yet.' },
         ],
         dialogues: [
           {
-            prompt: { id: 'c.firstweeks.q', nl: 'Weet je alles nog van de rondleiding?', en: 'Do you remember everything from the tour?' },
-            reply: { id: 'c.firstweeks.a', nl: 'Bijna alles. Waar was de kantine ook alweer?', en: 'Almost everything. Where was the canteen again?' },
+            prompt: { id: 'c.haveandbe.q', nl: 'Heb je even tijd?', en: 'Do you have a moment?' },
+            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, sorry. Nu niet."
+            // Translated 12 December 2026 (marked "nieuw, nalezen"); still to be recorded.
+            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Ik heb nu geen tijd.', en: 'No, sorry. I have no time now.' },
           },
         ],
       },
@@ -239,8 +258,8 @@ export const units: Unit[] = [
     ],
   },
   // "Basis" (u.basis, 5 December 2026, the owner's choice after the didactics review): the small
-  // words that every sentence of the course uses (ik, jij, wij, ze; ik ben, ik heb, ik moet, ik kan,
-  // ik wil, ik mag; niet, geen, veel, meer dan) and the numbers 1 to 20 as words, in lessons of four
+  // words that every sentence of the course uses (ik moet, ik kan, ik wil, ik mag; veel, meer dan; "ik,
+  // jij, wij, zij" and "ik ben, ik heb, niet, geen" are in "Eerste werkdag" since 24 December 2026) and the numbers 1 to 20 as words, in lessons of four
   // new words (not six: the start of the route was too full). Right after "Hulp vragen": the first
   // day and asking for help come first, then the building blocks, before the instructions, Safety,
   // the sector's own unit and "om zeven uur" in "Tijd en rooster". The verbs are taught as "ik"
@@ -259,51 +278,6 @@ export const units: Unit[] = [
     emoji: '🧱',
     color: '#5b6abf',
     lessons: [
-      {
-        id: 'l.pronouns',
-        title: 'I, you, we, they',
-        words: [
-          { id: 'w.ik', nl: 'ik', en: 'I', emoji: '🙋', picture: 'hook' },
-          { id: 'w.jij', nl: 'jij', en: 'you (also: je)', emoji: '👉', picture: 'hook' },
-          { id: 'w.wij', nl: 'wij', en: 'we (also: we)', emoji: '👥', picture: 'hook' },
-          // "zij" as the form to learn, "ze" as the short one (the owner, 12 December 2026), as jij/je and wij/we.
-          { id: 'w.ze', nl: 'zij', en: 'they (also: ze)', emoji: '👫', picture: 'hook' },
-        ],
-        sentences: [
-          { id: 's.pronouns.1', nl: 'Ik ben Jada. Wie ben jij?', en: 'I am Jada. Who are you?' },
-          { id: 's.pronouns.2', nl: 'Wij zijn collega’s.', en: 'We are colleagues.' },
-          { id: 's.pronouns.3', nl: 'Zij helpen mij.', en: 'They help me.' },
-        ],
-        dialogues: [
-          {
-            prompt: { id: 'c.pronouns.q', nl: 'Zijn zij nieuw?', en: 'Are they new?' },
-            reply: { id: 'c.pronouns.a', nl: 'Ja. Wij helpen ze.', en: 'Yes. We are helping them.' },
-          },
-        ],
-      },
-      {
-        id: 'l.haveandbe',
-        title: 'I am, I have',
-        words: [
-          { id: 'w.ikben', nl: 'ik ben', en: 'I am (from zijn: to be)', emoji: '🧍', picture: false },
-          { id: 'w.ikheb', nl: 'ik heb', en: 'I have (from hebben: to have)', emoji: '🤲', picture: false },
-          { id: 'w.niet', nl: 'niet', en: 'not', emoji: '🚫', picture: false },
-          { id: 'w.geen', nl: 'geen', en: 'no, not a (before a thing: geen tijd = no time)', emoji: '0️⃣', picture: false },
-        ],
-        sentences: [
-          { id: 's.haveandbe.1', nl: 'Ik heb geen tijd.', en: 'I have no time.' },
-          { id: 's.haveandbe.2', nl: 'Ik ben niet de baas.', en: 'I am not the boss.' },
-          { id: 's.haveandbe.3', nl: 'Ik ben nieuw. Ik heb nog geen buddy.', en: 'I am new. I do not have a buddy yet.' },
-        ],
-        dialogues: [
-          {
-            prompt: { id: 'c.haveandbe.q', nl: 'Heb je even tijd?', en: 'Do you have a moment?' },
-            // A whole sentence (docs/taal-drie-regels-niveau1.md, rule A): was "Nee, sorry. Nu niet."
-            // Translated 12 December 2026 (marked "nieuw, nalezen"); still to be recorded.
-            reply: { id: 'c.haveandbe.a', nl: 'Nee, sorry. Ik heb nu geen tijd.', en: 'No, sorry. I have no time now.' },
-          },
-        ],
-      },
       {
         id: 'l.onetofour',
         title: 'One to four',

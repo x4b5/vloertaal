@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Evet, Werkregels’e geç', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Temaya göre',
     inOrder: 'Sırayla',
-    searchTopics: 'Konu ara', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Kelime veya konu ara', // nieuw, nalezen
     searchNone: 'Bu kelimeyle konu yok.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ders',
     lessonsUnitOne: 'ders',

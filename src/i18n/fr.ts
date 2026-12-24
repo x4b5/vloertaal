@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Oui, aller à Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Par thème',
     inOrder: 'Dans l’ordre',
-    searchTopics: 'Chercher un sujet', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Chercher un mot ou un sujet', // nieuw, nalezen
     searchNone: 'Aucun sujet avec ce mot.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'leçon', many: 'leçons', other: 'leçons' },
     lessonsUnitOne: 'leçon',

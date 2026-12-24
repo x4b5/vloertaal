@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Haa, u gudub Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: "Qaybo ahaan", // nieuw, nalezen // nagelezen AI 28 nov
     inOrder: "Siday isugu xigaan", // nieuw, nalezen // nagelezen AI 28 nov
-    searchTopics: "Raadi mawduuc", // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Raadi eray ama mawduuc', // nieuw, nalezen
     searchNone: "Mawduuc leh eraygan ma jiro.", // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: "cashar", other: "casharro" }, // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnitOne: "cashar", // nieuw, nalezen // nagelezen AI 28 nov

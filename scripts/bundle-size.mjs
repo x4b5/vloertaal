@@ -8,7 +8,7 @@
 //  - start: everything the first screen downloads before it can draw (the start file, the files it
 //    imports, the stylesheet);
 //  - first home: the start plus the files the home waits for after the language is picked, or that
-//    come right behind it: the word pictures, the lesson texts, the tips, and the biggest help
+//    come right behind it: the word pictures of the first topics (the other pictures come after it), the lesson texts, the tips, and the biggest help
 //    language (without its sector files). Counted since 22 December 2026: 'start' alone hid that a
 //    first visit is about three times as much. The recorded sound comes on top (the current topic
 //    is saved on the phone, src/lib/offline.ts: about 4 MB for the first one);
@@ -151,12 +151,15 @@ import { gzipSync } from 'node:zlib';
  * start 400 -> 402 and first home 1450 -> 1455 (23 December 2026): the one-line tip about a hard sound
  * on the word card (src/lib/wordKlank.ts) put them at 400.5 and 1450.4 kB; the start was 399.7 before.
  * The next step is to move something out of the start again, not to raise these once more.
+ * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
+ * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
+ * behind them. Lowered to about 5% above what it is now, so it stays that way.
  */
 export const LIMITS = {
   'start file': 280,
   start: 402,
-  // 22 December 2026: measured for the first time, about 5% above what it was.
-  'first home': 1455,
+  // 24 December 2026: only the pictures of the first topics (see above).
+  'first home': 975,
   dist: 7900,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
@@ -168,7 +171,7 @@ export const LIMITS = {
 };
 
 /** The files behind 'first home' (assets/<name>-*.js): the word pictures, the lesson texts, the tips. */
-export const FIRST_HOME = ['words', 'work', 'culture'];
+export const FIRST_HOME = ['wordsFirst', 'work', 'culture'];
 
 /**
  * A page of the workplace tips (/pl/tip/, /pl/tip/<tip>/): counted on its own, see above. Also the word
@@ -202,7 +205,17 @@ export function measure(dist) {
   for (const m of html.matchAll(/<link rel="(?:stylesheet|modulepreload)"[^>]*href="\.\/(assets\/[^"]+)"/g)) start.add(m[1]);
   const size = (file) => gz(readFileSync(join(dist, file)));
   const chunks = readdirSync(join(dist, 'assets')).filter((f) => f.endsWith('.js'));
-  const biggest = (re) => Math.max(0, ...chunks.filter((f) => re.test(f)).map((f) => size(`assets/${f}`)));
+  /** A file with the files it imports, each file once (and none of the start). */
+  const seen = new Set();
+  const withImports = (file) => {
+    if (seen.has(file) || start.has(file)) return 0;
+    seen.add(file);
+    return staticImports(readFileSync(join(dist, file), 'utf8')).reduce((n, dep) => n + withImports(join(file, '..', dep).replace(/\\/g, '/')), size(file));
+  };
+  const biggest = (re) => {
+    const [top] = chunks.filter((f) => re.test(f)).map((f) => `assets/${f}`).sort((a, b) => size(b) - size(a));
+    return top ? withImports(top) : 0;
+  };
   const startSize = [...start].reduce((a, f) => a + size(f), 0);
   // One file each, and one help language ("ar-HmQBE_fM.js"; its sector files are "ar-care-….js").
   const home = FIRST_HOME.map((name) => [name, [...start].some((f) => f.startsWith(`assets/${name}-`)) ? 0 : biggest(new RegExp(`^${name}-[\\w-]{8}\\.js$`))]);

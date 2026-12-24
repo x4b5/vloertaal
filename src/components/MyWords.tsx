@@ -1,8 +1,11 @@
+import type { ReactNode } from 'react';
+import type { Unit, Word } from '../content/types';
 import { gloss, ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { myWords, strengthCounts, type MyWordsTopic, type Strength } from '../lib/myWords';
 import type { Cards } from '../lib/spaced';
 import { introPicture } from '../lib/wordPicture';
+import { searchWords } from '../lib/wordSearch';
 import { WordPicture } from '../pictures';
 import { Bi } from './Bi';
 import { ChromeBack } from './ChromeBack';
@@ -79,17 +82,38 @@ function Topic({ topic, lang }: { topic: MyWordsTopic; lang?: HelpLanguage }) {
       </h2>
       <ul className="mw-list">
         {topic.words.map(({ word, strength }) => (
-          <li key={word.id} className="mw-row">
-            <span className="mw-pic" aria-hidden>{introPicture(word) && <WordPicture id={word.id} emoji={word.emoji} size={44} />}</span>
-            <span className="mw-text">
-              <span className="mw-nl" lang="nl" dir="ltr">{word.nl}</span>
-              <Bi className="mw-help" text={gloss(word.id, word.en, lang)} />
-            </span>
-            <StrengthDot strength={strength} lang={lang} />
-            <SpeakButton text={word.nl} glyph help={lang} />
-          </li>
+          <WordRow key={word.id} word={word} lang={lang}><StrengthDot strength={strength} lang={lang} /></WordRow>
         ))}
       </ul>
     </section>
+  );
+}
+
+/** One word to look at and hear ("Mijn woorden" and the search): picture, Dutch, meaning, speaker. */
+function WordRow({ word, lang, children }: { word: Word; lang?: HelpLanguage; children?: ReactNode }) {
+  return (
+    <li className={children ? 'mw-row' : 'mw-row mw-row-3'}>
+      <span className="mw-pic" aria-hidden>{introPicture(word) && <WordPicture id={word.id} emoji={word.emoji} size={44} />}</span>
+      <span className="mw-text">
+        <span className="mw-nl" lang="nl" dir="ltr">{word.nl}</span>
+        <Bi className="mw-help" text={gloss(word.id, word.en, lang)} />
+      </span>
+      {children}
+      <SpeakButton text={word.nl} glyph help={lang} />
+    </li>
+  );
+}
+
+/**
+ * Looking a word up (24 December 2026, the owner's choice): the search on "Alle onderwerpen" shows
+ * the words themselves above the topics that have them, each with its picture, meaning and speaker.
+ */
+export function FoundWords({ units, query, lang }: { units: readonly Unit[]; query: string; lang?: HelpLanguage }) {
+  const words = searchWords(units, query, lang);
+  if (!words.length) return null;
+  return (
+    <ul className="mw-list topics-words" data-list="words" aria-live="polite">
+      {words.map((word) => <WordRow key={word.id} word={word} lang={lang} />)}
+    </ul>
   );
 }

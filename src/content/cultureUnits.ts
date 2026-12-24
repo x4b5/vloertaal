@@ -115,6 +115,37 @@ export const teamworkUnit: Unit = {
         chat(line('d.clear.q', 'Is het duidelijk?', 'Is it clear?'), line('d.clear.a', 'Ja. Ik heb nog één vraag.', 'Yes. I have one more question.')),
       ],
     },
+    // "Inwerken" (l.firstweeks, 26 November 2026, the owner's choice: eight new lessons in existing
+    // units). The first weeks: the tour, the colleague who guides you, asking to be shown again, and
+    // the trial period in plain words (the tip: "some contracts", which holds in Belgium too). Already
+    // words of other lessons, used here in a sentence, the chat or the tip only: "laten zien" and
+    // "opschrijven" (l.understood), "nog een keer" (l.understand), "de kantine" and "de buddy"
+    // (l.arrive), "voordoen" (l.notyet), "inwerken" and "nadoen" (l.newcolleague) and "de proeftijd"
+    // (l.contract). The tip is in cultureTipsBase.ts (c.firstweeks).
+    // In "Eerste werkdag" until 24 December 2026: its words were too hard for a fourth lesson.
+    {
+      id: 'l.firstweeks',
+      title: 'Your first weeks',
+      words: [
+        { id: 'w.rondleiding', nl: 'de rondleiding', en: 'the tour (someone shows you around the building)', emoji: '🚶' },
+        { id: 'w.begeleider', nl: 'de begeleider', en: 'the guide (the colleague who helps you in your first weeks)', emoji: '🧑‍🏫' },
+        { id: 'w.notitieboekje', nl: 'het notitieboekje', en: 'the notebook', emoji: '📒' },
+        { id: 'w.meelopen', nl: 'meelopen', en: 'to go along with a colleague (and watch how they work)', emoji: '👣' },
+        { id: 'w.onthouden', nl: 'onthouden', en: 'to remember', emoji: '🧠', picture: 'hook' },
+        { id: 'w.zelfstandig', nl: 'zelfstandig', en: 'on your own (without help)', emoji: '🧍', picture: 'hook' },
+      ],
+      sentences: [
+        { id: 's.firstweeks.1', nl: 'Wil je het nog een keer laten zien?', en: 'Will you show it once more?' },
+        { id: 's.firstweeks.2', nl: 'Vandaag loop ik mee met Sara.', en: 'Today I am going along with Sara.', alt: ['Ik loop vandaag mee met Sara.'] },
+        { id: 's.firstweeks.3', nl: 'Ik schrijf het op in mijn notitieboekje.', en: 'I write it down in my notebook.' },
+      ],
+      dialogues: [
+        {
+          prompt: { id: 'c.firstweeks.q', nl: 'Weet je alles nog van de rondleiding?', en: 'Do you remember everything from the tour?' },
+          reply: { id: 'c.firstweeks.a', nl: 'Bijna alles. Waar was de kantine ook alweer?', en: 'Almost everything. Where was the canteen again?' },
+        },
+      ],
+    },
     {
       // "Een nieuwe collega helpen" (the owner's request, 5 November 2026): welcome a new colleague,
       // show a task in steps ("eerst … dan …"), let them copy it, check that it works ("Laat eens

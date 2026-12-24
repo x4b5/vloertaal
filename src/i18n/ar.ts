@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'نعم، إلى Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'حسب الأقسام',
     inOrder: 'بالترتيب',
-    searchTopics: 'البحث عن موضوع', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'البحث عن كلمة أو موضوع', // nieuw, nalezen
     searchNone: 'لا يوجد موضوع بهذه الكلمة.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { zero: 'درس', one: 'درس', two: 'درسان', few: 'دروس', many: 'درساً', other: 'درس' },
     lessonsUnitOne: 'درس',

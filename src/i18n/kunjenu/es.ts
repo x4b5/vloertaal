@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Puedo decir que la presión está demasiado alta.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Puedo contar en el relevo lo que ha pasado.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Puedo pedir que alguien me lo enseñe otra vez.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Puedo decir que me tratan de forma diferente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Puedo pedir un plan de pagos.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Puedo decir que no conduzco una carretilla retráctil sin formación.", // nieuw, nalezen // nagelezen AI 28 nov

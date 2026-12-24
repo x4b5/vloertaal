@@ -26,7 +26,8 @@ import { ensureRegionFor } from './lib/region';
 import type { UiCode } from './i18n/types';
 import { setRulesTrack } from './lib/track';
 import { setDeviceRate } from './lib/audio';
-import { loadPictures } from './pictures';
+import { loadFirstPictures, loadPictures } from './pictures';
+import { firstPicturesEnough } from './pictures/firstTopics';
 import { loadTips } from './lib/tips';
 import { loadLessonTexts } from './content/lessonTexts';
 import { beTaalWanted, loadBeTaal } from './content/taalBe';
@@ -71,14 +72,20 @@ const workBoot = loadProgress().onboarded ? ensureWorkSectors(loadProgress().hel
 // The learner's region's file and texts (only while the regions are on and a region is chosen:
 // src/lib/region.ts), so a returning learner of a region has its unit and map on the first screen.
 const regionBoot = ensureRegionFor(loadProgress().region, loadProgress().helpLang).catch(() => {});
-// The word pictures load alongside (their own file); a returning learner's first screen has them.
-const picsBoot = loadPictures().catch(() => {});
+// The word pictures of the first topics load alongside (their own small file); a returning learner's
+// first screen has them.
+const picsFirst = loadFirstPictures().catch(() => {});
 // The "Zo werkt het hier" tips load alongside too (their own file, src/lib/tips.ts): no first screen
 // shows one, a returning learner's lessons need them.
-void loadTips().catch(() => {});
+const tipsBoot = loadTips().catch(() => {});
 // The lesson texts of the work and sector units load alongside as well (their own file,
 // src/content/lessonTexts.ts): the app waits for them like for the help language's file.
-void loadLessonTexts().catch(() => {});
+const textsBoot = loadLessonTexts().catch(() => {});
+// All the other word pictures, a much bigger file. A learner past the first topics needs them on the
+// first screen; for a new one they come behind the files that every first screen waits for.
+const newHere = firstPicturesEnough(loadProgress().completed);
+const picsAll = (newHere ? Promise.all([picsFirst, tipsBoot, textsBoot, langBoot]) : Promise.resolve()).then(() => loadPictures()).catch(() => {});
+const picsBoot = newHere ? picsFirst : picsAll;
 // The logbook (src/content/updatesLive.ts, not in the start file): a returning learner's home may
 // show a notice from it ("Er is iets veranderd"), so it loads alongside. A new visitor never sees one.
 const newsBoot = loadProgress().onboarded ? ensureUpdates().catch(() => {}) : null;
@@ -155,9 +162,11 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
     // Units saved for offline use get the app files of this version (src/lib/offline.ts).
     // (After the help language's file is here: it is part of the app saved with them.)
-    void Promise.all([langBoot, workBoot, regionBoot, picsBoot, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
+    void Promise.all([langBoot, workBoot, regionBoot, picsAll, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
     // The help language's file may have loaded before the service worker ran: let it keep a copy.
     navigator.serviceWorker.ready.then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
+    // The big file of word pictures may come after that on a slow line: a copy of it too.
+    void picsAll.then(() => navigator.serviceWorker.ready).then(warmLanguageCache).catch(() => {});
     // The emergency phrases of the language course, for offline (not in the work-rules track).
     const saved = loadProgress();
     if (saved.onboarded && saved.helpLang !== 'nl') navigator.serviceWorker.ready.then(() => window.setTimeout(() => { void warmPhrases(saved.voice ?? null); }, 6000)).catch(() => {});

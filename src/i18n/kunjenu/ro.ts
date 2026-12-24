@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Pot să spun că presiunea e prea mare.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Pot să spun la predarea turei ce s-a întâmplat.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Pot să rog pe cineva să-mi mai arate o dată.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Pot să spun că mă tratează altfel.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Pot să cer un plan de rate.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Pot să spun că nu conduc un stivuitor retractabil fără instruire.", // nieuw, nalezen // nagelezen AI 28 nov

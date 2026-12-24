@@ -189,7 +189,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Consigo dizer que a pressão está alta demais.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Consigo contar na passagem de turno o que aconteceu.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Consigo pedir a alguém para mostrar outra vez.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Consigo dizer que me tratam de forma diferente.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Consigo pedir um plano de pagamentos.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Consigo dizer que não conduzo um empilhador retrátil sem formação.", // nieuw, nalezen // nagelezen AI 28 nov
