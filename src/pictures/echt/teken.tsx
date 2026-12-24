@@ -76,7 +76,45 @@ export const blok = (x: number, y: number, w: number, h: number, r = 0): string 
     ? `M${x + r} ${y}H${x + w - r}Q${x + w} ${y} ${x + w} ${y + r}V${y + h - r}Q${x + w} ${y + h} ${x + w - r} ${y + h}H${x + r}Q${x} ${y + h} ${x} ${y + h - r}V${y + r}Q${x} ${y} ${x + r} ${y}Z`
     : `M${x} ${y}H${x + w}V${y + h}H${x}Z`;
 
+/** Every place in a path through a map: absolute M, L, H, V, C, Q and Z only. */
+export function overVlak(d: string, m: Plane): string {
+  let [x, y] = [0, 0];
+  return d.replace(/([MLHVCQZ])([^MLHVCQZ]*)/g, (_, c: string, rest: string) => {
+    if (c === 'Z') return 'Z';
+    const n = (rest.match(/-?\d*\.?\d+(?:e-?\d+)?/g) ?? []).map(Number);
+    if (c === 'H') return n.map((v) => `L${at(m((x = v), y))}`).join('');
+    if (c === 'V') return n.map((v) => `L${at(m(x, (y = v)))}`).join('');
+    const q: string[] = [];
+    for (let i = 0; i < n.length; i += 2) q.push(at(m((x = n[i]), (y = n[i + 1]))));
+    return c + q.join(' ');
+  });
+}
+/** What the map does around one place, as an SVG matrix: for text and round gradients. */
+export function daar(m: Plane, x: number, y: number, e = 6): string {
+  const [a, b, c] = [m(x, y), m(x + e, y), m(x, y + e)];
+  return `matrix(${[(b[0] - a[0]) / e, (b[1] - a[1]) / e, (c[0] - a[0]) / e, (c[1] - a[1]) / e].map((v) => Math.round(v * 1000) / 1000).join(' ')} ${at(a)})`;
+}
+/** The transforms `translate`, `rotate` and `scale` as a map. */
+function draai(t: string): Plane {
+  const stap = [...t.matchAll(/(\w+)\(([^)]*)\)/g)].map(([, f, a]) => ({ f, n: a.split(/[\s,]+/).map(Number) }));
+  return (x, y) => {
+    let p: Pt = [x, y];
+    for (const { f, n } of [...stap].reverse()) {
+      if (f === 'translate') p = [p[0] + n[0], p[1] + (n[1] ?? 0)];
+      else if (f === 'scale') p = [p[0] * n[0], p[1] * (n[1] ?? n[0])];
+      else {
+        const [a, cx, cy] = [(n[0] * Math.PI) / 180, n[1] ?? 0, n[2] ?? 0];
+        const [dx, dy] = [p[0] - cx, p[1] - cy];
+        p = [cx + dx * Math.cos(a) - dy * Math.sin(a), cy + dx * Math.sin(a) + dy * Math.cos(a)];
+      }
+    }
+    return p;
+  };
+}
+
 export class Teken {
+  /** The face of a solid thing that is being drawn on (`op`). */
+  private vlak?: Plane;
   private defs: ReactNode[] = [];
   private layers: ReactNode[][] = [[]];
   private n = 0;
@@ -92,12 +130,37 @@ export class Teken {
     top.push(cloneElement(el, { key: top.length }));
     return this;
   }
+  /**
+   * Draw a flat drawing on a face of a solid thing: every place goes through the map, so what is
+   * round on the side of a van is an ellipse on the card.
+   */
+  op(m: Plane, draw: () => void): this {
+    const was = this.vlak;
+    this.vlak = was ? (x, y) => was(...m(x, y)) : m;
+    draw();
+    this.vlak = was;
+    return this;
+  }
+  /** The path as it comes on the card. */
+  private d(d: string, t?: string): string {
+    const m = this.vlak;
+    if (!m) return d;
+    const q = t && draai(t);
+    return overVlak(d, q ? (x, y) => m(...q(x, y)) : m);
+  }
+  private t(t?: string): string | undefined {
+    return this.vlak ? undefined : t;
+  }
   private stops(st: Stop[]) {
     return st.map(([o, c, a], i) => <stop key={i} offset={o} stopColor={c} stopOpacity={a} />);
   }
 
   /** A run of colours from one point to another. */
   lin(x1: number, y1: number, x2: number, y2: number, ...st: Stop[]): string {
+    if (this.vlak) {
+      [x1, y1] = this.vlak(x1, y1).map(r1);
+      [x2, y2] = this.vlak(x2, y2).map(r1);
+    }
     return `url(#${this.def((id) => (
       <linearGradient id={id} gradientUnits="userSpaceOnUse" x1={x1} y1={y1} x2={x2} y2={y2}>
         {this.stops(st)}
@@ -106,8 +169,9 @@ export class Teken {
   }
   /** A run of colours out from the middle of an ellipse. */
   rad(cx: number, cy: number, rx: number, ry: number, ...st: Stop[]): string {
+    const plek = this.vlak ? daar(this.vlak, cx, cy) : `translate(${cx} ${cy})`;
     return `url(#${this.def((id) => (
-      <radialGradient id={id} gradientUnits="userSpaceOnUse" cx={0} cy={0} r={1} gradientTransform={`translate(${cx} ${cy}) scale(${rx} ${ry})`}>
+      <radialGradient id={id} gradientUnits="userSpaceOnUse" cx={0} cy={0} r={1} gradientTransform={`${plek} scale(${rx} ${ry})`}>
         {this.stops(st)}
       </radialGradient>
     ))})`;
@@ -123,14 +187,22 @@ export class Teken {
 
   /** A filled shape. */
   p(d: string, fill: string, { o, t, stroke, sw }: Opt = {}): this {
-    return this.add(<path d={d} fill={fill} opacity={o} transform={t} stroke={stroke} strokeWidth={sw} strokeLinejoin={stroke ? 'round' : undefined} />);
+    return this.add(<path d={this.d(d, t)} fill={fill} opacity={o} transform={this.t(t)} stroke={stroke} strokeWidth={sw} strokeLinejoin={stroke ? 'round' : undefined} />);
   }
   /** A line. */
   l(d: string, c: string, w: number, { o, t, dash, cap = 'round' }: Opt = {}): this {
-    return this.add(<path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap={cap} strokeLinejoin="round" opacity={o} transform={t} strokeDasharray={dash} />);
+    return this.add(<path d={this.d(d, t)} fill="none" stroke={c} strokeWidth={w} strokeLinecap={cap} strokeLinejoin="round" opacity={o} transform={this.t(t)} strokeDasharray={dash} />);
   }
   /** An ellipse. */
   e(cx: number, cy: number, rx: number, ry: number, fill: string, { o, t, stroke, sw }: Opt = {}): this {
+    if (this.vlak) {
+      const [a, b] = [rx * 0.5523, ry * 0.5523];
+      return this.p(
+        `M${cx - rx} ${cy}C${cx - rx} ${cy - b} ${cx - a} ${cy - ry} ${cx} ${cy - ry}C${cx + a} ${cy - ry} ${cx + rx} ${cy - b} ${cx + rx} ${cy}C${cx + rx} ${cy + b} ${cx + a} ${cy + ry} ${cx} ${cy + ry}C${cx - a} ${cy + ry} ${cx - rx} ${cy + b} ${cx - rx} ${cy}Z`,
+        fill,
+        { o, t, stroke, sw },
+      );
+    }
     return this.add(<ellipse cx={r1(cx)} cy={r1(cy)} rx={rx} ry={ry} fill={fill} opacity={o} transform={t} stroke={stroke} strokeWidth={sw} />);
   }
   /** A soft spot of light or shade. */
@@ -144,16 +216,17 @@ export class Teken {
   }
   /** Text that is on the real thing (a display, a label). */
   text(x: number, y: number, size: number, s: string, fill: string, { t, o }: Opt = {}, anchor: 'start' | 'middle' | 'end' = 'middle', width?: number): this {
+    const vlak = this.vlak;
     return this.add(
       <text
-        x={x}
-        y={y}
+        x={vlak ? 0 : x}
+        y={vlak ? 0 : y}
         fontSize={size}
         textAnchor={anchor}
         fontFamily="Arial, Helvetica, sans-serif"
         fontWeight={700}
         fill={fill}
-        transform={t}
+        transform={vlak ? daar(vlak, x, y, 30) : t}
         opacity={o}
         textLength={width}
         lengthAdjust={width ? 'spacingAndGlyphs' : undefined}
@@ -164,6 +237,7 @@ export class Teken {
   }
   /** Shapes together, turned or moved. */
   g(t: string | undefined, draw: () => void, o?: number): this {
+    if (this.vlak && t) return this.op(draai(t), draw);
     this.layers.push([]);
     draw();
     const inner = this.layers.pop();
@@ -177,7 +251,7 @@ export class Teken {
   in(d: string, draw: () => void): this {
     const clip = this.def((id) => (
       <clipPath id={id}>
-        <path d={d} />
+        <path d={this.d(d)} />
       </clipPath>
     ));
     this.layers.push([]);
