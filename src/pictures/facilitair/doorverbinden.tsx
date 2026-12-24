@@ -10,10 +10,13 @@ export default {
   'w.doorverbinden': () => (
     <g strokeLinejoin="round">
       {/* Henk with the handset at his ear */}
-      <Bust who="henk" look="l" x={82} y={124} scale={0.62} expr="pleased" bold />
-      <path d="M100 58Q108 58 108 66V82Q108 90 100 90" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
-      <rect x="96" y="52" width="10" height="12" rx="4" fill={PAL.slate} />
-      <rect x="96" y="84" width="10" height="12" rx="4" fill={PAL.slate} />
+      <Bust who="henk" look="l" x={83} y={124} scale={0.62} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 101, y: 91, rotate: -4, scale: 0.5, elbow: [109, 116], keep: true, hold: (
+        <g>
+          <path d="M100 58Q105 58 105 66V82Q105 90 100 90" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
+          <rect x="93" y="52" width="10" height="11" rx="4" fill={PAL.slate} />
+          <rect x="93" y="85" width="10" height="11" rx="4" fill={PAL.slate} />
+        </g>
+      ) }]} />
       <Move kind="show">
         <Motion x={104} y={50} dir={-60} spread={50} n={3} len={8} gap={5} color={PAL.sky} width={3.4} />
       </Move>

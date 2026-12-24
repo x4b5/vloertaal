@@ -763,20 +763,17 @@ export default {
     </g>
   ),
 
-  // "aankleden": helping someone get dressed — Amina (on the left) pulls Henk's jumper down by its hem:
-  // his arms are in the sleeves, his white vest still shows under it; an arrow beside him points down.
-  // On the intro card: her hand pulls the hem down, once and slowly (it is put on: it happens once).
+  // "aankleden": helping someone get dressed — Henk has his arms in a cardigan, still open over his white
+  // vest; Amina does up the buttons. On the intro card her hand comes to the button, once.
   'w.aankleden': () => (
     <g>
-      {/* The jumper is on, his arms in the sleeves; under it his white vest still shows */}
-      <Bust who="henk" x={74} y={122} scale={0.7} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
-        <path d="M20 122Q60 114 100 122V136H20Z" fill={PAL.white} />
-        <path d="M84 118.6Q92 119.6 100 122V136H86Z" fill={PAL.paperShade} />
-        <path d="M22 121Q60 113 98 121" fill="none" stroke={PAL.clayShade} strokeWidth="4.6" />
+      <Bust who="henk" x={78} y={122} scale={0.8} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
+        <path d="M46 88H74L70 136H50Z" fill={SKIN.henk[0]} />
+        <path d="M49 88L50 100Q60 112 70 100L71 88L76 90L71 136H49L44 90Z" fill={PAL.white} />
+        <path d="M44 90L49 136M76 90L71 136" stroke={PAL.clayShade} strokeWidth="4" fill="none" />
+        {[108, 119, 130].map((y) => <circle key={y} cx={73.4} cy={y} r="2" fill={PAL.paper} />)}
       </>} />
-      {/* Her hand pulls its hem down */}
-      <Bust who="amina" x={26} y={126} scale={0.5} expr="pleased" flip reach={[{ side: 'r', pose: 'pinch', x: 50, y: 120, rotate: 30, scale: 0.44, elbow: [42, 128], move: { kind: 'from', dy: -10, once: true } }]} />
-      <Arrow from={[109, 48]} to={[109, 78]} color={PAL.sky} width={5} head={8} />
+      <Bust who="amina" x={26} y={126} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 56, y: 117, rotate: 62, scale: 0.46, elbow: [44, 126], move: { kind: 'from', dx: -8, once: true } }]} />
     </g>
   ),
 

@@ -410,15 +410,15 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" look="l" x={39.6} y={122} scale={0.64} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 63, y: 95, rotate: 14, scale: 0.5, elbow: [62, 121], hold: (
-        <Move kind="turn" turn={-25} at={[59, 84]}>
-          <g transform="rotate(14 62 72)">
-            <Phone x={54} y={54} w={16} h={30} />
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 74, y: 105, rotate: 6, scale: 0.54, elbow: [68, 124], keep: true, hold: (
+        <Move kind="turn" turn={-25} at={[75, 96]}>
+          <g transform="rotate(6 75 80)">
+            <Phone x={65} y={60} w={20} h={37} />
           </g>
         </Move>
       ) }]} />
-      <Bubble x={60} y={6} w={52} h={54} tail="left">
-        <Calendar x={70} y={17} w={32} h={38} mark={6} />
+      <Bubble x={64} y={4} w={48} h={42} tail="left">
+        <Calendar x={74} y={15} w={28} h={26} mark={6} />
       </Bubble>
     </g>
   ),
@@ -543,11 +543,11 @@ export default {
   // "de huisbaas": the landlord — Henk holds up the house keys, in front of the house.
   'w.huisbaas': () => (
     <g>
-      <Ground cx={78} cy={106} rx={30} ry={4} />
-      <House x={82} y={106} s={1.02} />
+      <Ground cx={90} cy={106} rx={26} ry={4} />
+      <House x={92} y={106} s={0.78} />
       {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
           the shoulder (6 December 2026) */}
-      <Bust who="henk" x={40} y={122} scale={0.62} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 76, y: 75, rotate: -8, scale: 0.6, elbow: [80, 104], hold: <Keys x={78.3} y={58.5} s={1} /> }]} />
+      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71} y={49} s={1} /> }]} />
     </g>
   ),
 

@@ -8,7 +8,7 @@ export default {
   'w.groep': '~Yc~X31r0uwuwwx2ysyv1l3pxs1vzyvxv1t1s1oup1ozlwiwst3xwvw3ywxsxusur3pultSsbvJw~WesJpFjRrnpooreuo1nymvivm6ktptqdlljnrnqppplomrmpmslrlvmslvotlvounxptovqvrwpxtxqvtwrtsuuwsutyrxgxkwo ~Y7~Yjmwivst3ywxv3xsur0osohmnoninponpn ~YJ~Ymovqwpuntork0hwstzvuqxrsltmxk5kso',
   'w.huiduitslag': '~Yh%wr0s3x54vxuzu0t7s~XvovnsNtqvuwovwssw$0xwxzx4tzt>ptXqPtXrUpEtpqqnwDxb1g%htmtqussqrdjqTsmppnrHsntVtgxevmym+i',
   'w.mentor': '~YA~X#0q0uywxzuzt0u$o+m5xz2zturtusxqxtpmteyfzkzpyryvyyw2sytvrvpwntnxhwswtsst3vtt8yswn4nymuhrJqZsprqprmYrMqBshqpphxjtjplkpmslzZqKsIsmupvq=qrfsgxZvlxkzn ~Y-~ZPu2tptqsm',
-  'w.observeren': '~X^~X-1r2uyxv0s0pxt/m+j4syuqwv1uvj2ormlpnnmookqfukvnvnyo2pzuzxw2swryoyptornwltrw1t0ytpqaspvo7ruttur6owjrou2russvr7qtovo3osmphrlqlsr1pynvkv~Wfp~WmspwptQqloqptkuopkserptmsmvotrnCsktoup6osnun5oqltnrguhukxkvo ~Y>~ZIryysrj',
+  'w.observeren': '~X+~YD0szuvwu0qzpvs+q3n1myry$yuQtkvo5rtovo8tvtsw7tpppqoqpkqftmvlvnyo2pzt0xuwtyr3oymunwmtqu1u0wsatpup7rtssus6pvktqsyrvttvr7puouo3osmphslpWtmpkqpsnwrynxmsYqotpuuxqtpsPqpoqr~WnsDropgrqktYtewiwmyo&ktemlnimmojtmsfugulxm0o ~Za~ZIqzyrsrqk',
   'w.oppas': '~ZY86rwttvsus~XxnwmtIqYroqomqctGtnwp ~X;~X$yrwsyvwwy5t$~X!r-q2vyzuyr6wvtyt.q8pxovktYsDr~Wpq~WlsOqVskpnnqkrcqKukxnrcukxkwpyp6rtVwgzi',
   'w.ouder': '~YA~X8vsvqzt0vxvyzswuusxtwrvsxqvsvpwptnto8l3myt27v2nvsuwuntqrncrmoqnrPthxfvnxn2ozszt1zx2t0t-pwosZrqyursu4xwvx1t4xxyzuwuzqupsLrZeornogsr4ptVsNp~WmtXqpqqltfppuUwiwmwo6o8ktZkinsnppnsnopnonhsnpmtnqktornumsnvnsnwounvptq',
   'w.ouderapp': '~Y>4vrxtvvu0qxmyr-s~X>q{p1jzhuEqMsarkooonlojq~WPtLqMrTtixkzo&s.p,sxn',

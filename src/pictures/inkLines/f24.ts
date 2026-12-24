@@ -6,7 +6,7 @@ export default {
   'w.doorsturen': '~Y5)wsuvv%t7vu0hvpvuz:qxmtKtnoqmzhqqhnKtauM/lpooqltm8f7hoRrjspxo5r)m ~X4~YXtqvu/!!+svqtotjrr~XuqtpskrSqJqqRsViropqpsn4f,O ~ZG~YXvsyw;;uwqwgss#q(psLrQsmrppqNrZjropqptm/Y#W',
   'w.geldig': '~ZC_vrxtvutxt(w.s+24y8t5q0o0oxg5fyeubrkpknhjljnlojqjKuPuNvlpmnojqTmIpRqfrktmvnxp!q.m^p',
   'w.gemeente': '~Yfytrut>sttr)qsHs**stqvptnsq8~X6rvu38qvqtjsq$s,q+ysvttvqxqvmt~WZsktNqRsmpGqRrnqpmrltmvpwrtHqHirpnrn3cvo7s_psamqqqqn1g+ZqNso',
-  'w.huisbaas': '~Y.~YIurus54smvp2rustvr!!#rwotfsr~XxpvntErnuluhtXpt+qtpsQp~WftdqpqqltWvgyl+n0osqrfmkoknnpmrmtordtkulzl1o1s1wvvuyrypws4so+Y3gtktmunzoyr ~YP~Y$p6n0nwrvst8xurwprJhrnp',
+  'w.huisbaas': '~Y1~X=xrxvwwuyrznyuvtyqzmxu0%Wvs10spup1rtssur775svquotksq>qvnsls~Wgropporfnyjyivdut/qu~V*rnrqprdtdvhxlxo(jsenlniooolsXuiulvnwn1oyrxsyuwxuzr0put/n6oxnxrusv!x+knYmuoqonroydrqoqqptjuoqetXukvm1l ~Y3~YBqtuvr2tqvmrnom ~Y2~Yzu7sstptqnhqn',
   'w.huur': '~X$~X7trvt>=,%yzswnwpscsq%ursux6puosnpr5tkvmzouqxswuwyu0ypsnlgohrepnsjtkwm0nzr1uwww0t0q5puntoxnxt17wzuwuuzszs1qtqsgr~WkqOtpqqouZnonnpkqirxqumtDtOpNslppnqMtKfrpqra0i9c@H',
   'w.huurcontract': '~Yw7=rxtvyt7r>u&s,t%r-t/pvovktNtOrTuJtkooloJrVoLrWoLrVqYtmtoyo>r:n',
   'w.identiteitsbewijs': '~X#~Xw~Xys~YEqzuxwuzsxq~X@s<l1hwGr~WaqMtOpVshomnojqgsMqNs~Wiwjyn',

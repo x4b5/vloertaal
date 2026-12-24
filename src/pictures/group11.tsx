@@ -489,11 +489,11 @@ export default {
   // On the intro card it plays once and slowly (it happens once: she shows it once).
   'w.latenzien': () => (
     <g transform="translate(-12 -20) scale(1.2)">
-      <Bust who="henk" x={87.5} y={122} scale={0.5} expr="thinking" flip />
+      <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={32.5} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 55, y: 69.2, rotate: 10, scale: 0.62, elbow: [63, 98], move: { kind: 'turn', turn: 34, once: true }, hold: (
-        <g transform="rotate(10 60 40)">
+      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 56, y: 93, rotate: 4, scale: 0.6, elbow: [55, 118], move: { kind: 'turn', turn: 16, once: true }, hold: (
+        <g transform="translate(-2 24) rotate(4 60 40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
           <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
@@ -502,7 +502,7 @@ export default {
         </g>
       ) }]} />
       <Move kind="show">
-        <Motion x={60} y={45.5} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
+        <Motion x={59} y={68} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
       </Move>
     </g>
   ),

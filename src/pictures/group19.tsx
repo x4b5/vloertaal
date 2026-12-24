@@ -1,8 +1,9 @@
+import { Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -125,17 +126,13 @@ export default {
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(40)" />
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(-40)" />
         </g>
-        {/* Sling strap round the neck */}
-        <path d="M30 108L46 94M90 108L74 94" stroke={PAL.paperShade} strokeWidth="7" strokeLinecap="round" />
-        {/* The forearm across the chest: the elbow at the bottom of her hanging upper arm on the left,
-            the hand on her other arm on the right (no longer past the narrower bust, 6 December 2026) */}
-        <rect x="20" y="98" width="80" height="16" rx="8" fill={SKIN.jada[0]} />
-        <rect x="20" y="107" width="80" height="7" rx="3.5" fill={SKIN.jada[1]} />
-        {/* The white sling cradling it, with a red stain */}
-        <path d="M30 96H92L90 112Q62 128 32 112Z" fill={PAL.paperShade} transform="translate(0 3)" />
-        <path d="M30 96H92L90 112Q62 128 32 112Z" fill={PAL.white} />
-        <path d="M40 108Q62 118 84 108" fill="none" stroke={PAL.paperShade} strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M58 99Q62 96 66 99Q71 98 71 103Q74 107 69 109Q66 113 61 110Q55 111 56 106Q53 102 58 99Z" fill={PAL.red} />
+        {/* The sling: straps from the neck, her forearm in the cloth, a little up to the hand */}
+        <path d="M47 95L30 116M73 95L88 104" stroke={PAL.paperShade} strokeWidth="6" strokeLinecap="round" />
+        <Hand pose="fist" x={88} y={106.6} rotate={74} scale={0.56} skin={SKIN.jada} mirror />
+        <path d={limb([32, 122], [90, 106], 18, 13)} fill={SKIN.jada[0]} />
+        <path d="M24 112Q50 112 84 101.6L82 116Q62 134 34 136Q22 134 20 122Q20 114 24 112Z" fill={PAL.white} stroke={PAL.paperShade} strokeWidth="2.4" paintOrder="stroke" />
+        <path d="M84 101.6L82 116Q62 134 34 136Q62 124 72 105.4Z" fill={PAL.paperShade} />
+        <path d="M44 116Q48 112 52 115Q58 114 57 119Q59 124 54 125Q50 129 46 125Q41 125 42 120Q40 117 44 116Z" fill={PAL.red} />
       </InBust>
     </g>
   ),
@@ -266,13 +263,15 @@ export default {
         }
         over={
           <>
-            <path d="M24 64Q24 14 60 14Q96 14 96 64" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-            <rect x="17" y="56" width="12" height="20" rx="5" fill={PAL.slateDark} />
-            <path d="M24 74Q28 90 46 88" fill="none" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
-            <circle cx="47" cy="88" r="4" fill={PAL.slateDark} />
+            <path d="M36 58Q33 20 61 20Q88 20 85 58" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
+            <rect x="30" y="52" width="12" height="19" rx="5" fill={PAL.slateDark} />
+            <rect x="80" y="52" width="9" height="19" rx="4" fill={PAL.slateDark} />
+            <path d="M36 70Q38 86 56 85" fill="none" stroke={PAL.slate} strokeWidth="3.2" strokeLinecap="round" />
+            <circle cx="57" cy="84.6" r="3.4" fill={PAL.slateDark} />
           </>
         }
       />
+      <Voorkant x0={11} x1={109} y={104} floor={117} />
       <rect x="6" y="96" width="108" height="12" rx="3" fill={PAL.wood} />
       <rect x="6" y="96" width="108" height="4" rx="2" fill={PAL.card} />
       <rect x="68" y="86" width="34" height="11" rx="2" fill={PAL.orangeShade} />

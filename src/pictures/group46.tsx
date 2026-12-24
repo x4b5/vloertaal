@@ -260,8 +260,8 @@ export default {
         <path d="M66 110L74 106.5L82 110V119Q82 125 74 129Q66 125 66 119Z" fill={PAL.yellow} />
         <path d="M74 106.5L82 110V119Q82 125 74 129Z" fill={PAL.yellowShade} />
         {/* Earpiece: a bud in the ear and a curly wire down to the collar */}
-        <circle cx="83" cy="66" r="3.4" fill={PAL.slateDark} />
-        <path d="M84 69Q89 72 85 76Q81 80 86 83Q90 86 85 90Q82 92 83 96" fill="none" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
+        <circle cx="40.6" cy="66" r="3" fill={PAL.slateDark} />
+        <path d="M40 68.6Q36.6 72 40 76Q44 80 40.6 84Q38 88 43 95" fill="none" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
       </OnBust>
     </g>
   ),

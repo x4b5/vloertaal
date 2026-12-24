@@ -1065,10 +1065,10 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
       // The lower arm's hand is tucked under the other arm; the upper one's lies on the upper arm there.
       return (
         <g>
-          {fore([24, 130], [84, 113], 15)}
-          <path d="M92 119L46 106" stroke={bare ? skin[1] : cuff} strokeWidth="3" />
-          {fore([97, 130], [38, 113], 15)}
-          {hand('grip', [97, 124], [38, 113], 0.6, true)}
+          {fore([24, 129], [92, 114], 14)}
+          <path d={limb([97, 131], [42, 116], 15, 12)} fill={bare ? skin[1] : cuff} />
+          {fore([97, 128], [42, 112], 15)}
+          {hand('side', [97, 128], [42, 112], 0.42)}
         </g>
       );
     case 'shrug':

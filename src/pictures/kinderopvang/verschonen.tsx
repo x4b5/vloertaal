@@ -28,7 +28,7 @@ export default {
         <path d={NAPPY} fill={PAL.paperShade} transform="translate(0 3)" />
         <path d={NAPPY} fill={TINT} />
         <path d="M90 37L98 34L99 42L92 43Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={112} y={12} rotate={-130} scale={0.62} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} />
+        <Hand pose="pinch" x={116} y={21} rotate={-130} scale={0.62} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} />
         <Sparkle x={66} y={26} r={6} color={PAL.yellow} />
       </Move>
     </g>

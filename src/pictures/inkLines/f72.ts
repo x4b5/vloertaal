@@ -21,7 +21,7 @@ export default {
   'w.speelgoed': '~X6~Xtvrxtvvzq1twmuqwqvsywtvsvqyvqylwp3oyszvwuxyvs0n7pxtwtuvu1utttsvqxoyrtpxpuntq*s{e3j0pspqnsTsCpBtKqlopmqetLqQsnqp#Vnhpktennpjujuo ~YZ~YDm2urvrrq',
   'w.speen': '~Yj~X#vrstow4vywy0x4s8o9ozoutwrxoylw0vzxxxtwuzt0s&ptFsWrZpQsopsftWydzi6lklpnpltjonokmnoksjsovprktiwhzj4kxqum',
   'w.spelen': '~X*]yrwtxtxwvwvyv5q3oup0pxkxjuq0qt[y#cujxntk1h>rtst(q)s,q)h2nsNsnpomqvptgoaqgpcuYscllqptospxptnsmoojqjsmqjsfwNuiup8nqiilnnplnoonqlsevf0f0lwo ~Y$~Ysd5kvfucqt!0sysxhwpvqxstyyrrNso',
-  'w.verschonen': '~Z+k99uwqtY4osoqpre7jzlvjtkqimnlsmuptm2huqtmwqspupwsyprnsp ~ZU~X$trstt6qsmss7ovmwexauYqenkmnnsUtlto0n6q^t ~Y&~Ypvsttxurwmuts4rvkxpvrtts/xrsnvkwo0q0wv2t.pwpujtq1quntfs~WjrHqGsIqUrnqqnrhjonkqMtmvl0n0rwvuxrx4qvhwm2m2qtt1u01wsuetowo1pwryq2t',
+  'w.verschonen': '~Z)0ut8/suqtY4oroqe7h0gwkrrymss7qtizjvdvbrfpdmkksUtlto0n5q{tqlsotqsmvmykuquowqsouqwszpqmsp ~Za~X8lvuswq ~Y&~Ypvsttxurwmuts4rvkxpvrtts/xrsnvkwo0q0wv2t.pwpujtq1quntfs~WjrHqGsIqUrnqqnrhjonkqMtmvl0n0rwvuxrx4qvhwm2m2qtt1u01wsuetowo1pwryq2t',
   'w.zandbak': '~ZK?0swtuwrupwmtqsn$p-#r0stss6r#a!c5b9ls~WhqLtPpMsmpqnqYritl3f*Ltosmtqyrrmsptq1rtsstrwvrrmsptq/sttrxyrqgwj0jwowqzuzxz2q2wrxGsYokroum ~Y4~YAmuqt1qxrqqmo',
   'w.zindelijk': '~X{swswqutxrutwttuwusvutv1qwswpvsvl1ltnxkvouqy5txvx9rvqutvwwxtttsuwvstqvtypvosmss0xtvvu0+swusur-quouWsJpopqpqerXkwfxv$qtpsUrNptRjoklnjofrYzqmpppplq~WUtnyn,rroonsnplsormtnsluptnvoto1mus ~ZU<zsyt0zuwuyt1p1m1hyktmshqfkljojqlrhukvm0jyo ~X#~X6r&voypxqqjkojj',
 } as Record<string, string>;

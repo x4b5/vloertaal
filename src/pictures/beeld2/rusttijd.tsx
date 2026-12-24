@@ -9,10 +9,11 @@ export default {
   // foot of the bed. A memory picture ('hook').
   'w.rusttijd': () => (
     <g>
-      <SideBed head={<LyingHead who="henk" emotion="rest" />}>
-        <HardHat x={88} y={62} s={0.3} worn />
-      </SideBed>
-      <Clock cx={62} cy={26} r={13} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
+      <SideBed head={<LyingHead who="henk" emotion="rest" />} />
+      {/* His helmet hangs on the wall: no work now */}
+      <path d="M92 17V24" stroke={PAL.woodShade} strokeWidth="4" strokeLinecap="round" />
+      <HardHat x={92} y={37} s={0.36} />
+      <Clock cx={52} cy={26} r={13} hour={6} minute={0} rim={PAL.red} rimShade={PAL.redShade} bells />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

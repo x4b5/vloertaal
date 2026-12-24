@@ -20,8 +20,8 @@ export default {
   // towards the head end.
   // On the intro card the sheet, the client and the hands slide along the mattress to the head end (three rounds).
   'w.glijlaken': () => {
-    const [ax, ay] = wrist(50, -16);
-    const [bx, by] = wrist(86, 16);
+    const [ax, ay] = wrist(50, -4);
+    const [bx, by] = wrist(86, 4);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={106} rx={52} ry={4} />
@@ -56,8 +56,8 @@ export default {
           <path d={`M28 ${EDGE - 1.4}H108`} stroke={PAL.sky} strokeWidth="4" />
           <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />
           {/* The carer's hands round the rolled edge (pose "grip": the edge runs through the fists) */}
-          <Hand pose="grip" x={ax} y={ay} rotate={-16} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-          <Hand pose="grip" x={bx} y={by} rotate={16} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+          <Hand pose="grip" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
+          <Hand pose="grip" x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
         </Move>
         <Arrow from={[96, 30]} to={[50, 30]} color={PAL.sky} width={7} head={12} />
       </g>

@@ -387,7 +387,11 @@ him is more like a television; and the bed of "slapen" looked odd as well.
 - **No work clothes in bed**: no helmet, glasses or jacket. `Bust` has `trui` (other clothes) and `bare`.
 - People behind a table or a desk: close its front (`Voorkant`, `src/pictures/zitten.tsx`). Between open legs you see
   that nobody is there. A plain chair from the side is `Zijstoel`; a child on a seat is `Child` with `sit="side"`.
-- Folded arms end in a fist against the other upper arm, not in a flat hand sticking out past the body.
+- Folded arms: one hand tucked away, the other a small flat hand on the upper arm, inside the body's outline.
+- A waving arm is in sight from the shoulder: a fence or hedge stays below the shoulders, or the hand seems loose.
+- A tool is in a hand (`reach` with `hold`), never beside someone in the air. A hand, phone, wheel or sheet
+  never covers a face, also not someone else's.
+- Nobody's bust ends in the air: people behind someone else go down to the same bottom edge.
 
 ### Kinderen (5 December 2026)
 

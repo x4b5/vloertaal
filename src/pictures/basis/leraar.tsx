@@ -8,6 +8,7 @@ export default {
   'w.leraar': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The school board on its wooden frame */}
+      <g transform="translate(28 0)">
       <rect x="8" y="12" width="78" height="56" rx="4" fill={PAL.cardDark} />
       <rect x="12" y="16" width="70" height="48" rx="2" fill={PAL.ok} />
       <path d="M60 16H82V64H52Z" fill={PAL.okShade} opacity=".5" />
@@ -17,10 +18,11 @@ export default {
       <path d="M22 50L32 28L42 50Z" fill="none" stroke={PAL.white} strokeWidth="2.6" opacity=".9" />
       <circle cx="58" cy="36" r="8" fill="none" stroke={PAL.white} strokeWidth="2.6" opacity=".9" />
       <path d="M50 52H72M50 58H64" stroke={PAL.white} strokeWidth="2.4" opacity=".75" />
+      </g>
       {/* Henk, pointing at the board */}
       {/* His arm from the shoulder up to the kit's pointing hand (pose "press", 6 December 2026): the
           fingertip on the chalk lines */}
-      <Bust who="henk" x={76.2} y={120} scale={0.72} expr="pleased" flip bold reach={[{ side: 'l', mirror: true, pose: 'press', x: 47, y: 80, scale: 0.6, elbow: [40, 100] }]} />
+      <Bust who="henk" x={36} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'press', x: 76, y: 82, scale: 0.6, elbow: [87, 104] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

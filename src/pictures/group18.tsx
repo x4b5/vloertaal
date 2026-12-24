@@ -221,7 +221,7 @@ export default {
   'w.taak': () => (
     <g>
       {/* The clipboard and its one job, his hand round its corner, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={84} y={126} scale={0.56} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'hold', x: 70, y: 105, rotate: -2, scale: 0.5, elbow: [62, 127], hold: <>
+      <Bust who="bram" x={90} y={124} scale={0.6} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'pinch', x: 64, y: 108, rotate: -14, scale: 0.5, elbow: [62, 128], keep: true, hold: <g transform="translate(-4 4)">
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
         <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
@@ -232,7 +232,7 @@ export default {
         <path d="M54 30V52M54 40H67M54 51H67M67 30V52" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
         <rect x="22" y="64" width="14" height="14" rx="1.5" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
         <path d="M42 71H62" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      </> }]} />
+      </g> }]} />
     </g>
   ),
 

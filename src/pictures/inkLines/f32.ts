@@ -11,6 +11,6 @@ export default {
   'w.paspoort': '~Y9#4ryu02uxt=v*t(v)t.r1nxivRuGtQweskrknnjqdoXpSnTqNnPqTvj0n]o%n',
   'w.politie': '~YK~X0;svstttz4r3uzwxx/-+swtuwsyr:s#qxnxktdrmymxlvjskrinlknkjs~Wgrnymxkujtkpinllnlgriooooms~Wgtiuovq/q9Fwmyoxp1rrntmuo',
   'w.rente': '~Y2{xu3+txrtpvXziunppnuifqithvb2f1ospsnpomrnsp+a5j3m6p6swg ~Y?~YN7s4uyvwzpvrysupvrzstqvsysvqurysvquq%nxlvhtgsarioknpppmqUqosnskpntprmpksorkpntnrlqnuluowo4o ~X5~Yb4r4u1xwypzsvstqvrztupurytupvr$quowluhuiseqZmlnomrUqotnrkqntprnpjsprjqnuluo3m',
-  'w.tolk': '_#?svtuttws3q.pxousu8y5m2qyuzw3nnjqoumrcsOtmupvp~X9qxttutwq7t)oykvIpnurvi!puotpsnpmiorktu1s3p&o7quvx31sv0wwxv2t!quTrMtMpCtpqqotcucyj2ltkyjvkoarYsYuflppupsoqQUIsknplqXsUtmtpxp',
+  'w.tolk': '_#?svtuttws6uouq&rrftoupxt/+tasowo~X1p1rxttutwq7t)oykvIpS/muprqpsWooolrWX8ltpqoorfSsopooq#pxout!qtosoqnoaclmNsmrmppppnqbsOtmtpxp ~Yc~X[2r1vyxw0v2r3p*n6xy1zswzvxxv3t)rvpsXqGtOpFtpqqptTvcumvn1nskziulpaqOshtkwjwlzn',
   'w.tussenpersoon': '~ZZ~X5vqwtytxvvvuzs1wssuqtmvlspuo0uusuqwz*v$o6b<t8pvjr~WqqNtYrpprosduipfjtisowtxrvnxlur1qtHsDqpjsktktmzm9ntprhnmosooqnpqokqlrjwfyjvoyo2sxuvuvvvxtyr3punto5l0tx0t3dvpsp4l8myrwuttqwyswuuwuqsmkhodsdpoqmsitlvnxp3p3uxvuwv1s0q4ovotozmwt1st6w0ZujskripanZomrotoonpkeppokqmnrpsowrtgwizl',
 } as Record<string, string>;

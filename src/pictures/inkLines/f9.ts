@@ -15,7 +15,7 @@ export default {
   'w.pauze': '~Yb0trwtwztzryqxi6pysyv07qojshtjyhukqnmkqntmvqvswwv3rxpxl4pxryw0!w2vuws51uyuxxw0tzs1p2o0nxmwiviuq1oynwhwgsCpZsiplmnjqimumrTrmropmqlmrpspwqtiulvnymxp2syuxxsMqGtnvoxp6onjqhui0brklerptn ~ZQ~Ynr<xnuntmqgpnoo',
   'w.pijn': '~YG~X4xrutvutuwuz1w70tuwpybvv8rxo7j7u1zw9vuntqumwq0vxysvoutuwowusupuf4r(FtJp~WXsppuKvhwmvp3otqur7lqallmhopnmokrntnplkpopqlunwptcxfykvoulwp',
   'w.roosterapp': '~Y54xs0v10w0w[4~X[v~Xtn1lvltByFviqejnnnipWmQpVnXpPnTparivjvmzo,n!n',
-  'w.rusttijd': '~Yf00rvtsur2yuxxv0uyryqvoxmxvwstqtotpqlljuhrjolxorpowkmlnhritlzg0lrgso ~ZA~YF1tyuvvuutxsyvsyuxyzsvtsuq#t:q#ovhsoqpnrjiqBs~WlpNtMpRsqypxoslsmqomsZqOsSqMriunuqzrvtstr9tkvkwnxpzsvt8s5x00zrts3n9r7uuivk0m',
+  'w.rusttijd': '~YO1xquttuq2zuxxvyt0rypxk1wwrvotpqllfukqkpmxospqpoxkkholrmslvhxm2lreup ~ZH*urvttz0uyww2t1wttuqumvkspsXthsfpoqrqjpnopotowpsjujunxm1ntk 4~YGzrvtstr9tkvkwnxpzsvt8s5x00zrts1n8r6t$y4t7l0tyvvx0svvq%t)q$qvpuhsnppf~V:qMtIpVsq0pvosjsoqomsZqOsSqMshto',
   'w.telaat': '~Y.$0rttr1zs1wyvyyy4u3r3n5l3lwz1surunuoqgfgviserdnh2nsoronsn0gmmmimdqisjslviwjylxm1nzqrg ~X(~X>5rwt12uwuyt1yttvrtpwbtt9p4m2mxsxtu(z0xvxtxv%qwpsJpbs~WSrppsVtkviwmxo(lsanlnhnoolrnslrmkpplrptoxpuewixmxpum',
   'w.urenlijst': '~Yd86rwtvutz6s9qwsus10twsvq-s-r8svpxs&q,s+o0oultGsHq~WYrjoggqlqbtKqSrRqKtNtmuozo;rukwn',
   'w.vandaag': '~X<*urwvtvsw/s{rrltnwovrustut0%qwsxuvwwzs1q~X>s;r4pzlznumu~Wjsqrrsu4n2fsXqopmTHsQphloookqbsNq~WHsdxhzlxp$qslsoup',
