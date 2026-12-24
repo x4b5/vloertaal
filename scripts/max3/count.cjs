@@ -1241,7 +1241,7 @@ function countInPage() {
   }
   const counted = [], speakers = [], helpSpeakers = [], nav = [], disabled = [], chrome = [], hiddenTappables = [];
   const inner = [...set].filter((el) => ![...set].some((o) => o !== el && o.contains(el) && o.matches('label') && el.matches('input')));
-  const ITEM = '.choice-wrap, .tile-slot, .speaker-bubble, .chat-bubble, .max3-card-wrap, .phrase, .tip-bubble, .situation-quote, .intro-nl, .listen-buttons, .say-row, li';
+  const ITEM = '.choice-wrap, .tile-slot, .speaker-bubble, .chat-bubble, .gp-bubble, .max3-card-wrap, .phrase, .tip-bubble, .situation-quote, .intro-nl, .listen-buttons, .say-row, li';
   const items = [];
   for (const el of inner) {
     if (!present(el)) continue;
