@@ -1,4 +1,4 @@
-import { Splash } from './verf';
+import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
 
@@ -16,7 +16,7 @@ import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
  *  - "Colours and cloths" (l.colours): the cloth (a folded grey cloth: low, three soft
  *    layers with round folds, a stitched hem), the sponge (a thick tan block with holes and a dark scouring pad)
  *    and the four colours of the colour code. The colours are one and the same paint splash
- *    (`Splash`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
+ *    (`Verfplas`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
  *    cloth nor the block of the sponge, and neither of those two has one of the four colours.
  */
 
@@ -220,14 +220,14 @@ export default {
   ),
 
   // "rood": red — a splash of red paint (the same splash as blue, yellow and green).
-  'w.rood': () => <Splash color={PAL.red} shade={PAL.redShade} />,
+  'w.rood': () => <Verfplas kleur={PAL.red} />,
 
   // "blauw": blue — the same splash of paint, in blue.
-  'w.blauw': () => <Splash color={PAL.blue} shade={PAL.blueShade} />,
+  'w.blauw': () => <Verfplas kleur={PAL.blue} />,
 
   // "geel": yellow — the same splash of paint, in yellow.
-  'w.geel': () => <Splash color={PAL.yellow} shade={PAL.yellowShade} shine={PAL.yellowShine} />,
+  'w.geel': () => <Verfplas kleur={PAL.yellow} />,
 
   // "groen": green — the same splash of paint, in green.
-  'w.groen': () => <Splash color={PAL.green} shade={PAL.greenShade} />,
+  'w.groen': () => <Verfplas kleur={PAL.green} />,
 } as Record<string, () => JSX.Element>;

@@ -1,6 +1,7 @@
-import { Splash } from './verf';
+import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Auto } from './echt/voertuigen';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -56,24 +57,6 @@ function Wheel({ cx, cy, r }: { cx: number; cy: number; r: number }) {
       <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
       <circle cx={cx} cy={cy} r={r * 0.52} fill={PAL.mist} />
       <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/**
- * A small car from the side, nose to the left. (0, 0) is on the sill between the wheels, at
- * the height of the wheel centres; about 90 wide and 51 tall (wheels included) at scale 1.
- */
-function Car({ body, shade }: { body: string; shade: string }) {
-  return (
-    <g>
-      <Shade color={shade} opacity={1} at={[52, -20, 22, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      <path d="M-20 -24L-11 -35Q-10 -36 -7 -36H1V-24Z" fill={PAL.ice} />
-      <path d="M5 -36H13Q16 -36 18 -34L25 -24H5Z" fill={PAL.ice} />
-      <Wheel cx={-25} cy={0} r={10} />
-      <Wheel cx={26} cy={0} r={10} />
     </g>
   );
 }
@@ -292,7 +275,7 @@ export default {
       {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
       <Move kind="turn" turn={-25} at={[80, 93.5]} once>
         <g transform="translate(80 93.500) rotate(24) scale(1.05) translate(-26 0)">
-          <Car body={PAL.navy} shade={PAL.navyShade} />
+          <Auto kleur="#2f5f9a" x={1} y={12} s={0.84} spiegel />
         </g>
       </Move>
       {/* The jack, under the sill */}
@@ -342,7 +325,7 @@ export default {
       <rect x="101" y="57" width="6" height="8" rx="2" fill={PAL.lime} />
       <Move kind="slow" dx={-44} once>
         <g transform="translate(52 93) scale(0.94)">
-          <Car body={PAL.sky} shade={PAL.skyShade} />
+          <Auto kleur={PAL.sky} x={0} y={11} s={0.82} />
         </g>
       </Move>
       {/* Cable and plug */}
@@ -356,7 +339,7 @@ export default {
 
   // "oranje": orange — a splash of paint in hi-vis orange: the same splash as "rood", "blauw",
   // "geel" and "groen" (group45), only the colour differs.
-  'w.oranje': () => <Splash color={PAL.orange} shade={PAL.orangeShade} />,
+  'w.oranje': () => <Verfplas kleur={PAL.orange} />,
 
   // "morsen": to spill — a blue can lies on its side; its golden contents run out into a puddle
   // that spreads over the floor.

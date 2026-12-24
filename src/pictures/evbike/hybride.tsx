@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={104} rx={50} ry={4} />
       <g transform="translate(60 94) scale(1.06)">
-        <Car body={PAL.green} shade={PAL.greenShade} />
+        <Car body={PAL.green} />
       </g>
       {/* The fuel pump */}
       <rect x="20" y="12" width="20" height="34" rx="2" fill={PAL.redShade} transform="translate(1.6 1.6)" />

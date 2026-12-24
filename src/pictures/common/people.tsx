@@ -3,7 +3,7 @@ import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Heart, House } from '../daily/parts';
 import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
-import { Splash } from '../verf';
+import { Verfplas } from '../echt/verf';
 
 /** A face cut out large on a round card, for the parts of the head: the yellow ring says which one. */
 const Ring = ({ x, y, r }: { x: number; y: number; r: number }) => (
@@ -236,10 +236,10 @@ export default {
   ),
 
   // The colours: the same splash of paint as the other colours.
-  'w.wit': () => <><g stroke={PAL.line} strokeWidth="3.4"><Splash color={PAL.line} shade={PAL.line} /></g><Splash color={PAL.white} shade={PAL.mist} /></>,
-  'w.zwart': () => <Splash color="#1d2226" shade="#0c0f11" shine={PAL.steel} />,
-  'w.grijs': () => <Splash color={PAL.steel} shade={PAL.steelDark} />,
-  'w.bruin': () => <Splash color={PAL.brown} shade="#55311a" shine={PAL.card} />,
+  'w.wit': () => <Verfplas kleur="#ffffff" />,
+  'w.zwart': () => <Verfplas kleur="#1d2226" />,
+  'w.grijs': () => <Verfplas kleur={PAL.steel} />,
+  'w.bruin': () => <Verfplas kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
   'w.jurk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">

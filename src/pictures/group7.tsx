@@ -3,6 +3,7 @@ import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, 
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Pose } from './poses';
+import { Betonmixer } from './echt/voertuigen';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -162,31 +163,7 @@ export default {
         <path d="M88 104Q90 92 102 90Q114 92 116 104Z" fill={PAL.line} />
         <path d="M104 92Q112 94 114 102H106Z" fill={PAL.steel} />
       </Move>
-      {/* Chute */}
-      <path d="M86 60L100 68" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      {/* Chassis */}
-      <rect x="10" y="78" width="80" height="10" rx="3" fill={PAL.slate} />
-      {/* Drum */}
-      <g transform="rotate(-12 60 56)">
-        <Shade color={PAL.orangeShade} opacity={1} at={[64, 82, 40, 14]}>
-          <ellipse cx="60" cy="56" rx="30" ry="20" fill={PAL.orange} />
-        </Shade>
-        <path d="M50 37Q60 56 48 74M68 36Q78 56 66 75" fill="none" stroke={PAL.paper} strokeWidth="5" strokeLinecap="round" />
-        <ellipse cx="31" cy="56" rx="4" ry="11" fill={PAL.orangeShade} />
-        <Shine d="M42 44Q48 38 56 37" color={PAL.white} width={3.5} opacity={0.6} />
-      </g>
-      <path d="M46 78L50 70M76 78L72 70" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      {/* Cab */}
-      <path d="M8 84V58Q8 48 18 48H28Q34 48 34 54V84Z" fill={PAL.blue} />
-      <path d="M28 48Q34 48 34 54V84H28Z" fill={PAL.blueShade} />
-      <rect x="12" y="53" width="14" height="12" rx="3" fill={PAL.ice} />
-      {/* Wheels */}
-      {[22, 62, 80].map((x) => (
-        <g key={x}>
-          <circle cx={x} cy="92" r="9" fill={PAL.slateDark} />
-          <circle cx={x} cy="92" r="3.6" fill={PAL.mist} />
-        </g>
-      ))}
+      <Betonmixer x={52} y={105} s={0.88} spiegel />
     </g>
   ),
 

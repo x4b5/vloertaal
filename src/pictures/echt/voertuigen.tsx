@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Move } from '../kit';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
-import { at, blok, plane, rond, teken, tint, vak, type Plane, type Pt, type Teken } from './teken';
+import { at, blok, plane, r1, rond, teken, tint, vak, type Plane, type Pt, type Teken } from './teken';
 
 /**
  * Vehicles in "Echt licht". `Auto` and `Bus` are blocks for other pictures too (a car on the lift, a van
@@ -84,9 +84,9 @@ function bocht(p0: Pt, p1: Pt, p2: Pt, p3: Pt, n = 10): Pt[] {
 
 const AUTO_B = 186;
 /** A hatchback from its front corner; `op` is painted on the side. */
-function auto(p: Teken, kleur: string, op?: (p: Teken) => void, dak?: (p: Teken, r: Plek) => void): void {
+function auto(p: Teken, kleur: string, op?: (p: Teken) => void, dak?: (p: Teken, r: Plek) => void, los = false): void {
   const r = kijk(476, AUTO_B, 206, { hoek: 38, neer: 11, ver: 2000 });
-  schaduw(p, r, 476, AUTO_B);
+  if (!los) schaduw(p, r, 476, AUTO_B);
   // The cabin leans in above the belt, the nose and the tail are rounded
   const inset = (x: number, z: number) => Math.max(0, z - 146) * 0.46 + (x > 396 ? ((x - 396) / 60) ** 2 * 26 : 0) + (x < 60 ? ((60 - x) / 40) ** 2 * 16 : 0);
   const S = zij(r, GROND, inset);
@@ -148,7 +148,7 @@ function auto(p: Teken, kleur: string, op?: (p: Teken) => void, dak?: (p: Teken,
       p.p(blok(46, 24, 8, 13, 3), '#dfe5e8');
       p.p('M8 72Q50 70 92 72L88 92Q50 92 12 92Z', '#14181b');
       p.p(blok(33, 50, 34, 15, 2), '#f6c21c');
-      p.text(50, 62, 11, 'V-LT-24', '#1b1b1b', {}, 'middle');
+      if (!los) p.text(50, 62, 11, 'V-LT-24', '#1b1b1b', {}, 'middle');
       for (const [a, b2] of [
         [2, 24],
         [98, 76],
@@ -290,17 +290,26 @@ function busje(p: Teken, kleur: string, { ramen, op, dak, neus: tekst }: BusKleu
 }
 
 const autos: Record<string, () => JSX.Element> = {};
-/** A car in this colour; (x, y) is the ground under its middle, `s` its scale (1 = 113 wide). */
-export function Auto({ kleur = '#2f78b4', x = 60, y = 104, s = 1 }: { kleur?: string; x?: number; y?: number; s?: number }) {
-  autos[kleur] ??= teken(`auto${kleur.slice(1)}`, (p) => auto(p, kleur));
-  return <g transform={`translate(${x - 60 * s} ${y - 104 * s}) scale(${s})`}>{autos[kleur]()}</g>;
+export interface Plaats {
+  kleur?: string;
+  x?: number;
+  y?: number;
+  s?: number;
+  /** The front to the left. */
+  spiegel?: boolean;
+}
+const plaats = ({ x = 60, y = 104, s = 1, spiegel }: Plaats): string => `translate(${r1(x - (spiegel ? -60 : 60) * s)} ${r1(y - 104 * s)}) scale(${spiegel ? -s : s} ${s})`;
+/** A car in this colour; (x, y) is the ground under its middle, `s` its scale (1 = 113 wide, 66 high). */
+export function Auto({ kleur = '#2f78b4', ...waar }: Plaats) {
+  autos[kleur] ??= teken(`auto${kleur.slice(1)}`, (p) => auto(p, kleur, undefined, undefined, true));
+  return <g transform={plaats(waar)}>{autos[kleur]()}</g>;
 }
 const bussen: Record<string, () => JSX.Element> = {};
 /** A van in this colour, placed as `Auto`. */
-export function Bus({ kleur = '#eef2f4', ramen = false, x = 60, y = 104, s = 1 }: { kleur?: string; ramen?: boolean; x?: number; y?: number; s?: number }) {
+export function Bus({ kleur = '#eef2f4', ramen = false, ...waar }: Plaats & { ramen?: boolean }) {
   const key = `${kleur}${ramen}`;
   bussen[key] ??= teken(`bus${kleur.slice(1)}${ramen ? 'r' : ''}`, (p) => busje(p, kleur, { ramen }));
-  return <g transform={`translate(${x - 60 * s} ${y - 104 * s}) scale(${s})`}>{bussen[key]()}</g>;
+  return <g transform={plaats(waar)}>{bussen[key]()}</g>;
 }
 
 /** A blue light bar across the roof, from `x` to `x + l`, at height `z`. */
@@ -362,8 +371,16 @@ export const bestelbus = rijdt(
 );
 
 const VRACHT_B = 190;
+interface Laadbak {
+  /** The colour of the closed box. */
+  bak?: string;
+  /** On the roof of the box and the cab. */
+  dak?: (p: Teken, r: Plek) => void;
+  /** Something else than a closed box behind the cab. */
+  opbouw?: (p: Teken, r: Plek) => void;
+}
 /** A truck with a closed box, from its front corner; `op` is what is on the box, `kop` what is on its front. */
-function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, kop?: (p: Teken, r: Plek) => void): void {
+function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, kop?: (p: Teken, r: Plek) => void, { bak = '#e6ebee', dak, opbouw }: Laadbak = {}): void {
   const B = VRACHT_B;
   const H = 324;
   const r = kijk(462, B, H, { hoek: 37, neer: 8, ver: 2000 });
@@ -373,8 +390,10 @@ function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, kop?: (p:
   p.op(zij(r, GROND, B - 34), () => p.e(386, 376, 40, 40, '#0d1012'));
   p.op(zij(r, GROND, 6), () => p.p('M22 340H440V368H22Z', p.lin(0, 340, 0, 368, [0, '#3f484f'], [1, '#15191c'])));
   // The box: top, front, side
-  p.op(bovenop(r, H), () => p.p(blok(14, 0, 300, B, 3), '#f7f9fa'));
-  p.op(voor(r, GROND, 314), () => p.p(blok(0, 92, B, 250, 3), p.lin(0, 0, B, 0, [0, '#c3ccd2'], [1, '#98a4ac'])));
+  if (!opbouw) {
+    p.op(bovenop(r, H), () => p.p(blok(14, 0, 300, B, 3), tint(bak, 0.6)));
+    p.op(voor(r, GROND, 314), () => p.p(blok(0, 92, B, 250, 3), p.lin(0, 0, B, 0, [0, tint(bak, -0.16)], [1, tint(bak, -0.36)])));
+  }
   kop?.(p, r);
   // The cab: roof, windscreen, front
   const vooraan = (y: number) => 442 + 14 * Math.min(1, Math.max(0, y - 206) / 90) - (y < 206 ? ((206 - y) / 90) * 24 : 0);
@@ -402,6 +421,7 @@ function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, kop?: (p:
       .text(95, 360, 13, '24-VLT-2', '#1b1b1b', {}, 'middle', 50);
     for (const x of [6, B - 46]) p.p(blok(x, 304, 40, 26, 6), p.lin(x, 304, x + 40, 330, [0, '#ffffff'], [1, '#a9bcc6']), { stroke: '#3a444b', sw: 2 }).e(x + 20, 317, 9, 9, '#eef5f8', { stroke: '#7d8c95', sw: 1.6 });
   });
+  dak?.(p, r);
   // The near side of the cab and of the box
   p.op(S, () => {
     p.v('M326 374V136C326 124 332 118 344 116C376 112 404 112 420 124L442 206L456 296V374Z', kast(p, cabine, 112, 376), () => {
@@ -412,18 +432,20 @@ function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, kop?: (p:
     glas(p, 'M348 156H403L418 228H348Z', 154, 230);
     p.p('M362 228L380 156H394L376 228Z', '#ffffff', { o: 0.2 });
     p.p(blok(350, 254, 28, 8, 3), '#22292e');
-    p.v(blok(14, 92, 300, 250, 3), p.lin(0, 92, 0, 342, [0, '#ffffff'], [0.2, '#edf1f3'], [0.75, '#d5dce0'], [1, '#aab4ba']), () => {
-      for (let x = 60; x < 310; x += 50) p.l(`M${x} 100V336`, '#b4bec4', 2, { o: 0.7 });
-      op?.(p);
-    });
-    p.p(blok(14, 92, 300, 8, 2), '#8d989f')
-      .p(blok(14, 334, 300, 9, 2), '#8d989f')
-      .p(blok(18, 344, 22, 14, 3), '#c8342b');
+    if (!opbouw) {
+      p.v(blok(14, 92, 300, 250, 3), p.lin(0, 92, 0, 342, [0, tint(bak, 0.7)], [0.2, tint(bak, 0.25)], [0.75, tint(bak, -0.06)], [1, tint(bak, -0.26)]), () => {
+        for (let x = 60; x < 310; x += 50) p.l(`M${x} 100V336`, tint(bak, -0.22), 2, { o: 0.7 });
+        op?.(p);
+      });
+      p.p(blok(14, 92, 300, 8, 2), '#8d989f').p(blok(14, 334, 300, 9, 2), '#8d989f');
+    }
+    p.p(blok(18, 344, 22, 14, 3), '#c8342b');
     p.p(blok(214, 346, 88, 40, 4), p.lin(0, 346, 0, 386, [0, '#aab4bb'], [1, '#5b666e']));
     for (const x of [78, 160, 386]) p.p(`M${x - 43} 376C${x - 46} 318 ${x + 46} 318 ${x + 43} 376Z`, '#0c0f11');
   });
   wielen(p, r, [78, 160, 386], 376, 40, 8);
   p.op(zij(r, GROND, -14), () => p.p(blok(426, 152, 22, 56, 6), '#20272c'));
+  opbouw?.(p, r);
   p.op(zij(r, GROND, B + 12), () => p.p(blok(430, 152, 20, 52, 6), '#20272c'));
 }
 export const vrachtwagen = rijdt(
@@ -454,6 +476,85 @@ export const koelwagen = teken('koelwagen', (p) =>
     },
   ),
 );
+
+/** The refrigerated truck as a block, placed as `Auto`. */
+export const Koelauto = (waar: Plaats) => <g transform={plaats(waar)}>{koelwagen()}</g>;
+
+/** The fire engine: roller shutters along the side, the yellow band, the ladder and the blue lights on top. */
+export const brandweer = rijdt(
+  teken('brandweer', (p) =>
+    vrachtauto(
+      p,
+      '#cf2a20',
+      (q) => {
+        for (const x of [28, 124, 220]) {
+          q.p(blok(x, 116, 86, 142, 5), '#7e8a92').p(blok(x + 4, 120, 78, 134, 3), q.lin(0, 120, 0, 254, [0, '#f4f7f8'], [0.5, '#c5ced4'], [1, '#939ea6']));
+          for (let y = 132; y < 250; y += 12) q.l(`M${x + 4} ${y}H${x + 82}`, '#8b979f', 1.8, { o: 0.8 });
+          q.p(blok(x + 32, 238, 22, 7, 2), '#39434a');
+        }
+        q.p('M14 272H314V298H14Z', '#f6d21c').p('M14 304H314V312H14Z', '#ffffff');
+      },
+      undefined,
+      {
+        bak: '#cf2a20',
+        dak: (q, r) => {
+          zwaailicht(q, r, 352, 26, 20, 170, 304);
+          q.op(zij(r, 352, 40), () => {
+            q.l('M20 6H306M20 24H306', '#dfe6ea', 6);
+            for (let x = 34; x < 304; x += 24) q.l(`M${x} 6V24`, '#aab5bc', 4);
+          });
+        },
+      },
+    ),
+  ),
+  'from',
+  -40,
+  -5,
+);
+
+/** The bin lorry: a green body with the loading hopper at the back and an orange beacon. */
+const vuilnisauto = teken('vuilniswagen', (p) =>
+  vrachtauto(
+    p,
+    '#e8edf0',
+    (q) => {
+      q.p('M14 268H314V286H14Z', '#f6d21c');
+      q.p('M14 92H66L46 342H14Z', '#2b343a').p('M14 130H58L42 330H14Z', q.lin(14, 0, 58, 0, [0, '#0f1316'], [1, '#3a454c']));
+      q.p(blok(158, 150, 84, 84, 6), '#ffffff', { o: 0.92 });
+      // Three arrows round: waste that is used again
+      for (const a of [0, 120, 240]) q.p('M-10 -32H12V-40L30 -26L12 -12V-20H-10Z', '#2f8a4a', { t: `translate(200 192) rotate(${a})` });
+    },
+    undefined,
+    {
+      bak: '#3c9a57',
+      dak: (q, r) => {
+        const [x, y] = r(372, 60, 306);
+        q.gloed(x, y - 14, 46, 32, '#ffb03a', 0.65);
+        q.p(`M${x - 15} ${y}V${y - 14}Q${x - 14} ${y - 27} ${x} ${y - 27}Q${x + 14} ${y - 27} ${x + 15} ${y - 14}V${y}Z`, q.lin(x - 14, 0, x + 14, 0, [0, '#ffc062'], [0.5, '#f58a1a'], [1, '#b85a06']));
+      },
+    },
+  ),
+);
+export const vuilniswagen = rijdt(vuilnisauto, 'slow', -40, -5);
+export const Vuilnisauto = (waar: Plaats) => <g transform={plaats(waar)}>{vuilnisauto()}</g>;
+
+/** The concrete mixer: the drum with its spiral stripes lies tilted on the truck. */
+const mixer = teken('betonmixer', (p) =>
+  vrachtauto(p, '#2f78b4', undefined, undefined, {
+    opbouw: (q) => {
+      const d = 'M34 176C28 152 40 120 66 112L226 78C262 74 296 112 298 164C300 214 280 262 244 262L78 238C52 232 38 204 34 176Z';
+      q.p('M52 330L82 232H104L92 330ZM216 330L232 254H262L268 330Z', q.lin(0, 230, 0, 330, [0, '#5b676f'], [1, '#262e33']));
+      q.v(d, q.lin(150, 84, 176, 262, [0, '#ffb964'], [0.35, '#f0862a'], [0.75, '#c75f10'], [1, '#7c3705']), () => {
+        for (const x of [40, 116, 192, 268])
+          q.p(`M${x} 60C${x + 46} 120 ${x + 46} 200 ${x - 6} 280H${x + 24}C${x + 80} 200 ${x + 78} 120 ${x + 32} 60Z`, q.lin(0, 80, 0, 270, [0, '#ffffff'], [0.6, '#e8e2d8'], [1, '#a59b8c']));
+        q.gloed(160, 120, 120, 18, '#ffffff', 0.5, 'rotate(-11 160 120)');
+      });
+      q.e(44, 178, 15, 48, q.lin(30, 0, 58, 0, [0, '#4a555c'], [1, '#14181b']), { t: 'rotate(-8 44 178)' });
+      q.p('M40 214L18 296L34 300L62 226Z', q.lin(18, 0, 60, 0, [0, '#9aa6ad'], [1, '#4c575e']));
+    },
+  }),
+);
+export const Betonmixer = (waar: Plaats) => <g transform={plaats(waar)}>{mixer()}</g>;
 
 const spoor = teken('spoor', (p) => {
   // Sleepers and rails

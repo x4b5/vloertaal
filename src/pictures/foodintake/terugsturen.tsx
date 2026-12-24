@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Box, Cross, CurveArrow, Ground, PAL } from '../kit';
-import { ReeferTruck } from './parts';
+import { Koelauto } from '../echt/voertuigen';
 
 export default {
   // "terugsturen": to send back — a box with a red cross (it is not right) goes back on a sky-blue
@@ -8,12 +8,10 @@ export default {
   'w.terugsturen': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />
-      <g transform="translate(4 48) scale(0.56)">
-        <ReeferTruck />
-      </g>
+      <Koelauto x={36} y={106} s={0.62} />
       <Box x={74} y={78} w={28} h={26} depth={9} />
       <Cross x={95} y={70} r={11} />
-      <CurveArrow from={[82, 62]} to={[38, 40]} bend={18} color={PAL.sky} width={7} head={12} />
+      <CurveArrow from={[96, 56]} to={[40, 36]} bend={16} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

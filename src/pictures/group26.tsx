@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Pose } from './poses';
+import { Auto } from './echt/voertuigen';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -207,14 +208,7 @@ export default {
       <Move kind="slow" dy={34} once>
       {/* Lift arms under the car */}
       <rect x="14" y="58" width="92" height="6" rx="2" fill={PAL.slate} />
-      {/* The car */}
-      <path d="M22 54V46Q22 40 30 39L42 38L52 26Q55 23 60 23H78Q83 23 86 27L94 38L100 40Q104 41 104 46V54Z" fill={PAL.red} stroke={PAL.red} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M84 26L94 38L100 40Q104 41 104 46V54H86Z" fill={PAL.redShade} />
-      <path d="M48 38L56 29Q57 28 60 28H67V38Z" fill={PAL.ice} />
-      <path d="M71 28H78Q80 28 81 30L88 38H71Z" fill={PAL.ice} />
-      <Wheel cx={38} cy={56} r={9} />
-      <Wheel cx={86} cy={56} r={9} />
-      <Shine d="M30 43Q40 41 46 41" opacity={0.6} />
+      <Auto kleur={PAL.red} x={61} y={65} s={0.72} />
       </Move>
       {/* Going up (on the intro card it comes at the end, so it is not over the car going up) */}
       <Move kind="show">

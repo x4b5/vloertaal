@@ -23,7 +23,7 @@ export default {
         <path d="M18 24V32M30 22V30M42 24V32M54 22V30M66 24V32" />
       </g>
       <g transform="translate(46 94) scale(0.86)">
-        <Car body={PAL.red} shade={PAL.redShade} />
+        <Car body={PAL.red} />
       </g>
       {foam([[30, 58, 5], [37, 56, 6], [44, 58, 4.4], [24, 78, 4], [30, 80, 5], [56, 80, 4.4], [62, 82, 3.4]])}
       {/* The round brush, upright, in front of the car */}
