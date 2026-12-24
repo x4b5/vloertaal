@@ -6,7 +6,7 @@ export default {
   'w.armbeschermer': '~Y-~X+vsvux7supvkv3o/Wwsttrxvr&gvsuvq:P4bxizP4~WM?fyix~WV%pqqpsQqMsm~X4axh0g0hzl0l8k:b',
   'w.batch': '~X/w$svsuwq5nujsrt6t6vxuvusvr~X0oxnww&qxmunokQXtrvuttuqwmus81vuvq~XtpvosnrTqpqposkoEtn2nsamopmtnvpqpiqhpo5o4mtoqposhvXlnpkqRsRtnuoyn5n6qrplrnqnlrfun ~ZE~Y/zqvuvo@ttsszovs7p&pupsPsopqorapTooouqzq;quosQsnpqopCooour7p&quosProqqopConrlspup;rwrtstvsoup',
   'w.broodtrommel': '~Yo,.t^qxsuusxq7m-q7q[s)ovf2d9pspqlt~WbqTsSpbskpppplsArjppqntowqzhpprhplslvnum3lrBtktpxq<s',
-  'w.controlekamer': '~Yg4@s2ysvs0~Xsrwsxvuxt*q/pvlv~WIruxqx)s-q$stss3rve7kss*q;pshsporZqCQqj0t6r4psisnuntbrrz&rvstvqwmuOqIsmppnrpunvp&srjdrmpnngrqatgjiQqirs@q#ptgrqpqQsKhqpnrgso3c]q:roltmVrSpXsimppplqLsftmuowp~Xwqsgtnuowq',
+  'w.controlekamer': '~Yg4@s2ysvs0~Xsrwtzwsvt*q/pvlv~WIruxqx)s-q$stss3rve7kss*q;pshsporZqCYqqyougws6qzhsnuntbrrz&rvstvqwmuOqIsmppnrpunvp&srjdrmpnngrqeshgmooqlYqirs@q#ptgrqpqQsKhqpnrgso3c]q:roltmVrSpXsimppplqLsftmuowp~Xwqsgtnuowq',
   'w.drukmeter': '~Yf&zr3u6y3zzzy3x5t2s1r2m4k4nxh1hxjvxtux#s*q6sustutvrwq8owms~WXspwmunqnqpkcrXroyntnrmopmLpKsoqomqVtlwp~X!qulxpeljljiienfqlrescvewgwkykzl0n8l ~YN~Y;txvrrn',
   'w.glazuur': '~Yo,.t_qwsuusws&q~X@s-q,oylu~V]qIsHqmpnmqoqYtOqRrRqOsItmtoxp~X8s',
   'w.gloeiend': '~YT~YP7s8u6vzwyyy6~Xtrtsr9b9ounrtxs*pwoulroqomsNtl~Wgs~V{qtxq-pvmtlnpnqPtmZrnqpnrgtm/X$rvezjxo/i',

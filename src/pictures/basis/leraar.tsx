@@ -21,7 +21,7 @@ export default {
       {/* Henk, pointing at the board */}
       {/* His arm from the shoulder up to the kit's hand with the chalk (pose "pinch", 6 December 2026): the
           chalk on the chalk lines */}
-      <Bust who="henk" x={36} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 77, y: 86, scale: 0.6, elbow: [88, 108], hold: <path d="M81 57.6L83.6 65.6" stroke={PAL.white} strokeWidth="3.4" /> }]} />
+      <Bust who="henk" x={36} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 77, y: 86, scale: 0.6, elbow: [88, 108], hold: <path d="M69.4 55.4L72.4 65.4" stroke={PAL.white} strokeWidth="3.4" /> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

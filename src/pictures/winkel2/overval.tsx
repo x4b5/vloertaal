@@ -21,7 +21,7 @@ export default {
         <path d="M48 62Q54 66 60 62" fill="none" stroke={PAL.cardDark} strokeWidth="2.4" />
         <circle cx="54" cy="76" r="5" fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1.4" />
       </g>
-      <ArmErbij from={[50, 109]} elbow={[60, 121]} to={[57, 107]} w={13} rotate={-62} scale={0.46} mirror sleeve={JAS} />
+      <ArmErbij from={[12, 109]} elbow={[8, 122]} to={[26, 111]} w={13} rotate={66} scale={0.46} sleeve={JAS} />
       <ExclaimMark x={60} y={22} size={20} color={PAL.red} />
     </g>
   ),

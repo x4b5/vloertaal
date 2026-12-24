@@ -20,7 +20,7 @@ export default {
   'w.stagebegeleider': '~Y.v3rzt2vywyyvyw2tzs3q2oym0k0kxgwhtjshqhojmllkjmipiqisauiviwl0k5k ~Xw~Yizr3vz0uxuzs3owotn4oynwsvsu9vytvuuvtxt5rypt~Wos~Wmqppqmtbwizn!lsfnlornqpnspopoiroqorjtkxhwl ~Y;~Yl0r0vxwvyv1r2q2n+uwyztvzvwwuzs2qvps~Wor~Wmsnrpqqpsfuiwmyosn0kvlmfqfsbvcvkvo',
   'w.stageplek': '~Yz02t2yz0w3rzo5l4i5*ests75k6iussuq~X(s^qtK7RsBpStYrTpWsmpqnqVsMr~Wfsp>asouousuur7-dsnupvstur84kibmgpisfwfwj2l',
   'w.stagevergoeding': '~Xy2xrzt60xxw0vzszvtuuqwl1nzo8t6znusuvn$puntXlnpqosn0kmgrjhvfsiqemknjilhphqfskwgwixlymzo ~Y)~YV0r5y00vyt0qvsuqzozmuqwntoqlzsztx$yxuuuvzu5rupzps~Wmq~WqtpqqokrppdLmshpcnpqponpomsntqspuqxrolqjtkulxm2o1tywwzs0q0nxxxx2xrus$jsjonoknaoponqisornuiyhym',
-  'w.trakteren': '~Yb~X$7sxv13v0szxtuwoyets8m+k1sz(zvrumuqwstvrvywtvt0qspstyuqutvqvtvsw0r0qvqtjxNrooAtKpXsotNrklplsgulvqvpvsupurukopsitnymqnumuqvsutsvvs%jtbmloioppnpktmqklqooqmunwqsiwhxlznun',
+  'w.trakteren': '~Yb~X$7sxv13v0szxtuwoyets8m+k1sz/xukymrounwpusuwrvusuvtwszouqxstvpwtvqutwsuvsvs0pwputuw5qtpsNrppgbqxptUsVrSqXroprmg7psNropxbvqnnpmriujvpsrvpvswquusqspqlopqqskukwmroumxqvsuwruwwvz9ltbmloioppnpktmqklqooqmunwqsiwhxlznun',
   'w.verslag': '~X+$@u,q:v+rxvtuwutwm.p-n,xlvq0ytug8f4r7r+pvjtRqlupqqpcq~WotbqnoqoonpkrksQqMtMq~Wcsnxpsm',
   'w.voorbeeld': '~Yi:~Xysvtswvtsuq)s~X81pzszuxxuzs6typzotnzmvt3#xxuuvtus+ot~WAqqqrlgnjlmlmhkWoSoqrqrlvnnkGrsuwttwqvntjsr5o1o0mxty#wwtwwv2r2qs~Wpt~Wkqpqqcukvnwo$mrpsfnnnjopplrltormlqporntpvpsjvixmxounuq4ruswwsAqJrjtovo;s ~Y9~Y3dsowvv0~Xtsu1vwvwq6nslminbrbpmth',
 } as Record<string, string>;

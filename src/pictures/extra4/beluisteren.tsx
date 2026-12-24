@@ -14,7 +14,7 @@ export default {
       <Bust who="bram" x={44} y={126} scale={0.74} expr="thinking" tilt={8} bold reach={[{ side: 'r', pose: 'hold', x: 93, y: 97, rotate: 8, scale: 0.62, elbow: [90, 123], hold: <>
         {/* The sound, from the phone to his ear */}
         <Move kind="pulse" dx={10}>
-          <path d="M74 44A12 12 0 0 0 74 62M67 38A20 20 0 0 0 67 68" fill="none" stroke={PAL.sky} strokeWidth="4" />
+          <path d="M75 63A9 9 0 0 0 75 77M69 59A15 15 0 0 0 69 81" fill="none" stroke={PAL.sky} strokeWidth="4" />
         </Move>
         <g transform="rotate(8 93 60)">
           <rect x="79.5" y="29" width="30" height="58" rx="6" fill={PAL.slateDark} />

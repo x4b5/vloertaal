@@ -155,11 +155,13 @@ export default {
       <circle cx="102" cy="56" r="3.4" fill={PAL.slateDark} />
       <path d="M100.6 57H103.4L104.4 66H99.6Z" fill={PAL.slateDark} />
       {/* The key being tried, pointing at the keyhole; the other keys of the bunch hang from its ring */}
+      <g transform="translate(15 -1)">
       <circle cx="50" cy="72" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
       <Key x={46} y={88} rotate={100} s={0.7} />
       <Key x={54} y={86} rotate={68} s={0.7} />
       <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={63} />
+      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

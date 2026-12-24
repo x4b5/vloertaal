@@ -21,7 +21,7 @@ export default {
   'w.vochtlijst': '~YR7wsuttx+r8twtzztusur0r~X*sp?q2rtuo,r)n-Grpqm~WCr~Xtr]pyouku~V[rOqjmklpnqNsMq~WEsSsmwlwo>rukvo',
   'w.washandje': '~X{survtuwrupvnunsopnltl ~Y@yxrxutusxoxgztzr~X/oyouewrwovrus6s7ss]urMopcqopqntoup9ryvvyt<8sussurua~XslxjuTqasq2ptNsXqpprf~WgrlqkomkZ~Wpsovp0stgtquq:pwutvrw;qtMrnpnqmfnmmolrmsYgmlkolrjoppnsnsnuoxqpltlomrotovowsuvsuwtvvzl0o:rzrxtyi ~Y]6msmxwvxounro',
   'w.werkhoogte': '~Xs4wryttttwqyszp0nyvryyysvxy*rxo5s00stlvq~Ycqsbsnvovrvstvs:q#puntdsqvouuusvpvh08qvsuttxqtowqvowkumqnnplJs~Wqqpwnvmtmqnnpnroomrptmtpvq{qsR~Wkqoqomrltmpmsmfsotprnpqooqu?p*zuutuypwosmriqoqpsZqmqpsmroqqotPyVqVoroqlkpjqnoYuXvfuo5ouprlkgrgukuo ~Y]~Y)q*8spoigsnvonoqn ~Xu~ZKozvusrrq',
-  'w.wijkverpleegkundige': '~YL~X/4r3x0zw1w!r8o/m9z02ztwquptmuyvurqTukwnvq1iyo1ryt30xuuuuxr7vustqvmxp0ouluRre3s0ptcqLtMp~Wmtbqpqrosjza1f4jlnpmtm1eulphoHsfugwhyiyn',
+  'w.wijkverpleegkundige': '~YL~X/4r3x0zw1w!r8o/m9z02ztwquptmuxvursitnwnvq1krktnvqtrvqwtwruuusuwquxwytuutyq<pxouluVqmrpwqsUqJtMp~Wmtbqpqrosjza1f4jlnpmtm1eulphoHsfugwhyiyn',
   'w.zorgdossier': '~ZU!urtur!0svutvr1oxmtjqr7zrusutsvr1pxmtkrr5yrvtuxr1pwmtksr+q#qtc2nykt~WgrEsFpmnpmqYtRqPrRqNsEtlwnxq~Xyt=p&t5qyu',
   'w.zorgplan': '~Yd8~Xus:rwttttvwwtys-q~X>s-r>pxnxluPq~Wqs~WIqmpnlmnojqetEqSrQqNtRqatjuozo~Xtt',
 } as Record<string, string>;
