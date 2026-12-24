@@ -118,7 +118,6 @@ export default {
       <path d="M76 83.6Q93 81 110 83.6" fill="none" stroke={PAL.purpleLight} strokeWidth="1.6" />
       <path d="M83 84Q93 86 103 84L95 100Q93 102.4 91 100Z" fill={PAL.purpleLight} />
       <path d="M93 85.6L93.6 99" fill="none" stroke={PAL.purple} strokeWidth="1" opacity=".7" />
-      {[[80, 88.4], [106, 88.4], [80, 100.4], [106, 100.4], [88.6, 89], [97.4, 89]].map(([x, y]) => <circle key={x * 100 + y} cx={x} cy={y} r="1.1" fill={PAL.purpleLight} />)}
       </g>
     </g>
   ),

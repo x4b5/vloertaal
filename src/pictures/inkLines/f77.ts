@@ -5,7 +5,7 @@ export default {
   'w.afschrijven': '~Yg4vrvttusw,twsxvxzsxr~X>!VxoyxsuqtZ8yryu641ytqtq0uvu+x~X2!ruf*qsRhRefnjoospqhnpnkpivitgqmopoqqr>pwnvju~Woq~WlsWqjokinjretNqSrRqLsJtkvmzo-stkvp',
   'w.derving': '~Yj60sytxuwvxyy1uzrzq8m2nwmwjxjugsgpholnllnknipasjtkzg5f0n ~X1~YHwrvtsupxh0hvjumrnoqoumxlzm ~Y+~YXustvmzqxysxtwyu0r2p5n0mx;t;pvutvqzpwnsUsArCpHtLpVsgrnqpmrjsnupsn5msUrOsl4qwovt:tt<q%7vutsu$rlkngqatduluoxoyrslukun',
   'w.diepvries': '~Yx~Xyus~X!r9rtss#q~X.c$c8d/VsBpXtVrPpItpqqBsOqQ(I9Ttq!q~Xst5q',
-  'w.facen': '~Yf!~Xrt~X4qvstwr+s*q-r9&ptsstr]qtprSps&uusuq4pwnsYs~WfrLq~WqsMpMtnpomtcuovq2dsWr~WjxUul5h4qrIsnwp*s',
+  'w.facen': '~Yf!~Xrt~X4qvstwr+s,q{?u5tutssn:ozpslpPjfos<uusuq4pwnsmrIrOsGqAsLpMtnppnsbuovq2dsWr~WjxUul5h4qrIsnwp*s',
   'w.kassalade': '~Yi&[t{qtsw@u[pwjt0~Xtw/vvszq5pumt~WfsApLtJpRsmppoqZtmuowbwMwXjpontMvTtVtq4q~Xxt',
   'w.kassamedewerker': '~Yl~Xs0s3xzzu0u6s+p9l+uw317hxqvstpvq%rsss$1utwrwowq@pwluXsJqLs~Wnq~WHskopksQqXtltpwq%ssnqUVqoponqSriumvo1q)t8qwstttvrxq*qupunsZrq2r86q0ntl2fvllNqetcvfwhzl2m',
   'w.kasverschil': '~ZS^xt5st;3#ztrsoxnvlvguksWqaohmonpmuoyr4VrdUyXvour8s=q~X73rts39qtpsJpPtoqqpto3d4qrLr~WGM0Pw150tutuustp5sxssysttoxpuiwguZrXpfnlmolsptqxrocsnwo2q4Vplsovo~X#avovpxrvs~Xtfuo1r ~Xt~YGg+wqsqxpxpmf',

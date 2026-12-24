@@ -25,7 +25,7 @@ export default {
         nearArm={[[9, -9], [16, -15]]} farArm={[[6, -10], [16, -4]]}>
         <Move kind="fast" dy={-5} once>
         <g transform={`scale(${1 / S}) translate(${-HIP[0]} ${-HIP[1]})`}>
-      <g transform="translate(58 73) scale(.72) translate(-58 -73)">
+      <g transform="translate(58 73) scale(.52) translate(-58 -73)">
         {/* The pen: the big orange tip on the thigh, the yellow body, the blue cap */}
         <rect x="52" y="62" width="12" height="11" rx="2" fill={PAL.orange} />
         <rect x="59" y="62" width="5" height="11" rx="1.6" fill={PAL.orangeShade} />

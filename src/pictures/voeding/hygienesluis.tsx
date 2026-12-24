@@ -32,7 +32,7 @@ export default {
       <rect x="53" y="64" width="6" height="40" rx="1.2" fill={PAL.steel} />
       <path d="M48 47V50" stroke={PAL.sky} strokeWidth="2.4" />
       {/* Bram on his way in */}
-      <Figure who="bram" x={26} y={104} s={0.86} step={0.7} />
+      <Figure who="bram" x={26} y={104} s={0.86} step={0.3} near={[[15, -52], [25, -56]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

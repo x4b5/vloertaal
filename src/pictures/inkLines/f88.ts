@@ -17,7 +17,7 @@ export default {
   'w.order': '~Yd8*svtswuvt:q~YCthvpxqrftotq5rrnwiskyqwssyvwuq7sutstr/wsuws_q9qumuBrNsoppqqnqgqtnsGrQsRpVsmppnppposKq~WFsRrWsnwp6q~Xtt',
   'w.overslaan': '~Yd8~Xvs{qvttwutsvs_q~X;s:q;pwltKq~WHrVsmopnppqnrUV2oqpotbfkkklinjmZqawZwewjxm2k)gsTtmvq$s ~X!~X$ewfzj1m1p3t!v2uwxxvtskup82sTqRsP',
   'w.retourbon': '~Y)9wstvvttvv{&rtsy(8gtqutrvY7q@s>pufxN/oq~WopKtGpYsoqqoqWsNrXfOspup&s/qpendspwqnFsmsqwq&pxntrsu$n',
-  'w.ringscanner': '~Zk~X)4rutstq,r~Xxs^pvV4oq~Woreqoqqoq~V15i0m*s ~X*~YN~Xvswuuys1rxoxouosYrsx3swsuwrvqunupserpuotkqpqoojstwrvown1oxmunqnpotntlqopnsmrnopnimmqnqpwptprprpPrYtptrwuswxr.l_trmdroponqTtn',
+  'w.ringscanner': '~Zk~X)4rutstq,r~Xxs^pvV4oq~Woreqoqqoq~V15i0m*s ~X*~Yb~Xvrvtw0r7nxourvnxosirr0quptdroqonrjlrtwrvown1oxmunqmpptltmqppkslopnimmqnqpwptnrpQrXtptrwuswxr.l!ssWtn',
   'w.stapel': '~Yiw~Xvsuur^tus~Xrtstuq~YIpvS6oqUqWrHskropqosbpQqotoupsPqflqpntRqaqosoxnrJpoto(c',
   'w.stuk': '~ZQ~Xy1s2vtus1q[qvnurwm0wvrtr2u,r(u[otXrXrppsMuOs~WpspvorqnjpjnnriplrotnsSqpsozn ~X-~YJ^t~Xvptstup-s:r-V8PqBtRpJtopqoqPtnwqplroulzmolrktmxnolrkdsopro#b9s ~Yh~Yfrxpw0p0uvtrd ~YB~Yoptlwttvnvp ~Y1~Y#mvuyryqtur',
   'w.systeem': '~Yf!~Xrt~Xwpvtvttxs_q~X:oxluhs~WXqw$6rvttwq0qtnsErFskppmrlsnwp6qwVLr~WqpnnpmqPr~WfsKtltpxp&q_t',
