@@ -80,7 +80,8 @@ regels die we in de code aanhouden, en wat er al gedaan is.
 - **Startpagina (24 december 2026, keuze van de eigenaar: "te druk"):**
   - boven alleen de titel van het onderwerp met de streepjes, zonder tekening (Bram staat al bij de gele kaart);
   - alleen de les van nu is een kaart, over de hele breedte;
-  - de lessen erna zijn een rijtje nummers; een tik klapt de titels van alle lessen uit;
+  - "6 lessen" klapt de titels van alle lessen uit;
+  - de streepjes en de bolletjes in die lijst hebben dezelfde kleuren: groen is klaar, geel is de les van nu (zoals de kaart), grijs komt nog;
   - "Opnieuw beginnen" is een klein linkje;
   - het uitklaprijtje telt niet mee voor de max-3-regel (`scripts/max3/count.cjs`).
 

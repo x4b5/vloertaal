@@ -208,8 +208,8 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
 
   /**
    * The block's lessons (the owner, 24 December 2026: "too busy"): only the next one in sight, the
-   * big yellow card. The lessons after it are a row of numbers; a tap on that row folds out every
-   * lesson with its title, as calm rows.
+   * big yellow card. "6 lessons" under it folds out every lesson with its title, as calm rows, in
+   * the colours of the bar above: green done, yellow now, grey later.
    */
   const lessons = (unit: Unit) => {
     const u = unitIndex(unit);
@@ -262,7 +262,6 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
         {rows.length > 1 && (
           <details className="rb-more">
             <summary>
-              <span className="rb-dots" aria-hidden>{rows.filter((r) => r.state === 'later').map((r) => <span key={r.n} className="bay-marker">{r.n}</span>)}</span>
               <span className="rb-more-label">
                 <span dir="ltr">{rows.length}</span> <Bi text={uiCount('lessonsUnit', rows.length, lang)} />
                 <ChevronIcon size={18} />
@@ -315,7 +314,7 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
           <div id={`unit-${block.id.slice(2)}`} className={`rb-block ${marked === block.id ? 'rb-marked' : ''}`}>
             <UnitTitle unit={block} lang={lang} heading />
             {unitNlOnly(block.id) && <BeNote lang={lang} className="rb-be-note" />}
-            <BlockProgress unit={block} completed={completed} lang={lang} count={false} fresh={Boolean(justDone)} />
+            <BlockProgress unit={block} completed={completed} lang={lang} count={false} fresh={Boolean(justDone)} states={block.lessons.map((l) => homeLessonState(block, l.id, completed, access))} />
           </div>
           {!blockPlayable(block, completed, access) && <FullOnly lang={lang} onUpgrade={onUpgrade} big />}
           {lessons(block)}
@@ -511,14 +510,14 @@ function UnitTitle({ unit, lang, heading = false }: { unit: Unit; lang?: HelpLan
 }
 
 /** "2 / 4 lessons" with a thin line under the block's title. */
-function BlockProgress({ unit, completed, lang, count = true, fresh = false }: { unit: Unit; completed: Record<string, unknown>; lang?: HelpLanguage; /** Just back from a lesson: its piece is stamped once. */ fresh?: boolean; /** "1 / 3 lessons" beside the bar (the home: the bar only, the lessons under it show the rest). */ count?: boolean }) {
+function BlockProgress({ unit, completed, lang, count = true, fresh = false, states }: { /** The home: what each lesson is, so the piece of the next one is yellow like its card. */ states?: string[]; unit: Unit; completed: Record<string, unknown>; lang?: HelpLanguage; /** Just back from a lesson: its piece is stamped once. */ fresh?: boolean; /** "1 / 3 lessons" beside the bar (the home: the bar only, the lessons under it show the rest). */ count?: boolean }) {
   const n = blockDoneCount(unit, completed);
   const of = unit.lessons.length;
   return (
     <div className="rb-progress">
       <span className="sr-only" lang={saidLang(uiCount('lessonsUnit', of, lang))}>{n} / {of} {said(uiCount('lessonsUnit', of, lang))}</span>
       {/* One piece per lesson: how many there are, and how many are done, shows at a glance. */}
-      <span className="rb-bar" aria-hidden>{unit.lessons.map((l, i) => <span key={l.id} className={i < n ? `rb-bar-done ${fresh && i === n - 1 ? 'rb-bar-new' : ''}` : ''} />)}</span>
+      <span className="rb-bar" aria-hidden>{unit.lessons.map((l, i) => <span key={l.id} className={(states ? states[i] === 'done' : i < n) ? `rb-bar-done ${fresh && i === n - 1 ? 'rb-bar-new' : ''}` : states?.[i] === 'now' ? 'rb-bar-now' : ''} />)}</span>
       {count && <LessonCount unit={unit} completed={completed} lang={lang} showDone />}
     </div>
   );
