@@ -285,8 +285,11 @@ export default {
   'w.sollicitatiegesprek': () => (
     <g transform="translate(-13 -23) scale(1.22)">
       <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip />
+      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, under: (
+        <>
       <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
+        </>
+      ) }]} />
       <Table x0={6} x1={114} y={86} />
     </g>
   ),
@@ -348,8 +351,8 @@ export default {
   'w.solliciteren': () => (
     <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
-      {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
-      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 86, y: 96, rotate: -90, scale: 0.5, elbow: [106, 99] }]} />
+      {/* He takes the other edge of the sheet (6 December 2026) */}
+      <Bust who="henk" x={95} y={110} scale={0.58} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 80, y: 88, rotate: -56, scale: 0.42, mirror: true, elbow: [78, 104] }]} />
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}

@@ -84,8 +84,8 @@ export default {
       <path d={limb([59.4, 107], [73, 113], 12.4, 11)} fill={TRUI[0]} />
       <SitDog x={99} y={106} s={0.66} flip up />
       {/* His hand on the dog's head */}
-      <path d={limb([73, 113], [80, 92], 10.6, 9)} fill={TRUI[0]} />
-      <Hand pose="side" x={81} y={88} rotate={18} scale={0.48} skin={SKIN.henk} sleeve={TRUI} arm={12} />
+      <path d={limb([73, 113], [78, 82], 10.6, 9)} fill={TRUI[0]} />
+      <Hand pose="side" x={79} y={79} rotate={74} scale={0.5} skin={SKIN.henk} sleeve={TRUI} arm={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

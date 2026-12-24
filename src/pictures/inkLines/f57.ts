@@ -16,7 +16,7 @@ export default {
   'w.sealmachine': '~X$>[s$q*s:qtsstrxurutsvq-s,r80rtsstr9s!owd7d/bs~WmpFtPpQspqqSrb4bqWsQqQrZ1f5qyi ~Y_~YMk1otXrsu4r1sttq1xr ~Yc~YXtv4rrrpo ~YD~YYsv4qpo ~X6~YYr6xrxivowroo',
   'w.sensor': '~ZH~X5ysvvsurvov8qvsuvr<oxmsq<$tussus4pwntcrq,qtaroqqorPjqKt~V#qq-pthrppqOdqnppnretnvqxr(rpTtMpotp!e~X1qwitpvqvustqvpuvstpvqvusvnyqww3puotmqr&rwqudz~X%qrJPppqpmoqopposZsoupurtltquq3rpnsmum',
   'w.signaallamp': '~Yg41s4xyyw2t#p~X?t<$s+qutstp7K!~WirAsGqpprbrp;X8qqbsLqPs~WZwh0k3l',
-  'w.smeerpistool': '~Yo_-rvstttwr%4s1uywsusuqvk0r9vusur1zvvy+rtts]c/ps~WgsYppC1elqmrXrppsmioonsnqmunqototpuntqwsuZpnHtNpZsoumsnqpoovosnpomrDsntpvqutuvunuqwttt@q~Xtssoto ~Y>~X{pyou0>ssrksovorTzjlp ~Y9~YOp!yttr',
+  'w.smeerpistool': '~Yo_-rvstttwr%+uytvvtxpxlyr9vusur1zvvy+rtss^c/ps~WgsYppC7XtqxrsoeBp/l:mrXrppskpqquotlsTzF0Q0ZvpqkRpfsp~X%g=n4owstt1iuZpnGtKpcspumsnqponvmrooqorBunvqutuvunuqwttt@q~Xtssoto ~Y>~X{pyou0>ssrksovorTzjlp',
   'w.startknop': '~Ye~Xv1r2s1t1wywxxvwu08r8qtrsuq~X+f/b8c#ptmr~WqpHtKpRsppqXt~Wp&Jthvlvntjvi1h4l3o',
   'w.steeksleutel': '~Y@^0szt0wsuvsz9nxurstp0n0k2lxmvgvjtlrhoZ5V6U9qynyh5lvjujslqionoqpzg7kkiV2oprosl5Wxmzn0rzs5g/b(Wrjtivk2c0lzn',
   'w.tapepistool': '~Ys)3t4y=vvqxrxuwzsxpzf/g&kxjvlqlpnmpqkyjwjvlslrjpmz!q.t{rstr{f7h5psUsDpDtPpSsppqNsczh5Xtr4rrksptq7spYsdumsexe2c1i5j ~Y_~X3s3tovj',

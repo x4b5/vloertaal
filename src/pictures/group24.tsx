@@ -186,8 +186,11 @@ export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
   'w.voornaam': () => (
     <g>
-      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold />
-      <NameCard x={60} y={78} w={46} h={30} band={PAL.red} rot={-8} />
+      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.1, y: 106.0, rotate: 0, scale: 0.54, elbow: [96, 124], under: (
+        <>
+      <NameCard x={67} y={62} w={46} h={30} band={PAL.red} rot={-8} />
+        </>
+      ) }]} />
     </g>
   ),
 

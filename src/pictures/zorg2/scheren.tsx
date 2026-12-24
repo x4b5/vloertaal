@@ -11,7 +11,7 @@ export default {
       <Bust who="henk" x={56} y={150} scale={1.02} expr="pleased" bold />
       {/* Stubble on the cheek not yet shaved */}
       {[[30, 82], [34, 87], [29, 90], [36, 93], [32, 97], [40, 98], [27, 85]].map(([x, y], i) => (
-        <circle key={i} cx={x} cy={y} r="1.3" fill={PAL.steel} />
+        <circle key={i} cx={x + 15} cy={y - 3} r="1" fill={PAL.steel} />
       ))}
       <Move kind="from" dy={20}>
         <g transform="translate(3 15)">

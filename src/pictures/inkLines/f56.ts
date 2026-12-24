@@ -3,7 +3,7 @@ export default {
   'w.accuboor': '~Ym_~X2q0s0wwvuxu0s2p5n2mylujthru{7sxvtvr3pusur/pwnt~WAqkroqqoposYopqnrfsnuoxq7roZlrppnlqfsllqlpopnmXropopqoqiSsoqnoqltmtovq&srjumvp!rujxnxq',
   'w.aftekenen': '~ZY~X!vtttuusvqtg0j01stwxv#9yvspuqzuyusu~Xy/{53wttd>qtpsWh~WCIosdkqnoqhppukufuirgnZ&mxpsIrRrSqItoqqprZsk1g7Vsotp%Mupvr<t~Xyq#Yzh',
   'w.baksteen': '~X-~YJ^t~Xtp~X3ssur#q#Z7R/isZs~WDqEspqqntA{G',
-  'w.bevestigen': '~ZY/xrwswuxww0t4qxpzkzkvlseqs.r~Xxp;V/muoqEqtzqtnsJuooqhWqcqSsppqJsPq~WFrS*V~Xxt=p=t(q',
+  'w.bevestigen': '~ZY/xrwswuxww0t4qxpzkzkvlseqs.r~Xxp;V/muoq~Wlq$%stqtnuBppqlidZXpQsppqJsPq~WFrS*V~Xxt=p=t(q',
   'w.bitje': '~Y{@~Xruuuruqttvqti4f4h3psdlT2j)ZzWzN6cxmrVjbLpkvlzY>c2luq%g5m&2$gxd ~Ze~Y1wrwu0+p1pwluZybymrkoV0pwntltnphavi0muqut!htlvm$g',
   'w.boormachine': '~Yk)<t.qxrzvwwvyt0szq3qxl2mxlultfro(p(pvktq0nvr1n0kycyiuRwXsiqRjmpmmplrgvmym!lzq9r!v-4sinnqinoqomTkropooqnrftmuobrlplookXqopnlqlOslopltkvo-rslsnuoup!svlymzp',
   'w.cement': '~Yt~Xwxr1x1oyt0yxtvwt1uux:s{o+utxyyuwvuwt0rypt~WUspqqpsncr~WmscpSlmXp~Wlz~Wksouqtiwmznwmxpyrzvwnyo3s',

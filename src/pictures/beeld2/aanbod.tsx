@@ -26,7 +26,7 @@ export default {
   'w.aanbod': () => (
     <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13 -25) scale(1.22)">
       <Bust who="jada" x={28} y={106} scale={0.54} emotion="proud" bold reach={[
-        { side: 'r', pose: 'pinch', x: 50, y: 80, rotate: 30, scale: 0.4, elbow: [44, 100] },
+        { side: 'r', pose: 'pinch', x: 53, y: 84, rotate: 34, scale: 0.4, elbow: [44, 95] },
       ]} />
       <Bust who="henk" x={92} y={106} scale={0.54} expr="pleased" talk flip bold reach={[
         { side: 'l', pose: 'hold', x: 70, y: 84, rotate: -14, scale: 0.42, mirror: true, elbow: [80, 100], keep: true, hold: <JobCard x={48} y={42} s={0.95} /> },

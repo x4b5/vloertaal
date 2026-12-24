@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL } from '../kit';
+import { Move, PAL, Hand, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -19,6 +19,7 @@ export default {
           <rect x="94" y="85" width="15" height="10" rx="2" fill={PAL.sky} />
           <path d="M99 82V87M105 82V87M111 82V87" stroke={PAL.slate} strokeWidth="1.4" />
           <rect x="116" y="78" width="5" height="24" rx="2" fill={PAL.mist} />
+          <Hand pose="grip" x={106} y={99} rotate={10} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
         </g>
       </Move>
     </g>

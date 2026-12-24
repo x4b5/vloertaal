@@ -59,7 +59,7 @@ export default {
       <rect x="60" y="22" width="22" height="26" rx="4" fill={PAL.mist} />
       <rect x="72" y="22" width="10" height="26" rx="3" fill={PAL.steel} />
       {/* The hand round the grip and the lever */}
-      <Hand pose="grip" x={67} y={68} rotate={-76} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={26} />
+      <Hand pose="grip" x={56} y={67} rotate={78} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={110} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

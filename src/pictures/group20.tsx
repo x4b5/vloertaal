@@ -74,7 +74,8 @@ export default {
   // "de klant": the customer — Amina with a full orange shopping bag in her hand.
   'w.klant': () => (
     <g>
-      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold />
+      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 86, y: 92, rotate: 82, scale: 0.5, mirror: true, elbow: [60, 110], under: (
+        <>
       {/* The shopping bag in front of her, full: a baguette and a leek stick out */}
       <rect x="70" y="40" width="10" height="34" rx="5" fill={PAL.card} transform="rotate(-12 75 57)" />
       <path d="M78 52L80 46" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
@@ -86,6 +87,8 @@ export default {
       </Shade>
       <rect x="66" y="64" width="40" height="6" fill={PAL.orangeShade} opacity=".45" />
       <Shine d="M68 76L67 96" width={3} opacity={0.45} />
+        </>
+      ) }]} />
     </g>
   ),
 

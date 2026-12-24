@@ -901,19 +901,19 @@ export default {
   'w.ictafdeling': () => (
     <g>
       <Ground cy={108} rx={46} ry={4} />
-      <Bust who="amina" x={60} y={96} scale={0.62} expr="pleased" />
-      {/* Headset */}
-      <path d="M38 44Q38 22 60 22Q82 22 82 44" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
-      <rect x="33" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <rect x="78" y="40" width="9" height="15" rx="4" fill={PAL.slateDark} />
-      <path d="M37 54Q38 64 48 66" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" strokeLinecap="round" />
+      <Bust who="amina" x={60} y={92} scale={0.66} expr="pleased" />
+      {/* The headset, close on the headscarf, the microphone at her mouth */}
+      <path d="M43.4 43Q42.6 18.6 60 18.6Q77.4 18.6 76.6 43" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
+      <rect x="40" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
+      <rect x="72.6" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
+      <path d="M43.6 50Q45 57.6 54 57.4" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* The laptop, seen from the back */}
       {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
-      <Shade color={PAL.steel} opacity={1} at={[104, 88, 10, 30]}>
-        <path d="M22 70Q22 66 26 66H94Q98 66 98 70L100 104H20Z" fill={PAL.mist} />
+      <Shade color={PAL.steel} opacity={1} at={[98, 92, 10, 26]}>
+        <path d="M28 80Q28 76 32 76H88Q92 76 92 80L94 104H26Z" fill={PAL.mist} />
       </Shade>
       <rect x="14" y="102" width="92" height="6" rx="3" fill={PAL.steel} />
-      <Gear x={60} y={85} r={11} color={PAL.sky} hole={PAL.mist} />
+      <Gear x={60} y={90} r={9} color={PAL.sky} hole={PAL.mist} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

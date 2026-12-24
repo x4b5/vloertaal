@@ -307,7 +307,7 @@ export default {
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
   'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-13.4, -61], [-7.6, -51]]} />;
+    const thief = <Figure who="stranger" x={70} y={112} s={1.04} step={0.15} left near={[[-12, -60], [-7.4, -51.6]]} trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-13.4, -61], [-7.6, -51]]} />;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -331,7 +331,7 @@ export default {
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>
           <Tin x={72} y={55} w={13} h={18} />
-          <Fingers x={78.5} y={53} s={0.5} skin={SKIN.henk} />
+          <Fingers x={78.5} y={57} s={0.5} skin={SKIN.henk} />
         </Move>
         <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.6" paintOrder="stroke" />
       </g>

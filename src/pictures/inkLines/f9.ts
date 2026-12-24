@@ -13,7 +13,7 @@ export default {
   'w.lunchpauze': '~ZB72twtwvyyuzsyr2m1hyivvsss2.x)xrttr3o$m&pwnvlsGsEpMtUrZpkqnlnfoKpmrftpxrtlvdqpulqlqjtmuovqtjsq~YZrhmllmfrfvhyi1l',
   'w.morgen': '~X<*urwvtvsw/s{rrltnwovrustut0$qwszwyztyrxq~X>s;q8n0nwmujtZqVsIq~WpsRqlplomnpnpmqesLq~WHsdxhzlxp$qslsoup',
   'w.pauze': '~Yb0trwtwztzryqxi6pysyv07qojshtjyhukqnmkqntmvqvswwv3rxpxl4pxryw0!w2vuws51uyuxxw0tzs1p2o0nxmwiviuq1oynwhwgsCpZsiplmnjqimumrTrmropmqlmrpspwqtiulvnymxp2syuxxsMqGtnvoxp6onjqhui0brklerptn ~ZQ~Ynr<xnuntmqgpnoo',
-  'w.pijn': '~YG~X4xrutvutuwuz1w70tuwpybvv8rxo7j7u1zw9vuntqumwq0vxysvoutuwowusupuf4r(FtJp~WXsppuKvhwmvp3otqur7lqallmhopnmokrntnplkpopqlunwptcxfykvoulwp',
+  'w.pijn': '~YG~X4xrutvutuwuz1w70tuwpybvv8rxo7j7u1zw%xzvwww2t,rupsFtMp~WTspqpnrnwdtfvh0k3otqur7lqallmhopnmokrntnplkpopqlunwptcxfykvoulwp',
   'w.roosterapp': '~Y54xs0v10w0w[4~X[v~Xtn1lvltByFviqejnnnipWmQpVnXpPnTparivjvmzo,n!n',
   'w.rusttijd': '~YO1xquttuq2zuxxvyt0rypxk1wwrvotpqllfukqkpmxospqpoxkkholrmslvhxm2lreup ~ZH*urvttz0uyww2t1wttuqumvkspsXthsfpoqrqjpnopotowpsjujunxm1ntk 4~YGzrvtstr9tkvkwnxpzsvt8s5x00zrts1n8r6t$y4t7l0tyvvx0svvq%t)q$qvpuhsnppf~V:qMtIpVsq0pvosjsoqomsZqOsSqMshto',
   'w.telaat': '~Y.$0rttr1zs1wyvyyy4u3r3n5l3lwz1surunuoqgfgviserdnh2nsoronsn0gmmmimdqisjslviwjylxm1nzqrg ~X(~X>5rwt12uwuyt1yttvrtpwbtt9p4m2mxsxtu(z0xvxtxv%qwpsJpbs~WSrppsVtkviwmxo(lsanlnhnoolrnslrmkpplrptoxpuewixmxpum',
@@ -23,5 +23,5 @@ export default {
   'w.weekrooster': '~Xz4[s.q~Xss~Xrqwttwr$s-q~X4r/owosds~WAqGst1vusvpujtrvrxqyozpuru7wyvuyr6GtJqpprfukyn7mtmqnmioppmsjnqpmtouquiuncqoppoq~WHsOrVsnvp',
   'w.werkdag': '~Y.43rzs2vzwyyw0w2u3q2pzk3l0lwluluftesjqkohlkklilfpjrktewevlzjym3n ~X=~X(5rutwyxxvwu0t1zuuvozbtr+n/ozmxs1:1yqytsppkopposFqeqosp$d6s,p%suur@s9owY2msrtosbxhukstth%nynvSsMp~WntHqpksetjwjxlyo/nzosqsgrkllngnoojqmtmqklpoormtnxqvcwixlznvl',
   'w.wijziging': '~X$~Xs~Xts~X_q6sxutws+q~X=s<q7ovmtBr~WgqKtJpSsmpppqnqUsNq~V?umvp#q',
-  'w.ziek': '~ZU~X$usuwz7syp0mvltnrmonnpjug ~YZ~X&1s3wyxw2v3r5q7n/_5wvtvrvoxnvamxyv0u@rt~WctPpIsppsjtUgncZkenhqjrfvhyi/Zrkrp1qvsst1nxfzj0m ~X?~YkquT&36wz0fulpdqY',
+  'w.ziek': '~ZU~X$usuwz7syp0mvltnrmonnpjug ~YZ~X&1s2vxwwzw4t3q9n!5wvwsvn3sv0wwxtvu1t<ptXqItRqGrpqritUgndbnljYqZtivk&Urkrp1qvsst1nxfzj0m ~X?~YkquT&36wz0fulpdqY',
 } as Record<string, string>;

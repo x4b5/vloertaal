@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.kl.bak': '~Y8~X6:s:qvtsvq~X[s&ovc2d4munp~WZqasasQpZsmppnrhtOq~Wfrlppqospxl(Vup~X7s',
-  'w.kl.boer': '~ZP)wruws!p#1qtpsDsovptrvtsus>p0mxnsnshrt*q&s*p)t*quotmsoqomsFpLs~WUeqszpvgxcvatqws+n7i6t21rvpxssstvyyw5t/r8otUsLpAtlqqmuVrftiwkwnsntpwpvuzrtZmknhnopmqksmrheoVjmnpivmyo1o5pwfyi0n0p9s3uyvwvuxvz4u3vohrcsWsoupvsuvr]uu1rqAso',
+  'w.kl.boer': '~ZP)wruws!p#1qtpsDsovptrvtsus>p0mxnsnshrt(q)s%twuutyqwkws<pvmtmqpoqmn9puoubqlnosasEp~WotpqqpuMrltiwkwnsntpwpvuzrtZmknhnopmqksmrheoTipqpnqktowozo/nwfyi0n4o7t5wxvuwx24u3vohrcsWsoupvsuvr]uu1rqAso ~Y_~X]rzpvoujuiuUuqws+n7i6s0st1rvpxssstvxxvzut00wenmsnsotqwstpsl1ir~WKir',
   'w.kl.buur': '~X+_vrvu.:yl4nxrytxuwux3u5q#l$wy2y6n1quXqnsksoupmkjarntovqxxsdqgsoupvssnvovsuvurustvrvwsuwm9p4l4vtszqvqrp)ozlzwxswtsuttxpvmtrswusxpwntrzqtpsUqppriq0ptUrqpqjqzptVsooouVqppqiq0ptVrpqqnqvptVrpqqpsiprs0ptUspqqprhomsotnrnpnrotmslvmsRr~Welrnqpnrpso2f/Z5c',
   'w.kl.deur': '~Yd8~X8swtuvs/p.t~X<p)s90tuurxpxmt~WSq~WlsSqmopjtnsq1pp~WLtNp~WTtntowp.t',
   'w.kl.duur': '~Xu$vtstm5pxr0u3+Zxp~Xt2<w>1-vxuwuvzs0l.m!m-l+owmwntkr~WGZ~WTdnqpphSYDrmtnrotm&VogrcvYum',

@@ -1,18 +1,10 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Move, PAL, Shade } from '../kit';
+import { MokInHanden } from '../handen';
+import { Move, PAL, SKIN } from '../kit';
 
 /** A rising curl of steam (a wavy line) from (x, y) upwards. */
 const steam = (x: number, y: number) => `M${x} ${y}q-4 -4 0 -8t0 -8t0 -8`;
-
-const MUG = (
-  <g>
-    <Shade color={PAL.orangeShade} opacity={1} at={[89, 102, 5, 14]}>
-      <rect x="67" y="87" width="22" height="24" rx="4" fill={PAL.orange} />
-    </Shade>
-    <ellipse cx="78" cy="87.6" rx="10" ry="2.4" fill={PAL.brown} />
-  </g>
-);
 
 export default {
   // "opwarmen": to warm up (in a warm place, after working in the cold) — Jada in her thick navy thermal
@@ -28,11 +20,9 @@ export default {
       <path d="M33 16V54M14 35H52" stroke={PAL.mist} strokeWidth="3" />
       <path d="M23 25V33M19 29H27M20.2 26.2L25.8 31.8M25.8 26.2L20.2 31.8" stroke={PAL.white} strokeWidth="1.6" />
       {/* Jada in her thermal jacket, the warm mug between both hands, the arms from her shoulders */}
-      <Bust who="jada" x={62} y={122} scale={0.76} expr="pleased" bare trui={[PAL.navyLight, PAL.navy]} reach={[
-        { side: 'l', pose: 'side', x: 63, y: 111, rotate: 12, scale: 0.5, elbow: [44, 124], hold: MUG, keep: true },
-        { side: 'r', pose: 'side', x: 93, y: 111, rotate: -12, scale: 0.5, mirror: true, elbow: [100, 124] },
-      ]} />
-      <g transform="translate(62 90) scale(1.16) translate(-70 -76)">
+      <Bust who="jada" x={62} y={120} scale={0.76} expr="pleased" bare trui={[PAL.navyLight, PAL.navy]} />
+      <MokInHanden x={62} y={107} s={0.9} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navy]} color={[PAL.orange, PAL.orangeShade]} elbow={[30, 17]} />
+      <g transform="translate(62 93) scale(1.2) translate(-70 -76)">
       {/* The knitted hat */}
       <path d="M53 40Q53 18 70 18Q87 18 87 40Z" fill={PAL.red} />
       <path d="M77 20Q87 24 87 40H78Z" fill={PAL.redShade} />
@@ -42,7 +32,7 @@ export default {
       </g>
       {/* The steam from the drink */}
       <Move kind="rise" dy={14}>
-        <path d={`${steam(88, 82)}${steam(97, 80)}`} fill="none" stroke={PAL.line} strokeWidth="3" />
+        <path d={`${steam(96, 84)}${steam(105, 82)}`} fill="none" stroke={PAL.line} strokeWidth="3" />
       </Move>
     </g>
   ),

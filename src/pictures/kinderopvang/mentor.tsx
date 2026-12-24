@@ -14,16 +14,16 @@ export default {
           shoulders (6 December 2026) */}
       <Bust who="amina" x={45.9} y={116} scale={0.76} expr="pleased" bold reach={[
         { side: 'r', pose: 'side', x: 88, y: 112, scale: 0.4, elbow: [76, 108] },
-        { side: 'l', pose: 'side', x: 20, y: 110, rotate: 72, scale: 0.44, mirror: true, elbow: [8, 114], hold: <>
+        { side: 'l', pose: 'side', x: 9, y: 113, rotate: 78, scale: 0.4, mirror: true, elbow: [8, 119], hold: <g transform="translate(-3 25) scale(0.8)">
           <rect x="10" y="66" width="34" height="42" rx="3" fill={PAL.orangeShade} />
           <rect x="8" y="64" width="34" height="42" rx="3" fill={PAL.orange} />
           <rect x="14" y="70" width="22" height="20" rx="2" fill={PAL.white} />
           <ChildBust x={25} y={90} scale={0.21} age="toddler" skin={SKIN.bram} hair="short" tone="light" shirt={[PAL.yellow, PAL.yellowShade]} bold />
           <path d="M14 96H36M14 101H30" stroke={PAL.white} strokeWidth="2.2" />
-        </> },
+        </g> },
       ]} />
       <ChildBust x={88.6} y={120} scale={0.52} age="toddler" skin={SKIN.bram} hair="short" tone="light" shirt={[PAL.yellow, PAL.yellowShade]} />
-      <Fingers x={103} y={108} turn={26} s={0.8} skin={SKIN.amina} />
+      <Fingers x={103} y={108} turn={26} s={0.66} skin={SKIN.amina} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

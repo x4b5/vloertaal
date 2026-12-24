@@ -12,12 +12,9 @@ export default {
   // not a mark. No tick. ("het beoordelingsgesprek": Henk holds up a sheet with stars, Jada listens.)
   'w.functioneringsgesprek': () => (
     <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-15 -26) scale(1.25)">
-      <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={91} y={100} scale={0.5} expr="pleased" talk bold flip />
-      {/* The table */}
-      <Voorkant x0={11} x1={109} y={96} floor={109} />
-      <rect x="6" y="90" width="108" height="9" rx="3" fill={PAL.wood} />
-      <rect x="6" y="90" width="108" height="3.5" rx="1.75" fill={PAL.card} />
+      <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 34.8, y: 86.0, rotate: 52, scale: 0.38, elbow: [42, 97], under: (
+<>
       {/* The sheet, standing up between them: a stepped line going up, and a seedling */}
       <g transform="translate(12.6 16.2) scale(0.82) rotate(-3 60 66)">
         <rect x="43" y="46" width="34" height="44" rx="2" fill={PAL.paperShade} />
@@ -29,6 +26,12 @@ export default {
         <path d="M70 82V75" stroke={PAL.green} strokeWidth="1.8" />
         <path d="M70 77Q66 76 65.4 72.6Q69 72.6 70 76ZM70 75.4Q71 72 74.6 71.6Q74.4 75 70 75.4Z" fill={PAL.green} />
       </g>
+</>
+) }]} />
+      {/* The table */}
+      <Voorkant x0={11} x1={109} y={96} floor={109} />
+      <rect x="6" y="90" width="108" height="9" rx="3" fill={PAL.wood} />
+      <rect x="6" y="90" width="108" height="3.5" rx="1.75" fill={PAL.card} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

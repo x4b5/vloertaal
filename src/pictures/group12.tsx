@@ -540,17 +540,20 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={128} scale={0.62} expr="pleased" />
-      <Move kind="show" once>
-        <Bulb cx={94} cy={30} r={12} />
-      </Move>
+      <Bust who="amina" x={56} y={128} scale={0.62} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
+        <>
       {/* Open book held in front of her */}
-      <Move kind="from" dy={18}>
+      <g>
         <path d="M22 92L56 98V122L22 116Z" fill={PAL.redShade} />
         <path d="M90 92L56 98V122L90 116Z" fill={PAL.red} />
         <path d="M25 88Q42 86 56 94V116Q42 108 25 110Z" fill={PAL.white} />
         <path d="M87 88Q70 86 56 94V116Q70 108 87 110Z" fill={PAL.paperShade} />
         <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      </g>
+        </>
+      ) }, { side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126] }]} />
+      <Move kind="show" once>
+        <Bulb cx={94} cy={30} r={12} />
       </Move>
     </g>
   ),

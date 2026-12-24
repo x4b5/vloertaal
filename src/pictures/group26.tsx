@@ -81,9 +81,9 @@ function BellyView() {
       <Ground cx={58} cy={107} rx={34} ry={3.6} />
       <Pose who="jada" x={52} y={60} s={1.08} lean={14} tilt={4} emotion="pain"
         near={[[5, 21], [1, 40]]} far={[[1, 21], [-5, 40]]}
-        nearArm={[[15, -11], [9.6, -8.6]]} farArm={[[18, -13], [11, -11]]} />
+        nearArm={[[4, -15], [12.6, -6]]} farArm={[[9, -15], [15, -10]]} />
       {/* Where it hurts */}
-      <Motion x={72} y={50} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
+      <Motion x={76} y={52} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
     </g>
   );
 }

@@ -11,11 +11,9 @@ export default {
       {/* The evening: a crescent moon */}
       <path d="M66 10A13 13 0 1 0 74 34A10 10 0 1 1 66 10Z" fill={PAL.yellow} />
       <g transform="translate(-12 -21) scale(1.2)">
-        <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold />
         <Bust who="henk" x={88} y={104} scale={0.56} expr="pleased" talk flip bold />
-        {/* The table */}
-        <rect x="6" y="92" width="108" height="14" rx="3" fill={PAL.card} />
-        <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
+        <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 32.1, y: 90.3, rotate: 52, scale: 0.4, elbow: [48, 103], under: (
+<>
         {/* The child's drawing on the table */}
         <g transform="rotate(-4 60 82) translate(6 14.4) scale(0.9)">
           <rect x="40" y="66" width="40" height="30" rx="2" fill={PAL.paperShade} transform="translate(0 2.5)" />
@@ -27,6 +25,11 @@ export default {
           <rect x="52" y="85" width="4" height="7" fill={PAL.white} />
           <path d="M44 93H76" stroke={PAL.leaf} strokeWidth="2.4" />
         </g>
+</>
+) }]} />
+        {/* The table */}
+        <rect x="6" y="92" width="108" height="14" rx="3" fill={PAL.card} />
+        <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
       </g>
     </g>
   ),

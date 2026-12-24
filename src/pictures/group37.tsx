@@ -5,7 +5,7 @@ import type { Expr } from '../components/Faces';
 import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Tick, Cross, type Pt } from './kit';
 import { HardHat } from './gear';
 import { BUST_TORSO } from './kit';
-import { Figure } from './bust';
+import { Figure, Bust } from './bust';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -154,21 +154,16 @@ export default {
   // between her pinching fingers and his, and a blue arrow from her to him over it.
   'w.doorgeven': () => (
     <g>
-      <Shoulders who="jada" x={35.8} y={70} s={0.56} />
-      <Head who="jada" x={35.8} y={70} s={0.56} collar />
-      <Shoulders who="henk" x={84.2} y={70} s={0.56} />
-      <Head who="henk" x={84.2} y={70} s={0.56} collar />
-      <CurveArrow from={[44, 36]} to={[78, 36]} bend={10} color={PAL.sky} width={6} head={10} />
-      <Move kind="from" dx={-22} dy={2} once>
-        <g>
-          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
-          <rect x="49" y="70" width="22" height="30" rx="1.5" fill={PAL.white} />
-          <path d="M53.4 77.6H66.6M53.4 84.6H66.6M53.4 91.6H62.6" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        </g>
-      </Move>
-      {/* Her fingers on the left edge, his on the right (the kit's pinch) */}
-      <Hand pose="pinch" x={28} y={104} rotate={60} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={24} />
-      <Hand pose="pinch" x={92} y={104} rotate={-60} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={24} mirror />
+      <CurveArrow from={[42, 26]} to={[78, 26]} bend={10} color={PAL.sky} width={6} head={10} />
+      {/* Both arms from the shoulders, a hand on each side of the sheet */}
+      <Bust who="henk" x={95} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'l', pose: 'pinch', x: 82, y: 100, rotate: -52, scale: 0.44, mirror: true, elbow: [78, 119] }]} />
+      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 38, y: 100, rotate: 52, scale: 0.44, elbow: [42, 119], under: (
+        <Move kind="from" dx={-10} dy={2} once>
+          <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
+          <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.white} />
+          <path d="M53.4 75.6H66.6M53.4 82.6H66.6M53.4 89.6H62.6" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+        </Move>
+      ) }]} />
     </g>
   ),
 
@@ -291,10 +286,10 @@ export default {
         {/* The spanner in his hand (drawn in card units), its open end round the nut */}
         <g transform={`scale(${1 / 0.86}) translate(-28 -105)`}>
           <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
-            <path d="M44 56.4L57 55.2" stroke={PAL.steelDark} strokeWidth="7.4" />
-            <path d="M44 56.4L57 55.2" stroke={PAL.silver} strokeWidth="4.6" />
-            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.steelDark} strokeWidth="6.4" />
-            <path d="M72.5 46.2A10 10 0 1 0 72.5 62.8" fill="none" stroke={PAL.silver} strokeWidth="3.8" />
+            <path d="M42 56.6L60 55" stroke={PAL.steelDark} strokeWidth="7" />
+            <path d="M42 56.6L60 55" stroke={PAL.silver} strokeWidth="4.4" />
+            <path d="M75 47L66 44Q56 46 56 54.6Q56 63 66 65L75 62L70 58.6H62.6V50.4H70Z" fill={PAL.silver} stroke={PAL.steelDark} strokeWidth="1.8" />
+            <path d="M62.8 50.6H70.6L73 54.5L70.6 58.4H62.8Z" fill={PAL.slateDark} />
           </Move>
         </g>
       </Figure>

@@ -1,8 +1,6 @@
 import type { JSX } from 'react';
 import { Bust, StrangerBust } from '../bust';
-import { Hand, Move, PAL, SKIN } from '../kit';
-import { tube } from '../leven/vorm';
-import { HardHat } from '../gear';
+import { Move, PAL, CurveArrow } from '../kit';
 
 /** A gold coin, seen a little from the side. */
 const coin = (x: number, y: number) => (
@@ -20,18 +18,16 @@ export default {
   // On the intro card the coin goes from her hand into his (once: she pays him).
   'w.tussenpersoon': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The middleman: his far arm, bent, holds up the hard hat, the other hand open for the money */}
-      <StrangerBust x={82} y={124} scale={0.58} />
-      <path d={tube([[101, 108], [112, 86], [105, 58]], [[0, 10], [0.5, 9.4], [1, 7]], { round: true })} fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-      <HardHat x={101} y={46.5} s={0.34} />
-      <Hand pose="grip" x={105} y={56} rotate={-10} scale={0.44} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={8} />
-      <Hand pose="side" x={84} y={113} rotate={-86} scale={0.5} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={30} />
-      {/* The coin, going from her fingers into his hand */}
-      <Move kind="slow" dx={-6} dy={-8} once>
-        {coin(66, 102)}
+      {/* The two who find each other through him, on either side, and he between them, in front */}
+      <Bust who="jada" x={23} y={112} scale={0.52} expr="pleased" bold />
+      <Bust who="bram" x={97} y={112} scale={0.52} expr="pleased" flip bold />
+      <StrangerBust x={60} y={122} scale={0.56} expr="pleased" />
+      <CurveArrow from={[24, 42]} to={[53, 40]} bend={12} color={PAL.sky} width={5} head={9} />
+      <CurveArrow from={[67, 38]} to={[95, 40]} bend={12} color={PAL.sky} width={5} head={9} />
+      {/* The coin he earns with it */}
+      <Move kind="slow" dy={-6} once>
+        {coin(60, 46)}
       </Move>
-      {/* Jada, who pays: her fingers just letting go of the coin */}
-      <Bust who="jada" x={26} y={124} scale={0.5} expr="neutral" reach={[{ side: 'r', pose: 'side', x: 47, y: 98, rotate: 72, scale: 0.42, elbow: [37, 111] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
