@@ -640,9 +640,7 @@ h2 { font-size: 1.25rem; }
   .bay-char .ch { height: 96px; width: auto; }
   .bay-now .bay-title { font-size: 1.3rem; }
 }
-/* Below "Herhaal vandaag": the block without its picture and its done lessons, and a lower
-   current card, so Start is in view on a 360×640 phone (also with large text). */
-.rb-tight .rb-pic, .rb-tight .bay-done { display: none; }
+/* Below "Herhaal vandaag": a lower current card, so Start is in view on a 360×640 phone (also with large text). */
 .rb-tight .bay-now .bay-card { min-height: 0; padding-block: 14px 14px; }
 .rb-tight .bay-start { margin-top: 10px; }
 
@@ -2275,13 +2273,12 @@ svg.emoji-xl { width: 140px; height: 140px; }
 
 /* Back on the path after a lesson: a short highlight. The done check fades in, then the next
    lesson's card swells once to 1.02 and back (400 ms, ease-in-out); nothing bounces. */
-.bay-arrived .bay-marker { animation: bay-stamp 0.24s 0.3s var(--ease-out) both; }
+.rb-bar-new { animation: bay-stamp 0.24s 0.3s var(--ease-out) both; }
 @keyframes bay-stamp { from { opacity: 0; } }
 .bay-pop .bay-card { animation: bay-pop 0.4s 0.6s ease-in-out both; }
-.bay-pop .bay-marker { animation: bay-stamp 0.24s 0.6s var(--ease-out) both; }
 @keyframes bay-pop { 50% { transform: scale(1.02); } }
 @media (prefers-reduced-motion: reduce) {
-  .bay-arrived .bay-marker, .bay-pop .bay-card, .bay-pop .bay-marker, .stat-streak .flame-icon-lit { animation: none; }
+  .rb-bar-new, .bay-pop .bay-card, .stat-streak .flame-icon-lit { animation: none; }
 }
 
 /* Result: Continue fades in after a moment (stray taps from the last exercise are ignored). */
@@ -4178,6 +4175,30 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .home3 .rb-current .full-only-note { margin-top: 12px; }
 /* "Other topic": the one link to All topics, under the block or the suggestions. */
 .rb-other { margin-top: 18px; }
+/* The home's block (24 December 2026, "too busy"): the title with its bar, the yellow card over the
+   full width, and the other lessons as a row of numbers that folds out into their titles. */
+.home3 .rb-block > .rb-titles { padding-bottom: 0; grid-column: 1 / -1; }
+.home3 .bay-now { margin-top: 14px; }
+.bay-head { display: flex; align-items: baseline; gap: 10px; }
+.bay-n { flex: none; font-family: var(--stencil); font-size: 1.5rem; font-weight: 600; line-height: 1; }
+.rb-more { margin-top: 18px; }
+.rb-more > summary {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 48px; justify-content: center;
+  list-style: none; cursor: pointer; color: var(--muted); font-weight: 500;
+}
+.rb-more > summary::-webkit-details-marker { display: none; }
+.rb-more > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
+.rb-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
+.rb-dots:empty, .rb-more[open] .rb-dots { display: none; }
+.rb-dots .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; color: var(--muted); border: 2px solid var(--line); }
+.rb-more-label { display: inline-flex; align-items: center; gap: 6px; }
+.rb-more-label .icon { flex: none; color: var(--ink-3); rotate: 90deg; }
+.rb-more[open] .rb-more-label .icon { rotate: -90deg; }
+.rb-more-label .icon:dir(rtl) { rotate: -90deg; }
+.rb-more[open] .rb-more-label .icon:dir(rtl) { rotate: 90deg; }
+.bay-here .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; background: var(--yellow); color: var(--on-yellow); }
+.bay-here .bay-card { min-height: 44px; padding-block: 6px; background: transparent; border-color: transparent; }
+.rb-lessons .bay-here .bay-pic { width: 36px; height: 36px; margin-block: -4px; }
 /* A lesson stopped halfway: "Start again" under its Continue card (the home's third choice). */
 .bay-restart {
   grid-column: 2; justify-self: stretch; justify-content: flex-start; gap: 10px; margin-top: 8px;
@@ -4189,6 +4210,14 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .bay-restart-label { font-size: 1.02rem; font-weight: 600; }
 .bay-restart-label .bi-help { --help-size: 0.8em; font-weight: 500; }
 .bay-restart-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
+/* On the home it is a small link, not a card: it is rarely needed. */
+.bay-now > .bay-restart {
+  display: flex; margin: 4px auto 0; min-height: 44px; padding: 6px 12px; gap: 8px;
+  background: none; border-color: transparent; color: var(--muted); box-shadow: none;
+}
+.bay-now > .bay-restart .icon { width: 18px; height: 18px; color: var(--ink-3); }
+.bay-now > .bay-restart .bay-restart-label { font-size: 0.95rem; font-weight: 500; }
+.bay-now > .bay-restart .bay-restart-nl { display: none; }
 /* "Start again" tapped: the question, then the same button once more and "Annuleren". */
 .bay-restart-ask { grid-column: 2; display: flex; flex-direction: column; gap: 8px; margin-top: 8px; }
 .bay-restart-ask .bay-restart { margin-top: 0; width: 100%; }

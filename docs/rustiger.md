@@ -77,6 +77,13 @@ regels die we in de code aanhouden, en wat er al gedaan is.
   - **Donker:** signaalgeel; een zachte gloed om de hoofdknop en de les van nu.
   - De tekens staan alleen op de rand van een scherm: nooit achter tekst of een oefening, niets om op te tikken, niets beweegt.
 
+- **Startpagina (24 december 2026, keuze van de eigenaar: "te druk"):**
+  - boven alleen de titel van het onderwerp met de streepjes, zonder tekening (Bram staat al bij de gele kaart);
+  - alleen de les van nu is een kaart, over de hele breedte;
+  - de lessen erna zijn een rijtje nummers; een tik klapt de titels van alle lessen uit;
+  - "Opnieuw beginnen" is een klein linkje;
+  - het uitklaprijtje telt niet mee voor de max-3-regel (`scripts/max3/count.cjs`).
+
 ## Hoe we meten
 
 - **Voor en na:** schermafbeeldingen van dezelfde schermen.
