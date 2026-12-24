@@ -165,8 +165,9 @@ if (import.meta.env.PROD && 'serviceWorker' in navigator) {
     void Promise.all([langBoot, workBoot, regionBoot, picsAll, beBoot]).then(() => window.setTimeout(() => { refreshOfflineShell(); }, 3000));
     // The help language's file may have loaded before the service worker ran: let it keep a copy.
     navigator.serviceWorker.ready.then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
-    // The big file of word pictures may come after that on a slow line: a copy of it too.
-    void picsAll.then(() => navigator.serviceWorker.ready).then(warmLanguageCache).catch(() => {});
+    // The big file of word pictures may come after that on a slow line: a copy of it too
+    // (as late as the one above, so it never competes with the first screen).
+    void picsAll.then(() => navigator.serviceWorker.ready).then(() => window.setTimeout(warmLanguageCache, 1500)).catch(() => {});
     // The emergency phrases of the language course, for offline (not in the work-rules track).
     const saved = loadProgress();
     if (saved.onboarded && saved.helpLang !== 'nl') navigator.serviceWorker.ready.then(() => window.setTimeout(() => { void warmPhrases(saved.voice ?? null); }, 6000)).catch(() => {});
