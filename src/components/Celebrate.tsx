@@ -135,7 +135,7 @@ const OUTFITS: Record<HeadId, Outfit> = {
  * A hand's size against the arm (12 December 2026): the thumb up was nearly as big as the head and
  * read as a lump, and the hanging flat hands as long leaves. About as long as the face now.
  */
-const HAND_SIZE: Record<HandPose, number> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
+const HAND_SIZE: Record<HandPose, number> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, slaap: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
 
 /** `flip` puts the thumb on the other side of the forearm. */
 type ArmSpec = { a: number; e: number; hand: HandPose; flip?: boolean };

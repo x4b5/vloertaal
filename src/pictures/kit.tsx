@@ -185,7 +185,7 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
  * Hands
  * ---------------------------------------------------------------------------------------- */
 
-export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip';
+export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap';
 
 /** Where the thing held by `Hand pose="pinch"` goes, and the middle of the bar of pose "grip", in the hand's own box. */
 export const PINCH: Pt = [9, -37];
@@ -253,6 +253,7 @@ const FOLDED: Record<'hold' | 'thumb', [number, number, number, number][]> = {
  * across the front of the held thing (their knuckles as bumps on its right edge, round tips on the
  * left) and the thumb standing up apart from them on the left. A handle along the forearm (a phone
  * at the ear, a torch, a brush held up) is 'hold'; a handle across it is 'grip'.
+ * - 'slaap' (24 December 2026): a hand at one's own temple, seen from its back, the fingertips to the right.
  * Fine details (nails, knuckle creases, finger gaps) have the class `pic-fine`: hidden at icon size.
  */
 export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, skin = SKIN.bram, sleeve, arm = 44, mirror = false }: {
@@ -270,10 +271,10 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
 }) {
   const [s, sh] = skin;
   const crease = (d: string, w = 1.3, o = 0.8, fine = false) => <path className={fine ? 'pic-fine' : undefined} d={d} fill="none" stroke={sh} strokeWidth={w} strokeLinecap="round" opacity={o} />;
-  const nail = (cx: number, cy: number, rx = 1.7, ry = 2.4, turn = 0) => <ellipse className="pic-fine" cx={cx} cy={cy} rx={rx} ry={ry} fill="#fff" opacity=".18" transform={turn ? `rotate(${turn} ${cx} ${cy})` : undefined} />;
+  const nail = (cx: number, cy: number, rx = 1.7, ry = 2.4, turn = 0) => <ellipse className="pic-fine" cx={cx} cy={cy} rx={rx} ry={ry} fill="#ffe9df" opacity=".4" transform={turn ? `rotate(${turn} ${cx} ${cy})` : undefined} />;
   // The side poses are seen from the side: a narrower wrist and sleeve, and the shade on whichever
   // side ends up below or right on the card (light from the top left), so a palm held up is lit.
-  const side = pose === 'side' || pose === 'press' || pose === 'pinch';
+  const side = pose === 'slaap' || pose === 'side' || pose === 'press' || pose === 'pinch';
   const rad = (rotate * Math.PI) / 180;
   const downX = (mirror ? -1 : 1) * (Math.cos(rad) + Math.sin(rad)) > 0;
   let shadeAt: [number, number, number, number] = [20, -18, 9, 40];
@@ -317,6 +318,34 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
           {/* Where each finger meets the one behind it */}
           {crease(f.slice(1).map(([fx, top, w0, w1]) => `M${r1(fx - w0 / 2 + 0.3)} -23.6L${r1(fx - w1 / 2)} ${r1(top + w1 / 2)}`).join(''), 0.9, 0.8, true)}
           {nail(3.8, -41, 1.3, 2.1)}
+        </>
+      );
+      break;
+    }
+    case 'slaap': {
+      // The hand at one's own temple: its back towards us, the bent fingers with their tips to the
+      // right (on the head), the thumb behind them, low.
+      const f: [Pt, Pt, Pt, number, number][] = [
+        [[-4, -20], [-1, -42], [15.6, -41.6], 7.6, 5.4],
+        [[-3.6, -17], [3, -36.6], [18.6, -34.4], 7.6, 5.6],
+        [[-1.6, -13], [5, -29.4], [17.6, -27.2], 7.4, 5.4],
+        [[1, -9], [6, -21], [14.6, -20.2], 6.6, 4.8],
+      ];
+      shadeAt = [-14, -20, 7, 34];
+      body = (
+        <>
+          <path d={digit([2, -4], [8, -10], [16, -11.6], 7.6, 5.6)} fill={s} />
+          <path d={digit([2, -3], [8, -8.6], [15, -10.4], 5, 3)} fill={sh} opacity=".5" />
+          <path d="M-6.6 1.4C-6.6 -4 -9.6 -9 -9.2 -16C-8.8 -22 -7 -26 -2 -29L10 -22C9 -14 9.4 -8 6.6 1.4Z" fill={s} />
+          {f.map(([a, c, b, w0, w1]) => (
+            <g key={b[1]}>
+              <path d={digit([a[0], a[1] + 1.4], [c[0], c[1] + 1.8], [b[0] - 0.6, b[1] + 1.4], w0, w1)} fill={sh} opacity=".7" />
+              <path d={digit(a, c, b, w0, w1)} fill={s} />
+              {nail(b[0] + 0.2, b[1] - 1, 2.2, 1.5, 4)}
+            </g>
+          ))}
+          <path d="M-6.6 1.4C-6.6 -4 -9.6 -9 -9.2 -16C-8.8 -20 -7.6 -23 -5 -23C0 -22 5 -14 6 -8C7 -5 7.4 -2 6.6 1.4Z" fill={s} />
+          {crease('M-4 -26.6Q-1.4 -26.6 0 -24.6M0.4 -23Q2.6 -22.6 3.6 -20.6M3.4 -18.4Q5.2 -17.8 5.8 -16', 1, 0.7, true)}
         </>
       );
       break;
