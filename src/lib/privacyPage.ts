@@ -1,6 +1,7 @@
 import { linkRows } from './linkRows';
 import { PRIVACY_PATH } from './paths';
 import { breadcrumbs, esc, plainPage, SITE } from './plainPage';
+import { privacyLanguages } from './privacyShortPage';
 
 /**
  * vloertaal.nl/privacy: the privacy statement, in plain Dutch (A2 where it can). It says exactly
@@ -138,6 +139,8 @@ export function privacyPage(): string {
     { path: PRIVACY_PATH, lang: 'nl', title, description, ogLocale: 'nl_NL', data },
     `<h1>Privacy</h1>
 <p class="lead">Vloertaal is gemaakt om Nederlands te leren, niet om jou te volgen. Hier staat precies wat de app doet.</p>
+<p>Kort, in je eigen taal:</p>
+${privacyLanguages()}
 ${PRIVACY.map((s) => `<section aria-labelledby="${s.id}"><h2 id="${s.id}">${esc(s.title)}</h2>
 ${s.paras.map((p) => `<p>${esc(p)}</p>`).join('\n')}</section>`).join('\n')}
 <p class="signed">Bijgewerkt op ${dutchDate(PRIVACY_DATE)}. Verandert er iets, dan staat het hier en bij <a href="/nieuw/">Wat is er nieuw?</a>. Vragen: <a href="mailto:hoi@vloertaal.nl">hoi@vloertaal.nl</a>.</p>

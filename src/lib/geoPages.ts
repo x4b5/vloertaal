@@ -7,6 +7,7 @@ import { LEARN_PAGES } from './learnPages';
 import { LEARN } from '../content/learn';
 import { linkRows } from './linkRows';
 import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH } from './paths';
+import { PRIVACY_SHORT_PAGES } from './privacyShortPage';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { SECTOR_PAGES } from './sectorPages';
 import { TOPIC_PAGES } from './topicPages';
@@ -168,6 +169,7 @@ ${link(TOPICS_PATH, 'Alle onderwerpen')}
 ${link('/intro/', 'Waarom Vloertaal?')}
 ${link('/nieuw/', 'Wat is er nieuw?', 'het logboek')}
 ${link(PRIVACY_PATH, 'Privacy')}
+${PRIVACY_SHORT_PAGES.map((p) => link(p.path, `Privacy in het kort (${p.nativeName})`)).join('\n')}
 
 ## Sectoren
 

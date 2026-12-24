@@ -22,6 +22,7 @@ import { rulesPage, SECTOR_PAGES, sectorPage } from './src/lib/sectorPages';
 import { notFoundPage, siteLinks } from './src/lib/siteLinks';
 import { belgiumPage, faqScript, llmsTxt } from './src/lib/geoPages';
 import { privacyPage } from './src/lib/privacyPage';
+import { PRIVACY_SHORT_PAGES, privacyShortPage } from './src/lib/privacyShortPage';
 import { SITE_CSS } from './src/lib/plainPage';
 import { groepPage } from './src/lib/groepPage';
 import { briefjeFiles } from './src/lib/briefjePage';
@@ -204,6 +205,7 @@ function langPagesPlugin(): Plugin {
       this.emitFile({ type: 'asset', fileName: 'belgie/index.html', source: belgiumPage() });
       this.emitFile({ type: 'asset', fileName: 'llms.txt', source: llmsTxt() });
       this.emitFile({ type: 'asset', fileName: 'privacy/index.html', source: privacyPage() });
+      for (const p of PRIVACY_SHORT_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: privacyShortPage(p.code) });
       for (const p of RULES_TOPIC_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: rulesTopicPage(p) });
       this.emitFile({ type: 'asset', fileName: 'voor-begeleiders/index.html', source: coachPage() });
       this.emitFile({ type: 'asset', fileName: 'meekijken/index.html', source: askPage() });

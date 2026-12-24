@@ -24,6 +24,7 @@ export const UPDATES: Update[] = [
       'Nieuw: een woord opzoeken. Typ bij "Alle onderwerpen" een woord in het Nederlands of in je eigen taal. Je ziet de tekening en de betekenis, en je hoort het woord.',
       'Het begin is rustiger. Kleine woorden zoals ik, jij, hebben en zijn komen nu al op je eerste dag. Moeilijke woorden zoals zelfstandig komen later.',
       'De privacyverklaring is duidelijker over het tellen. De teller GoatCounter haalt uit je verbinding en je browser in welk land je bent en wat voor telefoon of computer je hebt. Wij zien daarvan alleen totalen, niet wie je bent. Op het eerste scherm staat nu een link naar de privacyverklaring in je eigen taal.',
+      'Nieuw: de privacyverklaring in het kort, in alle hulptalen en in het Engels. De link op het eerste scherm gaat nu naar de tekst in je eigen taal. Vandaar kom je bij de hele verklaring in het Nederlands.',
       'Vloertaal start sneller op een langzame verbinding.',
       'Op de startpagina kun je altijd een ander onderwerp kiezen, ook als er een herhaling klaarstaat.',
       'De herinnering in je agenda begint nu met Vloertaal en staat in je eigen taal. Een herinnering die je al hebt, verandert niet vanzelf.',
