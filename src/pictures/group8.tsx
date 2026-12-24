@@ -3,6 +3,7 @@ import type { JSX } from 'react';
 import { Pose } from './poses';
 import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
+import { stofzuiger } from './echt/heffen';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -227,31 +228,7 @@ const pictures: Record<string, () => JSX.Element> = {
   ),
 
   // "de stofzuiger": the vacuum cleaner — a red canister on wheels, hose and wand down to the floor nozzle
-  'w.stofzuiger': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={48} ry={4.5} />
-      {/* Hose */}
-      <path d="M46 66C46 34 62 22 78 26" fill="none" stroke={PAL.slate} strokeWidth="8" strokeLinecap="round" />
-      <path d="M46 66C46 34 62 22 78 26" fill="none" stroke={PAL.slateDark} strokeWidth="8" strokeLinecap="butt" strokeDasharray="2 4" opacity=".6" />
-      {/* Wand and nozzle */}
-      <path d="M80 26L96 92" stroke={PAL.mist} strokeWidth="6" strokeLinecap="round" />
-      <path d="M81.5 26L97 90" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-      <rect x="74" y="20" width="12" height="14" rx="4" fill={PAL.slate} transform="rotate(-14 80 27)" />
-      <rect x="80" y="90" width="30" height="12" rx="5" fill={PAL.slate} />
-      <rect x="80" y="98" width="30" height="4" rx="2" fill={PAL.slateDark} />
-      {/* Canister */}
-      <circle cx="22" cy="98" r="6" fill={PAL.slateDark} />
-      <circle cx="54" cy="98" r="6" fill={PAL.slateDark} />
-      <Shade color={PAL.redShade} opacity={1} at={[66, 84, 14, 30]}>
-        <path d="M12 82Q12 58 38 58Q64 58 64 82Q64 96 54 96H22Q12 96 12 82Z" fill={PAL.red} />
-      </Shade>
-      <rect x="10" y="88" width="56" height="8" rx="4" fill={PAL.slate} />
-      <circle cx="46" cy="70" r="7" fill={PAL.slate} />
-      <circle cx="46" cy="70" r="3.4" fill={PAL.slateDark} />
-      <path d="M24 64H36" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <Shine d="M17 80Q18 68 26 63" opacity={0.6} />
-    </g>
-  ),
+  'w.stofzuiger': stofzuiger,
 
   // "glad": slippery — a worker slips on a wet floor, next to the yellow wet-floor sign. On the
   // intro card (docs/tekenstijl.md "Beweging") he walks onto the wet patch upright, then his front

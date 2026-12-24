@@ -4,6 +4,7 @@ import { Arrow, Ground, Move, PAL, Shade, Shine, Sparkle, r1, type Pt } from './
 import { Pose, PoseFrame, poseParts } from './poses';
 import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';
+import { tillift } from './echt/heffen';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -40,16 +41,6 @@ function Spiral({ cx, cy, r, turns = 2.25, color = PAL.sky, width = 4.6 }: { cx:
     return `${i ? 'L' : 'M'}${r1(cx + Math.cos(a) * rr)} ${r1(cy + Math.sin(a) * rr * 0.8)}`;
   }).join('');
   return <path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />;
-}
-
-/** A small castor wheel. */
-function Castor({ cx, cy, r = 6 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.42} fill={PAL.mist} />
-    </g>
-  );
 }
 
 /** A wooden chair seen from the side, its back on the left: the seat's top at y 83. */
@@ -198,34 +189,7 @@ export default {
 
   // "de tillift": the hoist — a wheeled base, a blue mast and boom, a purple sling hanging from the bar.
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.tillift': () => (
-    <g>
-      <Ground cx={58} cy={107} rx={46} ry={4} />
-      {/* Base with castors, push handle */}
-      <rect x="18" y="92" width="84" height="8" rx="4" fill={PAL.steel} />
-      <Castor cx={26} cy={102} />
-      <Castor cx={94} cy={102} />
-      <path d="M32 54H17" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      {/* Lifting strut, mast and boom */}
-      <path d="M33 76L56 34" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M32 94V30" fill="none" stroke={PAL.sky} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M36 92V36" stroke={PAL.skyShade} strokeWidth="3" strokeLinecap="round" />
-      {/* On the intro card the boom slowly lifts the sling up from low, around the top of the mast */}
-      <Move kind="turn" turn={14} at={[32, 30]} once>
-      <path d="M32 30L84 18" fill="none" stroke={PAL.sky} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <Shine d="M36 26L74 17" width={2.6} opacity={0.55} />
-      {/* Hanger bar and sling: they turn back as much around the boom's end, so they hang straight down */}
-      <Move kind="turn" turn={-14} at={[84, 18]}>
-      <path d="M84 18V36" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <path d="M66 38H102" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[108, 66, 12, 30]}>
-        <path d="M65 40L69 40L74 62Q84 70 94 62L99 40L103 40L106 66Q104 88 84 88Q64 88 62 66Z" fill={PAL.purple} stroke={PAL.purple} strokeWidth="2" strokeLinejoin="round" />
-      </Shade>
-      <Shine d="M68 70Q70 80 79 83" color={PAL.purpleLight} width={3} opacity={0.9} />
-      </Move>
-      </Move>
-    </g>
-  ),
+  'w.tillift': tillift,
 
   // "de rollator": the walking frame with wheels — a red frame, two small wheels, a seat, a basket, hand grips.
   // On the intro card the walking frame rolls in from the left and stops. Once and slowly (it rolls in and stops: it happens once).

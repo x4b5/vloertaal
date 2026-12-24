@@ -1,5 +1,4 @@
-import { type ReactNode } from 'react';
-import { Move, PAL, Shine, r1 } from './kit';
+import { PAL, Shine, r1 } from './kit';
 
 // The hard hat lives in the kit (it is on a unit banner of the learning path, so the first screen
 // needs it, and the kit is in the file that stays the same between deploys); the rest of the gear
@@ -129,70 +128,4 @@ export function Vest({ x = 60, y = 12, s = 1 }: { x?: number; y?: number; s?: nu
  * Forklift
  * ---------------------------------------------------------------------------------------- */
 
-/**
- * A counterbalance forklift seen from the side, forks to the left, in the 120 box (place it with a
- * transform): the mast with its lift chain over a roller, the overhead guard with an amber beacon,
- * the seat and steering wheel, the heavy counterweight with a tow pin, wheels with rims. `load`
- * puts a box on a pallet on the forks; `lift` lets the forks and the load come down the mast on the
- * intro card (once). `detail={false}` leaves out the chain and the tow pin, for a small forklift.
- */
-export function Forklift({ load = true, lift = false, detail = true }: { load?: boolean; lift?: boolean; detail?: boolean }) {
-  const carriage: ReactNode = (
-    <>
-      <rect x="41" y="58" width="6" height="39" rx="1" fill={PAL.steel} />
-      <path d="M44.5 60V101.8H14Q11 101.8 11 100.4Q11 99 13 98.6L15 97.8H40.4V60Z" fill={PAL.steelDark} />
-      {load && (
-        <>
-          {/* The load: a box on a pallet */}
-          <rect x="13" y="89.8" width="28" height="2.8" fill={PAL.wood} />
-          <rect x="14" y="92.6" width="4.6" height="5.2" fill={PAL.woodShade} />
-          <rect x="24.7" y="92.6" width="4.6" height="5.2" fill={PAL.woodShade} />
-          <rect x="35.4" y="92.6" width="4.6" height="5.2" fill={PAL.woodShade} />
-          <rect x="14" y="64.4" width="26" height="25.4" rx="1" fill={PAL.card} />
-          <rect x="32" y="64.4" width="8" height="25.4" fill={PAL.cardShade} />
-          <rect x="21.5" y="64.4" width="5" height="9" fill={PAL.tape} />
-        </>
-      )}
-    </>
-  );
-  return (
-    <g>
-      {/* Amber beacon on the roof */}
-      <path d="M97 17.5V14.6Q97 11.6 100 11.6Q103 11.6 103 14.6V17.5Z" fill={PAL.orange} />
-      {/* Overhead guard: two legs, a roof of cross bars */}
-      <path d="M60 68L66.5 21M102 61V21" stroke={PAL.steel} strokeWidth="3.6" strokeLinecap="round" />
-      <rect x="63" y="19" width="43" height="2.6" rx="1" fill={PAL.steel} />
-      <g fill={PAL.steel}>
-        <rect x="65" y="16.4" width="5.6" height="3" rx=".8" />
-        <rect x="74" y="16.4" width="5.6" height="3" rx=".8" />
-        <rect x="83" y="16.4" width="5.6" height="3" rx=".8" />
-      </g>
-      {/* Seat and steering */}
-      <path d="M85 61V56Q85 54 87 54H96V61Z" fill={PAL.slate} />
-      <rect x="93.4" y="40" width="5.2" height="21" rx="2" fill={PAL.slate} />
-      <path d="M68 67L73 50" stroke={PAL.slate} strokeWidth="2.8" strokeLinecap="round" />
-      <path d="M67 49.4L78.5 52" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
-      {/* Body, and the counterweight: its own heavy block with a tow pin */}
-      <path d="M54 98V70Q54 66 58 66H72L74.5 70H83L85 61H98Q108 61 110 70V92Q110 98 104 98Z" fill={PAL.yellow} />
-      <path d="M91 61H98Q108 61 110 70V92Q110 98 104 98H91Z" fill={PAL.yellowShade} />
-      <path d="M91 62V97" stroke={PAL.yellowDark} strokeWidth="1.4" strokeLinecap="round" />
-      {detail && <circle cx="104.5" cy="88" r="2.2" fill={PAL.slate} />}
-      <Shine d="M58 69.5H68" color={PAL.yellowShine} width={2.6} opacity={0.95} />
-      {/* Mast, with the lift chain over its roller */}
-      <rect x="46" y="11" width="8" height="90" rx="1" fill={PAL.mist} />
-      <rect x="50.4" y="11" width="3.6" height="90" rx="1" fill={PAL.steel} />
-      <rect x="45" y="9.6" width="10" height="3.6" rx="1" fill={PAL.steel} />
-      {detail && <circle cx="45" cy="15.6" r="2.6" fill={PAL.steel} />}
-      {detail && <path d="M43.4 16V58" stroke={PAL.steelDark} strokeWidth="1.8" strokeDasharray="2.4 1.4" />}
-      {/* Carriage, forks and load */}
-      {lift ? <Move kind="from" dy={-40} once>{carriage}</Move> : carriage}
-      {/* Wheels: tyre, rim, hub */}
-      <circle cx="64" cy="93" r="11" fill={PAL.tyre} />
-      <circle cx="64" cy="93" r="6" fill={PAL.mist} />
-      <circle cx="64" cy="93" r="2.4" fill={PAL.steel} />
-      <circle cx="98" cy="95" r="9" fill={PAL.tyre} />
-      <circle cx="98" cy="95" r="5" fill={PAL.mist} />
-      <circle cx="98" cy="95" r="2" fill={PAL.steel} />
-    </g>
-  );
-}
+export { Forklift } from './echt/heffen';

@@ -120,8 +120,7 @@ export default {
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
   'w.heftruck': () => (
     <g>
-      <Ground cx={62} cy={104} rx={52} ry={4} />
-      <Forklift lift />
+      <Forklift lift rechts />
     </g>
   ),
 

@@ -3,6 +3,7 @@ import { Bust } from './bust';
 import { Pose } from './poses';
 import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
 import { HardHat } from './gear';
+import { container } from './echt/heffen';
 
 /**
  * Word pictures, group 41 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -275,25 +276,7 @@ export default {
 
   // "de container": the skip — a very big green open bin, wide at the top, on two feet, with
   // rubble and wood sticking out.
-  'w.container': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* What is in it */}
-      <path d="M30 46L44 16L52 20L48 46Z" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M64 46L84 20L92 26L80 46Z" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-      <path d="M22 46Q30 30 46 34Q58 24 70 36Q88 32 98 46Z" fill={PAL.steel} />
-      <rect x="52" y="28" width="16" height="10" rx="2" fill={PAL.clay} transform="rotate(12 60 33)" />
-      {/* The bin */}
-      <rect x="26" y="98" width="12" height="7" rx="2" fill={PAL.slate} />
-      <rect x="82" y="98" width="12" height="7" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.greenShade} opacity={0.75} at={[108, 72, 22, 44]}>
-        <path d="M8 46H112L96 100H24Z" fill={PAL.green} stroke={PAL.green} strokeWidth="3" />
-      </Shade>
-      <path d="M38 56L44 94M60 56V94M82 56L76 94" stroke={PAL.greenShade} strokeWidth="3" strokeLinecap="round" />
-      <rect x="6" y="42" width="108" height="10" rx="4" fill={PAL.greenShade} />
-      <Shine d="M12 45.5H52" color={PAL.lime} width={2.6} opacity={0.6} />
-    </g>
-  ),
+  'w.container': container,
 
   // "struikelen": to trip over something — Bram, walking, catches his front foot on a cable lying across
   // the floor and pitches forward, arms out; lines at the foot and a warning mark. On the intro card he

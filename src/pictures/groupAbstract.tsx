@@ -203,7 +203,7 @@ export default {
       <g transform="translate(2 1.4) scale(0.82)">
         <Bubble x={0} y={0} w={68} h={50} tail="left">
           <g transform="translate(0 0) scale(0.44)">
-            <Forklift load={false} detail={false} />
+            <Forklift load={false} />
           </g>
           <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
         </Bubble>

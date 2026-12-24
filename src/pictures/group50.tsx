@@ -3,6 +3,7 @@ import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
 import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
+import { pompwagen } from './echt/heffen';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -290,30 +291,7 @@ export default {
   // "de pompwagen": the pallet truck — long low steel forks under a pallet with a box, an orange
   // pump on a big wheel and a long handle to pull it by.
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.pompwagen': () => (
-    <g>
-      <Ground cx={62} cy={106} rx={50} ry={4} />
-      {/* On the intro card the forks lift the pallet a little off the floor */}
-      <Move kind="from" dy={9} once>
-        <Box x={52} y={42} w={40} h={36} depth={12} />
-        <PalletFront x={42} y={78} w={66} />
-        {/* Forks */}
-        <rect x="30" y="91" width="80" height="6" rx="2.5" fill={PAL.steel} />
-      </Move>
-      {/* The forks' small wheel */}
-      <circle cx="101" cy="101" r="4.500" fill={PAL.slateDark} />
-      {/* Handle */}
-      <path d="M28 68L19 28" stroke={PAL.slate} strokeWidth="5.5" strokeLinecap="round" />
-      <ellipse cx="17" cy="21" rx="8" ry="6.500" fill="none" stroke={PAL.slate} strokeWidth="5" transform="rotate(-12 17 21)" />
-      {/* Pump */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[40, 82, 8, 24]}>
-        <rect x="18" y="64" width="20" height="34" rx="5" fill={PAL.orange} />
-      </Shade>
-      <Shine d="M23 70V84" color={PAL.yellowShine} opacity={0.6} width={3} />
-      <circle cx="28" cy="98" r="8.500" fill={PAL.slateDark} />
-      <circle cx="28" cy="98" r="3.500" fill={PAL.mist} />
-    </g>
-  ),
+  'w.pompwagen': pompwagen,
 
   // "de folie": the wrap — a stack of boxes on a pallet under thin shiny blue film; the roll
   // stands next to it, the film still on the stack.

@@ -82,3 +82,34 @@ export function wiel(p: Teken, r: Plek, x: number, y: number, z: number, s: numb
     p.op(kant(0), () => p.e(x, 0, s * 0.1, s * 0.1, p.lin(x - s * 0.1, -s * 0.1, x + s * 0.1, s * 0.1, [0, '#eef2f4'], [1, '#6d7981'])));
   }
 }
+
+/**
+ * A solid thing with the same shape from the near side (depth y0) to the far one (y1): `omtrek` is that
+ * shape, clockwise from the left. The faces that look up or to the front are drawn, then the near side.
+ */
+export function prisma(p: Teken, r: Plek, omtrek: Pt[], y0: number, y1: number, kleur: string, zijde?: string): void {
+  const n = omtrek.length;
+  omtrek
+    .map((a, i) => [a, omtrek[(i + 1) % n]] as const)
+    .filter(([a, b]) => {
+      const [q, s, t] = [r(a[0], y0, a[1]), r(b[0], y0, b[1]), r(b[0], y1, b[1])];
+      return (s[0] - q[0]) * (t[1] - q[1]) - (s[1] - q[1]) * (t[0] - q[0]) < 0;
+    })
+    .sort(([a, b], [c, d]) => a[0] + b[0] - c[0] - d[0])
+    .forEach(([a, b]) => {
+      const l = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
+      const [op, vooruit] = [(b[0] - a[0]) / l, (a[1] - b[1]) / l];
+      const c = tint(kleur, Math.max(-0.5, 0.36 * Math.max(0, op) - 0.34 * Math.max(0, vooruit)));
+      p.p(`M${[r(a[0], y0, a[1]), r(b[0], y0, b[1]), r(b[0], y1, b[1]), r(a[0], y1, a[1])].map(at).join('L')}Z`, c, { stroke: c, sw: 1 });
+    });
+  const zs = omtrek.map((a) => a[1]);
+  const x = omtrek[0][0];
+  const [boven, onder] = [r(x, y0, Math.max(...zs)), r(x, y0, Math.min(...zs))];
+  p.p(`M${omtrek.map(([a, b]) => at(r(a, y0, b))).join('L')}Z`, zijde ?? p.lin(boven[0], boven[1], onder[0], onder[1], [0, tint(kleur, 0.2)], [0.45, kleur], [1, tint(kleur, -0.3)]));
+}
+/** The points of a curve through a side shape: from a to b by way of the corner c. */
+export const hoekje = (a: Pt, c: Pt, b: Pt, n = 5): Pt[] =>
+  Array.from({ length: n + 1 }, (_, i) => {
+    const t = i / n;
+    return [0, 1].map((j) => (1 - t) ** 2 * a[j] + 2 * t * (1 - t) * c[j] + t * t * b[j]) as Pt;
+  });
