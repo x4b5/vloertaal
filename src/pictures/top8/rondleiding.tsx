@@ -1,7 +1,8 @@
+import { ArmErbij } from '../handen';
 import { useId, type JSX } from 'react';
 import type { CharacterId } from '../../components/Characters';
 import { Kop } from '../leven/kop';
-import { Arrow, BUST_TORSO, Hand, PAL, SKIN } from '../kit';
+import { Arrow, BUST_TORSO, PAL, SKIN } from '../kit';
 
 /** A cast member as a bust (as Bust in ../bust), but with the eyes turned to where they look. */
 const looking = (id: string, who: CharacterId, x: number, y: number, s: number, gaze: [number, number]) => (
@@ -34,7 +35,7 @@ export default {
         {looking(id, 'bram', 30, 114, 0.44, [1, -0.6])}
         {looking(id, 'amina', 56, 126, 0.5, [1, -0.4])}
         {/* Her index finger points along the hall (5 December 2026, pose "press"), her arm in its green sleeve */}
-        <Hand pose="press" x={79} y={84} rotate={31} scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={50} />
+        <ArmErbij from={[71, 113]} elbow={[81, 108]} to={[79, 91]} w={9.6} pose="press" rotate={6} scale={0.42} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       </g>
     );
   },

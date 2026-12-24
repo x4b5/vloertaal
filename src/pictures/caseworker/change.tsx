@@ -1,5 +1,7 @@
+import { Fingers } from '../samen';
+import { Bust } from '../bust';
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, HardHat, Hand, PAL, SKIN, Shade, Shine, limb, r1 } from '../kit';
+import { Arrow, CurveArrow, Ground, HardHat, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
 
 /** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
 function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {
@@ -29,47 +31,6 @@ function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
 
 const heart = (x: number, y: number, s: number) =>
   `M${x} ${r1(y - 4 * s)}C${x} ${r1(y - 12 * s)} ${r1(x - 14 * s)} ${r1(y - 12 * s)} ${r1(x - 14 * s)} ${r1(y - 2 * s)}C${r1(x - 14 * s)} ${r1(y + 6 * s)} ${x} ${r1(y + 12 * s)} ${x} ${r1(y + 14 * s)}C${x} ${r1(y + 12 * s)} ${r1(x + 14 * s)} ${r1(y + 6 * s)} ${r1(x + 14 * s)} ${r1(y - 2 * s)}C${r1(x + 14 * s)} ${r1(y - 12 * s)} ${x} ${r1(y - 12 * s)} ${x} ${r1(y - 4 * s)}Z`;
-
-/** Dark hair and its lighter rim, so it reads on the dark card. */
-const HAIR_M = '#33261f';
-const RIM_M = '#6b5446';
-const HAIR_W = '#6e4527';
-const RIM_W = '#94643f';
-
-/**
- * A couple seen from behind (nobody of the cast: two people, no faces), close together: his arm lies
- * round her shoulders, their heads lean towards each other. In the 120 box, cut off flat at y 112.
- */
-function Couple() {
-  return (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* Her back: a warm red jumper */}
-      <path d="M52 112L53 90Q54 80 64 77L74 73H88L98 77Q107 80 108 91L109 112Z" fill={PAL.clay} />
-      <path d="M97 76.6L98 77Q107 80 108 91L109 112H99Q100 90 97 76.6Z" fill={PAL.clayShade} />
-      {/* His back: a blue jumper */}
-      <path d="M9 112L10.4 86Q11.4 75 22 71.6L34 67H49L60 71.6Q68 74.4 69 85L70 112Z" fill={PAL.sky} />
-      <path d="M59 71.2L60 71.6Q68 74.4 69 85L70 112H61Q62 88 59 71.2Z" fill={PAL.skyShade} />
-      {/* His head, leaning to her */}
-      <g transform="rotate(7 42 68)">
-        <path d="M34.4 54H49.6V69Q42 74 34.4 69Z" fill={SKIN.bram[1]} />
-        <ellipse cx="25.6" cy="46" rx="3.4" ry="5.2" fill={SKIN.bram[0]} />
-        <ellipse cx="58.4" cy="46" rx="3.4" ry="5.2" fill={SKIN.bram[1]} />
-        <path d="M26.4 44C26 28 33 21.6 42 21.6C51 21.6 58 28 57.6 44C57.4 52 54 58 51 61.4Q42 64.4 33 61.4C30 58 26.6 52 26.4 44Z" fill={HAIR_M} stroke={RIM_M} strokeWidth="2.4" paintOrder="stroke" />
-        <path d="M32 36Q34 28.4 41 27" fill="none" stroke={RIM_M} strokeWidth="2.4" />
-      </g>
-      <path d="M33 70.6Q42 75 51.6 71" fill="none" stroke={PAL.skyShade} strokeWidth="3" />
-      {/* His arm round her shoulders, the hand on her far shoulder */}
-      <path d={limb([62, 80.4], [87, 85], 14.6, 11.6)} fill={PAL.skyShade} />
-      <path d={limb([62, 79], [87, 83.4], 13.4, 10.6)} fill={PAL.sky} />
-      <Hand pose="side" x={88} y={83.4} rotate={100} scale={0.42} skin={SKIN.bram} />
-      {/* Her head, leaning to him, with long hair */}
-      <g transform="rotate(-9 80 74)">
-        <path d="M64 50C63 34 71 27 80 27C89 27 97 34 96 50C95.6 62 99 70 96 79Q88 84 80 84Q72 84 64 79C61 70 64.4 62 64 50Z" fill={HAIR_W} stroke={RIM_W} strokeWidth="2.2" paintOrder="stroke" />
-        <path d="M71 40Q74 33.6 80 32.6M73 60Q72 70 73.4 78M87 58Q88.6 70 87 78" fill="none" stroke={RIM_W} strokeWidth="2.2" />
-      </g>
-    </g>
-  );
-}
 
 export default {
   // "de inkomsten": the earnings (all the money that comes in) — an open wallet, and money going in
@@ -149,7 +110,10 @@ export default {
   'w.partner': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d={heart(65, 11, 0.7)} fill={PAL.red} />
-      <Couple />
+      {/* Her arm round him, both with their faces to us (24 December 2026) */}
+      <Bust who="jada" x={83} y={122} scale={0.68} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 28, y: 104, scale: 0.4, mirror: true, elbow: [48, 106] }]} />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={39} y={122} scale={0.7} expr="joy" bold tilt={5} />
+      <Fingers x={17.4} y={101} turn={-24} skin={SKIN.jada} />
     </g>
   ),
 
@@ -169,13 +133,14 @@ export default {
       <rect x="72" y="54" width="24" height="56" rx="1" fill={PAL.green} />
       <rect x="77" y="59" width="14" height="13" rx="1" fill={PAL.ice} />
       <rect x="86" y="79" width="7" height="13" rx="1.4" fill={PAL.silver} />
-      {/* The couple; her hand puts the key in the lock */}
-      <g transform="translate(-1 40.4) scale(0.64)"><Couple /></g>
-      <path d={limb([62, 95], [69, 100], 8.4, 7.4)} fill={PAL.clayShade} />
-      <path d={limb([69, 100], [73, 91], 7.4, 6)} fill={PAL.clayShade} />
-      <path d="M76 85.4H90" stroke={PAL.yellow} strokeWidth="3.4" />
-      <circle cx="75" cy="85.4" r="5" fill="none" stroke={PAL.yellow} strokeWidth="3.4" />
-      <Hand pose="grip" x={74} y={93} rotate={8} scale={0.3} skin={SKIN.henk} />
+      {/* The couple on the step, with their faces to us; she holds up the key (24 December 2026) */}
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={28} y={118} scale={0.5} expr="joy" bold tilt={4} />
+      <Bust who="jada" x={62} y={118} scale={0.5} expr="joy" bold reach={[{ side: 'r', pose: 'pinch', x: 89, y: 94, rotate: 4, scale: 0.44, elbow: [91, 114], keep: true, hold: (
+        <g fill="none" stroke={PAL.yellow}>
+          <circle cx="93" cy="75" r="4.6" strokeWidth="3.2" />
+          <path d="M93 70V56M93 57H98M93 62H97" strokeWidth="3" />
+        </g>
+      ) }]} />
     </g>
   ),
 

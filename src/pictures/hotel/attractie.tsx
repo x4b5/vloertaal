@@ -27,7 +27,7 @@ export default {
               <path d={limb([cx + 3, 66], [cx + 7, 52], 3.4, 3)} fill={PAL.blueLight} />
               <circle cx={cx - 7.4} cy={50.6} r="2.2" fill={s} />
               <circle cx={cx + 7.4} cy={50.6} r="2.2" fill={s} />
-              <ChildHead x={cx} y={68} s={0.27} age="child" hair={cx === 23 ? 'curls' : 'short'} tone={cx === 23 ? 'dark' : 'brown'} skin={skin} expr="joy" bold />
+              <ChildHead x={cx} y={63.4} s={0.27} age="child" hair={cx === 23 ? 'curls' : 'short'} tone={cx === 23 ? 'dark' : 'brown'} skin={skin} expr="joy" bold />
             </g>
           );
         })}

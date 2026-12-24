@@ -30,7 +30,7 @@ export default {
       <rect x="0" y="61" width="40" height="3" fill={PAL.steelDark} />
       <rect x="6" y="64" width="5" height="42" rx="1" fill={PAL.steelDark} />
       {/* The mug falls off its edge, the coffee flies out above it */}
-      <g transform="translate(43 88) rotate(58)">
+      <g transform="translate(37 86) rotate(58)">
         <Mug x={0} y={0} s={0.9} />
       </g>
       <g fill={PAL.brown} stroke={COFFEE_RIM} strokeWidth="1.8" paintOrder="stroke">
@@ -38,9 +38,8 @@ export default {
         <ellipse cx="58" cy="66" rx="2.4" ry="3.6" transform="rotate(16 58 66)" />
         <ellipse cx="66" cy="76" rx="2" ry="3" transform="rotate(30 66 76)" />
       </g>
-      <path d="M30 70V78M38 68V72" stroke={PAL.line} strokeWidth="3" />
       {/* Bram, startled, a hand to his cheek */}
-      <Bust who="bram" x={88} y={124} scale={0.62} emotion="afraid" bold arms="raised" />
+      <Bust who="bram" x={90} y={124} scale={0.62} emotion="afraid" bold arms="raised" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

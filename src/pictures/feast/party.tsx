@@ -99,7 +99,7 @@ export default {
   // standing table with a bowl of bitterballen.
   'w.borrel': () => (
     <g transform="translate(-9 -16) scale(1.15)">
-      <Bust who="bram" x={27} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 52, y: 52, rotate: 8, scale: 0.43, elbow: [48, 90], keep: true, hold: (
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={27} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 52, y: 52, rotate: 8, scale: 0.43, elbow: [48, 90], keep: true, hold: (
         <g transform="translate(0 -5) rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}
           <path d="M45 28H59L57.6 52H46.4Z" fill={PAL.yellow} />

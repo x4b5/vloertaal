@@ -293,7 +293,7 @@ export default {
           <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
         </g>
         {/* The thief, his near hand in the bag */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
       </g>
@@ -326,7 +326,7 @@ export default {
         </g>
         <circle cx="103" cy="23" r="2" fill={PAL.red} />
         {/* The thief, rimmed for the dark card */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>

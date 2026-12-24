@@ -9,7 +9,7 @@ export default {
   'w.lichaamstaal': () => (
     <g>
       <Ground cx={38} cy={106} rx={26} ry={4} />
-      <Figure who="bram" x={38} y={105} s={1} step={0.2} expr="pleased" />
+      <Figure who="bram" x={38} y={105} s={1} step={0.2} expr="pleased" near={[[17, -56], [8.4, -47]]} far={[[-17, -56], [-8.4, -47]]} />
       <g>
         <path d="M68 50L50 54L68 62Z" fill={PAL.ice} transform="translate(0 3)" />
         <Bubble x={64} y={38} w={46} h={36} tail="none">

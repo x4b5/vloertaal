@@ -14,7 +14,7 @@ export default {
       <path d="M38.8 99L36.4 128" fill="none" stroke={PAL.paperShade} strokeWidth="1.6" />
       <path d="M50 93.4L60 114L70 93.4" fill="none" stroke={PAL.paperShade} strokeWidth="2.4" />
       {/* Beard and net, turned with his face */}
-      <g transform="translate(60 0) scale(.76 1) translate(-60 0)">
+      <g transform="translate(60 62) scale(.63 .84) translate(-60 -62)">
       <path d="M38 68Q40 96 60 98Q80 96 82 68Q76 80 60 80Q44 80 38 68Z" fill={PAL.mist} />
       {/* The net over it, and its elastic */}
       <path d="M33 62Q34 102 60 103Q86 102 87 62Q80 78 60 78Q40 78 33 62Z" fill={PAL.ice} opacity=".55" />

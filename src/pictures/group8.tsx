@@ -423,8 +423,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // On the intro card the cloth swishes once through the stream (left and back), then the drips.
   'w.spoelen': () => (
     <g>
-      <Tap x={50} y={30} s={1.1} />
-      <Stream x={55} y0={32} y1={62} w={8} />
+      <Tap x={50} y={35} s={1.1} />
+      <Stream x={55} y0={37} y1={62} w={8} />
       {/* Sink basin */}
       <path d="M14 88H104Q102 106 84 106H34Q16 106 14 88Z" fill={PAL.mist} />
       <path d="M80 88H104Q102 106 84 106H76Z" fill={PAL.steel} opacity=".45" />

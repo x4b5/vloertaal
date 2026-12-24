@@ -15,9 +15,9 @@ export default {
         <path d="M48 56Q50 70 46 86M74 56Q72 70 75 84" fill="none" stroke={PAL.mist} strokeWidth="2.2" />
         {/* The black tapes: the right one hangs, the left one is in the hand */}
         <path d="M88 82L90 94" stroke={PAL.ink} strokeWidth="4" />
-        <path d="M32 86L41 104" stroke={PAL.ink} strokeWidth="4" />
+        <path d="M32 84L38 95" stroke={PAL.ink} strokeWidth="4" />
         {/* The fist round the tape, the whole fist on the card (the hold pose) */}
-        <Hand pose="hold" x={45} y={119} rotate={-12} scale={0.7} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} />
+        <Hand pose="hold" x={42} y={110} rotate={-12} scale={0.62} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={40} />
       </Move>
       {/* The pouch on the wall, its depth edge */}
       <rect x="24" y="12" width="72" height="44" rx="6" fill={PAL.redShade} transform="translate(0 3)" />

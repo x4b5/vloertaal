@@ -19,7 +19,7 @@ export default {
       <Sparkle x={86} y={62} r={10} color={PAL.white} />
       <Sparkle x={86} y={62} r={5} color={PAL.yellowShine} />
       {/* The fingertip, stopped just above the edge */}
-      <Hand pose="press" x={70} y={4} rotate={180} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Hand pose="press" x={70} y={16} rotate={180} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={40} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

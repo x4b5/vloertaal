@@ -58,7 +58,7 @@ export default {
       />
       {/* The way it goes: up */}
       <Move kind="show">
-        <Arrow from={[10, 70]} to={[10, 36]} width={6.5} head={10} />
+        <Arrow from={[15, 70]} to={[15, 36]} width={6.5} head={10} />
       </Move>
     </g>
   ),

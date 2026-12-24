@@ -52,7 +52,7 @@ export default {
   // "de keelpijn": the sore throat — Jada's hand at her throat, which glows red.
   'w.keelpijn': () => (
     <g>
-      <Bust who="jada" x={60} y={116} scale={0.88} emotion="pain" bold reach={[{ side: 'r', pose: 'side', x: 84, y: 97, rotate: -72, scale: 0.6, elbow: [99, 114], under: <Hurt x={58} y={85} r={13} /> }]} />
+      <Bust who="jada" x={60} y={116} scale={0.88} emotion="pain" bold reach={[{ side: 'r', pose: 'side', x: 84, y: 92, rotate: -72, scale: 0.6, elbow: [99, 114], under: <Hurt x={59} y={79} r={12} /> }]} />
     </g>
   ),
 
@@ -193,7 +193,7 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1.06} step={0.1} expr="joy" near={[[11, -62], [17.4, -52]]}>
+      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[11, -62], [17.4, -52]]}>
         <path d="M5 -68C10.4 -66.4 14 -63.6 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 0 -42.4L0 -60Z" fill={PAL.green} />
         <path d="M12.2 -64.6C14 -63.2 15.6 -61.4 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 2 -41.7C11 -43.4 16.6 -46.4 17 -51C17.2 -56 14.4 -60.4 12.2 -64.6Z" fill={PAL.greenShade} opacity=".8" />
       </Figure>
@@ -207,7 +207,7 @@ export default {
         wear={TUNIC}
         reach={[
           { side: 'l', pose: 'side', x: 62, y: 112, rotate: 82, scale: 0.56, elbow: [27, 112], under: <BabyInDoek x={62} y={96} s={1.2} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-10} /> },
-          { side: 'r', pose: 'side', x: 93, y: 103, rotate: -76, scale: 0.5, elbow: [99, 122] },
+          { side: 'r', pose: 'side', x: 93, y: 103, rotate: -76, scale: 0.5, elbow: [106, 126] },
         ]} />
     </g>
   ),
@@ -246,7 +246,7 @@ export default {
       <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
       <ChildHead x={78} y={83} s={0.36} rot={-14} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
       <path d="M62 78H104L98 98H68Z" fill={PAL.card} /><path d="M94 78H104L98 98H90Z" fill={PAL.cardShade} /><path d="M66 84H102" stroke={PAL.white} strokeWidth="4" />
-      <path d="M64 100Q83 110 102 100" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />
+      <path d="M65 97Q83 109 101 97" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />
     </g>
   ),
 

@@ -527,7 +527,7 @@ export default {
       <path d="M24 86L31 80M28.6 78.4L31.6 81.4M30.8 77.2L33.6 80.2M85 79L91 86" fill="none" stroke={PAL.steelDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* Glass */}
       <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
-      <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.red} opacity=".8" />
+      <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />
       <path d="M100 68V80M94 81H106" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
     </g>
   ),

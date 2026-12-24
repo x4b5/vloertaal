@@ -21,10 +21,8 @@ export default {
       <Shade color={SKS} opacity={1} at={[104, 60, 9, 40]}>
         <path d="M64 63Q74 61 80 54L90 34Q93 28 98 28Q104 29 104 35L101 58Q99 76 94 82Q89 87 80 86Q68 85 64 82Z" fill={SK} />
       </Shade>
-      {/* The toes along the top */}
-      {[[95, 28, 4.6], [101, 30, 3.8], [104.4, 34.6, 3.2]].map(([x, y, r], i) => (
-        <circle key={i} cx={x} cy={y} r={r} fill={i ? SKS : SK} />
-      ))}
+      {/* The big toe's nail, seen from the side */}
+      <path d="M92.6 31.4Q95 27.6 98.6 28.2L97.4 33Q95 31.6 92.6 31.4Z" fill={PAL.paper} />
       <path className="pic-fine" d="M82 58Q88 48 92 38" fill="none" stroke={SKS} strokeWidth="1.6" opacity=".7" />
       {/* The trouser hem at the ankle */}
       <path d={limb([64, 61], [66, 84], 7, 7)} fill={PAL.purpleShade} />

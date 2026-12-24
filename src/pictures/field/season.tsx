@@ -190,10 +190,10 @@ export default {
       <FieldPlant x={66} y={70} s={0.6} />
       <FieldPlant x={84} y={70} s={0.6} />
       <FieldPlant x={102} y={70} s={0.6} />
-      <Pose who="amina" x={72} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+      <Pose who="amina" x={67} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
         nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
-      <Pose who="bram" x={98} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+      <Pose who="bram" x={92} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
         nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
       {/* Henk in front */}

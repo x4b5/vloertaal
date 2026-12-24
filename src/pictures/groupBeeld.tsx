@@ -352,7 +352,7 @@ export default {
   // "een momentje": one moment, please — the raised index finger.
   'w.momentje': () => (
     <g>
-      <Hand pose="point" x={56} y={128} rotate={0} scale={1.5} skin={SKIN.bram} sleeve={[PAL.navy, PAL.navyShade]} arm={14} />
+      <Hand pose="point" x={60} y={98} rotate={0} scale={1.24} skin={SKIN.bram} sleeve={[PAL.navy, PAL.navyShade]} arm={40} />
     </g>
   ),
 

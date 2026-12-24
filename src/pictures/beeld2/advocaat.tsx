@@ -27,7 +27,7 @@ export default {
     <g>
       <Bust who="bram" x={28} y={118} scale={0.68} expr="thinking" bold />
       <StrangerBust x={80} y={118} scale={0.68} />
-      <Briefcase x={66} y={98} w={28} h={22} />
+      <Briefcase x={64} y={103} w={30} h={20} />
       <ArmErbij from={[100, 101]} elbow={[108, 116]} to={[92, 113]} w={13} rotate={-80} scale={0.48} mirror sleeve={[PAL.slate, PAL.slateDark]} />
     </g>
   ),

@@ -20,7 +20,7 @@ export default {
         <g transform={`rotate(${TILT} 60 60)`}>
           {/* The wooden shaft and its D-handle */}
           <rect x="38" y="57.6" width="70" height="4.8" rx="1" fill={PAL.wood} />
-          <path d="M108 54H118V66H108" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          <path d="M106 60L115 53V67Z" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
           {/* The blade seen from the side, heaped with sand */}
           <path d="M4 64L38 58V64Q24 72 6 72Z" fill={PAL.steelDark} />
           <path d="M4 64Q8 40 24 42Q36 46 38 58Z" fill={PAL.card} />

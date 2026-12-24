@@ -11,7 +11,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(52 126) scale(0.86) translate(-60 -134)">
         {/* The tunic */}
-        <path d="M18 134C18 106 36 96 60 96C84 96 102 106 102 134Z" fill={PAL.white} />
+        <path d="M18 134C18 106 36 96 60 96C84 96 102 106 102 134Z" fill="#dff1fb" />
         <path d="M86 104C95 110 102 120 102 134H86C88 122 88 112 86 104Z" fill={PAL.paperShade} />
         <path d="M46 96L60 114L74 96" fill="none" stroke={PAL.sky} strokeWidth="4" />
         <path d="M26 134V122M90 134V118" stroke={PAL.sky} strokeWidth="3" />
@@ -21,7 +21,7 @@ export default {
         <Kop who="amina" expr="pleased" />
       </g>
       {/* The care bag on her arm */}
-      <ArmErbij from={[77, 107]} elbow={[74, 119]} to={[91, 104]} w={14} rotate={74} scale={0.52} mirror skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]}>
+      <ArmErbij from={[77, 107]} elbow={[74, 119]} to={[91, 104]} w={14} rotate={74} scale={0.52} mirror skin={SKIN.amina} sleeve={['#dff1fb', PAL.ice]}>
       <path d="M86 84Q96 72 106 84" fill="none" stroke={PAL.navyShade} strokeWidth="4" />
       <rect x="80" y="82" width="32" height="26" rx="5" fill={PAL.navy} />
       <rect x="98" y="82" width="14" height="26" rx="5" fill={PAL.navyShade} />
