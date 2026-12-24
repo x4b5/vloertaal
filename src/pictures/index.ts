@@ -6,7 +6,8 @@ import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
 import { inkOn } from '../lib/inkStyle';
-import { lightDrawing } from './licht';
+import { lightDrawing, turned } from './licht';
+import { platen } from './platen';
 import { SIGNS, loadInkIndex, useInkLine } from './inkStore';
 
 /**
@@ -101,6 +102,7 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   // "Inkt en kleur" (src/lib/inkStyle.ts): warmer colours at once, the ink line as soon as it is here.
   const line = useInkLine(key);
   const inked = inkOn() && !SIGNS.has(key);
+  const slab = platen.get(key);
   // A Belgian word that keeps its Dutch twin's drawing ("de refter": src/content/taalBe/ids.ts).
   const draw = (id ? pictures[pictureIdOf(id)] ?? iconPictures[id] : undefined) ?? (art ? pictures[art] ?? iconPictures[art] : undefined);
   if (!draw && !ready) {
@@ -123,7 +125,7 @@ export function WordPicture({ id, emoji, size = 96, className }: {
       'aria-hidden': true,
       focusable: 'false',
     },
-    inked ? createElement('g', { ref: lightDrawing }, createElement(draw)) : createElement(draw),
+    inked ? createElement('g', { key, ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
   );
 }
 

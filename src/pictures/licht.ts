@@ -1,4 +1,5 @@
 import { SKIN } from './kit';
+import type { Plaat } from './platen';
 
 /**
  * "Echt licht" (the owner, 24 December 2026: "maak alle tekeningen iets realistischer, zodat de gebruiker ze
@@ -52,12 +53,42 @@ function gradient(hex: string): string {
   return id;
 }
 
+const HEX = /^#[0-9a-f]{6}$/;
+const plain = (el: Element): string => (el.getAttribute('fill') ?? '').toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
+
+/** How many steps of depth a slab gets: a sheet of paper is thin, a phone thicker, a cupboard deep. */
+const steps = (hex: string, diep: boolean): number => (diep ? 13 : rgb(hex).reduce((a, b) => a + b) > 650 ? 3 : 7);
+
+/**
+ * How a slab stands: turned a little away from us, seen from above. Its side comes on the right
+ * (`addDepth`), so the drawing is made a little narrower to stay on the card.
+ */
+export const turned = ({ diep }: Plaat): string => (diep ? 'matrix(.83 .1 0 .92 5 -1)' : 'matrix(.88 .1 0 .95 5 -3.5)');
+
+/** The side of the slab: its own shape, step by step further back, in its shade colour. */
+function addDepth(g: SVGGElement, { n, dx, dy, diep }: Plaat): void {
+  const slab = g.querySelectorAll('[fill]')[n];
+  const hex = slab && plain(slab);
+  if (!hex || !HEX.test(hex)) return;
+  const count = steps(hex, diep);
+  const own = slab.getAttribute('transform') ?? '';
+  for (let i = count; i > 0; i--) {
+    const side = slab.cloneNode() as SVGElement;
+    side.setAttribute('fill', toward(hex, [16, 18, 38], count === 3 ? 0.24 : i === count ? 0.5 : 0.4));
+    side.removeAttribute('stroke');
+    side.setAttribute('transform', `${own} translate(${(i * dx).toFixed(2)} ${(i * dy).toFixed(2)})`);
+    side.setAttribute('class', 'pic-side');
+    slab.parentNode!.insertBefore(side, slab);
+  }
+}
+
 /** Puts the light on a drawing on screen, once (a ref on the picture's own group). */
-export function lightDrawing(g: SVGGElement | null): void {
+export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   if (!g || g.dataset.licht) return;
   g.dataset.licht = '1';
+  if (slab) addDepth(g, slab);
   for (const el of g.querySelectorAll('[fill]')) {
-    const fill = el.getAttribute('fill')!.toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
-    if (/^#[0-9a-f]{6}$/.test(fill) && !el.closest('.pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill)})`);
+    const fill = plain(el);
+    if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill)})`);
   }
 }
