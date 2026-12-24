@@ -3,8 +3,19 @@ import { Kop } from './leven/kop';
 import { Bubble, CalPage, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
+import { SittingLegs } from './zitten';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
+
+/** The brown leather of the boss's chair, and the top of his desk with a sheet of paper on it. */
+const LEATHER = ['#8a5632', PAL.brown];
+const DESK = (
+  <g>
+    <path d="M9 68H111L115 75H5Z" fill={PAL.cardLight} />
+    <rect x="4" y="75" width="112" height="7" rx="1.4" fill={PAL.wood} />
+    <rect x="4" y="79.6" width="112" height="2.4" rx="1" fill={PAL.woodShade} />
+  </g>
+);
 
 /** A round sun with short rays, centred on (cx, cy). */
 function Sun({ cx = 60, cy = 60, r = 16 }: { cx?: number; cy?: number; r?: number }) {
@@ -128,34 +139,48 @@ export default {
 
   // "de baas": the boss in his office (drawing review, 20 December 2026: "de baas" and "de
   // leidinggevende" were both Henk above his team, so in "which picture?" both were right). Henk in
-  // his tie sits in a high office chair behind a wooden desk with a screen, a window behind him; no
-  // workers, no work gear: the one who runs the firm from his office.
+  // his tie sits behind a wooden desk with a screen, a window behind him; no workers, no work gear: the
+  // one who runs the firm from his office. Since 24 December 2026 he really sits (the owner: the grey
+  // slab behind him read as a television): a leather office chair with a back below his head and two
+  // arm rests, his hands on the desk, and under the open desk the seat, his legs and the wheels.
   'w.baas': () => (
-    <g>
+    <g strokeLinejoin="round">
+      <Ground cx={60} cy={111} rx={54} ry={4} />
       {/* The window behind him, with its blinds half down */}
-      <rect x="4" y="10" width="30" height="40" rx="2" fill={PAL.ice} opacity=".7" />
-      <path d="M6 16H32M6 22H32M6 28H32" stroke={PAL.white} strokeWidth="3" />
-      <rect x="4" y="10" width="30" height="40" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
-      {/* The high back of his office chair */}
-      <rect x="26" y="6" width="68" height="84" rx="16" fill={PAL.steelDark} />
-      <Shine d="M32 24Q32 14 42 11" width={3} opacity={0.35} />
-      <Bust who="henk" x={60} y={95} scale={0.72} expr="pleased" bold />
-      {/* His tie, in the bust's box */}
-      <g transform="translate(60 95) scale(0.72) translate(-60 -134)">
-        <path d="M57 96H63L64.7 100.7L62 115.7H58L55.3 100.7Z" fill={PAL.red} />
-        <rect x="56.2" y="93.8" width="7.6" height="6.3" rx="2" fill={PAL.redShade} />
-      </g>
-      {/* The screen on the desk, seen from the side */}
-      <path d="M104 86V76" stroke={PAL.steelDark} strokeWidth="3" />
-      <rect x="90" y="56" width="28" height="22" rx="2.4" fill={PAL.slateDark} />
-      <rect x="93" y="59" width="22" height="16" rx="1.2" fill={PAL.sky} opacity=".55" />
-      {/* The desk */}
-      <rect x="18" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
-      <rect x="94" y="94" width="8" height="24" rx="1.4" fill={PAL.woodShade} />
-      <path d="M6 88H114L110 82H10Z" fill={PAL.cardLight} />
-      <rect x="4" y="88" width="112" height="8" rx="1.6" fill={PAL.wood} />
-      <path d="M30 85H52" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".9" />
-      <Shine d="M16 85H28" width={2} opacity={0.5} />
+      <rect x="4" y="8" width="25" height="32" rx="2" fill={PAL.ice} opacity=".7" />
+      <path d="M6 14H27M6 19.6H27M6 25.2H27" stroke={PAL.white} strokeWidth="2.6" />
+      <rect x="4" y="8" width="25" height="32" rx="2" fill="none" stroke={PAL.wood} strokeWidth="3" />
+      {/* The chair: the star base with its wheels, the gas lift, the seat */}
+      <path d="M60 99L35 107M60 99L85 107M60 99V108" stroke={PAL.slate} strokeWidth="4.4" strokeLinecap="round" />
+      {[34, 60, 86].map((x) => <circle key={x} cx={x} cy="108.4" r="3.6" fill={PAL.slateDark} />)}
+      <rect x="56.6" y="86" width="6.8" height="14" fill={PAL.steel} />
+      <rect x="34" y="80" width="52" height="10" rx="3" fill={LEATHER[1]} />
+      {/* Its back: narrower at the top, a seam round the padding, and the arm rests */}
+      <path d="M39 28Q40 22 46 21.4Q60 19.4 74 21.4Q80 22 81 28L87 58V80H33V58Z" fill={LEATHER[0]} />
+      <path d="M72 21.2L74 21.4Q80 22 81 28L87 58V80H79V58Z" fill={LEATHER[1]} />
+      <path d="M44.6 30Q45 26.6 48.6 26.2Q60 24.8 71.4 26.2Q75 26.6 75.4 30L80 58V78H40V58Z" fill="none" stroke={LEATHER[1]} strokeWidth="1.6" />
+      <path d="M30 78V62M90 78V62" stroke={PAL.slate} strokeWidth="4" />
+      <rect x="24.6" y="56" width="11" height="6.4" rx="2.4" fill={LEATHER[1]} />
+      <rect x="84.4" y="56" width="11" height="6.4" rx="2.4" fill={LEATHER[1]} />
+      {/* His legs under the desk */}
+      <SittingLegs x={60} y={88} floor={110} s={0.86} cloth={[PAL.steelDark, PAL.slate]} />
+      {/* The desk: open underneath, so the chair and the legs show */}
+      <rect x="8" y="78" width="7" height="33" rx="1.4" fill={PAL.woodShade} />
+      <rect x="105" y="78" width="7" height="33" rx="1.4" fill={PAL.woodShade} />
+      {/* The screen on the desk */}
+      <path d="M103 74V62" stroke={PAL.steelDark} strokeWidth="3" />
+      <rect x="90" y="42" width="26" height="21" rx="2" fill={PAL.slateDark} />
+      <rect x="92.6" y="44.6" width="20.8" height="15.8" rx="1" fill={PAL.sky} opacity=".55" />
+      <Bust who="henk" x={60} y={76} scale={0.54} expr="pleased" bold
+        wear={<>
+          {/* His tie */}
+          <path d="M57 96H63L64.7 100.7L63.4 134H56.6L55.3 100.7Z" fill={PAL.red} />
+          <rect x="56.2" y="93.8" width="7.6" height="6.3" rx="2" fill={PAL.redShade} />
+        </>}
+        reach={[
+          { side: 'l', pose: 'side', x: 47, y: 69.6, rotate: 88, scale: 0.44, elbow: [35, 69], under: DESK },
+          { side: 'r', pose: 'side', x: 73, y: 69.6, rotate: -88, scale: 0.44, elbow: [85, 69], mirror: true },
+        ]} />
     </g>
   ),
 

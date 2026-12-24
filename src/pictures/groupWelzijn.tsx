@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Clock, Ground, PAL, SKIN, Shade, Shine } from './kit';
+import { LyingHead, SideBed } from './bed';
 import { Bust } from './bust';
 import { ChildBust } from './child';
 
@@ -24,18 +25,9 @@ export default {
   // clock says three o'clock, the moon is out.
   'w.wakkerliggen': () => (
     <g>
-      <Ground cy={106} rx={50} ry={3.5} />
-      <rect x="10" y="92" width="100" height="12" rx="4" fill={PAL.wood} />
-      <rect x="14" y="74" width="44" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="14" y="72" width="44" height="20" rx="10" fill={PAL.white} />
-      <g transform="translate(20 66) rotate(-90)">
-        <Bust who="amina" x={0} y={44} scale={0.56} emotion="worried" bold />
-      </g>
-      <path d="M50 63Q50 53 59 53C74 53.6 86 62 102 65Q110 66.4 110 72V94H50Z" fill={PAL.purpleLight} />
-      <path d="M50 63Q50 53 59 53H64V94H50Z" fill={PAL.white} opacity=".35" />
-      <path d="M88 61.6L102 65Q110 66.4 110 72V94H88Z" fill={PAL.purple} opacity=".35" />
-      <Clock cx={84} cy={30} r={17} hour={3} minute={0} />
-      <path d="M30 12A11 11 0 1 0 40 30A8.6 8.6 0 1 1 30 12Z" fill={PAL.yellow} />
+      <SideBed blanket={[PAL.white, PAL.purpleLight, PAL.purple]} head={<LyingHead who="amina" emotion="worried" />} />
+      <Clock cx={84} cy={28} r={17} hour={3} minute={0} />
+      <path d="M36 8A11 11 0 1 0 46 26A8.6 8.6 0 1 1 36 8Z" fill={PAL.yellow} />
     </g>
   ),
 

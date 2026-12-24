@@ -16,7 +16,7 @@ export { BUST_HANG, type Reach } from './bustBody';
  * For pictures about feelings: `emotion` gives a clear (still calm, adult) face, `tilt` tilts
  * the head (degrees, + is clockwise) and `arms` adds body language (see BustArms).
  */
-export function Bust({ expr = 'neutral', emotion, talk, ...body }: Omit<Parameters<typeof BustBody>[0], 'kop'> & {
+export function Bust({ expr = 'neutral', emotion, talk, bare, ...body }: Omit<Parameters<typeof BustBody>[0], 'kop'> & {
   expr?: Expr;
   /** A clear feeling instead of the calm `expr`. */
   emotion?: Gevoel;
@@ -25,8 +25,10 @@ export function Bust({ expr = 'neutral', emotion, talk, ...body }: Omit<Paramete
   squint?: boolean;
   /** Features a little larger and bolder, for small pictures. */
   bold?: boolean;
+  /** Without the hard hat or the glasses (in bed). */
+  bare?: boolean;
 }) {
-  return <BustBody {...body} kop={(look) => <Kop who={body.who} expr={expr} emotion={emotion} talk={talk} collar look={look} />} />;
+  return <BustBody {...body} kop={(look) => <Kop who={body.who} expr={expr} emotion={emotion} talk={talk} bare={bare} collar={!body.trui} look={look} />} />;
 }
 
 /** The stranger's suit on the cast's shoulders (BUST), in the character box. */

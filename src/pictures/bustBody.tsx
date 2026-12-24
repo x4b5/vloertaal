@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { crease, dark, line, tube, type Profile } from './leven/vorm';
-import { BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
+import { BUST, BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
 
 // Out of the kit (./kit.tsx) since 4 November 2026: the cast's head is app code, and the kit stays
 // free of it, so the kit can sit in the file that does not change with each deploy (vite.config.ts).
@@ -18,7 +18,7 @@ export const CAST_SIZE = new Map<unknown, (p: { scale?: number; s?: number }) =>
  * for the word pictures, and the path's banners (./units.tsx), which are on the first screen and only
  * need the calm face.
  */
-export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt = 0, look = x > 62 ? 'l' : 'r', arms, reach = [], wear, kop }: {
+export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt = 0, look = x > 62 ? 'l' : 'r', arms, reach = [], wear, trui, kop }: {
   who: CharacterId; x?: number; y?: number; scale?: number;
   /** Face the other way (mirror). */
   flip?: boolean;
@@ -33,6 +33,8 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   /** Something worn over the clothes (a vest), in the bust's box (120 x 140, the neck base at
    *  (60, 96)), drawn with the torso, so a reaching arm's side cuts it as well. */
   wear?: ReactNode;
+  /** Other clothes than their own: a jumper, a cardigan or pyjamas in this colour and its shade. */
+  trui?: [string, string];
   /** The head, turned to that side. */
   kop: (look: 'l' | 'r') => ReactNode;
 }) {
@@ -40,7 +42,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   // With the sloping shoulders, `arms="forehead"` is an arm from the shoulder like a Reach (6 December 2026).
   const arm = BUST_HANG && arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
   const reaches = [...reach, ...arm];
-  const parts = reaches.map((a) => reachParts(who, x, y, scale, a));
+  const parts = reaches.map((a) => reachParts(who, x, y, scale, a, trui));
   // A side with a reaching arm loses the round shoulder that runs down to the bottom edge (it read as
   // a second arm hanging there, the owner on w.hallo, 6 December 2026): the body ends in its flank
   // under the armpit, and the upper arm (drawn before the torso) is the shoulder there. In the box,
@@ -52,6 +54,8 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   const hang = BUST_HANG;
   const hangL = hang && !cutL;
   const hangR = hang && !cutR;
+  const torso = trui ? <path d={BUST} fill={trui[0]} /> : BUST_TORSO[who](id);
+  const navy = who === 'henk' && !trui;
   const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
   const shadeFlank = reaches.some((a) => a.side === 'r');
   return (
@@ -62,12 +66,12 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
             <defs>
               <clipPath id={`${id}-cut`}><path d={hang ? shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang') : flankClip(cutL, cutR)} /></clipPath>
             </defs>
-            <g clipPath={`url(#${id}-cut)`}>{BUST_TORSO[who](id)}{wear}</g>
+            <g clipPath={`url(#${id}-cut)`}>{torso}{wear}</g>
             {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
-            {who === 'henk' && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
-            {who === 'henk' && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
+            {navy && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
+            {navy && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
           </>
-        ) : <>{BUST_TORSO[who](id)}{wear}</>}
+        ) : <>{torso}{wear}</>}
       </g>
       {/* The upper arms over the torso, so the round of the shoulder shows and the arm grows out of it
           (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
@@ -80,13 +84,13 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           <g key={i}>
             {hole(0)}
             {hole(1)}
-            <path d={p.round} fill={BUST_SLEEVE[who][1]} clipPath={`url(#${id}-hole${i}0)`} />
+            <path d={p.round} fill={(trui ?? BUST_SLEEVE[who])[1]} clipPath={`url(#${id}-hole${i}0)`} />
             <g clipPath={`url(#${id}-hole${i}1)`}>{p.upper}</g>
           </g>
         );
       })}
       <g transform={box}>
-        {(hangL || hangR) && <HangArms who={who} id={id} left={hangL} right={hangR} />}
+        {(hangL || hangR) && <HangArms who={trui ? 'stranger' : who} trui={trui} id={id} left={hangL} right={hangR} />}
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           {/* The head turns by itself: `flip` mirrors the body */}
           {kop((look === 'l') !== flip ? 'l' : 'r')}
@@ -226,10 +230,10 @@ export interface Reach {
  * shoulder (drawn before the torso), the elbow sits where the forearm (straight on from the hand)
  * ends, and the forearm and the kit's hand are drawn over the body.
  */
-function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reach) {
-  const [sleeve, cuff] = BUST_SLEEVE[who];
+function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reach, trui?: [string, string]) {
+  const [sleeve, cuff] = trui ?? BUST_SLEEVE[who];
   const skin = SKIN[who];
-  const bare = who === 'jada';
+  const bare = who === 'jada' && !trui;
   const S0: Pt = [bx + ((a.side === 'l' ? 26.4 : 93.6) - 60) * k, by + (104 - 134) * k];
   const W0: Pt = [a.x, a.y];
   const along = a.elbow ? (Math.atan2(W0[0] - a.elbow[0], a.elbow[1] - W0[1]) * 180) / Math.PI : 0;

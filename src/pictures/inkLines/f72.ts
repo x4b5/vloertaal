@@ -17,7 +17,7 @@ export default {
   'w.puzzel': '~Y+~X4,s%qzvuuuntr$4xvstW-k4otr)s,r/oyoxlvkt~WKq~WgsNqiomnnjqZsIq~WJvjvnzo:q~X0s',
   'w.slaapkamer': '~Xz4[s-q~Xus[q6sxutwr%s,q.r&q(t*q)owosWsbqHsKq~WmsNqTsmopnsaqQsRqNsTqMsGtnvp',
   'w.slaapzak': '~Yw6uqvu3svutvs3tut1tyxy0xstvvvyt1s9q$s*p[oynwmuktYsHqFscrkoklmfqerOqOuAujvnto0lwlukshtnsgumxq2quovstut0uyuuxsvpuowb',
-  'w.slabbetje': '~Yd8~X3tytxxuzt1p-t:r~Xvp*s8:rwuswq7ptmtasNqQsSrPq~WNsmppppmsfsmupzp)sp~WNtMqMsUueyk1o(q',
+  'w.slabbetje': '~Yi.vsstpu3w#rzuvuvwu3r~YH#qxvuwryruowlubq(-uyqwoulsnqonfcuzrtpvntlpjd~Wnq~Wntk4mulppmrpvjosh5mvosmpppqmtm&Mcrmpolrhtospwp!pr~WosOrVuhvmyn2p8s3num ~YH~ZLhrn2:s:q6rmg',
   'w.speelgoed': '~X6~Xtvrxtvvzq1twmuqwqvsywtvsvqyvqylwp3oyszvwuxyvs0n7pxtwtuvu1utttsvqxoyrtpxpuntq*s{e3j0pspqnsTsCpBtKqlopmqetLqQsnqp#Vnhpktennpjujuo ~YZ~YDm2urvrrq',
   'w.speen': '~Yj~X#vrstow4vywy0x4s8o9ozoutwrxoylw0vzxxxtwuzt0s&ptFsWrZpQsopsftWydzi6lklpnpltjonokmnoksjsovprktiwhzj4kxqum',
   'w.spelen': '~X*]yrwtxtxwvwvyv5q3oup0pxkxjuq0qt[y#cujxntk1h>rtst(q)s,q)h2nsNsnpomqvptgoaqgpcuYscllqptospxptnsmoojqjsmqjsfwNuiup8nqiilnnplnoonqlsevf0f0lwo ~Y$~Ysd5kvfucqt!0sysxhwpvqxstyyrrNso',

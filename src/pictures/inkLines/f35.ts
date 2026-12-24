@@ -23,11 +23,11 @@ export default {
   'w.premie': '~Y:80s2wxyu0s0o0nylxfwq72suvqwxtuuuwu(x:s9qznyjuPw~WqwHxauoqkoomkKpSnWsjwkyn~YCfmkqmtoup1ssbiknkpgrhvhwm2l',
   'w.recept': '~Y?$ytxwvvtws?v-s)u-r#t!qvnvltJuJs~WmvnrmokjploQqQoTqPoNqMtnuoyo~Xsp-n',
   'w.rug': '~Yiw5t4x01w1tyystwqylttypylvmsowmvhwrw5s1vzqzu5+#;tvsxpynvW3b1rxntq@JtYrapPspXsYopqlHVmlpmsltn8Q+Sznzs1o5qrlhnmmommrlnoktlmopkumxpxd2h6j',
-  'w.slapen': '~ZH(tssukxn0qyu1vwywytvq0otsstqtmviwhtmqhoghmgrjtnwhzjzn ~Yl~X?wsrz9y;6*xyvttuxsxr+s-q8pvptlt~WgsCpJtJpWslpppplrhsntoypohsjtjhoklohrismtlvn2pwsts7q1syuywwqwVtnwl1o',
+  'w.slapen': '~ZF+vrsti1o0s0uywwzvzr0otsstqtnvjvftfpgklhqkrlwe0i 4~YGzrvtstr9tkvkwnxpzsvt8s5x00zrts1n8r6t$y4t7l0tyvvx0svvq%t)q$qvpuhsnppf~V:qMtIpVsq0pvosjsoqomsZqOsSqMshto',
   'w.somber': '~ZP0urvtturz9rvustr9s.q~X!ovosQs~WqqdrnppnsBq~WOunvq8sshwpvrvur1!qsh ~X2~X(3r2vstwtuuvtuwuvw1rwuwqwstrvmyoqr%p1m1tytwut!y2t1wwxuzv!qwmsXsOpTs~WSroouTvkwlwnznzq!lpaihntmqpnsnkoqppnooplolrnpnrotoqlumrnvmslvoso0k1mxr',
   'w.spoed': '~ZP/yrzuxvxxy4u7q1n0nvjyhwhshqkoqsn_yttuqwuusvowsvovq0n2vqts7<v1q1psHrlmqvftBp~WaskrppuOvhwmvp3otqur8ltqrhlingobsjrhdpopqmsntpyothwf6bzp4rvtuwyvzyw0t3sevlxp8tnipgsfxeykwnzo ~Yn~Y5otm1lzs1t08wytuotpmhobnpoopnrl',
   'w.tandarts': '~Xy@3swtwvy3u0y-xqurwtuvuxrwpx6(up3Wxmyfynztvwtvrv1zx5sys4m)twz0tvqtwwvyt6q1psAqLtRqhqpqeorpubMqloqmsmup$prUsoArpqbGspuppktowowrwsvv3&:qsUoCpgniqogvlrjqjnoopnsnvkzo ~YC~Yhr*2synuqfV ~Ys~Y^luqvsvnwqwntmwrtusyqtoylwl',
   'w.vulling': '~ZQ8ustzuv2vrtrtgvm3pst8r;o3h#e~X$owmulrlppmoqqpgEkpmsnuf_quosktnpnpmkolpdlTnQkdodnJsdvgukwm3m2q1t4wxpyp3t1o1p4t1u0nvg',
-  'w.wakkerliggen': '~Y?&2s3xz0w1syp2k4jzlukulrlrjpjmklkfqgtgxfylxo ~Yn~X@tsstr/!w-3(xzuuuuwsws]q9pvptlt~WgsCpLtHpWslpppplrhsntoypohucgokkomplsftmwm3m1q+r1sytwmwlvptmwm0p',
+  'w.wakkerliggen': '~Y?!2s3xwww0v4q1j4jzluktlslrjplokmnmolojrktgukul1kzo 4~YGzrustur0xj1nxq+s4u5xzosst53n9r8u9x4t1nypxtyuxyzsustvq#t-p&pupsjroqpnqi~V:qMtKpTsq0pvosjsoqomsZqOsSqMshto',
   'w.werkdruk': '~ZB9zsyt3xxyw0u0t1qxpzk2hznujuhsfqhnlmlmnkniqgtcyfylzn1n _#~Xxsuus-q~X?r8ussus~Xrova1oqaqaqOtoqpnsWqZqosovpsXqbppposFqnsoymsKqorq9f ~Y1~YPzrusuvzxy0u4wtturvptktrxtuqypvnuo0mxt5)zyxw1s5qtpsJqZtSrOppqtYsnvnwn5o6msjmkngphsbeppltnxpsivhylvmwp ~ZZ~Ymusuyv0txpwpvnunrlqooojslwiul',
 } as Record<string, string>;
