@@ -288,7 +288,8 @@ const BODY = {
  * the light stays on the top left). `step` is the stride (0 standing, 1 running); `sit` sits it on
  * the floor, the legs out to the right; `sit="front"` sits it on a chair, a bench or a toilet seen
  * from the front (the knees towards us, the shins hanging down, the shoes from the front; (x, y) is
- * then the floor under its feet and the seat is about 10 (a toddler) or 13 (a child) above it).
+ * then the floor under its feet and the seat is about 10 (a toddler) or 13 (a child) above it);
+ * `sit="side"` sits it on such a seat seen from the side, facing right.
  *
  * `near` and `far` replace the hanging arms (elbow and hand, in the child's units; the shoulders are
  * at (±6.2, sh + 2.6): -40.2 for a child, -30.2 for a toddler; sitting on the floor 18 or 11
@@ -300,7 +301,7 @@ const BODY = {
  * colour), `coat` (a zipped coat with pocket flaps and a band at the hem: the lost boy), `shoes`.
  */
 export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean = 0, left = false, near, far, nearHand, farHand, top = [PAL.sky, PAL.skyShade], sleeves = 'long', legs = [PAL.navy, PAL.navyShade], dungarees = false, coat = false, shoes = PAL.slate, wrapNear, children, ...look }: ChildLook & {
-  x: number; y: number; s?: number; age?: 'child' | 'toddler'; step?: number; sit?: boolean | 'front';
+  x: number; y: number; s?: number; age?: 'child' | 'toddler'; step?: number; sit?: boolean | 'front' | 'side';
   /** Bend the upper body forward about the hips, in degrees (over a bucket, coughing). */
   lean?: number; left?: boolean;
   near?: ChildArm; far?: ChildArm;
@@ -315,8 +316,10 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   // Sitting on the floor: the hips on the floor. On a seat, seen from the front: the hips at the seat,
   // the knees towards us, the shins hanging down to the feet.
   const front = sit === 'front';
+  // On a seat from the side: the thighs forward, the shins down.
+  const side = sit === 'side';
   const shin = -3.6 - B.knee;
-  const dy = front ? -3.6 - shin - 3.6 - B.hip : sit ? -B.hip - 5.6 : 0;
+  const dy = front || side ? -3.6 - shin - 3.6 - B.hip : sit ? -B.hip - 5.6 : 0;
   const neckY = B.neck + dy;
   const shY = B.sh + dy;
   const hipY = B.hip + dy;
@@ -328,11 +331,15 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const lk = age === 'toddler' ? 0.8 : 1;
   const nearLeg: Pt[] = front
     ? [[3.4, hipY + 2.6], [3.4, hipY + 3.6], [3.6, -3.6]]
+    : side
+    ? [[1, hipY + 0.6], [11, hipY + 1], [11.6, -3.6]]
     : sit
     ? [[1.6, hipY + 1.4], [1.6 + 11 * lk, -4.6], [1.6 + 21 * lk, -3.6]]
     : [[2.8, hipY], [2.8 + 5 * st, B.knee + Math.abs(st) * 1.2], [2.8 + 10 * st, -3.6]];
   const farLeg: Pt[] = front
     ? [[-3.4, hipY + 2.6], [-3.4, hipY + 3.6], [-3.6, -3.6]]
+    : side
+    ? [[-1, hipY], [8.6, hipY + 0.6], [8.8, -4]]
     : sit
     ? [[-1.4, hipY + 0.4], [-1.4 + 11 * lk, -6.4], [-1.4 + 21 * lk, -5.8]]
     : [[-2.8, hipY], [-3.6 - 4 * st, B.knee + 0.4], [-3.8 - 9 * st, -3.6 - 1.8 * st]];
@@ -427,9 +434,9 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     <>
       {rims}
       {leg(farLeg, ls)}
-      {shoe(farLeg[2], sit ? -84 : -16 * st, shoes)}
+      {shoe(farLeg[2], sit && !side ? -84 : -16 * st, shoes)}
       {leg(nearLeg, lc)}
-      {shoe(nearLeg[2], sit ? -80 : 0, shoes)}
+      {shoe(nearLeg[2], sit && !side ? -80 : 0, shoes)}
     </>
   );
   // Leaning: the upper body turns about the hips (`lean` degrees forward); the legs stay

@@ -14,6 +14,7 @@ export default {
         <circle key={i} cx={x} cy={y} r="1.3" fill={PAL.steel} />
       ))}
       <Move kind="from" dy={20}>
+        <g transform="translate(3 15)">
         <g transform="rotate(-20 82 86)">
           {/* The shaver: the foil head on his cheek, a dark body */}
           <rect x="66" y="64" width="28" height="10" rx="4" fill={PAL.mist} />
@@ -24,6 +25,7 @@ export default {
         </g>
         {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right */}
         <Hand pose="grip" x={94.8} y={91.9} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        </g>
       </Move>
     </g>
   ),

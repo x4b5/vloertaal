@@ -1,3 +1,4 @@
+import { PYJAMA } from '../bed';
 import type { JSX } from 'react';
 import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
 import { Pose } from '../poses';
@@ -41,11 +42,16 @@ export default {
           <rect x="30" y="66" width="76" height="8" rx="2" fill={PAL.skyShade} />
           <rect x="30" y="65" width="76" height="5" rx="2" fill={PAL.sky} />
           {/* The client, lying on his back on it */}
-          <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]}
+          <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]} bare
+            clothes={[...PYJAMA, ...PYJAMA, ...PYJAMA]}
             near={[[20.6, 0.4], [40, 0.6]]} far={[[20.6, -0.6], [40, -0.4]]}
             nearFoot={-80} farFoot={-80}
             nearArm={[[-14, -3], [-2, -1.6]]} farArm={[[-15, -4], [-3, -2.6]]}
           />
+          {/* The blanket over his legs */}
+          <path d="M71 66V56Q73 50.6 80 51Q92 52 103 51.6Q111 52 111 60V66Z" fill={PAL.blueLight} />
+          <path d="M71 66V56Q73 50.6 80 51Q77 57 77.6 66Z" fill={PAL.white} />
+          <path d="M100 51.7L103 51.6Q111 52 111 60V66H101Q103 58 100 51.7Z" fill={PAL.blue} opacity=".4" />
           <path d={`M28 ${EDGE}H108`} stroke={PAL.skyShade} strokeWidth="7" />
           <path d={`M28 ${EDGE - 1.4}H108`} stroke={PAL.sky} strokeWidth="4" />
           <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />

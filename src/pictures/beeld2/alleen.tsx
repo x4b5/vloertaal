@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -28,9 +29,8 @@ export default {
       <Chair x={72} />
       <Chair x={97} />
       <Bust who="henk" x={32} y={91} scale={0.64} expr="neutral" bold />
-      {/* The table: legs and top */}
-      <rect x="14" y="90" width="6" height="16" rx="1.5" fill={PAL.slate} />
-      <rect x="100" y="90" width="6" height="16" rx="1.5" fill={PAL.slateDark} />
+      {/* The table: its closed front and its top */}
+      <Voorkant x0={11} x1={109} y={92} floor={106} />
       <rect x="6" y="86" width="108" height="8" rx="2" fill={PAL.wood} />
       <rect x="6" y="84" width="108" height="5" rx="2" fill={PAL.card} />
       {/* His mug */}

@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shade } from '../kit';
 import { HardHat } from '../gear';
@@ -31,8 +32,7 @@ export default {
         { side: 'l', pose: 'hold', x: 70, y: 84, rotate: -14, scale: 0.42, mirror: true, elbow: [80, 100], keep: true, hold: <JobCard x={48} y={42} s={0.95} /> },
       ]} />
       {/* The table */}
-      <rect x="14" y="102" width="7" height="10" rx="2" fill={PAL.cardDark} />
-      <rect x="99" y="102" width="7" height="10" rx="2" fill={PAL.cardDark} />
+      <Voorkant x0={11} x1={109} y={102} floor={112} />
       <rect x="6" y="98" width="108" height="8" rx="3" fill={PAL.wood} />
       <rect x="6" y="98" width="108" height="3" rx="1.5" fill={PAL.card} />
     </g>

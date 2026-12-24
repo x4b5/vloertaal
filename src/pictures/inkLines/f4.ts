@@ -17,7 +17,7 @@ export default {
   'w.plaatje': '~Yg8xtuttz~X2?6rxux2txq~X+s<q$pyouku~WJq~WesRplnolonpmritJqTrQqRtlunwp6r&Z-aspsntn ~Ya?P+b0~X6s#q/sekKVms',
   'w.scheur': '~Yi&[t~Xzqvtsus]q~X>s<q.quou~V=q~WgsUpbsopqoqJsLq~WEsGsoup%q~Xwt',
   'w.spreken': '~X]~X$6sxt46v0s2ytuvpycus+l+k3t07x3t1wvwuzt6s+otTsNp~WQsopuKtlvlvnxp4o6msgrlmlngooomqktmqlkppmrotoxoufwhzlwovm ~Y[~YLvrut12vxz+t2r2q4h!l2kxptnrnqpnrntn0hwivfrdqgnflfjjqotl ~Y%~Yburusz0y5u3r1m6k4mwntmqppporotnzgvfsiofmkmmporotn ~Yz~Yrwrwvvzuzs0p0nynvosornponslvmukpjliroso',
-  'w.taalhuis': '~X1z^sxwturw$q?t~Xyqxrwtsvr+s*q-r~X6qvnusxyvtwr3pwtvr5owosnqopqorcGr~WWqLtLpOsr6qumvnqnpqnsdtnqmrdsouovqwrslnrnpomsYq~WDsJumrkvmyp ~YZ~Y[prsuyo0uusrn',
+  'w.taalhuis': '~X1z^sxwturw$q?t~Xyqxrwtsvr+s*q-r~X6qvnusxwtvwr5pvptmtr8pvothrTqBs~WlqKsHqmqqnsampppqbsmuovqwrslnrnpomsYq~WDsJumrkvmyp ~YZ~Y[prsuyo0uusrn',
   'w.vastleggen': '~YW00svttw2rvttvsy6s7qvsutsvuttwp=t)supws**#wp4wusstvtstq@prblnsdkpnennvr$pxluIs~WkqHskrmoomompNtQqPsOpQtEtnwp.rtktoup3ssntnuq',
   'w.vertaalapp': '~Yg4)r)tvt12uzsvp>t.r~Xvp,s:ruowouiv~Wjt~Wgplolkolpkq~WBtNqNrMsltmvnzo%r',
   'w.vertalen': '~Ye71rwswvtvq~X&pyptkt~WXsJ&nrqotUlrmppppnqDsOtktpyo.r@s ~Y+{ur2u9131y36pvtsvqwj0g8ntmpUTqntnvq0qnnjlWklnqnroul ~Yg~Yk~Xus~Xwqyutttyr/s@pxoumtmst#ovqrmoMU~WXqlpooplqPtKsownvp ~Xr~Ylvtut1400turuovit0w+zuttvrupwlumrYihmiinidsorppqmtp+T',

@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -14,9 +15,9 @@ export default {
       <Bust who="amina" x={92} y={86} scale={0.42} expr="pleased" bold />
       <Bust who="henk" x={60} y={82} scale={0.46} expr="pleased" bold />
       {/* The long desk */}
+      <Voorkant x0={12} x1={108} y={88} floor={105} />
       <rect x="8" y="80" width="104" height="8" rx="3" fill={PAL.card} />
       <rect x="8" y="86" width="104" height="5" rx="2" fill={PAL.cardShade} />
-      <path d="M16 90V106M104 90V106" stroke={PAL.cardDark} strokeWidth="5" strokeLinecap="round" />
       <Shine d="M14 82H40" width={2.2} opacity={0.6} />
       {/* Three screens, backs to us */}
       {[28, 60, 92].map((x) => (

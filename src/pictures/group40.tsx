@@ -1,3 +1,4 @@
+import { Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
@@ -16,12 +17,11 @@ import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine,
  *    (Jada, one hand straight up). "de beurt", "de mening" and "de agenda" have no picture.
  */
 
-/** A table seen from the front: the top and two legs (the people sit behind it). */
+/** A table seen from the front: the top and a closed front (the people sit behind it). */
 function Table({ x = 10, y = 84, w = 100 }: { x?: number; y?: number; w?: number }) {
   return (
     <g>
-      <rect x={x + 8} y={y + 8} width="7" height="18" rx="2" fill={PAL.cardDark} />
-      <rect x={x + w - 15} y={y + 8} width="7" height="18" rx="2" fill={PAL.cardDark} />
+      <Voorkant x0={x + 5} x1={x + w - 5} y={y + 8} floor={y + 19} />
       <rect x={x} y={y} width={w} height="11" rx="3" fill={PAL.wood} />
       <path d={`M${x + 4} ${y + 2.6}H${x + w - 4}`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
     </g>

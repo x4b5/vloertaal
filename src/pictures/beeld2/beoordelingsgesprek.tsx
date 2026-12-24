@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
@@ -37,8 +38,7 @@ export default {
         { side: 'l', pose: 'hold', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
       ]} />
       {/* The table */}
-      <rect x="14" y="100" width="7" height="10" rx="2" fill={PAL.cardDark} />
-      <rect x="99" y="100" width="7" height="10" rx="2" fill={PAL.cardDark} />
+      <Voorkant x0={11} x1={109} y={100} floor={110} />
       <rect x="6" y="96" width="108" height="8" rx="3" fill={PAL.wood} />
       <rect x="6" y="96" width="108" height="3" rx="1.5" fill={PAL.card} />
     </g>

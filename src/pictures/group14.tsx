@@ -1,7 +1,4 @@
 import type { JSX, ReactNode } from 'react';
-import type { CharacterId } from '../components/Characters';
-import { Kop } from './leven/kop';
-import type { Expr } from '../components/Faces';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, Figure } from './bust';
 import { Pose } from './poses';
@@ -102,18 +99,6 @@ function Wheel({ cx, cy, r, tyre = PAL.slate, spokes = 6, width }: { cx: number;
       <circle cx={cx} cy={cy} r={r - tw * 0.55} fill="none" stroke={PAL.steel} strokeWidth="2" />
       <circle cx={cx} cy={cy} r={r} fill="none" stroke={tyre} strokeWidth={tw} />
       <circle cx={cx} cy={cy} r={Math.max(2.6, r * 0.13)} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/** A cast head on custom clothes (the 120 x 134 bust box, like the kit's Bust). */
-function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', flip = false }: {
-  who: CharacterId; torso: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; flip?: boolean;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {torso}
-      <Kop who={who} expr={expr} />
     </g>
   );
 }
@@ -785,37 +770,15 @@ export default {
   // Once and slowly (it is put on: it happens once).
   'w.aankleden': () => (
     <g>
-      <Person
-        who="henk"
-        x={72}
-        y={112}
-        scale={0.62}
-        expr="pleased"
-        torso={(
-          <>
-            <path d="M18 134C18 104 35 92 60 92C85 92 102 104 102 134Z" fill={SKIN.henk[0]} />
-            <path d="M34 134V104Q34 96 44 94Q52 104 60 104Q68 104 76 94Q86 96 86 104V134Z" fill={PAL.white} />
-            <path d="M76 94Q86 96 86 104V134H78Z" fill={PAL.paperShade} />
-          </>
-        )}
-      />
-      {/* The jumper, bunched round his neck and shoulders, comes down; her hand on its hem, her arm
-          from the shoulder (6 December 2026) */}
-      <Bust who="amina" x={26} y={126} scale={0.46} expr="pleased" flip reach={[{ side: 'r', pose: 'hold', x: 38, y: 118, rotate: 20, scale: 0.5, elbow: [36, 136], keep: true, hold: (
-        <Move kind="from" dy={-22} once>
-          <g transform="translate(0 20)">
-            {/* Pulled over his head, his arms still inside: the empty sleeves hang beside him, the hem on his chest */}
-            <path d="M47 70Q39.6 73 38.4 81L35.4 96.4L45.6 98L49.6 80Z" fill={PAL.clay} />
-            <path d="M97 70Q104.4 73 105.6 81L108.6 96.4L98.4 98L94.4 80Z" fill={PAL.clayShade} />
-            <path d="M35.8 94L35.4 96.4L45.6 98L46.2 95.4ZM108.2 94L108.6 96.4L98.4 98L97.8 95.4Z" fill="#8f4a33" />
-            <path d="M60 64.4Q52 67.6 47 70L49 86Q72 81 95 86L97 70Q92 67.6 84 64.4Q72 72 60 64.4Z" fill={PAL.clay} />
-            <path d="M84 64.4Q92 67.6 97 70L95 86Q90 84.8 85.6 84.2Q88 74 84 64.4Z" fill={PAL.clayShade} />
-            <path d="M60 65Q72 73.4 84 65" fill="none" stroke={PAL.clayShade} strokeWidth="3.4" strokeLinecap="round" />
-            <path d="M49.4 84.6Q72 79.6 94.6 84.6" fill="none" stroke={PAL.clayShade} strokeWidth="3" strokeLinecap="round" />
-          </g>
-        </Move>
-      ) }]} />
-      <Arrow from={[112, 62]} to={[112, 94]} color={PAL.sky} width={5} head={8} />
+      {/* The jumper is on, his arms in the sleeves; under it his white vest still shows */}
+      <Bust who="henk" x={74} y={122} scale={0.7} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
+        <path d="M20 122Q60 114 100 122V136H20Z" fill={PAL.white} />
+        <path d="M84 118.6Q92 119.6 100 122V136H86Z" fill={PAL.paperShade} />
+        <path d="M22 121Q60 113 98 121" fill="none" stroke={PAL.clayShade} strokeWidth="4.6" />
+      </>} />
+      {/* Her hand pulls its hem down */}
+      <Bust who="amina" x={26} y={126} scale={0.5} expr="pleased" flip reach={[{ side: 'r', pose: 'pinch', x: 50, y: 120, rotate: 30, scale: 0.44, elbow: [42, 128] }]} />
+      <Arrow from={[113, 66]} to={[113, 98]} color={PAL.sky} width={5} head={8} />
     </g>
   ),
 

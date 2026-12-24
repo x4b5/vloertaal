@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shade, Shine, Tick } from '../kit';
+import { Ground, PAL, SKIN, Shine, Tick } from '../kit';
 import { Child } from '../child';
 
 export default {
@@ -8,32 +8,29 @@ export default {
   // by itself.
   'w.zindelijk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={56} cy={104} rx={40} ry={4} />
-      {/* The toilet: cistern and bowl */}
-      <rect x="28" y="22" width="56" height="34" rx="5" fill={PAL.paper} />
-      <rect x="72" y="22" width="12" height="34" rx="5" fill={PAL.paperShade} />
-      <rect x="50" y="17" width="12" height="6" rx="2" fill={PAL.mist} />
-      <Shade color={PAL.paperShade} opacity={1} at={[90, 80, 14, 30]}>
-        <path d="M22 62Q22 56 28 56H84Q90 56 90 62Q90 80 76 88L74 100H38L36 88Q22 80 22 62Z" fill={PAL.paper} />
-      </Shade>
-      {/* The child's seat on the rim */}
-      <ellipse cx="56" cy="60" rx="30" ry="6" fill={PAL.sky} />
-      {/* The child (child.tsx), sitting on the seat: its long T-shirt over its knees, its feet on the step */}
-      <Child
-        x={56} y={80} s={1.36} age="toddler" sit="front" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
-        top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
-        near={[[9.6, -19.4], [10.8, -13.2]]} far={[[-9.6, -19.4], [-10.8, -13.2]]}
-      >
-        {/* The long T-shirt over its knees */}
-        <path d="M-9.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H-8Q-9.8 -6.6 -9.8 -8.4Z" fill={PAL.yellow} />
-        <path d="M5.4 -13H9.4L9.8 -8.4Q9.8 -6.6 8 -6.6H5.4Z" fill={PAL.yellowShade} />
-      </Child>
+      <Ground cx={56} cy={107} rx={46} ry={4} />
+      {/* The toilet from the side: cistern, foot, bowl */}
+      <rect x="12" y="28" width="20" height="40" rx="4" fill={PAL.white} />
+      <path d="M26 28H28Q32 28 32 32V64Q32 68 28 68H26Z" fill={PAL.paperShade} />
+      <path d="M24 90H46L48 106H22Z" fill={PAL.paperShade} />
+      <path d="M12 70H62V76Q60 92 42 94H28Q14 92 12 78Z" fill={PAL.white} />
+      <path d="M52 70H62V76Q60 90 46 93.6Q53 84 52 70Z" fill={PAL.paperShade} />
       {/* The step */}
-      <rect x="34" y="80" width="44" height="24" rx="2" fill={PAL.green} />
-      <rect x="68" y="80" width="10" height="24" rx="2" fill={PAL.greenShade} />
-      <rect x="34" y="80" width="44" height="3" rx="1" fill={PAL.lime} opacity=".5" />
-      <Shine d="M27 64Q28 74 34 80" width={3} opacity={0.8} />
-      <Tick x={98} y={30} r={13} color={PAL.ok} shade={PAL.okShade} />
+      <rect x="58" y="88" width="30" height="19" rx="2" fill={PAL.green} />
+      <rect x="78" y="88" width="10" height="19" rx="2" fill={PAL.greenShade} />
+      {/* The child on its own small seat, its feet on the step */}
+      <Child
+        x={46} y={88} s={1.6} age="toddler" sit="side" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
+        top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
+        near={[[8.4, -17.6], [12, -14]]} far={[[4, -18], [10, -15]]}
+      >
+        {/* The long T-shirt over its thighs */}
+        <path d="M-8.8 -16.4H5Q9 -16 9.4 -12.6L9 -9.4Q-1 -7.6 -8.8 -8.6Z" fill={PAL.yellow} />
+        <path d="M-8.8 -10.6Q0 -9.6 9.2 -11.4L9 -9.4Q-1 -7.6 -8.8 -8.6Z" fill={PAL.yellowShade} />
+      </Child>
+      <rect x="28" y="70" width="37" height="5.4" rx="2.7" fill={PAL.sky} />
+      <Shine d="M18 34V54" width={2.6} opacity={0.9} />
+      <Tick x={98} y={32} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

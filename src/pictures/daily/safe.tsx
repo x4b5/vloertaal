@@ -74,7 +74,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="henk" x={56} y={88} scale={0.66} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
       {/* The police cap */}
-      <path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} />
+      <g transform="translate(0 -6)"><path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} /></g>
       <Desk y={82} color={PAL.blue} shade={PAL.blueShade} />
       <path d="M22 88H76L84 108H14Z" fill={PAL.white} /><path d="M28 94H58M25 101H50" stroke={PAL.line} strokeWidth="2.6" />
       <WritingHand x={86} y={112} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={14} />

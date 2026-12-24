@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
@@ -14,8 +15,7 @@ export default {
       <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={91} y={100} scale={0.5} expr="pleased" talk bold flip />
       {/* The table */}
-      <rect x="14" y="96" width="7" height="12" rx="2" fill={PAL.cardDark} />
-      <rect x="99" y="96" width="7" height="12" rx="2" fill={PAL.cardDark} />
+      <Voorkant x0={11} x1={109} y={96} floor={109} />
       <rect x="6" y="90" width="108" height="9" rx="3" fill={PAL.wood} />
       <rect x="6" y="90" width="108" height="3.5" rx="1.75" fill={PAL.card} />
       {/* The sheet, standing up between them: a stepped line going up, and a seedling */}

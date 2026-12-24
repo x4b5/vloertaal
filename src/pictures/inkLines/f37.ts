@@ -7,7 +7,7 @@ export default {
   'w.carpoolen': '~Yx~X!1s0v;>+wxuwwuzr(s#nxntcqoz$qxtuusvr1pwpultZs~V@qCsOqXslpooplsjtltoxp8rpljrnqnppmsQrJwezh%Yzn3p ~YL~ZHcrqz~X1q7rpl',
   'w.fiets': '~Y6~X00sxuvuw!tvtw2r0utttvoxhukrrt4r2u2yz0vzu0t9q0o0mzjyixivjseriogmiijfofrgvZf+typxovntorkpmrm2nxlyjwcwbqgojonnjklhogqnsfwcvi0ixnqolropqntotq9r(q+rvnpmsjkqkonoqptpyo0p2s1tqmul!kvs ~Y3~X$ptWympowjv1[sssq/X$cmYnq ~YK~Yck028svsm ~ZK~Yns7ssumwi ~X+~Ynqsr5unxi ~Y:~Yskxpu4ywt @~Ytkz3yxu ~Za~Ytj7xo1m )~Y6pwqx/rurqq ~Y/~Y6p28rtq ~Zl~Y6d1ur5sql ,~Y:nru11m0m ~Y-~Y;grtzuq5k ~Zn~Y;crwvzvukrq ~Y_~Y@a2uvvu ~Xu~Y[c1uvvt0b ~ZS~Y[z8voun ~ZE~Y]h+ss0t ~ZK~Y^r!0quq ~X1~Y{i7utys ~X9~Y{q+tsxpup ~X)~Y{x4vovmin',
   'w.fietspad': '~Za<1tzvvwuwt1q0m0mvius;q(qvntmqpmqIsTjnklniqlthxiym ~Yh@+rts0%+~X92(2@2)qtps~WHq~WfsSqpp?~V7#~WZto',
-  'w.gordel': '~Yd8)r1vvvuzs6p1ovnu(txtzwyyw1sys8q*s-q&s/p1mzkxNq~WqtVp~WotlqlknhpFtOqQrHvfziwnzo0q$qjnlhrcukxkyo',
+  'w.gordel': '~Yd8)r1vvvuzs6p1ovnu(txtzwyyw1sys8q*s-q&s/p1mzkxNq~WqtVp~WotiqmgphpJtOqQrHvfziwnzo0q$qjnlhrcukxkyo',
   'w.inchecken': '~Zdywrws1xvvuxs2n3mxlvr~X8pzowkxkuisq~X6ysttsvpxjtr0pxptltfrmpoppnqglppoqosnupxpqPtLkqjnkhojrWrobqoqpoqifrmsnqntnrnonsoqnmgnqrpuouMtHsqLsfxp~Xtw5rvutu#m(s4vwuwwyrtftnwn0n=rukvmxm ~YR~X2qzxrrk ~YI~Ykurus!8uwqwU/nsnqpnqgRsDpoppornsntpvp~X!ssf',
   'w.instappen': '~Y38wssustr3~X$rvttttxoxmt~WUsr0~Xrsusuvsws[q~X&qwozmvkvftgvnqqornwmomplmrm5rxquosmppsiqoqrmtnxosiLqmpMrpzownvmuktkqhmnloijonmrhsSqSthxh6e!cyozr~X!qZbqotozi5f',
   'w.kaartje': '~ZW{vrvtvzy~Xrqtmupuvvxssty~XtpynuhtMvNy~V)8mrnqpppmk~WpspvpvmmolqpokArmtmyo~YLb',

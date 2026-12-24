@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.afdeling': '~Yc~X!xrztxvuxrwqwr4pzm4zsuu2wvvtvuosjunphreslvkwm0pzsxvvxu1s1p2uwryttsuxvuvt2wvsurzswowntnrq*owotprnpomsOZqGtHq~WnrUsp*ownsmoqoqPnrmopnsmqktmvptiulwnwqrftouplfphvgum0mvqxrzuzxw1rxqwnvp0vttus4trtnvn4nvmwqsklhoopltnrhujxl',
+  'w.afdeling': '~Yc~X!xrztxvuxrwqwr4pzm4zsuu2wvvtvuosjunphreslvkwm0pzsxvvxu1s1p2uwryttsuxvuvt2wvsurzswowmtq$pups~V$rNsOpWsoqpnqVmponrdtnvptiulwnwqrftouplfphvgum0mvqxrzuzxw1rxqwnvp0vttus4trtnvn4nvmwqsklhoopltnrhujxl',
   'w.balie': '~Yl=>stts/7s%q9ruus7b!r!q*s.f6j3psVs~WnpcsVsPpNspqqTsOrGlrppra5W4b/qslvourwusx5rrdyj',
   'w.beamer': '~X16?t]pvtutsvoxuwr~X:puqtntMqDsKqnqplopqoqGsFnnsmtovq ~Yh~Y1>t>q8rwtuxpvtws2r$oylwruquotjroppm~WfrqwpsirpqqorolmpnqgrStlpntm',
   'w.begeleiden': '~Yytyrusxyt0utstqtltryqyn0uswvvswuw1u2wt7u2otstuxptsvvqvkwXtYrjomnp,qtms5^v&$sscspvpxu$!svquT#msnqpoqorgRtppmtmropqjslldoZpml8h7ruwutvqznsenopnslqporpyewa0auTpnpqptpwntnqnnplqhsWwWvhup4nwosmkgrlnoqosoupvi ~Xx%wrvtuuuvt2rzozxwsvvtx3tzs1oxmvrzpvotqxls2;u)3xtzquosesoqmsmqpothkYpepuo1j6xysuqwmthpnppsnpnqrowdth2WtVpopqpsqwpsosmonjrlqgriyRulzpsowmqXsmvk',

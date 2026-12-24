@@ -13,7 +13,7 @@ export default {
   'w.kinderstoel': '~Yi&#s0vxyu2s@%sytuxtwr5pwkuVrtvqw5&6-18sypvnumsnoYIhrx&owmtnppokRQqKrk*ptntlppmxSgsa:ptlsnqonqnzZ.~WcrmsoWrnppppmsZsnvnwq&pqEtkxk2m ~YM~Yxm(~XrsxqlT ~Y$~Yzy%ws ~X^~Y3h/vr',
   'w.knuffel': '~X=9zt11y9v49q5uzayiwqvsvxryo0j7vxw3r3n3i221z4tyr0o1n00vvvtxpynukvktlsiphnooesdqjwludsgnnpnmqltlvmzopooskqnnojsfwgyjxowp1kjilhqismwdgYndretfxn',
   'w.luier': '~X$~X0~Xzs~X@qzuvwtxr56nvttxrxo5orcpr4owaxkuiykzl5i<n6mtMqStmppmnWkTianmilSgqnrdbwnqpmrjuduq6tsbtmupzo',
-  'w.potje': '~YY~X21r2wyxv3s:rtnubrrwxs!rxtxuuutys%3vtupvoth)mwlulsLpDthomneOopqptn2lsTultn0o&rxprlbropqpqetYwfyjxp',
+  'w.potje': '~YK&3r0vyxw0v7r.pvntYqq07uutvuw6sxqwtxvwzttwxusurvtwqvpuptmrqzstxuvuuzrupunsPqppjrpqpsluasUrjqoppokQmopmumxpjKsmtmupxoxrvttlunwp3prkZrnpporGugwixm0m',
   'w.puzzel': '~Y+~X4,s%qzvuuuntr$4xvstW-k4otr)s,r/oyoxlvkt~WKq~WgsNqiomnnjqZsIq~WJvjvnzo:q~X0s',
   'w.slaapkamer': '~Xz4[s-q~Xus[q6sxutwr%s,q.r&q(t*q)owosWsbqHsKq~WmsNqTsmopnsaqQsRqNsTqMsGtnvp',
   'w.slaapzak': '~Yw6uqvu3svutvs3tut1tyxy0xstvvvyt1s9q$s*p[oynwmuktYsHqFscrkoklmfqerOqOuAujvnto0lwlukshtnsgumxq2quovstut0uyuuxsvpuowb',
@@ -23,5 +23,5 @@ export default {
   'w.spelen': '~X*]yrwtxtxwvwvyv5q3oup0pxkxjuq0qt[y#cujxntk1h>rtst(q)s,q)h2nsNsnpomqvptgoaqgpcuYscllqptospxptnsmoojqjsmqjsfwNuiup8nqiilnnplnoonqlsevf0f0lwo ~Y$~Ysd5kvfucqt!0sysxhwpvqxstyyrrNso',
   'w.verschonen': '~Z+k99uwqtY4osoqpre7jzlvjtkqimnlsmuptm2huqtmwqspupwsyprnsp ~ZU~X$trstt6qsmss7ovmwexauYqenkmnnsUtlto0n6q^t ~Y&~Ypvsttxurwmuts4rvkxpvrtts/xrsnvkwo0q0wv2t.pwpujtq1quntfs~WjrHqGsIqUrnqqnrhjonkqMtmvl0n0rwvuxrx4qvhwm2m2qtt1u01wsuetowo1pwryq2t',
   'w.zandbak': '~ZK?0swtuwrupwmtqsn$p-#r0stss6r#a!c5b9ls~WhqLtPpMsmpqnqYritl3f*Ltosmtqyrrmsptq1rtsstrwvrrmsptq/sttrxyrqgwj0jwowqzuzxz2q2wrxGsYokroum ~Y4~YAmuqt1qxrqqmo',
-  'w.zindelijk': '~YW23r0wtuvtuxuzrvsu9swtuwvjyl1n1rxuyvwxv0t4o0owmvivlslrjplommnkr-pxytvvuzr1p3ozl1jznvr,owntIp~WptnppnrNlmlkhXphrismtmtp0opkrEritkuovp8qslzeuptovqto',
+  'w.zindelijk': '~X{swswqutxrutwttuwusvutv1qwswpvsvl1ltnxkvouqy5txvx9rvqutvwwxtttsuwvstqvtypvosmss0xtvvu0+swusur-quouWsJpopqpqerXkwfxv$qtpsUrNptRjoklnjofrYzqmpppplq~WUtnyn,rroonsnplsormtnsluptnvoto1mus ~ZU<zsyt0zuwuyt1p1m1hyktmshqfkljojqlrhukvm0jyo ~X#~X6r&voypxqqjkojj',
 } as Record<string, string>;

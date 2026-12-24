@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { ChildBust } from '../child';
+import { ChildBust, ChildHeadArt } from '../child';
 import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
 
 /** A germ: a green blob with short round-tipped spikes. */
@@ -99,19 +99,20 @@ export default {
       <rect x="62" y="12" width="44" height="32" rx="2.4" fill={PAL.mist} />
       <rect x="65" y="15" width="38" height="26" rx="1" fill={PAL.ice} />
       <path d="M84 15V41M65 28H103" stroke={PAL.mist} strokeWidth="2.6" />
-      {/* The sofa: back */}
-      <rect x="46" y="56" width="70" height="32" rx="6" fill={PAL.blue} />
-      {/* The child, lying with the head on a cushion */}
-      <rect x="52" y="64" width="24" height="18" rx="4" fill={PAL.yellow} />
-      <ChildBust x={66} y={98} scale={0.46} skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.sky, PAL.skyShade]} emotion="rest" />
-      {/* The blanket over the child */}
-      <path d="M52 84Q58 78 70 80Q90 78 111 82V98H52Z" fill={PAL.orange} />
-      <path d="M92 79Q102 80 111 82V98H92Z" fill={PAL.orangeShade} />
-      <path d="M58 88Q74 85 90 88" fill="none" stroke={PAL.orangeLight} strokeWidth="2" />
-      {/* The seat and the arms */}
-      <rect x="46" y="94" width="70" height="12" rx="3" fill={PAL.blueShade} />
-      <rect x="42" y="74" width="10" height="32" rx="3" fill={PAL.blueLight} />
-      <rect x="110" y="74" width="8" height="32" rx="3" fill={PAL.blueShade} />
+      {/* The sofa: the back, the far arm, the seat */}
+      <rect x="44" y="56" width="70" height="36" rx="6" fill={PAL.blue} />
+      <rect x="42" y="90" width="74" height="15" rx="3" fill={PAL.blueShade} />
+      <rect x="44" y="86" width="70" height="9" rx="3" fill={PAL.blueLight} />
+      <rect x="108" y="68" width="10" height="38" rx="4" fill={PAL.blueShade} />
+      {/* The child lies on it: the head on a cushion against the arm, the blanket up to the chin */}
+      <path d="M47 72Q46 66 52 66.6L68 70Q73 72 72 80L71 88H48Z" fill={PAL.yellow} />
+      <g transform="translate(63 74) rotate(-74) scale(0.4) translate(-60 -60)">
+        <ChildHeadArt skin={SKIN.jada} hair="curls" tone="dark" emotion="rest" />
+      </g>
+      <path d="M71 91V76Q72 70 80 69.6Q90 69.6 97 73.6Q102 71 105.6 74Q109 78 108.6 91Z" fill={PAL.orange} />
+      <path d="M97 73.6Q102 71 105.6 74Q109 78 108.6 91H98Q100 81 97 73.6Z" fill={PAL.orangeShade} />
+      <path d="M71 91V76Q72 70 80 69.6Q76.6 77 78 91Z" fill={PAL.orangeLight} />
+      <rect x="40" y="70" width="10" height="36" rx="4" fill={PAL.blueLight} />
     </g>
   ),
 

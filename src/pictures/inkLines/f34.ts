@@ -7,7 +7,7 @@ export default {
   'w.cursus': '~Yi&$sywtys$q~X1qvnuntWswxurxurtpwsx1iuqwr9lsnmjoireqlukuowp1q0vvxtxt4pwptoxousy7wywtxu#qtpskshrrwxtsvqvqunsdqr21rxtwtvvw0u#pt~WdqMtpqqpthgogts2qsFs~WjrpptYthvlvnyowqpkqjtgwfzkxpzr0uvuwzt0r6pz3wxx8n9wuo0n3rrhdrnppltmvqthlxhtlqnmollZsopslommtg~WOrkpoopkqFtEvlyo~X/s',
   'w.diploma': '~YD%?2^7utszpuZyr$uwswrzowntmqnqqnresntqrYbwqxqxY0eudqingkqeDelpqpqjun$k*g ~ZU~YSuqxuxwvyu1s2pwqth1jvVyI587puhrr0qtotilkzoqtPO2Zycviqnrlponqnmhqmthyhwo/i>grn9iwu~X4Xxq',
   'w.doorstromen': '~Y27wrwvszn0ttwtuvy%qwptnqnoqsu4snsp+f=p4stss0q)r~Xzs-q6X5~WhrGqAsLpQtpqqprPto1kpoojrltjykwoxqztvty0t0o0ursW3jmrnoqlsnvp3n1mymwllrmpqnsn/Xuqtrvu15vjshmunppmsgtgtltpzopopqpkul ~Y5~YCm2urwr ~YV~YjouX1%r',
-  'w.examen': '~YE40r2wxxv1t2r+p5m3stuuxlwqtsvvwqwtuwt2!)w5~X/swtvvr9oxltr=qunufrnoqopJNpTsXs~WEpMtp?nugsnqppqnsIlpomqYvmvq,rsUtkuksjwn1pyjummKrfujvhxl0m ~ZL9xrvstvsv1xzyy4u7q1m0nwmwixjtlrlrjpglmmlhojqlsfyd1h2mrmtn ~Y&~Y5syyrmo',
+  'w.examen': '~YE40r2wxxv1t2r+p5m3stuuxlwqtsvvwqwtuwt2!)w5~X/sxtuwr9owltr=ptpsJtDq~V-rPqTsoqposIlpolqZvmvq,rsUtkuksjwn1pyjummKrfujvhxl0m ~ZL9xrvstvsv1xzyy4u7q1m0nwmwixjtlrlrjpglmmlhojqlsfyd1h2mrmtn ~Y&~Y5syyrmo',
   'w.halen': '~Y+~X4,s;qvsuxuttvrwp~X<t,qvpsntUpZssvpvswozurst7#sxouFrfkhis5qtpsLpOs~Wkroprctftivizl,ktqrpscmkohnoomqksmrllpomrotoxpuewhzlxotmvp6sxt46u0t2zurAsmwp ~Yh~Yfdtr+o4n3mxt04w6wxpopqnnpqn',
   'w.heftruckcertificaat': '~X16?t:p{s(rwrwuuvu0s,q~X]s-q*o2nxltarruptkmhsluoqqpMq~WbsdpmpoomeqdtLqRrQqPsQrXulvnxo',
   'w.kiezen': '~Y7>ztvtwvvzrzxp~Xrqwtwvtvswq;r.oypunsPtYqkponqlqep9pvmwjvbstywo3tvttvruuxpvswnxqzvttvz<rtqrRtmroqqpoMvmiXnNXrhollohqxovjv~WqqkppookqasLqatltoupxp/s%qzuuxskumwmupzq<rwkxp',
