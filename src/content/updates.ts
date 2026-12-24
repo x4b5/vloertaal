@@ -25,6 +25,7 @@ export const UPDATES: Update[] = [
       'Het begin is rustiger. Kleine woorden zoals ik, jij, hebben en zijn komen nu al op je eerste dag. Moeilijke woorden zoals zelfstandig komen later.',
       'Vloertaal start sneller op een langzame verbinding.',
       'Op de startpagina kun je altijd een ander onderwerp kiezen, ook als er een herhaling klaarstaat.',
+      'De herinnering in je agenda begint nu met Vloertaal en staat in je eigen taal. Een herinnering die je al hebt, verandert niet vanzelf.',
     ],
   },
   {
