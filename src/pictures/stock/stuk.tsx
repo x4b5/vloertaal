@@ -28,7 +28,7 @@ export default {
         <rect x="86" y="36" width="20" height="14" fill={PAL.red} />
         <ellipse cx="96" cy="30" rx="10" ry="3" fill={PAL.mist} />
       </g>
-      <Hand pose="hold" x={96} y={64} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={60} />
+      <Hand pose="hold" x={96} y={64} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={103} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

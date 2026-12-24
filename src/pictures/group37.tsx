@@ -366,7 +366,7 @@ export default {
       {[8, 44, 80].map((x) => <Box key={x} x={x} y={74} w={26} h={28} depth={8} />)}
       <Move kind="steps" dx={-72} once>
         {/* The index finger taps the box (pose "press") */}
-        <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={82} />
       </Move>
     </g>
   ),

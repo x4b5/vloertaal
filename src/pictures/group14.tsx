@@ -528,8 +528,8 @@ export default {
       {/* The two hands rubbing it */}
       <Move kind="from" dx={-12}>
         <Move kind="then" dx={12}>
-          <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} />
-          <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={30} mirror />
+          <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} />
+          <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} mirror />
         </Move>
       </Move>
       <Move kind="show">

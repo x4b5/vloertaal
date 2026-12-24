@@ -22,5 +22,5 @@ export default {
   'w.verpleegkundige': '~YY~Xzvswqvtvr2vzxtuuutxuvrxuwrwsuq5nwptprm!n2l0rvu3vruutu7121z7v9qvpsUqPtbrUpBtpqqpsitjybwkzkxm2mspwnvbsjqpnnnkptnrnpqntnlokepfsormtmrnxe2e2l',
   'w.verward': '~ZB/4tzuywz0w1u1s2p2o0lzmxixhuisiqgolwormqpquwrvowotnrnppoqntmupvpxtoopltmtpkfphrfudwhzi6k ~X@~X^3s0vxxv1s0quu+o&oynxu1ssuq1w8v0v00txt0r9psMtFpFtOqoptUuhunxmvo7o8lrcklmhlmokqltopirltgxgvnxn',
   'w.voorzichtig': '~Yu~X*xrxtzzy6t1s2+u5v0v64uqtkuovpyrtsr~Xyq7jtnpnoolXsZufuer~WYpnoolkrlppppmkppopornsmuowpslvowq7r9qniodrbtfviwlzo',
-  'w.wassen': '~Zy~X$ustwy$rtTykvmppvmw2t1wxvswm#n(k*owpsnsCrEqBsHpnnnfnbnQmWslvoxp6mmiptoskpVnoprowewctq,4tvrtts8u!xvmvpxrvtuxsupx+r4rplsntnwowpusyv+k8pul ~Yj~YDurvtuusvoxouornropoktl',
+  'w.wassen': '~Z?~X2vrrtx9w2quMzUyiwmppvmw2t1wxvswm#n(k*owns~WqsGq~WpsOplqnnmYlHmXslvpyn5nmiptoskpUlKhrn1Ptp~X6%uurvts8u!xvmvpxrvtuxsupx+r4rpltmtnwoyryv+k8ptmup+i ~Yj~YDurvtuusvoxouornropoktl',
 } as Record<string, string>;

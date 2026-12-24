@@ -574,7 +574,7 @@ export default {
         <Move kind="from" dx={-30} dy={20} once>
           <Passport cx={72} cy={66} s={0.38} rot={8} />
           <path d={limb([80, 109], [75, 122], 10, 9)} fill={JAS[1]} />
-          <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={20} />
+          <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={58} />
         </Move>
         <Move kind="show">
           <Motion x={56} y={64} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />

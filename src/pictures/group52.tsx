@@ -324,7 +324,7 @@ export default {
       {/* The grip bar across the knob, and the fist round it (5 December 2026, pose "grip") */}
       <rect x="39" y="52.5" width="42" height="11" rx="2" fill={PAL.steelDark} />
       <rect x="39" y="52.5" width="42" height="4" rx="1.6" fill={PAL.steel} />
-      <Hand pose="grip" x={60} y={72.5} scale={0.9} skin={SKIN.bram} sleeve={BLUE} arm={50} />
+      <Hand pose="grip" x={60} y={72.5} scale={0.9} skin={SKIN.bram} sleeve={BLUE} arm={67} />
       <CurveArrow from={[18, 40]} to={[100, 36]} bend={30} color={PAL.sky} width={8} head={13} />
     </g>
   ),

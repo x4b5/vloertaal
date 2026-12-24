@@ -33,7 +33,7 @@ export default {
         <rect x="86" y="53" width="7" height="8" rx="1.4" fill={PAL.ice} />
         <path d="M96 55H102M96 60H101" stroke={PAL.ice} strokeWidth="2" />
       </g>
-      <Hand pose="pinch" x={103} y={84} rotate={-10} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      <Hand pose="pinch" x={103} y={84} rotate={-10} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={86} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

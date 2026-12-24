@@ -26,7 +26,7 @@ export default {
         <path d="M11.4 -46H20.6Q22 -46 22 -44.6V-33.4Q22 -32 20.6 -32H11.4Q10 -32 10 -33.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.brown} />
         <path d="M10 -40.6H22" stroke="#4e2d18" strokeWidth="1.3" />
       </Figure>
-      <Arrow from={[44, 14]} to={[14, 14]} color={PAL.sky} width={7} head={11} />
+      <Arrow from={[42, 11]} to={[12, 11]} color={PAL.sky} width={5.6} head={8} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

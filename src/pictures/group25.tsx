@@ -351,7 +351,7 @@ export default {
       <Move kind="from" dy={-30} once>
         <Wrench x={66} y={42} rotate={-90} len={44} />
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
-        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={44} />
+        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={70} />
       </Move>
       <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
         <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
@@ -359,7 +359,7 @@ export default {
       <rect x="44" y="74" width="32" height="8" rx="4" fill={PAL.blueShade} />
       <Shine d="M24 68H46" opacity={0.45} width={3} />
       <Move kind="show">
-        <Sparkle x={100} y={40} r={8} />
+        <Sparkle x={104} y={16} r={8} />
         <Sparkle x={16} y={42} r={5} color={PAL.yellowLight} />
       </Move>
     </g>
@@ -673,7 +673,7 @@ export default {
       <Move kind="turn" turn={-30} at={[38, 46]}>
         <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
-        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={50} />
+        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
       </Move>
       <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
@@ -845,7 +845,7 @@ export default {
         <Motion x={54} y={50} dir={-90} spread={100} n={3} len={6} gap={20} color={PAL.ice} width={2.6} />
       </Move>
       {/* The index finger on the padlock, seen from the side (5 December 2026, pose "press") */}
-      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} mirror />
+      <Hand pose="press" x={83} y={92.5} rotate={-40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={61} mirror />
     </g>
   ),
 

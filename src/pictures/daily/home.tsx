@@ -202,7 +202,7 @@ export default {
       <path d="M40 8V22" stroke={PAL.steelDark} strokeWidth="3" /><path d="M20 44Q22 22 40 22T60 44Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M32 45A8 8 0 0 0 48 45Z" fill={PAL.mist} />
       <path d="M96 14Q110 34 92 44Q74 48 74 32Q78 20 96 14Z" fill={PAL.leaf} /><path d="M96 14Q110 34 92 44Q88 45 84 44.6Q98 32 96 14Z" fill={PAL.leafShade} /><path d="M94 20Q84 32 74 50" stroke={PAL.leafShade} strokeWidth="2.4" fill="none" />
       <rect x="16" y="58" width="40" height="48" rx="4" fill={PAL.white} stroke={PAL.mist} strokeWidth="2" /><rect x="25" y="67" width="22" height="30" rx="2" fill={PAL.paperShade} /><path d="M25 82H47V95Q47 97 45 97H27Q25 97 25 95Z" fill={PAL.white} stroke={PAL.line} strokeWidth="1" />
-      <Hand pose="press" x={86} y={92} rotate={-86} scale={0.86} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={34} mirror />
+      <Hand pose="press" x={86} y={92} rotate={-86} scale={0.86} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={55} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

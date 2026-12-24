@@ -311,7 +311,7 @@ export default {
         <BusMark x={21} y={40} k={1.05} />
         <path d="M22 62H48" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".75" />
       </g>
-      <Hand pose="pinch" x={22} y={98} rotate={8} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+      <Hand pose="pinch" x={22} y={98} rotate={8} scale={0.78} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={45} />
     </g>
   ),
 

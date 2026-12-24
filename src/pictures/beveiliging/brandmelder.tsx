@@ -21,7 +21,7 @@ export default {
       <circle cx="54" cy="50" r="4" fill={PAL.slate} />
       {/* The finger, its pad on the button (the press pose of 5 December 2026) */}
       <Move kind="from" dx={24} dy={24} once>
-        <Hand pose="press" x={85.1} y={81.8} rotate={-38} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="press" x={85.1} y={81.8} rotate={-38} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={71} />
       </Move>
     </g>
   ),

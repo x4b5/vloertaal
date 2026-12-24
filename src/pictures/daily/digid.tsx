@@ -111,7 +111,7 @@ export default {
       <Coin x={18} y={62} r={10} /><Coin x={42} y={62} r={10} />
       <path d="M24 40H46M36 30L48 40L36 50" stroke={PAL.line} strokeWidth="5" fill="none" />
       <path d="M72 18H98L114 34V60L98 76H72L56 60V34Z" fill={PAL.redShade} transform="translate(0 3)" /><path d="M72 18H98L114 34V60L98 76H72L56 60V34Z" fill={PAL.red} /><path d="M73.4 22H96.6L110 35.4V58.6L96.6 72H73.4L60 58.6V35.4Z" fill="none" stroke={PAL.white} strokeWidth="2.4" />
-      <Hand pose="open" x={86} y={92} scale={1.06} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={24} />
+      <Hand pose="open" x={86} y={92} scale={1.06} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={39} />
     </g>
   ),
 

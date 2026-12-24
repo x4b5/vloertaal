@@ -21,7 +21,7 @@ export default {
       <Figure who="henk" x={26} y={90} s={0.36} step={0.8} left gaze={[-1, 0]} />
       <Figure who="amina" x={41} y={92} s={0.38} step={0.8} left gaze={[-1, 0]} />
       {/* Bram, the last one, in the glow */}
-      <ellipse cx="91" cy="62" rx="22" ry="46" fill={PAL.yellowLight} opacity=".85" />
+      <ellipse cx="91" cy="58" rx="22" ry="45" fill={PAL.yellowLight} opacity=".85" />
       <Ground cx={90} cy={105} rx={18} ry={3} />
       <Figure who="bram" x={90} y={104} s={0.86} step={0.7} left gaze={[-1, 0]} />
     </g>

@@ -145,7 +145,7 @@ export default {
       </g>
       <Hand pose="hold" x={110} y={40} rotate={-74} scale={0.86} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
       {/* The grains of salt flying out */}
-      <g fill={PAL.white} stroke={PAL.line} strokeWidth="1.2">
+      <g fill={PAL.steel}>
         <circle cx="34" cy="46" r="2.8" />
         <circle cx="26" cy="56" r="2.8" />
         <circle cx="38" cy="58" r="2.6" />

@@ -105,7 +105,7 @@ export default {
         <path d="M20 26L26 36M26 23L31 32M34 46L42 56M40 45L47 53" stroke={PAL.cardDark} strokeWidth="2.2" />
       </g>
       <Bust who="henk" x={78} y={114} scale={0.74} emotion="worried" bold />
-      <Spots at={[[66, 60], [70, 68], [90, 58], [88, 67], [76, 48], [83, 78], [71, 77], [79, 92]]} />
+      <Spots at={[[68, 67], [83, 68], [73, 47], [81, 75], [70, 75], [75, 84]]} />
       <Arrow from={[22, 78]} to={[42, 92]} color={PAL.red} width={7} head={12} />
     </g>
   ),

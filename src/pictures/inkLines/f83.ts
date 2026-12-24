@@ -20,7 +20,7 @@ export default {
   'w.sieraad': '~ZJ0tstzuv2vstqtfvo1puoqnfgmqqsq0otpvf ~Yf!9rutzts9twpuf4w10v0w54wzv1v6q7o2nyk1kzkwsvqvntorpsntoqmtnqotorpppsruwztzqxnxmvpqnnokrjxfropqpsoropntnqpmsoinjlijljlcqhqfuczc3fzm0nxedepo4Utp ~Yi~YHksluf1j2o3u5vyvxxxyv4uyqyo3itprpvitiqfkbnnjljo',
   'w.sleutelkaart': '~X10?s>q~Xrs:qwrtsstq&s*q~X?s)q*s)qtpsIqXs~Waq~WFspqqpsLqNsQhspqqNtmxqvrsZqNsTqYsptq!s',
   'w.vlek': '~X!?_s$q)s<q0stsy*8~X-r6s*qtgveqr!qvosjropqorVithqkoivjslqioitjslqioivlrjqiohur!qtotjqoqqpqWmpitioqesL1BvV1Gtp',
-  'w.vouwen': '~Yi&[t~X+qwtsvr7s&q.r)q%t<q/pvns~WSsEqHsHpOtmoqnqEsPqQsPqLsVtmvq=q~Xut',
+  'w.vouwen': '~Yi&[t~X+qus0rutq8s+qtprmrq[r~X8rxxrutp?hsosXs~WRqZrBsLpQtnppmqCsQqPsQqOsTsnwp=q~Xut',
   'w.wasgoed': '~Y%!tr54su00stqtzszuzww2s0vvuxszrwwstvr3qvltm&n(k)nwltHsDpJtFpnqoopmofmLkMmppoqeunzquiulwn0ntowgyk1m4rupyl3m3q1tuqtr0o1qvhro',
   'w.wasmachine': '~Yf!~Xrt~Xtpttuvs_q~X=s;q&quosisArFpGtKpXsoqqoqVsMq~WEsRrasowo!q_t',
   'w.zonnebril': '~Ze~X7wuy9wtuut0p:p+l5lzjultWqStjpjnlklhodo2m2lymvfuIrfqfmllonnenLqfsktkuowpvfvkxqwtsvrtn3/t~X^p~Xxszrmerptm',

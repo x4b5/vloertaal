@@ -106,7 +106,7 @@ export default {
       <path d="M8 78Q24 66 42 74T78 74T112 76V104Q92 112 72 104T34 106T8 102Z" fill={PAL.purpleLight} />
       <path d="M8 92Q24 84 42 92T78 92T112 92V104Q92 112 72 104T34 106T8 102Z" fill={PAL.purple} />
       {[[20, 82], [98, 82], [88, 100], [30, 98], [56, 101]].map(([x, y]) => <path key={x} d={`M${x} ${y}l-3 -4M${x} ${y}l1 -5M${x} ${y}l4 -3`} stroke={PAL.white} strokeWidth="1.8" />)}
-      <Hand pose="press" x={78} y={38} rotate={-140} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} />
+      <Hand pose="press" x={78} y={38} rotate={-140} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={66} />
       <path d="M22 66Q18 60 22 54M34 62Q30 55 34 49" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
     </g>
   ),

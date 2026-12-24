@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.afplakken': '~Yd8~Xvs[q%sttr(s-q*r)q%t:p-qsWsYqr7otKppntgfrVq~WlsOqPspqqpsXqNsSqQsPqNsGtq^q^t',
+  'w.afplakken': '~Yd8~Xvs[q%sttr(s-q*r)q%t:p-qsVsYqr#ptJqqouYkrPq~WlsOqPspqqpsXqNsSqQsPqNsGtq^q^t',
   'w.duimstok': '~X$~Xr~Xtt~X]p3svtsvs9pwntgqvyqt~WO~XwT4X6.s~X@q3suttur/ovosbqTs~WCsSpPtmopnrmsesowoyrrn5h~YW~WN~V.rJsnpqnsXtn',
   'w.hartlijn': '~Ye7xsuustr6,s@q0sxttttxs+q~X?s=r4oxptltAsJqq0puosnrooqgOtNpWsopnmqdsLq~WDsVtmuowp?q]sqbtn',
   'w.hoekprofiel': '~Ye/(s0rtts$tupvr+tupvr3twpuq_7qusturul0{,vypvptntorSZXfl0msnpnxb9pyotmpBtUqcrppqUtKqipntorepotorjrfpotoqU=~Wo,r',
@@ -12,7 +12,7 @@ export default {
   'w.penseel': '^!vs)&^~Xrur#$802yzzuwrwquovc6kyitlplnmkfNWUqoigcWgedYhgqltmvp ~Y>~Y_urvutwqxnvbyfuhsLpcscucxnrmnqmsn3k4m6o6r+u3q4o',
   'w.plamuurmes': '~ZA~Xy3txtwwtvqwputvrwmzh2e3Y5g3q?n:otnsdmQjckAcpotnpoto*eym$l#hspqoso3gqozcyf0fzjwnyo',
   'w.potlood': '~ZM~X3usuu04rxow~WR~XxU5c2ntqtJ1hvpqqp,F~X1G:T(a',
-  'w.rei': '~Yi&[t~Xuqusuws?q/0rutr)qthzq#s-q*owotYqrypuFrprqoslOqlsoqQsqzpsYsYpqprkjrmpqnqVsMrVfpqXsi3jqVsDtmvq~X#s',
+  'w.rei': '~Yi&[t~Xuqusuws?q/0rutr)qthzq#s.q,ouotXrs$rvBrqntUOqprmsoqPsr&ptNshqqnuTfqpqqnqSsPrVfpqWsj3jqVsDtmvq~X#s',
   'w.roerstok': '~Ysx%xwptsrun+o)n88wyvuvsxpvmwmu/yvuusuvpwnwn$l&n$oykvBq~Wisjopopmd~WRmhrntp2lzonoqntoxopnrpvl1nzo8o6rvSwIslsp ~YY~YAcurzxt3ste ~Y9~YDpz2pvp',
   'w.schuren': '~Xy8wssttur3~Xrs@qrgtmwpus0084swquZ7hynqopqnrgXrBsXqq2qvntmqUXppqoum!Y ~aC~X=vru5u/q1YtIsgtmqoojymur2<tstr6qtjyW4c2gs~WfrSsXq~Worppqbso!e%Zxqtd%Y&runwqsovp$n6p(stnvo',
   'w.schuurpapier': '~X,-!s!u5wvuvwsws7r~YL=l9nwryuttuxtstuquy+qusvpukuLuRsMs~WhwpqqplUsneojonpnmqlr~WXqOtRtmuo1m4m',

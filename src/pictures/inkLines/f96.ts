@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.allergisch': '~Xv.wryu1ywzw7uywwzwvww0s2qxoxjykujsgplonolhmcnmegonnhqhxdwlwo ~Y/~X&5t1wyyw4sxq0tvrvn0oun1lxt78w1t0vwvtvuysxt;qtfsotApUtQqiropgrppsXseujvjwmvp5o9lsqskljokmauXpnrhuiuo0l ~X:~Y7vtuvy,qxntJuopqornuovkbfpmrptmwotr+2yj',
+  'w.allergisch': '~Xv.wryu1ywzw7uywwzwvww0s2qxoxjykujsgplonolhmcnmegonnhqhxdwlwo ~Y/~X&5t1wyyw4sxq0tvrvn0nuo1lxt78w1t0vwvtvuysxt;qtfsotApUtQqiropgrppsXseujvjwmvp5o9lsqskmlmgodtWpnrhuiuo0l ~X:~Y7vtuvy,qxntJuopqornuovkbfpmrptmwotr+2yj',
   'w.bevallen': '~ZI#0s2xwwuxu4q1pwnvgygufpjmkkmgrltkxg2j ~X?~X&0ryuxxw10ut:r51q3s0uywuxsvozmvst^p3ssXsntowqvstttws?q)pwlvmppppmshQr~WTqNtMpXsp3pvmtmqpppmrFsQqOsJsmwntrvsuususy2o9oyixo',
   'w.bijsluiter': '~Ye+~Xtt~Xvqussus~Xwp~X.s7quotPfS1q-Z5pvhr~WisMqVroprIsSrQwp9d$q,rr~WfsNsptq',
   'w.bloedprikken': '~Y%.vs&7swi3pv3vvuwrvvtrusturuwwutwotr/zs9m5puordkhnokanYkknlmY-oumtorjnh38v*z>zyuwx:xtuwttvrzpwmtYpqssupumtXmjsjq~VsWprqxovktnpnoplrnZonpppr~Wkspvp2r8wtmuowptsvsuutvqw~Xw52amnooqlso0f=~Wgwl ~Y>~X=ovxxuk',

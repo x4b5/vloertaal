@@ -23,5 +23,5 @@ export default {
   'w.weekrooster': '~Xz4[s.q~Xss~Xrqwttwr$s-q~X4r/owosds~WAqGst1vusvpujtrvrxqyozpuru7wyvuyr6GtJqpprfukyn7mtmqnmioppmsjnqpmtouquiuncqoppoq~WHsOrVsnvp',
   'w.werkdag': '~Y.43rzs2vzwyyw0w2u3q2pzk3l0lwluluftesjqkohlkklilfpjrktewevlzjym3n ~X=~X(5rutwyxxvwu0t1zuuvozbtr+n/ozmxs1:1yqytsppkopposFqeqosp$d6s,p%suur@s9owY2msrtosbxhukstth%nynvSsMp~WntHqpksetjwjxlyo/nzosqsgrkllngnoojqmtmqklpoormtnxqvcwixlznvl',
   'w.wijziging': '~X$~Xs~Xts~X_q6sxutws+q~X=s<q7ovmtBr~WgqKtJpSsmpppqnqUsNq~V?umvp#q',
-  'w.ziek': '~ZU~X$usuwz7syp0mvltnrmonnpjug ~YZ~X&1s2vxwwzw4t3q9n!5wvwsvn3sv0wwxtvu1t<ptXqItRqGrpqritUgndbnljYqZtivk&Urkrp1qvsst1nxfzj0m ~X?~YkquT&36wz0fulpdqY',
+  'w.ziek': '~ZU~X$usuwz7syp0mvltnrmonnpjug ~YZ~X&1s2vxwwzw4t3q9m&0vutsxpwwvsw0wy0u2t<ptWqPtKqHrpqritUgndbnljYqZtivk&Urkrp1qvsst1nxfzj0m ~X?~YkquT&36wz0fulpdqY',
 } as Record<string, string>;

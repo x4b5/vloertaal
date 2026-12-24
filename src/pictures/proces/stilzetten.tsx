@@ -32,7 +32,7 @@ export default {
         <circle cx="86" cy="58" r="4" fill={PAL.leaf} />
         {/* The hand, from above: the index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Move kind="from" dy={-24} once>
-          <Hand pose="press" x={wx} y={wy} rotate={160} scale={0.82} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+          <Hand pose="press" x={wx} y={wy} rotate={160} scale={0.82} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={67} />
         </Move>
       </g>
     );

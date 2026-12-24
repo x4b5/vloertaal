@@ -159,7 +159,7 @@ export default {
       <Key x={46} y={88} rotate={100} s={0.7} />
       <Key x={54} y={86} rotate={68} s={0.7} />
       <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} />
+      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={63} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

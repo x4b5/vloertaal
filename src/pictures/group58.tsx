@@ -214,7 +214,7 @@ export default {
         {line('M39 76H64', PAL.mist, 2.6)}
         {line('M64 77Q70 77 68 66L64 44', PAL.slate, 5)}
         {handle(40, 40, 70, 40, 12)}
-        <Hand pose="grip" x={55} y={40 + GRIP[1] * 0.74} rotate={180} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={36} />
+        <Hand pose="grip" x={55} y={40 + GRIP[1] * 0.74} rotate={180} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={56} />
       </Move>
     </g>
   ),

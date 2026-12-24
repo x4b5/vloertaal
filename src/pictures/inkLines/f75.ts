@@ -22,6 +22,6 @@ export default {
   'w.spoelkeuken': '~Yj;<s-q-svtuutvs@oymtq3r>utsvs[q!pwns~WdsCpYtWrQpPsqpqQsSnroqqorlspup8rqgrfun0qogpdskvkxnwr3wxxvkxmxs2xrRrktmuouq',
   'w.vaatwaskorf': '~X<~Xrxr0u1yxlzo5vzwzjxqwr2wywy3x66ruovqywstq~X>j0T9qwpumtar~WnqMtOpPsmqpopnrcsMqRtm6fmhogrdskxgymwpws2uxvwl',
   'w.voorgerecht': '~YW~X@%s2s+x2xtwsvn#rvptpv5u3w6gvttuqvhzvyszpxnvhwVyNw~WlsVoWmdnhlmkqotjvk4j5npmpqqprnphqevkzm+k4p ~YG~Zatqyututxpyptltorlppnpmtkuo ~Y4~Zcwttttwoymtornppktl ~Yg~Zdvsuusvpxmtlpolsnuo',
-  'w.voorspoelen': '~Ybuvruvr5qu2utvqwmtvtswpumtwttuqvourwttsvpurwpuruvvusssv5qvtt7p&u2u00txrvpwl0jy#swswvuyr4q+pxmwit~WirHqAsPqarkpnmqmqcratlvoyo;qvhzj3lvnzo0nqgtotqusuutysqqhpknqqvotoqlisjopqrpvpsGrLveqqLsltp.v~Xwsutsu1mwrfopnrpuoxpmqoorospyolppmtp0lrhsp',
+  'w.voorspoelen': '~Ybuvruvr5qu2utvqwmtvtswpumtwttuqvourwttsvpurwpuruvvusssv5qvtt7p&u2u00txq0k0jy#swswvuyr4q+pxovotjs~WirHqAsQqWrmonlqPrktlvovp>pvhzj3lvnzo0nqgtotqusuutysqqhpknqqvotoqlisjopovpsCrVu~WhtpprDtr(r=v~X2sutsu1mwrrqfppnrpuoxpmqoorospyolppmtp0lrhsp',
   'w.warmhoudlamp': '~Yfuvruvr#1rtsz3475!puhrpuotguUsNqionmhrpp9Q9V3prV ~Yg~Y87r/v2vxx(q%suus+ovX5CsAqJsMpEsppqXsovo9f.qxm2n',
 } as Record<string, string>;
