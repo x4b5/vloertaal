@@ -4262,8 +4262,9 @@ html:has(.topbar) { scroll-padding-top: 72px; }
   background: var(--solid); color: var(--on-solid-mark);
 }
 /* One sector of "Andere sectoren" (src/components/Themes.tsx SectorBlockRow): a row that opens and
-   closes its topics (the owner's choice, 6 December 2026). Lighter than a topic row (no card
-   until open), so the eye reads it as a heading that can be tapped, its topics indented under it. */
+   closes its topics (the owner's choice, 6 December 2026). The same card as a topic row, so it
+   looks like something to tap (the owner's wish, 24 December 2026); the chevron down says that it
+   opens here. Its topics are indented under it. */
 /* A kind of work ("soort werk") above its sectors ("Bouw en techniek"): plain and small, a step
    under the theme's header ("Andere sectoren"). */
 .work-kind-head { list-style: none; margin: 10px 0 0; padding: 0 4px; }
@@ -4276,11 +4277,12 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .sector-block { list-style: none; }
 .sector-row {
   width: 100%; display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 6px 12px;
-  text-align: start; color: var(--ink); background: transparent; border: 2px solid var(--line); border-radius: var(--radius);
-  transition: border-color 0.12s, background 0.12s;
+  text-align: start; color: var(--ink); background: var(--card); border: 2px solid var(--line); border-radius: var(--radius);
+  transition: border-color 0.12s, transform 0.12s var(--ease-out);
 }
 @media (hover: hover) { .sector-row:hover { border-color: var(--ink-3); } }
-.sector-block.is-open .sector-row { background: var(--card); border-color: var(--ink-3); }
+.sector-row:active { transform: translateY(1px); }
+.sector-block.is-open .sector-row { border-color: var(--ink-3); }
 .sector-pic { flex: none; width: 36px; height: 36px; }
 .sector-names { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; overflow-wrap: anywhere; }
 .sector-nl { font-size: 1rem; font-weight: 700; line-height: 1.2; }
