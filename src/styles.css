@@ -3579,6 +3579,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .rb-bar { flex: 1; display: flex; gap: 4px; height: 8px; }
 .rb-bar > span { flex: 1; border-radius: 4px; background: var(--track); }
 .rb-bar > .rb-bar-done { background: var(--right-ink); }
+.rb-bar > .rb-bar-now { background: var(--yellow); box-shadow: 0 0 0 1.5px var(--on-yellow); }
 /* A row of pieces starts at the inline start on its own: the right in RTL, like the lesson bar. */
 .rb-count { flex: none; display: inline-flex; align-items: baseline; gap: 5px; color: var(--muted); font-size: 0.9rem; white-space: nowrap; }
 .rb-count-n { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; unicode-bidi: isolate; }
@@ -4176,26 +4177,24 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 /* "Other topic": the one link to All topics, under the block or the suggestions. */
 .rb-other { margin-top: 18px; }
 /* The home's block (24 December 2026, "too busy"): the title with its bar, the yellow card over the
-   full width, and the other lessons as a row of numbers that folds out into their titles. */
+   full width, and "6 lessons", which folds out into their titles. */
 .home3 .rb-block > .rb-titles { padding-bottom: 0; grid-column: 1 / -1; }
 .home3 .bay-now { margin-top: 14px; }
 .bay-head { display: flex; align-items: baseline; gap: 10px; }
 .bay-n { flex: none; font-family: var(--stencil); font-size: 1.5rem; font-weight: 600; line-height: 1; }
 .rb-more { margin-top: 18px; }
 .rb-more > summary {
-  display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 48px; justify-content: center;
+  display: flex; align-items: center; min-height: 48px; justify-content: center;
   list-style: none; cursor: pointer; color: var(--muted); font-weight: 500;
 }
 .rb-more > summary::-webkit-details-marker { display: none; }
 .rb-more > summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 6px; }
-.rb-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 12px; }
-.rb-dots:empty, .rb-more[open] .rb-dots { display: none; }
-.rb-dots .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; color: var(--muted); border: 2px solid var(--line); }
 .rb-more-label { display: inline-flex; align-items: center; gap: 6px; }
 .rb-more-label .icon { flex: none; color: var(--ink-3); rotate: 90deg; }
 .rb-more[open] .rb-more-label .icon { rotate: -90deg; }
 .rb-more-label .icon:dir(rtl) { rotate: -90deg; }
 .rb-more[open] .rb-more-label .icon:dir(rtl) { rotate: 90deg; }
+.rb-more .bay-done .bay-marker { background: var(--right-ink); color: var(--card); }
 .bay-here .bay-marker { width: 30px; height: 30px; font-size: 1.05rem; background: var(--yellow); color: var(--on-yellow); }
 .bay-here .bay-card { min-height: 44px; padding-block: 6px; background: transparent; border-color: transparent; }
 .rb-lessons .bay-here .bay-pic { width: 36px; height: 36px; margin-block: -4px; }
