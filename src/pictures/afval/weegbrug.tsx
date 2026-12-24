@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { Move, PAL } from '../kit';
 import { Auto } from '../echt/voertuigen';
 
 export default {

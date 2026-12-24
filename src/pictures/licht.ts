@@ -7,7 +7,7 @@ import type { Plaat } from './platen';
  * drawings keep their flat colours in the code; when one comes on screen, each plain fill becomes a soft
  * run from a little lighter to a little darker, so a shape gets volume. One set of gradients for the
  * whole page, made as the colours come by. Drawings made in this style (src/pictures/echt) bring their
- * own light and are left alone, and so are the safety signs (./inkStore.ts SIGNS).
+ * own light and are left alone, and so are the safety signs (./borden.ts).
  */
 const NS = 'http://www.w3.org/2000/svg';
 const skins = new Set(Object.values(SKIN).flat());

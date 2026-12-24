@@ -1,5 +1,4 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine } from '../kit';
 import { vis } from '../echt/eten';
 
 export default {

@@ -2,7 +2,7 @@ import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
-import { Bubble, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Bubble, Dots, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
 import { ambulance, politie } from './echt/voertuigen';
 
@@ -105,17 +105,6 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
   );
 }
 
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 11 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.48} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.18} fill={PAL.steel} />
-    </g>
-  );
-}
-
 /** A sun: yellow disc with orange rays. */
 function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
   const rays = Array.from({ length: 8 }, (_, k) => {
@@ -128,18 +117,6 @@ function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
       <Shade color={PAL.yellowShade} opacity={0.9} at={[cx + r, cy + r * 0.4, r * 0.55, r * 1.2]}>
         <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
       </Shade>
-    </g>
-  );
-}
-
-/** A six-armed "star of life" (as on Dutch ambulances), centred on (cx, cy). */
-function StarOfLife({ cx, cy, r, color = PAL.blue }: { cx: number; cy: number; r: number; color?: string }) {
-  return (
-    <g fill={color}>
-      {[0, 60, 120].map((a) => (
-        <rect key={a} x={cx - r * 0.3} y={cy - r} width={r * 0.6} height={r * 2} rx={r * 0.12} transform={`rotate(${a} ${cx} ${cy})`} />
-      ))}
-      <path d={`M${cx} ${cy + r * 0.62}V${cy - r * 0.62}`} stroke={PAL.white} strokeWidth={Math.max(1.4, r * 0.14)} strokeLinecap="round" />
     </g>
   );
 }

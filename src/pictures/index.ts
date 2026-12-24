@@ -5,10 +5,9 @@ import units from './units';
 import icons from './icons';
 import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
-import { inkOn } from '../lib/inkStyle';
+import { SIGNS } from './borden';
 import { lightDrawing, turned } from './licht';
 import { platen } from './platen';
-import { SIGNS, loadInkIndex, useInkLine } from './inkStore';
 
 /**
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
@@ -40,8 +39,8 @@ export const picturesHere = (): PicturesHere => here;
 
 /** Loads the pictures of the first topics (once; again after a failure). */
 export function loadFirstPictures(): Promise<void> {
-  loadingFirst ??= Promise.all([import('./wordsFirst'), loadInkIndex()]).then(
-    ([m]) => arrived(m, 'first'),
+  loadingFirst ??= import('./wordsFirst').then(
+    (m) => arrived(m, 'first'),
     (e) => {
       loadingFirst = undefined;
       throw e;
@@ -99,9 +98,8 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   const ready = usePicturesHere() === 'all';
   const art = emoji ? emojiIconId(emoji) : '';
   const key = id && pictures[pictureIdOf(id)] ? pictureIdOf(id) : id && iconPictures[id] ? id : art;
-  // "Inkt en kleur" (src/lib/inkStyle.ts): warmer colours at once, the ink line as soon as it is here.
-  const line = useInkLine(key);
-  const inked = inkOn() && !SIGNS.has(key);
+  // "Echt licht" (docs/tekenstijl.md): soft light on the drawing, and depth for a flat thing.
+  const licht = !SIGNS.has(key);
   const slab = platen.get(key);
   // A Belgian word that keeps its Dutch twin's drawing ("de refter": src/content/taalBe/ids.ts).
   const draw = (id ? pictures[pictureIdOf(id)] ?? iconPictures[id] : undefined) ?? (art ? pictures[art] ?? iconPictures[art] : undefined);
@@ -118,14 +116,14 @@ export function WordPicture({ id, emoji, size = 96, className }: {
     'svg',
     {
       // Fine detail (class pic-fine: knuckle creases, nails ...) is hidden at icon size (styles.css).
-      className: `word-pic${size <= 64 ? ' word-pic-small' : ''}${inked ? ' word-pic-inked' : ''} ${className ?? ''}`,
+      className: `word-pic${size <= 64 ? ' word-pic-small' : ''}${licht ? ' word-pic-licht' : ''} ${className ?? ''}`,
       viewBox: '0 0 120 120',
       width: size,
       height: size,
       'aria-hidden': true,
       focusable: 'false',
     },
-    inked ? createElement('g', { key, ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
+    licht ? createElement('g', { key, ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
   );
 }
 

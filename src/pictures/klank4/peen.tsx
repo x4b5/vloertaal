@@ -1,5 +1,4 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
 import { peen } from '../echt/eten';
 
 export default {

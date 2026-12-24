@@ -89,17 +89,6 @@ function BellyView() {
   );
 }
 
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.18} fill={PAL.steel} />
-    </g>
-  );
-}
-
 export default {
   // "het hoofd": the head — Henk from the front, calm, his head in a light ring and a blue arrow pointing
   // at it: this part of the body (no pain lines: that would be "hoofdpijn").

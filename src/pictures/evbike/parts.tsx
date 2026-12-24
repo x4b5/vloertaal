@@ -1,4 +1,4 @@
-import { PAL, Shade, Shine, r1 } from '../kit';
+import { PAL, Shade, r1 } from '../kit';
 import { Auto } from '../echt/voertuigen';
 
 /**

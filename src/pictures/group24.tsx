@@ -1,6 +1,6 @@
 import { Uitsnede } from './echt/gezicht';
 import { Kop } from './leven/kop';
-import { useId, type JSX, type ReactNode } from 'react';
+import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { LyingHead, SideBed } from './bed';
@@ -148,28 +148,6 @@ function FlatCoin({ x, y, rx = 11 }: { x: number; y: number; rx?: number }) {
     <g>
       <ellipse cx={x} cy={y + 2.4} rx={rx} ry={rx * 0.36} fill={PAL.yellowShade} />
       <ellipse cx={x} cy={y} rx={rx} ry={rx * 0.36} fill={PAL.yellow} />
-    </g>
-  );
-}
-
-/** One eye, clipped so the iris stays inside the white. */
-function Eye() {
-  const id = `eye-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const shape = 'M14 64Q60 22 106 64Q60 100 14 64Z';
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><path d={shape} /></clipPath>
-      </defs>
-      <path d={shape} fill={PAL.white} />
-      <g clipPath={`url(#${id})`}>
-        <path d="M14 64Q60 100 106 64V100H14Z" fill={PAL.paperShade} opacity=".9" />
-        <circle cx="60" cy="62" r="21" fill={PAL.green} />
-        <circle cx="64" cy="66" r="17" fill={PAL.greenShade} opacity=".5" />
-        <circle cx="60" cy="62" r="10" fill={PAL.ink} />
-        <circle cx="53" cy="55" r="5" fill={PAL.white} />
-        <path d="M14 64Q60 22 106 64V40H14Z" fill="#000" opacity=".1" />
-      </g>
     </g>
   );
 }

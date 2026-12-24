@@ -13,7 +13,6 @@ import { soft } from '../pictures/licht';
  * the celebrations and the logo busts all draw this one.
  */
 
-const INK = '#2f2a28';
 export const DARK = '#5e2723';
 export const ln = (d: string, c: string, w: number, o?: number) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={o} />;
 

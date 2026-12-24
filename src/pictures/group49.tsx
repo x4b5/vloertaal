@@ -50,17 +50,6 @@ function Drop({ x, y, s, color = PAL.yellowShade, shine = PAL.yellowShine }: { x
   );
 }
 
-/** A car wheel seen from the side. */
-function Wheel({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.52} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
-
 export default {
   /* ---------------------------------------------------------------------------------------
    * l.carparts: parts of the car

@@ -1,15 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
 import { brandweer } from '../echt/voertuigen';
-
-/** A wheel at (x, y): tyre, rim, hub. */
-const wheel = (x: number, y: number) => (
-  <g key={x}>
-    <circle cx={x} cy={y} r="10" fill={PAL.tyre} />
-    <circle cx={x} cy={y} r="5.2" fill={PAL.steel} />
-    <circle cx={x} cy={y} r="2" fill={PAL.steelDark} />
-  </g>
-);
 
 export default {
   // "de brandweer": the fire brigade (style B, 2 December 2026) — a red fire engine from the side, driving

@@ -9,7 +9,6 @@ import { startScreens } from './lazyScreens';
 import { loadProgress } from './lib/progress';
 import { readTesterParam } from './lib/report';
 import { readOneAppParam } from './lib/oneApp';
-import { readInkParam } from './lib/inkStyle';
 import { reportError, watchErrors } from './lib/errors';
 import { watchForUpdates } from './lib/appUpdate';
 import { applyTheme } from './lib/theme';
@@ -44,8 +43,6 @@ const params = new URLSearchParams(location.search);
 readTesterParam(location.search);
 // vloertaal.nl/?nieuw=1: "Eén app" on for this phone (fase 1 en 2, off on the site; ?nieuw=0 off). src/lib/oneApp.ts
 readOneAppParam(location.search);
-// vloertaal.nl/?inkt=1: the drawing style "Inkt en kleur" on for this phone (?inkt=0 off). src/lib/inkStyle.ts
-readInkParam(location.search);
 // Where the app goes wrong, counted without anything about the learner (src/lib/errors.ts).
 watchErrors();
 

@@ -39,17 +39,6 @@ const Baguette = ({ x, y, rot = 0 }: { x: number; y: number; rot?: number }) => 
   </g>
 );
 
-/** One low shoe seen from the side, toe right. */
-const Shoe = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
-  <g transform={`translate(${x} ${y})`} strokeLinecap="round" strokeLinejoin="round">
-    <path d="M0 -24Q8 -20 18 -24L30 -13Q48 -10 52 0H0Q-3 -12 0 -24Z" fill={c} />
-    <path d="M0 -5H51.4Q52 -2 52 0H0Z" fill={sh} />
-    <path d="M18 -24L30 -13L24 -9L10 -21Z" fill={sh} />
-    <path d="M15 -17L20 -22M20 -13L25 -18" stroke={PAL.white} strokeWidth="2.2" />
-    <rect x="-1" y="0" width="54" height="5" rx="2" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" />
-  </g>
-);
-
 const Sock = ({ x, y, c, sh, stripe }: { x: number; y: number; c: string; sh: string; stripe: string }) => (
   <g transform={`translate(${x} ${y})`} strokeLinejoin="round">
     <path d="M0 0H24V48Q25 54 32 58L42 64Q50 70 44 78Q38 84 28 80L8 70Q-1 65 0 54Z" fill={c} />

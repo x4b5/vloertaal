@@ -1,6 +1,4 @@
 import type { JSX } from 'react';
-import { Ground } from '../kit';
-import { ReeferTruck } from './parts';
 import { koelwagen } from '../echt/voertuigen';
 
 export default {

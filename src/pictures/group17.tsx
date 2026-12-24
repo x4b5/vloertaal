@@ -36,16 +36,6 @@ function Person({ who, torso, hat, x = 60, y = 110, scale = 0.7, expr = 'neutral
   );
 }
 
-/** An egg standing up: top (cx, top), `w` wide and `h` tall. */
-const egg = (cx: number, top: number, w: number, h: number) => {
-  const b = top + h;
-  const m = top + h * 0.6;
-  return `M${cx} ${top}C${r1(cx + w * 0.36)} ${top} ${r1(cx + w / 2)} ${r1(top + h * 0.34)} ${r1(cx + w / 2)} ${r1(m)}` +
-    `C${r1(cx + w / 2)} ${r1(top + h * 0.86)} ${r1(cx + w * 0.28)} ${b} ${cx} ${b}` +
-    `C${r1(cx - w * 0.28)} ${b} ${r1(cx - w / 2)} ${r1(top + h * 0.86)} ${r1(cx - w / 2)} ${r1(m)}` +
-    `C${r1(cx - w / 2)} ${r1(top + h * 0.34)} ${r1(cx - w * 0.36)} ${top} ${cx} ${top}Z`;
-};
-
 /** The euro sign as strokes, centred on (cx, cy), `s` = radius of the C. */
 function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
   const w = width ?? Math.max(2.4, s * 0.32);

@@ -1,4 +1,5 @@
 import { cloneElement, type JSX, type ReactNode } from 'react';
+import { allMatches } from '../../lib/matches';
 
 /**
  * Drawings in the realistic style "Echt licht" (docs/tekenstijl.md): real proportions, light from the top
@@ -96,7 +97,7 @@ export function daar(m: Plane, x: number, y: number, e = 6): string {
 }
 /** The transforms `translate`, `rotate` and `scale` as a map. */
 function draai(t: string): Plane {
-  const stap = [...t.matchAll(/(\w+)\(([^)]*)\)/g)].map(([, f, a]) => ({ f, n: a.split(/[\s,]+/).map(Number) }));
+  const stap = allMatches(t, /(\w+)\(([^)]*)\)/g).map(([, f, a]) => ({ f, n: a.split(/[\s,]+/).map(Number) }));
   return (x, y) => {
     let p: Pt = [x, y];
     for (const { f, n } of [...stap].reverse()) {

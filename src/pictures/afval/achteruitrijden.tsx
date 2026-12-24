@@ -1,14 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Arrow, Ground, Move, PAL } from '../kit';
 import { Vuilnisauto } from '../echt/voertuigen';
-
-/** A wheel of the lorry: black tyre, steel hub. */
-const wheel = (cx: number, cy: number, r = 10) => (
-  <g key={cx}>
-    <circle cx={cx} cy={cy} r={r} fill={PAL.ink} />
-    <circle cx={cx} cy={cy} r={r * 0.42} fill={PAL.steel} />
-  </g>
-);
 
 export default {
   // "achteruitrijden": to reverse — the bin lorry of "de vuilniswagen" (facing left), a little smaller, with
