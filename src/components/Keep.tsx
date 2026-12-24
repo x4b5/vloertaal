@@ -22,9 +22,12 @@ import { ChromeHead } from './ChromeBack';
 import { LogoMark } from './Logo';
 import { useFocusWhenLost } from './useFocusLost';
 
-/** The reminder's line in the help language (none in the work-rules track: its screens are Dutch). */
+/** The reminder's line in the learner's language: the help language, or English for who uses the
+ *  app with English only (none in the work-rules track: its screens are Dutch). */
 export function reminderHelp(lang?: HelpLanguage): string | undefined {
-  return dutchUi(lang) ? undefined : ui('remindEvent', lang).help;
+  if (dutchUi(lang)) return undefined;
+  const text = ui('remindEvent', lang);
+  return text.help ?? text.en;
 }
 
 /**

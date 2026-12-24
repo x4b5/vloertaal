@@ -181,15 +181,18 @@ describe('Bram on the result screen and in the calendar', () => {
     expect(resultLineFor('review', 8, 8)).toBe('bramReview');
   });
 
-  it('the calendar reminder is in Bram’s voice', () => {
-    expect(REMINDER_TITLE).toBe('Bram: tijd voor je Nederlands (10 minuten)');
-    expect(reminderIcs('18:00', 'x', today)).toContain('DESCRIPTION:Bram van Vloertaal');
-    // The help language too: who does not read the Dutch yet still knows what the alarm is.
+  it('the calendar reminder starts with Vloertaal, in the learner’s language', () => {
+    expect(REMINDER_TITLE).toBe('Vloertaal: tijd voor je Nederlands (10 minuten)');
+    expect(reminderIcs('18:00', 'x', today)).not.toContain('Bram');
+    // The help language: who does not read the Dutch yet still knows what the alarm is.
     const ics = reminderIcs('18:00', 'x', today, 'taal', 'Czas na niderlandzki (10 minut)').replace(/\r\n /g, '');
-    expect(ics).toContain('SUMMARY:Bram: tijd voor je Nederlands (10 minuten) · Czas na niderlandzki (10 minut)');
+    expect(ics).toContain('SUMMARY:Vloertaal: Czas na niderlandzki (10 minut)\r\n');
     expect(reminderHelp(getHelpLanguage('pl', 'm'))).toBe('Czas na niderlandzki (10 minut)');
-    // The work-rules track is in Dutch: no second line.
-    expect(reminderHelp(getHelpLanguage('nl' as never))).toBeUndefined();
+    expect(ics).toContain('DESCRIPTION:Oefen 10 minuten Nederlands voor je werk.');
+    // English only: the English line, not the Dutch.
+    expect(reminderHelp(undefined)).toBe('Time for your Dutch (10 minutes)');
+    // The work-rules track is in Dutch: the Dutch title.
+    expect(reminderHelp({ code: 'nl' } as never)).toBeUndefined();
   });
 });
 

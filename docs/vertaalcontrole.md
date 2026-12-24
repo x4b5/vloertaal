@@ -1556,7 +1556,7 @@ Graag nakijken:
 ## Nieuw 17 oktober 2026 (avond): na de kritische ronde "eerste week"
 
 - `bramRested` (Bram op het beginscherm): "Gisteren was je vrije dag. Je reeks gaat door." Eerst werd een vrije dag zonder woord gebruikt.
-- `remindEvent`: de herinnering in de agenda krijgt achter de Nederlandse titel ook de hulptaal: "Tijd voor je Nederlands (10 minuten)".
+- `remindEvent`: de titel van de herinnering in de agenda, na "Vloertaal: " (sinds 24 december 2026 zonder de Nederlandse titel ervoor): "Tijd voor je Nederlands (10 minuten)".
 - Dari: "code" stond op de codepagina op twee manieren (کد en کود). Nu overal کد, zoals in de oudere teksten.
 
 ## 17 oktober 2026: na de NT2-taalcontrole
