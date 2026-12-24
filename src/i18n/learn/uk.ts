@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Питають про твій день народження: місяць, і питаєш те саме.", // nieuw, nalezen
     'c.months2.a.why': "Питають, коли твоя відпустка: місяць і як довго.", // nieuw, nalezen
     'c.bignumbers.a.why': "Питають, скільки їх: число, і що ти його перевіряєш.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Питають, хто вона: ким вона є для тебе і як її звати.", // nieuw, nalezen
+    'c.feelings.a.why': "Питають, чому ви смієтеся: ти називаєш причину.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Питають, чи зламана: ні, але ти кажеш, що болить.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Питають, чи достатньо товстий: ні, і чому.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Питають про колір: ти називаєш колір.", // nieuw, nalezen
+    'c.daynight.a.why': "Питають про ніч: ні, і коли ти працюєш.", // nieuw, nalezen
+    'c.seasons.a.why': "Питають про зиму: так, і ще трохи.", // nieuw, nalezen
+    'c.intown.a.why': "Питають де: ти називаєш місце.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Питають, чи хочеш цукор: ні, сказано ввічливо.", // nieuw, nalezen
+    'c.freetime.a.why': "Питають про твій спорт: ти називаєш його і додаєш ще щось.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Питають, відколи: скільки днів, і що стає гірше.", // nieuw, nalezen
     'c.gpvisit.a.why': "Питають, чи приймаєш ти ліки: так, скільки й коли.", // nieuw, nalezen

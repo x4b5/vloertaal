@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Clock, ExclaimMark, Ground, Hand, Motion, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
+import { Box, Clock, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -108,18 +108,6 @@ export default {
       <circle cx="96" cy="34" r="17" fill={PAL.redShade} />
       <circle cx="96" cy="31" r="17" fill={PAL.red} />
       <ExclaimMark x={96} y={31} size={22} color={PAL.white} />
-    </g>
-  ),
-
-  // "twijfelen": to doubt — Jada between two boxes, looking from one to the other: which one? A "?"
-  // over her head.
-  'w.twijfelen': () => (
-    <g>
-      <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
-      <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
-      <Box x={2} y={78} w={24} h={24} depth={8} />
-      <Box x={88} y={78} w={24} h={24} depth={8} label />
-      <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
     </g>
   ),
 

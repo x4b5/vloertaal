@@ -389,6 +389,17 @@ const PENDING_RECORDING = new Set<string>([
   'Goed. Spreken gaat al beter, maar schrijven is nog moeilijk.',
   'In de techniek. In mijn land was ik elektricien.',
   'Ja. Sinds maandag werk ik tien uur per week.',
+  // Common words: "Mensen, gevoel en lichaam" and "Dag, stad en vrije tijd" (24 December 2026):
+  'Dat is mijn vriendin. Zij heet Dewi.',
+  'We zijn blij. Het werk is klaar.',
+  'Nee, maar het doet wel pijn.',
+  'Nee, hij is te dun. Buiten is het koud.',
+  'Grijs, met een witte deur.',
+  'Nee, ik werk vaak in de middag.',
+  'Ja, soms met sneeuw.',
+  'In de stad, naast de markt.',
+  'Nee, zonder suiker, dank je.',
+  'Voetbal. En ik wandel graag.',
 ]);
 
 

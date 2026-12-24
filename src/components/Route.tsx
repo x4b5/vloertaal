@@ -38,6 +38,7 @@ import { countedUnits, planGroups, type ThemeGroup } from '../content/themes';
 import { WorkKindHeadRow, SectorBlockRow, ThemeHeadRow } from './Themes';
 import { loadTopicsOrder, saveTopicsOrder, type TopicsOrder } from '../lib/topicsOrder';
 import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
+import { FoundWords } from '../lazyScreens';
 
 /**
  * The home ("Route"): at most 3 things to tap (src/lib/route.ts).
@@ -65,11 +66,15 @@ import { SEARCH_MIN, searchKey, searchTopics } from '../lib/topicSearch';
 
 /** How much of the current lesson's card (one button) must be above the bottom bar on opening, in px. */
 const CARD_IN_SIGHT = 88;
-export function Route({ progress, lang, access = 'full', daily, onDaily, onStart, onRestart, onPick, onAll, onUpgrade, arrived, onArrived, focusUnit, onFocused, lockedLink, note, lines, unlocked = false, offer }: {
+export function Route({ progress, lang, access = 'full', daily, onDaily, onStart, onRestart, onPick, onAll, onUpgrade, arrived, onArrived, focusUnit, onFocused, lockedLink, note, lines, unlocked = false, offer, offerWaits = false }: {
   progress: Progress;
   /** The home's one question of the day (src/components/HomeOffer.tsx), as a line under the lesson.
-   *  Unlike `lines` it always shows: with no room left it takes the place of "Other topic". */
+   *  Unlike `lines` it always shows: with no room left it takes the place of "Other topic" (unless
+   *  `offerWaits`). */
   offer?: React.ReactNode;
+  /** With no room left this question waits for a home with room (the review done), so "Other topic"
+   *  stays: every question but a notice and a warning about lost progress. */
+  offerWaits?: boolean;
   /** Small things to tap under the lesson, most important first, each one of the three; only those
    *  that fit show. */
   lines?: { id: string; node: React.ReactNode }[];
@@ -356,9 +361,11 @@ export function Route({ progress, lang, access = 'full', daily, onDaily, onStart
       {/* One link for every other topic: All topics (it replaces "choose another topic"). While the
           learner's own work is offered early, that topic takes its place: it is the other topic
           that matters most then, and the three things to tap stay three. The link to All topics
-          comes back once that topic is started or the first topic is finished. The home's question
-          of the day takes the same place when the three are full, until it is answered. */}
-      {offer && !offerFits ? offer : ownShown ? <OwnWorkLine unit={ownShown} lang={lang} onOpen={() => pick(ownShown)} /> : otherTopic}
+          comes back once that topic is started or the first topic is finished. A notice or a warning
+          about lost progress takes the same place when the three are full, until it is answered; the
+          other questions wait (offerWaits, 24 December 2026: with a review and a question on the
+          home there was no way to another topic). */}
+      {offer && !offerFits && !offerWaits ? offer : ownShown ? <OwnWorkLine unit={ownShown} lang={lang} onOpen={() => pick(ownShown)} /> : otherTopic}
     </div>
   );
 }
@@ -541,7 +548,8 @@ function ScreenHead({ lang, onBack, nl, text }: { lang?: HelpLanguage; onBack: (
  *
  * At the top a search bar (src/lib/topicSearch.ts): type a word in Dutch, the help language or
  * English and the list shows only the topics that have it, best first, without theme headers
- * (or one line when none has it). While searching, the two order buttons step aside. With the
+ * (or one line when none has it), under the words themselves that match: picture, meaning, Dutch
+ * and speaker (src/components/MyWords.tsx, 24 December 2026). While searching, the two order buttons step aside. With the
  * back arrow (not counted) that is three things to tap outside the list: search and the two
  * order buttons.
  */
@@ -641,13 +649,14 @@ export function AllTopics({ progress, lang, access = 'full', onBack, onOpen }: {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder={said(searchLabel)}
-            aria-label={dutchUi(lang) ? 'Zoek een onderwerp' : `${said(searchLabel)} · Zoek een onderwerp`}
+            aria-label={dutchUi(lang) ? 'Zoek een woord of onderwerp' : `${said(searchLabel)} · Zoek een woord of onderwerp`}
             lang={saidLang(searchLabel)}
             enterKeyHint="search"
             autoComplete="off"
             spellCheck={false}
           />
         </div>
+        {searching && learnsDutch(progress) && <FoundWords units={[...main, ...other]} query={query} lang={lang} />}
         {searching ? (
           found.length > 0 ? (
             <ul className="topic-list topic-list-found" data-list="topics" aria-live="polite">
@@ -750,7 +759,7 @@ function RulesTwinLessons({ unit, completed, access, lang, onStart }: {
   );
 }
 
-export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', onBack, onStart, onRestart, onPocket, onCertificate, onUpgrade, onCheck, onUndoCheck, onScene, focus = false, unlocked = false }: {
+export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', onBack, onStart, onRestart, onPocket, onCertificate, onUpgrade, onCheck, onUndoCheck, onScene, onTalk, focus = false, unlocked = false }: {
   unit: Unit;
   /** "Eén app" (src/lib/oneApp.ts): the work-rules topic beside this language topic, its lessons
    *  under "Zo werkt het hier" (in plain Dutch, with a voice), playable from here. */
@@ -772,6 +781,8 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
   onUndoCheck?: (unitId: string) => void;
   /** "Luister op de werkvloer" (src/components/Scene.tsx): a sound scene after this topic. */
   onScene?: (sceneId: string, url: string) => void;
+  /** "Een gesprek" of this topic, offered once its lessons are done; undefined: it has none. */
+  onTalk?: () => void;
   /** From a coach link: mark the topic for a moment. */
   focus?: boolean;
   /** The full version was unlocked a moment ago (from this page): the code was right. */
@@ -929,6 +940,18 @@ export function TopicPage({ unit, rulesTwin, progress, lang, access = 'full', on
             );
           })}
           {/* After the lessons, as one more row of the same kind (the list, not a fourth tool). */}
+          {onTalk && allowed && unitDone(unit, completed) && (
+            <li className="bay bay-open bay-scene">
+              <span className="bay-marker" aria-hidden>💬</span>
+              <button type="button" className="bay-card talk-open" onClick={onTalk}>
+                <span className="bay-text" dir={rtl ? 'rtl' : undefined}>
+                  <Bi className="bay-title" text={ui('gesprekTitle', lang)} />
+                  <span className="bay-goal" lang="nl">Een gesprek</span>
+                </span>
+                <ChevronIcon size={22} className="bay-chev" />
+              </button>
+            </li>
+          )}
           {onScene && scenes.map((scene) => (
             <li key={scene.id} className="bay bay-open bay-scene">
               <span className="bay-marker" aria-hidden><EarIcon size={20} /></span>

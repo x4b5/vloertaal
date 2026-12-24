@@ -54,10 +54,16 @@ const story = part(() => import('./components/Verhaal'));
 const toets = part(() => import('./components/Toets'));
 /** "Oefen samen": a chat for two, after a lesson. */
 const samen = part(() => import('./components/Samen'));
-const PARTS: Part<unknown>[] = [settings, pocket, milestone, coaches, admin, certificate, story, toets, samen];
+/** "Mijn woorden", and the words the search on "Alle onderwerpen" finds (the same rows). */
+const myWords = part(() => import('./components/MyWords'));
+/** "Een gesprek": a topic's conversation, with the conversations themselves (src/content/gesprekken.ts). */
+const gesprek = part(() => import('./components/GesprekScreen'));
+/** "Dit ken ik al": how the short check of a topic went. */
+const check = part(() => import('./components/Check'));
+const PARTS: Part<unknown>[] = [check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
-const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
+const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };
 
 /** The app background while a screen's file loads: no spinner, nothing to tap, nothing jumps. */
 function Waiting() {
@@ -105,7 +111,7 @@ class LoadFailed extends Component<{ children: ReactNode }, { error: unknown; ch
 }
 
 /** A screen of a file of its own, used as the component itself (same props). */
-function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<P>, name: string): ComponentType<P> {
+function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<P>, name: string, Wait: ComponentType = Waiting): ComponentType<P> {
   type Loaded = { default: ComponentType<P> };
   const make = () => lazy((): Promise<Loaded> => {
     const m = of.loaded();
@@ -127,7 +133,7 @@ function screen<M, P extends object>(of: Part<M>, pick: (m: M) => ComponentType<
     const Shown = Lazy as unknown as ComponentType<P>;
     return (
       <LoadFailed>
-        <Suspense fallback={<Waiting />}>
+        <Suspense fallback={<Wait />}>
           <Shown {...props} />
         </Suspense>
       </LoadFailed>
@@ -150,7 +156,11 @@ export const CoachCardScreen = screen(certificate, (m) => m.CoachCardScreen, 'Co
 export const StoryScreen = screen(story, (m) => m.StoryScreen, 'StoryScreen');
 export const StoryList = screen(story, (m) => m.StoryList, 'StoryList');
 export const Samen = screen(samen, (m) => m.Samen, 'Samen');
+export const Gesprek = screen(gesprek, (m) => m.GesprekScreen, 'Gesprek');
+export const CheckResult = screen(check, (m) => m.CheckResult, 'CheckResult');
 export const SceneScreen = screen(scene, (m) => m.SceneScreen, 'SceneScreen');
+export const MyWords = screen(myWords, (m) => m.MyWords, 'MyWords');
+export const FoundWords = screen(myWords, (m) => m.FoundWords, 'FoundWords', () => null);
 export const ToetsOfferPage = screen(toets, (m) => m.ToetsOfferPage, 'ToetsOfferPage');
 export const ToetsPage = screen(toets, (m) => m.ToetsPage, 'ToetsPage');
 export const ToetsPlayer = screen(toets, (m) => m.ToetsPlayer, 'ToetsPlayer');

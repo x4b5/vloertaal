@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'بله، به Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'بر اساس بخش‌ها',
     inOrder: 'به ترتیب',
-    searchTopics: 'جستجوی موضوع', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'جستجوی کلمه یا موضوع', // nieuw, nalezen
     searchNone: 'موضوعی با این کلمه نیست.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'درس',
     lessonsUnitOne: 'درس',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'آفرین! نقش‌ها را عوض کنید و دوباره انجام دهید؟', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'نقش‌ها را عوض کنید', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'تمام', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'یک گفتگو', // nieuw, nalezen
+    gesprekIntro: 'حرف طرف مقابل را می‌شنوید. بعد جملهٔ خود را بلند بگویید.', // nieuw, nalezen
+    gesprekAgain: 'یک بار دیگر، از حفظ', // nieuw, nalezen
+    gesprekEnd: 'شما یک گفتگوی کامل به هلندی داشتید!', // nieuw, nalezen
     checkStart: 'این را بلدم: آزمون کوتاه', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'این را بلدید. این موضوع را تمام‌شده علامت بزنید؟', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'آن وقت هنوز گواهی ندارید. گواهی را بعد از درس‌ها می‌گیرید.', // nieuw, nalezen // nagelezen AI 28 nov

@@ -157,7 +157,7 @@ describe('what the app shows of its own accord', () => {
   });
 
   it('the screens after the result are in the order of src/lib/afterLesson.ts', () => {
-    const steps = afterLessonSteps({ cert: 'u.pay', story: 1, streakUp: 3 }).map((s) => AFTER_RESULT_STEP[s.name]);
+    const steps = afterLessonSteps({ talk: 'u.pay', cert: 'u.pay', story: 1, streakUp: 3 }).map((s) => AFTER_RESULT_STEP[s.name]);
     const listed = MOMENTS.filter((m) => m.plek === 'na-uitslag').map((m) => m.id);
     expect(steps.every(Boolean)).toBe(true);
     expect(listed.slice(0, steps.length)).toEqual(steps);

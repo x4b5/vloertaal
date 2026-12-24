@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Te întreabă de ziua ta: luna, și întrebi același lucru.", // nieuw, nalezen
     'c.months2.a.why': "Te întreabă când ai concediu: luna și cât timp.", // nieuw, nalezen
     'c.bignumbers.a.why': "Te întreabă câte sunt: numărul, și că ai verificat.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Te întreabă cine este: ce este pentru tine și cum o cheamă.", // nieuw, nalezen
+    'c.feelings.a.why': "Vă întreabă de ce râdeți: spui motivul.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Te întreabă dacă este rupt: nu, dar spui că doare.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Te întreabă dacă este destul de gros: nu, și de ce.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Te întreabă de culoare: spui culoarea.", // nieuw, nalezen
+    'c.daynight.a.why': "Te întreabă de noapte: nu, și când lucrezi.", // nieuw, nalezen
+    'c.seasons.a.why': "Te întreabă de iarnă: da, și încă ceva.", // nieuw, nalezen
+    'c.intown.a.why': "Te întreabă unde: spui locul.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Te întreabă dacă vrei zahăr: nu, spus politicos.", // nieuw, nalezen
+    'c.freetime.a.why': "Te întreabă de sport: spui care este și mai adaugi ceva.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Te întreabă de când: câte zile, și că se agravează.", // nieuw, nalezen
     'c.gpvisit.a.why': "Te întreabă dacă iei medicamente: da, câte și când.", // nieuw, nalezen

@@ -258,7 +258,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'እወ፡ ናብ Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'ብክፍልታት',
     inOrder: 'ብቕደም ሰዓብ',
-    searchTopics: 'ምድላይ ኣርእስቲ', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'ቃል ወይ ኣርእስቲ ምድላይ', // nieuw, nalezen
     searchNone: 'በዚ ቃል ዝኾነ ኣርእስቲ የለን።', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ትምህርትታት',
     lessonsUnitOne: 'ትምህርቲ',
@@ -502,6 +502,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'ጽቡቕ ገይርኩም! ተራ ቀያይሩ እሞ ደጊምኩም ግበሩዎ?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'ተራ ቀያይሩ', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'ወዲእና', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'ዕላል', // nieuw, nalezen
+    gesprekIntro: { m: 'ናይቲ ካልእ ሰብ ትሰምዕ። ድሕሪኡ ምሉእ ሓሳብካ ዓው ኢልካ በል።', f: 'ናይቲ ካልእ ሰብ ትሰምዒ። ድሕሪኡ ምሉእ ሓሳብኪ ዓው ኢልኪ በሊ።', x: 'ናይቲ ካልእ ሰብ ትሰምዑ። ድሕሪኡ ምሉእ ሓሳብኩም ዓው ኢልኩም በሉ።' }, // nieuw, nalezen
+    gesprekAgain: { m: 'ሓደ ግዜ እንደገና፡ ብቃልካ', f: 'ሓደ ግዜ እንደገና፡ ብቃልኪ', x: 'ሓደ ግዜ እንደገና፡ ብቃልኩም' }, // nieuw, nalezen
+    gesprekEnd: { m: 'ምሉእ ዕላል ብሆላንድኛ ጌርካ!', f: 'ምሉእ ዕላል ብሆላንድኛ ጌርኪ!', x: 'ምሉእ ዕላል ብሆላንድኛ ጌርኩም!' }, // nieuw, nalezen
     checkStart: 'እዚ እፈልጦ እየ፡ ሓጺር ፈተና', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: { m: 'እዚ ትፈልጦ ኢኻ። ነዚ ኣርእስቲ ክትምልክቶ ትደሊ ዶ?', f: 'እዚ ትፈልጥዮ ኢኺ። ነዚ ኣርእስቲ ክትምልክትዮ ትደልዪ ዶ?', x: 'እዚ ትፈልጥዎ ኢኹም። ነዚ ኣርእስቲ ክትምልክትዎ ትደልዩ ዶ?' }, // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'ሽዑ ገና ምስክር ወረቐት የለን። ድሕሪ እቶም ትምህርትታት ይመጽእ።', // nieuw, nalezen // nagelezen AI 28 nov

@@ -34,11 +34,9 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   'u.firstday': { kind: 'B', lessons: {
     'l.hello': L('A', 'B', 'tip "Je of u": in Vlaanderen zeg je op het werk vaker "u" (en tussen collega’s soms "ge")'),
     'l.people': L('A', 'A'),
+    'l.pronouns': L('A', '-'),
     'l.arrive': L('B', 'A', 'de kantine heet in Vlaanderen vaak de refter (zelfde plaatje)'),
-    // 26 November 2026: the first weeks. The tip says "some contracts start with a trial period":
-    // true in Belgium too (no proeftijd for most contracts since 2014, but still for a student
-    // contract and interim work).
-    'l.firstweeks': L('A', 'A', 'nakijken: de rondleiding, de begeleider, het notitieboekje ("het notaboekje"), meelopen'),
+    'l.haveandbe': L('A', '-'),
   } },
   'u.help': { kind: 'A', lessons: {
     'l.understand': L('A', 'A', 'de tip zegt "Supervisors here" (was "Dutch supervisors")'),
@@ -48,8 +46,6 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
   } },
   // "Basis" (5 December 2026): the small words and the numbers 1 to 20, the same in Belgium. No tips.
   'u.basis': { kind: 'A', lessons: {
-    'l.pronouns': L('A', '-'),
-    'l.haveandbe': L('A', '-'),
     'l.onetofour': L('A', '-'),
     'l.mustcan': L('A', '-'),
     'l.fivetoeight': L('A', '-'),
@@ -122,6 +118,10 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.agree': L('A', 'A'),
     'l.task': L('A', 'B', '"In the Netherlands a supervisor …"'),
     'l.clear': L('A', 'A', 'de tip zegt "At work here" (niet "in the Netherlands"): eerst de kern geldt ook in Vlaanderen, al verpakt men het daar vaak wat voorzichtiger (nakijken door een Vlaamse NT2-docent)'),
+    // 26 November 2026: the first weeks. The tip says "some contracts start with a trial period":
+    // true in Belgium too (no proeftijd for most contracts since 2014, but still for a student
+    // contract and interim work).
+    'l.firstweeks': L('A', 'A', 'nakijken: de rondleiding, de begeleider, het notitieboekje ("het notaboekje"), meelopen'),
     'l.newcolleague': L('A', 'A', 'inwerken en de kast zeg je in Vlaanderen ook; de tip noemt geen land (nakijken door een Vlaamse NT2-docent)'),
   } },
   // "Goed communiceren" (5 November 2026): no country in the lessons or the tips ("here", "the agency").
@@ -471,6 +471,20 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.months1': L('A', 'A'),
     'l.months2': L('A', 'A', 'nakijken: "week 32" is in Vlaanderen minder gewoon'),
     'l.bignumbers': L('A', 'A'),
+  } },
+  'u.peoplebody': { kind: 'A', lessons: {
+    'l.peoplearound': L('A', '-'),
+    'l.feelings': L('A', '-'),
+    'l.headtotoe': L('A', '-'),
+    'l.howitlooks': L('A', '-'),
+    'l.whatcolour': L('A', '-'),
+  } },
+  'u.dayandtown': { kind: 'A', lessons: {
+    'l.daynight': L('A', '-'),
+    'l.seasons': L('A', '-'),
+    'l.intown': L('A', '-'),
+    'l.lunchtime': L('A', '-'),
+    'l.freetime': L('A', '-'),
   } },
   'u.doctor': { kind: 'C', lessons: {
     'l.symptoms': L('B', 'B', 'de assistente aan de telefoon: in Vlaanderen neemt de huisarts vaak zelf op'),

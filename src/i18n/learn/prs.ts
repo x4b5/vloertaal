@@ -476,6 +476,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "از سالگرهٔ تان می‌پرسند: ماه، و همان را می‌پرسید.", // nieuw, nalezen
     'c.months2.a.why': "می‌پرسند رخصتی تان چه وقت است: ماه، و چقدر وقت.", // nieuw, nalezen
     'c.bignumbers.a.why': "می‌پرسند چند تا است: عدد، و این که دوباره حساب کرده‌اید.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "می‌پرسند او کی است: با شما چه نسبت دارد، و نامش.", // nieuw, nalezen
+    'c.feelings.a.why': "می‌پرسند چرا خنده می‌کنید: دلیلش را می‌گویید.", // nieuw, nalezen
+    'c.headtotoe.a.why': "می‌پرسند شکسته است یا نه: نه، ولی می‌گویید درد می‌کند.", // nieuw, nalezen
+    'c.howitlooks.a.why': "می‌پرسند به اندازهٔ کافی دبل است: نه، و چرا.", // nieuw, nalezen
+    'c.whatcolour.a.why': "رنگ را می‌پرسند: رنگ را می‌گویید.", // nieuw, nalezen
+    'c.daynight.a.why': "دربارهٔ شب می‌پرسند: نه، و چه وقت کار می‌کنید.", // nieuw, nalezen
+    'c.seasons.a.why': "دربارهٔ زمستان می‌پرسند: بلی، و کمی بیشتر.", // nieuw, nalezen
+    'c.intown.a.why': "می‌پرسند کجا: جایش را می‌گویید.", // nieuw, nalezen
+    'c.lunchtime.a.why': "می‌پرسند بوره می‌خواهید: نه، با احترام.", // nieuw, nalezen
+    'c.freetime.a.why': "ورزش تان را می‌پرسند: آن را می‌گویید، و یک چیز دیگر هم.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "می‌پرسند از چه وقت: چند روز، و این که بدتر می‌شود.", // nieuw, nalezen
     'c.gpvisit.a.why': "از دوا می‌پرسند: بلی، چند تا و چه وقت.", // nieuw, nalezen

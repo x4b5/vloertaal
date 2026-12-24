@@ -17,6 +17,17 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-24',
+    items: [
+      'Nieuw: een echt gesprek aan het einde van een onderwerp. Een collega zegt iets, jij zegt jouw zin hardop. Zo voer je een gesprek van vier tot zes zinnen die je al kent uit de lessen. Daarna kan het nog een keer, uit je hoofd. Er wordt niets opgenomen en je krijgt geen score. Bij 83 onderwerpen, in alle hulptalen.',
+      'Nieuw: 60 gewone woorden, zoals blij, honger, nacht, kopen, neus en wit. Ze staan in twee nieuwe onderwerpen: "Mensen, gevoel en lichaam" en "Dag, stad en vrije tijd". Een opname volgt later; tot dan zegt de stem van je telefoon ze.',
+      'Nieuw: een woord opzoeken. Typ bij "Alle onderwerpen" een woord in het Nederlands of in je eigen taal. Je ziet de tekening en de betekenis, en je hoort het woord.',
+      'Het begin is rustiger. Kleine woorden zoals ik, jij, hebben en zijn komen nu al op je eerste dag. Moeilijke woorden zoals zelfstandig komen later.',
+      'Vloertaal start sneller op een langzame verbinding.',
+      'Op de startpagina kun je altijd een ander onderwerp kiezen, ook als er een herhaling klaarstaat.',
+    ],
+  },
+  {
     date: '2026-12-23',
     items: [
       'Nieuw: een knop bovenaan de les en bij "Zo werkt het hier" om de luisterknoppen van je eigen taal te verbergen of weer te tonen. Vloertaal onthoudt je keuze.',

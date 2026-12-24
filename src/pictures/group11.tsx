@@ -805,21 +805,4 @@ export default {
   ),
 
   // "nieuw": new — a shiny hard hat, still with its tag on, and big sparkles.
-  'w.nieuw': () => (
-    <g>
-      <Ground cy={104} rx={36} />
-      <HardHat x={56} y={83.2} s={0.8} />
-      {/* Tag on a string */}
-      <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <g transform="rotate(18 100 66)">
-        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.okShade} transform="translate(0 3)" />
-        <path d="M92 58L100 52L108 58V80Q108 82 106 82H94Q92 82 92 80Z" fill={PAL.ok} />
-        <circle cx={100} cy={59} r="2.4" fill={PAL.white} />
-        <path d="M96 68H104M96 74H102" stroke={PAL.lime} strokeWidth="2.2" strokeLinecap="round" />
-      </g>
-      <Sparkle x={20} y={34} r={12} />
-      <Sparkle x={58} y={18} r={8} />
-      <Sparkle x={86} y={28} r={6} color={PAL.yellowShade} />
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

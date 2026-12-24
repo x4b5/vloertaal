@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "سؤال عن عيد الميلاد: الشهر، ثم السؤال نفسه.", // nieuw, nalezen
     'c.months2.a.why': "سؤال عن وقت الإجازة: الشهر، والمدة.", // nieuw, nalezen
     'c.bignumbers.a.why': "سؤال عن العدد: الرقم، وأن العدد مؤكد.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "سؤال عمن هي: ما صلتها بك، واسمها.", // nieuw, nalezen
+    'c.feelings.a.why': "سؤال عن سبب الضحك: ذكر السبب.", // nieuw, nalezen
+    'c.headtotoe.a.why': "سؤال إن كانت مكسورة: لا، لكنها تؤلم.", // nieuw, nalezen
+    'c.howitlooks.a.why': "سؤال إن كانت سميكة بما يكفي: لا، والسبب.", // nieuw, nalezen
+    'c.whatcolour.a.why': "سؤال عن اللون: ذكر اللون.", // nieuw, nalezen
+    'c.daynight.a.why': "سؤال عن الليل: لا، ومتى يكون العمل.", // nieuw, nalezen
+    'c.seasons.a.why': "سؤال عن الشتاء: نعم، ومعلومة أخرى.", // nieuw, nalezen
+    'c.intown.a.why': "سؤال عن المكان: ذكر المكان.", // nieuw, nalezen
+    'c.lunchtime.a.why': "سؤال عن السكر: لا، بطريقة مهذبة.", // nieuw, nalezen
+    'c.freetime.a.why': "سؤال عن الرياضة المفضلة: ذكرها، مع إضافة شيء آخر.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "سؤال عن بداية الأعراض: كم يومًا، وأن الحالة تسوء.", // nieuw, nalezen
     'c.gpvisit.a.why': "سؤال عن الأدوية: نعم، وكم ومتى.", // nieuw, nalezen

@@ -53,7 +53,7 @@ export const THEME_UNITS: Record<ThemeId, Record<Track, string[]>> = {
   'theme.start': {
     // "Basis" (u.basis, 5 December 2026): the small words and the numbers 1 to 20, after "Hulp vragen".
     // "Jezelf en je familie" (u.family) and "Tijd, maanden en getallen" (u.clock), 23 December 2026: after "Basis".
-    taal: ['u.firstday', 'u.help', 'u.basis', 'u.family', 'u.clock', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
+    taal: ['u.firstday', 'u.help', 'u.basis', 'u.family', 'u.clock', 'u.peoplebody', 'u.dayandtown', 'u.do', 'u.tools', 'u.data', 'u.sounds'],
     regels: ['r.start'],
   },
   'theme.safe': {

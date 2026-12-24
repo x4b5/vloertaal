@@ -6387,6 +6387,194 @@ const clockUnit = unit('clock', 'Time, months and numbers', 'Tijd, maanden en ge
   ),
 ]);
 
+// Mensen, gevoel en lichaam (u.peoplebody, 24 December 2026): common words that no lesson had yet.
+const peoplebodyUnit = unit('peoplebody', 'People, feelings and body', 'Mensen, gevoel en lichaam', '🙂', '#a8562f', [
+  lesson(
+    'peoplearound',
+    'People around you',
+    [
+      ['jongen', 'de jongen', 'the boy', '👦'],
+      ['meisje', 'het meisje', 'the girl', '👧'],
+      ['vrouw', 'de vrouw', 'the woman', '👩'],
+      ['vriendin', 'de vriendin', 'the friend (a woman), the girlfriend', '👭'],
+      ['buurman', 'de buurman', 'the neighbour (a man)', '🧔'],
+      ['heten', 'heten', 'to be called', '🏷️'],
+    ],
+    [
+      ['De jongen speelt buiten.', 'The boy is playing outside.'],
+      ['Mijn buurman is aardig.', 'My neighbour is nice.'],
+      ['Zij heet Sara.', 'Her name is Sara.'],
+    ],
+    [['Wie is die vrouw?', 'Who is that woman?'], ['Dat is mijn vriendin. Zij heet Dewi.', 'That is my friend. Her name is Dewi.']],
+  ),
+  lesson(
+    'feelings',
+    'How do you feel?',
+    [
+      ['blij', 'blij', 'happy', '😊'],
+      ['verdrietig', 'verdrietig', 'sad', '😢'],
+      ['honger', 'de honger', 'the hunger', '🍽️'],
+      ['lachen', 'lachen', 'to laugh', '😄'],
+      ['voelen', 'voelen', 'to feel', '✋'],
+      ['denken', 'denken', 'to think', '💭'],
+    ],
+    [
+      ['Mijn dochter is blij.', 'My daughter is happy.'],
+      ['Ik heb honger.', 'I am hungry.'],
+      ['Ik denk aan mijn familie.', 'I am thinking of my family.'],
+    ],
+    [['Waarom lachen jullie?', 'Why are you laughing?'], ['We zijn blij. Het werk is klaar.', 'We are happy. The work is done.']],
+  ),
+  lesson(
+    'headtotoe',
+    'Your body',
+    [
+      ['neus', 'de neus', 'the nose', '👃'],
+      ['oor', 'het oor', 'the ear', '👂'],
+      ['mond', 'de mond', 'the mouth', '👄'],
+      ['tand', 'de tand', 'the tooth', '🦷'],
+      ['been', 'het been', 'the leg', '🦵'],
+      ['voet', 'de voet', 'the foot', '🦶'],
+    ],
+    [
+      ['Mijn voet doet pijn.', 'My foot hurts.'],
+      ['Ik hoor niets met dit oor.', 'I hear nothing with this ear.'],
+      ['Het kind heeft een nieuwe tand.', 'The child has a new tooth.'],
+    ],
+    [['Is je been gebroken?', 'Is your leg broken?'], ['Nee, maar het doet wel pijn.', 'No, but it does hurt.']],
+  ),
+  lesson(
+    'howitlooks',
+    'What does it look like?',
+    [
+      ['mooi', 'mooi', 'beautiful', '🌹'],
+      ['lelijk', 'lelijk', 'ugly', '👹'],
+      ['klein', 'klein', 'small', '🐭'],
+      ['vuil', 'vuil', 'dirty', '🟤'],
+      ['dik', 'dik', 'thick, fat', '📕'],
+      ['dun', 'dun', 'thin', '📄'],
+    ],
+    [
+      ['Wat een mooi huis!', 'What a beautiful house!'],
+      ['Deze jas is te klein.', 'This jacket is too small.'],
+      ['De vloer is vuil.', 'The floor is dirty.'],
+    ],
+    [['Is deze trui dik genoeg?', 'Is this sweater thick enough?'], ['Nee, hij is te dun. Buiten is het koud.', 'No, it is too thin. It is cold outside.']],
+  ),
+  lesson(
+    'whatcolour',
+    'White, black and grey',
+    [
+      ['wit', 'wit', 'white', '⚪'],
+      ['zwart', 'zwart', 'black', '⚫'],
+      ['grijs', 'grijs', 'grey', '🐘'],
+      ['bruin', 'bruin', 'brown', '🟤'],
+      ['jurk', 'de jurk', 'the dress', '👗'],
+      ['hemd', 'het hemd', 'the shirt', '👔'],
+    ],
+    [
+      ['De muur is wit.', 'The wall is white.'],
+      ['Ik zoek een zwarte broek.', 'I am looking for black trousers.'],
+      ['Zij draagt een mooie jurk.', 'She is wearing a beautiful dress.'],
+    ],
+    [['Welke kleur heeft de auto?', 'What colour is the car?'], ['Grijs, met een witte deur.', 'Grey, with a white door.']],
+  ),
+]);
+
+// Dag, stad en vrije tijd (u.dayandtown, 24 December 2026): common words that no lesson had yet.
+const dayandtownUnit = unit('dayandtown', 'Day, town and free time', 'Dag, stad en vrije tijd', '🏙️', '#2f7a8f', [
+  lesson(
+    'daynight',
+    'Day and night',
+    [
+      ['dag', 'de dag', 'the day', '☀️'],
+      ['middag', 'de middag', 'the afternoon', '🌤️'],
+      ['nacht', 'de nacht', 'the night', '🌙'],
+      ['jaar', 'het jaar', 'the year', '📅'],
+      ['soms', 'soms', 'sometimes', '🔹'],
+      ['vaak', 'vaak', 'often', '🔁'],
+    ],
+    [
+      ['Ik werk soms in de nacht.', 'I sometimes work at night.'],
+      ['In de middag ben ik thuis.', 'In the afternoon I am at home.'],
+      ['Ik woon hier al een jaar.', 'I have lived here for a year.'],
+    ],
+    [['Werk je vaak in de nacht?', 'Do you often work at night?'], ['Nee, ik werk vaak in de middag.', 'No, I often work in the afternoon.']],
+  ),
+  lesson(
+    'seasons',
+    'The four seasons',
+    [
+      ['lente', 'de lente', 'the spring', '🌷'],
+      ['zomer', 'de zomer', 'the summer', '🏖️'],
+      ['herfst', 'de herfst', 'the autumn', '🍂'],
+      ['winter', 'de winter', 'the winter', '⛄'],
+      ['warm', 'warm', 'warm', '🌡️'],
+      ['droog', 'droog', 'dry', '🏜️'],
+    ],
+    [
+      ['In de zomer is het warm.', 'In the summer it is warm.'],
+      ['In de herfst regent het vaak.', 'In the autumn it often rains.'],
+      ['De was is droog.', 'The laundry is dry.'],
+    ],
+    [['Is het hier koud in de winter?', 'Is it cold here in the winter?'], ['Ja, soms met sneeuw.', 'Yes, sometimes with snow.']],
+  ),
+  lesson(
+    'intown',
+    'In town',
+    [
+      ['kopen', 'kopen', 'to buy', '💶'],
+      ['winkel', 'de winkel', 'the shop', '🏪'],
+      ['markt', 'de markt', 'the market', '🍎'],
+      ['stad', 'de stad', 'the town, the city', '🏙️'],
+      ['dorp', 'het dorp', 'the village', '🏘️'],
+      ['fietsen', 'fietsen', 'to cycle', '🚴'],
+    ],
+    [
+      ['Ik koop fruit op de markt.', 'I buy fruit at the market.'],
+      ['Ik woon in een klein dorp.', 'I live in a small village.'],
+      ['We fietsen naar de stad.', 'We cycle to the town.'],
+    ],
+    [['Waar is een goede winkel?', 'Where is a good shop?'], ['In de stad, naast de markt.', 'In the town, next to the market.']],
+  ),
+  lesson(
+    'lunchtime',
+    'Cooking and lunch',
+    [
+      ['koken', 'koken', 'to cook', '🍳'],
+      ['water', 'het water', 'the water', '💧'],
+      ['thee', 'de thee', 'the tea', '🍵'],
+      ['suiker', 'de suiker', 'the sugar', '🍬'],
+      ['zout', 'het zout', 'the salt', '🧂'],
+      ['lunch', 'de lunch', 'the lunch', '🥪'],
+    ],
+    [
+      ['Ik kook vanavond rijst.', 'I am cooking rice tonight.'],
+      ['Het water is heet.', 'The water is hot.'],
+      ['Er zit te veel zout in.', 'There is too much salt in it.'],
+    ],
+    [['Thee met suiker?', 'Tea with sugar?'], ['Nee, zonder suiker, dank je.', 'No, without sugar, thank you.']],
+  ),
+  lesson(
+    'freetime',
+    'Free time',
+    [
+      ['boek', 'het boek', 'the book', '📖'],
+      ['film', 'de film', 'the film', '🎬'],
+      ['sport', 'de sport', 'the sport', '⚽'],
+      ['vogel', 'de vogel', 'the bird', '🐦'],
+      ['tuin', 'de tuin', 'the garden', '🌳'],
+      ['wandelen', 'wandelen', 'to go for a walk', '🚶'],
+    ],
+    [
+      ['Dit boek is leuk.', 'This book is nice.'],
+      ['We kijken een film.', 'We are watching a film.'],
+      ['Er zit een vogel in de tuin.', 'There is a bird in the garden.'],
+    ],
+    [['Wat is jouw favoriete sport?', 'What is your favourite sport?'], ['Voetbal. En ik wandel graag.', 'Football. And I like to go for walks.']],
+  ),
+]);
+
 // Bij de dokter (u.doctor): what is wrong, the GP, and having a baby.
 const doctorUnit = unit('doctor', 'At the doctor\'s', 'Bij de dokter', '🩺', '#2f8f8a', [
   lesson(
@@ -7560,6 +7748,9 @@ export const workUnits: Unit[] = [
   familyUnit,
   groceriesUnit,
   clockUnit,
+  // Common words that were missing (24 December 2026).
+  peoplebodyUnit,
+  dayandtownUnit,
   applyUnit,
   { ...byId('u.contract'), lessons: [...byId('u.contract').lessons, ...contractMore] },
   // "Werken via een uitzendbureau" (23 November 2026, the owner's request): a basis unit right after

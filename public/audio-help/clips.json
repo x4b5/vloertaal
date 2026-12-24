@@ -316,6 +316,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "أنا",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "أنتَ، أنتِ (أيضاً: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "نحن (أيضاً: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "هم، هنّ (أيضاً: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "المدخل",
    "page": "woord"
@@ -346,33 +366,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "الجولة التعريفية (شخص يُري المبنى للعامل الجديد)",
+   "id": "w_ikben",
+   "text": "أنا (من zijn: يكون)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "المرافق (الزميل الذي يساعد في الأسابيع الأولى)",
+   "id": "w_ikheb",
+   "text": "عندي (من hebben: يملك)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "الدفتر الصغير",
+   "id": "w_niet",
+   "text": "لا، ليس",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "يرافق زميلاً (ويشاهد كيف يعمل)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "يتذكّر، يحفظ في ذاكرته",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "بشكل مستقلّ (بدون مساعدة)",
+   "id": "w_geen",
+   "text": "لا يوجد أيّ (قبل شيء: geen tijd = لا وقت)",
    "page": "woord"
   },
   {
@@ -493,46 +503,6 @@
   {
    "id": "w_naast",
    "text": "بجانب",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "أنا",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "أنتَ، أنتِ (أيضاً: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "نحن (أيضاً: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "هم، هنّ (أيضاً: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "أنا (من zijn: يكون)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "عندي (من hebben: يملك)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "لا، ليس",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "لا يوجد أيّ (قبل شيء: geen tijd = لا وقت)",
    "page": "woord"
   },
   {
@@ -1143,6 +1113,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ኣነ",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ንስኻ፡ ንስኺ (ከምኡ’ውን: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ንሕና (ከምኡ’ውን: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ንሳቶም (ከምኡ’ውን: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "መእተዊ",
    "page": "woord"
@@ -1173,63 +1163,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኩም)",
+   "id": "w_ikben",
+   "text": "ኣነ እየ (ካብ zijn: ምዃን)",
    "page": "woord"
   },
   {
-   "id": "w_rondleiding.f",
-   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረኪ)",
+   "id": "w_ikheb",
+   "text": "ኣለኒ (ካብ hebben: ምህላው)",
    "page": "woord"
   },
   {
-   "id": "w_rondleiding.m",
-   "text": "ዙረት ምልላይ (ሓደ ሰብ ነቲ ህንጻ የዘውረካ)",
+   "id": "w_niet",
+   "text": "ኣይ…ን (ኣሉታ)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትኩም ዝሕግዘኩም ብጻይ ስራሕ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_begeleider.f",
-   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትኪ ዝሕግዘኪ ብጻይ ስራሕ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_begeleider.m",
-   "text": "መራሒ (ኣብ ቀዳሞት ሰሙናትካ ዝሕግዘካ ብጻይ ስራሕ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_notitieboekje",
-   "text": "መጽሓፍ ማስታወሻ",
-   "page": "woord"
-  },
-  {
-   "id": "w_meelopen",
-   "text": "ምስ ብጻይ ስራሕ ምኻድ (ከመይ ከም ዝሰርሕ ምዕዛብ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "ምዝካር",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "ብነብስኹም (ብዘይ ሓገዝ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig.f",
-   "text": "ብነብስኺ (ብዘይ ሓገዝ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig.m",
-   "text": "ብነብስኻ (ብዘይ ሓገዝ)",
+   "id": "w_geen",
+   "text": "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)",
    "page": "woord"
   },
   {
@@ -1350,46 +1300,6 @@
   {
    "id": "w_naast",
    "text": "ኣብ ጎድኒ",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "ኣነ",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "ንስኻ፡ ንስኺ (ከምኡ’ውን: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "ንሕና (ከምኡ’ውን: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "ንሳቶም (ከምኡ’ውን: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "ኣነ እየ (ካብ zijn: ምዃን)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "ኣለኒ (ካብ hebben: ምህላው)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "ኣይ…ን (ኣሉታ)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "ዋላ ሓደ … የብለይን (ቅድሚ ነገር: geen tijd = ግዜ የብለይን)",
    "page": "woord"
   },
   {
@@ -1840,6 +1750,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنین: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنین: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنین: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "ورودی",
    "page": "woord"
@@ -1870,33 +1800,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "بازدید آشنایی (کسی ساختمان را به تو نشان می‌دهد)",
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "راهنما (همکاری که در هفته‌های اول کمکت می‌کند)",
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "دفترچهٔ یادداشت",
+   "id": "w_niet",
+   "text": "نه، نَ… (منفی)",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "همراه یک همکار رفتن (و دیدن اینکه چطور کار می‌کند)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "به خاطر سپردن",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "مستقل (بدون کمک)",
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
    "page": "woord"
   },
   {
@@ -2017,46 +1937,6 @@
   {
    "id": "w_naast",
    "text": "کنارِ",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "من",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "تو (همچنین: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "ما (همچنین: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "آن‌ها (همچنین: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "من هستم (از zijn: بودن)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "من دارم (از hebben: داشتن)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "نه، نَ… (منفی)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
    "page": "woord"
   },
   {
@@ -2507,6 +2387,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "من",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "تو (همچنان: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ما (همچنان: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "آن‌ها (همچنان: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "دروازهٔ ورود",
    "page": "woord"
@@ -2537,33 +2437,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "گشت معرفی (کسی ساختمان را به شما نشان می‌دهد)",
+   "id": "w_ikben",
+   "text": "من هستم (از zijn: بودن)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "رهنما (همکاری که در هفته‌های اول به شما کمک می‌کند)",
+   "id": "w_ikheb",
+   "text": "من دارم (از hebben: داشتن)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "کتابچهٔ یادداشت",
+   "id": "w_niet",
+   "text": "نی، نَـ (منفی)",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "همراه یک همکار رفتن (و دیدن که چطور کار می‌کند)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "به یاد نگه داشتن",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "مستقل (بدون کمک)",
+   "id": "w_geen",
+   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
    "page": "woord"
   },
   {
@@ -2684,46 +2574,6 @@
   {
    "id": "w_naast",
    "text": "پهلوی",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "من",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "تو (همچنان: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "ما (همچنان: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "آن‌ها (همچنان: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "من هستم (از zijn: بودن)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "من دارم (از hebben: داشتن)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "نی، نَـ (منفی)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "هیچ، ندارم (پیش از یک چیز: geen tijd = وقت ندارم)",
    "page": "woord"
   },
   {
@@ -3179,6 +3029,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "aniga",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "adiga (sidoo kale: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "annaga (sidoo kale: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "iyaga (sidoo kale: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "albaabka laga soo galo",
    "page": "woord"
@@ -3209,33 +3079,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "wareegga tusidda (qof ayaa ku tusa dhismaha oo dhan)",
+   "id": "w_ikben",
+   "text": "waxaan ahay (ka yimid zijn: ahaan)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "hagaha (saaxiibka shaqo ee kaa caawiya toddobaadyadaada ugu horreeya)",
+   "id": "w_ikheb",
+   "text": "waxaan haystaa (ka yimid hebben: haysasho)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "buugga yar ee xusuus-qorka",
+   "id": "w_niet",
+   "text": "ma, maya (diidmo)",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "la socod (inaad raacdo saaxiib shaqo oo aad daawato sida uu u shaqeeyo)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "xasuusasho",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "kaligaa (caawimaad la'aan)",
+   "id": "w_geen",
+   "text": "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)",
    "page": "woord"
   },
   {
@@ -3356,46 +3216,6 @@
   {
    "id": "w_naast",
    "text": "agtiisa, dhinaciisa",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "aniga",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "adiga (sidoo kale: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "annaga (sidoo kale: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "iyaga (sidoo kale: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "waxaan ahay (ka yimid zijn: ahaan)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "waxaan haystaa (ka yimid hebben: haysasho)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "ma, maya (diidmo)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "ma jiro, ma haysto (shay hortiis: geen tijd = waqti ma haysto)",
    "page": "woord"
   },
   {
@@ -3851,6 +3671,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "я",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (також: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ми (також: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "вони (також: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "вхід",
    "page": "woord"
@@ -3881,33 +3721,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "ознайомча екскурсія (хтось показує тобі будівлю)",
+   "id": "w_ikben",
+   "text": "я є (від zijn: бути)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "наставник (колега, який допомагає тобі в перші тижні)",
+   "id": "w_ikheb",
+   "text": "я маю (від hebben: мати)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "блокнот",
+   "id": "w_niet",
+   "text": "не",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "ходити з колегою (і дивитися, як він працює)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "запам’ятати",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "самостійно (без допомоги)",
+   "id": "w_geen",
+   "text": "жодного, немає (перед річчю: geen tijd = немає часу)",
    "page": "woord"
   },
   {
@@ -4028,46 +3858,6 @@
   {
    "id": "w_naast",
    "text": "біля, поруч із",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "я",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "ти (також: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "ми (також: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "вони (також: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "я є (від zijn: бути)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "я маю (від hebben: мати)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "не",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "жодного, немає (перед річчю: geen tijd = немає часу)",
    "page": "woord"
   },
   {
@@ -4523,6 +4313,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ben",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "sen (ayrıca: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "biz (ayrıca: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "onlar (ayrıca: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "giriş",
    "page": "woord"
@@ -4553,33 +4363,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "tanıtım turu (biri sana binayı gezdirir)",
+   "id": "w_ikben",
+   "text": "ben …im (zijn: olmak)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "rehber (ilk haftalarında sana yardım eden iş arkadaşı)",
+   "id": "w_ikheb",
+   "text": "benim … var (hebben: sahip olmak)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "not defteri",
+   "id": "w_niet",
+   "text": "değil, -me/-ma",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "bir iş arkadaşına eşlik etmek (ve nasıl çalıştığını izlemek)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "hatırlamak, aklında tutmak",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "tek başına (yardım almadan)",
+   "id": "w_geen",
+   "text": "hiç … yok (bir şeyden önce: geen tijd = hiç vaktim yok)",
    "page": "woord"
   },
   {
@@ -4700,46 +4500,6 @@
   {
    "id": "w_naast",
    "text": "yanında",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "ben",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "sen (ayrıca: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "biz (ayrıca: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "onlar (ayrıca: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "ben …im (zijn: olmak)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "benim … var (hebben: sahip olmak)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "değil, -me/-ma",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "hiç … yok (bir şeyden önce: geen tijd = hiç vaktim yok)",
    "page": "woord"
   },
   {
@@ -5195,6 +4955,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ja",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ty (też: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "my (też: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "oni, one (też: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "wejście",
    "page": "woord"
@@ -5225,33 +5005,18 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "oprowadzanie (ktoś pokazuje ci budynek)",
+   "id": "w_ikben",
+   "text": "jestem (od zijn: być)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "opiekun (kolega, który pomaga ci w pierwszych tygodniach)",
+   "id": "w_ikheb",
+   "text": "mam (od hebben: mieć)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "notes",
-   "page": "woord"
-  },
-  {
-   "id": "w_meelopen",
-   "text": "chodzić z kolegą (i patrzeć, jak pracuje)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "zapamiętać",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "samodzielnie (bez pomocy)",
+   "id": "w_geen",
+   "text": "żaden, nie (przed rzeczą: geen tijd = nie mam czasu)",
    "page": "woord"
   },
   {
@@ -5372,41 +5137,6 @@
   {
    "id": "w_naast",
    "text": "obok",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "ja",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "ty (też: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "my (też: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "oni, one (też: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "jestem (od zijn: być)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "mam (od hebben: mieć)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "żaden, nie (przed rzeczą: geen tijd = nie mam czasu)",
    "page": "woord"
   },
   {
@@ -5862,6 +5592,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu (și: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "noi (și: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ei, ele (și: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "intrarea",
    "page": "woord"
@@ -5892,33 +5642,18 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "turul (cineva îți arată clădirea)",
+   "id": "w_ikben",
+   "text": "eu sunt (de la zijn: a fi)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "îndrumătorul (colegul care te ajută în primele săptămâni)",
+   "id": "w_ikheb",
+   "text": "eu am (de la hebben: a avea)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "carnețelul",
-   "page": "woord"
-  },
-  {
-   "id": "w_meelopen",
-   "text": "a însoți un coleg (și a te uita cum lucrează)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "a ține minte",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "independent (fără ajutor)",
+   "id": "w_geen",
+   "text": "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)",
    "page": "woord"
   },
   {
@@ -6039,41 +5774,6 @@
   {
    "id": "w_naast",
    "text": "lângă",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "eu",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "tu (și: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "noi (și: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "ei, ele (și: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "eu sunt (de la zijn: a fi)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "eu am (de la hebben: a avea)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "niciun, nicio, nu … (înaintea unui lucru: geen tijd = nu am timp)",
    "page": "woord"
   },
   {
@@ -6529,6 +6229,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "аз",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "ти (също: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "ние (също: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "те (също: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "входът",
    "page": "woord"
@@ -6559,33 +6279,18 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "обиколката (някой те развежда из сградата)",
+   "id": "w_ikben",
+   "text": "аз съм (от zijn: съм)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "наставникът (колегата, който ти помага през първите седмици)",
+   "id": "w_ikheb",
+   "text": "аз имам (от hebben: имам)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "тефтерчето",
-   "page": "woord"
-  },
-  {
-   "id": "w_meelopen",
-   "text": "ходя с колега (и гледам как работи)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "запомням",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "самостоятелно (без помощ)",
+   "id": "w_geen",
+   "text": "никакъв, нямам (пред нещо: geen tijd = нямам време)",
    "page": "woord"
   },
   {
@@ -6706,41 +6411,6 @@
   {
    "id": "w_naast",
    "text": "до",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "аз",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "ти (също: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "ние (също: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "те (също: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "аз съм (от zijn: съм)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "аз имам (от hebben: имам)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "никакъв, нямам (пред нещо: geen tijd = нямам време)",
    "page": "woord"
   },
   {
@@ -7196,6 +6866,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "yo",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tú (también: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nosotros (también: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ellos, ellas (también: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "la entrada",
    "page": "woord"
@@ -7226,33 +6916,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "la visita guiada (alguien te enseña el edificio)",
+   "id": "w_ikben",
+   "text": "yo soy, yo estoy (de zijn: ser, estar)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "el tutor, la tutora (el compañero que te ayuda en tus primeras semanas)",
+   "id": "w_ikheb",
+   "text": "yo tengo (de hebben: tener)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "la libreta",
+   "id": "w_niet",
+   "text": "no (delante de un verbo o de una palabra)",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "acompañar a un compañero (y mirar cómo trabaja)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "recordar, acordarse",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "por tu cuenta (sin ayuda)",
+   "id": "w_geen",
+   "text": "ningún, ninguna, no (delante de una cosa: geen tijd = no tengo tiempo)",
    "page": "woord"
   },
   {
@@ -7373,46 +7053,6 @@
   {
    "id": "w_naast",
    "text": "al lado de",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "yo",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "tú (también: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "nosotros (también: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "ellos, ellas (también: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "yo soy, yo estoy (de zijn: ser, estar)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "yo tengo (de hebben: tener)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "no (delante de un verbo o de una palabra)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "ningún, ninguna, no (delante de una cosa: geen tijd = no tengo tiempo)",
    "page": "woord"
   },
   {
@@ -7878,6 +7518,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "eu",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, você (também: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nós (também: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "eles, elas (também: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "a entrada",
    "page": "woord"
@@ -7908,33 +7568,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "a visita guiada (alguém mostra-te o edifício)",
+   "id": "w_ikben",
+   "text": "eu sou, eu estou (de zijn: ser, estar)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "o tutor / a tutora (o colega que te ajuda nas tuas primeiras semanas)",
+   "id": "w_ikheb",
+   "text": "eu tenho (de hebben: ter)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "o caderno de notas",
+   "id": "w_niet",
+   "text": "não (antes de um verbo ou de uma palavra)",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "acompanhar um colega (e ver como trabalha)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "lembrar-se, memorizar",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "de forma autónoma (sem ajuda)",
+   "id": "w_geen",
+   "text": "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)",
    "page": "woord"
   },
   {
@@ -8055,46 +7705,6 @@
   {
    "id": "w_naast",
    "text": "ao lado de",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "eu",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "tu, você (também: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "nós (também: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "eles, elas (também: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "eu sou, eu estou (de zijn: ser, estar)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "eu tenho (de hebben: ter)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "não (antes de um verbo ou de uma palavra)",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "nenhum, nenhuma, não … (antes de uma coisa: geen tijd = não tenho tempo)",
    "page": "woord"
   },
   {
@@ -8550,6 +8160,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "je, moi",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "tu, toi (en néerlandais aussi : je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "nous (aussi : we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "ils, elles (aussi : ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "l’entrée",
    "page": "woord"
@@ -8580,33 +8210,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "la visite (quelqu’un te fait visiter le bâtiment)",
+   "id": "w_ikben",
+   "text": "je suis (de zijn : être)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "l’accompagnateur, l’accompagnatrice (le collègue qui t’aide pendant tes premières semaines)",
+   "id": "w_ikheb",
+   "text": "j’ai (de hebben : avoir)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "le petit carnet",
+   "id": "w_niet",
+   "text": "ne … pas, pas",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "suivre un collègue (et regarder comment il travaille)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "retenir, se souvenir",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "seul, en autonomie (sans aide)",
+   "id": "w_geen",
+   "text": "pas de, aucun (devant une chose : geen tijd = pas de temps)",
    "page": "woord"
   },
   {
@@ -8727,46 +8347,6 @@
   {
    "id": "w_naast",
    "text": "à côté de",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "je, moi",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "tu, toi (en néerlandais aussi : je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "nous (aussi : we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "ils, elles (aussi : ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "je suis (de zijn : être)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "j’ai (de hebben : avoir)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "ne … pas, pas",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "pas de, aucun (devant une chose : geen tijd = pas de temps)",
    "page": "woord"
   },
   {
@@ -9222,6 +8802,26 @@
    "page": "woord"
   },
   {
+   "id": "w_ik",
+   "text": "ich",
+   "page": "woord"
+  },
+  {
+   "id": "w_jij",
+   "text": "du (auch: je)",
+   "page": "woord"
+  },
+  {
+   "id": "w_wij",
+   "text": "wir (auch: we)",
+   "page": "woord"
+  },
+  {
+   "id": "w_ze",
+   "text": "sie, mehrere (auch: ze)",
+   "page": "woord"
+  },
+  {
    "id": "w_ingang",
    "text": "der Eingang",
    "page": "woord"
@@ -9252,33 +8852,23 @@
    "page": "woord"
   },
   {
-   "id": "w_rondleiding",
-   "text": "der Rundgang (jemand zeigt dir das Gebäude)",
+   "id": "w_ikben",
+   "text": "ich bin (von zijn: sein)",
    "page": "woord"
   },
   {
-   "id": "w_begeleider",
-   "text": "der Betreuer (der Kollege, der dir in deinen ersten Wochen hilft)",
+   "id": "w_ikheb",
+   "text": "ich habe (von hebben: haben)",
    "page": "woord"
   },
   {
-   "id": "w_notitieboekje",
-   "text": "das Notizbuch",
+   "id": "w_niet",
+   "text": "nicht",
    "page": "woord"
   },
   {
-   "id": "w_meelopen",
-   "text": "mitlaufen (mit einem Kollegen mitgehen und schauen, wie er arbeitet)",
-   "page": "woord"
-  },
-  {
-   "id": "w_onthouden",
-   "text": "sich merken",
-   "page": "woord"
-  },
-  {
-   "id": "w_zelfstandig",
-   "text": "selbstständig (ohne Hilfe)",
+   "id": "w_geen",
+   "text": "kein, keine (vor einer Sache: geen tijd = keine Zeit)",
    "page": "woord"
   },
   {
@@ -9399,46 +8989,6 @@
   {
    "id": "w_naast",
    "text": "neben",
-   "page": "woord"
-  },
-  {
-   "id": "w_ik",
-   "text": "ich",
-   "page": "woord"
-  },
-  {
-   "id": "w_jij",
-   "text": "du (auch: je)",
-   "page": "woord"
-  },
-  {
-   "id": "w_wij",
-   "text": "wir (auch: we)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ze",
-   "text": "sie, mehrere (auch: ze)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikben",
-   "text": "ich bin (von zijn: sein)",
-   "page": "woord"
-  },
-  {
-   "id": "w_ikheb",
-   "text": "ich habe (von hebben: haben)",
-   "page": "woord"
-  },
-  {
-   "id": "w_niet",
-   "text": "nicht",
-   "page": "woord"
-  },
-  {
-   "id": "w_geen",
-   "text": "kein, keine (vor einer Sache: geen tijd = keine Zeit)",
    "page": "woord"
   },
   {

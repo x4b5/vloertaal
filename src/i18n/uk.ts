@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Так, до Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'За розділами',
     inOrder: 'По порядку',
-    searchTopics: 'Пошук теми', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Пошук слова або теми', // nieuw, nalezen
     searchNone: 'Немає теми з цим словом.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'урок', few: 'уроки', many: 'уроків', other: 'уроків' },
     lessonsUnitOne: 'урок',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Молодці! Поміняйтеся ролями і зробіть ще раз?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Поміняйтеся ролями', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Готово', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Розмова', // nieuw, nalezen
+    gesprekIntro: 'Ти чуєш співрозмовника. Потім скажи своє речення вголос.', // nieuw, nalezen
+    gesprekAgain: 'Ще раз, напамʼять', // nieuw, nalezen
+    gesprekEnd: 'Ціла розмова нідерландською. Молодець!', // nieuw, nalezen
     checkStart: 'Я це знаю: коротка перевірка', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Ти вже це знаєш. Позначити цю тему як пройдену?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Тоді сертифіката ще немає. Ти отримаєш його після уроків.', // nieuw, nalezen // nagelezen AI 28 nov

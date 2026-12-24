@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Sim, ir para Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Por capítulo',
     inOrder: 'Por ordem',
-    searchTopics: 'Procurar um tema', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Procurar uma palavra ou um tema', // nieuw, nalezen
     searchNone: 'Não há nenhum tema com esta palavra.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'lição', many: 'lições', other: 'lições' },
     lessonsUnitOne: 'lição',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Muito bem! Trocar de papéis e fazer outra vez?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Trocar de papéis', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Terminar', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Uma conversa', // nieuw, nalezen
+    gesprekIntro: 'Ouves a outra pessoa. Depois diz a tua frase em voz alta.', // nieuw, nalezen
+    gesprekAgain: 'Mais uma vez, de memória', // nieuw, nalezen
+    gesprekEnd: 'Tiveste uma conversa inteira em neerlandês!', // nieuw, nalezen
     checkStart: 'Já sei isto: teste curto', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Já conheces isto. Marcar este tema como feito?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'Então ainda não há certificado. Recebes o certificado depois das lições.', // nieuw, nalezen // nagelezen AI 28 nov

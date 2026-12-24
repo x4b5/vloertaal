@@ -148,7 +148,7 @@ export const LIFE = { nl: 'Ik leer voor het dagelijks leven', key: 'lifeChoice' 
  * units (about work) follow in course order. Dutch ids; a Belgian unit counts as its Dutch twin.
  */
 export const LIFE_FIRST: readonly string[] = [
-  'u.family', 'u.help', 'u.basis', 'u.clock', 'u.groceries', 'u.sounds',
+  'u.family', 'u.help', 'u.basis', 'u.clock', 'u.peoplebody', 'u.dayandtown', 'u.groceries', 'u.sounds',
   'u.health', 'u.doctor', 'u.emergency', 'u.money', 'u.papers', 'u.findhome', 'u.digid',
   'u.social', 'u.travel', 'u.society', 'u.parent', 'u.feast', 'u.alert', 'u.safehome', 'u.caseworker',
 ];

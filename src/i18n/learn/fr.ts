@@ -475,6 +475,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "On te demande ton anniversaire : le mois, et tu demandes la même chose.", // nieuw, nalezen
     'c.months2.a.why': "On te demande quand sont tes vacances : le mois, et combien de temps.", // nieuw, nalezen
     'c.bignumbers.a.why': "On te demande combien il y en a : le nombre, et que tu as vérifié.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "On te demande qui elle est : ce qu’elle est pour toi, et son nom.", // nieuw, nalezen
+    'c.feelings.a.why': "On demande pourquoi vous riez : tu donnes la raison.", // nieuw, nalezen
+    'c.headtotoe.a.why': "On demande si c’est cassé : non, mais tu dis que ça fait mal.", // nieuw, nalezen
+    'c.howitlooks.a.why': "On demande s’il est assez épais : non, et pourquoi.", // nieuw, nalezen
+    'c.whatcolour.a.why': "On demande la couleur : tu dis la couleur.", // nieuw, nalezen
+    'c.daynight.a.why': "On te demande pour la nuit : non, et quand tu travailles.", // nieuw, nalezen
+    'c.seasons.a.why': "On te demande pour l’hiver : oui, et un peu plus.", // nieuw, nalezen
+    'c.intown.a.why': "On demande où : tu dis l’endroit.", // nieuw, nalezen
+    'c.lunchtime.a.why': "On te propose du sucre : non, dit poliment.", // nieuw, nalezen
+    'c.freetime.a.why': "On te demande ton sport : tu le dis, et tu ajoutes quelque chose.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "On te demande depuis quand : combien de jours, et que ça empire.", // nieuw, nalezen
     'c.gpvisit.a.why': "On te demande si tu prends des médicaments : oui, combien et quand.", // nieuw, nalezen

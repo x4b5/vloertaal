@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Umiem powiedzieć, że ciśnienie jest za wysokie.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Umiem przy przekazaniu zmiany opowiedzieć, co się stało.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Umiem poprosić, żeby ktoś pokazał mi coś jeszcze raz.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Umiem powiedzieć, że traktują mnie inaczej.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Umiem poprosić o plan spłaty.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Umiem powiedzieć, że bez szkolenia nie jeżdżę wózkiem wysokiego składowania.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Umiem powiedzieć, która jest godzina.", // nieuw, nalezen
     'kjn.u.clock.2': "Umiem zrozumieć datę z dniem i miesiącem.", // nieuw, nalezen
     'kjn.u.clock.3': "Umiem zrozumieć liczby do tysiąca.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Umiem powiedzieć, kim ktoś jest.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Umiem powiedzieć, gdzie boli.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Umiem powiedzieć, kiedy pracuję: w dzień, po południu czy w nocy.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Umiem opowiedzieć, co lubię robić w wolnym czasie.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Umiem powiedzieć lekarzowi, co mi dolega.", // nieuw, nalezen
     'kjn.u.doctor.2': "Umiem umówić się na wizytę u lekarza.", // nieuw, nalezen

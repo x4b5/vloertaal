@@ -6905,6 +6905,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 ዩሮ።", // nieuw, nalezen
     'c.bignumbers.o3': "560 ዩሮ።", // nieuw, nalezen
     'c.bignumbers.w': "መጀመርታ ሓሙሽተ፡ ድሕሪኡ ስሳ ይስማዕ። ብሓባር 65 እዩ።", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "ሰባት፡ ስምዒትን ኣካላትን", // nieuw, nalezen
+    'l.peoplearound': "ኣብ ከባቢ ዘለዉ ሰባት", // nieuw, nalezen
+    'w.jongen': "ወዲ", // nieuw, nalezen
+    'w.meisje': "ጓል", // nieuw, nalezen
+    'w.vrouw': "ሰበይቲ", // nieuw, nalezen
+    'w.vriendin': "መሓዛ (ጓል)", // nieuw, nalezen
+    'w.buurman': "ጎረቤት (ሰብኣይ)", // nieuw, nalezen
+    'w.heten': "ምስማይ፡ ስም ምህላው", // nieuw, nalezen
+    's.peoplearound.1': "እቲ ወዲ ኣብ ደገ ይጻወት ኣሎ።", // nieuw, nalezen
+    's.peoplearound.2': "ጎረቤተይ ሕያዋይ እዩ።", // nieuw, nalezen
+    's.peoplearound.3': "ስማ ሳራ እዩ።", // nieuw, nalezen
+    'c.peoplearound.q': "እታ ሰበይቲ መን እያ?", // nieuw, nalezen
+    'c.peoplearound.a': "መሓዛይ እያ። ስማ ደዊ እዩ።", // nieuw, nalezen
+    'l.feelings': { m: "እንታይ ይስምዓካ?", f: "እንታይ ይስምዓኪ?", x: "እንታይ ይስምዓኩም?" }, // nieuw, nalezen
+    'w.blij': "ሕጉስ", // nieuw, nalezen
+    'w.verdrietig': "ሕዙን", // nieuw, nalezen
+    'w.honger': "ጥምየት", // nieuw, nalezen
+    'w.lachen': "ምስሓቕ", // nieuw, nalezen
+    'w.voelen': "ምስማዕ (ስምዒት)", // nieuw, nalezen
+    'w.denken': "ምሕሳብ", // nieuw, nalezen
+    's.feelings.1': "ጓለይ ሕጉስቲ እያ።", // nieuw, nalezen
+    's.feelings.2': "ጠምየ ኣለኹ።", // nieuw, nalezen
+    's.feelings.3': "ብዛዕባ ስድራይ እሓስብ ኣለኹ።", // nieuw, nalezen
+    'c.feelings.q': "ስለምንታይ ትስሕቁ ኣለኹም?", // nieuw, nalezen
+    'c.feelings.a': "ሕጉሳት ኢና። እቲ ስራሕ ተወዲኡ።", // nieuw, nalezen
+    'l.headtotoe': "ኣካላት ሰብ", // nieuw, nalezen
+    'w.neus': "ኣፍንጫ", // nieuw, nalezen
+    'w.oor': "እዝኒ", // nieuw, nalezen
+    'w.mond': "ኣፍ", // nieuw, nalezen
+    'w.tand': "ስኒ", // nieuw, nalezen
+    'w.been': "ሰለፍን ዳንጋን (እግሪ)", // nieuw, nalezen
+    'w.voet': "እግሪ (ታሕተዋይ ክፋል)", // nieuw, nalezen
+    's.headtotoe.1': "እግረይ የሕምመኒ ኣሎ።", // nieuw, nalezen
+    's.headtotoe.2': "በዛ እዝኒ ዋላ ሓንቲ ኣይሰምዕን።", // nieuw, nalezen
+    's.headtotoe.3': "እቲ ቆልዓ ሓድሽ ስኒ ኣለዎ።", // nieuw, nalezen
+    'c.headtotoe.q': "እቲ እግሪ ተሰይሩ ድዩ?", // nieuw, nalezen
+    'c.headtotoe.a': "ኣይፋል፡ ግን የሕምም እዩ።", // nieuw, nalezen
+    'l.howitlooks': "እንታይ ይመስል?", // nieuw, nalezen
+    'w.mooi': "ጽቡቕ", // nieuw, nalezen
+    'w.lelijk': "ክፉእ መልክዕ ዘለዎ", // nieuw, nalezen
+    'w.klein': "ንእሽቶ", // nieuw, nalezen
+    'w.vuil': "ረሳሕ", // nieuw, nalezen
+    'w.dik': "ረጒድ", // nieuw, nalezen
+    'w.dun': "ቀጢን", // nieuw, nalezen
+    's.howitlooks.1': "እንታይ ዝኣክል ጽቡቕ ገዛ!", // nieuw, nalezen
+    's.howitlooks.2': "እዚ ጃኬት ኣዝዩ ንእሽቶ እዩ።", // nieuw, nalezen
+    's.howitlooks.3': "እቲ ምድሪ ቤት ረሳሕ እዩ።", // nieuw, nalezen
+    'c.howitlooks.q': "እዚ ጐልፎ እኹል ረጒድ ድዩ?", // nieuw, nalezen
+    'c.howitlooks.a': "ኣይፋል፡ ኣዝዩ ቀጢን እዩ። ኣብ ደገ ቆራሪ እዩ።", // nieuw, nalezen
+    'l.whatcolour': "ጻዕዳ፡ ጸሊምን ሓሙኽሽታይን", // nieuw, nalezen
+    'w.wit': "ጻዕዳ", // nieuw, nalezen
+    'w.zwart': "ጸሊም", // nieuw, nalezen
+    'w.grijs': "ሓሙኽሽታይ", // nieuw, nalezen
+    'w.bruin': "ቡናዊ", // nieuw, nalezen
+    'w.jurk': "ቀሚሽ", // nieuw, nalezen
+    'w.hemd': "ካምቻ", // nieuw, nalezen
+    's.whatcolour.1': "እቲ መንደቕ ጻዕዳ እዩ።", // nieuw, nalezen
+    's.whatcolour.2': "ጸሊም ስረ እደሊ ኣለኹ።", // nieuw, nalezen
+    's.whatcolour.3': "ጽቡቕ ቀሚሽ ተኸዲና ኣላ።", // nieuw, nalezen
+    'c.whatcolour.q': "እታ መኪና እንታይ ሕብሪ ኣለዋ?", // nieuw, nalezen
+    'c.whatcolour.a': "ሓሙኽሽታይ፡ ጻዕዳ ማዕጾ ዘለዋ።", // nieuw, nalezen
+    'u.dayandtown': "መዓልቲ፡ ከተማን ናጻ ግዜን", // nieuw, nalezen
+    'l.daynight': "መዓልትን ለይትን", // nieuw, nalezen
+    'w.dag': "መዓልቲ", // nieuw, nalezen
+    'w.middag': "ድሕሪ ቀትሪ", // nieuw, nalezen
+    'w.nacht': "ለይቲ", // nieuw, nalezen
+    'w.jaar': "ዓመት", // nieuw, nalezen
+    'w.soms': "ሓሓሊፉ", // nieuw, nalezen
+    'w.vaak': "መብዛሕትኡ ግዜ", // nieuw, nalezen
+    's.daynight.1': "ሓሓሊፈ ብለይቲ እሰርሕ።", // nieuw, nalezen
+    's.daynight.2': "ድሕሪ ቀትሪ ኣብ ገዛ እየ።", // nieuw, nalezen
+    's.daynight.3': "ኣብዚ ሓደ ዓመት ገይረ ኣለኹ።", // nieuw, nalezen
+    'c.daynight.q': { m: "መብዛሕትኡ ግዜ ብለይቲ ዲኻ ትሰርሕ?", f: "መብዛሕትኡ ግዜ ብለይቲ ዲኺ ትሰርሒ?", x: "መብዛሕትኡ ግዜ ብለይቲ ዲኹም ትሰርሑ?" }, // nieuw, nalezen
+    'c.daynight.a': "ኣይፋል፡ መብዛሕትኡ ግዜ ድሕሪ ቀትሪ እሰርሕ።", // nieuw, nalezen
+    'l.seasons': "ኣርባዕተ ወቕትታት ዓመት", // nieuw, nalezen
+    'w.lente': "ጽድያ", // nieuw, nalezen
+    'w.zomer': "ሓጋይ", // nieuw, nalezen
+    'w.herfst': "ቀውዒ", // nieuw, nalezen
+    'w.winter': "ክረምቲ (ቆራሪ ወቕቲ)", // nieuw, nalezen
+    'w.warm': "ምዉቕ", // nieuw, nalezen
+    'w.droog': "ንቑጽ", // nieuw, nalezen
+    's.seasons.1': "ብሓጋይ ምዉቕ እዩ።", // nieuw, nalezen
+    's.seasons.2': "ብቀውዒ መብዛሕትኡ ግዜ ይዘንብ።", // nieuw, nalezen
+    's.seasons.3': "እቲ ዝተሓጽበ ክዳን ንቑጽ እዩ።", // nieuw, nalezen
+    'c.seasons.q': "ብክረምቲ ኣብዚ ቆራሪ ድዩ?", // nieuw, nalezen
+    'c.seasons.a': "እወ፡ ሓሓሊፉ በረድ ኣሎ።", // nieuw, nalezen
+    'l.intown': "ኣብ ከተማ", // nieuw, nalezen
+    'w.kopen': "ምዕዳግ", // nieuw, nalezen
+    'w.winkel': "ድኳን", // nieuw, nalezen
+    'w.markt': "ዕዳጋ", // nieuw, nalezen
+    'w.stad': "ከተማ", // nieuw, nalezen
+    'w.dorp': "ዓዲ፡ ቁሸት", // nieuw, nalezen
+    'w.fietsen': "ብሽክለታ ምዝዋር", // nieuw, nalezen
+    's.intown.1': "ኣብ ዕዳጋ ፍሩታ እዕድግ።", // nieuw, nalezen
+    's.intown.2': "ኣብ ንእሽቶ ዓዲ እነብር።", // nieuw, nalezen
+    's.intown.3': "ናብ ከተማ ብብሽክለታ ንኸይድ።", // nieuw, nalezen
+    'c.intown.q': "ጽቡቕ ድኳን ኣበይ ኣሎ?", // nieuw, nalezen
+    'c.intown.a': "ኣብ ከተማ፡ ኣብ ጎኒ ዕዳጋ።", // nieuw, nalezen
+    'l.lunchtime': "ምኽሻንን ምሳሕን", // nieuw, nalezen
+    'w.koken': "ምኽሻን", // nieuw, nalezen
+    'w.water': "ማይ", // nieuw, nalezen
+    'w.thee': "ሻሂ", // nieuw, nalezen
+    'w.suiker': "ሽኮር", // nieuw, nalezen
+    'w.zout': "ጨው", // nieuw, nalezen
+    'w.lunch': "ምሳሕ", // nieuw, nalezen
+    's.lunchtime.1': "ሎሚ ምሸት ሩዝ ክኽሽን እየ።", // nieuw, nalezen
+    's.lunchtime.2': "እቲ ማይ ውዑይ እዩ።", // nieuw, nalezen
+    's.lunchtime.3': "ብዙሕ ጨው ኣለዎ።", // nieuw, nalezen
+    'c.lunchtime.q': "ሻሂ ምስ ሽኮር?", // nieuw, nalezen
+    'c.lunchtime.a': "ኣይፋል፡ ብዘይ ሽኮር፡ የቐንየለይ።", // nieuw, nalezen
+    'l.freetime': "ናጻ ግዜ", // nieuw, nalezen
+    'w.boek': "መጽሓፍ", // nieuw, nalezen
+    'w.film': "ፊልም", // nieuw, nalezen
+    'w.sport': "ስፖርት", // nieuw, nalezen
+    'w.vogel': "ዑፍ", // nieuw, nalezen
+    'w.tuin': "ጀርዲን", // nieuw, nalezen
+    'w.wandelen': "ብእግሪ ምዝዋር", // nieuw, nalezen
+    's.freetime.1': "እዚ መጽሓፍ ጽቡቕ እዩ።", // nieuw, nalezen
+    's.freetime.2': "ፊልም ንርኢ ኣለና።", // nieuw, nalezen
+    's.freetime.3': "ኣብ ጀርዲን ዑፍ ኣላ።", // nieuw, nalezen
+    'c.freetime.q': "እቲ ዝፍቶ ስፖርት ኣየናይ እዩ?", // nieuw, nalezen
+    'c.freetime.a': "ኩዕሶ እግሪ። ብእግሪ ምዝዋር እውን እፈቱ።", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "ኣብ ሓኪም", // nieuw, nalezen
     'l.symptoms': "ሕማም ምንጋር", // nieuw, nalezen

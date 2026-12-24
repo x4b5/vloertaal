@@ -63,8 +63,6 @@ export const KUN_TAAL: KunOnderwerp[] = [
   onderwerp('u.firstday', 'Eerste werkdag', [
     ['Ik kan mezelf voorstellen aan een collega.', 'A1', 'gesprekken', 'I can introduce myself to a colleague.'],
     ['Ik kan vragen bij wie ik me moet melden.', 'A1', 'spreken', 'I can ask who I need to report to.'],
-    // l.firstweeks "Inwerken" (26 November 2026).
-    ['Ik kan vragen of iemand het opnieuw laat zien.', 'A1', 'spreken', 'I can ask someone to show it again.'],
   ]),
   onderwerp('u.help', 'Hulp vragen', [
     ['Ik kan zeggen dat ik het niet begrijp.', 'A1', 'gesprekken', 'I can say that I do not understand.'],
@@ -396,6 +394,15 @@ export const KUN_TAAL: KunOnderwerp[] = [
     ['Ik kan zeggen hoe laat het is.', 'A1', 'spreken', 'I can say what time it is.'],
     ['Ik kan een datum met dag en maand verstaan.', 'A1', 'luisteren', 'I can understand a date with the day and the month.'],
     ['Ik kan getallen tot duizend verstaan.', 'A1', 'luisteren', 'I can understand numbers up to a thousand.'],
+  ]),
+  // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+  onderwerp('u.peoplebody', 'Mensen, gevoel en lichaam', [
+    ['Ik kan vertellen wie iemand is.', 'A1', 'spreken', 'I can say who someone is.'],
+    ['Ik kan zeggen waar het pijn doet.', 'A1', 'spreken', 'I can say where it hurts.'],
+  ]),
+  onderwerp('u.dayandtown', 'Dag, stad en vrije tijd', [
+    ['Ik kan zeggen wanneer ik werk: dag, middag of nacht.', 'A1', 'spreken', 'I can say when I work: in the day, in the afternoon or at night.'],
+    ['Ik kan zeggen wat ik in mijn vrije tijd doe.', 'A1', 'spreken', 'I can tell what I like to do in my free time.'],
   ]),
   // Bij de dokter (23 December 2026).
   onderwerp('u.doctor', 'Bij de dokter', [

@@ -156,7 +156,7 @@ describe('the screens show the themes as plain headers (never a button)', () => 
     // Starten: Eerste werkdag, Hulp vragen, Basis, Instructies, Slimme hulpmiddelen, Getallen en
     // gegevens, Klanken ("Basis": owner's choice, 5 December 2026, after the didactics review), and
     // since 23 December 2026 Jezelf en je familie and Tijd, maanden en getallen.
-    expect(m).toContain('aria-label="Pierwsze kroki · Starten · 2 / 9 tematów"');
+    expect(m).toContain('aria-label="Pierwsze kroki · Starten · 2 / 11 tematów"');
     // The count is for screen readers only: no "2 / 3" under a header, no check until all are done.
     const start = m.match(/<li class="theme-head[^"]*" data-theme="theme.start"[\s\S]*?<\/li>/)![0];
     expect(start).not.toMatch(/\d+ \/ \d+<|rb-count/);
@@ -189,12 +189,12 @@ describe('the screens show the themes as plain headers (never a button)', () => 
   });
 
   it('All topics: a calm check once every topic of a theme is done', () => {
-    const m = html(createElement(AllTopics, { progress: progress({ completed: done('u.firstday', 'u.help', 'u.basis', 'u.family', 'u.clock', 'u.do', 'u.tools', 'u.data', 'u.sounds') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
+    const m = html(createElement(AllTopics, { progress: progress({ completed: done('u.firstday', 'u.help', 'u.basis', 'u.family', 'u.clock', 'u.peoplebody', 'u.dayandtown', 'u.do', 'u.tools', 'u.data', 'u.sounds') }), lang: pl(), onBack: () => {}, onOpen: () => {} }));
     const start = m.match(/<li class="theme-head[^"]*" data-theme="theme.start"[\s\S]*?<\/li>/)![0];
     expect(start).toContain('theme-head-done');
     expect(start).toContain('theme-check');
-    // owner's choice, 5 December 2026, after the didactics review: "Basis" makes Starten 7 topics; "Jezelf en je familie" and "Tijd, maanden en getallen" 9 (23 December 2026).
-    expect(start).toContain('aria-label="Pierwsze kroki · Starten · 9 / 9 tematów"');
+    // owner's choice, 5 December 2026, after the didactics review: "Basis" makes Starten 7 topics; "Jezelf en je familie" and "Tijd, maanden en getallen" 9 (23 December 2026), the two topics with common words 11 (24 December 2026).
+    expect(start).toContain('aria-label="Pierwsze kroki · Starten · 11 / 11 tematów"');
   });
 
   it('"Jouw sector": a check once the own topics are done; before the choice only the started sector topics count', () => {

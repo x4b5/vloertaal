@@ -6905,6 +6905,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 de euro.", // nieuw, nalezen
     'c.bignumbers.o3': "560 de euro.", // nieuw, nalezen
     'c.bignumbers.w': "Auzi mai întâi cinci, apoi șaizeci. Împreună este 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Oameni, sentimente și corp", // nieuw, nalezen
+    'l.peoplearound': "Oamenii din jurul tău", // nieuw, nalezen
+    'w.jongen': "băiatul", // nieuw, nalezen
+    'w.meisje': "fata", // nieuw, nalezen
+    'w.vrouw': "femeia", // nieuw, nalezen
+    'w.vriendin': "prietena", // nieuw, nalezen
+    'w.buurman': "vecinul", // nieuw, nalezen
+    'w.heten': "a se numi", // nieuw, nalezen
+    's.peoplearound.1': "Băiatul se joacă afară.", // nieuw, nalezen
+    's.peoplearound.2': "Vecinul meu este amabil.", // nieuw, nalezen
+    's.peoplearound.3': "Pe ea o cheamă Sara.", // nieuw, nalezen
+    'c.peoplearound.q': "Cine este femeia aceea?", // nieuw, nalezen
+    'c.peoplearound.a': "Este prietena mea. O cheamă Dewi.", // nieuw, nalezen
+    'l.feelings': "Cum te simți?", // nieuw, nalezen
+    'w.blij': "bucuros, fericit", // nieuw, nalezen
+    'w.verdrietig': "trist", // nieuw, nalezen
+    'w.honger': "foamea", // nieuw, nalezen
+    'w.lachen': "a râde", // nieuw, nalezen
+    'w.voelen': "a simți", // nieuw, nalezen
+    'w.denken': "a se gândi", // nieuw, nalezen
+    's.feelings.1': "Fiica mea este fericită.", // nieuw, nalezen
+    's.feelings.2': "Mi-e foame.", // nieuw, nalezen
+    's.feelings.3': "Mă gândesc la familia mea.", // nieuw, nalezen
+    'c.feelings.q': "De ce râdeți?", // nieuw, nalezen
+    'c.feelings.a': "Suntem bucuroși. Munca este gata.", // nieuw, nalezen
+    'l.headtotoe': "Corpul tău", // nieuw, nalezen
+    'w.neus': "nasul", // nieuw, nalezen
+    'w.oor': "urechea", // nieuw, nalezen
+    'w.mond': "gura", // nieuw, nalezen
+    'w.tand': "dintele", // nieuw, nalezen
+    'w.been': "piciorul (de la șold în jos)", // nieuw, nalezen
+    'w.voet': "laba piciorului", // nieuw, nalezen
+    's.headtotoe.1': "Mă doare laba piciorului.", // nieuw, nalezen
+    's.headtotoe.2': "Nu aud nimic cu urechea asta.", // nieuw, nalezen
+    's.headtotoe.3': "Copilul are un dinte nou.", // nieuw, nalezen
+    'c.headtotoe.q': "Ai piciorul rupt?", // nieuw, nalezen
+    'c.headtotoe.a': "Nu, dar mă doare.", // nieuw, nalezen
+    'l.howitlooks': "Cum arată?", // nieuw, nalezen
+    'w.mooi': "frumos", // nieuw, nalezen
+    'w.lelijk': "urât", // nieuw, nalezen
+    'w.klein': "mic", // nieuw, nalezen
+    'w.vuil': "murdar", // nieuw, nalezen
+    'w.dik': "gros, gras", // nieuw, nalezen
+    'w.dun': "subțire", // nieuw, nalezen
+    's.howitlooks.1': "Ce casă frumoasă!", // nieuw, nalezen
+    's.howitlooks.2': "Geaca asta este prea mică.", // nieuw, nalezen
+    's.howitlooks.3': "Podeaua este murdară.", // nieuw, nalezen
+    'c.howitlooks.q': "Puloverul acesta este destul de gros?", // nieuw, nalezen
+    'c.howitlooks.a': "Nu, este prea subțire. Afară e frig.", // nieuw, nalezen
+    'l.whatcolour': "Alb, negru și gri", // nieuw, nalezen
+    'w.wit': "alb", // nieuw, nalezen
+    'w.zwart': "negru", // nieuw, nalezen
+    'w.grijs': "gri", // nieuw, nalezen
+    'w.bruin': "maro", // nieuw, nalezen
+    'w.jurk': "rochia", // nieuw, nalezen
+    'w.hemd': "cămașa", // nieuw, nalezen
+    's.whatcolour.1': "Peretele este alb.", // nieuw, nalezen
+    's.whatcolour.2': "Caut pantaloni negri.", // nieuw, nalezen
+    's.whatcolour.3': "Ea poartă o rochie frumoasă.", // nieuw, nalezen
+    'c.whatcolour.q': "Ce culoare are mașina?", // nieuw, nalezen
+    'c.whatcolour.a': "Gri, cu o ușă albă.", // nieuw, nalezen
+    'u.dayandtown': "Ziua, orașul și timpul liber", // nieuw, nalezen
+    'l.daynight': "Ziua și noaptea", // nieuw, nalezen
+    'w.dag': "ziua", // nieuw, nalezen
+    'w.middag': "după-amiaza", // nieuw, nalezen
+    'w.nacht': "noaptea", // nieuw, nalezen
+    'w.jaar': "anul", // nieuw, nalezen
+    'w.soms': "uneori", // nieuw, nalezen
+    'w.vaak': "des", // nieuw, nalezen
+    's.daynight.1': "Uneori lucrez noaptea.", // nieuw, nalezen
+    's.daynight.2': "După-amiaza sunt acasă.", // nieuw, nalezen
+    's.daynight.3': "Locuiesc aici de un an.", // nieuw, nalezen
+    'c.daynight.q': "Lucrezi des noaptea?", // nieuw, nalezen
+    'c.daynight.a': "Nu, lucrez des după-amiaza.", // nieuw, nalezen
+    'l.seasons': "Cele patru anotimpuri", // nieuw, nalezen
+    'w.lente': "primăvara", // nieuw, nalezen
+    'w.zomer': "vara", // nieuw, nalezen
+    'w.herfst': "toamna", // nieuw, nalezen
+    'w.winter': "iarna", // nieuw, nalezen
+    'w.warm': "cald", // nieuw, nalezen
+    'w.droog': "uscat", // nieuw, nalezen
+    's.seasons.1': "Vara este cald.", // nieuw, nalezen
+    's.seasons.2': "Toamna plouă des.", // nieuw, nalezen
+    's.seasons.3': "Rufele sunt uscate.", // nieuw, nalezen
+    'c.seasons.q': "Este frig aici iarna?", // nieuw, nalezen
+    'c.seasons.a': "Da, uneori cu zăpadă.", // nieuw, nalezen
+    'l.intown': "În oraș", // nieuw, nalezen
+    'w.kopen': "a cumpăra", // nieuw, nalezen
+    'w.winkel': "magazinul", // nieuw, nalezen
+    'w.markt': "piața", // nieuw, nalezen
+    'w.stad': "orașul", // nieuw, nalezen
+    'w.dorp': "satul", // nieuw, nalezen
+    'w.fietsen': "a merge cu bicicleta", // nieuw, nalezen
+    's.intown.1': "Cumpăr fructe de la piață.", // nieuw, nalezen
+    's.intown.2': "Locuiesc într-un sat mic.", // nieuw, nalezen
+    's.intown.3': "Mergem cu bicicleta în oraș.", // nieuw, nalezen
+    'c.intown.q': "Unde este un magazin bun?", // nieuw, nalezen
+    'c.intown.a': "În oraș, lângă piață.", // nieuw, nalezen
+    'l.lunchtime': "Gătit și prânz", // nieuw, nalezen
+    'w.koken': "a găti", // nieuw, nalezen
+    'w.water': "apa", // nieuw, nalezen
+    'w.thee': "ceaiul", // nieuw, nalezen
+    'w.suiker': "zahărul", // nieuw, nalezen
+    'w.zout': "sarea", // nieuw, nalezen
+    'w.lunch': "prânzul", // nieuw, nalezen
+    's.lunchtime.1': "Diseară gătesc orez.", // nieuw, nalezen
+    's.lunchtime.2': "Apa este fierbinte.", // nieuw, nalezen
+    's.lunchtime.3': "Are prea multă sare.", // nieuw, nalezen
+    'c.lunchtime.q': "Ceai cu zahăr?", // nieuw, nalezen
+    'c.lunchtime.a': "Nu, fără zahăr, mulțumesc.", // nieuw, nalezen
+    'l.freetime': "Timpul liber", // nieuw, nalezen
+    'w.boek': "cartea", // nieuw, nalezen
+    'w.film': "filmul", // nieuw, nalezen
+    'w.sport': "sportul", // nieuw, nalezen
+    'w.vogel': "pasărea", // nieuw, nalezen
+    'w.tuin': "grădina", // nieuw, nalezen
+    'w.wandelen': "a se plimba", // nieuw, nalezen
+    's.freetime.1': "Cartea asta este frumoasă.", // nieuw, nalezen
+    's.freetime.2': "Ne uităm la un film.", // nieuw, nalezen
+    's.freetime.3': "Este o pasăre în grădină.", // nieuw, nalezen
+    'c.freetime.q': "Care este sportul tău preferat?", // nieuw, nalezen
+    'c.freetime.a': "Fotbalul. Și îmi place să mă plimb.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "La doctor", // nieuw, nalezen
     'l.symptoms': "Să spui ce ai", // nieuw, nalezen

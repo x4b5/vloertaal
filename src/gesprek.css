@@ -1,0 +1,50 @@
+/* "Een gesprek" (src/components/Gesprek.tsx): a topic's conversation, as a chat on a phone. */
+.gp-head { padding: calc(12px + env(safe-area-inset-top)) 16px 0; width: 100%; max-width: 640px; margin: 0 auto; }
+.gp-title { margin: 0.1em 0; font-size: 1.35rem; font-weight: 600; display: flex; flex-direction: column; }
+.gp-title .bi { font-weight: 400; color: var(--ink-2); font-size: 0.85em; }
+.gp-title > .bi:only-child { font-weight: 600; color: var(--ink); font-size: 1em; }
+.gp-body { padding-top: 8px; }
+.gp-body [tabindex="-1"]:focus, .gp-body [tabindex="-1"]:focus-visible { outline: none; }
+
+.gp-intro, .gp-end { display: flex; flex-direction: column; align-items: center; gap: 14px; padding-top: 12px; text-align: center; }
+.gp-intro-cast .ch, .gp-end-cast .ch { display: block; height: 150px; width: auto; }
+.gp-intro-text { margin: 0; font-size: 1.25rem; font-weight: 600; line-height: 1.4; }
+.gp-note { margin: 0; font-size: 0.95rem; }
+
+/* The turns: the other person at the start side, the learner (yellow: your turn) at the end side. */
+.gp-chat, .gp-step { display: flex; flex-direction: column; gap: 10px; }
+.gp-step { gap: 16px; padding-top: 6px; scroll-margin-bottom: 120px; }
+.gp-row { display: flex; align-items: flex-end; gap: 10px; }
+.gp-me { justify-content: flex-end; }
+.gp-face { flex: none; }
+.gp-face .ch { display: block; height: 92px; width: auto; }
+.gp-bubble {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; min-width: 0;
+  padding: 12px 14px; background: var(--card); border: 2px solid var(--edge); border-radius: 16px;
+}
+.gp-them .gp-bubble { border-end-start-radius: 4px; }
+.gp-me .gp-bubble { border-end-end-radius: 4px; background: color-mix(in srgb, var(--yellow) 22%, var(--card)); }
+.gp-now.gp-me .gp-bubble { width: 92%; }
+.gp-now.gp-them .gp-bubble { flex: 1 1 auto; }
+.gp-say { flex: 1 0 100%; font-size: 0.95rem; font-weight: 600; color: var(--ink-2); }
+.gp-text { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.gp-line { font-weight: 600; line-height: 1.3; color: var(--ink-strong); overflow-wrap: anywhere; hyphens: manual; -webkit-hyphens: manual; }
+.gp-now .gp-line { font-size: 1.35rem; }
+.gp[dir="rtl"] .gp-line { text-align: right; }
+.gp-help { font-size: 0.95rem; color: var(--ink-2); }
+.gp-help-only { font-size: 1.2rem; font-weight: 600; color: var(--ink); }
+.gp-past .gp-bubble { max-width: 82%; padding: 8px 12px; border-width: 1px; border-color: var(--line); }
+.gp-past .gp-line { font-size: 1rem; font-weight: 500; }
+.gp-hear { flex: none; min-width: 52px; min-height: 52px; padding: 8px; background: var(--card); color: var(--blue); border-color: var(--blue); }
+.gp-hear .btn-label { color: var(--ink); }
+.gp-hear-wide { flex: 1 0 100%; }
+.gp .foot-actions .btn-ghost { min-height: 52px; }
+
+@media (max-width: 340px) {
+  .gp-face .ch { height: 68px; }
+  .gp-now .gp-line { font-size: 1.2rem; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gp-step { animation: gp-in 0.18s ease-out both; }
+  @keyframes gp-in { from { opacity: 0.4; } }
+}

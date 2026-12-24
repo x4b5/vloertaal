@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Pytają o twoje urodziny: miesiąc, i pytasz o to samo.", // nieuw, nalezen
     'c.months2.a.why': "Pytają, kiedy masz urlop: miesiąc i jak długo.", // nieuw, nalezen
     'c.bignumbers.a.why': "Pytają, ile ich jest: liczba, i że to sprawdzone.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Pytają, kim ona jest: kim jest dla ciebie i jak ma na imię.", // nieuw, nalezen
+    'c.feelings.a.why': "Pytają, dlaczego się śmiejecie: podajesz powód.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Pytają, czy jest złamana: nie, ale mówisz, że boli.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Pytają, czy jest dość gruby: nie, i dlaczego.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Pytają o kolor: mówisz, jaki to kolor.", // nieuw, nalezen
+    'c.daynight.a.why': "Pytają o noc: nie, i kiedy pracujesz.", // nieuw, nalezen
+    'c.seasons.a.why': "Pytają o zimę: tak, i coś jeszcze.", // nieuw, nalezen
+    'c.intown.a.why': "Pytają gdzie: mówisz, w jakim miejscu.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Pytają, czy chcesz cukier: nie, powiedziane grzecznie.", // nieuw, nalezen
+    'c.freetime.a.why': "Pytają o twój sport: mówisz jaki i dodajesz coś jeszcze.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Pytają, od kiedy: ile dni, i że jest coraz gorzej.", // nieuw, nalezen
     'c.gpvisit.a.why': "Pytają, czy bierzesz leki: tak, ile i kiedy.", // nieuw, nalezen

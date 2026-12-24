@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "ሕቶ ብዛዕባ ዕለተ ልደት፡ እቲ ወርሒ፡ ድሕሪኡ ተመሳሳሊ ሕቶ።", // nieuw, nalezen
     'c.months2.a.why': "ሕቶ ብዛዕባ ዕረፍቲ፡ እቲ ወርሒን ክንደይ ግዜን።", // nieuw, nalezen
     'c.bignumbers.a.why': "ሕቶ ብዛዕባ ብዝሒ፡ እቲ ቁጽሪ፡ ከም እተረጋገጸ ድማ።", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': { m: "መን ምዃና ይሕተት፦ እንታይካ ምዃናን ስማን።", f: "መን ምዃና ይሕተት፦ እንታይኪ ምዃናን ስማን።", x: "መን ምዃና ይሕተት፦ እንታይኩም ምዃናን ስማን።" }, // nieuw, nalezen
+    'c.feelings.a.why': "ስለምንታይ ከም እትስሕቁ ይሕተት፦ ምኽንያት ይንገር።", // nieuw, nalezen
+    'c.headtotoe.a.why': "ተሰይሩ ድዩ ይሕተት፦ ኣይፋል፡ ግን ከም ዝሕምም ይንገር።", // nieuw, nalezen
+    'c.howitlooks.a.why': "እኹል ረጒድ ድዩ ይሕተት፦ ኣይፋል፡ ስለምንታይ እውን ይንገር።", // nieuw, nalezen
+    'c.whatcolour.a.why': "ብዛዕባ ሕብሪ ይሕተት፦ እቲ ሕብሪ ይንገር።", // nieuw, nalezen
+    'c.daynight.a.why': "ብዛዕባ ለይቲ ይሕተት፦ ኣይፋል፡ መዓስ ከም ዝስራሕ እውን ይንገር።", // nieuw, nalezen
+    'c.seasons.a.why': "ብዛዕባ ክረምቲ ይሕተት፦ እወ፡ ቁሩብ ተወሳኺ እውን ይንገር።", // nieuw, nalezen
+    'c.intown.a.why': "ኣበይ ይሕተት፦ እቲ ቦታ ይንገር።", // nieuw, nalezen
+    'c.lunchtime.a.why': "ሽኮር ይሕተት፦ ኣይፋል፡ ብትሕትና።", // nieuw, nalezen
+    'c.freetime.a.why': "ብዛዕባ ስፖርት ይሕተት፦ እቲ ስፖርት ይንገር፡ ሓደ ነገር እውን ይውሰኽ።", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "ሕቶ ካብ መዓስ፡ ክንደይ መዓልቲ፡ ይገድድ ከም ዘሎ ድማ።", // nieuw, nalezen
     'c.gpvisit.a.why': "ሕቶ ብዛዕባ መድሃኒት፡ እወ፡ ክንደይን መዓስን።", // nieuw, nalezen

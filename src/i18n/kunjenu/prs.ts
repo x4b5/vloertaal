@@ -190,7 +190,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "می‌توانم بگویم که فشار خیلی بلند است.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "می‌توانم در وقت تسلیمی بگویم که چه شده است.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "می‌توانم از کسی بخواهم که آن را دوباره نشان بدهد.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "می‌توانم بگویم که با من رفتار متفاوت می‌شود.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "می‌توانم پرداخت قسطی بخواهم.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "می‌توانم بگویم که بدون آموزش با ریچ‌تراک کار نمی‌کنم.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -255,6 +254,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "گفته می‌توانم که ساعت چند است.", // nieuw, nalezen
     'kjn.u.clock.2': "تاریخ با روز و ماه را فهمیده می‌توانم.", // nieuw, nalezen
     'kjn.u.clock.3': "عددها را تا هزار فهمیده می‌توانم.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "می‌توانم بگویم کسی کی است.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "می‌توانم بگویم کجا درد می‌کند.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "می‌توانم بگویم چه وقت کار می‌کنم: روز، بعد از چاشت یا شب.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "می‌توانم قصه کنم در وقت آزادم چه کار را خوش دارم.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "به داکتر گفته می‌توانم که چه تکلیف دارم.", // nieuw, nalezen
     'kjn.u.doctor.2': "از داکتر خانوادگی وقت گرفته می‌توانم.", // nieuw, nalezen

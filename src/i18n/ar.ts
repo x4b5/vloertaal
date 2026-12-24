@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'نعم، إلى Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'حسب الأقسام',
     inOrder: 'بالترتيب',
-    searchTopics: 'البحث عن موضوع', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'البحث عن كلمة أو موضوع', // nieuw, nalezen
     searchNone: 'لا يوجد موضوع بهذه الكلمة.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { zero: 'درس', one: 'درس', two: 'درسان', few: 'دروس', many: 'درساً', other: 'درس' },
     lessonsUnitOne: 'درس',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'أحسنتما! بدّلا الأدوار وأعيدا مرة أخرى؟', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'بدّلا الأدوار', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'إنهاء', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'محادثة', // nieuw, nalezen
+    gesprekIntro: { m: 'تسمع الشخص الآخر. ثم قل جملتك بصوت عالٍ.', f: 'تسمعين الشخص الآخر. ثم قولي جملتك بصوت عالٍ.', x: 'أولًا كلام الشخص الآخر، ثم قول جملتك بصوت عالٍ.' }, // nieuw, nalezen
+    gesprekAgain: 'مرة أخرى، من الذاكرة', // nieuw, nalezen
+    gesprekEnd: 'محادثة كاملة بالهولندية، أحسنت!', // nieuw, nalezen
     checkStart: 'أعرف هذا: اختبار قصير', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: { m: 'أنت تعرف هذا. هل تريد اعتبار هذا الموضوع منتهياً؟', f: 'أنتِ تعرفين هذا. هل تريدين اعتبار هذا الموضوع منتهياً؟', x: 'هذا معروف لك. اعتبار هذا الموضوع منتهياً؟' }, // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'عندها لا توجد شهادة بعد. الشهادة تأتي بعد الدروس.', // nieuw, nalezen // nagelezen AI 28 nov

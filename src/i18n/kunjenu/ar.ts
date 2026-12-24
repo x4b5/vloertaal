@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "أستطيع أن أقول إن الضغط مرتفع جداً.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "أستطيع أن أحكي عند التسليم ما الذي حدث.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "أستطيع أن أطلب من شخص أن يريني الشيء مرة أخرى.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "أستطيع أن أقول إنني أُعامَل بشكل مختلف.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "أستطيع أن أطلب خطة تقسيط.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "أستطيع أن أقول إنني لا أقود رافعة reachtruck بدون تدريب.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "أستطيع أن أقول كم الساعة.", // nieuw, nalezen
     'kjn.u.clock.2': "أستطيع أن أفهم تاريخًا فيه اليوم والشهر.", // nieuw, nalezen
     'kjn.u.clock.3': "أستطيع أن أفهم الأرقام حتى الألف.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "أستطيع أن أقول من هو شخص ما.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "أستطيع أن أقول أين الألم.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "أستطيع أن أقول متى أعمل: نهارًا أو بعد الظهر أو ليلًا.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "أستطيع أن أتحدث عما أحب فعله في وقت الفراغ.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "أستطيع أن أقول للطبيب ما المشكلة.", // nieuw, nalezen
     'kjn.u.doctor.2': "أستطيع أن أطلب موعدًا مع طبيب العائلة.", // nieuw, nalezen

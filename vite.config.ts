@@ -131,21 +131,22 @@ function lazyScreenLinks(): Plugin {
 /**
  * A returning learner's first screen waits for their help language's file and the word pictures
  * (src/main.tsx), which the app only asks for once its main file has loaded and run. A few lines
- * in index.html ask for those two right away instead, next to the main file (modulepreload), when
+ * in index.html ask for those right away instead, next to the main file (modulepreload), when
  * this phone's progress says which language: one wait instead of two in a row on a slow
  * connection. The lesson texts of the work and sector units (src/content/lessonTexts.ts) for every
  * visitor: every screen waits for them. The names come from this build.
  */
 export function bootPreloadScript(bundle: Record<string, { type: string; fileName: string; facadeModuleId?: string | null }>): string {
   const packs: Record<string, string> = {};
-  let pictures = '';
+  const pictures: string[] = [];
   // The lesson texts (src/content/lessonTexts.ts): every screen waits for them, a new visitor's too.
   let texts = '';
   for (const c of Object.values(bundle)) {
     if (c.type !== 'chunk' || !c.facadeModuleId) continue;
     const pack = c.facadeModuleId.match(/[\\/]src[\\/]i18n[\\/]packs[\\/]([a-z]+)\.ts$/);
     if (pack) packs[pack[1]] = `./${c.fileName}`;
-    if (/[\\/]src[\\/]pictures[\\/]words\.tsx?$/.test(c.facadeModuleId)) pictures = `./${c.fileName}`;
+    // The first topics' pictures (wordsFirst.ts) and all the others (wordsRest.ts).
+    if (/[\\/]src[\\/]pictures[\\/]words(First|Rest)\.tsx?$/.test(c.facadeModuleId)) pictures.push(`./${c.fileName}`);
     if (/[\\/]src[\\/]content[\\/]work\.ts$/.test(c.facadeModuleId)) texts = `./${c.fileName}`;
   }
   // Also the learner's look and text size, before the first paint (src/lib/theme.ts and
@@ -154,7 +155,7 @@ export function bootPreloadScript(bundle: Record<string, { type: string; fileNam
   // The saved colour (Zand = light unless the save says otherwise); before themeVersion 3 only
   // dark survives, and "follow the phone" only when chosen since light became the default.
   const look = `var d=document.documentElement,q=p||{},B=${JSON.stringify(THEME_BAR)},v=q.themeVersion===3,t=v&&q.theme==='auto'?'auto':v&&B.hasOwnProperty(q.theme)?q.theme:q.theme==='dark'?'dark':'light';if(t==='auto'){delete d.dataset.theme}else{d.dataset.theme=t;document.querySelectorAll('meta[name="theme-color"]').forEach(function(m){m.setAttribute('content',B[t])})}if(q.textSize==='large'||q.textSize==='xl')d.dataset.text=q.textSize`;
-  return `<script>try{var p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null'),f=${JSON.stringify(packs)},a=function(h){if(!h)return;var l=document.createElement('link');l.rel='modulepreload';l.href=h;document.head.appendChild(l)};${look};a(${JSON.stringify(texts)});if(p&&p.onboarded){a(f[p.helpLang]);a(${JSON.stringify(pictures)})}}catch(e){}</script>`;
+  return `<script>try{var p=JSON.parse(localStorage.getItem('vloertaal:v1')||'null'),f=${JSON.stringify(packs)},a=function(h){if(!h)return;var l=document.createElement('link');l.rel='modulepreload';l.href=h;document.head.appendChild(l)};${look};a(${JSON.stringify(texts)});if(p&&p.onboarded){a(f[p.helpLang]);${JSON.stringify(pictures)}.forEach(a)}}catch(e){}</script>`;
 }
 
 /** vloertaal.nl/nieuw: "Wat is er nieuw?" ("Binnenkort" first), a plain page made from src/content/updates.ts. */

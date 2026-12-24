@@ -6904,6 +6904,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "۵۶ یورو.", // nieuw, nalezen
     'c.bignumbers.o3': "۵۶۰ یورو.", // nieuw, nalezen
     'c.bignumbers.w': "اول پنج را می‌شنوی و بعد شصت را. با هم می‌شود ۶۵.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "آدم‌ها، احساس و بدن", // nieuw, nalezen
+    'l.peoplearound': "آدم‌های اطراف تو", // nieuw, nalezen
+    'w.jongen': "پسر", // nieuw, nalezen
+    'w.meisje': "دختر", // nieuw, nalezen
+    'w.vrouw': "زن", // nieuw, nalezen
+    'w.vriendin': "دوست (زن)، دوست‌دختر", // nieuw, nalezen
+    'w.buurman': "همسایه (مرد)", // nieuw, nalezen
+    'w.heten': "نام داشتن", // nieuw, nalezen
+    's.peoplearound.1': "پسر بیرون بازی می‌کند.", // nieuw, nalezen
+    's.peoplearound.2': "همسایه‌ام مهربان است.", // nieuw, nalezen
+    's.peoplearound.3': "اسم او سارا است.", // nieuw, nalezen
+    'c.peoplearound.q': "آن زن کیست؟", // nieuw, nalezen
+    'c.peoplearound.a': "او دوستم است. اسمش دِوی است.", // nieuw, nalezen
+    'l.feelings': "چه احساسی داری؟", // nieuw, nalezen
+    'w.blij': "خوشحال", // nieuw, nalezen
+    'w.verdrietig': "غمگین", // nieuw, nalezen
+    'w.honger': "گرسنگی", // nieuw, nalezen
+    'w.lachen': "خندیدن", // nieuw, nalezen
+    'w.voelen': "احساس کردن", // nieuw, nalezen
+    'w.denken': "فکر کردن", // nieuw, nalezen
+    's.feelings.1': "دخترم خوشحال است.", // nieuw, nalezen
+    's.feelings.2': "گرسنه‌ام.", // nieuw, nalezen
+    's.feelings.3': "به خانواده‌ام فکر می‌کنم.", // nieuw, nalezen
+    'c.feelings.q': "چرا می‌خندید؟", // nieuw, nalezen
+    'c.feelings.a': "خوشحالیم. کار تمام شده است.", // nieuw, nalezen
+    'l.headtotoe': "بدن تو", // nieuw, nalezen
+    'w.neus': "بینی", // nieuw, nalezen
+    'w.oor': "گوش", // nieuw, nalezen
+    'w.mond': "دهان", // nieuw, nalezen
+    'w.tand': "دندان", // nieuw, nalezen
+    'w.been': "پا (از ران تا مچ)", // nieuw, nalezen
+    'w.voet': "پا (از مچ به پایین)", // nieuw, nalezen
+    's.headtotoe.1': "پایم درد می‌کند.", // nieuw, nalezen
+    's.headtotoe.2': "با این گوش چیزی نمی‌شنوم.", // nieuw, nalezen
+    's.headtotoe.3': "بچه یک دندان نو دارد.", // nieuw, nalezen
+    'c.headtotoe.q': "پایت شکسته است؟", // nieuw, nalezen
+    'c.headtotoe.a': "نه، ولی درد می‌کند.", // nieuw, nalezen
+    'l.howitlooks': "چه شکلی است؟", // nieuw, nalezen
+    'w.mooi': "زیبا", // nieuw, nalezen
+    'w.lelijk': "زشت", // nieuw, nalezen
+    'w.klein': "کوچک", // nieuw, nalezen
+    'w.vuil': "کثیف", // nieuw, nalezen
+    'w.dik': "کلفت، چاق", // nieuw, nalezen
+    'w.dun': "نازک، لاغر", // nieuw, nalezen
+    's.howitlooks.1': "چه خانهٔ زیبایی!", // nieuw, nalezen
+    's.howitlooks.2': "این کاپشن خیلی کوچک است.", // nieuw, nalezen
+    's.howitlooks.3': "کف زمین کثیف است.", // nieuw, nalezen
+    'c.howitlooks.q': "این پلیور به‌اندازهٔ کافی کلفت است؟", // nieuw, nalezen
+    'c.howitlooks.a': "نه، خیلی نازک است. بیرون سرد است.", // nieuw, nalezen
+    'l.whatcolour': "سفید، سیاه و خاکستری", // nieuw, nalezen
+    'w.wit': "سفید", // nieuw, nalezen
+    'w.zwart': "سیاه", // nieuw, nalezen
+    'w.grijs': "خاکستری", // nieuw, nalezen
+    'w.bruin': "قهوه‌ای", // nieuw, nalezen
+    'w.jurk': "پیراهن زنانه", // nieuw, nalezen
+    'w.hemd': "پیراهن مردانه", // nieuw, nalezen
+    's.whatcolour.1': "دیوار سفید است.", // nieuw, nalezen
+    's.whatcolour.2': "دنبال یک شلوار سیاه می‌گردم.", // nieuw, nalezen
+    's.whatcolour.3': "او یک پیراهن زیبا پوشیده است.", // nieuw, nalezen
+    'c.whatcolour.q': "ماشین چه رنگی است؟", // nieuw, nalezen
+    'c.whatcolour.a': "خاکستری، با یک در سفید.", // nieuw, nalezen
+    'u.dayandtown': "روز، شهر و وقت آزاد", // nieuw, nalezen
+    'l.daynight': "روز و شب", // nieuw, nalezen
+    'w.dag': "روز", // nieuw, nalezen
+    'w.middag': "بعدازظهر", // nieuw, nalezen
+    'w.nacht': "شب", // nieuw, nalezen
+    'w.jaar': "سال", // nieuw, nalezen
+    'w.soms': "گاهی", // nieuw, nalezen
+    'w.vaak': "اغلب", // nieuw, nalezen
+    's.daynight.1': "گاهی شب کار می‌کنم.", // nieuw, nalezen
+    's.daynight.2': "بعدازظهر خانه هستم.", // nieuw, nalezen
+    's.daynight.3': "یک سال است که اینجا زندگی می‌کنم.", // nieuw, nalezen
+    'c.daynight.q': "اغلب شب کار می‌کنی؟", // nieuw, nalezen
+    'c.daynight.a': "نه، اغلب بعدازظهر کار می‌کنم.", // nieuw, nalezen
+    'l.seasons': "چهار فصل", // nieuw, nalezen
+    'w.lente': "بهار", // nieuw, nalezen
+    'w.zomer': "تابستان", // nieuw, nalezen
+    'w.herfst': "پاییز", // nieuw, nalezen
+    'w.winter': "زمستان", // nieuw, nalezen
+    'w.warm': "گرم", // nieuw, nalezen
+    'w.droog': "خشک", // nieuw, nalezen
+    's.seasons.1': "در تابستان هوا گرم است.", // nieuw, nalezen
+    's.seasons.2': "در پاییز اغلب باران می‌بارد.", // nieuw, nalezen
+    's.seasons.3': "لباس‌های شسته خشک است.", // nieuw, nalezen
+    'c.seasons.q': "اینجا در زمستان سرد است؟", // nieuw, nalezen
+    'c.seasons.a': "بله، گاهی با برف.", // nieuw, nalezen
+    'l.intown': "در شهر", // nieuw, nalezen
+    'w.kopen': "خریدن", // nieuw, nalezen
+    'w.winkel': "مغازه", // nieuw, nalezen
+    'w.markt': "بازار", // nieuw, nalezen
+    'w.stad': "شهر", // nieuw, nalezen
+    'w.dorp': "روستا", // nieuw, nalezen
+    'w.fietsen': "دوچرخه‌سواری کردن", // nieuw, nalezen
+    's.intown.1': "از بازار میوه می‌خرم.", // nieuw, nalezen
+    's.intown.2': "در یک روستای کوچک زندگی می‌کنم.", // nieuw, nalezen
+    's.intown.3': "با دوچرخه به شهر می‌رویم.", // nieuw, nalezen
+    'c.intown.q': "یک مغازهٔ خوب کجاست؟", // nieuw, nalezen
+    'c.intown.a': "در شهر، کنار بازار.", // nieuw, nalezen
+    'l.lunchtime': "آشپزی و ناهار", // nieuw, nalezen
+    'w.koken': "آشپزی کردن، پختن", // nieuw, nalezen
+    'w.water': "آب", // nieuw, nalezen
+    'w.thee': "چای", // nieuw, nalezen
+    'w.suiker': "شکر", // nieuw, nalezen
+    'w.zout': "نمک", // nieuw, nalezen
+    'w.lunch': "ناهار", // nieuw, nalezen
+    's.lunchtime.1': "امشب برنج می‌پزم.", // nieuw, nalezen
+    's.lunchtime.2': "آب داغ است.", // nieuw, nalezen
+    's.lunchtime.3': "نمکش خیلی زیاد است.", // nieuw, nalezen
+    'c.lunchtime.q': "چای با شکر؟", // nieuw, nalezen
+    'c.lunchtime.a': "نه، بدون شکر، ممنون.", // nieuw, nalezen
+    'l.freetime': "وقت آزاد", // nieuw, nalezen
+    'w.boek': "کتاب", // nieuw, nalezen
+    'w.film': "فیلم", // nieuw, nalezen
+    'w.sport': "ورزش", // nieuw, nalezen
+    'w.vogel': "پرنده", // nieuw, nalezen
+    'w.tuin': "باغچه", // nieuw, nalezen
+    'w.wandelen': "پیاده‌روی کردن", // nieuw, nalezen
+    's.freetime.1': "این کتاب جالب است.", // nieuw, nalezen
+    's.freetime.2': "فیلم تماشا می‌کنیم.", // nieuw, nalezen
+    's.freetime.3': "یک پرنده در باغچه است.", // nieuw, nalezen
+    'c.freetime.q': "ورزش مورد علاقه‌ات چیست؟", // nieuw, nalezen
+    'c.freetime.a': "فوتبال. پیاده‌روی را هم دوست دارم.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "پیش پزشک", // nieuw, nalezen
     'l.symptoms': "بگویی چه مشکلی داری", // nieuw, nalezen

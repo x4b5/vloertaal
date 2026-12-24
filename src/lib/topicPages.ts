@@ -61,6 +61,8 @@ export const HEADINGS: Readonly<Record<string, string>> = {
   'u.family': 'Jezelf voorstellen en je familie',
   'u.groceries': 'Boodschappen en kleren: woorden en zinnen',
   'u.clock': 'Klokkijken, maanden en getallen: Nederlands',
+  'u.peoplebody': 'Mensen, gevoel, lichaam en kleuren: woorden',
+  'u.dayandtown': 'Dag, seizoenen, stad en vrije tijd: woorden',
   'u.doctor': 'Bij de huisarts, in het ziekenhuis en een baby',
   'u.findhome': 'Huis zoeken, huurproblemen en energierekening',
   'u.digid': 'DigiD, toeslagen en kinderbijslag: woorden',

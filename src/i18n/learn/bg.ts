@@ -477,6 +477,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Питат те за рождения ти ден: месецът, и питаш същото.", // nieuw, nalezen
     'c.months2.a.why': "Питат те кога е почивката ти: месецът и колко време.", // nieuw, nalezen
     'c.bignumbers.a.why': "Питат те колко са: числото, и че е проверено.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Питат те коя е: каква ти е и как се казва.", // nieuw, nalezen
+    'c.feelings.a.why': "Питат защо се смеете: казваш причината.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Питат дали е счупен: не, но казваш, че боли.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Питат дали е достатъчно дебел: не, и защо.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Питат за цвета: казваш цвета.", // nieuw, nalezen
+    'c.daynight.a.why': "Питат те за нощта: не, и кога работиш.", // nieuw, nalezen
+    'c.seasons.a.why': "Питат за зимата: да, и още нещо.", // nieuw, nalezen
+    'c.intown.a.why': "Питат къде: казваш мястото.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Питат дали искаш захар: не, казано учтиво.", // nieuw, nalezen
+    'c.freetime.a.why': "Питат за твоя спорт: казваш кой е и добавяш още нещо.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Питат те откога: колко дни, и че става по-зле.", // nieuw, nalezen
     'c.gpvisit.a.why': "Питат те вземаш ли лекарства: да, колко и кога.", // nieuw, nalezen

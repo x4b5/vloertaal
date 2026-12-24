@@ -454,4 +454,16 @@ export default {
       <rect x={8} y={14} width={104} height={92} rx={18} fill="none" stroke={PAL.orange} strokeWidth="4" />
     </g>
   ),
+
+  // "twijfelen": to doubt — Jada between two boxes, looking from one to the other: which one? A "?"
+  // over her head.
+  'w.twijfelen': () => (
+    <g>
+      <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
+      <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
+      <Box x={2} y={78} w={24} h={24} depth={8} />
+      <Box x={88} y={78} w={24} h={24} depth={8} label />
+      <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
+    </g>
+  ),
 } satisfies Record<string, () => JSX.Element>;

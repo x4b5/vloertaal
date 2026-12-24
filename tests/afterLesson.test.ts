@@ -26,7 +26,7 @@ describe('what follows the result', () => {
 
 describe('"Het verhaal"', () => {
   it('comes after the certificate and before the day streak (whose first day offers the reminder)', () => {
-    expect(afterLessonSteps({ cert: 'u.pay', story: 3, streakUp: 7 }).map((s) => s.name)).toEqual(['cert-earned', 'story', 'streak']);
+    expect(afterLessonSteps({ talk: 'u.pay', cert: 'u.pay', story: 3, streakUp: 7 }).map((s) => s.name)).toEqual(['gesprek', 'cert-earned', 'story', 'streak']);
     expect(nextAfter(afterLessonSteps({ story: 3, streakUp: 7 }))).toEqual({ next: { name: 'story', part: 3 }, rest: [{ name: 'streak', streak: 7 }] });
   });
 });
@@ -62,7 +62,7 @@ describe('App.tsx', () => {
   });
 
   it('every screen after a lesson goes on the same way', () => {
-    // The result, Oefen samen, Certificaat behaald (and its certificate), the pocket card, Voor je collega, Het verhaal.
-    expect(app.match(/onward\(view\.after\)/g)?.length).toBe(6);
+    // The result, Oefen samen, Een gesprek, Certificaat behaald (and its certificate), the pocket card, Voor je collega, Het verhaal.
+    expect(app.match(/onward\(view\.after\)/g)?.length).toBe(7);
   });
 });

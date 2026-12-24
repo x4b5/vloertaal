@@ -65,6 +65,7 @@ import { SocialMap, SocialMapLink } from '../components/SocialMap';
 import { allRegionUnits, isRegionChoice, regionOf, type RegionChoice } from '../content/regio';
 import { ToetsShot } from './ToetsShot';
 import { NiveauShot } from './NiveauShot';
+import { GesprekShot } from './GesprekShot';
 import { SamenShot } from './SamenShot';
 import { SceneShot } from './SceneShot';
 import { InstapCheckShot } from './InstapCheckShot';
@@ -173,6 +174,8 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   // Lessons at the learner's level: /?shot=niveau&state=faster|easier|daily (src/dev/NiveauShot.tsx).
   if (shot === 'niveau') return <NiveauShot lang={lang} gender={gender} q={q} />;
   // "Oefen samen": /?shot=samen&step=intro|turn|end|result&at=N&swap=1&cu=<lesson> (src/dev/SamenShot.tsx).
+  // "Een gesprek": /?shot=gesprek&step=intro|turn|end&at=N&heart=1&cu=<unit> (src/dev/GesprekShot.tsx).
+  if (shot === 'gesprek') return <GesprekShot lang={lang} gender={gender} q={q} />;
   if (shot === 'samen') return <SamenShot lang={lang} gender={gender} q={q} />;
   // "Het verhaal": /?shot=story&n=3&at=cover|0|1|end|list&pick=K (src/dev/StoryShot.tsx).
   if (shot === 'story') return <StoryShot lang={lang} gender={gender} q={q} />;

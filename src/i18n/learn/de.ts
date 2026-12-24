@@ -476,6 +476,17 @@ const t: CultureTranslation = {
     'c.months1.a.why': "Gefragt nach deinem Geburtstag: der Monat, und du fragst zurück.", // nieuw, nalezen
     'c.months2.a.why': "Gefragt, wann dein Urlaub ist: der Monat, und wie lange.", // nieuw, nalezen
     'c.bignumbers.a.why': "Gefragt, wie viele es sind: die Zahl, und dass du nachgezählt hast.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'c.peoplearound.a.why': "Gefragt, wer sie ist: wer sie für dich ist, und ihr Name.", // nieuw, nalezen
+    'c.feelings.a.why': "Gefragt, warum ihr lacht: du nennst den Grund.", // nieuw, nalezen
+    'c.headtotoe.a.why': "Gefragt, ob es gebrochen ist: nein, aber du sagst, dass es wehtut.", // nieuw, nalezen
+    'c.howitlooks.a.why': "Gefragt, ob er dick genug ist: nein, und warum.", // nieuw, nalezen
+    'c.whatcolour.a.why': "Gefragt nach der Farbe: du nennst die Farbe.", // nieuw, nalezen
+    'c.daynight.a.why': "Gefragt nach der Nacht: nein, und wann du arbeitest.", // nieuw, nalezen
+    'c.seasons.a.why': "Gefragt nach dem Winter: ja, und noch etwas dazu.", // nieuw, nalezen
+    'c.intown.a.why': "Gefragt, wo: du nennst den Ort.", // nieuw, nalezen
+    'c.lunchtime.a.why': "Gefragt, ob du Zucker willst: nein, höflich gesagt.", // nieuw, nalezen
+    'c.freetime.a.why': "Gefragt nach deinem Sport: du nennst ihn und sagst noch etwas dazu.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'c.symptoms.a.why': "Gefragt, seit wann: wie viele Tage, und dass es schlimmer wird.", // nieuw, nalezen
     'c.gpvisit.a.why': "Gefragt nach Medikamenten: ja, wie viele und wann.", // nieuw, nalezen

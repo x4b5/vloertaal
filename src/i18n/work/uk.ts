@@ -6905,6 +6905,129 @@ const t: CultureTranslation = {
     'c.bignumbers.o2': "56 євро.", // nieuw, nalezen
     'c.bignumbers.o3': "560 євро.", // nieuw, nalezen
     'c.bignumbers.w': "Спершу чуєш п’ять, а потім шістдесят. Разом це 65.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'u.peoplebody': "Люди, почуття і тіло", // nieuw, nalezen
+    'l.peoplearound': "Люди навколо тебе", // nieuw, nalezen
+    'w.jongen': "хлопець, хлопчик", // nieuw, nalezen
+    'w.meisje': "дівчина, дівчинка", // nieuw, nalezen
+    'w.vrouw': "жінка", // nieuw, nalezen
+    'w.vriendin': "подруга, дівчина", // nieuw, nalezen
+    'w.buurman': "сусід", // nieuw, nalezen
+    'w.heten': "зватися, мати імʼя", // nieuw, nalezen
+    's.peoplearound.1': "Хлопчик грається надворі.", // nieuw, nalezen
+    's.peoplearound.2': "Мій сусід привітний.", // nieuw, nalezen
+    's.peoplearound.3': "Її звати Сара.", // nieuw, nalezen
+    'c.peoplearound.q': "Хто ця жінка?", // nieuw, nalezen
+    'c.peoplearound.a': "Це моя подруга. Її звати Деві.", // nieuw, nalezen
+    'l.feelings': "Як ти почуваєшся?", // nieuw, nalezen
+    'w.blij': "радісний, щасливий", // nieuw, nalezen
+    'w.verdrietig': "сумний", // nieuw, nalezen
+    'w.honger': "голод", // nieuw, nalezen
+    'w.lachen': "сміятися", // nieuw, nalezen
+    'w.voelen': "відчувати", // nieuw, nalezen
+    'w.denken': "думати", // nieuw, nalezen
+    's.feelings.1': "Моя донька щаслива.", // nieuw, nalezen
+    's.feelings.2': "Я хочу їсти.", // nieuw, nalezen
+    's.feelings.3': "Я думаю про свою родину.", // nieuw, nalezen
+    'c.feelings.q': "Чому ви смієтеся?", // nieuw, nalezen
+    'c.feelings.a': "Ми раді. Роботу закінчено.", // nieuw, nalezen
+    'l.headtotoe': "Твоє тіло", // nieuw, nalezen
+    'w.neus': "ніс", // nieuw, nalezen
+    'w.oor': "вухо", // nieuw, nalezen
+    'w.mond': "рот", // nieuw, nalezen
+    'w.tand': "зуб", // nieuw, nalezen
+    'w.been': "нога (від стегна до ступні)", // nieuw, nalezen
+    'w.voet': "ступня", // nieuw, nalezen
+    's.headtotoe.1': "У мене болить ступня.", // nieuw, nalezen
+    's.headtotoe.2': "Я нічого не чую цим вухом.", // nieuw, nalezen
+    's.headtotoe.3': "У дитини новий зуб.", // nieuw, nalezen
+    'c.headtotoe.q': "Твоя нога зламана?", // nieuw, nalezen
+    'c.headtotoe.a': "Ні, але болить.", // nieuw, nalezen
+    'l.howitlooks': "Як це виглядає?", // nieuw, nalezen
+    'w.mooi': "гарний", // nieuw, nalezen
+    'w.lelijk': "негарний, потворний", // nieuw, nalezen
+    'w.klein': "маленький", // nieuw, nalezen
+    'w.vuil': "брудний", // nieuw, nalezen
+    'w.dik': "товстий", // nieuw, nalezen
+    'w.dun': "тонкий, худий", // nieuw, nalezen
+    's.howitlooks.1': "Який гарний дім!", // nieuw, nalezen
+    's.howitlooks.2': "Ця куртка замала.", // nieuw, nalezen
+    's.howitlooks.3': "Підлога брудна.", // nieuw, nalezen
+    'c.howitlooks.q': "Цей светр достатньо теплий і товстий?", // nieuw, nalezen
+    'c.howitlooks.a': "Ні, він затонкий. Надворі холодно.", // nieuw, nalezen
+    'l.whatcolour': "Білий, чорний і сірий", // nieuw, nalezen
+    'w.wit': "білий", // nieuw, nalezen
+    'w.zwart': "чорний", // nieuw, nalezen
+    'w.grijs': "сірий", // nieuw, nalezen
+    'w.bruin': "коричневий", // nieuw, nalezen
+    'w.jurk': "сукня", // nieuw, nalezen
+    'w.hemd': "сорочка", // nieuw, nalezen
+    's.whatcolour.1': "Стіна біла.", // nieuw, nalezen
+    's.whatcolour.2': "Я шукаю чорні штани.", // nieuw, nalezen
+    's.whatcolour.3': "На ній гарна сукня.", // nieuw, nalezen
+    'c.whatcolour.q': "Якого кольору машина?", // nieuw, nalezen
+    'c.whatcolour.a': "Сіра, з білими дверима.", // nieuw, nalezen
+    'u.dayandtown': "День, місто і вільний час", // nieuw, nalezen
+    'l.daynight': "День і ніч", // nieuw, nalezen
+    'w.dag': "день", // nieuw, nalezen
+    'w.middag': "друга половина дня", // nieuw, nalezen
+    'w.nacht': "ніч", // nieuw, nalezen
+    'w.jaar': "рік", // nieuw, nalezen
+    'w.soms': "іноді", // nieuw, nalezen
+    'w.vaak': "часто", // nieuw, nalezen
+    's.daynight.1': "Іноді я працюю вночі.", // nieuw, nalezen
+    's.daynight.2': "Після обіду я вдома.", // nieuw, nalezen
+    's.daynight.3': "Я живу тут уже рік.", // nieuw, nalezen
+    'c.daynight.q': "Ти часто працюєш уночі?", // nieuw, nalezen
+    'c.daynight.a': "Ні, я часто працюю після обіду.", // nieuw, nalezen
+    'l.seasons': "Чотири пори року", // nieuw, nalezen
+    'w.lente': "весна", // nieuw, nalezen
+    'w.zomer': "літо", // nieuw, nalezen
+    'w.herfst': "осінь", // nieuw, nalezen
+    'w.winter': "зима", // nieuw, nalezen
+    'w.warm': "теплий", // nieuw, nalezen
+    'w.droog': "сухий", // nieuw, nalezen
+    's.seasons.1': "Улітку тепло.", // nieuw, nalezen
+    's.seasons.2': "Восени часто йде дощ.", // nieuw, nalezen
+    's.seasons.3': "Білизна суха.", // nieuw, nalezen
+    'c.seasons.q': "Тут холодно взимку?", // nieuw, nalezen
+    'c.seasons.a': "Так, іноді зі снігом.", // nieuw, nalezen
+    'l.intown': "У місті", // nieuw, nalezen
+    'w.kopen': "купувати", // nieuw, nalezen
+    'w.winkel': "магазин", // nieuw, nalezen
+    'w.markt': "ринок", // nieuw, nalezen
+    'w.stad': "місто", // nieuw, nalezen
+    'w.dorp': "село", // nieuw, nalezen
+    'w.fietsen': "їздити на велосипеді", // nieuw, nalezen
+    's.intown.1': "Я купую фрукти на ринку.", // nieuw, nalezen
+    's.intown.2': "Я живу в маленькому селі.", // nieuw, nalezen
+    's.intown.3': "Ми їдемо велосипедом до міста.", // nieuw, nalezen
+    'c.intown.q': "Де є хороший магазин?", // nieuw, nalezen
+    'c.intown.a': "У місті, біля ринку.", // nieuw, nalezen
+    'l.lunchtime': "Готування й обід", // nieuw, nalezen
+    'w.koken': "готувати їжу", // nieuw, nalezen
+    'w.water': "вода", // nieuw, nalezen
+    'w.thee': "чай", // nieuw, nalezen
+    'w.suiker': "цукор", // nieuw, nalezen
+    'w.zout': "сіль", // nieuw, nalezen
+    'w.lunch': "обід", // nieuw, nalezen
+    's.lunchtime.1': "Сьогодні ввечері я варю рис.", // nieuw, nalezen
+    's.lunchtime.2': "Вода гаряча.", // nieuw, nalezen
+    's.lunchtime.3': "Тут забагато солі.", // nieuw, nalezen
+    'c.lunchtime.q': "Чай із цукром?", // nieuw, nalezen
+    'c.lunchtime.a': "Ні, без цукру, дякую.", // nieuw, nalezen
+    'l.freetime': "Вільний час", // nieuw, nalezen
+    'w.boek': "книжка", // nieuw, nalezen
+    'w.film': "фільм", // nieuw, nalezen
+    'w.sport': "спорт", // nieuw, nalezen
+    'w.vogel': "птах", // nieuw, nalezen
+    'w.tuin': "сад", // nieuw, nalezen
+    'w.wandelen': "гуляти", // nieuw, nalezen
+    's.freetime.1': "Ця книжка цікава.", // nieuw, nalezen
+    's.freetime.2': "Ми дивимося фільм.", // nieuw, nalezen
+    's.freetime.3': "У саду сидить птах.", // nieuw, nalezen
+    'c.freetime.q': "Який твій улюблений спорт?", // nieuw, nalezen
+    'c.freetime.a': "Футбол. І я люблю гуляти.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'u.doctor': "У лікаря", // nieuw, nalezen
     'l.symptoms': "Сказати, що болить", // nieuw, nalezen

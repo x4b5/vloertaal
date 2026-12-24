@@ -61,6 +61,7 @@ export const MOMENTS: Moment[] = [
   { id: 'samen', key: 'samen', plek: 'uitslag', naam: 'Oefen samen', wanneer: 'Alleen in Taal, na een les met gesprekjes.', onthoudt: 'Elke keer.', code: 'hasSamen, src/lib/samen.ts' },
   { id: 'probeer', key: 'workTry', plek: 'uitslag', naam: 'Probeer het vandaag op je werk', wanneer: 'Na een les die de leerling voor het eerst doet. Past de zin niet op een gewone werkdag (ziek, brand, ontslag), dan staat er "Onthoud deze zin voor als het nodig is".', onthoudt: 'Hooguit één keer per dag (losse sleutel vloertaal:work-try).', code: 'workTryFor, src/lib/workTry.ts' },
 
+  { id: 'gesprek', plek: 'na-uitslag', naam: 'Een gesprek', wanneer: 'Alleen in Taal: de les maakte een onderwerp af dat een gesprek heeft. Het verhaal wacht dan op de volgende les.', onthoudt: 'Eén keer per onderwerp; daarna op de pagina van het onderwerp.', code: 'hasGesprek, src/lib/gesprek.ts' },
   { id: 'certificaat', plek: 'na-uitslag', naam: 'Certificaat behaald', wanneer: 'De les maakte een onderwerp af. Daarna het certificaat of het spiekkaartje; bij het eerste certificaat in Taal "Voor je collega".', onthoudt: 'Eén keer per onderwerp (in de voortgang).', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
   { id: 'verhaal', plek: 'na-uitslag', naam: 'Het verhaal', wanneer: `Alleen in Taal, vanaf de tweede oefendag: na de eerste les of herhaling van de dag een nieuw deel, ${STORY_PARTS} delen in totaal. "Later": hetzelfde deel op de volgende oefendag.`, onthoudt: 'Eén deel per dag (in de voortgang).', code: 'storyDue, src/lib/verhaal.ts' },
   { id: 'dagen-op-rij', plek: 'na-uitslag', naam: 'Dagen op rij', wanneer: `Na de eerste les van de dag, als de reeks omhoog ging. Bij ${list(STREAK_TIERS)} dagen met een "Wist je dat?". Niet met "Rustig scherm".`, onthoudt: 'Elke dag hooguit één keer.', code: 'afterLessonSteps, src/lib/afterLesson.ts' },
@@ -98,4 +99,4 @@ export function momentsAt(plek: Place): Moment[] {
 }
 
 /** The moments after the result that are steps of src/lib/afterLesson.ts, by the step's name. */
-export const AFTER_RESULT_STEP: Record<string, string> = { 'cert-earned': 'certificaat', story: 'verhaal', streak: 'dagen-op-rij' };
+export const AFTER_RESULT_STEP: Record<string, string> = { gesprek: 'gesprek', 'cert-earned': 'certificaat', story: 'verhaal', streak: 'dagen-op-rij' };

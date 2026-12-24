@@ -188,7 +188,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "Waan sheegi karaa in cadaadisku xad-dhaafay.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "Wareejinta waan ka sheegi karaa wixii dhacay.", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "Waan ka codsan karaa qof inuu mar kale i tuso.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "Waan sheegi karaa in si ka duwan la iila dhaqmo.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "Waan weydiisan karaa qorshe lacag-bixineed.", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "Waan sheegi karaa inaanan reachtruck kaxayn tababar la'aan.", // nieuw, nalezen // nagelezen AI 28 nov
@@ -253,6 +252,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "Waan sheegi karaa saacadda.", // nieuw, nalezen
     'kjn.u.clock.2': "Waan fahmi karaa taariikh leh maalin iyo bil.", // nieuw, nalezen
     'kjn.u.clock.3': "Waan fahmi karaa tirooyinka ilaa kun.", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "Waan sheegi karaa cidda uu qof yahay.", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "Waan sheegi karaa meesha i xanuunaysa.", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "Waan sheegi karaa goorta aan shaqeeyo: maalintii, galabtii ama habeenkii.", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "Waan ka sheekayn karaa waxa aan jeclahay waqtigayga firaaqada.", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "Dhakhtarka waan u sheegi karaa waxa i haya.", // nieuw, nalezen
     'kjn.u.doctor.2': "Dhakhtarka qoyska ballan waan ka samaysan karaa.", // nieuw, nalezen

@@ -539,6 +539,8 @@ h2 { font-size: 1.25rem; }
 .mw-topic-nl { font-size: 0.8rem; font-weight: 500; color: var(--muted); }
 .mw-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
 .mw-row { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto auto; align-items: center; gap: 10px; min-height: 56px; padding: 4px 8px; background: var(--card); border-radius: 10px; }
+.mw-row-3 { grid-template-columns: 48px minmax(0, 1fr) auto; }
+.topics-words { margin: 0 0 14px; }
 .mw-pic { display: grid; place-items: center; width: 48px; height: 48px; }
 .mw-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25; }
 .mw-nl { font-size: 1.05rem; font-weight: 700; color: var(--ink); overflow-wrap: anywhere; }

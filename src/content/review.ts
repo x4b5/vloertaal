@@ -116,6 +116,8 @@ export const relatedUnits: Record<string, [string, string]> = {
   'u.family': ['u.social', 'u.basis'],
   'u.groceries': ['u.shop', 'u.time'],
   'u.clock': ['u.time', 'u.numbers'],
+  'u.peoplebody': ['u.family', 'u.basis'],
+  'u.dayandtown': ['u.clock', 'u.groceries'],
   'u.doctor': ['u.health', 'u.sick'],
   'u.findhome': ['u.papers', 'u.money'],
   'u.digid': ['u.online', 'u.money'],
@@ -219,6 +221,9 @@ const relatedWords: Record<string, string[]> = {
   'u.groceries': ['w.tas', 'w.pauze'],
   // Tijd, maanden en getallen: starting and counting.
   'u.clock': ['w.beginnen', 'w.tellen'],
+  // Mensen, gevoel en lichaam: wearing and the colleague. Dag, stad en vrije tijd: the snow and the bus.
+  'u.peoplebody': ['w.dragen', 'w.collega'],
+  'u.dayandtown': ['w.sneeuw', 'w.bus'],
   // Bij de dokter: the GP and the headache.
   'u.doctor': ['w.huisarts', 'w.hoofdpijn'],
   // Een huis zoeken en houden: the home and paying in parts.

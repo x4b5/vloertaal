@@ -62,6 +62,8 @@ export const pocketPicks: Record<string, string[]> = {
   'u.family': ['s.aboutme.1', 's.aboutme.2', 'c.aboutme.p', 's.myfamily.3', 'c.together.p'],
   'u.groceries': ['s.supermarket.1', 's.clothes.1', 's.clothes.2', 's.foodday.2', 'c.foodday.p'],
   'u.clock': ['s.clocktime.1', 'c.clocktime.p', 'c.months2.p', 'c.bignumbers.p', 's.months2.1'],
+  'u.peoplebody': ['s.feelings.2', 's.headtotoe.1', 's.howitlooks.2', 's.peoplearound.2', 's.whatcolour.2'],
+  'u.dayandtown': ['s.daynight.1', 's.lunchtime.3', 's.intown.2', 'c.intown.q', 's.seasons.3'],
   'u.doctor': ['s.symptoms.1', 's.symptoms.3', 's.gpvisit.1', 'c.gpvisit.p', 's.pregnancy.3'],
   'u.findhome': ['s.homesearch.2', 's.rentproblem.1', 's.rentproblem.2', 'c.energybill.p', 's.homesearch.3'],
   'u.digid': ['c.digidlogin.p', 's.digidlogin.1', 's.digidlogin.3', 's.childmoney.1', 's.childmoney.2'],

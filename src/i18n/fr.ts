@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Oui, aller à Werkregels', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Par thème',
     inOrder: 'Dans l’ordre',
-    searchTopics: 'Chercher un sujet', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Chercher un mot ou un sujet', // nieuw, nalezen
     searchNone: 'Aucun sujet avec ce mot.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: { one: 'leçon', many: 'leçons', other: 'leçons' },
     lessonsUnitOne: 'leçon',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Bravo ! Changer de rôle et recommencer ?', // nieuw, nalezen // nagelezen AI 28 nov
     samenSwap: 'Changer de rôle', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Terminer', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Une conversation', // nieuw, nalezen
+    gesprekIntro: 'Tu entends l’autre personne. Ensuite, dis ta phrase à voix haute.', // nieuw, nalezen
+    gesprekAgain: 'Encore une fois, de mémoire', // nieuw, nalezen
+    gesprekEnd: 'Tu as eu toute une conversation en néerlandais !', // nieuw, nalezen
     checkStart: 'Je connais déjà : test court', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Tu connais déjà ça. Cocher ce sujet ?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     checkNoCert: 'Alors pas encore de certificat. Tu l’as après les leçons.', // nieuw, nalezen // nagelezen AI 28 nov

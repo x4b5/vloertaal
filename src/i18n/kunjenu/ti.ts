@@ -191,7 +191,6 @@ const t: CultureTranslation = {
     'kjn.u.process.1': "እቲ ጸቕጢ ካብ ዓቐኑ ንላዕሊ ምዃኑ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.process.2': "ኣብ ምርኽኻብ እንታይ ከም ዘጋጠመ ክነግር እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     // eight new lessons (26 November 2026).
-    'kjn.u.firstday.3': "ሓደ ሰብ ደጊሙ ከርእየኒ ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.rights.3': "ብዝተፈለየ መንገዲ ከም ዝተሓዝ ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.money.3': "ውጥን ክፍሊት ክሓትት እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
     'kjn.u.warehouse.3': "ብዘይ ስልጠና ሪች ትራክ ከም ዘይዝውር ክብል እኽእል እየ።", // nieuw, nalezen // nagelezen AI 28 nov
@@ -256,6 +255,11 @@ const t: CultureTranslation = {
     'kjn.u.clock.1': "ሰዓት ክንደይ ከም ዝኾነ ክነግር እኽእል።", // nieuw, nalezen
     'kjn.u.clock.2': "መዓልትን ወርሕን ዘለዎ ዕለት ክርዳእ እኽእል።", // nieuw, nalezen
     'kjn.u.clock.3': "ክሳብ ሽሕ ዘሎ ቁጽርታት ክርዳእ እኽእል።", // nieuw, nalezen
+    // "Gewone woorden" (u.peoplebody and u.dayandtown, 24 December 2026).
+    'kjn.u.peoplebody.1': "ሓደ ሰብ መን ምዃኑ ክብል እኽእል።", // nieuw, nalezen
+    'kjn.u.peoplebody.2': "ኣበይ ከም ዝሕምም ክብል እኽእል።", // nieuw, nalezen
+    'kjn.u.dayandtown.1': "መዓስ ከም ዝሰርሕ ክብል እኽእል፦ መዓልቲ፡ ድሕሪ ቀትሪ ወይ ለይቲ።", // nieuw, nalezen
+    'kjn.u.dayandtown.2': "ኣብ ናጻ ግዜይ እንታይ ምግባር ከም ዝፈቱ ክነግር እኽእል።", // nieuw, nalezen
     // "Bij de dokter" (u.doctor, 23 December 2026).
     'kjn.u.doctor.1': "ንሓኪም እንታይ ከም ዝሓመምኩ ክነግር እኽእል።", // nieuw, nalezen
     'kjn.u.doctor.2': "ምስ ሓኪም ስድራ ቆጸራ ክገብር እኽእል።", // nieuw, nalezen

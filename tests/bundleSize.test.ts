@@ -45,7 +45,7 @@ describe('the size check after the build', () => {
       writeFileSync(join(dist, 'assets/index-CCCC1111.css'), 'body{}');
       writeFileSync(join(dist, 'assets/Settings-SSSS1111.js'), 'x'.repeat(5000));
       // Behind the start: the pictures and one help language, not its sector files.
-      writeFileSync(join(dist, 'assets/words-PPPP1111.js'), 'export default "pictures"');
+      writeFileSync(join(dist, 'assets/wordsFirst-PPPP1111.js'), 'export default "pictures"');
       writeFileSync(join(dist, 'assets/pl-LLLL1111.js'), 'export default "pl"');
       writeFileSync(join(dist, 'assets/ar-LLLL1111.js'), `export default "${Array.from({ length: 200 }, (_, i) => i).join()}"`);
       writeFileSync(join(dist, 'assets/ar-care-LLLL1111.js'), 'export default "sector"');
@@ -57,9 +57,9 @@ describe('the size check after the build', () => {
       expect(r.sizes.dist).toBeGreaterThan(r.sizes.start);
       expect(r.sizes.dist).toBeLessThan(100_000);
       const home = Object.fromEntries(r.home as [string, number][]);
-      expect(home.words).toBeGreaterThan(0);
-      expect(home['help language']).toBeGreaterThan(home.words);
-      expect(r.sizes['first home']).toBe(r.sizes.start + home.words + home['help language']);
+      expect(home.wordsFirst).toBeGreaterThan(0);
+      expect(home['help language']).toBeGreaterThan(home.wordsFirst);
+      expect(r.sizes['first home']).toBe(r.sizes.start + home.wordsFirst + home['help language']);
       expect(r.audio).toBe(100_000);
     } finally {
       rmSync(dist, { recursive: true, force: true });

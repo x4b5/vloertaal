@@ -257,7 +257,7 @@ const lang: HelpLanguageSource = {
     switchGo: 'Evet, Werkregels’e geç', // nieuw, nalezen // nagelezen AI 28 nov
     byTheme: 'Temaya göre',
     inOrder: 'Sırayla',
-    searchTopics: 'Konu ara', // nieuw, nalezen // nagelezen AI 28 nov
+    searchTopics: 'Kelime veya konu ara', // nieuw, nalezen
     searchNone: 'Bu kelimeyle konu yok.', // nieuw, nalezen // nagelezen AI 28 nov
     lessonsUnit: 'ders',
     lessonsUnitOne: 'ders',
@@ -501,6 +501,10 @@ const lang: HelpLanguageSource = {
     samenEnd: 'Aferin! Rolleri değiştirip bir kez daha yapmak ister misiniz?', // nieuw, nalezen (AI-correctie 2 nov 2026) // nagelezen AI 28 nov
     samenSwap: 'Rolleri değiştirin', // nieuw, nalezen // nagelezen AI 28 nov
     samenStop: 'Bitti', // nieuw, nalezen // nagelezen AI 28 nov
+    gesprekTitle: 'Bir konuşma', // nieuw, nalezen
+    gesprekIntro: 'Karşındaki kişiyi duyarsın. Sonra kendi cümleni yüksek sesle söyle.', // nieuw, nalezen
+    gesprekAgain: 'Bir kez daha, ezberden', // nieuw, nalezen
+    gesprekEnd: 'Baştan sona Hollandaca bir konuşma yaptın!', // nieuw, nalezen
     checkStart: 'Bunu biliyorum: kısa kontrol', // nieuw, nalezen // nagelezen AI 28 nov
     checkPassed: 'Bunu zaten biliyorsun. Bu konuyu işaretlemek ister misin?', // nieuw, nalezen // nagelezen AI 28 nov
     checkNoCert: 'O zaman henüz sertifika yok. Sertifikayı derslerden sonra alırsın.', // nieuw, nalezen // nagelezen AI 28 nov
