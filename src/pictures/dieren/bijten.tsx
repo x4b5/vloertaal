@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Motion, PAL, SKIN, Shade, limb } from '../kit';
+import { Motion, PAL, SKIN, Shade, limb, Hand } from '../kit';
 
 /** The brown dog of these pictures (./hond.tsx): its coat, shade, ear and light muzzle. */
 const DOG = { coat: PAL.wood, shade: PAL.woodShade, ear: PAL.brown, light: PAL.tape };
@@ -20,11 +20,12 @@ export default {
           {/* The inside of the open mouth */}
           <path d="M-1 6.4L22.6 5.4L20 15.6L1 14.6Z" fill={PAL.mouth} />
         </g>
-        {/* The forearm in the mouth: the sleeve and cuff from the right, the wrist between the jaws */}
-        <path d={limb([128, 73], [94, 71.4], 20, 18.4)} fill={PAL.blue} />
-        <path d={limb([98, 71.6], [93, 71.4], 18.6, 18.4)} fill={PAL.blueShade} />
-        <path d={limb([93, 71.4], [52, 70], 14, 12.4)} fill={skin} />
-        <path d="M92 76.4L60 75.4" stroke={skinShade} strokeWidth="2.6" />
+        {/* The forearm, from above, straight through between the jaws; the open hand under them */}
+        <Hand pose="open" x={67} y={96} rotate={176} scale={0.62} skin={SKIN.bram} />
+        <path d={limb([69, 34], [67, 96], 16, 12)} fill={skin} />
+        <path d="M74 44L72.4 90" stroke={skinShade} strokeWidth="2.6" />
+        <path d="M59 -4H86L79.4 36H58.6Z" fill={PAL.blue} />
+        <path d="M58.6 30H80.6L79 38H58.4Z" fill={PAL.blueShade} />
         <g transform={HEAD}>
           {/* The lower jaw, dropped open, and its teeth */}
           <path d="M-1.4 8L17.4 13Q21.4 14.2 20.4 16.6Q19 18.8 14.6 18.2L1 15.8Q-4.4 13.8 -1.4 8Z" fill={DOG.coat} />
@@ -44,8 +45,7 @@ export default {
           <path d="M-6.4 -10.4Q2.4 -11.8 1.4 -5L-1.4 7.4Q-3 10.8 -6.4 8.6Q-11 4 -10.2 -4.4Q-9.6 -9.4 -6.4 -10.4Z" fill={DOG.ear} />
         </g>
         {/* Where it bites: short red lines over and under the arm */}
-        <Motion x={90} y={62} dir={-50} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3} />
-        <Motion x={78} y={88} dir={70} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3} />
+        <Motion x={92} y={66} dir={0} spread={90} n={3} len={8} gap={8} color={PAL.red} width={3} />
       </g>
     );
   },

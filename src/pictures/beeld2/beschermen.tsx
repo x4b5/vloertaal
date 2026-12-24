@@ -22,11 +22,11 @@ export default {
   // picture ('hook'), one family with "voorkomen" and "de veiligheid" (the same Bram, the same place).
   'w.beschermen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="bram" x={74} y={128} scale={0.7} expr="pleased" bold />
+      <Bust who="bram" x={70} y={130} scale={0.7} expr="pleased" bold />
       {/* The hammer bounces off the top of the hard hat: short grey lines where it hits */}
-      <Motion x={62} y={44} dir={-140} spread={100} n={3} len={7} gap={8} color={PAL.line} width={3.2} />
-      <Hammer x={40} y={26} rotate={-58} s={1.15} />
-      <path d="M22 50Q16 40 18 28" fill="none" stroke={PAL.line} strokeWidth="3" />
+      <Motion x={78} y={46} dir={-20} spread={70} n={3} len={7} gap={8} color={PAL.line} width={3.2} />
+      <Hammer x={58} y={36} rotate={222} s={1} />
+      <path d="M40 14Q34 22 35 32M50 10Q47 13 46 17" fill="none" stroke={PAL.line} strokeWidth="3" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

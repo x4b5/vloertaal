@@ -57,11 +57,14 @@ export default {
   // "heten" (memory picture): someone points at the name on their badge.
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold />
+      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 83.4, y: 118.8, rotate: 20, scale: 0.5, elbow: [80, 122], under: (
+        <>
       <rect x="54" y="60" width="58" height="42" rx="5" fill={PAL.red} />
       <rect x="54" y="74" width="58" height="22" fill={PAL.white} />
       <path d="M66 67H100" stroke={PAL.white} strokeWidth="3.4" />
       <path d="M62 88Q66 78 69 88T76 88Q79 79 82 88T89 87Q93 80 96 87T104 86" fill="none" stroke={PAL.navy} strokeWidth="3.4" />
+        </>
+      ) }]} />
     </g>
   ),
 
@@ -92,8 +95,8 @@ export default {
   // "lachen": two colleagues laugh together.
   'w.lachen': () => (
     <g strokeLinecap="round">
-      <Bust who="bram" x={36} y={114} scale={0.68} expr="joy" talk bold />
-      <Bust who="jada" x={86} y={114} scale={0.68} expr="joy" talk flip bold />
+      <Bust who="bram" x={36} y={114} scale={0.68} expr="joy" squint bold />
+      <Bust who="jada" x={86} y={114} scale={0.68} expr="joy" squint flip bold />
       {[[60, 24, 0], [49, 28, -30], [71, 28, 30]].map(([x, y, a]) => <path key={x} d="M0 5V-7" stroke={PAL.yellow} strokeWidth="4.6" transform={`translate(${x} ${y}) rotate(${a})`} />)}
     </g>
   ),

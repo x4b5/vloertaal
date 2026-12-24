@@ -22,8 +22,9 @@ function Pair({ bram = {}, henk = {}, children }: {
 }) {
   return (
     <g>
-      <Bust who="henk" x={93} y={128} scale={0.7} flip bold {...henk} />
-      <Bust who="bram" x={27} y={128} scale={0.7} bold {...bram} />
+      {/* Low enough to keep the bubble clear of the hard hat; a reaching arm counts on the shoulder at 128 */}
+      <Bust who="henk" x={93} y={henk.reach ? 128 : 134} scale={0.7} flip bold {...henk} />
+      <Bust who="bram" x={27} y={bram.reach ? 128 : 134} scale={0.7} bold {...bram} />
       {children}
     </g>
   );

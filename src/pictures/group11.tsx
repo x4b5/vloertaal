@@ -463,7 +463,7 @@ export default {
   // more (half a turn: the two arrows then lie where they started), so it is said once again.
   'w.herhalen': () => (
     <g>
-      <Bust who="bram" x={39} y={126} scale={0.75} expr="pleased" talk />
+      <Bust who="bram" x={39} y={132} scale={0.75} expr="pleased" talk />
       <g transform="translate(14 0) scale(0.88)">
         <Bubble x={54} y={8} w={58} h={50} tail="left">
           <Move kind="turn" turn={-180} at={[83, 35]}>

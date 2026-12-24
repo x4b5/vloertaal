@@ -1,3 +1,5 @@
+import { BabyInDoek } from '../baby';
+import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
@@ -149,14 +151,16 @@ export default {
     <g>
       <Bust who="amina" x={50} y={112} scale={0.8} expr="joy" bold />
       <ChildBust x={84} y={112} scale={0.56} skin={SKIN.amina} hair="tails" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="joy" bold />
+      <Fingers x={102} y={96} turn={24} s={0.78} skin={SKIN.amina} />
     </g>
   ),
 
   // "de vader": the father — Bram with his little son close beside him, both smiling.
   'w.vader': () => (
     <g>
-      <Bust who="bram" x={46} y={114} scale={0.78} expr="joy" bold />
+      <Bust who="bram" x={46} y={114} scale={0.78} expr="joy" bold bare trui={[PAL.blue, PAL.blueShade]} />
       <ChildBust x={84} y={114} scale={0.58} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.leaf, PAL.leafShade]} expr="joy" bold />
+      <Fingers x={103} y={98} turn={24} s={0.8} skin={SKIN.bram} />
     </g>
   ),
 
@@ -222,19 +226,8 @@ export default {
   // "de baby": the baby — a sleeping baby with a little hat, wrapped in a soft yellow blanket.
   'w.baby': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={62} cy={102} rx={46} ry={4.5} />
-      <g transform="rotate(-10 60 70)">
-        <Shade color={PAL.yellowShade} opacity={0.9} at={[78, 108, 50, 22]}>
-          <path d="M44 38C70 34 108 46 112 68C112 90 72 104 44 98C30 94 26 80 26 68S30 42 44 38Z" fill={PAL.yellowLight} />
-        </Shade>
-        <path d="M58 98Q82 74 66 37" fill="none" stroke={PAL.yellowShade} strokeWidth="3" />
-        {[[84, 56], [94, 72], [80, 86], [101, 60]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.8" fill={PAL.white} />)}
-        <circle cx="43" cy="68" r="25" fill={SKIN.bram[0]} />
-        <path d="M18 66A25 25 0 0 1 58 48Q42 50 34 62T18 70Z" fill={PAL.ice} /><path d="M18 71Q28 70 35 62T60 49" fill="none" stroke={PAL.blueLight} strokeWidth="5" />
-        <path d="M33 72Q36.6 75.6 40 72M50 66Q53.6 69.6 57 66" fill="none" stroke={PAL.ink} strokeWidth="2.6" />
-        <path d="M46 80Q50 82.6 54 78" fill="none" stroke="#9a5a48" strokeWidth="2.4" />
-        <circle cx="34" cy="80" r="3.6" fill={PAL.redLight} /><circle cx="59" cy="73" r="3.4" fill={PAL.redLight} />
-      </g>
+      <Ground cx={60} cy={100} rx={48} ry={4.5} />
+      <BabyInDoek x={63} y={74} s={1.64} rot={-6} cloth={[PAL.yellowLight, PAL.yellow]} line={PAL.yellowShade} />
     </g>
   ),
 

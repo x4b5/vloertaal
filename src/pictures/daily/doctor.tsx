@@ -3,7 +3,7 @@ import { BabyInDoek } from '../baby';
 import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { ChildBust } from '../child';
+import { ChildBust, ChildHead } from '../child';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Forearm, Hurt } from './parts';
 
@@ -43,7 +43,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [24, 106] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [19, 108] }]} />
       <path d="M82 58L96 50M84 66H102M82 74L96 82" stroke={PAL.sky} strokeWidth="4.6" />
       <circle cx="104" cy="46" r="3" fill={PAL.sky} /><circle cx="109" cy="60" r="2.6" fill={PAL.sky} /><circle cx="104" cy="88" r="3" fill={PAL.sky} />
     </g>
@@ -243,7 +243,7 @@ export default {
       <path d="M16 46V106H104V46L60 16Z" fill="#fbf1e2" />
       <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
       <path d="M62 72Q62 56 80 58L80 78H62Z" fill={PAL.purpleLight} />
-      <circle cx="78" cy="76" r="8" fill={SKIN.jada[0]} /><path d="M74 77Q75.6 78.6 77 77M80 77Q81.6 78.6 83 77" stroke={PAL.ink} strokeWidth="1.5" fill="none" />
+      <ChildHead x={78} y={83} s={0.36} rot={-14} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
       <path d="M62 78H104L98 98H68Z" fill={PAL.card} /><path d="M94 78H104L98 98H90Z" fill={PAL.cardShade} /><path d="M66 84H102" stroke={PAL.white} strokeWidth="4" />
       <path d="M64 100Q83 110 102 100" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />
     </g>

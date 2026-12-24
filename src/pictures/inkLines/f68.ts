@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.allergeen': '~Y3,4s5t1u0w32vxy4u2r7p2n3nzf4jwgweudsfpgmjnnnfekendqetjwcwjzi4h4l ~Y9~Xueuiw+8yi1m1r0vxww0r2o0lwlv22vjveriqkmhmkjkingo ~Yb~X%k3p0sxu5z31zzv1v0s0p4lmldei0fwipimonplrhwgzk ~X#~Y%9s$x0wwvswrvpxoujvXxhshrSpbninnmpmrntmyl,i',
-  'w.baardnetje': '~Yc~X35r4wzxuyt2qzpvt%m#n20kygtrsturscvXspuqurturtl/r9p3l#yrxtvtuvuyvwv0u4s4rzqtarUqItLp~WltkqppvJviumwivnzo+tkWqLlarmsovqussutfuexhvm2m ~X]~Ypr0urrpurqn',
+  'w.baardnetje': '~Yc~X30r3t0wxxuzszq1ptt%n7tqtttrrcspvquuo>n98r1vuvvzwzw5s8rzqtEqbsWsMp~WitnqppvJviumwivnzo8tncpiqMtotqqmtlrcvcxhykzo ~X[~Yns2upsrvyog',
   'w.bacterie': '~YV#4r4uzv/40zwyx2w2x!s7j)j5]]uxsyoyovkukqmoPOefdzWxSriqioYhhkjijfjZnasTwazd5b6fzn3n',
   'w.bevroren': '~ZQxwstvr65jtruusuqud04ztwpvnsdjr22sttqtP+s~X*q[pxnultl6psoqmbSro1prqrnhJsVqprm5pspqmdgqmoqnqftQqSrRqTsp-W~X+s.q;sqfdympqpsn4ifiqnsovq5yrctn',
   'w.desinfecteren': '~Xx.~X!s2wwvwyswquovnslpllmolqYsq)1szuxxu0t*q*r.q0n1jyjtUrXpimljphtQqOsIujxlzo1rqPgqnopmrptl ~Yr~YTustwwxuxt3qvoxnumslqmoonpltkyg ~aH~Yxussst8s$otbr~WptmoooSvHuopqpornpponppntnupsnvp)poormtouq+qwsyt1xsowo1r',

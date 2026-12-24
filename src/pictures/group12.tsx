@@ -467,8 +467,8 @@ export default {
   // exclamation mark and a line; Amina, who hears it, does not like it.
   'w.opmerking': () => (
     <g>
-      <Bust who="bram" x={24} y={128} scale={0.73} expr="neutral" talk />
-      <Bust who="amina" x={99} y={128} scale={0.65} expr="disappointed" flip />
+      <Bust who="bram" x={24} y={134} scale={0.73} expr="neutral" talk />
+      <Bust who="amina" x={99} y={134} scale={0.65} expr="disappointed" flip />
       <g transform="translate(9 0) scale(0.85)">
         <Bubble x={36} y={8} w={58} h={40} tail="left">
           <ExclaimMark x={52} y={28} size={24} color={PAL.red} />

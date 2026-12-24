@@ -136,8 +136,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // (the conversation of "vragen" and the Gesprek family).
   'w.ietsmis': () => (
     <g>
-      <Bust who="henk" x={93} y={128} scale={0.7} flip bold />
-      <Bust who="bram" x={27} y={128} scale={0.7} bold emotion="worried" talk />
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} bold emotion="worried" talk />
       <g transform="translate(4 0) scale(0.85)">
         <Bubble x={10} y={6} w={40} h={34} tail="left">
           <ExclaimMark x={30} y={23} size={24} color={PAL.red} />

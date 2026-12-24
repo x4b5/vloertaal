@@ -98,7 +98,7 @@ export default {
   // "schatten": to estimate (memory picture) — Amina thinks: about how many coins are in the jar?
   'w.schatten': () => (
     <g strokeLinecap="round">
-      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', mirror: true, pose: 'point', x: 24, y: 96, rotate: 14, scale: 0.5, elbow: [16, 112] }]} />
+      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', mirror: true, pose: 'point', x: 26, y: 88, rotate: 12, scale: 0.46, elbow: [13, 118] }]} />
       <path d="M72 50H106Q112 56 112 64V102Q112 107 107 107H71Q66 107 66 102V64Q66 56 72 50Z" fill={PAL.ice} opacity=".7" stroke={PAL.blueLight} strokeWidth="1.8" /><rect x="70" y="42" width="38" height="9" rx="2" fill={PAL.steel} />
       {[[76, 98], [90, 99], [103, 97], [80, 87], [95, 86], [105, 82], [74, 78], [88, 75]].map(([x, y]) => <Coin key={x} x={x} y={y} r={7.4} />)}
       <path d="M60 20Q66 12 72 20T84 20M60 30Q66 22 72 30T84 30" stroke={PAL.sky} strokeWidth="5" fill="none" />

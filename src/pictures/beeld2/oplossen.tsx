@@ -10,8 +10,8 @@ export default {
   // memory picture ('hook').
   'w.oplossen': () => (
     <g>
-      <Bust who="henk" x={98} y={128} scale={0.68} flip bold expr="pleased" />
-      <Bust who="bram" x={22} y={128} scale={0.68} bold talk expr="pleased" />
+      <Bust who="henk" x={98} y={134} scale={0.68} flip bold expr="pleased" />
+      <Bust who="bram" x={22} y={134} scale={0.68} bold talk expr="pleased" />
       <g transform="translate(2 0) scale(0.85)">
         <Bubble x={4} y={8} w={46} h={40} tail="left">
           <g transform="translate(-2 -6)">

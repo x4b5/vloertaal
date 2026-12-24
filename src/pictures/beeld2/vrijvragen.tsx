@@ -7,8 +7,8 @@ export default {
   // the green calendar of "het verlof" with one day marked, and a question mark: may I have this day off?
   'w.vrijvragen': () => (
     <g>
-      <Bust who="henk" x={93} y={128} scale={0.7} flip bold />
-      <Bust who="bram" x={27} y={128} scale={0.7} bold talk />
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} bold talk />
       <g transform="translate(4 0) scale(0.8)">
         <Bubble x={6} y={4} w={74} h={50} tail="left">
           <g transform="translate(13 14) scale(0.48)">

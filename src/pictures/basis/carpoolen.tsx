@@ -1,19 +1,13 @@
+import { Kop } from '../leven/kop';
 import type { JSX } from 'react';
-import { Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Move, PAL, Shade, Shine } from '../kit';
 
-/** A head seen through a car window: a face and its hair (or scarf, or hard hat). */
-const head = (x: number, y: number, skin: string, hair: string, scarf = false) =>
-  scarf ? (
-    <g>
-      <circle cx={x} cy={y} r="7.4" fill={hair} />
-      <ellipse cx={x + 1} cy={y + 1.2} rx="4.4" ry="5" fill={skin} />
-    </g>
-  ) : (
-    <g>
-      <circle cx={x} cy={y} r="6.2" fill={skin} />
-      <path d={`M${x - 6.6} ${y - 0.6}Q${x - 6.6} ${y - 7.6} ${x} ${y - 7.6}Q${x + 6.6} ${y - 7.6} ${x + 6.6} ${y - 0.6}Q${x + 1} ${y - 4} ${x - 6.6} ${y - 0.6}Z`} fill={hair} />
-    </g>
-  );
+/** One of the four, with their own face, behind the car window (the chin at the window's edge). */
+const head = (who: 'amina' | 'bram' | 'henk' | 'jada', x: number) => (
+  <g transform={`translate(${x} 58) scale(.29) translate(-60 -92)`}>
+    <Kop who={who} expr="pleased" gaze={[0.6, 0]} bare />
+  </g>
+);
 
 export default {
   // "carpoolen": to carpool (drive to work together in one car) — one small blue car, full: four
@@ -32,10 +26,10 @@ export default {
         {/* The windows and the four colleagues */}
         <path d="M18 56V50Q18 46 21 44L30 39H51V56Z" fill={PAL.ice} />
         <path d="M55 39H70Q73 39 75 41L88 56H55Z" fill={PAL.ice} />
-        {head(30, 49, SKIN.amina[0], PAL.purple, true)}
-        {head(43, 49, SKIN.henk[0], PAL.steel)}
-        {head(63, 49, SKIN.jada[0], PAL.brown)}
-        {head(77, 50, SKIN.bram[0], PAL.yellow)}
+        {head('amina', 29)}
+        {head('henk', 43.4)}
+        {head('jada', 62)}
+        {head('bram', 76)}
         <rect x="10" y="56" width="98" height="3" fill={PAL.blueShade} opacity=".5" />
         <path d="M53 58V84" stroke={PAL.blueShade} strokeWidth="1.8" strokeLinecap="round" />
         <rect x="58" y="62" width="8" height="3" rx="1.5" fill={PAL.blueShade} />

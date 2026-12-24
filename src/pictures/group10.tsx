@@ -305,8 +305,8 @@ export default {
   // On the intro card the lines of his story fill the bubble from left to right.
   'w.vertellen': () => (
     <g>
-      <Bust who="bram" x={38.6} y={122} scale={0.62} expr="pleased" talk />
-      <Bust who="jada" x={92.5} y={122} scale={0.4} expr="neutral" flip />
+      <Bust who="bram" x={33} y={122} scale={0.6} expr="pleased" talk />
+      <Bust who="jada" x={92} y={122} scale={0.54} expr="pleased" flip />
       <Bubble x={50} y={10} w={60} h={42} tail="left">
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />

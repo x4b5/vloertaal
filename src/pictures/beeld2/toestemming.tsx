@@ -25,8 +25,8 @@ export default {
   // A memory picture ('hook').
   'w.toestemming': () => (
     <g>
-      <Bust who="amina" x={94} y={128} scale={0.7} flip bold expr="pleased" talk />
-      <Bust who="bram" x={26} y={128} scale={0.7} bold talk />
+      <Bust who="amina" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
+      <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
       <g transform="translate(3 0) scale(0.82)">
         <Bubble x={2} y={2} w={68} h={46} tail="left">
           <Camera cx={28} cy={26} w={34} />

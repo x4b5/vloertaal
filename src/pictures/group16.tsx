@@ -105,7 +105,7 @@ export default {
             <Hand pose="fist" x={98} y={60} rotate={6} scale={0.76} skin={SKIN.bram} />
           </>
         ) },
-        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [36, 116] },
+        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [27, 124] },
       ]} />
     </g>
   ),
