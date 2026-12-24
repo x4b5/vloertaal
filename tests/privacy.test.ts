@@ -17,12 +17,12 @@ describe('the privacy statement (/privacy/)', () => {
     expect(linkRows()).toContain(`href="${PRIVACY_PATH}"`);
     const html = privacyPage();
     expect(html).toMatch(/<html lang="nl"/);
-    expect(html).toContain('Bijgewerkt op 14 december 2026');
+    expect(html).toContain('Bijgewerkt op 24 december 2026');
   });
 
   it('names what the code sends, and who sees it', () => {
     // src/lib/count.ts and src/lib/errors.ts: GoatCounter, lessons, the test, errors; the switch and DNT.
-    for (const fact of ['GoatCounter', 'geen cookies', 'welke les', 'kwart', 'minuten', 'Niet de uitslag', 'fout', 'Anoniem meetellen', 'Do Not Track', 'Global Privacy Control', 'IP-adres']) {
+    for (const fact of ['GoatCounter', 'geen cookies', 'welke les', 'kwart', 'minuten', 'Niet de uitslag', 'fout', 'Anoniem meetellen', 'Do Not Track', 'Global Privacy Control', 'IP-adres', 'in welk land je bent', 'alleen totalen']) {
       expect(text, fact).toContain(fact);
     }
     // The host, speech on the device, mail and the calendar.

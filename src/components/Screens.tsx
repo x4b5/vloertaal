@@ -413,6 +413,9 @@ export function Onboarding({ onDone, guess = phoneHelpLang(), dutch = phoneDutch
           { id: 'other', text: ui('langGuessOther', g), picture: <GlobeIcon size={30} />, next: true, extra: <HelpSay text={g.ui.langGuessOther} lang={g} /> },
         ]}
       />
+      {/* The privacy statement on the very first page, in the guessed language: one quiet line,
+          no pop-up (the owner's request, 24 December 2026). The list has the same link. */}
+      <p className="onb-pro-links" lang={langTag(g.code)} dir={g.dir}><a href={PRIVACY_PATH}>{g.ui.privacyLink}</a></p>
     </div>
   );
 }
