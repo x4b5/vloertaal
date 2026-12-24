@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Ground, PAL, Shade, Shine, Sparkle } from '../kit';
+import { PAL, Shade, Shine } from '../kit';
+import { Onderweg, overnachten } from '../echt/weg';
 
 /**
  * Word pictures of "Driving and rest times" (u.truck, l.drive): de tachograaf, de chauffeurskaart,
@@ -9,16 +10,6 @@ import { Ground, PAL, Shade, Shine, Sparkle } from '../kit';
  * fronts under a tree, the cab at night under the moon, and the winding road to a pin.
  */
 
-/** A wheel seen from the side (the wheel of "de vrachtwagen", ./group50.tsx). */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** A map pin, its point at (x, y), `s` tall (the pin of "de locatie", ./group50.tsx). */
 function Pin({ x, y, s }: { x: number; y: number; s: number }) {
@@ -161,46 +152,7 @@ export default {
   // "overnachten": to stay the night — a lorry cab side on at night under the moon: the curtain is
   // drawn across the door window, and through the lit window of the sleeper part the bunk shows,
   // with its pillow and blanket.
-  'w.overnachten': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={62} cy={105} rx={52} ry={3.5} />
-      {/* The moon and two stars */}
-      <path d="M98 6A13 13 0 1 0 110 26A10 10 0 1 1 98 6Z" fill={PAL.yellow} />
-      <Sparkle x={80} y={12} r={4.5} />
-      <Sparkle x={64} y={14} r={3.2} />
-      {/* The front of the trailer behind the cab */}
-      <Shade color={PAL.steel} opacity={0.5} at={[40, 60, 8, 40]}>
-        <rect x="6" y="22" width="40" height="60" rx="2" fill={PAL.mist} />
-      </Shade>
-      <path d="M22 26V76" stroke={PAL.steel} strokeWidth="1.6" opacity=".7" />
-      <rect x="6" y="82" width="44" height="6" rx="1.5" fill={PAL.slate} />
-      <Wheel cx={18} cy={94} r={10} />
-      {/* The cab, its roof spoiler */}
-      <path d="M50 36L55 26H88L93 36Z" fill={PAL.blueShade} />
-      <Shade color={PAL.blueShade} opacity={1} at={[112, 76, 12, 36]}>
-        <path d="M42 94V42Q42 36 48 36H92Q97 36 99 41L106 66V94Z" fill={PAL.blue} />
-      </Shade>
-      <rect x="42" y="86" width="64" height="8" fill={PAL.blueShade} />
-      {/* The sleeper window, lit: the bunk with its pillow and blanket, the curtain pushed aside */}
-      <rect x="47" y="43" width="25" height="26" rx="1.5" fill={PAL.yellowLight} />
-      <rect x="47" y="61" width="25" height="8" fill={PAL.woodShade} />
-      <rect x="51" y="54" width="10" height="7" rx="2" fill={PAL.white} />
-      <path d="M59 61V57Q59 54 62 54H72V61Z" fill={PAL.blueLight} />
-      <path d="M47 43H52V69H47Z" fill={PAL.purple} />
-      <path d="M49.5 45V67" stroke={PAL.purpleShade} strokeWidth="1.3" />
-      {/* The door, its window with the curtain drawn */}
-      <path d="M76 40V86" stroke={PAL.blueShade} strokeWidth="1.6" />
-      <path d="M79 43H95L100 63H79Z" fill={PAL.purple} />
-      <path d="M84 44V62M89 44V62M94 44V62" stroke={PAL.purpleShade} strokeWidth="1.4" />
-      <rect x="79" y="70" width="8" height="3" rx="1" fill={PAL.blueShade} />
-      {/* The step and the headlight */}
-      <rect x="78" y="88" width="10" height="3" rx="1" fill={PAL.slate} />
-      <rect x="100" y="76" width="6" height="6" rx="1.5" fill={PAL.yellowLight} />
-      <Wheel cx={56} cy={95} r={10} />
-      <Wheel cx={94} cy={95} r={10} />
-      <Shine d="M46 40H62" width={2.6} opacity={0.5} />
-    </g>
-  ),
+  'w.overnachten': overnachten,
 
   // "de rit": the trip — a winding road from the warehouse at the bottom left to a red pin at the
   // top right, a small lorry on its way along it.
@@ -218,16 +170,7 @@ export default {
       <path d="M8 104H36" stroke={PAL.steelDark} strokeWidth="2" />
       {/* The destination */}
       <Pin x={92} y={48} s={40} />
-      {/* The lorry on its way */}
-      <g transform="translate(46 63)">
-        <rect x="0" y="0" width="20" height="11" rx="1" fill={PAL.paper} />
-        <rect x="0" y="8" width="20" height="3" fill={PAL.sky} />
-        <path d="M21 13V3.5Q21 2 22.5 2H25.5Q27 2 27.8 3.5L30 8V13Z" fill={PAL.red} />
-        <path d="M23 4H25.6L27.4 7.6H23Z" fill={PAL.ice} />
-        <rect x="0" y="11" width="30" height="3" rx="1" fill={PAL.slateDark} />
-        <circle cx="5" cy="15" r="3" fill={PAL.slateDark} />
-        <circle cx="25" cy="15" r="3" fill={PAL.slateDark} />
-      </g>
+      <Onderweg />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

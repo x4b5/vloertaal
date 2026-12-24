@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
 import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
+import { lossen } from './echt/achterkant';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -43,16 +44,6 @@ import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 
 const TINT = '#e3f5ff';
 
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** A flat cardboard box seen from the front (the boxes of "de stelling", ./group4.tsx). */
 function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -294,25 +285,7 @@ export default {
   // "lossen": to unload — the open back of the trailer; an arrow comes out of it to the boxes
   // that stand on a pallet on the floor ("inladen" is an arrow into a van).
   // On the intro card: the box on its pallet comes out of the trailer onto the floor.
-  'w.lossen': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="8" y="82" width="48" height="6" rx="2" fill={PAL.slate} />
-      <rect x="8" y="22" width="48" height="62" rx="4" fill={PAL.mist} />
-      <rect x="8" y="56" width="36" height="8" fill={PAL.sky} />
-      <rect x="8" y="61.500" width="36" height="2.500" fill={PAL.skyShade} />
-      {/* The open back */}
-      <rect x="40" y="26" width="16" height="54" rx="2" fill={PAL.slateDark} />
-      <rect x="56" y="22" width="5" height="62" rx="2" fill={PAL.steel} />
-      <Wheel cx={26} cy={94} />
-      {/* On the floor */}
-      <Move kind="from" dx={-34}>
-        <PalletFront x={66} y={92} w={44} />
-        <Box x={70} y={62} w={30} h={30} depth={9} />
-      </Move>
-      <Arrow from={[48, 42]} to={[98, 42]} color={PAL.sky} width={8} head={13} />
-    </g>
-  ),
+  'w.lossen': lossen,
 
   // "de pompwagen": the pallet truck — long low steel forks under a pallet with a box, an orange
   // pump on a big wheel and a long handle to pull it by.
@@ -428,8 +401,10 @@ export default {
       <Ground cx={60} cy={100} rx={52} ry={4} />
       <Auto kleur={PAL.sky} y={102} />
       {/* The dent in the front door */}
-      <ellipse cx="50" cy="68" rx="11" ry="8" fill={PAL.skyShade} />
-      <path d="M41 72Q50 79 60 70" fill="none" stroke={PAL.ice} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M40 65L45 61L51 62.5L58 61.5L61 67L58 73L51 75.5L43 73Z" fill="#134a73" />
+      <path d="M45 61L48 67.5L43 73L40 65ZM51 62.5L58 61.5L54 67Z" fill="#0c3654" />
+      <path d="M48 67.5L54 67L58 73L51 75.5Z" fill="#4fa9e0" />
+      <path d="M43 73.5L51 76.4L58.6 73.6L61.5 67" fill="none" stroke="#c4e6f8" strokeWidth="1.4" strokeLinejoin="round" strokeLinecap="round" />
       <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
     </g>
   ),

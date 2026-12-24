@@ -2,6 +2,7 @@ import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Auto } from './echt/voertuigen';
+import { motorkap } from './echt/weg';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -93,42 +94,7 @@ export default {
   // engine bay: the grey engine with a yellow cap, a black battery. Headlights, grille and the two
   // front tyres below. Before, a car from the side with a green rod: the bonnet read as a stick.
   // On the intro card the bonnet rises open from the car, once and slowly, then the rod appears.
-  'w.motorkap': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The tyres under the corners */}
-      <rect x="16" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
-      <rect x="86" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
-      {/* The windscreen and roof behind the bonnet */}
-      <path d="M28 52L36 30Q37 27 41 27H79Q83 27 84 30L92 52Z" fill={PAL.redShade} />
-      <path d="M33 52L39 33H81L87 52Z" fill={PAL.ice} />
-      {/* The body: the wings either side of the bay, the front with grille and lights */}
-      <path d="M10 64Q10 54 18 53H102Q110 54 110 64V88Q110 92 106 92H14Q10 92 10 88Z" fill={PAL.red} />
-      <path d="M100 53Q110 54 110 64V88Q110 92 106 92H98Z" fill={PAL.redShade} />
-      <rect x="14" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
-      <rect x="88" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
-      <rect x="38" y="68" width="44" height="10" rx="2" fill={PAL.slateDark} />
-      <path d="M42 73H78" stroke={PAL.slate} strokeWidth="2" />
-      <rect x="12" y="82" width="96" height="6" rx="2" fill={PAL.steelDark} />
-      {/* The open bay and the engine in it */}
-      <path d="M22 54H98L94 64H26Z" fill={PAL.slateDark} />
-      <rect x="40" y="52" width="40" height="11" rx="2" fill={PAL.steel} />
-      <rect x="40" y="52" width="40" height="3" rx="1.4" fill={PAL.mist} />
-      <circle cx="54" cy="51" r="3.4" fill={PAL.yellow} />
-      <rect x="84" y="52" width="10" height="9" rx="1.4" fill={PAL.line} />
-      <rect x="26" y="56" width="10" height="6" rx="1.4" fill={PAL.blueLight} />
-      {/* The bonnet standing open, its underside to us, and the rod that holds it */}
-      <Move kind="sag" grow={0.15} once>
-        <path d="M20 54L14 12Q14 8 18 8H102Q106 8 106 12L100 54Z" fill={PAL.red} />
-        <path d="M24 50L19 14H101L96 50Z" fill={PAL.redShade} />
-        <path d="M34 20V44M60 18V46M86 20V44M26 32H94" stroke={PAL.red} strokeWidth="3" />
-        <Shine d="M18 14L22 46" opacity={0.5} width={2.6} />
-      </Move>
-      <Move kind="show" once>
-        <path d="M88 56L94 30" stroke={PAL.steelDark} strokeWidth="3" />
-      </Move>
-    </g>
-  ),
+  'w.motorkap': motorkap,
 
   // "de rem": the brake — a round steel brake disc with holes in it and a red caliper gripping
   // its edge (no tyre: "de band" is the black tyre).

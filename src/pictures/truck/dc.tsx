@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Clock, CurveArrow, Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
+import { Wachtend } from '../echt/weg';
 
 /**
  * "Bij het distributiecentrum" (l.truckdc, u.truck, 19 December 2026). Six pictures that stand side by
@@ -13,16 +14,6 @@ import { Bust } from '../bust';
 
 const TINT = '#e3f5ff';
 
-/** A wheel seen from the side (the wheel of "de vrachtwagen"). */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.tyre} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** A dock door in a wall: the blue sectional door with grooves and a row of small windows, `w` x `h` from (x, y). */
 function DockDoor({ x, y, w, h, windows = true }: { x: number; y: number; w: number; h: number; windows?: boolean }) {
@@ -155,24 +146,9 @@ export default {
       <rect x="8" y="78" width="28" height="26" fill={PAL.paperShade} />
       <rect x="15" y="37" width="14" height="8" rx="1.5" fill={PAL.slate} />
       <circle cx="22" cy="41" r="3" fill={PAL.red} />
-      {/* The lorry, its back to the dock, waiting */}
-      <g transform="translate(42 50) scale(0.66)">
-        <rect x="0" y="56" width="104" height="7" rx="1.5" fill={PAL.slate} />
-        <Shade color={PAL.steel} opacity={0.5} at={[34, 66, 50, 16]}>
-          <rect x="0" y="0" width="70" height="58" rx="2" fill={PAL.paper} />
-        </Shade>
-        <rect x="0" y="32" width="70" height="8" fill={PAL.sky} />
-        <rect x="0" y="37.5" width="70" height="2.5" fill={PAL.skyShade} />
-        <Shade color={PAL.redShade} opacity={1} at={[108, 44, 12, 30]}>
-          <path d="M74 60V20Q74 14 80 14H91Q96 14 98 19L106 36V60Z" fill={PAL.red} />
-        </Shade>
-        <path d="M80 20H90L97 36H80Z" fill={TINT} stroke={TINT} strokeWidth="2" />
-        <rect x="100" y="45" width="6" height="7" rx="1.5" fill={PAL.yellow} />
-        <Wheel cx={16} cy={66} />
-        <Wheel cx={38} cy={66} />
-        <Wheel cx={89} cy={66} />
-      </g>
-      <Hourglass x={74} y={6} s={0.42} />
+      {/* The lorry, waiting */}
+      <Wachtend />
+      <Hourglass x={66} y={4} s={0.42} />
     </g>
   ),
 
