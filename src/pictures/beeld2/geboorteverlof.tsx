@@ -21,7 +21,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <LeaveCalendar />
       {/* The baby in the crook of his arm: one forearm under it, the other hand on it */}
-      <Bust who="bram" x={78} y={120} scale={0.72} expr="joy" bold reach={[
+      <Bust who="bram" bare trui={[PAL.green, PAL.greenShade]} x={78} y={120} scale={0.72} expr="joy" bold reach={[
         { side: 'l', pose: 'side', x: 80, y: 116, rotate: 82, scale: 0.46, elbow: [52, 115], under: <BabyInDoek x={78} y={102} /> },
         { side: 'r', pose: 'side', x: 103, y: 108, rotate: -76, scale: 0.42, elbow: [108, 121] },
       ]} />

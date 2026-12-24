@@ -35,7 +35,7 @@ export default {
       <Hand pose="grip" x={97} y={33} rotate={-108} scale={0.56} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={44} />
       <Move kind="from" dy={-14} once>
         <path d="M74 66L84 63.6L85 69.6L75 71.6Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={64} y={45} rotate={146} scale={0.5} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={70} mirror />
+        <Hand pose="pinch" x={64} y={45} rotate={146} scale={0.5} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={120} mirror />
       </Move>
     </g>
   ),

@@ -127,6 +127,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <circle cx="60" cy="60" r="50" fill={SKIN.bram[0]} />
       <path d="M22 34Q32 27 43 32M77 32Q88 27 98 34" fill="none" stroke={PAL.brown} strokeWidth="4.6" />
+      {[34, 86].map((x) => <g key={x}><ellipse cx={x} cy="44" rx="8" ry="5" fill={PAL.white} /><circle cx={x} cy="44" r="3.8" fill={PAL.skyShade} /><circle cx={x} cy="44" r="1.8" fill={PAL.ink} /><path d={`M${x - 8.6} 43Q${x} 35.6 ${x + 8.6} 43`} fill="none" stroke={PAL.brown} strokeWidth="2.6" /></g>)}
       <path d="M57 28Q55 48 47 64Q40 76 49 80Q54 82 60 86Q66 82 71 80Q80 76 73 64Q65 48 63 28Z" fill={SKIN.bram[1]} opacity=".45" />
       <path d="M56 30Q55 50 47 64Q41 76 50 79Q55 79 60 85Q65 79 70 79Q79 76 73 64" fill="none" stroke={SKIN.bram[1]} strokeWidth="3.6" />
       <path d="M52 76Q54 73 57 77M68 76Q66 73 63 77" fill="none" stroke={PAL.brown} strokeWidth="3" />

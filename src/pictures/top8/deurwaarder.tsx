@@ -17,6 +17,12 @@ export default {
       <rect x="20" y="58" width="18" height="4" rx="2" fill={PAL.slateDark} />
       <circle cx="42" cy="68" r="3" fill={PAL.yellow} />
       <rect x="6" y="102" width="52" height="5" rx="2" fill={PAL.steel} />
+      <g transform="translate(14 -1) rotate(-8 40 52)">
+        <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.paperShade} transform="translate(2 3)" />
+        <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.white} />
+        <path d="M33 43H49M33 49H49M33 55H43" stroke={PAL.line} strokeWidth="2" />
+        <circle cx="47" cy="61" r="4.4" fill={PAL.red} />
+      </g>
       {/* The bailiff (style B: the stranger, standing), facing the door: the official
           paper held out in one hand, the briefcase in the other */}
       <Figure who="stranger" x={84} y={104} s={0.82} step={0.15} left near={[[15, -64], [22, -66]]} far={[[-13.4, -59], [-14.4, -46]]}>
@@ -24,12 +30,6 @@ export default {
         <rect x="-26" y="-44" width="20" height="15" rx="1.4" fill={PAL.cardDark} />
         <path d="M-26 -39H-6" stroke={PAL.brown} strokeWidth="1.3" />
       </Figure>
-      <g transform="rotate(-8 40 52)">
-        <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.paperShade} transform="translate(2 3)" />
-        <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.white} />
-        <path d="M33 43H49M33 49H49M33 55H43" stroke={PAL.line} strokeWidth="2" />
-        <circle cx="47" cy="61" r="4.4" fill={PAL.red} />
-      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -208,7 +208,7 @@ export default {
       {/* A bracket from the last name over all three of them */}
       <path d="M18 58V51H102V58M74 51V41" fill="none" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       <Bust who="amina" x={22} y={126} scale={0.62} expr="pleased" bold />
-      <Bust who="bram" x={98} y={126} scale={0.62} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={98} y={126} scale={0.62} expr="pleased" bold />
       <ChildBust x={60} y={126} scale={0.53} skin={SKIN.henk} hair="short" tone="brown" expr="pleased" shirt={[PAL.orange, PAL.orangeShade]} />
     </g>
   ),

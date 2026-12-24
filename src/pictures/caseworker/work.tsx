@@ -1,5 +1,6 @@
+import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
-import { Arrow, Bubble, CurveArrow, Ground, HardHat, PAL, QuestionMark, SKIN, Shade, limb, r1 } from '../kit';
+import { Arrow, Bubble, CurveArrow, Ground, HardHat, PAL, QuestionMark, SKIN, Shade, r1 } from '../kit';
 import { Bust } from '../bust';
 import { ThumbUp } from '../handwerk';
 
@@ -110,10 +111,8 @@ export default {
           <rect x="19" y="83" width="32" height="15" rx="1" fill={PAL.card} />
         </Shade>
         <rect x="32" y="83" width="6" height="7" fill={PAL.tape} />
-        <path d={limb([12, 94], [18, 92], 9, 7.4)} fill={PAL.blueShade} />
-        <path d={limb([58, 94], [52, 92], 9, 7.4)} fill={PAL.blueShade} />
-        <path d={limb([18, 92], [25, 90.6], 6.6, 5)} fill={SKIN.bram[0]} />
-        <path d={limb([52, 92], [45, 90.6], 6.6, 5)} fill={SKIN.bram[1]} />
+        <ArmErbij from={[15.5, 88]} elbow={[12, 96]} to={[17, 93]} w={9} rotate={76} scale={0.34} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <ArmErbij from={[54.5, 88]} elbow={[58, 96]} to={[53, 93]} w={9} rotate={-76} scale={0.34} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </g>
     </g>
   ),
@@ -151,17 +150,19 @@ export default {
             <path d="M42 106H78V120H96V150H24V120H42Z" fill={PAL.paper} />
           </g>
         )}
+        reach={[
+          { side: 'l', pose: 'grip', x: 6, y: 114, rotate: 6, scale: 0.44, mirror: true, elbow: [8, 130], under: (
+            <>
+              <Loaf x={23} y={99} s={0.78} />
+              <Loaf x={59} y={99} s={0.78} />
+              <Loaf x={41} y={101} s={0.94} />
+              <path d="M4 99H78L75 107H7Z" fill={PAL.steelDark} />
+              <path d="M4 99H78L77.2 101.6H4.8Z" fill={PAL.steel} />
+            </>
+          ) },
+          { side: 'r', pose: 'grip', x: 76, y: 114, rotate: -6, scale: 0.44, elbow: [74, 130] },
+        ]}
       />
-      {/* The baking tray with the loaves, her hands under it */}
-      <Loaf x={23} y={99} s={0.78} />
-      <Loaf x={59} y={99} s={0.78} />
-      <Loaf x={41} y={101} s={0.94} />
-      <path d={limb([8, 116], [12, 108], 11, 9.4)} fill={PAL.greenShade} />
-      <path d={limb([74, 116], [70, 108], 11, 9.4)} fill={PAL.greenShade} />
-      <path d="M4 99H78L75 107H7Z" fill={PAL.steelDark} />
-      <path d="M4 99H78L77.2 101.6H4.8Z" fill={PAL.steel} />
-      <path d={limb([12, 109], [20, 104.6], 8, 6)} fill={SKIN.amina[0]} />
-      <path d={limb([70, 109], [62, 104.6], 8, 6)} fill={SKIN.amina[1]} />
       {/* The way to a possible contract */}
       <CurveArrow from={[85, 90]} to={[97, 68]} bend={-7} color={PAL.green} width={5.4} head={9} />
       <g transform="rotate(4 92 34)">

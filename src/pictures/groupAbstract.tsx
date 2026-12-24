@@ -200,7 +200,7 @@ export default {
     <g>
       <Bust who="henk" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
       <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
-      <g transform="translate(2 0) scale(0.85)">
+      <g transform="translate(2 1.4) scale(0.82)">
         <Bubble x={0} y={0} w={68} h={50} tail="left">
           <g transform="translate(0 0) scale(0.44)">
             <Forklift load={false} detail={false} />
@@ -273,8 +273,8 @@ export default {
   // "doorvragen": a question, an answer, and one more question.
   'w.doorvragen': () => (
     <Talk bram>
-      <Bubble x={2} y={14} w={32} h={24} tail="left">
-        <QuestionMark x={18} y={26} size={16} color={PAL.sky} />
+      <Bubble x={4} y={14} w={32} h={24} tail="left">
+        <QuestionMark x={20} y={26} size={16} color={PAL.sky} />
       </Bubble>
       <Bubble x={74} y={16} w={36} h={24} tail="right">
         <Dots cx={92} cy={28} gap={9} r={3} />
@@ -461,8 +461,8 @@ export default {
     <g>
       <Bust who="jada" x={60} y={128} scale={0.66} expr="thinking" tilt={6} bold />
       <QuestionMark x={60} y={16} size={24} color={PAL.sky} />
-      <Box x={2} y={78} w={24} h={24} depth={8} />
-      <Box x={88} y={78} w={24} h={24} depth={8} label />
+      <Box x={5} y={78} w={24} h={24} depth={8} />
+      <Box x={83} y={78} w={24} h={24} depth={8} label />
       <path d="M30 32Q16 40 16 62M90 32Q104 40 100 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" strokeDasharray="1 7" />
     </g>
   ),

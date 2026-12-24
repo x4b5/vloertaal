@@ -143,8 +143,8 @@ export default {
       <Bust who="jada" x={35} y={118} scale={0.52} expr="pleased" />
       <Bust who="henk" x={85} y={118} scale={0.52} expr="pleased" flip />
       <Move kind="grow" grow={0.15} once>
-        <path d="M45 77.5H70" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeDasharray="5.5 5" />
-        <path d="M68 72.6L75.4 77.5L68 82.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" strokeLinejoin="round" />
+        <path d="M49 77.5H65" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeDasharray="5.5 5" />
+        <path d="M64 72.6L71.4 77.5L64 82.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" strokeLinejoin="round" />
       </Move>
     </g>
   ),

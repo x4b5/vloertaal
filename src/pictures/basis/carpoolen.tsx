@@ -3,8 +3,10 @@ import type { JSX } from 'react';
 import { Move, PAL, Shade, Shine } from '../kit';
 
 /** One of the four, with their own face, behind the car window (the chin at the window's edge). */
+const TOP = { amina: PAL.green, henk: PAL.navy, jada: PAL.yellow, bram: PAL.orange };
 const head = (who: 'amina' | 'bram' | 'henk' | 'jada', x: number) => (
   <g transform={`translate(${x} 58) scale(.29) translate(-60 -92)`}>
+    <path d="M34 98Q36 80 52 78H68Q84 80 86 98Z" fill={TOP[who]} />
     <Kop who={who} expr="pleased" gaze={[0.6, 0]} bare />
   </g>
 );

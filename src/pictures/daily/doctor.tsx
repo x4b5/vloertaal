@@ -242,7 +242,8 @@ export default {
       <path d="M8 46L60 10L112 46" fill="none" stroke={PAL.clay} strokeWidth="8" />
       <path d="M16 46V106H104V46L60 16Z" fill="#fbf1e2" />
       <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
-      <path d="M62 72Q62 56 80 58L80 78H62Z" fill={PAL.purpleLight} />
+      <path d="M60 80Q56 60 72 57Q90 55 94 80Z" fill={PAL.purpleLight} />
+      <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
       <ChildHead x={78} y={83} s={0.36} rot={-14} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
       <path d="M62 78H104L98 98H68Z" fill={PAL.card} /><path d="M94 78H104L98 98H90Z" fill={PAL.cardShade} /><path d="M66 84H102" stroke={PAL.white} strokeWidth="4" />
       <path d="M64 100Q83 110 102 100" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />

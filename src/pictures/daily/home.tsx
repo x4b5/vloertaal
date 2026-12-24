@@ -94,10 +94,10 @@ export default {
   'w.verhuurder': () => (
     <g>
       <Bust who="henk" x={60} y={118} scale={0.76} expr="neutral" bold reach={[
-        { side: 'l', pose: 'side', x: 25, y: 93, rotate: -66, scale: 0.6, elbow: [37, 112] },
-        { side: 'r', pose: 'side', x: 95, y: 93, rotate: 66, mirror: true, scale: 0.6, elbow: [83, 112] },
+        { side: 'l', pose: 'side', x: 31, y: 93, rotate: -66, scale: 0.54, elbow: [38, 112] },
+        { side: 'r', pose: 'side', x: 89, y: 93, rotate: 66, mirror: true, scale: 0.54, elbow: [82, 112] },
       ]} />
-      <House x={20} y={81} w={34} />
+      <House x={21} y={81} w={34} />
       <Coin x={100} y={73} r={8} /><Coin x={92} y={60} r={8} /><Coin x={105} y={56} r={8} />
       <Arrow from={[98, 18]} to={[98, 44]} color={PAL.ok} width={6} head={11} />
     </g>
@@ -139,7 +139,7 @@ export default {
       <rect x="11" y="45" width="49" height="61" fill={PAL.clayLight} /><rect x="60" y="45" width="49" height="61" fill={PAL.yellowShine} />
       <rect x="15" y="50" width="38" height="32" fill={PAL.white} /><rect x="18" y="53" width="32" height="28" fill={PAL.ice} />
       <rect x="67" y="50" width="38" height="32" fill={PAL.white} /><rect x="70" y="53" width="32" height="28" fill={PAL.ice} />
-      <Bust who="bram" x={31} y={82} scale={0.32} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 48, y: 70, rotate: 10, scale: 0.27, elbow: [47, 80] }]} />
+      <Bust who="bram" bare trui={[PAL.red, PAL.redShade]} x={31} y={82} scale={0.32} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 48, y: 70, rotate: 10, scale: 0.27, elbow: [47, 80] }]} />
       <Bust who="jada" x={89} y={82} scale={0.32} expr="joy" bold flip reach={[{ side: 'l', pose: 'open', x: 72, y: 70, rotate: -10, scale: 0.27, mirror: true, elbow: [73, 80] }]} />
       <rect x="13" y="81" width="42" height="5" fill={PAL.white} /><rect x="65" y="81" width="42" height="5" fill={PAL.white} />
       <rect x="42" y="88" width="13" height="18" fill={PAL.green} /><rect x="65" y="88" width="13" height="18" fill={PAL.blue} />

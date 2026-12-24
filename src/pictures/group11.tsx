@@ -585,12 +585,14 @@ export default {
   // "pesten": to bully — two laugh at one and point at her: Bram and Henk (big, in front on the left)
   // grin, Bram's finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
-    <g transform="translate(-13 -25) scale(1.22)">
-      <Bust who="henk" x={19} y={124} scale={0.62} expr="joy" squint />
+    <g>
+      <Bust who="henk" x={22} y={122} scale={0.68} expr="joy" squint />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={38} y={126} scale={0.5} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 62, y: 108, rotate: 66, scale: 0.44, elbow: [59, 122] }]} />
-      <Bust who="jada" x={94} y={122} scale={0.5} expr="disappointed" tilt={8} />
+      <Bust who="bram" x={50} y={126} scale={0.56} expr="joy" squint reach={[{ side: 'r', pose: 'press', x: 74, y: 105, rotate: 66, scale: 0.46, elbow: [72, 122] }]} />
+      <Bust who="jada" x={100} y={125} scale={0.6} expr="disappointed" tilt={8} />
+      <g transform="translate(-13 -25.6) scale(1.22)">
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
+      </g>
     </g>
   ),
 

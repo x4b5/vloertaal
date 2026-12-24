@@ -328,10 +328,10 @@ export default {
         <Bust who="amina" x={96} y={122} scale={0.48} expr="neutral" />
         <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
         {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
-        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
+        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" talk reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
       </g>
-      <g transform="translate(9 13) scale(0.9)">
-        <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
+      <g transform="translate(9 6) scale(0.9)">
+        <Bubble x={8} y={12} w={40} h={24} tail="left" fill={PAL.paper} depth={PAL.mist}>
           <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
         </Bubble>
       </g>
@@ -540,7 +540,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={128} scale={0.62} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
         <>
       {/* Open book held in front of her */}
       <g>

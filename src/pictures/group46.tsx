@@ -370,8 +370,8 @@ export default {
       </g>
       </Move>
       {/* The arrow that turns back */}
-      <path d="M28 20H80Q102 20 102 44Q102 70 88 79" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
-      <polygon points="72 93 88 93.7 73.5 77.1" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
+      <path d="M28 20H80Q102 20 102 42Q102 56 94 66" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
+      <polygon points="82 82 86 62 101 74" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

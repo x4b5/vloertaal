@@ -613,13 +613,13 @@ export default {
       <Coin cx={61} cy={83} r={8} />
       <Coin cx={52} cy={70} r={8} />
       <rect x="24" y="44" width="56" height="62" rx="12" fill="none" stroke={PAL.ice} strokeWidth="3" />
-      <rect x="20" y="38" width="64" height="9" rx="4" fill={PAL.skyShade} />
+      {/* The open rim: the coin can go in */}
+      <ellipse cx="52" cy="44" rx="27" ry="5" fill={PAL.white} stroke={PAL.ice} strokeWidth="3.4" />
       <Shine d="M30 58V92" width={4} opacity={0.8} />
       {/* Coin about to drop in */}
       <Coin cx={58} cy={20} r={9} />
       {/* The coin between thumb and index finger, just before it lets go */}
       <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
-      <path d="M58 33V40" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <Sparkle x={98} y={64} r={7} />
       <Sparkle x={12} y={24} r={5} />
     </g>

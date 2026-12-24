@@ -56,8 +56,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // out as one straight line: the problem is solved (not "het idee", the lamp that lights up).
   'w.oplossing': () => (
     <Pair bram={{ talk: true, expr: 'pleased' }} henk={{ expr: 'pleased' }}>
-      <g transform="translate(8 0) scale(0.85)">
-        <Bubble x={8} y={6} w={100} h={44} tail="left">
+      <g transform="translate(8 -3) scale(0.85)">
+        <Bubble x={8} y={6} w={100} h={41} tail="left">
           <path d="M16 34C12 16 36 8 36 22C36 38 14 40 18 24C22 10 50 12 44 30C40 44 20 38 28 22C34 12 52 18 50 28C48 38 34 34 36 26C38 20 50 22 56 28" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
           <Arrow from={[56, 28]} to={[102, 28]} color={PAL.ok} width={5} head={10} />
         </Bubble>
@@ -133,7 +133,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // same spanner in the same way (the dotted line from Henk's spanner to Bram's).
   'w.nadoen': () => (
     <g>
-      <g transform="translate(-10 -17) scale(1.14)">
+      <g transform="translate(-10 -9) scale(1.07)">
         <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.9} /> }]} />
         <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.9} /> }]} />
       </g>

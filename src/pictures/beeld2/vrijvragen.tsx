@@ -9,7 +9,7 @@ export default {
     <g>
       <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
       <Bust who="bram" x={27} y={134} scale={0.7} bold talk />
-      <g transform="translate(4 0) scale(0.8)">
+      <g transform="translate(4 -0.6) scale(0.76)">
         <Bubble x={6} y={4} w={74} h={50} tail="left">
           <g transform="translate(13 14) scale(0.48)">
             <Calendar x={0} y={0} mark={5} header={PAL.green} headerShade={PAL.greenShade} />

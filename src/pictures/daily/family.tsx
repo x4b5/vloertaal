@@ -21,7 +21,7 @@ function Tree({ kids, who }: { kids: Kid[]; who: number }) {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d={`M60 40V54M${xs[0]} 66V54H${xs[xs.length - 1]}V66`} fill="none" stroke={PAL.steel} strokeWidth="3.4" />
       <Bust who="amina" x={40} y={48} scale={0.36} expr="pleased" bold />
-      <Bust who="bram" x={80} y={48} scale={0.36} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={80} y={48} scale={0.36} expr="pleased" bold />
       <path d="M8 48H112V50H8Z" fill="none" />
       <circle cx={xs[who]} cy={82} r={kids.length === 1 ? 28 : 25} fill={PAL.yellowLight} />
       {kids.map((k, i) => (
@@ -128,9 +128,8 @@ export default {
     <g strokeLinecap="round">
       <path d="M8 101H112V110H8Z" fill={PAL.leaf} />
       <path d="M8 107H112V110H8Z" fill={PAL.leafShade} />
-      <Pose who="bram" x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
+      <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
       <Ball x={96} y={80} r={14} />
-      <path d="M70 100L78 95M66 92L74 88" stroke={PAL.line} strokeWidth="3" />
     </g>
   ),
 
@@ -172,7 +171,7 @@ export default {
   // "getrouwd": married — Bram and Amina close together with two linked gold rings over them.
   'w.getrouwd': () => (
     <g>
-      <Bust who="bram" x={38} y={114} scale={0.62} expr="joy" bold tilt={5} />
+      <Bust who="bram" bare trui={[PAL.navy, PAL.navyShade]} x={38} y={114} scale={0.62} expr="joy" bold tilt={5} />
       <Bust who="amina" x={80} y={114} scale={0.62} expr="joy" bold tilt={-5} />
       <g fill="none" strokeWidth="5">
         <circle cx="52" cy="24" r="12" stroke={PAL.yellow} />

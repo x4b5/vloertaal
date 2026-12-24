@@ -23,7 +23,7 @@ export default {
       <path d="M40 14H64M40 34H64M40 54H64M40 74H64M40 94H64M40 114H64" stroke={PAL.orangeShade} strokeWidth="2.4" />
       <Shine d="M43 4V40" width={2.6} opacity={0.7} />
       {/* The child's hand flat on the door, beside the strip */}
-      <Hand pose="open" x={92} y={108} rotate={-4} scale={0.86} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={10} />
+      <Hand pose="open" x={90} y={92} rotate={-8} scale={0.86} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={70} />
       <Tick x={96} y={20} r={14} color={PAL.green} shade={PAL.greenShade} />
     </g>
   ),

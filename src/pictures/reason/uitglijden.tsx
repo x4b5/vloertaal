@@ -12,7 +12,7 @@ export default {
       <ellipse cx="66" cy="104" rx="34" ry="3" fill={PAL.sky} opacity=".35" />
       <Shine d="M30 101.6Q38 100 48 100.6" width={2.4} opacity={0.9} />
       {/* Bram, tipping back from his back foot */}
-      <g transform="translate(6 0) rotate(-26 40 100)">
+      <g transform="translate(13 1) rotate(-26 40 100)">
         <Figure who="bram" x={52} y={100} s={0.86} step={1} expr="disappointed" near={[[20, -82], [26, -95]]} far={[[-18, -82], [-20, -96]]} open />
       </g>
       {/* The foot slides away; water splashes */}

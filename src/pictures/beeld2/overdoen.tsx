@@ -54,7 +54,7 @@ export default {
     <g>
       <Bust who="jada" x={34} y={134} scale={0.76} bold expr="thinking" />
       <List mid="cross" />
-      <Again cx={70} cy={66} r={16} width={5} />
+      <Again cx={70} cy={66} r={12} width={4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

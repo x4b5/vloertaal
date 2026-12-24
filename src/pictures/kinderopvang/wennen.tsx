@@ -15,6 +15,9 @@ export default {
       <rect x="6" y="22" width="32" height="84" rx="2" fill={PAL.cardShade} />
       <rect x="10" y="26" width="24" height="80" fill={PAL.ice} />
       <Figure who="henk" x={22} y={104} s={0.62} step={0} expr="pleased" near={[[17, -80], [19, -94]]} open />
+      {/* The door leaf, open towards us */}
+      <path d="M38 23L47 28V109L38 106Z" fill={PAL.card} />
+      <circle cx="44" cy="68" r="1.8" fill={PAL.yellow} />
       {/* The toddler, holding her hand, looking back at the door */}
       <Move kind="from" dx={-12} once>
         <Child
