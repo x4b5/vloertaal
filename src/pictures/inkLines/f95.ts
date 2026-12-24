@@ -1,7 +1,7 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
   'w.afzeggen': '~Y16wstus2_rsgtovqvsttsvrz7rvtsus[q.r^ovotQs~Wqqpvsvpvrynz8<svryquptltfrnqppoqigt7qxpsgqbqEtAqpprdqmwWukuozm1q+lsinlokmXlnqnsatnrnwjtpunwnyozo0rytzwyxuwulxnr~Wmsovo7rrksntp ~YG~Y9l0t8&yvqnioeipooqnor',
-  'w.avondles': '~Yv4:s>q!svstvr*s-q)r/qvmt~WaqPtmpqql0sx8wxuwvtqxevnwowq1q2wwxv2vutypzlunymuqv2rysxuvvv2u*ptgs~WlpLtpqqpwLvkylVqCswtvvvzt4s8qt~WotAqpqqqsguawgvmwowPvdwlznzqztvclpnmokrobqVtmopnsbqPsLtmvq]q:ttrttsut,q$3myr1vxwsOqMtn ~X?~YTt2qttupxr8tt2ovqtfmloropqpspnp ~Y)~ZDr1yssrronn',
+  'w.avondles': '~Yv4:s>q!svstvr*s-q)r/qvmt~WaqPtmpqql0sx8wxuwvtqxevnwowq1q2wwxv2vutypzlunymuqv2rysxuvvv2u*pt~WaqBtPp~WqtBqpqqqsguawgvmwowPvdwlznzqztvclpnmokrobqVtmopnsbqPsLtmvq]q:ttrttsut,q$3myr1vxwsOqMtn ~X?~YTsxtwp2r8tt2ovqtfmloropqpspnp ~Y)~ZDr1yssrronn',
   'w.bijverdienen': '~YI~X2wttvx)yrvuw~Xvp~X9ovkvjthtfqjplonlkwitfthqiqkonnqnqGwm1nrnrmmnkTlPsmvo5m-l ~ZV~X22syuyvvwvyt6vrturujwqwnumqpodtksWooojqqpnpqptnxqsgukum2j ~ZZ~YZuqwvsur1zsutsuqwd8otnqoogeolum1prhum ~Y$~Yfwsuuswr11qwtuusvqwotmtirr0qwptkumppopmsiirlppppmtlupwp0sqisnuo ~Za~Y-5t2wvwsyr9owkvZugrgnmopmrTtnup0m',
   'w.inkomsten': '~ZSuvs88rxmtry6stsz3puots$rwpumsQqKroqqpqPoqpn0f7psknoqo8Y ~Xr4xryt3xxyvyu0ryyssuqvjwqvoulsnncshsWpoqqpjplnpotnuqvrvbukwlyn ]~X:xuu6vzulvqusz0y3uhvl0nyqysxuzyuo0nzrxtyvuuuysx6Vvqtrvtsuxexpvsuvrwl7j1u4wtuxussss9r~X0oxmtQqPs~WiqIsaqkpqopmqTtHrnuntktpxponvejdkVtl ~X<~YmU2xs#rpm ~Y-~Ypp15qurek',
   'w.jobcoach': '~Yiw~X/rwtuutvr@q/pwmtrvsszt1vwww1u2r5n.ux01swzuwws~XsqspsLsBpItoqqpuYlrs8pvosSpCt~WkqpqporboosXtprlyUwo0pjjtpvr)rslrknmngnnpnqktorkkqpppnsnynsjwhylznumuq5qwt23w0t3xutuqydur9m9l1sx;trtkyztxwz/qx0swlyntnsp0lwmsqojpdqQskvjxidhDqmpnlsIqUumtpwp',

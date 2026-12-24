@@ -21,6 +21,6 @@ export default {
   'w.profielmeter': '~Yf!0rvustq[xtuvr~YGzstvryur0utw$0spurzvttqu+497wyqvps~WJqOtarWp~Wqt~Wiqpqrnvk3f%aroso0nussttq!jsnupyputritoupxrsQq~WUtmxppltprlqpsnrlqnspsivo',
   'w.ruit': '~Yi&~Xut2uyw.>35vyr[q&t)q-r+qtpsuwqsps~Worpqnk~WisKqGs~WlrpqqprksLqOsRqOsRqKsgulxm0p~X-s',
   'w.sleutelkast': '~Yi&[t{qvstvutsvs.q~X=s.q.pwnt~V?pEtnponZnUpoqqoqbtLp~WBtUto^c:s',
-  'w.vloermat': '~Z00vsszq*t-p)s*q&t.q!qtotJfpt~Worg+msPtrvk4UslmqnrmZtnqopqpso4W~WpsppqGsQqSsOqKshvjynyq~X-s.p[sxx48sWsp/h',
+  'w.vloermat': '~Z00vsszq*t-p)s*q&t.q!qtotJfpt~Wori8ptGvpvqtvsttsuqvMspqqoumtromVtnqopqpso0dvk~WpsppqGsQqSsOqKshvjynyq~X-s.p[sxx48sWsp/h',
   'w.wasstraat': '~Yf!~Xrt~Xxqvts0pvosZsr59svttvq~YDs<r6pvmt~Wosnpopqormopoxnwmtlslqlnmlpl~Wkroznwjuhrlooomilrlpppqnqatewotr3p3o2cnpoopnrmtkwnyqun0oyttsvwurwttutw+r1vyy27tiwnwqqQnopopmrmvlwpqctmuovq7sqc~WLqKs~Wgqpqoorjtouq<q_t',
 } as Record<string, string>;

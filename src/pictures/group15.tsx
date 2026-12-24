@@ -231,11 +231,11 @@ export default {
     <g>
       <Hand pose="open" x={58} y={112} rotate={0} scale={1.25} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       {/* Coins on the palm */}
-      {[[50, 76], [64, 74], [57, 66]].map(([cx, cy], i) => (
+      {[[46, 95], [62, 94], [54, 85]].map(([cx, cy], i) => (
         <g key={i}>
-          <ellipse cx={cx} cy={cy + 2} rx="10" ry="5" fill={PAL.yellowShade} />
-          <ellipse cx={cx} cy={cy} rx="10" ry="5" fill={PAL.yellow} />
-          <ellipse cx={cx} cy={cy} rx="5.5" ry="2.6" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
+          <circle cx={cx + 0.8} cy={cy + 1.8} r="8" fill={PAL.yellowShade} />
+          <circle cx={cx} cy={cy} r="8" fill={PAL.yellow} />
+          <circle cx={cx} cy={cy} r="4.4" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
         </g>
       ))}
       {/* Falling coins */}

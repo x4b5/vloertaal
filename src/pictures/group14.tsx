@@ -802,8 +802,8 @@ export default {
           </g>
         );
       }))}
-      {/* Covering hand, held flat over the keys from the right */}
-      <Hand pose="open" x={114} y={54} rotate={-80} scale={0.84} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      {/* Covering hand, its finger on a key */}
+      <Hand pose="point" x={100} y={108} rotate={-34} scale={0.74} arm={40} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
     </g>
   ),
 

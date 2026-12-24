@@ -247,8 +247,8 @@ export default {
       <rect x="10" y="73" width="82" height="8" rx="2" fill={PAL.mist} />
       <path d="M22 77H50" stroke={PAL.red} strokeWidth="3.4" />
       <path d="M24 74L30 60M48 74L42 60" stroke={PAL.redLight} strokeWidth="2.4" />
-      <Hand pose="hold" x={108} y={74} rotate={-68} scale={0.66} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={24} />
       <Carton x={70} y={72} s={0.5} />
+      <Hand pose="hold" x={104} y={66} rotate={-80} scale={0.66} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={50} />
     </g>
   ),
 

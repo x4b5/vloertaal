@@ -6,7 +6,7 @@ export default {
   'w.bedrijfsregels': '~Yi&[t@qzuvvuzs%q~X[s;q*nxpumtmsYqPsLq~WisSqionnoiqbsIq~WEtLujxnwq~X4s',
   'w.beveiligerspas': '~X7sxt57:.7r~Xt~WoxpxsuutxoxW!N:kvsu9q%tyvwzsws1r~Xwp*s;oymvKt~WkqWskoopmjqlscp~WJtMtntpyo]rrnmpon~Wj~Wkpltmun',
   'w.brutoloon': '~Zh+tstytv0ustqtjtpuo0pspqplqurxttpxrxstpxrxstqxrxttqxrxttpxrxstpxrxttpxsxstqxrxttpxq#pwlwjvjtathqgpbkEtJpSrlnokrXsPq~WEsNtkwnwq$q_t*pytvw2p%r5t4wwqtpuh',
-  'w.doorwerken': '~YYt:qwutvq*pwnsLrnoporPsn .<1tzvxyuzxpyr~Xvs<q<ssetnvpwu(#swqulyb2vtsus8vruur]s-q.quot~WZrt#qtpsUsKp~WqtpqqpsiBrnpqnsJqouo2iwp~X3rvvr+vqtenlnkoopnqltnrnlpplsnxpsjwhwnxntoup3sws22tu+gwqtstur3(bvssur4xnrNpmre~WbtnqArWqmok0gygrhnlknlpislviwmzn',
+  'w.doorwerken': '~YYt:qwutvq*pwnsLrnoporPsn .<1tzvxyuzxpyr~Xvs<q<ssetnvpzw!9uwrupvW7vtsus8vruur]s;q*quotkr~Wmrx#qtqrMtJp~Wfsop0Nritpsownvrvv4j1qrnnlnkooomrmtnrnlpplsnxpsjwhwnxntowp5t32tu+gwqtstur3%cvqtssur4xnrNpmre~WbtnqArWqmok0kwiuhpknmlmiqhwgwnzm',
   'w.fase': '~YY+xsvvtwtssupuosqyow3wttu2t2o2rxoxpspqq*qzxvtv8tqUtnup!r)q6svustr.s;q8qumu~WZroqnsMqOtnqnsMpOsnqpnqSulvq~X8srVtnwp3rsUtiqenoponbrksiujvoypsonlrnontptl',
   'w.huisgenoot': '~Yf+zt#9zxtetnuq3qvstwr.@)zyvxpwnuYtq-s-q-xwuxu6q3ls~WkqTtDp~WmtTqpqqjuZvjwnqZtRqPrYXrmopmtm!b$b%Y%c5f',
   'w.huismeester': '~X/%xszvxyt1qye2nrf.pystwnwsxj1lvmtq4sws58;J4fvqvs0zrktnupzrwusuq%8778turtowosgrr,s.q!quou~WVrt6s6otWsMp~WotlqqouXmqcjdfomnhqgsi1Vqnspvkwqqhukrntorlvnrotowq2Ponqatmvnxo ~X0~Ymowmutvrupypspvl%zw51sr8ltkrjlloioppmpktmrllq ~Yd~Yrr8o4n1nxszxu0tq~Wb',

@@ -9,7 +9,7 @@ export default {
   'w.temperaturen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The toddler (child.tsx): head and shoulders, its ear to the thermometer */}
-      <ChildBust x={73} y={131} scale={1.05} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.green, PAL.greenShade]} expr="neutral" look={[-1, 0]} />
+      <ChildBust x={72} y={126} scale={0.92} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.green, PAL.greenShade]} expr="neutral" look={[-1, 0]} />
       {/* The ear thermometer: tip at the ear, body, screen */}
       <path d="M40 60L50 62L50 70L40 72Z" fill={PAL.paperShade} />
       {/* A grey depth edge, so the white body reads on the white card */}

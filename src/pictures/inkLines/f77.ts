@@ -22,6 +22,6 @@ export default {
   'w.tassencontrole': '~YN<5r3u2oyr3t1vxvyyw0v3r5qzl468$,uwrvpwnultnqnoZUt>u/pxqsmtnr~WZqHtLpWskpppqlsawPtUspwqpnspxquIyZ1bxkyn7l ~YP~Xudufxg0lzl6o6s9wrtNuntkwpvrvstytttvq-zrqZsowoyqoiqjteui0h',
   'w.tegoedbon': '~Ze[urvutvu82~YMqvpvntisPtJxAvnqnmoqnupxpsPtQvmpnipJmQl~Wkrmumwp%p*nuruxvsvosmvp&q~X:g',
   'w.terugbrengen': '~X+o&rtsrwp9r9.j5s3uxgvotsut5-rtqvntNzmqomwflplqftS1q0ovpsqsxytvr0w0s1vttuqxvrwrtsrss/t.r(LtOpPspprUvLrWtp4qtdtjvmqkzcrqnpporXnNrXtp ~Zn~X;xrtsstl9str~Xzs-q)ps~WdsUqoqomreq~WZsaontmkUsptq/q~Xvt ~X2~YXr5/ssmskmuornpmroq',
-  'w.uitpakken': '~X^o/srwwzw/uwqusts;:q;tusqhcrnoqnso9Vzkuqxu#)twpvnterq(xoutsti0r4pxoultr[q+qtF&oqJp~WptHqopqpqatMqUgOsptq/r/qmSupxqqUrisoqoumxpqntnrjvhrm',
+  'w.uitpakken': '~X=o:tstq%pumtx1v7vzquty:q;tusqhcrnoqnso9Vzkuqxu#)twpvnterq(xoutsti0r4pxoultr:q(qtF&oqJp~WptHqopqpqatMqUgOsptq/r/qmSupxrsjqotmwpqntnqkxgrqnpqorjoatp',
   'w.winkelwagen': '~X4~Xrvsutuxqtoxkvrs~X&r(q:s:qxutwk$d~X4pvos~WCqEtsxvo@s~X:qvustqvntarRsYq~Wnroz~X$q~Xxtuutvusuwswpvptltmqnvktkpnnpksm~WXqsvpwmwosmqnukujoonpksmopomlUoWiBgOtljsnqnoqnskvn ~X4~X<t22qqh ~Y{~X<dsrzys3rsh ~ZM~X;r2+rsqsi ~X;~X<t09srqri ~YR~X<r1+rsrqh ~Yt~X=r09rri ~YS~YIt39rqf ~X8~YIu2yrrh ~Yt~YIs38qrg ~YJ~YJbrs1sr7sqg ~Y-~YIr28srf ~ZM~YIr25rrquh ~X^~Ycpss27rtrpf ~Y.~Ycpsr27rsrsori ~YV~Ycs36qsrqh ~ZL~Ycq32qth ~X#~Yds10spg ~Yv~Yds16srg ~X^~Ywu27rqg ~Y!~Ywbsr0sr6s ~Y,~Yvr37qsh ~X(~Ywqsu0xrrh ~YX~Ywr26qsrqi ~ZK~Ywr1xrsqtj',
 } as Record<string, string>;

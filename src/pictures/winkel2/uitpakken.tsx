@@ -24,7 +24,8 @@ export default {
           <path d="M0 0H120V53H13L18 66H0Z" />
         </clipPath>
         <g clipPath={`url(#${id})`}>
-          <Move kind="from" dy={28}>
+          <Move kind="from" dy={20}>
+            <g transform="translate(0 14)">
             <Shade color={PAL.redShade} opacity={1} at={[60, 34, 6, 18]}>
               <rect x="36" y="18" width="22" height="30" rx="3" fill={PAL.red} />
             </Shade>
@@ -32,7 +33,8 @@ export default {
             <rect x="36" y="27" width="22" height="11" fill={PAL.white} />
             <path d="M40 32.5H54" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
             <Shine d="M39 22V44" width={2.4} opacity={0.5} />
-            <Hand pose="hold" x={47} y={2} rotate={180} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+            <Hand pose="hold" x={47} y={2} rotate={180} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={40} />
+            </g>
           </Move>
         </g>
         <Arrow from={[98, 58]} to={[98, 16]} color={PAL.sky} width={8} head={14} />

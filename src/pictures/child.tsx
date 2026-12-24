@@ -404,7 +404,7 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const bw = B.bw;
   const by = coat ? hipY + 4.4 : hipY + 1.6;
   // The torso: small sloping shoulders, a little wider at the belly for a toddler, small corners
-  const torso = `M-3.6 ${r1(shY - 0.8)}L${r1(-sw + 1)} ${r1(shY)}Q${r1(-sw - 0.6)} ${r1(shY + 0.6)} ${r1(-sw - 0.4)} ${r1(shY + 2.6)}Q${r1(-bw + 1)} ${r1((shY + by) / 2)} ${r1(-bw)} ${r1(by - 1.6)}Q${r1(-bw)} ${r1(by)} ${r1(-bw + 1.6)} ${r1(by)}H${r1(bw - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw)} ${r1(by - 1.6)}Q${r1(bw - 0.4)} ${r1((shY + by) / 2)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw - 1)} ${r1(shY)}L3.6 ${r1(shY - 0.8)}Z`;
+  const torso = `M-3.4 ${r1(shY - 2.2)}L${r1(-sw + 1)} ${r1(shY)}Q${r1(-sw - 0.6)} ${r1(shY + 0.6)} ${r1(-sw - 0.4)} ${r1(shY + 2.6)}Q${r1(-bw + 1)} ${r1((shY + by) / 2)} ${r1(-bw)} ${r1(by - 1.6)}Q${r1(-bw)} ${r1(by)} ${r1(-bw + 1.6)} ${r1(by)}H${r1(bw - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw)} ${r1(by - 1.6)}Q${r1(bw - 0.4)} ${r1((shY + by) / 2)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw - 1)} ${r1(shY)}L3.4 ${r1(shY - 2.2)}Z`;
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
   const topRim = rimOf(c);
   const head = (

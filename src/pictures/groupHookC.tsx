@@ -170,7 +170,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Clock cx={26} cy={22} r={8} hour={8} minute={0} />
       <Ground cx={80} cy={106} rx={32} ry={4} />
       <House x={80} y={104} s={1.3} />
-      <Bust who="bram" x={80} y={127} scale={0.36} />
+      <Bust who="bram" bare trui={[PAL.red, PAL.redShade]} x={80} y={127} scale={0.36} />
     </g>
   ),
 

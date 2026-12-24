@@ -19,8 +19,8 @@ export default {
         <Motion x={90} y={72} dir={-10} spread={70} n={3} len={7} gap={5} color={PAL.sky} width={3.2} />
       </Move>
       {/* What the other side says */}
-      <Bubble x={74} y={12} w={38} h={28} tail="left">
-        <Dots cx={93} cy={26} gap={9} r={3.4} />
+      <Bubble x={79} y={6} w={38} h={28} tail="left">
+        <Dots cx={98} cy={20} gap={9} r={3.4} />
       </Bubble>
     </g>
   ),

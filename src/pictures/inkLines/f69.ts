@@ -11,7 +11,7 @@ export default {
   'w.kerntemperatuur': '~Y@4xrwvtvrxf)ovmuk6+x6y2z02x5t4r&o5m0h0gycwauEpWtbrepThlnmmlfodrSudyd1fzl4l6n#n+q#rzZpmrl3Run',
   'w.kwaliteitsdienst': '~Y;~X-*svttw1rxsy0svr~X6s-p%owluJquv76vtstqtpsJqcspprmjks3ptpsCp~WRsopsetbuiyk1orosnziulpapPubvjyjynwp4qyu0xy1w5s4p9m#wz2yswvqr~WVsHsnuoxp1ssm',
   'w.lotnummer': '~X!?^s&q=swswvtxuvswr~X?y1u4q6l7-#vzrvowmunskofhaensfwfsgogmEt~WqqkponpmnmqksHq~WGsWtkyn',
-  'w.naspoelen': '~X7u6s3wzuzyy24qusrvn+0~X2%w:700w2wvvzruqxlwlskofwYvgseqWncnTihkigojrnjtnrotnqosnnkqpvevpqqpnWrpuq4qvu6m9pytvv3k5ow~WjoWtnmnjnjqgrmpnmrnvm ~ZU~ZGurwttttvrxnxvqwruutvqwouotnroqooqkvmoslsmprwqvkukqnltlunyqvtqktnuo',
+  'w.naspoelen': '~X7u6s3wzuzyy24qusrvn+1~X2&x-600w2wvvzruqxlwlskofwYvgseqWncnTihkigojrnjtnrotnqosnnkqpvevpqqpnWrpuq4qvu6m9pytvv3k3py~WhoXtnmnjnjqgrmpnmrnvm ~ZU~ZGurwttttvrxnxvqwruutvqwouotnroqooqkvmoslsmprwqvkukqnltlunyqvtqktnuo',
   'w.omdoos': '~Zx=tts[qtT6s/q)s*p8K&~WjqJtAqoponqZtQqPsctp8hsdspuq8plQsntq~Xts~X,qtsstu9qVsp',
   'w.portie': '~YN~YL:q8t+u7w6x0x10w1t0q5n1j0fyR2bvVtArephpQhgmfglhqisdvizh+g8k9m',
   'w.prikthermometer': '~Yw+yr1w~X5~X/v2q1xzqxP)ntnrppllkrhnWYg3Z4Y/a6H:otkqri3d8d9Z(V5d6decaYnlqkslwk4g4d',

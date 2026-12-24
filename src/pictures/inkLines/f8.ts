@@ -18,7 +18,7 @@ export default {
   'w.verplichtveld': '~Yf!~Xstwsuutws~X!0vrisnupvpwttut33mvsvwrxqvjxxuuwrxnxntpqhmp4pumumoopqnshhwr~X&pxptluirHq~WksSqbrlpopqnqKsNq~WEsKtltpxp&q_t',
   'w.vierenzeventig': '~Y+~X4*s#rzuyyuwsxq~X)s#p1mxmukt~V!t~WhqjnmmojqmsVq~WPtjumwn3n:q~Xvs',
   'w.volgendeweek': '~X99vrvuu0)s,p[srntmupuqxuu0&ryuwxv0s&q~X?s;q+nzjyjtcrbq~V/sMqhpklojqMsNqNr~WTvjykzo$rslso',
-  'w.voornaam': '~YF~X-vsvqws1vxwxyvysxuwrvswqvsw.o~Xrjuswtvvtyt&v9qvqwoumuQtatsvquqxwxtvy2xwstpuixbrmmlmornmq4ptVsMp~WmteqpqrpsgqpuWvhvnwp6n7ltaljmroqppqpsmnomgrnpnsmqouf0dyk1m ~Yp~Yym8i5t1zt1u',
+  'w.voornaam': '~YF~X-vsvqyt0vwvxyvysxuwrvsxuoxp*p!m/pzsusuvu3w@p0ountauRtsvqurvoupv6(uyqxptmuZrnnhjoqpoq5ptVsMp~WmteqpqrpsgqpuWvhvnwp6n7ltaljmroqppqpsmnomgrnpnsmqouf0dyk1m ~Yv~Yrlvm/i5t17w2uwpmnolpV',
   'w.vorigeweek': '~X99vrvuu0)s,p[srntmupuqxuu0&ryuwxv0s&q~X?s;q+nzjyjtcrbq~V/sMqhpklojqMsNqNr~WTvjykzo$rslso',
   'w.week': '~X+@vrvutz~Xrs~Xxruitpvqvsuttwrv&r0vvwuyswq~X@s;nzkxhtar~WLqOtNpWshpklojqisLqOr~Wkwizmxp%rti',
   'w.zevenenveertig': '~Y+~X4*s#rzuyyuwsxq~X)s#p1mxmukt~V!t~WhqjnmmojqmsVq~WPtjumwn3n:q~Xvs',

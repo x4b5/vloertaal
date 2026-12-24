@@ -186,9 +186,9 @@ export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
   'w.voornaam': () => (
     <g>
-      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.1, y: 106.0, rotate: 0, scale: 0.54, elbow: [96, 124], under: (
+      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 85, y: 100, rotate: 0, scale: 0.54, elbow: [94, 121], under: (
         <>
-      <NameCard x={67} y={62} w={46} h={30} band={PAL.red} rot={-8} />
+      <NameCard x={70} y={56} w={46} h={30} band={PAL.red} rot={-8} />
         </>
       ) }]} />
     </g>
@@ -403,7 +403,7 @@ export default {
   'w.ophalen': () => (
     <g>
       <Ground cx={56} cy={106} rx={48} ry={4} />
-      <House x={88} y={104} w={22} />
+      <House x={82} y={104} w={32} />
       <Move kind="from" dx={-40} once>
         {/* The parent (Jada), walking, her near hand down to the child's */}
         <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
