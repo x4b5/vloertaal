@@ -1,4 +1,4 @@
-import { langzaam } from './echt/klein';
+import { langzaam } from './echt/eerste';
 import type { JSX } from 'react';
 import { Greep } from './greep';
 import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';

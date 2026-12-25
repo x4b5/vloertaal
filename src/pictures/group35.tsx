@@ -1,4 +1,4 @@
-import { trap } from './echt/werkvloer';
+import { trap } from './echt/eerste';
 import type { JSX } from 'react';
 import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';

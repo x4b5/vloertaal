@@ -1,6 +1,6 @@
 import { ExclaimMark, Move, PAL } from '../kit';
 import { doos } from './achterkant';
-import { prisma, stang, vel } from './bouw';
+import { stang, vel } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Pt, type Teken } from './teken';
 
@@ -192,30 +192,6 @@ export const kraan = () => (
     </g>
   </g>
 );
-
-/* ---- Stairs ---- */
-
-export const trap = teken('trap', (p) => {
-  const [n, d, h, b] = [6, 58, 46, 170];
-  const r = kijk(n * d, b, n * h + 120, { hoek: 38, neer: 14, ver: 1700 }, [16, 464, 430]);
-  const [mx, my] = r((n * d) / 2, b / 2, 0);
-  p.grond(mx, my + 10, 220, 46, 0.4);
-  const om: Pt[] = [[0, 0], [0, n * h]];
-  for (let i = 0; i < n; i++) om.push([(i + 1) * d, (n - i) * h], [(i + 1) * d, (n - i - 1) * h]);
-  // The rail at the back, the steps, the yellow edges, the rail at our side
-  const leuning = (y: number, c: string) => {
-    for (const i of [0, 2.5, 5]) stang(p, r, [[i * d + 30, y, Math.ceil(n - i) * h], [i * d + 30, y, (n - i) * h + 96]], 8, c);
-    stang(p, r, [[18, y, (n - 0) * h + 106], [n * d - 14, y, h + 98]], 13, c);
-  };
-  leuning(b - 10, tint(STAAL, -0.25));
-  prisma(p, r, om, 0, b, '#b9c2c7');
-  for (let i = 0; i < n; i++) {
-    const [x, z] = [(i + 1) * d, (n - i) * h];
-    vel(p, r, [[x - 15, 0, z + 1], [x, 0, z + 1], [x, b, z + 1], [x - 15, b, z + 1]], '#f4c531');
-    vel(p, r, [[x + 1, 0, z], [x + 1, b, z], [x + 1, b, z - 8], [x + 1, 0, z - 8]], '#c18f12');
-  }
-  leuning(10, STAAL);
-});
 
 /* ---- The level and the hot pan ---- */
 

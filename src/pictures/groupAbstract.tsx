@@ -1,4 +1,4 @@
-import { straal, Vol } from './echt/snijden';
+import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Box, Bubble, CalPage, Clock, Cross, CurveArrow, Dots, ExclaimMark, PAL, QuestionMark, Shine, Tick } from './kit';
 import { Bust } from './bust';
