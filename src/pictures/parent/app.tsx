@@ -1,3 +1,4 @@
+import { gymtas } from '../echt/figspul3';
 import { boom } from '../echt/groen';
 import { schoolbus } from '../echt/voertuigen';
 import { Zon } from '../echt/vast';
@@ -6,7 +7,7 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child } from '../child';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shine } from '../kit';
 import { stukken } from '../echt/textiel';
 
 /** A sneaker from the side, toe right, its heel at (x, y) on the floor; `c` is the upper [colour, shade]. */
@@ -137,14 +138,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={52} ry={4} />
       {/* The drawstring bag: the cords make the carrying loop above it and run down its sides to the corners */}
-      <path d="M32 12L16 36L12 94M32 12L48 36L52 94" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
-      <Shade color={PAL.redShade} opacity={1} at={[56, 66, 12, 40]}>
-        <path d="M18 36Q32 32 46 36L51 92Q51 96 47 96H17Q13 96 13 92Z" fill={PAL.red} />
-      </Shade>
-      <path d="M16 38Q24 30 32 32Q40 30 48 38Q40 34 32 36Q24 34 16 38Z" fill={PAL.redShade} />
-      <circle cx="16" cy="37" r="2.6" fill={PAL.slate} />
-      <circle cx="48" cy="37" r="2.6" fill={PAL.slate} />
-      <Shine d="M20 46V62" width={2.6} opacity={0.4} />
+      {gymtas()}
       {/* The T-shirt and the shorts */}
       <g transform="translate(55 2) scale(.47)">{stukken.sportshirt()}</g>
       <g transform="translate(57.5 47) scale(.42)">{stukken.sportbroek()}</g>
