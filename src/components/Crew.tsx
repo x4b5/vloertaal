@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 
 /** Raise it when public/welkom/*.svg changes, so a phone does not keep the old drawing. */
-const V = 2;
+const V = 3;
 
 /** From back to front: who stands where (src/dev/WelkomArt.tsx). `ogen`: how often they blink. */
 const CREW = [['amina', '5.1s'], ['henk', '4.7s'], ['jada', '3.8s'], ['bram', '4.2s']] as const;

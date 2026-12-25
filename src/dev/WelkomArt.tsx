@@ -68,6 +68,47 @@ function huis(p: Teken, x: number, w: number, top: number, kleur: string, soort:
   for (let y = top + 24; y < 760; y += 76) for (let i = 0; i < ramen; i++) raam(p, x + stap * (i + 0.5) - b / 2, y, b, 46);
 }
 
+/**
+ * The mill, as the tall town mills in Holland are (the owner, 25 December 2026: "die molen klopt niet"):
+ * eight-sided, so three sides show, each with its own light; a brick foot, a gallery all round, a
+ * thatched body that curves in, and a cap like a boat upside down that the sails' shaft comes out of.
+ * It stands free of the houses. The shaft is at (300, 212), on the sheet at (300, 330); a sail is as long as the body is high.
+ */
+function molen(p: Teken) {
+  const voet: [number, number][] = [[222, 214], [262, 258], [338, 342], [378, 386]];
+  const vlak = ['#c98564', '#ad664c', '#754133'];
+  // The brick foot
+  for (let i = 0; i < 3; i++) {
+    const [[a, c], [b, d]] = [voet[i], voet[i + 1]];
+    p.v(`M${a} 506H${b}L${d} 790H${c}Z`, p.lin(a, 0, b, 0, [0, tint(vlak[i], 0.08)], [1, tint(vlak[i], -0.1)]), () => p.l(rijen(520, 13, a - 10, b + 10), '#5f3328', 1.2, { o: 0.3, cap: 'butt' }));
+  }
+  p.l('M262 512L258 790M338 512L342 790', '#5f3328', 2, { o: 0.4 });
+  raam(p, 287, 560, 26, 44);
+  // The beams that turn the cap, behind the body
+  p.l('M222 240H378', '#5a4530', 9).l('M226 242L252 420M374 242L348 420', '#6d553b', 6);
+  // The thatch: three sides that curve in, with a cut edge above the gallery
+  const riet = ['#b89c74', '#97794f', '#5b4931'];
+  const top = [256, 280, 320, 344]; const onder = [218, 260, 340, 382]; const bocht = [246, 275, 325, 354];
+  for (let i = 0; i < 3; i++) {
+    const [t, u, k, l, m, n] = [top[i], top[i + 1], bocht[i], bocht[i + 1], onder[i], onder[i + 1]];
+    p.v(`M${t} 250H${u}C${l} 340 ${l + (n - l) * 0.3} 420 ${n} 494H${m}C${k + (m - k) * 0.3} 420 ${k} 340 ${t} 250Z`, p.lin(m, 0, n, 0, [0, tint(riet[i], 0.1)], [1, tint(riet[i], -0.1)]), () => {
+      let d = '';
+      for (let y = 262; y < 494; y += 9) for (let x = m - 4 + ((y * 7) % 11); x < n + 8; x += 11) d += `M${x} ${y}l${(i - 1) * 2} 8`;
+      p.l(d, '#3d2f1e', 1.4, { o: 0.3, cap: 'butt' }).p(`M${m - 6} 480H${n + 6}V496H${m - 6}Z`, '#33271a', { o: 0.3 });
+    });
+  }
+  raam(p, 290, 318, 20, 28);
+  raam(p, 288, 402, 24, 34);
+  // The gallery: brackets, the deck and its railing
+  p.l('M190 508L228 556M236 510L250 556M364 510L350 556M410 508L372 556', '#6d553b', 6);
+  p.p('M180 496L214 488H386L420 496V507H180Z', p.lin(0, 488, 0, 507, [0, '#f3ead9'], [1, '#a8967a']));
+  p.l('M182 496V466M206 496V466M232 496V466M260 496V466M288 496V466M312 496V466M340 496V466M368 496V466M394 496V466M418 496V466M180 466H420', '#efe4d0', 4).l('M181 481H419', '#efe4d0', 2.4);
+  // The cap, with the painted board under the shaft
+  p.p('M246 254C244 214 262 172 300 158C338 172 356 214 354 254C330 264 270 264 246 254Z', p.lin(246, 158, 354, 258, [0, '#a08c70'], [0.45, '#6f5d47'], [1, '#382d22']));
+  p.p('M264 248C264 216 276 190 300 178C324 190 336 216 336 248Z', p.lin(264, 0, 336, 0, [0, '#4f7a62'], [1, '#2c4a3b'])).l('M282 246V196M300 246V180M318 246V196', '#213a2e', 1.8, { o: 0.6 });
+  p.p('M258 240Q300 256 342 240V254Q300 270 258 254Z', '#f3ead9').l('M264 249Q300 263 336 249', '#b4503c', 3);
+}
+
 const lucht = teken('welkom-lucht', (p) => {
   // The low morning sun, soft at its edge
   p.e(720, 420, 420, 420, p.rad(720, 420, 420, 420, [0, '#ffd9a0', 0.95], [0.55, '#fbbf7d', 0.75], [0.86, '#f6b071', 0.55], [1, '#f6b071', 0]));
@@ -78,23 +119,7 @@ const lucht = teken('welkom-lucht', (p) => {
   wolk(960, 176, 0.5);
 
   huis(p, 24, 118, 452, '#b4654a', 'trap');
-  huis(p, 142, 100, 520, '#c99a63', 'klok');
-  // The mill: a brick foot, a thatched body that narrows, a gallery and the cap
-  p.p('M286 790L300 470H420L434 790Z', p.lin(286, 0, 434, 0, [0, '#c78462'], [0.45, '#a9624a'], [1, '#6f3d31']));
-  p.l(rijen(486, 14, 296, 424), '#6f3d31', 1.3, { o: 0.35 });
-  p.v('M300 470L324 226H396L420 470Z', p.lin(300, 0, 420, 0, [0, '#b79a72'], [0.4, '#8f7452'], [1, '#54432f']), () => {
-    let riet = '';
-    for (let y = 236; y < 470; y += 11) riet += `M290 ${y}Q360 ${y + 9} 430 ${y}`;
-    p.l(riet, '#4a3a28', 1.6, { o: 0.32 });
-    p.p('M372 226H396L420 470H384Z', '#2f2418', { o: 0.2 });
-  });
-  raam(p, 349, 300, 20, 28);
-  raam(p, 347, 386, 24, 32);
-  p.p('M282 462H438V474H282Z', p.lin(0, 462, 0, 474, [0, '#f3ead9'], [1, '#bca98a']));
-  p.l('M286 462V440M312 462V440M338 462V440M364 462V440M390 462V440M416 462V440M434 462V440M284 440H436', '#efe4d0', 4);
-  p.l('M296 474L306 500M424 474L414 500M330 474L334 498M390 474L386 498', '#8a6a48', 5);
-  p.p('M316 230Q318 176 362 170Q402 174 404 230Q360 242 316 230Z', p.lin(316, 170, 404, 236, [0, '#8a7a66'], [0.5, '#5f5244'], [1, '#342c25']));
-  p.p('M314 228Q360 242 406 228L404 238Q360 250 316 238Z', '#f3ead9');
+  p.g(LAAG, () => molen(p));
 
   huis(p, 442, 112, 432, '#a8553f', 'hals');
   huis(p, 554, 104, 356, '#d0a878', 'klok');
@@ -123,16 +148,23 @@ const lucht = teken('welkom-lucht', (p) => {
   }
 });
 
-/** The four sails, round (360, 206): lattice and cloth. */
+/** The mill is lower than it was drawn (the owner: "veel te hoog"): its cap is level with the gables. */
+const LAAG = 'translate(36 143.4) scale(.88)';
+
+/** The four sails, round (300, 330), square to each other: the long pole, the lattice behind it with the
+ *  cloth on it, and the narrow wind board before it. They turn to the left, as mills do. */
 const wieken = teken('welkom-wieken', (p) => {
   for (const hoek of [0, 90, 180, 270]) {
-    p.g(`rotate(${hoek + 18} 360 206)`, () => {
-      p.p(blok(366, 26, 34, 132), p.lin(366, 0, 400, 0, [0, '#f2e4c8'], [1, '#d2bd97']), { o: 0.92 });
-      p.l('M366 26H400V158H366M377 26V158M389 26V158M366 44H400M366 62H400M366 80H400M366 98H400M366 116H400M366 134H400M366 152H400', '#6b5339', 2.6, { cap: 'butt' });
-      p.p('M355 206L357 16H363L365 206Z', p.lin(355, 0, 365, 0, [0, '#a07b52'], [1, '#5a4129']));
+    p.g(`${LAAG} rotate(${hoek} 300 212)`, () => {
+      p.p('M302 20H331V166H302Z', p.lin(302, 0, 331, 0, [0, '#f6ead1'], [1, '#d8c49e']), { o: 0.94 });
+      let d = 'M331 20V166M316 20V166';
+      for (let y = 20; y <= 167; y += 14.6) d += `M300 ${y.toFixed(1)}H331`;
+      p.l(d, '#6b5339', 2.4, { cap: 'butt' });
+      p.p('M297 20L289 24V160L297 166Z', p.lin(289, 0, 297, 0, [0, '#b99468'], [1, '#8a6a45']));
+      p.p('M295 212L297 12H303L305 212Z', p.lin(295, 0, 305, 0, [0, '#a07b52'], [1, '#5a4129']));
     });
   }
-  p.e(360, 206, 14, 14, p.rad(355, 200, 18, 18, [0, '#b8b0a4'], [1, '#4a443d']));
+  p.p(blok(286, 198, 28, 28, 5), p.lin(286, 198, 314, 226, [0, '#8d8579'], [1, '#3d3831']), { t: `${LAAG} rotate(45 300 212)` }).e(300, 330, 8, 8, p.rad(297, 326, 11, 11, [0, '#d8d0c2'], [1, '#5a534a']));
 });
 
 /** Every layer of the start screen, by the name of its file. */
