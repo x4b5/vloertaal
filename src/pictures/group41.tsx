@@ -1,3 +1,4 @@
+import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
 import { meetlint } from './echt/werkplaats';
 import { balk } from './echt/werkplaats';
@@ -171,31 +172,7 @@ export default {
 
   // "de keet": the site cabin — a blue cabin like a container, on blocks, with a white door, a
   // step and a window.
-  'w.keet': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="18" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <rect x="86" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={0.7} at={[112, 66, 16, 50]}>
-        <rect x="10" y="36" width="100" height="62" rx="3" fill={PAL.blue} />
-      </Shade>
-      <path d="M54 46V94M104 46V94M60 82H98M60 88H98" stroke={PAL.blueShade} strokeWidth="1.8" strokeLinecap="round" />
-      <rect x="7" y="30" width="106" height="10" rx="3" fill={PAL.navy} />
-      {/* Door and step */}
-      <rect x="20" y="50" width="26" height="48" rx="2" fill={PAL.paper} />
-      <rect x="39" y="50" width="7" height="48" rx="2" fill={PAL.paperShade} />
-      <rect x="23" y="55" width="13" height="13" rx="2" fill={PAL.ice} />
-      <rect x="36" y="74" width="3" height="8" rx="1.5" fill={PAL.slate} />
-      <rect x="16" y="97" width="34" height="6" rx="2" fill={PAL.steel} />
-      {/* Window */}
-      <rect x="60" y="50" width="40" height="26" rx="3" fill={PAL.paper} />
-      <rect x="63.5" y="53.5" width="33" height="19" rx="1.5" fill={PAL.ice} />
-      <path d="M80 53.5V72.5" stroke={PAL.paper} strokeWidth="3" />
-    </g>
-  ),
-
-  // "het afval": the waste — a full, tied rubbish bag with broken wood and pieces of stone
-  // lying beside it.
+  'w.keet': () => keet(),
   'w.afval': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={50} ry={4.5} />

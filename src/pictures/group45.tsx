@@ -1,3 +1,4 @@
+import { doekstapel } from './echt/gerei';
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
@@ -155,23 +156,7 @@ export default {
   ),
 
   // "de doek": the cloth — a grey microfibre cloth, folded: three soft layers with round folds, a stitched hem on top.
-  'w.doek': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      {/* The side and the top of the folded pile */}
-      <polygon points="90 54 108 34 108 79 90 99" fill={PAL.steel} stroke={PAL.steel} strokeWidth="4" strokeLinejoin="round" />
-      <polygon points="14 54 90 54 108 34 32 34" fill={PAL.paper} stroke={PAL.paper} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M24 49H86L96 38" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeDasharray="4 3.6" strokeLinecap="round" strokeLinejoin="round" />
-      {/* The front: three folded layers, each with a round fold */}
-      <rect x="12" y="52" width="80" height="49" rx="7" fill={PAL.line} />
-      <rect x="12" y="52" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <rect x="12" y="69" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <rect x="12" y="86" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <Shine d="M20 58H44" width={3} opacity={0.9} />
-    </g>
-  ),
-
-  // "de spons": the sponge — a thick tan block full of holes, a dark scouring pad on top.
+  'w.doek': () => doekstapel(),
   'w.spons': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={48} ry={4} />

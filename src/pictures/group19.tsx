@@ -1,3 +1,4 @@
+import { ziekenhuis } from './echt/gebouwtjes';
 import { Slag } from './kitMeer';
 import { Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
@@ -204,30 +205,7 @@ export default {
 
   // "het ziekenhuis": the hospital — a tall white building with rows of windows, a wide glass
   // entrance and a big red cross on a sign at the top
-  'w.ziekenhuis': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Shade color={PAL.mist} opacity={1} at={[112, 66, 14, 50]}>
-        <rect x="14" y="34" width="92" height="72" rx="3" fill={PAL.paper} />
-      </Shade>
-      <rect x="14" y="34" width="92" height="5" rx="2" fill={PAL.paperShade} />
-      {[0, 1].map((r) =>
-        [0, 1, 2, 3].map((c) => (c === 1 || c === 2) && r === 1 ? null : (
-          <rect key={`${r}${c}`} x={21 + c * 21} y={46 + r * 22} width="15" height="13" rx="2" fill={PAL.sky} />
-        )),
-      )}
-      <rect x="44" y="72" width="32" height="34" rx="2" fill={PAL.skyShade} />
-      <path d="M60 74V106" stroke={PAL.ice} strokeWidth="2" />
-      <rect x="40" y="8" width="40" height="32" rx="6" fill={PAL.redShade} transform="translate(0 3)" />
-      <rect x="40" y="8" width="40" height="32" rx="6" fill={PAL.white} />
-      <path d={plus(60, 24, 12, 8.5)} fill={PAL.red} stroke={PAL.red} strokeWidth="2" strokeLinejoin="round" />
-    </g>
-  ),
-
-  // "gevaarlijk": dangerous (style B, 2 December 2026) — a skull and crossbones (danger to life) on a
-  // white plate framed with black-and-yellow hazard stripes. Not a triangle with "!" any more: that is
-  // "pas op" (group3), and the two stand together in the unit's mix lesson. Not "giftig" either (the
-  // red diamond of the hazard symbol on a can, src/pictures/veilig2).
+  'w.ziekenhuis': () => ziekenhuis(),
   'w.gevaarlijk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <HazardPlate x={14} y={14} w={92} b={11} />

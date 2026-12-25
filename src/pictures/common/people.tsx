@@ -1,3 +1,4 @@
+import { overhemd } from '../echt/textiel';
 import { lapStof } from '../echt/ambacht';
 import { tranenHenk } from '../echt/bijmensen';
 import { boeket } from '../echt/buiten';
@@ -234,14 +235,5 @@ export default {
   'w.bruin': () => <Verfplas kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
   'w.jurk': jurk,
-  'w.hemd': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M44 14L60 24L76 14L98 24L112 84L96 88L88 52V108H32V52L24 88L8 84L22 24Z" fill={PAL.ice} />
-      <path d="M76 14L98 24L112 84L96 88L88 52V108H78V30Z" fill={PAL.blueLight} />
-      <path d="M44 14L60 26L48 38L38 18ZM76 14L60 26L72 38L82 18Z" fill={PAL.white} stroke={PAL.blueLight} strokeWidth="1.6" />
-      <path d="M60 28V108" stroke={PAL.blueShade} strokeWidth="1.8" />
-      {[44, 60, 76, 92].map((y) => <circle key={y} cx="60" cy={y} r="2.8" fill={PAL.navy} />)}
-      <path d="M68 50H82V60Q75 66 68 60Z" fill={PAL.blueLight} stroke={PAL.blueShade} strokeWidth="1.4" />
-    </g>
-  ),
+  'w.hemd': () => overhemd(),
 } as Record<string, () => JSX.Element>;

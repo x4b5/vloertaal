@@ -1,3 +1,4 @@
+import { nachtpost } from './echt/gebouwtjes';
 import { Thermometer } from './echt/thermometer';
 import { Maan, Munt } from './echt/vast';
 import { fietslamp } from './echt/werkplaats';
@@ -205,23 +206,9 @@ export default {
   // door, lit up at night under the moon
   'w.huisartsenpost': () => (
     <g>
-      <Ground cx={58} cy={106} rx={44} ry={4} />
       <Maan x={92} y={22} r={13} />
       <Sparkle x={72} y={14} r={4.5} color={PAL.yellowLight} />
-      {/* Building */}
-      <Shade color={PAL.navyShade} opacity={1} at={[98, 74, 12, 40]}>
-        <rect x="14" y="40" width="88" height="66" rx="4" fill={PAL.navy} />
-      </Shade>
-      <path d="M8 44L58 22L108 44Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="5" strokeLinejoin="round" />
-      {/* Lit windows and door */}
-      <rect x="22" y="58" width="18" height="16" rx="3" fill={PAL.yellowLight} />
-      <rect x="76" y="58" width="18" height="16" rx="3" fill={PAL.yellowLight} />
-      <rect x="48" y="70" width="20" height="36" rx="3" fill={PAL.yellowShine} />
-      <rect x="58" y="70" width="10" height="36" rx="2" fill={PAL.yellowLight} />
-      <circle cx="63" cy="89" r="1.8" fill={PAL.yellowShade} />
-      {/* Cross sign above the door */}
-      <circle cx="58" cy="52" r="11" fill={PAL.white} />
-      <path d="M58 45V59M51 52H65" stroke={PAL.red} strokeWidth="5.2" strokeLinecap="round" />
+      {nachtpost()}
     </g>
   ),
 

@@ -326,3 +326,6 @@ export const washandje = teken('washandje', (p) => {
   ])
     p.e(x, y, r, r, p.rad(x - r * 0.3, y - r * 0.35, r * 1.25, r * 1.25, [0, '#ffffff'], [0.6, '#e6f4fb'], [1, '#8fc4e0'])).e(x - r * 0.35, y - r * 0.4, r * 0.25, r * 0.2, '#ffffff');
 });
+
+/** The shirt: light blue cotton with a stiff collar, buttons and a breast pocket. */
+export const overhemd = teken('overhemd', (p) => bovenstuk(p, { c: '#8fc3e6', sluit: 'knopen', hals: 'kraag', zakken: 'borst' }));
