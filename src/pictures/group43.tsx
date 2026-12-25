@@ -5,6 +5,7 @@ import { Pose, PoseFrame, poseParts } from './poses';
 import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';
 import { tillift } from './echt/heffen';
+import { soft } from './licht';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -142,8 +143,8 @@ export default {
           cheeks under it */}
       <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'side', x: 79, y: 90, rotate: -58, scale: 0.77, elbow: [92, 124], under: (
         <OnBust x={54} y={128} scale={0.92}>
-          <ellipse cx="50.4" cy="69.6" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
-          <ellipse cx="73.4" cy="68" rx="3" ry="4.4" fill={PAL.leaf} opacity=".75" />
+          <ellipse cx="50.4" cy="68.6" rx="9.5" ry="9" fill={soft(PAL.leaf)} opacity=".8" />
+          <ellipse cx="71" cy="67" rx="5" ry="8" fill={soft(PAL.leaf)} opacity=".8" />
         </OnBust>
       ) }]} />
       <path d="M90 24Q95 18 100 24T110 24M92 36Q96 31 100 36T108 36" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
