@@ -14,7 +14,7 @@ export default {
       {tilbandAchter()}
       {/* Henk hangs in it, sitting, seen from the side */}
       <Pose who="henk" x={45} y={76} s={0.98} lean={-10} tilt={6} expr="pleased" thighFront
-        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, PAL.steelDark, PAL.slate]}
+        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, '#5d6a76', PAL.slate]}
         near={[[21, -5], [24, 15]]} far={[[19, -4.4], [21, 15]]}
         nearArm={[[3, -12], [13, -9]]} farArm={[[2, -13], [15, -10]]} />
       {/* The sling: behind his back, under his seat and his thighs */}

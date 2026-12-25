@@ -1,3 +1,4 @@
+import { vriesdeur } from './echt/slotronde2';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { pakje } from './echt/allerlei';
 import { huisdeur } from './echt/allerlei';
@@ -53,24 +54,6 @@ function Barcode({ x, y, h }: { x: number; y: number; h: number }) {
       })}
     </g>
   );
-}
-
-/** A plain six-armed snowflake, centred on (x, y). */
-function Snowflake({ x, y, r, color = PAL.white, width = 4 }: { x: number; y: number; r: number; color?: string; width?: number }) {
-  const arms = Array.from({ length: 3 }, (_, k) => {
-    const a = (k * Math.PI) / 3 + Math.PI / 2;
-    return `M${x - Math.cos(a) * r} ${y - Math.sin(a) * r}L${x + Math.cos(a) * r} ${y + Math.sin(a) * r}`;
-  }).join('');
-  const tips = Array.from({ length: 6 }, (_, k) => {
-    const a = (k * Math.PI) / 3 + Math.PI / 2;
-    const px = x + Math.cos(a) * r * 0.62;
-    const py = y + Math.sin(a) * r * 0.62;
-    const l = r * 0.28;
-    const a1 = a + 0.7;
-    const a2 = a - 0.7;
-    return `M${px + Math.cos(a1) * l} ${py + Math.sin(a1) * l}L${px} ${py}L${px + Math.cos(a2) * l} ${py + Math.sin(a2) * l}`;
-  }).join('');
-  return <path d={arms + tips} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />;
 }
 
 export default {
@@ -216,21 +199,7 @@ export default {
 
   // "de vriescel": the freezer room — a thick ice-blue door with icicles along the top, a big
   // snowflake and frost at the bottom
-  'w.vriescel': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={44} ry={4} />
-      <rect x="14" y="12" width="92" height="94" rx="6" fill={PAL.slate} />
-      <Shade color={PAL.sky} opacity={0.9} at={[100, 60, 16, 60]}>
-        <rect x="20" y="18" width="80" height="88" rx="4" fill={PAL.ice} />
-      </Shade>
-      {/* Icicles along the top */}
-      <path d="M20 18H100V24L94 38L88 24L80 34L72 24L64 44L56 24L48 34L40 24L32 40L26 24L20 30Z" fill={PAL.white} />
-      <Snowflake x={52} y={66} r={20} color={PAL.white} width={4.4} />
-      {/* Handle */}
-      <rect x="84" y="54" width="9" height="30" rx="4.5" fill={PAL.slateDark} />
-      <path d="M20 100Q28 94 36 100Q44 94 52 100Q60 94 68 100Q76 94 84 100Q92 94 100 100V106H20Z" fill={PAL.white} />
-    </g>
-  ),
+  'w.vriescel': () => vriesdeur(),
 
   // "de sieraden": the jewellery — a gold ring with a stone and a watch
   'w.sieraden': () => ringEnHorloge(),

@@ -1,3 +1,6 @@
+import { smalrek } from './echt/mensspul';
+import { leegschap } from './echt/slotronde3';
+import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
 import { JAS } from './leven/vreemde';
@@ -126,42 +129,13 @@ export default {
   // "uitverkocht": sold out — a shop shelf with nothing on it but the price strips, and a red cross.
   'w.uitverkocht': () => (
     <g>
-      <Ground cx={60} cy={107} rx={48} ry={4} />
-      <rect x="16" y="14" width="88" height="92" rx="3" fill={PAL.mist} />
-      <rect x="92" y="14" width="12" height="92" rx="3" fill={PAL.line} opacity=".55" />
-      <rect x="12" y="12" width="6" height="95" rx="2" fill={PAL.slate} />
-      <rect x="102" y="12" width="6" height="95" rx="2" fill={PAL.slateDark} />
-      <ShelfBoard x={14} y={38} w={92} />
-      <ShelfBoard x={14} y={68} w={92} />
-      <ShelfBoard x={14} y={97} w={92} />
-      <Cross x={60} y={56} r={21} />
+      {leegschap()}
+      <Cross x={60} y={58} r={17} />
     </g>
   ),
 
   // "het magazijn": the stockroom — a doorway with its roller door rolled up; behind it racks with boxes.
-  'w.magazijn': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={52} ry={4} />
-      {/* The wall and the dark room behind the doorway */}
-      <Shade color={PAL.line} opacity={1} at={[112, 60, 12, 60]}>
-        <rect x="10" y="12" width="100" height="95" rx="4" fill={PAL.mist} />
-      </Shade>
-      <rect x="22" y="22" width="76" height="85" fill={PAL.slate} />
-      {/* Racks with boxes */}
-      <rect x="35" y="56" width="20" height="16" rx="1.5" fill={PAL.card} />
-      <rect x="58" y="60" width="24" height="12" rx="1.5" fill={PAL.cardShade} />
-      <rect x="35" y="83" width="24" height="17" rx="1.5" fill={PAL.cardShade} />
-      <rect x="62" y="80" width="20" height="20" rx="1.5" fill={PAL.card} />
-      <rect x="28" y="48" width="5" height="59" fill={PAL.blue} />
-      <rect x="86" y="48" width="5" height="59" fill={PAL.blueShade} />
-      <rect x="28" y="72" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      <rect x="28" y="100" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      {/* The roller door, rolled up */}
-      <rect x="22" y="22" width="76" height="20" fill={PAL.paper} />
-      <path d="M22 28.5H98M22 35H98" stroke={PAL.line} strokeWidth="1.8" />
-      <rect x="22" y="40" width="76" height="6" rx="1.5" fill={PAL.yellow} />
-    </g>
-  ),
+  'w.magazijn': () => loodsgang(),
 
   // "de tas": the bag — one purple shopping bag with two rope handles.
   'w.tas': () => (
@@ -312,12 +286,10 @@ export default {
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
         {/* The shelf unit with tins */}
-        <rect x="4" y="16" width="44" height="89" rx="2" fill={PAL.mist} />
+        {smalrek()}
         <Tin x={8} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
         <Tin x={21} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-        <ShelfBoard x={2} y={43} w={48} strips={2} />
         <Tin x={8} y={56} w={11} h={17} />
-        <ShelfBoard x={2} y={73} w={48} strips={2} />
         {/* The camera up in the corner, looking down at him */}
         <path d="M114 8V18H106" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
         <g transform="rotate(32 100 20)">

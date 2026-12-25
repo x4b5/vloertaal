@@ -116,6 +116,31 @@ Draw these once, so they are the same everywhere; do not make a second one in a 
 A thing drawn for one of the first topics goes in `echt/eerste.tsx` or a file of its own: a file that one of the first
 groups imports comes whole with the first screen.
 
+### One level for every picture (25 December 2026)
+
+The owner: "je ziet nog teveel dat het opgebouwd is door standaard vormen", "realistischer zonder dat de tekening te
+complex wordt", "niets mag zweven", "vooral de poppetjes, vooral de handen". Check a picture at 220 px or more.
+
+- **No standard shapes that you can see.** A plain circle, a rounded bar or a row of equal curls reads as made up. Give a
+  thing its own outline, and scatter grain, curls or grit (`(i * 0.618) % 1`), never in rows or chains.
+- **Nothing floats.** A thing stands on its shadow (`p.grond`), hangs from something, or is in a hand. A lock goes through
+  what it locks, water comes out of the crack, a shovel stands in the heap.
+- **Parts of a machine show how it works**, seen from the same corner: no flat gear on the side of a solid block.
+- **Hands**: `stang` for fingers round a pole or handle, `vel` and `velduim` for a sheet of paper (the thumb in front, the
+  fingers behind), `rand` for the edge of a tray or box. The thumb is short: it ends at the first joint of the index
+  finger, its tip is flat and a little wider than round, and it starts low at the wrist. With a phone it stays behind it.
+- **Faces**: eyes halfway down the head, so not a high forehead; brows close above the eyes; the mouth no wider than from
+  pupil to pupil; an ear from brow to nose with its folds. No single hairs that stick out.
+- **Speech balloon** (`Bubble`): a short tail, the balloon close to the mouth of the one who talks.
+- **Children** are `Child`, `ChildBust` and `KindArm` (their arm), a baby is `baby.tsx`: not a small grown-up.
+- **Clothes are not metal**: `stof.ts` makes the greys of `PAL` (steel, silver, line) shine. For grey cloth take
+  `'#8a96a1'` or `'#5d6a76'`.
+- **Bank notes** are `Biljet` (`echt/biljet.tsx`), brickwork is `metselwerk`, corridors, warehouses and bedrooms are in
+  `echt/gangen.tsx`, doors and stairs in `echt/vakdingen.tsx`, everyday things in `echt/dagding.tsx` and
+  `echt/slotronde.tsx` to `slotronde4.tsx`, small things beside people in `echt/mensspul.tsx`.
+- **Small files for the first topics**: `echt/buis.tsx` and `echt/sleutel.tsx` stand alone, because an import from a big file
+  there makes the first screen too large. The limits are in `scripts/bundle-size.mjs`; do not raise them.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.
@@ -376,7 +401,7 @@ styles are in `index.html`; after a change: `npm run splash`).
   (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
   under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
   carer, a hand from off the card) stays a `Hand`.
-- **The hanging bust** (sample sheet, 6 December 2026, `BUST_HANG` in `src/pictures/bust.tsx`): the
+- **The hanging bust** (sample sheet, 6 December 2026, `src/pictures/bustBody.tsx`): the
   bust has sloping shoulders, a narrower torso (about 80 wide with its arms at scale 1, not 101) and two
   sleeved upper arms hanging along its sides by default. A `reach` arm replaces the hanging arm on
   its side; `arms` (body language) keeps the old shoulders. Never draw a separate hand or forearm on

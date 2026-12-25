@@ -302,7 +302,7 @@ export default {
       {/* Phone in his hand, with a fishing line and hook */}
       <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
       <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />
-      <Hand pose="hold" x={68} y={104} scale={0.5} skin={SKIN.henk} sleeve={[PAL.steel, HOOD_SHADE]} />
+      <Hand pose="hold" x={68} y={104} scale={0.5} skin={SKIN.henk} sleeve={['#8a96a1', HOOD_SHADE]} />
       <path d="M70 70Q78 30 96 22V44" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       <BankCard x={80} y={50} w={30} />
       <path d="M96 42V52Q96 58 101 56" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />

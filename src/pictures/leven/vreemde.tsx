@@ -47,7 +47,7 @@ export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm =
 /** What a stranger wears when he is not at the office (a customer, a passer-by): a jumper in this colour and its shade. */
 export const TRUI: [string, string] = [PAL.clay, PAL.clayShade];
 /** The thief's and the robber's dark jacket. */
-export const JAS: [string, string] = [PAL.steelDark, PAL.slate];
+export const JAS: [string, string] = ['#5d6a76', PAL.slate];
 
 /** The same head with the hood up: his face in the opening, the cloth round it (its colour and shade). */
 export function Capuchon({ c: [c, shade], expr = 'neutral', emotion, gaze }: { c: [string, string]; expr?: Expr; emotion?: Gevoel; gaze?: [number, number] }) {

@@ -1,3 +1,5 @@
+import { vloed } from '../echt/slotronde4';
+import { wervelwind } from '../echt/slotronde2';
 import { Blad } from '../zitten';
 import { noodtas } from '../echt/spulletjes';
 import { uitslaandeVlam } from '../echt/achter';
@@ -11,13 +13,6 @@ import { Motion, Ground, PAL } from '../kit';
 import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
 
-/** Rows of waves over the bottom of the card, from y down. */
-const Water = ({ y }: { y: number }) => (
-  <g strokeLinecap="round">
-    <path d={`M8 ${y}Q15 ${y - 6} 22 ${y}T36 ${y}T50 ${y}T64 ${y}T78 ${y}T92 ${y}T106 ${y}L112 ${y - 2}V110H8Z`} fill={PAL.sky} />
-    <path d={`M14 ${y + 13}Q20 ${y + 8} 26 ${y + 13}T38 ${y + 13}M56 ${y + 16}Q62 ${y + 11} 68 ${y + 16}T80 ${y + 16}M88 ${y + 10}Q94 ${y + 5} 100 ${y + 10}`} fill="none" stroke={PAL.ice} strokeWidth="3" />
-  </g>
-);
 /** A tin with a band. */
 const Tin = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
   <g><path d={`M${x} ${y - 28}H${x + 24}V${y}Q${x + 12} ${y + 5} ${x} ${y}Z`} fill={PAL.silver} /><path d={`M${x} ${y - 22}H${x + 24}V${y - 5}Q${x + 12} ${y} ${x} ${y - 5}Z`} fill={c} /><path d={`M${x + 18} ${y - 22}H${x + 24}V${y - 5}L${x + 18} ${y - 3.4}Z`} fill={sh} /><ellipse cx={x + 12} cy={y - 28} rx="12" ry="4" fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4" /></g>
@@ -79,12 +74,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       {/* The whirlwind: one funnel, with the wind round it */}
-      <path d="M54 12Q82 4 112 12Q113 28 100 44Q96 58 92 70Q92 84 84 100Q80 104 79 98Q82 84 77 70Q76 56 64 42Q52 28 54 12Z" fill={PAL.steel} />
-      <path d="M112 12Q113 28 100 44Q96 58 92 70Q92 84 84 100Q88 80 86 66Q90 46 100 28Q104 20 112 12Z" fill={PAL.steelDark} />
-      <path d="M57 22Q78 31 102 23M66 38Q80 45 94 39M74 54Q83 59 91 54M78 69Q84 73 89 70M81 83H86" fill="none" stroke={PAL.mist} strokeWidth="3.6" />
+      {wervelwind()}
       <g transform="rotate(-15 26 106)"><House x={34} y={106} w={44} /></g>
-      <path d="M92 106V88L98 92L104 84L112 90V106Z" fill={PAL.clay} />
-      <path d="M44 26L62 12L70 30Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><rect x="96" y="66" width="12" height="6" rx="1" transform="rotate(28 102 69)" fill={PAL.woodShade} /><rect x="52" y="60" width="13" height="5" rx="1" transform="rotate(-30 58 62)" fill={PAL.wood} />
     </g>
   ),
 
@@ -93,8 +84,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" />
       <House x={46} y={104} w={68} />
-      <Auto kleur="#b92a21" x={92} y={94} s={0.5} spiegel />
-      <Water y={80} />
+      <Auto kleur="#b92a21" x={88} y={94} s={0.46} spiegel />
+      {vloed()}
     </g>
   ),
 

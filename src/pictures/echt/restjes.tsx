@@ -180,9 +180,9 @@ export const schoneVloer = teken('schone-vloer', (p) => {
     p.p('M316 326H424L416 424H330Z', '#d9a514', { o: 0.22 });
   });
 });
-export const dweilemmer = teken('dweilemmer', (p) => {
+const emmer = (id: string, mop: boolean) => teken(id, (p) => {
   p.gloed(376, 330, 78, 14, '#2f4a58', 0.5);
-  p.l('M300 40L352 210', '#6b3f1a', 15).l('M299 40L350 208', '#d9a56a', 10).l('M297 42L346 202', '#fbe3bd', 3).l('M296 30L306 62', '#22292e', 17).l('M294 32L303 60', '#7f8c95', 5);
+  if (mop) p.l('M300 40L352 210', '#6b3f1a', 15).l('M299 40L350 208', '#d9a56a', 10).l('M297 42L346 202', '#fbe3bd', 3).l('M296 30L306 62', '#22292e', 17).l('M294 32L303 60', '#7f8c95', 5);
   for (const x of [326, 424]) p.e(x, 326, 13, 13, '#161c20').e(x - 1, 325, 7, 7, '#8d9aa3').e(x - 1, 325, 3, 3, '#22292e');
   const d = 'M302 200H448L434 312C433 322 317 322 316 312Z';
   p.p(d, p.lin(302, 0, 448, 0, [0, '#c98f0c'], [0.18, '#ffe07a'], [0.5, '#f4bd22'], [1, '#a06c04']));
@@ -191,6 +191,14 @@ export const dweilemmer = teken('dweilemmer', (p) => {
   p.e(375, 200, 74, 17, '#a06c04').e(375, 198, 74, 16, '#ffd451').e(375, 200, 65, 12, '#5b8ba3').e(368, 202, 46, 7, '#a9d2e4');
   // The wringer and the mop's cotton strands over it
   p.p('M378 164H446L440 206H384Z', p.lin(378, 0, 446, 0, [0, '#8a5a04'], [0.4, '#f4bd22'], [1, '#8a5a04'])); for (let i = 0; i < 5; i++) p.p(`M${388 + i * 11} 172h5v26h-5z`, '#6b4604');
+  if (!mop) return;
   for (let i = 0; i < 20; i++) { const x = 320 + i * 3.4; const k = ['#f4f1e8', '#cfc9ba', '#e6e1d3', '#b7b09f'][i % 4]; p.l(`M${348 + (i - 10) * 0.7} 190C${x - 2} 188 ${x - 6} ${206 + los(i, 8)} ${x - 4 + los(i, 8)} ${222 + los(i + 7, 20)}`, k, 5.4); }
   p.p('M334 184C334 172 366 172 366 184L362 196H338Z', p.lin(334, 0, 366, 0, [0, '#1d5385'], [0.4, '#7dc0ee'], [1, '#1d5385']));
+});
+export const dweilemmer = emmer('dweilemmer', true);
+export const dweilemmerLeeg = emmer('dweilemmer-leeg', false);
+/** The cotton strands of a wet mop spread on the floor, under its blue holder at (152, 350). */
+export const mopdraden = teken('mopdraden', (p) => {
+  for (let i = 0; i < 30; i++) { const t = (i - 14.5) / 14.5; const x = 148 + t * 84 + los(i, 8); const y = 412 - Math.abs(t) * 14 + los(i + 5, 12); p.l(`M${150 + t * 16} 358C${150 + t * 40} 366 ${148 + t * 74} 380 ${x} ${y}`, ['#f4f1e8', '#cfc9ba', '#e6e1d3', '#b7b09f'][i % 4], 7); }
+  p.p('M124 348C126 330 180 330 184 348L178 366H128Z', p.lin(124, 0, 184, 0, [0, '#1d5385'], [0.4, '#7dc0ee'], [1, '#1d5385']));
 });

@@ -1,3 +1,4 @@
+import { bakjeAchter, bakjeVoor } from './echt/slotronde';
 import { glaskas } from './echt/laatste';
 import { snelheidsmeter, wijzer } from './echt/ambacht';
 import type { JSX } from 'react';
@@ -282,20 +283,14 @@ export default {
   // On the intro card it plays once and slowly (it happens once: it is saved once).
   'w.opslaan': () => (
     <g>
-      <Ground cy={106} rx={40} />
-      {/* The tray: back wall, the paper going in, then the front */}
-      <path d="M18 70H102L96 104H24Z" fill={PAL.blueShade} />
+      {bakjeAchter()}
       <g transform="rotate(-4 60 40)">
         <Move kind="from" dy={-26} once>
           <Paper x={38} y={20} w={40} h={52} lines={5} />
         </Move>
       </g>
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 92, 14, 30]}>
-        <path d="M14 78H106L98 104H22Z" fill={PAL.blue} />
-      </Shade>
-      <rect x="44" y="86" width="32" height="7" rx="3.5" fill={PAL.blueShade} />
+      {bakjeVoor()}
       <Arrow from={[98, 12]} to={[98, 52]} color={PAL.green} width={7} head={12} />
-      <Shine d="M20 82H44" opacity={0.45} width={3} />
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { dock } from '../echt/vakdingen';
 import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
@@ -177,34 +178,7 @@ export default {
   // "de dockdeur": the dock door — close up: a big blue sectional door in the grey wall, at the
   // height of a lorry floor, the black rubber bumpers on both sides under it, the dock lamp on its arm
   // and the red-green light beside it.
-  'w.dockdeur': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={54} ry={3} />
-      {/* The wall with its cladding */}
-      <Shade color={PAL.line} opacity={1} at={[124, 58, 14, 60]}>
-        <rect x="8" y="12" width="104" height="94" rx="1" fill={PAL.mist} />
-      </Shade>
-      <path d="M17 12V106M103 12V106" stroke={PAL.paperShade} strokeWidth="1.6" />
-      {/* The door in its frame */}
-      <rect x="26" y="20" width="68" height="56" fill={PAL.steelDark} />
-      <DockDoor x={29} y={22} w={62} h={54} />
-      {/* The dock plate's edge and the concrete under it */}
-      <rect x="26" y="76" width="68" height="5" fill={PAL.yellow} />
-      <path d="M32 76L36 81M44 76L48 81M56 76L60 81M68 76L72 81M80 76L84 81" stroke={PAL.ink} strokeWidth="2.4" />
-      <rect x="26" y="81" width="68" height="25" fill={PAL.paperShade} />
-      {/* The bumpers */}
-      <rect x="20" y="78" width="10" height="16" rx="1.5" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.2" />
-      <rect x="90" y="78" width="10" height="16" rx="1.5" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.2" />
-      {/* The red and green light */}
-      <rect x="11" y="30" width="11" height="20" rx="1.5" fill={PAL.slate} />
-      <circle cx="16.5" cy="35.5" r="3.2" fill={PAL.red} />
-      <circle cx="16.5" cy="44.5" r="3.2" fill={PAL.okShade} />
-      {/* The dock lamp on its arm */}
-      <path d="M104 46V34L96 28" fill="none" stroke={PAL.slate} strokeWidth="3" />
-      <path d="M90 22L101 26L97 34L87 29Z" fill={PAL.slate} />
-      <path d="M88 29.5L96.5 34" stroke={PAL.yellowLight} strokeWidth="2.6" />
-    </g>
-  ),
+  'w.dockdeur': () => dock(),
 
   // "de palletruil": the pallet exchange — two empty wooden pallets, one high on the left and one low
   // on the right, two blue arrows going round between them: you give one, you get one.

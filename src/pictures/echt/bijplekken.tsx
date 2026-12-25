@@ -140,16 +140,16 @@ export const uitslag = teken('uitslag', (p) => {
     for (let i = 0; i < n; i++) {
       const [r, a] = [Math.sqrt((i + 0.6) / n) * 0.86, i * 2.4 + x];
       const [cx, cy, k] = [x + Math.cos(a) * r * rx, y + Math.sin(a) * r * ry, 2.6 + ((i * 7) % 5) * 0.7];
-      p.p(`M${cx - k} ${cy}C${cx - k} ${cy - k * 0.9} ${cx - k * 0.2} ${cy - k * 1.1} ${cx + k * 0.6} ${cy - k * 0.8}C${cx + k * 1.3} ${cy - k * 0.2} ${cx + k} ${cy + k} ${cx} ${cy + k * 0.9}C${cx - k * 0.7} ${cy + k} ${cx - k} ${cy + k * 0.5} ${cx - k} ${cy}Z`, '#c9372c', { o: 0.85 });
-      p.e(cx - k * 0.3, cy - k * 0.35, k * 0.32, k * 0.24, '#ffd9cf', { o: 0.45 });
+      p.p(`M${cx - k} ${cy}C${cx - k} ${cy - k * 0.9} ${cx - k * 0.2} ${cy - k * 1.1} ${cx + k * 0.6} ${cy - k * 0.8}C${cx + k * 1.3} ${cy - k * 0.2} ${cx + k} ${cy + k} ${cx} ${cy + k * 0.9}C${cx - k * 0.7} ${cy + k} ${cx - k} ${cy + k * 0.5} ${cx - k} ${cy}Z`, '#c9372c', { o: 0.6 });
+      p.e(cx - k * 0.3, cy - k * 0.35, k * 0.32, k * 0.24, '#ffd9cf', { o: 0.15 });
     }
   }
 });
 /** A bump on the forehead: raised skin, red and a little blue at its edge. */
 export const buil = teken('buil', (p) => {
   p.gloed(276, 182, 46, 36, '#a8436a', 0.6);
-  p.e(276, 178, 27, 21, p.rad(268, 168, 34, 28, [0, '#fbd3c2'], [0.4, '#ef9a86'], [0.8, '#cf5a4c'], [1, '#a8436a', 0.8]));
-  p.l('M256 190C264 202 288 202 297 188', '#8a3350', 3.4, { o: 0.6 }).l('M262 170C266 163 272 161 278 161', '#ffffff', 4, { o: 0.75 });
+  p.e(276, 178, 27, 21, p.rad(268, 168, 34, 28, [0, '#f8cdb8'], [0.5, '#eba08c'], [0.85, '#cf6a5c'], [1, '#b0566a', 0.6]));
+  p.l('M256 190C264 202 288 202 297 188', '#8a3350', 3.4, { o: 0.6 }).l('M262 170C266 163 272 161 278 161', '#ffffff', 3, { o: 0.4 });
 });
 /** A grape that shoots out. */
 export const druif = teken('druif', (p) => {

@@ -1,3 +1,4 @@
+import { vloervlak } from './echt/vakdingen';
 import { duimstok, houtblok } from './echt/maten';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine, type Pt } from './kit';
@@ -102,23 +103,7 @@ export default {
 
   // "de oppervlakte": the area — a floor seen straight from above, its whole surface hatched in blue, with
   // a dimension arrow along its length and one along its width: length times width is the area.
-  'w.oppervlakte': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The floor, its hatched surface */}
-      <rect x="14" y="16" width="80" height="64" rx="1" fill={PAL.ice} />
-      <g stroke={PAL.sky} strokeWidth="2">
-        {Array.from({ length: 9 }, (_, i) => {
-          const k = 14 + i * 16;
-          return <path key={k} d={`M${Math.max(14, k - 64)} ${16 + Math.min(64, k - 14)}L${Math.min(94, k)} ${16 + Math.max(0, k - 94)}`} />;
-        })}
-      </g>
-      <rect x="14" y="16" width="80" height="64" rx="1" fill="none" stroke={PAL.navy} strokeWidth="3" />
-      {/* Length (under it) and width (beside it) */}
-      <path d="M16 94H92M104 18V78" stroke={PAL.slate} strokeWidth="3.4" />
-      <path d="M22 89L15 94L22 99M86 89L93 94L86 99M99 24L104 17L109 24M99 72L104 79L109 72" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
-      <path d="M14 86V102M94 86V102M98 16H112M98 80H112" stroke={PAL.line} strokeWidth="1.6" />
-    </g>
-  ),
+  'w.oppervlakte': () => vloervlak(),
 
   // "de inhoud": the volume — the same block, but solid and filled, built up of sky-blue unit cubes
   // (a grid on its three faces: length times width times height), with three orange measuring arrows

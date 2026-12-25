@@ -1,3 +1,4 @@
+import { vluchtstrook } from '../echt/slotronde2';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -72,19 +73,7 @@ export default {
   // "de vluchtstrook": the hard shoulder — a motorway seen from behind, running away to the top: two
   // lanes with a dashed line between them, then the solid line, and right of it the narrow emergency
   // lane, lit yellow.
-  'w.vluchtstrook': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <rect x="6" y="12" width="108" height="96" rx="2" fill={PAL.green} />
-      <path d="M6 108L46 12H74L114 108Z" fill={PAL.steelDark} />
-      {/* The hard shoulder */}
-      <path d="M87.5 108L66.9 12H74L114 108Z" fill={PAL.yellow} opacity=".9" />
-      {/* The lines */}
-      <path d="M12 108L47.6 12" stroke={PAL.white} strokeWidth="2.4" />
-      <path d="M46 108L56.4 12" stroke={PAL.white} strokeWidth="2.6" strokeDasharray="10 9" strokeLinecap="butt" />
-      <path d="M84 108L66.2 12" stroke={PAL.white} strokeWidth="4" />
-      <path d="M108.4 108L73.4 12" stroke={PAL.white} strokeWidth="2" opacity=".8" />
-    </g>
-  ),
+  'w.vluchtstrook': () => vluchtstrook(),
 
   // "de vangrail": the guardrail — a grey steel crash barrier running away along the edge of the road:
   // its W profile (two ridges, a groove between) shows at the near end, the beam bolted to posts with

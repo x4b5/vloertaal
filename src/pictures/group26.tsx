@@ -1,3 +1,4 @@
+import { hefarmen, hefpalen } from './echt/slotronde';
 import { staafOpBlok, vonken, slijptol } from './echt/klusspul';
 import { rugHoofd, rugLijf } from './echt/achter';
 import { kabel } from './echt/huisraad';
@@ -114,18 +115,11 @@ export default {
   // On the intro card: the car goes up on the lift, then the arrow, once and slowly (the car goes up: it happens once).
   'w.hefbrug': () => (
     <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* Posts with feet */}
-      <rect x="10" y="20" width="10" height="86" rx="2" fill={PAL.blue} />
-      <rect x="16" y="20" width="4" height="86" fill={PAL.blueShade} />
-      <rect x="6" y="100" width="18" height="6" rx="2" fill={PAL.blueShade} />
-      <rect x="100" y="20" width="10" height="86" rx="2" fill={PAL.blue} />
-      <rect x="106" y="20" width="4" height="86" fill={PAL.blueShade} />
-      <rect x="96" y="100" width="18" height="6" rx="2" fill={PAL.blueShade} />
+      {hefpalen()}
       {/* On the intro card the arms and the car go up the posts from the floor */}
       <Move kind="slow" dy={34} once>
         {/* Lift arms under the car */}
-        <rect x="14" y="58" width="92" height="6" rx="2" fill={PAL.slate} />
+        {hefarmen()}
         <Auto kleur="#b92a21" x={61} y={65} s={0.72} />
       </Move>
       {/* Going up (on the intro card it comes at the end, so it is not over the car going up) */}

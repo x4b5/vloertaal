@@ -136,7 +136,7 @@ export default {
       <path d="M28 81Q28 79 31 79H61Q65 79 65 83Q65 87.6 61 87.6H33Q28.6 87.6 28 81Z" fill={LEATHER[0]} />
       <path d="M29 84.6H64.8Q64 87.6 61 87.6H33Q30 87.6 29 84.6Z" fill={LEATHER[1]} />
       <Pose who="henk" x={43} y={74.6} s={1.15} expr="pleased" thighFront
-        clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.steelDark, PAL.slate]}
+        clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, '#5d6a76', PAL.slate]}
         wear={<>
           <path d="M-1.6 -77.4L4 -60L8 -77.4Z" fill={PAL.white} />
           <path d="M3 -76.6H5.8L6.6 -64L4.2 -60.4L2.2 -64.6Z" fill={PAL.red} />

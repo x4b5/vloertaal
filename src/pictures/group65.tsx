@@ -1,6 +1,8 @@
+
+import { cilinder, winkelhaak } from './echt/vakdingen';
 import { geo, gradenboog } from './echt/maten';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, r1, type Pt } from './kit';
+import { PAL, Shine, r1, type Pt } from './kit';
 
 /**
  * Word pictures, group 65 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -41,15 +43,12 @@ export default {
   // "de hoek": the angle — a navy L (two bars at a right angle) with a green arc in its corner. The navy rim
   // for the dark card (docs/tekenstijl.md, 5 December 2026).
   'w.hoek': () => {
-    const L = 'M23 16H29Q34 16 34 21V80H99Q104 80 104 85V91Q104 96 99 96H23Q18 96 18 91V21Q18 16 23 16Z';
     const arc = 'M66 80A32 32 0 0 0 34 48';
     return (
       <g strokeLinejoin="round">
-        <path d={L} fill={PAL.navyShade} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" transform={DEPTH} />
-        <path d={L} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
+        {winkelhaak()}
         <path d={arc} fill="none" stroke={PAL.leafShade} strokeWidth="7" strokeLinecap="round" transform="translate(0 3)" />
         <path d={arc} fill="none" stroke={PAL.leaf} strokeWidth="7" strokeLinecap="round" />
-        <Shine d="M23.5 23V64" width={3.4} opacity={0.5} />
       </g>
     );
   },
@@ -85,17 +84,7 @@ export default {
   },
 
   // "de cilinder": the cylinder — a red round block, a light top, its hidden bottom edge dashed.
-  'w.cilinder': () => (
-    <g>
-      <Ground cx={60} cy={95} rx={36} ry={5} />
-      <Shade color={PAL.redShade} opacity={1} at={[96, 60, 20, 60]}>
-        <path d="M32 28V88A28 9 0 0 0 88 88V28Z" fill={PAL.red} />
-      </Shade>
-      <ellipse cx="60" cy="28" rx="28" ry="9" fill={PAL.redLight} />
-      <path d="M32 88A28 9 0 0 1 88 88" fill="none" stroke={PAL.redLight} strokeWidth="3" strokeDasharray="5 5" strokeLinecap="round" />
-      <Shine d="M39 44V76" width={4} opacity={0.55} />
-    </g>
-  ),
+  'w.cilinder': () => cilinder(),
 
   // "het parallellogram": the parallelogram — a flat yellow shape, taller than wide, leaning right.
   'w.parallellogram': () => {

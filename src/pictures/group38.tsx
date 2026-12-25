@@ -1,8 +1,9 @@
+import { halvedagblad } from './echt/slotronde3';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
 import { CurveArrow } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Move, PAL } from './kit';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -14,16 +15,6 @@ import { Box, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
  * "Opbouwen" and "halve dagen" are memory pictures ('hook', intro card only): stacks of boxes
  * that grow, and a week of days that are each half filled. "Herstellen" has no picture.
  */
-
-/** A rounded day cell of the week: the left half filled (worked), the right half free. */
-function HalfDay({ x, y, s = 22 }: { x: number; y: number; s?: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={s} height={s} rx="4" fill={PAL.mist} />
-      <path d={`M${x + 4} ${y}H${x + s / 2}V${y + s}H${x + 4}A4 4 0 0 1 ${x} ${y + s - 4}V${y + 4}A4 4 0 0 1 ${x + 4} ${y}Z`} fill={PAL.orange} />
-    </g>
-  );
-}
 
 export default {
   // "licht werk": light work — Amina, at ease, holds a small box up on one hand; short lines
@@ -92,22 +83,5 @@ export default {
 
   // "halve dagen": half days — a wall calendar of one week: every day is only half filled in
   // (a memory picture: you work half of each day).
-  'w.halvedagen': () => (
-    <g>
-      <rect x="12" y="26" width="96" height="76" rx="9" fill={PAL.paperShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[116, 64, 14, 50]}>
-        <rect x="12" y="22" width="96" height="76" rx="9" fill={PAL.white} />
-      </Shade>
-      <path d="M12 31A9 9 0 0 1 21 22H99A9 9 0 0 1 108 31V40H12Z" fill={PAL.red} />
-      <path d="M80 22H99A9 9 0 0 1 108 31V40H80Z" fill={PAL.redShade} opacity=".6" />
-      <rect x="34" y="14" width="6" height="16" rx="3" fill={PAL.slate} />
-      <rect x="80" y="14" width="6" height="16" rx="3" fill={PAL.slate} />
-      <HalfDay x={22} y={48} />
-      <HalfDay x={49} y={48} />
-      <HalfDay x={76} y={48} />
-      <HalfDay x={35} y={74} />
-      <HalfDay x={63} y={74} />
-      <Shine d="M20 34Q20 28 26 28" width={3.5} opacity={0.6} />
-    </g>
-  ),
+  'w.halvedagen': () => halvedagblad(),
 } as Record<string, () => JSX.Element>;

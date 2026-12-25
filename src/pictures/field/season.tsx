@@ -1,3 +1,4 @@
+import { aardbeibed, strohoed } from '../echt/mensspul';
 import { Munt } from '../echt/vast';
 export { Munt as Coin } from '../echt/vast';
 import type { JSX } from 'react';
@@ -72,25 +73,13 @@ function FieldPlant({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   );
 }
 
-/** A ridge of field soil from x1 to x2, its top at y, `h` high. */
-function Ridge({ x1, x2, y, h = 8 }: { x1: number; x2: number; y: number; h?: number }) {
-  return (
-    <g>
-      <path d={`M${x1} ${y + h}Q${x1} ${y} ${x1 + 8} ${y}H${x2 - 8}Q${x2} ${y} ${x2} ${y + h}Z`} fill={PAL.brown} />
-      <path d={`M${x1 + 4} ${y + 3}H${x2 - 4}`} stroke="#8a5a38" strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
 export default {
   // "de seizoenswerker": the seasonal worker (works only in the busy weeks) — Jada stands in the
   // strawberry field in a wide straw sun hat, a full box of strawberries in her hands; a ridge of
   // plants at her feet.
   'w.seizoenswerker': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ridge x1={8} x2={112} y={98} />
-      <FieldPlant x={18} y={98} />
-      <FieldPlant x={100} y={98} />
+      {aardbeibed()}
       <Ground cx={52} cy={99} rx={20} ry={2.6} />
       <Figure who="jada" x={50} y={99} s={0.88} step={0.25} expr="pleased" gaze={[1, 0]}
         near={[[10, -58], [23.4, -54]]} far={[[8, -59], [18, -56]]}
@@ -98,13 +87,7 @@ export default {
         <FruitBox x={8} y={-60} w={30} h={13} />
       </Figure>
       {/* The sun hat: a wide straw brim and a round crown with a band */}
-      <g transform="translate(50 99) scale(0.88)">
-        <path d="M-22 -90.2Q0 -97 22 -90.2Q24 -88.6 20 -87.8Q0 -91 -20 -87.8Q-24 -88.6 -22 -90.2Z" fill={PAL.cardShade} />
-        <path d="M-22 -91Q0 -98 22 -91Q24 -89.6 20 -89Q0 -92.4 -20 -89Q-24 -89.6 -22 -91Z" fill={PAL.cardLight} />
-        <path d="M-11 -93Q-11 -106 0 -106.4Q11 -106 11 -93Z" fill={PAL.cardLight} />
-        <path d="M4 -105.6Q11 -104 11 -93H5Z" fill={PAL.card} />
-        <path d="M-11 -95.6Q0 -98 11 -95.6V-93Q0 -95.4 -11 -93Z" fill={PAL.red} />
-      </g>
+      <g transform="translate(50 19.6) scale(0.88)">{strohoed()}</g>
     </g>
   ),
 

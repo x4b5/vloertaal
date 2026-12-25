@@ -4,7 +4,7 @@ import { bespoten, gewas, oogstplant } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
-import { sleutel } from './echt/alledag';
+import { sleutel } from './echt/sleutel';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';

@@ -132,3 +132,17 @@ export const mandjeVoor = teken('mandje-voor', (p) => {
   p.p('M30 222H450C458 222 460 228 458 234L454 246C452 252 448 254 442 254H38C32 254 28 252 26 246L22 234C20 228 22 222 30 222Z', p.lin(0, 222, 0, 254, [0, '#ff8f80'], [0.4, '#d5392d'], [1, '#8f1d14'])).l('M34 228H446', '#ffd3ca', 3.4, { o: 0.8 });
   for (const x of [108, 378]) p.p(blok(x - 16, 206, 32, 40, 6), '#0f1417').p(blok(x - 16, 204, 32, 40, 6), p.lin(x - 16, 0, x + 16, 0, [0, '#77858f'], [1, '#20282e'])).e(x, 226, 6, 6, '#c4ced4');
 });
+
+/** The warehouse: an aisle between two high racks full of boxes, a concrete floor with yellow lines, a pallet with boxes at the end. */
+export const loodsgang = teken('loodsgang', (p) => {
+  koker(p, '#c9d3d8', '#a3adb3');
+  p.p(blok(206, 214, 68, 92), p.lin(0, 214, 0, 306, [0, '#dfe5e8'], [1, '#aab5bc'])); for (let i = 1; i < 6; i++) p.l(`M206 ${214 + i * 15}H274`, '#8b98a1', 1.4); p.l('M206 306V214H274V306', '#f2b632', 4);
+  p.op(vloer, () => p.p('M0.3 0H0.33V1H0.3ZM0.67 0H0.7V1H0.67Z', '#f2b632'));
+  const doos = ['#d6a566', '#c08d50', '#e0b67c', '#b98247'];
+  for (const [m, d] of [[links, 0], [rechts, -0.16]] as const) p.op(m, () => {
+    p.p('M0 0.2H1V1H0Z', '#1b2126', { o: 0.72 });
+    for (let r = 0; r < 3; r++) { const y = 0.44 + r * 0.26; let u = 0.01; for (let i = 0; u < 0.93; i++) { const b = 0.1 + ((i * 7 + r * 3) % 4) * 0.022; const h = 0.13 + ((i * 5 + r) % 3) * 0.028; const k = tint(doos[(i + r) % 4], d - u * 0.12); p.p(`M${u} ${y - h}H${u + b}V${y}H${u}Z`, k).p(`M${u + b * 0.42} ${y - h}H${u + b * 0.58}V${y - h * 0.6}H${u + b * 0.42}Z`, tint(k, 0.35)).p(`M${u} ${y - h * 0.12}H${u + b}V${y}H${u}Z`, tint(k, -0.3), { o: 0.5 }); u += b + 0.012; } p.p(`M0 ${y}H1V${y + 0.034}H0Z`, tint('#ea7a1e', d)); }
+    for (const u of [0, 0.3, 0.58, 0.82, 0.97]) p.p(`M${u} 0.14H${u + 0.025}V1H${u}Z`, tint('#2c6fa8', d + 0.1)).p(`M${u - 0.004} 0.97H${u + 0.03}V1H${u - 0.004}Z`, '#f2b632');
+  });
+  p.p('M208 304H258L264 314H202Z', '#8a5a30').p(blok(208, 268, 26, 36), '#d6a566').p(blok(234, 276, 22, 28), '#c08d50').p(blok(212, 246, 26, 22), '#e0b67c').l('M221 268V278M245 276V284M225 246V254', '#f1dcb8', 4);
+});

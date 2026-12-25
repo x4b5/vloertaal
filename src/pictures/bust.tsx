@@ -97,12 +97,12 @@ export type FigureClothes = [string, string, string, string, string, string];
 const FIG_CLOTHES: Record<CharacterId | 'stranger', FigureClothes> = {
   bram: [PAL.orange, PAL.orangeShade, PAL.blue, PAL.blueShade, PAL.navy, PAL.navyShade],
   amina: [PAL.green, PAL.greenShade, PAL.green, PAL.greenShade, PAL.navyLight, PAL.navy],
-  henk: [PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.steelDark, PAL.slate],
+  henk: [PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, '#5d6a76', PAL.slate],
   jada: [PAL.yellow, PAL.yellowShade, PAL.yellow, PAL.yellowShade, PAL.blue, PAL.blueShade],
   stranger: [PAL.slate, PAL.slateDark, PAL.slate, PAL.slateDark, PAL.slateDark, '#1b2329'],
 };
 /** A colleague's work clothes: the orange vest over a grey shirt. */
-const WERK: FigureClothes = [PAL.orange, PAL.orangeShade, PAL.steelDark, PAL.slate, PAL.slate, PAL.slateDark];
+const WERK: FigureClothes = [PAL.orange, PAL.orangeShade, '#5d6a76', PAL.slate, PAL.slate, PAL.slateDark];
 
 /**
  * A cast member as a whole figure, standing or walking (style B, 2 December 2026): adult
