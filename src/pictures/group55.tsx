@@ -1,3 +1,4 @@
+import { spaanMetSpecie } from './echt/ambacht';
 import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
@@ -118,25 +119,8 @@ export default {
 
   // "de oplegspaan": the hawk — a square blue board with a big heap of grey plaster on it, standing
   // on the dark round handle under its middle.
-  'w.oplegspaan': () => (
-    <g strokeLinejoin="round">
-      <ellipse cx="62" cy="101" rx="34" ry="4.5" fill="#000" opacity=".14" />
-      {/* The handle under the board */}
-      <Shade color={PAL.slateDark} opacity={1} at={[72, 80, 6, 30]}>
-        <rect x="53" y="50" width="15" height="52" rx="7" fill={PAL.slate} />
-      </Shade>
-      <ellipse cx="60.5" cy="68.5" rx="11" ry="3" fill="#000" opacity=".2" />
-      <Slab x={15} y={66} w={60} d={50} h={5} top={PAL.blue} front={PAL.blueShade} side={PAL.navy} />
-      {/* The plaster: a big lumpy grey heap */}
-      <Shade color={PAL.slate} opacity={0.4} at={[92, 40, 15, 24]}>
-        <path d="M28 52C27 42 37 37 43 32C48 23 57 18 66 21C75 24 79 30 85 34C93 39 92 47 86 50Q57 57 28 52Z" fill={PAL.line} />
-      </Shade>
-      <Shine d="M40 39Q46 30 55 25" width={3.2} opacity={0.75} />
-    </g>
-  ),
+  'w.oplegspaan': spaanMetSpecie,
 
-  // "het spackmes": the filling knife — straight on, a very wide grey blade across the top, a dark
-  // riveted neck and an orange handle with a hanging hole pointing down.
   'w.spackmes': () => (
     <g strokeLinejoin="round">
       {/* The blade: its depth edge, then the steel with its shade on the right */}

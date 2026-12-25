@@ -1,3 +1,4 @@
+import { legeRol } from './echt/ambacht';
 import { Munt, Telefoon } from './echt/vast';
 import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
@@ -317,18 +318,7 @@ export default {
   'w.op': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The holder on the wall, and on it the bare cardboard roll: only a last torn scrap left */}
-      <g transform="translate(0 6)">
-      <rect x="10" y="22" width="16" height="42" rx="4" fill={PAL.steelDark} />
-      <path d="M22 43H108" stroke={PAL.steel} strokeWidth="8" />
-      <path d="M44 58H78V72L73 68L67 76L60 69L53 75L44 68Z" fill={PAL.white} />
-      <Shade color={PAL.cardDark} opacity={0.6} at={[64, 66, 40, 9]}>
-        <path d="M38 24H90A7 19 0 0 1 90 62H38A7 19 0 0 1 38 24Z" fill={PAL.card} />
-      </Shade>
-      <ellipse cx="90" cy="43" rx="7.4" ry="19" fill={PAL.cardLight} />
-      <ellipse cx="90.6" cy="43" rx="5" ry="15" fill={PAL.ink} />
-      <path d="M90 43H108" stroke={PAL.steel} strokeWidth="8" />
-      <path d="M52 24.6Q47 43 52 61.4M70 24.6Q65 43 70 61.4" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
-      </g>
+      {legeRol()}
       <Cross x={92} y={86} r={17} />
     </g>
   ),

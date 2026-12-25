@@ -1,3 +1,4 @@
+import { scheepsbel, belTouw } from './echt/ambacht';
 import { deurInHuis } from './echt/plekken';
 import { Huis } from './echt/huis';
 import type { JSX } from 'react';
@@ -151,17 +152,10 @@ export default {
   // On the intro card: the hand pulls down along the rope, then the bell's ringing lines appear.
   'w.aandebel': () => (
     <g>
-      <rect x="26" y="10" width="64" height="9" rx="3" fill={PAL.wood} />
-      <rect x="54" y="16" width="8" height="8" fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[82, 44, 14, 30]}>
-        <path d="M58 20C71 20 74 32 74 42C74 52 78 57 86 62H30C38 57 42 52 42 42C42 32 45 20 58 20Z" fill={PAL.yellow} />
-      </Shade>
-      <rect x="27" y="59" width="62" height="7" rx="3.5" fill={PAL.yellowShade} />
-      <Shine d="M49 28Q46 36 46 46" color={PAL.yellowShine} width={3.5} opacity={0.8} />
-      <circle cx="58" cy="70" r="5.5" fill={PAL.slate} />
+      {scheepsbel()}
       {/* The rope, pulled down by a hand */}
-      <path d="M58 72V108" stroke={PAL.card} strokeWidth="5" strokeLinecap="round" />
-      <path d="M56 78l4 3M56 85l4 3M56 92l4 3" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
+      {belTouw()}
+      
       <Move kind="from" dy={-18}>
         <Hand pose="hold" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
