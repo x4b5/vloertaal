@@ -1,3 +1,4 @@
+import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { deurBlauw, zaakje } from './echt/panden';
 import { moerOpBout } from './echt/maten';
 import { Slag } from './kitMeer';
@@ -300,23 +301,8 @@ export default {
   // "de bak": the crate — an empty green plastic crate with slots and a handle hole.
   'w.kl.bak': () => (
     <g>
-      <Ground cx={62} cy={102} rx={46} ry={5} />
-      {/* Inside, seen from above */}
-      <path d="M16 46L32 32H106L90 46Z" fill="#25622d" stroke="#25622d" strokeWidth="2" strokeLinejoin="round" />
-      {/* Right side */}
-      <path d="M90 46L106 32V86L90 100Z" fill={PAL.greenShade} stroke={PAL.greenShade} strokeWidth="2" strokeLinejoin="round" />
-      {/* Front */}
-      <rect x="16" y="46" width="74" height="54" rx="2" fill={PAL.green} />
-      <rect x="40" y="52" width="26" height="8" rx="4" fill="#25622d" />
-      {[24, 40, 56, 72].map((x) => (
-        <g key={x} fill={PAL.greenShade}>
-          <rect x={x} y="66" width="10" height="12" rx="3" />
-          <rect x={x} y="83" width="10" height="11" rx="3" />
-        </g>
-      ))}
-      <path d="M94 50V84" stroke="#25622d" strokeWidth="3" strokeLinecap="round" opacity=".5" />
-      <path d="M16 46L32 32H106" fill="none" stroke={PAL.leaf} strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" />
-      <Shine d="M20 52V62" width={2.6} opacity={0.5} />
+      {kratGroenAchter()}
+      {kratGroenVoor()}
     </g>
   ),
 

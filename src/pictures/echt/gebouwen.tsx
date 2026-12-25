@@ -20,7 +20,7 @@ function muren(p: Teken, r: Plek, l: number, b: number, h: number, kleur: string
 const voet = (p: Teken, r: Plek, l: number, b: number) => { const [x, y] = r(l / 2, b / 2, 0); p.grond(x, y + 6, l * 0.52, b * 0.22, 0.4); };
 
 /** The flats: four floors with balconies, the front door below. */
-export const flat = teken('flat', (p) => {
+const flatgebouw = (id: string, thuis: boolean) => teken(id, (p) => {
   const [l, b, h] = [250, 150, 420];
   const r = kijk(l, b, h, { hoek: 30, neer: 10, ver: 1900 }, [80, 400, 440]);
   voet(p, r, l, b);
@@ -28,7 +28,7 @@ export const flat = teken('flat', (p) => {
   p.op(zij(r, h, 0), () => {
     for (let y = 16; y < h; y += 13) p.l(`M0 ${y}H${l}`, '#a4754a', 1, { o: 0.35 });
     p.p(blok(0, 0, l, 10), '#59646c');
-    for (const y of [32, 132, 232]) for (const x of [22, 140]) raam(p, x, y, 88, 58, 3);
+    for (const y of [32, 132, 232]) for (const x of [22, 140]) { raam(p, x, y, 88, 58, 3); if (thuis && x === 22 && y === 132) p.p(blok(x, y, 88, 58), p.lin(x, y, x, y + 58, [0, '#fff6cf'], [1, '#ffc94a'])).l(`M${x + 29} ${y}V${y + 58}M${x + 59} ${y}V${y + 58}`, '#f3f5f6', 4); }
     p.p(blok(88, 332, 74, 88), '#f3f5f6').p(blok(94, 340, 62, 80), '#2b4a60').l('M125 340V420', '#f3f5f6', 4).p(blok(76, 322, 98, 9), '#59646c');
     raam(p, 14, 346, 52, 40, 2); raam(p, 184, 346, 52, 40, 2);
   });
@@ -36,12 +36,15 @@ export const flat = teken('flat', (p) => {
   // The balconies stand out before the front
   for (const z of [326, 226, 126]) for (const x of [12, 130]) {
     prisma(p, r, [[x, z], [x + 108, z], [x + 108, z - 9], [x, z - 9]], -26, 0, '#c3cdd3');
-    vel(p, r, [[x, -26, z], [x + 108, -26, z], [x + 108, -26, z + 34], [x, -26, z + 34]], '#7fa9bf', 0.62);
+    vel(p, r, [[x, -26, z], [x + 108, -26, z], [x + 108, -26, z + 34], [x, -26, z + 34]], thuis && x === 12 && z === 226 ? '#d5392d' : '#7fa9bf', thuis && x === 12 && z === 226 ? 0.9 : 0.62);
     vel(p, r, [[x + 108, -26, z], [x + 108, 0, z], [x + 108, 0, z + 34], [x + 108, -26, z + 34]], '#48697b', 0.62);
     const [q, s, t] = [r(x, -26, z + 34), r(x + 108, -26, z + 34), r(x + 108, 0, z + 34)];
     p.l(`M${q[0]} ${q[1]}L${s[0]} ${s[1]}L${t[0]} ${t[1]}`, '#39434b', 4);
   }
 });
+export const flat = flatgebouw('flat', false);
+/** The same flats, one home lit and with a red balcony. */
+export const flatThuis = flatgebouw('flat-thuis', true);
 
 /** The shop: a big window with goods, a glass door, a striped awning in front of it. */
 export const winkelpand = teken('winkelpand', (p) => {

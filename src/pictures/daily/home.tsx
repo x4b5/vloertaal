@@ -1,3 +1,4 @@
+import { flatThuis } from '../echt/gebouwen';
 import { MuntStapel } from '../echt/vast';
 import { verfMuur } from '../echt/bijdingen';
 import { burenBank, burenhuis } from '../echt/bijplekken';
@@ -31,22 +32,7 @@ function Meter({ x, y, r = 22, needle = 40 }: { x: number; y: number; r?: number
 
 export default {
   // "het appartement": the flat — a block of flats with balconies, one flat lit in yellow.
-  'w.appartement': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={44} ry={4} />
-      <rect x="22" y="12" width="76" height="95" rx="1" fill={PAL.clayLight} /><rect x="86" y="12" width="12" height="95" fill={PAL.clay} /><rect x="19" y="9" width="82" height="6" rx="1" fill={PAL.steelDark} />
-      {[0, 1, 2].map((f) => [0, 1, 2].map((c) => {
-        const x = 28 + c * 23; const y = 21 + f * 23; const lit = f === 1 && c === 1;
-        return (
-          <g key={`${f}${c}`}>
-            <rect x={x} y={y} width="17" height="13" fill={lit ? PAL.yellowLight : PAL.ice} stroke={PAL.white} strokeWidth="1.6" />
-            <rect x={x - 2} y={y + 11} width="21" height="7" fill={lit ? PAL.red : PAL.paper} /><path d={`M${x + 3} ${y + 11}V${y + 18}M${x + 8.5} ${y + 11}V${y + 18}M${x + 14} ${y + 11}V${y + 18}`} stroke={lit ? PAL.redShade : PAL.line} strokeWidth="1.4" />
-          </g>
-        );
-      }))}
-      <rect x="50" y="90" width="20" height="17" fill={PAL.slate} /><rect x="52" y="92" width="7.4" height="15" fill={PAL.ice} /><rect x="60.6" y="92" width="7.4" height="15" fill={PAL.ice} />
-    </g>
-  ),
+  'w.appartement': () => flatThuis(),
 
   // "de wachtlijst": the waiting list (memory picture) — a long list of names, yours far down in
   // yellow, and an hourglass.

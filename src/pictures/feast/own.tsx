@@ -1,3 +1,4 @@
+import { kerk } from '../echt/kratten';
 import { legeTafel } from '../echt/fabriek';
 import { Zon } from '../echt/vast';
 import { Maan } from '../echt/vast';
@@ -186,36 +187,5 @@ export default {
 
   // "de kerk": the church — a brick church with a tall pointed slate spire and a cross on top, an
   // arched door in the tower and a round window in the gable of the nave.
-  'w.kerk': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={62} cy={105} rx={48} ry={4} />
-      {/* The nave: a brick gable with a slate roof edge */}
-      <Shade color={PAL.clayShade} opacity={1} at={[104, 86, 12, 30]}>
-        <path d="M56 104V66L80 42L104 66V104Z" fill={PAL.clay} />
-      </Shade>
-      <path d="M53 68L80 41L107 68" fill="none" stroke={PAL.slate} strokeWidth="5.5" />
-      {/* The round window */}
-      <circle cx="80" cy="66" r="9" fill={PAL.clayShade} />
-      <circle cx="80" cy="66" r="7" fill={PAL.blueLight} />
-      <path d="M80 59V73M73 66H87" stroke={PAL.clayShade} strokeWidth="1.8" />
-      {/* Two tall windows in the nave */}
-      {[69, 91].map((x) => (
-        <path key={x} d={`M${x - 3.2} 96V85Q${x - 3.2} 81 ${x} 81Q${x + 3.2} 81 ${x + 3.2} 85V96Z`} fill={PAL.blueLight} />
-      ))}
-      {/* The tower */}
-      <Shade color={PAL.clayShade} opacity={1} at={[58, 76, 6, 40]}>
-        <rect x="24" y="46" width="32" height="58" fill={PAL.clay} />
-      </Shade>
-      <rect x="22" y="44" width="36" height="5" rx="1" fill={PAL.clayShade} />
-      {/* The spire, with a rim so it reads on the dark card */}
-      <path d="M23 45L40 20L57 45Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke" />
-      <path d="M40 20L57 45H46Z" fill={PAL.slateDark} />
-      {/* The cross */}
-      <path d="M40 21V9M35 13.5H45" stroke={PAL.brass} strokeWidth="3" strokeLinecap="butt" />
-      {/* The sound openings and the arched door */}
-      <path d="M35 64V57Q35 53.5 40 53.5Q45 53.5 45 57V64Z" fill={PAL.slate} />
-      <path d="M31 104V88Q31 79 40 79Q49 79 49 88V104Z" fill={PAL.brown} />
-      <path d="M40 79.5V104" stroke={PAL.ink} strokeWidth="1.4" opacity=".5" />
-    </g>
-  ),
+  'w.kerk': () => <g transform="translate(5 9) scale(.92)">{kerk()}</g>,
 } as Record<string, () => JSX.Element>;
