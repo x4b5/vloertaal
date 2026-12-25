@@ -1,3 +1,4 @@
+import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { pakje } from './echt/allerlei';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
@@ -168,23 +169,7 @@ export default {
   // "zwaar": heavy — an iron weight with a handle presses on the floor (lines pushed down)
   // A lighter rim under the handle and the weight, so the dark iron reads on the dark card
   // (docs/tekenstijl.md, 5 December 2026).
-  'w.zwaar': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={6} />
-      <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.steelDark} strokeWidth="13" strokeLinecap="round" />
-      <path d="M34 40H86L100 100H20Z" fill="none" strokeLinejoin="round" stroke={PAL.steelDark} strokeWidth="8.4" />
-      <path d="M44 42V34A16 16 0 0 1 76 34V42" fill="none" stroke={PAL.slateDark} strokeWidth="9" strokeLinecap="round" />
-      <Shade color={PAL.slateDark} opacity={1} at={[98, 74, 14, 34]}>
-        <path d="M34 40H86L100 100H20Z" fill={PAL.slate} strokeLinejoin="round" stroke={PAL.slate} strokeWidth="4" />
-      </Shade>
-      <Shine d="M36 50L30 82" opacity={0.35} width={4} />
-      <path d="M6 96L16 104M114 96L104 104" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" />
-      <Arrow from={[10, 46]} to={[10, 82]} color={PAL.sky} width={6} head={10} />
-      <Arrow from={[110, 46]} to={[110, 82]} color={PAL.sky} width={6} head={10} />
-    </g>
-  ),
-
-  // "de steekwagen": the hand truck — two boxes on a hand truck with one wheel, leaning back
+  'w.zwaar': () => kogelgewicht(),
   'w.steekwagen': steekwagen,
 
   // "de route": the route — a folded map with a dotted way from a dot to the pin
@@ -248,36 +233,8 @@ export default {
   ),
 
   // "de sieraden": the jewellery — a gold ring with a stone and a watch
-  'w.sieraden': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={48} ry={4} />
-      {/* Ring */}
-      <ellipse cx="38" cy="72" rx="24" ry="25" fill="none" stroke={PAL.yellowShade} strokeWidth="9" />
-      <ellipse cx="38" cy="70" rx="24" ry="25" fill="none" stroke={PAL.yellow} strokeWidth="8" />
-      <path d="M20 58A24 25 0 0 1 30 47" fill="none" stroke={PAL.yellowShine} strokeWidth="3" strokeLinecap="round" />
-      <path d="M30 46L38 36L46 46L38 52Z" fill={PAL.skyShade} />
-      <path d="M30 46L38 36L38 52Z" fill={PAL.ice} />
-      {/* Watch: strap and face */}
-      <rect x="76" y="20" width="18" height="84" rx="7" fill={PAL.navy} />
-      <path d="M80 30H90M80 90H90" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      <circle cx="85" cy="62" r="19" fill={PAL.steel} />
-      <circle cx="85" cy="62" r="14.5" fill={PAL.white} />
-      <path d="M85 62V53M85 62L91 65" stroke={PAL.ink} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de pleister": the plaster — one blue plaster (the kind used where food is made)
-  'w.pleister': () => (
-    <g transform="rotate(-32 60 60)">
-      <rect x="10" y="40" width="100" height="40" rx="20" fill={PAL.skyShade} transform="translate(0 3)" />
-      <rect x="10" y="40" width="100" height="40" rx="20" fill={PAL.sky} />
-      <rect x="42" y="44" width="36" height="32" rx="5" fill={PAL.ice} />
-      <path d="M22 54V56M22 64V66M30 52V54M30 60V62M30 68V70M90 54V56M90 64V66M98 58V62M84 52V54M84 68V70" stroke={PAL.skyShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M18 50Q22 44 30 43" opacity={0.6} width={3} />
-    </g>
-  ),
-
-  // "het vlees": the meat — a steak with a strip of fat and a bone, on a grey tray
+  'w.sieraden': () => ringEnHorloge(),
+  'w.pleister': () => pleistertje(),
   'w.vlees': vlees,
 } as Record<string, () => JSX.Element>;
 

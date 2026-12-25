@@ -1,4 +1,4 @@
-import { Slag } from './kitMeer';
+import { vloertegel } from './echt/huisspul';
 import type { JSX } from 'react';
 import { Pose } from './poses';
 import { Ground, PAL, Shade, Shine, r1 } from './kit';
@@ -45,20 +45,7 @@ const quad = (...p: [number, number][]) => `M${p.map(([x, y]) => `${x} ${y}`).jo
 export default {
   // "de tegel": the tile — one flat tile at an angle, the blue front and side edges showing its
   // thickness, an ice-blue face with two light streaks on the glaze.
-  'w.tegel': () => (
-    <g>
-      {/* Ground shadow, exactly as approved */}
-      <Slag d="M8.6 87.7L82.6 87.7L113.1 47.6L39.2 47.6Z" />
-      <path d="M12.3 84.7L79.5 84.7L79.5 76.9L12.3 76.9Z" fill={PAL.sky} />
-      <path d="M79.5 84.7L107.7 47.8L107.7 39.9L79.5 76.9Z" fill={PAL.skyShade} />
-      <path d="M12.3 76.9L79.5 76.9L107.7 39.9L40.5 39.9Z" fill={PAL.ice} />
-      <Shine d="M38.2 54.7L59.1 44.8" width={3.4} opacity={0.75} />
-      <Shine d="M51.4 53.5L65.6 46.7" width={2.4} opacity={0.6} />
-    </g>
-  ),
-
-  // "de tegellijm": the tile glue — a paper bag with a stitched top, a white label with a blue tile
-  // on it, and a grey heap of glue on the floor beside it.
+  'w.tegel': () => vloertegel(),
   'w.tegellijm': () => (
     <g>
       <Ground cx={60} cy={104} rx={40} ry={4.5} />

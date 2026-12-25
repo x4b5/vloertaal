@@ -1,4 +1,4 @@
-import { zaklamp } from '../echt/dagelijks';
+import { staaflamp } from '../echt/huisspul';
 import type { JSX } from 'react';
 
 export default {
@@ -6,5 +6,5 @@ export default {
   // yellow switch, a wide steel head with its lit glass on the right, and a wide yellow beam of light
   // shining out of it.
   // Once: the torch goes on (the beam fades in).
-  'w.zaklamp': zaklamp,
+  'w.zaklamp': () => staaflamp(),
 } as Record<string, () => JSX.Element>;

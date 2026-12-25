@@ -1,3 +1,4 @@
+import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
@@ -97,20 +98,7 @@ export default {
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.
-  'w.plank': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={58} cy={103} rx={46} ry={4} />
-      <polygon points="32,86 106,34 106,48 32,100" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-      <polygon points="12,74 32,86 32,100 12,88" fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
-      <polygon points="12,74 86,22 106,34 32,86" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M24 73L60 48M44 74L92 40M66 44L84 31" stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="52" cy="60" rx="4.6" ry="2.8" fill={PAL.cardDark} transform="rotate(-35 52 60)" />
-      <path d="M18 82Q22 86 19 90M25 85Q28 90 26 94" fill="none" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de schroef": the screw — one big grey screw, slanting: a flat head with a cross, a shaft
-  // with a thread, a sharp point.
+  'w.plank': () => houtplank(),
   'w.schroef': () => (
     <g>
       <Ground cx={48} cy={104} rx={26} ry={3.5} />

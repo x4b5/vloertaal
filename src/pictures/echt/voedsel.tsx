@@ -73,7 +73,7 @@ export const rijstkom = teken('rijstkom', (p) => {
 /** Scrambled egg in a steel tray: soft curds, no two alike, a serving spoon in it. */
 export const roereiBak = teken('roerei-bak', (p) => {
   const r = kijk(440, 270, 80, { hoek: 26, neer: 34, ver: 1600 }, [14, 466, 420]);
-  grond(p, r, 214, 135, 440, 290);
+  grond(p, r, 440, 270, 236, 80);
   kist(p, r, [14, 12, 0], 412, 246, 66, '#97a3ab');
   p.op(bovenop(r, 70), () => { p.p('M8 0H432Q440 0 440 8V262Q440 270 432 270H8Q0 270 0 262V8Q0 0 8 0Z', p.lin(0, 0, 440, 270, [0, '#ffffff'], [0.4, '#c3ced4'], [1, '#7f8c95'])).p('M30 18H410Q422 18 422 30V240Q422 252 410 252H30Q18 252 18 240V30Q18 18 30 18Z', '#4b565e'); });
   const q = [[22, 22], [418, 22], [418, 248], [22, 248]].map(([x, y]) => r(x, y, 64).map((v) => v.toFixed(1)).join(' '));
