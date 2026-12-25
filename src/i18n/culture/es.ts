@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Pides perdón por tu neerlandés y empiezas a trabajar.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Aquí los encargados esperan preguntas. Es mejor preguntar dos veces que cometer un error.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Las normas de seguridad son para todos',
-    'c.gear.b': 'Las normas sobre cascos, zapatos y guantes no son una sugerencia: todos las cumplen, también el jefe. Tu empresa te tiene que dar gratis el equipo de protección que necesitas. Un equipo que no te queda bien no te protege bien. Así que pide tu talla: “Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Las normas sobre cascos, zapatos y guantes no son una sugerencia: todos las cumplen, también el jefe. Quítate anillos, collares y pendientes antes de trabajar con una máquina: se pueden enganchar. Tu empresa te tiene que dar gratis el equipo de protección que necesitas. Un equipo que no te queda bien no te protege bien. Así que pide tu talla: “Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Mis guantes están rotos. ¿Dónde consigo unos nuevos?',
     'c.gear.s': 'Tus guantes están rotos. ¿Qué haces?',
     'c.gear.o1': 'Pides guantes nuevos a tu encargado.',

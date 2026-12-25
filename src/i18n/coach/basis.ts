@@ -42,7 +42,7 @@ export const basisNl: Readonly<Record<string, string>> = {
   'c.ask.o3': 'Sorry zeggen voor je Nederlands en aan het werk gaan.',
   'c.ask.w': 'Leidinggevenden verwachten hier vragen. Beter twee keer vragen dan een fout maken.',
   'c.gear': 'Veiligheidsregels gelden voor iedereen',
-  'c.gear.b': 'Regels over helmen, schoenen en handschoenen zijn geen advies: iedereen houdt zich eraan, ook de baas. Je werkgever moet je de beschermingsmiddelen geven die je nodig hebt, gratis. Wat niet past, beschermt je niet goed. Vraag dus om je maat: "Heb je dit ook in mijn maat?"',
+  'c.gear.b': 'Regels over helmen, schoenen en handschoenen zijn geen advies: iedereen houdt zich eraan, ook de baas. Doe ringen, kettingen en oorbellen af voordat je aan een machine werkt: ze kunnen blijven haken. Je werkgever moet je de beschermingsmiddelen geven die je nodig hebt, gratis. Wat niet past, beschermt je niet goed. Vraag dus om je maat: "Heb je dit ook in mijn maat?"',
   'c.gear.s': 'Je handschoenen zijn kapot. Wat doe je?',
   'c.gear.o1': 'Je leidinggevende om nieuwe handschoenen vragen.',
   'c.gear.o2': 'Doorwerken zonder handschoenen.',

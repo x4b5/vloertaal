@@ -1393,7 +1393,13 @@ of veiligheidsschoenen. Erom vragen is normaal. Zonder bescherming werken is gev
 **Waarom:** Je hebt recht op uitleg over de gevaren ⚖️. En over hoe je veilig werkt. Ook als je nieuw
 bent of uitzendkracht. Snap je het niet? Vraag het nog een keer.
 
-**Vraag 3 · Wat is het beste?** Op de bouw is vaak een korte vergadering over veiligheid: de toolboxmeeting. Piotr vindt het saai. Wat kan Piotr het beste doen?
+**Vraag 3 · Waar of niet waar?** "Bij een draaiende machine mag je een ring of ketting dragen."
+
+**Antwoord: niet waar.**
+**Waarom:** Een ring, ketting of oorbel kan blijven haken. Dan trekt de machine je mee. Doe je sieraden
+af voor je begint, ook je horloge. Draag lang haar vast. Op veel werkplekken is dit een vaste regel.
+
+**Vraag 4 · Wat is het beste?** Op de bouw is vaak een korte vergadering over veiligheid: de toolboxmeeting. Piotr vindt het saai. Wat kan Piotr het beste doen?
 
 - **A.** Hij blijft weg. Hij weet het meeste toch al.
   → *Er kan nieuws zijn. En het hoort bij zijn werk.*

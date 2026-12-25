@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-25',
     items: [
+      'Nieuw: geen sieraden bij een machine. Een ring, ketting of oorbel kan blijven haken. Het staat nu in de tip "Veiligheidsregels gelden voor iedereen" (onderwerp Veiligheid), in elke hulptaal, en als vraag in Werkregels, bij "Beschermende spullen en uitleg".',
       'In een les staat alles nu op één scherm. Je hoeft niet meer naar beneden te vegen: tekeningen en ruimte worden kleiner als je telefoon klein is. Een lange uitleg komt op twee of meer pagina\'s; met de knop onderaan ga je verder.',
       'De tip over de uitspraak onder een nieuw woord is weg, want het was te veel tekst. De streep onder de lastige klank blijft. Hoe je de klank maakt, staat bij Hulp, bij "Hoe zeg je het?".',
       'Juridische teksten nagekeken bij de overheid en verbeterd. Nederland: huur van je minimumloon, je gezondheid bij een sollicitatie, geld bij ontslag, werken op hoogte, extra geboorteverlof en het melden van een ongeluk. De rekensommen over loon gebruiken nu 20 euro per uur, want het minimumloon gaat omhoog.',

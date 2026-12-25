@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Przepraszasz za swój niderlandzki i zaczynasz pracę.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Tutaj przełożeni oczekują pytań. Lepiej zapytać dwa razy, niż popełnić błąd.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Zasady BHP są dla wszystkich',
-    'c.gear.b': 'Zasady dotyczące kasków, butów i rękawic to nie sugestia: przestrzegają ich wszyscy, także szef. Pracodawca musi dać ci potrzebny sprzęt ochronny za darmo. Niedopasowany sprzęt słabo chroni. Więc poproś o swój rozmiar: „Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Zasady dotyczące kasków, butów i rękawic to nie sugestia: przestrzegają ich wszyscy, także szef. Zdejmij pierścionki, łańcuszki i kolczyki, zanim zaczniesz pracę przy maszynie: maszyna może je wciągnąć. Pracodawca musi dać ci potrzebny sprzęt ochronny za darmo. Niedopasowany sprzęt słabo chroni. Więc poproś o swój rozmiar: „Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Moje rękawice są zniszczone. Gdzie dostanę nowe?',
     'c.gear.s': 'Twoje rękawice są podarte. Co robisz?',
     'c.gear.o1': 'Prosisz przełożonego o nowe rękawice.',

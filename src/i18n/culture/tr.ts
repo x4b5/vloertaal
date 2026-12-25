@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Hollandacan için özür diler ve işe başlarsın.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Burada amirler soru bekler. Hata yapmaktansa iki kez sormak daha iyidir.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Güvenlik kuralları herkes için',
-    'c.gear.b': 'Baret, ayakkabı ve eldiven kuralları bir öneri değildir: herkes uyar, patron da. İşverenin ihtiyacın olan koruyucu ekipmanı sana ücretsiz vermek zorundadır. Üstüne olmayan ekipman seni iyi korumaz. O yüzden kendi bedenini iste: “Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Baret, ayakkabı ve eldiven kuralları bir öneri değildir: herkes uyar, patron da. Bir makinede çalışmadan önce yüzük, kolye ve küpeleri çıkar: makineye takılabilirler. İşverenin ihtiyacın olan koruyucu ekipmanı sana ücretsiz vermek zorundadır. Üstüne olmayan ekipman seni iyi korumaz. O yüzden kendi bedenini iste: “Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Eldivenlerim yırtıldı. Yenilerini nereden alabilirim?',
     'c.gear.s': 'Eldivenlerin yırtık. Ne yaparsın?',
     'c.gear.o1': 'Amirinden yeni eldiven istersin.',

@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Entschuldige dich für dein Niederländisch und fang an zu arbeiten.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Vorgesetzte erwarten hier Fragen. Lieber zweimal fragen als einen Fehler machen.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Sicherheitsregeln gelten für alle',
-    'c.gear.b': 'Regeln für Helm, Schuhe und Handschuhe sind kein Vorschlag: Alle halten sich daran, auch der Chef. Dein Arbeitgeber muss dir die Schutzausrüstung, die du brauchst, kostenlos geben. Ausrüstung, die nicht passt, schützt dich nicht gut. Frag also nach deiner Größe: „Heb je dit ook in mijn maat?“',
+    'c.gear.b': 'Regeln für Helm, Schuhe und Handschuhe sind kein Vorschlag: Alle halten sich daran, auch der Chef. Nimm Ringe, Ketten und Ohrringe ab, bevor du an einer Maschine arbeitest: Sie können hängen bleiben. Dein Arbeitgeber muss dir die Schutzausrüstung, die du brauchst, kostenlos geben. Ausrüstung, die nicht passt, schützt dich nicht gut. Frag also nach deiner Größe: „Heb je dit ook in mijn maat?“', // sieraden: nieuw, nalezen
     'c.gear.p': 'Meine Handschuhe sind kaputt. Wo bekomme ich neue?',
     'c.gear.s': 'Deine Handschuhe sind gerissen. Was machst du?',
     'c.gear.o1': 'Frag deinen Vorgesetzten nach neuen Handschuhen.',

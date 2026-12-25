@@ -3963,3 +3963,7 @@ dertien hulptalen, gemarkeerd `// nieuw, nalezen`.
 - "le pouce levé", "le geste, le signe", "entendre" (verstaan), "sérieux (un air sérieux)", "cariste";
   c.bodylang.o3 "Rends-lui un regard fâché" en d.handsigns.q "Vous utilisez quels gestes ici ?"
   (spreektaal) nalezen.
+
+## Sieraden bij een machine (25 december 2026)
+
+- `c.gear.b`: een zin erbij in alle talen ("Take off rings, necklaces and earrings before you work at a machine: they can get caught."). Met AI vertaald, nog niet door een moedertaalspreker nagekeken. Let op het woord voor "blijven haken" en, in het Tigrinya, op de woorden voor ketting en oorbel.

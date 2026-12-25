@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Îți ceri scuze pentru olandeza ta și te apuci de lucru.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Aici, șefii se așteaptă la întrebări. E mai bine să întrebi de două ori decât să greșești.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Regulile de siguranță sunt pentru toți',
-    'c.gear.b': 'Regulile despre cască, încălțăminte și mănuși nu sunt doar o sugestie: toți le respectă, și șeful. Angajatorul trebuie să-ți dea gratuit echipamentul de protecție de care ai nevoie. Echipamentul care nu ți se potrivește nu te protejează bine. Așa că cere mărimea ta: „Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Regulile despre cască, încălțăminte și mănuși nu sunt doar o sugestie: toți le respectă, și șeful. Scoate-ți inelele, lanțurile și cerceii înainte să lucrezi la o mașină: se pot agăța. Angajatorul trebuie să-ți dea gratuit echipamentul de protecție de care ai nevoie. Echipamentul care nu ți se potrivește nu te protejează bine. Așa că cere mărimea ta: „Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Mi s-au stricat mănușile. De unde iau altele noi?',
     'c.gear.s': 'Mănușile tale sunt rupte. Ce faci?',
     'c.gear.o1': 'Îi ceri șefului mănuși noi.',
