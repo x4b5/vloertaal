@@ -1,3 +1,5 @@
+import { Munt } from './echt/vast';
+import { Biljet } from './echt/biljet';
 import { papierenTasAchter, papierenTasVoor, uitDeTas } from './echt/bijmensen';
 import { kanLiter } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
@@ -47,32 +49,8 @@ function Apple({ cx, cy, r }: { cx: number; cy: number; r: number }) {
 }
 
 /** A banknote, centre (cx, cy), w x h, turned `rot` degrees, in a palette colour with a euro sign. */
-function Note({ cx, cy, w, h, rot, color, shade, light }: { cx: number; cy: number; w: number; h: number; rot: number; color: string; shade: string; light: string }) {
-  const x = cx - w / 2;
-  const y = cy - h / 2;
-  const s = h * 0.22;
-  return (
-    <g transform={`rotate(${rot} ${cx} ${cy})`}>
-      <rect x={x + 2} y={y + 3} width={w} height={h} rx="4" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="4" fill={color} />
-      <rect x={x + 5} y={y + 5} width={w - 10} height={h - 10} rx="3" fill="none" stroke={light} strokeWidth="2" opacity=".7" />
-      <circle cx={cx} cy={cy} r={h * 0.3} fill={light} opacity=".55" />
-      {/* the euro sign, as strokes */}
-      <path d={`M${r1(cx + s * 0.75)} ${r1(cy - s * 0.85)}A${r1(s * 1.1)} ${r1(s * 1.1)} 0 1 0 ${r1(cx + s * 0.75)} ${r1(cy + s * 0.85)}`} fill="none" stroke={shade} strokeWidth="3" strokeLinecap="round" />
-      <path d={`M${r1(cx - s * 1.35)} ${r1(cy - s * 0.25)}H${r1(cx + s * 0.1)}M${r1(cx - s * 1.35)} ${r1(cy + s * 0.3)}H${r1(cx)}`} stroke={shade} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A coin lying a little tilted: centre (cx, cy), radius r, `edge` = its visible thickness. */
-function Coin({ cx, cy, r, color, shade, light, edge = 4 }: { cx: number; cy: number; r: number; color: string; shade: string; light: string; edge?: number }) {
-  return (
-    <g>
-      <ellipse cx={cx} cy={cy + edge} rx={r} ry={r * 0.92} fill={shade} />
-      <ellipse cx={cx} cy={cy} rx={r} ry={r * 0.92} fill={color} />
-      <ellipse cx={cx} cy={cy} rx={r * 0.68} ry={r * 0.62} fill="none" stroke={light} strokeWidth={r1(Math.max(1.6, r * 0.12))} opacity=".8" />
-    </g>
-  );
+function Note({ cx, cy, w, rot, color }: { cx: number; cy: number; w: number; h?: number; rot: number; color: string; shade?: string; light?: string }) {
+  return <Biljet cx={cx} cy={cy} w={w} rot={rot} kleur={color === PAL.green ? 'oranje' : 'blauw'} />;
 }
 
 export default {
@@ -156,8 +134,8 @@ export default {
       <Ground cx={60} cy={104} rx={40} ry={4} />
       <Note cx={54} cy={48} w={74} h={40} rot={-12} color={PAL.green} shade={PAL.greenShade} light={PAL.lime} />
       <Note cx={64} cy={64} w={74} h={40} rot={6} color={PAL.sky} shade={PAL.skyShade} light={PAL.ice} />
-      <Coin cx={34} cy={92} r={12} color={PAL.yellow} shade={PAL.yellowShade} light={PAL.yellowShine} />
-      <Coin cx={58} cy={95} r={10} color={PAL.mist} shade={PAL.steel} light={PAL.white} />
+      <Munt cx={36} cy={91} r={12} />
+      <Munt cx={57} cy={95} r={9.4} />
     </g>
   ),
 

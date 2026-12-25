@@ -1,3 +1,5 @@
+import { MuntStapel } from '../echt/vast';
+import { Biljet } from '../echt/biljet';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 
@@ -31,13 +33,8 @@ export default {
         <circle cx="60" cy="34" r="5" fill={PAL.yellow} />
         {/* Left, low: the money */}
         {pan(lx, ly)}
-        <rect x={lx - 16} y={ly + 14} width="22" height="12" rx="1.6" fill={PAL.green} transform={`rotate(-8 ${lx - 5} ${ly + 20})`} />
-        {[0, 1, 2].map((i) => (
-          <g key={i}>
-            <ellipse cx={lx + 6} cy={ly + 24 - i * 4} rx="9" ry="3.4" fill={PAL.yellowShade} />
-            <ellipse cx={lx + 6} cy={ly + 22.6 - i * 4} rx="9" ry="3.4" fill={PAL.yellow} />
-          </g>
-        ))}
+        <Biljet cx={lx - 5} cy={ly + 18} w={26} rot={-8} kleur="blauw" />
+        <MuntStapel cx={lx + 7} base={ly + 26} n={4} rx={8} step={3} />
         {/* Right, high: the receipt */}
         {pan(rx, ry)}
         <Shade color={PAL.paperShade} opacity={1} at={[rx + 12, ry + 10, 4, 20]}>

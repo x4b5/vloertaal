@@ -1,3 +1,4 @@
+import { Biljet } from './echt/biljet';
 import { alcohol } from './echt/hapje';
 import { Munt, Zon, MuntStapel } from './echt/vast';
 import { aktetas } from './echt/stoffen';
@@ -37,17 +38,8 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
 
 
 /** A euro banknote, top-left (x, y), rotated `rot` degrees about its centre. */
-function Note({ x, y, w = 60, h = 32, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
-  return (
-    <g transform={rot ? `rotate(${rot} ${x + w / 2} ${y + h / 2})` : undefined}>
-      <rect x={x} y={y + 3} width={w} height={h} rx="4" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="4" fill={color} />
-      <rect x={x + 3.5} y={y + 3.5} width={w - 7} height={h - 7} rx="2.5" fill="none" stroke={PAL.white} strokeWidth="1.6" opacity=".55" />
-      <circle cx={x + w * 0.64} cy={y + h / 2} r={h * 0.3} fill={PAL.white} opacity=".92" />
-      <EuroSign cx={x + w * 0.64} cy={y + h / 2} s={h * 0.15} color={shade} />
-      <path d={`M${x + 8} ${y + h * 0.38}h${w * 0.22}M${x + 8} ${y + h * 0.64}h${w * 0.14}`} stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".7" />
-    </g>
-  );
+function Note({ x, y, w = 60, h = 32, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
+  return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
 }
 
 /** A white envelope seen from the front (closed flap as a V), top-left (x, y). */

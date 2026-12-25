@@ -1,3 +1,4 @@
+import { Biljet } from './echt/biljet';
 import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
@@ -194,17 +195,8 @@ function Keys({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 /** A banknote, top-left (x, y), with a euro sign in a round window. */
-function Note({ x, y, w = 64, h = 36, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
-  return (
-    <g transform={rot ? `rotate(${rot} ${x + w / 2} ${y + h / 2})` : undefined}>
-      <rect x={x} y={y + 3.5} width={w} height={h} rx="5" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="5" fill={color} />
-      <rect x={x + 4} y={y + 4} width={w - 8} height={h - 8} rx="3" fill="none" stroke={PAL.white} strokeWidth="1.8" opacity=".55" />
-      <circle cx={x + w * 0.62} cy={y + h / 2} r={h * 0.3} fill={PAL.white} opacity=".9" />
-      <EuroSign cx={x + w * 0.62} cy={y + h / 2} s={h * 0.15} color={shade} />
-      <path d={`M${x + 9} ${y + h * 0.36}h${w * 0.24}M${x + 9} ${y + h * 0.62}h${w * 0.16}`} stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".7" />
-    </g>
-  );
+function Note({ x, y, w = 64, h = 36, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
+  return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
 }
 
 const pt = (cx: number, cy: number, r: number, t: number): [number, number] => {

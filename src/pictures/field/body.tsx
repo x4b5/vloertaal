@@ -23,7 +23,7 @@ export default {
       <Ground cx={56} cy={104} rx={40} ry={3.6} />
       <Pose who="amina" x={60} y={74} s={1.2} lean={2} expr="neutral" gaze={[1, 0.1]}
         near={[[5, 21], [-16, 21.6]]} far={[[1, 21], [-19, 21.6]]} nearFoot={160} farFoot={160}
-        nearArm={[[8, -13], [13, -1.6]]} farArm={[[11, -13], [10, -0.4]]}
+        nearArm={[[-3, -12], [6, -2]]} farArm={[[8, -13], [11, -2.4]]}
       />
     </g>
   ),

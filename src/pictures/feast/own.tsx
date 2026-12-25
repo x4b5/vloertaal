@@ -1,3 +1,4 @@
+import { feestkleed } from '../echt/dagding';
 import { moskee } from '../echt/zalen';
 import { kerk } from '../echt/kratten';
 import { legeTafel } from '../echt/fabriek';
@@ -64,9 +65,9 @@ export default {
       <g transform="translate(-11 -19) scale(1.18)">
         <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
         <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
-        {/* The table */}
-        <rect x="6" y="90" width="108" height="16" rx="2" fill={PAL.redLight} />
-        <rect x="6" y="100" width="108" height="6" rx="1.5" fill={PAL.red} opacity=".55" />
+      </g>
+      <g transform="translate(0 7)">{feestkleed()}</g>
+      <g transform="translate(-9 -25) scale(1.18)">
         {/* The dish on a low foot */}
         <path d="M44 96H62L60 91H46Z" fill={PAL.paperShade} />
         <ellipse cx="53" cy="89" rx="24" ry="5" fill={PAL.paperShade} />

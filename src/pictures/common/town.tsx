@@ -1,3 +1,5 @@
+import { appelkist } from '../echt/dagding';
+import { Blad } from '../zitten';
 import { winkeltje } from '../echt/panden';
 import { landDag, landMiddag, landNacht } from '../echt/maanden';
 import { Thermometer } from '../echt/thermometer';
@@ -121,11 +123,10 @@ export default {
   // "kopen" (memory picture): money on the counter, the apple comes back.
   'w.kopen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M4 82H116V104H4Z" fill={PAL.wood} /><path d="M4 96H116V104H4Z" fill={PAL.woodShade} />
+      <Blad x0={4} x1={116} y={84} />
+      <g transform="translate(-3 -4)">{appelkist()}</g>
       <Hand pose="pinch" x={18} y={70} rotate={64} scale={0.8} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
       <Coin x={52} y={56} r={13} />
-      <path d="M70 48Q74 38 82 40Q92 36 104 40Q112 46 108 60Q104 76 90 74Q76 78 71 64Q68 56 70 48Z" fill={PAL.red} /><path d="M100 39Q112 44 108 60Q104 76 90 74Q104 60 100 39Z" fill={PAL.redShade} />
-      <path d="M88 42Q88 34 92 30" fill="none" stroke={PAL.brown} strokeWidth="3.4" /><path d="M92 34Q98 26 106 30Q100 38 92 34Z" fill={PAL.leaf} />
       <path d="M40 20H76M68 12L77 20L68 28" fill="none" stroke={PAL.sky} strokeWidth="6" />
     </g>
   ),

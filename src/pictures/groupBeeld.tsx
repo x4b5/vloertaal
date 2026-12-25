@@ -1,3 +1,4 @@
+import { Biljet } from './echt/biljet';
 import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
@@ -156,11 +157,7 @@ export default {
       <Munt cx={58} cy={74} r={11} />
       <Munt cx={58} cy={64} r={11} />
       <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
-      <g transform="rotate(-12 70 36)">
-        <rect x="42" y="26" width="48" height="25" rx="2" fill={PAL.okShade} transform="translate(-3 5)" />
-        <rect x="42" y="26" width="48" height="25" rx="2" fill={'#8fc48a'} />
-        <circle cx="66" cy="38.5" r="7.4" fill={PAL.green} />
-      </g>
+      <Biljet cx={67} cy={39} w={52} rot={-12} kleur="oranje" />
       <Hand pose="knijp" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} />
     </g>
   ),

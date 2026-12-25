@@ -1,3 +1,4 @@
+import { Biljet } from './echt/biljet';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
@@ -357,12 +358,7 @@ export default {
       <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
-      <g transform="rotate(-8 44 79)">
-        <rect x="18" y="69" width="52" height="26" rx="3" fill={PAL.greenShade} />
-        <rect x="18" y="66" width="52" height="26" rx="3" fill={PAL.green} />
-        <rect x="22" y="70" width="44" height="18" rx="2" fill="none" stroke={PAL.lime} strokeWidth="2" />
-        <circle cx="44" cy="79" r="6" fill={PAL.lime} />
-      </g>
+      <Biljet cx={44} cy={78} w={54} rot={-8} kleur="blauw" />
       </Move>
       {/* The arrow that turns back */}
       <path d="M28 20H80Q102 20 102 42Q102 56 94 66" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />

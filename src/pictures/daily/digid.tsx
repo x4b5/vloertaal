@@ -1,4 +1,4 @@
-import { Blad } from '../zitten';
+import { loketglas, loketmuur } from '../echt/dagding';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child } from '../child';
@@ -71,13 +71,9 @@ export default {
   // "het loket": the counter — Jada behind the glass with the gap for papers, a ticket number lamp over it.
   'w.loket': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <rect x="10" y="10" width="100" height="98" rx="3" fill={PAL.blue} /><rect x="100" y="10" width="10" height="98" fill={PAL.blueShade} />
-      <rect x="22" y="28" width="76" height="54" fill="#e3f5ff" />
+      {loketmuur()}
       <Bust who="jada" x={60} y={86} scale={0.52} expr="pleased" bold />
-      <path d="M22 28H98V82H22Z" fill={PAL.ice} opacity=".22" /><path d="M30 62L48 34M38 66L46 54" stroke={PAL.white} strokeWidth="3" opacity=".8" />
-      <circle cx="60" cy="19" r="6" fill={PAL.yellow} /><path d="M40 19H48M72 19H80" stroke={PAL.white} strokeWidth="3.4" />
-      <Blad x0={14} x1={106} y={82} />
-      <path d="M46 74H74V81H46Z" fill={PAL.slate} /><path d="M50 78H70L74 87H46Z" fill={PAL.white} /><path d="M52 83H66" stroke={PAL.line} strokeWidth="1.8" />
+      {loketglas()}
     </g>
   ),
 

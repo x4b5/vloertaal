@@ -1,3 +1,4 @@
+import { bakAchter, bakVoor, prulbak } from './echt/dagding';
 import { Blad } from './zitten';
 import { afzethek } from './echt/plaatsen';
 import { draaigreep, wijzerplaat } from './echt/laatste';
@@ -340,17 +341,10 @@ export default {
   // Once and slowly (a bin empties: it happens once).
   'w.leegmaken': () => (
     <g strokeLinejoin="round">
-      <Ground cx={78} cy={106} rx={34} ry={4} />
-      {/* The container: its dark inside behind the rim, the rubbish already in it */}
-      <path d="M48 76H112L110 82H50Z" fill={PAL.okShade} />
+      {bakAchter()}
       <PaperBall x={90} y={78} s={0.9} />
       <Move kind="turn" turn={-80} at={[40, 36]} once>
-      <g transform="translate(40 36) rotate(140) scale(0.8)">
-        <Shade color={PAL.steelDark} opacity={1} at={[-22, 0, 12, 40]}>
-          <path d="M-26 -30H26L20 30H-20Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="3" strokeLinejoin="round" />
-        </Shade>
-        <rect x="-29" y="-35" width="58" height="9" rx="2" fill={PAL.steelDark} />
-      </g>
+      <g transform="translate(40 36) rotate(140) translate(-60 -60)">{prulbak()}</g>
       {/* The fist round the bottom edge of the bin (5 December 2026, pose "grip") */}
       <Hand pose="grip" x={18.4} y={8.6} rotate={140} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} />
       </Move>
@@ -360,11 +354,7 @@ export default {
         <rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" />
       </Move>
       {/* The front of the container, over what fell in */}
-      <Shade color={PAL.greenShade} opacity={1} at={[116, 92, 12, 30]}>
-        <path d="M46 80H114L108 104H52Z" fill={PAL.green} />
-      </Shade>
-      <rect x="44" y="76" width="72" height="7" rx="1.5" fill={PAL.greenShade} />
-      <path d="M68 88V100M82 88V100M96 88V100" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
+      {bakVoor()}
       <Arrow from={[102, 22]} to={[102, 60]} color={PAL.sky} width={6} head={10} />
     </g>
   ),

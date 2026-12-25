@@ -1,3 +1,4 @@
+import { Biljet } from './echt/biljet';
 import { fabriek } from './echt/plekken';
 import { slagboom } from './echt/huishoud';
 import { hangslotOpen } from './echt/dagelijks';
@@ -28,14 +29,7 @@ import { kinderwagen } from './echt/magazijn';
 
 /** A banknote, centred on (cx, cy), turned `rot` degrees. */
 function Note({ cx, cy, rot = 0 }: { cx: number; cy: number; rot?: number }) {
-  return (
-    <g transform={`rotate(${rot} ${cx} ${cy})`}>
-      <rect x={cx - 21} y={cy - 9} width="42" height="22" rx="3" fill={PAL.greenShade} />
-      <rect x={cx - 21} y={cy - 12} width="42" height="22" rx="3" fill={PAL.green} />
-      <rect x={cx - 16} y={cy - 8} width="32" height="14" rx="2" fill={PAL.greenShade} opacity=".55" />
-      <circle cx={cx} cy={cy - 1} r="5" fill={PAL.lime} />
-    </g>
-  );
+  return <Biljet cx={cx} cy={cy} w={44} rot={rot} kleur="oranje" />;
 }
 
 export default {

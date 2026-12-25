@@ -1,3 +1,4 @@
+import { afdak, afdakdak } from '../echt/dagding';
 import { Wolk } from '../echt/vast';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine } from '../kit';
@@ -167,12 +168,9 @@ export default {
       </g>
       <ellipse cx="28" cy="105" rx="20" ry="3.5" fill={PAL.sky} opacity=".35" />
       {/* The shelter: two posts and a lean-to roof */}
-      <rect x="49" y="56" width="4.5" height="52" rx="1" fill={PAL.woodShade} />
-      <rect x="106" y="44" width="4.5" height="64" rx="1" fill={PAL.woodShade} />
+      {afdak()}
       <Bust who="bram" x={80} y={130} scale={0.56} bold />
-      <path d="M44 58L114 42V49L44 65Z" fill={PAL.clayShade} />
-      <path d="M44 54L114 38V44L44 60Z" fill={PAL.clay} />
-      <Shine d="M50 55L80 48" width={2.4} opacity={0.5} />
+      {afdakdak()}
       {/* The water running off its low edge */}
       <path d="M43 68l-1 6M41 78l-1 6" stroke={PAL.sky} strokeWidth="3.2" />
     </g>

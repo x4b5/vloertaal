@@ -1,3 +1,4 @@
+import { Biljet } from '../echt/biljet';
 import { MuntStapel } from '../echt/vast';
 import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
@@ -7,31 +8,9 @@ import { Bubble, HardHat } from '../kitMeer';
 import { Bust } from '../bust';
 import { ThumbUp } from '../handwerk';
 
-/** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
-function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {
-  const ox = cx + s * 0.2;
-  const a = (55 * Math.PI) / 180;
-  const sx = r1(ox + Math.cos(a) * s);
-  const sy = Math.sin(a) * s;
-  return (
-    <path
-      d={`M${sx} ${r1(cy - sy)}A${s} ${s} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
-      fill="none" stroke={color} strokeWidth={Math.max(1.8, s * 0.32)}
-    />
-  );
-}
-
-
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
-function Note({ x, y, w = 52, h = 30, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
-  return (
-    <g transform={`rotate(${rot} ${x + w / 2} ${y + h / 2})`}>
-      <rect x={x} y={y + 3} width={w} height={h} rx="2" fill={shade} />
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={color} />
-      <circle cx={x + w * 0.5} cy={y + h / 2} r={h * 0.32} fill={PAL.white} opacity=".92" />
-      <EuroSign cx={x + w * 0.5} cy={y + h / 2} s={h * 0.16} color={shade} />
-    </g>
-  );
+function Note({ x, y, w = 52, h = 30, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
+  return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
 }
 
 /** A wooden workbench, its top from x to x + w at height y, standing on y `to`. */

@@ -1,3 +1,4 @@
+import { gang } from '../echt/gangen';
 import { ArmErbij } from '../handen';
 import { useId, type JSX } from 'react';
 import type { CharacterId } from '../../components/Characters';
@@ -23,14 +24,7 @@ export default {
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         {/* The hall: the far wall, the side walls, the floor, the doors */}
-        <rect x="50" y="12" width="62" height="84" fill={PAL.paper} />
-        <path d="M50 12L72 32V58L50 96Z" fill={PAL.paperShade} />
-        <path d="M112 12L92 32V58L112 96Z" fill={PAL.mist} />
-        <rect x="72" y="32" width="20" height="26" fill={PAL.white} />
-        <path d="M50 96L72 58H92L112 96Z" fill={PAL.steel} opacity=".55" />
-        <rect x="77" y="38" width="10" height="20" rx="1" fill={PAL.blue} />
-        <path d="M56 44L64 39V62L56 74Z" fill={PAL.blue} />
-        <path d="M107 46L100 41V62L107 72Z" fill={PAL.blueShade} />
+        <g transform="translate(36 6) scale(.78)">{gang()}</g>
         <Arrow from={[90, 92]} to={[83, 64]} color={PAL.sky} width={6} head={10} />
         {/* Amina, pointing along the hall, and Bram looking there */}
         {looking(id, 'bram', 30, 114, 0.44, [1, -0.6])}

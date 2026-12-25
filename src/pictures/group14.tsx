@@ -1,3 +1,4 @@
+import { teilAchter, teilVoor } from './echt/dagding';
 import './handwerk';
 import { belhendel } from './echt/werkplaats';
 import { stuur } from './echt/werkplaats';
@@ -332,15 +333,11 @@ export default {
   // On the intro card: the hands rub forward and back once, then the foam.
   'w.wassen': () => (
     <g>
-      <ellipse cx="60" cy="106" rx="50" ry="4" fill="#000" opacity=".14" />
-      {/* The tub and the water in it */}
-      <path d="M10 66H110L102 104Q101 106 98 106H22Q19 106 18 104Z" fill={PAL.sky} />
-      <path d="M90 66H110L102 104Q101 106 98 106H86Z" fill={PAL.skyShade} />
-      <ellipse cx="60" cy="66" rx="50" ry="10" fill={PAL.skyShade} />
-      <ellipse cx="60" cy="67" rx="46" ry="8" fill={PAL.ice} />
+      {teilAchter()}
       {/* The shirt in the water */}
       <path d="M30 66Q36 56 50 58L60 62L72 56Q86 56 92 66Q80 72 60 72Q40 72 30 66Z" fill={PAL.blue} />
       <path d="M50 58L60 62L72 56" fill="none" stroke={PAL.blueShade} strokeWidth="2" strokeLinecap="round" />
+      {teilVoor()}
       {/* The two hands rubbing it */}
       <Move kind="from" dx={-12}>
         <Move kind="then" dx={12}>

@@ -1,16 +1,10 @@
+import { Biljet } from '../echt/biljet';
 import type { JSX } from 'react';
 import { Calendar, CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
 
 /** A banknote, its top left at (x, y). */
-const note = (x: number, y: number, rot: number) => (
-  <g transform={`rotate(${rot} ${x + 18} ${y + 11})`}>
-    <rect x={x} y={y} width="36" height="22" rx="3" fill={PAL.green} />
-    <rect x={x + 24} y={y} width="12" height="22" rx="3" fill={PAL.greenShade} />
-    <circle cx={x + 18} cy={y + 11} r="6" fill={PAL.lime} />
-    <rect x={x + 3} y={y + 3} width="30" height="16" rx="2" fill="none" stroke={PAL.lime} strokeWidth="1.4" opacity=".7" />
-  </g>
-);
+const note = (x: number, y: number, rot: number) => <Biljet cx={x + 18} cy={y + 11} w={38} rot={rot} kleur="blauw" />;
 
 export default {
   // "het voorschot": the advance (part of your pay before payday) — a brown pay envelope; one
