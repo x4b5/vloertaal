@@ -29,7 +29,6 @@ const PLATEN: Record<string, string> = {
   'd2': 'be.w.basisschool w.basisschool w.bewaren w.compleet w.cvketel w.droger w.kerk w.kl.zaak w.kneedmachine w.koelvak w.koffieautomaat w.leverancier w.magazijn w.muziek w.oplegger w.stoplicht w.vaatwasser w.vestiging w.wasmachine w.ziekenhuis zg.temooi',
   '0,0.99,-0.32': 'be.w.doorbetalen w.aanmaning w.boete w.herkansing w.notitieboekje w.verdacht',
   '1,1.01,-0.25': 'e.kaartje',
-  'd5': 'w.accu w.benzine w.verwarming w.zwaar',
   '0,0.98,-0.34': 'w.advertentie w.picklijst',
   'd3': 'w.aed w.kast w.laadpaal w.postvak w.radio w.vulopening',
   '0,1.01,-0.25': 'w.afvalpas w.bankrekening w.kaartje w.klantenkaart',
@@ -54,7 +53,6 @@ const PLATEN: Record<string, string> = {
   '1,1,-0.28': 'w.korting',
   'd8': 'w.leerbedrijf',
   'd88': 'w.linnenkamer',
-  'd7': 'w.machine w.storing',
   'd14': 'w.pantry',
   '0,0.9,-0.29': 'w.paspoort',
   '1,0.58,-0.86': 'w.prijskaartje',
@@ -65,6 +63,7 @@ const PLATEN: Record<string, string> = {
   '0,1.08,-0.48': 'w.tegelkruisje',
   '0,0.99,-0.3': 'w.tegoedbon',
   '0,0.9,-0.52': 'w.verslag',
+  'd5': 'w.verwarming w.zwaar',
   '1,0.92,-0.49': 'w.werkorder',
 };
 

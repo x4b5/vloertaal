@@ -1,5 +1,6 @@
+import { luchtschroever } from '../echt/apparaten';
 import { useId, type JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine, r1 } from '../kit';
+import { Ground, Move, PAL, r1 } from '../kit';
 
 /** The screwdriver is drawn lying along x (back end left, bit right) and tipped so the bit points down to the right. */
 const TURN = 'translate(43 59) rotate(40) scale(1.1)';
@@ -49,23 +50,7 @@ export default {
       {/* The tool comes in along its axis to the screw */}
       <Move kind="from" dx={-15} dy={-13}>
       <g transform={TURN}>
-        {/* The pistol grip: shaded far side, then the grip, and its dark foot */}
-        <path d="M-12 4L0 31" stroke={PAL.orangeShade} strokeWidth="14" strokeLinecap="round" />
-        <path d="M-13.4 4L-1.4 30" stroke={PAL.orange} strokeWidth="11" strokeLinecap="round" />
-        <rect x="-6" y="29" width="14" height="7" rx="3" fill={PAL.slateDark} transform="rotate(24 1 32)" />
-        {/* The trigger in front of the grip */}
-        <rect x="0" y="8" width="5" height="11" rx="2.5" fill={PAL.slateDark} transform="rotate(-24 2.5 13)" />
-        {/* The body: orange, its underside in shade, a dark back cap and vent lines */}
-        <Shade color={PAL.orangeShade} opacity={1} at={[-6, 12, 40, 7]}>
-          <rect x="-34" y="-10" width="52" height="20" rx="8" fill={PAL.orange} />
-        </Shade>
-        <rect x="-38" y="-7" width="8" height="14" rx="3" fill={PAL.slate} />
-        <path d="M-25 -4V2M-20 -4V2" stroke={PAL.orangeShade} strokeWidth="1.8" strokeLinecap="round" />
-        <Shine d="M-24 -6.4H8" width={3} opacity={0.6} />
-        {/* The chuck and the long steel bit */}
-        <path d="M17 -7.5L28 -5V5L17 7.5Z" fill={PAL.slate} />
-        <rect x="27" y="-2.2" width="21" height="4.4" rx="1.6" fill={PAL.steel} />
-        <rect x="28" y="-2.2" width="18" height="1.6" rx=".8" fill={PAL.paper} />
+        {luchtschroever()}
       </g>
       </Move>
       {/* The front halves of the hose loops, and where it plugs into the back cap */}

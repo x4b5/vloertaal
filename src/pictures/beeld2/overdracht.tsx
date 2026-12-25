@@ -2,7 +2,8 @@ import { Children, cloneElement, isValidElement, type JSX, type ReactElement, ty
 import { Ground, Move } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Figure } from '../bust';
-import group7, { Machine } from '../group7';
+import { machine as Machine } from '../echt/apparaten';
+import group7 from '../group7';
 
 /** The same drawing standing still (as `Reuse` in groupBeeld.tsx): a Move drawn where it ends. */
 function still(node: ReactNode): ReactNode {

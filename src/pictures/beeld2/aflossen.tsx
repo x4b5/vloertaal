@@ -2,7 +2,7 @@ import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN } from '../kit';
 import { Figure } from '../bust';
-import { Machine } from '../group7';
+import { machine as Machine } from '../echt/apparaten';
 
 export default {
   // "aflossen": to take over from someone — Jada of the next shift stands at the machine and waves;

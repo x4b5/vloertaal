@@ -1,3 +1,4 @@
+import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
@@ -179,29 +180,8 @@ export default {
 
   // "de benzine": the petrol — a green petrol pump with its hose and nozzle; a big golden drop on
   // its front.
-  'w.benzine': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={38} ry={4.5} />
-      {/* Hose and nozzle */}
-      <path d="M72 82Q100 88 96 52" fill="none" stroke={PAL.slateDark} strokeWidth="5.5" strokeLinecap="round" />
-      <path d="M92 36L76 30" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
-      <rect x="88" y="30" width="14" height="24" rx="5" fill={PAL.slate} />
-      {/* Pump */}
-      <rect x="22" y="96" width="56" height="8" rx="3" fill={PAL.slate} />
-      <Shade color={PAL.greenShade} opacity={1} at={[78, 60, 14, 50]}>
-        <rect x="26" y="16" width="48" height="82" rx="9" fill={PAL.green} />
-      </Shade>
-      <rect x="33" y="24" width="34" height="18" rx="4" fill={PAL.paper} />
-      <path d="M38 30H62M38 36H54" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <Drop x={50} y={50} s={38} color={PAL.yellow} />
-      <Shine d="M31 52V70" opacity={0.45} />
-    </g>
-  ),
+  'w.benzine': benzine,
 
-  // "de elektrische auto": the electric car — a sky-blue car on a yellow cable to a charging post,
-  // and a big lightning bolt above it.
-  // On the intro card: the car drives in from the left and stops at the post, then the plug is in
-  // (once, slowly: it arrives to charge).
   'w.elektrischeauto': () => (
     <g>
       <Ground cx={58} cy={104} rx={50} ry={4} />
