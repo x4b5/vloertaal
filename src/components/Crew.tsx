@@ -12,8 +12,8 @@ function Laag({ id, className }: { id: string; className?: string }) {
 }
 
 /**
- * The four colleagues of the start screen and the language choice, standing behind the name before a
- * Dutch street with a mill and a factory (no chimney: the owner's choice, 23 December 2026). Bram waves.
+ * The four colleagues of the start screen and the language choice, standing behind the name on the work
+ * floor of a hall (the owner's choice, 25 December 2026): a crane brings a crate in and Bram waves.
  * The drawing is in files of its own, public/welkom/*.svg, made by scripts/icons/make-welkom.cjs from
  * src/dev/WelkomArt.tsx: it costs the start file nothing. The styles and the motion are in index.html
  * (the splash shows before any stylesheet is here), under `.crew`. `enter`: they come up from behind
@@ -22,8 +22,8 @@ function Laag({ id, className }: { id: string; className?: string }) {
 export function Crew({ enter = false }: { enter?: boolean }) {
   return (
     <div className={`crew ${enter ? 'crew-enter' : ''}`} aria-hidden="true" dir="ltr">
-      <Laag id="huizen" className="crew-back" />
-      <Laag id="wieken" className="crew-sails" />
+      <Laag id="werkvloer" className="crew-back" />
+      <Laag id="kraan" className="crew-crane" />
       {CREW.map(([who, blink], i) => (
         <span key={who} className="crew-one" style={{ '--i': i, '--blink': blink } as CSSProperties}>
           <Laag id={who} />
