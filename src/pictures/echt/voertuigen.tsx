@@ -327,11 +327,19 @@ export function Auto({ kleur = '#2f78b4', ...waar }: Plaats) {
 }
 /** The red car with its bonnet up; the bonnet is apart, so that it can go up on the intro card. */
 export const autoOpen = teken('autoOpen', (p) => auto(p, '#d0352b', undefined, undefined, false, true));
+/** The lining of the open bonnet: from its hinge under the windscreen up and forward. */
+const kapVlak =
+  (r: Plek): Plane =>
+  (u, v) =>
+    r(330 + 0.62 * v - 0.0012 * v * v, 14 + ((AUTO_B - 28) * u) / 100 + (50 - u) * 0.0016 * v, 152 + 1.12 * v);
+/** The rod that holds the bonnet up. */
+export const steun = teken('motorkapsteun', (p) => {
+  const r = autoKijk();
+  p.l(`M${at(r(420, 150, 128))}L${at(kapVlak(r)(84, 78))}`, '#8d989f', 5);
+});
 export const motorkap = teken('motorkap', (p) => {
   const r = autoKijk();
-  // From the hinge under the windscreen up and forward; we see its lining
-  const K: Plane = (u, v) => r(330 + 0.62 * v - 0.0012 * v * v, 14 + ((AUTO_B - 28) * u) / 100 + (50 - u) * 0.0016 * v, 152 + 1.12 * v);
-  p.l(`M${at(r(420, 150, 128))}L${at(K(84, 78))}`, '#8d989f', 5);
+  const K = kapVlak(r);
   p.op(K, () => {
     p.p('M0 0H100V94Q98 104 88 105Q50 110 12 105Q2 104 0 94Z', p.lin(0, 0, 0, 104, [0, '#e2574c'], [1, '#f2857b']));
     p.p('M4 3H96V91Q95 99 86 100Q50 104 14 100Q5 99 4 91Z', p.lin(0, 0, 100, 100, [0, '#a5251d'], [1, '#6d120d']));
@@ -764,4 +772,4 @@ const stadsbus = teken('stadsbus', (p) => {
     p.p(`M${at(S(0.3, 0))}L${at(S(0.34, -0.05))}L${at(S(0.78, -0.05))}L${at(S(0.82, 0))}Z`, '#d9dee1').p(`M${at(S(0.3, 0))}L${at(S(0.315, -0.02))}L${at(S(0.808, -0.02))}L${at(S(0.82, 0))}Z`, '#a9b1b7');
   });
 });
-export const bus = rijdt(stadsbus, 'from', -40, -8);
+export const bus = rijdt(stadsbus, 'slow', -40, -8);

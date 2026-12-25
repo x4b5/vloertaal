@@ -48,7 +48,7 @@ export function bovenstuk(p: Teken, { c, mouw = 'lang', sluit, hals = 'rond', bo
         });
       });
     }
-  const lijf = mouw === 'geen' ? LIJF.replace('C148 150 146 260 134 412', 'C170 130 176 170 148 196C146 260 144 340 134 412').replace('C334 260 332 150 344 96', 'C336 340 334 260 332 196C304 170 310 130 344 96') : LIJF;
+  const lijf = mouw === 'geen' ? 'M196 66C186 70 176 74 164 78C172 120 172 164 142 200C140 270 138 340 134 412C190 428 290 428 346 412C342 340 340 270 338 200C308 164 308 120 316 78C304 74 294 70 284 66C268 84 212 84 196 66Z' : LIJF;
   p.v(lijf, p.lin(136, 0, 346, 0, [0, tint(c, -0.12)], [0.24, tint(c, 0.26)], [0.6, c], [1, tint(c, -0.42)]), () => {
     p.gloed(200, 160, 46, 70, tint(c, 0.7), 0.35).gloed(326, 300, 34, 120, tint(c, -0.7), 0.3);
     if (mouw !== 'geen') p.l('M150 100C160 130 162 160 160 194M330 100C320 130 318 160 320 194', tint(c, -0.55), 3, { o: 0.6 });
@@ -260,3 +260,30 @@ export const stukken: Record<string, () => JSX.Element> = {
   sportshirt: los('sportshirt', { c: '#3a86c8', mouw: 'kort' }),
   sportbroek: teken('sportbroek', (p) => broek(p, { c: '#2c4468', kort: true })),
 };
+
+/** The hi-vis vest, open at the neck, with its silver bands and the holder for a badge. */
+const vest = teken('hesje', (p) => {
+  const c = '#f07a1a';
+  p.g('translate(240 48) scale(1.24 1.01) translate(-240 -62)', () => {
+    bovenstuk(p, {
+      c,
+      mouw: 'geen',
+      hals: 'v',
+      op: (q) => {
+        q.l('M240 146V424', '#39434a', 12, { cap: 'butt' }).l('M240 146V424', '#c3ccd2', 5, { cap: 'butt', dash: '3 3' }).p(blok(234, 158, 12, 30, 4), q.lin(234, 0, 246, 0, [0, '#eef2f4'], [1, '#6d7981']));
+        for (const [d, w] of [
+          ['M182 66C188 130 176 200 168 268', 23],
+          ['M298 66C292 130 304 200 312 268', 23],
+          ['M120 268C190 288 290 288 360 268', 31],
+          ['M120 346C190 366 290 366 360 346', 31],
+        ] as const)
+          q.l(d, '#8d999f', w, { cap: 'butt' }).l(d, '#dfe5e8', w - 5, { cap: 'butt' }).l(d, '#ffffff', w * 0.3, { cap: 'butt', o: 0.85, t: 'translate(-3 -3)' });
+        for (const x of [154, 262]) q.p(blok(x, 300, 64, 100, 6), 'none', { stroke: tint(c, -0.4), sw: 3 }).l(`M${x} 312H${x + 64}`, tint(c, -0.4), 3);
+        q.gloed(326, 260, 26, 160, '#5a2404', 0.3);
+      },
+    });
+  });
+  p.p(blok(262, 150, 58, 76, 6), '#dcebf3', { stroke: '#8fa6b3', sw: 2.5 }).p(blok(270, 164, 42, 54, 3), '#ffffff').p(blok(275, 171, 32, 20, 2), '#2f86cf').l('M277 201H305M277 209H298', '#8d999f', 4).p(blok(282, 138, 18, 20, 4), p.lin(282, 0, 300, 0, [0, '#7d8a92'], [1, '#22292e']));
+});
+/** About 74 wide and 92 tall at s = 1; (x, y) is the middle of its neckline at the top. */
+export const Vest = ({ x = 60, y = 12, s = 1 }: { x?: number; y?: number; s?: number }) => <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -12)`}>{vest()}</g>;

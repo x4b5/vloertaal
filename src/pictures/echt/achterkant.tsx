@@ -97,6 +97,8 @@ export const achterlamp = () => (
     <Move kind="show" once>
       <circle cx="80" cy="72" r="12" fill="#ff4a3a" opacity=".28" />
       <circle cx="80" cy="72" r="8" fill="#ff4a3a" opacity=".3" />
+    </Move>
+    <Move kind="show">
       <path d="M66 72H60M69 62L64 58M69 82L64 86" stroke="#ff6a55" strokeWidth="2.4" strokeLinecap="round" />
     </Move>
   </Uitsnede>

@@ -1,4 +1,4 @@
-import { Move, PAL } from '../kit';
+import { Motion, Move, PAL } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** Things from the house and the shed in "Echt licht". */
@@ -130,6 +130,9 @@ export const lamp = () => (
     {lampkap()}
     <Move kind="show" once>
       {peer()}
+    </Move>
+    <Move kind="show">
+      <Motion x={60} y={66} dir={90} spread={140} n={5} len={8} gap={20} color="#e0a21c" width={3.2} />
     </Move>
   </g>
 );

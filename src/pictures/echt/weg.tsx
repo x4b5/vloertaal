@@ -2,7 +2,7 @@ import { Move, PAL, Sparkle } from '../kit';
 import { autoWeg, verhuiswagen } from './achterkant';
 import { Uitsnede } from './gezicht';
 import { teken, r1 } from './teken';
-import { Auto, autoOpen, Bus, motorkap as kap, trein, vrachtauto, type Plaats } from './voertuigen';
+import { Auto, autoOpen, Bus, motorkap as kap, steun, trein, vrachtauto, type Plaats } from './voertuigen';
 
 /** What happens on the road, with the vehicles of `voertuigen.tsx` and `achterkant.tsx`. */
 
@@ -41,6 +41,9 @@ export const motorkap = () => (
     {autoOpen()}
     <Move kind="sag" grow={0.15} once>
       {kap()}
+    </Move>
+    <Move kind="show" once>
+      {steun()}
     </Move>
   </g>
 );
