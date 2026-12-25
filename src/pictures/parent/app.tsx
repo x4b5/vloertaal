@@ -1,8 +1,10 @@
+import { boom } from '../echt/groen';
+import { schoolbus } from '../echt/voertuigen';
 import { Zon } from '../echt/vast';
 import { rugtasOranje, trommelDicht, voordeurOpen } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Child, ChildHead } from '../child';
+import { Child } from '../child';
 import { CurveArrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { stukken } from '../echt/textiel';
@@ -126,42 +128,11 @@ export default {
   // (Not "de bus", the red city bus with its route number.)
   'w.schoolreisje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The sun and the tree */}
-      <Zon x={20} y={17} r={9} />
-      <rect x="101" y="52" width="5" height="40" rx="1" fill={PAL.woodShade} />
-      <circle cx="103" cy="42" r="13" fill={PAL.leafShade} />
-      <circle cx="99" cy="38" r="10" fill={PAL.leaf} />
-      <Ground cx={58} cy={104} rx={52} ry={4} />
-      {/* The coach */}
-      <rect x="8" y="32" width="92" height="62" rx="8" fill={PAL.blueShade} transform="translate(0 2)" />
-      <Shade color={PAL.blueShade} opacity={1} at={[54, 100, 70, 16]}>
-        <rect x="8" y="32" width="92" height="62" rx="8" fill={PAL.blue} />
-      </Shade>
-      {/* Windscreen at the front (left) */}
-      <path d="M9 44Q9 37 16 37H20V66H9Z" fill={PAL.ice} />
-      {/* The side windows with the children */}
-      <rect x="24" y="37" width="72" height="29" rx="3" fill={PAL.ice} />
-      <ChildHead x={33} y={66} s={0.25} skin={SKIN.jada} hair="curls" tone="dark" expr="joy" bold />
-      <ChildHead x={51} y={66} s={0.25} skin={SKIN.bram} hair="tails" tone="blond" lash expr="joy" bold />
-      <ChildHead x={69} y={66} s={0.25} skin={SKIN.amina} hair="short" tone="dark" expr="joy" bold />
-      <ChildHead x={87} y={66} s={0.25} skin={SKIN.henk} hair="bob" tone="red" lash expr="joy" bold />
-      <path d="M42 37V66M60 37V66M78 37V66" stroke={PAL.blue} strokeWidth="3" />
-      <rect x="22" y="64" width="76" height="4" fill={PAL.blue} />
-      {/* The yellow stripe and the luggage doors */}
-      <rect x="8" y="70" width="92" height="5" fill={PAL.yellow} />
-      <path d="M42 78V90M64 78V90" stroke={PAL.blueShade} strokeWidth="1.8" />
-      <rect x="9" y="80" width="7" height="5" rx="1.5" fill={PAL.yellowLight} />
-      {/* The wheels */}
-      <circle cx="28" cy="93" r="10" fill={PAL.tyre} />
-      <circle cx="28" cy="93" r="4" fill={PAL.steel} />
-      <circle cx="82" cy="93" r="10" fill={PAL.tyre} />
-      <circle cx="82" cy="93" r="4" fill={PAL.steel} />
-      <Shine d="M14 40H18" width={2.4} opacity={0.8} />
+      <Zon x={18} y={16} r={9} />
+      <g transform="translate(56 0) scale(.62)">{boom()}</g>
+      {schoolbus()}
     </g>
   ),
-
-  // "de gymspullen": the gym things (for PE at school) — a red drawstring gym bag with its cords,
-  // and next to it what goes in it: a T-shirt, shorts and a pair of sneakers.
   'w.gymspullen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={52} ry={4} />

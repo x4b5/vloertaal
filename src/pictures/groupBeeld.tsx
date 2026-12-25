@@ -1,3 +1,4 @@
+import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { Voorkant } from './zitten';
@@ -234,22 +235,11 @@ export default {
 
   // "klaarleggen": to put ready — the tools laid out side by side on the bench, and a tick: ready.
   'w.klaarleggen': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M6 96L22 60H98L114 96Z" fill={PAL.cardLight} />
-      <path d="M6 96H114V104H6Z" fill={PAL.wood} />
-      {/* A hammer, a screwdriver, a spanner */}
-      <path d="M34 90L44 66" stroke={PAL.woodShade} strokeWidth="6" />
-      <rect x="36" y="58" width="20" height="9" rx="1.6" fill={PAL.steelDark} transform="rotate(22 46 62)" />
-      <path d="M60 90L62 74" stroke={PAL.red} strokeWidth="7" />
-      <path d="M62 74L64 62" stroke={PAL.steel} strokeWidth="3" />
-      <path d="M80 90L88 68" stroke={PAL.steel} strokeWidth="6" />
-      <circle cx="89" cy="65" r="6" fill="none" stroke={PAL.steel} strokeWidth="4.4" />
-      <Tick x={96} y={26} r={16} color={PAL.ok} shade={PAL.okShade} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {werkblad()}
+      <Tick x={98} y={22} r={15} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
-
-  // "onder spanning": live — the bare end of a cable, and the bolt of "de stroom" with a warning:
-  // the power is still on it.
   'w.onderspanning': () => (
     <g>
       <CableEnd x={58} y={80} />

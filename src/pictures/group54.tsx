@@ -1,3 +1,4 @@
+import { tegelkruis } from './echt/straat';
 import { vloertegel } from './echt/huisspul';
 import type { JSX } from 'react';
 import { Pose } from './poses';
@@ -68,24 +69,7 @@ export default {
 
   // "het tegelkruisje": the tile spacer — four whole blue tiles in a light-grey frame, a big white
   // plus-shaped spacer with a grey depth edge in the crossing of the joints.
-  'w.tegelkruisje': () => (
-    // The approved drawing, scaled to 88 % around the centre so it fills about 75 % of the safe area
-    <g transform="translate(60 60) scale(0.88) translate(-60 -60)">
-      <rect x="11" y="11" width="98" height="98" rx="6" fill={PAL.line} />
-      {[[14, 14], [14, 66], [66, 14], [66, 66]].map(([x, y]) => (
-        <FrontTile key={`${x}-${y}`} x={x} y={y} w={40} h={40} face={36.5} />
-      ))}
-      {/* The spacer: grey depth edge, white top */}
-      <rect x="34" y="57.3" width="52" height="11" rx="2.5" fill={PAL.steel} />
-      <rect x="54.5" y="36.8" width="11" height="52" rx="2.5" fill={PAL.steel} />
-      <rect x="34" y="54.5" width="52" height="11" rx="2.5" fill={PAL.paper} />
-      <rect x="54.5" y="34" width="11" height="52" rx="2.5" fill={PAL.paper} />
-      <Shine d="M20 30Q21 21 30 20" width={3} opacity={0.7} />
-    </g>
-  ),
-
-  // "de hartlijn": the centre line — a grey wall face with a red line straight down the middle
-  // and a blue double arrow on each side of it: the same distance left and right.
+  'w.tegelkruisje': () => tegelkruis(),
   'w.hartlijn': () => (
     <g>
       <rect x="14" y="24" width="92" height="78" rx="4" fill={PAL.steel} />

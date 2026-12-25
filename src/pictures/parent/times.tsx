@@ -1,3 +1,4 @@
+import { dichteSchool } from '../echt/straat';
 import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
 import { openHuis } from '../echt/gebouwen';
@@ -94,31 +95,10 @@ export default {
   // left; on the right the sun and a beach umbrella in the sand.
   'w.schoolvakantie': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The sand on the right */}
-      <path d="M58 106Q60 96 76 95H104Q112 96 112 106Z" fill={PAL.cardLight} />
-      {/* The sun */}
-      <Zon x={95} y={21} r={11} />
-      {/* The beach umbrella */}
-      <path d="M86 98L80 50" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <path d="M56 56Q60 36 80 34Q100 34 106 52Q99 48 93 52Q87 47 81 51Q74 47 68 52Q62 50 56 56Z" fill={PAL.red} />
-      <path d="M80 34Q86 44 81 51Q74 47 68 52Q73 40 80 34Z" fill={PAL.yellow} />
-      <path d="M80 34Q96 38 106 52Q99 48 93 52Q90 42 80 34Z" fill={PAL.yellow} />
-      {/* The gate: two posts, the bars, the chain and the padlock */}
-      <rect x="10" y="34" width="7" height="72" rx="1" fill={PAL.slate} />
-      <rect x="51" y="34" width="7" height="72" rx="1" fill={PAL.slate} />
-      <path d="M17 42H51M17 98H51" stroke={PAL.steelDark} strokeWidth="3" />
-      <path d="M23 40V100M29 40V100M35 40V100M41 40V100M46 40V100" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <path d="M17 66Q34 76 51 66" fill="none" stroke={PAL.steel} strokeWidth="2.8" />
-      <path d="M30 70V65Q30 60 35 60Q40 60 40 65V70" fill="none" stroke={PAL.steel} strokeWidth="2.8" />
-      <rect x="27" y="69" width="16" height="13" rx="2" fill={PAL.yellow} />
-      <rect x="37" y="69" width="6" height="13" fill={PAL.yellowShade} />
-      <circle cx="35" cy="75" r="1.8" fill={PAL.ink} />
+      <Zon x={100} y={18} r={10} />
+      {dichteSchool()}
     </g>
   ),
-
-  // "de leerplicht": compulsory schooling — a child with a school bag walks to the school door;
-  // above, a calendar with every weekday ticked (the weekend left free).
   'w.leerplicht': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />

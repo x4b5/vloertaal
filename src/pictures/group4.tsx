@@ -1,3 +1,4 @@
+import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
 import { Pose } from './poses';
 import type { JSX } from 'react';
@@ -155,24 +156,11 @@ export default {
   // Once and slowly (one tomato is taken: it happens once).
   'w.pakken': () => (
     <g>
-      <Ground cx={60} cy={107} rx={46} ry={3.5} />
-      {/* Tomatoes still in the crate */}
-      {[28, 47, 66, 85].map((x) => (
-        <circle key={x} cx={x} cy={88} r={9} fill={x === 85 ? PAL.redShade : PAL.red} />
-      ))}
-      {/* Green plastic crate */}
-      <rect x={14} y={88} width={92} height={17} rx="4" fill={PAL.green} />
-      <rect x={86} y={88} width={20} height={17} rx="4" fill={PAL.greenShade} />
-      <rect x={14} y={88} width={92} height={4.5} rx="2.25" fill={PAL.leaf} />
-      {[26, 42, 58, 74, 92].map((x) => (
-        <rect key={x} x={x - 4} y={95} width={8} height={6} rx="3" fill={PAL.greenShade} />
-      ))}
+      {tomatenkrat()}
       {/* The tomato being taken, lifted out of the crate */}
       <Move kind="from" dy={30} once>
       <g transform="translate(56 52) scale(0.88) translate(-52 -58)">
-      <circle cx={52} cy={58} r={20} fill={PAL.red} />
-      <path d="M68 48A20 20 0 0 1 54 77.8" fill="none" stroke={PAL.redShade} strokeWidth="6" strokeLinecap="round" />
-      <Shine d="M36 62Q36 70 41 74" width={3.5} opacity={0.5} />
+      <g transform="translate(52 58) scale(1) translate(-56 -53)">{plukTomaat()}</g>
       {/* Arm and hand coming in from the top right, fingers wrapped over the tomato. The kit has no
           pose for a hand round a ball from above, so it is drawn here with the kit's fingers
           (fingerPath: tapered, round tips) and the kit's sleeve shape (hands of 5 December 2026) */}

@@ -1,3 +1,5 @@
+import { stofhoop, handveger } from './echt/werkplaats';
+import { verfplank, krabber, verfschilfers } from './echt/straat';
 import type { JSX, ReactNode } from 'react';
 import { Arrow } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -76,15 +78,6 @@ const PK_HANDLE = 'M50 -6Q64 -10 84 -10Q97 -10 97 0Q97 10 84 10Q64 10 50 6Z';
 /** Where the putty knife lies: the blade's wide edge at the front left, the handle going back. */
 const PK_AT = { ox: 40, oy: 92, turn: -60, scale: 1.1 } as const;
 
-/** The paint scraper in plan: the steel triangle (a point towards the shaft) and the handle. */
-const SC_BLADE = 'M3 -27Q0 -29 0 -25V25Q0 29 3 27L37 3Q41 0 37 -3Z';
-const SC_HANDLE = 'M66 -7Q74 -10 92 -10Q104 -10 104 0Q104 10 92 10Q74 10 66 7Z';
-/** Where the scraper lies: the triangle at the front right, the handle going back to the left. */
-const SC_AT = { ox: 82, oy: 92, turn: -122, scale: 1.05 } as const;
-
-/** The hand brush, side view, bristles down, the bristles' bottom-left corner at (0, 0). */
-const HB_BACK = 'M-2 -34Q-2 -50 14 -50H58Q66 -50 70 -45L76 -43H104Q111 -43 111 -37Q111 -31 104 -31H76L70 -30Q66 -28 58 -28H4Q-2 -28 -2 -34Z';
-
 /** The sandpaper roll standing on its end: the body, then the unrolled strip in front. */
 const ROLL = { cx: 42, top: 26, bottom: 84, rx: 26, ry: 10 } as const;
 const STRIP = 'M30 92L96 80Q100 79.5 102 82L108 96Q109 99 105 99.6L34 104Z';
@@ -158,78 +151,20 @@ export default {
   // "de verfkrabber": the paint scraper — lying flat, its blade towards us: a steel triangle with a
   // hole on a thin shaft and a blue handle going back; flakes of old green paint at its edge.
   'w.verfkrabber': () => (
-    <g strokeLinejoin="round">
-      <g transform="rotate(45 53 66)">
-        <Ground cx={53} cy={68} rx={46} ry={7} />
-      </g>
-      {/* On the intro card the scraper slides along, then the flakes it scraped off show */}
-      <Move kind="from" dx={-24} dy={-10}>
-        {/* The handle, thick: underside first, then the shaft */}
-        <Flat {...SC_AT} lift={1}>
-          <path d={SC_HANDLE} fill={PAL.blueShade} />
-        </Flat>
-        <Flat {...SC_AT} lift={7}>
-          <path d={SC_HANDLE} fill={PAL.blue} />
-          <path d="M74 5Q84 6 96 5" fill="none" stroke={PAL.blueLight} strokeWidth="3.4" strokeLinecap="round" />
-        </Flat>
-        <Flat {...SC_AT} lift={3}>
-          <rect x="30" y="-3" width="40" height="6" rx="2.6" fill={PAL.slate} />
-          <rect x="60" y="-6" width="10" height="12" rx="2" fill={PAL.mist} />
-        </Flat>
-        {/* The triangle: its dark edge, then the lit steel face and the hole */}
-        <Flat {...SC_AT} lift={-3.5}>
-          <path d={SC_BLADE} fill={PAL.slateDark} />
-        </Flat>
-        <Flat {...SC_AT}>
-          <Shade color={PAL.slate} opacity={0.35} at={[20, -34, 40, 16]}>
-            <path d={SC_BLADE} fill={PAL.steel} />
-          </Shade>
-          <circle cx="13" cy="0" r="6.5" fill={PAL.slateDark} />
-          <path d="M6 18L26 6" fill="none" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".8" />
-        </Flat>
-      </Move>
-      {/* Flakes of old paint it scraped off */}
-      <Move kind="show">
-        <path d="M14 99L30 92L35 101L19 106Z" fill={PAL.leafShade} />
-        <path d="M14 97L30 90L35 99L19 104Z" fill={PAL.leaf} />
-        <path d="M15 95Q22 88 31 88" fill="none" stroke={PAL.lime} strokeWidth="4.5" strokeLinecap="round" />
-        <path d="M40 104L52 99L56 106L44 109Z" fill={PAL.leafShade} />
-        <path d="M40 102L52 97L56 104L44 107Z" fill={PAL.leaf} />
-        <path d="M41 100Q46 95 53 95" fill="none" stroke={PAL.lime} strokeWidth="4" strokeLinecap="round" />
-      </Move>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {verfplank()}
+      <Move kind="from" dx={-24} dy={-10}>{krabber()}</Move>
+      <Move kind="show">{verfschilfers()}</Move>
     </g>
   ),
-
-  // "het stoffertje": the hand brush — a wooden brush with yellow bristles, tilted as it sweeps,
-  // and the grey heap of dust it sweeps together. On the intro card the brush sweeps once towards
-  // the heap.
   'w.stoffertje': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={62} cy={102} rx={50} ry={5} />
-      {/* The heap of dust */}
-      <path d="M10 104Q11 88 20 87Q25 79 32 84Q39 85 41 104Z" fill={PAL.steel} />
-      <path d="M15 95Q17 90 22 91" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <circle cx="28" cy="93" r="2.2" fill={PAL.mist} />
-      {/* The brush, tilted: bristles, then the wooden back and its handle */}
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(-2 -6)">{stofhoop()}</g>
       <Move kind="from" dx={24}>
-      <g transform="translate(35 101) rotate(-18) scale(0.8)">
-        <path d="M2 -30H62L64 0H0Z" fill={PAL.yellow} />
-        <path d="M66 -30L62 -30L64 0L68 -4Z" fill={PAL.yellowShade} />
-        <path d="M9 -24V-2M18 -24V-2M27 -24V-2M36 -24V-2M45 -24V-2M54 -24V-2" stroke={PAL.yellowShade} strokeWidth="2.2" strokeLinecap="round" />
-        <path d={HB_BACK} fill={PAL.cardDark} transform="translate(0 3)" />
-        <Shade color={PAL.cardDark} opacity={1} at={[60, -24, 70, 8]}>
-          <path d={HB_BACK} fill={PAL.wood} />
-        </Shade>
-        <circle cx="103" cy="-37" r="2.6" fill={PAL.cardDark} />
-        <Shine d="M5 -40Q7 -46 16 -46H56" color={PAL.card} width={3.2} opacity={1} />
-      </g>
+        <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
       </Move>
     </g>
   ),
-
-  // "schuren": to sand — a hand on a sanding block with thick red-brown sandpaper under it, on a
-  // grey board, dust at both ends, under a double arrow (back and forth). On the intro card the
-  // block goes back and forth once, then the dust.
   'w.schuren': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={102} rx={50} ry={4} />
