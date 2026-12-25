@@ -201,7 +201,7 @@ export function countDayMilestones(practisedDays: number): number[] {
 /**
  * The start, before lesson 1 (the owner's request, 4 November 2026: from 29 October until then
  * nothing was counted before a finished lesson, so who stopped in the first run could not be seen).
- * Each device counts, once: the app opened for the first time ("/e/eerste/geopend"), and the first
+ * Each device counts, once: the first tap in the app ("/e/eerste/geopend"), and the first
  * run done, past "In welk land werk je?" ("/e/eerste/start-af"). With "/e/dag/1" that is a funnel:
  * how many new, how many through the start, how many with a lesson. Only that it happened: no help
  * language, no sector, no country, no colour, no date, no id.
@@ -234,8 +234,8 @@ function countFirstSteps(steps: readonly FirstStep[], withCount = true): FirstSt
 }
 
 /**
- * When the app opens (src/App.tsx, once per page load): "/e/eerste/geopend" the first time on this
- * device. `isNew`: this device has not begun the first run (no help language chosen yet). A device
+ * "/e/eerste/geopend", the first time on this device: at the first tap (src/App.tsx, onFirstTap), or
+ * when the app opens on a device that is not new (then it only marks). `isNew`: this device has not begun the first run (no help language chosen yet). A device
  * that has, and was here before this count existed, only marks both steps as handled, so it is never
  * counted as new; one that already counted its first open (a reload in the middle of the start) keeps
  * its "start-af" to come.
@@ -249,6 +249,23 @@ export function countFirstOpen(isNew: boolean): boolean {
     // Blocked storage: nothing is sent either way.
   }
   return false;
+}
+
+/**
+ * Calls `fn` once, at the first real tap (or key press on a button) anywhere on the page. Until
+ * 25 December 2026 opening the page was enough to count as "geopend"; robots that load the page and
+ * leave then made some 200 "new devices" a day. Returns a function that stops waiting.
+ */
+export function onFirstTap(fn: () => void, target: Pick<Window, 'addEventListener' | 'removeEventListener'> = window): () => void {
+  const stop = () => target.removeEventListener('click', tap, true);
+  const tap = (e: Event) => {
+    // A click made by a script is not a person.
+    if (!e.isTrusted) return;
+    stop();
+    fn();
+  };
+  target.addEventListener('click', tap, true);
+  return stop;
 }
 
 /** The first run is done: a country chosen on "In welk land werk je?" (src/App.tsx). "/e/eerste/start-af", once per device. */

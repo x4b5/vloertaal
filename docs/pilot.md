@@ -156,7 +156,7 @@ toestel-id.
 
 | Wat wordt geteld | Pad in GoatCounter |
 |---|---|
-| De app voor het eerst open | `/e/eerste/geopend`: één keer per toestel, op een toestel dat de start nog niet begon (sinds 4 november 2026) |
+| De app voor het eerst open | `/e/eerste/geopend`: één keer per toestel, bij de eerste tik, op een toestel dat de start nog niet begon (sinds 4 november 2026; tot 25 december 2026 al bij het openen, zonder tik, en toen telden robots mee) |
 | De start afgerond | `/e/eerste/start-af`: één keer per toestel, na de keuze bij „In welk land werk je?” (sinds 4 november 2026; tot 5 november na „Welke kleur wil je?”) |
 | Les gestart | `/e/lesson-start/l-cv` (de herhaling van de dag: `/e/lesson-start/daily`) |
 | Les gestopt | `/e/lesson-quit/l-cv/q2`: met het kwart van de les waarin iemand op ✕ → Stoppen tikte (q1 tot q4) |

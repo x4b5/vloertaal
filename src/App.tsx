@@ -75,7 +75,7 @@ import { afterSpeak, braveLine, chorusDue, type SpeakEvent } from './lib/chorus'
 import { nudgeClosed, nudgeDue, nudgeEnv, nudgeRecord, progressAtRisk } from './lib/backupNudge';
 import { SAYINGS_FROM } from './content/sayings';
 import { colleagueAtCertificate, earnCertificates, findUnit, forgetCertName, unitDone, unitJustDone } from './lib/certificate';
-import { clockMinutes, count, countDayMilestones, countArrival, countFirstOpen, countStartDone, pauseClock, quarterOf, resumeClock, startClock } from './lib/count';
+import { clockMinutes, count, countDayMilestones, countArrival, countFirstOpen, countStartDone, onFirstTap, pauseClock, quarterOf, resumeClock, startClock } from './lib/count';
 import { explainReport, testerMode } from './lib/report';
 import { recoverFromLoadError, screenChanged, setReloadWhen } from './lib/appUpdate';
 import { clearSave } from './lib/resume';
@@ -244,12 +244,14 @@ export default function App() {
   // below reads the course.
   setRulesCountry(progress.country, homeOf(progress));
   // The start, counted once per device and without anything else (src/lib/count.ts): the first
-  // open of a device that has not begun the first run. Not the coaches' page or the owner's
-  // (#begeleiders, #beheer): a coach's look is not a new learner.
+  // tap on a device that has not begun the first run (a robot only opens the page). Not the
+  // coaches' page or the owner's (#begeleiders, #beheer): a coach's look is not a new learner.
   useEffect(() => {
-    if (!coachesRequested() && !adminRequested()) countFirstOpen(!start.progress.onboarded);
     // Opened through a link someone shared ("?via=collega", src/lib/count.ts countArrival).
     countArrival(typeof location === 'undefined' ? '' : location.search);
+    if (coachesRequested() || adminRequested()) return;
+    if (start.progress.onboarded) countFirstOpen(false);
+    else return onFirstTap(() => countFirstOpen(true));
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
   /** "Je reeks is gestopt bij N": shown once on this open, before the path. */
   const [stopped, setStopped] = useState<number | null>(start.stopped);
