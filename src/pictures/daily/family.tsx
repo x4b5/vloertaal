@@ -53,7 +53,7 @@ export default {
   'w.wonen': () => (
     <g>
       <Ground cx={60} cy={106} rx={48} ry={4} />
-      <House x={48} y={106} w={78} />
+      <House x={46} y={106} w={68} />
       <Figure who="amina" x={99} y={107} s={0.5} step={0} left near={[[15, -64], [17, -80]]} expr="joy" />
     </g>
   ),

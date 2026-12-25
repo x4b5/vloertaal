@@ -1,5 +1,6 @@
+import { HandRug } from '../handrug';
 import type { JSX } from 'react';
-import { Arrow, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Arrow, Move, PAL, SKIN, Shine } from '../kit';
 
 /** A juice carton standing with its bottom at (x, 96): right side, front, gable top, its label an orange with a leaf. */
 const carton = (x: number) => (
@@ -33,7 +34,7 @@ export default {
       <Move kind="from" dx={20} dy={-26}>
         {carton(56)}
         {/* The hand round the carton's side edge, from the right (the grip pose of 5 December 2026) */}
-        <Hand pose="hold" x={99} y={66} rotate={-80} scale={0.66} arm={60} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+        <HandRug pose="om" x={103} y={66} rotate={-84} scale={0.7} arm={60} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
       </Move>
       <Shine d="M10 101H40" width={2.2} opacity={0.5} />
     </g>

@@ -1,3 +1,4 @@
+import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, CurveArrow, ExclaimMark, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { StrangerBust } from './bust';
@@ -70,20 +71,7 @@ function CoinStack({ cx, base, n = 4, rx = 13, ghost = false }: { cx: number; ba
 }
 
 /** A small house, its base centred on (x, y): `s` = 1 is 42 wide. */
-function House({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.paperShade} opacity={1} at={[30, -18, 14, 30]}>
-        <rect x="-21" y="-32" width="42" height="32" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M-27 -29L0 -54L27 -29Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M0 -54L27 -29H0Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="-6" y="-19" width="12" height="19" rx="2" fill={PAL.wood} />
-      <rect x="-17" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="9" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-    </g>
-  );
-}
+const House = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
 
 export default {
   // "de huur": the rent — a house, and in front of it the landlord (the stranger, not one of the

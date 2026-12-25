@@ -1,20 +1,10 @@
+import { Huis, PANNEN, WIT } from '../echt/huis';
 import type { JSX } from 'react';
-import { PAL, QuestionMark, Shade } from '../kit';
+import { PAL, QuestionMark } from '../kit';
 import { Bust } from '../bust';
 
 /** A small house (home), its floor middle at (x, y), about 26 wide. */
-function House({ x, y }: { x: number; y: number }) {
-  return (
-    <g>
-      <Shade color={PAL.cardShade} opacity={1} at={[x + 16, y - 9, 7, 14]}>
-        <rect x={x - 11} y={y - 17} width="22" height="17" rx="1" fill={PAL.card} />
-      </Shade>
-      <path d={`M${x - 15} ${y - 15}L${x} ${y - 29}L${x + 15} ${y - 15}Z`} fill={PAL.clay} stroke={PAL.clay} strokeWidth="2" strokeLinejoin="round" />
-      <path d={`M${x} ${y - 29}L${x + 15} ${y - 15}H${x + 6}Z`} fill={PAL.clayShade} />
-      <rect x={x - 4} y={y - 11} width="8" height="11" rx="1" fill={PAL.woodShade} />
-    </g>
-  );
-}
+const House = ({ x, y }: { x: number; y: number }) => <Huis x={x} y={y} s={0.46} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
 
 export default {
   // "verward": confused (the person does not know where they are) — Henk, the old client, looks

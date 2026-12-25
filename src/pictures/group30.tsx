@@ -1,3 +1,4 @@
+import { Huis } from './echt/huis';
 import { useId, type JSX } from 'react';
 import { Bubble, Clock, Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
 
@@ -20,25 +21,8 @@ import { Bubble, Clock, Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit
 const GLASS = '#e3f5ff';
 
 /** A gabled house front: walls, roof, door and window; (x, y) is the bottom left, w wide. */
-function House({ x, y, w, h, wall, wallShade, roof = PAL.slate, door = PAL.blue }: {
-  x: number; y: number; w: number; h: number; wall: string; wallShade: string; roof?: string; door?: string;
-}) {
-  const top = y - h;
-  const peak = top - w * 0.42;
-  const dw = w * 0.26;
-  return (
-    <g strokeLinejoin="round">
-      <Shade color={wallShade} opacity={1} at={[x + w * 1.05, y - h / 2, w * 0.28, h]}>
-        <rect x={x} y={top} width={w} height={h} fill={wall} />
-      </Shade>
-      <path d={`M${x - 4} ${top + 2}L${x + w / 2} ${peak}L${x + w + 4} ${top + 2}Z`} fill={roof} stroke={roof} strokeWidth="3" />
-      <path d={`M${x + w / 2} ${peak}L${x + w + 4} ${top + 2}H${x + w / 2}Z`} fill="#000" opacity=".16" />
-      <rect x={x + w * 0.16} y={y - h * 0.5} width={dw} height={h * 0.5} rx="2" fill={door} />
-      <rect x={x + w * 0.54} y={y - h * 0.72} width={w * 0.3} height={w * 0.3} rx="2" fill={PAL.white} />
-      <rect x={x + w * 0.54 + 1.6} y={y - h * 0.72 + 1.6} width={w * 0.3 - 3.2} height={w * 0.3 - 3.2} rx="1.4" fill={PAL.ice} />
-      <path d={`M${x + w * 0.69} ${y - h * 0.72}V${y - h * 0.72 + w * 0.3}`} stroke={PAL.white} strokeWidth="2" />
-    </g>
-  );
+function House({ x, y, w, wall, wallShade, door = PAL.blue }: { x: number; y: number; w: number; wall: string; wallShade: string; door?: string }) {
+  return <Huis x={x + w / 2} y={y} s={w / 52} muur={[wall, wallShade]} deur={door} />;
 }
 
 export default {
@@ -265,7 +249,7 @@ export default {
     <g>
       <Ground cy={106} rx={44} />
       <rect x="72" y="20" width="10" height="22" rx="2" fill={PAL.clayShade} />
-      <House x={24} y={104} w={72} h={50} wall={PAL.clay} wallShade={PAL.clayShade} />
+      <House x={24} y={104} w={72} wall={PAL.clay} wallShade={PAL.clayShade} />
       <Shine d="M30 60V70" color={PAL.clayLight} width={3} opacity={0.9} />
     </g>
   ),
@@ -291,9 +275,9 @@ export default {
   'e.huizen': () => (
     <g>
       <Ground cy={106} rx={48} />
-      <House x={12} y={104} w={30} h={34} wall={PAL.card} wallShade={PAL.cardShade} roof={PAL.slate} />
-      <House x={78} y={104} w={30} h={30} wall={PAL.blueLight} wallShade={PAL.blue} roof={PAL.slate} door={PAL.navy} />
-      <House x={40} y={104} w={40} h={46} wall={PAL.clay} wallShade={PAL.clayShade} roof={PAL.redShade} />
+      <House x={12} y={104} w={30} wall={PAL.card} wallShade={PAL.cardShade} />
+      <House x={78} y={104} w={30} wall={PAL.blueLight} wallShade={PAL.blue} door={PAL.navy} />
+      <House x={40} y={104} w={40} wall={PAL.clay} wallShade={PAL.clayShade} />
     </g>
   ),
 

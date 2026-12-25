@@ -1,5 +1,6 @@
+import { HandRug } from '../handrug';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Move, PAL, SKIN, Shine } from '../kit';
 
 export default {
   // "toeteren": to sound the horn — the driver's view of the steering wheel of the wheel loader: a
@@ -23,7 +24,7 @@ export default {
       <path d="M47 58Q50 54 55 54" fill="none" stroke={PAL.yellowShine} strokeWidth="2.6" />
       {/* The hand pressing the pad */}
       <Move kind="fast" dy={24}>
-        <Hand pose="open" x={56} y={104} scale={0.78} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />
+        <HandRug x={56} y={104} scale={0.78} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />
       </Move>
       {/* The sound */}
       <Move kind="show">

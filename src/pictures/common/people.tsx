@@ -2,7 +2,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { House } from '../daily/parts';
-import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble, Ground, Hand, PAL, SKIN, Shade } from '../kit';
 import { Oor, Uitsnede } from '../echt/gezicht';
 import { Verfplas } from '../echt/verf';
 import { Kop } from '../leven/kop';
@@ -23,13 +23,26 @@ const Plate = ({ x, y, rx }: { x: number; y: number; rx: number }) => (
 );
 
 /** The pair of legs from the hips down, in shorts and shoes, seen from the front. */
-const Legs = ({ bare, children }: { bare: string; children?: ReactNode }) => (
+const Legs = ({ skin, children }: { skin: [string, string]; children?: ReactNode }) => (
   <g strokeLinejoin="round">
-    <Ground cx={60} cy={108} rx={36} ry={4} />
-    <path d="M42 34L44 70L42 98H54L58 70V34Z" fill={bare} /><path d="M78 34L76 70L78 98H66L62 70V34Z" fill={SKIN.amina[1]} />
-    <path d="M36 12H84L86 44H63L60 34L57 44H34Z" fill={PAL.blue} /><path d="M72 12H84L86 44H72Z" fill={PAL.blueShade} />
-    <path d="M36 12H84V19H36Z" fill={PAL.navy} />
-    <path d="M41 96H55V104Q55 108 51 108H31Q29 101 41 96Z" fill={PAL.slate} /><path d="M79 96H65V104Q65 108 69 108H89Q91 101 79 96Z" fill={PAL.slateDark} />
+    <Ground cx={64} cy={109} rx={34} ry={4} />
+    {/* Bare legs from the front (25 December 2026): the thigh, the knee, the calf and the ankle, bare feet in low shoes */}
+    {[1, -1].map((k) => (
+      <g key={k} transform={`translate(64 0) scale(${k} 1)`}>
+        <Shade color={skin[1]} opacity={0.8} at={[k > 0 ? 20 : 2, 70, 6, 50]}>
+          <path d="M3 34C3 46 4.6 54 5.6 61C4.4 68 4 76 5.6 84C6.6 90 7 94 6.8 101H14.4C14.4 94 16.4 88 18 80C19 74 17.6 67 16.8 61C19.4 52 21 44 21 34Z" fill={skin[0]} />
+        </Shade>
+        <path className="pic-fine" d="M7 57.6Q11 54.8 15.4 57.6M7.6 63.6Q11.4 66.4 15 63.4M8.4 98Q9.6 96.6 9.4 94.8" fill="none" stroke={skin[1]} strokeWidth="1.3" strokeLinecap="round" />
+        <path d="M5 101Q3.8 108.6 6 109H17.6Q21 108.6 19.4 105Q17 101.4 14.8 98.8Q10 101.8 6.6 98.8Q5 99.4 5 101Z" fill={PAL.slate} />
+        <path d="M5 107H19.8Q19.8 109 17.6 109H6Q5 109 5 107Z" fill="#e3e8eb" />
+      </g>
+    ))}
+    {/* The shorts, with their folds */}
+    <Shade color={PAL.blueShade} opacity={1} at={[90, 30, 10, 30]}>
+      <path d="M43 12H85Q89 28 88.6 45Q79 48 68.4 45.4L64 33L59.6 45.4Q49 48 39.4 45Q39 28 43 12Z" fill={PAL.blue} />
+    </Shade>
+    <path className="pic-fine" d="M64 18V33M57 34Q52 36 46 34M71 34Q76 36 82 34" fill="none" stroke={PAL.blueShade} strokeWidth="1.6" strokeLinecap="round" />
+    <path d="M43 12H85L86 18.6H42Z" fill={PAL.navy} />
     {children}
   </g>
 );
@@ -166,19 +179,24 @@ export default {
   ),
   // "het been": the leg, pointed out from the hip to the ankle.
   'w.been': () => (
-    <Legs bare={SKIN.amina[0]}>
+    <Legs skin={SKIN.amina}>
       <path d="M22 26V94M15 33L22 25L29 33M15 87L22 95L29 87" fill="none" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
     </Legs>
   ),
   // "de voet": a bare foot from the side.
   'w.voet': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={62} cy={98} rx={46} ry={4.4} />
-      <path d="M28 8H54V44Q56 58 70 66Q86 72 100 78Q110 82 108 91Q106 97 98 97H40Q22 98 22 82Q22 72 28 60Z" fill={SKIN.henk[0]} />
-      <path d="M28 8H36V60Q30 74 32 84Q36 92 50 92H108Q105 97 98 97H40Q22 98 22 82Q22 72 28 60Z" fill={SKIN.henk[1]} opacity=".6" />
-      <path d="M94 82Q98 85 97 90M87 80Q91 84 90 89" fill="none" stroke={SKIN.henk[1]} strokeWidth="2.6" />
-      <path d="M102 82Q107 84 106 88Q102 88 100 85Z" fill={PAL.white} opacity=".7" />
-      <path d="M26 8H56V22H26Z" fill={PAL.blue} /><path d="M26 17H56V24H26Z" fill={PAL.blueShade} />
+      <Ground cx={62} cy={99} rx={48} ry={4.4} />
+      {/* The foot from its inner side (25 December 2026): the heel, the ankle bone, the arch, the big toe with its
+          nail and the other toes behind it */}
+      {[[93, 85.6, 5], [89.4, 82.8, 4.8], [85.6, 80.6, 4.4]].map(([x, y, r]) => <circle key={x} cx={x + 3} cy={y} r={r} fill={SKIN.henk[1]} />)}
+      <Shade color={SKIN.henk[1]} opacity={0.85} at={[62, 100, 60, 10]}>
+        <path d="M27 6H53C53 24 52 38 57 48C63 58 76 65 88 74C94 78 104 80 109 86C113 92 110 97.6 103 98C97 98.4 92 97.4 86 96C78 93 68 89 58 92C50 95.6 42 98.6 33 98C22 97 17.6 89 19.6 79C22 68 29 58 28.6 44C28.4 30 27 18 27 6Z" fill={SKIN.henk[0]} />
+      </Shade>
+      <path className="pic-fine" d="M40 58Q46 54 50 59.6Q51.6 65 46.6 67M30 64Q27.4 72 27.6 80M62 60Q70 68 82 74M58 92Q68 85.6 80 90.6M94 80.4Q90.6 86 94 91" fill="none" stroke={SKIN.henk[1]} strokeWidth="1.7" />
+      <path d="M103.6 82.4Q109.6 85 110.4 90Q105.4 89.4 102.4 86.4Z" fill="#fbe6da" stroke={SKIN.henk[1]} strokeWidth=".7" />
+      <Shade color={PAL.blueShade} opacity={1} at={[58, 14, 9, 24]}><path d="M24 4H56V20Q40 25 24 20Z" fill={PAL.blue} /></Shade>
+      <path d="M24 16Q40 21 56 16V21Q40 26 24 21Z" fill={PAL.blueShade} />
     </g>
   ),
 

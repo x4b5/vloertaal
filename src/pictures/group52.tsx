@@ -1,3 +1,4 @@
+import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Pose } from './poses';
@@ -280,7 +281,7 @@ export default {
         <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
       </Move>
       {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
-      <Hand pose="open" x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
+      <HandRug x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),

@@ -87,7 +87,7 @@ export default {
   'w.overstroming': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" />
-      <House x={48} y={104} w={78} />
+      <House x={46} y={104} w={68} />
       <path d="M82 76Q84 62 92 62H102Q110 64 112 76V90H78V80Z" fill={PAL.red} /><path d="M88 75L91 66H98V75ZM101 66Q106 67 108 75H101Z" fill={PAL.ice} />
       <Water y={80} />
     </g>

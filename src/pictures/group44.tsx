@@ -1,3 +1,4 @@
+import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { ExclaimMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -202,7 +203,7 @@ export default {
           </Shade>
           <path d="M68 42Q64 68 74 96M82 37Q80 66 88 93" fill="none" stroke={PAL.redLight} strokeWidth="3.4" strokeLinecap="round" />
           {/* The flat hand on the towel, seen from the back (5 December 2026), the arm from the bottom right */}
-          <Hand pose="open" x={100} y={92} rotate={-40} scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+          <HandRug x={100} y={92} rotate={-40} mirror scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
         </Move>
       </Move>
       <Move kind="show">
