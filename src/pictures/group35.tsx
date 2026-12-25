@@ -1,3 +1,4 @@
+import { trap } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';
@@ -156,17 +157,7 @@ export default {
   ),
 
   // "de trap": the stairs — grey steps going up to the right, yellow edges, a handrail.
-  'w.trap': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      <path d="M22 67V92M92 15V36" stroke={PAL.steel} strokeWidth="3.6" strokeLinecap="round" />
-      <path d="M18 70L96 12" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={0.5} at={[114, 72, 20, 60]}>
-        <path d="M12 106V92H31V78H50V64H69V50H88V36H108V106Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M12 92H31M31 78H50M50 64H69M69 50H88M88 36H108" stroke={PAL.yellow} strokeWidth="4.5" strokeLinecap="round" />
-    </g>
-  ),
+  'w.trap': trap,
 
   // "de verzamelplaats": the assembly point — the green sign of ISO 7010 (E007) on its post: people
   // standing together in the middle, white arrows from the corners pointing at them. The safety green

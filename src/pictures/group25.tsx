@@ -1,5 +1,6 @@
+import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
-import { Arrow, BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Auto } from './echt/voertuigen';
 
@@ -371,41 +372,7 @@ export default {
   ),
 
   // "zagen": to saw — a hand saws a wooden plank; sawdust falls from the cut
-  'w.zagen': () => (
-    <g>
-      <Ground cy={106} rx={48} />
-      {/* The plank */}
-      <rect x="8" y="80" width="104" height="18" rx="3" fill={PAL.cardShade} />
-      <rect x="8" y="78" width="104" height="14" rx="3" fill={PAL.card} />
-      <path d="M14 84H40M74 86H104" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      {/* The saw: the blade in the cut, the handle up right. On the intro card it saws once, along
-          its blade: a pull back (from), then a push forward (then), ending where it is drawn. */}
-      <g transform="rotate(-24 58 76)">
-        <Move kind="from" dx={22}>
-          <Move kind="then" dx={-22}>
-            <path d="M20 70L90 62V84L20 80Z" fill={PAL.mist} strokeLinejoin="round" stroke={PAL.mist} strokeWidth="2" />
-            <path d="M22 80L90 84" stroke={PAL.steel} strokeWidth="2.4" />
-            <path d="M24 72L86 65" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-            <path d="M86 56H104Q110 56 110 64V82Q110 90 102 90H88Z" fill={PAL.wood} />
-            <rect x="93" y="64" width="9" height="16" rx="4" fill={PAL.cardDark} />
-          </Move>
-        </Move>
-      </g>
-      {/* Sawdust: it comes from the cut as the saw saws */}
-      <Move kind="show">
-        <g fill={PAL.cardShade}>
-          <circle cx="40" cy="102" r="2.4" />
-          <circle cx="47" cy="106" r="2" />
-          <circle cx="34" cy="107" r="1.8" />
-        </g>
-      </Move>
-      {/* Back and forth */}
-      <g transform="rotate(-24 60 30)">
-        <Arrow from={[52, 30]} to={[82, 30]} color={PAL.sky} width={5} head={9} />
-        <Arrow from={[52, 30]} to={[24, 30]} color={PAL.sky} width={5} head={9} />
-      </g>
-    </g>
-  ),
+  'w.zagen': zagen,
 
   // "de vonk": the spark — sparks fly off the end of a metal bar
   // On the intro card the sparks appear once at the end of the bar (one fade, no flashing).
@@ -476,28 +443,7 @@ export default {
   // "de stekker": the plug — round 8 (5 December 2026): a grey plug lying on its side, its two pins
   // pointing right at a wall socket on the right edge (so it reads as a plug, not a hook or a funnel),
   // its black cable trailing off to the left.
-  'w.stekker': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={54} cy={96} rx={44} ry={4} />
-      {/* The socket on the wall, at the right edge */}
-      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paperShade} transform="translate(2 3)" />
-      <rect x="92" y="34" width="22" height="46" rx="3" fill={PAL.paper} />
-      <circle cx="104" cy="57" r="9" fill={PAL.mist} />
-      <circle cx="104" cy="52" r="2" fill={PAL.slateDark} />
-      <circle cx="104" cy="62" r="2" fill={PAL.slateDark} />
-      {/* The cable */}
-      <path d="M30 57Q14 58 12 74Q10 88 26 90" fill="none" stroke={PAL.slate} strokeWidth="6" />
-      {/* The plug: the grip with its ribs, the round front plate, the two pins */}
-      <rect x="66" y="50.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
-      <rect x="66" y="59.5" width="20" height="4" rx="1.6" fill={PAL.steel} />
-      <Shade color={PAL.steel} opacity={0.7} at={[50, 74, 30, 10]}>
-        <path d="M28 50Q28 46 32 46H50L58 40H66V74H58L50 68H32Q28 68 28 64Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M36 48V66M42 48V66" stroke={PAL.steel} strokeWidth="1.8" />
-      <rect x="62" y="38" width="7" height="38" rx="2" fill={PAL.paperShade} />
-      <Shine d="M33 50H48" width={2.4} opacity={0.8} />
-    </g>
-  ),
+  'w.stekker': stekker,
 
   // "de elektricien": the electrician — Jada, with a lightning bolt badge and a tester screwdriver
   'w.elektricien': () => (

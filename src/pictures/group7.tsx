@@ -1,4 +1,6 @@
-import { useId, type JSX } from 'react';
+import { kraan, last, lopendeband, productie } from './echt/werkvloer';
+import { boor } from './echt/gereedschap';
+import { type JSX } from 'react';
 import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
@@ -24,20 +26,6 @@ function Gear({ cx, cy, r, n = 8, color = PAL.yellow, shade = PAL.yellowShade, h
         </g>
       </Shade>
       <circle cx={cx} cy={cy} r={r * 0.36} fill={hole} />
-    </g>
-  );
-}
-
-/** A crane hook under a yellow hook block; the block's top centre is at (x, y), scale s. */
-function Hook({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.yellowShade} opacity={1} at={[14, 8, 6, 14]}>
-        <rect x="-11" y="0" width="22" height="18" rx="5" fill={PAL.yellow} />
-      </Shade>
-      <circle cx="0" cy="8" r="4" fill={PAL.yellowShade} />
-      <path d="M0 18V30A10 10 0 1 1 -20 30V26" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M-20 26L-23 23" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
     </g>
   );
 }
@@ -85,44 +73,7 @@ export default {
 
   // "de boor": the drill — a yellow cordless drill with a black grip and battery, drill bit to the left.
   // On the intro card the bit turns: its spiral grooves run along it (two grooves), clipped to the bit.
-  'w.boor': () => {
-    const clip = `boor-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    return (
-    <g>
-      <Ground cx={74} cy={105} rx={30} ry={4} />
-      {/* Drill bit with spiral */}
-      <rect x="8" y="39" width="26" height="7" rx="3" fill={PAL.steel} />
-      <clipPath id={clip}>
-        <rect x="8" y="37.5" width="26" height="10" rx="3" />
-      </clipPath>
-      <g clipPath={`url(#${clip})`}>
-        {/* Four extra grooves past the bit's end (under the chuck at rest) fill the bit while they run */}
-        <Move kind="slow" dx={-28}>
-          <path d="M13 39.5L16 45.5M20 39.5L23 45.5M27 39.5L30 45.5M34 39.5L37 45.5M41 39.5L44 45.5M48 39.5L51 45.5M55 39.5L58 45.5M62 39.5L65 45.5" stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
-        </Move>
-      </g>
-      {/* Chuck */}
-      <rect x="28" y="33" width="14" height="19" rx="4" fill={PAL.slate} />
-      <path d="M32 36V49M37 36V49" stroke={PAL.slateDark} strokeWidth="1.8" strokeLinecap="round" />
-      <rect x="39" y="30" width="8" height="25" rx="3" fill={PAL.slateDark} />
-      {/* Grip and battery */}
-      <path d="M64 52H88L84 92H62Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="6" strokeLinejoin="round" />
-      <path d="M80 54H88L84 92H77Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="4" strokeLinejoin="round" opacity=".7" />
-      <rect x="50" y="88" width="50" height="16" rx="5" fill={PAL.slateDark} />
-      <rect x="50" y="88" width="50" height="5" rx="2.5" fill={PAL.yellow} />
-      {/* Trigger */}
-      <rect x="55" y="56" width="9" height="14" rx="4" fill={PAL.red} />
-      {/* Body */}
-      <Shade color={PAL.yellowShade} opacity={1} at={[104, 50, 16, 30]}>
-        <path d="M44 32Q44 24 52 24H92Q104 24 104 40Q104 58 92 58H52Q44 58 44 50Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M80 34V48M86 34V48M92 34V48" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinecap="round" />
-      <Shine d="M50 30H74" color={PAL.yellowShine} width={4} opacity={1} />
-      {/* Spinning */}
-      <path d="M12 30Q20 27 26 30M12 55Q20 58 26 55" fill="none" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-    );
-  },
+  'w.boor': boor,
 
   // "het beton": concrete — a concrete mixer truck (striped drum) pouring grey concrete onto a heap.
   // On the intro card the heap of concrete grows up under the chute.
@@ -142,36 +93,7 @@ export default {
 
   // "de kraan": the crane — a yellow tower crane: lattice mast, long jib, counterweight, hook
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.kraan': () => (
-    <g>
-      <Ground cx={74} cy={105} rx={22} ry={3.5} />
-      {/* Tie lines from the top */}
-      <path d="M74 10L14 28M74 10L106 28" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <path d="M68 28L74 8L80 28Z" fill={PAL.yellowShade} />
-      {/* Hook cable */}
-      <path d="M30 32V58" stroke={PAL.slate} strokeWidth="2.4" />
-      {/* On the intro card the hook is hoisted up: a copy of the cable, its top hidden behind the
-          jib, comes up with it, so the cable never breaks (docs/tekenstijl.md "Beweging") */}
-      <Move kind="from" dy={34} once>
-        <path d="M30 28V58" stroke={PAL.slate} strokeWidth="2.4" />
-        <Hook x={30} y={58} s={0.7} />
-      </Move>
-      {/* Jib and counter-jib */}
-      <rect x="10" y="26" width="98" height="8" rx="2" fill={PAL.yellow} />
-      <path d="M14 33L20 27L26 33L32 27L38 33L44 27L50 33L56 27L62 33" fill="none" stroke={PAL.yellowShade} strokeWidth="1.8" strokeLinejoin="round" />
-      <rect x="27" y="32" width="8" height="4" rx="1.5" fill={PAL.slate} />
-      <rect x="94" y="34" width="14" height="14" rx="2" fill={PAL.slate} />
-      <rect x="101" y="34" width="7" height="14" rx="2" fill={PAL.slateDark} />
-      {/* Mast */}
-      <rect x="67" y="30" width="14" height="74" rx="2" fill={PAL.yellow} />
-      <rect x="76" y="30" width="5" height="74" rx="2" fill={PAL.yellowShade} />
-      <path d="M69 46L79 56L69 66L79 76L69 86L79 96" fill="none" stroke={PAL.yellowShade} strokeWidth="2" strokeLinejoin="round" />
-      {/* Cab */}
-      <rect x="54" y="34" width="14" height="12" rx="3" fill={PAL.slate} />
-      <rect x="56" y="36" width="8" height="6" rx="1.5" fill={PAL.ice} />
-      <rect x="62" y="100" width="24" height="6" rx="2" fill={PAL.slate} />
-    </g>
-  ),
+  'w.kraan': kraan,
 
   // "de valbeveiliging": fall protection — Bram in a dark harness, his red lanyard clipped to a
   // steel lifeline above him
@@ -198,23 +120,7 @@ export default {
   ),
 
   // "de last": the load — a heavy wooden crate hanging on two orange slings from a crane hook
-  'w.last': () => (
-    <g>
-      <path d="M60 4V16" stroke={PAL.slate} strokeWidth="3" />
-      {/* Slings */}
-      <path d="M50 52L22 72M50 52L98 72" stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />
-      <Hook x={60} y={14} s={1} />
-      {/* Crate */}
-      <Shade color={PAL.cardDark} opacity={0.8} at={[106, 90, 12, 30]}>
-        <rect x="16" y="70" width="88" height="36" rx="3" fill={PAL.card} />
-      </Shade>
-      <path d="M22 76L98 100" stroke={PAL.cardShade} strokeWidth="5" strokeLinecap="round" />
-      <path d="M16 82H104M16 94H104" stroke={PAL.cardShade} strokeWidth="1.8" />
-      <rect x="16" y="70" width="8" height="36" rx="2" fill={PAL.cardDark} />
-      <rect x="96" y="70" width="8" height="36" rx="2" fill={PAL.cardDark} />
-      <rect x="16" y="70" width="88" height="6" rx="2" fill={PAL.cardDark} />
-    </g>
-  ),
+  'w.last': last,
 
   // "vallen": to fall — Bram tumbles backwards through the air, arms and legs flung up; motion
   // lines above him, his shadow on the floor below. On the intro card (docs/tekenstijl.md
@@ -242,31 +148,7 @@ export default {
 
   // "de lopende band": the conveyor belt — a long dark belt on rollers and legs, boxes riding
   // on it, motion lines behind them
-  'w.lopendeband': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={52} ry={4} />
-      {/* Legs */}
-      <path d="M22 80V102M98 80V102M60 80V102" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M22 96H98" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Belt */}
-      <rect x="8" y="66" width="104" height="16" rx="8" fill={PAL.slateDark} />
-      <rect x="12" y="66" width="96" height="5" rx="2.5" fill={PAL.slate} />
-      {[16, 104].map((x) => (
-        <g key={x}>
-          <circle cx={x} cy="74" r="6" fill={PAL.mist} />
-          <circle cx={x} cy="74" r="2.2" fill={PAL.steel} />
-        </g>
-      ))}
-      <path d="M30 77H42M54 77H66M78 77H90" stroke={PAL.steel} strokeWidth="2.2" strokeLinecap="round" />
-      {/* Boxes (on the intro card they ride in along the belt) */}
-      <Move kind="slow" dx={-20}>
-        <Box x={22} y={44} w={24} h={22} depth={8} />
-        <Box x={66} y={44} w={24} h={22} depth={8} />
-        <Motion x={20} y={54} dir={180} spread={40} n={3} len={8} gap={0} color={PAL.line} width={3} />
-        <Motion x={64} y={54} dir={180} spread={40} n={3} len={8} gap={0} color={PAL.line} width={3} />
-      </Move>
-    </g>
-  ),
+  'w.lopendeband': lopendeband,
 
   // "beschadigd": damaged — a cardboard box with a crushed, torn corner and a big rip in front
   'w.beschadigd': () => (
@@ -371,32 +253,7 @@ export default {
 
   // "de productie": production — a machine on a line turns out a row of identical yellow products.
   // On the intro card the products come out of the machine and run along the belt to the right.
-  'w.productie': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={52} ry={4} />
-      {/* Belt */}
-      <path d="M30 86V102M96 86V102" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <rect x="8" y="76" width="104" height="12" rx="6" fill={PAL.slateDark} />
-      <rect x="12" y="76" width="96" height="4" rx="2" fill={PAL.slate} />
-      {/* Products coming out */}
-      {[56, 76, 96].map((cx) => (
-        <Move key={cx} kind="slow" dx={-24}>
-          <rect x={cx - 7} y="56" width="14" height="20" rx="3" fill={PAL.yellow} />
-          <rect x={cx} y="56" width="7" height="20" rx="3" fill={PAL.yellowShade} />
-          <rect x={cx - 7} y="53" width="14" height="5" rx="2" fill={PAL.red} />
-          <rect x={cx - 7} y="63" width="14" height="6" fill={PAL.paper} />
-        </Move>
-      ))}
-      {/* The machine over the start of the line */}
-      <Shade color={PAL.blueShade} opacity={1} at={[50, 50, 6, 40]}>
-        <path d="M10 82V30Q10 24 16 24H40Q46 24 46 30V82H38V60H18V82Z" fill={PAL.blue} />
-      </Shade>
-      <Gear cx={28} cy={40} r={7} n={8} hole={PAL.blue} />
-      <rect x="18" y="60" width="20" height="16" fill={PAL.slateDark} />
-      <path d="M58 44H100" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-      <path d="M94 38L102 44L94 50" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-    </g>
-  ),
+  'w.productie': productie,
 
   // "het product": the product — a finished, packed item: a blue retail box with a label and barcode
   'w.product': () => (
