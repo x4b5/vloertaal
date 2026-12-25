@@ -1,3 +1,4 @@
+import { seinlamp } from './echt/signaal';
 import { Blad } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
@@ -50,20 +51,13 @@ export default {
   // Once and slowly (a light goes on: it happens once).
   'w.lampje': () => (
     <g>
-      <Ground cx={60} cy={104} rx={32} ry={4} />
-      <rect x="32" y="84" width="56" height="18" rx="4" fill={PAL.slateDark} />
-      <rect x="32" y="82" width="56" height="16" rx="4" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[86, 62, 12, 30]}>
-        <path d="M40 82V60Q40 38 60 38Q80 38 80 60V82Z" fill={PAL.red} />
-      </Shade>
+      {seinlamp()}
       <Move kind="show" once>
-        <ellipse cx="58" cy="60" rx="8" ry="14" fill={PAL.redLight} opacity=".85" />
+        <ellipse cx="60" cy="62" rx="13" ry="19" fill={PAL.redLight} opacity=".5" />
       </Move>
-      <path d="M38 82H82" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
       <Move kind="show">
         <Motion x={60} y={56} dir={-90} spread={150} n={5} len={9} gap={30} color={PAL.red} width={4.2} />
       </Move>
-      <Shine d="M46 58Q46 48 52 44" width={3.4} opacity={0.7} />
     </g>
   ),
 

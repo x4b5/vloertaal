@@ -1,10 +1,11 @@
+import { lampdoosje } from './echt/signaal';
 import { tankvlak, vulpistool } from './echt/werkspul';
 import { parkeren } from './echt/huisraad';
 import { Rek } from './echt/magazijn';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, ExclaimMark } from './kitMeer';
-import { Box, QuestionMark, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Box, QuestionMark, Ground, Move, PAL, Shade } from './kit';
 import { Clock } from './kitMeer';
 import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
@@ -49,7 +50,6 @@ import { pompwagen } from './echt/heffen';
  */
 
 const TINT = '#e3f5ff';
-
 
 /** A flat cardboard box seen from the front (the boxes of "de stelling", ./group4.tsx). */
 function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -126,19 +126,7 @@ export default {
 
   // "het artikel": the item — ONE product: a purple carton with a picture of what is in it and a
   // barcode (no cardboard, no shipping label: not "de doos" or "het pakket").
-  'w.artikel': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={62} cy={104} rx={36} ry={5} />
-      <path d="M80 28L94 19V91L80 100Z" fill={PAL.purpleShade} stroke={PAL.purpleShade} strokeWidth="2" />
-      <path d="M30 28H80L94 19H44Z" fill={PAL.purpleLight} stroke={PAL.purpleLight} strokeWidth="2" />
-      <rect x="30" y="28" width="50" height="72" rx="2" fill={PAL.purple} />
-      <circle cx="55" cy="52" r="15" fill={PAL.yellow} />
-      <path d="M46 48A10 10 0 0 1 54 42" fill="none" stroke={PAL.yellowShine} strokeWidth="3" strokeLinecap="round" />
-      <rect x="37" y="76" width="36" height="17" rx="2.5" fill={PAL.white} />
-      <Bars x={42} y={80} h={9} k={1.15} />
-      <Shine d="M35 34V60" opacity={0.35} width={3} />
-    </g>
-  ),
+  'w.artikel': () => lampdoosje(),
 
   // "het vak": the slot — the rack of "de stelling", its boxes faded; one place is framed in sky
   // blue, with its box.

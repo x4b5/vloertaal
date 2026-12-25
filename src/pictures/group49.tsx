@@ -1,3 +1,4 @@
+import { remschijf } from './echt/maten';
 import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
 import { Verfplas } from './echt/verf';
@@ -73,38 +74,7 @@ export default {
 
   // "de rem": the brake — a round steel brake disc with holes in it and a red caliper gripping
   // its edge (no tyre: "de band" is the black tyre).
-  'w.rem': () => (
-    <g>
-      <Shade color={PAL.steel} opacity={0.85} at={[100, 62, 26, 60]}>
-        <circle cx="56" cy="62" r="42" fill={PAL.mist} />
-      </Shade>
-      {/* Holes in the disc */}
-      <g fill={PAL.steel}>
-        <circle cx="56" cy="30" r="2.8" />
-        <circle cx="33.400" cy="39.400" r="2.8" />
-        <circle cx="24" cy="62" r="2.8" />
-        <circle cx="33.400" cy="84.600" r="2.8" />
-        <circle cx="56" cy="94" r="2.8" />
-        <circle cx="78.600" cy="84.600" r="2.8" />
-      </g>
-      {/* Hub with wheel bolts */}
-      <circle cx="56" cy="62" r="20" fill={PAL.slate} />
-      <g fill={PAL.mist}>
-        <circle cx="56" cy="50" r="3" />
-        <circle cx="67.400" cy="58.300" r="3" />
-        <circle cx="63" cy="71.700" r="3" />
-        <circle cx="49" cy="71.700" r="3" />
-        <circle cx="44.600" cy="58.300" r="3" />
-      </g>
-      <circle cx="56" cy="62" r="5" fill={PAL.slateDark} />
-      <Shine d="M22 48Q28 32 42 25" opacity={0.7} />
-      {/* Caliper */}
-      <path d="M79.100 34.400A36 36 0 0 1 91.900 65.100" fill="none" stroke={PAL.redShade} strokeWidth="26" strokeLinecap="round" />
-      <path d="M77.500 36.300A33.500 33.500 0 0 1 89.400 64.900" fill="none" stroke={PAL.red} strokeWidth="19" strokeLinecap="round" />
-      <circle cx="82" cy="41" r="3" fill={PAL.redLight} />
-      <circle cx="89" cy="59" r="3" fill={PAL.redLight} />
-    </g>
-  ),
+  'w.rem': () => remschijf(),
 
   // "de lamp": the lamp, the light (round 7, 5 December 2026) — a workshop lamp hanging from its cord:
   // a green enamel shade, white inside, a big bulb under it, lit, and the light coming down from it

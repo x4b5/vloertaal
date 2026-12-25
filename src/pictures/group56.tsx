@@ -1,3 +1,4 @@
+import { penseel, verfstreek } from './echt/huiselijk';
 import { kwastje, vaatje } from './echt/plaatsen';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shade, Shine } from './kit';
@@ -82,30 +83,10 @@ export default {
   // runs from the tip, so it is a brush and not a pen.
   // On the intro card: the brush moves along and paints the stroke behind it.
   'w.penseel': () => (
-    <g strokeLinejoin="round">
-      {/* The stroke of paint the brush has just put down */}
-      <Move kind="grow" grow={0.1}>
-        <path d="M84 91Q70 99 54 96Q40 93.5 27 101" fill="none" stroke={PAINT[0]} strokeWidth="7" strokeLinecap="round" />
-      </Move>
+    <g>
+      <Move kind="grow" grow={0.1}>{verfstreek()}</Move>
       <Move kind="from" dx={-44} dy={6}>
-      <g transform="translate(-6 -7) rotate(-42 60 60)">
-        {/* The handle: thin at its end, thick before the band */}
-        <Shade color={PAL.greenShade} opacity={1} at={[67, 34, 4.5, 40]}>
-          <path d="M56.5 8Q60 3 63.5 8L66.5 58H53.5Z" fill={PAL.green} />
-        </Shade>
-        {/* The steel band, with two crimps */}
-        <Shade color={PAL.steel} opacity={1} at={[68, 66, 4, 12]}>
-          <path d="M52.5 57H67.5L67 74H53Z" fill={PAL.mist} />
-        </Shade>
-        <path d="M54 62H66M54 67H66" stroke={PAL.steel} strokeWidth="1.6" strokeLinecap="round" />
-        {/* The flat tuft, flaring out, its tip in blue */}
-        <Shade color={PAL.cardShade} opacity={1} at={[74, 88, 6, 16]}>
-          <path d="M53 73H67Q72 84 73 92Q73 98.5 67 99H53Q47 98.5 47 92Q48 84 53 73Z" fill={LIGHT_WOOD} />
-        </Shade>
-        <path d="M47.3 88Q60 92 72.7 88Q73 98.5 67 99H53Q47 98.5 47.3 88Z" fill={PAINT[0]} />
-        <path d="M56 77.5L54 85M64 77.5L66 85" stroke={PAL.cardShade} strokeWidth="1.5" strokeLinecap="round" />
-        <Shine d="M58.4 12L57.2 50" color={PAL.lime} width={2.4} opacity={0.8} />
-      </g>
+        <g transform="translate(0 -4) rotate(-42 60 60)">{penseel()}</g>
       </Move>
     </g>
   ),

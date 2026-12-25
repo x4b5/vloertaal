@@ -1,3 +1,5 @@
+import { haarnet } from './echt/lijfdingen';
+import { flesBlauw, flesGeel } from './echt/gieten';
 import { deurNaarBuiten } from './echt/laatste';
 import { dompelkraan } from './echt/spulletjes';
 import { gootsteen, natDoek } from './echt/werktuig';
@@ -312,8 +314,8 @@ const pictures: Record<string, () => JSX.Element> = {
       <Ground cx={60} cy={106} rx={26} ry={4} />
       {/* Streams meeting in the bucket */}
       <Move kind="show" once>
-        <path d="M34 44Q50 50 56 72" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
-        <path d="M86 44Q70 50 64 72" fill="none" stroke={PAL.leaf} strokeWidth="5" strokeLinecap="round" />
+        <path d="M47.6 33.6Q56 38 57 73" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
+        <path d="M72.4 33.6Q64 38 63 73" fill="none" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
       </Move>
       <Bucket x={60} y={104} s={0.95} color={PAL.mist} shade={PAL.steel} />
       <Move kind="show">
@@ -323,21 +325,11 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       {/* Left bottle, tipped to the right */}
       <Move kind="turn" turn={-62} at={[26, 44]}>
-        <g transform="rotate(62 26 44)">
-          <rect x="14" y="28" width="24" height="36" rx="7" fill={PAL.blue} />
-          <rect x="30" y="28" width="8" height="36" rx="4" fill={PAL.blueShade} />
-          <rect x="20" y="20" width="12" height="10" rx="2" fill={PAL.paper} />
-          <rect x="18" y="40" width="16" height="12" rx="2" fill={PAL.white} />
-        </g>
+        <g transform="translate(48 33) rotate(62) scale(.82) translate(-60 -15)">{flesBlauw()}</g>
       </Move>
       {/* Right bottle, tipped to the left */}
       <Move kind="turn" turn={62} at={[94, 44]}>
-        <g transform="rotate(-62 94 44)">
-          <rect x="82" y="28" width="24" height="36" rx="7" fill={PAL.yellow} />
-          <rect x="98" y="28" width="8" height="36" rx="4" fill={PAL.yellowShade} />
-          <rect x="88" y="20" width="12" height="10" rx="2" fill={PAL.paper} />
-          <rect x="86" y="40" width="16" height="12" rx="2" fill={PAL.white} />
-        </g>
+        <g transform="translate(72 33) rotate(-62) scale(.82) translate(-60 -15)">{flesGeel()}</g>
       </Move>
     </g>
   ),
@@ -407,14 +399,7 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Bust who="henk" x={60} y={124} scale={0.86} expr="neutral" />
       <g transform="translate(60 124) scale(0.86) translate(-60 -134) translate(60 22) scale(.72) translate(-60 -14)">
-        {/* Net cap over the head */}
-        <path d="M28 54C26 26 42 14 60 14C78 14 94 26 92 54Q60 44 28 54Z" fill="#e3f5ff" opacity=".9" />
-        <g stroke={PAL.sky} strokeWidth="1.6" opacity=".7" fill="none">
-          <path d="M36 26L82 50M30 38L70 58M46 18L90 40M58 14L92 30" />
-          <path d="M84 26L38 50M90 38L50 58M74 18L30 40M62 14L28 30" />
-        </g>
-        <path d="M27 54Q34 49 41 52T55 49T69 49T83 52T93 54" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-        <Shine d="M40 26Q48 18 58 17" opacity={0.9} width={3} />
+        <g transform="translate(57 0) scale(.93 1) translate(-60 2)">{haarnet()}</g>
       </g>
     </g>
   ),

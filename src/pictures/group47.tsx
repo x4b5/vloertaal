@@ -1,3 +1,4 @@
+import { plantblad } from './echt/groei';
 import { rijpeTomaat } from './echt/voedsel';
 import { Wolk, Zon } from './echt/vast';
 import { stengel } from './echt/allerlei';
@@ -68,14 +69,7 @@ function Field() {
 
 export default {
   // "het blad": the leaf — one big bright-green leaf, slanted, with a midrib, veins and a stalk
-  'w.plantblad': () => (
-    <g transform="translate(58 56) rotate(35)">
-      <path d="M0 36V58" stroke={PAL.greenShade} strokeWidth="6" strokeLinecap="round" />
-      <path d="M0 -48C24 -34 32 -4 23 18Q15 38 0 41Q-15 38 -23 18C-32 -4 -24 -34 0 -48Z" fill={PAL.leaf} />
-      <path d="M0 -48C24 -34 32 -4 23 18Q15 38 0 41Z" fill={PAL.leafShade} />
-      <path d="M0 -38V40M0 22L-15 9M0 22L15 9M0 3L-18 -11M0 3L18 -11M0 -16L-13 -27M0 -16L13 -27" fill="none" stroke={PAL.lime} strokeWidth="3" strokeLinecap="round" />
-    </g>
-  ),
+  'w.plantblad': () => plantblad(),
 
   // "de stengel": the stem — one thick dark-green stem with nodes, upright on a growing block; the
   // leaves on its side shoots are small and pale

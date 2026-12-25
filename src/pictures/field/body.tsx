@@ -1,6 +1,7 @@
+import { kniestuk } from '../echt/signaal';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
 import { Pose } from '../poses';
 import { FruitBox } from './season';
 
@@ -14,31 +15,6 @@ import { FruitBox } from './season';
  * squatting not "bukken" (Amina reaching to a low plant, an arrow down).
  */
 
-/** One knee pad standing up, seen from the front: a grey foam pad, an orange hard cap, two straps with a buckle. */
-function KneePad({ x, y, s = 1, rot = 0 }: { x: number; y: number; s?: number; rot?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
-      {/* The straps, out to both sides */}
-      <path d="M-25 -14H25M-25 14H25" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M-25 -14H25M-25 14H25" stroke={PAL.slateDark} strokeWidth="1.4" strokeLinecap="round" opacity=".6" transform="translate(0 2)" />
-      <rect x="18" y="-18" width="7" height="8" rx="1.4" fill={PAL.steel} />
-      <rect x="18" y="10" width="7" height="8" rx="1.4" fill={PAL.steel} />
-      {/* The foam pad */}
-      <Shade color={PAL.coatShade} opacity={1} at={[16, 4, 8, 32]}>
-        <path d="M-17 -24Q-17 -32 0 -32Q17 -32 17 -24V22Q17 32 0 32Q-17 32 -17 22Z" fill={PAL.coat} />
-      </Shade>
-      {/* The hard cap over the knee */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[13, 4, 6, 24]}>
-        <path d="M-11 -18Q-11 -24 0 -24Q11 -24 11 -18V14Q11 22 0 22Q-11 22 -11 14Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M-6 -12V12" stroke={PAL.orangeShade} strokeWidth="1.6" strokeLinecap="round" opacity=".8" />
-      <path d="M0 -12V12" stroke={PAL.orangeShade} strokeWidth="1.6" strokeLinecap="round" opacity=".8" />
-      <path d="M6 -12V12" stroke={PAL.orangeShade} strokeWidth="1.6" strokeLinecap="round" opacity=".8" />
-      <Shine d="M-7.4 -16Q-7.4 -20 -3 -20.6" width={2.6} opacity={0.6} />
-    </g>
-  );
-}
-
 export default {
   // "knielen": to kneel — Amina, side on, upright on both knees on the ground, her shins flat on
   // the floor behind her, her hands resting on her thighs. (No knee pads: those are their own word.)
@@ -47,7 +23,7 @@ export default {
       <Ground cx={56} cy={104} rx={40} ry={3.6} />
       <Pose who="amina" x={60} y={74} s={1.2} lean={2} expr="neutral" gaze={[1, 0.1]}
         near={[[5, 21], [-16, 21.6]]} far={[[1, 21], [-19, 21.6]]} nearFoot={160} farFoot={160}
-        nearArm={[[8, -13], [13, -1.6]]} farArm={[[11, -13], [10, -0.4]]}
+        nearArm={[[-3, -12], [6, -2]]} farArm={[[8, -13], [11, -2.4]]}
       />
     </g>
   ),
@@ -55,10 +31,10 @@ export default {
   // "de kniebeschermers": the knee pads — the pair, standing side by side: a grey foam pad with an
   // orange ribbed hard cap over the knee, two straps with buckles.
   'w.kniebeschermer': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
+    <g>
       <Ground cx={60} cy={102} rx={50} ry={4} />
-      <KneePad x={36} y={62} s={1.1} rot={-6} />
-      <KneePad x={84} y={64} s={1.1} rot={6} />
+      <g transform="translate(34 61) rotate(-5) scale(.94)">{kniestuk()}</g>
+      <g transform="translate(86 63) rotate(5) scale(.94)">{kniestuk()}</g>
     </g>
   ),
 

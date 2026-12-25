@@ -1,8 +1,9 @@
+import { schroevendraaier } from './echt/tangen';
 import { bitje } from './echt/werktuig';
 import { Slag } from './kitMeer';
 import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from './kit';
+import { Ground, PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 62 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -110,33 +111,7 @@ export default {
 
   // "de schroevendraaier": the screwdriver — a long screwdriver seen from the side, lying on the
   // floor: a fat green handle with grip grooves, a steel ferrule, a long thin shaft, a cross tip.
-  'w.schroevendraaier': () => (
-    <g strokeLinejoin="round">
-      <Lying cx={60} cy={58} angle={-10} len={100}>
-        {(fill) => (
-          <g>
-            {/* The long shaft and the pointed cross tip */}
-            <path d="M-8 -4.4H36L40 -5.2L49 0L40 5.2L36 4.4H-8Z" fill={fill ?? PAL.steel} />
-            <rect x="-15" y="-8" width="10" height="16" rx="2.5" fill={fill ?? PAL.steel} />
-            <rect x="-50" y="-14" width="38" height="28" rx="11" fill={fill ?? PAL.green} />
-            {!fill && (
-              <g>
-                <path d="M-8 -4.4H36L40 -5.2L42 -4H-8Z" fill={PAL.mist} />
-                <path d="M-8 1.4H36L40 2.2L44 2.6L40 5.2L36 4.4H-8Z" fill={STEEL_DARK} />
-                <path d="M40 -0.6L48 -0.2V0.2L40 0.6Z" fill={PAL.slate} />
-                <rect x="-15" y="-8" width="10" height="5" rx="2.5" fill={PAL.mist} />
-                <Shade color={PAL.greenShade} opacity={1} at={[-30, 16, 30, 9]}>
-                  <rect x="-50" y="-14" width="38" height="28" rx="11" fill={PAL.green} />
-                </Shade>
-                <path d="M-42 -4H-20M-42 4H-20" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
-                <Shine d="M-43 -9H-20" color={PAL.lime} width={3} opacity={0.75} />
-              </g>
-            )}
-          </g>
-        )}
-      </Lying>
-    </g>
-  ),
+  'w.schroevendraaier': () => schroevendraaier(),
 
   // "de spijker": the nail — one big steel nail standing half hammered into a block of wood: a
   // round flat head, a smooth shank (no thread: that is "de schroef") going into the wood.

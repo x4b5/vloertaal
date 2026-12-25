@@ -1,3 +1,4 @@
+import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { Zon } from './echt/vast';
 import { bespoten, gewas, oogstplant } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
@@ -620,14 +621,9 @@ export default {
   // "de krat": the crate — one plastic harvest crate, a few tomatoes in it
   'w.krat': () => (
     <g>
-      <Ground cy={106} rx={46} ry={4} />
-      <Crate x={14} y={52} w={80} h={52} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={36} y={46} r={8} />
-        <Tomato x={54} y={44} r={8} />
-        <Tomato x={72} y={46} r={8} />
-        <Tomato x={88} y={42} r={7} />
-      </Crate>
-      <Shine d="M18 60V94" opacity={0.5} />
+      {kratGroenAchter()}
+      {[[40, 52], [58, 54], [76, 57], [92, 60], [30, 59], [48, 62], [66, 65], [84, 68]].map(([x, y]) => <Tomato key={x} x={x} y={y} r={9.4} />)}
+      {kratGroenVoor()}
     </g>
   ),
 

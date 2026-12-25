@@ -1,6 +1,7 @@
+import { buurtglas, buurtpand } from '../echt/lijfdingen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { PAL } from '../kit';
 
 export default {
   // "het buurthuis": the community centre — a low, wide building with a flat roof and a big window in
@@ -8,25 +9,12 @@ export default {
   // the front (something is going on for the whole neighbourhood).
   'w.buurthuis': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={52} ry={4} />
-      {/* The building: right side, front, the flat roof */}
-      <path d="M104 46L112 40V99L104 105Z" fill={PAL.cardDark} />
-      <Shade color={PAL.cardShade} opacity={1} at={[106, 76, 8, 40]}>
-        <rect x="10" y="46" width="94" height="59" rx="2" fill={PAL.card} />
-      </Shade>
-      <path d="M6 46L14 38H114L106 46Z" fill={PAL.slate} />
-      <rect x="6" y="44" width="100" height="5" rx="1.5" fill={PAL.slateDark} />
-      {/* The big window with two neighbours at the table */}
-      <rect x="18" y="58" width="56" height="34" rx="2" fill={PAL.ice} />
+      {buurtpand()}
       <Bust who="amina" x={33} y={86} scale={0.24} expr="joy" />
       <Bust who="henk" x={59} y={86} scale={0.24} expr="pleased" look="l" />
       <rect x="20" y="84" width="52" height="5" rx="1.5" fill={PAL.wood} />
       <rect x="43" y="79" width="6" height="6" rx="1.5" fill={PAL.white} />
-      <rect x="18" y="90" width="56" height="4" fill={PAL.paperShade} />
-      <Shine d="M22 62H32" width={2.6} opacity={0.9} />
-      {/* The door */}
-      <rect x="82" y="68" width="16" height="37" rx="2" fill={PAL.sky} />
-      <path d="M85 72H95V100H85Z" fill={PAL.ice} opacity=".6" />
+      {buurtglas()}
       {/* The party flags */}
       <path d="M8 22Q60 40 112 22" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
       {[

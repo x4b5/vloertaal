@@ -1,3 +1,4 @@
+import { vluchtweg } from './echt/gangen';
 import { alarmbel } from './echt/eerste';
 import { trap } from './echt/eerste';
 import type { JSX } from 'react';
@@ -121,30 +122,7 @@ export default {
   // with white arrows, that turns and runs to an open door with the green exit sign over it. A
   // straight band with a square turn, no rounded tube. (The emergency exit itself is the green sign of
   // group3; "ontruimen" is the people going out.)
-  'w.vluchtroute': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The wall with the open door and its frame */}
-      <Shade color={PAL.steel} opacity={0.45} at={[112, 56, 8, 44]}>
-        <rect x="80" y="14" width="30" height="80" rx="1.5" fill={PAL.mist} />
-      </Shade>
-      <rect x="86" y="36" width="20" height="58" rx="1" fill={PAL.slate} />
-      <path d="M86 36L78 40V92L86 94Z" fill={PAL.paperShade} />
-      {/* The green exit sign over the door: an arrow into a doorway */}
-      <rect x="84" y="18" width="24" height="13" rx="1.5" fill={PAL.ok} />
-      <path d="M88 24.5H96" stroke={PAL.white} strokeWidth="2.6" />
-      <path d="M95 21L99 24.5L95 28Z" fill={PAL.white} stroke={PAL.white} strokeWidth="1.2" />
-      <path d="M101 28V21H105V28" fill="none" stroke={PAL.white} strokeWidth="1.8" />
-      {/* The route on the floor: up from the bottom, then right to the door */}
-      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.okShade} transform="translate(0 3)" />
-      <path d="M18 108V66Q18 62 22 62H86V80H38V108Z" fill={PAL.ok} />
-      <g fill="none" stroke={PAL.white} strokeWidth="4.4">
-        <path d="M22 99L28 93L34 99" />
-        <path d="M22 84L28 78L34 84" />
-        <path d="M48 65L54 71L48 77" />
-        <path d="M64 65L70 71L64 77" />
-      </g>
-    </g>
-  ),
+  'w.vluchtroute': () => vluchtweg(),
 
   // "de trap": the stairs — grey steps going up to the right, yellow edges, a handrail.
   'w.trap': trap,

@@ -1,3 +1,5 @@
+import { Biljet } from './echt/biljet';
+import { tasAchter, tasVoor } from './echt/lijfdingen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
@@ -281,18 +283,14 @@ export default {
         <rect x="14" y="80" width="5" height="25" fill={PAL.woodShade} />
         <rect x="53" y="80" width="5" height="25" fill={PAL.woodShade} />
         {/* The handbag on it, open at the top, its handles */}
-        <path d="M24 50Q24 40 32 40Q40 40 40 50" fill="none" stroke={PAL.redShade} strokeWidth="3" />
-        <path d="M18 52H52L56 74H14Z" fill={PAL.red} />
-        <path d="M44 52H52L56 74H46Z" fill={PAL.redShade} />
-        <path d="M18 52H52L50 56H20Z" fill={PAL.redShade} />
-        <Shine d="M20 60L18 70" color={PAL.redLight} width={2.4} opacity={0.8} />
+        {tasAchter()}
         {/* The wallet, coming out of the bag in his hand */}
         <g transform="translate(3 11) rotate(-14 46 44)">
           <rect x="36" y="36" width="22" height="15" rx="2" fill={PAL.cardDark} />
           <rect x="36" y="36" width="22" height="5" rx="1.5" fill={PAL.brown} />
           <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
         </g>
-        {/* The thief, his near hand in the bag */}
+        {tasVoor()}
         <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
@@ -360,12 +358,7 @@ export default {
       <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
-      <g transform="rotate(-8 44 79)">
-        <rect x="18" y="69" width="52" height="26" rx="3" fill={PAL.greenShade} />
-        <rect x="18" y="66" width="52" height="26" rx="3" fill={PAL.green} />
-        <rect x="22" y="70" width="44" height="18" rx="2" fill="none" stroke={PAL.lime} strokeWidth="2" />
-        <circle cx="44" cy="79" r="6" fill={PAL.lime} />
-      </g>
+      <Biljet cx={44} cy={78} w={54} rot={-8} kleur="blauw" />
       </Move>
       {/* The arrow that turns back */}
       <path d="M28 20H80Q102 20 102 42Q102 56 94 66" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />

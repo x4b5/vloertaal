@@ -1,5 +1,6 @@
+import { heuvel } from '../echt/dagding';
 import type { JSX } from 'react';
-import { Sparkle, PAL, Shade } from '../kit';
+import { Sparkle, PAL } from '../kit';
 import { Figure } from '../bust';
 
 /** The rolled diploma of "het diploma" (group13), without the cap: a paper roll with a red ribbon. */
@@ -24,18 +25,14 @@ export default {
   'w.verderkomen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The hill */}
-      <Shade color={PAL.leafShade} opacity={1} at={[120, 84, 26, 50]}>
-        <path d="M0 110V98Q34 96 52 80Q72 60 88 50Q96 45 102 48Q112 56 120 74V110Z" fill={PAL.leaf} />
-      </Shade>
-      {/* The path up the hill */}
-      <path d="M2 106Q36 100 54 84Q72 66 92 52" fill="none" stroke={PAL.tape} strokeWidth="6" />
+      {heuvel()}
       {/* The diploma at the top */}
       <g transform="translate(77 18) scale(0.3) rotate(-10 62 80)">
         <Scroll />
       </g>
       <Sparkle x={106} y={28} r={5} />
       <Sparkle x={84} y={26} r={3.4} />
-      <Figure who="jada" x={52} y={86} s={0.5} step={0.8} expr="pleased" gaze={[1, -0.3]} />
+      <Figure who="jada" x={62} y={89} s={0.5} step={0.8} expr="pleased" gaze={[1, -0.3]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

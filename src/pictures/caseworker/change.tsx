@@ -1,3 +1,4 @@
+import { Biljet } from '../echt/biljet';
 import { busLip, envelop, postbusOranje } from '../echt/spulletjes';
 import { Munt } from '../echt/vast';
 import { PANNEN } from '../echt/huis';
@@ -9,20 +10,6 @@ import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN, Shade, r1 } from '../kit';
 import { HardHat } from '../kitMeer';
-
-/** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
-function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {
-  const ox = cx + s * 0.2;
-  const a = (55 * Math.PI) / 180;
-  const sx = r1(ox + Math.cos(a) * s);
-  const sy = Math.sin(a) * s;
-  return (
-    <path
-      d={`M${sx} ${r1(cy - sy)}A${s} ${s} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
-      fill="none" stroke={color} strokeWidth={Math.max(1.8, s * 0.32)}
-    />
-  );
-}
 
 const heart = (x: number, y: number, s: number) =>
   `M${x} ${r1(y - 4 * s)}C${x} ${r1(y - 12 * s)} ${r1(x - 14 * s)} ${r1(y - 12 * s)} ${r1(x - 14 * s)} ${r1(y - 2 * s)}C${r1(x - 14 * s)} ${r1(y + 6 * s)} ${x} ${r1(y + 12 * s)} ${x} ${r1(y + 14 * s)}C${x} ${r1(y + 12 * s)} ${r1(x + 14 * s)} ${r1(y + 6 * s)} ${r1(x + 14 * s)} ${r1(y - 2 * s)}C${r1(x + 14 * s)} ${r1(y - 12 * s)} ${x} ${r1(y - 12 * s)} ${x} ${r1(y - 4 * s)}Z`;
@@ -70,19 +57,9 @@ export default {
       <path d="M48 18V13Q48 11 50 11H70Q72 11 72 13V18" fill="none" stroke={PAL.steel} strokeWidth="4" />
       <path d="M20 17H100L104 56H16Z" fill={PAL.blueShade} stroke={PAL.blue} strokeWidth="4" />
       {/* The notes standing at the back */}
-      <g transform="rotate(-5 46 46)">
-        <rect x="24" y="31" width="42" height="32" rx="1.6" fill={PAL.greenShade} />
-        <rect x="24" y="29" width="42" height="32" rx="1.6" fill={PAL.green} />
-        <circle cx="45" cy="43" r="8" fill={PAL.white} opacity=".92" />
-        <EuroSign cx={45} cy={43} s={4.2} color={PAL.greenShade} />
-      </g>
+      <Biljet cx={46} cy={42} w={48} rot={-5} kleur="blauw" />
+      <Biljet cx={78} cy={45} w={46} rot={7} kleur="oranje" />
       {/* The heap of coins */}
-      <g transform="rotate(6 84 48)">
-        <rect x="68" y="36" width="30" height="28" rx="1.6" fill={PAL.orangeShade} />
-        <rect x="68" y="34" width="30" height="28" rx="1.6" fill={PAL.orangeLight} />
-        <circle cx="83" cy="46" r="7" fill={PAL.white} opacity=".92" />
-        <EuroSign cx={83} cy={46} s={3.7} color={PAL.orangeShade} />
-      </g>
       <Munt cx={27} cy={60} r={9} />
       <Munt cx={92} cy={61} r={9} />
       <Munt cx={43} cy={60} r={10} />

@@ -1,9 +1,10 @@
+import { deurGroen } from './echt/panden';
 import { melkkarton } from './echt/werkdingen';
 import { hangslotDicht } from './echt/dagelijks';
 import { onderdeel } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { Calendar } from './kitMeer';
-import { Ground, PAL, Shade, Shine } from './kit';
+import { PAL } from './kit';
 
 /**
  * Word pictures, group 33 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -16,20 +17,7 @@ import { Ground, PAL, Shade, Shine } from './kit';
 export default {
   // "de deur": the door — a plain green door, closed, in its frame, with a yellow handle.
   // (The word's id is "bijzonderheid": the word became "de deur", the id stayed.)
-  'w.bijzonderheid': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={36} ry={4} />
-      <rect x="28" y="12" width="64" height="94" rx="4" fill={PAL.mist} />
-      <Shade color={PAL.greenShade} opacity={1} at={[88, 60, 10, 52]}>
-        <rect x="35" y="19" width="50" height="87" rx="2" fill={PAL.green} />
-      </Shade>
-      <rect x="42" y="27" width="36" height="30" rx="3" fill={PAL.greenShade} opacity=".45" />
-      <rect x="42" y="65" width="36" height="34" rx="3" fill={PAL.greenShade} opacity=".45" />
-      <rect x="68" y="58" width="13" height="6" rx="3" fill={PAL.yellow} />
-      <circle cx="70" cy="61" r="4" fill={PAL.yellowShade} />
-      <Shine d="M40 26V52" opacity={0.35} />
-    </g>
-  ),
+  'w.bijzonderheid': () => deurGroen(),
 
   // "op slot": locked — a closed padlock: the steel shackle shut into a yellow body with a keyhole.
   'w.opslot': hangslotDicht,

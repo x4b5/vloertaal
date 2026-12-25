@@ -1,3 +1,4 @@
+import { nijptang } from './echt/tangen';
 import { tegelbank, tegelkras, tegelrails, tegelslede } from './echt/restjes';
 import { lijmkam, mixer } from './echt/apparaten';
 import { useId, type JSX } from 'react';
@@ -24,9 +25,6 @@ import { Ground, Move, PAL, Shine, r1 } from './kit';
  * Six silhouettes and colours: grey blade on white ridges, grey point with a wood handle, blue
  * long base, grey ring on red handles, blue bucket with a spiral, yellow zigzag.
  */
-
-/** Darker steel (the back of a pair of jaws, the far side of a spiral): one step under PAL.steel. */
-const STEEL_DARK = '#5d6a75';
 
 /** A line with round ends: a handle, a rail, a strand. */
 const line = (d: string, stroke: string, w: number, extra: { opacity?: number; clip?: string; cap?: 'round' | 'butt' } = {}) => (
@@ -109,29 +107,7 @@ export default {
       <Move kind="from" dx={-34} dy={5}>{tegelslede()}</Move>
     </g>
   ),
-  'w.nijptang': () => (
-    <g transform="translate(60 60) scale(0.92) rotate(-14) translate(-60 -61)">
-      <Move kind="turn" turn={25} at={[60, 42.5]}>{line('M62 42Q52 70 49 106', STEEL_DARK, 8)}</Move>
-      <Move kind="turn" turn={-25} at={[60, 42.5]}>{line('M58 42Q68 70 71 106', PAL.steel, 8)}</Move>
-      {/* The handles, slightly open */}
-      <Move kind="turn" turn={25} at={[60, 42.5]}>
-        {line('M55.9 62.5Q50.95 82.6 49 106', PAL.red, 11.5)}
-        {line('M54.3 66Q50.2 84 48.6 102', PAL.redLight, 2, { opacity: 0.75 })}
-      </Move>
-      <Move kind="turn" turn={-25} at={[60, 42.5]}>
-        {line('M64.1 62.5Q69.05 82.6 71 106', PAL.redShade, 11.5)}
-        {line('M63.2 64Q67.8 83 69.6 105', PAL.red, 6.5)}
-      </Move>
-      {/* The round head: two half rings whose cutting edges meet at the top, and the pivot */}
-      <Move kind="turn" turn={25} at={[60, 42.5]}>{line('M62.5 41C78 38 77 17 60.9 17', STEEL_DARK, 9.5, { cap: 'butt' })}</Move>
-      <Move kind="turn" turn={-25} at={[60, 42.5]}>
-        {line('M57.5 41C42 38 43 17 59.1 17', PAL.steel, 9.5, { cap: 'butt' })}
-        <Shine d="M45.5 33C44.5 27 47 22 52 19.5" width={2.2} opacity={0.55} />
-      </Move>
-      <circle cx="60" cy="42.5" r="5.2" fill={PAL.slate} />
-      <circle cx="60" cy="42.5" r="1.9" fill={PAL.mist} />
-    </g>
-  ),
+  'w.nijptang': () => nijptang(),
 
   // "de mixer": the paddle mixer — a grey bucket of mortar; the steel shaft comes down into it, its
   // flat spiral paddle half out of the mortar, and a curved arrow round it on the surface: it stirs.

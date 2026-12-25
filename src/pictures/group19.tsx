@@ -1,3 +1,4 @@
+import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { Slag } from './kitMeer';
@@ -119,12 +120,10 @@ export default {
           <rect x="-9" y="-3.2" width="18" height="6.4" rx="2.4" fill="#f0c48a" transform="rotate(-40)" />
         </g>
         {/* The sling: a cloth round her neck, her forearm level in it, the hand out at the end */}
-        <path d="M46 95L25 110M74 95L83 107" stroke={PAL.paperShade} strokeWidth="6" strokeLinecap="round" />
+        {mitellaBand()}
         <path d={limb([24, 119], [86, 114], 15, 11)} fill={SKIN.jada[0]} />
         <Hand pose="fist" x={84} y={114} rotate={86} scale={0.5} skin={SKIN.jada} mirror />
-        <path d="M20 107Q50 113 85 104L82 122Q56 133 24 132Q15 131 15.6 120Z" fill={PAL.white} stroke={PAL.paperShade} strokeWidth="2.2" paintOrder="stroke" />
-        <path d="M85 104L82 122Q56 133 24 132Q60 127 74 107Z" fill={PAL.paperShade} />
-        <path d="M44 114Q48 110 52 113Q58 112 57 117Q59 122 54 123Q50 127 46 123Q41 123 42 118Q40 115 44 114Z" fill={PAL.red} />
+        {mitella()}
       </InBust>
     </g>
   ),

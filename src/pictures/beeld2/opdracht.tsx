@@ -30,7 +30,7 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={62} cy={105} rx={54} ry={4} />
       <g transform="translate(50 104) scale(0.64) translate(-12 -104)">
-        <Hall fine={false} />
+        <Hall />
       </g>
       <CurveArrow from={[50, 20]} to={[84, 40]} bend={12} color={PAL.orange} width={5} head={10} />
       <Figure who="bram" x={28} y={104} s={0.92} step={0.7} expr="pleased" near={[[16, -58], [22, -70]]}>
