@@ -101,12 +101,17 @@ niet te veel", "de helm zit niet goed", "handen kloppen niet".
 Draw these once, so they are the same everywhere; do not make a second one in a topic's own file.
 
 - **Coin, phone, sun, moon, cloud**: `src/pictures/echt/vast.tsx` (`Munt`, `Telefoon`, `Zon`, `Maan`, `Wolk`).
+- **Stack of coins**: `MuntStapel` in the same file; never a pile of plain yellow discs.
+- **Arrow**: `Arrow` and `CurveArrow` in `src/pictures/kitMeer.tsx`: one slim shape that widens to a swept head.
+- **"No" and "stop"**: `<Hand pose="stop">`, the fingers closed and the thumb along the palm. `open` has spread
+  fingers and reads as waving (the owner about "nee", 25 December 2026).
 - **Wall calendar**: `KalenderBlad` in `src/pictures/kitMeer.tsx`; `Calendar` and `CalPage` stand on it.
 - **Paper**: `src/pictures/stof.ts` makes every sheet thin with sharp corners, and turns the grey lines of
   `PAL.line` or `PAL.mist` on it into words. A line that is not text (the floor, speed lines) takes another grey.
 - **Phones and screens in older drawings**: `src/pictures/toestel.ts` gives a slate frame with a screen in it a thin
   metal edge. `data-dik` on a shape says how thick it is.
-- **Tools and fittings**: `src/pictures/echt/ambacht.tsx`, `metaal.tsx` and `werkdingen.tsx`.
+- **Tools and fittings**: `src/pictures/echt/ambacht.tsx`, `metaal.tsx`, `werkdingen.tsx` and `werktuig.tsx`.
+- **Machines**: `src/pictures/echt/apparaten.tsx`; `kast` draws a cabinet of sheet steel with its side and top.
 
 A thing drawn for one of the first topics goes in `echt/eerste.tsx` or a file of its own: a file that one of the first
 groups imports comes whole with the first screen.

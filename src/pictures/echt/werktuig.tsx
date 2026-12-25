@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { bout, kast, staal, verf } from './apparaten';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint } from './teken';
@@ -155,25 +156,32 @@ export const smeltovenLijf = teken('smeltoven', (p) => {
 });
 
 /* The lever clamp for wires: a clear housing with two orange levers. */
-export const lasklem = teken('lasklem', (p) => {
+const lasklemHuis = teken('lasklem', (p) => {
   p.grond(286, 300, 220, 34, 0.5);
   // Clear housing: back edges, the copper bar inside, then the faces
   p.p('M106 172L186 100H458L378 172Z', p.lin(106, 172, 458, 100, [0, '#eef6fa'], [1, '#c2d3dc'])).p('M378 172L458 100V228L378 300Z', p.lin(378, 0, 458, 0, [0, '#9fb3bf'], [1, '#c9d8e0'])).p(blok(106, 172, 272, 128, 6), p.lin(106, 172, 330, 300, [0, '#f7fbfd'], [0.5, '#d3e0e7'], [1, '#a9bcc7']));
   p.p('M126 226H360V242H126Z', p.lin(0, 226, 0, 242, [0, '#f0b27a'], [1, '#a5562c']), { o: 0.75 });
   p.l('M242 176V296', '#8fa4b0', 4, { o: 0.7 }).l('M112 178H372', '#ffffff', 4, { o: 0.9 });
-  for (const [i, x, c, d] of [[0, 176, '#2f74ae', 'M170 262C150 300 110 350 52 424'], [1, 308, '#7a4a26', 'M302 262C284 306 250 356 184 432']] as const) {
+  for (const [x, c, d] of [[176, '#2f74ae', 'M170 262C150 300 110 350 52 424'], [308, '#7a4a26', 'M302 262C284 306 250 356 184 432']] as const) {
     // The stripped end of the wire in its port, seen through the housing
     p.l(`M${x} 256L${x + 26} 224`, '#a5562c', 15, { cap: 'butt' }).l(`M${x - 2} 254L${x + 24} 222`, '#ffd0a6', 5, { cap: 'butt' });
     p.e(x, 258, 26, 25, '#59656d').e(x, 258, 21, 20, '#14191c');
     p.l(d, tint(c, -0.55), 33).l(d, c, 27).l(d, tint(c, 0.55), 7, { t: 'translate(-7 -4)', o: 0.85 });
-    // The lever, folded down over the top
-    const m = plane([x - 54, 166], [x + 44, 166], [x + 116, 100], [x + 18, 100]);
-    p.op(m, () => p.p('M0.02 0.02H0.98V0.98H0.02Z', '#8a3507', { o: 0.6 }));
-    p.p(`M${x - 54} 160H${x + 44}V178H${x - 54}Z`, verf(p, 0, 156, 0, 182, '#e8711b')).p(`M${x + 44} 160L${x + 112} 96V112L${x + 44} 178Z`, '#9a4208').p(`M${x - 54} 160L${x + 16} 96H${x + 112}L${x + 44} 160Z`, p.lin(x - 54, 160, x + 112, 96, [0, '#f7a05a'], [0.5, '#f0822c'], [1, '#d5651d']));
-    for (let k = 0; k < 4; k++) p.l(`M${x - 34 + k * 9} ${152 - k * 8.4}H${x + 42 + k * 9}`, '#b34a0c', 3.4, { o: 0.75 }).l(`M${x - 34 + k * 9} ${149 - k * 8.4}H${x + 42 + k * 9}`, '#ffd0a6', 2, { o: 0.8 });
-    if (i) p.gloed(366, 280, 26, 30, '#ffffff', 0.35);
   }
 });
+/** A lever, folded down over the top at x. */
+const lasklemHendel = (x: number) => teken(`lasklem-${x}`, (p) => {
+  p.op(plane([x - 54, 166], [x + 44, 166], [x + 116, 100], [x + 18, 100]), () => p.p('M0.02 0.02H0.98V0.98H0.02Z', '#8a3507', { o: 0.6 }));
+  p.p(`M${x - 54} 160H${x + 44}V178H${x - 54}Z`, verf(p, 0, 156, 0, 182, '#e8711b')).p(`M${x + 44} 160L${x + 112} 96V112L${x + 44} 178Z`, '#9a4208').p(`M${x - 54} 160L${x + 16} 96H${x + 112}L${x + 44} 160Z`, p.lin(x - 54, 160, x + 112, 96, [0, '#f7a05a'], [0.5, '#f0822c'], [1, '#d5651d']));
+  for (let k = 0; k < 4; k++) p.l(`M${x - 34 + k * 9} ${152 - k * 8.4}H${x + 42 + k * 9}`, '#b34a0c', 3.4, { o: 0.75 }).l(`M${x - 34 + k * 9} ${149 - k * 8.4}H${x + 42 + k * 9}`, '#ffd0a6', 2, { o: 0.8 });
+});
+const hendels = [176, 308].map((x) => [x, lasklemHendel(x)] as const);
+export const lasklem = () => (
+  <g>
+    {lasklemHuis()}
+    {hendels.map(([x, hendel]) => <Move key={x} kind="turn" turn={60} at={[(x + 64) / 4, 25]}>{hendel()}</Move>)}
+  </g>
+);
 
 /* The attic: rafters, boards, roof window, floor. */
 export const zolder = teken('zolder', (p) => {
@@ -232,4 +240,10 @@ export const natDoek = teken('spoelen-doek', (p) => {
 export const hanglamp = teken('hanglamp', (p) => {
   p.l('M240 0V44', '#39434b', 5).gloed(240, 118, 130, 70, '#ffe08a', 0.55);
   p.e(240, 104, 28, 20, '#fff6d0').p('M228 40H252L258 58H222Z', staal(p, 222, 0, 258, 0, '#c9a23a')).p('M222 56H258C296 64 308 84 312 106H168C172 84 184 64 222 56Z', p.lin(168, 0, 312, 0, [0, '#7a2a12'], [0.25, '#e07a52'], [0.5, '#c4532c'], [1, '#6b2410'])).e(240, 106, 72, 9, '#6b2410').e(240, 107, 64, 7, '#ffefb8');
+});
+
+/** A stretch of street in the distance, fading at both ends: something behind people stands on it. */
+export const straat = teken('straat', (p) => {
+  const uit = (c: string) => p.lin(20, 0, 460, 0, [0, c, 0], [0.16, c], [0.84, c], [1, c, 0]);
+  p.p('M20 128H460V142H20Z', uit('#cfd4d2')).p('M20 140H460V214H20Z', uit('#8a9297')).p('M20 138H460V145H20Z', uit('#f1efe8')).l('M70 204H420', '#ffffff', 5, { dash: '34 26', o: 0.8, cap: 'butt' });
 });

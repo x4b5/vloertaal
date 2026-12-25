@@ -1,4 +1,4 @@
-import { Telefoon } from './echt/vast';
+import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, Figure } from './bust';
@@ -33,17 +33,6 @@ function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y:
       <path d="M-17 2Q0 -16 17 2" fill="none" stroke={color} strokeWidth="9" strokeLinecap="round" />
       <rect x="-27" y="-1" width="17" height="11" rx="4.5" transform="rotate(22 -18 4)" />
       <rect x="10" y="-1" width="17" height="11" rx="4.5" transform="rotate(-22 18 4)" />
-    </g>
-  );
-}
-
-/** A coin lying flat, its top face centred on (cx, cy). */
-function Coin({ cx, cy }: { cx: number; cy: number }) {
-  return (
-    <g>
-      <path d={`M${cx - 16} ${cy}V${cy + 6}A16 6 0 0 0 ${cx + 16} ${cy + 6}V${cy}Z`} fill={PAL.yellowShade} />
-      <ellipse cx={cx} cy={cy} rx="16" ry="6" fill={PAL.yellow} />
-      <ellipse cx={cx} cy={cy} rx="10" ry="3.4" fill="none" stroke={PAL.yellowShade} strokeWidth="1.8" />
     </g>
   );
 }
@@ -227,9 +216,7 @@ export default {
         <rect x="24" y="40" width="26" height="8" rx="4" fill={PAL.ok} />
         <rect x="24" y="54" width="18" height="6" rx="3" fill={PAL.mist} />
       </Telefoon>
-      <Coin cx={88} cy={92} />
-      <Coin cx={88} cy={82} />
-      <Coin cx={88} cy={72} />
+      <MuntStapel cx={88} base={105} n={4} rx={15} />
       <CurveArrow from={[90, 58]} to={[64, 34]} bend={12} color={PAL.green} width={6} head={11} />
       <Sparkle x={104} y={56} r={6} />
     </g>

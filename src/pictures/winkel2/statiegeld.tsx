@@ -1,6 +1,7 @@
+import { Munt } from '../echt/vast';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Ground, Move, PAL, Shade } from '../kit';
 
 export default {
   // "het statiegeld": the deposit (money back for an empty bottle or can) — an empty green bottle and an
@@ -25,10 +26,7 @@ export default {
       <CurveArrow from={[30, 30]} to={[66, 26]} bend={14} color={PAL.sky} width={7} head={12} />
       {/* The coin */}
       <Move kind="from" dx={-56} dy={10} once>
-        <circle cx="88" cy="68" r="22" fill={PAL.yellowShade} />
-        <circle cx="86" cy="64" r="22" fill={PAL.yellow} />
-        <circle cx="86" cy="64" r="14" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
-        <Shine d="M70 58Q72 48 82 45" color={PAL.yellowShine} width={3.4} opacity={0.9} />
+        <Munt x={88} y={68} r={20} />
       </Move>
     </g>
   ),
