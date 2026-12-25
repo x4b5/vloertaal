@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * Makes the app icons from the logo in src/components/Logo.tsx (a quiet portrait of Bram, the V on his hat).
+ * Makes the app icons from the logo in src/dev/LogoArt.tsx (a quiet portrait of Bram, the V on his hat).
  *
- * Opens /?shot=logo on the dev server, takes each variant's SVG as React draws it, strips the
- * app-only bits (classes, inline styles, aria), and writes:
+ * Opens /?shot=logo on the dev server, takes each variant's SVG as the page draws it, with its
+ * soft light (./los-svg.cjs), and writes:
  *
  *   public/icon.svg               small drawing, rounded   (SVG favicon)
- *   public/icon-full.svg          full head, rounded       (source of the large icons)
+ *   public/icon-full.svg          full head, rounded       (source of the large icons; the app's own logo from 56 px)
  *   public/icon-maskable.svg      full head, safe zone     (source of the maskable icon)
  *   public/icon-192.png, icon-512.png       full head, rounded corners  (manifest "any")
  *   public/icon-maskable-512.png             full bleed, safe zone       (manifest "maskable")
@@ -19,25 +19,14 @@
  */
 const fs = require('fs');
 const path = require('path');
+const losSvg = require('./los-svg.cjs');
+const { klein } = require('./palet-png.cjs');
 let playwright;
 try { playwright = require('playwright'); } catch { playwright = require('/opt/node22/lib/node_modules/playwright'); }
 
 const base = process.argv.find((a) => a.startsWith('--base='))?.slice(7) ?? 'http://localhost:5173';
 const root = path.resolve(__dirname, '..', '..');
 const pub = (f) => path.join(root, 'public', f);
-
-/** The SVG as a standalone file: no React-only attributes, ids made stable. */
-function clean(svg, prefix) {
-  let s = svg
-    .replace(/^<svg[^>]*>/, '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">')
-    // The rig's joints turn with CSS (rotate + transform-origin): as a transform in a file of its own.
-    .replace(/ style="rotate: ?(-?[\d.]+)deg; ?transform-origin: ?([\d.]+)px ([\d.]+)px;?"/g, ' transform="rotate($1 $2 $3)"')
-    .replace(/ style="translate: ?(-?[\d.]+)px(?: 0(?:px)?)?;?"/g, ' transform="translate($1 0)"')
-    .replace(/ (class|style|aria-hidden|focusable)="[^"]*"/g, '');
-  const ids = [...new Set([...s.matchAll(/ id="([^"]+)"/g)].map((m) => m[1]))].sort((a, b) => b.length - a.length);
-  ids.forEach((id, i) => { s = s.split(id).join(`${prefix}${i}`); });
-  return s;
-}
 
 /** A Windows .ico with PNG images inside (Vista and later read these). */
 function ico(images) {
@@ -67,12 +56,14 @@ function ico(images) {
   await page.goto(`${base}/?shot=logo&px=120`);
   await page.waitForSelector('#icon-full-round svg');
   await page.evaluate(() => document.fonts.ready);
-  const grab = (id) => page.$eval(`#icon-${id} svg`, (el) => el.outerHTML);
+  await page.waitForTimeout(500);
+  await page.evaluate(`window.losSvg = ${losSvg}`);
+  const grab = (id) => page.$eval(`#icon-${id} svg`, (el) => window.losSvg(el, '0 0 120 120').trim());
   const svgs = {
-    full: clean(await grab('full-round'), 'f'),
-    square: clean(await grab('full-square'), 's'),
-    mask: clean(await grab('full-mask'), 'm'),
-    small: clean(await grab('small-round'), 'v'),
+    full: await grab('full-round'),
+    square: await grab('full-square'),
+    mask: await grab('full-mask'),
+    small: await grab('small-round'),
   };
   fs.writeFileSync(pub('icon.svg'), `${svgs.small}\n`);
   fs.writeFileSync(pub('icon-full.svg'), `${svgs.full}\n`);
@@ -95,7 +86,8 @@ function ico(images) {
     ['favicon-16.png', svgs.small, 16],
   ];
   for (const [file, svg, size] of out) {
-    fs.writeFileSync(pub(file), await render(svg, size));
+    const png = await render(svg, size);
+    fs.writeFileSync(pub(file), size > 100 ? await klein(page, png) : png);
     console.log('wrote', `public/${file}`, `${size}px`);
   }
   const icoImages = [];

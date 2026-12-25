@@ -281,11 +281,9 @@ export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }:
   );
 }
 
-export const FACE_D = 'M43.4 52C42.8 59 43.2 65.6 44.6 70C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C73.2 79 75.2 74.4 75.8 69.2C76 66.8 77 65.2 77.2 62.4C77.4 60 76.4 58 76.6 55C77.2 43 72 34 60 34C49 34 43.8 41 43.4 52Z';
-/** More outlines of Bram's head, shared with the logo (Logo.tsx). */
-export const SIDE_D = 'M71 37.4C75 42 77 48 76.6 55C76.4 58 77.4 60 77.2 62.4C77 65.2 76 66.8 75.8 69.2C75.2 74.4 73.2 79 69.8 83C67.8 85.3 65.2 86.4 62.4 86C68 82.6 71.2 77 72 70.6C72.2 68 73.4 66 73.6 63C73.8 60 72.8 58 73 55C73.4 48 72.8 42 71 37.4Z';
-export const EAR_D = 'M47.8 58.4C47.4 55 45.4 53.3 43 53.5C40 53.8 38.9 56.6 39.3 59.8C39.6 62.4 41 64 41.6 66C42.1 67.8 43 69.3 44.7 69.1C46.2 68.9 46.6 67.2 47 65.4L48.4 62Z';
-export const NECK_SHADE_D = 'M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z';
+/** Bram's ear and the shade under his chin. */
+const EAR_D = 'M47.8 58.4C47.4 55 45.4 53.3 43 53.5C40 53.8 38.9 56.6 39.3 59.8C39.6 62.4 41 64 41.6 66C42.1 67.8 43 69.3 44.7 69.1C46.2 68.9 46.6 67.2 47 65.4L48.4 62Z';
+const NECK_SHADE_D = 'M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z';
 
 /** The face's skin: the temple, the cheekbone, the jaw and the chin as soft planes. */
 export function Vel({ skin }: { skin: string }) {
@@ -367,7 +365,8 @@ const KRULLEN = ['', '', ''];
 for (let i = 1; i < 260; i++) {
   const [r, a] = [Math.sqrt(i / 260), i * 2.39996];
   const [x, y] = [59.4 + Math.cos(a) * 22.6 * r + los(i), 51 + Math.sin(a) * 24.4 * r + los(i + 9)];
-  // Not over the face
+  // Inside the outline: no loose curls beside her head (the owner, 25 December 2026), and not over the face
+  if (((x - 59) / (x < 59 ? 22 : 18.4)) ** 2 + ((y - 50) / 22) ** 2 > 1) continue;
   if (y > 45.4 - Math.abs(x - 62) * 0.05 + Math.max(0, 50 - x) * 1.9 + Math.max(0, x - 72) * 1.6 || y > 62) continue;
   const k = krul(x, y, 1.15 + los(i + 5) * 0.4, los(i + 2) * 6.3);
   KRULLEN[0] += k;
@@ -375,7 +374,7 @@ for (let i = 1; i < 260; i++) {
 }
 for (let i = 0; i < 26; i++) {
   const a = Math.PI * (0.84 + (0.92 * i) / 26);
-  if (i % 2) KRULLEN[2] += krul(59 + Math.cos(a) * (i < 13 ? 23.4 : 19.6), 51 + Math.sin(a) * 25.2, 0.9, los(i) * 6.3);
+  if (i % 2) KRULLEN[2] += krul(59 + Math.cos(a) * (i < 13 ? 22.6 : 18.4), 51 + Math.sin(a) * 24.4, 0.9, los(i) * 6.3);
   KRULLEN[2] += krul(48 + i * 1.12, 45.2 + ((i - 12) / 12) ** 2 * 4.6 + los(i + 4) * 0.8, 1, los(i + 1) * 6.3);
 }
 
@@ -429,9 +428,9 @@ const COLLAR: Record<CharacterId, ReactNode> = {
 };
 
 /** The hard hat's shell, the ridge over it and the rim all round (for the logo as well). */
-export const SHELL_D = 'M39 44C38 28 47 19.5 60 19C74 19 82.4 28.5 82 43.6Z';
-export const RIDGE_D = 'M53.8 20Q53.8 16.2 57.4 16L67 16.4Q70 16.6 71 19.8C74.4 27 75.4 35 75.2 43H58.6C58 33 56.8 26 53.8 20Z';
-export const RIM_D = 'M34.6 42.6C46 39.8 72 39.4 85 41.6C88.8 42.4 89 45.8 86.8 47.2Q60 51.4 35.6 48C32.8 47 32.6 43.6 34.6 42.6Z';
+const SHELL_D = 'M39 44C38 28 47 19.5 60 19C74 19 82.4 28.5 82 43.6Z';
+const RIDGE_D = 'M53.8 20Q53.8 16.2 57.4 16L67 16.4Q70 16.6 71 19.8C74.4 27 75.4 35 75.2 43H58.6C58 33 56.8 26 53.8 20Z';
+const RIM_D = 'M34.6 42.6C46 39.8 72 39.4 85 41.6C88.8 42.4 89 45.8 86.8 47.2Q60 51.4 35.6 48C32.8 47 32.6 43.6 34.6 42.6Z';
 const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
 /** The hard hat: a raised ridge over the shell and a rim all round (a long peak to one side read as a cap, the owner, 23 December 2026). Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
 export function Helm({ hat = HAT }: { hat?: string[] }) {

@@ -184,8 +184,13 @@ const noodstopDeel = (id: string, knop: boolean) => teken(id, (p) => {
   for (let i = -9; i <= 9; i++) { const a = (i / 10) * 1.45; const [px, py] = [cx + Math.sin(a) * 121, y + Math.cos(a) * 52 - 4]; p.l(`M${px.toFixed(1)} ${(py - 22).toFixed(1)}V${py.toFixed(1)}`, '#5c0b06', 4, { o: 0.45 }); }
   p.p(`M${cx - 122} ${y - 24}C${cx - 122} ${y - 104} ${cx - 56} ${y - 132} ${cx} ${y - 132}S${cx + 122} ${y - 104} ${cx + 122} ${y - 24}C${cx + 122} ${y + 14} ${cx + 60} ${y + 32} ${cx} ${y + 32}S${cx - 122} ${y + 14} ${cx - 122} ${y - 24}Z`, p.rad(cx - 40, y - 90, 200, 170, [0, '#ff9a8a'], [0.25, '#ee4e3e'], [0.65, '#c4271b'], [1, '#7d120b']));
   p.gloed(cx - 46, y - 88, 50, 24, '#ffffff', 0.85, `rotate(-20 ${cx - 46} ${y - 88})`).l(`M${cx - 96} ${y - 2}C${cx - 60} ${y + 18} ${cx + 40} ${y + 24} ${cx + 92} ${y + 2}`, '#ff8a78', 4, { o: 0.45 });
-  // The two arrows: turn to release
-  p.l(`M${cx - 34} ${y - 58}A46 28 0 0 1 ${cx + 36} ${y - 66}M${cx + 40} ${y - 18}A46 28 0 0 1 ${cx - 32} ${y - 12}`, '#ffffff', 8, { o: 0.9 }).p(`M${cx + 28} ${y - 82}L${cx + 52} ${y - 58}L${cx + 24} ${y - 52}Z`, '#ffffff', { o: 0.9 }).p(`M${cx - 24} ${y + 4}L${cx - 48} ${y - 18}L${cx - 20} ${y - 26}Z`, '#ffffff', { o: 0.9 });
+  // Small arrows along the edge, as on a real one: turn to release (the owner, 25 December 2026)
+  const rand = (a: number, k = 1) => { const h = (a * Math.PI) / 180; return [cx + Math.cos(h) * 106 * k, y - 34 + Math.sin(h) * 50 * k] as Pt; };
+  for (const m of [38, 90, 142]) {
+    const boog = [12, 6, 0, -6].map((d) => rand(m + d));
+    const [a, b, c] = [rand(m - 5, 1.07), rand(m - 13), rand(m - 5, 0.91)];
+    p.l(`M${boog.map(at).join('L')}`, '#ffffff', 4.5, { o: 0.85 }).p(`M${at(a)}L${at(b)}L${at(c)}Z`, '#ffffff', { o: 0.85 });
+  }
 });
 
 const [stopKast, stopKnop] = [noodstopDeel('noodstop', false), noodstopDeel('noodstopknop', true)];

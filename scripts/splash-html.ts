@@ -10,6 +10,7 @@ const page = readFileSync(FILE, 'utf8');
 const line = /^(\s*)<main id="root">.*<\/main>$/m;
 if (!line.test(page)) throw new Error('index.html: no one-line <main id="root">…</main> found.');
 // lang null: no help language yet (React's first frame), so no "try again" text either.
-const splash = renderToStaticMarkup(createElement(Splash, { lang: null, enter: true }));
+// React adds a preload link for every picture; they stand right behind it, so that would only be more text.
+const splash = renderToStaticMarkup(createElement(Splash, { lang: null, enter: true })).replace(/<link rel="preload"[^>]*>/g, '');
 writeFileSync(FILE, page.replace(line, (_m, indent: string) => `${indent}<main id="root">${splash}</main>`));
 console.log(`index.html: start screen written (${splash.length} characters).`);

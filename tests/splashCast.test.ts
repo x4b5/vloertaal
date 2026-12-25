@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
@@ -11,7 +11,7 @@ describe('start screen: the four colleagues behind the name', () => {
   it('draws Amina, Bram, Jada and Henk before the label, and the label holds only the name', () => {
     const html = renderToStaticMarkup(createElement(Splash, { lang: null }));
     expect(count(html, 'class="crew-one"')).toBe(4);
-    expect(html.indexOf('crew-row')).toBeLessThan(html.indexOf('boot-label'));
+    expect(html.lastIndexOf('crew-one')).toBeLessThan(html.indexOf('boot-label'));
     const label = html.slice(html.indexOf('boot-label'));
     expect(label).not.toContain('<svg');
   });
@@ -21,6 +21,12 @@ describe('start screen: the four colleagues behind the name', () => {
     const root = page.slice(page.indexOf('<main id="root">'), page.indexOf('<script type="module"'));
     expect(count(root, 'class="crew-one"')).toBe(4);
     expect(root.slice(root.indexOf('boot-label'))).not.toContain('<svg');
+  });
+
+  it('names only drawings that are there (public/welkom, public/icon*.svg)', () => {
+    const files = [...readFileSync('index.html', 'utf8').matchAll(/(?:src|href)="\.\/((?:welkom\/|icon|favicon)[^"?]+)/g)].map((m) => m[1]);
+    expect(files.filter((f) => f.startsWith('welkom/')).length).toBe(11);
+    expect(files.filter((f) => !existsSync(`public/${f}`))).toEqual([]);
   });
 
   it('only the static splash lets them come up: React takes over with everyone standing', () => {

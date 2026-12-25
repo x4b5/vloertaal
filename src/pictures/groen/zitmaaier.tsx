@@ -1,5 +1,4 @@
-import { maaierVoor } from '../echt/magazijnwagens';
-import { maaierAchter } from '../echt/magazijnwagens';
+import { maaierAchter, maaierStuur, maaierVoor } from '../echt/magazijnwagens';
 import type { JSX } from 'react';
 import { Move } from '../kit';
 import { Pose } from '../poses';
@@ -13,11 +12,13 @@ export default {
     <g>
       <Move kind="slow" dx={-30} dy={-6} once>
         {maaierAchter()}
-        <Pose who="bram" x={28} y={75} s={0.8} lean={8} expr="pleased" gaze={[1, -0.2]} thighFront
-          near={[[21, -1.4], [27, 17.4]]} far={[[19, -1], [24.6, 17.6]]}
-          nearArm={[[20, -16], [35, -29]]} farArm={[[19, -20], [33, -32]]}
-          nearFoot={-6} farFoot={-6}
-        />
+        <Pose who="bram" x={35.8} y={64.3} s={0.98} lean={4} expr="pleased" gaze={[1, -0.2]} thighFront
+          near={[[13.1, -7.4], [17.1, 18.1]]} far={[[19.2, -9.9], [23.9, 14.6]]}
+          nearArm={[[6.9, -8.9], [17.6, -11.1]]} farArm={[[15.0, -14.1], [26.3, -17.4]]}
+          nearFoot={8} farFoot={8}
+        >
+          <g transform="scale(1.0204) translate(-35.8 -64.3)">{maaierStuur()}</g>
+        </Pose>
         {maaierVoor()}
       </Move>
     </g>
