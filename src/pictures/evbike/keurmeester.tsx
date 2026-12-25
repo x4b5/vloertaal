@@ -30,7 +30,7 @@ export default {
             ),
           },
           {
-            side: 'l', pose: 'hold', x: 22, y: 114, rotate: 6, scale: 0.5, mirror: true, elbow: [16, 132],
+            side: 'l', pose: 'vel', x: 26, y: 125, rotate: 8, scale: 0.44, mirror: true, elbow: [16, 132],
             hold: <Clipboard x={8} y={82} w={26} h={34} marks={['ok', 'ok']} />,
           },
         ]}

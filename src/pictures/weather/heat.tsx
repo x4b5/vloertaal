@@ -67,14 +67,14 @@ export default {
   // temples, two more flying off.
   'w.zweten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="jada" x={60} y={132} scale={0.9} emotion="rest" bold />
+      <Bust who="jada" x={60} y={132} scale={0.9} emotion="tired" bold />
       {/* The drops, placed in the bust's own box: by the temples, on a cheek, two flying off */}
       <g transform="translate(60 132) scale(0.9) translate(-60 -134)">
-        {drop(38, 66, 5.4)}
-        {drop(82, 66, 5.4)}
-        {drop(75, 84, 4.6)}
-        {drop(20, 44, 5.6, PAL.sky, -35)}
-        {drop(100, 44, 5.6, PAL.sky, 35)}
+        {drop(45, 45, 2.4)}
+        {drop(57, 43, 2.2)}
+        {drop(70, 46, 2.6)}
+        {drop(41, 66, 2.6)}
+        {drop(74, 72, 2.6)}
       </g>
     </g>
   ),

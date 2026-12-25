@@ -3,7 +3,7 @@ import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Kop, type Gevoel } from './leven/kop';
 import { CAST_SIZE } from './bustBody';
-import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Armsgat, Been, Hoofd, Romp, SIDE_ON, Schoen, Schouder, armLength, bouwVan, isRaised, isSide, kap, schouders, shoulderTo } from './leven/lijf';
 import { Hand, PAL, SKIN, r1, type Pt } from './kit';
 
 /*
@@ -91,24 +91,32 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const nearHip: Pt = [2, 0];
   const farHip: Pt = [-2, 0];
   const side = isSide(nearArm, farArm);
-  const [nearX, farX] = side ? SHOULDERS.side : SHOULDERS.front;
-  const nearS = shoulderTo(rot([nearX, -26.6], lean), nearArm?.[1] ?? rot([nearX, -2], lean));
-  const farS = shoulderTo(rot([farX, -26.6], lean), farArm?.[1] ?? rot([farX, -2], lean));
-  const nearA = armLength(nearS, nearArm ?? [rot([12.4, -14], lean), rot([12.6, -1.5], lean)]);
-  const farA = armLength(farS, farArm ?? [rot([-12.4, -14], lean), rot([-12.6, -1.5], lean)]);
+  const { breed, arm: dik } = bouwVan(who);
+  const [nearX, farX, hoog] = schouders(who, side);
+  const topY = hoog + 45;
+  const nearS = shoulderTo(rot([nearX, topY], lean), nearArm?.[1] ?? rot([nearX, -2], lean));
+  const farS = shoulderTo(rot([farX, topY], lean), farArm?.[1] ?? rot([farX, -2], lean));
+  const nearA = armLength(nearS, nearArm ?? [rot([12.4 * breed, -14], lean), rot([12.6 * breed, -1.5], lean)]);
+  const farA = armLength(farS, farArm ?? [rot([-12.4 * breed, -14], lean), rot([-12.6 * breed, -1.5], lean)]);
 
   const bare = who === 'jada' && !clothes;
+  // The shoulder on a sleeve that hangs beside the body (a vest has its own edge there)
+  const kapje = (far: boolean, e: Pt) => {
+    const [k, S] = far ? ([-1, farS] as const) : ([1, nearS] as const);
+    const [d, z] = [rot(e, -lean), rot(S, -lean)];
+    return !side && !(who === 'bram' && !clothes) && d[1] > z[1] + 7 && k * d[0] > 8 * breed ? kap(S, k, breed, dik, lean) : '';
+  };
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
     <>
     {open && <Hand x={joints[1][0]} y={joints[1][1]} rotate={(Math.atan2(joints[1][1] - joints[0][1], joints[1][0] - joints[0][0]) * 180) / Math.PI + 90} scale={0.23} skin={[skin, skinShade]} mirror={far} />}
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={!open && (far || hand)} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={!open && (far || hand)} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} scale={dik} top={kapje(far, joints[0])} />
     </>
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.
   const stand = `${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`;
-  const romp = <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>;
+  const romp = <g transform={`scale(${(side ? SIDE_ON : 1) * breed} 1)`}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>;
   const body = (
     <g transform={stand}>
       {romp}
@@ -122,9 +130,9 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const L: [Pt, Pt, Pt] = [nearHip, ...near];
   const G: [Pt, Pt, Pt] = [farHip, ...far];
   const rim = legs === PAL.navy || legs === PAL.navyLight ? <><Been joints={G} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /><Been joints={L} cloth={PAL.navyRim} shade={PAL.navyRim} rim={PAL.navyRim} /></> : null;
-  const strap = clothes ? undefined : who === 'bram' ? PAL.silver : who === 'jada' ? PAL.blue : undefined;
-  const nearUp = !side && isRaised([nearX, -26.6], [rot(nearA[0], -lean), rot(nearA[1], -lean)]);
-  const farUp = !side && isRaised([farX, -26.6], [rot(farA[0], -lean), rot(farA[1], -lean)]);
+  const strap = clothes ? undefined : who === 'bram' ? PAL.silver : undefined;
+  const nearUp = !side && isRaised([nearX, topY], [rot(nearA[0], -lean), rot(nearA[1], -lean)]);
+  const farUp = !side && isRaised([farX, topY], [rot(farA[0], -lean), rot(farA[1], -lean)]);
   return {
     /** A raised arm is behind the torso. */
     nearUp,
@@ -147,7 +155,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
     /** The torso again, for its hem over the top of a thigh in front. */
     romp: <g transform={stand}>{romp}</g>,
     /** The clothes over the top of the near sleeve, side-on. */
-    schouder: side && !clothes && <g transform={stand}><Schouder top={top} shade={topShade} /></g>,
+    schouder: side && !strap && <g transform={`${stand} translate(0 ${breed < 1 ? 1 : 0}) scale(${breed} 1)`}><Schouder shade={topShade} /></g>,
     /** The edge of the clothes over the sleeves: draw it last. */
     armhole: !side && strap && (
       <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>

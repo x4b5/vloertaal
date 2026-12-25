@@ -11,7 +11,7 @@ export default {
       {haakblok()}
       {/* His raised arm from the shoulder, the elbow out, the open hand (6 December 2026); it swings up
           about the shoulder */}
-      <Bust who="bram" x={52} y={124} scale={0.8} expr="neutral" reach={[{ side: 'l', mirror: true, x: 26, y: 58, rotate: 10, scale: 0.7, elbow: [11, 84], move: { kind: 'turn', turn: -60 } }]} />
+      <Bust who="bram" x={52} y={124} scale={0.8} expr="neutral" reach={[{ side: 'l', mirror: true, x: 17, y: 58, rotate: -4, scale: 0.62, elbow: [10, 88], move: { kind: 'turn', turn: -60 } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

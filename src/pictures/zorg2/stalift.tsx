@@ -15,7 +15,7 @@ export default {
     <g>
       {staliftAchter()}
       {/* The client, standing on the plate, hands forward on the grip */}
-      <Figure who="henk" x={42} y={99} s={0.72} step={0} expr="pleased" near={[[14, -58], [27, -60]]} far={[[14, -58], [25, -61]]} />
+      <Figure who="henk" x={42} y={99} s={0.72} step={0} expr="pleased" near={[[8, -58], [21.6, -61.4]]} far={[[9, -59], [21, -62.6]]} />
       {staliftVoor()}
       <Move kind="turn" turn={-10} at={[82, 20]} once>
         {staliftArm()}

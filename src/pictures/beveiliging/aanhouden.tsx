@@ -1,3 +1,4 @@
+import { PolitiePet } from '../echt/streng';
 import { straat } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { politie } from '../echt/voertuigen';
@@ -19,6 +20,7 @@ export default {
         <StrangerBust x={38} y={124} scale={0.64} emotion="worried" trui={JAS} />
         {/* Henk, the guard: his arm from his own shoulder, his hand round the person's upper arm */}
         <Bust who="henk" x={88} y={122} scale={0.62} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 66, y: 109, rotate: -78, scale: 0.52, elbow: [86, 114], move: { kind: 'from', dx: 16, once: true } }]} />
+        <PolitiePet x={88} y={67.500} s={0.75} />
       </g>
     );
   },

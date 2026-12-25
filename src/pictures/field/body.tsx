@@ -46,7 +46,7 @@ export default {
       <Ground cx={60} cy={104} rx={32} ry={3.6} />
       <Pose who="jada" x={50} y={84} s={1.3} lean={18} expr="neutral" gaze={[1, 0]} thighFront
         near={[[19, -8], [12, 11.5]]} far={[[16, -7], [8, 11.5]]}
-        nearArm={[[18, -16], [30, -10]]} farArm={[[14, -16], [26, -11]]}
+        nearArm={[[17, -17], [28, -11.4]]} farArm={[[14, -17], [25, -12.4]]}
       />
     </g>
   ),

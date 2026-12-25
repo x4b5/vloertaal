@@ -1,3 +1,4 @@
+import { PAL } from '../kit';
 import { bovenstuk, broek } from './textiel';
 import { blok, teken, tint, type Teken } from './teken';
 
@@ -238,3 +239,8 @@ export const gaas = teken('gaas', (p) => {
     p.l(k, '#8b9aa4', 1, { o: 0.28 });
   }).l(r, '#ffffff', 3, { o: 0.9 });
 });
+
+/** The police cap, its middle at (x, y). */
+export const PolitiePet = ({ x, y, s }: { x: number; y: number; s: number }) => (
+  <g transform={`translate(${x} ${y}) scale(${s}) translate(-56 -36)`}><path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} /></g>
+);

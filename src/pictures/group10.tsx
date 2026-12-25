@@ -9,7 +9,7 @@ import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Calendar } from './kitMeer';
-import { Motion, limb, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
@@ -343,7 +343,7 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 74, y: 105, rotate: 6, scale: 0.54, elbow: [68, 124], keep: true, hold: (
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 76, y: 112, rotate: 6, scale: 0.46, elbow: [68, 124], keep: true, hold: (
         <Move kind="turn" turn={-25} at={[75, 96]}>
           <g transform="rotate(6 75 80)">
             <Telefoon x={65} y={60} w={20} h={37} />
@@ -454,9 +454,10 @@ export default {
         <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
         <StrangerBust x={98} y={124} scale={0.54} emotion="angry" trui={JAS} />
         <Move kind="from" dx={-30} dy={20} once>
-          <Passport cx={72} cy={66} s={0.38} rot={8} />
-          <path d={limb([80, 109], [75, 122], 10, 9)} fill={JAS[1]} />
-          <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={58} />
+          {/* His fingers behind the passport, his thumb on it */}
+          <Hand pose="vel" x={77} y={98} rotate={-6} scale={0.5} skin={SKIN.henk} sleeve={JAS} arm={58} />
+          <Passport cx={73} cy={68} s={0.38} rot={8} />
+          <Hand pose="velduim" x={77} y={98} rotate={-6} scale={0.5} skin={SKIN.henk} />
         </Move>
         <Move kind="show">
           <Motion x={56} y={64} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />

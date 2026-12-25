@@ -145,9 +145,9 @@ export default {
   'w.storen': () => (
     <g>
       {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'bel', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114] }]} />
+      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'bel', x: 96, y: 90, rotate: 0, scale: 0.6, elbow: [110, 114] }]} />
       {/* Bram's flat hand on Henk's shoulder, palm down, his arm from his own shoulder */}
-      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 47, y: 105, rotate: 62, scale: 0.44, elbow: [35, 114], move: { kind: 'from', dx: -8, dy: 6 } }]} />
+      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 51, y: 104, rotate: 66, scale: 0.44, elbow: [35, 114], move: { kind: 'from', dx: -8, dy: 6 } }]} />
       <Move kind="show">
         <Motion x={60} y={92} dir={-90} spread={70} n={3} len={7} gap={6} color={PAL.orange} width={3.4} />
       </Move>

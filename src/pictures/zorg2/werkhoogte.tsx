@@ -13,7 +13,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {bedOnderstel()}
       {/* The carer, standing straight */}
-      <Figure who="henk" x={24} y={104} s={0.98} step={0.2} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]} />
+      <Figure who="henk" x={24} y={104} s={0.98} step={0.2} open near={[[14, -58], [25, -48]]} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]} />
       {/* The bed's base and lift */}
       <Arrow from={[96, 80]} to={[96, 92]} color={PAL.orange} width={4} head={6} />
       <Arrow from={[96, 86]} to={[96, 74]} color={PAL.orange} width={4} head={6} />
@@ -21,8 +21,6 @@ export default {
       <Move kind="from" dy={24} once>
         {bedBlad()}
       </Move>
-      {/* Hip height: a dashed line from his hips to the mattress */}
-      <path d="M40 64H106" stroke={PAL.orange} strokeWidth="2.6" strokeDasharray="4 5" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

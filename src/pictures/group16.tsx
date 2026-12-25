@@ -63,11 +63,11 @@ export default {
     <g>
       <Ground cx={64} cy={105} rx={46} ry={4} />
       <Move kind="from" dy={16} once>
-        <Box x={44} y={46} w={34} h={22} depth={10} />
+        <Box x={41.5} y={41} w={34} h={22} depth={10} />
       </Move>
-      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7, -52], [14, -41]]} far={[[12, -52], [18, -42]]} />
-      <Figure who="jada" x={100} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8, -53], [17, -46]]} far={[[12, -54], [20, -48]]} />
-      <Arrow from={[60, 38]} to={[60, 8]} color={PAL.sky} width={6} head={10} />
+      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7, -55], [11, -46]]} far={[[12, -55], [15, -46.5]]} />
+      <Figure who="jada" x={96} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8, -56], [14, -47]]} far={[[12, -57], [16.5, -48.5]]} />
+      <Arrow from={[60, 32]} to={[60, 6]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 
@@ -77,9 +77,9 @@ export default {
   'w.knie': () => (
     <g>
       <Ground cx={62} cy={103} rx={50} ry={4} />
-      <Pose who="bram" x={36} y={74} s={1.16} lean={52} expr="pleased" gaze={[1, 0.4]}
+      <Pose who="bram" x={36} y={74} s={1.16} lean={62} expr="pleased" gaze={[1, 0.4]}
         near={[[7, 21], [-14, 21.6]]} far={[[21, -1], [22, 20.4]]} nearFoot={160}
-        nearArm={[[31, -3], [34, 13.6]]} farArm={[[27, -3], [27, 11]]}
+        nearArm={[[31, -2], [33.6, 12.4]]} farArm={[[27, -3], [27, 11]]}
       >
         {/* The tile he lays, in the row */}
         <path d="M28 25L33 19.6H56L51 25Z" fill={PAL.paper} />

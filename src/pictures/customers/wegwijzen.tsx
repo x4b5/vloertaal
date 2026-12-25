@@ -17,7 +17,7 @@ export default {
       {/* His pointing hand: the kit's index finger straight out (5 December 2026, pose "press"), over
           the figure's own small hand */}
       <Hand pose="press" x={81} y={36.9} rotate={90} scale={0.3} skin={SKIN.bram} />
-      <Arrow from={[94, 37]} to={[111, 37]} color={PAL.sky} width={5.4} head={10} />
+      <Arrow from={[72, 18]} to={[108, 18]} color={PAL.sky} width={5.4} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

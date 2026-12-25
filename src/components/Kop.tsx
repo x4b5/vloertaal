@@ -418,11 +418,12 @@ const COLLAR: Record<CharacterId, ReactNode> = {
       {ln('M38.4 99.4C43.2 107 50.6 113.8 59.4 118.8M81 99C76.8 107 70 113.8 61.8 118.8', PAL.navyShade, 0.9, 0.6)}
     </>
   ),
-  // A round neck: the ribbed band lies on the skin
+  // A round neck in the shirt's own yellow (with ribs in a darker one it read as a gold chain: no jewellery at work)
   jada: (
     <>
-      <path d="M47.6 92.4C51 103.6 68.6 104.4 72.6 92.2L70.2 91.4C66.6 100.4 53.6 99.8 50.2 91.6Z" fill={PAL.yellowShade} />
-      {ln('M49.4 95.4l1.6-1M53 99.2l1-1.6M57.6 101.2l.4-1.8M62.6 101.2l-.2-1.8M67 99.2l-1-1.6M70.6 95.4l-1.6-1', PAL.yellowDark, 0.7, 0.5)}
+      <path className="echt" d="M49.6 90.4C52.4 104.4 67.4 105 71 90.2Z" fill="#85543a" />
+      <path d="M46.8 92.2C49.8 108.6 70.2 109.2 73.4 92L71 90.2C67.4 103.4 52.6 102.8 49.6 90.4Z" fill={PAL.yellow} />
+      {ln('M46.8 92.2C49.8 108.6 70.2 109.2 73.4 92', PAL.yellowShade, 0.9)}
     </>
   ),
 };
@@ -503,7 +504,6 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
           {ln(KRULLEN[0], '#120a07', 0.9, 0.7)}
           <g className="pic-fine" transform="translate(-.4 -.5)">{ln(KRULLEN[0], '#5b4235', 0.55, 0.6)}{ln(KRULLEN[1], '#9a7a64', 0.5, 0.55)}</g>
         </g>
-        <circle cx="44.6" cy="71.2" r="2.1" fill="none" stroke={PAL.brass} strokeWidth="1.5" />
       </>
     );
   }
