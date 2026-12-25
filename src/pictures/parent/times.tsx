@@ -1,3 +1,4 @@
+import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
@@ -71,12 +72,8 @@ export default {
   // (Jada) at her kitchen table with two small children: care in someone's own home.
   'w.gastouder': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The house: the wall behind, the roof over it */}
-      <rect x="16" y="44" width="88" height="62" rx="1.5" fill={PAL.paper} />
-      <rect x="84" y="44" width="20" height="62" fill={PAL.paperShade} />
-      <path d="M8 48L60 12L112 48Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="5" />
-      <path d="M60 12L112 48H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="5" />
-      <circle cx="60" cy="33" r="6" fill={PAL.ice} />
+      {/* The house, open at the front */}
+      {openHuis()}
       {/* Jada and two toddlers at the table */}
       <Bust who="jada" x={60} y={96} scale={0.48} expr="pleased" bold />
       <ChildBust x={30} y={96} scale={0.36} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} expr="joy" bold />

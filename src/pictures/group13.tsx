@@ -1,3 +1,5 @@
+import { aktetas } from './echt/stoffen';
+import { kliniek } from './echt/gebouwen';
 import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
@@ -133,15 +135,7 @@ export default {
       <Note x={26} y={30} w={52} h={28} color={PAL.green} shade={PAL.greenShade} rot={-12} />
       <Note x={44} y={26} w={52} h={28} color={PAL.orange} shade={PAL.orangeShade} rot={8} />
       {/* Briefcase */}
-      <path d="M46 52V44Q46 39 51 39H69Q74 39 74 44V52" fill="none" stroke={PAL.brown} strokeWidth="5.5" strokeLinecap="round" />
-      <rect x="16" y="55" width="88" height="50" rx="7" fill={PAL.brown} />
-      <Shade color="#4f2d17" opacity={1} at={[110, 80, 16, 40]}>
-        <rect x="16" y="52" width="88" height="50" rx="7" fill={PAL.wood} />
-      </Shade>
-      <path d="M16 68H104" stroke={PAL.cardDark} strokeWidth="3" />
-      <rect x="53" y="63" width="14" height="11" rx="2.5" fill={PAL.yellow} />
-      <rect x="57.5" y="67" width="5" height="3.4" rx="1" fill={PAL.yellowShade} />
-      <Shine d="M22 62Q22 57 27 57" width={3} opacity={0.5} />
+      <g transform="translate(6 24) scale(0.82)">{aktetas()}</g>
       <Coin cx={92} cy={92} r={13} />
     </g>
   ),
@@ -519,14 +513,7 @@ export default {
   // hard hat on his clipboard)
   'w.huisarts': () => (
     <g>
-      {/* House */}
-      <Ground cx={94} cy={106} rx={18} ry={3.5} />
-      <rect x="78" y="72" width="32" height="34" rx="2" fill={PAL.cardShade} />
-      <rect x="78" y="72" width="26" height="34" rx="2" fill="#f0c48a" />
-      <path d="M74 74L94 56L114 74Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M94 56L114 74H104Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="88" y="88" width="11" height="18" rx="2" fill={PAL.green} />
-      <rect x="82" y="78" width="9" height="8" rx="1.5" fill={PAL.ice} />
+      <g transform="translate(64 48) scale(0.48)">{kliniek()}</g>
       {/* Doctor */}
       <Person
         who="amina"

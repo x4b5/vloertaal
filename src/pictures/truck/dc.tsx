@@ -1,3 +1,4 @@
+import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { Clock, Ground, PAL, Shade, Shine } from '../kit';
@@ -90,19 +91,11 @@ function Pallet({ x, y, s }: { x: number; y: number; s: number }) {
 /** The gatehouse window with the gatekeeper in it (Henk, the cast's supervisor, in his navy jacket). */
 function Gatehouse() {
   return (
-    <g>
+    <g transform="translate(-6 18) scale(0.82)">
       {/* Behind the glass: the room, and Henk at the window */}
-      <rect x="22" y="44" width="36" height="32" fill={TINT} />
-      <Bust who="henk" x={40} y={84} scale={0.4} expr="pleased" bold />
-      {/* The hut round the window (a hole in the wall), its roof and door */}
-      <Shade color={PAL.paperShade} opacity={1} at={[70, 74, 10, 40]}>
-        <path d="M14 104V36H66V104ZM22 44V76H58V44Z" fill={PAL.paper} fillRule="evenodd" />
-      </Shade>
-      <path d="M22 44H58V76H22Z" fill="none" stroke={PAL.slate} strokeWidth="2.4" />
-      <rect x="18" y="76" width="44" height="4" rx="1" fill={PAL.steel} />
-      <rect x="10" y="28" width="60" height="9" rx="1.5" fill={PAL.slate} />
-      <rect x="10" y="34" width="60" height="3" fill={PAL.slateDark} />
-      <rect x="14" y="88" width="52" height="5" fill={PAL.sky} />
+      <rect x="14" y="40" width="50" height="38" fill={TINT} />
+      <Bust who="henk" x={40} y={86} scale={0.42} expr="pleased" bold />
+      {portiershuis()}
     </g>
   );
 }
@@ -158,19 +151,7 @@ export default {
   'w.afleveradres': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={54} ry={3.5} />
-      <Shade color={PAL.line} opacity={1} at={[120, 82, 14, 40]}>
-        <rect x="8" y="58" width="104" height="46" rx="1" fill={PAL.mist} />
-      </Shade>
-      <rect x="6" y="54" width="108" height="7" rx="1" fill={PAL.slate} />
-      <rect x="8" y="61" width="104" height="5" fill={PAL.sky} />
-      {[14, 40, 66, 92].map((x) => (
-        <g key={x}>
-          <DockDoor x={x} y={71} w={16} h={18} windows={false} />
-          <rect x={x - 2} y="89" width="20" height="15" fill={PAL.paperShade} />
-          <rect x={x - 1.5} y="89.5" width="3.5" height="6" rx="1" fill={PAL.slateDark} />
-          <rect x={x + 14} y="89.5" width="3.5" height="6" rx="1" fill={PAL.slateDark} />
-        </g>
-      ))}
+      {laadhal()}
       <Pin x={60} y={52} s={44} />
     </g>
   ),

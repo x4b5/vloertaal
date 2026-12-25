@@ -476,15 +476,7 @@ export default {
   'w.adres': () => (
     <g>
       <Ground cx={60} cy={106} rx={40} ry={4.5} />
-      <Shade color={PAL.paperShade} opacity={1} at={[100, 84, 14, 30]}>
-        <rect x="28" y="62" width="64" height="44" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M20 65L60 36L100 65Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="5" strokeLinejoin="round" />
-      <path d="M60 36L100 65H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="5" strokeLinejoin="round" />
-      <rect x="36" y="72" width="14" height="14" rx="2" fill={PAL.sky} />
-      <rect x="54" y="80" width="14" height="26" rx="2" fill={PAL.wood} />
-      <rect x="73" y="74" width="14" height="10" rx="2" fill={PAL.blue} />
-      <rect x="75.5" y="76.5" width="9" height="5" rx="1" fill="none" stroke={PAL.white} strokeWidth="1.4" />
+      <Huis x={58} y={105} s={1.3} muur={WIT} dak={PANNEN} deur={PAL.blue} />
       <g>
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.redShade} transform="translate(1.5 2)" />
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.red} />

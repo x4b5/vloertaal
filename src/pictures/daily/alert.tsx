@@ -1,3 +1,5 @@
+import { Rook } from '../echt/rook';
+import { openHuis } from '../echt/gebouwen';
 import { deken } from '../echt/huisraad';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
@@ -41,7 +43,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={50} ry={3.5} />
       <path d="M8 46Q4 34 16 32Q18 20 30 24Q40 18 46 28Q54 30 50 38Q48 46 38 46Z" fill={PAL.steel} opacity=".85" /><path d="M10 58Q18 52 26 58M6 70Q14 64 22 70" stroke={PAL.steel} strokeWidth="4" fill="none" />
-      <path d="M36 54V106H106V54L71 26Z" fill={PAL.yellowShine} /><path d="M28 56L71 21L114 56" fill="none" stroke={PAL.clayShade} strokeWidth="8" /><path d="M36 54V106H106V54" fill="none" stroke={PAL.clayShade} strokeWidth="5" />
+      <g transform="translate(22 14) scale(0.79)">{openHuis()}</g>
       <rect x="33" y="66" width="7" height="40" rx="1" fill={PAL.green} /><circle cx="43" cy="86" r="2" fill={PAL.brass} />
       <Bust who="amina" x={76} y={106} scale={0.68} expr="neutral" bold />
     </g>
@@ -64,7 +66,7 @@ export default {
   'w.evacueren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
-      <path d="M20 40Q8 32 16 22Q20 10 32 16Q44 10 46 22Q54 32 42 40Z" fill={PAL.steelDark} />
+      <Rook x={26} y={62} h={60} />
       <House x={28} y={106} w={42} /><path d="M20 78C12 74 16 62 22 58C23 63 26 60 27 54C36 62 35 76 20 78Z" fill={PAL.orange} />
       <Figure who="jada" x={66} y={107} s={0.74} step={1} expr="neutral" />
       <Figure who="bram" x={94} y={107} s={0.76} step={1} expr="neutral"><path d="M-22 -47H-8V-32H-22Z" fill={PAL.woodShade} /><path d="M-19 -47Q-15 -54 -11 -47" fill="none" stroke={PAL.brown} strokeWidth="2" /></Figure>

@@ -1,3 +1,5 @@
+import { hoed } from './echt/stoffen';
+import { Huis } from './echt/huis';
 import { ArmErbij } from './handen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
@@ -234,10 +236,7 @@ export default {
   // "de buur": the neighbour — Amina waves over the garden fence, her house behind her.
   'w.kl.buur': () => (
     <g>
-      {/* The house */}
-      <path d="M10 46L32 24L54 46Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="14" y="44" width="36" height="46" fill={PAL.clay} />
-      <rect x="21" y="52" width="12" height="12" rx="2" fill={PAL.ice} />
+      <Huis x={32} y={104} s={0.98} />
       {/* Amina, waving */}
       <Bust who="amina" x={62} y={108} scale={0.68} expr="joy" bold reach={[{ side: 'r', x: 104, y: 60, scale: 0.6, elbow: [102, 84] }]} />
       <Motion x={106} y={28} dir={-60} spread={70} n={3} len={6} gap={8} color={PAL.sky} width={3} />
@@ -429,22 +428,7 @@ export default {
   ),
 
   // "de hoed": the hat — a classic felt hat with a dent in the top and a dark band.
-  'w.kl.hoed': () => (
-    <g>
-      <Ground cx={60} cy={100} rx={44} ry={5} />
-      {/* Brim, back half */}
-      <ellipse cx="60" cy="80" rx="50" ry="14" fill={PAL.cardDark} />
-      {/* Crown */}
-      <Shade color={PAL.cardDark} opacity={1} at={[92, 60, 14, 40]}>
-        <path d="M30 82C30 56 32 32 44 28Q52 34 60 30Q68 34 76 28C88 32 90 56 90 82Z" fill={PAL.wood} />
-      </Shade>
-      <path d="M30 66Q60 72 90 66V80Q60 86 30 80Z" fill={PAL.brown} />
-      {/* Brim, front half */}
-      <path d="M10 80Q60 76 110 80Q110 98 60 98Q10 98 10 80Z" fill={PAL.wood} />
-      <path d="M86 80Q110 80 110 82Q108 96 76 97Z" fill={PAL.cardDark} opacity=".7" />
-      <Shine d="M38 60Q38 44 44 36" width={3.4} opacity={0.45} />
-    </g>
-  ),
+  'w.kl.hoed': hoed,
 
   // "goed": good — Amina, glad, beside a big tick, with sparkles (no thumbs-up: that
   // gesture is rude in some of the learners' cultures). The tick is blue since the drawing review

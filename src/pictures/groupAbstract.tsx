@@ -1,3 +1,4 @@
+import { Glas } from './echt/glazen';
 import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, Cross, CurveArrow, Dots, ExclaimMark, Tick } from './kitMeer';
@@ -161,30 +162,6 @@ function SmallSun({ x, y, r }: { x: number; y: number; r: number }) {
 
 // ---------------------------------------------------------------------------------- Hoeveelheid
 
-/** A drinking glass, filled to `level` (0 to 1); `mark` draws the line it should be filled to. */
-function Glass({ cx, base = 104, w = 44, h = 66, level, mark }: { cx: number; base?: number; w?: number; h?: number; level: number; mark?: number }) {
-  const a = w / 2;
-  const b = w * 0.36;
-  const top = base - h;
-  const half = (f: number) => b + (a - b) * f;
-  const cup = (f: number) => {
-    const y = base - h * f;
-    const x0 = half(f);
-    return `M${cx - x0} ${y}H${cx + x0}L${cx + b} ${base - 4}Q${cx + b} ${base} ${cx + b - 4} ${base}H${cx - b + 4}Q${cx - b} ${base} ${cx - b} ${base - 4}Z`;
-  };
-  return (
-    <g>
-      <ellipse cx={cx} cy={base + 1} rx={a * 0.9} ry={4} fill={PAL.paperShade} />
-      <path d={cup(1)} fill={PAL.ice} opacity=".55" />
-      {level > 0 && <path d={cup(Math.min(level, 1))} fill={PAL.sky} />}
-      {mark !== undefined && (
-        <path d={`M${cx - half(mark) - 3} ${base - h * mark}H${cx + half(mark) + 3}`} stroke={PAL.slate} strokeWidth="3" strokeDasharray="5 3" strokeLinecap="round" />
-      )}
-      <path d={cup(1)} fill="none" stroke={PAL.skyShade} strokeWidth="2.4" strokeLinejoin="round" />
-      <Shine d={`M${cx - a * 0.62} ${top + h * 0.2}L${cx - b * 0.7} ${base - h * 0.18}`} width={3} opacity={0.75} />
-    </g>
-  );
-}
 
 export default {
   // Wie ------------------------------------------------------------------------------
@@ -410,7 +387,7 @@ export default {
   // "genoeg": filled just to the line.
   'w.genoeg': () => (
     <g>
-      <Glass cx={52} base={108} w={60} h={88} level={0.55} mark={0.55} />
+      <Glas cx={52} base={108} w={60} h={88} level={0.55} mark={0.55} />
       <Tick x={96} y={34} r={14} />
     </g>
   ),
@@ -424,17 +401,17 @@ export default {
   // "meer": the same glass again, with more in it.
   'w.meer': () => (
     <g>
-      <Glass cx={30} base={106} w={38} h={60} level={0.3} />
+      <Glas cx={30} base={106} w={38} h={60} level={0.3} />
       <Arrow from={[52, 74]} to={[68, 60]} color={PAL.orange} width={6} head={10} />
-      <Glass cx={90} base={106} w={38} h={60} level={0.8} />
+      <Glas cx={90} base={106} w={38} h={60} level={0.8} />
     </g>
   ),
   // "meer dan": two glasses side by side; the fuller one glows.
   'w.meerdan': () => (
     <g>
       <ellipse cx={36} cy={70} rx={30} ry={46} fill={PAL.yellowLight} opacity=".85" />
-      <Glass cx={36} base={106} w={42} h={72} level={0.85} />
-      <Glass cx={86} base={106} w={42} h={72} level={0.35} />
+      <Glas cx={36} base={106} w={42} h={72} level={0.85} />
+      <Glas cx={86} base={106} w={42} h={72} level={0.35} />
     </g>
   ),
   // "alles": all the boxes, every one inside the ring.

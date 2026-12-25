@@ -1,6 +1,9 @@
+import { PANNEN } from '../echt/huis';
+import { WIT } from '../echt/huis';
+import { Huis } from '../echt/huis';
 import type { JSX } from 'react';
 import { Calendar, ExclaimMark } from '../kitMeer';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
 
 /**
  * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top
@@ -20,15 +23,7 @@ export default {
     <g strokeLinejoin="round">
       <LeaveCalendar />
       <Ground cx={78} cy={105} rx={30} ry={4} />
-      {/* The house */}
-      <Shade color={PAL.paperShade} opacity={1} at={[110, 86, 14, 30]}>
-        <rect x="54" y="66" width="48" height="38" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M48 70L78 42L108 70Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" />
-      <path d="M78 42L108 70H78Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" />
-      <rect x="71" y="82" width="14" height="22" rx="2" fill={PAL.wood} />
-      <rect x="59" y="76" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="88" y="76" width="9" height="9" rx="1.5" fill={PAL.sky} />
+      <Huis x={74} y={104} s={1.02} muur={WIT} dak={PANNEN} deur={PAL.blue} />
       {/* The alarm: a red badge with ! */}
       <circle cx="96" cy="30" r="17" fill={PAL.redShade} transform="translate(0 2.6)" />
       <circle cx="96" cy="30" r="17" fill={PAL.red} />

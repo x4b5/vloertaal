@@ -1,3 +1,4 @@
+import { Rook } from './echt/rook';
 import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
@@ -532,14 +533,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <Shine d="M40 54V84" opacity={0.35} />
       </g>
       <Move kind="grow" grow={0.3}>
-        {/* Vapour cloud */}
-        <g fill={PAL.mist}>
-          <circle cx="66" cy="28" r="6" />
-          <circle cx="76" cy="20" r="9" />
-          <circle cx="90" cy="18" r="10" />
-          <circle cx="86" cy="30" r="7" />
-        </g>
-        <circle cx="86" cy="13" r="4" fill={PAL.white} opacity=".7" />
+        <Rook x={62} y={34} h={34} soort="wit" />
       </Move>
     </g>
   ),

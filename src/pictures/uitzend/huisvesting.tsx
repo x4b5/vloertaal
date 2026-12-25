@@ -1,5 +1,6 @@
+import { openHuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "de huisvesting": the housing (a place to live, arranged by the agency) — a house with a clay roof
@@ -8,14 +9,7 @@ export default {
   'w.huisvesting': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />
-      {/* Chimney, wall and roof */}
-      <rect x="80" y="18" width="10" height="22" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[108, 78, 14, 40]}>
-        <rect x="18" y="50" width="84" height="54" rx="3" fill={PAL.paper} />
-      </Shade>
-      <path d="M8 54L60 14L112 54Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="6" />
-      <path d="M60 14L112 54H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="6" />
-      <Shine d="M20 46L50 23" width={3} opacity={0.4} />
+      <g transform="translate(0 -4)">{openHuis()}</g>
       {/* The window with two beds */}
       <rect x="22" y="57" width="52" height="40" rx="3" fill={PAL.slate} />
       <rect x="25" y="60" width="46" height="34" rx="2" fill={PAL.ice} />

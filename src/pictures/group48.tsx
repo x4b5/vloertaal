@@ -1,3 +1,4 @@
+import { Rook } from './echt/rook';
 import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
 import { lassen } from './echt/vuur';
@@ -183,19 +184,8 @@ export default {
   'w.rook': () => (
     <g>
       <Ground cx={60} cy={106} rx={24} ry={3.5} />
-      <circle cx="58" cy="87" r="7" fill={PAL.steel} />
       <Move kind="rise" dy={14}>
-      <circle cx="50" cy="73" r="10" fill={PAL.steel} />
-      <circle cx="63" cy="70" r="9" fill={PAL.steel} />
-      <Shade color={PAL.steel} opacity={1} at={[76, 62, 40, 16]}>
-        <g fill={PAL.line}>
-          <circle cx="42" cy="44" r="16" />
-          <circle cx="64" cy="32" r="21" />
-          <circle cx="86" cy="44" r="15" />
-          <circle cx="64" cy="50" r="16" />
-        </g>
-      </Shade>
-      <Shine d="M49 26Q54 18 63 17" color={PAL.paper} width={4} opacity={0.7} />
+        <Rook x={60} y={102} h={98} recht />
       </Move>
       <ellipse cx="60" cy="101" rx="17" ry="6" fill={PAL.slateDark} />
       <ellipse cx="56" cy="99" rx="8" ry="3" fill={PAL.orange} />
@@ -216,9 +206,7 @@ export default {
       {/* The smoke of the work: on the intro card it rises out of the work up to the hood (it is
           drawn first, so the bench and the work hide it at the start) */}
       <Move kind="rise" dy={14}>
-        <circle cx="72" cy="83" r="5" fill={PAL.line} />
-        <circle cx="76" cy="73" r="6.5" fill={PAL.line} />
-        <circle cx="68" cy="68" r="5.5" fill={PAL.line} />
+        <Rook x={71} y={92} h={38} recht />
       </Move>
       {/* The workbench and the work */}
       <rect x="10" y="96" width="100" height="10" rx="3" fill={PAL.wood} />

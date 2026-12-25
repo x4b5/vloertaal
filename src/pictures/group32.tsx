@@ -1,3 +1,4 @@
+import { aktetas } from './echt/stoffen';
 import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
 import { Calendar, Dots, ExclaimMark } from './kitMeer';
@@ -194,22 +195,7 @@ export default {
   'e.kaartje': Ticket,
 
   // 💼 "werk vinden" (the theme): a work briefcase.
-  'e.aktetas': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={46} ry={5} />
-      {/* The handle */}
-      <path d="M44 38V30Q44 22 52 22H68Q76 22 76 30V38" fill="none" stroke={PAL.brown} strokeWidth="7" strokeLinecap="round" />
-      <rect x="14" y="40" width="92" height="60" rx="9" fill={PAL.cardDark} transform="translate(0 2)" />
-      <Shade color={PAL.cardDark} opacity={1} at={[112, 70, 18, 40]}>
-        <rect x="14" y="38" width="92" height="60" rx="9" fill={PAL.wood} />
-      </Shade>
-      {/* The flap edge and the clasp */}
-      <path d="M14 60H106" stroke={PAL.cardDark} strokeWidth="3.4" />
-      <rect x="51" y="54" width="18" height="14" rx="3" fill={PAL.yellow} />
-      <rect x="57" y="58" width="6" height="6" rx="1.5" fill={PAL.yellowShade} />
-      <Shine d="M22 48H40" width={3.4} opacity={0.45} />
-    </g>
-  ),
+  'e.aktetas': aktetas,
 
   // 👷 "Wie is Bram?": Bram himself, in his hard hat and hi-vis, glad to meet you.
   'e.bram': () => (

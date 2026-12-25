@@ -1,3 +1,4 @@
+import { drinkglas } from './glazen';
 import { Move } from '../kit';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, rond, teken, tint, type Plane, type Teken } from './teken';
@@ -162,24 +163,6 @@ export const bestek = teken('bestek', (p) => {
   p.p('M374 60C396 60 412 94 410 140C408 184 392 206 374 206C356 206 340 184 338 140C336 94 352 60 374 60Z', p.lin(338, 60, 410, 206, [0, '#5b6770'], [0.4, '#aeb9bf'], [0.7, '#f1f4f5'], [1, '#a5b0b7'])).l('M350 120C350 96 358 80 370 74', '#39444b', 5, { o: 0.4 }).l('M372 256L366 414', '#ffffff', 3.4, { o: 0.8 });
 });
 
-/** A drinking glass on the table, `vol`: how high the water stands (0 empty). */
-function drinkglas(p: Teken, vol: number): void {
-  p.gloed(262, 436, 150, 22, '#20303c', 0.4).gloed(300, 440, 90, 14, '#7ec4ee', 0.5);
-  const buiten = 'M128 52L160 420C162 440 318 440 320 420L352 52C330 74 150 74 128 52Z';
-  p.p(buiten, p.lin(128, 0, 352, 0, [0, '#8fb2c6', 0.75], [0.1, '#eef8fd', 0.5], [0.3, '#ffffff', 0.25], [0.7, '#d6ebf5', 0.35], [0.9, '#f7fcff', 0.6], [1, '#7ea3b8', 0.8]));
-  if (vol) {
-    const y = 400 - vol * 320;
-    const dx = ((y - 52) / 368) * 32;
-    const [l, r] = [138 + dx, 342 - dx];
-    p.p(`M${l} ${y}L166 398C170 412 310 412 314 398L${r} ${y}Z`, p.lin(l, 0, r, 0, [0, '#3f93c4', 0.85], [0.18, '#9bd6f3', 0.75], [0.5, '#c5e9f9', 0.6], [0.8, '#74bfe6', 0.75], [1, '#2f7fae', 0.9]));
-    p.e(240, y, (r - l) / 2, 15, p.lin(l, y - 14, r, y + 14, [0, '#6fbbe2'], [0.5, '#e3f6fe'], [1, '#8ccdee'])).l(`M${l + 4} ${y + 3}C${l + 40} ${y + 17} ${r - 40} ${y + 17} ${r - 4} ${y + 3}`, '#ffffff', 3, { o: 0.9 });
-    p.l(`M${l + 26} ${y + 34}L${l + 40} 372`, '#ffffff', 11, { o: 0.65 });
-    for (const [x, v, s] of [[214, 300, 5], [262, 250, 4], [288, 330, 5], [236, 352, 3.4], [276, 210, 3]] as const) if (v > y + 26) p.e(x, v, s, s, '#ffffff', { o: 0.6 });
-  } else p.l('M168 92L188 372', '#ffffff', 13, { o: 0.75 }).l('M318 110L304 300', '#ffffff', 6, { o: 0.6 });
-  // The thick bottom and the rim
-  p.p('M160 412C166 394 314 394 320 412L320 420C318 440 162 440 160 420Z', p.lin(160, 0, 320, 0, [0, '#6f9ab2'], [0.2, '#f4fbff'], [0.45, '#a9cfe2'], [0.7, '#ffffff'], [1, '#7aa6bd'])).l('M170 422C200 434 280 434 310 422', '#5f8ba4', 3, { o: 0.6 });
-  p.e(240, 52, 112, 19, 'none', { stroke: '#8fb0c2', sw: 6 }).e(240, 52, 112, 19, 'none', { stroke: '#ffffff', sw: 2.6 });
-}
 export const glas = teken('drinkglas', (p) => drinkglas(p, 0));
 export const water = teken('glaswater', (p) => drinkglas(p, 0.74));
 

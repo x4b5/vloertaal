@@ -1,3 +1,4 @@
+import { rotteAppel } from '../echt/stoffen';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 
@@ -20,14 +21,8 @@ export default {
       <path d="M24 62L30 72L26 80L33 90" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" />
       <ellipse cx="22" cy="54" rx="10" ry="3.6" fill={PAL.yellowShade} transform="rotate(-30 22 54)" />
       <Shine d="M19 70V86" width={2.6} opacity={0.6} />
-      {/* The old apple: brown with dark spots */}
-      <Shade color={PAL.brown} opacity={0.8} at={[78, 80, 8, 18]}>
-        <path d="M60 78Q60 66 68 66Q72 66 72 68Q72 66 76 66Q84 66 84 78Q84 96 72 96Q60 96 60 78Z" fill={PAL.wood} />
-      </Shade>
-      <path d="M72 66Q72 60 75 58" fill="none" stroke={PAL.brown} strokeWidth="2.4" strokeLinecap="round" />
-      <circle cx="66" cy="80" r="3" fill={PAL.brown} />
-      <circle cx="75" cy="88" r="2.4" fill={PAL.brown} />
-      <circle cx="77" cy="76" r="1.8" fill={PAL.brown} />
+      {/* The old apple: brown, sunken, mouldy */}
+      <g transform="translate(53 63) scale(0.32)">{rotteAppel()}</g>
       {/* The empty spot: a tin that is gone */}
       <rect x="90" y="64" width="20" height="30" rx="3" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="4 3.4" />
       {/* Lost: the red minus badge */}

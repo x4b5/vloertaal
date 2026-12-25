@@ -1,3 +1,4 @@
+import { openHuisGroen } from '../echt/gebouwen';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
@@ -50,12 +51,10 @@ export default {
   // "de opvang": the shelter (memory picture) — a mother and her child safe under a big roof, a bed ready.
   'w.opvang': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M16 50V106H104V50L60 18Z" fill={PAL.yellowShine} />
-      <path d="M8 52L60 13L112 52" fill="none" stroke={PAL.ok} strokeWidth="9" />
+      {openHuisGroen()}
       <Bust who="amina" x={42} y={106} scale={0.48} expr="pleased" bold />
       <ChildBust x={66} y={106} scale={0.4} skin={SKIN.amina} hair="bob" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="pleased" bold />
       <path d="M80 72V106M80 98H102" stroke={PAL.woodShade} strokeWidth="4" /><rect x="82" y="86" width="21" height="11" rx="2" fill={PAL.sky} /><rect x="82" y="80" width="11" height="8" rx="2.4" fill={PAL.white} />
-      <path d="M12 106H108" stroke={PAL.ok} strokeWidth="5" />
     </g>
   ),
 

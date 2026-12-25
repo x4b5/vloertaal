@@ -1,3 +1,4 @@
+import { kliniek, openHuis } from '../echt/gebouwen';
 import { KrabHand } from '../handen';
 import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
@@ -27,15 +28,7 @@ function Scan({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 
 /** A hospital front with the red cross. */
 function Hospital({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="-20" y="-50" width="40" height="50" fill={PAL.paper} /><rect x="12" y="-50" width="8" height="50" fill={PAL.paperShade} />
-      <rect x="-22" y="-54" width="44" height="5" fill={PAL.sky} />
-      <CareCross x={0} y={-39} r={8} />
-      {[-15, -4, 7].map((wx) => <rect key={wx} x={wx} y="-26" width="8" height="8" fill={PAL.blueLight} />)}
-      <rect x="-6" y="-13" width="12" height="13" fill={PAL.slate} />
-    </g>
-  );
+  return <g transform={`translate(${x - 41 * s} ${y - 75 * s}) scale(${s * 0.68})`}>{kliniek()}</g>;
 }
 
 /** A care worker's light tunic, over the clothes of a bust. */
@@ -125,7 +118,7 @@ export default {
   'w.verwijzing': () => (
     <g>
       <Ground cx={86} cy={106} rx={26} ry={4} />
-      <Hospital x={86} y={106} s={1.16} />
+      <Hospital x={84} y={106} s={0.98} />
       <Envelope x={8} y={52} w={44} h={31} />
       <CareCross x={30} y={74} r={7} color={PAL.sky} />
       <path d="M30 42Q46 16 72 32" fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" /><path d="M66 21L82 38L60 40Z" fill={PAL.sky} />
@@ -241,8 +234,7 @@ export default {
   // "de kraamzorg": the maternity care (memory picture) — the nurse at home by the cradle, a house round them.
   'w.kraamzorg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M8 46L60 10L112 46" fill="none" stroke={PAL.clay} strokeWidth="8" />
-      <path d="M16 46V106H104V46L60 16Z" fill="#fbf1e2" />
+      {openHuis()}
       <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
       <path d="M60 80Q56 60 72 57Q90 55 94 80Z" fill={PAL.purpleLight} />
       <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
