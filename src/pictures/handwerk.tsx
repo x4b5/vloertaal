@@ -1,3 +1,4 @@
+import { Vinger, diep } from './hand';
 import type { ReactNode } from 'react';
 import { PAL, SKIN, Shade, digit, limb, r1, type Pt } from './kit';
 
@@ -93,13 +94,10 @@ export function ThumbUp({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sleeve,
       <Shade color={sh} opacity={0.7} at={[24, 25, 26, 8]}>
         {/* The hand from the wrist, and the thumb with its ball in one curve up to the tip */}
         <path d="M-2 -5.4C4 -6 8 -9.4 11 -15.4C13.6 -20.6 14.6 -25.4 14.4 -32.4C14.4 -39.6 24.4 -40.6 25.4 -32.6C26.2 -26 25.4 -19.6 23.6 -13.2L36 -10L34 19C28 22.6 18 22.4 11 18.6C7 16.4 3 13.8 -2 13.4Z" fill={s} />
-        {fingers.map(([yc, h, tx, kx]) => <path key={yc} d={digit([kx, yc], [30, yc - 0.8], [tx, yc + 0.4], h, h * 0.92)} fill={s} />)}
+{fingers.map(([yc, h, tx, kx]) => <Vinger key={yc} q={[[kx - h * 0.3, yc], [34, yc - 0.6], [27, yc - 0.4], [tx - h * 0.4, yc + 0.4]]} w={h} huid={{ s, sh, lijn: diep(sh) }} knok />)}
       </Shade>
       {/* The back of the hand: the knuckles in a row, the fingers going away behind them */}
       {back && line(fingers.slice(1).map(([yc, h, , kx]) => `M${kx - 7} ${yc - h / 2 - 0.2}L${kx + 1.8} ${yc - h / 2 + 0.2}`).join('') + fingers.map(([yc, , , kx]) => `M${kx - 8.6} ${yc - 2.4}Q${kx - 6.4} ${yc - 0.4} ${kx - 8.2} ${yc + 2}`).join(''))}
-      {/* Between the fingers, and round their tips on the palm */}
-      {!back && fingers.slice(1).map(([yc, h, tx, kx]) => <path key={yc} d={`M${tx + 0.6} ${yc - h / 2 + 0.3}Q30 ${yc - h / 2 - 1} ${kx + 1.6} ${yc - h / 2 + 0.2}`} fill="none" stroke={sh} strokeWidth="1.3" strokeLinecap="round" />)}
-      {!back && line(fingers.map(([yc, h, tx]) => `M${tx + 0.4} ${yc - h / 2 + 1}C${tx - 5.4} ${yc - h / 2 + 1.4} ${tx - 5.4} ${yc + h / 2 - 0.6} ${tx + 0.4} ${yc + h / 2 - 0.4}`).join(''))}
       {line('M17 -24.4Q20 -25.6 23 -24.4')}
       <path className="pic-fine" d="M22.6 -36.4Q24.6 -33.6 23.6 -29.4" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" opacity=".22" />
       {sleeve && <path d={cloth([-15, 4], [-5, 4], 25, 24)} fill={sleeve[1]} stroke={sleeve[1]} strokeWidth="1.6" strokeLinejoin="round" />}
