@@ -50,7 +50,7 @@ proefdagen · Juridisch Loket.
 | Les | Bewering | Te checken in |
 |---|---|---|
 | 1.1 | Een uitzendbureau mag de werkzoekende geen geld vragen voor bemiddeling. | WAADI (verbod op vergoeding van de werkzoekende) |
-| 1.3 | Werkgever mag niet vragen naar zwangerschap, kinderwens, geloof, burgerlijke staat of gezondheid. | AWGB; WGB m/v; Wet op de medische keuringen; oordelen College voor de Rechten van de Mens |
+| 1.3 | Werkgever mag niet vragen naar zwangerschap, kinderwens, geloof, burgerlijke staat of gezondheid. Wel zelf melden als je door je gezondheid een deel van het werk niet kunt doen ⚖️ (Rijksoverheid, 23 december 2025). | AWGB; WGB m/v; Wet op de medische keuringen; oordelen College voor de Rechten van de Mens |
 | 1.4 | Proefdag: meekijken is vaak onbetaald; echt meewerken geeft vaak recht op loon ⚖️. | Geen wettelijke regel; toets arbeid–gezag–loon (BW 7:610). FNV-pagina "Proefdagen op je werk" |
 | 1.4 | Juridisch Loket: 0800-8020, gratis ⚖️. | juridischloket.nl; rijksoverheid.nl |
 
@@ -98,7 +98,7 @@ Arbeidsinspectie (onderbetaling) · SNCU.
 | 4.1 | Jeugdloon onder 21 ⚖️; vanaf 21 ⚖️ het volle minimumloon; bedrag per uur op rijksoverheid.nl. | WML; rijksoverheid.nl "Minimumloon" |
 | 4.1 | Loonheffingskorting bij één werkgever tegelijk. | Belastingdienst |
 | 4.2 | Loonstrook bij eerste betaling ⚖️ en bij elke wijziging van het bedrag ⚖️. | BW 7:626 |
-| 4.2 | Inhoudingen alleen met schriftelijke instemming ⚖️ en binnen grenzen ⚖️ (ook voor huisvesting). | BW 7:632; WML art. 13 (inhouding huisvesting op het minimumloon) |
+| 4.2 | Inhoudingen alleen met schriftelijke instemming ⚖️ en binnen grenzen ⚖️ (ook voor huisvesting: keurmerk of woningcorporatie, zie 4.4). | BW 7:632; WML art. 13 (inhouding huisvesting op het minimumloon) |
 | 4.3 | Vakantiegeld minstens 8 procent ⚖️ van het bruto loon; meestal in mei of juni ⚖️. | WML art. 15–17 |
 | 4.3 | ORT, ploegentoeslag en overwerktoeslag staan in de cao, niet in de wet ⚖️. | cao's per sector |
 | 4.3 | Elk gewerkt uur moet betaald worden, minstens het minimumloon ⚖️. | WML (minimumuurloon sinds 2024) |

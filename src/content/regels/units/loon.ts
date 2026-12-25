@@ -346,7 +346,8 @@ export const loonUnit: RuleUnit = {
         // ⚖️ check: Inhouding voor huisvesting: alleen bij gecertificeerde huisvesting (SNF of AKF), hooguit 25
         //   procent van het minimumloon, en zichtbaar op de loonstrook (Besluit minimumloon; rijksoverheid.nl
         //   30-10-2025 "regeling voor huisvestingskosten arbeidsmigranten blijft bestaan"; kamerantwoorden
-        //   via eerstekamer.nl). Nakijken: is ook een schriftelijke volmacht van de werknemer nodig?
+        //   via eerstekamer.nl). Ook een huis van een woningcorporatie mag, en er is altijd een schriftelijke
+        //   volmacht van de werknemer nodig (rijksoverheid.nl, 30-10-2026, gelezen op 25-12-2026).
         // ⚖️ check: Huurcontract los van het arbeidscontract (Wet goed verhuurderschap, regels voor
         //   arbeidsmigranten; rijksoverheid.nl; nakijken welk artikel).
         // ⚖️ check: Een boete mag alleen als het boetebeding schriftelijk is afgesproken; op het minimumloon
@@ -358,8 +359,8 @@ export const loonUnit: RuleUnit = {
           title: 'Wonen via het bureau? Check het keurmerk en je loonstrook.',
           body: [
             'Woon je in een huis van het bureau?',
-            'Heeft het huis een keurmerk? Alleen dan mag het bureau huur inhouden.',
-            'Dat keurmerk is van SNF of AKF.',
+            'Van je minimumloon mag alleen huur af als jij daar schriftelijk ja op zei.',
+            'En het huis moet een keurmerk hebben (SNF of AKF), of van een woningcorporatie zijn.',
             'Het mag hooguit 25 procent van het minimumloon zijn.',
             'Je huurcontract staat los van je werkcontract.',
             'Voor vervoer mag niets van je minimumloon af.',
@@ -367,14 +368,14 @@ export const loonUnit: RuleUnit = {
           ],
           rule: 'geschreven',
         },
-        // ⚖️ check: Huisvesting inhouden alleen bij een SNF- of AKF-keurmerk, hooguit 25 procent van het
+        // ⚖️ check: Huisvesting inhouden alleen bij een SNF- of AKF-keurmerk of een woningcorporatie, hooguit 25 procent van het
         //   minimumloon (Besluit minimumloon; rijksoverheid.nl 30-10-2025).
         {
           kind: 'truefalse',
           id: 'r.l.loon.4.tf1',
           statement: 'Het bureau mag voor elk huis de huur van je loon inhouden.',
           answer: false,
-          why: 'Nee. Dat mag alleen als het huis een keurmerk heeft. En hooguit 25 procent van het minimumloon.', whyMore: 'Het keurmerk is van SNF of AKF. Vraag het bureau naar het keurmerk.',
+          why: 'Nee. Het huis moet een keurmerk hebben, of van een woningcorporatie zijn. En jij moet schriftelijk ja zeggen.', whyMore: 'Het mag hooguit 25 procent van het minimumloon zijn. Het keurmerk is van SNF of AKF. Vraag het bureau naar het keurmerk.',
         },
         // ⚖️ check: Vervoer valt niet onder de toegestane inhoudingen op het minimumloon (alleen huisvesting
         //   en zorgverzekering: Wml art. 13; Besluit minimumloon). Twijfel: het bedrag boven het minimumloon
@@ -388,7 +389,7 @@ export const loonUnit: RuleUnit = {
             { id: 'b', text: 'Ze betaalt het. Het busje brengt haar toch elke dag.', best: false, feedback: 'Dat snap ik. Maar dit mag niet van haar minimumloon af.' },
             { id: 'c', text: 'Ze stopt meteen met werken bij dit bureau.', best: false, feedback: 'Dat is snel. Vraag eerst uitleg, en vraag hulp.' },
           ],
-          why: 'Van je minimumloon mag alleen iets af voor huur en zorgverzekering. Niet voor vervoer.', whyMore: 'Klopt het niet? Vraag het bureau, of meld het bij de Arbeidsinspectie.',
+          why: 'Naast belasting en premies mogen alleen huur en zorgverzekering van je minimumloon af. Vervoer niet.', whyMore: 'Klopt het niet? Vraag het bureau, of meld het bij de Arbeidsinspectie.',
         },
         // ⚖️ check: Boetebeding alleen schriftelijk, met de overtredingen erin; geen boete op het
         //   minimumloon (art. 7:650 lid 1, 2 en 5 BW; Wml art. 13).
@@ -402,7 +403,7 @@ export const loonUnit: RuleUnit = {
         {
           kind: 'whoask',
           id: 'r.l.loon.4.wa1',
-          question: 'Het bureau houdt huur in voor een huis zonder keurmerk. Waar meld je dat?',
+          question: 'Het bureau houdt huur in. Het huis heeft geen keurmerk en is niet van een woningcorporatie. Waar meld je dat?',
           options: [
             { id: 'a', who: 'huisarts', best: false, feedback: 'De huisarts gaat over je gezondheid, niet over je loon.' },
             { id: 'b', who: 'uitzendbureau', best: false, feedback: 'Je kunt het eerst aan het bureau vragen. Maar melden doe je ergens anders.' },

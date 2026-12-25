@@ -63,7 +63,7 @@ export const basisNl: Readonly<Record<string, string>> = {
   'c.alarm.o3': 'Eerst je jas en telefoon uit je kluisje halen.',
   'c.alarm.w': 'Rook verspreidt zich snel, dus je gaat meteen. Je spullen kunnen wachten. Op de verzamelplaats tellen ze iedereen: dan hoeft niemand je binnen te zoeken.',
   'c.accident': 'Meld elk ongeluk',
-  'c.accident.b': 'Vertel elk ongeluk aan je leidinggevende of de BHV’er (de bedrijfshulpverlener), ook een klein ongeluk. Werk je via een uitzendbureau? Vertel het dan ook aan het uitzendbureau. Bel bij nood eerst 112. Het bedrijf waar het ongeluk gebeurde, moet een ernstig ongeluk melden bij de Nederlandse Arbeidsinspectie (ook als je via een uitzendbureau werkt): als iemand overlijdt, blijvend letsel heeft of in het ziekenhuis moet blijven. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
+  'c.accident.b': 'Vertel elk ongeluk aan je leidinggevende of de BHV’er (de bedrijfshulpverlener), ook een klein ongeluk. Werk je via een uitzendbureau? Vertel het dan ook aan het uitzendbureau. Bel bij nood eerst 112. Het bedrijf waar het ongeluk gebeurde, moet een ernstig ongeluk melden bij de Nederlandse Arbeidsinspectie (ook als je via een uitzendbureau werkt): als iemand overlijdt, blijvend letsel heeft of in het ziekenhuis moet blijven, ook voor een paar uur. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
   'c.accident.s': 'Je bezeert je rug bij het tillen. Je bent bang dat je je baan verliest. Wat doe je?',
   'c.accident.o1': 'Het dezelfde dag melden bij je leidinggevende.',
   'c.accident.o2': 'Niets zeggen, zodat je je baan niet verliest.',

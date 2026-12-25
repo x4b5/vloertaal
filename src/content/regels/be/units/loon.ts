@@ -350,8 +350,9 @@ export const be: BeUnit = {
           // ⚖️ check: de werkgever mag alleen inhouden wat de wet toelaat (een gesloten lijst): belastingen en
           //   RSZ, boetes uit het arbeidsreglement, schadevergoeding, voorschotten en waarborgen; samen hooguit
           //   een deel van het nettoloon (Loonbeschermingswet 12 april 1965 art. 23; securex.be "kan de werkgever
-          //   inhoudingen op het loon uitvoeren"; zoekresultaat 31-10-2026). Nakijken: is de grens een vijfde (zo
-          //   las ik het) of een derde (legalnews.be)? De les noemt geen getal.
+          //   inhoudingen op het loon uitvoeren"; zoekresultaat 31-10-2026). De grens is een vijfde van
+          //   het nettoloon per betaling, behalve bij bedrog of als de werknemer zelf het contract beëindigde
+          //   vóór de schade was afgerekend (werk.belgie.be "Inhoudingen op het loon", gelezen op 25-12-2026).
           // ⚖️ check: een boete (sanctie) mag alleen als ze in het arbeidsreglement staat (Wet 8 april 1965
           //   arbeidsreglementen art. 6 en 16-18).
           // ⚖️ check: schade betaalt de werknemer alleen terug bij bedrog, een zware fout of een lichte fout
@@ -369,6 +370,7 @@ export const be: BeUnit = {
               'Je baas mag niet zomaar iets van je loon afhouden.',
               'Een boete mag alleen als die in het arbeidsreglement staat.',
               'Schade betaal je meestal alleen terug bij een zware fout.',
+              'Boetes, schade en voorschotten zijn samen meestal hooguit een vijfde van je nettoloon per keer.',
               'Alles wat je baas afhoudt, staat op je loonbrief.',
               'Huur je een kamer via je werk? Vraag dan een apart huurcontract.',
               'Vraag vooraf wat het busje kost. Zet die afspraak op papier.',
@@ -401,7 +403,7 @@ export const be: BeUnit = {
             id: 'r.be.l.loon.4.tf2',
             statement: 'Breek je per ongeluk een glas? Dan moet je dat meestal niet betalen.',
             answer: true,
-            why: 'Klopt. Bij een gewone fout betaal je meestal niets. Alleen bij een zware fout, of als je het expres doet. Of als je dezelfde fout vaak maakt.',
+            why: 'Klopt. Bij een gewone fout betaal je meestal niets. Alleen bij een zware fout, of als je het expres doet. Of als je dezelfde fout vaak maakt. Dan mag er per keer meestal hooguit een vijfde van je nettoloon af. Bij bedrog, of als je zelf stopt, kan het meer zijn.',
           },
           {
             kind: 'whoask',

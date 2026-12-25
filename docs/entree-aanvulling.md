@@ -364,22 +364,23 @@ meer? Schrijf die uren op, met de datum.
 
 **Scène** · *Beeld: Mohammed met de rekenmachine op zijn telefoon. Naast hem een schriftje met uren.*
 
-> Mohammed werkt in een magazijn. Deze week werkte hij 20 uur. In dit voorbeeld krijgt hij 15 euro
+> Mohammed werkt in een magazijn. Deze week werkte hij 20 uur. In dit voorbeeld krijgt hij 20 euro
 > bruto per uur. Hij wil weten wat hij deze week verdient.
 
-*Redactie: 15 euro is een rekenvoorbeeld, niet het minimumloon. Noem het minimumloon niet. ⚖️*
+*Redactie: 20 euro is een rekenvoorbeeld, ruim boven het minimumloon (aangepast op 25 december 2026;
+15 euro lag vanaf 1 januari 2027 onder het minimumloon). Noem het minimumloon niet. ⚖️*
 
-**Vraag 1 · Reken het uit.** *Kaartje:* 20 uur gewerkt · 15 euro bruto per uur. Hoeveel verdient Mohammed bruto?
+**Vraag 1 · Reken het uit.** *Kaartje:* 20 uur gewerkt · 20 euro bruto per uur. Hoeveel verdient Mohammed bruto?
 
-- **A.** 300 euro
+- **A.** 400 euro
   → *Goed. Dat klopt.*
-- **B.** 35 euro
+- **B.** 40 euro
   → *Je telde op. Hier moet je keer doen.*
 - **C.** 200 euro
-  → *Kijk nog een keer: 20 keer 15.*
+  → *Kijk nog een keer: 20 keer 20.*
 
 **Goed antwoord: A.**
-**Som:** 20 × 15 = 300 euro. (10 × 15 = 150, en dat 2 keer.)
+**Som:** 20 × 20 = 400 euro. (10 × 20 = 200, en dat 2 keer.)
 **Waarom:** Uren keer uurloon is je bruto loon. Netto krijg je minder. Dat komt vooral door de
 loonheffing (zie les 4.1). Hoeveel het minimumloon is, staat op rijksoverheid.nl.
 
@@ -403,25 +404,25 @@ Zo kun je checken of het klopt.
 **Waarom:** Van 3,20 naar 4 euro is 80 cent. Van 4 naar 5 euro is 1 euro. Samen is dat 1,80 euro. Zo
 tel je terug vanaf het bedrag. Dat is makkelijker dan aftrekken.
 
-**Vraag 4 · Reken het uit.** *Kaartje (loonstrook, in dit voorbeeld):* Loon per dag: 100 euro bruto · Ziek: 3 dagen · Doorbetaald: 70 procent. In dit voorbeeld is Mohammed 3 dagen ziek. Hij krijgt 70 procent van zijn loon. Hoeveel krijgt hij voor die dagen?
+**Vraag 4 · Reken het uit.** *Kaartje (loonstrook, in dit voorbeeld):* Loon per dag: 200 euro bruto · Ziek: 3 dagen · Doorbetaald: 70 procent. In dit voorbeeld is Mohammed 3 dagen ziek. Hij krijgt 70 procent van zijn loon. Hoeveel krijgt hij voor die dagen?
 
-- **A.** 300 euro
+- **A.** 600 euro
   → *Dat is zijn hele loon. Hij krijgt hier 70 procent.*
-- **B.** 70 euro
+- **B.** 140 euro
   → *Dat is voor 1 dag. Hij was 3 dagen ziek.*
-- **C.** 210 euro
+- **C.** 420 euro
   → *Goed. Dat klopt.*
 
 **Goed antwoord: C.**
-**Som:** 3 × 100 = 300 euro. Van elke 100 euro krijgt hij 70 euro. 3 × 70 = 210 euro.
+**Som:** 3 × 200 = 600 euro. Van elke 100 euro krijgt hij 70 euro. 6 × 70 = 420 euro.
 **Waarom:** Ben je ziek? Dan betaalt je werkgever minstens 70 procent ⚖️ van je loon door. In het eerste
 jaar krijg je minstens het minimumloon ⚖️. Een cao geeft vaak meer. Soms zijn de eerste dagen
 wachtdagen, zonder loon ⚖️. Kijk in je contract of cao. (Toegevoegd 30 oktober 2026: de regel van les
 6.2, als som.)
 
-*Redactie: een rekenvoorbeeld zonder wachtdag; 100 euro per dag is verzonnen.*
+*Redactie: een rekenvoorbeeld zonder wachtdag; 200 euro per dag is verzonnen.*
 
-**Zo zeg je het:** "Ik heb 20 uur gewerkt. Dan krijg ik 300 euro bruto, toch?"
+**Zo zeg je het:** "Ik heb 20 uur gewerkt. Dan krijg ik 400 euro bruto, toch?"
 
 **Onthoud:** Uren keer uurloon is je bruto loon. Reken het na.
 

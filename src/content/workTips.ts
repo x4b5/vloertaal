@@ -169,7 +169,7 @@ const coreTips: CultureTip[] = [
     lessonId: 'l.extra',
     emoji: '🏖️',
     title: 'Holiday pay and minimum wage',
-    body: 'You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.',
+    body: 'You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year in January and July: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.',
     phrase: { id: 'c.extra.p', nl: 'Wanneer krijg ik mijn vakantiegeld?', en: 'When do I get my holiday pay?' },
     situation: { id: 'c.extra.s', en: 'A colleague says: "In May you get extra money from the boss." What is it?', ask: 'which' },
     options: [
@@ -319,7 +319,7 @@ const applyTips = [
     'interview',
     '🪑',
     'The job interview',
-    'Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer.',
+    'Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer. Can you not do a part of this work because of your health? Then you do have to say so.',
     ['Mag ik ook iets vragen? Hoeveel uur per week is het werk?', 'May I ask something too? How many hours per week is the work?'],
     'At the end of the interview, the employer asks: "Heb je nog vragen?" What do you do?',
     [
@@ -3899,8 +3899,10 @@ const basisFourTips: CultureTip[] = [
   // Special days off (ADVICE_LINE).
   // ⚖️ check: The partner gets 1 week of birth leave with pay, in the first 4 weeks after the birth ⚖️
   // (Wet arbeid en zorg art. 4:2: geboorteverlof of once the weekly working hours, with full pay, within
-  // four weeks after the birth; the extra birth leave of up to five weeks with a UWV benefit, art. 4:2a,
-  // is left out of the tip on purpose).
+  // four weeks after the birth).
+  // ⚖️ check: After that up to 5 extra weeks, within 6 months; UWV pays at most 70% ⚖️ (art. 4:2a;
+  // rijksoverheid.nl "Geboorteverlof voor partners", 21 December 2026, read on 25 December 2026: 70% of
+  // the dagloon, up to 70% of the maximum dagloon, and only after the first week is taken).
   // ⚖️ check: The cao often gives special leave (bijzonder verlof) for your wedding or a funeral in your
   // family ⚖️ (no general law: cao's and company rules; the short leave of Wet arbeid en zorg art. 4:1
   // (kort verzuimverlof) covers "very special personal circumstances", such as a death in the family:
@@ -3913,7 +3915,7 @@ const basisFourTips: CultureTip[] = [
     'special',
     '💒',
     'A wedding, a funeral, a baby',
-    'Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.',
+    'Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. After that you can get up to 5 extra weeks, within 6 months after the birth. Then UWV pays at most 70% of your wage. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.',
     ['Mijn vrouw krijgt een baby. Hoe vraag ik geboorteverlof aan?', 'My wife is having a baby. How do I ask for birth leave?'],
     'Your father has died abroad. You want to go to the funeral. What do you do?',
     [

@@ -2516,7 +2516,8 @@ is altijd beter.
 
 **Antwoord: waar.**
 **Waarom:** Boven 2,5 meter ⚖️ is er valgevaar. Dan moet je werkgever zorgen voor bescherming ⚖️.
-Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.
+Kun je lager ook gevaarlijk vallen? Dan moet er daar ook bescherming zijn ⚖️. Bijvoorbeeld een leuning
+of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.
 
 **Vraag 3 · Wat is het beste?** In de toolboxmeeting zegt de uitvoerder: "Doe altijd eerst een LMRA." Wat betekent dat?
 
@@ -4163,7 +4164,8 @@ een huis van het bureau. Op haar loonstrook staan huur, vervoer en een boete.
 
 **Regelkaart** · *Wonen via het bureau? Check het keurmerk en je loonstrook.*
 
-- Heeft het huis een keurmerk? Alleen dan mag het bureau huur inhouden ⚖️. Dat keurmerk is van SNF of AKF.
+- Van je minimumloon mag alleen huur af als jij daar schriftelijk ja op zei ⚖️.
+- En het huis moet een keurmerk hebben (SNF of AKF), of van een woningcorporatie zijn ⚖️.
 - Het mag hooguit 25 procent van het minimumloon zijn ⚖️.
 - Je huurcontract staat los van je werkcontract ⚖️.
 - Voor vervoer mag niets van je minimumloon af ⚖️ (Wml art. 13: alleen huisvesting en zorgverzekering).

@@ -11,7 +11,7 @@ export const work4Nl: Readonly<Record<string, string>> = {
   'c.holiday.o3': 'Ze vergeten: ze zijn nu toch weg.',
   'c.holiday.w': 'Vrije dagen zijn om uit te rusten, en ze kunnen vervallen. Als je op tijd vraagt, kun je ze nog plannen.',
   'c.special': 'Een bruiloft, een begrafenis, een baby',
-  'c.special.b': 'Is je baby geboren, en ben jij de partner? Dan krijg je 1 week geboorteverlof met loon, in de eerste 4 weken. Je cao geeft vaak bijzonder verlof voor je bruiloft, of voor een begrafenis in je familie. Feestdagen, zoals Kerst: er is geen wet die zegt dat je vrij bent. In je contract of cao staat of je vrij bent, of dat je extra betaald krijgt. Vraag je vrije dagen op tijd aan. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
+  'c.special.b': 'Is je baby geboren, en ben jij de partner? Dan krijg je 1 week geboorteverlof met loon, in de eerste 4 weken. Daarna kun je tot 5 weken extra krijgen, binnen 6 maanden na de geboorte. Dan betaalt UWV hoogstens 70% van je loon. Je cao geeft vaak bijzonder verlof voor je bruiloft, of voor een begrafenis in je familie. Feestdagen, zoals Kerst: er is geen wet die zegt dat je vrij bent. In je contract of cao staat of je vrij bent, of dat je extra betaald krijgt. Vraag je vrije dagen op tijd aan. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
   'c.special.s': 'Je vader is in het buitenland overleden. Je wilt naar de begrafenis. Wat doe je?',
   'c.special.o1': 'Het je werkgever vertellen, en vragen welk verlof je kunt krijgen.',
   'c.special.o2': 'Gewoon gaan, en het vertellen als je terug bent.',
