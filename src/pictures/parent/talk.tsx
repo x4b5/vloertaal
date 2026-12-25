@@ -1,57 +1,12 @@
+import { klasKinderen, schoolbord } from '../echt/achter';
 import { Leunmouw } from '../samen';
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { Ground, PAL, SKIN, Shine, limb } from '../kit';
 import { WritingHand } from '../handwerk';
-
-/** Hair colours for a child seen from the back (as child.tsx's HAIR, with the rim of the dark ones). */
-const BACK_HAIR = {
-  dark: ['#2e201a', '#21160f', '#7a5a48'],
-  brown: [PAL.brown, '#55311a', '#94633f'],
-  blond: ['#d6a548', '#b8872c', undefined],
-  red: [PAL.clayShade, '#8f4329', undefined],
-} as const;
-
-/**
- * A school child seen from the back, sitting at a desk: the back of the head (hair, the ears at the
- * sides) on narrow shoulders. (x, y) is the middle of the bottom of the shoulders; at s = 1 it is 40
- * wide and about 46 tall.
- */
-function BackKid({ x, y, s = 1, hair, skin, shirt, tails = false }: {
-  x: number; y: number; s?: number; hair: keyof typeof BACK_HAIR; skin: [string, string]; shirt: [string, string]; tails?: boolean;
-}) {
-  const [hc, hs, rim] = BACK_HAIR[hair];
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      {/* The shoulders */}
-      <Shade color={shirt[1]} opacity={1} at={[20, 0, 8, 16]}>
-        <path d="M-20 0L-19 -8Q-18 -14 -10 -16L-4 -18H4L10 -16Q18 -14 19 -8L20 0Z" fill={shirt[0]} />
-      </Shade>
-      {/* The neck */}
-      <rect x="-4" y="-24" width="8" height="8" fill={skin[1]} />
-      {/* The ears */}
-      <rect x="-15.4" y="-36" width="5" height="9" rx="2.2" fill={skin[0]} />
-      <rect x="10.4" y="-36" width="5" height="9" rx="2.2" fill={skin[1]} />
-      {tails && <path d="M-12 -34Q-21 -34 -21 -26Q-21 -21 -17 -19Q-18 -26 -12 -28ZM12 -34Q21 -34 21 -26Q21 -21 17 -19Q18 -26 12 -28Z" fill={hc} />}
-      {/* The back of the head, all hair */}
-      <Shade color={hs} opacity={1} at={[14, -34, 6, 16]}>
-        <path d="M-13 -26Q-14 -46 0 -47Q14 -46 13 -26Q8 -21 0 -21Q-8 -21 -13 -26Z" fill={hc} stroke={rim ?? 'none'} strokeWidth="1.6" paintOrder="stroke" />
-      </Shade>
-      {tails && <path d="M-14 -34L-11 -36L-10 -31L-13 -30ZM14 -34L11 -36L10 -31L13 -30Z" fill={PAL.red} />}
-    </g>
-  );
-}
-
-/** A school desk seen from behind, between the children: the top and its front edge. */
-const Desk = ({ x, y, w, h }: { x: number; y: number; w: number; h: number }) => (
-  <g>
-    <rect x={x} y={y} width={w} height={h} rx="1.2" fill={PAL.card} />
-    <rect x={x} y={y + h * 0.6} width={w} height={h * 0.4} rx="1" fill={PAL.cardShade} />
-  </g>
-);
 
 export default {
   // "het oudergesprek": the talk between parent and teacher — a mother (Jada) and the teacher (Henk)
@@ -80,21 +35,8 @@ export default {
   'w.klas': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The board on its wooden frame, chalk shapes on it */}
-      <rect x="26" y="10" width="68" height="36" rx="2.4" fill={PAL.cardDark} />
-      <rect x="29.6" y="13.6" width="60.8" height="28.8" rx="1.4" fill={PAL.ok} />
-      <path d="M64 13.6H90.4V42.4H56Z" fill={PAL.okShade} opacity=".5" />
-      <path d="M38 36L44 22L50 36Z" fill="none" stroke={PAL.white} strokeWidth="2" opacity=".9" />
-      <circle cx="62" cy="28" r="6" fill="none" stroke={PAL.white} strokeWidth="2" opacity=".9" />
-      <path d="M72 24H84M72 31H82" stroke={PAL.white} strokeWidth="2" opacity=".75" />
-      {/* The far row: desks and three children */}
-      <Desk x={14} y={60} w={92} h={6} />
-      <BackKid x={32} y={70} s={0.56} hair="blond" skin={SKIN.henk} shirt={[PAL.red, PAL.redShade]} tails />
-      <BackKid x={60} y={70} s={0.56} hair="dark" skin={SKIN.jada} shirt={[PAL.yellow, PAL.yellowShade]} />
-      <BackKid x={88} y={70} s={0.56} hair="brown" skin={SKIN.bram} shirt={[PAL.green, PAL.greenShade]} />
-      {/* The near row: desks and two children, bigger */}
-      <Desk x={8} y={84} w={104} h={8} />
-      <BackKid x={38} y={108} s={0.82} hair="red" skin={SKIN.bram} shirt={[PAL.sky, PAL.skyShade]} />
-      <BackKid x={82} y={108} s={0.82} hair="dark" skin={SKIN.amina} shirt={[PAL.purple, PAL.purpleShade]} tails />
+      {schoolbord()}
+      {klasKinderen()}
     </g>
   ),
 

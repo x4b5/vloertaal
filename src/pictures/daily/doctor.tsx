@@ -1,3 +1,5 @@
+import { pindaKlein } from '../echt/thuis';
+import { vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
 import { weegschaalAchter } from '../echt/zorgding';
 import { meetlat } from '../echt/zorgding';
@@ -15,7 +17,7 @@ import { Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
-const Spots = ({ at }: { at: [number, number][] }) => <g fill={PAL.red} opacity=".85">{at.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="2.6" />)}</g>;
+const Spots = ({ at }: { at: [number, number][] }) => <g>{at.map(([x, y]) => <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>{vlekje()}</g>)}</g>;
 
 /** The fan of an ultrasound scan with the baby in it, its top at (x, y). */
 function Scan({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
@@ -97,11 +99,7 @@ export default {
   // spots and swollen lips.
   'w.allergisch': () => (
     <g>
-      <g strokeLinecap="round">
-        <path d="M14 36C8 24 20 12 30 18C40 24 36 34 44 40C56 46 54 62 42 64C30 66 26 54 24 48C20 42 16 42 14 36Z" fill={PAL.card} />
-        <path d="M30 18C40 24 36 34 44 40C56 46 54 62 42 64Q46 52 38 46T30 18Z" fill={PAL.cardShade} />
-        <path d="M20 26L26 36M26 23L31 32M34 46L42 56M40 45L47 53" stroke={PAL.cardDark} strokeWidth="2.2" />
-      </g>
+      {pindaKlein()}
       <Bust who="henk" x={78} y={114} scale={0.74} emotion="worried" bold />
       <Spots at={[[68, 67], [83, 68], [73, 47], [81, 75], [70, 75], [75, 84]]} />
       <Arrow from={[22, 78]} to={[42, 92]} color={PAL.red} width={7} head={12} />

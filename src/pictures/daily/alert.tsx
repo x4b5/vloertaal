@@ -1,3 +1,4 @@
+import { uitslaandeVlam } from '../echt/achter';
 import { Rook } from '../echt/rook';
 import { openHuis } from '../echt/gebouwen';
 import { deken } from '../echt/huisraad';
@@ -67,7 +68,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       <Rook x={26} y={62} h={60} />
-      <House x={28} y={106} w={42} /><path d="M20 78C12 74 16 62 22 58C23 63 26 60 27 54C36 62 35 76 20 78Z" fill={PAL.orange} />
+      <House x={28} y={106} w={42} />{uitslaandeVlam()}
       <Figure who="jada" x={66} y={107} s={0.74} step={1} expr="neutral" />
       <Figure who="bram" x={94} y={107} s={0.76} step={1} expr="neutral"><path d="M-22 -47H-8V-32H-22Z" fill={PAL.woodShade} /><path d="M-19 -47Q-15 -54 -11 -47" fill="none" stroke={PAL.brown} strokeWidth="2" /></Figure>
       <Arrow from={[58, 13]} to={[108, 13]} color={PAL.ok} width={6} head={11} />
