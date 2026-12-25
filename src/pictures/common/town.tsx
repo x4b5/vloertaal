@@ -1,3 +1,5 @@
+import { stad } from '../echt/plekken';
+import { vogel } from '../echt/huishoud';
 import { water } from '../echt/dagelijks';
 import { zout } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
@@ -158,14 +160,7 @@ export default {
     </g>
   ),
   // "de stad": tall buildings close together. "het dorp": a few houses round a church, in the green.
-  'w.stad': () => (
-    <g strokeLinejoin="round">
-      <path d="M6 48H30V106H6Z" fill={PAL.clay} /><path d="M28 20H54V106H28Z" fill={PAL.blue} /><path d="M46 20H54V106H46Z" fill={PAL.blueShade} />
-      <path d="M52 40H78V106H52Z" fill={PAL.steel} /><path d="M70 40H78V106H70Z" fill={PAL.steelDark} /><path d="M76 12H98V106H76Z" fill={PAL.navyLight} /><path d="M90 12H98V106H90Z" fill={PAL.navy} /><path d="M96 54H114V106H96Z" fill={PAL.clayLight} />
-      {[[10, 54], [20, 54], [10, 66], [20, 66], [10, 78], [20, 78], [33, 28], [33, 40], [33, 52], [33, 64], [33, 76], [40, 28], [40, 40], [40, 52], [40, 64], [40, 76], [57, 48], [57, 60], [57, 72], [64, 48], [64, 60], [64, 72], [80, 20], [80, 32], [80, 44], [80, 56], [80, 68], [101, 62], [101, 74]].map(([x, y]) => <rect key={`${x}-${y}`} x={x} y={y} width="5" height="7" fill={PAL.yellowLight} />)}
-      <path d="M4 92H116V106H4Z" fill={PAL.slate} /><path d="M10 99H24M34 99H48M58 99H72M82 99H96" stroke={PAL.white} strokeWidth="2.4" />
-    </g>
-  ),
+  'w.stad': stad,
   'w.dorp': () => (
     <g strokeLinejoin="round">
       <path d="M4 92Q32 78 60 88T116 88V106H4Z" fill={PAL.leaf} />
@@ -241,16 +236,7 @@ export default {
     </g>
   ),
   // "de vogel": a small blue bird on a branch.
-  'w.vogel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M6 94Q50 86 114 92" fill="none" stroke={PAL.brown} strokeWidth="7" /><path d="M96 90Q100 78 112 78Q110 90 96 90Z" fill={PAL.leaf} />
-      <path d="M30 66L6 80L14 62Z" fill={PAL.blueShade} />
-      <path d="M22 66Q34 38 58 38Q62 20 78 20Q96 20 96 40Q96 82 58 82Q34 82 22 66Z" fill={PAL.sky} /><path d="M94 46Q92 82 58 82Q46 82 38 78Q70 78 78 50Z" fill={PAL.orangeLight} />
-      <path d="M34 62Q48 44 66 52Q62 72 40 70Z" fill={PAL.blueShade} />
-      <path d="M95 32L110 38L95 43Z" fill={PAL.yellow} /><circle cx="82" cy="34" r="3.6" fill={PAL.ink} /><circle cx="83.2" cy="32.8" r="1.2" fill={PAL.white} />
-      <path d="M52 82V91M64 81V90" stroke={PAL.orangeShade} strokeWidth="3.4" />
-    </g>
-  ),
+  'w.vogel': vogel,
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
   'w.tuin': () => (
     <g strokeLinejoin="round" strokeLinecap="round">

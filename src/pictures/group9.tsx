@@ -1,3 +1,4 @@
+import { keuken } from './echt/plekken';
 import { snijden } from './echt/snijden';
 import { Capuchon } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
@@ -138,20 +139,6 @@ function FryingPan({ cx = 52, cy = 66, rx = 36 }: { cx?: number; cy?: number; rx
       <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={PAL.mist} />
       <ellipse cx={cx} cy={cy + 1.5} rx={rx * 0.86} ry={ry * 0.8} fill={PAL.slate} />
       <Shine d={`M${cx - rx * 0.6} ${cy - ry * 0.15}Q${cx - rx * 0.4} ${cy - ry * 0.55} ${cx - rx * 0.05} ${cy - ry * 0.6}`} width={3} opacity={0.35} />
-    </g>
-  );
-}
-
-/** A pot (cooking pan with two handles), base centred on (cx, base). */
-function Pot({ cx, base, w = 30, h = 20, color = PAL.mist, shade = PAL.steel }: { cx: number; base: number; w?: number; h?: number; color?: string; shade?: string }) {
-  return (
-    <g>
-      <rect x={cx - w / 2 - 6} y={base - h + 3} width={w + 12} height="5" rx="2.5" fill={shade} />
-      <Shade color={shade} opacity={1} at={[cx + w * 0.62, base - h / 2, w * 0.22, h]}>
-        <rect x={cx - w / 2} y={base - h} width={w} height={h} rx="3" fill={color} />
-      </Shade>
-      <rect x={cx - w / 2 - 1.5} y={base - h - 3} width={w + 3} height="5" rx="2.5" fill={shade} />
-      <rect x={cx - 4} y={base - h - 7} width="8" height="5" rx="2" fill={PAL.slate} />
     </g>
   );
 }
@@ -423,30 +410,7 @@ export default {
   ),
 
   // "de keuken": the (professional) kitchen — a steel cooker with pots, steam and the hood
-  'w.keuken': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={46} ry={4} />
-      {/* Extractor hood */}
-      <rect x="50" y="8" width="20" height="10" fill={PAL.steel} />
-      <path d="M22 30L38 16H82L98 30Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="3" strokeLinejoin="round" />
-      <rect x="20" y="28" width="80" height="6" rx="2" fill={PAL.steel} />
-      {/* Steam */}
-      <path d="M38 48Q34 44 38 40M80 50Q76 46 80 42" fill="none" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Pots on the cooker */}
-      <Pot cx={38} base={68} w={28} h={14} />
-      <Pot cx={80} base={68} w={26} h={12} color={PAL.red} shade={PAL.redShade} />
-      {/* Cooker */}
-      <rect x="14" y="68" width="92" height="6" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.steel} opacity={1} at={[112, 90, 16, 30]}>
-        <rect x="16" y="72" width="88" height="34" rx="3" fill={PAL.mist} />
-      </Shade>
-      <rect x="26" y="82" width="68" height="20" rx="3" fill={PAL.slate} />
-      <rect x="32" y="77" width="56" height="3" rx="1.5" fill={PAL.steel} />
-      <rect x="30" y="86" width="60" height="12" rx="2" fill={PAL.slateDark} />
-      <circle cx="22" cy="78" r="2.4" fill={PAL.slate} />
-      <circle cx="98" cy="78" r="2.4" fill={PAL.slate} />
-    </g>
-  ),
+  'w.keuken': keuken,
 
   // "snijden": to cut — a knife slicing a carrot on a wooden board
   // On the intro card: the knife comes down into the carrot.

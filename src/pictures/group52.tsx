@@ -1,3 +1,4 @@
+import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
@@ -362,19 +363,9 @@ export default {
   'w.trekken': () => (
     <g>
       <Move kind="slow" dx={24}>
-      <Ground cx={84} cy={106} rx={30} ry={3.5} />
-      <path d="M66 70H38" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M38 50V90" stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
+      {bolderkar()}
       {/* The fist round the handle (5 December 2026, pose "grip"), the thumb over it */}
       <Hand pose="grip" x={24.5} y={70} rotate={90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
-      <circle cx="74" cy="99" r="7.500" fill={PAL.slate} />
-      <circle cx="100" cy="99" r="7.500" fill={PAL.slate} />
-      <circle cx="74" cy="99" r="2.600" fill={PAL.mist} />
-      <circle cx="100" cy="99" r="2.600" fill={PAL.mist} />
-      <Shade color={PAL.blueShade} opacity={1} at={[110, 74, 12, 30]}>
-        <rect x="62" y="52" width="48" height="42" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="62" y="52" width="48" height="6" rx="1.4" fill={PAL.blueLight} />
       </Move>
       <Arrow from={[84, 26]} to={[16, 26]} color={PAL.sky} />
     </g>

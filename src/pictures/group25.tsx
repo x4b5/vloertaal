@@ -1,3 +1,5 @@
+import { School } from './echt/loods';
+import { luidspreker } from './echt/huishoud';
 import { oorkap } from './echt/dagelijks';
 import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
@@ -397,11 +399,7 @@ export default {
           <path d="M92 24Q112 60 92 96" strokeWidth="7" />
         </g>
       </Move>
-      <Shade color={PAL.slateDark} opacity={1} at={[60, 60, 6, 40]}>
-        <path d="M12 46Q12 42 16 42H32L56 20V100L32 78H16Q12 78 12 74Z" fill={PAL.slate} />
-      </Shade>
-      <rect x="16" y="48" width="12" height="24" rx="3" fill={PAL.slateDark} />
-      <Motion x={60} y={18} dir={-60} spread={30} n={2} len={6} gap={4} color={PAL.red} width={3} />
+      {luidspreker()}
     </g>
   ),
 
@@ -579,27 +577,7 @@ export default {
   ),
 
   // "de school": the school — a brick school building with a clock in the gable
-  'w.school': () => (
-    <g>
-      <Ground cy={106} rx={50} />
-      {/* Roof and gable */}
-      <path d="M8 52L60 14L112 52Z" fill={PAL.redShade} strokeLinejoin="round" stroke={PAL.redShade} strokeWidth="4" />
-      <Shade color={PAL.clayShade} opacity={1} at={[112, 76, 16, 50]}>
-        <path d="M16 50L60 20L104 50V104H16Z" fill={PAL.clay} />
-      </Shade>
-      {/* Clock */}
-      <circle cx="60" cy="40" r="9" fill={PAL.white} />
-      <path d="M60 34V40L64 42" stroke={PAL.ink} strokeWidth="2" strokeLinecap="round" fill="none" />
-      {/* Windows and door */}
-      {[22, 40, 70, 88].map((wx) => (
-        <rect key={wx} x={wx} y="60" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      {[22, 88].map((wx) => (
-        <rect key={wx} x={wx} y="82" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      <path d="M50 104V86Q50 78 60 78Q70 78 70 86V104Z" fill={PAL.brown} />
-    </g>
-  ),
+  'w.school': () => <School x={2} y={106} w={116} />,
 
   // "het leerdoel": the learning goal — a target with an arrow in the middle
   'w.leerdoel': () => (
