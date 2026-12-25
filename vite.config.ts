@@ -277,7 +277,7 @@ function voicesIndexFile(): Plugin {
  * icons (scripts/icons/make-icons.cjs; the pages and the manifest name icon.svg and the PNGs).
  * 29 November 2026.
  */
-export const NOT_IN_DIST = ['audio/clips.json', 'audio-help/clips.json', 'icon-full.svg', 'icon-maskable.svg'];
+export const NOT_IN_DIST = ['audio/clips.json', 'audio-help/clips.json', 'icon-maskable.svg'];
 
 function notInDist(): Plugin {
   let outDir = 'dist';

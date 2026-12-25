@@ -278,7 +278,8 @@ The owner approved the four from the comparison sheet: adult proportions, a smal
 shoulders, the palette above, and the detail that tells who it is. One drawing everywhere: the rigged
 `Character` in the lessons, `Kop` and `Bust` in the pictures, the celebrations, the logo, the
 splash and the app icons. The splash and the language choice share one scene: the four behind the
-name on its sign, with a mill, houses and a factory in one quiet tone (`src/components/Crew.tsx`; its
+name on its sign, before a Dutch street with a mill and a factory (drawn in `src/dev/WelkomArt.tsx`, written
+to `public/welkom` by `scripts/icons/make-welkom.cjs`, shown by `src/components/Crew.tsx`; its
 styles are in `index.html`; after a change: `npm run splash`).
 
 - **Bram**: the hard hat of the work gear with the stencil V, short sideburns, a squarer jaw with a
@@ -459,7 +460,7 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
 - **A child is clearly smaller than the adults** on the same card: a `ChildBust` next to cast busts at
   about 0.85 × their scale, its head lower than theirs.
 
-### The mouth pictures and the smallest icon (style B, 2 December 2026)
+### The mouth pictures and the app icon
 
 - **The mouth pictures** of "Hoe zeg je het?" (`src/components/Mouth.tsx`, the mouth from the front,
   and `src/components/MouthSide.tsx`, the cut through from the side) are in style B: Bram's skin
@@ -467,11 +468,11 @@ eyes, a blush, stick arms or pill legs. Use the blocks of `src/pictures/child.ts
   chin, lips a step calmer than before but still clearly apart from the skin, no outlines. The
   shape per sound (`src/content/klankMond.ts`: how open, how round, where the tongue is) did not
   change: the shapes are what the card teaches, only the drawing around them did.
-- **The smallest icon** (`SmallBram` in `src/components/Logo.tsx`, the favicon at 16 and 32 px and
-  the app icon where it is drawn small) is Bram in style B as in the lessons, simplified to big
-  shapes only: the hard hat with the V, a longer face with a jaw and a narrower chin, small eyes
-  under a lid line, a calm closed smile, the hi-vis vest with silver braces over the blue shirt. No
-  details below about 2 px at 16 px; check both sizes after a change (`scripts/icons/make-icons.cjs`).
+- **The app icon and the favicon** (`src/dev/LogoArt.tsx`, 25 December 2026) are the Bram of the word
+  pictures with their soft light, on plain sand, in his hi-vis vest: head and shoulders for the large icons,
+  closer by for 16 and 32 px and the top bar. `scripts/icons/make-icons.cjs` writes the files and
+  `src/components/Logo.tsx` shows them, so the drawing is not in the start file. Look at 16 and 32 px after
+  a change, and raise the `?v=`.
 
 ## Actions and abstract words
 

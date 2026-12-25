@@ -1,13 +1,15 @@
 #!/usr/bin/env node
 /**
  * Makes public/og-image.png (1200 × 630), the picture an app shows with a shared link to the site:
- * the name sign with the logo from src/components/Logo.tsx, above the hazard strip.
+ * the name sign with the logo from src/dev/LogoArt.tsx, above the hazard strip.
  *
  * Usage: `npx vite` in one terminal, then `node scripts/icons/make-og.cjs`
  * (`--base=http://localhost:5174` for a dev server on another port). When the picture changes, raise
  * the `?v=` behind og-image.png in index.html and src/lib/, or chat apps keep showing the old one.
  */
+const fs = require('fs');
 const path = require('path');
+const { klein } = require('./palet-png.cjs');
 let playwright;
 try { playwright = require('playwright'); } catch { playwright = require('/opt/node22/lib/node_modules/playwright'); }
 
@@ -36,12 +38,13 @@ const page = (logo) => `
   const p = await browser.newPage({ viewport: { width: 1200, height: 630 }, reducedMotion: 'reduce' });
   await p.goto(`${base}/?shot=logo&px=120`);
   await p.waitForSelector('#icon-full-round svg');
+  await p.waitForTimeout(500);
   const logo = await p.$eval('#icon-full-round svg', (el) => el.outerHTML);
   // On the same page, so the app's own font (Lexend) and the logo's joints work.
   await p.evaluate((html) => { document.body.insertAdjacentHTML('beforeend', html); }, page(logo));
   await p.evaluate(() => Promise.all([document.fonts.load('700 116px "Lexend Variable"'), document.fonts.load('500 44px "Lexend Variable"')]));
   await p.evaluate(() => document.fonts.ready);
-  await p.screenshot({ path: out });
+  fs.writeFileSync(out, await klein(p, await p.screenshot()));
   await browser.close();
   console.log('wrote public/og-image.png');
 })().catch((e) => { console.error(e); process.exit(1); });

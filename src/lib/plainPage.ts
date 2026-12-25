@@ -100,21 +100,21 @@ ${head.links ? `${head.links}\n` : ''}<meta property="og:type" content="website"
 <meta property="og:title" content="${esc(head.title)}" />
 <meta property="og:description" content="${esc(head.description)}" />
 <meta property="og:url" content="${url}" />
-<meta property="og:image" content="${SITE}/og-image.png?v=5" />
+<meta property="og:image" content="${SITE}/og-image.png?v=6" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="${esc(head.ogAlt ?? 'Vloertaal: Bram met gele helm, Nederlands voor op de werkvloer')}" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#e7e3dc" />
-<link rel="icon" href="/favicon.ico?v=8" sizes="48x48" />
-<link rel="icon" href="/icon.svg?v=8" type="image/svg+xml" />
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=8" />
+<link rel="icon" href="/favicon.ico?v=9" sizes="48x48" />
+<link rel="icon" href="/icon.svg?v=9" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9" />
 ${data}<link rel="stylesheet" href="/${SITE_CSS.fileName}" />
 </head>
 <body>
 <div class="stripe" aria-hidden="true"></div>
 <main>
-<header><img src="/icon.svg?v=8" alt="" width="48" height="48" /><a href="/" lang="nl" dir="ltr">vloertaal.</a></header>
+<header><img src="/icon.svg?v=9" alt="" width="48" height="48" /><a href="/" lang="nl" dir="ltr">vloertaal.</a></header>
 ${body}
 </main>
 </body>

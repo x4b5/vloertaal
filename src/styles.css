@@ -1678,7 +1678,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
    crew's own styles are in index.html), a size smaller. The first time it slides up from where the
    splash had it, and what is under it follows. */
 .crew-sign { width: 272px; max-width: 100%; margin: 0 auto; }
-.crew-sign .crew { width: 95%; margin: 0 auto -32px; }
+.crew-sign .crew { width: 95%; margin: 0 auto -19px; }
 .hero h1.crew-board {
   position: relative; display: flex; justify-content: center; padding: 8px 12px 11px; transform: rotate(-1deg);
   background: #ebd6b5; border: 2px solid #1e2226; border-radius: 6px; font-size: 2.1rem; line-height: 1.1;
@@ -1694,7 +1694,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 @keyframes crew-arrive { from { transform: translateY(calc(50vh - 20%)) scale(1.3); } }
 @keyframes crew-follow { from { opacity: 0; transform: translateY(18px); } }
 @media (prefers-reduced-motion: reduce) { .crew-sign-in, .crew-sign-in ~ .tagline, .hero-crew:has(.crew-sign-in) ~ * { animation: none; } }
-@media (max-height: 700px) { .crew-sign { width: 184px; } .crew-sign .crew { margin-bottom: -21px; } .hero h1.crew-board { font-size: 1.45rem; padding: 5px 10px 7px; } .onb-lang-list .crew-board .wordmark { font-size: inherit; } .onb-lang-list .hero-crew .tagline { margin-top: 7px; } .onb-lang-list .hero-crew ~ .onboarding-title { margin-top: 6px; } }
+@media (max-height: 700px) { .crew-sign { width: 184px; } .crew-sign .crew { margin-bottom: -13px; } .hero h1.crew-board { font-size: 1.45rem; padding: 5px 10px 7px; } .onb-lang-list .crew-board .wordmark { font-size: inherit; } .onb-lang-list .hero-crew .tagline { margin-top: 7px; } .onb-lang-list .hero-crew ~ .onboarding-title { margin-top: 6px; } }
 
 /* "Zo werkt het hier" tip card */
 .tip-badge {
