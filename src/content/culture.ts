@@ -41,6 +41,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.translate': [0, 4, 5, 6, 8], // ask first; ask a person to explain important papers
   'c.understood': [0, 2, 4], // say back: "Dus ik moet eerst …?"
   'c.keeplearning': [0, 4, 5], // colleagues switch to English; ask them to speak Dutch
+  'c.findwork': [0, 1, 2, 3, 4, 5], // read before you sign; the camera of Google Translate (cover your BSN, ask a person too); no money for a job
   'c.cv': [1, 4, 5], // be honest; ask someone to check your Dutch
   'c.interview': [0, 2, 3], // asking questions yourself is normal
   'c.bsn': [0, 5, 6, 9], // ask why they need it; never give your DigiD

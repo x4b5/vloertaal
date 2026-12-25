@@ -581,7 +581,7 @@ const t: CultureTranslation = {
     'c.interview.o3': 'Vorbești mai mult despre tine, ca să arăți că lucrezi bine.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.interview.w': 'Întrebările arată că te interesează postul. Aici, angajatorii se așteaptă des la ele.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.findwork': 'Cere contractul pe hârtie',
-    'c.findwork.b': 'Cere mereu un contract scris și o copie pentru tine. Citește-l înainte să semnezi sau roagă o persoană de încredere să te ajute. O agenție de muncă temporară (uitzendbureau) nu are voie să-ți ceară bani ca să-ți găsească de lucru. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.',
+    'c.findwork.b': 'Cere mereu un contract scris și o copie pentru tine. Citește-l înainte să semnezi sau roagă o persoană de încredere să te ajute. Cu camera din Google Translate îl poți citi în limba ta. Acoperă mai întâi numărul tău BSN. Aplicația face greșeli, așa că roagă și o persoană să ți-l explice. O agenție de muncă temporară (uitzendbureau) nu are voie să-ți ceară bani ca să-ți găsească de lucru. Informații generale. Pentru situația ta: întreabă angajatorul, sindicatul sau Juridisch Loket.',
     'c.findwork.p': 'Pot să citesc întâi contractul?',
     'c.findwork.s': 'Un angajator nou spune: „Semnează aici acum. Îl poți citi mai târziu.” Ce faci?',
     'c.findwork.o1': 'Ceri timp să-l citești sau o copie.', // nagelezen (2e lezing) // nagelezen AI 22 nov

@@ -581,7 +581,7 @@ const t: CultureTranslation = {
     'c.interview.o3': 'Falas mais de ti, para mostrar que trabalhas bem.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.interview.w': 'As perguntas mostram que tens interesse no emprego. Aqui, os empregadores costumam esperar perguntas.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.findwork': 'Pede o teu contrato em papel',
-    'c.findwork.b': 'Pede sempre um contrato escrito e uma cópia para ti. Lê-o antes de assinar, ou pede ajuda a alguém em quem confias. Uma agência de trabalho temporário (uitzendbureau) não te pode pedir dinheiro para te arranjar trabalho. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
+    'c.findwork.b': 'Pede sempre um contrato escrito e uma cópia para ti. Lê-o antes de assinar, ou pede ajuda a alguém em quem confias. Com a câmara do Google Tradutor podes lê-lo na tua língua. Primeiro tapa o teu BSN. A app comete erros, por isso pede também a uma pessoa que te explique. Uma agência de trabalho temporário (uitzendbureau) não te pode pedir dinheiro para te arranjar trabalho. Informação geral. Para a tua situação: pergunta ao teu empregador, ao sindicato ou ao Juridisch Loket.',
     'c.findwork.p': 'Posso ler primeiro o contrato?',
     'c.findwork.s': 'Um empregador novo diz: "Assina já aqui. Podes ler mais tarde." O que fazes?',
     'c.findwork.o1': 'Pedes tempo para o ler, ou uma cópia.', // nagelezen (2e lezing) // nagelezen AI 22 nov

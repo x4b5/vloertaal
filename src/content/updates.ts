@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-25',
     items: [
+      'De tip over je contract zegt nu ook hoe je het in je eigen taal leest: met de camera van Google Translate. Dek eerst je BSN af, en vraag ook een persoon om uitleg, want de app maakt fouten.',
       'In een les staat alles nu op één scherm. Je hoeft niet meer naar beneden te vegen: tekeningen en ruimte worden kleiner als je telefoon klein is. Een lange uitleg komt op twee of meer pagina\'s; met de knop onderaan ga je verder.',
       'De tip over de uitspraak onder een nieuw woord is weg, want het was te veel tekst. De streep onder de lastige klank blijft. Hoe je de klank maakt, staat bij Hulp, bij "Hoe zeg je het?".',
       'Juridische teksten nagekeken bij de overheid en verbeterd. Nederland: huur van je minimumloon, je gezondheid bij een sollicitatie, geld bij ontslag, werken op hoogte, extra geboorteverlof en het melden van een ongeluk. De rekensommen over loon gebruiken nu 20 euro per uur, want het minimumloon gaat omhoog.',

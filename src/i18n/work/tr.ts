@@ -581,7 +581,7 @@ const t: CultureTranslation = {
     'c.interview.o3': 'İyi çalıştığını göstermek için kendinden daha çok bahsedersin.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.interview.w': 'Sorular işle ilgilendiğini gösterir. Burada işverenler genelde soru bekler.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.findwork': 'Sözleşmeni yazılı al',
-    'c.findwork.b': 'Her zaman yazılı bir sözleşme ve kendin için bir kopya iste. İmzalamadan önce oku veya güvendiğin birinden yardım iste. Geçici iş ajansı (uitzendbureau) sana iş bulmak için senden para isteyemez. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
+    'c.findwork.b': 'Her zaman yazılı bir sözleşme ve kendin için bir kopya iste. İmzalamadan önce oku veya güvendiğin birinden yardım iste. Google Translate kamerasıyla onu kendi dilinde okuyabilirsin. Önce BSN numaranı kapat. Uygulama hata yapar, bu yüzden bir kişiden de açıklamasını iste. Geçici iş ajansı (uitzendbureau) sana iş bulmak için senden para isteyemez. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
     'c.findwork.p': 'Sözleşmeyi önce okuyabilir miyim?',
     'c.findwork.s': 'Yeni bir işveren diyor ki: “Hemen buraya imza at. Sonra okursun.” Ne yaparsın?',
     'c.findwork.o1': 'Okumak için zaman veya bir kopya istersin.', // nagelezen (2e lezing) // nagelezen AI 22 nov

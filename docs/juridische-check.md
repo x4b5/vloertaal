@@ -366,11 +366,11 @@ ______________________________________________________________
 
 *Unit „Werk en contract”, les „Finding work” (`l.findwork`)*
 
-**Samenvatting (NL):** Vraag altijd om een schriftelijk contract en een kopie; lees vóór je tekent; een uitzendbureau mag geen geld vragen om je aan werk te helpen.
+**Samenvatting (NL):** Vraag altijd om een schriftelijk contract en een kopie; lees vóór je tekent; met de camera van Google Translate lees je het in je eigen taal (dek je BSN af, vraag ook een persoon om uitleg); een uitzendbureau mag geen geld vragen om je aan werk te helpen.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Always ask for a written contract and a copy for yourself. Read it before you sign, or ask someone you trust to help you. A temp agency (uitzendbureau) may not ask you for money to find you a job.
+> Always ask for a written contract and a copy for yourself. Read it before you sign, or ask someone you trust to help you. With the camera in Google Translate you can read it in your own language. First cover your BSN. The app makes mistakes, so also ask a person to explain it. A temp agency (uitzendbureau) may not ask you for money to find you a job.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
