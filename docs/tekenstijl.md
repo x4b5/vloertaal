@@ -64,7 +64,10 @@ zijkant", and on people: no flat profiles, a head of the right shape, hands that
   food, a drill, a ladder, shoes. Draw them with `teken` (a box of 480, gradients allowed: `lin`, `rad`,
   `vol`, `buis`). A solid thing is seen from a corner, never flat from the side: `kijk` in `ruimte.ts`
   gives the faces of a box in perspective, and `op` draws on such a face. The van, the car and the lorry
-  there are the ones to use in other pictures (`Auto`, `Bus`, `Koelauto`, ...).
+  there are the ones to use in other pictures (`Auto`, `Bus`, `Koelauto`, ...). The parts to build with are in
+  `bouw.tsx` (`stang` a tube, `wiel` a wheel, `prisma` a solid with one side shape, `vel` a sheet) and `doos`
+  in `achterkant.tsx`; ready to use: `Forklift`, `Rek`, `Hond`, `Koe`, `Kat`, `Kruin` (a tree's leaves), `Glove`,
+  and `bovenstuk` and `broek` for clothes (`textiel.tsx`).
 - **People**: one face for everyone (`src/components/Kop.tsx`), at three quarters: both eyes, one ear, the
   nose with a light and a shade side, two lips, a cheekbone and a jaw as soft light and shade. A feeling
   is brows, lids and mouth together (`Face`; the mouth is a `Mond`). Skin gets warmer in the shade, not

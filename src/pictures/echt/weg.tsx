@@ -110,11 +110,9 @@ export const Onderweg = () => <Vracht x={64} y={82} s={0.32} />;
 const slaapwagen = teken('overnachten', (p) => vrachtauto(p, '#2f78b4', (q) => q.p('M14 214H314V232H14Z', '#8fc3e6'), undefined, { gordijn: true }));
 export const overnachten = () => (
   <g>
-    <Move kind="show" once>
-      <path d="M20 4A12 12 0 1 0 32 22A9.5 9.5 0 1 1 20 4Z" fill={PAL.yellow} />
-      <Sparkle x={44} y={9} r={4} />
-      <Sparkle x={62} y={15} r={3} />
-    </Move>
+    <path d="M20 4A12 12 0 1 0 32 22A9.5 9.5 0 1 1 20 4Z" fill={PAL.yellow} />
+    <Sparkle x={44} y={9} r={4} />
+    <Sparkle x={62} y={15} r={3} />
     <g transform="translate(9 17) scale(.87)">{slaapwagen()}</g>
   </g>
 );

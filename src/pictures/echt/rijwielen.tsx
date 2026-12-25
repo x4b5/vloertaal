@@ -34,8 +34,8 @@ function fietsArt(p: Teken, kleur: string, accu: boolean): void {
   // The far crank and pedal, the wheels in their mudguards
   stang(p, r, [[214, 72, 84], [240, 76, 122]], 9, '#aab5bc');
   stang(p, r, [[230, 78, 124], [250, 78, 124]], 13, DONKER);
-  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: -200 });
-  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: -200 });
+  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu ? undefined : -200 });
+  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu ? undefined : -200 });
   // The rack with its stays
   stang(p, r, [[30, 78, 196], [150, 78, 200]], 7, DONKER);
   stang(p, r, [[88, 74, 90], [70, 78, 196]], 7, DONKER);
