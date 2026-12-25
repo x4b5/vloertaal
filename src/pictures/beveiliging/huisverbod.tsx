@@ -1,3 +1,4 @@
+import { winkeldeur } from '../echt/figspul';
 import type { JSX } from 'react';
 import { Capuchon } from '../leven/vreemde';
 import { Figure } from '../bust';
@@ -10,10 +11,7 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={52} ry={4} />
       {/* The door */}
-      <rect x="12" y="14" width="56" height="90" rx="3" fill={PAL.slate} />
-      <rect x="18" y="20" width="44" height="84" rx="2" fill={PAL.ice} />
-      <path d="M22 26L34 22M22 36L44 28" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".8" />
-      <rect x="54" y="56" width="5" height="18" rx="2.5" fill={PAL.slateDark} />
+      {winkeldeur()}
       {/* The no-entry sign */}
       <circle cx="40" cy="52" r="20" fill={PAL.redShade} transform="translate(0 2)" />
       <circle cx="40" cy="52" r="20" fill={PAL.red} />

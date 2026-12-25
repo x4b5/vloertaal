@@ -1,3 +1,4 @@
+import { kassa } from './echt/alledag';
 import { smalrek } from './echt/mensspul';
 import { leegschap } from './echt/slotronde3';
 import { loodsgang } from './echt/gangen';
@@ -189,16 +190,9 @@ export default {
   'w.bedrijfsleider': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The shop behind her: a shelf unit with goods, the till on the right */}
-      <rect x="4" y="10" width="54" height="70" rx="2" fill={PAL.mist} />
-      <ShelfBoard x={2} y={34} w={58} strips={2} />
-      <ShelfBoard x={2} y={62} w={58} strips={2} />
-      <Tin x={8} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-      <Tin x={21} y={16} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-      <Tin x={8} y={44} w={11} h={17} />
-      <Tin x={21} y={44} w={11} h={17} />
-      <rect x="88" y="52" width="28" height="24" rx="2" fill={PAL.slate} />
-      <rect x="92" y="38" width="18" height="12" rx="1.6" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.6" />
-      <rect x="95" y="41" width="12" height="6" rx="1" fill={PAL.lime} />
+      <g transform="translate(0 -12)">{smalrek()}</g>
+      {[5, 17].map((x) => <g key={x}><Tin x={x} y={13} w={10} h={17} color={PAL.blue} shade={PAL.blueShade} /><Tin x={x} y={43} w={10} h={17} /></g>)}
+      <g transform="translate(66 28) scale(.5)">{kassa()}</g>
       {/* The clipboard she holds up, a list of tick boxes on it, her flat hand under it; her arm from
           the shoulder (6 December 2026) */}
       <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 95, y: 117, rotate: -14, scale: 0.6, elbow: [97, 128], keep: true, hold: (

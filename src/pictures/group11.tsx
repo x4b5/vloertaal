@@ -1,3 +1,4 @@
+import { kamerdeur } from './echt/vakdingen';
 import { cursisten } from './echt/achter';
 import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
@@ -561,10 +562,7 @@ export default {
   'w.vertrouwenspersoon': () => (
     <g>
       {/* The closed door behind them, a speech bubble on it */}
-      <rect x={38} y={8} width={44} height={90} rx="2" fill={PAL.cardDark} />
-      <rect x={42} y={12} width={36} height={86} rx="1.6" fill={PAL.wood} />
-      <rect x={68} y={12} width={10} height={86} fill={PAL.cardDark} opacity=".35" />
-      <circle cx={72} cy={58} r={2.6} fill={PAL.yellow} />
+      <g transform="translate(17.5 -7)">{kamerdeur()}</g>
       <path d="M50 20H66Q68 20 68 22V33Q68 35 66 35H58L53 40V35H50Q48 35 48 33V22Q48 20 50 20Z" fill={PAL.white} />
       <Bust who="amina" x={24} y={127} scale={0.72} expr="neutral" talk />
       <Bust who="henk" x={96} y={127} scale={0.72} expr="pleased" flip />

@@ -1,3 +1,4 @@
+import { grasstrook } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Figure } from '../bust';
@@ -9,8 +10,7 @@ export default {
   'w.uitlaten': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The grass, with a few tufts */}
-      <path d="M8 104Q60 99 112 104V108Q60 105 8 108Z" fill={PAL.leaf} />
-      <path d="M14 103L12 97M17 103L18 96M58 101L56 95M61 101L62 94M104 102L102 96M107 103L108 97" stroke={PAL.leafShade} strokeWidth="2" />
+      {grasstrook()}
       <Figure who="jada" x={34} y={103} s={0.86} step={0.85} near={[[17, -58], [27, -51]]} />
       <Hond x={84} y={103} s={0.44} />
       {/* The lead, from her hand to the collar */}

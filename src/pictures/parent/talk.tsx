@@ -1,3 +1,4 @@
+import { meetpost } from '../echt/figspul2';
 import { leeslamp, schrift, tafelkleed } from '../echt/veilig';
 import { klasKinderen, schoolbord } from '../echt/achter';
 import { Leunmouw } from '../samen';
@@ -117,11 +118,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={52} cy={105} rx={30} ry={3.4} />
       {/* The door frame */}
-      <rect x="60" y="10" width="12" height="96" fill={PAL.wood} />
-      <rect x="68" y="10" width="4" height="96" fill={PAL.woodShade} />
-      {/* The marks of earlier heights, and the newest at the head */}
-      <path d="M56 82H72M56 66H72M56 50H72" stroke={PAL.ink} strokeWidth="2.4" />
-      <path d="M40 32H72" stroke={PAL.red} strokeWidth="2.6" />
+      {meetpost()}
       <Child x={44} y={105} s={1.16} skin={SKIN.jada} hair="tails" tone="dark" lash top={[PAL.orange, PAL.orangeShade]} />
       {/* The rising arrow */}
       <Arrow from={[86, 92]} to={[98, 30]} color={PAL.ok} width={7} head={12} />

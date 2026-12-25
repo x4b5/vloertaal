@@ -1,3 +1,5 @@
+import { voordeurOpen } from './echt/bijmensen';
+import { kamerdeur } from './echt/vakdingen';
 import { Biljet } from './echt/biljet';
 import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
@@ -130,9 +132,7 @@ export default {
     'w.welkom': () => (
     <g>
       {/* The front door wide open, warm light inside, and Jada in it who waves (24 December 2026) */}
-      <path d="M16 120V12Q16 8 20 8H74Q78 8 78 12V120Z" fill={PAL.paperShade} />
-      <rect x="22" y="14" width="50" height="106" fill={PAL.yellowLight} />
-      <path d="M22 14L6 20V120H22Z" fill={PAL.blue} />
+      <g transform="translate(152 -7) scale(-1.28 1.2)">{voordeurOpen()}</g>
       <Bust who="jada" x={48} y={122} scale={0.68} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 94, y: 72, rotate: 12, scale: 0.6, elbow: [88, 104] }]} />
       <Motion x={104} y={30} dir={-60} spread={80} n={3} len={8} gap={4} width={3.4} color={PAL.sky} />
     </g>
@@ -141,9 +141,7 @@ export default {
   // the two of them.
   'w.ondervierogen': () => (
     <g>
-      <rect x="44" y="8" width="32" height="114" rx="2" fill={PAL.woodShade} />
-      <rect x="46" y="10" width="28" height="112" rx="1.6" fill={PAL.wood} />
-      <circle cx="69" cy="62" r="2.4" fill={PAL.slate} />
+      <g transform="translate(21 -8) scale(.96 1.2)">{kamerdeur()}</g>
       <Bust who="henk" x={20} y={126} scale={0.68} />
       <Bust who="jada" x={100} y={126} scale={0.68} flip />
     </g>

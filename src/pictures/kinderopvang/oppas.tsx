@@ -1,3 +1,4 @@
+import { nachtraam } from '../echt/figspul4';
 import { ArmErbij } from '../handen';
 import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
@@ -11,9 +12,7 @@ export default {
   'w.oppas': () => (
     <g strokeLinejoin="round">
       {/* The window with the moon */}
-      <rect x="78" y="10" width="32" height="30" rx="3" fill={PAL.navy} />
-      <path d="M94 10V40M78 25H110" stroke={PAL.mist} strokeWidth="2.6" />
-      <path d="M86 14A7 7 0 1 0 93 23A5.4 5.4 0 1 1 86 14Z" fill={PAL.yellow} />
+      {nachtraam()}
       {/* The back of the sofa */}
       <rect x="8" y="58" width="104" height="40" rx="10" fill={PAL.purple} />
       {/* Amina */}

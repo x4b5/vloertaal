@@ -1,8 +1,9 @@
+import { beendeken, glijdoek, zorgbed } from '../echt/figspul2';
 import '../handwerk';
 import { PYJAMA } from '../bed';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
-import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
+import { GRIP, Hand, Move, PAL, SKIN, type Pt } from '../kit';
 import { Pose } from '../poses';
 
 /** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */
@@ -26,23 +27,10 @@ export default {
     const [bx, by] = wrist(86, 4);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={60} cy={106} rx={52} ry={4} />
-        {/* The bed */}
-        <rect x="8" y="44" width="7" height="48" rx="1.6" fill={PAL.wood} />
-        <rect x="10" y="84" width="100" height="8" rx="1.6" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" paintOrder="stroke" />
-        <rect x="22" y="91" width="5" height="9" rx="1" fill={PAL.steel} />
-        <rect x="93" y="91" width="5" height="9" rx="1" fill={PAL.steel} />
-        <circle cx="24.5" cy="101" r="4.4" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" paintOrder="stroke" />
-        <circle cx="95.5" cy="101" r="4.4" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" paintOrder="stroke" />
-        <rect x="14" y="70" width="96" height="15" rx="2.4" fill={PAL.mist} />
-        <rect x="14" y="70" width="96" height="5" rx="2" fill={PAL.paper} />
-        {/* The pillow */}
-        <rect x="16" y="58" width="26" height="13" rx="4" fill={PAL.paperShade} />
-        <rect x="16" y="58" width="24" height="10" rx="3.4" fill={PAL.white} />
+        {zorgbed()}
         <Move kind="from" dx={22}>
           {/* The slide sheet: a shiny blue double layer on the mattress, its near edge rolled */}
-          <path d="M26 65H106L109 78H23Z" fill={PAL.sky} />
-          <path d="M24.6 72H107.4L109 78H23Z" fill={PAL.skyShade} />
+          {glijdoek()}
           {/* The client, lying on his back on it */}
           <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]} bare
             clothes={[...PYJAMA, ...PYJAMA, ...PYJAMA]}
@@ -51,11 +39,7 @@ export default {
             nearArm={[[-14, -3], [-2, -1.6]]} farArm={[[-15, -4], [-3, -2.6]]}
           />
           {/* The blanket over his legs */}
-          <path d="M71 66V56Q73 50.6 80 51Q92 52 103 51.6Q111 52 111 60V66Z" fill={PAL.blueLight} />
-          <path d="M71 66V56Q73 50.6 80 51Q77 57 77.6 66Z" fill={PAL.white} />
-          <path d="M100 51.7L103 51.6Q111 52 111 60V66H101Q103 58 100 51.7Z" fill={PAL.blue} opacity=".4" />
-          <path d={`M24 ${EDGE}H108`} stroke={PAL.sky} strokeWidth="3" />
-          <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />
+          {beendeken()}
           {/* The carer's hands round the rolled edge (pose "rug": their backs towards us) */}
           <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
           <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />

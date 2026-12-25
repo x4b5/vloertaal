@@ -1,6 +1,7 @@
+import { kassascherm } from '../echt/figspul4';
 import { Blad } from '../zitten';
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -17,16 +18,7 @@ export default {
       <rect x="44" y="86" width="30" height="5" rx="1.5" fill={PAL.slate} />
       <rect x="46" y="87" width="26" height="3" rx="1" fill={PAL.ice} opacity=".8" />
       {/* The belt with a product */}
-      <rect x="82" y="85" width="36" height="6" rx="2" fill={PAL.slateDark} />
-      <rect x="98" y="72" width="14" height="14" rx="2" fill={PAL.green} />
-      <rect x="107" y="72" width="5" height="14" fill={PAL.greenShade} />
-      {/* The till on her left: screen on a stand */}
-      <rect x="20" y="66" width="5" height="20" fill={PAL.slateDark} />
-      <Shade color={PAL.slateDark} opacity={1} at={[40, 60, 8, 16]}>
-        <rect x="6" y="46" width="32" height="22" rx="3" fill={PAL.slate} />
-      </Shade>
-      <rect x="9" y="49" width="24" height="15" rx="2" fill={PAL.lime} />
-      <path d="M14 56H28" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
+      {kassascherm()}
       <Shine d="M10 88H40" width={2.2} opacity={0.35} />
 </>
 ) }]} />

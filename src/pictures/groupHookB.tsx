@@ -1,3 +1,4 @@
+import { handsleutel } from './echt/figspul4';
 import type { JSX } from 'react';
 import { Arrow, Cross, Dots } from './kitMeer';
 import { Box, Ground, PAL } from './kit';
@@ -45,10 +46,7 @@ function CrookedBox({ cx, cy, s = 1 }: { cx: number; cy: number; s?: number }) {
 function Spanner({ x, y, rotate = 0, s = 1 }: { x: number; y: number; rotate?: number; s?: number }) {
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${s})`} strokeLinecap="round">
-      <path d="M0 10V-22" stroke={PAL.steelDark} strokeWidth="7.4" />
-      <path d="M0 10V-22" stroke={PAL.steel} strokeWidth="5" />
-      <path d="M-5.6 -36A8 8 0 1 0 5.6 -36" fill="none" stroke={PAL.steelDark} strokeWidth="7" />
-      <path d="M-5.6 -36A8 8 0 1 0 5.6 -36" fill="none" stroke={PAL.steel} strokeWidth="4.4" />
+      {handsleutel()}
     </g>
   );
 }

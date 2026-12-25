@@ -1,6 +1,7 @@
+import { voetspoor } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { Calendar } from '../kitMeer';
-import { Ground, PAL } from '../kit';
+import { Ground } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -12,9 +13,7 @@ export default {
       <Calendar x={8} y={14} w={39} h={42} mark={5} />
       <Ground cx={74} cy={106} rx={40} ry={4} />
       {/* The footsteps behind them */}
-      <g fill={PAL.steel}>
-        {[14, 23, 32].map((x, i) => <ellipse key={x} cx={x} cy={i % 2 ? 108 : 104} rx="3" ry="1.6" />)}
-      </g>
+      <g transform="translate(8 -1)">{voetspoor()}</g>
       {/* Jada follows a step behind, looking where he points */}
       <Figure who="jada" x={58} y={105} s={0.82} step={0.6} gaze={[1, -0.3]} />
       {/* Bram ahead, his hand out to the work in front of them */}

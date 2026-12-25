@@ -1,4 +1,5 @@
-import { emmer, straaltje } from '../echt/bijplekken';
+import { overgeefsel } from '../echt/figspul2';
+import { emmer } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN } from '../kit';
 import { Child } from '../child';
@@ -18,7 +19,7 @@ export default {
         near={[[10.4, -24.6], [15.4, -29.2]]} far={[[9, -27], [14, -32]]}
       />
       {/* The stream into the bucket */}
-      {straaltje()}
+      {overgeefsel()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

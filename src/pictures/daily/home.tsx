@@ -1,3 +1,5 @@
+import { Kop } from '../leven/kop';
+import { legekamer } from '../echt/figspul2';
 import { gasfornuis } from '../echt/slotronde';
 import { flatThuis } from '../echt/gebouwen';
 import { MuntStapel } from '../echt/vast';
@@ -72,11 +74,9 @@ export default {
   // "de bezichtiging": the viewing — the door of an empty room stands open, two people go in and look round.
   'w.bezichtiging': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M10 14H110V84H10Z" fill="#fbf1e2" /><path d="M10 84H110L116 108H4Z" fill={PAL.wood} /><path d="M10 84L4 108M36 84L32 108M62 84V108M88 84L92 108" stroke={PAL.woodShade} strokeWidth="1.6" />
-      <rect x="70" y="24" width="32" height="34" fill={PAL.white} /><rect x="73" y="27" width="26" height="28" fill={PAL.ice} /><path d="M86 27V55M73 41H99" stroke={PAL.white} strokeWidth="2.6" />
-      <rect x="74" y="66" width="24" height="16" rx="1.4" fill={PAL.paperShade} /><path d="M79 68V80M84 68V80M89 68V80M94 68V80" stroke={PAL.steel} strokeWidth="1.8" />
+      {legekamer()}
       <Figure who="amina" x={28} y={105} s={0.84} step={0.4} expr="joy" near={[[20, -66], [32, -76]]} />
-      <Figure who="bram" x={58} y={107} s={0.86} step={0} expr="pleased" />
+      <Figure who="bram" x={58} y={107} s={0.86} step={0} expr="pleased" head={<Kop who="bram" expr="pleased" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />
     </g>
   ),
 

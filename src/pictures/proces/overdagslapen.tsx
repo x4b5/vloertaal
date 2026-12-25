@@ -1,3 +1,4 @@
+import { daggordijn } from '../echt/figspul4';
 import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
 import { LyingHead, SideBed } from '../bed';
@@ -12,11 +13,7 @@ export default {
       {/* The sun outside, behind the window */}
       <Zon x={101} y={20} r={11} />
       {/* The window frame and the closed dark curtains */}
-      <rect x="42" y="11" width="44" height="36" rx="2" fill={PAL.mist} />
-      <path d="M42 11H64V47H44Q48 29 42 11Z" fill={PAL.navy} />
-      <path d="M64 11H86Q81 29 84 47H64Z" fill={PAL.navyShade} />
-      <path d="M53.6 15V44M74.4 15V44" stroke={PAL.navyShade} strokeWidth="2" opacity=".8" />
-      <rect x="38" y="8" width="52" height="5" rx="1.6" fill={PAL.slate} />
+      {daggordijn()}
       <SideBed blanket={[PAL.white, PAL.sky, PAL.skyShade]} head={(
         <LyingHead who="jada" emotion="rest" over={<>
           <path d="M42.6 53Q60 49.6 79 53L78 67Q71 69.4 65 65Q56 70 44 67Z" fill={PAL.purple} />

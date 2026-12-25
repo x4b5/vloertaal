@@ -1,3 +1,4 @@
+import { heg } from '../echt/figspul4';
 import { dodePlant } from '../echt/voedsel';
 import { overhemd } from '../echt/textiel';
 import { lapStof } from '../echt/ambacht';
@@ -87,8 +88,7 @@ export default {
     <g strokeLinejoin="round">
       <House x={86} y={104} w={60} wall={PAL.paper} wallShade={PAL.paperShade} door={PAL.blue} />
       <Bust who="henk" x={48} y={104} scale={0.66} expr="pleased" bold reach={[{ side: 'l', x: 11, y: 54, scale: 0.52, mirror: true, elbow: [12, 81] }]} />
-      <path d="M4 112V96Q8 88 15 92Q21 84 29 91Q37 85 44 92Q52 85 60 92Q68 85 75 92Q83 85 91 92Q99 86 106 92Q114 88 116 96V112Z" fill={PAL.leaf} />
-      <path d="M4 104H116V112H4Z" fill={PAL.leafShade} />
+      {heg()}
     </g>
   ),
   // "heten" (memory picture): Amina holds a big name card in both hands and says her name.

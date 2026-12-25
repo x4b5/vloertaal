@@ -1,6 +1,7 @@
+import { vloertape } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { Cross } from '../kitMeer';
-import { Ground, PAL } from '../kit';
+import { Ground } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -11,8 +12,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={50} ry={4} />
       {/* The floor line: hazard stripes across the floor, in depth */}
-      <path d="M50 108L62 74H70L60 108Z" fill={PAL.yellow} />
-      <path d="M52.6 101L55 94H62L59.7 101ZM56.6 89L59 82H66L63.6 89Z" fill={PAL.ink} />
+      {vloertape()}
       {/* The zone beyond the line: not his */}
       <Cross x={92} y={30} r={14} />
       {/* Bram, one foot already over the line */}

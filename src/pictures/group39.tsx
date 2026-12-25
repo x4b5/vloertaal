@@ -1,3 +1,4 @@
+import { voetspoor } from './echt/figspul2';
 import { seinlamp } from './echt/signaal';
 import { Blad } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
@@ -70,9 +71,7 @@ export default {
     <g>
       <Ground cx={60} cy={106} rx={54} ry={4} />
       {/* The footsteps behind him */}
-      <g fill={PAL.steel}>
-        {[6, 15].map((x, i) => <ellipse key={x} cx={x} cy={i % 2 ? 106 : 110} rx="3.4" ry="1.8" />)}
-      </g>
+      {voetspoor()}
       <Figure who="jada" x={94} y={105} s={0.86} step={0} left expr="pleased" gaze={[1, -0.3]} />
       <Move kind="from" dx={-22} once>
         <Figure who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />

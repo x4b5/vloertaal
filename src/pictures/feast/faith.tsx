@@ -1,3 +1,4 @@
+import { bidkleed } from '../echt/figspul';
 import { stilleKamer } from '../echt/spulletjes';
 import { varkensvlees } from '../echt/huisraad';
 import type { JSX } from 'react';
@@ -5,44 +6,20 @@ import { Hand, Ground, PAL, SKIN, limb } from '../kit';
 import { Bust } from '../bust';
 import { Pose } from '../poses';
 
-/** A prayer mat seen from above and in front: a flat rug with a border and short fringes at both ends. */
-function Mat({ x, y, w, h, skew = 10 }: { x: number; y: number; w: number; h: number; skew?: number }) {
-  const s = skew;
-  return (
-    <g>
-      <path d={`M${x + s} ${y}H${x + w + s}L${x + w} ${y + h}H${x}Z`} fill={PAL.redShade} />
-      <path d={`M${x + s + 3} ${y + 2}H${x + w + s - 3}L${x + w - 3} ${y + h - 2}H${x + 3}Z`} fill={PAL.red} />
-      <path d={`M${x + s + 7} ${y + 4.2}H${x + w + s - 7}L${x + w - 7} ${y + h - 4.2}H${x + 7}Z`} fill="none" stroke={PAL.yellowShade} strokeWidth="1.4" />
-      {/* Fringes */}
-      <path d={Array.from({ length: 5 }, (_, i) => {
-        const t = (i + 0.5) / 5;
-        const lx = x + s * (1 - t) - 0.4;
-        const ly = y + h * t;
-        return `M${lx} ${ly}h-3.4`;
-      }).join('') + Array.from({ length: 5 }, (_, i) => {
-        const t = (i + 0.5) / 5;
-        const rx = x + w + s * (1 - t) + 0.4;
-        const ry = y + h * t;
-        return `M${rx} ${ry}h3.4`;
-      }).join('')} stroke={PAL.cardShade} strokeWidth="1.3" strokeLinecap="round" />
-    </g>
-  );
-}
-
 export default {
   // "bidden": to pray — Jada kneels on a small red prayer mat, her eyes calmly closed, her hands
   // pressed together in front of her chest.
   'w.bidden': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={111} rx={48} ry={3.5} />
-      <Mat x={10} y={92} w={92} h={18} skew={8} />
+      {bidkleed()}
       {/* She sits on her heels, the hands together in front of her */}
       <Pose who="amina" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
         near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
         nearArm={[[8, -15], [17, -24]]} farArm={[[8.4, -15.4], [17.4, -24.4]]} />
       {/* The palms together */}
-      <Hand pose="side" x={81.4} y={51} rotate={10} scale={0.42} skin={SKIN.amina} mirror />
-      <Hand pose="side" x={79} y={51} rotate={6} scale={0.42} skin={SKIN.amina} mirror />
+      <Hand pose="side" x={81} y={50.6} rotate={10} scale={0.35} skin={SKIN.amina} mirror />
+      <Hand pose="side" x={79} y={50.6} rotate={6} scale={0.35} skin={SKIN.amina} mirror />
     </g>
   ),
 

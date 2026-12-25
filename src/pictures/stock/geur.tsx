@@ -1,7 +1,7 @@
+import { jerrycan } from '../echt/gerei';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
-import { Jerrycan } from './parts';
 
 export default {
   // "de geur": the smell — a jerrycan has a leak and a small puddle under it; green wavy smell lines
@@ -9,9 +9,8 @@ export default {
   'w.geur': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The puddle and the can */}
-      <ellipse cx="36" cy="103" rx="30" ry="5" fill={PAL.leaf} opacity=".55" />
-      <Jerrycan x={32} y={101} s={1.12} />
-      <path d="M50 62Q55 68 52 76" fill="none" stroke={PAL.leaf} strokeWidth="2.6" />
+      <path d="M4 103Q8 98 24 99Q44 96 60 99Q74 101 69 105Q56 109 38 107Q10 109 4 103Z" fill={PAL.leaf} opacity=".6" />
+      <g transform="translate(-10 28) scale(.7)">{jerrycan()}</g>
       {/* The smell lines */}
       <g fill="none" stroke={PAL.green} strokeWidth="3.4">
         <path d="M20 36Q14 30 20 24Q26 18 20 10" />

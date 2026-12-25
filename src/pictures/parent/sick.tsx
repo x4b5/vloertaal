@@ -1,3 +1,6 @@
+import { rugtasRood } from '../echt/bijmensen';
+import { huisraam } from '../echt/figspul';
+import { kamerdeur } from '../echt/vakdingen';
 import { achterhoofd, luis, luizenkam } from '../echt/kinder';
 import { boeketje } from '../echt/klusspul';
 import { Zon } from '../echt/vast';
@@ -68,20 +71,11 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={62} cy={107} rx={52} ry={3.5} />
       {/* The closed front door on the left */}
-      <rect x="8" y="16" width="30" height="90" rx="2" fill={PAL.woodShade} />
-      <rect x="11" y="19" width="24" height="87" rx="1.4" fill={PAL.wood} />
-      <rect x="15" y="25" width="16" height="22" rx="1.4" fill={PAL.woodShade} opacity=".55" />
-      <circle cx="31" cy="66" r="2.4" fill={PAL.brass} />
+      <g transform="translate(-5 0) scale(.72 1)">{kamerdeur()}</g>
       {/* The school bag left at the door */}
-      <rect x="15" y="78" width="26" height="28" rx="4" fill={PAL.redShade} />
-      <rect x="15" y="78" width="22" height="28" rx="4" fill={PAL.red} />
-      <path d="M21 78Q21 71 28 71Q35 71 35 78" fill="none" stroke={PAL.redShade} strokeWidth="3" />
-      <rect x="19" y="90" width="16" height="11" rx="2" fill={PAL.redShade} />
-      <path d="M19 93H35" stroke={PAL.yellow} strokeWidth="2" />
+      <g transform="translate(34 79) scale(.98)">{rugtasRood()}</g>
       {/* The window with the sky */}
-      <rect x="62" y="12" width="44" height="32" rx="2.4" fill={PAL.mist} />
-      <rect x="65" y="15" width="38" height="26" rx="1" fill={PAL.ice} />
-      <path d="M84 15V41M65 28H103" stroke={PAL.mist} strokeWidth="2.6" />
+      {huisraam()}
       {/* The sofa: the back, the far arm, the seat */}
       <rect x="44" y="56" width="70" height="36" rx="6" fill={PAL.blue} />
       <rect x="42" y="90" width="74" height="15" rx="3" fill={PAL.blueShade} />

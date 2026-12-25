@@ -1,7 +1,7 @@
 /// <reference types="vitest/config" />
 import { execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync, rmdirSync, rmSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { defineConfig, type Plugin, type Rolldown } from 'vite';
 import react from '@vitejs/plugin-react';
@@ -32,6 +32,7 @@ import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
 import { TRAINING_PAGES, trainingPage, trainingSectorPage } from './src/lib/trainingPages';
 import { packVoices } from './src/lib/voicesIndex';
+import { packTimes } from './src/lib/clipWordTimes';
 import { SAY_JS_FILE, useRecordings } from './src/lib/wordMedia';
 import { langTag, languageMeta, NL_META } from './src/i18n/meta';
 import { uiEn, type LangCode } from './src/i18n/types';
@@ -274,6 +275,26 @@ function voicesIndexFile(): Plugin {
   };
 }
 
+/** The measured word times of each voice in their short form (src/lib/clipWordTimes.ts); public/ keeps the long one. */
+function wordTimesFile(): Plugin {
+  let outDir = 'dist';
+  return {
+    name: 'vloertaal-word-times',
+    apply: 'build',
+    configResolved(c) { outDir = resolve(c.root, c.build.outDir); },
+    closeBundle() {
+      const dir = resolve(outDir, 'audio-el');
+      if (!existsSync(dir)) return;
+      for (const voice of readdirSync(dir)) {
+        const file = resolve(dir, voice, 'word-times.json');
+        if (!existsSync(file)) continue;
+        const long = JSON.parse(readFileSync(file, 'utf8')) as Record<string, [number, number][]>;
+        writeFileSync(file, JSON.stringify(Object.fromEntries(Object.entries(long).map(([id, v]) => [id, packTimes(v)]))));
+      }
+    },
+  };
+}
+
 /**
  * Files of public/ that are there for the scripts and tests only, so no page asks for them: out of
  * dist after the public folder is copied (as voicesIndexFile does with the long voice index). The
@@ -427,7 +448,7 @@ export default defineConfig({
   // hookTimeout the same (5 December 2026): a beforeAll that loads every picture (tests/motionPictures.test.ts)
   // took over the default 10 s next to tests/pictures.test.ts on a busy machine, and its file failed.
   test: { exclude: ['.claude/**', 'node_modules/**', 'dist/**'], testTimeout: 60000, hookTimeout: 60000, setupFiles: ['tests/setup.locale.ts', 'tests/setup.tips.ts'] },
-  plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile()],
+  plugins: [react(), beInventoryLean(), beLangSplit(), workSectorSplit(), nonBlockingCss(), bootRetry(), lazyScreenLinks(), voicesIndexFile(), notInDist(), updatesPagePlugin(), introPagePlugin(), langPagesPlugin(), swBuild(), versionFile(), wordTimesFile()],
   build: {
     // Old, cheap phones (Android 7–10 with an old Chrome or Samsung Internet, iPhones on iOS 13–15):
     // Vite's own default is 'baseline-widely-available' (Chrome 111, iOS 16.4), whose ?. ?? ??= and

@@ -1,3 +1,4 @@
+import { grasstrook } from '../echt/figspul2';
 import { Zon } from '../echt/vast';
 import { vlieger } from '../echt/bijmensen';
 import type { JSX } from 'react';
@@ -13,8 +14,7 @@ export default {
       {/* The sun */}
       <Zon x={24} y={24} r={13} />
       {/* The grass */}
-      <path d="M8 104Q8 94 20 94H100Q112 94 112 104V106H8Z" fill={PAL.leaf} />
-      <path d="M80 94H100Q112 94 112 104V106H80Z" fill={PAL.leafShade} />
+      <g transform="translate(0 -2)">{grasstrook()}</g>
       {/* The child (child.tsx), running to the right, the kite's string in its raised hand */}
       <Child
         x={44} y={99} s={1.12} age="child" step={1} skin={SKIN.jada} hair="tails" tone="dark" lash
