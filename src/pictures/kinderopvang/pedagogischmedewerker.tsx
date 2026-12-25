@@ -17,8 +17,8 @@ export default {
       ]} />
       <ChildBust x={22} y={120} scale={0.46} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.red, PAL.redShade]} />
       <ChildBust x={98} y={120} scale={0.46} age="toddler" skin={SKIN.amina} hair="short" tone="dark" shirt={[PAL.sky, PAL.skyShade]} />
-      <Fingers x={11} y={107.4} turn={-22} s={0.6} skin={SKIN.jada} />
-      <Fingers x={109} y={107.4} turn={22} s={0.6} skin={SKIN.jada} />
+      <Fingers x={11.500} y={110} s={0.55} skin={SKIN.jada} />
+      <Fingers x={108.500} y={110} r s={0.55} skin={SKIN.jada} />
       {/* The lanyard and the badge */}
       <path d="M51 84L58 94M69 84L62 94" stroke={PAL.green} strokeWidth="3" />
       <rect x="51" y="90" width="18" height="16" rx="2.4" fill={PAL.white} />

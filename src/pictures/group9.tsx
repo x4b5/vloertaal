@@ -349,10 +349,10 @@ export default {
       {/* The walking stick on the floor */}
       <path d="M64 102.4L104 98.6" stroke={PAL.woodShade} strokeWidth="4.2" strokeLinecap="round" />
       <path d="M104 98.6Q110.4 98 110 103.2" fill="none" stroke={PAL.woodShade} strokeWidth="4.2" strokeLinecap="round" />
-      <Pose who="henk" x={56} y={97} s={1.08} lean={-52} emotion="pain" gaze={[1, -0.4]} thighFront
+      <Pose who="henk" x={56} y={97} s={1.08} lean={-40} emotion="pain" gaze={[1, -0.4]} thighFront
         near={[[13, -17], [26, 0.6]]} far={[[21, -4], [36.4, 0.6]]}
         nearFoot={-4} farFoot={0}
-        nearArm={[[-22.4, -8.6], [-25.6, 0]]} farArm={[[-30.6, -2.4], [-35.6, 1.4]]}
+        nearArm={[[-22, -11], [-22.400, 0.4]]} farArm={[[-30, -9], [-32, 1.6]]}
       />
       <Motion x={30} y={58} dir={-90} spread={90} n={3} len={7} gap={10} color={PAL.red} width={3.4} />
       <ExclaimMark x={88} y={40} size={30} />

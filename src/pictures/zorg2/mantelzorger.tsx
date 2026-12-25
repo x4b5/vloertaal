@@ -19,7 +19,7 @@ export default {
         <path d="M86 102C95 108 102 118 102 134H86Z" fill={PAL.purpleShade} opacity=".6" />
         <Kop who="henk" expr="pleased" />
       </g>
-      <Fingers x={110.5} y={104.5} turn={24} s={0.88} skin={SKIN.amina} />
+      <Fingers x={117.500} y={114} turn={-14} r s={0.76} skin={SKIN.amina} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

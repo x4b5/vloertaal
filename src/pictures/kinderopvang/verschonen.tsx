@@ -24,7 +24,7 @@ export default {
       <path d={limb([97, 64], [93, 48], 11, 8)} fill={SKIN.bram[0]} />
       <path className="pic-fine" d="M92 58.6Q95.6 60.6 100.6 58.4M89.6 50.8Q92.6 52.6 96.6 51" fill="none" stroke={SKIN.bram[1]} strokeWidth="1.2" />
       {[[86.6, 41, 0], [92.6, 40, 1]].map(([x, y, k]) => (
-        <g key={x} transform={`translate(${x} ${y})`}>
+        <g key={x} transform={`translate(${x} ${y + 2}) scale(.72)`}>
           <path d="M-4 8Q-5.6 2 -5 -3Q-4.6 -9.6 -1 -10Q3.6 -9.8 4.6 -5Q5 1 4.2 8Z" fill={SKIN.bram[k ? 0 : 1]} />
           {k ? <path className="pic-fine" d="M-2.8 -9Q-2 -6.4 .4 -7Q2.4 -6 3.8 -7.2" fill="none" stroke={SKIN.bram[1]} strokeWidth="1.1" /> : null}
         </g>
@@ -42,7 +42,7 @@ export default {
       <Hand pose="grip" x={102.6} y={43} rotate={-96} scale={0.6} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={44} />
       <Move kind="from" dy={-14} once>
         <path d="M70 67.4L81.4 65.4L82.4 72L71 73.4Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={57} y={48} rotate={140} scale={0.54} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={34} mirror />
+        <Hand pose="pinch" x={57} y={48} rotate={140} scale={0.54} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={130} mirror />
       </Move>
     </g>
   ),

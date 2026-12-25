@@ -1,13 +1,10 @@
+import { doekRood } from '../echt/streng';
 import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from '../kit';
 
 /** The depth axis of the slanted view (as group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
 const DY = -0.8;
-/** The light top step of alarm red (the rag's lit fold), one step over PAL.red. */
-const RED_TOP = '#ec6a52';
-/** The deepest fold of the rag, one step under PAL.redShade. */
-const RED_DEEP = '#7e2416';
 
 /** The steel plate: front bottom left corner, width, depth and thickness. */
 const PLATE = { x: 8, y: 100, w: 76, d: 44, t: 8 };
@@ -62,10 +59,7 @@ export default {
         </Move>
         {/* The rag, crumpled under the flat hand, the hand wiping with it */}
         <Move kind="from" dx={-26}>
-          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.redShade} transform="translate(0 2.4)" />
-          <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.red} />
-          <path d={`${line(top(0.26, 0.3), top(0.5, 0.22))}${line(top(0.3, 0.62), top(0.56, 0.6))}`} stroke={RED_TOP} strokeWidth="2.4" strokeLinecap="round" />
-          <path d={`${line(top(0.24, 0.5), top(0.44, 0.44))}`} stroke={RED_DEEP} strokeWidth="2" strokeLinecap="round" />
+          <g transform="translate(9 33) scale(.68)">{doekRood()}</g>
           <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={76} />
         </Move>
       </g>

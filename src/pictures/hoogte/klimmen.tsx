@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, SKIN, limb, r1, type Pt } from '../kit';
+import { Ground, Hand, PAL, SKIN, limb, r1, type Pt } from '../kit';
 import { HardHat } from '../gear';
 
 /*
@@ -43,14 +43,14 @@ const shoe = ([ax, ay]: Pt, fill: string) => (
 
 export default {
   // "klimmen": to climb — a worker in a hi-vis vest and a hard hat halfway up a ladder that leans
-  // against a wall: face to the ladder, one foot a rung higher than the other, gloved hands on the
+  // against a wall: face to the ladder, one foot a rung higher than the other, hands on the
   // rail; a blue up arrow beside him.
   'w.klimmen': () => {
     const [skin, shade] = SKIN.jada;
     const farHip = T(0, -1);
     const nearHip = T(0, 1.5);
-    const farAnkle: Pt = [rail(92) - 3, 92 - 6.2];
-    const nearAnkle: Pt = [rail(80) - 3, 80 - 6.2];
+    const farAnkle: Pt = [rail(92) + 1.5, 92 - 6.4];
+    const nearAnkle: Pt = [rail(80) + 1.5, 80 - 6.4];
     const farKnee = joint(farHip, farAnkle, 14.4 * K, 13.4 * K, -1);
     const nearKnee = joint(nearHip, nearAnkle, 14.4 * K, 13.4 * K, -1);
     const farShoulder = T(17, -1.4);
@@ -59,8 +59,6 @@ export default {
     const nearWrist: Pt = [rail(35) - 3.6, 35];
     const farElbow = joint(farShoulder, farWrist, 9.6 * K, 9 * K, 1);
     const nearElbow = joint(nearShoulder, nearWrist, 9.6 * K, 9 * K, 1);
-    /** A gloved hand round the rail: a short mitten past the wrist. */
-    const glove = (w: Pt, fill: string) => <path d={limb(w, [w[0] + 5.2, w[1] - 0.6], 4.6, 3.8)} fill={fill} />;
     const [thigh, knee, ankle, arm, elbow, wrist] = [7.4 * K, 5.8 * K, 4.4 * K, 5 * K, 4.3 * K, 3.8 * K];
     const legs = (
       <>
@@ -74,9 +72,9 @@ export default {
       <g>
         <Ground cx={60} cy={105} rx={36} ry={3.5} />
         {/* The wall the ladder leans on: grey concrete blocks */}
-        <rect x="80" y="10" width="22" height="96" rx="1.5" fill={PAL.mist} />
+        <rect x="79" y="10" width="23" height="96" rx="1.5" fill={PAL.mist} />
         <rect x="95" y="10" width="7" height="96" fill={PAL.paperShade} />
-        <path d="M80 30H102M80 54H102M80 78H102M91 10V30M88 54V78M91 78V106M95 30V54" stroke={PAL.line} strokeWidth="1.4" />
+        <path d="M79 30H102M79 54H102M79 78H102M91 10V30M88 54V78M91 78V106M95 30V54" stroke={PAL.line} strokeWidth="1.4" />
         {/* The ladder: far rail, rungs, near rail, rubber feet */}
         <path d={`M${rail(104) + 14} 104L${rail(12) + 14} 12`} stroke={PAL.orangeShade} strokeWidth="6" strokeLinecap="round" />
         {RUNGS.map((y) => (
@@ -88,7 +86,7 @@ export default {
         {/* The far arm and leg (behind the body) */}
         <path d={limb(farShoulder, farElbow, arm, elbow)} fill={PAL.blueShade} />
         <path d={limb(farElbow, farWrist, elbow, wrist)} fill={PAL.blueShade} />
-        {glove(farWrist, PAL.coatShade)}
+        <Hand pose="grip" x={farWrist[0] + 3} y={farWrist[1]} rotate={80} scale={0.32} skin={SKIN.jada} />
         <g fill={PAL.navyRim} stroke={PAL.navyRim} strokeWidth="2.4" strokeLinejoin="round">{legs}</g>
         <path d={limb(farHip, farKnee, thigh, knee)} fill={PAL.navyShade} />
         <path d={limb(farKnee, farAnkle, knee, ankle)} fill={PAL.navyShade} />
@@ -113,10 +111,10 @@ export default {
         <path d={limb(nearHip, nearKnee, thigh, knee)} fill={PAL.navy} />
         <path d={limb(nearKnee, nearAnkle, knee, ankle)} fill={PAL.navy} />
         {shoe(nearAnkle, PAL.slate)}
-        {/* The near arm, the gloved hand on the rail */}
+        {/* The near arm, the hand on the rail */}
         <path d={limb(nearShoulder, nearElbow, arm, elbow)} fill={PAL.blue} />
         <path d={limb(nearElbow, nearWrist, elbow, wrist)} fill={PAL.blue} />
-        {glove(nearWrist, PAL.coat)}
+        <Hand pose="grip" x={nearWrist[0] + 3} y={nearWrist[1]} rotate={80} scale={0.34} skin={SKIN.jada} mirror />
         {/* Up */}
         <Arrow from={[18, 82]} to={[18, 36]} color={PAL.sky} width={6} head={11} />
       </g>

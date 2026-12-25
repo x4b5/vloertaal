@@ -1,3 +1,4 @@
+import { oliebollen, vuurwerk } from '../echt/streng';
 import { koningsdag } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade } from '../kit';
@@ -45,26 +46,6 @@ function CalBlock({ x, y, w, h, head = 10 }: { x: number; y: number; w: number; 
       <path d={`M${x + w * 0.7} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + head}H${x + w * 0.7}Z`} fill={PAL.redShade} opacity=".6" />
       <rect x={x + w * 0.24} y={y - 5} width="4.5" height="11" rx="1.5" fill={PAL.slate} />
       <rect x={x + w * 0.76 - 4.5} y={y - 5} width="4.5" height="11" rx="1.5" fill={PAL.slate} />
-    </g>
-  );
-}
-
-/** A firework burst: rays from the centre with a dot at each end. */
-function Burst({ cx, cy, r, n = 12, color, tip }: { cx: number; cy: number; r: number; n?: number; color: string; tip: string }) {
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const a = (i / n) * Math.PI * 2;
-        const c = Math.cos(a);
-        const s = Math.sin(a);
-        return (
-          <g key={i}>
-            <path d={`M${cx + c * r * 0.3} ${cy + s * r * 0.3}L${cx + c * r * 0.78} ${cy + s * r * 0.78}`} stroke={color} strokeWidth="2.8" strokeLinecap="round" />
-            <circle cx={cx + c * r} cy={cy + s * r} r="2" fill={tip} />
-          </g>
-        );
-      })}
-      <circle cx={cx} cy={cy} r="2.4" fill={tip} />
     </g>
   );
 }
@@ -189,30 +170,9 @@ export default {
   // "oud en nieuw": New Year's Eve — fireworks bursting in a dark night sky over the rooftops of a street,
   // and in front an oliebol with powdered sugar on a plate.
   'w.oudennieuw': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* Night sky with a lighter rim, so it reads on the dark tile too */}
-      <rect x="10" y="10" width="100" height="80" rx="6" fill={PAL.navyRim} />
-      <rect x="12" y="12" width="96" height="76" rx="5" fill={PAL.navy} />
-      <Burst cx={38} cy={34} r={17} color={PAL.yellow} tip={PAL.yellowShine} />
-      <Burst cx={80} cy={28} r={14} color={PAL.red} tip={PAL.redLight} n={10} />
-      <Burst cx={66} cy={56} r={9} color={PAL.ice} tip={PAL.white} n={8} />
-      {/* Rooftops */}
-      <path d="M12 88V70L22 60L32 70V66H40V58L50 48L60 58V70L70 62L80 70V60L90 52L100 60V66H108V88Z" fill={PAL.slateDark} />
-      <g fill={PAL.yellowLight}>
-        <rect x="18" y="74" width="5" height="6" rx="1" />
-        <rect x="46" y="66" width="5" height="6" rx="1" />
-        <rect x="86" y="70" width="5" height="6" rx="1" />
-      </g>
-      {/* Plate and oliebol */}
-      <ellipse cx="62" cy="102" rx="30" ry="6" fill={PAL.paperShade} />
-      <ellipse cx="62" cy="100" rx="30" ry="5.5" fill={PAL.paper} />
-      <Shade color={PAL.cardDark} opacity={1} at={[78, 96, 12, 18]}>
-        <circle cx="62" cy="86" r="14" fill={PAL.cardShade} />
-      </Shade>
-      <path d="M50 81Q53 72 62 72Q72 72 74 80Q68 77 64 80Q58 76 54 81Q52 79 50 81Z" fill={PAL.white} />
-      <circle cx="56" cy="88" r="1.3" fill={PAL.brown} />
-      <circle cx="66" cy="92" r="1.3" fill={PAL.brown} />
-      <circle cx="70" cy="85" r="1.3" fill={PAL.brown} />
+    <g>
+      {vuurwerk()}
+      {oliebollen()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -141,6 +141,11 @@ complex wordt", "niets mag zweven", "vooral de poppetjes, vooral de handen". Che
 - **Small files for the first topics**: `echt/buis.tsx` and `echt/sleutel.tsx` stand alone, because an import from a big file
   there makes the first screen too large. The limits are in `scripts/bundle-size.mjs`; do not raise them.
 
+- **The strict round of the evening** (25 December 2026). A flat thing (paper, card, phone, clipboard) is held at its lower edge
+  with the pose `vel`: the thumb in front, the fingers behind. A hand on somebody's far shoulder is `Fingers`, small, at the
+  outer edge of the upper arm. An arm that leans on a table is one whole sleeve (`Leunmouw`). Cloth, fur, gauze and paint
+  flakes are never a row of the same shape: folds, uneven edges, hairs close to the colour below them (`echt/streng.tsx`).
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.

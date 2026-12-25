@@ -1,3 +1,4 @@
+import { hartRiem } from './echt/streng';
 import { Wolk } from './echt/vast';
 import { Thermometer } from './echt/thermometer';
 import { eitje } from './echt/hapje';
@@ -22,14 +23,6 @@ import { alsEenTrein } from './echt/weg';
  *  - zg.*: the sayings of the "Zo zeggen ze het" card in later lessons (lessonSayings).
  * See docs/tekenstijl.md and ./kit.tsx.
  */
-
-/** A heart centred on (cx, cy), `s` = about its width. */
-const heart = (cx: number, cy: number, s: number) => {
-  const k = s / 40;
-  const p = (dx: number, dy: number) => `${Math.round((cx + dx * k) * 10) / 10} ${Math.round((cy + dy * k) * 10) / 10}`;
-  return `M${p(0, 16)}C${p(-6, 10)} ${p(-20, 2)} ${p(-20, -7)}C${p(-20, -15)} ${p(-14, -19)} ${p(-9, -19)}C${p(-4, -19)} ${p(-1, -16)} ${p(0, -12)}` +
-    `C${p(1, -16)} ${p(4, -19)} ${p(9, -19)}C${p(14, -19)} ${p(20, -15)} ${p(20, -7)}C${p(20, 2)} ${p(6, 10)} ${p(0, 16)}Z`;
-};
 
 export default {
   /* ---------------------------------------------------------------------------------------
@@ -98,7 +91,6 @@ export default {
       <circle cx="45" cy="95" r="13.6" fill="none" stroke={PAL.yellow} strokeWidth="4.4" />
     </g>
   ),
-
 
   // "voor de bakker": for the baker (done, sorted) — round 8 (5 December 2026), the meaning as a scene:
   // Bram stands with his arms folded and a satisfied smile, and a big tick beside him: that is sorted.
@@ -197,25 +189,7 @@ export default {
   // "een hart onder de riem": a heart under the belt (kind words) — a red heart tucked
   // behind the belt of work trousers.
   'w.hart': () => (
-    <g>
-      {/* Trousers, waist up */}
-      <Shade color={PAL.navyShade} opacity={1} at={[110, 80, 16, 40]}>
-        <path d="M20 54H100L104 108H66L60 86L54 108H16Z" fill={PAL.navy} strokeLinejoin="round" stroke={PAL.navy} strokeWidth="3" />
-      </Shade>
-      <path d="M60 74V86" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      <path d="M26 74Q34 82 40 74" fill="none" stroke={PAL.navyShade} strokeWidth="2" strokeLinecap="round" />
-      {/* The heart, tucked under the belt */}
-      <path d={heart(80, 56, 46)} fill={PAL.redShade} transform="translate(1 2)" />
-      <path d={heart(80, 56, 46)} fill={PAL.red} />
-      <Shine d="M66 44Q67 38 72 37" width={3.4} opacity={0.6} />
-      {/* Belt with buckle */}
-      <rect x="12" y="56" width="96" height="16" rx="3" fill={PAL.brown} />
-      <path d="M16 60H106" stroke={PAL.wood} strokeWidth="1.4" strokeLinecap="round" opacity=".8" />
-      <rect x="28" y="52" width="24" height="24" rx="4" fill={PAL.yellow} />
-      <rect x="33" y="57" width="14" height="14" rx="2" fill={PAL.brown} />
-      <rect x="38" y="62" width="9" height="4" rx="2" fill={PAL.yellowShade} />
-      <circle cx="98" cy="64" r="2" fill={PAL.slateDark} />
-    </g>
+    <g>{hartRiem()}</g>
   ),
 
   /* ---------------------------------------------------------------------------------------

@@ -50,7 +50,7 @@ export default {
       </Move>
       {vetspuit()}
       {/* The hand round the grip and the lever */}
-      <Hand pose="grip" x={56} y={67} rotate={78} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={110} mirror />
+      <Hand pose="grip" x={57} y={68} rotate={80} scale={0.9} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={110} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

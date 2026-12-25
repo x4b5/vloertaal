@@ -20,7 +20,7 @@ export default {
         ))}
       </Move>
       {/* The hand holding the plate's rim */}
-      <Hand pose="pinch" x={10} y={62.8} rotate={80} scale={0.5} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={18} />
+      <Hand pose="pinch" x={-3} y={61} rotate={80} scale={0.84} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={18} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

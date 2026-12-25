@@ -1,9 +1,10 @@
+import { parka } from '../echt/streng';
 import { sneeuwlucht, sneeuwvlokken } from '../echt/huisspul';
 import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
-import { Motion, Hand, PAL, SKIN, Shine } from '../kit';
+import { Motion, Hand, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 import { gladheid } from '../echt/weg';
 
@@ -79,31 +80,6 @@ export default {
   // hood up with a ring of fur round its opening, a zip and a stand-up collar. Not the red coat of
   // "de jas".
   'w.winterjas': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The sleeves, quilted, with knitted cuffs */}
-      <path d="M36 30L26 34Q21 37 20 44L10 94L28 98L38 58Z" fill={PAL.green} />
-      <path d="M84 30L94 34Q99 37 100 44L110 94L92 98L82 58Z" fill={PAL.greenShade} />
-      <path d="M17 58L33 62M14 76L30 80M103 58L87 62M106 76L90 80" stroke={PAL.greenShade} strokeWidth="2" />
-      <path d="M11.4 88L28.6 92L28 98L10 94Z" fill={PAL.slate} />
-      <path d="M108.6 88L91.4 92L92 98L110 94Z" fill={PAL.slateDark} />
-      {/* The body, long, its shade side */}
-      <path d="M40 26L32 30Q27 33 28 40L30 106Q30 110 34 110H86Q90 110 90 106L92 40Q93 33 88 30L80 26Z" fill={PAL.green} />
-      <path d="M76 27L88 30Q93 33 92 40L90 106Q90 110 86 110H78Z" fill={PAL.greenShade} />
-      {/* The quilting bands */}
-      <path d="M29 48H91M29.4 64H90.6M29.8 80H90.2M30.2 96H89.8" stroke={PAL.greenShade} strokeWidth="2.2" />
-      {/* The hood, up, with the fur round its opening */}
-      <path d="M38 34Q32 8 60 6Q88 8 82 34Z" fill={PAL.green} />
-      <path d="M72 9Q88 14 82 34H70Z" fill={PAL.greenShade} />
-      <path d="M41 32Q36 12 60 11Q84 12 79 32Z" fill={PAL.cardLight} />
-      <path d="M41 32Q36 12 60 11Q84 12 79 32" fill="none" stroke={PAL.cardLight} strokeWidth="5" strokeDasharray="0.1 5" />
-      <path d="M47 30Q44 18 60 17Q76 18 73 30Z" fill={PAL.slate} />
-      <path d="M70 21Q74 24 73 30H66Z" fill={PAL.card} opacity=".6" />
-      {/* The zip and its pull, the pockets */}
-      <path d="M60 32V110" stroke={PAL.greenShade} strokeWidth="3.4" />
-      <path d="M60 32V110" stroke={PAL.steel} strokeWidth="1.4" />
-      <rect x="57.6" y="38" width="4.8" height="8" rx="1.2" fill={PAL.steelDark} />
-      <path d="M38 70L44 86M82 70L76 86" stroke={PAL.greenShade} strokeWidth="2.4" />
-      <Shine d="M33 44Q33 37 38 34" color={PAL.lime} width={3} opacity={0.6} />
-    </g>
+    <g>{parka()}</g>
   ),
 } as Record<string, () => JSX.Element>;

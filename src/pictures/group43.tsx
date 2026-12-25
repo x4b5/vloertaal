@@ -74,9 +74,9 @@ const toFig = (hip: Pt, p: Pt): Pt => [r1((p[0] - hip[0]) / SIT_S), r1((p[1] - h
 const SIT_HIP: Pt = [43.4, 77.2];
 const SIT_KNEE: Pt = [67, 77.2];
 /** Henk getting up: the hips off the seat, the knees ahead of the feet, the body forward, the hands on the knees. */
-const RISE_SHIN = 22;
-const RISE_THIGH = 40;
-const RISE_LEAN = 30;
+const RISE_SHIN = 16;
+const RISE_THIGH = 48;
+const RISE_LEAN = 27;
 const rad = (d: number) => (d * Math.PI) / 180;
 const RISE_KNEE: Pt = [FOOT[0] + 22.2 * Math.sin(rad(RISE_SHIN)), FOOT[1] - 22.2 * Math.cos(rad(RISE_SHIN))];
 const RISE_HIP: Pt = [RISE_KNEE[0] - 24 * Math.cos(rad(RISE_THIGH)), RISE_KNEE[1] - 24 * Math.sin(rad(RISE_THIGH))];

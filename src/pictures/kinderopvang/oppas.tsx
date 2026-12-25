@@ -33,7 +33,7 @@ export default {
       {[80, 91].map((x) => (
         <g key={x}>
           <path d={`M${x - 4.4} 100Q${x - 4.4} 96 ${x} 96Q${x + 4.4} 96 ${x + 4.4} 100V107H${x - 4.4}Z`} fill={PAL.orange} />
-          <rect x={x - 4.6} y="105" width="9.2" height="6" rx="2.6" fill={PAL.red} />
+          <path d={`M${x - 5} 110.500Q${x - 5} 105 ${x} 105Q${x + 5} 105 ${x + 5} 110.500Q${x} 112.600 ${x - 5} 110.500Z`} fill={PAL.red} />
         </g>
       ))}
       {/* The open picture book between them */}

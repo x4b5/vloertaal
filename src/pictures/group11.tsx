@@ -1,8 +1,8 @@
+import { Leunmouw } from './samen';
 import { kamerdeur } from './echt/vakdingen';
 import { cursisten } from './echt/achter';
 import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
-import { Blad, Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
 import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -288,18 +288,17 @@ export default {
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
     <g>
-      <g transform="translate(-6 -15) scale(1.15)">
-        {/* The desk, the test paper flat on it, her arm from the shoulder, the elbow on the desk, the hand writing */}
-        <Bust who="amina" x={46} y={82} scale={0.58} emotion="serious" gaze={[-0.4, 1]} reach={[{ side: 'r', x: 71, y: 79.4, rotate: -70, scale: 0.44, elbow: [85, 74], keep: true, under: <>
-        <Voorkant x0={10} x1={110} y={90} floor={109} />
-        <Blad x0={6} x1={114} y={74} h={5.5} />
-        <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.paperShade} transform="translate(0 1.6)" />
-        <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.white} />
-        <path d="M31 78.6L32.6 80.2L36 76.8" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-        <path d="M39 78.6H62M39 83.4H50" stroke={PAL.line} strokeWidth="2" />
-        <rect x="28.4" y="81.6" width="4" height="3.6" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.3" />
-        </>, ownHand: <WritingHand x={46} y={82.4} scale={0.4} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={13} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} /> }]} />
-      </g>
+      {/* The test paper flat on the desk, her arm from the shoulder, the elbow on the desk, the hand writing */}
+      <Bust who="amina" x={46} y={94} scale={0.72} emotion="serious" gaze={[-0.4, 1]} />
+      <rect x="4" y="84" width="112" height="20" rx="2.500" fill={PAL.card} />
+      <rect x="4" y="99" width="112" height="7" rx="1.600" fill={PAL.cardShade} />
+      <path d="M18 84H66L71 97H11Z" fill={PAL.paperShade} transform="translate(0 1.200)" />
+      <path d="M18 84H66L71 97H11Z" fill={PAL.white} />
+      <path d="M20.500 88.400L22.400 90.200L26 86.400" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
+      <path d="M30 88.400H40M28 93.400H38" stroke={PAL.line} strokeWidth="2" />
+      <rect x="18.600" y="91.400" width="4.600" height="4" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.2" />
+      <Leunmouw c={[PAL.green, PAL.greenShade]} d="M67 69.500C76 69 85.500 74 91 83C94.500 89 93.500 95 88 96.400C82 97.200 76.500 96.200 72 95.600L71.600 86C74 86.400 77 86.600 79 85.800C75 82.600 71 80 67.400 78.400Z" plooi="M79 85.800Q83 86.200 85.800 84.200M80.500 88.400Q85.500 89.400 89 86.800M70 73Q76 75 80 79" />
+      <WritingHand x={45} y={94} scale={0.45} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
       <circle cx={94} cy={34} r={18} fill={PAL.redShade} />
@@ -653,11 +652,11 @@ export default {
   // holding a work file with a hard hat on it.
   'w.bedrijfsarts': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'vel', x: 87, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
+      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'r', pose: 'vel', x: 87, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
         <>
           {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
-          <path d="M33 90Q31 108 40 112M55 90Q59 102 54 108" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
-          <circle cx="54" cy="111" r="4" fill={PAL.steel} />
+          <path d="M34 91Q34 103 44 106.500Q53 103 53.500 91M44 106.500V112" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
+          <circle cx="44" cy="115" r="4" fill={PAL.steel} />
           <g transform="translate(-1 -3)">
       <g transform="rotate(8 92 80)">
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />

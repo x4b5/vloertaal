@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {stukDoos()}
       {/* The tin in the hand: drawn first, the hand round it */}
-      {blikje()}
+      <g transform="translate(31.700 16) scale(.67)">{blikje()}</g>
       <Hand pose="hold" x={96} y={64} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={103} />
     </g>
   ),

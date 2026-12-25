@@ -159,8 +159,8 @@ export default {
         <g transform="translate(-4.4 -42.4) scale(.56)">{rugtasOranje()}</g>
       </Child>
       {/* The parent's hand from the left, the lunch box on the palm */}
-      <Hand pose="side" x={10} y={78} rotate={90} scale={0.86} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} mirror />
-      <g transform="translate(0 5)">
+      <Hand pose="side" x={39} y={76.500} rotate={90} scale={0.54} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={76} mirror />
+      <g transform="translate(29 35.500) scale(.56)">
         {trommelDicht()}
       </g>
       <CurveArrow from={[22, 34]} to={[60, 30]} bend={-10} color={PAL.sky} width={7} head={12} />

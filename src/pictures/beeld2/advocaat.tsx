@@ -1,34 +1,24 @@
-import { ArmErbij } from '../handen';
+import { Leunmouw } from '../samen';
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
+import { PAL, Hand, SKIN } from '../kit';
 import { Bust, StrangerBust } from '../bust';
 
-/** A lawyer's briefcase: brown leather, a handle on top, a flap with two brass clasps; (x, y) = top left of the body. */
-function Briefcase({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  return (
-    <g strokeLinejoin="round">
-      <path d={`M${x + w * 0.36} ${y}V${y - 6}Q${x + w * 0.36} ${y - 9} ${x + w * 0.4} ${y - 9}H${x + w * 0.6}Q${x + w * 0.64} ${y - 9} ${x + w * 0.64} ${y - 6}V${y}`} fill="none" stroke={PAL.clay} strokeWidth="4" />
-      <Shade color="#4f2d18" opacity={1} at={[x + w + 4, y + h / 2, w * 0.2, h]}>
-        <rect x={x} y={y} width={w} height={h} rx="2.5" fill={PAL.clayShade} />
-      </Shade>
-      <path d={`M${x} ${y + h * 0.38}H${x + w}`} stroke="#4f2d18" strokeWidth="2" />
-      <rect x={x + w * 0.22} y={y + h * 0.3} width="6" height="6" rx="1" fill={PAL.brass} />
-      <rect x={x + w * 0.78 - 6} y={y + h * 0.3} width="6" height="6" rx="1" fill={PAL.brass} />
-      <Shine d={`M${x + 4} ${y + 5}H${x + w * 0.3}`} opacity={0.35} width={3} />
-    </g>
-  );
-}
-
 export default {
-  // "de advocaat": the lawyer — a man in a suit (the stranger: not one of the cast) with his briefcase,
+  // "de advocaat": the lawyer — a man in a suit (the stranger: not one of the cast) at his desk with the papers,
   // beside Bram, who needs his help. A memory picture ('hook'): "de agent" and "de rechter" of the same
-  // lesson are the same stranger in a uniform or a gown; here he is in his suit with his briefcase.
+  // lesson are the same stranger in a uniform or a gown; here he is in his suit at his desk.
   'w.advocaat': () => (
-    <g>
-      <Bust who="bram" x={28} y={118} scale={0.68} expr="thinking" bold />
-      <StrangerBust x={80} y={118} scale={0.68} />
-      <Briefcase x={64} y={103} w={30} h={20} />
-      <ArmErbij from={[100, 101]} elbow={[108, 116]} to={[92, 113]} w={13} rotate={-80} scale={0.48} mirror sleeve={[PAL.slate, PAL.slateDark]} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Bust who="bram" x={28} y={104} scale={0.68} expr="thinking" bold />
+      <StrangerBust x={82} y={104} scale={0.68} />
+      {/* The desk with the papers of the case; he shows Bram the place, his arm from the shoulder */}
+      <rect x="2" y="92" width="116" height="18" rx="2" fill={PAL.wood} />
+      <rect x="2" y="105" width="116" height="7" rx="1.500" fill={PAL.woodShade} />
+      <path d="M36 92.500H72L77 104.500H30Z" fill={PAL.paperShade} transform="translate(0 1.200)" />
+      <path d="M36 92.500H72L77 104.500H30Z" fill={PAL.white} />
+      <path d="M40 95.500H56M38.500 98.500H60M37 101.500H50" stroke={PAL.line} strokeWidth="1.500" />
+      <Leunmouw c={[PAL.slate, PAL.slateDark]} d="M101 80C109 79.600 115 84.400 116.400 91.400C117.400 98 113.400 102.400 107 102.600C101 102.800 95 102 90 101.400L89.600 92.400C93.600 92.800 98 93 101.600 92Z" plooi="M101.600 92Q106 92.200 109.200 90M103 95Q108 95.800 111.600 93" />
+      <Hand pose="press" x={90.500} y={96.500} rotate={-88} scale={0.5} skin={SKIN.bram} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

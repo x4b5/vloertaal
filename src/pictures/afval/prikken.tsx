@@ -8,18 +8,18 @@ export default {
   // On the intro card the needle comes to the finger, then the drop: once (an accident happens once).
   'w.prikken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Hand pose="point" x={65} y={120} rotate={0} scale={1.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      <Hand pose="point" x={62} y={104} rotate={0} scale={1.24} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
       {/* The syringe */}
       <Move kind="from" dx={24} dy={-10} once>
         <g transform="translate(2 -14) rotate(-24 82 46)">
-          <path d="M51 46H66" stroke={PAL.steel} strokeWidth="2.6" />
+          <path d="M51 46H66" stroke={PAL.steelDark} strokeWidth="1.400" />
           <rect x="66" y="41" width="8" height="10" rx="1" fill={PAL.orange} />
           <rect x="74" y="39" width="30" height="14" rx="2" fill="#e3f5ff" />
           <rect x="74" y="47" width="30" height="6" rx="1" fill={PAL.ice} />
           <path d="M82 39V44M90 39V44M98 39V44" stroke={PAL.line} strokeWidth="1.4" />
           <rect x="104" y="43" width="8" height="6" fill={PAL.steel} />
           <rect x="111" y="37" width="3" height="18" rx="1" fill={PAL.steelDark} />
-          <Hand pose="grip" x={91} y={57} rotate={-20} scale={0.72} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
+          <Hand pose="hold" x={106} y={47} rotate={-90} scale={0.72} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
         </g>
       </Move>
       {/* The prick: one drop of blood */}

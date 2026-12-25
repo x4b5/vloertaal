@@ -1,6 +1,7 @@
+import { wangrood } from '../echt/streng';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { PAL, SKIN, Shade } from '../kit';
+import { PAL, Shade } from '../kit';
 
 /** A small molar (as in "het gaatje"), drawn at a third of its size. */
 const TOOTH =
@@ -14,9 +15,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The swollen cheek: a round bulge over the face's edge, a little red; his hand laid flat
           against it, the palm on the cheek (the kit's "side"), the elbow down and out (6 December 2026) */}
-      <Bust who="henk" look="l" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold reach={[{ side: 'r', pose: 'side', x: 76, y: 104, rotate: -9, scale: 0.72, mirror: true, elbow: [88, 130], hold: <>
-        <ellipse cx="62.5" cy="81" rx="9" ry="10.5" fill={SKIN.henk[0]} />
-        <ellipse cx="61.5" cy="82" rx="6.2" ry="7" fill={PAL.blush} opacity=".55" />
+      <Bust who="henk" look="l" x={48} y={132} scale={0.84} emotion="pain" tilt={6} bold reach={[{ side: 'r', pose: 'side', x: 72, y: 104, rotate: -9, scale: 0.72, mirror: true, elbow: [88, 130], hold: <>
+        <g transform="translate(58 82)">{wangrood()}</g>
       </> }]} />
       {/* Throb marks by the jaw */}
       <path d="M90 70L99 66M92 80L102 80M90 90L99 94" stroke={PAL.red} strokeWidth="3.6" />

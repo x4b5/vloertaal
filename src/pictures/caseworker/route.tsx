@@ -71,8 +71,11 @@ export default {
       <rect x="9.6" y="13.6" width="32.8" height="34.8" rx="1" fill={PAL.ok} />
       <path d="M15 21H33M15 29H28M15 37H24" stroke={PAL.white} strokeWidth="2.8" opacity=".9" />
       {/* Jada, pointing at the board */}
-      <rect x="41" y="92" width="30" height="26" fill={PAL.blue} />
+      
       <Bust who="jada" x={56} y={94} scale={0.52} expr="pleased" talk bold reach={[{ side: 'l', pose: 'press', x: 38, y: 60, rotate: -30, scale: 0.44, mirror: true, elbow: [35, 78] }]} />
+      {/* Her desk */}
+      <rect x="34" y="91" width="46" height="27" fill={PAL.woodShade} />
+      <rect x="32" y="88.500" width="50" height="6" rx="1" fill={PAL.wood} />
       {/* The learners from behind */}
       <path d="M5 118L6.6 104Q8 96.6 16 95.4H38Q46 96.6 47.4 104L49 118Z" fill={PAL.green} />
       <path d="M38 95.4Q46 96.6 47.4 104L49 118H40Q42 105 38 95.4Z" fill={PAL.greenShade} />
