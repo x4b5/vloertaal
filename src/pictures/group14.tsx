@@ -317,7 +317,7 @@ export default {
         near={[[22, 0.4], [23, 20.4]]} far={[[20, 1], [20.6, 20.4]]}
         nearArm={[[9, -12.6], [17, -5.4]]} farArm={[[-1, -13], [11, -6.6]]} />
       {/* Her fingers over his shoulder */}
-      <Fingers x={51.6} y={44.4} turn={-16} s={0.62} skin={SKIN.amina} />
+      <Fingers x={51.2} y={44.4} turn={-16} s={0.5} skin={SKIN.amina} />
       {/* The near side of the chair: the seat's side under his thigh and a slim arm rest behind his hand */}
       <path d="M40 88H77V99H41Z" fill={PAL.green} />
       <path d="M41 93H77V99H41Z" fill={PAL.greenShade} />

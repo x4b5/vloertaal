@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Hand, Ground, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "de bijrijder": the passenger (next to the driver) — the red car of "meerijden" seen from the
@@ -32,8 +32,8 @@ export default {
       <Bust who="jada" x={44} y={60} scale={0.27} expr="pleased" look="r" />
       <Bust who="henk" x={75} y={60} scale={0.27} expr="pleased" look="l" />
       <path d="M65 60A11 7 0 0 1 87 60" fill="none" stroke={PAL.slateDark} strokeWidth="4" />
-      <circle cx="68" cy="56" r="3" fill={SKIN.henk[0]} />
-      <circle cx="84" cy="56" r="3" fill={SKIN.henk[0]} />
+      <Hand pose="grip" x={66.6} y={58.8} rotate={14} scale={0.24} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={8} />
+      <Hand pose="grip" x={85.4} y={58.8} rotate={-14} scale={0.24} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={8} mirror />
       <Shine d="M84 36L86 40" width={3} opacity={0.8} />
       {/* The front: lights, grille, bumper */}
       <ellipse cx="26" cy="72" rx="7" ry="5" fill={PAL.yellowLight} />

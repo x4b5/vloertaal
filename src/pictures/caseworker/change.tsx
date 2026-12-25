@@ -112,9 +112,9 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d={heart(65, 11, 0.7)} fill={PAL.red} />
       {/* Her arm round him, both with their faces to us (24 December 2026) */}
-      <Bust who="jada" x={83} y={122} scale={0.68} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 28, y: 104, scale: 0.4, mirror: true, elbow: [48, 106] }]} />
+      <Bust who="jada" x={83} y={122} scale={0.68} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 28, y: 104, ownHand: <g />, elbow: [48, 106] }]} />
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={39} y={122} scale={0.7} expr="joy" bold tilt={5} />
-      <Fingers x={17.4} y={101} turn={-24} skin={SKIN.jada} />
+      <Fingers x={17.4} y={101} turn={-24} s={0.86} skin={SKIN.jada} />
     </g>
   ),
 

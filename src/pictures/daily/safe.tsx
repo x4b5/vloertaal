@@ -86,9 +86,9 @@ export default {
   'w.steunen': () => (
     <g>
       {/* Her arm round him: behind his back, the fingers on the far shoulder */}
-      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, scale: 0.4, mirror: true, elbow: [50, 100] }]} />
+      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, ownHand: <g />, elbow: [50, 100] }]} />
       <Bust who="bram" x={39} y={116} scale={0.72} emotion="sad" bold tilt={6} />
-      <Fingers x={16.6} y={94.6} turn={-24} skin={SKIN.jada} />
+      <Fingers x={16.6} y={94.6} turn={-24} s={0.86} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

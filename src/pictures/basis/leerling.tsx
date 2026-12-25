@@ -1,6 +1,6 @@
+import { Leunmouw } from '../samen';
 import type { JSX } from 'react';
 import { PAL, SKIN } from '../kit';
-import { tube } from '../leven/vorm';
 import { ChildBust } from '../child';
 import { WritingHand } from '../handwerk';
 
@@ -22,9 +22,8 @@ export default {
         <path d="M59 83L59 97" stroke={PAL.mist} strokeWidth="1.6" />
         <path d="M33 88H54M32 92H52M65 88H84" stroke={PAL.line} strokeWidth="1.6" />
         {/* Her arm from the shoulder, the elbow on the desk, her hand writing with the pencil */}
-        <path d={tube([[81, 76], [98, 97], [82, 90.4]], [[0, 13], [0.5, 12.4], [1, 9.6]])} fill={PAL.sky} />
-        <path d={tube([[81, 76], [98, 97], [82, 90.4]], [[0, 13], [0.5, 12.4], [1, 9.6]], { from: -1, to: -0.3 })} fill={PAL.skyShade} opacity=".8" />
-        <WritingHand x={56} y={94.6} scale={0.44} rotate={-14} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={17} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+        <Leunmouw c={[PAL.sky, PAL.skyShade]} d="M77 67.4C87 66.6 97 73.6 102.6 83.6C105.6 89 104.4 95.4 99 96.6C93 97.4 87 96.2 82.4 95.6L82 86.4C84.4 86.8 87.6 87 89.6 86C85.4 83 81 80.4 77.4 78.6Z" plooi="M89.6 86Q93.6 86.4 96.4 84.4M91 88.6Q96 89.6 99.6 87M80 71.4Q86 73.4 90 77.6" />
+        <WritingHand x={56} y={94.6} scale={0.44} rotate={-14} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       </g>
     );
   },

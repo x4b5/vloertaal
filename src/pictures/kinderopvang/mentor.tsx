@@ -13,7 +13,7 @@ export default {
           its photo (the same child), on her other hand, palm up under it; both arms from her
           shoulders (6 December 2026) */}
       <Bust who="amina" x={48} y={116} scale={0.76} expr="pleased" bold reach={[
-        { side: 'r', pose: 'side', x: 88, y: 112, scale: 0.4, elbow: [76, 108] },
+        { side: 'r', pose: 'side', x: 88, y: 112, ownHand: <g />, elbow: [76, 108] },
         { side: 'l', pose: 'side', x: 13, y: 113, rotate: 78, scale: 0.4, mirror: true, elbow: [13, 121], hold: <g transform="translate(-1 25) scale(0.8)">
           <rect x="10" y="66" width="34" height="42" rx="3" fill={PAL.orangeShade} />
           <rect x="8" y="64" width="34" height="42" rx="3" fill={PAL.orange} />

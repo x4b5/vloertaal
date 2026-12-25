@@ -1,3 +1,4 @@
+import { Leunmouw } from '../samen';
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
@@ -121,9 +122,8 @@ export default {
       <path d="M66 80V93" stroke={PAL.mist} strokeWidth="1.6" />
       <path d="M41 84H62M40 88H60M70 84H90" stroke={PAL.line} strokeWidth="1.6" />
       {/* His arm from the shoulder, the elbow on the table, his hand writing with the pencil */}
-      <path d={limb([84, 72.6], [103, 85.4], 12, 10)} fill={PAL.redShade} />
-      <circle cx="104.4" cy="85.4" r="5" fill={PAL.redShade} />
-      <WritingHand x={68} y={92} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={29} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+      <Leunmouw c={[PAL.red, PAL.redShade]} d="M80 65.4C91 65 102 71 107.6 79.8C111 85.6 109.8 91.6 104.4 92.6C100 93 97 92 93 91.6L92.6 82.2C94.8 82.6 97.4 82.6 99 81.6C94 78 88 76.4 82 76.6Z" plooi="M99 81.6Q102.6 81.8 105 79.8M100.6 84Q104.6 84.6 107.6 82.4M85 69.6Q91.6 70.8 96 74.6" />
+      <WritingHand x={68} y={92} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
     </g>
   ),
 

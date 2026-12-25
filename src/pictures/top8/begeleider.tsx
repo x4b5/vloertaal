@@ -30,7 +30,7 @@ export default {
       {/* The light ring behind Henk: he is the one */}
       <circle cx="74" cy="72" r="40" fill={PAL.yellowLight} opacity={0.4} />
       {/* Henk, his arm round Bram: behind his back, his fingers on the far shoulder */}
-      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 26, y: 112, scale: 0.4, mirror: true, elbow: [42, 114] }]} />
+      <Bust who="henk" x={76} y={124} scale={0.68} expr="pleased" bold flip reach={[{ side: 'l', pose: 'side', x: 26, y: 112, ownHand: <g />, elbow: [42, 114] }]} />
       {/* Bram, the new one, smaller */}
       <Bust who="bram" x={30} y={124} scale={0.5} expr="pleased" bold />
       <Fingers x={15.5} y={111} turn={-24} s={0.7} skin={SKIN.henk} />
