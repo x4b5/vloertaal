@@ -219,7 +219,7 @@ describe('review first, then something new (the home)', () => {
     expect(m.indexOf('daily-lead')).toBeLessThan(m.indexOf('rb-current'));
     expect(m).toMatch(/class="rb-current [^"]*rb-second/);
     // The round's words (at most a review's) and why, in the help language.
-    expect(m).toMatch(/<span class="daily-n" aria-hidden="true">10<\/span>/);
+    expect(m).toMatch(/<span class="daily-n" aria-hidden="true">8<\/span>/);
     expect(m).toContain(ui('reviewFirstHint', pl()).help as string);
     // The lesson does not lock: still a button with Start; Bram only by the yellow card.
     expect(m).toMatch(/<button type="button" class="bay-card" aria-label="1\.2 [^"]+ · Start"/);

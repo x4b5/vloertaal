@@ -36,6 +36,8 @@ export interface LessonSave {
   /** Right answers in a row, and misses in a row. */
   run: number;
   misses: number;
+  /** The warm-up this lesson began with (src/lib/warmup.ts): its cards and their boxes. */
+  warm?: Record<string, number>;
   /** When it was saved (ms since 1970). */
   savedAt: number;
 }
@@ -62,7 +64,9 @@ export function parseSave(v: unknown): LessonSave | null {
   if (s.index! < 0 || s.index! >= s.planned! + s.repeats.length) return null;
   if (s.right! > s.total! || s.total! > s.planned!) return null;
   const words = s.words && typeof s.words === 'object' ? s.words : {};
-  return { ...(s as LessonSave), quiet: Boolean(s.quiet), words };
+  const { warm, ...rest } = s as LessonSave;
+  const warmOk = warm && typeof warm === 'object' && Object.values(warm).every(isNum);
+  return { ...rest, quiet: Boolean(s.quiet), words, ...(warmOk ? { warm } : {}) };
 }
 
 /** Is the save still offered at `now`? */
@@ -149,7 +153,7 @@ export function kindsOf(list: readonly { kind: string }[]): string {
 export function makeSave<T extends { kind: string }>(args: {
   lessonId: string; review: boolean; quiet: boolean; seed: number;
   initial: readonly T[]; queue: readonly T[]; index: number; from?: readonly number[];
-  right: number; total: number; words: Record<string, boolean>; run: number; misses: number; now: number;
+  right: number; total: number; words: Record<string, boolean>; run: number; misses: number; now: number; warm?: Record<string, number>;
 }): LessonSave | null {
   const { initial, queue, index, from } = args;
   if (index <= 0 || index >= queue.length) return null;
@@ -161,6 +165,7 @@ export function makeSave<T extends { kind: string }>(args: {
     lessonId: args.lessonId, review: args.review, quiet: args.quiet, seed: args.seed,
     planned: initial.length, kinds: kindsOf(initial), index, repeats,
     right: args.right, total: args.total, words: { ...args.words }, run: args.run, misses: args.misses,
+    ...(args.warm ? { warm: args.warm } : {}),
     savedAt: args.now,
   };
 }

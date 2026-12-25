@@ -1266,7 +1266,8 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
   }
   const list = lessonExercises(lesson, opts);
   const sounds = klankStepsFor(lesson, opts.review);
-  return sounds.length ? [...sounds, ...list] : list;
+  const all = sounds.length ? [...sounds, ...list] : list;
+  return opts.warm ? [...warmUpExercises(opts.warm, opts), ...all] : all;
 }
 
 /**
@@ -1277,7 +1278,25 @@ export function buildLesson(lesson: Lesson, opts: LessonOptions): Exercise[] {
  * be heard); and typing what you hear starts later (READ_ALOUD_TYPE_FROM): before it the word is
  * heard and picked.
  */
-type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean };
+type LessonOptions = { review: boolean; seed?: number; quiet?: boolean; speak?: boolean; nonLatin?: boolean; sector?: SectorChoice; sayings?: boolean; fast?: boolean; easy?: boolean; recorded?: (text: string) => boolean; snapFits?: (s: Sentence) => boolean; readAloud?: boolean; /** The warm-up before a new lesson (lib/warmup.ts warmUpLesson). */ warm?: Lesson };
+
+/**
+ * The warm-up before a new lesson (src/lib/warmup.ts): its words as today's review asks them, then
+ * its sentence to build. From its own generator and put in front of the built lesson, so nothing in
+ * the lesson itself changes with it.
+ */
+export function warmUpExercises(warm: Lesson, opts: Pick<LessonOptions, 'seed' | 'quiet' | 'nonLatin' | 'readAloud'>): Exercise[] {
+  const rng = createRng(((opts.seed ?? 0) ^ 0x3a9f1) >>> 0);
+  const { words } = warm;
+  const kinds = planReviewKinds(words.map((w) => warm.boxes?.[w.id] ?? 1), { quiet: opts.quiet, offset: Math.floor(rng() * REVIEW_KINDS.length), noType: words.map((w) => !typable(w)) });
+  return [
+    ...words.map((w, i) => reviewExercise(kinds[i], w, warm, rng, Boolean(opts.nonLatin || opts.readAloud), opts.quiet)),
+    ...warmUpSentences(warm).map((sentence): Exercise => ({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, warm, rng) })),
+  ];
+}
+const warmUpSentences = (warm: Lesson): Sentence[] => warm.sentences.slice(0, warm.cardSentences ?? 0);
+/** How many exercises of a lesson are its warm-up: the first ones. */
+export const warmUpLength = (warm: Lesson | undefined): number => (warm ? warm.words.length + warmUpSentences(warm).length : 0);
 
 /**
  * "Hoe zeg je het?" in the Klanken lessons (the owner's request, 4 November 2026): a lesson
@@ -1451,7 +1470,9 @@ function lessonExercises(lesson: Lesson, opts: LessonOptions): Exercise[] {
     // Ear training (voorstel 11 of the research report): one sound pair a day, two pictures, by
     // ear only, in a voice that changes by the day. Not without sound.
     if (lesson.ear && !opts.quiet) out.push({ kind: 'dutch', word: lesson.ear.word, options: shuffle([lesson.ear.word, lesson.ear.partner], rng), ear: lesson.ear.turn });
-    for (const sentence of sentences) out.push({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) });
+    // The sentences come right after the words, before the rest (src/lib/breather.ts; Xavier, 25
+    // December 2026): after it, a learner who stopped there hardly ever built a sentence again.
+    out.splice(words.length, 0, ...sentences.map((sentence): Exercise => ({ kind: 'build', sentence: withFrontAlt(sentence), tiles: buildTiles(sentence, lesson, rng) })));
     for (const dialogue of dialogues) {
       out.push({ kind: 'chat', dialogue, options: chatOptions(dialogue, rng, 3, lesson) });
     }

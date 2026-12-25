@@ -62,12 +62,14 @@ Gebaseerd op wat onderzoek zegt over onthouden.
 - **Gespreid herhalen.** "Herhaal vandaag" gebruikt een kaartenbak: een woord komt terug na 1,
   2, 4, 7, 14 en 30 dagen. Fout betekent morgen weer (`src/lib/spaced.ts`; spacing, Cepeda e.a.
   2006).
-- **Klein beginnen.** "Herhaal vandaag" vraagt eerst alleen de woorden, ongeveer 2 minuten. Dan is er
-  een rustpunt: doorgaan, of klaar voor vandaag. Allebei is goed: de dag telt mee, en wat niet
+- **Klein beginnen.** "Herhaal vandaag" vraagt eerst de woorden (hooguit 8) en twee zinnen om te
+  bouwen, ongeveer 3 minuten. Dan is er een rustpunt: doorgaan, of klaar voor vandaag. Allebei is goed: de dag telt mee, en wat niet
   gevraagd is, blijft gewoon wachten (`src/lib/breather.ts`).
 - **Eerst herhalen, dan iets nieuws.** Wachten er na de herhaling nog meer dan 15 woorden, dan is
   "Extra ronde" de eerste keuze en de nieuwe les de tweede. De les gaat niet op slot
-  (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`).
+  (`src/lib/pace.ts`, `REVIEW_FIRST_ABOVE`). Wie dan toch een nieuwe les kiest, begint die met
+  opwarmen: vier oude woorden en één oude zin, ongeveer anderhalve minuut. Die antwoorden tellen
+  niet mee in de uitslag van de les (`src/lib/warmup.ts`).
 - **Van herkennen naar zelf maken.** Eerst kies je, dan bouw je, typ je en zeg je het zelf.
   Later zet je een woord vooraan, zeg je dat iets klaar is ("Ik heb mijn plek opgeruimd.") en
   bouw je de hele zin.
