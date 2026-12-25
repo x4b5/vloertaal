@@ -96,6 +96,21 @@ niet te veel", "de helm zit niet goed", "handen kloppen niet".
 - **First topics**: their things go in `echt/eerste.tsx`: `wordsFirst.ts` takes every file it touches as a whole.
 - `Clock` adds the minutes to the hour itself: half past eight is `hour={8} minute={30}`.
 
+### Things that come back in many pictures (25 December 2026)
+
+Draw these once, so they are the same everywhere; do not make a second one in a topic's own file.
+
+- **Coin, phone, sun, moon, cloud**: `src/pictures/echt/vast.tsx` (`Munt`, `Telefoon`, `Zon`, `Maan`, `Wolk`).
+- **Wall calendar**: `KalenderBlad` in `src/pictures/kitMeer.tsx`; `Calendar` and `CalPage` stand on it.
+- **Paper**: `src/pictures/stof.ts` makes every sheet thin with sharp corners, and turns the grey lines of
+  `PAL.line` or `PAL.mist` on it into words. A line that is not text (the floor, speed lines) takes another grey.
+- **Phones and screens in older drawings**: `src/pictures/toestel.ts` gives a slate frame with a screen in it a thin
+  metal edge. `data-dik` on a shape says how thick it is.
+- **Tools and fittings**: `src/pictures/echt/ambacht.tsx`, `metaal.tsx` and `werkdingen.tsx`.
+
+A thing drawn for one of the first topics goes in `echt/eerste.tsx` or a file of its own: a file that one of the first
+groups imports comes whole with the first screen.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.
