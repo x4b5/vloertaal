@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shine } from '../kit';
 import { Figure } from '../bust';
+import { Handje } from '../leven/lijf';
 
 /** Where each carrier's near hand is, in the 120 box (worked out from the Figure arms below). */
 const S = 0.8;
@@ -25,9 +26,9 @@ export default {
         <rect x="6" y={by - 4} width="110" height="5" rx="1.2" fill={PAL.wood} />
         <path d={`M8 ${by - 4}V${by + 4}M114 ${by - 4}V${by + 4}`} stroke={PAL.cardDark} strokeWidth="1.4" />
         <Shine d={`M14 ${by - 2.4}H40`} width={1.8} opacity={0.45} />
-        {/* The fingers round the plank */}
-        <rect x={bx - 3} y={by - 4.6} width="6" height="7" rx="2" fill={SKIN.bram[0]} />
-        <rect x={ax - 3} y={ay - 4.6} width="6" height="7" rx="2" fill={SKIN.amina[0]} />
+        {/* The hands round the plank: the back of the hand over it, the fingers under it */}
+        <Handje at={[bx, by - 3.4]} dir={0} skin={SKIN.bram[0]} shade={SKIN.bram[1]} grip />
+        <Handje at={[ax, ay - 3.4]} dir={0} skin={SKIN.amina[0]} shade={SKIN.amina[1]} grip />
       </g>
     );
   },

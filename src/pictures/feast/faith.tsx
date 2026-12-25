@@ -1,17 +1,8 @@
+import { varkensvlees } from '../echt/huisraad';
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { Ground, PAL, SKIN, Shade, limb } from '../kit';
 import { Bust } from '../bust';
 import { Pose } from '../poses';
-
-/** Raw pork: pale pink meat, its shade, and the creamy fat rim (not white: it must read on the card). */
-const MEAT = '#e8a197';
-const MEAT_SHADE = '#cf8076';
-const FAT = '#f5dccb';
-const FAT_SHADE = '#e2c1aa';
-/** Pig pink, as w.varken (src/pictures/dieren/varken.tsx). */
-const PINK = PAL.redLight;
-const PINK_SHADE = '#d99a90';
-const SNOUT = '#c97f74';
 
 /** A prayer mat seen from above and in front: a flat rug with a border and short fringes at both ends. */
 function Mat({ x, y, w, h, skew = 10 }: { x: number; y: number; w: number; h: number; skew?: number }) {
@@ -125,43 +116,7 @@ export default {
   // "het varkensvlees": pork — a raw pork chop (pink meat, a creamy fat rim, the bone) and two
   // rashers of streaky bacon on a wooden board; above them a pink pig's head from the front (the
   // animal it comes from).
-  'w.varkensvlees': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={107} rx={50} ry={3.5} />
-      {/* The board */}
-      <path d="M8 66Q8 62 12 62H108Q112 62 112 66V98H8Z" fill={PAL.wood} />
-      <path d="M8 98H112V102Q112 104 110 104H10Q8 104 8 102Z" fill={PAL.woodShade} />
-      {/* The chop: fat rim, meat, the bone */}
-      <path d="M14 82Q12 68 28 66Q44 64 54 72Q62 80 56 90Q48 100 30 98Q16 96 14 82Z" fill={FAT} />
-      <path d="M50 74Q58 82 54 90Q47 99 30 97L32 93Q46 93 51 86Q54 80 50 74Z" fill={FAT_SHADE} />
-      <path d="M19 82Q18 72 30 71Q42 70 49 76Q55 82 50 88Q44 94 31 93Q20 91 19 82Z" fill={MEAT} />
-      <path d="M44 74Q52 79 50 87Q44 93 32 93Q44 88 44 74Z" fill={MEAT_SHADE} />
-      <path d="M22 72L28 69.4L33 80L29.6 83Q26 84 24.6 81Z" fill="#efe2c8" />
-      <path d="M28 69.4L33 80L30.6 82Z" fill="#d9c7a4" />
-      {/* Two rashers of bacon: stripes of meat and fat */}
-      {[0, 9].map((d) => (
-        <g key={d} transform={`translate(${d} ${d * 0.6})`}>
-          <path d="M64 72Q72 68 80 72T96 72Q102 69 106 71V79Q102 77 96 80T80 80Q72 76 64 80Z" fill={MEAT} />
-          <path d="M64 74.6Q72 70.6 80 74.6T96 74.6Q102 71.6 106 73.6" fill="none" stroke={FAT} strokeWidth="2" />
-          <path d="M64 78Q72 74 80 78T96 78Q102 75 106 77" fill="none" stroke={MEAT_SHADE} strokeWidth="1.4" />
-        </g>
-      ))}
-      {/* The pig's head from the front */}
-      <g transform="translate(60 28)">
-        <path d="M-15 -8L-19 -22L-6 -15Z" fill={PINK_SHADE} />
-        <path d="M15 -8L19 -22L6 -15Z" fill={PINK_SHADE} />
-        <Shade color={PINK_SHADE} opacity={1} at={[20, 6, 8, 20]}>
-          <ellipse cx="0" cy="0" rx="17" ry="15" fill={PINK} />
-        </Shade>
-        <circle cx="-6.6" cy="-3.6" r="1.9" fill={PAL.ink} />
-        <circle cx="6.6" cy="-3.6" r="1.9" fill={PAL.ink} />
-        <ellipse cx="0" cy="5" rx="8" ry="5.6" fill={SNOUT} />
-        <ellipse cx="-2.8" cy="5" rx="1.4" ry="2.2" fill={PAL.clayShade} />
-        <ellipse cx="2.8" cy="5" rx="1.4" ry="2.2" fill={PAL.clayShade} />
-      </g>
-      <Shine d="M14 66Q30 63.4 46 66" width={2.4} opacity={0.5} />
-    </g>
-  ),
+  'w.varkensvlees': varkensvlees,
 
   // "vegetarisch": vegetarian — a plate with only vegetables (broccoli, tomato, carrot sticks, peas)
   // and next to it a round green badge with a white leaf: no meat.

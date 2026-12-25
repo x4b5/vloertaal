@@ -3,7 +3,8 @@ import { Figure } from '../bust';
 import { Ground, PAL } from '../kit';
 import { Pose } from '../poses';
 
-/** The bust's torso outline (as kit.tsx BUST), in the bust's own 120 x 140 box. */
+/** The white coat, a little grey: white itself disappears on the light card. */
+const JAS: [string, string] = [PAL.paperShade, PAL.steel];
 
 export default {
   // "de tandarts": the dentist — Amina in a white coat stands by the dentist chair and holds a small
@@ -27,7 +28,7 @@ export default {
         nearArm={[[-4, -13], [7, -7]]} farArm={[[-3, -14], [9, -8]]} />
       {/* The dentist stands at the chair's head end, the mirror to his teeth */}
       <Figure who="amina" x={17} y={106} s={1.04} step={0.1} expr="pleased" gaze={[1, 0.6]}
-        clothes={[PAL.white, PAL.paperShade, PAL.white, PAL.paperShade, PAL.skyShade, PAL.blue]}
+        clothes={[JAS[0], JAS[1], JAS[0], JAS[1], PAL.skyShade, PAL.blue]}
         near={[[10, -56], [17.6, -55]]}>
         <path d="M18 -55.6L27.6 -61" stroke={PAL.steelDark} strokeWidth="1.8" />
       </Figure>

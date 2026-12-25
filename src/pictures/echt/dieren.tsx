@@ -327,9 +327,10 @@ export const kip = teken('kip', (p) => {
 
 /* ---- A big dog's head, for a muzzle and a growl: turned a little to us, its nose to the right ---- */
 
-function grootHoofd(p: Teken, boos: boolean): void {
+function grootHoofd(p: Teken, boos: boolean, deel?: 'achter' | 'voor'): void {
   const c = '#b0743c';
   const licht = '#e0bb8c';
+  if (deel !== 'voor') {
   // The chest and the neck with its collar
   p.v('M96 480C92 400 100 310 116 226L262 262C262 340 276 410 290 480Z', p.lin(96, 0, 290, 0, [0, tint(c, 0.12)], [0.45, c], [1, tint(c, -0.42)]), () => {
     p.p('M226 300C216 360 232 430 250 480H300V300Z', licht, { o: 0.75 });
@@ -338,10 +339,15 @@ function grootHoofd(p: Teken, boos: boolean): void {
   });
   p.l('M104 356C150 384 214 384 268 358', '#7c150f', 30, { cap: 'butt' }).l('M104 352C150 380 214 380 268 354', '#d5382c', 22, { cap: 'butt' }).l('M106 345C150 372 214 372 266 347', '#f08a7c', 4, { o: 0.8 });
   p.e(214, 384, 15, 15, p.rad(209, 379, 18, 18, [0, '#fff3c4'], [0.5, '#d9a52e'], [1, '#7a5510']));
-  if (boos) {
-    // The far ear laid back, the open mouth and the lower jaw
+  }
+  if (boos && deel !== 'voor') {
+    // The far ear laid back, the open mouth
     p.p('M236 114C222 84 186 72 150 84C158 112 190 138 226 144Z', tint(c, -0.6));
     p.p('M196 250C260 262 340 258 414 236L402 286C340 306 250 306 196 282Z', p.lin(0, 236, 0, 300, [0, '#5d1420'], [1, '#2c0810']));
+  }
+  if (deel === 'achter') return;
+  if (boos) {
+    // The tongue, the lower jaw and its teeth
     p.p('M236 286C270 268 340 268 392 262C384 290 330 304 262 304Z', p.lin(0, 262, 0, 304, [0, '#e58a8a'], [1, '#b04a55']));
     p.p('M178 262C220 292 320 300 408 270C422 276 420 300 398 312C330 338 230 334 184 304Z', p.lin(0, 262, 0, 330, [0, licht], [0.4, tint(licht, -0.12)], [1, tint(c, -0.35)]));
     for (const [x, h] of [[262, 14], [288, 15], [314, 15], [366, 14]]) p.p(`M${x - 11} ${288 - (x - 262) * 0.06}L${x} ${270 - (x - 262) * 0.06 - h * 0.4}L${x + 11} ${287 - (x - 262) * 0.06}Z`, p.lin(x - 10, 0, x + 10, 0, [0, '#ffffff'], [1, '#d6cdb8']));
@@ -396,6 +402,17 @@ export const grommen = () => (
   <g>
     {gromKop()}
     <path d="M104 60L107 55.4L110 60L113 55.4L116 60M104 72L107 67.4L110 72L113 67.4L116 72" fill="none" stroke="#d5382c" strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+  </g>
+);
+
+const bijtAchter = teken('bijtAchter', (p) => p.g('translate(-22 6)', () => grootHoofd(p, true, 'achter')));
+const bijtVoor = teken('bijtVoor', (p) => p.g('translate(-22 6)', () => grootHoofd(p, true, 'voor')));
+/** The same dog with something between its jaws: `children` lie in its mouth, about (78, 66). */
+export const Bijten = ({ children }: { children: ReactNode }) => (
+  <g>
+    {bijtAchter()}
+    {children}
+    {bijtVoor()}
   </g>
 );
 

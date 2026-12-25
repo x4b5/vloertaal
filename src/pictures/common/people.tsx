@@ -1,8 +1,13 @@
+import { tand } from '../echt/huisraad';
+import { vuil } from '../echt/huisraad';
+import { klein } from '../echt/huisraad';
+import { dun } from '../echt/huisraad';
+import { dik } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { House } from '../daily/parts';
-import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble, Ground, Hand, PAL, SKIN, Shade } from '../kit';
 import { Oor, Uitsnede } from '../echt/gezicht';
 import { Verfplas } from '../echt/verf';
 import { Kop } from '../leven/kop';
@@ -23,13 +28,26 @@ const Plate = ({ x, y, rx }: { x: number; y: number; rx: number }) => (
 );
 
 /** The pair of legs from the hips down, in shorts and shoes, seen from the front. */
-const Legs = ({ bare, children }: { bare: string; children?: ReactNode }) => (
+const Legs = ({ skin, children }: { skin: [string, string]; children?: ReactNode }) => (
   <g strokeLinejoin="round">
-    <Ground cx={60} cy={108} rx={36} ry={4} />
-    <path d="M42 34L44 70L42 98H54L58 70V34Z" fill={bare} /><path d="M78 34L76 70L78 98H66L62 70V34Z" fill={SKIN.amina[1]} />
-    <path d="M36 12H84L86 44H63L60 34L57 44H34Z" fill={PAL.blue} /><path d="M72 12H84L86 44H72Z" fill={PAL.blueShade} />
-    <path d="M36 12H84V19H36Z" fill={PAL.navy} />
-    <path d="M41 96H55V104Q55 108 51 108H31Q29 101 41 96Z" fill={PAL.slate} /><path d="M79 96H65V104Q65 108 69 108H89Q91 101 79 96Z" fill={PAL.slateDark} />
+    <Ground cx={64} cy={109} rx={34} ry={4} />
+    {/* Bare legs from the front (25 December 2026): the thigh, the knee, the calf and the ankle, bare feet in low shoes */}
+    {[1, -1].map((k) => (
+      <g key={k} transform={`translate(64 0) scale(${k} 1)`}>
+        <Shade color={skin[1]} opacity={0.8} at={[k > 0 ? 20 : 2, 70, 6, 50]}>
+          <path d="M3 34C3 46 4.6 54 5.6 61C4.4 68 4 76 5.6 84C6.6 90 7 94 6.8 101H14.4C14.4 94 16.4 88 18 80C19 74 17.6 67 16.8 61C19.4 52 21 44 21 34Z" fill={skin[0]} />
+        </Shade>
+        <path className="pic-fine" d="M7 57.6Q11 54.8 15.4 57.6M7.6 63.6Q11.4 66.4 15 63.4M8.4 98Q9.6 96.6 9.4 94.8" fill="none" stroke={skin[1]} strokeWidth="1.3" strokeLinecap="round" />
+        <path d="M5 101Q3.8 108.6 6 109H17.6Q21 108.6 19.4 105Q17 101.4 14.8 98.8Q10 101.8 6.6 98.8Q5 99.4 5 101Z" fill={PAL.slate} />
+        <path d="M5 107H19.8Q19.8 109 17.6 109H6Q5 109 5 107Z" fill="#e3e8eb" />
+      </g>
+    ))}
+    {/* The shorts, with their folds */}
+    <Shade color={PAL.blueShade} opacity={1} at={[90, 30, 10, 30]}>
+      <path d="M43 12H85Q89 28 88.6 45Q79 48 68.4 45.4L64 33L59.6 45.4Q49 48 39.4 45Q39 28 43 12Z" fill={PAL.blue} />
+    </Shade>
+    <path className="pic-fine" d="M64 18V33M57 34Q52 36 46 34M71 34Q76 36 82 34" fill="none" stroke={PAL.blueShade} strokeWidth="1.6" strokeLinecap="round" />
+    <path d="M43 12H85L86 18.6H42Z" fill={PAL.navy} />
     {children}
   </g>
 );
@@ -67,17 +85,21 @@ export default {
       <path d="M4 104H116V112H4Z" fill={PAL.leafShade} />
     </g>
   ),
-  // "heten" (memory picture): someone points at the name on their badge.
+  // "heten" (memory picture): Amina holds a big name card in both hands and says her name.
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 83.4, y: 118.8, rotate: 20, scale: 0.5, elbow: [80, 122], under: (
-        <>
-      <rect x="54" y="60" width="58" height="42" rx="5" fill={PAL.red} />
-      <rect x="54" y="74" width="58" height="22" fill={PAL.white} />
-      <path d="M66 67H100" stroke={PAL.white} strokeWidth="3.4" />
-      <path d="M62 88Q66 78 69 88T76 88Q79 79 82 88T89 87Q93 80 96 87T104 86" fill="none" stroke={PAL.navy} strokeWidth="3.4" />
-        </>
-      ) }]} />
+      <Bust who="amina" x={60} y={114} scale={0.84} expr="pleased" talk bold reach={[
+        { side: 'l', mirror: true, pose: 'grip', x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
+          <>
+            <rect x="30" y="78" width="60" height="37" rx="4" fill={PAL.redShade} />
+            <rect x="30" y="77" width="60" height="37" rx="4" fill={PAL.red} />
+            <rect x="30" y="87.6" width="60" height="21" fill="#fbfcfd" />
+            <path d="M46 82.4H74" stroke={PAL.white} strokeWidth="3" />
+            <path d="M42 101Q46 90 49 101T56 101Q59 92 62 101T69 100Q73 93 76 100T81 99" fill="none" stroke={PAL.navy} strokeWidth="3" />
+          </>
+        ) },
+        { side: 'r', pose: 'grip', x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
+      ]} />
     </g>
   ),
 
@@ -153,28 +175,27 @@ export default {
     </Uitsnede>
   ),
   // "de tand": one big tooth.
-  'w.tand': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M28 40Q26 18 46 18Q54 18 60 22Q66 18 74 18Q94 18 92 40Q90 56 84 66Q82 74 80 90Q78 104 72 102Q67 100 66 86Q65 74 60 74T54 86Q53 100 48 102Q42 104 40 90Q38 74 36 66Q30 56 28 40Z" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
-      <path d="M80 20Q94 22 92 40Q90 56 84 66Q82 74 80 90Q78 104 72 102Q76 84 78 68Q86 40 80 20Z" fill={PAL.mist} />
-      <path d="M38 34Q38 27 46 27" fill="none" stroke={PAL.ice} strokeWidth="4" />
-    </g>
-  ),
+  'w.tand': tand,
   // "het been": the leg, pointed out from the hip to the ankle.
   'w.been': () => (
-    <Legs bare={SKIN.amina[0]}>
+    <Legs skin={SKIN.amina}>
       <path d="M22 26V94M15 33L22 25L29 33M15 87L22 95L29 87" fill="none" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
     </Legs>
   ),
   // "de voet": a bare foot from the side.
   'w.voet': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={62} cy={98} rx={46} ry={4.4} />
-      <path d="M28 8H54V44Q56 58 70 66Q86 72 100 78Q110 82 108 91Q106 97 98 97H40Q22 98 22 82Q22 72 28 60Z" fill={SKIN.henk[0]} />
-      <path d="M28 8H36V60Q30 74 32 84Q36 92 50 92H108Q105 97 98 97H40Q22 98 22 82Q22 72 28 60Z" fill={SKIN.henk[1]} opacity=".6" />
-      <path d="M94 82Q98 85 97 90M87 80Q91 84 90 89" fill="none" stroke={SKIN.henk[1]} strokeWidth="2.6" />
-      <path d="M102 82Q107 84 106 88Q102 88 100 85Z" fill={PAL.white} opacity=".7" />
-      <path d="M26 8H56V22H26Z" fill={PAL.blue} /><path d="M26 17H56V24H26Z" fill={PAL.blueShade} />
+      <Ground cx={62} cy={99} rx={48} ry={4.4} />
+      {/* The foot from its inner side (25 December 2026): the heel, the ankle bone, the arch, the big toe with its
+          nail and the other toes behind it */}
+      {[[93, 85.6, 5], [89.4, 82.8, 4.8], [85.6, 80.6, 4.4]].map(([x, y, r]) => <circle key={x} cx={x + 3} cy={y} r={r} fill={SKIN.henk[1]} />)}
+      <Shade color={SKIN.henk[1]} opacity={0.85} at={[62, 100, 60, 10]}>
+        <path d="M27 6H53C53 24 52 38 57 48C63 58 76 65 88 74C94 78 104 80 109 86C113 92 110 97.6 103 98C97 98.4 92 97.4 86 96C78 93 68 89 58 92C50 95.6 42 98.6 33 98C22 97 17.6 89 19.6 79C22 68 29 58 28.6 44C28.4 30 27 18 27 6Z" fill={SKIN.henk[0]} />
+      </Shade>
+      <path className="pic-fine" d="M40 58Q46 54 50 59.6Q51.6 65 46.6 67M30 64Q27.4 72 27.6 80M62 60Q70 68 82 74M58 92Q68 85.6 80 90.6M94 80.4Q90.6 86 94 91" fill="none" stroke={SKIN.henk[1]} strokeWidth="1.7" />
+      <path d="M103.6 82.4Q109.6 85 110.4 90Q105.4 89.4 102.4 86.4Z" fill="#fbe6da" stroke={SKIN.henk[1]} strokeWidth=".7" />
+      <Shade color={PAL.blueShade} opacity={1} at={[58, 14, 9, 24]}><path d="M24 4H56V20Q40 25 24 20Z" fill={PAL.blue} /></Shade>
+      <path d="M24 16Q40 21 56 16V21Q40 26 24 21Z" fill={PAL.blueShade} />
     </g>
   ),
 
@@ -202,40 +223,12 @@ export default {
     </g>
   ),
   // "klein" (memory picture): a small box beside a big one, the arrow at the small one.
-  'w.klein': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M44 26H112V104H44Z" fill={PAL.mist} /><path d="M98 26H112V104H98Z" fill={PAL.line} opacity=".6" />
-      <path d="M10 82H32V104H10Z" fill={PAL.orange} /><path d="M26 82H32V104H26Z" fill={PAL.orangeShade} />
-      <path d="M21 48V70M13 62L21 71L29 62" fill="none" stroke={PAL.sky} strokeWidth="6" />
-    </g>
-  ),
+  'w.klein': klein,
   // "vuil": a shirt full of mud.
-  'w.vuil': () => (
-    <g strokeLinejoin="round">
-      <path d="M42 16Q60 30 78 16L112 36L100 60L86 53V106H34V53L20 60L8 36Z" fill={PAL.white} stroke={PAL.line} strokeWidth="2" />
-      <path d="M78 16L112 36L100 60L86 53V106H76V24Z" fill={PAL.paperShade} />
-      <path d="M44 48Q52 40 58 48Q68 44 68 54Q74 62 64 64Q58 72 50 66Q38 66 42 56Q38 50 44 48ZM62 82Q70 76 76 82Q84 84 78 92Q72 100 64 94Q54 92 62 82ZM22 40Q28 36 31 42Q32 49 25 48Q18 46 22 40ZM44 86Q50 84 50 90Q46 96 42 92Z" fill={PAL.brown} />
-      <circle cx="78" cy="68" r="3" fill={PAL.brown} /><circle cx="46" cy="76" r="2.4" fill={PAL.brown} /><circle cx="96" cy="44" r="3.4" fill={PAL.brown} />
-    </g>
-  ),
+  'w.vuil': vuil,
   // "dik" and "dun" (memory pictures): a thick and a thin book, the arrows measure it.
-  'w.dik': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={100} rx={44} ry={4} />
-      <path d="M12 34H84V98H18Q12 98 12 92Z" fill={PAL.red} /><path d="M20 42H84V90H20Z" fill={PAL.paper} />
-      <path d="M22 50H84M22 58H84M22 66H84M22 74H84M22 82H84" stroke={PAL.mist} strokeWidth="2" />
-      <path d="M12 34H86V42H20V90H86V98H18Q12 98 12 92Z" fill={PAL.red} /><path d="M12 60V92Q12 98 18 98H86V90H20V60Z" fill={PAL.redShade} />
-      <path d="M102 38V94M95 45L102 37L109 45M95 87L102 95L109 87" fill="none" stroke={PAL.sky} strokeWidth="5" />
-    </g>
-  ),
-  'w.dun': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={84} rx={44} ry={4} />
-      <path d="M12 70H86V82H16Q12 82 12 78Z" fill={PAL.blue} /><path d="M20 74H86V78H20Z" fill={PAL.white} /><path d="M12 78H86V82H16Q12 82 12 78Z" fill={PAL.blueShade} />
-      <path d="M102 40V62M95 55L102 63L109 55M102 112V90M95 97L102 89L109 97" fill="none" stroke={PAL.sky} strokeWidth="5" />
-    </g>
-  ),
+  'w.dik': dik,
+  'w.dun': dun,
 
   // The colours: the same splash of paint as the other colours.
   'w.wit': () => <Verfplas kleur="#ffffff" />,

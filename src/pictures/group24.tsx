@@ -1,3 +1,6 @@
+import { plukkar } from './echt/schuur';
+import { Huis, PANNEN, WIT } from './echt/huis';
+import { HandRug } from './handrug';
 import { Uitsnede } from './echt/gezicht';
 import { Kop } from './leven/kop';
 import { type JSX, type ReactNode } from 'react';
@@ -74,19 +77,8 @@ function Crate({ x, y, w, h, color = PAL.blue, shade = PAL.blueShade, children }
 }
 
 /** A simple house: wall, roof and door; (x, y) is the bottom-left corner, `w` wide. */
-function House({ x, y, w, wall = PAL.paper, roof = PAL.clay, roofShade = PAL.clayShade }: {
-  x: number; y: number; w: number; wall?: string; roof?: string; roofShade?: string;
-}) {
-  const h = w * 0.78;
-  return (
-    <g>
-      <rect x={x + 2} y={y - h} width={w - 4} height={h} fill={wall} />
-      <rect x={x + w * 0.62} y={y - h} width={w * 0.38 - 2} height={h} fill={PAL.paperShade} />
-      <path d={`M${x - 3} ${y - h + 2}L${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}Z`} fill={roof} stroke={roof} strokeWidth="3" strokeLinejoin="round" />
-      <path d={`M${x + w / 2} ${y - h - w * 0.5}L${x + w + 3} ${y - h + 2}H${x + w / 2}Z`} fill={roofShade} />
-      <rect x={x + w * 0.38} y={y - h * 0.55} width={w * 0.26} height={h * 0.55} rx="1.5" fill={PAL.wood} />
-    </g>
-  );
+function House({ x, y, w, grijs = false }: { x: number; y: number; w: number; grijs?: boolean }) {
+  return <Huis x={x + w / 2} y={y} s={w / 52} muur={WIT} dak={grijs ? ['#7d8a93', '#56626b'] : PANNEN} deur={PAL.wood} />;
 }
 
 /** A leafy young plant growing from (x, y) at the soil, `h` tall. */
@@ -588,7 +580,7 @@ export default {
   'w.verhuizen': () => (
     <g>
       <Ground cx={60} cy={106} rx={52} ry={4} />
-      <House x={10} y={104} w={30} wall={PAL.mist} roof={PAL.steel} roofShade={PAL.slate} />
+      <House x={10} y={104} w={30} grijs />
       <House x={80} y={104} w={30} />
       <CurveArrow from={[28, 44]} to={[94, 44]} bend={18} color={PAL.sky} width={7} head={12} />
       <Move kind="from" dx={-30} once>
@@ -676,12 +668,12 @@ export default {
         <path d="M10 59L14 64L18 59M96 59L100 64L104 59" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       </Move>
       <Move kind="from" dx={20} dy={4}>
-        <Tomato x={30} y={52} r={8} />
-        <Hand pose="hold" x={32} y={26} rotate={172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
+        <Tomato x={31} y={56} r={8.4} />
+        <HandRug pose="om" x={31} y={28} rotate={178} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       </Move>
       <Move kind="from" dx={-20} dy={4}>
-        <Tomato x={86} y={52} r={8} ripe={false} />
-        <Hand pose="hold" x={84} y={26} rotate={-172} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
+        <Tomato x={85} y={56} r={8.4} ripe={false} />
+        <HandRug pose="om" x={85} y={28} rotate={-178} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
       </Move>
     </g>
   ),
@@ -741,32 +733,7 @@ export default {
 
   // "de plukkar": the picking trolley — a trolley with crates, rolling on the heating pipes
   // Moves: the trolley rolls in along the pipes from the left and stops where it is drawn (once).
-  'w.plukkar': () => (
-    <g>
-      {/* The pipe rails */}
-      <path d="M6 100H114" stroke={PAL.mist} strokeWidth="6" strokeLinecap="round" />
-      <path d="M6 102H114" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <Move kind="from" dx={-36} once>
-      {/* Handle */}
-      <path d="M22 84V30H12" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      {/* Crates on the platform */}
-      <Crate x={28} y={58} w={36} h={24} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={40} y={54} r={6} />
-        <Tomato x={54} y={54} r={6} />
-      </Crate>
-      <Crate x={68} y={58} w={36} h={24} color={PAL.green} shade={PAL.greenShade} />
-      <Crate x={68} y={34} w={36} h={24} color={PAL.green} shade={PAL.greenShade}>
-        <Tomato x={82} y={30} r={6} />
-        <Tomato x={96} y={30} r={6} />
-      </Crate>
-      {/* Platform and wheels */}
-      <rect x="16" y="82" width="94" height="8" rx="3" fill={PAL.slate} />
-      <rect x="16" y="86" width="94" height="4" rx="2" fill={PAL.slateDark} />
-      {[30, 54, 78, 98].map((x) => <circle key={x} cx={x} cy={94} r="5.4" fill={PAL.slateDark} />)}
-      {[30, 54, 78, 98].map((x) => <circle key={x} cx={x} cy={94} r="2" fill={PAL.steel} />)}
-      </Move>
-    </g>
-  ),
+  'w.plukkar': plukkar,
 
   // "bukken": to bend down — the safe way (the owner's "go on", 5 November 2026; until then Amina
   // bent over at the waist with straight legs, the way that hurts your back): Amina, seen from the

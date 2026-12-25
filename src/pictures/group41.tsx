@@ -1,3 +1,4 @@
+import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
@@ -90,27 +91,7 @@ export default {
 
   // "de waterpas": the spirit level — a long blue bar; in the middle a green glass with the
   // bubble between two lines, a round glass at each end.
-  'w.waterpas': () => (
-    <g>
-      <Ground cx={60} cy={86} rx={50} ry={4} />
-      <rect x="10" y="42" width="100" height="38" rx="5" fill={PAL.blue} />
-      <rect x="10" y="68" width="100" height="12" rx="5" fill={PAL.blueShade} />
-      <rect x="10" y="66" width="100" height="6" fill={PAL.blueShade} />
-      {/* The middle glass */}
-      <rect x="40" y="46" width="40" height="20" rx="8" fill={PAL.lime} />
-      <path d="M52 47.5V64.5M68 47.5V64.5" stroke={PAL.greenShade} strokeWidth="2.4" />
-      {/* On the intro card the bubble comes to rest between the lines: level */}
-      <Move kind="from" dx={13}>
-        <ellipse cx="60" cy="56" rx="5.2" ry="5.8" fill={PAL.white} />
-      </Move>
-      {/* The end glasses */}
-      <circle cx="24" cy="56" r="7.5" fill={PAL.lime} />
-      <circle cx="96" cy="56" r="7.5" fill={PAL.lime} />
-      <circle cx="24" cy="54" r="2.8" fill={PAL.white} />
-      <circle cx="96" cy="54" r="2.8" fill={PAL.white} />
-      <Shine d="M15 46H34" color={PAL.blueLight} width={2.6} opacity={0.9} />
-    </g>
-  ),
+  'w.waterpas': waterpas,
 
   // "meten": to measure — a plank with the tape along it, a hand on the case, and a double
   // arrow over the length that is measured. On the intro card the case is pulled to the right and

@@ -79,6 +79,23 @@ learner has to know the sign on the wall. A new picture that is a sign goes in t
 **A new drawing keeps the movement of the old one**: the same `<Move>` with the same meaning (the bit of the
 drill still turns, the van still drives in).
 
+### Real proportions, real things (25 December 2026)
+
+The owner: "de voertuigen lijken teveel op speelgoed", "de trein lijkt een tram", "het hoofd iets groter, maar
+niet te veel", "de helm zit niet goed", "handen kloppen niet".
+
+- **Heads**: a little larger than life, no more: `HOOFD` in `leven/lijf.tsx` for grown-ups, 0.272 (toddler) and
+  0.255 (child) of the figure in `child.tsx`. A helmet sits on the head, its brim over the brow, never on top.
+- **Vehicles** keep the measures of the real ones (length against height, size of wheels and windows): use
+  `echt/voertuigen.tsx` (`Bus open` has its sliding door open), do not stretch one. The train is an intercity.
+- **Arms and hands**: a bare forearm is `Onderarm` (with `Mouw`), fingers round a handle are `Greep`, a hand seen
+  from its back (flat on something, or round an apple) is `HandRug`. The kit's `open` hand shows its palm.
+- **Things** come in 3D from their front corner. Ready ones: `echt/werkvloer.tsx` (conveyor, crane, load),
+  `loods.tsx` (pallets, dock door, control box, school), `snijden.tsx` (saws, garden machines, knife),
+  `klein.tsx`, `schuur.tsx`, `huisraad.tsx`, `leiding.tsx`; the racking is `Rek`, a house is `Huis`.
+- **First topics**: their things go in `echt/eerste.tsx`: `wordsFirst.ts` takes every file it touches as a whole.
+- `Clock` adds the minutes to the hour itself: half past eight is `hour={8} minute={30}`.
+
 ## Canvas
 
 - `viewBox="0 0 120 120"`, square. A picture is a function returning a `<g>…</g>`. `WordPicture` adds the `<svg>` and `aria-hidden`.

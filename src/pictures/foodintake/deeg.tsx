@@ -8,28 +8,24 @@ export default {
   // steel dough scraper beside it.
   'w.deeg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={54} ry={4} />
-      {/* The board */}
-      <path d="M6 96L18 70H114L102 96Z" fill={PAL.wood} />
-      <path d="M6 96H102V102H6Z" fill={PAL.woodShade} />
-      <path d="M102 96L114 70V76L102 102Z" fill={PAL.woodShade} />
-      <path d="M12 92Q30 84 60 88Q88 84 104 88L102 94H10Z" fill={PAL.paper} opacity=".85" />
-      {/* The dough */}
-      <g transform="translate(0 90) scale(1 1.36) translate(0 -90)">
-      <Shade color={DOUGH.shade} opacity={0.8} at={[108, 90, 30, 40]}>
-        <path d="M16 90C6 90 8 74 18 66C26 56 36 52 44 56C50 60 56 60 62 54C78 42 100 52 106 70C110 84 106 90 96 90Z" fill={DOUGH.base} />
+      <Ground cx={60} cy={108} rx={55} ry={4} />
+      {/* The floured board */}
+      <path d="M4 98L16 68H104L116 98Z" fill={PAL.wood} />
+      <path d="M4 98H116V105H4Z" fill={PAL.woodShade} />
+      <path d="M16 92Q14 78 34 74Q60 68 86 74Q106 78 104 92Q84 98 60 97Q34 98 16 92Z" fill="#f6efe2" opacity=".85" />
+      {/* The dough: one round, soft ball that gives way under the two hands (25 December 2026) */}
+      <path d="M22 90Q60 99 98 90Q92 97 60 97.4Q28 97 22 90Z" fill="#8a6a44" opacity=".35" />
+      <Shade color={DOUGH.shade} opacity={0.9} at={[84, 92, 40, 26]}>
+        <path d="M20 80C20 66 29 56 40 53C46 51.4 50 56 54.6 56.6Q60 57.4 65.4 56.6C70 56 74 51.4 80 53C91 56 100 66 100 80C100 90 84 94 60 94C36 94 20 90 20 80Z" fill={DOUGH.base} />
       </Shade>
-      <path d="M38 88Q60 92 84 88" fill="none" stroke={DOUGH.shade} strokeWidth="2" />
-      <Shine d="M16 74Q20 64 30 60" color={DOUGH.light} width={3.4} opacity={0.9} />
-      <g fill={PAL.white} opacity=".9">
-        <circle cx="74" cy="56" r="1.6" /><circle cx="84" cy="62" r="1.4" /><circle cx="70" cy="66" r="1.4" /><circle cx="92" cy="70" r="1.6" /><circle cx="28" cy="70" r="1.4" />
+      <path d="M52 60Q60 66 68 60M34 88Q58 92 84 88M46 70Q50 75 49 81M74 70Q70 75 71 81" fill="none" stroke={DOUGH.shade} strokeWidth="1.8" />
+      <Shine d="M25 78Q26 67 35 60" color={DOUGH.light} width={3.4} opacity={0.9} />
+      {/* The two hands kneading it: the heels in the dough, the fingers over its top */}
+      <Hand pose="side" x={22} y={27} rotate={146} scale={0.86} skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
+      <Hand pose="side" x={98} y={27} rotate={-146} scale={0.86} mirror skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
+      <g fill="#fff" opacity=".9">
+        <circle cx="28" cy="93" r="1.4" /><circle cx="92" cy="94" r="1.6" /><circle cx="102" cy="88" r="1.2" /><circle cx="18" cy="86" r="1.2" />
       </g>
-      </g>
-      {/* A hand kneading it: the flat hand pressing into its top */}
-      <Hand pose="side" x={14} y={26} rotate={114} scale={0.9} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
-      {/* The dough scraper */}
-      <path d="M96 78L108 74L110 84L98 88Z" fill={PAL.mist} />
-      <path d="M106 72L113 69L115 80L108 83Z" fill={PAL.slate} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

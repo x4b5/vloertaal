@@ -1,6 +1,6 @@
-import { useId, type JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
-import { boormachine } from './echt/gereedschap';
+import { accuboor, boormachine } from './echt/gereedschap';
+import { type JSX } from 'react';
+import { Ground, PAL, Shade, Shine, r1, type Pt } from './kit';
 
 /**
  * Word pictures, group 62 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -35,41 +35,6 @@ const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)},${r1(y)}`).join(' ');
 
 /** A darker step of steel, for the shade side of metal parts (reads on the dark card). */
 const STEEL_DARK = '#6b7680';
-
-/** The spiral of a drill bit: slanting dark lines over a grey bar from x0 to x1 (centre y). */
-const spiral = (x0: number, x1: number, y: number, h: number) => {
-  const lines: string[] = [];
-  for (let x = x0 + 4; x < x1 - 2; x += 6) lines.push(`M${x} ${y - h / 2 + 1}L${x + 3} ${y + h / 2 - 1}`);
-  return lines.join('');
-};
-
-/**
- * A drill's bit and steel chuck: the bit from x0 to the chuck at cx, centre line y.
- * On the intro card the bit turns: its grooves slide along the axis towards the chuck (four grooves
- * more are drawn under the chuck, out of the clip, to come in from the left); at rest they stand as drawn.
- */
-function BitAndChuck({ x0, cx, y }: { x0: number; cx: number; y: number }) {
-  const id = `bc-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  // The last groove as drawn at rest: the clip ends just past it, so the grooves after it stay hidden.
-  let last = x0 + 4;
-  while (last + 6 < cx - 2) last += 6;
-  return (
-    <g>
-      <rect x={x0} y={y - 3.5} width={cx - x0 + 4} height="7" rx="3" fill={PAL.steel} />
-      <clipPath id={id}>
-        <rect x={x0} y={y - 3.5} width={last + 4 - x0} height="7" />
-      </clipPath>
-      <g clipPath={`url(#${id})`}>
-        <Move kind="slow" dx={-24}>
-          <path d={spiral(x0, cx + 24, y, 7)} stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
-        </Move>
-      </g>
-      <rect x={cx} y={y - 10.5} width="16" height="21" rx="4" fill={PAL.steel} />
-      <rect x={cx} y={y - 10.5} width="16" height="6" rx="3" fill={PAL.mist} />
-      <path d={`M${cx + 5} ${y - 3}V${y + 8}M${cx + 10} ${y - 3}V${y + 8}`} stroke={STEEL_DARK} strokeWidth="1.8" strokeLinecap="round" />
-    </g>
-  );
-}
 
 /**
  * A six-sided end seen at a slant, centre (cx, cy), corner radius r, squeezed sideways by `squash`.
@@ -106,29 +71,7 @@ export default {
   // "de accuboor": the cordless drill — one orange drill with a short bit; the grip ends in a wide
   // orange foot with a grey battery clicked under it.
   // On the intro card the bit turns: its grooves run along it (BitAndChuck).
-  'w.accuboor': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={70} cy={105} rx={36} ry={4} />
-      <BitAndChuck x0={14} cx={30} y={40} />
-      {/* The grip and the trigger */}
-      <path d="M60 52H84L86 84H64Z" fill={PAL.orange} stroke={PAL.orange} strokeWidth="5" />
-      <path d="M77 52H84L86 84H80Z" fill={PAL.orangeShade} stroke={PAL.orangeShade} strokeWidth="3" />
-      <rect x="53" y="56" width="9" height="13" rx="4" fill={PAL.steel} />
-      {/* The battery under the foot: grey front, darker side, charge marks */}
-      <rect x="50" y="90" width="50" height="14" rx="2.5" fill={PAL.steel} />
-      <rect x="88" y="90" width="12" height="14" rx="2.5" fill={STEEL_DARK} />
-      <path d="M58 97.5H64M68 97.5H74M78 97.5H84" stroke={PAL.lime} strokeWidth="3.2" strokeLinecap="round" />
-      {/* The foot of the grip */}
-      <rect x="48" y="80" width="52" height="11" rx="4" fill={PAL.orange} />
-      <rect x="48" y="86.5" width="52" height="4.5" rx="2" fill={PAL.orangeShade} />
-      {/* The body */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[100, 54, 30, 9]}>
-        <path d="M44 31Q44 22 53 22H90Q104 22 104 38Q104 56 90 56H53Q44 56 44 48Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M84 30V46M91 30V46" stroke={PAL.orangeShade} strokeWidth="2.6" strokeLinecap="round" />
-      <Shine d="M50 28H76" color={PAL.white} width={3.5} opacity={0.55} />
-    </g>
-  ),
+  'w.accuboor': accuboor,
 
   // "de boormachine": the power drill with a cable — a long blue drill with a long bit and a narrow
   // grip without a battery; a thick grey cable drops from the grip and lies coiled on the floor.

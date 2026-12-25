@@ -1,3 +1,4 @@
+import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Box, Bubble, CalPage, Clock, Cross, CurveArrow, Dots, ExclaimMark, PAL, QuestionMark, Shine, Tick } from './kit';
 import { Bust } from './bust';
@@ -414,18 +415,9 @@ export default {
   ),
   // "te veel": over the line and over the top.
   'w.teveel': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <ellipse cx="60" cy="107" rx="50" ry="7" fill={PAL.sky} />
-      {/* The jug goes on pouring, and the glass is full */}
-      <path d="M60 0V34" stroke={PAL.sky} strokeWidth="9" />
-      <path d="M32 34H88L81 102Q80.6 106 77 106H43Q39.4 106 39 102Z" fill={PAL.sky} />
-      <path d="M88 34L81 102Q80.6 106 77 106H70L77 34Z" fill={PAL.skyShade} opacity=".45" />
-      <path d="M31 34L38 102Q38.4 106 42 106H78Q81.6 106 82 102L89 34" fill="none" stroke={PAL.white} strokeWidth="4" />
-      {/* Over the edge */}
-      <path d="M28 40Q26 30 40 30H80Q94 30 92 40Q90 44 86 38H34Q30 44 28 40Z" fill={PAL.ice} />
-      <path d="M28 38Q25 60 30 74M92 38Q96 66 91 92" fill="none" stroke={PAL.ice} strokeWidth="6" />
-      <path d="M22 84Q26 90 26 92.6A4 4 0 0 1 18 92.6Q18 90 22 84ZM104 58Q108 64 108 66.6A4 4 0 0 1 100 66.6Q100 64 104 58Z" fill={PAL.sky} />
-      <Shine d="M44 50L48 88" width={4} opacity={0.6} />
+    <g>
+      {straal()}
+      {Vol()}
     </g>
   ),
   // "meer": the same glass again, with more in it.

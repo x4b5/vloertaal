@@ -1,6 +1,6 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
@@ -326,8 +326,8 @@ export default {
   'w.examen': () => (
     <g>
       <g transform="translate(-6 -15) scale(1.15)">
-        <Bust who="amina" x={46} y={82} scale={0.58} expr="thinking" />
-        {/* The desk, the test paper flat on it, her arm from the shoulder, the hand writing */}
+        {/* The desk, the test paper flat on it, her arm from the shoulder, the elbow on the desk, the hand writing */}
+        <Bust who="amina" x={46} y={82} scale={0.58} emotion="serious" gaze={[-0.4, 1]} reach={[{ side: 'r', x: 71, y: 79.4, rotate: -70, scale: 0.44, elbow: [85, 74], keep: true, under: <>
         <Voorkant x0={10} x1={110} y={90} floor={109} />
         <rect x={6} y={86} width={108} height={7} rx="3" fill={PAL.cardShade} />
         <rect x={6} y={73} width={108} height={16} rx="3" fill={PAL.card} />
@@ -336,9 +336,7 @@ export default {
         <path d="M31 78.6L32.6 80.2L36 76.8" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
         <path d="M39 78.6H62M39 83.4H50" stroke={PAL.line} strokeWidth="2" />
         <rect x="28.4" y="81.6" width="4" height="3.6" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.3" />
-        <path d={limb([60.6, 62], [79, 77], 11.6, 9.6)} fill={PAL.greenShade} />
-        <circle cx="79.6" cy="77" r="4.9" fill={PAL.greenShade} />
-        <WritingHand x={50} y={83.6} scale={0.4} rotate={-18} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={26} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+        </>, ownHand: <WritingHand x={46} y={82.4} scale={0.4} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={13} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} /> }]} />
       </g>
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />

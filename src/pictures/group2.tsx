@@ -1,5 +1,6 @@
+import { langzaam } from './echt/eerste';
 import type { JSX } from 'react';
-import { Handshake } from './handen';
+import { Greep } from './greep';
 import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
@@ -13,8 +14,8 @@ export default {
   'w.begrijpniet': () => (
     <g>
       <Bust who="amina" x={56} y={122} scale={0.62} emotion="confused" reach={[
-        { side: 'l', pose: 'side', x: 21, y: 103, rotate: -64, scale: 0.46, mirror: true, elbow: [30, 119] },
-        { side: 'r', pose: 'side', x: 91, y: 103, rotate: 64, scale: 0.46, elbow: [82, 119] },
+        { side: 'l', pose: 'side', x: 15, y: 93, rotate: -58, scale: 0.5, mirror: true, elbow: [27, 113] },
+        { side: 'r', pose: 'side', x: 97, y: 93, rotate: 58, scale: 0.5, elbow: [85, 113] },
       ]} tilt={9} bold />
       <Bubble x={68} y={5} w={44} h={36} tail="left">
         <QuestionMark x={90} y={23} size={27} color={PAL.sky} />
@@ -39,27 +40,7 @@ export default {
   // "langzaam": slowly — a snail creeping along the floor. On the intro card (docs/tekenstijl.md
   // "Beweging") it creeps a little way in 2 s: the same slide as the shoe of "snel", four times
   // slower. (Both keep their own still picture, so the two stay apart in a picture choice.)
-  'w.langzaam': () => (
-    <g>
-      <Ground cx={58} cy={100} rx={44} ry={4.5} />
-      <Move kind="slow" dx={-20}>
-        {/* Body with two eye stalks */}
-        <path d="M12 100Q12 90 24 90H84Q94 90 98 80L102 66Q104 60 109 62Q113 64 111 70L106 92Q104 100 94 100Z" fill={PAL.lime} />
-        <path d="M100 66L94 48M106 64L108 46" stroke={PAL.lime} strokeWidth="4" strokeLinecap="round" />
-        <circle cx="94" cy="47" r="5.4" fill={PAL.lime} />
-        <circle cx="108" cy="45" r="5.4" fill={PAL.lime} />
-        <circle cx="95" cy="47" r="3" fill={PAL.ink} />
-        <circle cx="109" cy="45" r="3" fill={PAL.ink} />
-        <path d="M18 99H100" stroke={PAL.leaf} strokeWidth="2.4" strokeLinecap="round" />
-        {/* Shell */}
-        <Shade color={PAL.cardDark} opacity={1} at={[90, 72, 18, 36]}>
-          <circle cx="58" cy="62" r="30" fill={PAL.card} />
-        </Shade>
-        <path d="M58 62m0 -5a5 5 0 1 1 -5 5a11 11 0 0 1 11 -11a17 17 0 0 1 17 17a23 23 0 0 1 -23 23" fill="none" stroke={PAL.cardShade} strokeWidth="4.5" strokeLinecap="round" />
-        <Shine d="M36 52Q40 40 52 35" width={4} />
-      </Move>
-    </g>
-  ),
+  'w.langzaam': langzaam,
 
   // "helpen": to help — someone helps someone up: Amina sits low on the floor and reaches up, Bram
   // stands over her and takes her hand; their hands meet in the middle (round 8, the owner, 20 December
@@ -73,13 +54,13 @@ export default {
       {/* Bram bends to her, so his arm keeps its own length */}
       <Pose who="bram" x={97} y={65.4} s={1.04} left lean={24} expr="pleased" gaze={[1, 0.8]}
         near={[[6.6, 21], [4.4, 40.6]]} far={[[-4, 21.4], [-9.6, 39.6]]} farFoot={4}
-        nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
+        hand={false} nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
       <Move kind="turn" turn={-3} at={[28, 108]} once>
         <Pose who="amina" x={28} y={104.6} lean={-3} tilt={4} s={1} expr="neutral" gaze={[1, -1]} thighFront
           far={[[15, 0], [30, 3.4]]} farFoot={-62} near={[[15.6, -15.4], [19.4, 3]]}
-          farArm={[[-14.6, -13], [-16.4, 0.6]]} nearArm={[[17, -20.4], [22, -28.4]]} />
-        {/* Their hands clasped: the kit's handshake, turned up the line from her elbow to his hand */}
-        <Handshake x={53.4} y={71.4} s={0.33} rotate={-46} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.greenShade, '#2a5e38']} rightSleeve={[PAL.blue, PAL.blueShade]} />
+          farArm={[[-14.6, -13], [-16.4, 0.6]]} hand={false} nearArm={[[17, -20.4], [22, -28.4]]} />
+        {/* Their hands hold each other, from her wrist to his */}
+        <Greep from={[50.6, 76.6]} to={[60.4, 66.6]} left={SKIN.amina} right={SKIN.bram} />
       </Move>
     </g>
   ),

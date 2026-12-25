@@ -161,7 +161,26 @@ export default {
   // small paper held between them: both look at it.
   'w.meekijken': () => (
     <g>
-      <Bust who="amina" x={34} y={124} scale={0.62} tilt={14} expr="thinking" reach={[{ side: 'l', pose: 'pinch', x: 37.1, y: 115.5, rotate: 52, scale: 0.42, elbow: [12, 122], mirror: true }]} />
+      <Bust
+        who="amina"
+        x={34}
+        y={124}
+        scale={0.62}
+        tilt={14}
+        expr="thinking"
+        reach={[
+          {
+            side: 'l',
+            pose: 'pinch',
+            x: 37.1,
+            y: 115.5,
+            rotate: 52,
+            scale: 0.42,
+            elbow: [12, 122],
+            mirror: true,
+          },
+        ]}
+      />
       {/* The sheet between them: each holds an edge, both look at it */}
       <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], under: (
         <g transform="rotate(-4 60 96)">
@@ -451,12 +470,19 @@ export default {
   'w.garage': () => (
     <g>
       <Ground cx={60} cy={106} rx={52} ry={5} />
-      {/* The garage: a roof and the roller door behind the car */}
-      <path d="M10 48L60 20L110 48V104H10Z" fill={PAL.paperShade} />
-      <path d="M10 48L60 20L110 48" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" />
-      <rect x="24" y="50" width="72" height="54" fill={PAL.mist} />
-      {[58, 66, 74].map((y) => <path key={y} d={`M24 ${y}H96`} stroke={PAL.line} strokeWidth="2.2" />)}
-      <Auto kleur={PAL.red} x={60} y={107} s={0.8} />
+      {/* The garage from its front corner: the gable with the open door, the side and the tiled roof; inside the
+          roller door half up under the ceiling, a shelf and a lamp */}
+      <path d="M92 46L112 42V96L92 104Z" fill="#a39c90" />
+      <path d="M50 14L74 10L117 41L93 47Z" fill="#465159" />
+      <path d="M57 13L100 45.2M64 12L107 43.4" stroke="#2b343a" strokeWidth="1.2" />
+      <path d="M8 47L50 16L92 47V104H8Z" fill="#e9e3d8" />
+      <path d="M4 49.6L50 15L96 49.6" fill="none" stroke="#2b343a" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" />
+      <path d="M15 54H85V104H15Z" fill="#2b343a" />
+      <path d="M20 66H80V100H20Z" fill="#4d565d" />
+      <path d="M22 72H40M22 78H38M66 72H78" stroke="#8d979e" strokeWidth="2.4" />
+      <path d="M15 54H85V66H15Z" fill="#c3ccd2" />
+      <path d="M15 58H85M15 62H85" stroke="#8d979e" strokeWidth="1.3" />
+      <Auto kleur="#b92a21" x={57} y={109} s={0.78} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

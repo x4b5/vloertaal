@@ -1,3 +1,4 @@
+import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
 import { lassen } from './echt/vuur';
 import { Arrow, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, r1, type Pt } from './kit';
@@ -40,21 +41,6 @@ function Dim({ from, to, color, width, head }: { from: Pt; to: Pt; color: string
       <polygon points={tip(to, 1)} fill={color} stroke={color} strokeWidth={width * 0.4} strokeLinejoin="round" />
       <polygon points={tip(from, -1)} fill={color} stroke={color} strokeWidth={width * 0.4} strokeLinejoin="round" />
     </g>
-  );
-}
-
-/** A rising heat wave: a wavy line from (x, y) up over `h` units. */
-function Wave({ x, y, h, color, opacity = 1 }: { x: number; y: number; h: number; color: string; opacity?: number }) {
-  const q = h / 4;
-  return (
-    <path
-      d={`M${x} ${y}Q${x - 6} ${y - q} ${x} ${y - 2 * q}Q${x + 6} ${y - 3 * q} ${x} ${y - h}`}
-      fill="none"
-      stroke={color}
-      strokeWidth="4.5"
-      strokeLinecap="round"
-      opacity={opacity}
-    />
   );
 }
 
@@ -243,27 +229,7 @@ export default {
 
   // "afkoelen": to cool down — a hot mug with the last thin wisps of steam, and beside it a thermometer
   // whose column has gone down from the red top to the blue bottom, a blue arrow down beside it.
-  'w.afkoelen': () => (
-    <g>
-      <Ground cx={40} cy={102} rx={30} ry={4} />
-      {/* The mug */}
-      <path d="M58 62H70Q80 62 80 74Q80 86 68 86" fill="none" stroke={PAL.mist} strokeWidth="6" />
-      <Shade color={PAL.paperShade} opacity={1} at={[64, 82, 10, 26]}>
-        <path d="M16 56H62L58 96Q57 101 52 101H26Q21 101 20 96Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M16 56H62" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <path d="M22 62H54" stroke={PAL.brown} strokeWidth="4" strokeLinecap="round" />
-      <Wave x={30} y={46} h={22} color={PAL.line} opacity={0.8} />
-      <Wave x={46} y={46} h={14} color={PAL.line} opacity={0.6} />
-      {/* The thermometer, the column low and blue */}
-      <rect x="84" y="12" width="12" height="76" rx="6" fill={PAL.paper} stroke={PAL.line} strokeWidth="2" />
-      <circle cx="90" cy="94" r="10" fill={PAL.sky} />
-      <rect x="87" y="60" width="6" height="30" rx="2" fill={PAL.sky} />
-      <rect x="87" y="18" width="6" height="14" rx="2" fill={PAL.redLight} />
-      <path d="M96 24H100M96 40H100M96 56H100M96 72H100" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <Arrow from={[108, 30]} to={[108, 82]} color={PAL.sky} width={6} head={11} />
-    </g>
-  ),
+  'w.afkoelen': afkoelen,
 
   // "de brandwond": the burn, a wound from heat — an open hand with a red patch on the palm and
   // short red lines next to it (it hurts). No blood, no blister.

@@ -1,3 +1,4 @@
+import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
 import { Pose } from './poses';
@@ -259,36 +260,26 @@ const pictures: Record<string, () => JSX.Element> = {
   // On the intro card the cloth wipes along the shelf from the left, then the dust puffs show.
   'w.stoffen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The wall shelf on two brackets, a jar at its far end */}
-      <rect x="6" y="74" width="108" height="9" rx="1.6" fill={PAL.wood} />
-      <rect x="6" y="80" width="108" height="3" fill={PAL.woodShade} />
-      <path d="M18 83V96H28" fill="none" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M102 83V96H92" fill="none" stroke={PAL.steel} strokeWidth="4" />
-      <rect x="96" y="52" width="14" height="22" rx="2" fill={PAL.sky} />
-      <rect x="96" y="50" width="14" height="5" rx="1.4" fill={PAL.slate} />
-      {/* The dust lying ahead of the cloth, the clean shine behind it */}
-      <rect x="66" y="72" width="28" height="3.4" rx="1.4" fill={PAL.steel} />
-      <g fill={PAL.steel}>
-        <circle cx="72" cy="71.4" r="1.4" />
-        <circle cx="84" cy="71.6" r="1.2" />
-      </g>
-      <path d="M10 76.6H34" stroke={PAL.white} strokeWidth="2" />
-      <Sparkle x={20} y={66} r={6} color={PAL.white} />
-      {/* Dust puffs */}
+      {TafelLeeg()}
+      {/* The dust lying ahead of the cloth, and what flies up */}
+      <path d="M66 50L98 56L88 66L62 61Z" fill="#cfd2cf" opacity=".85" />
       <Move kind="show">
-        <g fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4">
-          <circle cx="74" cy="62" r="6" />
-          <circle cx="82" cy="50" r="4.6" />
-          <circle cx="72" cy="44" r="3.6" />
-          <circle cx="88" cy="64" r="3.4" />
+        <g fill="#b9c0c0" opacity=".8">
+          <circle cx="74" cy="46" r="4.6" />
+          <circle cx="82" cy="38" r="3.4" />
+          <circle cx="76" cy="30" r="2.6" />
+          <circle cx="90" cy="47" r="3" />
+          <circle cx="92" cy="33" r="1.8" />
         </g>
       </Move>
-      <Move kind="from" dx={-22}>
+      <Move kind="from" dx={-20} dy={-5}>
+        <g transform="translate(4 -12)">
         {/* The cloth, bunched on the shelf under the hand */}
         <path d="M36 74Q34 64 42 60Q50 56 58 60Q66 62 64 74Z" fill={PAL.yellow} />
         <path d="M56 60Q66 62 64 74H56Q60 66 56 60Z" fill={PAL.yellowShade} />
         <path d="M42 68Q48 64 54 68" fill="none" stroke={PAL.yellowShade} strokeWidth="2" />
         <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
+        </g>
       </Move>
     </g>
   ),

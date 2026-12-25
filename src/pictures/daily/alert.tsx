@@ -1,6 +1,8 @@
+import { deken } from '../echt/huisraad';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Arrow, Ground, Motion, PAL } from '../kit';
+import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
 
 /** Rows of waves over the bottom of the card, from y down. */
@@ -87,8 +89,8 @@ export default {
   'w.overstroming': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" />
-      <House x={48} y={104} w={78} />
-      <path d="M82 76Q84 62 92 62H102Q110 64 112 76V90H78V80Z" fill={PAL.red} /><path d="M88 75L91 66H98V75ZM101 66Q106 67 108 75H101Z" fill={PAL.ice} />
+      <House x={46} y={104} w={68} />
+      <Auto kleur="#b92a21" x={92} y={94} s={0.5} spiegel />
       <Water y={80} />
     </g>
   ),
@@ -134,17 +136,7 @@ export default {
   ),
 
   // "de deken": the blanket — a thick woollen checked blanket, folded, with its fringe hanging down.
-  'w.deken': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={50} ry={4} />
-      {[84, 64].map((y) => (
-        <g key={y}><path d={`M16 ${y}H98Q110 ${y} 110 ${y + 10}T98 ${y + 20}H16Z`} fill={PAL.blueShade} /><path d={`M16 ${y}H98Q106 ${y} 108 ${y + 6}H16Z`} fill={PAL.blue} /><path d={`M16 ${y + 13}H102`} stroke={PAL.navy} strokeWidth="2" /></g>
-      ))}
-      <path d="M16 32H98Q110 32 110 44Q110 64 98 64H16Z" fill={PAL.blue} /><path d="M98 32Q110 32 110 44Q110 64 98 64H92V32Z" fill={PAL.blueShade} />
-      <path d="M30 32V64M50 32V64M70 32V64M16 42H108M16 54H108" stroke={PAL.yellowLight} strokeWidth="3.4" /><path d="M39 32V64M60 32V64M81 32V64M16 48H109" stroke={PAL.white} strokeWidth="1.6" />
-      <path d="M16 34H9M16 41H8M16 48H9M16 55H8M16 62H9" stroke={PAL.yellowLight} strokeWidth="2.6" />
-    </g>
-  ),
+  'w.deken': deken,
 
   // "houdbaar": that keeps for a long time (memory picture) — tins on a shelf, and one calendar leaf after
   // the other with a green tick: next year it is still good.

@@ -1,3 +1,4 @@
+import { Huis, PANNEN, WIT } from './echt/huis';
 import { Voorkant } from './zitten';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
@@ -89,21 +90,7 @@ function Sun({ cx, cy, r = 16 }: { cx: number; cy: number; r?: number }) {
 }
 
 /** A little house: clay roof, light wall, wooden door. (x, y) = middle of the bottom; `s` = scale (44 wide at 1). */
-function House({ x, y, s = 1, wall = PAL.paper, door = PAL.wood }: { x: number; y: number; s?: number; wall?: string; door?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="10" y="-52" width="8" height="16" rx="1.5" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[30, -18, 14, 30]}>
-        <rect x="-21" y="-32" width="42" height="32" rx="2" fill={wall} />
-      </Shade>
-      <path d="M-27 -29L0 -54L27 -29Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M0 -54L27 -29H0Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" strokeLinejoin="round" />
-      <rect x="-6" y="-19" width="12" height="19" rx="2" fill={door} />
-      <rect x="-17" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-      <rect x="9" y="-24" width="9" height="9" rx="1.5" fill={PAL.sky} />
-    </g>
-  );
-}
+const House = ({ x, y, s = 1, door = PAL.wood }: { x: number; y: number; s?: number; door?: string }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={door} />;
 
 /** A small person icon (head and shoulders, flat). */
 function PersonIcon({ x, y, s = 1, color = PAL.navy }: { x: number; y: number; s?: number; color?: string }) {

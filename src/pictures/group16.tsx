@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust, Figure } from './bust';
+import { Onderarm } from './onderarm';
 import { Pose } from './poses';
 import { alsEenTrein } from './echt/weg';
 
@@ -74,17 +75,18 @@ export default {
     <g>
       {/* He rolls up his sleeve: to work */}
       <Bust who="bram" x={50} y={124} scale={0.9} expr="pleased" reach={[
-        { side: 'r', x: 98, y: 60, rotate: 6, scale: 0.76, elbow: [95, 100], ownHand: (
+        { side: 'r', x: 97, y: 88, rotate: 2, scale: 0.8, elbow: [93, 109], keep: true, ownHand: (
           <>
-            <path d={limb([97.4, 66], [95.6, 88], 18.4, 18.4)} fill={SKIN.bram[0]} />
-            <path d={limb([98, 56], [98.6, 69], 10, 15)} fill={SKIN.bram[0]} />
-            <path d={limb([104.4, 70], [102.4, 86], 3.4, 4.6)} fill={SKIN.bram[1]} opacity=".7" />
-            <path d="M88.6 86.4Q96 90 104 87" fill="none" stroke={PAL.blueShade} strokeWidth="10" strokeLinecap="round" />
-            <path d="M88.6 84.8Q96 88.4 104 85.4" fill="none" stroke={PAL.blueLight} strokeWidth="6.4" strokeLinecap="round" />
-            <Hand pose="fist" x={98} y={60} rotate={6} scale={0.76} skin={SKIN.bram} />
+            <Onderarm from={[95.6, 94]} to={[98.6, 60]} pose="fist" bend={3} scale={0.72} skin={SKIN.bram} full={1.6} />
+            {/* The sleeve rolled up in two turns round the arm */}
+            <g strokeLinejoin="round">
+              <path d="M86 86.6Q96 91 106 87.4L105.6 95.4Q95.6 99.6 85.6 94.6Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="3" />
+              <path d="M86.6 82.4Q96.4 86.6 106 83L105.8 89.4Q96 93.4 86.2 88.8Z" fill={PAL.blueLight} stroke={PAL.blueLight} strokeWidth="3" />
+              <path className="pic-fine" d="M88 87.8Q96 91 104 88.4" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
+            </g>
           </>
         ) },
-        { side: 'l', pose: 'grip', x: 73, y: 93, rotate: 82, scale: 0.72, mirror: true, elbow: [27, 124] },
+        { side: 'l', pose: 'grip', x: 71, y: 96, rotate: 76, scale: 0.72, mirror: true, elbow: [27, 124] },
       ]} />
     </g>
   ),

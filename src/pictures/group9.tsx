@@ -1,3 +1,4 @@
+import { snijden } from './echt/snijden';
 import { Capuchon } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
@@ -448,35 +449,7 @@ export default {
 
   // "snijden": to cut — a knife slicing a carrot on a wooden board
   // On the intro card: the knife comes down into the carrot.
-  'w.snijden': () => (
-    <g>
-      <Ground cx={58} cy={104} rx={50} ry={4} />
-      {/* Board */}
-      <rect x="10" y="78" width="96" height="22" rx="7" fill={PAL.cardDark} transform="translate(0 4)" />
-      <rect x="10" y="78" width="96" height="22" rx="7" fill={PAL.card} />
-      <circle cx="98" cy="88" r="3.4" fill={PAL.cardDark} />
-      {/* Carrot: whole part and slices */}
-      <path d="M24 78Q24 70 32 70H58V84H32Q24 84 24 78Z" fill={PAL.orange} transform="translate(0 -4)" />
-      <path d="M22 72L12 64M22 76L10 74" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
-      <path d="M34 68V76M44 68V78" stroke={PAL.orangeShade} strokeWidth="1.6" strokeLinecap="round" />
-      <ellipse cx="74" cy="80" rx="4" ry="6.6" fill={PAL.orangeShade} />
-      <ellipse cx="73" cy="80" rx="4" ry="6.6" fill={PAL.orangeLight} />
-      <ellipse cx="86" cy="80" rx="4" ry="6.4" fill={PAL.orangeShade} />
-      <ellipse cx="85" cy="80" rx="4" ry="6.4" fill={PAL.orangeLight} />
-      {/* Knife: blade cutting down into the carrot */}
-      <Move kind="from" dy={-22}>
-      <g transform="rotate(-24 62 60)">
-        <path d="M58 76L60 24Q66 22 70 30L68 76Z" fill={PAL.mist} />
-        <path d="M66 76L68 32Q69 28 70 30L68 76Z" fill={PAL.steel} />
-        <rect x="56" y="74" width="14" height="5" rx="2" fill={PAL.slate} />
-        <rect x="57" y="78" width="12" height="28" rx="5" fill={PAL.ink} />
-        <circle cx="63" cy="86" r="1.6" fill={PAL.steel} />
-        <circle cx="63" cy="97" r="1.6" fill={PAL.steel} />
-      </g>
-      </Move>
-      <Arrow from={[96, 34]} to={[96, 60]} color={PAL.sky} width={6} head={10} />
-    </g>
-  ),
+  'w.snijden': snijden,
 
   // "de koelcel": the walk-in cold room — a heavy steel door with a big handle, a
   // snowflake sign and a thermometer far below zero

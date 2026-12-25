@@ -1,3 +1,5 @@
+import { houtbeitel } from './echt/klein';
+import { handzaag, kapzaag } from './echt/snijden';
 import type { JSX } from 'react';
 import { Move, PAL, Shine } from './kit';
 
@@ -49,48 +51,6 @@ const Part = ({ d, fill, edge }: { d: string; fill: string; edge: string }) => (
   </g>
 );
 
-/** Saw teeth hanging under the line y, from x0 to x1: `step` apart and `deep` long. */
-const teeth = (x0: number, x1: number, y: number, step: number, deep: number) => {
-  let d = `M${x0} ${y - 1}`;
-  for (let x = x0; x + step <= x1 + 0.01; x += step) d += `L${x + step * 0.35} ${y + deep}L${x + step} ${y}`;
-  return `${d}V${y - 1}Z`;
-};
-
-/** The colours of a saw handle: face, depth edge, light edge, rivets. */
-type Grip = [string, string, string, string];
-const WOOD_GRIP: Grip = [PAL.card, PAL.cardDark, WOOD_LIGHT, PAL.yellowShade];
-const ORANGE_GRIP: Grip = [PAL.orange, PAL.orangeShade, PAL.orangeLight, PAL.mist];
-
-/**
- * A closed saw handle: a grip with a slot for the fingers, a darker depth edge and two rivets at
- * the blade. (x, y) is its top-left corner.
- */
-function SawHandle({ x, y, w, h, grip }: { x: number; y: number; w: number; h: number; grip: Grip }) {
-  const [face, edge, light, rivet] = grip;
-  const outer = `M${x + 10} ${y}H${x + w - 4}Q${x + w} ${y} ${x + w} ${y + 4}V${y + h - 4}Q${x + w} ${y + h} ${x + w - 4} ${y + h}H${x + 10}Q${x} ${y + h} ${x} ${y + h - 10}V${y + 10}Q${x} ${y} ${x + 10} ${y}Z`;
-  const sx = x + 7;
-  const sw = w * 0.36;
-  const slot = `M${sx + 4} ${y + 9}H${sx + sw - 4}Q${sx + sw} ${y + 9} ${sx + sw} ${y + 13}V${y + h - 13}Q${sx + sw} ${y + h - 9} ${sx + sw - 4} ${y + h - 9}H${sx + 4}Q${sx} ${y + h - 9} ${sx} ${y + h - 13}V${y + 13}Q${sx} ${y + 9} ${sx + 4} ${y + 9}Z`;
-  return (
-    <g>
-      <path d={`${outer}${slot}`} fill={edge} fillRule="evenodd" transform={DEPTH} />
-      <path d={`${outer}${slot}`} fill={face} fillRule="evenodd" />
-      <circle cx={x + w - 6} cy={y + h * 0.3} r="2.6" fill={rivet} />
-      <circle cx={x + w - 6} cy={y + h * 0.7} r="2.6" fill={rivet} />
-      <Shine d={`M${x + 3.5} ${y + h - 12}V${y + 11}Q${x + 3.5} ${y + 4.5} ${x + 10} ${y + 4.5}`} color={light} width={2.6} opacity={0.9} />
-    </g>
-  );
-}
-
-/** The handsaw's blade: tall at the heel, running down to a narrow rounded tip. */
-const HANDSAW_BLADE = 'M34 36L106 60Q111 62 111 66V74H34Z';
-
-/** The chisel's handle: round and thick at the butt, narrowing to the steel ring. */
-const CHISEL_HANDLE = 'M21 50Q10 50 10 60Q10 70 21 70L46 66V54Z';
-
-/** The chisel's long narrow blade, square at the end. */
-const CHISEL_BLADE = 'M58 55.5H107Q109 55.5 109 57.5V62.5Q109 64.5 107 64.5H58Z';
-
 /** The plane's body: long and low, the toe and heel rounded off at the top. */
 const PLANE_BODY = 'M20 62H100Q106 62 106 68V86H12V70Q12 62 20 62Z';
 
@@ -114,60 +74,17 @@ export default {
   // "de handzaag": the handsaw — a long grey blade tapering from the heel to a narrow tip, big dark
   // teeth along the bottom, an orange closed handle, rising a little to the right. On the intro
   // card it saws once along its blade: a pull back, then a push forward (as "zagen").
-  'w.handzaag': () => (
-    <g transform="translate(60 60) rotate(-8) translate(-61 -58)">
-      <Move kind="from" dx={-22}>
-      <Move kind="then" dx={22}>
-      {/* The big teeth, then the blade on its dark depth edge */}
-      <path d={teeth(36, 111, 74, 7.5, 8)} fill={STEEL_DARK} />
-      <Part d={HANDSAW_BLADE} fill={PAL.steel} edge={STEEL_DARK} />
-      <Shine d="M44 43L96 60" width={3} opacity={0.6} />
-      <SawHandle x={10} y={36} w={27} h={42} grip={ORANGE_GRIP} />
-      </Move>
-      </Move>
-    </g>
-  ),
+  'w.handzaag': handzaag,
 
   // "de kapzaag": the tenon saw — a short, deep, straight grey blade with a yellow brass strip along
   // its back, fine dark teeth along the whole bottom and a wooden closed handle, lying level. On
   // the intro card it saws once: a pull back, then a push forward.
-  'w.kapzaag': () => (
-    <g transform="translate(0 -2)">
-      <Move kind="from" dx={-20}>
-      <Move kind="then" dx={20}>
-      {/* The deep square blade on its dark depth edge, then its fine teeth */}
-      <Part d="M40 46H102Q104 46 104 48V80H40Z" fill={PAL.steel} edge={STEEL_DARK} />
-      <path d={teeth(40, 104, 80, 6.4, 8)} fill={STEEL_DARK} />
-      <Shine d="M50 56H92" width={3} opacity={0.55} />
-      {/* The brass strip along the whole back */}
-      <Part d="M38 39H104Q107 39 107 42V48H38Z" fill={PAL.yellow} edge={PAL.yellowShade} />
-      <Shine d="M46 42.5H90" color={PAL.yellowShine} width={2.2} opacity={0.9} />
-      <SawHandle x={12} y={38} w={30} h={46} grip={WOOD_GRIP} />
-      </Move>
-      </Move>
-    </g>
-  ),
+  'w.kapzaag': kapzaag,
 
   // "de houtbeitel": the wood chisel — a long wooden handle, a steel ring, a short neck and a long,
   // narrow steel blade (narrower than the handle) ending in a light bevel and a white cutting edge,
   // rising to the right. On the intro card it is pushed forward along its blade, as it cuts.
-  'w.houtbeitel': () => (
-    <g transform="rotate(-20 60 60)">
-      <Move kind="from" dx={-22}>
-      {/* The handle, thick at the butt and narrowing to the ring */}
-      <Part d={CHISEL_HANDLE} fill={PAL.wood} edge={PAL.cardDark} />
-      <Shine d="M17 55.5Q21 54 31 53.6" color={WOOD_LIGHT} width={2.6} opacity={0.9} />
-      {/* The steel ring and the short neck */}
-      <Part d="M45 53.5H52Q54 53.5 54 55.5V64.5Q54 66.5 52 66.5H45Z" fill={PAL.steel} edge={STEEL_DARK} />
-      <rect x="53" y="57.5" width="6" height="5" fill={STEEL_DARK} />
-      {/* The long narrow blade, its light bevel and the white cutting edge */}
-      <Part d={CHISEL_BLADE} fill={PAL.steel} edge={STEEL_DARK} />
-      <path d="M97 55.5H107Q109 55.5 109 57.5V62.5Q109 64.5 107 64.5H97Z" fill={PAL.mist} />
-      <path d="M108.2 57.5V62.5" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
-      <Shine d="M62 58H92" width={2} opacity={0.6} />
-      </Move>
-    </g>
-  ),
+  'w.houtbeitel': houtbeitel,
 
   // "de handschaaf": the hand plane — a long, low red body on a dark sole, a wooden handle leaning
   // back at the rear, the steel iron leaning back in the middle, a round wooden knob at the front.

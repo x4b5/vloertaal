@@ -1,6 +1,9 @@
+import { peerAan, peerUit } from './echt/snijden';
+import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Pose } from './poses';
+import { Arrow, Box, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -172,11 +175,7 @@ export default {
       <Hand pose="side" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <Move kind="from" dx={-22} once>
         <Hand pose="side" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
-        <Shade color={PAL.yellowShade} opacity={1} at={[50, 49, 8, 20]}>
-          <circle cx="38" cy="49" r="15" fill={PAL.yellow} />
-        </Shade>
-        <circle cx="38" cy="49" r="6" fill={PAL.card} />
-        <Shine d="M27 45A12 12 0 0 1 34 38" color={PAL.yellowShine} width={3} opacity={1} />
+        <Box x={24} y={40} w={24} h={21} depth={8} />
       </Move>
       <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />
     </g>
@@ -223,20 +222,14 @@ export default {
   // Once and slowly (a lamp goes on: it happens once).
   'w.aanzetten': () => (
     <g>
-      <path d="M36 4V16" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <rect x="27" y="14" width="18" height="12" rx="1.6" fill={PAL.slate} />
-      <circle cx="36" cy="44" r="21" fill={PAL.mist} />
-      <Move kind="show" once>
-        <Shade color={PAL.yellowShade} opacity={0.8} at={[56, 46, 10, 26]}>
-          <circle cx="36" cy="44" r="21" fill={PAL.yellow} />
-        </Shade>
-        <Shine d="M22 44A14 14 0 0 1 30 31" color={PAL.yellowShine} width={4} opacity={1} />
-        <Motion x={36} y={44} dir={90} spread={200} n={5} len={9} gap={27} color={PAL.yellowShade} width={4} />
-      </Move>
-      <rect x="46" y="62" width="38" height="50" rx="2" fill={PAL.steel} />
-      <rect x="46" y="58" width="38" height="50" rx="2" fill={PAL.mist} />
+      {peerUit()}
+      <Move kind="show" once>{peerAan()}</Move>
+      <rect x="47.4" y="60" width="38" height="50" rx="3" fill="#8f999f" />
+      <rect x="46" y="58" width="38" height="50" rx="3" fill="#eef1f2" stroke="#aeb7bc" strokeWidth="1" />
       <rect x="55" y="66" width="20" height="34" rx="1.6" fill={PAL.slate} />
-      <rect x="55" y="66" width="20" height="17" rx="1.6" fill={PAL.leaf} />
+      <path d="M55 67.6Q55 66 56.6 66H73.4Q75 66 75 67.6V83H55Z" fill="#f7f9fa" />
+      <path d="M55 83H75V98.4Q75 100 73.4 100H56.6Q55 100 55 98.4Z" fill="#c3cbd0" />
+      <circle cx="65" cy="93" r="1.5" fill={PAL.leaf} />
       <Move kind="from" dx={22}>
         {/* The index finger on the switch, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={104.9} y={82.6} rotate={-84} scale={0.86} skin={SKIN.henk} sleeve={NAVY} mirror />
@@ -279,7 +272,7 @@ export default {
         <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
       </Move>
       {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
-      <Hand pose="open" x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
+      <HandRug x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -347,21 +340,20 @@ export default {
    * l.fillempty: push, pull, fill
    * ------------------------------------------------------------------------------------- */
 
-  // "duwen": to push — a flat hand against a cardboard box; the arrow goes away from the hand.
-  // On the intro card the hand pushes the box to the right.
+  // "duwen": to push — Bram leans into a big box with both arms and walks it forward; the arrow goes his way
+  // (25 December 2026: a loose hand against a box had its wrist beside its sleeve).
+  // On the intro card he pushes the box to the right.
   'w.duwen': () => (
     <g>
-      <Move kind="slow" dx={-24}>
-        <Ground cx={74} cy={105} rx={32} ry={4} />
-        <Box x={54} y={52} w={40} h={52} depth={11} />
-        {/* The flat hand seen from the side (5 December 2026, pose "side"), the palm on the box, the
-            forearm level with the floor: the wrist is bent back as in a real push */}
-        <path d="M-4 89H34V104H-4Z" fill={NAVY[0]} />
-        <path d="M37 90.5L47 92V103L37 102.5Z" fill={SKIN.henk[0]} />
-        <rect x="31" y="87.5" width="9" height="18" rx="3" fill={NAVY[1]} />
-        <Hand pose="side" x={46.8} y={99} scale={0.9} skin={SKIN.henk} />
+      <Move kind="slow" dx={-14}>
+        <Ground cx={62} cy={108} rx={54} ry={4} />
+        <Box x={69} y={42} w={36} h={65} depth={10} />
+        <Pose who="bram" x={36} y={65} s={0.94} lean={30} tilt={-6} expr="neutral" gaze={[1, 0]}
+          near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
+          hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]} />
+        <Hand pose="side" x={65.4} y={51.6} rotate={6} scale={0.3} skin={SKIN.bram} />
       </Move>
-      <Arrow from={[52, 24]} to={[104, 24]} color={PAL.sky} />
+      <Arrow from={[68, 16]} to={[112, 16]} color={PAL.sky} />
     </g>
   ),
 

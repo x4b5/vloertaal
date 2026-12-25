@@ -24,9 +24,11 @@ export interface RekSoort {
   vol?: boolean;
   /** How long it is: 330 is the whole card. */
   lang?: number;
+  /** The place on the left of the middle level: ringed in blue, or empty with a dashed ring. */
+  vak?: 'kies' | 'leeg';
 }
 const NIVEAUS = [268, 142, 16];
-function rekArt(p: Teken, { dozen = [0, 1, 2], vol = true, lang: L = 330 }: RekSoort): void {
+function rekArt(p: Teken, { dozen = [0, 1, 2], vol = true, lang: L = 330, vak }: RekSoort): void {
   const B = 120;
   const r = kijk(L, B, 390, { hoek: 28, neer: 9, ver: 2000 }, [8, 472, 424]);
   grond(p, r, L / 2, B / 2, L * 0.58, 34);
@@ -51,7 +53,7 @@ function rekArt(p: Teken, { dozen = [0, 1, 2], vol = true, lang: L = 330 }: RekS
       if (vol) {
         const h = [84, 66, 88][i];
         const m = L / 2;
-        doos(p, r, 26, 16, z + 18, m - 40, 88, h, i === 1 ? '#dcae78' : undefined);
+        if (vak !== 'leeg' || i !== 1) doos(p, r, 26, 16, z + 18, m - 40, 88, h, i === 1 ? '#dcae78' : undefined);
         doos(p, r, m + 6, 16, z + 18, m - 42, 88, h - [14, -14, 22][i], i === 1 ? undefined : '#c99258');
       } else doos(p, r, L / 2 - 56, 14, z + 18, 112, 90, 86);
     }
@@ -60,11 +62,15 @@ function rekArt(p: Teken, { dozen = [0, 1, 2], vol = true, lang: L = 330 }: RekS
   schoor(L - 4);
   staander(L - 18, 0);
   staander(0, 0);
+  if (vak) {
+    const [a, b, c, d] = [[14, 158], [L / 2 + 1, 158], [L / 2 + 1, 262], [14, 262]].map(([x, z]) => at(r(x, 0, z)));
+    p.l(`M${a}L${b}L${c}L${d}Z`, '#ffffff', 17).l(`M${a}L${b}L${c}L${d}Z`, vak === 'kies' ? '#1f86cf' : '#d5382c', 10, vak === 'kies' ? {} : { dash: '16 15' });
+  }
 }
 const rekken: Record<string, () => JSX.Element> = {};
 /** The rack, over the whole card; place it with a transform. */
 export function Rek(soort: RekSoort) {
-  const key = `rek${(soort.dozen ?? [0, 1, 2]).join('')}${soort.vol === false ? 'e' : 'v'}${soort.lang ?? ''}`;
+  const key = `rek${(soort.dozen ?? [0, 1, 2]).join('')}${soort.vol === false ? 'e' : 'v'}${soort.lang ?? ''}${soort.vak ?? ''}`;
   rekken[key] ??= teken(key, (p) => rekArt(p, soort));
   return rekken[key]();
 }

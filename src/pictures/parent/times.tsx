@@ -1,6 +1,7 @@
+import { School } from '../echt/loods';
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { Clock, Ground, PAL, SKIN, Shine, r1 } from '../kit';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 
@@ -12,25 +13,6 @@ const arc = (cx: number, cy: number, R: number, h0: number, h1: number) => {
   };
   const span = ((h1 - h0 + 12) % 12) || 12;
   return `M${pt(h0)}A${R} ${R} 0 ${span > 6 ? 1 : 0} 1 ${pt(h1)}`;
-};
-
-/** A small school building: flat blue roof, yellow walls, a red door; (x, y) bottom left, w wide. */
-const School = ({ x, y, w }: { x: number; y: number; w: number }) => {
-  const h = w * 0.62;
-  const win = w * 0.22;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={1} at={[x + w, y - h / 2, w * 0.22, h]}>
-        <rect x={x} y={y - h} width={w} height={h} rx="1.5" fill={PAL.yellow} />
-      </Shade>
-      <rect x={x - 3} y={y - h - 6} width={w + 6} height={8} rx="2" fill={PAL.sky} />
-      <rect x={x - 3} y={y - h} width={w + 6} height={2} fill={PAL.skyShade} />
-      <rect x={x + w * 0.09} y={y - h + w * 0.12} width={win} height={win * 0.85} rx="1.5" fill="#e3f5ff" />
-      <rect x={x + w * 0.69} y={y - h + w * 0.12} width={win} height={win * 0.85} rx="1.5" fill="#e3f5ff" />
-      <rect x={x + w * 0.39} y={y - h * 0.58} width={w * 0.22} height={h * 0.58} rx="1.5" fill={PAL.red} />
-      <rect x={x + w * 0.52} y={y - h * 0.58} width={w * 0.09} height={h * 0.58} fill={PAL.redShade} />
-    </g>
-  );
 };
 
 /** A school bag (backpack) hanging from a hook at (x, y). */
@@ -50,9 +32,9 @@ export default {
   'w.schooltijden': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={38} cy={105} rx={32} ry={4} />
-      <School x={10} y={104} w={50} />
-      <Clock cx={78} cy={46} r={32} hour={8.5} minute={30} rim={PAL.navyLight} rimShade={PAL.navy}
-        face={<path d={arc(78, 46, 32 * 0.72, 8.5, 3)} fill="none" stroke={PAL.orangeLight} strokeWidth={32 * 0.22} strokeLinecap="butt" />} />
+      <School x={2} y={105} w={74} />
+      <Clock cx={80} cy={42} r={30} hour={8} minute={30} rim={PAL.navyLight} rimShade={PAL.navy}
+        face={<path d={arc(80, 42, 30 * 0.72, 8.5, 3)} fill="none" stroke={PAL.orangeLight} strokeWidth={32 * 0.22} strokeLinecap="butt" />} />
     </g>
   ),
 

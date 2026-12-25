@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { TRUI } from '../leven/vreemde';
-import { Ground, Hand, SKIN, limb } from '../kit';
+import { ArmErbij } from '../handen';
+import { Ground, SKIN } from '../kit';
 import { StrangerBust } from '../bust';
 import { ZitHond } from '../echt/dieren';
 
@@ -13,11 +14,9 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={84} cy={106} rx={30} ry={4} />
       <StrangerBust x={36} y={126} scale={0.72} expr="pleased" trui={TRUI} />
-      <path d={limb([59.4, 107], [73, 113], 12.4, 11)} fill={TRUI[0]} />
       <ZitHond x={99} y={106} s={0.66} flip up />
-      {/* His hand on the dog's head */}
-      <path d={limb([73, 113], [78, 82], 10.6, 9)} fill={TRUI[0]} />
-      <Hand pose="side" x={79} y={79} rotate={74} scale={0.5} skin={SKIN.henk} sleeve={TRUI} arm={12} />
+      {/* His arm round to the dog, the hand on its neck */}
+      <ArmErbij from={[58, 107]} elbow={[63, 119]} to={[81, 95]} w={13.4} rotate={40} scale={0.5} skin={SKIN.henk} sleeve={TRUI} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

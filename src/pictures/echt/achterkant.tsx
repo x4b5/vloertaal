@@ -1,8 +1,8 @@
 import { Arrow, Move, PAL } from '../kit';
 import { Uitsnede } from './gezicht';
-import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
+import { bovenop, kijk, maten, voor, zij, type Plek } from './ruimte';
 import { at, blok, r1, teken, tint, type Plane, type Pt, type Teken } from './teken';
-import { AUTO_B, autoDak, autoInset, autoZij, bocht, GROND, schaduw, strook, VRACHT_B, vrachtZij, wielen } from './voertuigen';
+import { AUTO_B, autoDak, autoInset, autoMaat, autoZij, bocht, GROND, schaduw, strook, VRACHT_B, VRACHT_LANGER, vrachtZij, wielen } from './voertuigen';
 
 /**
  * Vehicles from their back corner: the back to the right. `x` still runs from the back to the front of
@@ -59,7 +59,10 @@ function autoAchter(p: Teken, r: Plek, kleur: string, { licht, plaat = 1 }: Acht
       p.l('M24 4L26 78Q50 80 74 78L76 4', tint(kleur, -0.55), 2, { o: 0.8 });
       p.p('M0 82Q50 80 100 82V100Q50 100 0 100Z', '#20272c').p('M66 92H82V98H66Z', '#8d989f');
       const [w, h] = [36 * plaat, 13 * plaat];
-      p.p(blok(50 - w / 2, 62 - h / 2, w, h, 2), '#f6c21c', { stroke: '#22292e', sw: 1.6 });
+      p.p(blok(50 - w / 2, 62 - h / 2, w, h, 2), '#f6c21c', {
+        stroke: '#22292e',
+        sw: 1.6,
+      });
       p.p(blok(50 - w / 2, 62 - h / 2, w * 0.1, h, 1), '#1f56a8');
       p.text(50 + w * 0.05, 62 + h * 0.24, h * 0.56, 'V-LT-24', '#1b1b1b', {}, 'middle', w * 0.78);
       for (const [a, b] of [
@@ -78,13 +81,13 @@ function autoAchter(p: Teken, r: Plek, kleur: string, { licht, plaat = 1 }: Acht
 
 const autoVanAchter = (id: string, kleur: string, o?: Achter, hoek = 40) =>
   teken(id, (p) => {
-    const r = om(kijk(476, AUTO_B, 206, { hoek, neer: 11, ver: 2000 }), 476);
+    const r = om(autoMaat(kijk(476, AUTO_B, 178, { hoek, neer: 10, ver: 2600 })), 476);
     schaduw(p, r, 476, AUTO_B);
     autoAchter(p, r, kleur, o);
   });
 
 /** The number of a car: its back, the yellow plate a good deal bigger than real, so it can be read. */
-export const kenteken = autoVanAchter('kenteken', '#d0352b', { plaat: 1.5 }, 66);
+export const kenteken = autoVanAchter('kenteken', '#b92a21', { plaat: 1.5 }, 66);
 
 /** The car from behind, for a road it drives away on. */
 export const autoWeg = autoVanAchter('autoWeg', '#2f78b4', undefined, 62);
@@ -94,20 +97,22 @@ export const achterlamp = () => (
   <Uitsnede x={82} y={68} zoom={2.1}>
     <rect x="0" y="0" width="120" height="120" fill="#33424c" />
     {lampAan()}
-    <Move kind="show" once>
-      <circle cx="80" cy="72" r="12" fill="#ff4a3a" opacity=".28" />
-      <circle cx="80" cy="72" r="8" fill="#ff4a3a" opacity=".3" />
-    </Move>
-    <Move kind="show">
-      <path d="M66 72H60M69 62L64 58M69 82L64 86" stroke="#ff6a55" strokeWidth="2.4" strokeLinecap="round" />
-    </Move>
+    <g transform="translate(3.2 4.2)">
+      <Move kind="show" once>
+        <circle cx="80" cy="72" r="12" fill="#ff4a3a" opacity=".28" />
+        <circle cx="80" cy="72" r="8" fill="#ff4a3a" opacity=".3" />
+      </Move>
+      <Move kind="show">
+        <path d="M66 72H60M69 62L64 58M69 82L64 86" stroke="#ff6a55" strokeWidth="2.4" strokeLinecap="round" />
+      </Move>
+    </g>
   </Uitsnede>
 );
 
 /** A parking space seen from a corner: the lines on the asphalt and a car between two of them. */
 export const parkeerplaats = teken('parkeerplaats', (p) => {
   const ruimte = kijk(600, 470, 60, { hoek: 38, neer: 20, ver: 1900 }, [4, 476, 440]);
-  const r: Plek = (x, y, z) => ruimte(540 - x, y + 140, z);
+  const r = autoMaat((x, y, z) => ruimte(540 - x, y + 140, z));
   const G = bovenop(r, 0);
   p.op(G, () => {
     p.p(blok(-56, -140, 592, 466, 20), p.lin(500, -140, 0, 320, [0, '#8b979f'], [1, '#5f6b73']));
@@ -115,7 +120,7 @@ export const parkeerplaats = teken('parkeerplaats', (p) => {
     p.p(blok(497, -130, 13, 446, 2), '#ffffff');
     p.gloed(238, 93, 300, 130, '#000000', 0.55);
   });
-  autoAchter(p, r, '#d0352b');
+  autoAchter(p, r, '#b92a21');
 });
 
 /** A solid box with tape, in the space of `r` with its front at `x + l`. */
@@ -144,6 +149,15 @@ export function pallet(p: Teken, r: Plek, x: number, y: number, z: number, l: nu
   doos(p, r, x, y, z + 16, l, b, 9, hout, false);
 }
 
+/** The space for a truck from behind: `l` long as drawn, with room in front (on the left) for its real length. */
+const ruim = (l: number, k: Parameters<typeof kijk>[3], plek: Parameters<typeof kijk>[4]): Plek => {
+  const r = kijk(l + VRACHT_LANGER, VRACHT_B, 278, k, plek);
+  return hoogte((x, y, z) => r(x + VRACHT_LANGER, y, z));
+};
+/** The real height and the real length of the truck, apart: what stands behind it has the first only. */
+const hoogte = (r: Plek): Plek => maten(r, { hoog: 0.81 });
+const lengte = (r: Plek): Plek => maten(r, { van: 14, tot: 314, lang: 1 + VRACHT_LANGER / 300 });
+
 /** How long the truck is in its side drawing. */
 const TRUCK = 456;
 interface Laad {
@@ -154,9 +168,9 @@ interface Laad {
   in?: (p: Teken, r: Plek) => void;
 }
 /** A truck from its back corner. `r` is the space with the back of the truck at x = `TRUCK - 14`. */
-function truckAchter(p: Teken, r: Plek, { cabine = '#d0352b', bak = '#e6ebee', op, in: lading }: Laad): void {
+function truckAchter(p: Teken, r: Plek, { cabine = '#b92a21', bak = '#e6ebee', op, in: lading }: Laad): void {
   const B = VRACHT_B;
-  const q = om(r, TRUCK);
+  const q = lengte(om(r, TRUCK));
   const X = TRUCK - 14;
   p.p(`M${at(q(446, 14, 26))}L${at(q(22, 14, 26))}L${at(q(22, B - 14, 26))}L${at(q(22, B - 14, 80))}L${at(q(446, 14, 80))}Z`, '#0c0f11');
   p.op(zij(q, GROND, B - 34), () => p.e(78, 376, 40, 40, '#0d1012').e(160, 376, 40, 40, '#0d1012'));
@@ -212,14 +226,17 @@ function deur(p: Teken, r: Plek, y: number, uit: number): void {
   const D: Plane = (u, v) => r(X + (u / 90) * uit, y, GROND - v);
   p.op(D, () => p.p(blok(0, 94, 90, 248, 2), p.lin(0, 0, 90, 0, [0, '#c3ccd2'], [1, '#eef2f4']), { stroke: '#8d989f', sw: 2 }).l('M22 100V336', '#7d8c95', 4));
 }
-const streep = (q: Teken) => q.p('M14 214H314V232H14Z', '#2f78b4').p('M14 236H314V242H14Z', '#d0352b');
+const streep = (q: Teken) => q.p('M14 214H314V232H14Z', '#2f78b4').p('M14 236H314V242H14Z', '#b92a21');
 
 /** Unloading: the pallet has come out of the open truck. */
-const losR = kijk(700, VRACHT_B, 324, { hoek: 36, neer: 12, ver: 2000 }, [8, 472, 424]);
+const losR = ruim(700, { hoek: 36, neer: 12, ver: 2000 }, [8, 472, 424]);
 const losTruck = teken('lossen', (p) => {
   const [mx, my] = losR(300, 95, 0);
   p.grond(mx, my + 4, 200, 34, 0.5);
-  truckAchter(p, losR, { op: streep, in: (q, r) => (doos(q, r, 180, 90, 84, 110, 90, 100), doos(q, r, 196, 96, 184, 80, 74, 70)) });
+  truckAchter(p, losR, {
+    op: streep,
+    in: (q, r) => (doos(q, r, 180, 90, 84, 110, 90, 100), doos(q, r, 196, 96, 184, 80, 74, 70)),
+  });
   deur(p, losR, VRACHT_B, 90);
 });
 const losPallet = teken('lossenPallet', (p) => {
@@ -239,12 +256,15 @@ export const lossen = () => (
 );
 
 /** The tail lift: half-way down, with a pallet on it. */
-const klepR = kijk(660, VRACHT_B, 324, { hoek: 36, neer: 12, ver: 2000 }, [8, 472, 424]);
+const klepR = ruim(660, { hoek: 36, neer: 12, ver: 2000 }, [8, 472, 424]);
 export const laadklep = teken('laadklep', (p) => {
   const r = klepR;
   const [mx, my] = r(330, 95, 0);
   p.grond(mx, my + 4, 226, 38, 0.5);
-  truckAchter(p, r, { cabine: '#2f78b4', in: (q, k) => doos(q, k, 200, 84, 84, 120, 92, 120) });
+  truckAchter(p, r, {
+    cabine: '#2f78b4',
+    in: (q, k) => doos(q, k, 200, 84, 84, 120, 92, 120),
+  });
   const X = TRUCK - 14;
   for (const y of [40, 150]) p.l(`M${at(r(X - 30, y, 60))}L${at(r(X + 40, y, 44))}`, '#7d8c95', 9);
   doos(p, r, X + 6, 0, 44, 196, VRACHT_B, 9, '#aab5bc', false);
@@ -257,7 +277,7 @@ export const laadklep = teken('laadklep', (p) => {
 });
 
 /** Moving day: the van full of boxes. */
-const verhuisR = kijk(456, VRACHT_B, 324, { hoek: 48, neer: 9, ver: 2000 }, [60, 474, 424]);
+const verhuisR = ruim(456, { hoek: 48, neer: 9, ver: 2000 }, [60, 474, 424]);
 export const verhuiswagen = teken('verhuiswagen', (p) => {
   const r = verhuisR;
   const [mx, my] = r(230, 95, 0);
@@ -290,12 +310,14 @@ function vuilAchter(p: Teken, r: Plek): void {
     p.p(blok(2, 94, VRACHT_B - 4, 250, 4), p.lin(0, 0, VRACHT_B, 0, [0, '#46525a'], [1, '#222a2f']));
     // The mouth of the hopper
     p.p(blok(18, 190, VRACHT_B - 36, 112, 8), '#07090a').p(blok(18, 284, VRACHT_B - 36, 18, 4), '#7d8c95');
-    p.p('M2 104L46 94H76L2 120ZM112 94H142L188 104V112Z', '#f6d21c', { o: 0.9 });
+    p.p('M2 104L46 94H76L2 120ZM112 94H142L188 104V112Z', '#f6d21c', {
+      o: 0.9,
+    });
     p.p(blok(12, 130, 34, 22, 5), '#eef5f8').p(blok(VRACHT_B - 46, 130, 34, 22, 5), '#d5312a');
   });
 }
 /** Its backing beeper: the black box beside the plate, with waves going out. */
-const piepR = kijk(456, VRACHT_B, 324, { hoek: 52, neer: 9, ver: 2000 }, [4, 350, 420]);
+const piepR = ruim(456, { hoek: 52, neer: 9, ver: 2000 }, [4, 350, 420]);
 const piepWagen = teken('piepen', (p) => {
   const [mx, my] = piepR(230, 95, 0);
   p.grond(mx, my + 4, 180, 32, 0.5);
@@ -328,7 +350,7 @@ const kliko = teken('kiepbak', (p) => {
   p.op(bovenop(r, 146), () => p.p(blok(-6, -6, 104, 104, 4), '#2a7440'));
   p.op(zij(r, 0, -4), () => p.e(18, -14, 14, 14, '#14181b').e(18, -14, 5, 5, '#8d989f'));
 });
-const kiepR = kijk(560, VRACHT_B, 324, { hoek: 34, neer: 10, ver: 2000 }, [2, 440, 424]);
+const kiepR = ruim(560, { hoek: 34, neer: 10, ver: 2000 }, [2, 440, 424]);
 const kiepWagen = teken('kieplift', (p) => {
   const [mx, my] = kiepR(250, 95, 0);
   p.grond(mx, my + 4, 210, 34, 0.5);

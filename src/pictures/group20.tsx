@@ -1,3 +1,4 @@
+import { cent } from './echt/klein';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
@@ -243,22 +244,7 @@ export default {
 
   // "de cent": the cent — one small copper cent standing in front, its thick rim and its shine, and behind
   // it a big euro coin (silver ring, gold centre) for the size: the cent is the small one.
-  'w.cent': () => (
-    <g>
-      <Ground cx={62} cy={104} rx={46} ry={4} />
-      {/* The euro behind: its edge, then its face */}
-      <circle cx="46" cy="58" r="36" fill={PAL.steel} />
-      <circle cx="42" cy="56" r="36" fill={PAL.mist} />
-      <circle cx="42" cy="56" r="24" fill={PAL.yellowShade} />
-      <circle cx="42" cy="56" r="21" fill={PAL.yellow} />
-      <Shine d="M16 46Q20 30 34 24" width={3.5} opacity={0.7} />
-      {/* The cent in front: its edge, its face with the raised rim */}
-      <circle cx="84" cy="82" r="20" fill={PAL.clayShade} />
-      <circle cx="81" cy="80" r="20" fill={PAL.clay} />
-      <circle cx="81" cy="80" r="14.5" fill="none" stroke={PAL.clayLight} strokeWidth="3" />
-      <Shine d="M68 76Q70 68 77 65" width={3} opacity={0.6} />
-    </g>
-  ),
+  'w.cent': cent,
 
   // "de liter": the litre — a see-through measuring jug, filled with water up to its top line.
   'w.liter': () => (

@@ -185,15 +185,16 @@ export default {
   // over the same row of plants.
   'w.ploegbaas': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The row further back, with the two pickers bent over it */}
-      <Ridge x1={58} x2={116} y={70} h={6} />
-      <FieldPlant x={66} y={70} s={0.6} />
-      <FieldPlant x={84} y={70} s={0.6} />
-      <FieldPlant x={102} y={70} s={0.6} />
-      <Pose who="amina" x={67} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+      {/* The field, one ground for all three (25 December 2026: the pickers stood on a loose strip in the air):
+          its rows run away from us, the two pickers a bit further back */}
+      <path d="M2 74Q30 68 118 68V108Q60 113 2 109Z" fill="#8a6240" />
+      <path d="M2 74Q30 68 118 68V71Q30 72 2 78Z" fill="#a47a52" />
+      <path d="M2 89Q50 84 118 83M2 101Q50 97 118 95" fill="none" stroke="#6f4d31" strokeWidth="2.2" strokeLinecap="butt" opacity=".7" />
+      {[84, 107].map((x) => <FieldPlant key={x} x={x} y={86} s={0.6} />)}
+      <Pose who="amina" x={67} y={59.6} s={0.54} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
         nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
-      <Pose who="bram" x={92} y={49} s={0.48} lean={58} expr="neutral" gaze={[0.4, 1]}
+      <Pose who="bram" x={90} y={59.6} s={0.54} lean={58} expr="neutral" gaze={[0.4, 1]}
         near={[[6, 21], [7, 40.5]]} far={[[0, 21], [-2, 40.5]]}
         nearArm={[[30, 0], [31, 13]]} farArm={[[26, 3], [26, 15]]} />
       {/* Henk in front */}
@@ -209,7 +210,7 @@ export default {
           <path d="M3 -64H11M3 -59H10M3 -54H9" stroke={PAL.line} strokeWidth="1.4" />
         </g>
         {/* His finger to the row */}
-        <path d="M36 -77.6L41.6 -78.6" stroke={SKIN.henk[0]} strokeWidth="2.6" />
+        <path d="M34 -77.4L40.4 -78.6" stroke={SKIN.henk[1]} strokeWidth="2.4" />
       </Figure>
     </g>
   ),

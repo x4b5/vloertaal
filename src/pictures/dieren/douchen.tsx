@@ -10,17 +10,17 @@ export default {
   // "douchen": to shower (on a farm: before you go to the pigs) — Henk, shoulders up, his eyes shut,
   // under a shower head on its pipe; streams of water fall on his head, drops run off his shoulders.
   'w.douchen': () => {
-    const [skin, shade] = SKIN.henk;
+    const [skin, shade] = SKIN.bram;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         {/* The pipe up the wall and its arm over the head */}
         <path d="M100 112V22Q100 16 94 16H66" fill="none" stroke={PAL.steel} strokeWidth="4.6" />
         <path d="M101.6 112V22" stroke={PAL.steelDark} strokeWidth="1.4" opacity=".6" />
-        {/* Bare shoulders and Henk's head, his eyes shut */}
+        {/* Bare shoulders and Bram's head, his eyes shut */}
         <g transform="translate(56 122) scale(0.62) translate(-60 -134)">
           <path d={BUST} fill={skin} />
           <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={shade} />
-          <Kop who="henk" expr="pleased" />
+          <Kop who="bram" bare expr="pleased" emotion="rest" />
         </g>
         {/* The shower head: a bell on the arm, its face with the holes */}
         <path d="M50 14H62L70 27H42Z" fill={PAL.steel} />

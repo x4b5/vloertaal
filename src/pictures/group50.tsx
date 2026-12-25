@@ -1,3 +1,5 @@
+import { parkeren } from './echt/huisraad';
+import { Rek } from './echt/magazijn';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
@@ -139,29 +141,7 @@ export default {
   // blue, with its box.
   'w.vak': () => (
     <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="19" y="43" width="39" height="28" rx="3" fill={TINT} />
-      <g opacity=".4">
-        <FlatBox x={25} y={18} w={26} h={20} />
-        <FlatBox x={69} y={16} w={26} h={22} />
-        <FlatBox x={69} y={50} w={26} h={20} />
-        <FlatBox x={25} y={80} w={26} h={22} />
-        <FlatBox x={69} y={82} w={26} h={20} />
-      </g>
-      <FlatBox x={26} y={49} w={26} h={21} />
-      {[12, 56, 100].map((ux) => (
-        <g key={ux}>
-          <rect x={ux} y="10" width="8" height="97" rx="2.5" fill={PAL.blue} />
-          <rect x={ux + 5} y="10" width="3" height="97" rx="1.5" fill={PAL.blueShade} />
-        </g>
-      ))}
-      {[38, 70, 102].map((by) => (
-        <g key={by}>
-          <rect x="14" y={by} width="92" height="6" rx="2" fill={PAL.orange} />
-          <rect x="14" y={by + 4} width="92" height="2" rx="1" fill={PAL.orangeShade} />
-        </g>
-      ))}
-      <rect x="18.500" y="42.500" width="40" height="30" rx="4" fill="none" stroke={PAL.sky} strokeWidth="6" />
+      <Rek vak="kies" />
     </g>
   ),
 
@@ -223,19 +203,10 @@ export default {
   // question mark over the empty place.
   'w.ontbreken': () => (
     <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <FlatBox x={21} y={56} w={26} h={28} />
-      <FlatBox x={75} y={56} w={26} h={28} />
-      <rect x="49" y="57" width="24" height="26" rx="3" fill="none" stroke={PAL.line} strokeWidth="2.8" strokeDasharray="5 4.500" strokeLinecap="round" />
-      {[8, 104].map((ux) => (
-        <g key={ux}>
-          <rect x={ux} y="14" width="8" height="93" rx="2.5" fill={PAL.blue} />
-          <rect x={ux + 5} y="14" width="3" height="93" rx="1.5" fill={PAL.blueShade} />
-        </g>
-      ))}
-      <rect x="10" y="84" width="100" height="7" rx="2" fill={PAL.orange} />
-      <rect x="10" y="88.500" width="100" height="2.500" rx="1.2" fill={PAL.orangeShade} />
-      <QuestionMark x={61} y={33} size={38} color={PAL.red} />
+      <g transform="translate(0 26) scale(.78)">
+        <Rek vak="leeg" />
+      </g>
+      <QuestionMark x={104} y={28} size={36} color={PAL.red} />
     </g>
   ),
 
@@ -362,9 +333,11 @@ export default {
       <Ground cx={60} cy={104} rx={48} ry={4} />
       <g transform="translate(60 104) scale(0.84) translate(-60 -104)">
         <Bus x={60} y={106} s={1.12} />
-        {/* Crumpled corner, scratches, the broken light */}
-        <path d="M6 76L15 82L10 88L18 95L7 94Z" fill={PAL.steelDark} />
-        <path d="M18 40L31 52L25 58L42 70M36 40L48 54M20 63L33 71" fill="none" stroke={PAL.slate} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
+        {/* A dent in the side, with scratches in the paint */}
+        <ellipse cx="27" cy="68" rx="15" ry="9.5" fill="#59656d" opacity=".55" transform="rotate(6 27 68)" />
+        <ellipse cx="28.5" cy="69.5" rx="12" ry="7" fill="#c9d1d5" transform="rotate(6 28 69)" />
+        <path d="M16 63Q26 57.5 39 62.5" fill="none" stroke="#39434a" strokeWidth="1.4" strokeLinecap="round" />
+        <path d="M18 72L44 66M22 75.5L48 70M30 63L50 61.5" stroke="#7b3a30" strokeWidth="1.2" strokeLinecap="round" />
       </g>
       <circle cx="34" cy="21.500" r="14" fill={PAL.redShade} />
       <circle cx="34" cy="20" r="14" fill={PAL.red} />
@@ -379,11 +352,13 @@ export default {
       <Ground cx={60} cy={100} rx={52} ry={4} />
       <Auto kleur={PAL.sky} y={102} />
       {/* The dent in the front door */}
-      <path d="M40 65L45 61L51 62.5L58 61.5L61 67L58 73L51 75.5L43 73Z" fill="#134a73" />
-      <path d="M45 61L48 67.5L43 73L40 65ZM51 62.5L58 61.5L54 67Z" fill="#0c3654" />
-      <path d="M48 67.5L54 67L58 73L51 75.5Z" fill="#4fa9e0" />
-      <path d="M43 73.5L51 76.4L58.6 73.6L61.5 67" fill="none" stroke="#c4e6f8" strokeWidth="1.4" strokeLinejoin="round" strokeLinecap="round" />
-      <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
+      <g transform="translate(3 9)">
+        <path d="M40 65L45 61L51 62.5L58 61.5L61 67L58 73L51 75.5L43 73Z" fill="#134a73" />
+        <path d="M45 61L48 67.5L43 73L40 65ZM51 62.5L58 61.5L54 67Z" fill="#0c3654" />
+        <path d="M48 67.5L54 67L58 73L51 75.5Z" fill="#4fa9e0" />
+        <path d="M43 73.5L51 76.4L58.6 73.6L61.5 67" fill="none" stroke="#c4e6f8" strokeWidth="1.4" strokeLinejoin="round" strokeLinecap="round" />
+        <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
+      </g>
     </g>
   ),
 
@@ -463,26 +438,7 @@ export default {
   // parking bay, an arrow shows the way in; a grey car stands in the bay next to it.
   // On the intro card: the van drives up from below into the bay.
   // On the intro card it plays once and slowly (it happens once: the van parks).
-  'w.parkeren': () => (
-    <g>
-      <rect x="10" y="12" width="100" height="96" rx="8" fill={PAL.slate} />
-      <path d="M40 12V84M80 12V84" stroke={PAL.paper} strokeWidth="3.6" strokeLinecap="round" />
-      {/* The neighbour */}
-      <rect x="16" y="24" width="18" height="46" rx="6" fill={PAL.steel} />
-      <rect x="19" y="32" width="12" height="8" rx="2.500" fill={PAL.slateDark} opacity=".6" />
-      {/* The van, nose to the top */}
-      <Move kind="from" dy={30} once>
-      <rect x="44" y="30" width="5" height="6" rx="2" fill={PAL.mist} />
-      <rect x="71" y="30" width="5" height="6" rx="2" fill={PAL.mist} />
-      <Shade color={PAL.mist} opacity={1} at={[76, 50, 8, 40]}>
-        <rect x="47" y="18" width="26" height="60" rx="6" fill={PAL.paper} />
-      </Shade>
-      <rect x="50" y="24" width="20" height="10" rx="3" fill={PAL.ice} />
-      <rect x="47" y="64" width="26" height="6" fill={PAL.orange} />
-      </Move>
-      <Arrow from={[60, 104]} to={[60, 86]} color={PAL.ice} width={7} head={11} />
-    </g>
-  ),
+  'w.parkeren': parkeren,
 
   /* ---------------------------------------------------------------------------------------
    * l.delay: delays on the road
@@ -495,7 +451,7 @@ export default {
       <Ground cx={60} cy={55} rx={52} ry={3} />
       <Auto kleur={PAL.green} x={22} y={52} s={0.34} />
       <Auto kleur="#c9d0d5" x={60} y={52} s={0.34} />
-      <Auto kleur={PAL.red} x={98} y={52} s={0.34} />
+      <Auto kleur="#b92a21" x={98} y={52} s={0.34} />
       <Ground cx={60} cy={101} rx={54} ry={4} />
       <Auto kleur={PAL.blue} x={31} y={101} s={0.5} />
       <Auto kleur={PAL.yellow} x={89} y={101} s={0.5} />

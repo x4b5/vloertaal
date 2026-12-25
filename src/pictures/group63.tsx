@@ -1,3 +1,4 @@
+import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 import { CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
 
@@ -148,29 +149,6 @@ const gripWrist = (p: Pt, ang: number, s: number): Pt => {
  * The Allen key: a six-sided bar bent into an L
  * ---------------------------------------------------------------------------------------- */
 
-/** The L's corner, the end of the long arm (x), the end of the short arm (y) and the bar's width. */
-const KEY = { c: [18, 42] as Pt, long: 98, short: 94, w: 22 };
-
-/**
- * The L as a six-sided bar seen from the front, from `a` units after the short arm's end to `b`
- * units before the long arm's end: a light facet on top (on the left for the down arm), the flat
- * middle face and a dark facet below (on the right), a quarter, a half and a quarter wide.
- */
-function KeyBar({ a, b, colors: [base, shade, light] }: { a: number; b: number; colors: [string, string, string] }) {
-  const { c: [x, y], long, short, w } = KEY;
-  const band = (o: number, bw: number, color: string) => {
-    const r = w / 2 + 3 + o;
-    return <path d={`M${x - o} ${short - a}V${y - o + r}Q${x - o} ${y - o} ${x - o + r} ${y - o}H${long - b}`} stroke={color} strokeWidth={bw} />;
-  };
-  return (
-    <g fill="none">
-      {band(0, w / 2 + 0.6, base)}
-      {band((3 * w) / 8, w / 4 + 0.3, light)}
-      {band((-3 * w) / 8, w / 4 + 0.3, shade)}
-    </g>
-  );
-}
-
 export default {
   // "bevestigen": to fix, attach firmly to a wall — a hand presses a wooden board flat against a brick
   // wall; one screw is all the way in, the second goes in along a sky-blue arrow, and a tick: it sits
@@ -282,20 +260,7 @@ export default {
 
   // "de inbussleutel": the Allen key — one big L of six-sided bar, the long arm longer than the
   // short one, in three facets, a purple coating with the bare steel ends, a six-sided end face.
-  'w.inbussleutel': () => {
-    const { c, long, w } = KEY;
-    const y = c[1];
-    const hex = (k: number, f: number) => pts([[long, y - f], [long + k, y - f / 2], [long + k, y + f / 2], [long, y + f], [long - k, y + f / 2], [long - k, y - f / 2]]);
-    return (
-      <g>
-        <Ground cx={60} cy={104} rx={42} ry={4} />
-        <KeyBar a={0} b={0} colors={[PAL.steel, STEEL_DARK, PAL.paper]} />
-        <KeyBar a={14} b={16} colors={[PAL.purple, PAL.purpleShade, PAL.purpleLight]} />
-        <polygon points={hex(w * 0.3, w / 2)} fill={PAL.mist} stroke={PAL.mist} strokeWidth="1" strokeLinejoin="round" />
-        <polygon points={hex(w * 0.16, w / 4)} fill={PAL.line} />
-      </g>
-    );
-  },
+  'w.inbussleutel': inbussleutel,
 
   // "de kruisschroevendraaier": the Phillips screwdriver — a yellow one with a pointed tip, in a
   // screw with a cross in a plank.

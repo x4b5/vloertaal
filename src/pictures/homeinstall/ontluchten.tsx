@@ -6,7 +6,7 @@ export default {
   // the small radiator key in the bleed valve at the top of its side; air puffs out of it, and a cloth
   // under the valve catches a drop of water.
   'w.ontluchten': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(-16 0)">
       {/* The radiator corner: front with flutes, shade side, the grille on top */}
       <rect x="2" y="40" width="80" height="80" rx="2" fill={PAL.steel} transform="translate(2.4 2.4)" />
       <rect x="2" y="40" width="80" height="80" rx="2" fill={PAL.paper} />
@@ -25,7 +25,7 @@ export default {
       {/* The air puffing out */}
       <Motion x={86} y={42} dir={-110} spread={60} n={3} len={8} gap={5} color={PAL.line} />
       {/* The hand on the key, from the right */}
-      <Hand pose="pinch" x={126} y={56} rotate={-90} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="pinch" x={130} y={55} rotate={-90} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

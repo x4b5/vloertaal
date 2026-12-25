@@ -333,7 +333,7 @@ const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
 /** The hard hat: a raised ridge over the shell and a rim all round (a long peak to one side read as a cap, the owner, 23 December 2026). Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
 export function Helm({ hat = HAT }: { hat?: string[] }) {
   return (
-    <>
+    <g transform="translate(-3.4 1.3) scale(1.02 1.05)">
       <path d={SHELL_D} fill={hat[0]} />
       <path d="M72 21C79.6 25.4 82.4 34 82 43.6H75Z" fill={hat[1]} />
       <path d={RIDGE_D} fill={hat[0]} />
@@ -343,7 +343,7 @@ export function Helm({ hat = HAT }: { hat?: string[] }) {
       <path d="M77.4 40.7L85 41.6C88.8 42.4 89 45.8 86.8 47.2L77.4 48.7Z" fill={hat[1]} />
       {ln('M35.6 47.8Q60 51.2 86.8 47.2', hat[2], 1.4)}
       {ln('M46.6 33.4Q47.8 28 51 25', hat[3], 2.2, 0.9)}
-    </>
+    </g>
   );
 }
 
@@ -355,6 +355,8 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
         <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill="#6b3f22" />
         {/* A little stubble */}
         <path d="M44.4 68.6C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C72.6 79.7 74.5 76 75.3 71.8C72.8 72 72.6 74.6 70.6 77C67 82.6 61 83 56.6 79.6C51.6 77.4 47.4 74 44.4 68.6Z" fill="#6b3f22" opacity=".13" />
+        {/* The shadow of the rim on the forehead: the hat sits on the head */}
+        {ln('M45 51.4Q58 54.6 76 51.4', '#7a2f1c', 3.4, 0.22)}
         <Helm />
       </>
     );

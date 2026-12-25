@@ -1,3 +1,5 @@
+import { kabel } from './echt/huisraad';
+import { lek } from './echt/schuur';
 import type { JSX } from 'react';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
@@ -82,7 +84,7 @@ function BellyView() {
       <Ground cx={58} cy={107} rx={34} ry={3.6} />
       <Pose who="jada" x={52} y={60} s={1.08} lean={14} tilt={4} emotion="pain"
         near={[[5, 21], [1, 40]]} far={[[1, 21], [-5, 40]]}
-        nearArm={[[0, -13], [8.4, -7]]} farArm={[[6, -14], [11, -10]]} />
+        nearArm={[[-5, -12], [5, -6]]} farArm={[[8, -13], [8, -8]]} />
       {/* Where it hurts */}
       <Motion x={74} y={52} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
     </g>
@@ -150,24 +152,7 @@ export default {
   ),
 
   // "de kabel": the cable — an orange cable rolled up in a coil, two ends with bare copper wires
-  'w.kabel': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={40} ry={4.5} />
-      {/* One end out of the back of the coil, up and over */}
-      <path d="M86 40Q100 26 98 14" fill="none" stroke={PAL.orangeShade} strokeWidth="8" strokeLinecap="round" />
-      <path d="M96 13L94 6M100 13L102 6" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      {/* The coil: loops one behind the other */}
-      <ellipse cx="54" cy="64" rx="38" ry="32" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="57" cy="66" rx="34" ry="28" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <ellipse cx="60" cy="68" rx="30" ry="25" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="63" cy="70" rx="26" ry="22" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <Shine d="M30 48Q38 38 52 35" opacity={0.55} />
-      {/* The other end out of the front, to the floor */}
-      <path d="M86 84Q100 98 112 96" fill="none" stroke={PAL.orange} strokeWidth="8" strokeLinecap="round" />
-      <rect x="110" y="93" width="4" height="6" rx="1" fill={PAL.slate} />
-      <path d="M112 93L117 90M113 97L118 99" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
+  'w.kabel': kabel,
 
   // "de stroom": the power, electricity — a big yellow lightning bolt
   'w.stroom': () => (
@@ -195,9 +180,9 @@ export default {
       <rect x="96" y="100" width="18" height="6" rx="2" fill={PAL.blueShade} />
       {/* On the intro card the arms and the car go up the posts from the floor */}
       <Move kind="slow" dy={34} once>
-      {/* Lift arms under the car */}
-      <rect x="14" y="58" width="92" height="6" rx="2" fill={PAL.slate} />
-      <Auto kleur={PAL.red} x={61} y={65} s={0.72} />
+        {/* Lift arms under the car */}
+        <rect x="14" y="58" width="92" height="6" rx="2" fill={PAL.slate} />
+        <Auto kleur="#b92a21" x={61} y={65} s={0.72} />
       </Move>
       {/* Going up (on the intro card it comes at the end, so it is not over the car going up) */}
       <Move kind="show">
@@ -211,31 +196,7 @@ export default {
   // 5 November 2026) the air goes out: the tyre sinks slowly from round onto its flat bottom and
   // the rim comes down with it; the hiss lines come at the end.
   // Once and slowly (a tyre goes flat: it happens once).
-  'w.lek': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={46} ry={4.5} />
-      <Move kind="sag" grow={1.25} once>
-        {/* Tyre: round on top, squashed and bulging wide at the bottom */}
-        <path d="M14 60A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H16Q8 105 6 98C4 92 12 76 14 60Z" fill={PAL.slate} />
-        <path d="M84 30A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H84Z" fill="#000" opacity=".2" />
-        {/* Nail in the side of the tread */}
-        <rect x="92" y="54" width="10" height="4" rx="1.5" fill={PAL.mist} transform="rotate(-10 97 56)" />
-        <rect x="101" y="49" width="4.5" height="13" rx="2" fill={PAL.steel} transform="rotate(-10 103 56)" />
-      </Move>
-      {/* Side wall and rim, sitting low */}
-      <Move kind="slow" dy={-12}>
-        <ellipse cx="54" cy="66" rx="29" ry="28" fill={PAL.slateDark} />
-        <circle cx="54" cy="66" r="21" fill={PAL.mist} />
-        <path d="M54 66V48M54 66L71 60M54 66L64 81M54 66L44 81M54 66L37 60" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-        <circle cx="54" cy="66" r="6" fill={PAL.steel} />
-        <Shine d="M22 44Q30 28 46 22" color={PAL.steel} opacity={0.9} />
-      </Move>
-      {/* Air hissing out to the right */}
-      <Move kind="show">
-        <Motion x={98} y={70} dir={20} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={3.6} />
-      </Move>
-    </g>
-  ),
+  'w.lek': lek,
 
   // "kapot": broken (round 7, 5 December 2026) — a phone everyone knows, its screen cracked from one
   // point near the top in long jagged lines, a chip of glass gone, and a red cross badge on its

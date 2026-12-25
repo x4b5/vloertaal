@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { BUST_SLEEVE, Ground, Hand, PAL, SKIN } from '../kit';
+import { BUST_SLEEVE, Ground, Hand, PAL, SKIN, r1, type Pt } from '../kit';
 import { Hond } from '../echt/dieren';
 
 /**
@@ -9,33 +9,39 @@ import { Hond } from '../echt/dieren';
  */
 const DOG = { coat: PAL.wood, shade: PAL.woodShade, ear: PAL.brown, light: PAL.tape };
 
-/** One tuft of hair, its base on (0, 0) across 7 units, its tip 10 up and leaning back (to the left):
- *  a flame shape with a hollow back edge. `TUFT_DOWN` hangs down, still leaning back. */
-const TUFT = 'M-3.6 0.6Q-3 -5 -6.4 -10.4Q1.4 -7.4 3.6 0.6Z';
-const TUFT_DOWN = 'M-3.6 -0.6Q-3 5 -6.4 10.4Q1.4 7.4 3.6 -0.6Z';
-
-/** A row of tufts in the dog's units: [x, y, rotate, scale] each. */
-const tufts = (d: string, list: [number, number, number, number][], fill: string) =>
-  list.map(([x, y, r, k]) => <path key={`${x},${y}`} d={d} transform={`translate(${x} ${y}) rotate(${r}) scale(${k})`} fill={fill} />);
+/** One lock of long hair from (x, y): `l` long, `a` its direction (0 = down), a soft wave, thin at the tip. */
+const lok = (x: number, y: number, l: number, a: number, w = 3) =>
+  `M${r1(x - w / 2)} ${r1(y)}C${r1(x - w * 0.7 + a * l * 0.2)} ${r1(y + l * 0.4)} ${r1(x - w * 0.2 + a * l * 0.7)} ${r1(y + l * 0.6)} ${r1(x + a * l)} ${r1(y + l)}C${r1(x + w * 0.9 + a * l * 0.7)} ${r1(y + l * 0.7)} ${r1(x + w * 0.9 + a * l * 0.2)} ${r1(y + l * 0.4)} ${r1(x + w / 2)} ${r1(y)}Z`;
+/** A row of locks side by side, from `van` to `tot`, each a little different (a fixed pattern, not random). */
+const rij = (van: Pt, tot: Pt, n: number, l: number, a: number, w = 3) =>
+  Array.from({ length: n }, (_, i) => {
+    const t = i / (n - 1);
+    return lok(van[0] + (tot[0] - van[0]) * t, van[1] + (tot[1] - van[1]) * t, l * (1 + 0.16 * Math.sin(i * 2.4)), a + 0.1 * Math.sin(i * 1.7), w);
+  }).join('');
 
 /**
- * The long coat over the dog (in the dog's units, facing right): tufts along the top of the neck and
- * back, a ruff on the chest, a fringe hanging under the belly, a plume under the tail, and strands of
- * hair on the body, dark and light, all lying back towards the tail.
+ * The long, soft coat over the dog (in the dog's units, facing right; 25 December 2026, the review: the old tufts
+ * read as spikes): long locks that hang from the back, the chest, the belly and the tail, light above and
+ * darker below, all lying the way hair lies.
  */
 function Coat() {
   return (
     <g>
-      {/* The plume under the tail and the fringe under the belly, in the coat colour */}
-      {tufts(TUFT_DOWN, [[-31.4, -46, 30, 1.1], [-34.6, -51.6, 40, 1.1], [-37.6, -57.6, 46, 1]], DOG.coat)}
-      {tufts(TUFT_DOWN, [[17, -27.6, 0, 1.2], [10.6, -27.4, 0, 1.3], [4.2, -28.6, 0, 1.3], [-2.2, -29.6, 0, 1.3], [-8.6, -29.8, 0, 1.3], [-15, -29.8, 0, 1.3], [-21.4, -30, 0, 1.2]], DOG.coat)}
-      {/* The ruff on the chest, hanging down and forward */}
-      {tufts(TUFT_DOWN, [[26, -40, 0, -1.1], [24, -33, 0, -1.2]], DOG.light)}
-      {/* Tufts along the top of the neck and the back, the rump */}
-      {tufts(TUFT, [[18.6, -60.6, -38, 1.1], [14.6, -55.6, -32, 1.2], [9.8, -51.4, -14, 1.3], [3.4, -50.8, -4, 1.4], [-3.4, -50.8, -2, 1.4], [-10.2, -50.8, -2, 1.4], [-17, -50.8, -4, 1.4], [-23.4, -50.2, -14, 1.3], [-29.4, -47.4, -40, 1.2]], DOG.coat)}
-      {/* Strands of hair on the body: dark, and light on the top */}
-      <path d="M12 -44Q6 -41 0 -42M-4 -44Q-10 -41 -16 -42M-20 -40Q-25 -38 -29 -40M6 -36Q0 -33 -6 -34M-10 -36Q-16 -33 -22 -34M18 -36Q14 -32 10 -32" fill="none" stroke={DOG.shade} strokeWidth="1.8" />
-      <path d="M8 -48.6Q3 -46.4 -2 -47.4M-8 -48.6Q-13 -46.4 -18 -47.4" fill="none" stroke={DOG.light} strokeWidth="1.6" />
+      {/* The plume of the tail */}
+      <path d={rij([-31, -45], [-38, -57], 6, 15, -0.5, 5)} fill={DOG.shade} />
+      <path d={rij([-32, -48], [-40, -59], 6, 12, -0.6, 4)} fill={DOG.coat} />
+      {/* The skirt under the belly */}
+      <path d={rij([-22, -32], [17, -30], 14, 13, -0.12, 4.4)} fill={DOG.shade} />
+      {/* The coat over the whole side, from the back down */}
+      <path d="M22 -58Q12 -50 -2 -50.6Q-18 -51.4 -27 -48.4Q-34 -43 -30 -30Q-20 -24 -4 -25.4Q12 -24 21 -28Q28 -36 27 -48Z" fill={DOG.coat} />
+      <path d={rij([-26, -33], [19, -30], 17, 10, -0.16, 4)} fill={DOG.coat} />
+      {/* The ruff on the chest */}
+      <path d={rij([18, -44], [28, -46], 5, 17, 0.02, 5)} fill={DOG.light} />
+      {/* The locks themselves, dark in the lower half and light on the back */}
+      <path d={rij([-24, -42], [16, -40], 14, 13, -0.22, 0.9)} fill={DOG.shade} opacity=".75" />
+      <path d={rij([-25, -47.6], [12, -49], 15, 11, -0.3, 1)} fill={DOG.light} opacity=".7" />
+      <path d={rij([-20, -34], [16, -32], 12, 9, -0.16, 0.8)} fill={DOG.shade} opacity=".6" />
+      <path d={rij([14, -52], [22, -56], 5, 13, -0.1, 1)} fill={DOG.shade} opacity=".6" />
     </g>
   );
 }

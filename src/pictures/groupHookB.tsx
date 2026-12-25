@@ -118,7 +118,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.beurt': () => (
     <g>
       <g transform="translate(-18 -34) scale(1.3)">
-        <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 96, rotate: -90, scale: 0.46, elbow: [76, 112] }]} />
+        <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 96, rotate: -90, scale: 0.46, elbow: [83, 101] }]} />
         <Bust who="bram" x={30} y={124} scale={0.54} bold talk />
       </g>
       <g transform="translate(3 0) scale(0.85)">

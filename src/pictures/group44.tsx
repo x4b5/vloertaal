@@ -1,6 +1,8 @@
+import { heet } from './echt/werkvloer';
+import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { ExclaimMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { terras, tafel } from './echt/magazijn';
 
 /**
@@ -202,7 +204,7 @@ export default {
           </Shade>
           <path d="M68 42Q64 68 74 96M82 37Q80 66 88 93" fill="none" stroke={PAL.redLight} strokeWidth="3.4" strokeLinecap="round" />
           {/* The flat hand on the towel, seen from the back (5 December 2026), the arm from the bottom right */}
-          <Hand pose="open" x={100} y={92} rotate={-40} scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+          <HandRug x={100} y={92} rotate={-40} mirror scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
         </Move>
       </Move>
       <Move kind="show">
@@ -214,22 +216,7 @@ export default {
 
   // "heet": hot — a dark pot with red heat waves above it and a yellow warning triangle on it
   // On the intro card the heat waves rise out of the pot: it dissolves as it rises, then comes again (the owner, 30 November 2026).
-  'w.heet': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={44} ry={5} />
-      <Move kind="rise" dy={14}>
-        <path d="M38 48Q30 40 38 31Q46 22 38 13M60 48Q52 40 60 31Q68 22 60 13M82 48Q74 40 82 31Q90 22 82 13" fill="none" stroke={PAL.red} strokeWidth="6.4" strokeLinecap="round" />
-      </Move>
-      <rect x="10" y="68" width="18" height="8" rx="4" fill={PAL.slateDark} />
-      <rect x="92" y="68" width="18" height="8" rx="4" fill={PAL.slateDark} />
-      <Shade color={PAL.slateDark} opacity={0.9} at={[98, 82, 16, 30]}>
-        <rect x="24" y="60" width="72" height="42" rx="7" fill={PAL.slate} />
-      </Shade>
-      <rect x="20" y="56" width="80" height="9" rx="4.5" fill={PAL.steel} />
-      <path d="M60 68L76 95H44Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="5" strokeLinejoin="round" />
-      <ExclaimMark x={60} y={84} size={19} color={PAL.ink} />
-    </g>
-  ),
+  'w.heet': heet,
 
   // "de chef": the chef, the boss of the kitchen — Henk in a tall white chef's hat and a white jacket
   'w.chef': () => (

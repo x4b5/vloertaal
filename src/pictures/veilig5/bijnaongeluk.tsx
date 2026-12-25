@@ -22,7 +22,7 @@ export default {
       <path d="M54 4V24" stroke={PAL.red} strokeWidth="4" />
       {/* Amina, leaning back from the forks, hands up */}
       <g transform="rotate(-7 22 104)">
-        <Figure who="amina" x={22} y={104} s={0.9} step={0.3} expr="disappointed" near={[[17, -60], [22, -76]]} far={[[8, -62], [14, -79]]} />
+        <Figure who="amina" x={22} y={104} s={0.9} step={0.3} expr="disappointed" near={[[12, -54], [23, -66]]} far={[[13, -60], [22, -75]]} />
       </g>
       <ExclaimMark x={47} y={44} size={18} color={PAL.red} />
     </g>

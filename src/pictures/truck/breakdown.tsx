@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 import { takelwagen } from '../echt/machines';
+import { pechTruck, rook } from '../echt/schuur';
 
 /**
  * "Pech onderweg" (l.truckbreakdown, u.truck, 19 December 2026). Six pictures that stand side by side
@@ -12,19 +13,6 @@ import { takelwagen } from '../echt/machines';
  * triangle on its legs on the asphalt (de gevarendriehoek, not the yellow sign of "pas op"); the
  * yellow tow truck with its boom and hook (de takelwagen).
  */
-
-const TINT = '#e3f5ff';
-
-/** A wheel seen from the side (the wheel of "de vrachtwagen"). */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.tyre} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** Rays round a lit light at (x, y): `n` short strokes between the angles a0 and a1 (degrees). */
 function Rays({ x, y, a0, a1, n = 4, r0 = 9, len = 8 }: { x: number; y: number; a0: number; a1: number; n?: number; r0?: number; len?: number }) {
@@ -42,37 +30,10 @@ export default {
   // forward, grey smoke rising from the bare engine; Bram, the driver, worried beside it.
   'w.pech': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={66} cy={104} rx={48} ry={3.5} />
-      <g transform="translate(22 24) scale(0.78)">
-        <rect x="8" y="82" width="104" height="7" rx="1.5" fill={PAL.slate} />
-        <Shade color={PAL.steel} opacity={0.5} at={[40, 92, 50, 16]}>
-          <rect x="6" y="26" width="70" height="58" rx="2" fill={PAL.mist} />
-        </Shade>
-        <rect x="6" y="58" width="70" height="8" fill={PAL.sky} />
-        <rect x="6" y="63.5" width="70" height="2.5" fill={PAL.skyShade} />
-        {/* The bare engine where the cab stood */}
-        <rect x="82" y="58" width="24" height="26" rx="1.5" fill={PAL.slateDark} />
-        <rect x="86" y="62" width="14" height="8" rx="1" fill={PAL.steel} />
-        <path d="M86 76H102" stroke={PAL.steelDark} strokeWidth="2.4" />
-        {/* The cab, tipped forward about its front edge */}
-        <g transform="rotate(30 112 86)">
-          <Shade color={PAL.redShade} opacity={1} at={[114, 70, 12, 30]}>
-            <path d="M80 86V46Q80 40 86 40H97Q102 40 104 45L112 62V86Z" fill={PAL.red} />
-          </Shade>
-          <path d="M86 46H96L103 62H86Z" fill={TINT} stroke={TINT} strokeWidth="2" />
-        </g>
-        <Wheel cx={22} cy={92} />
-        <Wheel cx={44} cy={92} />
-        <Wheel cx={95} cy={92} />
-      </g>
-      {/* The smoke */}
-      <g fill={PAL.steel} opacity=".85">
-        <circle cx="94" cy="62" r="5" />
-        <circle cx="90" cy="50" r="7" />
-        <circle cx="97" cy="36" r="8.5" />
-        <circle cx="88" cy="22" r="9" />
-      </g>
-      <Bust who="bram" x={33} y={125} scale={0.65} emotion="worried" bold />
+      <g transform="translate(-10 -2) scale(.86)">{pechTruck()}</g>
+      {/* The smoke out of the front */}
+      {rook()}
+      <Bust who="bram" x={26} y={127} scale={0.62} emotion="worried" bold />
     </g>
   ),
 

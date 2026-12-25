@@ -183,11 +183,12 @@ export default {
     <g>
       <Ground cx={62} cy={106} rx={48} ry={4} />
       {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
-      <Move kind="turn" turn={-25} at={[80, 93.5]} once>
-        <g transform="translate(80 93.500) rotate(24) scale(1.05) translate(-26 0)">
-          <Auto kleur="#2f5f9a" x={1} y={12} s={0.84} spiegel />
+      <Move kind="turn" turn={-9} at={[90, 100]} once>
+        <g transform="rotate(9 90 100)">
+          <Auto kleur="#2f5f9a" x={62} y={101} s={0.98} spiegel />
         </g>
       </Move>
+      <g transform="translate(18 0)">
       {/* The jack, under the sill */}
       <rect x="35" y="100" width="34" height="5" rx="2" fill={PAL.slate} />
       {/* ... while the jack opens up from low under it */}
@@ -198,6 +199,7 @@ export default {
         <rect x="44" y="78" width="16" height="6" rx="2" fill={PAL.slate} />
         <circle cx="25" cy="91" r="3.600" fill={PAL.slate} />
       </Move>
+      </g>
       <Arrow from={[15, 90]} to={[15, 68]} color={PAL.sky} width={6} head={9} />
     </g>
   ),

@@ -2,12 +2,13 @@ import { Move, PAL, Sparkle } from '../kit';
 import { autoWeg, verhuiswagen } from './achterkant';
 import { Uitsnede } from './gezicht';
 import { teken, r1 } from './teken';
-import { Auto, autoOpen, Bus, motorkap as kap, steun, trein, vrachtauto, type Plaats } from './voertuigen';
+import { Auto, autoOpen, Bus, motorkap as kap, steun, vrachtauto, type Plaats } from './voertuigen';
+import { trein } from './trein';
 
 /** What happens on the road, with the vehicles of `voertuigen.tsx` and `achterkant.tsx`. */
 
 /** The headlight of `Auto` on our side, the other one, and the corner beside it where the indicator is. */
-const [LX, LY] = [91.3, 72.4];
+const [LX, LY] = [92, 77.3];
 
 /** The headlight: the nose of the car close by, in the dark, its lamps on. */
 export const koplamp = () => (
@@ -15,12 +16,12 @@ export const koplamp = () => (
     <rect width="140" height="140" fill="#33424c" />
     <Auto x={60} y={104} />
     <Move kind="show" once>
-      <path d="M106 66L150 54V88L106 71Z" fill="#fff3b8" opacity=".5" />
-      <path d={`M${LX} ${LY - 2}L150 70V112L${LX} ${LY + 2}Z`} fill="#fff3b8" opacity=".6" />
+      <path d="M107 71L150 59V93L107 76Z" fill="#fff3b8" opacity=".5" />
+      <path d={`M${LX} ${LY - 2}L150 75V117L${LX} ${LY + 2}Z`} fill="#fff3b8" opacity=".6" />
       <circle cx={LX} cy={LY} r="8" fill="#fff6cf" opacity=".5" />
       <ellipse cx={LX} cy={LY} rx="4" ry="2.6" fill="#ffffff" />
-      <circle cx="106" cy="68.6" r="5.5" fill="#fff6cf" opacity=".5" />
-      <ellipse cx="106" cy="68.6" rx="1.8" ry="2.4" fill="#ffffff" />
+      <circle cx="107.2" cy="74.4" r="5.5" fill="#fff6cf" opacity=".5" />
+      <ellipse cx="107.2" cy="74.4" rx="1.8" ry="2.4" fill="#ffffff" />
     </Move>
   </Uitsnede>
 );
@@ -29,10 +30,12 @@ export const knipperlicht = () => (
   <Uitsnede x={90} y={76} zoom={2}>
     <rect width="140" height="140" fill="#33424c" />
     <Auto kleur="#eef1f3" x={60} y={104} />
-    <circle cx="87.5" cy="72.6" r="8" fill={PAL.orange} opacity=".4" />
-    <path d="M86 68.800Q89.4 69 90.2 69.400L91 75.200Q88.6 75.4 87.4 75Q86 72 86 68.800Z" fill="#ff8a1c" stroke="#a84f06" strokeWidth=".5" />
-    <path d="M87 70L88.4 74" stroke="#ffe2b0" strokeWidth="1" strokeLinecap="round" />
-    <path d="M78 65.500l-4.5 -3M76.5 73h-5.500M78 80.500l-4.5 3" stroke={PAL.orange} strokeWidth="2.4" strokeLinecap="round" />
+    <g transform="translate(1.4 5.8)">
+      <circle cx="87.5" cy="72.6" r="8" fill={PAL.orange} opacity=".4" />
+      <path d="M86 68.800Q89.4 69 90.2 69.400L91 75.200Q88.6 75.4 87.4 75Q86 72 86 68.800Z" fill="#ff8a1c" stroke="#a84f06" strokeWidth=".5" />
+      <path d="M87 70L88.4 74" stroke="#ffe2b0" strokeWidth="1" strokeLinecap="round" />
+      <path d="M78 65.500l-4.5 -3M76.5 73h-5.500M78 80.500l-4.5 3" stroke={PAL.orange} strokeWidth="2.4" strokeLinecap="round" />
+    </g>
   </Uitsnede>
 );
 
@@ -58,7 +61,7 @@ export const verkeer = () => (
       <Bus kleur="#2f78b4" x={72} y={72} s={0.52} spiegel />
     </Move>
     <Move kind="from" dx={-26} dy={3}>
-      <Auto kleur="#d0352b" x={46} y={107} s={0.62} />
+      <Auto kleur="#b92a21" x={46} y={107} s={0.62} />
     </Move>
   </g>
 );
@@ -89,7 +92,7 @@ export const alsEenTrein = () => (
   </g>
 );
 
-const wagen = teken('vrachtLos', (p) => vrachtauto(p, '#d0352b', (q) => q.p('M14 214H314V232H14Z', '#2f78b4')));
+const wagen = teken('vrachtLos', (p) => vrachtauto(p, '#b92a21', (q) => q.p('M14 214H314V232H14Z', '#2f78b4')));
 /** The truck as a block, placed as `Auto`. */
 const Vracht = ({ x = 60, y = 104, s = 1 }: Plaats) => <g transform={`translate(${r1(x - 60 * s)} ${r1(y - 104 * s)}) scale(${s})`}>{wagen()}</g>;
 

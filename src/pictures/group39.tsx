@@ -1,6 +1,7 @@
+import { stilstaan } from './echt/werkvloer';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
-import { Arrow, Box, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Bubble, CurveArrow, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 39 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -66,31 +67,7 @@ export default {
   // big round pause sign (two bars): the line has stopped. On the intro card the boxes ride in and
   // come to a stop, then the pause sign shows.
   // Once and slowly (the line stops: it happens once).
-  'w.stilstaan': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M22 92V104M98 92V104" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <rect x="8" y="78" width="104" height="15" rx="7.5" fill={PAL.slateDark} />
-      <rect x="12" y="78" width="96" height="5" rx="2.5" fill={PAL.slate} />
-      {[16, 104].map((x) => (
-        <g key={x}>
-          <circle cx={x} cy="85.5" r="5.4" fill={PAL.mist} />
-          <circle cx={x} cy="85.5" r="2" fill={PAL.steel} />
-        </g>
-      ))}
-      <Move kind="from" dx={-24} once>
-        <Box x={18} y={57} w={26} h={21} depth={8} />
-        <Box x={70} y={57} w={26} h={21} depth={8} />
-      </Move>
-      <Move kind="show">
-        <circle cx="60" cy="31" r="21" fill={PAL.skyShade} />
-        <circle cx="60" cy="28" r="21" fill={PAL.sky} />
-        <rect x="50" y="17" width="7" height="22" rx="2.5" fill={PAL.white} />
-        <rect x="63" y="17" width="7" height="22" rx="2.5" fill={PAL.white} />
-        <Shine d="M45 20Q48 12 56 10" width={3.2} opacity={0.5} />
-      </Move>
-    </g>
-  ),
+  'w.stilstaan': stilstaan,
 
   // "het lampje": the (warning) light — a red signal light on its dark foot, lit: light rays
   // come off its dome. On the intro card the light goes on (one fade of its glow and rays).

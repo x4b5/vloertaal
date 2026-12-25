@@ -1,3 +1,4 @@
+import { Huis, WIT } from '../echt/huis';
 import type { ReactNode } from 'react';
 import { OmaKop } from '../echt/gezicht';
 import { PAL, SKIN, Shade, limb, r1, type Pt } from '../kit';
@@ -8,23 +9,13 @@ import { PAL, SKIN, Shade, limb, r1, type Pt } from '../kit';
  */
 
 /** A house seen from the front, standing on y, x its middle, w wide: a tiled roof, a door and a window. */
-export function House({ x, y, w = 56, wall = PAL.clayLight, wallShade = PAL.clay, roof = PAL.slate, door = PAL.green, lit = false, children }: {
+export function House({ x, y, w = 56, wall, wallShade, roof, door = PAL.green, lit = false, children }: {
   x: number; y: number; w?: number; wall?: string; wallShade?: string; roof?: string; door?: string; lit?: boolean; children?: ReactNode;
 }) {
-  const k = w / 56;
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) scale(${r1(k * 100) / 100})`} strokeLinejoin="round">
-      <rect x="10" y="-66" width="8" height="16" fill={PAL.clayShade} />
-      <rect x="-24" y="-40" width="48" height="40" fill={wall} />
-      <path d="M14 -40H24V0H14Z" fill={wallShade} />
-      <path d="M-30 -38L0 -64L30 -38Z" fill={roof} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <rect x="-19" y="-26" width="13" height="26" rx="1" fill={door} />
-      <circle cx="-8.6" cy="-13" r="1.5" fill={PAL.yellowLight} />
-      <rect x="0" y="-30" width="17" height="15" rx="1" fill={PAL.white} />
-      <rect x="2" y="-28" width="13" height="11" fill={lit ? PAL.yellowLight : PAL.ice} />
-      <path d="M8.5 -28V-17" stroke={PAL.white} strokeWidth="1.8" />
+    <Huis x={x} y={y} s={w / 53} muur={wall === PAL.paper ? WIT : wall && wallShade ? [wall, wallShade] : undefined} dak={roof ? [roof, '#11171b'] : undefined} deur={door} lit={lit}>
       {children}
-    </g>
+    </Huis>
   );
 }
 
