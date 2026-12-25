@@ -1,3 +1,4 @@
+import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
 import { Thermometer } from './echt/thermometer';
 import { Maan, Munt } from './echt/vast';
@@ -467,18 +468,9 @@ export default {
     <g>
       {/* Tray, held on a flat hand, with a stack of used plates */}
       <Hand pose="side" x={117} y={59} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
-      <rect x="52" y="46" width="58" height="7" rx="3.5" fill={PAL.cardDark} />
-      <Plate cx={81} cy={42} rx={22} />
-      <Plate cx={81} cy={36} rx={22} />
-      <Move kind="from" dx={-47} dy={50} once>
-        <Plate cx={81} cy={30} rx={22} food />
-      </Move>
-      {/* Table with one plate left */}
-      <rect x="8" y="88" width="104" height="8" rx="3" fill={PAL.cardShade} />
-      <rect x="8" y="84" width="104" height="6" rx="3" fill={PAL.card} />
-      <rect x="16" y="94" width="7" height="14" rx="2" fill={PAL.cardDark} />
-      <rect x="97" y="94" width="7" height="14" rx="2" fill={PAL.cardDark} />
-      <Plate cx={34} cy={80} rx={18} food />
+      {dienblad()}
+      <Move kind="from" dx={-47} dy={43} once>{bordOpBlad()}</Move>
+      {eettafel()}
       <CurveArrow from={[30, 66]} to={[54, 26]} bend={-14} color={PAL.sky} width={6} head={11} />
     </g>
   ),
@@ -486,19 +478,14 @@ export default {
   // "de fooi": the tip — a hand drops a coin into a tip jar full of coins
   'w.fooi': () => (
     <g>
-      <Ground cx={52} cy={106} rx={30} ry={4} />
-      {/* Jar */}
-      <rect x="24" y="44" width="56" height="62" rx="12" fill={PAL.ice} opacity=".45" />
+      {potAchter()}
       <Munt cx={38} cy={96} r={8} />
       <Munt cx={54} cy={98} r={8} />
       <Munt cx={68} cy={95} r={8} />
       <Munt cx={46} cy={84} r={8} />
       <Munt cx={61} cy={83} r={8} />
       <Munt cx={52} cy={70} r={8} />
-      <rect x="24" y="44" width="56" height="62" rx="12" fill="none" stroke={PAL.ice} strokeWidth="3" />
-      {/* The open rim: the coin can go in */}
-      <ellipse cx="52" cy="44" rx="27" ry="5" fill={PAL.white} stroke={PAL.ice} strokeWidth="3.4" />
-      <Shine d="M30 58V92" width={4} opacity={0.8} />
+      {potVoor()}
       {/* Coin about to drop in */}
       <Munt cx={58} cy={20} r={9} />
       {/* The coin between thumb and index finger, just before it lets go */}

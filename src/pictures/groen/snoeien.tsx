@@ -1,3 +1,4 @@
+import { snoeiHaak, snoeiMes } from '../echt/spulletjes';
 import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN } from '../kit';
 import { Kruin } from '../echt/groen';
@@ -36,15 +37,12 @@ export default {
       </Move>
       {/* The shears: the fixed half (anvil and handle) */}
       <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-        <path d="M2 2Q16 -18 8 -40Q4 -44 1 -40Q4 -22 -3 -2Z" fill={PAL.slate} />
-        <path d="M5 4L18 58" stroke={PAL.redShade} strokeWidth="13" />
+        {snoeiHaak()}
       </g>
       {/* The moving half: the blade and the other handle */}
       <Move kind="turn" turn={-28} at={[PX, PY]}>
         <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-          <path d="M-5 4Q-16 -18 -4 -48Q10 -30 6 2Z" fill={PAL.mist} />
-          <path d="M-5 4L-18 58" stroke={PAL.red} strokeWidth="13" />
-          <circle cx="0" cy="0" r="6" fill={PAL.steel} />
+          {snoeiMes()}
         </g>
       </Move>
       {/* The hand from above round both handles (the kit's "grip", 5 December 2026) */}

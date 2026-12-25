@@ -1,3 +1,4 @@
+import { busLip, envelop, postbusOranje } from '../echt/spulletjes';
 import { Munt } from '../echt/vast';
 import { PANNEN } from '../echt/huis';
 import { WIT } from '../echt/huis';
@@ -6,7 +7,7 @@ import { Fingers } from '../samen';
 import { Bust } from '../bust';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade, r1 } from '../kit';
 import { HardHat } from '../kitMeer';
 
 /** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
@@ -165,21 +166,9 @@ export default {
   // or "versturen" (an e-mail). No form or tick boxes on the envelope: with those it read as voting.
   'w.opsturen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={56} cy={112} rx={30} ry={3.4} />
-      {/* The postbox, close by: its post, the round top, the slot */}
-      <rect x="47" y="98" width="18" height="14" rx="1" fill={PAL.slate} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[102, 76, 14, 50]}>
-        <path d="M10 102V62Q10 38 56 38Q102 38 102 62V102Z" fill={PAL.orange} />
-      </Shade>
-      <Shine d="M16 74V64Q16.6 55 24 51" width={3} opacity={0.55} />
-      <rect x="17" y="64" width="78" height="12" rx="3" fill={PAL.slateDark} />
-      <rect x="34" y="83" width="44" height="12" rx="1.6" fill={PAL.orangeLight} />
-      <path d="M42 89H70" stroke={PAL.orangeShade} strokeWidth="3" />
-      {/* The envelope, its lower edge in the slot */}
-      <path d="M22 25.6L86 20.6L90 71H25.4Z" fill={PAL.line} />
-      <path d="M22 23L84.6 18L88.6 71H25.4Z" fill={PAL.white} />
-      <path d="M24.6 26L55.6 48L82.4 21.6" fill="none" stroke={PAL.line} strokeWidth="3.4" />
-      <path d="M21 70.6H91V73Q91 76 88 76H24Q21 76 21 73Z" fill={PAL.slateDark} />
+      {postbusOranje()}
+      <g transform="translate(54 48) rotate(-5) scale(.95)">{envelop()}</g>
+      {busLip()}
       <Hand pose="pinch" x={105} y={9} rotate={-134} mirror scale={0.86} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} />
     </g>
   ),

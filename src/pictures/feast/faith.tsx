@@ -1,6 +1,7 @@
+import { stilleKamer } from '../echt/spulletjes';
 import { varkensvlees } from '../echt/huisraad';
 import type { JSX } from 'react';
-import { Hand, Ground, PAL, SKIN, Shade, limb } from '../kit';
+import { Hand, Ground, PAL, SKIN, limb } from '../kit';
 import { Bust } from '../bust';
 import { Pose } from '../poses';
 
@@ -50,56 +51,9 @@ export default {
   // plant, a wall lamp with a warm glow.
   'w.stilteruimte': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The room: back wall and wooden floor */}
-      <rect x="8" y="12" width="104" height="82" rx="2" fill="#e4dcef" />
-      <path d="M8 86H112V94H8Z" fill="#d3c8e3" />
-      <path d="M8 94H112L112 106Q112 108 110 108H10Q8 108 8 106Z" fill={PAL.wood} />
-      <path d="M8 94H112V96.4H8Z" fill={PAL.woodShade} />
-      {/* The soft light of the wall lamp */}
-      <ellipse cx="66" cy="42" rx="24" ry="20" fill={PAL.yellowShine} opacity=".75" />
-      <ellipse cx="66" cy="42" rx="13" ry="11" fill={PAL.yellowLight} opacity=".55" />
-      <path d="M60 30H72L70 38H62Z" fill={PAL.yellow} />
-      <rect x="64.6" y="26" width="2.8" height="4.6" fill={PAL.steelDark} />
-      {/* The door with its "shh" sign: a face with a finger to its lips */}
-      <Shade color={PAL.woodShade} opacity={1} at={[44, 60, 5, 40]}>
-        <rect x="14" y="24" width="30" height="70" rx="1.5" fill={PAL.wood} />
-      </Shade>
-      <rect x="18" y="62" width="22" height="28" rx="1" fill="none" stroke={PAL.woodShade} strokeWidth="1.4" />
-      <rect x="36" y="56" width="5" height="2.6" rx="1" fill={PAL.steelDark} />
-      <circle cx="29" cy="41" r="11" fill={PAL.sky} />
-      <circle cx="29" cy="41" r="8.4" fill={SKIN.henk[0]} />
-      <path d="M25 38.4Q26.2 37.4 27.4 38.4M30.6 38.4Q31.8 37.4 33 38.4" fill="none" stroke={PAL.ink} strokeWidth="1.2" />
-      <path d="M25.6 45H32.4" stroke={PAL.mouth} strokeWidth="1.5" />
-      <path d={limb([29.2, 53], [29, 42.6], 3.6, 2.8)} fill={SKIN.henk[1]} />
-      {/* The chair */}
-      <g fill={PAL.blue}>
-        <rect x="52" y="58" width="4.4" height="38" rx="1" fill={PAL.blueShade} />
-        <rect x="52" y="74" width="24" height="4.4" rx="1" />
-        <rect x="52" y="58" width="4.4" height="20" rx="1" />
-        <rect x="54" y="78" width="3.4" height="18" rx="1" fill={PAL.blueShade} />
-        <rect x="71.6" y="78" width="3.4" height="18" rx="1" fill={PAL.blueShade} />
-      </g>
-      {/* The plant on the floor */}
-      <g>
-        <path d="M86 80Q80 66 84 56Q91 66 88 80Z" fill={PAL.green} />
-        <path d="M88 80Q90 64 97 58Q98 72 90 82Z" fill={PAL.greenShade} />
-        <path d="M86 82Q77 76 75 68Q84 70 88 80Z" fill={PAL.leaf} />
-        <path d="M80 80H95L93 97H82Z" fill={PAL.clay} />
-        <path d="M89 80H95L93 97H89Z" fill={PAL.clayShade} />
-      </g>
-      {/* The rolled-up mat leaning in the corner */}
-      <g transform="rotate(-8 106 97)">
-        <rect x="100" y="54" width="10" height="43" rx="2" fill={PAL.red} />
-        <rect x="106.4" y="54" width="3.6" height="43" rx="1" fill={PAL.redShade} />
-        <path d="M100 62H110M100 89H110" stroke={PAL.yellowShade} strokeWidth="1.6" />
-        <ellipse cx="105" cy="54" rx="5" ry="2.2" fill={PAL.redShade} />
-        <path d="M102.4 54Q105 52.2 107.6 54" fill="none" stroke={PAL.red} strokeWidth="1.2" />
-      </g>
+      {stilleKamer()}
     </g>
   ),
-
-  // "de hoofddoek": the headscarf — Amina, friendly, in her purple headscarf, and next to her a
-  // second headscarf in the same purple, neatly folded (soft layers, one corner hanging over the front).
   'w.hoofddoek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="amina" x={42} y={112} scale={0.8} expr="pleased" bold />

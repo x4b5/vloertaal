@@ -1,3 +1,4 @@
+import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { Voorkant } from './zitten';
@@ -328,15 +329,7 @@ export default {
   // "de werkgever": the employer — Henk in front of his company building.
   'w.werkgever': () => (
     <g>
-      <Ground cx={68} cy={106} rx={46} ry={4} />
-      <Shade color={PAL.steel} opacity={0.5} at={[116, 60, 12, 60]}>
-        <rect x="48" y="24" width="62" height="82" rx="3" fill={PAL.mist} />
-      </Shade>
-      <rect x="48" y="18" width="62" height="10" rx="3" fill={PAL.orange} />
-      {[0, 1, 2].map((r) =>
-        [0, 1, 2].map((c) => <rect key={`${r}${c}`} x={56 + c * 17} y={36 + r * 18} width="11" height="11" rx="2" fill={PAL.sky} />),
-      )}
-      <rect x="84" y="88" width="16" height="18" rx="2" fill={PAL.slate} />
+      {kantoorpand()}
       <Bust who="henk" x={39.8} y={120} scale={0.64} expr="pleased" />
     </g>
   ),
