@@ -330,13 +330,14 @@ export const rechtenUnit: RuleUnit = {
           why: 'Binnen 14 dagen na het tekenen mag je je nog bedenken.', whyMore: 'Doe dat op papier of per mail. Staat die termijn niet in het papier? Dan heb je 3 weken.',
         },
         // ⚖️ check: Je baas heeft meestal toestemming nodig van UWV of de rechter ⚖️.
-        // ⚖️ check: Bij ontslag krijg je vaak geld mee: de transitievergoeding ⚖️.
+        // ⚖️ check: Bij ontslag krijg je vaak geld mee: de transitievergoeding ⚖️. Ook als de werkgever een
+        //   tijdelijk contract niet verlengt (rijksoverheid.nl, 4-11-2026, gelezen op 25-12-2026).
         {
           kind: 'truefalse',
           id: 'r.l.rechten.4.tf2',
           statement: 'Je baas mag je zomaar ontslaan, als hij dat wil.',
           answer: false,
-          why: 'Je baas heeft meestal toestemming nodig van UWV of de rechter. Of jij gaat er zelf mee akkoord.', whyMore: 'Bij ontslag krijg je vaak geld mee: de transitievergoeding. In de proeftijd en bij een tijdelijk contract gelden andere regels. Moet je van je baas meteen weg, zonder opzegtermijn? Vraag dan meteen advies.',
+          why: 'Je baas heeft meestal toestemming nodig van UWV of de rechter. Of jij gaat er zelf mee akkoord.', whyMore: 'Bij ontslag krijg je vaak geld mee: de transitievergoeding. Meestal ook als je tijdelijke contract stopt omdat je werkgever niet verdergaat. In de proeftijd en bij een tijdelijk contract gelden andere regels voor ontslag. Moet je van je baas meteen weg, zonder opzegtermijn? Vraag dan meteen advies.',
         },
         // De vakbond (rapport hiaten, hoofdstuk 3): word lid vóór je een probleem hebt.
         // ⚖️ check: Ben je net lid? Dan is er soms een wachttijd ⚖️. Dan helpt de vakbond nog niet bij

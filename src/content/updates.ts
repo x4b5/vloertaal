@@ -19,6 +19,8 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-25',
     items: [
+      'Juridische teksten nagekeken bij de overheid en verbeterd. Nederland: huur van je minimumloon, je gezondheid bij een sollicitatie, geld bij ontslag, werken op hoogte, extra geboorteverlof en het melden van een ongeluk. De rekensommen over loon gebruiken nu 20 euro per uur, want het minimumloon gaat omhoog.',
+      'België: werk je via een interimkantoor of heb je een studentenjob? Dan zijn de eerste 3 werkdagen meestal een proeftijd. Eerder stond er dat een proeftijd niet meer bestaat. Ook nieuw: hoeveel er voor een boete of schade van je loon af mag.',
       'Het scherm van een onderwerp is rustiger. Je ziet alleen de volgende les groot; tik op bijvoorbeeld "5 lessen" voor de rest. De tekening is lager, en eronder staat een knop naar alle onderwerpen. Het spiekkaartje staat niet meer op dit scherm: je kunt het openen als je een onderwerp klaar hebt.',
       'Zinnen komen vaker terug. In "Herhaal vandaag" bouw je nu eerst twee zinnen en is er daarna pas de keuze: doorgaan of klaar voor vandaag.',
       'Wachten er veel oude woorden? Dan begint een nieuwe les met kort opwarmen: vier woorden en één zin uit eerdere lessen.',

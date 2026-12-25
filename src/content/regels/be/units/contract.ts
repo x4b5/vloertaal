@@ -146,7 +146,7 @@ export const be: BeUnit = {
         id: 'r.be.l.contract.2',
         title: 'Opzeggen, tijdelijk en vast',
         goal: 'Je weet dat er geen proeftijd meer is, wel een opzegtermijn. Je weet wat er gebeurt aan het eind van een tijdelijk contract.',
-        remember: 'Ook in het begin heb je een opzegtermijn. Vraag altijd je C4.',
+        remember: 'Ook in het begin heb je meestal een opzegtermijn. Vraag altijd je C4.',
         // Wie kan je helpen: een vakbond · gratis eerste juridisch advies (justitiehuis) · de VDAB
         //   en de vakbond of de HVW (als je werk stopt).
         help: ['vakbond', 'justitiehuis', 'hvw'],
@@ -181,9 +181,10 @@ export const be: BeUnit = {
             kind: 'rule',
             id: 'r.be.l.contract.2.ru1',
             emoji: '📅',
-            title: 'Ook in het begin heb je een opzegtermijn. Vraag altijd je C4.',
+            title: 'Ook in het begin heb je meestal een opzegtermijn. Vraag altijd je C4.',
             body: [
               'In België bestaat de oude proeftijd niet meer.',
+              'Werk je via een interimkantoor, of heb je een studentenjob? Dan zijn de eerste 3 werkdagen meestal wel een proeftijd.',
               'Wil je baas stoppen? Dan geeft hij je een opzegtermijn.',
               'Of hij betaalt je loon voor die tijd: een opzegvergoeding.',
               'In de eerste maanden is de opzegtermijn kort.',
@@ -191,15 +192,18 @@ export const be: BeUnit = {
             ],
             rule: 'geschreven',
           },
+          // ⚖️ check: bij uitzendarbeid en een studentenovereenkomst zijn de eerste 3 werkdagen wel een
+          //   proeftijd; bij uitzendarbeid kan het contract iets anders zeggen (werk.belgie.be "De
+          //   proefperiode" en "Uitzendarbeid", gelezen op 25-12-2026)
           // ⚖️ check: het proefbeding is afgeschaft sinds 1 januari 2014 (Wet eenheidsstatuut 26
           //   december 2013); of er sinds 2026 iets "zoals een proefperiode" terug is: bronnen spreken
           //   elkaar tegen (zie hierboven: Securex "niet formeel"; Loyens & Loeff "terugkeer")
           {
             kind: 'truefalse',
             id: 'r.be.l.contract.2.tf1',
-            statement: 'In het begin mag je baas je zonder opzegtermijn laten stoppen.',
+            statement: 'Je hebt een gewoon contract. In het begin mag je baas je zonder opzegtermijn laten stoppen.',
             answer: false,
-            why: 'De oude proeftijd bestaat niet meer. Ook in het begin heb je een opzegtermijn. Die is wel kort. Of je baas betaalt je loon voor die tijd. Vraag het na bij een vakbond.',
+            why: 'De oude proeftijd bestaat niet meer. Ook in het begin heb je een opzegtermijn. Die is wel kort. Of je baas betaalt je loon voor die tijd. Alleen bij interimwerk en een studentenjob is er meestal een proeftijd: de eerste 3 werkdagen. Vraag het na bij een vakbond.',
           },
           // ⚖️ check: opeenvolgende contracten van bepaalde tijd zonder onderbreking gelden in principe
           //   als één contract van onbepaalde tijd (Arbeidsovereenkomstenwet art. 10)

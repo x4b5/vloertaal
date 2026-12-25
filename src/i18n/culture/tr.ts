@@ -70,7 +70,7 @@ const t: CultureTranslation = {
     'c.alarm.o3': 'Önce dolabından montunu ve telefonunu alırsın.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.alarm.w': 'Duman hızla yayılır, o yüzden hemen çıkarsın. Eşyaların bekleyebilir. Toplanma alanında herkesi sayarlar: böylece kimse seni içeride aramak zorunda kalmaz.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.accident': 'Her kazayı bildir',
-    'c.accident.b': 'Her kazayı, küçük olsa bile, amirine veya BHV’er’e (iş yerindeki ilk yardım görevlisine) söyle. Bir ajans üzerinden mi çalışıyorsun? Ajansa da haber ver. Acil durumda önce 112’yi ara. Kazanın olduğu şirket, ciddi bir kazayı Nederlandse Arbeidsinspectie’ye bildirmek zorundadır (ajans üzerinden çalışıyorsan da): biri öldüğünde, kalıcı olarak yaralandığında veya hastanede yatması gerektiğinde. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
+    'c.accident.b': 'Her kazayı, küçük olsa bile, amirine veya BHV’er’e (iş yerindeki ilk yardım görevlisine) söyle. Bir ajans üzerinden mi çalışıyorsun? Ajansa da haber ver. Acil durumda önce 112’yi ara. Kazanın olduğu şirket, ciddi bir kazayı Nederlandse Arbeidsinspectie’ye bildirmek zorundadır (ajans üzerinden çalışıyorsan da): biri öldüğünde, kalıcı olarak yaralandığında veya birkaç saatliğine bile olsa hastanede yatması gerektiğinde. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.', // nieuw, nalezen
     'c.accident.p': 'İş arkadaşım yaralandı. İlk yardım görevlisi nerede?',
     'c.accident.s': 'Bir şey kaldırırken sırtını incitiyorsun. İşini kaybetmekten korkuyorsun. Ne yaparsın?',
     'c.accident.o1': 'Aynı gün amirine bildirirsin.', // nagelezen (2e lezing) // nagelezen AI 22 nov
