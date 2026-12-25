@@ -1,3 +1,4 @@
+import { lijmblok, lijmfles, lijmstreep, plankOpMuur, schroefMetDraaier } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
@@ -42,9 +43,6 @@ const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');
 const line = (d: string, stroke: string, w: number, opacity?: number) => (
   <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={opacity} />
 );
-
-/** Degrees to a unit vector. */
-const dir = (deg: number): Pt => [Math.cos((deg * Math.PI) / 180), Math.sin((deg * Math.PI) / 180)];
 
 /**
  * A block in the slanted view: the front face (x, y, w, h), its top going back `d` units to the top
@@ -137,15 +135,6 @@ function ScrewScene({ flat, grip }: { flat: boolean; grip: Grip }) {
  * Hands and the nut (vastzetten, lijmen)
  * ---------------------------------------------------------------------------------------- */
 
-/**
- * Where a gripping hand's wrist goes (kit `Hand pose="grip"`, rotated `ang` degrees, scale `s`) so
- * that the bar it holds runs through `p` at `ang` degrees: 15 units "above" its wrist (kit GRIP).
- */
-const gripWrist = (p: Pt, ang: number, s: number): Pt => {
-  const [c, sn] = dir(ang);
-  return [p[0] - 15 * s * sn, p[1] + 15 * s * c];
-};
-
 /* ------------------------------------------------------------------------------------------
  * The Allen key: a six-sided bar bent into an L
  * ---------------------------------------------------------------------------------------- */
@@ -159,34 +148,12 @@ export default {
     const out: Pt = [-0.786, 0.618];
     const across: Pt = [-out[1], out[0]];
     const at = (k: number, side = 0): Pt => [hole[0] + out[0] * k + across[0] * side, hole[1] + out[1] * k + across[1] * side];
-    const head = at(22);
     return (
       <g>
-        <Ground cx={52} cy={105} rx={44} ry={4} />
-        {/* The wall: big bricks, a light top, a dark side */}
-        <Slab x={10} y={22} w={72} h={83} d={18} front={PAL.clay} top={PAL.clayLight} side={PAL.clayShade} />
-        <path d="M10 43H82M10 64H82M10 85H82M46 22V43M28 43V64M64 43V64M46 64V85M28 85V105M64 85V105" stroke={PAL.clayShade} strokeWidth="2" opacity=".55" />
-        {/* The board on the wall, with its depth edge */}
-        <rect x="21" y="38" width="58" height="28" rx="2" fill={PAL.cardDark} />
-        <rect x="18" y="35" width="58" height="28" rx="2" fill={PAL.card} />
-        <Shine d="M23 40H40" color={WOOD_LIGHT} width={3} opacity={1} />
-        {/* The first screw, all the way in */}
-        <circle cx="28" cy="49" r="6" fill={PAL.steel} />
-        <circle cx="27.4" cy="48.4" r="4.6" fill={PAL.mist} />
-        {line('M24.4 48.4H30.4M27.4 45.4V51.4', PAL.slate, 1.8)}
-        {/* The second screw, half in */}
-        <ellipse cx={hole[0]} cy={hole[1]} rx="4.5" ry="4" fill={PAL.brown} />
+        {plankOpMuur()}
         <Move kind="from" dx={r1(out[0] * 18)} dy={r1(out[1] * 18)}>
-        {line(`M${pts([hole])}L${pts([head])}`, PAL.steel, 7)}
-        {line([6, 11, 16].map((k) => `M${pts([at(k, -3.4)])}L${pts([at(k - 2, 3.4)])}`).join(''), STEEL_DARK, 1.6)}
-        <circle cx={head[0]} cy={head[1]} r="8" fill={PAL.steel} />
-        <circle cx={head[0] - 0.7} cy={head[1] - 0.7} r="6.4" fill={PAL.mist} />
-        {line(`M${head[0] - 4.8} ${head[1] - 0.7}H${head[0] + 3.4}M${head[0] - 0.7} ${head[1] - 4.8}V${head[1] + 3.4}`, PAL.slate, 2.2)}
-        {/* The screwdriver on the screw, in a fist, the forearm from below */}
-        {line(`M${pts([at(23)])}L${pts([at(38)])}`, PAL.steelDark, 3.4)}
-        {line(`M${pts([at(39)])}L${pts([at(62)])}`, PAL.orange, 10)}
-        {line(`M${pts([at(41, 2.6)])}L${pts([at(60, 2.6)])}`, PAL.orangeShade, 2.6)}
-        <Hand pose="grip" x={r1(at(51)[0] + 5.7)} y={r1(at(51)[1] + 7.3)} rotate={-38} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+          {schroefMetDraaier()}
+          <Hand pose="grip" x={r1(at(57)[0] + 5.7)} y={r1(at(57)[1] + 7.3)} rotate={-38} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
         </Move>
         <Tick x={100} y={24} r={13} />
       </g>
@@ -227,33 +194,14 @@ export default {
   // of white glue runs along the top of a darker wooden block to the nozzle. On the intro card the
   // bottle moves to the right and the line of glue runs out behind it.
   'w.lijmen': () => {
-    const tip: Pt = [58, 70];
-    const ang = -58;
-    const s = 0.85;
-    const [ux, uy] = dir(ang);
-    const grip: Pt = [tip[0] + ux * 58, tip[1] + uy * 58];
-    const wrist = gripWrist(grip, ang, s);
     return (
       <g>
-        <Ground cx={54} cy={104} rx={46} ry={4} />
-        <Slab x={10} y={80} w={64} h={22} d={34} front={PAL.cardShade} top={PAL.card} side={PAL.cardDark} />
-        {/* The line of glue along the block's top, ending at the nozzle */}
-        <Move kind="grow" grow={0.15}>
-          {line(`M20 73.4H${tip[0] - 2}`, PAL.mist, 9)}
-          {line(`M20 71.6H${tip[0] - 2}`, PAL.white, 7)}
-        </Move>
+        {lijmblok()}
+        {/* The line of glue, ending at the nozzle */}
+        <Move kind="grow" grow={0.15}>{lijmstreep()}</Move>
         <Move kind="slow" dx={-30}>
-        {/* The bottle, nozzle down: an orange nozzle and cap, a fat white body with a blue label */}
-        <g transform={`translate(${tip[0]} ${tip[1]}) rotate(${ang})`}>
-          <path d="M0 -2L13 -5.5V5.5L0 2Z" fill={PAL.orange} stroke={PAL.orange} strokeWidth="1.6" strokeLinejoin="round" />
-          <rect x="11" y="-9.5" width="9" height="19" rx="2.5" fill={PAL.orangeShade} />
-          <Shade color={PAL.mist} opacity={1} at={[45, 18, 34, 10]}>
-            <path d="M18 -8Q20 -16 30 -16H66Q70 -16 70 -12V12Q70 16 66 16H30Q20 16 18 8Z" fill={PAL.paper} />
-          </Shade>
-          <rect x="31" y="-16.5" width="16" height="33" fill={PAL.blue} />
-        </g>
-        {/* The fist round the end of the bottle, squeezing it (5 December 2026, pose "grip"), the arm from the right */}
-        <Hand pose="grip" x={wrist[0]} y={wrist[1]} rotate={ang} scale={s} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
+          {lijmfles()}
+          <Hand pose="hold" x={104} y={31} rotate={-76} scale={0.8} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
         </Move>
       </g>
     );

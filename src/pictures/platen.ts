@@ -8,7 +8,7 @@ import { lees, platen as eerste } from './platenEerste';
  * The pictures of the first topics are in ./platenEerste.ts.
  */
 const PLATEN: Record<string, string> = {
-  '0': 'e.doelwit e.geheim e.nepnieuws e.tekstballon w.aankruisen w.abonnement w.account w.achterelkaar w.afgelast w.aflopen w.afwijzing w.anoniem w.app w.april w.augustus w.avond w.bacterie w.bankafschrift w.bbl w.bedrijfsregels w.bericht w.betaaldag w.bewijs w.binnenkort w.bliksem w.bonnetje w.brandslang w.bruto w.buiten w.certificaat w.checklist w.cijfer w.controleren w.dag w.datum w.december w.doorgaan w.duizend w.elkedag w.energierekening w.euro w.februari w.feestdag w.formulier w.fout w.fulltime w.gasleiding w.gebeld w.gebruikersnaam w.gecontroleerd w.gegevens w.gemisteoproep w.goedkoop w.halvedagen w.handtekening w.heftruckcertificaat w.hemelvaartsdag w.hittegolf w.honderd w.hoofdletters w.huisnummer w.inhouding w.inlogcode w.inspectie w.installeren w.instructie w.inzoomen w.jaaropgave w.januari w.juli w.juni w.kamer w.kamerlijst w.kilometerstand w.kl.maan w.kwartaal w.laatstewerkdag w.latedienst w.lijst w.loonstrook w.lotnummer w.maand w.maandag w.maart w.mei w.meldpunt w.messenhouder w.middag w.millimeter w.morgen w.morgenvroeg w.naambordje w.nacht w.nachtdienst w.nachtslot w.nalezen w.navigatie w.navragen w.negentig w.nietstoren w.november w.nummer w.ochtend w.oktober w.omvormer w.onbekend w.onderwerp w.onlinezetten w.ontruimingsplan w.ophaaldag w.order w.oudennieuw w.overmorgen w.overslaan w.parttime w.plan w.plattegrond w.postcode w.proefdag w.raam w.ramadan w.reageren w.route w.ruitenwisser w.scheur w.screenshot w.seizoen w.september w.sleutelkluis w.sms w.soms w.sticker w.stroomuitval w.tekening w.termijn w.terugbellen w.thermostaat w.totaal w.totenmet w.uitschrijven w.update w.urenlijst w.urinoir w.vaak w.vakantiedagen w.vakje w.vastelasten w.veertig w.veiligheidsblad w.ventilatiebox w.verbeteren w.verbruik w.verjaardagskalender w.verkiezing w.verlengen w.verplichtveld w.vertaalapp w.vertaling w.verzetten w.vijftig w.vog w.voicemail w.volgendemaand w.volgendeweek w.vorigeweek w.vrachtbrief w.vreemdvoorwerp w.vrijedag w.vroegedienst w.waarschuwingslampje w.wachtdag w.wachtlijst w.wachtwoord w.week w.weekenddienst w.weerapp w.werkvergunningveilig w.wijziging w.wissen w.zaagbroek w.zaterdag w.zestig w.zorgplan zg.waagt',
+  '0': 'e.doelwit e.geheim e.nepnieuws e.tekstballon w.aankruisen w.abonnement w.account w.achterelkaar w.afgelast w.aflopen w.afwijzing w.anoniem w.app w.bacterie w.bankafschrift w.bbl w.bedrijfsregels w.bericht w.betaaldag w.bewijs w.binnenkort w.bliksem w.bonnetje w.brandslang w.bruto w.certificaat w.checklist w.cijfer w.controleren w.datum w.doorgaan w.duizend w.elkedag w.energierekening w.euro w.feestdag w.formulier w.fout w.fulltime w.gasleiding w.gebeld w.gebruikersnaam w.gecontroleerd w.gegevens w.gemisteoproep w.goedkoop w.halvedagen w.handtekening w.heftruckcertificaat w.hemelvaartsdag w.hittegolf w.honderd w.hoofdletters w.huisnummer w.inhouding w.inlogcode w.inspectie w.installeren w.instructie w.inzoomen w.jaaropgave w.kamer w.kamerlijst w.kilometerstand w.kl.maan w.kwartaal w.laatstewerkdag w.latedienst w.lijst w.loonstrook w.lotnummer w.maand w.maandag w.meldpunt w.messenhouder w.millimeter w.morgen w.morgenvroeg w.naambordje w.nachtdienst w.nachtslot w.nalezen w.navigatie w.navragen w.negentig w.nietstoren w.nummer w.omvormer w.onbekend w.onderwerp w.onlinezetten w.ontruimingsplan w.ophaaldag w.order w.oudennieuw w.overmorgen w.overslaan w.parttime w.plan w.plattegrond w.postcode w.proefdag w.raam w.ramadan w.reageren w.route w.ruitenwisser w.scheur w.screenshot w.seizoen w.sleutelkluis w.sms w.soms w.sticker w.stroomuitval w.tekening w.termijn w.terugbellen w.thermostaat w.totaal w.totenmet w.uitschrijven w.update w.urenlijst w.urinoir w.vaak w.vakantiedagen w.vakje w.vastelasten w.veertig w.veiligheidsblad w.ventilatiebox w.verbeteren w.verbruik w.verjaardagskalender w.verkiezing w.verlengen w.verplichtveld w.vertaalapp w.vertaling w.verzetten w.vijftig w.vog w.voicemail w.volgendemaand w.volgendeweek w.vorigeweek w.vrachtbrief w.vreemdvoorwerp w.vrijedag w.vroegedienst w.waarschuwingslampje w.wachtdag w.wachtlijst w.wachtwoord w.week w.weekenddienst w.weerapp w.werkvergunningveilig w.wijziging w.wissen w.zaagbroek w.zaterdag w.zestig w.zorgplan zg.waagt',
   '1': 'e.halfacht e.hengel e.kompas e.regelboek e.rekenmachine e.wijziging w.achterdeur w.activeringscode w.ai w.allergenenlijst w.band w.beltegoed w.berichtenbox w.betalen w.bijhouden w.bijzonderheid w.brief w.brutoloon w.bungalow w.deurklink w.digid w.halfacht w.hulp w.kamernummer w.kapot w.kl.muur w.klokrond w.kwartover w.kwartvoor w.leerdoel w.lekkeband w.mail w.menu w.nieuwsbrief w.openstaan w.opgeruimd w.overuren w.piep w.plaatje w.planning w.posten w.postkamer w.powerbank w.reisplanner w.rem w.remvloeistof w.rolluik w.stempas w.stroom w.tijdstip w.uitverkocht w.uurloon w.verlof w.versturen w.vertraging w.vochtlijst w.werkbon w.werktelefoon w.werktijden zg.oefening',
   '2': 'w.alarmlabel w.bandenprofiel w.brandbaar w.chatbot w.dockdeur w.duren w.filmpje w.huisregels w.inladen w.inloggen w.nlalert w.opladen w.post w.schakelaar w.stopcontact w.tegellijm w.telefoonnummer w.tht w.uitloggen w.uitnodiging w.uren w.ventilatie w.virus w.waterdruk w.weerbericht w.werktijd w.zonnebrand',
   '3': 'w.alarmmelding w.echo w.gevarendriehoek w.halfuur w.kl.deur w.kwartier w.lagenmaatlat w.meterkast w.multimeter w.parlement w.sollicitatiebrief w.spiegel w.straatnaam w.uur w.vangplaat',
@@ -22,9 +22,9 @@ const PLATEN: Record<string, string> = {
   '11': 'w.loon',
   '12': 'w.tijdslot',
   '13': 'w.gas w.voorschot',
-  '19': 'w.kas',
   '27': 'w.delen',
   '160': 'w.thermokleding',
+  '179': 'w.dag w.middag',
   '0,0.99,-0.32': 'be.w.doorbetalen w.aanmaning w.boete w.herkansing w.notitieboekje w.verdacht',
   '1,1.01,-0.25': 'e.kaartje',
   '0,0.98,-0.34': 'w.advertentie w.picklijst',
@@ -32,6 +32,7 @@ const PLATEN: Record<string, string> = {
   '0,1.01,-0.25': 'w.afvalpas w.bankrekening w.kaartje w.klantenkaart',
   'd1': 'w.appartement w.bibliotheek w.kluisje w.koelcel w.lift w.minibar w.sanitairgebouw w.schap w.supermarkt w.verdieping w.vriescel w.winkel w.zekering',
   'd0': 'w.automatisch w.brandmeldcentrale w.prikklok w.sleutelkast',
+  '243,0.9,-0.4': 'w.avond',
   '0,0.6,-0.17': 'w.bankpas',
   '0,1.01,-0.45': 'w.bedrag',
   'd2': 'w.bewaren w.compleet w.cvketel w.droger w.kerk w.kl.zaak w.koelvak w.koffieautomaat w.leverancier w.magazijn w.muziek w.oplegger w.stoplicht w.vaatwasser w.vestiging w.wasmachine zg.temooi',
@@ -52,6 +53,8 @@ const PLATEN: Record<string, string> = {
   '1,1,-0.28': 'w.korting',
   'd8': 'w.leerbedrijf',
   'd88': 'w.linnenkamer',
+  '281,1.05,-0.46': 'w.nacht',
+  '206,1.48,-0.65': 'w.ochtend',
   'd14': 'w.pantry',
   '0,0.9,-0.29': 'w.paspoort',
   '1,0.58,-0.86': 'w.prijskaartje',

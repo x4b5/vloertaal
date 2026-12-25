@@ -1,6 +1,6 @@
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
+import { PAL } from '../kit';
 
 /** A five-pointed star centred on (x, y), outer radius r. */
 const star = (x: number, y: number, r: number) =>
@@ -30,9 +30,7 @@ export default {
 ) }]} />
       {/* Table */}
       <Voorkant x0={11} x1={109} y={90} floor={109} />
-      <rect x="6" y="84" width="108" height="10" rx="3" fill={PAL.cardShade} />
-      <rect x="6" y="80" width="108" height="8" rx="3" fill={PAL.card} />
-      <Shine d="M12 82H30" opacity={0.5} width={2.4} />
+      <Blad x0={6} x1={114} y={81} h={5.5} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

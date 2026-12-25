@@ -1,3 +1,5 @@
+import { Blad, Voorkant } from '../zitten';
+import { useId } from 'react';
 export { Munt as Coin, Telefoon as Phone } from '../echt/vast';
 import { Huis, WIT } from '../echt/huis';
 import type { ReactNode } from 'react';
@@ -52,13 +54,13 @@ export function Heart({ x, y, w, color = PAL.red }: { x: number; y: number; w: n
 
 /** A jagged red mark where something hurts. */
 export function Hurt({ x, y, r = 9 }: { x: number; y: number; r?: number }) {
-  const n = 8;
-  const p = Array.from({ length: n * 2 }, (_, i) => {
-    const a = (i / (n * 2)) * Math.PI * 2;
-    const q = i % 2 ? r * 0.55 : r;
-    return `${r1(x + Math.cos(a) * q)} ${r1(y + Math.sin(a) * q)}`;
-  });
-  return <path d={`M${p.join('L')}Z`} fill={PAL.red} opacity=".9" />;
+  const id = `hurt${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  return (
+    <g>
+      <radialGradient id={id}><stop stopColor={PAL.red} stopOpacity=".95" /><stop offset=".4" stopColor={PAL.red} stopOpacity=".72" /><stop offset="1" stopColor={PAL.red} stopOpacity="0" /></radialGradient>
+      <ellipse cx={x} cy={y} rx={r1(r * 1.35)} ry={r1(r * 1.15)} fill={`url(#${id})`} />
+    </g>
+  );
 }
 
 /** The green hospital-style cross in a white disc. */
@@ -111,8 +113,8 @@ export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: num
 export function Desk({ y = 92, color = PAL.wood, shade = PAL.woodShade }: { y?: number; color?: string; shade?: string }) {
   return (
     <g>
-      <rect x="8" y={y} width="104" height="8" rx="2" fill={color} />
-      <rect x="12" y={y + 8} width="96" height={r1(110 - y - 8)} fill={shade} />
+      <Voorkant x0={12} x1={108} y={y + 7} floor={110} />
+      <Blad x0={8} x1={112} y={y + 1} top={color === PAL.wood ? undefined : color} edge={color === PAL.wood ? undefined : shade} />
     </g>
   );
 }

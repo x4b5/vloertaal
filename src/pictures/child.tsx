@@ -5,7 +5,8 @@ import { Gezicht } from './leven/kop';
 import { Handje } from './leven/lijf';
 import { toward } from './licht';
 import { dark, tube, type Profile } from './leven/vorm';
-import { Hand, PAL, SKIN, Shade, r1, type HandPose, type Pt } from './kit';
+import { HangArms, shoulderClip } from './bustBody';
+import { BUST, Hand, PAL, SKIN, Shade, r1, type HandPose, type Pt } from './kit';
 
 /**
  * Children in style B (5 December 2026, docs/tekenstijl.md "Kinderen"). Children have no cast
@@ -95,7 +96,7 @@ const STAART = 'M42 46.6C37 41.6 29.6 43 27.8 50C26.4 56 28.6 63.6 34 68.4C33.4 
 
 /** The front hair's outline per style. */
 const VOOR: Partial<Record<ChildHair, string>> = {
-  short: 'M39.6 62C36.8 50 38.4 38 47 32.2C51.6 28.4 59.6 27.8 66 29.4C75.4 31 82 39.6 81.6 51C81.4 55 80.8 58.4 80 61.4L78.6 60.6C78.8 55.6 77.8 51.8 75.8 48.6C74.4 50.4 71.8 50 70.2 47.2C67.8 50.4 63.4 50.4 61.4 46.4C58.6 50.2 53.8 50.2 51.8 46.8C50 49.8 46.6 50.4 44.8 49.4C43 52.6 42.4 57 42.8 61.6Z',
+  short: 'M41.4 58.6C40 55 38.8 50.4 39.2 46C39.6 40.8 41.6 36.4 45 33.6L44.4 31.4C46.4 31.6 47.6 31.2 49.4 30.4C52 29 54.4 28.6 56.4 28.8L57.6 27.2C59 28 60.4 28.6 62.4 28.6C66 28.4 69.8 29.6 72.6 31.6L75 31.4C75 32.8 75.6 33.8 76.6 35C79.8 38.8 81.2 43.8 80.9 49.6C80.8 53 80.2 55.8 79.2 58.4C78.8 55 78 51.8 76.4 49.2C75.2 47.4 73.8 46 72.2 45C72.8 47 72.6 48.6 72 50.2C70 48.8 68.2 47.2 66.6 45.2C66.8 47.2 66.4 49 65.4 50.8C62.8 49.4 60.4 47.4 58.6 45C58.6 47 58 48.8 56.8 50.4C54.6 49 52.8 47.4 51.4 45.4C51 48 49.6 50.2 47.4 51.8C46 50.8 45.4 49.8 45 48.6C43.4 51.4 42.2 54.8 41.4 58.6Z',
   bob: 'M39 66C36.6 46 44.6 29.8 60 29.8C75.6 29.8 83 44 81.2 65C80.6 57 78.6 51.4 75.4 47.4C70 50 61.6 49 56.4 43.8C52.8 48.6 47.4 50.8 43.8 51C41.6 55 40.2 60.4 39 66Z',
   tails: 'M40.2 59.6C37.6 44 45 30 60 30C75 30 82.4 44 79.8 59.6C79 53.6 76.6 48.6 72.8 46C68.4 44.6 63.6 42.8 60.4 39.6C56.8 43 51.6 44.8 47.2 46C43.4 48.6 41 53.6 40.2 59.6Z',
 };
@@ -139,8 +140,10 @@ function Haar({ style, kleur: { fill, shade, rim }, deel }: { style: ChildHair; 
           <clipPath id={id}><path d={voor} /></clipPath>
           <path d={voor} fill={fill} />
           <g clipPath={`url(#${id})`}>
-          {plukken([40, 60, 37.8, 48, 42, 36, 55, 29.6], [54, 48, 48.6, 43, 49, 36, 57, 30], 15)}
-          {plukken([54.6, 48.4, 53, 42, 54, 35, 58, 30], [79.8, 59, 81, 47, 77, 35, 63, 29.6], 21)}
+          {/* The locks fall from the crown to the points of the fringe, some in the shade */}
+          <path d="M53 30.4C49 35 47.4 41 47.4 51.8C46 50.8 45.4 49.8 45 48.6C45.4 41 47.6 34.6 53 30.4ZM56.4 30C56 36 57 42 60.6 47C59.4 46.2 58.8 45.6 58.6 45C58.6 47 58 48.8 56.8 50.4C54.6 44 54 36 56.4 30ZM60 30C63.6 34 67.6 39.6 68.6 47.2L66.6 45.2C66.8 47.2 66.4 49 65.4 50.8C65.8 42 63.6 35.6 60 30ZM64 29.6C71 33 76.6 40 77.4 50.8L72.2 45C72.8 47 72.6 48.6 72 50.2C72.6 42 69.8 34.6 64 29.6Z" fill={shade} opacity=".55" />
+          {plukken([41.6, 57, 39.6, 47, 43, 36, 54, 30], [56.6, 49, 53.4, 43, 53.4, 36, 57, 30], 11)}
+          {plukken([58, 45, 56.6, 41, 57, 35, 58, 30], [79.8, 56, 80, 46, 75, 35, 62, 29.6], 15)}
           </g>
         </>
       );
@@ -214,6 +217,7 @@ export interface ChildLook {
 /** A child's head in the character box (120 x 140, the neck base at (60, 96)). */
 export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', tone = 'brown', lash = false, expr = 'pleased', emotion, mouth, look, bold = false, cap = false, neck = true }: ChildLook) {
   const { h, top, chin, face } = HEADS[age];
+  const vlak = `kh${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [sk, sh] = skin;
   const hc = HAIR[tone];
   const rek = `translate(60 ${r1(top - 33.2)}) scale(${r1((h / 19.4) * 100) / 100} 1) translate(-60 0)`;
@@ -247,7 +251,12 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
           <Gezicht own={own} skin={sk} expr={expr} emotion={emotion} mouth={mouth} gaze={look} />
         </g>
         {/* The hair over the forehead, and its soft shade on the skin */}
-        {hair in VOOR && ln('M44.6 52.6C48 52.6 52 51.8 56 50.4C62 52.4 70 52.6 75.4 51.4', sh, 2.4, 0.3)}
+        {VOOR[hair] && (
+          <>
+            <clipPath id={vlak}><path d={face} /></clipPath>
+            <g clipPath={`url(#${vlak})`}><path d={VOOR[hair]} transform={`${rek} translate(.6 1.8)`} fill={sh} opacity=".5" /></g>
+          </>
+        )}
         <g transform={rek}><Haar style={hair} kleur={hc} deel="front" /></g>
         {cap && <Cap h={h} top={top} />}
       </g>
@@ -287,8 +296,8 @@ export function ChildHead({ x, y, s = 0.5, rot = 0, flip = false, ...look }: Chi
   );
 }
 
-/** A child's narrow, sloping shoulders in the character box (the cast's BUST is 101 wide; this is 72). */
-export const CHILD_BUST = 'M24 134L25.2 119Q26.8 105.4 38.6 101.4L52.4 96.6H67.6L81.4 101.4Q93.2 105.4 94.8 119L96 134Z';
+/** The cast's shoulders and hanging arms, narrowed to a child's (the cast's BUST is 101 wide; this is 75). */
+const SMAL = 'translate(60 134) scale(.74 .95) translate(-60 -134)';
 
 /**
  * A child as a head-and-shoulders bust, placed like the cast's `Bust`: (x, y) is the middle of the
@@ -303,31 +312,36 @@ export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, turn = x
   lap?: [string, string];
 }) {
   const [c, cs] = shirt;
+  const id = `kb${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   const [sk, sh] = look.skin ?? SKIN.bram;
   const narrow = look.age === 'toddler' || look.age === 'baby';
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
       {/* A toddler or baby has narrower shoulders: the head looks bigger against them */}
       <g transform={narrow ? 'translate(60 0) scale(0.84 1) translate(-60 0)' : undefined}>
-        {rim && <path d={CHILD_BUST} fill="none" stroke={rim} strokeWidth="2.6" strokeLinejoin="round" />}
-        <Shade color={cs} opacity={1} at={[96, 118, 13, 24]}>
-          <path d={CHILD_BUST} fill={c} />
-        </Shade>
-        {/* The sleeves hang beside the body, with the folds of the cloth at the armpit and the elbow */}
-        {ln('M38.4 107C36.2 115 35.4 124 35.6 133.6M81.6 107C83.8 115 84.6 124 84.4 133.6', cs, 1.6)}
-        {ln('M37.4 111.4C40.4 113.8 43.6 114.6 47 114M37 116C39 118.4 41 119.6 43.4 120M82.6 111.4C79.6 113.8 76.4 114.6 73 114M83 116C81 118.4 79 119.6 76.6 120M26.4 122.6C29.2 123.6 32 123 34.4 121.2M93.6 122.6C90.8 123.6 88 123 85.6 121.2', cs, 1.3, 0.7)}
-        {ln('M41 103.4C34.6 105.6 30.4 109.4 28.8 116', '#ffffff', 2.2, 0.16)}
+        <g transform={SMAL}>
+          {rim && <path d={BUST} fill="none" stroke={rim} strokeWidth="3" strokeLinejoin="round" />}
+          <clipPath id={id}><path d={shoulderClip('hang', 'hang')} /></clipPath>
+          <g clipPath={`url(#${id})`}>
+            <path d={BUST} fill={c} />
+            <path d="M80 94C88 104 88 120 87 134.2H96V94Z" fill={cs} opacity=".7" />
+            {ln('M35 124C40 121.6 44 118 47 113.6M36 130.6C42 129 47.6 126 52 122M85.4 116.6C81 117.4 77 119.8 74 123.4M85 126C81.4 126.4 78.4 127.6 76 129.6', cs, 1.5, 0.75)}
+            {ln('M40 104.6C45 103.4 48.4 101.6 51 99', '#ffffff', 2.6, 0.2)}
+          </g>
+          <HangArms who="stranger" trui={shirt} id={`${id}a`} left right />
+        </g>
       </g>
       <g transform={(turn === 'l') !== flip ? 'translate(120 0) scale(-1 1)' : undefined}>
         {/* A baby has no neck: the head sits on the shoulders, not above them */}
-        {look.age === 'baby' ? <g transform="translate(0 9)"><ChildHeadArt {...look} /></g> : <ChildHeadArt {...look} />}
+        <g transform={look.age === 'baby' ? 'translate(60 105) scale(.94) translate(-60 -96)' : 'translate(60 97) scale(.93) translate(-60 -97)'}><ChildHeadArt {...look} /></g>
       </g>
       {/* The round neck of the T-shirt in front of the neck */}
       {look.age !== 'baby' && (
         <>
           <path d="M52.4 96.2Q60 101.6 67.6 96.2Z" fill={sh} />
           <path d="M53.4 96.2Q60 100 66.6 96.2V95H53.4Z" fill={sk} />
-          {ln('M51.6 96.6Q60 102.4 68.4 96.6', cs, 2)}
+          {ln('M51.4 96.2Q60 103 68.6 96.2', c, 3.4)}
+          {ln('M50.6 97.6Q60 105.4 69.4 97.6M52.8 95.6Q60 101 67.2 95.6', cs, 0.9)}
         </>
       )}
       {lap && (

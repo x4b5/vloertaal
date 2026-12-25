@@ -1,6 +1,7 @@
+import { cursisten } from './echt/achter';
 import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
 import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -278,14 +279,7 @@ export default {
       {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
       <path d="M80 92H121V120H80Z" fill={PAL.navy} />
       <Bust who="henk" x={97} y={96} scale={0.52} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 72, y: 66, rotate: -40, scale: 0.42, mirror: true, elbow: [72, 92] }]} />
-      {/* Learners from behind */}
-      <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
-      <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
-      <path d="M37.4 77.6C41 80 43 84.4 43 90C43 96 41.6 100 39.5 102.5H36C38 99 38.8 95 38.8 90C38.8 84.6 38.4 80.6 37.4 77.6Z" fill={PAL.purpleShade} />
-      <path d="M66 120L67.5 110Q69 102.5 77 101.5H99Q107 102.5 108.5 110L110 120Z" fill={PAL.orange} />
-      <rect x={82.5} y={88} width={11} height={14} fill={SKIN.bram[1]} />
-      <path d="M76 92C76 81 81 75 88 75C95 75 100 81 100 92Z" fill={PAL.yellow} />
-      <rect x={73} y={90} width={30} height={4.4} rx="1.2" fill={PAL.yellowShade} />
+      {cursisten()}
     </g>
   ),
 
@@ -297,8 +291,7 @@ export default {
         {/* The desk, the test paper flat on it, her arm from the shoulder, the elbow on the desk, the hand writing */}
         <Bust who="amina" x={46} y={82} scale={0.58} emotion="serious" gaze={[-0.4, 1]} reach={[{ side: 'r', x: 71, y: 79.4, rotate: -70, scale: 0.44, elbow: [85, 74], keep: true, under: <>
         <Voorkant x0={10} x1={110} y={90} floor={109} />
-        <rect x={6} y={86} width={108} height={7} rx="3" fill={PAL.cardShade} />
-        <rect x={6} y={73} width={108} height={16} rx="3" fill={PAL.card} />
+        <Blad x0={6} x1={114} y={74} h={5.5} />
         <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.paperShade} transform="translate(0 1.6)" />
         <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.white} />
         <path d="M31 78.6L32.6 80.2L36 76.8" fill="none" stroke={PAL.ok} strokeWidth="1.8" />

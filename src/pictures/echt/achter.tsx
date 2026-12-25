@@ -185,3 +185,49 @@ export const uitslaandeVlam = teken('uitslaandevlam', (p) => {
   p.p('M64 316C36 302 34 270 52 252C52 266 58 272 64 270C56 238 74 214 98 200C94 220 104 228 110 240C118 232 118 224 116 214C140 234 144 266 134 286C142 282 144 276 144 268C154 292 138 314 112 318Z', p.lin(80, 200, 90, 318, [0, '#d8341e'], [0.5, '#f07a1e'], [1, '#ffb42e']));
   p.p('M74 316C58 304 62 284 74 276C76 286 82 288 84 282C82 264 92 252 102 244C102 262 118 270 120 286C122 302 114 314 104 317Z', p.lin(80, 244, 90, 318, [0, '#ffb42e'], [0.6, '#ffdf5a'], [1, '#fff6cf']));
 });
+
+/** Two people on a course, seen from behind: a green jumper with a purple headscarf, an orange shirt with short brown hair. */
+export const cursisten = teken('cursisten', (p) => {
+  rugje(p, 128, 482, 0.98, { haar: '#7b4bb0', huid: HUID.midden, shirt: '#3b8c55', stijl: 'hoofddoek' });
+  rugje(p, 352, 484, 0.98, { haar: '#6b4226', huid: HUID.licht, shirt: '#ea7a1e' });
+});
+
+/** The operator on an office chair, seen from behind, both hands on the desk in front. The seat's foot stands at (240, 416). */
+export const operator = teken('operator', (p) => {
+  const huid = '#e9b694';
+  p.p('M236 372H246V404H236Z', p.lin(236, 0, 246, 0, [0, '#8b98a1'], [1, '#2d373e']));
+  p.p('M240 396C214 398 190 404 178 414L186 418C204 410 224 408 240 408S276 410 294 418L302 414C290 404 266 398 240 396Z', p.lin(0, 396, 0, 418, [0, '#4a565f'], [1, '#171d22']));
+  for (const x of [182, 240, 298]) p.e(x, 419, 7, 5, '#171d22');
+  for (const k of [-1, 1]) {
+    p.g(`translate(240 0) scale(${k} 1)`, () => {
+      p.p('M88 262C94 256 106 254 112 260C116 268 112 280 104 284H92C86 278 84 268 88 262Z', p.lin(84, 254, 114, 284, [0, tint(huid, 0.2)], [1, tint(huid, -0.3)]));
+      p.l('M92 262V272M99 259V271M106 260V271', tint(huid, -0.45), 1.8, { o: 0.6 });
+      p.p('M48 306C64 296 84 300 88 318C92 306 86 292 84 280H112C116 304 114 332 104 348C92 356 70 350 54 340Z', p.lin(50, 290, 114, 350, [0, '#5b9ad2'], [0.5, '#2f74b5'], [1, '#17436f'])).l('M84 286H112M88 318C92 330 88 340 80 346', '#123457', 2.4, { o: 0.5 });
+    });
+  }
+  rugje(p, 240, 378, 0.92, { haar: '#6b4226', huid, shirt: '#2f74b5' });
+  p.p('M184 316C196 306 284 306 296 316C302 334 300 362 294 380C278 390 202 390 186 380C180 362 178 334 184 316Z', p.lin(180, 306, 300, 390, [0, '#6c7a84'], [0.35, '#3c4850'], [1, '#12171b'])).l('M192 320C216 312 264 312 288 320', '#ffffff', 2.4, { o: 0.35 }).l('M196 334V374M284 334V374', '#0d1114', 2.4, { o: 0.5 });
+});
+
+/** A pressure sore: raw skin with an edge, in a red patch that runs out into the skin. Its middle at (0, 0). */
+export const doorligplek = teken('doorligplek', (p) => {
+  p.e(0, 0, 50, 44, p.rad(0, 0, 50, 44, [0, '#d2362c', 0.8], [0.5, '#d2362c', 0.45], [1, '#d2362c', 0]));
+  p.p('M-21 -8C-18 -20 -2 -23 9 -18C21 -13 24 0 18 11C10 21 -8 21 -16 12C-22 6 -23 -2 -21 -8Z', p.rad(-3, -2, 24, 22, [0, '#7a1712'], [0.6, '#b32a22'], [1, '#d9604f'])).l('M-20 -6C-16 -18 -2 -21 9 -16C19 -11 22 0 17 10', '#f3b9a6', 2.6, { o: 0.75 });
+  p.l('M-8 -6C-3 -10 4 -8 6 -3M-6 6C0 10 8 8 10 3', '#4d0c09', 2.6, { o: 0.6 }).e(-7, -9, 4, 2, '#ffffff', { o: 0.5, t: 'rotate(-24 -7 -9)' });
+});
+
+/** Drawing blood: the band round the upper arm with its clip; the needle with its blue holder and the tube with a purple cap. The needle's tip at (184, 312). */
+export const stuwband = teken('stuwband', (p) => {
+  p.p('M64 254C74 250 84 252 88 258C78 288 70 326 68 370C62 378 50 378 42 372C44 330 52 288 64 254Z', p.lin(42, 300, 90, 320, [0, '#7cb6ea'], [0.4, '#2f74b5'], [1, '#143c66'])).l('M72 260C62 292 56 330 54 370', '#12385f', 2, { o: 0.5 });
+  p.p('M50 292L88 300L84 330L46 322Z', p.lin(50, 292, 84, 330, [0, '#ffffff'], [1, '#aab6bf'])).l('M60 302L78 306M58 312L76 316', '#6c7a84', 2.4);
+});
+export const bloedbuis = teken('bloedbuis', (p) => {
+  p.e(184, 313, 9, 5, '#a8231c', { o: 0.7 });
+  p.g('translate(184 312) rotate(36)', () => {
+    p.p('M-1.6 0L0 -4L1.6 0L2.4 -62H-2.4Z', p.lin(-3, 0, 3, 0, [0, '#f3f6f8'], [1, '#77858f']));
+    p.p('M-8 -58H8L11 -72H-11Z', '#2f86c8').p('M-22 -72C-22 -76 22 -76 22 -72V-168H-22Z', p.lin(-22, 0, 22, 0, [0, '#eef8ff', 0.85], [0.3, '#c4e2f6', 0.6], [1, '#6fa6cc', 0.85])).p(blok(-32, -176, 64, 10, 4), p.lin(-32, 0, 32, 0, [0, '#e2f2fc'], [1, '#7ba9c8']));
+    p.p('M-15 -92C-15 -84 15 -84 15 -92V-210H-15Z', p.lin(-15, 0, 15, 0, [0, '#e4453a'], [0.35, '#b5241c'], [1, '#6d0f0b'])).p('M-15 -210H15V-248H-15Z', p.lin(-15, 0, 15, 0, [0, '#ffffff', 0.9], [1, '#a9c4d6', 0.9])).e(0, -210, 15, 3.4, '#e8685c');
+    p.p(blok(-19, -284, 38, 42, 5), p.lin(-19, 0, 19, 0, [0, '#a97bd6'], [0.4, '#7a49ad'], [1, '#432268'])).l('M-11 -280V-248M-3 -280V-248M5 -280V-248M13 -280V-248', '#3b1c5c', 1.8, { o: 0.45 });
+    p.l('M-10 -96V-240', '#ffffff', 3.4, { o: 0.5 }).p('M-14 -196H14V-128H-14Z', '#ffffff', { o: 0.92 }).l('M-8 -184H8M-8 -172H4M-8 -146V-136M-3 -146V-136M2 -146V-136M7 -146V-136', '#39434a', 2.2);
+  });
+});

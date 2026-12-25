@@ -1,3 +1,4 @@
+import { Blad } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
@@ -136,9 +137,8 @@ export default {
   'w.gesprek': () => (
     <g>
       <Ground cx={60} cy={106} rx={44} ry={4} />
-      <path d="M26 86V104M94 86V104" stroke={PAL.cardDark} strokeWidth="6" strokeLinecap="round" />
-      <rect x="10" y="80" width="100" height="10" rx="4" fill={PAL.cardShade} />
-      <rect x="10" y="77" width="100" height="8" rx="4" fill={PAL.card} />
+      <path d="M23 84H28L27 104H23.6ZM92 84H97L96.4 104H93Z" fill={PAL.cardDark} />
+      <Blad x0={10} x1={110} y={77} h={5} />
       {[[24, PAL.blue, PAL.blueShade], [70, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
         <g key={x as number}>
           <path d={`M${(x as number) + 22} 62Q${(x as number) + 32} 62 ${(x as number) + 30} 70Q${(x as number) + 28} 76 ${(x as number) + 20} 74`} fill="none" stroke={sh as string} strokeWidth="4" strokeLinecap="round" />

@@ -1,3 +1,6 @@
+import { Blad } from './zitten';
+import { afzethek } from './echt/plaatsen';
+import { draaigreep, wijzerplaat } from './echt/laatste';
 import { tapStraal } from './echt/werkplaats';
 import { kanHalf } from './echt/werkplaats';
 import { kraantje } from './echt/werkplaats';
@@ -61,9 +64,7 @@ const ORANGE: Tone = [PAL.orange, PAL.orangeShade];
 function Table({ y = 94 }: { y?: number }) {
   return (
     <g>
-      <rect x="6" y={y + 6} width="108" height="5" rx="1.2" fill={PAL.cardDark} />
-      <rect x="6" y={y} width="108" height="8" rx="1.4" fill={PAL.wood} />
-      <path d={`M10 ${y + 2.4}H70`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
+      <Blad x0={6} x1={114} y={y + 1} h={5.4} />
     </g>
   );
 }
@@ -265,18 +266,8 @@ export default {
   // knob's mark turns a quarter round to the top.
   'w.draaien': () => (
     <g>
-      <rect x="22" y="22" width="76" height="76" rx="3" fill={PAL.mist} />
-      <path d="M84 22H95Q98 22 98 25V95Q98 98 95 98H84Z" fill={PAL.paperShade} />
-      <Shade color={PAL.slateDark} opacity={1} at={[86, 60, 14, 34]}>
-        <circle cx="60" cy="58" r="27" fill={PAL.slate} />
-      </Shade>
-      <Move kind="turn" turn={-90} at={[60, 58]}>
-        <path d="M60 36V44" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
-      </Move>
-      <Shine d="M40 52A21 21 0 0 1 50 39" opacity={0.35} />
-      {/* The grip bar across the knob, and the fist round it (5 December 2026, pose "grip") */}
-      <rect x="39" y="52.5" width="42" height="11" rx="2" fill={PAL.steelDark} />
-      <rect x="39" y="52.5" width="42" height="4" rx="1.6" fill={PAL.steel} />
+      {wijzerplaat()}
+      <Move kind="turn" turn={-90} at={[60, 58]}>{draaigreep()}</Move>
       <Hand pose="grip" x={60} y={72.5} scale={0.9} skin={SKIN.bram} sleeve={BLUE} arm={67} />
       <CurveArrow from={[18, 40]} to={[100, 36]} bend={30} color={PAL.sky} width={8} head={13} />
     </g>
@@ -290,8 +281,7 @@ export default {
       <Move kind="fast" dx={-30} once>
         <Arrow from={[10, 56]} to={[48, 56]} color={PAL.sky} width={10} head={15} />
       </Move>
-      <rect x="56" y="22" width="12" height="76" rx="2" fill={PAL.redShade} />
-      <rect x="54" y="20" width="12" height="76" rx="2" fill={PAL.red} />
+      {afzethek()}
       <Hand pose="stop" x={92} y={92} scale={0.98} skin={SKIN.henk} sleeve={NAVY} mirror />
     </g>
   ),

@@ -1,3 +1,4 @@
+import { merkhout, merklijn, merkplank } from './echt/laatste';
 import { hoekboog } from './echt/klusspul';
 import { Timmerpotlood, meetplank, verstekhaakje, winkelhaakje, zwaaiBlad, zwaaiHeft } from './echt/klusspul';
 import type { JSX } from 'react';
@@ -106,14 +107,6 @@ const footprint = (x0: number, x1: number, y: number, z0: number, z1: number) =>
   />
 );
 
-/** A brass rivet or screw head at (x, y). */
-const Rivet = ({ x, y, r = 3.4 }: { x: number; y: number; r?: number }) => (
-  <g>
-    <circle cx={x} cy={y} r={r} fill={PAL.yellowShade} />
-    <circle cx={x - 0.6} cy={y - 0.6} r={r * 0.62} fill={PAL.yellow} />
-  </g>
-);
-
 /** A red pencil, its point at `tip`, lying along `ang` degrees (0 = the point on the left). */
 function Pencil({ tip, ang, len = 52 }: { tip: Pt; ang: number; len?: number }) {
   return (
@@ -161,44 +154,15 @@ export default {
       {zwaaiHeft()}
     </g>
   ),
-  'w.kruishout': () => {
-    const gx = 76;
-    const line = 47;
-    return (
-      <g>
-        {/* The shadow and the plank: its top seen from above, its front edge */}
-        <rect x="15" y="40" width="96" height="58" rx="2" fill="#000" opacity=".12" />
-        <rect x="10" y="34" width="96" height="46" rx="1.5" fill={WOOD_LIGHT} />
-        <rect x="10" y="78" width="96" height="12" rx="1.5" fill={PAL.card} />
-        <rect x="10" y="78" width="96" height="2.4" fill={PAL.cardShade} opacity=".6" />
-        <path className="pic-fine" d="M16 58H60M30 68H98M22 40.5H52" stroke={PAL.card} strokeWidth="1.4" strokeLinecap="round" opacity=".7" />
-        {/* The scratched line, from the plank's left end up to the pin */}
-        <Move kind="grow" grow={0.25}>
-          <path d={`M14 ${line}H${gx}`} stroke={PAL.ink} strokeWidth="4.2" strokeLinecap="round" />
-        </Move>
-        {/* The way it goes: along the edge, to the right */}
-        <Arrow from={[14, 22]} to={[72, 22]} color={PAL.sky} width={6} head={11} />
-        <Move kind="from" dx={-30}>
-          {/* The stick: lying on the plank from just behind the line to past the front edge */}
-          <rect x={gx - 6} y="38" width="12" height="70" rx="1.5" fill={PAL.woodShade} stroke={PAL.brown} strokeWidth="1.6" paintOrder="stroke" />
-          <rect x={gx - 6} y="38" width="5" height="70" rx="1.2" fill={PAL.wood} />
-          {/* The steel pin under the stick's end, on the line */}
-          <circle cx={gx} cy={line} r="2.6" fill={PAL.mist} stroke={PAL.steelDark} strokeWidth="1.2" />
-          {/* The fence: a wide block against the plank's front edge (its top, then its front face) */}
-          <rect x={gx - 24} y="76" width="48" height="12" rx="1.5" fill={PAL.cardDark} stroke={PAL.wood} strokeWidth="2" paintOrder="stroke" />
-          <rect x={gx - 24} y="87" width="48" height="13" rx="1.5" fill={PAL.brown} stroke={PAL.wood} strokeWidth="2" paintOrder="stroke" />
-          <path d={`M${gx - 21} 79H${gx - 6}`} stroke={PAL.wood} strokeWidth="2.2" strokeLinecap="round" opacity=".9" />
-          {/* The stick's end coming out through the fence */}
-          <rect x={gx - 6} y="100" width="12" height="7" rx="1.2" fill={PAL.woodShade} stroke={PAL.brown} strokeWidth="1.6" paintOrder="stroke" />
-          {/* The brass screw that locks the fence on the stick */}
-          <Rivet x={gx + 15} y={82} r={4.6} />
-        </Move>
-      </g>
-    );
-  },
-
-  // "de passer": the compasses — two thick steel legs from a hinge with a red handle on top, the
-  // needle leg standing in the middle of a dark circle, the pencil leg on the circle it has drawn.
+  'w.kruishout': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {merkplank()}
+      {/* The line the pin scratches */}
+      <Move kind="grow" grow={0.25}>{merklijn()}</Move>
+      <Arrow from={[22, 16]} to={[80, 28]} color={PAL.sky} width={6} head={11} />
+      <Move kind="from" dx={-30} dy={-6}>{merkhout()}</Move>
+    </g>
+  ),
   'w.passer': () => {
     const c: Pt = [52, 88];
     const ax: Pt = [24, 0];

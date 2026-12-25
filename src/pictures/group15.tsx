@@ -1,3 +1,4 @@
+import { Clock } from './kitMeer';
 import { Munt } from './echt/vast';
 import { kassa } from './echt/alledag';
 import type { JSX, ReactNode } from 'react';
@@ -26,13 +27,13 @@ function TimeSpan({ part }: { part: number }) {
   const cx = 60;
   const cy = 62;
   const r = 34;
-  const face = r * 0.8;
+  const face = r * 0.89;
   const [ex, ey] = at(cx, cy, face, part);
   const sector = part >= 1
-    ? <circle cx={cx} cy={cy} r={face} fill={PAL.yellow} />
-    : <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 ${part > 0.5 ? 1 : 0} 1 ${ex} ${ey}Z`} fill={PAL.yellow} />;
+    ? <circle cx={cx} cy={cy} r={face} fill={PAL.orange} />
+    : <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 ${part > 0.5 ? 1 : 0} 1 ${ex} ${ey}Z`} fill={PAL.orange} />;
   // The arrow round the rim: from just after 12 to the end of the stretch (a full hour stops short of 12).
-  const ar = r + 9;
+  const ar = r + 11;
   const end = part >= 1 ? 0.93 : part;
   const [sx, sy] = at(cx, cy, ar, 0.02);
   const [tx, ty] = at(cx, cy, ar, end - 0.035);
@@ -45,26 +46,11 @@ function TimeSpan({ part }: { part: number }) {
   const back: [number, number] = [hx - ux * head * 0.8, hy - uy * head * 0.8];
   const l: [number, number] = [r1(back[0] - uy * head), r1(back[1] + ux * head)];
   const rr: [number, number] = [r1(back[0] + uy * head), r1(back[1] - ux * head)];
-  const ticks = [0, 0.25, 0.5, 0.75].map((t) => {
-    const [x0, y0] = at(cx, cy, face * 0.78, t);
-    const [x1, y1] = at(cx, cy, face * 0.94, t);
-    return `M${x0} ${y0}L${x1} ${y1}`;
-  });
-  const [mx, my] = at(cx, cy, face * 0.86, part >= 1 ? 0 : part);
   return (
     <g>
       <path d={`M${sx} ${sy}A${ar} ${ar} 0 ${end > 0.5 ? 1 : 0} 1 ${tx} ${ty}`} fill="none" stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />
       <polygon points={`${tip.join(' ')} ${l.join(' ')} ${rr.join(' ')}`} fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.5" strokeLinejoin="round" />
-      <Shade color={PAL.skyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.sky} />
-      </Shade>
-      <circle cx={cx} cy={cy} r={face} fill={PAL.white} />
-      {sector}
-      <path d={ticks.join('')} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <path d={`M${cx} ${cy}L${mx} ${my}`} stroke={PAL.ink} strokeWidth="3.4" strokeLinecap="round" />
-      <path d={`M${cx} ${cy}V${r1(cy - face * 0.86)}`} stroke={PAL.ink} strokeWidth="3.4" strokeLinecap="round" opacity={part >= 1 ? 1 : 0.35} />
-      <circle cx={cx} cy={cy} r="3.4" fill={PAL.red} />
-      <Shine d={`M${r1(cx - r * 0.74)} ${r1(cy - r * 0.3)}A${r * 0.8} ${r * 0.8} 0 0 1 ${r1(cx - r * 0.3)} ${r1(cy - r * 0.74)}`} width={3} opacity={0.5} />
+      <Clock cx={cx} cy={cy} r={r} hour={part >= 1 ? 1 : 12} minute={part >= 1 ? 0 : part * 60} face={<g opacity=".6">{sector}</g>} />
     </g>
   );
 }
@@ -227,7 +213,7 @@ export default {
       </Shade>
       {Array.from({ length: 12 }, (_, k) => {
         const [sx, sy] = at(60, 60, 37, k / 12);
-        return <path key={k} d={`M${sx} ${r1(sy - 3.6)}L${r1(sx + 1.1)} ${r1(sy - 1.1)}L${r1(sx + 3.6)} ${r1(sy - 1.1)}L${r1(sx + 1.6)} ${r1(sy + 0.6)}L${r1(sx + 2.3)} ${r1(sy + 3.2)}L${sx} ${r1(sy + 1.7)}L${r1(sx - 2.3)} ${r1(sy + 3.2)}L${r1(sx - 1.6)} ${r1(sy + 0.6)}L${r1(sx - 3.6)} ${r1(sy - 1.1)}L${r1(sx - 1.1)} ${r1(sy - 1.1)}Z`} fill={PAL.yellow} />;
+        return <path key={k} d={`M${sx} ${r1(sy - 3.6)}L${r1(sx + 1.1)} ${r1(sy - 1.1)}L${r1(sx + 3.6)} ${r1(sy - 1.1)}L${r1(sx + 1.6)} ${r1(sy + 0.6)}L${r1(sx + 2.3)} ${r1(sy + 3.2)}L${sx} ${r1(sy + 1.7)}L${r1(sx - 2.3)} ${r1(sy + 3.2)}L${r1(sx - 1.6)} ${r1(sy + 0.6)}L${r1(sx - 3.6)} ${r1(sy - 1.1)}L${r1(sx - 1.1)} ${r1(sy - 1.1)}Z`} fill={PAL.orange} />;
       })}
       {/* The euro sign */}
       <path d="M75 44A20 20 0 1 0 75 76" fill="none" stroke={PAL.white} strokeWidth="8" strokeLinecap="round" />

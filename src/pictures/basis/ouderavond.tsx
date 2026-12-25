@@ -1,3 +1,4 @@
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL, Shade } from '../kit';
@@ -28,8 +29,8 @@ export default {
 </>
 ) }]} />
         {/* The table */}
-        <rect x="6" y="92" width="108" height="14" rx="3" fill={PAL.card} />
-        <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
+        <Voorkant x0={12} x1={108} y={99} floor={114} />
+        <Blad x0={8} x1={112} y={94} h={5} />
       </g>
     </g>
   ),

@@ -1,3 +1,4 @@
+import { doorligplek } from '../echt/achter';
 import type { JSX } from 'react';
 import { PAL, SKIN, Shade } from '../kit';
 
@@ -38,9 +39,7 @@ export default {
       <path d="M42 53.4L47 54.2Q51 71 48 91L42.6 91.2Q46 71 42 53.4Z" fill={PAL.purpleShade} />
       <path className="pic-fine" d="M8 58Q22 62 32 60M14 78Q24 74 36 76" fill="none" stroke={PAL.purpleShade} strokeWidth="1.8" />
       {/* The sore on the heel, where it presses: red skin, darker in the middle */}
-      <ellipse cx="89" cy="78" rx="10.4" ry="9.4" fill={PAL.red} opacity=".28" />
-      <ellipse cx="89.6" cy="78.4" rx="7.4" ry="6.8" fill={PAL.red} opacity=".75" />
-      <ellipse cx="90" cy="78.8" rx="3.8" ry="3.4" fill={PAL.redShade} />
+      <g transform="translate(88.6 78) scale(.84)">{doorligplek()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

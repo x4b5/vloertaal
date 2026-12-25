@@ -1,11 +1,12 @@
+import { leeslamp, schrift, tafelkleed } from '../echt/veilig';
 import { klasKinderen, schoolbord } from '../echt/achter';
 import { Leunmouw } from '../samen';
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, SKIN, Shine, limb } from '../kit';
+import { Ground, PAL, SKIN, Shine } from '../kit';
 import { WritingHand } from '../handwerk';
 
 export default {
@@ -19,8 +20,7 @@ export default {
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
       {/* The small table on its legs */}
       <Voorkant x0={13} x1={107} y={84} floor={106} />
-      <rect x="8" y="78" width="104" height="9" rx="1.6" fill={PAL.wood} />
-      <rect x="8" y="83.6" width="104" height="3.4" rx="1" fill={PAL.woodShade} />
+      <Blad x0={8} x1={112} y={79} h={4.6} />
       {/* The child's report: an open blue folder with lines and a gold star */}
       <path d="M40 70H80L84 80H36Z" fill={PAL.blueShade} />
       <path d="M42 68H59.4V78H38.6Z" fill={PAL.white} />
@@ -45,24 +45,9 @@ export default {
   'w.huiswerk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <ChildBust x={64} y={95} scale={0.8} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.red, PAL.redShade]} />
-      {/* The checked tablecloth */}
-      <rect x="8" y="86" width="104" height="20" rx="2" fill={PAL.white} />
-      {[8, 24, 40, 56, 72, 88, 104].map((x) => <rect key={x} x={x} y="86" width="8" height="20" fill={PAL.red} opacity=".55" />)}
-      <rect x="8" y="91" width="104" height="5" fill={PAL.red} opacity=".55" />
-      <rect x="8" y="101" width="104" height="5" fill={PAL.red} opacity=".55" />
-      <rect x="8" y="102" width="104" height="4" rx="1" fill={PAL.redShade} opacity=".5" />
-      {/* The desk lamp: foot, arm, and the shade with its light bulb, turned to the book */}
-      <rect x="10" y="80" width="20" height="5" rx="1.4" fill={PAL.slate} />
-      <path d={limb([20, 81], [16, 52], 3.4, 3)} fill={PAL.slateDark} />
-      <path d={limb([16, 52], [28, 40], 3, 3)} fill={PAL.slateDark} />
-      <path d="M22 32L38 38L30 50L18 42Z" fill={PAL.sky} />
-      <path d="M30 50L18 42L24 46Z" fill={PAL.skyShade} />
-      <ellipse cx="24.5" cy="46.4" rx="5.4" ry="2" transform="rotate(34 24.5 46.4)" fill={PAL.yellowLight} />
-      {/* The exercise book */}
-      <path d="M38 80H94L98 93H34Z" fill={PAL.paperShade} transform="translate(0 2)" />
-      <path d="M38 80H94L98 93H34Z" fill={PAL.white} />
-      <path d="M66 80V93" stroke={PAL.mist} strokeWidth="1.6" />
-      <path d="M41 84H62M40 88H60M70 84H90" stroke={PAL.line} strokeWidth="1.6" />
+      {tafelkleed()}
+      <g transform="translate(-3 13) scale(.86)">{leeslamp()}</g>
+      {schrift()}
       {/* His arm from the shoulder, the elbow on the table, his hand writing with the pencil */}
       <Leunmouw c={[PAL.red, PAL.redShade]} d="M80 65.4C91 65 102 71 107.6 79.8C111 85.6 109.8 91.6 104.4 92.6C100 93 97 92 93 91.6L92.6 82.2C94.8 82.6 97.4 82.6 99 81.6C94 78 88 76.4 82 76.6Z" plooi="M99 81.6Q102.6 81.8 105 79.8M100.6 84Q104.6 84.6 107.6 82.4M85 69.6Q91.6 70.8 96 74.6" />
       <WritingHand x={68} y={92} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />

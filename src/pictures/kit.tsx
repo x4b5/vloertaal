@@ -174,7 +174,7 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
  * Hands
  * ---------------------------------------------------------------------------------------- */
 
-export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel' | 'knijp' | 'rug' | 'rand' | 'vel' | 'velduim' | 'stop';
+export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel' | 'knijp' | 'rug' | 'rand' | 'vel' | 'velduim' | 'stop' | 'stang';
 
 /** Where the thing held by `Hand pose="pinch"` goes, and the middle of the bar of pose "grip", in the hand's own box. */
 export const PINCH: Pt = [10, -34.6];

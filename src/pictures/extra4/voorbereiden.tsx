@@ -1,4 +1,4 @@
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Move, PAL } from '../kit';
@@ -15,8 +15,7 @@ export default {
           point (pose "pinch"), her arm from her own shoulder, the forearm on the table (6 December 2026) */}
       <Bust who="amina" x={36} y={93} scale={0.6} expr="thinking" bold reach={[{ side: 'l', pose: 'pinch', x: 44.9, y: 96.3, rotate: 50, scale: 0.6, elbow: [20, 94], move: { kind: 'turn', turn: -10 }, under: <>
         <Voorkant x0={17} x1={109} y={98} floor={110} />
-        <rect x="12" y="92" width="102" height="9" rx="3" fill={PAL.wood} />
-        <rect x="12" y="92" width="102" height="3.2" rx="1.6" fill={PAL.card} />
+        <Blad x0={12} x1={114} y={93} h={4.6} />
         <rect x="50" y="42" width="40" height="52" rx="3.5" fill={PAL.paperShade} />
         <rect x="48" y="39" width="40" height="52" rx="3.5" fill={PAL.white} />
         <rect x="48" y="39" width="40" height="8" rx="3.5" fill={PAL.purple} />

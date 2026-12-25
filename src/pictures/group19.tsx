@@ -1,6 +1,7 @@
+import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { Slag } from './kitMeer';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
@@ -60,18 +61,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
       strokeWidth={w}
       strokeLinecap="round"
     />
-  );
-}
-
-/** A drop of blood, its tip at the top (x, y), `h` tall. */
-function Drop({ x, y, h }: { x: number; y: number; h: number }) {
-  const w = h * 0.62;
-  const b = y + h;
-  const d = `M${x} ${y}Q${r1(x + w * 0.55)} ${r1(y + h * 0.45)} ${r1(x + w / 2)} ${r1(b - w / 2)}A${r1(w / 2)} ${r1(w / 2)} 0 0 1 ${r1(x - w / 2)} ${r1(b - w / 2)}Q${r1(x - w * 0.55)} ${r1(y + h * 0.45)} ${x} ${y}Z`;
-  return (
-    <Shade color={PAL.redShade} opacity={1} at={[x + w * 0.62, b - w * 0.4, w * 0.42, h * 0.6]}>
-      <path d={d} fill={PAL.red} />
-    </Shade>
   );
 }
 
@@ -146,11 +135,9 @@ export default {
     <g>
       {/* The index finger, seen from the side (5 December 2026, pose "press"), blood dripping off its tip */}
       <Hand pose="press" x={17.3} y={38.7} rotate={90} scale={1.1} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={30} />
-      <path d="M70 35L70 44" stroke={PAL.redShade} strokeWidth="3.4" strokeLinecap="round" />
-      <Drop x={70} y={40} h={22} />
-      <Drop x={70} y={68} h={18} />
-      <ellipse cx="70" cy="102" rx="26" ry="5.5" fill={PAL.redShade} />
-      <ellipse cx="68" cy="100.5" rx="22" ry="4" fill={PAL.red} />
+      {snee()}
+      {bloeddruppel()}
+      {bloedplas()}
     </g>
   ),
 
@@ -252,8 +239,7 @@ export default {
         }
       />
       <Voorkant x0={11} x1={109} y={104} floor={117} />
-      <rect x="6" y="96" width="108" height="12" rx="3" fill={PAL.wood} />
-      <rect x="6" y="96" width="108" height="4" rx="2" fill={PAL.card} />
+      <Blad x0={6} x1={114} y={97} h={5.5} />
     </g>
   ),
 

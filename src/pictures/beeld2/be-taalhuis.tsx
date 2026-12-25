@@ -1,7 +1,7 @@
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { PAL, Shine } from '../kit';
+import { PAL } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
@@ -33,9 +33,7 @@ export default {
       <Bust who="bram" x={86} y={98} scale={0.5} bold talk expr="pleased" flip />
       {/* The table */}
       <Voorkant x0={12} x1={108} y={94} floor={109} />
-      <rect x="8" y="88" width="104" height="10" rx="2" fill={PAL.cardShade} />
-      <rect x="8" y="84" width="104" height="8" rx="2" fill={PAL.card} />
-      <Shine d="M14 86H32" width={2.4} opacity={0.5} />
+      <Blad x0={8} x1={112} y={85} h={5.5} />
       <Cup x={46} y={86} />
       <Cup x={76} y={86} flip />
     </g>

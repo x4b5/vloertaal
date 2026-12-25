@@ -8,10 +8,33 @@ import { PAL } from './kit';
  * top and after the people.
  */
 export function Voorkant({ x0, x1, y, floor = 109 }: { x0: number; x1: number; y: number; floor?: number }) {
+  const b = floor - y;
   return (
     <g>
-      <rect x={x0} y={y} width={x1 - x0} height={floor - y} rx="1.4" fill={PAL.woodShade} />
-      <path d={`M${x1 - 12} ${y}H${x1}V${floor - 1.4}Q${x1} ${floor} ${x1 - 1.4} ${floor}H${x1 - 12}Z`} fill={PAL.cardDark} opacity=".55" />
+      {/* The panel set back between the two side legs, dark under the top */}
+      <rect x={x0 + 4} y={y} width={x1 - x0 - 8} height={b - 2.4} fill={PAL.woodShade} />
+      <path d={`M${x0 + 4} ${y}H${x1 - 4}V${y + Math.min(4.6, b * 0.4)}L${x0 + 8} ${y + Math.min(3, b * 0.25)}H${x0 + 4}Z`} fill={PAL.cardDark} opacity=".5" />
+      <path d={`M${x0 + 4} ${y}H${x0 + 5.6}V${floor - 2.4}H${x0 + 4}Z`} fill={PAL.cardDark} opacity=".6" />
+      {[x0, x1 - 6].map((x) => (
+        <g key={x}>
+          <path d={`M${x} ${y}H${x + 6}V${floor}H${x}Z`} fill={PAL.wood} />
+          <path d={`M${x + 4.8} ${y}H${x + 6}V${floor}H${x + 4.8}Z`} fill={PAL.cardDark} opacity=".45" />
+          <path d={`M${x} ${y}H${x + 6}V${y + 1.6}H${x}Z`} fill={PAL.cardDark} opacity=".45" />
+        </g>
+      ))}
+    </g>
+  );
+}
+
+/** The top of a table or a counter, a little from above: what stands on it stands at `y`. `h` is the thickness of the edge. */
+export function Blad({ x0, x1, y, h = 4.6, top = PAL.cardLight, edge = PAL.wood }: { x0: number; x1: number; y: number; h?: number; top?: string; edge?: string }) {
+  const v = y + 3.4;
+  return (
+    <g>
+      <path d={`M${x0 + 5} ${y - 3.4}H${x1 - 5}L${x1} ${v}H${x0}Z`} fill={top} />
+      <path d={`M${x0} ${v}H${x1}V${v + h - 1}Q${x1} ${v + h} ${x1 - 1} ${v + h}H${x0 + 1}Q${x0} ${v + h} ${x0} ${v + h - 1}Z`} fill={edge} />
+      <path d={`M${x0 + 0.6} ${v + 0.3}H${x1 - 0.6}`} stroke={PAL.white} strokeWidth=".6" opacity=".55" />
+      <path d={`M${x0 + 1} ${v + h - 0.4}H${x1 - 1}`} stroke={PAL.cardDark} strokeWidth=".8" opacity=".6" />
     </g>
   );
 }

@@ -1,3 +1,4 @@
+import { Wolk } from './echt/vast';
 import { Thermometer } from './echt/thermometer';
 import { eitje } from './echt/hapje';
 import { scheepsbel, belTouw } from './echt/ambacht';
@@ -189,14 +190,7 @@ export default {
       </Move>
       {/* In front of the rain: no stroke over his face */}
       <Bust who="bram" x={60} y={128} scale={0.6} emotion="sad" />
-      <g>
-        <circle cx="38" cy="28" r="15" fill={PAL.slate} />
-        <circle cx="62" cy="20" r="18" fill={PAL.slate} />
-        <circle cx="84" cy="30" r="14" fill={PAL.slate} />
-        <rect x="18" y="28" width="86" height="18" rx="4" fill={PAL.slate} />
-        <rect x="20" y="40" width="82" height="6" rx="2" fill={PAL.slateDark} />
-      </g>
-      <Shine d="M28 26Q30 18 38 15" color={PAL.steel} width={3.5} opacity={0.8} />
+      <Wolk x={14} y={2} w={92} h={44} fill={PAL.slate} shade={PAL.slateDark} />
     </g>
   ),
 

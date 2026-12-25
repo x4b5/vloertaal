@@ -1,5 +1,5 @@
 import { lamp } from './echt/werkspul';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { CurveArrow, Dots } from './kitMeer';
@@ -25,8 +25,7 @@ function Table({ x = 10, y = 84, w = 100 }: { x?: number; y?: number; w?: number
   return (
     <g>
       <Voorkant x0={x + 5} x1={x + w - 5} y={y + 8} floor={y + 19} />
-      <rect x={x} y={y} width={w} height="11" rx="3" fill={PAL.wood} />
-      <path d={`M${x + 4} ${y + 2.6}H${x + w - 4}`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
+      <Blad x0={x} x1={x + w} y={y + 1} h={5.2} />
     </g>
   );
 }

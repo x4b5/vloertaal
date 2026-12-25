@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import { MEER, Vinger, deel, diep, streep, type Huid } from './hand';
 import { digit } from './handMeer';
-import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, type Pt } from './kit';
+import { r1, MouwIn, MouwUit, PAL, SKIN, Shade, limb, type Pt } from './kit';
 
 /**
  * Two hands that no turn of the kit's `Hand` shows well (23 December 2026, the owner on "tekenen" and
@@ -21,6 +21,30 @@ MEER.rug = (huid: Huid) => (
     {streep(huid, 'M-6.4 -20L-3.6 -9M-1.4 -20.6L-.8 -10M3.6 -20L2 -10', 0.24)}
   </>
 );
+
+/**
+ * "stang": closed round a rail or a bar in front of the person, seen from their own side: the back of the hand
+ * towards us, the fingers over the bar and down behind it, the thumb under it. The bar runs level through (0, -21).
+ */
+MEER.stang = (huid) => {
+  const f: [number, number, number, number][] = [[8.6, -19.4, 5.8, -28], [3.2, -21.4, 6.6, -31], [-2.7, -21.8, 6.9, -31.6], [-8.6, -20.6, 6.6, -30]];
+  return (
+    <>
+      <Vinger q={[[-4, -6], [-10.6, -10.4], [-14, -13.6], [-17.2, -18]]} w={7.4} huid={huid} duim />
+      {f.map(([x, y, w, t]) => (
+        <g key={x}>
+          <Vinger q={[[x * 0.94, y + 2], [x, y - 2], [x + 0.2, t + 5], [x + 0.5, t]]} w={w} huid={huid} />
+          {/* The first joint, and the finger that goes down behind it in the shade */}
+          {streep(huid, `M${r1(x - w * 0.27)} ${r1(t + 4.6)}Q${r1(x + 0.3)} ${r1(t + 3.4)} ${r1(x + w * 0.32)} ${r1(t + 4.6)}M${r1(x - w * 0.22)} ${r1(t + 5.8)}Q${r1(x + 0.3)} ${r1(t + 4.8)} ${r1(x + w * 0.26)} ${r1(t + 5.8)}`, 0.35, 0.6)}
+        </g>
+      ))}
+      {deel(huid, 'M-7.4 1.4C-7.6 -2.4 -11 -4.6 -12 -9.4C-12.6 -13.4 -12.4 -17 -11.8 -20.2Q-10.8 -23.4 -8.2 -23.2Q-5.6 -24.8 -2.8 -24.4Q.4 -25.2 3.4 -23.8Q6.6 -24 8.8 -21.8Q11.4 -20.8 11.7 -17.6C12 -12.4 11.2 -7.6 9.2 -4.2C7.9 -2.2 7.4 -.6 7.4 1.4Z')}
+      {streep(huid, 'M-10.6 -20Q-8.6 -22.2 -6.4 -20.2M-4.8 -21.2Q-2.8 -23.2 -.6 -21.2M1.4 -20.6Q3.4 -22.6 5.4 -20.4M7 -18.4Q8.8 -20 10.4 -18', 0.5, 0.8)}
+      {streep(huid, 'M-7.6 -17.4L-3.8 -7M-2.4 -18.4L-1 -8M3 -17.8L1.6 -7.6M8 -15.4L4 -6', 0.2, 1)}
+      {streep(huid, 'M-11.4 -11.6Q-9 -10.6 -7.8 -7', 0.45)}
+    </>
+  );
+};
 
 const fine = (d: string, color: string, w = 1) => <path className="pic-fine" d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" opacity=".8" />;
 

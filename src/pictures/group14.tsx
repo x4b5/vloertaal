@@ -1,3 +1,4 @@
+import './handwerk';
 import { belhendel } from './echt/werkplaats';
 import { stuur } from './echt/werkplaats';
 import { slot } from './echt/alledag';
@@ -536,7 +537,8 @@ export default {
       <Move kind="turn" turn={-14} at={[53, 76]}>
         {belhendel()}
       </Move>
-      <Hand pose="grip" x={101} y={96} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} mirror />
+      {/* A right hand round the grip, its back towards us, the thumb on the lever */}
+      <Hand pose="stang" x={100} y={103} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
       {/* Ringing */}
       <Move kind="show">
         <path d="M10 44Q8 30 16 20M22 14Q28 8 36 8M80 14Q92 24 94 40" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />

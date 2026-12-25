@@ -1,7 +1,8 @@
+import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
 import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
 import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -68,27 +69,12 @@ function Bolt({ x, y, s }: { x: number; y: number; s: number }) {
   );
 }
 
-/** The height board of "de meetlat" (hotel/meetlat), without the child. */
-function HeightBoard() {
-  return (
-    <g>
-      <rect x="62" y="100" width="34" height="5" rx="1.4" fill={PAL.steelDark} />
-      <rect x="70" y="12" width="18" height="90" rx="2" fill={PAL.yellow} />
-      {[20, 38, 56, 74, 92].map((y) => <rect key={y} x="70" y={y} width="18" height="9" fill={PAL.sky} />)}
-      <rect x="82" y="12" width="6" height="90" fill="#000" opacity=".12" />
-      <path d="M70 29.5H76M70 47.5H76M70 65.5H76M70 83.5H76" stroke={PAL.ink} strokeWidth="1.6" />
-    </g>
-  );
-}
-
 /** A desk seen from the front, a little from above, its top at y 70. */
 function Desk() {
   return (
     <g>
       <Voorkant x0={14} x1={106} y={76} floor={105} />
-      <path d="M12 70H108L104 64H16Z" fill={PAL.cardLight} />
-      <rect x="10" y="70" width="100" height="8" rx="1.6" fill={PAL.wood} />
-      <Shine d="M20 67H70" color={PAL.white} width={2} opacity={0.5} />
+      <Blad x0={10} x1={110} y={67.4} h={5.4} />
     </g>
   );
 }
@@ -317,9 +303,7 @@ export default {
   'w.groot': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={40} ry={3.6} />
-      <HeightBoard />
-      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
-      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.red} />
+      {paalHoog()}
       <LostBoy x={40} y={104} s={1.24} />
       <Tick x={104} y={22} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>

@@ -1,3 +1,4 @@
+import { gevel, kleedbank } from './echt/gevel';
 import { fabriekBlauw, fabriekGroen } from './echt/eerste';
 import { kantine } from './echt/kantine';
 import { Fingers } from './samen';
@@ -21,26 +22,7 @@ import { stukken } from './echt/textiel';
  * front stands on the ground at y 98; the doorway is x 30–90, y 28–98. Both words use the same
  * building, so the only difference is which way the person goes (20 December 2026, drawing review).
  */
-export function Entrance() {
-  return (
-    <g>
-      <Ground cx={60} cy={99} rx={54} ry={4} />
-      <Shade color={PAL.clayShade} opacity={1} at={[114, 56, 14, 50]}>
-        <rect x="10" y="14" width="100" height="84" rx="3" fill={PAL.clay} />
-      </Shade>
-      <rect x="6" y="8" width="108" height="9" rx="2" fill={PAL.slate} />
-      <rect x="15" y="30" width="10" height="14" rx="1.6" fill={PAL.ice} />
-      <rect x="95" y="30" width="10" height="14" rx="1.6" fill={PAL.ice} />
-      {/* The doorway: dark inside, the glass doors slid open */}
-      <rect x="30" y="28" width="60" height="70" rx="1.6" fill={PAL.slateDark} />
-      <rect x="30" y="28" width="7" height="70" rx="1.2" fill={PAL.ice} />
-      <rect x="83" y="28" width="7" height="70" rx="1.2" fill={PAL.ice} />
-      <rect x="26" y="21" width="68" height="8" rx="2" fill={PAL.yellow} />
-      <rect x="82" y="21" width="12" height="8" rx="2" fill={PAL.yellowShade} />
-      <Shine d="M13 22V56" opacity={0.45} />
-    </g>
-  );
-}
+export const Entrance = () => gevel();
 
 /**
  * Bram seen from behind, as a whole figure (no face: the back of his hard hat, his neck and ears,
@@ -121,7 +103,7 @@ export default {
   // "de kleedkamer": the changing room — a coat and a hi-vis vest on hooks, a bench under them
   'w.kleedkamer': () => (
     <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
+      {kleedbank()}
       {/* Hook rail */}
       <rect x="10" y="16" width="100" height="8" rx="3" fill={PAL.wood} />
       <rect x="10" y="21" width="100" height="3" rx="1.5" fill={PAL.cardDark} />
@@ -130,11 +112,6 @@ export default {
       <g transform="translate(9 25) scale(.5)">{stukken.werkhemd()}</g>
       {/* Hi-vis vest */}
       <Vest x={84} y={30} s={0.5} />
-      {/* Bench */}
-      <rect x="14" y="94" width="6" height="12" rx="2" fill={PAL.cardDark} />
-      <rect x="100" y="94" width="6" height="12" rx="2" fill={PAL.cardDark} />
-      <rect x="8" y="88" width="104" height="8" rx="3" fill={PAL.card} />
-      <rect x="8" y="93" width="104" height="3" rx="1.5" fill={PAL.cardShade} />
     </g>
   ),
 
