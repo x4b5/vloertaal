@@ -1,4 +1,4 @@
-import { Munt } from './echt/vast';
+import { Munt, MuntStapel } from './echt/vast';
 import { eenPinda } from './echt/thuis';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
@@ -37,27 +37,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A stack of `n` coins seen from the side, bottom centred on (cx, base). `ghost`: faded (gone). */
-function CoinStack({ cx, base, n = 4, rx = 13, ghost = false }: { cx: number; base: number; n?: number; rx?: number; ghost?: boolean }) {
-  const ry = rx * 0.38;
-  const h = 7;
-  return (
-    <g opacity={ghost ? 0.28 : 1}>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-            {/* The edge between two coins, so the stack reads as coins, not as a tube */}
-            {i > 0 && <path d={`M${cx - rx} ${y - h + 0.2}A${rx} ${ry} 0 0 0 ${cx + rx} ${y - h + 0.2}`} fill="none" stroke="#b07f00" strokeWidth="1.6" />}
-          </g>
-        );
-      })}
-    </g>
-  );
-}
 
 /** A small house, its base centred on (x, y): `s` = 1 is 42 wide. */
 const House = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
@@ -132,7 +111,7 @@ export default {
       <path d="M16 29H50" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
       <path d="M16 48H42M16 60H38M16 72H44" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <Ground cx={86} cy={106} rx={24} ry={4} />
-      <CoinStack cx={86} base={106} n={11} rx={18} />
+      <MuntStapel cx={86} base={106} n={11} rx={18} />
       <CurveArrow from={[56, 22]} to={[76, 18]} bend={-6} color={PAL.sky} width={4.4} head={8} />
     </g>
   ),
@@ -141,9 +120,9 @@ export default {
   'w.netto': () => (
     <g>
       <Ground cx={52} cy={106} rx={34} ry={4} />
-      <CoinStack cx={52} base={106} n={7} rx={22} />
+      <MuntStapel cx={52} base={106} n={7} rx={22} />
       <g transform="translate(0 -49)">
-        <CoinStack cx={52} base={106} n={4} rx={22} ghost />
+        <MuntStapel cx={52} base={106} n={4} rx={22} ghost />
       </g>
       <Arrow from={[82, 34]} to={[106, 18]} color={PAL.red} width={6} head={10} />
     </g>
@@ -174,7 +153,7 @@ export default {
   'w.belasting': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <CoinStack cx={26} base={106} n={6} rx={16} />
+      <MuntStapel cx={26} base={106} n={6} rx={16} />
       <CurveArrow from={[30, 50]} to={[62, 38]} bend={-10} color={PAL.sky} width={6} head={10} />
       <path d="M62 44L86 28L110 44Z" fill={PAL.mist} />
       <rect x="64" y="44" width="44" height="7" fill={PAL.paperShade} />

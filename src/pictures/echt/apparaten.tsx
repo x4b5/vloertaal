@@ -5,8 +5,8 @@ import { blok, plane, teken, tint, type Teken } from './teken';
 
 /** Machines and appliances with their real build, whole pictures with their movement (review of 25 December 2026). In a box of 480. */
 
-const verf = (p: Teken, x1: number, y1: number, x2: number, y2: number, c: string) => p.lin(x1, y1, x2, y2, [0, tint(c, 0.32)], [0.4, c], [1, tint(c, -0.4)]);
-const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number, c = '#a4b0b8') =>
+export const verf = (p: Teken, x1: number, y1: number, x2: number, y2: number, c: string) => p.lin(x1, y1, x2, y2, [0, tint(c, 0.32)], [0.4, c], [1, tint(c, -0.4)]);
+export const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number, c = '#a4b0b8') =>
   p.lin(x1, y1, x2, y2, [0, tint(c, -0.2)], [0.18, tint(c, 0.75)], [0.42, c], [0.8, tint(c, -0.42)], [1, tint(c, -0.1)]);
 
 /** A cabinet of sheet steel: its front (x, y, w, h), going `dx` to the right and `dy` up at the back, with folded edges. */
@@ -23,7 +23,7 @@ function knop(p: Teken, x: number, y: number, r: number, c: string): void {
   p.e(x, y + 1.5, r + 4, r + 4, '#14191c', { o: 0.55 }).e(x, y, r + 3, r + 3, staal(p, x - r, y - r, x + r, y + r)).e(x, y, r, r, p.lin(x - r, y - r, x + r, y + r, [0, tint(c, 0.5)], [0.45, c], [1, tint(c, -0.4)])).e(x - r * 0.3, y - r * 0.4, r * 0.35, r * 0.2, '#ffffff', { o: 0.75 });
 }
 /** A bolt head from the front. */
-function bout(p: Teken, x: number, y: number, r = 5): void {
+export function bout(p: Teken, x: number, y: number, r = 5): void {
   p.e(x + 1, y + 1.5, r + 1, r + 1, '#000000', { o: 0.35 }).e(x, y, r, r, staal(p, x - r, y - r, x + r, y + r));
 }
 

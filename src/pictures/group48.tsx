@@ -1,3 +1,4 @@
+import { afzuigkap, werkbank } from './echt/werktuig';
 import { bout } from './echt/metaal';
 import { schuifmaat } from './echt/werkplaats';
 import { passenVoor } from './echt/werkplaats';
@@ -149,22 +150,13 @@ export default {
   // the work goes up into the hood, an arrow shows the way in.
   'w.afzuiging': () => (
     <g>
-      {/* The hose (with ribs) and the hood */}
-      <path d="M66 38C66 12 88 17 126 17" fill="none" stroke={PAL.yellow} strokeWidth="15" />
-      <path d="M66 38C66 12 88 17 126 17" fill="none" stroke={PAL.yellowShade} strokeWidth="15" strokeDasharray="2.6 5.4" />
-      <Shade color={PAL.slate} opacity={0.55} at={[98, 46, 16, 30]}>
-        <path d="M54 34H78L96 54V60H36V54Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      </Shade>
-      <rect x="33" y="55" width="66" height="7" rx="3" fill={PAL.slate} />
+      {afzuigkap()}
       {/* The smoke of the work: on the intro card it rises out of the work up to the hood (it is
           drawn first, so the bench and the work hide it at the start) */}
       <Move kind="rise" dy={14}>
         <Rook x={71} y={92} h={38} recht />
       </Move>
-      {/* The workbench and the work */}
-      <rect x="10" y="96" width="100" height="10" rx="3" fill={PAL.wood} />
-      <path d="M14 98.5H106" stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-      <rect x="56" y="89" width="30" height="7" rx="1.5" fill={PAL.steel} />
+      {werkbank()}
       <CurveArrow from={[26, 90]} to={[50, 66]} bend={-9} color={PAL.sky} width={7} head={12} />
     </g>
   ),

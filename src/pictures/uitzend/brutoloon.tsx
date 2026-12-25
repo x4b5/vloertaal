@@ -1,27 +1,7 @@
-import { Munt } from '../echt/vast';
+import { Munt, MuntStapel } from '../echt/vast';
 import type { JSX } from 'react';
 import { Sparkle, Ground, PAL, Shade } from '../kit';
 
-/** A stack of `n` coins seen from the side, bottom centred on (cx, base). */
-function CoinStack({ cx, base, n = 4, rx = 13 }: { cx: number; base: number; n?: number; rx?: number }) {
-  const ry = rx * 0.38;
-  const h = 7;
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-            {i > 0 && <path d={`M${cx - rx} ${y - h + 0.2}A${rx} ${ry} 0 0 0 ${cx + rx} ${y - h + 0.2}`} fill="none" stroke="#b07f00" strokeWidth="1.6" />}
-          </g>
-        );
-      })}
-    </g>
-  );
-}
 
 export default {
   // "het brutoloon": the gross pay (your pay before tax and deductions) — the payslip with its top
@@ -41,7 +21,7 @@ export default {
       <path d="M19 49H30M40 49H57" stroke={PAL.yellowShade} strokeWidth="3.6" strokeLinecap="round" />
       <path d="M18 66H34M46 66H58M18 76H30M46 76H58M18 86H36M46 86H58" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       {/* The whole stack */}
-      <CoinStack cx={80} base={106} n={11} rx={20} />
+      <MuntStapel cx={80} base={106} n={11} rx={20} />
       <Sparkle x={104} y={18} r={8} />
     </g>
   ),

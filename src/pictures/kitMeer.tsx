@@ -3,7 +3,7 @@
  * ./kit, which the app needs at the start (the figures), so the start stays small.
  */
 import type { ReactNode } from 'react';
-import { Move, PAL, Shade, Shine, pts, r1, type Pt } from './kit';
+import { Move, PAL, Shade, Shine, r1, type Pt } from './kit';
 
 /** The shadow of a thing on the ground (`d` its footprint), soft at its edge: dark under the thing, gone a little further out. */
 export function Slag({ d }: { d: string }) {
@@ -27,50 +27,43 @@ export function Dots({ cx = 49, cy = 37, color = PAL.line, gap = 13, r = 4.5 }: 
   );
 }
 
-/** A chunky straight arrow from `from` to `to` (the point of the head). */
+/**
+ * An arrow as one shape along a quadratic curve: the shaft starts slim and widens to the head, and the head has
+ * swept back corners. No thick bar with a triangle on it (drawing review, 25 December 2026).
+ */
+function pijl(from: Pt, c: Pt, to: Pt, width: number, head: number, n: number): string {
+  const l = Math.hypot(to[0] - c[0], to[1] - c[1]) || 1;
+  const [ux, uy] = [(to[0] - c[0]) / l, (to[1] - c[1]) / l];
+  const hoek = (terug: number, opzij: number): Pt => [to[0] - ux * terug - uy * opzij, to[1] - uy * terug + ux * opzij];
+  const eind = hoek(head * 0.86, 0);
+  const kanten: [Pt[], Pt[]] = [[], []];
+  for (let i = 0; i <= n; i++) {
+    const t = i / n;
+    const x = (1 - t) ** 2 * from[0] + 2 * t * (1 - t) * c[0] + t * t * eind[0];
+    const y = (1 - t) ** 2 * from[1] + 2 * t * (1 - t) * c[1] + t * t * eind[1];
+    const [dx, dy] = [(1 - t) * (c[0] - from[0]) + t * (eind[0] - c[0]), (1 - t) * (c[1] - from[1]) + t * (eind[1] - c[1])];
+    const m = Math.hypot(dx, dy) || 1;
+    const h = width * (0.24 + 0.16 * t);
+    kanten[0].push([x - (dy / m) * h, y + (dx / m) * h]);
+    kanten[1].unshift([x + (dy / m) * h, y - (dx / m) * h]);
+  }
+  const hart = hoek(head, 0);
+  const vleugel = (z: number): Pt => [hart[0] - ux * head * 0.12 - uy * head * 0.78 * z, hart[1] - uy * head * 0.12 + ux * head * 0.78 * z];
+  return `M${[...kanten[0], vleugel(1), to, vleugel(-1), ...kanten[1]].map(([x, y]) => `${r1(x)} ${r1(y)}`).join('L')}Z`;
+}
+
+/** A straight arrow from `from` to `to` (the point of the head). */
 export function Arrow({ from, to, color = PAL.sky, width = 9, head = 14 }: { from: Pt; to: Pt; color?: string; width?: number; head?: number }) {
-  const ang = Math.atan2(to[1] - from[1], to[0] - from[0]);
-  const ux = Math.cos(ang);
-  const uy = Math.sin(ang);
-  const base: Pt = [to[0] - ux * head, to[1] - uy * head];
-  const half = head * 0.85;
-  const l: Pt = [base[0] - uy * half, base[1] + ux * half];
-  const r: Pt = [base[0] + uy * half, base[1] - ux * half];
-  return (
-    <g>
-      <path d={`M${r1(from[0])} ${r1(from[1])}L${r1(base[0] + ux * 2)} ${r1(base[1] + uy * 2)}`} stroke={color} strokeWidth={width} strokeLinecap="round" />
-      <polygon points={pts([to, l, r])} fill={color} stroke={color} strokeWidth="4" strokeLinejoin="round" />
-    </g>
-  );
+  return <path d={pijl(from, [(from[0] + to[0]) / 2, (from[1] + to[1]) / 2], to, width, head, 1)} fill={color} stroke={color} strokeWidth="2" strokeLinejoin="round" />;
 }
 
 /** A curved arrow: a quadratic curve bent `bend` units to the left of the travel direction. */
 export function CurveArrow({ from, to, bend = 20, color = PAL.sky, width = 8, head = 13 }: {
   from: Pt; to: Pt; bend?: number; color?: string; width?: number; head?: number;
 }) {
-  const mx = (from[0] + to[0]) / 2;
-  const my = (from[1] + to[1]) / 2;
   const len = Math.hypot(to[0] - from[0], to[1] - from[1]) || 1;
-  const nx = (to[1] - from[1]) / len;
-  const ny = -(to[0] - from[0]) / len;
-  const c: Pt = [mx + nx * bend, my + ny * bend];
-  const ang = Math.atan2(to[1] - c[1], to[0] - c[0]);
-  const ux = Math.cos(ang);
-  const uy = Math.sin(ang);
-  const base: Pt = [to[0] - ux * head, to[1] - uy * head];
-  const half = head * 0.85;
-  return (
-    <g>
-      <path d={`M${r1(from[0])} ${r1(from[1])}Q${r1(c[0])} ${r1(c[1])} ${r1(base[0] + ux * 2)} ${r1(base[1] + uy * 2)}`} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" />
-      <polygon
-        points={pts([to, [base[0] - uy * half, base[1] + ux * half], [base[0] + uy * half, base[1] - ux * half]])}
-        fill={color}
-        stroke={color}
-        strokeWidth="4"
-        strokeLinejoin="round"
-      />
-    </g>
-  );
+  const c: Pt = [(from[0] + to[0]) / 2 + ((to[1] - from[1]) / len) * bend, (from[1] + to[1]) / 2 - ((to[0] - from[0]) / len) * bend];
+  return <path d={pijl(from, c, to, width, head, 12)} fill={color} stroke={color} strokeWidth="2" strokeLinejoin="round" />;
 }
 
 /** The sheet of a wall calendar: a spiral along the top, a coloured band, the grid of days, the months behind it. */

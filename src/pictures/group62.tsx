@@ -1,7 +1,8 @@
+import { bitje } from './echt/werktuig';
 import { Slag } from './kitMeer';
 import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
-import { Ground, PAL, Shade, Shine, r1, type Pt } from './kit';
+import { Ground, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 62 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -31,17 +32,8 @@ import { Ground, PAL, Shade, Shine, r1, type Pt } from './kit';
  * red ribbed plug with a screw in it, a green handle on a long steel shaft, a nail upright in wood.
  */
 
-/** Points for a polygon. */
-const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)},${r1(y)}`).join(' ');
-
 /** A darker step of steel, for the shade side of metal parts (reads on the dark card). */
 const STEEL_DARK = '#6b7680';
-
-/**
- * A six-sided end seen at a slant, centre (cx, cy), corner radius r, squeezed sideways by `squash`.
- */
-const hexEnd = (cx: number, cy: number, r: number, squash: number): Pt[] =>
-  [90, 30, -30, -90, -150, 150].map((a): Pt => [cx + squash * r * Math.cos((a * Math.PI) / 180), cy - r * Math.sin((a * Math.PI) / 180)]);
 
 /**
  * A tool lying on the floor, drawn along the x axis around (0, 0) and turned by `angle` about
@@ -83,58 +75,8 @@ export default {
   // six-sided end turned to us, the six-sided shank with a groove round it, a narrow neck and a big
   // cross tip (four wings round a dark cross); small beside it the handle it clicks into: a yellow
   // bit holder with an open six-sided socket, so the bit reads as the tip of a screwdriver.
-  'w.bitje': () => (
-    <g strokeLinejoin="round">
-      {/* The small bit holder, lying in front, its socket turned to the bit */}
-      <Lying cx={74} cy={92} angle={-24} len={48}>
-        {(fill) => (
-          <g>
-            <rect x="-6" y="-3.4" width="18" height="6.8" rx="1.2" fill={fill ?? PAL.steel} />
-            <rect x="-11" y="-5" width="7" height="10" rx="1.4" fill={fill ?? PAL.steel} />
-            <rect x="10" y="-7.6" width="28" height="15.2" rx="5" fill={fill ?? PAL.yellow} />
-            {!fill && (
-              <g>
-                <rect x="-6" y="-3.4" width="18" height="2.4" rx="1" fill={PAL.mist} />
-                <polygon points={pts(hexEnd(-11, 0, 4.4, 0.55))} fill={PAL.slate} />
-                <rect x="10" y="2" width="28" height="5.6" rx="2.6" fill={PAL.yellowShade} />
-                <path d="M18 -3H34" stroke={PAL.yellowShine} strokeWidth="2.2" strokeLinecap="round" opacity=".9" />
-              </g>
-            )}
-          </g>
-        )}
-      </Lying>
-      {/* The bit */}
-      <Lying cx={56} cy={46} angle={-24} len={96}>
-        {(fill) => (
-          <g transform="scale(1.3)">
-            {/* Shank, shoulder, neck and the cross tip */}
-            <path d="M-30 -13H6L13 -5H24L28 -9.5L45 -0.8V0.8L28 9.5L24 5H13L6 13H-30Z" fill={fill ?? PAL.steel} />
-            <polygon points={pts(hexEnd(-30, 0, 13, 0.6))} fill={fill ?? PAL.paper} />
-            {!fill && (
-              <g>
-                {/* The top face (light), the bottom face (dark) */}
-                <path d="M-30 -13H6L10.6 -6.6H-30Z" fill={PAL.mist} />
-                <path d="M-30 6.6H10.6L6 13H-30ZM13 1.6H24V5H13Z" fill={STEEL_DARK} />
-                {/* The groove round the shank */}
-                <rect x="-14" y="-13.4" width="4.6" height="26.8" rx="1.2" fill={PAL.steelDark} />
-                {/* The six-sided end: its faces */}
-                <polygon points={pts(hexEnd(-30, 0, 13, 0.6))} fill={PAL.paper} />
-                <path d={`M${pts(hexEnd(-30, 0, 13, 0.6).slice(3, 6))}`} fill="none" stroke={PAL.paperShade} strokeWidth="1.4" />
-                {/* The cross tip: light wings, a dark cross groove along the middle and over the wings */}
-                <path d="M28 -9.5L45 -0.8V0.8L28 9.5Z" fill={PAL.mist} />
-                <path d="M28 2L45 0.8L28 9.5Z" fill={STEEL_DARK} />
-                <path d="M27 0H44.4M29.6 -6.6L36 0L29.6 6.6" fill="none" stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
-                <Shine d="M-24 -9.6H2" color={PAL.white} width={2.4} opacity={0.75} />
-              </g>
-            )}
-          </g>
-        )}
-      </Lying>
-    </g>
-  ),
+  'w.bitje': bitje,
 
-  // "de plug": the wall plug — one big red plug lying on the floor with a screw going into it: the
-  // round collar with the screw in its hole, a body with barbs and a split at the front end.
   'w.plug': () => (
     <g strokeLinejoin="round">
       <Lying cx={60} cy={58} angle={-6} len={96}>

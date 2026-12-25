@@ -1,3 +1,4 @@
+import { MuntStapel } from '../echt/vast';
 import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
@@ -20,25 +21,6 @@ function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; col
   );
 }
 
-/** A stack of coins seen from the side, bottom centred on (cx, base) (as in "het loon", group13). */
-function CoinStack({ cx, base, n, rx = 13 }: { cx: number; base: number; n: number; rx?: number }) {
-  const ry = rx * 0.38;
-  const h = 6;
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${r1(y - h)}V${r1(y)}A${rx} ${r1(ry)} 0 0 0 ${cx + rx} ${r1(y)}V${r1(y - h)}Z`} fill={PAL.yellowShade} />
-            <ellipse cx={cx} cy={r1(y - h)} rx={rx} ry={r1(ry)} fill={PAL.yellow} />
-          </g>
-        );
-      })}
-      <ellipse cx={cx} cy={r1(base - ry - n * h)} rx={rx * 0.62} ry={r1(ry * 0.6)} fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-    </g>
-  );
-}
 
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
 function Note({ x, y, w = 52, h = 30, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
@@ -186,10 +168,10 @@ export default {
       <Ground cx={100} cy={104} rx={16} ry={3.4} />
       <Note x={4} y={34} w={50} h={28} rot={-14} color={PAL.sky} shade={PAL.skyShade} />
       <Note x={10} y={46} w={50} h={28} rot={-4} color={PAL.green} shade={PAL.greenShade} />
-      <CoinStack cx={18} base={104} n={3} rx={14} />
-      <CoinStack cx={47} base={105} n={5} rx={14} />
+      <MuntStapel step={6} cx={18} base={104} n={3} rx={14} />
+      <MuntStapel step={6} cx={47} base={105} n={5} rx={14} />
       <path d="M77.4 64V82M68.4 73H86.4" stroke={PAL.green} strokeWidth="6.8" />
-      <CoinStack cx={101} base={104} n={2} rx={13} />
+      <MuntStapel step={6} cx={101} base={104} n={2} rx={13} />
       <Arrow from={[101, 60]} to={[101, 76]} color={PAL.green} width={4.6} head={8} />
       <HardHat x={99} y={48} s={0.4} />
     </g>

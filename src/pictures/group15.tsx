@@ -1,3 +1,4 @@
+import { Munt } from './echt/vast';
 import { kassa } from './echt/alledag';
 import type { JSX, ReactNode } from 'react';
 import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
@@ -205,24 +206,12 @@ export default {
   'w.wisselgeld': () => (
     <g>
       <Hand pose="open" x={58} y={112} rotate={0} scale={1.25} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      {/* Coins on the palm */}
-      {[[46, 95], [62, 94], [54, 85]].map(([cx, cy], i) => (
-        <g key={i}>
-          <circle cx={cx + 0.8} cy={cy + 1.8} r="8" fill={PAL.yellowShade} />
-          <circle cx={cx} cy={cy} r="8" fill={PAL.yellow} />
-          <circle cx={cx} cy={cy} r="4.4" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-        </g>
-      ))}
-      {/* Falling coins */}
-      <g transform="rotate(-20 88 30)">
-        <ellipse cx="88" cy="32" rx="8" ry="8" fill={PAL.yellowShade} />
-        <ellipse cx="87" cy="30" rx="8" ry="8" fill={PAL.yellow} />
-        <circle cx="87" cy="30" r="4.2" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-      </g>
-      <g transform="rotate(15 70 18)">
-        <ellipse cx="70" cy="20" rx="6.5" ry="6.5" fill={PAL.yellowShade} />
-        <ellipse cx="69" cy="18" rx="6.5" ry="6.5" fill={PAL.yellow} />
-      </g>
+      {/* Coins on the palm, two more falling into it */}
+      <Munt x={46} y={96} r={8.4} />
+      <Munt x={63} y={95} r={8.4} />
+      <Munt x={54} y={84} r={8.4} />
+      <g transform="rotate(-20 88 30) translate(88 30) scale(1 .8)"><Munt x={0} y={0} r={9} /></g>
+      <g transform="rotate(28 70 16) translate(70 16) scale(.62 1)"><Munt x={0} y={0} r={9} /></g>
       <path d="M96 46Q94 56 86 60M80 40Q78 50 72 54" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
     </g>
   ),

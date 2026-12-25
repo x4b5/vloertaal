@@ -1,5 +1,5 @@
 import { legeRol } from './echt/ambacht';
-import { Munt, Telefoon } from './echt/vast';
+import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
 import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
@@ -182,9 +182,8 @@ export default {
   'w.toeslag': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The wage, plus the extra for the night */}
-      <Munt cx={34} cy={82} r={23} />
-      <Munt cx={34} cy={66} r={23} />
-      <Munt cx={34} cy={50} r={23} />
+      <Ground cx={34} cy={103} rx={30} ry={4} />
+      <MuntStapel cx={34} base={104} n={9} rx={23} />
       <path d="M69 53V75M58 64H80" stroke={PAL.ok} strokeWidth="8" />
       <Munt cx={99} cy={76} r={15} />
       <path d="M101 18A15 15 0 1 0 112 41A12.6 12.6 0 0 1 101 18Z" fill={PAL.yellowLight} />

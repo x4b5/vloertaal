@@ -1,3 +1,4 @@
+import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Motion, Hand, PAL, SKIN, Shine } from '../kit';
@@ -104,32 +105,10 @@ export default {
   // grains of salt in an arc onto a patch of ice on the ground.
   'w.strooien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The ice on the ground */}
-      <ellipse cx="46" cy="102" rx="40" ry="8" fill={PAL.ice} />
-      <path d="M20 101Q30 98 40 99M60 104Q68 103 74 101" stroke={PAL.white} strokeWidth="2.4" opacity=".9" />
-      {/* The scoop: handle and open cup, tipped */}
-      <g transform="rotate(16 86 34)">
-        <rect x="60" y="31" width="36" height="6" rx="2" fill={PAL.wood} />
-        <path d="M34 22H62V46Q62 48 60 48H38Q34 48 34 44Z" fill={PAL.steel} />
-        <path d="M34 22H62V28H34Z" fill={PAL.steelDark} />
-        <path d="M36 30H60V34H36Z" fill={PAL.paper} />
-      </g>
+      {ijsplek()}
+      {zoutKorrels()}
+      {zoutSchep()}
       <Hand pose="hold" x={110} y={40} rotate={-74} scale={0.86} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      {/* The grains of salt flying out */}
-      <g fill={PAL.steel}>
-        <circle cx="34" cy="46" r="2.8" />
-        <circle cx="26" cy="56" r="2.8" />
-        <circle cx="38" cy="58" r="2.6" />
-        <circle cx="20" cy="70" r="2.8" />
-        <circle cx="32" cy="72" r="2.6" />
-        <circle cx="44" cy="70" r="2.6" />
-        <circle cx="26" cy="86" r="2.6" />
-        <circle cx="40" cy="86" r="2.8" />
-        <circle cx="52" cy="84" r="2.4" />
-        <circle cx="30" cy="100" r="2.4" />
-        <circle cx="46" cy="100" r="2.4" />
-        <circle cx="60" cy="99" r="2.4" />
-      </g>
     </g>
   ),
 

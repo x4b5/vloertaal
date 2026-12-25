@@ -1,3 +1,4 @@
+import { MuntStapel } from '../echt/vast';
 export { Munt as Coin } from '../echt/vast';
 import type { JSX, ReactNode } from 'react';
 import { PAL, Shine, r1, type Pt } from '../kit';
@@ -31,27 +32,6 @@ export function DashedCoin({ cx, cy, r }: { cx: number; cy: number; r: number })
   return <circle cx={cx} cy={cy} r={r} fill="none" stroke={PAL.steel} strokeWidth={Math.max(2.2, r * 0.2)} strokeDasharray={`${r1(r * 0.5)} ${r1(r * 0.34)}`} />;
 }
 
-/** A stack of `n` coins seen from the side, bottom centred on (cx, base) (the stack of "de belasting", group34). */
-export function CoinStack({ cx, base, n = 4, rx = 13 }: { cx: number; base: number; n?: number; rx?: number }) {
-  const ry = rx * 0.38;
-  const h = 7;
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-            {/* The edge between two coins, so the stack reads as coins, not as a tube */}
-            {i > 0 && <path d={`M${cx - rx} ${y - h + 0.2}A${rx} ${ry} 0 0 0 ${cx + rx} ${y - h + 0.2}`} fill="none" stroke="#b07f00" strokeWidth="1.6" />}
-          </g>
-        );
-      })}
-    </g>
-  );
-}
 
 /** A month sheet (as "de maand", group27): red top, two rings, 5 weeks of 7 days, from (x, y) (beeld2/permaand.tsx). */
 export function MonthSheet({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -129,7 +109,7 @@ export default {
         <path d="M64 78H96" stroke={PAL.mist} strokeWidth="2.4" />
         <path d="M66 74Q68 62 72 70Q75 78 79 66Q82 58 84 70Q86 76 92 68" fill="none" stroke={PAL.navy} strokeWidth="2.6" />
       </g>
-      <CoinStack cx={36} base={106} n={5} rx={17} />
+      <MuntStapel cx={36} base={106} n={5} rx={17} />
       <DashArrow from={[26, 50]} to={[14, 16]} bend={-14} />
     </g>
   ),
