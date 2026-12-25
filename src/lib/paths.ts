@@ -19,3 +19,11 @@ export const privacyShortPath = (code: string) => `/${code}/privacy/`;
 export const GROEP_PATH = '/groep/';
 /** The printed note for day 1 (src/lib/briefjePage.ts): a page per language, for coaches to print (noindex, not in the sitemap). */
 export const BRIEFJE_PATH = '/briefje/';
+/** Language training at work, for employers (src/lib/trainingPages.ts): one page for all, and one for these sectors. */
+export const TRAINING_PATH = '/taaltraining/';
+export const TRAINING_SECTOR_PATHS = {
+  technical: `${TRAINING_PATH}techniek/`,
+  care: `${TRAINING_PATH}zorg/`,
+  construction: `${TRAINING_PATH}bouw/`,
+  logistics: `${TRAINING_PATH}logistiek/`,
+} as const;

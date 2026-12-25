@@ -30,6 +30,7 @@ import { RULES_TOPIC_PAGES, rulesTopicPage } from './src/lib/rulesPages';
 import { sitemap } from './src/lib/sitemap';
 import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
+import { TRAINING_PAGES, trainingPage, trainingSectorPage } from './src/lib/trainingPages';
 import { packVoices } from './src/lib/voicesIndex';
 import { SAY_JS_FILE, useRecordings } from './src/lib/wordMedia';
 import { langTag, languageMeta, NL_META } from './src/i18n/meta';
@@ -212,6 +213,7 @@ function langPagesPlugin(): Plugin {
       for (const p of PRIVACY_SHORT_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: privacyShortPage(p.code) });
       for (const p of RULES_TOPIC_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: rulesTopicPage(p) });
       this.emitFile({ type: 'asset', fileName: 'voor-begeleiders/index.html', source: coachPage() });
+      for (const p of TRAINING_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: p.id ? trainingSectorPage(p.id) : trainingPage() });
       this.emitFile({ type: 'asset', fileName: 'meekijken/index.html', source: askPage() });
       this.emitFile({ type: 'asset', fileName: 'groep/index.html', source: groepPage() });
       for (const f of briefjeFiles()) this.emitFile({ type: 'asset', ...f });

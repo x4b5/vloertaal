@@ -269,3 +269,12 @@ Eerst gemeten, met de export uit Search Console (29 oktober tot en met 23 decemb
 - **Tekeningen en geluid op de woordenlijsten** (`src/lib/wordMedia.ts`): 967 tekeningen als `public/woorden/<woord>.webp`, met het Nederlandse woord en de vertaling als beschrijving, zodat ze ook bij Google Afbeeldingen kunnen komen. De knop speelt de opname uit de app. **Na een ronde nieuwe tekeningen**: `node scripts/icons/make-woorden.cjs`, en `V` in `src/lib/wordMedia.ts` ophogen. Een nieuw woord heeft tot dan geen tekening op de site.
 
 **Wat de cijfers nog meer zeggen:** op rechten wordt echt gezocht (pauze, werktijden, baan kwijt, "prawo pracy holandia"), maar we staan rond plek 40 of lager. En "taaltraining" met techniek, installatie, zorg of bouw gaf zo'n 230 vertoningen zonder klik: waarschijnlijk werkgevers.
+
+## Taaltraining per sector, voor werkgevers (voorstel, 25 december 2026)
+
+Vijf pagina's (`src/lib/trainingPages.ts`, tests in `tests/trainingPages.test.ts`): `/taaltraining/` en een pagina voor techniek (met installatietechniek), zorg, bouw en logistiek. Alleen de sectoren waar in Search Console op gezocht is; andere sectoren volgen pas als daar vraag naar is.
+
+- Per sector: waarom taal daar telt, voorbeeldzinnen uit de lessen (die groeien mee) en een taaltrainingsplan voor vier weken, met elke week een onderwerp in de app en een opdracht van tien minuten op het werk.
+- Eerlijk bovenaan: geen trainer, geen lesgroep, geen diploma. En de voortgang blijft van de medewerker: laten zien is vrijwillig, niet voor een beoordeling, contract of loon.
+- Geen subsidies genoemd: die regels veranderen vaak en vragen om een bron met datum.
+- De weekopdrachten zijn geschreven door AI. Een leidinggevende of taalcoach uit de sector heeft ze nog niet bekeken.

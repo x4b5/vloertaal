@@ -4,6 +4,7 @@ import { askedHelpLang } from '../src/lib/langGuess';
 import { describe as describeLine, hreflangLinks, LANG_PAGES, langPage } from '../src/lib/langPages';
 import { rulesPage, SECTOR_PAGES, sectorPage } from '../src/lib/sectorPages';
 import { coachPage } from '../src/lib/coachPage';
+import { trainingPage } from '../src/lib/trainingPages';
 import { COACH_PATH, RULES_PATH } from '../src/lib/paths';
 import { notFoundPage, siteLinks } from '../src/lib/siteLinks';
 import { HEADINGS, slugOf, TOPIC_PAGES, topicPage, topicsIndexPage } from '../src/lib/topicPages';
@@ -189,8 +190,8 @@ describe('the page for coaches (docs/seo-plan.md, step 5)', () => {
 describe('links from the start page, before any script', () => {
   const links = siteLinks();
 
-  it('reach every plain page, the topics through their list, the work-rules topics through /werkregels and /belgie, the tips and the word lists through their language', () => {
-    const reach = links + topicsIndexPage() + rulesPage() + belgiumPage() + LANG_PAGES.map((p) => langPage(p.code) + tipsIndexPage(p.code) + learnPage(p.code)).join('');
+  it('reach every plain page, the topics through their list, the training pages through theirs, the work-rules topics through /werkregels and /belgie, the tips and the word lists through their language', () => {
+    const reach = links + topicsIndexPage() + trainingPage() + rulesPage() + belgiumPage() + LANG_PAGES.map((p) => langPage(p.code) + tipsIndexPage(p.code) + learnPage(p.code)).join('');
     for (const path of sitemap().match(/<loc>[^<]+<\/loc>/g)!.map((l) => l.slice(5 + 'https://vloertaal.nl'.length, -6))) {
       if (path === '/') continue;
       expect(reach).toContain(`href="${path}"`);

@@ -21,6 +21,7 @@ export const UPDATES: Update[] = [
     items: [
       'De woordenlijsten op de site hebben nu tekeningen en geluid, in elke hulptaal. Tik op het luidspreker-knopje en je hoort het Nederlandse woord of de zin.',
       'Deel je een pagina in je eigen taal, bijvoorbeeld via WhatsApp? Dan staat er nu ook een plaatje in die taal bij.',
+      'Nieuw voor werkgevers: Taaltraining op de werkvloer. Met voorbeeldzinnen en een plan voor vier weken, voor techniek, zorg, bouw en logistiek.',
     ],
   },
   {
