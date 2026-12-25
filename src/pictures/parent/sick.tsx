@@ -1,10 +1,11 @@
+import { achterhoofd, luis, luizenkam } from '../echt/kinder';
 import { boeketje } from '../echt/klusspul';
 import { Zon } from '../echt/vast';
 import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust, ChildHeadArt } from '../child';
-import { Ground, PAL, SKIN, Shade, Shine, Hand } from '../kit';
+import { Ground, PAL, SKIN, Shade, Hand } from '../kit';
 
 /** A germ: a green blob with short round-tipped spikes. */
 function Germ({ x, y, r }: { x: number; y: number; r: number }) {
@@ -17,20 +18,6 @@ function Germ({ x, y, r }: { x: number; y: number; r: number }) {
       })}
       <circle cx={x} cy={y} r={r} fill={PAL.green} />
       <circle cx={x - r * 0.3} cy={y - r * 0.3} r={r * 0.28} fill={PAL.lime} opacity=".8" />
-    </g>
-  );
-}
-
-/** A louse, enlarged: an oval body with a segmented back, a small head, six legs and two feelers. */
-function Louse({ x, y, s = 1, rot = 0 }: { x: number; y: number; s?: number; rot?: number }) {
-  const leg = '#4a2a16';
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`}>
-      <path d="M-4 -3L-10 -7M-4.6 1L-11 1M-4 4.6L-9.6 9.4M4 -3L10 -7M4.6 1L11 1M4 4.6L9.6 9.4" stroke={leg} strokeWidth="2" fill="none" />
-      <path d="M-1.6 -10.6L-4.4 -15M1.6 -10.6L4.4 -15" stroke={leg} strokeWidth="1.6" fill="none" />
-      <ellipse cx="0" cy="-8.4" rx="3.2" ry="3" fill={PAL.brown} />
-      <ellipse cx="0" cy="2" rx="6" ry="8.6" fill={PAL.cardDark} />
-      <path d="M-4.4 1H4.4M-3.8 5.4H3.8" stroke={PAL.brown} strokeWidth="1.4" />
     </g>
   );
 }
@@ -130,30 +117,16 @@ export default {
   // through it, and three lice, enlarged, on the hair and the comb.
   'w.luizen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The shoulders and the neck */}
-      <path d="M14 116Q16 96 40 92H80Q104 96 106 116Z" fill={PAL.sky} />
-      <path d="M86 93Q104 97 106 116H90Z" fill={PAL.skyShade} />
-      <rect x="50" y="80" width="20" height="16" rx="4" fill={SKIN.bram[1]} />
-      {/* The ears */}
-      <ellipse cx="22" cy="62" rx="6" ry="9" fill={SKIN.bram[0]} />
-      <ellipse cx="98" cy="62" rx="6" ry="9" fill={SKIN.bram[1]} />
-      {/* The hair from behind */}
-      <Shade color="#b8872c" opacity={1} at={[98, 60, 16, 44]}>
-        <path d="M24 56C24 30 40 16 60 16C80 16 96 30 96 56C96 72 90 84 76 88H44C30 84 24 72 24 56Z" fill="#d6a548" />
-      </Shade>
-      <path d="M60 18C56 36 58 60 52 86M44 24C38 44 38 66 42 86M76 24C82 44 82 66 78 86" fill="none" stroke="#b8872c" strokeWidth="1.6" />
-      <Shine d="M34 36Q38 26 48 22" color={PAL.yellowShine} width={3} opacity={0.6} />
-      {/* Two lice on the hair */}
-      <Louse x={44} y={58} s={1} rot={-20} />
-      <Louse x={70} y={72} s={0.9} rot={15} />
-      {/* The lice comb across the top: a handle and long fine teeth */}
-      <g transform="rotate(-24 84 32)">
-        <rect x="60" y="22" width="52" height="10" rx="2" fill={PAL.sky} />
-        <rect x="60" y="28" width="52" height="4" rx="1" fill={PAL.skyShade} />
-        {Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${63 + i * 3.6} 32V48`} stroke={PAL.steelDark} strokeWidth="1.6" />)}
-        <Hand pose="grip" x={118} y={27} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
+      <Ground cy={117} rx={48} ry={2} />
+      <g transform="translate(-6 -2)">{achterhoofd()}</g>
+      <g transform="translate(16 40) rotate(-24 34 34) scale(.44)">{luis()}</g>
+      <g transform="translate(40 58) rotate(20 28 28) scale(.36)">{luis()}</g>
+      {/* The lice comb goes through the hair; one louse sits between its teeth */}
+      <g transform="translate(18 -18) rotate(-24 60 60)">
+        {luizenkam()}
+        <Hand pose="grip" x={106} y={56} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
       </g>
-      <Louse x={80} y={26} s={0.8} rot={40} />
+      <g transform="translate(57 34) rotate(50 22 22) scale(.36)">{luis()}</g>
     </g>
   ),
 

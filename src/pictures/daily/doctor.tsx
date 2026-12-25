@@ -1,3 +1,4 @@
+import { wiegAchter, wiegVoor } from '../echt/kinder';
 import { pindaKlein } from '../echt/thuis';
 import { vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
@@ -8,7 +9,7 @@ import { kliniek, openHuis } from '../echt/gebouwen';
 import { KrabHand } from '../handen';
 import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
-import { BedBust } from '../bed';
+import { BedBust, BedHead, Lap } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust, ChildHead } from '../child';
@@ -224,12 +225,13 @@ export default {
   // "bevallen": to give birth (memory picture) — the mother in the hospital bed with her newborn on her arm.
   'w.bevallen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={108} rx={50} ry={3.5} />
-      <CareCross x={92} y={26} r={13} /><circle cx="92" cy="26" r="13" fill="none" stroke={PAL.redLight} strokeWidth="2" />
-      <path d="M12 42V106M108 74V106" stroke={PAL.steel} strokeWidth="6" />
-      <path d="M16 46Q34 38 58 46V84H16Z" fill={PAL.paperShade} />
-      <BedBust who="amina" x={42} y={98} scale={0.58} expr="joy" bold reach={[{ side: 'r', pose: 'side', x: 70, y: 88, rotate: -84, scale: 0.4, elbow: [74, 97], under: <BabyInDoek x={57} y={80} s={0.8} skin={SKIN.amina} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-14} /> }]} />
-      <path d="M14 86Q36 82 62 90Q86 82 108 86V100H14Z" fill={PAL.sky} /><path d="M14 94H108V100H14Z" fill={PAL.skyShade} />
+      <CareCross x={102} y={20} r={11} /><circle cx="102" cy="20" r="11" fill="none" stroke={PAL.redLight} strokeWidth="2" />
+      <BedHead x={12} w={92} />
+      <BedBust who="amina" x={56} y={96} scale={0.68} expr="joy" bold reach={[
+        { side: 'l', pose: 'side', x: 63, y: 88, rotate: 84, scale: 0.46, elbow: [36, 91], under: <BabyInDoek x={61} y={72.5} s={0.94} skin={SKIN.amina} cloth={[PAL.yellowLight, PAL.yellow]} line={PAL.yellowShade} rot={-12} /> },
+        { side: 'r', pose: 'side', x: 76, y: 76, rotate: -80, scale: 0.44, elbow: [84, 88] },
+      ]} />
+      <Lap x={12} w={92} />
     </g>
   ),
 
@@ -237,12 +239,12 @@ export default {
   'w.kraamzorg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {openHuis()}
-      <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
-      <path d="M60 80Q56 60 72 57Q90 55 94 80Z" fill={PAL.purpleLight} />
-      <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
-      <ChildHead x={78} y={83} s={0.36} rot={-14} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
-      <path d="M62 78H104L98 98H68Z" fill={PAL.card} /><path d="M94 78H104L98 98H90Z" fill={PAL.cardShade} /><path d="M66 84H102" stroke={PAL.white} strokeWidth="4" />
-      <path d="M65 97Q83 109 101 97" fill="none" stroke={PAL.woodShade} strokeWidth="4.4" />
+      <Bust who="jada" x={38} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
+      <g transform="translate(47 42) scale(.6)">
+        {wiegAchter()}
+        <ChildHead x={54} y={64} s={0.5} rot={-30} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
+        {wiegVoor()}
+      </g>
     </g>
   ),
 
