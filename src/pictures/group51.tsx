@@ -1,3 +1,4 @@
+import { sleutel } from './echt/alledag';
 import { onbekende } from './echt/lijfdingen';
 import { horlogeArm } from './echt/horloge';
 import type { JSX, ReactNode } from 'react';
@@ -179,12 +180,8 @@ export default {
   // "kwijt": lost — the dashed outline of a key (it is not there) and a question mark.
   'w.kwijt': () => (
     <g>
-      <g fill="none" stroke={PAL.steel} strokeWidth="4.4" strokeLinecap="round" strokeLinejoin="round" strokeDasharray="7 7">
-        <circle cx="38" cy="50" r="19" />
-        <path d="M52 64L88 100M74 86L82 78M84 96L91 89" />
-      </g>
-      <circle cx="38" cy="50" r="6" fill={PAL.mist} />
-      <QuestionMark x={88} y={38} size={46} color={PAL.sky} />
+      <g opacity=".34" transform="translate(-6 22) scale(.84)">{sleutel()}</g>
+      <QuestionMark x={96} y={28} size={42} color={PAL.sky} />
     </g>
   ),
 

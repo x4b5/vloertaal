@@ -1,7 +1,6 @@
 /** The table of ./platen.ts for the pictures of the first topics (./wordsFirst.ts), which come first. */
 const PLATEN: Record<string, string> = {
-  '0': 'w.acht w.achttien w.alles w.bijna w.dertien w.dertig w.drie w.een w.elf w.gisteren w.moeten w.negen w.negentien w.tien w.twaalf w.twee w.twintig w.veertien w.vier w.vierenzeventig w.vijf w.vijftien w.zes w.zestien w.zeven w.zevenenveertig w.zeventien w.zeventig',
-  '1': 'w.kwijt',
+  '0': 'w.acht w.achttien w.alles w.dertien w.dertig w.drie w.een w.elf w.gisteren w.moeten w.negen w.negentien w.tien w.twaalf w.twee w.twintig w.veertien w.vier w.vierenzeventig w.vijf w.vijftien w.zes w.zestien w.zeven w.zevenenveertig w.zeventien w.zeventig',
   '2': 'w.waar',
 };
 

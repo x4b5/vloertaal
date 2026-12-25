@@ -1,3 +1,4 @@
+import { buis, buisglas, buisvulling } from './echt/vakdingen';
 import { baliebel, balievoor } from './echt/lijfdingen';
 import { gevel, kleedbank } from './echt/gevel';
 import { fabriekBlauw, fabriekGroen } from './echt/eerste';
@@ -177,13 +178,11 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the bar fills and stops).
   'w.bijna': () => (
     <g>
-      <rect x="10" y="48" width="100" height="24" rx="12" fill={PAL.mist} transform="translate(0 3.5)" />
-      <rect x="10" y="48" width="100" height="24" rx="12" fill={PAL.paperShade} />
+      {buis()}
       <Move kind="grow" grow={0.12} once>
-        <rect x="14" y="52" width="78" height="16" rx="8" fill={PAL.orange} />
-        <rect x="14" y="60" width="78" height="8" rx="4" fill={PAL.orangeShade} opacity=".7" />
-        <path d="M20 56H50" stroke={PAL.orangeLight} strokeWidth="3" strokeLinecap="round" />
+        {buisvulling()}
       </Move>
+      {buisglas()}
     </g>
   ),
 

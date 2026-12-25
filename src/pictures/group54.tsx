@@ -1,3 +1,4 @@
+import { middenplaat } from './echt/vakdingen';
 import { tegelkruis } from './echt/straat';
 import { vloertegel } from './echt/huisspul';
 import type { JSX } from 'react';
@@ -72,8 +73,7 @@ export default {
   'w.tegelkruisje': () => tegelkruis(),
   'w.hartlijn': () => (
     <g>
-      <rect x="14" y="24" width="92" height="78" rx="4" fill={PAL.steel} />
-      <rect x="14" y="20" width="92" height="78" rx="4" fill={PAL.mist} />
+      {middenplaat()}
       <g fill="none" stroke={PAL.sky} strokeWidth="4.5" strokeLinecap="round">
         <path d="M21 59H52M68 59H99" />
         <path d="M26.5 53.5L21 59L26.5 64.5M46.5 53.5L52 59L46.5 64.5M73.5 53.5L68 59L73.5 64.5M93.5 53.5L99 59L93.5 64.5" strokeLinejoin="round" />

@@ -1,3 +1,4 @@
+import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
 import { JAS } from './leven/vreemde';
@@ -139,29 +140,7 @@ export default {
   ),
 
   // "het magazijn": the stockroom — a doorway with its roller door rolled up; behind it racks with boxes.
-  'w.magazijn': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={52} ry={4} />
-      {/* The wall and the dark room behind the doorway */}
-      <Shade color={PAL.line} opacity={1} at={[112, 60, 12, 60]}>
-        <rect x="10" y="12" width="100" height="95" rx="4" fill={PAL.mist} />
-      </Shade>
-      <rect x="22" y="22" width="76" height="85" fill={PAL.slate} />
-      {/* Racks with boxes */}
-      <rect x="35" y="56" width="20" height="16" rx="1.5" fill={PAL.card} />
-      <rect x="58" y="60" width="24" height="12" rx="1.5" fill={PAL.cardShade} />
-      <rect x="35" y="83" width="24" height="17" rx="1.5" fill={PAL.cardShade} />
-      <rect x="62" y="80" width="20" height="20" rx="1.5" fill={PAL.card} />
-      <rect x="28" y="48" width="5" height="59" fill={PAL.blue} />
-      <rect x="86" y="48" width="5" height="59" fill={PAL.blueShade} />
-      <rect x="28" y="72" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      <rect x="28" y="100" width="63" height="5.5" rx="1.5" fill={PAL.orange} />
-      {/* The roller door, rolled up */}
-      <rect x="22" y="22" width="76" height="20" fill={PAL.paper} />
-      <path d="M22 28.5H98M22 35H98" stroke={PAL.line} strokeWidth="1.8" />
-      <rect x="22" y="40" width="76" height="6" rx="1.5" fill={PAL.yellow} />
-    </g>
-  ),
+  'w.magazijn': () => loodsgang(),
 
   // "de tas": the bag — one purple shopping bag with two rope handles.
   'w.tas': () => (
