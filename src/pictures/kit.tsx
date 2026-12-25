@@ -174,7 +174,7 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
  * Hands
  * ---------------------------------------------------------------------------------------- */
 
-export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel';
+export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel' | 'knijp' | 'rug';
 
 /** Where the thing held by `Hand pose="pinch"` goes, and the middle of the bar of pose "grip", in the hand's own box. */
 export const PINCH: Pt = [10, -34.6];
@@ -241,7 +241,7 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   const [s, sh] = skin;
   // The side poses have a narrower wrist and sleeve. The shade is on whichever side ends up below or
   // right on the card (light from the top left), so a palm held up is lit.
-  const side = pose === 'slaap' || pose === 'side' || pose === 'press' || pose === 'pinch';
+  const side = pose === 'slaap' || pose === 'side' || pose === 'press' || pose === 'pinch' || pose === 'knijp';
   const rad = (rotate * Math.PI) / 180;
   const downX = (mirror ? -1 : 1) * (Math.cos(rad) + Math.sin(rad)) > 0;
   // The sleeve (5 December 2026): the forearm in its sleeve widens a little away from the hand, the

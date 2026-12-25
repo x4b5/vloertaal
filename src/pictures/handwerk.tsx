@@ -1,5 +1,5 @@
-import { diep } from './hand';
 import type { ReactNode } from 'react';
+import { MEER, Vinger, deel, diep, streep, type Huid } from './hand';
 import { digit } from './handMeer';
 import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, type Pt } from './kit';
 
@@ -8,6 +8,19 @@ import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, type Pt } from './kit';
  * "duim omhoog"): a hand that writes, and a thumbs-up seen from the side. Not in the kit itself:
  * that is in the app's start file, and these only belong to the word pictures.
  */
+
+/** The back of a fist that reaches away from us and grips an edge: "rug", its first knuckles at the far side. */
+MEER.rug = (huid: Huid) => (
+  <>
+    <Vinger q={[[4.6, -7], [11.4, -13], [12.8, -18], [9.4, -23.4]]} w={7} huid={huid} duim nagel={-0.4} />
+    {([[-8, -29.4, 5.8], [-2.8, -31.6, 6.5], [2.9, -31.4, 6.7], [8, -28.8, 6.2]] as const).map(([x, top, w]) => (
+      <Vinger key={x} q={[[x * 0.9, -20], [x * 0.95, -23], [x, -26], [x, top]]} w={w} huid={huid} />
+    ))}
+    {deel(huid, 'M-6.8 1.4C-6.8 -3 -10.4 -8 -11 -14C-11.4 -18 -11.2 -22 -9.4 -24.2C-7.4 -25.4 -5.6 -24.8 -4.6 -24.2C-3 -26 -.6 -26 .6 -24.8C2 -26 4.4 -26 5.6 -24.4C7.6 -25.4 10 -24.4 10.8 -21.6C11.4 -14 8 -8 6.8 1.4Z')}
+    {streep(huid, 'M-10 -22.6Q-7.4 -26 -4.8 -23.4M-4.4 -23.8Q-2 -27 .6 -24.2M.8 -24.4Q3.2 -27 5.6 -23.8M6 -23.8Q8.4 -25.4 10.4 -22', 0.55)}
+    {streep(huid, 'M-6.4 -20L-3.6 -9M-1.4 -20.6L-.8 -10M3.6 -20L2 -10', 0.24)}
+  </>
+);
 
 const fine = (d: string, color: string, w = 1) => <path className="pic-fine" d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" opacity=".8" />;
 

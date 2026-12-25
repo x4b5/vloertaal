@@ -132,6 +132,7 @@ export default {
   // "het briefje": the note — a small handwritten slip of paper held between the fingers.
   'w.briefje': () => (
     <g>
+      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-8 60 50)">
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.paperShade} transform="translate(2 4)" />
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.white} />
@@ -141,7 +142,7 @@ export default {
         <WaveScript x={32} y={58} w={44} color={PAL.navy} width={3.2} />
       </g>
       {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="knijp" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} />
     </g>
   ),
 
@@ -531,7 +532,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
         <>
       {/* Open book held in front of her */}
       <g>
@@ -542,7 +543,7 @@ export default {
         <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
       </g>
         </>
-      ) }, { side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126] }]} />
+      ) }]} />
       <Move kind="show" once>
         <Bulb cx={94} cy={30} r={12} />
       </Move>

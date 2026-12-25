@@ -273,7 +273,7 @@ export default {
   'w.sollicitatiegesprek': () => (
     <g transform="translate(-13 -23) scale(1.22)">
       <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, under: (
+      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, keep: true, hold: (
         <>
       <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
         </>
@@ -538,7 +538,7 @@ export default {
       <House x={92} y={106} s={0.78} />
       {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
           the shoulder (6 December 2026) */}
-      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71} y={49} s={1} /> }]} />
+      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71.6} y={49} s={0.86} /> }]} />
     </g>
   ),
 
@@ -574,7 +574,7 @@ export default {
     </g>
   ),
 
-  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green.
+  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green. 
   'w.loonstrook': () => (
     <g>
       <Paper x={28} y={10} w={64} h={94}>

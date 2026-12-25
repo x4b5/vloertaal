@@ -24,6 +24,7 @@ export default {
       </Move>
       {/* The hand with the card */}
       <Move kind="from" dx={-30} dy={14}>
+        <Hand pose="pinch" x={47.5} y={92.3} rotate={-14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
         <g transform="rotate(-14 50 54)">
           <rect x="34" y="30" width="44" height="30" rx="4" fill={PAL.blueShade} transform="translate(2 3)" />
           <rect x="34" y="30" width="44" height="30" rx="4" fill={PAL.sky} />
@@ -31,7 +32,7 @@ export default {
           <path d="M40 52H66" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
         </g>
         {/* The card between finger and thumb (5 December 2026, pose "pinch") */}
-        <Hand pose="pinch" x={47.5} y={92.3} rotate={-14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+        <Hand pose="knijp" x={47.5} y={92.3} rotate={-14} scale={0.9} skin={SKIN.henk} />
       </Move>
     </g>
   ),

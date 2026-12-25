@@ -82,9 +82,8 @@ export default {
       <Ground cx={34} cy={105} rx={30} ry={4} />
       <House x={38} y={104} s={1.16} />
       <StrangerBust x={90} y={124} scale={0.52} />
+      <Coin cx={73.4} cy={99.4} r={8} />
       <Hand pose="side" x={90} y={114} rotate={-86} scale={0.45} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={36} />
-      <Coin cx={71} cy={101} r={8} />
-      <path d="M69 82V89M62 84.6L64.4 91" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
     </g>
   ),
 

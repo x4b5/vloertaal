@@ -99,6 +99,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
         {arms && <BustArmsArt who={who} arms={arms} hang={BUST_HANG} />}
       </g>
       {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
+      {parts.map((p, i) => p.duim && <g key={i}>{p.duim}</g>)}
     </g>
   );
 }
@@ -218,6 +219,8 @@ export interface Reach {
   /** The held thing keeps its place and size on the card when the hand is fitted to the body (see
    *  FIT_HAND): it is sized to the scene, not to the hand (a sheet of paper, a jumper on someone). */
   keep?: boolean;
+  /** Two hands ("pinch") hold one thing, the `hold` of the last of them: both thumbs come over it. */
+  samen?: boolean;
   /** Drawn between the forearm and the hand, standing still when they move (a table the forearm is
    *  behind, with the hand over it). */
   front?: ReactNode;
@@ -292,12 +295,16 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
     </>
   );
   const pivot = line(joints)[5].at;
+  const klem = a.pose === 'pinch' && a.hold;
+  const duim = <Hand pose="knijp" x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} />;
   const hand = (
     <>
       {/* A bare wrist is round: the hand may bend on it without a gap */}
       {bare && <circle cx={W[0]} cy={W[1]} r={wW / 2} fill={skin[0]} />}
-      {held(a.hold)}
+      {!klem && held(a.hold)}
       {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} mouw={Math.max(-70, Math.min(70, ((((rad * 180) / Math.PI - rot + 540) % 360) - 180)))} />}
+      {/* A flat thing goes between the index finger and the thumb */}
+      {klem && <>{held(a.hold)}{!a.samen && duim}</>}
       {held(a.over)}
     </>
   );
@@ -306,7 +313,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // `front` (a table edge, a counter) lies between the forearm and the hand and stands still.
   /** The arm's top as one shape, for the seam at the armhole. */
   const round = bare ? tube(joints, wide, { round: true, t1: sl }) : tube(joints, w, { round: true, t1: 0.62 });
-  return { upper, outward, round, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
+  return { upper, outward, round, duim: a.samen && duim, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
 }
 
 function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arms: BustArms; hang?: boolean }) {

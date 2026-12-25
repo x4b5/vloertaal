@@ -567,7 +567,7 @@ export default {
         <path d="M44 90L49 136M76 90L71 136" stroke={PAL.clayShade} strokeWidth="4" fill="none" />
         {[108, 119, 130].map((y) => <circle key={y} cx={73.4} cy={y} r="2" fill={PAL.paper} />)}
       </>} />
-      <Bust who="amina" x={28} y={122} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 60, y: 104, rotate: 74, scale: 0.46, elbow: [47, 118], move: { kind: 'from', dx: -8, once: true } }]} />
+      <Bust who="amina" x={28} y={122} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 78, y: 108, rotate: 62, scale: 0.46, elbow: [56, 121], move: { kind: 'from', dx: -8, once: true } }]} />
     </g>
   ),
 

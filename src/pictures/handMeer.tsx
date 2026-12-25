@@ -87,6 +87,14 @@ const wijst = (press: boolean) => function Wijst(huid: Huid) {
 };
 MEER.press = wijst(true);
 MEER.pinch = wijst(false);
+/** Only the thumb of "pinch": over a flat thing held between the thumb and the index finger. */
+MEER.knijp = (huid) => (
+  <>
+    <path d={vinger([[2, -4], [7.4, -12], [9.8, -19], [9.2, -27]], 7, true)} fill={huid.lijn} opacity=".3" />
+    <Vinger q={[[2.8, -3.6], [9, -12], [11.8, -21], [11, -31.4]]} w={7.2} huid={huid} duim nagel={0.9} />
+    {deel(huid, 'M6.2 1.4C6.8 -1.6 8.2 -3.6 9.2 -6.6C9.4 -10 6.6 -12 4.4 -11C.8 -9 -.6 -3.6 -.4 1Z')}
+  </>
+);
 
 /**
  * A finger (or a thumb) as a path: base centre (x, base), tip at `top`, `w0` wide at the base and

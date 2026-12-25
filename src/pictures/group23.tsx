@@ -183,7 +183,7 @@ export default {
         ]}
       />
       {/* The sheet between them: each holds an edge, both look at it */}
-      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], under: (
+      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], keep: true, hold: (
         <g transform="rotate(-4 60 96)">
           <Paper x={44} y={90} w={32} h={24} lines={3} />
         </g>

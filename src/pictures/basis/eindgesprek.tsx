@@ -17,7 +17,7 @@ export default {
   'w.eindgesprek': () => (
     <g transform="translate(-13 -22) scale(1.22)">
       <Bust who="jada" x={91} y={88} scale={0.49} expr="pleased" flip />
-      <Bust who="henk" x={29} y={88} scale={0.49} talk expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 33.8, y: 78.0, rotate: 52, scale: 0.38, elbow: [42, 87], under: (
+      <Bust who="henk" x={29} y={88} scale={0.49} talk expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 33.8, y: 78.0, rotate: 52, scale: 0.38, elbow: [42, 87], keep: true, hold: (
 <>
       {/* The evaluation sheet, standing up a little */}
       <g transform="translate(15.6 21.8) scale(0.74) rotate(-4 60 60)">

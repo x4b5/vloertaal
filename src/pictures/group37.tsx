@@ -158,7 +158,7 @@ export default {
       <CurveArrow from={[42, 26]} to={[78, 26]} bend={10} color={PAL.sky} width={6} head={10} />
       {/* Both arms from the shoulders, a hand on each side of the sheet */}
       <Bust who="henk" x={95} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'l', pose: 'pinch', x: 82, y: 100, rotate: -52, scale: 0.44, mirror: true, elbow: [78, 119] }]} />
-      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 38, y: 100, rotate: 52, scale: 0.44, elbow: [42, 119], under: (
+      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 38, y: 100, rotate: 52, scale: 0.44, elbow: [42, 119], keep: true, hold: (
         <Move kind="from" dx={-10} dy={2} once>
           <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
           <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.white} />

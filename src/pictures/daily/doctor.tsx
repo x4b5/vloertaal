@@ -194,7 +194,7 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[4, -50], [12.6, -43.4]]}>
+      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[-1, -54], [6, -50]]}>
         {/* The round belly, one line with the chest and the hem: one hand rests on it, the other holds it from below */}
         <path d="M3 -72C8.4 -70.6 11 -67.4 14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42L-3 -66Z" fill={PAL.green} />
         <path d="M14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42C7 -44.4 13.4 -47.4 14.8 -52.4C15.8 -56.4 15.4 -60 14.4 -63.4Z" fill={PAL.greenShade} opacity=".65" />

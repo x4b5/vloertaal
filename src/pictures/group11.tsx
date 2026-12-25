@@ -195,7 +195,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'pinch', x: 87.0, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], under: (
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'pinch', x: 87.0, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], keep: true, hold: (
         <>
       <g transform="translate(6 -8) rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
@@ -695,12 +695,12 @@ export default {
   // holding a work file with a hard hat on it.
   'w.bedrijfsarts': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'pinch', x: 83.5, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], under: (
+      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'pinch', x: 83.5, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
         <>
           {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
           <path d="M33 90Q31 108 40 112M55 90Q59 102 54 108" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
           <circle cx="54" cy="111" r="4" fill={PAL.steel} />
-          <g transform="translate(0 -9)">
+          <g transform="translate(-1 -3)">
       <g transform="rotate(8 92 80)">
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />
         <rect x={78} y={62} width={28} height={38} rx="2" fill={PAL.white} />

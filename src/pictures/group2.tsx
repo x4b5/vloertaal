@@ -15,8 +15,8 @@ export default {
   'w.begrijpniet': () => (
     <g>
       <Bust who="amina" x={56} y={122} scale={0.62} emotion="confused" reach={[
-        { side: 'l', pose: 'side', x: 15, y: 93, rotate: -58, scale: 0.5, mirror: true, elbow: [27, 113] },
-        { side: 'r', pose: 'side', x: 97, y: 93, rotate: 58, scale: 0.5, elbow: [85, 113] },
+        { side: 'l', pose: 'side', x: 24, y: 92, rotate: -50, scale: 0.5, mirror: true, elbow: [28, 114] },
+        { side: 'r', pose: 'side', x: 89, y: 92, rotate: 50, scale: 0.5, elbow: [84, 114] },
       ]} tilt={9} bold />
       <Bubble x={68} y={5} w={44} h={36} naar={[69.7, 85, 80.8]}>
         <QuestionMark x={90} y={23} size={27} color={PAL.sky} />

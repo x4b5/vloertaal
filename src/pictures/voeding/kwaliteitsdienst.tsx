@@ -7,7 +7,7 @@ export default {
   // a big clipboard beside her with three rows, each with a green tick, and a magnifying glass on it.
   'w.kwaliteitsdienst': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={44.4} y={124} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.0, y: 113.7, rotate: 0, scale: 0.56, elbow: [100, 128], under: (
+      <Bust who="amina" x={44.4} y={124} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.0, y: 113.7, rotate: 0, scale: 0.56, elbow: [100, 128], keep: true, hold: (
         <>
       {/* The clipboard, with its depth edge */}
       <rect x="70" y="42" width="38" height="62" rx="4" fill={PAL.cardDark} transform="translate(2 3)" />
