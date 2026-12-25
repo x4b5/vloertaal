@@ -1,3 +1,4 @@
+import { kopSteen, strekSteen } from './echt/maten';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Ground, PAL, Shine, r1, type Pt } from './kit';
@@ -99,23 +100,6 @@ function LineBlock({ P, s, flip = false, turns }: { P: Proj; s: LSize; flip?: bo
   );
 }
 
-/** One brick in the slanted view: `facing` is the face towards us, a blue arrow points at it. */
-function FacingBrick({ facing }: { facing: 'end' | 'side' }) {
-  const isEnd = facing === 'end';
-  // Front width, height, depth back into the picture, and where the near bottom-left corner sits.
-  const [w, h, d, ox, oy] = isEnd ? [46, 26, 60, 24, 80] : [72, 22, 34, 16, 72];
-  const P = isEnd ? view(ox, oy, 0.45, 0.55) : view(ox, oy);
-  const mid = ox + w / 2;
-  return (
-    <g>
-      {poly([P(0, 0, 0), P(w, 0, 0), P(w, 0, d), P(0, 0, d)].map(([x, y]) => [x + 3, y + 4] as Pt), '#000', 0.14)}
-      <Cube P={P} x0={0} x1={w} y0={0} y1={h} z0={0} z1={d} {...CLAY} />
-      <Shine d={`M${P(4, h - 5, 0).join(' ')}L${P(isEnd ? 16 : 22, h - 5, 0).join(' ')}`} color={PAL.clayLight} width={3} opacity={1} />
-      <Arrow from={[mid, 108]} to={[mid, oy + 3]} color={PAL.sky} width={7} head={11} />
-    </g>
-  );
-}
-
 export default {
   // "het metseltouw": the brick line — a thick orange string pulled tight and level between two
   // wooden L-shaped line blocks facing each other.
@@ -190,7 +174,6 @@ export default {
     );
   },
 
-
   // "het profiel": the corner profile — one tall blue post (a strong colour, so it stands out from the
   // wall) at the end of a low brick wall, a mark on the post at every joint of the wall, and the orange
   // mason's line tied to it at the next course, pulled along the wall.
@@ -218,19 +201,20 @@ export default {
 
   // "de kop": the header — one brick seen end-on, its long side going back into the picture: the short
   // end towards us is the kop, in a lighter tint and ringed in blue, and a blue arrow points straight at it.
-  'w.kop': () => {
-    const P = view(36, 92, 0.45, 0.55);
-    const [w, h, d] = [40, 26, 66];
-    return (
-      <g>
-        {poly([P(0, 0, 0), P(w, 0, 0), P(w, 0, d), P(0, 0, d)].map(([x, y]) => [x + 3, y + 4] as Pt), '#000', 0.14)}
-        <Cube P={P} x0={0} x1={w} y0={0} y1={h} z0={0} z1={d} front={PAL.orangeLight} side={PAL.clayShade} top={PAL.clay} />
-        <path d={`M${P(0, 0, 0).join(' ')}L${P(w, 0, 0).join(' ')}L${P(w, h, 0).join(' ')}L${P(0, h, 0).join(' ')}Z`} fill="none" stroke={PAL.sky} strokeWidth="3" strokeLinejoin="round" />
-        <Arrow from={[6, 79]} to={[30, 79]} color={PAL.sky} width={7} head={11} />
-      </g>
-    );
-  },
+  'w.kop': () => (
+    <g>
+      {kopSteen()}
+      <path d="M35.2 67H76V93H35.2Z" fill="none" stroke={PAL.sky} strokeWidth="2.6" strokeLinejoin="round" />
+      <Arrow from={[4, 80]} to={[31, 80]} color={PAL.sky} width={7} head={11} />
+    </g>
+  ),
 
   // "de strek": the stretcher — one brick from the side, its long side towards us, an arrow at it.
-  'w.strek': () => <FacingBrick facing="side" />,
+  'w.strek': () => (
+    <g>
+      {strekSteen()}
+      <path d="M10.4 49H84V72.4H10.4Z" fill="none" stroke={PAL.sky} strokeWidth="2.6" strokeLinejoin="round" />
+      <Arrow from={[47, 112]} to={[47, 77]} color={PAL.sky} width={7} head={11} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

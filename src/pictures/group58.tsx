@@ -1,5 +1,5 @@
+import { baksteen } from './echt/maten';
 import { handveger } from './echt/werkplaats';
-import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
@@ -38,9 +38,6 @@ const MORTAR = '#b3bdc4';
 const line = (d: string, stroke: string, w: number, extra: { opacity?: number; cap?: 'round' | 'butt' } = {}) => (
   <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap={extra.cap ?? 'round'} strokeLinejoin="round" opacity={extra.opacity} />
 );
-
-/** A flat face of a block, as a path. */
-const face = (d: string, fill: string) => <path d={d} fill={fill} />;
 
 /** A wooden handle from a to b (x, y pairs): a dark underside, the wood, a light stripe. */
 const handle = (ax: number, ay: number, bx: number, by: number, w = 14) => {
@@ -122,22 +119,7 @@ export default {
 
   // "de baksteen": the brick — one orange-red brick as a long block: a light top, the long face at
   // the front, the darker short end on the right.
-  'w.baksteen': () => (
-    <g>
-      <Slag d="M10 94L88 94L112 74L34 74Z" />
-      {face('M12 68L86 68L86 90L12 90Z', PAL.clay)}
-      {face('M86 68L108 50L108 72L86 90Z', PAL.clayShade)}
-      {face('M12 68L86 68L108 50L34 50Z', PAL.clayLight)}
-      {line('M26 64L40 53', '#f6b48e', 3, { opacity: 0.9 })}
-      {/* A few pores in the fired clay */}
-      <g fill={PAL.clayShade}>
-        <circle cx="28" cy="78" r="2.2" />
-        <circle cx="56" cy="83" r="2.2" />
-        <circle cx="72" cy="75" r="2" />
-        <circle cx="98" cy="70" r="2" fill="#a3461f" />
-      </g>
-    </g>
-  ),
+  'w.baksteen': () => baksteen(),
 
   // "het cement": the cement — a grey paper sack, open at the top with a rounded heap of grey powder
   // in it, a heap of powder at its foot, and on its label a grey heap and grey lines.

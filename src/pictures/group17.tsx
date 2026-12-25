@@ -1,3 +1,4 @@
+import { moerOpBout } from './echt/maten';
 import { Slag } from './kitMeer';
 import { hoed } from './echt/stoffen';
 import { Huis } from './echt/huis';
@@ -215,24 +216,7 @@ export default {
   },
 
   // "de moer": the nut (for a bolt) — a big steel hex nut screwed onto a bolt.
-  'w.kl.moer': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={42} ry={5} />
-      {/* Side faces of the nut */}
-      <path d="M18 56L39 75V97L18 78Z" fill="#a3aeb6" />
-      <path d="M39 75H81V97H39Z" fill={PAL.steel} />
-      <path d="M81 75L102 56V78L81 97Z" fill="#6b7782" />
-      {/* Top face with the hole */}
-      <path d="M18 56L39 37H81L102 56L81 75H39Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-      <ellipse cx="60" cy="56" rx="19" ry="10" fill={PAL.slateDark} />
-      {/* The bolt coming up through it */}
-      <path d="M48 56V18H72V56A12 5 0 0 1 48 56Z" fill={PAL.paperShade} />
-      <path d="M64 18H72V56A12 5 0 0 1 64 60.6Z" fill={PAL.steel} opacity=".55" />
-      <ellipse cx="60" cy="18" rx="12" ry="5" fill={PAL.paper} />
-      <path d="M48 28L72 24M48 36L72 32M48 44L72 40M48 52L72 48" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
-      <Shine d="M26 55L38 44" width={3} opacity={0.8} />
-    </g>
-  ),
+  'w.kl.moer': () => moerOpBout(),
 
   // "de buur": the neighbour — Amina waves over the garden fence, her house behind her.
   'w.kl.buur': () => (

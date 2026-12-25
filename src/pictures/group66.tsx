@@ -1,3 +1,4 @@
+import { duimstok, houtblok } from './echt/maten';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine, type Pt } from './kit';
 
@@ -18,9 +19,6 @@ import { Ground, PAL, Shine, type Pt } from './kit';
  */
 
 const pts = (p: Pt[]) => p.map(([x, y]) => `${Math.round(x * 10) / 10} ${Math.round(y * 10) / 10}`).join(' ');
-
-/** A lighter step of the cardboard / wood colour (tekenstijl.md palette table). */
-const WOOD_TOP = '#f0c48a';
 
 /** A double-headed dimension arrow from a to b. */
 function DimArrow({ a, b, color = PAL.sky, width = 6.5, head = 11 }: { a: Pt; b: Pt; color?: string; width?: number; head?: number }) {
@@ -50,8 +48,6 @@ const back = (along: number, f: number): Pt => [B.x + along + B.dx * f, B.y + B.
 /** The block, with the measured edge `edge` drawn in sky blue. */
 function Block({ edge }: { edge: 'length' | 'width' | 'height' }) {
   const { x, y, w, h, dx, dy } = B;
-  const top: Pt[] = [[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]];
-  const side: Pt[] = [[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]];
   const edges = {
     length: `M${x} ${y + h}H${x + w}`,
     width: `M${x + w} ${y}L${x + w + dx} ${y + dy}`,
@@ -59,10 +55,7 @@ function Block({ edge }: { edge: 'length' | 'width' | 'height' }) {
   };
   return (
     <g>
-      <Ground cx={64} cy={90} rx={48} ry={6} />
-      <polygon points={pts(side)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="1.5" strokeLinejoin="round" />
-      <polygon points={pts(top)} fill={WOOD_TOP} stroke={WOOD_TOP} strokeWidth="1.5" strokeLinejoin="round" />
-      <rect x={x} y={y} width={w} height={h} fill={PAL.card} />
+      {houtblok()}
       <path d={edges[edge]} stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
     </g>
   );
@@ -155,15 +148,10 @@ export default {
   // two long marks, is spanned by a sky double arrow standing on those marks.
   'w.centimeter': () => (
     <g>
-      <rect x="16" y="62" width="88" height="26" rx="3" fill={PAL.yellowShade} />
-      <rect x="16" y="58" width="88" height="26" rx="3" fill={PAL.yellow} />
-      {/* Long marks at the whole centimetres, short ones at the halves */}
-      <path d="M44 58V78M76 58V78" stroke={PAL.ink} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M28 58V68M60 58V68M92 58V68" stroke={PAL.ink} strokeWidth="2.6" strokeLinecap="round" />
+      {duimstok()}
       {/* The one centimetre */}
-      <path d="M44 34V56M76 34V56" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
+      <path d="M44 32V56M76 32V56" stroke={PAL.sky} strokeWidth="2.4" strokeLinecap="round" />
       <DimArrow a={[45, 42]} b={[75, 42]} width={6} head={10} />
-      <Shine d="M22 78H34" color={PAL.yellowShine} width={3} opacity={0.8} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
