@@ -1,7 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../pictures/bust';
 import { lightDrawing } from '../pictures/licht';
-import { PAL } from '../pictures/kit';
 import '../pictures/stof';
 import { blok, teken, tint, type Teken } from '../pictures/echt/teken';
 
@@ -136,24 +135,16 @@ const wieken = teken('welkom-wieken', (p) => {
   p.e(360, 206, 14, 14, p.rad(355, 200, 18, 18, [0, '#b8b0a4'], [1, '#4a443d']));
 });
 
-const Mok = () => (
-  <g>
-    <path d="M325.6 128.6H331.4Q336.4 128.6 336.4 133.6V139.2Q336.4 144.2 331.4 144.2H325.6" fill="none" stroke={PAL.paperShade} strokeWidth="3.4" />
-    <path d="M305 124H327L325.4 146.4Q325 150.4 321 150.4H311Q307 150.4 306.6 146.4Z" fill={PAL.white} />
-    <path d="M305.4 131.4H326.5L326.2 137.2H305.8Z" fill={PAL.red} />
-    <ellipse cx="316" cy="124" rx="11" ry="2.9" fill={PAL.brown} stroke={PAL.white} strokeWidth="1.6" />
-  </g>
-);
-
 /** Every layer of the start screen, by the name of its file. */
 export const WELKOM: Record<string, () => JSX.Element> = {
   huizen: () => <g opacity=".62">{lucht()}</g>,
   wieken: () => <g opacity=".8">{wieken()}</g>,
-  // Behind: Amina and Henk; before them Bram and Jada. All four turn a little to the middle.
-  amina: () => <g transform="translate(12 0)"><Bust who="amina" x={50} y={194} scale={0.98} expr="pleased" tilt={3} flip={false} /></g>,
-  henk: () => <Bust who="henk" x={302} y={194} scale={1.02} expr="pleased" tilt={-3} flip reach={[{ side: 'r', pose: 'grip', x: 337, y: 158, rotate: -10, scale: 0.68, elbow: [349, 192], keep: true, hold: <g transform="translate(5 18)"><Mok /></g> }]} />,
-  jada: () => <Bust who="jada" x={232} y={200} scale={1.02} expr="pleased" tilt={-4} flip />,
-  bram: () => <g transform="translate(96 0)"><Bust who="bram" x={46} y={200} scale={1.12} expr="joy" tilt={3} flip={false} reach={[{ side: 'r', x: 108, y: 90, rotate: 7, scale: 0.84, fore: 31, move: { kind: 'wave', turn: -14 } }]} /></g>,
+  // Behind: Amina and Henk; before them Bram and Jada. A team photo: everybody looks at you, nobody at Bram
+  // (the owner, 25 December 2026), and he only lifts his hand.
+  amina: () => <g transform="translate(12 0)"><Bust who="amina" x={50} y={194} scale={0.98} expr="pleased" gaze={[-0.7, 0]} flip={false} /></g>,
+  henk: () => <Bust who="henk" x={302} y={194} scale={1.02} expr="pleased" gaze={[-0.7, 0]} flip />,
+  jada: () => <g transform="translate(191 0)"><Bust who="jada" x={46} y={200} scale={1.02} expr="pleased" gaze={[-0.6, 0]} flip={false} /></g>,
+  bram: () => <g transform="translate(96 0)"><Bust who="bram" x={46} y={200} scale={1.12} expr="joy" gaze={[-0.6, 0]} flip={false} reach={[{ side: 'r', x: 98, y: 132, rotate: 6, scale: 0.68, fore: 25, move: { kind: 'wave', turn: -10 } }]} /></g>,
 };
 
 /** All layers, each in a box of its own for the script, and the whole scene on top of it. */
