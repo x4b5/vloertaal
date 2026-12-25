@@ -1,3 +1,6 @@
+import { houtplank } from './echt/huisspul';
+import { bouwplaats } from './echt/werkspul';
+import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
 import { meetlint } from './echt/werkplaats';
 import { balk } from './echt/werkplaats';
@@ -95,20 +98,7 @@ export default {
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.
-  'w.plank': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={58} cy={103} rx={46} ry={4} />
-      <polygon points="32,86 106,34 106,48 32,100" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
-      <polygon points="12,74 32,86 32,100 12,88" fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
-      <polygon points="12,74 86,22 106,34 32,86" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M24 73L60 48M44 74L92 40M66 44L84 31" stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-      <ellipse cx="52" cy="60" rx="4.6" ry="2.8" fill={PAL.cardDark} transform="rotate(-35 52 60)" />
-      <path d="M18 82Q22 86 19 90M25 85Q28 90 26 94" fill="none" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de schroef": the screw — one big grey screw, slanting: a flat head with a cross, a shaft
-  // with a thread, a sharp point.
+  'w.plank': () => houtplank(),
   'w.schroef': () => (
     <g>
       <Ground cx={48} cy={104} rx={26} ry={3.5} />
@@ -129,31 +119,7 @@ export default {
 
   // "de bouwplaats": the building site — a half-built brick wall and a heap of sand with a
   // shovel, behind a red and white barrier.
-  'w.bouwplaats': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The wall, built up in steps */}
-      <Bricks x={12} y={26} w={24} rows={2} />
-      <Bricks x={12} y={46} w={44} rows={2} />
-      <Bricks x={12} y={66} w={64} rows={4} />
-      {/* Sand and a shovel */}
-      <path d="M58 106Q84 18 110 106Z" fill="#f0c48a" />
-      <path d="M88 66Q100 80 110 106H94Z" fill={PAL.card} />
-      <path d="M98 26L90 62" stroke={PAL.wood} strokeWidth="4" strokeLinecap="round" />
-      <path d="M93 24H103" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
-      {/* The barrier */}
-      <rect x="20" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="94" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="10" y="78" width="100" height="16" rx="3" fill={PAL.paper} />
-      {[12, 46, 80].map((x) => (
-        <path key={x} d={`M${x} 94L${x + 10} 78H${x + 26}L${x + 16} 94Z`} fill={PAL.red} />
-      ))}
-      <rect x="10" y="90" width="100" height="4" rx="2" fill="#000" opacity=".12" />
-    </g>
-  ),
-
-  // "de uitvoerder": the site manager, the boss on the building site — Henk in a yellow hard hat,
-  // holding a blue building plan.
+  'w.bouwplaats': () => bouwplaats(),
   'w.uitvoerder': () => (
     <g>
       {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
@@ -171,31 +137,7 @@ export default {
 
   // "de keet": the site cabin — a blue cabin like a container, on blocks, with a white door, a
   // step and a window.
-  'w.keet': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="18" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <rect x="86" y="96" width="16" height="9" rx="2" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={0.7} at={[112, 66, 16, 50]}>
-        <rect x="10" y="36" width="100" height="62" rx="3" fill={PAL.blue} />
-      </Shade>
-      <path d="M54 46V94M104 46V94M60 82H98M60 88H98" stroke={PAL.blueShade} strokeWidth="1.8" strokeLinecap="round" />
-      <rect x="7" y="30" width="106" height="10" rx="3" fill={PAL.navy} />
-      {/* Door and step */}
-      <rect x="20" y="50" width="26" height="48" rx="2" fill={PAL.paper} />
-      <rect x="39" y="50" width="7" height="48" rx="2" fill={PAL.paperShade} />
-      <rect x="23" y="55" width="13" height="13" rx="2" fill={PAL.ice} />
-      <rect x="36" y="74" width="3" height="8" rx="1.5" fill={PAL.slate} />
-      <rect x="16" y="97" width="34" height="6" rx="2" fill={PAL.steel} />
-      {/* Window */}
-      <rect x="60" y="50" width="40" height="26" rx="3" fill={PAL.paper} />
-      <rect x="63.5" y="53.5" width="33" height="19" rx="1.5" fill={PAL.ice} />
-      <path d="M80 53.5V72.5" stroke={PAL.paper} strokeWidth="3" />
-    </g>
-  ),
-
-  // "het afval": the waste — a full, tied rubbish bag with broken wood and pieces of stone
-  // lying beside it.
+  'w.keet': () => keet(),
   'w.afval': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={50} ry={4.5} />

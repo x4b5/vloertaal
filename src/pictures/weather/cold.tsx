@@ -1,3 +1,4 @@
+import { sneeuwlucht, sneeuwvlokken } from '../echt/huisspul';
 import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
@@ -8,26 +9,6 @@ import { gladheid } from '../echt/weg';
 
 /** A light tint of ice for snow and frost: white would vanish on the white card. */
 const SNOW = '#e3f5ff';
-
-/** A snowflake: six arms with a pair of short branches each, as lines in `color`. */
-const flake = (cx: number, cy: number, r: number, color: string = PAL.sky, width = r * 0.2) => {
-  const arms = Array.from({ length: 6 }, (_, i) => {
-    const a = ((i * 60 - 90) * Math.PI) / 180;
-    const at = (d: number, off = 0) => {
-      const b = a + off;
-      return `${Math.round((cx + Math.cos(b) * d) * 10) / 10} ${Math.round((cy + Math.sin(b) * d) * 10) / 10}`;
-    };
-    const k = r * 0.55;
-    const bx = (s: number) => {
-      const b = a + (s * Math.PI) / 4;
-      const px = cx + Math.cos(a) * k;
-      const py = cy + Math.sin(a) * k;
-      return `M${Math.round(px * 10) / 10} ${Math.round(py * 10) / 10}L${Math.round((px + Math.cos(b) * r * 0.36) * 10) / 10} ${Math.round((py + Math.sin(b) * r * 0.36) * 10) / 10}`;
-    };
-    return `M${at(0)}L${at(r)}${bx(1)}${bx(-1)}`;
-  });
-  return <path d={arms.join('')} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />;
-};
 
 export default {
   // "de kou": the cold — Jada in her T-shirt in the cold: her arms wrapped round herself, her face
@@ -76,23 +57,11 @@ export default {
 
   // "de sneeuw": the snow — big snowflakes falling onto a thick white layer of snow on the ground.
   'w.sneeuw': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {flake(40, 32, 17, PAL.sky, 4)}
-      {flake(84, 24, 12, PAL.blueLight, 3.4)}
-      {flake(88, 62, 10, PAL.sky, 3)}
-      {flake(26, 72, 8, PAL.blueLight, 2.8)}
-      {/* The snow on the ground: a thick soft layer, its blue underside and shaded hollows */}
-      <path d="M6 108V94Q14 82 30 86Q44 76 60 84Q74 74 90 82Q104 78 114 90V108Z" fill={PAL.ice} />
-      <path d="M6 104V92Q14 80 30 84Q44 74 60 82Q74 72 90 80Q104 76 114 88V104Z" fill={SNOW} />
-      <path d="M24 92Q32 90 40 94M64 90Q74 86 84 90M96 92Q102 91 106 94" fill="none" stroke={PAL.paperShade} strokeWidth="2.4" />
-      <Shine d="M16 88Q24 82 32 85" width={3.4} opacity={0.9} />
-      <Shine d="M50 80Q56 77 62 79" width={3.4} opacity={0.9} />
+    <g>
+      {sneeuwlucht()}
+      {sneeuwvlokken()}
     </g>
   ),
-
-  // "de gladheid": the slippery roads (ice or snow on the ground) — a road seen from behind a car, the
-  // road shining with ice; the car skids sideways on it, its wavy tracks behind it. A memory picture
-  // ('hook'); "glad" is the worker slipping on a wet floor.
   'w.gladheid': gladheid,
 
   // "strooien": to grit (put salt on ice) — a hand comes in with a metal scoop and throws the white

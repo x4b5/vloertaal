@@ -1,9 +1,10 @@
+import { rijpeTomaat } from './echt/voedsel';
 import { Wolk, Zon } from './echt/vast';
 import { stengel } from './echt/allerlei';
 import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
 import { Tick } from './kitMeer';
-import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Motion, Move, PAL } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
 import { regenpak } from './echt/textiel';
@@ -26,27 +27,6 @@ import { regenpak } from './echt/textiel';
  *    the rain suit (a yellow hooded jacket over yellow trousers, drops around it) and the
  *    thunderstorm (a dark cloud with a big yellow bolt, no drops).
  */
-
-/** A tomato: a slightly flat ball with a green crown and a short stalk. */
-function Tomato({ x, y, r, ripe = true }: { x: number; y: number; r: number; ripe?: boolean }) {
-  const [base, shade] = ripe ? [PAL.red, PAL.redShade] : [PAL.leaf, PAL.leafShade];
-  const top = y - r * 0.9;
-  return (
-    <g>
-      <Shade color={shade} opacity={1} at={[x + r * 1.05, y + r * 0.1, r * 0.62, r * 1.3]}>
-        <ellipse cx={x} cy={y} rx={r} ry={r * 0.92} fill={base} />
-      </Shade>
-      <Shine d={`M${x - r * 0.7} ${y - r * 0.18}Q${x - r * 0.62} ${y - r * 0.56} ${x - r * 0.3} ${y - r * 0.68}`} width={Math.max(2.4, r * 0.11)} opacity={0.6} />
-      <path d={`M${x} ${top + r * 0.1}V${top - r * 0.3}`} stroke={PAL.greenShade} strokeWidth={Math.max(2.6, r * 0.14)} strokeLinecap="round" />
-      <g transform={`translate(${x} ${top + r * 0.14}) scale(1 .6)`} fill={ripe ? PAL.green : PAL.greenShade}>
-        {[36, 108, 180, 252, 324].map((a) => (
-          <ellipse key={a} cx="0" cy={-r * 0.3} rx={r * 0.13} ry={r * 0.36} transform={`rotate(${a})`} />
-        ))}
-      </g>
-    </g>
-  );
-}
-
 
 /** A rain drop, its point up, centred on (x, y). */
 function Drop({ x, y, s = 1, slant = 18 }: { x: number; y: number; s?: number; slant?: number }) {
@@ -150,14 +130,10 @@ export default {
   // "rijp": ripe — a big red tomato with a tick; the small one next to it is still green
   'w.rijp': () => (
     <g>
-      <Ground cx={56} cy={104} rx={44} ry={4.5} />
-      <Tomato x={94} y={88} r={14} ripe={false} />
-      <Tomato x={44} y={72} r={31} />
-      <Tick x={88} y={32} r={17} />
+      {rijpeTomaat()}
+      <Tick x={94} y={24} r={15} />
     </g>
   ),
-
-  // "het land": the field — green crop rows over brown soil running to the horizon, sky above
   'w.land': () => (
     <g>
       <Field />

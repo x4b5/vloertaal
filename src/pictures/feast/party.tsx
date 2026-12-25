@@ -1,3 +1,4 @@
+import { roomtaart } from '../echt/huisspul';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
 import { Sparkle, Ground, PAL, Shade, Shine } from '../kit';
@@ -13,17 +14,6 @@ function Balloon({ x, y, color, shade, string }: { x: number; y: number; color: 
         <ellipse cx={x} cy={y} rx="9.6" ry="11.6" fill={color} />
       </Shade>
       <Shine d={`M${x - 5.4} ${y - 3}Q${x - 5} ${y - 7.4} ${x - 1.6} ${y - 8.4}`} width={2.4} opacity={0.6} />
-    </g>
-  );
-}
-
-/** A strawberry seen from the side, (x, y) the middle of its top; `r` its half width. */
-function Strawberry({ x, y, r = 4.6 }: { x: number; y: number; r?: number }) {
-  return (
-    <g>
-      <path d={`M${x - r} ${y + r * 0.3}Q${x - r} ${y - r * 0.2} ${x} ${y - r * 0.2}Q${x + r} ${y - r * 0.2} ${x + r} ${y + r * 0.3}Q${x + r * 0.6} ${y + r * 1.6} ${x} ${y + r * 1.9}Q${x - r * 0.6} ${y + r * 1.6} ${x - r} ${y + r * 0.3}Z`} fill={PAL.red} />
-      <path d={`M${x + r * 0.4} ${y}Q${x + r} ${y} ${x + r} ${y + r * 0.3}Q${x + r * 0.6} ${y + r * 1.6} ${x} ${y + r * 1.9}Q${x + r * 0.5} ${y + r} ${x + r * 0.4} ${y}Z`} fill={PAL.redShade} />
-      <path d={`M${x - r * 0.8} ${y - r * 0.1}L${x} ${y - r * 0.8}L${x + r * 0.8} ${y - r * 0.1}L${x} ${y + r * 0.25}Z`} fill={PAL.leaf} />
     </g>
   );
 }
@@ -59,45 +49,7 @@ export default {
   ),
 
   // "de taart": the cake — a round cream cake with strawberries on top, one slice cut out, on a plate.
-  'w.taart': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={4.5} />
-      {/* Plate */}
-      <ellipse cx="60" cy="96" rx="52" ry="11" fill={PAL.steel} />
-      <ellipse cx="60" cy="93.6" rx="52" ry="11" fill={PAL.mist} />
-      <ellipse cx="60" cy="93.6" rx="40" ry="7.6" fill={PAL.paperShade} />
-      {/* The cake, with the slice at the front cut out (a mask) */}
-      <defs>
-        <mask id="taart-cut">
-          <rect x="0" y="0" width="120" height="120" fill="#fff" />
-          <path d="M60 50L88.3 59.9L88.3 120L49.6 120L49.6 63.5Z" fill="#000" />
-        </mask>
-      </defs>
-      <g mask="url(#taart-cut)">
-        <path d="M20 50V82Q20 94 60 94Q100 94 100 82V50Z" fill={PAL.paper} />
-        <path d="M84 50H100V82Q100 90 84 92.6Z" fill={PAL.paperShade} />
-        <path d="M20 82Q20 94 60 94Q100 94 100 82" fill="none" stroke={PAL.mist} strokeWidth="2" />
-        <ellipse cx="60" cy="50" rx="40" ry="14" fill={PAL.white} />
-        <ellipse cx="60" cy="50" rx="40" ry="14" fill="none" stroke={PAL.paperShade} strokeWidth="1.6" />
-      </g>
-      {/* The two cut faces: sponge, cream and jam in layers */}
-      <path d="M60 50L49.6 63.5V95.5L60 82Z" fill={PAL.cardShade} />
-      <path d="M60 50L88.3 59.9V91.9L60 82Z" fill={PAL.card} />
-      <path d="M60 50L88.3 59.9V64L60 54Z M60 50L49.6 63.5V67.5L60 54Z" fill={PAL.white} />
-      <path d="M60 65L88.3 74.9M60 65L49.6 78.5" stroke={PAL.white} strokeWidth="3" strokeLinecap="butt" />
-      <path d="M60 69L88.3 78.9M60 69L49.6 82.5" stroke={PAL.red} strokeWidth="2.2" strokeLinecap="butt" />
-      {/* Strawberries round the back of the top */}
-      <Strawberry x={30} y={44} />
-      <Strawberry x={44} y={39.6} />
-      <Strawberry x={62} y={38} />
-      <Strawberry x={80} y={40} />
-      <Strawberry x={92} y={46} />
-      <Strawberry x={36} y={54} />
-    </g>
-  ),
-
-  // "de borrel": drinks after work — Bram (a beer) and Jada (orange juice) raise their glasses at a
-  // standing table with a bowl of bitterballen.
+  'w.taart': () => roomtaart(),
   'w.borrel': () => (
     <g transform="translate(-9 -16) scale(1.15)">
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={23} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 51.6, y: 66, rotate: 6, scale: 0.5, elbow: [53, 90], keep: true, hold: (

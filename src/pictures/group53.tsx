@@ -1,5 +1,5 @@
+import { tegelbank, tegelkras, tegelrails, tegelslede } from './echt/restjes';
 import { lijmkam, mixer } from './echt/apparaten';
-import { Slag } from './kitMeer';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from './kit';
 
@@ -27,10 +27,6 @@ import { Ground, Move, PAL, Shine, r1 } from './kit';
 
 /** Darker steel (the back of a pair of jaws, the far side of a spiral): one step under PAL.steel. */
 const STEEL_DARK = '#5d6a75';
-/** The dark side of the blue base: one step under PAL.blueShade. */
-const BLUE_DEEP = '#0e5690';
-/** The dark side of the red slide: one step under PAL.redShade. */
-const RED_DEEP = '#8f2a19';
 
 /** A line with round ends: a handle, a rail, a strand. */
 const line = (d: string, stroke: string, w: number, extra: { opacity?: number; clip?: string; cap?: 'round' | 'butt' } = {}) => (
@@ -45,9 +41,6 @@ const line = (d: string, stroke: string, w: number, extra: { opacity?: number; c
     clipPath={extra.clip}
   />
 );
-
-/** A flat face of a box, as a path. */
-const face = (d: string, fill: string) => <path d={d} fill={fill} />;
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
@@ -108,44 +101,14 @@ export default {
   // "de tegelsnijder": the tile cutter — big: a long blue base with a white tile on it, a steel rail on
   // posts over it, and a red slide whose big orange lever is pressed down to score and snap the tile.
   'w.tegelsnijder': () => (
-    <g transform="translate(60 64) scale(1.22) translate(-60 -64)">
-      <Slag d="M15.1 88.8L90.1 88.8L104.9 69.4L29.9 69.4Z" />
-      {/* The base */}
-      {face('M17.7 86.3L88 86.3L88 81.2L17.7 81.2Z', PAL.blueShade)}
-      {face('M88 86.3L101.1 69.1L101.1 64L88 81.2Z', BLUE_DEEP)}
-      {face('M17.7 81.2L88 81.2L101.1 64L30.8 64Z', PAL.blue)}
-      {/* The tile */}
-      {face('M36.2 79.5L72.1 79.5L72.1 77.6L36.2 77.6Z', PAL.mist)}
-      {face('M72.1 79.5L82.6 65.8L82.6 63.8L72.1 77.6Z', PAL.line)}
-      {face('M36.2 77.6L72.1 77.6L82.6 63.8L46.7 63.8Z', PAL.paper)}
-      {/* The scored line: on the intro card it is drawn as the slide runs along the tile */}
-      <Move kind="grow" grow={0.1}>
-        {line('M41.4 70.6L63.3 70.6', PAL.line, 1.2)}
-      </Move>
-      {/* The posts and the rail */}
-      {face('M23 75.2L28.5 75.2L28.5 60.4L23 60.4Z', PAL.steel)}
-      {face('M28.5 75.2L32.4 70.1L32.4 55.2L28.5 60.4Z', PAL.slate)}
-      {face('M23 60.4L28.5 60.4L32.4 55.2L27 55.2Z', PAL.mist)}
-      {face('M86.3 75.2L91.8 75.2L91.8 60.4L86.3 60.4Z', PAL.steel)}
-      {face('M91.8 75.2L95.7 70.1L95.7 55.2L91.8 60.4Z', PAL.slate)}
-      {face('M86.3 60.4L91.8 60.4L95.7 55.2L90.3 55.2Z', PAL.mist)}
-      {line('M27.7 56.6L91 56.6', PAL.steel, 4.3)}
-      {line('M28.9 55.6L89.8 55.6', PAL.mist, 1.4)}
-      {/* The slide and its lever: on the intro card it runs along the rail over the tile */}
-      <Move kind="from" dx={-22}>
-        {face('M60.2 63.9L70.4 63.9L70.4 56.1L60.2 56.1Z', PAL.redShade)}
-        {face('M70.4 63.9L75 57.9L75 50.1L70.4 56.1Z', RED_DEEP)}
-        {face('M60.2 56.1L70.4 56.1L75 50.1L64.8 50.1Z', PAL.red)}
-        {line('M68 53.1L96 46', PAL.slate, 3.9)}
-        {line('M84 49L96 46', PAL.orange, 7.4)}
-        {line('M85 47.6L95 45', PAL.orangeLight, 1.9)}
-      </Move>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {tegelbank()}
+      {/* The scratch is drawn as the wheel runs along the tile */}
+      <Move kind="grow" grow={0.1}>{tegelkras()}</Move>
+      {tegelrails()}
+      <Move kind="from" dx={-34} dy={5}>{tegelslede()}</Move>
     </g>
   ),
-
-  // "de nijptang": the pincers — a closed round head of two steel half rings meeting at the
-  // cutting edge, a dark pivot, two red handles opening downwards.
-  // On the intro card the two halves turn shut round the pivot: the handles squeeze, the jaws close.
   'w.nijptang': () => (
     <g transform="translate(60 60) scale(0.92) rotate(-14) translate(-60 -61)">
       <Move kind="turn" turn={25} at={[60, 42.5]}>{line('M62 42Q52 70 49 106', STEEL_DARK, 8)}</Move>

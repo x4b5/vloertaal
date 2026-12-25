@@ -5,7 +5,7 @@ import { spokenMs } from '../lib/clipTime';
 import { mouthNow } from '../lib/mouthBeats';
 import type { Expr, TalkFrame } from './Faces';
 import { Kop } from './Kop';
-import { BUST_SLEEVE, BUST_TORSO, Hand, limb, type HandPose } from '../pictures/kit';
+import { BUST_SLEEVE, BUST_TORSO, Hand, type HandPose } from '../pictures/kit';
 import { tipGender, type CultureTip } from '../content/tipTypes';
 import type { Gender } from '../i18n/types';
 import { learnerCharacter } from '../lib/voices';
@@ -396,16 +396,28 @@ function Arm({ pose, who, side }: { pose: ArmPose; who: CharacterId; side: 'l' |
   const flip = side === 'l' ? !pose.m : !!pose.m;
   const bare = look.bareForearm;
   const fore = bare ? look.skin : sleeve;
+  /** The side of the arm that lies against the chest, and the side the elbow bends to. */
+  const inner = side === 'l' ? -1 : 1;
+  const bend = Math.sin(((pose.a - pose.e) * Math.PI) / 180) < 0 ? -1 : 1;
+  const vouw = { fill: 'none', stroke: cuff, strokeLinecap: 'round' as const };
   return (
     <g className={`ch-arm ch-arm-${side} ${pose.act ? `ch-act-${pose.act}` : ''}`} style={at(sx, sy)}>
       <g className="ch-j" style={rot(pose.a, sx, sy)}>
-        {/* A thin darker rim round the upper arm, so it reads apart from the clothes behind it */}
-        {bare && <path d={muscle(sx, ex + 1, sy, 10.6 * ARM_W, 9 * ARM_W)} fill={look.skin} stroke={look.shade} strokeWidth="1.1" paintOrder="stroke" />}
-        <path d={muscle(sx, bare ? sx + U * 0.55 : ex + 1, sy, 12.4 * ARM_W, (bare ? 11.4 : 10) * ARM_W)} fill={sleeve} stroke={cuff} strokeWidth="1.3" paintOrder="stroke" />
+        {/* No rim all round (that makes a jointed doll): the shade lies on the side of the chest only */}
+        {bare && <path d={muscle(sx, ex + 1, sy, 10.6 * ARM_W, 9 * ARM_W)} fill={look.skin} />}
+        <path d={bare ? `M${sx - 3} ${sy - 4.8}Q${sx + 3} ${sy - 7.4} ${sx + 10.6} ${sy - 5.8}Q${sx + 12} ${sy} ${sx + 10.6} ${sy + 5.8}Q${sx + 3} ${sy + 7.4} ${sx - 3} ${sy + 4.8}Q${sx - 6} ${sy} ${sx - 3} ${sy - 4.8}Z` : muscle(sx, ex + 1, sy, 12.4 * ARM_W, 10 * ARM_W)} fill={sleeve} />
+        <path d={`M${sx + 1.5} ${sy + 5.6 * inner}Q${sx + U * 0.6} ${sy + 5.9 * inner} ${bare ? sx + 10.4 : ex - 1} ${sy + (bare ? 5.6 : 4.3) * inner}${bare ? `Q${sx + 11.8} ${sy} ${sx + 10.4} ${sy - 5.6 * inner}` : ''}`} {...vouw} strokeWidth="1.2" />
         <g className={`ch-fore ${pose.beat ? 'ch-beat' : ''}`} style={at(ex, sy)}>
           <g className="ch-j" style={rot(pose.e - pose.a, ex, sy)}>
             <path d={muscle(ex, wx - 1, sy, (bare ? 9.2 : 10) * ARM_W, (bare ? 7 : 8.4) * ARM_W)} fill={fore} />
-            {!bare && <path d={limb([wx - 4.4, sy], [wx - 1, sy], 8.8, 8.6)} fill={cuff} />}
+            {/* The folds in the bend, and the hem round the wrist */}
+            {!bare && (
+              <>
+                <path d={`M${ex - 2.4} ${sy - 1.6 * bend}Q${ex + 1} ${sy - 1.8 * bend} ${ex + 2.8} ${sy - 4 * bend}M${ex + 0.4} ${sy + 0.8 * bend}Q${ex + 3.8} ${sy} ${ex + 5.4} ${sy - 2.4 * bend}`} {...vouw} strokeWidth=".9" />
+                <path d={`M${wx - 4} ${sy - 3.9}H${wx - 0.4}Q${wx + 1} ${sy} ${wx - 0.4} ${sy + 3.9}H${wx - 4}Q${wx - 2.8} ${sy} ${wx - 4} ${sy - 3.9}Z`} fill={sleeve} />
+                <path d={`M${wx - 4} ${sy - 3.9}Q${wx - 2.8} ${sy} ${wx - 4} ${sy + 3.9}M${wx - 0.4} ${sy - 3.9}Q${wx + 1} ${sy} ${wx - 0.4} ${sy + 3.9}`} {...vouw} strokeWidth=".9" />
+              </>
+            )}
             <g className="ch-j" style={rot(pose.w - pose.e, wx, sy)}>
               <g className="ch-hand" style={at(wx, sy)}>
                 <g transform={`translate(${wx} ${sy})`}>

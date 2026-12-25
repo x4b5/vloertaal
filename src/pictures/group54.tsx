@@ -1,4 +1,5 @@
-import { Slag } from './kitMeer';
+import { tegelkruis } from './echt/straat';
+import { vloertegel } from './echt/huisspul';
 import type { JSX } from 'react';
 import { Pose } from './poses';
 import { Ground, PAL, Shade, Shine, r1 } from './kit';
@@ -45,20 +46,7 @@ const quad = (...p: [number, number][]) => `M${p.map(([x, y]) => `${x} ${y}`).jo
 export default {
   // "de tegel": the tile — one flat tile at an angle, the blue front and side edges showing its
   // thickness, an ice-blue face with two light streaks on the glaze.
-  'w.tegel': () => (
-    <g>
-      {/* Ground shadow, exactly as approved */}
-      <Slag d="M8.6 87.7L82.6 87.7L113.1 47.6L39.2 47.6Z" />
-      <path d="M12.3 84.7L79.5 84.7L79.5 76.9L12.3 76.9Z" fill={PAL.sky} />
-      <path d="M79.5 84.7L107.7 47.8L107.7 39.9L79.5 76.9Z" fill={PAL.skyShade} />
-      <path d="M12.3 76.9L79.5 76.9L107.7 39.9L40.5 39.9Z" fill={PAL.ice} />
-      <Shine d="M38.2 54.7L59.1 44.8" width={3.4} opacity={0.75} />
-      <Shine d="M51.4 53.5L65.6 46.7" width={2.4} opacity={0.6} />
-    </g>
-  ),
-
-  // "de tegellijm": the tile glue — a paper bag with a stitched top, a white label with a blue tile
-  // on it, and a grey heap of glue on the floor beside it.
+  'w.tegel': () => vloertegel(),
   'w.tegellijm': () => (
     <g>
       <Ground cx={60} cy={104} rx={40} ry={4.5} />
@@ -81,24 +69,7 @@ export default {
 
   // "het tegelkruisje": the tile spacer — four whole blue tiles in a light-grey frame, a big white
   // plus-shaped spacer with a grey depth edge in the crossing of the joints.
-  'w.tegelkruisje': () => (
-    // The approved drawing, scaled to 88 % around the centre so it fills about 75 % of the safe area
-    <g transform="translate(60 60) scale(0.88) translate(-60 -60)">
-      <rect x="11" y="11" width="98" height="98" rx="6" fill={PAL.line} />
-      {[[14, 14], [14, 66], [66, 14], [66, 66]].map(([x, y]) => (
-        <FrontTile key={`${x}-${y}`} x={x} y={y} w={40} h={40} face={36.5} />
-      ))}
-      {/* The spacer: grey depth edge, white top */}
-      <rect x="34" y="57.3" width="52" height="11" rx="2.5" fill={PAL.steel} />
-      <rect x="54.5" y="36.8" width="11" height="52" rx="2.5" fill={PAL.steel} />
-      <rect x="34" y="54.5" width="52" height="11" rx="2.5" fill={PAL.paper} />
-      <rect x="54.5" y="34" width="11" height="52" rx="2.5" fill={PAL.paper} />
-      <Shine d="M20 30Q21 21 30 20" width={3} opacity={0.7} />
-    </g>
-  ),
-
-  // "de hartlijn": the centre line — a grey wall face with a red line straight down the middle
-  // and a blue double arrow on each side of it: the same distance left and right.
+  'w.tegelkruisje': () => tegelkruis(),
   'w.hartlijn': () => (
     <g>
       <rect x="14" y="24" width="92" height="78" rx="4" fill={PAL.steel} />

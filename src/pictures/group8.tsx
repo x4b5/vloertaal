@@ -1,3 +1,4 @@
+import { dompelkraan } from './echt/spulletjes';
 import { gootsteen, natDoek } from './echt/werktuig';
 import { gordijn } from './echt/ruimtes';
 import { openRaam } from './echt/ruimtes';
@@ -379,8 +380,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // On the intro card the cloth swishes once through the stream (left and back), then the drips.
   'w.spoelen': () => (
     <g>
-      <Tap x={50} y={35} s={1.1} />
-      <Stream x={55} y0={37} y1={62} w={8} />
+      {dompelkraan()}
       {gootsteen()}
       {/* The wet cloth, held by one corner, hanging in the stream */}
       <Move kind="from" dx={16}>

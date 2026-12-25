@@ -1,3 +1,5 @@
+import { vaatspons, zeepbellen, zeepstuk } from './echt/huisspul';
+import { doekstapel } from './echt/gerei';
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
@@ -99,30 +101,12 @@ export default {
   // On the intro card the bubbles rise up from behind the bar of soap (three rounds).
   'w.zeep': () => (
     <g>
-      <Ground cx={60} cy={104} rx={46} ry={4} />
+      {zeepstuk()}
       <Move kind="from" dy={26}>
-        <g fill="#e3f5ff" stroke={PAL.sky} strokeWidth="2.2">
-          <circle cx="42" cy="36" r="9" />
-          <circle cx="62" cy="22" r="7" />
-          <circle cx="78" cy="38" r="10" />
-          <circle cx="94" cy="20" r="5" />
-          <circle cx="24" cy="22" r="4.5" />
-        </g>
+        {zeepbellen()}
       </Move>
-      <ellipse cx="60" cy="94" rx="48" ry="9" fill={PAL.steel} />
-      <ellipse cx="60" cy="91" rx="48" ry="9" fill={PAL.mist} />
-      <rect x="20" y="58" width="80" height="34" rx="15" fill={PAL.purpleShade} />
-      <Shade color={PAL.purple} opacity={1} at={[104, 68, 22, 30]}>
-        <rect x="20" y="52" width="80" height="34" rx="15" fill={PAL.purpleLight} />
-      </Shade>
-      <rect x="38" y="62" width="44" height="14" rx="7" fill="none" stroke={PAL.purple} strokeWidth="2.4" />
-      <Shine d="M30 66Q31 59 40 58" width={3.5} opacity={0.7} />
     </g>
   ),
-
-  // "bijvullen": to refill, to top up — a blue can pours into a see-through dispenser; a green arrow shows the level going up.
-  // On the intro card the can tips over, then the stream runs while the level in the dispenser rises.
-  // On the intro card it plays once and slowly (it happens once: the dispenser fills).
   'w.bijvullen': () => (
     <g>
       <Ground cx={66} cy={106} rx={30} ry={4} />
@@ -155,47 +139,8 @@ export default {
   ),
 
   // "de doek": the cloth — a grey microfibre cloth, folded: three soft layers with round folds, a stitched hem on top.
-  'w.doek': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      {/* The side and the top of the folded pile */}
-      <polygon points="90 54 108 34 108 79 90 99" fill={PAL.steel} stroke={PAL.steel} strokeWidth="4" strokeLinejoin="round" />
-      <polygon points="14 54 90 54 108 34 32 34" fill={PAL.paper} stroke={PAL.paper} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M24 49H86L96 38" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeDasharray="4 3.6" strokeLinecap="round" strokeLinejoin="round" />
-      {/* The front: three folded layers, each with a round fold */}
-      <rect x="12" y="52" width="80" height="49" rx="7" fill={PAL.line} />
-      <rect x="12" y="52" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <rect x="12" y="69" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <rect x="12" y="86" width="80" height="15" rx="7" fill={PAL.paperShade} />
-      <Shine d="M20 58H44" width={3} opacity={0.9} />
-    </g>
-  ),
-
-  // "de spons": the sponge — a thick tan block full of holes, a dark scouring pad on top.
-  'w.spons': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={48} ry={4} />
-      {/* Side and top */}
-      <polygon points="90 46 106 32 106 84 90 100" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="4" />
-      <polygon points="16 46 90 46 106 32 32 32" fill={PAL.slate} stroke={PAL.slate} strokeWidth="4" />
-      <polygon points="90 46 106 32 106 42 90 56" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="4" />
-      {/* Front: the scouring pad over the sponge */}
-      <rect x="14" y="44" width="78" height="58" rx="6" fill={PAL.card} />
-      <path d="M14 58V50Q14 44 20 44H86Q92 44 92 50V58Z" fill={PAL.slate} />
-      <g fill={PAL.cardDark}>
-        <ellipse cx="30" cy="72" rx="6" ry="5" />
-        <ellipse cx="52" cy="68" rx="4" ry="3.4" />
-        <ellipse cx="72" cy="74" rx="7" ry="5.5" />
-        <ellipse cx="42" cy="88" rx="6.5" ry="5" />
-        <ellipse cx="62" cy="90" rx="4" ry="3.4" />
-        <ellipse cx="82" cy="91" rx="4.5" ry="3.6" />
-        <ellipse cx="24" cy="90" rx="3.6" ry="3" />
-      </g>
-      <path d="M22 50H60" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "rood": red — a splash of red paint (the same splash as blue, yellow and green).
+  'w.doek': () => doekstapel(),
+  'w.spons': () => vaatspons(),
   'w.rood': () => <Verfplas kleur={PAL.red} />,
 
   // "blauw": blue — the same splash of paint, in blue.

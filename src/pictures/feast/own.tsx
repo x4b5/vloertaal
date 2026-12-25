@@ -1,3 +1,4 @@
+import { legeTafel } from '../echt/fabriek';
 import { Zon } from '../echt/vast';
 import { Maan } from '../echt/vast';
 import type { JSX } from 'react';
@@ -58,40 +59,11 @@ export default {
   // sun stands high in the sky and the clock says noon: eating waits until the evening.
   'w.vasten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The sun, high up */}
       <Zon x={29} y={27} r={14.5} />
-
-      {/* The clock at noon */}
       <Clock cx={86} cy={28} r={18} hour={12} minute={0} />
-      {/* The table top and its edge */}
-      <path d="M18 56H102L112 96H8Z" fill={PAL.wood} />
-      <rect x="8" y="95" width="104" height="9" rx="1.5" fill={PAL.woodShade} />
-      {/* The empty plate */}
-      <ellipse cx="54" cy="79" rx="26" ry="11.5" fill={PAL.mist} />
-      <ellipse cx="54" cy="77" rx="26" ry="11" fill={PAL.white} />
-      <ellipse cx="54" cy="77.5" rx="16" ry="6.2" fill={PAL.paperShade} />
-      <ellipse cx="54" cy="76.6" rx="15" ry="5.4" fill={PAL.paper} />
-      {/* The fork (left) */}
-      <g stroke={PAL.steelDark} fill="none">
-        <path d="M20.5 61V68M24 61V68M27.5 61V68" strokeWidth="2" />
-        <path d="M20.5 67Q20.5 72 24 72.5Q27.5 72 27.5 67" strokeWidth="2.4" />
-        <path d="M24 72.5L23.2 92" strokeWidth="4.4" />
-      </g>
-      {/* The knife (right) */}
-      <path d="M84 60Q90.5 62 90.4 76H84Z" fill={PAL.silver} />
-      <path d="M84 60Q90.5 62 90.4 76" fill="none" stroke={PAL.steel} strokeWidth="1.4" />
-      <path d="M87 76L87.6 92" stroke={PAL.steelDark} strokeWidth="5" />
-      {/* The empty glass */}
-      <path d="M94 50H110L108 86H96Z" fill="#e3f5ff" />
-      <path d="M104 50H110L108 86H103Z" fill={PAL.ice} opacity=".55" />
-      <path d="M94 50H110" stroke={PAL.steel} strokeWidth="1.6" />
-      <path d="M96 86H108" stroke={PAL.steel} strokeWidth="2.4" />
-      <path d="M97.5 55L98.6 80" stroke={PAL.white} strokeWidth="2.2" opacity=".9" />
+      {legeTafel()}
     </g>
   ),
-
-  // "het suikerfeest": the Sugar Feast (Eid al-Fitr) — Amina and Jada smile behind a festive table
-  // with a dish of dates and sugared biscuits; a small crescent hangs above them.
   'w.suikerfeest': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The decoration: a crescent on a thread */}

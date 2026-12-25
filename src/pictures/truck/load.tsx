@@ -1,3 +1,4 @@
+import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
 import { Ground, PAL, Shade, Shine } from '../kit';
@@ -198,40 +199,5 @@ export default {
 
   // "de antislipmat": the anti-slip mat — a thick black rubber mat with a grid of raised dots, seen
   // from above at an angle; the corner block of a wooden pallet stands on it.
-  'w.antislipmat': () => {
-    const dots: [number, number][] = [];
-    for (let r = 0; r < 5; r++) {
-      for (let c = 0; c < 9; c++) {
-        const t = (r + 0.5) / 5;
-        const y = 70 + t * 28;
-        const x0 = 26 - t * 14;
-        const x1 = 102 - t * 6;
-        dots.push([x0 + ((c + 0.5) / 9) * (x1 - x0), y]);
-      }
-    }
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={60} cy={106} rx={52} ry={3.5} />
-        {/* The mat: its thick edge, its top with the raised dots */}
-        <path d="M12 98L26 70H102L110 98V104H12Z" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2.6" paintOrder="stroke" />
-        <path d="M12 98L26 70H102L110 98Z" fill={PAL.slate} />
-        <path d="M12 98H110" stroke={PAL.steelDark} strokeWidth="1.4" />
-        <g fill={PAL.coat}>
-          {dots.map(([x, y], i) => <circle key={i} cx={x} cy={y} r={1.9 + (y - 70) * 0.03} />)}
-        </g>
-        {/* The pallet standing on it: the deck boards going back, the side, the front with three blocks */}
-        <path d="M100 62L112 54V70L100 78Z" fill={PAL.cardDark} />
-        <path d="M44 62L56 54H112L100 62Z" fill={PAL.cardShade} />
-        {[0, 1, 2, 3, 4].map((i) => {
-          const a = 44 + i * 11.6;
-          return <path key={i} d={`M${a} 62L${a + 12} 54H${a + 20}L${a + 8} 62Z`} fill={PAL.cardLight} />;
-        })}
-        <rect x="44" y="62" width="56" height="5" rx="1" fill={PAL.card} />
-        <rect x="44" y="66" width="56" height="8" fill={PAL.brown} opacity=".85" />
-        {[44, 67, 91].map((bx) => <rect key={bx} x={bx} y="66" width="9" height="8" fill={PAL.card} />)}
-        <rect x="44" y="73" width="56" height="5" rx="1" fill={PAL.card} />
-        <path d="M47 64H96M47 75H96" stroke={PAL.cardLight} strokeWidth="1.4" />
-      </g>
-    );
-  },
+  'w.antislipmat': () => ruwmat(),
 } as Record<string, () => JSX.Element>;

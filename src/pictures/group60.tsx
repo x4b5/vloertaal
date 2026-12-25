@@ -1,9 +1,10 @@
+import { houtenhamer } from './echt/gerei';
 import { handschaaf } from './echt/metaal';
 import { hamer } from './echt/dagelijks';
 import { houtbeitel } from './echt/klein';
 import { handzaag, kapzaag } from './echt/snijden';
 import type { JSX } from 'react';
-import { Move, PAL, Shine } from './kit';
+import { Move } from './kit';
 
 /**
  * Word pictures, group 60 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -33,26 +34,6 @@ import { Move, PAL, Shine } from './kit';
  * big wooden block on a dark stick.
  */
 
-/** Light end grain of the wood. */
-const WOOD_LIGHT = '#f0c48a';
-
-/** The depth edge: every part is drawn again this much lower and to the right, in its shade. */
-const DEPTH = 'translate(2 3)';
-
-/** A part with its depth edge: the shape in its shade colour behind, then in its own colour. */
-const Part = ({ d, fill, edge }: { d: string; fill: string; edge: string }) => (
-  <g>
-    <path d={d} fill={edge} transform={DEPTH} />
-    <path d={d} fill={fill} />
-  </g>
-);
-
-/** The mallet's big wooden head: a block with slightly rounded corners. */
-const MALLET_HEAD = 'M30 22H90Q95 22 95 27V51Q95 56 90 56H30Q25 56 25 51V27Q25 22 30 22Z';
-
-/** The mallet's thick handle, rounded at its end. */
-const MALLET_HANDLE = 'M53 50H67V100Q67 106 60 106Q53 106 53 100Z';
-
 export default {
   // "de handzaag": the handsaw — a long grey blade tapering from the heel to a narrow tip, big dark
   // teeth along the bottom, an orange closed handle, rising a little to the right. On the intro
@@ -80,16 +61,6 @@ export default {
   // wooden handle, the handle's end showing on its top. On the intro card it swings down once
   // from further back, round the end of its handle.
   'w.houtenhamer': () => (
-    <Move kind="turn" turn={-35} at={[58, 104]}>
-    <g transform="rotate(14 60 62)">
-      {/* The thick handle */}
-      <Part d={MALLET_HANDLE} fill={PAL.wood} edge={PAL.cardDark} />
-      <Shine d="M57 60V96" color={WOOD_LIGHT} width={2.4} opacity={0.8} />
-      {/* The big wooden head, and the handle's end on its top */}
-      <Part d={MALLET_HEAD} fill={PAL.card} edge={PAL.cardDark} />
-      <rect x="54" y="18" width="12" height="6" rx="1.5" fill={PAL.wood} />
-      <Shine d="M32 28H70" color={WOOD_LIGHT} width={3.2} opacity={0.95} />
-    </g>
-    </Move>
+    <Move kind="turn" turn={-35} at={[62, 106]}>{houtenhamer()}</Move>
   ),
 } as Record<string, () => JSX.Element>;

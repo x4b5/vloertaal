@@ -1,3 +1,4 @@
+import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
 import { Box, Motion, Ground, Hand, Move, PAL, Shade, Shine } from './kit';
@@ -5,23 +6,6 @@ import { Bust } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A flame (red outside, orange, yellow core), standing on (cx, base), `h` tall. */
-function Flame({ cx = 60, base = 72, h = 64 }: { cx?: number; base?: number; h?: number }) {
-  const k = h / 64;
-  const outer = 'M0 -64C8 -48 26 -42 26 -20C32 -26 32 -34 30 -38C40 -28 44 -14 38 0H-38C-46 -14 -40 -28 -30 -36C-30 -28 -26 -22 -22 -20C-24 -38 -10 -48 0 -64Z';
-  const mid = 'M2 -48C8 -36 22 -30 22 -14C26 -18 27 -22 26 -26C32 -18 32 -8 28 0H-28C-32 -10 -28 -20 -22 -26C-22 -20 -18 -14 -14 -12C-16 -28 -6 -36 2 -48Z';
-  const core = 'M0 -30C6 -22 14 -16 14 -6C14 -2 13 0 12 0H-12C-14 -4 -14 -10 -10 -16C-8 -12 -6 -10 -4 -10C-6 -18 -2 -24 0 -30Z';
-  return (
-    <g transform={`translate(${cx} ${base}) scale(${k})`}>
-      <Shade color={PAL.redShade} opacity={1} at={[34, -20, 14, 50]}>
-        <path d={outer} fill={PAL.red} />
-      </Shade>
-      <path d={mid} fill={PAL.orange} />
-      <path d={core} fill={PAL.yellow} />
-    </g>
-  );
-}
 
 export default {
   // "de helm": the helmet — a yellow hard hat with its chin strap; the ridge, ribs, vents, the
@@ -172,17 +156,10 @@ export default {
   // On the intro card the flames flare up out of the box, three rounds.
   'w.brand': () => (
     <g>
-      <Ground cx={58} cy={104} rx={40} ry={5} />
-      <Move kind="sag" grow={0.5}>
-        <Flame cx={58} base={74} h={64} />
-      </Move>
-      <Box x={24} y={68} w={56} h={34} depth={14} tape={false} />
+      <Move kind="sag" grow={0.5}>{vuur()}</Move>
+      {vuurdoos()}
     </g>
   ),
-
-  // "de nooduitgang": the emergency exit — the green sign of ISO 7010 (E001/E002): a figure runs to a
-  // door, an arrow points out. The same safety green as the other green signs (style B: PAL.ok, small
-  // corners); "de pijl" (src/pictures/veilig2) is the arrow alone.
   'w.nooduitgang': () => (
     <g>
       <rect x="10" y="24" width="100" height="76" rx="4" fill={PAL.okShade} transform="translate(0 4)" />

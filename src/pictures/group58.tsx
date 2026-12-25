@@ -1,3 +1,4 @@
+import { handveger } from './echt/werkplaats';
 import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -72,23 +73,6 @@ const BLADE = 'M11 84Q38 59 71 58Q77 58 78.5 64L83 82Q84 88 78 89Q44 96 11 84Z';
 
 /** The standing cement sack, a little wider at the foot. */
 const SACK = 'M25 40Q59 52 94 40Q100 70 94 100Q59 107 24 100Q18 70 25 40Z';
-
-/** The hand brush's wooden back with its long handle. */
-const BRUSH_BACK = 'M12 72Q11 57 25 56H60Q68 56 72 60L80 61H101Q107 61 107 66Q107 71 101 71H80L72 72Q68 73 60 73Z';
-
-/** The hand brush's bristles: narrow under the back, splaying out to soft tufts at the bottom. */
-function bristles(): string {
-  const left = 10;
-  const right = 78;
-  const n = 9;
-  const step = (right - left) / n;
-  let d = `M16 72H68L${right} 98`;
-  for (let i = n; i > 0; i -= 1) {
-    const x1 = right - (n - i + 1) * step;
-    d += `Q${(x1 + step / 2).toFixed(1)} 105 ${x1.toFixed(1)} 98`;
-  }
-  return `${d}Z`;
-}
 
 export default {
   // "de speciekuip": the mortar tub — a wide, low green tub seen at an angle, a thick grey heap of
@@ -231,18 +215,7 @@ export default {
       <path d="M101 93Q108 95 109 102H102Q104 97 101 93Z" fill={PAL.cardShade} />
       <circle cx="79" cy="100" r="2.4" fill={PAL.card} />
       <Move kind="from" dx={-26}>
-      {/* The bristles, splaying out to soft tufts, their right side in shade */}
-      <Shade color={PAL.yellowShade} opacity={1} at={[84, 88, 16, 24]}>
-        <path d={bristles()} fill={PAL.yellow} />
-      </Shade>
-      <path d="M24 77L20 98M32 77L30 99M40 77L39.5 99M48 77L49 99M56 77L59 99" stroke={PAL.yellowShade} strokeWidth="2" strokeLinecap="round" />
-      {/* The wooden back and its handle */}
-      <path d={BRUSH_BACK} fill={PAL.cardDark} transform="translate(0 2.5)" />
-      <Shade color={PAL.cardDark} opacity={1} at={[60, 79, 60, 9]}>
-        <path d={BRUSH_BACK} fill={PAL.wood} />
-      </Shade>
-      <circle cx="101" cy="65.5" r="2.4" fill={PAL.cardDark} />
-      <Shine d="M18 64Q20 59 28 58.5H60" color={PAL.card} width={3} opacity={0.95} />
+      <g transform="translate(-80 -78) scale(1.68)">{handveger()}</g>
       </Move>
     </g>
   ),

@@ -1,3 +1,4 @@
+import { spaan } from './echt/klusspul';
 import { spaanMetSpecie } from './echt/ambacht';
 import { Slag } from './kitMeer';
 import type { JSX } from 'react';
@@ -35,41 +36,9 @@ import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 const DX = 0.6;
 const DY = -0.8;
 
-/** A darker step of fleece green for the shaded side of the sponge float's plate. */
-const GREEN_DEEP = '#256b31';
 
-type SlabProps = {
-  /** The front bottom left corner. */
-  x: number;
-  y: number;
-  /** Width (left to right), depth (into the card) and height. */
-  w: number;
-  d: number;
-  h: number;
-  top: string;
-  front: string;
-  side: string;
-};
 
 const pts = (p: [number, number][]) => p.map(([a, b]) => `${a},${b}`).join(' ');
-
-/** A box in the slanted view: a light top, a front and a darker right side. */
-function Slab({ x, y, w, d, h, top, front, side }: SlabProps) {
-  const ox = d * DX;
-  const oy = d * DY;
-  return (
-    <g>
-      <polygon points={pts([[x, y - h], [x + w, y - h], [x + w + ox, y - h + oy], [x + ox, y - h + oy]])} fill={top} />
-      <rect x={x} y={y - h} width={w} height={h} fill={front} />
-      <polygon points={pts([[x + w, y], [x + w, y - h], [x + w + ox, y - h + oy], [x + w + ox, y + oy]])} fill={side} />
-    </g>
-  );
-}
-
-/** Pores in the sponge: small dots of uneven size. */
-const PORES: [number, number, number][] = [
-  [20, 88, 1.6], [32, 94, 1.9], [44, 87, 1.4], [56, 93, 1.8], [68, 88, 1.9], [80, 94, 1.5], [91, 88, 1.7],
-];
 
 /** The filling knife's blade: very wide at the top edge, a little narrower at the neck. */
 const BLADE = 'M17 18H103Q106.5 18 105.8 21.5L100.5 46Q99.6 50 95.5 50H24.5Q20.4 50 19.5 46L14.2 21.5Q13.5 18 17 18Z';
@@ -173,35 +142,12 @@ export default {
   // yellow sponge under it and a tall green arched grip on top. On the intro card it rubs once
   // along, out and back.
   'w.sponsspaan': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" strokeLinecap="round">
       <Move kind="from" dx={-18}>
-      <Move kind="then" dx={18}>
-      <polygon points="14,104 102,104 108,96 20,96" fill="#000" opacity=".14" />
-      {/* The sponge: its shaded side, its front, the pores */}
-      <polygon points="98,82 104,74 104,93 98,101" fill={PAL.yellowShade} />
-      <path d="M12 82H98V98Q98 101 95 101H15Q12 101 12 98Z" fill={PAL.yellow} />
-      <g fill={PAL.yellowShade}>
-        {PORES.map(([cx, cy, r]) => (
-          <ellipse key={`${cx}-${cy}`} cx={cx} cy={cy} rx={r * 1.4} ry={r * 1.2} />
-        ))}
-      </g>
-      {/* The plate */}
-      <Slab x={12} y={82} w={86} d={10} h={5} top={PAL.green} front={PAL.greenShade} side={GREEN_DEEP} />
-      {/* The grip: its shadow on the plate, then the arch */}
-      <ellipse cx="58" cy="73.5" rx="30" ry="2.6" fill="#000" opacity=".18" />
-      <Shade color={PAL.greenShade} opacity={1} at={[96, 54, 14, 28]}>
-        <path d="M30 74Q30 38 58 38Q86 38 86 74H77Q77 47 58 47Q39 47 39 74Z" fill={PAL.green} />
-      </Shade>
-      <Shine d="M35 62Q37 46 49 41.6" color={PAL.lime} width={2.6} opacity={0.8} />
-      </Move>
+        <Move kind="then" dx={18}>{spaan()}</Move>
       </Move>
     </g>
   ),
-
-  // "het hoekprofiel": the corner bead (round 7, 5 December 2026) — the corner of a block wall in the
-  // slanted view, the perforated steel angle on its corner (a wing on each face, the light rounded
-  // nose on the edge); from the floor up the plaster is already over it, only the nose still shows
-  // as a straight line on the corner; an orange arrow points at it. Before, a loose grey strip.
   'w.hoekprofiel': () => {
     // The corner of a wall in the slanted view: the front face, the right face going back, the top.
     const [x0, x1, top, bottom, d] = [18, 60, 34, 104, 28];

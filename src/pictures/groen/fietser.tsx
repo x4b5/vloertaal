@@ -1,15 +1,7 @@
+import { achterwiel, fietsRood, voorwiel } from '../echt/fietszij';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, r1, type Pt } from '../kit';
+import { Ground, Move, r1, type Pt } from '../kit';
 import { PoseFrame, poseParts } from '../poses';
-
-/** A bike wheel: black tyre, thin spokes, steel hub. */
-const wheel = (cx: number, cy: number, r: number) => (
-  <g>
-    <circle cx={cx} cy={cy} r={r} fill="none" stroke={PAL.ink} strokeWidth="4.6" />
-    <path d={`M${cx - r + 3} ${cy}H${cx + r - 3}M${cx} ${cy - r + 3}V${cy + r - 3}`} stroke={PAL.line} strokeWidth="1.4" />
-    <circle cx={cx} cy={cy} r="3" fill={PAL.steel} />
-  </g>
-);
 
 /** Amina on the saddle: the hip at HIP, the figure's units at scale S (./poses.tsx). */
 const HIP: Pt = [48, 56];
@@ -34,8 +26,8 @@ export default {
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={106} rx={50} ry={4} />
         <Move kind="from" dx={-40} once>
-          <Move kind="turn" turn={-135} at={[28, 87]}>{wheel(28, 87, 17)}</Move>
-          <Move kind="turn" turn={-135} at={[92, 87]}>{wheel(92, 87, 17)}</Move>
+          <Move kind="turn" turn={-135} at={[28, 86.5]}>{achterwiel()}</Move>
+          <Move kind="turn" turn={-135} at={[92, 86.5]}>{voorwiel()}</Move>
           {/* The far leg and arm, behind the frame */}
           <PoseFrame x={HIP[0]} y={HIP[1]} s={S}>
             {p.legRim}
@@ -43,13 +35,7 @@ export default {
             {p.farThigh}
             {p.farShoe}
           </PoseFrame>
-          {/* The frame (a step-through city bike), the fork, the crank */}
-          <path d="M28 87L56 89L47.6 60M28 87L48.6 63M56 89Q64 70 82 59M83.4 51L92 87" fill="none" stroke={PAL.red} strokeWidth="4.4" />
-          <path d="M56 89L62.6 91.6" stroke={PAL.slate} strokeWidth="3" />
-          <circle cx="56" cy="89" r="4.6" fill={PAL.slate} />
-          {/* The saddle, the stem and the handlebar */}
-          <path d="M40.4 58.6Q47 56.4 54.4 58.4V60.4H41.4Z" fill={PAL.brown} />
-          <path d="M83.4 51L82.6 44.4L76.4 43.6" fill="none" stroke={PAL.steel} strokeWidth="3.6" />
+          {fietsRood()}
           {/* Amina: the body, the near leg on the pedal, the near arm to the handlebar */}
           <PoseFrame x={HIP[0]} y={HIP[1]} s={S}>
             {p.body}

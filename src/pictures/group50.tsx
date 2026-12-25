@@ -1,3 +1,4 @@
+import { tankvlak, vulpistool } from './echt/werkspul';
 import { parkeren } from './echt/huisraad';
 import { Rek } from './echt/magazijn';
 import type { JSX } from 'react';
@@ -387,35 +388,13 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the tank fills).
   'w.tanken': () => (
     <g>
-      {/* The side of the van */}
-      <Shade color={PAL.mist} opacity={0.7} at={[84, 60, 14, 60]}>
-        <rect x="6" y="10" width="76" height="100" rx="6" fill={PAL.paperShade} />
-      </Shade>
-      <rect x="6" y="80" width="76" height="9" fill={PAL.orange} />
-      <rect x="6" y="86" width="76" height="3" fill={PAL.orangeShade} />
-      {/* The open flap and the filler */}
-      <rect x="18" y="30" width="11" height="34" rx="3.500" fill={PAL.steel} />
-      <circle cx="48" cy="47" r="17" fill={PAL.slate} />
-      <circle cx="48" cy="47" r="10.500" fill={PAL.slateDark} />
+      {tankvlak()}
       <Move kind="show" once>
-        <Drop x={44} y={66} s={15} />
+        <Drop x={47} y={78} s={13} />
       </Move>
-      {/* Hose, spout and nozzle */}
-      <Move kind="from" dx={22} dy={-8}>
-      <path d="M103 60Q110 90 94 110" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <path d="M50 46L78 36" stroke={PAL.steel} strokeWidth="7.5" strokeLinecap="round" />
-      <path d="M88 44Q88 58 100 60" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M97 30L104 60" stroke={PAL.greenShade} strokeWidth="11" strokeLinecap="round" />
-      <path d="M76 31L100 22L105 35L81 44Z" fill={PAL.green} stroke={PAL.green} strokeWidth="5" strokeLinejoin="round" />
-      <Shine d="M80 33L96 27" opacity={0.45} width={2.8} />
-      </Move>
+      <Move kind="from" dx={22} dy={-8}>{vulpistool()}</Move>
     </g>
   ),
-
-  // "opladen": to charge — a battery, two of its three bars full, a lightning bolt on it, on a
-  // cable with a plug ("de elektrische auto" is a car at a charging post).
-  // On the intro card: the two green bars fill up from the left, under the bolt.
-  // On the intro card it plays once and slowly (it happens once: the battery fills).
   'w.opladen': () => (
     <g>
       <rect x="96" y="38" width="9" height="22" rx="3.500" fill={PAL.steel} />

@@ -1,3 +1,5 @@
+import { dodePlant } from '../echt/voedsel';
+import { overhemd } from '../echt/textiel';
 import { lapStof } from '../echt/ambacht';
 import { tranenHenk } from '../echt/bijmensen';
 import { boeket } from '../echt/buiten';
@@ -208,18 +210,7 @@ export default {
       <path d="M100 74L103 82L111 85L103 88L100 96L97 88L89 85L97 82Z" fill={PAL.yellow} />
     </g>
   ),
-  'w.lelijk': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M56 74Q58 44 70 36Q84 30 88 46" fill="none" stroke={PAL.brown} strokeWidth="4" />
-      <path d="M80 44Q76 56 82 62L87 52L92 62Q100 56 94 44Q87 40 80 44Z" fill={PAL.cardDark} />
-      <path d="M58 58Q46 60 42 68Q54 70 58 58Z" fill={PAL.cardShade} />
-      <path d="M40 71L48 76L54 69L62 76L70 70L78 74L73 82Q82 90 78 101Q76 106 70 106H50Q42 106 41 98Q36 88 47 80Z" fill={PAL.line} />
-      <path d="M66 74L70 70L78 74L73 82Q82 90 78 101Q76 106 70 106H62Q72 92 66 80Z" fill={PAL.steel} />
-      <path d="M52 78L58 86L52 92L60 102" fill="none" stroke={PAL.slate} strokeWidth="2.6" />
-      <path d="M92 104L100 102L98 96ZM22 104L30 105L27 99Z" fill={PAL.cardDark} />
-    </g>
-  ),
-  // "klein" (memory picture): a small box beside a big one, the arrow at the small one.
+  'w.lelijk': () => dodePlant(),
   'w.klein': klein,
   // "vuil": a shirt full of mud.
   'w.vuil': vuil,
@@ -234,14 +225,5 @@ export default {
   'w.bruin': () => <Verfplas kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
   'w.jurk': jurk,
-  'w.hemd': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M44 14L60 24L76 14L98 24L112 84L96 88L88 52V108H32V52L24 88L8 84L22 24Z" fill={PAL.ice} />
-      <path d="M76 14L98 24L112 84L96 88L88 52V108H78V30Z" fill={PAL.blueLight} />
-      <path d="M44 14L60 26L48 38L38 18ZM76 14L60 26L72 38L82 18Z" fill={PAL.white} stroke={PAL.blueLight} strokeWidth="1.6" />
-      <path d="M60 28V108" stroke={PAL.blueShade} strokeWidth="1.8" />
-      {[44, 60, 76, 92].map((y) => <circle key={y} cx="60" cy={y} r="2.8" fill={PAL.navy} />)}
-      <path d="M68 50H82V60Q75 66 68 60Z" fill={PAL.blueLight} stroke={PAL.blueShade} strokeWidth="1.4" />
-    </g>
-  ),
+  'w.hemd': () => overhemd(),
 } as Record<string, () => JSX.Element>;

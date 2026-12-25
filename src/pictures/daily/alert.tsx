@@ -1,3 +1,4 @@
+import { noodtas } from '../echt/spulletjes';
 import { uitslaandeVlam } from '../echt/achter';
 import { Rook } from '../echt/rook';
 import { openHuis } from '../echt/gebouwen';
@@ -19,9 +20,6 @@ const Water = ({ y }: { y: number }) => (
 /** A tin with a band. */
 const Tin = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
   <g><path d={`M${x} ${y - 28}H${x + 24}V${y}Q${x + 12} ${y + 5} ${x} ${y}Z`} fill={PAL.silver} /><path d={`M${x} ${y - 22}H${x + 24}V${y - 5}Q${x + 12} ${y} ${x} ${y - 5}Z`} fill={c} /><path d={`M${x + 18} ${y - 22}H${x + 24}V${y - 5}L${x + 18} ${y - 3.4}Z`} fill={sh} /><ellipse cx={x + 12} cy={y - 28} rx="12" ry="4" fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4" /></g>
-);
-const Torch = ({ x, y, rot = 0, s = 1 }: { x: number; y: number; rot?: number; s?: number }) => (
-  <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${s})`} strokeLinejoin="round"><rect x="-6" y="0" width="12" height="32" rx="2" fill={PAL.red} /><rect x="2" y="0" width="4" height="32" fill={PAL.redShade} /><path d="M-6 0L-10 -11H10L6 0Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1" /><ellipse cx="0" cy="-11" rx="10" ry="3" fill={PAL.yellowLight} /></g>
 );
 
 export default {
@@ -101,18 +99,10 @@ export default {
 
   // "het noodpakket": the emergency kit — a red rucksack with water, a torch, tins and a first-aid pouch in front.
   'w.noodpakket': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={50} ry={3.5} />
-      <path d="M44 24Q44 10 56 10T68 24" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <path d="M28 38Q28 20 46 20H66Q84 20 84 38V100H28Z" fill={PAL.orange} /><path d="M74 21.6Q84 25 84 38V100H72Z" fill={PAL.orangeShade} /><path d="M28 44H84" stroke={PAL.orangeShade} strokeWidth="3" />
-      <rect x="38" y="52" width="36" height="28" rx="3" fill={PAL.orangeShade} /><rect x="47" y="56" width="18" height="18" rx="2" fill={PAL.white} /><path d="M56 59V71M50 65H62" stroke={PAL.ok} strokeWidth="4.6" />
-      <path d="M11 72Q11 66 15 64V56H25V64Q29 66 29 72V106H11Z" fill={PAL.ice} stroke={PAL.blueLight} strokeWidth="1.6" /><path d="M11 78H29V96H11Z" fill={PAL.sky} /><rect x="13" y="51" width="14" height="6" rx="1.4" fill={PAL.blue} />
-      <Tin x={42} y={105} c={PAL.green} sh={PAL.greenShade} />
-      <Torch x={94} y={74} s={1} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {noodtas()}
     </g>
   ),
-
-  // "de stroomuitval": the power cut — a dark room, the lamp is off, a candle gives the only light.
   'w.stroomuitval': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <rect x="10" y="10" width="100" height="98" rx="4" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="2" />

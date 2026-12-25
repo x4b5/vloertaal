@@ -1,3 +1,4 @@
+import { staafOpBlok, vonken, slijptol } from './echt/klusspul';
 import { rugHoofd, rugLijf } from './echt/achter';
 import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
@@ -86,39 +87,15 @@ export default {
   // "slijpen": to grind — a hand holds an angle grinder; its disc on a metal bar throws sparks
   // On the intro card the grinder runs along the bar to the left, then the sparks.
   'w.slijpen': () => (
-    <g>
-      {/* Metal bar on two blocks */}
-      <Ground cx={46} cy={106} rx={38} ry={3.5} />
-      <rect x="14" y="94" width="10" height="12" rx="2" fill={PAL.cardShade} />
-      <rect x="64" y="94" width="10" height="12" rx="2" fill={PAL.cardShade} />
-      <rect x="8" y="84" width="74" height="12" rx="2" fill={PAL.steel} />
-      <rect x="8" y="91" width="74" height="5" rx="2" fill={PAL.slate} opacity=".45" />
-      <path d="M12 86.5H78" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      {/* Sparks flying off to the left */}
-      <Move kind="show">
-        <Motion x={36} y={84} dir={-165} spread={50} n={4} len={11} gap={4} color={PAL.orange} width={3.4} />
-        <Sparkle x={14} y={66} r={6} />
-        <Sparkle x={22} y={52} r={4.5} color={PAL.orangeLight} />
-      </Move>
-      {/* Disc and its guard */}
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {staafOpBlok()}
+      <Move kind="show">{vonken()}</Move>
       <Move kind="from" dx={24}>
-      <circle cx="44" cy="70" r="15" fill={PAL.slate} />
-      <circle cx="44" cy="70" r="4" fill={PAL.mist} />
-      <path d="M27 66A17 17 0 0 1 61 66H55A11 11 0 0 0 33 66Z" fill={PAL.mist} />
-      {/* Grinder body going right, held by a hand */}
-      <rect x="40" y="62" width="14" height="12" rx="3" fill={PAL.slateDark} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[90, 74, 60, 6]}>
-        <rect x="50" y="56" width="58" height="20" rx="9" fill={PAL.orange} />
-      </Shade>
-      <path d="M96 60V72M101 60V72" stroke={PAL.orangeShade} strokeWidth="1.8" strokeLinecap="round" />
-      <Shine d="M56 60H72" opacity={0.6} />
-      {/* The kit's gripping hand (5 December 2026): the fingers round the body, the thumb over it */}
-      <Hand pose="grip" x={82} y={79} scale={0.86} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
+        {slijptol()}
+        <Hand pose="grip" x={94} y={78} scale={0.86} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
       </Move>
     </g>
   ),
-
-  // "de kabel": the cable — an orange cable rolled up in a coil, two ends with bare copper wires
   'w.kabel': kabel,
 
   // "de stroom": the power, electricity — a big yellow lightning bolt

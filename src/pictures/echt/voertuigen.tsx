@@ -665,7 +665,7 @@ const mixer = teken('betonmixer', (p) =>
 export const Betonmixer = (waar: Plaats) => <g transform={plaats(waar)}>{mixer()}</g>;
 
 /** The city bus, line 12 to the station; its doors are on the right, as here. */
-const stadsbus = teken('stadsbus', (p) => {
+const grotebus = (id: string, lijn: string, bord: string) => teken(id, (p) => {
   p.grond(256, 384, 226, 24, 0.45);
 
   p.g('translate(472 8) scale(-.97 .97)', () => {
@@ -743,7 +743,7 @@ const stadsbus = teken('stadsbus', (p) => {
     const a = '#ffb52e';
     const [bx, by] = F(0.9, 0.08);
     const [cx, cy] = F(0.1, 0.08);
-    p.g(`matrix(${(cx - bx) / 100} ${(cy - by) / 100} 0 1 ${bx} ${by})`, () => p.text(4, 7, 19, '12', a, {}, 'start').text(34, 6, 16, 'Station', a, {}, 'start', 62));
+    p.g(`matrix(${(cx - bx) / 100} ${(cy - by) / 100} 0 1 ${bx} ${by})`, () => p.text(4, 7, 19, lijn, a, {}, 'start').text(lijn ? 34 : 14, 6, 16, bord, a, {}, 'start', lijn ? 62 : 74));
     // lower front
     p.p(vak(F, 0, 0.84, 1, 0.965, 0.05, 0.03), '#2a3137');
     p.p(vak(F, 0.3, 0.66, 0.7, 0.69, 0.02, 0.01), '#f3ece2', { o: 0.0 });
@@ -763,4 +763,6 @@ const stadsbus = teken('stadsbus', (p) => {
     p.p(`M${at(S(0.3, 0))}L${at(S(0.34, -0.05))}L${at(S(0.78, -0.05))}L${at(S(0.82, 0))}Z`, '#d9dee1').p(`M${at(S(0.3, 0))}L${at(S(0.315, -0.02))}L${at(S(0.808, -0.02))}L${at(S(0.82, 0))}Z`, '#a9b1b7');
   });
 });
+const stadsbus = grotebus('stadsbus', '12', 'Station');
+export const schoolbus = grotebus('schoolreisbus', '', 'Dierentuin');
 export const bus = rijdt(stadsbus, 'slow', -40, -8);

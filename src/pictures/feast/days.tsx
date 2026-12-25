@@ -1,5 +1,6 @@
+import { koningsdag } from '../echt/werkspul';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
 import { Kruin } from '../echt/groen';
 
 /** A white dove flying to the right (the body at x, y): a grey shade under the body and on the far
@@ -71,33 +72,7 @@ function Burst({ cx, cy, r, n = 12, color, tip }: { cx: number; cy: number; r: n
 export default {
   // "Koningsdag": King's Day — a big orange crown with three balls on its points and red, white and blue
   // jewels on its band, under the Dutch flag on a pole with the long orange pennant above it.
-  'w.koningsdag': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={70} cy={104} rx={36} ry={4} />
-      {/* Flag pole with the flag and the orange pennant */}
-      <rect x="16" y="12" width="4" height="92" rx="1" fill={PAL.steelDark} />
-      <circle cx="18" cy="11" r="3.4" fill={PAL.brass} />
-      <path d="M20 14H62V22H20Z" fill={PAL.red} />
-      <path d="M20 22H62V30H20Z" fill={PAL.paper} />
-      <path d="M20 30H62V38H20Z" fill={PAL.blue} />
-      <path d="M20 39H78L20 46Z" fill={PAL.orange} />
-      {/* The crown */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[108, 78, 16, 40]}>
-        <path d="M38 94L32 60L52 76L70 52L88 76L108 60L102 94Z" fill={PAL.orange} />
-      </Shade>
-      <circle cx="32" cy="58" r="5" fill={PAL.orangeLight} />
-      <circle cx="70" cy="50" r="5.5" fill={PAL.orangeLight} />
-      <circle cx="108" cy="58" r="5" fill={PAL.orangeShade} />
-      <rect x="36" y="89" width="68" height="14" rx="2" fill={PAL.orangeShade} />
-      <circle cx="52" cy="96" r="3.6" fill={PAL.red} />
-      <circle cx="70" cy="96" r="3.6" fill={PAL.paper} />
-      <circle cx="88" cy="96" r="3.6" fill={PAL.blue} />
-      <Shine d="M40 85L37 69" color={PAL.yellowShine} width={3} opacity={0.6} />
-    </g>
-  ),
-
-  // "Pasen": Easter — a woven basket with a handle, full of painted eggs (red, blue, yellow, purple, with a
-  // light band on each), and a yellow daffodil standing up out of it.
+  'w.koningsdag': () => koningsdag(),
   'w.pasen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={104} rx={40} ry={4} />
