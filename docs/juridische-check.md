@@ -71,7 +71,7 @@ Deze beweringen veranderen het snelst, of zijn het makkelijkst verkeerd te begri
 | Tip | Wat er staat (Engels, letterlijk) | Onderwerp |
 |---|---|---|
 | c.accident | In an emergency, call 112 first. | 112 |
-| c.accident | Your employer must report a serious accident to the Nederlandse Arbeidsinspectie: when someone dies, is hurt for life or must stay in hospital. | meldplicht ernstig arbeidsongeval |
+| c.accident | Your employer must report a serious accident to the Nederlandse Arbeidsinspectie: when someone dies, is hurt for life or must stay in hospital, also for a few hours. | meldplicht ernstig arbeidsongeval |
 | c.contract | It is not allowed in a contract of 6 months or shorter. | proeftijd |
 | c.contract | In a longer contract of less than 2 years, it is at most 1 month. | proeftijd |
 | c.contract | In a contract of 2 years or longer, or a permanent one, it is at most 2 months. | proeftijd |
@@ -217,7 +217,7 @@ ______________________________________________________________
 
 **Tekst (Engels, wordt vertaald):**
 
-> Tell your supervisor or the BHV’er (the company first-aider) about every accident, also a small one. Working through an agency? Tell the agency too. In an emergency, call 112 first. The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital.
+> Tell your supervisor or the BHV’er (the company first-aider) about every accident, also a small one. Working through an agency? Tell the agency too. In an emergency, call 112 first. The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital, also for a few hours.
 >
 > *Slotregel:* General information. For your situation: ask your employer, the union or the Juridisch Loket.
 
@@ -231,9 +231,9 @@ ______________________________________________________________
 
 **⚠ Getallen en termijnen:**
 - In an emergency, call 112 first.
-- The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital.
+- The company where the accident happened must report a serious accident to the Nederlandse Arbeidsinspectie (also if you work through an agency): when someone dies, is hurt for life or must stay in hospital, also for a few hours.
 
-**Onze eigen vraag hierbij:** Wij baseren de meldplicht op artikel 9 Arbowet (ernstig arbeidsongeval: dood, blijvend letsel of ziekenhuisopname, „onverwijld” melden). Klopt „must stay in hospital” als eenvoudige weergave van een ziekenhuisopname (niet alleen een bezoek aan de spoedeisende hulp)? Wij noemen bewust geen termijn. En „Your employer may not punish you for reporting it” (zoals in `c.unsafe.w`): de werknemer moet gevaren melden (art. 11 Arbowet). Is de belofte zo houdbaar? Is „the BHV’er” juist, of is „the BHV’er or the first-aider (EHBO’er)” beter, omdat niet elk bedrijf een BHV’er met EHBO-taak heeft?
+**Onze eigen vraag hierbij:** Wij baseren de meldplicht op artikel 9 Arbowet (ernstig arbeidsongeval: dood, blijvend letsel of ziekenhuisopname, „onverwijld” melden). Klopt „must stay in hospital, also for a few hours” (sinds 25 december 2026; nlarbeidsinspectie.nl) als eenvoudige weergave van een ziekenhuisopname (niet alleen een bezoek aan de spoedeisende hulp)? Wij noemen bewust geen termijn. En „Your employer may not punish you for reporting it” (zoals in `c.unsafe.w`): de werknemer moet gevaren melden (art. 11 Arbowet). Is de belofte zo houdbaar? Is „the BHV’er” juist, of is „the BHV’er or the first-aider (EHBO’er)” beter, omdat niet elk bedrijf een BHV’er met EHBO-taak heeft?
 
 **✅ Inmiddels aangepast (17 oktober, na de kritische ronde):** wie meldt bij een uitzendkracht. Eerst stond er „Your employer must report”; voor een uitzendkracht is dat het uitzendbureau, terwijl het ongeval bij het inlenende bedrijf gebeurt. Nu: „The company where the accident happened must report … (also if you work through an agency)”, plus „Working through an agency? Tell the agency too.” (zoals in `c.sick`). „Your employer may not punish you” is nu „Your employer is not allowed to punish you for reporting it”, en de situatie gaat over rugpijn na het tillen en de angst om je werk te verliezen.
 
@@ -333,11 +333,11 @@ ______________________________________________________________
 
 *Unit „Solliciteren”, les „The job interview” (`l.interview`)*
 
-**Samenvatting (NL):** Gedragstips voor een sollicitatiegesprek. Juridische claim: een werkgever mag niet vragen naar religie, zwangerschap of gezondheid, en je hoeft daar niet op te antwoorden.
+**Samenvatting (NL):** Gedragstips voor een sollicitatiegesprek. Juridische claim: een werkgever mag niet vragen naar religie, zwangerschap of gezondheid, en je hoeft daar niet op te antwoorden. Wel moet je het zeggen als je door je gezondheid een deel van het werk niet kunt doen.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer.
+> Come on time: 5 to 10 minutes early. Greet politely and look at the person. Tell briefly what you can do. Asking questions yourself is normal and positive, for example about the hours, the work or training. At the end you may ask when you will hear something. It is fine to say that you are still learning Dutch. An employer may not ask about your religion, a pregnancy or your health. You do not have to answer: you may politely say that you prefer not to answer. Can you not do a part of this work because of your health? Then you do have to say so.
 >
 > *(geen slotregel)*
 
@@ -346,6 +346,8 @@ ______________________________________________________________
 **Situatie in de les:** At the end of the interview, the employer asks: "Heb je nog vragen?" What do you do? (*„Heb je nog vragen?”*)  
 **Goede antwoord:** Ask a question about the hours or training.  
 **Uitleg na het antwoord (`c.interview.w`):** Questions show that you are interested in the job. Dutch employers often expect them.
+
+**Onze eigen vraag hierbij:** De zin over wat je wél moet zeggen is nieuw sinds 25 december 2026 (Rijksoverheid: „in bepaalde gevallen” moet je je werkgever informeren, als je klachten problemen kunnen geven in het werk; een zwangerschap niet). Is „a part of this work” de goede grens? En hoeft iemand daarbij niet te zeggen welke ziekte het is?
 
 **Oordeel deskundige:**
 
@@ -637,11 +639,11 @@ ______________________________________________________________
 
 *Unit „Loon”, les „Extra money” (`l.extra`)*
 
-**Samenvatting (NL):** Vakantiegeld min. 8% van het brutoloon, meestal in mei of juni; loon nooit onder het wettelijk minimumloon; onder de 21 lager; bedrag verandert jaarlijks (rijksoverheid.nl); cao geeft vaak toeslag voor overwerk of nachtwerk. Uitleg na de oefening: je bouwt vakantiegeld op per gewerkt uur en krijgt het bij vertrek met je laatste loon.
+**Samenvatting (NL):** Vakantiegeld min. 8% van het brutoloon, meestal in mei of juni; loon nooit onder het wettelijk minimumloon; onder de 21 lager; bedrag verandert elk jaar in januari en juli (rijksoverheid.nl); cao geeft vaak toeslag voor overwerk of nachtwerk. Uitleg na de oefening: je bouwt vakantiegeld op per gewerkt uur en krijgt het bij vertrek met je laatste loon.
 
 **Tekst (Engels, wordt vertaald):**
 
-> You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.
+> You get holiday pay (vakantiegeld): at least 8% of your gross wage. Most employers pay it once a year, in May or June. Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower. The amount changes every year in January and July: check it on rijksoverheid.nl. A cao often gives extra pay for overtime or night work.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
@@ -657,7 +659,7 @@ ______________________________________________________________
 - You get holiday pay (vakantiegeld): at least 8% of your gross wage.
 - Most employers pay it once a year, in May or June.
 - Your pay may never be lower than the legal minimum wage (minimumloon); for workers under 21 it is lower.
-- The amount changes every year: check it on rijksoverheid.nl.
+- The amount changes every year in January and July: check it on rijksoverheid.nl.
 - Holiday pay: at least 8% of your gross wage.
 
 **✅ Inmiddels aangepast: "so it can be checked on the payslip". Klopt dit zo?**
@@ -2357,15 +2359,15 @@ ______________________________________________________________
 
 *Unit „Verlof”, les „Special days off” (`l.special`)*
 
-**Samenvatting (NL):** Krijgt je partner een baby? Dan krijg je 1 week geboorteverlof met behoud van loon, in de eerste 4 weken. Je cao geeft vaak bijzonder verlof voor je bruiloft of een begrafenis in je familie. Feestdagen zoals kerst: geen wet zegt dat je vrij bent; je contract of cao zegt of je vrij bent of extra betaald krijgt. Vraag je vrije dagen op tijd.
+**Samenvatting (NL):** Krijgt je partner een baby? Dan krijg je 1 week geboorteverlof met behoud van loon, in de eerste 4 weken. Daarna kun je tot 5 weken extra krijgen, binnen 6 maanden na de geboorte; UWV betaalt dan hoogstens 70% van je loon. Je cao geeft vaak bijzonder verlof voor je bruiloft of een begrafenis in je familie. Feestdagen zoals kerst: geen wet zegt dat je vrij bent; je contract of cao zegt of je vrij bent of extra betaald krijgt. Vraag je vrije dagen op tijd.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.
+> Is your baby born, and are you the partner? Then you get 1 week of birth leave with pay, in the first 4 weeks. After that you can get up to 5 extra weeks, within 6 months after the birth. Then UWV pays at most 70% of your wage. Your cao often gives special leave (bijzonder verlof) for your wedding, or for a funeral in your family. Public holidays, like Christmas: no law says you are free. Your contract or cao says if you are free, or if you get extra pay. Ask for your days off in time.
 >
 > *General information. For your situation: ask your employer, the union or the Juridisch Loket.*
 
-**Grondslag (onze lezing):** Geboorteverlof: Wet arbeid en zorg art. 4:2 (eenmaal de wekelijkse arbeidsduur, met volledig loon, binnen vier weken na de geboorte). Het aanvullend geboorteverlof (tot vijf weken, met een UWV-uitkering, art. 4:2a) staat bewust niet in de tip. Bijzonder verlof: geen algemene wet, wel cao’s; het kort verzuimverlof van WAZO art. 4:1 dekt „zeer bijzondere persoonlijke omstandigheden”, zoals een overlijden in de familie: daarom zegt de tip „often” en het advies „ask”. Feestdagen: er is in Nederland geen wettelijk recht op een vrije dag op een feestdag; cao’s regelen het vaak (rijksoverheid.nl, „feestdagen”).
+**Grondslag (onze lezing):** Geboorteverlof: Wet arbeid en zorg art. 4:2 (eenmaal de wekelijkse arbeidsduur, met volledig loon, binnen vier weken na de geboorte). Het aanvullend geboorteverlof (art. 4:2a) staat sinds 25 december 2026 in de tip: maximaal 5 weken, binnen 6 maanden, pas na de eerste week, met een UWV-uitkering van maximaal 70% van het dagloon en van het maximumdagloon (Rijksoverheid, „Geboorteverlof voor partners”, 21 december 2026). Bijzonder verlof: geen algemene wet, wel cao’s; het kort verzuimverlof van WAZO art. 4:1 dekt „zeer bijzondere persoonlijke omstandigheden”, zoals een overlijden in de familie: daarom zegt de tip „often” en het advies „ask”. Feestdagen: er is in Nederland geen wettelijk recht op een vrije dag op een feestdag; cao’s regelen het vaak (rijksoverheid.nl, „feestdagen”).
 
 **Zeg het zo (Nederlands):** „Mijn vrouw krijgt een baby. Hoe vraag ik geboorteverlof aan?” — *My wife is having a baby. How do I ask for birth leave?*
 
@@ -2375,11 +2377,11 @@ ______________________________________________________________
 
 **Uitleg bij het gesprekje (`c.special.a.why`):** „Gefeliciteerd met je baby! Neem je geboorteverlof?” → „Ja, de eerste week ben ik thuis.”: Asked about birth leave: yes, and when.
 
-**⚠ Getallen en termijnen:** 1 week of birth leave; in the first 4 weeks.
+**⚠ Getallen en termijnen:** 1 week of birth leave; in the first 4 weeks; up to 5 extra weeks; within 6 months; at most 70%.
 
 **Onze eigen vraag hierbij:**
 - „1 week of birth leave with pay”: goed genoeg voor „eenmaal de wekelijkse arbeidsduur”?
-- Moeten we het aanvullend geboorteverlof (vijf weken, 70% via UWV) noemen?
+- Is „UWV pays at most 70% of your wage” goed genoeg voor „maximaal 70% van het dagloon, en van het maximumdagloon”?
 - Moet de tip het kort verzuimverlof bij een overlijden noemen, in plaats van alleen de cao?
 
 **Oordeel deskundige:**

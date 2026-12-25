@@ -573,7 +573,7 @@ const t: CultureTranslation = {
     'c.cv.o3': 'Daha iyi görünmek için diploman olduğunu yazarsın.',
     'c.cv.w': 'İş deneyimi önemlidir, yurt dışındaki de. Dürüst olmak önemlidir: işverenler bunu kontrol edebilir.',
     'c.interview': 'İş görüşmesi',
-    'c.interview.b': 'Zamanında gel: 5-10 dakika erken. Kibarca selam ver ve kişinin yüzüne bak. Neler yapabildiğini kısaca anlat. Senin de soru sorman normal ve olumludur, örneğin çalışma saatleri, iş veya eğitim hakkında. Sonunda ne zaman haber alacağını sorabilirsin. Hâlâ Hollandaca öğrendiğini söylemek sorun değil. İşveren sana dinini, hamilelik durumunu veya sağlığını soramaz. Cevap vermek zorunda değilsin: kibarca cevap vermemeyi tercih ettiğini söyleyebilirsin.',
+    'c.interview.b': 'Zamanında gel: 5-10 dakika erken. Kibarca selam ver ve kişinin yüzüne bak. Neler yapabildiğini kısaca anlat. Senin de soru sorman normal ve olumludur, örneğin çalışma saatleri, iş veya eğitim hakkında. Sonunda ne zaman haber alacağını sorabilirsin. Hâlâ Hollandaca öğrendiğini söylemek sorun değil. İşveren sana dinini, hamilelik durumunu veya sağlığını soramaz. Cevap vermek zorunda değilsin: kibarca cevap vermemeyi tercih ettiğini söyleyebilirsin. Sağlığın nedeniyle bu işin bir kısmını yapamıyor musun? O zaman bunu söylemen gerekir.', // nieuw, nalezen
     'c.interview.p': 'Ben de bir şey sorabilir miyim? İş haftada kaç saat?',
     'c.interview.s': 'Görüşmenin sonunda işveren soruyor: “Heb je nog vragen?” Ne yaparsın?',
     'c.interview.o1': 'Çalışma saatleri veya eğitim hakkında bir soru sorarsın.', // nagelezen (2e lezing) // nagelezen AI 22 nov
@@ -630,7 +630,7 @@ const t: CultureTranslation = {
     'c.payslip.o3': 'Bir ay beklersin: bir sonraki bordroda düzelir.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.payslip.w': 'Maaş bordrosunda hatalar olur. Bunu sormak normaldir ve senin hakkındır. Tarih ve saatlerle ilgili kendi notların çok yardımcı olur.',
     'c.extra': 'Tatil parası ve asgari ücret',
-    'c.extra.b': 'Tatil parası (vakantiegeld) alırsın: brüt maaşının en az %8’i. Çoğu işveren bunu yılda bir kez, mayıs veya haziranda öder. Maaşın asla yasal asgari ücretten (minimumloon) düşük olamaz; 21 yaşından küçükler için asgari ücret daha düşüktür. Miktar her yıl değişir: rijksoverheid.nl sitesinden kontrol et. Bir cao çoğu zaman fazla mesai veya gece çalışması için ek ücret verir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.',
+    'c.extra.b': 'Tatil parası (vakantiegeld) alırsın: brüt maaşının en az %8’i. Çoğu işveren bunu yılda bir kez, mayıs veya haziranda öder. Maaşın asla yasal asgari ücretten (minimumloon) düşük olamaz; 21 yaşından küçükler için asgari ücret daha düşüktür. Miktar her yıl ocak ve temmuz aylarında değişir: rijksoverheid.nl sitesinden kontrol et. Bir cao çoğu zaman fazla mesai veya gece çalışması için ek ücret verir. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.', // nieuw, nalezen
     'c.extra.p': 'Tatil paramı ne zaman alırım?',
     'c.extra.s': 'Bir iş arkadaşın diyor ki: “Mayısta patrondan ekstra para alırsın.” Bu nedir?',
     'c.extra.o1': 'Tatil parası: brüt maaşının en az %8’i.',
@@ -4680,7 +4680,7 @@ const t: CultureTranslation = {
     'c.holiday.o3': "Onları unutursun: artık gittiler.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.holiday.w': "İzin günleri dinlenmek içindir ve süreleri dolabilir. Zamanında sorarsan onları hâlâ planlayabilirsin.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special': "Bir düğün, bir cenaze, bir bebek", // nieuw, nalezen // nagelezen AI 28 nov
-    'c.special.b': "Bebeğin doğdu mu ve sen partner misin? O zaman ilk 4 hafta içinde ücretli 1 hafta doğum izni alırsın. Cao’n çoğu zaman düğünün için ya da ailende bir cenaze için özel izin (bijzonder verlof) verir. Noel gibi resmî tatiller: hiçbir yasa izinli olduğunu söylemez. İzinli olup olmadığını ya da ek ücret alıp almadığını sözleşmen ya da cao’n söyler. İzin günlerini zamanında iste. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.special.b': "Bebeğin doğdu mu ve sen partner misin? O zaman ilk 4 hafta içinde ücretli 1 hafta doğum izni alırsın. Ondan sonra, doğumdan sonraki 6 ay içinde 5 haftaya kadar ek izin alabilirsin. O zaman UWV ücretinin en fazla %70’ini öder. Cao’n çoğu zaman düğünün için ya da ailende bir cenaze için özel izin (bijzonder verlof) verir. Noel gibi resmî tatiller: hiçbir yasa izinli olduğunu söylemez. İzinli olup olmadığını ya da ek ücret alıp almadığını sözleşmen ya da cao’n söyler. İzin günlerini zamanında iste. Genel bilgi. Kendi durumun için işverenine, sendikaya veya Juridisch Loket’e sor.", // nieuw, nalezen
     'c.special.p': "Eşim bebek bekliyor. Doğum iznini nasıl isterim?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.s': "Baban yurt dışında vefat etti. Cenazeye gitmek istiyorsun. Ne yaparsın?", // nieuw, nalezen // nagelezen AI 28 nov
     'c.special.o1': "İşverenine söyler ve hangi izni alabileceğini sorarsın.", // nieuw, nalezen // nagelezen AI 28 nov

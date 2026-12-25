@@ -123,6 +123,7 @@ export const buildUnit: RuleUnit = {
             'Kijk vlak voor je begint: wat kan er misgaan?',
             'Loop nooit onder een hangende last.',
             'Boven 2,5 meter moet er bescherming tegen vallen zijn.',
+            'Kun je op een lagere plek gevaarlijk vallen? Dan daar ook.',
             'Zie je gevaar? Begin niet, en meld het.',
           ],
           rule: 'geschreven',
@@ -138,14 +139,15 @@ export const buildUnit: RuleUnit = {
           ],
           why: 'Een hangende last kan vallen of zwaaien.', whyMore: 'Loop er nooit onder. Een paar minuten omlopen is altijd beter.',
         },
-        // ⚖️ check: Boven 2,5 meter ⚖️ is er valgevaar.
+        // ⚖️ check: Boven 2,5 meter ⚖️ is er valgevaar. Lager ook, als er een risico is om te vallen
+        //   (arboportaal.nl "Werken op hoogte", gelezen op 25-12-2026).
         // ⚖️ check: Dan moet je werkgever zorgen voor bescherming ⚖️.
         {
           kind: 'truefalse',
           id: 'r.l.build.2.tf1',
           statement: 'Werk je hoger dan 2,5 meter? Dan moet er bescherming tegen vallen zijn.',
           answer: true,
-          why: 'Boven 2,5 meter is er valgevaar. Dan moet je werkgever zorgen voor bescherming.', whyMore: 'Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.',
+          why: 'Boven 2,5 meter is er valgevaar. Dan moet je werkgever zorgen voor bescherming.', whyMore: 'Kun je lager ook gevaarlijk vallen? Dan moet er daar ook bescherming zijn. Bijvoorbeeld een leuning of een harnas. Is die er niet? Ga dan niet verder, en zeg het meteen.',
         },
         {
           kind: 'whatdo',

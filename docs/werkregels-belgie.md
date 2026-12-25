@@ -187,7 +187,7 @@ deze sessies niet te openen.
 | zoeken | werk.nl, uitzendbureau, Juridisch Loket | VDAB, interimkantoor (geen kosten voor de werkzoekende), Unia bij discriminatie, cao nr. 38 | vdab.be, unia.be, werk.belgie.be |
 | start | BSN, "je" tegen de baas | rijksregisternummer, eID, vaker "u" | ibz.rrn.fgov.be, vlaanderen.be |
 | afronden | | geldt ook | |
-| contract | BW, proeftijd, ketenregeling, oproepcontract, zzp | Arbeidsovereenkomstenwet 1978, geen proeftijd (eenheidsstatuut), interim met dagcontracten, variabel uurrooster, zelfstandige (KBO), duaal leren | werk.belgie.be, federgon.be |
+| contract | BW, proeftijd, ketenregeling, oproepcontract, zzp | Arbeidsovereenkomstenwet 1978, geen proeftijd (eenheidsstatuut), behalve de eerste 3 werkdagen bij interimwerk en een studentenjob, interim met dagcontracten, variabel uurrooster, zelfstandige (KBO), duaal leren | werk.belgie.be, federgon.be |
 | stage | POK, SBB, bpv-begeleider | stageovereenkomst, overeenkomst alternerende opleiding, mentor, CLB | vlaanderen.be/duaal-leren, syntra.be |
 | **loon** ✅ | loonstrook, loonheffing, 8% vakantiegeld | loonbrief, RSZ 13,07% en bedrijfsvoorheffing, paritair comité en barema, maaltijdcheques, vakantiegeld via werkgever (bediende) of vakantiekas (arbeider), eindejaarspremie, overuren +50/100% | securex.be, hetacv.be, partena-professional.be, socialsecurity.be |
 | rekenen | som met 8% vakantiegeld | andere som (bijvoorbeeld overloon), uurrooster | werk.belgie.be |
@@ -244,7 +244,7 @@ de eerste keer uit in de les.
 | uitzendbureau | interimkantoor |
 | uitzendkracht | interimkracht, uitzendkracht |
 | rooster | uurrooster |
-| proeftijd | (bestaat niet meer) |
+| proeftijd | (bestaat niet meer; alleen de eerste 3 werkdagen bij interim en studentenjob) |
 | opzegtermijn | opzegtermijn, opzegvergoeding |
 | ontslagbrief, WW-papieren | C4 |
 | WW, UWV | werkloosheidsuitkering, RVA, uitbetaling via vakbond of HVW |
