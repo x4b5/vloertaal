@@ -1,3 +1,4 @@
+import { voordeurOpen } from './echt/bijmensen';
 import { kamerdeur } from './echt/vakdingen';
 import { Biljet } from './echt/biljet';
 import { paalHoog } from './echt/handdingen';
@@ -131,9 +132,7 @@ export default {
     'w.welkom': () => (
     <g>
       {/* The front door wide open, warm light inside, and Jada in it who waves (24 December 2026) */}
-      <path d="M16 120V12Q16 8 20 8H74Q78 8 78 12V120Z" fill={PAL.paperShade} />
-      <rect x="22" y="14" width="50" height="106" fill={PAL.yellowLight} />
-      <path d="M22 14L6 20V120H22Z" fill={PAL.blue} />
+      <g transform="translate(152 -7) scale(-1.28 1.2)">{voordeurOpen()}</g>
       <Bust who="jada" x={48} y={122} scale={0.68} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 94, y: 72, rotate: 12, scale: 0.6, elbow: [88, 104] }]} />
       <Motion x={104} y={30} dir={-60} spread={80} n={3} len={8} gap={4} width={3.4} color={PAL.sky} />
     </g>

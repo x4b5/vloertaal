@@ -1,3 +1,4 @@
+import { levenslijn } from './echt/figspul4';
 import { koffiepak } from './echt/signaal';
 import { Rook } from './echt/rook';
 import { machine as Machine } from './echt/apparaten';
@@ -48,13 +49,7 @@ export default {
   'w.valbeveiliging': () => (
     <g>
       {/* Lifeline with anchors */}
-      <rect x="10" y="10" width="7" height="14" rx="2" fill={PAL.slate} />
-      <rect x="103" y="10" width="7" height="14" rx="2" fill={PAL.slate} />
-      <path d="M14 15H106" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Lanyard from the back of the harness up to the line */}
-      <path d="M78 96Q90 70 88 18" fill="none" stroke={PAL.red} strokeWidth="4.5" strokeLinecap="round" />
-      <rect x="84" y="50" width="10" height="16" rx="3" fill={PAL.redShade} transform="rotate(4 89 58)" />
-      <ellipse cx="88" cy="19" rx="4.5" ry="7" fill="none" stroke={PAL.slate} strokeWidth="3" />
+      {levenslijn()}
       <Bust who="bram" x={54} y={122} scale={0.7} expr="neutral" />
       {/* Harness straps over the vest (in the bust's own coordinates) */}
       <g transform="translate(54 122) scale(0.7) translate(-60 -134)">

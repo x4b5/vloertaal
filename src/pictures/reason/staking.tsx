@@ -1,3 +1,5 @@
+import { fabriek } from '../echt/plekken';
+import { fabriekshek } from '../echt/figspul4';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
@@ -20,15 +22,8 @@ export default {
   'w.staking': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The factory and its closed gate */}
-      <path d="M4 40L24 28V40L44 28V40L64 28V40H116V96H4Z" fill={PAL.steel} />
-      <rect x="90" y="12" width="10" height="28" fill={PAL.slate} />
-      <rect x="10" y="44" width="100" height="52" fill={PAL.slate} />
-      <path d="M18 44V96M30 44V96M42 44V96M54 44V96M66 44V96M78 44V96M90 44V96M102 44V96" stroke={PAL.steel} strokeWidth="3" />
-      <path d="M10 56H110" stroke={PAL.steel} strokeWidth="3" />
-      {/* The chain and padlock in the middle */}
-      <path d="M50 64Q60 72 70 64" fill="none" stroke={PAL.mist} strokeWidth="2.6" strokeDasharray="3 2" />
-      <path d="M56 70V66Q56 62 60 62Q64 62 64 66V70" fill="none" stroke={PAL.mist} strokeWidth="2.4" />
-      <rect x="54" y="69" width="12" height="10" rx="1.6" fill={PAL.yellow} />
+      <g transform="translate(8 -7) scale(.92)">{fabriek()}</g>
+      {fabriekshek()}
       {/* The strikers with their signs */}
       {sign(39, 98, -4)}
       {sign(81, 98, 4)}

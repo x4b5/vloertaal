@@ -1,3 +1,4 @@
+import { kapstokrail } from '../echt/figspul4';
 import { gymtas } from '../echt/figspul3';
 import { boom } from '../echt/groen';
 import { schoolbus } from '../echt/voertuigen';
@@ -103,14 +104,7 @@ export default {
   'w.studiedag': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The coat rail with the empty hooks and the coloured name tags */}
-      <rect x="10" y="12" width="100" height="8" rx="2" fill={PAL.wood} />
-      <rect x="10" y="17" width="100" height="3" fill={PAL.woodShade} />
-      {[20, 40, 60, 80, 100].map((hx, i) => (
-        <g key={hx}>
-          <rect x={hx - 5} y="5" width="10" height="6" rx="1" fill={[PAL.red, PAL.leaf, PAL.orange, PAL.purpleLight, PAL.sky][i]} />
-          <path d={`M${hx} 19V27Q${hx} 31 ${hx + 4} 30`} fill="none" stroke={PAL.steel} strokeWidth="3" />
-        </g>
-      ))}
+      {kapstokrail()}
       <g transform="translate(-11 -19) scale(1.18)">
         {/* The two teachers */}
         <Bust who="henk" x={36} y={100} scale={0.52} expr="thinking" bold />

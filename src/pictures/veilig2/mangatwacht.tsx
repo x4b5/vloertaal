@@ -1,3 +1,4 @@
+import { putladder } from '../echt/figspul4';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
@@ -18,10 +19,7 @@ export default {
         <path d="M18 59H24M18 63H24" stroke={PAL.slate} strokeWidth="1.6" />
       </> }]} />
       {/* The manhole and the ladder sticking out of it */}
-      <ellipse cx="88" cy="96" rx="24" ry="10" fill={PAL.steel} />
-      <ellipse cx="88" cy="96" rx="18" ry="6.5" fill="#141a1f" />
-      <path d="M82 98V76M94 98V76" stroke={PAL.mist} strokeWidth="3" />
-      <path d="M82 82H94M82 90H94" stroke={PAL.mist} strokeWidth="2.4" />
+      {putladder()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;
