@@ -1,4 +1,6 @@
+import type { JSX } from 'react';
 import { blok, plane, teken, vak, type Teken } from './teken';
+import { appel, brood, melk } from './eten';
 import { kijk, voor, zij, type Plek } from './ruimte';
 import { stang, vel, wiel } from './bouw';
 
@@ -63,14 +65,17 @@ export const telefoon = teken('smartphone', (p) => {
 export const slot = teken('fietsslot', (p) => {
   p.grond(238, 432, 214, 24);
   const r: Plek = (x, y, z) => [x + y * 0.34, 440 - z - y * 0.12];
-  // Rear wheel with a bit of the frame, a chain lock through both
+  // The chain goes through the wheel: behind the spokes and the tyre, and back over the front of them
+  const ketting = (d: string) => p.l(d, '#101418', 32).l(d, '#30383f', 23, { t: 'translate(-2 -2)' }).l(d, '#75818a', 6, { t: 'translate(-5 -7)', o: 0.7 }).l(d, '#0c0f12', 32, { dash: '2.5 9', cap: 'butt', o: 0.55 });
+  ketting('M262 236C300 206 366 214 398 262C416 292 412 328 396 356');
   p.l('M190 236L330 60M190 236L452 250', '#173f63', 24).l('M190 236L330 60M190 236L452 250', '#2f78c0', 16, { t: 'translate(-2 -2)' }).l('M190 236L330 60M190 236L452 250', '#9cc7ea', 4, { t: 'translate(-5 -5)', o: 0.8 });
   wiel(p, r, 184, 0, 206, 176, { spaken: 24, dik: 34, band: 24 });
   p.l('M212 236L340 66', '#173f63', 15).l('M212 236L340 66', '#3b86cf', 9, { t: 'translate(-1.5 -1.5)' });
-  // The chain in its sleeve
-  const lus = 'M286 356C250 330 222 292 240 262C262 230 318 238 352 268C392 304 398 340 364 360';
-  p.l(lus, '#0a0d10', 38, { o: 0.35, t: 'translate(6 9)' }).l(lus, '#14181c', 34).l(lus, '#30383f', 24, { t: 'translate(-2 -3)' }).l(lus, '#6a757d', 6, { t: 'translate(-6 -8)', o: 0.7 });
-  p.l(lus, '#0c0f12', 34, { dash: '2.5 9', cap: 'butt', o: 0.55 });
+  // Out between the spokes, over the rim and the tyre, down to the lock
+  const voorlangs = 'M262 236C232 262 236 304 268 326C286 340 304 346 316 356';
+  p.l(voorlangs, '#0a0d10', 34, { o: 0.32, t: 'translate(5 9)' });
+  ketting(voorlangs);
+  p.g('translate(26 6)', () => {
   const kast = 'M268 346C272 336 282 332 294 334L374 344C388 346 394 356 392 368L384 418C382 430 372 436 360 434L280 424C266 422 260 412 262 400Z';
   p.p(kast, '#7a5206', { t: 'translate(8 6)' }).v(kast, p.lin(270, 336, 380, 434, [0, '#ffe08a'], [0.3, '#f2bb2c'], [0.7, '#d3920f'], [1, '#935f05']), () => {
     p.p('M262 344L396 360V372L260 356Z', '#fff3c4', { o: 0.7 }).gloed(380, 420, 50, 50, '#5a3a02', 0.5);
@@ -78,6 +83,7 @@ export const slot = teken('fietsslot', (p) => {
   p.e(328, 390, 17, 18, '#5c646a').e(327, 389, 14, 15, p.lin(314, 374, 340, 404, [0, '#f4f6f7'], [1, '#8f9ba2'])).p('M324 380H330V399H324Z', '#15191c');
   // Its key
   p.p('M325 388H331V424H325Z', '#aeb8bd').p('M312 424C312 414 344 414 345 426C347 444 340 456 328 456C316 456 311 442 312 424ZM328 438A6 6 0 1 0 328 450A6 6 0 1 0 328 438Z', p.lin(312, 416, 344, 456, [0, '#4a545c'], [1, '#14191d']));
+  });
 });
 
 export const motor = teken('motorblok', (p) => {
@@ -131,50 +137,78 @@ export const motor = teken('motorblok', (p) => {
   p.e(...r(246, 60, 234), 20, 11, '#14181b').e(r(246, 60, 234)[0], r(246, 60, 234)[1] - 6, 20, 11, '#39424a');
 });
 
+const los = (draw: () => JSX.Element, t: string) => (
+  <g transform={t}>
+    <g transform="scale(4)">{draw()}</g>
+  </g>
+);
 export const kassa = teken('kassapunt', (p) => {
-  // A till as in a shop now: drawer, touch screen, receipt, card reader
-  p.grond(240, 440, 218, 26);
-  const r = kijk(300, 230, 80, { hoek: -30, neer: 24 }, [24, 456, 446]);
-  const top = (z: number, c: string) => vel(p, r, [[0, 0, z], [300, 0, z], [300, 230, z], [0, 230, z]], c);
-  const links = r(0, 0, 0)[0] > r(0, 230, 0)[0];
-  const x = links ? 0 : 300;
-  vel(p, r, [[x, 0, 80], [x, 230, 80], [x, 230, 0], [x, 0, 0]], p.vol('#2c343a', ...r(x, 0, 80), ...r(x, 230, 0)));
-  vel(p, r, [[0, 0, 80], [300, 0, 80], [300, 0, 0], [0, 0, 0]], p.lin(...r(0, 0, 80), ...r(0, 0, 0), [0, '#59656d'], [0.3, '#414c54'], [1, '#252d33']));
-  top(80, p.lin(...r(0, 230, 80), ...r(300, 0, 80), [0, '#7d8a92'], [1, '#4d5962']));
-  p.op(zij(r, 80), () => {
-    p.l('M8 14H292V70H8Z', '#151a1e', 3).e(150, 46, 11, 11, '#d5dcdf').e(150, 46, 8, 8, '#8f9aa0').p(blok(148, 41, 4, 10), '#1c2226').l('M10 17H290', '#8b979f', 1.6);
+  // The checkout of a supermarket: the belt with the shopping, the scanner, the screen, the card reader
+  p.grond(240, 446, 226, 24);
+  const r = kijk(420, 170, 170, { hoek: 28, neer: 24 }, [12, 468, 448]);
+  const H = 170;
+  const vlak = (x0: number, x1: number, y0: number, y1: number, z: number, c: string) => vel(p, r, [[x0, y0, z], [x1, y0, z], [x1, y1, z], [x0, y1, z]], c);
+  // The counter: wood panels with a steel kick plate and a bumper
+  vel(p, r, [[0, 0, H], [420, 0, H], [420, 0, 0], [0, 0, 0]], p.lin(...r(0, 0, H), ...r(420, 0, 0), [0, '#e9eef0'], [0.6, '#cdd6da'], [1, '#aab6bc']));
+  vel(p, r, [[420, 0, H], [420, 170, H], [420, 170, 0], [420, 0, 0]], p.lin(...r(420, 0, H), ...r(420, 170, 0), [0, '#93a1a9'], [1, '#62717a']));
+  p.op(zij(r, H), () => {
+    p.p(blok(0, 26, 420, 92), p.lin(0, 26, 0, 118, [0, '#c98f55'], [1, '#a8713c']));
+    p.l('M0 46C120 40 260 54 420 44M0 72C160 80 280 64 420 74M0 98C120 92 300 104 420 96', '#8a5828', 1.6, { o: 0.5 });
+    for (const x of [140, 280]) p.l(`M${x} 26V118`, '#7a4c20', 2.4);
+    p.p(blok(0, 118, 420, 9), '#3b464d').p(blok(0, 150, 420, 20), '#59666e').l('M0 28H420', '#f3dcbc', 2, { o: 0.7 });
   });
-  // Foot and screen
-  stang(p, r, [[80, 150, 80], [80, 160, 132]], 34, '#59656d');
-  const s = plane([34, 64], [290, 36], [302, 236], [62, 272]);
-  const k = (d: number) => (u: number, q: number): [number, number] => [s(u / 260, q / 200)[0] - d, s(u / 260, q / 200)[1] + d * 0.35];
-  const om = blok(0, 0, 260, 200, 12);
-  for (const d of [16, 11, 6]) p.op(k(d), () => p.p(om, d === 16 ? '#1b2126' : '#333d44'));
-  p.op(k(0), () => {
-    p.p(om, p.lin(0, 0, 260, 200, [0, '#515d65'], [0.3, '#20272c'], [1, '#12171a']));
-    p.p(blok(10, 10, 240, 180, 4), '#eef3f5').p(blok(10, 10, 240, 24, 4), '#2b6a9e');
-    const kleur = ['#e59a3c', '#d65a4a', '#5aa35a', '#4a8fc4', '#b07cc0', '#d8b43a', '#6fb7a8', '#c98a5a', '#8a9aa4'];
-    kleur.forEach((c, i) => p.p(blok(18 + (i % 3) * 44, 42 + Math.floor(i / 3) * 48, 38, 42, 5), p.vol(c, 0, 42 + Math.floor(i / 3) * 48, 0, 84 + Math.floor(i / 3) * 48, 0.4)));
-    ['Brood', 'Melk', 'Kaas'].forEach((t, i) => p.text(158, 54 + i * 18, 11, t, '#3a464d', {}, 'start').text(242, 54 + i * 18, 11, ['2,40', '1,35', '5,20'][i], '#3a464d', {}, 'end'));
-    p.l('M156 100H243', '#9aa8af', 1.5).text(158, 122, 14, 'Totaal', '#1c242a', {}, 'start').text(242, 122, 16, '8,95', '#1c242a', {}, 'end');
-    p.p(blok(156, 144, 88, 38, 6), p.vol('#2f9152', 0, 144, 0, 182, 0.6)).text(200, 169, 17, 'Betaal', '#ffffff');
-    p.p('M10 10H120L60 190H10Z', '#ffffff', { o: 0.12 });
-  });
-  // Printer with the receipt curling out
-  const doos = (x0: number, y0: number, w: number, b: number, h: number) => {
-    vel(p, r, [[x0, y0, 80], [x0 + w, y0, 80], [x0 + w, y0, 80 + h], [x0, y0, 80 + h]], p.lin(...r(x0, y0, 80 + h), ...r(x0, y0, 80), [0, '#4d5860'], [1, '#262d32']));
-    const z = links ? x0 : x0 + w;
-    vel(p, r, [[z, y0, 80], [z, y0 + b, 80], [z, y0 + b, 80 + h], [z, y0, 80 + h]], '#1c2226');
-    vel(p, r, [[x0, y0, 80 + h], [x0 + w, y0, 80 + h], [x0 + w, y0 + b, 80 + h], [x0, y0 + b, 80 + h]], '#6b7780');
+  p.op(voor(r, H, 420), () => p.p(blok(0, 26, 170, 92), '#855527').p(blok(0, 118, 170, 9), '#2c353a').p(blok(0, 150, 170, 20), '#404b52'));
+  vlak(0, 420, 0, 170, H, p.lin(...r(0, 170, H), ...r(420, 0, H), [0, '#f7f9fa'], [1, '#c4ced3']));
+  // The belt, with its steel edges and the end where it goes down
+  vlak(6, 244, 18, 128, H, '#8e9aa1');
+  vlak(10, 236, 26, 120, H, p.lin(...r(10, 120, H), ...r(236, 26, H), [0, '#3f494f'], [1, '#1c2226']));
+  for (let x = 28; x < 236; x += 20) stang(p, r, [[x, 28, H], [x, 118, H]], 1.6, '#4c575e');
+  // The scanner: a dark glass plate in steel, with its red light
+  vlak(254, 322, 24, 122, H, p.lin(...r(254, 122, H), ...r(322, 24, H), [0, '#e2e8ea'], [1, '#97a4ab']));
+  vlak(263, 313, 36, 110, H, '#15191d');
+  vel(p, r, [[266, 40, H], [288, 40, H], [276, 106, H], [266, 106, H]], '#5d7280', 0.55);
+  stang(p, r, [[270, 73, H], [306, 73, H]], 4, '#e0322c');
+  stang(p, r, [[288, 46, H], [288, 100, H]], 3, '#e0322c');
+  // Shopping on the belt
+  const zet = (draw: () => JSX.Element, x: number, y: number, k: number) => {
+    const [a, b] = r(x, y, H);
+    p.gloed(a, b, 70 * k * 2.2, 26 * k * 2.2, '#000000', 0.5);
+    p.los(los(draw, `translate(${Math.round(a - 240 * k)} ${Math.round(b - 408 * k)}) scale(${k})`));
   };
-  doos(222, 120, 70, 80, 56);
-  const [bx, by] = r(257, 156, 136);
-  p.v(`M${bx - 27} ${by}C${bx - 30} ${by - 50} ${bx - 26} ${by - 84} ${bx - 6} ${by - 108}L${bx + 46} ${by - 104}C${bx + 28} ${by - 80} ${bx + 26} ${by - 46} ${bx + 28} ${by + 3}Z`, p.lin(0, by - 108, 0, by, [0, '#cfd8dc'], [0.3, '#ffffff'], [1, '#e3e9eb']), () => {
-    for (let i = 0; i < 6; i++) p.l(`M${bx - 18} ${by - 14 - i * 12}L${bx + (i % 2 ? 4 : 0)} ${by - 13 - i * 12}M${bx + 10} ${by - 13 - i * 12}L${bx + 18} ${by - 12 - i * 12}`, '#5b6970', 2.6);
+  zet(melk, 46, 92, 0.3);
+  zet(brood, 128, 84, 0.28);
+  zet(appel, 196, 66, 0.15);
+  zet(appel, 216, 88, 0.15);
+  // The screen on its arm, turned to the cashier's side
+  stang(p, r, [[356, 146, H], [356, 146, H + 66]], 13, '#59656d');
+  const [sx, sy] = r(356, 140, H + 64);
+  const m = plane([sx - 74, sy - 108], [sx + 62, sy - 92], [sx + 58, sy + 4], [sx - 70, sy - 2]);
+  const naast = (d: number) => (u: number, q: number): [number, number] => [m(u / 260, q / 190)[0] + d, m(u / 260, q / 190)[1] + d * 0.2];
+  const om = blok(0, 0, 260, 190, 14);
+  for (const d of [9, 6, 3]) p.op(naast(d), () => p.p(om, d === 9 ? '#12171a' : '#3a454c'));
+  p.op(naast(0), () => {
+    p.p(om, '#1c2328').p(blok(11, 11, 238, 168, 4), '#f1f5f6').p(blok(11, 11, 238, 28, 4), '#2b6a9e');
+    ['#e59a3c', '#d65a4a', '#5aa35a', '#4a8fc4', '#b07cc0', '#d8b43a'].forEach((c, i) => p.p(blok(20 + (i % 2) * 46, 48 + Math.floor(i / 2) * 43, 40, 37, 6), p.vol(c, 0, 48 + Math.floor(i / 2) * 43, 0, 85 + Math.floor(i / 2) * 43, 0.4)));
+    p.l('M126 58H190M126 78H178M126 98H186M218 58H238M218 78H238M218 98H238', '#8a979e', 6);
+    p.text(182, 142, 34, '8,95', '#1c242a').p(blok(124, 150, 116, 23, 5), '#2f9152');
+    p.p('M11 11H120L70 179H11Z', '#ffffff', { o: 0.14 });
   });
-  // Card reader on the near edge
-  p.g('translate(300 296) rotate(8)', () => {
-    p.p(blok(5, 7, 74, 104, 12), '#0f1417').p(blok(0, 0, 74, 104, 12), p.lin(0, 0, 74, 104, [0, '#5f6c75'], [1, '#232b31'])).p(blok(9, 9, 56, 32, 4), '#bfe0c6').text(37, 30, 13, '8,95', '#1d3a26');
+  // The receipt out of its printer
+  const doos = (x0: number, x1: number, y0: number, y1: number, h: number) => {
+    vel(p, r, [[x0, y0, H + h], [x1, y0, H + h], [x1, y0, H], [x0, y0, H]], p.lin(...r(x0, y0, H + h), ...r(x0, y0, H), [0, '#525e66'], [1, '#262e33']));
+    vel(p, r, [[x1, y0, H + h], [x1, y1, H + h], [x1, y1, H], [x1, y0, H]], '#1a2024');
+    vlak(x0, x1, y0, y1, H + h, '#6b7780');
+  };
+  doos(376, 414, 78, 130, 32);
+  const [bx, by] = r(395, 104, H + 32);
+  p.v(`M${bx - 14} ${by}C${bx - 16} ${by - 24} ${bx - 13} ${by - 42} ${bx - 4} ${by - 54}L${bx + 24} ${by - 50}C${bx + 14} ${by - 38} ${bx + 13} ${by - 22} ${bx + 14} ${by + 3}Z`, p.lin(0, by - 54, 0, by, [0, '#cfd8dc'], [0.3, '#ffffff'], [1, '#e3e9eb']), () => {
+    for (let i = 0; i < 4; i++) p.l(`M${bx - 9} ${by - 8 - i * 9}L${bx + 7} ${by - 7 - i * 9}`, '#7c8a92', 2);
+  });
+  // The card reader on its stand
+  stang(p, r, [[360, 26, H], [360, 26, H + 20]], 9, '#59656d');
+  const [kx, ky] = r(360, 26, H + 20);
+  p.g(`translate(${Math.round(kx - 22)} ${Math.round(ky - 50)}) rotate(8) scale(.62)`, () => {
+    p.p(blok(5, 6, 74, 104, 12), '#0f1417').p(blok(0, 0, 74, 104, 12), p.lin(0, 0, 74, 104, [0, '#66737c'], [1, '#232b31'])).p(blok(9, 9, 56, 32, 4), '#bfe0c6').l('M18 26L30 34L54 16', '#2f9152', 6);
     for (let i = 0; i < 12; i++) p.p(blok(10 + (i % 3) * 19, 48 + Math.floor(i / 3) * 13, 16, 9.5, 3), i === 9 ? '#d0443c' : i === 11 ? '#3c9a55' : '#dfe5e8');
   });
 });

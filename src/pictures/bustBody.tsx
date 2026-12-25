@@ -1,6 +1,6 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { crease, dark, line, tube, type Profile } from './leven/vorm';
+import { crease, line, plooi, rand, tube, type Profile } from './leven/vorm';
 import { BUST, BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
 
 // Out of the kit (./kit.tsx) since 4 November 2026: the cast's head is app code, and the kit stays
@@ -155,7 +155,7 @@ export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 's
       {!lit && <path d={bare ? 'M28 98.6C23.4 100.6 20.8 104 19.8 109L17.6 122.2L22.4 123.7C22.6 114 23.6 106 28 98.6Z' : 'M28 98.6C23.4 100.6 20.8 104 19.8 109C18.4 116 18.6 124 16.6 142H22.4C23.6 126 22.6 110 28 98.6Z'} fill={cuff} opacity=".75" />}
       {/* The fold between the arm and the body, and the creases of a sleeve at the elbow */}
       <path d={who === 'bram' ? 'M36 96.6Q32.4 103 33.6 113C34 122 32.6 132 31.4 142' : bare ? 'M33 106Q33 109 33.4 113V122' : 'M33 106C34.2 116 32.8 130 31.4 142'} fill="none" stroke={cuff} strokeWidth="1.4" strokeLinecap="round" />
-      {!bare && <path className="pic-fine" d="M32.6 126.4Q28.4 125.2 25.4 127M32.8 121.6Q29.6 119.6 27.4 120.2" fill="none" stroke={cuff} strokeWidth="1.3" strokeLinecap="round" />}
+      {!bare && <path className="pic-fine" d={plooi([32.8, 127.6], [21.4, 124], 2.4, 1.2) + plooi([33.4, 121], [24, 116], 2, 1) + plooi([18, 130.4], [27.6, 132], 1.8, -0.8) + plooi([34, 107.6], [26.6, 103.4], 1.8, 0.8)} fill={cuff} opacity=".75" />}
     </>
   );
   return (
@@ -272,22 +272,21 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // the elbow. The two halves overlap at the elbow, so a waving forearm stays on the arm.
   const joints: [Pt, Pt, Pt] = [S, E, into];
   const w: Profile = [[0, wS], [0.18, wS * 1.05], [0.47, wE * 0.95], [0.64, wE * 1.02], [1, wW]];
-  const [d0s, d1s] = dark(joints);
   const cloth = bare ? skin[0] : sleeve;
   const sl = Math.min(0.42, (15 * k) / (Math.hypot(E[0] - S[0], E[1] - S[1]) || 1) / 2 + 0.1);
   const wide: Profile = [[0, wS * 1.12], [0.18, wS * 1.16], [0.5, wS * 1.12], [1, wS]];
   const upper = (
     <g>
-      <path d={tube(joints, w, { round: true, t1: 0.62 })} fill={cloth} />
-      <path d={tube(joints, w, { from: d0s, to: d1s, t0: 0.08, t1: 0.62 })} fill={bare ? skin[1] : cuff} opacity=".6" />
+      <path d={tube(joints, w, { round: true, t1: 0.62 })} fill={cloth} className="pic-stil" />
+      {rand(joints, w, bare ? skin[1] : cuff, 0.04, 0.62, 0.7)}
       {bare && <path d={tube(joints, wide, { round: true, t1: sl })} fill={sleeve} />}
-      {bare && <path d={tube(joints, wide, { from: d0s, to: d1s, t0: 0, t1: sl })} fill={cuff} opacity=".7" />}
+      {bare && rand(joints, wide, cuff, 0, sl, 0.75)}
     </g>
   );
   const forearm = (
     <>
       <path d={tube(joints, w, { t0: 0.42 })} fill={cloth} />
-      <path d={tube(joints, w, { from: d0s, to: d1s, t0: 0.42 })} fill={bare ? skin[1] : cuff} opacity=".6" />
+      {rand(joints, w, bare ? skin[1] : cuff, 0.42, 1, 0.7)}
       {!bare && crease(joints, wE, cuff, 1.6 * k + 0.4)}
     </>
   );

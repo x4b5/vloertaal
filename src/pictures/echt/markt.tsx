@@ -51,15 +51,21 @@ function druiven(p: Teken, x: number, y: number): void {
 }
 export const fruit = teken('fruitschaal', (p) => {
   p.grond(240, 430, 176, 26);
-  // The inside of the bowl, behind the fruit
-  p.e(240, 262, 208, 40, p.lin(0, 222, 0, 302, [0, '#7f97a4'], [1, '#c9d6dc']));
-  p.los(klein(appel, 'translate(214 48) scale(.42)'));
-  banaan(p, 'translate(58 92) scale(.98)');
-  sinaasappel(p, 188, 196, 0.86);
-  p.los(klein(appel, 'translate(200 98) scale(.44)'));
-  druiven(p, 366, 226);
-  p.los(klein(appel, 'translate(72 176) scale(.36)'));
-  p.gloed(240, 292, 190, 22, '#0e2230', 0.45);
+  // The inside of the bowl; the fruit lies in it, piled up, its lower half behind the front of the bowl
+  p.e(240, 262, 208, 42, p.lin(0, 220, 0, 304, [0, '#7f97a4'], [1, '#aebfc8']));
+  p.in('M0 0H480V262H448C420 294 340 308 240 308C140 308 60 294 32 262H0Z', () => {
+    p.los(klein(appel, 'translate(238 86) scale(.44)'));
+    sinaasappel(p, 262, 178, 0.84);
+    banaan(p, 'translate(40 128) rotate(8) scale(.98)');
+    p.gloed(230, 268, 170, 40, '#1a1208', 0.5);
+    sinaasappel(p, 112, 246, 0.8);
+    p.gloed(172, 262, 30, 50, '#1a1208', 0.5);
+    p.los(klein(appel, 'translate(120 134) scale(.46)'));
+    p.gloed(296, 266, 26, 46, '#1a1208', 0.5);
+    sinaasappel(p, 398, 262, 0.62);
+    druiven(p, 336, 222);
+    p.gloed(240, 306, 210, 18, '#0e1a22', 0.6);
+  });
   const kom = 'M32 262C60 294 140 308 240 308C340 308 420 294 448 262C446 336 394 392 312 408L306 424C300 434 180 434 174 424L168 408C86 392 34 336 32 262Z';
   p.v(kom, p.lin(32, 0, 448, 0, [0, '#dfeaf0'], [0.2, '#ffffff'], [0.55, '#e4edf1'], [0.85, '#a9bcc6'], [1, '#c5d3da']), () => {
     p.l('M34 284C70 318 150 332 240 332C330 332 410 318 446 284', '#2f6ea6', 9).l('M38 302C76 334 152 348 240 348C328 348 404 334 442 302', '#2f6ea6', 3);
@@ -69,29 +75,45 @@ export const fruit = teken('fruitschaal', (p) => {
   p.l('M32 262C60 294 140 308 240 308C340 308 420 294 448 262', '#ffffff', 5);
 });
 
+/** The same scatter every time. */
+const toeval = (z: number) => () => {
+  z = (z * 16807) % 2147483647;
+  return z / 2147483647;
+};
+const stip = (x: number, y: number, r: number): string => `M${r1(x - r)} ${r1(y)}a${r1(r)} ${r1(r * 0.9)} 0 1 0 ${r1(2 * r)} 0a${r1(r)} ${r1(r * 0.9)} 0 1 0 ${r1(-2 * r)} 0Z`;
 function broccoli(p: Teken): void {
-  p.p('M92 236C108 262 112 300 104 372C102 392 176 394 176 372C170 312 178 268 204 236Z', p.lin(92, 0, 200, 0, [0, '#c9dd95'], [0.45, '#a9c66c'], [1, '#668840']));
-  p.l('M118 300C126 270 118 250 104 232M140 380C142 320 146 280 142 240M162 310C164 276 176 256 192 238', '#7d9c4b', 4, { o: 0.7 });
-  p.e(140, 376, 35, 10, '#d9e8b4').e(140, 376, 24, 6, '#bdd38c');
-  const tros: [number, number, number][] = [[60, 214, 40], [224, 208, 40], [104, 236, 38], [178, 238, 38], [62, 160, 40], [220, 152, 42], [102, 112, 42], [172, 106, 44], [140, 180, 50]];
-  tros.forEach(([x, y, r], i) => {
-    // One floret: a cloud of small buds
-    let d = '';
-    const n = 13;
-    for (let k = 0; k <= n; k++) {
-      const a = (k * 2 * Math.PI) / n + i;
-      const q = r * (0.93 + 0.09 * Math.sin(k * 5 + i * 3));
-      const m = a - Math.PI / n;
-      d += k ? `Q${r1(x + Math.cos(m) * q * 1.24)} ${r1(y + Math.sin(m) * q * 1.2)} ${r1(x + Math.cos(a) * q)} ${r1(y + Math.sin(a) * q)}` : `M${r1(x + Math.cos(a) * q)} ${r1(y + Math.sin(a) * q)}`;
+  const k = toeval(77);
+  // The stalk: cut off below, side shoots that fork into the florets
+  p.p('M106 382C112 344 112 318 100 292C86 270 62 252 46 226L74 214C92 234 108 246 120 250C118 232 112 214 108 198L172 196C168 216 166 236 166 252C182 244 198 230 212 212L238 226C222 252 196 270 184 292C174 318 174 348 180 380C166 392 120 394 106 382Z', p.lin(90, 0, 200, 0, [0, '#c4d78f'], [0.4, '#a3bf68'], [0.8, '#78984a'], [1, '#56763a']));
+  p.l('M122 372C126 336 126 312 114 286M144 376C144 336 142 300 140 262M164 366C160 330 164 306 174 286M118 270C104 258 88 246 74 232M168 268C184 256 200 244 214 230', '#6d8c40', 3.4, { o: 0.5 });
+  p.p('M106 382C112 372 172 370 180 380C172 393 116 394 106 382Z', '#dbe6b8').p('M122 382C130 377 156 376 164 381C156 387 132 388 122 382Z', '#c0d295');
+  p.gloed(142, 236, 84, 30, '#14280f', 0.75);
+  // The florets: uneven heads of tight buds, no two the same; the back ones first
+  const roos: [number, number, number, number][] = [[92, 96, 46, 40], [186, 92, 50, 40], [140, 78, 52, 42], [42, 144, 38, 36], [240, 146, 38, 38], [66, 190, 44, 34], [220, 194, 44, 34], [112, 146, 54, 46], [180, 150, 52, 46], [146, 200, 56, 38]];
+  for (const [cx, cy, rx, ry] of roos) {
+    const punten: Pt[] = [];
+    const n = 15;
+    for (let i = 0; i < n; i++) {
+      const a = (i * 2 * Math.PI) / n;
+      const q = 0.84 + k() * 0.3;
+      // Rounder on top, flatter where the shoots come in
+      punten.push([cx + Math.cos(a) * rx * q, cy + Math.sin(a) * ry * q * (Math.sin(a) > 0 ? 0.8 : 1.08)]);
     }
-    p.v(`${d}Z`, p.rad(x - r * 0.35, y - r * 0.45, r * 1.7, r * 1.7, [0, '#7fb04c'], [0.45, '#3f7d35'], [1, '#17401f']), () => {
-      for (let k = 0; k < 46; k++) {
-        const [a, q] = [k * 2.4, r * 0.155 * Math.sqrt(k)];
-        const licht = Math.cos(a) + Math.sin(a) < 0;
-        p.e(x + q * Math.cos(a), y + q * Math.sin(a), 3.6, 3.1, licht ? '#a5cc6b' : '#1f5128', { o: licht ? 0.6 : 0.5 });
-      }
-    });
-  });
+    const mid = (i: number): Pt => [(punten[i % n][0] + punten[(i + 1) % n][0]) / 2, (punten[i % n][1] + punten[(i + 1) % n][1]) / 2];
+    const om = `M${mid(n - 1).map(r1).join(' ')}${punten.map((q, i) => `Q${q.map(r1).join(' ')} ${mid(i).map(r1).join(' ')}`).join('')}Z`;
+    p.p(om, p.lin(cx - rx * 0.4, cy - ry, cx + rx * 0.5, cy + ry, [0, '#5f8f3c'], [0.4, '#3a6c2f'], [1, '#15351a']));
+    // Little knots of buds: dark between them, light where the sun comes, some at the very edge
+    const laag: string[] = ['', '', '', ''];
+    for (let i = 0; i < 120; i++) {
+      const [a, q] = [k() * 2 * Math.PI, Math.sqrt(k()) * 0.98];
+      const [x, y] = [cx + Math.cos(a) * rx * q, cy + Math.sin(a) * ry * q * (Math.sin(a) > 0 ? 0.8 : 1.08)];
+      const licht = -(Math.cos(a) * 0.5 + Math.sin(a) * 0.9) * q + (k() - 0.5) * 0.7;
+      const r = 2 + k() * 3;
+      laag[licht > 0.45 ? 2 : licht > -0.15 ? 1 : 0] += stip(x, y, r);
+      if (licht > 0.2) laag[3] += stip(x - r * 0.3, y - r * 0.4, r * 0.4);
+    }
+    ['#1b4320', '#47793a', '#76a24b', '#b4cd78'].forEach((c, i) => p.p(laag[i], c, { o: [0.75, 0.85, 0.8, 0.75][i] }));
+  }
 }
 function paprika(p: Teken, x: number, y: number, s: number): void {
   p.g(`translate(${x} ${y}) scale(${s})`, () => {

@@ -72,7 +72,7 @@ const GROOT = 'translate(58.2 61.3) scale(.217)';
 /** What makes a face someone's own: the brows, the eyes, the lips. */
 export interface Trekken { brow: string; bw: number; iris: string; lip: string; lash?: boolean; older?: boolean; /** A child: a small nose, rounder eyes, no lines in the skin. */ child?: boolean }
 const LOOK: Record<CharacterId, Trekken> = {
-  bram: { brow: '#6b3f22', bw: 2.5, iris: '#4f7a96', lip: '#9a5546' },
+  bram: { brow: '#6b3f22', bw: 2.5, iris: '#4f7a96', lip: '#b87460' },
   amina: { brow: '#2b1d14', bw: 2, iris: '#5c3a22', lip: '#7c3d33', lash: true },
   henk: { brow: '#8b939a', bw: 2.5, iris: '#5f7f8f', lip: '#94523f', older: true },
   jada: { brow: '#1e1512', bw: 2.1, iris: '#4a2d1a', lip: '#54271d', lash: true },
@@ -163,7 +163,7 @@ function Lippen({ m, own, h }: { m: Mond; own: Trekken; h: ReturnType<typeof hui
   const [vorm, tand, tong] = VORM[m];
   return (
     <>
-      <path d={vorm} fill={DONKER} stroke={lip} strokeWidth={r1(5 + vol * 5)} strokeLinejoin="round" />
+      <path d={vorm} fill={DONKER} stroke={lip} strokeWidth={r1(3 + vol * 6)} strokeLinejoin="round" />
       <path d={vorm} fill={DONKER} />
       {tand && <path d={tand} fill="#fcf8f1" />}
       {(m === 'lach' || m === 'pijn' || m === 'tanden') && ln('M18 62V72M27 62V74M36 62V74M45 62V73M53 60V70', '#cdbfb0', 1, 0.7)}
@@ -333,7 +333,7 @@ const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
 /** The hard hat: a raised ridge over the shell and a rim all round (a long peak to one side read as a cap, the owner, 23 December 2026). Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
 export function Helm({ hat = HAT }: { hat?: string[] }) {
   return (
-    <g transform="translate(-3.4 1.3) scale(1.02 1.05)">
+    <g transform="translate(-3.4 -2.6) scale(1.02 1.05)">
       <path d={SHELL_D} fill={hat[0]} />
       <path d="M72 21C79.6 25.4 82.4 34 82 43.6H75Z" fill={hat[1]} />
       <path d={RIDGE_D} fill={hat[0]} />
@@ -354,9 +354,9 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
       <>
         <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill="#6b3f22" />
         {/* A little stubble */}
-        <path d="M44.4 68.6C46.6 76.4 52.4 82 59.6 85.2C63.6 86.9 67.2 86 69.8 83C72.6 79.7 74.5 76 75.3 71.8C72.8 72 72.6 74.6 70.6 77C67 82.6 61 83 56.6 79.6C51.6 77.4 47.4 74 44.4 68.6Z" fill="#6b3f22" opacity=".13" />
+        <path d="M45.6 69.6C47.6 76 52.8 81 59.4 84.4C63.2 86 66.4 85.4 68.8 82.4C70.6 80 71.8 77.4 72.6 74.4C70.4 75.6 69.6 77.6 67.6 79.4C64.4 82 60.4 81.6 56.4 78.6C51.6 76.6 48.2 74 45.6 69.6Z" fill="#6b3f22" opacity=".1" />
         {/* The shadow of the rim on the forehead: the hat sits on the head */}
-        {ln('M45 51.4Q58 54.6 76 51.4', '#7a2f1c', 3.4, 0.22)}
+        {ln('M44.6 47.6Q58 50.8 76.6 47.6', '#7a2f1c', 3.4, 0.22)}
         <Helm />
       </>
     );

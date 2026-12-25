@@ -50,7 +50,8 @@ export function tube(joints: [Pt, Pt, Pt], w: Profile, { from = -1, to = 1, t0 =
     const n: Pt = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l];
     // A shade strip runs out to a point at its upper end
     const e = strip ? strip + (k - strip) * Math.min(1, (t - t0) / 0.22) : k;
-    const off = (e * wAt(w, t)) / 2 + (k > 0 ? calf * Math.max(0, Math.sin((t - 0.5) * 2 * Math.PI)) : 0);
+    // Cloth and skin are never quite even: the edge gives a little along the way, each side its own
+    const off = ((e * wAt(w, t)) / 2) * (1 + 0.045 * Math.sin(t * 21 + k * 1.7)) + (k > 0 ? calf * Math.max(0, Math.sin((t - 0.5) * 2 * Math.PI)) : 0);
     return [at[0] + n[0] * off, at[1] + n[1] * off];
   });
   const L = side(to);
@@ -68,6 +69,26 @@ export const dark = ([p, , s]: [Pt, Pt, Pt]): [number, number] => {
 
 export const fold = (d: string, c: string, w = 0.9) => <path className="pic-fine" d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" />;
 
+/** The shade along the dark side of a limb: a full strip at the edge, running out over a wider, lighter one. */
+export function rand(joints: [Pt, Pt, Pt], w: Profile, c: string, t0 = 0, t1 = 1, o = 0.6) {
+  const [a, b] = dark(joints);
+  return (
+    <>
+      <path d={tube(joints, w, { from: a > 0 ? 0 : a, to: a > 0 ? b : 0, t0, t1 })} fill={c} opacity={o * 0.45} />
+      <path d={tube(joints, w, { from: a > 0 ? 0.5 : a, to: a > 0 ? b : -0.5, t0, t1 })} fill={c} opacity={o * 0.7} />
+    </>
+  );
+}
+
+/** A fold of cloth: a wedge that starts wide at `a` and runs out at `b`, bent by `buig`. */
+export const plooi = (a: Pt, b: Pt, dik: number, buig = 0): string => {
+  const l = dist(a, b) || 1;
+  const n: Pt = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l];
+  const m = mix(a, b, 0.5);
+  const p = (q: Pt, k: number) => `${r1(q[0] + n[0] * k)} ${r1(q[1] + n[1] * k)}`;
+  return `M${p(a, dik / 2)}Q${p(m, buig + dik * 0.4)} ${p(b, 0)}Q${p(m, buig - dik * 0.25)} ${p(a, -dik / 2)}Z`;
+};
+
 /** A crease on the inside of a bend, fanning out. */
 export function crease([p, q, s]: [Pt, Pt, Pt], w: number, c: string, width?: number) {
   const a = mix(q, p, 0.3);
@@ -77,7 +98,8 @@ export function crease([p, q, s]: [Pt, Pt, Pt], w: number, c: string, width?: nu
   if (bend < 0.7) return null;
   const inn: Pt = [(m[0] - q[0]) / bend, (m[1] - q[1]) / bend];
   const e: Pt = [q[0] + inn[0] * (w / 2 + bend * 0.4), q[1] + inn[1] * (w / 2 + bend * 0.4)];
-  const f1 = mix(e, mix(q, p, 0.16), 0.62);
-  const f2 = mix(e, mix(q, s, 0.2), 0.62);
-  return fold(`M${r1(e[0])} ${r1(e[1])}L${r1(f1[0])} ${r1(f1[1])}M${r1(e[0])} ${r1(e[1])}L${r1(f2[0])} ${r1(f2[1])}`, c, width);
+  // Three folds out of the inside of the bend, over the limb: up, across and down
+  const naar = (o: Pt, k: number): Pt => mix(e, o, k);
+  const dik = (width ?? 0.9) * 1.7;
+  return <path className="pic-fine" d={plooi(e, naar(mix(q, p, 0.34), 0.95), dik, dik * 0.5) + plooi(e, naar(q, 0.7), dik * 0.8) + plooi(e, naar(mix(q, s, 0.36), 0.9), dik, -dik * 0.5)} fill={c} opacity=".8" />;
 }

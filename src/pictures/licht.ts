@@ -60,13 +60,15 @@ export function soft(hex: string): string {
   return `url(#${id})`;
 }
 
-function gradient(hex: string): string {
-  const id = `licht-${hex.slice(1)}`;
+/** `stil`: without the light at its top, for a sleeve that lies against a body in the same light (or the shoulder is a ball). */
+function gradient(hex: string, stil = false): string {
+  const id = `licht-${stil ? 'stil-' : ''}${hex.slice(1)}`;
   if (made.has(id)) return id;
   const run = document.createElementNS(NS, 'linearGradient');
   run.id = id;
   for (const [k, v] of [['x1', '.2'], ['y1', '0'], ['x2', '.75'], ['y2', '1']]) run.setAttribute(k, v);
-  lit(hex).forEach((c, i) => {
+  lit(hex).forEach((kleur, i) => {
+    const c = stil && !i ? toward(hex, [255, 250, 235], 0.1) : kleur;
     const stop = document.createElementNS(NS, 'stop');
     stop.setAttribute('offset', ['0', '.45', '1'][i]);
     stop.setAttribute('stop-color', c);
@@ -119,6 +121,6 @@ export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   }
   for (const el of g.querySelectorAll('[fill]')) {
     const fill = plain(el);
-    if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill)})`);
+    if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill, el.classList.contains('pic-stil'))})`);
   }
 }
