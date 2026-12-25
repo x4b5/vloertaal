@@ -1,3 +1,4 @@
+import { landDag, landMiddag, landNacht } from '../echt/maanden';
 import { Thermometer } from '../echt/thermometer';
 import { Zon } from '../echt/vast';
 import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
@@ -20,13 +21,7 @@ import { Kruin, winter } from '../echt/groen';
 import { koken } from '../echt/vuur';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
-const View = ({ sky, land = PAL.leaf, children }: { sky: string; land?: string; children?: ReactNode }) => (
-  <g strokeLinejoin="round" strokeLinecap="round">
-    <rect x="10" y="12" width="100" height="94" rx="4" fill={sky} />
-    {children}
-    <path d="M10 88Q40 80 64 88T110 86V102Q110 106 106 106H14Q10 106 10 102Z" fill={land} />
-  </g>
-);
+const View = ({ land, children }: { land: () => JSX.Element; children?: ReactNode }) => <g strokeLinejoin="round" strokeLinecap="round">{land()}{children}</g>;
 
 const CROWN = [[60, 34, 22], [38, 50, 18], [82, 50, 18], [60, 56, 22]] as const;
 /** The same tree in the four seasons. */
@@ -61,20 +56,17 @@ const Cup = ({ x, y, children }: { x: number; y: number; children?: ReactNode })
 export default {
   // "de dag", "de middag", "de nacht": the same view with the sun low, high, and the moon.
   'w.dag': () => (
-    <View sky={PAL.ice}><Zon x={82} y={42} /><path d="M22 44Q22 36 30 36Q33 28 42 31Q52 30 52 38Q58 44 50 47H28Q22 48 22 44Z" fill={PAL.white} /><House x={44} y={94} w={44} /></View>
+    <View land={landDag}><Zon x={86} y={36} r={12} /><House x={44} y={94} w={44} /></View>
   ),
   // The clock says three: the afternoon.
   'w.middag': () => (
-    <View sky={PAL.yellowShine}>
+    <View land={landMiddag}>
       <Zon x={35} y={41} r={12} />
-      <circle cx="78" cy="56" r="25" fill={PAL.white} stroke={PAL.orange} strokeWidth="6" />
-      <path d="M78 56V39M78 56H90" stroke={PAL.slate} strokeWidth="4.6" /><circle cx="78" cy="56" r="3" fill={PAL.slate} />
+      <Clock cx={76} cy={62} r={25} hour={3} minute={0} rim={PAL.orange} rimShade={PAL.orangeShade} />
     </View>
   ),
   'w.nacht': () => (
-    <View sky={PAL.navyShade} land={PAL.slateDark}>
-      <path d="M88 20A17 17 0 1 0 103 44A15 15 0 0 1 88 20Z" fill={PAL.yellowShine} />
-      {[[24, 26], [44, 20], [58, 36], [22, 50], [100, 64]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2" fill={PAL.yellowShine} />)}
+    <View land={landNacht}>
       <House x={44} y={96} w={48} wall={PAL.slate} wallShade={PAL.slateDark} roof="#1b2329" door="#1b2329" />
       <path d="M70 60H78L70 69H78M83 47H92L83 57H92" fill="none" stroke={PAL.white} strokeWidth="3" />
     </View>

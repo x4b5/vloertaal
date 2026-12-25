@@ -1,3 +1,4 @@
+import { deurNaarBuiten } from './echt/laatste';
 import { dompelkraan } from './echt/spulletjes';
 import { gootsteen, natDoek } from './echt/werktuig';
 import { gordijn } from './echt/ruimtes';
@@ -476,29 +477,7 @@ const pictures: Record<string, () => JSX.Element> = {
   ),
 
   // "buiten": outside — a door stands open onto green grass, a tree and the sun
-  'w.buiten': () => (
-    <g>
-      {/* Wall and doorway with the outdoors in it */}
-      <rect x="10" y="10" width="100" height="96" rx="6" fill={PAL.paperShade} />
-      <rect x="24" y="20" width="50" height="86" fill="#cdeffd" />
-      <circle cx="64" cy="32" r="7" fill={PAL.yellow} />
-      <path d="M24 82Q48 74 74 80V106H24Z" fill={PAL.leaf} />
-      <path d="M24 92Q48 86 74 90V106H24Z" fill={PAL.leafShade} />
-      <rect x="40" y="56" width="5" height="24" rx="2" fill={PAL.wood} />
-      <circle cx="42" cy="50" r="12" fill={PAL.green} />
-      <circle cx="36" cy="56" r="7" fill={PAL.green} />
-      <circle cx="48" cy="56" r="7" fill={PAL.greenShade} />
-      {/* Door frame */}
-      <path d="M22 106V18H76V106" fill="none" stroke={PAL.white} strokeWidth="4" />
-      {/* Door leaf swung open inwards */}
-      <path d="M76 18L100 24V102L76 106Z" fill={PAL.wood} />
-      <path d="M92 22L100 24V102L92 103Z" fill={PAL.cardDark} opacity=".6" />
-      <circle cx="94" cy="64" r="2.8" fill={PAL.slate} />
-    </g>
-  ),
-
-  // "de e-sigaret": the vape — a pod device with a purple liquid window, breathing out a little cloud
-  // On the intro card the vapour cloud puffs out from the mouthpiece (three rounds: vapour keeps coming).
+  'w.buiten': () => deurNaarBuiten(),
   'w.esigaret': () => (
     <g>
       <Ground cx={52} cy={106} rx={20} ry={3.5} />
