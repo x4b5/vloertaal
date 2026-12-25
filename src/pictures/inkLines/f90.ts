@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.aanvullen': '~Yf!~Xrt~X4qwtsvr9s.q*r.q7otUsGqoyustvr9u:r%psLtmqqprlvSsJriuntqomc2r=pta3oqSrHqjrpuktnppnr~Wgpirpuqq~WAsJsovp<q_t',
+  'w.aanvullen': '~Yf!~Xrt~X4qwtsvr9s.q*r.q7otTsJqs;t)r(qsJtnqqprluQsMsZe0r=pta3oqSrHqjrpuktnppnr~Wgpirpuqq~WAsJsovp<q_t',
   'w.binnenkort': '~Yx+vrut0)qupuosUu*q6ssntmtpvqvsutswrv%q0uxxv1q*r~Xxs>o1jzht~WYrPqGt~WkpkollpiqdsLqOrDtkumwnyp&ruiwnrptnzn4n/n5r0tvk ~YT]cvYzrw/r-soqpnrpvjkp',
   'w.groter': '~Y5~X8=s)q!svuq~YCs@puT6osmq~WCpprqpqMrQqOsOrjqnsp%c ~Xt~Yu~Xysttr~X8pvd0osmqRpUsoqqpqPsOqptp4hvp',
   'w.hetzelfde': '~Y&~X<wr00vrwvtxqvoulslppmrnikpnso ~X5~X^vrtvqtpuruqvmvmrmmpnsounwpts ~Xz~YV8r3wuwr52t1vyxuyr4n3jyjvhtq0nwiuZpUsmpmkqasNqMvmwq ~Y[~YV+s3vvwq42t1wyxtys4n4lxlultisrwoxouktFrjpmkqdr~WWvmwp0o ~Ze~Y8qrs&yqwpvkrmroonoq ~X^~Y8q(zqvovksmqomm',

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
+import { CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -195,8 +195,6 @@ export default {
         <circle cx="28" cy="49" r="6" fill={PAL.steel} />
         <circle cx="27.4" cy="48.4" r="4.6" fill={PAL.mist} />
         {line('M24.4 48.4H30.4M27.4 45.4V51.4', PAL.slate, 1.8)}
-        {/* The hand pressing the board flat */}
-        <Hand pose="open" x={50} y={90} rotate={-4} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} />
         {/* The second screw, half in */}
         <ellipse cx={hole[0]} cy={hole[1]} rx="4.5" ry="4" fill={PAL.brown} />
         <Move kind="from" dx={r1(out[0] * 18)} dy={r1(out[1] * 18)}>
@@ -205,8 +203,12 @@ export default {
         <circle cx={head[0]} cy={head[1]} r="8" fill={PAL.steel} />
         <circle cx={head[0] - 0.7} cy={head[1] - 0.7} r="6.4" fill={PAL.mist} />
         {line(`M${head[0] - 4.8} ${head[1] - 0.7}H${head[0] + 3.4}M${head[0] - 0.7} ${head[1] - 4.8}V${head[1] + 3.4}`, PAL.slate, 2.2)}
+        {/* The screwdriver on the screw, in a fist, the forearm from below */}
+        {line(`M${pts([at(23)])}L${pts([at(38)])}`, PAL.steelDark, 3.4)}
+        {line(`M${pts([at(39)])}L${pts([at(62)])}`, PAL.orange, 10)}
+        {line(`M${pts([at(41, 2.6)])}L${pts([at(60, 2.6)])}`, PAL.orangeShade, 2.6)}
+        <Hand pose="grip" x={r1(at(51)[0] + 5.7)} y={r1(at(51)[1] + 7.3)} rotate={-38} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
         </Move>
-        <Arrow from={at(30, -15)} to={at(6, -15)} width={6} head={10} />
         <Tick x={100} y={24} r={13} />
       </g>
     );

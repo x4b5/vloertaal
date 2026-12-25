@@ -1,3 +1,4 @@
+import { ChildHead } from '../child';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shine, limb } from '../kit';
 
@@ -18,17 +19,15 @@ export default {
       <path d="M52 38A29 29 0 0 1 90 31" fill="none" stroke={PAL.blueLight} strokeWidth="1.6" />
       {/* The ride car with two riders */}
       <g>
-        {[[23, SKIN.jada, PAL.ink], [36, SKIN.bram, PAL.brown]].map(([x, skin, hair]) => {
-          const cx = x as number;
-          const [s] = skin as [string, string];
+        {([[23, SKIN.jada], [36, SKIN.bram]] as const).map(([cx, skin]) => {
+          const [s] = skin;
           return (
             <g key={cx}>
               <path d={limb([cx - 3, 66], [cx - 7, 52], 3.4, 3)} fill={PAL.blueLight} />
               <path d={limb([cx + 3, 66], [cx + 7, 52], 3.4, 3)} fill={PAL.blueLight} />
               <circle cx={cx - 7.4} cy={50.6} r="2.2" fill={s} />
               <circle cx={cx + 7.4} cy={50.6} r="2.2" fill={s} />
-              <circle cx={cx} cy={61} r="4.6" fill={s} />
-              <path d={`M${cx - 4.6} 60.6Q${cx - 4.6} 55.6 ${cx} 55.6Q${cx + 4.6} 55.6 ${cx + 4.6} 60.6Q${cx} 58.6 ${cx - 4.6} 60.6Z`} fill={hair as string} />
+              <ChildHead x={cx} y={63.4} s={0.27} age="child" hair={cx === 23 ? 'curls' : 'short'} tone={cx === 23 ? 'dark' : 'brown'} skin={skin} expr="joy" bold />
             </g>
           );
         })}

@@ -14,7 +14,7 @@ export default {
   // accident report and the insurance, and "gewond" (l.accident) is Jada with her arm in a sling.
   'w.letsel': () => (
     <g>
-      <Bust who="bram" x={60} y={126} scale={0.88} emotion="pain" bold />
+      <Bust who="bram" x={60} y={126} scale={0.88} emotion="pain" bold bare />
       <InBust x={60} y={126} scale={0.88}>
         {/* Crossed plaster on his cheek */}
         <g transform="translate(53 71) scale(.66)">

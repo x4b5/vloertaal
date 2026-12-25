@@ -17,5 +17,5 @@ export default {
   'w.sokken': '~Ye+~Xvtutsus4ovr~X_txwx-9zzuzqynzlvkvlshrkpNdcjiiomnfqStQqPrRpnqdtn ~X/[9rvutvr4owqys,q:r7twwywv(7yytzrvoxoxnvkulthqipinWeajjjoiqlr~WVqSrcpmsdspuo',
   'w.supermarkt': '~Yi&[t~X2qwtsvs^q~X=s=q&pt~WWsGq~WnsRqVrmpqnqNsMq~WDsLsnvp)q~Xwt',
   'w.trui': '~Yg$,rutrvwx?+x(3?0?uwqvu0rtgwUxqroiopqpsolXmWr~X?psTrotnrqpfrotpqppjsmrotproqgrltnpgrpqrTqSrOh>swquosozpsOhnpqpzTwWzSxRyW+f8ivnsntp2r',
-  'w.zelfscankassa': '~Ye6#ryuuvsxt;q79ssssxy3q/vqwtuqwsuuwsuvzuz0uovr3vs<quptZilppmrplskrepp#s.ptOsGqAsKpZsoponqItRtqup!r1Sspuptrutsvh$<rhTtnvrttuyqb~WdplqnnplqRsBtmvmxp%q?t ~Ya~YTs+q9#qsrrI',
+  'w.zelfscankassa': '~Ye6#rxtuutzt;q79ssssxy3r1vsttvqvuzs1ytovqzt8ts0p(qsWmlqnpqngvhsp<s,ptOsGqBsOqcrlrmpppqnqJsVtovo!r1Sspuptrutsvh$<rhTtnvrttuyroqdVsIplqnnplqRsBtmvmxp%q?t ~Ya~YTs+q9#qsrrI',
 } as Record<string, string>;

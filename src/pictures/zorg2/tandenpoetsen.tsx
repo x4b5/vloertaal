@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* Foam at the mouth; the toothbrush (bristles on the teeth, the handle out to the right) in
           his fist (the grip pose), his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="henk" x={57.2} y={150} scale={1.05} expr="pleased" bold reach={[{ side: 'r', pose: 'grip', x: 90, y: 99.5, rotate: 0, scale: 0.86, elbow: [100, 130], move: { kind: 'turn', turn: 12 }, front: <>
+      <Bust who="bram" bare trui={[PAL.sky, PAL.skyShade]} x={57.2} y={150} scale={1.05} expr="joy" bold reach={[{ side: 'r', pose: 'grip', x: 90, y: 99.5, rotate: 0, scale: 0.86, elbow: [100, 130], move: { kind: 'turn', turn: 12 }, front: <>
         {[[47, 84, 2.6], [64, 90.6, 2.4], [49, 90.6, 2], [55, 92, 1.8]].map(([cx, cy, r], i) => (
           <circle key={i} cx={cx} cy={cy} r={r} fill={PAL.white} stroke={PAL.ice} strokeWidth="1.4" />
         ))}

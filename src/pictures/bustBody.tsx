@@ -294,6 +294,8 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const pivot = line(joints)[5].at;
   const hand = (
     <>
+      {/* A bare wrist is round: the hand may bend on it without a gap */}
+      {bare && <circle cx={W[0]} cy={W[1]} r={wW / 2} fill={skin[0]} />}
       {held(a.hold)}
       {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />}
       {held(a.over)}

@@ -26,8 +26,8 @@ export default {
       {/* The pillow, the sleeping head, the blanket */}
       <rect x="22" y="64" width="28" height="16" rx="5" fill={PAL.white} />
       <ChildHead x={42} y={72} s={0.36} rot={-80} age="toddler" skin={SKIN.jada} hair="curls" tone="dark" emotion="rest" />
-      <path d="M44 80V72Q46 62 58 62Q80 60 98 66V80Z" fill={PAL.sky} />
-      <path d="M44 80V72Q46 62 58 62H60V80Z" fill={PAL.ice} />
+      <path d="M38 80V72Q39 62 52 62Q80 60 98 66V80Z" fill={PAL.sky} />
+      <path d="M38 80V72Q39 62 52 62H56V80Z" fill={PAL.ice} />
       {[66, 78, 90].map((x) => <circle key={x} cx={x} cy="71" r="2" fill={PAL.white} opacity=".7" />)}
     </g>
   ),

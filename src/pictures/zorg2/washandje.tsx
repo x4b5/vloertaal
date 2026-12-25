@@ -16,7 +16,8 @@ export default {
       <rect x="14" y="83" width="20" height="4" rx="1.6" fill={PAL.yellowShade} />
       <g transform="translate(22 -6) scale(.7)">
       {/* The carer's sleeve and wrist, under the mitt */}
-      <rect x="45" y="94" width="30" height="28" rx="3" fill={PAL.purple} />
+      <path d="M46 94H74L79 190H41Z" fill={PAL.purple} />
+      <path d="M66 94H74L79 190H69Z" fill={PAL.purpleShade} />
       <rect x="44" y="92" width="32" height="8" rx="2" fill={PAL.purpleShade} />
       <rect x="49" y="82" width="22" height="13" fill={SKIN.amina[0]} />
       <rect x="64" y="82" width="7" height="13" fill={SKIN.amina[1]} />

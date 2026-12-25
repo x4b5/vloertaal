@@ -24,7 +24,7 @@ export default {
         <path d="M52 46Q42 38 46 26Q56 32 52 46Z" fill={PAL.green} />
         {/* The fist round the stem, coming in from the left (5 December 2026, pose "grip": the stem
             through the fist, the thumb over it) */}
-        <Hand pose="grip" x={40} y={70} rotate={90} scale={0.8} skin={['#f0c19c', '#d8a079']} sleeve={[PAL.blue, PAL.blueShade]} />
+        <Hand pose="grip" x={40} y={70} rotate={90} scale={0.8} skin={['#f0c19c', '#d8a079']} sleeve={[PAL.blue, PAL.blueShade]} arm={66} />
       </Move>
       {/* The front lip of the hole over the ball */}
       <path d="M30 95Q52 106 74 95Q70 101 52 102.5Q34 101 30 95Z" fill={PAL.leaf} />

@@ -12,7 +12,7 @@ export default {
       {/* The open door: white frame, dark hall */}
       <rect x="10" y="30" width="38" height="75" rx="1.6" fill={PAL.paperShade} />
       <rect x="15" y="35" width="28" height="70" fill={PAL.slate} />
-      <Clock cx={29} cy={17} r={11} hour={9} minute={0} />
+      <Clock cx={105} cy={15} r={11} hour={9} minute={0} />
       {/* Bram in front of the door, his hand raised */}
       <Figure who="bram" x={38} y={104} s={0.92} step={0} expr="pleased" near={[[19, -82], [20.6, -96.4]]} open />
       {/* The visitor walking up */}

@@ -6,7 +6,6 @@ import { LostBoy } from './child';
 import group13 from './group13';
 import group14 from './group14';
 import brandweer from './beveiliging/brandweer';
-import deurmat from './schoonmaak2/deurmat';
 
 /**
  * More words with a picture (the owner, 9 December 2026: "more words get a picture, unless it only
@@ -183,22 +182,23 @@ export default {
   ),
 
   // "welkom": welcome — the door mat in front of the open door, and a hand waving hello.
-  'w.welkom': () => (
+    'w.welkom': () => (
     <g>
-      <Reuse draw={deurmat['w.deurmat']} x={-8} y={10} s={0.8} />
-      <Hand pose="open" x={94} y={112} rotate={16} scale={0.82} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={24} />
-      <Motion x={104} y={30} dir={-60} spread={80} n={3} len={10} gap={6} width={3.6} />
+      {/* The front door wide open, warm light inside, and Jada in it who waves (24 December 2026) */}
+      <path d="M16 120V12Q16 8 20 8H74Q78 8 78 12V120Z" fill={PAL.paperShade} />
+      <rect x="22" y="14" width="50" height="106" fill={PAL.yellowLight} />
+      <path d="M22 14L6 20V120H22Z" fill={PAL.blue} />
+      <Bust who="jada" x={48} y={122} scale={0.68} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 94, y: 72, rotate: 12, scale: 0.6, elbow: [88, 104] }]} />
+      <Motion x={104} y={30} dir={-60} spread={80} n={3} len={8} gap={4} width={3.4} color={PAL.sky} />
     </g>
   ),
-
   // "onder vier ogen": in private — two colleagues face to face, a closed door behind them: just
   // the two of them.
   'w.ondervierogen': () => (
     <g>
-      <rect x="44" y="8" width="32" height="66" rx="2" fill={PAL.woodShade} />
-      <rect x="46" y="10" width="28" height="64" rx="1.6" fill={PAL.wood} />
-      <circle cx="69" cy="44" r="2.4" fill={PAL.slate} />
-      <path d="M38 74H82" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
+      <rect x="44" y="8" width="32" height="114" rx="2" fill={PAL.woodShade} />
+      <rect x="46" y="10" width="28" height="112" rx="1.6" fill={PAL.wood} />
+      <circle cx="69" cy="62" r="2.4" fill={PAL.slate} />
       <Bust who="henk" x={20} y={126} scale={0.68} />
       <Bust who="jada" x={100} y={126} scale={0.68} flip />
     </g>
@@ -352,7 +352,7 @@ export default {
   // "een momentje": one moment, please — the raised index finger.
   'w.momentje': () => (
     <g>
-      <Hand pose="point" x={56} y={128} rotate={0} scale={1.5} skin={SKIN.bram} sleeve={[PAL.navy, PAL.navyShade]} arm={14} />
+      <Hand pose="point" x={60} y={98} rotate={0} scale={1.24} skin={SKIN.bram} sleeve={[PAL.navy, PAL.navyShade]} arm={40} />
     </g>
   ),
 
@@ -382,9 +382,9 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={40} ry={3.6} />
       <HeightBoard />
-      <LostBoy x={46} y={104} s={1.24} />
-      <rect x="30" y="46" width="42" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
-      <rect x="30" y="46" width="42" height="6" rx="1.4" fill={PAL.red} />
+      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
+      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.red} />
+      <LostBoy x={40} y={104} s={1.24} />
       <Tick x={104} y={22} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),

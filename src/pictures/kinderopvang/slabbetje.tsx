@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shine, limb } from '../kit';
 import { ChildBust } from '../child';
 
 /** The bib round the baby's neck, in the bust's own box (the neck base at (60, 96), the bust's bottom at 134). */
@@ -27,12 +27,19 @@ export default {
       <g transform="translate(60 104) scale(0.78) translate(-60 -134)">
         <path d={BIB} fill={PAL.red} />
         <path d="M73 97L80 100Q88 112 84 124Q80 130 72 133Q82 118 76 100Z" fill={PAL.redShade} />
-        <path d="M38 118Q60 112 82 118Q80 132 60 134Q40 132 38 118Z" fill={PAL.yellow} />
-        <path d="M38 118Q60 112 82 118" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
+        <circle cx="50" cy="120" r="4" fill={PAL.orange} />
+        <path d="M58 128Q62 124 66 128" fill="none" stroke={PAL.orange} strokeWidth="3.4" />
         <circle cx="74" cy="99" r="3" fill={PAL.white} />
         <Shine d="M42 106Q44 102 48 101" width={2.6} opacity={0.7} />
       </g>
       </g>
+      {/* Its arms, the hands on the tray */}
+      {[-1, 1].map((m) => (
+        <g key={m} transform={`translate(60 0) scale(${m} 1)`}>
+          <path d={limb([19, 69], [25, 80], 9, 7.6)} fill={m < 0 ? PAL.sky : PAL.skyShade} />
+          <circle cx="25.6" cy="81.4" r="4" fill={SKIN.bram[0]} />
+        </g>
+      ))}
       {/* The tray in front */}
       <rect x="18" y="82" width="84" height="9" rx="2" fill={PAL.white} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
       <rect x="18" y="87" width="84" height="4" rx="1.4" fill={PAL.mist} />

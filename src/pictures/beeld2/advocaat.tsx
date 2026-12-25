@@ -1,3 +1,4 @@
+import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
 import { Bust, StrangerBust } from '../bust';
@@ -24,9 +25,10 @@ export default {
   // lesson are the same stranger in a uniform or a gown; here he is in his suit with his briefcase.
   'w.advocaat': () => (
     <g>
-      <Bust who="bram" x={32} y={118} scale={0.68} expr="thinking" bold />
+      <Bust who="bram" x={28} y={118} scale={0.68} expr="thinking" bold />
       <StrangerBust x={80} y={118} scale={0.68} />
-      <Briefcase x={83} y={90} w={28} h={22} />
+      <Briefcase x={64} y={103} w={30} h={20} />
+      <ArmErbij from={[100, 101]} elbow={[108, 116]} to={[92, 113]} w={13} rotate={-80} scale={0.48} mirror sleeve={[PAL.slate, PAL.slateDark]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

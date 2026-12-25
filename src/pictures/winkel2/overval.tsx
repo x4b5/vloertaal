@@ -1,3 +1,4 @@
+import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
 import { Bivakmuts, JAS } from '../leven/vreemde';
 import { ExclaimMark, PAL, Shade } from '../kit';
@@ -10,16 +11,17 @@ export default {
   // exclamation mark between them. No weapon and no violence shown: the raised hands and the mask tell it.
   'w.overval': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={84} y={124} scale={0.74} emotion="afraid" arms="raised" />
-      <StrangerBust x={30} y={124} scale={0.62} trui={JAS} head={<Bivakmuts />} />
-      {/* The money bag in his hand */}
-      <g transform="translate(-8 16)">
+      <Bust who="henk" x={87} y={124} scale={0.64} emotion="afraid" arms="raised" />
+      <StrangerBust x={31} y={124} scale={0.62} trui={JAS} head={<Bivakmuts />} />
+      {/* The money bag clasped to his chest */}
+      <g transform="translate(-14 28)">
         <Shade color={PAL.cardDark} opacity={1} at={[64, 80, 6, 16]}>
           <path d="M48 66Q46 60 54 60Q62 60 60 66Q66 72 64 80Q62 88 54 88Q46 88 44 80Q42 72 48 66Z" fill={PAL.card} />
         </Shade>
         <path d="M48 62Q54 66 60 62" fill="none" stroke={PAL.cardDark} strokeWidth="2.4" />
         <circle cx="54" cy="76" r="5" fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1.4" />
       </g>
+      <ArmErbij from={[12, 109]} elbow={[8, 122]} to={[26, 111]} w={13} rotate={66} scale={0.46} sleeve={JAS} />
       <ExclaimMark x={60} y={22} size={20} color={PAL.red} />
     </g>
   ),

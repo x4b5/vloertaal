@@ -16,9 +16,9 @@ export default {
         />
       </g>
       {/* The piece of grape and the cough lines */}
-      <circle cx="108" cy="91" r="5.6" fill={PAL.purple} />
-      <circle cx="106.6" cy="89.6" r="1.8" fill={PAL.purpleLight} />
-      <Motion x={96} y={85} dir={10} spread={70} n={3} len={8} gap={15} color={PAL.line} />
+      <circle cx="103" cy="91" r="5.6" fill={PAL.purple} />
+      <circle cx="101.6" cy="89.6" r="1.8" fill={PAL.purpleLight} />
+      <Motion x={91} y={84} dir={10} spread={70} n={3} len={8} gap={15} color={PAL.line} />
       {/* The adult's flat hand, patting the back (hands of 5 December 2026, pose "side") */}
       <Move kind="fast" dx={-22}>
         <Hand pose="side" x={25} y={104} rotate={42} scale={0.66} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />

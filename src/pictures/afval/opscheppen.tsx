@@ -20,15 +20,15 @@ export default {
         <g transform={`rotate(${TILT} 60 60)`}>
           {/* The wooden shaft and its D-handle */}
           <rect x="38" y="57.6" width="70" height="4.8" rx="1" fill={PAL.wood} />
-          <path d="M108 54H118V66H108" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          <path d="M106 60L115 53V67Z" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
           {/* The blade seen from the side, heaped with sand */}
           <path d="M4 64L38 58V64Q24 72 6 72Z" fill={PAL.steelDark} />
           <path d="M4 64Q8 40 24 42Q36 46 38 58Z" fill={PAL.card} />
           <path d="M24 42Q36 46 38 58L30 60Q32 50 24 42Z" fill={PAL.cardShade} />
           <Shine d="M10 56Q14 48 20 46" color={PAL.cardLight} width={2.6} opacity={0.9} />
           {/* The two hands round the shaft, the sleeves running off the card */}
-          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+          <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
+          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
         </g>
       </Move>
       {/* Grains falling back from the blade */}

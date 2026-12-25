@@ -5,7 +5,7 @@ export default {
   'w.apotheek': '~Yi36rwvtuq((rwusur]qumuRrs(qtovoshrq~X5q4a4NsRqeqoppoqUt~Wn8e~XusporRRsmnqoqDvluq(ssPwn ~Y1~Yp#t$qvstttws6qtosq_6juqusutuwqwpuotZ1lqoomsOskooopkqUsToqqqqctmuo',
   'w.arm': '~Y-~Xyurvuxqustuvquttus8m4n[r+n-pymyhvTuCqNnpvovltXvbrgpoqqprbqNsRspzo1q9s0tzvvvvx_x;v3~WaoopnpSvmuqvrtp',
   'w.bewegen': '~Ye/xswvttv0qyovm6xvztz0u132vrvtvxqxounsmpllimhiqupysyt3rxquosx/0/u/1wtttxrvltgrpqmtlqqorjlclWomnym3g7wwsurxpupsnqgoqppsjnqpsoyf0YxitmvWpompqqvUpil3kzqxnxntmqoopltmxlvhxislxfun8lrnqonqokqiujvmwo',
-  'w.buik': '~Youvrzvw0syo0nuozlxrtuxvssvy2txs4pxptmskstwpwovntrzs2q>p0l9stzutvsxqtpserbsoqoskroqqoshujvZwdrkmbpbqmpo1NsVtiwl3otlpnopqnpnrksltoxlzo',
+  'w.buik': '~Youvrzvvyswrzpxntozlyuyvsu1qyi7ztvvsxpxntpwltnrrzs2q>p0l9stzutvsxqtpsgrZsoqoskroqqoshujvZwdrkmbpbqmpo1Nrfsftkwl3otlpnopqnpnrksltoxlzo',
   'w.familie': '~Yp*zsvtuvuzrwpxk0b4nrkljkkkojsiunymzrvsvvun ~X9~YLzs0vxwvyx6rwsxqusupwmvwsvkyk0mzqysxuwxx1wrthrhpoqjskumyl5o3sytvtwwv2t1q0typ1mvn0lxrxt0*yyvvvvzu7svot~WKqItMp~Wnt~Wkqqotbwhwnxo)ksosdlimsopqosnmoqmompativjuptnyl0n ~Y7~ZJpynxnwjurs9m6nsjnmnwntpp ~X?~ZJnwt0%yyusrrohmminootpr',
   'w.gaatje': '~X>*xr1t7yxp2r0n2p1rzszuxvyzv0txr3r;o3h#j^n%pwnumtnrkoqnnppjiLkpmsnue~XsltjqnpkgiDnQlgogmDtZxdylvo',
   'w.gebit': '~Yg~Xr5r#t=y4qvtuv2vsvn7qvorq~X/rzusstw$qtmt~Wn1QuTsVrbqXmNlenrkvZspurr~WgqZopqpnasn3osnvq5q/m3p',

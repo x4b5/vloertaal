@@ -176,8 +176,8 @@ export default {
         <path d="M104 52L112 46V59L104 65Z" fill={PAL.slate} />
         <path d="M14 55.5H60" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity="0.6" />
         {/* Two fists round the bar */}
-        <Hand pose="grip" x={30} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
-        <Hand pose="grip" x={84} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={70} mirror />
+        <Hand pose="grip" x={30} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={104} />
+        <Hand pose="grip" x={84} y={67.5} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={104} mirror />
       </Move>
       <Arrow from={[57, 104]} to={[57, 84]} color={PAL.orange} width={6} head={10} />
     </g>

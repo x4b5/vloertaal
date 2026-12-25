@@ -30,7 +30,7 @@ export default {
       <path d="M44 80L82 78L66 108L22 112Z" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="3.4" />
       <path d="M46 86L74 85M42 93L70 92M38 100L66 99M34 106L60 106" stroke={PAL.steelDark} strokeWidth="2" />
       {/* The hand pulling it out by its edge */}
-      <Hand pose="grip" x={42} y={121} rotate={-5} scale={0.66} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      <Hand pose="grip" x={42} y={115} rotate={-5} scale={0.66} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navyShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

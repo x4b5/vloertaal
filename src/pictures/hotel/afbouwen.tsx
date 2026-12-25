@@ -34,7 +34,7 @@ export default {
         <path d="M-26 -97H30" stroke={PAL.steel} strokeWidth="5.4" />
         <path d="M-26 -98.6H30" stroke={PAL.mist} strokeWidth="1.5" />
       </Figure>
-      <Arrow from={[110, 30]} to={[110, 82]} color={PAL.sky} width={8} head={14} />
+      <Arrow from={[107, 34]} to={[107, 82]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

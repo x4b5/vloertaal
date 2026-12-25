@@ -30,7 +30,7 @@ export default {
   'w.huilen': () => (
     <g>
       <Bust who="amina" x={60} y={116} scale={0.92} emotion="sad" bold />
-      {[[48, 62], [73, 62], [45, 76], [76, 78]].map(([x, y]) => <path key={x} d={`M${x} ${y - 7}Q${x + 5.6} ${y + 1} ${x + 5.6} ${y + 3.6}A5.6 5.6 0 0 1 ${x - 5.6} ${y + 3.6}Q${x - 5.6} ${y + 1} ${x} ${y - 7}Z`} fill={PAL.sky} stroke={PAL.ice} strokeWidth="1.4" />)}
+      {[[52, 63], [69, 63], [51, 73], [70, 74]].map(([x, y]) => <path key={x} transform={`translate(${x} ${y}) scale(.7) translate(${-x} ${-y})`} d={`M${x} ${y - 7}Q${x + 5.6} ${y + 1} ${x + 5.6} ${y + 3.6}A5.6 5.6 0 0 1 ${x - 5.6} ${y + 3.6}Q${x - 5.6} ${y + 1} ${x} ${y - 7}Z`} fill={PAL.sky} stroke={PAL.ice} strokeWidth="1.4" />)}
     </g>
   ),
 
@@ -74,10 +74,10 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="henk" x={56} y={88} scale={0.66} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
       {/* The police cap */}
-      <g transform="translate(0 -6)"><path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} /></g>
+      <g transform="translate(56 31) scale(.8) translate(-56 -36)"><path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} /></g>
       <Desk y={82} color={PAL.blue} shade={PAL.blueShade} />
       <path d="M22 88H76L84 108H14Z" fill={PAL.white} /><path d="M28 94H58M25 101H50" stroke={PAL.line} strokeWidth="2.6" />
-      <WritingHand x={86} y={112} scale={0.62} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={24} />
+      <WritingHand x={71} y={106} scale={0.56} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
     </g>
   ),
 

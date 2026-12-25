@@ -1,3 +1,5 @@
+import { BabyInDoek } from '../baby';
+import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
@@ -19,7 +21,7 @@ function Tree({ kids, who }: { kids: Kid[]; who: number }) {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d={`M60 40V54M${xs[0]} 66V54H${xs[xs.length - 1]}V66`} fill="none" stroke={PAL.steel} strokeWidth="3.4" />
       <Bust who="amina" x={40} y={48} scale={0.36} expr="pleased" bold />
-      <Bust who="bram" x={80} y={48} scale={0.36} expr="pleased" bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={80} y={48} scale={0.36} expr="pleased" bold />
       <path d="M8 48H112V50H8Z" fill="none" />
       <circle cx={xs[who]} cy={82} r={kids.length === 1 ? 28 : 25} fill={PAL.yellowLight} />
       {kids.map((k, i) => (
@@ -52,7 +54,7 @@ export default {
     <g>
       <Ground cx={60} cy={106} rx={48} ry={4} />
       <House x={48} y={106} w={78} />
-      <Figure who="amina" x={90} y={106} s={0.66} step={0} left near={[[15, -64], [17, -80]]} expr="joy" />
+      <Figure who="amina" x={99} y={107} s={0.5} step={0} left near={[[15, -64], [17, -80]]} expr="joy" />
     </g>
   ),
 
@@ -126,9 +128,8 @@ export default {
     <g strokeLinecap="round">
       <path d="M8 101H112V110H8Z" fill={PAL.leaf} />
       <path d="M8 107H112V110H8Z" fill={PAL.leafShade} />
-      <Pose who="bram" x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
+      <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
       <Ball x={96} y={80} r={14} />
-      <path d="M70 100L78 95M66 92L74 88" stroke={PAL.line} strokeWidth="3" />
     </g>
   ),
 
@@ -149,14 +150,16 @@ export default {
     <g>
       <Bust who="amina" x={50} y={112} scale={0.8} expr="joy" bold />
       <ChildBust x={84} y={112} scale={0.56} skin={SKIN.amina} hair="tails" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="joy" bold />
+      <Fingers x={102} y={96} turn={24} s={0.78} skin={SKIN.amina} />
     </g>
   ),
 
   // "de vader": the father — Bram with his little son close beside him, both smiling.
   'w.vader': () => (
     <g>
-      <Bust who="bram" x={46} y={114} scale={0.78} expr="joy" bold />
+      <Bust who="bram" x={46} y={114} scale={0.78} expr="joy" bold bare trui={[PAL.blue, PAL.blueShade]} />
       <ChildBust x={84} y={114} scale={0.58} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.leaf, PAL.leafShade]} expr="joy" bold />
+      <Fingers x={103} y={98} turn={24} s={0.8} skin={SKIN.bram} />
     </g>
   ),
 
@@ -168,7 +171,7 @@ export default {
   // "getrouwd": married — Bram and Amina close together with two linked gold rings over them.
   'w.getrouwd': () => (
     <g>
-      <Bust who="bram" x={38} y={114} scale={0.62} expr="joy" bold tilt={5} />
+      <Bust who="bram" bare trui={[PAL.navy, PAL.navyShade]} x={38} y={114} scale={0.62} expr="joy" bold tilt={5} />
       <Bust who="amina" x={80} y={114} scale={0.62} expr="joy" bold tilt={-5} />
       <g fill="none" strokeWidth="5">
         <circle cx="52" cy="24" r="12" stroke={PAL.yellow} />
@@ -213,28 +216,17 @@ export default {
   'w.kinderen': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Child x={26} y={105} s={1.3} skin={SKIN.jada} hair="curls" tone="dark" top={[PAL.sky, PAL.skyShade]} near={[[11, -31], [17.4, -20]]} expr="joy" bold />
-      <Child x={94} y={105} s={1.3} left skin={SKIN.bram} hair="tails" tone="blond" lash top={[PAL.red, PAL.redShade]} near={[[11, -31], [17.4, -20]]} expr="joy" bold />
-      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9, -24], [10.4, -20.6]]} far={[[-9, -24], [-10.4, -20.6]]} expr="joy" bold />
+      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9.4, -24], [12, -25]]} far={[[-9.4, -24], [-12, -25]]} expr="joy" bold />
+      <Child x={26} y={105} s={1.3} skin={SKIN.jada} hair="curls" tone="dark" top={[PAL.sky, PAL.skyShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
+      <Child x={94} y={105} s={1.3} left skin={SKIN.bram} hair="tails" tone="blond" lash top={[PAL.red, PAL.redShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
     </g>
   ),
 
   // "de baby": the baby — a sleeping baby with a little hat, wrapped in a soft yellow blanket.
   'w.baby': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={62} cy={102} rx={46} ry={4.5} />
-      <g transform="rotate(-10 60 70)">
-        <Shade color={PAL.yellowShade} opacity={0.9} at={[78, 108, 50, 22]}>
-          <path d="M44 38C70 34 108 46 112 68C112 90 72 104 44 98C30 94 26 80 26 68S30 42 44 38Z" fill={PAL.yellowLight} />
-        </Shade>
-        <path d="M58 98Q82 74 66 37" fill="none" stroke={PAL.yellowShade} strokeWidth="3" />
-        {[[84, 56], [94, 72], [80, 86], [101, 60]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2.8" fill={PAL.white} />)}
-        <circle cx="43" cy="68" r="25" fill={SKIN.bram[0]} />
-        <path d="M18 66A25 25 0 0 1 58 48Q42 50 34 62T18 70Z" fill={PAL.ice} /><path d="M18 71Q28 70 35 62T60 49" fill="none" stroke={PAL.blueLight} strokeWidth="5" />
-        <path d="M33 72Q36.6 75.6 40 72M50 66Q53.6 69.6 57 66" fill="none" stroke={PAL.ink} strokeWidth="2.6" />
-        <path d="M46 80Q50 82.6 54 78" fill="none" stroke="#9a5a48" strokeWidth="2.4" />
-        <circle cx="34" cy="80" r="3.6" fill={PAL.redLight} /><circle cx="59" cy="73" r="3.4" fill={PAL.redLight} />
-      </g>
+      <Ground cx={60} cy={100} rx={48} ry={4.5} />
+      <BabyInDoek x={63} y={74} s={1.64} rot={-6} cloth={[PAL.yellowLight, PAL.yellow]} line={PAL.yellowShade} />
     </g>
   ),
 

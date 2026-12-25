@@ -45,9 +45,9 @@ export default {
       <Ground cx={60} cy={111} rx={48} ry={3.5} />
       <Mat x={10} y={92} w={92} h={18} skew={8} />
       {/* She sits on her heels, the hands together in front of her */}
-      <Pose who="jada" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
+      <Pose who="amina" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
         near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
-        nearArm={[[9, -13], [18.6, -22]]} farArm={[[11, -13], [19.4, -23]]} />
+        nearArm={[[8, -15], [17, -24]]} farArm={[[12, -16], [21, -25]]} />
     </g>
   ),
 
@@ -118,7 +118,6 @@ export default {
       <path d="M76 83.6Q93 81 110 83.6" fill="none" stroke={PAL.purpleLight} strokeWidth="1.6" />
       <path d="M83 84Q93 86 103 84L95 100Q93 102.4 91 100Z" fill={PAL.purpleLight} />
       <path d="M93 85.6L93.6 99" fill="none" stroke={PAL.purple} strokeWidth="1" opacity=".7" />
-      {[[80, 88.4], [106, 88.4], [80, 100.4], [106, 100.4], [88.6, 89], [97.4, 89]].map(([x, y]) => <circle key={x * 100 + y} cx={x} cy={y} r="1.1" fill={PAL.purpleLight} />)}
       </g>
     </g>
   ),

@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust, ChildHeadArt } from '../child';
-import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shade, Shine, Hand } from '../kit';
 
 /** A germ: a green blob with short round-tipped spikes. */
 function Germ({ x, y, r }: { x: number; y: number; r: number }) {
@@ -63,7 +63,7 @@ export default {
         <circle key={`${row}-${i}`} cx={18 + i * 4.6} cy={22 + row * 10} r="2.6" fill={i < 3 ? PAL.red : PAL.white} />
       )))}
       {/* Henk with the open book held up */}
-      <Bust who="henk" x={50} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 92, y: 88, scale: 0.6, elbow: [96, 112], hold: (
+      <Bust who="henk" x={50} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 91, y: 103, scale: 0.56, elbow: [97, 122], hold: (
         <g>
           {/* The open book, its pages towards us */}
           <path d="M70 52L90 56V86L70 82Z" fill={PAL.white} />
@@ -155,8 +155,9 @@ export default {
         <rect x="60" y="22" width="52" height="10" rx="2" fill={PAL.sky} />
         <rect x="60" y="28" width="52" height="4" rx="1" fill={PAL.skyShade} />
         {Array.from({ length: 14 }, (_, i) => <path key={i} d={`M${63 + i * 3.6} 32V48`} stroke={PAL.steelDark} strokeWidth="1.6" />)}
+        <Hand pose="grip" x={118} y={27} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
       </g>
-      <Louse x={96} y={22} s={0.9} rot={40} />
+      <Louse x={80} y={26} s={0.8} rot={40} />
     </g>
   ),
 

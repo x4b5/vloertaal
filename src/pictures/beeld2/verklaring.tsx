@@ -38,7 +38,7 @@ export default {
         <path d="M91 89.6L92 92L93 89.6Z" fill={PAL.ink} />
       </g>
       {/* Jada tells what happened */}
-      <Bust who="jada" x={34} y={124} scale={0.62} talk bold />
+      <Bust who="jada" x={34} y={124} scale={0.62} talk bold reach={[{ side: 'r', pose: 'pinch', x: 89.1, y: 86.9, rotate: 16, scale: 0.42, elbow: [76, 120], keep: true }]} />
       <Bubble x={6} y={4} w={52} h={34} tail="right">
         <g transform="rotate(-24 31 24)">
           <Box x={20} y={16} w={18} h={14} depth={6} tape={false} />

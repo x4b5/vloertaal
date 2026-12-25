@@ -393,6 +393,21 @@ him is more like a television; and the bed of "slapen" looked odd as well.
   never covers a face, also not someone else's.
 - Nobody's bust ends in the air: people behind someone else go down to the same bottom edge.
 
+### Holding and carrying (24 December 2026)
+
+The owner looked closely three times: "de mok wordt niet juist vastgehouden", "arm en hand zijn niet juist".
+
+- **A mug** has the fingers through or round it (`MokInHanden`); a mug is never next to a hand.
+- **A sheet, a card or a pass** is held at its edge between thumb and finger (`pinch`), beside the face.
+- **A bag** hangs from a fist round its handle, the bag in front of the forearm (`over` in a `reach`).
+- **A box** rests on a flat palm or between two hands; not on top of a fist.
+- **A loose hand** (without a person) has a sleeve that runs off the card: give `arm` enough length.
+- **Folded arms**: the fingers lie round the other upper arm.
+- **A baby** lies in a cloth on the forearm (`BabyInDoek`); a child on the arm is there from head to shoes.
+- **Bubbles, arrows and badges** never lie over a head or a helmet.
+- **At home, at a party or with a partner** nobody wears a helmet or a vest: `bare` with `trui`.
+- A couple is drawn with their faces to us. A heart is for love only, not for friends.
+
 ### Kinderen (5 December 2026)
 
 Children have no cast member, but they are drawn like the cast: never an own round head with dot

@@ -8,8 +8,8 @@ export default {
   // "de opmerking" (one talks on the left, one listens on the right): here the listener laughs.
   'w.grapje': () => (
     <g>
-      <Bust who="jada" x={24} y={128} scale={0.73} expr="pleased" talk bold />
-      <Bust who="bram" x={98} y={128} scale={0.7} expr="joy" squint tilt={-10} flip bold />
+      <Bust who="jada" x={24} y={134} scale={0.73} expr="pleased" talk bold />
+      <Bust who="bram" x={92} y={134} scale={0.66} expr="joy" squint tilt={-10} flip bold />
       <g transform="translate(4 0) scale(0.85)">
         <Bubble x={8} y={8} w={58} h={36} tail="left">
           <Dots cx={37} cy={26} gap={13} r={4.4} />

@@ -13,9 +13,9 @@ export default {
           <Dots cx={33} cy={24} gap={11} r={4} />
         </Bubble>
       </g>
-      {/* His hand on the other's near shoulder */}
+      {/* His open hand between them: may I say something? */}
       <StrangerBust x={95} y={124} scale={0.68} flip />
-      <Bust who="bram" x={26} y={124} scale={0.68} expr="pleased" talk bold reach={[{ side: 'r', pose: 'side', x: 62, y: 108, rotate: 62, scale: 0.44, elbow: [51, 120] }]} />
+      <Bust who="bram" x={26} y={124} scale={0.68} expr="pleased" talk bold reach={[{ side: 'r', pose: 'open', x: 60, y: 99, rotate: 10, scale: 0.44, elbow: [55, 119] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

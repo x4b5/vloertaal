@@ -7,7 +7,8 @@ export default {
   // a big clipboard beside her with three rows, each with a green tick, and a magnifying glass on it.
   'w.kwaliteitsdienst': () => (
     <g strokeLinejoin="round">
-      <Bust who="amina" x={44.4} y={124} scale={0.74} expr="pleased" bold />
+      <Bust who="amina" x={44.4} y={124} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 81.0, y: 113.7, rotate: 0, scale: 0.56, elbow: [100, 128], under: (
+        <>
       {/* The clipboard, with its depth edge */}
       <rect x="70" y="42" width="38" height="62" rx="4" fill={PAL.cardDark} transform="translate(2 3)" />
       <rect x="70" y="42" width="38" height="62" rx="4" fill={PAL.card} />
@@ -20,10 +21,8 @@ export default {
         </g>
       ))}
       <Shine d="M73 48V62" width={2} opacity={0.6} />
-      {/* The magnifying glass */}
-      <path d="M102 32L110 22" stroke={PAL.slateDark} strokeWidth="6" strokeLinecap="round" />
-      <circle cx="94" cy="40" r="10" fill={PAL.ice} opacity=".5" />
-      <circle cx="94" cy="40" r="10" fill="none" stroke={PAL.sky} strokeWidth="4.5" />
+        </>
+      ) }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

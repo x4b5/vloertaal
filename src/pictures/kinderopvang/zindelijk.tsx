@@ -18,17 +18,13 @@ export default {
       {/* The step */}
       <rect x="58" y="88" width="30" height="19" rx="2" fill={PAL.green} />
       <rect x="78" y="88" width="10" height="19" rx="2" fill={PAL.greenShade} />
+      <rect x="28" y="70.6" width="37" height="5.4" rx="2.7" fill={PAL.sky} />
       {/* The child on its own small seat, its feet on the step */}
       <Child
         x={46} y={88} s={1.6} age="toddler" sit="side" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
         top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
-        near={[[8.4, -17.6], [12, -14]]} far={[[4, -18], [10, -15]]}
-      >
-        {/* The long T-shirt over its thighs */}
-        <path d="M-8.8 -16.4H5Q9 -16 9.4 -12.6L9 -9.4Q-1 -7.6 -8.8 -8.6Z" fill={PAL.yellow} />
-        <path d="M-8.8 -10.6Q0 -9.6 9.2 -11.4L9 -9.4Q-1 -7.6 -8.8 -8.6Z" fill={PAL.yellowShade} />
-      </Child>
-      <rect x="28" y="70" width="37" height="5.4" rx="2.7" fill={PAL.sky} />
+        near={[[6.4, -18.6], [11, -16.4]]} far={[[3, -19], [9, -17]]}
+      />
       <Shine d="M18 34V54" width={2.6} opacity={0.9} />
       <Tick x={98} y={32} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>

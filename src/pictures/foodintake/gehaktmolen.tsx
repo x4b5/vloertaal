@@ -31,8 +31,8 @@ export default {
       {/* The pusher in the throat: white, a T-grip on top, gripped by the hand */}
       <rect x="46" y="26" width="10" height="16" fill={PAL.paper} />
       <rect x="53" y="26" width="3" height="16" fill={PAL.paperShade} />
-      <rect x={51 - 15} y={4 - GRIP[1] * 0.8 - 4} width="30" height="8" rx="2" fill={PAL.paperShade} />
-      <Hand pose="grip" x={51} y={4} rotate={180} scale={0.8} skin={SKIN.henk} sleeve={[PAL.paper, PAL.paperShade]} arm={20} />
+      <rect x={51 - 15} y={11 - GRIP[1] * 0.66 - 4} width="30" height="8" rx="2" fill={PAL.paperShade} />
+      <Hand pose="grip" x={51} y={11} rotate={180} scale={0.66} skin={SKIN.henk} sleeve={[PAL.paper, PAL.paperShade]} arm={40} />
       <Shine d="M18 74V100" width={2.4} opacity={0.8} />
     </g>
   ),

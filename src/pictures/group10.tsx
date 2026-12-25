@@ -285,8 +285,11 @@ export default {
   'w.sollicitatiegesprek': () => (
     <g transform="translate(-13 -23) scale(1.22)">
       <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip />
+      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, under: (
+        <>
       <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
+        </>
+      ) }]} />
       <Table x0={6} x1={114} y={86} />
     </g>
   ),
@@ -302,8 +305,8 @@ export default {
   // On the intro card the lines of his story fill the bubble from left to right.
   'w.vertellen': () => (
     <g>
-      <Bust who="bram" x={38.6} y={122} scale={0.62} expr="pleased" talk />
-      <Bust who="jada" x={92.5} y={122} scale={0.4} expr="neutral" flip />
+      <Bust who="bram" x={33} y={122} scale={0.6} expr="pleased" talk />
+      <Bust who="jada" x={92} y={122} scale={0.54} expr="pleased" flip />
       <Bubble x={50} y={10} w={60} h={42} tail="left">
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />
@@ -348,8 +351,8 @@ export default {
   'w.solliciteren': () => (
     <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
-      {/* His flat hand out across the desk, the elbow on it (6 December 2026) */}
-      <Bust who="henk" x={88} y={118} scale={0.58} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 86, y: 96, rotate: -90, scale: 0.5, elbow: [106, 99] }]} />
+      {/* He takes the other edge of the sheet (6 December 2026) */}
+      <Bust who="henk" x={95} y={110} scale={0.58} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 80, y: 88, rotate: -56, scale: 0.42, mirror: true, elbow: [78, 104] }]} />
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
@@ -571,7 +574,7 @@ export default {
         <Move kind="from" dx={-30} dy={20} once>
           <Passport cx={72} cy={66} s={0.38} rot={8} />
           <path d={limb([80, 109], [75, 122], 10, 9)} fill={JAS[1]} />
-          <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={20} />
+          <Hand pose="pinch" x={73} y={98} rotate={-8} scale={0.52} skin={SKIN.henk} sleeve={JAS} arm={58} />
         </Move>
         <Move kind="show">
           <Motion x={56} y={64} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />

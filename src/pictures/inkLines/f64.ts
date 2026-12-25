@@ -1,6 +1,6 @@
 // Made by scripts/ink/make-ink.cjs from the drawings themselves. Do not edit by hand.
 export default {
-  'w.afdeling': '~Yc~X!xrztxvuxrwqwr4pzm4zsuu2wvvtvuosjunphreslvkwm0pzsxvvxu1s1p2uwryttsuxvuvt2wvsurzswowmtq$pups~V$rNsOpWsoqpnqVmponrdtnvptiulwnwqrftouplfphvgum0mvqxrzuzxw1rxqwnvp0vttus4trtnvn4nvmwqsklhoopltnrhujxl',
+  'w.afdeling': '~Ye~X8yryuvuuxq$o1n0ru/xuuvwso0jnergrjwhwm0pzsxvvxu1r5p3xzsvxuuvtxs6vusurzswowmtq$pups~WdsEpUtUrSpXsoqpnqVmponrdtnvnrotftlzm5nrjpmpsoprnopnhshwhvnxovqxrzvyxw1s2qtouo1mzruwu2uwl!ksilhppoltmrhujvmwp',
   'w.balie': '~Yl=>stts/7s%q9ruus7b!r!q*s.f6j3psVs~WnpcsVsPpNspqqTsOrGlrppra5W4b/qslvourwusx5rrdyj',
   'w.beamer': '~X16?t]pvtutsvoxuwr~X:puqtntMqDsKqnqplopqoqGsFnnsmtovq ~Yh~Y1>t>q8rwtuxpvtws2r$oylwruquotjroppm~WfrqwpsirpqqorolmpnqgrStlpntm',
   'w.begeleiden': '~Yytyrusxyt0utstqtltryqyn0uswvvswuw1u2wt7u2otstuxptsvvqvkwXtYrjomnp,qtms5^v&$sscspvpxu$!svquT#msnqpoqorgRtppmtmropqjslldoZpml8h7ruwutvqznsenopnslqporpyewa0auTpnpqptpwntnqnnplqhsWwWvhup4nwosmkgrlnoqosoupvi ~Xx%wrvtuuuvt2rzozxwsvvtx3tzs1oxmvrzpvotqxls2;u)3xtzquosesoqmsmqpothkYpepuo1j6xysuqwmthpnppsnpnqrowdth2WtVpopqpsqwpsosmonjrlqgriyRulzpsowmqXsmvk',
@@ -11,7 +11,7 @@ export default {
   'w.garderobe': '(;wsuv<qvpurvt&s7qvpurvt#r+rvpurvt#rxnwsxystqvovs$q~X<s]wrutttswovsupvpuotprmpopqlprqxnuntlpolsmonrpspwo1qqdrkqrrzotYqJt~WFqRspqqpsiors!0swwrupvqxnvmsmnpmprqwoumtlqolrmpnrpvmypratUp~WEsYooqmsp =~Xxr6yn0qsoupwtuorp ~YY~XyEsrtutupvsvw3suqtoupwtwpqn ~Yk~Xyqvvtxputsuxr2qtowqutvoqo ~ZC~Xypuwuwputsu0svstsrg',
   'w.hal': '~Yd8~Xvs~Xrq6stss~X3q~X<s_x/rtpsTsQqPsMq~WjsMqNsoqqp0WqVsOq~WDsBtq?q^t',
   'w.intercom': '~Yf!8rztwvyzvzs7p~X<t,r<wv54vpurvs?!uuot~WbqpqsqlokrlunqponsnponmopoAslqknlknhp~WCtMq~Wmslumunzo&s',
-  'w.koerier': '~YY~X#2r3wyyv0v7s6p7m8>russtq5turvusstu(x6v/qtpsMqpqsopoGsKqUrswouMroptezGvhtptmwm(bsqm~Woucwixj0m',
+  'w.koerier': '~YZ~X:1r2wzyv0v3s2p!n/=rttr7ttsvvuu(w2u5qtpsJqGtNp~WesppsjzKuitqtluqto(asqpepJshtjwjyl0n',
   'w.koffieautomaat': '~Yd8~X(txuuwtxs6q<s,q(s*q<pxmxjuPsKq~WpsVqlomkplqhtNpPtQpPtRqcuhvn0o=t',
   'w.kopje': '~Ya~X9@s2u5wwuuus44uzvyzv1r4rwn0l0lxkujthsow&w3xuusvqusupumwayUvXtPrUsRqAhlnoopnsiwl0o(ljanZsIqZsnzm9l8p ~ZM~YWp.zototmrgol',
   'w.lift': '~Yi&~Xxsxtvwq]t~X<p*s*owlt~WfrMs~WgpmopnqWsLq~WGtEsntpxp~X9s ~Zi~YGxtuxq~Xxpvotaslpooqns~Wmtmvo',

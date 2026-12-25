@@ -1,6 +1,7 @@
+import { Kop } from './leven/kop';
 import type { JSX, ReactNode } from 'react';
 import { Box, Bubble, Clock, ExclaimMark, Ground, PAL, QuestionMark, Shade, Shine, Tick, r1 } from './kit';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch C of 12 December 2026: words that were abstract
@@ -136,8 +137,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // (the conversation of "vragen" and the Gesprek family).
   'w.ietsmis': () => (
     <g>
-      <Bust who="henk" x={93} y={128} scale={0.7} flip bold />
-      <Bust who="bram" x={27} y={128} scale={0.7} bold emotion="worried" talk />
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} bold emotion="worried" talk />
       <g transform="translate(4 0) scale(0.85)">
         <Bubble x={10} y={6} w={40} h={34} tail="left">
           <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
@@ -170,7 +171,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Clock cx={26} cy={22} r={8} hour={8} minute={0} />
       <Ground cx={80} cy={106} rx={32} ry={4} />
       <House x={80} y={104} s={1.3} />
-      <Bust who="bram" x={80} y={127} scale={0.36} />
+      <Figure who="bram" x={80} y={108} s={0.5} step={0.1} head={<Kop who="bram" expr="neutral" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />
     </g>
   ),
 

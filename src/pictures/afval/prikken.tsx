@@ -19,6 +19,7 @@ export default {
           <path d="M82 39V44M90 39V44M98 39V44" stroke={PAL.line} strokeWidth="1.4" />
           <rect x="104" y="43" width="8" height="6" fill={PAL.steel} />
           <rect x="111" y="37" width="3" height="18" rx="1" fill={PAL.steelDark} />
+          <Hand pose="grip" x={91} y={57} rotate={-20} scale={0.72} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
         </g>
       </Move>
       {/* The prick: one drop of blood */}

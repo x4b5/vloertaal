@@ -25,7 +25,7 @@ export default {
       <path d="M90 76Q95 84 95 87.6A5 5 0 0 1 85 87.6Q85 84 90 76Z" fill={PAL.ice} />
       <path d="M90 76Q95 84 95 87.6A5 5 0 0 1 90 92.6Q93 88 90 76Z" fill={PAL.sky} opacity=".5" />
       {/* The caring hand on his forehead */}
-      <Hand pose="side" x={100} y={66} rotate={-84} mirror scale={0.6} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={30} />
+      <Hand pose="side" x={100} y={66} rotate={-84} mirror scale={0.6} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={70} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

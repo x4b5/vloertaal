@@ -27,7 +27,7 @@ export default {
         <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<Kop who="henk" emotion="rest" gaze={[0, 0]} />} />
         <Move kind="fast" dy={-20}>
           <g transform="translate(60 39) scale(.42) translate(-60 -96)">
-            <Kop who="bram" expr="neutral" gaze={[0, 1]} collar />
+            <Kop who="bram" emotion="serious" gaze={[0, 1]} collar />
           </g>
           {/* His arms straight down from both shoulders, the two flat hands on the chest, one on the other */}
           <path d={limb([46.6, 44.6], [55, 74], 9.4, 7.4)} fill={PAL.blue} />

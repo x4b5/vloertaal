@@ -66,7 +66,7 @@ export default {
           <path d={blob([[0.2, 0.12], [0.42, 0.06], [0.62, 0.14], [0.64, 0.46], [0.6, 0.8], [0.4, 0.86], [0.24, 0.8], [0.18, 0.46]])} fill={PAL.red} />
           <path d={`${line(top(0.26, 0.3), top(0.5, 0.22))}${line(top(0.3, 0.62), top(0.56, 0.6))}`} stroke={RED_TOP} strokeWidth="2.4" strokeLinecap="round" />
           <path d={`${line(top(0.24, 0.5), top(0.44, 0.44))}`} stroke={RED_DEEP} strokeWidth="2" strokeLinecap="round" />
-          <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+          <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={76} />
         </Move>
       </g>
     );

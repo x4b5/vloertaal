@@ -18,11 +18,11 @@ export default {
       <Child
         x={34} y={104} s={1.46} age="toddler" lean={38} skin={SKIN.henk} hair="short" tone="blond"
         top={[PAL.red, PAL.redShade]} legs={[PAL.navyLight, PAL.navy]} emotion="sick" mouth="open"
-        near={[[10.4, -24.6], [15.4, -29.2]]} far={[[6.4, -23.4], [9.6, -18]]}
+        near={[[10.4, -24.6], [15.4, -29.2]]} far={[[9, -27], [14, -32]]}
       />
       {/* The stream into the bucket */}
-      <path d="M55.2 55.6Q75 58 80 79.4" fill="none" stroke={PAL.lime} strokeWidth="6.4" strokeLinecap="butt" />
-      <path d="M66 64Q74 68 77 76" fill="none" stroke={PAL.leaf} strokeWidth="2" opacity=".7" />
+      <path d="M56.4 57Q69 58 72 79.4" fill="none" stroke={PAL.lime} strokeWidth="5.4" strokeLinecap="butt" />
+      <path d="M63 60.4Q69.4 63 71 76" fill="none" stroke={PAL.leaf} strokeWidth="2" opacity=".7" />
       {/* The liquid surface hides the end of the stream: it goes into the bucket */}
       <ellipse cx="80" cy="79" rx="16" ry="3" fill={PAL.lime} opacity=".7" />
     </g>

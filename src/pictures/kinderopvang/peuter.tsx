@@ -26,8 +26,8 @@ export default {
             x={X} y={Y} s={S} age="toddler" skin={SKIN.bram} hair="none"
             top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[PAL.blue, PAL.blueShade]} dungarees shoes={PAL.red}
             expr="joy"
-            far={[[-10, -21.6], [-6.6, -15]]}
-            near={[[10.6, -22], [7, -14.6]]}
+            far={[[-11, -23], [-7.6, -17]]}
+            near={[[13, -23], [10, -17]]}
           >
             {/* The ball in its arms */}
             <Shade color={PAL.redShade} opacity={1} at={[9.6, -14, 3.6, 10]}>
@@ -38,7 +38,7 @@ export default {
           </Child>
         </g>
         {/* The bigger toddler head, low on the shoulders */}
-        <ChildHead x={X} y={neck + 4.6} s={0.38 * S * 1.28} age="toddler" skin={SKIN.bram} hair="short" tone="light" expr="joy" bold neck={false} />
+        <ChildHead x={X} y={neck + 2} s={0.38 * S * 1.04} age="toddler" skin={SKIN.bram} hair="short" tone="light" expr="joy" bold neck={false} />
       </g>
     );
   },

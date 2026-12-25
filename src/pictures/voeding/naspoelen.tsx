@@ -11,15 +11,15 @@ export default {
       {/* The rinse nozzle and its hose */}
       <path d="M30 6Q48 6 52 18" fill="none" stroke={PAL.steel} strokeWidth="6" />
       <path d="M46 16H62L60 26H48Z" fill={PAL.slate} />
-      {/* The stream of clean water */}
-      <path d="M48 26H60L66 64H44Z" fill={PAL.ice} />
-      <path d="M50 30L47 60M54 30V62M58 30L62 60" stroke={PAL.sky} strokeWidth="2.2" strokeDasharray="6 5" />
       {/* The plate, tilted: its underside edge, its face, the clean shining part */}
       <ellipse cx="64" cy="70" rx="36" ry="15" fill={PAL.steel} transform="rotate(10 64 70) translate(0 4)" />
       <ellipse cx="64" cy="70" rx="36" ry="15" fill={PAL.white} transform="rotate(10 64 70)" />
       <ellipse cx="64" cy="70" rx="33" ry="13" fill="none" stroke={PAL.blueLight} strokeWidth="2.4" transform="rotate(10 64 70)" />
       <ellipse cx="64" cy="70" rx="22" ry="8.4" fill={PAL.paper} transform="rotate(10 64 70)" />
-      <Sparkle x={44} y={64} r={6} color={PAL.sky} />
+      {/* The stream of clean water */}
+      <path d="M48 26H60L67 66Q55 72 43 64Z" fill={PAL.ice} />
+      <path d="M50 30L47 60M54 30V62M58 30L62 60" stroke={PAL.sky} strokeWidth="2.2" strokeDasharray="6 5" />
+      <Sparkle x={38} y={70} r={6} color={PAL.sky} />
       {/* The foam running off at the lower edge */}
       {[[88, 78, 6], [98, 80, 5], [80, 81, 4.4]].map(([x, y, r]) => (
         <g key={`${x}${y}`}>

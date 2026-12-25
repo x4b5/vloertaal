@@ -115,7 +115,7 @@ export default {
   'w.ziek': () => (
     <g>
       <Bust who="amina" x={58} y={120} scale={0.78} emotion="sick" arms="forehead" bold />
-      <Thermometer x={64} y={80} angle={18} len={38} />
+      <g transform="translate(63 78) scale(.62)"><Thermometer x={0} y={0} angle={20} len={30} /></g>
       {/* Sweat drop */}
       <path d="M98 34Q104 44 104 48A6 6 0 0 1 92 48Q92 44 98 34Z" fill={PAL.ice} />
       <Motion x={58} y={20} dir={-90} spread={80} n={3} len={6} gap={10} color={PAL.red} width={3.4} />

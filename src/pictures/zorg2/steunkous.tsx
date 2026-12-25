@@ -36,9 +36,9 @@ export default {
         <rect x="35" y={TOP - 2} width="40" height="9" rx="3" fill={PAL.card} />
         <path d={[41, 47, 53, 59, 65, 71].map((x) => `M${x} ${TOP}V${TOP + 5}`).join('')} stroke={PAL.cardShade} strokeWidth="1.6" />
         {/* The hands pulling it up */}
-        <Hand pose="pinch" x={21} y={TOP - 2} rotate={90} scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={16} />
-        <Hand pose="pinch" x={89} y={TOP - 2} rotate={-90} mirror scale={0.46} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={16} />
-        <Arrow from={[100, 40]} to={[100, 12]} width={5} head={10} />
+        <Hand pose="pinch" x={12} y={TOP - 4} rotate={90} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={44} />
+        <Hand pose="pinch" x={98} y={TOP - 4} rotate={-90} mirror scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={44} />
+        <Arrow from={[100, 34]} to={[100, 10]} width={5} head={10} />
       </g>
     );
   },

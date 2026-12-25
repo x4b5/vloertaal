@@ -1056,19 +1056,28 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
       </>
     );
   };
-  /** One of the kit's hands at the end of a forearm from a to b (the fingers carry on along it). */
-  const hand = (pose: HandPose, a: Pt, b: Pt, k: number, mirror = false) => (
-    <Hand pose={pose} x={r1(b[0])} y={r1(b[1])} rotate={r1((Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI + 90)} scale={k} skin={skin} mirror={mirror} />
+  /** The near arm across the chest, its fingers round the other upper arm. */
+  const over = () => (
+    <>
+      <path d={limb([28.6, 107], [23.4, 126], 15.6, 14)} fill={bare ? s : cloth} />
+      {bare && <path d={limb([28.8, 106], [25.6, 116], 16, 15.4)} fill={cloth} />}
+      <path d="M36.4 107Q35.4 114 33 119" fill="none" stroke={bare ? skin[1] : cuff} strokeWidth="1.6" strokeLinecap="round" />
+      <path d={limb([24, 126], [81, 113.6], 16.6, 13.6)} fill={bare ? skin[1] : cuff} />
+      {fore([24, 126.4], [81, 114], 15)}
+      {[0, 1, 2, 3].map((i) => (
+        <path key={i} d={digit([84, 109.6 + i * 3.2], [92, 107.4 + i * 3.3], [97.6 - i * 0.7, 110 + i * 3.4], 5, 4.2)} fill={s} stroke={skin[1]} strokeWidth="1" paintOrder="stroke" />
+      ))}
+      <path d="M79 108.4Q84 105.4 88.4 107V121.6Q84 121.6 80.4 119.6Z" fill={s} />
+    </>
   );
   switch (arms) {
     case 'crossed':
-      // The lower arm's hand is tucked under the other arm; the upper one's lies on the upper arm there.
+      // One forearm goes behind the other and under the far upper arm; the front one's fingers lie round
+      // the near upper arm (the owner, 24 December 2026: no loose flat hand, no stump).
       return (
         <g>
-          {fore([24, 129], [92, 114], 14)}
-          <path d={limb([97, 131], [42, 116], 15, 12)} fill={bare ? skin[1] : cuff} />
-          {fore([97, 128], [42, 112], 15)}
-          {hand('side', [97, 128], [42, 112], 0.42)}
+          <path d={limb([97, 126], [42, 110], 14, 12)} fill={bare ? skin[1] : cuff} />
+          {over()}
         </g>
       );
     case 'shrug':
@@ -1093,13 +1102,8 @@ export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arm
         </g>
       );
     case 'clutch':
-      return (
-        <g>
-          {hang ? fore([24, 127], [88, 116], 13) : fore([20, 134], [91, 126], 13)}
-          {/* The fingers round the outside of the other upper arm, the thumb in front of it */}
-          <Hand pose="hold" x={hang ? 89 : 92} y={hang ? 116 : 126} rotate={28} scale={0.74} skin={skin} mirror />
-        </g>
-      );
+      // The hand round the other upper arm, as the front arm of 'crossed'
+      return over();
     case 'raised':
     default:
       return (

@@ -27,7 +27,7 @@ export default {
       </g>
       {/* The hand, flat on the crown, fingers pointing back (the side pose of 5 December 2026, palm
           down); the way it strokes */}
-      <Hand pose="side" x={76} y={39} rotate={-96} scale={0.7} skin={SKIN.bram} sleeve={[PAL.green, PAL.greenShade]} mirror />
+      <Hand pose="side" x={76} y={39} rotate={-96} scale={0.7} skin={SKIN.bram} sleeve={[PAL.green, PAL.greenShade]} mirror arm={81} />
       <path d="M32 24Q46 18 60 22" fill="none" stroke={PAL.line} strokeWidth="2.6" />
       <path d="M32 24L36.6 19.8M32 24L37.6 26.4" fill="none" stroke={PAL.line} strokeWidth="2.6" />
     </g>

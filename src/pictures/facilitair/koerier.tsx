@@ -6,7 +6,7 @@ export default {
   // "de koerier": the courier — Amina brings a parcel: she holds a taped box with a shipping label in
   // both hands in front of her.
   'w.koerier': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" transform="translate(0 5)">
       {/* The box in her hands: her flat hands on its two sides, palms in, the thumbs over its front
           (pose "side"), her arms from the shoulders (6 December 2026) */}
       <Bust who="amina" x={58} y={116} scale={0.76} expr="pleased" bold reach={[

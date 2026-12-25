@@ -523,10 +523,11 @@ export default {
       <path d="M26 88V110M46 88V110M66 88V110M86 88V110M106 88V110" stroke={PAL.white} strokeWidth="5" opacity=".7" />
       <Plate cx={58} cy={82} rx={20} food />
       {/* Fork and knife */}
-      <path d="M30 76V88M88 76V88" stroke={PAL.steel} strokeWidth="3.2" strokeLinecap="round" />
+      {/* Fork and knife flat on the cloth, beside the plate */}
+      <path d="M24 86L31 80M28.6 78.4L31.6 81.4M30.8 77.2L33.6 80.2M85 79L91 86" fill="none" stroke={PAL.steelDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* Glass */}
       <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
-      <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.red} opacity=".8" />
+      <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />
       <path d="M100 68V80M94 81H106" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
     </g>
   ),
@@ -613,13 +614,13 @@ export default {
       <Coin cx={61} cy={83} r={8} />
       <Coin cx={52} cy={70} r={8} />
       <rect x="24" y="44" width="56" height="62" rx="12" fill="none" stroke={PAL.ice} strokeWidth="3" />
-      <rect x="20" y="38" width="64" height="9" rx="4" fill={PAL.skyShade} />
+      {/* The open rim: the coin can go in */}
+      <ellipse cx="52" cy="44" rx="27" ry="5" fill={PAL.white} stroke={PAL.ice} strokeWidth="3.4" />
       <Shine d="M30 58V92" width={4} opacity={0.8} />
       {/* Coin about to drop in */}
       <Coin cx={58} cy={20} r={9} />
       {/* The coin between thumb and index finger, just before it lets go */}
-      <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
-      <path d="M58 33V40" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror arm={65} />
       <Sparkle x={98} y={64} r={7} />
       <Sparkle x={12} y={24} r={5} />
     </g>

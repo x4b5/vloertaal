@@ -19,8 +19,8 @@ export default {
   'w.laadpaal': '~Yf!&rvttws>q~X@s!xr%k7o4s%vwtuvrzqtpumuCngscyhulrruxssur3pvosIq~WnsoqpnseuovqqJsQqQsPqPsXsnxo9s',
   'w.plakken': '~X_o[sutq.ovntruw,p<;r]u]zttr~Xzpt~Wci~WZo~WMwEzpqqpsKqYspzp-n,m#q8rqgmuornofooltkomrotmqlunvowfrqnqpnrhpWsp ~Zg~ZJvsstr(qtpsnqkk~WXrjrnpqisnvq7qus~X0s',
   'w.profielmeter': '~Yf!0rvustq[xtuvr~YGzstvryur0utw$0spurzvttqu+497wyqvps~WJqOtarWp~Wqt~Wiqpqrnvk3f%aroso0nussttq!jsnupyputritoupxrsQq~WUtmxppltprlqpsnrlqnspsivo',
-  'w.ruit': '~Yi&~Xwt0uyw<[48r?q,t,q)r+qtTscygqnk~WesNqHs~WlrpqqprisNqOsRqOsRqKsgulxm0p~X-s',
+  'w.ruit': '~Yi&~Xut2uyw.>35vyr[q&t)q-r+qtpsuwqsps~Worpqnk~WisKqGs~WlrpqqprksLqOsRqOsRqKsgulxm0p~X-s',
   'w.sleutelkast': '~Yi&[t{qvstvutsvs.q~X=s.q.pwnt~V?pEtnponZnUpoqqoqbtLp~WBtUto^c:s',
-  'w.vloermat': '~Z00vsszq*t-p)s*q&t.q!qtotJfpt~Worg+msPtrvk4UslmqnrmZtnqopqpso4W~WpsppqGsQqSsOqKshvjynyq~X-s.p[sxx48sWsp/h',
+  'w.vloermat': '~Z00vsszq*t-p)s*q&t.q!qtotJfpt~Wori8ptGvpvqtvsttsuqvMspqqoumtromVtnqopqpso0dvk~WpsppqGsQqSsOqKshvjynyq~X-s.p[sxx48sWsp/h',
   'w.wasstraat': '~Yf!~Xrt~Xxqvts0pvosZsr59svttvq~YDs<r6pvmt~Wosnpopqormopoxnwmtlslqlnmlpl~Wkroznwjuhrlooomilrlpppqnqatewotr3p3o2cnpoopnrmtkwnyqun0oyttsvwurwttutw+r1vyy27tiwnwqqQnopopmrmvlwpqctmuovq7sqc~WLqKs~Wgqpqoorjtouq<q_t',
 } as Record<string, string>;

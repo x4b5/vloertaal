@@ -293,7 +293,7 @@ export default {
           <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
         </g>
         {/* The thief, his near hand in the bag */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
       </g>
@@ -307,7 +307,7 @@ export default {
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
   'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.14} step={0.15} left trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-13.4, -61], [-7.6, -51]]} />;
+    const thief = <Figure who="stranger" x={70} y={112} s={1.04} step={0.15} left near={[[-12, -60], [-7.4, -51.6]]} trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-13.4, -61], [-7.6, -51]]} />;
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -326,12 +326,12 @@ export default {
         </g>
         <circle cx="103" cy="23" r="2" fill={PAL.red} />
         {/* The thief, rimmed for the dark card */}
-        <g stroke={PAL.steel} strokeWidth="3.2">{thief}</g>
+        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         {/* The tin going into his pocket, the pocket's flap over it */}
         <Move kind="from" dy={-16} once>
           <Tin x={72} y={55} w={13} h={18} />
-          <Fingers x={78.5} y={53} s={0.5} skin={SKIN.henk} />
+          <Fingers x={78.5} y={57} s={0.5} skin={SKIN.henk} />
         </Move>
         <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.6" paintOrder="stroke" />
       </g>
@@ -370,8 +370,8 @@ export default {
       </g>
       </Move>
       {/* The arrow that turns back */}
-      <path d="M28 20H80Q102 20 102 44Q102 70 88 79" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
-      <polygon points="72 93 88 93.7 73.5 77.1" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
+      <path d="M28 20H80Q102 20 102 42Q102 56 94 66" fill="none" stroke={PAL.sky} strokeWidth="8" strokeLinecap="round" />
+      <polygon points="82 82 86 62 101 74" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

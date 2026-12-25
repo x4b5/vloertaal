@@ -18,8 +18,10 @@ export default {
       <rect x="84" y="82" width="16" height="24" rx="1.6" fill={PAL.slateDark} />
       <rect x="64" y="74" width="10" height="8" rx="1.6" fill={PAL.ice} />
       {/* Bram with a box */}
-      <Bust who="bram" x={50} y={124} scale={0.6} expr="pleased" bold />
-      <Box x={2} y={94} w={28} h={20} depth={8} />
+      <Bust who="bram" x={50} y={124} scale={0.6} expr="pleased" bold reach={[
+        { side: 'l', pose: 'side', x: 27, y: 119, rotate: 4, scale: 0.48, elbow: [23, 135], hold: <Box x={29} y={101} w={34} h={18} depth={9} /> },
+        { side: 'r', pose: 'side', x: 73, y: 117, rotate: -4, scale: 0.48, mirror: true, elbow: [79, 133] },
+      ]} />
       {/* The clock, the break sign over the dashed line, and the arrow going on past it */}
       <Clock cx={16} cy={30} r={12} hour={10} minute={0} />
       <rect x="54" y="2" width="20" height="18" rx="2" fill={PAL.blue} />

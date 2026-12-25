@@ -26,7 +26,7 @@ export default {
       <circle cx="10" cy="78" r="1.6" fill={PAL.slateDark} />
       {/* Bram reaching in with the screwdriver */}
       <Figure who="bram" x={84} y={104} s={0.92} step={0.3} left expr="thinking" near={[[16, -66], [28, -64]]}>
-        <g transform="translate(28 -64) rotate(180)">
+        <g transform="translate(30 -64)">
           <rect x="-2" y="-3" width="12" height="6" rx="1.4" fill={PAL.red} />
           <path d="M10 0H22" stroke={PAL.steel} strokeWidth="2.4" />
         </g>

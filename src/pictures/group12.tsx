@@ -328,10 +328,10 @@ export default {
         <Bust who="amina" x={96} y={122} scale={0.48} expr="neutral" />
         <Bust who="jada" x={60} y={124} scale={0.48} tilt={-8} expr="joy" squint />
         {/* His hand beside his mouth, the arm from the shoulder (6 December 2026) */}
-        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
+        <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" talk reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
       </g>
-      <g transform="translate(9 13) scale(0.9)">
-        <Bubble x={8} y={12} w={40} h={24} tail="right" fill={PAL.paper} depth={PAL.mist}>
+      <g transform="translate(9 6) scale(0.9)">
+        <Bubble x={8} y={12} w={40} h={24} tail="left" fill={PAL.paper} depth={PAL.mist}>
           <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
         </Bubble>
       </g>
@@ -467,8 +467,8 @@ export default {
   // exclamation mark and a line; Amina, who hears it, does not like it.
   'w.opmerking': () => (
     <g>
-      <Bust who="bram" x={24} y={128} scale={0.73} expr="neutral" talk />
-      <Bust who="amina" x={99} y={128} scale={0.65} expr="disappointed" flip />
+      <Bust who="bram" x={24} y={134} scale={0.73} expr="neutral" talk />
+      <Bust who="amina" x={99} y={134} scale={0.65} expr="disappointed" flip />
       <g transform="translate(9 0) scale(0.85)">
         <Bubble x={36} y={8} w={58} h={40} tail="left">
           <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
@@ -540,17 +540,20 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={128} scale={0.62} expr="pleased" />
-      <Move kind="show" once>
-        <Bulb cx={94} cy={30} r={12} />
-      </Move>
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
+        <>
       {/* Open book held in front of her */}
-      <Move kind="from" dy={18}>
+      <g>
         <path d="M22 92L56 98V122L22 116Z" fill={PAL.redShade} />
         <path d="M90 92L56 98V122L90 116Z" fill={PAL.red} />
         <path d="M25 88Q42 86 56 94V116Q42 108 25 110Z" fill={PAL.white} />
         <path d="M87 88Q70 86 56 94V116Q70 108 87 110Z" fill={PAL.paperShade} />
         <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      </g>
+        </>
+      ) }, { side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126] }]} />
+      <Move kind="show" once>
+        <Bulb cx={94} cy={30} r={12} />
       </Move>
     </g>
   ),

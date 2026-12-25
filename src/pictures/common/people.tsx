@@ -1,7 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
-import { Heart, House } from '../daily/parts';
+import { House } from '../daily/parts';
 import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
 import { Splash } from '../verf';
 
@@ -42,7 +42,17 @@ export default {
     <g>
       <Bust who="jada" x={35} y={114} scale={0.66} expr="joy" bold />
       <Bust who="amina" x={85} y={114} scale={0.66} expr="joy" flip bold />
-      <Heart x={60} y={22} w={22} />
+      <g transform="translate(0 7)">
+        <rect x="8" y="98" width="104" height="13" rx="2" fill={PAL.wood} />
+        <rect x="8" y="106" width="104" height="5" rx="1" fill={PAL.woodShade} />
+        {[46, 74].map((cx, i) => (
+          <g key={cx}>
+            <path d={`M${cx - 8} 82H${cx + 8}L${cx + 6} 99H${cx - 6}Z`} fill={i ? PAL.orange : PAL.sky} />
+            <path d={`M${cx + 7.4} 86Q${cx + 13.6} 86 ${cx + 12.6} 90.6Q${cx + 11.6} 95 ${cx + 6.6} 94`} fill="none" stroke={i ? PAL.orange : PAL.sky} strokeWidth="2.6" />
+            <ellipse cx={cx} cy="82" rx="8" ry="2.2" fill={PAL.brown} />
+          </g>
+        ))}
+      </g>
     </g>
   ),
   // "de buurman": the man next door, waving over the hedge in front of his house.
@@ -57,11 +67,14 @@ export default {
   // "heten" (memory picture): someone points at the name on their badge.
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold />
+      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 83.4, y: 118.8, rotate: 20, scale: 0.5, elbow: [80, 122], under: (
+        <>
       <rect x="54" y="60" width="58" height="42" rx="5" fill={PAL.red} />
       <rect x="54" y="74" width="58" height="22" fill={PAL.white} />
       <path d="M66 67H100" stroke={PAL.white} strokeWidth="3.4" />
       <path d="M62 88Q66 78 69 88T76 88Q79 79 82 88T89 87Q93 80 96 87T104 86" fill="none" stroke={PAL.navy} strokeWidth="3.4" />
+        </>
+      ) }]} />
     </g>
   ),
 
@@ -75,7 +88,7 @@ export default {
   'w.verdrietig': () => (
     <g>
       <Bust who="henk" x={60} y={118} scale={0.88} emotion="sad" bold />
-      <path d="M73 66Q78 73 78 76A5 5 0 0 1 68 76Q68 73 73 66Z" fill={PAL.ice} stroke={PAL.sky} strokeWidth="1.4" />
+      <path transform="translate(73 61) scale(.68) translate(-73 -66)" d="M73 66Q78 73 78 76A5 5 0 0 1 68 76Q68 73 73 66Z" fill={PAL.ice} stroke={PAL.sky} strokeWidth="1.4" />
     </g>
   ),
   // "de honger" (memory picture): an empty plate, and someone who thinks of bread.
@@ -92,8 +105,8 @@ export default {
   // "lachen": two colleagues laugh together.
   'w.lachen': () => (
     <g strokeLinecap="round">
-      <Bust who="bram" x={36} y={114} scale={0.68} expr="joy" talk bold />
-      <Bust who="jada" x={86} y={114} scale={0.68} expr="joy" talk flip bold />
+      <Bust who="bram" x={36} y={114} scale={0.68} expr="joy" squint bold />
+      <Bust who="jada" x={86} y={114} scale={0.68} expr="joy" squint flip bold />
       {[[60, 24, 0], [49, 28, -30], [71, 28, 30]].map(([x, y, a]) => <path key={x} d="M0 5V-7" stroke={PAL.yellow} strokeWidth="4.6" transform={`translate(${x} ${y}) rotate(${a})`} />)}
     </g>
   ),
@@ -103,7 +116,7 @@ export default {
       <path d="M8 78Q24 66 42 74T78 74T112 76V104Q92 112 72 104T34 106T8 102Z" fill={PAL.purpleLight} />
       <path d="M8 92Q24 84 42 92T78 92T112 92V104Q92 112 72 104T34 106T8 102Z" fill={PAL.purple} />
       {[[20, 82], [98, 82], [88, 100], [30, 98], [56, 101]].map(([x, y]) => <path key={x} d={`M${x} ${y}l-3 -4M${x} ${y}l1 -5M${x} ${y}l4 -3`} stroke={PAL.white} strokeWidth="1.8" />)}
-      <Hand pose="press" x={78} y={38} rotate={-140} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} />
+      <Hand pose="press" x={78} y={38} rotate={-140} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={66} />
       <path d="M22 66Q18 60 22 54M34 62Q30 55 34 49" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
     </g>
   ),
@@ -124,6 +137,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <circle cx="60" cy="60" r="50" fill={SKIN.bram[0]} />
       <path d="M22 34Q32 27 43 32M77 32Q88 27 98 34" fill="none" stroke={PAL.brown} strokeWidth="4.6" />
+      {[34, 86].map((x) => <g key={x}><ellipse cx={x} cy="44" rx="8" ry="5" fill={PAL.white} /><circle cx={x} cy="44" r="3.8" fill={PAL.skyShade} /><circle cx={x} cy="44" r="1.8" fill={PAL.ink} /><path d={`M${x - 8.6} 43Q${x} 35.6 ${x + 8.6} 43`} fill="none" stroke={PAL.brown} strokeWidth="2.6" /></g>)}
       <path d="M57 28Q55 48 47 64Q40 76 49 80Q54 82 60 86Q66 82 71 80Q80 76 73 64Q65 48 63 28Z" fill={SKIN.bram[1]} opacity=".45" />
       <path d="M56 30Q55 50 47 64Q41 76 50 79Q55 79 60 85Q65 79 70 79Q79 76 73 64" fill="none" stroke={SKIN.bram[1]} strokeWidth="3.6" />
       <path d="M52 76Q54 73 57 77M68 76Q66 73 63 77" fill="none" stroke={PAL.brown} strokeWidth="3" />

@@ -107,8 +107,8 @@ export default {
   // turned to him.
   'w.vragen': () => (
     <g>
-      <Bust who="henk" x={93} y={128} scale={0.7} flip bold />
-      <Bust who="bram" x={27} y={128} scale={0.7} talk bold />
+      <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
+      <Bust who="bram" x={27} y={134} scale={0.7} talk bold />
       <g transform="translate(8 0) scale(0.85)">
         <Bubble x={34} y={6} w={46} h={40} tail="left">
           <QuestionMark x={57} y={26} size={30} color={PAL.sky} />
@@ -161,7 +161,7 @@ export default {
         </g>
       ) }]} />
       {/* Bram's flat hand on Henk's shoulder, palm down, his arm from his own shoulder */}
-      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 44, y: 101, rotate: 76, scale: 0.44, elbow: [40, 120], move: { kind: 'from', dx: -8, dy: 6 } }]} />
+      <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 47, y: 105, rotate: 62, scale: 0.44, elbow: [35, 114], move: { kind: 'from', dx: -8, dy: 6 } }]} />
       <Move kind="show">
         <Motion x={60} y={92} dir={-90} spread={70} n={3} len={7} gap={6} color={PAL.orange} width={3.4} />
       </Move>

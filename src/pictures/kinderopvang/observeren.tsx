@@ -1,3 +1,4 @@
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Move } from '../kit';
 import { Child } from '../child';
@@ -11,17 +12,19 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={96} cy={106} rx={20} ry={3} />
       {/* Henk watches, the clipboard in his hand */}
-      <Bust who="henk" x={30} y={118} scale={0.68} expr="thinking" bold reach={[
-        { side: 'r', pose: 'pinch', x: 61, y: 117, rotate: 4, scale: 0.46, elbow: [60, 134], keep: true, hold: (
-          <g transform="translate(36 5) rotate(5 31 90)">
-            <rect x="14" y="70" width="32" height="38" rx="3" fill={PAL.card} />
-            <rect x="17" y="75" width="26" height="30" rx="1.5" fill={PAL.white} />
-            <rect x="24" y="66.6" width="12" height="7" rx="2" fill={PAL.steel} />
-            <path d="M21 83H39M21 90H39M21 97H32" stroke={PAL.line} strokeWidth="2.2" />
+      {/* The clipboard on his forearm in front of him, his other hand writes down what he sees */}
+      <Bust who="henk" look="r" x={32} y={124} scale={0.74} expr="neutral" bold reach={[
+        { side: 'l', pose: 'side', x: 24, y: 118, rotate: 76, scale: 0.42, mirror: true, elbow: [4, 126], under: (
+          <g transform="rotate(4 36 104)">
+            <rect x="22" y="90" width="30" height="36" rx="3" fill={PAL.card} />
+            <rect x="25" y="95" width="24" height="30" rx="1.5" fill={PAL.white} />
+            <rect x="31" y="87" width="12" height="6.4" rx="2" fill={PAL.steel} />
+            <path d="M28 100H46M28 106H40" stroke={PAL.line} strokeWidth="2.2" />
           </g>
         ) },
+        { side: 'r', x: 62, y: 114, elbow: [70, 126], ownHand: <WritingHand x={40} y={111} scale={0.4} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={20} /> },
       ]} />
-      <g transform="translate(17 0)">
+      <g transform="translate(19 0)">
             {/* The toddler (child.tsx) sitting on the floor, putting a block on its stack */}
       <rect x="88" y="88" width="11" height="11" rx="1.6" fill={PAL.red} />
       <rect x="88" y="88" width="11" height="2.8" rx="1" fill={PAL.redLight} opacity=".6" />

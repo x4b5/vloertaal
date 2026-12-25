@@ -22,7 +22,7 @@ export default {
       />
       {/* The kite on its string, swaying from the hand */}
       <Move kind="turn" turn={28} at={[66, 40]}>
-        <path d="M66 40Q84 46 96 40" fill="none" stroke={PAL.slate} strokeWidth="1.8" />
+        <path d="M66 40Q86 40 96 23" fill="none" stroke={PAL.steelDark} strokeWidth="1.2" />
         <path d="M96 40Q91 47 97 52Q102 58 97 64" fill="none" stroke={PAL.red} strokeWidth="2.2" />
         <path d="M96 8L108 22L96 40L84 22Z" fill={PAL.red} />
         <path d="M96 8L108 22L96 22Z" fill={PAL.redShade} />

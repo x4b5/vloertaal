@@ -59,7 +59,7 @@ export default {
   // "glimlachen": to smile — Jada, close up, with a warm smile; a sparkle beside her face.
   'w.glimlachen': () => (
     <g>
-      <Bust who="jada" x={58} y={124} scale={0.8} expr="joy" />
+      <Bust who="jada" x={58} y={124} scale={0.8} expr="pleased" />
       <Sparkle x={100} y={40} r={9} color={PAL.yellow} />
       <Sparkle x={18} y={58} r={6} color={PAL.yellow} />
     </g>
@@ -111,7 +111,7 @@ export default {
   // goes up once.
   'w.omhoog': () => (
     <g>
-      <Hand pose="point" x={38} y={116} scale={1.2} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="point" x={38} y={100} scale={1.1} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       <Move kind="slow" dy={20} once>
         <Arrow from={[88, 104]} to={[88, 14]} color={PAL.sky} width={11} head={18} />
       </Move>
@@ -122,7 +122,7 @@ export default {
   // arrow goes down once.
   'w.omlaag': () => (
     <g>
-      <Hand pose="point" x={38} y={4} rotate={180} scale={1.2} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="point" x={38} y={20} rotate={180} scale={1.1} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
       <Move kind="slow" dy={-20} once>
         <Arrow from={[88, 16]} to={[88, 106]} color={PAL.sky} width={11} head={18} />
       </Move>

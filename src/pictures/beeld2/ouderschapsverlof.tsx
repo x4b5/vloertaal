@@ -1,5 +1,6 @@
+import { Pose } from '../poses';
 import type { JSX } from 'react';
-import { BUST_SLEEVE, Calendar, Ground, Hand, PAL, SKIN } from '../kit';
+import { Calendar, Ground, PAL, SKIN } from '../kit';
 import { Child } from '../child';
 
 /**
@@ -19,14 +20,15 @@ export default {
   'w.ouderschapsverlof': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <LeaveCalendar />
-      {/* The parent's hand from above (Bram's blue sleeve), fingers down */}
-      <Hand pose="side" x={94} y={20} rotate={176} scale={0.66} skin={SKIN.bram} sleeve={BUST_SLEEVE.bram} arm={40} />
-      <Ground cx={70} cy={106} rx={22} ry={4} />
+      <Ground cx={78} cy={106} rx={38} ry={4} />
+      {/* The parent, whole, the child's hand in his */}
+      <Pose who="bram" bare x={97} y={62} s={0.98} left lean={3} tilt={6} expr="pleased" gaze={[1, 0.6]} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]}
+        near={[[4, 21], [6, 41]]} far={[[-1, 21], [-4, 41]]} nearArm={[[14, -19], [20, -4]]} />
       {/* The toddler, its hand up round the parent's fingers */}
       <Child
-        x={70} y={105} s={1.4} age="toddler" step={0.2} skin={SKIN.bram} hair="short" tone="brown"
+        x={61} y={105} s={1.16} age="toddler" step={0.2} skin={SKIN.bram} hair="short" tone="brown"
         top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[PAL.blue, PAL.blueShade]} dungarees shoes={PAL.red} expr="joy"
-        near={[[11, -29], [15.6, -39]]}
+        near={[[11, -30], [14, -40]]}
       />
     </g>
   ),

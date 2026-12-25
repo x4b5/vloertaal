@@ -83,11 +83,11 @@ export function Guide({ who, place }: { who: CharacterId; place: ReactNode }) {
   const jk = 0.56;
   return (
     <g>
-      <ellipse cx={82} cy={90} rx={31} ry={36} fill={PAL.yellowLight} opacity=".85" />
+      <ellipse cx={84} cy={92} rx={31} ry={36} fill={PAL.yellowLight} opacity=".85" />
       <Bust who="jada" x={jx} y={124} scale={jk} expr="pleased" bold />
       <LearnerBadge cx={jx + (49 - 60) * jk} cy={124 + (104 - 134) * jk} w={11} />
-      <Bust who={who} x={82} y={124} scale={0.64} expr="pleased" talk bold flip />
-      <PlaceBadge cx={80} cy={31} r={25}>{place}</PlaceBadge>
+      <Bust who={who} x={84} y={128} scale={0.6} expr="pleased" talk bold flip />
+      <PlaceBadge cx={84} cy={27} r={24}>{place}</PlaceBadge>
     </g>
   );
 }
