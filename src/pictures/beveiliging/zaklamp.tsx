@@ -1,4 +1,5 @@
-import { staaflamp } from '../echt/huisspul';
+import { Move } from '../kit';
+import { lichtstraal, staaflamp } from '../echt/huisspul';
 import type { JSX } from 'react';
 
 export default {
@@ -6,5 +7,10 @@ export default {
   // yellow switch, a wide steel head with its lit glass on the right, and a wide yellow beam of light
   // shining out of it.
   // Once: the torch goes on (the beam fades in).
-  'w.zaklamp': () => staaflamp(),
+  'w.zaklamp': () => (
+    <g>
+      <Move kind="show">{lichtstraal()}</Move>
+      {staaflamp()}
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;

@@ -207,9 +207,10 @@ export const kogelgewicht = teken('kogelgewicht', (p) => {
   p.l('M92 426L62 412L40 424M386 426L414 410L446 426M414 410L424 396M62 412L56 398', '#59656d', 4);
 });
 
+/** The beam of the torch. */
+export const lichtstraal = teken('lichtstraal', (p) => { p.p('M372 168L476 66V402L372 300Z', p.lin(372, 0, 476, 0, [0, '#ffe68a', 0.95], [0.5, '#ffefb0', 0.55], [1, '#fff6d6', 0])); });
 /** A black metal torch on its side with its beam. */
 export const staaflamp = teken('staaflamp', (p) => {
-  p.p('M372 168L476 66V402L372 300Z', p.lin(372, 0, 476, 0, [0, '#ffe68a', 0.95], [0.5, '#ffefb0', 0.55], [1, '#fff6d6', 0]));
   p.gloed(214, 326, 200, 20, '#1c2a33', 0.6);
   const zwart = (y0: number, y1: number) => p.lin(0, y0, 0, y1, [0, '#2b343a'], [0.18, '#a5b1b8'], [0.34, '#4b565e'], [0.75, '#161c20'], [1, '#39434a']);
   p.p('M22 206H40V262H22Q12 260 12 246V222Q12 208 22 206Z', zwart(206, 262)).p('M38 196H234V272H38Z', zwart(196, 272));
