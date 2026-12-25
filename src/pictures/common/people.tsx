@@ -1,3 +1,4 @@
+import { boeket } from '../echt/buiten';
 import { tand } from '../echt/huisraad';
 import { vuil } from '../echt/huisraad';
 import { klein } from '../echt/huisraad';
@@ -202,12 +203,7 @@ export default {
   // "mooi" and "lelijk" (memory pictures): a vase with fresh flowers, and one cracked with a dead one.
   'w.mooi': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M60 74V42M60 74L38 44M60 74L83 46" stroke={PAL.leafShade} strokeWidth="4" />
-      <path d="M54 62Q42 64 38 56Q48 52 54 62ZM66 62Q78 64 82 56Q72 52 66 62Z" fill={PAL.leaf} />
-      {([[60, 28, PAL.red, PAL.redShade], [34, 38, PAL.orange, PAL.orangeShade], [87, 40, PAL.purple, PAL.purpleShade]] as const).map(([x, y, c, d]) => (
-        <g key={x}>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={x} cy={y - 8} r="7.4" fill={a > 90 && a < 270 ? d : c} transform={`rotate(${a} ${x} ${y})`} />)}<circle cx={x} cy={y} r="5" fill={PAL.yellow} /></g>
-      ))}
-      <path d="M44 70H76L72 80Q82 88 78 100Q76 106 70 106H50Q44 106 42 100Q38 88 48 80Z" fill={PAL.sky} /><path d="M68 70H76L72 80Q82 88 78 100Q76 106 70 106H62Q72 92 66 80Z" fill={PAL.skyShade} />
+      <g transform="translate(-4 0)">{boeket()}</g>
       <path d="M100 74L103 82L111 85L103 88L100 96L97 88L89 85L97 82Z" fill={PAL.yellow} />
     </g>
   ),

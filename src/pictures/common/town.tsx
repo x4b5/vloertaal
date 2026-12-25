@@ -1,3 +1,4 @@
+import { tuin } from '../echt/buiten';
 import { stad } from '../echt/plekken';
 import { vogel } from '../echt/huishoud';
 import { water } from '../echt/dagelijks';
@@ -238,14 +239,7 @@ export default {
   // "de vogel": a small blue bird on a branch.
   'w.vogel': vogel,
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
-  'w.tuin': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {[8, 22, 36, 50, 64, 78, 92].map((x) => <path key={x} d={`M${x} 80V46L${x + 6} 40L${x + 12} 46V80Z`} fill={PAL.cardLight} />)}<path d="M6 54H110M6 70H110" stroke={PAL.cardShade} strokeWidth="4" />
-      <path d="M88 82V50" stroke={PAL.brown} strokeWidth="7" /><Kruin bollen={[[78, 36, 14], [98, 36, 14], [88, 22, 14], [88, 42, 13]]} />
-      <path d="M4 78H116V106H4Z" fill={PAL.leaf} /><path d="M4 98H116V106H4Z" fill={PAL.leafShade} />
-      {([[18, 74, PAL.red], [34, 70, PAL.yellow], [50, 75, PAL.purple]] as const).map(([x, y, c]) => <g key={x}><path d={`M${x} ${y}V${y + 22}`} stroke={PAL.greenShade} strokeWidth="3.4" />{[0, 90, 180, 270].map((a) => <circle key={a} cx={x} cy={y - 5} r="5" fill={c} transform={`rotate(${a} ${x} ${y})`} />)}<circle cx={x} cy={y} r="3.4" fill={PAL.white} /></g>)}
-    </g>
-  ),
+  'w.tuin': tuin,
   // "wandelen": someone walks on a path in the green.
   'w.wandelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
