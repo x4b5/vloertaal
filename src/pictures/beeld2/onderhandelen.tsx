@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL } from '../kit';
@@ -17,8 +18,7 @@ export default {
       </g>
       <g transform="translate(-11 -19) scale(1.18)">
         {/* The table: its top, then its front */}
-        <path d="M4 100L10 92H110L116 100Z" fill={PAL.card} />
-        <rect x="4" y="100" width="112" height="8" rx="1.6" fill={PAL.cardShade} />
+        <Blad x0={6} x1={114} y={96} h={7} />
         <path d="M48 98.5L52 93H70L66 98.5Z" fill={PAL.white} />
       </g>
     </g>

@@ -1,3 +1,4 @@
+import { Blad } from './zitten';
 import { afzethek } from './echt/plaatsen';
 import { draaigreep, wijzerplaat } from './echt/laatste';
 import { tapStraal } from './echt/werkplaats';
@@ -63,9 +64,7 @@ const ORANGE: Tone = [PAL.orange, PAL.orangeShade];
 function Table({ y = 94 }: { y?: number }) {
   return (
     <g>
-      <rect x="6" y={y + 6} width="108" height="5" rx="1.2" fill={PAL.cardDark} />
-      <rect x="6" y={y} width="108" height="8" rx="1.4" fill={PAL.wood} />
-      <path d={`M10 ${y + 2.4}H70`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
+      <Blad x0={6} x1={114} y={y + 1} h={5.4} />
     </g>
   );
 }

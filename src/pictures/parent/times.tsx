@@ -3,7 +3,7 @@ import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
 import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shine, r1 } from '../kit';
 import { Clock } from '../kitMeer';
@@ -62,8 +62,7 @@ export default {
       <ChildBust x={28} y={94} scale={0.42} skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.red, PAL.redShade]} expr="pleased" bold />
       <ChildBust x={58} y={94} scale={0.42} skin={SKIN.bram} hair="bob" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
       {/* The low table with a puzzle and blocks */}
-      <rect x="8" y="86" width="108" height="8" rx="1.5" fill={PAL.wood} />
-      <rect x="8" y="92" width="108" height="3" fill={PAL.woodShade} />
+      <Blad x0={8} x1={116} y={87} h={4.6} />
       <Voorkant x0={12} x1={112} y={95} floor={107} />
       <rect x="32" y="80" width="12" height="7" rx="1" fill={PAL.red} />
       <rect x="44" y="80" width="12" height="7" rx="1" fill={PAL.yellow} />
@@ -83,8 +82,7 @@ export default {
       <ChildBust x={30} y={96} scale={0.36} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} expr="joy" bold />
       <ChildBust x={90} y={96} scale={0.36} age="toddler" skin={SKIN.amina} hair="short" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
       {/* The kitchen table */}
-      <rect x="14" y="90" width="92" height="7" rx="1.5" fill={PAL.wood} />
-      <rect x="14" y="95" width="92" height="2" fill={PAL.woodShade} />
+      <Blad x0={14} x1={106} y={91} h={3.6} />
       <Voorkant x0={18} x1={102} y={97} floor={106} />
       <rect x="52" y="84" width="8" height="7" rx="1" fill={PAL.white} />
       <rect x="57" y="84" width="3" height="7" fill={PAL.paperShade} />

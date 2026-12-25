@@ -1,6 +1,6 @@
 import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
 import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -297,8 +297,7 @@ export default {
         {/* The desk, the test paper flat on it, her arm from the shoulder, the elbow on the desk, the hand writing */}
         <Bust who="amina" x={46} y={82} scale={0.58} emotion="serious" gaze={[-0.4, 1]} reach={[{ side: 'r', x: 71, y: 79.4, rotate: -70, scale: 0.44, elbow: [85, 74], keep: true, under: <>
         <Voorkant x0={10} x1={110} y={90} floor={109} />
-        <rect x={6} y={86} width={108} height={7} rx="3" fill={PAL.cardShade} />
-        <rect x={6} y={73} width={108} height={16} rx="3" fill={PAL.card} />
+        <Blad x0={6} x1={114} y={74} h={5.5} />
         <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.paperShade} transform="translate(0 1.6)" />
         <path d="M26 74.6H68L72 86.6H20Z" fill={PAL.white} />
         <path d="M31 78.6L32.6 80.2L36 76.8" fill="none" stroke={PAL.ok} strokeWidth="1.8" />

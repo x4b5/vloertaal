@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import type { JSX } from 'react';
 import { Ground, Hand, PAL, SKIN, Shine } from '../kit';
 
@@ -10,8 +11,7 @@ export default {
       {/* The counter: its front and the wooden top with a darker edge */}
       <rect x="6" y="86" width="108" height="20" rx="1.2" fill={PAL.mist} />
       <rect x="92" y="86" width="22" height="20" rx="1.2" fill={PAL.steel} opacity=".55" />
-      <rect x="4" y="79" width="112" height="8" rx="1.5" fill={PAL.wood} />
-      <rect x="4" y="84.6" width="112" height="2.6" fill={PAL.woodShade} />
+      <Blad x0={4} x1={116} y={79} h={5} />
       {/* The tray: the inside seen from above, then the keys in it */}
       <path d="M38 48H98L104 63H32Z" fill={PAL.skyShade} />
       <path d="M41 52H95L99 63H37Z" fill={PAL.blueShade} />

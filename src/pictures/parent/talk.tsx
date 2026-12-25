@@ -1,7 +1,7 @@
 import { leeslamp, schrift, tafelkleed } from '../echt/veilig';
 import { klasKinderen, schoolbord } from '../echt/achter';
 import { Leunmouw } from '../samen';
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
@@ -20,8 +20,7 @@ export default {
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
       {/* The small table on its legs */}
       <Voorkant x0={13} x1={107} y={84} floor={106} />
-      <rect x="8" y="78" width="104" height="9" rx="1.6" fill={PAL.wood} />
-      <rect x="8" y="83.6" width="104" height="3.4" rx="1" fill={PAL.woodShade} />
+      <Blad x0={8} x1={112} y={79} h={4.6} />
       {/* The child's report: an open blue folder with lines and a gold star */}
       <path d="M40 70H80L84 80H36Z" fill={PAL.blueShade} />
       <path d="M42 68H59.4V78H38.6Z" fill={PAL.white} />

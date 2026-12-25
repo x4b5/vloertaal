@@ -2,7 +2,7 @@ import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
 import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
 import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -74,9 +74,7 @@ function Desk() {
   return (
     <g>
       <Voorkant x0={14} x1={106} y={76} floor={105} />
-      <path d="M12 70H108L104 64H16Z" fill={PAL.cardLight} />
-      <rect x="10" y="70" width="100" height="8" rx="1.6" fill={PAL.wood} />
-      <Shine d="M20 67H70" color={PAL.white} width={2} opacity={0.5} />
+      <Blad x0={10} x1={110} y={67.4} h={5.4} />
     </g>
   );
 }

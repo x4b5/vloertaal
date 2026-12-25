@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import { noodtas } from '../echt/spulletjes';
 import { uitslaandeVlam } from '../echt/achter';
 import { Rook } from '../echt/rook';
@@ -136,7 +137,7 @@ export default {
   // the other with a green tick: next year it is still good.
   'w.houdbaar': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <rect x="8" y="98" width="104" height="8" rx="2" fill={PAL.wood} /><rect x="8" y="103" width="104" height="4" rx="1.4" fill={PAL.woodShade} />
+      <Blad x0={8} x1={112} y={95.6} h={5} />
       <Tin x={12} y={96} c={PAL.red} sh={PAL.redShade} /><Tin x={40} y={96} c={PAL.green} sh={PAL.greenShade} /><Tin x={26} y={68} c={PAL.orange} sh={PAL.orangeShade} />
       {[[78, 14], [72, 20], [66, 26]].map(([x, y]) => <g key={x}><rect x={x} y={y} width="36" height="40" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.8" /><rect x={x} y={y} width="36" height="9" rx="2" fill={PAL.red} /></g>)}
       <path d="M74 50L82 58L95 42" stroke={PAL.ok} strokeWidth="6.4" fill="none" />

@@ -1,3 +1,4 @@
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -30,9 +31,8 @@ export default {
       <path d="M49 79Q51 86.6 59 86.4" fill="none" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
       <circle cx="59.6" cy="86.2" r="2.2" fill={PAL.slateDark} />
       {/* The desk, closed in front: his body does not come out under it */}
-      <rect x="16" y="106" width="88" height="12" rx="1.6" fill={PAL.woodShade} />
-      <rect x="10" y="98" width="100" height="12" rx="3" fill={PAL.card} />
-      <rect x="10" y="106" width="100" height="4" rx="2" fill={PAL.cardShade} />
+      <Voorkant x0={14} x1={106} y={105} floor={118} />
+      <Blad x0={10} x1={110} y={100} h={5} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

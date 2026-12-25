@@ -1,4 +1,4 @@
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shade } from '../kit';
 import { HardHat } from '../gear';
@@ -33,8 +33,7 @@ export default {
       ]} />
       {/* The table */}
       <Voorkant x0={11} x1={109} y={102} floor={112} />
-      <rect x="6" y="98" width="108" height="8" rx="3" fill={PAL.wood} />
-      <rect x="6" y="98" width="108" height="3" rx="1.5" fill={PAL.card} />
+      <Blad x0={6} x1={114} y={99} h={3.6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

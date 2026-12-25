@@ -1,5 +1,6 @@
+import { Blad } from '../zitten';
 import type { JSX } from 'react';
-import { Sparkle, Ground, PAL, Shine } from '../kit';
+import { Sparkle, Ground, PAL } from '../kit';
 
 export default {
   // "opgeruimd": tidied up — a tool wall over an empty workbench: the hammer, the wrench, the
@@ -30,12 +31,10 @@ export default {
       <path d="M86 25H96L93.6 38H88.4Z" fill={PAL.steelDark} />
       <path d="M88.4 37L84.4 63M93.6 37L97.6 63" stroke={PAL.red} strokeWidth="4.6" />
       {/* The bench: the top, its front edge, two legs and a shelf, all bare */}
-      <rect x="10" y="74" width="100" height="6" rx="1.4" fill={PAL.wood} />
-      <rect x="10" y="78" width="100" height="5" rx="1.2" fill={PAL.woodShade} />
       <rect x="16" y="83" width="7" height="22" rx="1" fill={PAL.slate} />
       <rect x="97" y="83" width="7" height="22" rx="1" fill={PAL.slate} />
       <rect x="16" y="94" width="88" height="4" rx="1" fill={PAL.slate} />
-      <Shine d="M18 76.6H50" width={2.2} opacity={0.5} />
+      <Blad x0={10} x1={110} y={76} h={5.6} />
       <Sparkle x={104} y={12} r={8} />
       <Sparkle x={58} y={88} r={5.5} color={PAL.yellow} />
     </g>

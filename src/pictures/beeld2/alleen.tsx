@@ -1,4 +1,4 @@
-import { Voorkant } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -31,8 +31,7 @@ export default {
       <Bust who="henk" x={32} y={91} scale={0.64} expr="neutral" bold />
       {/* The table: its closed front and its top */}
       <Voorkant x0={11} x1={109} y={92} floor={106} />
-      <rect x="6" y="86" width="108" height="8" rx="2" fill={PAL.wood} />
-      <rect x="6" y="84" width="108" height="5" rx="2" fill={PAL.card} />
+      <Blad x0={6} x1={114} y={85} h={5.5} />
       {/* His mug */}
       <rect x="48" y="71" width="11" height="13" rx="1.5" fill={PAL.paperShade} />
       <rect x="48" y="71" width="8" height="13" rx="1.5" fill={PAL.white} />

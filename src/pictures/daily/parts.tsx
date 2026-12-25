@@ -1,3 +1,4 @@
+import { Blad, Voorkant } from '../zitten';
 import { useId } from 'react';
 export { Munt as Coin, Telefoon as Phone } from '../echt/vast';
 import { Huis, WIT } from '../echt/huis';
@@ -112,8 +113,8 @@ export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: num
 export function Desk({ y = 92, color = PAL.wood, shade = PAL.woodShade }: { y?: number; color?: string; shade?: string }) {
   return (
     <g>
-      <rect x="8" y={y} width="104" height="8" rx="2" fill={color} />
-      <rect x="12" y={y + 8} width="96" height={r1(110 - y - 8)} fill={shade} />
+      <Voorkant x0={12} x1={108} y={y + 7} floor={110} />
+      <Blad x0={8} x1={112} y={y + 1} top={color === PAL.wood ? undefined : color} edge={color === PAL.wood ? undefined : shade} />
     </g>
   );
 }

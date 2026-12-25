@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import { BabyInDoek } from '../baby';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
@@ -201,8 +202,7 @@ export default {
       <Bust who="bram" x={28} y={101} scale={0.71} expr="joy" bold tilt={4} />
       <Bust who="henk" x={92} y={101} scale={0.71} expr="joy" flip bold tilt={-4} />
       <g transform="translate(-11 -19) scale(1.18)">
-        <rect x="8" y="98" width="104" height="10" rx="2" fill={PAL.wood} />
-        <rect x="8" y="104" width="104" height="4" rx="1" fill={PAL.woodShade} />
+        <Blad x0={6} x1={114} y={98} h={6.6} />
         {[46, 74].map((cx) => (
           <g key={cx}>
             <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />

@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -12,7 +13,7 @@ export default {
 <>
       {/* The counter */}
       <rect x="4" y="88" width="112" height="26" rx="3" fill={PAL.cardDark} />
-      <rect x="4" y="84" width="112" height="10" rx="3" fill={PAL.wood} />
+      <Blad x0={4} x1={116} y={86} h={5.6} />
       <rect x="44" y="86" width="30" height="5" rx="1.5" fill={PAL.slate} />
       <rect x="46" y="87" width="26" height="3" rx="1" fill={PAL.ice} opacity=".8" />
       {/* The belt with a product */}

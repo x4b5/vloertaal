@@ -1,3 +1,4 @@
+import { Blad } from '../zitten';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child } from '../child';
@@ -75,7 +76,7 @@ export default {
       <Bust who="jada" x={60} y={86} scale={0.52} expr="pleased" bold />
       <path d="M22 28H98V82H22Z" fill={PAL.ice} opacity=".22" /><path d="M30 62L48 34M38 66L46 54" stroke={PAL.white} strokeWidth="3" opacity=".8" />
       <circle cx="60" cy="19" r="6" fill={PAL.yellow} /><path d="M40 19H48M72 19H80" stroke={PAL.white} strokeWidth="3.4" />
-      <rect x="14" y="80" width="92" height="9" rx="2" fill={PAL.card} /><rect x="14" y="86" width="92" height="4" rx="1" fill={PAL.cardShade} />
+      <Blad x0={14} x1={106} y={82} />
       <path d="M46 74H74V81H46Z" fill={PAL.slate} /><path d="M50 78H70L74 87H46Z" fill={PAL.white} /><path d="M52 83H66" stroke={PAL.line} strokeWidth="1.8" />
     </g>
   ),

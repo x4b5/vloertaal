@@ -1,7 +1,7 @@
 import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
@@ -146,9 +146,8 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
 function Table({ x0, x1, y }: { x0: number; x1: number; y: number }) {
   return (
     <g>
-      <Voorkant x0={x0 + 5} x1={x1 - 5} y={y + 6} />
-      <rect x={x0} y={y} width={x1 - x0} height="10" rx="3" fill={PAL.wood} />
-      <rect x={x0} y={y} width={x1 - x0} height="3.5" rx="1.75" fill={PAL.card} />
+      <Voorkant x0={x0 + 3} x1={x1 - 3} y={y + 6} />
+      <Blad x0={x0} x1={x1} y={y + 1} h={4.8} />
     </g>
   );
 }

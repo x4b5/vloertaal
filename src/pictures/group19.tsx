@@ -1,7 +1,7 @@
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { Slag } from './kitMeer';
-import { Voorkant } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
@@ -239,8 +239,7 @@ export default {
         }
       />
       <Voorkant x0={11} x1={109} y={104} floor={117} />
-      <rect x="6" y="96" width="108" height="12" rx="3" fill={PAL.wood} />
-      <rect x="6" y="96" width="108" height="4" rx="2" fill={PAL.card} />
+      <Blad x0={6} x1={114} y={97} h={5.5} />
     </g>
   ),
 
