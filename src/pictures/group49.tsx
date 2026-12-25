@@ -1,3 +1,4 @@
+import { motor } from './echt/alledag';
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -59,36 +60,7 @@ export default {
 
   // "de motor": the engine — a grey engine block under a blue cover with three plug caps, an oil
   // pan under it, and a black belt over two pulleys on its front.
-  'w.motor': () => (
-    <g>
-      <Ground cx={62} cy={105} rx={40} ry={4.5} />
-      {/* Oil pan */}
-      <path d="M40 88H96L90 102H46Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="2" strokeLinejoin="round" />
-      {/* Plug caps */}
-      <rect x="45" y="15" width="9" height="14" rx="3" fill={PAL.slate} />
-      <rect x="62" y="15" width="9" height="14" rx="3" fill={PAL.slate} />
-      <rect x="79" y="15" width="9" height="14" rx="3" fill={PAL.slate} />
-      {/* Block */}
-      <Shade color={PAL.steel} opacity={1} at={[104, 70, 14, 30]}>
-        <rect x="32" y="46" width="72" height="46" rx="5" fill={PAL.mist} />
-      </Shade>
-      <circle cx="74" cy="70" r="4" fill={PAL.steel} />
-      <circle cx="90" cy="70" r="4" fill={PAL.slate} opacity=".55" />
-      {/* Valve cover */}
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 36, 14, 18]}>
-        <rect x="36" y="25" width="64" height="25" rx="7" fill={PAL.blue} />
-      </Shade>
-      <path d="M46 40H90" stroke={PAL.blueShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M43 33H60" opacity={0.55} />
-      {/* Belt over two pulleys */}
-      <path d="M32 52L44 82" stroke={PAL.slateDark} strokeWidth="31" strokeLinecap="round" />
-      <path d="M32 52L44 82" stroke={PAL.steel} strokeWidth="22" strokeLinecap="round" />
-      <circle cx="32" cy="52" r="9" fill={PAL.yellow} />
-      <circle cx="32" cy="52" r="3.4" fill={PAL.yellowShade} />
-      <circle cx="44" cy="82" r="9" fill={PAL.yellow} />
-      <circle cx="44" cy="82" r="3.4" fill={PAL.yellowShade} />
-    </g>
-  ),
+  'w.motor': motor,
 
   // "de motorkap": the bonnet (round 8, 5 December 2026) — a red car seen from the front, its red
   // bonnet standing open above it on a prop rod (we see its darker underside), and under it the open

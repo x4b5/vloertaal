@@ -1,3 +1,4 @@
+import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';
@@ -549,30 +550,7 @@ export default {
   ),
 
   // "de sleutel": the key — a big house key on a ring, with a little house tag
-  'w.sleutel': () => (
-    <g>
-      <g transform="rotate(-38 60 60)">
-        {/* Shaft and bit */}
-        <rect x="50" y="54" width="56" height="12" rx="4" fill={PAL.yellowShade} />
-        <rect x="50" y="54" width="56" height="8" rx="4" fill={PAL.yellow} />
-        <path d="M82 64H106V76H100V72H95V78H89V72H82Z" fill={PAL.yellowShade} />
-        {/* Bow */}
-        <circle cx="36" cy="60" r="21" fill={PAL.yellowShade} />
-        <circle cx="35" cy="58" r="20" fill={PAL.yellow} />
-        <circle cx="31" cy="58" r="7" fill="none" stroke={PAL.yellowShade} strokeWidth="0" />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.white} />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.paperShade} opacity=".5" />
-        <Shine d="M24 46Q30 41 38 42" color={PAL.yellowShine} opacity={0.9} />
-      </g>
-      {/* Ring and tag */}
-      <circle cx="30" cy="80" r="11" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
-      <g transform="rotate(10 26 98)">
-        <rect x="12" y="88" width="28" height="22" rx="5" fill={PAL.skyShade} />
-        <rect x="12" y="86" width="28" height="22" rx="5" fill={PAL.sky} />
-        <path d="M19 100L26 93L33 100V104H19Z" fill={PAL.white} />
-      </g>
-    </g>
-  ),
+  'w.sleutel': sleutel,
 
   // "verhuizen": to move (to another home) — a moving box travels from the old house to the new
   // one. On the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the box comes out from the old house on its way.

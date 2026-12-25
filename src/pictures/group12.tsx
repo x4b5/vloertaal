@@ -1,3 +1,4 @@
+import { telefoon } from './echt/alledag';
 import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
@@ -275,18 +276,7 @@ export default {
   ),
 
   // "de telefoon": the phone — a plain smartphone, screen on, nothing on it.
-  'w.telefoon': () => (
-    <g>
-      <Ground cy={108} rx={30} ry={4} />
-      <rect x={92} y={30} width={4} height={14} rx="2" fill={PAL.slateDark} />
-      <rect x={92} y={50} width={4} height={20} rx="2" fill={PAL.slateDark} />
-      <Phone x={30} y={8} w={62} h={98} screen={PAL.sky}>
-        <path d="M34 15H68L34 60Z" fill={PAL.white} opacity=".18" />
-        <path d="M34 72L88 34V48L34 86Z" fill={PAL.white} opacity=".1" />
-        <rect x={51} y={96} width={20} height="3" rx="1.5" fill={PAL.white} opacity=".6" />
-      </Phone>
-    </g>
-  ),
+  'w.telefoon': telefoon,
 
   // "uitzetten": to switch off — a finger presses the side button; the screen goes black and
   // shows the power symbol. On the intro card (docs/tekenstijl.md "Beweging", second round, 5

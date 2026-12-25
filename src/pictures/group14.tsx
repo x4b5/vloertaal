@@ -1,3 +1,4 @@
+import { slot } from './echt/alledag';
 import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -91,24 +92,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A bike or wheelchair wheel: dark tyre, steel rim, spokes and hub, centred on (cx, cy). */
-function Wheel({ cx, cy, r, tyre = PAL.slate, spokes = 6, width }: { cx: number; cy: number; r: number; tyre?: string; spokes?: number; width?: number }) {
-  const tw = width ?? Math.max(4, r * 0.2);
-  const d = Array.from({ length: spokes }, (_, k) => {
-    const a = (k * Math.PI) / spokes;
-    const rr = r - tw / 2;
-    return `M${r1(cx - Math.cos(a) * rr)} ${r1(cy - Math.sin(a) * rr)}L${r1(cx + Math.cos(a) * rr)} ${r1(cy + Math.sin(a) * rr)}`;
-  }).join('');
-  return (
-    <g>
-      <path d={d} stroke={PAL.mist} strokeWidth="1.4" />
-      <circle cx={cx} cy={cy} r={r - tw * 0.55} fill="none" stroke={PAL.steel} strokeWidth="2" />
-      <circle cx={cx} cy={cy} r={r} fill="none" stroke={tyre} strokeWidth={tw} />
-      <circle cx={cx} cy={cy} r={Math.max(2.6, r * 0.13)} fill={PAL.steel} />
-    </g>
-  );
-}
-
 export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through
   // frame, chain guard, mudguards and a rack on the back
@@ -116,26 +99,7 @@ export default {
   'w.fiets': fiets,
 
   // "het slot": the bike lock — a heavy U-lock clamped through a bike wheel, the key still in it
-  'w.slot': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={46} ry={4} />
-      {/* Back leg of the shackle, behind the wheel */}
-      <path d="M68 86V44" stroke={PAL.yellowShade} strokeWidth="11" strokeLinecap="round" />
-      <Wheel cx={42} cy={64} r={38} spokes={8} width={8} />
-      {/* Front of the shackle */}
-      <path d="M68 50A14 14 0 0 1 96 50V86" fill="none" stroke={PAL.yellow} strokeWidth="11" strokeLinecap="round" />
-      <path d="M71 47A11 11 0 0 1 82 37" fill="none" stroke={PAL.yellowShine} strokeWidth="3" strokeLinecap="round" opacity=".9" />
-      {/* Lock body (cross bar) */}
-      <rect x="56" y="80" width="54" height="17" rx="8.5" fill={PAL.slateDark} transform="translate(1.5 2.5)" />
-      <rect x="56" y="80" width="54" height="17" rx="8.5" fill={PAL.slate} />
-      <Shine d="M62 84H96" width={2.6} opacity={0.35} />
-      {/* Key */}
-      <circle cx="83" cy="88.5" r="3.2" fill={PAL.slateDark} />
-      <rect x="81" y="88" width="4" height="10" rx="1.5" fill={PAL.mist} />
-      <circle cx="83" cy="103" r="6" fill={PAL.mist} />
-      <circle cx="83" cy="103" r="2.2" fill={PAL.slate} />
-    </g>
-  ),
+  'w.slot': slot,
 
   // "het stoplicht": the traffic light — a black traffic light on a pole, the red light on
   'w.stoplicht': () => (

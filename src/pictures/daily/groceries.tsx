@@ -1,3 +1,5 @@
+import { groente } from '../echt/markt';
+import { fruit } from '../echt/markt';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin } from './parts';
@@ -52,39 +54,10 @@ export default {
   'w.kaas': kaas,
 
   // "de groente": the vegetables — broccoli, carrots and a pepper side by side.
-  'w.groente': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <path d="M26 66H46L43 102H31Z" fill={PAL.lime} />
-      <path d="M38 66H46L43 102H37Z" fill={PAL.leaf} />
-      <g fill={PAL.greenShade}><circle cx="20" cy="56" r="12" /><circle cx="52" cy="56" r="12" /><circle cx="36" cy="62" r="13" /></g>
-      <g fill={PAL.green}><circle cx="27" cy="42" r="13" /><circle cx="45" cy="42" r="13" /><circle cx="36" cy="33" r="12" /></g>
-      <path d="M24 36Q26 32 30 32M40 28Q44 27 46 31" stroke={PAL.leaf} strokeWidth="2.6" fill="none" />
-      <path d="M85 32Q80 16 72 14M86 32Q88 16 86 10M88 32Q96 18 102 16" stroke={PAL.leafShade} strokeWidth="5" fill="none" />
-      <path d="M76 38Q76 30 86 30Q97 30 97 38L90 98Q87 104 84 98Z" fill={PAL.orange} />
-      <path d="M91 31Q97 32 97 38L90 98Q88 102 86 101Z" fill={PAL.orangeShade} />
-      <path d="M79 48H86M80 62H85M88 74H91" stroke={PAL.orangeShade} strokeWidth="2.2" />
-      <path d="M56 76Q48 78 50 92Q52 106 62 104Q68 106 74 104Q84 106 84 90Q84 76 76 77Q66 73 56 76Z" fill={PAL.red} />
-      <path d="M74 77Q84 76 84 90Q84 106 74 104Q78 92 74 77Z" fill={PAL.redShade} />
-      <path d="M66 77Q66 70 72 68" stroke={PAL.leafShade} strokeWidth="5" fill="none" />
-    </g>
-  ),
+  'w.groente': groente,
 
   // "het fruit": the fruit — a bowl with an apple, bananas, an orange and grapes.
-  'w.fruit': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={106} rx={34} ry={4} />
-      <path d="M20 26Q22 62 62 70L68 60Q36 52 30 24Z" fill={PAL.yellow} />
-      <path d="M20 26Q22 62 62 70L64.6 66Q28 56 24 25Z" fill={PAL.yellowShade} />
-      <path d="M19 27L25 21L31 24" stroke={PAL.brown} strokeWidth="4" fill="none" />
-      <circle cx="56" cy="50" r="16" fill={PAL.orange} /><path d="M64 36Q74 42 71 55Q68 64 58 66Q68 54 64 36Z" fill={PAL.orangeShade} />
-      <Apple x={84} y={50} r={16} />
-      <g fill={PAL.purple}>{[[98, 58], [104, 66], [94, 68], [100, 74]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="6" />)}</g>
-      <path d="M10 66H110Q106 100 74 102H46Q14 100 10 66Z" fill={PAL.sky} />
-      <path d="M96 66H110Q106 100 74 102H64Q92 96 96 66Z" fill={PAL.skyShade} />
-      <rect x="44" y="100" width="32" height="6" rx="2" fill={PAL.skyShade} />
-    </g>
-  ),
+  'w.fruit': fruit,
 
   // "de rijst": the rice — a red bowl heaped with white rice, grains on it, two chopsticks across.
   'w.rijst': () => (

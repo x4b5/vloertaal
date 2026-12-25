@@ -1,3 +1,4 @@
+import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
 import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
 import { tomaat } from './echt/eten';
@@ -129,22 +130,7 @@ export default {
   ),
 
   // "de bloem": the flower — a yellow star of five petals with an orange heart on a short stalk
-  'w.bloem': () => (
-    <g>
-      <path d="M60 60Q57 86 60 108" fill="none" stroke={PAL.green} strokeWidth="6" strokeLinecap="round" />
-      <ellipse cx="74" cy="88" rx="13" ry="6.5" fill={PAL.green} transform="rotate(-30 74 88)" />
-      <Shade color={PAL.yellowShade} opacity={1} at={[100, 52, 18, 50]}>
-        <g fill={PAL.yellow}>
-          {[0, 72, 144, 216, 288].map((a) => (
-            <ellipse key={a} cx="60" cy="27" rx="10" ry="17.5" transform={`rotate(${a} 60 46)`} />
-          ))}
-        </g>
-      </Shade>
-      <circle cx="60" cy="46" r="11" fill={PAL.orange} />
-      <path d="M60 35A11 11 0 0 1 60 57A16 16 0 0 0 60 35Z" fill={PAL.orangeShade} />
-      <Shine d="M56 24Q56 18 59 15" color={PAL.yellowShine} width={3} opacity={0.8} />
-    </g>
-  ),
+  'w.bloem': bloem,
 
   // "knippen": to cut with scissors — open red scissors round a leaf stalk; the cut leaf drops off.
   // On the intro card the blades close in from wide open (a snip), and the cut leaf drops.
