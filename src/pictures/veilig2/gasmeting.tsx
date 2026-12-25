@@ -23,7 +23,7 @@ export default {
         <path d="M55 57H63M54 60H64M55 63H63" stroke={PAL.slateDark} strokeWidth="1.4" />
         <Shine d="M46 46V68" color={PAL.yellowShine} width={3} opacity={0.9} />
         {/* The fingers round the detector's side (the kit's "grip", 5 December 2026) */}
-        <Hand pose="grip" x={86} y={56.3} rotate={-78} scale={0.74} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={52} />
+        <Hand pose="hold" x={97} y={55} rotate={-80} scale={0.74} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={52} />
       </Move>
       <Move kind="show">
         <circle cx="72" cy="22" r="4" fill={PAL.leaf} />

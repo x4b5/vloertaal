@@ -8,17 +8,19 @@ export default {
   'w.vastekracht': () => (
     <g strokeLinejoin="round">
       <Bust who="jada" x={44} y={130} scale={0.86} expr="joy"
-        reach={[{ side: 'r', x: 92, y: 98, rotate: -14, scale: 0.66, pose: 'grip', elbow: [96, 128], hold: (
+        reach={[{ side: 'r', x: 97, y: 103, rotate: -8, scale: 0.66, pose: 'grip', elbow: [98, 134], hold: (
           <g transform="rotate(7 92 66)">
             <rect x="72" y="34" width="42" height="56" rx="3" fill={PAL.mist} transform="translate(1.8 2.8)" />
             <Shade color={PAL.paperShade} opacity={1} at={[116, 60, 7, 40]}>
               <rect x="72" y="34" width="42" height="56" rx="3" fill={PAL.paper} />
             </Shade>
-            <path d="M78 43H102M78 51H108" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
+            <path d="M78 41H102M78 47H108" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
             {/* The padlock, closed */}
+            <g transform="translate(0 -5)">
             <path d="M85 68V62A8 8 0 0 1 101 62V68" fill="none" stroke={PAL.steel} strokeWidth="4.2" />
             <rect x="81" y="66" width="24" height="18" rx="3" fill={PAL.yellow} />
             <circle cx="93" cy="74" r="2.8" fill={PAL.ink} />
+            </g>
           </g>
         ) }]} />
     </g>

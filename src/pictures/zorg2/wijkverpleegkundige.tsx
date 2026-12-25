@@ -21,13 +21,18 @@ export default {
         <Kop who="amina" expr="pleased" />
       </g>
       {/* The care bag on her arm */}
-      <ArmErbij from={[77, 107]} elbow={[74, 119]} to={[91, 104]} w={14} rotate={74} scale={0.52} mirror skin={SKIN.amina} sleeve={['#dff1fb', PAL.ice]}>
+      <ArmErbij from={[77, 107]} elbow={[86, 120]} to={[95, 95]} w={14} rotate={8} scale={0.52} pose="grip" skin={SKIN.amina} sleeve={['#dff1fb', PAL.ice]}>
+      <g transform="translate(0 9)">
       <path d="M86 84Q96 72 106 84" fill="none" stroke={PAL.navyShade} strokeWidth="4" />
+      </g>
+      </ArmErbij>
+      {/* The bag hangs from her fist, in front of the forearm */}
+      <g transform="translate(0 9)">
       <rect x="80" y="82" width="32" height="26" rx="5" fill={PAL.navy} />
       <rect x="98" y="82" width="14" height="26" rx="5" fill={PAL.navyShade} />
       <rect x="92" y="88" width="6" height="14" rx="1.4" fill={PAL.white} />
       <path d="M88 95H102" stroke={PAL.white} strokeWidth="5" />
-      </ArmErbij>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

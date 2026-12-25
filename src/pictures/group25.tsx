@@ -201,7 +201,7 @@ export default {
           pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
       <Bust who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, move: { kind: 'turn', turn: 22, once: true }, hold: (
         <g transform="translate(56 73) rotate(-34)">
-          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.blue} />
+          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.mist} />
           <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
           <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
           <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />

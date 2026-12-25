@@ -60,7 +60,7 @@ export default {
   // "glimlachen": to smile — Jada, close up, with a warm smile; a sparkle beside her face.
   'w.glimlachen': () => (
     <g>
-      <Bust who="jada" x={58} y={124} scale={0.8} expr="joy" />
+      <Bust who="jada" x={58} y={124} scale={0.8} expr="pleased" />
       <Sparkle x={100} y={40} r={9} color={PAL.yellow} />
       <Sparkle x={18} y={58} r={6} color={PAL.yellow} />
     </g>

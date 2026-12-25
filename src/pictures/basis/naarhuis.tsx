@@ -21,7 +21,7 @@ export default {
         <circle cx="97" cy="93" r="1.4" fill={PAL.yellow} />
         <Shine d="M66 62L80 50" width={3} opacity={0.5} />
         {/* The way home */}
-        <CurveArrow from={[40, 20]} to={[84, 26]} bend={12} color={PAL.sky} width={7} head={12} />
+        <CurveArrow from={[52, 18]} to={[92, 30]} bend={12} color={PAL.sky} width={7} head={12} />
         {/* Jada, walking to the right */}
         <Move kind="from" dx={-30} once>
           <Figure who="jada" x={34} y={104} s={0.84} step={0.8} />

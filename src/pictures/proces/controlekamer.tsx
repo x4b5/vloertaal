@@ -53,10 +53,10 @@ export default {
       <path d="M44 103H76" stroke={PAL.slateDark} strokeWidth="4" />
       {/* The operator from behind: shoulders, back of the head */}
       {/* Both forearms on the desk */}
-      <path d="M46 78L37 68L42 62.6" fill="none" stroke={PAL.blueShade} strokeWidth="7.4" />
-      <path d="M74 78L83 68L78 62.6" fill="none" stroke={PAL.blueShade} strokeWidth="7.4" />
-      <circle cx="43.4" cy="61.6" r="3.2" fill="#ebb590" />
-      <circle cx="76.6" cy="61.6" r="3.2" fill="#cf9470" />
+      <path d="M47 79L37 75L36 65" fill="none" stroke={PAL.blueShade} strokeWidth="7.4" />
+      <path d="M73 79L83 75L84 65" fill="none" stroke={PAL.blueShade} strokeWidth="7.4" />
+      <circle cx="36" cy="62.6" r="3.2" fill="#ebb590" />
+      <circle cx="84" cy="62.6" r="3.2" fill="#cf9470" />
       <path d="M40 92Q40 70 52 66H68Q80 70 80 92Z" fill={PAL.blue} />
       <path d="M70 67Q80 70 80 92H72Z" fill={PAL.blueShade} />
       <rect x="55" y="58" width="10" height="10" rx="3" fill="#cf9470" />

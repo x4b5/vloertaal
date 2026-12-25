@@ -171,6 +171,8 @@ export default {
   // the thumb over its front, the way a painter holds it.
   'w.strijkvaatje': () => (
     <g strokeLinejoin="round">
+      {/* The flat hand under it, in from the right (24 December 2026) */}
+      <Hand pose="side" x={101} y={83} rotate={-90} scale={1.3} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} arm={60} />
       {/* The two rings of the ears, behind the pot */}
       <path d={`${oval(21, 40, 8, 8)} ${oval(21, 40, 4.2, 4.2)}`} fill={PAL.steel} fillRule="evenodd" />
       <path d={`${oval(95, 40, 8, 8)} ${oval(95, 40, 4.2, 4.2)}`} fill={PAL.steel} fillRule="evenodd" />
@@ -192,8 +194,6 @@ export default {
       <rect x="25.5" y="35" width="8" height="10" rx="2.5" fill={PAL.mist} />
       <rect x="82.5" y="35" width="8" height="10" rx="2.5" fill={PAL.steel} />
       <Shine d="M36 43L37.6 62" width={3.4} opacity={0.6} />
-      {/* The hand round its side, the fingers over the front (the hold pose, 5 December 2026) */}
-      <Hand pose="hold" x={80} y={88} rotate={-8} scale={0.9} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} mirror />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

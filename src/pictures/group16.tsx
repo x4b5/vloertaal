@@ -121,7 +121,7 @@ export default {
         <path d="M2.6 15.6Q7.6 12.6 12.4 16.4L12.6 24.2Q7.6 25.6 2.8 24.2Z" fill={PAL.orange} />
         <path d="M9.6 14.8Q12.4 16 12.4 18.6L12.6 24.2Q11 24.8 9.8 24.8Z" fill={PAL.orangeShade} />
       </Pose>
-      <Tick x={102} y={24} r={14} />
+      <circle cx="45" cy="95" r="13.6" fill="none" stroke={PAL.yellow} strokeWidth="4.4" />
     </g>
   ),
 
