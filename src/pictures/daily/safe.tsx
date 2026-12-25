@@ -1,3 +1,4 @@
+import { halfHuisLinks, halfHuisRechts } from '../echt/bijdingen';
 import { tranenAmina } from '../echt/bijmensen';
 import { openHuisGroen } from '../echt/gebouwen';
 import { Fingers } from '../samen';
@@ -64,8 +65,8 @@ export default {
   'w.scheiding': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
-      <g transform="translate(-5 0)"><path d="M32 44L60 20V44Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M36 44H60L55 55L60 66L55 77L60 88V88H36Z" fill={PAL.clayLight} /><rect x="41" y="52" width="10" height="11" fill={PAL.ice} stroke={PAL.white} strokeWidth="1.6" /></g>
-      <g transform="translate(5 0)"><path d="M88 44L60 20V44Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M84 44H60L55 55L60 66L55 77L60 88H84Z" fill={PAL.clay} /><rect x="69" y="52" width="10" height="11" fill={PAL.ice} stroke={PAL.white} strokeWidth="1.6" /></g>
+      {halfHuisLinks()}
+      {halfHuisRechts()}
       <Figure who="bram" x={18} y={107} s={0.62} step={0.9} left expr="disappointed" />
       <Figure who="jada" x={102} y={107} s={0.62} step={0.9} expr="disappointed" />
     </g>

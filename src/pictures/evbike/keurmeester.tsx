@@ -1,3 +1,4 @@
+import { hefbrug } from '../echt/bijdingen';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
@@ -10,9 +11,7 @@ export default {
   'w.keurmeester': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The lift: two posts and the arms under the car */}
-      <rect x="8" y="12" width="7" height="94" rx="1.6" fill={PAL.blue} />
-      <rect x="105" y="12" width="7" height="94" rx="1.6" fill={PAL.blue} />
-      <rect x="11" y="55" width="98" height="5" rx="1.6" fill={PAL.slate} />
+      {hefbrug()}
       <g transform="translate(60 52) scale(0.8)">
         <Car body={PAL.red} />
       </g>

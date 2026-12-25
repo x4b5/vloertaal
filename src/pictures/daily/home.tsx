@@ -1,3 +1,4 @@
+import { verfMuur } from '../echt/bijdingen';
 import { burenBank, burenhuis } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
@@ -121,15 +122,10 @@ export default {
   // "het onderhoud": the maintenance — Bram on a ladder paints the window frame of the house, tools at his feet.
   'w.onderhoud': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={50} ry={3.5} />
-      <rect x="62" y="12" width="48" height="94" fill={PAL.clayLight} /><path d="M62 28H78M88 22H104M62 92H76M88 98H106M66 84H80" stroke={PAL.clay} strokeWidth="2.6" />
-      <rect x="72" y="34" width="32" height="38" fill={PAL.white} /><rect x="77" y="39" width="22" height="28" fill={PAL.ice} /><path d="M88 39V67" stroke={PAL.white} strokeWidth="3" />
-      <path d="M72 34H77V60H72Z" fill={PAL.green} />
-      <path d="M34 106L50 40M52 106L62 40M39 88H54M43 72H57M47 56H60" stroke={PAL.steelDark} strokeWidth="3.6" />
+      {verfMuur()}
       <Figure who="bram" x={40} y={88} s={0.78} step={0.2} expr="pleased" near={[[19, -64], [29, -56]]}>
         <path d="M31 -53L40 -48" stroke={PAL.woodShade} strokeWidth="4" /><path d="M38 -52L46 -47L42 -41L35 -46Z" fill={PAL.green} />
       </Figure>
-      <path d="M10 92H28L26 106H12Z" fill={PAL.steel} /><path d="M10 92Q19 78 28 92" fill="none" stroke={PAL.steelDark} strokeWidth="2" /><ellipse cx="19" cy="92" rx="9" ry="2.6" fill={PAL.green} />
     </g>
   ),
 
