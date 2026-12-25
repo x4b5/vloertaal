@@ -74,12 +74,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Почни з напіввідкритого рота й круглих губ. Потім зроби губи маленькими, до «uu». Губи лишаються круглими.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Почни з напіввідкритого рота й широких губ. Потім майже закрий рот, до «ie».', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Почни з відкритого рота. Потім зроби губи маленькими й круглими, до «oe».', // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "Увага на «{k}»: губи круглі до самого кінця.", // nieuw, nalezen
-    'k.tip.eu': "Увага на «{k}»: губи круглі, язик спереду.", // nieuw, nalezen
-    'k.tip.uu': "Увага на «{k}»: губи як для поцілунку, язик спереду.", // nieuw, nalezen
-    'k.tip.ij': "Увага на «{k}»: губи широкі, як при усмішці.", // nieuw, nalezen
-    'k.tip.g': "Увага на «{k}»: позаду в роті, з повітрям.", // nieuw, nalezen
   },
 };
 export default t;

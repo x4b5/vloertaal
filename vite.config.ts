@@ -124,7 +124,13 @@ function lazyScreenLinks(): Plugin {
       order: 'post',
       handler: (html, ctx) => {
         if (!ctx.bundle) return html;
-        const links = screenChunkFiles(ctx.bundle).map((f) => `<link rel="vloertaal-screen" href="./${f}">`).join('');
+        // With their own stylesheets (e.g. src/fit.css): without its sheet a file does not load offline.
+        const files = screenChunkFiles(ctx.bundle);
+        const sheets = files.flatMap((f) => {
+          const c = ctx.bundle![f] as { viteMetadata?: { importedCss?: Set<string> } } | undefined;
+          return [...(c?.viteMetadata?.importedCss ?? [])];
+        });
+        const links = [...new Set([...files, ...sheets])].map((f) => `<link rel="vloertaal-screen" href="./${f}">`).join('');
         // And what a returning learner's first screen needs, asked for right away (bootPreloadScript).
         return html.replace('</head>', `${links}${bootPreloadScript(ctx.bundle)}</head>`);
       },

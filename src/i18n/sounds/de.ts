@@ -74,12 +74,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Beginne mit halb offenem Mund und runden Lippen. Dann mach die Lippen klein, bis „uu“. Die Lippen bleiben rund.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Beginne mit halb offenem Mund und breiten Lippen. Dann schließ den Mund fast, bis „ie“.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Beginne mit offenem Mund. Dann mach die Lippen klein und rund, bis „oe“.', // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "Achte auf „{k}“: Die Lippen bleiben rund, bis zum Ende.", // nieuw, nalezen
-    'k.tip.eu': "Achte auf „{k}“: Lippen rund, Zunge vorne.", // nieuw, nalezen
-    'k.tip.uu': "Achte auf „{k}“: Lippen wie für einen Kuss, Zunge vorne.", // nieuw, nalezen
-    'k.tip.ij': "Achte auf „{k}“: Lippen breit, wie beim Lächeln.", // nieuw, nalezen
-    'k.tip.g': "Achte auf „{k}“: hinten im Mund, mit Luft.", // nieuw, nalezen
   },
 };
 export default t;

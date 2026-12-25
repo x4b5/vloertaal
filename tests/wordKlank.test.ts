@@ -1,8 +1,6 @@
 import { beforeEach, describe, expect, it } from 'vitest';
-import '../src/i18n/all';
 import { units } from '../src/content/curriculum';
-import { getHelpLanguage } from '../src/i18n';
-import { hardKlank, klankTip, klankTipDue, TIP_TIMES } from '../src/lib/wordKlank';
+import { hardKlank, klankMarkDue, MARK_TIMES } from '../src/lib/wordKlank';
 
 const store = new Map<string, string>();
 beforeEach(() => {
@@ -45,16 +43,10 @@ describe('the hard sound of a word (src/lib/wordKlank.ts)', () => {
   });
 });
 
-describe('the tip on the word card', () => {
+describe('the marked sound on the word card', () => {
   it('shows on the first word cards of a sound, each sound on its own', () => {
-    for (let i = 0; i < TIP_TIMES; i++) expect(klankTipDue('het huis')?.sound).toBe('ui');
-    expect(klankTipDue('de trui')).toBeUndefined();
-    expect(klankTipDue('de deur')?.sound).toBe('eu');
-  });
-
-  it('names the letters of this word, in the help language', () => {
-    const tip = klankTip(hardKlank('de trein')!, getHelpLanguage('pl'));
-    expect(tip.en).toContain('"ei"');
-    expect(tip.help).toContain('„ei”');
+    for (let i = 0; i < MARK_TIMES; i++) expect(klankMarkDue('het huis')?.sound).toBe('ui');
+    expect(klankMarkDue('de trui')).toBeUndefined();
+    expect(klankMarkDue('de deur')?.sound).toBe('eu');
   });
 });

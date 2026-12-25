@@ -74,12 +74,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'في البداية: الفم نصف مفتوح والشفتان مستديرتان. ثم تصغر الشفتان حتى «uu». تبقى الشفتان مستديرتين.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'في البداية: الفم نصف مفتوح والشفتان ممدودتان. ثم يكاد الفم ينغلق، حتى «ie».', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'في البداية: الفم مفتوح. ثم تصبح الشفتان صغيرتين ومستديرتين، حتى «oe».', // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "الانتباه إلى «{k}»: تبقى الشفتان مستديرتين حتى النهاية.", // nieuw, nalezen
-    'k.tip.eu': "الانتباه إلى «{k}»: الشفتان مستديرتان واللسان إلى الأمام.", // nieuw, nalezen
-    'k.tip.uu': "الانتباه إلى «{k}»: الشفتان كما للقُبلة واللسان إلى الأمام.", // nieuw, nalezen
-    'k.tip.ij': "الانتباه إلى «{k}»: الشفتان ممدودتان، كما في الابتسامة.", // nieuw, nalezen
-    'k.tip.g': "الانتباه إلى «{k}»: من آخر الفم، مع الهواء.", // nieuw, nalezen
   },
 };
 export default t;
