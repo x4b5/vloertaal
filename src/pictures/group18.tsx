@@ -112,9 +112,9 @@ export default {
   'w.buddy': () => (
     <g>
       {/* Her arm round Jada: behind her back, the fingers on the far shoulder */}
-      <Bust who="amina" x={84} y={122} scale={0.72} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 24, y: 106, scale: 0.4, mirror: true, elbow: [44, 107] }]} />
+      <Bust who="amina" x={84} y={122} scale={0.72} expr="pleased" flip reach={[{ side: 'l', pose: 'side', x: 24, y: 106, ownHand: <g />, elbow: [44, 107] }]} />
       <Bust who="jada" x={33} y={122} scale={0.66} expr="pleased" />
-      <Fingers x={11.500} y={108} turn={-62} s={0.8} skin={SKIN.amina} />
+      <Fingers x={7} y={108} turn={6} s={0.76} skin={SKIN.amina} />
     </g>
   ),
 

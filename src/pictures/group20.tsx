@@ -7,7 +7,7 @@ import { cent } from './echt/klein';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust } from './bust';
+import { Figure } from './bust';
 
 /**
  * Word pictures, group 20 (keyed by word id): the words of "In the shop" (l.checkout) and "Time,
@@ -56,15 +56,15 @@ function Note({ cx, cy, w, rot, color }: { cx: number; cy: number; w: number; h?
 export default {
   // "de klant": the customer — Amina with a full orange shopping bag in her hand.
   'w.klant': () => (
-    <g>
-      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 82, y: 103, rotate: 78, scale: 0.5, elbow: [62, 114], under: (
-        <>
-      {papierenTasAchter()}
-      {/* Full: a baguette and a leek stick out */}
-      {uitDeTas()}
-      {papierenTasVoor()}
-        </>
-      ) }]} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={62} cy={111} rx={40} ry={3.600} />
+      {/* The full bag hangs by its handles from her hand: a baguette and a leek stick out */}
+      <g transform="translate(76 63) scale(.56) translate(-85 -48)">
+        {papierenTasAchter()}
+        {uitDeTas()}
+        {papierenTasVoor()}
+      </g>
+      <Figure who="amina" x={50} y={110} s={1.08} step={0.12} near={[[15.500, -56], [23.500, -43]]} />
     </g>
   ),
 

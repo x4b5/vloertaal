@@ -4,7 +4,30 @@ import { varkensvlees } from '../echt/huisraad';
 import type { JSX } from 'react';
 import { Hand, Ground, PAL, SKIN, limb } from '../kit';
 import { Bust } from '../bust';
-import { Pose } from '../poses';
+import { PoseFrame, poseParts } from '../poses';
+
+/** Amina on her heels on the prayer mat, in her socks: the shoes are off (the owner, 25 December 2026). */
+function Bidder() {
+  const p = poseParts({
+    who: 'amina', x: 46, y: 83, lean: 4, tilt: 10, emotion: 'rest', near: [[19, 11.6], [-3, 13.4]], far: [[17, 11.6], [-5, 13.4]],
+    hand: false, nearArm: [[7, -10.5], [20, -12.500]], farArm: [[10, -11.5], [26, -16.500]],
+  });
+  const sok = 'M3 8.600C-3 8 -10 9.800 -16 12.400C-20 14 -20.600 17.400 -17 17.900C-10 18.600 -3 18.200 3 17.800Z';
+  return (
+    <PoseFrame x={46} y={83} s={1.36}>
+      {p.farArm}
+      {p.farUpper}
+      <path d={sok} fill={PAL.steel} transform="translate(-3 -1.500)" />
+      {p.farShin}
+      <path d={sok} fill={PAL.silver} />
+      <path d="M-15.500 14.200C-13 13.400 -12 15.800 -13.500 17.600M-1 10.200Q-3 13.400 -1 17" fill="none" stroke={PAL.steel} strokeWidth=".9" />
+      {p.nearShin}
+      {p.nearUpper}
+      {p.body}
+      {p.nearArm}
+    </PoseFrame>
+  );
+}
 
 export default {
   // "bidden": to pray — Jada kneels on a small red prayer mat, her eyes calmly closed, her hands
@@ -13,13 +36,10 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={111} rx={48} ry={3.5} />
       {bidkleed()}
-      {/* She sits on her heels, the hands together in front of her */}
-      <Pose who="amina" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
-        near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
-        hand={false} nearArm={[[9, -13], [18.500, -24]]} farArm={[[12, -14], [21.500, -25]]} />
-      {/* Both hands open in front of her, as in a prayer */}
-      <Hand pose="open" x={76} y={48.500} rotate={24} scale={0.36} skin={SKIN.amina} mirror />
-      <Hand pose="side" x={71.500} y={50} rotate={22} scale={0.36} skin={SKIN.amina} />
+      <Bidder />
+      {/* Both hands open before the chest, the palms up */}
+      <Hand pose="open" x={81} y={61} rotate={62} scale={0.34} skin={SKIN.amina} />
+      <Hand pose="side" x={73} y={66} rotate={74} scale={0.36} skin={SKIN.amina} />
     </g>
   ),
 

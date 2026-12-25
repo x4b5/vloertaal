@@ -1,8 +1,7 @@
 import { papierenTasAchter, papierenTasVoor } from '../echt/bijmensen';
 import type { JSX } from 'react';
-import { Tick } from '../kitMeer';
-import { PAL } from '../kit';
-import { Bust } from '../bust';
+import { PAL, Ground } from '../kit';
+import { Figure } from '../bust';
 
 export default {
   // "de personeelsaankoop": the staff purchase (what you buy in your own shop) — Jada in her work shirt
@@ -10,22 +9,21 @@ export default {
   // shopping bag with a long receipt and a green tick (paid). The badge says: she works here, and she
   // buys here. A person and her bag: it stays still.
   'w.personeelsaankoop': () => (
-    <g strokeLinejoin="round">
-      <Bust who="jada" x={47.9} y={118} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 84, y: 100, rotate: 78, scale: 0.56, elbow: [70, 112], under: (
-        <>
-      {/* The bag with the receipt */}
-      {papierenTasAchter()}
-      <rect x="92" y="46" width="12" height="28" rx="1.4" fill={PAL.white} transform="rotate(8 98 60)" />
-      <path d="M95 52H101M95 57H101M95 62H99" stroke={PAL.line} strokeWidth="1.6" strokeLinecap="round" transform="rotate(8 98 60)" />
-      {papierenTasVoor()}
-        </>
-      ) }]} />
-      {/* The staff badge on her chest */}
-      <rect x="44" y="94" width="18" height="12" rx="2" fill={PAL.blueShade} />
-      <rect x="44" y="92" width="18" height="12" rx="2" fill={PAL.blue} />
-      <circle cx="49" cy="98" r="2.6" fill={PAL.white} />
-      <path d="M54 96.5H59M54 100H58" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
-      <Tick x={100} y={36} r={11} color={PAL.ok} shade={PAL.okShade} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Ground cx={62} cy={111} rx={40} ry={3.600} />
+      {/* The bag with the receipt hangs by its handles from her hand */}
+      <g transform="translate(76 63) scale(.56) translate(-85 -48)">
+        {papierenTasAchter()}
+        <rect x="92" y="38" width="14" height="36" rx="1.4" fill={PAL.white} stroke={PAL.line} strokeWidth=".8" transform="rotate(8 98 60)" />
+        <path d="M95 44H103M95 50H103M95 56H100" stroke={PAL.steelDark} strokeWidth="2" transform="rotate(8 98 60)" />
+        {papierenTasVoor()}
+      </g>
+      <Figure who="jada" x={50} y={110} s={1.08} step={0.12} near={[[15.500, -56], [23.500, -43]]}>
+        {/* The staff badge on her chest */}
+        <rect x="-5" y="-58.500" width="8.500" height="6" rx="1" fill={PAL.white} stroke={PAL.line} strokeWidth=".5" />
+        <circle cx="-2.700" cy="-55.500" r="1.300" fill={PAL.blue} />
+        <path d="M-.5 -56.500H2.500M-.5 -54.500H1.700" stroke={PAL.steelDark} strokeWidth=".8" />
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
