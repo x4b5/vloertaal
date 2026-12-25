@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, QuestionMark, Hand, PAL, SKIN } from '../kit';
+import { QuestionMark, Hand, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

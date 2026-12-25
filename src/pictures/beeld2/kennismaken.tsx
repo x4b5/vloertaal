@@ -2,7 +2,8 @@ import { ShakeHands } from '../samen';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import type { CharacterId } from '../../components/Characters';
-import { Bubble, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 
 /** A small name card (the badge of "de naam") with the speaker's own face and two name lines,
  *  its top-left corner at (x, y), 30 x 20. */

@@ -1,7 +1,8 @@
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { Bubble, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** The lime tabard of "de vrijwilliger" with its white band, in the bust's own box. */

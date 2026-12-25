@@ -1,5 +1,5 @@
 import { Sparkle, Move } from '../kit';
-import { doos } from './achterkant';
+import { doos } from './doos';
 import { stang } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Plane, type Teken } from './teken';

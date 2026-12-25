@@ -339,7 +339,7 @@ export default {
         <g transform="translate(14 36) scale(.68)">{kanHalf()}</g>
         <g transform="translate(0 0)">{tapStraal()}</g>
       </g>
-      <Arrow from={[109, 98]} to={[109, 60]} color={PAL.sky} width={7} head={12} />
+      <Move kind="sag" grow={0.2}><Arrow from={[109, 98]} to={[109, 60]} color={PAL.sky} width={7} head={12} /></Move>
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { zeil } from '../echt/werkplaats';
 import type { JSX } from 'react';
 
@@ -8,7 +9,7 @@ export default {
   // On the intro card the tarp is spread out from the left (once: it is laid down once).
   'w.zeil': () => (
     <g>
-      {zeil()}
+      <Move kind="grow" grow={0.3} once>{zeil()}</Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

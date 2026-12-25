@@ -4,7 +4,8 @@ import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Box, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Clock } from './kitMeer';
 import { Bust } from './bust';
 
 /**

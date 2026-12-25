@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { Bubble, Hand, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 
 export default {
   // "het gebaar": the hand sign, the gesture — one flat hand held up from the edge of the card, and

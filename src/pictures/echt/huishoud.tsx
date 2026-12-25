@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { stang, vel, wiel } from './bouw';
 import { kijk, voor, zij } from './ruimte';
 import { blok, teken, tint, type Teken } from './teken';
@@ -8,7 +9,7 @@ const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number): string
 const damp = (p: Teken, x: number, y: number) => p.l(`M${x} ${y}C${x - 16} ${y - 18} ${x + 16} ${y - 34} ${x} ${y - 56}M${x + 34} ${y - 6}C${x + 22} ${y - 20} ${x + 46} ${y - 32} ${x + 34} ${y - 48}`, '#c3cdd3', 10, { o: 0.8 });
 
 /** The pump flask: a steel body, the black head with its spout, the pump button and the handle. */
-export const thermoskan = teken('thermoskan', (p) => {
+const flesPomp = teken('thermoskan', (p) => {
   p.grond(252, 446, 150, 20);
   p.l('M318 146C372 140 398 166 398 214V318C398 352 372 366 330 364', '#0f1417', 34).l('M318 146C370 140 394 166 394 214V318C394 350 370 362 330 360', '#39434b', 22).l('M336 142C370 144 388 168 388 212V300', '#7d8a92', 5, { o: 0.8 });
   const romp = 'M168 150H332C338 190 342 210 342 236V420C342 438 300 450 250 450S158 438 158 420V236C158 210 162 190 168 150Z';
@@ -22,8 +23,10 @@ export const thermoskan = teken('thermoskan', (p) => {
   p.p('M160 104C162 88 338 88 340 104L346 150C346 164 154 164 154 150Z', p.lin(154, 0, 346, 0, [0, '#1b2226'], [0.24, '#7d8a92'], [0.42, '#39434b'], [1, '#0f1417']));
   p.l('M158 140C200 152 300 152 342 140', '#0b0f12', 3, { o: 0.7 });
   p.e(250, 100, 86, 15, '#46515a').p('M206 96C206 66 212 52 222 46H278C288 52 294 66 294 96C294 106 206 106 206 96Z', p.lin(206, 0, 294, 0, [0, '#7c1b14'], [0.26, '#f0796a'], [0.5, '#cf3e32'], [1, '#6b150f'])).e(250, 47, 29, 8, '#f39a8c');
-  damp(p, 66, 142);
 });
+const flesDamp = teken('thermoskandamp', (p) => damp(p, 66, 142));
+/** The steam comes up from the spout on the intro card. */
+export const thermoskan = () => <g><Move kind="rise" dy={14}>{flesDamp()}</Move>{flesPomp()}</g>;
 
 /** The coffee pot of a hotel table: a round steel pot with a long spout, a lid with a knob; a cup of coffee before it. */
 export const koffiekan = teken('koffiekan', (p) => {
@@ -76,8 +79,7 @@ export const sleutelbos = teken('sleutelbos', (p) => {
 });
 
 /** The hacksaw: the bow of flat steel, the pistol grip, the thin blade between two pins and its wing nut. */
-export const ijzerzaag = teken('ijzerzaag', (p) => {
-  p.grond(250, 436, 206, 14, 0.24);
+const zaag = teken('ijzerzaag', (p) => {
   const beugel = 'M118 250L126 134C128 112 140 102 160 102H410C430 102 440 112 441 132L446 282H420L416 140C416 130 412 126 402 126H168C158 126 153 130 152 140L146 250Z';
   p.p(beugel, '#5f150f', { t: 'translate(7 6)' }).p(beugel, p.lin(0, 100, 0, 284, [0, '#f58d7d'], [0.14, '#d5463a'], [0.6, '#b5302a'], [1, '#7c1b14'])).l('M136 240L142 136C144 122 152 114 166 114H404C420 114 428 122 429 136L433 268', '#ffc1b6', 3, { o: 0.7 });
   // The blade: thin, with its fine teeth down
@@ -95,6 +97,10 @@ export const ijzerzaag = teken('ijzerzaag', (p) => {
     p.gloed(104, 264, 20, 14, '#c3cdd3', 0.6);
   });
 });
+
+const zaagSchaduw = teken('ijzerzaag-grond', (p) => { p.grond(250, 436, 206, 14, 0.24); });
+/** One stroke: back and forward again. */
+export const ijzerzaag = () => <g>{zaagSchaduw()}<Move kind="from" dx={-20}><Move kind="then" dx={20}>{zaag()}</Move></Move></g>;
 
 /** The desk chair, three quarters from the front: a curved back, the seat, arm rests, a gas lift on five castors. */
 export const bureaustoel = teken('bureaustoel', (p) => {

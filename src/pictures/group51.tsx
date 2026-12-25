@@ -2,7 +2,8 @@ import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
 import { Arrow } from './kitMeer';
-import { Box, Bubble, Clock, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 
 /**
  * Word pictures, group 51 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

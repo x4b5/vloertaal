@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 import { LostBoy } from '../child';
 

@@ -2,7 +2,8 @@ import { Leunmouw } from '../samen';
 import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { Bubble, PAL, SKIN } from '../kit';
+import { PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

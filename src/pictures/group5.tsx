@@ -1,7 +1,8 @@
 import { stethoscoop } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
-import { Box, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 

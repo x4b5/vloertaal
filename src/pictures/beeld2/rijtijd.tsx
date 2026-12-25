@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, PAL, Shine, r1 } from '../kit';
+import { PAL, Shine, r1 } from '../kit';
+import { Clock } from '../kitMeer';
 
 /** A thick arc on a clock face from hour `a` to hour `b` (clockwise), centred on (cx, cy), radius r. */
 function arc(cx: number, cy: number, r: number, a: number, b: number): string {

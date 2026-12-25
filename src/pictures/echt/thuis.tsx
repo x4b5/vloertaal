@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { prisma, stang, vel, type Punt } from './bouw';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, teken, tint, type Pt, type Teken } from './teken';
@@ -159,18 +160,21 @@ export const blokjes = teken('wortelblokjes', (p) => {
 });
 
 /** The emergency stop: a red mushroom button on a yellow box with a screwed lid. */
-export const noodstop = teken('noodstop', (p) => {
+const noodstopDeel = (id: string, knop: boolean) => teken(id, (p) => {
   const r = kijk(330, 250, 170, { hoek: 30, neer: 26, ver: 1500 }, [44, 436, 440]);
-  p.grond(...at2(r(165, 125, 0)), 212, 66, 0.42);
-  const G = '#f2bd22';
-  prisma(p, r, [[0, 160], [8, 168], [322, 168], [330, 160], [330, 0], [0, 0]], 0, 250, G);
-  p.op(zij(r, 170, 0), () => { p.l('M0 44H330', '#a87a0c', 4, { o: 0.6 }).p(blok(120, 78, 90, 50, 6), '#1c2226').p('M138 90H192V116H138Z', '#f6d35c', { o: 0.95 }).l('M146 98H184M146 108H172', '#1c2226', 4).gloed(60, 100, 60, 50, '#fff3c0', 0.5); });
-  p.op(voor(r, 170, 330), () => { p.l('M0 44H250', '#6b4c04', 4, { o: 0.6 }).e(125, 104, 26, 26, '#59646c').e(125, 104, 16, 16, '#1c2226'); });
-  p.op(bovenop(r, 168), () => {
-    p.p(blok(10, 8, 310, 234, 16), p.lin(0, 240, 320, 0, [0, '#ffe58a'], [0.5, '#f6c72e'], [1, '#d39e10']));
-    for (const [x, y] of [[34, 30], [296, 30], [34, 220], [296, 220]]) p.e(x, y, 11, 11, '#8a969e').e(x, y, 9, 9, '#dfe5e8').l(`M${x - 6} ${y - 4}L${x + 6} ${y + 4}`, '#39434b', 3);
-    p.e(165, 125, 104, 104, '#1c2226').e(165, 125, 96, 96, '#f3f5f6').e(165, 125, 84, 84, '#8a969e');
-  });
+  if (!knop) {
+    p.grond(...at2(r(165, 125, 0)), 212, 66, 0.42);
+    const G = '#f2bd22';
+    prisma(p, r, [[0, 160], [8, 168], [322, 168], [330, 160], [330, 0], [0, 0]], 0, 250, G);
+    p.op(zij(r, 170, 0), () => { p.l('M0 44H330', '#a87a0c', 4, { o: 0.6 }).p(blok(120, 78, 90, 50, 6), '#1c2226').p('M138 90H192V116H138Z', '#f6d35c', { o: 0.95 }).l('M146 98H184M146 108H172', '#1c2226', 4).gloed(60, 100, 60, 50, '#fff3c0', 0.5); });
+    p.op(voor(r, 170, 330), () => { p.l('M0 44H250', '#6b4c04', 4, { o: 0.6 }).e(125, 104, 26, 26, '#59646c').e(125, 104, 16, 16, '#1c2226'); });
+    p.op(bovenop(r, 168), () => {
+      p.p(blok(10, 8, 310, 234, 16), p.lin(0, 240, 320, 0, [0, '#ffe58a'], [0.5, '#f6c72e'], [1, '#d39e10']));
+      for (const [x, y] of [[34, 30], [296, 30], [34, 220], [296, 220]]) p.e(x, y, 11, 11, '#8a969e').e(x, y, 9, 9, '#dfe5e8').l(`M${x - 6} ${y - 4}L${x + 6} ${y + 4}`, '#39434b', 3);
+      p.e(165, 125, 104, 104, '#1c2226').e(165, 125, 96, 96, '#f3f5f6').e(165, 125, 84, 84, '#8a969e');
+    });
+    return;
+  }
   // The steel stem, the round red head: its edge, its dome
   const [cx, cy] = r(165, 125, 168);
   p.p(`M${cx - 44} ${cy}V${cy - 50}H${cx + 44}V${cy}A44 20 0 0 1 ${cx - 44} ${cy}Z`, p.lin(cx - 44, 0, cx + 44, 0, [0, '#59646c'], [0.3, '#f3f5f6'], [0.6, '#8a969e'], [1, '#39434b']));
@@ -183,6 +187,10 @@ export const noodstop = teken('noodstop', (p) => {
   // The two arrows: turn to release
   p.l(`M${cx - 34} ${y - 58}A46 28 0 0 1 ${cx + 36} ${y - 66}M${cx + 40} ${y - 18}A46 28 0 0 1 ${cx - 32} ${y - 12}`, '#ffffff', 8, { o: 0.9 }).p(`M${cx + 28} ${y - 82}L${cx + 52} ${y - 58}L${cx + 24} ${y - 52}Z`, '#ffffff', { o: 0.9 }).p(`M${cx - 24} ${y + 4}L${cx - 48} ${y - 18}L${cx - 20} ${y - 26}Z`, '#ffffff', { o: 0.9 });
 });
+
+const [stopKast, stopKnop] = [noodstopDeel('noodstop', false), noodstopDeel('noodstopknop', true)];
+/** A blow on it: the head comes down on the intro card. */
+export const noodstop = () => <g>{stopKast()}<Move kind="fast" dy={-15} once>{stopKnop()}</Move></g>;
 
 /** A roll with sesame seeds, and loose seeds before it. */
 const zaadje = (p: Teken, x: number, y: number, a: number, k = 1) => p.g(`translate(${x} ${y}) rotate(${a}) scale(${k})`, () => p.p('M0 -13C7 -6 9 2 6 9C3 14 -3 14 -6 9C-9 2 -7 -6 0 -13Z', '#7c4a18', { t: 'translate(2 3)', o: 0.55 }).p('M0 -13C7 -6 9 2 6 9C3 14 -3 14 -6 9C-9 2 -7 -6 0 -13Z', p.lin(-6, -8, 7, 10, [0, '#fffbe8'], [0.6, '#f0dcae'], [1, '#c39c5c'])));

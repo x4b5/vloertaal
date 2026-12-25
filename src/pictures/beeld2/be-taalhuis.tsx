@@ -1,7 +1,8 @@
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { Bubble, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** A coffee cup on the table, its bottom centred on (x, y); `flip` turns the handle to the left. */

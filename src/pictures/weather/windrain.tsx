@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { twinkle, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { twinkle } from '../kit';
 import { Bust } from '../bust';
 import { Kruin } from '../echt/groen';
 

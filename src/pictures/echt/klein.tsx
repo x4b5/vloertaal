@@ -1,6 +1,6 @@
 import { Arrow, CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
-import { doos } from './achterkant';
+import { doos } from './doos';
 import { stang, vel, wiel } from './bouw';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, teken, tint, type Teken } from './teken';

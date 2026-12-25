@@ -1,6 +1,7 @@
 import { Kop } from '../leven/kop';
 import type { JSX } from 'react';
-import { Clock, Ground, PAL } from '../kit';
+import { Ground, PAL } from '../kit';
+import { Clock } from '../kitMeer';
 import { Figure } from '../bust';
 
 export default {

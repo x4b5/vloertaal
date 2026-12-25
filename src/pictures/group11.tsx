@@ -1,7 +1,8 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
-import { BUST_SLEEVE, Bubble, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';

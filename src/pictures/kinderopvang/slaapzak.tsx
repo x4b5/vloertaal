@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { twinkle, PAL, Shade, Shine } from '../kit';
+import { PAL, Shade, Shine } from '../kit';
+import { twinkle } from '../kit';
 
 /** The bag: a sleeveless vest at the top, wide and rounded at the foot. */
 const BAG = 'M40 14Q40 10 44 10H51Q53 22 60 22Q67 22 69 10H76Q80 10 80 14V20Q80 32 90 36Q96 38 96 48V92Q96 104 84 104H36Q24 104 24 92V48Q24 38 30 36Q40 32 40 20Z';

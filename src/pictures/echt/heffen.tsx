@@ -1,5 +1,5 @@
 import { Move } from '../kit';
-import { doos, pallet } from './achterkant';
+import { doos, pallet } from './doos';
 import { hoekje, prisma, stang, vel, wiel, type Punt } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Pt, type Teken } from './teken';

@@ -1,5 +1,6 @@
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Bubble, Ground, Move } from '../kit';
+import { Ground, Move } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Figure } from '../bust';
 import group7, { Machine } from '../group7';
 

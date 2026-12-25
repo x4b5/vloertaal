@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, PAL, SKIN, Shade, Shine } from './kit';
+import { Clock } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
 import { Bust } from './bust';
 import { ChildBust } from './child';

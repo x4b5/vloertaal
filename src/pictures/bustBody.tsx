@@ -1,8 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { crease, line, plooi, rand, tube, type Profile } from './leven/vorm';
-import { vinger } from './hand';
-import { BUST, BUST_SLEEVE, BUST_TORSO, Hand, Move, PAL, SKIN, limb, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
+import { BUST, BUST_SLEEVE, BUST_TORSO, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
 
 // Out of the kit (./kit.tsx) since 4 November 2026: the cast's head is app code, and the kit stays
 // free of it, so the kit can sit in the file that does not change with each deploy (vite.config.ts).
@@ -13,6 +12,9 @@ import { BUST, BUST_SLEEVE, BUST_TORSO, Hand, Move, PAL, SKIN, limb, r1, type Bu
  * pictures load.
  */
 export const CAST_SIZE = new Map<unknown, (p: { scale?: number; s?: number }) => number>();
+
+/** The drawing of `arms`, put here when the word pictures load (./bustArmen.tsx). */
+export const ARMEN: { art?: (p: { who: CharacterId; arms: BustArms }) => ReactNode } = {};
 
 /**
  * The body of a cast member as a head-and-shoulders bust, with the head it is given: `Bust` (./bust.tsx)
@@ -41,7 +43,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
 }) {
   const id = `bt-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   // With the sloping shoulders, `arms="forehead"` is an arm from the shoulder like a Reach (6 December 2026).
-  const arm = BUST_HANG && arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
+  const arm = arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
   const reaches = [...reach, ...arm];
   const parts = reaches.map((a) => reachParts(who, x, y, scale, a, trui));
   // A side with a reaching arm loses the round shoulder that runs down to the bottom edge (it read as
@@ -50,11 +52,8 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   // the viewer's right is the box's left when the bust is flipped.
   const cutR = reaches.some((a) => a.side === (flip ? 'l' : 'r'));
   const cutL = reaches.some((a) => a.side === (flip ? 'r' : 'l'));
-  // Sample sheet 6 December 2026: the bust with sloping shoulders and hanging upper arms (as the app's
-  // cast), instead of the broad round shoulders that read as arms flattened against the body.
-  const hang = BUST_HANG;
-  const hangL = hang && !cutL;
-  const hangR = hang && !cutR;
+  // Sloping shoulders and hanging upper arms, as the app's cast
+  const [hangL, hangR] = [!cutL, !cutR];
   const torso = trui ? <path d={BUST} fill={trui[0]} /> : BUST_TORSO[who](id);
   const navy = who === 'henk' && !trui;
   const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
@@ -62,17 +61,13 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   return (
     <g>
       <g transform={box}>
-        {cutR || cutL || hang ? (
-          <>
-            <defs>
-              <clipPath id={`${id}-cut`}><path d={hang ? shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang') : flankClip(cutL, cutR)} /></clipPath>
-            </defs>
-            <g clipPath={`url(#${id}-cut)`}>{torso}{wear}</g>
-            {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
-            {navy && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
-            {navy && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
-          </>
-        ) : <>{torso}{wear}</>}
+        <defs>
+          <clipPath id={`${id}-cut`}><path d={shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang')} /></clipPath>
+        </defs>
+        <g clipPath={`url(#${id}-cut)`}>{torso}{wear}</g>
+        {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
+        {navy && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
+        {navy && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
       </g>
       {/* The upper arms over the torso, so the round of the shoulder shows and the arm grows out of it
           (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
@@ -96,7 +91,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           {/* The head turns by itself: `flip` mirrors the body */}
           {kop((look === 'l') !== flip ? 'l' : 'r')}
         </g>
-        {arms && <BustArmsArt who={who} arms={arms} hang={BUST_HANG} />}
+        {arms && ARMEN.art && <ARMEN.art who={who} arms={arms} />}
       </g>
       {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
       {parts.map((p, i) => p.duim && <g key={i}>{p.duim}</g>)}
@@ -122,9 +117,6 @@ function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
  */
 const FIT_HAND = 0.84;
 const FIT_ARM: [number, number] = [17, 15.5];
-
-/** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
-export const BUST_HANG = true;
 
 /**
  * The torso in the box with sloping shoulders: each side either ends in a rounded shoulder that a
@@ -176,13 +168,6 @@ export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 's
 /** The body's flank under the armpit on the box's right, where a reaching arm takes the shoulder:
  *  from the shoulder line at x 91 a little outward to x 93.4 at the bottom edge. */
 const FLANK: [Pt, Pt] = [[91, 98], [93.4, 134]];
-/** The torso in the box without the round shoulder on the side(s) that reach (see Bust). */
-function flankClip(left: boolean, right: boolean) {
-  const [[ax, ay], [bx, by]] = FLANK;
-  const r = right ? `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180` : 'L160 -40L160 180';
-  const l = left ? `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40` : 'L-40 180L-40 -40';
-  return `M60 -40${r}${l}Z`;
-}
 /** The armhole on the box's right: where a reaching arm that goes outward or up meets the body. The arm
  *  ends in this seam, at the same place as the hanging arm's fold. With its own round end over the
  *  chest, the shoulder seemed to sit on the chest (the owner, 23 December 2026). */
@@ -317,89 +302,4 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   /** The arm's top as one shape, for the seam at the armhole. */
   const round = bare ? tube(joints, wide, { round: true, t1: sl }) : tube(joints, w, { round: true, t1: 0.62 });
   return { upper, outward, round, duim: a.samen && duim, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
-}
-
-function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arms: BustArms; hang?: boolean }) {
-  const skin = SKIN[who];
-  const [s] = skin;
-  const [cloth, cuff] = BUST_SLEEVE[who];
-  const bare = who === 'jada';
-  /** A forearm from a to b, `w` wide at a: sleeve (or bare skin) with a darker cuff at b. */
-  const fore = (a: Pt, b: Pt, w = 13) => {
-    const h = r1((Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI);
-    const n = r1(w * 0.44);
-    return (
-      <>
-        <path d={limb(a, b, w, w * 0.8)} fill={bare ? s : cloth} />
-        {/* The sleeve's end: the dark opening and the hem round it, open to the hand */}
-        {!bare && (
-          <g transform={`translate(${b[0]} ${b[1]}) rotate(${h})`}>
-            <path d={`M-1 ${-n}H${r1(w * 0.42)}V${n}H-1Z`} fill={cloth} />
-            <ellipse cx={r1(w * 0.42)} rx={r1(w * 0.12)} ry={n} fill={cuff} />
-            <ellipse cx={r1(w * 0.44)} rx={r1(w * 0.08)} ry={r1(n * 0.86)} fill="#0c1218" opacity=".5" />
-            <path className="pic-fine" d={`M${r1(w * 0.24)} ${-n}Q${r1(w * 0.38)} 0 ${r1(w * 0.24)} ${n}`} fill="none" stroke={cuff} strokeWidth=".8" />
-          </g>
-        )}
-      </>
-    );
-  };
-  /** The near arm across the chest, its fingers round the other upper arm. */
-  const over = () => (
-    <>
-      <path d={limb([28.6, 107], [23.4, 126], 15.6, 14)} fill={bare ? s : cloth} />
-      {bare && <path d={limb([28.8, 106], [25.6, 116], 16, 15.4)} fill={cloth} />}
-      <path d="M36.4 107Q35.4 114 33 119" fill="none" stroke={bare ? skin[1] : cuff} strokeWidth="1.6" strokeLinecap="round" />
-      <path d={limb([24, 126], [81, 113.6], 16.6, 13.6)} fill={bare ? skin[1] : cuff} />
-      {fore([24, 126.4], [81, 114], 15)}
-      {[0, 1, 2, 3].map((i) => (
-        <path key={i} d={vinger([[84, 109.6 + i * 3.2], [89, 108.2 + i * 3.2], [94, 108.4 + i * 3.3], [98.6 - i * 0.7, 111 + i * 3.4]], 5)} fill={s} stroke={skin[1]} strokeWidth="1" paintOrder="stroke" />
-      ))}
-      <path d="M79 108.4Q84 105.4 88.4 107V121.6Q84 121.6 80.4 119.6Z" fill={s} />
-    </>
-  );
-  switch (arms) {
-    case 'crossed':
-      // One forearm goes behind the other and under the far upper arm; the front one's fingers lie round
-      // the near upper arm (the owner, 24 December 2026: no loose flat hand, no stump).
-      return (
-        <g>
-          <path d={limb([97, 126], [42, 110], 14, 12)} fill={bare ? skin[1] : cuff} />
-          {over()}
-        </g>
-      );
-    case 'shrug':
-      return (
-        <g>
-          {/* Both forearms out from the elbows, the open hands palm up beside the shoulders */}
-          {fore([hang ? 27 : 24, 134], [18, 108], 13)}
-          <Hand pose="side" x={18} y={108} rotate={-60} scale={0.64} skin={skin} />
-          {fore([hang ? 93 : 96, 134], [102, 108], 13)}
-          <Hand pose="side" x={102} y={108} rotate={60} scale={0.64} skin={skin} mirror />
-        </g>
-      );
-    case 'forehead':
-      // With the sloping shoulders this arm is a Reach from the shoulder (see Bust).
-      if (hang) return null;
-      return (
-        <g>
-          {fore([22, 116], [10, 84], 14)}
-          {fore([10, 84], [33, 52], 12)}
-          {/* A flat hand across the forehead, fingers together, the back of the hand to us */}
-          <Hand pose="side" x={34} y={51} rotate={80} scale={0.8} skin={skin} />
-        </g>
-      );
-    case 'clutch':
-      // The hand round the other upper arm, as the front arm of 'crossed'
-      return over();
-    case 'raised':
-    default:
-      return (
-        <g>
-          {fore([hang ? 25 : 16, 136], [hang ? 21 : 23, 104], 13)}
-          {fore([hang ? 95 : 104, 136], [hang ? 99 : 97, 104], 13)}
-          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} mirror />
-          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} />
-        </g>
-      );
-  }
 }

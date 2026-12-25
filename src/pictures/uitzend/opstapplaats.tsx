@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "de opstapplaats": the pick-up point (where the agency's bus picks you up) — a sign on a pole with a

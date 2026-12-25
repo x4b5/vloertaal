@@ -124,7 +124,7 @@ const losTandje = teken('tandjelos', (p) => {
   p.g('translate(104 60) rotate(-24)', () => p.p('M-19 34L-12 -20Q0 -28 12 -20L19 34Z', p.lin(-18, -20, 18, 34, [0, '#ffc27a'], [0.5, '#f07a1c'], [1, '#a84a06'])).p('M12 -20L20 -14L27 36L19 34Z', '#8c3d05'));
   p.l('M52 70L64 96M158 24L166 52', '#f2781c', 10);
 });
-export const tandje = () => <>{tandjeWiel()}<Move kind="from" dy={-14}>{losTandje()}</Move></>;
+export const tandje = () => <>{tandjeWiel()}{losTandje()}</>;
 
 export const wekker = teken('wekker', (p) => {
   p.grond(240, 446, 150, 16);

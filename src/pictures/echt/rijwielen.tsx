@@ -1,5 +1,5 @@
 import { Move } from '../kit';
-import { doos } from './achterkant';
+import { doos } from './doos';
 import { stang, vel, wiel, type Punt } from './bouw';
 import { kijk, voor, zij, type Plek } from './ruimte';
 import { rijdt } from './voertuigen';

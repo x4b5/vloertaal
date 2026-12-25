@@ -94,6 +94,12 @@ const LOOK: Record<CharacterId, Trekken> = {
   jada: { brow: '#1e1512', bw: 2.1, iris: '#4a2d1a', lip: '#54271d', lash: true },
 };
 
+/** What only the faces of the word pictures have, put here when those load (src/pictures/leven/kop.tsx): eyes that are shut, a child's nose. */
+export const MEER_GEZICHT: {
+  dicht?: (x: number, y: number, w: number, uit: number, shut: number | 'tight', lid: string, lash: boolean | undefined, h: ReturnType<typeof huid>) => ReactNode;
+  kindneus?: (h: ReturnType<typeof huid>) => ReactNode;
+} = {};
+
 /** An eye in the big box, `w` half its width: white in its own shade, iris, light, lid, crease, lashes. */
 function Eye({ x, w, far, f, own, look, h }: { x: number; w: number; far: boolean; f: Face; own: Trekken; look: [number, number]; h: ReturnType<typeof huid> }) {
   const id = `oog-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
@@ -102,17 +108,7 @@ function Eye({ x, w, far, f, own, look, h }: { x: number; w: number; far: boolea
   const lid = lash ? '#1d100c' : h.diep;
   const socket = !child && <Gloed x={x} y={y - 3} rx={w * 1.6} ry={w * 1.25} c={h.schaduw} o={0.45} />;
   const uit = far ? 1 : -1; // where the outer corner is
-  if (f.shut !== undefined) {
-    const bend = f.shut === 'tight' ? 6 : f.shut * 4.5;
-    return (
-      <>
-        {socket}
-        {ln(`M${x - w} ${y + 1}C${x - w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w} ${y + 1}`, lid, 4.6)}
-        {lash && f.shut !== 'tight' && ln(`M${x + uit * w} ${y + 1}l${uit * 7} ${bend > 0 ? 4 : -4}M${x + uit * w * 0.6} ${r1(y + bend * 0.7)}l${uit * 5} ${bend > 0 ? 6 : -5}`, lid, 3)}
-        {f.shut === 'tight' && ln(`M${x - w * 0.8} ${y - 8}C${x - w * 0.3} ${y - 11} ${x + w * 0.4} ${y - 11} ${x + w * 0.85} ${y - 7}M${x - w * 0.6} ${y + 14}C${x - w * 0.1} ${y + 17} ${x + w * 0.4} ${y + 16} ${x + w * 0.7} ${y + 13}M${x + uit * (w + 4)} ${y - 5}l${uit * 9} -5M${x + uit * (w + 4)} ${y + 3}l${uit * 10} 2`, h.schaduw, 2.4)}
-      </>
-    );
-  }
+  if (f.shut !== undefined) return <>{socket}{MEER_GEZICHT.dicht?.(x, y, w, uit, f.shut, lid, lash, h)}</>;
   const top = w * 0.66 * f.open;
   const low = w * (0.5 - (f.low ?? 0) * 0.26);
   const rand = `M${x - w} ${y + (far ? -1 : 2)}C${r1(x - w * 0.5)} ${r1(y - top)} ${r1(x + w * 0.45)} ${r1(y - top * 1.04)} ${x + w} ${y + (far ? 2 : -1)}`;
@@ -254,10 +250,7 @@ export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }:
       {f.frown && ln('M31 -36Q36 -30 34 -22M44 -36Q41 -30 42 -23', h.schaduw, 3)}
       {/* The nose: the far side in shade, light along its ridge, the wing and the nostrils */}
       {child ? (
-        <>
-          {ln('M44 24C50 29 50 36 43 38C38 40 32 39 29 36', h.schaduw, 3.6, 0.9)}
-          <Gloed x={42} y={29} rx={9} ry={7} c={h.licht} o={0.8} />
-        </>
+        MEER_GEZICHT.kindneus?.(h)
       ) : (
         <>
           <Gloed x={52} y={8} rx={9} ry={33} c={h.schaduw} o={0.95} r={-20} />

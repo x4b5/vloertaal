@@ -1,7 +1,8 @@
 import { bezem } from './echt/dagelijks';
 import { Huis } from './echt/huis';
 import { useId, type JSX } from 'react';
-import { Bubble, Clock, Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
+import { Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 
 /**
  * Emoji pictures, group 30 (keyed by id "e.*"): drawings for emoji in the app that had no

@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Calendar, CurveArrow } from './kitMeer';
-import { Bubble, HardHat, QuestionMark, PAL, Shade, Shine } from './kit';
+import { QuestionMark, PAL, Shade, Shine } from './kit';
+import { Bubble, HardHat } from './kitMeer';
 import { Bust } from './bust';
 import { Vest } from './gear';
 

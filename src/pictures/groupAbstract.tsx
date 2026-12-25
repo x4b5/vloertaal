@@ -2,7 +2,8 @@ import { Glas } from './echt/glazen';
 import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, Cross, CurveArrow, Dots, ExclaimMark, Tick } from './kitMeer';
-import { Box, Bubble, Clock, QuestionMark, PAL, Shine } from './kit';
+import { Box, QuestionMark, PAL, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { Bust } from './bust';
 import { Forklift } from './gear';
 

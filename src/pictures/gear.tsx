@@ -1,7 +1,7 @@
 import { PAL, Shine, r1 } from './kit';
 
 // The hard hat lives in the kit (a unit banner on the first screen has it). Import all gear from here.
-export { HardHat } from './kit';
+export { HardHat } from './kitMeer';
 export { Glove } from './echt/handschoen';
 
 /**

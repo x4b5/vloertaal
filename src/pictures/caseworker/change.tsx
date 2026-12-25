@@ -5,7 +5,8 @@ import { Fingers } from '../samen';
 import { Bust } from '../bust';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { HardHat, Ground, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { HardHat } from '../kitMeer';
 
 /** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
 function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {

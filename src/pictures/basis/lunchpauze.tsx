@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "de lunchpauze": the lunch break — an open green lunch box with a sandwich and a red apple in it,

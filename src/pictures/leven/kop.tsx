@@ -1,11 +1,29 @@
 import type { CharacterId } from '../../components/Characters';
 import type { Emotion, Expr } from '../../components/Faces';
-import { FACE as CALM, Features, KRUIN, Kop as AppKop, lokken, type Face, type Trekken } from '../../components/Kop';
+import { FACE as CALM, Features, Gloed, KRUIN, Kop as AppKop, MEER_GEZICHT, ln, lokken, type Face, type Trekken } from '../../components/Kop';
+import { r1 } from '../kit';
 
 /**
  * What the word pictures add to the cast's head (src/components/Kop.tsx): the feelings, the head turned
  * the other way, a head without its helmet, and the features alone for a child.
  */
+
+MEER_GEZICHT.dicht = (x, y, w, uit, shut, lid, lash, h) => {
+  const bend = shut === 'tight' ? 6 : shut * 4.5;
+  return (
+    <>
+      {ln(`M${x - w} ${y + 1}C${x - w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w} ${y + 1}`, lid, 4.6)}
+      {lash && shut !== 'tight' && ln(`M${x + uit * w} ${y + 1}l${uit * 7} ${bend > 0 ? 4 : -4}M${x + uit * w * 0.6} ${r1(y + bend * 0.7)}l${uit * 5} ${bend > 0 ? 6 : -5}`, lid, 3)}
+      {shut === 'tight' && ln(`M${x - w * 0.8} ${y - 8}C${x - w * 0.3} ${y - 11} ${x + w * 0.4} ${y - 11} ${x + w * 0.85} ${y - 7}M${x - w * 0.6} ${y + 14}C${x - w * 0.1} ${y + 17} ${x + w * 0.4} ${y + 16} ${x + w * 0.7} ${y + 13}M${x + uit * (w + 4)} ${y - 5}l${uit * 9} -5M${x + uit * (w + 4)} ${y + 3}l${uit * 10} 2`, h.schaduw, 2.4)}
+    </>
+  );
+};
+MEER_GEZICHT.kindneus = (h) => (
+  <>
+    {ln('M44 24C50 29 50 36 43 38C38 40 32 39 29 36', h.schaduw, 3.6, 0.9)}
+    <Gloed x={42} y={29} rx={9} ry={7} c={h.licht} o={0.8} />
+  </>
+);
 
 /** What a head can feel: the app's own list, tired (heavy lids, the brows up to keep them open) and serious (a straight mouth, level brows). */
 export type Gevoel = Emotion | 'tired' | 'serious';

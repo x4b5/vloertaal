@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Bubble, Box } from '../kit';
+import { Box } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

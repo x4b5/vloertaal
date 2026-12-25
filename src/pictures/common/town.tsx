@@ -1,5 +1,5 @@
 import { roodBoek } from '../echt/boek';
-import { Clock } from '../kit';
+import { Clock } from '../kitMeer';
 import { bioscoop } from '../echt/allerlei';
 import { lunch } from '../echt/allerlei';
 import { tuin } from '../echt/buiten';

@@ -4,7 +4,8 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
 import { CurveArrow } from '../kitMeer';
-import { Bubble, Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Pose } from '../poses';
 import { Grandma, House } from './parts';
 

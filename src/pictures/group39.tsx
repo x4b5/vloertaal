@@ -2,7 +2,8 @@ import { stilstaan } from './echt/werkvloer';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, CurveArrow, Dots } from './kitMeer';
-import { Bubble, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 
 /**
  * Word pictures, group 39 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

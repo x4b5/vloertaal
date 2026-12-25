@@ -1,6 +1,6 @@
 import { Arrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
-import { doos } from './achterkant';
+import { doos } from './doos';
 import { varken } from './dieren';
 import { vis, vlees } from './eten';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';

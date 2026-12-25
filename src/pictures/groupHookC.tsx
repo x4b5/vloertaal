@@ -2,7 +2,8 @@ import { Huis, PANNEN, WIT } from './echt/huis';
 import { Kop } from './leven/kop';
 import type { JSX, ReactNode } from 'react';
 import { ExclaimMark, Tick } from './kitMeer';
-import { Box, Bubble, Clock, QuestionMark, Ground, PAL, Shade, Shine, r1 } from './kit';
+import { Box, QuestionMark, Ground, PAL, Shade, Shine, r1 } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
 
 /**

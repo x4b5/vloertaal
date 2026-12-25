@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { hoekje, prisma, stang, vel, wiel, type Punt } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { blok, rond, teken, tint, type Pt, type Teken } from './teken';
@@ -252,22 +253,33 @@ export const kanVol = kan('kanvol', 1.1);
 export const kanLiter = kan('kanliter', 0.72);
 export const kanHalf = kan('kanhalf', 0.42);
 
+/** The slide of the caliper with its jaw. */
+const schuif = (p: Teken): void => {
+  const d = 'M264 146H286L262 84L254 90V146ZM252 146H372C378 146 382 150 382 156V226C382 232 378 236 372 236H312V300L296 396C280 374 266 344 264 300V236H252Z';
+  p.p(d, '#22282c', { t: 'translate(7 9)' }).p(d, p.lin(250, 90, 360, 390, [0, '#f4f7f8'], [0.4, '#aab6bd'], [1, '#76828a']));
+  p.p(blok(268, 156, 104, 36, 5), '#2b343a').p(blok(276, 162, 74, 24, 3), p.lin(276, 162, 350, 186, [0, '#dbe8d2'], [1, '#a9bfa0'])).l('M284 170V178M294 168V180M306 168V180M318 170V178', '#22282c', 5);
+  p.e(396, 236, 17, 17, '#1c2226').e(392, 232, 15, 15, p.rad(388, 226, 18, 18, [0, '#e3e9ec'], [1, '#59646c']));
+};
 /** The caliper lying round a steel disc. */
-export const schuifmaat = teken('schuifmaat', (p) => {
+const maat = (id: string, slede: boolean) => teken(id, (p) => {
   const st = p.lin(0, 60, 0, 420, [0, '#ffffff'], [0.3, '#c9d2d7'], [1, '#6b767e']);
   p.g('rotate(-14 240 240)', () => {
+    if (slede) {
+      schuif(p);
+      return;
+    }
     p.gloed(250, 330, 210, 26, '#1c2a33', 0.35);
     p.e(206, 300, 58, 58, '#39434b', { t: 'translate(7 8)' }).e(206, 300, 58, 58, p.lin(150, 244, 262, 356, [0, '#ffffff'], [0.4, '#aab6bd'], [1, '#59646c'])).e(206, 300, 24, 24, '#eef2f4').e(206, 300, 20, 20, '#59646c');
     // The beam with its fixed jaw, then the slide with the other one
     const lat = 'M40 172C40 164 46 160 54 160H76L110 84L118 90V160H470V218H148V300C146 344 132 374 116 396L100 300V218H54C46 218 40 212 40 204Z';
     p.p(lat, '#4a555d', { t: 'translate(6 8)' }).p(lat, st).l('M150 172H466', '#ffffff', 3, { o: 0.9 }).l('M150 210H466', '#59646c', 2, { o: 0.6 });
     for (let i = 0; i < 40; i++) p.l(`M${158 + i * 7.6} 218V${i % 5 ? 208 : 200}`, '#22282c', i % 5 ? 1.5 : 2.6);
-    const slede = 'M264 146H286L262 84L254 90V146ZM252 146H372C378 146 382 150 382 156V226C382 232 378 236 372 236H312V300L296 396C280 374 266 344 264 300V236H252Z';
-    p.p(slede, '#22282c', { t: 'translate(7 9)' }).p(slede, p.lin(250, 90, 360, 390, [0, '#f4f7f8'], [0.4, '#aab6bd'], [1, '#76828a']));
-    p.p(blok(268, 156, 104, 36, 5), '#2b343a').p(blok(276, 162, 74, 24, 3), p.lin(276, 162, 350, 186, [0, '#dbe8d2'], [1, '#a9bfa0'])).l('M284 170V178M294 168V180M306 168V180M318 170V178', '#22282c', 5);
-    p.e(396, 236, 17, 17, '#1c2226').e(392, 232, 15, 15, p.rad(388, 226, 18, 18, [0, '#e3e9ec'], [1, '#59646c']));
   });
 });
+
+const [maatLat, maatSlede] = [maat('schuifmaat', false), maat('schuifmaat-slede', true)];
+/** It closes on the disc. */
+export const schuifmaat = () => <g>{maatLat()}<Move kind="from" dx={28} dy={-7}>{maatSlede()}</Move></g>;
 
 /** The railing of a high floor: round yellow tubes on posts, the grating to stand on. */
 export const leuning = teken('leuning', (p) => {

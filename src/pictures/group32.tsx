@@ -3,7 +3,8 @@ import { aktetas } from './echt/stoffen';
 import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
 import { Calendar, Dots, ExclaimMark } from './kitMeer';
-import { Bubble, Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { Kop } from './leven/kop';
 

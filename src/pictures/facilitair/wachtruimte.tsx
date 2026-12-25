@@ -1,6 +1,7 @@
 import { wachtruimte } from '../echt/buiten';
 import type { JSX } from 'react';
-import { Clock, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "de wachtruimte": the waiting area — a row of three blue chairs joined on one steel rail, a small

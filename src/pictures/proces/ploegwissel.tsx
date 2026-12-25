@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Move, PAL } from '../kit';
+import { Move, PAL } from '../kit';
+import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

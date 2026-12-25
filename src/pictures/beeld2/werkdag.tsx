@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Clock, PAL, r1 } from '../kit';
+import { Box, PAL, r1 } from '../kit';
+import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** A slice of a clock face from hour `a` to hour `b` (clockwise), centred on (cx, cy), radius r. */

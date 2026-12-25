@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { Clock, Ground, Move, PAL } from '../kit';
+import { Ground, Move, PAL } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "eerder weg": to leave early — a clock at three o'clock, the rest of the working day (three to

@@ -4,7 +4,8 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
 import { Dots } from '../kitMeer';
-import { Bubble, Ground, PAL, SKIN } from '../kit';
+import { Ground, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { WritingHand } from '../handwerk';
 import { Desk, Sheet } from './parts';
 

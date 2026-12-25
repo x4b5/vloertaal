@@ -1,13 +1,14 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
+import './bustArmen';
 import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
 import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
-export { BUST_HANG, type Reach } from './bustBody';
+export { type Reach } from './bustBody';
 
 /**
  * A cast member as a head-and-shoulders bust, exactly the cast's own head. (x, y) is the middle

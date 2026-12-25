@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Calendar } from '../kitMeer';
-import { Bubble, QuestionMark, PAL } from '../kit';
+import { QuestionMark, PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

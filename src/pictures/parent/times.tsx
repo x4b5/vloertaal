@@ -2,7 +2,8 @@ import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
 import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, SKIN, Shine, r1 } from '../kit';
+import { Ground, PAL, SKIN, Shine, r1 } from '../kit';
+import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 

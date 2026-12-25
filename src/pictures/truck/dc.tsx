@@ -1,7 +1,8 @@
 import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Clock, Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 import { Wachtend } from '../echt/weg';
 

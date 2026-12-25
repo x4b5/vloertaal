@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
-import { twinkle, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
+import { twinkle } from '../kit';
 
 export default {
   // "de VOG": the certificate of conduct — an official paper: a navy band along the top, grey lines of

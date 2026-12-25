@@ -4,7 +4,8 @@ import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
-import { Bubble, Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { WritingHand } from './handwerk';
 

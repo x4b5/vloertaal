@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Bubble, Motion, PAL, Shade } from '../kit';
+import { Box, Motion, PAL, Shade } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** "Writing" in a rounded, joined script: a wavy line from (x, y), `w` long (no letters). As in account.tsx. */

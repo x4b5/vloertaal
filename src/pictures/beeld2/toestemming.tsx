@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
-import { Bubble, QuestionMark, PAL, Shine } from '../kit';
+import { QuestionMark, PAL, Shine } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** A small photo camera seen from the front, centred on (cx, cy), `w` wide. */

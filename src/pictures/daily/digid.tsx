@@ -2,7 +2,8 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child } from '../child';
 import { CalPage } from '../kitMeer';
-import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
+import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Coin, Envelope, Key, Phone, Sheet } from './parts';
 
 /** A person on a card or a screen: a head and shoulders in one colour, the neck at (x, y). */

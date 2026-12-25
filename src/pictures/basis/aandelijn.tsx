@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { Bubble, Motion, Move, PAL } from '../kit';
+import { Motion, Move, PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {

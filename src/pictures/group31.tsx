@@ -5,7 +5,8 @@ import { koffer } from './echt/dagelijks';
 import { gloeilamp } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { Dots } from './kitMeer';
-import { Bubble, Motion, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { kinderwagen } from './echt/magazijn';
 

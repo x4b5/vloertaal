@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { NumberLabel } from '../group35';
-import { Clock, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Clock } from '../kitMeer';
 import { House } from './parts';
 
 /** A clock with the piece of the hour that counts coloured on its dial (from the top, clockwise, in quarters). */
