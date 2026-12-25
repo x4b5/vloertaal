@@ -30,7 +30,7 @@ export const cantBeHeard = (e: Exercise) => unheard(e, (text) => !surelySilent(t
 import { useVoices } from './useVoices';
 import { tileDiff } from '../lib/answers';
 import { breakable } from '../lib/dutch';
-import { buildLesson, comesBack, forRetry, isGraded, isRuleExercise, needsAudio, readBackAt, unheard, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
+import { buildLesson, comesBack, forRetry, isGraded, isRuleExercise, needsAudio, readBackAt, unheard, warmUpLength, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
 import { ChromeBack } from './ChromeBack';
 import { feedbackMeaningKey, feedbackTitle } from '../lib/feedbackTitle';
 import { offerSkipSound } from '../lib/skipSound';
@@ -40,6 +40,7 @@ import { CoachNl } from './CoachNl';
 import { sayingQuestion } from '../content/sayings';
 import { chatWhy, cutDutch } from '../lib/tips';
 import { barParts, nextMisses, nextRun, runStampFor } from '../lib/lessonRun';
+import { type WarmBoxes, warmUpLesson } from '../lib/warmup';
 import { clearSave, loadSave, makeSave, restoreSave, writeSave } from '../lib/resume';
 import { learnerCharacter, learnerVoice, voiceFor } from '../lib/voices';
 import { nonLatinHelp, pickInsteadOfTyping, typeAsPick, writingInput } from '../lib/writing';
@@ -100,6 +101,8 @@ export interface LessonResult {
   /** Words wrong only in writing (a dictation written wrong, every other question on them right):
    *  from box 3 on they go one box down, not back to box 1 (lib/spaced.ts wrongCard). */
   written?: string[];
+  /** The cards of the warm-up (src/lib/warmup.ts): their answers in `words` move as in today's review. */
+  warm?: string[];
   /** "Spelmodus" (src/lib/play.ts): the points of this lesson. Only in the game mode. */
   points?: number;
 }
@@ -390,7 +393,7 @@ export function LessonPlayer(props: PlayerProps) {
   return <LessonRun {...props} />;
 }
 
-function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false, breather: mayRest = false }: {
+function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats, startAt = 0, backSignal = 0, quiet = false, onQuiet, resumable = false, fresh = false, sector, sayings, report = false, reportHint: explain = false, fast = false, easy = false, check: isCheck = false, speakTogether, speakBrave, onSpeak, readAloud = false, breather: mayRest = false, warm }: {
   lesson: Lesson;
   review: boolean;
   /** Fixed exercise list (used by the screenshot harness); normally built from the lesson. */
@@ -421,6 +424,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   fresh?: boolean;
   /** "Herhaal vandaag" of the language course: a rest after the words, to go on or be done for today (src/lib/breather.ts). */
   breather?: boolean;
+  /** The warm-up before this lesson, if any (src/lib/warmup.ts warmUpFor). */
+  warm?: WarmBoxes;
   /** The learner's sector: later exercise kinds follow the place on their own path. */
   sector?: SectorChoice;
   /** The first lesson of "Uitdrukkingen en gezegden" is done: a lesson with a saying of its own shows it. */
@@ -473,6 +478,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   }, [paceKey, realReplay]);
   // The lesson is planned once, with the setting it started with; switching sound off midway
   // skips the listening exercises that are left instead (see audioOff).
+  // The warm-up as the lesson started: a stopped lesson goes on with its own (or without one).
+  const [warmAtStart] = useState(() => (saved ? saved.warm : warm));
+  const [warmLesson] = useState(() => (warmAtStart ? warmUpLesson(warmAtStart) : undefined));
+  const warmN = exercises ? 0 : warmUpLength(warmLesson);
   const [quietAtStart] = useState(() => saved?.quiet ?? quiet);
   // Speaking practice (Settings switch, on by default). A save made with the other setting no
   // longer matches the built list (its kinds differ), so that lesson simply starts fresh.
@@ -498,8 +507,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const initial = useMemo(
     // A learner who reads only another script gets picture cards (or cards with speakers) where
     // a review would show Latin-only text cards (lib/exercises.ts readableDutch).
-    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart, readAloud: readAloudAtStart }),
-    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart, readAloudAtStart],
+    () => exercises ?? buildLesson(lesson, { review, seed, quiet: quietAtStart, speak: speakAtStart, nonLatin: nonLatinAtStart, sector, sayings: sayingsAtStart, ...paceAtStart, recorded: recordedAtStart, snapFits: snapFitsAtStart, readAloud: readAloudAtStart, warm: warmLesson }),
+    [exercises, lesson, review, seed, quietAtStart, speakAtStart, nonLatinAtStart, sector, sayingsAtStart, paceAtStart, recordedAtStart, snapFitsAtStart, readAloudAtStart, warmLesson],
   );
   // The saved place in that list, with the mistakes queued then (null: start from the top).
   // A mistake comes back in a new form made from its place in the queue (forRetry, as check() does).
@@ -660,10 +669,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     const save = makeSave({
       lessonId: lesson.id, review, quiet: quietAtStart, seed, initial, queue: s.queue, index: at, from: retryFrom.current,
       right: graded.current.right, total: graded.current.total, words: wordResults.current,
-      run: s.run, misses: s.misses, now: Date.now(),
+      run: s.run, misses: s.misses, now: Date.now(), warm: warmAtStart,
     });
     if (save) writeSave(save);
-  }, [persist, fresh, lesson.id, review, quietAtStart, seed, initial]);
+  }, [persist, fresh, lesson.id, review, quietAtStart, seed, initial, warmAtStart]);
   useEffect(() => { writeNow(); }, [writeNow, index, checked, queue.length]);
   useEffect(() => {
     if (!persist) return;
@@ -859,8 +868,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     if (!answer || checked) return;
     if (!isGraded(ex)) return next();
     if (index < initial.length) {
-      graded.current.total += 1;
-      if (answer.correct) graded.current.right += 1;
+      // (The warm-up does not count in the lesson's result: src/lib/warmup.ts.)
+      if (index >= warmN) {
+        graded.current.total += 1;
+        if (answer.correct) graded.current.right += 1;
+      }
       if (ex.kind === 'meaning' || ex.kind === 'dutch' || ex.kind === 'listen' || ex.kind === 'type') {
         wordResults.current[ex.word.id] = (wordResults.current[ex.word.id] ?? true) && answer.correct;
       }
@@ -880,7 +892,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       // to the first box of the review cards too (one stray tap is forgiven, as in the grading).
       if (!answer.correct && answer.missed?.length) {
         const ids = ex.kind === 'match' ? answer.missed
-          : ex.kind === 'build' ? wordsInSentence(answer.missed, lesson.words).map((w) => w.id)
+          : ex.kind === 'build' ? wordsInSentence(answer.missed, index < warmN ? warmLesson!.words : lesson.words).map((w) => w.id)
           : [];
         for (const id of ids) { wordResults.current[id] = false; otherWrong.current.add(id); }
       }
@@ -968,7 +980,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
     const canMake = !soundOff && !pickInsteadOfTyping(lang);
     // (A lesson resumed from a save has lost which words those were: the old rule for them, box 1.)
     const written = [...writtenWrong.current].filter((id) => !otherWrong.current.has(id));
-    onFinish({ accuracy: total ? right / total : 1, review, right, total, words: wordResults.current, skipped: skipped.current, ...(canMake ? { made: [...made.current] } : {}), ...(almostIds.current.size ? { almost: [...almostIds.current] } : {}), ...(written.length ? { written } : {}), ...(play ? { points: points.current } : {}) });
+    onFinish({ accuracy: total ? right / total : 1, review, right, total, words: wordResults.current, skipped: skipped.current, ...(canMake ? { made: [...made.current] } : {}), ...(almostIds.current.size ? { almost: [...almostIds.current] } : {}), ...(written.length ? { written } : {}), ...(warmN ? { warm: Object.keys(warmAtStart!) } : {}), ...(play ? { points: points.current } : {}) });
   }
 
   function reset() {
@@ -1446,11 +1458,13 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         {/* A question in parts on more pages: the back arrow to the page before, to read it again. */}
         {backTo !== null && <div className="ex-back"><ChromeBack lang={lang} onBack={readBack} /></div>}
         {/* The Belgian course: a lesson that is still the Dutch one says so, on its first step. */}
-        {index === 0 && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
+        {index === warmN && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
         {/* The language course in Belgium: a Dutch lesson that differs there says so (docs/taal-belgie.md). */}
-        {index === 0 && !lesson.steps?.length && lessonNlOnly(lesson.id) && <BeNote lang={lang} className="rule-country-note" />}
+        {index === warmN && !lesson.steps?.length && lessonNlOnly(lesson.id) && <BeNote lang={lang} className="rule-country-note" />}
         {/* Lives in one country, works in the other: insurance, tax and benefits can be different. */}
-        {index === 0 && borderLesson(lesson.id) && <BeNote lang={lang} kind="border" className="rule-country-note" />}
+        {index === warmN && borderLesson(lesson.id) && <BeNote lang={lang} kind="border" className="rule-country-note" />}
+        {/* The warm-up: words and a sentence of earlier lessons (src/lib/warmup.ts). */}
+        {index < warmN && <p className="build-earlier"><NlPair nl="Uit een eerdere les" nlClass="build-earlier-nl" text={ui('fromEarlier', lang)} /></p>}
         {/* The kind of exercise is not labelled ("BETEKENIS"): the question says it ("Vloertaal
             rustiger", docs/rustiger.md). Only what tells something stays: the mistakes still to
             come back, and a work-rules card's own task ("Reken het uit"). */}

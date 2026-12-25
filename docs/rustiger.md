@@ -85,6 +85,12 @@ regels die we in de code aanhouden, en wat er al gedaan is.
   - "Opnieuw beginnen" is een klein linkje;
   - het uitklaprijtje telt niet mee voor de max-3-regel (`scripts/max3/count.cjs`).
 
+- **Scherm van een onderwerp (25 december 2026, keuze van de eigenaar):**
+  - zoals de startpagina: alleen de volgende les is een kaart, "5 lessen" klapt de rest uit (een onderwerp dat klaar is, toont de lessen open);
+  - de tekening is lager;
+  - onder de lessen staat "Alle onderwerpen" met drie plaatjes, zodat je ziet dat er meer is;
+  - geen knop voor het spiekkaartje: die komt alleen nog bij "Certificaat behaald".
+
 ## Hoe we meten
 
 - **Voor en na:** schermafbeeldingen van dezelfde schermen.

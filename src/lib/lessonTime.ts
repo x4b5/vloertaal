@@ -59,9 +59,9 @@ export function stepsMinutes(steps: readonly Exercise[]): number {
 /**
  * About how many minutes a lesson's first time takes, built as the lesson player would build it
  * (sound off, the sector, the pace). `speak`: speaking practice is on (Settings): "Wat zeg je?"
- * then counts too, as if its lines were recorded.
+ * then counts too, as if its lines were recorded. `warm`: its warm-up (src/lib/warmup.ts).
  */
-export function lessonMinutes(lesson: Lesson, opts: { quiet?: boolean; speak?: boolean; sector?: Parameters<typeof buildLesson>[1]['sector']; fast?: boolean; easy?: boolean } = {}): number {
+export function lessonMinutes(lesson: Lesson, opts: { quiet?: boolean; speak?: boolean; sector?: Parameters<typeof buildLesson>[1]['sector']; fast?: boolean; easy?: boolean; warm?: Lesson } = {}): number {
   const { speak, ...rest } = opts;
   return stepsMinutes(buildLesson(lesson, { review: false, seed: 1, ...rest, speak, recorded: speak ? () => true : undefined }));
 }

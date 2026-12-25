@@ -34,9 +34,9 @@ describe('today\'s review: half of the places for the weak words', () => {
   });
 
   it('gives at least half of the places to weak words when more are due, box 1 first, the most recent first', () => {
-    // 12 weak words (8 in box 2, 4 in box 1), due on different days, and 12 strong ones, all older.
+    // 11 weak words (8 in box 2, 3 in box 1), due on different days, and 12 strong ones, all older.
     const weak2 = words.slice(0, 8);
-    const weak1 = words.slice(8, 12);
+    const weak1 = words.slice(8, 11);
     const strong = words.slice(12, 24);
     const cards: Cards = {
       ...Object.fromEntries(strong.map((id, i) => [id, { box: 4, due: addDays(TODAY, -20 - i) }])),
@@ -47,7 +47,7 @@ describe('today\'s review: half of the places for the weak words', () => {
     expect(picked).toHaveLength(DAILY_MAX);
     const weakPicked = picked.filter((id) => cards[id].box <= 2);
     expect(weakPicked.length).toBeGreaterThanOrEqual(WEAK_PLACES);
-    // All four of box 1, then the most recently due of box 2 (due today).
+    // All three of box 1, then the most recently due of box 2 (due today).
     expect(weakPicked).toEqual(expect.arrayContaining([...weak1, weak2[0]]));
     // The other half: the oldest strong words.
     expect(picked.filter((id) => cards[id].box === 4)).toEqual(strong.slice().reverse().slice(0, DAILY_MAX - WEAK_PLACES));

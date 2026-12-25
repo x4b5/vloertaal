@@ -320,7 +320,7 @@ function defineStates(LANG) {
     await tap(p, '.player-top .lesson-close');
   }, { expect: '.pause-sheet .sheet-sound.picked[aria-pressed="true"]' });
   // Stopped halfway with words due as well: [Herhaal vandaag] [Continue] [Other topic]; "Start
-  // again" is then on the topic page (Other topic > the topic), next to the pocket card.
+  // again" is then on the topic page (Other topic > the topic).
   const dueHome = (p) => realHome(p, { completed: { 'l.hello': { best: 1, times: 1 } }, cards: { 'w.hallo': { box: 1, due: '2000-01-01' }, 'w.ja': { box: 1, due: '2000-01-01' } } });
   const stopHalfwayDue = async (p) => {
     await dueHome(p); await tap(p, '.bay-card .bay-start', 0); await settle(p, 900);

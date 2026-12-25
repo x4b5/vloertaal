@@ -19,6 +19,7 @@ import { isPlayable, learnedItems, rulesTwinHere } from './content/courses';
 import { dutchUi, trackOfId } from './lib/track';
 import { playSounds, setDeviceRate, setPreferredVoice, setQuietAudio, setTempo, unpackIndexSoon } from './lib/audio';
 import { tempoOf } from './lib/tempo';
+import { warmUpFor, warmUpLesson } from './lib/warmup';
 import { lessonPace, paceAfterLesson, reviewSoon, setFaster } from './lib/pace';
 import { lessonMinutes } from './lib/lessonTime';
 import { speakingOn } from './lib/speaking';
@@ -153,7 +154,7 @@ export type View =
   /** "Alle onderwerpen": every unit as one long path (from the link at the foot of the home). */
   | { name: 'all' }
   /** A topic page (from All topics, or a coach link to a finished or locked topic). */
-  | { name: 'topic'; unit: string; focus?: boolean }
+  | { name: 'topic'; unit: string; focus?: boolean; /** Opened from All topics: its row to All topics is a step back. */ fromAll?: boolean }
   | { name: 'admin' }
   /** "Wat ken je al?" (src/components/Toets.tsx): the test, its result, its page under Settings. */
   | { name: 'toets'; moment: ToetsMoment }
@@ -1133,12 +1134,13 @@ export default function App() {
         : playLesson(view.lessonId, progress.completed, dayNumber(dayKey(new Date())));
       // A preview never plays a later unit, whatever the progress or history says.
       if (!found || !isPlayable(found.lesson) || !lessonAllowed(view.lessonId, acc)) return null;
-      const finish = ({ accuracy, review, right, total, words: results, skipped, made, almost, written, points }: LessonResult) => {
+      const finish = ({ accuracy, review, right, total, words: results, skipped, made, almost, written, warm, points }: LessonResult) => {
         // Opened from #beheer: a look-through, so nothing is saved or counted; back to the list.
         if (view.admin) { leaving.current = true; back(); return; }
         const now = practisedAt(lessonStarted.current, new Date(), progress.lastDay);
         const today = dayKey(now);
-        const cards = progress.cards ?? {};
+        // The warm-up's cards first, as a review moves them; then the lesson's own words.
+        const cards = warm ? applyReview(progress.cards ?? {}, reviewResults(results, warm), today, made, almost, written) : progress.cards ?? {};
         const next = earnCertificates(daily
           // (Its review day is the day it was started for, with that day's words: one begun at
           // 23:58 and finished after midnight leaves today's own review to do.)
@@ -1204,6 +1206,7 @@ export default function App() {
         // The next lesson of the current block, for "Volgende:" on the result (none when the block
         // is finished: the home offers the choice of the next one).
         const upNext = daily ? undefined : routeNextLesson(next, acc);
+        const nextWarm = upNext && me.learnsDutch && !lessonPace(next).easy ? warmUpFor(upNext, next.cards ?? {}, today) : undefined;
         // A lesson outside the current block (a finished topic, practised again): "Volgende" names
         // the route's lesson, so the screens after the result end on the route, not on that topic,
         // and the home's "just done" stamp (a lesson of the route) is left out.
@@ -1228,7 +1231,7 @@ export default function App() {
           next: upNext?.id,
           // About how long that lesson takes ("± 6 min", src/lib/lessonTime.ts), built as it will be
           // played: sound, sector, speaking practice and the pace after this lesson.
-          nextMinutes: upNext ? lessonMinutes(upNext, { quiet: Boolean(next.quiet), sector: next.sector, speak: me.learnsDutch && speakingOn(), ...(me.learnsDutch ? lessonPace(next) : {}) }) : undefined,
+          nextMinutes: upNext ? lessonMinutes(upNext, { quiet: Boolean(next.quiet), sector: next.sector, speak: me.learnsDutch && speakingOn(), ...(me.learnsDutch ? lessonPace(next) : {}), warm: nextWarm && warmUpLesson(nextWarm) }) : undefined,
           skipped: skipped || undefined,
           askFaster: askFaster || undefined,
           feel,
@@ -1261,6 +1264,8 @@ export default function App() {
           onFinish={finish}
           resumable={!daily}
           breather={daily && me.learnsDutch}
+          // Many old words waiting: a new lesson starts with a few of them (not the shorter lesson after many mistakes).
+          warm={!daily && me.learnsDutch && !view.review && !view.admin && !progress.completed[view.lessonId] && !lessonPace(progress).easy ? warmUpFor(found.lesson, progress.cards ?? {}, dayKey(new Date())) : undefined}
           fresh={Boolean(view.fresh)}
           sector={progress.sector}
           sayings={Boolean(progress.completed[SAYINGS_FROM])}
@@ -1358,7 +1363,7 @@ export default function App() {
     case 'all':
       return (
         <>
-          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit })} />
+          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit, fromAll: true })} />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
@@ -1376,9 +1381,9 @@ export default function App() {
             access={acc}
             focus={view.focus}
             onBack={back}
+            onAll={view.fromAll ? back : () => go({ name: 'all' })}
             onStart={(lessonId, review) => go({ name: 'lesson', lessonId, review })}
             onRestart={(lessonId) => go({ name: 'lesson', lessonId, review: false, fresh: true })}
-            onPocket={(id) => go({ name: 'pocket', unit: id })}
             onCertificate={(id) => go({ name: 'certificate', unit: id })}
             onUpgrade={() => go({ name: 'settings', upgrade: true })}
             onCheck={(id) => go({ name: 'check', unit: id, seed: Date.now() >>> 0 })}

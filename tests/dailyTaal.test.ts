@@ -31,6 +31,8 @@ import { addDays, dailyCard, dailyLesson, dailyWordIds, dueIds, type Cards } fro
  * Then (5 December 2026, owner's choice after the didactics review) "Basis" (u.basis, eight lessons
  * and a mixed review) came right after "Hulp vragen": the sentences that turn per day moved again
  * (s.understood.3 for .1, s.translate.2 for .3). The words and the chat are the same.
+ * Then (25 December 2026) at most 8 words instead of 10, and the sentences to build come right after
+ * the words, before the rest (src/lib/breather.ts).
  */
 
 const TODAY = '2026-10-15';

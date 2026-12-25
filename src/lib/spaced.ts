@@ -31,8 +31,9 @@ export type Cards = Record<string, Card>;
 /** Days until the next review, per box. */
 export const INTERVALS = [1, 2, 4, 7, 14, 30] as const;
 export const MAX_BOX = INTERVALS.length;
-/** At most this many words per daily review, so it stays a few minutes. */
-export const DAILY_MAX = 10;
+/** At most this many words per daily review, so it stays a few minutes. 8 (was 10) since 25 December
+ *  2026: its two sentences now come before the rest (src/lib/breather.ts), in the place of two words. */
+export const DAILY_MAX = 8;
 /** A review needs a few words for its exercises (match board, choices); topped up with the next due. */
 const DAILY_MIN = 4;
 export const DAILY_ID = 'l.today';
@@ -203,12 +204,13 @@ export const WEAK_PLACES = Math.ceil(DAILY_MAX / 2);
  * fits, the strong words wait longer, so fewer reach box 4 in 8 weeks (18 instead of 23 of 108);
  * with fewer due ("eerst herhalen, dan nieuw") there is none (40 instead of 36 of 60).
  * The words keep the order of dueIds (oldest first); with DAILY_MAX or fewer due nothing changes.
+ * `max`: fewer words, for the warm-up of a lesson (src/lib/warmup.ts).
  */
-export function dailyWordIds(cards: Cards, today: string): string[] {
+export function dailyWordIds(cards: Cards, today: string, max = DAILY_MAX): string[] {
   const all = dueIds(cards, today);
   const fresh = (a: string, b: string) => cards[a].box - cards[b].box || (cards[a].due > cards[b].due ? -1 : cards[a].due < cards[b].due ? 1 : 0);
-  const weak = all.filter((id) => cards[id].box <= WEAK_BOX).sort(fresh).slice(0, WEAK_PLACES);
-  const rest = all.filter((id) => !weak.includes(id)).slice(0, DAILY_MAX - weak.length);
+  const weak = all.filter((id) => cards[id].box <= WEAK_BOX).sort(fresh).slice(0, Math.ceil(max / 2));
+  const rest = all.filter((id) => !weak.includes(id)).slice(0, max - weak.length);
   const picked = new Set([...weak, ...rest]);
   const due = all.filter((id) => picked.has(id));
   if (!due.length || due.length >= DAILY_MIN) return due;
