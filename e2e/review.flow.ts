@@ -67,3 +67,31 @@ test('"Herhaal vandaag": after the words the learner may stop, and the day count
   expect(saved.reviewDay).toBe(today);
   expect(saved.streak).toBe(1);
 });
+
+/**
+ * The warm-up (25 December 2026, src/lib/warmup.ts): many old words waiting, and the learner starts
+ * a new lesson: four words and a sentence of earlier lessons first, and their cards move.
+ */
+test('a new lesson with many words waiting starts with a warm-up, and its cards move', async ({ page }) => {
+  test.setTimeout(180_000);
+  const now = new Date();
+  const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+  const words = 'hallo goedemorgen dankjewel ja nee werk collega leidinggevende naam nieuw herhalen langzaam woord vertalen instructie waar totmorgen'.split(' ').map((w) => `w.${w}`);
+  await openAsLearner(page, {
+    completed: { 'l.hello': { best: 1, times: 1 } },
+    reviewDay: today,
+    cards: { ...Object.fromEntries(words.map((id) => [id, { box: 2, due: today }])), 's.hello.1': { box: 2, due: today } },
+  });
+  await tapUntilChanged(page, page.locator('.rb-current'));
+  const label = page.locator('.player-body > .ex-slide .build-earlier');
+  await expect(label).toBeVisible();
+  const result = page.locator('.result-screen');
+  for (let i = 0; i < 200 && !(await result.isVisible()); i++) await lessonStep(page);
+  await expect(result).toBeVisible();
+  const cards = (await progress(page)).cards as Record<string, { box: number; due: string }>;
+  // Right goes to box 3, wrong to box 1: a card still in box 2 was not asked. (The new lesson
+  // teaches five of these words itself: those move with the lesson, not with the warm-up.)
+  const own = ['w.werk', 'w.collega', 'w.leidinggevende', 'w.naam', 'w.nieuw'];
+  expect(words.filter((id) => !own.includes(id) && cards[id].box !== 2)).toHaveLength(4);
+  expect(cards['s.hello.1'].box).not.toBe(2);
+});
