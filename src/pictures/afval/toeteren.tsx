@@ -1,3 +1,4 @@
+import { stuurwiel } from '../echt/klusspul';
 import { HandRug } from '../handrug';
 import type { JSX } from 'react';
 import { Move, PAL, SKIN, Shine } from '../kit';
@@ -9,19 +10,7 @@ export default {
   // a short toot, again and again).
   'w.toeteren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* A lighter rim under the black wheel, so it reads on the dark card (docs/tekenstijl.md, 5 December 2026) */}
-      <g fill="none" stroke={PAL.steelDark}>
-        <ellipse cx="54" cy="62" rx="42" ry="38" strokeWidth="14.4" />
-        <path d="M14 64H40M68 64H94M54 76V98" strokeWidth="13.4" />
-        <circle cx="54" cy="64" r="18" strokeWidth="4.4" />
-      </g>
-      {/* The wheel: the rim, three spokes and the horn pad */}
-      <ellipse cx="54" cy="62" rx="42" ry="38" fill="none" stroke={PAL.slateDark} strokeWidth="10" />
-      <path d="M16 56Q24 26 54 24" fill="none" stroke={PAL.slate} strokeWidth="3" opacity=".9" />
-      <path d="M14 64H40M68 64H94M54 76V98" stroke={PAL.slateDark} strokeWidth="9" />
-      <circle cx="54" cy="64" r="18" fill={PAL.slate} />
-      <circle cx="54" cy="64" r="13" fill={PAL.yellow} />
-      <path d="M47 58Q50 54 55 54" fill="none" stroke={PAL.yellowShine} strokeWidth="2.6" />
+      {stuurwiel()}
       {/* The hand pressing the pad */}
       <Move kind="fast" dy={24}>
         <HandRug x={56} y={104} scale={0.78} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} />

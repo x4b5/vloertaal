@@ -1,3 +1,4 @@
+import { boeketje } from '../echt/klusspul';
 import { Zon } from '../echt/vast';
 import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
@@ -167,20 +168,7 @@ export default {
         <path d="M58 32L96 38V104L58 100Z" fill={PAL.white} />
       </Shade>
       <Zon x={77} y={68} r={12} />
-      {/* The bunch of flowers */}
-      <path d="M30 70L22 50M34 68L34 44M38 70L48 52" stroke={PAL.greenShade} strokeWidth="2.6" />
-      <path d="M26 62Q18 60 16 52Q24 52 28 60Z" fill={PAL.green} />
-      <path d="M42 62Q50 62 54 56Q46 54 40 60Z" fill={PAL.green} />
-      {[[22, 46, PAL.red], [34, 38, PAL.yellow], [48, 48, PAL.purple]].map(([cx, cy, c]) => (
-        <g key={String(cx)}>
-          {[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={(cx as number) + Math.cos((a * Math.PI) / 180) * 4.6} cy={(cy as number) + Math.sin((a * Math.PI) / 180) * 4.6} r="4" fill={c as string} />)}
-          <circle cx={cx as number} cy={cy as number} r="3" fill={c === PAL.yellow ? PAL.orange : PAL.yellow} />
-        </g>
-      ))}
-      {/* The paper round the stems */}
-      <path d="M18 64H52L40 104H30Z" fill={PAL.ice} />
-      <path d="M40 64H52L40 104H36Z" fill={PAL.sky} opacity=".45" />
-      <path d="M26.6 80H43.4L42.2 85H27.8Z" fill={PAL.red} />
+      {boeketje()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

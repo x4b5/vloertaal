@@ -1,3 +1,5 @@
+import { hoekboog } from './echt/klusspul';
+import { Timmerpotlood, meetplank, verstekhaakje, winkelhaakje, zwaaiBlad, zwaaiHeft } from './echt/klusspul';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Move, PAL, SKIN, Shine, type Pt } from './kit';
@@ -35,8 +37,6 @@ import { WritingHand } from './handwerk';
 
 /** Light end grain and top of the wood. */
 const WOOD_LIGHT = '#f0c48a';
-/** A darker step of terracotta: the side of the try square's reddish-wood stock. */
-const CLAY_DARK = '#9c4322';
 /** A light tint for paper, so it never carries the silhouette in white. */
 const TINT = '#e3f5ff';
 /** One unit of depth, going back to the top right (the slant of the approved tile cutter). */
@@ -57,7 +57,6 @@ const bar = (a: Pt, b: Pt, w: number): Pt[] => {
   const ny = ((b[0] - a[0]) / len) * (w / 2);
   return [[a[0] + nx, a[1] + ny], [b[0] + nx, b[1] + ny], [b[0] - nx, b[1] - ny], [a[0] - nx, a[1] - ny]];
 };
-
 
 /**
  * A flat convex shape `p` standing up, given thickness `d` (its depth shift): the faces along its
@@ -128,21 +127,8 @@ function Pencil({ tip, ang, len = 52 }: { tip: Pt; ang: number; len?: number }) 
   );
 }
 
-/** A point on the circle of radius r round c, at `deg` degrees (0 = right, negative = up). */
-const onArc = (c: Pt, r: number, deg: number): Pt => [c[0] + r * Math.cos((deg * Math.PI) / 180), c[1] + r * Math.sin((deg * Math.PI) / 180)];
-
 /** The steel faces of a thin blade (front, light top edge, dark side edge). */
 const STEEL = { d: dz(3), front: PAL.steel, top: PAL.mist, side: PAL.slate };
-
-/** The plank the three squares are used on, seen from above: its light top and its front edge (at y 78). */
-const OnPlank = () => (
-  <g>
-    <rect x="9" y="30" width="108" height="62" rx="2" fill="#000" opacity=".12" />
-    <rect x="4" y="24" width="112" height="56" rx="1.5" fill={WOOD_LIGHT} />
-    <rect x="4" y="78" width="112" height="10" rx="1.5" fill={PAL.card} />
-    <path className="pic-fine" d="M10 40H40M60 52H110M14 64H50" stroke={PAL.card} strokeWidth="1.4" opacity=".7" />
-  </g>
-);
 
 export default {
   // "de winkelhaak": the try square (round 8, 5 December 2026) — at work on a plank seen from above:
@@ -151,79 +137,30 @@ export default {
   // mark sits in the corner between line and edge. Before, the square alone: two blocks in a corner.
   'w.winkelhaak': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <OnPlank />
-      {/* The pencil line along the blade, and the square mark in its corner */}
-      <path d="M43 78V30" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <path d="M43 68H53V78" fill="none" stroke={PAL.slateDark} strokeWidth="2.4" />
-      {/* The steel blade across the plank, then the stock against the edge */}
-      <rect x="28" y="14" width="13" height="72" rx="1.4" fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
-      <Shine d="M31 20V76" width={2.4} />
-      <rect x="20" y="78" width="60" height="16" rx="2" fill={PAL.clay} stroke={CLAY_DARK} strokeWidth="2" paintOrder="stroke" />
-      <rect x="20" y="88" width="60" height="6" rx="1.6" fill={PAL.clayShade} />
-      <Rivet x={34} y={85} />
-      <Rivet x={66} y={85} />
-      <Pencil tip={[43, 46]} ang={-58} len={42} />
+      {meetplank()}
+      <path d="M44.6 77V30" stroke="#39434a" strokeWidth="1.8" />
+      {winkelhaakje()}
+      <Timmerpotlood x={45} y={38} h={-52} />
     </g>
   ),
-
-  // "de verstekhaak": the mitre square (round 8, 5 December 2026) — on the same plank: the blue stock
-  // lies against the front edge, the steel blade goes off from it slanting at 45 degrees, and a red
-  // pencil has drawn the slanting line along it.
   'w.verstekhaak': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <OnPlank />
-      {/* The slanting pencil line */}
-      <path d="M74 78L30 34" stroke={PAL.slateDark} strokeWidth="3.4" />
-      {/* The blade at 45 degrees, then the stock */}
-      <polygon points={pts(bar([62, 86], [20, 44], 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
-      <Shine d="M24 44L58 78" width={2.4} />
-      <rect x="54" y="78" width="54" height="16" rx="2" fill={PAL.blue} stroke={PAL.blueShade} strokeWidth="2" paintOrder="stroke" />
-      <rect x="54" y="88" width="54" height="6" rx="1.6" fill={PAL.blueShade} />
-      <Rivet x={68} y={85} />
-      <Rivet x={96} y={85} />
-      <Pencil tip={[44, 48]} ang={-40} len={42} />
+      {meetplank()}
+      <path d="M78 77.5L30 29.5" stroke="#39434a" strokeWidth="1.8" />
+      {verstekhaakje()}
+      <Timmerpotlood x={43} y={42.4} h={-34} />
     </g>
   ),
-
-  // "de zwaaihaak": the sliding bevel (round 8, 5 December 2026) — on the same plank: the orange
-  // handle lies against the front edge, the slotted steel blade stands open from its end at an odd
-  // angle, held by a big brass wing nut; a two-headed arc arrow between handle and blade: you set the
-  // angle you want. No pencil: the tool you set, not the line.
-  // On the intro card the blade swings open round the wing nut to its angle.
-  'w.zwaaihaak': () => {
-    const pivot: Pt = [26, 86];
-    const ang = -62;
-    const end = onArc(pivot, 76, ang);
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <OnPlank />
-        {/* The arc arrow between handle and blade, a head at both ends */}
-        <path d={`M${pts([onArc(pivot, 52, -16)])}A52 52 0 0 0 ${pts([onArc(pivot, 52, -46)])}`} fill="none" stroke={PAL.sky} strokeWidth="5" />
-        <polygon points={pts([onArc(pivot, 52, -6), onArc(pivot, 43, -17), onArc(pivot, 61, -17)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
-        <polygon points={pts([onArc(pivot, 52, -56), onArc(pivot, 43, -45), onArc(pivot, 61, -45)])} fill={PAL.sky} stroke={PAL.sky} strokeWidth="2" />
-        <Move kind="turn" turn={44} at={pivot}>
-          <polygon points={pts(bar(pivot, end, 13))} fill={PAL.steel} stroke={PAL.slate} strokeWidth="1.6" paintOrder="stroke" />
-          <path d={`M${pts([onArc(pivot, 22, ang)])}L${pts([onArc(pivot, 62, ang)])}`} stroke={PAL.slateDark} strokeWidth="4" />
-        </Move>
-        {/* The handle against the edge */}
-        <rect x="18" y="78" width="88" height="16" rx="2" fill={PAL.orange} stroke={PAL.orangeShade} strokeWidth="2" paintOrder="stroke" />
-        <rect x="18" y="88" width="88" height="6" rx="1.6" fill={PAL.orangeShade} />
-        {/* The big brass wing nut that locks the angle */}
-        <path d={`M${pivot[0] - 3} ${pivot[1] - 2}Q${pivot[0] - 18} ${pivot[1] - 14} ${pivot[0] - 16} ${pivot[1] + 2}Q${pivot[0] - 14} ${pivot[1] + 10} ${pivot[0] - 3} ${pivot[1] + 4}Z`} fill={PAL.yellowShade} />
-        <path d={`M${pivot[0] + 3} ${pivot[1] - 2}Q${pivot[0] + 18} ${pivot[1] - 14} ${pivot[0] + 16} ${pivot[1] + 2}Q${pivot[0] + 14} ${pivot[1] + 10} ${pivot[0] + 3} ${pivot[1] + 4}Z`} fill={PAL.yellow} />
-        <circle cx={pivot[0]} cy={pivot[1]} r="6.4" fill={PAL.yellowShade} />
-        <circle cx={pivot[0] - 1} cy={pivot[1] - 1} r="4.2" fill={PAL.yellow} />
-      </g>
-    );
-  },
-
-  // "het kruishout": the marking gauge — at work on a plank, seen from above: the light plank with its
-  // front edge towards us, the gauge lying across it as a dark wooden cross (kruis-hout): a stick from
-  // the back of the plank to past its front edge, through a wide block (the fence) that rests against
-  // the plank's front edge, a brass screw that locks it. The dark line the stick's steel pin has
-  // scratched runs along the plank, parallel to the edge, from the left end to the pin.
-  // An arrow over the plank shows the way it goes (round 8, 5 December 2026: the line it leaves must read).
-  // On the intro card: the gauge slides along the plank from the left, scratching its line.
+  'w.zwaaihaak': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {meetplank()}
+      {hoekboog()}
+      <Move kind="turn" turn={44} at={[26, 86]}>
+        {zwaaiBlad()}
+      </Move>
+      {zwaaiHeft()}
+    </g>
+  ),
   'w.kruishout': () => {
     const gx = 76;
     const line = 47;

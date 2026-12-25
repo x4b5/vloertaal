@@ -100,7 +100,7 @@ export const plantje = teken('plantje', (p) => {
 });
 
 /** A bloom: soft petals, no two alike, each with its own light. */
-function bloei(p: Teken, x: number, y: number, r: number, k: [string, string, string], i: number): void {
+export function bloei(p: Teken, x: number, y: number, r: number, k: [string, string, string], i: number): void {
   p.g(`translate(${x} ${y}) rotate(${los(i, 60)}) scale(1 .86)`, () => {
     for (let j = 0; j < 9; j++) p.g(`rotate(${j * 40 + los(i + j, 10)}) scale(${0.92 + los(i * 3 + j, 0.2)})`, () => p.p(`M0 0C${-r * 0.42} ${-r * 0.3} ${-r * 0.36} ${-r * 0.96} 0 ${-r}C${r * 0.36} ${-r * 0.96} ${r * 0.42} ${-r * 0.3} 0 0Z`, p.lin(0, -r, 0, 0, [0, k[0]], [0.6, k[1]], [1, k[2]]), { stroke: k[2], sw: 0.8 }));
     p.e(0, 0, r * 0.3, r * 0.3, p.rad(-r * 0.08, -r * 0.08, r * 0.4, r * 0.4, [0, '#ffe28a'], [0.6, '#d99a1c'], [1, '#6b4210']));

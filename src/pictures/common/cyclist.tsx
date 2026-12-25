@@ -1,6 +1,6 @@
 import { achterwiel, fietsBlauw, voorwiel } from '../echt/fietszij';
 import { Pose } from '../poses';
-import { Ground, PAL } from '../kit';
+import { Ground } from '../kit';
 
 /** "fietsen": Jada on a bike, seen from the side. */
 export const dorpFietser = () => (

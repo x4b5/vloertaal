@@ -1,3 +1,4 @@
+import { drinkfles } from '../echt/klusspul';
 import { soft } from '../licht';
 import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
@@ -79,28 +80,7 @@ export default {
 
   // "de waterfles": the water bottle — a tall reusable drinking bottle: a clear body with cool water
   // in it, a grey screw cap with a carry loop on top. Not the baby bottle of "de fles".
-  'w.waterfles': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={105} rx={26} ry={4} />
-      {/* The carry loop and the cap */}
-      <path d="M50 24V16Q50 9 57 9H63Q70 9 70 16V24" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <rect x="44" y="20" width="32" height="16" rx="2" fill={PAL.slate} />
-      <rect x="66" y="20" width="10" height="16" rx="2" fill={PAL.slateDark} />
-      <path d="M50 24V32M56 24V32M62 24V32" stroke={PAL.slateDark} strokeWidth="1.6" />
-      {/* The clear body and the water in it */}
-      <path d="M42 36H78V98Q78 104 72 104H48Q42 104 42 98Z" fill="#d9f0fb" />
-      <path d="M42 50H78V98Q78 104 72 104H48Q42 104 42 98Z" fill={PAL.ice} />
-      <path d="M68 50H78V98Q78 104 72 104H68Z" fill={PAL.sky} opacity=".55" />
-      <path d="M42 50H78" stroke={PAL.sky} strokeWidth="2" />
-      {/* A grip band round the middle */}
-      <rect x="42" y="70" width="36" height="10" fill={PAL.sky} />
-      <rect x="68" y="70" width="10" height="10" fill={PAL.skyShade} />
-      <Shine d="M47 40V64M47 86V96" width={3.4} opacity={0.9} />
-    </g>
-  ),
-
-  // "de zonnebrand": the sunscreen (a cream against the sun) — an orange squeeze bottle standing on
-  // its cap, a sun on its label, and a dab of white cream squeezed out beside it.
+  'w.waterfles': () => drinkfles(),
   'w.zonnebrand': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={105} rx={40} ry={4} />
