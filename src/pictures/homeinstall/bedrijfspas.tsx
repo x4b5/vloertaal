@@ -12,7 +12,7 @@ export default {
         who="bram" x={44} y={128} scale={0.66} expr="pleased"
         reach={[
           {
-            side: 'r', pose: 'pinch', x: 81, y: 101, rotate: 6, scale: 0.6, elbow: [94, 122],
+            side: 'r', pose: 'vel', x: 81, y: 101, rotate: 6, scale: 0.6, elbow: [94, 122],
             hold: (
               <g transform="translate(9 3)">
                 {/* The lanyard's loop hangs down behind the card */}

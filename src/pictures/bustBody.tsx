@@ -247,7 +247,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // lies on the heart, the forehead, the thing it holds): the wrist moves up along the hand. A free
   // hand (a wave) moves less, so the forearm does not grow long. What it holds shrinks with it,
   // about the wrist, unless it is to `keep` its size.
-  const hs = Math.min(hs0, FIT_HAND * k);
+  const hs = Math.min(a.pose === 'vel' ? hs0 * 1.12 : hs0, FIT_HAND * k);
   const hr = (rot * Math.PI) / 180;
   const up = (a.elbow || a.hold || a.over ? 26 : 8) * (hs0 - hs);
   const W: Pt = [W0[0] + Math.sin(hr) * up, W0[1] - Math.cos(hr) * up];
@@ -295,14 +295,17 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
     </>
   );
   const pivot = line(joints)[5].at;
-  const klem = a.pose === 'pinch' && a.hold;
-  const duim = <Hand pose="knijp" x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} />;
+  // Held up at its lower edge: the palm towards us, the thumb on the side of the body
+  const vel = a.pose === 'vel';
+  const klem = (vel || a.pose === 'pinch') && a.hold;
+  const mirror = vel ? a.side === 'l' : a.mirror;
+  const duim = <Hand pose={vel ? 'velduim' : 'knijp'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={mirror} />;
   const hand = (
     <>
       {/* A bare wrist is round: the hand may bend on it without a gap */}
       {bare && <circle cx={W[0]} cy={W[1]} r={wW / 2} fill={skin[0]} />}
       {!klem && held(a.hold)}
-      {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} mouw={Math.max(-70, Math.min(70, ((((rad * 180) / Math.PI - rot + 540) % 360) - 180)))} />}
+      {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} mouw={Math.max(-70, Math.min(70, ((((rad * 180) / Math.PI - rot + 540) % 360) - 180)))} />}
       {/* A flat thing goes between the index finger and the thumb */}
       {klem && <>{held(a.hold)}{!a.samen && duim}</>}
       {held(a.over)}

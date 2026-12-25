@@ -21,7 +21,7 @@ export default {
   // other half of "geslaagd".
   'w.gezakt': () => (
     <g>
-      <Bust who="jada" x={44} y={120} scale={0.66} expr="disappointed" tilt={-5} reach={[{ side: 'r', pose: 'pinch', x: 70, y: 110, rotate: -4, scale: 0.64, elbow: [74, 124], hold: <Sheet /> }]} />
+      <Bust who="jada" x={44} y={120} scale={0.66} expr="disappointed" tilt={-5} reach={[{ side: 'r', pose: 'vel', x: 78, y: 110, rotate: -4, scale: 0.64, elbow: [80, 124], hold: <Sheet /> }]} />
       <Cross x={24} y={30} r={15} />
     </g>
   ),

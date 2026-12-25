@@ -18,6 +18,32 @@ MEER.rand = (huid) => (
     {streep(huid, 'M6.8 -13.4Q5.6 -11.6 6.8 -9.6M7.6 -20.4Q6.2 -18 7.4 -15.6M8 -27.4Q6.6 -25 7.8 -22.4', 0.4)}
   </>
 );
+/**
+ * "vel" and "velduim": a sheet, a clipboard or a book held up at its lower edge (the owner, 25 December 2026: "hand
+ * en vingers zien er nog steeds vreemd uit"). The whole palm towards us, the four fingers flat behind the thing,
+ * and over it only the thumb with its ball. Draw "vel", then the thing (its edge at about -20), then "velduim".
+ */
+MEER.vel = (huid) => (
+  <>
+    <Vinger q={[[8.2, -18], [9.2, -28], [9.5, -33], [9.4, -38.6]]} w={5.9} huid={huid} />
+    <Vinger q={[[-7.6, -20], [-8.4, -31.6], [-8.4, -37.4], [-7.8, -44]]} w={6.9} huid={huid} />
+    <Vinger q={[[3, -21], [3.7, -33.6], [3.9, -39.8], [4, -46.4]]} w={6.8} huid={huid} />
+    <Vinger q={[[-2.5, -21], [-2.6, -34.6], [-2.4, -41.6], [-2, -48.6]]} w={7.1} huid={huid} />
+    {deel(huid, 'M-6.8 1.4C-7 -1.4 -9.4 -3.6 -11 -7.6C-12.4 -11.4 -11.8 -17 -11.6 -21.4C-11.4 -24.4 -8.8 -25.4 -6 -25.6C-3.4 -26.8 0 -26.8 2.6 -26C6 -25.8 9.6 -24.6 11 -21.4C12 -17.6 12.4 -12.4 11 -8C9.8 -4.6 7.2 -2 6.8 1.4Z')}
+    <path d="M11 -8C12.4 -12.4 12 -17.6 11 -21.4C8.8 -18 8.8 -12 7 -8C5.6 -4.6 4.2 -2 3.6 1.4H6.8C7.2 -2 9.8 -4.6 11 -8Z" fill={huid.sh} opacity=".45" />
+    {streep(huid, 'M-7 -18.6C-1.6 -18.4 4.4 -16.4 7.6 -12.8M10.4 -18.8C6.4 -18 0 -19.4 -2.8 -23.4', 0.42)}
+  </>
+);
+MEER.velduim = (huid) => (
+  <>
+    <path d={vinger([[-9, -12], [-12.4, -19.4], [-10.6, -27], [-5.4, -34.4]], 8, true)} fill="#10181e" opacity=".22" />
+    <Vinger q={[[-7.4, -9], [-12.6, -18.4], [-11.6, -26.4], [-7, -35]]} w={8} huid={huid} duim nagel={0.3} />
+    {/* The ball of the thumb, down to the wrist */}
+    {deel(huid, 'M-6.8 1.2C-7 -1.4 -10 -4.4 -12.2 -8.6C-14 -12.4 -15.4 -15.4 -15.8 -18.6L-8.8 -16.8C-4 -15.6 -1.2 -9.6 -2.2 -4C-2.6 -1.6 -3.2 .2 -3.4 1.4Z')}
+    {streep(huid, 'M-8.8 -16.8C-4 -15.6 -1.2 -9.6 -2.4 -3', 0.6, 0.9)}
+    {streep(huid, 'M-14.6 -17.4Q-12.4 -16.4 -10.4 -17M-14.6 -25Q-12.8 -24.2 -11 -24.8', 0.4, 0.7)}
+  </>
+);
 // "bel": the phone at the ear, seen from outside: its back, the fingers round it, the thumb behind it (the
 // owner, 25 December 2026: "de duim moet achter de telefoon"). The phone comes with the hand.
 MEER.bel = (huid) => (

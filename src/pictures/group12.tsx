@@ -1,3 +1,4 @@
+import { roodBoek } from './echt/boek';
 import { telefoon } from './echt/alledag';
 import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
@@ -532,16 +533,9 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
         <>
-      {/* Open book held in front of her */}
-      <g>
-        <path d="M22 92L56 98V122L22 116Z" fill={PAL.redShade} />
-        <path d="M90 92L56 98V122L90 116Z" fill={PAL.red} />
-        <path d="M25 88Q42 86 56 94V116Q42 108 25 110Z" fill={PAL.white} />
-        <path d="M87 88Q70 86 56 94V116Q70 108 87 110Z" fill={PAL.paperShade} />
-        <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(5.4 28.4) scale(.84)">{roodBoek()}</g>
         </>
       ) }]} />
       <Move kind="show" once>

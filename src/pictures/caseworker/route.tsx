@@ -1,4 +1,5 @@
 import type { JSX } from 'react';
+import { blauwBoek } from '../echt/boek';
 import { Bust } from '../bust';
 import { Dots, Tick } from '../kitMeer';
 import { Bubble, Sparkle, Ground, PAL, SKIN, Shade, Shine } from '../kit';
@@ -102,10 +103,7 @@ export default {
       <path d="M67.4 85C69 68 96 74 91 43" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeDasharray="5 6" />
       {flag(90, 41, [PAL.red, PAL.redShade], 1.15)}
       {/* The open book where they start */}
-      <path d="M30 88L34 84Q48 82 60 88Q72 82 86 84L90 88V106Q74 102 60 108Q46 102 30 106Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" />
-      <path d="M34 83Q48 80 60 86V104Q48 98 34 101Z" fill={PAL.white} />
-      <path d="M86 83Q72 80 60 86V104Q72 98 86 101Z" fill={PAL.paperShade} />
-      <path d="M39 87.6Q47 86.4 54 89.4M39 93.4Q47 92.2 54 95.2M81 87.6Q73 86.4 66 89.4M81 93.4Q73 92.2 66 95.2" fill="none" stroke={PAL.steel} strokeWidth="2.2" />
+      <g transform="translate(19.2 32) scale(.68)">{blauwBoek()}</g>
     </g>
   ),
 

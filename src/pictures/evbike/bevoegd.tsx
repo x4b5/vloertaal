@@ -15,7 +15,7 @@ export default {
         who="henk" x={52} y={126} scale={0.64} expr="pleased"
         reach={[
           {
-            side: 'r', pose: 'pinch', x: 76, y: 82, rotate: 6, scale: 0.6, elbow: [94, 112],
+            side: 'r', pose: 'vel', x: 76, y: 82, rotate: 6, scale: 0.6, elbow: [94, 112],
             hold: (
               <g>
                 <rect x="62" y="38" width="40" height="30" rx="2" fill={PAL.paperShade} transform="translate(1.6 2)" />

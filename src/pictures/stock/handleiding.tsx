@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
+import { handBoek } from '../echt/boek';
 import { Arrow } from '../kitMeer';
-import { PAL } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Kettle } from './parts';
 
 export default {
@@ -9,15 +10,11 @@ export default {
   // each a round step mark and a line.
   'w.handleiding': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The cover behind the pages, and the pages */}
-      <path d="M6 30L60 36L114 30V96L60 102L6 96Z" fill={PAL.blue} />
-      <path d="M10 26L60 32V96L10 90Z" fill={PAL.white} />
-      <path d="M60 32L110 26V90L60 96Z" fill={PAL.paper} />
-      <path d="M60 32V96" stroke={PAL.paperShade} strokeWidth="2.4" />
+      <Ground cx={60} cy={102} rx={54} ry={4} />
+      {handBoek()}
       {/* Left page: the kettle and the arrow */}
       <Kettle x={33} y={80} s={0.72} />
       <Arrow from={[48, 40]} to={[48, 62]} color={PAL.sky} width={4} head={8} />
-      <path d="M18 86L52 89" stroke={PAL.line} strokeWidth="2.4" />
       {/* Right page: the steps */}
       {[44, 58, 72].map((ry, i) => (
         <g key={ry}>

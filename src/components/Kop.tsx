@@ -354,30 +354,42 @@ export function Neck({ who }: { who: CharacterId }) {
   );
 }
 
+/** A fixed number between 0 and 1 for each place: the same head every time, but no pattern in it. */
+const los = (i: number) => (Math.sin(i * 127.1) * 43758.5) % 1;
+/** One curl: an open ring, turned any way. */
+const krul = (x: number, y: number, r: number, a: number) => `M${r1(x)} ${r1(y)}a${r1(r)} ${r1(r * 0.86)} 0 1 1 ${r1(Math.cos(a) * r)} ${r1(Math.sin(a) * r)}`;
+/** The outline of her short, close curls: uneven, as real hair (the owner, 25 December 2026: "het haar ziet er nog te gemaakt uit"). */
 const CURL = (() => {
-  // Close curls round the head, a little further out at the back.
   let d = '';
-  const n = 19;
-  for (let i = 0; i <= n; i++) {
-    const a = Math.PI * (0.8 + (1.3 * i) / n);
-    const x = 59 + Math.cos(a) * (Math.cos(a) < 0 ? 24 : 21.4);
-    const y = 51 + Math.sin(a) * 25.4;
-    d += i ? `A3.5 3.5 0 0 1 ${r1(x)} ${r1(y)}` : `M${r1(x)} ${r1(y)}`;
+  for (let i = 0; i <= 30; i++) {
+    const a = Math.PI * (0.8 + (1.22 * i) / 30);
+    const uit = 1 + los(i + 3) * 0.035;
+    const [x, y] = [59 + Math.cos(a) * (Math.cos(a) < 0 ? 24.4 : 21.8) * uit, 51 + Math.sin(a) * 25.8 * uit];
+    d += i ? `A${r1(2 + los(i) * 0.5)} 2.2 0 0 1 ${r1(x)} ${r1(y)}` : `M${r1(x)} ${r1(y)}`;
   }
-  return `${d}L70 50L48 66Z`;
+  return `${d}C80 57 78.4 60 76.4 58L70 50L48 66Z`;
 })();
-
-/** The small curls over her head, row by row. */
-const KRULLEN = [0.94, 0.76, 0.58, 0.42].map((r, k) => {
-  let d = '';
-  for (let a = 3.3 - k * 0.12 + (k % 2) * 0.12; a < 6.2; a += 0.17 / r) d += `M${r1(59.6 + Math.cos(a) * 21.6 * r - 1.5)} ${r1(51.6 + Math.sin(a) * 24.6 * r)}q${k % 2 ? '.2 -2.2 2 -2t1.2 2.4' : '-.4 -1.8 1.4 -2.2t2 2'}`;
-  return d;
-}).join('');
+/** The curls over her head, scattered: all of them, those in the light, and the loose ones on the outline and the hairline. */
+const KRULLEN = ['', '', ''];
+for (let i = 1; i < 260; i++) {
+  const [r, a] = [Math.sqrt(i / 260), i * 2.39996];
+  const [x, y] = [59.4 + Math.cos(a) * 22.6 * r + los(i), 51 + Math.sin(a) * 24.4 * r + los(i + 9)];
+  // Not over the face
+  if (y > 45.4 - Math.abs(x - 62) * 0.05 + Math.max(0, 50 - x) * 1.9 + Math.max(0, x - 72) * 1.6 || y > 62) continue;
+  const k = krul(x, y, 1.15 + los(i + 5) * 0.4, los(i + 2) * 6.3);
+  KRULLEN[0] += k;
+  if (los(i + 7) + (62 - x) * 0.03 + (38 - y) * 0.05 > 0) KRULLEN[1] += k;
+}
+for (let i = 0; i < 26; i++) {
+  const a = Math.PI * (0.84 + (0.92 * i) / 26);
+  if (i % 2) KRULLEN[2] += krul(59 + Math.cos(a) * (i < 13 ? 23.4 : 19.6), 51 + Math.sin(a) * 25.2, 0.9, los(i) * 6.3);
+  KRULLEN[2] += krul(48 + i * 1.12, 45.2 + ((i - 12) / 12) ** 2 * 4.6 + los(i + 4) * 0.8, 1, los(i + 1) * 6.3);
+}
 
 const BACK: Record<CharacterId, ReactNode> = {
   bram: <path d="M41.4 42C39.4 50 40 58 43.4 64.6L47.6 60L48 42Z" fill="#5a331b" />,
   henk: <path d="M42.4 40C39 48 39.6 58 43.6 66L48 62L49 42Z" fill={'#9aa2a9'} />,
-  jada: <path d={CURL} fill="#2a1c16" stroke="#5a4034" strokeWidth="1.4" paintOrder="stroke" />,
+  jada: <path d={CURL} fill="#2a1c16" />,
   amina: (
     <>
       {/* The scarf behind the head, falling over the back shoulder */}
@@ -492,11 +504,12 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
   if (who === 'jada') {
     return (
       <>
-        {/* Her short curls: one mass from the hairline over the crown, every curl with its light and its dark side */}
+{/* Her short curls: one mass from the hairline over the crown, with the curls scattered in it */}
         <g transform={KRUIN}>
-          <path d="M42.4 58C38.4 44 44 28.4 59.6 27.4C74.6 27 80.4 41 77.6 55.4C76.4 50.8 74.4 48 71.4 47A3 3 0 0 0 66.4 45.4A3 3 0 0 0 60.8 45.2A3 3 0 0 0 55.4 46.2A3 3 0 0 0 50.8 49.2A3 3 0 0 0 47.4 53.4C47 55.4 46 57 45 58Z" fill="#2a1c16" />
-          {ln(KRULLEN, '#0f0806', 1.3, 0.75)}
-          <g className="pic-fine" transform="translate(-.3 -.5)">{ln(KRULLEN, '#7a5a48', 0.7, 0.8)}</g>
+          <path d="M42.4 58C38.4 44 44 28.4 59.6 27.4C74.6 27 80.4 41 77.6 55.4C76.4 50.8 74.6 48.2 71.4 46.6C66 44.4 57 44.6 52.4 47.6C48.8 50 47.2 54 45 58Z" fill="#2a1c16" />
+          {ln(KRULLEN[2], '#2a1c16', 1.2)}
+          {ln(KRULLEN[0], '#120a07', 0.9, 0.7)}
+          <g className="pic-fine" transform="translate(-.4 -.5)">{ln(KRULLEN[0], '#5b4235', 0.55, 0.6)}{ln(KRULLEN[1], '#9a7a64', 0.5, 0.55)}</g>
         </g>
         <circle cx="44.6" cy="71.2" r="2.1" fill="none" stroke={PAL.brass} strokeWidth="1.5" />
       </>

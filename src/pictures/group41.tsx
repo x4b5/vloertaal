@@ -158,7 +158,7 @@ export default {
     <g>
       {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
           edge, between finger and thumb (pose "pinch"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 69.7, y: 124.5, rotate: -8, scale: 0.62, elbow: [84, 138], hold: (
+      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 69.7, y: 124.5, rotate: -8, scale: 0.62, elbow: [84, 138], hold: (
         <g transform="rotate(-6 84 82)">
           <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
           <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />

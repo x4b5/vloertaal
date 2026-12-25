@@ -1,3 +1,4 @@
+import { blauwBoek } from './echt/boek';
 import { School } from './echt/loods';
 import { luidspreker } from './echt/huishoud';
 import { oorkap } from './echt/dagelijks';
@@ -283,13 +284,9 @@ export default {
   // "lezen": to read — Jada reads an open book
   'w.lezen': () => (
     <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'r', pose: 'pinch', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'pinch', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
+      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
         <>
-      {/* The open book in front of her */}
-      <path d="M20 84Q40 76 60 84Q80 76 100 84V112H20Z" fill={PAL.blueShade} />
-      <path d="M24 82Q42 74 59 82V108Q42 100 24 106Z" fill={PAL.white} />
-      <path d="M61 82Q78 74 96 82V106Q78 100 61 108Z" fill={PAL.paperShade} />
-      <path d="M31 87Q41 83 52 87M31 94Q41 90 52 94M68 87Q78 83 89 87M68 94Q78 90 89 94" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+      {blauwBoek()}
         </>
       ) }]} />
     </g>
@@ -559,7 +556,7 @@ export default {
   'w.stage': () => (
     <g>
       <Bust who="henk" x={93} y={122} scale={0.58} expr="pleased" talk flip bold />
-      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
+      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
         <g transform="translate(1 -5) rotate(5 64 100)">
           <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
           <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
@@ -703,7 +700,7 @@ export default {
   'w.afzender': () => (
     <g>
       {/* He sends it: the envelope still between his fingers, the arrow away from him */}
-      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
+      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
         <g transform="rotate(-8 90 42)">
           <Envelope x={68} y={35} w={42} h={29} />
         </g>

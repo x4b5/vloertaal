@@ -1,3 +1,4 @@
+import { roodBoek } from '../echt/boek';
 import { Clock } from '../kit';
 import { bioscoop } from '../echt/allerlei';
 import { lunch } from '../echt/allerlei';
@@ -213,10 +214,11 @@ export default {
   // "het boek": an open book.
   'w.boek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M6 32H114V100H6Z" fill={PAL.red} /><path d="M60 32H114V100H60Z" fill={PAL.redShade} />
-      <path d="M12 26Q38 16 60 30V96Q38 82 12 92Z" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.6" /><path d="M108 26Q82 16 60 30V96Q82 82 108 92Z" fill={PAL.paperShade} />
-      <path d="M20 38Q36 33 52 40M20 50Q36 45 52 52M20 62Q36 57 52 64M20 74Q36 69 52 76M68 40Q84 33 100 38M68 52Q84 45 100 50M68 64Q84 57 100 62" fill="none" stroke={PAL.line} strokeWidth="2.8" />
-      <path d="M90 78V104L95 98L100 104V77Z" fill={PAL.yellow} />
+      <g transform="translate(-16 -58) scale(1.27)">
+        {roodBoek()}
+        {/* The ribbon out of the pages */}
+        <path d="M80 107L80.6 119L82.8 116.4L85.2 118.6L84.6 106.6Z" fill={PAL.yellow} />
+      </g>
     </g>
   ),
   // "de film": the screen in the dark, two people watching.

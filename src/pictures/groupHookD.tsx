@@ -83,7 +83,7 @@ export default {
     <g>
       <g transform="translate(-15 -28) scale(1.25)">
         <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
-        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'pinch', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
+        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'vel', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
           <Sheet x={46} y={48} w={30} h={40} rot={6}>
             <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
             <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
