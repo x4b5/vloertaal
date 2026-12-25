@@ -21,6 +21,11 @@ export interface LearnTexts {
   /** The same two for the language page (/pl/), which is about Dutch for work. */
   workTitle: string;
   workDesc: string;
+  /**
+   * Behind a tip's title in the search results (/pl/tip/…, src/lib/tipPages.ts): the tip itself does
+   * not say which country it is about. With the name people type ("Holandia"), not always the app's.
+   */
+  hereNl: string;
   /** What you practise. */
   whatH: string;
   what: string;
@@ -46,7 +51,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Leer gratis Nederlands of maak je Nederlands beter: woorden, zinnen, uitspraak en gesprekjes, met uitleg in 14 talen. Geen account, ook zonder baan.',
     h1: 'Nederlands leren en verbeteren, gratis en in je eigen taal',
     lead: 'Wil je Nederlands leren, of beter leren spreken? Met Vloertaal oefen je gratis op je telefoon of computer. De lessen duren een paar minuten en je krijgt uitleg in je eigen taal. Je hebt geen account nodig.',
-    workTitle: '', workDesc: '',
+    workTitle: '', workDesc: '', hereNl: '',
     whatH: 'Wat oefen je?',
     what: 'Je leert woorden met plaatjes en geluid, maakt zinnen en oefent korte gesprekjes. Veel voorbeelden gaan over werk. Er zijn ook lessen over de dokter, geld en brieven, wonen, reizen, school en de tijd.',
     stepsH: 'Zo wordt je Nederlands beter',
@@ -72,6 +77,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Learn Dutch or improve your Dutch for free: words, sentences, pronunciation and short conversations with audio. No account, no ads, no job needed.',
     h1: 'Learn Dutch, or improve it, for free',
     lead: 'Do you want to learn Dutch, or speak it better? With Vloertaal you practise for free on your phone or computer. A lesson takes a few minutes, with explanations in plain English or in your own language. You do not need an account.',
+    hereNl: 'Work and life in the Netherlands',
     workTitle: 'Learn Dutch for work, for free',
     workDesc: 'Free Dutch lessons for work in the Netherlands and Belgium: words, sentences and conversations, and how work goes here. In plain English, no account.',
     whatH: 'What do you practise?',
@@ -99,6 +105,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Ucz się holenderskiego (niderlandzkiego) za darmo: słówka, zdania, wymowa i krótkie rozmowy z nagraniami, po polsku. Bez konta i bez reklam.',
     h1: 'Nauka holenderskiego za darmo, po polsku',
     lead: 'Chcesz nauczyć się holenderskiego albo mówić lepiej? Z Vloertaal ćwiczysz za darmo na telefonie lub komputerze. Lekcja trwa kilka minut, a objaśnienia są po polsku. Nie potrzebujesz konta.',
+    hereNl: 'Praca i życie w Holandii',
     workTitle: 'Holenderski do pracy – nauka za darmo',
     workDesc: 'Darmowa nauka holenderskiego (niderlandzkiego) do pracy w Holandii i Belgii: słówka, zdania i rozmowy z objaśnieniami po polsku. Bez konta.',
     whatH: 'Co ćwiczysz?',
@@ -126,6 +133,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Вивчай нідерландську (голландську) мову безкоштовно: слова, речення, вимова й короткі розмови з аудіо та поясненнями українською. Без акаунта.',
     h1: 'Вивчай нідерландську мову безкоштовно, українською',
     lead: 'Хочеш вивчити нідерландську (голландську) мову або говорити краще? З Vloertaal ти вчишся безкоштовно на телефоні чи комп’ютері. Урок триває кілька хвилин, пояснення українською. Акаунт не потрібен.',
+    hereNl: 'Робота і життя в Нідерландах',
     workTitle: 'Нідерландська для роботи безкоштовно',
     workDesc: 'Безкоштовні уроки нідерландської (голландської) мови для роботи в Нідерландах і Бельгії: слова, речення й розмови з поясненнями українською.',
     whatH: 'Що ти вивчаєш?',
@@ -153,6 +161,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Învață limba olandeză gratuit sau vorbește mai bine: cuvinte, propoziții, pronunție și conversații scurte cu audio, în română. Fără cont.',
     h1: 'Învață limba olandeză gratuit, în română',
     lead: 'Vrei să înveți olandeza sau să o vorbești mai bine? Cu Vloertaal exersezi gratuit pe telefon sau pe calculator. O lecție durează câteva minute, cu explicații în română. Nu ai nevoie de cont.',
+    hereNl: 'Viața și munca în Olanda',
     workTitle: 'Învață olandeza pentru muncă, gratuit',
     workDesc: 'Lecții gratuite de limba olandeză pentru muncă în Olanda și Belgia: cuvinte, propoziții și conversații, cu explicații în română. Fără cont.',
     whatH: 'Ce exersezi?',
@@ -180,6 +189,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Учи холандски (нидерландски) безплатно: думи, изречения, произношение и кратки разговори със звук и обяснения на български. Без регистрация.',
     h1: 'Научи холандски (нидерландски) безплатно, на български',
     lead: 'Искаш да научиш холандски или да говориш по-добре? С Vloertaal учиш безплатно на телефона или компютъра. Един урок трае няколко минути, а обясненията са на български. Не ти трябва профил.',
+    hereNl: 'Работа и живот в Холандия',
     workTitle: 'Холандски за работа – учи безплатно',
     workDesc: 'Безплатни уроци по холандски (нидерландски) за работа в Нидерландия и Белгия: думи, изречения и разговори с обяснения на български. Без регистрация.',
     whatH: 'Какво упражняваш?',
@@ -207,6 +217,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Hollandacayı (Felemenkçe) ücretsiz öğren veya geliştir: sesli kelimeler, cümleler, telaffuz ve kısa konuşmalar, Türkçe açıklamalı. Hesap gerekmez.',
     h1: 'Türkçe açıklamalarla ücretsiz Hollandaca öğren',
     lead: 'Hollandaca öğrenmek ya da daha iyi konuşmak mı istiyorsun? Vloertaal ile telefonunda veya bilgisayarında ücretsiz çalışırsın. Bir ders birkaç dakika sürer, açıklamalar Türkçedir. Hesap gerekmez.',
+    hereNl: 'Hollanda’da iş ve yaşam',
     workTitle: 'İş için ücretsiz Hollandaca öğren',
     workDesc: 'Hollanda ve Belçika’da çalışmak için ücretsiz Hollandaca (Felemenkçe) dersleri: kelimeler, cümleler ve konuşmalar, Türkçe açıklamalı. Hesap gerekmez.',
     whatH: 'Neler çalışırsın?',
@@ -234,6 +245,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'تعلّم اللغة الهولندية مجانًا أو حسّن مستواك: كلمات وجمل ونطق ومحادثات قصيرة بالصوت، مع شرح بالعربية. بدون حساب وبدون إعلانات.',
     h1: 'تعلّم اللغة الهولندية مجانًا، مع شرح بالعربية',
     lead: 'هل تريد تعلّم الهولندية أو التحدّث بها بشكل أفضل؟ مع Vloertaal يمكن التدرّب مجانًا على الهاتف أو الكمبيوتر. مدة الدرس بضع دقائق، والشرح بالعربية. لا حاجة إلى حساب.',
+    hereNl: 'العمل والحياة في هولندا',
     workTitle: 'تعلّم اللغة الهولندية للعمل مجانًا',
     workDesc: 'دروس مجانية في اللغة الهولندية للعمل في هولندا وبلجيكا: كلمات وجمل ومحادثات، مع شرح بالعربية. بدون حساب وبدون إعلانات.',
     whatH: 'على ماذا تتدرّب؟',
@@ -261,6 +273,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'زبان هلندی را رایگان یاد بگیرید یا بهتر کنید: واژه‌ها، جمله‌ها، تلفظ و گفت‌وگوهای کوتاه با صدا و توضیح فارسی. بدون حساب کاربری و بدون تبلیغ.',
     h1: 'آموزش رایگان زبان هلندی به فارسی',
     lead: 'می‌خواهید هلندی یاد بگیرید یا بهتر صحبت کنید؟ با Vloertaal رایگان روی تلفن یا کامپیوتر تمرین می‌کنید. هر درس چند دقیقه طول می‌کشد و توضیح‌ها به فارسی است. به حساب کاربری نیازی نیست.',
+    hereNl: 'کار و زندگی در هلند',
     workTitle: 'آموزش رایگان زبان هلندی برای کار',
     workDesc: 'درس‌های رایگان زبان هلندی برای کار در هلند و بلژیک: واژه‌ها، جمله‌ها و گفت‌وگوها با توضیح فارسی. بدون حساب کاربری و بدون تبلیغ.',
     whatH: 'چه چیزی تمرین می‌کنید؟',
@@ -288,6 +301,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'زبان هالندی (هلندی) را رایگان بیاموزید یا بهتر بسازید: کلمه‌ها، جمله‌ها، تلفظ و گفتگوهای کوتاه با صدا و توضیح به دری. بدون حساب و بدون اعلان.',
     h1: 'زبان هالندی را رایگان به دری بیاموزید',
     lead: 'می‌خواهید هالندی (هلندی) بیاموزید یا بهتر گپ بزنید؟ با Vloertaal رایگان در تلیفون یا کمپیوتر تمرین می‌کنید. هر درس چند دقیقه است و توضیحات به دری است. به حساب ضرورت ندارید.',
+    hereNl: 'کار و زندگی در هالند',
     workTitle: 'زبان هالندی برای کار، رایگان به دری',
     workDesc: 'درس‌های رایگان زبان هالندی (هلندی) برای کار در هالند و بلجیم: کلمه‌ها، جمله‌ها و گفتگوها با توضیح به دری. بدون حساب و بدون اعلان.',
     whatH: 'چه چیزی را تمرین می‌کنید؟',
@@ -315,6 +329,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'ቋንቋ ሆላንድ ብነጻ ተመሃሩ ወይ ኣመሓይሹ፡ ቃላት፡ ምሉእ ሓሳባት፡ ኣደማምጻን ሓጸርቲ ዝርርባትን ምስ ድምጽን መግለጺ ብትግርኛን። ኣካውንት ኣየድልን።',
     h1: 'ቋንቋ ሆላንድ (ሆላንድኛ) ብነጻ ብትግርኛ ተመሃሩ',
     lead: 'ሆላንድኛ ክትመሃሩ ወይ ዝሓሸ ክትዛረቡ ትደልዩ ዲኹም? ብVloertaal ኣብ ተሌፎን ወይ ኮምፒተር ብነጻ ትለማመዱ። ሓደ ትምህርቲ ቁሩብ ደቓይቕ ይወስድ፡ መግለጺ ድማ ብትግርኛ እዩ። ኣካውንት ኣየድልን።',
+    hereNl: 'ስራሕን ህይወትን ኣብ ሆላንድ',
     workTitle: 'ሆላንድኛ ንስራሕ ብነጻ ምምሃር',
     workDesc: 'ኣብ ሆላንድን በልጅየምን ንምስራሕ ብነጻ ትምህርቲ ቋንቋ ሆላንድ፡ ቃላት፡ ምሉእ ሓሳባትን ዝርርባትን ምስ መግለጺ ብትግርኛ። ኣካውንት ኣየድልን።',
     whatH: 'እንታይ ትለማመዱ?',
@@ -342,6 +357,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Baro luqadda Holandiiska bilaash ama hagaaji: erayo, weedho, ku dhawaaq iyo wada hadallo gaagaaban oo cod leh, sharraxaaduna waa Af-Soomaali.',
     h1: 'Baro luqadda Holandiiska bilaash, adigoo Af-Soomaali ku baranaya',
     lead: 'Ma rabtaa inaad barato Af-Holandiiska ama aad si fiican ugu hadasho? Vloertaal waxaad bilaash ugu tababaran kartaa telefoonkaaga ama kombiyuutarkaaga. Casharku waa dhowr daqiiqo, sharraxaaduna waa Af-Soomaali. Akoon uma baahnid.',
+    hereNl: 'Shaqada iyo nolosha Holland',
     workTitle: 'Baro Af-Holandiiska shaqada, bilaash',
     workDesc: 'Casharro bilaash ah oo Af-Holandiis ah oo loogu talagalay shaqada Holland iyo Belgium: erayo, weedho iyo wada hadallo, oo Af-Soomaali lagu sharraxay.',
     whatH: 'Maxaad ku tababaranaysaa?',
@@ -369,6 +385,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Aprende holandés (neerlandés) gratis o mejora tu nivel: palabras, frases, pronunciación y conversaciones con audio, explicado en español. Sin cuenta.',
     h1: 'Aprender holandés gratis, con explicaciones en español',
     lead: '¿Quieres aprender holandés o hablarlo mejor? Con Vloertaal practicas gratis en el móvil o en el ordenador. Una lección dura unos minutos y las explicaciones están en español. No necesitas una cuenta.',
+    hereNl: 'Trabajar y vivir en Holanda',
     workTitle: 'Holandés para el trabajo, gratis',
     workDesc: 'Lecciones gratis de holandés (neerlandés) para trabajar en los Países Bajos y Bélgica: palabras, frases y conversaciones, explicado en español.',
     whatH: '¿Qué practicas?',
@@ -396,6 +413,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Aprende holandês (neerlandês) grátis ou melhora o teu nível: palavras, frases, pronúncia e conversas com áudio, explicado em português. Sem conta.',
     h1: 'Aprender holandês grátis, com explicações em português',
     lead: 'Queres aprender holandês ou falar melhor? Com o Vloertaal praticas grátis no telemóvel ou no computador. Uma lição dura alguns minutos e as explicações são em português. Não precisas de conta.',
+    hereNl: 'Viver e trabalhar na Holanda',
     workTitle: 'Holandês para o trabalho, grátis',
     workDesc: 'Lições grátis de holandês (neerlandês) para trabalhar nos Países Baixos e na Bélgica: palavras, frases e conversas, explicado em português. Sem conta.',
     whatH: 'O que praticas?',
@@ -423,6 +441,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Apprends le néerlandais gratuitement ou améliore ton niveau : mots, phrases, prononciation et dialogues avec audio, expliqués en français. Sans compte.',
     h1: 'Apprendre le néerlandais gratuitement, en français',
     lead: 'Tu veux apprendre le néerlandais ou mieux le parler ? Avec Vloertaal, tu t’exerces gratuitement sur ton téléphone ou ton ordinateur. Une leçon dure quelques minutes, avec des explications en français. Pas besoin de compte.',
+    hereNl: 'Vivre et travailler aux Pays-Bas',
     workTitle: 'Le néerlandais pour le travail, gratuit',
     workDesc: 'Leçons gratuites de néerlandais pour travailler aux Pays-Bas et en Belgique : mots, phrases et dialogues, expliqués en français. Sans compte.',
     whatH: 'Qu’est-ce que tu apprends ?',
@@ -450,6 +469,7 @@ export const LEARN: Readonly<Record<LangCode | 'en' | 'nl', LearnTexts>> = {
     desc: 'Lerne kostenlos Niederländisch (Holländisch) oder werde besser: Wörter, Sätze, Aussprache und Gespräche mit Ton, auf Deutsch erklärt. Ohne Konto.',
     h1: 'Kostenlos Niederländisch lernen, auf Deutsch erklärt',
     lead: 'Möchtest du Niederländisch lernen oder besser sprechen? Mit Vloertaal übst du kostenlos auf dem Handy oder am Computer. Eine Lektion dauert ein paar Minuten, die Erklärungen sind auf Deutsch. Du brauchst kein Konto.',
+    hereNl: 'Leben und Arbeiten in den Niederlanden',
     workTitle: 'Niederländisch für die Arbeit, kostenlos',
     workDesc: 'Kostenlose Niederländisch-Lektionen für die Arbeit in den Niederlanden und Belgien: Wörter, Sätze und Gespräche, auf Deutsch erklärt. Ohne Konto.',
     whatH: 'Was übst du?',

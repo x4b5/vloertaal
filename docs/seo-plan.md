@@ -257,5 +257,15 @@ De vraag van Xavier: ook mensen vinden die niet voor werk zoeken, maar gewoon hu
 
 **Nog te doen (Xavier):**
 - De teksten in `src/content/learn.ts` laten nalezen door moedertaalsprekers, Tigrinya en Somalisch eerst. Ze zijn met AI geschreven; op elke pagina in een hulptaal staat dat de vertaling nog niet gecontroleerd is.
-- Search Console en Bing (stap 1), als dat nog niet gedaan is. Na 4 tot 6 weken per taal kijken op welke woorden mensen komen.
+- Bing Webmaster Tools (stap 1). Search Console staat aan sinds 28 oktober 2026. Na 4 tot 6 weken per taal kijken op welke woorden mensen komen.
 - Links van andere sites (stap 6): dat weegt nu het zwaarst.
+
+## Deelplaatjes, tekeningen en geluid, titels van de tips (25 december 2026)
+
+Eerst gemeten, met de export uit Search Console (29 oktober tot en met 23 december): ruim 4.000 vertoningen en 48 klikken. De tips kregen 60% van de vertoningen, vaak van mensen die iets anders zochten ("what is stop"), want de titel noemde geen land.
+
+- **Titels van de tips**: achter elke tip staat nu "Praca i życie w Holandii" (`hereNl` in `src/content/learn.ts`), in plaats van alleen "tips voor het werk". Met het woord waarop mensen zoeken.
+- **Deelplaatje per taal**: `public/delen/<taal>.png`, voor alles onder `/pl/`, `/ar/` … (`shareImage` in `src/lib/plainPage.ts`). Maken: `scripts/icons/make-og.cjs`.
+- **Tekeningen en geluid op de woordenlijsten** (`src/lib/wordMedia.ts`): 967 tekeningen als `public/woorden/<woord>.webp`, met het Nederlandse woord en de vertaling als beschrijving, zodat ze ook bij Google Afbeeldingen kunnen komen. De knop speelt de opname uit de app. **Na een ronde nieuwe tekeningen**: `node scripts/icons/make-woorden.cjs`, en `V` in `src/lib/wordMedia.ts` ophogen. Een nieuw woord heeft tot dan geen tekening op de site.
+
+**Wat de cijfers nog meer zeggen:** op rechten wordt echt gezocht (pauze, werktijden, baan kwijt, "prawo pracy holandia"), maar we staan rond plek 40 of lager. En "taaltraining" met techniek, installatie, zorg of bouw gaf zo'n 230 vertoningen zonder klik: waarschijnlijk werkgevers.

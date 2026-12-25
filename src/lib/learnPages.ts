@@ -1,7 +1,7 @@
 import { units } from '../content/curriculum';
 import { LEARN, type LearnTexts } from '../content/learn';
 import { sectors } from '../content/sectors';
-import type { Unit } from '../content/types';
+import type { Unit, Word } from '../content/types';
 import { uiNl } from '../i18n/nl';
 import { type UiKey, uiEn } from '../i18n/types';
 import { LANG_PAGES, type LangPage, type PageCode } from './langPages';
@@ -9,6 +9,8 @@ import { packText } from './pageTexts';
 import { LEARN_PATH, TOPICS_PATH } from './paths';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { unitItems } from './unitContent';
+import { recording, SAY_JS_FILE, wordImage } from './wordMedia';
+import { hasPicture } from './wordPicture';
 import { WORD_TOPICS, type WordTopic } from './wordTopics';
 
 /**
@@ -75,6 +77,12 @@ const unitsOf = (t: WordTopic): Unit[] =>
     if (!u) throw new Error(`learnPages: no unit ${id}`);
     return u;
   });
+
+/** Every word on the word lists that has a picture, once (scripts/icons/make-woorden.cjs). */
+export function pictureWords(): Word[] {
+  const all = WORD_TOPICS.flatMap((t) => unitItems(unitsOf(t)).words).filter(hasPicture);
+  return [...new Map(all.map((w) => [w.id, w])).values()];
+}
 
 /** A text of the course in the page's language; throws when a help language misses it. */
 function gloss(code: PageCode, id: string, en: string): string {
@@ -161,6 +169,17 @@ export function wordsPage(code: PageCode, topic: WordTopic): string {
   const line = (n: number) => `${heading}${/[?!.؟።]$/.test(heading) ? '' : '.'} ${n ? `${words.slice(0, n).map((w) => w.nl).join(', ')}. ` : ''}${t.wordsLead}`;
   const description = line([4, 3, 2, 1].find((n) => [...line(n)].length <= 160) ?? 0);
   const nl = (s: string) => `<span lang="nl" dir="ltr">${esc(s)}</span>`;
+  /** The Dutch line, with a button that plays its recording. */
+  const said = (s: string) => {
+    const clip = recording(s);
+    return clip ? `${nl(s)} <button type="button" class="say" data-say="${esc(clip)}" aria-label="${esc(`${ui(code, 'tagListen')}: ${s}`)}">🔊</button>` : nl(s);
+  };
+  const word = (w: Word) => {
+    const src = wordImage(w);
+    const meaning = gloss(code, w.id, w.en);
+    const img = src ? `<img src="${src}" alt="${esc(`${w.nl} – ${meaning}`)}" width="88" height="88" loading="lazy" />` : '<span></span>';
+    return `<li>${img}<p><strong>${said(w.nl)}</strong><br />${esc(meaning)}</p></li>`;
+  };
   const cta = `<a class="cta" href="${appHref(code, list[0].id)}">${esc(ui(code, 'start'))} ${arrow}</a>`;
   const data = [
     {
@@ -175,15 +194,16 @@ export function wordsPage(code: PageCode, topic: WordTopic): string {
 <h1>${esc(heading)}</h1>
 <p class="lead">${esc(t.wordsLead)}</p>
 ${cta}
-<section><table class="pairs"><thead><tr><th lang="nl" dir="ltr">Nederlands</th><th>${esc(p.nativeName)}</th></tr></thead><tbody>
-${words.map((w) => `<tr><td>${nl(w.nl)}</td><td>${esc(gloss(code, w.id, w.en))}</td></tr>`).join('\n')}
-</tbody></table></section>
+<section><ul class="cards">
+${words.map(word).join('\n')}
+</ul></section>
 <section aria-labelledby="sentences"><h2 id="sentences">${esc(t.sentences)}</h2>
-<ul class="lines">${sentences.map((s) => `<li>${nl(s.nl)}<br />${esc(gloss(code, s.id, s.en))}</li>`).join('')}</ul></section>
+<ul class="lines">${sentences.map((s) => `<li>${said(s.nl)}<br />${esc(gloss(code, s.id, s.en))}</li>`).join('')}</ul></section>
 ${chats.length ? `<section aria-labelledby="chats"><h2 id="chats">${esc(t.chats)}</h2>
-<ul class="lines">${chats.map((c) => `<li>${nl(c.prompt.nl)}<br />${esc(gloss(code, c.prompt.id, c.prompt.en))}<br />– ${nl(c.reply.nl)}<br />– ${esc(gloss(code, c.reply.id, c.reply.en))}</li>`).join('')}</ul></section>` : ''}
+<ul class="lines">${chats.map((c) => `<li>${said(c.prompt.nl)}<br />${esc(gloss(code, c.prompt.id, c.prompt.en))}<br />– ${said(c.reply.nl)}<br />– ${esc(gloss(code, c.reply.id, c.reply.en))}</li>`).join('')}</ul></section>` : ''}
 ${cta}
 <section aria-labelledby="more"><h2 id="more">${esc(t.words)}</h2>${topicList(code, topic)}</section>
-${footer(code, (c) => wordsPath(c, topic))}`,
+${footer(code, (c) => wordsPath(c, topic))}
+<script src="/${SAY_JS_FILE.fileName}" defer></script>`,
   );
 }

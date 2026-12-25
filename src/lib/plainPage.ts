@@ -1,11 +1,26 @@
 /**
  * The shell of the plain pages made at build time for search engines (the language pages, the
  * sector pages, /werkregels): one look, one head. No app code, no tracking, no requests beyond the
- * icon and the pages' shared stylesheet (SITE_CSS). The /intro and /nieuw pages have their own
+ * icon and the pages' shared stylesheet (SITE_CSS); the word lists also have pictures, and a small
+ * script that plays a recording when tapped (src/lib/wordMedia.ts). The /intro and /nieuw pages have their own
  * (older) copy of the same look.
  */
 
+import { LANG_CODES } from '../i18n/meta';
+
 export const SITE = 'https://vloertaal.nl';
+
+/** Raise when the share pictures change, or chat apps keep showing the old ones. */
+const SHARE_V = 1;
+
+/**
+ * The picture a chat app shows with a link to this page: in the page's language for everything under
+ * /pl/, /ar/ … (public/delen/pl.png), else the Dutch one. Made by scripts/icons/make-og.cjs.
+ */
+export function shareImage(path: string): string {
+  const code = path.split('/')[1];
+  return code === 'en' || (LANG_CODES as readonly string[]).includes(code) ? `/delen/${code}.png?v=${SHARE_V}` : '/og-image.png?v=6';
+}
 
 export const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -31,7 +46,11 @@ export const STYLE = `
   ul.lines li, ol.lines li { margin: 4px 0; }
   table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
   th, td { padding: 6px 8px; border: 1px solid var(--line); text-align: start; vertical-align: top; }
-  table.pairs { table-layout: fixed; }
+  ul.cards { list-style: none; margin: 0; padding: 0; }
+  ul.cards li { display: grid; grid-template-columns: 88px 1fr; gap: 14px; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  ul.cards li:last-child { border-bottom: 0; }
+  ul.cards img { display: block; border-radius: 12px; background: #fffdf8; }
+  .say { min-width: 44px; min-height: 44px; padding: 0; border: 0; background: none; font-size: 1.2rem; line-height: 1; cursor: pointer; vertical-align: middle; }
   details.drawer { margin: 0 0 16px; }
   details.drawer > summary { cursor: pointer; padding: 14px 20px; background: var(--card); border: 2px solid var(--line); border-radius: 12px; font-size: 1.2rem; font-weight: 700; }
   details.drawer[open] > summary { margin-bottom: 12px; }
@@ -49,7 +68,7 @@ export const STYLE = `
 `;
 
 /** A short hash of a text (FNV-1a), so a file's name changes with what is in it. */
-function shortHash(text: string): string {
+export function shortHash(text: string): string {
   let h = 0x811c9dc5;
   for (let i = 0; i < text.length; i++) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193) >>> 0;
   return h.toString(36);
@@ -100,7 +119,7 @@ ${head.links ? `${head.links}\n` : ''}<meta property="og:type" content="website"
 <meta property="og:title" content="${esc(head.title)}" />
 <meta property="og:description" content="${esc(head.description)}" />
 <meta property="og:url" content="${url}" />
-<meta property="og:image" content="${SITE}/og-image.png?v=6" />
+<meta property="og:image" content="${SITE}${shareImage(head.path)}" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="${esc(head.ogAlt ?? 'Vloertaal: Bram met gele helm, Nederlands voor op de werkvloer')}" />
