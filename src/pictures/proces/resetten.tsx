@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, Ground, Move, PAL, SKIN, Shine, r1 } from '../kit';
+import { KastKnop } from '../echt/loods';
+import { Hand, Move, PAL, SKIN, r1 } from '../kit';
 
 /** Where a pressing hand's wrist goes (kit `Hand pose="press"`, mirrored) so that the pad of its index finger lands on (tx, ty). */
 const wrist = (tx: number, ty: number, rot: number, s: number): [number, number] => {
@@ -16,11 +17,7 @@ export default {
     const [wx, wy] = wrist(55, 80, -34, 0.78);
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={56} cy={105} rx={44} ry={3.5} />
-        {/* The panel */}
-        <path d="M88 20L96 14V98L88 104Z" fill={PAL.slate} />
-        <rect x="14" y="20" width="74" height="84" rx="5" fill={PAL.mist} />
-        <Shine d="M19 26V96" width={2.6} opacity={0.8} />
+        {KastKnop()}
         {/* The two lamps: red dark, green lit */}
         <circle cx="36" cy="38" r="11" fill={PAL.slate} />
         <circle cx="36" cy="38" r="7.5" fill={PAL.redShade} opacity=".45" />

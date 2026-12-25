@@ -1,3 +1,4 @@
+import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
@@ -377,31 +378,7 @@ export default {
 
   // "de vonk": the spark — sparks fly off the end of a metal bar
   // On the intro card the sparks appear once at the end of the bar (one fade, no flashing).
-  'w.vonk': () => (
-    <g>
-      <rect x="4" y="84" width="54" height="13" rx="4" fill={PAL.slate} transform="rotate(-32 30 90)" />
-      <rect x="4" y="84" width="54" height="5" rx="2.5" fill={PAL.steel} transform="rotate(-32 30 90)" />
-      {/* The flying sparks */}
-      <Move kind="show">
-      <g stroke={PAL.orange} strokeWidth="4" strokeLinecap="round">
-        <path d="M58 60L80 34" />
-        <path d="M60 62L98 48" />
-        <path d="M60 66L100 74" />
-      </g>
-      <g stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round">
-        <path d="M56 58L64 22" />
-        <path d="M62 64L92 92" />
-      </g>
-      <circle cx="82" cy="31" r="3.4" fill={PAL.orange} />
-      <circle cx="101" cy="47" r="3" fill={PAL.orange} />
-      <circle cx="103" cy="75" r="3" fill={PAL.orange} />
-      <Sparkle x={58} y={62} r={22} />
-      <Sparkle x={58} y={62} r={10} color={PAL.yellowShine} />
-      <Sparkle x={66} y={18} r={6} color={PAL.yellowLight} />
-      <Sparkle x={95} y={95} r={6} color={PAL.yellowLight} />
-      </Move>
-    </g>
-  ),
+  'w.vonk': vonk,
 
   // "de gehoorbescherming": hearing protection — big orange ear muffs on their head band
   'w.gehoorbescherming': () => (

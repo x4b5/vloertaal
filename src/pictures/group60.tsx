@@ -1,3 +1,4 @@
+import { houtbeitel } from './echt/klein';
 import { handzaag, kapzaag } from './echt/snijden';
 import type { JSX } from 'react';
 import { Move, PAL, Shine } from './kit';
@@ -50,12 +51,6 @@ const Part = ({ d, fill, edge }: { d: string; fill: string; edge: string }) => (
   </g>
 );
 
-/** The chisel's handle: round and thick at the butt, narrowing to the steel ring. */
-const CHISEL_HANDLE = 'M21 50Q10 50 10 60Q10 70 21 70L46 66V54Z';
-
-/** The chisel's long narrow blade, square at the end. */
-const CHISEL_BLADE = 'M58 55.5H107Q109 55.5 109 57.5V62.5Q109 64.5 107 64.5H58Z';
-
 /** The plane's body: long and low, the toe and heel rounded off at the top. */
 const PLANE_BODY = 'M20 62H100Q106 62 106 68V86H12V70Q12 62 20 62Z';
 
@@ -89,23 +84,7 @@ export default {
   // "de houtbeitel": the wood chisel — a long wooden handle, a steel ring, a short neck and a long,
   // narrow steel blade (narrower than the handle) ending in a light bevel and a white cutting edge,
   // rising to the right. On the intro card it is pushed forward along its blade, as it cuts.
-  'w.houtbeitel': () => (
-    <g transform="rotate(-20 60 60)">
-      <Move kind="from" dx={-22}>
-      {/* The handle, thick at the butt and narrowing to the ring */}
-      <Part d={CHISEL_HANDLE} fill={PAL.wood} edge={PAL.cardDark} />
-      <Shine d="M17 55.5Q21 54 31 53.6" color={WOOD_LIGHT} width={2.6} opacity={0.9} />
-      {/* The steel ring and the short neck */}
-      <Part d="M45 53.5H52Q54 53.5 54 55.5V64.5Q54 66.5 52 66.5H45Z" fill={PAL.steel} edge={STEEL_DARK} />
-      <rect x="53" y="57.5" width="6" height="5" fill={STEEL_DARK} />
-      {/* The long narrow blade, its light bevel and the white cutting edge */}
-      <Part d={CHISEL_BLADE} fill={PAL.steel} edge={STEEL_DARK} />
-      <path d="M97 55.5H107Q109 55.5 109 57.5V62.5Q109 64.5 107 64.5H97Z" fill={PAL.mist} />
-      <path d="M108.2 57.5V62.5" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
-      <Shine d="M62 58H92" width={2} opacity={0.6} />
-      </Move>
-    </g>
-  ),
+  'w.houtbeitel': houtbeitel,
 
   // "de handschaaf": the hand plane — a long, low red body on a dark sole, a wooden handle leaning
   // back at the rear, the steel iron leaning back in the middle, a round wooden knob at the front.

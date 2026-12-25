@@ -24,7 +24,7 @@ export default {
       <Box x={8} y={62} w={30} h={22} depth={8} label />
       <Box x={6} y={40} w={32} h={22} depth={8} />
       <Box x={10} y={18} w={28} h={22} depth={8} />
-      <Clock cx={88} cy={30} r={20} hour={11.9} minute={54} rim={PAL.red} rimShade={PAL.redShade} />
+      <Clock cx={88} cy={30} r={20} hour={11} minute={54} rim={PAL.red} rimShade={PAL.redShade} />
       <Motion x={88} y={30} dir={-90} spread={110} n={3} len={6} gap={25} width={3.2} />
       <Bust who="bram" x={72} y={128} scale={0.64} emotion="worried" bold />
       <Sweat x={100} y={64} s={0.8} />

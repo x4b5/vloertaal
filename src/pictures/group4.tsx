@@ -1,3 +1,4 @@
+import { palletLeeg } from './echt/loods';
 import { Pose } from './poses';
 import type { JSX } from 'react';
 import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, fingerPath } from './kit';
@@ -35,31 +36,7 @@ export default {
   ),
 
   // "de pallet": the pallet — a wooden pallet seen from the front and a little from above
-  'w.pallet': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={100} rx={50} ry={5} />
-      {/* Right side face */}
-      <path d="M94 60L110 46V76L94 90Z" fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="2" />
-      {/* Top deck boards (with gaps), receding to the back right */}
-      <path d="M10 60L26 46H110L94 60Z" fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="2" />
-      {[0, 1, 2, 3, 4].map((i) => {
-        const a = 10 + i * 17.6;
-        const b = a + 12;
-        return (
-          <path key={i} d={`M${a} 60L${a + 16} 46H${b + 16}L${b} 60Z`} fill="#f0c48a" stroke="#f0c48a" strokeWidth="1.5" />
-        );
-      })}
-      {/* Front: top board, three blocks with openings, bottom board */}
-      <rect x="10" y="60" width="84" height="9" rx="2" fill={PAL.card} />
-      <rect x="10" y="68" width="84" height="15" fill={PAL.brown} opacity=".85" />
-      {[10, 46, 82].map((bx) => (
-        <rect key={bx} x={bx} y="67" width="12" height="17" rx="1.5" fill={PAL.card} />
-      ))}
-      <rect x="10" y="82" width="84" height="9" rx="2" fill={PAL.card} />
-      <path d="M14 62.5H90M14 84.5H90" stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
-      <path d="M18 75.5V77.5M54 75.5V77.5M90 75.5V77.5" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  ),
+  'w.pallet': palletLeeg,
 
   // "de heftruck": the forklift — a yellow counterbalance forklift with a box on a pallet on its
   // forks; the mast with its chain, the overhead guard with a beacon and the heavy counterweight say
