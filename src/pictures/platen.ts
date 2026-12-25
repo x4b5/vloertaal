@@ -45,7 +45,6 @@ const PLATEN: Record<string, string> = {
   '3,0.76,-0.34': 'w.foutmelding',
   'd11': 'w.gemeente',
   'd13': 'w.gereedschap',
-  'd3,0.86,-0.38': 'w.gewicht',
   '0,1.02,-0.18': 'w.gratis w.medicijn',
   '3,0.91,-0.5': 'w.herinnering',
   'd6': 'w.huisartsenpost w.kluis w.smeltoven w.taalschool',

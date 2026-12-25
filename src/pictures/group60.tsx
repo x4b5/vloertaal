@@ -1,3 +1,4 @@
+import { handschaaf } from './echt/metaal';
 import { hamer } from './echt/dagelijks';
 import { houtbeitel } from './echt/klein';
 import { handzaag, kapzaag } from './echt/snijden';
@@ -35,12 +36,6 @@ import { Move, PAL, Shine } from './kit';
 /** Light end grain of the wood. */
 const WOOD_LIGHT = '#f0c48a';
 
-/** A darker step of the alarm red, for the plane's depth edge. */
-const RED_DARK = '#8f2a19';
-
-/** The darker step of the steel the approved tools use: depth edges and saw teeth. */
-const STEEL_DARK = '#5d6a75';
-
 /** The depth edge: every part is drawn again this much lower and to the right, in its shade. */
 const DEPTH = 'translate(2 3)';
 
@@ -51,12 +46,6 @@ const Part = ({ d, fill, edge }: { d: string; fill: string; edge: string }) => (
     <path d={d} fill={fill} />
   </g>
 );
-
-/** The plane's body: long and low, the toe and heel rounded off at the top. */
-const PLANE_BODY = 'M20 62H100Q106 62 106 68V86H12V70Q12 62 20 62Z';
-
-/** The plane's rear handle: a wooden grip leaning back, with a rounded horn on top. */
-const PLANE_TOTE = 'M26 63Q24 50 19 40Q16 31 24 29.5Q32 28 34 36Q37 50 46 63Z';
 
 /** The mallet's big wooden head: a block with slightly rounded corners. */
 const MALLET_HEAD = 'M30 22H90Q95 22 95 27V51Q95 56 90 56H30Q25 56 25 51V27Q25 22 30 22Z';
@@ -83,30 +72,8 @@ export default {
   // "de handschaaf": the hand plane — a long, low red body on a dark sole, a wooden handle leaning
   // back at the rear, the steel iron leaning back in the middle, a round wooden knob at the front.
   // On the intro card it is pushed forward once, as it planes.
-  'w.handschaaf': () => (
-    <g transform="translate(0 4)">
-      <Move kind="from" dx={-24}>
-      {/* The rear handle */}
-      <Part d={PLANE_TOTE} fill={PAL.wood} edge={PAL.cardDark} />
-      <Shine d="M25 54Q23 46 20.5 40Q19 34.5 24.5 33.5" color={WOOD_LIGHT} width={2.4} opacity={0.9} />
-      {/* The iron leaning back, sticking up out of the body */}
-      <Part d="M55 66H67L58 30H46Z" fill={PAL.steel} edge={STEEL_DARK} />
-      <Shine d="M50 36L56 60" width={2.2} opacity={0.6} />
-      {/* The round knob at the front on its short neck */}
-      <rect x="83" y="54" width="7" height="10" fill={PAL.cardDark} />
-      <Part d="M86.5 41A8.5 8.5 0 1 1 86.5 58A8.5 8.5 0 1 1 86.5 41Z" fill={PAL.wood} edge={PAL.cardDark} />
-      <Shine d="M81 49Q81.5 45 85 44" color={WOOD_LIGHT} width={2.2} opacity={0.9} />
-      {/* The red body on its depth edge, with the dark sole */}
-      <Part d={PLANE_BODY} fill={PAL.red} edge={RED_DARK} />
-      <Part d="M12 80H106V86H12Z" fill={PAL.slate} edge={PAL.slateDark} />
-      <Shine d="M22 67H94" color={PAL.redLight} width={2.4} opacity={0.8} />
-      </Move>
-    </g>
-  ),
+  'w.handschaaf': handschaaf,
 
-  // "de timmermanshamer": the carpenter's hammer — a long, slim steel head with a square striking
-  // face at one end and a wedge-shaped pen at the other, the light wooden handle through its middle.
-  // On the intro card it swings down once from higher up, round the end of its handle.
   'w.timmermanshamer': hamer,
 
   // "de houten hamer": the mallet — a big square-cornered block of light wood on a thick darker

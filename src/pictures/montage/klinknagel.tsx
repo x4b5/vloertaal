@@ -1,4 +1,4 @@
-import { klinknagel } from '../echt/werkplaats';
+import { klinknagelDoorsnede } from '../echt/metaal';
 import type { JSX } from 'react';
 
 export default {
@@ -6,9 +6,5 @@ export default {
   // on a navy one, their cut faces towards us), and the rivet holds them together: a round domed head
   // on top, the shank through the hole in both plates, and below them the shank squashed flat into a
   // second, wider head. The plates' cut faces are lighter than their tops, so it reads as a section.
-  'w.klinknagel': () => (
-    <g>
-      {klinknagel()}
-    </g>
-  ),
+  'w.klinknagel': klinknagelDoorsnede,
 } as Record<string, () => JSX.Element>;
