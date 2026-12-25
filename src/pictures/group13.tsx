@@ -1,3 +1,4 @@
+import { Munt, Zon } from './echt/vast';
 import { aktetas } from './echt/stoffen';
 import { kliniek } from './echt/gebouwen';
 import { useId, type JSX, type ReactNode } from 'react';
@@ -30,20 +31,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
       strokeWidth={w}
       strokeLinecap="round"
     />
-  );
-}
-
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
   );
 }
 
@@ -110,22 +97,6 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
   );
 }
 
-/** A sun: yellow disc with orange rays. */
-function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    return `M${r1(cx + Math.cos(a) * r * 1.3)} ${r1(cy + Math.sin(a) * r * 1.3)}L${r1(cx + Math.cos(a) * r * 1.65)} ${r1(cy + Math.sin(a) * r * 1.65)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orange} strokeWidth={Math.max(2.6, r * 0.2)} strokeLinecap="round" />
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[cx + r, cy + r * 0.4, r * 0.55, r * 1.2]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-    </g>
-  );
-}
-
 export default {
   // "het salaris": the salary — a work briefcase with banknotes sticking out of it and a coin:
   // the money your job brings in (cf. "het loon": the pay packet)
@@ -137,7 +108,7 @@ export default {
       <Note x={44} y={26} w={52} h={28} color={PAL.orange} shade={PAL.orangeShade} rot={8} />
       {/* Briefcase */}
       <g transform="translate(6 24) scale(0.82)">{aktetas()}</g>
-      <Coin cx={92} cy={92} r={13} />
+      <Munt cx={92} cy={92} r={13} />
     </g>
   ),
 
@@ -291,7 +262,7 @@ export default {
   // On the intro card the rain falls from the cloud (three rounds: it keeps raining).
   'w.weer': () => (
     <g>
-      <Sun cx={40} cy={40} r={20} />
+      <Zon cx={40} cy={40} r={20} />
       <Move kind="from" dy={-20}>
         {/* Rain */}
         <path d="M50 88L46 98M66 88L62 98M82 88L78 98" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />

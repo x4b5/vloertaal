@@ -166,22 +166,6 @@ export const koffie = () => (
   </g>
 );
 
-export const wc = teken('wc', (p) => {
-  p.grond(236, 436, 150, 22, 0.45);
-  const wit = (x1: number, x2: number) => p.lin(x1, 0, x2, 0, [0, '#dbe3e7'], [0.25, '#ffffff'], [0.6, '#eef2f4'], [1, '#a9b5bc']);
-  // The cistern with its lid and the button
-  p.p(blok(128, 60, 216, 170, 16), wit(128, 344)).p(blok(118, 42, 236, 28, 12), wit(118, 354)).p(blok(124, 68, 224, 5, 2), '#a9b5bc', { o: 0.7 });
-  p.e(236, 46, 34, 9, '#8d989f').e(236, 43, 31, 7, '#e6ebee').l('M236 37V50', '#8d989f', 2);
-  // The lid stands open against it, the seat and the bowl
-  p.p('M150 236C140 130 170 100 236 100S332 130 322 236Z', wit(142, 330), { stroke: '#b9c4ca', sw: 2 });
-  p.p('M166 330C176 372 172 402 158 428Q236 446 314 428C300 402 296 372 306 330Z', wit(158, 314));
-  p.p('M92 262C92 336 158 372 236 372S380 336 380 262Z', p.lin(92, 0, 380, 0, [0, '#ccd6db'], [0.28, '#ffffff'], [0.6, '#eaeff2'], [1, '#93a0a8']));
-  p.e(236, 262, 146, 56, '#b9c4ca').e(236, 256, 146, 55, p.lin(92, 200, 380, 310, [0, '#ffffff'], [1, '#d3dce1']));
-  p.e(236, 258, 100, 35, '#93a0a8').e(236, 262, 96, 31, p.lin(0, 230, 0, 294, [0, '#c3ced4'], [1, '#f7fafb'])).e(236, 274, 54, 14, '#8fd0ee').e(224, 271, 20, 4, '#e3f5fd');
-  p.gloed(132, 306, 14, 34, '#ffffff', 0.9, 'rotate(-28 132 306)');
-  p.p(blok(188, 200, 18, 14, 4), '#aab5bc').p(blok(266, 200, 18, 14, 4), '#aab5bc');
-});
-
 /** The seat of a car, from its front corner. */
 export const stoel = teken('autostoel', (p) => {
   p.grond(236, 430, 176, 22, 0.45);

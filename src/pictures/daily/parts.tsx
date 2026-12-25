@@ -1,3 +1,4 @@
+export { Munt as Coin, Telefoon as Phone } from '../echt/vast';
 import { Huis, WIT } from '../echt/huis';
 import type { ReactNode } from 'react';
 import { OmaKop } from '../echt/gezicht';
@@ -16,18 +17,6 @@ export function House({ x, y, w = 56, wall, wallShade, roof, door = PAL.green, l
     <Huis x={x} y={y} s={w / 53} muur={wall === PAL.paper ? WIT : wall && wallShade ? [wall, wallShade] : undefined} dak={roof ? [roof, '#11171b'] : undefined} deur={door} lit={lit}>
       {children}
     </Huis>
-  );
-}
-
-/** A phone, upright, its screen showing `children` (in card units). */
-export function Phone({ x, y, w = 44, h = 80, screen = '#e3f5ff', children }: { x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={h} rx="6" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <rect x={x + 3.6} y={y + 7} width={w - 7.2} height={h - 14} rx="2" fill={screen} />
-      <path d={`M${x + w / 2 - 4} ${y + 3.6}H${x + w / 2 + 4}`} stroke={PAL.steel} strokeWidth="1.6" strokeLinecap="round" />
-      {children}
-    </g>
   );
 }
 
@@ -52,18 +41,6 @@ export function Sheet({ x, y, w, h, lines = 0, top = 10, children }: { x: number
       <path d={`M${x + w - 5} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + h - 2}A2 2 0 0 1 ${x + w - 2} ${y + h}H${x + w - 5}Z`} fill={PAL.paperShade} />
       {lines > 0 && <path d={Array.from({ length: lines }, (_, i) => `M${x + 7} ${y + top + i * 8}H${x + w - (i % 3 === 2 ? 18 : 10)}`).join('')} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />}
       {children}
-    </g>
-  );
-}
-
-/** A euro coin: a brass rim, a silver heart and the euro sign. */
-export function Coin({ x, y, r = 10 }: { x: number; y: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={x} cy={y + r * 0.14} r={r} fill={PAL.yellowDark} />
-      <circle cx={x} cy={y} r={r} fill={PAL.yellow} />
-      <circle cx={x} cy={y} r={r * 0.72} fill={PAL.yellowLight} />
-      <path d={`M${r1(x + r * 0.36)} ${r1(y - r * 0.36)}A${r1(r * 0.46)} ${r1(r * 0.46)} 0 1 0 ${r1(x + r * 0.36)} ${r1(y + r * 0.36)}M${r1(x - r * 0.52)} ${r1(y - r * 0.1)}H${r1(x + r * 0.18)}M${r1(x - r * 0.52)} ${r1(y + r * 0.14)}H${r1(x + r * 0.12)}`} fill="none" stroke={PAL.yellowDark} strokeWidth={r1(r * 0.17)} strokeLinecap="round" />
     </g>
   );
 }

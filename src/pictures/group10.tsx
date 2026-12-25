@@ -1,3 +1,4 @@
+import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { Voorkant } from './zitten';
 import { JAS } from './leven/vreemde';
@@ -55,39 +56,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
       strokeWidth={w}
       strokeLinecap="round"
     />
-  );
-}
-
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={cx} cy={cy} r={r * 0.78} fill="none" stroke={PAL.yellowLight} strokeWidth={Math.max(1.4, r * 0.08)} />
-      <EuroSign cx={cx} cy={cy} s={r * 0.42} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A sun: yellow disc with orange rays. */
-function Sun({ cx, cy, r = 16 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    const o = r * 1.32;
-    const e = r * 1.72;
-    return `M${r1(cx + Math.cos(a) * o)} ${r1(cy + Math.sin(a) * o)}L${r1(cx + Math.cos(a) * e)} ${r1(cy + Math.sin(a) * e)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth={Math.max(3.6, r * 0.3)} strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-    </g>
   );
 }
 
@@ -234,18 +202,6 @@ function Note({ x, y, w = 64, h = 36, color, shade, rot = 0 }: { x: number; y: n
       <circle cx={x + w * 0.62} cy={y + h / 2} r={h * 0.3} fill={PAL.white} opacity=".9" />
       <EuroSign cx={x + w * 0.62} cy={y + h / 2} s={h * 0.15} color={shade} />
       <path d={`M${x + 9} ${y + h * 0.36}h${w * 0.24}M${x + 9} ${y + h * 0.62}h${w * 0.16}`} stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".7" />
-    </g>
-  );
-}
-
-/** A mobile phone (screen tint), top-left (x, y). */
-function Phone({ x, y, w = 22, h = 40, screen = TINT, children }: { x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2} y={y + 3} width={w} height={h} rx="5" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="5" fill={PAL.slate} />
-      <rect x={x + 2.8} y={y + 5} width={w - 5.6} height={h - 10} rx="2.5" fill={screen} />
-      {children}
     </g>
   );
 }
@@ -405,7 +361,7 @@ export default {
       <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 74, y: 105, rotate: 6, scale: 0.54, elbow: [68, 124], keep: true, hold: (
         <Move kind="turn" turn={-25} at={[75, 96]}>
           <g transform="rotate(6 75 80)">
-            <Phone x={65} y={60} w={20} h={37} />
+            <Telefoon x={65} y={60} w={20} h={37} />
           </g>
         </Move>
       ) }]} />
@@ -590,17 +546,17 @@ export default {
   'w.uurloon': () => (
     <g>
       <Clock cx={50} cy={50} r={36} hour={1} minute={0} />
-      <Coin cx={84} cy={82} r={24} />
+      <Munt cx={84} cy={82} r={24} />
     </g>
   ),
 
   // "het vakantiegeld": holiday pay — money (notes and a coin) with the holiday sun.
   'w.vakantiegeld': () => (
     <g>
-      <Sun cx={92} cy={26} r={12} />
+      <Zon cx={92} cy={26} r={12} />
       <Note x={10} y={42} w={70} h={40} color={PAL.sky} shade={PAL.skyShade} rot={-14} />
       <Note x={18} y={56} w={70} h={40} color={PAL.orange} shade={PAL.orangeShade} rot={-4} />
-      <Coin cx={92} cy={88} r={16} />
+      <Munt cx={92} cy={88} r={16} />
     </g>
   ),
 
@@ -648,8 +604,8 @@ export default {
         <path d="M22 61H38M30 55V67" stroke={PAL.yellowShade} strokeWidth="1.4" />
         <path d="M22 75h12M38 75h12M54 75h12" stroke={PAL.blueLight} strokeWidth="3.2" strokeLinecap="round" />
       </g>
-      <Coin cx={88} cy={94} r={14} />
-      <Coin cx={94} cy={80} r={14} />
+      <Munt cx={88} cy={94} r={14} />
+      <Munt cx={94} cy={80} r={14} />
     </g>
   ),
 

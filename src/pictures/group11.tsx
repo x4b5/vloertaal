@@ -1,3 +1,4 @@
+import { Telefoon, Zon } from './echt/vast';
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
@@ -9,23 +10,6 @@ import { BedBust, BedHead, Lap } from './bed';
 import { ThumbUp, WritingHand } from './handwerk';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** The green call button with a white handset, centred on (cx, cy). */
 function CallButton({ cx, cy, r = 11, color = PAL.ok }: { cx: number; cy: number; r?: number; color?: string }) {
@@ -109,25 +93,6 @@ function Waves({ x, y, dir = 1, n = 2, color = PAL.sky, r0 = 6, gap = 6 }: { x: 
   return <path d={d} fill="none" stroke={color} strokeWidth="4" strokeLinecap="round" />;
 }
 
-/** A sun: yellow disc with orange rays, centred on (cx, cy). */
-function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    const o = r * 1.32;
-    const e = r * 1.72;
-    return `M${(cx + Math.cos(a) * o).toFixed(1)} ${(cy + Math.sin(a) * o).toFixed(1)}L${(cx + Math.cos(a) * e).toFixed(1)} ${(cy + Math.sin(a) * e).toFixed(1)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth={Math.max(3.4, r * 0.3)} strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${cx - r * 0.62} ${cy - r * 0.1}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={Math.max(2.6, r * 0.2)} opacity={0.9} />
-    </g>
-  );
-}
-
 /** A round germ (no face): a green blob with knobs, centred on (cx, cy). */
 function Germ({ cx, cy, r, color = PAL.leaf, shade = PAL.leafShade }: { cx: number; cy: number; r: number; color?: string; shade?: string }) {
   const knobs = Array.from({ length: 8 }, (_, k) => {
@@ -184,10 +149,10 @@ export default {
   // goes out and comes back to the phone.
   'w.terugbellen': () => (
     <g>
-      <Phone x={20} y={16} w={46} h={84}>
+      <Telefoon x={20} y={16} w={46} h={84}>
         <CallButton cx={43} cy={58} r={14} />
         <path d="M32 34H54M32 82H54" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      </Phone>
+      </Telefoon>
       <CurveArrow from={[70, 26]} to={[70, 82]} bend={36} color={PAL.sky} width={8} head={14} />
     </g>
   ),
@@ -199,13 +164,13 @@ export default {
       <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 89, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], keep: true, hold: (
         <>
       <g transform="translate(35 32) scale(.62) rotate(8 88 66)">
-        <Phone x={70} y={28} w={36} h={70}>
+        <Telefoon x={70} y={28} w={36} h={70}>
           <rect x={76} y={40} width={24} height={20} rx="6" fill={PAL.white} />
           <path d="M80 50V50M84 46V54M88 43V57M92 47V53M96 49V51" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
           <circle cx={88} cy={76} r={9} fill={PAL.red} />
           <rect x={85.5} y={69.5} width="5" height="9" rx="2.5" fill={PAL.white} />
           <path d="M83.5 76Q83.5 81 88 81Q92.5 81 92.5 76M88 81V83.5" fill="none" stroke={PAL.white} strokeWidth="1.6" strokeLinecap="round" />
-        </Phone>
+        </Telefoon>
       </g>
         </>
       ) }]} />
@@ -221,13 +186,13 @@ export default {
   // On the intro card: the new message comes up into the chat (once: it arrives).
   'w.bericht': () => (
     <g>
-      <Phone x={32} y={10} w={56} h={92}>
+      <Telefoon x={32} y={10} w={56} h={92}>
         <Move kind="from" dy={30} once>
           <Bubble x={40} y={22} w={40} h={30} tail="left" fill={PAL.white} depth={PAL.mist}>
             <path d="M47 32H73M47 42H64" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
           </Bubble>
         </Move>
-      </Phone>
+      </Telefoon>
       <circle cx={85} cy={15} r={9} fill={PAL.redShade} />
       <circle cx={85} cy={13.5} r={9} fill={PAL.red} />
     </g>
@@ -243,7 +208,7 @@ export default {
     ];
     return (
       <g>
-        <Phone x={28} y={10} w={64} h={100}>
+        <Telefoon x={28} y={10} w={64} h={100}>
           {tiles.map(([c, cs], i) => {
             const tx = 37 + (i % 3) * 16.5;
             const ty = 22 + Math.floor(i / 3) * 19;
@@ -255,7 +220,7 @@ export default {
               </g>
             );
           })}
-        </Phone>
+        </Telefoon>
       </g>
     );
   },
@@ -264,7 +229,7 @@ export default {
   // On the intro card the newest message comes up from behind the keyboard.
   'w.appen': () => (
     <g>
-      <Phone x={34} y={8} w={52} h={88}>
+      <Telefoon x={34} y={8} w={52} h={88}>
         <Msg x={41} y={19} w={28} h={10} />
         <Msg x={51} y={35} w={28} h={10} sent />
         <Move kind="from" dy={18}>
@@ -272,7 +237,7 @@ export default {
         </Move>
         <rect x={40} y={68} width={40} height={20} rx="3" fill={PAL.mist} />
         <path d="M44 73H76M44 78H76M48 83H72" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="2.6 3.2" />
-      </Phone>
+      </Telefoon>
       <Hand pose="thumb" x={30} y={120} rotate={32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Hand pose="thumb" x={90} y={120} rotate={-32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
     </g>
@@ -411,7 +376,7 @@ export default {
   // and the same message in another script.
   'w.vertaalapp': () => (
     <g>
-      <Phone x={28} y={8} w={64} h={104}>
+      <Telefoon x={28} y={8} w={64} h={104}>
         <Bubble x={36} y={18} w={44} h={24} tail="left">
           <WaveScript x={43} y={30} w={30} color={PAL.skyShade} />
         </Bubble>
@@ -420,7 +385,7 @@ export default {
         <Bubble x={40} y={74} w={44} h={22} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
           <BlockScript x={47} y={85} w={32} color={PAL.orangeShade} />
         </Bubble>
-      </Phone>
+      </Telefoon>
     </g>
   ),
 
@@ -688,7 +653,7 @@ export default {
       <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 65.6, y: 87, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
-      <Sun cx={20} cy={22} r={9} />
+      <Zon cx={20} cy={22} r={9} />
     </g>
   ),
 

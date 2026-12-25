@@ -1,5 +1,5 @@
 import { HEX, holder, plain, soft, toward, zetMeer } from './licht';
-import type { Plaat } from './platen';
+import type { Plaat } from './platenEerste';
 
 /**
  * What a thing is made of (the owner, 25 December 2026: "je ziet nog te veel dat het opgebouwd is door standaard
@@ -9,21 +9,25 @@ import type { Plaat } from './platen';
  */
 const NS = 'http://www.w3.org/2000/svg';
 
-/** How many steps of depth a slab gets: a sheet of paper is thin, a phone thicker, a cupboard deep. */
-const steps = (hex: string, diep: boolean): number => (diep ? 13 : [1, 3, 5].reduce((sum, i) => sum + parseInt(hex.slice(i, i + 2), 16), 0) > 650 ? 3 : 7);
+/** How deep a slab is: a sheet of paper is thin, a phone thicker (`data-dik` on its shape), a cupboard deep. */
+const isPapier = (hex: string): boolean => [1, 3, 5].reduce((sum, i) => sum + parseInt(hex.slice(i, i + 2), 16), 0) > 650;
 
 /** The side of the slab: its own shape, step by step further back, in its shade colour. */
 function addDepth(g: SVGGElement, { n, dx, dy, diep }: Plaat): void {
   const slab = g.querySelectorAll('[fill]')[n];
-  const hex = slab && plain(slab);
+  const hex = slab && ((slab as SVGElement).dataset.kant ?? plain(slab));
   if (!hex || !HEX.test(hex)) return;
-  const count = steps(hex, diep);
+  const papier = !diep && isPapier(hex);
+  const dik = diep ? 13 : Number((slab as SVGElement).dataset.dik ?? (papier ? 1.3 : 7));
+  const count = Math.ceil(dik);
+  // A sheet has corners, not the round ones of a tablet
+  if (papier && slab.tagName === 'rect' && Number(slab.getAttribute('rx')) < 7) slab.setAttribute('rx', '1');
   const own = slab.getAttribute('transform') ?? '';
   for (let i = count; i > 0; i--) {
     const side = slab.cloneNode() as SVGElement;
-    side.setAttribute('fill', toward(hex, [16, 18, 38], count === 3 ? 0.24 : i === count ? 0.5 : 0.4));
+    side.setAttribute('fill', toward(hex, [16, 18, 38], papier ? (i === count ? 0.3 : 0.14) : i === count ? 0.5 : 0.4));
     side.removeAttribute('stroke');
-    side.setAttribute('transform', `${own} translate(${(i * dx).toFixed(2)} ${(i * dy).toFixed(2)})`);
+    side.setAttribute('transform', `${own} translate(${((i * dik * dx) / count).toFixed(2)} ${((i * dik * dy) / count).toFixed(2)})`);
     side.setAttribute('class', 'pic-side');
     slab.parentNode!.insertBefore(side, slab);
   }
@@ -81,7 +85,68 @@ function witteRand(g: SVGGElement): void {
   }
 }
 
+/** Colours of the back sheet in the older drawings, and of the white sheet in front of it. */
+const RUG = new Set(['#d6dee3', '#cfd8de', '#8a96a0', '#9aa5ab']);
+const INKT = new Set(['#9aa5ab', '#cfd8de']);
+export const getal = (el: Element, k: string): number => Number(el.getAttribute(k) ?? 0);
+/** The same shape drawn again right in front of `el` (a drawing gives a thing its depth with a darker copy behind it). */
+export function voorkant(el: Element): Element | undefined {
+  const next = el.nextElementSibling;
+  const voor = next?.matches(`${el.tagName}[fill]`) ? next : [...(next?.querySelectorAll(`${el.tagName}[fill]`) ?? [])].find((r) => !r.closest('mask, clipPath, defs'));
+  if (!voor || voor.hasAttribute('transform') || !/^(translate\([-\d. ]+\))?$/.test(el.getAttribute('transform') ?? '')) return undefined;
+  if (el.tagName === 'path') return el.hasAttribute('transform') && el.getAttribute('d') === voor.getAttribute('d') ? voor : undefined;
+  const ver = (k: string) => Math.abs(getal(el, k) - getal(voor, k));
+  return ver('width') + ver('height') === 0 && ver('x') <= 4 && ver('y') <= 5 ? voor : undefined;
+}
+/** Puts the copy behind it this far to the side and down. */
+export function achterlangs(el: Element, voor: Element, dx: number, dy: number): void {
+  if (el.tagName === 'path') return el.setAttribute('transform', `translate(${dx} ${dy})`);
+  el.removeAttribute('transform');
+  el.setAttribute('x', String(getal(voor, 'x') + dx));
+  el.setAttribute('y', String(getal(voor, 'y') + dy));
+}
+
+/**
+ * Paper: a sheet has sharp corners and is thin, and what is printed on it reads as words, not as grey bars.
+ * The drawings put a sheet as two rounded blocks above each other, with thick lines on it.
+ */
+function papier(g: SVGGElement): void {
+  for (const el of g.querySelectorAll('rect[fill], path[fill]')) {
+    const voor = voorkant(el);
+    // Steel all the way through is the side of a thing (a boiler), half see-through the shadow of a sheet
+    if (!voor || !RUG.has(plain(el)) || (plain(el) === '#8a96a0' && !el.hasAttribute('opacity') && !el.hasAttribute('data-dik')) || !isPapier(plain(voor)) || el.closest('.echt, .pic-ground')) continue;
+    if (el.tagName === 'rect') {
+      if (getal(el, 'height') < 13 || getal(el, 'width') < 13 || getal(voor, 'rx') > 6.5) continue;
+      for (const r of [el, voor]) r.setAttribute('rx', '.8');
+    }
+    achterlangs(el, voor, 0.8, 1.1);
+    el.setAttribute('fill', '#b9c3ca');
+    el.setAttribute('data-dik', '.9');
+    el.removeAttribute('opacity');
+  }
+  let regel = 0;
+  for (const el of g.querySelectorAll('path[stroke]')) {
+    const d = el.getAttribute('d') ?? '';
+    const dik = getal(el, 'stroke-width');
+    if (!INKT.has(plain(el, 'stroke')) || dik < 1.2 || dik > 3.4 || el.hasAttribute('stroke-dasharray') || el.closest('.echt') || !/^(M[-\d.]+ [-\d.]+[Hh][-\d.]+)+$/.test(d)) continue;
+    // Each line gets its own row of words; a line right across the drawing is the floor or an edge
+    const delen = d.match(/M[^M]+/g)!;
+    if (delen.some((deel) => Number(/H([-\d.]+)/.exec(deel)?.[1] ?? 0) - Number(/M([-\d.]+)/.exec(deel)![1]) > 82)) continue;
+    delen.forEach((deel, i) => {
+      const lijn = i ? (el.cloneNode() as SVGElement) : el;
+      lijn.setAttribute('d', deel);
+      for (const [k, v] of [['stroke', '#6f7c86'], ['stroke-width', (dik * 0.6).toFixed(2)], ['stroke-linecap', 'butt'], ['stroke-dasharray', '6.2 1.3 3.4 1.3 8 1.3 2.2 1.3 5 1.3'], ['stroke-dashoffset', String((regel++ * 7.3) % 31)]]) lijn.setAttribute(k, v);
+      if (i) el.parentNode!.insertBefore(lijn, el);
+    });
+  }
+}
+
+/** What only the later pictures need (./toestel.ts). */
+export const later: ((g: SVGGElement) => void)[] = [];
+
 zetMeer((g, slab) => {
+  papier(g);
+  for (const fn of later) fn(g);
   if (slab) addDepth(g, slab);
   for (const el of g.querySelectorAll<SVGGraphicsElement>('[fill]')) {
     if (el.closest('.pic-side, .echt, clipPath, mask, defs')) continue;

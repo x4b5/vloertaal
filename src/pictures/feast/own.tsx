@@ -1,21 +1,10 @@
+import { Maan } from '../echt/vast';
 import type { JSX } from 'react';
 import { Sparkle, Ground, PAL, Shade, Shine } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** Word pictures of the lesson "Your own feast" (u.feast). See docs/tekenstijl.md and ../kit.tsx. */
-
-/** A yellow crescent moon around (x, y), radius r, its horns to the right. */
-function Moon({ x, y, r = 20, color = PAL.yellow, shade = PAL.yellowShade }: { x: number; y: number; r?: number; color?: string; shade?: string }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <Shade color={shade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-      <path d={d} fill={color} />
-    </Shade>
-  );
-}
 
 /** A small crescent with its horns up, on a rod (the finial of a dome); the horns at y, the rod down to y + r + h. */
 function Finial({ x, y, h = 6, r = 5.5 }: { x: number; y: number; h?: number; r?: number }) {
@@ -36,7 +25,7 @@ export default {
       <Shade color={PAL.navyShade} opacity={1} at={[104, 78, 30, 60]}>
         <circle cx="58" cy="60" r="47" fill={PAL.navy} />
       </Shade>
-      <Moon x={36} y={48} r={19} />
+      <Maan x={36} y={48} r={19} />
       <Sparkle x={58} y={28} r={6} color={PAL.yellowLight} />
       <Sparkle x={30} y={84} r={4.4} color={PAL.yellowLight} />
       {/* The chain and the ring */}
@@ -114,7 +103,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The decoration: a crescent on a thread */}
       <path d="M60 4V17" stroke={PAL.line} strokeWidth="1.4" />
-      <Moon x={58} y={25} r={8.5} />
+      <Maan x={58} y={25} r={8.5} />
       <g transform="translate(-11 -19) scale(1.18)">
         <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
         <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
@@ -156,7 +145,7 @@ export default {
     );
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
-        <Moon x={22} y={22} r={9} />
+        <Maan x={22} y={22} r={9} />
         {/* The grass */}
         <path d="M8 104Q8 66 60 62Q112 60 112 104Z" fill={PAL.leaf} />
         <path d="M84 61.6Q112 64 112 104H96Q100 78 84 61.6Z" fill={PAL.leafShade} opacity=".7" />

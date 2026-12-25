@@ -25,5 +25,5 @@ const first: Record<string, () => JSX.Element> = {
 };
 export default first;
 /** Which drawings get depth: with the first pictures, so it is not in the start file. */
-export { platen } from './platen';
+export { platen } from './platenEerste';
 export const url: string = import.meta.url;

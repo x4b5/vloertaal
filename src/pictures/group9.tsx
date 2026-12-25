@@ -1,3 +1,4 @@
+import { Maan, Munt } from './echt/vast';
 import { fietslamp } from './echt/werkplaats';
 import { lichtbundel } from './echt/werkplaats';
 import { keuken } from './echt/plekken';
@@ -15,20 +16,6 @@ import { Pose } from './poses';
 import { WritingHand } from './handwerk';
 
 /** Word pictures, group 9 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A yellow crescent moon around (x, y). */
-function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-        <path d={d} fill={PAL.yellow} />
-      </Shade>
-    </g>
-  );
-}
 
 /** Simple bike pictogram (as painted on a Dutch bike path), centred on (x, y), about 40 wide at s = 1. */
 function BikeSign({ x, y, s = 1, sy = 1, color = PAL.white, w = 3.4 }: { x: number; y: number; s?: number; sy?: number; color?: string; w?: number }) {
@@ -108,18 +95,6 @@ function Plate({ cx, cy, rx = 18, food = false }: { cx: number; cy: number; rx?:
           <ellipse cx={cx + rx * 0.22} cy={cy + 0.6} rx={rx * 0.2} ry={ry * 0.26} fill={PAL.leaf} />
         </g>
       )}
-    </g>
-  );
-}
-
-/** A gold coin, standing up and seen face-on, centred on (cx, cy). */
-function Coin({ cx, cy, r = 8 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx + r * 0.12} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      <circle cx={cx} cy={cy} r={r * 0.62} fill="none" stroke={PAL.yellowShade} strokeWidth={Math.max(1.3, r * 0.14)} />
-      <Shine d={`M${cx - r * 0.55} ${cy - r * 0.1}A${r * 0.6} ${r * 0.6} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.55}`} color={PAL.yellowShine} width={Math.max(1.6, r * 0.2)} opacity={0.9} />
     </g>
   );
 }
@@ -230,7 +205,7 @@ export default {
   'w.huisartsenpost': () => (
     <g>
       <Ground cx={58} cy={106} rx={44} ry={4} />
-      <Moon x={92} y={22} r={13} />
+      <Maan x={92} y={22} r={13} />
       <Sparkle x={72} y={14} r={4.5} color={PAL.yellowLight} />
       {/* Building */}
       <Shade color={PAL.navyShade} opacity={1} at={[98, 74, 12, 40]}>
@@ -530,18 +505,18 @@ export default {
       <Ground cx={52} cy={106} rx={30} ry={4} />
       {/* Jar */}
       <rect x="24" y="44" width="56" height="62" rx="12" fill={PAL.ice} opacity=".45" />
-      <Coin cx={38} cy={96} r={8} />
-      <Coin cx={54} cy={98} r={8} />
-      <Coin cx={68} cy={95} r={8} />
-      <Coin cx={46} cy={84} r={8} />
-      <Coin cx={61} cy={83} r={8} />
-      <Coin cx={52} cy={70} r={8} />
+      <Munt cx={38} cy={96} r={8} />
+      <Munt cx={54} cy={98} r={8} />
+      <Munt cx={68} cy={95} r={8} />
+      <Munt cx={46} cy={84} r={8} />
+      <Munt cx={61} cy={83} r={8} />
+      <Munt cx={52} cy={70} r={8} />
       <rect x="24" y="44" width="56" height="62" rx="12" fill="none" stroke={PAL.ice} strokeWidth="3" />
       {/* The open rim: the coin can go in */}
       <ellipse cx="52" cy="44" rx="27" ry="5" fill={PAL.white} stroke={PAL.ice} strokeWidth="3.4" />
       <Shine d="M30 58V92" width={4} opacity={0.8} />
       {/* Coin about to drop in */}
-      <Coin cx={58} cy={20} r={9} />
+      <Munt cx={58} cy={20} r={9} />
       {/* The coin between thumb and index finger, just before it lets go */}
       <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror arm={65} />
       <Sparkle x={98} y={64} r={7} />

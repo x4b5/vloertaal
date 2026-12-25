@@ -1,5 +1,5 @@
 import { SKIN } from './kit';
-import type { Plaat } from './platen';
+import type { Plaat } from './platenEerste';
 
 /**
  * "Echt licht" (the owner, 24 December 2026: "maak alle tekeningen iets realistischer, zodat de gebruiker ze

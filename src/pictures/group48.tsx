@@ -1,3 +1,4 @@
+import { bout } from './echt/metaal';
 import { schuifmaat } from './echt/werkplaats';
 import { passenVoor } from './echt/werkplaats';
 import { passenStuk } from './echt/werkplaats';
@@ -106,25 +107,8 @@ export default {
 
   // "de bout": the bolt — a steel bolt lying slanted: a six-sided head, a smooth neck, thread and
   // a blunt end (not a point).
-  'w.bout': () => (
-    <g transform="rotate(-35 60 60)">
-      {/* The shank and its thread */}
-      <rect x="36" y="47" width="72" height="26" rx="3" fill={PAL.mist} />
-      <rect x="36" y="64" width="72" height="9" rx="3" fill={PAL.steel} />
-      <path d="M60 47L56 73M69 47L65 73M78 47L74 73M87 47L83 73M96 47L92 73M105 48L101 73" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M40 52H52" width={3} opacity={0.7} />
-      {/* The six-sided head, seen from the side: three faces */}
-      <rect x="12" y="36" width="24" height="48" rx="4" fill={PAL.steel} />
-      <rect x="12" y="50" width="24" height="18" fill={PAL.mist} />
-      <rect x="12" y="68" width="24" height="16" rx="4" fill={PAL.slate} />
-      <rect x="12" y="68" width="24" height="6" fill={PAL.slate} />
-      <rect x="34" y="41" width="6" height="38" rx="2" fill={PAL.slate} />
-    </g>
-  ),
+  'w.bout': bout,
 
-  // "lassen": to weld — a welding torch (red handle, bent neck) on the seam between two steel plates; a
-  // blue-white star of light and sparks where it touches. On the intro card the torch comes down
-  // to the seam, then the light and the sparks.
   'w.lassen': lassen,
 
   // "de laskap": the welding helmet — a dark-blue shield for the whole face, with a small dark

@@ -1,5 +1,7 @@
+import { Munt } from '../echt/vast';
+export { Munt as Coin } from '../echt/vast';
 import type { JSX } from 'react';
-import { SKIN, Ground, PAL, Shade, Shine, r1 } from '../kit';
+import { SKIN, Ground, PAL, Shade, r1 } from '../kit';
 import { Figure } from '../bust';
 import { Pose } from '../poses';
 
@@ -59,27 +61,6 @@ export function FruitBox({ x, y, w, h, berries = true }: { x: number; y: number;
   );
 }
 
-/** A gold euro coin seen from the front, centred on (cx, cy), with its thick edge below. */
-export function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  const s = r * 0.46;
-  const ox = cx + s * 0.2;
-  const a = (55 * Math.PI) / 180;
-  const sx = r1(ox + Math.cos(a) * s);
-  const sy = Math.sin(a) * s;
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.16} r={r} fill={PAL.yellowDark} />
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={cx} cy={cy} r={r * 0.8} fill="none" stroke={PAL.yellowShade} strokeWidth={Math.max(1.4, r * 0.07)} />
-      <path d={`M${sx} ${r1(cy - sy)}A${r1(s)} ${r1(s)} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
-        fill="none" stroke={PAL.yellowDark} strokeWidth={Math.max(2.4, s * 0.34)} strokeLinecap="round" />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r1(r * 0.66)} ${r1(r * 0.66)} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.12)} opacity={0.9} />
-    </g>
-  );
-}
-
 /** A low strawberry plant on the ridge: three leaves. (x, y) is the foot, `s` the scale. */
 function FieldPlant({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
   return (
@@ -133,7 +114,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={58} cy={104} rx={50} ry={4} />
       <FruitBox x={10} y={56} w={66} h={46} />
-      <Coin cx={88} cy={78} r={22} />
+      <Munt cx={88} cy={78} r={22} />
     </g>
   ),
 

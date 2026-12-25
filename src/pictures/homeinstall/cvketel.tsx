@@ -24,7 +24,7 @@ export default {
       <rect x="28" y="10" width="64" height="78" rx="4" fill={PAL.steel} transform="translate(2.6 3)" />
       <rect x="28" y="10" width="64" height="78" rx="4" fill={PAL.paper} />
       <path d="M82 10H88Q92 10 92 14V84Q92 88 88 88H82Z" fill={PAL.paperShade} />
-      <path d="M28 72H92" stroke={PAL.mist} strokeWidth="1.6" />
+      <path d="M28 72H92" stroke={PAL.silver} strokeWidth="1.6" />
       {/* The display with the flame, and the buttons */}
       <rect x="40" y="26" width="34" height="20" rx="2" fill={PAL.slateDark} />
       <path d="M57 30Q66 38 63 42Q61 44 57 44Q52 44 51 41Q50 36 55 33Q55 37 57 38Q58 34 57 30Z" fill={PAL.orange} />

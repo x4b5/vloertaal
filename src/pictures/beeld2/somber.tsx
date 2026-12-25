@@ -26,7 +26,7 @@ export default {
     return (
       <g>
         <Bust who="jada" x={38} y={130} scale={0.86} emotion="sad" tilt={-9} bold />
-        <Calendar x={x} y={y} w={w} h={h} mark={-1} header={PAL.steel} headerShade={PAL.steelDark} />
+        <Calendar x={x} y={y} w={w} h={h} mark={-1} header={PAL.steel} />
         {Array.from({ length: 12 }, (_, i) => (
           <DayCloud key={i} x={x + 8 + (i % 4) * cw + cw / 2} y={y + 26 + Math.floor(i / 4) * ch + ch / 2} w={cw * 1.02} />
         ))}

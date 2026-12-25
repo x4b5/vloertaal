@@ -1,6 +1,7 @@
+import { Telefoon } from './echt/vast';
 import { eenPinda } from './echt/thuis';
 import { aktetas } from './echt/stoffen';
-import type { JSX, ReactNode } from 'react';
+import type { JSX } from 'react';
 import group25 from './group25';
 import { Calendar, Dots, ExclaimMark } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
@@ -15,19 +16,6 @@ import { Kop } from './leven/kop';
  * under their own word id ("be.w.*"). The emoji-to-drawing table is
  * src/content/emojiArt/batch3.ts. See docs/tekenstijl.md and ./kit.tsx.
  */
-
-/** A smartphone: dark body, its screen, the speaker slot. */
-function Phone({ x, y, w, h, screen = PAL.sky, children }: { x: number; y: number; w: number; h: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 3} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 8} width={w - 8} height={h - 16} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 6} y={y + 3} width="12" height="2.6" rx="1.3" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A simple bus seen from the side, in white, for on a ticket or a pass (about 30 x 18). */
 function BusMark({ x, y, k = 1, color = PAL.white, window = PAL.orangeShade }: { x: number; y: number; k?: number; color?: string; window?: string }) {
@@ -161,7 +149,7 @@ export default {
   // 📵 "je telefoon op het werk" (no phone at work): a phone with the round "not allowed" sign over it.
   'e.geentelefoon': () => (
     <g>
-      <Phone x={40} y={20} w={40} h={78} />
+      <Telefoon x={40} y={20} w={40} h={78} />
       <circle cx="60" cy="59" r="42" fill="none" stroke={PAL.redShade} strokeWidth="9" transform="translate(0 2.5)" />
       <circle cx="60" cy="59" r="42" fill="none" stroke={PAL.red} strokeWidth="9" />
       <path d="M31 30L89 88" stroke={PAL.red} strokeWidth="9" strokeLinecap="round" />

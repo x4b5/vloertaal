@@ -1,3 +1,4 @@
+import { snelheidsmeter, wijzer } from './echt/ambacht';
 import type { JSX } from 'react';
 import { Arrow, Dots, Tick } from './kitMeer';
 import { Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -422,26 +423,11 @@ export default {
   // On the intro card: the needle swings up from the green to the red (fast).
   'w.tempo': () => (
     <g>
-      {/* The dial: a half circle in three colours */}
-      <path d="M14 64A46 46 0 0 1 37 24L48 43A24 24 0 0 0 36 64Z" fill={PAL.leaf} />
-      <path d="M37 24A46 46 0 0 1 83 24L72 43A24 24 0 0 0 48 43Z" fill={PAL.yellow} />
-      <path d="M83 24A46 46 0 0 1 106 64H84A24 24 0 0 0 72 43Z" fill={PAL.red} />
-      <Move kind="turn" turn={-110} at={[60, 64]}>
-        <path d="M60 64L92 34" stroke={PAL.slateDark} strokeWidth="6" strokeLinecap="round" />
-      </Move>
-      <circle cx="60" cy="64" r="10" fill={PAL.paperShade} />
-      <circle cx="60" cy="64" r="6.5" fill={PAL.slateDark} />
-      {/* The scanner below */}
-      <rect x="38" y="78" width="44" height="26" rx="8" fill={PAL.yellowShade} />
-      <rect x="38" y="76" width="44" height="26" rx="8" fill={PAL.yellow} />
-      <rect x="45" y="81" width="30" height="13" rx="3" fill={PAL.slateDark} />
-      <rect x="49" y="85" width="22" height="5" rx="1.5" fill={PAL.ice} />
-      <path d="M44 104H76" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
+      {snelheidsmeter()}
+      <Move kind="turn" turn={-110} at={[60, 63]}>{wijzer()}</Move>
     </g>
   ),
 
-  // "de kas": the greenhouse (In de kas, u.kas; also the Tuinbouw sector card) — a glass house
-  // with two roof ridges, tomato plants growing inside behind the panes
   'w.kas': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={5} />

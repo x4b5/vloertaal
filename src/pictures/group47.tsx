@@ -1,3 +1,4 @@
+import { Wolk, Zon } from './echt/vast';
 import { stengel } from './echt/allerlei';
 import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
@@ -46,19 +47,6 @@ function Tomato({ x, y, r, ripe = true }: { x: number; y: number; r: number; rip
   );
 }
 
-/** A cloud with a depth edge underneath; about 89 wide and 48 tall, top-left near (16, 23). */
-function Cloud({ fill, shade, depth, shine }: { fill: string; shade: string; depth: string; shine: string }) {
-  const d = 'M38 84Q24 84 24 72Q24 60 38 60Q40 44 58 44Q74 44 78 56Q96 54 98 70Q98 84 84 84Z';
-  return (
-    <g transform="translate(-13 -32) scale(1.2)">
-      <path d={d} fill={depth} transform="translate(0 3)" />
-      <Shade color={shade} opacity={1} at={[104, 76, 20, 30]}>
-        <path d={d} fill={fill} />
-      </Shade>
-      <Shine d="M32 68Q34 63 40 62" width={3} opacity={0.7} color={shine} />
-    </g>
-  );
-}
 
 /** A rain drop, its point up, centred on (x, y). */
 function Drop({ x, y, s = 1, slant = 18 }: { x: number; y: number; s?: number; slant?: number }) {
@@ -188,26 +176,12 @@ export default {
         <Drop x={64} y={101} />
         <Drop x={88} y={101} />
       </Move>
-      <Cloud fill={PAL.mist} shade={PAL.line} depth={PAL.steel} shine={PAL.white} />
+      <Wolk x={12} y={18} w={96} h={58} fill={PAL.white} shade="#aebac3" />
     </g>
   ),
 
   // "de zon": the sun — one big yellow sun with rays, nothing else
-  'w.zon': () => (
-    <g>
-      <g stroke={PAL.orange} strokeWidth="8" strokeLinecap="round">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i * 45 * Math.PI) / 180;
-          const p = (d: number) => `${Math.round(60 + Math.cos(a) * d)} ${Math.round(60 + Math.sin(a) * d)}`;
-          return <path key={i} d={`M${p(36)}L${p(45)}`} />;
-        })}
-      </g>
-      <Shade color={PAL.orange} opacity={0.75} at={[86, 72, 18, 34]}>
-        <circle cx="60" cy="60" r="27" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M44 54Q46 44 56 41" color={PAL.yellowShine} width={4.5} opacity={0.85} />
-    </g>
-  ),
+  'w.zon': () => <Zon cx={60} cy={60} r={27} />,
 
   // "de laarzen": the boots — a pair of tall green rubber boots
   'w.laarzen': laarzen,
@@ -229,7 +203,7 @@ export default {
   // "het onweer": the thunderstorm — a dark cloud with a big yellow lightning bolt
   'w.onweer': () => (
     <g>
-      <Cloud fill="#5f6f7c" shade={PAL.slate} depth={PAL.slate} shine={PAL.mist} />
+      <Wolk x={12} y={18} w={96} h={58} fill="#6c7a86" shade={PAL.slate} />
       <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellowShade} transform="translate(2 1.5)" />
       <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellow} strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="1.5" />
     </g>

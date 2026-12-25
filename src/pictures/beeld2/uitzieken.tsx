@@ -19,7 +19,7 @@ export default {
     const cell = (i: number) => [x + 8 + (i % 4) * cw + cw / 2, y + 26 + Math.floor(i / 4) * ch + ch / 2] as const;
     return (
       <g>
-        <Calendar x={x} y={y} w={w} h={h} mark={-1} header={PAL.sky} headerShade={PAL.skyShade} />
+        <Calendar x={x} y={y} w={w} h={h} mark={-1} header={PAL.sky} />
         {[0, 1, 2, 3, 4].map((i) => {
           const [cx, cy] = cell(i);
           return <DayTick key={i} x={cx} y={cy} />;

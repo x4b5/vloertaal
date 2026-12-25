@@ -1,3 +1,4 @@
+import { Munt } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
 import { Slag } from './kitMeer';
@@ -123,17 +124,6 @@ function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?:
       <circle cx="0" cy="2" r="8" fill={PAL.red} />
       <circle cx="2.4" cy="4" r="4.6" fill={PAL.redShade} opacity=".6" />
       <path d={`M3 ${-len * 0.7}H6M3 ${-len * 0.5}H6M3 ${-len * 0.3}H6`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A coin centred on (x, y): a gold disc with a darker rim. */
-function Coin({ x, y, r = 8 }: { x: number; y: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={x} cy={y + r * 0.18} r={r} fill={PAL.yellowShade} />
-      <circle cx={x} cy={y} r={r} fill={PAL.yellow} />
-      <circle cx={x} cy={y} r={r * 0.62} fill="none" stroke={PAL.yellowShade} strokeWidth={Math.max(1.4, r * 0.16)} />
     </g>
   );
 }
@@ -541,7 +531,7 @@ export default {
       <rect x="28" y="34" width="60" height="12" rx="4" fill={PAL.slate} />
       <rect x="46" y="37" width="24" height="4.6" rx="2.3" fill={PAL.slateDark} />
       <Move kind="drop" dy={-22}>
-        <Coin x={58} y={18} r={10} />
+        <Munt x={58} y={18} r={10} />
       </Move>
       <Arrow from={[84, 14]} to={[84, 30]} color={PAL.ok} width={5} head={8} />
     </g>

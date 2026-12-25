@@ -1,5 +1,6 @@
+import { vetspuit } from '../echt/werkdingen';
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from '../kit';
+import { Ground, Hand, Move, PAL, SKIN, r1 } from '../kit';
 
 /** The depth axis of the slanted view (as in group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -47,17 +48,7 @@ export default {
         <path d={`M${NX + 3} ${NY - 2}Q${NX + 9} ${NY - 2} ${NX + 10} ${NY - 5}`} stroke={GREASE_SHADE} strokeWidth="2.4" strokeLinecap="round" fill="none" />
         <path d={`M${NX - 7} ${NY - 6}Q${NX - 6} ${NY - 8.5} ${NX - 3} ${NY - 8.5}`} stroke={PAL.yellowLight} strokeWidth="2" strokeLinecap="round" fill="none" />
       </Move>
-      {/* The barrel: base, the dark underside, the light top; the T-handle at the back */}
-      <path d="M8 26V46M8 36H14" stroke={PAL.steel} strokeWidth="4.4" strokeLinecap="round" />
-      <rect x="14" y="26" width="48" height="20" rx="3" fill={PAL.blue} />
-      <rect x="14" y="39" width="48" height="7" rx="3" fill={PAL.blueShade} />
-      <Shine d="M20 30.6H54" width={3} opacity={0.55} />
-      <rect x="12" y="24" width="5" height="24" rx="2" fill={PAL.slate} />
-      {/* The steel head, the lever in front, the pistol grip under it */}
-      <path d="M62 46H74L70 76H58Z" fill={PAL.slateDark} />
-      <path d="M76 44L84 72" stroke={PAL.steel} strokeWidth="4.4" strokeLinecap="round" />
-      <rect x="60" y="22" width="22" height="26" rx="4" fill={PAL.mist} />
-      <rect x="72" y="22" width="10" height="26" rx="3" fill={PAL.steel} />
+      {vetspuit()}
       {/* The hand round the grip and the lever */}
       <Hand pose="grip" x={56} y={67} rotate={78} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={110} mirror />
     </g>

@@ -2,7 +2,8 @@
 /*
  * Vloertaal: which shape of a flat drawing gets the depth of "Echt licht" (docs/tekenstijl.md). A phone, a
  * sheet, a clock or a cupboard turns a little away from us and gets a side: the slab is the biggest filled
- * shape of its drawing. This script finds its place among the shapes and writes src/pictures/platen.ts.
+ * shape of its drawing. This script finds its place among the shapes and writes src/pictures/platen.ts and,
+ * for the pictures of the first topics, src/pictures/platenEerste.ts.
  * Run it again after a change to one of those drawings (tests/echtLicht.test.ts fails until then).
  *
  *   npx vite --port 5173 &                      # the dev server
@@ -16,6 +17,7 @@ const { join } = require('node:path');
 const { chromium } = require('playwright');
 
 const TABLE = join(__dirname, '../src/pictures/platen.ts');
+const FIRST = join(__dirname, '../src/pictures/platenEerste.ts');
 const HASHES = join(__dirname, '../tests/fixtures/platen.json');
 const BASE = process.env.BASE || 'http://127.0.0.1:5173';
 const option = (name) => (process.argv.includes(name) ? process.argv[process.argv.indexOf(name) + 1].split(',') : []);
@@ -48,9 +50,10 @@ function slabs([x, y]) {
 
 (async () => {
   const source = readFileSync(TABLE, 'utf8');
+  const firstSource = readFileSync(FIRST, 'utf8');
   const deep = new Set(option('--deep'));
   const ids = new Set([...option('--add'), ...deep]);
-  for (const [, key, list] of source.matchAll(/^  '([^']+)': '([^']+)',$/gm)) for (const id of list.split(' ')) { ids.add(id); if (key[0] === 'd') deep.add(id); }
+  for (const [, key, list] of (source + firstSource).matchAll(/^  '([^']+)': '([^']+)',$/gm)) for (const id of list.split(' ')) { ids.add(id); if (key[0] === 'd') deep.add(id); }
   for (const id of option('--remove')) ids.delete(id);
 
   const browser = await chromium.launch();
@@ -58,6 +61,7 @@ function slabs([x, y]) {
   for (let list = [...ids]; list.length; list = list.slice(110)) parts.push(list.slice(0, 110));
   const found = {};
   const markup = {};
+  const first = new Set();
   await Promise.all(parts.map(async (part) => {
     const page = await browser.newPage();
     await page.goto(`${BASE}/?shot=pictures&ids=${part.join(',')}`);
@@ -71,17 +75,20 @@ function slabs([x, y]) {
       const art = await import('/src/pictures/index.ts');
       return Object.fromEntries(list.filter((id) => art.pictures[id] ?? pictures[id]).map((id) => [id, pictureMarkup(art.pictures[id])]));
     }, part));
+    for (const id of await page.evaluate(async () => Object.keys((await import('/src/pictures/wordsFirst.ts')).default))) first.add(id);
   }));
   await browser.close();
 
-  const rows = {};
-  for (const id of Object.keys(found).sort()) {
-    const [n, x, y] = found[id];
-    const straight = x === STEP[0] && y === STEP[1];
-    (rows[`${deep.has(id) ? 'd' : ''}${n}${straight ? '' : `,${x},${y}`}`] ??= []).push(id);
+  for (const [file, text, own] of [[TABLE, source, (id) => !first.has(id)], [FIRST, firstSource, (id) => first.has(id)]]) {
+    const rows = {};
+    for (const id of Object.keys(found).filter(own).sort()) {
+      const [n, x, y] = found[id];
+      const straight = x === STEP[0] && y === STEP[1];
+      (rows[`${deep.has(id) ? 'd' : ''}${n}${straight ? '' : `,${x},${y}`}`] ??= []).push(id);
+    }
+    const table = Object.keys(rows).map((key) => `  '${key}': '${rows[key].join(' ')}',\n`).join('');
+    writeFileSync(file, text.replace(/(const PLATEN: Record<string, string> = \{\n)[^]*?(\};)/, (_, a, b) => a + table + b));
   }
-  const table = Object.keys(rows).map((key) => `  '${key}': '${rows[key].join(' ')}',\n`).join('');
-  writeFileSync(TABLE, source.replace(/(const PLATEN: Record<string, string> = \{\n)[^]*?(\};)/, (_, a, b) => a + table + b));
   const hash = (s) => createHash('sha1').update(s).digest('hex').slice(0, 8);
   writeFileSync(HASHES, `${JSON.stringify(Object.fromEntries(Object.keys(found).sort().map((id) => [id, hash(markup[id])]))).replace(/,/g, ',\n')}\n`);
   console.log(`${Object.keys(found).length} slabs`, [...ids].filter((id) => !found[id]).join(' '));

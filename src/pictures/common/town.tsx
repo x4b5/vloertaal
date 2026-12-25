@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
 import { roodBoek } from '../echt/boek';
 import { Clock } from '../kitMeer';
@@ -23,13 +24,6 @@ const View = ({ sky, land = PAL.leaf, children }: { sky: string; land?: string; 
     <rect x="10" y="12" width="100" height="94" rx="4" fill={sky} />
     {children}
     <path d="M10 88Q40 80 64 88T110 86V102Q110 106 106 106H14Q10 106 10 102Z" fill={land} />
-  </g>
-);
-
-const Sun = ({ x, y, r = 13 }: { x: number; y: number; r?: number }) => (
-  <g strokeLinecap="round">
-    {[0, 45, 90, 135, 180, 225, 270, 315].map((a) => <path key={a} d={`M${x} ${y - r - 5}V${y - r - 11}`} stroke={PAL.yellow} strokeWidth="4" transform={`rotate(${a} ${x} ${y})`} />)}
-    <circle cx={x} cy={y} r={r} fill={PAL.yellow} />
   </g>
 );
 
@@ -66,12 +60,12 @@ const Cup = ({ x, y, children }: { x: number; y: number; children?: ReactNode })
 export default {
   // "de dag", "de middag", "de nacht": the same view with the sun low, high, and the moon.
   'w.dag': () => (
-    <View sky={PAL.ice}><Sun x={82} y={42} /><path d="M22 44Q22 36 30 36Q33 28 42 31Q52 30 52 38Q58 44 50 47H28Q22 48 22 44Z" fill={PAL.white} /><House x={44} y={94} w={44} /></View>
+    <View sky={PAL.ice}><Zon x={82} y={42} /><path d="M22 44Q22 36 30 36Q33 28 42 31Q52 30 52 38Q58 44 50 47H28Q22 48 22 44Z" fill={PAL.white} /><House x={44} y={94} w={44} /></View>
   ),
   // The clock says three: the afternoon.
   'w.middag': () => (
     <View sky={PAL.yellowShine}>
-      <Sun x={35} y={41} r={12} />
+      <Zon x={35} y={41} r={12} />
       <circle cx="78" cy="56" r="25" fill={PAL.white} stroke={PAL.orange} strokeWidth="6" />
       <path d="M78 56V39M78 56H90" stroke={PAL.slate} strokeWidth="4.6" /><circle cx="78" cy="56" r="3" fill={PAL.slate} />
     </View>
@@ -104,7 +98,7 @@ export default {
       {[[22, 100], [96, 100]].map(([x, y]) => <g key={x}><path d={`M${x} ${y}V${y - 12}`} stroke={PAL.greenShade} strokeWidth="3" /><path d={`M${x - 6} ${y - 22}L${x - 3} ${y - 18}L${x} ${y - 23}L${x + 3} ${y - 18}L${x + 6} ${y - 22}Q${x + 6} ${y - 11} ${x} ${y - 11}T${x - 6} ${y - 22}Z`} fill={PAL.red} /></g>)}
     </Season>
   ),
-  'w.zomer': () => <Season ground={PAL.leaf} crown="#3a8a45"><Sun x={98} y={24} r={10} /></Season>,
+  'w.zomer': () => <Season ground={PAL.leaf} crown="#3a8a45"><Zon x={98} y={24} r={10} /></Season>,
   'w.herfst': () => (
     <Season ground={PAL.cardShade} crown={PAL.orange}>
       {[[24, 78, PAL.orange], [94, 82, PAL.red], [36, 98, PAL.yellow], [84, 101, PAL.orange], [18, 100, PAL.red], [104, 98, PAL.yellow]].map(([x, y, c]) => <path key={x as number} d={`M${x} ${(y as number) - 6}q7 4 0 12q-7 -8 0 -12Z`} fill={c as string} transform={`rotate(${(x as number) * 3} ${x} ${y})`} />)}
@@ -114,7 +108,7 @@ export default {
   // "warm": the thermometer is high, the sun beside it.
   'w.warm': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Sun x={91} y={42} r={14} />
+      <Zon x={91} y={42} r={14} />
       <path d="M28 20A12 12 0 0 1 52 20V72A20 20 0 1 1 28 72Z" fill={PAL.white} stroke={PAL.line} strokeWidth="3" />
       <circle cx="40" cy="88" r="13" fill={PAL.red} /><path d="M40 88V28" stroke={PAL.red} strokeWidth="8" />
       <path d="M56 28H63M56 42H63M56 56H63" stroke={PAL.steel} strokeWidth="3" />
@@ -123,7 +117,7 @@ export default {
   // "droog" (memory picture): dry laundry on the line in the sun.
   'w.droog': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Sun x={96} y={22} r={9} />
+      <Zon x={96} y={22} r={9} />
       <path d="M6 42Q60 52 114 42" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
       <path d="M14 46H48V92H14Z" fill={PAL.orange} /><path d="M40 46H48V92H40Z" fill={PAL.orangeShade} /><path d="M14 80H48" stroke={PAL.orangeLight} strokeWidth="4" />
       <path d="M62 49Q74 56 86 49L106 58L99 73L94 70V104H56V70L51 73L44 58Z" fill={PAL.blueLight} transform="translate(6 0)" />

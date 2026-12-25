@@ -17,7 +17,7 @@ export default {
   // stack of gold coins and a banknote: the day the pay comes in.
   'w.betaaldag': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Calendar x={10} y={16} w={82} h={84} mark={6} header={PAL.ok} headerShade={PAL.okShade} />
+      <Calendar x={10} y={16} w={82} h={84} mark={6} header={PAL.ok} />
       {/* The banknote behind the coins */}
       <g transform="rotate(-10 92 82)">
         <rect x="70" y="70" width="40" height="24" rx="3" fill={PAL.green} />

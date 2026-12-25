@@ -1,7 +1,8 @@
+import { Telefoon } from './echt/vast';
 import { roodBoek } from './echt/boek';
 import { telefoon } from './echt/alledag';
 import { ShakeHands } from './samen';
-import type { JSX, ReactNode } from 'react';
+import type { JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
 import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
@@ -19,21 +20,6 @@ const onBust = (x: number, y: number, s: number, px: number, py: number, flip = 
   r1(x + (flip ? -1 : 1) * s * (px - 60)),
   r1(y + s * (py - 134)),
 ];
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A small landscape photo (sky, sun, hills) filling the box. */
 function MiniPhoto({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -291,17 +277,13 @@ export default {
   // dark card (docs/tekenstijl.md, 5 December 2026).
   'w.uitzetten': () => (
     <g>
-      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
-        <rect x={20.5} y={13} width={60} height={98} rx="8" />
-        <rect x={18} y={10} width={60} height={98} rx="8" />
-      </g>
-      <Phone x={18} y={10} w={60} h={98} screen={PAL.sky}>
+      <Telefoon x={18} y={10} w={60} h={98} screen={PAL.sky}>
         <Move kind="show" once>
-          <rect x={22} y={17} width={52} height={84} rx="4" fill={PAL.slateDark} />
+          <rect x={21} y={13} width={54} height={92} rx="6" fill={PAL.slateDark} />
           <path d="M38.8 46A15 15 0 1 0 57.2 46" fill="none" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
           <path d="M48 38V58" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
         </Move>
-      </Phone>
+      </Telefoon>
       <rect x={78} y={28} width={6} height={18} rx="2.5" fill={PAL.red} />
       <Move kind="from" dx={26}>
         {/* The index finger on the side button (pose "press") */}
@@ -339,9 +321,9 @@ export default {
     <g>
       {/* The phone on its own (5 December 2026: the holding hand left out, the word is the post) */}
       <Ground cx={38} cy={110} rx={22} ry={3.5} />
-      <Phone x={14} y={40} w={46} h={66}>
+      <Telefoon x={14} y={40} w={46} h={66}>
         <rect x={20} y={50} width={34} height={6} rx="3" fill={PAL.mist} />
-      </Phone>
+      </Telefoon>
       <Arrow from={[38, 70]} to={[56, 40]} color={PAL.sky} width={7} head={11} />
       <Move kind="from" dx={-30} dy={30} once>
         <g transform="rotate(8 82 34)">
@@ -375,7 +357,7 @@ export default {
     );
     return (
       <g>
-        <Phone x={24} y={6} w={72} h={108}>
+        <Telefoon x={24} y={6} w={72} h={108}>
           <rect x={28} y={13} width={64} height={20} rx="4" fill={PAL.green} />
           <circle cx={44} cy={23} r={6} fill={PAL.orange} />
           <circle cx={54} cy={23} r={6} fill={PAL.purple} />
@@ -388,7 +370,7 @@ export default {
           {avatar(38, 86, 'henk', PAL.blueLight, 'g12-ga-3')}
           <Msg x={50} y={80} w={34} h={11} />
           <Msg x={58} y={97} w={28} h={8} sent />
-        </Phone>
+        </Telefoon>
       </g>
     );
   },
@@ -401,14 +383,14 @@ export default {
       {/* The three phones first: on the intro card they come out from behind the first one */}
       {([[94, 14], [100, 50], [94, 86]] as Pt[]).map(([x, y], i) => (
         <Move key={i} kind="from" dx={-52} dy={(50 - y) * 0.7} once>
-          <rect x={x - 11} y={y - 1} width={22} height={34} rx="4" fill={PAL.slateDark} />
-          <rect x={x - 12} y={y - 3} width={22} height={34} rx="4" fill={PAL.slate} />
-          <MiniPhoto x={x - 9} y={y + 4} w={16} h={14} />
+          <Telefoon x={x - 11} y={y - 5} w={21} h={38}>
+            <MiniPhoto x={x - 9.4} y={y + 4} w={18} h={15} />
+          </Telefoon>
         </Move>
       ))}
-      <Phone x={10} y={30} w={40} h={68}>
+      <Telefoon x={10} y={30} w={40} h={68}>
         <MiniPhoto x={16} y={44} w={28} h={24} />
-      </Phone>
+      </Telefoon>
       <Arrow from={[54, 50]} to={[76, 30]} color={PAL.sky} width={6} head={10} />
       <Arrow from={[56, 64]} to={[82, 64]} color={PAL.sky} width={6} head={10} />
       <Arrow from={[54, 78]} to={[76, 98]} color={PAL.sky} width={6} head={10} />
@@ -419,12 +401,12 @@ export default {
   // and the small copy of the screen drops into the corner.
   'w.screenshot': () => (
     <g>
-      <Phone x={30} y={10} w={60} h={100}>
+      <Telefoon x={30} y={10} w={60} h={100}>
         <Msg x={38} y={24} w={30} h={10} />
         <Msg x={50} y={40} w={32} h={10} sent />
         <Msg x={38} y={56} w={26} h={10} />
         <rect x={34} y={17} width={52} height={86} rx="4" fill={PAL.white} opacity=".35" />
-      </Phone>
+      </Telefoon>
       <path
         d="M24 26V14Q24 8 30 8H40M80 8H90Q96 8 96 14V26M96 92V106Q96 112 90 112H80M40 112H30Q24 112 24 106V92"
         fill="none"

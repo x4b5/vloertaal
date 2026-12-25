@@ -1,3 +1,4 @@
+import { Munt } from '../echt/vast';
 import { PANNEN } from '../echt/huis';
 import { WIT } from '../echt/huis';
 import { Huis } from '../echt/huis';
@@ -19,18 +20,6 @@ function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; col
       d={`M${sx} ${r1(cy - sy)}A${s} ${s} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
       fill="none" stroke={color} strokeWidth={Math.max(1.8, s * 0.32)}
     />
-  );
-}
-
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r1(r * 0.66)} ${r1(r * 0.66)} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={2.2} opacity={0.9} />
-    </g>
   );
 }
 
@@ -58,8 +47,8 @@ export default {
       <CurveArrow from={[100, 48]} to={[83, 63]} bend={6} color={PAL.green} width={5.6} head={10} />
       {/* The wallet of "de portemonnee", open: the back half, the coins going in, the front half */}
       <path d="M19 74Q19 70 23 70H97Q101 70 101 74V84H19Z" fill={PAL.brown} />
-      <Coin cx={51} cy={60} r={11} />
-      <Coin cx={69} cy={62} r={11} />
+      <Munt cx={51} cy={60} r={11} />
+      <Munt cx={69} cy={62} r={11} />
       <path d="M17 81Q17 77 21 77H99Q103 77 103 81V108Q103 112 99 112H21Q17 112 17 108Z" fill={PAL.cardShade} />
       <Shade color={PAL.brown} opacity={0.45} at={[110, 104, 28, 18]}>
         <path d="M17 78Q17 74 21 74H99Q103 74 103 78V105Q103 109 99 109H21Q17 109 17 105Z" fill={PAL.cardDark} />
@@ -93,11 +82,11 @@ export default {
         <circle cx="83" cy="46" r="7" fill={PAL.white} opacity=".92" />
         <EuroSign cx={83} cy={46} s={3.7} color={PAL.orangeShade} />
       </g>
-      <Coin cx={27} cy={60} r={9} />
-      <Coin cx={92} cy={61} r={9} />
-      <Coin cx={43} cy={60} r={10} />
-      <Coin cx={59} cy={60} r={10} />
-      <Coin cx={76} cy={61} r={10} />
+      <Munt cx={27} cy={60} r={9} />
+      <Munt cx={92} cy={61} r={9} />
+      <Munt cx={43} cy={60} r={10} />
+      <Munt cx={59} cy={60} r={10} />
+      <Munt cx={76} cy={61} r={10} />
       {/* The box itself, with its lock */}
       <Shade color={PAL.blueShade} opacity={1} at={[112, 86, 16, 34]}>
         <rect x="13" y="63" width="94" height="42" rx="2.4" fill={PAL.blue} />

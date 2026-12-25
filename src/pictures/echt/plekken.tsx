@@ -1,18 +1,11 @@
 import { Move } from '../kit';
-import { prisma, stang, vel, type Punt } from './bouw';
-import { appel, melk } from './eten';
-import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
+import { vel } from './bouw';
+import { kist } from './kantine';
+import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** Places, built in space: a factory, a city, a kitchen, the canteen's table, stairs; and the tape gun on its box. */
 
-/** A block from (x, y, z), `l` long, `b` deep and `h` high: its near side, its right side, its top. */
-function kist(p: Teken, r: Plek, [x, y, z]: Punt, l: number, b: number, h: number, kleur: string, zijde?: string): void {
-  const [a, c] = [r(x, y, z + h), r(x, y, z)];
-  vel(p, r, [[x, y, z + h], [x + l, y, z + h], [x + l, y + b, z + h], [x, y + b, z + h]], tint(kleur, 0.4));
-  vel(p, r, [[x + l, y, z], [x + l, y + b, z], [x + l, y + b, z + h], [x + l, y, z + h]], tint(kleur, -0.42));
-  vel(p, r, [[x, y, z], [x + l, y, z], [x + l, y, z + h], [x, y, z + h]], zijde ?? p.lin(a[0], a[1], c[0], c[1], [0, tint(kleur, 0.16)], [0.5, kleur], [1, tint(kleur, -0.2)]));
-}
 const raam = (p: Teken, x: number, y: number, w: number, h: number, n = 2) => {
   p.p(blok(x - 4, y - 4, w + 8, h + 8, 1), '#f3f5f6').p(blok(x, y, w, h), p.lin(x, y, x + w, y + h, [0, '#cfe9f6'], [0.5, '#7fb4cf'], [1, '#3e6e88'])).p(`M${x} ${y + h}V${y + h * 0.4}L${x + w * 0.6} ${y}H${x + w * 0.9}L${x} ${y + h}Z`, '#ffffff', { o: 0.3 });
   for (let i = 1; i < n; i++) p.l(`M${x + (w * i) / n} ${y}V${y + h}`, '#f3f5f6', 4);
@@ -135,40 +128,6 @@ export const keuken = teken('keuken', (p) => {
   const [gx, gy] = r(404, 66, 194);
   p.g(`translate(${gx} ${gy})`, () => p.p('M-30 6C-34 -14 -22 -28 -8 -26C2 -38 22 -28 24 -12C28 -2 22 8 12 9Z', p.lin(-30, -30, 24, 10, [0, '#a5d36c'], [0.6, '#4f8a35'], [1, '#2b5520'])).l('M-6 6C-6 -8 -4 -16 0 -24M-6 4C-14 -4 -18 -10 -20 -18M-4 2C6 -4 12 -8 18 -10', '#d7efae', 2.2));
 });
-
-/** The canteen: a tray on the table with a sandwich, an apple and a carton of milk. */
-const kantineBlad = teken('kantine', (p) => {
-  const r = kijk(440, 230, 200, { hoek: 26, neer: 20, ver: 1700 }, [4, 476, 452]);
-  const [mx, my] = r(220, 115, 0);
-  p.grond(mx, my + 6, 220, 40, 0.34);
-  for (const [x, y] of [[40, 200], [400, 200], [40, 30], [400, 30]] as const) stang(p, r, [[x, y, 0], [x, y, 170]], 15, '#6b767e');
-  kist(p, r, [0, 0, 170], 440, 230, 16, '#c4935f');
-  p.op(bovenop(r, 186.5), () => { for (let i = 0; i < 9; i++) p.l(`M6 ${18 + i * 25}C120 ${10 + i * 25} 280 ${28 + i * 25} 434 ${16 + i * 25}`, '#8a5a2c', 1.8, { o: 0.4 }); p.p(blok(46, 32, 346, 172, 24), '#2a1606', { o: 0.28 }); });
-  // The tray with its rim
-  p.op(bovenop(r, 194), () => p.p(blok(40, 24, 346, 172, 26), '#1f5f8f'));
-  p.op(bovenop(r, 200), () => p.p(blok(40, 24, 346, 172, 26), '#6db4e4').p(blok(52, 34, 322, 152, 18), p.lin(52, 34, 374, 186, [0, '#3f8fc7'], [1, '#2a6fa3'])));
-  // The plate with half a sandwich standing on its long side
-  p.op(bovenop(r, 201), () => p.e(140, 104, 84, 62, '#1b4c70', { o: 0.45 }));
-  p.op(bovenop(r, 206), () => p.e(138, 100, 84, 62, p.lin(60, 40, 220, 160, [0, '#ffffff'], [1, '#d3dce1'])).e(138, 100, 58, 42, 'none', { stroke: '#c3cdd3', sw: 2.4 }));
-  const driehoek = (y0: number, y1: number, k: string, z = 0) => prisma(p, r, [[78 - z, 208], [138, 312 + z], [200 + z, 208]], y0, y1, k);
-  driehoek(128, 146, '#c98f4e');
-  driehoek(116, 128, '#6fb23c', 5);
-  driehoek(108, 116, '#d5463a', 1);
-  driehoek(98, 108, '#f2c33a', 4);
-  driehoek(74, 98, '#c98f4e');
-  p.op(zij(r, 312, 74), () => p.p('M89 98L138 14L189 98Z', '#f7e3bd').l('M112 84L118 78M136 60L142 66M150 86L158 82M132 90L138 86M140 38L144 44', '#d9b67c', 4));
-  const [x, y] = r(270, 60, 202);
-  p.g(`translate(${x} ${y})`, () => p.e(4, 0, 40, 9, '#0c2f49', { o: 0.4 }));
-  const [a, b] = r(330, 124, 202);
-  p.g(`translate(${a} ${b})`, () => p.e(6, 2, 44, 10, '#0c2f49', { o: 0.4 }));
-});
-export const kantine = () => (
-  <>
-    {kantineBlad()}
-    <g transform="translate(76.400 25.600) scale(.31)">{melk()}</g>
-    <g transform="translate(55 33) scale(.24)">{appel()}</g>
-  </>
-);
 
 /** Stairs of three steps, the middle one yellow. */
 export const treden = teken('treden', (p) => {
