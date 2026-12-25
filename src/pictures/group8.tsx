@@ -1,3 +1,5 @@
+import { hangslotDicht } from './echt/dagelijks';
+import { lockers } from './echt/slotronde2';
 import { dweilemmerLeeg, mopdraden } from './echt/restjes';
 import { haarnet } from './echt/lijfdingen';
 import { flesBlauw, flesGeel } from './echt/gieten';
@@ -379,35 +381,12 @@ const pictures: Record<string, () => JSX.Element> = {
   ),
 
   // "het kluisje": the locker — a row of staff lockers, the middle one locked with a padlock
-  'w.kluisje': () => {
-    const locker = (x: number, lock: boolean) => (
-      <g key={x}>
-        <rect x={x} y="16" width="30" height="88" rx="4" fill={PAL.sky} />
-        <rect x={x + 24} y="16" width="6" height="88" rx="3" fill={PAL.skyShade} />
-        <path d={`M${x + 7} 26H${x + 21}M${x + 7} 31H${x + 21}M${x + 7} 36H${x + 21}`} stroke={PAL.skyShade} strokeWidth="2.2" strokeLinecap="round" />
-        <rect x={x + 18} y="54" width="5" height="16" rx="2.5" fill={PAL.slate} />
-        {lock && (
-          <g>
-            <path d={`M${x + 15} 72V66A5.5 5.5 0 0 1 ${x + 26} 66V72`} fill="none" stroke={PAL.steel} strokeWidth="3.4" />
-            <rect x={x + 11} y="70" width="19" height="16" rx="4" fill={PAL.yellow} />
-            <rect x={x + 24} y="70" width="6" height="16" rx="3" fill={PAL.yellowShade} />
-            <circle cx={x + 19} cy="77" r="2.2" fill={PAL.slate} />
-            <rect x={x + 18} y="77" width="2.4" height="5" rx="1" fill={PAL.slate} />
-          </g>
-        )}
-      </g>
-    );
-    return (
-      <g>
-        <Ground cx={60} cy={106} rx={50} ry={4} />
-        <rect x="12" y="12" width="96" height="94" rx="6" fill={PAL.skyShade} />
-        {locker(14, false)}
-        {locker(45, true)}
-        {locker(76, false)}
-        <Shine d="M18 22V44" opacity={0.5} />
-      </g>
-    );
-  },
+  'w.kluisje': () => (
+    <g>
+      {lockers()}
+      <g transform="translate(66.5 62) scale(.22)">{hangslotDicht()}</g>
+    </g>
+  ),
 
   // "de rookplek": the smoking area — an outdoor bench next to a standing ashtray with a smoking cigarette
   // On the intro card the smoke rises from the cigarette: it dissolves as it rises, then comes again (the owner, 30 November 2026).

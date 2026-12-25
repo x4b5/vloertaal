@@ -30,7 +30,7 @@ const PLATEN: Record<string, string> = {
   '0,0.99,-0.32': 'be.w.doorbetalen w.aanmaning w.boete w.herkansing w.notitieboekje w.verdacht',
   '1,1.01,-0.25': 'e.kaartje',
   '0,0.98,-0.34': 'w.advertentie w.picklijst',
-  'd3': 'w.aed w.kast w.laadpaal w.postvak w.radio w.vulopening',
+  'd3': 'w.aed w.kast w.laadpaal w.postvak w.radio',
   '0,1.01,-0.25': 'w.afvalpas w.bankrekening w.kaartje w.klantenkaart',
   'd0': 'w.automatisch w.brandmeldcentrale w.prikklok w.sleutelkast',
   '243,0.9,-0.4': 'w.avond',
@@ -38,7 +38,7 @@ const PLATEN: Record<string, string> = {
   '0,1.01,-0.45': 'w.bedrag',
   'd2': 'w.bewaren w.compleet w.cvketel w.droger w.koelvak w.koffieautomaat w.muziek w.oplegger w.stoplicht w.vaatwasser w.wasmachine zg.temooi',
   '0,0.98,-0.35': 'w.bezoekerspasje w.boodschappenlijstje w.ontvangstbewijs w.recept zg.zwartwit',
-  'd1': 'w.bibliotheek w.kluisje w.koelcel w.lift w.minibar w.schap w.vriescel w.zekering',
+  'd1': 'w.bibliotheek w.koelcel w.minibar w.schap w.zekering',
   '0,0.92,-0.49': 'w.bijlage w.contract w.lening',
   'd4': 'w.camera w.caravan w.ehbodoos w.kilo w.oven w.veiligheidskast',
   '0,1,-0.28': 'w.envelop w.roosterapp w.zorgverzekering',
@@ -63,7 +63,6 @@ const PLATEN: Record<string, string> = {
   '1,0.9,-0.52': 'w.schoolapp',
   '0,0.99,-0.3': 'w.tegoedbon',
   '0,0.9,-0.52': 'w.verslag',
-  'd5': 'w.verwarming',
   '1,0.92,-0.49': 'w.werkorder',
 };
 

@@ -1,3 +1,4 @@
+import { ijzelweg } from './slotronde2';
 import { Sparkle, Move, PAL } from '../kit';
 import { autoWeg, verhuiswagen } from './achterkant';
 import { Uitsnede } from './gezicht';
@@ -123,12 +124,7 @@ export const overnachten = () => (
 /** Icy roads: a car from behind, turned across the shining road, with its tracks. */
 export const gladheid = () => (
   <g>
-    <path d="M2 112L46 20H74L118 112Z" fill="#eef5f9" />
-    <path d="M12 112L52 20H68L108 112Z" fill="#6f7c85" />
-    <path d="M18 112L42 58Q60 52 80 58L102 112Z" fill="#bfe3f3" opacity=".9" />
-    <path d="M51 42L55 28H65L69 42Q60 46 51 42Z" fill="#bfe3f3" opacity=".8" />
-    <path d="M28 104L40 78M86 84L96 104M57 36L59 31" stroke="#ffffff" strokeWidth="2.6" strokeLinecap="round" />
-    <path d="M40 112Q50 104 44 97Q40 91 46 86M76 112Q84 104 78 97Q74 91 78 86" fill="none" stroke="#3d4a52" strokeWidth="3.4" strokeLinecap="round" opacity=".7" />
+    {ijzelweg()}
     <g transform="translate(61 64) rotate(-10) scale(.56) translate(-60 -66)">{autoWeg()}</g>
   </g>
 );

@@ -1,3 +1,4 @@
+import { schaap } from '../echt/slotronde2';
 import { feestkleed } from '../echt/dagding';
 import { moskee } from '../echt/zalen';
 import { kerk } from '../echt/kratten';
@@ -5,7 +6,7 @@ import { legeTafel } from '../echt/fabriek';
 import { Zon } from '../echt/vast';
 import { Maan } from '../echt/vast';
 import type { JSX } from 'react';
-import { Sparkle, Ground, PAL, Shade, Shine } from '../kit';
+import { Sparkle, PAL, Shade, Shine } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
@@ -93,14 +94,6 @@ export default {
   // "het offerfeest": the Feast of the Sacrifice (Eid al-Adha) — a calm white sheep stands in the grass;
   // behind it, a family table laid with a big pot and bowls, and a small crescent in the sky.
   'w.offerfeest': () => {
-    const fleece = (
-      <>
-        <ellipse cx="62" cy="80" rx="29" ry="16" />
-        {[[40, 70, 8], [52, 65, 8.5], [65, 64, 8.5], [78, 66, 8], [88, 74, 7], [86, 87, 7], [40, 88, 7]].map(([x, y, r]) => (
-          <circle key={`${x}-${y}`} cx={x} cy={y} r={r} />
-        ))}
-      </>
-    );
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Maan x={22} y={22} r={9} />
@@ -116,23 +109,7 @@ export default {
         <path d="M84 26.5H90" stroke={PAL.clayShade} strokeWidth="2.6" />
         <path d="M71 38Q71 33.5 75 33.5Q79 33.5 79 38Z" fill={PAL.sky} />
         <path d="M95 38Q95 33.5 99 33.5Q103 33.5 103 38Z" fill={PAL.sky} />
-        <Ground cx={60} cy={104} rx={34} ry={4} />
-        {/* The legs */}
-        <g stroke={PAL.steelDark} strokeWidth="5.4">
-          <path d="M45 92V102M55 94V103M73 94V103M82 92V102" />
-        </g>
-        {/* The fleece: white with a grey rim, so it reads on both cards */}
-        <g fill={PAL.mist} stroke={PAL.mist} strokeWidth="3">{fleece}</g>
-        <Shade color={PAL.paperShade} opacity={1} at={[84, 94, 30, 16]}>
-          <g fill={PAL.white}>{fleece}</g>
-        </Shade>
-        {/* The head (dark face, facing left), with an ear and a tuft of fleece */}
-        <path d="M37 69L44 64L46 70L39 74Z" fill={PAL.slate} />
-        <ellipse cx="30" cy="76" rx="9" ry="12.5" transform="rotate(32 30 76)" fill={PAL.steelDark} />
-        <ellipse cx="24" cy="84" rx="5" ry="3.6" transform="rotate(32 24 84)" fill={PAL.slate} />
-        <circle cx="35" cy="64" r="5.4" fill={PAL.white} stroke={PAL.mist} strokeWidth="2" paintOrder="stroke" />
-        <path d="M27 73.5Q29.5 75.5 32 73.8" fill="none" stroke={PAL.ink} strokeWidth="1.8" />
-        <Shine d="M46 64Q52 59 58 59.5" width={3} opacity={0.9} />
+        {schaap()}
       </g>
     );
   },

@@ -1,3 +1,4 @@
+import { wervelwind } from '../echt/slotronde2';
 import { Blad } from '../zitten';
 import { noodtas } from '../echt/spulletjes';
 import { uitslaandeVlam } from '../echt/achter';
@@ -79,12 +80,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       {/* The whirlwind: one funnel, with the wind round it */}
-      <path d="M54 12Q82 4 112 12Q113 28 100 44Q96 58 92 70Q92 84 84 100Q80 104 79 98Q82 84 77 70Q76 56 64 42Q52 28 54 12Z" fill={PAL.steel} />
-      <path d="M112 12Q113 28 100 44Q96 58 92 70Q92 84 84 100Q88 80 86 66Q90 46 100 28Q104 20 112 12Z" fill={PAL.steelDark} />
-      <path d="M57 22Q78 31 102 23M66 38Q80 45 94 39M74 54Q83 59 91 54M78 69Q84 73 89 70M81 83H86" fill="none" stroke={PAL.mist} strokeWidth="3.6" />
+      {wervelwind()}
       <g transform="rotate(-15 26 106)"><House x={34} y={106} w={44} /></g>
-      <path d="M92 106V88L98 92L104 84L112 90V106Z" fill={PAL.clay} />
-      <path d="M44 26L62 12L70 30Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><rect x="96" y="66" width="12" height="6" rx="1" transform="rotate(28 102 69)" fill={PAL.woodShade} /><rect x="52" y="60" width="13" height="5" rx="1" transform="rotate(-30 58 62)" fill={PAL.wood} />
     </g>
   ),
 
