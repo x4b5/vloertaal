@@ -1,3 +1,4 @@
+import { melkkarton } from './echt/werkdingen';
 import { hangslotDicht } from './echt/dagelijks';
 import { onderdeel } from './echt/dagelijks';
 import type { JSX } from 'react';
@@ -51,13 +52,7 @@ export default {
   // (one day marked) in front of it.
   'w.houdbaarheidsdatum': () => (
     <g>
-      <Ground cx={56} cy={106} rx={40} ry={4} />
-      <rect x="32" y="12" width="36" height="12" rx="2" fill={PAL.paperShade} />
-      <path d="M20 40L32 22H68L80 40Z" fill={PAL.mist} />
-      <Shade color={PAL.paperShade} opacity={1} at={[82, 72, 12, 40]}>
-        <rect x="20" y="40" width="60" height="66" rx="3" fill={PAL.paper} />
-      </Shade>
-      <rect x="20" y="52" width="60" height="18" fill={PAL.sky} />
+      {melkkarton()}
       <Calendar x={60} y={62} w={44} h={42} mark={6} />
     </g>
   ),

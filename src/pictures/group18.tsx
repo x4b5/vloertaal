@@ -1,3 +1,4 @@
+import { fabriekBlauw, fabriekGroen } from './echt/werkdingen';
 import { kantine } from './echt/plekken';
 import { Fingers } from './samen';
 import type { JSX } from 'react';
@@ -13,22 +14,6 @@ import { stukken } from './echt/textiel';
  * worker (l.agency). The words of one lesson are shown side by side in a choice, so each picture
  * has its own main shape and colour. See docs/tekenstijl.md and ./kit.tsx.
  */
-
-/** A small factory: a body with a saw-tooth roof and a chimney, bottom-left (x, y), `w` wide. */
-function Factory({ x, y, w, color, shade }: { x: number; y: number; w: number; color: string; shade: string }) {
-  const h = w * 0.62;
-  const t = w / 3;
-  const roof = `M${x} ${y - h}L${x + t} ${y - h - 8}V${y - h}L${x + 2 * t} ${y - h - 8}V${y - h}L${x + w} ${y - h - 8}V${y}H${x}Z`;
-  return (
-    <g strokeLinejoin="round">
-      <rect x={x + w - 9} y={y - h - 18} width="6" height="14" rx="1.5" fill={PAL.slate} />
-      <Shade color={shade} opacity={1} at={[x + w + 4, y - h / 2, w * 0.28, h * 1.4]}>
-        <path d={roof} fill={color} stroke={color} strokeWidth="1.5" />
-      </Shade>
-      <rect x={x + w * 0.38} y={y - h * 0.5} width={w * 0.24} height={h * 0.5} rx="1.5" fill={PAL.slateDark} />
-    </g>
-  );
-}
 
 /**
  * The building of "de ingang" and "de uitgang" (./group51.tsx): a clay front with a flat roof, two
@@ -263,8 +248,8 @@ export default {
   // "de uitzendkracht": the temp worker — a worker under an arrow from one company to the next
   'w.uitzendkracht': () => (
     <g>
-      <Factory x={8} y={46} w={30} color={PAL.blue} shade={PAL.blueShade} />
-      <Factory x={82} y={46} w={30} color={PAL.green} shade={PAL.greenShade} />
+      {fabriekBlauw()}
+      {fabriekGroen()}
       <CurveArrow from={[30, 22]} to={[90, 22]} bend={12} color={PAL.orange} width={6} head={11} />
       <Bust who="bram" x={60} y={122} scale={0.78} expr="pleased" bold />
     </g>
