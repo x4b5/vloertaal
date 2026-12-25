@@ -58,13 +58,6 @@ const PLANE_BODY = 'M20 62H100Q106 62 106 68V86H12V70Q12 62 20 62Z';
 /** The plane's rear handle: a wooden grip leaning back, with a rounded horn on top. */
 const PLANE_TOTE = 'M26 63Q24 50 19 40Q16 31 24 29.5Q32 28 34 36Q37 50 46 63Z';
 
-/** The carpenter's hammer's head: a slim bar, a wedge-shaped pen at the top, the face at the bottom. */
-const HAMMER_HEAD = 'M27 72V40L31 27H37L41 40V72Z';
-const HAMMER_FACE = 'M25.5 70H42.5Q44.5 70 44.5 72V80Q44.5 82 42.5 82H25.5Q23.5 82 23.5 80V72Q23.5 70 25.5 70Z';
-
-/** The hammer's handle, through the head's middle, a little wider at its end. */
-const HAMMER_HANDLE = 'M34 50.5H104Q108 50.5 108 55V57Q108 61.5 104 61.5H34Z';
-
 /** The mallet's big wooden head: a block with slightly rounded corners. */
 const MALLET_HEAD = 'M30 22H90Q95 22 95 27V51Q95 56 90 56H30Q25 56 25 51V27Q25 22 30 22Z';
 

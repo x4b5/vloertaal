@@ -8,7 +8,7 @@ export default {
   // "het hoofdgerecht": the main course — a big white plate, full: a piece of meat, golden potatoes and green
   // broccoli; under it three dots for the three courses, the middle one filled orange.
   'w.hoofdgerecht': () => (
-    <g strokeLinejoin="round">
+    <g className="pic-glad" strokeLinejoin="round">
       <Ground cx={60} cy={94} rx={50} ry={4} />
       {/* The plate */}
       <ellipse cx="60" cy="66" rx="52" ry="26" fill={PAL.paperShade} transform="translate(0 4)" />

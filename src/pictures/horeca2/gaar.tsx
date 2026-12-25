@@ -10,7 +10,7 @@ export default {
   // golden fat rim, steam rising from it, and a green tick: it is done.
   // On the intro card the steam rises from the meat: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.gaar': () => (
-    <g strokeLinejoin="round">
+    <g className="pic-glad" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={50} ry={5} />
       {/* The plate */}
       <ellipse cx="60" cy="78" rx="52" ry="24" fill={PAL.paperShade} transform="translate(0 4)" />

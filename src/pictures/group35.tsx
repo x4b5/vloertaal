@@ -1,4 +1,4 @@
-import { alarmbel } from './echt/dagelijks';
+import { alarmbel } from './echt/eerste';
 import { trap } from './echt/eerste';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';

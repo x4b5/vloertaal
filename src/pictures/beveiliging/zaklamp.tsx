@@ -1,6 +1,5 @@
 import { zaklamp } from '../echt/dagelijks';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de zaklamp": the torch, the flashlight — a big dark torch, slightly slanted: a ribbed grip with a

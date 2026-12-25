@@ -6,7 +6,7 @@ export default {
   // things inside (a bottle, a box), and a big magnifying glass looking into it. On the intro card the
   // glass moves across the opening: three rounds (looking through the bag).
   'w.tassencontrole': () => (
-    <g strokeLinejoin="round">
+    <g className="pic-glad" strokeLinejoin="round">
       <Ground cx={52} cy={105} rx={40} ry={4} />
       {/* The strap */}
       <path d="M22 66Q20 22 52 20Q84 22 82 66" fill="none" stroke={PAL.brown} strokeWidth="5" strokeLinecap="round" />

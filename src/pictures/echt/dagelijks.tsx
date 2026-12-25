@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, rond, teken, tint, type Plane, type Teken } from './teken';
 
@@ -6,8 +7,8 @@ import { blok, rond, teken, tint, type Plane, type Teken } from './teken';
 const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number): string => p.lin(x1, y1, x2, y2, [0, '#f3f6f7'], [0.22, '#b9c3c9'], [0.45, '#8a969e'], [0.62, '#dbe1e4'], [0.8, '#7b8790'], [1, '#48535b']);
 const hout = (p: Teken, x1: number, y1: number, x2: number, y2: number): string => p.lin(x1, y1, x2, y2, [0, '#c98f55'], [0.25, '#efc48e'], [0.55, '#c78a4e'], [1, '#7c4a20']);
 
-export const hamer = teken('klauwhamer', (p) => {
-  p.grond(238, 424, 200, 20, 0.26);
+const hamerGrond = teken('klauwhamergrond', (p) => { p.grond(238, 424, 200, 20, 0.26); });
+const hamerZelf = teken('klauwhamer', (p) => {
   p.g('rotate(52 240 240)', () => {
     // The hickory handle: thin at its neck, full in the grip, a knob at the end
     const steel = 'M221 120H259C257 170 254 206 256 244C259 290 270 330 270 384C270 420 266 446 258 456C250 462 230 462 222 456C214 446 210 420 210 384C210 330 221 290 224 244C226 206 223 170 221 120Z';
@@ -23,6 +24,9 @@ export const hamer = teken('klauwhamer', (p) => {
     p.p('M226 66H254L252 74H228Z', '#8a5526').l('M240 66V74', '#e9eef0', 4);
   });
 });
+
+/** It strikes about its grip. */
+export const hamer = () => <>{hamerGrond()}<Move kind="turn" turn={35} at={[18, 93]}>{hamerZelf()}</Move></>;
 
 export const oorkap = teken('oorkappen', (p) => {
   p.grond(240, 436, 170, 18, 0.24);
@@ -110,13 +114,16 @@ export const onderdeel = teken('tandwiel', (p) => {
   p.grond(262, 438, 170, 20);
   tandwiel(p, 224, 232, 194, 16, 0.06);
 });
-export const tandje = teken('tandje', (p) => {
+const tandjeWiel = teken('tandje', (p) => {
   tandwiel(p, 372, 134, 86, 11, 0.2);
   tandwiel(p, 196, 282, 166, 16, -1.98, 0);
+});
+const losTandje = teken('tandjelos', (p) => {
   // The new tooth, on its way to the gap
   p.g('translate(104 60) rotate(-24)', () => p.p('M-19 34L-12 -20Q0 -28 12 -20L19 34Z', p.lin(-18, -20, 18, 34, [0, '#ffc27a'], [0.5, '#f07a1c'], [1, '#a84a06'])).p('M12 -20L20 -14L27 36L19 34Z', '#8c3d05'));
   p.l('M52 70L64 96M158 24L166 52', '#f2781c', 10);
 });
+export const tandje = () => <>{tandjeWiel()}<Move kind="from" dy={-14}>{losTandje()}</Move></>;
 
 export const wekker = teken('wekker', (p) => {
   p.grond(240, 446, 150, 16);
@@ -142,19 +149,6 @@ export const wekker = teken('wekker', (p) => {
   p.p('M140 246C152 206 186 178 224 172C190 196 166 230 158 274C146 270 138 258 140 246Z', '#ffffff', { o: 0.5 });
   // It rings
   p.l('M54 74C40 92 32 112 30 134M20 58C4 82 -2 106 0 132', '#d6453a', 11, { t: 'translate(10 0)' }).l('M54 74C40 92 32 112 30 134M20 58C4 82 -2 106 0 132', '#d6453a', 11, { t: 'translate(470 0) scale(-1 1)' });
-});
-
-export const alarmbel = teken('alarmbel', (p) => {
-  // A fire bell on the wall: the round gong, the clapper under it, the cable up
-  p.l('M240 0V60', '#1f272c', 14).l('M237 0V60', '#69757d', 4);
-  p.p('M184 40H296C304 40 308 46 308 54V110H172V54C172 46 176 40 184 40Z', p.lin(172, 40, 308, 110, [0, '#6b767e'], [0.5, '#39434b'], [1, '#161c20']));
-  p.e(246, 246, 158, 158, '#5f110b').e(240, 238, 158, 158, p.lin(120, 100, 360, 380, [0, '#ff9585'], [0.25, '#dd4a3e'], [0.7, '#a8271d'], [1, '#64110b']));
-  for (const [s, a, b] of [[140, '#7d1a13', '#f0705f'], [134, '#ee6b5b', '#8f2018'], [92, '#8c1f17', '#f58373'], [86, '#ea5b4c', '#a32a20']] as const) p.e(240, 238, s, s, p.lin(240 - s, 238 - s, 240 + s, 238 + s, [0, a], [1, b]));
-  p.gloed(186, 172, 60, 40, '#fff2ea', 0.85, 'rotate(-42 186 172)').gloed(300, 320, 80, 50, '#4a0a05', 0.4, 'rotate(-42 300 320)');
-  p.e(240, 238, 26, 26, staal(p, 214, 212, 266, 264)).p('M228 226L252 250M252 226L228 250', 'none').l('M229 238H251', '#39434b', 6);
-  // The clapper with its motion
-  p.l('M330 372L352 404', '#39434b', 14).e(358, 414, 22, 22, staal(p, 338, 394, 378, 434));
-  p.l('M54 170C38 214 38 262 54 306M16 146C-6 206 -6 272 16 330', '#d6453a', 14, { t: 'translate(10 0)' }).l('M54 170C38 214 38 262 54 306M16 146C-6 206 -6 272 16 330', '#d6453a', 14, { t: 'translate(470 0) scale(-1 1)' });
 });
 
 /** The cutlery: a fork, a knife and a spoon of one steel. */
@@ -264,8 +258,8 @@ function hangslot(p: Teken, open: boolean): void {
 export const hangslotDicht = teken('hangslotdicht', (p) => hangslot(p, false));
 export const hangslotOpen = teken('hangslotopen', (p) => hangslot(p, true));
 
-export const ontstopper = teken('ontstopper', (p) => {
-  p.grond(240, 424, 178, 24);
+const ontstopperGrond = teken('ontstoppergrond', (p) => { p.grond(240, 424, 178, 24); });
+const ontstopperZelf = teken('ontstopper', (p) => {
   p.p('M224 58C224 46 256 46 256 58L260 268H220Z', hout(p, 220, 0, 260, 0)).l('M234 70L232 262M246 66L248 262', '#6d3d17', 2.4, { o: 0.45 }).e(240, 56, 16, 7, '#f0cb98');
   // The rubber cup: a neck, the bell and the lip that spreads on the floor
   const kap = 'M212 252C212 244 268 244 268 252L272 280C320 290 356 326 366 374C378 382 392 390 396 404C398 420 82 420 84 404C88 390 102 382 114 374C124 326 160 290 208 280Z';
@@ -275,8 +269,12 @@ export const ontstopper = teken('ontstopper', (p) => {
   p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
-export const zaklamp = teken('staaflamp', (p) => {
+export const ontstopper = () => <>{ontstopperGrond()}<Move kind="from" dy={-12}>{ontstopperZelf()}</Move></>;
+
+const straal = teken('staaflampstraal', (p) => {
   p.p('M330 196L480 96V384L330 284Z', p.lin(330, 0, 480, 0, [0, '#ffe27a', 0.95], [0.5, '#ffeeb0', 0.55], [1, '#fff6d2', 0]));
+});
+const staaflamp = teken('staaflamp', (p) => {
   p.grond(180, 408, 170, 18, 0.3);
   // The barrel with its grip, the head that widens, the lens
   p.p('M34 208C26 212 24 268 34 272H58V208Z', p.lin(0, 208, 0, 272, [0, '#6e7a82'], [0.3, '#39444c'], [1, '#0f1417']));
@@ -289,13 +287,16 @@ export const zaklamp = teken('staaflamp', (p) => {
   p.p('M240 184C250 178 272 178 280 184L276 196H244Z', '#c2382c').l('M248 185H270', '#f79a8c', 3);
 });
 
+export const zaklamp = () => <><Move kind="show" once>{straal()}</Move>{staaflamp()}</>;
+
 /** A tape measure: the shell with its rubber grip, the tape with its hook. */
-export const rolmaat = teken('rolmaat', (p) => {
-  p.grond(230, 420, 218, 22);
+const lint = teken('rolmaatlint', (p) => {
   p.p('M242 356L440 356L446 386L250 392Z', p.lin(0, 356, 0, 392, [0, '#ffe487'], [0.4, '#f3c02c'], [1, '#b98106'])).l('M250 390L446 385', '#7f5703', 4);
   for (let i = 0; i < 19; i++) p.l(`M${268 + i * 9} 357V${i % 5 ? 367 : 378}`, '#241c0c', i % 5 ? 1.8 : 2.8, { cap: 'butt' });
   for (const [s, x] of [['1', 304], ['2', 349], ['3', 394]] as const) p.text(x + 12, 384, 17, s, '#241c0c');
   p.p('M436 342H450C454 342 456 346 456 350V404C456 408 450 410 446 406L440 394H434Z', staal(p, 434, 342, 456, 408)).e(443, 366, 3, 3, '#4b565e');
+});
+const rolmaathuis = teken('rolmaat', (p) => {
   const huis = 'M92 126C140 112 220 112 262 134C300 154 316 190 314 236L306 372C304 390 296 398 280 398H78C58 398 48 388 48 368V190C48 156 62 134 92 126Z';
   p.p(huis, '#5a3d03', { t: 'translate(14 5)' });
   p.v(huis, p.lin(48, 116, 314, 398, [0, '#ffe796'], [0.3, '#f4bf28'], [0.7, '#d2960f'], [1, '#8f6004']), () => {
@@ -306,6 +307,9 @@ export const rolmaat = teken('rolmaat', (p) => {
   p.e(204, 246, 70, 70, '#8c5f05').e(202, 244, 66, 66, p.lin(150, 190, 254, 298, [0, '#49545c'], [0.5, '#252e34'], [1, '#101518'])).e(202, 244, 52, 52, p.lin(160, 200, 244, 288, [0, '#f7d04d'], [1, '#c58c0b'])).text(202, 262, 48, '5m', '#241c0c');
   p.p('M126 118C140 104 178 104 192 116L188 128C172 120 146 120 132 128Z', '#c2382c').l('M138 114C152 108 170 108 182 114', '#f79a8c', 3.4);
 });
+
+const rolmaatGrond = teken('rolmaatgrond', (p) => { p.grond(230, 420, 218, 22); });
+export const rolmaat = () => <>{rolmaatGrond()}<Move kind="from" dx={-32} once>{lint()}</Move>{rolmaathuis()}</>;
 
 /** A broom: the turned handle, the wooden head, bristles that spread. */
 export const bezem = teken('straatbezem', (p) => {

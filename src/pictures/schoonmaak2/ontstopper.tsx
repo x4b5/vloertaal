@@ -1,6 +1,5 @@
 import { ontstopper } from '../echt/dagelijks';
 import type { JSX } from 'react';
-import { Motion, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de ontstopper": the plunger — a red rubber cup on a long wooden handle, pressed down on a drain in

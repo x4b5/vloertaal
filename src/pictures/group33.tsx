@@ -12,23 +12,6 @@ import { Ground, PAL, Shade, Shine } from './kit';
  * where a drawing would be complex or could be mistaken for another word in the same lesson).
  */
 
-/** The outline of a cog: `teeth` square teeth around (cx, cy). */
-function cogPath(cx: number, cy: number, outer: number, inner: number, teeth: number): string {
-  const pts: string[] = [];
-  const step = (Math.PI * 2) / teeth;
-  for (let k = 0; k < teeth; k++) {
-    const a = k * step - Math.PI / 2;
-    const corners = [
-      [a - step * 0.25, inner],
-      [a - step * 0.17, outer],
-      [a + step * 0.17, outer],
-      [a + step * 0.25, inner],
-    ] as const;
-    for (const [ang, r] of corners) pts.push(`${(cx + Math.cos(ang) * r).toFixed(1)} ${(cy + Math.sin(ang) * r).toFixed(1)}`);
-  }
-  return `M${pts.join('L')}Z`;
-}
-
 export default {
   // "de deur": the door — a plain green door, closed, in its frame, with a yellow handle.
   // (The word's id is "bijzonderheid": the word became "de deur", the id stayed.)

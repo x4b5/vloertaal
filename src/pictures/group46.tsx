@@ -1,4 +1,3 @@
-import { Fingers } from './samen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';

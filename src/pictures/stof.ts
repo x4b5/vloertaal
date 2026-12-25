@@ -53,6 +53,7 @@ const metaal = (hex: string): string => maak(`licht-metaal-${hex.slice(1)}`, 'li
 const messing = (hex: string): string => maak(`licht-messing-${hex.slice(1)}`, 'linearGradient', { x1: 0.15, y1: 0, x2: 0.7, y2: 1 },
   stops([[0, '#f1d98c'], [0.22, '#fff3c4'], [0.42, hex], [0.75, '#8d6a1a'], [1, '#c09a3c']]));
 
+/** Not on a dog or a steak of the same brown: those stand in a `pic-glad`. */
 const HOUT = new Set(['#b98a57', '#946a3f']);
 /** The grain of wood: long uneven lines and a knot, lying or standing with the plank. */
 const nerf = (staand: boolean): string => maak(`nerf-${staand ? 'staand' : 'liggend'}`, 'pattern', { width: 46, height: 17, patternUnits: 'userSpaceOnUse', ...(staand ? { patternTransform: 'rotate(90)' } : {}) },
@@ -81,7 +82,7 @@ zetMeer((g, slab) => {
     }
     if (METAAL.has(fill)) el.setAttribute('fill', metaal(fill));
     else if (fill === '#c9a23a') el.setAttribute('fill', messing(fill));
-    else if (HOUT.has(fill)) {
+    else if (HOUT.has(fill) && !el.closest('.pic-glad')) {
       let box: DOMRect | undefined;
       try { box = el.getBBox(); } catch { /* not on the page */ }
       if (box && Math.max(box.width, box.height) > 14 && Math.min(box.width, box.height) > 2.4) {
