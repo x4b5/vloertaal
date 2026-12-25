@@ -1,12 +1,19 @@
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import IMAGES from '../src/content/wordImages.json';
 import { LEARN } from '../src/content/learn';
 import { langPage, LANG_PAGES } from '../src/lib/langPages';
-import { LEARN_PAGES, learnFaq, learnPage, learnPath, WORD_PAGES, wordsPage, wordsPath } from '../src/lib/learnPages';
+import { LEARN_PAGES, learnFaq, learnPage, learnPath, pictureWords, WORD_PAGES, wordsPage, wordsPath } from '../src/lib/learnPages';
 import { SECTOR_PAGES, sectorPage } from '../src/lib/sectorPages';
 import { sitemap } from '../src/lib/sitemap';
 import { TOPIC_PAGES, topicPage } from '../src/lib/topicPages';
 import { unitFromSearch } from '../src/lib/unitLink';
+import { SITE_CSS } from '../src/lib/plainPage';
+import { PAGE_TIPS, tipPage, tipsIndexPage } from '../src/lib/tipPages';
+import { SAY_JS_FILE, useRecordings, wordImage } from '../src/lib/wordMedia';
 import { WORD_TOPICS } from '../src/lib/wordTopics';
+
+useRecordings(JSON.parse(readFileSync('public/audio-el/voices.json', 'utf8')));
 
 /* Learn or improve Dutch, in every help language (docs/seo-plan.md, 23 December 2026). */
 
@@ -93,10 +100,56 @@ describe('the word lists', () => {
   it('show the Dutch beside the translation, not the English', () => {
     const health = WORD_TOPICS.find((t) => t.slug === 'health')!;
     const pl = wordsPage('pl', health);
-    expect(pl).toContain('<td><span lang="nl" dir="ltr">de apotheek</span></td><td>apteka</td>');
+    expect(pl).toMatch(/<strong><span lang="nl" dir="ltr">de apotheek<\/span>.*<\/strong><br \/>apteka<\/p>/);
     expect(pl).not.toContain('the pharmacy');
     expect(wordsPage('en', health)).toContain('the pharmacy');
     expect(wordsPage('ar', health)).toContain('<html lang="ar" dir="rtl">');
+  });
+});
+
+describe('the pictures and the sound of the word lists', () => {
+  const health = WORD_TOPICS.find((t) => t.slug === 'health')!;
+  const files = (html: string, re: RegExp) => [...html.matchAll(re)].map((m) => `public${m[1]}`);
+
+  it('names each picture in the words of the page, and every picture and recording is there', () => {
+    const missing = new Set<string>();
+    for (const t of WORD_TOPICS) {
+      const html = wordsPage('ar', t);
+      for (const f of [...files(html, /<img src="([^"?]+)\?v=\d+" alt="[^"]+ – [^"]+"/g), ...files(html, /data-say="([^"?]+)\?v=\d+"/g)]) if (!existsSync(f)) missing.add(f);
+    }
+    expect([...missing]).toEqual([]);
+    const pl = wordsPage('pl', health);
+    expect(pl).toContain('alt="de apotheek – apteka"');
+    expect(pl).toMatch(/data-say="\/audio-el\/ariel\/[^"]+" aria-label="[^"]+: de apotheek"/);
+    expect(pl).toContain(`<script src="/${SAY_JS_FILE.fileName}" defer></script>`);
+    // Only the word lists have the script.
+    expect(learnPage('pl')).not.toContain(SAY_JS_FILE.fileName);
+  });
+
+  it('has no picture nobody asks for, and leaves a new word without one', () => {
+    const list = Object.values(IMAGES);
+    expect(new Set(list).size).toBe(list.length);
+    expect(readdirSync('public/woorden').sort()).toEqual(list.map((s) => `${s}.webp`).sort());
+    // (A new word may still wait for scripts/icons/make-woorden.cjs; most have their picture.)
+    expect(pictureWords().filter((w) => wordImage(w)).length).toBeGreaterThan(pictureWords().length * 0.9);
+    expect(wordImage({ id: 'w.bestaat-niet' })).toBeUndefined();
+  });
+});
+
+describe('what search results and chat apps show', () => {
+  it.each(LANG_PAGES)('$code: a share picture in the language, and a tip names the country', ({ code }) => {
+    const own = `https://vloertaal.nl/delen/${code}.png`;
+    expect(existsSync(`public/delen/${code}.png`)).toBe(true);
+    const tip = PAGE_TIPS[0];
+    for (const html of [langPage(code), learnPage(code), tipPage(code, tip), wordsPage(code, WORD_TOPICS[0])]) expect(html).toContain(`property="og:image" content="${own}`);
+    expect(LEARN[code].hereNl).not.toBe('');
+    expect(title(tipPage(code, tip))).toContain(` – ${LEARN[code].hereNl}`);
+    expect(title(tipsIndexPage(code))).toContain(LEARN[code].hereNl);
+  });
+
+  it('keeps the Dutch share picture on the Dutch pages', () => {
+    for (const html of [learnPage('nl'), sectorPage('construction')]) expect(html).toContain('content="https://vloertaal.nl/og-image.png');
+    expect(SITE_CSS.source).toContain('ul.cards');
   });
 });
 
