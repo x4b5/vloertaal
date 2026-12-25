@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { teachingLessons, units } from '../src/content/curriculum';
 import { buildLesson } from '../src/lib/exercises';
+import { createRng } from '../src/lib/random';
 import { addDays, applyReview, dailyLesson, dailyWordIds, seedCards, type Cards } from '../src/lib/spaced';
 
 /** G4 b3: today's review brings back all the sentences and chats of a lesson, not only its first. */
@@ -49,74 +50,50 @@ describe('Herhaal vandaag rotates sentences and chats', () => {
     const completed: Record<string, unknown> = {};
     for (const u of units.slice(0, 16)) for (const l of u.lessons) completed[l.id] = 1;
     const done = teachingLessons.filter((l) => completed[l.id]);
-    let cards = seedCards(completed, '2026-09-01');
-    let today = '2026-10-15';
-    const sentences = new Set<string>();
-    const chats = new Set<string>();
-    const chatsBy42 = new Set<string>();
-    const sentencesBy42 = new Set<string>();
-    // 84 days: the chat comes from the lesson with the weakest words, so chats come back more
-    // slowly than sentences (one a day); by then nearly all of them have.
-    for (let d = 0; d < 84; d++) {
-      if (d === 42) {
-        for (const c of chats) chatsBy42.add(c);
-        for (const x of sentences) sentencesBy42.add(x);
-      }
-      const ids = dailyWordIds(cards, today);
-      if (ids.length) {
-        const l = dailyLesson(ids, cards, today);
-        for (const s of l.sentences) sentences.add(s.id);
-        for (const c of l.dialogues ?? []) chats.add(c.reply.id);
-        // About one in six wrong.
-        cards = applyReview(cards, Object.fromEntries(ids.map((id, k) => [id, k % 6 !== 0])), today);
-      }
-      today = addDays(today, 1);
-    }
+    const share = { s42: 0, c42: 0, s84: 0, c84: 0 };
+    const later = done.flatMap((l) => l.sentences.slice(1));
     const allSentences = done.reduce((a, l) => a + l.sentences.length, 0);
     const allChats = done.reduce((a, l) => a + (l.dialogues?.length ?? 0), 0);
-    // Before: only the first sentence of each lesson (37 of 111).
-    // Half of today's words are the weak ones since 4 November 2026 (lib/spaced.ts dailyWordIds):
-    // their lessons give the sentences and the chat more often, so in the first 6 weeks fewer
-    // other lessons do (47% of the sentences instead of 64%; after 12 weeks 81% as before, and
-    // 84% of the chats instead of 89%). Each limit is a little under the new number.
-    // Before: only the first sentence of each lesson (37 of 111). 4 November 2026: with l.alarm in
-    // Safety (6 words, 3 sentences and a chat more in the first 16 units) 74 of 135 by 6 weeks
-    // (without it 84 of 132), but 122 of 135 by 12 weeks (without it 108 of 132): more words
-    // share the daily places, so the first weeks spread over more lessons. With another pattern
-    // of mistakes (one in four wrong) 6 weeks bring 58.5% with it and 59.1% without.
-    // 5 November 2026: "Goed communiceren" (u.communicate, 5 lessons, 15 sentences) comes right
-    // after Samenwerken, so it is one of the first 16 units: 65 of 153 by 6 weeks (42.5%), 111 of
-    // 153 by 12 weeks (72.5%), chats 35 and 46 of 51. The same effect as l.alarm: more lessons
-    // share the daily places in the first weeks. The limit is a little under.
-    // 23 November 2026: with the four new lessons of "Als het misgaat" and "Tijd en rooster" (12
-    // sentences more in the first 16 units) 38% by 6 weeks: the limit is 0.35.
-    // 4 December 2026: two lessons more in "Uitdrukkingen en gezegden" and one in "Slimme
-    // hulpmiddelen" (9 sentences more in the first 16 units): 34% by 6 weeks, so the limit is 0.3
-    // (the same effect: more lessons share the daily places in the first weeks).
-    expect(sentencesBy42.size / allSentences).toBeGreaterThan(0.3);
-    // Both together (weak words first and l.alarm): 76% of the sentences by 12 weeks. Weak words
-    // take half the places, so the sentences of the lessons that went well come back later.
-    // 23 November 2026: "Als het misgaat" and "Tijd en rooster" (both in the first 16 units) got two
-    // lessons each (12 sentences more): 64% by 12 weeks, so the limit is 0.6.
-    // 27 November 2026: "Een formulier invullen" (l.forms) in "Getallen en gegevens", one of the first
-    // 16 units (3 sentences more): 58% by 12 weeks, so the limit is 0.55 (lowered; the same effect).
-    // 12 December 2026: "Lichaamstaal" and "Gebaren op de werkvloer" in "Goed communiceren", one of
-    // the first 16 units (6 sentences more): 54% by 12 weeks, so the limit is 0.5 (the same effect).
-    expect(sentences.size / allSentences).toBeGreaterThan(0.5);
-    // After 6 weeks more than half of the chats came back (a weak lesson keeps the chat to itself:
-    // with "Klanken" in the first 16 units 58%), after 12 weeks nearly all.
-    // 5 December 2026: "Veiligheid" at five lessons and a fourth lesson in "Klanken" (three chats more
-    // in the first 16 units): 54% by 6 weeks, so the limit is 0.5 (the same effect).
-    expect(chatsBy42.size / allChats).toBeGreaterThan(0.5);
-    // One chat a day: more lessons in the first 16 units means more chats to share the 84 days
-    // (30 October 2026: with "Getallen en gegevens" and l.permit, 44 chats, 39 of them back; since
-    // 4 November 2026, with the weak words first, 37). 23 November 2026: with the four new lessons of
-    // "Als het misgaat" and "Tijd en rooster" (four chats more) exactly 80%: the limit is 0.75.
-    // 5 December 2026: "Veiligheid" at five lessons (l.lift, l.nearmiss: two chats more in the first
-    // 16 units) 73.5% by 12 weeks, so the limit is 0.7 (the same effect: more chats share the days).
-    expect(chats.size / allChats).toBeGreaterThan(0.7);
-    // Second and third sentences of lessons come back too.
-    const later = done.flatMap((l) => l.sentences.slice(1)).filter((s) => sentencesBy42.has(s.id));
-    expect(later.length).toBeGreaterThan(30);
+    const seeds = [1, 2, 3, 4, 5, 6];
+    for (const seed of seeds) {
+      const rng = createRng(seed);
+      let cards = seedCards(completed, '2026-09-01');
+      let today = '2026-10-15';
+      const sentences = new Set<string>();
+      const chats = new Set<string>();
+      // 84 days: the chat comes from the lesson with the weakest words, so chats come back more
+      // slowly than sentences (one a day).
+      for (let d = 0; d < 84; d++) {
+        if (d === 42) {
+          share.s42 += sentences.size / allSentences / seeds.length;
+          share.c42 += chats.size / allChats / seeds.length;
+          expect(later.filter((s) => sentences.has(s.id)).length).toBeGreaterThan(30);
+        }
+        const ids = dailyWordIds(cards, today);
+        if (ids.length) {
+          const l = dailyLesson(ids, cards, today);
+          for (const s of l.sentences) sentences.add(s.id);
+          for (const c of l.dialogues ?? []) chats.add(c.reply.id);
+          // About one in six wrong.
+          cards = applyReview(cards, Object.fromEntries(ids.map((id) => [id, rng() > 1 / 6])), today);
+        }
+        today = addDays(today, 1);
+      }
+      share.s84 += sentences.size / allSentences / seeds.length;
+      share.c84 += chats.size / allChats / seeds.length;
+    }
+    // Before 18 October 2026: only the first sentence of each lesson. More lessons in the first 16
+    // units means more sentences and chats to share the days, and since 4 November 2026 the weak
+    // words take half the places, so the lessons that went well come back later.
+    // 25 December 2026: 8 words a day instead of 10. The mistakes are random now (six learners):
+    // they were always the 1st and the 7th word, 2 of 10 but also 2 of 8, and the same lessons kept
+    // the chat (20% of the chats by 6 weeks). With random mistakes, 10 words a day against 8:
+    // sentences 31% and 30% by 6 weeks, 49% and 51% by 12; chats 45% and 40%, then 68% and 67%.
+    // (The sentences with a card of their own come back by their card, not counted here.)
+    // Each limit is a little under the new number.
+    expect(share.s42).toBeGreaterThan(0.27);
+    expect(share.s84).toBeGreaterThan(0.47);
+    expect(share.c42).toBeGreaterThan(0.36);
+    expect(share.c84).toBeGreaterThan(0.62);
   });
 });

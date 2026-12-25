@@ -19,6 +19,8 @@ registerPack(nlPack);
 registerPack(plPack);
 const words = units.slice(0, 3).flatMap((u) => u.lessons).flatMap((l) => l.words);
 const review = (n: number) => dailyLesson(words.slice(0, n).map((w) => w.id));
+/** A review with two sentence cards due. */
+const dueReview = (n: number) => dailyLesson([...words.slice(0, n).map((w) => w.id), ...units[0].lessons[0].sentences.slice(0, 2).map((x) => x.id)]);
 const steps = (n: number) => buildLesson(review(n), { review: true, seed: 2 });
 const isWord = (k: string) => ['meaning', 'dutch', 'listen', 'type'].includes(k);
 const html = (n: number, at: number, breather = true) => renderToStaticMarkup(createElement(LessonPlayer, {
@@ -26,13 +28,14 @@ const html = (n: number, at: number, breather = true) => renderToStaticMarkup(cr
 }));
 
 describe('the rest halfway "Herhaal vandaag" (src/lib/breather.ts)', () => {
-  it('comes after the last word, with every word before it', () => {
+  it('comes after the words and the sentences to build, with all of them before it', () => {
     for (const n of [4, 6, 8, DAILY_MAX]) {
       const list = steps(n);
       const rest = breatherIn(list)!;
       expect(rest, `${n} words`).not.toBeNull();
       expect(list.slice(rest.at).some((e) => isWord(e.kind))).toBe(false);
-      expect(isWord(list[rest.at - 1].kind)).toBe(true);
+      expect(list[rest.at - 1].kind).toBe('build');
+      expect(list.slice(rest.at).some((e) => e.kind === 'build')).toBe(false);
       expect(new Set(list.slice(0, rest.at).flatMap((e) => ('word' in e ? [e.word.id] : []))).size).toBe(n);
       expect(list.length - rest.at).toBeGreaterThanOrEqual(BREATHER_REST_MIN);
     }
@@ -45,10 +48,18 @@ describe('the rest halfway "Herhaal vandaag" (src/lib/breather.ts)', () => {
     expect(breatherIn([])).toBeNull();
   });
 
-  it('the words take about as long as the home card says', () => {
-    for (const n of [4, 7, DAILY_MAX]) {
-      const list = steps(n);
-      expect(stepsMinutes(list.slice(0, breatherIn(list)!.at)), `${n} words`).toBe(BREATHER_MINUTES);
+  it('two sentences that are due are built before the rest, also with speaking and the ear training', () => {
+    const list = buildLesson(dueReview(DAILY_MAX), { review: true, seed: 2, speak: true });
+    const rest = breatherIn(list)!;
+    expect(list.slice(0, rest.at).filter((e) => e.kind === 'build')).toHaveLength(2);
+    expect(list.slice(rest.at).some((e) => e.kind === 'build')).toBe(false);
+    expect(list.slice(0, rest.at).some((e) => e.kind === 'match' || e.kind === 'chat')).toBe(false);
+  });
+
+  it('the words and the sentences take about as long as the home card says', () => {
+    for (const n of [4, 6, DAILY_MAX]) {
+      const list = buildLesson(dueReview(n), { review: true, seed: 2 });
+      expect(Math.abs(stepsMinutes(list.slice(0, breatherIn(list)!.at)) - BREATHER_MINUTES), `${n} words`).toBeLessThanOrEqual(n === DAILY_MAX ? 0 : 1);
     }
     expect(breatherLikely(DAILY_MAX)).toBe(true);
     expect(breatherLikely(1)).toBe(false);
