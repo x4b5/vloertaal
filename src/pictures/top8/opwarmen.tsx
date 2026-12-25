@@ -1,3 +1,4 @@
+import { muts, vorstraam } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { MokInHanden } from '../handen';
@@ -14,22 +15,11 @@ export default {
   'w.opwarmen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The frosted window behind her */}
-      <rect x="10" y="12" width="46" height="46" rx="3" fill={PAL.mist} />
-      <rect x="14" y="16" width="38" height="38" rx="1.6" fill={PAL.ice} />
-      <path d="M14 22Q22 18 26 16H14ZM52 48Q44 52 40 54H52ZM14 54Q18 46 24 54Z" fill={PAL.white} opacity=".9" />
-      <path d="M33 16V54M14 35H52" stroke={PAL.mist} strokeWidth="3" />
-      <path d="M23 25V33M19 29H27M20.2 26.2L25.8 31.8M25.8 26.2L20.2 31.8" stroke={PAL.white} strokeWidth="1.6" />
+      {vorstraam()}
       {/* Jada in her thermal jacket, the warm mug between both hands, the arms from her shoulders */}
       <Bust who="jada" x={62} y={120} scale={0.76} expr="pleased" bare trui={[PAL.navyLight, PAL.navy]} />
       <MokInHanden x={62} y={107} s={0.9} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navy]} color={[PAL.orange, PAL.orangeShade]} elbow={[30, 17]} />
-      <g transform="translate(62 93) scale(1.2) translate(-70 -76)">
-      {/* The knitted hat */}
-      <path d="M53 40Q53 18 70 18Q87 18 87 40Z" fill={PAL.red} />
-      <path d="M77 20Q87 24 87 40H78Z" fill={PAL.redShade} />
-      <rect x="51" y="36" width="38" height="8" rx="3.5" fill={PAL.redShade} />
-      <path d="M58 37V43M64 37V43M70 37V43M76 37V43M82 37V43" stroke={PAL.red} strokeWidth="1.6" />
-      <circle cx="70" cy="16" r="5" fill={PAL.redLight} />
-      </g>
+      <g transform="translate(-6 4.4)">{muts()}</g>
       {/* The steam from the drink */}
       <Move kind="rise" dy={14}>
         <path d={`${steam(96, 84)}${steam(105, 82)}`} fill="none" stroke={PAL.line} strokeWidth="3" />

@@ -1,3 +1,4 @@
+import { burenBank, burenhuis } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Arrow } from '../kitMeer';
@@ -135,16 +136,10 @@ export default {
   // "de buren": the neighbours — two houses side by side; from both windows a person waves to the other.
   'w.buren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <path d="M8 46L33 18L60 46Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M60 46L87 18L112 46Z" fill={PAL.clayShade} />
-      <rect x="11" y="45" width="49" height="61" fill={PAL.clayLight} /><rect x="60" y="45" width="49" height="61" fill={PAL.yellowShine} />
-      <rect x="15" y="50" width="38" height="32" fill={PAL.white} /><rect x="18" y="53" width="32" height="28" fill={PAL.ice} />
-      <rect x="67" y="50" width="38" height="32" fill={PAL.white} /><rect x="70" y="53" width="32" height="28" fill={PAL.ice} />
+      {burenhuis()}
       <Bust who="bram" bare trui={[PAL.red, PAL.redShade]} x={31} y={82} scale={0.32} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 48, y: 70, rotate: 10, scale: 0.27, elbow: [47, 80] }]} />
       <Bust who="jada" x={89} y={82} scale={0.32} expr="joy" bold flip reach={[{ side: 'l', pose: 'open', x: 72, y: 70, rotate: -10, scale: 0.27, mirror: true, elbow: [73, 80] }]} />
-      <rect x="13" y="81" width="42" height="5" fill={PAL.white} /><rect x="65" y="81" width="42" height="5" fill={PAL.white} />
-      <rect x="42" y="88" width="13" height="18" fill={PAL.green} /><rect x="65" y="88" width="13" height="18" fill={PAL.blue} />
-      <path d="M60 45V106" stroke={PAL.clayShade} strokeWidth="2.4" />
+      {burenBank()}
     </g>
   ),
 
