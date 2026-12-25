@@ -17,9 +17,11 @@ export function Handje({ at, dir, skin, shade, grip = false, flip = false }: { a
       {/* Pointing down: the wrist at 0, the thumb to the front (+x) */}
       {grip ? (
         <>
-          <path d="M-2 -1.6H2.1C2.4 -.2 3.6 .8 3.8 2.6C4 4.8 2.8 6.4 .6 6.5C-1.8 6.6 -3.1 5.2 -3 3C-2.9 1.4 -2.2 .2 -2 -1.6Z" fill={skin} />
-          <path className="pic-fine" d="M-2.6 3.6H.6M-2.2 5.1H.6" stroke={shade} strokeWidth=".6" strokeLinecap="round" />
-          <path d="M2.2 .2C3.6 .8 3.9 2.4 3 3.4C2.2 4.2 .8 4 .4 3.2" fill="none" stroke={shade} strokeWidth=".8" strokeLinecap="round" />
+          {/* The back of the hand, the four fingers closed under the knuckles, the thumb along the front */}
+          <path d="M-2.3 -1.8H2.3C2.5 0 3.3 .8 3.5 2.4L3.6 5Q3.4 6.8 2.1 6.7Q1.5 7.6 .4 7.2Q-.5 7.7 -1.3 7Q-2.6 7 -3 5.6L-3.2 2.8C-3.1 1.2 -2.4 .2 -2.3 -1.8Z" fill={skin} />
+          <path className="pic-fine" d="M1.9 6.4V4.7M.3 6.9V4.7M-1.4 6.7L-1.5 4.7" stroke={shade} strokeWidth=".6" strokeLinecap="round" />
+          <path d="M1.8 .2C3.7 .2 4.9 1.5 4.8 3.3C4.7 5 3.8 5.9 2.9 5.5C2.1 5.1 2.5 4.2 2.6 3.5C2.6 2.7 2 2.2 1.2 2Z" fill={skin} />
+          <path className="pic-fine" d="M2.9 5.5C2.1 5.1 2.5 4.2 2.6 3.5C2.6 2.7 2 2.2 1.2 2" fill="none" stroke={shade} strokeWidth=".6" strokeLinecap="round" />
         </>
       ) : (
         <>
@@ -266,6 +268,11 @@ export function Armsgat({ near, far, top, shade, strap }: { near: boolean; far: 
 }
 
 export const skinOf = (who: CharacterId | 'stranger') => SKIN[who === 'stranger' ? 'henk' : who];
-export const Hoofd = ({ size = 0.32, tilt = 0, children }: { size?: number; tilt?: number; children: ReactNode }) => (
+/**
+ * The head's size on a whole figure (the owner, 25 December 2026: "of het hoofd niet te groot is ten opzichte van
+ * de rest. Maar wel iets groter"): the body is between five and six heads tall; a real one is seven to eight.
+ */
+export const HOOFD = 0.295;
+export const Hoofd = ({ size = HOOFD, tilt = 0, children }: { size?: number; tilt?: number; children: ReactNode }) => (
   <g transform={`${tilt ? `rotate(${r1(tilt)} 0 -76.4) ` : ''}translate(0 -76.4) scale(${size}) translate(-60 -96)`}>{children}</g>
 );

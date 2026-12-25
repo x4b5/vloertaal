@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Handshake } from './handen';
+import { Greep } from './greep';
 import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
@@ -73,13 +73,13 @@ export default {
       {/* Bram bends to her, so his arm keeps its own length */}
       <Pose who="bram" x={97} y={65.4} s={1.04} left lean={24} expr="pleased" gaze={[1, 0.8]}
         near={[[6.6, 21], [4.4, 40.6]]} far={[[-4, 21.4], [-9.6, 39.6]]} farFoot={4}
-        nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
+        hand={false} nearArm={[[27, -9], [35.4, 1]]} farArm={[[-4, -21], [-9, -9]]} />
       <Move kind="turn" turn={-3} at={[28, 108]} once>
         <Pose who="amina" x={28} y={104.6} lean={-3} tilt={4} s={1} expr="neutral" gaze={[1, -1]} thighFront
           far={[[15, 0], [30, 3.4]]} farFoot={-62} near={[[15.6, -15.4], [19.4, 3]]}
-          farArm={[[-14.6, -13], [-16.4, 0.6]]} nearArm={[[17, -20.4], [22, -28.4]]} />
-        {/* Their hands clasped: the kit's handshake, turned up the line from her elbow to his hand */}
-        <Handshake x={53.4} y={71.4} s={0.33} rotate={-46} left={SKIN.amina} right={SKIN.bram} leftSleeve={[PAL.greenShade, '#2a5e38']} rightSleeve={[PAL.blue, PAL.blueShade]} />
+          farArm={[[-14.6, -13], [-16.4, 0.6]]} hand={false} nearArm={[[17, -20.4], [22, -28.4]]} />
+        {/* Their hands hold each other, from her wrist to his */}
+        <Greep from={[50.6, 76.6]} to={[60.4, 66.6]} left={SKIN.amina} right={SKIN.bram} />
       </Move>
     </g>
   ),

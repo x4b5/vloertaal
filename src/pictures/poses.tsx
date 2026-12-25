@@ -53,6 +53,8 @@ export type PoseProps = {
   /** The near arm: elbow and hand (default: hanging along the torso). */
   nearArm?: PoseLimb;
   farArm?: PoseLimb;
+  /** Off: the near arm ends at the cuff, for hands drawn there (`Greep`). */
+  hand?: boolean;
   /** The shoes' turn about the ankle, in degrees (+ toe down). */
   nearFoot?: number;
   farFoot?: number;
@@ -81,7 +83,7 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
@@ -96,7 +98,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
   const bare = who === 'jada' && !clothes;
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={far || hand} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.

@@ -4,7 +4,7 @@ import type { Expr } from '../components/Faces';
 import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
-import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
 export { BUST_HANG, type Reach } from './bustBody';
@@ -114,7 +114,7 @@ const WERK: FigureClothes = [PAL.orange, PAL.orangeShade, PAL.steelDark, PAL.sla
  * positive; the shoulders are at (±10, -73)). `children` are drawn in the same units between the
  * body and the near arm, so a carried box sits in the hands.
  */
-export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = who === 'stranger' ? 'neutral' : 'pleased', emotion, gaze = [1, 0], clothes, wear, head, headSize = 0.32, hand = true, werk = false, trui, open = false, children }: {
+export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = who === 'stranger' ? 'neutral' : 'pleased', emotion, gaze = [1, 0], clothes, wear, head, headSize = HOOFD, hand = true, werk = false, trui, open = false, children }: {
   /** A cast member, or 'stranger' (the man in the suit of StrangerBust). */
   who: CharacterId | 'stranger'; x: number; y: number; s?: number; step?: number; left?: boolean;
   near?: FigureArm; far?: FigureArm; expr?: Expr;
