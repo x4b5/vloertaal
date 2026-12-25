@@ -14,7 +14,7 @@ export default {
       <Arrow from={[80, 100]} to={[112, 100]} color={PAL.sky} width={7} head={12} />
       <Move kind="from" dx={-30} once>
         {/* The visitor (Amina), a step behind, in her purple jacket */}
-        <Figure who="amina" x={25} y={104} s={0.92} step={0.7} near={[[14.6, -59.6], [6, -53]]} clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.steelDark, PAL.slate]}
+        <Figure who="amina" x={25} y={104} s={0.92} step={0.7} near={[[14.6, -59.6], [6, -53]]} clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, '#5d6a76', PAL.slate]}
           wear={<><rect x="-6" y="-68" width="8" height="10" rx="1.6" fill={PAL.white} /><rect x="-6" y="-68" width="8" height="4" rx="1.6" fill={PAL.orange} /></>}>
           {/* Her folder in the crook of her arm: both hands are her own (the owner, 23 December 2026:
               "vreemd dat ze de handen vasthouden") */}

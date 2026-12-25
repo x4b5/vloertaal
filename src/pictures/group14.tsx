@@ -313,7 +313,7 @@ export default {
       <path d="M33 47Q32 38 40 37Q36.6 41 38 48L45 98H39Z" fill={PAL.greenShade} />
       <rect x="42" y="80" width="43" height="12" rx="3" fill={PAL.green} />
       <Pose who="henk" x={60} y={78} s={1.1} expr="pleased" thighFront
-        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, PAL.steelDark, PAL.slate]}
+        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, '#5d6a76', PAL.slate]}
         wear={<>
           <path d="M-3.6 -77.4L2.4 -62L7 -77.4Z" fill={PAL.paper} />
           <path d="M-3.6 -77.4L2.4 -62L7 -77.4M2.4 -62V-44" fill="none" stroke={PAL.clayShade} strokeWidth="1.6" />

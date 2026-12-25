@@ -177,7 +177,7 @@ export const gordelslot = teken('gordelslot', (p) => {
 /** One sore red spot of an allergy, round (0, 0) of the box × 4: it sits in a `translate`. */
 export const vlekje = teken('vlekje', (p) => {
   p.gloed(0, 0, 17, 15, '#d8402f', 0.8);
-  for (const [x, y, r] of [[-3, -2, 5], [6, 3, 3.6], [-6, 6, 3], [4, -7, 2.8]]) p.e(x!, y!, r!, r! * 0.9, p.rad(x! - 1, y! - 1.4, r! * 1.3, r! * 1.2, [0, '#f58a78'], [0.6, '#cf3e32'], [1, '#a8241c']));
+  for (const [x, y, r] of [[-3, -2, 5], [6, 3, 3.6], [-6, 6, 3], [4, -7, 2.8]]) p.e(x!, y!, r!, r! * 0.8, '#c4362b', { o: 0.62 });
 });
 /** A tongue of fire out of a roof. */
 export const uitslaandeVlam = teken('uitslaandevlam', (p) => {

@@ -16,7 +16,7 @@ export default {
       {/* The hand slipping the can in, from above */}
       <Move kind="from" dy={-24} once>
         <g transform="translate(24.4 6) scale(.92)">{blikje()}</g>
-        <Hand pose="hold" x={80} y={30} rotate={180} scale={0.84} skin={SKIN.bram} sleeve={[PAL.steel, PAL.slate]} arm={71} />
+        <Hand pose="hold" x={80} y={30} rotate={180} scale={0.84} skin={SKIN.bram} sleeve={['#8a96a1', PAL.slate]} arm={71} />
       </Move>
       {tasVoor()}
     </g>

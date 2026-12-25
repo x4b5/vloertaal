@@ -30,7 +30,7 @@ import { Hand, PAL, SKIN, r1, type Pt } from './kit';
 const CLOTHES: Record<CharacterId, [string, string, string, string, string, string]> = {
   bram: [PAL.orange, PAL.orangeShade, PAL.blue, PAL.blueShade, PAL.navy, PAL.navyShade],
   amina: [PAL.green, PAL.greenShade, PAL.green, PAL.greenShade, PAL.navyLight, PAL.navy],
-  henk: [PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.steelDark, PAL.slate],
+  henk: [PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, '#5d6a76', PAL.slate],
   jada: [PAL.yellow, PAL.yellowShade, PAL.yellow, PAL.yellowShade, PAL.blue, PAL.blueShade],
 };
 

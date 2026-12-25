@@ -1,3 +1,4 @@
+import { koortsstaaf } from './echt/mensspul';
 import { stethoscoop } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
@@ -17,19 +18,6 @@ function Pallet({ x, y, w }: { x: number; y: number; w: number }) {
       <rect x={x + w / 2 - 6} y={y + 6} width="12" height="8" rx="1.5" fill={PAL.cardDark} />
       <rect x={x + w - 14} y={y + 6} width="12" height="8" rx="1.5" fill={PAL.cardDark} />
       <rect x={x} y={y + 13} width={w} height="5" rx="2" fill={PAL.cardShade} />
-    </g>
-  );
-}
-
-/** A thermometer stick, bulb at (x, y), pointing towards `angle` degrees. */
-function Thermometer({ x, y, angle = 0, len = 34 }: { x: number; y: number; angle?: number; len?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${angle})`}>
-      <rect x="-4" y={-4.5} width={len} height="9" rx="4.5" fill={PAL.white} />
-      <rect x="-4" y={0.5} width={len} height="4" rx="2" fill={PAL.paperShade} />
-      <rect x="0" y={-1.6} width={len * 0.72} height="3.2" rx="1.6" fill={PAL.red} />
-      <circle cx="0" cy="0" r="6.5" fill={PAL.red} />
-      <circle cx="-1.6" cy="-1.8" r="1.8" fill={PAL.white} opacity=".6" />
     </g>
   );
 }
@@ -118,7 +106,7 @@ export default {
   'w.ziek': () => (
     <g>
       <Bust who="amina" x={58} y={120} scale={0.78} emotion="sick" arms="forehead" bold />
-      <g transform="translate(63 78) scale(.62)"><Thermometer x={0} y={0} angle={20} len={30} /></g>
+      <g transform="translate(62 77.4) rotate(24) scale(.72)">{koortsstaaf()}</g>
       {/* Sweat drop */}
       <path d="M98 34Q104 44 104 48A6 6 0 0 1 92 48Q92 44 98 34Z" fill={PAL.ice} />
       <Motion x={58} y={20} dir={-90} spread={80} n={3} len={6} gap={10} color={PAL.red} width={3.4} />

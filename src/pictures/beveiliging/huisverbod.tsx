@@ -20,8 +20,8 @@ export default {
       <rect x="27" y="47" width="26" height="10" rx="2" fill={PAL.white} />
       <Shine d="M25 44Q28 36 35 33" width={2.6} opacity={0.5} />
       {/* The banned person walks off */}
-      <Figure who="stranger" x={90} y={104} s={0.92} step={0.8} clothes={[PAL.steel, PAL.steelDark, PAL.steel, PAL.steelDark, PAL.slate, PAL.slateDark]} headSize={0.34}
-        head={<Capuchon c={[PAL.steel, PAL.steelDark]} emotion="sad" />}
+      <Figure who="stranger" x={90} y={104} s={0.92} step={0.8} clothes={['#8a96a1', '#5d6a76', '#8a96a1', '#5d6a76', PAL.slate, PAL.slateDark]} headSize={0.34}
+        head={<Capuchon c={['#8a96a1', '#5d6a76']} emotion="sad" />}
       />
     </g>
   ),

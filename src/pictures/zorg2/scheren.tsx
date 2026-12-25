@@ -12,7 +12,7 @@ export default {
       <Bust who="henk" x={56} y={150} scale={1.02} expr="pleased" bold />
       {/* Stubble on the cheek not yet shaved */}
       {[[30, 82], [34, 87], [29, 90], [36, 93], [32, 97], [40, 98], [27, 85]].map(([x, y], i) => (
-        <circle key={i} cx={x + 15} cy={y - 3} r="1" fill={PAL.steel} />
+        <path key={i} d={`M${x + 11} ${y - 5}l.9 1.1M${x + 13.6} ${y - 3.4}l.6 1.2M${x + 15.8} ${y - 5.4}l.8 1M${x + 12.4} ${y - 1}l.7 1.1M${x + 16.4} ${y - 1.6}l.7 1`} stroke="#77716c" strokeWidth=".55" opacity=".75" />
       ))}
       <Move kind="from" dy={20}>
         <g transform="translate(3 15)">

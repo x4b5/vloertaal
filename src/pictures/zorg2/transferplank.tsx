@@ -19,7 +19,7 @@ export default {
       {transferBlad()}
       {/* Henk sits on the board from the side, his feet on the floor, a hand on the board */}
       <Pose who="henk" x={62} y={66} s={1.22} expr="pleased" thighFront
-        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, PAL.steelDark, PAL.slate]}
+        clothes={[PAL.clay, PAL.clayShade, PAL.clay, PAL.clayShade, '#5d6a76', PAL.slate]}
         near={[[20, 0.4], [21, 26]]} far={[[18, 1], [18, 26]]}
         nearArm={[[8, -13], [15, -3.6]]} farArm={[[-1, -13], [11, -5]]} />
       <Arrow from={[52, -11]} to={[94, -11]} width={5} head={10} />

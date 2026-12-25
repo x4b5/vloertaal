@@ -1,3 +1,4 @@
+import { smalrek } from './echt/mensspul';
 import { leegschap } from './echt/slotronde3';
 import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
@@ -285,12 +286,10 @@ export default {
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
         {/* The shelf unit with tins */}
-        <rect x="4" y="16" width="44" height="89" rx="2" fill={PAL.mist} />
+        {smalrek()}
         <Tin x={8} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
         <Tin x={21} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
-        <ShelfBoard x={2} y={43} w={48} strips={2} />
         <Tin x={8} y={56} w={11} h={17} />
-        <ShelfBoard x={2} y={73} w={48} strips={2} />
         {/* The camera up in the corner, looking down at him */}
         <path d="M114 8V18H106" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
         <g transform="rotate(32 100 20)">
