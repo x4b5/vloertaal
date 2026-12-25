@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
 import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
@@ -97,8 +98,7 @@ export default {
       {/* The sand on the right */}
       <path d="M58 106Q60 96 76 95H104Q112 96 112 106Z" fill={PAL.cardLight} />
       {/* The sun */}
-      <circle cx="96" cy="22" r="11" fill={PAL.yellow} />
-      <path d="M96 5V8M96 36V39M79 22H82M110 22H113M84 10L86 12M106 32L108 34M108 10L106 12M86 32L84 34" stroke={PAL.yellow} strokeWidth="2.6" />
+      <Zon x={95} y={21} r={11} />
       {/* The beach umbrella */}
       <path d="M86 98L80 50" stroke={PAL.steelDark} strokeWidth="2.6" />
       <path d="M56 56Q60 36 80 34Q100 34 106 52Q99 48 93 52Q87 47 81 51Q74 47 68 52Q62 50 56 56Z" fill={PAL.red} />

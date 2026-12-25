@@ -1,3 +1,4 @@
+import { Thermometer } from './echt/thermometer';
 import { Maan, Munt } from './echt/vast';
 import { fietslamp } from './echt/werkplaats';
 import { lichtbundel } from './echt/werkplaats';
@@ -401,11 +402,7 @@ export default {
         <rect x="64" y="56" width="10" height="5" rx="2" fill={PAL.slateDark} />
         <rect x="64" y="73" width="10" height="5" rx="2" fill={PAL.slateDark} />
         {/* Thermometer, low */}
-        <rect x="94" y="24" width="14" height="66" rx="7" fill={PAL.white} />
-        <rect x="98" y="30" width="6" height="52" rx="3" fill={PAL.paperShade} />
-        <rect x="98" y="66" width="6" height="16" rx="3" fill={PAL.sky} />
-        <circle cx="101" cy="86" r="7.4" fill={PAL.sky} />
-        <path d="M94 40H98M94 50H98M94 60H98" stroke={PAL.line} strokeWidth="1.6" strokeLinecap="round" />
+        <Thermometer x={102} y={92} h={66} stand={0.2} koud />
       </g>
     );
   },

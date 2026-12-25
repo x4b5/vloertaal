@@ -1,3 +1,4 @@
+import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
@@ -49,16 +50,9 @@ export default {
   'w.vriezen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The thermometer */}
-      <rect x="22" y="16" width="20" height="74" rx="5" fill={PAL.paperShade} />
-      <rect x="20" y="14" width="20" height="74" rx="5" fill={PAL.paper} />
-      <circle cx="31" cy="94" r="13" fill={PAL.paperShade} />
-      <circle cx="30" cy="92" r="13" fill={PAL.paper} />
-      <rect x="26.5" y="68" width="7" height="24" rx="2" fill={PAL.sky} />
-      <circle cx="30" cy="92" r="8.6" fill={PAL.sky} />
-      <path d="M33.5 72V90" stroke={PAL.skyShade} strokeWidth="2.4" />
-      <path d="M40 26H45M40 38H45M40 50H45M40 72H45M40 82H45" stroke={PAL.line} strokeWidth="2" />
+      <Thermometer x={30} y={112} h={106} stand={0.24} koud />
       {/* The zero line, thick, across the tube */}
-      <path d="M15 61H50" stroke={PAL.slate} strokeWidth="4.4" />
+      <path d="M12 60H48" stroke={PAL.slate} strokeWidth="3.4" />
       {/* The gutter and the icicles hanging from it */}
       <rect x="58" y="14" width="54" height="12" rx="2" fill={PAL.steel} />
       <rect x="58" y="22" width="54" height="4" fill={PAL.steelDark} />

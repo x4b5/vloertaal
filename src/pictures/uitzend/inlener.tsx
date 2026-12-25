@@ -1,6 +1,7 @@
+import { fabriek } from '../echt/plekken';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -11,19 +12,7 @@ export default {
   'w.inlener': () => (
     <g strokeLinejoin="round">
       <Ground cx={64} cy={105} rx={50} ry={4} />
-      {/* The factory: chimney, sawtooth roof and wall */}
-      <g transform="translate(110 104) scale(.82) translate(-110 -104)">
-      <rect x="94" y="22" width="9" height="24" rx="2" fill={PAL.slate} />
-      <rect x="94" y="22" width="9" height="5" rx="2" fill={PAL.red} />
-      <Shade color={PAL.blueShade} opacity={1} at={[114, 76, 14, 50]}>
-        <path d="M48 104V50L68 38V50L88 38V50L108 38V104Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" />
-      </Shade>
-      {/* Windows and the big door */}
-      {[54, 70, 86].map((x) => <rect key={x} x={x} y="58" width="12" height="10" rx="2" fill={PAL.ice} />)}
-      <rect x="66" y="78" width="26" height="26" rx="2" fill={PAL.slateDark} />
-      <path d="M66 85H92M66 92H92M66 99H92" stroke={PAL.slate} strokeWidth="2" />
-      <Shine d="M52 56V70" width={2.6} opacity={0.5} />
-      </g>
+      <g transform="translate(48 33) scale(.67)">{fabriek()}</g>
       {/* The agency, small at the side */}
       <Shade color={PAL.paperShade} opacity={1} at={[44, 92, 6, 20]}>
         <rect x="12" y="78" width="30" height="26" rx="2" fill={PAL.paper} />

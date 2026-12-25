@@ -1,7 +1,8 @@
+import { Thermometer } from './echt/thermometer';
 import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
 import { Arrow } from './kitMeer';
-import { Sparkle, Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
+import { Sparkle, Ground, Move, PAL, r1, type Pt } from './kit';
 import { Pose, PoseFrame, poseParts } from './poses';
 import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';
@@ -171,21 +172,13 @@ export default {
       <g transform="translate(-26 -27) scale(1.3)">
         <Bust who="henk" x={84} y={114} scale={0.56} emotion="sick" bold />
         <OnBust x={84} y={114} scale={0.56}>
-          <ellipse cx="69" cy="69.6" rx="6" ry="5" fill={PAL.red} opacity=".55" />
-          <ellipse cx="46.6" cy="68.8" rx="3.4" ry="4.4" fill={PAL.red} opacity=".55" />
+          <ellipse cx="68" cy="69" rx="8" ry="7.4" fill={soft('#d8402c')} opacity=".62" />
+          <ellipse cx="48.6" cy="69" rx="4.8" ry="7" fill={soft('#d8402c')} opacity=".62" />
         </OnBust>
       </g>
       <path d="M104 26Q109 34 109 38A5 5 0 0 1 99 38Q99 34 104 26Z" fill={PAL.ice} />
       {/* The thermometer */}
-      <path d="M22 22A12 12 0 0 1 46 22V76A17 17 0 1 1 22 76Z" fill={PAL.mist} />
-      <Shade color={PAL.paperShade} opacity={1} at={[46, 56, 8, 60]}>
-        <path d="M25.5 22A8.5 8.5 0 0 1 42.5 22V78A13.5 13.5 0 1 1 25.5 78Z" fill={PAL.paper} />
-      </Shade>
-      <circle cx="34" cy="88" r="11.5" fill={PAL.red} />
-      <rect x="29.5" y="24" width="9" height="60" rx="4.5" fill={PAL.red} />
-      <path d="M38.5 30V80" stroke={PAL.redShade} strokeWidth="3" strokeLinecap="round" />
-      <path d="M52 26H60M52 38H57M52 50H60M52 62H57" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-      <Shine d="M27 26V58" width={3} opacity={0.8} />
+      <Thermometer x={32} y={112} h={106} stand={0.92} />
     </g>
   ),
 

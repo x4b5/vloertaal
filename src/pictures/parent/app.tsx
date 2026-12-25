@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { rugtasOranje, trommelDicht, voordeurOpen } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
@@ -126,8 +127,7 @@ export default {
   'w.schoolreisje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The sun and the tree */}
-      <circle cx="20" cy="18" r="8" fill={PAL.yellow} />
-      <path d="M20 5V7.6M7 18H9.6M10.8 8.8L12.6 10.6M29.2 8.8L27.4 10.6" stroke={PAL.yellow} strokeWidth="2.6" />
+      <Zon x={20} y={17} r={9} />
       <rect x="101" y="52" width="5" height="40" rx="1" fill={PAL.woodShade} />
       <circle cx="103" cy="42" r="13" fill={PAL.leafShade} />
       <circle cx="99" cy="38" r="10" fill={PAL.leaf} />

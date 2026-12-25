@@ -1,4 +1,5 @@
-import { bespoten, gewas } from './echt/gewas';
+import { Zon } from './echt/vast';
+import { bespoten, gewas, oogstplant } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
@@ -461,8 +462,7 @@ export default {
     <g>
       <Ground cy={100} rx={46} ry={4} />
       {/* Sun */}
-      <circle cx="26" cy="26" r="11" fill={PAL.yellow} />
-      <path d="M26 8V11M26 41V44M8 26H11M41 26H44M13.3 13.3L15.4 15.4M36.6 36.6L38.7 38.7M13.3 38.7L15.4 36.6M36.6 15.4L38.7 13.3" stroke={PAL.yellow} strokeWidth="3" strokeLinecap="round" />
+      <Zon x={24} y={26} r={12.5} />
       {/* Plate */}
       <ellipse cx="50" cy="92" rx="38" ry="11" fill={PAL.paperShade} />
       <ellipse cx="50" cy="90" rx="38" ry="10" fill={PAL.white} />
@@ -577,14 +577,7 @@ export default {
   // takes the tomato from its stalk on the plant down to her.
   'w.oogsten': () => (
     <g>
-      {/* The plant: a tall stem with leaves and tomatoes */}
-      <path d="M92 8V110" stroke={PAL.greenShade} strokeWidth="4" strokeLinecap="round" />
-      <ellipse cx="102" cy="24" rx="10" ry="5" fill={PAL.green} transform="rotate(30 102 24)" />
-      <ellipse cx="82" cy="40" rx="10" ry="5" fill={PAL.green} transform="rotate(-30 82 40)" />
-      <ellipse cx="102" cy="74" rx="10" ry="5" fill={PAL.greenShade} transform="rotate(30 102 74)" />
-      <Tomato x={100} y={44} r={7} />
-      <Tomato x={98} y={92} r={7} ripe={false} />
-      <path d="M92 54L84 62" stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round" />
+      {oogstplant()}
       {/* Her hand, holding the tomato she just picked, brought down from the plant; her arm from the
           shoulder (6 December 2026) */}
       <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], move: { kind: 'turn', turn: 25 }, over: <Tomato x={78} y={83} r={9} /> }]} />

@@ -152,3 +152,11 @@ export const schaarBout = teken('trosschaar-bout', (p) => {
   p.e(0, 0, 13, 13, '#2b343a').e(-1, -1, 10, 10, p.rad(-4, -4, 14, 14, [0, '#f2f5f6'], [1, '#6f7c85'])).l('M-6 4L5 -6', '#2b343a', 2.6);
   p.l('M-46 -26C-66 -10 -66 10 -46 26', '#4b565e', 5).l('M-47 -26C-67 -10 -67 10 -47 26', '#e3e9ec', 2);
 });
+
+/** One tall plant along the right edge, ripe and green fruit on it, for whoever picks. */
+export const oogstplant = teken('oogstplant', (p) => {
+  plant(p, 356, 440, 384, '#4f9a3a', false);
+  p.l('M360 272C374 246 394 246 402 264', '#4d8531', 7).l('M358 392C376 372 394 376 398 390', '#4d8531', 7);
+  trostomaat(p, 404, 292, 29);
+  trostomaat(p, 400, 414, 25, '#7fae45');
+});

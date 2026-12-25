@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL } from '../kit';
@@ -23,9 +24,7 @@ export default {
       {/* The night: the line goes on, dark, under the moon */}
       <rect x={NIGHT} y={LINE - 6} width={110 - NIGHT} height={12} rx={2} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
       {/* The sun of the morning, over the start of the day */}
-      <path d="M26 39V35M26 73V69M9 56H13M39 56H43M14 44L16.8 46.8M38 44L35.2 46.8M14 68L16.8 65.2M38 68L35.2 65.2" stroke={PAL.yellow} strokeWidth="4" />
-      <circle cx={26} cy={56} r={10.5} fill={PAL.yellow} />
-      <path d="M26 45.5A10.5 10.5 0 0 1 26 66.5Z" fill={PAL.yellowShade} opacity=".35" />
+      <Zon x={26} y={55} r={11} />
       {/* The moon of the night: a crescent on a navy disc, over the night */}
       <circle cx={98} cy={54} r={12.5} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke" />
       <path d="M100 45A9.2 9.2 0 1 0 104.4 61.6A7.2 7.2 0 1 1 100 45Z" fill={PAL.yellowLight} />

@@ -1,3 +1,5 @@
+import { Thermometer } from './echt/thermometer';
+import { Zon } from './echt/vast';
 import { accu } from './echt/apparaten';
 import { blauwBoek } from './echt/boek';
 import { School } from './echt/loods';
@@ -225,25 +227,8 @@ export default {
   // On the intro card the heat waves rise from the ground: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.hitte': () => (
     <g>
-      {/* The sun */}
-      <g stroke={PAL.orange} strokeWidth="6" strokeLinecap="round">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i * 45 * Math.PI) / 180;
-          return <path key={i} d={`M${44 + Math.cos(a) * 28} ${44 + Math.sin(a) * 28}L${44 + Math.cos(a) * 37} ${44 + Math.sin(a) * 37}`} />;
-        })}
-      </g>
-      <Shade color={PAL.orange} opacity={0.8} at={[64, 54, 14, 26]}>
-        <circle cx="44" cy="44" r="21" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M32 38Q34 30 41 28" color={PAL.yellowShine} opacity={0.8} />
-      {/* The thermometer */}
-      <rect x="78" y="20" width="20" height="70" rx="10" fill={PAL.paperShade} />
-      <rect x="78" y="18" width="20" height="70" rx="10" fill={PAL.white} />
-      <circle cx="88" cy="92" r="15" fill={PAL.paperShade} />
-      <circle cx="88" cy="90" r="15" fill={PAL.white} />
-      <rect x="84" y="24" width="8" height="64" rx="4" fill={PAL.red} />
-      <circle cx="88" cy="90" r="10" fill={PAL.red} />
-      <path d="M78 40H84M78 52H84M78 64H84" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
+      <Zon x={44} y={44} r={23} />
+      <Thermometer x={94} y={108} h={94} stand={0.92} />
       {/* Heat waves */}
       <Move kind="rise" dy={14}>
         <g fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" opacity=".8">

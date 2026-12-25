@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { vlieger } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Move, PAL, SKIN } from '../kit';
@@ -10,8 +11,7 @@ export default {
   'w.buitenspelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The sun */}
-      <circle cx="24" cy="24" r="11" fill={PAL.yellow} />
-      <path d="M24 6V9M24 39V42M6 24H9M39 24H42M11 11L13.4 13.4M34.6 34.6L37 37M11 37L13.4 34.6M34.6 13.4L37 11" stroke={PAL.yellow} strokeWidth="3.2" />
+      <Zon x={24} y={24} r={13} />
       {/* The grass */}
       <path d="M8 104Q8 94 20 94H100Q112 94 112 104V106H8Z" fill={PAL.leaf} />
       <path d="M80 94H100Q112 94 112 104V106H80Z" fill={PAL.leafShade} />

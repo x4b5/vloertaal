@@ -1,3 +1,4 @@
+import { Thermometer } from './echt/thermometer';
 import { eitje } from './echt/hapje';
 import { scheepsbel, belTouw } from './echt/ambacht';
 import { deurInHuis } from './echt/plekken';
@@ -20,21 +21,6 @@ import { alsEenTrein } from './echt/weg';
  *  - zg.*: the sayings of the "Zo zeggen ze het" card in later lessons (lessonSayings).
  * See docs/tekenstijl.md and ./kit.tsx.
  */
-
-/** A thermometer standing upright, bulb at the bottom (x = middle, y = bottom of the bulb). */
-function Thermometer({ x, y, h = 66 }: { x: number; y: number; h?: number }) {
-  return (
-    <g>
-      <rect x={x - 8} y={y - h} width="16" height={h - 10} rx="8" fill={PAL.mist} transform="translate(2 2)" />
-      <rect x={x - 8} y={y - h} width="16" height={h - 10} rx="8" fill={PAL.white} />
-      <rect x={x - 3.2} y={y - h * 0.62} width="6.4" height={h * 0.5} rx="3" fill={PAL.red} />
-      <path d={`M${x + 8} ${y - h + 16}h-4M${x + 8} ${y - h + 26}h-4M${x + 8} ${y - h + 36}h-4`} stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
-      <circle cx={x} cy={y - 11} r="11" fill={PAL.redShade} />
-      <circle cx={x - 0.8} cy={y - 12} r="10" fill={PAL.red} />
-      <Shine d={`M${x - 5} ${y - 14}A6 6 0 0 1 ${x - 2} ${y - 18}`} width={2.6} opacity={0.6} />
-    </g>
-  );
-}
 
 /** A heart centred on (cx, cy), `s` = about its width. */
 const heart = (cx: number, cy: number, s: number) => {
@@ -270,7 +256,7 @@ export default {
   'zg.lekker': () => (
     <g>
       <Bust who="bram" x={46} y={122} scale={0.74} emotion="sick" tilt={-8} bold bare trui={[PAL.ice, PAL.blueLight]} />
-      <Thermometer x={94} y={100} h={70} />
+      <Thermometer x={98} y={104} h={80} stand={0.9} />
       <Motion x={94} y={28} dir={-90} spread={90} n={3} len={6} gap={6} color={PAL.red} width={3.4} />
     </g>
   ),
