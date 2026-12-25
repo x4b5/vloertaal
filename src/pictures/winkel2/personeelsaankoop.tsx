@@ -11,15 +11,12 @@ export default {
   // buys here. A person and her bag: it stays still.
   'w.personeelsaankoop': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={47.9} y={118} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 86, y: 63, rotate: 4, scale: 0.54, elbow: [84, 108], under: (
+      <Bust who="jada" x={47.9} y={118} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 84, y: 100, rotate: 78, scale: 0.56, elbow: [70, 112], under: (
         <>
       {/* The bag with the receipt */}
       {papierenTasAchter()}
       <rect x="92" y="46" width="12" height="28" rx="1.4" fill={PAL.white} transform="rotate(8 98 60)" />
       <path d="M95 52H101M95 57H101M95 62H99" stroke={PAL.line} strokeWidth="1.6" strokeLinecap="round" transform="rotate(8 98 60)" />
-        </>
-      ), over: (
-        <>
       {papierenTasVoor()}
         </>
       ) }]} />

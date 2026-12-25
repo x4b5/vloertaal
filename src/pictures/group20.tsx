@@ -57,14 +57,11 @@ export default {
   // "de klant": the customer — Amina with a full orange shopping bag in her hand.
   'w.klant': () => (
     <g>
-      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'grip', x: 85, y: 62, rotate: 4, scale: 0.5, elbow: [82, 108], under: (
+      <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 82, y: 103, rotate: 78, scale: 0.5, elbow: [62, 114], under: (
         <>
       {papierenTasAchter()}
       {/* Full: a baguette and a leek stick out */}
       {uitDeTas()}
-        </>
-      ), over: (
-        <>
       {papierenTasVoor()}
         </>
       ) }]} />

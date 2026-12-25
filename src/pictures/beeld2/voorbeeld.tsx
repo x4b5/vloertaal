@@ -37,7 +37,7 @@ export default {
   'w.voorbeeld': () => (
     <g transform="translate(-7 -13) scale(1.12)">
       <Bust who="bram" x={27} y={126} scale={0.52} bold expr="thinking" />
-      <Bust who="henk" x={93} y={126} scale={0.52} bold flip talk reach={[{ side: 'l', mirror: true, pose: 'hold', x: 61, y: 78, rotate: -4, scale: 0.4, elbow: [66, 105], keep: true, hold: <ExampleCard x={36} y={27} /> }]} />
+      <Bust who="henk" x={93} y={126} scale={0.52} bold flip talk reach={[{ side: 'l', mirror: true, pose: 'vel', x: 66, y: 86, rotate: -4, scale: 0.42, elbow: [72, 110], keep: true, hold: <ExampleCard x={36} y={32} /> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

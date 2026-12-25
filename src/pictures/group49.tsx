@@ -126,13 +126,7 @@ export default {
   'w.krik': () => (
     <g>
       <Ground cx={62} cy={106} rx={48} ry={4} />
-      {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
-      <Move kind="turn" turn={-9} at={[90, 100]} once>
-        <g transform="rotate(9 90 100)">
-          <Auto kleur="#2f5f9a" x={62} y={101} s={0.98} spiegel />
-        </g>
-      </Move>
-      <g transform="translate(18 0)">
+      <g transform="translate(33 43) scale(.6)">
       {/* The jack, under the sill */}
       <rect x="35" y="100" width="34" height="5" rx="2" fill={PAL.slate} />
       {/* ... while the jack opens up from low under it */}
@@ -144,6 +138,12 @@ export default {
         <circle cx="25" cy="91" r="3.600" fill={PAL.slate} />
       </Move>
       </g>
+      {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
+      <Move kind="turn" turn={-8} at={[92, 105]} once>
+        <g transform="rotate(8 92 105)">
+          <Auto kleur="#2f5f9a" x={62} y={109} s={0.98} spiegel />
+        </g>
+      </Move>
       <Arrow from={[15, 90]} to={[15, 68]} color={PAL.sky} width={6} head={9} />
     </g>
   ),

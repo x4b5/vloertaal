@@ -153,7 +153,7 @@ export default {
     <g>
       <Bust who="amina" x={50} y={112} scale={0.8} expr="joy" bold />
       <ChildBust x={84} y={112} scale={0.56} skin={SKIN.amina} hair="tails" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="joy" bold />
-      <Fingers x={102} y={96} turn={24} s={0.78} skin={SKIN.amina} />
+      <Fingers x={100} y={101} turn={62} s={0.66} skin={SKIN.amina} />
     </g>
   ),
 
@@ -162,7 +162,7 @@ export default {
     <g>
       <Bust who="bram" x={46} y={114} scale={0.78} expr="joy" bold bare trui={[PAL.blue, PAL.blueShade]} />
       <ChildBust x={84} y={114} scale={0.58} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.leaf, PAL.leafShade]} expr="joy" bold />
-      <Fingers x={103} y={98} turn={24} s={0.8} skin={SKIN.bram} />
+      <Fingers x={101} y={104} turn={62} s={0.68} skin={SKIN.bram} />
     </g>
   ),
 

@@ -22,7 +22,7 @@ export default {
       {/* Bram, his hand on the handle */}
       <Pose who="bram" x={94} y={72} s={0.8} left lean={4} gaze={[1, 0.2]} expr="neutral"
         near={[[3, 21], [2, 40.5]]} far={[[-4, 21], [-6, 40.5]]}
-        nearArm={[[17, -17], [24, -34]]}
+        nearArm={[[17, -16], [27, -32]]}
       />
       {/* The way it goes: up */}
       <Move kind="show">

@@ -69,13 +69,14 @@ export default {
         <Bust who="bram" x={35} y={105} scale={0.6} bold expr="pleased" />
         <Bench x={4} y={98} w={62} to={116} />
         {/* The box he packs, and his hands on it */}
+        <path d="M20 84L22.500 79.500H47.500L50 84Z" fill={PAL.cardShade} />
         <path d="M20 84L14 79H29L33 84ZM50 84L56 79H42L38 84Z" fill={PAL.cardLight} />
         <Shade color={PAL.cardShade} opacity={1} at={[54, 94, 9, 20]}>
           <rect x="19" y="83" width="32" height="15" rx="1" fill={PAL.card} />
         </Shade>
         <rect x="32" y="83" width="6" height="7" fill={PAL.tape} />
-        <ArmErbij from={[15.5, 88]} elbow={[12, 96]} to={[17, 93]} w={9} rotate={76} scale={0.34} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-        <ArmErbij from={[54.5, 88]} elbow={[58, 96]} to={[53, 93]} w={9} rotate={-76} scale={0.34} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <ArmErbij from={[15, 88]} elbow={[9.500, 96]} to={[13, 95]} w={9} rotate={62} scale={0.34} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+        <ArmErbij from={[55, 88]} elbow={[60.500, 96]} to={[57, 95]} w={9} rotate={-62} scale={0.34} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       </g>
     </g>
   ),

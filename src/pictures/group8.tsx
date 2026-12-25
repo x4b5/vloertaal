@@ -1,3 +1,4 @@
+import { doekGeel } from './echt/streng';
 import { gladplas } from './echt/figspul2';
 import { hangslotDicht } from './echt/dagelijks';
 import { lockers } from './echt/slotronde2';
@@ -251,20 +252,18 @@ const pictures: Record<string, () => JSX.Element> = {
       {/* The dust lying ahead of the cloth, and what flies up */}
       <path d="M66 50L98 56L88 66L62 61Z" fill="#cfd2cf" opacity=".85" />
       <Move kind="show">
-        <g fill="#b9c0c0" opacity=".8">
-          <circle cx="74" cy="46" r="4.6" />
-          <circle cx="82" cy="38" r="3.4" />
-          <circle cx="76" cy="30" r="2.6" />
-          <circle cx="90" cy="47" r="3" />
-          <circle cx="92" cy="33" r="1.8" />
+        <g fill="#a9b0b0" opacity=".45">
+          <circle cx="74" cy="46" r="2.8" />
+          <circle cx="82" cy="38" r="2" />
+          <circle cx="76" cy="30" r="1.500" />
+          <circle cx="90" cy="47" r="1.800" />
+          <circle cx="92" cy="33" r="1.200" />
         </g>
       </Move>
       <Move kind="from" dx={-20} dy={-5}>
         <g transform="translate(4 -12)">
         {/* The cloth, bunched on the shelf under the hand */}
-        <path d="M36 74Q34 64 42 60Q50 56 58 60Q66 62 64 74Z" fill={PAL.yellow} />
-        <path d="M56 60Q66 62 64 74H56Q60 66 56 60Z" fill={PAL.yellowShade} />
-        <path d="M42 68Q48 64 54 68" fill="none" stroke={PAL.yellowShade} strokeWidth="2" />
+        <g transform="translate(16 26) scale(.62)">{doekGeel()}</g>
         <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
         </g>
       </Move>
@@ -315,13 +314,13 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.damp': () => (
     <g>
       <Ground cx={38} cy={106} rx={24} ry={4} />
-      <Bucket x={38} y={104} s={1} />
-      <Move kind="rise" dy={12}>
-        <Rook x={38} y={58} h={56} soort="wit" recht />
+            <Move kind="rise" dy={12}>
+        <Rook x={38} y={76} h={74} soort="wit" recht />
       </Move>
+      <Bucket x={38} y={104} s={1} />
       <g transform="translate(-29 -35) scale(1.3)">
         {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
-        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'knijp', x: 88.5, y: 100.5, rotate: -36, scale: 0.42, elbow: [114, 118] }]} />
+        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'side', x: 103, y: 100.500, rotate: -62, scale: 0.42, elbow: [109, 121] }]} />
       </g>
     </g>
   ),

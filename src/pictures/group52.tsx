@@ -220,7 +220,7 @@ export default {
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
       {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
-      <Hand pose="grip" x={45} y={79} scale={0.42} skin={SKIN.bram} sleeve={ORANGE} arm={100} />
+      <Hand pose="grip" x={46} y={80} rotate={-20} scale={0.5} skin={SKIN.bram} sleeve={ORANGE} arm={100} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
     </g>
   ),

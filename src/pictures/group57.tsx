@@ -1,5 +1,6 @@
+import { schilfers } from './echt/streng';
 import { stofhoop, handveger } from './echt/werkplaats';
-import { verfplank, krabber, verfschilfers } from './echt/straat';
+import { verfplank, krabber } from './echt/straat';
 import type { JSX, ReactNode } from 'react';
 import { Arrow } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -154,7 +155,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {verfplank()}
       <Move kind="from" dx={-24} dy={-10}>{krabber()}</Move>
-      <Move kind="show">{verfschilfers()}</Move>
+      <Move kind="show">{schilfers()}</Move>
     </g>
   ),
   'w.stoffertje': () => (

@@ -23,7 +23,7 @@ export default {
         </g> },
       ]} />
       <ChildBust x={88.6} y={120} scale={0.52} age="toddler" skin={SKIN.bram} hair="short" tone="light" shirt={[PAL.yellow, PAL.yellowShade]} />
-      <Fingers x={103} y={108} turn={26} s={0.66} skin={SKIN.amina} />
+      <Fingers x={102.500} y={110} turn={62} s={0.6} skin={SKIN.amina} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

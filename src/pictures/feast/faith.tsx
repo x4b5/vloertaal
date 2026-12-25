@@ -16,10 +16,10 @@ export default {
       {/* She sits on her heels, the hands together in front of her */}
       <Pose who="amina" x={46} y={83} s={1.36} lean={4} tilt={10} emotion="rest" thighFront
         near={[[19, 11.6], [-3, 13.4]]} far={[[17, 11.6], [-5, 13.4]]} nearFoot={160} farFoot={160}
-        nearArm={[[8, -15], [17, -24]]} farArm={[[8.4, -15.4], [17.4, -24.4]]} />
-      {/* The palms together */}
-      <Hand pose="side" x={81} y={50.6} rotate={10} scale={0.35} skin={SKIN.amina} mirror />
-      <Hand pose="side" x={79} y={50.6} rotate={6} scale={0.35} skin={SKIN.amina} mirror />
+        hand={false} nearArm={[[9, -13], [18.500, -24]]} farArm={[[12, -14], [21.500, -25]]} />
+      {/* Both hands open in front of her, as in a prayer */}
+      <Hand pose="open" x={76} y={48.500} rotate={24} scale={0.36} skin={SKIN.amina} mirror />
+      <Hand pose="side" x={71.500} y={50} rotate={22} scale={0.36} skin={SKIN.amina} />
     </g>
   ),
 

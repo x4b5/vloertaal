@@ -22,8 +22,7 @@ export default {
       <Glove kind="thermo" x={79} y={107} rotate={-10} s={0.44} />
       <Glove kind="thermo" x={99} y={107} rotate={10} s={0.44} mirror />
       {/* The snowflake: for the cold */}
-      <path d={flake(104, 18, 9)} stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      <circle cx="104" cy="18" r="2.6" fill={PAL.sky} />
+      <path d={flake(104, 18, 9)} stroke={PAL.sky} strokeWidth="1.500" strokeLinecap="round" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

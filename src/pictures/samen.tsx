@@ -15,8 +15,8 @@ export function Fingers({ x, y, turn = 0, s = 1, skin }: { x: number; y: number;
   const f: [number, number, number][] = [[-6, 9.6, 4.9], [-1.9, 11.8, 5.1], [2.3, 11, 4.9], [6.2, 7.6, 4.3]];
   return (
     <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${turn < 0 ? -s : s} ${s})`}>
-      <path d="M-8.4 .6C-9 -3 -7 -5.4 -3.4 -5.8C.6 -6.4 5.4 -5.8 7.6 -3.4C8.8 -2 8.8 -.4 8.4 1Z" fill={skin[1]} />
-      {f.map(([d, l, w]) => <Vinger key={d} q={[[d * 0.86, -3.4], [d * 0.94, l * 0.24], [d * 1.02, l * 0.6], [d * 1.12, l]]} w={w} huid={huid} nagel={0.1} plooi knok />)}
+      <path d="M-7.6 .8C-7.8 -1.6 -6 -2.8 -3 -3C1 -3.300 5 -3 7 -1.6C7.8 -1 7.8 0 7.6 1Z" fill={skin[1]} />
+      {f.map(([d, l, w]) => <Vinger key={d} q={[[d * 0.9, -1.6], [d * 0.94, l * 0.24], [d * 1.02, l * 0.6], [d * 1.12, l]]} w={w} huid={huid} nagel={0.1} plooi knok />)}
     </g>
   );
 }

@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {stoep()}
       {/* Amina, walking on the pavement */}
-      <Figure who="amina" x={56} y={80} s={0.72} step={0.9} expr="neutral" />
+      <Figure who="amina" x={56} y={89.500} s={0.82} step={0.9} expr="neutral" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -28,7 +28,7 @@ export default {
     <g>
       <Sparkle x={18} y={26} r={7} />
       <Sparkle x={30} y={12} r={4.4} />
-      <Bust who="amina" x={42} y={126} scale={0.72} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 80, y: 92, rotate: 8, scale: 0.6, elbow: [96, 120], keep: true, hold: <ExamSheet /> }]} />
+      <Bust who="amina" x={42} y={126} scale={0.72} expr="joy" squint bold reach={[{ side: 'r', pose: 'vel', x: 81, y: 96, rotate: 8, scale: 0.58, elbow: [94, 124], keep: true, hold: <ExamSheet /> }]} />
       <Tick x={100} y={28} r={16} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),

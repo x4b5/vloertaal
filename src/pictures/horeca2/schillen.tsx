@@ -8,7 +8,9 @@ export default {
   // On the intro card the hand and peeler stroke down along the potato (three rounds: a job done again and again).
   'w.schillen': () => (
     <g strokeLinejoin="round">
-      {aardappel()}
+      {/* The other hand holds the potato */}
+      <g transform="translate(17 40) scale(.6)">{aardappel()}</g>
+      <Hand pose="hold" x={36} y={104} rotate={14} scale={0.86} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} mirror />
       {/* The ribbon of peel, hanging from the blade */}
       <path d="M66 88Q76 94 72 100Q68 104 76 106" fill="none" stroke={PAL.cardShade} strokeWidth="6" strokeLinecap="round" />
       {/* The hand with the peeler (5 December 2026): the kit's fist round a handle (pose "grip"), the

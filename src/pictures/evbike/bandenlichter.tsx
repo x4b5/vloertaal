@@ -1,4 +1,5 @@
-import { bandenlichter } from '../echt/werkplaats';
+import { SKIN, PAL, Hand } from '../kit';
+import { bandlichten, lichter } from '../echt/streng';
 import type { JSX } from 'react';
 
 export default {
@@ -7,7 +8,9 @@ export default {
   // tyre's edge stands lifted off the rim.
   'w.bandenlichter': () => (
     <g>
-      {bandenlichter()}
+      {bandlichten()}
+      {lichter()}
+      <Hand pose="hold" x={79} y={117} rotate={-13} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
