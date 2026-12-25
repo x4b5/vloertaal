@@ -59,6 +59,28 @@ const HOUT = new Set(['#b98a57', '#946a3f']);
 const nerf = (staand: boolean): string => maak(`nerf-${staand ? 'staand' : 'liggend'}`, 'pattern', { width: 46, height: 17, patternUnits: 'userSpaceOnUse', ...(staand ? { patternTransform: 'rotate(90)' } : {}) },
   '<g fill="none" stroke="#5a3514" stroke-linecap="round"><path d="M0 2.2C9 1.2 15 3.4 24 2.4S39 1.6 46 2.2M0 9.6C8 10.6 13 7.2 20 7.4S33 11 46 9.6M0 14.8C12 13.8 26 15.8 46 14.8" stroke-width=".7" stroke-opacity=".34"/><path d="M4 5.4C13 4.6 19 6 27 5.2M31 12.6C36 12 41 12.9 45 12.4M2 12.2C8 12.8 14 11.6 19 12.2M33 5.4C37 6.6 41 6.6 46 5.6" stroke-width=".45" stroke-opacity=".3"/><path d="M22 9.2C23.6 8 26.6 8.2 27.4 9.4C26.4 10.6 23.4 10.6 22 9.2Z" stroke-width=".6" stroke-opacity=".4"/></g>');
 
+/**
+ * White on the white card: a sheet of paper, a coat or a cistern that stands free gets a thin grey edge, or its light
+ * side is gone. White on top of something else stays as it is.
+ */
+function witteRand(g: SVGGElement): void {
+  const wit = [...g.querySelectorAll<SVGGraphicsElement>('[fill]:not([stroke])')].filter((el) => {
+    const fill = plain(el);
+    return HEX.test(fill) && Math.min(...[1, 3, 5].map((i) => parseInt(fill.slice(i, i + 2), 16))) > 226 && el.tagName !== 'text' && !el.closest('.pic-side, .pic-ground, .pic-stil, .echt, clipPath, mask, defs');
+  });
+  const maat = wit.length ? (g.ownerSVGElement?.getBoundingClientRect().width ?? 0) / 120 : 0;
+  if (!maat) return;
+  const vlakken = [...g.querySelectorAll('[fill]')].filter((el) => HEX.test(plain(el)) && !el.closest('.pic-side, .pic-ground, clipPath, mask, defs')).map((el) => [el, el.getBoundingClientRect()] as const);
+  for (const el of wit) {
+    const r = el.getBoundingClientRect();
+    if (Math.min(r.width, r.height) < 9 * maat || Math.max(r.width, r.height) < 14 * maat) continue;
+    const eigen = vlakken.findIndex(([v]) => v === el);
+    const rand = maat * 0.6;
+    if (vlakken.slice(0, eigen).some(([, v]) => v.left <= r.left + rand && v.top <= r.top + rand && v.right >= r.right - rand && v.bottom >= r.bottom - rand)) continue;
+    for (const [k, v] of [['stroke', '#9fadb6'], ['stroke-width', '1.7'], ['vector-effect', 'non-scaling-stroke'], ['paint-order', 'stroke'], ['stroke-linejoin', 'round']]) el.setAttribute(k!, v!);
+  }
+}
+
 zetMeer((g, slab) => {
   if (slab) addDepth(g, slab);
   for (const el of g.querySelectorAll<SVGGraphicsElement>('[fill]')) {
@@ -94,4 +116,5 @@ zetMeer((g, slab) => {
       }
     }
   }
+  witteRand(g);
 });
