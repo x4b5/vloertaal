@@ -15,13 +15,19 @@ export default {
         <path d="M-12 -70Q-30 -60 -26 -34" fill="none" stroke={PAL.red} strokeWidth="3" />
         <path d="M-26 -34V-26Q-26 -20 -21 -20Q-17 -20 -17 -25" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
         <circle cx="-12" cy="-70" r="3.6" fill="none" stroke={PAL.steel} strokeWidth="2.4" />
-        {/* The straps over the shoulders and down the front */}
-        <path d="M-6 -77L-6 -46M6 -77L6 -46" stroke={PAL.yellow} strokeWidth="4.4" />
-        <path d="M-8 -62H8" stroke={PAL.yellow} strokeWidth="4" />
-        <rect x="-3.4" y="-65.4" width="6.8" height="6.8" rx="1" fill={PAL.steel} />
-        {/* The waist belt and a loop round each thigh */}
-        <path d="M-12 -46H12" stroke={PAL.yellowShade} strokeWidth="4.4" />
-        <path d="M-9 -36L-1 -38M1 -35L10 -37" stroke={PAL.yellow} strokeWidth="4" />
+        {/* The straps over the shoulders, round the chest to the belt; thigh loops from the belt round each leg
+            (25 December 2026: webbing that follows the body, no loose bars) */}
+        {[[PAL.yellowShade, 4.2], [PAL.yellow, 3]].map(([c, w]) => (
+          <g key={c} fill="none" stroke={c as string} strokeWidth={w}>
+            <path d="M-7 -74.6Q-7 -69 -4.6 -63.4Q-5.6 -54 -9.6 -46.6M7 -74.6Q7 -69 4.6 -63.4Q5.6 -54 9.6 -46.6" />
+            <path d="M-4.6 -63.4H4.6" />
+            <path d="M-10.8 -46.4Q0 -43.6 10.8 -46.4" />
+            <path d="M-10 -45Q-9.6 -38 -1.4 -35.6M10 -45Q9.8 -38 1.6 -35.6" />
+          </g>
+        ))}
+        <rect x="-2.8" y="-65.8" width="5.6" height="4.8" rx="1" fill={PAL.steel} />
+        <rect x="-2.6" y="-47" width="5.2" height="4.4" rx=".9" fill={PAL.steel} />
+        <path d="M-6.4 -69.4L-3.6 -68.6M6.4 -69.4L3.6 -68.6" stroke={PAL.steel} strokeWidth="2" />
       </Figure>
     </g>
   ),

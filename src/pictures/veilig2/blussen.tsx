@@ -26,9 +26,12 @@ export default {
       {/* The fist round the nozzle, the thumb over it (5 December 2026, pose "grip") */}
       <Hand pose="grip" x={49.2} y={89.6} rotate={18} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={73} />
       {/* The powder, from the nozzle to the base of the fire */}
-      <Move kind="grow" grow={0.2}>
-        <path d="M66 82L84 90Q98 92 106 97Q104 104 92 104Q78 104 70 96L64 88Z" fill={PAL.white} />
-        <path d="M68 88L82 96Q92 100 102 100" fill="none" stroke={PAL.paperShade} strokeWidth="3" />
+      <Move kind="grow" grow={0.12}>
+        {/* A cone that widens into a cloud, grey at its edge so that it shows on the light card */}
+        <path d="M65 82.6C72 80 78 76 84 75Q92 73 96 78Q104 76 108 82Q115 84 114 91Q118 97 112 102Q104 107 94 105Q84 107 78 101C73 97 69 91 63.6 88Z" fill="#c9d4db" />
+        <path d="M65 83.6C72 82 79 78.6 85 77.6Q91 76.6 95 80.6Q102 78.6 106 84Q112 86 111 91.6Q113.6 97 108 100.4Q101 104 93 102Q85 103.6 80 98.6C75 95 70 90 64.4 87Z" fill="#eef3f6" />
+        <path d="M84 82Q88 79 92 83.6Q86 86 88 91M100 85Q105 87 102 92M88 97Q93 94 98 97.6" fill="none" stroke="#b9c7d0" strokeWidth="2" />
+        <path d="M68 85L82 87M70 88L80 93" stroke="#fff" strokeWidth="2" />
       </Move>
     </g>
   ),

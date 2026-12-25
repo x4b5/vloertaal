@@ -67,17 +67,21 @@ export default {
       <path d="M4 104H116V112H4Z" fill={PAL.leafShade} />
     </g>
   ),
-  // "heten" (memory picture): someone points at the name on their badge.
+  // "heten" (memory picture): Amina holds a big name card in both hands and says her name.
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={38} y={106} scale={0.7} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 83.4, y: 118.8, rotate: 20, scale: 0.5, elbow: [80, 122], under: (
-        <>
-      <rect x="54" y="60" width="58" height="42" rx="5" fill={PAL.red} />
-      <rect x="54" y="74" width="58" height="22" fill={PAL.white} />
-      <path d="M66 67H100" stroke={PAL.white} strokeWidth="3.4" />
-      <path d="M62 88Q66 78 69 88T76 88Q79 79 82 88T89 87Q93 80 96 87T104 86" fill="none" stroke={PAL.navy} strokeWidth="3.4" />
-        </>
-      ) }]} />
+      <Bust who="amina" x={60} y={114} scale={0.84} expr="pleased" talk bold reach={[
+        { side: 'l', mirror: true, pose: 'grip', x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
+          <>
+            <rect x="30" y="78" width="60" height="37" rx="4" fill={PAL.redShade} />
+            <rect x="30" y="77" width="60" height="37" rx="4" fill={PAL.red} />
+            <rect x="30" y="87.6" width="60" height="21" fill="#fbfcfd" />
+            <path d="M46 82.4H74" stroke={PAL.white} strokeWidth="3" />
+            <path d="M42 101Q46 90 49 101T56 101Q59 92 62 101T69 100Q73 93 76 100T81 99" fill="none" stroke={PAL.navy} strokeWidth="3" />
+          </>
+        ) },
+        { side: 'r', pose: 'grip', x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
+      ]} />
     </g>
   ),
 
