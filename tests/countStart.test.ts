@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { countFirstOpen, countStartDone, FIRST_STEPS, setCountEnv, setCounting } from '../src/lib/count';
+import { countFirstOpen, countStartDone, FIRST_STEPS, onFirstTap, setCountEnv, setCounting } from '../src/lib/count';
 import { PRIVACY } from '../src/lib/privacyPage';
 import { proSections } from '../src/content/pro';
 
@@ -52,6 +52,26 @@ describe('the start, counted once per device', () => {
     expect(store.get('vloertaal:count-eerste')).toBe('geopend,start-af');
   });
 
+  it('only opening the page counts nothing: it waits for one real tap, not a click made by a script', () => {
+    setCountEnv(PROD);
+    let listener: ((e: Event) => void) | null = null;
+    const target = {
+      addEventListener: (_: string, fn: unknown) => { listener = fn as (e: Event) => void; },
+      removeEventListener: () => { listener = null; },
+    };
+    const click = (isTrusted: boolean) => listener?.({ isTrusted } as Event);
+    onFirstTap(() => countFirstOpen(true), target);
+    expect(fetchMock).not.toHaveBeenCalled();
+    click(false);
+    expect(fetchMock).not.toHaveBeenCalled();
+    click(true);
+    expect(listener).toBeNull();
+    expect(paths()).toEqual(['/e/eerste/geopend']);
+    // Stopped before a tap: nothing waits any more.
+    onFirstTap(() => countFirstOpen(true), target)();
+    expect(listener).toBeNull();
+  });
+
   it('a reload in the middle of the start keeps its "start-af" to come', () => {
     setCountEnv(PROD);
     countFirstOpen(true);
@@ -99,11 +119,11 @@ describe('the start, counted once per device', () => {
     expect(fetchMock).not.toHaveBeenCalled();
   });
 
-  it('the app counts the first open when it opens, and the end of the start on choosing the country', () => {
+  it('the app counts the first open at the first tap, and the end of the start on choosing the country', () => {
     expect([...FIRST_STEPS]).toEqual(['geopend', 'start-af']);
     const app = readFileSync('src/App.tsx', 'utf8');
     // New: no help language chosen yet. Not on the coaches' page or the owner's (#begeleiders, #beheer).
-    expect(app).toContain('if (!coachesRequested() && !adminRequested()) countFirstOpen(!start.progress.onboarded);');
+    expect(app).toContain('if (coachesRequested() || adminRequested()) return;\n    if (start.progress.onboarded) countFirstOpen(false);\n    else return onFirstTap(() => countFirstOpen(true));');
     const country = app.slice(app.indexOf("if (step === 'country')"), app.indexOf("if (step === 'phone')"));
     // The country of work, or for who learns for daily life "Waar woon je?": both end the start.
     expect(country).toContain('(choice: T) => { save(choice); countStartDone(); }');
@@ -114,7 +134,7 @@ describe('the start, counted once per device', () => {
 
   it('is what the privacy statement and the professionals’ page say', () => {
     const counting = PRIVACY.find((s) => s.id === 'tellen')!.paras.join(' ');
-    for (const fact of ['één keer per telefoon', 'voor het eerst opent', 'tot en met het land', 'Niet wat je koos', 'voordat je het tellen kunt uitzetten']) {
+    for (const fact of ['één keer per telefoon', 'voor het eerst gebruikt', 'eerste tik', 'tot en met het land', 'Niet wat je koos', 'voordat je het tellen kunt uitzetten']) {
       expect(counting, fact).toContain(fact);
     }
     expect(PRIVACY.find((s) => s.id === 'kort')!.paras.join(' ')).toContain('hoeveel mensen beginnen');
