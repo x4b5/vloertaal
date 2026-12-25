@@ -1,3 +1,4 @@
+import { verdiepingen } from './echt/signaal';
 import { vaatspons, zeepbellen, zeepstuk } from './echt/huisspul';
 import { doekstapel } from './echt/gerei';
 import { Verfplas } from './echt/verf';
@@ -35,28 +36,8 @@ export default {
   // "de verdieping": the floor, the storey — a building of three storeys, the middle one yellow, an arrow at it.
   'w.verdieping': () => (
     <g>
-      <Ground cx={68} cy={106} rx={40} ry={4} />
-      <rect x="36" y="20" width="66" height="85" rx="3" fill={PAL.line} />
-      <rect x="36" y="20" width="56" height="85" rx="3" fill={PAL.mist} />
-      <rect x="32" y="14" width="74" height="8" rx="3" fill={PAL.slate} />
-      {/* Top and bottom storey: grey windows, a door */}
-      <g fill={PAL.steel}>
-        <rect x="44" y="28" width="12" height="14" rx="2" />
-        <rect x="62" y="28" width="12" height="14" rx="2" />
-        <rect x="80" y="28" width="12" height="14" rx="2" />
-        <rect x="44" y="84" width="12" height="13" rx="2" />
-        <rect x="80" y="84" width="12" height="13" rx="2" />
-      </g>
-      <rect x="62" y="84" width="12" height="21" rx="2" fill={PAL.slate} />
-      {/* The middle storey, lit up */}
-      <rect x="32" y="49" width="74" height="28" rx="3" fill={PAL.yellowShade} />
-      <rect x="32" y="49" width="64" height="28" rx="3" fill={PAL.yellow} />
-      <g fill={PAL.white}>
-        <rect x="44" y="56" width="12" height="14" rx="2" />
-        <rect x="62" y="56" width="12" height="14" rx="2" />
-        <rect x="80" y="56" width="12" height="14" rx="2" />
-      </g>
-      <Arrow from={[9, 63]} to={[28, 63]} color={PAL.sky} width={7} head={11} />
+      {verdiepingen()}
+      <Arrow from={[5, 62]} to={[27, 62]} color={PAL.sky} width={7} head={11} />
     </g>
   ),
 

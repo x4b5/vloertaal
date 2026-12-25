@@ -1,3 +1,4 @@
+import { koffiepak } from './echt/signaal';
 import { Rook } from './echt/rook';
 import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
@@ -5,7 +6,7 @@ import { kraan, last, lopendeband, productie } from './echt/werkvloer';
 import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Pose } from './poses';
@@ -178,19 +179,9 @@ export default {
 
   // "het product": the product — a finished, packed item: a blue retail box with a label and barcode
   'w.product': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={62} cy={105} rx={36} ry={4.5} />
-      <path d="M86 26L98 18V94L86 102Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="2" />
-      <path d="M34 26L46 18H98L86 26Z" fill={PAL.blueLight} stroke={PAL.blueLight} strokeWidth="2" />
-      <rect x="34" y="26" width="52" height="76" rx="3" fill={PAL.blue} />
-      <circle cx="60" cy="48" r="13" fill={PAL.yellow} />
-      <circle cx="60" cy="48" r="6" fill={PAL.orange} />
-      {/* Label with barcode */}
-      <rect x="40" y="70" width="40" height="24" rx="3" fill={PAL.white} />
-      <path d="M46 75V89M49.5 75V89M54 75V89M58 75V89M61 75V89M65.5 75V89M70 75V89M74 75V89" stroke={PAL.ink} strokeWidth="2" />
-      <path d="M48 75V89M63 75V89M72 75V89" stroke={PAL.ink} strokeWidth="1" />
-      <Shine d="M38 34V58" width={3.5} opacity={0.45} />
-      <Sparkle x={22} y={30} r={8} />
+    <g>
+      {koffiepak()}
+      <Sparkle x={20} y={30} r={8} />
     </g>
   ),
 

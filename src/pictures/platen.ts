@@ -30,7 +30,7 @@ const PLATEN: Record<string, string> = {
   '0,0.98,-0.34': 'w.advertentie w.picklijst',
   'd3': 'w.aed w.kast w.laadpaal w.postvak w.radio w.vulopening',
   '0,1.01,-0.25': 'w.afvalpas w.bankrekening w.kaartje w.klantenkaart',
-  'd1': 'w.appartement w.bibliotheek w.kluisje w.koelcel w.lift w.minibar w.sanitairgebouw w.schap w.supermarkt w.verdieping w.vriescel w.winkel w.zekering',
+  'd1': 'w.appartement w.bibliotheek w.kluisje w.koelcel w.lift w.minibar w.sanitairgebouw w.schap w.supermarkt w.vriescel w.winkel w.zekering',
   'd0': 'w.automatisch w.brandmeldcentrale w.prikklok w.sleutelkast',
   '243,0.9,-0.4': 'w.avond',
   '0,0.6,-0.17': 'w.bankpas',
