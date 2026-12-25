@@ -63,7 +63,9 @@ const check = part(() => import('./components/Check'));
 /** "Wat is er nieuw?" (from Over) and the card for a colleague: out of the start (24 December 2026). */
 const news = part(() => import('./components/News'));
 const colleague = part(() => import('./components/ColleagueCard'));
-const PARTS: Part<unknown>[] = [news, colleague, check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
+/** The sizes that keep every lesson screen on one screen (src/components/useFitScreen.ts): first, a lesson may open soon. */
+const fitScreen = part(() => import('./components/FitScreen'));
+const PARTS: Part<unknown>[] = [fitScreen, news, colleague, check, myWords, settings, pocket, milestone, coaches, admin, certificate, story, toets, samen, gesprek];
 
 /** The file of a screen of App (its View name), when it has one of its own. */
 const OF_VIEW: Partial<Record<string, Part<unknown>>> = { settings, news, colleague, mywords: myWords, pocket, coaches, admin, certificate, kaart: certificate, keep: milestone, streak: milestone, stopped: milestone, scene, story, stories: story, samen, gesprek, 'check-result': check, toets, 'toets-result': toets, 'toets-page': toets, 'toets-offer': toets };

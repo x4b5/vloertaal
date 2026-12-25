@@ -74,12 +74,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Empieza con la boca medio abierta y los labios redondos. Luego haz los labios pequeños, hasta «uu». Siguen redondos.', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'Empieza con la boca medio abierta y los labios estirados. Luego casi cierra la boca, hasta «ie».', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'Empieza con la boca abierta. Luego haz los labios pequeños y redondos, hasta «oe».', // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "Atención a «{k}»: los labios siguen redondos hasta el final.", // nieuw, nalezen
-    'k.tip.eu': "Atención a «{k}»: labios redondos, la lengua adelante.", // nieuw, nalezen
-    'k.tip.uu': "Atención a «{k}»: labios como para un beso, la lengua adelante.", // nieuw, nalezen
-    'k.tip.ij': "Atención a «{k}»: labios estirados, como en una sonrisa.", // nieuw, nalezen
-    'k.tip.g': "Atención a «{k}»: en el fondo de la boca, con aire.", // nieuw, nalezen
   },
 };
 export default t;

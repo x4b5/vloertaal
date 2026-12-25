@@ -24,12 +24,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'Begin met je mond half open en ronde lippen. Maak je lippen dan klein, tot uu. Je lippen blijven rond.',
     'k.uitleg.ij': 'Begin met je mond half open en brede lippen. Doe je mond dan bijna dicht, tot ie.',
     'k.uitleg.ou': 'Begin met je mond open. Maak je lippen dan klein en rond, tot oe.',
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': 'Let op de "{k}": houd je lippen rond, tot het eind.',
-    'k.tip.eu': 'Let op de "{k}": ronde lippen, je tong naar voren.',
-    'k.tip.uu': 'Let op de "{k}": lippen als voor een kus, je tong naar voren.',
-    'k.tip.ij': 'Let op de "{k}": brede lippen, als bij een lach.',
-    'k.tip.g': 'Let op de "{k}": maak hem achter in je mond, met lucht.',
   },
 };
 export default t;

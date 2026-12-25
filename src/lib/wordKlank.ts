@@ -1,34 +1,32 @@
-import { gloss, type Bilingual } from '../i18n';
-import type { HelpLanguage } from '../i18n/types';
 import { firstTimes } from './firstTimes';
 
 /**
- * The tip on a word card about the hard Dutch sound in the word (Xavier, 23 December 2026: with
- * "huis", say to watch the ui): the sound's letters marked in the word, and one short line under it
- * in the help language. Nothing to tap. One sound per word (the first by HARD's order), and only on
- * the first TIP_TIMES word cards of that sound, so the card stays calm; the full card with the mouth
- * is under Hulp › Hoe zeg je het? (src/content/klankMond.ts).
+ * The hard Dutch sound in the word on a word card (Xavier, 23 December 2026): its letters are marked
+ * in the word. Nothing to tap, and no text: the line under the word that said how to make the sound
+ * is gone since 25 December 2026 (Xavier: too much information; the mark stays). One sound per word
+ * (the first by HARD's order), and only on the first MARK_TIMES word cards of that sound, so the card
+ * stays calm; how to say it is under Hulp › Hoe zeg je het? (src/content/klankMond.ts).
  *
  * The sounds: the round front vowels and diphthongs (ui, eu, uu), ij/ei, and g/ch.
  *
  * Read from the spelling, left to right, the longest letter group first ("moeite" is m-oei-t-e, not
- * m-o-ei-…). When the spelling is not sure, no tip: a wrong one does more harm than none.
+ * m-o-ei-…). When the spelling is not sure, no mark: a wrong one does more harm than none.
  */
-export type TipSound = 'ui' | 'eu' | 'uu' | 'ij' | 'g';
-export const HARD: readonly TipSound[] = ['ui', 'eu', 'uu', 'ij', 'g'];
+export type HardSound = 'ui' | 'eu' | 'uu' | 'ij' | 'g';
+export const HARD: readonly HardSound[] = ['ui', 'eu', 'uu', 'ij', 'g'];
 
 /** The letters of the sound in this word, and where they are in it. */
 export interface WordKlank {
-  sound: TipSound;
+  sound: HardSound;
   letters: string;
   at: number;
 }
 
 /** Letter groups, longest first, and the hard sound each one is (null: none of them). */
-const GROUPS: readonly [string, TipSound | null][] = [
+const GROUPS: readonly [string, HardSound | null][] = [
   ['eeuw', null], ['ieuw', null], ['oei', null],
   ['ui', 'ui'], ['eu', 'eu'], ['uu', 'uu'], ['ij', 'ij'], ['ei', 'ij'],
-  // ng is one sound (gang), and in "aangifte" the spelling cannot tell: no tip.
+  // ng is one sound (gang), and in "aangifte" the spelling cannot tell: no mark.
   ['ng', null], ['ch', 'g'], ['g', 'g'],
 ];
 
@@ -59,31 +57,11 @@ export function hardKlank(nl: string): WordKlank | undefined {
   return HARD.map((s) => found.find((f) => f.sound === s)).find((f) => f !== undefined);
 }
 
-/** On how many word cards a sound gets its tip. */
-export const TIP_TIMES = 3;
+/** On how many word cards a sound is marked. */
+export const MARK_TIMES = 3;
 
-/** The sound to point at on this word card, counted: undefined once the learner has had its tips. */
-export function klankTipDue(nl: string): WordKlank | undefined {
+/** The sound to point at on this word card, counted: undefined once the learner has seen it often enough. */
+export function klankMarkDue(nl: string): WordKlank | undefined {
   const klank = hardKlank(nl);
-  return klank && firstTimes(`klank-${klank.sound}`, TIP_TIMES) ? klank : undefined;
-}
-
-/** The tips in English; {k} is the letters in the word. Translations: src/i18n/sounds/<lang>.ts. */
-export const TIPS: Record<TipSound, string> = {
-  ui: 'Watch the "{k}": keep your lips round, right to the end.',
-  eu: 'Watch the "{k}": round lips, your tongue forward.',
-  uu: 'Watch the "{k}": lips as for a kiss, your tongue forward.',
-  ij: 'Watch the "{k}": wide lips, as in a smile.',
-  g: 'Watch the "{k}": make it at the back of your mouth, with air.',
-};
-
-export const klankTipId = (sound: TipSound) => `k.tip.${sound}`;
-
-/** Every translation key of the tips (for tests/i18n.test.ts). */
-export const klankTipIds = (): string[] => HARD.map(klankTipId);
-
-export function klankTip(klank: WordKlank, lang?: HelpLanguage): Bilingual {
-  const text = gloss(klankTipId(klank.sound), TIPS[klank.sound], lang);
-  const fill = (s: string) => s.replace('{k}', klank.letters);
-  return { ...text, en: fill(text.en), ...(text.help ? { help: fill(text.help) } : {}) };
+  return klank && firstTimes(`klank-${klank.sound}`, MARK_TIMES) ? klank : undefined;
 }

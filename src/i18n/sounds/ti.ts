@@ -74,12 +74,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': 'መጀመርታ፣ ኣፍ ፍርቂ ክፉትን ከናፍር ክቡባትን። ድሕሪኡ ከናፍር ይንእሱ፣ ክሳብ «uu»። ከናፍር ክቡባት ይጸንሑ።', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': 'መጀመርታ፣ ኣፍ ፍርቂ ክፉትን ከናፍር ተዘርጊሖምን። ድሕሪኡ ኣፍ ዳርጋ ይዕጾ፣ ክሳብ «ie»።', // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': 'መጀመርታ፣ ኣፍ ክፉት። ድሕሪኡ ከናፍር ንኣሽቱን ክቡባትን ይኾኑ፣ ክሳብ «oe»።', // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "ትኩረት ናብ «{k}»፦ ከናፍር ክሳብ መወዳእታ ክቡባት ይጸንሑ።", // nieuw, nalezen
-    'k.tip.eu': "ትኩረት ናብ «{k}»፦ ከናፍር ክቡባት፣ ልሳን ኣብ ቅድሚት።", // nieuw, nalezen
-    'k.tip.uu': "ትኩረት ናብ «{k}»፦ ከናፍር ከም ንምስዓም፣ ልሳን ኣብ ቅድሚት።", // nieuw, nalezen
-    'k.tip.ij': "ትኩረት ናብ «{k}»፦ ከናፍር ዝተዘርግሓ፣ ከም ኣብ ፍሽኽታ።", // nieuw, nalezen
-    'k.tip.g': "ትኩረት ናብ «{k}»፦ ኣብ ድሕሪት ኣፍ፣ ምስ ኣየር።", // nieuw, nalezen
   },
 };
 export default t;
