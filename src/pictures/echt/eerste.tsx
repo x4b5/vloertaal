@@ -1,7 +1,7 @@
 import { Move } from '../kit';
 import { prisma, stang, vel } from './bouw';
 import { kijk } from './ruimte';
-import { at, teken, tint, type Pt } from './teken';
+import { at, blok, teken, tint, type Pt } from './teken';
 
 /** Things of the first topics (../wordsFirst.ts), apart, so that a new learner waits for little: a snail, stairs, a full glass. */
 
@@ -83,4 +83,31 @@ export const Vol = teken('volglas', (p) => {
 });
 export const straal = teken('waterstraal', (p) => {
   p.p('M222 -10H258L254 140Q240 150 226 140Z', p.lin(222, 0, 258, 0, [0, '#8cc8e6'], [0.4, '#eaf7fd'], [1, '#5fa9cf'])).e(240, 143, 40, 8, '#ffffff', { o: 0.8 });
+});
+
+/** A small factory in the distance: brick, saw-tooth roof, a chimney. */
+const fabriek = (id: string, x: number, c: string) => teken(id, (p) => {
+  p.p(blok(x + 70, 74, 20, 80), p.lin(x + 70, 0, x + 90, 0, [0, tint(c, 0.25)], [1, tint(c, -0.45)])).p(blok(x + 67, 70, 26, 8, 2), tint(c, -0.4));
+  for (const i of [0, 1, 2]) p.p(`M${x + i * 40} 142L${x + 32 + i * 40} 106H${x + 40 + i * 40}V142Z`, p.lin(0, 106, 0, 142, [0, '#dfe6ea'], [1, '#76828a'])).p(`M${x + 32 + i * 40} 108H${x + 40 + i * 40}V140H${x + 32 + i * 40}Z`, '#8fc4de');
+  p.p(blok(x, 140, 120, 66), p.lin(x, 140, x + 120, 206, [0, tint(c, 0.3)], [0.5, c], [1, tint(c, -0.35)])).p(blok(x - 3, 137, 126, 7, 1), '#eef2f4');
+  for (const k of [10, 38, 90]) p.p(blok(x + k, 156, 20, 20, 1), '#ffffff').p(blok(x + k + 2, 158, 16, 16), '#a9d1ee').l(`M${x + k + 10} 158V174`, '#ffffff', 2);
+  p.p(blok(x + 64, 160, 20, 46, 1), '#39444c');
+});
+export const fabriekBlauw = fabriek('fabriekblauw', 14, '#3a78ad');
+export const fabriekGroen = fabriek('fabriekgroen', 346, '#4a8c5c');
+
+export const wc = teken('wc', (p) => {
+  p.grond(236, 436, 150, 22, 0.45);
+  const wit = (x1: number, x2: number) => p.lin(x1, 0, x2, 0, [0, '#dbe3e7'], [0.25, '#ffffff'], [0.6, '#eef2f4'], [1, '#a9b5bc']);
+  // The cistern with its lid and the button
+  p.p(blok(128, 60, 216, 170, 16), wit(128, 344)).p(blok(118, 42, 236, 28, 12), wit(118, 354)).p(blok(124, 68, 224, 5, 2), '#a9b5bc', { o: 0.7 });
+  p.e(236, 46, 34, 9, '#8d989f').e(236, 43, 31, 7, '#e6ebee').l('M236 37V50', '#8d989f', 2);
+  // The lid stands open against it, the seat and the bowl
+  p.p('M150 236C140 130 170 100 236 100S332 130 322 236Z', wit(142, 330), { stroke: '#b9c4ca', sw: 2 });
+  p.p('M166 330C176 372 172 402 158 428Q236 446 314 428C300 402 296 372 306 330Z', wit(158, 314));
+  p.p('M92 262C92 336 158 372 236 372S380 336 380 262Z', p.lin(92, 0, 380, 0, [0, '#ccd6db'], [0.28, '#ffffff'], [0.6, '#eaeff2'], [1, '#93a0a8']));
+  p.e(236, 262, 146, 56, '#b9c4ca').e(236, 256, 146, 55, p.lin(92, 200, 380, 310, [0, '#ffffff'], [1, '#d3dce1']));
+  p.e(236, 258, 100, 35, '#93a0a8').e(236, 262, 96, 31, p.lin(0, 230, 0, 294, [0, '#c3ced4'], [1, '#f7fafb'])).e(236, 274, 54, 14, '#8fd0ee').e(224, 271, 20, 4, '#e3f5fd');
+  p.gloed(132, 306, 14, 34, '#ffffff', 0.9, 'rotate(-28 132 306)');
+  p.p(blok(188, 200, 18, 14, 4), '#aab5bc').p(blok(266, 200, 18, 14, 4), '#aab5bc');
 });

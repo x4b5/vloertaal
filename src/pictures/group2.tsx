@@ -6,7 +6,7 @@ import { QuestionMark, Ground, Move, PAL, Shade, Shine, SKIN } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { Pose } from './poses';
-import { wc } from './echt/spullen';
+import { wc } from './echt/eerste';
 
 /** Word pictures, group 2 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 

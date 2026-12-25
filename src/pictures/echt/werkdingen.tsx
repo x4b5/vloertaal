@@ -153,17 +153,6 @@ export const winkelpui = teken('winkelpui', (p) => {
   p.p('M40 142H264V160H40Z', '#1b2329', { o: 0.2 });
 });
 
-/** A small factory in the distance: brick, saw-tooth roof, a chimney. */
-const fabriek = (id: string, x: number, c: string) => teken(id, (p) => {
-  p.p(blok(x + 70, 74, 20, 80), p.lin(x + 70, 0, x + 90, 0, [0, tint(c, 0.25)], [1, tint(c, -0.45)])).p(blok(x + 67, 70, 26, 8, 2), tint(c, -0.4));
-  for (const i of [0, 1, 2]) p.p(`M${x + i * 40} 142L${x + 32 + i * 40} 106H${x + 40 + i * 40}V142Z`, p.lin(0, 106, 0, 142, [0, '#dfe6ea'], [1, '#76828a'])).p(`M${x + 32 + i * 40} 108H${x + 40 + i * 40}V140H${x + 32 + i * 40}Z`, '#8fc4de');
-  p.p(blok(x, 140, 120, 66), p.lin(x, 140, x + 120, 206, [0, tint(c, 0.3)], [0.5, c], [1, tint(c, -0.35)])).p(blok(x - 3, 137, 126, 7, 1), '#eef2f4');
-  for (const k of [10, 38, 90]) p.p(blok(x + k, 156, 20, 20, 1), '#ffffff').p(blok(x + k + 2, 158, 16, 16), '#a9d1ee').l(`M${x + k + 10} 158V174`, '#ffffff', 2);
-  p.p(blok(x + 64, 160, 20, 46, 1), '#39444c');
-});
-export const fabriekBlauw = fabriek('fabriekblauw', 14, '#3a78ad');
-export const fabriekGroen = fabriek('fabriekgroen', 346, '#4a8c5c');
-
 /** A laid table in a restaurant with a folded card; the clock on the card is drawn over it. */
 export const gedekteTafel = teken('gedektetafel', (p) => {
   p.grond(240, 428, 150, 16, 0.42);

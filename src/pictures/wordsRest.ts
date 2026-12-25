@@ -1,3 +1,4 @@
+import './toestel';
 import type { JSX } from 'react';
 import group3 from './group3';
 import group4 from './group4';
@@ -261,4 +262,5 @@ const words: Record<string, () => JSX.Element> = {
   ...groupBeeld2,
 };
 export default words;
+export { platen } from './platen';
 export const url: string = import.meta.url;

@@ -7,7 +7,7 @@ import { pictureIdOf } from '../content/taalBe/ids';
 import { emojiIconId } from '../content/tipIcons';
 import { SIGNS } from './borden';
 import { lightDrawing, turned } from './licht';
-import type { Plaat } from './platen';
+import type { Plaat } from './platenEerste';
 
 /**
  * Original word pictures (flat vector, in the cast's style; see docs/tekenstijl.md).
@@ -56,7 +56,10 @@ export function loadFirstPictures(): Promise<void> {
 /** Loads every word picture (once; again after a failure). */
 export function loadPictures(): Promise<void> {
   loading ??= Promise.all([import('./wordsRest'), loadFirstPictures()]).then(
-    ([m]) => arrived(m, 'all'),
+    ([m]) => {
+      platen = m.platen;
+      arrived(m, 'all');
+    },
     (e) => {
       loading = undefined;
       throw e;

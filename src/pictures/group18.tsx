@@ -1,5 +1,5 @@
-import { fabriekBlauw, fabriekGroen } from './echt/werkdingen';
-import { kantine } from './echt/plekken';
+import { fabriekBlauw, fabriekGroen } from './echt/eerste';
+import { kantine } from './echt/kantine';
 import { Fingers } from './samen';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, Tick } from './kitMeer';

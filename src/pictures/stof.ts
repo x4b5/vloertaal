@@ -1,5 +1,5 @@
 import { HEX, holder, plain, soft, toward, zetMeer } from './licht';
-import type { Plaat } from './platen';
+import type { Plaat } from './platenEerste';
 
 /**
  * What a thing is made of (the owner, 25 December 2026: "je ziet nog te veel dat het opgebouwd is door standaard
@@ -88,9 +88,9 @@ function witteRand(g: SVGGElement): void {
 /** Colours of the back sheet in the older drawings, and of the white sheet in front of it. */
 const RUG = new Set(['#d6dee3', '#cfd8de', '#8a96a0', '#9aa5ab']);
 const INKT = new Set(['#9aa5ab', '#cfd8de']);
-const getal = (el: Element, k: string): number => Number(el.getAttribute(k) ?? 0);
+export const getal = (el: Element, k: string): number => Number(el.getAttribute(k) ?? 0);
 /** The same shape drawn again right in front of `el` (a drawing gives a thing its depth with a darker copy behind it). */
-function voorkant(el: Element): Element | undefined {
+export function voorkant(el: Element): Element | undefined {
   const next = el.nextElementSibling;
   const voor = next?.matches(`${el.tagName}[fill]`) ? next : [...(next?.querySelectorAll(`${el.tagName}[fill]`) ?? [])].find((r) => !r.closest('mask, clipPath, defs'));
   if (!voor || voor.hasAttribute('transform') || !/^(translate\([-\d. ]+\))?$/.test(el.getAttribute('transform') ?? '')) return undefined;
@@ -99,35 +99,11 @@ function voorkant(el: Element): Element | undefined {
   return ver('width') + ver('height') === 0 && ver('x') <= 4 && ver('y') <= 5 ? voor : undefined;
 }
 /** Puts the copy behind it this far to the side and down. */
-function achterlangs(el: Element, voor: Element, dx: number, dy: number): void {
+export function achterlangs(el: Element, voor: Element, dx: number, dy: number): void {
   if (el.tagName === 'path') return el.setAttribute('transform', `translate(${dx} ${dy})`);
   el.removeAttribute('transform');
   el.setAttribute('x', String(getal(voor, 'x') + dx));
   el.setAttribute('y', String(getal(voor, 'y') + dy));
-}
-
-/** A phone: a thin metal edge and the screen almost up to it. The drawings give it a thick dark frame. */
-function toestel(g: SVGGElement): void {
-  for (const voor of g.querySelectorAll('rect[fill="#3c4a56"]')) {
-    const [w, h] = [getal(voor, 'width'), getal(voor, 'height')];
-    if (voor.closest('.echt, mask, clipPath, defs') || Math.max(h / w, w / h) < 1.2 || Math.max(h / w, w / h) > 2.4 || Math.min(w, h) < 16 || getal(voor, 'rx') < 3.5 || getal(voor, 'rx') > Math.min(w, h) * 0.22) continue;
-    // Inside a `Shade` it is drawn twice, with the shade over it
-    const inShade = voor.previousElementSibling?.tagName === 'mask';
-    const groep = inShade ? voor.parentElement! : voor;
-    const scherm = groep.nextElementSibling;
-    if (!scherm?.matches('rect[fill]') || getal(scherm, 'width') < w * 0.6 || getal(scherm, 'height') < h * 0.6) continue;
-    const kort = Math.min(w, h);
-    const [x, y, r] = [getal(voor, 'x'), getal(voor, 'y'), Math.min(kort * 0.15, getal(voor, 'rx') * 1.2)];
-    const zet = (e: Element, m: Record<string, number | string>) => { for (const [k, v] of Object.entries(m)) e.setAttribute(k, String(v)); };
-    const el = groep.previousElementSibling;
-    if (el?.matches('rect[fill="#26313a"]') && voorkant(el) === voor) {
-      zet(el, { fill: '#8a96a0', rx: r, 'data-dik': 3 });
-      achterlangs(el, voor, 0.9, 0.5);
-    }
-    zet(voor, { 'data-dik': 3, 'data-kant': '#8a96a0', fill: '#12171c', rx: r, stroke: '#8a96a0', 'stroke-width': kort * 0.02 });
-    zet(scherm, { x: x + kort * 0.05, y: y + kort * 0.05, width: w - kort * 0.1, height: h - kort * 0.1, rx: r * 0.72 });
-    if (inShade) groep.querySelector(':scope > ellipse')?.remove();
-  }
 }
 
 /**
@@ -165,9 +141,12 @@ function papier(g: SVGGElement): void {
   }
 }
 
+/** What only the later pictures need (./toestel.ts). */
+export const later: ((g: SVGGElement) => void)[] = [];
+
 zetMeer((g, slab) => {
   papier(g);
-  toestel(g);
+  for (const fn of later) fn(g);
   if (slab) addDepth(g, slab);
   for (const el of g.querySelectorAll<SVGGraphicsElement>('[fill]')) {
     if (el.closest('.pic-side, .echt, clipPath, mask, defs')) continue;
