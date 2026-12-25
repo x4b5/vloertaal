@@ -448,8 +448,8 @@ export default {
       {/* Phone held to the ear, his fingers round its back (pose "hold"); his arm from the shoulder,
           the elbow down and out (6 December 2026) */}
       <Bust who="bram" look="l" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118] }]} />
-      <Bubble x={74} y={12} w={38} h={26} tail="left">
-        <Dots cx={93} cy={25} gap={9} r={3.2} color={PAL.sky} />
+      <Bubble x={2} y={4} w={38} h={26} naar={[30.6, 77.2, 17.3]}>
+        <Dots cx={21} cy={17} gap={9} r={3.2} color={PAL.sky} />
       </Bubble>
       <path d="M86 52Q92 58 86 64M92 48Q100 58 92 68" fill="none" stroke={PAL.sky} strokeWidth="3.2" strokeLinecap="round" />
     </g>

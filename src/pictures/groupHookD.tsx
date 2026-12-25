@@ -93,8 +93,8 @@ export default {
           </Sheet>
         ) }]} />
       </g>
-      <g transform="translate(1 0) scale(0.85)">
-        <Bubble x={6} y={8} w={34} h={28} tail="left">
+      <g transform="translate(14 0) scale(0.85)">
+        <Bubble x={6} y={8} w={34} h={28} naar={[22.1, 99.4, 30.2]}>
           <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
         </Bubble>
       </g>

@@ -16,7 +16,7 @@ export default {
         </Bubble>
       </g>
       <g transform="translate(18 1) scale(0.85)">
-        <Bubble x={70} y={14} w={44} h={30} tail="left" fill="#fff3d6" depth={PAL.yellowLight}>
+        <Bubble x={70} y={14} w={44} h={30} fill="#fff3d6" depth={PAL.yellowLight} naar={[65.2, 89.6, 81.3]}>
           <path d="M78 22H86M82 22V30M78 30H86M90 22V30H98M98 22V30M90 26H98M78 36H84V40M80 36V40M88 36H98" stroke={PAL.orangeShade} strokeWidth="2.4" fill="none" strokeLinecap="round" />
         </Bubble>
       </g>

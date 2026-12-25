@@ -8,7 +8,7 @@ export default {
   // card with her own face and a line for her name: she says who she is.
   'w.noemen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bubble x={46} y={10} w={64} h={50} tail="left">
+      <Bubble x={46} y={10} w={64} h={50} naar={[54.4, 80.4, 69.1]}>
         {/* Her card: her face, and a line for the name */}
         <rect x="52" y="16" width="52" height="38" rx="3" fill={PAL.white} />
         <rect x="55" y="19" width="23" height="32" rx="2" fill={PAL.yellowLight} />

@@ -44,7 +44,7 @@ export default {
       <Bust who="henk" x={95} y={128} scale={0.7} expr="pleased" flip />
       <Bust who="amina" x={27} y={128} scale={0.7} expr="pleased" talk
         reach={[{ side: 'r', x: 60, y: 111, rotate: 8, scale: 0.46, elbow: [57, 128] }]} />
-      <Bubble x={36} y={4} w={48} h={27} tail="left">
+      <Bubble x={36} y={4} w={48} h={27} naar={[39.8, 85.5, 52.4]}>
         <Dots cx={60} cy={17.5} gap={11} r={3.9} color={PAL.skyShade} />
       </Bubble>
     </g>
@@ -74,7 +74,7 @@ export default {
   'w.boos': () => (
     <g>
       <Bust who="henk" x={43.6} y={122} scale={0.72} emotion="angry" arms="crossed" bold />
-      <Bubble x={66} y={10} w={44} h={38} tail="left" fill="#ffe3e3" depth={PAL.redLight}>
+      <Bubble x={66} y={10} w={44} h={38} fill="#ffe3e3" depth={PAL.redLight} naar={[56.7, 79.1, 76]}>
         <path d="M75 35L81 21L87 35L93 21L99 35L103 26" fill="none" stroke={PAL.redShade} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
       </Bubble>
       <Motion x={24} y={42} dir={-130} spread={70} n={3} len={7} gap={6} color={PAL.red} width={3.6} />
@@ -118,13 +118,13 @@ export default {
     <g>
       <Bust who="bram" x={23} y={132} scale={0.68} expr="neutral" />
       <Bust who="jada" x={97} y={132} scale={0.68} expr="disappointed" flip />
-      <g transform="translate(3 0) scale(0.85)">
-        <Bubble x={10} y={14} w={42} h={34} tail="left" fill="#e8f9d9" depth={PAL.lime}>
+      <g transform="translate(8 0) scale(0.85)">
+        <Bubble x={10} y={14} w={42} h={34} fill="#e8f9d9" depth={PAL.lime} naar={[32.4, 106.7, 41]}>
           <Tick x={31} y={30} r={11} />
         </Bubble>
       </g>
-      <g transform="translate(15 0) scale(0.85)">
-        <Bubble x={68} y={14} w={42} h={34} tail="right" fill="#ffe3e3" depth={PAL.redLight}>
+      <g transform="translate(10 0) scale(0.85)">
+        <Bubble x={68} y={14} w={42} h={34} fill="#ffe3e3" depth={PAL.redLight} naar={[87.6, 106.7, 79]}>
           <Cross x={89} y={30} r={11} />
         </Bubble>
       </g>

@@ -21,8 +21,8 @@ export default {
       <Hand pose="side" x={49.6} y={79.8} rotate={-128} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={14} mirror />
       <Motion x={54} y={74} dir={-110} spread={50} n={2} len={5} gap={4} color={PAL.line} width={2.6} />
       {/* "Hello? Can you hear me?" No answer */}
-      <Bubble x={84} y={2} w={32} h={25} tail="left">
-        <QuestionMark x={100} y={14.5} size={19} color={PAL.sky} />
+      <Bubble x={42} y={2} w={32} h={25} naar={[65.7, 54.5, 57.3]}>
+        <QuestionMark x={58} y={14.5} size={19} color={PAL.sky} />
       </Bubble>
     </g>
   ),

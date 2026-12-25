@@ -16,7 +16,7 @@ export default {
       <circle cx="68.6" cy="107.4" r="3" fill={PAL.navy} />
       <path d="M73.4 106H78M73.4 109.4H77" stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
       {/* The question */}
-      <Bubble x={8} y={10} w={36} h={30} tail="right">
+      <Bubble x={8} y={10} w={36} h={30} tail="none">
         <QuestionMark x={26} y={25} size={22} color={PAL.sky} />
       </Bubble>
       {/* The index finger pointing at him, seen from the side (5 December 2026, pose "press") */}

@@ -8,7 +8,7 @@ export default {
   'w.advies': () => (
     <g strokeLinejoin="round">
       <Bust who="amina" x={41.6} y={122} scale={0.68} expr="pleased" talk bold />
-      <Bubble x={56} y={8} w={54} h={50} tail="left">
+      <Bubble x={56} y={8} w={54} h={50} naar={[54.2, 80.7, 66.4]}>
         {/* The light bulb */}
         <circle cx="83" cy="27" r="13" fill={PAL.yellow} />
         <path d="M76 34H90L88 41H78Z" fill={PAL.yellow} />

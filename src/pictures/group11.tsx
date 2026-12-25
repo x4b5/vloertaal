@@ -465,7 +465,7 @@ export default {
     <g>
       <Bust who="bram" x={39} y={132} scale={0.75} expr="pleased" talk />
       <g transform="translate(14 0) scale(0.88)">
-        <Bubble x={54} y={8} w={58} h={50} tail="left">
+        <Bubble x={54} y={8} w={58} h={50} naar={[43.8, 98.4, 65.4]}>
           <Move kind="turn" turn={-180} at={[83, 35]}>
             <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
             <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />

@@ -36,7 +36,7 @@ export default {
   'w.klantmanager': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="henk" x={39} y={88} scale={0.68} expr="pleased" talk bold />
-      <Bubble x={68} y={12} w={42} h={24} tail="left"><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
+      <Bubble x={68} y={12} w={42} h={24} naar={[51.6, 47.5, 78]}><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
       {/* The desk: the top, seen a little from above, and the closed front */}
       <path d="M12 78H108L114 94H6Z" fill={PAL.card} />
       <rect x="6" y="94" width="108" height="5" rx="1" fill={PAL.cardShade} />

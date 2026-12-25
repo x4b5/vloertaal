@@ -22,10 +22,10 @@ export default {
   // ('hook'): "oefenen" and "luisteren" are words of the same lesson.
   'be.w.taalhuis': () => (
     <g>
-      <Bubble x={10} y={12} w={44} h={26} tail="left">
+      <Bubble x={10} y={12} w={44} h={26} naar={[44.2, 67.4, 44]}>
         <Dots cx={32} cy={25} gap={10} r={3.6} />
       </Bubble>
-      <Bubble x={66} y={12} w={44} h={26} tail="right">
+      <Bubble x={66} y={12} w={44} h={26} naar={[75.8, 67.4, 76]}>
         <Dots cx={88} cy={25} gap={10} r={3.6} />
       </Bubble>
       <Bust who="amina" x={34} y={98} scale={0.5} bold talk expr="pleased" />

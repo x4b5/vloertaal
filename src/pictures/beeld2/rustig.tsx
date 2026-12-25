@@ -12,7 +12,7 @@ export default {
       <Bust who="henk" x={93} y={134} scale={0.7} flip bold expr="pleased" />
       <Bust who="bram" x={27} y={134} scale={0.7} bold talk expr="pleased" />
       <g transform="translate(6 0) scale(0.85)">
-        <Bubble x={6} y={3} w={80} h={38} tail="left">
+        <Bubble x={6} y={3} w={80} h={38} naar={[39.8, 107.6, 54.6]}>
           <path d="M18 22Q27.5 15.5 37 22T56 22T75 22" fill="none" stroke={PAL.sky} strokeWidth="4.4" strokeLinecap="round" />
         </Bubble>
       </g>

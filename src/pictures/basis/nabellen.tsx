@@ -7,7 +7,7 @@ export default {
   // question (a speech bubble with a question mark): "Have you decided yet?"
   'w.nabellen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bubble x={74} y={8} w={36} h={30} tail="left">
+      <Bubble x={74} y={8} w={36} h={30} naar={[64.2, 75.6, 83.4]}>
         <QuestionMark x={92} y={23} size={24} color={PAL.sky} />
       </Bubble>
       {/* The phone at her ear, in her fist, her arm from her own shoulder, the elbow out */}

@@ -1,3 +1,4 @@
+import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, rond, teken, tint, type Plane, type Teken } from './teken';
 
 /** Things of every day that were still built of circles and bars, with the outline of the real thing (docs/tekenstijl.md, "Geen standaardvormen"). */
@@ -188,22 +189,61 @@ function drinkglas(p: Teken, vol: number): void {
 export const glas = teken('drinkglas', (p) => drinkglas(p, 0));
 export const water = teken('glaswater', (p) => drinkglas(p, 0.74));
 
-/** A suitcase of leather, standing: turned a little, with straps, stitches and metal corners. */
+/** A suitcase of leather, built in space (the owner, 25 December 2026: "koffer is nog plat", "die hengsels klopt niet"): its near side, its end and its top in view, the straps and the seam run round all of them, the handle stands on the middle of the top. */
 export const koffer = teken('reiskoffer', (p) => {
-  p.grond(248, 436, 190, 22);
-  const kant: Plane = (x, y) => [x, y + (x - 60) * 0.09];
-  p.p('M388 150L436 132C444 132 448 138 448 146V384C448 392 444 398 438 400L388 438Z', p.lin(388, 0, 448, 0, [0, '#8a4524'], [1, '#4f2210']));
-  p.op(kant, () => {
-    p.l('M168 118V82C168 66 178 56 194 56H252C268 56 278 66 278 82V118', '#2c130a', 24).l('M168 118V84C168 68 178 58 194 58H252C268 58 278 68 278 84V118', '#7a3c1e', 15).l('M172 90C172 72 182 64 196 63H246', '#c98459', 4, { o: 0.8 });
-    const kast = 'M76 114C160 108 300 108 372 114C384 116 390 122 390 134V390C390 402 384 408 372 410C290 416 160 416 76 410C64 408 58 402 58 390V134C58 122 64 116 76 114Z';
-    p.v(kast, p.lin(58, 112, 390, 410, [0, '#d98a5c'], [0.35, '#b96436'], [0.75, '#94471f'], [1, '#6d2f12']), () => {
-      p.gloed(140, 170, 120, 70, '#ffe2c8', 0.4).gloed(240, 420, 220, 50, '#3a1506', 0.5);
-      p.p('M56 244H392V252H56Z', '#4b1f0c', { o: 0.7 }).p('M56 252H392V256H56Z', '#eab08a', { o: 0.6 });
-    });
-    p.l('M74 126C160 120 300 120 374 126V398C300 404 160 404 74 398Z', '#f0c9a8', 2.6, { dash: '8 6', cap: 'butt', o: 0.7 });
-    for (const x of [112, 294]) p.p(blok(x, 109, 36, 306, 2), p.lin(x, 0, x + 36, 0, [0, '#7a431f'], [0.3, '#a8683a'], [1, '#4b230d'])).l(`M${x + 6} 114V410M${x + 30} 114V410`, '#e9bb92', 2, { dash: '7 5', cap: 'butt', o: 0.6 }).p(`M${x - 5} 214H${x + 41}V264H${x - 5}ZM${x + 5} 224V254H${x + 31}V224Z`, p.lin(x, 214, x + 40, 264, [0, '#fbe6ae'], [0.5, '#c9a23a'], [1, '#77560f'])).l(`M${x + 18} 226V254`, '#fff0c0', 4);
-    p.p('M196 226H250V272H196Z', p.lin(196, 226, 250, 272, [0, '#fff0c0'], [0.45, '#d0a83e'], [1, '#7a5810'])).e(223, 246, 6, 6, '#3a2a08').p('M220 248H226V262H220Z', '#3a2a08');
-    for (const [x, y, t] of [[58, 112, ''], [390, 112, 'scale(-1 1)'], [58, 412, 'scale(1 -1)'], [390, 412, 'scale(-1 -1)']] as const) p.p('M0 40V18C0 6 6 2 18 1L42 0C42 24 24 40 0 40Z', p.lin(x - 20, y - 20, x + 40, y + 40, [0, '#f7dfa2'], [1, '#9a7420']), { t: `translate(${x} ${y}) ${t}` });
+  const [L, B, H] = [330, 118, 228];
+  const r = kijk(L, B, H, { hoek: 33, neer: 25, ver: 1300 }, [26, 454, 432]);
+  const [Z, V, T] = [zij(r, H), voor(r, H, L), bovenop(r, H)];
+  p.op(bovenop(r, 0), () => p.gloed(L / 2 + 10, B / 2 + 6, L * 0.66, B * 0.95, '#1a120c', 0.75));
+  // The body under the faces, so that its edges are round and nothing shows between them
+  const hoek = (x: number, y: number, z: number) => r(x, y, z).map((v) => v.toFixed(1)).join(' ');
+  p.p(`M${hoek(6, 0, 4)}L${hoek(L - 4, 0, 2)}L${hoek(L, B - 6, 2)}L${hoek(L, B, H - 8)}L${hoek(L - 6, B, H)}L${hoek(6, B, H)}L${hoek(0, B - 6, H)}L${hoek(0, 0, H - 8)}L${hoek(0, 0, 10)}Z`, '#6d2f12');
+  const vlak = (m: Plane, w: number, h: number, vul: string, draw: () => void) => p.op(m, () => p.v(blok(1.5, 1.5, w - 3, h - 3, 12), vul, draw));
+  const naad = (w: number, h: number, o: number) => p.l(blok(11, 11, w - 22, h - 22, 7), '#f3cfae', 2, { dash: '7 5', cap: 'butt', o });
+  const riem = (x: number, h: number, licht: number) => p.p(`M${x} -2H${x + 34}V${h + 2}H${x}Z`, p.lin(x, 0, x + 34, 0, [0, tint('#6b3819', licht)], [0.25, tint('#8d5128', licht)], [1, tint('#4a230d', licht)])).l(`M${x + 5} -2V${h + 2}M${x + 29} -2V${h + 2}`, '#e9bb92', 1.6, { dash: '6 5', cap: 'butt', o: 0.6 });
+  const beslag = (x: number, y: number, sx: number, sy: number, donker: number) => p.p('M0 34V14C0 5 5 0 14 0H34C35 7 32 12 26 14C18 17 16 20 14 27C12 32 7 35 0 34Z', p.lin(x, y, x + sx * 34, y + sy * 34, [0, tint('#ffedb8', -donker)], [0.5, tint('#cfa53a', -donker)], [1, tint('#83611a', -donker)]), { t: `translate(${x} ${y}) scale(${sx} ${sy})` });
+  const hoeken = (w: number, h: number, donker: number) => { beslag(1, 1, 1, 1, donker); beslag(w - 1, 1, -1, 1, donker); beslag(1, h - 1, 1, -1, donker); beslag(w - 1, h - 1, -1, -1, donker); };
+
+  // The end, in the shade
+  vlak(V, B, H, p.lin(0, 0, B, H, [0, '#9c4f27'], [0.5, '#7d3917'], [1, '#54230b']), () => {
+    p.p(`M0 78H${B}V84H0Z`, '#35150a', { o: 0.75 }).p(`M0 84H${B}V87H0Z`, '#c98459', { o: 0.5 });
+    naad(B, H, 0.4);
+    hoeken(B, H, 0.16);
+    p.gloed(B, H, B, 70, '#1d0a02', 0.5);
+  });
+  // The top, in the light: the straps come over it
+  vlak(T, L, B, p.lin(0, 0, L, B, [0, '#e7a478'], [0.6, '#cf7f50'], [1, '#b4683b']), () => {
+    naad(L, B, 0.75);
+    riem(64, B, 0.12);
+    riem(232, B, 0.12);
+    hoeken(L, B, 0);
+  });
+  // The near side
+  vlak(Z, L, H, p.lin(0, 0, L, H, [0, '#d0804f'], [0.4, '#b56234'], [0.8, '#91451d'], [1, '#7a3613']), () => {
+    p.gloed(80, 44, 110, 60, '#ffe2c8', 0.4).gloed(L / 2, H + 4, L * 0.6, 44, '#3a1506', 0.55);
+    naad(L, H, 0.65);
+    p.p(`M0 78H${L}V84H0Z`, '#47200d', { o: 0.8 }).p(`M0 84H${L}V87H0Z`, '#f0bd97', { o: 0.6 });
+    hoeken(L, H, 0);
+    riem(64, H, 0);
+    riem(232, H, 0);
+  });
+  // The rounded edges catch the light
+  p.l(`M${hoek(14, 0, H)}L${hoek(L - 12, 0, H)}`, '#f7c9a5', 3.4, { o: 0.7 }).l(`M${hoek(L, 12, H)}L${hoek(L, B - 12, H)}`, '#e9a87d', 2.6, { o: 0.5 }).l(`M${hoek(L, 0, H - 14)}L${hoek(L, 0, 14)}`, '#d98f62', 2.6, { o: 0.55 });
+  p.op(Z, () => {
+    for (const x of [64, 232]) {
+      p.p(blok(x - 6, 56, 46, 48, 6), '#2c1206', { t: 'translate(2 4)', o: 0.5 }).p(`M${x - 1} 56H${x + 35}Q${x + 40} 56 ${x + 40} 61V99Q${x + 40} 104 ${x + 35} 104H${x - 1}Q${x - 6} 104 ${x - 6} 99V61Q${x - 6} 56 ${x - 1} 56ZM${x + 3} 65V95H${x + 31}V65Z`, p.lin(x - 6, 56, x + 40, 104, [0, '#fff3cc'], [0.45, '#d6ab40'], [1, '#77560f'])).l(`M${x + 17} 66V108`, '#f6dc94', 4.6).e(x + 17, 122, 3, 3, '#2a1006').e(x + 17, 140, 3, 3, '#2a1006');
+    }
+    p.p(blok(142, 58, 46, 46, 6), '#2c1206', { t: 'translate(2 4)', o: 0.5 }).p(blok(142, 58, 46, 46, 6), p.lin(142, 58, 188, 104, [0, '#fff6d8'], [0.45, '#d6ab40'], [1, '#7a5810'])).e(165, 77, 6.4, 6.4, '#2c1f06').p('M162.4 79H167.6L170 94H160Z', '#2c1f06');
+  });
+  // The handle: two brass plates on the top, a ring in each, the padded leather grip between them
+  p.op(T, () => {
+    for (const x of [112, 194]) p.p(blok(x, B / 2 - 11, 24, 22, 5), '#5e2c12', { t: 'translate(3 5)', o: 0.6 }).p(blok(x, B / 2 - 11, 24, 22, 5), p.lin(x, 48, x + 24, 72, [0, '#fff3cc'], [1, '#a67f24']));
+    p.gloed(L / 2, B / 2 + 14, 62, 15, '#4a1c08', 0.6);
+  });
+  p.op(zij(r, H, B / 2), () => {
+    p.l('M124 0V-16M206 0V-16', '#8a6414', 11).l('M123 0V-16M205 0V-16', '#f6dc94', 4);
+    const greep = 'M124 -14C124 -40 132 -47 150 -48H180C198 -47 206 -40 206 -14';
+    p.l(greep, '#2c1206', 25).l(greep, p.lin(0, -62, 0, -14, [0, '#a9623a'], [0.5, '#7a3c1e'], [1, '#542410']), 20).l('M121 -20C121 -45 132 -53 150 -54H180C190 -54 198 -51 203 -44', '#e2a27a', 3.6, { o: 0.8 }).l('M131 -16C131 -36 138 -41 152 -41H178C192 -41 199 -36 199 -16', '#f0c9a8', 1.6, { dash: '5 4', cap: 'butt', o: 0.55 });
   });
 });
 

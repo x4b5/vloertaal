@@ -128,8 +128,8 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
       <Bust who="bram" x={27} y={134} scale={0.7} bold emotion="worried" talk />
-      <g transform="translate(4 0) scale(0.85)">
-        <Bubble x={10} y={6} w={40} h={34} tail="left">
+      <g transform="translate(13 0) scale(0.85)">
+        <Bubble x={10} y={6} w={40} h={34} naar={[31.6, 107.6, 39.3]}>
           <ExclaimMark x={30} y={23} size={24} color={PAL.red} />
         </Bubble>
       </g>

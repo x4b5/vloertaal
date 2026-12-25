@@ -22,7 +22,7 @@ export default {
       <g transform="translate(36 52) scale(0.5)"><Machine /></g>
       <Figure who="jada" x={98} y={104} s={0.8} step={0} left expr="neutral" />
       <Figure who="bram" x={21} y={104} s={0.8} step={0} expr="neutral" near={[[15, -59], [23, -51]]} />
-      <Bubble x={34} y={4} w={52} h={38} tail="left">
+      <Bubble x={34} y={4} w={52} h={38} naar={[27.2, 36.9, 44]}>
         <g transform="translate(43 2) scale(0.34)">{still(group7['w.storing']())}</g>
       </Bubble>
     </g>

@@ -1,7 +1,7 @@
-import { Vinger, diep } from './hand';
+import { diep } from './hand';
 import type { ReactNode } from 'react';
 import { digit } from './handMeer';
-import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, r1, type Pt } from './kit';
+import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, type Pt } from './kit';
 
 /**
  * Two hands that no turn of the kit's `Hand` shows well (23 December 2026, the owner on "tekenen" and
@@ -65,6 +65,14 @@ export function WritingHand({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sle
   );
 }
 
+/** The folded fingers of a thumb up, from the little finger to the index finger: the form and its shade underneath. */
+const VINGERS = [
+  ['M33.6 14.6C35.3 15.4 35.4 17.3 34.7 19C33.9 20.9 32.2 21.5 30.3 21.5C27.6 21.5 24.3 20.1 23.2 18.1C22 16.2 21.5 14.3 22.6 13.5C25.4 13.5 30.3 14 33.6 14.6Z', 'M34.7 19C33.9 20.9 32.2 21.5 30.3 21.5C27.6 21.5 24.3 20.1 23.2 18.1C22 16.2 21.5 14.3 22.6 13.5C23.2 17 27 19 30.3 19.2C32.5 19.5 33.6 19.5 34.7 19Z'],
+  ['M34.2 5.5C36.4 6.3 37.2 7.9 37.1 9.9C36.9 12.4 35.3 14.3 32.8 14.4C29.2 14.6 25.4 13.5 22.9 13.3C20.9 12.9 19.7 11.3 19.6 9.3C19.6 7.7 20.9 7.4 23.2 7.7C27 7.7 31.4 4.9 34.2 5.5Z', 'M37.1 9.9C36.9 12.4 35.3 14.3 32.8 14.4C29.2 14.6 25.4 13.5 22.9 13.3C20.9 12.9 19.7 11.3 19.6 9.3C22 11.5 27 12.1 30.9 12.1C33.6 12.1 35.8 11.5 37.1 9.9Z'],
+  ['M33.1 -2.8C35.6 -2.3 36.1 -0.3 36.1 1.9C36 4.4 34.7 5.7 32 6.3C28.7 6.8 24.8 7.9 22 7.5C19.8 7.1 19 4.9 19.3 2.7C19.6 0.8 21.5 -0.3 23.7 -0.5C27 -0.9 29.8 -3.4 33.1 -2.8Z', 'M36.1 1.9C36 4.4 34.7 5.7 32 6.3C28.7 6.8 24.8 7.9 22 7.5C19.8 7.1 19 4.9 19.3 2.7C20.9 5.5 25.4 5.2 29.2 4.4C32.5 3.8 34.7 3.5 36.1 1.9Z'],
+  ['M30.6 -11.1C33.6 -10.8 36.7 -8.9 36.8 -6.7C36.7 -4.5 34.7 -3.1 32.5 -2.5C29.2 -1.7 25.9 -0.3 22.6 -0.3C20.4 -0.5 18.2 -1.7 17.8 -3.6C17.6 -5.6 19.8 -6.4 22.6 -6.9C25.4 -7.8 27.6 -10.8 30.6 -11.1Z', 'M36.8 -6.7C36.7 -4.5 34.7 -3.1 32.5 -2.5C29.2 -1.7 25.9 -0.3 22.6 -0.3C20.4 -0.5 18.2 -1.7 17.8 -3.6C20.9 -2.3 25.9 -3.1 29.8 -4.5C32.5 -5.3 35.3 -5.6 36.8 -6.7Z'],
+];
+
 /**
  * Thumbs up, seen from the side: the forearm comes in level from the left, the four fingers are
  * folded into the palm with their knuckles on the right, and the thumb stands straight up. (x, y) is
@@ -78,35 +86,45 @@ export function ThumbUp({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sleeve,
 }) {
   const [s, sh] = skin;
   const huid = { s, sh, lijn: diep(sh), rechts: false };
-  // [middle y, thickness, tip x, knuckle x], from the little finger up: each lies a little over the one below
-  const fingers: [number, number, number, number][] = [[17.4, 7.4, 21.6, 35.6], [9.4, 8.7, 18.6, 38.6], [0.6, 9.3, 17.4, 40], [-8.4, 9.2, 19.4, 38.6]];
   const lijn = (d: string, w = 1, o = 0.55): ReactNode => <path className="pic-fine" d={d} fill="none" stroke={huid.lijn} strokeWidth={w} strokeLinecap="round" opacity={o} />;
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && <g transform="translate(-4 4.2) rotate(90)"><MouwIn c={sleeve} arm={arm} /></g>}
       <path d="M-7 -5.2H-12V13.6H-7Z" fill={s} />
-      {/* The hand from the wrist, seen from the side of the palm. The thumb: narrow between its joints, the pad full
-          on the side of the fingers, the tip slanting up to the nail, which looks away from us (only its edge shows) */}
-      <path d="M-8 -5.2C-1 -5.2 4.4 -7.4 7.4 -12.1C10 -14.4 11.7 -16.8 12.4 -19.1C12.9 -21.2 12.7 -22.8 12.2 -24.7C11.7 -26.5 11.6 -28.8 11.8 -31C11.9 -32.6 12.6 -33.7 13.9 -33.9C16.3 -34 18.5 -32.3 19.7 -30C20.7 -28.1 21 -26.3 20.3 -24.5C20 -23.7 20 -22.8 20.4 -21.5C21.2 -18.6 24.6 -12.6 37 -11L35 19.6C30 22.8 19 23 11.6 19.2C6 16.2 -1 13.6 -8 13.6Z" fill={s} />
-      {/* Its shade: along the pad and the side of the fingers, in the bend above the index finger, and under the ball down to the wrist */}
-      <path d="M15.9 -33.5C17.6 -32.7 19 -31.4 19.7 -30C20.7 -28.1 21 -26.3 20.3 -24.5C20 -23.7 20 -22.8 20.4 -21.5C21.2 -18.6 23.6 -15 27.4 -12.9L22 -12.4C20.4 -15.6 18.5 -18.9 18 -21.6C17.7 -23.1 18.1 -24.1 18.3 -25.4C18.6 -28.1 17.6 -31.2 15.9 -33.5Z" fill={sh} opacity=".5" />
-      {!back && <path d="M10.5 -12.4C15.3 -14.6 20.8 -14.9 26.6 -13.9L37 -11V-8H12Z" fill={huid.lijn} opacity=".22" />}
-      <path d="M-8 13.6C-1 13.6 6 16.2 11.6 19.2C19 23 30 22.8 35 19.6L33 13C22 17.4 8 11.6 -8 8.6Z" fill={sh} opacity=".5" />
-      {!back && <path d="M11 -9C6.4 -4.6 6.4 5 12.4 11.6C15 8 16.6 -6 17.6 -12Z" fill={sh} opacity=".22" />}
-      <path className="pic-fine" d="M12.7 -33.5C11.7 -32.7 11.7 -31.2 11.7 -29.6C11.7 -28.4 11.9 -27.4 12.2 -26.7C12.8 -27.4 13 -28.8 13 -30.3C13 -31.7 13 -32.7 13.4 -33.7Z" fill="#ffe6da" fillOpacity=".7" />
-      {lijn('M20.1 -24.1Q17.6 -23.1 15.4 -23.8M20.1 -22.8Q18.3 -22.1 16.6 -22.5', 0.8)}
-      {!back && lijn('M12.4 -13.9C8.4 -8 9 4 14.6 12', 1.1, 0.5)}
-      {!back && fingers.map(([yc, h, tx, kx]) => (
-        <Vinger key={yc} q={[[kx - h * 0.42, yc + 0.5], [kx * 0.68 + tx * 0.32 - 1.6, yc - 0.8], [kx * 0.33 + tx * 0.67 - 1.4, yc - 0.4], [tx - h * 0.34, yc + 1]]} w={h} huid={huid} nagel={back ? undefined : 0.3} knok />
-      ))}
-      {/* The bend of each finger at its middle joint */}
-      {!back && lijn(fingers.map(([yc, h, tx, kx]) => `M${r1((tx + kx) / 2 + 2)} ${r1(yc - h * 0.3)}Q${r1((tx + kx) / 2 + 3)} ${yc} ${r1((tx + kx) / 2 + 1.8)} ${r1(yc + h * 0.26)}`).join(''), 0.8, 0.35)}
-      {/* The back of the hand: the knuckles in a row, the fingers going away behind them */}
-      {back && <><path d="M24 -12.6C31 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21C28 22 18 22 11.6 19.2Z" fill={s} />
-{lijn('M27 -13.2C32 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21', .9, .6)}
-{lijn('M40.2 -4.2Q37 -4.8 34.6 -4.2M40.6 4.8Q37.4 4.4 35 4.8M39.4 13.2Q36.6 12.8 34.4 13', .9, .6)}
-{lijn('M31.4 -11Q33.6 -8.6 32 -6M32.4 -2Q34.6 .4 33 3M32 6.8Q34 9 32.4 11.4M30.4 14.8Q32 16.4 30.8 18.4', 1, .45)}
-{lijn('M27 -7.4L12 -2M28 .8L12 3M27.6 8.6L13 8', .8, .2)}</>}
+      {/* Traced from a photograph of a thumb up, seen from the side of the palm (the owner, 25 December 2026: "kijk nog eens
+          heel kritisch"): the fist is 1.5 times as high as the thumb above it is long; the thumb is broad where it leaves
+          the hand and narrows only at its tip, its pad on the side of the fingers; the fingers are folded in, so only
+          their middle part shows, short and of four lengths, their tips and nails turned into the palm */}
+      <path d="M-8.3 -5.3C-4.4 -5 -1.9 -6.4 -0.3 -9.1C1.4 -12.2 3.3 -14.9 5.8 -17.4C8 -19.9 10.2 -22.4 12.1 -24.7C13.2 -26.8 14.3 -29.5 15.2 -32C15.5 -33.7 15.9 -34.9 16.5 -35.7C17.3 -36.6 18.2 -36.8 19 -36.3C20.9 -35.3 22 -33.4 22.3 -30.9C22.6 -28.2 22 -25.4 20.9 -23.2C19.8 -21 18.5 -19.1 17.6 -17.1C16.8 -15.2 16.4 -13.8 16.5 -12.4L24.3 -8.9L24.3 19.2C19.6 22.6 16 21.7 13.2 21.3C9.4 20.9 6.1 20.3 3.3 18.1C0.6 15.7 -3.3 13.7 -8.3 13.6Z" fill={s} />
+      <path d="M-8.3 -5.3C-4.4 -5 -1.9 -6.4 -0.3 -9.1C1.4 -12.2 3.3 -14.9 5.8 -17.4C8 -19.9 9.6 -21.5 11 -23.2C9.9 -19.3 8 -16 6.9 -12.2C5.5 -7.2 4.7 -0.6 6.1 4.9C3.9 2.2 -1.1 -0 -8.3 -0.3Z" fill={sh} opacity=".32" />
+      <path d="M24.3 17.3L24.3 19.2C19.6 22.6 16 21.7 13.2 21.3C9.4 20.9 6.1 20.3 3.3 18.1C0.6 15.7 -3.3 13.7 -8.3 13.6L-8.3 9.3C-2.2 9.6 1.7 12.1 5 15.1C9.4 17.9 18.2 18.7 24.3 17.3Z" fill={sh} opacity=".5" />
+      <path d="M19 -36.2C20.9 -35.3 22 -33.4 22.3 -30.9C22.6 -28.2 22 -25.4 20.9 -23.2C19.8 -21 18.5 -19.1 17.6 -17.1C16.8 -15.2 16.4 -13.8 16.5 -12.4L14.6 -12.4C15.2 -16 17.1 -19.3 18.7 -22.6C20.1 -26 20.7 -30.9 19 -36.2Z" fill={sh} opacity=".45" />
+      {lijn('M17.9 -22.9C16 -23.3 14.6 -24 13.5 -25.1M17.4 -18.2C15.7 -18.5 14.1 -18.4 12.7 -18.8', 0.8, 0.6)}
+      {!back && (
+        <>
+          {lijn('M17.1 2.2C13.8 4.4 11.6 8.2 11 14.8', 0.9, 0.3)}
+          {lijn('M-3.9 -4.5C-2.2 -0 -1.7 4.9 1.4 10.4', 0.9, 0.25)}
+          <path d="M34.2 -9.4C32.5 -12.4 29.2 -13.3 25.9 -13.1L16.5 -12.9C16.1 -9.4 17.1 -6.7 17.9 -3.9L24.3 -6.1C27 -9.4 28.7 -10.5 30.9 -11.1Z" fill={s} />
+          <path d="M24.8 -13L16.5 -12.9C16.1 -9.4 17.1 -6.7 17.9 -3.9L21.5 -5.6C20.4 -8.3 22 -11.1 24.8 -13Z" fill={sh} opacity=".55" />
+          {lijn('M24 -12.4C23.4 -10.5 22.9 -8.9 21.8 -7.2M18.2 -12.4C19.3 -11.1 19.8 -9.7 20.1 -8', 0.7, 0.55)}
+          {VINGERS.map(([d, schaduw]) => (
+            <g key={d}>
+              <path d={d} fill={s} />
+              <path d={schaduw} fill={sh} opacity=".5" />
+              <path d={d} fill="none" stroke={huid.lijn} strokeWidth=".7" strokeLinejoin="round" opacity=".75" />
+            </g>
+          ))}
+          <path className="pic-fine" d="M21.2 -0.8C21.1 -2.6 19.7 -3.9 17.8 -3.7C18 -2.1 19.3 -0.9 21.2 -0.8Z" fill="#ffe6da" fillOpacity=".4" />
+          {lijn('M16.5 -12.7C16.3 -9.4 17.1 -6.1 17.8 -3.4C18.5 -0.6 19.2 2.2 19.2 4.4C19 7.7 19.8 10.4 21.2 13.2', 1, 0.6)}
+        </>
+      )}
+      {back && <>
+          <path d="M24 -12.6C31 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21C28 22 18 22 11.6 19.2Z" fill={s} />
+          {lijn('M27 -13.2C32 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21', 0.9, 0.6)}
+          {lijn('M40.2 -4.2Q37 -4.8 34.6 -4.2M40.6 4.8Q37.4 4.4 35 4.8M39.4 13.2Q36.6 12.8 34.4 13', 0.9, 0.6)}
+          {lijn('M31.4 -11Q33.6 -8.6 32 -6M32.4 -2Q34.6 .4 33 3M32 6.8Q34 9 32.4 11.4M30.4 14.8Q32 16.4 30.8 18.4', 1, .45)}
+          {lijn('M27 -7.4L12 -2M28 .8L12 3M27.6 8.6L13 8', 0.8, 0.2)}
+        </>}
       {sleeve && <g transform="translate(-4 4.2) rotate(90)"><MouwUit c={sleeve} /></g>}
     </g>
   );

@@ -51,7 +51,7 @@ export default {
       <path d="M45 92L60 86V92L45 96Z" fill={PAL.white} />
       <path d="M75 92L60 86V92L75 96Z" fill={PAL.paper} />
       <Shine d="M12 92H26" width={2.4} opacity={0.5} />
-      <Bubble x={10} y={6} w={40} h={22} tail="left">
+      <Bubble x={10} y={6} w={40} h={22} naar={[44.5, 68.2, 40]}>
         <Dots cx={30} cy={17} gap={9} r={3.2} />
       </Bubble>
     </g>

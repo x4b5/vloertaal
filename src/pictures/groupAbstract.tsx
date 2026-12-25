@@ -46,8 +46,8 @@ function Who({ meant }: { meant: 'me' | 'you' | 'we' | 'they' }) {
       )}
       <Bust who="henk" x={meant === 'they' ? 64 : 88} y={124} scale={0.5} flip bold />
       <Bust who="bram" x={28} y={124} scale={0.5} talk bold />
-      <Bubble x={6} y={6} w={40} h={26} tail="left">
-        <Dots cx={26} cy={19} gap={10} r={3.6} />
+      <Bubble x={16} y={6} w={40} h={26} naar={[38.2, 93.4, 46]}>
+        <Dots cx={36} cy={19} gap={10} r={3.6} />
       </Bubble>
     </g>
   );
@@ -203,15 +203,15 @@ export default {
       <Bust who="henk" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
       <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
       <g transform="translate(2 1.4) scale(0.82)">
-        <Bubble x={0} y={0} w={68} h={50} tail="left">
+        <Bubble x={0} y={0} w={68} h={50} naar={[44.9, 109.9, 55.8]}>
           <g transform="translate(0 0) scale(0.44)">
             <Forklift load={false} />
           </g>
           <QuestionMark x={57} y={18} size={24} color={PAL.sky} />
         </Bubble>
       </g>
-      <g transform="translate(16 0) scale(0.85)">
-        <Bubble x={74} y={10} w={42} h={36} tail="right">
+      <g transform="translate(8 0) scale(0.85)">
+        <Bubble x={74} y={10} w={42} h={36} naar={[76.7, 108.6, 85]}>
           <Tick x={95} y={28} r={14} />
         </Bubble>
       </g>
@@ -238,7 +238,7 @@ export default {
   // 2026: a green tick reads as "your answer is right" in the app).
   'w.klopt': () => (
     <Talk henk>
-      <Bubble x={58} y={6} w={46} h={40} tail="right">
+      <Bubble x={58} y={6} w={46} h={40} naar={[74.9, 91.6, 68]}>
         <Tick x={81} y={26} r={14} />
       </Bubble>
     </Talk>
@@ -246,7 +246,7 @@ export default {
   // "de vraag": one big question bubble of Bram's, the thing itself.
   'w.vraag': () => (
     <Talk bram>
-      <Bubble x={8} y={4} w={66} h={50} tail="left">
+      <Bubble x={8} y={4} w={66} h={50} naar={[45.1, 91, 54.9]}>
         <QuestionMark x={41} y={29} size={40} color={PAL.sky} />
       </Bubble>
       <Shine d="M14 14Q18 8 26 8" width={3} opacity={0.8} />
@@ -255,10 +255,10 @@ export default {
   // "onderbreken": Henk's orange bubble cuts into Bram's, which is still talking.
   'w.onderbreken': () => (
     <Talk bram henk>
-      <Bubble x={4} y={10} w={52} h={34} tail="left">
+      <Bubble x={4} y={10} w={52} h={34} naar={[45.1, 91, 46]}>
         <Dots cx={22} cy={27} gap={12} r={4} />
       </Bubble>
-      <Bubble x={40} y={4} w={58} h={40} tail="right" fill="#ffe9d6" depth={PAL.orangeLight}>
+      <Bubble x={40} y={4} w={58} h={40} fill="#ffe9d6" depth={PAL.orangeLight} naar={[74.9, 91.6, 65.1]}>
         <ExclaimMark x={69} y={24} size={28} color={PAL.orange} />
       </Bubble>
     </Talk>
@@ -266,7 +266,7 @@ export default {
   // "uitpraten": Bram talks to the end; Henk's bubble waits, empty, for its turn.
   'w.uitpraten': () => (
     <Talk bram>
-      <Bubble x={4} y={10} w={56} h={34} tail="left">
+      <Bubble x={4} y={10} w={56} h={34} naar={[45.1, 91, 50]}>
         <Dots cx={32} cy={27} gap={13} r={4.2} />
       </Bubble>
       <WaitBubble x={68} y={12} w={46} h={30} />
@@ -275,13 +275,13 @@ export default {
   // "doorvragen": a question, an answer, and one more question.
   'w.doorvragen': () => (
     <Talk bram>
-      <Bubble x={4} y={14} w={32} h={24} tail="left">
+      <Bubble x={4} y={14} w={32} h={24} tail="right">
         <QuestionMark x={20} y={26} size={16} color={PAL.sky} />
       </Bubble>
-      <Bubble x={74} y={16} w={36} h={24} tail="right">
+      <Bubble x={74} y={16} w={36} h={24} naar={[74.9, 91.6, 83.4]}>
         <Dots cx={92} cy={28} gap={9} r={3} />
       </Bubble>
-      <Bubble x={39} y={4} w={30} h={24} tail="left" fill="#ffe9d6" depth={PAL.orangeLight}>
+      <Bubble x={39} y={4} w={30} h={24} fill="#ffe9d6" depth={PAL.orangeLight} naar={[45.1, 91, 54.9]}>
         <QuestionMark x={54} y={16} size={16} color={PAL.orange} />
       </Bubble>
     </Talk>
@@ -291,15 +291,15 @@ export default {
     <g>
       <Bust who="henk" x={98} y={134} scale={0.68} flip bold />
       <Bust who="bram" x={22} y={134} scale={0.68} bold talk />
-      <g transform="translate(2 0) scale(0.85)">
-        <Bubble x={4} y={8} w={46} h={40} tail="left">
+      <g transform="translate(6 0) scale(0.85)">
+        <Bubble x={4} y={8} w={46} h={40} naar={[33.6, 109.1, 38.4]}>
           <g transform="translate(-2 -6)">
             <Box x={14} y={28} w={22} h={18} depth={8} />
           </g>
         </Bubble>
       </g>
-      <g transform="translate(16 0) scale(0.85)">
-        <Bubble x={70} y={8} w={46} h={40} tail="right" fill="#fdeceb" depth={PAL.redLight}>
+      <g transform="translate(12 0) scale(0.85)">
+        <Bubble x={70} y={8} w={46} h={40} fill="#fdeceb" depth={PAL.redLight} naar={[86.4, 110, 81.6]}>
           <path d="M80 40L96 18M88 26L100 34" stroke={PAL.steelDark} strokeWidth="5" strokeLinecap="round" />
           <path d="M78 42L84 34" stroke={PAL.woodShade} strokeWidth="6" strokeLinecap="round" />
         </Bubble>
@@ -312,7 +312,7 @@ export default {
   // "de uitleg": Henk talks Bram through the steps, one after the other, to the end.
   'w.uitleg': () => (
     <Talk henk>
-      <Bubble x={22} y={6} w={92} h={38} tail="right">
+      <Bubble x={22} y={6} w={92} h={38} naar={[74.9, 91.6, 65.1]}>
         <rect x={30} y={17} width={16} height={16} rx="3" fill={PAL.mist} />
         <Arrow from={[49, 25]} to={[60, 25]} color={PAL.line} width={3.4} head={6} />
         <rect x={62} y={17} width={16} height={16} rx="3" fill={PAL.mist} />

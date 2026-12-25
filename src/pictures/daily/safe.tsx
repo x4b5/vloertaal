@@ -39,7 +39,7 @@ export default {
   // mother and makes notes; her worry is in the bubble.
   'w.maatschappelijkwerker': () => (
     <g strokeLinecap="round">
-      <Bubble x={12} y={10} w={46} h={28} tail="left"><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
+      <Bubble x={12} y={10} w={46} h={28} naar={[43, 67.8, 48]}><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
       <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
       <Bust who="henk" x={88} y={102} scale={0.58} expr="pleased" flip bold />
       <Desk y={92} color={PAL.card} shade={PAL.cardShade} />

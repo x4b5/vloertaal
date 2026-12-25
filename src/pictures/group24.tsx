@@ -193,7 +193,7 @@ export default {
   'w.spellen': () => (
     <g>
       <g transform="translate(13 0) scale(0.88)">
-        <Bubble x={40} y={10} w={72} h={40} tail="left">
+        <Bubble x={40} y={10} w={72} h={40} naar={[40.3, 93.6, 54.8]}>
           {[54, 76, 98].map((cx) => (
             <g key={cx}>
               <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />
@@ -304,7 +304,7 @@ export default {
       <path d="M64 25Q63 20 66 18" fill="none" stroke={PAL.brown} strokeWidth="2.2" strokeLinecap="round" />
       <path d="M80 28H102M80 40H96" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
       <Bust who="amina" x={40} y={126} scale={0.66} expr="pleased" talk />
-      <Bubble x={68} y={66} w={40} h={30} tail="left">
+      <Bubble x={68} y={66} w={40} h={30} naar={[52.3, 85.9, 78]}>
         <Shade color={PAL.redShade} opacity={1} at={[94, 84, 5, 10]}>
           <circle cx="88" cy="81" r="8" fill={PAL.red} />
         </Shade>

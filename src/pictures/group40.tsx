@@ -99,7 +99,7 @@ export default {
         ))}
       </g>
       <g transform="translate(10 0) scale(0.9)">
-        <Bubble x={66} y={6} w={40} h={24} tail="left">
+        <Bubble x={66} y={6} w={40} h={24} naar={[68.3, 72.3, 80]}>
           <Dots cx={86} cy={18} gap={9} r={3} />
         </Bubble>
       </g>

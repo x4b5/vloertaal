@@ -12,7 +12,7 @@ export default {
     <g strokeLinejoin="round">
       <Bust who="amina" x={30} y={96} scale={0.67} expr="pleased" talk bold />
       <g transform="translate(9 0) scale(0.85)">
-        <Bubble x={42} y={6} w={40} h={22} tail="left">
+        <Bubble x={42} y={6} w={40} h={22} naar={[39.4, 65.1, 53.6]}>
           <Dots cx={62} cy={17} gap={10} r={3.4} />
         </Bubble>
       </g>

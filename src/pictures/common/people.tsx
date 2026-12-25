@@ -119,7 +119,7 @@ export default {
   // "de honger" (memory picture): an empty plate, and someone who thinks of bread.
   'w.honger': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bubble x={56} y={8} w={56} h={38} tail="left">
+      <Bubble x={56} y={8} w={56} h={38} naar={[51.8, 58.3, 66]}>
         <path d="M66 36V25Q62 16 74 16H94Q106 16 102 25V36Z" fill={PAL.card} /><path d="M70 33V25Q68 20 76 20H92Q100 20 98 25V33Z" fill={PAL.tape} />
       </Bubble>
       <Bust who="jada" x={40} y={96} scale={0.62} emotion="worried" bold />

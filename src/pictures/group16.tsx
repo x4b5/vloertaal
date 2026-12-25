@@ -215,7 +215,7 @@ export default {
     <g>
       {/* His finger up, the arm from the shoulder (6 December 2026) */}
       <Bust who="henk" x={42} y={124} scale={0.72} talk bold reach={[{ side: 'r', pose: 'point', x: 86, y: 90, rotate: 4, scale: 0.58, elbow: [87, 116] }]} />
-      <Bubble x={70} y={8} w={40} h={36} tail="left">
+      <Bubble x={70} y={8} w={40} h={36} naar={[55.1, 81.1, 80]}>
         <ExclaimMark x={90} y={26} size={26} />
       </Bubble>
     </g>

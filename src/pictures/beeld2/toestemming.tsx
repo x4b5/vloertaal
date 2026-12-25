@@ -29,14 +29,14 @@ export default {
       <Bust who="amina" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
       <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
       <g transform="translate(3 0) scale(0.82)">
-        <Bubble x={2} y={2} w={68} h={46} tail="left">
+        <Bubble x={2} y={2} w={68} h={46} naar={[43.7, 111.6, 57.8]}>
           <Camera cx={28} cy={26} w={34} />
           <QuestionMark x={58} y={24} size={24} color={PAL.sky} />
         </Bubble>
         <Shine d="M8 12Q10 7 16 6" width={2.6} opacity={0.8} />
       </g>
-      <g transform="translate(16 0) scale(0.85)">
-        <Bubble x={76} y={10} w={40} h={34} tail="right">
+      <g transform="translate(7 0) scale(0.85)">
+        <Bubble x={76} y={10} w={40} h={34} naar={[76.7, 107.6, 86.7]}>
           <Tick x={96} y={27} r={12} />
         </Bubble>
       </g>
