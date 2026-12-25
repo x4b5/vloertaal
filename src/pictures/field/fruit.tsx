@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { HandRug } from '../handrug';
 import { aardbei, appel } from '../echt/eten';
 import { Kruin } from '../echt/groen';
 
@@ -96,8 +97,8 @@ export default {
       {/* The apple on its stalk, and the hand round it */}
       <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
       {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
-      <Apple x={60} y={62} r={23} stalk={false} />
-      <Hand pose="hold" x={64} y={96} rotate={4} scale={0.95} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={36} />
+      <g transform="translate(28 24) scale(.54)">{appel()}</g>
+      <HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
     </g>
   ),
 

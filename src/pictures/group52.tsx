@@ -1,8 +1,9 @@
+import { peerAan, peerUit } from './echt/snijden';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Pose } from './poses';
-import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Box, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -174,11 +175,7 @@ export default {
       <Hand pose="side" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <Move kind="from" dx={-22} once>
         <Hand pose="side" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
-        <Shade color={PAL.yellowShade} opacity={1} at={[50, 49, 8, 20]}>
-          <circle cx="38" cy="49" r="15" fill={PAL.yellow} />
-        </Shade>
-        <circle cx="38" cy="49" r="6" fill={PAL.card} />
-        <Shine d="M27 45A12 12 0 0 1 34 38" color={PAL.yellowShine} width={3} opacity={1} />
+        <Box x={24} y={40} w={24} h={21} depth={8} />
       </Move>
       <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />
     </g>
@@ -225,20 +222,14 @@ export default {
   // Once and slowly (a lamp goes on: it happens once).
   'w.aanzetten': () => (
     <g>
-      <path d="M36 4V16" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <rect x="27" y="14" width="18" height="12" rx="1.6" fill={PAL.slate} />
-      <circle cx="36" cy="44" r="21" fill={PAL.mist} />
-      <Move kind="show" once>
-        <Shade color={PAL.yellowShade} opacity={0.8} at={[56, 46, 10, 26]}>
-          <circle cx="36" cy="44" r="21" fill={PAL.yellow} />
-        </Shade>
-        <Shine d="M22 44A14 14 0 0 1 30 31" color={PAL.yellowShine} width={4} opacity={1} />
-        <Motion x={36} y={44} dir={90} spread={200} n={5} len={9} gap={27} color={PAL.yellowShade} width={4} />
-      </Move>
-      <rect x="46" y="62" width="38" height="50" rx="2" fill={PAL.steel} />
-      <rect x="46" y="58" width="38" height="50" rx="2" fill={PAL.mist} />
+      {peerUit()}
+      <Move kind="show" once>{peerAan()}</Move>
+      <rect x="47.4" y="60" width="38" height="50" rx="3" fill="#8f999f" />
+      <rect x="46" y="58" width="38" height="50" rx="3" fill="#eef1f2" stroke="#aeb7bc" strokeWidth="1" />
       <rect x="55" y="66" width="20" height="34" rx="1.6" fill={PAL.slate} />
-      <rect x="55" y="66" width="20" height="17" rx="1.6" fill={PAL.leaf} />
+      <path d="M55 67.6Q55 66 56.6 66H73.4Q75 66 75 67.6V83H55Z" fill="#f7f9fa" />
+      <path d="M55 83H75V98.4Q75 100 73.4 100H56.6Q55 100 55 98.4Z" fill="#c3cbd0" />
+      <circle cx="65" cy="93" r="1.5" fill={PAL.leaf} />
       <Move kind="from" dx={22}>
         {/* The index finger on the switch, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={104.9} y={82.6} rotate={-84} scale={0.86} skin={SKIN.henk} sleeve={NAVY} mirror />

@@ -221,11 +221,13 @@ export interface BusKleuren {
   dak?: (p: Teken, r: Plek) => void;
   /** What is painted on the bonnet: ambulance. */
   neus?: string;
+  /** The sliding door open: you see the seats. */
+  open?: boolean;
 }
 const BUS_B = 184;
 const BUS_H = 276;
 /** A van from its front corner. */
-function busje(p: Teken, kleur: string, { ramen, op, dak, neus: tekst }: BusKleuren = {}): void {
+function busje(p: Teken, kleur: string, { ramen, op, dak, neus: tekst, open }: BusKleuren = {}): void {
   const r = maten(kijk(462, BUS_B, 224, { hoek: 36, neer: 8, ver: 2600 }), {
     hoog: 0.735,
   });
@@ -312,6 +314,14 @@ function busje(p: Teken, kleur: string, { ramen, op, dak, neus: tekst }: BusKleu
         glas(p, blok(x + 5, 169, w - 10, 64, 6), 168, 234);
         p.p(`M${x + 30} 233L${x + 48} 169H${x + 62}L${x + 44} 233Z`, '#ffffff', { o: 0.18 });
       }
+    if (open)
+      p.v('M138 366V160Q138 152 146 152H246V366Z', p.lin(138, 152, 246, 366, [0, '#14191c'], [1, '#39434a']), () => {
+        // The bench inside, the light from the other window, the step
+        p.p(blok(150, 172, 76, 58, 6), '#7ea6b8').p(blok(150, 172, 76, 58, 6), '#0f1417', { o: 0.35 });
+        p.p('M150 330V236Q150 218 168 218H186Q200 218 202 236L206 296H232Q240 298 240 308V330Z', p.lin(150, 218, 240, 330, [0, '#6f8fa6'], [1, '#27394a']));
+        p.p(blok(156, 196, 38, 24, 8), '#4f6f86').l('M204 298H236', '#9fbccf', 4, { o: 0.7 });
+        p.p(blok(138, 336, 108, 30), '#7f8b93').p(blok(138, 336, 108, 7), '#c3ccd2');
+      });
     p.p('M256 164H304C312 166 316 170 320 178L352 244H256Z', '#1b2227');
     glas(p, 'M262 170H303C308 172 311 176 314 182L342 238H262Z', 168, 240);
     p.p('M274 238L292 170H303L284 238Z', '#ffffff', { o: 0.2 });
@@ -320,6 +330,13 @@ function busje(p: Teken, kleur: string, { ramen, op, dak, neus: tekst }: BusKleu
     for (const x of [108, 372]) p.p(`M${x - 47} 389C${x - 50} 318 ${x + 50} 318 ${x + 47} 389Z`, '#0c0f11');
   });
   wielen(p, r, [108, 372], 378, 38);
+  if (open)
+    p.op(zij(r, GROND, (x, z) => inset(x, z) - 9), () => {
+      p.p(blok(24, 151, 108, 206, 8), tint(kleur, -0.55), { t: 'translate(4 3)' }).p(blok(24, 151, 108, 206, 8), p.lin(24, 151, 132, 357, [0, tint(kleur, 0.35)], [1, tint(kleur, -0.14)]));
+      p.p(blok(34, 164, 88, 72, 8), '#1b2227');
+      glas(p, blok(39, 169, 78, 62, 6), 168, 234);
+      p.p(blok(108, 258, 9, 26, 4), '#2a3137');
+    });
   p.op(zij(r, GROND, -14), () => p.p(blok(322, 206, 24, 42, 7), '#20272c').p(blok(326, 210, 9, 34, 4), '#3c464d'));
   p.op(zij(r, GROND, BUS_B + 12), () => p.p(blok(336, 206, 20, 40, 7), '#20272c'));
 }
@@ -362,9 +379,9 @@ export const motorkap = teken('motorkap', (p) => {
 });
 const bussen: Record<string, () => JSX.Element> = {};
 /** A van in this colour, placed as `Auto`. */
-export function Bus({ kleur = '#eef2f4', ramen = false, ...waar }: Plaats & { ramen?: boolean }) {
-  const key = `${kleur}${ramen}`;
-  bussen[key] ??= teken(`bus${kleur.slice(1)}${ramen ? 'r' : ''}`, (p) => busje(p, kleur, { ramen }));
+export function Bus({ kleur = '#eef2f4', ramen = false, open = false, ...waar }: Plaats & { ramen?: boolean; open?: boolean }) {
+  const key = `${kleur}${ramen}${open}`;
+  bussen[key] ??= teken(`bus${kleur.slice(1)}${ramen ? 'r' : ''}${open ? 'o' : ''}`, (p) => busje(p, kleur, { ramen, open }));
   return <g transform={plaats(waar)}>{bussen[key]()}</g>;
 }
 

@@ -1,3 +1,4 @@
+import { lek } from './echt/schuur';
 import type { JSX } from 'react';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
@@ -211,31 +212,7 @@ export default {
   // 5 November 2026) the air goes out: the tyre sinks slowly from round onto its flat bottom and
   // the rim comes down with it; the hiss lines come at the end.
   // Once and slowly (a tyre goes flat: it happens once).
-  'w.lek': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={46} ry={4.5} />
-      <Move kind="sag" grow={1.25} once>
-        {/* Tyre: round on top, squashed and bulging wide at the bottom */}
-        <path d="M14 60A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H16Q8 105 6 98C4 92 12 76 14 60Z" fill={PAL.slate} />
-        <path d="M84 30A40 40 0 0 1 94 60C96 76 104 92 102 98Q100 105 92 105H84Z" fill="#000" opacity=".2" />
-        {/* Nail in the side of the tread */}
-        <rect x="92" y="54" width="10" height="4" rx="1.5" fill={PAL.mist} transform="rotate(-10 97 56)" />
-        <rect x="101" y="49" width="4.5" height="13" rx="2" fill={PAL.steel} transform="rotate(-10 103 56)" />
-      </Move>
-      {/* Side wall and rim, sitting low */}
-      <Move kind="slow" dy={-12}>
-        <ellipse cx="54" cy="66" rx="29" ry="28" fill={PAL.slateDark} />
-        <circle cx="54" cy="66" r="21" fill={PAL.mist} />
-        <path d="M54 66V48M54 66L71 60M54 66L64 81M54 66L44 81M54 66L37 60" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-        <circle cx="54" cy="66" r="6" fill={PAL.steel} />
-        <Shine d="M22 44Q30 28 46 22" color={PAL.steel} opacity={0.9} />
-      </Move>
-      {/* Air hissing out to the right */}
-      <Move kind="show">
-        <Motion x={98} y={70} dir={20} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={3.6} />
-      </Move>
-    </g>
-  ),
+  'w.lek': lek,
 
   // "kapot": broken (round 7, 5 December 2026) — a phone everyone knows, its screen cracked from one
   // point near the top in long jagged lines, a chip of glass gone, and a red cross badge on its

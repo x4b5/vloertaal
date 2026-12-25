@@ -1,3 +1,4 @@
+import { Rek } from './echt/magazijn';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
@@ -139,29 +140,7 @@ export default {
   // blue, with its box.
   'w.vak': () => (
     <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="19" y="43" width="39" height="28" rx="3" fill={TINT} />
-      <g opacity=".4">
-        <FlatBox x={25} y={18} w={26} h={20} />
-        <FlatBox x={69} y={16} w={26} h={22} />
-        <FlatBox x={69} y={50} w={26} h={20} />
-        <FlatBox x={25} y={80} w={26} h={22} />
-        <FlatBox x={69} y={82} w={26} h={20} />
-      </g>
-      <FlatBox x={26} y={49} w={26} h={21} />
-      {[12, 56, 100].map((ux) => (
-        <g key={ux}>
-          <rect x={ux} y="10" width="8" height="97" rx="2.5" fill={PAL.blue} />
-          <rect x={ux + 5} y="10" width="3" height="97" rx="1.5" fill={PAL.blueShade} />
-        </g>
-      ))}
-      {[38, 70, 102].map((by) => (
-        <g key={by}>
-          <rect x="14" y={by} width="92" height="6" rx="2" fill={PAL.orange} />
-          <rect x="14" y={by + 4} width="92" height="2" rx="1" fill={PAL.orangeShade} />
-        </g>
-      ))}
-      <rect x="18.500" y="42.500" width="40" height="30" rx="4" fill="none" stroke={PAL.sky} strokeWidth="6" />
+      <Rek vak="kies" />
     </g>
   ),
 
@@ -223,19 +202,10 @@ export default {
   // question mark over the empty place.
   'w.ontbreken': () => (
     <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <FlatBox x={21} y={56} w={26} h={28} />
-      <FlatBox x={75} y={56} w={26} h={28} />
-      <rect x="49" y="57" width="24" height="26" rx="3" fill="none" stroke={PAL.line} strokeWidth="2.8" strokeDasharray="5 4.500" strokeLinecap="round" />
-      {[8, 104].map((ux) => (
-        <g key={ux}>
-          <rect x={ux} y="14" width="8" height="93" rx="2.5" fill={PAL.blue} />
-          <rect x={ux + 5} y="14" width="3" height="93" rx="1.5" fill={PAL.blueShade} />
-        </g>
-      ))}
-      <rect x="10" y="84" width="100" height="7" rx="2" fill={PAL.orange} />
-      <rect x="10" y="88.500" width="100" height="2.500" rx="1.2" fill={PAL.orangeShade} />
-      <QuestionMark x={61} y={33} size={38} color={PAL.red} />
+      <g transform="translate(0 26) scale(.78)">
+        <Rek vak="leeg" />
+      </g>
+      <QuestionMark x={104} y={28} size={36} color={PAL.red} />
     </g>
   ),
 

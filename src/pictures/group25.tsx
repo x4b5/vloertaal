@@ -1,3 +1,4 @@
+import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
 import { BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -484,23 +485,8 @@ export default {
   // On the intro card the drop comes out of the spout and drips down, three rounds (two, as a drop).
   'w.olie': () => (
     <g>
-      <Ground cy={104} rx={34} />
-      {/* Spout and handle */}
-      <path d="M64 50L100 24" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      <path d="M22 66Q10 66 12 80Q14 92 24 90" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      {/* Cone and body */}
-      <path d="M38 62L52 44H64L76 62Z" fill={PAL.mist} strokeLinejoin="round" stroke={PAL.mist} strokeWidth="2" />
-      <Shade color={PAL.redShade} opacity={1} at={[90, 84, 16, 30]}>
-        <rect x="22" y="60" width="70" height="44" rx="10" fill={PAL.red} />
-      </Shade>
-      <rect x="34" y="72" width="44" height="18" rx="3" fill={PAL.yellow} />
-      <path d="M44 81H68" stroke={PAL.yellowShade} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M28 72Q28 66 33 64" opacity={0.6} />
-      {/* The drop */}
-      <Move kind="drop" dy={-22}>
-        <path d="M102 34Q109 46 109 51A7 7 0 0 1 95 51Q95 46 102 34Z" fill={PAL.yellowShade} />
-        <path d="M99 49Q99 46 101 44" stroke={PAL.yellowShine} strokeWidth="2" strokeLinecap="round" fill="none" />
-      </Move>
+      {oliekan()}
+      <Move kind="drop" dy={-18}>{oliedruppel()}</Move>
     </g>
   ),
 
