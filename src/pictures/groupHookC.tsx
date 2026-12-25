@@ -1,6 +1,7 @@
+import { Telefoon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { Kop } from './leven/kop';
-import type { JSX, ReactNode } from 'react';
+import type { JSX } from 'react';
 import { ExclaimMark, Tick } from './kitMeer';
 import { Box, QuestionMark, Ground, PAL, Shade, Shine, r1 } from './kit';
 import { Bubble, Clock } from './kitMeer';
@@ -42,21 +43,6 @@ function Ladder({ x, y }: { x: number; y: number }) {
       <path d={`M${x + 22} ${y}L${x + 22 + dx} ${y - dy}`} stroke={PAL.orangeShade} strokeWidth="7" strokeLinecap="round" />
       <rect x={x - 6} y={y - 3} width="12" height="7" rx="2" fill={PAL.ink} />
       <rect x={x + 16} y={y - 3} width="12" height="7" rx="2" fill={PAL.ink} />
-    </g>
-  );
-}
-
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front, as in group11; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w, h, children }: { x: number; y: number; w: number; h: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
     </g>
   );
 }
@@ -141,13 +127,13 @@ const pictures: Record<string, () => JSX.Element> = {
   // you do not know (no name, no photo).
   'w.onbekend': () => (
     <g>
-      <Phone x={32} y={10} w={56} h={96}>
+      <Telefoon x={32} y={10} w={56} h={96}>
         <circle cx="60" cy="42" r="15" fill={PAL.mist} />
         <QuestionMark x={60} y={42} size={20} color={PAL.steelDark} />
         <path d="M46 64H74" stroke={PAL.mist} strokeWidth="3.4" strokeLinecap="round" />
         <CallButton cx={47} cy={84} r={8} color={PAL.red} down />
         <CallButton cx={73} cy={84} r={8} color={PAL.ok} />
-      </Phone>
+      </Telefoon>
       <path d="M22 34Q16 46 22 58M14 30Q6 46 14 62M98 34Q104 46 98 58M106 30Q114 46 106 62" fill="none" stroke={PAL.sky} strokeWidth="3.2" strokeLinecap="round" />
     </g>
   ),

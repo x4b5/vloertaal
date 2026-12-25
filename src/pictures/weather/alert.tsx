@@ -1,6 +1,7 @@
+import { Wolk, Zon } from '../echt/vast';
 import type { JSX } from 'react';
 import { Calendar, Cross, ExclaimMark } from '../kitMeer';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
 
 /**
  * "Weerwaarschuwingen" (l.weatheralert, u.weather, 19 December 2026). The three that can stand in a
@@ -11,39 +12,6 @@ import { Ground, PAL, Shade, Shine } from '../kit';
  * badge or the slate cross.
  */
 
-/** The cloud of "het weer" (74 × 40 in its own box), placed in the box x, y, w, h. */
-const CLOUD = 'M38 84Q24 84 24 72Q24 60 38 60Q40 44 58 44Q74 44 78 56Q96 54 98 70Q98 84 84 84Z';
-function Cloud({ x, y, w, h, fill, shade, depth, shine = PAL.white }: {
-  x: number; y: number; w: number; h: number; fill: string; shade: string; depth: string; shine?: string;
-}) {
-  const sx = w / 74;
-  const sy = h / 40;
-  return (
-    <g transform={`translate(${x - 24 * sx} ${y - 44 * sy}) scale(${sx} ${sy})`}>
-      <path d={CLOUD} fill={depth} transform="translate(0 3)" />
-      <Shade color={shade} opacity={1} at={[104, 76, 22, 30]}>
-        <path d={CLOUD} fill={fill} />
-      </Shade>
-      <Shine d="M32 68Q34 63 40 62" width={3} opacity={0.6} color={shine} />
-    </g>
-  );
-}
-
-/** A small sun with eight rays, centred on (cx, cy). */
-function Sun({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <g stroke={PAL.orange} strokeWidth={Math.max(2, r * 0.28)} strokeLinecap="round">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i * Math.PI) / 4;
-          return <path key={i} d={`M${cx + Math.cos(a) * r * 1.35} ${cy + Math.sin(a) * r * 1.35}L${cx + Math.cos(a) * r * 1.7} ${cy + Math.sin(a) * r * 1.7}`} />;
-        })}
-      </g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-    </g>
-  );
-}
-
 /** The dark rain cloud the warnings are about, with three streaks of rain under it. */
 function RainCloud({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
   return (
@@ -53,7 +21,7 @@ function RainCloud({ x, y, w, h }: { x: number; y: number; w: number; h: number 
           <path key={f} d={`M${x + w * f + 2} ${y + h + 6 + (i % 2) * 4}l-2.4 10`} />
         ))}
       </g>
-      <Cloud x={x} y={y} w={w} h={h} fill="#6c7a86" shade={PAL.steelDark} depth={PAL.slate} shine={PAL.mist} />
+      <Wolk x={x} y={y} w={w} h={h} fill="#6c7a86" shade={PAL.steelDark} depth={PAL.slate} shine={PAL.mist} />
     </g>
   );
 }
@@ -82,11 +50,11 @@ export default {
       <rect x="14" y="22" width="92" height="60" rx="1.5" fill={PAL.blueLight} />
       <path d="M40 82L44 70Q36 62 42 54Q44 44 54 40Q58 30 70 28Q78 22 88 22H106V82Z" fill={PAL.leaf} />
       <path d="M90 22H106V82H74Q86 70 88 56Q92 40 90 22Z" fill={PAL.leafShade} opacity=".35" />
-      <Sun cx={86} cy={40} r={8} />
+      <Zon cx={86} cy={40} r={8} />
       <g stroke={PAL.sky} strokeWidth="2.8">
         <path d="M54 68l-2 6M62 70l-2 6M70 68l-2 6" />
       </g>
-      <Cloud x={44} y={48} w={34} h={18} fill={PAL.white} shade={PAL.paperShade} depth={PAL.mist} shine={PAL.ice} />
+      <Wolk x={44} y={48} w={34} h={18} fill={PAL.white} shade={PAL.paperShade} depth={PAL.mist} shine={PAL.ice} />
       <Shine d="M18 30V44" width={2.4} opacity={0.5} />
     </g>
   ),
@@ -100,8 +68,8 @@ export default {
       <rect x="34" y="13" width="52" height="90" rx="4" fill={PAL.sky} />
       <rect x="54" y="8.4" width="12" height="2.4" rx="1" fill={PAL.slateDark} />
       {/* Now: the sun behind a cloud */}
-      <Sun cx={52} cy={32} r={9} />
-      <Cloud x={48} y={30} w={32} h={17} fill={PAL.white} shade={PAL.paperShade} depth={PAL.mist} shine={PAL.ice} />
+      <Zon cx={52} cy={32} r={9} />
+      <Wolk x={48} y={30} w={32} h={17} fill={PAL.white} shade={PAL.paperShade} depth={PAL.mist} shine={PAL.ice} />
       {/* The forecast: three rows */}
       {[0, 1, 2].map((i) => {
         const y = 58 + i * 15;

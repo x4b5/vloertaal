@@ -11,7 +11,7 @@ import { Bust } from '../bust';
  */
 const LeaveCalendar = () => (
   <g transform="translate(8 14) scale(0.68)">
-    <Calendar x={0} y={0} mark={5} header={PAL.green} headerShade={PAL.greenShade} />
+    <Calendar x={0} y={0} mark={5} header={PAL.green} />
   </g>
 );
 

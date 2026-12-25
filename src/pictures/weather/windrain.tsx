@@ -1,5 +1,6 @@
+import { Wolk } from '../echt/vast';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Ground, Move, PAL, Shine } from '../kit';
 import { twinkle } from '../kit';
 import { Bust } from '../bust';
 import { Kruin } from '../echt/groen';
@@ -15,24 +16,6 @@ import { Kruin } from '../echt/groen';
  *  - schuilen: Bram dry under a lean-to roof while it rains beside it;
  *  - wegwaaien: a sheet of plywood blown off its stack into the air.
  */
-
-/** The cloud of "het weer" (74 × 40 in its own box), placed in the box x, y, w, h. */
-const CLOUD = 'M38 84Q24 84 24 72Q24 60 38 60Q40 44 58 44Q74 44 78 56Q96 54 98 70Q98 84 84 84Z';
-function Cloud({ x, y, w, h, fill, shade, depth, shine = PAL.white }: {
-  x: number; y: number; w: number; h: number; fill: string; shade: string; depth: string; shine?: string;
-}) {
-  const sx = w / 74;
-  const sy = h / 40;
-  return (
-    <g transform={`translate(${x - 24 * sx} ${y - 44 * sy}) scale(${sx} ${sy})`}>
-      <path d={CLOUD} fill={depth} transform="translate(0 3)" />
-      <Shade color={shade} opacity={1} at={[104, 76, 22, 30]}>
-        <path d={CLOUD} fill={fill} />
-      </Shade>
-      <Shine d="M32 68Q34 63 40 62" width={3} opacity={0.6} color={shine} />
-    </g>
-  );
-}
 
 /** One stripe of the windsock: the part of the cone between x0 and x1. */
 const SOCK = { x0: 30, x1: 106, top0: 13, top1: 26, bot0: 49, bot1: 40 };
@@ -93,7 +76,7 @@ export default {
   'w.storm': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={46} cy={106} rx={34} ry={4} />
-      <Cloud x={8} y={6} w={104} h={34} fill="#6c7a86" shade={PAL.steelDark} depth={PAL.slate} shine={PAL.mist} />
+      <Wolk x={8} y={6} w={104} h={34} fill="#6c7a86" shade={PAL.steelDark} depth={PAL.slate} shine={PAL.mist} />
       {/* The trunk, bent over */}
       <path d="M30 106Q30 84 50 68Q58 63 66 62L68 68Q60 70 54 74Q42 86 42 106Z" fill={PAL.wood} />
       <path d="M38 106Q38 88 50 76" fill="none" stroke={PAL.woodShade} strokeWidth="2.4" />
@@ -136,7 +119,7 @@ export default {
           <path key={x} d={`M${x - 6} ${100}L${x - 4} ${96}M${x} ${99}V${94}M${x + 6} ${100}L${x + 4} ${96}`} />
         ))}
       </g>
-      <Cloud x={10} y={8} w={100} h={44} fill={PAL.steel} shade={PAL.steelDark} depth={PAL.slate} />
+      <Wolk x={10} y={8} w={100} h={44} fill={PAL.steel} shade={PAL.steelDark} depth={PAL.slate} />
     </g>
   ),
 
@@ -170,7 +153,7 @@ export default {
   // lean-to roof on two posts; the rain from the grey cloud drums on the roof and pours down beside it.
   'w.schuilen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Cloud x={6} y={4} w={104} h={26} fill={PAL.steel} shade={PAL.steelDark} depth={PAL.slate} />
+      <Wolk x={6} y={4} w={104} h={26} fill={PAL.steel} shade={PAL.steelDark} depth={PAL.slate} />
       {/* The rain: out in the open on the left, and onto the roof */}
       <g stroke={PAL.sky} strokeWidth="3.2">
         {[14, 24, 34, 44].map((x, i) => (

@@ -73,31 +73,48 @@ export function CurveArrow({ from, to, bend = 20, color = PAL.sky, width = 8, he
   );
 }
 
+/** The sheet of a wall calendar: a spiral along the top, a coloured band, the grid of days, the months behind it. */
+export function KalenderBlad({ x, y, w, h, kop = 20, header = PAL.red, cols = 7, rows = 5 }: { x: number; y: number; w: number; h: number; kop?: number; header?: string; cols?: number; rows?: number }) {
+  const n = Math.round(w / 7.5);
+  const [l, t, b, d] = [x + 4, y + kop + 3, w - 8, h - kop - 6];
+  const grid = [
+    ...Array.from({ length: cols + 1 }, (_, i) => `M${r1(l + (b * i) / cols)} ${r1(t)}v${r1(d)}`),
+    ...Array.from({ length: rows + 1 }, (_, i) => `M${l} ${r1(t + (d * i) / rows)}h${b}`),
+  ];
+  return (
+    <g>
+      <path d={`M${x + 1} ${y + 2}H${x + w + 1.2}V${y + h + 2.2}H${x + 1}Z`} fill={PAL.steel} data-dik="1.2" />
+      <path d={`M${x} ${y + 1}H${x + w + 0.4}V${y + h + 1}H${x}Z`} fill={PAL.mist} />
+      <rect x={x} y={y} width={w} height={h} fill={PAL.white} />
+      <rect x={x} y={y} width={w} height={kop} fill={header} />
+      <path d={`M${x + w * 0.36} ${y + kop * 0.62}h${w * 0.28}`} stroke={PAL.white} strokeWidth={kop * 0.2} />
+      {cols > 0 && <path d={grid.join('')} stroke={PAL.mist} strokeWidth=".8" />}
+      {Array.from({ length: n }, (_, i) => (
+        <path key={i} d={`M${r1(x + (w * (i + 0.5)) / n)} ${y + 3.4}v-4.4q0 -2.4 1.7 -1.8q1 .6 .7 2.6`} fill="none" stroke={PAL.slate} strokeWidth="1.3" />
+      ))}
+    </g>
+  );
+}
+
 /** A wall-calendar page: red header with rings, a grid of days, one day ringed. */
-export function Calendar({ x = 24, y = 22, w = 72, h = 76, mark = 9, header = PAL.red, headerShade = PAL.redShade }: {
+export function Calendar({ x = 24, y = 22, w = 72, h = 76, mark = 9, header = PAL.red }: {
   x?: number; y?: number; w?: number; h?: number;
   /** Which cell (0-11) is marked; -1 for none. */
   mark?: number;
-  header?: string; headerShade?: string;
+  header?: string;
 }) {
   const cw = (w - 16) / 4;
   const ch = (h - 30) / 3;
   return (
     <g>
-      <rect x={x} y={y + 4} width={w} height={h} rx="2" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.white} />
-      <path d={`M${x} ${y + 2}A2 2 0 0 1 ${x + 2} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x}Z`} fill={header} />
-      <path d={`M${x + w * 0.7} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x + w * 0.7}Z`} fill={headerShade} opacity=".6" />
-      {/* The two rings it hangs by */}
-      <rect x={x + w * 0.26} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
-      <rect x={x + w * 0.74 - 5} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
+      <KalenderBlad x={x} y={y} w={w} h={h} header={header} cols={4} rows={3} />
       {Array.from({ length: 12 }, (_, i) => {
-        const cx = x + 8 + (i % 4) * cw + cw / 2;
-        const cy = y + 26 + Math.floor(i / 4) * ch + ch / 2;
+        const cx = x + 4 + ((w - 8) / 4) * ((i % 4) + 0.5);
+        const cy = y + 23 + ((h - 26) / 3) * (Math.floor(i / 4) + 0.5);
         return i === mark ? (
           <circle key={i} cx={cx} cy={cy} r={Math.min(cw, ch) * 0.46} fill={header} />
         ) : (
-          <rect key={i} x={cx - cw * 0.28} y={cy - ch * 0.22} width={cw * 0.56} height={ch * 0.44} rx="1" fill={PAL.mist} />
+          null
         );
       })}
     </g>
@@ -149,17 +166,12 @@ export function CalPage({ x = 14, y = 22, w = 92, h = 80, cell }: {
   const r = Math.min(cw, ch) * 0.5;
   return (
     <g>
-      <rect x={x} y={y + 5} width={w} height={h} rx="10" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="10" fill={PAL.white} />
-      <path d={`M${x} ${y + 10}A10 10 0 0 1 ${x + 10} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x}Z`} fill={PAL.red} />
-      <path d={`M${x + w * 0.7} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x + w * 0.7}Z`} fill={PAL.redShade} opacity=".6" />
-      <rect x={x + w * 0.24} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
-      <rect x={x + w * 0.76 - 7} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
+      <KalenderBlad x={x} y={y} w={w} h={h} kop={22} cols={4} rows={3} />
       {Array.from({ length: 12 }, (_, i) => {
-        const cx = x + 7 + (i % 4) * cw + cw / 2;
-        const cy = y + 27 + Math.floor(i / 4) * ch + ch / 2;
+        const cx = x + 4 + ((w - 8) / 4) * ((i % 4) + 0.5);
+        const cy = y + 25 + ((h - 28) / 3) * (Math.floor(i / 4) + 0.5);
         const own = cell?.(i, cx, cy, r);
-        return own ? <g key={i}>{own}</g> : <rect key={i} x={cx - cw * 0.3} y={cy - ch * 0.24} width={cw * 0.6} height={ch * 0.48} rx="2.5" fill={PAL.mist} />;
+        return own ? <g key={i}>{own}</g> : null;
       })}
     </g>
   );

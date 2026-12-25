@@ -1,8 +1,9 @@
+import { Munt } from './echt/vast';
 import { eenPinda } from './echt/thuis';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, CurveArrow, ExclaimMark } from './kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, PAL, SKIN, Shade } from './kit';
 import { StrangerBust } from './bust';
 
 /**
@@ -33,20 +34,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
       strokeWidth={w}
       strokeLinecap="round"
     />
-  );
-}
-
-/** A gold euro coin seen from the front, centred on (cx, cy). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
   );
 }
 
@@ -83,7 +70,7 @@ export default {
       <Ground cx={34} cy={105} rx={30} ry={4} />
       <House x={38} y={104} s={1.16} />
       <StrangerBust x={90} y={124} scale={0.52} />
-      <Coin cx={73.4} cy={99.4} r={8} />
+      <Munt cx={73.4} cy={99.4} r={8} />
       <Hand pose="side" x={90} y={114} rotate={-86} scale={0.45} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={36} />
     </g>
   ),
@@ -93,7 +80,7 @@ export default {
     <g>
       <Ground cx={86} cy={105} rx={22} ry={3.5} />
       <House x={86} y={104} s={0.95} />
-      <Coin cx={26} cy={70} r={16} />
+      <Munt cx={26} cy={70} r={16} />
       <CurveArrow from={[38, 46]} to={[66, 44]} bend={-14} color={PAL.sky} width={6} head={10} />
       <CurveArrow from={[66, 96]} to={[38, 94]} bend={-14} color={PAL.green} width={6} head={10} />
     </g>
@@ -114,7 +101,7 @@ export default {
   'w.verlof': () => (
     <g>
       <Ground cx={78} cy={106} rx={26} ry={4} />
-      <Calendar x={12} y={16} w={62} h={64} mark={6} header={PAL.green} headerShade={PAL.greenShade} />
+      <Calendar x={12} y={16} w={62} h={64} mark={6} header={PAL.green} />
       <rect x="70" y="56" width="16" height="10" rx="4" fill="none" stroke={PAL.slate} strokeWidth="4" />
       <rect x="56" y="64" width="46" height="40" rx="6" fill={PAL.orangeShade} />
       <Shade color={PAL.orangeShade} opacity={1} at={[104, 84, 8, 24]}>
@@ -127,8 +114,8 @@ export default {
   // "de wachtdag": the waiting day (no pay) — a calendar day and a coin that is struck out.
   'w.wachtdag': () => (
     <g>
-      <Calendar x={12} y={14} w={64} h={66} mark={5} header={PAL.sky} headerShade={PAL.skyShade} />
-      <Coin cx={82} cy={82} r={17} />
+      <Calendar x={12} y={14} w={64} h={66} mark={5} header={PAL.sky} />
+      <Munt cx={82} cy={82} r={17} />
       <circle cx="82" cy="82" r="23" fill="none" stroke={PAL.red} strokeWidth="6" />
       <path d="M66 66L98 98" stroke={PAL.red} strokeWidth="6" strokeLinecap="round" />
     </g>

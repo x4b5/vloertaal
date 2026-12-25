@@ -1,26 +1,7 @@
-import type { JSX, ReactNode } from 'react';
+import { Telefoon } from '../echt/vast';
+import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL, Shade } from '../kit';
-
-const SCREEN = '#e3f5ff';
-
-/**
- * The smartphone of "het bericht" (group11); the screen is x+4..x+w-4, y+7..y+h-7. Its slate body has
- * a rim one step lighter (steelDark), so it reads on the dark card.
- */
-function Phone({ x, y, w = 44, h = 80, children }: { x: number; y: number; w?: number; h?: number; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={SCREEN} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** The landscape photo of "de foto" (sun, hills) in a white print; (x, y) = top left. */
 function Photo({ x, y, w, h, rot = 0 }: { x: number; y: number; w: number; h: number; rot?: number }) {
@@ -62,9 +43,9 @@ export default {
   // arrow. The pair differs only in where the arrow goes: up to the globe, or down into the bin.
   'w.wissen': () => (
     <g strokeLinejoin="round">
-      <Phone x={10} y={26} w={46} h={80}>
+      <Telefoon x={10} y={26} w={46} h={80}>
         <rect x={17} y={46} width={32} height={30} rx="2" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="5 4" />
-      </Phone>
+      </Telefoon>
       <Photo x={72} y={54} w={26} h={24} rot={10} />
       <Bin x={66} y={72} w={36} h={34} />
       <CurveArrow from={[36, 42]} to={[79, 53]} bend={22} color={PAL.sky} width={7} head={12} />

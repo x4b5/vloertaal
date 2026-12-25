@@ -1,5 +1,6 @@
+import { Telefoon } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
-import type { JSX, ReactNode } from 'react';
+import type { JSX } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, CurveArrow, Dots } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -24,23 +25,6 @@ import { Bubble } from './kitMeer';
  * They stay apart from the drawn phones of "Bellen en appen" (w.bellen, w.terugbellen,
  * w.inspreken, w.bericht) and of "Slimme apps" (w.ophangen, w.nummer).
  */
-
-const SCREEN = '#e3f5ff';
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7. */
-function Phone({ x, y, w = 44, h = 80, screen = SCREEN, children }: {
-  x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode;
-}) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
-}
 
 /** A phone handset (as on the call buttons), centred on (x, y), turned `rotate` degrees. */
 function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y: number; k?: number; rotate?: number; color?: string }) {
@@ -207,12 +191,12 @@ export default {
   // bent arrow of a call that came in and went away; a red dot at the top.
   'w.gemisteoproep': () => (
     <g>
-      <Phone x={32} y={12} w={54} h={94}>
+      <Telefoon x={32} y={12} w={54} h={94}>
         <circle cx="59" cy="44" r="15" fill={PAL.redLight} />
         <Handset x={59} y={44} k={0.5} color={PAL.redShade} />
         <path d="M44 66L56 80L76 62" fill="none" stroke={PAL.red} strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
         <path d="M66 61H77V72" fill="none" stroke={PAL.red} strokeWidth="5.4" strokeLinecap="round" strokeLinejoin="round" />
-      </Phone>
+      </Telefoon>
       <circle cx="86" cy="15" r="9" fill={PAL.white} />
       <circle cx="86" cy="15" r="7" fill={PAL.red} />
     </g>
@@ -222,13 +206,13 @@ export default {
   // joined at the bottom) and a play bar under it.
   'w.voicemail': () => (
     <g>
-      <Phone x={32} y={12} w={54} h={94}>
+      <Telefoon x={32} y={12} w={54} h={94}>
         <circle cx="49" cy="50" r="8.4" fill="none" stroke={PAL.sky} strokeWidth="5" />
         <circle cx="69" cy="50" r="8.4" fill="none" stroke={PAL.sky} strokeWidth="5" />
         <path d="M49 58.4H69" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
         <path d="M54 76L62 81L54 86Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="2" strokeLinejoin="round" />
         <rect x="66" y="79.5" width="12" height="3" rx="1.5" fill={PAL.line} />
-      </Phone>
+      </Telefoon>
       <circle cx="86" cy="15" r="9" fill={PAL.white} />
       <circle cx="86" cy="15" r="7" fill={PAL.red} />
     </g>
@@ -239,10 +223,10 @@ export default {
   'w.beltegoed': () => (
     <g>
       <Ground cx={86} cy={104} rx={22} ry={4} />
-      <Phone x={14} y={14} w={46} h={86}>
+      <Telefoon x={14} y={14} w={46} h={86}>
         <rect x="24" y="40" width="26" height="8" rx="4" fill={PAL.ok} />
         <rect x="24" y="54" width="18" height="6" rx="3" fill={PAL.mist} />
-      </Phone>
+      </Telefoon>
       <Coin cx={88} cy={92} />
       <Coin cx={88} cy={82} />
       <Coin cx={88} cy={72} />

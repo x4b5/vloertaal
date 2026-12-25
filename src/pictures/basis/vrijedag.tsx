@@ -7,7 +7,7 @@ export default {
   // in front of it a soft purple sofa with a cushion: that day you stay at home and rest.
   'w.vrijedag': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Calendar x={12} y={16} w={66} h={66} mark={1} header={PAL.green} headerShade={PAL.greenShade} />
+      <Calendar x={12} y={16} w={66} h={66} mark={1} header={PAL.green} />
       <Ground cx={74} cy={104} rx={38} ry={4} />
       {/* The sofa: back, seat, arms, feet */}
       <rect x="48" y="98" width="5" height="6" rx="1.5" fill={PAL.brown} />

@@ -1,31 +1,12 @@
+export { Zon as Sun } from '../echt/vast';
 import type { ReactNode } from 'react';
-import { PAL, Shade, Shine, r1, type Pt } from '../kit';
+import { PAL, Shine, r1, type Pt } from '../kit';
 
 /**
  * Shared parts of the pictures of "Bij de klant: verwarming en zonnepanelen" (u.homeinstall, 6 December
  * 2026), so the roof, the solar panels, the sun and the attic are the same drawing in every picture of
  * the unit. The sun is the sun of "de zon" (group47), smaller.
  */
-
-/** The sun of "de zon": a yellow disc with orange rays, centred on (cx, cy), the disc r. */
-export function Sun({ cx, cy, r = 12 }: { cx: number; cy: number; r?: number }) {
-  const k = r / 27;
-  return (
-    <g transform={`translate(${cx} ${cy}) scale(${r1(k)}) translate(-60 -60)`}>
-      <g stroke={PAL.orange} strokeWidth="8" strokeLinecap="round">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i * 45 * Math.PI) / 180;
-          const p = (d: number) => `${Math.round(60 + Math.cos(a) * d)} ${Math.round(60 + Math.sin(a) * d)}`;
-          return <path key={i} d={`M${p(36)}L${p(45)}`} />;
-        })}
-      </g>
-      <Shade color={PAL.orange} opacity={0.75} at={[86, 72, 18, 34]}>
-        <circle cx="60" cy="60" r="27" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M44 54Q46 44 56 41" color={PAL.yellowShine} width={4.5} opacity={0.85} />
-    </g>
-  );
-}
 
 /**
  * A roof face seen from the front and a little from below, so it recedes upwards: a trapezoid of red

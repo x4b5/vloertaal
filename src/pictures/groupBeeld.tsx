@@ -1,3 +1,4 @@
+import { Munt, Telefoon } from './echt/vast';
 import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
 import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
@@ -19,8 +20,6 @@ import brandweer from './beveiliging/brandweer';
  * the same thing looks the same everywhere.
  */
 
-const r1 = (n: number) => Math.round(n * 10) / 10;
-
 /** The same drawing standing still: a moving part (Move) drawn where it ends, as a plain group. */
 function still(node: ReactNode): ReactNode {
   if (Array.isArray(node)) return Children.map(node, still);
@@ -36,50 +35,6 @@ function still(node: ReactNode): ReactNode {
  */
 function Reuse({ draw, x, y, s }: { draw: () => JSX.Element; x: number; y: number; s: number }) {
   return <g transform={`translate(${x} ${y}) scale(${s})`}>{still(draw())}</g>;
-}
-
-function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: number; color: string; width?: number }) {
-  const w = width ?? Math.max(2.4, s * 0.32);
-  const ox = cx + s * 0.2;
-  const a = (55 * Math.PI) / 180;
-  const sx = r1(ox + Math.cos(a) * s);
-  const sy = Math.sin(a) * s;
-  return (
-    <path
-      d={`M${sx} ${r1(cy - sy)}A${s} ${s} 0 1 0 ${sx} ${r1(cy + sy)}M${r1(ox - s * 1.35)} ${r1(cy - s * 0.24)}H${r1(ox + s * 0.15)}M${r1(ox - s * 1.35)} ${r1(cy + s * 0.24)}H${r1(ox + s * 0.05)}`}
-      fill="none"
-      stroke={color}
-      strokeWidth={w}
-      strokeLinecap="round"
-    />
-  );
-}
-
-/** A gold euro coin seen from the front, centred on (cx, cy) (as in group34). */
-function Coin({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy + r * 0.14} r={r} fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.8} at={[cx + r * 1.15, cy, r * 0.5, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.yellowShade} />
-      <Shine d={`M${r1(cx - r * 0.62)} ${r1(cy - r * 0.18)}A${r * 0.66} ${r * 0.66} 0 0 1 ${r1(cx - r * 0.18)} ${r1(cy - r * 0.62)}`} color={PAL.yellowShine} width={Math.max(2.4, r * 0.14)} opacity={0.9} />
-    </g>
-  );
-}
-
-/** A smartphone seen from the front; the screen is x+4..x+w-4, y+7..y+h-7 (as in group11). */
-function Phone({ x, y, w, h, screen = PAL.sky, children }: { x: number; y: number; w: number; h: number; screen?: string; children?: ReactNode }) {
-  return (
-    <g>
-      <rect x={x + 2.5} y={y + 3} width={w} height={h} rx="8" fill={PAL.slateDark} />
-      <rect x={x} y={y} width={w} height={h} rx="8" fill={PAL.slate} />
-      <rect x={x + 4} y={y + 7} width={w - 8} height={h - 14} rx="4" fill={screen} />
-      <rect x={x + w / 2 - 5} y={y + 2.4} width="10" height="2.4" rx="1.2" fill={PAL.slateDark} />
-      {children}
-    </g>
-  );
 }
 
 /** A grey power cable coming in from the left, its end at (x, y) with three bare copper wires. */
@@ -210,8 +165,8 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The money goes from one hand into the other */}
       <Hand pose="side" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
-      <Coin cx={58} cy={74} r={11} />
-      <Coin cx={58} cy={64} r={11} />
+      <Munt cx={58} cy={74} r={11} />
+      <Munt cx={58} cy={64} r={11} />
       <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
       <g transform="rotate(-12 70 36)">
         <rect x="42" y="26" width="48" height="25" rx="2" fill={PAL.okShade} transform="translate(-3 5)" />
@@ -226,11 +181,11 @@ export default {
   'w.toeslag': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The wage, plus the extra for the night */}
-      <Coin cx={34} cy={82} r={23} />
-      <Coin cx={34} cy={66} r={23} />
-      <Coin cx={34} cy={50} r={23} />
+      <Munt cx={34} cy={82} r={23} />
+      <Munt cx={34} cy={66} r={23} />
+      <Munt cx={34} cy={50} r={23} />
       <path d="M69 53V75M58 64H80" stroke={PAL.ok} strokeWidth="8" />
-      <Coin cx={99} cy={76} r={15} />
+      <Munt cx={99} cy={76} r={15} />
       <path d="M101 18A15 15 0 1 0 112 41A12.6 12.6 0 0 1 101 18Z" fill={PAL.yellowLight} />
       <Sparkle x={82} y={18} r={5} color={PAL.yellow} />
     </g>
@@ -260,7 +215,7 @@ export default {
   'w.reisplanner': () => (
     <g>
       <Ground cy={110} rx={28} ry={4} />
-      <Phone x={30} y={6} w={60} h={100} screen={PAL.paper}>
+      <Telefoon x={30} y={6} w={60} h={100} screen={PAL.paper}>
         <path d="M46 86V64Q46 56 54 56H66Q74 56 74 48V28" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" strokeDasharray="1 8" />
         <circle cx="46" cy="88" r="6" fill={PAL.sky} />
         <circle cx="46" cy="88" r="2.6" fill={PAL.white} />
@@ -268,7 +223,7 @@ export default {
         <rect x="55" y="53" width="10" height="4" rx="1" fill={PAL.slate} />
         <path d="M74 32C66 32 64 24 64 21A10 10 0 0 1 84 21C84 24 82 32 74 32Z" fill={PAL.red} />
         <circle cx="74" cy="21" r="3.6" fill={PAL.white} />
-      </Phone>
+      </Telefoon>
     </g>
   ),
 

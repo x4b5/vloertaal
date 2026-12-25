@@ -1,26 +1,12 @@
+import { Maan } from './echt/vast';
 import type { JSX } from 'react';
 import { Handshake } from './handen';
 import { Cross, Dots, ExclaimMark, Tick } from './kitMeer';
-import { Motion, QuestionMark, Sparkle, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, QuestionMark, Sparkle, Hand, Move, PAL, SKIN } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { Bust } from './bust';
 
 /** Word pictures, group 6 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A crescent moon (yellow), centred on (x, y), radius r. */
-function Moon({ x, y, r = 20 }: { x: number; y: number; r?: number }) {
-  const d =
-    `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-    `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-        <path d={d} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={3.6} opacity={0.9} />
-    </g>
-  );
-}
 
 export default {
   // "het probleem": Bram is stuck — worried brows and a wavering mouth, a bead of sweat, and a
@@ -136,7 +122,7 @@ export default {
   'w.overwerken': () => (
     <g>
       <Bust who="bram" x={44} y={118} scale={0.62} expr="disappointed" />
-      <Moon x={92} y={30} r={17} />
+      <Maan x={92} y={30} r={17} />
       <Sparkle x={70} y={16} r={5} color={PAL.yellowLight} />
       <Clock cx={92} cy={84} r={17} hour={10} minute={0} rim={PAL.navy} rimShade={PAL.navyShade} />
     </g>
