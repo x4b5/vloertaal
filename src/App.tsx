@@ -153,7 +153,7 @@ export type View =
   /** "Alle onderwerpen": every unit as one long path (from the link at the foot of the home). */
   | { name: 'all' }
   /** A topic page (from All topics, or a coach link to a finished or locked topic). */
-  | { name: 'topic'; unit: string; focus?: boolean }
+  | { name: 'topic'; unit: string; focus?: boolean; /** Opened from All topics: its row to All topics is a step back. */ fromAll?: boolean }
   | { name: 'admin' }
   /** "Wat ken je al?" (src/components/Toets.tsx): the test, its result, its page under Settings. */
   | { name: 'toets'; moment: ToetsMoment }
@@ -1358,7 +1358,7 @@ export default function App() {
     case 'all':
       return (
         <>
-          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit })} />
+          <AllTopics progress={progress} lang={lang} access={acc} onBack={back} onOpen={(unit) => go({ name: 'topic', unit, fromAll: true })} />
           <BottomNav current="route" onTab={tab} lang={lang} />
         </>
       );
@@ -1376,9 +1376,9 @@ export default function App() {
             access={acc}
             focus={view.focus}
             onBack={back}
+            onAll={view.fromAll ? back : () => go({ name: 'all' })}
             onStart={(lessonId, review) => go({ name: 'lesson', lessonId, review })}
             onRestart={(lessonId) => go({ name: 'lesson', lessonId, review: false, fresh: true })}
-            onPocket={(id) => go({ name: 'pocket', unit: id })}
             onCertificate={(id) => go({ name: 'certificate', unit: id })}
             onUpgrade={() => go({ name: 'settings', upgrade: true })}
             onCheck={(id) => go({ name: 'check', unit: id, seed: Date.now() >>> 0 })}

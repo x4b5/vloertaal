@@ -19,6 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-25',
     items: [
+      'Het scherm van een onderwerp is rustiger. Je ziet alleen de volgende les groot; tik op bijvoorbeeld "5 lessen" voor de rest. De tekening is lager, en eronder staat een knop naar alle onderwerpen. Het spiekkaartje staat niet meer op dit scherm: je kunt het openen als je een onderwerp klaar hebt.',
       'De woordenlijsten op de site hebben nu tekeningen en geluid, in elke hulptaal. Tik op het luidspreker-knopje en je hoort het Nederlandse woord of de zin.',
       'Deel je een pagina in je eigen taal, bijvoorbeeld via WhatsApp? Dan staat er nu ook een plaatje in die taal bij.',
       'Nieuw voor werkgevers: Taaltraining op de werkvloer. Met voorbeeldzinnen en een plan voor vier weken, voor techniek, zorg, bouw en logistiek.',

@@ -73,7 +73,7 @@ export function InstapCheckShot({ lang, gender, q }: { lang: string | null; gend
   return (
     <>
       <TopicPage
-        unit={unit} progress={progress} lang={l} onBack={() => {}} onStart={() => {}} onRestart={() => {}} onPocket={() => {}} onCertificate={() => {}}
+        unit={unit} progress={progress} lang={l} onBack={() => {}} onStart={() => {}} onRestart={() => {}} onCertificate={() => {}}
         onCheck={() => {}} onUndoCheck={() => {}}
       />
       <BottomNav current="route" onTab={() => {}} lang={l} />

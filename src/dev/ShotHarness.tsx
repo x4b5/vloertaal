@@ -665,7 +665,7 @@ function RouteShot({ shot, state, lang: shotLang, access, sector, region, daily,
   if (topic) {
     return (
       <>
-        <TopicPage unit={topic} progress={progress} lang={lang} access={access} onBack={() => setOpen(null)} onStart={() => {}} onRestart={() => {}} onPocket={() => {}} onCertificate={() => {}} onUpgrade={() => {}} />
+        <TopicPage unit={topic} progress={progress} lang={lang} access={access} onBack={() => setOpen(null)} onAll={() => {}} onStart={() => {}} onRestart={() => {}} onCertificate={() => {}} onUpgrade={() => {}} />
         <BottomNav current="route" onTab={() => {}} lang={lang} />
       </>
     );
