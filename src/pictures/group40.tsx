@@ -1,8 +1,9 @@
+import { lamp } from './echt/werkspul';
 import { Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { CurveArrow, Dots } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Move, PAL } from './kit';
 import { Bubble } from './kitMeer';
 
 /**
@@ -113,22 +114,11 @@ export default {
   'w.idee': () => (
     <g>
       <Move kind="show" once>
-        <Motion x={60} y={20} dir={-90} spread={120} n={5} len={8} gap={6} color={PAL.yellowShade} width={4} />
+        <Motion x={60} y={17} dir={-90} spread={120} n={5} len={8} gap={6} color={PAL.yellowShade} width={4} />
       </Move>
-      <rect x="48" y="80" width="24" height="18" rx="4" fill={PAL.mist} />
-      <path d="M48 86H72M48 92H72" stroke={PAL.steel} strokeWidth="2" />
-      <rect x="53" y="96" width="14" height="8" rx="4" fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[86, 52, 16, 40]}>
-        <path d="M60 22C76 22 88 34 88 50C88 61 81 67 77 73C75 76 74 78 74 82H46C46 78 45 76 43 73C39 67 32 61 32 50C32 34 44 22 60 22Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M54 80V66L60 60L66 66V80" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinejoin="round" strokeLinecap="round" />
-      <Shine d="M42 46Q43 34 54 30" color={PAL.yellowShine} width={4.5} opacity={0.8} />
+      {lamp()}
     </g>
   ),
-
-  // "je hand opsteken": to raise your hand — Jada raises one hand straight up, her other arm down.
-  // On the intro card her hand goes up.
-  // Once and slowly (the hand goes up: it happens once).
   'w.handopsteken': () => (
     <g>
       {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}

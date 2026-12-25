@@ -1,3 +1,4 @@
+import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
 import { meetlint } from './echt/werkplaats';
@@ -130,31 +131,7 @@ export default {
 
   // "de bouwplaats": the building site — a half-built brick wall and a heap of sand with a
   // shovel, behind a red and white barrier.
-  'w.bouwplaats': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The wall, built up in steps */}
-      <Bricks x={12} y={26} w={24} rows={2} />
-      <Bricks x={12} y={46} w={44} rows={2} />
-      <Bricks x={12} y={66} w={64} rows={4} />
-      {/* Sand and a shovel */}
-      <path d="M58 106Q84 18 110 106Z" fill="#f0c48a" />
-      <path d="M88 66Q100 80 110 106H94Z" fill={PAL.card} />
-      <path d="M98 26L90 62" stroke={PAL.wood} strokeWidth="4" strokeLinecap="round" />
-      <path d="M93 24H103" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
-      {/* The barrier */}
-      <rect x="20" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="94" y="80" width="6" height="26" rx="2" fill={PAL.slate} />
-      <rect x="10" y="78" width="100" height="16" rx="3" fill={PAL.paper} />
-      {[12, 46, 80].map((x) => (
-        <path key={x} d={`M${x} 94L${x + 10} 78H${x + 26}L${x + 16} 94Z`} fill={PAL.red} />
-      ))}
-      <rect x="10" y="90" width="100" height="4" rx="2" fill="#000" opacity=".12" />
-    </g>
-  ),
-
-  // "de uitvoerder": the site manager, the boss on the building site — Henk in a yellow hard hat,
-  // holding a blue building plan.
+  'w.bouwplaats': () => bouwplaats(),
   'w.uitvoerder': () => (
     <g>
       {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
