@@ -134,8 +134,8 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.nadoen': () => (
     <g>
       <g transform="translate(-10 -9) scale(1.07)">
-        <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.9} /> }]} />
-        <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.9} /> }]} />
+        <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.64} /> }]} />
+        <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.64} /> }]} />
       </g>
       <path d="M58 40Q80 18 98 38" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
       <path d="M93 32L99 40L89 42" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />

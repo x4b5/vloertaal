@@ -74,7 +74,7 @@ export default {
         <rect x="8" y="98" width="104" height="13" rx="2" fill={PAL.wood} />
         <rect x="8" y="106" width="104" height="5" rx="1" fill={PAL.woodShade} />
         {[46, 74].map((cx, i) => (
-          <g key={cx}>
+          <g key={cx} transform={`translate(${cx} 99) scale(.68) translate(${-cx} -99)`}>
             <path d={`M${cx - 8} 82H${cx + 8}L${cx + 6} 99H${cx - 6}Z`} fill={i ? PAL.orange : PAL.sky} />
             <path d={`M${cx + 7.4} 86Q${cx + 13.6} 86 ${cx + 12.6} 90.6Q${cx + 11.6} 95 ${cx + 6.6} 94`} fill="none" stroke={i ? PAL.orange : PAL.sky} strokeWidth="2.6" />
             <ellipse cx={cx} cy="82" rx="8" ry="2.2" fill={PAL.brown} />
@@ -130,7 +130,7 @@ export default {
       </Bubble>
       <Bust who="jada" x={40} y={96} scale={0.62} emotion="worried" bold />
       <path d="M6 92H114V104H6Z" fill={PAL.wood} /><path d="M6 100H114V106H6Z" fill={PAL.woodShade} />
-      <Plate x={78} y={91} rx={24} />
+      <Plate x={76} y={92} rx={17} />
     </g>
   ),
   // "lachen": two colleagues laugh together.

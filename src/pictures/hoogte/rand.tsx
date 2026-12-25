@@ -10,7 +10,7 @@ export default {
     <g>
       {dakrand()}
       {/* Bram, a step back, pointing at the edge */}
-      <Pose who="bram" x={36} y={31.6} s={0.46} lean={6} gaze={[1, 0.6]} expr="neutral"
+      <Pose who="bram" x={36} y={37} s={0.33} lean={6} gaze={[1, 0.6]} expr="neutral"
         near={[[3, 21], [3, 40.5]]} far={[[-3, 21], [-4, 40.5]]}
         nearArm={[[18, -16], [32, -8]]}
       />

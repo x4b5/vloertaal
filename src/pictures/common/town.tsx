@@ -222,8 +222,8 @@ export default {
   'w.wandelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {wandelpad()}
-      <path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} />
-      <Figure who="henk" x={46} y={103} s={0.92} step={0.95} />
+      <g transform="translate(-27 -19) scale(1.24)"><path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} /></g>
+      <Figure who="henk" x={38} y={104} s={0.8} step={0.95} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -392,7 +392,7 @@ export default {
       </Badge>
       {/* The tester screwdriver upright in her fist */}
       <Bust who="jada" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 98, rotate: 4, scale: 0.6, elbow: [84, 118], keep: true, hold: (
-        <g transform="translate(-3 -9) rotate(4 96 82)">
+        <g transform="translate(-3 -9) rotate(4 96 82) translate(96 94) scale(.7) translate(-96 -94)">
           <rect x="93.5" y="54" width="5" height="22" rx="2" fill={PAL.steel} />
           <rect x="89.5" y="70" width="13" height="34" rx="4" fill={PAL.red} />
           <rect x="93" y="74" width="6" height="9" rx="2" fill={PAL.redLight} />

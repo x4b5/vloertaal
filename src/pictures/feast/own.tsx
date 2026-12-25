@@ -68,7 +68,7 @@ export default {
         <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
       </g>
       <g transform="translate(0 7)">{feestkleed()}</g>
-      <g transform="translate(-9 -25) scale(1.18)">
+      <g transform="translate(10 5) scale(.86)">
         {/* The dish on a low foot */}
         <path d="M44 96H62L60 91H46Z" fill={PAL.paperShade} />
         <ellipse cx="53" cy="89" rx="24" ry="5" fill={PAL.paperShade} />

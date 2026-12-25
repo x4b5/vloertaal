@@ -24,8 +24,8 @@ export default {
   // the help itself, not a word of its own lesson.
   'w.begeleiding': () => (
     <g transform="translate(-18 -34) scale(1.3)">
-      <Bust who="jada" x={31} y={126} scale={0.58} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 56, y: 104, rotate: 0, scale: 0.42, elbow: [58, 128], keep: true, hold: <Scanner x={45} y={62} s={0.92} /> }]} />
-      <Bust who="henk" x={90} y={126} scale={0.58} bold expr="pleased" talk flip reach={[{ side: 'l', mirror: true, pose: 'press', x: 70, y: 90.6, rotate: -25, scale: 0.42, elbow: [74, 118] }]} />
+      <Bust who="jada" x={31} y={126} scale={0.58} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 56, y: 104, rotate: 0, scale: 0.42, elbow: [58, 128], keep: true, hold: <Scanner x={49.4} y={73} s={0.6} /> }]} />
+      <Bust who="henk" x={90} y={126} scale={0.58} bold expr="pleased" talk flip reach={[{ side: 'l', mirror: true, pose: 'press', x: 73, y: 95, rotate: -25, scale: 0.42, elbow: [74, 118] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

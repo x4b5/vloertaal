@@ -64,7 +64,7 @@ export default {
       {/* Her hand gives the key, his takes it: both arms from the shoulders */}
       <Bust who="amina" x={22} y={120} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 47, y: 102, rotate: 68, scale: 0.46, elbow: [43, 117] }]} />
       <Bust who="bram" x={98} y={120} scale={0.66} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 76, y: 110, rotate: -72, scale: 0.46, elbow: [82, 121] }]} />
-      <Key x={55} y={92} s={0.8} rot={10} />
+      <Key x={59} y={93.6} s={0.44} rot={10} />
     </g>
   ),
 

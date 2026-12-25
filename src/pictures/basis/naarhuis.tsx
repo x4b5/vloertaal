@@ -13,13 +13,13 @@ export default {
   'w.naarhuis': () => {
     return (
       <g strokeLinejoin="round">
-        <Ground cx={60} cy={105} rx={50} ry={4} />
-        <Huis x={86} y={105} s={1} muur={WIT} dak={PANNEN} deur={PAL.blue} />
+        <Ground cx={78} cy={95} rx={38} ry={4} /><Ground cx={26} cy={108} rx={18} ry={3} />
+        <Huis x={78} y={95} s={1.18} muur={WIT} dak={PANNEN} deur={PAL.blue} />
         {/* The way home */}
-        <CurveArrow from={[52, 18]} to={[92, 30]} bend={12} color={PAL.sky} width={7} head={12} />
+        <CurveArrow from={[10, 38]} to={[46, 24]} bend={10} color={PAL.sky} width={6} head={11} />
         {/* Jada, walking to the right */}
         <Move kind="from" dx={-30} once>
-          <Figure who="jada" x={34} y={104} s={0.84} step={0.8} />
+          <Figure who="jada" x={26} y={108} s={0.6} step={0.8} />
         </Move>
       </g>
     );

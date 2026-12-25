@@ -9,11 +9,11 @@ export default {
   // On the intro card she walks in from the left to the door. Once and slowly (she arrives once).
   'w.thuiszorg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={64} cy={105} rx={48} ry={4} />
-      <Huis x={81} y={104} s={1.2} />
+      <Ground cx={78} cy={97} rx={40} ry={4} /><Ground cx={24} cy={109} rx={18} ry={3} />
+      <Huis x={78} y={97} s={1.24} />
       {/* The carer walking up to the door */}
       <Move kind="from" dx={-30} once>
-        <Figure who="jada" x={29} y={104} s={0.96} step={0.8} near={[[14.6, -60], [17, -47.6]]} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]}
+        <Figure who="jada" x={24} y={109} s={0.68} step={0.8} near={[[14.6, -60], [17, -47.6]]} clothes={[PAL.sky, PAL.skyShade, PAL.sky, PAL.skyShade, PAL.navyLight, PAL.navy]}
           wear={<path d="M-4.6 -77.4L0 -69L4.6 -77.4" fill="none" stroke={PAL.white} strokeWidth="2.2" />}
         >
           {/* The care bag, its handle in her hand */}

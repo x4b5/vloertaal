@@ -1,4 +1,5 @@
 import { blok, teken, tint, type Teken } from './teken';
+import { brood } from './eten';
 
 /** Things with busts, fourth part (25 December 2026), in "Echt licht": a crane hook, a shower head, a hedge, a strike fence, a coat rail and more. */
 
@@ -82,12 +83,29 @@ const raam = (p: Teken, x: number, y: number, w: number, h: number, nacht: boole
 export const nachtraam = teken('nachtraam', (p) => raam(p, 308, 36, 136, 122, true));
 export const dagraam = teken('dagraam', (p) => raam(p, 232, 36, 204, 156, false));
 
-/** The till on a counter: a touch screen on its foot, a card reader; the belt on the right with a pack on it. */
-export const kassascherm = teken('kassascherm', (p) => {
-  p.e(92, 344, 34, 7, '#161c21').p(blok(83, 262, 18, 82, 3), p.lin(83, 0, 101, 0, [0, '#76848c'], [0.35, '#c4ced4'], [1, '#262f35'])).p('M20 176L156 184V274L20 280Z', p.lin(20, 176, 156, 280, [0, '#59656d'], [0.5, '#2d373e'], [1, '#12181c'])).p('M156 184L164 188V270L156 274Z', '#66747c').p('M28 185L149 192V266L28 271Z', p.lin(28, 185, 149, 271, [0, '#f4fafd'], [1, '#b9d9e8']));
-  for (const [i, c] of ['#ef7d1f', '#6cb04a', '#3f97cf', '#d8402f', '#f0b91f', '#9a6cc8'].entries()) { const x = 34 + (i % 3) * 21; const y = 194 + Math.floor(i / 3) * 24; p.p(blok(x, y, 17, 19, 2), c); } p.p('M100 197L144 199V226L100 227Z', '#ffffff').l('M105 206H134M105 215H126', '#76848c', 3).p('M100 234L144 233V260L100 262Z', '#2d8a4a').l('M110 248L118 255L132 240', '#ffffff', 4).p('M28 185L60 187L42 270L28 271Z', '#ffffff', { o: 0.3 });
-  p.p('M330 344L346 334H466V354H330Z', p.lin(0, 334, 0, 354, [0, '#48555d'], [1, '#12181c'])).l('M350 337H466', '#8d9ba3', 2.4); p.p('M392 268H436V338H392Z', p.lin(392, 0, 436, 0, [0, '#4fae78'], [1, '#2a8350'])).p('M436 268L452 260V330L436 338Z', '#1a5c36').p('M392 268L408 260H452L436 268Z', '#8fdcae').p(blok(398, 284, 32, 28, 2), '#fff8e8').e(414, 298, 8, 8, '#ef7d1f').l('M400 322H428', '#dff5e6', 3);
+/** The checkout from the customer's side: the belt with shopping on the left, the scanner glass in the middle, the till and the card reader on the right. */
+export const kassameubel = teken('kassameubel', (p) => {
+  p.grond(240, 456, 236, 12, 0.35);
+  p.p('M34 326H446L470 368H10Z', p.lin(0, 326, 0, 368, [0, '#c3cdd2'], [1, '#eef2f4'])).p('M10 368H470V382H10Z', p.lin(0, 368, 0, 382, [0, '#a9b6bd'], [1, '#6d7b84'])).l('M11 368.6H469', '#ffffff', 2);
+  p.p('M18 382H462V440H18Z', p.lin(18, 382, 462, 440, [0, '#c98f55'], [0.6, '#b0763d'], [1, '#8a5628'])).p('M18 382H462V391H18Z', '#5a3515', { o: 0.35 }).l('M166 384V440M314 384V440', '#6f431d', 2.4).l('M168.4 384V440M316.4 384V440', '#e2b27c', 1.2, { o: 0.7 });
+  p.l('M30 404C70 400 110 408 156 403M36 424C80 428 120 420 158 425M180 410C220 405 262 414 304 408M184 430C226 426 270 433 306 428M326 402C370 407 410 399 452 404M330 424C372 420 420 428 454 423', '#8a5628', 1.4, { o: 0.55 }).p('M24 440H456V454H24Z', '#39444c');
+  // The belt
+  p.p('M42 331H186L178 363H24Z', p.lin(0, 331, 0, 363, [0, '#3b464e'], [1, '#1c2328'])); let r = ''; for (let i = 1; i < 12; i++) r += `M${42 + i * 12} 331L${(24 + i * 12.8).toFixed(1)} 363`; p.l(r, '#4d5a63', 1.2).l('M24 363.6H178', '#8d9ba3', 2);
+  // The scanner glass with its red light
+  p.p('M206 334H276L280 362H202Z', p.lin(0, 334, 0, 362, [0, '#5d6a72'], [1, '#2a3339'])).p('M212 338H270L273 358H209Z', p.lin(209, 338, 273, 358, [0, '#12181c'], [0.5, '#2d3b45'], [1, '#0b0f12'])).l('M216 354L266 342M218 342L264 355', '#ff4a3a', 2.2, { o: 0.9 });
+  // The till: a foot, a post and the screen turned half to her
+  p.e(404, 350, 26, 6, '#1a2126').p(blok(399, 282, 10, 68, 2), p.lin(399, 0, 409, 0, [0, '#6d7b84'], [0.35, '#d3dbdf'], [1, '#2f3a41'])).p('M352 206L450 196V276L352 286Z', p.lin(352, 196, 450, 286, [0, '#4c5860'], [1, '#12181c'])).p('M352 206L346 209V282L352 286Z', '#7a8890').p('M358 212L444 203V271L358 280Z', p.lin(358, 203, 444, 280, [0, '#f6fbfd'], [1, '#c3deea'])).p('M358 212L444 203V214L358 223Z', '#2f78b7');
+  for (const [i, c] of ['#ef7d1f', '#6cb04a', '#3f97cf', '#d8402f', '#f0b91f', '#9a6cc8'].entries()) { const x = 363 + (i % 3) * 14; const y = 228.5 - (i % 3) * 1.4 + Math.floor(i / 3) * 16; p.p(`M${x} ${y}L${x + 11} ${y - 1.1}V${y + 11}L${x} ${y + 12.1}Z`, c); }
+  p.l('M410 222L438 219M410 230L430 228M410 238L434 235.6', '#76848c', 2.6).p('M410 249L439 246V259L410 262Z', '#2d8a4a').l('M419 254.6L423 257.6L431 249.6', '#ffffff', 2.4);
+  // The card reader
+  p.g('translate(106 0)', () => p.p('M318 336L340 334L346 358L322 361Z', p.lin(318, 334, 346, 361, [0, '#5d6a72'], [1, '#1c2328'])).p('M321 339L338 337.4L339.6 344L322.6 346Z', '#a9dcb8').l('M325 350L340 348.4M326 355L341 353.4', '#dfe6e9', 2.4, { dash: '3 2.6' }));
 });
+/** A litre of milk, held by its side. */
+export const literpak = teken('literpak', (p) => {
+  p.p('M208 250H236V330H208Z', p.lin(208, 0, 236, 0, [0, '#ffffff'], [1, '#e3eaee'])).p('M236 250L250 246V324L236 330Z', '#a9b9c3').p('M208 290C218 284 226 296 236 289V330H208Z', '#2f80c2').p('M236 289L250 284V324L236 330Z', '#1b5387').p('M208 250L214 234H242L236 250Z', '#eef3f5').p('M236 250L242 234L250 246Z', '#8fa1ac').p(blok(213, 228, 30, 7, 1.5), '#ffffff').l('M214 234.6H242', '#a9b9c3', 1.4).e(225, 242, 4, 2.6, '#2f80c2').l('M213 262H231M213 269H226', '#2f80c2', 2.6);
+});
+/** Shopping on the belt: a cut loaf. */
+export const bandspul = () => <g transform="translate(7 65.6) scale(.21)">{brood()}</g>;
 
 /** An open manhole with its iron ring, the lid beside it, and an aluminium ladder that comes out of it. */
 export const putladder = teken('putladder', (p) => {

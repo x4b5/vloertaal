@@ -124,7 +124,7 @@ export default {
     <g>
       {/* The key, between finger and thumb; his arm from the shoulder brings it up (6 December 2026) */}
       <Bust who="bram" x={40} y={124} scale={0.66} expr="joy" reach={[{ side: 'r', pose: 'pinch', x: 88, y: 94, rotate: -8, scale: 0.62, elbow: [86, 120], move: { kind: 'turn', turn: 30, once: true }, hold: (
-        <g transform="translate(90 68) rotate(28)">
+        <g transform="translate(89 71) rotate(28) scale(.52)">
           <circle cx="0" cy="0" r="8" fill="none" stroke={PAL.brass} strokeWidth="5" />
           <path d="M0 -9V-36M0 -30H7M0 -24H5" stroke={PAL.brass} strokeWidth="5" strokeLinecap="round" />
         </g>

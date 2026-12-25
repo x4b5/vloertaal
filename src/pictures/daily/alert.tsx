@@ -61,10 +61,10 @@ export default {
   'w.evacueren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
-      <Rook x={26} y={62} h={60} />
-      <House x={28} y={106} w={42} />{uitslaandeVlam()}
-      <Figure who="jada" x={66} y={107} s={0.74} step={1} expr="neutral" />
-      <Figure who="bram" x={94} y={107} s={0.76} step={1} expr="neutral"><path d="M-22 -47H-8V-32H-22Z" fill={PAL.woodShade} /><path d="M-19 -47Q-15 -54 -11 -47" fill="none" stroke={PAL.brown} strokeWidth="2" /></Figure>
+      <g transform="translate(14 85) scale(1.3) translate(-14 -85)"><Rook x={26} y={62} h={60} />
+      <House x={28} y={106} w={42} />{uitslaandeVlam()}</g>
+      <Figure who="jada" x={72} y={109} s={0.6} step={1} expr="neutral" />
+      <Figure who="bram" x={98} y={109} s={0.6} step={1} expr="neutral"><path d="M-22 -47H-8V-32H-22Z" fill={PAL.woodShade} /><path d="M-19 -47Q-15 -54 -11 -47" fill="none" stroke={PAL.brown} strokeWidth="2" /></Figure>
       <Arrow from={[58, 13]} to={[108, 13]} color={PAL.ok} width={6} head={11} />
     </g>
   ),

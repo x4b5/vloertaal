@@ -220,7 +220,7 @@ export default {
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
       {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
-      <Hand pose="grip" x={35} y={81.8} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} arm={52} />
+      <Hand pose="grip" x={45} y={79} scale={0.42} skin={SKIN.bram} sleeve={ORANGE} arm={100} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -234,7 +234,7 @@ export default {
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
       {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
-      <HandRug x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
+      <HandRug x={64} y={98} rotate={-6} scale={0.46} arm={60} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),

@@ -362,9 +362,9 @@ export default {
   // Once and slowly (someone arrives: it happens once).
   'w.ophalen': () => (
     <g>
-      <Ground cx={56} cy={106} rx={48} ry={4} />
-      <House x={82} y={104} w={32} />
-      <Move kind="from" dx={-40} once>
+      <Ground cx={88} cy={94} rx={30} ry={4} /><Ground cx={46} cy={109} rx={30} ry={3} />
+      <House x={66} y={93} w={47} />
+      <g transform="translate(40 109) scale(0.74) translate(-40 -109)"><Move kind="from" dx={-40} once>
         {/* The parent (Jada), walking, her near hand down to the child's */}
         <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
       </Move>
@@ -376,9 +376,9 @@ export default {
       >
         <g transform="translate(-4.4 -42) scale(.56)">{rugtasRood()}</g>
         <path d="M-4.4 -40.6Q1.2 -41 2.2 -36.6" fill="none" stroke={PAL.redShade} strokeWidth="1.6" strokeLinecap="round" />
-      </Child>
+      </Child></g>
       <Move kind="show">
-        <Motion x={18} y={66} dir={180} spread={50} len={7} gap={2} />
+        <Motion x={16} y={76} dir={180} spread={50} len={7} gap={2} />
       </Move>
     </g>
   ),

@@ -27,7 +27,7 @@ export default {
   // ('hook'): "aanmelden" of the same lesson is the same school with a form going to it.
   'w.opendag': () => (
     <g>
-      <g transform="translate(32 26) scale(0.7)">
+      <g transform="translate(16 4) scale(0.88)">
         {group25['w.school']()}
         {/* The door wide open: the dark hall behind it, the door leaf swung out */}
         <path d="M38.4 76.4L47.6 78.700V98.400L38.4 96.200Z" fill={PAL.slateDark} />
@@ -37,7 +37,7 @@ export default {
         <Bunting from={[30, 50]} to={[4, 62]} n={3} sag={4} />
         <Bunting from={[63, 51]} to={[116, 68]} n={5} sag={5} />
       </g>
-      <Figure who="jada" x={25} y={106} s={0.66} step={0.6} gaze={[1, -0.1]} />
+      <Figure who="jada" x={18} y={109} s={0.5} step={0.6} gaze={[1, -0.1]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
