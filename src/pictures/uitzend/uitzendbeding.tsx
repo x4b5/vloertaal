@@ -1,5 +1,6 @@
+import { fabriek } from '../echt/plekken';
 import type { JSX } from 'react';
-import { Box, Ground, PAL, Shade } from '../kit';
+import { Box, Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -10,12 +11,7 @@ export default {
   'w.uitzendbeding': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={105} rx={52} ry={4} />
-      {/* The factory on the right, its door open */}
-      <rect x="100" y="34" width="8" height="20" rx="1.6" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={1} at={[118, 80, 8, 50]}>
-        <path d="M70 104V58L86 48V58L102 48V58L118 48V104Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="2" />
-      </Shade>
-      <rect x="88" y="76" width="18" height="28" rx="1.6" fill={PAL.slateDark} />
+      <g transform="translate(58 42) scale(.57)">{fabriek()}</g>
       {/* The contract, struck through */}
       <g transform="rotate(-6 30 30)">
         <rect x="10" y="10" width="40" height="48" rx="2" fill={PAL.paperShade} transform="translate(2 2)" />

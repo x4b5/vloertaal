@@ -2,7 +2,8 @@ import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 import { takelwagen } from '../echt/machines';
-import { pechTruck, rook } from '../echt/schuur';
+import { Rook } from '../echt/rook';
+import { pechTruck } from '../echt/schuur';
 
 /**
  * "Pech onderweg" (l.truckbreakdown, u.truck, 19 December 2026). Six pictures that stand side by side
@@ -32,7 +33,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(-10 -2) scale(.86)">{pechTruck()}</g>
       {/* The smoke out of the front */}
-      {rook()}
+      <Rook x={78} y={62} h={56} />
       <Bust who="bram" x={26} y={127} scale={0.62} emotion="worried" bold />
     </g>
   ),

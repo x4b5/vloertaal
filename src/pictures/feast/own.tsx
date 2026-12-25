@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { Maan } from '../echt/vast';
 import type { JSX } from 'react';
 import { Sparkle, Ground, PAL, Shade, Shine } from '../kit';
@@ -58,16 +59,8 @@ export default {
   'w.vasten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The sun, high up */}
-      <g stroke={PAL.yellow} strokeWidth="3.4">
-        {Array.from({ length: 8 }, (_, i) => {
-          const a = (i / 8) * 2 * Math.PI;
-          return <path key={i} d={`M${30 + Math.cos(a) * 17} ${28 + Math.sin(a) * 17}L${30 + Math.cos(a) * 23} ${28 + Math.sin(a) * 23}`} />;
-        })}
-      </g>
-      <Shade color={PAL.yellowShade} opacity={1} at={[44, 36, 8, 14]}>
-        <circle cx="30" cy="28" r="12.5" fill={PAL.yellow} />
-      </Shade>
-      <Shine d="M22.5 26A8 8 0 0 1 27 20.5" color={PAL.yellowShine} width={2.6} opacity={0.9} />
+      <Zon x={29} y={27} r={14.5} />
+
       {/* The clock at noon */}
       <Clock cx={86} cy={28} r={18} hour={12} minute={0} />
       {/* The table top and its edge */}

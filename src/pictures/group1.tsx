@@ -1,7 +1,8 @@
+import { Zon } from './echt/vast';
 import type { JSX } from 'react';
 import { Kop } from './leven/kop';
 import { CalPage, Cross, CurveArrow, Tick } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
@@ -11,24 +12,6 @@ import { Pose } from './poses';
 
 /** The brown leather of the boss's chair. */
 const LEATHER = ['#8a5632', PAL.brown];
-
-/** A round sun with short rays, centred on (cx, cy). */
-function Sun({ cx = 60, cy = 60, r = 16 }: { cx?: number; cy?: number; r?: number }) {
-  const rays = Array.from({ length: 8 }, (_, k) => {
-    const a = (k * Math.PI) / 4;
-    return `M${cx + Math.cos(a) * (r + 5)} ${cy + Math.sin(a) * (r + 5)}L${cx + Math.cos(a) * (r + 12)} ${cy + Math.sin(a) * (r + 12)}`;
-  });
-  return (
-    <g>
-      <path d={rays.join('')} stroke={PAL.orangeLight} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-        <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-      </Shade>
-      <Shine d={`M${cx - r * 0.62} ${cy - r * 0.1}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={3.5} opacity={0.9} />
-    </g>
-  );
-}
-
 
 export default {
   // "hallo": Bram smiles and waves. On the intro card his hand waves to and fro around the wrist,
@@ -45,7 +28,7 @@ export default {
   'w.goedemorgen': () => (
     <g>
       <Move kind="slow" dy={30} once>
-        <Sun cx={30} cy={36} r={15} />
+        <Zon cx={34} cy={38} r={18} />
       </Move>
       {/* She waves, her arm raised from the shoulder (6 December 2026, as "hallo") */}
       <Bust who="amina" x={48} y={116} scale={0.7} expr="joy" reach={[{ side: 'r', x: 98, y: 58, rotate: 6, scale: 0.72, fore: 26 }]} />
@@ -81,7 +64,6 @@ export default {
       </g>
     </g>
   ),
-
 
   // "ja": yes — Jada answers with a tick in her speech bubble, nodding (no thumbs-up: that
   // gesture is rude in some of the learners' cultures).

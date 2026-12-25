@@ -1,7 +1,8 @@
+import { kool } from '../echt/hapje';
 import { aspergebed } from '../echt/stoffen';
 import { modder } from '../echt/stoffen';
 import type { JSX } from 'react';
-import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { GRIP, Ground, Hand, PAL, SKIN, Shine } from '../kit';
 import { aardappel } from '../echt/eten';
 
 /**
@@ -110,30 +111,7 @@ export default {
 
   // "de kool": the cabbage — one round pale-green head with the edges of its wrapped leaves,
   // sitting in its spread darker outer leaves with their pale veins.
-  'w.kool': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={104} rx={44} ry={4.5} />
-      {/* The outer leaves, spread out and cupped */}
-      <path d="M12 82Q8 60 26 52Q34 70 48 92Q26 96 12 82Z" fill={PAL.green} />
-      <path d="M108 82Q112 60 94 52Q86 70 72 92Q94 96 108 82Z" fill={PAL.greenShade} />
-      <path d="M26 98Q40 84 60 86Q80 84 94 98Q76 106 60 104Q44 106 26 98Z" fill={PAL.green} />
-      <path d="M16 80Q26 72 32 64M104 80Q94 72 88 64M42 98Q52 94 60 95M78 98Q70 94 62 95" fill="none" stroke={PAL.lime} strokeWidth="1.8" opacity=".8" />
-      {/* The head */}
-      <Shade color={PAL.leaf} opacity={0.85} at={[96, 74, 22, 40]}>
-        <circle cx="60" cy="62" r="32" fill={PAL.lime} />
-      </Shade>
-      {/* The wrapped leaves: their edges and veins */}
-      <path d="M30 70Q28 42 54 32Q44 50 46 74Q48 88 56 94Q36 90 30 70Z" fill="#b6d47a" />
-      <path d="M90 70Q92 46 70 32Q80 52 76 76Q74 88 66 94Q84 88 90 70Z" fill="#a9c96c" />
-      <path d="M44 42Q40 56 42 70M38 56L44 58M37 68L42 68" fill="none" stroke={PAL.leaf} strokeWidth="1.6" />
-      <path d="M80 44Q84 58 80 74M84 56L80 58M84 68L80 68" fill="none" stroke={PAL.leafShade} strokeWidth="1.6" />
-      <path d="M60 31Q62 52 60 76" fill="none" stroke={PAL.leaf} strokeWidth="1.6" />
-      <Shine d="M38 44Q44 34 54 31" color={PAL.white} width={3.2} opacity={0.55} />
-    </g>
-  ),
-
-  // "de aardappel": the potato — a big knobbly tan potato with its eyes, and in front of it a half
-  // potato showing its pale-yellow flesh.
+  'w.kool': () => kool(),
   'w.aardappel': aardappel,
 
   // "de modder": the mud — a green rubber boot sunk to the ankle in a wide brown puddle of mud,

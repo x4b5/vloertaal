@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
@@ -26,7 +27,7 @@ export default {
   'w.kasscherm': () => (
     <g strokeLinejoin="round">
       {/* The sun and its rays: stopped by the screen, through to the floor where it is open */}
-      <circle cx="18" cy="16" r="9" fill={PAL.yellow} />
+      <Zon x={19} y={19} r={10} />
       <path d="M34 26L46 50M48 24L58 50M80 24L90 82" stroke={PAL.yellow} strokeWidth="3.6" strokeLinecap="round" opacity=".9" />
       {/* The glass roof: one peak */}
       <path d="M12 54L60 18L108 54Z" fill={GLASS} opacity=".7" />

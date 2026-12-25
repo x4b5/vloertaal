@@ -33,14 +33,16 @@ export default {
       {luier()}
       {/* The near arm, short and round, the hand on its belly */}
       <path d={limb([47, 71], [55, 79], 11, 9)} fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1" />
-      <path d={limb([55, 79], [61, 74], 7, 7.4)} fill={SKIN.bram[0]} />
+      <path d={limb([55, 79], [60, 75], 7, 5.6)} fill={SKIN.bram[0]} />
+      <path d="M57.6 72.6Q59 68.6 62.6 68.4Q64 67.2 65.4 68.6Q67.4 68.4 67.6 70.6Q69 71.6 68 73.4Q68.4 75.6 66 76.4Q63 79.4 59.6 78Z" fill={SKIN.bram[0]} />
+      <path className="pic-fine" d="M65.4 68.6Q64.6 70.4 62.8 70.8M67.6 70.6Q66.6 72.4 64.6 72.6M68 73.4Q66.8 74.6 65 74.4M60 71.6Q62.4 72 62 74.6" fill="none" stroke={SKIN.bram[1]} strokeWidth=".9" />
       <ChildHead x={43.6} y={73} s={0.6} rot={-78} age="baby" hair="baby" tone="blond" skin={SKIN.bram} expr="joy" bold />
       <path d="M41 66Q46.6 71 43 83" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
       {/* One hand of the carer round the ankles, the other closes the tape */}
       <Hand pose="grip" x={102.6} y={43} rotate={-96} scale={0.6} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={44} />
       <Move kind="from" dy={-14} once>
         <path d="M70 67.4L81.4 65.4L82.4 72L71 73.4Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={57} y={48} rotate={140} scale={0.54} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={120} mirror />
+        <Hand pose="pinch" x={57} y={48} rotate={140} scale={0.54} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={34} mirror />
       </Move>
     </g>
   ),

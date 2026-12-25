@@ -1,3 +1,4 @@
+import { Zon } from './echt/vast';
 import type { JSX, ReactNode } from 'react';
 import { Calendar, CurveArrow } from './kitMeer';
 import { QuestionMark, PAL, Shade, Shine } from './kit';
@@ -132,8 +133,7 @@ export default {
       <path d="M22 26V34M46 26V34" stroke={PAL.steelDark} strokeWidth="3.4" strokeLinecap="round" />
       <Vest x={22} y={32} s={0.42} />
       <HardHat x={46} y={50} s={0.34} />
-      <circle cx="96" cy="24" r="12" fill={PAL.yellow} />
-      <path d="M96 4V8M96 40V44M76 24H80M112 24H116M82 10L85 13M107 35L110 38M110 10L107 13M85 35L82 38" stroke={PAL.yellow} strokeWidth="3.4" strokeLinecap="round" />
+      <Zon x={96} y={24} r={13} />
       <Bust who="amina" bare trui={[PAL.red, PAL.redShade]} x={78} y={128} scale={0.73} expr="joy" />
     </g>
   ),

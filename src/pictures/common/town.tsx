@@ -1,3 +1,4 @@
+import { Thermometer } from '../echt/thermometer';
 import { Zon } from '../echt/vast';
 import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
 import { roodBoek } from '../echt/boek';
@@ -109,9 +110,7 @@ export default {
   'w.warm': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Zon x={91} y={42} r={14} />
-      <path d="M28 20A12 12 0 0 1 52 20V72A20 20 0 1 1 28 72Z" fill={PAL.white} stroke={PAL.line} strokeWidth="3" />
-      <circle cx="40" cy="88" r="13" fill={PAL.red} /><path d="M40 88V28" stroke={PAL.red} strokeWidth="8" />
-      <path d="M56 28H63M56 42H63M56 56H63" stroke={PAL.steel} strokeWidth="3" />
+      <Thermometer x={40} y={112} h={108} stand={0.88} />
     </g>
   ),
   // "droog" (memory picture): dry laundry on the line in the sun.

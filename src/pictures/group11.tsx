@@ -1,3 +1,4 @@
+import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
@@ -683,14 +684,8 @@ export default {
   // "de ziekte": the illness — a thermometer in the red and germs around it (no faces).
   'w.ziekte': () => (
     <g>
-      <rect x={38} y={10} width={20} height={80} rx="10" fill={PAL.paperShade} transform="translate(2 3)" />
-      <rect x={38} y={10} width={20} height={80} rx="10" fill={PAL.white} />
-      <rect x={44} y={22} width={8} height={70} rx="4" fill={PAL.red} />
-      <path d="M58 30H52M58 44H52M58 58H52M58 72H52" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      <circle cx={48} cy={94} r={15} fill={PAL.redShade} />
-      <circle cx={48} cy={92} r={15} fill={PAL.red} />
-      <Shine d="M40 88A9 9 0 0 1 45 83" width={3} opacity={0.6} />
-      <Motion x={48} y={12} dir={-90} spread={100} n={3} len={6} gap={8} color={PAL.red} width={3.4} />
+      <Thermometer x={50} y={114} h={104} stand={0.9} />
+
       <Germ cx={88} cy={34} r={12} />
       <Germ cx={90} cy={78} r={9} color={PAL.purpleLight} shade={PAL.purple} />
       <Germ cx={18} cy={56} r={8} />

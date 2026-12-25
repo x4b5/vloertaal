@@ -1,6 +1,6 @@
 import type { CharacterId } from '../components/Characters';
 import { ARMEN } from './bustBody';
-import { vinger } from './hand';
+import { Vinger, diep, type Huid } from './hand';
 import { BUST_SLEEVE, Hand, SKIN, limb, r1, type BustArms, type Pt } from './kit';
 
 /** The folded arms, drawn as one outline each: a round elbow, the muscle of the forearm, a thin wrist. */
@@ -14,6 +14,7 @@ const ANDERE_ARM = 'M103 123C102.4 131.6 95 134.6 87 132.6C70 128 52 121.6 38 11
 function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
   const skin = SKIN[who];
   const [s] = skin;
+  const huid: Huid = { s, sh: skin[1], lijn: diep(skin[1]) };
   const [cloth, cuff] = BUST_SLEEVE[who];
   const bare = who === 'jada';
   /** A forearm from a to b, `w` wide at a: sleeve (or bare skin) with a darker cuff at b. */
@@ -50,13 +51,17 @@ function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
           </>
         : <>
             <path className="pic-fine" d="M22 121Q28 122.6 32.6 119M24 127Q31 127.4 36 121.6M27.6 132Q36 130.4 40.6 123M56 119.6Q58 123 57.4 126.6M66 116.6Q68.4 119.6 68 123" fill="none" stroke={cuff} strokeWidth="1.3" strokeLinecap="round" />
-            <path d="M75.6 107.6L80.4 106.2Q84 113.6 82.8 121.2L78.2 122.4Q79 114.6 75.6 107.6Z" fill={cuff} />
+            <path d="M68.6 108.6L73.8 106.8Q77.4 114.6 76 122.4L71 124Q72 116.2 68.6 108.6Z" fill={cuff} />
           </>}
       <path className="pic-fine" d="M36.4 107Q36 113 33 117.4" fill="none" stroke={bare ? skin[1] : cuff} strokeWidth="1.5" strokeLinecap="round" />
-      {[0, 1, 2, 3].map((i) => (
-        <path key={i} d={vinger([[84, 109.6 + i * 3.2], [89, 108.2 + i * 3.2], [94, 108.4 + i * 3.3], [98.6 - i * 0.7, 111 + i * 3.4]], 5)} fill={s} stroke={skin[1]} strokeWidth="1" paintOrder="stroke" />
-      ))}
-      <path d="M79 108.4Q84 105.4 88.4 107V121.6Q84 121.6 80.4 119.6Z" fill={s} />
+      {/* The hand on the other upper arm: its back towards us, the fingers bent round the arm */}
+      {[3, 2, 1, 0].map((i) => {
+        const y = 107.6 + i * 4.1;
+        return <Vinger key={i} q={[[85, y + 0.6], [91, y - 0.8], [96.4, y - 0.2], [101.6 - Math.abs(i - 1.2) * 1.4, y + 2.6]]} w={5.7 - (i === 3 ? 0.8 : 0)} huid={huid} />;
+      })}
+      <path d="M72.6 108.4C77 105 83 103.4 88.4 104.4C89.4 106 89.8 107.6 89.6 109.6C90.6 111.4 90.4 113 89.4 114.2C90 116 89.4 117.6 88.2 118.6C88 120.8 86.8 122 85 122.4C81 123 77 122.2 73.6 121Z" fill={s} />
+      <path d="M73.6 121C77 122.2 81 123 85 122.4C86.8 122 88 120.8 88.2 118.6C83 119.8 78 119 73.4 116.8Z" fill={skin[1]} opacity=".4" />
+      <path className="pic-fine" d="M87 105.4Q89.4 107 88.6 109.4M88 110.6Q90 112 88.8 114.2M87.6 115.2Q89.2 116.6 87.8 118.6M78 109.4Q82 107.8 85.4 107.8M78 113.4Q82 112.2 86 112.4M78 117Q81.6 116.6 85 116.8" fill="none" stroke={huid.lijn} strokeWidth=".8" strokeLinecap="round" opacity=".4" />
     </>
   );
   switch (arms) {

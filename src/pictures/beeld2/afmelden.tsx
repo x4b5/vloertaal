@@ -20,7 +20,7 @@ export default {
           bold
           talk
           expr="pleased"
-          reach={[{ side: 'l', mirror: true, x: 21.5, y: 92, rotate: -8, scale: 0.46, elbow: [22, 111] }]}
+          reach={[{ side: 'l', mirror: true, x: 21.5, y: 92, rotate: -8, scale: 0.46, elbow: [17, 114] }]}
         />
       </g>
       <g transform="translate(10 0) scale(0.85)">

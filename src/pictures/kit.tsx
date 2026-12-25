@@ -252,7 +252,7 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
       {sleeve && (
         <>
           <g transform={mouw ? `rotate(${r1(mirror ? -mouw : mouw)})` : undefined}><MouwIn c={sleeve} w={cw} arm={arm} /></g>
-          <path d={side ? 'M-6.4 0L-6.6 7.4H6.6L6.4 0Z' : 'M-7.2 0L-7.4 7.2Q0 8.6 7.4 7.2L7.2 0Z'} fill={s} />
+          <path d={side ? 'M-7 0L-7.2 7.4H7.2L7 0Z' : 'M-7.6 0L-7.8 7.2Q0 8.6 7.8 7.2L7.6 0Z'} fill={s} />
           <g transform={mouw ? `rotate(${r1(mirror ? -mouw : mouw)})` : undefined}><MouwUit c={sleeve} w={cw} /></g>
         </>
       )}

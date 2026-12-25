@@ -1,3 +1,4 @@
+import { Rook } from '../echt/rook';
 import type { JSX } from 'react';
 import { Ground, Move, PAL } from '../kit';
 import { Bust } from '../bust';
@@ -25,13 +26,8 @@ export default {
       <Bust who="bram" x={80} y={124} scale={0.75} emotion="sick" bold />
       {/* The dust drifting to his face */}
       <Move kind="from" dx={-20} dy={22}>
-        <g transform="translate(-9 3)">
-        {/* The haze of the fine dust, and its grains */}
-        <path d="M22 76Q13 66 21 56Q21 44 33 42Q40 31 52 37Q63 34 66 45Q76 51 74 62Q81 71 75 80Q70 87 63 83Q55 89 48 80Q38 86 31 79Q26 82 22 76Z" fill={PAL.mist} opacity=".6" />
-        {DOTS.map(([x, y, r], i) => (
-          <circle key={i} cx={x} cy={y} r={r} fill={PAL.steel} />
-        ))}
-        </g>
+        <Rook x={14} y={86} h={58} soort="stof" />
+        <g transform="translate(-9 3)">{DOTS.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r * 0.6} fill={PAL.woodShade} opacity=".8" />)}</g>
       </Move>
     </g>
   ),

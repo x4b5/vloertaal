@@ -1,22 +1,8 @@
+import { soft } from '../licht';
+import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
-
-/** A sun: a yellow disc with `n` short orange rays, the shade on its lower right. */
-const sun = (cx: number, cy: number, r: number, ray = r * 0.42, width = r * 0.3, n = 8) => (
-  <g>
-    <g stroke={PAL.orange} strokeWidth={width} strokeLinecap="round">
-      {Array.from({ length: n }, (_, i) => {
-        const a = ((i * 360) / n) * (Math.PI / 180);
-        const p = (d: number) => `${Math.round((cx + Math.cos(a) * d) * 10) / 10} ${Math.round((cy + Math.sin(a) * d) * 10) / 10}`;
-        return <path key={i} d={`M${p(r + ray * 0.45)}L${p(r + ray * 0.45 + ray)}`} />;
-      })}
-    </g>
-    <Shade color={PAL.orange} opacity={0.7} at={[cx + r * 0.9, cy + r * 0.6, r * 0.6, r * 1.2]}>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
-    </Shade>
-  </g>
-);
 
 /** A drop of water (sweat, or water), point up, its round bottom at (x, y + 0), r its radius. */
 const drop = (x: number, y: number, r: number, fill: string = PAL.sky, rot = 0) => (
@@ -45,7 +31,7 @@ export default {
         return (
           <g key={i}>
             <rect x={cx - 13} y={cy - 13} width="26" height="26" rx="2" fill="#fdf1d0" />
-            {sun(cx, cy, 6.4, 3.6, 2.6)}
+            <Zon x={cx} y={cy} r={6.4} />
           </g>
         );
       })}
@@ -127,7 +113,7 @@ export default {
       <path d="M36 92H68" stroke={PAL.mist} strokeWidth="2" />
       {/* The label with the sun */}
       <rect x="35" y="32" width="34" height="40" rx="2" fill={PAL.yellowShine} />
-      {sun(52, 52, 7.6, 4.4, 3)}
+      <Zon x={52} y={52} r={8} />
       <Shine d="M35 22Q35 17 40 16" width={3} opacity={0.7} />
       {/* The dab of cream, squeezed out in a little swirl */}
       <path d="M80 104Q78 96 86 95Q86 88 93 88Q98 82 100 88Q102 94 100 95Q108 96 106 104Z" fill={PAL.paperShade} />
@@ -142,14 +128,13 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="henk" x={70} y={128} scale={0.74} emotion="sick" tilt={-6} bold />
       {/* The flushed face: red cheeks and forehead, in the bust's own box */}
-      <g transform="translate(70 128) scale(0.74) translate(-60 -134) rotate(-6 60 96)" fill={PAL.red} opacity=".45">
-        <ellipse cx="69" cy="69.8" rx="6" ry="4.6" />
-        <ellipse cx="46.6" cy="69" rx="3.2" ry="4.2" />
-        <ellipse cx="57" cy="47" rx="9.5" ry="4.5" />
+      <g transform="translate(70 128) scale(0.74) translate(-60 -134) rotate(-6 60 96)" fill={soft('#d8402c')}>
+        <ellipse cx="68" cy="69" rx="8" ry="7.4" opacity=".62" />
+        <ellipse cx="48.6" cy="69" rx="4.8" ry="7" opacity=".62" />
+        <ellipse cx="57" cy="47.6" rx="13" ry="7.6" opacity=".5" />
       </g>
       {/* The sun and its long rays on his head */}
-      {sun(24, 24, 13, 6, 4)}
-      <path d="M38 38L52 50M44 30L58 36M32 44L42 58" stroke={PAL.orange} strokeWidth="4.4" />
+      <Zon x={26} y={26} r={16} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

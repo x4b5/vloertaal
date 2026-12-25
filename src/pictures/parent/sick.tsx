@@ -1,3 +1,4 @@
+import { Zon } from '../echt/vast';
 import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
@@ -165,8 +166,7 @@ export default {
       <Shade color={PAL.paperShade} opacity={1} at={[110, 66, 10, 40]}>
         <path d="M58 32L96 38V104L58 100Z" fill={PAL.white} />
       </Shade>
-      <path d="M77 47V52M77 84V89M56 68H61M93 68H98M62 53L66 57M92 53L88 57M62 83L66 79M92 83L88 79" stroke={PAL.yellow} strokeWidth="3.4" />
-      <circle cx="77" cy="68" r="10.5" fill={PAL.yellow} />
+      <Zon x={77} y={68} r={12} />
       {/* The bunch of flowers */}
       <path d="M30 70L22 50M34 68L34 44M38 70L48 52" stroke={PAL.greenShade} strokeWidth="2.6" />
       <path d="M26 62Q18 60 16 52Q24 52 28 60Z" fill={PAL.green} />

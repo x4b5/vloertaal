@@ -347,15 +347,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Ground cx={38} cy={106} rx={24} ry={4} />
       <Bucket x={38} y={104} s={1} />
       <Move kind="rise" dy={12}>
-        <g fill="none" stroke={PAL.lime} strokeWidth="6" strokeLinecap="round" opacity=".95">
-          <path d="M28 52Q20 44 28 36T28 18" />
-          <path d="M40 52Q48 42 40 32T42 12" />
-          <path d="M50 54Q58 48 54 40" />
-        </g>
-        <g fill="none" stroke={PAL.leafShade} strokeWidth="2" strokeLinecap="round" opacity=".6">
-          <path d="M30 50Q24 44 30 37" />
-          <path d="M42 50Q48 42 42 34" />
-        </g>
+        <Rook x={38} y={58} h={56} soort="wit" recht />
       </Move>
       <g transform="translate(-29 -35) scale(1.3)">
         {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
