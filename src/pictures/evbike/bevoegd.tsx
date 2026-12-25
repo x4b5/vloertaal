@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 import { Glove } from '../gear';
 import { Bolt } from './parts';

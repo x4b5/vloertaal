@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, Ground, Move, PAL, Shine } from '../kit';
+import { Cross } from '../kitMeer';
+import { Ground, Move, PAL, Shine } from '../kit';
 
 export default {
   // "vervuild": contaminated (something dirty got in) — round 8, 5 December 2026: a tall glass of clear

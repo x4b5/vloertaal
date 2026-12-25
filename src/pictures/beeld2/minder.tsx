@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 /** A drinking glass, filled to `level` (0 to 1) (the Hoeveelheid family, ../groupAbstract.tsx). */
 function Glass({ cx, base = 104, w = 44, h = 66, level }: { cx: number; base?: number; w?: number; h?: number; level: number }) {

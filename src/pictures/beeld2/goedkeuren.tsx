@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 /**
  * The leave form of l.holiday (the same drawing as in "de aanvraag", beeld2/aanvraag.tsx): a sheet

@@ -1,4 +1,5 @@
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { doos } from './achterkant';
 import { varken } from './dieren';
 import { vis, vlees } from './eten';

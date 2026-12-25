@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
 import { bestelbus } from './echt/voertuigen';

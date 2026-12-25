@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL, Shine, r1 } from '../kit';
 import { Pose } from '../poses';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */

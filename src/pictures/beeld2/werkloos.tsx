@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Cross, PAL, Shade } from '../kit';
+import { Cross } from '../kitMeer';
+import { Bubble, PAL, Shade } from '../kit';
 import { HardHat } from '../gear';
 import { Bust } from '../bust';
 

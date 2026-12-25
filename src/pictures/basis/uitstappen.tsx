@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Bus } from '../echt/voertuigen';
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "uitstappen": to get out (of a car, a bus or a train) — the same work van as "instappen", its side

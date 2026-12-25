@@ -2,7 +2,8 @@ import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
-import { Bubble, Dots, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Dots } from './kitMeer';
+import { Bubble, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { ambulance, politie } from './echt/voertuigen';
 import { koffie } from './echt/spullen';
@@ -446,12 +447,7 @@ export default {
     <g>
       {/* Phone held to the ear, his fingers round its back (pose "hold"); his arm from the shoulder,
           the elbow down and out (6 December 2026) */}
-      <Bust who="bram" look="l" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118], hold: (
-        <g transform="translate(3 2) rotate(6 66 66)">
-          <rect x="58" y="46" width="15" height="32" rx="4" fill={PAL.slateDark} />
-          <rect x="56" y="44" width="15" height="32" rx="4" fill={PAL.slate} />
-        </g>
-      ) }]} />
+      <Bust who="bram" look="l" x={44} y={122} scale={0.74} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 68, y: 80, rotate: 6, scale: 0.7, elbow: [80, 118] }]} />
       <Bubble x={74} y={12} w={38} h={26} tail="left">
         <Dots cx={93} cy={25} gap={9} r={3.2} color={PAL.sky} />
       </Bubble>

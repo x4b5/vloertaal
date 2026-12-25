@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade, Shine } from './kit';
+import { Calendar } from './kitMeer';
+import { Ground, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 33 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

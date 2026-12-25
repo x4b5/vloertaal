@@ -1,7 +1,8 @@
 import { kraan, last, lopendeband, productie } from './echt/werkvloer';
 import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
-import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { ExclaimMark } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Pose } from './poses';

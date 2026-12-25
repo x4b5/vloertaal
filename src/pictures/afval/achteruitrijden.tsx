@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL } from '../kit';
 import { Vuilnisauto } from '../echt/voertuigen';
 
 export default {

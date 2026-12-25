@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
+import { Box, Bubble, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, Figure } from './bust';
 import { Onderarm } from './onderarm';
 import { Pose } from './poses';

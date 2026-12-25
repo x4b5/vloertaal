@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL, Shine } from '../kit';
 
 /** The seat seen from the side, facing left: cushion, backrest and headrest. */
 const CUSHION = 'M22 72Q20 64 28 63H74Q84 63 84 72V78Q84 86 76 86H30Q22 86 22 80Z';

@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Capuchon } from '../leven/vreemde';
 import { Figure } from '../bust';
-import { Arrow, Ground, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "de verdachte": the suspect — a plain person in a

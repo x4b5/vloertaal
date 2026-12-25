@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, PAL, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Box, Ground, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de leverancier": the supplier (the company that sends the goods) — the supplier's building, a

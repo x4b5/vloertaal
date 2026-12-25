@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "terugbrengen": to bring back (a product to the shop) — a hand carries an orange shopping bag with

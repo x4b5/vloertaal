@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL } from '../kit';
+import { Motion, Ground, PAL } from '../kit';
 import { Hond } from '../echt/dieren';
 
 export default {

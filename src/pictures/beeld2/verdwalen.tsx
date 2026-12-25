@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { TRUI } from '../leven/vreemde';
-import { Ground, PAL, QuestionMark } from '../kit';
+import { QuestionMark, Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 export default {

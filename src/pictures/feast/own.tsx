@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shade, Shine, Sparkle } from '../kit';
+import { Clock, Sparkle, Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 
 /** Word pictures of the lesson "Your own feast" (u.feast). See docs/tekenstijl.md and ../kit.tsx. */

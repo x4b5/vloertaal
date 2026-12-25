@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { Figure } from '../bust';
-import { Arrow, Ground, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "de afstand": the distance — Jada, the guard in navy (left), and an angry Bram (right) stand far apart;

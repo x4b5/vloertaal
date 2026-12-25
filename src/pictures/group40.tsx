@@ -1,7 +1,8 @@
 import { Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow, Dots } from './kitMeer';
+import { Box, Bubble, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 40 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

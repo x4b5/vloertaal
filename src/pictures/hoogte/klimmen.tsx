@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL, SKIN, limb, r1, type Pt } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL, SKIN, limb, r1, type Pt } from '../kit';
 import { HardHat } from '../gear';
 
 /*

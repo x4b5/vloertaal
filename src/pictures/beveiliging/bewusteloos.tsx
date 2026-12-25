@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Bubble, Ground, Hand, Motion, PAL, SKIN, QuestionMark, limb } from '../kit';
+import { Bubble, Motion, QuestionMark, Ground, Hand, PAL, SKIN, limb } from '../kit';
 import { Bust } from '../bust';
 import { KneelingLegs, Lying } from '../liggend';
 

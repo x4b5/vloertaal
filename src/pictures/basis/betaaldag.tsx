@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, PAL, Shade, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL, Shade, Shine } from '../kit';
 
 /** A gold coin seen a little from above, centre (x, y). */
 const coin = (x: number, y: number, r: number) => (

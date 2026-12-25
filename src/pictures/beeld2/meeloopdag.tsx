@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 export default {

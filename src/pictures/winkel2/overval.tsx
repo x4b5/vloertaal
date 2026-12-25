@@ -1,7 +1,8 @@
 import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
 import { Bivakmuts, JAS } from '../leven/vreemde';
-import { ExclaimMark, PAL, Shade } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 import { Bust, StrangerBust } from '../bust';
 
 export default {

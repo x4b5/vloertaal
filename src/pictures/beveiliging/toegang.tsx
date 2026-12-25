@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, Tick } from '../kit';
+import { Arrow, Tick } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "de toegang": the access (you may go in) — an open doorway with the light room behind it, the door

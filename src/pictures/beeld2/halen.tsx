@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Sparkle } from '../kit';
+import { Sparkle, PAL, Shade } from '../kit';
 import { Bust } from '../bust';
 
 /** The certificate as a sheet held up (portrait): a gold inner border, a navy title bar, two lines,

@@ -1,6 +1,7 @@
 import { PYJAMA } from '../bed';
 import type { JSX } from 'react';
-import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
+import { Arrow } from '../kitMeer';
+import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
 import { Pose } from '../poses';
 
 /** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Clock, Ground, Motion, PAL } from '../kit';
+import { Box, Clock, Motion, Ground, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A bead of sweat, its tip at (x, y). */

@@ -5,7 +5,8 @@ import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust, ChildHead } from '../child';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
@@ -114,7 +115,7 @@ export default {
   'w.doktersassistente': () => (
     <g>
       <CareCross x={92} y={28} r={14} color={PAL.ok} /><circle cx="92" cy="28" r="14" fill="none" stroke={PAL.ok} strokeWidth="2.4" />
-      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'hold', x: 82, y: 78, rotate: -10, scale: 0.56, elbow: [92, 100], hold: <rect x="68" y="42" width="9" height="32" rx="4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.2" transform="rotate(-8 72 58)" /> }]} />
+      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 77, y: 76, rotate: 0, scale: 0.66, elbow: [92, 100] }]} />
       <Desk y={94} />
       <rect x="14" y="80" width="26" height="16" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" /><path d="M18 85H36M18 90H30" stroke={PAL.line} strokeWidth="2" />
     </g>

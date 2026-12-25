@@ -1,6 +1,7 @@
 import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Arrow, Box, Cross, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';

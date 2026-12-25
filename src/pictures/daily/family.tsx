@@ -3,7 +3,8 @@ import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
-import { Bubble, CurveArrow, Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Bubble, Ground, PAL, SKIN, Shade, r1 } from '../kit';
 import { Pose } from '../poses';
 import { Grandma, House } from './parts';
 

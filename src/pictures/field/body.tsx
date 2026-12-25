@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { Pose } from '../poses';
 import { FruitBox } from './season';
 

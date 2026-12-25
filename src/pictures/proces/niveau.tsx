@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "het niveau": the level — a tall steel tank with a see-through sight glass down its front; the blue

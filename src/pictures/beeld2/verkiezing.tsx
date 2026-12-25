@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, Shade } from '../kit';
 
 /**
  * The ballot box of "stemmen" (group25), standing still, with a folded ballot paper half in its slot;

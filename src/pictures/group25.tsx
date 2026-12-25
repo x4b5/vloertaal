@@ -2,7 +2,8 @@ import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
-import { BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow } from './kitMeer';
+import { Motion, Sparkle, BUST, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Auto } from './echt/voertuigen';
 

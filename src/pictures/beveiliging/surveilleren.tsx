@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { Figure } from '../bust';
-import { Arrow, Ground, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL } from '../kit';
 
 export default {
   // "surveilleren": to patrol (to walk around and watch) — a guard (Jada, in a navy uniform with a peaked

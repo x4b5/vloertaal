@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, PAL, Shine } from '../kit';
 import { Figure } from '../bust';
 
 /** The level stairs: four steps up to the right, seen a little from above (the treads of "de stap"). */

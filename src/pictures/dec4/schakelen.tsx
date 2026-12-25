@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 /** The gear knob on its stick from the boot (60, 80); `ghost`: light, for where it just was. */
 const lever = (x: number, y: number, ghost = false) => (

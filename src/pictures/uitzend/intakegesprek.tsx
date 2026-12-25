@@ -1,6 +1,7 @@
 import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
-import { Bubble, Dots, PAL, SKIN } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 export default {

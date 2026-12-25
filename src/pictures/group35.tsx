@@ -1,6 +1,7 @@
 import { trap } from './echt/eerste';
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';
 
 /**

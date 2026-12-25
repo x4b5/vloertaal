@@ -43,7 +43,8 @@ import { setSpeakShotBrave, setSpeakShotChorus, setSpeakShotHeard, setSpeakShotP
 import { createRng } from '../lib/random';
 import { units } from '../content/curriculum';
 import { WordPicture, pictures, unitPictures } from '../pictures';
-import * as kit from '../pictures/kit';
+import * as kitDeel from '../pictures/kit';
+import * as kitMeer from '../pictures/kitMeer';
 import { DepthShot } from './DepthShot';
 import { Bust } from '../pictures/bust';
 import { lessonSayings } from '../content/sayings';
@@ -73,6 +74,8 @@ import { MeldingShot } from './MeldingShot';
 import { GeluktShot } from './GeluktShot';
 import { BridgeShot } from './BridgeShot';
 import { KlankShot } from './KlankShot';
+
+const kit = { ...kitDeel, ...kitMeer };
 
 /**
  * Development-only page that opens one exercise in a fixed state, so screens can be

@@ -1,5 +1,6 @@
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Arrow, Ground, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL } from '../kit';
 import { Figure } from '../bust';
 import opgeruimd from '../past/opgeruimd';
 

@@ -2,7 +2,8 @@ import { Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
-import { Arrow, Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL, SKIN, Shade, Shine, limb } from '../kit';
 import { WritingHand } from '../handwerk';
 
 /** Hair colours for a child seen from the back (as child.tsx's HAIR, with the rim of the dark ones). */

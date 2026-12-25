@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Clock, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from './kit';
+import { ExclaimMark } from './kitMeer';
+import { Box, Clock, Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "afdekken": to cover (with a lid or foil) — a steel kitchen tray of green salad; a clear plastic lid comes

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, ExclaimMark, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Clock, PAL } from '../kit';
 
 export default {
   // "het tijdstip": the time (when something happened) — a big clock with its hands at twenty to three,

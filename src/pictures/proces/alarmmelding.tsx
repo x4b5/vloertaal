@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, Motion, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Motion, Ground, PAL, Shine } from '../kit';
 
 export default {
   // "de alarmmelding": the alarm message — a monitor on a stand; over the dark plant screen a red message

@@ -2,7 +2,8 @@ import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
-import { Bubble, Dots, Ground, PAL, SKIN } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble, Ground, PAL, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
 import { Desk, Sheet } from './parts';
 

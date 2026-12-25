@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, Hand, PAL, SKIN } from '../kit';
+import { Cross } from '../kitMeer';
+import { Hand, PAL, SKIN } from '../kit';
 import { Terminal } from './parts';
 
 export default {

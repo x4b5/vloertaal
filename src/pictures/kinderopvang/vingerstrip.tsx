@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Shade, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Hand, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "de vingerstrip": the finger guard — round 8, 5 December 2026: a close-up of the hinge side of an

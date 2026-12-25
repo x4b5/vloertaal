@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Arrow } from './kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 55 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

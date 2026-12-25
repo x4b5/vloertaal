@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Handshake } from '../handen';
-import { PAL, SKIN, Sparkle, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Sparkle, PAL, SKIN } from '../kit';
 
 export default {
   // "aangenomen": hired (you got the job) — a handshake: the boss's hand (navy sleeve, from the left)

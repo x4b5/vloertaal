@@ -1,6 +1,7 @@
 import { Pose } from '../poses';
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, SKIN } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, SKIN } from '../kit';
 import { Child } from '../child';
 
 /**

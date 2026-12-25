@@ -1,6 +1,7 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
+import { Bubble, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
@@ -672,9 +673,7 @@ export default {
     <g>
       <BedHead x={8} w={104} />
       {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder */}
-      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'hold', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84], hold: (
-        <rect x={65.6} y={35} width={11} height={22} rx="2" fill={PAL.slate} transform="rotate(6 71 46)" />
-      ) }]} />
+      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'bel', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84] }]} />
       <Waves x={84} y={40} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Lap x={8} w={104} />
     </g>
@@ -685,9 +684,7 @@ export default {
     <g>
       {/* His fingers round the lower end of the phone (the hold pose); his arm from the shoulder, the
           elbow down and out (6 December 2026) */}
-      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'hold', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114], hold: (
-        <rect x={66} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(8 73 63)" />
-      ) }]} />
+      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
       <Sun cx={20} cy={22} r={9} />

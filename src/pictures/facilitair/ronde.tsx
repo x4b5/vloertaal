@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Move, PAL, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 /** A closed door in a frame, seen straight on, its left edge at x. */
 const door = (x: number) => (

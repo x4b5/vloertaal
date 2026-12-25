@@ -135,7 +135,7 @@ const OUTFITS: Record<HeadId, Outfit> = {
  * A hand's size against the arm (12 December 2026): the thumb up was nearly as big as the head and
  * read as a lump, and the hanging flat hands as long leaves. About as long as the face now.
  */
-const HAND_SIZE: Record<HandPose, number> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, slaap: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
+const HAND_SIZE: Partial<Record<HandPose, number>> = { thumb: 0.8, side: 0.7, open: 0.88, point: 0.85, fist: 0.85, hold: 0.85, slaap: 0.85, press: 0.85, pinch: 0.85, grip: 0.85 };
 
 /** `flip` puts the thumb on the other side of the forearm. */
 type ArmSpec = { a: number; e: number; hand: HandPose; flip?: boolean };
@@ -183,7 +183,7 @@ function Arm({ o, pose, side, cls, seg }: { o: Outfit; pose: ActionPose; side: '
       <g className="fig-hand" style={origin(W)}>
         <g transform={`translate(${r1(W[0])} ${r1(W[1])}) rotate(${spec.e}) scale(1 ${spec.flip ? -1 : 1})`}>
           {/* The word pictures' hand: along the forearm, thumb up for a thumb up whatever the arm does */}
-          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * HAND_SIZE[spec.hand])} skin={[o.skin, o.shade]} mirror={spec.hand !== 'thumb'} />
+          <Hand pose={spec.hand} x={0} y={0} rotate={spec.hand === 'thumb' ? -spec.e : 90} scale={r1((w / 17) * (HAND_SIZE[spec.hand] ?? 1))} skin={[o.skin, o.shade]} mirror={spec.hand !== 'thumb'} />
         </g>
       </g>
     </g>

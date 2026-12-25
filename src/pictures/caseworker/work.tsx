@@ -1,6 +1,7 @@
 import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
-import { Arrow, Bubble, CurveArrow, Ground, HardHat, PAL, QuestionMark, SKIN, Shade, r1 } from '../kit';
+import { Arrow, CurveArrow } from '../kitMeer';
+import { Bubble, HardHat, QuestionMark, Ground, PAL, SKIN, Shade, r1 } from '../kit';
 import { Bust } from '../bust';
 import { ThumbUp } from '../handwerk';
 

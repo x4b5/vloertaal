@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, SKIN, Shade } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, SKIN, Shade } from '../kit';
 import { ChildHead } from '../child';
 
 export default {

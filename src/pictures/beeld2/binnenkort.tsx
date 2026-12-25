@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shade } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 /** The week strip of group27 ("de week", "volgende week"), kept identical: 7 day cells, Monday
  *  first, a dot under a working day and a dash under the weekend. */

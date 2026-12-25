@@ -2,7 +2,8 @@ import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
-import { ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick } from './kit';
+import { ExclaimMark, Tick } from './kitMeer';
+import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { container } from './echt/heffen';
 

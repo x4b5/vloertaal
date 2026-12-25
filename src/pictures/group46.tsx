@@ -2,7 +2,8 @@ import { Fingers } from './samen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
-import { Arrow, Box, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, r1 } from './kit';
+import { Arrow, Cross } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 46 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

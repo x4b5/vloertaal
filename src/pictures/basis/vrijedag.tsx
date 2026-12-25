@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de vrije dag": the day off — a calendar page with a green header and one day ringed in green, and

@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { Arrow, Hand, PAL, SKIN, Shade } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Hand, PAL, SKIN, Shade } from '../kit';
 
 /** A lower leg from the side, knee at the top, the heel on the left, the toe on the right. */
 const LEG = 'M42 -4H70C70 8 73 18 73.5 30C74 46 69 60 65.5 74C64.5 82 68 86 76 89C86 92 96 93 103 97Q108 100 105.5 104.5Q103 107 96 106.6C84 106 76 105 68 104.4Q62 107 54 106.6Q46 106 46.5 97C47 90 49.5 84 49 76C46 62 36 48 37 28C37.5 16 41 8 42 -4Z';

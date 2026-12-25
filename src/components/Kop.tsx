@@ -66,6 +66,11 @@ export const Gloed = ({ x, y, rx, ry, c, o = 0.6, r }: { x: number; y: number; r
   <ellipse cx={x} cy={y} rx={rx} ry={ry} fill={soft(c)} opacity={o} transform={r ? `rotate(${r} ${x} ${y})` : undefined} />
 );
 
+/** The hair and the scarf above the eyes, a little lower: with them the eyes are half-way down the head, as in life (the owner, 25 December 2026: "te groot voorhoofd?"). */
+export const KRUIN = 'translate(0 4.1) scale(1 .95)';
+/** The features this much higher than the box they were drawn in. */
+const HOGER = 'translate(0 -4)';
+
 /** The big box a face is drawn in: the middle of the face at 0, 0, the chin at 114, the hairline at -110. */
 const GROOT = 'translate(58.2 61.3) scale(.217)';
 
@@ -149,29 +154,49 @@ function Lippen({ m, own, h }: { m: Mond; own: Trekken; h: ReturnType<typeof hui
       </>
     );
   }
-  // An open mouth: its outline, the teeth, the tongue, the lips round it
-  const VORM: Record<Extract<Mond, string>, [string, string?, string?]> = {
-    praat: ['M8 62C18 57 28 54 35 56C41 54 50 56 58 61C57 77 47 85 34 85C21 85 11 76 8 62Z', 'M13 62C24 59 44 58 54 61C52 67 46 69 34 69C24 69 16 67 13 62Z', 'M18 79C24 73 42 73 48 78C44 84 40 85 34 85C27 85 21 83 18 79Z'],
-    klein: ['M12 64C22 59 28 58 35 59C41 58 48 59 55 63C52 73 45 77 34 77C23 77 15 73 12 64Z', 'M17 64C26 61 42 61 50 63C46 67 42 68 34 68C26 68 21 67 17 64Z'],
-    rond: ['M18 68C18 58 26 54 34 54C43 54 50 59 50 68C50 79 43 84 34 84C25 84 18 79 18 68Z'],
-    lach: ['M0 54C16 59 48 59 65 52C63 74 50 84 35 84C19 84 5 74 0 54Z', 'M3 56C18 61 47 61 63 54C60 67 49 72 35 72C20 72 8 67 3 56Z', 'M18 79C26 72 44 72 51 78C46 83 41 84 35 84C28 84 22 82 18 79Z'],
-    schreeuw: ['M2 54C16 47 50 46 64 53C68 74 58 98 34 98C10 98 -2 76 2 54Z', 'M7 56C20 50 48 50 60 55C59 62 50 63 34 63C18 63 9 62 7 56Z', 'M14 90C22 79 46 79 54 88C48 95 42 98 34 98C26 98 18 95 14 90Z'],
-    pijn: ['M4 74C15 60 28 56 36 57C45 56 56 60 63 71C57 82 46 84 34 84C21 84 10 82 4 74Z', 'M9 73C20 62 47 61 58 71C52 80 43 81 34 81C23 81 14 80 9 73Z'],
-    schrik: ['M12 74C12 58 24 52 34 52C45 52 55 58 55 72C53 82 45 86 34 86C22 86 14 82 12 74Z', 'M17 64C24 56 44 56 50 63C45 65 40 65 34 65C27 65 22 65 17 64Z'],
-    tanden: ['M4 62C16 58 50 57 62 60C62 74 52 80 34 80C16 80 6 74 4 62Z', 'M8 64C18 61 48 60 58 62C57 72 49 76 34 76C19 76 10 72 8 64Z'],
-  };
-  const [vorm, tand, tong] = VORM[m];
+  // An open mouth: the dark inside, one soft band of teeth in the shade of the lip, the tongue, and the two
+  // lips each with its own form (the upper with its bow, the lower full in the middle), thin at the corners
+  const [xl, yl, xr, yr, top, bot, tand = 0, tong] = OPEN[m];
+  const w = xr - xl;
+  const cx = xl + w * 0.52;
+  const u = 3 + vol * 4;
+  const o = 3.4 + vol * 6;
+  const p = (...v: number[]) => v.map(r1).join(' ');
+  const boog = `M${p(xl, yl)}C${p(xl + w * 0.16, yl * 0.3 + top * 0.7, cx - w * 0.2, top - 0.4, cx, top)}C${p(cx + w * 0.2, top - 0.6, xr - w * 0.15, yr * 0.3 + top * 0.7, xr, yr)}`;
+  const kom = (d: number, k: number) => `C${p(xr - w * 0.05, yr + (bot - yr) * k, cx + w * 0.27, bot + d, cx, bot + d)}C${p(cx - w * 0.29, bot + d, xl + w * 0.05, yl + (bot - yl) * k, xl, yl)}Z`;
   return (
     <>
-      <path d={vorm} fill={DONKER} stroke={lip} strokeWidth={r1(3 + vol * 6)} strokeLinejoin="round" />
-      <path d={vorm} fill={DONKER} />
-      {tand && <path d={tand} fill="#fcf8f1" />}
-      {(m === 'lach' || m === 'pijn' || m === 'tanden') && ln('M18 62V72M27 62V74M36 62V74M45 62V73M53 60V70', '#cdbfb0', 1, 0.7)}
-      {tong && <path d={tong} fill="#c25a52" />}
-      <Gloed x={34} y={91} rx={12} ry={3.4} c={h.licht} o={0.55} />
+      <path d={boog + kom(0, 0.62)} fill={DONKER} />
+      {tand > 0 && (
+        <>
+          <path d={`${boog}C${p(xr - w * 0.13, top + tand * 0.9, cx + w * 0.24, top + tand, cx, top + tand)}C${p(cx - w * 0.24, top + tand, xl + w * 0.12, top + tand * 0.9, xl, yl)}Z`} fill="#efe8dc" />
+          {ln(`M${p(cx - w * 0.1, top + 2)}v${r1(tand * 0.66)}M${p(cx + w * 0.03, top + 2)}v${r1(tand * 0.7)}M${p(cx + w * 0.15, top + 2)}v${r1(tand * 0.62)}`, '#b9a892', 0.8, 0.4)}
+          {tand > 14 && ln(`M${p(xl + w * 0.12, (top + bot) / 2)}Q${p(cx, (top + bot) / 2 + 2, xr - w * 0.12, (top + bot) / 2 - 1)}`, '#8d7460', 1.4, 0.7)}
+          {ln(boog, DONKER, 3.6, 0.3)}
+        </>
+      )}
+      {tong && <path d={`M${p(cx - w * 0.27, bot - 3.4)}C${p(cx - w * 0.16, bot - 9, cx + w * 0.14, bot - 9, cx + w * 0.25, bot - 3.6)}C${p(cx + w * 0.12, bot + 0.6, cx - w * 0.14, bot + 0.6, cx - w * 0.27, bot - 3.4)}Z`} fill="#a9493f" />}
+      {/* The lips */}
+      <path d={`${boog}C${p(xr - w * 0.16, yr * 0.35 + top * 0.65 - u * 0.8, cx + w * 0.16, top - u * 1.25, cx + w * 0.07, top - u * 1.2)}Q${p(cx + 0.6, top - u * 0.7, cx - w * 0.06, top - u * 1.2)}C${p(cx - w * 0.17, top - u * 1.25, xl + w * 0.16, yl * 0.35 + top * 0.65 - u * 0.8, xl, yl)}Z`} fill={boven} />
+      <path d={`M${p(xl, yl)}C${p(xl + w * 0.05, yl + (bot - yl) * 0.62, cx - w * 0.29, bot, cx, bot)}C${p(cx + w * 0.27, bot, xr - w * 0.05, yr + (bot - yr) * 0.62, xr, yr)}${kom(o, 0.86)}`} fill={lip} />
+      <Gloed x={r1(cx + 1)} y={r1(bot + o * 0.5)} rx={r1(w * 0.18)} ry={r1(o * 0.36)} c={h.licht} o={0.6} />
+      {/* The corners sink into the cheek */}
+      {ln(`M${p(xl - 1.6, yl - 2.6)}Q${p(xl - 1.2, yl + 0.6, xl + 1.4, yl + 2.4)}M${p(xr + 1.4, yr - 2.4)}Q${p(xr + 1.2, yr + 0.4, xr - 0.8, yr + 2.2)}`, h.diep, 1.8, 0.5)}
+      <Gloed x={r1(cx)} y={r1(bot + o + 6)} rx={r1(w * 0.24)} ry={3.2} c={h.schaduw} o={0.6} />
     </>
   );
 }
+/** The open mouths: the corners, the top and the bottom of the opening, how far the teeth come down, the tongue. */
+const OPEN: Record<Extract<Mond, string>, [number, number, number, number, number, number, number?, boolean?]> = {
+  praat: [11, 63, 57, 61.6, 58.4, 77, 6.6, true],
+  klein: [13, 64, 55, 62.8, 60, 72.5, 5.4],
+  rond: [20, 68, 49, 67, 57, 81],
+  lach: [5, 57, 62, 55, 61.4, 77.6, 9.4, true],
+  schreeuw: [4, 63, 63, 61.6, 51, 94, 7.6, true],
+  pijn: [6, 72, 62, 70, 61.6, 80, 17],
+  schrik: [15, 70, 54, 69, 55, 85, 5.6],
+  tanden: [6, 63, 62, 61, 60.4, 77, 15.6],
+};
 
 export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }: { own: Trekken; skin: string; f: Face; look: [number, number]; moustache?: boolean; blink?: number }) {
   const { brow, bw, older, child } = own;
@@ -179,14 +204,15 @@ export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }:
   const smile = child ? 0 : f.cheeks ?? 0;
   const [ni, no, na, fi, fo, fa] = f.brow;
   // The brow heights are in the character box, from the eyes
-  const b = (v: number) => r1(-6 + v / 0.217 + 8);
-  const d = bw * 1.7;
+  // The brow lies on the bone just over the eye, not half-way up the forehead (the owner, 25 December 2026)
+  const b = (v: number) => r1(child ? 2 + v / 0.217 : own.lash ? -8 + v / 0.34 : -6.4 + v / 0.35);
+  const d = bw * (own.lash || child ? 1.7 : 2.1);
   const wb = (x0: number, y0: number, x1: number, y1: number, arch: number, dik0: number, dik1: number) => {
-    const [mx, my] = [(x0 + x1) / 2, r1((y0 + y1) / 2 + arch * 4.2)];
+    const [mx, my] = [(x0 + x1) / 2, r1((y0 + y1) / 2 + arch * (child ? 4.2 : 3))];
     return `M${x0} ${r1(y0 - dik0 / 2)}Q${mx} ${r1(my - d * 0.55)} ${x1} ${r1(y1 - dik1 / 2)}L${x1} ${r1(y1 + dik1 / 2)}Q${mx} ${r1(my + d * 0.65)} ${x0} ${r1(y0 + dik0 / 2)}Z`;
   };
   return (
-    <g transform={GROOT}>
+    <g transform={child ? GROOT : `${GROOT} ${HOGER}`}>
       <g className={f.shut === undefined ? 'ch-eyes' : undefined} style={{ '--blink': `${blink}s` } as CSSProperties}>
         <Eye x={0} w={child ? 18 : 17.5} far={false} f={f} own={own} look={look} h={h} />
         <Eye x={58} w={child ? 15 : 13.5} far f={f} own={own} look={look} h={h} />
@@ -307,22 +333,40 @@ const BACK: Record<CharacterId, ReactNode> = {
   ),
 };
 
+/** The collar of a shirt, its top button open: the throat in the opening, the button band, the two leaves that roll over from the neck, their stitching and the shade under them. */
+export const Boord = ({ c, d, doek, hals }: { c: string; d: string; doek: string; hals: string }) => (
+  <>
+    <path d="M53 100L56 112H65.4L68.4 100Z" fill={doek} />
+    <path className="pic-stil" d="M47.4 90.4C49 97.4 54.6 103.4 60.6 108C66 103.4 70.6 97.4 72 90.4C66 94 54 94 47.4 90.4Z" fill={hals} />
+    <path d={KRAAG} fill="#0c1a2a" opacity=".26" transform="translate(.9 2)" />
+    <path d={KRAAG} fill={c} />
+    {ln('M42.8 97.2C45.4 102.6 48.6 106.8 52.2 109.8C54.4 108.4 56.4 106.8 58.2 105.2M76.4 96.8C74.2 102 71.4 106.4 68 109.6C66 108.4 64.2 106.8 62.8 105.2', d, 0.7, 0.5)}
+    {ln('M47.8 91.4C49.4 96.4 53.4 101.4 59 105M71.4 91.2C70 96.4 66.6 101.2 62 105', '#fff', 1.1, 0.4)}
+  </>
+);
+const KRAAG = 'M47.4 89.8C48.8 95.4 53.4 101 60.2 105.4C57.8 107.6 55.2 109.8 52 111.8C47.6 108.4 43.6 103 41 96.8C42.6 93.8 44.8 91.4 47.4 89.8ZM71.8 89.6C70.6 95.4 66.6 101 60.8 105.4C62.8 107.8 65.2 110 68 111.6C72.2 108 75.8 102.6 78 96.4C76.6 93.4 74.4 91.2 71.8 89.6Z';
+
 const COLLAR: Record<CharacterId, ReactNode> = {
-  bram: (
-    <>
-      <path d="M46.6 93.4L61 111L73 93.2Z" fill={PAL.blue} />
-      <path d="M50.4 91.6C52.6 95.6 56 99.4 60 102.4L54.4 108L45.4 95ZM69.6 91.6C68.4 95.6 66 99.6 63.4 102.2L67.6 107.4L74 94.4Z" fill={PAL.blueLight} />
-    </>
-  ),
+  bram: <Boord c={PAL.blueLight} d={PAL.blueShade} doek={PAL.blue} hals={SKIN.bram[0]} />,
   amina: null,
   henk: (
     <>
-      <path d="M48.2 93L61 109.6L71.8 92.8Z" fill={PAL.paper} />
-      <path d="M50.4 91.4C52.6 95.4 56 99.2 59.8 102L54.6 107.4L45.8 94.8ZM69.6 91.4C68.2 95.4 66 99.4 63.6 102L67.4 107L73.6 94Z" fill={PAL.white} />
-      <path d="M46.4 92.4C48.4 99 53.4 105.6 59 110L51.6 113L41.4 96ZM73.2 92.2C72 99 68 105.6 63 110L69 112.6L78 95.6Z" fill={PAL.navyLight} />
+      <path d="M51 98L60.6 126L70 98Z" fill={PAL.paper} />
+      {ln('M60.6 106V124', PAL.line, 1, 0.7)}
+      <circle cx="60.8" cy="113.4" r="1" fill={PAL.line} />
+      <Boord c={PAL.white} d={PAL.steel} doek={PAL.paper} hals={SKIN.henk[0]} />
+      {/* The jacket's collar: it rolls over from the neck and opens to the zip */}
+      <path d="M45.4 91.4C42 93 38.6 95.6 36.8 98.6C41.4 107 49.6 115 60 120.8L60.4 116.6C53 111.8 47.4 103.6 45.4 91.4ZM74.2 91.2C77.6 93 80.6 95.4 82.4 98.2C78.8 107 71.4 115 61.4 120.8L60.4 116.6C67.6 111.8 72.6 103.6 74.2 91.2Z" fill={PAL.navyLight} />
+      {ln('M38.4 99.4C43.2 107 50.6 113.8 59.4 118.8M81 99C76.8 107 70 113.8 61.8 118.8', PAL.navyShade, 0.9, 0.6)}
     </>
   ),
-  jada: ln('M49.4 94.4C53 100.4 66 101.4 70.6 94.2', PAL.yellowShade, 2),
+  // A round neck: the ribbed band lies on the skin
+  jada: (
+    <>
+      <path d="M47.6 92.4C51 103.6 68.6 104.4 72.6 92.2L70.2 91.4C66.6 100.4 53.6 99.8 50.2 91.6Z" fill={PAL.yellowShade} />
+      {ln('M49.4 95.4l1.6-1M53 99.2l1-1.6M57.6 101.2l.4-1.8M62.6 101.2l-.2-1.8M67 99.2l-1-1.6M70.6 95.4l-1.6-1', PAL.yellowDark, 0.7, 0.5)}
+    </>
+  ),
 };
 
 /** The hard hat's shell, the ridge over it and the rim all round (for the logo as well). */
@@ -333,7 +377,7 @@ const HAT = [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
 /** The hard hat: a raised ridge over the shell and a rim all round (a long peak to one side read as a cap, the owner, 23 December 2026). Bram's yellow one with the V, or a colleague's (its colour, shade, edge and shine). */
 export function Helm({ hat = HAT }: { hat?: string[] }) {
   return (
-    <g transform="translate(-3.4 -2.6) scale(1.02 1.05)">
+    <g transform="translate(-3.4 -1.5) scale(1.02 1.05)">
       <path d={SHELL_D} fill={hat[0]} />
       <path d="M72 21C79.6 25.4 82.4 34 82 43.6H75Z" fill={hat[1]} />
       <path d={RIDGE_D} fill={hat[0]} />
@@ -365,44 +409,51 @@ function Front({ who, bare }: { who: CharacterId; bare?: ReactNode }) {
     return (
       <>
         {/* Grey hair, thin at the temple, combed to the side */}
-        <path d="M41.6 57.4C39 46 41.4 34.6 50.4 30.4C59 26.6 71 28 76 35.6C78 39 78.4 43.6 77.2 48.6C75.6 44.6 73.4 41 69.4 39.6C63.6 38 57.6 38.6 53.6 41.2C49.8 43.6 48.8 47.4 48 52.4L45.8 57.6Z" fill="#b9c0c6" />
-        {ln('M47.4 36.6C53 31.6 61 30.6 68.6 32.4M50.6 39C56 34.8 63 34.2 71.4 36.4M44.6 44.6C45 41.4 46 39.4 47.4 37.8', '#9aa2a9', 1.4)}
-        {!bare && <g fill="#fff" fillOpacity=".16" stroke="#2f3b46" strokeWidth="1.5">
-          <path d="M50.4 56.4Q50.4 55 51.8 55H61.2Q62.4 55 62.4 56.4L62 63.2Q61.8 65 60 65H53Q51 65 50.8 63.2Z" />
-          <path d="M66 56.4Q66 55 67.2 55H74.4Q75.8 55 75.6 56.4L75 63.2Q74.8 65 73.2 65H68.2Q66.6 65 66.4 63.2Z" />
-        </g>}
-        {!bare && ln('M62.4 57.8Q64.2 56.8 66 57.8M50.4 57.6L43 58.8', '#2f3b46', 1.5)}
-        <path d="M56.6 76C58.6 72.4 62.4 71.6 65.6 73C68.4 71.6 71.2 72.6 72.4 75.4C70 75.8 68 75.2 65.8 75.6C62.8 75 59.6 75.4 56.6 76Z" fill="#a9b1b8" />
+        <g transform={KRUIN}>
+          <path d="M41.6 57.4C39 46 41.4 34.6 50.4 30.4C59 26.6 71 28 76 35.6C78 39 78.4 43.6 77.2 48.6C75.6 44.6 73.4 41 69.4 39.6C63.6 38 57.6 38.6 53.6 41.2C49.8 43.6 48.8 47.4 48 52.4L45.8 57.6Z" fill="#b9c0c6" />
+          {ln('M47.4 36.6C53 31.6 61 30.6 68.6 32.4M50.6 39C56 34.8 63 34.2 71.4 36.4M44.6 44.6C45 41.4 46 39.4 47.4 37.8', '#9aa2a9', 1.4)}
+        </g>
+        {!bare && (
+          <g transform="translate(0 -.8)">
+            {/* His glasses: thin rims that follow the turn of the head, the arm over the temple and behind the ear, their shadow on the skin */}
+            {ln('M50.6 59.6C51 64.6 53 66.8 56.8 66.6C60.4 66.4 62.2 64.4 62.8 60.6M66.6 60.4C67.2 64.6 68.6 66.4 71.2 66.2C74 66 75.4 63.8 76 60.6M50 57.6L43.4 59.2', '#7a3f2a', 1.1, 0.22)}
+            <path d="M50.4 55.7L43.8 57.2C42 57.6 41 59.2 40.9 61.6L41.9 61.8C42.2 59.8 42.9 58.8 44.2 58.4L50.5 57.2Z" fill="#39434c" />
+            <path d="M50 57C49.8 55.2 51.2 54.5 54 54.4C57.8 54.2 61 54.5 62.1 55.4C63 56.2 62.8 58.6 62.3 60.8C61.6 63.8 59.8 65.3 56.7 65.4C53.2 65.5 51.2 64.2 50.5 61.4C50.2 59.9 50 58.4 50 57ZM65.9 57C65.8 55.4 66.9 54.6 69.4 54.4C72.6 54.2 75 54.5 75.9 55.3C76.7 56.1 76.4 58.4 75.9 60.4C75.2 63.5 73.7 65.1 71.1 65.2C68.3 65.3 66.9 63.8 66.3 61.2C66 59.7 65.9 58.4 65.9 57Z" fill="#eef7fb" fillOpacity=".14" stroke="#4a5660" strokeWidth=".8" />
+            {ln('M50 57.2C49.8 55.2 51.2 54.6 54 54.5C57.8 54.3 61 54.6 62.1 55.5C62.7 56.2 62.7 57 62.6 57.8C63.6 56.4 65 56.3 66 57.6C65.8 55.6 66.9 54.7 69.4 54.5C72.6 54.3 75 54.6 75.9 55.4C76.3 55.8 76.4 56.6 76.3 57.4', '#2b343c', 1.3)}
+            {ln('M53.4 57.4L51.8 60.4M56 56.8L52.8 62.4M69 56.8L67.4 60', '#fff', 0.8, 0.5)}
+          </g>
+        )}
+        <path transform="translate(0 -.8)" d="M56.6 76C58.6 72.4 62.4 71.6 65.6 73C68.4 71.6 71.2 72.6 72.4 75.4C70 75.8 68 75.2 65.8 75.6C62.8 75 59.6 75.4 56.6 76Z" fill="#a9b1b8" />
       </>
     );
   }
   if (who === 'jada') {
     return (
       <>
-        <path d="M42.8 57C41.8 43.6 49.6 34.6 60.6 34.6C71.4 34.6 77.6 43 77.4 54.6C76 50.4 74 47.8 71.2 46.8A3 3 0 0 0 66.4 45.4A3 3 0 0 0 60.8 45.2A3 3 0 0 0 55.4 46.2A3 3 0 0 0 50.8 49.2A3 3 0 0 0 47.4 53.4Z" fill="#2e201a" />
+        <path transform={KRUIN} d="M42.8 57C41.8 43.6 49.6 34.6 60.6 34.6C71.4 34.6 77.6 43 77.4 54.6C76 50.4 74 47.8 71.2 46.8A3 3 0 0 0 66.4 45.4A3 3 0 0 0 60.8 45.2A3 3 0 0 0 55.4 46.2A3 3 0 0 0 50.8 49.2A3 3 0 0 0 47.4 53.4Z" fill="#2e201a" />
         {!bare && (
-          <>
+          <g transform={KRUIN}>
             {/* The safety glasses pushed up on her hair */}
             {ln('M36.6 45.4C42 41.6 50 39.6 58 39.2', PAL.skyShade, 2)}
             <g fill="#a9d8ef" stroke={PAL.skyShade} strokeWidth="1.5">
               <path d="M50.4 39.4L62 37.8Q63.4 37.8 63.4 39L63 43.4Q62.8 44.8 61.4 44.9L52.4 46Q51 46 50.8 44.6Z" />
               <path d="M67 37.8L75.8 38.6Q77 38.8 76.8 40.2L76.2 44Q76 45.2 74.8 45L68 44.6Q66.8 44.4 66.8 43.2Z" />
             </g>
-          </>
+          </g>
         )}
         <circle cx="42.4" cy="70.2" r="2.1" fill="none" stroke={PAL.brass} strokeWidth="1.5" />
       </>
     );
   }
   return (
-    <>
+    <g transform={KRUIN}>
       {/* The scarf close round the turned face, the inner band on the forehead, folds under the chin */}
       <path d="M46.6 58C46.4 45 53.4 36.4 63 36.4C72.8 36.4 78 44.6 77.8 55.4C76.6 49.8 74.6 45.6 71 43.6C65.6 41 57.4 41.6 52.6 45.6C49.4 48.4 47.6 52.6 46.6 58Z" fill={PAL.purpleLight} />
       <path fillRule="evenodd" d="M39 57C37.8 37 47.4 26 60.6 26C73.4 26 81 37 81 54.6C81 66 79.4 75.4 76.4 82.6C78 88 71 96 60 96C50 96 41.4 90 42 80C40 73 39.4 65 39 57ZM45.6 58.6C45.6 71 51 80.6 59.6 84.8C63.8 86.6 67.4 85.8 70 82.8C74.8 77 77.4 67 77.8 56C78.2 43 72.6 35.4 63 35.4C52.6 35.4 45.6 45 45.6 58.6Z" fill={PAL.purple} />
       <path d="M72.6 30.4C78.4 35.8 81 44.4 81 54.6C81 66 79.4 75.4 76.4 82.6C77.6 87 73.4 92.4 66 95C70 91 71.4 87 70 82.8C74.8 77 77.4 67 77.8 56C78 47.4 75.6 41 71.6 37.8C73.4 36 73.6 33 72.6 30.4Z" fill={PAL.purpleShade} />
       {ln('M43 78C48 87 57 91.6 70 90.4M42.4 83.6C48 92.6 58 97 71 95.6M44.8 40C48.4 33.6 54.4 30.2 61 30.2', PAL.purpleShade, 1.5)}
       {ln('M50 33.4C53.6 30.4 58 29.2 62.4 29.6', PAL.purpleLight, 1.6, 0.9)}
-    </>
+    </g>
   );
 }
 
@@ -426,7 +477,7 @@ export function Kop({ who, expr = 'pleased', f = FACE[expr], gaze = [0.4, 0], ne
   const face: Face = frame === null ? f : { ...f, mouth: frame === 0 ? FACE.neutral.mouth : frame === 1 ? 'klein' : frame === 2 ? 'praat' : 'rond' };
   return (
     <>
-      {BACK[who]}
+      <g transform={KRUIN}>{BACK[who]}</g>
       {neck && who !== 'amina' && <Neck who={who} />}
       {collar && COLLAR[who]}
       <Skin who={who} />

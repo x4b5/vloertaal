@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, PAL } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL } from '../kit';
 import { HardHat } from '../gear';
 
 export default {

@@ -1,4 +1,4 @@
-import { Move, PAL, Sparkle } from '../kit';
+import { Sparkle, Move, PAL } from '../kit';
 import { autoWeg, verhuiswagen } from './achterkant';
 import { Uitsnede } from './gezicht';
 import { teken, r1 } from './teken';

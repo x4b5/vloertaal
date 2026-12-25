@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Bubble, Dots, Ground, PAL, SKIN, Shade, Shine, Sparkle, Tick } from '../kit';
+import { Dots, Tick } from '../kitMeer';
+import { Bubble, Sparkle, Ground, PAL, SKIN, Shade, Shine } from '../kit';
 
 /** A flag on its pole, the foot of the pole at (x, y); `c` is the cloth's [colour, shade]. */
 const flag = (x: number, y: number, c: [string, string], s = 1) => (

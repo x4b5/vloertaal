@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CalPage, Clock, CurveArrow, PAL } from '../kit';
+import { CalPage, CurveArrow } from '../kitMeer';
+import { Clock, PAL } from '../kit';
 
 export default {
   // "morgenvroeg": tomorrow morning, early — the calendar of "morgen" (today ringed, an arrow to the

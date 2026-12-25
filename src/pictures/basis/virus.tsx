@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, PAL, Shade, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "het virus": the virus (a program that harms your computer) — an open laptop; on its dark screen a

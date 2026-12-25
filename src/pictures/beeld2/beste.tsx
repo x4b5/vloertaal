@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { HandRug } from '../handrug';
-import { BUST_SLEEVE, Motion, PAL, SKIN } from '../kit';
+import { Motion, BUST_SLEEVE, PAL, SKIN } from '../kit';
 import { MailWindow } from './nalezen';
 
 export default {

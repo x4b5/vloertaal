@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Dots, Motion, Move, PAL } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble, Motion, Move, PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -9,12 +10,7 @@ export default {
   'w.aandelijn': () => (
     <g strokeLinejoin="round">
       {/* The phone at his ear, his fingers round it; his arm from the shoulder, the elbow down */}
-      <Bust who="henk" look="l" x={50} y={124} scale={0.7} expr="neutral" bold reach={[{ side: 'r', pose: 'hold', x: 76, y: 95, rotate: 2, scale: 0.62, elbow: [89, 121], hold: (
-        <g transform="rotate(4 72 66)">
-          <rect x="65" y="48" width="14.6" height="33" rx="3" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2" />
-          <rect x="67.4" y="51.4" width="9.8" height="24" rx="1.4" fill={PAL.skyShade} />
-        </g>
-      ) }]} />
+      <Bust who="henk" look="l" x={50} y={124} scale={0.7} expr="neutral" bold reach={[{ side: 'r', pose: 'bel', x: 76, y: 95, rotate: 2, scale: 0.62, elbow: [89, 121] }]} />
       <Move kind="show">
         <Motion x={90} y={72} dir={-10} spread={70} n={3} len={7} gap={5} color={PAL.sky} width={3.2} />
       </Move>

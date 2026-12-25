@@ -2,7 +2,8 @@ import { telefoon } from './echt/alledag';
 import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
+import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
+import { Bubble, Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
 import { Bust } from './bust';
 import { WritingHand } from './handwerk';
 

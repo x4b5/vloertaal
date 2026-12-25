@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "het draaihek": the turnstile (a gate that turns, for one person at a time) — a steel post cabinet

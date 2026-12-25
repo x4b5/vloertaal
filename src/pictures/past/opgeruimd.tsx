@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, Sparkle } from '../kit';
+import { Sparkle, Ground, PAL, Shine } from '../kit';
 
 export default {
   // "opgeruimd": tidied up — a tool wall over an empty workbench: the hammer, the wrench, the

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Bubble, Clock, Ground, Halo, Hand, HardHat, Motion, PAL, QuestionMark, SKIN, Sparkle } from './kit';
+import { Box, Bubble, Clock, Halo, HardHat, Motion, QuestionMark, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
 import { Kop } from '../components/Kop';
 import { BustBody, CAST_SIZE } from './bustBody';
 

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Sparkle, r1 } from '../kit';
+import { Sparkle, Move, PAL, Shade, r1 } from '../kit';
 
 /** The pores of the bare baked clay: small darker specks. */
 const PORES: [number, number][] = [[26, 34], [38, 46], [28, 60], [44, 30], [34, 76], [24, 88], [42, 92], [46, 62]];

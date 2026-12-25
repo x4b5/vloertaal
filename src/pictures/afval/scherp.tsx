@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Sparkle } from '../kit';
+import { Sparkle, Ground, Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "scherp": sharp — a big kitchen knife lies across the card, its cutting edge up and gleaming

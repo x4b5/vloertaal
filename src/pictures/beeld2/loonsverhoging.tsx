@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 /** A stack of `n` coins seen from the side, bottom centred on (cx, base). `ghost`: faded (gone). (The stack of "bruto" and "netto", group34.) */
 function CoinStack({ cx, base, n = 4, rx = 13, ghost = false }: { cx: number; base: number; n?: number; rx?: number; ghost?: boolean }) {

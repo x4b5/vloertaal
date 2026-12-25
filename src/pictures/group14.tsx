@@ -1,7 +1,8 @@
 import { slot } from './echt/alledag';
 import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Calendar, Cross, CurveArrow } from './kitMeer';
+import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, Figure } from './bust';
 import { Pose } from './poses';
 import { Fingers } from './samen';

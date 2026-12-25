@@ -1,4 +1,4 @@
-import { Move, Sparkle } from '../kit';
+import { Sparkle, Move } from '../kit';
 import { doos } from './achterkant';
 import { stang } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';

@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
-import { Arrow, Ground, Move, PAL, Shade, Shine, Sparkle, r1, type Pt } from './kit';
+import { Arrow } from './kitMeer';
+import { Sparkle, Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
 import { Pose, PoseFrame, poseParts } from './poses';
 import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';

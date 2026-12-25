@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, Move, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Ground, Move, PAL, Shine } from '../kit';
 
 export default {
   // "openstaan": to be open (a door or window that should be closed) — a door in its grey frame stands

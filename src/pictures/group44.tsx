@@ -2,7 +2,7 @@ import { heet } from './echt/werkvloer';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { terras, tafel } from './echt/magazijn';
 
 /**

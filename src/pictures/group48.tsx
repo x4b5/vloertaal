@@ -1,7 +1,8 @@
 import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
 import { lassen } from './echt/vuur';
-import { Arrow, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Tick, r1, type Pt } from './kit';
+import { Arrow, CurveArrow, Tick } from './kitMeer';
+import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1, type Pt } from './kit';
 
 /**
  * Word pictures, group 48 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

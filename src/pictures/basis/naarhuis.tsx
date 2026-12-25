@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "naar huis gaan": to go home — Jada in her work clothes walks along the path to her house (white

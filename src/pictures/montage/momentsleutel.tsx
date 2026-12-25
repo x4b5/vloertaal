@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Motion, Move, PAL, Shade, Shine, r1 } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Motion, Ground, Move, PAL, Shade, Shine, r1 } from '../kit';
 
 /** The wrench lies along a line rising to the top right; its local origin is the centre of the ring head. */
 const TURN = 'translate(30 80) rotate(-36)';

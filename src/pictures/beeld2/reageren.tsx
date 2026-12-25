@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Bubble, CurveArrow, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Bubble, PAL } from '../kit';
 
 const SCREEN = '#e3f5ff';
 

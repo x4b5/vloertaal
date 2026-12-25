@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Dots } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble } from '../kit';
 import { Bust } from '../bust';
 
 export default {

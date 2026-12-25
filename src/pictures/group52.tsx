@@ -3,7 +3,8 @@ import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Pose } from './poses';
-import { Arrow, Box, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, CurveArrow } from './kitMeer';
+import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

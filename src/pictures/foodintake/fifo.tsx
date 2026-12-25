@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Box, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Box, PAL } from '../kit';
 import { DateLabel } from './parts';
 
 export default {

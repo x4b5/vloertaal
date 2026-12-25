@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, Shine } from '../kit';
+import { Motion, Ground, PAL, Shine } from '../kit';
 
 /** The spokes of the front wheel: from the hub to the rim. */
 const SPOKES = Array.from({ length: 12 }, (_, i) => {

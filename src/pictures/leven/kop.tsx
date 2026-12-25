@@ -1,6 +1,6 @@
 import type { CharacterId } from '../../components/Characters';
 import type { Emotion, Expr } from '../../components/Faces';
-import { FACE as CALM, Features, Kop as AppKop, ln, type Face, type Trekken } from '../../components/Kop';
+import { FACE as CALM, Features, KRUIN, Kop as AppKop, ln, type Face, type Trekken } from '../../components/Kop';
 
 /**
  * What the word pictures add to the cast's head (src/components/Kop.tsx): the feelings, the head turned
@@ -27,10 +27,10 @@ const FACE: Record<Expr | Gevoel | 'talk', Face> = {
 
 /** Bram's own brown hair, cut short, a little to the side. */
 const HAIR = (
-  <>
+  <g transform={KRUIN}>
     <path d="M41.6 58C39 45 41 32.6 52 28.6C62 25.4 73.4 28 76.8 37C78 41 78 45.6 77 50C75.6 45.4 73 42.4 69 41.6C63 41.8 57 42.6 51.6 41C49.4 44.6 48.6 49 48 53L45.6 58Z" fill="#6b3f22" />
     {ln('M48 35.6C54 31.6 62 30.8 69.4 33.4M52 38C58 36 64 36 71 38', '#8a5632', 1.4)}
-  </>
+  </g>
 );
 
 export function Kop({ who, expr = 'pleased', emotion, gaze, talk = false, neck, collar, look = 'r', bare = false }: {

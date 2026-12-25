@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, Move, PAL, Shine } from '../kit';
+import { Motion, Ground, Move, PAL, Shine } from '../kit';
 
 export default {
   // "vegen": to sweep — a long push broom (red head, dark bristles) sweeping a heap of dust to the

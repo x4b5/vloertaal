@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, ExclaimMark, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Bubble, PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {

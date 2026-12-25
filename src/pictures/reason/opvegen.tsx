@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, Motion, PAL, SKIN, Shine } from '../kit';
+import { Motion, Ground, Hand, PAL, SKIN, Shine } from '../kit';
 
 /** A crumb of dirt: a small rounded lump, its shade under it. */
 const crumb = (x: number, y: number, r: number) => (

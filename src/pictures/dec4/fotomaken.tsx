@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Sparkle } from '../kit';
+import { Sparkle, Hand, PAL, SKIN } from '../kit';
 
 const SK = SKIN.henk;
 

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Hand, PAL, Shine, SKIN } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Hand, PAL, Shine, SKIN } from '../kit';
 import { Coin } from './lening';
 
 export default {

@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 import { Coin } from './lening';
 
 /** A day page of the wall calendar (the frame of kit's CalPage, "vandaag"), with one thing on it instead of the days. */

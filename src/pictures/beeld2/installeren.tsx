@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL } from '../kit';
 
 const SCREEN = '#e3f5ff';
 

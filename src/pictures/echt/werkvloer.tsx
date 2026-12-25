@@ -1,4 +1,5 @@
-import { ExclaimMark, Move, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { doos } from './achterkant';
 import { stang, vel } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';

@@ -109,7 +109,6 @@ export const SKIN: Record<CharacterId, [string, string]> = {
   jada: ['#8a5739', '#6b4129'],
 };
 
-const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');
 export const r1 = (n: number) => Math.round(n * 10) / 10;
 
 /**
@@ -129,17 +128,6 @@ export function limb([x1, y1]: Pt, [x2, y2]: Pt, w1: number, w2: number): string
   const d: Pt = [x1 - (nx * w1) / 2, y1 - (ny * w1) / 2];
   return `M${r1(a[0])} ${r1(a[1])}L${r1(b[0])} ${r1(b[1])}A${r1(w2 / 2)} ${r1(w2 / 2)} 0 0 0 ${r1(c[0])} ${r1(c[1])}L${r1(d[0])} ${r1(d[1])}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${r1(a[0])} ${r1(a[1])}Z`;
 }
-
-/** Four-pointed twinkle (a path; the cast's confetti star: Sparkle, and src/components/Celebrate.tsx). */
-export const twinkle = (x: number, y: number, r: number) => {
-  const k = r * 0.18;
-  return (
-    `M${x} ${y - r}C${x + k} ${y - k} ${x + k} ${y - k} ${x + r} ${y}` +
-    `C${x + k} ${y + k} ${x + k} ${y + k} ${x} ${y + r}` +
-    `C${x - k} ${y + k} ${x - k} ${y + k} ${x - r} ${y}` +
-    `C${x - k} ${y - k} ${x - k} ${y - k} ${x} ${y - r}z`
-  );
-};
 
 /** Soft shadow on the ground under an object (always the first thing drawn). */
 export function Ground({ cx = 60, cy = 106, rx = 34, ry = 5 }: { cx?: number; cy?: number; rx?: number; ry?: number }) {
@@ -186,42 +174,26 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
  * Hands
  * ---------------------------------------------------------------------------------------- */
 
-export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap';
+export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel';
 
 /** Where the thing held by `Hand pose="pinch"` goes, and the middle of the bar of pose "grip", in the hand's own box. */
 export const PINCH: Pt = [9, -37];
 export const GRIP: Pt = [0, -15];
 
-/**
- * A finger (or a thumb) as a path: base centre (x, base), tip at `top`, `w0` wide at the base and
- * `w1` at the tip, which is rounded like a real fingertip. Tapered, so it never reads as a sausage
- * (style B). The work glove of ./gear.tsx is built from the same fingers.
- */
-export function fingerPath(x: number, base: number, top: number, w0: number, w1: number) {
-  const t = w1 / 2;
-  return `M${r1(x - w0 / 2)} ${r1(base)}L${r1(x - t)} ${r1(top + t)}A${r1(t)} ${r1(t)} 0 0 1 ${r1(x + t)} ${r1(top + t)}L${r1(x + w0 / 2)} ${r1(base)}Z`;
-}
-
-/**
- * A finger or a thumb that bends (23 December 2026): from `a` to its round tip at `b`, curving by way
- * of `c`, tapering from `w0` to `w1`, as one smooth outline without corners at the joints.
- */
-export function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
-  const N = 8;
-  const near: string[] = [];
-  const far: string[] = [];
-  for (let i = 0; i <= N; i++) {
-    const t = i / N;
-    const x = (1 - t) ** 2 * a[0] + 2 * t * (1 - t) * c[0] + t * t * b[0];
-    const y = (1 - t) ** 2 * a[1] + 2 * t * (1 - t) * c[1] + t * t * b[1];
-    const dx = (1 - t) * (c[0] - a[0]) + t * (b[0] - c[0]);
-    const dy = (1 - t) * (c[1] - a[1]) + t * (b[1] - c[1]);
-    const h = (w0 + (w1 - w0) * t) / 2 / (Math.hypot(dx, dy) || 1);
-    near.push(`${r1(x - dy * h)} ${r1(y + dx * h)}`);
-    far.unshift(`${r1(x + dy * h)} ${r1(y - dx * h)}`);
-  }
-  return `M${near.join('L')}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${far.join('L')}A${r1(w0 / 2)} ${r1(w0 / 2)} 0 0 0 ${near[0]}Z`;
-}
+/** The end of a sleeve round a wrist (the wrist at 0, the arm going down from there), in two parts: behind the wrist the cloth and its dark opening, in front of it (`MouwUit`) the hem. `w`: half its width. */
+export const MouwIn = ({ c, w = 11.6, arm = 44 }: { c: [string, string]; w?: number; arm?: number }) => (
+  <>
+    <path d={`M${0.6 - w} 8L${r1(-w - 0.4 - arm / 22)} ${arm}H${r1(w + 0.4 + arm / 22)}L${w - 0.6} 8Z`} fill={c[0]} />
+    <ellipse cy="4.6" rx={w} ry="2.9" fill={c[1]} />
+    <ellipse cy="5" rx={w - 1.5} ry="2.1" fill="#0c1218" opacity=".6" />
+  </>
+);
+export const MouwUit = ({ c, w = 11.6 }: { c: [string, string]; w?: number }) => (
+  <>
+    <path d={`M${-w} 4.6C${1 - w} 8.4 ${w - 1} 8.4 ${w} 4.6L${w + 0.3} 10.4C${w - 1} 14 ${1 - w} 14 ${-w - 0.3} 10.4Z`} fill={c[0]} />
+    <path className="pic-fine" d={`M${0.5 - w} 9C${1.6 - w} 11.9 ${w - 1.6} 11.9 ${w - 0.5} 9`} fill="none" stroke={c[1]} strokeWidth="1.1" />
+  </>
+);
 
 /**
  * A big hand, wrist at (x, y), fingers pointing up; about 26 wide and 48 tall at scale 1.
@@ -251,7 +223,7 @@ export function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
  * - 'slaap' (24 December 2026): a hand at one's own temple, seen from its back, the fingertips to the right.
  * Fine details (nails, knuckle creases, finger gaps) have the class `pic-fine`: hidden at icon size.
  */
-export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, skin = SKIN.bram, sleeve, arm = 44, mirror = false }: {
+export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, skin = SKIN.bram, sleeve, arm = 44, mirror = false, mouw = 0 }: {
   pose?: HandPose;
   x?: number;
   y?: number;
@@ -263,6 +235,8 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   /** How far the sleeve runs from the wrist, in the hand's units (44: about the hand's length), so it can reach the card's edge. */
   arm?: number;
   mirror?: boolean;
+  /** How far the sleeve is turned from the hand (degrees): the hand bends at the wrist, the sleeve lies on the arm. */
+  mouw?: number;
 }) {
   const [s, sh] = skin;
   // The side poses have a narrower wrist and sleeve. The shade is on whichever side ends up below or
@@ -277,9 +251,9 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && (
         <>
-          <path d={`M${-cw + 0.6} 6L${r1(-cw - 0.4 - arm / 22)} ${arm}H${r1(cw + 0.4 + arm / 22)}L${cw - 0.6} 6Z`} fill={sleeve[0]} />
-          <path d={side ? 'M-6.4 0L-6.6 5H6.6L6.4 0Z' : 'M-7.2 0L-7.4 5H7.4L7.2 0Z'} fill={s} />
-          <rect x={-cw} y={3} width={cw * 2} height={8.6} rx={3} fill={sleeve[1]} />
+          <g transform={mouw ? `rotate(${r1(mirror ? -mouw : mouw)})` : undefined}><MouwIn c={sleeve} w={cw} arm={arm} /></g>
+          <path d={side ? 'M-6.4 0L-6.6 7.4H6.6L6.4 0Z' : 'M-7.2 0L-7.4 7.2Q0 8.6 7.4 7.2L7.2 0Z'} fill={s} />
+          <g transform={mouw ? `rotate(${r1(mirror ? -mouw : mouw)})` : undefined}><MouwUit c={sleeve} w={cw} /></g>
         </>
       )}
       {handVorm(pose, s, sh, downX)}
@@ -290,164 +264,6 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
 /* ------------------------------------------------------------------------------------------
  * Objects
  * ---------------------------------------------------------------------------------------- */
-
-/**
- * A cardboard box seen a little from above and from the right. (x, y) is the top-left corner
- * of the front face; `depth` is the visible side/top. `open` folds the top flaps up.
- */
-export function Box({ x = 30, y = 50, w = 52, h = 44, depth = 16, open = false, tape = true, label = false }: {
-  x?: number; y?: number; w?: number; h?: number; depth?: number; open?: boolean; tape?: boolean;
-  /** A small blank shipping label on the front. */
-  label?: boolean;
-}) {
-  const dx = depth;
-  const dy = -depth * 0.62;
-  const top: Pt[] = [[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]];
-  const side: Pt[] = [[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]];
-  // Style B: crisp corners (the stroke of the same colour only softens them by about 1 unit).
-  return (
-    <g strokeLinejoin="round">
-      <polygon points={pts(side)} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
-      {open ? (
-        <>
-          <polygon points={pts(top)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="1.2" />
-          {/* Flaps: back flap up, front flap folded out towards the viewer */}
-          <polygon points={pts([[x + dx, y + dy], [x + w + dx, y + dy], [x + w + dx - 4, y + dy - 16], [x + dx - 4, y + dy - 16]])} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
-          <polygon points={pts([[x + w, y], [x + w + dx, y + dy], [x + w + dx + 10, y + dy - 8], [x + w + 10, y - 8]])} fill={PAL.card} stroke={PAL.card} strokeWidth="1.2" />
-        </>
-      ) : (
-        <polygon points={pts(top)} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
-      )}
-      <rect x={x} y={y} width={w} height={h} rx="1" fill={PAL.card} />
-      {open && (
-        <polygon points={pts([[x, y], [x + w, y], [x + w - 5, y - 13], [x - 5, y - 13]])} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
-      )}
-      {tape && !open && (
-        <>
-          <polygon points={pts([[x + w / 2 - 4, y], [x + w / 2 + 4, y], [x + w / 2 + 4 + dx, y + dy], [x + w / 2 - 4 + dx, y + dy]])} fill={PAL.tape} />
-          <rect x={x + w / 2 - 4} y={y} width="8" height={h * 0.34} fill={PAL.tape} />
-        </>
-      )}
-      {label && (
-        <g>
-          <rect x={x + w - 22} y={y + h - 18} width="16" height="11" rx="1" fill={PAL.white} />
-          <path d={`M${x + w - 19} ${y + h - 14}H${x + w - 9}M${x + w - 19} ${y + h - 10.5}H${x + w - 12}`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
-        </g>
-      )}
-      {/* Light edge along the top of the front face */}
-      <path d={`M${x + 2} ${y + 1.6}H${x + w - 2}`} stroke={PAL.cardLight} strokeWidth="1.6" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/**
- * Speech bubble: a box with small rounded corners (style B: radius 4 at most, never a pill), a tail
- * and a darker "depth" edge underneath. Put dots, a mark, a hand or an icon inside as `children`.
- */
-export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', fill = '#e3f5ff', depth = PAL.ice, children }: {
-  x?: number; y?: number; w?: number; h?: number;
-  tail?: 'left' | 'right' | 'none';
-  /** Light tint by default, so the bubble also shows on a white card. */
-  fill?: string; depth?: string;
-  children?: ReactNode;
-}) {
-  const r = Math.min(4, h / 4);
-  const tx = tail === 'left' ? x + w * 0.26 : x + w * 0.74;
-  const tip = tail === 'left' ? tx - 9 : tx + 9;
-  const bottom = tail === 'none' ? '' : `H${r1(tx + 8)}L${r1(tip)} ${y + h + 13}L${r1(tx - 8)} ${y + h}`;
-  const d = `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}` +
-    `${bottom}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
-  return (
-    <g strokeLinejoin="round">
-      <path d={d} fill={depth} stroke={depth} strokeWidth="1.2" transform="translate(0 3)" />
-      <path d={d} fill={fill} stroke={fill} strokeWidth="1.2" />
-      {children}
-    </g>
-  );
-}
-
-/** Three "talking" dots for inside a bubble, centred on (cx, cy). */
-export function Dots({ cx = 49, cy = 37, color = PAL.line, gap = 13, r = 4.5 }: { cx?: number; cy?: number; color?: string; gap?: number; r?: number }) {
-  return (
-    <g fill={color}>
-      <circle cx={cx - gap} cy={cy} r={r} />
-      <circle cx={cx} cy={cy} r={r} />
-      <circle cx={cx + gap} cy={cy} r={r} />
-    </g>
-  );
-}
-
-/** A chunky straight arrow from `from` to `to` (the point of the head). */
-export function Arrow({ from, to, color = PAL.sky, width = 9, head = 14 }: { from: Pt; to: Pt; color?: string; width?: number; head?: number }) {
-  const ang = Math.atan2(to[1] - from[1], to[0] - from[0]);
-  const ux = Math.cos(ang);
-  const uy = Math.sin(ang);
-  const base: Pt = [to[0] - ux * head, to[1] - uy * head];
-  const half = head * 0.85;
-  const l: Pt = [base[0] - uy * half, base[1] + ux * half];
-  const r: Pt = [base[0] + uy * half, base[1] - ux * half];
-  return (
-    <g>
-      <path d={`M${r1(from[0])} ${r1(from[1])}L${r1(base[0] + ux * 2)} ${r1(base[1] + uy * 2)}`} stroke={color} strokeWidth={width} strokeLinecap="round" />
-      <polygon points={pts([to, l, r])} fill={color} stroke={color} strokeWidth="4" strokeLinejoin="round" />
-    </g>
-  );
-}
-
-/** A curved arrow: a quadratic curve bent `bend` units to the left of the travel direction. */
-export function CurveArrow({ from, to, bend = 20, color = PAL.sky, width = 8, head = 13 }: {
-  from: Pt; to: Pt; bend?: number; color?: string; width?: number; head?: number;
-}) {
-  const mx = (from[0] + to[0]) / 2;
-  const my = (from[1] + to[1]) / 2;
-  const len = Math.hypot(to[0] - from[0], to[1] - from[1]) || 1;
-  const nx = (to[1] - from[1]) / len;
-  const ny = -(to[0] - from[0]) / len;
-  const c: Pt = [mx + nx * bend, my + ny * bend];
-  const ang = Math.atan2(to[1] - c[1], to[0] - c[0]);
-  const ux = Math.cos(ang);
-  const uy = Math.sin(ang);
-  const base: Pt = [to[0] - ux * head, to[1] - uy * head];
-  const half = head * 0.85;
-  return (
-    <g>
-      <path d={`M${r1(from[0])} ${r1(from[1])}Q${r1(c[0])} ${r1(c[1])} ${r1(base[0] + ux * 2)} ${r1(base[1] + uy * 2)}`} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" />
-      <polygon
-        points={pts([to, [base[0] - uy * half, base[1] + ux * half], [base[0] + uy * half, base[1] - ux * half]])}
-        fill={color}
-        stroke={color}
-        strokeWidth="4"
-        strokeLinejoin="round"
-      />
-    </g>
-  );
-}
-
-/** Four-pointed sparkle (the cast's confetti star). */
-export function Sparkle({ x, y, r = 8, color = PAL.yellow }: { x: number; y: number; r?: number; color?: string }) {
-  return (
-    <g>
-      <path d={twinkle(x, y, r)} fill={color} />
-    </g>
-  );
-}
-
-/** Short motion/emphasis lines radiating from (x, y) towards `dir` degrees (0 = right, -90 = up). */
-export function Motion({ x, y, dir = -90, spread = 60, n = 3, len = 9, gap = 6, color = PAL.line, width = 3.2 }: {
-  x: number; y: number; dir?: number; spread?: number; n?: number; len?: number; gap?: number; color?: string; width?: number;
-}) {
-  const lines = Array.from({ length: n }, (_, i) => {
-    const a = ((dir + (n === 1 ? 0 : -spread / 2 + (spread * i) / (n - 1))) * Math.PI) / 180;
-    const x0 = x + Math.cos(a) * gap;
-    const y0 = y + Math.sin(a) * gap;
-    return `M${r1(x0)} ${r1(y0)}L${r1(x0 + Math.cos(a) * len)} ${r1(y0 + Math.sin(a) * len)}`;
-  });
-  return (
-    <g>
-      <path d={lines.join('')} stroke={color} strokeWidth={width} strokeLinecap="round" opacity=".75" />
-    </g>
-  );
-}
 
 /** How a moving part moves (styles.css "Moving word pictures"): each is one CSS animation. */
 export type MoveKind = 'from' | 'slow' | 'fast' | 'drop' | 'then' | 'steps' | 'turn' | 'tip' | 'grow' | 'sag' | 'show' | 'wave' | 'rise' | 'pulse';
@@ -501,211 +317,16 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
   return <g className={`mv-${kind}${once ? ' mv-once' : ''}${late ? ' mv-late' : ''}`} style={style}>{children}</g>;
 }
 
-/**
- * A clock face. `hour` (0-12, fractions allowed) and `minute` set the hands; `bells` turns it
- * into an alarm clock with two bells and feet. `face` is drawn on the dial, under the hands. With
- * `ran` (minutes), the hands run on the intro card from `ran` minutes earlier to the time (Move).
- * Style B: a slim case round a big dial, twelve hour marks (only the four main ones on a small
- * clock) and tapered hands, like a real wall clock.
- */
-export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = PAL.sky, rimShade = PAL.skyShade, bells = false, face, ran }: {
-  cx?: number; cy?: number; r?: number; hour?: number; minute?: number; rim?: string; rimShade?: string; bells?: boolean; face?: ReactNode; ran?: number;
-}) {
-  /** A tapered hand from the centre, `len` long, `w` wide at the hub (a little tail behind it). */
-  const hand = (turns: number, len: number, w: number) => {
-    const a = turns * 2 * Math.PI - Math.PI / 2;
-    const ux = Math.cos(a);
-    const uy = Math.sin(a);
-    const tail = w * 1.2;
-    const p = (along: number, side: number) => `${r1(cx + ux * along - uy * side)} ${r1(cy + uy * along + ux * side)}`;
-    return `M${p(-tail, -w / 2)}L${p(len, -w * 0.22)}L${p(len, w * 0.22)}L${p(-tail, w / 2)}Z`;
-  };
-  const n = r >= 20 ? 12 : 4;
-  const marks = Array.from({ length: n }, (_, i) => {
-    const main = n === 4 || i % 3 === 0;
-    const a = (i / n) * 2 * Math.PI;
-    const r0 = r * (main ? 0.66 : 0.72);
-    return { d: `M${r1(cx + Math.cos(a) * r0)} ${r1(cy + Math.sin(a) * r0)}L${r1(cx + Math.cos(a) * r * 0.78)} ${r1(cy + Math.sin(a) * r * 0.78)}`, main };
-  });
-  return (
-    <g>
-      {bells && (
-        <>
-          <path d={`M${cx - r * 0.55} ${cy + r * 0.8}L${cx - r * 0.8} ${cy + r * 1.08}M${cx + r * 0.55} ${cy + r * 0.8}L${cx + r * 0.8} ${cy + r * 1.08}`} stroke={rimShade} strokeWidth={r * 0.12} strokeLinecap="round" />
-          <path d={`M${cx - r * 1.05} ${cy - r * 0.55}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx - r * 0.5} ${cy - r * 1.02}Z`} fill={rim} transform={`rotate(-8 ${cx} ${cy})`} />
-          <path d={`M${cx + r * 0.5} ${cy - r * 1.02}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx + r * 1.05} ${cy - r * 0.55}Z`} fill={rimShade} transform={`rotate(8 ${cx} ${cy})`} />
-          <rect x={cx - 3} y={cy - r - 7} width="6" height="8" rx="1" fill={rimShade} />
-        </>
-      )}
-      <Shade color={rimShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-        <circle cx={cx} cy={cy} r={r} fill={rim} />
-      </Shade>
-      <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.12, cy, r * 0.55, r * 1.2]}>
-        <circle cx={cx} cy={cy} r={r * 0.87} fill={PAL.white} />
-      </Shade>
-      {face}
-      <path d={marks.filter((m) => m.main).map((m) => m.d).join('')} stroke={PAL.steelDark} strokeWidth={Math.max(2, r * 0.065)} strokeLinecap="round" />
-      {marks.some((m) => !m.main) && <path d={marks.filter((m) => !m.main).map((m) => m.d).join('')} stroke={PAL.line} strokeWidth={Math.max(1.2, r * 0.035)} strokeLinecap="round" />}
-      {[
-        [((hour % 12) + minute / 60) / 12, r * 0.46, Math.max(3.2, r * 0.13), (ran ?? 0) / 2],
-        [minute / 60, r * 0.68, Math.max(2.6, r * 0.09), (ran ?? 0) * 6],
-      ].map(([turns, len, width, back], i) => {
-        const path = <path key={i} d={hand(turns, len, width)} fill={PAL.ink} stroke={PAL.ink} strokeWidth="1" strokeLinejoin="round" />;
-        return ran ? <Move key={i} kind="turn" turn={-back} at={[cx, cy]}>{path}</Move> : path;
-      })}
-      <circle cx={cx} cy={cy} r={Math.max(2.2, r * 0.07)} fill={PAL.red} />
-      <Shine d={`M${cx - r * 0.74} ${cy - r * 0.3}A${r * 0.8} ${r * 0.8} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.74}`} width={Math.max(2.2, r * 0.07)} opacity={0.45} />
-    </g>
-  );
-}
-
-/** A wall-calendar page: red header with rings, a grid of days, one day ringed. */
-export function Calendar({ x = 24, y = 22, w = 72, h = 76, mark = 9, header = PAL.red, headerShade = PAL.redShade }: {
-  x?: number; y?: number; w?: number; h?: number;
-  /** Which cell (0-11) is marked; -1 for none. */
-  mark?: number;
-  header?: string; headerShade?: string;
-}) {
-  const cw = (w - 16) / 4;
-  const ch = (h - 30) / 3;
-  return (
-    <g>
-      <rect x={x} y={y + 4} width={w} height={h} rx="2" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.white} />
-      <path d={`M${x} ${y + 2}A2 2 0 0 1 ${x + 2} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x}Z`} fill={header} />
-      <path d={`M${x + w * 0.7} ${y}H${x + w - 2}A2 2 0 0 1 ${x + w} ${y + 2}V${y + 20}H${x + w * 0.7}Z`} fill={headerShade} opacity=".6" />
-      {/* The two rings it hangs by */}
-      <rect x={x + w * 0.26} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
-      <rect x={x + w * 0.74 - 5} y={y - 6} width="5" height="13" rx="1.5" fill={PAL.slate} />
-      {Array.from({ length: 12 }, (_, i) => {
-        const cx = x + 8 + (i % 4) * cw + cw / 2;
-        const cy = y + 26 + Math.floor(i / 4) * ch + ch / 2;
-        return i === mark ? (
-          <circle key={i} cx={cx} cy={cy} r={Math.min(cw, ch) * 0.46} fill={header} />
-        ) : (
-          <rect key={i} x={cx - cw * 0.28} y={cy - ch * 0.22} width={cw * 0.56} height={ch * 0.44} rx="1" fill={PAL.mist} />
-        );
-      })}
-    </g>
-  );
-}
-
 /** Round badge with a tick (yes / right / done). */
 // Blue, not the green of a right answer: on an answer card a green tick in a picture ("ja",
 // "klaar", "op tijd") read as "this one is right" before any answer.
-export function Tick({ x = 60, y = 60, r = 30, color = PAL.blue, shade = PAL.blueShade }: { x?: number; y?: number; r?: number; color?: string; shade?: string }) {
-  return (
-    <g>
-      <circle cx={x} cy={y + r * 0.1} r={r} fill={shade} />
-      <circle cx={x} cy={y} r={r} fill={color} />
-      <path d={`M${x - r * 0.42} ${y + r * 0.02}L${x - r * 0.1} ${y + r * 0.34}L${x + r * 0.46} ${y - r * 0.3}`} fill="none" stroke={PAL.white} strokeWidth={r * 0.24} strokeLinecap="round" strokeLinejoin="round" />
-      <Shine d={`M${x - r * 0.66} ${y - r * 0.32}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.28} ${y - r * 0.68}`} width={r * 0.12} opacity={0.45} />
-    </g>
-  );
-}
-
 /** Round badge with a cross (no / wrong / not allowed). */
 // Slate, not red: the app's own "not quite" is a red badge with a cross, so in a picture ("nee" in
 // lesson 1, "gezakt", "defect") a red one read as "this answer is wrong" before any answer (UX report R3).
-export function Cross({ x = 60, y = 60, r = 30, color = PAL.slate, shade = PAL.slateDark }: { x?: number; y?: number; r?: number; color?: string; shade?: string }) {
-  const k = r * 0.34;
-  return (
-    <g>
-      <circle cx={x} cy={y + r * 0.1} r={r} fill={shade} />
-      <circle cx={x} cy={y} r={r} fill={color} />
-      <path d={`M${x - k} ${y - k}L${x + k} ${y + k}M${x + k} ${y - k}L${x - k} ${y + k}`} stroke={PAL.white} strokeWidth={r * 0.24} strokeLinecap="round" />
-      <Shine d={`M${x - r * 0.66} ${y - r * 0.32}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.28} ${y - r * 0.68}`} width={r * 0.12} opacity={0.45} />
-    </g>
-  );
-}
-
-/** A question mark drawn as a shape (not a font glyph), centred on (x, y), `size` tall. */
-export function QuestionMark({ x = 60, y = 60, size = 40, color = PAL.sky }: { x?: number; y?: number; size?: number; color?: string }) {
-  const s = size / 40;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M-9 -9Q-9 -19 0 -19Q9 -19 9 -10Q9 -4 2 -1Q0 0.5 0 5" fill="none" stroke={color} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="0" cy="15" r="4.4" fill={color} />
-    </g>
-  );
-}
-
-/** An exclamation mark drawn as a shape, centred on (x, y), `size` tall. */
-export function ExclaimMark({ x = 60, y = 60, size = 40, color = PAL.red }: { x?: number; y?: number; size?: number; color?: string }) {
-  const s = size / 40;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 -17V4" stroke={color} strokeWidth="8" strokeLinecap="round" />
-      <circle cx="0" cy="15" r="4.6" fill={color} />
-    </g>
-  );
-}
-
 /* ------------------------------------------------------------------------------------------
  * Hard hat (style B, the work gear of ./gear.tsx; here because a unit banner on the first screen
  * needs it)
  * ---------------------------------------------------------------------------------------- */
-
-const HAT: Record<'yellow' | 'white', [string, string, string, string]> = {
-  // [shell, shade side and ribs, centre ridge, highlight]
-  yellow: [PAL.yellow, PAL.yellowShade, PAL.yellowLight, PAL.yellowShine],
-  white: [PAL.paper, PAL.mist, PAL.white, PAL.white],
-};
-
-/**
- * A hard hat seen from the front and a little from below: a shell with a raised centre ridge, two
- * side ribs and vents, a brim with a rain gutter, and under it the harness with its ratchet knob
- * (what makes it a helmet and not a cap). About 94 wide at s = 1; (x, y) is the middle of the brim.
- * `strap` adds the chin strap with its buckle; `worn` leaves out harness and strap (a head is in it).
- */
-export function HardHat({ x = 60, y = 78, s = 1, rotate = 0, strap = false, worn = false, color = 'yellow' }: {
-  x?: number; y?: number; s?: number; rotate?: number; strap?: boolean; worn?: boolean; color?: 'yellow' | 'white';
-}) {
-  const [base, shade, light, shine] = HAT[color];
-  const fine = s >= 0.4;
-  return (
-    <g transform={`translate(${r1(x)} ${r1(y)})${rotate ? ` rotate(${rotate})` : ''} scale(${s}) translate(-60 -78)`}>
-      {strap && !worn && (
-        <>
-          <path d="M34 80Q37 99 60 99Q83 99 86 80" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
-          <rect x="69" y="95" width="7" height="6" rx="1.2" fill={PAL.steel} />
-        </>
-      )}
-      {!worn && (
-        <>
-          {/* The harness (sweatband) under the brim, and the ratchet knob at the back */}
-          <path d="M29 79Q60 86 91 79L89.5 86Q60 92 30.5 86Z" fill={PAL.coatShade} />
-          {fine && <circle cx="91" cy="86" r="5.6" fill={PAL.coat} />}
-          {fine && <circle cx="91" cy="86" r="2.2" fill={PAL.mist} />}
-        </>
-      )}
-      {/* Shell, shade side, raised centre ridge */}
-      <path d="M22 74C22 50 31 32 60 30C89 32 98 50 98 74Z" fill={base} />
-      <path d="M76 33.4C91 39 98 52 98 74H82C83 58 81 44 76 33.4Z" fill={shade} />
-      <path d="M55.5 30.3Q60 29.6 64.5 30.3V74H55.5Z" fill={light} />
-      {fine && (
-        <g fill="none" stroke={shade} strokeLinecap="round">
-          <path d="M55.5 31V74M64.5 31V74" strokeWidth="1.3" />
-          <path d="M46.5 33.5Q40.5 50 40.5 74M73.5 33.5Q79.5 50 79.5 74" strokeWidth="1.4" />
-        </g>
-      )}
-      {fine && (
-        <g fill={shade}>
-          {/* Vents, and the slot for ear defenders */}
-          <rect x="46.5" y="41" width="4" height="10" rx="1.4" transform="rotate(14 48.5 49)" />
-          <rect x="69.5" y="41" width="4" height="10" rx="1.4" transform="rotate(-14 71.5 49)" />
-          <rect x="25.5" y="66" width="7" height="4.2" rx="1" />
-        </g>
-      )}
-      <Shine d="M30 62Q31 47 42 39" color={shine} width={3.4} opacity={0.95} />
-      {/* The brim, its shaded right end and its underside */}
-      <path d="M14 73.5Q60 69.5 106 73.5Q108 74.5 107 76.5L102 79Q60 85.5 18 79L13 76.5Q12 74.5 14 73.5Z" fill={base} />
-      <path d="M82 72.3Q95 72.8 106 73.5Q108 74.5 107 76.5L102 79Q92 81.2 82 82Z" fill={shade} />
-      <path d="M18 79Q60 85.5 102 79L100 81.5Q60 88 20 81.5Z" fill={shade} />
-      {fine && <path d="M16 75Q60 71.2 104 75" fill="none" stroke={light} strokeWidth="1.3" strokeLinecap="round" />}
-    </g>
-  );
-}
 
 /* ------------------------------------------------------------------------------------------
  * People
@@ -833,81 +454,246 @@ export const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
  */
 export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch' | 'raised';
 
-export function BustArmsArt({ who, arms, hang = false }: { who: CharacterId; arms: BustArms; hang?: boolean }) {
-  const skin = SKIN[who];
-  const [s] = skin;
-  const [cloth, cuff] = BUST_SLEEVE[who];
-  const bare = who === 'jada';
-  /** A forearm from a to b, `w` wide at a: sleeve (or bare skin) with a darker cuff at b. */
-  const fore = (a: Pt, b: Pt, w = 13) => {
-    const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
-    const c: Pt = [b[0] - ((b[0] - a[0]) * 4) / len, b[1] - ((b[1] - a[1]) * 4) / len];
-    return (
-      <>
-        <path d={limb(a, b, w, w * 0.8)} fill={bare ? s : cloth} />
-        {!bare && <path d={limb(c, b, w * 0.84, w * 0.8)} fill={cuff} />}
-      </>
-    );
-  };
-  /** The near arm across the chest, its fingers round the other upper arm. */
-  const over = () => (
-    <>
-      <path d={limb([28.6, 107], [23.4, 126], 15.6, 14)} fill={bare ? s : cloth} />
-      {bare && <path d={limb([28.8, 106], [25.6, 116], 16, 15.4)} fill={cloth} />}
-      <path d="M36.4 107Q35.4 114 33 119" fill="none" stroke={bare ? skin[1] : cuff} strokeWidth="1.6" strokeLinecap="round" />
-      <path d={limb([24, 126], [81, 113.6], 16.6, 13.6)} fill={bare ? skin[1] : cuff} />
-      {fore([24, 126.4], [81, 114], 15)}
-      {[0, 1, 2, 3].map((i) => (
-        <path key={i} d={digit([84, 109.6 + i * 3.2], [92, 107.4 + i * 3.3], [97.6 - i * 0.7, 110 + i * 3.4], 5, 4.2)} fill={s} stroke={skin[1]} strokeWidth="1" paintOrder="stroke" />
-      ))}
-      <path d="M79 108.4Q84 105.4 88.4 107V121.6Q84 121.6 80.4 119.6Z" fill={s} />
-    </>
+const HAT: Record<'yellow' | 'white', [string, string, string, string]> = {
+  // [shell, shade side and ribs, centre ridge, highlight]
+  yellow: [PAL.yellow, PAL.yellowShade, PAL.yellowLight, PAL.yellowShine],
+  white: [PAL.paper, PAL.mist, PAL.white, PAL.white],
+};
+
+/** Four-pointed twinkle (a path; the cast's confetti star: Sparkle, and src/components/Celebrate.tsx). */
+export const twinkle = (x: number, y: number, r: number) => {
+  const k = r * 0.18;
+  return (
+    `M${x} ${y - r}C${x + k} ${y - k} ${x + k} ${y - k} ${x + r} ${y}` +
+    `C${x + k} ${y + k} ${x + k} ${y + k} ${x} ${y + r}` +
+    `C${x - k} ${y + k} ${x - k} ${y + k} ${x - r} ${y}` +
+    `C${x - k} ${y - k} ${x - k} ${y - k} ${x} ${y - r}z`
   );
-  switch (arms) {
-    case 'crossed':
-      // One forearm goes behind the other and under the far upper arm; the front one's fingers lie round
-      // the near upper arm (the owner, 24 December 2026: no loose flat hand, no stump).
-      return (
+};
+
+/**
+ * A cardboard box seen a little from above and from the right. (x, y) is the top-left corner
+ * of the front face; `depth` is the visible side/top. `open` folds the top flaps up.
+ */
+export function Box({ x = 30, y = 50, w = 52, h = 44, depth = 16, open = false, tape = true, label = false }: {
+  x?: number; y?: number; w?: number; h?: number; depth?: number; open?: boolean; tape?: boolean;
+  /** A small blank shipping label on the front. */
+  label?: boolean;
+}) {
+  const dx = depth;
+  const dy = -depth * 0.62;
+  const top: Pt[] = [[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]];
+  const side: Pt[] = [[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]];
+  // Style B: crisp corners (the stroke of the same colour only softens them by about 1 unit).
+  return (
+    <g strokeLinejoin="round">
+      <polygon points={pts(side)} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
+      {open ? (
+        <>
+          <polygon points={pts(top)} fill={PAL.cardDark} stroke={PAL.cardDark} strokeWidth="1.2" />
+          {/* Flaps: back flap up, front flap folded out towards the viewer */}
+          <polygon points={pts([[x + dx, y + dy], [x + w + dx, y + dy], [x + w + dx - 4, y + dy - 16], [x + dx - 4, y + dy - 16]])} fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="1.2" />
+          <polygon points={pts([[x + w, y], [x + w + dx, y + dy], [x + w + dx + 10, y + dy - 8], [x + w + 10, y - 8]])} fill={PAL.card} stroke={PAL.card} strokeWidth="1.2" />
+        </>
+      ) : (
+        <polygon points={pts(top)} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
+      )}
+      <rect x={x} y={y} width={w} height={h} rx="1" fill={PAL.card} />
+      {open && (
+        <polygon points={pts([[x, y], [x + w, y], [x + w - 5, y - 13], [x - 5, y - 13]])} fill={PAL.cardLight} stroke={PAL.cardLight} strokeWidth="1.2" />
+      )}
+      {tape && !open && (
+        <>
+          <polygon points={pts([[x + w / 2 - 4, y], [x + w / 2 + 4, y], [x + w / 2 + 4 + dx, y + dy], [x + w / 2 - 4 + dx, y + dy]])} fill={PAL.tape} />
+          <rect x={x + w / 2 - 4} y={y} width="8" height={h * 0.34} fill={PAL.tape} />
+        </>
+      )}
+      {label && (
         <g>
-          <path d={limb([97, 126], [42, 110], 14, 12)} fill={bare ? skin[1] : cuff} />
-          {over()}
+          <rect x={x + w - 22} y={y + h - 18} width="16" height="11" rx="1" fill={PAL.white} />
+          <path d={`M${x + w - 19} ${y + h - 14}H${x + w - 9}M${x + w - 19} ${y + h - 10.5}H${x + w - 12}`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
         </g>
-      );
-    case 'shrug':
-      return (
-        <g>
-          {/* Both forearms out from the elbows, the open hands palm up beside the shoulders */}
-          {fore([hang ? 27 : 24, 134], [18, 108], 13)}
-          <Hand pose="side" x={18} y={108} rotate={-60} scale={0.64} skin={skin} />
-          {fore([hang ? 93 : 96, 134], [102, 108], 13)}
-          <Hand pose="side" x={102} y={108} rotate={60} scale={0.64} skin={skin} mirror />
+      )}
+      {/* Light edge along the top of the front face */}
+      <path d={`M${x + 2} ${y + 1.6}H${x + w - 2}`} stroke={PAL.cardLight} strokeWidth="1.6" strokeLinecap="round" />
+    </g>
+  );
+}
+
+/**
+ * Speech bubble: a box with small rounded corners (style B: radius 4 at most, never a pill), a tail
+ * and a darker "depth" edge underneath. Put dots, a mark, a hand or an icon inside as `children`.
+ */
+export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', fill = '#e3f5ff', depth = PAL.ice, children }: {
+  x?: number; y?: number; w?: number; h?: number;
+  tail?: 'left' | 'right' | 'none';
+  /** Light tint by default, so the bubble also shows on a white card. */
+  fill?: string; depth?: string;
+  children?: ReactNode;
+}) {
+  const r = Math.min(4, h / 4);
+  const tx = tail === 'left' ? x + w * 0.26 : x + w * 0.74;
+  const tip = tail === 'left' ? tx - 9 : tx + 9;
+  const bottom = tail === 'none' ? '' : `H${r1(tx + 8)}L${r1(tip)} ${y + h + 13}L${r1(tx - 8)} ${y + h}`;
+  const d = `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}` +
+    `${bottom}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
+  return (
+    <g strokeLinejoin="round">
+      <path d={d} fill={depth} stroke={depth} strokeWidth="1.2" transform="translate(0 3)" />
+      <path d={d} fill={fill} stroke={fill} strokeWidth="1.2" />
+      {children}
+    </g>
+  );
+}
+
+/** Four-pointed sparkle (the cast's confetti star). */
+export function Sparkle({ x, y, r = 8, color = PAL.yellow }: { x: number; y: number; r?: number; color?: string }) {
+  return (
+    <g>
+      <path d={twinkle(x, y, r)} fill={color} />
+    </g>
+  );
+}
+
+/** Short motion/emphasis lines radiating from (x, y) towards `dir` degrees (0 = right, -90 = up). */
+export function Motion({ x, y, dir = -90, spread = 60, n = 3, len = 9, gap = 6, color = PAL.line, width = 3.2 }: {
+  x: number; y: number; dir?: number; spread?: number; n?: number; len?: number; gap?: number; color?: string; width?: number;
+}) {
+  const lines = Array.from({ length: n }, (_, i) => {
+    const a = ((dir + (n === 1 ? 0 : -spread / 2 + (spread * i) / (n - 1))) * Math.PI) / 180;
+    const x0 = x + Math.cos(a) * gap;
+    const y0 = y + Math.sin(a) * gap;
+    return `M${r1(x0)} ${r1(y0)}L${r1(x0 + Math.cos(a) * len)} ${r1(y0 + Math.sin(a) * len)}`;
+  });
+  return (
+    <g>
+      <path d={lines.join('')} stroke={color} strokeWidth={width} strokeLinecap="round" opacity=".75" />
+    </g>
+  );
+}
+
+/**
+ * A clock face. `hour` (0-12, fractions allowed) and `minute` set the hands; `bells` turns it
+ * into an alarm clock with two bells and feet. `face` is drawn on the dial, under the hands. With
+ * `ran` (minutes), the hands run on the intro card from `ran` minutes earlier to the time (Move).
+ * Style B: a slim case round a big dial, twelve hour marks (only the four main ones on a small
+ * clock) and tapered hands, like a real wall clock.
+ */
+export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = PAL.sky, rimShade = PAL.skyShade, bells = false, face, ran }: {
+  cx?: number; cy?: number; r?: number; hour?: number; minute?: number; rim?: string; rimShade?: string; bells?: boolean; face?: ReactNode; ran?: number;
+}) {
+  /** A tapered hand from the centre, `len` long, `w` wide at the hub (a little tail behind it). */
+  const hand = (turns: number, len: number, w: number) => {
+    const a = turns * 2 * Math.PI - Math.PI / 2;
+    const ux = Math.cos(a);
+    const uy = Math.sin(a);
+    const tail = w * 1.2;
+    const p = (along: number, side: number) => `${r1(cx + ux * along - uy * side)} ${r1(cy + uy * along + ux * side)}`;
+    return `M${p(-tail, -w / 2)}L${p(len, -w * 0.22)}L${p(len, w * 0.22)}L${p(-tail, w / 2)}Z`;
+  };
+  const n = r >= 20 ? 12 : 4;
+  const marks = Array.from({ length: n }, (_, i) => {
+    const main = n === 4 || i % 3 === 0;
+    const a = (i / n) * 2 * Math.PI;
+    const r0 = r * (main ? 0.66 : 0.72);
+    return { d: `M${r1(cx + Math.cos(a) * r0)} ${r1(cy + Math.sin(a) * r0)}L${r1(cx + Math.cos(a) * r * 0.78)} ${r1(cy + Math.sin(a) * r * 0.78)}`, main };
+  });
+  return (
+    <g>
+      {bells && (
+        <>
+          <path d={`M${cx - r * 0.55} ${cy + r * 0.8}L${cx - r * 0.8} ${cy + r * 1.08}M${cx + r * 0.55} ${cy + r * 0.8}L${cx + r * 0.8} ${cy + r * 1.08}`} stroke={rimShade} strokeWidth={r * 0.12} strokeLinecap="round" />
+          <path d={`M${cx - r * 1.05} ${cy - r * 0.55}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx - r * 0.5} ${cy - r * 1.02}Z`} fill={rim} transform={`rotate(-8 ${cx} ${cy})`} />
+          <path d={`M${cx + r * 0.5} ${cy - r * 1.02}A${r * 0.42} ${r * 0.42} 0 0 1 ${cx + r * 1.05} ${cy - r * 0.55}Z`} fill={rimShade} transform={`rotate(8 ${cx} ${cy})`} />
+          <rect x={cx - 3} y={cy - r - 7} width="6" height="8" rx="1" fill={rimShade} />
+        </>
+      )}
+      <Shade color={rimShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
+        <circle cx={cx} cy={cy} r={r} fill={rim} />
+      </Shade>
+      <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.12, cy, r * 0.55, r * 1.2]}>
+        <circle cx={cx} cy={cy} r={r * 0.87} fill={PAL.white} />
+      </Shade>
+      {face}
+      <path d={marks.filter((m) => m.main).map((m) => m.d).join('')} stroke={PAL.steelDark} strokeWidth={Math.max(2, r * 0.065)} strokeLinecap="round" />
+      {marks.some((m) => !m.main) && <path d={marks.filter((m) => !m.main).map((m) => m.d).join('')} stroke={PAL.line} strokeWidth={Math.max(1.2, r * 0.035)} strokeLinecap="round" />}
+      {[
+        [((hour % 12) + minute / 60) / 12, r * 0.46, Math.max(3.2, r * 0.13), (ran ?? 0) / 2],
+        [minute / 60, r * 0.68, Math.max(2.6, r * 0.09), (ran ?? 0) * 6],
+      ].map(([turns, len, width, back], i) => {
+        const path = <path key={i} d={hand(turns, len, width)} fill={PAL.ink} stroke={PAL.ink} strokeWidth="1" strokeLinejoin="round" />;
+        return ran ? <Move key={i} kind="turn" turn={-back} at={[cx, cy]}>{path}</Move> : path;
+      })}
+      <circle cx={cx} cy={cy} r={Math.max(2.2, r * 0.07)} fill={PAL.red} />
+      <Shine d={`M${cx - r * 0.74} ${cy - r * 0.3}A${r * 0.8} ${r * 0.8} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.74}`} width={Math.max(2.2, r * 0.07)} opacity={0.45} />
+    </g>
+  );
+}
+
+/** A question mark drawn as a shape (not a font glyph), centred on (x, y), `size` tall. */
+export function QuestionMark({ x = 60, y = 60, size = 40, color = PAL.sky }: { x?: number; y?: number; size?: number; color?: string }) {
+  const s = size / 40;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s})`}>
+      <path d="M-9 -9Q-9 -19 0 -19Q9 -19 9 -10Q9 -4 2 -1Q0 0.5 0 5" fill="none" stroke={color} strokeWidth="7" strokeLinecap="round" strokeLinejoin="round" />
+      <circle cx="0" cy="15" r="4.4" fill={color} />
+    </g>
+  );
+}
+
+/**
+ * A hard hat seen from the front and a little from below: a shell with a raised centre ridge, two
+ * side ribs and vents, a brim with a rain gutter, and under it the harness with its ratchet knob
+ * (what makes it a helmet and not a cap). About 94 wide at s = 1; (x, y) is the middle of the brim.
+ * `strap` adds the chin strap with its buckle; `worn` leaves out harness and strap (a head is in it).
+ */
+export function HardHat({ x = 60, y = 78, s = 1, rotate = 0, strap = false, worn = false, color = 'yellow' }: {
+  x?: number; y?: number; s?: number; rotate?: number; strap?: boolean; worn?: boolean; color?: 'yellow' | 'white';
+}) {
+  const [base, shade, light, shine] = HAT[color];
+  const fine = s >= 0.4;
+  return (
+    <g transform={`translate(${r1(x)} ${r1(y)})${rotate ? ` rotate(${rotate})` : ''} scale(${s}) translate(-60 -78)`}>
+      {strap && !worn && (
+        <>
+          <path d="M34 80Q37 99 60 99Q83 99 86 80" fill="none" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
+          <rect x="69" y="95" width="7" height="6" rx="1.2" fill={PAL.steel} />
+        </>
+      )}
+      {!worn && (
+        <>
+          {/* The harness (sweatband) under the brim, and the ratchet knob at the back */}
+          <path d="M29 79Q60 86 91 79L89.5 86Q60 92 30.5 86Z" fill={PAL.coatShade} />
+          {fine && <circle cx="91" cy="86" r="5.6" fill={PAL.coat} />}
+          {fine && <circle cx="91" cy="86" r="2.2" fill={PAL.mist} />}
+        </>
+      )}
+      {/* Shell, shade side, raised centre ridge */}
+      <path d="M22 74C22 50 31 32 60 30C89 32 98 50 98 74Z" fill={base} />
+      <path d="M76 33.4C91 39 98 52 98 74H82C83 58 81 44 76 33.4Z" fill={shade} />
+      <path d="M55.5 30.3Q60 29.6 64.5 30.3V74H55.5Z" fill={light} />
+      {fine && (
+        <g fill="none" stroke={shade} strokeLinecap="round">
+          <path d="M55.5 31V74M64.5 31V74" strokeWidth="1.3" />
+          <path d="M46.5 33.5Q40.5 50 40.5 74M73.5 33.5Q79.5 50 79.5 74" strokeWidth="1.4" />
         </g>
-      );
-    case 'forehead':
-      // With the sloping shoulders this arm is a Reach from the shoulder (see Bust).
-      if (hang) return null;
-      return (
-        <g>
-          {fore([22, 116], [10, 84], 14)}
-          {fore([10, 84], [33, 52], 12)}
-          {/* A flat hand across the forehead, fingers together, the back of the hand to us */}
-          <Hand pose="side" x={34} y={51} rotate={80} scale={0.8} skin={skin} />
+      )}
+      {fine && (
+        <g fill={shade}>
+          {/* Vents, and the slot for ear defenders */}
+          <rect x="46.5" y="41" width="4" height="10" rx="1.4" transform="rotate(14 48.5 49)" />
+          <rect x="69.5" y="41" width="4" height="10" rx="1.4" transform="rotate(-14 71.5 49)" />
+          <rect x="25.5" y="66" width="7" height="4.2" rx="1" />
         </g>
-      );
-    case 'clutch':
-      // The hand round the other upper arm, as the front arm of 'crossed'
-      return over();
-    case 'raised':
-    default:
-      return (
-        <g>
-          {fore([hang ? 25 : 16, 136], [hang ? 21 : 23, 104], 13)}
-          {fore([hang ? 95 : 104, 136], [hang ? 99 : 97, 104], 13)}
-          <Hand pose="open" x={hang ? 21 : 23} y={106} rotate={-6} scale={0.62} skin={skin} mirror />
-          <Hand pose="open" x={hang ? 99 : 97} y={106} rotate={6} scale={0.62} skin={skin} />
-        </g>
-      );
-  }
+      )}
+      <Shine d="M30 62Q31 47 42 39" color={shine} width={3.4} opacity={0.95} />
+      {/* The brim, its shaded right end and its underside */}
+      <path d="M14 73.5Q60 69.5 106 73.5Q108 74.5 107 76.5L102 79Q60 85.5 18 79L13 76.5Q12 74.5 14 73.5Z" fill={base} />
+      <path d="M82 72.3Q95 72.8 106 73.5Q108 74.5 107 76.5L102 79Q92 81.2 82 82Z" fill={shade} />
+      <path d="M18 79Q60 85.5 102 79L100 81.5Q60 88 20 81.5Z" fill={shade} />
+      {fine && <path d="M16 75Q60 71.2 104 75" fill="none" stroke={light} strokeWidth="1.3" strokeLinecap="round" />}
+    </g>
+  );
 }
 
 /** A plain round halo behind a picture, for use on coloured backgrounds (unit banners). */
@@ -919,29 +705,4 @@ export function Halo({ cx = 60, cy = 60, r = 52, color = PAL.white, opacity = 0.
   );
 }
 
-/** A wall-calendar page with a 4 x 3 grid of days; `cell(i, cx, cy, r)` may draw a cell itself.
- *  The one of "morgen", "vandaag" and "tot morgen": the same calendar wherever a day is meant. */
-export function CalPage({ x = 14, y = 22, w = 92, h = 80, cell }: {
-  x?: number; y?: number; w?: number; h?: number;
-  cell?: (i: number, cx: number, cy: number, r: number) => ReactNode | null;
-}) {
-  const cw = (w - 14) / 4;
-  const ch = (h - 32) / 3;
-  const r = Math.min(cw, ch) * 0.5;
-  return (
-    <g>
-      <rect x={x} y={y + 5} width={w} height={h} rx="10" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="10" fill={PAL.white} />
-      <path d={`M${x} ${y + 10}A10 10 0 0 1 ${x + 10} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x}Z`} fill={PAL.red} />
-      <path d={`M${x + w * 0.7} ${y}H${x + w - 10}A10 10 0 0 1 ${x + w} ${y + 10}V${y + 22}H${x + w * 0.7}Z`} fill={PAL.redShade} opacity=".6" />
-      <rect x={x + w * 0.24} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
-      <rect x={x + w * 0.76 - 7} y={y - 7} width="7" height="15" rx="3.5" fill={PAL.slate} />
-      {Array.from({ length: 12 }, (_, i) => {
-        const cx = x + 7 + (i % 4) * cw + cw / 2;
-        const cy = y + 27 + Math.floor(i / 4) * ch + ch / 2;
-        const own = cell?.(i, cx, cy, r);
-        return own ? <g key={i}>{own}</g> : <rect key={i} x={cx - cw * 0.3} y={cy - ch * 0.24} width={cw * 0.6} height={ch * 0.48} rx="2.5" fill={PAL.mist} />;
-      })}
-    </g>
-  );
-}
+export const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');

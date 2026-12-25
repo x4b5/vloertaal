@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine, Sparkle } from '../kit';
+import { Sparkle, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "schoongemaakt": cleaned — a tiled floor that shines (light streaks, sparkles), with the mop

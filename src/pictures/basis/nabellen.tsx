@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Bubble, PAL, QuestionMark } from '../kit';
+import { Bubble, QuestionMark, PAL } from '../kit';
 
 export default {
   // "nabellen": to call back (to ask how it is going) — Jada with a phone at her ear asks a

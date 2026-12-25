@@ -1,6 +1,6 @@
 import { Huis } from './echt/huis';
 import { useId, type JSX } from 'react';
-import { Bubble, Clock, Ground, Motion, PAL, Shade, Shine, Sparkle } from './kit';
+import { Bubble, Clock, Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
 
 /**
  * Emoji pictures, group 30 (keyed by id "e.*"): drawings for emoji in the app that had no

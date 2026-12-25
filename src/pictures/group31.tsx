@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Dots, Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from './kit';
+import { Dots } from './kitMeer';
+import { Bubble, Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { kinderwagen } from './echt/magazijn';
 

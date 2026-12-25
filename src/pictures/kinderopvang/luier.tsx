@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Shine, Sparkle } from '../kit';
+import { Sparkle, PAL, Shine } from '../kit';
 
 /** The nappy's outline: a wide waist, the two leg cut-outs, a narrow bottom. */
 const NAPPY = 'M16 34Q16 30 20 30H100Q104 30 104 34V54Q86 58 80 74Q76 88 74 98H46Q44 88 40 74Q34 58 16 54Z';

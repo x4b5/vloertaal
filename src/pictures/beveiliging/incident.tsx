@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, PAL, Shade } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Ground, PAL, Shade } from '../kit';
 
 export default {
   // "het incident": the incident (something that went wrong) — a big warning sign (a white triangle with

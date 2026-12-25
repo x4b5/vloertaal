@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, CurveArrow, Ground, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Clock, Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 import { Wachtend } from '../echt/weg';
 

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "het meldpunt": the reporting point (a place where you can report a problem) — a phone with the

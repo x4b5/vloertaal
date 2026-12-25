@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, Shade, Shine } from '../kit';
+import { Motion, Ground, PAL, Shade, Shine } from '../kit';
 
 /** One gate panel: a tall rounded plate on a dark foot, with a red lamp on top. */
 const panel = (x: number) => (

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Move, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A folded hi-vis vest: orange, two silver bands, the V of its neck. */

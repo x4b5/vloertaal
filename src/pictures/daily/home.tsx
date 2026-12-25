@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin, House, Key, Sheet } from './parts';
 
 /** A bolt of electricity, its middle at (x, y). */

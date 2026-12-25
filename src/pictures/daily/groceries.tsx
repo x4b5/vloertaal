@@ -1,7 +1,8 @@
 import { groente } from '../echt/markt';
 import { fruit } from '../echt/markt';
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin } from './parts';
 import { brood, kaas, melk } from '../echt/eten';
 import { schoenen } from '../echt/kleding';

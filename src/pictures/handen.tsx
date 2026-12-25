@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
-import { Hand, PAL, SKIN, Shade, digit, limb, r1, type HandPose, type Pt } from './kit';
+import { digit } from './handMeer';
+import { Hand, PAL, SKIN, Shade, limb, r1, type HandPose, type Pt } from './kit';
 
 /**
  * Two hands round a mug (24 December 2026, the owner: "de mok wordt niet juist vastgehouden"): the

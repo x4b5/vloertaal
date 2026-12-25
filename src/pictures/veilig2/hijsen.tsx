@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Hangend } from '../echt/werkvloer';
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "hijsen": to lift with a crane — a crane hook on its steel cable lifts a load of two green crates on

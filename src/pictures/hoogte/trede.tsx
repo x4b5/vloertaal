@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 /** One flat step between the rails, seen a little from above: the ribbed top and the front edge. */
 function Step({ y, top, front, rib }: { y: number; top: string; front: string; rib: string }) {

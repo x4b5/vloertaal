@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Motion, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "de toegangspas": the access card (a card that opens the door) — a dark card reader on the wall,

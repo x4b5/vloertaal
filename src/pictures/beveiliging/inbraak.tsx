@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Move, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Move, PAL, Shine } from '../kit';
 
 export default {
   // "de inbraak": the break-in (someone gets in to steal) — a window with its pane smashed (a hole with

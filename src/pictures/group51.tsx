@@ -1,7 +1,8 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
-import { Arrow, Box, Bubble, Clock, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Bubble, Clock, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 51 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -154,12 +155,7 @@ export default {
   'w.storen': () => (
     <g>
       {/* The phone at his ear, his fingers round its back (pose "hold"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'hold', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114], hold: (
-        <g transform="rotate(4 101 74)">
-          <rect x="95" y="54" width="13" height="38" rx="4" fill={PAL.slate} />
-          <rect x="95" y="54" width="4" height="38" rx="2" fill={PAL.steel} />
-        </g>
-      ) }]} />
+      <Bust who="henk" look="l" x={78} y={124} scale={0.64} expr="disappointed" bold reach={[{ side: 'r', pose: 'bel', x: 100, y: 86, rotate: 4, scale: 0.6, elbow: [110, 114] }]} />
       {/* Bram's flat hand on Henk's shoulder, palm down, his arm from his own shoulder */}
       <Bust who="bram" x={24} y={124} scale={0.52} expr="neutral" bold reach={[{ side: 'r', pose: 'side', x: 47, y: 105, rotate: 62, scale: 0.44, elbow: [35, 114], move: { kind: 'from', dx: -8, dy: 6 } }]} />
       <Move kind="show">

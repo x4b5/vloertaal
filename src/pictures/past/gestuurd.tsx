@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "gestuurd": sent — a closed envelope flying off to the top right, speed lines behind

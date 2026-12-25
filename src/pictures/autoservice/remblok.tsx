@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 /** The brake pad: the steel backing plate with its ears and the dark friction block, curved like the disc's rim. */
 const pad = (

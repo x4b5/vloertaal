@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Hond } from '../echt/dieren';
 
 /** The back of a pen, from x0 to x1, behind the animals: a galvanised steel gate (two rails between

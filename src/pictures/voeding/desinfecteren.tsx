@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from '../kit';
+import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "desinfecteren": to disinfect (to kill germs) — a white pump bottle of disinfectant with a blue label

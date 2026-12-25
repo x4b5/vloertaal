@@ -1,6 +1,7 @@
 import { cent } from './echt/klein';
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**

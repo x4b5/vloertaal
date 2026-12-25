@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground } from '../kit';
 import { Pose } from '../poses';
 
 export default {

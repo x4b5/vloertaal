@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, PAL, Shine } from '../kit';
 import { Boot } from '../gear';
 
 /** The stairs: three steps seen a little from above and from the left, each step a tread (top) and a riser (front). */

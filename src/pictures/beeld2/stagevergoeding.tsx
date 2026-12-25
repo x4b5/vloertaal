@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Bust } from '../bust';
 import { Hall, LearnerBadge, PlaceBadge } from './praktijkopleider';
 import { Coin } from './lening';

@@ -3,7 +3,7 @@ import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Ground, Motion, PAL, Shade, Shine, Sparkle, SKIN } from './kit';
+import { Motion, Sparkle, Ground, PAL, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { eieren, ui } from './echt/eten';
 

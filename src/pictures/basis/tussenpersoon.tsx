@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust, StrangerBust } from '../bust';
-import { Move, PAL, CurveArrow } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 /** A gold coin, seen a little from the side. */
 const coin = (x: number, y: number) => (

@@ -1,6 +1,7 @@
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
-import { Arrow, Calendar, CurveArrow, ExclaimMark, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Calendar, CurveArrow, ExclaimMark } from './kitMeer';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { StrangerBust } from './bust';
 
 /**

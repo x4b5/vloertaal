@@ -1,7 +1,8 @@
 import { langzaam } from './echt/eerste';
 import type { JSX } from 'react';
 import { Greep } from './greep';
-import { Bubble, CurveArrow, Ground, Move, PAL, QuestionMark, Shade, Shine, SKIN } from './kit';
+import { CurveArrow } from './kitMeer';
+import { Bubble, QuestionMark, Ground, Move, PAL, Shade, Shine, SKIN } from './kit';
 import { Bust } from './bust';
 import { Pose } from './poses';
 import { wc } from './echt/spullen';

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL } from '../kit';
 
 /** A letter block (no letter): a navy tile on a light tint; `keep` = a part the short form keeps (yellow). */
 const block = (x: number, y: number, keep = false, k = 1) => (

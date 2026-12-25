@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Hand, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Hand, Move, PAL } from '../kit';
 
 export default {
   // "planten": to plant — a hand lowers a young plant with its ball of soil into a hole in the grass, a

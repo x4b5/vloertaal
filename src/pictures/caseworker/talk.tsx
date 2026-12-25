@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Bubble, Clock, Dots, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Dots } from '../kitMeer';
+import { Bubble, Clock, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { Pose } from '../poses';
 import { Zijstoel } from '../zitten';
 
@@ -180,12 +181,7 @@ export default {
         <Clock cx={85} cy={51} r={16} hour={3} minute={0} />
         <path d="M70 36L100 66M100 36L70 66" stroke={PAL.red} strokeWidth="5" />
       </g>
-      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'hold', x: 65, y: 90, rotate: 2, scale: 0.6, elbow: [76, 114], hold: (
-        <g transform="rotate(6 60 62)">
-          <rect x="53" y="44" width="14" height="34" rx="2.4" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2" />
-          <rect x="55.4" y="48" width="9.2" height="25" rx="1.2" fill={PAL.skyShade} />
-        </g>
-      ) }]} />
+      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'bel', x: 65, y: 90, rotate: 2, scale: 0.6, elbow: [76, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

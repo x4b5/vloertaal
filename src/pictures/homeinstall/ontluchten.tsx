@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN } from '../kit';
+import { Motion, Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "ontluchten": to bleed a radiator — close up on the top right corner of a white radiator: a hand turns

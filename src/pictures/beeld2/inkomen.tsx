@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, HardHat, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { HardHat, PAL, Shade, Shine } from '../kit';
 import { Coin } from './lening';
 
 export default {

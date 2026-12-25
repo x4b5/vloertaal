@@ -1,7 +1,8 @@
 import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
 import type { JSX } from 'react';
-import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, Cross } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Pose } from './poses';
 import { Auto } from './echt/voertuigen';

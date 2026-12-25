@@ -1,7 +1,8 @@
 import { motor } from './echt/alledag';
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Auto } from './echt/voertuigen';
 import { motorkap } from './echt/weg';
 import { lamp, stoel } from './echt/spullen';

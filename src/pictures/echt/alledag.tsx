@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { blok, plane, teken, vak, type Teken } from './teken';
+import { blok, plane, teken, tint, vak, type Teken } from './teken';
 import { appel, brood, melk } from './eten';
 import { kijk, voor, zij, type Plek } from './ruimte';
 import { stang, vel, wiel } from './bouw';
@@ -86,55 +86,112 @@ export const slot = teken('fietsslot', (p) => {
   });
 });
 
-export const motor = teken('motorblok', (p) => {
-  p.grond(240, 424, 206, 28);
-  const r = kijk(300, 150, 250, { hoek: 32, neer: 14 }, [44, 440, 412]);
-  // Sump, block and head of a four cylinder
-  const kist = (x0: number, x1: number, y0: number, y1: number, z0: number, z1: number, c: string) => {
-    vel(p, r, [[x0, y0, z1], [x1, y0, z1], [x1, y1, z1], [x0, y1, z1]], p.vol(c, ...r(x0, y1, z1), ...r(x1, y0, z1), 0.5));
-    vel(p, r, [[x0, y0, z1], [x1, y0, z1], [x1, y0, z0], [x0, y0, z0]], p.vol(c, ...r(x0, y0, z1), ...r(x0, y0, z0), 0.8));
-    vel(p, r, [[x1, y0, z1], [x1, y1, z1], [x1, y1, z0], [x1, y0, z0]], p.vol(c, ...r(x1, y0, z1), ...r(x1, y1, z0), 1.3));
-  };
-  kist(24, 270, 20, 130, 0, 42, '#454f57');
-  for (let i = 0; i < 9; i++) stang(p, r, [[40 + i * 26, 19, 34], [40 + i * 26, 19, 6]], 3, '#6a757d');
-  kist(0, 290, 0, 150, 42, 150, '#a9b3b8');
-  const kant = zij(r, 150);
-  p.op(kant, () => {
-    // Cast ribs, plugs and the oil filter
-    for (const x of [14, 82, 150, 218, 278]) p.p(blok(x - 5, 6, 10, 98, 4), '#d6dcdf').p(blok(x + 4, 6, 4, 98, 2), '#646f76', { o: 0.6 });
-    for (const x of [48, 116, 184]) p.e(x, 38, 17, 17, '#6d787f').e(x - 1.5, 36.5, 14, 14, '#c2cacd').e(x, 38, 7, 7, '#7e898f');
-    p.l('M0 104H290', '#59646b', 3);
-  });
-  stang(p, r, [[236, -4, 88], [236, -44, 82]], 54, '#c9661a');
-  p.e(...r(236, -46, 82), 25, 27, '#e58a3a').e(...r(236, -46, 82), 13, 14, '#a34e10');
-  kist(-4, 294, -4, 154, 150, 156, '#5b666d');
-  kist(0, 290, 4, 146, 156, 196, '#bcc5c9');
-  // Exhaust: four bent pipes into one
-  for (const x of [40, 104, 168]) stang(p, r, [[x, 0, 178], [x, -34, 172], [x + 14, -40, 118], [150, -38, 70]], 21, '#9a7f6a', 22);
-  stang(p, r, [[232, 0, 178], [232, -34, 172], [206, -40, 126], [150, -38, 70]], 21, '#a98a72', 22);
-  stang(p, r, [[150, -38, 78], [130, -38, 18]], 28, '#8c7664', 10);
-  // Rocker cover with cooling fins, oil cap and leads
-  kist(14, 276, 26, 124, 196, 232, '#b3282d');
-  const dek = zij(r, 232, 26);
-  p.op(dek, () => {
-    for (let i = 0; i < 4; i++) p.l(`M22 ${8 + i * 7}H270`, '#ff9a8a', 1.8, { o: 0.45 });
-  });
-  for (const x of [48, 108, 168, 228]) {
-    p.e(...r(x, 76, 233), 15, 8, '#3a0f12');
-    stang(p, r, [[x, 76, 232], [x, 76, 252], [x + 6, 112, 262], [x + 24, 150, 240]], 9, '#23292e', 14);
+/** A round part whose axis runs along the engine, from `x0` to `x1`, its middle at (y, z): a pulley, a housing. `trap`: its size at each step. */
+function rol(p: Teken, r: Plek, x0: number, x1: number, y: number, z: number, trap: number[], kleur: string): void {
+  const n = 14;
+  for (let i = 0; i <= n; i++) {
+    const t = (i / n) * (trap.length - 1);
+    const k = Math.min(trap.length - 2, Math.floor(t));
+    const s = trap[k] + (trap[k + 1] - trap[k]) * (t - k);
+    const m = voor(r, z, x0 + ((x1 - x0) * i) / n);
+    p.op(m, () => p.e(y, 0, s, s, i === n ? p.lin(y - s, -s, y + s, s, [0, tint(kleur, 0.6)], [0.5, kleur], [1, tint(kleur, -0.45)]) : p.lin(y - s * 0.4, -s, y + s * 0.4, s, [0, tint(kleur, 0.35)], [0.35, tint(kleur, -0.05)], [1, tint(kleur, -0.62)])));
   }
-  // Belt over three pulleys on the front
-  const front = voor(r, 200, 294);
-  const wieltjes: [number, number, number][] = [[74, 172, 34], [32, 78, 23], [112, 66, 26]];
-  p.op(front, () => {
-    p.l('M43 184L10 84C6 58 26 50 40 54L114 38C136 38 142 58 138 76L108 176C98 212 52 214 43 184Z', '#0e1215', 12);
-    p.l('M43 184L10 84C6 58 26 50 40 54L114 38C136 38 142 58 138 76L108 176C98 212 52 214 43 184Z', '#4a545b', 3, { t: 'translate(-2 -2)' });
-    for (const [x, y, s] of wieltjes) {
-      p.e(x + 3, y + 4, s, s, '#2a3136').e(x, y, s, s, p.lin(x - s, y - s, x + s, y + s, [0, '#f2f5f6'], [0.5, '#9ba6ac'], [1, '#545f66'])).e(x, y, s * 0.68, s * 0.68, '#69747b').e(x - 1, y - 1, s * 0.58, s * 0.58, '#b2bcc1').e(x, y, s * 0.2, s * 0.2, '#343c42');
-      for (let i = 0; i < 5; i++) p.e(x + Math.cos(i * 1.257) * s * 0.4, y + Math.sin(i * 1.257) * s * 0.4, s * 0.1, s * 0.1, '#3c454b');
-    }
+}
+export const motor = teken('motorblok', (p) => {
+  p.grond(236, 398, 196, 24);
+  const r = kijk(300, 150, 262, { hoek: 34, neer: 15 }, [40, 424, 414]);
+  const kant = zij(r, 262);
+  const kop = voor(r, 262, 300);
+  // The oil pan: pressed steel, deeper at the back, with a flange and bolts
+  p.op(voor(r, 262, 292), () => p.p('M14 196H136L128 236Q126 250 112 250H36Q24 250 22 236Z', p.lin(14, 200, 130, 250, [0, '#3a444b'], [1, '#161b1f'])));
+  p.op(kant, () => {
+    p.p('M8 200H292V212C284 216 280 222 276 230C274 236 268 238 260 238H176C166 238 162 244 158 252C156 258 150 260 142 260H34C24 260 20 256 18 248Z', p.lin(0, 200, 0, 262, [0, '#6b767e'], [0.3, '#4a555d'], [1, '#1f262b']));
+    p.p('M22 214C60 218 120 218 160 214C152 228 150 244 138 248H36C28 240 24 226 22 214Z', '#8b979f', { o: 0.25 });
   });
-  p.e(...r(246, 60, 234), 20, 11, '#14181b').e(r(246, 60, 234)[0], r(246, 60, 234)[1] - 6, 20, 11, '#39424a');
+  // The block: cast iron, waisted, with ribs that run out, core plugs and machined edges
+  p.op(kop, () => p.p('M-10 96L-8 200H154L150 164C144 140 150 120 146 96Z', p.lin(0, 96, 150, 200, [0, '#8b969d'], [0.6, '#69757d'], [1, '#424d55'])));
+  const blokD = 'M-2 96H302L298 118C292 130 292 146 298 160L302 200H-4L0 160C6 146 6 130 0 118Z';
+  p.op(kant, () =>
+    p.v(blokD, p.lin(0, 96, 0, 204, [0, '#c4cccf'], [0.25, '#a3aeb4'], [0.75, '#7f8b92'], [1, '#5c6870']), () => {
+      for (const x of [38, 112, 186, 260]) {
+        p.p(`M${x - 28} 100C${x - 24} 124 ${x - 24} 150 ${x - 30} 192H${x + 30}C${x + 24} 150 ${x + 24} 124 ${x + 28} 100Z`, p.lin(x - 30, 0, x + 30, 0, [0, '#e2e7e9', 0.55], [0.3, '#ffffff', 0.12], [1, '#38434a', 0.4]));
+        p.e(x, 148, 17, 17, '#4c575e').e(x - 1, 147, 14.5, 14.5, p.lin(x - 14, 134, x + 14, 162, [0, '#7b878e'], [1, '#d3dadd'])).e(x - 1, 147, 9, 9, '#98a4aa');
+      }
+      p.gloed(150, 200, 190, 24, '#1f272c', 0.55);
+      p.p('M0 184H300V190H0Z', '#d5dcdf', { o: 0.5 });
+    }),
+  );
+  for (let i = 0; i < 9; i++) {
+    const [x, y] = r(14 + i * 34, -2, 57);
+    p.e(x, y, 4.6, 4.8, '#39434a').e(x - 0.8, y - 0.9, 3.4, 3.4, '#aab5bb');
+  }
+  // The head: aluminium, with the ports standing out
+  p.op(kop, () => p.p('M2 56H148V96H2Z', p.lin(0, 56, 148, 96, [0, '#b7c0c5'], [1, '#737f87'])));
+  p.op(kant, () => {
+    p.p('M-1 58C60 54 240 54 301 58V94H-1Z', p.lin(0, 56, 0, 96, [0, '#f0f3f4'], [0.4, '#cdd5d8'], [1, '#929da4']));
+    p.p('M-2 93H302V98H-2Z', '#39444b');
+    p.l('M4 62H296', '#ffffff', 2, { o: 0.8 });
+    for (const x of [34, 104, 174, 244]) p.p(`M${x - 24} 66Q${x} 60 ${x + 24} 66L${x + 20} 90Q${x} 94 ${x - 20} 90Z`, p.lin(x, 62, x, 92, [0, '#e7ecee'], [1, '#7f8b92'])).e(x - 19, 72, 3.6, 3.6, '#59656c').e(x + 19, 72, 3.6, 3.6, '#59656c');
+  });
+  // The rocker cover: rounded, wrinkle-red, with ribs along it and bolts
+  const dekZij = 'M10 58C8 36 14 24 32 21H270C286 23 292 36 290 58Z';
+  p.op(voor(r, 262, 291), () => p.p('M14 58C14 36 22 22 42 20H108C128 22 136 36 136 58Z', p.lin(14, 20, 136, 58, [0, '#b8322f'], [1, '#5f1015'])));
+  // The rounded corners between its faces
+  vel(p, r, [[24, 18, 240], [262, 14, 243], [288, 14, 218], [291, 34, 242], [291, 112, 242], [262, 60, 243], [20, 60, 243]], '#c23a36');
+  vel(p, r, [[27, 17, 242], [276, 17, 242], [288, 112, 243], [22, 112, 243]], p.lin(...r(20, 110, 242), ...r(270, 30, 242), [0, '#ea7768'], [0.5, '#cc3d38'], [1, '#a72429']));
+  p.op(zij(r, 262, 14), () =>
+    p.v(dekZij, p.lin(0, 20, 0, 60, [0, '#dd5a50'], [0.35, '#bd2f2f'], [1, '#76141b']), () => {
+      for (const y of [30, 38, 46]) p.l(`M24 ${y}H278`, '#5c0d13', 2.6, { o: 0.6 }).l(`M24 ${y + 2.4}H278`, '#f39a8c', 1.4, { o: 0.6 });
+    }),
+  );
+  for (const x of [30, 110, 190, 268]) {
+    const [a, b] = r(x, 12, 207);
+    p.e(a, b, 5, 5, '#49070c').e(a - 0.8, b - 1, 3.6, 3.6, '#e4e9eb');
+  }
+  // Plug leads out of their wells, and the oil cap
+  for (const x of [50, 110, 170, 230]) {
+    const [a, b] = r(x, 70, 243);
+    p.e(a, b, 13, 7, '#4b0b10');
+    stang(p, r, [[x, 70, 240], [x + 1, 70, 256], [x + 3, 88, 266], [x + 6, 112, 252]], 9, '#20262b', 16);
+  }
+  stang(p, r, [[34, 114, 250], [262, 114, 250]], 17, '#2b333a');
+  const [ox, oy] = r(268, 52, 243);
+  p.p(`M${ox - 16} ${oy}V${oy - 10}H${ox + 16}V${oy}A16 9 0 0 1 ${ox - 16} ${oy}Z`, p.lin(ox - 16, 0, ox + 16, 0, [0, '#4d585f'], [0.3, '#252c31'], [1, '#0d1012'])).e(ox, oy - 10, 16, 9, '#39434a').p(`M${ox - 11} ${oy - 11}L${ox + 10} ${oy - 13}L${ox + 11} ${oy - 8}L${ox - 9} ${oy - 6}Z`, '#59656d');
+  // The exhaust: four pipes that sweep together, with weld seams and heat colours
+  for (const [x, naar] of [[244, 158], [34, 118], [104, 130], [174, 146]] as const) {
+    stang(p, r, [[x, 0, 184], [x, -30, 180], [x + (naar - x) * 0.25, -42, 146], [naar, -42, 108], [naar + (138 - naar) * 0.7, -40, 78]], 21, '#a08a76', 30);
+    const [a, b] = r(x, -8, 184);
+    p.e(a, b, 14, 15, '#59493c').e(a - 1, b - 1, 10.5, 11.5, '#b8a694');
+    const [c, d] = r(x + (naar - x) * 0.2, -42, 150);
+    p.gloed(c, d, 16, 12, '#7a5a8a', 0.4).gloed(c, d + 14, 14, 10, '#c98a3c', 0.45);
+  }
+  stang(p, r, [[138, -40, 86], [138, -40, 62], [120, -34, 14]], 33, '#8f7b69', 16);
+  stang(p, r, [[139, -40, 72], [137, -40, 64]], 37, '#6e5c4d');
+  // The oil filter: a ribbed can that hangs out of the block
+  const [fx, fy] = r(222, -14, 104);
+  p.g(`translate(${Math.round(fx)} ${Math.round(fy)}) rotate(24)`, () => {
+    p.p('M-20 -14H22C27 -14 30 -8 30 4V34C30 46 24 52 6 52S-26 46 -26 34V4C-26 -8 -24 -14 -20 -14Z', p.buis('#d9731f', -26, 0, 30, 0));
+    for (const x of [-18, -10, -2, 6, 14, 22]) p.l(`M${x} 30V${50 - Math.abs(x - 2) * 0.25}`, '#7c380a', 2.4, { o: 0.65 });
+    p.p('M-24 4C-10 9 14 9 29 4V16C14 21 -10 21 -25 16Z', '#ffffff', { o: 0.75 }).p('M-22 -14H25L27 -6H-25Z', '#3b454c');
+  });
+  // The front: timing cover, then the belt round three pulleys that stand well clear of it
+  p.op(voor(r, 262, 303), () => p.p('M14 100C40 84 112 84 136 100L144 150C146 190 120 214 76 216C32 214 6 190 8 150Z', p.lin(10, 90, 140, 216, [0, '#e0e6e8'], [0.5, '#a2adb3'], [1, '#5d6971'])).l('M22 106C46 94 106 94 128 106L135 150C136 184 114 204 76 206C38 204 16 184 17 150Z', '#ffffff', 2, { o: 0.5 }));
+  rol(p, r, 304, 326, 32, 150, [27, 27, 25], '#8c989f');
+  rol(p, r, 304, 322, 118, 144, [22, 22, 20], '#8c989f');
+  rol(p, r, 304, 322, 76, 62, [36, 36, 34], '#8c989f');
+  const riem = 'M7 107C8 92 20 84 34 85L118 95C132 97 141 108 139 122L112 204C106 226 88 238 72 236C52 236 40 220 40 202Z';
+  for (let i = 0; i < 7; i++) p.op(voor(r, 262, 324 + i * 2.4), () => p.l(riem, i === 6 ? '#3b444a' : i % 2 ? '#0e1215' : '#1f262b', i === 6 ? 5 : 7));
+  const schijf = (y: number, z: number, s: number, gaten: number) => {
+    rol(p, r, 326, 343, y, z, [s, s, s * 0.94, s * 0.6], '#9aa6ad');
+    p.op(voor(r, z, 339), () => {
+      p.e(y, 0, s * 0.9, s * 0.9, p.lin(y - s, -s, y + s, s, [0, '#56626a'], [1, '#c5cdd1'])).e(y, 0, s * 0.72, s * 0.72, p.lin(y - s, -s, y + s, s, [0, '#e9eef0'], [0.5, '#a3aeb4'], [1, '#6c7880']));
+      for (let i = 0; i < gaten; i++) p.e(y + Math.cos((i * 2 * Math.PI) / gaten + 0.4) * s * 0.47, Math.sin((i * 2 * Math.PI) / gaten + 0.4) * s * 0.47, s * 0.13, s * 0.13, '#2a3238');
+    });
+    rol(p, r, 339, 352, y, z, [s * 0.24, s * 0.24, s * 0.18], '#b9c3c8');
+  };
+  schijf(76, 62, 33, 6);
+  schijf(32, 150, 25, 5);
+  schijf(118, 144, 20, 5);
 });
 
 const los = (draw: () => JSX.Element, t: string) => (

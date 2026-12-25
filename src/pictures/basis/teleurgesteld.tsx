@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Cross, PAL, Shade } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 export default {
   // "teleurgesteld": disappointed — Amina with a sad face and her head a little down, a letter in

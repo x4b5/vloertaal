@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, ExclaimMark, Ground, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Box, Ground, PAL } from '../kit';
 
 export default {
   // "het verschil": the difference — two stacks side by side that should be the same: the left one has

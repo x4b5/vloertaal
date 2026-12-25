@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, PAL } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** The sheet of "geslaagd" without the red seal: only the lines. Held low, tipped away. */

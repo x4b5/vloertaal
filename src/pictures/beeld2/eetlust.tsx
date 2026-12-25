@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, Shine } from '../kit';
+import { Motion, Ground, PAL, Shine } from '../kit';
 import { EetHond } from '../echt/dieren';
 
 /** Kibble on the heap, behind the head: [x, y, r, colour]. */

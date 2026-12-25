@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL } from '../kit';
 import { LoginWindow } from './account';
 
 /** The phone that gets the code: a text message with the six dots of the code on its screen. */

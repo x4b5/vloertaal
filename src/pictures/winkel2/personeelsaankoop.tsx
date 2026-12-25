@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {

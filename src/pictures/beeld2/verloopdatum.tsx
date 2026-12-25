@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { Calendar, PAL, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 export default {

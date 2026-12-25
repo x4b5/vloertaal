@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "overstappen": to change (to another train or bus) — on the left a yellow train, on the right a red

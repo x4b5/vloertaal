@@ -1,4 +1,5 @@
-import { Arrow, CurveArrow, Move, PAL } from '../kit';
+import { Arrow, CurveArrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { doos } from './achterkant';
 import { stang, vel, wiel } from './bouw';
 import { bovenop, kijk, voor, zij } from './ruimte';

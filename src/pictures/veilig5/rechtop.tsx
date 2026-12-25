@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, Ground, Tick } from '../kit';
+import { Cross, Tick } from '../kitMeer';
+import { Ground } from '../kit';
 import { Figure } from '../bust';
 import { Pose } from '../poses';
 

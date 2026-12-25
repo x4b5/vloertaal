@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL, Shine } from '../kit';
 
 /** A kiln cart on the rails at x (its left end): a steel deck on wheels, a stack of pale tiles on it. */
 const cart = (x: number, tiles: string = PAL.paper) => (

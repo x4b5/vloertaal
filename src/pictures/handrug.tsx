@@ -1,5 +1,5 @@
 import { Vinger, diep, type Huid } from './hand';
-import { SKIN, r1, type Pt } from './kit';
+import { MouwIn, MouwUit, SKIN, type Pt } from './kit';
 
 /**
  * The hand seen from its back (25 December 2026, the review: the open kit hand shows its palm, also where it lies on
@@ -37,9 +37,9 @@ export function HandRug({ pose = 'plat', x, y, rotate = 0, scale = 1, skin = SKI
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && (
         <>
-          <path d={`M${-cw + 0.6} 6L${r1(-cw - 0.4 - arm / 22)} ${arm}H${r1(cw + 0.4 + arm / 22)}L${cw - 0.6} 6Z`} fill={sleeve[0]} />
+          <MouwIn c={sleeve} w={cw} arm={arm} />
           <path d="M-7.2 0L-7.4 5H7.4L7.2 0Z" fill={s} />
-          <rect x={-cw} y={3} width={cw * 2} height={8.6} rx={3} fill={sleeve[1]} />
+          <MouwUit c={sleeve} w={cw} />
         </>
       )}
       <Vinger q={thumb} w={7.6} huid={huid} duim nagel={0.3} />

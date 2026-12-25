@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, twinkle } from '../kit';
+import { twinkle, Ground, PAL, Shade } from '../kit';
 
 export default {
   // "de kerstdagen": Christmas — a green Christmas tree in three tiers with a yellow star on top and red, blue and

@@ -1,6 +1,7 @@
 import { Huis, PANNEN, WIT } from '../echt/huis';
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Coin } from './lening';
 import { Payslip } from './tekort';
 

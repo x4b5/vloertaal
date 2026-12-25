@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shade, Shine } from '../kit';
 import { Pose } from '../poses';
 
 export default {

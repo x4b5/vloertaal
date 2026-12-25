@@ -1,4 +1,5 @@
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { Uitsnede } from './gezicht';
 import { bovenop, kijk, maten, voor, zij, type Plek } from './ruimte';
 import { at, blok, r1, teken, tint, type Plane, type Pt, type Teken } from './teken';

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, SKIN, Shine } from '../kit';
+import { Motion, Ground, PAL, SKIN, Shine } from '../kit';
 import { Child } from '../child';
 
 export default {

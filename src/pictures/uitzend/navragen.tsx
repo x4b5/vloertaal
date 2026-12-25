@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL, QuestionMark, Shade, Shine } from '../kit';
+import { QuestionMark, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "navragen": to check, to ask about (to find out if something is right) — a payslip with one amount

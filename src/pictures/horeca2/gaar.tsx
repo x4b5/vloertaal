@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, Move, PAL, Shine } from '../kit';
 
 /** The steak's outline (the same piece of meat as "rauw"). */
 const STEAK = 'M24 66Q22 50 42 46Q62 42 80 50Q100 56 98 72Q96 88 72 92Q48 96 32 88Q24 82 24 66Z';

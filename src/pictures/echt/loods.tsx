@@ -1,4 +1,5 @@
-import { CurveArrow, Move, PAL, Tick } from '../kit';
+import { CurveArrow, Tick } from '../kitMeer';
+import { Move, PAL } from '../kit';
 import { doos, pallet } from './achterkant';
 import type { Punt } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';

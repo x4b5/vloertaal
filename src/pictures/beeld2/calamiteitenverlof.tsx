@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, ExclaimMark, Ground, PAL, Shade, Shine } from '../kit';
+import { Calendar, ExclaimMark } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 
 /**
  * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top

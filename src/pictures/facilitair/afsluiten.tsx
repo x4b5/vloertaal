@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Hand, Move, PAL, SKIN } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "afsluiten": to lock up — a hand turns a brass key in the lock of a wooden door (the key's bow lies

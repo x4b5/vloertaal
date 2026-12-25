@@ -1,7 +1,8 @@
 import { deken } from '../echt/huisraad';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { Arrow, Ground, Motion, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Motion, Ground, PAL } from '../kit';
 import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
 

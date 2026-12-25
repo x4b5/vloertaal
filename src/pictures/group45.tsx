@@ -1,6 +1,7 @@
 import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
-import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from './kit';
 import { kantoor } from './echt/kamer';
 
 /**

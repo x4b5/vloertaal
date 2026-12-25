@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 /** A steel bar of the tent frame as a thick stroke with a light top edge. */

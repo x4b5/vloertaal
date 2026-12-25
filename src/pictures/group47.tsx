@@ -1,6 +1,7 @@
 import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
-import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
+import { Tick } from './kitMeer';
+import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
 import { regenpak } from './echt/textiel';

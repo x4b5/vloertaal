@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from '../kit';
+import { Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "alleen voor personeel": staff only — a closed door with a sign on it: a worker in a hard hat and

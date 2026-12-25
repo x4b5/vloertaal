@@ -1,6 +1,7 @@
 import { Fingers } from './samen';
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Arrow, CurveArrow, Tick } from './kitMeer';
+import { Sparkle, Ground, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Vest } from './gear';
 import { Bust } from './bust';
 import { stukken } from './echt/textiel';
