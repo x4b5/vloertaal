@@ -1,3 +1,4 @@
+import { pijpmoer, pijpsleutel } from './echt/figspul2';
 import { useId, type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
@@ -279,18 +280,12 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
       {/* The pipe on its foot, with the nut */}
-      <rect x="62" y="16" width="9" height="88" rx="1.6" fill={PAL.steel} />
-      <rect x="67.4" y="16" width="3.6" height="88" rx="1" fill={PAL.steelDark} />
-      <rect x="56" y="98" width="21" height="7" rx="1.4" fill={PAL.slate} />
-      <path d="M60.2 51L66.5 46.6L72.8 51V58L66.5 62.4L60.2 58Z" fill={PAL.slate} />
+      {pijpmoer()}
       <Figure who="henk" x={28} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[14, -52], [21, -55]]}>
         {/* The spanner in his hand (drawn in card units), its open end round the nut */}
         <g transform={`scale(${1 / 0.86}) translate(-28 -105)`}>
           <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
-            <path d="M42 56.6L60 55" stroke={PAL.steelDark} strokeWidth="7" />
-            <path d="M42 56.6L60 55" stroke={PAL.silver} strokeWidth="4.4" />
-            <path d="M75 47L66 44Q56 46 56 54.6Q56 63 66 65L75 62L70 58.6H62.6V50.4H70Z" fill={PAL.silver} stroke={PAL.steelDark} strokeWidth="1.8" />
-            <path d="M62.8 50.6H70.6L73 54.5L70.6 58.4H62.8Z" fill={PAL.slateDark} />
+            {pijpsleutel()}
           </Move>
         </g>
       </Figure>

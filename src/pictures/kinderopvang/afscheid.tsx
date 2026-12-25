@@ -1,3 +1,4 @@
+import { voordeurOpen } from '../echt/bijmensen';
 import { Figure } from '../bust';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, SKIN } from '../kit';
@@ -11,10 +12,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />
       {/* The door frame, the opening and the open door */}
-      <rect x="10" y="14" width="46" height="91" rx="3" fill={PAL.mist} />
-      <rect x="15" y="19" width="36" height="86" fill="#e3f5ff" />
-      <path d="M51 19L64 24V100L51 105Z" fill={PAL.card} />
-      <path d="M60 22.5L64 24V100L60 101.6Z" fill={PAL.cardShade} />
+      <g transform="translate(-49.6 3) scale(1 .985)">{voordeurOpen()}</g>
       {/* The parent (Henk) in the doorway, waving: his navy coat with its lighter rim, his sleeve and open hand */}
       <Figure who="henk" x={35} y={105} s={0.86} step={0.1} expr="pleased" near={[[13, -58], [12, -46]]} far={[[-15.4, -74], [-17, -86]]} open />
       {/* The toddler (child.tsx), turned to the door, waving back with its hand up high */}

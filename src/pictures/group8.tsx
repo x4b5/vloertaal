@@ -1,3 +1,4 @@
+import { gladplas } from './echt/figspul2';
 import { hangslotDicht } from './echt/dagelijks';
 import { lockers } from './echt/slotronde2';
 import { dweilemmerLeeg, mopdraden } from './echt/restjes';
@@ -225,8 +226,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // Once and slowly (someone slips and falls: it happens once).
   'w.glad': () => (
     <g>
-      <ellipse cx="46" cy="104" rx="38" ry="6" fill={PAL.ice} />
-      <path d="M22 102Q30 100 40 101" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".9" />
+      <g transform="translate(-4 18) scale(.83)">{gladplas()}</g>
       <WetSign x={96} y={104} s={0.5} />
       {/* The slipping figure: legs fly forward, arms up */}
       <Move kind="tip" turn={20} at={[46, 100]} once>

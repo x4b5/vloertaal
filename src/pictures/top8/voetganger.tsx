@@ -1,5 +1,5 @@
+import { zebravloer } from '../echt/figspul2';
 import type { JSX } from 'react';
-import { PAL } from '../kit';
 import { Figure } from '../bust';
 import { Forklift } from '../gear';
 
@@ -11,13 +11,7 @@ export default {
   'w.voetganger': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The floor: the grey lane far back, the crossing in front */}
-      <path d="M4 56H116V108H4Z" fill={PAL.mist} />
-      <path d="M4 64H116" stroke={PAL.yellow} strokeWidth="2.4" />
-      <g fill={PAL.white} stroke={PAL.steel} strokeWidth="1" paintOrder="stroke">
-        {[0, 1, 2, 3, 4].map((i) => (
-          <path key={i} d={`M${30 + i * 2} ${70 + i * 8}H${90 - i * 2}L${92 - i * 2} ${75 + i * 8}H${28 + i * 2}Z`} transform={`translate(${-i * 0} 0)`} />
-        ))}
-      </g>
+      {zebravloer()}
       {/* The small forklift far back in the lane */}
       <g transform="translate(84 38) scale(0.26)">
         <Forklift load={false} />

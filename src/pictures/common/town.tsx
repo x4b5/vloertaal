@@ -1,3 +1,4 @@
+import { wandelpad } from '../echt/figspul2';
 import { appelkist } from '../echt/dagding';
 import { Blad } from '../zitten';
 import { winkeltje } from '../echt/panden';
@@ -220,7 +221,7 @@ export default {
   // "wandelen": someone walks on a path in the green.
   'w.wandelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M4 88Q34 80 60 86T116 82V108H4Z" fill={PAL.leaf} /><path d="M10 108Q50 92 116 94V102Q70 100 48 108Z" fill={PAL.tape} />
+      {wandelpad()}
       <path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} />
       <Figure who="henk" x={46} y={103} s={0.92} step={0.95} />
     </g>

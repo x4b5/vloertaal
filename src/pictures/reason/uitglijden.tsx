@@ -1,5 +1,6 @@
+import { gladplas } from '../echt/figspul2';
 import type { JSX } from 'react';
-import { Motion, PAL, Shine } from '../kit';
+import { Motion, PAL } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -8,9 +9,7 @@ export default {
   'w.uitglijden': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The puddle on the floor */}
-      <ellipse cx="62" cy="103" rx="46" ry="5.6" fill={PAL.ice} />
-      <ellipse cx="66" cy="104" rx="34" ry="3" fill={PAL.sky} opacity=".35" />
-      <Shine d="M30 101.6Q38 100 48 100.6" width={2.4} opacity={0.9} />
+      {gladplas()}
       {/* Bram, tipping back from his back foot */}
       <g transform="translate(13 1) rotate(-26 40 100)">
         <Figure who="bram" x={52} y={100} s={0.86} step={1} expr="disappointed" near={[[20, -82], [26, -95]]} far={[[-18, -82], [-20, -96]]} open />

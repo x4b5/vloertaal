@@ -1,15 +1,7 @@
+import { rekachter, voetspoor } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { Ground, Move, PAL } from '../kit';
-
-/** Footprints on the floor, alternately a little in front and behind, from x0 to x1. */
-function Steps({ xs }: { xs: number[] }) {
-  return (
-    <g fill={PAL.steel}>
-      {xs.map((x, i) => <ellipse key={x} cx={x} cy={i % 2 ? 107 : 111} rx="3.4" ry="1.8" />)}
-    </g>
-  );
-}
+import { Ground, Move } from '../kit';
 
 export default {
   // "meelopen": to go along with a colleague (and watch how they work) — 20 December 2026, drawing
@@ -21,10 +13,10 @@ export default {
   'w.meelopen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The rack behind them, kept quiet */}
-      <path d="M8 14V92M112 14V92M60 14V92" stroke={PAL.mist} strokeWidth="4" />
-      <path d="M8 40H112M8 68H112" stroke={PAL.mist} strokeWidth="4" />
+      {rekachter()}
       <Ground cx={60} cy={106} rx={54} ry={4} />
-      <Steps xs={[6, 14, 50, 58]} />
+      {voetspoor()}
+      <g transform="translate(46 0)">{voetspoor()}</g>
       <Move kind="from" dx={-34} once>
         {/* Jada follows right behind him, looking at him */}
         <Figure who="jada" x={36} y={105} s={0.84} step={0.9} gaze={[1, 0]} />

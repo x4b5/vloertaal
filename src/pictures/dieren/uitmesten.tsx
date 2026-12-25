@@ -1,3 +1,4 @@
+import { roostervloer } from '../echt/figspul2';
 import { mest } from '../echt/gewas';
 import type { JSX } from 'react';
 import { Ground, PAL } from '../kit';
@@ -11,10 +12,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={56} cy={105} rx={54} ry={3.4} />
       {/* The concrete floor and the slats at the right, with the dark gaps */}
-      <path d="M6 104H114" stroke={PAL.mist} strokeWidth="4" />
-      <path d="M86 102.6H112" stroke={PAL.slateDark} strokeWidth="4.4" strokeDasharray="4 3" strokeLinecap="butt" />
-      {/* The smear left behind the blade */}
-      <path d="M30 102.4Q42 100.6 56 102" stroke={PAL.brown} strokeWidth="2" opacity=".55" />
+      {roostervloer()}
       <g transform="translate(56.4 61.4) scale(.4)">{mest()}</g>
       {/* Jada with the scraper */}
       <Figure who="jada" x={20} y={104} s={0.86} step={1} expr="neutral" near={[[10, -59], [18.4, -55.6]]} far={[[16, -58], [22.6, -45.6]]}>
