@@ -4,6 +4,7 @@ import { Coin, House } from '../daily/parts';
 import { CalPage, Ground, Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
 import { Kruin, winter } from '../echt/groen';
+import { koken } from '../echt/vuur';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
 const View = ({ sky, land = PAL.leaf, children }: { sky: string; land?: string; children?: ReactNode }) => (
@@ -175,16 +176,7 @@ export default {
   'w.fietsen': dorpFietser,
 
   // "koken": a pan on the fire, someone stirs.
-  'w.koken': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M44 22Q38 15 44 8M60 24Q54 16 60 9M76 22Q70 15 76 8" fill="none" stroke={PAL.line} strokeWidth="4" />
-      <path d="M84 12L62 52" stroke={PAL.wood} strokeWidth="6" />
-      <path d="M8 56H24M96 56H112" stroke={PAL.slateDark} strokeWidth="7" /><path d="M20 44H100V78Q100 88 90 88H30Q20 88 20 78Z" fill={PAL.steel} /><path d="M86 44H100V78Q100 88 90 88H76Q86 78 86 44Z" fill={PAL.steelDark} />
-      <ellipse cx="60" cy="44" rx="40" ry="8" fill={PAL.slate} /><ellipse cx="60" cy="45" rx="34" ry="5.6" fill={PAL.orange} /><path d="M62 47L68 36" stroke={PAL.wood} strokeWidth="6" />
-      {[34, 52, 70, 88].map((x) => <path key={x} d={`M${x} 92Q${x + 6} 99 ${x} 106Q${x - 9} 104 ${x - 4} 97Q${x - 1} 96 ${x} 92Z`} fill={PAL.sky} />)}
-      <path d="M16 108H104" stroke={PAL.slate} strokeWidth="5" />
-    </g>
-  ),
+  'w.koken': koken,
   // "het water": a glass of water.
   'w.water': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
