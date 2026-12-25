@@ -1,3 +1,4 @@
+import { luier, verschoonkussen } from '../echt/bijplekken';
 import { ChildHead } from '../child';
 import type { JSX } from 'react';
 import { Hand, Move, PAL, SKIN, limb } from '../kit';
@@ -11,9 +12,7 @@ export default {
   'w.verschonen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The changing mat from the side: padded, with raised ends */}
-      <path d="M4 86Q4 76 12 76Q18 76 18 84H102Q102 76 108 76Q116 76 116 86V96Q116 100 112 100H8Q4 100 4 96Z" fill={PAL.green} />
-      <path d="M4 93H116V96Q116 100 112 100H8Q4 100 4 96Z" fill={PAL.greenShade} />
-      <rect x="10" y="100" width="100" height="7" rx="1.6" fill={PAL.wood} />
+      {verschoonkussen()}
       {/* The far leg and foot, plump, the knee bent (25 December 2026: a baby has hardly a neck, short round legs) */}
       <path d={limb([80, 75], [92, 62], 13, 11)} fill={SKIN.bram[1]} />
       <path d={limb([92, 62], [87, 48], 10, 7.4)} fill={SKIN.bram[1]} />
@@ -31,8 +30,7 @@ export default {
         </g>
       ))}
       {/* The clean nappy, white, round its bottom and hips, with the tape */}
-      <path d="M66 61.4Q76 59.6 84 63.6Q87.4 66.4 91.6 74Q90 82.6 85 86H68Q63.6 73 66 61.4Z" fill="#fbfcfd" stroke={PAL.line} strokeWidth="1.2" />
-      <path d="M84 64Q80.6 72 86.4 85" fill="none" stroke={PAL.line} strokeWidth="1.4" />
+      {luier()}
       {/* The near arm, short and round, the hand on its belly */}
       <path d={limb([47, 71], [55, 79], 11, 9)} fill={PAL.yellow} stroke={PAL.yellowShade} strokeWidth="1" />
       <path d={limb([55, 79], [61, 74], 7, 7.4)} fill={SKIN.bram[0]} />

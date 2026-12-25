@@ -1,5 +1,6 @@
+import { hal } from '../echt/bijdingen';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A clipboard with a checklist, upright, its top-left corner at (x, y), `w` wide (h = 1.3 w). */
@@ -30,24 +31,7 @@ export default {
   // A memory picture ('hook').
   'w.controle': () => (
     <g strokeLinejoin="round">
-      <Ground cx={64} cy={106} rx={54} ry={4} />
-      {/* The hall: a sawtooth roof over blue cladding */}
-      {[52, 80].map((x) => (
-        <g key={x}>
-          <path d={`M${x} 30L${x + 22} 14V30Z`} fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" />
-          <path d={`M${x + 22} 14L${x + 27} 16V30H${x + 22}Z`} fill={PAL.ice} stroke={PAL.ice} strokeWidth="1.4" />
-        </g>
-      ))}
-      <Shade color={PAL.blueShade} opacity={1} at={[118, 70, 10, 44]}>
-        <rect x="50" y="28" width="62" height="78" rx="1.5" fill={PAL.blue} />
-      </Shade>
-      <rect x="50" y="28" width="62" height="4" fill={PAL.navy} />
-      <path d="M58 34V104M104 34V104" stroke={PAL.blueShade} strokeWidth="1.3" className="pic-fine" />
-      {/* The doorway, open: the dark hall inside, the door swung out on its hinge */}
-      <rect x="64" y="42" width="30" height="64" fill={PAL.slateDark} />
-      <path d="M94 42L106 37V110L94 106Z" fill={PAL.paper} />
-      <path d="M97 47L103 45V60L97 62Z" fill={PAL.ice} />
-      <path d="M96.6 76V84" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
+      {hal()}
       {/* Henk the inspector, his ID card on a lanyard, the clipboard in his hand */}
       <Bust
         who="henk"

@@ -1,3 +1,4 @@
+import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
 import { roodBoek } from '../echt/boek';
 import { Clock } from '../kitMeer';
 import { bioscoop } from '../echt/allerlei';
@@ -156,12 +157,10 @@ export default {
   // "de markt": a stall with fruit under a striped cloth.
   'w.markt': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M18 36V106M102 36V106" stroke={PAL.woodShade} strokeWidth="5" />
-      <g transform="translate(0 6)"><Bust who="amina" x={60} y={82} scale={0.42} expr="joy" bold /></g>
-      {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${20 + i * 13.4} 14H${33.4 + i * 13.4}L${26 + i * 17} 34Q${17.5 + i * 17} 44 ${9 + i * 17} 34Z`} fill={i % 2 ? PAL.yellowShine : PAL.green} />)}
-      <path d="M10 78H110L104 100H16Z" fill={PAL.wood} /><path d="M10 90H107L104 100H16L13 90Z" fill={PAL.woodShade} />
-      {[18, 27, 36].map((x) => <circle key={x} cx={x} cy="75" r="6" fill={PAL.red} />)}{[49, 58, 67].map((x) => <circle key={x} cx={x} cy="75" r="6" fill={PAL.orange} />)}{[80, 89, 98].map((x) => <circle key={x} cx={x} cy="75" r="6" fill={PAL.leaf} />)}
-      <path d="M43 70V88M73.5 70V88" stroke={PAL.woodShade} strokeWidth="3" />
+      {kraamAchter()}
+      <g transform="translate(0 -3)"><Bust who="amina" x={60} y={82} scale={0.42} expr="joy" bold /></g>
+      {kraamVoor()}
+      {kraamDoek()}
     </g>
   ),
   // "de stad": tall buildings close together. "het dorp": a few houses round a church, in the green.

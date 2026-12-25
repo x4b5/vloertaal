@@ -1,3 +1,5 @@
+import { verfMuur } from '../echt/bijdingen';
+import { burenBank, burenhuis } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Arrow } from '../kitMeer';
@@ -120,31 +122,20 @@ export default {
   // "het onderhoud": the maintenance — Bram on a ladder paints the window frame of the house, tools at his feet.
   'w.onderhoud': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={50} ry={3.5} />
-      <rect x="62" y="12" width="48" height="94" fill={PAL.clayLight} /><path d="M62 28H78M88 22H104M62 92H76M88 98H106M66 84H80" stroke={PAL.clay} strokeWidth="2.6" />
-      <rect x="72" y="34" width="32" height="38" fill={PAL.white} /><rect x="77" y="39" width="22" height="28" fill={PAL.ice} /><path d="M88 39V67" stroke={PAL.white} strokeWidth="3" />
-      <path d="M72 34H77V60H72Z" fill={PAL.green} />
-      <path d="M34 106L50 40M52 106L62 40M39 88H54M43 72H57M47 56H60" stroke={PAL.steelDark} strokeWidth="3.6" />
+      {verfMuur()}
       <Figure who="bram" x={40} y={88} s={0.78} step={0.2} expr="pleased" near={[[19, -64], [29, -56]]}>
         <path d="M31 -53L40 -48" stroke={PAL.woodShade} strokeWidth="4" /><path d="M38 -52L46 -47L42 -41L35 -46Z" fill={PAL.green} />
       </Figure>
-      <path d="M10 92H28L26 106H12Z" fill={PAL.steel} /><path d="M10 92Q19 78 28 92" fill="none" stroke={PAL.steelDark} strokeWidth="2" /><ellipse cx="19" cy="92" rx="9" ry="2.6" fill={PAL.green} />
     </g>
   ),
 
   // "de buren": the neighbours — two houses side by side; from both windows a person waves to the other.
   'w.buren': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <path d="M8 46L33 18L60 46Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M60 46L87 18L112 46Z" fill={PAL.clayShade} />
-      <rect x="11" y="45" width="49" height="61" fill={PAL.clayLight} /><rect x="60" y="45" width="49" height="61" fill={PAL.yellowShine} />
-      <rect x="15" y="50" width="38" height="32" fill={PAL.white} /><rect x="18" y="53" width="32" height="28" fill={PAL.ice} />
-      <rect x="67" y="50" width="38" height="32" fill={PAL.white} /><rect x="70" y="53" width="32" height="28" fill={PAL.ice} />
+      {burenhuis()}
       <Bust who="bram" bare trui={[PAL.red, PAL.redShade]} x={31} y={82} scale={0.32} expr="joy" bold reach={[{ side: 'r', pose: 'open', x: 48, y: 70, rotate: 10, scale: 0.27, elbow: [47, 80] }]} />
       <Bust who="jada" x={89} y={82} scale={0.32} expr="joy" bold flip reach={[{ side: 'l', pose: 'open', x: 72, y: 70, rotate: -10, scale: 0.27, mirror: true, elbow: [73, 80] }]} />
-      <rect x="13" y="81" width="42" height="5" fill={PAL.white} /><rect x="65" y="81" width="42" height="5" fill={PAL.white} />
-      <rect x="42" y="88" width="13" height="18" fill={PAL.green} /><rect x="65" y="88" width="13" height="18" fill={PAL.blue} />
-      <path d="M60 45V106" stroke={PAL.clayShade} strokeWidth="2.4" />
+      {burenBank()}
     </g>
   ),
 

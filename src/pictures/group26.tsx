@@ -1,3 +1,4 @@
+import { rugHoofd, rugLijf } from './echt/achter';
 import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
 import type { JSX } from 'react';
@@ -27,53 +28,18 @@ import { Auto } from './echt/voertuigen';
 
 const GOWN = '#4f5e6b';
 
-/**
- * "de rug": Bram seen from behind (no face: the back of his hard hat, the back of his head and
- * his ears), in his hi-vis vest, both hands pressed on the small of his back, elbows out, the
- * sore spot in red between them.
- */
-function BackView() {
-  const skinShade = SKIN.bram[1];
-  /** An arm bent back: upper arm from the shoulder out to the elbow, forearm in to the hand,
-   *  which lies flat on the back beside the sore spot, fingers pointing in. */
-  const arm = (side: 1 | -1) => (
-    <g transform={side === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
-      <path d="M84 56L101 80L82 92" fill="none" stroke={side === 1 ? PAL.blueShade : PAL.blue} strokeWidth="13" strokeLinecap="round" strokeLinejoin="round" />
-      {/* 5 December 2026: the kit's flat hand (pose "side"), the back of it on his back, fingers in */}
-      <Hand pose="side" x={83} y={91.4} rotate={-122} scale={0.6} skin={SKIN.bram} sleeve={side === 1 ? [PAL.blueShade, PAL.navy] : [PAL.blue, PAL.blueShade]} arm={12} />
-    </g>
-  );
-  return (
-    <g>
-      {/* Trousers, cut off at the bottom */}
-      <rect x="36" y="94" width="48" height="30" rx="4" fill={PAL.navy} />
-      <path d="M60 100V124" stroke={PAL.navyShade} strokeWidth="2" />
-      {/* Back: the orange vest with its reflective stripes, shade on the right */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[96, 76, 12, 40]}>
-        <path d="M32 64Q32 50 46 48H74Q88 50 88 64L86 100H34Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M46 50V70M74 50V70" stroke={PAL.silver} strokeWidth="4.4" />
-      <rect x="33" y="68" width="54" height="5" fill={PAL.silver} />
-      <rect x="33" y="71.6" width="54" height="1.4" fill={PAL.silverShade} />
-      <rect x="34" y="94" width="52" height="6" rx="2" fill={PAL.slateDark} />
-      {/* The sore spot */}
-      <ellipse cx="60" cy="88" rx="12" ry="8" fill={PAL.redShade} opacity=".8" />
-      {arm(1)}
-      {arm(-1)}
-      {/* Neck with the blue collar, ears, the back of the head and of the hard hat */}
-      <rect x="52" y="36" width="16" height="15" rx="4" fill={skinShade} />
-      <path d="M46 49Q60 44 74 49L72 52Q60 48 48 52Z" fill={PAL.blue} />
-      <circle cx="41" cy="31" r="4.6" fill={skinShade} />
-      <circle cx="79" cy="31" r="4.6" fill={skinShade} />
-      <path d="M42 22H78V30Q78 44 60 44Q42 44 42 30Z" fill={PAL.brown} />
-      <path d="M48 32Q50 38 54 41M60 33V42M72 32Q70 38 66 41" fill="none" stroke={PAL.ink} strokeWidth="1.6" strokeLinecap="round" opacity=".45" />
-      <path d="M38 24C38 11 47 4 60 4C73 4 82 11 82 24Z" fill={PAL.yellow} />
-      <path d="M71 6.6C78 10 82 16 82 24H74C74 16 73.2 10.6 71 6.6Z" fill={PAL.yellowShade} />
-      <rect x="34" y="21" width="52" height="5.4" rx="2" fill={PAL.yellowShade} />
-      <Shine d="M44 17Q46 11 52 8" color={PAL.yellowShine} width={3} opacity={0.9} />
-    </g>
-  );
-}
+/** Bram from behind, both hands on his sore lower back (src/pictures/echt/achter.tsx). */
+const BackView = () => (
+  <g>
+    {rugLijf()}
+    {[1, -1].map((k) => (
+      <g key={k} transform={k === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
+        <Hand pose="side" x={84} y={90} rotate={-118} scale={0.6} skin={SKIN.bram} sleeve={k === 1 ? ['#2a6fb0', '#1b4a78'] : ['#3a86c8', '#26609a']} arm={5} />
+      </g>
+    ))}
+    {rugHoofd()}
+  </g>
+);
 
 /**
  * "de buik": Jada from the front, half length, both hands spread on her belly (on the bib of her

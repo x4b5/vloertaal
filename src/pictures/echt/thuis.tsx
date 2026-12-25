@@ -222,6 +222,8 @@ function pinda(p: Teken, t: string): void {
   });
 }
 export const eenPinda = teken('pinda-dop', (p) => { p.grond(230, 410, 170, 30, 0.4); pinda(p, 'translate(230 254) rotate(-38) scale(1.06)'); });
+/** A smaller one, beside the person who cannot eat it. */
+export const pindaKlein = teken('pinda-klein', (p) => pinda(p, 'translate(140 158) rotate(-34) scale(0.78)'));
 export const pindas = teken('pindas', (p) => {
   p.grond(240, 402, 224, 34, 0.42);
   pinda(p, 'translate(166 218) rotate(-24) scale(1.12)');

@@ -1,3 +1,4 @@
+import { rugtasOranje, trommelDicht, voordeurOpen } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildHead } from '../child';
@@ -189,22 +190,19 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={74} cy={105} rx={38} ry={4} />
       {/* The open front door behind the child */}
-      <rect x="62" y="12" width="48" height="93" rx="3" fill={PAL.mist} />
-      <rect x="67" y="17" width="38" height="88" fill="#e3f5ff" />
+      {voordeurOpen()}
       {/* The child with the school bag, turned to the parent, reaching for the box */}
-      <rect x="88" y="52" width="16" height="22" rx="3" fill={PAL.orangeShade} />
       <Child
         x={88} y={104} s={1.3} left skin={SKIN.jada} hair="short" tone="dark"
         top={[PAL.green, PAL.greenShade]} legs={[PAL.navy, PAL.navyShade]} expr="joy" bold
         near={[[11, -33], [18, -33]]}
-      />
+      >
+        <g transform="translate(-4.4 -42.4) scale(.56)">{rugtasOranje()}</g>
+      </Child>
       {/* The parent's hand from the left, the lunch box on the palm */}
       <Hand pose="side" x={10} y={78} rotate={90} scale={0.86} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} mirror />
       <g transform="translate(0 5)">
-        <rect x="28" y="46" width="34" height="20" rx="3" fill={PAL.blueShade} transform="translate(2 2)" />
-        <rect x="28" y="46" width="34" height="20" rx="3" fill={PAL.blue} />
-        <rect x="28" y="46" width="34" height="6" rx="2" fill={PAL.blueLight} />
-        <rect x="40" y="56" width="10" height="4" rx="1.5" fill={PAL.blueShade} />
+        {trommelDicht()}
       </g>
       <CurveArrow from={[22, 34]} to={[60, 30]} bend={-10} color={PAL.sky} width={7} head={12} />
     </g>

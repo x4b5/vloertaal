@@ -1,6 +1,7 @@
+import { papierenTasAchter, papierenTasVoor } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
-import { PAL, Shade, Shine } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {
@@ -13,16 +14,13 @@ export default {
       <Bust who="jada" x={47.9} y={118} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 86, y: 63, rotate: 4, scale: 0.54, elbow: [84, 108], under: (
         <>
       {/* The bag with the receipt */}
-      <path d="M78 66V58Q78 50 88 50Q98 50 98 58V66" fill="none" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" />
+      {papierenTasAchter()}
       <rect x="92" y="46" width="12" height="28" rx="1.4" fill={PAL.white} transform="rotate(8 98 60)" />
       <path d="M95 52H101M95 57H101M95 62H99" stroke={PAL.line} strokeWidth="1.6" strokeLinecap="round" transform="rotate(8 98 60)" />
         </>
       ), over: (
         <>
-      <Shade color={PAL.orangeShade} opacity={1} at={[110, 90, 8, 24]}>
-        <path d="M70 64H106L108 106H68Z" fill={PAL.orange} />
-      </Shade>
-      <Shine d="M75 70L74 96" width={3} opacity={0.5} />
+      {papierenTasVoor()}
         </>
       ) }]} />
       {/* The staff badge on her chest */}
