@@ -153,14 +153,14 @@ export const zlRegelsUnit: RuleUnit = {
           ],
           why: 'De meeste woningcorporaties in Zuid-Limburg bieden hun huizen aan op thuisinlimburg.nl. Inschrijven is gratis. Je moet 18 jaar of ouder zijn en in Nederland mogen wonen. Verleng je inschrijving elk jaar. Wachten duurt vaak lang. Begin dus op tijd.',
         },
-        // ⚖️ check: OVpay in bus en trein van Arriva Limburg ⚖️; dezelfde pas ⚖️; OV-chipkaart kan ook, stopt eind 2027 (arriva.nl, search result 25-12-2026) ⚖️;
+        // ⚖️ check: OVpay in bus en trein van Arriva Limburg ⚖️; dezelfde pas ⚖️; OV-chipkaart kan ook, tot eind 2027 of 2028 (docs/regio-controle.md, 25-12-2026) ⚖️;
         //   over de grens eerst kijken welk kaartje ⚖️ (doc 7.12).
         {
           kind: 'truefalse',
           id: 'rg.zl.r.l.2.tf1',
           statement: 'In de bus en de trein van Arriva in Limburg kun je inchecken met je bankpas.',
           answer: true,
-          why: 'Je kunt in- en uitchecken met je bankpas, je creditcard of je telefoon. Dat heet OVpay. Check in en uit met dezelfde pas of telefoon. Een OV-chipkaart kan nu ook nog. Maar die kaart verdwijnt straks. Reis je in Duitsland of België verder? Kijk dan eerst welk kaartje je nodig hebt.',
+          why: 'Je kunt in- en uitchecken met je bankpas, je creditcard of je telefoon. Dat heet OVpay. Check in en uit met dezelfde pas of telefoon. Een OV-chipkaart kan nu ook nog. Maar die kaart verdwijnt straks. Dan check je in en uit met je bankpas, je telefoon of een OV-pas. Reis je in Duitsland of België verder? Kijk dan eerst welk kaartje je nodig hebt.',
         },
         // ⚖️ check: 9292.nl ⚖️.
         {

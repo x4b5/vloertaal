@@ -271,8 +271,10 @@ sites niet toe. De datums in `checked` zijn daarom niet veranderd. Wat opviel:
 - **Grensarbeid:** ook een spreekuur in Sittard (agenda van grenzinfo.eu, september 2026). Les ZL.3 aangepast.
 - **WW voor grensarbeiders:** Verordening (EU) 2026/2359 legt de uitkering bij het werkland, na 22 weken
   werk daar. Ingang volgens taxlive.nl 2 november 2028; niet in de wettekst zelf gelezen. De les klopt tot die tijd.
-- **OV-chipkaart:** stopt volgens de planning eind 2027 (zoekresultaat arriva.nl; de site zelf geeft een
-  toegangsfout). Les ZL.2 zegt nu dat de kaart straks verdwijnt (zonder jaartal).
+- **OV-chipkaart:** de einddatum staat niet vast. De Kamerbrief van maart 2026 (Kamerstuk 23645, nr. 881) en
+  Arriva noemen eind 2027; hetbericht.nl schrijft (november 2026) dat de staatssecretaris nu 2028 verwacht. Dat
+  antwoord zelf is niet gevonden. arriva.nl geeft een toegangsfout. Les ZL.2 zegt zonder jaartal dat de kaart
+  straks verdwijnt, en dat je dan in- en uitcheckt met je bankpas, je telefoon of een OV-pas (wens van Xavier).
 - **Thuis in Limburg:** op de site zelf gelezen: gratis, vanaf 18 jaar, met de Nederlandse nationaliteit of
   een geldige verblijfsvergunning, hulp aan de balie van de corporaties, 18 corporaties. "Elk jaar
   verlengen" staat alleen in zoekresultaten van corporaties.
