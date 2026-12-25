@@ -15,7 +15,7 @@ const isPapier = (hex: string): boolean => [1, 3, 5].reduce((sum, i) => sum + pa
 /** The side of the slab: its own shape, step by step further back, in its shade colour. */
 function addDepth(g: SVGGElement, { n, dx, dy, diep }: Plaat): void {
   const slab = g.querySelectorAll('[fill]')[n];
-  const hex = slab && plain(slab);
+  const hex = slab && ((slab as SVGElement).dataset.kant ?? plain(slab));
   if (!hex || !HEX.test(hex)) return;
   const papier = !diep && isPapier(hex);
   const dik = diep ? 13 : Number((slab as SVGElement).dataset.dik ?? (papier ? 1.3 : 7));
@@ -89,31 +89,73 @@ function witteRand(g: SVGGElement): void {
 const RUG = new Set(['#d6dee3', '#cfd8de', '#8a96a0', '#9aa5ab']);
 const INKT = new Set(['#9aa5ab', '#cfd8de']);
 const getal = (el: Element, k: string): number => Number(el.getAttribute(k) ?? 0);
+/** The same shape drawn again right in front of `el` (a drawing gives a thing its depth with a darker copy behind it). */
+function voorkant(el: Element): Element | undefined {
+  const next = el.nextElementSibling;
+  const voor = next?.matches(`${el.tagName}[fill]`) ? next : [...(next?.querySelectorAll(`${el.tagName}[fill]`) ?? [])].find((r) => !r.closest('mask, clipPath, defs'));
+  if (!voor || voor.hasAttribute('transform') || !/^(translate\([-\d. ]+\))?$/.test(el.getAttribute('transform') ?? '')) return undefined;
+  if (el.tagName === 'path') return el.hasAttribute('transform') && el.getAttribute('d') === voor.getAttribute('d') ? voor : undefined;
+  const ver = (k: string) => Math.abs(getal(el, k) - getal(voor, k));
+  return ver('width') + ver('height') === 0 && ver('x') <= 4 && ver('y') <= 5 ? voor : undefined;
+}
+/** Puts the copy behind it this far to the side and down. */
+function achterlangs(el: Element, voor: Element, dx: number, dy: number): void {
+  if (el.tagName === 'path') return el.setAttribute('transform', `translate(${dx} ${dy})`);
+  el.removeAttribute('transform');
+  el.setAttribute('x', String(getal(voor, 'x') + dx));
+  el.setAttribute('y', String(getal(voor, 'y') + dy));
+}
+
+/** A phone: a thin metal edge and the screen almost up to it. The drawings give it a thick dark frame. */
+function toestel(g: SVGGElement): void {
+  for (const voor of g.querySelectorAll('rect[fill="#3c4a56"]')) {
+    const [w, h] = [getal(voor, 'width'), getal(voor, 'height')];
+    if (voor.closest('.echt, mask, clipPath, defs') || Math.max(h / w, w / h) < 1.2 || Math.max(h / w, w / h) > 2.4 || Math.min(w, h) < 16 || getal(voor, 'rx') < 3.5 || getal(voor, 'rx') > Math.min(w, h) * 0.22) continue;
+    // Inside a `Shade` it is drawn twice, with the shade over it
+    const inShade = voor.previousElementSibling?.tagName === 'mask';
+    const groep = inShade ? voor.parentElement! : voor;
+    const scherm = groep.nextElementSibling;
+    if (!scherm?.matches('rect[fill]') || getal(scherm, 'width') < w * 0.6 || getal(scherm, 'height') < h * 0.6) continue;
+    const kort = Math.min(w, h);
+    const [x, y, r] = [getal(voor, 'x'), getal(voor, 'y'), Math.min(kort * 0.15, getal(voor, 'rx') * 1.2)];
+    const zet = (e: Element, m: Record<string, number | string>) => { for (const [k, v] of Object.entries(m)) e.setAttribute(k, String(v)); };
+    const el = groep.previousElementSibling;
+    if (el?.matches('rect[fill="#26313a"]') && voorkant(el) === voor) {
+      zet(el, { fill: '#8a96a0', rx: r, 'data-dik': 3 });
+      achterlangs(el, voor, 0.9, 0.5);
+    }
+    zet(voor, { 'data-dik': 3, 'data-kant': '#8a96a0', fill: '#12171c', rx: r, stroke: '#8a96a0', 'stroke-width': kort * 0.02 });
+    zet(scherm, { x: x + kort * 0.05, y: y + kort * 0.05, width: w - kort * 0.1, height: h - kort * 0.1, rx: r * 0.72 });
+    if (inShade) groep.querySelector(':scope > ellipse')?.remove();
+  }
+}
+
 /**
  * Paper: a sheet has sharp corners and is thin, and what is printed on it reads as words, not as grey bars.
  * The drawings put a sheet as two rounded blocks above each other, with thick lines on it.
  */
 function papier(g: SVGGElement): void {
-  for (const el of g.querySelectorAll('rect[fill]')) {
-    const voor = el.nextElementSibling?.matches('rect[fill]') ? el.nextElementSibling : [...(el.nextElementSibling?.querySelectorAll('rect[fill]') ?? [])].find((r) => !r.closest('mask, clipPath, defs'));
-    if (!voor || !RUG.has(plain(el)) || !isPapier(plain(voor)) || el.closest('.echt, .pic-ground')) continue;
-    const [w, h] = [getal(el, 'width'), getal(el, 'height')];
-    const [dx, dy] = [getal(el, 'x') - getal(voor, 'x'), getal(el, 'y') - getal(voor, 'y')];
-    if (w !== getal(voor, 'width') || h !== getal(voor, 'height') || h < 13 || w < 13 || dx > 3 || dy > 5 || getal(voor, 'rx') > 6.5) continue;
-    el.setAttribute('x', String(getal(voor, 'x') + 0.8));
-    el.setAttribute('y', String(getal(voor, 'y') + 1.1));
+  for (const el of g.querySelectorAll('rect[fill], path[fill]')) {
+    const voor = voorkant(el);
+    // Steel all the way through is the side of a thing (a boiler), half see-through the shadow of a sheet
+    if (!voor || !RUG.has(plain(el)) || (plain(el) === '#8a96a0' && !el.hasAttribute('opacity') && !el.hasAttribute('data-dik')) || !isPapier(plain(voor)) || el.closest('.echt, .pic-ground')) continue;
+    if (el.tagName === 'rect') {
+      if (getal(el, 'height') < 13 || getal(el, 'width') < 13 || getal(voor, 'rx') > 6.5) continue;
+      for (const r of [el, voor]) r.setAttribute('rx', '.8');
+    }
+    achterlangs(el, voor, 0.8, 1.1);
     el.setAttribute('fill', '#b9c3ca');
     el.setAttribute('data-dik', '.9');
     el.removeAttribute('opacity');
-    for (const r of [el, voor]) r.setAttribute('rx', '.8');
   }
   let regel = 0;
   for (const el of g.querySelectorAll('path[stroke]')) {
     const d = el.getAttribute('d') ?? '';
     const dik = getal(el, 'stroke-width');
     if (!INKT.has(plain(el, 'stroke')) || dik < 1.2 || dik > 3.4 || el.hasAttribute('stroke-dasharray') || el.closest('.echt') || !/^(M[-\d.]+ [-\d.]+[Hh][-\d.]+)+$/.test(d)) continue;
-    // Each line gets its own row of words
+    // Each line gets its own row of words; a line right across the drawing is the floor or an edge
     const delen = d.match(/M[^M]+/g)!;
+    if (delen.some((deel) => Number(/H([-\d.]+)/.exec(deel)?.[1] ?? 0) - Number(/M([-\d.]+)/.exec(deel)![1]) > 82)) continue;
     delen.forEach((deel, i) => {
       const lijn = i ? (el.cloneNode() as SVGElement) : el;
       lijn.setAttribute('d', deel);
@@ -125,6 +167,7 @@ function papier(g: SVGGElement): void {
 
 zetMeer((g, slab) => {
   papier(g);
+  toestel(g);
   if (slab) addDepth(g, slab);
   for (const el of g.querySelectorAll<SVGGraphicsElement>('[fill]')) {
     if (el.closest('.pic-side, .echt, clipPath, mask, defs')) continue;

@@ -277,13 +277,9 @@ export default {
   // dark card (docs/tekenstijl.md, 5 December 2026).
   'w.uitzetten': () => (
     <g>
-      <g fill="none" stroke={PAL.steelDark} strokeWidth="4.4">
-        <rect x={20.5} y={13} width={60} height={98} rx="8" />
-        <rect x={18} y={10} width={60} height={98} rx="8" />
-      </g>
       <Telefoon x={18} y={10} w={60} h={98} screen={PAL.sky}>
         <Move kind="show" once>
-          <rect x={22} y={17} width={52} height={84} rx="4" fill={PAL.slateDark} />
+          <rect x={21} y={13} width={54} height={92} rx="6" fill={PAL.slateDark} />
           <path d="M38.8 46A15 15 0 1 0 57.2 46" fill="none" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
           <path d="M48 38V58" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />
         </Move>
@@ -387,9 +383,9 @@ export default {
       {/* The three phones first: on the intro card they come out from behind the first one */}
       {([[94, 14], [100, 50], [94, 86]] as Pt[]).map(([x, y], i) => (
         <Move key={i} kind="from" dx={-52} dy={(50 - y) * 0.7} once>
-          <rect x={x - 11} y={y - 1} width={22} height={34} rx="4" fill={PAL.slateDark} />
-          <rect x={x - 12} y={y - 3} width={22} height={34} rx="4" fill={PAL.slate} />
-          <MiniPhoto x={x - 9} y={y + 4} w={16} h={14} />
+          <Telefoon x={x - 11} y={y - 5} w={21} h={38}>
+            <MiniPhoto x={x - 9.4} y={y + 4} w={18} h={15} />
+          </Telefoon>
         </Move>
       ))}
       <Telefoon x={10} y={30} w={40} h={68}>
