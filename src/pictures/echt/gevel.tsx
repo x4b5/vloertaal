@@ -27,3 +27,11 @@ export const gevel = teken('gevel', (p) => {
   // Windows and lamps beside it
   for (const x of [52, 392]) { p.p(blok(x - 3, 132, 42, 66, 1), '#f3f1ea').p(blok(x, 135, 36, 56), p.lin(x, 135, x + 36, 191, [0, '#cfe9f6'], [0.5, '#7fb4cf'], [1, '#3e6e88'])).p(`M${x} 180L${x + 28} 135H${x + 36}L${x} 191Z`, '#ffffff', { o: 0.4 }).p(blok(x + 16, 135, 4, 56), '#f3f1ea').p(blok(x - 6, 196, 48, 7), '#d9d4c8').p(blok(x - 6, 203, 48, 4), '#3a140a', { o: 0.4 }); }
 });
+
+/** A long bench of a changing room, its seat at y 352. */
+export const kleedbank = teken('kleedbank', (p) => {
+  p.grond(240, 436, 204, 14, 0.35);
+  for (const x of [66, 384]) p.p(`M${x} 374H${x + 30}V434H${x}Z`, '#59656d').p(`M${x + 5} 380H${x + 25}V434H${x + 19}V390H${x + 11}V434H${x + 5}Z`, '#22292e').p(`M${x} 374H${x + 4}V434H${x}Z`, '#c3ced4');
+  for (let i = 0; i < 3; i++) { const [y, o] = [340 + i * 11, i * 8]; p.p(`M${34 - o} ${y}H${446 + o}L${449 + o} ${y + 9}H${31 - o}Z`, p.lin(0, y, 0, y + 9, [0, '#edc892'], [1, '#cf9c5e'])); }
+  p.p('M15 371H465V384H15Z', p.lin(0, 371, 0, 384, [0, '#c08a4c'], [1, '#7a4a1f']));
+});

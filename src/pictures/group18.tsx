@@ -1,5 +1,4 @@
-import { gevel } from './echt/gevel';
-import { kleedbank } from './echt/laatste';
+import { gevel, kleedbank } from './echt/gevel';
 import { fabriekBlauw, fabriekGroen } from './echt/eerste';
 import { kantine } from './echt/kantine';
 import { Fingers } from './samen';

@@ -161,11 +161,3 @@ export const merkhout = teken('merkhout', (p) => {
   const [x, y] = r(294, -20, 64); p.p(`M${x - 11} ${y}V${y - 13}H${x + 11}V${y}C${x + 11} ${y + 8} ${x - 11} ${y + 8} ${x - 11} ${y}Z`, p.lin(x - 11, 0, x + 11, 0, [0, '#8a5a0c'], [0.35, '#ffe59a'], [1, '#7a4e08'])).e(x, y - 13, 11, 6, '#f0c860');
   const [a, c] = r(268, 76, 47); p.e(a, c, 6, 4, '#39434a').e(a - 1, c - 1, 4, 2.6, '#ffffff');
 });
-
-/** A long bench of a changing room, its seat at y 352. */
-export const kleedbank = teken('kleedbank', (p) => {
-  p.grond(240, 436, 204, 14, 0.35);
-  for (const x of [66, 384]) p.p(`M${x} 374H${x + 30}V434H${x}Z`, '#59656d').p(`M${x + 5} 380H${x + 25}V434H${x + 19}V390H${x + 11}V434H${x + 5}Z`, '#22292e').p(`M${x} 374H${x + 4}V434H${x}Z`, '#c3ced4');
-  for (let i = 0; i < 3; i++) { const [y, o] = [340 + i * 11, i * 8]; p.p(`M${34 - o} ${y}H${446 + o}L${449 + o} ${y + 9}H${31 - o}Z`, p.lin(0, y, 0, y + 9, [0, '#edc892'], [1, '#cf9c5e'])); }
-  p.p('M15 371H465V384H15Z', p.lin(0, 371, 0, 384, [0, '#c08a4c'], [1, '#7a4a1f']));
-});
