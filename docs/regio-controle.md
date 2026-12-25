@@ -258,3 +258,29 @@ Terugzetten zodra de sites werken (eerst lezen, dan `source: 'official'` met de 
 | naam | Adelante (Hoensbroek en andere plekken) | De Domijnen: bibliotheek Sittard en Geleen |
 | wanneer | Revalidatie na een ongeluk of een ziekte, of met een beperking. Ook hulp om weer te gaan werken. Alleen met een verwijzing van je arts. | Bibliotheek in Sittard, Geleen, Born, Beek en Stein. Hulp bij Nederlands: het Taalhuis in de bibliotheek in Sittard. |
 | site | https://www.adelante-zorggroep.nl | https://www.dedomijnen.nl |
+
+## Vijfde ronde: 25 december 2026
+
+Gelezen op de site zelf (rijksoverheid.nl, uwv.nl, normeringarbeid.nl): de verhuistermijn (4 weken ervoor
+tot 5 dagen erna), carnaval staat niet op de lijst van feestdagen, schuldhulp van de gemeente is gratis,
+WW aanvragen via Mijn UWV, het register van het SNA-keurmerk. Dat klopt allemaal.
+
+De andere organisaties zijn alleen via zoekresultaten bekeken: het netwerk van deze omgeving laat hun
+sites niet toe. De datums in `checked` zijn daarom niet veranderd. Wat opviel:
+
+- **Grensarbeid:** ook een spreekuur in Sittard (agenda van grenzinfo.eu, september 2026). Les ZL.3 aangepast.
+- **WW voor grensarbeiders:** Verordening (EU) 2026/2359 legt de uitkering bij het werkland, na 22 weken
+  werk daar. Ingang volgens taxlive.nl 2 november 2028; niet in de wettekst zelf gelezen. De les klopt tot die tijd.
+- **OV-chipkaart:** stopt volgens de planning eind 2027 (zoekresultaat arriva.nl; de site zelf geeft een
+  toegangsfout). Les ZL.2 zegt nu dat de kaart straks verdwijnt (zonder jaartal).
+- **Thuis in Limburg:** op de site zelf gelezen: gratis, vanaf 18 jaar, met de Nederlandse nationaliteit of
+  een geldige verblijfsvergunning, hulp aan de balie van de corporaties, 18 corporaties. "Elk jaar
+  verlengen" staat alleen in zoekresultaten van corporaties.
+- **Kredietbank Limburg:** vidar.nl noemt open inloop in Parkstad, de Kredietbank zelf zegt daar "op
+  afspraak". De regel volgt de Kredietbank.
+- **Adelante** heeft een nieuwe site: adelantegroep.nl. De regel kan terug zodra die gelezen is.
+- **De Domijnen:** de bibliotheek heeft een eigen site, bibliotheekdedomijnen.nl. dedomijnen.nl geeft nog fout 500.
+- **Maastricht-Heuvelland:** het nieuwe sociaal ontwikkelbedrijf (Annex, MTB, Podium24) zou op 1 januari
+  2027 (deels) starten. Daarna de rij "werk" opnieuw bekijken.
+- **Alcander:** in 2025 schreef de gemeente Heerlen dat de subsidie stopt en het werk wordt aanbesteed. Geen
+  uitkomst gevonden.
