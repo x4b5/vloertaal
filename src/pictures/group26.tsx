@@ -1,3 +1,4 @@
+import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
 import type { JSX } from 'react';
 import { Arrow, Cross, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
@@ -83,7 +84,7 @@ function BellyView() {
       <Ground cx={58} cy={107} rx={34} ry={3.6} />
       <Pose who="jada" x={52} y={60} s={1.08} lean={14} tilt={4} emotion="pain"
         near={[[5, 21], [1, 40]]} far={[[1, 21], [-5, 40]]}
-        nearArm={[[0, -13], [8.4, -7]]} farArm={[[6, -14], [11, -10]]} />
+        nearArm={[[-5, -12], [5, -6]]} farArm={[[8, -13], [8, -8]]} />
       {/* Where it hurts */}
       <Motion x={74} y={52} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
     </g>
@@ -151,24 +152,7 @@ export default {
   ),
 
   // "de kabel": the cable — an orange cable rolled up in a coil, two ends with bare copper wires
-  'w.kabel': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={40} ry={4.5} />
-      {/* One end out of the back of the coil, up and over */}
-      <path d="M86 40Q100 26 98 14" fill="none" stroke={PAL.orangeShade} strokeWidth="8" strokeLinecap="round" />
-      <path d="M96 13L94 6M100 13L102 6" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      {/* The coil: loops one behind the other */}
-      <ellipse cx="54" cy="64" rx="38" ry="32" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="57" cy="66" rx="34" ry="28" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <ellipse cx="60" cy="68" rx="30" ry="25" fill="none" stroke={PAL.orangeShade} strokeWidth="8" />
-      <ellipse cx="63" cy="70" rx="26" ry="22" fill="none" stroke={PAL.orange} strokeWidth="8" />
-      <Shine d="M30 48Q38 38 52 35" opacity={0.55} />
-      {/* The other end out of the front, to the floor */}
-      <path d="M86 84Q100 98 112 96" fill="none" stroke={PAL.orange} strokeWidth="8" strokeLinecap="round" />
-      <rect x="110" y="93" width="4" height="6" rx="1" fill={PAL.slate} />
-      <path d="M112 93L117 90M113 97L118 99" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
+  'w.kabel': kabel,
 
   // "de stroom": the power, electricity — a big yellow lightning bolt
   'w.stroom': () => (

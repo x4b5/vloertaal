@@ -1,3 +1,4 @@
+import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Calendar, Cross, CurveArrow, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, Figure } from './bust';
@@ -248,23 +249,7 @@ export default {
 
   // "het gat": the hole — a deep hole dug in the ground on the building site, red-and-white
   // tape behind it
-  'w.gat': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The heap of dug-out earth with the shovel in it */}
-      <path d="M99 52L104 13" stroke={PAL.wood} strokeWidth="4.6" />
-      <path d="M97.6 12H110.4" stroke={PAL.ink} strokeWidth="5" />
-      <path d="M78 58Q84 38 97 37Q112 40 115 58Z" fill={PAL.cardDark} />
-      <path d="M97 37Q112 40 115 58H102Q106 46 97 37Z" fill={PAL.brown} />
-      {/* The ground, cut through, with the deep hole in it */}
-      <path d="M4 56H116V108H4Z" fill={PAL.wood} />
-      <path d="M22 56H74Q74 78 70 96Q48 102 26 96Q22 78 22 56Z" fill={PAL.ink} />
-      <path d="M22 56H31Q30 78 34 97.6L26 96Q22 78 22 56Z" fill={PAL.brown} />
-      <path d="M4 56H22M74 56H116" stroke={PAL.green} strokeWidth="7" />
-      <path d="M9 72H14M82 70H88M98 80H105M84 92H90M10 94H16M104 98H109" stroke={PAL.woodShade} strokeWidth="3.4" />
-      {/* Into the hole */}
-      <Arrow from={[48, 14]} to={[48, 46]} color={PAL.sky} width={7} head={12} />
-    </g>
-  ),
+  'w.gat': gat,
 
   // "afkeuren": to reject — Amina's hand takes a product off the line: it gets a red cross and
   // goes into the red crate for rejects (no thumbs down: a neutral cross and a crate)

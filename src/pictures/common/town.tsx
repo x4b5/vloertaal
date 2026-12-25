@@ -1,3 +1,4 @@
+import { zout } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
@@ -205,17 +206,7 @@ export default {
     </g>
   ),
   // "het zout": the salt shaker, grains fall out.
-  'w.zout': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="rotate(-128 58 46)">
-        <path d="M40 26H76L82 82Q82 88 76 88H40Q34 88 34 82Z" fill={PAL.white} stroke={PAL.line} strokeWidth="2" /><path d="M66 26H76L82 82Q82 88 76 88H66Z" fill={PAL.paperShade} />
-        <path d="M37 52H79L82 82Q82 88 76 88H40Q34 88 34 82Z" fill={PAL.mist} />
-        <path d="M40 28Q40 6 58 6T76 28Z" fill={PAL.steel} /><circle cx="50" cy="15" r="2" fill={PAL.slateDark} /><circle cx="58" cy="12" r="2" fill={PAL.slateDark} /><circle cx="66" cy="15" r="2" fill={PAL.slateDark} />
-      </g>
-      {[[20, 76], [28, 82], [16, 88], [24, 93], [33, 90], [20, 100], [30, 101], [38, 99], [12, 98]].map(([x, y]) => <rect key={`${x}${y}`} x={x} y={y} width="3.6" height="3.6" fill={PAL.white} stroke={PAL.line} strokeWidth="1" />)}
-      <path d="M8 110Q24 100 46 110Z" fill={PAL.white} stroke={PAL.line} strokeWidth="1.4" />
-    </g>
-  ),
+  'w.zout': zout,
   // "de lunch": a sandwich, an apple and a glass at noon.
   'w.lunch': () => (
     <g strokeLinejoin="round" strokeLinecap="round">

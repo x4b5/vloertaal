@@ -94,10 +94,10 @@ export default {
   'w.verhuurder': () => (
     <g>
       <Bust who="henk" x={60} y={118} scale={0.76} expr="neutral" bold reach={[
-        { side: 'l', pose: 'side', x: 31, y: 93, rotate: -66, scale: 0.54, elbow: [38, 112] },
-        { side: 'r', pose: 'side', x: 89, y: 93, rotate: 66, mirror: true, scale: 0.54, elbow: [82, 112] },
+        { side: 'l', pose: 'side', x: 22, y: 90, rotate: -62, scale: 0.54, elbow: [33, 111] },
+        { side: 'r', pose: 'side', x: 98, y: 90, rotate: 62, mirror: true, scale: 0.54, elbow: [87, 111] },
       ]} />
-      <House x={21} y={81} w={34} />
+      <House x={18} y={82} w={34} />
       <Coin x={100} y={73} r={8} /><Coin x={92} y={60} r={8} /><Coin x={105} y={56} r={8} />
       <Arrow from={[98, 18]} to={[98, 44]} color={PAL.ok} width={6} head={11} />
     </g>

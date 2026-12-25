@@ -1,3 +1,8 @@
+import { tand } from '../echt/huisraad';
+import { vuil } from '../echt/huisraad';
+import { klein } from '../echt/huisraad';
+import { dun } from '../echt/huisraad';
+import { dik } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
@@ -170,13 +175,7 @@ export default {
     </Uitsnede>
   ),
   // "de tand": one big tooth.
-  'w.tand': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M28 40Q26 18 46 18Q54 18 60 22Q66 18 74 18Q94 18 92 40Q90 56 84 66Q82 74 80 90Q78 104 72 102Q67 100 66 86Q65 74 60 74T54 86Q53 100 48 102Q42 104 40 90Q38 74 36 66Q30 56 28 40Z" fill={PAL.white} stroke={PAL.line} strokeWidth="2.4" />
-      <path d="M80 20Q94 22 92 40Q90 56 84 66Q82 74 80 90Q78 104 72 102Q76 84 78 68Q86 40 80 20Z" fill={PAL.mist} />
-      <path d="M38 34Q38 27 46 27" fill="none" stroke={PAL.ice} strokeWidth="4" />
-    </g>
-  ),
+  'w.tand': tand,
   // "het been": the leg, pointed out from the hip to the ankle.
   'w.been': () => (
     <Legs skin={SKIN.amina}>
@@ -224,40 +223,12 @@ export default {
     </g>
   ),
   // "klein" (memory picture): a small box beside a big one, the arrow at the small one.
-  'w.klein': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M44 26H112V104H44Z" fill={PAL.mist} /><path d="M98 26H112V104H98Z" fill={PAL.line} opacity=".6" />
-      <path d="M10 82H32V104H10Z" fill={PAL.orange} /><path d="M26 82H32V104H26Z" fill={PAL.orangeShade} />
-      <path d="M21 48V70M13 62L21 71L29 62" fill="none" stroke={PAL.sky} strokeWidth="6" />
-    </g>
-  ),
+  'w.klein': klein,
   // "vuil": a shirt full of mud.
-  'w.vuil': () => (
-    <g strokeLinejoin="round">
-      <path d="M42 16Q60 30 78 16L112 36L100 60L86 53V106H34V53L20 60L8 36Z" fill={PAL.white} stroke={PAL.line} strokeWidth="2" />
-      <path d="M78 16L112 36L100 60L86 53V106H76V24Z" fill={PAL.paperShade} />
-      <path d="M44 48Q52 40 58 48Q68 44 68 54Q74 62 64 64Q58 72 50 66Q38 66 42 56Q38 50 44 48ZM62 82Q70 76 76 82Q84 84 78 92Q72 100 64 94Q54 92 62 82ZM22 40Q28 36 31 42Q32 49 25 48Q18 46 22 40ZM44 86Q50 84 50 90Q46 96 42 92Z" fill={PAL.brown} />
-      <circle cx="78" cy="68" r="3" fill={PAL.brown} /><circle cx="46" cy="76" r="2.4" fill={PAL.brown} /><circle cx="96" cy="44" r="3.4" fill={PAL.brown} />
-    </g>
-  ),
+  'w.vuil': vuil,
   // "dik" and "dun" (memory pictures): a thick and a thin book, the arrows measure it.
-  'w.dik': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={100} rx={44} ry={4} />
-      <path d="M12 34H84V98H18Q12 98 12 92Z" fill={PAL.red} /><path d="M20 42H84V90H20Z" fill={PAL.paper} />
-      <path d="M22 50H84M22 58H84M22 66H84M22 74H84M22 82H84" stroke={PAL.mist} strokeWidth="2" />
-      <path d="M12 34H86V42H20V90H86V98H18Q12 98 12 92Z" fill={PAL.red} /><path d="M12 60V92Q12 98 18 98H86V90H20V60Z" fill={PAL.redShade} />
-      <path d="M102 38V94M95 45L102 37L109 45M95 87L102 95L109 87" fill="none" stroke={PAL.sky} strokeWidth="5" />
-    </g>
-  ),
-  'w.dun': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={84} rx={44} ry={4} />
-      <path d="M12 70H86V82H16Q12 82 12 78Z" fill={PAL.blue} /><path d="M20 74H86V78H20Z" fill={PAL.white} /><path d="M12 78H86V82H16Q12 82 12 78Z" fill={PAL.blueShade} />
-      <path d="M102 40V62M95 55L102 63L109 55M102 112V90M95 97L102 89L109 97" fill="none" stroke={PAL.sky} strokeWidth="5" />
-    </g>
-  ),
+  'w.dik': dik,
+  'w.dun': dun,
 
   // The colours: the same splash of paint as the other colours.
   'w.wit': () => <Verfplas kleur="#ffffff" />,

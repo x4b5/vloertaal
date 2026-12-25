@@ -1,3 +1,4 @@
+import { deken } from '../echt/huisraad';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Arrow, Ground, Motion, PAL } from '../kit';
@@ -135,17 +136,7 @@ export default {
   ),
 
   // "de deken": the blanket — a thick woollen checked blanket, folded, with its fringe hanging down.
-  'w.deken': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={50} ry={4} />
-      {[84, 64].map((y) => (
-        <g key={y}><path d={`M16 ${y}H98Q110 ${y} 110 ${y + 10}T98 ${y + 20}H16Z`} fill={PAL.blueShade} /><path d={`M16 ${y}H98Q106 ${y} 108 ${y + 6}H16Z`} fill={PAL.blue} /><path d={`M16 ${y + 13}H102`} stroke={PAL.navy} strokeWidth="2" /></g>
-      ))}
-      <path d="M16 32H98Q110 32 110 44Q110 64 98 64H16Z" fill={PAL.blue} /><path d="M98 32Q110 32 110 44Q110 64 98 64H92V32Z" fill={PAL.blueShade} />
-      <path d="M30 32V64M50 32V64M70 32V64M16 42H108M16 54H108" stroke={PAL.yellowLight} strokeWidth="3.4" /><path d="M39 32V64M60 32V64M81 32V64M16 48H109" stroke={PAL.white} strokeWidth="1.6" />
-      <path d="M16 34H9M16 41H8M16 48H9M16 55H8M16 62H9" stroke={PAL.yellowLight} strokeWidth="2.6" />
-    </g>
-  ),
+  'w.deken': deken,
 
   // "houdbaar": that keeps for a long time (memory picture) — tins on a shelf, and one calendar leaf after
   // the other with a green tick: next year it is still good.
