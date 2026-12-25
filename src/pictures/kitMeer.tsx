@@ -228,7 +228,7 @@ export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', naar, za
  * Style B: a slim case round a big dial, twelve hour marks (only the four main ones on a small
  * clock) and tapered hands, like a real wall clock.
  */
-export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = PAL.sky, rimShade = PAL.skyShade, bells = false, face, ran }: {
+export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = '#4d5a63', rimShade = '#1d262c', bells = false, face, ran }: {
   cx?: number; cy?: number; r?: number; hour?: number; minute?: number; rim?: string; rimShade?: string; bells?: boolean; face?: ReactNode; ran?: number;
 }) {
   /** A tapered hand from the centre, `len` long, `w` wide at the hub (a little tail behind it). */
@@ -244,8 +244,8 @@ export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = 
   const marks = Array.from({ length: n }, (_, i) => {
     const main = n === 4 || i % 3 === 0;
     const a = (i / n) * 2 * Math.PI;
-    const r0 = r * (main ? 0.66 : 0.72);
-    return { d: `M${r1(cx + Math.cos(a) * r0)} ${r1(cy + Math.sin(a) * r0)}L${r1(cx + Math.cos(a) * r * 0.78)} ${r1(cy + Math.sin(a) * r * 0.78)}`, main };
+    const r0 = r * (main ? 0.7 : 0.76);
+    return { d: `M${r1(cx + Math.cos(a) * r0)} ${r1(cy + Math.sin(a) * r0)}L${r1(cx + Math.cos(a) * r * 0.83)} ${r1(cy + Math.sin(a) * r * 0.83)}`, main };
   });
   return (
     <g>
@@ -260,21 +260,27 @@ export function Clock({ cx = 60, cy = 60, r = 36, hour = 10, minute = 10, rim = 
       <Shade color={rimShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
         <circle cx={cx} cy={cy} r={r} fill={rim} />
       </Shade>
+      {/* The bevel of the rim, lit at the top left; the dial lies a little deeper, in its shade */}
+      <circle cx={cx} cy={cy} r={r * 0.96} fill="none" stroke="#fff" strokeWidth={r * 0.025} opacity=".4" />
+      <circle cx={cx} cy={cy} r={r * 0.91} fill={rimShade} />
       <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.12, cy, r * 0.55, r * 1.2]}>
-        <circle cx={cx} cy={cy} r={r * 0.87} fill={PAL.white} />
+        <circle cx={cx} cy={cy} r={r * 0.89} fill="#fdfcf8" />
       </Shade>
+      <path d={`M${r1(cx - r * 0.89)} ${r1(cy)}A${r1(r * 0.89)} ${r1(r * 0.89)} 0 0 1 ${r1(cx + r * 0.63)} ${r1(cy - r * 0.63)}A${r1(r * 0.98)} ${r1(r * 0.98)} 0 0 0 ${r1(cx - r * 0.89)} ${r1(cy)}Z`} fill={PAL.slateDark} opacity=".22" />
+      {r >= 26 && <circle className="pic-fine" cx={cx} cy={cy} r={r1(r * 0.81)} fill="none" stroke={PAL.steel} strokeWidth={r1(r * 0.045)} strokeDasharray={`.7 ${((r1(r * 0.81) * Math.PI * 2) / 60 - 0.7).toFixed(3)}`} strokeDashoffset=".35" />}
       {face}
-      <path d={marks.filter((m) => m.main).map((m) => m.d).join('')} stroke={PAL.steelDark} strokeWidth={Math.max(2, r * 0.065)} strokeLinecap="round" />
-      {marks.some((m) => !m.main) && <path d={marks.filter((m) => !m.main).map((m) => m.d).join('')} stroke={PAL.line} strokeWidth={Math.max(1.2, r * 0.035)} strokeLinecap="round" />}
+      <path d={marks.filter((m) => m.main).map((m) => m.d).join('')} stroke={PAL.steelDark} strokeWidth={Math.max(2, r * 0.062)} />
+      {marks.some((m) => !m.main) && <path d={marks.filter((m) => !m.main).map((m) => m.d).join('')} stroke={PAL.line} strokeWidth={Math.max(1.2, r * 0.04)} />}
       {[
-        [((hour % 12) + minute / 60) / 12, r * 0.46, Math.max(3.2, r * 0.13), (ran ?? 0) / 2],
-        [minute / 60, r * 0.68, Math.max(2.6, r * 0.09), (ran ?? 0) * 6],
+        [((hour % 12) + minute / 60) / 12, r * 0.48, Math.max(3, r * 0.115), (ran ?? 0) / 2],
+        [minute / 60, r * 0.74, Math.max(2.4, r * 0.08), (ran ?? 0) * 6],
       ].map(([turns, len, width, back], i) => {
-        const path = <path key={i} d={hand(turns, len, width)} fill={PAL.ink} stroke={PAL.ink} strokeWidth="1" strokeLinejoin="round" />;
+        const path = <path key={i} d={hand(turns, len, width)} fill={PAL.ink} stroke={PAL.ink} strokeWidth=".6" strokeLinejoin="round" />;
         return ran ? <Move key={i} kind="turn" turn={-back} at={[cx, cy]}>{path}</Move> : path;
       })}
-      <circle cx={cx} cy={cy} r={Math.max(2.2, r * 0.07)} fill={PAL.red} />
-      <Shine d={`M${cx - r * 0.74} ${cy - r * 0.3}A${r * 0.8} ${r * 0.8} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.74}`} width={Math.max(2.2, r * 0.07)} opacity={0.45} />
+      <circle cx={cx} cy={cy} r={Math.max(2, r * 0.075)} fill={PAL.ink} />
+      <circle cx={cx - r * 0.012} cy={cy - r * 0.012} r={Math.max(0.9, r * 0.035)} fill={PAL.steel} />
+      <Shine d={`M${cx - r * 0.74} ${cy - r * 0.3}A${r * 0.8} ${r * 0.8} 0 0 1 ${cx - r * 0.3} ${cy - r * 0.74}`} width={Math.max(1.8, r * 0.05)} opacity={0.4} />
     </g>
   );
 }

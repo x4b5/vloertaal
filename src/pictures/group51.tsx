@@ -1,3 +1,4 @@
+import { horlogeArm } from './echt/horloge';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
@@ -136,15 +137,8 @@ export default {
   // "de tijd": the time — a watch on a wrist (the time you have; no wall clock, no time of day).
   'w.tijd': () => (
     <g>
-      <Shade color={SKIN.amina[1]} opacity={1} at={[60, 96, 80, 16]}>
-        <rect x="-6" y="46" width="132" height="40" fill={SKIN.amina[0]} />
-      </Shade>
-      <rect x="-6" y="42" width="30" height="48" rx="3" fill={PAL.blue} />
-      <rect x="18" y="41" width="8" height="50" rx="2" fill={PAL.blueShade} />
-      <rect x="48" y="40" width="30" height="52" rx="4" fill={PAL.slate} />
-      <rect x="68" y="40" width="10" height="52" rx="4" fill={PAL.slateDark} />
-      <rect x="86" y="62" width="7" height="8" rx="2" fill={PAL.yellowShade} />
-      <Clock cx={63} cy={66} r={27} hour={10} minute={10} rim={PAL.yellow} rimShade={PAL.yellowShade} />
+      {horlogeArm()}
+      <Clock cx={63} cy={66} r={27} hour={10} minute={10} rim="#b7c2c9" rimShade="#6d7a82" />
     </g>
   ),
 

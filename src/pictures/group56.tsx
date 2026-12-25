@@ -1,5 +1,6 @@
+import { kwastje, vaatje } from './echt/plaatsen';
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Move, PAL, Shade, Shine } from './kit';
 import { kwast } from './echt/spullen';
 
 /**
@@ -171,29 +172,11 @@ export default {
   // the thumb over its front, the way a painter holds it.
   'w.strijkvaatje': () => (
     <g strokeLinejoin="round">
-      {/* The flat hand under it, in from the right (24 December 2026) */}
-      <Hand pose="side" x={101} y={83} rotate={-90} scale={1.3} skin={SKIN.amina} sleeve={[PAL.navy, PAL.navyShade]} arm={60} />
-      {/* The two rings of the ears, behind the pot */}
-      <path d={`${oval(21, 40, 8, 8)} ${oval(21, 40, 4.2, 4.2)}`} fill={PAL.steel} fillRule="evenodd" />
-      <path d={`${oval(95, 40, 8, 8)} ${oval(95, 40, 4.2, 4.2)}`} fill={PAL.steel} fillRule="evenodd" />
-      {/* The pot: squat, straight sides, hardly narrower at the bottom */}
-      <Shade color={PAL.redShade} opacity={1} at={[92, 56, 13, 30]}>
-        <path d="M30 34L33 70A25 6 0 0 0 83 70L86 34Z" fill={PAL.red} />
-      </Shade>
-      {/* The rolled rim and the blue paint inside */}
-      <ellipse cx="58" cy="34" rx="28" ry="8" fill={PAL.redLight} />
-      <ellipse cx="58" cy="34.4" rx="24" ry="6" fill={PAINT[0]} />
-      <path d="M44 33Q52 31 60 32" fill="none" stroke={PAINT[2]} strokeWidth="2.4" strokeLinecap="round" />
-      {/* A brush stands in the paint: only its wooden handle and steel band stick out */}
-      <path d="M50 34L30 8" stroke={PAL.wood} strokeWidth="7" strokeLinecap="round" />
-      <path d="M53 37.5L47 29.5" stroke={PAL.steel} strokeWidth="9" />
-      <path d="M36 14L44 25" stroke={LIGHT_WOOD} strokeWidth="2" strokeLinecap="round" />
-      {/* Paint running down over the front rim */}
-      <path d={drip(46, 40, 14, 6)} fill={PAINT[0]} />
-      {/* The ears: steel tabs riveted under the rim */}
-      <rect x="25.5" y="35" width="8" height="10" rx="2.5" fill={PAL.mist} />
-      <rect x="82.5" y="35" width="8" height="10" rx="2.5" fill={PAL.steel} />
-      <Shine d="M36 43L37.6 62" width={3.4} opacity={0.6} />
+      <Ground cx={63} cy={106} rx={34} ry={3.6} />
+      <g transform="translate(5 28)">
+        {kwastje()}
+        {vaatje()}
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

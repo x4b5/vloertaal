@@ -1,5 +1,6 @@
+import '../handwerk';
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN } from '../kit';
+import { Hand, SKIN } from '../kit';
 
 export default {
   // "de vloermat": the floor mat — the open driver's door of a red car (the door swung open on the right,
@@ -30,7 +31,7 @@ export default {
       <path d="M31 65H85.4L94.4 92Q96.6 100.6 90 102.6H28.6Q21.4 101 23.4 92Z" fill="#3c474e" />
       <path d="M34 71H84M32.6 77H86M30.6 83H88M29 89H89.6M28 95H90" stroke="#74828b" strokeWidth="2.2" />
       {/* The hand that pulls it out by its edge: the fingers under it, the thumb on top */}
-      <Hand pose="grip" x={60} y={117} rotate={0} scale={0.72} skin={SKIN.jada} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      <Hand pose="stang" x={60} y={122} scale={0.86} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,3 +1,4 @@
+import { afzethek } from './echt/plaatsen';
 import { draaigreep, wijzerplaat } from './echt/laatste';
 import { tapStraal } from './echt/werkplaats';
 import { kanHalf } from './echt/werkplaats';
@@ -281,8 +282,7 @@ export default {
       <Move kind="fast" dx={-30} once>
         <Arrow from={[10, 56]} to={[48, 56]} color={PAL.sky} width={10} head={15} />
       </Move>
-      <rect x="56" y="22" width="12" height="76" rx="2" fill={PAL.redShade} />
-      <rect x="54" y="20" width="12" height="76" rx="2" fill={PAL.red} />
+      {afzethek()}
       <Hand pose="stop" x={92} y={92} scale={0.98} skin={SKIN.henk} sleeve={NAVY} mirror />
     </g>
   ),
