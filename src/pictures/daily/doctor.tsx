@@ -1,11 +1,12 @@
 import { KrabHand } from '../handen';
+import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
 import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust, ChildHead } from '../child';
 import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
-import { CareCross, Desk, Envelope, Forearm, Hurt } from './parts';
+import { CareCross, Desk, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
 const Spots = ({ at }: { at: [number, number][] }) => <g fill={PAL.red} opacity=".85">{at.map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="2.6" />)}</g>;
@@ -68,8 +69,7 @@ export default {
   // "de jeuk": the itch — a hand scratches a forearm with red spots on it.
   'w.jeuk': () => (
     <g strokeLinecap="round">
-      <Forearm from={[-12, 90]} to={[84, 76]} skin={SKIN.bram} />
-      <Hand pose="side" x={82} y={76} rotate={82} scale={0.72} skin={SKIN.bram} mirror />
+      <Onderarm from={[-14, 92]} to={[84, 78]} skin={SKIN.bram} scale={0.86} mirror />
       <Spots at={[[26, 80], [34, 90], [44, 78], [54, 88], [62, 78], [20, 92]]} />
       <KrabHand x={52} y={79} s={0.8} rotate={16} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       <path d="M22 62L28 71M13 68L20 75M86 58L80 66" stroke={PAL.red} strokeWidth="3.6" />
@@ -148,9 +148,9 @@ export default {
   // "bloed prikken": to take blood — a bare arm with a tight band, the needle in the elbow and the tube filling red.
   'w.bloedprikken': () => (
     <g strokeLinecap="round">
-      <Forearm from={[4, 72]} to={[92, 90]} skin={SKIN.amina} />
-      <Hand pose="side" x={90} y={90} rotate={98} scale={0.68} skin={SKIN.amina} />
-      <path d="M20 60L16 90" stroke={PAL.blue} strokeWidth="8" />
+      <Onderarm from={[-6, 74]} to={[84, 90]} skin={SKIN.amina} scale={0.86} />
+      <path d="M19.4 65.6Q14.6 78 13.2 92" fill="none" stroke={PAL.blueShade} strokeWidth="8.6" />
+      <path d="M18.6 65.6Q13.8 78 12.4 91.6" fill="none" stroke={PAL.blue} strokeWidth="6.4" />
       <circle cx="46" cy="78" r="3" fill={PAL.redShade} />
       <path d="M46 78L58 60" stroke={PAL.steel} strokeWidth="2.6" />
       <g transform="rotate(34 58 60)">
@@ -193,9 +193,10 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[11, -62], [17.4, -52]]}>
-        <path d="M5 -68C10.4 -66.4 14 -63.6 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 0 -42.4L0 -60Z" fill={PAL.green} />
-        <path d="M12.2 -64.6C14 -63.2 15.6 -61.4 17 -59.5C21.6 -54 23 -48.6 19.4 -44.6C16.8 -41.8 10 -41.6 2 -41.7C11 -43.4 16.6 -46.4 17 -51C17.2 -56 14.4 -60.4 12.2 -64.6Z" fill={PAL.greenShade} opacity=".8" />
+      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[4, -50], [12.6, -43.4]]}>
+        {/* The round belly, one line with the chest and the hem: one hand rests on it, the other holds it from below */}
+        <path d="M3 -72C8.4 -70.6 11 -67.4 14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42L-3 -66Z" fill={PAL.green} />
+        <path d="M14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42C7 -44.4 13.4 -47.4 14.8 -52.4C15.8 -56.4 15.4 -60 14.4 -63.4Z" fill={PAL.greenShade} opacity=".65" />
       </Figure>
     </g>
   ),

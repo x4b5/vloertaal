@@ -153,21 +153,16 @@ export default {
     <g>
       {/* Arms raised high in a V, from her shoulders (6 December 2026): the kit's open hands, about
           as long as her face */}
-      <Bust who="jada" x={60} y={124} scale={0.62} emotion="afraid" reach={[
-        { side: 'l', mirror: true, x: 25, y: 60, rotate: -16, scale: 0.6, elbow: [30, 85] },
-        { side: 'r', x: 95, y: 60, rotate: 16, scale: 0.6, elbow: [90, 85] },
+      <Bust who="jada" x={60} y={124} scale={0.68} emotion="afraid" talk bold reach={[
+        { side: 'l', mirror: true, x: 23, y: 65, rotate: -14, scale: 0.6, elbow: [25, 90] },
+        { side: 'r', x: 97, y: 65, rotate: 14, scale: 0.6, elbow: [95, 90] },
       ]} />
-      {/* The mouth wide open: a shout */}
-      <g transform="translate(60 124) scale(0.62) translate(-60 -134)">
-        <path d="M54.6 74.4Q60 72.6 65.4 74.4Q65.4 81.6 60 82.4Q54.6 81.6 54.6 74.4Z" fill="#5a2a24" />
-        <path d="M56.6 80.2Q60 78.4 63.4 80.2Q62 82 60 82.2Q58 82 56.6 80.2Z" fill="#c0605a" />
-      </g>
       {/* Shout lines out of her mouth, both sides */}
-      <Motion x={60} y={87} dir={180} spread={40} n={3} len={4.6} gap={14.6} color={PAL.red} width={2.8} />
-      <Motion x={60} y={87} dir={0} spread={40} n={3} len={4.6} gap={14.6} color={PAL.red} width={2.8} />
+      <Motion x={60} y={83} dir={180} spread={40} n={3} len={4.6} gap={19} color={PAL.red} width={2.8} />
+      <Motion x={60} y={83} dir={0} spread={40} n={3} len={4.6} gap={19} color={PAL.red} width={2.8} />
       {/* Waving lines by her hands */}
-      <Motion x={14} y={26} dir={-150} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
-      <Motion x={106} y={26} dir={-30} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
+      <Motion x={13} y={31} dir={-150} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
+      <Motion x={107} y={31} dir={-30} spread={70} n={3} len={7} gap={5} color={PAL.red} width={3.4} />
       <ExclaimMark x={60} y={22} size={26} color={PAL.red} />
     </g>
   ),

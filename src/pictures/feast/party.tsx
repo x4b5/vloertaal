@@ -99,16 +99,16 @@ export default {
   // standing table with a bowl of bitterballen.
   'w.borrel': () => (
     <g transform="translate(-9 -16) scale(1.15)">
-      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={27} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 52, y: 52, rotate: 8, scale: 0.43, elbow: [48, 90], keep: true, hold: (
-        <g transform="translate(0 -5) rotate(8 52 40)">
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={23} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 51.6, y: 66, rotate: 6, scale: 0.5, elbow: [53, 90], keep: true, hold: (
+        <g transform="translate(0 8) rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}
           <path d="M45 28H59L57.6 52H46.4Z" fill={PAL.yellow} />
           <path d="M54.4 28H59L57.6 52H53.6Z" fill={PAL.yellowShade} />
           <path d="M44 28.6Q44 23.4 52 23.4Q60 23.4 60 28.6V31.4H44Z" fill={PAL.white} stroke={PAL.paperShade} strokeWidth="1.2" />
         </g>
       ) }]} />
-      <Bust who="jada" x={93} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'l', pose: 'hold', x: 68, y: 52, rotate: -8, scale: 0.43, mirror: true, elbow: [72, 90], keep: true, hold: (
-        <g transform="translate(0 -5) rotate(-8 68 40)">
+      <Bust who="jada" x={97} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'l', pose: 'hold', x: 68.4, y: 66, rotate: -6, scale: 0.5, mirror: true, elbow: [67, 90], keep: true, hold: (
+        <g transform="translate(0 8) rotate(-8 68 40)">
           {/* A glass of orange juice */}
           <path d="M61 24H75L73.6 52H62.4Z" fill={PAL.ice} opacity=".75" />
           <path d="M61.6 31H74.4L73.6 52H62.4Z" fill={PAL.orange} />

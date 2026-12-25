@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Figure } from './bust';
+import { Pose } from './poses';
 import { Arrow, Box, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 
 /**
@@ -347,21 +348,20 @@ export default {
    * l.fillempty: push, pull, fill
    * ------------------------------------------------------------------------------------- */
 
-  // "duwen": to push — a flat hand against a cardboard box; the arrow goes away from the hand.
-  // On the intro card the hand pushes the box to the right.
+  // "duwen": to push — Bram leans into a big box with both arms and walks it forward; the arrow goes his way
+  // (25 December 2026: a loose hand against a box had its wrist beside its sleeve).
+  // On the intro card he pushes the box to the right.
   'w.duwen': () => (
     <g>
-      <Move kind="slow" dx={-24}>
-        <Ground cx={74} cy={105} rx={32} ry={4} />
-        <Box x={54} y={52} w={40} h={52} depth={11} />
-        {/* The flat hand seen from the side (5 December 2026, pose "side"), the palm on the box, the
-            forearm level with the floor: the wrist is bent back as in a real push */}
-        <path d="M-4 89H34V104H-4Z" fill={NAVY[0]} />
-        <path d="M37 90.5L47 92V103L37 102.5Z" fill={SKIN.henk[0]} />
-        <rect x="31" y="87.5" width="9" height="18" rx="3" fill={NAVY[1]} />
-        <Hand pose="side" x={46.8} y={99} scale={0.9} skin={SKIN.henk} />
+      <Move kind="slow" dx={-14}>
+        <Ground cx={62} cy={108} rx={54} ry={4} />
+        <Box x={69} y={42} w={36} h={65} depth={10} />
+        <Pose who="bram" x={36} y={65} s={0.94} lean={30} tilt={-6} expr="neutral" gaze={[1, 0]}
+          near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
+          hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]} />
+        <Hand pose="side" x={65.4} y={51.6} rotate={6} scale={0.3} skin={SKIN.bram} />
       </Move>
-      <Arrow from={[52, 24]} to={[104, 24]} color={PAL.sky} />
+      <Arrow from={[68, 16]} to={[112, 16]} color={PAL.sky} />
     </g>
   ),
 

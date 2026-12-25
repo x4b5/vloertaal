@@ -1,6 +1,7 @@
 import { KrabHand } from '../handen';
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN, limb } from '../kit';
+import { Mouw, Onderarm } from '../onderarm';
+import { Motion, PAL, SKIN } from '../kit';
 
 export default {
   // "krabben": to scratch (round 8, 5 December 2026) — your own itch: a bare forearm comes in from the
@@ -8,15 +9,11 @@ export default {
   // scratches over it with its nails, short motion lines to and fro beside the fingers. (Before: a cat
   // clawing an arm, which read as "the cat" and was a grey blot at 48 px.)
   'w.krabben': () => {
-    const [skin, skinShade] = SKIN.amina;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         {/* The itchy forearm, wrist to the right, with its sleeve from the bottom left */}
-        <path d={limb([6, 100], [96, 70], 24, 15)} fill={skin} />
-        <path d="M30 100L92 79" stroke={skinShade} strokeWidth="2.6" />
-        <Hand pose="side" x={95} y={70} rotate={70} scale={0.78} skin={SKIN.amina} />
-        <path d={limb([-6, 106], [24, 96], 28, 27)} fill={PAL.green} />
-        <path d={limb([18, 98], [26, 95], 27.4, 27)} fill={PAL.greenShade} />
+        <Onderarm from={[2, 102]} to={[90, 73]} scale={0.84} skin={SKIN.amina} />
+        <Mouw from={[-14, 107]} to={[24, 94.6]} w={25} cloth={[PAL.green, PAL.greenShade]} />
         {/* Red itchy spots */}
         <g fill={PAL.red} opacity=".75">
           <circle cx="46" cy="84" r="2.4" />

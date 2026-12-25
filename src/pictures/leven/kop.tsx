@@ -40,8 +40,8 @@ export function Kop({ who, expr = 'pleased', emotion, gaze, talk = false, neck, 
   /** Without the hard hat or the safety glasses: under another hat, or in bed. */
   bare?: boolean;
 }) {
-  // Talking in anger is shouting: the mouth wide open
-  const f = talk ? { ...FACE.talk, ...(emotion ? { brow: FACE[emotion].brow, open: FACE[emotion].open, frown: FACE[emotion].frown } : {}), ...(emotion === 'angry' ? { mouth: 'schreeuw' as const } : {}) } : FACE[emotion ?? expr];
+  // Talking in anger or in fear is shouting: the mouth wide open
+  const f = talk ? { ...FACE.talk, ...(emotion ? { brow: FACE[emotion].brow, open: FACE[emotion].open, frown: FACE[emotion].frown } : {}), ...(emotion === 'angry' || emotion === 'afraid' ? { mouth: 'schreeuw' as const } : {}) } : FACE[emotion ?? expr];
   // `gaze` 0, 0 was "straight at us" on the old frontal head; turned, the eyes go where the head goes
   const [gx, gy] = gaze && (gaze[0] || gaze[1]) ? gaze : [0.4, 0];
   const head = <AppKop who={who} f={f} gaze={[look === 'l' ? Math.abs(gx) : gx, gy]} neck={neck} collar={collar} bare={bare ? HAIR : undefined} />;
