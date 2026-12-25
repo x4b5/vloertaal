@@ -1,3 +1,4 @@
+import { useId } from 'react';
 export { Munt as Coin, Telefoon as Phone } from '../echt/vast';
 import { Huis, WIT } from '../echt/huis';
 import type { ReactNode } from 'react';
@@ -52,13 +53,13 @@ export function Heart({ x, y, w, color = PAL.red }: { x: number; y: number; w: n
 
 /** A jagged red mark where something hurts. */
 export function Hurt({ x, y, r = 9 }: { x: number; y: number; r?: number }) {
-  const n = 8;
-  const p = Array.from({ length: n * 2 }, (_, i) => {
-    const a = (i / (n * 2)) * Math.PI * 2;
-    const q = i % 2 ? r * 0.55 : r;
-    return `${r1(x + Math.cos(a) * q)} ${r1(y + Math.sin(a) * q)}`;
-  });
-  return <path d={`M${p.join('L')}Z`} fill={PAL.red} opacity=".9" />;
+  const id = `hurt${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
+  return (
+    <g>
+      <radialGradient id={id}><stop stopColor={PAL.red} stopOpacity=".95" /><stop offset=".4" stopColor={PAL.red} stopOpacity=".72" /><stop offset="1" stopColor={PAL.red} stopOpacity="0" /></radialGradient>
+      <ellipse cx={x} cy={y} rx={r1(r * 1.35)} ry={r1(r * 1.15)} fill={`url(#${id})`} />
+    </g>
+  );
 }
 
 /** The green hospital-style cross in a white disc. */

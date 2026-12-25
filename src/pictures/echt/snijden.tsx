@@ -231,7 +231,7 @@ export const mes = teken('koksmes', (p) => {
   for (const x of [344, 384, 424]) p.e(x, 220, 6, 6, '#cfd7db');
 });
 /** The board with the carrot half cut: slices at the left, under the knife, the rest at the right. */
-const snijplank = teken('snijplank', (p) => {
+export const snijplank = teken('snijplank', (p) => {
   p.grond(240, 410, 226, 22, 0.42);
   p.p('M24 372H456V398Q456 406 446 406H34Q24 406 24 398Z', p.lin(0, 372, 0, 406, [0, '#c48f50'], [1, '#80552a']));
   p.p('M24 374L74 296Q78 290 88 290H400Q410 290 414 296L456 374Z', p.lin(60, 290, 420, 374, [0, '#efd0a0'], [1, '#d3a365']));

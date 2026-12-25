@@ -1,4 +1,5 @@
-import { blok, teken, tint } from './teken';
+import { kopwand, metselwerk } from './steen';
+import { blok, teken, tint, type Teken } from './teken';
 
 /** Things that a hand in a picture holds or takes, in "Echt licht". */
 
@@ -64,3 +65,107 @@ const filter = (id: string, x: number, y: number, b: number, h: number, vuil: bo
   p.l(`M${x + 4} ${y + 3}H${x + b - 4}`, '#ffffff', 2, { o: vuil ? 0.35 : 0.9 });
 });
 export const [filterNieuw, filterVuil] = [filter('n', 214, 48, 226, 160, false), filter('v', 60, 146, 306, 200, true)];
+
+/** Chopped parsley on the chopping board: a heap under the knife, loose bits round it. */
+export const kruiden = teken('hand-kruiden', (p) => {
+  p.gloed(170, 348, 130, 18, '#2a3d12', 0.4);
+  for (let i = 0; i < 230; i++) {
+    const a = los(i, 6.283); const d = Math.sqrt(los(i + 40, 1)); const ver = i % 9 === 0 ? 1.45 : 1;
+    const [x, y] = [172 + Math.cos(a) * d * 104 * ver, 340 - (1 - d) * 22 + Math.sin(a) * d * 16];
+    const [h, m] = [los(i + 7, 6.283), 3 + los(i + 9, 5)];
+    p.p(`M${x + Math.cos(h) * m} ${y + Math.sin(h) * m * 0.7}L${x + Math.cos(h + 1.5) * m * 0.7} ${y + Math.sin(h + 1.5) * m * 0.5}L${x + Math.cos(h + 2.9) * m} ${y + Math.sin(h + 2.9) * m * 0.7}L${x + Math.cos(h + 4.6) * m * 0.6} ${y + Math.sin(h + 4.6) * m * 0.5}Z`, ['#2f7a34', '#4f9b3c', '#7cba4f', '#23602a', '#9ed06b'][i % 5]);
+  }
+});
+
+/** A brick wall with a wooden board on it: one screw is in, the other hole waits. */
+export const plankOpMuur = teken('hand-plankmuur', (p) => {
+  p.grond(200, 432, 180, 14, 0.4);
+  metselwerk(p, 34, 84, 318, 346, { sl: 92, sh: 34 });
+  kopwand(p, 352, 84, 52, 346, 30, 34);
+  p.p('M34 84L86 54H404L352 84Z', '#c9775a').l('M60 69H378', '#8f8375', 3, { o: 0.6 });
+  p.p(blok(66, 158, 262, 112, 3), '#2b1206', { o: 0.4, t: 'translate(8 10)' });
+  p.p('M328 154L340 148V258L328 266Z', '#7a5026').p('M60 154L72 148H340L328 154Z', '#f3dcb4');
+  p.v(blok(60, 154, 268, 112, 2), p.lin(60, 154, 328, 266, [0, '#e5bd84'], [1, '#c08d50']), () => {
+    for (let i = 0; i < 11; i++) p.l(`M56 ${162 + i * 10}C120 ${156 + i * 10 + los(i, 8)} 200 ${170 + i * 10 - los(i + 3, 10)} 332 ${160 + i * 10}`, '#8f5f2c', 1.4 + los(i + 5, 1.6), { o: 0.4 });
+    p.e(206, 226, 17, 8, '#8f5f2c', { o: 0.6 }).e(206, 226, 9, 4, '#5e3a16', { o: 0.7 });
+  });
+  schroefkop(p, 104, 208, 19);
+  p.e(268, 208, 11, 11, '#3a200c').e(270, 210, 8, 8, '#1b0d04');
+});
+/** The head of a cross-head screw. */
+const schroefkop = (p: Teken, x: number, y: number, r: number) => {
+  p.e(x + 2, y + 4, r, r, '#2b1206', { o: 0.45 }).e(x, y, r, r, p.rad(x - r * 0.4, y - r * 0.5, r * 1.8, r * 1.8, [0, '#ffffff'], [0.5, '#b7c2c9'], [1, '#59656d']));
+  const [a, b] = [r * 0.2, r * 0.68];
+  p.p(`M${x - a} ${y - b}H${x + a}V${y - a}H${x + b}V${y + a}H${x + a}V${y + b}H${x - a}V${y + a}H${x - b}V${y - a}H${x - a}Z`, '#39434a').l(`M${x - a} ${y - b}V${y - a}H${x - b}`, '#1b2226', 1.6, { o: 0.7 });
+};
+/** The second screw half in the wood and the screwdriver on it: drawn along the x axis from the hole at (0, 0). */
+export const schroefMetDraaier = teken('hand-draaier', (p) => p.g('translate(268 208) rotate(141.8)', () => {
+  p.p('M0 -7L62 -9V9L0 7Z', p.lin(0, -9, 0, 9, [0, '#f4f7f8'], [0.45, '#a9b5bc'], [1, '#55616a']));
+  for (let i = 0; i < 6; i++) p.p(`M${6 + i * 9.5} -11L${12 + i * 9.5} -12L${8 + i * 9.5} 12L${2 + i * 9.5} 11Z`, '#7b8890').l(`M${7 + i * 9.5} -10L${4 + i * 9.5} 10`, '#f4f7f8', 1.6);
+  p.p('M60 -9L74 -20V20L60 9Z', p.lin(0, -20, 0, 20, [0, '#ffffff'], [0.5, '#a9b5bc'], [1, '#4a555d'])).p('M74 -20Q80 0 74 20Z', '#8d99a1');
+  // The blade, then the handle: two materials, ribs for the fingers
+  p.p('M76 -5L86 -8H150V8H86L76 5Z', p.lin(0, -8, 0, 8, [0, '#f4f7f8'], [0.45, '#98a5ad'], [1, '#48535b']));
+  p.p('M148 -13H160C168 -20 180 -22 192 -20C222 -15 258 -17 276 -22C294 -24 302 -14 302 0S294 24 276 22C258 17 222 15 192 20C180 22 168 20 160 13H148Z', p.lin(0, -22, 0, 22, [0, '#ffb16a'], [0.35, '#ee7a22'], [1, '#8f3d06']));
+  for (const y of [-12, 0, 12]) p.p(`M184 ${y - 3}H278V${y + 3}H184Z`, '#232b30', { o: 0.8 });
+  p.l('M160 -12C180 -18 240 -10 284 -17', '#ffe2c2', 3, { o: 0.7 });
+}));
+
+/** A piece of wood with a bead of glue on it, and the bottle that lays it (`lijmfles`: its nozzle at (232, 280)). */
+export const lijmblok = teken('hand-lijmblok', (p) => {
+  p.grond(220, 424, 190, 16, 0.45);
+  p.p('M40 316H300V410H40Z', p.lin(40, 316, 40, 410, [0, '#cf9c60'], [1, '#93642f'])).p('M300 316L432 226V312L300 410Z', p.lin(300, 316, 432, 312, [0, '#8a5a28'], [1, '#6a4219'])).p('M40 316L172 226H432L300 316Z', p.lin(60, 226, 400, 316, [0, '#f3d8ab'], [1, '#d9aa6c']));
+  p.v('M40 316L172 226H432L300 316Z', 'none', () => { for (let i = 0; i < 9; i++) p.l(`M${50 + i * 30} 316C${90 + i * 30} ${290 + los(i, 8)} ${130 + i * 28} ${258 - los(i, 8)} ${182 + i * 30} 226`, '#a9743a', 1.6, { o: 0.4 }); });
+  p.v('M40 316H300V410H40Z', 'none', () => { for (let i = 0; i < 8; i++) p.l(`M36 ${324 + i * 12}C110 ${318 + i * 12 + los(i, 7)} 200 ${332 + i * 12 - los(i, 8)} 304 ${323 + i * 12}`, '#7a4e20', 1.7, { o: 0.45 }); });
+});
+export const lijmstreep = teken('hand-lijmstreep', (p) => {
+  p.l('M84 296C120 290 170 298 226 288', '#7a4e20', 17, { o: 0.35 }).l('M84 292C120 286 170 294 226 284', '#d5d9d2', 16).l('M84 290C120 284 170 292 226 282', '#ffffff', 11);
+  p.l('M88 287C122 281 168 289 220 279', '#ffffff', 3);
+});
+export const lijmfles = teken('hand-lijmfles', (p) => p.g('translate(232 280) rotate(-58)', () => {
+  p.p('M0 -4L46 -12V12L0 4Z', p.lin(0, -12, 0, 12, [0, '#ffb16a'], [0.4, '#ee7a22'], [1, '#8f3d06']));
+  p.p('M44 -25C48 -27 74 -27 80 -25V25C74 27 48 27 44 25Z', p.lin(0, -26, 0, 26, [0, '#ffc48d'], [0.35, '#e06a14'], [1, '#7d3304']));
+  for (let i = 0; i < 9; i++) p.l(`M48 ${-22 + i * 5.5}H78`, '#7d3304', 1.8, { o: 0.6 });
+  const fles = 'M80 -26C88 -44 100 -56 122 -57C190 -60 250 -56 286 -58C298 -58 304 -50 304 -38V38C304 50 298 58 286 58C250 56 190 60 122 57C100 56 88 44 80 26Z';
+  p.v(fles, p.lin(0, -58, 0, 58, [0, '#e4e7e4'], [0.3, '#ffffff'], [0.6, '#eef0ec'], [1, '#a4ada9']), () => {
+    p.p('M142 -62H232V62H142Z', p.lin(0, -58, 0, 58, [0, '#5d9fd4'], [0.3, '#8fc3ea'], [0.6, '#2f7cbd'], [1, '#164a78']));
+    p.p('M152 -34H222V-22H152ZM152 -14H204V-7H152ZM152 0H214V6H152ZM152 14H196V20H152Z', '#ffffff', { o: 0.9 });
+    p.l('M108 -46C96 -40 90 -30 88 -18', '#ffffff', 5, { o: 0.9 }).l('M262 -56C256 -30 256 30 262 56', '#b9c1bd', 3, { o: 0.6 });
+  });
+}));
+
+/** An office block at night, all windows dark but one: the light falls out of it (60 to 336 by 190 to 300). */
+export const nachtpand = teken('hand-nachtpand', (p) => {
+  p.g('translate(196 0) scale(.5)', () => p.gloed(404, 66, 80, 76, '#ffe9a8', 0.5).p('M404 22C372 30 356 62 370 92C384 120 418 128 442 112C414 112 394 92 392 66C390 48 394 32 404 22Z', p.lin(370, 22, 440, 120, [0, '#fff3c4'], [1, '#e2b545'])));
+  p.grond(220, 438, 210, 15, 0.6);
+  p.p('M372 108L430 84V414L372 434Z', p.lin(372, 0, 430, 0, [0, '#1d2a3c'], [1, '#111a28']));
+  for (let r = 0; r < 5; r++) for (let k = 0; k < 2; k++) { const [x, y] = [380 + k * 24, 128 + r * 58 - k * 9.6]; p.p(`M${x} ${y}L${x + 17} ${y - 7}V${y + 31}L${x} ${y + 37}Z`, '#0a121e').l(`M${x} ${y}L${x + 17} ${y - 7}`, '#3d5068', 2, { o: 0.6 }); }
+  p.p('M24 100H372V434H24Z', p.lin(24, 100, 372, 434, [0, '#40536b'], [1, '#22303f']));
+  p.p('M16 84L74 62H438L380 84V100H16Z', '#2c3b4d').p('M16 84H380V100H16Z', '#5a6f88').p('M380 84L438 62V78L380 100Z', '#1a2635');
+  const raam = (x: number, y: number) => { p.p(blok(x - 3, y - 3, 72, 50, 2), '#17212d').p(blok(x, y, 66, 44, 1), p.lin(x, y, x + 66, y + 44, [0, '#2a3f55'], [0.5, '#111c2a'], [1, '#0a121e'])).l(`M${x + 33} ${y}V${y + 44}`, '#3a4c61', 3).l(`M${x + 8} ${y + 30}L${x + 26} ${y + 6}`, '#7f97b0', 3, { o: 0.3 }).p(blok(x - 5, y + 45, 76, 5, 1), '#5a6f88'); };
+  for (const y of [116, 322, 376]) for (let k = 0; k < 4; k++) if (!(y === 376 && k === 1)) raam(42 + k * 82, y);
+  // The lit floor
+  p.gloed(198, 250, 200, 92, '#ffd873', 0.42).p(blok(38, 180, 322, 132, 2), '#0f1822').p(blok(44, 186, 310, 120, 1), p.lin(44, 186, 44, 306, [0, '#fff6d6'], [1, '#f3d28a']));
+  p.p('M70 192H170V199H70ZM228 192H328V199H228Z', '#ffffff').p('M44 280H354V306H44Z', '#c39a57', { o: 0.5 });
+  p.p('M262 236H346V242H262ZM268 242H274V292H268ZM334 242H340V292H334Z', '#8a6a3c').p('M288 206H330V232H288ZM304 232H314V237H304Z', '#4c5a66').p('M291 209H327V229H291Z', '#a9b9c4');
+  p.p(blok(124, 372, 66, 62, 2), '#0f1822').p('M129 378H154V434H129ZM160 378H185V434H160Z', '#2a3f55');
+});
+/** Its window's frame, over whoever is in there. */
+export const nachtraam = teken('hand-nachtraam', (p) => {
+  p.l('M44 186H354V306H44Z', '#0f1822', 6).l('M250 186V306', '#17212d', 6).p(blok(38, 309, 322, 7, 1), '#7389a1').p(blok(44, 186, 310, 120, 1), p.lin(44, 186, 354, 306, [0, '#ffffff', 0.2], [0.4, '#ffffff', 0], [1, '#f0a93a', 0.16]));
+});
+
+/** A steel staff door in its frame with a lever handle, and the card reader beside it on the wall. */
+export const personeelsdeur = teken('hand-pdeur', (p) => {
+  p.grond(170, 430, 150, 11, 0.4);
+  p.p(blok(30, 26, 268, 404, 2), p.lin(30, 0, 298, 0, [0, '#8d99a1'], [0.5, '#c9d2d7'], [1, '#6d7a82'])).p('M46 42H282V430H46Z', '#1d262c');
+  p.p('M50 46H278V430H50Z', p.lin(50, 46, 278, 430, [0, '#5d8fb8'], [0.5, '#36689a'], [1, '#214768']));
+  p.l('M52 48H276V428', '#8fb9da', 3, { o: 0.6 }).l('M66 62H262V414H66Z', '#1b3d5b', 2.4, { o: 0.45 }).l('M68 64H260', '#9cc4e2', 2, { o: 0.4 });
+  p.p(blok(52, 372, 224, 54, 1), p.lin(52, 372, 276, 426, [0, '#dfe5e8'], [0.5, '#a9b4ba'], [1, '#7a8890'])).l('M60 376H270', '#ffffff', 2, { o: 0.7 });
+  for (const y of [84, 236, 352]) p.p(blok(42, y, 10, 34, 2), '#dfe5e8').l(`M42 ${y + 12}H52M42 ${y + 23}H52`, '#59656d', 2);
+  p.p(blok(244, 226, 24, 82, 4), p.lin(244, 0, 268, 0, [0, '#f4f7f8'], [1, '#8d99a1'])).e(256, 292, 4.6, 6, '#1d262c');
+  p.p('M250 246H262V256C240 257 216 256 200 260C192 262 190 252 198 249C214 244 236 245 250 246Z', '#1b2f42', { o: 0.4, t: 'translate(3 7)' }).p('M250 242H264V256C240 257 216 254 200 258C192 260 190 250 198 247C214 242 236 243 250 242Z', p.lin(0, 242, 0, 258, [0, '#ffffff'], [0.5, '#c3cdd3'], [1, '#6d7a82']));
+  // The reader
+  p.p(blok(330, 122, 84, 148, 10), '#151c20', { o: 0.4, t: 'translate(5 7)' }).p(blok(328, 118, 84, 148, 10), p.lin(328, 118, 412, 266, [0, '#4d5a63'], [1, '#1d262c'])).p(blok(335, 125, 70, 134, 6), '#11181c');
+  p.gloed(370, 150, 34, 24, '#7be36a', 0.6).p(blok(346, 145, 48, 9, 4), '#8df07a').p(blok(350, 147, 40, 3, 1), '#eaffdf');
+  for (const r of [9, 17, 25]) p.l(`M${358 + r} ${200 - r}A${r * 1.4} ${r * 1.4} 0 0 1 ${358 + r} ${200 + r}`, '#a9b9c4', 5);
+});
