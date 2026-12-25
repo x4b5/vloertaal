@@ -372,6 +372,23 @@ const BODY = {
  * 'long' or 'short', `legs` [colour, shade] (trousers), `dungarees` (a bib and straps in the legs'
  * colour), `coat` (a zipped coat with pocket flaps and a band at the hem: the lost boy), `shoes`.
  */
+/** A path whose numbers are rounded to a tenth. */
+const at = (t: TemplateStringsArray, ...n: number[]) => t.reduce((d, x, i) => d + r1(n[i - 1]!) + x);
+/** The sole of a child's trainers. */
+const ZOOL = '#e8ebec';
+/** The creases a sleeve or a trouser leg has at its bend: they fan out from the inside of the joint. */
+const kreukels = ([a, b, c]: [Pt, Pt, Pt], w: number) => {
+  const naar = (p: Pt): Pt => { const l = Math.hypot(p[0] - b[0], p[1] - b[1]) || 1; return [(p[0] - b[0]) / l, (p[1] - b[1]) / l]; };
+  const [u, v] = [naar(a), naar(c)];
+  const m = Math.hypot(u[0] + v[0], u[1] + v[1]);
+  const n: Pt = m > 0.12 ? [(u[0] + v[0]) / m, (u[1] + v[1]) / m] : [-u[1], u[0]];
+  const p = (k: number, i: number, j: number): Pt => [b[0] + (n[0] * k + u[0] * i + v[0] * j) * w, b[1] + (n[1] * k + u[1] * i + v[1] * j) * w];
+  return [[0.5, 0], [0.06, 0], [0, 0.5]].map(([i, j]) => {
+    const [s, q, e] = [p(0.44, i! * 0.3, j! * 0.3), p(0.16, i! * 0.7, j! * 0.7), p(-0.16, i!, j!)];
+    return at`M${s[0]} ${s[1]}Q${q[0]} ${q[1]} ${e[0]} ${e[1]}`;
+  }).join('');
+};
+
 export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean = 0, left = false, near, far, nearHand, farHand, top = [PAL.sky, PAL.skyShade], sleeves = 'long', legs = [PAL.navy, PAL.navyShade], dungarees = false, coat = false, shoes = PAL.slate, wrapNear, children, ...look }: ChildLook & {
   x: number; y: number; s?: number; age?: 'child' | 'toddler'; step?: number; sit?: boolean | 'front' | 'side';
   /** Bend the upper body forward about the hips, in degrees (over a bucket, coughing). */
@@ -396,7 +413,6 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   const shY = B.sh + dy;
   const hipY = B.hip + dy;
   const st = step;
-  const rimOf = (fill: string) => (fill === PAL.navy ? PAL.navyRim : fill === PAL.slate || fill === PAL.slateDark ? PAL.steelDark : undefined);
 
   // Legs: hip, knee, ankle
   // Sitting, the legs come out in front of the body to the right, flat on the floor
@@ -422,18 +438,24 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     <>
       <path d={tube(at3(p), legW, { round: true, calf: 0.4 })} fill={fill} />
       <path d={tube(at3(p), legW, { from: dark(at3(p))[0], to: dark(at3(p))[1], t0: 0.1 })} fill={ls} opacity=".6" />
+      {/* Trousers have creases and a hem, bare legs do not */}
+      {lc !== sk && ln(kreukels(at3(p), B.leg[1]), ls, 0.55, 0.9)}
+      {lc !== sk && <path d={tube(at3(p), legW, { t0: 0.93 })} fill={ls} opacity=".55" />}
     </>
   );
   /** A small shoe, heel at the ankle, toe forward; `tip` turns it about the ankle. From the front: a round toe cap. */
   const shoe = ([ax, ay]: Pt, tip: number, fill: string) => front ? (
     <g>
-      <path d={`M${r1(ax - 3)} ${r1(ay + 2)}Q${r1(ax - 3.2)} ${r1(ay - 1.4)} ${r1(ax)} ${r1(ay - 1.6)}Q${r1(ax + 3.2)} ${r1(ay - 1.4)} ${r1(ax + 3)} ${r1(ay + 2)}Z`} fill={fill} />
-      <rect x={r1(ax - 3.2)} y={r1(ay + 1.8)} width="6.4" height="1.8" rx=".5" fill={PAL.slateDark} />
+      <path d={at`M${ax - 2.7} ${ay - 2}C${ax - 3.4} ${ay - 0.6} ${ax - 3.5} ${ay + 1} ${ax - 3.2} ${ay + 2.2}H${ax + 3.2}C${ax + 3.5} ${ay + 1} ${ax + 3.4} ${ay - 0.6} ${ax + 2.7} ${ay - 2}Z`} fill={fill} />
+      <path d={at`M${ax - 3.3} ${ay + 1.7}Q${ax} ${ay + 0.7} ${ax + 3.3} ${ay + 1.7}Q${ax + 3.7} ${ay + 3} ${ax + 2.9} ${ay + 3.6}H${ax - 2.9}Q${ax - 3.7} ${ay + 3} ${ax - 3.3} ${ay + 1.7}Z`} fill={ZOOL} />
+      {ln(at`M${ax - 1.5} ${ay - 1.2}L${ax + 1.5} ${ay - 0.6}M${ax + 1.5} ${ay - 1.2}L${ax - 1.5} ${ay - 0.6}M${ax - 1.7} ${ay + 0.2}H${ax + 1.7}`, '#ffffff', 0.5, 0.85)}
     </g>
   ) : (
     <g transform={tip ? `rotate(${r1(tip)} ${r1(ax)} ${r1(ay)})` : undefined}>
-      <path d={`M${r1(ax - 2.8)} ${r1(ay - 1.6)}H${r1(ax + 1.4)}Q${r1(ax + 6.2)} ${r1(ay - 1.2)} ${r1(ax + 6.4)} ${r1(ay + 1.6)}V${r1(ay + 2.2)}H${r1(ax - 2.8)}Z`} fill={fill} />
-      <rect x={r1(ax - 3)} y={r1(ay + 1.8)} width="9.6" height="1.6" rx=".5" fill={PAL.slateDark} />
+      <path d={at`M${ax - 2.7} ${ay - 2.4}C${ax - 3} ${ay - 0.6} ${ax - 3.2} ${ay + 1} ${ax - 3} ${ay + 2.4}H${ax + 6.6}C${ax + 6.9} ${ay + 0.8} ${ax + 5.6} ${ay - 0.2} ${ax + 3.8} ${ay - 0.6}C${ax + 2.6} ${ay - 0.9} ${ax + 2.1} ${ay - 1.8} ${ax + 1.8} ${ay - 2.6}Z`} fill={fill} />
+      <path d={at`M${ax - 3.1} ${ay + 1.5}C${ax} ${ay + 1.9} ${ax + 4} ${ay + 1.9} ${ax + 6.6} ${ay + 1.1}Q${ax + 7.4} ${ay + 2.6} ${ax + 6.4} ${ay + 3.4}H${ax - 2.8}Q${ax - 3.6} ${ay + 2.6} ${ax - 3.1} ${ay + 1.5}Z`} fill={ZOOL} />
+      {ln(at`M${ax + 1.2} ${ay - 1.1}L${ax + 2.5} ${ay - 1.7}M${ax + 2} ${ay - 0.2}L${ax + 3.4} ${ay - 0.9}`, '#ffffff', 0.6, 0.9)}
+      {ln(at`M${ax + 4.9} ${ay + 1.4}Q${ax + 4.5} ${ay + 0.4} ${ax + 5.1} ${ay - 0.1}M${ax - 1.9} ${ay + 1.4}Q${ax - 1.3} ${ay - 0.4} ${ax - 1.8} ${ay - 2}`, '#0c1218', 0.45, 0.4)}
     </g>
   );
 
@@ -454,7 +476,8 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
         <path d={tube(joints, armW, { round: true })} fill={short ? (back ? skShade : sk) : cloth} />
         <path d={tube(joints, armW, { from: d0, to: d1, t0: 0.12 })} fill={short ? skShade : cs} opacity=".6" />
         {short && <path d={tube(joints, armW.map(([t, w]) => [t, w + 0.8]), { round: true, t1: 0.36 })} fill={cloth} />}
-        {!short && <path d={tube(joints, armW, { t0: 0.88 })} fill={cs} opacity={back ? 0.6 : 1} />}
+        {!short && ln(kreukels(joints, B.arm[1]), back ? toward(cs, [0, 0, 0], 0.2) : cs, 0.55, 0.95)}
+        {!short && <path d={tube(joints, armW, { t0: 0.9 })} fill={cs} opacity={back ? 0.6 : 1} />}
         {/* The hand: a small one along the forearm, or a kit hand */}
         {pose ? (
           <Hand pose={pose} x={r1(hnd[0])} y={r1(hnd[1])} rotate={r1((Math.atan2(hnd[1] - e[1], hnd[0] - e[0]) * 180) / Math.PI + 90)} scale={age === 'toddler' ? 0.15 : 0.17} skin={back ? [skShade, skShade] : look.skin ?? SKIN.bram} />
@@ -473,27 +496,14 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
   // The torso: small sloping shoulders, a little wider at the belly for a toddler, small corners
   const torso = `M-3.4 ${r1(shY - 2.2)}L${r1(-sw + 1)} ${r1(shY)}Q${r1(-sw - 0.6)} ${r1(shY + 0.6)} ${r1(-sw - 0.4)} ${r1(shY + 2.6)}Q${r1(-bw + 1)} ${r1((shY + by) / 2)} ${r1(-bw)} ${r1(by - 1.6)}Q${r1(-bw)} ${r1(by)} ${r1(-bw + 1.6)} ${r1(by)}H${r1(bw - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw)} ${r1(by - 1.6)}Q${r1(bw - 0.4)} ${r1((shY + by) / 2)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw - 1)} ${r1(shY)}L3.4 ${r1(shY - 2.2)}Z`;
   const torsoShade = `M${r1(sw - 2.6)} ${r1(shY - 0.2)}L${r1(sw - 1)} ${r1(shY)}Q${r1(sw + 0.6)} ${r1(shY + 0.6)} ${r1(sw + 0.4)} ${r1(shY + 2.6)}L${r1(bw)} ${r1(by - 1.6)}Q${r1(bw)} ${r1(by)} ${r1(bw - 1.6)} ${r1(by)}H${r1(bw - 3.4)}Z`;
-  const topRim = rimOf(c);
   const head = (
     <g transform={`translate(0 ${r1(neckY)}) scale(${age === 'toddler' ? 0.272 : 0.255}) translate(-60 -96)`}>
       <ChildHeadArt bold {...look} age={age} />
     </g>
   );
   const nearArt = arm(nearArm, false);
-  // Dark trousers (navy, slate) get the lighter rim on their outline, drawn under both legs at once
-  const legRim = rimOf(lc);
-  const rims = legRim && (
-    <g fill="none" stroke={legRim} strokeWidth="1.6" strokeLinejoin="round">
-      {[farLeg, nearLeg].map((p, i) => (
-        <g key={i}>
-          <path d={tube(at3(p), legW, { round: true, calf: 0.4 })} />
-        </g>
-      ))}
-    </g>
-  );
   const legsArt = front ? (
     <>
-      {rims}
       {/* The thighs towards us: a short band at the seat; the shins hang down */}
       {leg(farLeg, ls)}
       {shoe(farLeg[2], 0, shoes)}
@@ -504,7 +514,6 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
     </>
   ) : (
     <>
-      {rims}
       {leg(farLeg, ls)}
       {shoe(farLeg[2], sit && !side ? -84 : -16 * st, shoes)}
       {leg(nearLeg, lc)}
@@ -520,8 +529,12 @@ export function Child({ x, y, s = 1, age = 'child', step = 0, sit = false, lean 
       {/* The trousers' seat over the hips */}
       <path d={`M${r1(-bw + 0.6)} ${r1(hipY - 2.6)}H${r1(bw - 0.6)}L${r1(bw - 1.4)} ${r1(hipY + 2.4)}Q${r1(bw - 2)} ${r1(hipY + 3.4)} ${r1(bw - 3.4)} ${r1(hipY + 3.4)}H${r1(-bw + 3.4)}Q${r1(-bw + 2)} ${r1(hipY + 3.4)} ${r1(-bw + 1.4)} ${r1(hipY + 2.4)}Z`} fill={lc} />
       <g transform={bend}>
-        <path d={torso} fill={c} stroke={topRim ?? 'none'} strokeWidth="1.6" strokeLinejoin="round" />
-        <path d={torsoShade} fill={cs} />
+        <path d={torso} fill={c} />
+        <path d={torsoShade} fill={cs} opacity=".55" />
+        {/* The cloth: folds from the armpits and above the hem, the ribbed hem and neck */}
+        {ln(at`M${-sw + 1.4} ${shY + 6.4}Q${-sw + 3.4} ${shY + 8} ${-sw + 5.4} ${shY + 7.6}M${sw - 1.4} ${shY + 7}Q${sw - 3.6} ${shY + 9} ${sw - 6} ${shY + 8.6}M${-bw + 0.8} ${by - 6}Q${-bw + 3.6} ${by - 3.8} ${-bw + 6.6} ${by - 4.2}M${bw - 0.8} ${by - 5}Q${bw - 3.4} ${by - 3} ${bw - 6.4} ${by - 3.4}M${bw - 1} ${by - 8.6}Q${bw - 3} ${by - 7.4} ${bw - 4.6} ${by - 7.6}`, cs, 0.6, 0.9)}
+        {!coat && !dungarees && ln(at`M${-bw + 0.4} ${by - 1.5}Q0 ${by - 0.5} ${bw - 0.4} ${by - 1.5}`, cs, 0.6, 0.9)}
+        {!coat && ln(at`M-3.5 ${shY - 1.9}Q0 ${shY + 2} 3.5 ${shY - 1.9}`, cs, 1.3)}
       </g>
       {sit && !front && legsArt}
       <g transform={bend}>

@@ -1,3 +1,4 @@
+import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Motion, Hand, PAL, SKIN, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -35,14 +36,9 @@ export default {
       <Bust who="jada" x={60} y={128} scale={0.82} emotion="worried" arms="crossed" bold />
       {/* The shiver lines */}
       <Motion x={60} y={74} dir={180} spread={40} n={3} len={9} gap={40} color={PAL.sky} width={4} />
-      <Motion x={60} y={74} dir={0} spread={40} n={3} len={9} gap={40} color={PAL.sky} width={4} />
+      <Motion x={60} y={74} dir={-12} spread={16} n={2} len={9} gap={40} color={PAL.sky} width={4} />
       {/* The cold breath */}
-      <g fill={SNOW}>
-        <circle cx="86" cy="64" r="5" />
-        <circle cx="95" cy="58" r="7" />
-        <circle cx="104" cy="62" r="5.4" />
-      </g>
-      <path d="M90 66Q97 68 106 65" fill="none" stroke={PAL.ice} strokeWidth="2" />
+      {adem()}
     </g>
   ),
 

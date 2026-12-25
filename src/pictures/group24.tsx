@@ -1,11 +1,10 @@
+import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
 import { Slag } from './kitMeer';
 import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';
-import { Uitsnede } from './echt/gezicht';
-import { Kop } from './leven/kop';
 import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, CurveArrow, ExclaimMark } from './kitMeer';
@@ -465,11 +464,7 @@ export default {
   ),
 
   // "het oog": the eye — one big eye with its brow
-  'w.oog': () => (
-    <Uitsnede x={57} y={57} zoom={6.6}>
-      <Kop who="jada" expr="neutral" gaze={[0, 0]} />
-    </Uitsnede>
-  ),
+  'w.oog': () => oogDichtbij(),
 
   // "slapen": to sleep — Henk lies asleep in his bed, his head on the pillow, the blanket up to his chin;
   // the moon and a star
