@@ -1,8 +1,9 @@
+import { zonnetube } from '../echt/slotronde3';
 import { drinkfles } from '../echt/klusspul';
 import { soft } from '../licht';
 import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 /** A drop of water (sweat, or water), point up, its round bottom at (x, y + 0), r its radius. */
@@ -81,26 +82,7 @@ export default {
   // "de waterfles": the water bottle — a tall reusable drinking bottle: a clear body with cool water
   // in it, a grey screw cap with a carry loop on top. Not the baby bottle of "de fles".
   'w.waterfles': () => drinkfles(),
-  'w.zonnebrand': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={56} cy={105} rx={40} ry={4} />
-      {/* The bottle: body, flip cap at the bottom */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[76, 56, 12, 50]}>
-        <path d="M30 20Q30 12 38 12H66Q74 12 74 20V84Q74 90 68 90H36Q30 90 30 84Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M36 90H68V100Q68 104 64 104H40Q36 104 36 100Z" fill={PAL.paper} />
-      <path d="M60 90H68V100Q68 104 64 104H60Z" fill={PAL.paperShade} />
-      <path d="M36 92H68" stroke={PAL.mist} strokeWidth="2" />
-      {/* The label with the sun */}
-      <rect x="35" y="32" width="34" height="40" rx="2" fill={PAL.yellowShine} />
-      <Zon x={52} y={52} r={8} />
-      <Shine d="M35 22Q35 17 40 16" width={3} opacity={0.7} />
-      {/* The dab of cream, squeezed out in a little swirl */}
-      <path d="M80 104Q78 96 86 95Q86 88 93 88Q98 82 100 88Q102 94 100 95Q108 96 106 104Z" fill={PAL.paperShade} />
-      <path d="M80 102Q78 94 86 93Q86 86 93 86Q98 80 100 86Q102 92 100 93Q106 94 104 102Z" fill={PAL.white} />
-      <path d="M86 96Q93 99 100 95" fill="none" stroke={PAL.paperShade} strokeWidth="1.8" />
-    </g>
-  ),
+  'w.zonnebrand': () => zonnetube(),
 
   // "de zonnesteek": the sunstroke (ill from too much sun and heat) — Henk, bareheaded, ill and red in
   // the face, under a hard sun whose long rays hit his head. A memory picture ('hook').

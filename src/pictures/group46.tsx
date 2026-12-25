@@ -1,3 +1,4 @@
+import { leegschap } from './echt/slotronde3';
 import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
@@ -127,15 +128,8 @@ export default {
   // "uitverkocht": sold out — a shop shelf with nothing on it but the price strips, and a red cross.
   'w.uitverkocht': () => (
     <g>
-      <Ground cx={60} cy={107} rx={48} ry={4} />
-      <rect x="16" y="14" width="88" height="92" rx="3" fill={PAL.mist} />
-      <rect x="92" y="14" width="12" height="92" rx="3" fill={PAL.line} opacity=".55" />
-      <rect x="12" y="12" width="6" height="95" rx="2" fill={PAL.slate} />
-      <rect x="102" y="12" width="6" height="95" rx="2" fill={PAL.slateDark} />
-      <ShelfBoard x={14} y={38} w={92} />
-      <ShelfBoard x={14} y={68} w={92} />
-      <ShelfBoard x={14} y={97} w={92} />
-      <Cross x={60} y={56} r={21} />
+      {leegschap()}
+      <Cross x={60} y={58} r={17} />
     </g>
   ),
 

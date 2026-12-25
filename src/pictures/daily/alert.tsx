@@ -1,3 +1,4 @@
+import { vloed } from '../echt/slotronde4';
 import { wervelwind } from '../echt/slotronde2';
 import { Blad } from '../zitten';
 import { noodtas } from '../echt/spulletjes';
@@ -12,13 +13,6 @@ import { Motion, Ground, PAL } from '../kit';
 import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
 
-/** Rows of waves over the bottom of the card, from y down. */
-const Water = ({ y }: { y: number }) => (
-  <g strokeLinecap="round">
-    <path d={`M8 ${y}Q15 ${y - 6} 22 ${y}T36 ${y}T50 ${y}T64 ${y}T78 ${y}T92 ${y}T106 ${y}L112 ${y - 2}V110H8Z`} fill={PAL.sky} />
-    <path d={`M14 ${y + 13}Q20 ${y + 8} 26 ${y + 13}T38 ${y + 13}M56 ${y + 16}Q62 ${y + 11} 68 ${y + 16}T80 ${y + 16}M88 ${y + 10}Q94 ${y + 5} 100 ${y + 10}`} fill="none" stroke={PAL.ice} strokeWidth="3" />
-  </g>
-);
 /** A tin with a band. */
 const Tin = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
   <g><path d={`M${x} ${y - 28}H${x + 24}V${y}Q${x + 12} ${y + 5} ${x} ${y}Z`} fill={PAL.silver} /><path d={`M${x} ${y - 22}H${x + 24}V${y - 5}Q${x + 12} ${y} ${x} ${y - 5}Z`} fill={c} /><path d={`M${x + 18} ${y - 22}H${x + 24}V${y - 5}L${x + 18} ${y - 3.4}Z`} fill={sh} /><ellipse cx={x + 12} cy={y - 28} rx="12" ry="4" fill={PAL.mist} stroke={PAL.steel} strokeWidth="1.4" /></g>
@@ -90,8 +84,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" />
       <House x={46} y={104} w={68} />
-      <Auto kleur="#b92a21" x={92} y={94} s={0.5} spiegel />
-      <Water y={80} />
+      <Auto kleur="#b92a21" x={88} y={94} s={0.46} spiegel />
+      {vloed()}
     </g>
   ),
 
