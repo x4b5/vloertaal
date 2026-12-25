@@ -121,7 +121,7 @@ export default {
     <g>
       <Bust who="jada" x={35.8} y={124} scale={0.56} expr="pleased" talk />
       <Bust who="henk" x={84.2} y={124} scale={0.56} expr="pleased" flip />
-      <Bubble x={10} y={8} w={50} h={26} naar={[46.8, 89.8, 50]}>
+      <Bubble x={10} y={8} w={50} h={26} naar={[46.8, 89.8, 50]} zak={24}>
         <Dots cx={35} cy={21} gap={11} r={3.8} />
       </Bubble>
     </g>

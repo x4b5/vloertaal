@@ -88,7 +88,7 @@ export default {
     <g>
       <Bust who="jada" x={44} y={124} scale={0.74} expr="pleased" bold />
       <path d="M14 40Q10 48 14 56M14 64Q10 72 14 80" fill="none" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" />
-      <Bubble x={64} y={10} w={48} h={42} naar={[57.4, 79.2, 74]}>
+      <Bubble x={64} y={10} w={48} h={42} naar={[57.4, 79.2, 74]} zak={16}>
         <Tick x={88} y={31} r={15} />
       </Bubble>
     </g>

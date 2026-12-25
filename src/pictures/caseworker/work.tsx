@@ -98,7 +98,7 @@ export default {
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(8 0) scale(0.9)">
-        <Bubble x={52} y={5} w={46} h={35} naar={[82, 83.9, 68.2]}>
+        <Bubble x={52} y={5} w={46} h={35} naar={[82, 83.9, 68.2]} zak={3}>
           <ThumbUp x={86} y={25} mirror scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
         </Bubble>
       </g>

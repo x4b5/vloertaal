@@ -61,7 +61,7 @@ function Thought({ who, children, ...face }: { who: 'bram' | 'jada'; children: R
   return (
     <g>
       <Bust who={who} x={42} y={124} scale={0.68} bold {...face} />
-      <Bubble x={60} y={8} w={52} h={42} naar={[54.6, 82.7, 70]}>
+      <Bubble x={60} y={8} w={52} h={42} naar={[54.6, 82.7, 70]} zak={21.5}>
         {children}
       </Bubble>
     </g>
@@ -111,7 +111,7 @@ export default {
       <Bust who="henk" x={93} y={134} scale={0.7} flip bold />
       <Bust who="bram" x={27} y={134} scale={0.7} talk bold />
       <g transform="translate(8 0) scale(0.85)">
-        <Bubble x={34} y={6} w={46} h={40} naar={[37.4, 107.6, 52.2]}>
+        <Bubble x={34} y={6} w={46} h={40} naar={[37.4, 107.6, 52.2]} zak={15.5}>
           <QuestionMark x={57} y={26} size={30} color={PAL.sky} />
         </Bubble>
       </g>

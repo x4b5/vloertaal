@@ -194,7 +194,7 @@ export default {
   'w.spellen': () => (
     <g>
       <g transform="translate(13 0) scale(0.88)">
-        <Bubble x={40} y={10} w={72} h={40} naar={[40.3, 93.6, 54.8]}>
+        <Bubble x={40} y={10} w={72} h={40} naar={[40.3, 93.6, 54.8]} zak={6.5}>
           {[54, 76, 98].map((cx) => (
             <g key={cx}>
               <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />

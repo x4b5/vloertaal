@@ -226,7 +226,7 @@ export default {
       {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
       <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
       <Move kind="show">
-        <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]}>
+        <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]} zak={11.5}>
           <QuestionMark x={51} y={23} size={26} color={PAL.sky} />
         </Bubble>
       </Move>
@@ -323,7 +323,7 @@ export default {
         <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" talk reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
       </g>
       <g transform="translate(9 6) scale(0.9)">
-        <Bubble x={8} y={12} w={40} h={24} fill={PAL.paper} depth={PAL.mist} naar={[27.3, 92.9, 37.6]}>
+        <Bubble x={8} y={12} w={40} h={24} fill={PAL.paper} depth={PAL.mist} naar={[27.3, 92.9, 37.6]} zak={10}>
           <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
         </Bubble>
       </g>
@@ -462,7 +462,7 @@ export default {
       <Bust who="bram" x={24} y={134} scale={0.73} expr="neutral" talk />
       <Bust who="amina" x={99} y={134} scale={0.65} expr="disappointed" flip />
       <g transform="translate(9 0) scale(0.85)">
-        <Bubble x={36} y={8} w={58} h={40} naar={[33.2, 105.6, 48.6]}>
+        <Bubble x={36} y={8} w={58} h={40} naar={[33.2, 105.6, 48.6]} zak={24}>
           <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
           <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
         </Bubble>
@@ -475,7 +475,7 @@ export default {
   'w.getuige': () => (
     <g>
       <Bust who="jada" x={39.4} y={124} scale={0.64} expr="thinking" />
-      <Bubble x={50} y={6} w={62} h={46} naar={[51.5, 85.1, 63]}>
+      <Bubble x={50} y={6} w={62} h={46} naar={[51.5, 85.1, 63]} zak={6}>
         <path d="M58 29Q76 9 94 29Q76 49 58 29Z" fill={PAL.white} />
         <path d="M58 29Q76 9 94 29" fill="none" stroke={PAL.skyShade} strokeWidth="3.6" strokeLinecap="round" />
         <circle cx={76} cy={29} r={9} fill={PAL.sky} />
@@ -513,7 +513,7 @@ export default {
         <Bust who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
       </g>
       <g transform="translate(6 3) scale(0.9)">
-        <Bubble x={40} y={6} w={72} h={40} naar={[39, 91.7, 52.6]}>
+        <Bubble x={40} y={6} w={72} h={40} naar={[39, 91.7, 52.6]} zak={20.5}>
           <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
           <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
           <Move kind="grow" grow={0.15} once>
@@ -559,7 +559,7 @@ export default {
       {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
       <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
-      <Bubble x={64} y={8} w={46} h={38} fill="#ffe1db" depth={PAL.redLight} naar={[56.3, 83.9, 74]}>
+      <Bubble x={64} y={8} w={46} h={38} fill="#ffe1db" depth={PAL.redLight} naar={[56.3, 83.9, 74]} zak={7.5}>
         <Move kind="show" once>
           <Cross x={87} y={27} r={13} />
         </Move>

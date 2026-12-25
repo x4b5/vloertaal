@@ -12,7 +12,7 @@ export default {
       <g transform="translate(37 23) scale(0.8)">
         <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 75.6, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121] }]} />
       </g>
-      <Bubble x={4} y={4} w={60} h={39} naar={[64.9, 84, 53.4]}>
+      <Bubble x={4} y={4} w={60} h={39} naar={[64.9, 84, 53.4]} zak={30}>
         <g transform="translate(-7 -7) scale(0.5)">
           <Kop who="jada" expr="pleased" />
         </g>

@@ -295,7 +295,7 @@ export default {
     <g>
       <Bust who="bram" x={33} y={122} scale={0.6} expr="pleased" talk />
       <Bust who="jada" x={92} y={122} scale={0.54} expr="pleased" flip />
-      <Bubble x={50} y={10} w={60} h={42} naar={[44.6, 85.5, 60]}>
+      <Bubble x={50} y={10} w={60} h={42} naar={[44.6, 85.5, 60]} zak={6}>
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />
         </Move>
@@ -408,7 +408,7 @@ export default {
           </g>
         </Move>
       ) }]} />
-      <Bubble x={64} y={4} w={48} h={42} naar={[48.3, 81.9, 74]}>
+      <Bubble x={64} y={4} w={48} h={42} naar={[48.3, 81.9, 74]} zak={7.5}>
         <Calendar x={74} y={15} w={28} h={26} mark={6} />
       </Bubble>
     </g>

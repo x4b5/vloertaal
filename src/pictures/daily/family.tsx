@@ -64,12 +64,12 @@ export default {
   'w.taal': () => (
     <g>
       <g transform="translate(3 0) scale(0.85)">
-        <Bubble x={10} y={12} w={48} h={32} naar={[39.8, 98.2, 46.2]}>
+        <Bubble x={10} y={12} w={48} h={32} naar={[39.8, 98.2, 46.2]} zak={9.5}>
           <path d="M18 28Q22 20 26 28T34 28T42 28T50 28" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
         </Bubble>
       </g>
       <g transform="translate(15 0) scale(0.85)">
-        <Bubble x={64} y={22} w={46} h={32} fill={PAL.yellowShine} depth={PAL.yellow} naar={[81.1, 103.3, 75.6]}>
+        <Bubble x={64} y={22} w={46} h={32} fill={PAL.yellowShine} depth={PAL.yellow} naar={[81.1, 103.3, 75.6]} zak={10}>
           <path d="M71 43V33H79V43H87V33H95V43H103V33" fill="none" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
         </Bubble>
       </g>

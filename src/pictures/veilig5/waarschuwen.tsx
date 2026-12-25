@@ -12,7 +12,7 @@ export default {
       {/* Calling: short lines from the mouth side */}
       <Motion x={20} y={84} dir={-170} spread={60} n={3} len={6} gap={5} color={PAL.red} width={3} />
       {/* The speech bubble with the warning in it */}
-      <Bubble x={52} y={8} w={58} h={44} naar={[51.8, 86.3, 63]}>
+      <Bubble x={52} y={8} w={58} h={44} naar={[51.8, 86.3, 63]} zak={8.5}>
         <path d="M81 16.5L99 46H63Z" fill={PAL.yellow} stroke={PAL.red} strokeWidth="4" />
         <path d="M88.5 31.5L99 46H81Z" fill={PAL.yellowShade} opacity=".5" />
         <path d="M81 25.5V35.5" stroke={PAL.red} strokeWidth="4" />

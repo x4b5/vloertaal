@@ -524,35 +524,40 @@ export function Box({ x = 30, y = 50, w = 52, h = 44, depth = 16, open = false, 
  * Speech bubble: a box with small rounded corners (style B: radius 4 at most, never a pill), a tail
  * and a darker "depth" edge underneath. Put dots, a mark, a hand or an icon inside as `children`.
  */
-export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', naar, fill = '#e3f5ff', depth = PAL.ice, children }: {
+export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', naar, zak = 0, fill = '#e3f5ff', depth = PAL.ice, children }: {
   x?: number; y?: number; w?: number; h?: number;
   tail?: 'left' | 'right' | 'none';
-  /** The tail bends to the one who speaks: its tip (just in front of the mouth) and where it leaves the lower edge (clear of a hat's rim). */
+  /** The tail bends to the one who speaks: the mouth it points at and where it leaves the lower edge (clear of a hat's rim). */
   naar?: [number, number, number];
+  /** The bubble with all in it this much lower: close above the head of who speaks. */
+  zak?: number;
   /** Light tint by default, so the bubble also shows on a white card. */
   fill?: string; depth?: string;
   children?: ReactNode;
 }) {
   const r = Math.min(4, h / 4);
   const tx = tail === 'left' ? x + w * 0.26 : x + w * 0.74;
-  const tip = tail === 'left' ? tx - 9 : tx + 9;
-  const [mx, mondY, bx] = naar ?? [0, 0, 0];
-  // A long tail stops on its way to the mouth: it points, it does not touch
-  const kort = Math.max(0, mondY - y - h - 20) * 0.2;
-  const [px, py] = [mx + (bx - mx) * (kort / 60), mondY - kort];
-  const b = Math.min(6, w * 0.15);
+  const tip = tail === 'left' ? tx - 7 : tx + 7;
+  // A short tail (25 December 2026, the owner: "niet mooi als die zo lang is"): it points at the mouth, it does not go there
+  const [mx, mondY, bx] = naar ? [naar[0], naar[1] - zak, naar[2]] : [0, 0, 0];
+  const b = Math.min(4.6, w * 0.12);
   // A mouth beside the bubble: the tail leaves the side
-  const kant = naar && py < y + h ? (px < x ? x : x + w) : undefined;
-  const my = Math.min(Math.max(py, y + r + 5), y + h - r - 5);
-  const zij = kant === undefined ? '' : px < x ? `V${r1(my + 5)}L${r1(px)} ${r1(py)}L${x} ${r1(my - 5)}` : `V${r1(my - 5)}L${r1(px)} ${r1(py)}L${x + w} ${r1(my + 5)}`;
-  const q = y + h + (py - y - h) * 0.55;
+  const kant = naar && mondY < y + h ? (mx < x ? x : x + w) : undefined;
+  const my = Math.min(Math.max(mondY, y + r + 5), y + h - r - 5);
+  const [vx, vy] = kant === undefined ? [bx, y + h] : [kant, my];
+  // Never flat along the edge: the tail goes down at least as much as it goes aside
+  const [zx, zy] = [mx - vx, kant === undefined ? Math.max(mondY - vy, Math.abs(mx - vx)) : mondY - vy];
+  const ver = Math.hypot(zx, zy) || 1;
+  const punt = Math.min(11, ver - 1) / ver;
+  const [px, py] = [vx + zx * punt, vy + zy * punt];
+  const zij = kant === undefined ? '' : px < x ? `V${r1(my + b)}L${r1(px)} ${r1(py)}L${x} ${r1(my - b)}` : `V${r1(my - b)}L${r1(px)} ${r1(py)}L${x + w} ${r1(my + b)}`;
   const bottom = tail === 'none' || kant !== undefined ? ''
-    : naar ? `H${r1(bx + b)}Q${r1(bx + b * 0.6)} ${r1(q)} ${r1(px)} ${r1(py)}Q${r1(bx - b * 0.5)} ${r1(q)} ${r1(bx - b)} ${y + h}`
-      : `H${r1(tx + 8)}L${r1(tip)} ${y + h + 13}L${r1(tx - 8)} ${y + h}`;
+    : naar ? `H${r1(bx + b)}Q${r1(bx + b * 0.5)} ${r1(vy + (py - vy) * 0.5)} ${r1(px)} ${r1(py)}Q${r1(bx - b * 0.6)} ${r1(vy + (py - vy) * 0.6)} ${r1(bx - b)} ${y + h}`
+      : `H${r1(tx + 7)}L${r1(tip)} ${y + h + 10}L${r1(tx - 5)} ${y + h}`;
   const d = `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}${kant === x + w ? zij : ''}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}` +
     `${bottom}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}${kant === x ? zij : ''}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
   return (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" transform={zak ? `translate(0 ${zak})` : undefined},${y},${w},${h},${zak}`}>
       <path d={d} fill={depth} stroke={depth} strokeWidth="1.2" transform="translate(0 3)" />
       <path d={d} fill={fill} stroke={fill} strokeWidth="1.2" />
       {children}

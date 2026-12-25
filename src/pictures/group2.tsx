@@ -18,7 +18,7 @@ export default {
         { side: 'l', pose: 'side', x: 24, y: 92, rotate: -50, scale: 0.5, mirror: true, elbow: [28, 114] },
         { side: 'r', pose: 'side', x: 89, y: 92, rotate: 50, scale: 0.5, elbow: [84, 114] },
       ]} tilt={9} bold />
-      <Bubble x={68} y={5} w={44} h={36} naar={[69.7, 85, 80.8]}>
+      <Bubble x={68} y={5} w={44} h={36} naar={[69.7, 85, 80.8]} zak={13.5}>
         <QuestionMark x={90} y={23} size={27} color={PAL.sky} />
       </Bubble>
     </g>
