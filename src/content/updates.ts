@@ -17,6 +17,14 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-25',
+    items: [
+      'De woordenlijsten op de site hebben nu tekeningen en geluid, in elke hulptaal. Tik op het luidspreker-knopje en je hoort het Nederlandse woord of de zin.',
+      'Deel je een pagina in je eigen taal, bijvoorbeeld via WhatsApp? Dan staat er nu ook een plaatje in die taal bij.',
+      'Nieuw voor werkgevers: Taaltraining op de werkvloer. Met voorbeeldzinnen en een plan voor vier weken, voor techniek, zorg, bouw en logistiek.',
+    ],
+  },
+  {
     date: '2026-12-24',
     items: [
       'Nieuw: een echt gesprek aan het einde van een onderwerp. Een collega zegt iets, jij zegt jouw zin hardop. Zo voer je een gesprek van vier tot zes zinnen die je al kent uit de lessen. Daarna kan het nog een keer, uit je hoofd. Er wordt niets opgenomen en je krijgt geen score. Bij 83 onderwerpen, in alle hulptalen.',

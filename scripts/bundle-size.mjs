@@ -16,7 +16,10 @@
 //    recording and is fetched per clip), so also the help languages, pictures and site pages;
 //  - tip pages: the workplace tips as web pages in every language (/pl/tip/…, src/lib/tipPages.ts),
 //    over a thousand small pages for search engines. No phone downloads them with the app (the
-//    service worker does not keep them), so they have a limit of their own and do not count in dist.
+//    service worker does not keep them), so they have a limit of their own and do not count in dist;
+//  - web pictures: the pictures only the site pages use (woorden/*.webp on the word lists, each loaded
+//    when it scrolls into view, src/lib/wordMedia.ts; delen/*.png, the share picture per language). As
+//    with the tip pages, no phone downloads them with the app. 25 December 2026: 967 + 15 of them.
 //
 // Raising a limit is allowed, but on purpose: say why in the pull request. The owner's request,
 // 4 November 2026 (fase 3, "snel op een goedkope telefoon").
@@ -169,7 +172,10 @@ export const LIMITS = {
   // 21 November 2026: room for about five more sector units (see above).
   // 23 November 2026: six new sectors, 48 tips more (see above); later that day 46 more.
   // 4 December 2026: two new sectors, Dieren and Hotel en recreatie (see above).
-  'tip pages': 14500,
+  // 25 December 2026: 14500 → 15000, pictures and sound on the 495 word lists (about 1.5 kB a page), at 14637 kB.
+  'tip pages': 15000,
+  // 25 December 2026: about 6 MB, room for new words.
+  'web pictures': 8000,
 };
 
 /** The files behind 'first home' (assets/<name>-*.js): the word pictures, the lesson texts, the tips. */
@@ -181,6 +187,9 @@ export const FIRST_HOME = ['wordsFirst', 'work', 'culture'];
  * phone downloads with the app.
  */
 export const isTipPage = (file) => /^[a-z]{2,3}\/(tip|learn-dutch)\//.test(file);
+
+/** A picture only the site pages use: see 'web pictures' above. */
+export const isWebPicture = (file) => /^(woorden|delen)\//.test(file);
 
 const gz = (buf) => gzipSync(buf, { level: 9 }).length;
 const kb = (n) => (n / 1024).toFixed(1);
@@ -225,6 +234,7 @@ export function measure(dist) {
   let all = 0;
   let audio = 0;
   let tips = 0;
+  let web = 0;
   const files = [];
   const visit = (dir) => {
     for (const name of readdirSync(dir)) {
@@ -232,9 +242,10 @@ export function measure(dist) {
       if (statSync(path).isDirectory()) visit(path);
       else if (name.endsWith('.mp3')) audio += statSync(path).size;
       else {
-        const n = /\.(png|ico|woff2?|mp3)$/.test(name) ? statSync(path).size : gz(readFileSync(path));
+        const n = /\.(png|webp|ico|woff2?|mp3)$/.test(name) ? statSync(path).size : gz(readFileSync(path));
         const file = relative(dist, path).replace(/\\/g, '/');
         if (isTipPage(file)) tips += n;
+        else if (isWebPicture(file)) web += n;
         else {
           all += n;
           files.push([file, n]);
@@ -246,7 +257,7 @@ export function measure(dist) {
   return {
     entry,
     startFiles: [...start].sort(),
-    sizes: { 'start file': size(entry), start: startSize, 'first home': startSize + home.reduce((a, [, n]) => a + n, 0), dist: all, 'tip pages': tips },
+    sizes: { 'start file': size(entry), start: startSize, 'first home': startSize + home.reduce((a, [, n]) => a + n, 0), dist: all, 'tip pages': tips, 'web pictures': web },
     home,
     audio,
     largest: files.sort((a, b) => b[1] - a[1]).slice(0, 12),

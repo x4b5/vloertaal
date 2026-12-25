@@ -30,7 +30,9 @@ import { RULES_TOPIC_PAGES, rulesTopicPage } from './src/lib/rulesPages';
 import { sitemap } from './src/lib/sitemap';
 import { TIP_PAGES, tipPage, tipsIndexPage } from './src/lib/tipPages';
 import { TOPIC_PAGES, topicPage, topicsIndexPage } from './src/lib/topicPages';
+import { TRAINING_PAGES, trainingPage, trainingSectorPage } from './src/lib/trainingPages';
 import { packVoices } from './src/lib/voicesIndex';
+import { SAY_JS_FILE, useRecordings } from './src/lib/wordMedia';
 import { langTag, languageMeta, NL_META } from './src/i18n/meta';
 import { uiEn, type LangCode } from './src/i18n/types';
 import { packText } from './src/lib/pageTexts';
@@ -195,6 +197,9 @@ function langPagesPlugin(): Plugin {
     generateBundle() {
       // The plain pages' shared stylesheet (src/lib/plainPage.ts SITE_CSS).
       this.emitFile({ type: 'asset', fileName: SITE_CSS.fileName, source: SITE_CSS.source });
+      this.emitFile({ type: 'asset', fileName: SAY_JS_FILE.fileName, source: SAY_JS_FILE.source });
+      // (The word lists play the app's recordings.)
+      useRecordings(JSON.parse(readFileSync(resolve(import.meta.dirname, 'public/audio-el/voices.json'), 'utf8')));
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/index.html`, source: langPage(p.code) });
       for (const p of LANG_PAGES) this.emitFile({ type: 'asset', fileName: `${p.code}/tip/index.html`, source: tipsIndexPage(p.code) });
       for (const t of TIP_PAGES) this.emitFile({ type: 'asset', fileName: `${t.path.slice(1)}index.html`, source: tipPage(t.code, t.tip) });
@@ -208,6 +213,7 @@ function langPagesPlugin(): Plugin {
       for (const p of PRIVACY_SHORT_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: privacyShortPage(p.code) });
       for (const p of RULES_TOPIC_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: rulesTopicPage(p) });
       this.emitFile({ type: 'asset', fileName: 'voor-begeleiders/index.html', source: coachPage() });
+      for (const p of TRAINING_PAGES) this.emitFile({ type: 'asset', fileName: `${p.path.slice(1)}index.html`, source: p.id ? trainingSectorPage(p.id) : trainingPage() });
       this.emitFile({ type: 'asset', fileName: 'meekijken/index.html', source: askPage() });
       this.emitFile({ type: 'asset', fileName: 'groep/index.html', source: groepPage() });
       for (const f of briefjeFiles()) this.emitFile({ type: 'asset', ...f });

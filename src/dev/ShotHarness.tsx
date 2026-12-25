@@ -29,6 +29,7 @@ import { dayKey, emptyProgress, workWeek, type Progress } from '../lib/progress'
 import { Milestone, StreakStopped } from '../components/Milestone';
 import { BootFailed } from '../components/Splash';
 import { StoryShot } from './StoryShot';
+import { WoordenShot } from './WoordenShot';
 import { breatherIn } from '../lib/breather';
 import { askAgainLine, dailyCard, dailyLesson, dailyRuleLesson, gradedStepIds } from '../lib/spaced';
 import { REVIEW_FIRST_ABOVE } from '../lib/pace';
@@ -167,6 +168,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   if (shot === 'diepte') return <DepthShot q={q} />;
   if (shot === 'pictures' && q.get('ids')) return <PictureIds ids={q.get('ids')!.split(',')} />;
   if (shot === 'pictures') return <PicturesSheet />;
+  if (shot === 'woorden') return <WoordenShot />;
   // "Vloertaal kan niet starten" (src/components/Splash.tsx BootFailed): /?shot=bootfailed. As the
   // real screen, it reads this browser's save (vloertaal:v1) for the help language; without a save
   // only "Opnieuw beginnen" shows.
