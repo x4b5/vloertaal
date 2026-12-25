@@ -160,3 +160,25 @@ export function digit(a: Pt, c: Pt, b: Pt, w0: number, w1: number): string {
   }
   return `M${near.join('L')}A${r1(w1 / 2)} ${r1(w1 / 2)} 0 0 0 ${far.join('L')}A${r1(w0 / 2)} ${r1(w0 / 2)} 0 0 0 ${near[0]}Z`;
 }
+/**
+ * "stop": the flat hand held up, the fingers closed against each other and the thumb along the palm (the owner,
+ * 25 December 2026, about "nee": with spread fingers "lijkt het te veel op een hand die zwaait"). `open` is for waving.
+ */
+MEER.stop = (huid) => (
+  <>
+    <Vinger q={[[8.3, -17], [8.8, -27], [8.8, -32], [8.5, -37.8]]} w={5.7} huid={huid} plooi />
+    <Vinger q={[[-8, -20], [-8.6, -31.4], [-8.5, -37], [-7.8, -43.4]]} w={6.5} huid={huid} plooi />
+    <Vinger q={[[3.2, -21], [3.7, -33.4], [3.7, -39.4], [3.4, -45.8]]} w={6.4} huid={huid} plooi />
+    <Vinger q={[[-2.5, -21], [-2.4, -34.4], [-2.3, -41.2], [-2, -48]]} w={6.7} huid={huid} plooi />
+    {deel(huid, 'M-6.8 1.4C-7 -1.4 -9.4 -3.6 -11 -7.6C-12.2 -11.4 -11.6 -17 -11.3 -21.4C-11 -24.4 -8.8 -25.4 -6 -25.6C-3.4 -26.8 0 -26.8 2.6 -26C6 -25.8 9.8 -24.4 11 -21C11.8 -17.6 12 -12.4 10.8 -8C9.8 -4.6 7.2 -2 6.8 1.4Z')}
+    {/* The thumb lies along the side of the hand, its tip at the root of the index finger */}
+    <path d={vinger([[-8.6, -7], [-12.6, -12.6], [-13.6, -18.4], [-12.2, -25.6]], 7, true)} fill={huid.lijn} opacity=".3" transform="translate(1.2 .5)" />
+    <Vinger q={[[-7, -6.4], [-12.4, -12.4], [-13.9, -18.4], [-12.7, -25.8]]} w={7.1} huid={huid} duim plooi />
+    {deel(huid, 'M-6.8 1.2C-7 -1 -9 -3.4 -11.6 -7.4C-12.8 -10.8 -11 -14.8 -8.6 -15.4C-4 -14.8 -1.6 -9.4 -2.6 -4C-3 -1.6 -3.6 .2 -3.8 1.4Z')}
+    <path d="M10.8 -8C12 -12.4 11.8 -17.6 11 -21C9.4 -18 9.4 -12 7.6 -8C6 -4.6 4.2 -2 3.6 1.4H6.8C7.2 -2 9.8 -4.6 10.8 -8Z" fill={huid.sh} opacity=".45" />
+    <path d="M-3 -15.4C1 -18 5 -17.4 6.8 -14C6.4 -9 3 -5 -.6 -4C-.6 -8.4 -1.4 -12.4 -3 -15.4Z" fill={huid.sh} opacity=".26" />
+    {streep(huid, 'M-9 -16C-4.6 -15.4 -1.6 -10.2 -2.8 -3', 0.6, 0.9)}
+    {streep(huid, 'M-8.6 -17.4C-4 -17.4 2.4 -15.4 6.4 -11.4M10 -18.4C6 -17.6 0 -19 -2.8 -23', 0.42)}
+    {streep(huid, 'M-8.2 -25C-7.4 -24.2 -6.4 -24.2 -5.6 -25.2M-.6 -26Q.2 -25 1.2 -25.8M5.6 -25Q6.6 -24 7.6 -24.4', 0.55)}
+  </>
+);

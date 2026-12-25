@@ -69,7 +69,6 @@ export default {
   // down to a flat steel plate and blow a tan puff of dust and chips off its left end.
   'w.persluchtpistool': () => {
     const c = coil();
-    const g = (a: P, b: P) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
     const id = `pl-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
     return (
       <g strokeLinejoin="round">

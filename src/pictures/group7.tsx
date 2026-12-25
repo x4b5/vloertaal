@@ -200,7 +200,7 @@ export default {
   'w.weigeren': () => (
     <g>
       {/* Her hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
       {/* The danger she refuses */}
       <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />
       <ExclaimMark x={96} y={28} size={15} color={PAL.ink} />
