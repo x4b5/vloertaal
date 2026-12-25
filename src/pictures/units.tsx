@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Halo, Motion, QuestionMark, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
+import { Box, Halo, Motion, QuestionMark, Sparkle, Ground, PAL } from './kit';
 import { Helm, Kop } from '../components/Kop';
 import { BustBody, CAST_SIZE } from './bustBody';
 
@@ -24,14 +24,15 @@ const unitPictures: Record<string, () => JSX.Element> = {
       <Motion x={98} y={20} dir={-30} spread={70} len={8} gap={6} color={PAL.white} width={3.8} />
     </g>
   ),
-  // Asking for help: a raised hand and a question bubble.
+  // Asking for help: Amina puts up her finger, as you do in a class or a team, and asks: her question
+  // stands over her. Not an open hand: that waves (Xavier, 25 December 2026).
   'u.help': () => (
     <g>
       <Halo />
+      <Bust who="amina" x={42} y={113} scale={0.7} reach={[{ side: 'r', pose: 'point', x: 87, y: 73, rotate: 3, scale: 0.66, elbow: [87, 104] }]} />
       {/* A speech bubble: the full one is in ./kitMeer.tsx, which loads later */}
-      {[PAL.ice, '#e3f5ff'].map((c, i) => <path key={c} d="M62 12H102Q106 12 106 16V48Q106 52 102 52H77L63.5 62L65.5 52H62Q58 52 58 48V16Q58 12 62 12Z" fill={c} transform={i ? undefined : 'translate(0 3)'} />)}
-      <QuestionMark x={82} y={32} size={28} color={PAL.sky} />
-      <Hand pose="open" x={42} y={84} rotate={-8} scale={1.05} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {[PAL.ice, '#e3f5ff'].map((c, i) => <path key={c} d="M62 3H100Q104 3 104 7V32Q104 36 100 36H74L62.5 45L65 36H62Q58 36 58 32V7Q58 3 62 3Z" fill={c} transform={i ? undefined : 'translate(0 2.4)'} />)}
+      <QuestionMark x={81} y={19.6} size={24} color={PAL.sky} />
     </g>
   ),
   // Safety first: the yellow hard hat.
