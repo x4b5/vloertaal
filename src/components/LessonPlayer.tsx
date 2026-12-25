@@ -30,8 +30,9 @@ export const cantBeHeard = (e: Exercise) => unheard(e, (text) => !surelySilent(t
 import { useVoices } from './useVoices';
 import { tileDiff } from '../lib/answers';
 import { breakable } from '../lib/dutch';
-import { buildLesson, comesBack, forRetry, isGraded, isRuleExercise, needsAudio, readBackAt, unheard, warmUpLength, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
+import { buildLesson, comesBack, forRetry, isGraded, isReadPage, isRuleExercise, needsAudio, readBackAt, unheard, warmUpLength, wordsInSentence, type Exercise, type RuleKind } from '../lib/exercises';
 import { ChromeBack } from './ChromeBack';
+import { useFitScreen } from './useFitScreen';
 import { feedbackMeaningKey, feedbackTitle } from '../lib/feedbackTitle';
 import { offerSkipSound } from '../lib/skipSound';
 import { deviceLabel, firstReportHint, reportAsks, reportMail } from '../lib/report';
@@ -1127,6 +1128,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       return;
     }
     if (performance.now() - footChanged.current < 300) return;
+    if (turnPage(1)) return;
     if (checked || autoContinue) { if (!knowsGo) { markGoKnown(); setKnowsGo(true); } }
     if (checked) next();
     else check();
@@ -1296,6 +1298,17 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const chatReason = ex.kind === 'chat' && !ex.reverse && feedback && !answer.correct ? chatWhy(ex.dialogue.reply.id) : undefined;
   const why = ex.kind === 'situation' ? gloss(ex.tip.why.id, ex.tip.why.en, lang) : chatReason ? gloss(chatReason.id, chatReason.en, lang) : null;
   const whyLine = why && <WhyLine why={why} lang={lang} rtl={rtl} />;
+  // Everything of an exercise on one screen (src/components/useFitScreen.ts); a long page that is
+  // only read comes in pages.
+  const readPages = useFitScreen({ player: playerRef, slide: slideRef, foot: footRef, exercise: key, checked, readPage: !resting && isReadPage(ex), off: footStatic });
+  const turnPage = (by: 1 | -1) => {
+    if (!readPages.turn(by)) return false;
+    footChanged.current = performance.now();
+    stopSpeech();
+    // The title (it stays on every page) again, so a screen reader reads on from the new lines.
+    slideRef.current?.querySelector<HTMLElement>('.prompt')?.focus({ preventScroll: true });
+    return true;
+  };
   const autoContinue = ex.kind === 'intro' || ex.kind === 'match' || ex.kind === 'tip' || ex.kind === 'saying' || ex.kind === 'speak' || ex.kind === 'klank' || (isRuleExercise(ex) && !isGraded(ex));
   // One bar: ink for done, yellow for where you are, a kraft tail for mistakes that come back.
   const bar = barParts(index, checked, initial.length, queue.length);
@@ -1456,7 +1469,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
         <ShowHow key={`how-${key}`} kind={!isCheck && !resting && (ex.kind === 'build' || ex.kind === 'match' || ex.kind === 'type') ? ex.kind : null} root={bodyRef} />
         <div className={`ex-slide ${entering ? 'ex-enter' : ''}`} key={key} ref={slideRef}>
         {/* A question in parts on more pages: the back arrow to the page before, to read it again. */}
-        {backTo !== null && <div className="ex-back"><ChromeBack lang={lang} onBack={readBack} /></div>}
+        {/* On a later page of a long tip or rule: back to the page before (shown by src/fit.css). */}
+        {(backTo !== null || readPages.pages > 1) && <div className={`ex-back ${backTo === null ? 'ex-back-page' : ''}`}><ChromeBack lang={lang} onBack={() => { if (!turnPage(-1)) readBack(); }} /></div>}
         {/* The Belgian course: a lesson that is still the Dutch one says so, on its first step. */}
         {index === warmN && lesson.rule?.note && <p className="rule-country-note" role="note" lang="nl">{lesson.rule.note}</p>}
         {/* The language course in Belgium: a Dutch lesson that differs there says so (docs/taal-belgie.md). */}
@@ -1511,6 +1525,12 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
           >
             <ChevronDownIcon size={22} />
           </button>
+        )}
+        {/* A long tip or rule in pages: which one this is. */}
+        {readPages.pages > 1 && (
+          <span className="page-dots" role="img" aria-label={`${readPages.page + 1} / ${readPages.pages}`}>
+            {Array.from({ length: readPages.pages }, (_, i) => <span key={i} className={i === readPages.page ? 'is-now' : ''} />)}
+          </span>
         )}
         <div className="foot-inner">
           {/* Always present, so screen readers hear what is put in it one tick after Check. */}

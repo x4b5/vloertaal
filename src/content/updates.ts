@@ -19,6 +19,8 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-25',
     items: [
+      'In een les staat alles nu op één scherm. Je hoeft niet meer naar beneden te vegen: tekeningen en ruimte worden kleiner als je telefoon klein is. Een lange uitleg komt op twee of meer pagina\'s; met de knop onderaan ga je verder.',
+      'De tip over de uitspraak onder een nieuw woord is weg, want het was te veel tekst. De streep onder de lastige klank blijft. Hoe je de klank maakt, staat bij Hulp, bij "Hoe zeg je het?".',
       'Juridische teksten nagekeken bij de overheid en verbeterd. Nederland: huur van je minimumloon, je gezondheid bij een sollicitatie, geld bij ontslag, werken op hoogte, extra geboorteverlof en het melden van een ongeluk. De rekensommen over loon gebruiken nu 20 euro per uur, want het minimumloon gaat omhoog.',
       'België: werk je via een interimkantoor of heb je een studentenjob? Dan zijn de eerste 3 werkdagen meestal een proeftijd. Eerder stond er dat een proeftijd niet meer bestaat. Ook nieuw: hoeveel er voor een boete of schade van je loon af mag.',
       'Het scherm van een onderwerp is rustiger. Je ziet alleen de volgende les groot; tik op bijvoorbeeld "5 lessen" voor de rest. De tekening is lager, en eronder staat een knop naar alle onderwerpen. Het spiekkaartje staat niet meer op dit scherm: je kunt het openen als je een onderwerp klaar hebt.',

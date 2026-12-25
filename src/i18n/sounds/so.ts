@@ -73,12 +73,6 @@ const t: CultureTranslation = {
     'k.uitleg.ui': "Ku bilow af badh furan iyo bushimo wareegsan. Kadib bushimaha yaree, ilaa “uu”. Bushimuhu way wareegsan yihiin weli.", // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ij': "Ku bilow af badh furan iyo bushimo ballaaran. Kadib afka ku dhowaad xir, ilaa “ie”.", // nieuw, nalezen // nagelezen AI 28 nov
     'k.uitleg.ou': "Ku bilow af furan. Kadib bushimaha ka dhig yar oo wareegsan, ilaa “oe”.", // nieuw, nalezen // nagelezen AI 28 nov
-    // The one-line tip on a word card (src/lib/wordKlank.ts); {k} is the sound's letters in that word.
-    'k.tip.ui': "Fiiro u yeelo “{k}”: bushimuhu way wareegsan yihiin ilaa dhammaadka.", // nieuw, nalezen
-    'k.tip.eu': "Fiiro u yeelo “{k}”: bushimo wareegsan, carrabku hore.", // nieuw, nalezen
-    'k.tip.uu': "Fiiro u yeelo “{k}”: bushimo sida dhunkasho, carrabku hore.", // nieuw, nalezen
-    'k.tip.ij': "Fiiro u yeelo “{k}”: bushimo ballaaran, sida dhoola-caddayn.", // nieuw, nalezen
-    'k.tip.g': "Fiiro u yeelo “{k}”: gadaasha afka, hawo la socoto.", // nieuw, nalezen
   },
 };
 export default t;
