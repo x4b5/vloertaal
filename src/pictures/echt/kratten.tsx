@@ -33,6 +33,8 @@ export const kratGroenAchter = kratAchter('groen', '#2f8a4e');
 export const kratGroenVoor = kratVoor('groen', '#2f8a4e');
 export const kratRoodAchter = kratAchter('rood', '#cf3a2f');
 export const kratRoodVoor = kratVoor('rood', '#cf3a2f');
+export const kratBlauwAchter = kratAchter('blauw', '#2c6fa8');
+export const kratBlauwVoor = kratVoor('blauw', '#2c6fa8');
 
 /** What goes to the chemical waste: a paint tin with a dripping rim, a dark bottle, batteries. Between the crate's back and front. */
 export const chemisch = teken('chemisch', (p) => {

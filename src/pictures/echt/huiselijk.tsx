@@ -3,7 +3,7 @@ import { blok, teken, tint, type Teken } from './teken';
 /** A cuddly rabbit, an upright vacuum cleaner, a paint brush, a wallet and a ratchet strap (25 December 2026), in "Echt licht". */
 
 /** A soft edge of short fur along an oval: strokes that point outward. */
-function vacht(p: Teken, x: number, y: number, a: number, b: number, kleur: string, n = 60): void {
+export function vacht(p: Teken, x: number, y: number, a: number, b: number, kleur: string, n = 60): void {
   let d = ''; for (let i = 0; i < n; i++) { const h = (i / n) * Math.PI * 2; const u = x + Math.cos(h) * a; const v = y + Math.sin(h) * b; const s = 3 + (i * 7) % 3; d += `M${(u - Math.cos(h) * 4).toFixed(1)} ${(v - Math.sin(h) * 4).toFixed(1)}L${(u + Math.cos(h + 0.4) * s).toFixed(1)} ${(v + Math.sin(h + 0.4) * s).toFixed(1)}`; }
   p.l(d, kleur, 2.2);
 }
