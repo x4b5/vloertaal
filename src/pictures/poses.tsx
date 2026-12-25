@@ -4,7 +4,7 @@ import type { Expr } from '../components/Faces';
 import { Kop, type Gevoel } from './leven/kop';
 import { CAST_SIZE } from './bustBody';
 import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
-import { PAL, SKIN, r1, type Pt } from './kit';
+import { Hand, PAL, SKIN, r1, type Pt } from './kit';
 
 /*
  * A cast member in a pose that the kit's `Figure` (./bust.tsx) cannot stand in: sitting, getting up,
@@ -55,6 +55,8 @@ export type PoseProps = {
   farArm?: PoseLimb;
   /** Off: the near arm ends at the cuff, for hands drawn there (`Greep`). */
   hand?: boolean;
+  /** Both hands open, the fingers spread (someone who falls). */
+  open?: boolean;
   /** The shoes' turn about the ankle, in degrees (+ toe down). */
   nearFoot?: number;
   farFoot?: number;
@@ -83,7 +85,7 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, open = false }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
@@ -97,8 +99,11 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
 
   const bare = who === 'jada' && !clothes;
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
+    <>
+    {open && <Hand x={joints[1][0]} y={joints[1][1]} rotate={(Math.atan2(joints[1][1] - joints[0][1], joints[1][0] - joints[0][0]) * 180) / Math.PI + 90} scale={0.23} skin={[skin, skinShade]} mirror={far} />}
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={far || hand} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={!open && (far || hand)} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+    </>
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.

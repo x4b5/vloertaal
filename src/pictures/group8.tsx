@@ -244,7 +244,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <WetSign x={96} y={104} s={0.5} />
       {/* The slipping figure: legs fly forward, arms up */}
       <Move kind="tip" turn={20} at={[46, 100]} once>
-        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" thighFront
+        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" open thighFront
           near={[[20, -4], [36, -14]]} nearFoot={-62} far={[[13, 13], [28, 22]]} farFoot={-28}
           nearArm={[[2, -31], [10, -44]]} farArm={[[-27, -25], [-33, -38]]} />
       </Move>

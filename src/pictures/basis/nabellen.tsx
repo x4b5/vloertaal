@@ -7,11 +7,11 @@ export default {
   // question (a speech bubble with a question mark): "Have you decided yet?"
   'w.nabellen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bubble x={74} y={8} w={36} h={30} naar={[64.2, 75.6, 83.4]}>
-        <QuestionMark x={92} y={23} size={24} color={PAL.sky} />
+      <Bubble x={6} y={8} w={36} h={30} naar={[37, 78, 18]}>
+        <QuestionMark x={24} y={23} size={24} color={PAL.sky} />
       </Bubble>
       {/* The phone at her ear, her fingers round it, her arm from her own shoulder, the elbow out */}
-      <Bust who="jada" x={50} y={124} scale={0.8} expr="neutral" talk bold look="l" reach={[{ side: 'r', pose: 'bel', x: 77, y: 92, rotate: 4, scale: 0.66, elbow: [92, 119] }]} />
+      <Bust who="jada" x={50} y={124} scale={0.8} expr="neutral" talk bold look="l" reach={[{ side: 'r', pose: 'bel', x: 69.4, y: 91, rotate: 4, scale: 0.66, elbow: [92, 119] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

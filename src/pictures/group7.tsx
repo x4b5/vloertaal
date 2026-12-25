@@ -137,7 +137,7 @@ export default {
       <Move kind="drop" dy={-20}>
         <Move kind="tip" turn={50} at={[62, 62]}>
           {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
-          <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" gaze={[0, -1]}
+          <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" open gaze={[0, -1]}
             near={[[16, -10], [30, -6.4]]} far={[[14, 5], [23.4, 18]]}
             nearFoot={-66} farFoot={-40}
             nearArm={[[-6, -34], [5.4, -39.4]]} farArm={[[-37, 1], [-47, -8]]}

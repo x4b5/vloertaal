@@ -271,7 +271,7 @@ export default {
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.orange} strokeWidth="1.6" strokeLinecap="round" />
       <Move kind="turn" turn={-30} at={[72, 100]} once>
-        <Pose who="bram" x={52} y={66} s={0.94} lean={48} expr="disappointed" gaze={[1, 0.4]}
+        <Pose who="bram" x={52} y={66} s={0.94} lean={48} open emotion="afraid" gaze={[1, 0.4]}
           near={[[14, 18], [21, 36]]} far={[[-12, 14], [-28, 20]]} farFoot={-30}
           nearArm={[[32, -10], [43, -2]]} farArm={[[30, -20], [44, -18]]}
         />
