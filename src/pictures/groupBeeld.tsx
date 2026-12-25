@@ -1,3 +1,4 @@
+import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
@@ -64,19 +65,6 @@ function Bolt({ x, y, s }: { x: number; y: number; s: number }) {
         <path d="M70 8L28 66H56L44 112L94 46H66L80 8Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="5" strokeLinejoin="round" />
       </Shade>
       <Shine d="M64 18L44 48" color={PAL.yellowShine} width={4} opacity={0.8} />
-    </g>
-  );
-}
-
-/** The height board of "de meetlat" (hotel/meetlat), without the child. */
-function HeightBoard() {
-  return (
-    <g>
-      <rect x="62" y="100" width="34" height="5" rx="1.4" fill={PAL.steelDark} />
-      <rect x="70" y="12" width="18" height="90" rx="2" fill={PAL.yellow} />
-      {[20, 38, 56, 74, 92].map((y) => <rect key={y} x="70" y={y} width="18" height="9" fill={PAL.sky} />)}
-      <rect x="82" y="12" width="6" height="90" fill="#000" opacity=".12" />
-      <path d="M70 29.5H76M70 47.5H76M70 65.5H76M70 83.5H76" stroke={PAL.ink} strokeWidth="1.6" />
     </g>
   );
 }
@@ -317,9 +305,7 @@ export default {
   'w.groot': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={104} rx={40} ry={3.6} />
-      <HeightBoard />
-      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.redShade} transform="translate(0 2)" />
-      <rect x="57" y="46" width="15" height="6" rx="1.4" fill={PAL.red} />
+      {paalHoog()}
       <LostBoy x={40} y={104} s={1.24} />
       <Tick x={104} y={22} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
