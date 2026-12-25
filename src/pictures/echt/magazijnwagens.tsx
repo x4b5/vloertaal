@@ -89,25 +89,32 @@ export const pickerHek = teken('pickerhek', (p) => {
   p.op(zij(r, 208, 13), () => p.p('M66 0H190V14H66Z', '#22282c').p('M66 0H190V4H66Z', '#f6c92a'));
 });
 
-const maai = kijk(420, 170, 230, { hoek: 28, neer: 12, ver: 1800 }, [6, 474, 440]);
+/** Real measures: a metre is 240, so the driver (1.80 m) sits tall on a low, short machine. */
+export const maai = kijk(420, 170, 380, { hoek: 28, neer: 12, ver: 1800 }, [36, 444, 446]);
 const GROEN = '#2f8a4a';
 export const maaierAchter = teken('zitmaaierachter', (p) => {
   const r = maai;
   grond(p, r, 420, 170, 232, 40);
   wiel(p, r, 84, 128, 62, 62, { dik: 40, naaf: '#f0b91f' });
   wiel(p, r, 366, 128, 40, 40, { dik: 28, naaf: '#f0b91f' });
-  // The cutting deck, the footboard, the bonnet, the box under the seat
+  // The cutting deck, the footboard, the box under the seat
   prisma(p, r, [[150, 18], [150, 46], [176, 58], [300, 58], [326, 46], [326, 18]], 0, 170, '#59646c');
   kist(p, r, [130, 20, 58], 120, 130, 10, '#22282c');
   prisma(p, r, [[20, 58], [20, 104], [30, 122], [138, 122], [146, 104], [146, 58]], 34, 136, GROEN);
+  // The seat
+  kist(p, r, [40, 50, 122], 78, 70, 16, '#22282c');
+  prisma(p, r, [[34, 136], [22, 200], [30, 212], [44, 210], [58, 138]], 50, 120, '#2b343a');
+});
+/** The bonnet, the steering column and the wheel: over the driver's feet and far hand, under the near hand. */
+export const maaierStuur = teken('zitmaaierstuur', (p) => {
+  const r = maai;
   prisma(p, r, [[240, 52], [236, 150], [254, 164], [386, 152], [408, 134], [414, 60]], 32, 138, GROEN);
   p.op(voor(r, 164, (_, z) => 414 - (z - 60) * 0.08), () => { p.p(blok(46, 36, 78, 56, 8), '#14191c'); for (let i = 0; i < 6; i++) p.l(`M50 ${44 + i * 8}H120`, '#59646c', 3); });
   p.op(zij(r, 164, 31), () => { p.p('M250 30L392 40V50L250 42Z', '#f6c92a'); for (let i = 0; i < 5; i++) p.l(`M${290 + i * 14} 62V88`, '#1d4620', 5); });
-  // The seat, the steering column and its wheel
-  kist(p, r, [40, 50, 122], 78, 70, 16, '#22282c');
-  prisma(p, r, [[34, 136], [22, 200], [30, 212], [44, 210], [58, 138]], 50, 120, '#2b343a');
-  stang(p, r, [[246, 86, 150], [218, 86, 196]], 11, '#39434b');
-  stang(p, r, Array.from({ length: 17 }, (_, i) => { const a = (i * Math.PI) / 8; return [214 + Math.cos(a) * 14, 86 + Math.sin(a) * 34, 198 + Math.cos(a) * 14] as Punt; }), 8, '#1c2226');
+  stang(p, r, [[258, 86, 154], [206, 86, 214]], 12, '#39434b');
+  const rand = Array.from({ length: 25 }, (_, i) => { const a = (i * Math.PI) / 12; return [200 + Math.cos(a) * 26, 86 + Math.sin(a) * 42, 222 + Math.cos(a) * 24] as Punt; });
+  stang(p, r, [[200, 48, 222], [204, 86, 216], [200, 124, 222]], 7, '#39434b');
+  stang(p, r, rand, 9, '#1c2226');
 });
 export const maaierVoor = teken('zitmaaiervoor', (p) => {
   const r = maai;

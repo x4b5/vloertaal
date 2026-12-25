@@ -367,7 +367,8 @@ const KRULLEN = ['', '', ''];
 for (let i = 1; i < 260; i++) {
   const [r, a] = [Math.sqrt(i / 260), i * 2.39996];
   const [x, y] = [59.4 + Math.cos(a) * 22.6 * r + los(i), 51 + Math.sin(a) * 24.4 * r + los(i + 9)];
-  // Not over the face
+  // Inside the outline: no loose curls beside her head (the owner, 25 December 2026), and not over the face
+  if (((x - 59) / (x < 59 ? 22 : 18.4)) ** 2 + ((y - 50) / 22) ** 2 > 1) continue;
   if (y > 45.4 - Math.abs(x - 62) * 0.05 + Math.max(0, 50 - x) * 1.9 + Math.max(0, x - 72) * 1.6 || y > 62) continue;
   const k = krul(x, y, 1.15 + los(i + 5) * 0.4, los(i + 2) * 6.3);
   KRULLEN[0] += k;
@@ -375,7 +376,7 @@ for (let i = 1; i < 260; i++) {
 }
 for (let i = 0; i < 26; i++) {
   const a = Math.PI * (0.84 + (0.92 * i) / 26);
-  if (i % 2) KRULLEN[2] += krul(59 + Math.cos(a) * (i < 13 ? 23.4 : 19.6), 51 + Math.sin(a) * 25.2, 0.9, los(i) * 6.3);
+  if (i % 2) KRULLEN[2] += krul(59 + Math.cos(a) * (i < 13 ? 22.6 : 18.4), 51 + Math.sin(a) * 24.4, 0.9, los(i) * 6.3);
   KRULLEN[2] += krul(48 + i * 1.12, 45.2 + ((i - 12) / 12) ** 2 * 4.6 + los(i + 4) * 0.8, 1, los(i + 1) * 6.3);
 }
 
