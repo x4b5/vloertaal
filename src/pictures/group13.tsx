@@ -1,3 +1,4 @@
+import { alcohol } from './echt/hapje';
 import { Munt, Zon, MuntStapel } from './echt/vast';
 import { aktetas } from './echt/stoffen';
 import { kliniek } from './echt/gebouwen';
@@ -185,29 +186,7 @@ export default {
   ),
 
   // "de alcohol": alcohol — a beer bottle and a glass of red wine
-  'w.alcohol': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={44} ry={4.5} />
-      {/* Beer bottle */}
-      <Shade color="#3d2412" opacity={1} at={[56, 70, 8, 50]}>
-        <path d="M34 16H44V34Q54 42 54 54V100Q54 106 48 106H30Q24 106 24 100V54Q24 42 34 34Z" fill={PAL.brown} />
-      </Shade>
-      <rect x="32" y="12" width="14" height="7" rx="2" fill={PAL.yellow} />
-      <rect x="24" y="62" width="30" height="24" fill={PAL.yellowLight} />
-      <rect x="44" y="62" width="10" height="24" fill={PAL.yellowShade} opacity=".6" />
-      <ellipse cx="39" cy="74" rx="8" ry="6" fill={PAL.red} />
-      <Shine d="M29 52Q29 46 33 42" width={3.2} opacity={0.5} />
-      {/* Wine glass */}
-      <path d="M86 78V100" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
-      <ellipse cx="86" cy="102" rx="14" ry="4" fill={PAL.mist} />
-      <path d="M68 40H104Q104 78 86 80Q68 78 68 40Z" fill={PAL.ice} opacity=".55" />
-      <path d="M69.5 56H102.5Q100 78 86 79Q72 78 69.5 56Z" fill={PAL.redShade} />
-      <path d="M86 56H102.5Q100 78 86 79Z" fill="#8c2414" />
-      <path d="M72 46Q72 54 74 60" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".8" />
-    </g>
-  ),
-
-  // "het medicijn": the medicine — a blister strip of pills and a big red-and-white capsule
+  'w.alcohol': () => alcohol(),
   'w.medicijn': () => (
     <g>
       {/* Blister strip */}

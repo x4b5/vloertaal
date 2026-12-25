@@ -1,7 +1,7 @@
+import { bespoten, gewas } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
-import { Slag } from './kitMeer';
 import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
@@ -553,20 +553,7 @@ export default {
   'w.busje': personenbusje,
 
   // "het gewas": the crop (the plants that grow) — three young plants growing in the soil
-  'w.gewas': () => (
-    <g>
-      <Plant x={32} y={90} h={50} lean={-8} />
-      <Plant x={88} y={90} h={50} lean={8} />
-      <Plant x={60} y={90} h={74} />
-      <path d="M10 104Q10 90 24 88Q60 82 96 88Q110 90 110 104Z" fill={PAL.brown} />
-      <Slag d="M78 87Q110 90 110 104H88Z" />
-      <path d="M22 96H32M48 99H58M70 95H82" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "de rij": the row (of plants) — four equal tomato plants standing in one straight line on
-  // their gutter, side on (the receding row read as two triangles at card size; "het gewas" is
-  // plants of different sizes in a mound of soil)
+  'w.gewas': () => gewas(),
   'w.rij': () => (
     <g>
       <Ground cy={106} rx={52} ry={4} />
@@ -673,25 +660,7 @@ export default {
   ),
 
   // "bespoten": sprayed (with crop sprays) — a plant wet with spray, a warning sign in front of it
-  'w.bespoten': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* Spray mist round the plant */}
-      <ellipse cx="72" cy="52" rx="36" ry="34" fill={PAL.ice} opacity=".28" />
-      <Plant x={72} y={104} h={86} />
-      {[[52, 30], [90, 26], [96, 54], [50, 60], [64, 40], [84, 74], [58, 82], [100, 84]].map(([x, y]) => (
-        <path key={`${x}-${y}`} d={`M${x} ${y - 5}Q${x + 3.4} ${y} ${x + 3.4} ${y + 1.6}A3.4 3.4 0 0 1 ${x - 3.4} ${y + 1.6}Q${x - 3.4} ${y} ${x} ${y - 5}Z`} fill={PAL.sky} />
-      ))}
-      {/* Warning sign on a post */}
-      <rect x="29" y="70" width="5" height="36" rx="2" fill={PAL.steel} />
-      <path d="M31.5 46L52 82H11Z" fill={PAL.red} stroke={PAL.red} strokeWidth="5" strokeLinejoin="round" />
-      <path d="M31.5 56L44 78H19Z" fill={PAL.white} stroke={PAL.white} strokeWidth="2" strokeLinejoin="round" />
-      <ExclaimMark x={31.5} y={70} size={14} color={PAL.ink} />
-    </g>
-  ),
-
-  // "de plukkar": the picking trolley — a trolley with crates, rolling on the heating pipes
-  // Moves: the trolley rolls in along the pipes from the left and stops where it is drawn (once).
+  'w.bespoten': () => bespoten(),
   'w.plukkar': plukkar,
 
   // "bukken": to bend down — the safe way (the owner's "go on", 5 November 2026; until then Amina

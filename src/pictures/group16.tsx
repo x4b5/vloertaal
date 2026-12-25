@@ -1,3 +1,4 @@
+import { eitje } from './echt/hapje';
 import { scheepsbel, belTouw } from './echt/ambacht';
 import { deurInHuis } from './echt/plekken';
 import { Huis } from './echt/huis';
@@ -49,28 +50,7 @@ export default {
    * ------------------------------------------------------------------------------------- */
 
   // "een eitje": a little egg (very easy) — one brown egg in a red egg cup, a twinkle.
-  'w.eitje': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={30} ry={5} />
-      <Shade color={PAL.card} opacity={1} at={[90, 50, 18, 44]}>
-        <path d="M60 14C78 14 88 42 88 58C88 76 76 84 60 84C44 84 32 76 32 58C32 42 42 14 60 14Z" fill="#f6dcae" />
-      </Shade>
-      <Shine d="M46 28Q40 37 39 48" width={4} opacity={0.75} />
-      {/* The egg cup */}
-      <ellipse cx="60" cy="99" rx="24" ry="6" fill={PAL.redShade} />
-      <rect x="51" y="84" width="18" height="14" rx="3" fill={PAL.redShade} />
-      <Shade color={PAL.redShade} opacity={1} at={[92, 76, 14, 20]}>
-        <path d="M28 62H92Q92 90 60 90Q28 90 28 62Z" fill={PAL.red} />
-      </Shade>
-      <Shine d="M35 68Q37 79 46 84" width={3.4} opacity={0.45} />
-      <Sparkle x={97} y={24} r={9} />
-      <Sparkle x={22} y={36} r={5} />
-    </g>
-  ),
-
-  // "als een trein": like a train (going very well) — a modern yellow train at full speed on the
-  // rails, speed lines behind it (style B, 2 December 2026: no longer a toy steam engine).
-  // On the intro card: the train drives in from the left along the rail and stops (once, slowly).
+  'w.eitje': () => eitje(),
   'w.alseentrein': alsEenTrein,
 
   // "de handen uit de mouwen": the hands out of the sleeves (to get going, work hard) — round 8
