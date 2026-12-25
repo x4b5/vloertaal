@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Hand, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "dekken": to lay the table — a table seen from the front, a little from above (one view for all of

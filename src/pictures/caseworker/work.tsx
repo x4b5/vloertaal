@@ -1,6 +1,8 @@
 import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
-import { Arrow, Bubble, CurveArrow, Ground, HardHat, PAL, QuestionMark, SKIN, Shade, r1 } from '../kit';
+import { Arrow, CurveArrow } from '../kitMeer';
+import { QuestionMark, Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { Bubble, HardHat } from '../kitMeer';
 import { Bust } from '../bust';
 import { ThumbUp } from '../handwerk';
 
@@ -97,7 +99,7 @@ export default {
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(8 0) scale(0.9)">
-        <Bubble x={52} y={5} w={46} h={35} tail="right">
+        <Bubble x={52} y={5} w={46} h={35} naar={[82, 83.9, 68.2]} zak={3}>
           <ThumbUp x={86} y={25} mirror scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
         </Bubble>
       </g>
@@ -143,7 +145,7 @@ export default {
   'w.proefplaatsing': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust
-        who="amina" x={41} y={111} scale={0.66} bold expr="pleased"
+        who="amina" x={43} y={111} scale={0.66} bold expr="pleased"
         wear={(
           <g>
             <path d="M40 90L46 108M80 90L74 108" stroke={PAL.paperShade} strokeWidth="4.4" />
@@ -151,7 +153,8 @@ export default {
           </g>
         )}
         reach={[
-          { side: 'l', pose: 'grip', x: 6, y: 114, rotate: 6, scale: 0.44, mirror: true, elbow: [8, 130], under: (
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 81, y: 110, rotate: -66, scale: 0.44, elbow: [86, 128] },
+        { side: 'l', pose: 'pinch', samen: true, x: 1, y: 110, rotate: 66, scale: 0.44, elbow: [-4, 128], keep: true, hold: (
             <>
               <Loaf x={23} y={99} s={0.78} />
               <Loaf x={59} y={99} s={0.78} />
@@ -160,8 +163,7 @@ export default {
               <path d="M4 99H78L77.2 101.6H4.8Z" fill={PAL.steel} />
             </>
           ) },
-          { side: 'r', pose: 'grip', x: 76, y: 114, rotate: -6, scale: 0.44, elbow: [74, 130] },
-        ]}
+      ]}
       />
       {/* The way to a possible contract */}
       <CurveArrow from={[85, 90]} to={[97, 68]} bend={-7} color={PAL.green} width={5.4} head={9} />

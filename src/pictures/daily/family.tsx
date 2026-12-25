@@ -3,7 +3,9 @@ import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
-import { Bubble, CurveArrow, Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Pose } from '../poses';
 import { Grandma, House } from './parts';
 
@@ -63,12 +65,12 @@ export default {
   'w.taal': () => (
     <g>
       <g transform="translate(3 0) scale(0.85)">
-        <Bubble x={10} y={12} w={48} h={32} tail="left">
+        <Bubble x={10} y={12} w={48} h={32} naar={[39.8, 98.2, 46.2]} zak={9.5}>
           <path d="M18 28Q22 20 26 28T34 28T42 28T50 28" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
         </Bubble>
       </g>
       <g transform="translate(15 0) scale(0.85)">
-        <Bubble x={64} y={22} w={46} h={32} tail="right" fill={PAL.yellowShine} depth={PAL.yellow}>
+        <Bubble x={64} y={22} w={46} h={32} fill={PAL.yellowShine} depth={PAL.yellow} naar={[81.1, 103.3, 75.6]} zak={10}>
           <path d="M71 43V33H79V43H87V33H95V43H103V33" fill="none" stroke={PAL.orangeShade} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
         </Bubble>
       </g>
@@ -216,7 +218,7 @@ export default {
   'w.kinderen': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9.4, -24], [12, -25]]} far={[[-9.4, -24], [-12, -25]]} expr="joy" bold />
+      <Child x={60} y={105} s={1.2} age="toddler" skin={SKIN.amina} hair="bob" tone="dark" lash top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.green, PAL.greenShade]} near={[[9.6, -29], [9.8, -24]]} far={[[-9.6, -29], [-9.8, -24]]} expr="joy" bold />
       <Child x={26} y={105} s={1.3} skin={SKIN.jada} hair="curls" tone="dark" top={[PAL.sky, PAL.skyShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
       <Child x={94} y={105} s={1.3} left skin={SKIN.bram} hair="tails" tone="blond" lash top={[PAL.red, PAL.redShade]} near={[[11, -31], [15, -23.4]]} expr="joy" bold />
     </g>

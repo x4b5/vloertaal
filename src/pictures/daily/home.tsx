@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin, House, Key, Sheet } from './parts';
 
 /** A bolt of electricity, its middle at (x, y). */
@@ -92,7 +93,7 @@ export default {
   // "de verhuurder": the landlord (memory picture) — a house in one hand, coins go to the other: you
   // get the home, the landlord gets the rent.
   'w.verhuurder': () => (
-    <g>
+    <g transform="translate(60 118) scale(.9) translate(-60 -118)">
       <Bust who="henk" x={60} y={118} scale={0.76} expr="neutral" bold reach={[
         { side: 'l', pose: 'side', x: 22, y: 90, rotate: -62, scale: 0.54, elbow: [33, 111] },
         { side: 'r', pose: 'side', x: 98, y: 90, rotate: 62, mirror: true, scale: 0.54, elbow: [87, 111] },

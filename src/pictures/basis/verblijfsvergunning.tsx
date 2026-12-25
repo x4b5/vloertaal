@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 const CARD = '#f7d6c4';

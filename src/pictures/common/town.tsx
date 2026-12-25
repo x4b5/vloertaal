@@ -1,8 +1,17 @@
+import { roodBoek } from '../echt/boek';
+import { Clock } from '../kitMeer';
+import { bioscoop } from '../echt/allerlei';
+import { lunch } from '../echt/allerlei';
+import { tuin } from '../echt/buiten';
+import { stad } from '../echt/plekken';
+import { vogel } from '../echt/huishoud';
+import { water } from '../echt/dagelijks';
 import { zout } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
-import { CalPage, Ground, Hand, PAL, SKIN } from '../kit';
+import { CalPage } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
 import { Kruin, winter } from '../echt/groen';
 import { koken } from '../echt/vuur';
@@ -156,14 +165,7 @@ export default {
     </g>
   ),
   // "de stad": tall buildings close together. "het dorp": a few houses round a church, in the green.
-  'w.stad': () => (
-    <g strokeLinejoin="round">
-      <path d="M6 48H30V106H6Z" fill={PAL.clay} /><path d="M28 20H54V106H28Z" fill={PAL.blue} /><path d="M46 20H54V106H46Z" fill={PAL.blueShade} />
-      <path d="M52 40H78V106H52Z" fill={PAL.steel} /><path d="M70 40H78V106H70Z" fill={PAL.steelDark} /><path d="M76 12H98V106H76Z" fill={PAL.navyLight} /><path d="M90 12H98V106H90Z" fill={PAL.navy} /><path d="M96 54H114V106H96Z" fill={PAL.clayLight} />
-      {[[10, 54], [20, 54], [10, 66], [20, 66], [10, 78], [20, 78], [33, 28], [33, 40], [33, 52], [33, 64], [33, 76], [40, 28], [40, 40], [40, 52], [40, 64], [40, 76], [57, 48], [57, 60], [57, 72], [64, 48], [64, 60], [64, 72], [80, 20], [80, 32], [80, 44], [80, 56], [80, 68], [101, 62], [101, 74]].map(([x, y]) => <rect key={`${x}-${y}`} x={x} y={y} width="5" height="7" fill={PAL.yellowLight} />)}
-      <path d="M4 92H116V106H4Z" fill={PAL.slate} /><path d="M10 99H24M34 99H48M58 99H72M82 99H96" stroke={PAL.white} strokeWidth="2.4" />
-    </g>
-  ),
+  'w.stad': stad,
   'w.dorp': () => (
     <g strokeLinejoin="round">
       <path d="M4 92Q32 78 60 88T116 88V106H4Z" fill={PAL.leaf} />
@@ -179,13 +181,7 @@ export default {
   // "koken": a pan on the fire, someone stirs.
   'w.koken': koken,
   // "het water": a glass of water.
-  'w.water': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={28} ry={4} />
-      <path d="M32 14H88L80 104H40Z" fill={PAL.white} opacity=".75" stroke={PAL.line} strokeWidth="3" /><path d="M35.4 42Q48 36 60 42T84.6 42L79 102H41Z" fill={PAL.ice} /><path d="M72 40Q78 39 84.6 42L79 102H68Z" fill={PAL.blueLight} />
-      <path d="M44 52L47 84" stroke={PAL.white} strokeWidth="5" />
-    </g>
-  ),
+  'w.water': water,
   // "de thee": a cup with the tea bag's label hanging out.
   'w.thee': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
@@ -209,30 +205,26 @@ export default {
   'w.zout': zout,
   // "de lunch": a sandwich, an apple and a glass at noon.
   'w.lunch': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <ellipse cx="52" cy="98" rx="46" ry="9" fill={PAL.mist} /><ellipse cx="52" cy="95" rx="46" ry="9" fill={PAL.white} />
-      <path d="M14 90L52 58L86 90Z" fill={PAL.cardLight} /><path d="M14 80L52 48L86 80V84Q76 90 68 84Q58 90 50 84Q40 90 32 84Q24 90 14 84Z" fill={PAL.leaf} /><path d="M14 78H86V82H14Z" fill={PAL.red} /><path d="M14 74L52 40L86 74V78H14Z" fill={PAL.card} /><path d="M18 73L52 45L82 73Z" fill={PAL.tape} />
-      <path d="M90 46H112L109 92H93Z" fill={PAL.orange} opacity=".9" /><path d="M89 36H113L112 48H90Z" fill={PAL.white} stroke={PAL.line} strokeWidth="1.4" />
-      <circle cx="28" cy="26" r="17" fill={PAL.white} stroke={PAL.sky} strokeWidth="5" /><path d="M28 27V15" stroke={PAL.slate} strokeWidth="4.6" />
+    <g>
+      {lunch()}
+      <Clock cx={24} cy={24} r={19} hour={12} minute={0} />
     </g>
   ),
 
   // "het boek": an open book.
   'w.boek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M6 32H114V100H6Z" fill={PAL.red} /><path d="M60 32H114V100H60Z" fill={PAL.redShade} />
-      <path d="M12 26Q38 16 60 30V96Q38 82 12 92Z" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.6" /><path d="M108 26Q82 16 60 30V96Q82 82 108 92Z" fill={PAL.paperShade} />
-      <path d="M20 38Q36 33 52 40M20 50Q36 45 52 52M20 62Q36 57 52 64M20 74Q36 69 52 76M68 40Q84 33 100 38M68 52Q84 45 100 50M68 64Q84 57 100 62" fill="none" stroke={PAL.line} strokeWidth="2.8" />
-      <path d="M90 78V104L95 98L100 104V77Z" fill={PAL.yellow} />
+      <g transform="translate(-16 -58) scale(1.27)">
+        {roodBoek()}
+        {/* The ribbon out of the pages */}
+        <path d="M80 107L80.6 119L82.8 116.4L85.2 118.6L84.6 106.6Z" fill={PAL.yellow} />
+      </g>
     </g>
   ),
   // "de film": the screen in the dark, two people watching.
   'w.film': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <rect x="6" y="10" width="108" height="98" rx="4" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <rect x="16" y="18" width="88" height="52" fill={PAL.ice} /><path d="M16 60Q40 44 60 58T104 52V70H16Z" fill={PAL.leaf} /><circle cx="84" cy="34" r="8" fill={PAL.yellow} />
-      <path d="M52 34V56L70 45Z" fill={PAL.white} stroke={PAL.navy} strokeWidth="2.4" />
-      {[38, 80].map((x) => <g key={x}><path d={`M${x - 17} 108V96Q${x - 17} 88 ${x} 88T${x + 17} 96V108Z`} fill={PAL.red} /><circle cx={x} cy="84" r="9" fill={PAL.brown} /></g>)}
+    <g>
+      {bioscoop()}
     </g>
   ),
   // "de sport": a ball, a racket and a shoe's track: things to play with.
@@ -245,25 +237,9 @@ export default {
     </g>
   ),
   // "de vogel": a small blue bird on a branch.
-  'w.vogel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M6 94Q50 86 114 92" fill="none" stroke={PAL.brown} strokeWidth="7" /><path d="M96 90Q100 78 112 78Q110 90 96 90Z" fill={PAL.leaf} />
-      <path d="M30 66L6 80L14 62Z" fill={PAL.blueShade} />
-      <path d="M22 66Q34 38 58 38Q62 20 78 20Q96 20 96 40Q96 82 58 82Q34 82 22 66Z" fill={PAL.sky} /><path d="M94 46Q92 82 58 82Q46 82 38 78Q70 78 78 50Z" fill={PAL.orangeLight} />
-      <path d="M34 62Q48 44 66 52Q62 72 40 70Z" fill={PAL.blueShade} />
-      <path d="M95 32L110 38L95 43Z" fill={PAL.yellow} /><circle cx="82" cy="34" r="3.6" fill={PAL.ink} /><circle cx="83.2" cy="32.8" r="1.2" fill={PAL.white} />
-      <path d="M52 82V91M64 81V90" stroke={PAL.orangeShade} strokeWidth="3.4" />
-    </g>
-  ),
+  'w.vogel': vogel,
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
-  'w.tuin': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {[8, 22, 36, 50, 64, 78, 92].map((x) => <path key={x} d={`M${x} 80V46L${x + 6} 40L${x + 12} 46V80Z`} fill={PAL.cardLight} />)}<path d="M6 54H110M6 70H110" stroke={PAL.cardShade} strokeWidth="4" />
-      <path d="M88 82V50" stroke={PAL.brown} strokeWidth="7" /><Kruin bollen={[[78, 36, 14], [98, 36, 14], [88, 22, 14], [88, 42, 13]]} />
-      <path d="M4 78H116V106H4Z" fill={PAL.leaf} /><path d="M4 98H116V106H4Z" fill={PAL.leafShade} />
-      {([[18, 74, PAL.red], [34, 70, PAL.yellow], [50, 75, PAL.purple]] as const).map(([x, y, c]) => <g key={x}><path d={`M${x} ${y}V${y + 22}`} stroke={PAL.greenShade} strokeWidth="3.4" />{[0, 90, 180, 270].map((a) => <circle key={a} cx={x} cy={y - 5} r="5" fill={c} transform={`rotate(${a} ${x} ${y})`} />)}<circle cx={x} cy={y} r="3.4" fill={PAL.white} /></g>)}
-    </g>
-  ),
+  'w.tuin': tuin,
   // "wandelen": someone walks on a path in the green.
   'w.wandelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">

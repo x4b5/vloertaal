@@ -1,3 +1,4 @@
+import { Rook } from '../echt/rook';
 import type { JSX } from 'react';
 import { Move, PAL, Shine } from '../kit';
 
@@ -21,15 +22,7 @@ export default {
       <Shine d="M28 30V40" width={2.6} opacity={0.9} />
       {/* The smoke rising */}
       <Move kind="rise" dy={14}>
-        <g fill={PAL.line}>
-          <circle cx="46" cy="94" r="11" />
-          <circle cx="62" cy="96" r="10" />
-          <circle cx="74" cy="88" r="9" />
-          <circle cx="56" cy="82" r="11" />
-          <circle cx="66" cy="70" r="8" />
-          <circle cx="58" cy="60" r="5.5" />
-        </g>
-        <path d="M44 90Q50 82 56 84M60 74Q64 68 68 70" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
+        <Rook x={60} y={114} h={64} recht />
       </Move>
     </g>
   ),

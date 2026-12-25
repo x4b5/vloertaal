@@ -1,3 +1,4 @@
+import { kassa } from './echt/alledag';
 import type { JSX, ReactNode } from 'react';
 import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
@@ -198,33 +199,7 @@ export default {
 
   // "de kassa": the checkout, the till — a cash register with a screen (euro) and an open
   // drawer with notes and coins, on the counter.
-  'w.kassa': () => (
-    <g>
-      <rect x="10" y="94" width="100" height="14" rx="3" fill={PAL.cardDark} />
-      <rect x="10" y="92" width="100" height="8" rx="3" fill={PAL.wood} />
-      {/* Customer screen on its pole */}
-      <rect x="57" y="22" width="6" height="22" fill={PAL.slateDark} />
-      <rect x="40" y="10" width="40" height="20" rx="4" fill={PAL.slateDark} />
-      <rect x="44" y="14" width="32" height="12" rx="2" fill={PAL.lime} />
-      <path d="M53 20h14" stroke={PAL.greenShade} strokeWidth="3" strokeLinecap="round" />
-      {/* Body with keys */}
-      <Shade color={PAL.slateDark} opacity={1} at={[100, 62, 12, 30]}>
-        <path d="M24 44H96L102 78H18Z" fill={PAL.slate} />
-      </Shade>
-      {[0, 1, 2].map((rI) => [0, 1, 2, 3, 4].map((c) => (
-        <rect key={`${rI}${c}`} x={31 + c * 12 - rI * 1.5} y={50 + rI * 8.5} width="9" height="5.5" rx="1.6" fill={rI === 2 && c === 4 ? PAL.leaf : PAL.mist} />
-      )))}
-      {/* Drawer, pulled out */}
-      <rect x="16" y="78" width="88" height="14" rx="2" fill={PAL.slateDark} />
-      <rect x="22" y="80" width="76" height="10" rx="1.5" fill={PAL.steel} />
-      <rect x="25" y="81" width="15" height="8" rx="1" fill={PAL.green} />
-      <rect x="43" y="81" width="15" height="8" rx="1" fill={PAL.sky} />
-      <circle cx="68" cy="85" r="3.6" fill={PAL.yellow} />
-      <circle cx="78" cy="85" r="3.6" fill={PAL.yellow} />
-      <circle cx="88" cy="85" r="3.6" fill={PAL.clayLight} />
-      <Shine d="M28 48L25 66" width={3} opacity={0.35} />
-    </g>
-  ),
+  'w.kassa': kassa,
 
   // "het wisselgeld": the change — coins dropped into an open hand, an arrow from above (given back).
   'w.wisselgeld': () => (

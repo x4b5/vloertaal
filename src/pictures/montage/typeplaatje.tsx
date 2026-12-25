@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
 
@@ -11,7 +12,7 @@ export default {
   'w.typeplaatje': () => (
     <g strokeLinejoin="round">
       {/* Shadow under the housing */}
-      <path d="M10 104L92 104L108 92L26 92Z" fill="#000" opacity="0.14" />
+      <Slag d="M10 104L92 104L108 92L26 92Z" />
       {/* The housing: right side, top, front */}
       <path d="M90 102L90 34L108 20L108 88Z" fill={PAL.blueShade} />
       <path d="M12 34L90 34L108 20L30 20Z" fill={PAL.blueLight} />

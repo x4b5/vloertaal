@@ -1,4 +1,5 @@
 import { ArmErbij } from '../handen';
+import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
 import { PAL, SKIN } from '../kit';
 import { ChildBust } from '../child';
@@ -37,11 +38,7 @@ export default {
         </g>
       ))}
       {/* The open picture book between them */}
-      <path d="M44 80L62 76V96L44 100Z" fill={PAL.white} />
-      <path d="M62 76L80 80V100L62 96Z" fill={PAL.paperShade} />
-      <circle cx="53" cy="86" r="4" fill={PAL.red} />
-      <path d="M66 92L71 84L76 93Z" fill={PAL.green} />
-      <path d="M44 100L62 96L80 100V103L62 99L44 103Z" fill={PAL.red} />
+      <g transform="translate(32 43) scale(.52)">{prentenboek()}</g>
       <ArmErbij from={[24, 92]} elbow={[24, 102]} to={[32, 96]} w={11} pose="pinch" rotate={52} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),

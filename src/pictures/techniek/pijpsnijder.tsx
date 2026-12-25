@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Move, PAL, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Move, PAL, Shine } from '../kit';
 
 /** Copper (terracotta steps). */
 const CU = { base: PAL.clay, shade: PAL.clayShade, light: PAL.clayLight, inside: '#8f3a1a' };

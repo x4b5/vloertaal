@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { Arrow, Ground, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Move, PAL } from '../kit';
 
 export default {
   // "de werkhoogte": the working height — the carer (Henk, in a sky-blue tunic) stands straight next to a care

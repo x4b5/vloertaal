@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de dop": the cap — a white product bottle with a blue label band, and its big red screw cap with

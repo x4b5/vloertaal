@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, Move, PAL, Shade, Shine } from '../kit';
+import { Motion, Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "de schrobzuigmachine": the scrubber-dryer — a yellow walk-behind floor machine from the side, driving to

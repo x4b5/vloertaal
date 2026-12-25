@@ -1,5 +1,8 @@
 import type { JSX } from 'react';
-import { Arrow, Bubble, Dots, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Tick, twinkle } from './kit';
+import { Arrow, Dots, Tick } from './kitMeer';
+import { Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
+import { twinkle } from './kit';
 import { Figure, Bust } from './bust';
 import { Auto } from './echt/voertuigen';
 
@@ -182,7 +185,7 @@ export default {
         ]}
       />
       {/* The sheet between them: each holds an edge, both look at it */}
-      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], under: (
+      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 82.9, y: 115.5, rotate: -52, scale: 0.42, elbow: [108, 122], keep: true, hold: (
         <g transform="rotate(-4 60 96)">
           <Paper x={44} y={90} w={32} h={24} lines={3} />
         </g>

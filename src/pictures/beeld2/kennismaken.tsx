@@ -2,7 +2,8 @@ import { ShakeHands } from '../samen';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import type { CharacterId } from '../../components/Characters';
-import { Bubble, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 
 /** A small name card (the badge of "de naam") with the speaker's own face and two name lines,
  *  its top-left corner at (x, y), 30 x 20. */
@@ -28,12 +29,12 @@ export default {
   'w.kennismaken': () => (
     <g>
       <g transform="translate(1 0) scale(0.85)">
-        <Bubble x={8} y={12} w={42} h={30} tail="left" fill="#e3f5ff" depth={PAL.ice}>
+        <Bubble x={8} y={12} w={42} h={30} fill="#e3f5ff" depth={PAL.ice} naar={[36.5, 97.8, 39]} zak={15.5}>
           <NameCard x={14} y={16.6} who="amina" />
         </Bubble>
       </g>
       <g transform="translate(17 0) scale(0.85)">
-        <Bubble x={70} y={12} w={42} h={30} tail="right" fill="#e3f5ff" depth={PAL.ice}>
+        <Bubble x={70} y={12} w={42} h={30} fill="#e3f5ff" depth={PAL.ice} naar={[83.5, 97.8, 81]} zak={5.5}>
           <NameCard x={76} y={16.6} who="bram" />
         </Bubble>
       </g>

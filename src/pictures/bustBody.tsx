@@ -1,7 +1,7 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { crease, dark, line, tube, type Profile } from './leven/vorm';
-import { BUST, BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
+import { crease, line, plooi, rand, tube, type Profile } from './leven/vorm';
+import { BUST, BUST_SLEEVE, BUST_TORSO, Hand, Move, PAL, SKIN, r1, type BustArms, type HandPose, type MoveKind, type Pt } from './kit';
 
 // Out of the kit (./kit.tsx) since 4 November 2026: the cast's head is app code, and the kit stays
 // free of it, so the kit can sit in the file that does not change with each deploy (vite.config.ts).
@@ -12,6 +12,9 @@ import { BUST, BUST_SLEEVE, BUST_TORSO, BustArmsArt, Hand, Move, PAL, SKIN, r1, 
  * pictures load.
  */
 export const CAST_SIZE = new Map<unknown, (p: { scale?: number; s?: number }) => number>();
+
+/** The drawing of `arms`, put here when the word pictures load (./bustArmen.tsx). */
+export const ARMEN: { art?: (p: { who: CharacterId; arms: BustArms }) => ReactNode } = {};
 
 /**
  * The body of a cast member as a head-and-shoulders bust, with the head it is given: `Bust` (./bust.tsx)
@@ -40,7 +43,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
 }) {
   const id = `bt-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   // With the sloping shoulders, `arms="forehead"` is an arm from the shoulder like a Reach (6 December 2026).
-  const arm = BUST_HANG && arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
+  const arm = arms === 'forehead' ? [foreheadReach(x, y, scale, flip)] : [];
   const reaches = [...reach, ...arm];
   const parts = reaches.map((a) => reachParts(who, x, y, scale, a, trui));
   // A side with a reaching arm loses the round shoulder that runs down to the bottom edge (it read as
@@ -49,11 +52,8 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   // the viewer's right is the box's left when the bust is flipped.
   const cutR = reaches.some((a) => a.side === (flip ? 'l' : 'r'));
   const cutL = reaches.some((a) => a.side === (flip ? 'r' : 'l'));
-  // Sample sheet 6 December 2026: the bust with sloping shoulders and hanging upper arms (as the app's
-  // cast), instead of the broad round shoulders that read as arms flattened against the body.
-  const hang = BUST_HANG;
-  const hangL = hang && !cutL;
-  const hangR = hang && !cutR;
+  // Sloping shoulders and hanging upper arms, as the app's cast
+  const [hangL, hangR] = [!cutL, !cutR];
   const torso = trui ? <path d={BUST} fill={trui[0]} /> : BUST_TORSO[who](id);
   const navy = who === 'henk' && !trui;
   const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
@@ -61,17 +61,13 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   return (
     <g>
       <g transform={box}>
-        {cutR || cutL || hang ? (
-          <>
-            <defs>
-              <clipPath id={`${id}-cut`}><path d={hang ? shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang') : flankClip(cutL, cutR)} /></clipPath>
-            </defs>
-            <g clipPath={`url(#${id}-cut)`}>{torso}{wear}</g>
-            {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
-            {navy && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
-            {navy && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
-          </>
-        ) : <>{torso}{wear}</>}
+        <defs>
+          <clipPath id={`${id}-cut`}><path d={shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang')} /></clipPath>
+        </defs>
+        <g clipPath={`url(#${id}-cut)`}>{torso}{wear}</g>
+        {shadeFlank && <path d={FLANK_SHADE} fill="#1b2329" opacity=".2" transform={flip ? 'translate(120 0) scale(-1 1)' : undefined} />}
+        {navy && cutR && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" />}
+        {navy && cutL && <path d={FLANK_RIM} fill="none" stroke={PAL.navyRim} strokeWidth="1.4" transform="translate(120 0) scale(-1 1)" />}
       </g>
       {/* The upper arms over the torso, so the round of the shoulder shows and the arm grows out of it
           (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
@@ -95,9 +91,10 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           {/* The head turns by itself: `flip` mirrors the body */}
           {kop((look === 'l') !== flip ? 'l' : 'r')}
         </g>
-        {arms && <BustArmsArt who={who} arms={arms} hang={BUST_HANG} />}
+        {arms && ARMEN.art && <ARMEN.art who={who} arms={arms} />}
       </g>
       {parts.map((p, i) => <g key={i}>{p.lower}</g>)}
+      {parts.map((p, i) => p.duim && <g key={i}>{p.duim}</g>)}
     </g>
   );
 }
@@ -120,9 +117,6 @@ function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
  */
 const FIT_HAND = 0.84;
 const FIT_ARM: [number, number] = [17, 15.5];
-
-/** Sample sheet switch (6 December 2026): busts with sloping shoulders and hanging arms; off until the owner chooses. */
-export const BUST_HANG = true;
 
 /**
  * The torso in the box with sloping shoulders: each side either ends in a rounded shoulder that a
@@ -155,7 +149,7 @@ export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 's
       {!lit && <path d={bare ? 'M28 98.6C23.4 100.6 20.8 104 19.8 109L17.6 122.2L22.4 123.7C22.6 114 23.6 106 28 98.6Z' : 'M28 98.6C23.4 100.6 20.8 104 19.8 109C18.4 116 18.6 124 16.6 142H22.4C23.6 126 22.6 110 28 98.6Z'} fill={cuff} opacity=".75" />}
       {/* The fold between the arm and the body, and the creases of a sleeve at the elbow */}
       <path d={who === 'bram' ? 'M36 96.6Q32.4 103 33.6 113C34 122 32.6 132 31.4 142' : bare ? 'M33 106Q33 109 33.4 113V122' : 'M33 106C34.2 116 32.8 130 31.4 142'} fill="none" stroke={cuff} strokeWidth="1.4" strokeLinecap="round" />
-      {!bare && <path className="pic-fine" d="M32.6 126.4Q28.4 125.2 25.4 127M32.8 121.6Q29.6 119.6 27.4 120.2" fill="none" stroke={cuff} strokeWidth="1.3" strokeLinecap="round" />}
+      {!bare && <path className="pic-fine" d={plooi([32.8, 127.6], [21.4, 124], 2.4, 1.2) + plooi([33.4, 121], [24, 116], 2, 1) + plooi([18, 130.4], [27.6, 132], 1.8, -0.8) + plooi([34, 107.6], [26.6, 103.4], 1.8, 0.8)} fill={cuff} opacity=".75" />}
     </>
   );
   return (
@@ -174,13 +168,6 @@ export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 's
 /** The body's flank under the armpit on the box's right, where a reaching arm takes the shoulder:
  *  from the shoulder line at x 91 a little outward to x 93.4 at the bottom edge. */
 const FLANK: [Pt, Pt] = [[91, 98], [93.4, 134]];
-/** The torso in the box without the round shoulder on the side(s) that reach (see Bust). */
-function flankClip(left: boolean, right: boolean) {
-  const [[ax, ay], [bx, by]] = FLANK;
-  const r = right ? `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180` : 'L160 -40L160 180';
-  const l = left ? `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40` : 'L-40 180L-40 -40';
-  return `M60 -40${r}${l}Z`;
-}
 /** The armhole on the box's right: where a reaching arm that goes outward or up meets the body. The arm
  *  ends in this seam, at the same place as the hanging arm's fold. With its own round end over the
  *  chest, the shoulder seemed to sit on the chest (the owner, 23 December 2026). */
@@ -217,6 +204,8 @@ export interface Reach {
   /** The held thing keeps its place and size on the card when the hand is fitted to the body (see
    *  FIT_HAND): it is sized to the scene, not to the hand (a sheet of paper, a jumper on someone). */
   keep?: boolean;
+  /** Two hands ("pinch") hold one thing, the `hold` of the last of them: both thumbs come over it. */
+  samen?: boolean;
   /** Drawn between the forearm and the hand, standing still when they move (a table the forearm is
    *  behind, with the hand over it). */
   front?: ReactNode;
@@ -243,7 +232,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // lies on the heart, the forehead, the thing it holds): the wrist moves up along the hand. A free
   // hand (a wave) moves less, so the forearm does not grow long. What it holds shrinks with it,
   // about the wrist, unless it is to `keep` its size.
-  const hs = Math.min(hs0, FIT_HAND * k);
+  const hs = Math.min(a.pose === 'vel' ? hs0 * 1.12 : hs0, FIT_HAND * k);
   const hr = (rot * Math.PI) / 180;
   const up = (a.elbow || a.hold || a.over ? 26 : 8) * (hs0 - hs);
   const W: Pt = [W0[0] + Math.sin(hr) * up, W0[1] - Math.cos(hr) * up];
@@ -272,32 +261,38 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // the elbow. The two halves overlap at the elbow, so a waving forearm stays on the arm.
   const joints: [Pt, Pt, Pt] = [S, E, into];
   const w: Profile = [[0, wS], [0.18, wS * 1.05], [0.47, wE * 0.95], [0.64, wE * 1.02], [1, wW]];
-  const [d0s, d1s] = dark(joints);
   const cloth = bare ? skin[0] : sleeve;
   const sl = Math.min(0.42, (15 * k) / (Math.hypot(E[0] - S[0], E[1] - S[1]) || 1) / 2 + 0.1);
   const wide: Profile = [[0, wS * 1.12], [0.18, wS * 1.16], [0.5, wS * 1.12], [1, wS]];
   const upper = (
     <g>
-      <path d={tube(joints, w, { round: true, t1: 0.62 })} fill={cloth} />
-      <path d={tube(joints, w, { from: d0s, to: d1s, t0: 0.08, t1: 0.62 })} fill={bare ? skin[1] : cuff} opacity=".6" />
+      <path d={tube(joints, w, { round: true, t1: 0.62 })} fill={cloth} className="pic-stil" />
+      {rand(joints, w, bare ? skin[1] : cuff, 0.04, 0.62, 0.7)}
       {bare && <path d={tube(joints, wide, { round: true, t1: sl })} fill={sleeve} />}
-      {bare && <path d={tube(joints, wide, { from: d0s, to: d1s, t0: 0, t1: sl })} fill={cuff} opacity=".7" />}
+      {bare && rand(joints, wide, cuff, 0, sl, 0.75)}
     </g>
   );
   const forearm = (
     <>
       <path d={tube(joints, w, { t0: 0.42 })} fill={cloth} />
-      <path d={tube(joints, w, { from: d0s, to: d1s, t0: 0.42 })} fill={bare ? skin[1] : cuff} opacity=".6" />
+      {rand(joints, w, bare ? skin[1] : cuff, 0.42, 1, 0.7)}
       {!bare && crease(joints, wE, cuff, 1.6 * k + 0.4)}
     </>
   );
   const pivot = line(joints)[5].at;
+  // Held up at its lower edge: the palm towards us, the thumb on the side of the body
+  const vel = a.pose === 'vel';
+  const klem = (vel || a.pose === 'pinch') && a.hold;
+  const mirror = vel ? a.side === 'l' : a.mirror;
+  const duim = <Hand pose={vel ? 'velduim' : 'knijp'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={mirror} />;
   const hand = (
     <>
       {/* A bare wrist is round: the hand may bend on it without a gap */}
       {bare && <circle cx={W[0]} cy={W[1]} r={wW / 2} fill={skin[0]} />}
-      {held(a.hold)}
-      {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={a.mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} />}
+      {!klem && held(a.hold)}
+      {a.ownHand ?? <Hand pose={a.pose ?? 'open'} x={W[0]} y={W[1]} rotate={rot} scale={hs} skin={skin} mirror={mirror} sleeve={bare ? undefined : [sleeve, cuff]} arm={12} mouw={Math.max(-70, Math.min(70, ((((rad * 180) / Math.PI - rot + 540) % 360) - 180)))} />}
+      {/* A flat thing goes between the index finger and the thumb */}
+      {klem && <>{held(a.hold)}{!a.samen && duim}</>}
       {held(a.over)}
     </>
   );
@@ -306,5 +301,5 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   // `front` (a table edge, a counter) lies between the forearm and the hand and stands still.
   /** The arm's top as one shape, for the seam at the armhole. */
   const round = bare ? tube(joints, wide, { round: true, t1: sl }) : tube(joints, w, { round: true, t1: 0.62 });
-  return { upper, outward, round, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
+  return { upper, outward, round, duim: a.samen && duim, lower: <>{a.under}{a.front ? <>{moved(forearm)}{a.front}{moved(hand)}</> : moved(<>{forearm}{hand}</>)}</> };
 }

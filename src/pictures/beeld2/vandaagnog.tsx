@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { Clock, CurveArrow, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL } from '../kit';
+import { Clock } from '../kitMeer';
 
 /** The time line of the Tijd family (groupAbstract.tsx: "nu", "straks", "later"), here one day
  *  long: the day (in the yellow glow of what is meant) from the sun on the left, then the night

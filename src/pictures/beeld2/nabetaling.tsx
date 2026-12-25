@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL } from '../kit';
 import { Coin, EuroSign, MonthSheet } from './lening';
 
 /** A coin that is not there: only its dashed outline and a faint euro sign (dashed = not (yet) there, docs/tekenstijl.md). */

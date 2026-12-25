@@ -1,6 +1,8 @@
+import { alarmbel } from './echt/eerste';
 import { trap } from './echt/eerste';
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Motion, Move, PAL, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Figure as CastFigure } from './bust';
 
 /**
@@ -113,19 +115,7 @@ export default {
 
   // "het alarm": the fire alarm — a red alarm bell on its bracket, ringing (curved lines on both
   // sides). Red and on a wall, so it is not the blue bike bell of "de bel".
-  'w.alarm': () => (
-    <g>
-      <rect x="54" y="14" width="12" height="24" rx="3" fill={PAL.slate} />
-      <rect x="44" y="12" width="32" height="8" rx="4" fill={PAL.steel} />
-      <circle cx="60" cy="92" r="7" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[90, 62, 14, 34]}>
-        <path d="M30 82Q30 34 60 34Q90 34 90 82Z" fill={PAL.red} />
-      </Shade>
-      <rect x="24" y="78" width="72" height="10" rx="5" fill={PAL.redShade} />
-      <Shine d="M38 70Q38 50 52 42" width={4.5} opacity={0.65} />
-      <path d="M22 48Q14 60 22 72M14 40Q4 60 14 80M98 48Q106 60 98 72M106 40Q116 60 106 80" fill="none" stroke={PAL.red} strokeWidth="4.2" strokeLinecap="round" />
-    </g>
-  ),
+  'w.alarm': alarmbel,
 
   // "de vluchtroute": the escape route (style B, 2 December 2026) — a green route marked on the floor,
   // with white arrows, that turns and runs to an open door with the green exit sign over it. A

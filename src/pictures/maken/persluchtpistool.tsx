@@ -1,3 +1,4 @@
+import { Rook } from '../echt/rook';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from '../kit';
 
@@ -112,10 +113,7 @@ export default {
         {/* (The dust starts on the plate and is blown up off its end.) */}
         <Move kind="from" dx={14} dy={12}>
         {/* The puff of dust lifting off the plate's left end, and chips flying off */}
-        <circle cx="25" cy="81" r="7" fill={PAL.cardShade} />
-        <circle cx="15" cy="83" r="6" fill={PAL.card} />
-        <circle cx="17" cy="72" r="6.5" fill={PAL.card} />
-        <circle cx="27" cy="71" r="4.5" fill={PAL.card} />
+        <Rook x={30} y={86} h={40} soort="stof" links />
         <rect x="11" y="54" width="5" height="5" rx="1" fill={PAL.cardDark} transform="rotate(25 13.5 56.5)" />
         <rect x="24" y="53" width="4.5" height="4.5" rx="1" fill={PAL.cardDark} transform="rotate(-20 26 55)" />
         </Move>

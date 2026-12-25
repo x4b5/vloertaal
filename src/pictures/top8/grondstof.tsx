@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL, Shade } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL, Shade } from '../kit';
 
 export default {
   // "de grondstof": the raw material (what you make the product from) — round 8, 5 December 2026: on

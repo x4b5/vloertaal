@@ -1,3 +1,4 @@
+import { tachograaf } from '../echt/werkplaats';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { PAL, Shade, Shine } from '../kit';
@@ -41,28 +42,8 @@ export default {
   // display (bars, no digits), a row of buttons, two card slots, and the driver's blue card half in
   // the right-hand slot, sticking out towards us.
   'w.tachograaf': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The dashboard round it */}
-      <path d="M6 34Q60 22 114 34V98H6Z" fill={PAL.paperShade} />
-      <path d="M6 88H114V98H6Z" fill={PAL.mist} />
-      {/* The tachograph */}
-      <rect x="14" y="40" width="92" height="40" rx="2" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
-      <rect x="14" y="40" width="92" height="5" rx="2" fill={PAL.steelDark} />
-      {/* The display */}
-      <rect x="20" y="50" width="38" height="14" rx="1.5" fill={PAL.lime} />
-      <path d="M24 55H34M38 55H46M24 59.6H30M34 59.6H52" stroke={PAL.greenShade} strokeWidth="2.2" />
-      {/* The buttons */}
-      {[20, 30, 40, 50].map((bx) => <rect key={bx} x={bx} y="69" width="7" height="5" rx="1" fill={PAL.steel} />)}
-      {/* The two card slots */}
-      <rect x="66" y="51" width="34" height="3.6" rx="1" fill={PAL.slateDark} />
-      <rect x="66" y="66" width="34" height="3.6" rx="1" fill={PAL.slateDark} />
-      <path d="M66 57H100M66 72H100" stroke={PAL.steelDark} strokeWidth="1.4" />
-      {/* The card, half in the lower slot, coming out towards us */}
-      <path d="M68 68H98L104 100H62Z" fill={PAL.blueShade} />
-      <path d="M68 68H98L103 97H63Z" fill={PAL.blue} />
-      <rect x="71" y="80" width="11" height="9" rx="1.5" fill={PAL.brass} />
-      <path d="M71 84.5H82M76.5 80V89" stroke={PAL.yellowDark} strokeWidth="1.2" />
-      <Shine d="M70 72H80" width={2.4} opacity={0.5} />
+    <g>
+      {tachograaf()}
     </g>
   ),
 

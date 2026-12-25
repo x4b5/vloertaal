@@ -1,6 +1,8 @@
+import '../handwerk';
 import { PYJAMA } from '../bed';
 import type { JSX } from 'react';
-import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
+import { Arrow } from '../kitMeer';
+import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine, type Pt } from '../kit';
 import { Pose } from '../poses';
 
 /** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */
@@ -54,9 +56,9 @@ export default {
           <path d="M100 51.7L103 51.6Q111 52 111 60V66H101Q103 58 100 51.7Z" fill={PAL.blue} opacity=".4" />
           <path d={`M24 ${EDGE}H108`} stroke={PAL.sky} strokeWidth="3" />
           <Shine d="M36 67.4H58" color={PAL.ice} width={2.4} opacity={0.95} />
-          {/* The carer's hands round the rolled edge (pose "grip": the edge runs through the fists) */}
-          <Hand pose="grip" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
-          <Hand pose="grip" x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
+          {/* The carer's hands round the rolled edge (pose "rug": their backs towards us) */}
+          <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
+          <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
         </Move>
         <Arrow from={[96, 30]} to={[50, 30]} color={PAL.sky} width={7} head={12} />
       </g>

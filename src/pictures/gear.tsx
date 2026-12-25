@@ -1,9 +1,7 @@
 import { PAL, Shine, r1 } from './kit';
 
-// The hard hat lives in the kit (it is on a unit banner of the learning path, so the first screen
-// needs it, and the kit is in the file that stays the same between deploys); the rest of the gear
-// comes with the word pictures. Import all gear from here.
-export { HardHat } from './kit';
+// The hard hat lives in the kit (a unit banner on the first screen has it). Import all gear from here.
+export { HardHat } from './kitMeer';
 export { Glove } from './echt/handschoen';
 
 /**

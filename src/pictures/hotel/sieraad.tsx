@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Shine, Sparkle } from '../kit';
+import { Sparkle, PAL, Shine } from '../kit';
 
 /** The links of a chain along a quadratic curve, as small gold beads. */
 const chain = (a: [number, number], c: [number, number], b: [number, number], n: number) =>

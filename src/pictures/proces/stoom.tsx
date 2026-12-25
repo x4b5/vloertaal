@@ -1,8 +1,6 @@
+import { Rook } from '../echt/rook';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine } from '../kit';
-
-/** The puffs of the steam cloud: [x, y, r]. */
-const PUFFS: [number, number, number][] = [[53, 54, 11], [40, 42, 14], [64, 40, 15], [46, 26, 14], [68, 22, 12], [30, 26, 10]];
 
 export default {
   // "de stoom": the steam — a thick white cloud of steam pouring up out of the open end of a vent pipe that
@@ -13,13 +11,7 @@ export default {
       <Ground cx={60} cy={105} rx={48} ry={3.5} />
       {/* The steam cloud, rising out of the vent */}
       <Move kind="rise" dy={14}>
-        <g fill={PAL.mist} transform="translate(3 4)">
-          {PUFFS.map(([x, y, r]) => <circle key={`${x}${y}`} cx={x} cy={y} r={r} />)}
-        </g>
-        <g fill={PAL.paper}>
-          {PUFFS.map(([x, y, r]) => <circle key={`${x}${y}`} cx={x} cy={y} r={r} />)}
-        </g>
-        <Shine d="M32 30Q34 22 42 20" width={3.2} opacity={0.9} />
+        <Rook x={53} y={64} h={62} soort="wit" recht />
       </Move>
       {/* Heat waves */}
       <path d="M90 50q-4 -4 0 -8t0 -8t0 -8M100 56q-4 -4 0 -8t0 -8t0 -8" fill="none" stroke={PAL.red} strokeWidth="3.2" />

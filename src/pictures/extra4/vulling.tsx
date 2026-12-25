@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine, Sparkle } from '../kit';
+import { Sparkle, Move, PAL, Shade, Shine } from '../kit';
 
 /** A big molar: a crown with two cusps on top and two roots, seen from the front (as "het gaatje"). */
 const TOOTH =

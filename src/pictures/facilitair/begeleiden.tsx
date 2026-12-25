@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { Arrow, Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "begeleiden": to take someone somewhere — Bram (the host, in his blue work shirt) walks with the

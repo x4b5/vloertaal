@@ -1,3 +1,5 @@
+import { aspergebed } from '../echt/stoffen';
+import { modder } from '../echt/stoffen';
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { aardappel } from '../echt/eten';
@@ -30,17 +32,6 @@ const spear = (x: number, yb: number, len: number, w: number, back = false) => {
     </g>
   );
 };
-
-/** A tall green rubber boot seen from the side, toe to the left (as in "de laarzen"); 56 wide and 77 tall at scale 1. */
-const boot = (x: number, y: number, s: number) => (
-  <g transform={`translate(${x} ${y}) scale(${s})`}>
-    <Shade color={PAL.greenShade} opacity={1} at={[60, 40, 16, 60]}>
-      <path d="M29 2H56V70Q56 77 49 77H10Q0 77 0 68Q0 59 12 56Q27 53 29 42Z" fill={PAL.green} />
-    </Shade>
-    <rect x="27" y="0" width="31" height="9" rx="3" fill="#62bd6f" />
-    <Shine d="M35 18V40" width={3.4} opacity={0.4} />
-  </g>
-);
 
 export default {
   // "de asperge": the asparagus — a bundle of white asparagus spears with closed bud tips and cut
@@ -77,16 +68,8 @@ export default {
     const wrist: [number, number] = [grip[0] + Math.sin(tr) * GRIP[1] * s, grip[1] - Math.cos(tr) * GRIP[1] * s];
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
-        {/* The ridge: soil, the cut face a step darker, the crest light */}
-        <path d="M8 106L32 58Q34 54 38 54H82Q86 54 88 58L112 106Z" fill={PAL.cardDark} />
-        <path d="M84 54Q86 54 88 58L112 106H96Z" fill={PAL.woodShade} />
-        <path d="M32 58Q34 54 38 54H82Q86 54 88 58L86 61H34Z" fill={PAL.cardShade} />
-        {/* Clods in the soil */}
-        <path className="pic-fine" d="M30 90H36M74 84H80M88 98H94M24 100H30M70 70H74" stroke={PAL.woodShade} strokeWidth="2.4" />
-        {/* The spear in its channel, its tip through the crest */}
-        <rect x="42" y="56" width="18" height="48" rx="2" fill={PAL.brown} />
-        {spear(51, 102, 56, 11)}
-        <path d="M43 56L47 52M59 56L55 52" stroke={PAL.cardDark} strokeWidth="2.4" />
+        {/* The ridge, cut open: soil, the spear in it */}
+        {aspergebed()}
         {/* The knife: wooden handle, steel ferrule, a long shank, a notched blade */}
         <g transform={`translate(96 18) rotate(${ang})`}>
           <rect x="-4.5" y="0" width="9" height="22" rx="2" fill={PAL.wood} />
@@ -155,26 +138,5 @@ export default {
 
   // "de modder": the mud — a green rubber boot sunk to the ankle in a wide brown puddle of mud,
   // mud on the boot, thick brown splashes flying up.
-  'w.modder': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The puddle: a lighter rim, the wet dark mud */}
-      <path d="M8 92Q10 78 36 78Q60 72 86 78Q112 80 112 94Q110 108 80 106Q60 110 34 106Q6 104 8 92Z" fill={PAL.woodShade} />
-      <path d="M12 92Q14 82 38 82Q60 77 86 82Q108 84 108 94Q106 104 80 103Q60 106 34 103Q12 101 12 92Z" fill={PAL.brown} />
-      <path d="M20 92Q24 88 32 88M84 98Q94 98 98 94" fill="none" stroke={PAL.cardShade} strokeWidth="2.2" opacity=".55" />
-      {boot(35, 12, 1.0)}
-      {/* Mud on the boot and heaped round its foot */}
-      <path d="M38 76Q44 70 50 76Q48 80 42 80Z" fill={PAL.brown} />
-      <path d="M72 62Q78 58 82 64Q80 70 76 74Q72 70 72 62Z" fill={PAL.brown} />
-      <path d="M26 88Q28 78 38 80Q48 74 60 80Q72 74 84 78Q94 80 94 88Q80 94 60 92Q40 94 26 88Z" fill={PAL.brown} />
-      <path d="M38 80Q48 75 58 80" fill="none" stroke={PAL.woodShade} strokeWidth="2" />
-      {/* Splashes */}
-      <g fill={PAL.brown} stroke={PAL.woodShade} strokeWidth="1.4">
-        <circle cx="18" cy="64" r="4" />
-        <circle cx="26" cy="54" r="3" />
-        <circle cx="102" cy="62" r="4" />
-        <circle cx="96" cy="50" r="3" />
-        <circle cx="14" cy="76" r="2.6" />
-      </g>
-    </g>
-  ),
+  'w.modder': modder,
 } as Record<string, () => JSX.Element>;

@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, Cross, Dots, Ground, PAL } from './kit';
+import { Arrow, Cross, Dots } from './kitMeer';
+import { Box, Ground, PAL } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 
 /**
@@ -57,7 +59,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.oplossing': () => (
     <Pair bram={{ talk: true, expr: 'pleased' }} henk={{ expr: 'pleased' }}>
       <g transform="translate(8 -3) scale(0.85)">
-        <Bubble x={8} y={6} w={100} h={41} tail="left">
+        <Bubble x={8} y={6} w={100} h={41} naar={[37.4, 111.2, 52.2]} zak={9.5}>
           <path d="M16 34C12 16 36 8 36 22C36 38 14 40 18 24C22 10 50 12 44 30C40 44 20 38 28 22C34 12 52 18 50 28C48 38 34 34 36 26C38 20 50 22 56 28" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
           <Arrow from={[56, 28]} to={[102, 28]} color={PAL.ok} width={5} head={10} />
         </Bubble>
@@ -70,7 +72,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.kritiek': () => (
     <Pair bram={{ expr: 'disappointed' }} henk={{ talk: true, emotion: 'worried' }}>
       <g transform="translate(13 0) scale(0.85)">
-        <Bubble x={48} y={6} w={64} h={42} tail="right" fill="#fdeceb" depth={PAL.redLight}>
+        <Bubble x={48} y={6} w={64} h={42} fill="#fdeceb" depth={PAL.redLight} naar={[79, 108.6, 64.2]} zak={18}>
           <CrookedBox cx={68} cy={30} />
           <Cross x={97} y={24} r={10} />
         </Bubble>
@@ -83,7 +85,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.verbeterpunt': () => (
     <Pair bram={{ expr: 'thinking' }} henk={{ talk: true, expr: 'pleased' }}>
       <g transform="translate(10 0) scale(0.85)">
-        <Bubble x={24} y={6} w={88} h={42} tail="right">
+        <Bubble x={24} y={6} w={88} h={42} naar={[82.6, 108.6, 67.8]} zak={5.5}>
           <CrookedBox cx={42} cy={30} />
           <Arrow from={[58, 26]} to={[76, 26]} color={PAL.orange} width={4.4} head={8.5} />
           <Box x={80} y={20} w={22} h={17} depth={7} />
@@ -118,11 +120,11 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.beurt': () => (
     <g>
       <g transform="translate(-18 -34) scale(1.3)">
-        <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 96, rotate: -90, scale: 0.46, elbow: [83, 101] }]} />
+        <Bust who="henk" x={90} y={124} scale={0.54} flip bold expr="pleased" reach={[{ side: 'l', pose: 'side', x: 66, y: 97, rotate: -84, scale: 0.46, elbow: [79, 110] }]} />
         <Bust who="bram" x={30} y={124} scale={0.54} bold talk />
       </g>
       <g transform="translate(3 0) scale(0.85)">
-        <Bubble x={6} y={8} w={56} h={36} tail="left">
+        <Bubble x={6} y={8} w={56} h={36} naar={[36.3, 99.5, 50.2]}>
           <Dots cx={34} cy={26} gap={13} r={4.2} />
         </Bubble>
       </g>

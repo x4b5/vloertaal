@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Move } from '../kit';
-import { doos } from './achterkant';
+import { doos } from './doos';
 import { hoekje, prisma, stang, vel, wiel, type Punt } from './bouw';
 import { kijk, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Pt, type Teken } from './teken';

@@ -1,5 +1,8 @@
+import { hangslotDicht } from './echt/dagelijks';
+import { onderdeel } from './echt/dagelijks';
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade, Shine } from './kit';
+import { Calendar } from './kitMeer';
+import { Ground, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 33 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -8,23 +11,6 @@ import { Calendar, Ground, PAL, Shade, Shine } from './kit';
  * draw (the owner's request, 2 November 2026: a picture where it helps, kept simple; no picture
  * where a drawing would be complex or could be mistaken for another word in the same lesson).
  */
-
-/** The outline of a cog: `teeth` square teeth around (cx, cy). */
-function cogPath(cx: number, cy: number, outer: number, inner: number, teeth: number): string {
-  const pts: string[] = [];
-  const step = (Math.PI * 2) / teeth;
-  for (let k = 0; k < teeth; k++) {
-    const a = k * step - Math.PI / 2;
-    const corners = [
-      [a - step * 0.25, inner],
-      [a - step * 0.17, outer],
-      [a + step * 0.17, outer],
-      [a + step * 0.25, inner],
-    ] as const;
-    for (const [ang, r] of corners) pts.push(`${(cx + Math.cos(ang) * r).toFixed(1)} ${(cy + Math.sin(ang) * r).toFixed(1)}`);
-  }
-  return `M${pts.join('L')}Z`;
-}
 
 export default {
   // "de deur": the door — a plain green door, closed, in its frame, with a yellow handle.
@@ -45,32 +31,10 @@ export default {
   ),
 
   // "op slot": locked — a closed padlock: the steel shackle shut into a yellow body with a keyhole.
-  'w.opslot': () => (
-    <g>
-      <path d="M40 60V42A20 20 0 0 1 80 42V60" fill="none" stroke={PAL.steel} strokeWidth="12" strokeLinecap="round" />
-      <path d="M45 41A15 15 0 0 1 55 28" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" opacity=".55" />
-      <rect x="22" y="58" width="76" height="48" rx="11" fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={0.9} at={[100, 80, 14, 30]}>
-        <rect x="22" y="54" width="76" height="48" rx="11" fill={PAL.yellow} />
-      </Shade>
-      <circle cx="60" cy="72" r="7.5" fill={PAL.slate} />
-      <path d="M56.5 75H63.5L66 92H54Z" fill={PAL.slate} />
-      <Shine d="M30 64V90" color={PAL.yellowShine} opacity={0.8} />
-    </g>
-  ),
+  'w.opslot': hangslotDicht,
 
   // "het onderdeel": the part (of a car or machine) — one grey cog with a hole in the middle.
-  'w.onderdeel': () => (
-    <g>
-      <path d={cogPath(61, 63, 46, 36, 10)} fill={PAL.slate} />
-      <Shade color={PAL.slate} opacity={0.75} at={[100, 70, 20, 44]}>
-        <path d={cogPath(60, 60, 46, 36, 10)} fill={PAL.steel} />
-      </Shade>
-      <circle cx="60" cy="60" r="17" fill={PAL.mist} />
-      <circle cx="60" cy="60" r="9" fill={PAL.slate} />
-      <Shine d="M34 46A30 30 0 0 1 46 33" opacity={0.55} />
-    </g>
-  ),
+  'w.onderdeel': onderdeel,
 
   // "het cijfer": the mark, the grade — a test paper with a big red 8 on it.
   'w.cijfer': () => (

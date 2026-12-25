@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Capuchon } from '../leven/vreemde';
-import { ExclaimMark, Ground, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "de winkeldiefstal": the shoplifting — a shop (red-and-white awning over a window with full shelves)

@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { Box, Calendar, CurveArrow, Ground, Hand, HardHat, PAL, PINCH, SKIN, type Pt } from '../kit';
+import { Calendar, CurveArrow } from '../kitMeer';
+import { Box, Ground, Hand, PAL, PINCH, SKIN, type Pt } from '../kit';
+import { HardHat } from '../kitMeer';
 
 /**
  * Word pictures of "Straks en morgen" (u.future): plans and the rota. Five verbs and things of

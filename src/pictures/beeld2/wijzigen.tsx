@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shade, Shine } from '../kit';
 
 /** The padlock of "het wachtwoord" (group23), the bottom middle of its body at (x, y), `w` wide. */
 function Padlock({ x, y, w = 26 }: { x: number; y: number; w?: number }) {

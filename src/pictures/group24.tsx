@@ -1,3 +1,5 @@
+import { Slag } from './kitMeer';
+import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';
@@ -5,7 +7,9 @@ import { Uitsnede } from './echt/gezicht';
 import { Kop } from './leven/kop';
 import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
-import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
+import { Arrow, CurveArrow, ExclaimMark } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
 import { Bust, Figure } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
@@ -159,7 +163,7 @@ export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
   'w.voornaam': () => (
     <g>
-      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 85, y: 100, rotate: 0, scale: 0.54, elbow: [94, 121], under: (
+      <Bust who="jada" x={50} y={122} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 85, y: 100, rotate: 0, scale: 0.54, elbow: [94, 121], keep: true, hold: (
         <>
       <NameCard x={70} y={56} w={46} h={30} band={PAL.red} rot={-8} />
         </>
@@ -191,7 +195,7 @@ export default {
   'w.spellen': () => (
     <g>
       <g transform="translate(13 0) scale(0.88)">
-        <Bubble x={40} y={10} w={72} h={40} tail="left">
+        <Bubble x={40} y={10} w={72} h={40} naar={[40.3, 93.6, 54.8]} zak={6.5}>
           {[54, 76, 98].map((cx) => (
             <g key={cx}>
               <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />
@@ -302,7 +306,7 @@ export default {
       <path d="M64 25Q63 20 66 18" fill="none" stroke={PAL.brown} strokeWidth="2.2" strokeLinecap="round" />
       <path d="M80 28H102M80 40H96" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
       <Bust who="amina" x={40} y={126} scale={0.66} expr="pleased" talk />
-      <Bubble x={68} y={66} w={40} h={30} tail="left">
+      <Bubble x={68} y={66} w={40} h={30} naar={[52.3, 85.9, 78]}>
         <Shade color={PAL.redShade} opacity={1} at={[94, 84, 5, 10]}>
           <circle cx="88" cy="81" r="8" fill={PAL.red} />
         </Shade>
@@ -549,30 +553,7 @@ export default {
   ),
 
   // "de sleutel": the key — a big house key on a ring, with a little house tag
-  'w.sleutel': () => (
-    <g>
-      <g transform="rotate(-38 60 60)">
-        {/* Shaft and bit */}
-        <rect x="50" y="54" width="56" height="12" rx="4" fill={PAL.yellowShade} />
-        <rect x="50" y="54" width="56" height="8" rx="4" fill={PAL.yellow} />
-        <path d="M82 64H106V76H100V72H95V78H89V72H82Z" fill={PAL.yellowShade} />
-        {/* Bow */}
-        <circle cx="36" cy="60" r="21" fill={PAL.yellowShade} />
-        <circle cx="35" cy="58" r="20" fill={PAL.yellow} />
-        <circle cx="31" cy="58" r="7" fill="none" stroke={PAL.yellowShade} strokeWidth="0" />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.white} />
-        <circle cx="29" cy="58" r="6.4" fill={PAL.paperShade} opacity=".5" />
-        <Shine d="M24 46Q30 41 38 42" color={PAL.yellowShine} opacity={0.9} />
-      </g>
-      {/* Ring and tag */}
-      <circle cx="30" cy="80" r="11" fill="none" stroke={PAL.steel} strokeWidth="3.4" />
-      <g transform="rotate(10 26 98)">
-        <rect x="12" y="88" width="28" height="22" rx="5" fill={PAL.skyShade} />
-        <rect x="12" y="86" width="28" height="22" rx="5" fill={PAL.sky} />
-        <path d="M19 100L26 93L33 100V104H19Z" fill={PAL.white} />
-      </g>
-    </g>
-  ),
+  'w.sleutel': sleutel,
 
   // "verhuizen": to move (to another home) — a moving box travels from the old house to the new
   // one. On the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the box comes out from the old house on its way.
@@ -600,7 +581,7 @@ export default {
       <Plant x={88} y={90} h={50} lean={8} />
       <Plant x={60} y={90} h={74} />
       <path d="M10 104Q10 90 24 88Q60 82 96 88Q110 90 110 104Z" fill={PAL.brown} />
-      <path d="M78 87Q110 90 110 104H88Z" fill="#000" opacity=".15" />
+      <Slag d="M78 87Q110 90 110 104H88Z" />
       <path d="M22 96H32M48 99H58M70 95H82" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
     </g>
   ),

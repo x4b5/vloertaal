@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, HardHat, PAL, Shade, r1 } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL, Shade, r1 } from '../kit';
+import { HardHat } from '../kitMeer';
 import { Figure } from '../bust';
 import { Hall } from './praktijkopleider';
 

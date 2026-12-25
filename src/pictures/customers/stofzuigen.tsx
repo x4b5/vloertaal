@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, Shade, Shine } from '../kit';
+import { Motion, Ground, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "stofzuigen": to vacuum — an upright vacuum cleaner (handle, a purple body with its dust bag,

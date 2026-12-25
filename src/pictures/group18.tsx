@@ -1,6 +1,8 @@
+import { kantine } from './echt/plekken';
 import { Fingers } from './samen';
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
+import { Arrow, CurveArrow, Tick } from './kitMeer';
+import { Sparkle, Ground, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Vest } from './gear';
 import { Bust } from './bust';
 import { stukken } from './echt/textiel';
@@ -129,38 +131,7 @@ export default {
   ),
 
   // "de kantine": the canteen — a table with a tray: a sandwich, an apple and a carton of milk
-  'w.kantine': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* Table legs and top */}
-      <rect x="20" y="76" width="7" height="30" rx="2" fill={PAL.slate} />
-      <rect x="93" y="76" width="7" height="30" rx="2" fill={PAL.slateDark} />
-      <rect x="8" y="72" width="104" height="9" rx="3" fill={PAL.wood} />
-      <rect x="8" y="70" width="104" height="6" rx="3" fill={PAL.card} />
-      {/* The tray */}
-      <rect x="16" y="64" width="88" height="8" rx="3" fill={PAL.skyShade} />
-      <rect x="16" y="62" width="88" height="7" rx="3" fill={PAL.sky} />
-      {/* Sandwich: two slices with lettuce and cheese, standing on its side */}
-      <path d="M22 62L42 32L60 62Z" fill={PAL.card} stroke={PAL.card} strokeWidth="4" strokeLinejoin="round" />
-      <path d="M27 59L42 37L55 59Z" fill="#f6dcae" />
-      <path d="M42 32L60 62H54L42 40Z" fill={PAL.cardShade} opacity=".7" />
-      <path d="M30 56L44 36" stroke={PAL.leaf} strokeWidth="4.5" strokeLinecap="round" />
-      <path d="M34 59L47 40" stroke={PAL.red} strokeWidth="3.5" strokeLinecap="round" />
-      {/* Apple */}
-      <Shade color={PAL.redShade} opacity={1} at={[82, 54, 7, 12]}>
-        <circle cx="72" cy="53" r="9.5" fill={PAL.red} />
-      </Shade>
-      <path d="M72 44Q73 40 76 38" fill="none" stroke={PAL.brown} strokeWidth="2.2" strokeLinecap="round" />
-      <path d="M74 41Q80 36 84 40Q79 44 74 41Z" fill={PAL.leaf} />
-      <Shine d="M66 50Q67 47 69.5 46" width={2.4} opacity={0.7} />
-      {/* Milk carton */}
-      <path d="M86 40L90 33H100L104 40Z" fill={PAL.paperShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[104, 50, 5, 20]}>
-        <rect x="86" y="40" width="18" height="22" rx="1.5" fill={PAL.white} />
-      </Shade>
-      <rect x="86" y="46" width="18" height="7" fill={PAL.blueLight} />
-    </g>
-  ),
+  'w.kantine': kantine,
 
   // "de kleedkamer": the changing room — a coat and a hi-vis vest on hooks, a bench under them
   'w.kleedkamer': () => (
@@ -219,7 +190,7 @@ export default {
   'w.taak': () => (
     <g>
       {/* The clipboard and its one job, his hand round its corner, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={90} y={124} scale={0.6} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'pinch', x: 64, y: 108, rotate: -14, scale: 0.5, elbow: [62, 128], keep: true, hold: <g transform="translate(-4 4)">
+      <Bust who="bram" x={90} y={124} scale={0.6} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'vel', x: 64, y: 108, rotate: -14, scale: 0.5, elbow: [62, 128], keep: true, hold: <g transform="translate(-4 4)">
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
         <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />

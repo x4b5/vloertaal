@@ -1,6 +1,6 @@
 import { Huis, PANNEN, WIT } from '../echt/huis';
 import type { JSX } from 'react';
-import { PAL, QuestionMark } from '../kit';
+import { QuestionMark, PAL } from '../kit';
 import { Bust } from '../bust';
 
 /** A small house (home), its floor middle at (x, y), about 26 wide. */

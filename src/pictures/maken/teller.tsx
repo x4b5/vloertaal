@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Ground, Motion, PAL, Shine } from '../kit';
+import { Box, Motion, Ground, PAL, Shine } from '../kit';
 
 export default {
   // "de teller": the counter (round 8, 5 December 2026) — a blue counter box hangs over a conveyor

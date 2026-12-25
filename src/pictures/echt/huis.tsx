@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { ReactNode } from 'react';
 import { PAL, r1, type Pt } from '../kit';
 
@@ -67,7 +68,7 @@ export function Huis({ x, y, s: k = 1, muur = ['#c9694a', '#8f4430'], dak = ['#4
       <path d={ruit(VOOR, 0.14, 0.04, 0.44, 0.76)} fill="#f6f8f9" />
       <path d={ruit(VOOR, 0.18, 0.04, 0.4, 0.71)} fill={deur} />
       <path d={ruit(VOOR, 0.22, 0.46, 0.36, 0.64)} fill={glas} />
-      <path d={ruit(VOOR, 0.22, 0.12, 0.36, 0.38)} fill="#000" opacity=".14" />
+      <Slag d={ruit(VOOR, 0.22, 0.12, 0.36, 0.38)} />
       <circle cx={r1(VOOR(0.375, 0.4)[0])} cy={r1(VOOR(0.375, 0.4)[1])} r="1" fill="#ffd873" />
       {raam(VOOR, 0.56, 0.36, 0.9, 0.76, 2)}
       {raam(ZIJ, 0.3, 0.36, 0.72, 0.74, 1)}

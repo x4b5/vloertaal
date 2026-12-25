@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, SKIN, Shine, type Pt } from './kit';
+import { Arrow } from './kitMeer';
+import { Move, PAL, SKIN, Shine, type Pt } from './kit';
 import { WritingHand } from './handwerk';
 
 /**

@@ -1,3 +1,4 @@
+import { boeket } from '../echt/buiten';
 import { tand } from '../echt/huisraad';
 import { vuil } from '../echt/huisraad';
 import { klein } from '../echt/huisraad';
@@ -7,7 +8,8 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { House } from '../daily/parts';
-import { Bubble, Ground, Hand, PAL, SKIN, Shade } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Oor, Uitsnede } from '../echt/gezicht';
 import { Verfplas } from '../echt/verf';
 import { Kop } from '../leven/kop';
@@ -89,7 +91,8 @@ export default {
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="amina" x={60} y={114} scale={0.84} expr="pleased" talk bold reach={[
-        { side: 'l', mirror: true, pose: 'grip', x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
+        { side: 'l', pose: 'pinch', samen: true, x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
           <>
             <rect x="30" y="78" width="60" height="37" rx="4" fill={PAL.redShade} />
             <rect x="30" y="77" width="60" height="37" rx="4" fill={PAL.red} />
@@ -98,7 +101,6 @@ export default {
             <path d="M42 101Q46 90 49 101T56 101Q59 92 62 101T69 100Q73 93 76 100T81 99" fill="none" stroke={PAL.navy} strokeWidth="3" />
           </>
         ) },
-        { side: 'r', pose: 'grip', x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
       ]} />
     </g>
   ),
@@ -119,7 +121,7 @@ export default {
   // "de honger" (memory picture): an empty plate, and someone who thinks of bread.
   'w.honger': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bubble x={56} y={8} w={56} h={38} tail="left">
+      <Bubble x={56} y={8} w={56} h={38} naar={[51.8, 58.3, 66]}>
         <path d="M66 36V25Q62 16 74 16H94Q106 16 102 25V36Z" fill={PAL.card} /><path d="M70 33V25Q68 20 76 20H92Q100 20 98 25V33Z" fill={PAL.tape} />
       </Bubble>
       <Bust who="jada" x={40} y={96} scale={0.62} emotion="worried" bold />
@@ -202,12 +204,7 @@ export default {
   // "mooi" and "lelijk" (memory pictures): a vase with fresh flowers, and one cracked with a dead one.
   'w.mooi': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M60 74V42M60 74L38 44M60 74L83 46" stroke={PAL.leafShade} strokeWidth="4" />
-      <path d="M54 62Q42 64 38 56Q48 52 54 62ZM66 62Q78 64 82 56Q72 52 66 62Z" fill={PAL.leaf} />
-      {([[60, 28, PAL.red, PAL.redShade], [34, 38, PAL.orange, PAL.orangeShade], [87, 40, PAL.purple, PAL.purpleShade]] as const).map(([x, y, c, d]) => (
-        <g key={x}>{[0, 72, 144, 216, 288].map((a) => <circle key={a} cx={x} cy={y - 8} r="7.4" fill={a > 90 && a < 270 ? d : c} transform={`rotate(${a} ${x} ${y})`} />)}<circle cx={x} cy={y} r="5" fill={PAL.yellow} /></g>
-      ))}
-      <path d="M44 70H76L72 80Q82 88 78 100Q76 106 70 106H50Q44 106 42 100Q38 88 48 80Z" fill={PAL.sky} /><path d="M68 70H76L72 80Q82 88 78 100Q76 106 70 106H62Q72 92 66 80Z" fill={PAL.skyShade} />
+      <g transform="translate(-4 0)">{boeket()}</g>
       <path d="M100 74L103 82L111 85L103 88L100 96L97 88L89 85L97 82Z" fill={PAL.yellow} />
     </g>
   ),

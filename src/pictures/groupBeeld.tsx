@@ -1,6 +1,7 @@
 import { Voorkant } from './zitten';
 import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Arrow, Box, Cross, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';
@@ -211,12 +212,13 @@ export default {
       <Hand pose="side" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
       <Coin cx={58} cy={74} r={11} />
       <Coin cx={58} cy={64} r={11} />
+      <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
       <g transform="rotate(-12 70 36)">
         <rect x="42" y="26" width="48" height="25" rx="2" fill={PAL.okShade} transform="translate(-3 5)" />
         <rect x="42" y="26" width="48" height="25" rx="2" fill={'#8fc48a'} />
         <circle cx="66" cy="38.5" r="7.4" fill={PAL.green} />
       </g>
-      <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
+      <Hand pose="knijp" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} />
     </g>
   ),
 

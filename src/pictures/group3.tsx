@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, Shade, Shine } from './kit';
+import { ExclaimMark } from './kitMeer';
+import { Box, Motion, Ground, Hand, Move, PAL, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 

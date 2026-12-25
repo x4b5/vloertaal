@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { Bubble, Cross, PAL, Shade } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL, Shade } from '../kit';
+import { Bubble } from '../kitMeer';
 import { HardHat } from '../gear';
 import { Bust } from '../bust';
 
@@ -24,7 +26,7 @@ export default {
   // gloss says the meaning; "de werkzoekende" of the same lesson is Amina looking for work.
   'w.werkloos': () => (
     <g>
-      <Bubble x={58} y={10} w={54} h={50} tail="left">
+      <Bubble x={58} y={10} w={54} h={50} naar={[51.7, 76, 68]} zak={5}>
         <JobCard x={67} y={15} s={1.12} />
         <Cross x={99} y={47} r={10.5} />
       </Bubble>

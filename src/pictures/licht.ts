@@ -13,7 +13,7 @@ const NS = 'http://www.w3.org/2000/svg';
 const skins = new Set(Object.values(SKIN).flat());
 
 const rgb = (hex: string): number[] => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
-const toward = (hex: string, to: number[], k: number): string =>
+export const toward = (hex: string, to: number[], k: number): string =>
   `#${rgb(hex).map((c, i) => Math.round(c + (to[i] - c) * k).toString(16).padStart(2, '0')).join('')}`;
 
 /** The light side, the colour itself and the shade side. White shades further, or it is lost on the white card. */
@@ -28,7 +28,7 @@ let defs: SVGDefsElement | undefined;
 const made = new Set<string>();
 
 /** The one hidden svg that holds every gradient. */
-function holder(): SVGDefsElement {
+export function holder(): SVGDefsElement {
   if (!defs) {
     const svg = document.createElementNS(NS, 'svg');
     svg.setAttribute('aria-hidden', 'true');
@@ -60,13 +60,15 @@ export function soft(hex: string): string {
   return `url(#${id})`;
 }
 
-function gradient(hex: string): string {
-  const id = `licht-${hex.slice(1)}`;
+/** `stil`: without the light at its top, for a sleeve that lies against a body in the same light (or the shoulder is a ball). */
+function gradient(hex: string, stil = false): string {
+  const id = `licht-${stil ? 'stil-' : ''}${hex.slice(1)}`;
   if (made.has(id)) return id;
   const run = document.createElementNS(NS, 'linearGradient');
   run.id = id;
   for (const [k, v] of [['x1', '.2'], ['y1', '0'], ['x2', '.75'], ['y2', '1']]) run.setAttribute(k, v);
-  lit(hex).forEach((c, i) => {
+  lit(hex).forEach((kleur, i) => {
+    const c = stil && !i ? toward(hex, [255, 250, 235], 0.1) : kleur;
     const stop = document.createElementNS(NS, 'stop');
     stop.setAttribute('offset', ['0', '.45', '1'][i]);
     stop.setAttribute('stop-color', c);
@@ -77,11 +79,8 @@ function gradient(hex: string): string {
   return id;
 }
 
-const HEX = /^#[0-9a-f]{6}$/;
-const plain = (el: Element, what = 'fill'): string => (el.getAttribute(what) ?? '').toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
-
-/** How many steps of depth a slab gets: a sheet of paper is thin, a phone thicker, a cupboard deep. */
-const steps = (hex: string, diep: boolean): number => (diep ? 13 : rgb(hex).reduce((a, b) => a + b) > 650 ? 3 : 7);
+export const HEX = /^#[0-9a-f]{6}$/;
+export const plain = (el: Element, what = 'fill'): string => (el.getAttribute(what) ?? '').toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
 
 /**
  * How a slab stands: turned a little away from us, seen from above. Its side comes on the right
@@ -89,28 +88,15 @@ const steps = (hex: string, diep: boolean): number => (diep ? 13 : rgb(hex).redu
  */
 export const turned = ({ diep }: Plaat): string => (diep ? 'matrix(.83 .1 0 .92 5 -1)' : 'matrix(.88 .1 0 .95 5 -3.5)');
 
-/** The side of the slab: its own shape, step by step further back, in its shade colour. */
-function addDepth(g: SVGGElement, { n, dx, dy, diep }: Plaat): void {
-  const slab = g.querySelectorAll('[fill]')[n];
-  const hex = slab && plain(slab);
-  if (!hex || !HEX.test(hex)) return;
-  const count = steps(hex, diep);
-  const own = slab.getAttribute('transform') ?? '';
-  for (let i = count; i > 0; i--) {
-    const side = slab.cloneNode() as SVGElement;
-    side.setAttribute('fill', toward(hex, [16, 18, 38], count === 3 ? 0.24 : i === count ? 0.5 : 0.4));
-    side.removeAttribute('stroke');
-    side.setAttribute('transform', `${own} translate(${(i * dx).toFixed(2)} ${(i * dy).toFixed(2)})`);
-    side.setAttribute('class', 'pic-side');
-    slab.parentNode!.insertBefore(side, slab);
-  }
-}
+/** What comes with the word pictures (./stof.ts): the depth of the flat things and what a thing is made of. */
+let meer: ((g: SVGGElement, slab?: Plaat) => void) | undefined;
+export const zetMeer = (fn: typeof meer): void => { meer = fn; };
 
 /** Puts the light on a drawing on screen, once (a ref on the picture's own group). */
 export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   if (!g || g.dataset.licht) return;
   g.dataset.licht = '1';
-  if (slab) addDepth(g, slab);
+  meer?.(g, slab);
   // A line round a shape in the shape's own colour only makes it rounder: it gets the same light.
   for (const el of g.querySelectorAll('[stroke]')) {
     const line = plain(el, 'stroke');
@@ -119,6 +105,6 @@ export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   }
   for (const el of g.querySelectorAll('[fill]')) {
     const fill = plain(el);
-    if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill)})`);
+    if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill, el.classList.contains('pic-stil'))})`);
   }
 }

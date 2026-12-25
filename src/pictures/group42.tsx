@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
-import { Clock, PAL, Shade, Shine, Sparkle } from './kit';
+import { Sparkle, PAL, Shade, Shine } from './kit';
+import { Clock } from './kitMeer';
 
 /**
  * Word pictures, group 42 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -117,7 +118,7 @@ export default {
           <path d="M27 121H49M71 121H93" stroke={PAL.silver} strokeWidth="6" />
           <path d="M27 123.4H49M71 123.4H93" stroke={PAL.silverShade} strokeWidth="1.4" />
         </>}
-        reach={[{ side: 'r', pose: 'pinch', x: 60, y: 128, rotate: -4, scale: 0.58, elbow: [92, 138], hold: <g transform="translate(-16 9)">
+        reach={[{ side: 'r', pose: 'vel', x: 69, y: 128, rotate: -4, scale: 0.58, elbow: [92, 138], hold: <g transform="translate(-16 9)">
           <rect x="77" y="73" width="30" height="38" rx="3" fill={PAL.cardDark} />
           <rect x="80" y="77" width="24" height="31" rx="1.6" fill={PAL.white} />
           <rect x="85.5" y="70" width="13" height="7.5" rx="2.4" fill={PAL.steel} />

@@ -18,7 +18,7 @@ import { learnerCharacter } from '../lib/voices';
  *  - Bram: our mascot. Warehouse/construction worker, yellow hard hat, orange hi-vis vest.
  *  - Amina: greenhouse worker in a purple headscarf and a green fleece.
  *  - Henk: the older shift supervisor; short grey hair, grey moustache, glasses, navy jacket.
- *  - Jada: order picker in blue dungarees over a yellow T-shirt, curly hair with safety glasses on top.
+ *  - Jada: order picker in blue dungarees over a yellow T-shirt, short curly hair.
  *
  * Every character has the same moods; CSS (styles.css, "Characters") animates them:
  * idle breathing + blinking, a moving mouth while talking, a calm nod and a smile when happy, a

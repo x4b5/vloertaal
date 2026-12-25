@@ -1,6 +1,7 @@
 import { Huis, PANNEN, WIT } from '../echt/huis';
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 
 /** A house as in "verhuizen" (group24): wall with its shade side, a pitched roof, the door; (x, y) = bottom left. */
 function House({ x, y, w, grijs = false }: { x: number; y: number; w: number; grijs?: boolean }) {

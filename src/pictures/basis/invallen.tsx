@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { Bust } from '../bust';
-import { CurveArrow, Cross, Move, PAL } from '../kit';
+import { CurveArrow, Cross } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "invallen": to fill in (work for someone who is away) — top left, Bram's head in a grey circle with

@@ -1,8 +1,13 @@
+import { blauwBoek } from './echt/boek';
+import { School } from './echt/loods';
+import { luidspreker } from './echt/huishoud';
+import { oorkap } from './echt/dagelijks';
 import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
-import { BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow } from './kitMeer';
+import { Motion, Sparkle, BUST, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Auto } from './echt/voertuigen';
 
@@ -279,15 +284,11 @@ export default {
   // "lezen": to read — Jada reads an open book
   'w.lezen': () => (
     <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'l', pose: 'pinch', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, under: (
+      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
         <>
-      {/* The open book in front of her */}
-      <path d="M20 84Q40 76 60 84Q80 76 100 84V112H20Z" fill={PAL.blueShade} />
-      <path d="M24 82Q42 74 59 82V108Q42 100 24 106Z" fill={PAL.white} />
-      <path d="M61 82Q78 74 96 82V106Q78 100 61 108Z" fill={PAL.paperShade} />
-      <path d="M31 87Q41 83 52 87M31 94Q41 90 52 94M68 87Q78 83 89 87M68 94Q78 90 89 94" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+      {blauwBoek()}
         </>
-      ) }, { side: 'r', pose: 'pinch', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128] }]} />
+      ) }]} />
     </g>
   ),
 
@@ -381,22 +382,7 @@ export default {
   'w.vonk': vonk,
 
   // "de gehoorbescherming": hearing protection — big orange ear muffs on their head band
-  'w.gehoorbescherming': () => (
-    <g>
-      <path d="M30 66Q28 16 60 16Q92 16 90 66" fill="none" stroke={PAL.slate} strokeWidth="10" strokeLinecap="round" />
-      <path d="M36 40Q42 24 58 22" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-      {[[30, false], [90, true]].map(([cx, right]) => (
-        <g key={String(cx)}>
-          <rect x={(cx as number) - 7} y="52" width="14" height="22" rx="4" fill={PAL.slateDark} />
-          <Shade color={PAL.orangeShade} opacity={1} at={[(cx as number) + 18, 78, 10, 30]}>
-            <rect x={(cx as number) - 16} y="50" width="32" height="50" rx="14" fill={PAL.orange} />
-          </Shade>
-          <rect x={right ? (cx as number) - 20 : (cx as number) + 12} y="56" width="8" height="38" rx="4" fill={PAL.slateDark} />
-          {!right && <Shine d={`M${(cx as number) - 10} 66Q${(cx as number) - 9} 58 ${(cx as number) - 3} 56`} opacity={0.6} />}
-        </g>
-      ))}
-    </g>
-  ),
+  'w.gehoorbescherming': oorkap,
 
   // "het lawaai": the noise — a loudspeaker blasting big red sound waves
   // On the intro card the sound waves go out of the speaker in pulses, each fading as it goes (the owner, 30 November 2026).
@@ -410,11 +396,7 @@ export default {
           <path d="M92 24Q112 60 92 96" strokeWidth="7" />
         </g>
       </Move>
-      <Shade color={PAL.slateDark} opacity={1} at={[60, 60, 6, 40]}>
-        <path d="M12 46Q12 42 16 42H32L56 20V100L32 78H16Q12 78 12 74Z" fill={PAL.slate} />
-      </Shade>
-      <rect x="16" y="48" width="12" height="24" rx="3" fill={PAL.slateDark} />
-      <Motion x={60} y={18} dir={-60} spread={30} n={2} len={6} gap={4} color={PAL.red} width={3} />
+      {luidspreker()}
     </g>
   ),
 
@@ -574,7 +556,7 @@ export default {
   'w.stage': () => (
     <g>
       <Bust who="henk" x={93} y={122} scale={0.58} expr="pleased" talk flip bold />
-      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
+      <Bust who="jada" x={36} y={122} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 65, y: 119, rotate: 4, scale: 0.44, elbow: [62, 136], keep: true, hold: (
         <g transform="translate(1 -5) rotate(5 64 100)">
           <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.paperShade} transform="translate(2 2)" />
           <rect x="54" y="88" width="22" height="26" rx="1.6" fill={PAL.white} />
@@ -592,27 +574,7 @@ export default {
   ),
 
   // "de school": the school — a brick school building with a clock in the gable
-  'w.school': () => (
-    <g>
-      <Ground cy={106} rx={50} />
-      {/* Roof and gable */}
-      <path d="M8 52L60 14L112 52Z" fill={PAL.redShade} strokeLinejoin="round" stroke={PAL.redShade} strokeWidth="4" />
-      <Shade color={PAL.clayShade} opacity={1} at={[112, 76, 16, 50]}>
-        <path d="M16 50L60 20L104 50V104H16Z" fill={PAL.clay} />
-      </Shade>
-      {/* Clock */}
-      <circle cx="60" cy="40" r="9" fill={PAL.white} />
-      <path d="M60 34V40L64 42" stroke={PAL.ink} strokeWidth="2" strokeLinecap="round" fill="none" />
-      {/* Windows and door */}
-      {[22, 40, 70, 88].map((wx) => (
-        <rect key={wx} x={wx} y="60" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      {[22, 88].map((wx) => (
-        <rect key={wx} x={wx} y="82" width="11" height="14" rx="2" fill={PAL.ice} />
-      ))}
-      <path d="M50 104V86Q50 78 60 78Q70 78 70 86V104Z" fill={PAL.brown} />
-    </g>
-  ),
+  'w.school': () => <School x={2} y={106} w={116} />,
 
   // "het leerdoel": the learning goal — a target with an arrow in the middle
   'w.leerdoel': () => (
@@ -738,7 +700,7 @@ export default {
   'w.afzender': () => (
     <g>
       {/* He sends it: the envelope still between his fingers, the arrow away from him */}
-      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
+      <Bust who="bram" x={38} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 74, y: 82, rotate: 10, scale: 0.6, elbow: [76, 108], keep: true, hold: (
         <g transform="rotate(-8 90 42)">
           <Envelope x={68} y={35} w={42} h={29} />
         </g>

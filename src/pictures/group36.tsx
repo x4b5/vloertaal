@@ -1,5 +1,9 @@
+import { pakje } from './echt/allerlei';
+import { huisdeur } from './echt/allerlei';
+import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
 import { bestelbus } from './echt/voertuigen';
@@ -25,29 +29,12 @@ import { steekwagen } from './echt/rijwielen';
  *    jewellery (a ring and a watch), the plaster (one blue plaster), the meat (a steak on a tray).
  */
 
-const TINT = '#e3f5ff';
-
 /** A wheel seen from the side. */
 function Wheel({ cx, cy, r = 11 }: { cx: number; cy: number; r?: number }) {
   return (
     <g>
       <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
       <circle cx={cx} cy={cy} r={r * 0.42} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/** A front door in its frame, (x, y) the top-left of the frame, standing on y + h. */
-function FrontDoor({ x, y, w = 40, h = 80 }: { x: number; y: number; w?: number; h?: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={h} rx="3" fill={PAL.mist} />
-      <Shade color={PAL.navyShade} opacity={1} at={[x + w - 2, y + h / 2, 8, h]}>
-        <rect x={x + 5} y={y + 5} width={w - 10} height={h - 5} rx="2" fill={PAL.navy} />
-      </Shade>
-      <rect x={x + 11} y={y + 12} width={w - 22} height={h * 0.26} rx="2" fill={TINT} />
-      <rect x={x + w - 15} y={y + h * 0.56} width="8" height="4" rx="2" fill={PAL.yellow} />
-      <Shine d={`M${x + 9} ${y + h * 0.5}V${y + h - 8}`} opacity={0.3} width={3} />
     </g>
   );
 }
@@ -108,13 +95,11 @@ export default {
   // Once and slowly (it is delivered: it happens once).
   'w.bezorgen': () => (
     <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <FrontDoor x={12} y={24} w={42} h={82} />
-      <rect x="8" y="102" width="50" height="5" rx="2" fill={PAL.cardDark} />
+      {huisdeur()}
       <Move kind="from" dx={24} once>
-        <Box x={66} y={64} w={30} h={26} depth={12} />
+        {pakje()}
       </Move>
-      <Arrow from={[96, 40]} to={[60, 40]} color={PAL.sky} width={8} head={13} />
+      <Arrow from={[112, 38]} to={[74, 38]} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
@@ -150,20 +135,13 @@ export default {
   // On the intro card: the finger comes to the bell button, then the ringing lines appear.
   'w.aanbellen': () => (
     <g>
-      <rect x="22" y="10" width="44" height="98" rx="3" fill={PAL.mist} />
-      <rect x="26" y="10" width="40" height="98" fill={PAL.navy} opacity=".18" />
-      {/* Bell plate with its button */}
-      <rect x="66" y="24" width="30" height="46" rx="8" fill={PAL.steel} transform="translate(0 3)" />
-      <rect x="66" y="24" width="30" height="46" rx="8" fill={PAL.paper} />
-      <circle cx="81" cy="40" r="9" fill={PAL.yellowShade} />
-      <circle cx="81" cy="39" r="8" fill={PAL.yellow} />
-      <rect x="72" y="56" width="18" height="6" rx="2" fill={PAL.line} />
+      {belwand()}
       <Move kind="show">
         <Motion x={81} y={39} dir={-60} spread={60} n={3} len={8} gap={14} color={PAL.sky} width={3.4} />
       </Move>
       <Move kind="from" dx={14} dy={18}>
         {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
-        <Hand pose="press" x={88.1} y={87.7} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
+        <Hand pose="press" x={80.6} y={84.2} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
       </Move>
     </g>
   ),

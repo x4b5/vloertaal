@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -23,7 +24,7 @@ export default {
         />
       </g>
       <g transform="translate(10 0) scale(0.85)">
-        <Bubble x={38} y={8} w={50} h={38} tail="left">
+        <Bubble x={38} y={8} w={50} h={38} naar={[41.6, 99.4, 56.4]} zak={7}>
           <Tick x={63} y={26} r={13} />
         </Bubble>
       </g>

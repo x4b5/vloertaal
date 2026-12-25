@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Move, PAL, Shine } from '../kit';
+import { Move, PAL, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "de sluitingstijd": the closing time — a big clock at nine o'clock over a small shop door, and on the

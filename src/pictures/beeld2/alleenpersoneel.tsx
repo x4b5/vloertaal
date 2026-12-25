@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from '../kit';
+import { Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "alleen voor personeel": staff only — a closed door with a sign on it: a worker in a hard hat and
@@ -27,13 +27,14 @@ export default {
       <circle cx="95" cy="39" r="4" fill={PAL.leaf} />
       <Motion x={95} y={39} dir={-90} spread={100} n={3} len={5} gap={9} color={PAL.leaf} width={2.6} />
       {/* The pass held to the reader */}
+      <Hand pose="pinch" x={103} y={84} rotate={-10} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={86} />
       <g transform="rotate(-8 94 58)">
         <rect x="82" y="49" width="24" height="17" rx="2.4" fill={PAL.skyShade} transform="translate(1.4 2)" />
         <rect x="82" y="49" width="24" height="17" rx="2.4" fill={PAL.sky} />
         <rect x="86" y="53" width="7" height="8" rx="1.4" fill={PAL.ice} />
         <path d="M96 55H102M96 60H101" stroke={PAL.ice} strokeWidth="2" />
       </g>
-      <Hand pose="pinch" x={103} y={84} rotate={-10} scale={0.56} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={86} />
+      <Hand pose="knijp" x={103} y={84} rotate={-10} scale={0.56} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

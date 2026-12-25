@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { BedBust, BedHead, Lap } from '../bed';
-import { CurveArrow, PAL, Sparkle } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Sparkle, PAL } from '../kit';
 
 export default {
   // "herstellen": to recover, to get well again — Bram sits up in the bed of "ziek melden", under the

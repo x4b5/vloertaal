@@ -1,3 +1,5 @@
+import './handMeer';
+import './stof';
 import type { JSX } from 'react';
 import group1 from './group1';
 import group2 from './group2';

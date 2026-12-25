@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Bubble, Motion, PAL, Shade } from '../kit';
+import { Box, Motion, PAL, Shade } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** "Writing" in a rounded, joined script: a wavy line from (x, y), `w` long (no letters). As in account.tsx. */
@@ -39,7 +40,7 @@ export default {
       </g>
       {/* Jada tells what happened */}
       <Bust who="jada" x={34} y={124} scale={0.62} talk bold reach={[{ side: 'r', pose: 'pinch', x: 89.1, y: 86.9, rotate: 16, scale: 0.42, elbow: [76, 120], keep: true }]} />
-      <Bubble x={6} y={4} w={52} h={34} tail="right">
+      <Bubble x={6} y={4} w={52} h={34} naar={[45.8, 86.3, 48]} zak={13.5}>
         <g transform="rotate(-24 31 24)">
           <Box x={20} y={16} w={18} h={14} depth={6} tape={false} />
         </g>

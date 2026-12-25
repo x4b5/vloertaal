@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { BUST_SLEEVE, Calendar, Hand, PAL, SKIN } from '../kit';
+import { Calendar } from '../kitMeer';
+import { BUST_SLEEVE, Hand, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 
 /**

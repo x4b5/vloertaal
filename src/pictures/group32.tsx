@@ -1,6 +1,10 @@
+import { eenPinda } from './echt/thuis';
+import { aktetas } from './echt/stoffen';
 import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
-import { Bubble, Calendar, Dots, ExclaimMark, Ground, Hand, Motion, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Calendar, Dots, ExclaimMark } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { Kop } from './leven/kop';
 
@@ -118,7 +122,7 @@ export default {
     <g>
       <Bust who="jada" x={35.8} y={124} scale={0.56} expr="pleased" talk />
       <Bust who="henk" x={84.2} y={124} scale={0.56} expr="pleased" flip />
-      <Bubble x={10} y={8} w={50} h={26} tail="left">
+      <Bubble x={10} y={8} w={50} h={26} naar={[46.8, 89.8, 50]} zak={24}>
         <Dots cx={35} cy={21} gap={11} r={3.8} />
       </Bubble>
     </g>
@@ -146,21 +150,7 @@ export default {
   // 🥜 "de allergie" (the peanut, ask in the kitchen): a peanut in its shell, and a red warning.
   'e.pinda': () => (
     <g>
-      <Ground cx={56} cy={104} rx={34} ry={4.5} />
-      <g transform="rotate(-38 56 64)">
-        <Shade color={PAL.cardShade} opacity={1} at={[84, 64, 16, 50]}>
-          <g fill={PAL.card}>
-            <ellipse cx="56" cy="40" rx="21" ry="24" />
-            <ellipse cx="56" cy="88" rx="22" ry="25" />
-            <rect x="40" y="52" width="32" height="24" />
-          </g>
-        </Shade>
-        {/* The waist and the shell's net */}
-        <path d="M36 64Q56 70 76 64" fill="none" stroke={PAL.cardShade} strokeWidth="4" strokeLinecap="round" />
-        <path d="M44 30V50M56 24V52M68 30V50M44 80V100M56 76V106M68 80V100" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <path d="M40 40H72M38 90H74" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <Shine d="M40 30Q42 22 50 19" width={3.4} opacity={0.5} />
-      </g>
+      <g transform="translate(-6 0)">{eenPinda()}</g>
       {/* Careful: allergy */}
       <circle cx="94" cy="30" r="15" fill={PAL.redShade} />
       <circle cx="94" cy="28" r="15" fill={PAL.red} />
@@ -193,22 +183,7 @@ export default {
   'e.kaartje': Ticket,
 
   // 💼 "werk vinden" (the theme): a work briefcase.
-  'e.aktetas': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={46} ry={5} />
-      {/* The handle */}
-      <path d="M44 38V30Q44 22 52 22H68Q76 22 76 30V38" fill="none" stroke={PAL.brown} strokeWidth="7" strokeLinecap="round" />
-      <rect x="14" y="40" width="92" height="60" rx="9" fill={PAL.cardDark} transform="translate(0 2)" />
-      <Shade color={PAL.cardDark} opacity={1} at={[112, 70, 18, 40]}>
-        <rect x="14" y="38" width="92" height="60" rx="9" fill={PAL.wood} />
-      </Shade>
-      {/* The flap edge and the clasp */}
-      <path d="M14 60H106" stroke={PAL.cardDark} strokeWidth="3.4" />
-      <rect x="51" y="54" width="18" height="14" rx="3" fill={PAL.yellow} />
-      <rect x="57" y="58" width="6" height="6" rx="1.5" fill={PAL.yellowShade} />
-      <Shine d="M22 48H40" width={3.4} opacity={0.45} />
-    </g>
-  ),
+  'e.aktetas': aktetas,
 
   // 👷 "Wie is Bram?": Bram himself, in his hard hat and hi-vis, glad to meet you.
   'e.bram': () => (

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Ground, PAL, Shade } from '../kit';
+import { Calendar } from '../kitMeer';
+import { Ground, PAL, Shade } from '../kit';
 
 export default {
   // "de ophaaldag": the collection day — a wall calendar with one day ringed in green, and in front of it a

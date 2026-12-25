@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Cross, Ground, PAL } from '../kit';
+import { Cross } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Car } from './parts';
 
 export default {

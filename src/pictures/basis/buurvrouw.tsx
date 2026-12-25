@@ -1,3 +1,6 @@
+import { PANNEN } from '../echt/huis';
+import { WIT } from '../echt/huis';
+import { Huis } from '../echt/huis';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
@@ -7,10 +10,7 @@ export default {
   // between her garden and yours; a bit of her house (red roof edge, a window) behind her.
   'w.buurvrouw': () => (
     <g strokeLinejoin="round">
-      {/* Her house behind her */}
-      <rect x="62" y="34" width="50" height="76" fill={PAL.paperShade} />
-      <path d="M56 38L86 14L116 38Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" />
-      <rect x="88" y="46" width="16" height="16" rx="1.5" fill={PAL.sky} />
+      <Huis x={80} y={106} s={1.24} muur={WIT} dak={PANNEN} deur={PAL.blue} />
       {/* Amina, waving */}
       <Bust who="amina" x={46} y={113} scale={0.72} expr="pleased" bold reach={[{ side: 'r', x: 91, y: 62, scale: 0.56, elbow: [89, 90] }]} />
       {/* The garden fence in front, below her shoulders: her whole arm shows */}

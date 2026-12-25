@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, PAL, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 /** A small grey cloud for one day of the calendar, centred on (x, y), `w` wide. */

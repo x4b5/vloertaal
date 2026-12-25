@@ -1,7 +1,11 @@
+import { roodBoek } from './echt/boek';
+import { telefoon } from './echt/alledag';
 import { ShakeHands } from './samen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
-import { Arrow, Bubble, Cross, Dots, ExclaimMark, Ground, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick, type Pt } from './kit';
+import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
+import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { WritingHand } from './handwerk';
 
@@ -130,6 +134,7 @@ export default {
   // "het briefje": the note — a small handwritten slip of paper held between the fingers.
   'w.briefje': () => (
     <g>
+      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-8 60 50)">
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.paperShade} transform="translate(2 4)" />
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.white} />
@@ -139,7 +144,7 @@ export default {
         <WaveScript x={32} y={58} w={44} color={PAL.navy} width={3.2} />
       </g>
       {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
-      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="knijp" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} />
     </g>
   ),
 
@@ -177,7 +182,7 @@ export default {
   'w.luisteren': () => (
     <g>
       {/* His hand behind his ear, the arm from his own shoulder */}
-      <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 43, y: 84, rotate: 8, scale: 0.6, elbow: [28, 110] }]} />
+      <Bust who="henk" look="r" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 52, y: 85, rotate: -14, scale: 0.56, elbow: [34, 112] }]} />
       <Move kind="from" dx={-20}>
         <Waves x={4} y={62} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
       </Move>
@@ -223,8 +228,8 @@ export default {
       {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
       <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
       <Move kind="show">
-        <Bubble x={8} y={6} w={42} h={34} tail="right">
-          <QuestionMark x={29} y={23} size={26} color={PAL.sky} />
+        <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]} zak={11.5}>
+          <QuestionMark x={51} y={23} size={26} color={PAL.sky} />
         </Bubble>
       </Move>
     </g>
@@ -275,18 +280,7 @@ export default {
   ),
 
   // "de telefoon": the phone — a plain smartphone, screen on, nothing on it.
-  'w.telefoon': () => (
-    <g>
-      <Ground cy={108} rx={30} ry={4} />
-      <rect x={92} y={30} width={4} height={14} rx="2" fill={PAL.slateDark} />
-      <rect x={92} y={50} width={4} height={20} rx="2" fill={PAL.slateDark} />
-      <Phone x={30} y={8} w={62} h={98} screen={PAL.sky}>
-        <path d="M34 15H68L34 60Z" fill={PAL.white} opacity=".18" />
-        <path d="M34 72L88 34V48L34 86Z" fill={PAL.white} opacity=".1" />
-        <rect x={51} y={96} width={20} height="3" rx="1.5" fill={PAL.white} opacity=".6" />
-      </Phone>
-    </g>
-  ),
+  'w.telefoon': telefoon,
 
   // "uitzetten": to switch off — a finger presses the side button; the screen goes black and
   // shows the power symbol. On the intro card (docs/tekenstijl.md "Beweging", second round, 5
@@ -331,7 +325,7 @@ export default {
         <Bust who="bram" x={28} y={124} scale={0.5} tilt={8} expr="pleased" talk reach={[{ side: 'r', pose: 'side', x: 41, y: 110, rotate: -4, scale: 0.4, mirror: true, elbow: [51, 125] }]} />
       </g>
       <g transform="translate(9 6) scale(0.9)">
-        <Bubble x={8} y={12} w={40} h={24} tail="left" fill={PAL.paper} depth={PAL.mist}>
+        <Bubble x={8} y={12} w={40} h={24} fill={PAL.paper} depth={PAL.mist} naar={[27.3, 92.9, 37.6]} zak={10}>
           <Dots cx={28} cy={24} gap={9} r={3} color={PAL.line} />
         </Bubble>
       </g>
@@ -470,7 +464,7 @@ export default {
       <Bust who="bram" x={24} y={134} scale={0.73} expr="neutral" talk />
       <Bust who="amina" x={99} y={134} scale={0.65} expr="disappointed" flip />
       <g transform="translate(9 0) scale(0.85)">
-        <Bubble x={36} y={8} w={58} h={40} tail="left">
+        <Bubble x={36} y={8} w={58} h={40} naar={[33.2, 105.6, 48.6]} zak={24}>
           <ExclaimMark x={52} y={28} size={24} color={PAL.red} />
           <path d="M64 22H84M64 33H78" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
         </Bubble>
@@ -483,7 +477,7 @@ export default {
   'w.getuige': () => (
     <g>
       <Bust who="jada" x={39.4} y={124} scale={0.64} expr="thinking" />
-      <Bubble x={50} y={6} w={62} h={46} tail="left">
+      <Bubble x={50} y={6} w={62} h={46} naar={[51.5, 85.1, 63]} zak={6}>
         <path d="M58 29Q76 9 94 29Q76 49 58 29Z" fill={PAL.white} />
         <path d="M58 29Q76 9 94 29" fill="none" stroke={PAL.skyShade} strokeWidth="3.6" strokeLinecap="round" />
         <circle cx={76} cy={29} r={9} fill={PAL.sky} />
@@ -521,7 +515,7 @@ export default {
         <Bust who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
       </g>
       <g transform="translate(6 3) scale(0.9)">
-        <Bubble x={40} y={6} w={72} h={40} tail="left">
+        <Bubble x={40} y={6} w={72} h={40} naar={[39, 91.7, 52.6]} zak={20.5}>
           <rect x={48} y={16} width={16} height={16} rx="3" fill={PAL.card} />
           <path d="M54 16V22" stroke={PAL.cardShade} strokeWidth="3" />
           <Move kind="grow" grow={0.15} once>
@@ -540,18 +534,11 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, under: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
         <>
-      {/* Open book held in front of her */}
-      <g>
-        <path d="M22 92L56 98V122L22 116Z" fill={PAL.redShade} />
-        <path d="M90 92L56 98V122L90 116Z" fill={PAL.red} />
-        <path d="M25 88Q42 86 56 94V116Q42 108 25 110Z" fill={PAL.white} />
-        <path d="M87 88Q70 86 56 94V116Q70 108 87 110Z" fill={PAL.paperShade} />
-        <path d="M30 95Q42 93 51 98M30 102Q42 100 51 105M61 98Q70 93 82 95M61 105Q70 100 82 102" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(5.4 28.4) scale(.84)">{roodBoek()}</g>
         </>
-      ) }, { side: 'r', pose: 'pinch', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126] }]} />
+      ) }]} />
       <Move kind="show" once>
         <Bulb cx={94} cy={30} r={12} />
       </Move>
@@ -567,7 +554,7 @@ export default {
       {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
       <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
-      <Bubble x={64} y={8} w={46} h={38} tail="left" fill="#ffe1db" depth={PAL.redLight}>
+      <Bubble x={64} y={8} w={46} h={38} fill="#ffe1db" depth={PAL.redLight} naar={[56.3, 83.9, 74]} zak={7.5}>
         <Move kind="show" once>
           <Cross x={87} y={27} r={13} />
         </Move>

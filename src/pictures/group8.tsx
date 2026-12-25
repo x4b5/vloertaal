@@ -1,8 +1,13 @@
+import { gordijn } from './echt/ruimtes';
+import { openRaam } from './echt/ruimtes';
+import { Rook } from './echt/rook';
 import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
 import { Pose } from './poses';
-import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Tick } from './kitMeer';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Clock } from './kitMeer';
 import { Bust } from './bust';
 import { stofzuiger } from './echt/heffen';
 import { werkkleding } from './echt/textiel';
@@ -243,7 +248,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <WetSign x={96} y={104} s={0.5} />
       {/* The slipping figure: legs fly forward, arms up */}
       <Move kind="tip" turn={20} at={[46, 100]} once>
-        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" thighFront
+        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" open thighFront
           near={[[20, -4], [36, -14]]} nearFoot={-62} far={[[13, 13], [28, 22]]} farFoot={-28}
           nearArm={[[2, -31], [10, -44]]} farArm={[[-27, -25], [-33, -38]]} />
       </Move>
@@ -353,7 +358,7 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       <g transform="translate(-29 -35) scale(1.3)">
         {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
-        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'pinch', x: 104.2, y: 100.8, rotate: -50, scale: 0.46, mirror: true, elbow: [114, 118] }]} />
+        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'knijp', x: 88.5, y: 100.5, rotate: -36, scale: 0.42, elbow: [114, 118] }]} />
       </g>
     </g>
   ),
@@ -362,19 +367,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // On the intro card the air streams in through the open window.
   'w.luchten': () => (
     <g>
-      {/* Wall opening with the outside sky */}
-      <rect x="12" y="14" width="64" height="86" rx="6" fill={PAL.paperShade} />
-      <rect x="18" y="20" width="52" height="74" rx="3" fill="#e3f5ff" />
-      <circle cx="54" cy="36" r="8" fill={PAL.yellow} opacity=".9" />
-      {/* Fixed left pane */}
-      <rect x="18" y="20" width="26" height="74" rx="3" fill={PAL.white} />
-      <rect x="22" y="24" width="18" height="66" rx="2" fill={PAL.ice} />
-      <Shine d="M26 30L26 46" opacity={0.7} />
-      {/* Right pane swung open towards the viewer */}
-      <path d="M70 20L92 12V104L70 94Z" fill={PAL.white} />
-      <path d="M74 26L88 21V95L74 89Z" fill={PAL.ice} />
-      <path d="M90 13V103" stroke={PAL.paperShade} strokeWidth="3" />
-      <rect x="64" y="54" width="4" height="10" rx="2" fill={PAL.steel} />
+      {openRaam()}
+      <Move kind="sag" grow={-0.12}>{gordijn()}</Move>
       {/* Fresh air flowing in */}
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.sky} strokeWidth="4.5" strokeLinecap="round">
@@ -531,14 +525,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <Shine d="M40 54V84" opacity={0.35} />
       </g>
       <Move kind="grow" grow={0.3}>
-        {/* Vapour cloud */}
-        <g fill={PAL.mist}>
-          <circle cx="66" cy="28" r="6" />
-          <circle cx="76" cy="20" r="9" />
-          <circle cx="90" cy="18" r="10" />
-          <circle cx="86" cy="30" r="7" />
-        </g>
-        <circle cx="86" cy="13" r="4" fill={PAL.white} opacity=".7" />
+        <Rook x={62} y={34} h={34} soort="wit" />
       </Move>
     </g>
   ),

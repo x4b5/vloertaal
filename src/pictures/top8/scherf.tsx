@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Sparkle } from '../kit';
+import { Sparkle, Ground, PAL } from '../kit';
 
 /** A sharp glass shard (a polygon), ice-blue with its darker side and a white glint. */
 const shard = (pts: string, dark: string, glint: string) => (

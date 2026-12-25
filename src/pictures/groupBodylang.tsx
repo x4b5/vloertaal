@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Handshake } from './handen';
-import { Arrow, Hand, Motion, Move, PAL, SKIN, Sparkle } from './kit';
+import { Arrow } from './kitMeer';
+import { Motion, Sparkle, Hand, Move, PAL, SKIN } from './kit';
 import { ThumbUp } from './handwerk';
 
 /**
@@ -103,7 +104,7 @@ export default {
   // to it from the right.
   'w.verstaan': () => (
     <g>
-      <Bust who="bram" look="l" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 72, y: 82, rotate: -8, scale: 0.6, pose: 'open', elbow: [80, 116] }]} />
+      <Bust who="bram" look="l" x={46} y={124} scale={0.74} expr="thinking" reach={[{ side: 'r', x: 62.5, y: 85, rotate: 20, scale: 0.58, pose: 'side', mirror: true, elbow: [82, 114] }]} />
       <SoundIn x={88} y={62} />
     </g>
   ),

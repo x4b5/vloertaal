@@ -2,7 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { Cross, PAL, Tick } from '../src/pictures/kit';
+import { Cross, Tick } from '../src/pictures/kitMeer';
+import { PAL } from '../src/pictures/kit';
 
 /**
  * The tick and the cross in pictures are not the app's "right" and "not quite" (UX report R3): a

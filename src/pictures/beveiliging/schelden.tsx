@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Move, PAL } from '../kit';
+import { Move, PAL } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
 export default {
@@ -11,7 +12,7 @@ export default {
       <Bust who="henk" x={36} y={120} scale={0.7} emotion="angry" talk bold />
       <Move kind="from" dx={-22} dy={14}>
         <g transform="translate(20 0) scale(.84)">
-        <Bubble x={50} y={12} w={60} h={42} tail="left" fill="#ffe3dd" depth={PAL.redLight}>
+        <Bubble x={50} y={12} w={60} h={42} fill="#ffe3dd" depth={PAL.redLight} naar={[34.3, 93.2, 61.9]} zak={28}>
           {/* No words: a red lightning bolt and a black jagged line, the ugly words */}
           <path d="M72 18L62 36H70L64 50L82 28H73L79 18Z" fill={PAL.red} />
           <path d="M84 40L87 33L90 40L93 33L96 40L99 33L102 40L105 33" fill="none" stroke={PAL.ink} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />

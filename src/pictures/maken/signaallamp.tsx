@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Motion, Move, PAL, Shade, Shine } from '../kit';
 
@@ -33,7 +34,7 @@ export default {
   'w.signaallamp': () => (
     <g>
       {/* The machine's corner: ground shadow, front, right side, top */}
-      <path d="M14 109L84 109L104 96L34 96Z" fill="#000" opacity="0.14" />
+      <Slag d="M14 109L84 109L104 96L34 96Z" />
       <path d="M18 99L84 99L84 107L18 107Z" fill={PAL.steel} />
       <path d="M84 99L100 89L100 97L84 107Z" fill={PAL.slate} />
       <path d="M18 99L84 99L100 89L34 89Z" fill={PAL.mist} />

@@ -1,9 +1,11 @@
+import { Slag } from './kitMeer';
 import { Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Box, Clock, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Box, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Clock } from './kitMeer';
 import { Bust } from './bust';
 
 /**
@@ -30,7 +32,7 @@ function Person({ who, torso, over, x = 60, y = 110, scale = 0.7, expr = 'neutra
   return (
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
       {torso}
-      <path d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" fill="#000" opacity=".13" />
+      <Slag d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" />
       <Kop who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
       {over}
     </g>

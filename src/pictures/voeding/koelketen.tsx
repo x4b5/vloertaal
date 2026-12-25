@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 import { Koelauto } from '../echt/voertuigen';
 
 /** A snowflake centred on (x, y), radius r: three crossing bars with a small V at each end. */

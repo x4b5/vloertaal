@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, CurveArrow, Move, PAL } from '../kit';
+import { Calendar, CurveArrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 /** A banknote, its top left at (x, y). */
 const note = (x: number, y: number, rot: number) => (

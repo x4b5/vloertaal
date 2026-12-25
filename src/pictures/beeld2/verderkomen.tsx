@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Sparkle } from '../kit';
+import { Sparkle, PAL, Shade } from '../kit';
 import { Figure } from '../bust';
 
 /** The rolled diploma of "het diploma" (group13), without the cap: a paper roll with a red ribbon. */

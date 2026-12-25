@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, PAL, SKIN, Shine } from '../kit';
 import { Child } from '../child';
 
 export default {

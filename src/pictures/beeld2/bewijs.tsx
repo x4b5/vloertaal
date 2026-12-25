@@ -1,5 +1,5 @@
 import type { JSX, ReactNode } from 'react';
-import { Box, Motion, PAL, Sparkle } from '../kit';
+import { Box, Motion, Sparkle, PAL } from '../kit';
 
 /** The smartphone of "de telefoon" (group12, kept identical): (x, y) = top left. */
 function Phone({ x, y, w = 44, h = 80, screen, children }: {

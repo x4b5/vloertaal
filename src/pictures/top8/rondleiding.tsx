@@ -2,7 +2,8 @@ import { ArmErbij } from '../handen';
 import { useId, type JSX } from 'react';
 import type { CharacterId } from '../../components/Characters';
 import { Kop } from '../leven/kop';
-import { Arrow, BUST_TORSO, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { BUST_TORSO, PAL, SKIN } from '../kit';
 
 /** A cast member as a bust (as Bust in ../bust), but with the eyes turned to where they look. */
 const looking = (id: string, who: CharacterId, x: number, y: number, s: number, gaze: [number, number]) => (

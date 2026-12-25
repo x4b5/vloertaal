@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 export default {
   // "het statiegeld": the deposit (money back for an empty bottle or can) — an empty green bottle and an

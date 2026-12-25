@@ -1,5 +1,8 @@
+import { stengel } from './echt/allerlei';
+import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
-import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
+import { Tick } from './kitMeer';
+import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
 import { regenpak } from './echt/textiel';
@@ -110,41 +113,12 @@ export default {
   // leaves on its side shoots are small and pale
   'w.stengel': () => (
     <g>
-      <Ground cy={106} rx={26} ry={4} />
-      {/* Side shoots with pale leaves */}
-      <path d="M60 80L36 66M61 54L86 40M61 30L42 18" stroke={PAL.lime} strokeWidth="3.4" strokeLinecap="round" />
-      <ellipse cx="29" cy="62" rx="12" ry="6.5" fill={PAL.lime} transform="rotate(28 29 62)" />
-      <ellipse cx="93" cy="36" rx="12" ry="6.5" fill={PAL.lime} transform="rotate(-28 93 36)" />
-      <ellipse cx="36" cy="15" rx="10" ry="5.5" fill={PAL.lime} transform="rotate(28 36 15)" />
-      {/* The stem */}
-      <path d="M60 96Q57 56 62 12" fill="none" stroke={PAL.greenShade} strokeWidth="12" strokeLinecap="round" />
-      <path d="M58 96Q55 56 60 13" fill="none" stroke={PAL.green} strokeWidth="6.5" strokeLinecap="round" />
-      <ellipse cx="59.6" cy="80" rx="9" ry="4.2" fill={PAL.greenShade} />
-      <ellipse cx="59.6" cy="54" rx="9" ry="4.2" fill={PAL.greenShade} />
-      <ellipse cx="60.6" cy="30" rx="9" ry="4.2" fill={PAL.greenShade} />
-      {/* Growing block */}
-      <rect x="42" y="90" width="36" height="16" rx="3" fill={PAL.paper} />
-      <rect x="42" y="100" width="36" height="6" rx="3" fill={PAL.mist} />
+      {stengel()}
     </g>
   ),
 
   // "de bloem": the flower — a yellow star of five petals with an orange heart on a short stalk
-  'w.bloem': () => (
-    <g>
-      <path d="M60 60Q57 86 60 108" fill="none" stroke={PAL.green} strokeWidth="6" strokeLinecap="round" />
-      <ellipse cx="74" cy="88" rx="13" ry="6.5" fill={PAL.green} transform="rotate(-30 74 88)" />
-      <Shade color={PAL.yellowShade} opacity={1} at={[100, 52, 18, 50]}>
-        <g fill={PAL.yellow}>
-          {[0, 72, 144, 216, 288].map((a) => (
-            <ellipse key={a} cx="60" cy="27" rx="10" ry="17.5" transform={`rotate(${a} 60 46)`} />
-          ))}
-        </g>
-      </Shade>
-      <circle cx="60" cy="46" r="11" fill={PAL.orange} />
-      <path d="M60 35A11 11 0 0 1 60 57A16 16 0 0 0 60 35Z" fill={PAL.orangeShade} />
-      <Shine d="M56 24Q56 18 59 15" color={PAL.yellowShine} width={3} opacity={0.8} />
-    </g>
-  ),
+  'w.bloem': bloem,
 
   // "knippen": to cut with scissors — open red scissors round a leaf stalk; the cut leaf drops off.
   // On the intro card the blades close in from wide open (a snip), and the cut leaf drops.

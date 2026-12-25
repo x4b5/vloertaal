@@ -1,6 +1,8 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
-import { Arrow, Bubble, CalPage, Clock, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
+import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
@@ -194,7 +196,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'pinch', x: 87.0, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], under: (
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 89, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], keep: true, hold: (
         <>
       <g transform="translate(6 -8) rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
@@ -464,7 +466,7 @@ export default {
     <g>
       <Bust who="bram" x={39} y={132} scale={0.75} expr="pleased" talk />
       <g transform="translate(14 0) scale(0.88)">
-        <Bubble x={54} y={8} w={58} h={50} tail="left">
+        <Bubble x={54} y={8} w={58} h={50} naar={[43.8, 98.4, 65.4]} zak={29.5}>
           <Move kind="turn" turn={-180} at={[83, 35]}>
             <CurveArrow from={[68, 34]} to={[98, 32]} bend={14} color={PAL.sky} width={5.5} head={10} />
             <CurveArrow from={[98, 36]} to={[68, 38]} bend={14} color={PAL.sky} width={5.5} head={10} />
@@ -576,7 +578,7 @@ export default {
       <Bust who="amina" x={90} y={128} scale={0.76} emotion="proud" tilt={-5} flip />
       {/* His own right hand, across his chest: the back of the hand is in sight */}
       <Bust who="henk" x={33} y={128} scale={0.74} expr="joy" talk
-        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={46} y={108} scale={0.6} rotate={-12} skin={SKIN.henk} back /> }]} />
+        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={45} y={108} scale={0.5} rotate={-12} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
       <Sparkle x={62} y={22} r={11} />
     </g>
   ),
@@ -672,9 +674,7 @@ export default {
     <g>
       <BedHead x={8} w={104} />
       {/* Phone at his ear, his fingers round its lower end (the hold pose); his arm from the shoulder */}
-      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'hold', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84], hold: (
-        <rect x={65.6} y={35} width={11} height={22} rx="2" fill={PAL.slate} transform="rotate(6 71 46)" />
-      ) }]} />
+      <BedBust who="henk" look="l" x={54} y={96} scale={0.58} emotion="sick" reach={[{ side: 'r', pose: 'bel', x: 69.6, y: 63, rotate: 6, scale: 0.48, elbow: [82, 84] }]} />
       <Waves x={84} y={40} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Lap x={8} w={104} />
     </g>
@@ -685,9 +685,7 @@ export default {
     <g>
       {/* His fingers round the lower end of the phone (the hold pose); his arm from the shoulder, the
           elbow down and out (6 December 2026) */}
-      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'hold', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114], hold: (
-        <rect x={66} y={50} width={14} height={26} rx="3" fill={PAL.slate} transform="rotate(8 73 63)" />
-      ) }]} />
+      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 65.6, y: 87, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
       <Sun cx={20} cy={22} r={9} />
@@ -698,12 +696,12 @@ export default {
   // holding a work file with a hard hat on it.
   'w.bedrijfsarts': () => (
     <g>
-      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'pinch', x: 83.5, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], under: (
+      <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'r', pose: 'vel', x: 87, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
         <>
           {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
           <path d="M33 90Q31 108 40 112M55 90Q59 102 54 108" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
           <circle cx="54" cy="111" r="4" fill={PAL.steel} />
-          <g transform="translate(0 -9)">
+          <g transform="translate(-1 -3)">
       <g transform="rotate(8 92 80)">
         <rect x={74} y={56} width={36} height={48} rx="4" fill={PAL.cardDark} />
         <rect x={78} y={62} width={28} height={38} rx="2" fill={PAL.white} />

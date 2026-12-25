@@ -30,7 +30,7 @@ export default {
       <Figure who="amina" x={17} y={106} s={1.04} step={0.1} expr="pleased" gaze={[1, 0.6]}
         clothes={[JAS[0], JAS[1], JAS[0], JAS[1], PAL.skyShade, PAL.blue]}
         near={[[10, -56], [17.6, -55]]}>
-        <path d="M18 -55.6L27.6 -61" stroke={PAL.steelDark} strokeWidth="1.8" />
+        <path d="M18 -55.6L30.6 -58.6" stroke={PAL.steelDark} strokeWidth="1.8" />
       </Figure>
     </g>
   ),

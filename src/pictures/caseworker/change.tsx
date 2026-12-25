@@ -1,7 +1,12 @@
+import { PANNEN } from '../echt/huis';
+import { WIT } from '../echt/huis';
+import { Huis } from '../echt/huis';
 import { Fingers } from '../samen';
 import { Bust } from '../bust';
 import type { JSX } from 'react';
-import { Arrow, CurveArrow, Ground, HardHat, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { Arrow, CurveArrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN, Shade, Shine, r1 } from '../kit';
+import { HardHat } from '../kitMeer';
 
 /** The euro sign as a shape, centred on (cx, cy) (the coin of "het loon", group13). */
 function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {
@@ -111,9 +116,9 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d={heart(65, 11, 0.7)} fill={PAL.red} />
       {/* Her arm round him, both with their faces to us (24 December 2026) */}
-      <Bust who="jada" x={83} y={122} scale={0.68} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 28, y: 104, scale: 0.4, mirror: true, elbow: [48, 106] }]} />
+      <Bust who="jada" x={83} y={122} scale={0.68} expr="joy" flip bold reach={[{ side: 'l', pose: 'side', x: 28, y: 104, ownHand: <g />, elbow: [48, 106] }]} />
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={39} y={122} scale={0.7} expr="joy" bold tilt={5} />
-      <Fingers x={17.4} y={101} turn={-24} skin={SKIN.jada} />
+      <Fingers x={17.4} y={101} turn={-24} s={0.86} skin={SKIN.jada} />
     </g>
   ),
 
@@ -122,17 +127,8 @@ export default {
   // huisgenoot" (two colleagues under one roof).
   'w.samenwonen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <rect x="82" y="12" width="9" height="20" rx="1.4" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[108, 80, 14, 40]}>
-        <rect x="16" y="44" width="88" height="66" rx="1.6" fill={PAL.paper} />
-      </Shade>
-      <path d="M8 46L60 8L112 46Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="4" />
-      <path d="M60 8L112 46H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="4" />
-      {/* The one front door, with its lock */}
-      <rect x="69" y="51" width="30" height="59" rx="1.4" fill={PAL.greenShade} />
-      <rect x="72" y="54" width="24" height="56" rx="1" fill={PAL.green} />
-      <rect x="77" y="59" width="14" height="13" rx="1" fill={PAL.ice} />
-      <rect x="86" y="79" width="7" height="13" rx="1.4" fill={PAL.silver} />
+      <Ground cx={62} cy={109} rx={48} ry={4} />
+      <Huis x={62} y={109} s={1.42} muur={WIT} dak={PANNEN} />
       {/* The couple on the step, with their faces to us; she holds up the key (24 December 2026) */}
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={28} y={118} scale={0.5} expr="joy" bold tilt={4} />
       <Bust who="jada" x={62} y={118} scale={0.5} expr="joy" bold reach={[{ side: 'r', pose: 'pinch', x: 89, y: 94, rotate: 4, scale: 0.44, elbow: [91, 114], keep: true, hold: (

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL, Shine } from '../kit';
 
 /** One order ticket hanging from the rail at x, `h` long: a coloured top, lines for the dishes. */
 const ticket = (x: number, h: number, top: string, rows: number[]) => (

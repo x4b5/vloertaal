@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
+import { Bubble } from '../kitMeer';
 
 export default {
   // "controleren": to check — the phone of "de sms" with a text message on it, and the magnifying

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Hand, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Hand, Move, PAL } from '../kit';
 
 /** A jagged weed leaf from its base (0, 0) pointing up: L long, W wide. */
 const leaf = (L: number, W: number) => {

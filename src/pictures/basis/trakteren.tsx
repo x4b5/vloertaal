@@ -21,14 +21,14 @@ export default {
     <Move kind="from" dy={20} once>
       {/* His arms from his shoulders, the elbows down, a fist round each end of the tray */}
       <Bust who="bram" x={60} y={115} scale={0.68} expr="joy" squint reach={[
-        { side: 'l', pose: 'grip', x: 23, y: 111, rotate: 4, scale: 0.52, mirror: true, elbow: [18, 128], under: (
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 109, y: 111, rotate: -66, scale: 0.52, elbow: [112, 128] },
+        { side: 'l', pose: 'pinch', samen: true, x: 11, y: 111, rotate: 66, scale: 0.52, elbow: [8, 128], keep: true, hold: (
           <g transform="translate(0 3)">
             <rect x="16" y="98" width="88" height="10" rx="4" fill={PAL.steel} />
             <rect x="16" y="96" width="88" height="7" rx="3.5" fill={PAL.mist} />
             {[34, 60, 86].map((x) => <g key={x} transform={`translate(${x} 98) scale(.74)`}><Cupcake x={0} y={0} /></g>)}
           </g>
         ) },
-        { side: 'r', pose: 'grip', x: 97, y: 111, rotate: -4, scale: 0.52, elbow: [102, 128] },
       ]} />
     </Move>
   ),

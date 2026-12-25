@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
 /** The clipboard of "de checklist", larger: three jobs; the middle one is `mid`. */

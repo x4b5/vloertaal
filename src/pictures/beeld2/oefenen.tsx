@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
-import { HardHat, PAL, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { PAL } from '../kit';
+import { HardHat } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** The phone with a lesson of the app on it: a progress bar, two picture cards to choose from (a

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Ground, PAL, Shine } from '../kit';
 
 export default {
   // "compleet": complete (nothing is missing) — an open tool case seen from above: every recess

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL, Shine, Tick } from '../kit';
+import { CurveArrow, Tick } from '../kitMeer';
+import { Ground, PAL, Shine } from '../kit';
 import { Figure } from '../bust';
 
 /** The level stairs of "niveau 2": four steps up to the right, seen a little from above. */

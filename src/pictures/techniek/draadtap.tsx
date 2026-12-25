@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shine, r1 } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shine, r1 } from '../kit';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;

@@ -1,6 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Bubble, Clock, Dots, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Dots } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Bubble, Clock } from '../kitMeer';
 import { Pose } from '../poses';
 import { Zijstoel } from '../zitten';
 
@@ -35,7 +37,7 @@ export default {
   'w.klantmanager': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="henk" x={39} y={88} scale={0.68} expr="pleased" talk bold />
-      <Bubble x={68} y={12} w={42} h={24} tail="left"><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
+      <Bubble x={68} y={12} w={42} h={24} naar={[51.6, 47.5, 78]}><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
       {/* The desk: the top, seen a little from above, and the closed front */}
       <path d="M12 78H108L114 94H6Z" fill={PAL.card} />
       <rect x="6" y="94" width="108" height="5" rx="1" fill={PAL.cardShade} />
@@ -180,12 +182,7 @@ export default {
         <Clock cx={85} cy={51} r={16} hour={3} minute={0} />
         <path d="M70 36L100 66M100 36L70 66" stroke={PAL.red} strokeWidth="5" />
       </g>
-      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'hold', x: 65, y: 90, rotate: 2, scale: 0.6, elbow: [76, 114], hold: (
-        <g transform="rotate(6 60 62)">
-          <rect x="53" y="44" width="14" height="34" rx="2.4" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="2" />
-          <rect x="55.4" y="48" width="9.2" height="25" rx="1.2" fill={PAL.skyShade} />
-        </g>
-      ) }]} />
+      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'bel', x: 60, y: 89, rotate: 2, scale: 0.6, elbow: [76, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

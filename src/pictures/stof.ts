@@ -1,0 +1,97 @@
+import { HEX, holder, plain, soft, toward, zetMeer } from './licht';
+import type { Plaat } from './platen';
+
+/**
+ * What a thing is made of (the owner, 25 December 2026: "je ziet nog te veel dat het opgebouwd is door standaard
+ * vormen"). On top of the light of ./licht.ts, for every drawing at once: the depth of a flat thing, bare metal with
+ * its bands of light and dark, the grain of wood, a shade that melts into the light instead of a hard edge, and a
+ * shadow on the ground that is dark where the thing stands and fades out. Comes with the word pictures, not in the start.
+ */
+const NS = 'http://www.w3.org/2000/svg';
+
+/** How many steps of depth a slab gets: a sheet of paper is thin, a phone thicker, a cupboard deep. */
+const steps = (hex: string, diep: boolean): number => (diep ? 13 : [1, 3, 5].reduce((sum, i) => sum + parseInt(hex.slice(i, i + 2), 16), 0) > 650 ? 3 : 7);
+
+/** The side of the slab: its own shape, step by step further back, in its shade colour. */
+function addDepth(g: SVGGElement, { n, dx, dy, diep }: Plaat): void {
+  const slab = g.querySelectorAll('[fill]')[n];
+  const hex = slab && plain(slab);
+  if (!hex || !HEX.test(hex)) return;
+  const count = steps(hex, diep);
+  const own = slab.getAttribute('transform') ?? '';
+  for (let i = count; i > 0; i--) {
+    const side = slab.cloneNode() as SVGElement;
+    side.setAttribute('fill', toward(hex, [16, 18, 38], count === 3 ? 0.24 : i === count ? 0.5 : 0.4));
+    side.removeAttribute('stroke');
+    side.setAttribute('transform', `${own} translate(${(i * dx).toFixed(2)} ${(i * dy).toFixed(2)})`);
+    side.setAttribute('class', 'pic-side');
+    slab.parentNode!.insertBefore(side, slab);
+  }
+}
+
+const gemaakt = new Set<string>();
+/** An own gradient or pattern in the page's one hidden svg, made once. */
+function maak(id: string, tag: string, attrs: Record<string, string | number>, inner: string): string {
+  if (!gemaakt.has(id)) {
+    const el = document.createElementNS(NS, tag);
+    for (const [k, v] of Object.entries({ id, ...attrs })) el.setAttribute(k, String(v));
+    el.innerHTML = inner;
+    holder().appendChild(el);
+    gemaakt.add(id);
+  }
+  return `url(#${id})`;
+}
+const stops = (list: [number, string, number?][]): string => list.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('');
+
+const WIT = [255, 252, 244];
+const DONKER = [18, 22, 40];
+/** Bare metal: a bright band, the metal itself, the dark band of what it reflects, and a thin light edge. */
+const METAAL = new Set(['#8a96a0', '#5d6a75', '#d0d7db', '#a6b0b7', '#9aa5ab']);
+const metaal = (hex: string): string => maak(`licht-metaal-${hex.slice(1)}`, 'linearGradient', { x1: 0.15, y1: 0, x2: 0.7, y2: 1 },
+  stops([[0, toward(hex, WIT, 0.3)], [0.2, toward(hex, WIT, 0.52)], [0.38, hex], [0.66, toward(hex, DONKER, 0.2)], [0.8, toward(hex, DONKER, 0.36)], [0.93, toward(hex, DONKER, 0.12)], [1, toward(hex, WIT, 0.06)]]));
+/** Brass and gold. */
+const messing = (hex: string): string => maak(`licht-messing-${hex.slice(1)}`, 'linearGradient', { x1: 0.15, y1: 0, x2: 0.7, y2: 1 },
+  stops([[0, '#f1d98c'], [0.22, '#fff3c4'], [0.42, hex], [0.75, '#8d6a1a'], [1, '#c09a3c']]));
+
+/** Not on a dog or a steak of the same brown: those stand in a `pic-glad`. */
+const HOUT = new Set(['#b98a57', '#946a3f']);
+/** The grain of wood: long uneven lines and a knot, lying or standing with the plank. */
+const nerf = (staand: boolean): string => maak(`nerf-${staand ? 'staand' : 'liggend'}`, 'pattern', { width: 46, height: 17, patternUnits: 'userSpaceOnUse', ...(staand ? { patternTransform: 'rotate(90)' } : {}) },
+  '<g fill="none" stroke="#5a3514" stroke-linecap="round"><path d="M0 2.2C9 1.2 15 3.4 24 2.4S39 1.6 46 2.2M0 9.6C8 10.6 13 7.2 20 7.4S33 11 46 9.6M0 14.8C12 13.8 26 15.8 46 14.8" stroke-width=".7" stroke-opacity=".34"/><path d="M4 5.4C13 4.6 19 6 27 5.2M31 12.6C36 12 41 12.9 45 12.4M2 12.2C8 12.8 14 11.6 19 12.2M33 5.4C37 6.6 41 6.6 46 5.6" stroke-width=".45" stroke-opacity=".3"/><path d="M22 9.2C23.6 8 26.6 8.2 27.4 9.4C26.4 10.6 23.4 10.6 22 9.2Z" stroke-width=".6" stroke-opacity=".4"/></g>');
+
+zetMeer((g, slab) => {
+  if (slab) addDepth(g, slab);
+  for (const el of g.querySelectorAll<SVGGraphicsElement>('[fill]')) {
+    if (el.closest('.pic-side, .echt, clipPath, mask, defs')) continue;
+    const grond = el.closest('.pic-ground');
+    const fill = plain(el);
+    if (el.tagName === 'ellipse' && (grond || (fill === '#000000' && Number(el.getAttribute('opacity')) <= 0.2))) {
+      if (!HEX.test(fill)) continue;
+      // The shadow on the ground
+      el.setAttribute('fill', soft('#10131c'));
+      el.setAttribute('opacity', String(Math.min(0.62, Number(el.getAttribute('opacity') ?? 0.14) * 3.6)));
+      for (const [k, f] of [['rx', 1.16], ['ry', 1.5]] as const) el.setAttribute(k, String(Number(el.getAttribute(k)) * f));
+      continue;
+    }
+    if (grond || !HEX.test(fill)) continue;
+    if (el.tagName === 'ellipse' && el.getAttribute('mask')?.startsWith('url(#pm-')) {
+      // `Shade` of the kit: it melts into the light
+      el.setAttribute('fill', maak(`schaduw-${fill.slice(1)}`, 'radialGradient', {}, stops([[0, toward(fill, DONKER, 0.12)], [0.5, fill, 0.92], [0.78, fill, 0.42], [1, fill, 0]])));
+      for (const [k, f] of [['rx', 1.32], ['ry', 1.18]] as const) el.setAttribute(k, String(Number(el.getAttribute(k)) * f));
+      continue;
+    }
+    if (METAAL.has(fill)) el.setAttribute('fill', metaal(fill));
+    else if (fill === '#c9a23a') el.setAttribute('fill', messing(fill));
+    else if (HOUT.has(fill) && !el.closest('.pic-glad')) {
+      let box: DOMRect | undefined;
+      try { box = el.getBBox(); } catch { /* not on the page */ }
+      if (box && Math.max(box.width, box.height) > 14 && Math.min(box.width, box.height) > 2.4) {
+        const lijn = el.cloneNode() as SVGElement;
+        lijn.setAttribute('fill', nerf(box.height > box.width * 1.3));
+        lijn.removeAttribute('stroke');
+        lijn.setAttribute('class', 'pic-side pic-fine');
+        el.after(lijn);
+      }
+    }
+  }
+});

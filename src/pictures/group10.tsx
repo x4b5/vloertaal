@@ -4,7 +4,9 @@ import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
-import { limb, Arrow, Bubble, Calendar, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Calendar } from './kitMeer';
+import { Motion, limb, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
 import { WritingHand } from './handwerk';
@@ -272,7 +274,7 @@ export default {
   'w.sollicitatiegesprek': () => (
     <g transform="translate(-13 -23) scale(1.22)">
       <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, under: (
+      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, keep: true, hold: (
         <>
       <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
         </>
@@ -294,7 +296,7 @@ export default {
     <g>
       <Bust who="bram" x={33} y={122} scale={0.6} expr="pleased" talk />
       <Bust who="jada" x={92} y={122} scale={0.54} expr="pleased" flip />
-      <Bubble x={50} y={10} w={60} h={42} tail="left">
+      <Bubble x={50} y={10} w={60} h={42} naar={[44.6, 85.5, 60]} zak={6}>
         <Move kind="grow" grow={0.1}>
           <Lines x={60} y0={22} widths={[40, 32, 22]} gap={9} color={PAL.skyShade} width={4} />
         </Move>
@@ -343,7 +345,7 @@ export default {
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
-      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
+      <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
         <CvSheet x={45} y={47} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
       ) }]} />
     </g>
@@ -407,7 +409,7 @@ export default {
           </g>
         </Move>
       ) }]} />
-      <Bubble x={64} y={4} w={48} h={42} tail="left">
+      <Bubble x={64} y={4} w={48} h={42} naar={[48.3, 81.9, 74]} zak={7.5}>
         <Calendar x={74} y={15} w={28} h={26} mark={6} />
       </Bubble>
     </g>
@@ -475,15 +477,7 @@ export default {
   'w.adres': () => (
     <g>
       <Ground cx={60} cy={106} rx={40} ry={4.5} />
-      <Shade color={PAL.paperShade} opacity={1} at={[100, 84, 14, 30]}>
-        <rect x="28" y="62" width="64" height="44" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M20 65L60 36L100 65Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="5" strokeLinejoin="round" />
-      <path d="M60 36L100 65H60Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="5" strokeLinejoin="round" />
-      <rect x="36" y="72" width="14" height="14" rx="2" fill={PAL.sky} />
-      <rect x="54" y="80" width="14" height="26" rx="2" fill={PAL.wood} />
-      <rect x="73" y="74" width="14" height="10" rx="2" fill={PAL.blue} />
-      <rect x="75.5" y="76.5" width="9" height="5" rx="1" fill="none" stroke={PAL.white} strokeWidth="1.4" />
+      <Huis x={58} y={105} s={1.3} muur={WIT} dak={PANNEN} deur={PAL.blue} />
       <g>
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.redShade} transform="translate(1.5 2)" />
         <path d="M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z" fill={PAL.red} />
@@ -537,7 +531,7 @@ export default {
       <House x={92} y={106} s={0.78} />
       {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
           the shoulder (6 December 2026) */}
-      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71} y={49} s={1} /> }]} />
+      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71.6} y={49} s={0.86} /> }]} />
     </g>
   ),
 
@@ -573,7 +567,7 @@ export default {
     </g>
   ),
 
-  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green.
+  // "de loonstrook": the payslip — a slip with the euro sign, the amounts and the total in green. 
   'w.loonstrook': () => (
     <g>
       <Paper x={28} y={10} w={64} h={94}>

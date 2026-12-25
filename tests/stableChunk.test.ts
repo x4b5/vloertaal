@@ -22,10 +22,12 @@ describe('the file that stays the same between deploys', () => {
       expect(STABLE_CHUNK.test(id), id).toBe(false);
   });
 
-  it('the picture kit imports React only (types aside): the cast\'s head is in bust.tsx', () => {
+  it('the picture kit imports React and its hands only (types aside): the cast\'s head is in bust.tsx', () => {
     const kit = readFileSync('src/pictures/kit.tsx', 'utf8');
-    const values = [...kit.matchAll(/^import (?!type )[^;]*?from '([^']+)';/gm)].map((m) => m[1]);
-    expect(values).toEqual(['react']);
+    const values = (source: string) => [...source.matchAll(/^import (?!type )[^;]*?from '([^']+)';/gm)].map((m) => m[1]).sort();
+    // ./hand.tsx is in the same file (STABLE_CHUNK) and imports types only
+    expect(values(kit)).toEqual(['./hand', 'react']);
+    expect(values(readFileSync('src/pictures/hand.tsx', 'utf8'))).toEqual([]);
     expect(kit).not.toMatch(/\bKop\b/);
     expect(readFileSync('src/pictures/bust.tsx', 'utf8')).toContain('export function Bust(');
   });

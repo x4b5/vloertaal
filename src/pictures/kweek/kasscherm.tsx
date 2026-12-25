@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 /** The glass of the roof. */
 const GLASS = PAL.ice;

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, Shade, Shine, r1 } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL, Shade, Shine, r1 } from '../kit';
 
 /** The euro sign as strokes, centred on (cx, cy), `s` = radius of the C. */
 function EuroSign({ cx, cy, s, color }: { cx: number; cy: number; s: number; color: string }) {

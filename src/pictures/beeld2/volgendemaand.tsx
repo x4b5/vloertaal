@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL, Shade } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 /** A month sheet (as "de maand", group27; the MonthSheet of beeld2/permaand.tsx): red top, two
  *  rings, 5 weeks of 7 days, from (x, y). Here the days can be `filled` in (sky, as "de maand"). */

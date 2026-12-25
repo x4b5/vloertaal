@@ -22,7 +22,7 @@ export default {
       <Bust who="henk" x={90} y={110} scale={0.66} expr="thinking" flip />
       <rect x="56" y="90" width="64" height="8" rx="1" fill={PAL.wood} />
       <rect x="56" y="98" width="64" height="22" fill={PAL.woodShade} />
-      <Bust who="bram" x={30} y={122} scale={0.7} expr="neutral" reach={[{ side: 'r', pose: 'pinch', x: 46, y: 110, rotate: 12, scale: 0.7, elbow: [52, 132], keep: true, hold: (
+      <Bust who="bram" x={30} y={122} scale={0.7} expr="neutral" reach={[{ side: 'r', pose: 'vel', x: 46, y: 110, rotate: 12, scale: 0.7, elbow: [52, 132], keep: true, hold: (
         <Envelope x={42} y={62} w={34} h={24} rot={-8} />
       ) }]} />
     </g>

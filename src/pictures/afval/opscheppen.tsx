@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { GRIP, Ground, Hand, Move, PAL, SKIN, Shine } from '../kit';
 
 /** The shovel is drawn lying flat along y 60 (blade left, handle right), then tilted up to the right. */
 const TILT = -38;

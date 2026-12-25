@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, Ground, PAL, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 import { laadklep } from '../echt/achterkant';
 
 /**

@@ -1,5 +1,6 @@
 import type { JSX, ReactNode } from 'react';
-import { Arrow, CurveArrow, Move, PAL, Shade, Tick } from './kit';
+import { Arrow, CurveArrow, Tick } from './kitMeer';
+import { Move, PAL, Shade } from './kit';
 import { Bust } from './bust';
 
 /**

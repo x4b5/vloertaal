@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, Ground, Move, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { Ground, Move, PAL } from '../kit';
 import { HardHat } from '../gear';
 
 export default {

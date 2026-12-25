@@ -1,3 +1,8 @@
+import { weegschaalVoor } from '../echt/zorgding';
+import { weegschaalAchter } from '../echt/zorgding';
+import { meetlat } from '../echt/zorgding';
+import { KindArm } from '../kindarm';
+import { kliniek, openHuis } from '../echt/gebouwen';
 import { KrabHand } from '../handen';
 import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
@@ -5,7 +10,8 @@ import { BedBust } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust, ChildHead } from '../child';
-import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
@@ -26,15 +32,7 @@ function Scan({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 
 /** A hospital front with the red cross. */
 function Hospital({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="-20" y="-50" width="40" height="50" fill={PAL.paper} /><rect x="12" y="-50" width="8" height="50" fill={PAL.paperShade} />
-      <rect x="-22" y="-54" width="44" height="5" fill={PAL.sky} />
-      <CareCross x={0} y={-39} r={8} />
-      {[-15, -4, 7].map((wx) => <rect key={wx} x={wx} y="-26" width="8" height="8" fill={PAL.blueLight} />)}
-      <rect x="-6" y="-13" width="12" height="13" fill={PAL.slate} />
-    </g>
-  );
+  return <g transform={`translate(${x - 41 * s} ${y - 75 * s}) scale(${s * 0.68})`}>{kliniek()}</g>;
 }
 
 /** A care worker's light tunic, over the clothes of a bust. */
@@ -114,7 +112,7 @@ export default {
   'w.doktersassistente': () => (
     <g>
       <CareCross x={92} y={28} r={14} color={PAL.ok} /><circle cx="92" cy="28" r="14" fill="none" stroke={PAL.ok} strokeWidth="2.4" />
-      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'hold', x: 82, y: 78, rotate: -10, scale: 0.56, elbow: [92, 100], hold: <rect x="68" y="42" width="9" height="32" rx="4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.2" transform="rotate(-8 72 58)" /> }]} />
+      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 72.6, y: 73, rotate: 0, scale: 0.66, elbow: [92, 100] }]} />
       <Desk y={94} />
       <rect x="14" y="80" width="26" height="16" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" /><path d="M18 85H36M18 90H30" stroke={PAL.line} strokeWidth="2" />
     </g>
@@ -124,7 +122,7 @@ export default {
   'w.verwijzing': () => (
     <g>
       <Ground cx={86} cy={106} rx={26} ry={4} />
-      <Hospital x={86} y={106} s={1.16} />
+      <Hospital x={84} y={106} s={0.98} />
       <Envelope x={8} y={52} w={44} h={31} />
       <CareCross x={30} y={74} r={7} color={PAL.sky} />
       <path d="M30 42Q46 16 72 32" fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" /><path d="M66 21L82 38L60 40Z" fill={PAL.sky} />
@@ -182,7 +180,7 @@ export default {
       {/* The doctor listens: the tube runs from her ears to the disc on his chest */}
       <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'l', pose: 'pinch', x: 63, y: 107, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
         <g>
-          <path d="M84 78Q82 96 92 97Q102 96 103 78M92 97Q90 112 72 108Q58 104 48 102" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          <path d="M92.500 105Q90 114 74 109Q60 104 48 102" fill="none" stroke={PAL.slateDark} strokeWidth="3" /><path d="M81.600 76Q77.500 90 85 98Q89 101.500 92.500 105Q97 101 100.500 98Q107.500 90 104.800 76" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" /><path d="M81.600 76Q77.500 90 85 98Q89 101.500 92.500 105Q97 101 100.500 98Q107.500 90 104.800 76" fill="none" stroke={PAL.mist} strokeWidth="1" />
           <circle cx="45" cy="102" r="7" fill={PAL.steelDark} /><circle cx="44.4" cy="101.4" r="5.2" fill={PAL.silver} />
         </g>
       ), keep: true }]} />
@@ -193,7 +191,7 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[4, -50], [12.6, -43.4]]}>
+      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[-1, -54], [6, -50]]}>
         {/* The round belly, one line with the chest and the hem: one hand rests on it, the other holds it from below */}
         <path d="M3 -72C8.4 -70.6 11 -67.4 14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42L-3 -66Z" fill={PAL.green} />
         <path d="M14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42C7 -44.4 13.4 -47.4 14.8 -52.4C15.8 -56.4 15.4 -60 14.4 -63.4Z" fill={PAL.greenShade} opacity=".65" />
@@ -208,7 +206,7 @@ export default {
         wear={TUNIC}
         reach={[
           { side: 'l', pose: 'side', x: 62, y: 112, rotate: 82, scale: 0.56, elbow: [27, 112], under: <BabyInDoek x={62} y={96} s={1.2} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-10} /> },
-          { side: 'r', pose: 'side', x: 93, y: 103, rotate: -76, scale: 0.5, elbow: [106, 126] },
+          { side: 'r', pose: 'side', x: 86, y: 100, rotate: -82, scale: 0.52, elbow: [104, 112] },
         ]} />
     </g>
   ),
@@ -240,8 +238,7 @@ export default {
   // "de kraamzorg": the maternity care (memory picture) — the nurse at home by the cradle, a house round them.
   'w.kraamzorg': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M8 46L60 10L112 46" fill="none" stroke={PAL.clay} strokeWidth="8" />
-      <path d="M16 46V106H104V46L60 16Z" fill="#fbf1e2" />
+      {openHuis()}
       <Bust who="henk" x={42} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
       <path d="M60 80Q56 60 72 57Q90 55 94 80Z" fill={PAL.purpleLight} />
       <path d="M66 80Q64 66 74 63Q86 63 88 80Z" fill={PAL.purple} opacity=".45" />
@@ -254,15 +251,14 @@ export default {
   // "het consultatiebureau": the child health centre (memory picture) — a baby on the scales, a
   // measuring rule with an arrow up beside it: is the baby growing well?
   'w.consultatiebureau': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={106} rx={44} ry={4} />
-      <ChildBust x={50} y={86} scale={0.62} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
-      <path d="M32 72L22 64M68 72L78 64" stroke={PAL.sky} strokeWidth="6.4" /><circle cx="20.6" cy="62.6" r="3.4" fill={SKIN.amina[0]} /><circle cx="79.4" cy="62.6" r="3.4" fill={SKIN.amina[0]} />
-      <path d="M10 70Q50 100 90 70L86 86Q50 98 14 86Z" fill={PAL.ice} /><path d="M10 70Q50 100 90 70" fill="none" stroke={PAL.blueLight} strokeWidth="3" />
-      <path d="M22 88H78L84 106H16Z" fill={PAL.mist} /><path d="M70 88H78L84 106H74Z" fill={PAL.steel} opacity=".5" />
-      <circle cx="50" cy="98" r="7" fill={PAL.white} stroke={PAL.steelDark} strokeWidth="1.8" /><path d="M50 98L53.6 94.4" stroke={PAL.red} strokeWidth="2.4" />
-      <rect x="96" y="12" width="14" height="94" rx="2" fill={PAL.yellow} /><path d="M96 24H103M96 36H101M96 48H103M96 60H101M96 72H103M96 84H101M96 96H103" stroke={PAL.yellowDark} strokeWidth="2.2" />
-      <Arrow from={[86, 54]} to={[86, 18]} color={PAL.ok} width={6} head={11} />
+    <g>
+      {meetlat()}
+      <Arrow from={[88, 60]} to={[88, 16]} color={PAL.ok} width={6} head={11} />
+      {weegschaalAchter()}
+      <ChildBust x={47} y={88} scale={0.6} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
+      <KindArm van={[34, 72]} elleboog={[24, 71]} pols={[19, 61]} w={7.4} shirt={[PAL.sky, PAL.skyShade]} skin={SKIN.amina} open />
+      <KindArm van={[60, 72]} elleboog={[71, 73]} pols={[77, 64]} w={7.4} shirt={[PAL.sky, PAL.skyShade]} skin={SKIN.amina} open spiegel />
+      {weegschaalVoor()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

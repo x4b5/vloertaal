@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { CoinStack, glow } from './lening';
 
 export default {

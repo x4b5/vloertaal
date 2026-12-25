@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 export default {

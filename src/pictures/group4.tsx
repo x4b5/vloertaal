@@ -1,7 +1,9 @@
 import { palletLeeg } from './echt/loods';
 import { Pose } from './poses';
 import type { JSX } from 'react';
-import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, fingerPath } from './kit';
+import { fingerPath } from './handMeer';
+import { Arrow } from './kitMeer';
+import { Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
 import { Rek } from './echt/magazijn';

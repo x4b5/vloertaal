@@ -1,7 +1,9 @@
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child } from '../child';
-import { Bubble, CalPage, Ground, Hand, PAL, SKIN } from '../kit';
+import { CalPage } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { Coin, Envelope, Key, Phone, Sheet } from './parts';
 
 /** A person on a card or a screen: a head and shoulders in one colour, the neck at (x, y). */
@@ -119,9 +121,9 @@ export default {
   'w.ouders': () => (
     <g>
       <Ground cx={60} cy={107} rx={44} ry={4} />
+      <Child x={60} y={107} s={1.06} skin={SKIN.amina} hair="short" tone="dark" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.red, PAL.redShade]} near={[[10, -33.6], [9.4, -37]]} far={[[-10, -33.6], [-9.4, -37]]} expr="joy" bold />
       <Figure who="henk" x={28} y={107} s={0.98} step={0} expr="joy" near={[[13, -58], [22, -44]]} />
       <Figure who="amina" x={92} y={107} s={0.94} step={0} left expr="joy" near={[[14, -58], [21, -45.5]]} />
-      <Child x={60} y={107} s={1.06} skin={SKIN.amina} hair="short" tone="dark" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.red, PAL.redShade]} near={[[9, -37], [11.6, -41]]} far={[[-9, -37], [-10.4, -41]]} expr="joy" bold />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

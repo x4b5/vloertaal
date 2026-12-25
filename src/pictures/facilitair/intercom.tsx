@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Motion, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "de intercom": the intercom — a steel panel on the wall by the door: a round camera on top, a

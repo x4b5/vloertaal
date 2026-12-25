@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, PAL, Shine } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "de jaaropgave": the annual statement (a paper from your employer with your pay of the whole year) —

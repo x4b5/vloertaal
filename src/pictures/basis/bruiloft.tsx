@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Sparkle } from '../kit';
+import { Sparkle, PAL } from '../kit';
 
 const heart = (x: number, y: number, r: number) =>
   `M${x} ${y + r}C${x - r * 1.6} ${y - r * 0.1} ${x - r * 1.1} ${y - r * 1.4} ${x} ${y - r * 0.55}C${x + r * 1.1} ${y - r * 1.4} ${x + r * 1.6} ${y - r * 0.1} ${x} ${y + r}Z`;

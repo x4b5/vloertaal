@@ -1,6 +1,9 @@
+import { fabriek } from '../echt/plekken';
+import { Inzittend } from '../basis/inzittend';
+import { Ground } from '../kit';
+import { Bus } from '../echt/voertuigen';
 import type { JSX } from 'react';
-import { Bust } from '../bust';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { Move } from '../kit';
 
 export default {
   // "het vervoer": the transport (the bus or van to work) — a white minibus with an orange stripe, the
@@ -8,35 +11,14 @@ export default {
   // the minibus drives in from the left and stops (once, slowly).
   'w.vervoer': () => (
     <g strokeLinejoin="round">
-      {/* The road */}
-      <rect x="6" y="96" width="108" height="12" rx="4" fill={PAL.slate} />
-      <path d="M14 102H26M38 102H50M62 102H74" stroke={PAL.paperShade} strokeWidth="2.4" strokeLinecap="round" />
-      {/* The factory at the end of the road */}
-      <rect x="102" y="40" width="5" height="14" rx="1.2" fill={PAL.slate} />
-      <path d="M82 96V58L91 52V58L100 52V58L110 52V96Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="1.6" />
-      <rect x="92" y="80" width="10" height="16" rx="1.4" fill={PAL.slateDark} />
+      <Ground cx={52} cy={96} rx={48} ry={6} />
+      {/* The factory they go to */}
+      <g transform="translate(66 20) scale(0.46)">{fabriek()}</g>
       <Move kind="slow" dx={-40} once>
-        <g transform="translate(4 13) scale(0.85)">
-        {/* The minibus */}
-        <Shade color={PAL.paperShade} opacity={1} at={[44, 102, 60, 18]}>
-          <path d="M8 92V48Q8 40 16 40H60Q66 40 69 45L80 66Q86 68 86 76V92Z" fill={PAL.white} />
-        </Shade>
-        <rect x="8" y="74" width="78" height="6" fill={PAL.orange} />
-        {/* Windows with the workers */}
-        <rect x="14" y="46" width="18" height="18" rx="3" fill={PAL.ice} />
-        <rect x="36" y="46" width="18" height="18" rx="3" fill={PAL.ice} />
-        <path d="M58 46H63L74 64H58Z" fill={PAL.ice} />
-        <Bust who="amina" x={23} y={64} scale={0.165} expr="pleased" />
-        <Bust who="jada" x={45} y={64} scale={0.165} expr="pleased" look="r" />
-        <Bust who="henk" x={64} y={64} scale={0.14} expr="neutral" look="r" />
-        <rect x="80" y="70" width="6" height="5" rx="1.6" fill={PAL.yellowLight} />
-        <Shine d="M12 52Q12 45 17 44" width={2.4} opacity={0.6} />
-        {/* Wheels */}
-        <circle cx="26" cy="92" r="9.6" fill={PAL.slateDark} />
-        <circle cx="26" cy="92" r="4" fill={PAL.steel} />
-        <circle cx="68" cy="92" r="9.6" fill={PAL.slateDark} />
-        <circle cx="68" cy="92" r="4" fill={PAL.steel} />
-        </g>
+        <Bus kleur="#e3e8ea" ramen x={48} y={104} s={0.82} />
+          <Inzittend who="amina" raam="M8.0 58.0L20.5 58.8L19.8 68.0L7.5 67.0Z" x={14.2} y={67.8} s={0.135} />
+          <Inzittend who="henk" raam="M24.8 59.0L37.5 60.0L36.8 69.6L24.0 68.5Z" x={31.0} y={69.2} s={0.135} />
+          <Inzittend who="jada" raam="M41.8 60.0L49.5 61.0L54.0 72.0L40.8 70.8Z" x={45.2} y={70.5} s={0.13} />
       </Move>
     </g>
   ),

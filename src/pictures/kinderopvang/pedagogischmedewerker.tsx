@@ -12,8 +12,8 @@ export default {
       {/* A toddler on either side (child.tsx), her flat hands on their shoulders, her arms from the
           shoulders, the elbows down (6 December 2026) */}
       <Bust who="jada" x={60} y={116} scale={0.8} expr="pleased" bold reach={[
-        { side: 'l', pose: 'side', x: 24, y: 112, scale: 0.4, mirror: true, elbow: [32, 110] },
-        { side: 'r', pose: 'side', x: 96, y: 112, scale: 0.4, elbow: [88, 110] },
+        { side: 'l', pose: 'side', x: 24, y: 112, ownHand: <g />, elbow: [32, 110] },
+        { side: 'r', pose: 'side', x: 96, y: 112, ownHand: <g />, elbow: [88, 110] },
       ]} />
       <ChildBust x={22} y={120} scale={0.46} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.red, PAL.redShade]} />
       <ChildBust x={98} y={120} scale={0.46} age="toddler" skin={SKIN.amina} hair="short" tone="dark" shirt={[PAL.sky, PAL.skyShade]} />

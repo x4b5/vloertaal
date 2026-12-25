@@ -1,5 +1,9 @@
+import { deurInHuis } from './echt/plekken';
+import { Huis } from './echt/huis';
 import type { JSX } from 'react';
-import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
 import { Onderarm } from './onderarm';
 import { Pose } from './poses';
@@ -189,21 +193,10 @@ export default {
   // away) — a house whose green front door tips over into the dark doorway.
   'w.deur': () => (
     <g>
-      <Ground cx={60} cy={105} rx={46} ry={4} />
-      <path d="M12 52L60 14L108 52Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="4" strokeLinejoin="round" />
-      <Shade color={PAL.clayShade} opacity={1} at={[106, 76, 14, 40]}>
-        <rect x="20" y="48" width="80" height="56" rx="2" fill={PAL.clay} />
-      </Shade>
-      <rect x="28" y="58" width="16" height="14" rx="2" fill={PAL.ice} />
-      <rect x="44" y="60" width="32" height="44" rx="2" fill={PAL.slateDark} />
-      {/* The door, falling in: tilted round its bottom left corner */}
-      <g transform="rotate(24 46 104)">
-        <rect x="46" y="62" width="28" height="42" rx="2" fill={PAL.green} />
-        <rect x="64" y="62" width="10" height="42" rx="2" fill={PAL.greenShade} />
-        <circle cx="68" cy="84" r="2.6" fill={PAL.yellow} />
-      </g>
-      <path d="M80 56Q90 60 94 70" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
-      <path d="M86 50Q98 56 102 68" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
+      <Ground cx={58} cy={104} rx={48} ry={5} />
+      <Huis x={56} y={101} s={1.36}>{deurInHuis}</Huis>
+      <path d="M8 92Q2 100 6 110" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
+      <path d="M66 106Q70 112 66 118" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),
 
@@ -214,7 +207,7 @@ export default {
     <g>
       {/* His finger up, the arm from the shoulder (6 December 2026) */}
       <Bust who="henk" x={42} y={124} scale={0.72} talk bold reach={[{ side: 'r', pose: 'point', x: 86, y: 90, rotate: 4, scale: 0.58, elbow: [87, 116] }]} />
-      <Bubble x={70} y={8} w={40} h={36} tail="left">
+      <Bubble x={70} y={8} w={40} h={36} naar={[55.1, 81.1, 80]} zak={13.5}>
         <ExclaimMark x={90} y={26} size={26} />
       </Bubble>
     </g>

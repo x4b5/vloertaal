@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "het station": the station — a brick station building: a tall middle hall with a big clock in its

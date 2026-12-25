@@ -1,13 +1,14 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
-import { Cross, PAL, Shade } from '../kit';
+import { Cross } from '../kitMeer';
+import { PAL, Shade } from '../kit';
 
 export default {
   // "teleurgesteld": disappointed — Amina with a sad face and her head a little down, a letter in
   // front of her with a small red cross: she did not get the job. Calm, not dark.
   'w.teleurgesteld': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="amina" x={52} y={124} scale={0.82} emotion="sad" tilt={-6} bold reach={[{ side: 'r', pose: 'pinch', x: 85.0, y: 116.7, rotate: 0, scale: 0.56, elbow: [102, 130], under: (
+      <Bust who="amina" x={52} y={124} scale={0.82} emotion="sad" tilt={-6} bold reach={[{ side: 'r', pose: 'vel', x: 85.0, y: 116.7, rotate: 0, scale: 0.56, elbow: [94, 130], keep: true, hold: (
         <>
       {/* The letter with the cross */}
       <g transform="translate(0 -9) rotate(8 92 90)">

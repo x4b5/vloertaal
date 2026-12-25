@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, PAL, Shine, r1 } from '../kit';
+import { Motion, Ground, PAL, Shine, r1 } from '../kit';
 
 /** The cut end of the tube: centre and radii of the outer rim, and of the bore. */
 const CX = 40;

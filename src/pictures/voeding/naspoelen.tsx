@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Sparkle } from '../kit';
+import { Sparkle, Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "naspoelen": to rinse (to wash off with clean water) — a hand holds a white plate tilted under the

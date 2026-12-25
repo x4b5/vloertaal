@@ -1,7 +1,9 @@
 import { Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Box, Bubble, CurveArrow, Dots, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow, Dots } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 
 /**
  * Word pictures, group 40 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -98,7 +100,7 @@ export default {
         ))}
       </g>
       <g transform="translate(10 0) scale(0.9)">
-        <Bubble x={66} y={6} w={40} h={24} tail="left">
+        <Bubble x={66} y={6} w={40} h={24} naar={[68.3, 72.3, 80]}>
           <Dots cx={86} cy={18} gap={9} r={3} />
         </Bubble>
       </g>

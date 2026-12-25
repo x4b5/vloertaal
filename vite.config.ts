@@ -377,7 +377,7 @@ export function buildVersion(
  * deploy (often several a day). A test (tests/stableChunk.test.ts) and two builds in a row show the
  * file keeps its name. The owner's request, 4 November 2026.
  */
-export const STABLE_CHUNK = /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]|[\\/]src[\\/]pictures[\\/]kit\.tsx$/;
+export const STABLE_CHUNK = /[\\/]node_modules[\\/](react|react-dom|scheduler)[\\/]|[\\/]src[\\/]pictures[\\/](kit|hand)\.tsx$/;
 
 /**
  * A build warning about a dynamic import fails the build. Such an import that does not split (the

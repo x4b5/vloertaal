@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shine } from '../kit';
 
 /** A germ: a small red dot with a darker edge. */
 const germ = (x: number, y: number, r = 3) => (

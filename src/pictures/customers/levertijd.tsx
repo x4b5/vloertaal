@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Clock, Ground } from '../kit';
+import { Box, Ground } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "de levertijd": the delivery time — a taped parcel with its shipping label, and a clock beside

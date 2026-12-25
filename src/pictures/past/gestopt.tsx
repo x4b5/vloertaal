@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Box, Ground, Motion, PAL, Shine } from '../kit';
+import { Box, Motion, Ground, PAL, Shine } from '../kit';
 
 export default {
   // "gestopt": stopped — the conveyor belt of "de lopende band" standing still (no motion lines),

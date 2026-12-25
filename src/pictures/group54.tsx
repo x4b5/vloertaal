@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { Pose } from './poses';
 import { Ground, PAL, Shade, Shine, r1 } from './kit';
@@ -47,7 +48,7 @@ export default {
   'w.tegel': () => (
     <g>
       {/* Ground shadow, exactly as approved */}
-      <path d="M8.6 87.7L82.6 87.7L113.1 47.6L39.2 47.6Z" fill="#000" opacity="0.14" />
+      <Slag d="M8.6 87.7L82.6 87.7L113.1 47.6L39.2 47.6Z" />
       <path d="M12.3 84.7L79.5 84.7L79.5 76.9L12.3 76.9Z" fill={PAL.sky} />
       <path d="M79.5 84.7L107.7 47.8L107.7 39.9L79.5 76.9Z" fill={PAL.skyShade} />
       <path d="M12.3 76.9L79.5 76.9L107.7 39.9L40.5 39.9Z" fill={PAL.ice} />

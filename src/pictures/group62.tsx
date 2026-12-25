@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
 import { Ground, PAL, Shade, Shine, r1, type Pt } from './kit';
@@ -200,7 +201,7 @@ export default {
   'w.spijker': () => (
     <g strokeLinejoin="round">
       {/* The block's shadow, its front, right side and lit top, with grain on the front */}
-      <path d="M14 104H90L108 90H32Z" fill="#000" opacity=".14" />
+      <Slag d="M14 104H90L108 90H32Z" />
       <path d="M16 78H86V100H16Z" fill={PAL.wood} />
       <path d="M86 78L104 64V86L86 100Z" fill={PAL.cardDark} />
       <path d="M16 78H86L104 64H34Z" fill={PAL.card} />

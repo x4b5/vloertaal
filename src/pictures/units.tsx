@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Bubble, Clock, Ground, Halo, Hand, HardHat, Motion, PAL, QuestionMark, SKIN, Sparkle } from './kit';
-import { Kop } from '../components/Kop';
+import { Box, Halo, Motion, QuestionMark, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
+import { Helm, Kop } from '../components/Kop';
 import { BustBody, CAST_SIZE } from './bustBody';
 
 /**
@@ -28,9 +28,9 @@ const unitPictures: Record<string, () => JSX.Element> = {
   'u.help': () => (
     <g>
       <Halo />
-      <Bubble x={58} y={12} w={48} h={40} tail="left">
-        <QuestionMark x={82} y={32} size={28} color={PAL.sky} />
-      </Bubble>
+      {/* A speech bubble: the full one is in ./kitMeer.tsx, which loads later */}
+      {[PAL.ice, '#e3f5ff'].map((c, i) => <path key={c} d="M62 12H102Q106 12 106 16V48Q106 52 102 52H77L63.5 62L65.5 52H62Q58 52 58 48V16Q58 12 62 12Z" fill={c} transform={i ? undefined : 'translate(0 3)'} />)}
+      <QuestionMark x={82} y={32} size={28} color={PAL.sky} />
       <Hand pose="open" x={42} y={84} rotate={-8} scale={1.05} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
@@ -39,7 +39,7 @@ const unitPictures: Record<string, () => JSX.Element> = {
     <g>
       <Halo />
       <Ground cy={94} rx={44} ry={5} />
-      <HardHat x={60} y={72} s={0.95} />
+      <g transform="translate(-41 5) scale(1.66)"><Helm /></g>
       <Sparkle x={98} y={24} r={9} color={PAL.white} />
       <Sparkle x={20} y={36} r={6} color={PAL.white} />
     </g>
@@ -64,7 +64,14 @@ const unitPictures: Record<string, () => JSX.Element> = {
     <g>
       <Halo />
       <Ground cy={104} rx={34} ry={4.5} />
-      <Clock cx={60} cy={62} r={34} hour={7} minute={0} bells rim={PAL.yellow} rimShade={PAL.yellowShade} />
+      {/* The feet, the bells, the case, the dial and the hands at seven o'clock */}
+      <path d="M41 89L33 99M79 89L87 99" stroke={PAL.yellowShade} strokeWidth="4.4" strokeLinecap="round" />
+      <path d="M22 45A14.5 14.5 0 0 1 42 27ZM78 27A14.5 14.5 0 0 1 98 45Z" fill={PAL.yellowShade} />
+      <circle cx="60" cy="62" r="34" fill={PAL.yellow} />
+      <circle cx="60" cy="62" r="29.5" fill={PAL.white} />
+      <path d="M60 39V43M83 62H79M60 85V81M37 62H41" stroke={PAL.steelDark} strokeWidth="2.6" strokeLinecap="round" />
+      <path d="M60 62V41M60 62L52.4 75.4" stroke={PAL.ink} strokeWidth="4" strokeLinecap="round" />
+      <circle cx="60" cy="62" r="2.6" fill={PAL.red} />
       <Motion x={60} y={62} dir={-145} spread={30} n={2} len={8} gap={52} color={PAL.white} width={3.6} />
       <Motion x={60} y={62} dir={-35} spread={30} n={2} len={8} gap={52} color={PAL.white} width={3.6} />
     </g>

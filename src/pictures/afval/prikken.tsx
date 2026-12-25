@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, Move, PAL, SKIN } from '../kit';
+import { Motion, Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "prikken": to prick — a big hand, the index finger up; a used needle from the rubbish (a syringe with

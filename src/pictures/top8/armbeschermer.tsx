@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { PAL, Sparkle, limb, type Pt } from '../kit';
+import { Sparkle, PAL, limb, type Pt } from '../kit';
 import { Glove } from '../gear';
 
 /** The elbow and the wrist of the forearm, rising a little to the right; the upper arm comes in from the left edge. */

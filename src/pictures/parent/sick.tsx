@@ -1,3 +1,4 @@
+import { prentenboek } from '../echt/boek';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust, ChildHeadArt } from '../child';
@@ -63,17 +64,10 @@ export default {
         <circle key={`${row}-${i}`} cx={18 + i * 4.6} cy={22 + row * 10} r="2.6" fill={i < 3 ? PAL.red : PAL.white} />
       )))}
       {/* Henk with the open book held up */}
-      <Bust who="henk" x={50} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 91, y: 103, scale: 0.56, elbow: [97, 122], hold: (
+      <Bust who="henk" x={40} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 88, y: 106, rotate: -4, scale: 0.56, elbow: [94, 128], hold: (
         <g>
           {/* The open book, its pages towards us */}
-          <path d="M70 52L90 56V86L70 82Z" fill={PAL.white} />
-          <path d="M90 56L110 52V82L90 86Z" fill={PAL.paperShade} />
-          <path d="M68 50L90 54.6L112 50V84L90 88.6L68 84Z" fill={PAL.red} transform="translate(0 1.6)" opacity="1" />
-          <path d="M70 52L90 56V86L70 82Z" fill={PAL.white} />
-          <path d="M90 56L110 52V82L90 86Z" fill={PAL.paperShade} />
-          <circle cx="80" cy="64" r="4.6" fill={PAL.yellow} />
-          <path d="M74 78L80 70L86 79Z" fill={PAL.green} />
-          <path d="M94 64H106M94 69H104M94 74H106" stroke={PAL.steel} strokeWidth="1.6" />
+          <g transform="translate(54.4 28) scale(.58)">{prentenboek()}</g>
         </g>
       ) }]} />
     </g>

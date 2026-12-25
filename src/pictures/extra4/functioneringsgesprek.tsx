@@ -13,7 +13,7 @@ export default {
   'w.functioneringsgesprek': () => (
     <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-15 -26) scale(1.25)">
       <Bust who="henk" x={91} y={100} scale={0.5} expr="pleased" talk bold flip />
-      <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 34.8, y: 86.0, rotate: 52, scale: 0.38, elbow: [42, 97], under: (
+      <Bust who="jada" x={29} y={100} scale={0.5} expr="pleased" talk bold reach={[{ side: 'r', pose: 'pinch', x: 34.8, y: 86.0, rotate: 52, scale: 0.38, elbow: [42, 97], keep: true, hold: (
 <>
       {/* The sheet, standing up between them: a stepped line going up, and a seedling */}
       <g transform="translate(12.6 16.2) scale(0.82) rotate(-3 60 66)">

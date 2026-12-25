@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Bus } from '../echt/voertuigen';
-import { Arrow, Move, PAL } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
 
 export default {
   // "uitstappen": to get out (of a car, a bus or a train) — the same work van as "instappen", its side
@@ -10,8 +11,8 @@ export default {
   'w.uitstappen': () => (
     <g>
       <Bus kleur="#e3e8ea" ramen open x={57} y={102} s={0.98} />
-      <Move kind="slow" dx={-34} once>
-        <Figure who="amina" x={86} y={105} s={0.68} step={0.8} />
+      <Move kind="slow" dx={-24} once>
+        <Figure who="amina" x={60} y={105} s={0.68} step={0.8} />
       </Move>
       <Arrow from={[52, 24]} to={[106, 24]} color={PAL.orange} width={7} head={12} />
     </g>

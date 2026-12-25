@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Calendar, Cross, ExclaimMark, Ground, PAL, Shade, Shine } from '../kit';
+import { Calendar, Cross, ExclaimMark } from '../kitMeer';
+import { Ground, PAL, Shade, Shine } from '../kit';
 
 /**
  * "Weerwaarschuwingen" (l.weatheralert, u.weather, 19 December 2026). The three that can stand in a

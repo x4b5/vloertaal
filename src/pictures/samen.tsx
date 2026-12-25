@@ -1,3 +1,4 @@
+import { Vinger, diep, type Huid } from './hand';
 import { Handshake } from './handen';
 import { Move, PAL, SKIN } from './kit';
 import { Bust } from './bust';
@@ -9,20 +10,24 @@ import { Bust } from './bust';
 /** The four fingers of an arm round someone's back, over the far shoulder: (x, y) is the top of the
  *  shoulder, `turn` the way the shoulder slopes (positive for a shoulder on the picture's right). */
 export function Fingers({ x, y, turn = 0, s = 1, skin }: { x: number; y: number; turn?: number; s?: number; skin: [string, string] }) {
+  const huid: Huid = { s: skin[0], sh: skin[1], lijn: diep(skin[1]) };
+  // Four lengths, from the index finger to the little finger; the knuckles just come over the shoulder
+  const f: [number, number, number][] = [[-6, 9.6, 4.9], [-1.9, 11.8, 5.1], [2.3, 11, 4.9], [6.2, 7.6, 4.3]];
   return (
-    <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${s})`} fill="none" strokeLinecap="round">
-      {[-6.6, -2.2, 2.2, 6.6].map((d, i) => {
-        const f = `M${d * 0.9} -1L${d} ${[5, 7.6, 7.8, 6][i]}`;
-        return (
-          <g key={d}>
-            <path d={f} stroke={skin[1]} strokeWidth="5" />
-            <path d={f} stroke={skin[0]} strokeWidth="3.8" />
-          </g>
-        );
-      })}
+    <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${turn < 0 ? -s : s} ${s})`}>
+      <path d="M-8.4 .6C-9 -3 -7 -5.4 -3.4 -5.8C.6 -6.4 5.4 -5.8 7.6 -3.4C8.8 -2 8.8 -.4 8.4 1Z" fill={skin[1]} />
+      {f.map(([d, l, w]) => <Vinger key={d} q={[[d * 0.86, -3.4], [d * 0.94, l * 0.24], [d * 1.02, l * 0.6], [d * 1.12, l]]} w={w} huid={huid} nagel={0.1} plooi knok />)}
     </g>
   );
 }
+
+/** One whole sleeve of an arm that leans on a table: the outline `d` from the shoulder round the elbow to the wrist, and its folds. */
+export const Leunmouw = ({ d, c, plooi }: { d: string; c: [string, string]; plooi?: string }) => (
+  <>
+    <path d={d} fill={c[0]} stroke={c[1]} strokeWidth=".5" strokeLinejoin="round" />
+    {plooi && <path className="pic-fine" d={plooi} fill="none" stroke={c[1]} strokeWidth="1.1" strokeLinecap="round" />}
+  </>
+);
 
 const SLEEVE = {
   amina: [PAL.green, PAL.greenShade], bram: [PAL.blue, PAL.blueShade], henk: [PAL.navyLight, PAL.navy],

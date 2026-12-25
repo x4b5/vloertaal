@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react';
 import type { CharacterId } from '../../components/Characters';
 import { PAL, SKIN, r1, type Pt } from '../kit';
-import { crease, dark, dist, fold, mix, tube, type Profile } from './vorm';
+import { crease, dist, mix, plooi, rand, tube, type Profile } from './vorm';
 
 /**
  * A body with more life (the owner, 23 December 2026: "nog te veel houten poppetjes"). The parts of
@@ -51,16 +51,15 @@ export function Arm({ joints, cloth, shade, cuff, skin, bare = false, grip = fal
   const sleeve = wide(ARM);
   const skinW = wide(BARE);
   const dir = (Math.atan2(h[1] - e[1], h[0] - e[0]) * 180) / Math.PI - 90;
-  const [a, b] = dark(joints);
   // A relaxed wrist: the hand bends a little further than the forearm
   const hand = <Handje at={h} dir={dir + (grip ? 0 : -8)} skin={skin[0]} shade={skin[1]} grip={grip} flip={flip} />;
   return (
     <>
       {withHand && hand}
       {bare && <path d={tube(joints, skinW, { round: true })} fill={skin[0]} />}
-      {bare && <path d={tube(joints, skinW, { from: a, to: b, t0: 0.3 })} fill={skin[1]} opacity=".6" />}
-      <path d={tube(joints, sleeve, { round: true, t1: bare ? 0.36 : 1 })} fill={cloth} />
-      <path d={tube(joints, sleeve, { from: a, to: b, t0: 0.1, t1: bare ? 0.36 : 1 })} fill={shade} opacity=".75" />
+      {bare && rand(joints, skinW, skin[1], 0.3)}
+      <path d={tube(joints, sleeve, { round: true, t1: bare ? 0.36 : 1 })} fill={cloth} className="pic-stil" />
+      {rand(joints, sleeve, shade, 0.06, bare ? 0.36 : 1, 0.75)}
       {!bare && cuff && <path d={tube(joints, sleeve, { t0: 0.88 })} fill={cuff} />}
       {!bare && crease(joints, 6.6, shade)}
     </>
@@ -104,7 +103,7 @@ export const shoulderTo = (S: Pt, h: Pt): Pt => mix(S, h, Math.min(3, Math.max(0
  */
 export const isRaised = (S: Pt, [e, h]: [Pt, Pt]) => e[1] < S[1] - 2 && !(Math.abs(h[0]) < 12 && h[1] > S[1] - 23);
 /** The x of the near and the far shoulder, and how wide the torso is drawn. */
-export const SHOULDERS = { side: [-4.8, 4.6], front: [9.6, -9.6] } as const;
+export const SHOULDERS = { side: [-5.8, 4.6], front: [9.6, -9.6] } as const;
 export const SIDE_ON = 0.86;
 
 /** A leg in work trousers, with a break in the cloth above the shoe. */
@@ -113,7 +112,6 @@ export function Been({ joints, cloth, shade, rim, part }: {
   /** Only the thigh or the shin (they overlap at the knee), for a leg that moves about it. */
   part?: 'thigh' | 'shin';
 }) {
-  const [a, b] = dark(joints);
   const [, k, h] = joints;
   const hem = mix(h, k, 0.16);
   const t0 = part === 'shin' ? 0.44 : 0;
@@ -121,9 +119,9 @@ export function Been({ joints, cloth, shade, rim, part }: {
   return (
     <>
       <path d={tube(joints, LEG, { round: part !== 'shin', calf: 0.9, t0, t1 })} fill={cloth} stroke={rim} strokeWidth={rim ? 1.4 : undefined} paintOrder="stroke" />
-      <path d={tube(joints, LEG, { from: a, to: b, t0: part === 'shin' ? t0 : 0.1, t1 })} fill={shade} opacity=".7" />
+      {rand(joints, LEG, shade, part === 'shin' ? t0 : 0.06, t1, 0.75)}
       {part !== 'shin' && crease(joints, 8.6, shade)}
-      {part !== 'thigh' && fold(`M${r1(hem[0] - 2.8)} ${r1(hem[1] + 0.8)}Q${r1(hem[0])} ${r1(hem[1] + 2)} ${r1(hem[0] + 2.2)} ${r1(hem[1] + 0.4)}`, shade)}
+      {part !== 'thigh' && <path className="pic-fine" d={plooi([hem[0] - 3.2, hem[1] + 0.6], [hem[0] + 2.4, hem[1] - 0.6], 1.5, 0.9) + plooi([hem[0] + 3, hem[1] - 2.6], [hem[0] - 1.6, hem[1] - 3.4], 1.3, -0.7)} fill={shade} opacity=".8" />}
     </>
   );
 }
@@ -242,7 +240,7 @@ export function Romp({ who, own, top, shade, sway = 0, side = false, shirt = PAL
         </>
       )}
       {/* Folds: from the armpits, and where the cloth gathers at the waist; not over the tape of a vest */}
-      {!(own && (who === 'bram' || who === 'jada')) && fold(`M${R(-s + 1.6)} -66.4Q${R(-s + 3.4)} -65 ${R(-s + 5)} -65M${R(-w + 0.6)} -56.6Q${R(-w + 2.4)} -57.8 ${R(-w + 4)} -57.6M${R(-w + 0.6)} -49Q${R(-w + 3)} -50.6 ${R(-w + 4.6)} -50.4`, shade)}
+      <path className="pic-fine" d={plooi([-w - 0.1, -48.4], [-1.5, -50.6], 1.6, -0.6) + plooi([w + belly - 0.4, -49], [1.6, -47.4], 1.4, 0.7) + (own && (who === 'bram' || who === 'jada') ? '' : plooi([-s + 1.2, -66.8], [-1, -61.6], 1.8, 0.8) + plooi([s - 1.4, -66.6], [2.6, -59.6], 1.7, -0.8) + plooi([-w + 0.2, -56.8], [0, -56.4], 1.5, -1) + plooi([w + belly - 0.2, -55.4], [2, -53.6], 1.4, 0.8))} fill={shade} opacity=".62" />
     </>
   );
 }
@@ -266,6 +264,14 @@ export function Armsgat({ near, far, top, shade, strap }: { near: boolean; far: 
     </>
   );
 }
+
+/** Side-on, the clothes lie over the top of the near sleeve: the shoulder is part of the body, no ball on the chest. In the torso's units. */
+export const Schouder = ({ top, shade }: { top: string; shade: string }) => (
+  <>
+    <path d="M-10.8 -69.4C-11 -73 -9.4 -75.2 -6 -76L-1.6 -77.2L.8 -73.4C-2.6 -74.6 -8 -73.6 -10.8 -69.4Z" fill={top} className="pic-stil" />
+    <path className="pic-fine" d="M-10.6 -69.6C-8 -73.6 -2.8 -74.6 .7 -73.5" fill="none" stroke={shade} strokeWidth=".8" strokeLinecap="round" />
+  </>
+);
 
 export const skinOf = (who: CharacterId | 'stranger') => SKIN[who === 'stranger' ? 'henk' : who];
 /**

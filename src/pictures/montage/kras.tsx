@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL, Shade, Shine } from '../kit';
 
@@ -16,7 +17,7 @@ export default {
     );
     return (
       <g strokeLinejoin="round">
-        <path d="M10 104L94 104L104 96L20 96Z" fill="#000" opacity="0.14" />
+        <Slag d="M10 104L94 104L104 96L20 96Z" />
         {/* The panel: its thin edge (right and bottom), then the painted face */}
         <path d="M12 100L94 100L101 94L101 24L94 30Z" fill={PAL.blueShade} />
         <Shade color={PAL.blueShade} opacity={0.5} at={[96, 70, 12, 46]}>

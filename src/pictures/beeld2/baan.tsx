@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, PAL, Shade } from '../kit';
+import { PAL, Shade } from '../kit';
+import { Bubble } from '../kitMeer';
 import { HardHat } from '../gear';
 import { Bust } from '../bust';
 
@@ -25,7 +26,7 @@ export default {
   // meaning; "zoeken" of the same lesson is the magnifying glass.
   'w.baan': () => (
     <g>
-      <Bubble x={58} y={10} w={54} h={50} tail="left">
+      <Bubble x={58} y={10} w={54} h={50} naar={[51.7, 76, 68]} zak={5}>
         <JobCard x={67} y={15} s={1.28} />
       </Bubble>
       <Bust who="jada" x={38} y={122} scale={0.76} emotion="proud" bold />

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Motion, Move, PAL, Shine, r1 } from '../kit';
+import { Motion, Ground, Move, PAL, Shine, r1 } from '../kit';
 
 /** The dial: the centre of its half-round face and the radius of its coloured scale. */
 const CX = 60;

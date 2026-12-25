@@ -12,7 +12,7 @@ export default {
       <path d="M66 10A13 13 0 1 0 74 34A10 10 0 1 1 66 10Z" fill={PAL.yellow} />
       <g transform="translate(-12 -21) scale(1.2)">
         <Bust who="henk" x={88} y={104} scale={0.56} expr="pleased" talk flip bold />
-        <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 32.1, y: 90.3, rotate: 52, scale: 0.4, elbow: [48, 103], under: (
+        <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 32.1, y: 90.3, rotate: 52, scale: 0.4, elbow: [48, 103], keep: true, hold: (
 <>
         {/* The child's drawing on the table */}
         <g transform="rotate(-4 60 82) translate(6 14.4) scale(0.9)">

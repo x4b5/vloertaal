@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, ExclaimMark, Ground, PAL } from '../kit';
+import { Arrow, ExclaimMark } from '../kitMeer';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 import { Forklift } from '../gear';
 

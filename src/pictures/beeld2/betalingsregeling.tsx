@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, PAL } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { PAL } from '../kit';
 import { Coin, CoinStack, MonthSheet } from './lening';
 
 /** The month sheet of "per maand" at half size, with one coin on it. */

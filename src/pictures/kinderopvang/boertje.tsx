@@ -1,5 +1,6 @@
+import { KindArm } from '../kindarm';
 import type { JSX } from 'react';
-import { Move, PAL, SKIN, Shade, limb } from '../kit';
+import { Move, PAL, SKIN } from '../kit';
 import { ChildHead } from '../child';
 import { Bust } from '../bust';
 
@@ -15,26 +16,19 @@ export default {
           its arm over her shoulder, then its head with the eyes shut and the mouth round */}
       <Bust who="amina" x={46} y={128} scale={0.84} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 95, y: 104, rotate: -66, scale: 0.5, elbow: [108, 120], move: { kind: 'fast', turn: 14 }, under: (
         <g transform="translate(-6 6)">
-          <Shade color={PAL.sky} opacity={0.55} at={[98, 92, 7, 26]}>
-            <path d="M73.4 80Q73.8 73.4 80 72.8H88Q94.2 73.4 94.6 80L95.8 106Q96 112 90 112H78.2Q72.2 112 72.4 106Z" fill={PAL.ice} />
-          </Shade>
-          <path d={limb([76, 80], [68.6, 84], 5.4, 4.6)} fill={PAL.ice} />
-          <path d={limb([68.6, 84], [65.6, 85.2], 4.2, 3.8)} fill={SKIN.bram[0]} />
-          <ChildHead x={84} y={76} s={0.52} age="baby" hair="baby" tone="brown" skin={SKIN.bram} emotion="rest" mouth="o" bold />
+          {/* The little body leans on her: the round back, the nappy under the romper, the legs pulled up */}
+          <path d="M92 100Q101 101 103.500 107Q104 112 98.500 113.500Q92 114 88 110Z" fill={PAL.blueLight} />
+          <path d="M103 107.500Q108.500 106.500 109.500 111.500Q109 115.500 104 115Q100 114.500 100 111Z" fill={PAL.white} />
+          <path d="M76 77Q81 72.500 88.500 74Q95.500 78 98 88Q101.500 98 98.500 107Q94 115.500 83 115Q73.500 114 71.500 105Q70 88 76 77Z" fill={PAL.ice} />
+          <path d="M95 82Q99.500 92 97.500 104Q94 113 84 114.600Q94.500 115 98.500 107Q101.500 98 98 88Q96.500 84 95 82Z" fill={PAL.sky} opacity=".5" />
+          <path className="pic-fine" d="M74 101Q84 106 97.500 101M80 79Q82 84 79 89" fill="none" stroke={PAL.sky} strokeWidth="1.1" opacity=".7" />
+          <KindArm van={[79, 82]} elleboog={[70, 87]} pols={[63, 83]} w={6.4} shirt={[PAL.ice, PAL.blueLight]} skin={SKIN.bram} />
+          <ChildHead x={83} y={78} s={0.52} age="baby" hair="baby" tone="brown" skin={SKIN.bram} emotion="rest" mouth="o" bold />
         </g>
       ) }]} />
       {/* The burp */}
       <Move kind="show">
-        <g fill={PAL.ice}>
-          <circle cx="93.4" cy="72" r="3.2" />
-          <circle cx="99.4" cy="62" r="4.4" />
-          <circle cx="97.4" cy="48.6" r="5.6" />
-        </g>
-        <g fill="none" stroke={PAL.sky} strokeWidth="1.6">
-          <circle cx="93.4" cy="72" r="3.2" />
-          <circle cx="99.4" cy="62" r="4.4" />
-          <circle cx="97.4" cy="48.6" r="5.6" />
-        </g>
+        <path d="M99 74Q104 71 108 74M101 66Q107 61 113 65M99 58Q103 51 110 53" fill="none" stroke={PAL.sky} strokeWidth="3" />
       </Move>
     </g>
   ),

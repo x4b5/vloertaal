@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Arrow, PAL, r1 } from '../kit';
+import { Arrow } from '../kitMeer';
+import { PAL, r1 } from '../kit';
 
 /** The tick marks round the speedometer: from the bottom left round over the top to the bottom right. */
 const ticks = Array.from({ length: 9 }, (_, i) => {

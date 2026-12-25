@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine, limb } from '../kit';
 
@@ -58,7 +59,7 @@ export default {
         {edge.slice(0, -1).map((x, i) => (
           <path key={x} d={`M60 16L${x} 42H${x + 12}Z`} fill={i % 2 ? PAL.paper : PAL.red} />
         ))}
-        <path d="M60 16L84 42H108Z" fill="#000" opacity=".12" />
+        <Slag d="M60 16L84 42H108Z" />
         {edge.slice(0, -1).map((x, i) => (
           <path key={x} d={`M${x} 41.6H${x + 12}V44A6 5 0 0 1 ${x} 44Z`} fill={i % 2 ? PAL.red : PAL.paperShade} />
         ))}

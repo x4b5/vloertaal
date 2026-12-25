@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildHead } from '../child';
-import { CurveArrow, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
 import { stukken } from '../echt/textiel';
 
 /** A sneaker from the side, toe right, its heel at (x, y) on the floor; `c` is the upper [colour, shade]. */

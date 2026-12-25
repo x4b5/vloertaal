@@ -1,9 +1,18 @@
+import { tapStraal } from './echt/werkplaats';
+import { kanHalf } from './echt/werkplaats';
+import { kraantje } from './echt/werkplaats';
+import { kanVol } from './echt/werkplaats';
+import { deurKier } from './echt/ruimtes';
+import { deurOpen } from './echt/ruimtes';
+import { deuropening } from './echt/ruimtes';
+import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Pose } from './poses';
-import { Arrow, Box, CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Arrow, CurveArrow } from './kitMeer';
+import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -55,42 +64,6 @@ function Table({ y = 94 }: { y?: number }) {
       <rect x="6" y={y + 6} width="108" height="5" rx="1.2" fill={PAL.cardDark} />
       <rect x="6" y={y} width="108" height="8" rx="1.4" fill={PAL.wood} />
       <path d={`M10 ${y + 2.4}H70`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A clear jug standing on the floor (x 30-86, y 46-104), water up to `level` (a y). */
-function Jug({ level, rise }: { level: number; rise?: boolean }) {
-  return (
-    <g>
-      <Ground cx={58} cy={105} rx={34} ry={4} />
-      {/* The ear */}
-      <path d="M84 60H96Q102 60 102 66V82Q102 88 96 88H84" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={0.5} at={[90, 76, 10, 40]}>
-        <path d="M28 46H88L84 99Q84 104 78 104H38Q32 104 32 99Z" fill={PAL.mist} />
-      </Shade>
-      <path d={`M33.6 52H82.4L79.4 97Q79.2 99.500 77 99.500H39Q36.800 99.500 36.600 97Z`} fill={PAL.white} />
-      {(() => {
-        const water = (
-          <g>
-            <path d={`M${33.6 + (level - 52) * 0.067} ${level}H${82.4 - (level - 52) * 0.067}L79.400 97Q79.200 99.500 77 99.500H39Q36.800 99.500 36.600 97Z`} fill={PAL.sky} />
-            <rect x={35 + (level - 52) * 0.067} y={level} width={46 - (level - 52) * 0.134} height="4" rx="2" fill={PAL.ice} />
-          </g>
-        );
-        return rise ? <Move kind="sag" grow={0.25}>{water}</Move> : water;
-      })()}
-      <Shine d="M40 60V90" width={3} opacity={0.6} />
-    </g>
-  );
-}
-
-/** A door post with a bright doorway (x 44-102, y 34-106), for the door of "opendoen" and "dichtdoen". */
-function Doorway() {
-  return (
-    <g>
-      <Ground cx={66} cy={106} rx={46} ry={3.5} />
-      <rect x="44" y="34" width="58" height="72" rx="3" fill={PAL.slate} />
-      <rect x="50" y="40" width="46" height="66" fill={PAL.yellowShine} />
     </g>
   );
 }
@@ -185,10 +158,9 @@ export default {
   'w.vasthouden': () => (
     <g>
       <Box x={36} y={42} w={44} h={44} depth={12} />
-      {/* Two flat hands seen from the side (5 December 2026, pose "side"), the palms tight on the
-          sides of the box, the arms from below */}
-      <Hand pose="side" x={31} y={90} rotate={6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
-      <Hand pose="side" x={97} y={84} rotate={-6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} mirror />
+      {/* The hands round the two sides of the box (pose "rand"), the palms tight on them, the arms from below */}
+      <Hand pose="rand" mirror x={33.6} y={93} rotate={10} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
+      <Hand pose="rand" x={91} y={89} rotate={-10} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
       <path d="M10 60L17 64M110 54L103 58M22 34L30 26M98 34L90 26" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
     </g>
   ),
@@ -243,16 +215,8 @@ export default {
   // Once and slowly (a door opens: it happens once).
   'w.opendoen': () => (
     <g>
-      <Doorway />
-      <g transform="translate(100 0) scale(-1 1)">
-        <Move kind="grow" grow={-1.25} once>
-          <g transform="translate(100 0) scale(-1 1)">
-            <path d="M50 40L20 30V114L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
-            <path d="M26 32L20 30V114L26 112.400Z" fill={PAL.greenShade} />
-            <rect x="24" y="68" width="22" height="6" rx="1.2" fill={PAL.yellow} />
-          </g>
-        </Move>
-      </g>
+      {deuropening()}
+      <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
       {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
       <Hand pose="grip" x={35} y={81.8} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} arm={52} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
@@ -265,12 +229,8 @@ export default {
   // Once and slowly (a door closes: it happens once).
   'w.dichtdoen': () => (
     <g>
-      <Doorway />
-      <Move kind="grow" grow={-0.8} once>
-        <path d="M50 40L88 36V110L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M80 36.800L88 36V110L80 109.200Z" fill={PAL.greenShade} />
-        <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
-      </Move>
+      {deuropening()}
+      <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
       {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
       <HandRug x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
@@ -362,19 +322,9 @@ export default {
   'w.trekken': () => (
     <g>
       <Move kind="slow" dx={24}>
-      <Ground cx={84} cy={106} rx={30} ry={3.5} />
-      <path d="M66 70H38" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M38 50V90" stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
+      {bolderkar()}
       {/* The fist round the handle (5 December 2026, pose "grip"), the thumb over it */}
       <Hand pose="grip" x={24.5} y={70} rotate={90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
-      <circle cx="74" cy="99" r="7.500" fill={PAL.slate} />
-      <circle cx="100" cy="99" r="7.500" fill={PAL.slate} />
-      <circle cx="74" cy="99" r="2.600" fill={PAL.mist} />
-      <circle cx="100" cy="99" r="2.600" fill={PAL.mist} />
-      <Shade color={PAL.blueShade} opacity={1} at={[110, 74, 12, 30]}>
-        <rect x="62" y="52" width="48" height="42" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="62" y="52" width="48" height="6" rx="1.4" fill={PAL.blueLight} />
       </Move>
       <Arrow from={[84, 26]} to={[16, 26]} color={PAL.sky} />
     </g>
@@ -384,12 +334,12 @@ export default {
   // intro card the water rises in the jug.
   'w.vullen': () => (
     <g>
-      <Jug level={76} rise />
-      <rect x="54" y="30" width="8" height="48" rx="4" fill={PAL.ice} />
-      <path d="M8 18H50Q58 18 58 26V30" fill="none" stroke={PAL.steel} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="24" y="4" width="20" height="7" rx="3.500" fill={PAL.red} />
-      <rect x="31" y="9" width="6" height="7" fill={PAL.slate} />
-      <Arrow from={[110, 98]} to={[110, 60]} color={PAL.sky} width={7} head={12} />
+      <g transform="translate(0 8)">
+        {kraantje()}
+        <g transform="translate(14 36) scale(.68)">{kanHalf()}</g>
+        <g transform="translate(0 0)">{tapStraal()}</g>
+      </g>
+      <Move kind="sag" grow={0.2}><Arrow from={[109, 98]} to={[109, 60]} color={PAL.sky} width={7} head={12} /></Move>
     </g>
   ),
 
@@ -429,7 +379,6 @@ export default {
     </g>
   ),
 
-
   // "schoonmaken": to clean — a hand wipes a worktop with a yellow sponge: clean and shining
   // where it has been, spots where it has not. On the intro card the sponge wipes from the left
   // to where it is drawn, the clean strip growing behind it, then the sparkles.
@@ -459,8 +408,7 @@ export default {
   // "vol": full — the jug of "vullen": the water is at the brim, the tap is gone.
   'w.vol': () => (
     <g>
-      <Jug level={54} />
-      <path d="M22 40L28 46M58 30V38M94 40L88 46" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
+      {kanVol()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

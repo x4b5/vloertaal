@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, Ground, PAL, Shine } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 /** A wine glass standing on the table at (x, y): its foot at y. */
 const glass = (x: number, y: number) => (

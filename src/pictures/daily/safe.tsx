@@ -1,8 +1,11 @@
+import { openHuisGroen } from '../echt/gebouwen';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { ChildBust } from '../child';
-import { Bubble, Dots, Ground, PAL, SKIN } from '../kit';
+import { Dots } from '../kitMeer';
+import { Ground, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 import { WritingHand } from '../handwerk';
 import { Desk, Sheet } from './parts';
 
@@ -38,7 +41,7 @@ export default {
   // mother and makes notes; her worry is in the bubble.
   'w.maatschappelijkwerker': () => (
     <g strokeLinecap="round">
-      <Bubble x={12} y={10} w={46} h={28} tail="left"><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
+      <Bubble x={12} y={10} w={46} h={28} naar={[43, 67.8, 48]}><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
       <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
       <Bust who="henk" x={88} y={102} scale={0.58} expr="pleased" flip bold />
       <Desk y={92} color={PAL.card} shade={PAL.cardShade} />
@@ -49,12 +52,10 @@ export default {
   // "de opvang": the shelter (memory picture) — a mother and her child safe under a big roof, a bed ready.
   'w.opvang': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M16 50V106H104V50L60 18Z" fill={PAL.yellowShine} />
-      <path d="M8 52L60 13L112 52" fill="none" stroke={PAL.ok} strokeWidth="9" />
+      {openHuisGroen()}
       <Bust who="amina" x={42} y={106} scale={0.48} expr="pleased" bold />
       <ChildBust x={66} y={106} scale={0.4} skin={SKIN.amina} hair="bob" tone="dark" lash shirt={[PAL.orange, PAL.orangeShade]} expr="pleased" bold />
       <path d="M80 72V106M80 98H102" stroke={PAL.woodShade} strokeWidth="4" /><rect x="82" y="86" width="21" height="11" rx="2" fill={PAL.sky} /><rect x="82" y="80" width="11" height="8" rx="2.4" fill={PAL.white} />
-      <path d="M12 106H108" stroke={PAL.ok} strokeWidth="5" />
     </g>
   ),
 
@@ -85,9 +86,9 @@ export default {
   'w.steunen': () => (
     <g>
       {/* Her arm round him: behind his back, the fingers on the far shoulder */}
-      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, scale: 0.4, mirror: true, elbow: [50, 100] }]} />
+      <Bust who="jada" x={86} y={116} scale={0.68} expr="pleased" flip bold reach={[{ side: 'l', pose: 'side', x: 30, y: 98, ownHand: <g />, elbow: [50, 100] }]} />
       <Bust who="bram" x={39} y={116} scale={0.72} emotion="sad" bold tilt={6} />
-      <Fingers x={16.6} y={94.6} turn={-24} skin={SKIN.jada} />
+      <Fingers x={16.6} y={94.6} turn={-24} s={0.86} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

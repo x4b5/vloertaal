@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { BedBust, BedHead, Lap } from '../bed';
-import { Calendar, PAL } from '../kit';
+import { Calendar } from '../kitMeer';
+import { PAL } from '../kit';
 
 /** A blue tick drawn over a calendar cell. */
 function DayTick({ x, y }: { x: number; y: number }) {

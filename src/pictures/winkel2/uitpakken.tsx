@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
-import { Arrow, Box, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Box, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
 
 export default {
   // "uitpakken": to unpack — an open cardboard box, a hand lifting a red tin up out of it (more tins

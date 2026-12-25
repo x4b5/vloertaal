@@ -1,8 +1,11 @@
+import { afwas } from './echt/allerlei';
+import { glas } from './echt/dagelijks';
+import { bestek } from './echt/dagelijks';
 import { heet } from './echt/werkvloer';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { terras, tafel } from './echt/magazijn';
 
 /**
@@ -74,14 +77,6 @@ function Glass({ cx, base, w = 22, h = 34, drink }: { cx: number; base: number; 
   );
 }
 
-/** A round foam bubble of the suds. */
-const sud = (x: number, y: number, r: number, key: number) => (
-  <g key={key}>
-    <circle cx={x + 1} cy={y + 1.4} r={r} fill={PAL.ice} />
-    <circle cx={x} cy={y} r={r} fill={TINT} />
-  </g>
-);
-
 /** The chef's jacket over a bust's shoulders (in the bust's own box), with an open V at the neck. */
 const JACKET = 'M25 134L26.5 109Q28.5 96.5 42 93.5H47L60 111L73 93.5H78Q91.5 96.5 93.5 109L95 134Z';
 
@@ -89,25 +84,7 @@ export default {
   // "de afwas": the washing-up — a steel sink with plates and a blue cup standing in the suds
   'w.afwas': () => (
     <g>
-      {/* The tap */}
-      <path d="M102 58V30Q102 18 90 18H84V26" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      {/* What stands in the sink */}
-      <PlateUp cx={30} cy={42} ry={22} rx={7} rot={-10} />
-      <PlateUp cx={44} cy={42} ry={22} rx={7} rot={-10} />
-      <PlateUp cx={58} cy={42} ry={22} rx={7} rot={-10} />
-      <path d="M86 44H96Q101 44 101 50Q101 56 96 56H86" fill="none" stroke={PAL.blueShade} strokeWidth="4.5" />
-      <rect x="66" y="36" width="24" height="28" rx="4" fill={PAL.blue} />
-      <rect x="66" y="36" width="24" height="6" rx="3" fill={PAL.blueLight} />
-      {/* The sink */}
-      <Shade color={PAL.steel} opacity={0.75} at={[112, 84, 28, 40]}>
-        <path d="M12 62H108L101 98Q100 104 94 104H26Q20 104 19 98Z" fill={PAL.mist} />
-      </Shade>
-      <rect x="8" y="58" width="104" height="9" rx="4.5" fill={PAL.steel} />
-      <Shine d="M24 76L27 92" width={3.4} opacity={0.7} />
-      {/* Suds along the rim */}
-      {[[18, 56, 7], [30, 59, 8], [44, 55, 9], [58, 59, 8], [70, 56, 7], [82, 59, 8], [94, 57, 6]].map(([x, y, r], i) => sud(x, y, r, i))}
-      {sud(14, 30, 4.5, 90)}
-      {sud(74, 20, 3.6, 91)}
+      {afwas()}
     </g>
   ),
 
@@ -146,47 +123,10 @@ export default {
   ),
 
   // "het glas": the glass — one tall empty drinking glass, light blue
-  'w.glas': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={26} ry={5} />
-      <Glass cx={60} base={104} w={56} h={86} />
-      <path d="M40.5 92H79.5V98Q79.5 104 73 104H47Q40.5 104 40.5 98Z" fill={PAL.blueLight} />
-    </g>
-  ),
+  'w.glas': glas,
 
   // "het bestek": the cutlery — a fork, a knife and a spoon side by side, all steel
-  'w.bestek': () => (
-    <g>
-      {/* Fork */}
-      <Shade color={PAL.slate} opacity={0.4} at={[44, 60, 11, 60]}>
-        <g fill={PAL.steel}>
-          <rect x="18" y="14" width="5.6" height="34" rx="2.8" />
-          <rect x="26.2" y="14" width="5.6" height="34" rx="2.8" />
-          <rect x="34.4" y="14" width="5.6" height="34" rx="2.8" />
-          <path d="M18 38H40V44Q40 56 29 56Q18 56 18 44Z" />
-          <rect x="25" y="50" width="8" height="56" rx="4" />
-        </g>
-      </Shade>
-      {/* Knife */}
-      <Shade color={PAL.slate} opacity={0.4} at={[72, 60, 10, 60]}>
-        <g fill={PAL.steel}>
-          <path d="M54 62V20Q54 14 58 14Q68 22 68 48V62Z" />
-          <rect x="55" y="58" width="11" height="48" rx="5" />
-        </g>
-      </Shade>
-      <path d="M55 61H67" stroke={PAL.slate} strokeWidth="2.4" strokeLinecap="round" opacity=".5" />
-      <Shine d="M56.5 24V50" width={2.6} opacity={0.55} />
-      <Shine d="M20.8 18V40" width={2.2} opacity={0.5} />
-      {/* Spoon */}
-      <Shade color={PAL.slate} opacity={0.4} at={[104, 60, 11, 60]}>
-        <g fill={PAL.steel}>
-          <ellipse cx="90" cy="33" rx="12.5" ry="19" />
-          <rect x="86" y="46" width="8" height="60" rx="4" />
-        </g>
-      </Shade>
-      <ellipse cx="88.5" cy="32" rx="6.5" ry="12" fill={PAL.mist} opacity=".9" />
-    </g>
-  ),
+  'w.bestek': bestek,
 
   // "afdrogen": to dry with a cloth — a hand rubs a red tea towel over a plate; it shines. On the
   // intro card the hand rubs the towel over the plate, out and back, then the sparkles.

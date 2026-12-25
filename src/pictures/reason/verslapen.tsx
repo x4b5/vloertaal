@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Ground, PAL, Shine, Clock } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 export default {
   // "zich verslapen": to oversleep — Jada still asleep in bed, her head on the pillow, the blanket

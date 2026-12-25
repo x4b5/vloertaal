@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, PAL, Shine } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL, Shine } from '../kit';
 
 export default {
   // "de werkvergunning": the permit to work for dangerous work — a form on a brown clipboard with a steel

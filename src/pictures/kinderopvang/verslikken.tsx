@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, Move, PAL, SKIN } from '../kit';
+import { Motion, Hand, Move, PAL, SKIN } from '../kit';
 import { ChildBust } from '../child';
 
 export default {

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Move, PAL, Shade, Shine } from '../kit';
+import { CurveArrow } from '../kitMeer';
+import { Ground, Move, PAL, Shade, Shine } from '../kit';
 
 /** A loose bolt lying at (x, y): a hex head and a short threaded shank. */
 const bolt = (x: number, y: number, a: number) => (

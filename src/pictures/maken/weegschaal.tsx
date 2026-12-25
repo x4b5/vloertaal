@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Move, PAL, Shine, r1 } from '../kit';
 
@@ -55,7 +56,7 @@ export default {
     return (
       <g>
         {/* Shadow on the ground, under the footprint */}
-        <path d={quad(iso(-3, -2, 0), iso(PW + 3, -2, 0), iso(PW + 3, PD + 2, 0), iso(-3, PD + 2, 0))} fill="#000" opacity="0.14" />
+        <Slag d={quad(iso(-3, -2, 0), iso(PW + 3, -2, 0), iso(PW + 3, PD + 2, 0), iso(-3, PD + 2, 0))} />
         {/* Four dark feet (the back two hidden), the blue base, the steel plate */}
         <Block u={5} v={3} z={0} w={8} d={6} h={4} top={PAL.slate} front={PAL.slateDark} side={PAL.slateDark} />
         <Block u={PW - 13} v={3} z={0} w={8} d={6} h={4} top={PAL.slate} front={PAL.slateDark} side={PAL.slateDark} />

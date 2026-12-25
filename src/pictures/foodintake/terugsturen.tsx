@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Box, Cross, CurveArrow, Ground, PAL } from '../kit';
+import { Cross, CurveArrow } from '../kitMeer';
+import { Box, Ground, PAL } from '../kit';
 import { Koelauto } from '../echt/voertuigen';
 
 export default {

@@ -1,6 +1,9 @@
+import { kanLiter } from './echt/werkplaats';
+import { rolmaat } from './echt/dagelijks';
 import { cent } from './echt/klein';
 import type { JSX } from 'react';
-import { Arrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow } from './kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 
 /**
@@ -140,6 +143,7 @@ export default {
       </Move>
       {/* The card in the hand */}
       <Move kind="from" dx={-22} dy={10}>
+      <Hand pose="pinch" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-18 32 44)">
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blueShade} transform="translate(2 2.5)" />
         <rect x="12" y="32" width="40" height="26" rx="4" fill={PAL.blue} />
@@ -147,7 +151,7 @@ export default {
         <path d="M18 53H42" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
       </g>
       {/* The card between finger and thumb (the kit's pinching hand, 5 December 2026) */}
-      <Hand pose="pinch" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="knijp" x={31.7} y={85.8} rotate={-18} scale={0.8} skin={SKIN.henk} />
       </Move>
     </g>
   ),
@@ -249,49 +253,12 @@ export default {
   // "de liter": the litre — a see-through measuring jug, filled with water up to its top line.
   'w.liter': () => (
     <g>
-      <Ground cx={56} cy={106} rx={32} ry={4} />
-      {/* handle */}
-      <path d="M82 36H92Q100 36 100 46V70Q100 80 90 80H84" fill="none" stroke={PAL.mist} strokeWidth="7" strokeLinecap="round" />
-      {/* jug */}
-      <Shade color={PAL.paperShade} opacity={1} at={[90, 70, 10, 40]}>
-        <path d="M26 22H84L80 102Q80 106 76 106H34Q30 106 30 102L28 34Q22 30 20 24Z" fill="#e3f5ff" />
-      </Shade>
-      {/* water, up to the top line */}
-      <path d="M29.5 44H83L80 102Q80 106 76 106H34Q30 106 30 102Z" fill={PAL.blueLight} />
-      <path d="M72 44H83L80 102Q80 106 76 106H72Z" fill={PAL.blue} opacity=".55" />
-      <path d="M30 44H83" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      {/* the scale on the side */}
-      <path d="M36 44H48M36 59H43M36 74H48M36 89H43" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-      <path d="M36 30H48" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M33 50V86" width={3} opacity={0.5} />
+      {kanLiter()}
     </g>
   ),
 
   // "de meter": the metre — a yellow tape measure: the round case on the left, the tape pulled
   // out straight to the right (chunky black ticks, a steel hook at its end).
   // On the intro card: the tape is pulled out of its case (once: it is pulled out).
-  'w.meter': () => {
-    const ticks = Array.from({ length: 10 }, (_, i) => `M${54 + i * 5} 70V${i % 2 === 0 ? 80 : 76}`).join('');
-    return (
-      <g>
-        <Ground cx={60} cy={104} rx={48} ry={4} />
-        <Move kind="grow" grow={0.3} once>
-          {/* the tape */}
-          <rect x="44" y="72" width="64" height="17" rx="1.5" fill={PAL.yellowShade} />
-          <rect x="44" y="68" width="64" height="17" rx="1.5" fill={PAL.yellow} />
-          <path d={ticks} stroke={PAL.ink} strokeWidth="2.2" strokeLinecap="round" />
-          {/* the hook at its end */}
-          <rect x="104" y="64" width="6" height="24" rx="1.5" fill={PAL.steel} />
-        </Move>
-        {/* the case */}
-        <Shade color={PAL.yellowShade} opacity={1} at={[62, 66, 10, 40]}>
-          <path d="M12 50Q12 34 28 34H40Q56 34 56 50V88Q56 100 44 100H24Q12 100 12 88Z" fill={PAL.yellow} />
-        </Shade>
-        <circle cx="34" cy="64" r="13" fill={PAL.slate} />
-        <circle cx="34" cy="64" r="5" fill={PAL.steel} />
-        <rect x="18" y="88" width="34" height="8" rx="3" fill={PAL.slateDark} />
-        <Shine d="M17 56Q17 44 25 39" width={3.5} opacity={0.7} color={PAL.yellowShine} />
-      </g>
-    );
-  },
+  'w.meter': rolmaat,
 } as Record<string, () => JSX.Element>;

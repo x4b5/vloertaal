@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Clock, PAL, Shine } from '../kit';
+import { PAL, Shine } from '../kit';
+import { Clock } from '../kitMeer';
 
 /** A stack of `n` coins seen from the side, bottom centred on (cx, base). `ghost`: faded (gone). (The stack of "bruto" and "netto", group34.) */
 function CoinStack({ cx, base, n = 4, rx = 13, ghost = false }: { cx: number; base: number; n?: number; rx?: number; ghost?: boolean }) {

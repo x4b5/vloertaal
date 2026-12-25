@@ -1,5 +1,6 @@
-import { Arrow, Move, PAL } from '../kit';
-import { doos } from './achterkant';
+import { Arrow } from '../kitMeer';
+import { Move, PAL } from '../kit';
+import { doos } from './doos';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, rond, teken, tint } from './teken';
 

@@ -1,13 +1,14 @@
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
+import './bustArmen';
 import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
-import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
-export { BUST_HANG, type Reach } from './bustBody';
+export { type Reach } from './bustBody';
 
 /**
  * A cast member as a head-and-shoulders bust, exactly the cast's own head. (x, y) is the middle
@@ -157,6 +158,16 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const farUp = !side && isRaised(farS, farArm);
   const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} flip={!near} />;
   const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!far && !open} />;
+  // An arm beside the body comes out of a seam in the clothes, as on a bust: its round top does not lie on the chest
+  const naad = useId().replace(/[^a-zA-Z0-9_-]/g, '');
+  const inNaad = (kant: 1 | -1, [e]: [Pt, Pt], art: ReactNode) =>
+    side || kant * e[0] < 9.4 ? art : (
+      <>
+        <clipPath id={`${naad}${kant}`}><path d="M5.6 -90L6.4 -75C7.6 -71 7.4 -66 8.4 -61.4L6 -57L-14 -40V10H60V-90Z" transform={kant < 0 ? 'scale(-1 1)' : undefined} /></clipPath>
+        <g clipPath={`url(#${naad}${kant})`}>{art}</g>
+        <path className="pic-fine" d="M6.8 -74.4C7.6 -71 7.4 -66 8.3 -61.6" transform={kant < 0 ? 'scale(-1 1)' : undefined} fill="none" stroke={own === 'bram' || werk ? backSleeve : topShade} strokeWidth=".9" strokeLinecap="round" opacity=".8" />
+      </>
+    );
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';
   return (
@@ -189,9 +200,10 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           {head ?? (who === 'stranger' ? <VreemdeKop expr={expr} emotion={emotion} gaze={gaze} helm={werk} /> : <Kop who={who} expr={expr} gaze={gaze[0] || gaze[1] ? [gaze[0] * 0.6, gaze[1] * 0.8] : undefined} collar={!clothes} />)}
         </Hoofd>
       </g>
-      {!side && !farUp && farArt}
+      {!side && !farUp && inNaad(-1, farArm, farArt)}
       {children}
-      {!nearUp && nearArt}
+      {!nearUp && inNaad(1, nearArm, nearArt)}
+      {side && near && !clothes && <g transform={`rotate(${r1(lean)} 0 -50)`}><Schouder top={top} shade={topShade} /></g>}
       {strap && !side && !wear && (
         <g transform={`rotate(${r1(lean)} 0 -50)${hx ? ` translate(${r1(hx * 0.6)} 0)` : ''}`}>
           <Armsgat near={!nearUp && nearArm[0][0] > 8} far={!farUp && farArm[0][0] < -8} top={top} shade={topShade} strap={strap} />

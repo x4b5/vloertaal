@@ -1,6 +1,7 @@
 import type { JSX, ReactNode } from 'react';
 import { HandRug } from '../handrug';
-import { BUST_SLEEVE, Bubble, Motion, PAL, SKIN } from '../kit';
+import { Motion, BUST_SLEEVE, PAL, SKIN } from '../kit';
+import { Bubble } from '../kitMeer';
 
 const SCREEN = '#e3f5ff';
 

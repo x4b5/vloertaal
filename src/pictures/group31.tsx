@@ -1,5 +1,12 @@
+import { fabriek } from './echt/plekken';
+import { slagboom } from './echt/huishoud';
+import { hangslotOpen } from './echt/dagelijks';
+import { koffer } from './echt/dagelijks';
+import { gloeilamp } from './echt/dagelijks';
 import type { JSX } from 'react';
-import { Bubble, Dots, Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from './kit';
+import { Dots } from './kitMeer';
+import { Motion, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { kinderwagen } from './echt/magazijn';
 
@@ -89,19 +96,7 @@ export default {
   ),
 
   // "het hangslot": the padlock — closed, a keyhole in front (privacy: it stays shut)
-  'e.hangslot': () => (
-    <g>
-      <path d="M40 58V40Q40 18 60 18Q80 18 80 40V58" fill="none" stroke={PAL.steel} strokeWidth="10" strokeLinecap="round" />
-      <path d="M40 40Q40 24 52 20" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-      <rect x="26" y="56" width="68" height="52" rx="9" fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[96, 80, 14, 40]}>
-        <rect x="26" y="52" width="68" height="52" rx="9" fill={PAL.yellow} />
-      </Shade>
-      <circle cx="60" cy="73" r="7" fill={PAL.ink} />
-      <rect x="56.5" y="75" width="7" height="16" rx="2.5" fill={PAL.ink} />
-      <Shine d="M33 62H48" color={PAL.yellowShine} opacity={0.8} width={4} />
-    </g>
-  ),
+  'e.hangslot': hangslotOpen,
 
   // "geld kwijt": money that goes — two banknotes fly up out of an open hand
   'e.geldweg': () => (
@@ -117,19 +112,7 @@ export default {
   'e.kinderwagen': kinderwagen,
 
   // "de lamp": the light bulb — a yellow bulb that is on, light rays round it
-  'e.lamp': () => (
-    <g>
-      <Motion x={60} y={50} dir={-90} spread={180} n={5} len={7} gap={35} color={PAL.yellowShade} width={4} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[104, 54, 30, 50]}>
-        <path d="M60 22A28 28 0 0 1 78 71.4Q74 78 74 86H46Q46 78 42 71.4A28 28 0 0 1 60 22Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M54 82V64Q54 56 60 56Q66 56 66 64V82" fill="none" stroke={PAL.orangeShade} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="45" y="85" width="30" height="8" rx="2.5" fill={PAL.steel} />
-      <rect x="47" y="92" width="26" height="7" rx="2.5" fill={PAL.mist} />
-      <rect x="53" y="98" width="14" height="8" rx="3.5" fill={PAL.slate} />
-      <Shine d="M42 46Q44 34 54 29" color={PAL.yellowShine} opacity={0.85} width={4} />
-    </g>
-  ),
+  'e.lamp': gloeilamp,
 
   // "de zorgverzekering": health insurance — an umbrella held over a red cross: you are covered
   'e.zorgverzekering': () => (
@@ -148,20 +131,7 @@ export default {
   ),
 
   // "de koffer": the suitcase — a suitcase on wheels, with a handle and two straps
-  'e.koffer': () => (
-    <g>
-      <Ground cy={106} rx={38} />
-      <path d="M46 40V28Q46 22 52 22H68Q74 22 74 28V40" fill="none" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <circle cx="40" cy="102" r="5" fill={PAL.slate} />
-      <circle cx="80" cy="102" r="5" fill={PAL.slate} />
-      <Shade color={PAL.clayShade} opacity={1} at={[98, 70, 14, 40]}>
-        <rect x="22" y="38" width="76" height="62" rx="9" fill={PAL.clay} />
-      </Shade>
-      <rect x="36" y="38" width="7" height="62" fill={PAL.cardDark} />
-      <rect x="77" y="38" width="7" height="62" fill={PAL.cardDark} />
-      <Shine d="M28 48V64" opacity={0.5} width={4} />
-    </g>
-  ),
+  'e.koffer': koffer,
 
   // "het masker": the mask — a blank mask on a stick, held up by a hand: a fake face
   'e.masker': () => (
@@ -181,25 +151,7 @@ export default {
   ),
 
   // "de fabriek": the factory — a long hall with a saw-tooth roof, windows and a smoking chimney
-  'e.fabriek': () => (
-    <g>
-      <Ground cy={106} rx={50} />
-      <rect x="80" y="26" width="13" height="40" rx="2" fill={PAL.steel} />
-      <circle cx="90" cy="18" r="6" fill={PAL.mist} />
-      <circle cx="101" cy="14" r="4.5" fill={PAL.mist} />
-      <path d="M12 62V40L40 56V40L68 56V40L96 56V62Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="2" strokeLinejoin="round" />
-      <Shade color={PAL.clayShade} opacity={1} at={[110, 84, 14, 30]}>
-        <rect x="12" y="58" width="96" height="46" rx="2" fill={PAL.clay} />
-      </Shade>
-      <g fill={PAL.ice}>
-        <rect x="20" y="68" width="14" height="12" rx="2" />
-        <rect x="42" y="68" width="14" height="12" rx="2" />
-        <rect x="86" y="68" width="14" height="12" rx="2" />
-      </g>
-      <rect x="64" y="76" width="16" height="28" rx="2" fill={PAL.slate} />
-      <Shine d="M18 62H34" opacity={0.5} width={3} />
-    </g>
-  ),
+  'e.fabriek': fabriek,
 
   // "de staafgrafiek": the bar chart — four bars that go up, on two axes (the facts in numbers)
   'e.staafgrafiek': () => (
@@ -239,20 +191,5 @@ export default {
   ),
 
   // "de grens": the border — the barrier across the road, red and white, down: stop here
-  'e.grens': () => (
-    <g>
-      <Ground cy={106} rx={48} />
-      <rect x="98" y="56" width="6" height="48" rx="2" fill={PAL.steel} />
-      <rect x="16" y="40" width="18" height="64" rx="3" fill={PAL.navy} />
-      <rect x="28" y="40" width="6" height="64" rx="2" fill={PAL.navyShade} />
-      <rect x="20" y="50" width="88" height="14" rx="7" fill={PAL.paperShade} />
-      <rect x="20" y="46" width="88" height="14" rx="7" fill={PAL.red} />
-      <g fill={PAL.paper}>
-        <rect x="44" y="46" width="12" height="14" />
-        <rect x="68" y="46" width="12" height="14" />
-        <rect x="92" y="46" width="10" height="14" />
-      </g>
-      <circle cx="25" cy="53" r="5" fill={PAL.slateDark} />
-    </g>
-  ),
+  'e.grens': slagboom,
 } as Record<string, () => JSX.Element>;

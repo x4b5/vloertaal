@@ -1,6 +1,7 @@
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
-import { CurveArrow, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Tick, type Pt } from './kit';
+import { CurveArrow, Tick } from './kitMeer';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

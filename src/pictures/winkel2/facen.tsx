@@ -1,6 +1,7 @@
 import { HandRug } from '../handrug';
 import type { JSX } from 'react';
-import { Arrow, Move, PAL, SKIN, Shine } from '../kit';
+import { Arrow } from '../kitMeer';
+import { Move, PAL, SKIN, Shine } from '../kit';
 
 /** A juice carton standing with its bottom at (x, 96): right side, front, gable top, its label an orange with a leaf. */
 const carton = (x: number) => (

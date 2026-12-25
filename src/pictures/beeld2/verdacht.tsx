@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { ExclaimMark, PAL } from '../kit';
+import { ExclaimMark } from '../kitMeer';
+import { PAL } from '../kit';
 
 export default {
   // "verdacht": suspicious — an e-mail envelope on a fishing hook (the fishing of "de oplichter":

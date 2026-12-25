@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine, Sparkle, Tick } from '../kit';
+import { Tick } from '../kitMeer';
+import { Sparkle, Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 
 /** A balloon on a string; (x, y) is the middle of the balloon. */

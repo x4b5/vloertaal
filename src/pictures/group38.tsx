@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
-import { Box, CurveArrow, Ground, Motion, Move, PAL, Shade, Shine, Sparkle } from './kit';
+import { CurveArrow } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Move, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

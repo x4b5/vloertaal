@@ -1,5 +1,7 @@
 import type { JSX, ReactNode } from 'react';
-import { Bubble, Calendar, CurveArrow, HardHat, PAL, QuestionMark, Shade, Shine } from './kit';
+import { Calendar, CurveArrow } from './kitMeer';
+import { QuestionMark, PAL, Shade, Shine } from './kit';
+import { Bubble, HardHat } from './kitMeer';
 import { Bust } from './bust';
 import { Vest } from './gear';
 
@@ -82,7 +84,7 @@ export default {
     <g>
       <g transform="translate(-15 -28) scale(1.25)">
         <Bust who="henk" x={92} y={124} scale={0.56} flip bold />
-        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'pinch', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
+        <Bust who="bram" x={28} y={124} scale={0.56} talk bold reach={[{ side: 'r', pose: 'vel', x: 56, y: 104, rotate: 10, scale: 0.5, elbow: [52, 128], keep: true, hold: (
           <Sheet x={46} y={48} w={30} h={40} rot={6}>
             <rect x="51" y="53" width="20" height="16" rx="1.4" fill={PAL.white} />
             <rect x="51" y="53" width="20" height="5" rx="1.4" fill={PAL.green} />
@@ -92,8 +94,8 @@ export default {
           </Sheet>
         ) }]} />
       </g>
-      <g transform="translate(1 0) scale(0.85)">
-        <Bubble x={6} y={8} w={34} h={28} tail="left">
+      <g transform="translate(14 0) scale(0.85)">
+        <Bubble x={6} y={8} w={34} h={28} naar={[22.1, 99.4, 30.2]}>
           <QuestionMark x={23} y={22} size={22} color={PAL.sky} />
         </Bubble>
       </g>

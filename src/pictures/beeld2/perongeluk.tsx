@@ -39,7 +39,7 @@ export default {
         <ellipse cx="66" cy="76" rx="2" ry="3" transform="rotate(30 66 76)" />
       </g>
       {/* Bram, startled, a hand to his cheek */}
-      <Bust who="bram" x={90} y={124} scale={0.62} emotion="afraid" bold arms="raised" />
+      <Bust who="bram" x={86} y={124} scale={0.58} emotion="afraid" bold arms="raised" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

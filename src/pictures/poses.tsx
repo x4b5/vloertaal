@@ -1,10 +1,10 @@
-import type { ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import { Kop, type Gevoel } from './leven/kop';
 import { CAST_SIZE } from './bustBody';
-import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
-import { PAL, SKIN, r1, type Pt } from './kit';
+import { Arm, Armsgat, Been, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Hand, PAL, SKIN, r1, type Pt } from './kit';
 
 /*
  * A cast member in a pose that the kit's `Figure` (./bust.tsx) cannot stand in: sitting, getting up,
@@ -55,6 +55,8 @@ export type PoseProps = {
   farArm?: PoseLimb;
   /** Off: the near arm ends at the cuff, for hands drawn there (`Greep`). */
   hand?: boolean;
+  /** Both hands open, the fingers spread (someone who falls). */
+  open?: boolean;
   /** The shoes' turn about the ankle, in degrees (+ toe down). */
   nearFoot?: number;
   farFoot?: number;
@@ -83,7 +85,7 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, open = false }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
@@ -97,14 +99,19 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
 
   const bare = who === 'jada' && !clothes;
   const arm = (joints: PoseLimb, far: boolean, back = far && side) => (
+    <>
+    {open && <Hand x={joints[1][0]} y={joints[1][1]} rotate={(Math.atan2(joints[1][1] - joints[0][1], joints[1][0] - joints[0][0]) * 180) / Math.PI + 90} scale={0.23} skin={[skin, skinShade]} mirror={far} />}
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={far || hand} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={!open && (far || hand)} grip={!!(far ? farArm : nearArm)} flip={!far && !nearArm} />
+    </>
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
   // People keep their head level: it turns back against the lean.
+  const stand = `${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`;
+  const romp = <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>;
   const body = (
-    <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
-      <g transform={side ? `scale(${SIDE_ON} 1)` : undefined}><Romp who={who} own={!clothes} top={top} shade={topShade} sway={0.4} side={side} />{wear}</g>
+    <g transform={stand}>
+      {romp}
       <Hoofd tilt={tilt - Math.max(-14, Math.min(14, lean * 0.35))}>
         <Kop who={who} expr={expr} emotion={emotion} gaze={[gaze[0] * 0.6, gaze[1] * 0.8]} bare={bareHead} collar={!clothes} />
       </Hoofd>
@@ -137,6 +144,10 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot 
     nearShin: <Been joints={L} cloth={legs} shade={legsShade} part="shin" />,
     nearShoe: <Schoen at={near[1]} turn={nearFoot} />,
     body,
+    /** The torso again, for its hem over the top of a thigh in front. */
+    romp: <g transform={stand}>{romp}</g>,
+    /** The clothes over the top of the near sleeve, side-on. */
+    schouder: side && !clothes && <g transform={stand}><Schouder top={top} shade={topShade} /></g>,
     /** The edge of the clothes over the sleeves: draw it last. */
     armhole: !side && strap && (
       <g transform={`${lean ? `rotate(${r1(lean)}) ` : ''}translate(0 45)`}>
@@ -156,6 +167,7 @@ export function PoseFrame({ x, y, s = 1, left = false, children }: { x: number; 
 export function Pose(props: PoseProps) {
   const p = poseParts(props);
   const front = props.thighFront;
+  const zoom = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   return (
     <PoseFrame x={props.x} y={props.y} s={props.s} left={props.left}>
       {p.legRim}
@@ -168,8 +180,16 @@ export function Pose(props: PoseProps) {
       {p.body}
       {!p.side && !p.farUp && p.farArm}
       {front && p.nearThigh}
+      {front && (
+        <>
+          {/* The hem of the clothes lies over the hip, so the thigh comes out from under it */}
+          <clipPath id={zoom}><path d="M-22 -12L-3 -12C.6 -8 2 -3.6 1.4 3.4L-22 6Z" transform={props.lean ? `rotate(${r1(props.lean)})` : undefined} /></clipPath>
+          <g clipPath={`url(#${zoom})`}>{p.romp}</g>
+        </>
+      )}
       {props.children}
       {!p.nearUp && p.nearArm}
+      {p.schouder}
       {p.armhole}
     </PoseFrame>
   );

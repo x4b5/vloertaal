@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN, Shine } from '../kit';
+import { Motion, Hand, PAL, SKIN, Shine } from '../kit';
 import { Bust } from '../bust';
 import { gladheid } from '../echt/weg';
 

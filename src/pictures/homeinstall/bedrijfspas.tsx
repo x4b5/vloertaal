@@ -12,11 +12,11 @@ export default {
         who="bram" x={44} y={128} scale={0.66} expr="pleased"
         reach={[
           {
-            side: 'r', pose: 'pinch', x: 81, y: 101, rotate: 6, scale: 0.6, elbow: [94, 122],
+            side: 'r', pose: 'vel', x: 81, y: 101, rotate: 6, scale: 0.6, elbow: [94, 122],
             hold: (
               <g transform="translate(9 3)">
-                {/* The lanyard from his neck to the card */}
-                <path d="M31 100L56 80M37 100L60 80" stroke={PAL.sky} strokeWidth="2.6" />
+                {/* The lanyard's loop hangs down behind the card */}
+                <path d="M69 48C60 34 49 41 51 56C52.6 68 55 80 60 88C63 92 66 88 65 80" fill="none" stroke={PAL.sky} strokeWidth="2.6" />
                 <rect x="58" y="50" width="46" height="32" rx="2" fill={PAL.paperShade} transform="translate(1.6 2)" />
                 <rect x="58" y="50" width="46" height="32" rx="2" fill={PAL.white} />
                 <rect x="66" y="47" width="10" height="5" rx="1" fill={PAL.steel} />
