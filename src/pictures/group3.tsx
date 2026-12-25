@@ -143,7 +143,7 @@ export default {
         <path d="M43 12H77L106 41V75L77 104H43L14 75V41Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
       </Shade>
       <path d="M45 18H75L100 43V73L75 98H45L20 73V43Z" fill="none" stroke={PAL.white} strokeWidth="3.4" strokeLinejoin="round" opacity=".9" />
-      <Hand pose="open" x={60} y={90} scale={1.12} skin={[PAL.white, PAL.paperShade]} />
+      <Hand pose="stop" x={60} y={90} scale={1.12} skin={[PAL.white, PAL.paperShade]} />
     </g>
   ),
 

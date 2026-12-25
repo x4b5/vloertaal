@@ -1,3 +1,4 @@
+import { MuntStapel } from '../echt/vast';
 import { verfMuur } from '../echt/bijdingen';
 import { burenBank, burenhuis } from '../echt/bijplekken';
 import type { JSX } from 'react';
@@ -112,9 +113,7 @@ export default {
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
       <House x={30} y={106} w={46} />
-      {[[62, 2], [82, 4], [102, 6]].map(([x, n]) => Array.from({ length: n }, (_, i) => (
-        <g key={`${x}${i}`}><rect x={x - 9} y={98 - i * 8} width="18" height="8" rx="3" fill={PAL.yellowShade} /><rect x={x - 9} y={97 - i * 8} width="18" height="5.6" rx="2.6" fill={PAL.yellow} /></g>
-      )))}
+      {[[63, 2], [83, 4.4], [103, 6.8]].map(([x, n]) => <MuntStapel key={x} cx={x} base={107} n={n} rx={9.5} />)}
       <Arrow from={[52, 66]} to={[104, 20]} color={PAL.red} width={7} head={14} />
     </g>
   ),

@@ -1,7 +1,8 @@
+import { MuntStapel } from '../echt/vast';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL } from '../kit';
-import { Coin, CoinStack, MonthSheet } from './lening';
+import { Coin, MonthSheet } from './lening';
 
 /** The month sheet of "per maand" at half size, with one coin on it. */
 const Month = ({ x, y }: { x: number; y: number }) => (
@@ -17,7 +18,7 @@ export default {
   // in small parts, one each month. A memory picture ('hook').
   'w.betalingsregeling': () => (
     <g>
-      <CoinStack cx={30} base={56} n={6} rx={17} />
+      <MuntStapel cx={30} base={56} n={6} rx={17} />
       <CurveArrow from={[56, 22]} to={[94, 52]} bend={-14} color={PAL.sky} width={6} head={10} />
       <Month x={10} y={66} />
       <Month x={44} y={66} />

@@ -84,7 +84,7 @@ export const batterij = teken('batterij', (p) => {
 });
 
 /** A gear from the front, turned a little: teeth with flanks, a web with holes, a hub with a keyway. `mist`: the tooth that is broken off. */
-function tandwiel(p: Teken, cx: number, cy: number, s: number, n: number, draai = 0, mist = -1): void {
+export function tandwiel(p: Teken, cx: number, cy: number, s: number, n: number, draai = 0, mist = -1): void {
   const omtrek = (dx: number, dy: number, groei = 0) => {
     let d = '';
     const stap = (2 * Math.PI) / n;

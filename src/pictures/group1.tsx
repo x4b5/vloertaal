@@ -98,7 +98,7 @@ export default {
   // "nee": a flat hand says stop, with a red cross.
   'w.nee': () => (
     <g>
-      <Hand pose="open" x={46} y={108} scale={1.3} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="stop" x={46} y={108} scale={1.3} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
       <Cross x={86} y={36} r={22} />
     </g>
   ),

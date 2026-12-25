@@ -25,6 +25,41 @@ export function Munt({ cx, cy, x = cx, y = cy, r = 8 }: { cx?: number; cy?: numb
   );
 }
 
+/**
+ * A stack of euro coins, bottom centred on (cx, base), as high as `n` steps: thin coins with a milled edge, not quite
+ * straight on each other, the top one with its face. `ghost`: faded (gone).
+ */
+export function MuntStapel({ cx, base, n = 4, rx = 13, step = 7, ghost = false }: { cx: number; base: number; n?: number; rx?: number; step?: number; ghost?: boolean }) {
+  const ry = r1(rx * 0.38);
+  const dik = Math.max(2.6, rx * 0.21);
+  const tal = Math.max(1, Math.round((n * step) / dik));
+  const bij = (i: number) => r1(cx + Math.sin(i * 2.3 + tal) * rx * 0.045);
+  const top = r1(base - ry - tal * dik);
+  return (
+    <g opacity={ghost ? 0.28 : 1}>
+      <linearGradient id="munt-rand">
+        <stop offset="0" stopColor="#a67c20" />
+        <stop offset=".2" stopColor="#f6dc8c" />
+        <stop offset=".45" stopColor="#c9a23a" />
+        <stop offset="1" stopColor="#6e5014" />
+      </linearGradient>
+      {Array.from({ length: tal }, (_, i) => {
+        const [x, y] = [bij(i), base - ry - i * dik];
+        const boog = (h: number) => `M${r1(x - rx)} ${r1(y - h)}A${rx} ${ry} 0 0 0 ${r1(x + rx)} ${r1(y - h)}`;
+        return (
+          <g key={i}>
+            <path d={`${boog(0)}V${r1(y - dik)}A${rx} ${ry} 0 0 1 ${r1(x - rx)} ${r1(y - dik)}Z`} fill="url(#munt-rand)" />
+            <path d={`M${r1(x - rx * 0.95)} ${r1(y - dik * 0.5 + ry * 0.31)}A${rx} ${ry} 0 0 0 ${r1(x + rx * 0.95)} ${r1(y - dik * 0.5 + ry * 0.31)}`} fill="none" stroke="#7d5c17" strokeWidth={r1(dik * 0.62)} strokeDasharray=".5 1.1" opacity=".55" />
+            <path d={boog(0)} fill="none" stroke="#4e380c" strokeWidth=".7" />
+            <path d={boog(dik * 0.92)} fill="none" stroke="#ffeeb8" strokeWidth=".6" opacity=".8" />
+          </g>
+        );
+      })}
+      <g transform={`translate(${bij(tal - 1)} ${top}) scale(1 .38)`}><Munt x={0} y={0} r={rx} /></g>
+    </g>
+  );
+}
+
 /** A phone of today: a thin metal edge, the screen almost up to it, and the camera in the screen. Things on the screen go in `children`. */
 export function Telefoon({ x, y, w = 44, h = 80, screen = '#e3f5ff', children }: { x: number; y: number; w?: number; h?: number; screen?: string; children?: ReactNode }) {
   const r = w * 0.15;

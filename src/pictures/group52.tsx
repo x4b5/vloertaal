@@ -292,7 +292,7 @@ export default {
       </Move>
       <rect x="56" y="22" width="12" height="76" rx="2" fill={PAL.redShade} />
       <rect x="54" y="20" width="12" height="76" rx="2" fill={PAL.red} />
-      <Hand pose="open" x={92} y={92} scale={0.98} skin={SKIN.henk} sleeve={NAVY} mirror />
+      <Hand pose="stop" x={92} y={92} scale={0.98} skin={SKIN.henk} sleeve={NAVY} mirror />
     </g>
   ),
 

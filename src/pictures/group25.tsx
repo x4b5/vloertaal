@@ -1,3 +1,4 @@
+import { accu } from './echt/apparaten';
 import { blauwBoek } from './echt/boek';
 import { School } from './echt/loods';
 import { luidspreker } from './echt/huishoud';
@@ -450,28 +451,8 @@ export default {
   ),
 
   // "de accu": the car battery — a dark battery block with a red + pole and a black - pole
-  'w.accu': () => (
-    <g>
-      <Ground cy={104} rx={46} />
-      {/* Poles */}
-      <rect x="26" y="26" width="16" height="14" rx="3" fill={PAL.red} />
-      <rect x="78" y="26" width="16" height="14" rx="3" fill={PAL.slateDark} />
-      {/* Lid and body */}
-      <rect x="14" y="36" width="92" height="14" rx="4" fill={PAL.slateDark} />
-      <Shade color={PAL.slateDark} opacity={1} at={[112, 76, 14, 30]}>
-        <rect x="16" y="46" width="88" height="58" rx="5" fill={PAL.slate} />
-      </Shade>
-      {/* Plus and minus on the front */}
-      <path d="M34 62V78M26 70H42" stroke={PAL.red} strokeWidth="5" strokeLinecap="round" />
-      <path d="M78 70H94" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
-      <rect x="22" y="88" width="76" height="8" rx="3" fill={PAL.yellow} />
-      <Bolt x={60} y={70} s={22} />
-      <Shine d="M20 56V70" opacity={0.4} />
-    </g>
-  ),
+  'w.accu': accu,
 
-  // "de monteur": the mechanic — Amina with a big wrench and a tyre badge (the electrician is
-  // Jada with a lightning badge)
   'w.monteur': () => (
     <g>
       <Badge x={95} y={22} r={15} fill={PAL.mist} depth={PAL.steel}>
