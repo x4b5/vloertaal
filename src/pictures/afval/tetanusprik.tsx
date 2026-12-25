@@ -1,3 +1,4 @@
+import { spuit } from '../echt/zorgding';
 import type { JSX } from 'react';
 import { Move, PAL, Hand, SKIN } from '../kit';
 import { Bust } from '../bust';
@@ -12,14 +13,9 @@ export default {
       <Bust who="jada" x={42} y={116} scale={0.8} expr="neutral" />
       {/* The syringe, its needle at her shoulder */}
       <Move kind="from" dx={24} dy={-8} once>
-        <g transform="translate(0 12) rotate(-24 74 90)">
-          <path d="M74 90H90" stroke={PAL.steel} strokeWidth="2.4" />
-          <rect x="88" y="86" width="6" height="8" rx="1.6" fill={PAL.slate} />
-          <rect x="92" y="82" width="26" height="16" rx="3" fill={PAL.ice} />
-          <rect x="94" y="85" width="15" height="10" rx="2" fill={PAL.sky} />
-          <path d="M99 82V87M105 82V87M111 82V87" stroke={PAL.slate} strokeWidth="1.4" />
-          <rect x="116" y="78" width="5" height="24" rx="2" fill={PAL.mist} />
-          <Hand pose="grip" x={106} y={99} rotate={10} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
+        <g transform="translate(-6 11) rotate(-24 74 90)">
+          <g transform="translate(70 61) scale(.49)">{spuit()}</g>
+          <Hand pose="pinch" x={108} y={107} rotate={-4} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
         </g>
       </Move>
     </g>

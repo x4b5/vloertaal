@@ -56,7 +56,7 @@ function gras(p: Teken, x0: number, x1: number, y: number, h: number, n: number)
   p.l(a, '#3f7a2c', 3).l(b, '#8cc256', 2.6);
 }
 /** A flower with petals, its middle at (0, 0), about 60 across. */
-function bloem(p: Teken, x: number, y: number, k: number, kleur: string, n = 9, plat = 0.8): void {
+export function bloem(p: Teken, x: number, y: number, k: number, kleur: string, n = 9, plat = 0.8): void {
   p.g(`translate(${x} ${y}) scale(${k} ${k * plat})`, () => {
     for (const [ring, s] of [[1, 1], [0.72, 0.8]] as const) for (let i = 0; i < n; i++) {
       const a = (i * 360) / n + (ring < 1 ? 180 / n : 0);

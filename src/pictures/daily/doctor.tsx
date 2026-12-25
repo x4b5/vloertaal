@@ -1,3 +1,7 @@
+import { weegschaalVoor } from '../echt/zorgding';
+import { weegschaalAchter } from '../echt/zorgding';
+import { meetlat } from '../echt/zorgding';
+import { KindArm } from '../kindarm';
 import { kliniek, openHuis } from '../echt/gebouwen';
 import { KrabHand } from '../handen';
 import { Onderarm } from '../onderarm';
@@ -176,7 +180,7 @@ export default {
       {/* The doctor listens: the tube runs from her ears to the disc on his chest */}
       <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={[PAL.white, PAL.paperShade]} reach={[{ side: 'l', pose: 'pinch', x: 63, y: 107, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
         <g>
-          <path d="M84 78Q82 96 92 97Q102 96 103 78M92 97Q90 112 72 108Q58 104 48 102" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
+          <path d="M92.500 105Q90 114 74 109Q60 104 48 102" fill="none" stroke={PAL.slateDark} strokeWidth="3" /><path d="M81.600 76Q77.500 90 85 98Q89 101.500 92.500 105Q97 101 100.500 98Q107.500 90 104.800 76" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" /><path d="M81.600 76Q77.500 90 85 98Q89 101.500 92.500 105Q97 101 100.500 98Q107.500 90 104.800 76" fill="none" stroke={PAL.mist} strokeWidth="1" />
           <circle cx="45" cy="102" r="7" fill={PAL.steelDark} /><circle cx="44.4" cy="101.4" r="5.2" fill={PAL.silver} />
         </g>
       ), keep: true }]} />
@@ -202,7 +206,7 @@ export default {
         wear={TUNIC}
         reach={[
           { side: 'l', pose: 'side', x: 62, y: 112, rotate: 82, scale: 0.56, elbow: [27, 112], under: <BabyInDoek x={62} y={96} s={1.2} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-10} /> },
-          { side: 'r', pose: 'side', x: 93, y: 103, rotate: -76, scale: 0.5, elbow: [106, 126] },
+          { side: 'r', pose: 'side', x: 86, y: 100, rotate: -82, scale: 0.52, elbow: [104, 112] },
         ]} />
     </g>
   ),
@@ -247,15 +251,14 @@ export default {
   // "het consultatiebureau": the child health centre (memory picture) — a baby on the scales, a
   // measuring rule with an arrow up beside it: is the baby growing well?
   'w.consultatiebureau': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={52} cy={106} rx={44} ry={4} />
-      <ChildBust x={50} y={86} scale={0.62} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
-      <path d="M32 72L22 64M68 72L78 64" stroke={PAL.sky} strokeWidth="6.4" /><circle cx="20.6" cy="62.6" r="3.4" fill={SKIN.amina[0]} /><circle cx="79.4" cy="62.6" r="3.4" fill={SKIN.amina[0]} />
-      <path d="M10 70Q50 100 90 70L86 86Q50 98 14 86Z" fill={PAL.ice} /><path d="M10 70Q50 100 90 70" fill="none" stroke={PAL.blueLight} strokeWidth="3" />
-      <path d="M22 88H78L84 106H16Z" fill={PAL.mist} /><path d="M70 88H78L84 106H74Z" fill={PAL.steel} opacity=".5" />
-      <circle cx="50" cy="98" r="7" fill={PAL.white} stroke={PAL.steelDark} strokeWidth="1.8" /><path d="M50 98L53.6 94.4" stroke={PAL.red} strokeWidth="2.4" />
-      <rect x="96" y="12" width="14" height="94" rx="2" fill={PAL.yellow} /><path d="M96 24H103M96 36H101M96 48H103M96 60H101M96 72H103M96 84H101M96 96H103" stroke={PAL.yellowDark} strokeWidth="2.2" />
-      <Arrow from={[86, 54]} to={[86, 18]} color={PAL.ok} width={6} head={11} />
+    <g>
+      {meetlat()}
+      <Arrow from={[88, 60]} to={[88, 16]} color={PAL.ok} width={6} head={11} />
+      {weegschaalAchter()}
+      <ChildBust x={47} y={88} scale={0.6} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
+      <KindArm van={[34, 72]} elleboog={[24, 71]} pols={[19, 61]} w={7.4} shirt={[PAL.sky, PAL.skyShade]} skin={SKIN.amina} open />
+      <KindArm van={[60, 72]} elleboog={[71, 73]} pols={[77, 64]} w={7.4} shirt={[PAL.sky, PAL.skyShade]} skin={SKIN.amina} open spiegel />
+      {weegschaalVoor()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

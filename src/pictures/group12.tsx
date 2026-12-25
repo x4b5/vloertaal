@@ -180,7 +180,7 @@ export default {
   'w.luisteren': () => (
     <g>
       {/* His hand behind his ear, the arm from his own shoulder */}
-      <Bust who="henk" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 43, y: 84, rotate: 8, scale: 0.6, elbow: [28, 110] }]} />
+      <Bust who="henk" look="r" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 52, y: 85, rotate: -14, scale: 0.56, elbow: [34, 112] }]} />
       <Move kind="from" dx={-20}>
         <Waves x={4} y={62} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
       </Move>

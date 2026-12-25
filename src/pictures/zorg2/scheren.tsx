@@ -1,3 +1,4 @@
+import { tondeuse } from '../echt/zorgding';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Hand, Move, PAL, SKIN } from '../kit';
@@ -15,16 +16,9 @@ export default {
       ))}
       <Move kind="from" dy={20}>
         <g transform="translate(3 15)">
-        <g transform="rotate(-20 82 86)">
-          {/* The shaver: the foil head on his cheek, a dark body */}
-          <rect x="66" y="64" width="28" height="10" rx="4" fill={PAL.mist} />
-          <path d="M70 69H90" stroke={PAL.steel} strokeWidth="1.6" />
-          <rect x="70" y="72" width="20" height="40" rx="8" fill={PAL.slate} />
-          <rect x="82" y="72" width="8" height="40" rx="4" fill={PAL.slateDark} />
-          <circle cx="78" cy="84" r="3" fill={PAL.sky} />
-        </g>
+        <g transform="translate(46 81) rotate(-60) scale(.55) translate(-60 -14)">{tondeuse()}</g>
         {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right */}
-        <Hand pose="grip" x={94.8} y={91.9} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        <Hand pose="grip" x={94} y={98} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
         </g>
       </Move>
     </g>
