@@ -557,7 +557,7 @@ export function Bubble({ x = 14, y = 14, w = 70, h = 46, tail = 'left', naar, za
   const d = `M${x + r} ${y}H${x + w - r}A${r} ${r} 0 0 1 ${x + w} ${y + r}${kant === x + w ? zij : ''}V${y + h - r}A${r} ${r} 0 0 1 ${x + w - r} ${y + h}` +
     `${bottom}H${x + r}A${r} ${r} 0 0 1 ${x} ${y + h - r}${kant === x ? zij : ''}V${y + r}A${r} ${r} 0 0 1 ${x + r} ${y}Z`;
   return (
-    <g strokeLinejoin="round" transform={zak ? `translate(0 ${zak})` : undefined},${y},${w},${h},${zak}`}>
+    <g strokeLinejoin="round" transform={zak ? `translate(0 ${zak})` : undefined}>
       <path d={d} fill={depth} stroke={depth} strokeWidth="1.2" transform="translate(0 3)" />
       <path d={d} fill={fill} stroke={fill} strokeWidth="1.2" />
       {children}

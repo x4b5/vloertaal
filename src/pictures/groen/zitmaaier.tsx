@@ -15,7 +15,7 @@ export default {
         {maaierAchter()}
         <Pose who="bram" x={28} y={75} s={0.8} lean={8} expr="pleased" gaze={[1, -0.2]} thighFront
           near={[[21, -1.4], [27, 17.4]]} far={[[19, -1], [24.6, 17.6]]}
-          nearArm={[[20, -14], [32, -17]]} farArm={[[17, -18], [30, -19]]}
+          nearArm={[[20, -16], [35, -29]]} farArm={[[19, -20], [33, -32]]}
           nearFoot={-6} farFoot={-6}
         />
         {maaierVoor()}

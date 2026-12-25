@@ -47,7 +47,7 @@ function Who({ meant }: { meant: 'me' | 'you' | 'we' | 'they' }) {
       )}
       <Bust who="henk" x={meant === 'they' ? 64 : 88} y={124} scale={0.5} flip bold />
       <Bust who="bram" x={28} y={124} scale={0.5} talk bold />
-      <Bubble x={16} y={6} w={40} h={26} naar={[38.2, 93.4, 46]} zak={10}>
+      <Bubble x={16} y={6} w={40} h={26} naar={[38.2, 93.4, 46]} zak={17}>
         <Dots cx={36} cy={19} gap={10} r={3.6} />
       </Bubble>
     </g>
@@ -180,7 +180,7 @@ export default {
       <Bust who="henk" x={94} y={134} scale={0.7} flip bold expr="pleased" talk />
       <Bust who="bram" x={26} y={134} scale={0.7} bold talk />
       <g transform="translate(2 1.4) scale(0.82)">
-        <Bubble x={0} y={0} w={68} h={50} naar={[44.9, 109.9, 55.8]} zak={30}>
+        <Bubble x={0} y={0} w={68} h={50} naar={[44.9, 109.9, 55.8]} zak={3}>
           <g transform="translate(0 0) scale(0.44)">
             <Forklift load={false} />
           </g>

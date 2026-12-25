@@ -16,7 +16,7 @@ export default {
       {/* The cage with Jada, lifted up; her arm out with the hand scanner */}
       <Move kind="from" dy={30} once>
         {pickerKooi()}
-        <Figure who="jada" x={37} y={69} s={0.6} step={0.1} near={[[21, -64], [38.6, -61.6]]}>
+        <Figure who="jada" x={37} y={59.5} s={0.56} step={0.1} near={[[21, -64], [38.6, -61.6]]}>
           <rect x="34" y="-73" width="17" height="10" rx="2.6" fill={PAL.slate} />
           <rect x="36.6" y="-64" width="6" height="9" rx="1.6" fill={PAL.slateDark} />
           <rect x="47" y="-71" width="3.6" height="6" rx="1" fill={PAL.red} />
