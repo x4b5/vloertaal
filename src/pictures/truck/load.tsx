@@ -1,3 +1,4 @@
+import { spanband } from '../echt/huiselijk';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
@@ -43,32 +44,6 @@ function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number })
       <rect x={x + w * 0.72} y={y} width={w * 0.28} height={h} rx="1.5" fill={PAL.cardShade} />
       <rect x={x + w / 2 - 3} y={y} width="6" height={h * 0.4} fill={PAL.tape} />
       <path d={`M${x + 2.5} ${y + 2}H${x + w * 0.66}`} stroke={PAL.cardLight} strokeWidth="1.8" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A ratchet wheel: a disc with `n` square-ish teeth round it, centred on (cx, cy). */
-function gear(cx: number, cy: number, r: number, n: number, t: number) {
-  const p: string[] = [];
-  for (let i = 0; i < n; i++) {
-    const a0 = (i / n) * Math.PI * 2;
-    const a1 = ((i + 0.45) / n) * Math.PI * 2;
-    const a2 = ((i + 0.55) / n) * Math.PI * 2;
-    const a3 = ((i + 1) / n) * Math.PI * 2;
-    const at = (a: number, rr: number) => `${(cx + Math.cos(a) * rr).toFixed(1)} ${(cy + Math.sin(a) * rr).toFixed(1)}`;
-    p.push(`${i ? 'L' : 'M'}${at(a0, r)}L${at(a1, r)}L${at(a2, r + t)}L${at(a3, r + t)}`);
-  }
-  return `${p.join('')}Z`;
-}
-
-/** A steel J-hook at the end of a strap: the eye at (x, y), the hook opening downwards, `dir` 1 to the right. */
-function Hook({ x, y, dir = 1 }: { x: number; y: number; dir?: 1 | -1 }) {
-  const d = `M${x} ${y}H${x + dir * 10}Q${x + dir * 18} ${y} ${x + dir * 18} ${y + 8}Q${x + dir * 18} ${y + 15} ${x + dir * 11} ${y + 15}`;
-  return (
-    <g>
-      <rect x={dir > 0 ? x - 3 : x - 5} y={y - 6} width="8" height="12" rx="1.5" fill={PAL.steelDark} />
-      <path d={d} fill="none" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d={`M${x + dir * 6} ${y - 1.2}H${x + dir * 10}`} stroke={PAL.mist} strokeWidth="1.6" strokeLinecap="round" />
     </g>
   );
 }
@@ -144,32 +119,7 @@ export default {
   // "de spanband": the ratchet strap — a thick orange strap with the steel ratchet buckle in the
   // middle (the toothed wheel, the strap wound on it, the lever with its black grip) and a steel
   // J-hook at each end.
-  'w.spanband': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="rotate(-14 60 64)">
-        {/* The strap from hook to hook */}
-        <rect x="22" y="62" width="78" height="11" rx="1" fill={PAL.orange} />
-        <rect x="22" y="70" width="78" height="3" fill={PAL.orangeShade} />
-        <path d="M26 64.6H40M82 64.6H96" stroke={PAL.orangeLight} strokeWidth="1.8" />
-        <Hook x={22} y={67.5} dir={-1} />
-        <Hook x={100} y={67.5} dir={1} />
-        {/* The ratchet: the base frame */}
-        <rect x="40" y="56" width="42" height="23" rx="2" fill={PAL.steelDark} />
-        <rect x="42" y="58" width="38" height="5" rx="1" fill={PAL.steel} />
-        {/* The lever up to the right, its black grip */}
-        <path d="M58 64L92 34" stroke={PAL.steel} strokeWidth="8" />
-        <path d="M60 60L88 35" stroke={PAL.mist} strokeWidth="2" />
-        <path d="M86 39L99 28" stroke={PAL.steel} strokeWidth="12.6" />
-        <path d="M86 39L99 28" stroke={PAL.slateDark} strokeWidth="10" />
-        {/* The toothed wheel with the strap wound round its spindle */}
-        <path d={gear(58, 67, 11, 12, 3.4)} fill={PAL.steel} />
-        <circle cx="58" cy="67" r="7.6" fill={PAL.orange} />
-        <circle cx="58" cy="67" r="7.6" fill="none" stroke={PAL.orangeShade} strokeWidth="1.4" />
-        <circle cx="58" cy="67" r="2.6" fill={PAL.steelDark} />
-        <Shine d="M44 59.6H54" width={2} opacity={0.6} />
-      </g>
-    </g>
-  ),
+  'w.spanband': () => spanband(),
 
   // "verschuiven": to shift — inside the trailer, seen from the open back: the stack of boxes has
   // slid to the right wall and leans against it; a dashed outline on the floor in the middle shows

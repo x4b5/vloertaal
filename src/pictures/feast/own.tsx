@@ -1,3 +1,4 @@
+import { moskee } from '../echt/zalen';
 import { kerk } from '../echt/kratten';
 import { legeTafel } from '../echt/fabriek';
 import { Zon } from '../echt/vast';
@@ -8,16 +9,6 @@ import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 
 /** Word pictures of the lesson "Your own feast" (u.feast). See docs/tekenstijl.md and ../kit.tsx. */
-
-/** A small crescent with its horns up, on a rod (the finial of a dome); the horns at y, the rod down to y + r + h. */
-function Finial({ x, y, h = 6, r = 5.5 }: { x: number; y: number; h?: number; r?: number }) {
-  return (
-    <g>
-      <path d={`M${x} ${y + r * 0.8}V${y + r + h}`} stroke={PAL.yellowDark} strokeWidth="2" />
-      <path d={`M${x - r} ${y}A${r} ${r} 0 0 0 ${x + r} ${y}A${r * 1.25} ${r * 1.25} 0 0 1 ${x - r} ${y}Z`} fill={PAL.brass} />
-    </g>
-  );
-}
 
 export default {
   // "de ramadan": Ramadan — an evening sky (a navy disc) with a crescent moon and stars, and a lit
@@ -147,43 +138,7 @@ export default {
 
   // "de moskee": the mosque — a building with a green dome crowned by a small crescent, two slender
   // minarets with a balcony and a pointed cap, and a pointed-arch door.
-  'w.moskee': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={105} rx={50} ry={4} />
-      {/* The minarets */}
-      {[19, 101].map((x) => (
-        <g key={x}>
-          <Shade color={PAL.cardShade} opacity={1} at={[x + 8, 70, 4.5, 50]}>
-            <rect x={x - 5} y="30" width="10" height="74" fill={PAL.cardLight} />
-          </Shade>
-          <rect x={x - 7.5} y="46" width="15" height="4" rx="1" fill={PAL.cardShade} />
-          <path d={`M${x - 6} 30L${x} 16L${x + 6} 30Z`} fill={PAL.green} />
-          <path d={`M${x} 16L${x + 6} 30H${x + 1}Z`} fill={PAL.greenShade} />
-          <path d={`M${x} 16V11`} stroke={PAL.yellowDark} strokeWidth="1.8" />
-          <path d={`M${x - 2} 42V36.5Q${x} 34 ${x + 2} 36.5V42Z`} fill={PAL.slate} />
-        </g>
-      ))}
-      {/* The main hall */}
-      <Shade color={PAL.cardShade} opacity={1} at={[92, 84, 12, 30]}>
-        <rect x="28" y="64" width="64" height="40" fill={PAL.cardLight} />
-      </Shade>
-      <rect x="26" y="62" width="68" height="4" rx="1" fill={PAL.cardShade} />
-      {/* The dome on its drum */}
-      <rect x="38" y="55" width="44" height="8" fill={PAL.cardLight} />
-      <rect x="72" y="55" width="10" height="8" fill={PAL.cardShade} />
-      <Shade color={PAL.greenShade} opacity={1} at={[82, 48, 12, 30]}>
-        <path d="M37 56Q36 38 52 31Q58 28 60 20Q62 28 68 31Q84 38 83 56Z" fill={PAL.green} />
-      </Shade>
-      <Shine d="M42.5 47Q44 39 51 35" width={3} opacity={0.5} />
-      <Finial x={60} y={9} />
-      {/* The pointed-arch door and two windows */}
-      <path d="M51 104V86Q51 78 60 73Q69 78 69 86V104Z" fill={PAL.green} />
-      <path d="M54 104V87Q54 81 60 77Q66 81 66 87V104Z" fill={PAL.greenShade} />
-      {[37, 83].map((x) => (
-        <path key={x} d={`M${x - 4} 90V80Q${x - 4} 75 ${x} 72.5Q${x + 4} 75 ${x + 4} 80V90Z`} fill={PAL.slate} />
-      ))}
-    </g>
-  ),
+  'w.moskee': () => moskee(),
 
   // "de kerk": the church — a brick church with a tall pointed slate spire and a cross on top, an
   // arched door in the tower and a round window in the gable of the nave.
