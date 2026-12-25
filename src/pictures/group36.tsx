@@ -1,6 +1,9 @@
 import type { JSX } from 'react';
 import { Arrow, Box, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Glove } from './gear';
+import { vlees } from './echt/eten';
+import { bestelbus } from './echt/voertuigen';
+import { steekwagen } from './echt/rijwielen';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -98,31 +101,7 @@ export default {
   // "de bestelbus": the delivery van — a white van side on, with an orange stripe, the cab in
   // front and no windows in the back
   // On the intro card the van drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
-  'w.bestelbus': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={52} ry={4} />
-      <Move kind="from" dx={-40} once>
-        <Shade color={PAL.paperShade} opacity={1} at={[60, 104, 72, 22]}>
-          <path d="M8 92V34Q8 26 16 26H78V92Z" fill={PAL.paper} />
-        </Shade>
-        <Shade color={PAL.mist} opacity={1} at={[112, 80, 16, 30]}>
-          <path d="M76 92V38Q76 34 80 34H92Q97 34 100 39L109 58Q112 61 112 68V92Z" fill={PAL.paper} />
-        </Shade>
-        {/* Cab window and the seam between cab and the back */}
-        <path d="M83 41H93L102 58H83Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M78 30V90" stroke={PAL.paperShade} strokeWidth="2.4" />
-        <path d="M44 30V90" stroke={PAL.paperShade} strokeWidth="1.8" />
-        {/* Orange stripe, bumper and light */}
-        <rect x="8" y="64" width="104" height="9" fill={PAL.orange} />
-        <rect x="8" y="70" width="104" height="3" fill={PAL.orangeShade} />
-        <rect x="104" y="78" width="8" height="6" rx="2" fill={PAL.yellow} />
-        <rect x="86" y="62" width="9" height="3" rx="1.5" fill={PAL.steel} />
-        <Shine d="M14 34Q15 31 19 31" opacity={0.9} width={3} />
-        <Wheel cx={30} cy={92} />
-        <Wheel cx={92} cy={92} />
-      </Move>
-    </g>
-  ),
+  'w.bestelbus': bestelbus,
 
   // "bezorgen": to deliver — a parcel goes to the front door of a house (an arrow)
   // On the intro card: the parcel comes from the right to the front door.
@@ -228,22 +207,7 @@ export default {
   ),
 
   // "de steekwagen": the hand truck — two boxes on a hand truck with one wheel, leaning back
-  'w.steekwagen': () => (
-    <g>
-      <Ground cx={62} cy={106} rx={42} ry={4} />
-      <g transform="rotate(-10 40 98)">
-        {/* On the intro card it stands upright first, then tilts back on its wheel with the boxes */}
-        <Move kind="turn" turn={10} at={[40, 98]}>
-          <Box x={46} y={66} w={36} h={30} depth={10} />
-          <Box x={48} y={38} w={30} h={28} depth={9} label />
-          {/* Frame, handle and toe plate */}
-          <path d="M40 98V20Q40 12 32 12H26" fill="none" stroke={PAL.red} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-          <rect x="38" y="95" width="48" height="6" rx="2" fill={PAL.steel} />
-        </Move>
-      </g>
-      <Wheel cx={38} cy={98} r={10} />
-    </g>
-  ),
+  'w.steekwagen': steekwagen,
 
   // "de route": the route — a folded map with a dotted way from a dot to the pin
   'w.route': () => (
@@ -336,19 +300,6 @@ export default {
   ),
 
   // "het vlees": the meat — a steak with a strip of fat and a bone, on a grey tray
-  'w.vlees': () => (
-    <g>
-      <rect x="10" y="62" width="100" height="40" rx="10" fill={PAL.steel} />
-      <rect x="10" y="58" width="100" height="40" rx="10" fill={PAL.mist} />
-      <rect x="16" y="62" width="88" height="32" rx="7" fill={PAL.paperShade} />
-      <path d="M22 52Q20 30 46 26Q74 22 92 34Q104 44 96 60Q88 76 62 78Q32 80 22 52Z" fill={PAL.redLight} />
-      <Shade color={PAL.redShade} opacity={1} at={[92, 60, 16, 26]}>
-        <path d="M28 52Q28 34 48 31Q72 28 87 38Q96 46 90 58Q82 71 61 72Q36 73 28 52Z" fill={PAL.red} />
-      </Shade>
-      <path d="M50 36Q56 52 50 68" fill="none" stroke={PAL.paper} strokeWidth="6" strokeLinecap="round" />
-      <path d="M40 46Q46 44 44 52M70 44Q76 48 72 56" fill="none" stroke={PAL.redLight} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-      <Shine d="M32 46Q34 38 42 35" opacity={0.5} width={3} />
-    </g>
-  ),
+  'w.vlees': vlees,
 } as Record<string, () => JSX.Element>;
 

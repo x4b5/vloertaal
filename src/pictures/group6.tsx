@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Bubble, Clock, Cross, Dots, ExclaimMark, Hand, Handshake, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
+import { Handshake } from './handen';
+import { Bubble, Clock, Cross, Dots, ExclaimMark, Hand, Motion, Move, PAL, QuestionMark, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 
 /** Word pictures, group 6 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */

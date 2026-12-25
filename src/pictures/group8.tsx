@@ -3,6 +3,8 @@ import type { JSX } from 'react';
 import { Pose } from './poses';
 import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
+import { stofzuiger } from './echt/heffen';
+import { werkkleding } from './echt/textiel';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -227,31 +229,7 @@ const pictures: Record<string, () => JSX.Element> = {
   ),
 
   // "de stofzuiger": the vacuum cleaner — a red canister on wheels, hose and wand down to the floor nozzle
-  'w.stofzuiger': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={48} ry={4.5} />
-      {/* Hose */}
-      <path d="M46 66C46 34 62 22 78 26" fill="none" stroke={PAL.slate} strokeWidth="8" strokeLinecap="round" />
-      <path d="M46 66C46 34 62 22 78 26" fill="none" stroke={PAL.slateDark} strokeWidth="8" strokeLinecap="butt" strokeDasharray="2 4" opacity=".6" />
-      {/* Wand and nozzle */}
-      <path d="M80 26L96 92" stroke={PAL.mist} strokeWidth="6" strokeLinecap="round" />
-      <path d="M81.5 26L97 90" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-      <rect x="74" y="20" width="12" height="14" rx="4" fill={PAL.slate} transform="rotate(-14 80 27)" />
-      <rect x="80" y="90" width="30" height="12" rx="5" fill={PAL.slate} />
-      <rect x="80" y="98" width="30" height="4" rx="2" fill={PAL.slateDark} />
-      {/* Canister */}
-      <circle cx="22" cy="98" r="6" fill={PAL.slateDark} />
-      <circle cx="54" cy="98" r="6" fill={PAL.slateDark} />
-      <Shade color={PAL.redShade} opacity={1} at={[66, 84, 14, 30]}>
-        <path d="M12 82Q12 58 38 58Q64 58 64 82Q64 96 54 96H22Q12 96 12 82Z" fill={PAL.red} />
-      </Shade>
-      <rect x="10" y="88" width="56" height="8" rx="4" fill={PAL.slate} />
-      <circle cx="46" cy="70" r="7" fill={PAL.slate} />
-      <circle cx="46" cy="70" r="3.4" fill={PAL.slateDark} />
-      <path d="M24 64H36" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <Shine d="M17 80Q18 68 26 63" opacity={0.6} />
-    </g>
-  ),
+  'w.stofzuiger': stofzuiger,
 
   // "glad": slippery — a worker slips on a wet floor, next to the yellow wet-floor sign. On the
   // intro card (docs/tekenstijl.md "Beweging") he walks onto the wet patch upright, then his front
@@ -701,27 +679,7 @@ const pictures: Record<string, () => JSX.Element> = {
 
 
   // "de werkkleding": work clothes — a blue overall with reflective stripes on a hanger
-  'w.werkkleding': () => (
-    <g>
-      {/* Hanger */}
-      <path d="M60 18V12Q60 7 64 7Q68 7 68 11" fill="none" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M60 18L28 32H92Z" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinejoin="round" />
-      {/* Overall */}
-      <Shade color={PAL.blueShade} opacity={1} at={[100, 70, 16, 60]}>
-        <path d="M28 30H48L60 40L72 30H92L100 56L90 60L86 50V112H64L60 76L56 112H34V50L30 60L20 56Z" fill={PAL.blue} />
-      </Shade>
-      <path d="M48 30L60 40L72 30" fill="none" stroke={PAL.blueShade} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M60 40V74" stroke={PAL.blueShade} strokeWidth="2" />
-      <rect x="40" y="50" width="12" height="10" rx="2" fill={PAL.blueShade} />
-      <rect x="34" y="66" width="52" height="5" fill={PAL.navy} />
-      {/* Reflective stripes: silver tape round the legs */}
-      <rect x="34" y="92" width="22" height="5" fill={PAL.silver} />
-      <rect x="64" y="92" width="22" height="5" fill={PAL.silver} />
-      <rect x="34" y="96" width="22" height="1.4" fill={PAL.silverShade} />
-      <rect x="64" y="96" width="22" height="1.4" fill={PAL.silverShade} />
-      <Shine d="M30 36L24 52" opacity={0.5} />
-    </g>
-  ),
+  'w.werkkleding': werkkleding,
 
   // "schoon": clean — a gleaming white plate with sparkles
   'w.schoon': () => (

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { Ground, PAL } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** A leaf blowing along, at (x, y), turned `a` degrees. */
 const Leaf = ({ x, y, a }: { x: number; y: number; a: number }) => (
@@ -21,13 +22,7 @@ export default {
       <path d="M44 16Q54 22 64 16V40Q54 46 44 40Z" fill={PAL.orangeShade} />
       {/* The tree, bent over to the right */}
       <path d="M82 106Q84 86 96 72L101 75Q92 88 92 106Z" fill={PAL.wood} />
-      <Shade color={PAL.greenShade} opacity={1} at={[118, 64, 14, 24]}>
-        <g fill={PAL.green}>
-          <ellipse cx="104" cy="62" rx="12" ry="16" transform="rotate(28 104 62)" />
-          <circle cx="94" cy="66" r="10" />
-          <circle cx="108" cy="74" r="8" />
-        </g>
-      </Shade>
+      <Kruin bollen={[[101, 56, 11], [108, 64, 10], [94, 66, 10], [105, 74, 9]]} />
       {/* The wind lines */}
       <g fill="none" stroke={PAL.sky} strokeWidth="3.4">
         <path d="M8 56H48Q58 56 58 48Q58 42 52 42" />

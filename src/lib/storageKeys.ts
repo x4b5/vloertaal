@@ -68,7 +68,6 @@ export const KEYS = {
   // Testers, coaches and development.
   tester: 'vloertaal:tester',
   oneApp: 'vloertaal:nieuw',
-  ink: 'vloertaal:inkt',
   admin: 'vloertaal:admin',
   be: 'vloertaal:be',
   rules: 'vloertaal:rules',

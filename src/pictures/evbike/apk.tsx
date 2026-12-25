@@ -18,8 +18,8 @@ export default {
         <circle cx="60" cy="98.4" r="3.4" />
         <circle cx="70" cy="98.4" r="3.4" />
       </g>
-      <g transform="translate(46 88) scale(0.86)">
-        <Car body={PAL.red} shade={PAL.redShade} />
+      <g transform="translate(46 92) scale(0.86)">
+        <Car body={PAL.red} />
       </g>
       <Clipboard x={74} y={22} w={36} h={50} />
     </g>

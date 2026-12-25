@@ -1,6 +1,7 @@
-import { Splash } from './verf';
+import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
+import { kantoor } from './echt/kamer';
 
 /**
  * Word pictures, group 45 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -16,7 +17,7 @@ import { Arrow, Ground, Move, PAL, Shade, Shine } from './kit';
  *  - "Colours and cloths" (l.colours): the cloth (a folded grey cloth: low, three soft
  *    layers with round folds, a stitched hem), the sponge (a thick tan block with holes and a dark scouring pad)
  *    and the four colours of the colour code. The colours are one and the same paint splash
- *    (`Splash`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
+ *    (`Verfplas`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
  *    cloth nor the block of the sponge, and neither of those two has one of the four colours.
  */
 
@@ -26,33 +27,7 @@ const DOORS_RIGHT = ['102 41.4 88 45.9 88 89.9 102 101.4', '84 47.2 78 49.1 78 8
 
 export default {
   // "het kantoor": the office — a wooden desk with a screen on it and a blue office chair on wheels.
-  'w.kantoor': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      {/* Screen on its stand */}
-      <rect x="68" y="50" width="8" height="14" rx="2" fill={PAL.steel} />
-      <Shade color={PAL.slateDark} opacity={1} at={[102, 34, 8, 30]}>
-        <rect x="44" y="14" width="56" height="40" rx="5" fill={PAL.slate} />
-      </Shade>
-      <rect x="49" y="19" width="46" height="30" rx="2" fill={PAL.sky} />
-      <path d="M55 27H76M55 34H86M55 41H70" stroke={PAL.ice} strokeWidth="2.6" strokeLinecap="round" />
-      {/* Desk: top, a drawer unit on the right, a leg on the left */}
-      <rect x="42" y="68" width="7" height="37" rx="2" fill={PAL.cardDark} />
-      <rect x="80" y="68" width="28" height="37" rx="2" fill={PAL.card} />
-      <rect x="100" y="68" width="8" height="37" rx="2" fill={PAL.cardShade} />
-      <path d="M86 80H96M86 92H96" stroke={PAL.cardDark} strokeWidth="2.6" strokeLinecap="round" />
-      <rect x="36" y="62" width="74" height="8" rx="3" fill={PAL.wood} />
-      <path d="M40 64.4H104" stroke={PAL.card} strokeWidth="1.8" strokeLinecap="round" />
-      {/* Office chair, seen from the side */}
-      <path d="M12 98H44" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <rect x="25.5" y="82" width="5" height="16" fill={PAL.slate} />
-      <circle cx="14" cy="102" r="3.6" fill={PAL.slateDark} />
-      <circle cx="42" cy="102" r="3.6" fill={PAL.slateDark} />
-      <rect x="10" y="38" width="9" height="40" rx="4" fill={PAL.blue} />
-      <rect x="10" y="74" width="36" height="9" rx="4" fill={PAL.blueShade} />
-      <Shine d="M13 44V58" width={2.4} opacity={0.5} />
-    </g>
-  ),
+  'w.kantoor': kantoor,
 
   // "de verdieping": the floor, the storey — a building of three storeys, the middle one yellow, an arrow at it.
   'w.verdieping': () => (
@@ -220,14 +195,14 @@ export default {
   ),
 
   // "rood": red — a splash of red paint (the same splash as blue, yellow and green).
-  'w.rood': () => <Splash color={PAL.red} shade={PAL.redShade} />,
+  'w.rood': () => <Verfplas kleur={PAL.red} />,
 
   // "blauw": blue — the same splash of paint, in blue.
-  'w.blauw': () => <Splash color={PAL.blue} shade={PAL.blueShade} />,
+  'w.blauw': () => <Verfplas kleur={PAL.blue} />,
 
   // "geel": yellow — the same splash of paint, in yellow.
-  'w.geel': () => <Splash color={PAL.yellow} shade={PAL.yellowShade} shine={PAL.yellowShine} />,
+  'w.geel': () => <Verfplas kleur={PAL.yellow} />,
 
   // "groen": green — the same splash of paint, in green.
-  'w.groen': () => <Splash color={PAL.green} shade={PAL.greenShade} />,
+  'w.groen': () => <Verfplas kleur={PAL.green} />,
 } as Record<string, () => JSX.Element>;

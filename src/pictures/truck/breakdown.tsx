@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
+import { takelwagen } from '../echt/machines';
 
 /**
  * "Pech onderweg" (l.truckbreakdown, u.truck, 19 December 2026). Six pictures that stand side by side
@@ -193,36 +194,5 @@ export default {
 
   // "de takelwagen": the tow truck — a heavy yellow truck, nose to the left, an amber light bar on the
   // cab; behind it the crane boom goes up to the back, its cable and hook hanging from the tip.
-  'w.takelwagen': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={52} ry={3.5} />
-      {/* The boom, its ram, the cable and the hook */}
-      <path d="M62 70L96 24" stroke={PAL.slate} strokeWidth="8" />
-      <path d="M92 30L104 14" stroke={PAL.steel} strokeWidth="5.4" />
-      <path d="M78 76L84 50" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M104 14V54" stroke={PAL.steelDark} strokeWidth="2" />
-      <rect x="100" y="52" width="8" height="7" rx="1.5" fill={PAL.slate} />
-      <path d="M104 59V66A5 5 0 1 1 96 68" fill="none" stroke={PAL.steelDark} strokeWidth="3.4" />
-      {/* Chassis, body and the lift at the back */}
-      <rect x="10" y="78" width="96" height="8" rx="1.5" fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[100, 72, 10, 16]}>
-        <rect x="48" y="64" width="50" height="16" rx="1.5" fill={PAL.yellow} />
-      </Shade>
-      <path d="M52 70H74" stroke={PAL.yellowShade} strokeWidth="2" />
-      <path d="M98 82H110" stroke={PAL.slate} strokeWidth="5" />
-      <rect x="106" y="76" width="5" height="10" rx="1" fill={PAL.yellow} />
-      {/* The cab */}
-      <Shade color={PAL.yellowShade} opacity={1} at={[48, 64, 6, 30]}>
-        <path d="M10 82V58L18 42Q20 38 25 38H40Q45 38 45 43V82Z" fill={PAL.yellow} />
-      </Shade>
-      <path d="M19 44L13 58H39V44Z" fill={TINT} stroke={TINT} strokeWidth="2" />
-      <rect x="10" y="66" width="6" height="6" rx="1" fill={PAL.yellowLight} />
-      <rect x="23" y="32" width="18" height="6" rx="1.5" fill={PAL.orange} />
-      <rect x="23" y="35.5" width="18" height="2.5" fill={PAL.orangeShade} />
-      <Shine d="M24 42H36" color={PAL.yellowShine} opacity={0.8} width={2.6} />
-      <Wheel cx={26} cy={92} />
-      <Wheel cx={74} cy={92} />
-      <Wheel cx={92} cy={92} />
-    </g>
-  ),
+  'w.takelwagen': takelwagen,
 } as Record<string, () => JSX.Element>;

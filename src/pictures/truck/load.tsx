@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Arrow, Ground, PAL, Shade, Shine } from '../kit';
+import { laadklep } from '../echt/achterkant';
 
 /**
  * Word pictures of "Securing the load" (u.truck, l.load): de oplegger, de lading, de laadklep, de
@@ -136,35 +137,7 @@ export default {
   // "de laadklep": the tail lift — the back of a lorry, side on: the steel platform hangs half-way
   // between the floor of the box and the road, on its lift arms, with a pallet and a box on it and
   // an orange marker flag on its outer corner ("lossen" is the arrow out to the floor).
-  'w.laadklep': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={64} cy={104} rx={52} ry={4} />
-      {/* The box of the lorry, its open back */}
-      <Shade color={PAL.steel} opacity={0.55} at={[86, 80, 40, 12]}>
-        <rect x="58" y="16" width="54" height="58" rx="2" fill={PAL.mist} />
-      </Shade>
-      <rect x="58" y="56" width="54" height="7" fill={PAL.sky} />
-      <rect x="58" y="61" width="54" height="2" fill={PAL.skyShade} />
-      <rect x="52" y="18" width="7" height="56" rx="1.5" fill={PAL.slateDark} />
-      <rect x="50" y="16" width="4" height="60" rx="1.5" fill={PAL.steel} />
-      {/* The chassis and a wheel */}
-      <rect x="50" y="74" width="62" height="6" rx="1.5" fill={PAL.slate} />
-      <Wheel cx={94} cy={90} r={10} />
-      {/* The lift arms from under the floor to the platform */}
-      <path d="M62 80L50 90M70 80L54 92" stroke={PAL.steelDark} strokeWidth="4" />
-      <rect x="64" y="78" width="10" height="6" rx="1" fill={PAL.slateDark} />
-      {/* The platform, half-way down */}
-      <rect x="10" y="88" width="46" height="6" rx="1.5" fill={PAL.steel} />
-      <rect x="10" y="92" width="46" height="2" fill={PAL.steelDark} />
-      <path d="M12 89.6H54" stroke={PAL.mist} strokeWidth="1.4" strokeDasharray="2 2" />
-      {/* The marker flag on its corner */}
-      <path d="M12 88V70" stroke={PAL.steelDark} strokeWidth="2" />
-      <path d="M12.6 70H21L12.6 78Z" fill={PAL.orange} />
-      {/* The pallet and the box on it */}
-      <PalletFront x={18} y={76} w={34} />
-      <FlatBox x={20} y={52} w={30} h={24} />
-    </g>
-  ),
+  'w.laadklep': laadklep,
 
   // "de spanband": the ratchet strap — a thick orange strap with the steel ratchet buckle in the
   // middle (the toothed wheel, the strap wound on it, the lever with its black grip) and a steel

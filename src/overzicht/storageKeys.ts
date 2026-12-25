@@ -99,7 +99,6 @@ const KEY_LINES: Record<KeyName, Line> = {
   countFirst: { store: 'telefoon', kind: 'telling', file: 'src/lib/count.ts', wat: 'Of "voor het eerst geopend" en "start af" al zijn geteld.' },
   tester: { store: 'telefoon', kind: 'tester', file: 'src/lib/report.ts', wat: 'De knop Melden aan (met ?test).' },
   oneApp: { store: 'telefoon', kind: 'tester', file: 'src/lib/oneApp.ts', wat: '"Eén app" aan op deze telefoon (met ?nieuw=1).' },
-  ink: { store: 'telefoon', kind: 'tester', file: 'src/lib/inkStyle.ts', wat: 'De tekenstijl "Inkt en kleur" aan op deze telefoon (met ?inkt=1).' },
   admin: { store: 'telefoon', kind: 'tester', file: 'src/lib/adminLock.ts', wat: 'De beheerpagina is geopend met het wachtwoord.' },
   be: { store: 'tabblad', kind: 'tester', file: 'src/content/regels/be/live.ts', wat: 'België aan tijdens het ontwikkelen (met ?be=1).' },
   rules: { store: 'tabblad', kind: 'tester', file: 'src/lib/track.ts', wat: 'Werkregels aan tijdens het ontwikkelen (met ?rules=1).' },

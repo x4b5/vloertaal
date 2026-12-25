@@ -3,6 +3,8 @@ import { Box, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, 
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Pose } from './poses';
+import { Betonmixer } from './echt/voertuigen';
+import { steiger } from './echt/magazijn';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -79,35 +81,7 @@ export function Machine({ fault = false, run = false }: { fault?: boolean; run?:
 
 export default {
   // "de steiger": the scaffold — blue frames, wooden plank decks on two levels, a ladder
-  'w.steiger': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={52} ry={4} />
-      {/* Cross braces (behind) */}
-      <path d="M24 96L58 66M62 62L96 32" stroke={PAL.steel} strokeWidth="3.2" strokeLinecap="round" />
-      {/* Guard rails on top */}
-      <path d="M20 22H100M20 40H100" stroke={PAL.blueShade} strokeWidth="4" strokeLinecap="round" />
-      {/* Uprights */}
-      {[22, 60, 98].map((x) => (
-        <g key={x}>
-          <rect x={x - 3.5} y="14" width="7" height="88" rx="3.5" fill={PAL.blue} />
-          <rect x={x} y="14" width="3.5" height="88" rx="1.75" fill={PAL.blueShade} />
-          <rect x={x - 7} y="100" width="14" height="5" rx="2" fill={PAL.slate} />
-        </g>
-      ))}
-      {/* Ladder in the left bay */}
-      <path d="M32 96L38 60M48 96L54 60" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M35 86H48M37 76H50M38 66H52" stroke={PAL.yellowShade} strokeWidth="3" strokeLinecap="round" />
-      {/* Plank decks */}
-      {[56, 90].map((y) => (
-        <g key={y}>
-          <rect x="12" y={y} width="96" height="9" rx="2" fill={PAL.card} />
-          <rect x="12" y={y + 6} width="96" height="3" rx="1.5" fill={PAL.cardDark} />
-          <path d={`M40 ${y + 1}V${y + 6}M80 ${y + 1}V${y + 6}`} stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-          <path d={`M15 ${y + 2}H105`} stroke="#f6d3a2" strokeWidth="1.6" strokeLinecap="round" />
-        </g>
-      ))}
-    </g>
-  ),
+  'w.steiger': steiger,
 
   // "de boor": the drill — a yellow cordless drill with a black grip and battery, drill bit to the left.
   // On the intro card the bit turns: its spiral grooves run along it (two grooves), clipped to the bit.
@@ -162,31 +136,7 @@ export default {
         <path d="M88 104Q90 92 102 90Q114 92 116 104Z" fill={PAL.line} />
         <path d="M104 92Q112 94 114 102H106Z" fill={PAL.steel} />
       </Move>
-      {/* Chute */}
-      <path d="M86 60L100 68" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      {/* Chassis */}
-      <rect x="10" y="78" width="80" height="10" rx="3" fill={PAL.slate} />
-      {/* Drum */}
-      <g transform="rotate(-12 60 56)">
-        <Shade color={PAL.orangeShade} opacity={1} at={[64, 82, 40, 14]}>
-          <ellipse cx="60" cy="56" rx="30" ry="20" fill={PAL.orange} />
-        </Shade>
-        <path d="M50 37Q60 56 48 74M68 36Q78 56 66 75" fill="none" stroke={PAL.paper} strokeWidth="5" strokeLinecap="round" />
-        <ellipse cx="31" cy="56" rx="4" ry="11" fill={PAL.orangeShade} />
-        <Shine d="M42 44Q48 38 56 37" color={PAL.white} width={3.5} opacity={0.6} />
-      </g>
-      <path d="M46 78L50 70M76 78L72 70" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      {/* Cab */}
-      <path d="M8 84V58Q8 48 18 48H28Q34 48 34 54V84Z" fill={PAL.blue} />
-      <path d="M28 48Q34 48 34 54V84H28Z" fill={PAL.blueShade} />
-      <rect x="12" y="53" width="14" height="12" rx="3" fill={PAL.ice} />
-      {/* Wheels */}
-      {[22, 62, 80].map((x) => (
-        <g key={x}>
-          <circle cx={x} cy="92" r="9" fill={PAL.slateDark} />
-          <circle cx={x} cy="92" r="3.6" fill={PAL.mist} />
-        </g>
-      ))}
+      <Betonmixer x={52} y={105} s={0.88} spiegel />
     </g>
   ),
 

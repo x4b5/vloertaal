@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -26,12 +27,7 @@ export default {
         <path d={`M22 56H100L${100 + ox} ${56 + oy}H${22 + ox}Z`} fill={PAL.slate} />
         {/* The load of branches */}
         <path d="M30 56L20 34M44 56L40 24M64 56L70 22M84 56L98 30" stroke={PAL.cardDark} strokeWidth="3.4" strokeLinecap="round" />
-        <circle cx="24" cy="36" r="10" fill={PAL.greenShade} />
-        <circle cx="40" cy="26" r="12" fill={PAL.green} />
-        <circle cx="58" cy="34" r="12" fill={PAL.leaf} />
-        <circle cx="72" cy="24" r="12" fill={PAL.green} />
-        <circle cx="94" cy="32" r="11" fill={PAL.greenShade} />
-        <circle cx="82" cy="44" r="10" fill={PAL.leaf} />
+        <Kruin bollen={[[24, 38, 10], [40, 27, 12], [58, 34, 12], [73, 25, 12], [92, 33, 11], [82, 44, 10], [48, 42, 10]]} />
         {/* The box: front side and right end */}
         <path d={`M100 56L${100 + ox} ${56 + oy}V${84 + oy}L100 84Z`} fill={PAL.steel} />
         <rect x="22" y="56" width="78" height="28" rx="2" fill={PAL.mist} />

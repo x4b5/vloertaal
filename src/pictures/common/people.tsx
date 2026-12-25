@@ -3,7 +3,10 @@ import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { House } from '../daily/parts';
 import { Bubble, Ground, Hand, PAL, SKIN } from '../kit';
-import { Splash } from '../verf';
+import { Oor, Uitsnede } from '../echt/gezicht';
+import { Verfplas } from '../echt/verf';
+import { Kop } from '../leven/kop';
+import { jurk } from '../echt/spullen';
 
 /** A face cut out large on a round card, for the parts of the head: the yellow ring says which one. */
 const Ring = ({ x, y, r }: { x: number; y: number; r: number }) => (
@@ -132,37 +135,22 @@ export default {
     </g>
   ),
 
-  // The body: "de neus", "het oor", "de mond" large on a card of skin; the ring shows the part.
+  // The body: "de neus", "het oor", "de mond" of a real face, large on a round card; the ring shows the part.
   'w.neus': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="60" cy="60" r="50" fill={SKIN.bram[0]} />
-      <path d="M22 34Q32 27 43 32M77 32Q88 27 98 34" fill="none" stroke={PAL.brown} strokeWidth="4.6" />
-      {[34, 86].map((x) => <g key={x}><ellipse cx={x} cy="44" rx="8" ry="5" fill={PAL.white} /><circle cx={x} cy="44" r="3.8" fill={PAL.skyShade} /><circle cx={x} cy="44" r="1.8" fill={PAL.ink} /><path d={`M${x - 8.6} 43Q${x} 35.6 ${x + 8.6} 43`} fill="none" stroke={PAL.brown} strokeWidth="2.6" /></g>)}
-      <path d="M57 28Q55 48 47 64Q40 76 49 80Q54 82 60 86Q66 82 71 80Q80 76 73 64Q65 48 63 28Z" fill={SKIN.bram[1]} opacity=".45" />
-      <path d="M56 30Q55 50 47 64Q41 76 50 79Q55 79 60 85Q65 79 70 79Q79 76 73 64" fill="none" stroke={SKIN.bram[1]} strokeWidth="3.6" />
-      <path d="M52 76Q54 73 57 77M68 76Q66 73 63 77" fill="none" stroke={PAL.brown} strokeWidth="3" />
-      <Ring x={60} y={66} r={27} />
-    </g>
+    <Uitsnede x={63.4} y={64} zoom={2.5} over={<Ring x={66} y={62} r={19} />}>
+      <Kop who="henk" bare expr="neutral" gaze={[0, 0]} />
+    </Uitsnede>
   ),
   'w.oor': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M10 60A50 50 0 0 1 60 10V110A50 50 0 0 1 10 60Z" fill={SKIN.amina[1]} />
-      <path d="M10 60A50 50 0 0 1 60 10Q48 34 46 60T60 110A50 50 0 0 1 10 60Z" fill={SKIN.amina[0]} />
-      <path d="M50 46Q52 24 72 24Q94 26 92 50Q91 64 80 72Q75 78 74 86Q71 97 61 95Q51 92 52 78Z" fill={SKIN.amina[0]} stroke={SKIN.amina[1]} strokeWidth="2.6" />
-      <path d="M60 46Q62 33 73 34Q84 36 82 50Q80 58 74 62Q68 67 67 74" fill="none" stroke={SKIN.amina[1]} strokeWidth="4" />
-      <path d="M62 60Q70 56 68 48" fill="none" stroke={SKIN.amina[1]} strokeWidth="4" />
-      <path d="M100 40Q106 50 100 62M108 34Q117 50 108 68" fill="none" stroke={PAL.sky} strokeWidth="4" />
+    <g strokeLinecap="round">
+      <Oor skin={SKIN.amina[0]} />
+      <path d="M22 44Q13 56 20 70M36 47Q30 56 34 66" fill="none" stroke={PAL.sky} strokeWidth="4" />
     </g>
   ),
   'w.mond': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="60" cy="60" r="50" fill={SKIN.jada[0]} />
-      <path d="M22 56Q34 40 50 40Q56 40 60 44Q64 40 70 40Q86 40 98 56Q86 84 60 84T22 56Z" fill="#b5524f" />
-      <path d="M30 56Q46 52 60 54T90 56Q80 74 60 74T30 56Z" fill={PAL.mouth} />
-      <path d="M36 55Q48 53 60 54T84 55Q80 62 60 62T36 55Z" fill={PAL.white} />
-      <path d="M46 71Q60 62 74 71Q66 75 60 74.6T46 71Z" fill={PAL.clayLight} />
-      <path d="M48 21Q50 26 54 26M72 21Q70 26 66 26M50 95Q60 99 70 95" fill="none" stroke={SKIN.jada[1]} strokeWidth="3" />
-    </g>
+    <Uitsnede x={65} y={74} zoom={3.9}>
+      <Kop who="jada" expr="joy" gaze={[0, 0]} />
+    </Uitsnede>
   ),
   // "de tand": one big tooth.
   'w.tand': () => (
@@ -250,19 +238,12 @@ export default {
   ),
 
   // The colours: the same splash of paint as the other colours.
-  'w.wit': () => <><g stroke={PAL.line} strokeWidth="3.4"><Splash color={PAL.line} shade={PAL.line} /></g><Splash color={PAL.white} shade={PAL.mist} /></>,
-  'w.zwart': () => <Splash color="#1d2226" shade="#0c0f11" shine={PAL.steel} />,
-  'w.grijs': () => <Splash color={PAL.steel} shade={PAL.steelDark} />,
-  'w.bruin': () => <Splash color={PAL.brown} shade="#55311a" shine={PAL.card} />,
+  'w.wit': () => <Verfplas kleur="#ffffff" />,
+  'w.zwart': () => <Verfplas kleur="#1d2226" />,
+  'w.grijs': () => <Verfplas kleur={PAL.steel} />,
+  'w.bruin': () => <Verfplas kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
-  'w.jurk': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M44 12L48 12Q52 26 60 26T72 12L76 12Q78 24 84 30L76 50L98 98Q80 108 60 108T22 98L44 50L36 30Q42 24 44 12Z" fill={PAL.purple} />
-      <path d="M72 12L76 12Q78 24 84 30L76 50L98 98Q86 105 74 107Q78 76 68 50Z" fill={PAL.purpleShade} />
-      <path d="M44 48H76V56H44Z" fill={PAL.yellow} />
-      {[[40, 82], [56, 72], [60, 94], [76, 84], [36, 98]].map(([x, y]) => <circle key={y} cx={x} cy={y} r="3.6" fill={PAL.purpleLight} />)}
-    </g>
-  ),
+  'w.jurk': jurk,
   'w.hemd': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <path d="M44 14L60 24L76 14L98 24L112 84L96 88L88 52V108H32V52L24 88L8 84L22 24Z" fill={PAL.ice} />

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react';
+import { OmaKop } from '../echt/gezicht';
 import { PAL, SKIN, Shade, limb, r1, type Pt } from '../kit';
 
 /**
@@ -126,33 +127,14 @@ export function Forearm({ from, to, skin = SKIN.amina, sleeve }: { from: Pt; to:
 
 /** An older woman, head and shoulders (no cast member is that old): grey hair in a bun, glasses, a cardigan. */
 export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: number }) {
-  const [sk, sh] = SKIN.henk;
   return (
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`} strokeLinecap="round" strokeLinejoin="round">
-      <circle cx="60" cy="20" r="11" fill="#9aa2a9" />
       <path d="M18 134L20 114Q22 103 34 99.6L51 93.6H69L86 99.6Q98 103 100 114L102 134Z" fill={PAL.purple} />
       <path d="M69 93.6L86 99.6Q98 103 100 114L102 134H88Q88 112 76 97Z" fill={PAL.purpleShade} />
       <path d="M50 94L60 116L70 94Z" fill={PAL.paper} />
       <path d="M60 116V134" stroke={PAL.purpleShade} strokeWidth="1.8" />
       <circle cx="56" cy="123" r="1.8" fill={PAL.yellowLight} />
-      <path d="M51 74H69V95Q60 103 51 95Z" fill={sk} />
-      <path d="M51 80Q60 90 69 80V88Q60 94 51 88Z" fill={sh} />
-      <path d="M38 58C36 34 48 26 60 26S84 34 82 58L80 66H40Z" fill="#b9c0c6" />
-      <path d="M42.6 55C42.6 40 50.4 33 60 33S77.4 40 77.4 55L76.6 65C75.6 75 68 84 60 84S44.4 75 43.4 65Z" fill={sk} />
-      <path d="M70 36C75 40 77.4 47 77.4 55L76.6 65C75.8 73 71 79.4 65.6 82.6Q71 72 71.4 60Z" fill={sh} opacity=".6" />
-      <path d="M41.6 57C41 41 50 31 60 31S79 41 78.4 57C76 47 70 42 60 40.6C50 42 44 47 41.6 57Z" fill="#b9c0c6" />
-      <path d="M48 36Q54 31.6 61 32" fill="none" stroke="#d6dbdf" strokeWidth="1.6" />
-      <g fill="none" stroke={PAL.purpleShade} strokeWidth="1.8">
-        <circle cx="52" cy="59.6" r="6.6" />
-        <circle cx="68" cy="59.6" r="6.6" />
-        <path d="M58.6 59H61.4" />
-      </g>
-      <path d="M49.4 60.4Q52 57.6 54.6 60.4M65.4 60.4Q68 57.6 70.6 60.4" fill="none" stroke={PAL.ink} strokeWidth="2" />
-      <path d="M60.6 62L62 69Q60.6 70.4 58.6 70" fill="none" stroke={sh} strokeWidth="1.5" />
-      <path d="M46 68Q47.6 71 47 74M74 68Q72.4 71 73 74" fill="none" stroke={sh} strokeWidth="1.3" />
-      <path d="M53.4 74.4Q60 80 66.6 74.4" fill="none" stroke="#9a5a48" strokeWidth="2" />
-      <circle cx="42.4" cy="67" r="1.8" fill={PAL.yellowLight} />
-      <circle cx="77.6" cy="67" r="1.8" fill={PAL.yellowLight} />
+      <OmaKop />
     </g>
   );
 }

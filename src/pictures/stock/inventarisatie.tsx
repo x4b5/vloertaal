@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL } from '../kit';
-import { Clipboard, Rack } from './parts';
+import { Clipboard } from './parts';
+import { Rek } from '../echt/magazijn';
 
 export default {
   // "de inventarisatie": the stocktake (everybody counts all the stock) — the warehouse rack full of
@@ -9,7 +10,7 @@ export default {
   'w.inventarisatie': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={62} cy={106} rx={50} ry={4} />
-      <Rack x0={40} x1={112} beams={[38, 70, 100]} />
+      <g transform="translate(17 2) scale(.96)"><Rek lang={250} /></g>
       <Clipboard x={8} y={42} w={46} h={60} rows={4} ticked={3} />
       {/* The pen */}
       <path d="M58 52L40 86" stroke={PAL.blue} strokeWidth="5" />

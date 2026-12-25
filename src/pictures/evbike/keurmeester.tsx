@@ -14,7 +14,7 @@ export default {
       <rect x="105" y="12" width="7" height="94" rx="1.6" fill={PAL.blue} />
       <rect x="11" y="55" width="98" height="5" rx="1.6" fill={PAL.slate} />
       <g transform="translate(60 52) scale(0.8)">
-        <Car body={PAL.red} shade={PAL.redShade} />
+        <Car body={PAL.red} />
       </g>
       {/* The beam of the torch on the underside of the car */}
       <path d="M77 74L58 62H92Z" fill={PAL.yellowShine} opacity=".75" />

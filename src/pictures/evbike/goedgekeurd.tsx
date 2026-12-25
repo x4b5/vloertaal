@@ -9,7 +9,7 @@ export default {
     <g>
       <Ground cx={48} cy={104} rx={44} ry={4} />
       <g transform="translate(46 94) scale(0.86)">
-        <Car body={PAL.red} shade={PAL.redShade} />
+        <Car body={PAL.red} />
       </g>
       <Tick x={86} y={36} r={24} color={PAL.ok} shade={PAL.okShade} />
     </g>

@@ -20,7 +20,7 @@ export default {
       </g>
       {/* The small forklift far back in the lane */}
       <g transform="translate(84 38) scale(0.26)">
-        <Forklift load={false} detail={false} />
+        <Forklift load={false} />
       </g>
       {/* Bram walking across */}
       <Figure who="bram" x={52} y={104} s={0.9} step={0.7} />

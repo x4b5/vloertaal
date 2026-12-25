@@ -1,5 +1,8 @@
 import { useId, type JSX } from 'react';
 import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
+import { tomaat } from './echt/eten';
+import { laarzen } from './echt/spullen';
+import { regenpak } from './echt/textiel';
 
 /**
  * Word pictures, group 47 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -60,23 +63,6 @@ function Drop({ x, y, s = 1, slant = 18 }: { x: number; y: number; s?: number; s
     <g transform={`translate(${x} ${y}) rotate(${slant}) scale(${s})`}>
       <path d="M0 -9Q6 -1 6 3A6 6 0 0 1 -6 3Q-6 -1 0 -9Z" fill={PAL.sky} />
       <path d="M0 -9Q6 -1 6 3A6 6 0 0 1 0 9Z" fill={PAL.skyShade} opacity=".55" />
-    </g>
-  );
-}
-
-/** A tall rubber boot seen from the side, toe to the left; 56 wide and 82 tall at scale 1. */
-function Boot({ x, y, s = 1, back = false }: { x: number; y: number; s?: number; back?: boolean }) {
-  const base = back ? PAL.greenShade : PAL.green;
-  const shade = back ? '#23622c' : PAL.greenShade;
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="0" y="72" width="57" height="10" rx="4" fill={PAL.slateDark} />
-      <Shade color={shade} opacity={1} at={[60, 40, 16, 60]}>
-        <path d="M29 2H56V70Q56 77 49 77H10Q0 77 0 68Q0 59 12 56Q27 53 29 42Z" fill={base} />
-      </Shade>
-      <rect x="27" y="0" width="31" height="9" rx="3.5" fill={back ? PAL.green : '#62bd6f'} />
-      {!back && <Shine d="M35 18V40" width={3.4} opacity={0.4} />}
-      <path d="M6 66H50" stroke={shade} strokeWidth="2.4" strokeLinecap="round" />
     </g>
   );
 }
@@ -197,12 +183,7 @@ export default {
   ),
 
   // "de tomaat": the tomato — one big red tomato with its green crown
-  'w.tomaat': () => (
-    <g>
-      <Ground cy={104} rx={30} ry={4.5} />
-      <Tomato x={60} y={66} r={39} />
-    </g>
-  ),
+  'w.tomaat': tomaat,
 
   // "rijp": ripe — a big red tomato with a tick; the small one next to it is still green
   'w.rijp': () => (
@@ -255,29 +236,13 @@ export default {
   ),
 
   // "de laarzen": the boots — a pair of tall green rubber boots
-  'w.laarzen': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={48} ry={4.5} />
-      <Boot x={46} y={12} s={1.04} back />
-      <Boot x={12} y={16} s={1.08} />
-    </g>
-  ),
+  'w.laarzen': laarzen,
 
   // "het regenpak": the rain suit — a yellow jacket with a hood over yellow trousers, drops around
   // On the intro card: the rain drops fall past the suit, three rounds (it keeps raining).
   'w.regenpak': () => (
     <g>
-      <Shade color={PAL.yellowShade} opacity={1} at={[98, 60, 28, 60]}>
-        <g fill={PAL.yellow}>
-          <path d="M45 30Q44 10 60 10Q76 10 75 30Z" />
-          <path d="M42 27H78L104 60L93 69L81 54V64H39V54L27 69L16 60Z" strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="3" />
-          <path d="M40 69H80L84 108H66L60 80L54 108H36Z" strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="2" />
-        </g>
-      </Shade>
-      {/* Hood opening, zip, and the dark gap between jacket and trousers */}
-      <ellipse cx="60" cy="22" rx="9" ry="8" fill={PAL.orangeShade} />
-      <path d="M60 32V64" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinecap="round" />
-      <path d="M46 44H54M66 44H74" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinecap="round" />
+      {regenpak()}
       <Move kind="from" dy={-22}>
         <Drop x={20} y={24} s={0.8} />
         <Drop x={98} y={22} s={0.8} />

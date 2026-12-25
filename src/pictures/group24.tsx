@@ -1,9 +1,12 @@
-import { useId, type JSX, type ReactNode } from 'react';
+import { Uitsnede } from './echt/gezicht';
+import { Kop } from './leven/kop';
+import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, Box, Bubble, CurveArrow, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, limb } from './kit';
 import { LyingHead, SideBed } from './bed';
 import { Bust, Figure } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
+import { personenbusje } from './echt/voertuigen';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -145,28 +148,6 @@ function FlatCoin({ x, y, rx = 11 }: { x: number; y: number; rx?: number }) {
     <g>
       <ellipse cx={x} cy={y + 2.4} rx={rx} ry={rx * 0.36} fill={PAL.yellowShade} />
       <ellipse cx={x} cy={y} rx={rx} ry={rx * 0.36} fill={PAL.yellow} />
-    </g>
-  );
-}
-
-/** One eye, clipped so the iris stays inside the white. */
-function Eye() {
-  const id = `eye-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const shape = 'M14 64Q60 22 106 64Q60 100 14 64Z';
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><path d={shape} /></clipPath>
-      </defs>
-      <path d={shape} fill={PAL.white} />
-      <g clipPath={`url(#${id})`}>
-        <path d="M14 64Q60 100 106 64V100H14Z" fill={PAL.paperShade} opacity=".9" />
-        <circle cx="60" cy="62" r="21" fill={PAL.green} />
-        <circle cx="64" cy="66" r="17" fill={PAL.greenShade} opacity=".5" />
-        <circle cx="60" cy="62" r="10" fill={PAL.ink} />
-        <circle cx="53" cy="55" r="5" fill={PAL.white} />
-        <path d="M14 64Q60 22 106 64V40H14Z" fill="#000" opacity=".1" />
-      </g>
     </g>
   );
 }
@@ -489,15 +470,9 @@ export default {
 
   // "het oog": the eye — one big eye with its brow
   'w.oog': () => (
-    <g>
-      <Shade color={SKIN.jada[1]} opacity={1} at={[112, 66, 26, 52]}>
-        <ellipse cx="60" cy="62" rx="52" ry="42" fill={SKIN.jada[0]} />
-      </Shade>
-      <path d="M22 30Q58 8 98 28" fill="none" stroke="#1e1512" strokeWidth="7" strokeLinecap="round" />
-      <Eye />
-      <path d="M14 64Q60 22 106 64" fill="none" stroke={PAL.ink} strokeWidth="4" strokeLinecap="round" />
-      <path d="M30 51L24 44M44 43L40 35M60 41V32M76 43L80 35M90 51L96 44" stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
-    </g>
+    <Uitsnede x={57} y={57} zoom={6.6}>
+      <Kop who="jada" expr="neutral" gaze={[0, 0]} />
+    </Uitsnede>
   ),
 
   // "slapen": to sleep — Henk lies asleep in his bed, his head on the pillow, the blanket up to his chin;
@@ -624,32 +599,7 @@ export default {
 
   // "het busje": the van — a small van seen from the side
   // Moves: the van drives in from the left and stops where it is drawn (once).
-  'w.busje': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Move kind="from" dx={-40} once>
-      <Shade color={PAL.skyShade} opacity={1} at={[60, 106, 70, 20]}>
-        <path d="M10 92V38Q10 30 18 30H76Q82 30 86 36L100 58Q110 60 110 70V92Z" fill={PAL.sky} />
-      </Shade>
-      {/* Windows */}
-      <path d="M80 38H84L96 58H80Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="54" y="38" width="20" height="18" rx="3" fill={TINT} />
-      <rect x="18" y="38" width="30" height="18" rx="3" fill={TINT} />
-      {/* Sliding door, handle and stripe */}
-      <path d="M51 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <path d="M77 38V88" stroke={PAL.skyShade} strokeWidth="2" />
-      <rect x="56" y="62" width="8" height="3" rx="1.5" fill={PAL.skyShade} />
-      <rect x="10" y="68" width="100" height="6" fill={PAL.white} opacity=".85" />
-      <rect x="100" y="76" width="10" height="6" rx="2" fill={PAL.yellow} />
-      <Shine d="M15 36Q16 33 20 33" opacity={0.6} width={3} />
-      {/* Wheels */}
-      <circle cx="32" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="32" cy="92" r="4.6" fill={PAL.steel} />
-      <circle cx="88" cy="92" r="11" fill={PAL.slateDark} />
-      <circle cx="88" cy="92" r="4.6" fill={PAL.steel} />
-      </Move>
-    </g>
-  ),
+  'w.busje': personenbusje,
 
   // "het gewas": the crop (the plants that grow) — three young plants growing in the soil
   'w.gewas': () => (

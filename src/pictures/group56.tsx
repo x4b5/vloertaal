@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { kwast } from './echt/spullen';
 
 /**
  * Word pictures, group 56 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -73,27 +74,7 @@ export default {
 
   // "de kwast": the paintbrush — a wide flat brush lying level: a tall block of light bristles on
   // the left with a blue dipped tip, a steel band narrowing to a long wooden handle with a hole.
-  'w.kwast': () => (
-    <g strokeLinejoin="round">
-      {/* The handle, long, with its hanging hole */}
-      <Shade color={PAL.cardDark} opacity={1} at={[88, 70, 26, 5.5]}>
-        <path d="M58 52.5L101 53.5Q108 54 108 60Q108 66 101 66.5L58 67.5Z" fill={PAL.wood} />
-      </Shade>
-      <circle cx="100.5" cy="60" r="2.6" fill={PAL.cardDark} />
-      {/* The steel band, pinched in where it holds the handle, its underside in shade */}
-      <Shade color={PAL.steel} opacity={1} at={[50, 88, 12, 10]}>
-        <path d="M42 34.5H50Q53 34.5 53 38V46Q58 50 60 52V68Q58 70 53 74V82Q53 85.5 50 85.5H42Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M47.5 37.5V82.5" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" />
-      {/* The bristles: flaring out to the tip, the tip dipped in blue */}
-      <Shade color={PAL.cardShade} opacity={1} at={[28, 92, 30, 13]}>
-        <path d="M42 36L16 39Q12 39 12 43V77Q12 81 16 81L42 84Z" fill={LIGHT_WOOD} />
-      </Shade>
-      <path d="M23 38.2Q19.5 47 23.5 54Q19.5 61 23.5 68Q19.5 75 23 81.8L16 81Q12 81 12 77V43Q12 39 16 39Z" fill={PAINT[0]} />
-      <path d="M29 48H39M28 60H39M29 72H39" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      <Shine d="M70 56H94" width={2.6} opacity={0.5} />
-    </g>
-  ),
+  'w.kwast': kwast,
 
   // "het penseel": the small brush for corners — a green handle, thick at the band and tapering to
   // its end, a steel band and a flat tuft that flares out, its tip in blue; a stroke of blue paint

@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { Move, PAL } from '../kit';
+import { Auto } from '../echt/voertuigen';
 
 export default {
   // "de weegbrug": the weighbridge (a scale for cars and lorries) — a long flat steel plate set in the ground,
@@ -25,18 +26,7 @@ export default {
       <circle cx="101" cy="40" r="2" fill={PAL.ink} />
       {/* The car on the plate */}
       <Move kind="from" dx={-30} once>
-        <ellipse cx="50" cy="92" rx="36" ry="2.6" fill="#000" opacity=".18" />
-        <Shade color={PAL.blueShade} opacity={1} at={[88, 80, 8, 20]}>
-          <path d="M14 86V76Q14 70 22 68L32 54Q34 50 40 50H62Q68 50 72 56L78 66Q86 68 86 76V86Z" fill={PAL.blue} />
-        </Shade>
-        <path d="M36 56H48V66H30Z" fill={PAL.ice} />
-        <path d="M52 56H64L70 66H52Z" fill={PAL.ice} />
-        <rect x="12" y="74" width="6" height="5" rx="2" fill={PAL.yellow} />
-        <Shine d="M20 72Q24 68 30 68" width={2.6} opacity={0.6} />
-        <circle cx="28" cy="88" r="7" fill={PAL.ink} />
-        <circle cx="28" cy="88" r="2.8" fill={PAL.steel} />
-        <circle cx="72" cy="88" r="7" fill={PAL.ink} />
-        <circle cx="72" cy="88" r="2.8" fill={PAL.steel} />
+        <Auto kleur={PAL.blue} x={50} y={95} s={0.68} />
       </Move>
     </g>
   ),

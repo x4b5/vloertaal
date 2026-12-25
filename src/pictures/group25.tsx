@@ -1,6 +1,7 @@
 import { useId, type JSX } from 'react';
 import { Arrow, BUST, CurveArrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust, StrangerBust } from './bust';
+import { Auto } from './echt/voertuigen';
 
 /**
  * Word pictures, group 25 (keyed by id): the Entree topics at the end of the Taal track that
@@ -93,31 +94,6 @@ function Gear({ x, y, r, color, hole }: { x: number; y: number; r: number; color
       ))}
       <circle r={r * 0.86} fill={color} />
       <circle r={r * 0.36} fill={hole} />
-    </g>
-  );
-}
-
-/** A small car seen from the side, the middle of its underside at (x, y), facing right. */
-function Car({ x, y, k = 1, body = PAL.blue, shade = PAL.blueShade }: { x: number; y: number; k?: number; body?: string; shade?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <Shade color={shade} opacity={1} at={[52, 0, 18, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      {/* Windows */}
-      <path d="M-20 -25L-11 -36H0V-25Z" fill={PAL.ice} />
-      <path d="M5 -25V-36H14L24 -25Z" fill={PAL.ice} />
-      {/* Lights */}
-      <rect x="40" y="-18" width="6" height="5" rx="2" fill={PAL.yellowLight} />
-      <rect x="-44" y="-18" width="4" height="5" rx="1.6" fill={PAL.red} />
-      {/* Wheels */}
-      {[-25, 26].map((wx) => (
-        <g key={wx}>
-          <circle cx={wx} cy="0" r="10.5" fill={PAL.slateDark} />
-          <circle cx={wx} cy="0" r="4.6" fill={PAL.mist} />
-        </g>
-      ))}
-      <Shine d="M-38 -16Q-36 -20 -30 -20" opacity={0.5} width={3} />
     </g>
   );
 }
@@ -625,7 +601,7 @@ export default {
       <rect x="8" y="94" width="104" height="8" rx="4" fill={PAL.mist} />
       <path d="M20 98H34M52 98H66M84 98H98" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" />
       <Move kind="from" dx={-28} once>
-        <Car x={64} y={88} k={0.98} body={PAL.green} shade={PAL.greenShade} />
+        <Auto kleur={PAL.green} x={64} y={101} s={0.86} />
       </Move>
       <g stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" opacity=".8">
         <path d="M10 62H18M6 72H16M12 82H18" />

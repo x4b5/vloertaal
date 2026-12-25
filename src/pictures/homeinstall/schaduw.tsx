@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { useId } from 'react';
-import { PAL, Shade } from '../kit';
+import { PAL } from '../kit';
 import { RoofFace, SolarPanels, Sun } from './parts';
+import { Kruin } from '../echt/groen';
 
 export default {
   // "de schaduw": the shade — the roof with solar panels of "het zonnepaneel", but with a tree in front of
@@ -21,14 +22,7 @@ export default {
         </RoofFace>
         {/* The tree in front, on the right */}
         <path d="M94 110Q98 96 96 78H104Q102 96 108 110Z" fill={PAL.wood} />
-        <Shade color={PAL.greenShade} opacity={1} at={[118, 60, 14, 30]}>
-          <g fill={PAL.green}>
-            <circle cx="98" cy="54" r="15" />
-            <circle cx="86" cy="66" r="12" />
-            <circle cx="108" cy="68" r="11" />
-            <circle cx="97" cy="74" r="12" />
-          </g>
-        </Shade>
+        <Kruin bollen={[[98, 53, 14], [86, 65, 12], [107, 67, 11], [97, 73, 12]]} />
       </g>
     );
   },

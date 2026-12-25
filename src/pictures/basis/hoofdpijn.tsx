@@ -18,11 +18,11 @@ export default {
   // red zigzags of throbbing pain stand out on both sides of her head.
   'w.hoofdpijn': () => (
     <g strokeLinejoin="round">
-      {/* Both flat hands seen from the side (pose "side"), the palms on her temples, her arms from the
-          shoulders, the elbows down and out (6 December 2026) */}
+      {/* Her fingertips on both temples, the back of the hands to us, her arms from the shoulders with
+          the elbows down and out */}
       <Bust who="amina" x={60} y={126} scale={0.82} emotion="pain" bold reach={[
-        { side: 'l', pose: 'side', x: 36, y: 92, rotate: 6, scale: 0.62, elbow: [24, 122] },
-        { side: 'r', pose: 'side', x: 84, y: 92, rotate: -6, scale: 0.62, mirror: true, elbow: [96, 122] },
+        { side: 'l', pose: 'slaap', x: 36, y: 88, rotate: 4, scale: 0.62, elbow: [22, 118] },
+        { side: 'r', pose: 'slaap', x: 87, y: 88, rotate: -4, scale: 0.62, mirror: true, elbow: [98, 118] },
       ]} />
       {throb(20, 46, -1)}
       {throb(100, 46, 1)}

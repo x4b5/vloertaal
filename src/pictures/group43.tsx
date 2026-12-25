@@ -2,6 +2,10 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
 import { Arrow, Ground, Move, PAL, Shade, Shine, Sparkle, r1, type Pt } from './kit';
 import { Pose, PoseFrame, poseParts } from './poses';
+import { bed } from './echt/kamer';
+import { rollator } from './echt/rijwielen';
+import { tillift } from './echt/heffen';
+import { soft } from './licht';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -38,16 +42,6 @@ function Spiral({ cx, cy, r, turns = 2.25, color = PAL.sky, width = 4.6 }: { cx:
     return `${i ? 'L' : 'M'}${r1(cx + Math.cos(a) * rr)} ${r1(cy + Math.sin(a) * rr * 0.8)}`;
   }).join('');
   return <path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" strokeLinejoin="round" />;
-}
-
-/** A small castor wheel. */
-function Castor({ cx, cy, r = 6 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.42} fill={PAL.mist} />
-    </g>
-  );
 }
 
 /** A wooden chair seen from the side, its back on the left: the seat's top at y 83. */
@@ -149,8 +143,8 @@ export default {
           cheeks under it */}
       <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'side', x: 79, y: 90, rotate: -58, scale: 0.77, elbow: [92, 124], under: (
         <OnBust x={54} y={128} scale={0.92}>
-          <ellipse cx="50.4" cy="69.6" rx="5.6" ry="4.6" fill={PAL.leaf} opacity=".75" />
-          <ellipse cx="73.4" cy="68" rx="3" ry="4.4" fill={PAL.leaf} opacity=".75" />
+          <ellipse cx="50.4" cy="68.6" rx="9.5" ry="9" fill={soft(PAL.leaf)} opacity=".8" />
+          <ellipse cx="71" cy="67" rx="5" ry="8" fill={soft(PAL.leaf)} opacity=".8" />
         </OnBust>
       ) }]} />
       <path d="M90 24Q95 18 100 24T110 24M92 36Q96 31 100 36T108 36" fill="none" stroke={PAL.leaf} strokeWidth="4" strokeLinecap="round" />
@@ -196,83 +190,14 @@ export default {
 
   // "de tillift": the hoist — a wheeled base, a blue mast and boom, a purple sling hanging from the bar.
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.tillift': () => (
-    <g>
-      <Ground cx={58} cy={107} rx={46} ry={4} />
-      {/* Base with castors, push handle */}
-      <rect x="18" y="92" width="84" height="8" rx="4" fill={PAL.steel} />
-      <Castor cx={26} cy={102} />
-      <Castor cx={94} cy={102} />
-      <path d="M32 54H17" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      {/* Lifting strut, mast and boom */}
-      <path d="M33 76L56 34" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M32 94V30" fill="none" stroke={PAL.sky} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M36 92V36" stroke={PAL.skyShade} strokeWidth="3" strokeLinecap="round" />
-      {/* On the intro card the boom slowly lifts the sling up from low, around the top of the mast */}
-      <Move kind="turn" turn={14} at={[32, 30]} once>
-      <path d="M32 30L84 18" fill="none" stroke={PAL.sky} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <Shine d="M36 26L74 17" width={2.6} opacity={0.55} />
-      {/* Hanger bar and sling: they turn back as much around the boom's end, so they hang straight down */}
-      <Move kind="turn" turn={-14} at={[84, 18]}>
-      <path d="M84 18V36" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <path d="M66 38H102" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[108, 66, 12, 30]}>
-        <path d="M65 40L69 40L74 62Q84 70 94 62L99 40L103 40L106 66Q104 88 84 88Q64 88 62 66Z" fill={PAL.purple} stroke={PAL.purple} strokeWidth="2" strokeLinejoin="round" />
-      </Shade>
-      <Shine d="M68 70Q70 80 79 83" color={PAL.purpleLight} width={3} opacity={0.9} />
-      </Move>
-      </Move>
-    </g>
-  ),
+  'w.tillift': tillift,
 
   // "de rollator": the walking frame with wheels — a red frame, two small wheels, a seat, a basket, hand grips.
   // On the intro card the walking frame rolls in from the left and stops. Once and slowly (it rolls in and stops: it happens once).
-  'w.rollator': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={44} ry={4} />
-      <Move kind="from" dx={-32} once>
-        {/* Basket in front, under the seat */}
-        <path d="M64 60H98L93 82H69Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M73 62L75 82M81 62V82M90 62L87 82M66 71H96" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" />
-        {/* Frame: two legs, and the post up to the hand grip */}
-        <path d="M60 56L30 94M58 56L90 94" stroke={PAL.redShade} strokeWidth="8" strokeLinecap="round" />
-        <path d="M68 58L40 18" stroke={PAL.red} strokeWidth="8" strokeLinecap="round" />
-        <path d="M20 26Q28 34 38 27" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-        <path d="M42 17H20" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
-        {/* Seat */}
-        <rect x="42" y="52" width="50" height="10" rx="4.5" fill={PAL.slate} />
-        <path d="M47 55H86" stroke={PAL.steel} strokeWidth="2.2" strokeLinecap="round" />
-        <Castor cx={30} cy={94} r={12} />
-        <Castor cx={90} cy={94} r={12} />
-      </Move>
-    </g>
-  ),
+  'w.rollator': rollator,
 
   // "het bed": the bed — a care bed from the side: the head end raised, a pillow, a green blanket, wheels.
-  'w.bed': () => (
-    <g>
-      <Ground cx={60} cy={107} rx={50} ry={4} />
-      <rect x="20" y="78" width="6" height="20" rx="2" fill={PAL.steel} />
-      <rect x="94" y="78" width="6" height="20" rx="2" fill={PAL.steel} />
-      <Castor cx={23} cy={101} r={5.5} />
-      <Castor cx={97} cy={101} r={5.5} />
-      <path d="M34 76L28 58" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
-      {/* Head and foot board, frame */}
-      <rect x="9" y="26" width="8" height="58" rx="3.5" fill={PAL.wood} />
-      <rect x="103" y="50" width="8" height="34" rx="3.5" fill={PAL.cardDark} />
-      <rect x="12" y="72" width="96" height="9" rx="3" fill={PAL.slate} />
-      {/* Mattress: flat part and the raised head end */}
-      <rect x="48" y="60" width="56" height="13" rx="4" fill={PAL.mist} />
-      <path d="M52 66.5L22 40" stroke={PAL.mist} strokeWidth="13" strokeLinecap="round" />
-      <path d="M40 46L26 33.5" stroke="#e3f5ff" strokeWidth="11" strokeLinecap="round" />
-      <path d="M41 51L27 38.5" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" opacity=".7" />
-      {/* Blanket */}
-      <Shade color={PAL.greenShade} opacity={1} at={[108, 64, 14, 16]}>
-        <path d="M60 55H100Q104 55 104 59V73H56V59Q56 55 60 55Z" fill={PAL.green} />
-      </Shade>
-      <rect x="56" y="55" width="12" height="18" rx="3" fill={PAL.lime} />
-    </g>
-  ),
+  'w.bed': bed,
 
   // "opstaan": to get up — Henk gets up from the chair: his hips off the seat, the body forward, the
   // hands pushing on the knees; a green arrow up. On the intro card he rises from the seat (the pose

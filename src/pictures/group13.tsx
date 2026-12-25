@@ -2,8 +2,10 @@ import { useId, type JSX, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
-import { Bubble, Dots, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Bubble, Dots, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
 import { Bust } from './bust';
+import { ambulance, politie } from './echt/voertuigen';
+import { koffie } from './echt/spullen';
 
 /** Word pictures, group 13 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -104,17 +106,6 @@ function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', fl
   );
 }
 
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 11 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.48} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.18} fill={PAL.steel} />
-    </g>
-  );
-}
-
 /** A sun: yellow disc with orange rays. */
 function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
   const rays = Array.from({ length: 8 }, (_, k) => {
@@ -127,18 +118,6 @@ function Sun({ cx, cy, r = 14 }: { cx: number; cy: number; r?: number }) {
       <Shade color={PAL.yellowShade} opacity={0.9} at={[cx + r, cy + r * 0.4, r * 0.55, r * 1.2]}>
         <circle cx={cx} cy={cy} r={r} fill={PAL.yellow} />
       </Shade>
-    </g>
-  );
-}
-
-/** A six-armed "star of life" (as on Dutch ambulances), centred on (cx, cy). */
-function StarOfLife({ cx, cy, r, color = PAL.blue }: { cx: number; cy: number; r: number; color?: string }) {
-  return (
-    <g fill={color}>
-      {[0, 60, 120].map((a) => (
-        <rect key={a} x={cx - r * 0.3} y={cy - r} width={r * 0.6} height={r * 2} rx={r * 0.12} transform={`rotate(${a} ${cx} ${cy})`} />
-      ))}
-      <path d={`M${cx} ${cy + r * 0.62}V${cy - r * 0.62}`} stroke={PAL.white} strokeWidth={Math.max(1.4, r * 0.14)} strokeLinecap="round" />
     </g>
   );
 }
@@ -310,33 +289,7 @@ export default {
 
   // "de koffie": coffee — a coffee jug pouring a brown stream into a cup on a saucer
   // On the intro card the coffee streams from the jug into the cup (three rounds: a liquid flows).
-  'w.koffie': () => (
-    <g>
-      <Ground cx={70} cy={107} rx={34} ry={4} />
-      <Move kind="grow" grow={0.1}>
-        {/* Stream */}
-        <path d="M48 40Q62 44 66 70" fill="none" stroke={PAL.brown} strokeWidth="5" strokeLinecap="round" />
-      </Move>
-      {/* Jug, tilted */}
-      <g transform="rotate(-38 30 34)">
-        <path d="M14 20H46L44 52Q44 56 40 56H20Q16 56 16 52Z" fill={PAL.ice} opacity=".6" />
-        <path d="M15 34H45L44 52Q44 56 40 56H20Q16 56 16 52Z" fill={PAL.brown} />
-        <rect x="12" y="14" width="36" height="9" rx="3" fill={PAL.slate} />
-        <path d="M46 24Q58 26 56 38Q55 46 45 46" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-        <Shine d="M20 26V48" width={2.8} opacity={0.6} />
-      </g>
-      {/* Saucer and cup */}
-      <ellipse cx="70" cy="102" rx="34" ry="7" fill={PAL.steel} />
-      <ellipse cx="70" cy="99" rx="34" ry="7" fill={PAL.white} />
-      <path d="M96 78Q110 78 108 88Q106 96 94 94" fill="none" stroke={PAL.paperShade} strokeWidth="5" strokeLinecap="round" />
-      <Shade color={PAL.paperShade} opacity={1} at={[104, 86, 14, 30]}>
-        <path d="M44 72H96V84Q96 100 80 100H60Q44 100 44 84Z" fill={PAL.white} />
-      </Shade>
-      <ellipse cx="70" cy="72" rx="26" ry="6" fill={PAL.paperShade} />
-      <ellipse cx="70" cy="73" rx="22" ry="4.4" fill={PAL.brown} />
-      <Shine d="M50 80Q50 90 56 95" width={3} opacity={0.4} color={PAL.paperShade} />
-    </g>
-  ),
+  'w.koffie': koffie,
 
   // "het weer": the weather — sun, a cloud and rain together (what is it like outside?)
   // On the intro card the rain falls from the cloud (three rounds: it keeps raining).
@@ -439,33 +392,7 @@ export default {
   // "de politie": the police — a Dutch police car: white, with blue and red-orange stripes and
   // a blue light on the roof
   // On the intro card the police car drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
-  'w.politie': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={4.5} />
-      <Move kind="from" dx={-40} once>
-        {/* Light bar and flashes */}
-        <Motion x={56} y={30} dir={-90} spread={120} n={5} len={8} gap={14} color={PAL.sky} width={3.6} />
-        <rect x="46" y="28" width="22" height="8" rx="3" fill={PAL.blue} />
-        <rect x="57" y="28" width="11" height="8" rx="3" fill={PAL.blueShade} />
-        {/* Body */}
-        <path d="M30 40Q34 34 42 34H76Q84 34 90 42L98 56H108Q112 56 112 62V86Q112 92 106 92H14Q8 92 8 86V64Q8 58 14 58H22Z" fill={PAL.mist} transform="translate(0 3)" />
-        <Shade color={PAL.paperShade} opacity={1} at={[118, 80, 20, 30]}>
-          <path d="M30 40Q34 34 42 34H76Q84 34 90 42L98 56H108Q112 56 112 62V86Q112 92 106 92H14Q8 92 8 86V64Q8 58 14 58H22Z" fill={PAL.white} />
-        </Shade>
-        {/* Windows */}
-        <path d="M33 56L38 43Q40 40 44 40H56V56Z" fill={PAL.slate} />
-        <path d="M62 40H74Q80 40 84 45L92 56H62Z" fill={PAL.slate} />
-        <path d="M40 46L44 42" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
-        {/* Stripes */}
-        <path d="M8 66H112V76H8Z" fill={PAL.blue} />
-        <path d="M8 76H112V81H8Z" fill={PAL.red} />
-        {/* Bumper lamp */}
-        <rect x="104" y="60" width="7" height="5" rx="2" fill={PAL.yellowLight} />
-        <Wheel cx={32} cy={92} r={12} />
-        <Wheel cx={88} cy={92} r={12} />
-      </Move>
-    </g>
-  ),
+  'w.politie': politie,
 
   // "de hulp": the help — a red-and-white life ring (help for someone in trouble)
   'w.hulp': () => {
@@ -631,35 +558,7 @@ export default {
   // "de ambulance": the ambulance — a Dutch yellow ambulance with the blue-and-yellow check
   // band, a blue light on the roof and the blue star of life
   // On the intro card the ambulance drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
-  'w.ambulance': () => (
-    <g>
-      <Ground cx={60} cy={102} rx={50} ry={4.5} />
-      <Move kind="from" dx={-40} once>
-        <Motion x={36} y={28} dir={-90} spread={120} n={5} len={8} gap={12} color={PAL.sky} width={3.6} />
-        <rect x="28" y="24" width="18" height="8" rx="3" fill={PAL.blue} />
-        {/* Body: box at the back (left), cab at the front (right) */}
-        <path d="M14 30H78Q82 30 82 34V46H96Q100 46 103 50L110 62Q112 65 112 69V86Q112 92 106 92H14Q8 92 8 86V36Q8 30 14 30Z" fill={PAL.yellowShade} transform="translate(0 3)" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[120, 80, 18, 34]}>
-          <path d="M14 30H78Q82 30 82 34V46H96Q100 46 103 50L110 62Q112 65 112 69V86Q112 92 106 92H14Q8 92 8 86V36Q8 30 14 30Z" fill={PAL.yellow} />
-        </Shade>
-        {/* Cab window */}
-        <path d="M86 52H96Q99 52 101 55L106 64H86Z" fill={PAL.slate} />
-        {/* Check band */}
-        {Array.from({ length: 13 }, (_, i) => (
-          <rect key={i} x={8 + i * 8} y={i % 2 ? 72 : 66} width="8" height="6" fill={PAL.blue} />
-        ))}
-        {Array.from({ length: 13 }, (_, i) => (
-          <rect key={`b${i}`} x={8 + i * 8} y={i % 2 ? 66 : 72} width="8" height="6" fill={PAL.yellowLight} />
-        ))}
-        {/* Star of life */}
-        <circle cx="40" cy="48" r="13" fill={PAL.white} />
-        <StarOfLife cx={40} cy={48} r={10} />
-        <Shine d="M13 44V38Q13 35 16 35" width={3} opacity={0.6} color={PAL.yellowShine} />
-        <Wheel cx={30} cy={92} r={12} />
-        <Wheel cx={90} cy={92} r={12} />
-      </Move>
-    </g>
-  ),
+  'w.ambulance': ambulance,
 
   // "de brief": the letter — an opened envelope with the letter (a page of text) coming out
   'w.brief': () => (

@@ -1,6 +1,9 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade, Shine } from './kit';
+import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
+import { lossen } from './echt/achterkant';
+import { pompwagen } from './echt/heffen';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -42,16 +45,6 @@ import { Arrow, Box, Clock, ExclaimMark, Ground, Move, PAL, QuestionMark, Shade,
 
 const TINT = '#e3f5ff';
 
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** A flat cardboard box seen from the front (the boxes of "de stelling", ./group4.tsx). */
 function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -117,50 +110,6 @@ function PalletFront({ x, y, w }: { x: number; y: number; w: number }) {
       <rect x={x} y={y} width={w} height="4" rx="1.5" fill={PAL.card} />
       {[x, x + w / 2 - 3.5, x + w - 7].map((bx) => <rect key={bx} x={bx} y={y + 3} width="7" height="6" fill={PAL.cardShade} />)}
       <rect x={x} y={y + 8} width={w} height="4" rx="1.5" fill={PAL.card} />
-    </g>
-  );
-}
-
-/**
- * The white delivery van of "de bestelbus" (./group36.tsx), side on, nose to the right: the same
- * van in "de schade". Keep the two in step.
- */
-function Van() {
-  return (
-    <g>
-      <Shade color={PAL.paperShade} opacity={1} at={[60, 104, 72, 22]}>
-        <path d="M8 92V34Q8 26 16 26H78V92Z" fill={PAL.paper} />
-      </Shade>
-      <Shade color={PAL.mist} opacity={1} at={[112, 80, 16, 30]}>
-        <path d="M76 92V38Q76 34 80 34H92Q97 34 100 39L109 58Q112 61 112 68V92Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M83 41H93L102 58H83Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M78 30V90" stroke={PAL.paperShade} strokeWidth="2.4" />
-      <rect x="8" y="64" width="104" height="9" fill={PAL.orange} />
-      <rect x="8" y="70" width="104" height="3" fill={PAL.orangeShade} />
-      <rect x="104" y="78" width="8" height="6" rx="2" fill={PAL.yellow} />
-      <Wheel cx={30} cy={92} r={11} />
-      <Wheel cx={92} cy={92} r={11} />
-    </g>
-  );
-}
-
-/**
- * A small car from the side, nose to the left, its brake light on. (0, 0) is on the sill between
- * the wheels, at the height of the wheel centres; about 90 wide and 51 tall at scale 1 (the car
- * of ./group49.tsx).
- */
-function Car({ x, y, k, body, shade }: { x: number; y: number; k: number; body: string; shade: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${k})`}>
-      <Shade color={shade} opacity={1} at={[52, -20, 22, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      <path d="M-20 -24L-11 -35Q-10 -36 -7 -36H1V-24Z" fill={PAL.ice} />
-      <path d="M5 -36H13Q16 -36 18 -34L25 -24H5Z" fill={PAL.ice} />
-      <rect x="38" y="-19" width="8" height="8" rx="2.5" fill={PAL.red} />
-      <Wheel cx={-25} cy={0} r={10} />
-      <Wheel cx={26} cy={0} r={10} />
     </g>
   );
 }
@@ -316,31 +265,7 @@ export default {
   // "de vrachtwagen": the truck — a long grey trailer with a blue stripe behind a red cab, on
   // three wheels (not the white van of "de bestelbus").
   // On the intro card: the lorry drives in from the left and stops (once, slowly).
-  'w.vrachtwagen': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={54} ry={4} />
-      <Move kind="slow" dx={-44} once>
-      <rect x="8" y="82" width="104" height="7" rx="2" fill={PAL.slate} />
-      {/* Trailer */}
-      <Shade color={PAL.steel} opacity={0.5} at={[40, 92, 50, 16]}>
-        <rect x="6" y="26" width="70" height="58" rx="4" fill={PAL.mist} />
-      </Shade>
-      <path d="M29 30V56M53 30V56" stroke={PAL.steel} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-      <rect x="6" y="58" width="70" height="8" fill={PAL.sky} />
-      <rect x="6" y="63.500" width="70" height="2.500" fill={PAL.skyShade} />
-      <Shine d="M12 32H34" opacity={0.8} width={3} />
-      {/* Cab */}
-      <Shade color={PAL.redShade} opacity={1} at={[114, 70, 12, 30]}>
-        <path d="M80 86V46Q80 40 86 40H97Q102 40 104 45L112 62V86Z" fill={PAL.red} />
-      </Shade>
-      <path d="M86 46H96L103 62H86Z" fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="106" y="71" width="6" height="7" rx="2" fill={PAL.yellow} />
-      <Wheel cx={22} cy={92} />
-      <Wheel cx={44} cy={92} />
-      <Wheel cx={95} cy={92} />
-      </Move>
-    </g>
-  ),
+  'w.vrachtwagen': vrachtwagen,
 
   // "de chauffeur": the driver — Bram behind the steering wheel, both hands on it ("rijden" is
   // the wheel and two hands, no face).
@@ -361,53 +286,12 @@ export default {
   // "lossen": to unload — the open back of the trailer; an arrow comes out of it to the boxes
   // that stand on a pallet on the floor ("inladen" is an arrow into a van).
   // On the intro card: the box on its pallet comes out of the trailer onto the floor.
-  'w.lossen': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="8" y="82" width="48" height="6" rx="2" fill={PAL.slate} />
-      <rect x="8" y="22" width="48" height="62" rx="4" fill={PAL.mist} />
-      <rect x="8" y="56" width="36" height="8" fill={PAL.sky} />
-      <rect x="8" y="61.500" width="36" height="2.500" fill={PAL.skyShade} />
-      {/* The open back */}
-      <rect x="40" y="26" width="16" height="54" rx="2" fill={PAL.slateDark} />
-      <rect x="56" y="22" width="5" height="62" rx="2" fill={PAL.steel} />
-      <Wheel cx={26} cy={94} />
-      {/* On the floor */}
-      <Move kind="from" dx={-34}>
-        <PalletFront x={66} y={92} w={44} />
-        <Box x={70} y={62} w={30} h={30} depth={9} />
-      </Move>
-      <Arrow from={[48, 42]} to={[98, 42]} color={PAL.sky} width={8} head={13} />
-    </g>
-  ),
+  'w.lossen': lossen,
 
   // "de pompwagen": the pallet truck — long low steel forks under a pallet with a box, an orange
   // pump on a big wheel and a long handle to pull it by.
   // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.pompwagen': () => (
-    <g>
-      <Ground cx={62} cy={106} rx={50} ry={4} />
-      {/* On the intro card the forks lift the pallet a little off the floor */}
-      <Move kind="from" dy={9} once>
-        <Box x={52} y={42} w={40} h={36} depth={12} />
-        <PalletFront x={42} y={78} w={66} />
-        {/* Forks */}
-        <rect x="30" y="91" width="80" height="6" rx="2.5" fill={PAL.steel} />
-      </Move>
-      {/* The forks' small wheel */}
-      <circle cx="101" cy="101" r="4.500" fill={PAL.slateDark} />
-      {/* Handle */}
-      <path d="M28 68L19 28" stroke={PAL.slate} strokeWidth="5.5" strokeLinecap="round" />
-      <ellipse cx="17" cy="21" rx="8" ry="6.500" fill="none" stroke={PAL.slate} strokeWidth="5" transform="rotate(-12 17 21)" />
-      {/* Pump */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[40, 82, 8, 24]}>
-        <rect x="18" y="64" width="20" height="34" rx="5" fill={PAL.orange} />
-      </Shade>
-      <Shine d="M23 70V84" color={PAL.yellowShine} opacity={0.6} width={3} />
-      <circle cx="28" cy="98" r="8.500" fill={PAL.slateDark} />
-      <circle cx="28" cy="98" r="3.500" fill={PAL.mist} />
-    </g>
-  ),
+  'w.pompwagen': pompwagen,
 
   // "de folie": the wrap — a stack of boxes on a pallet under thin shiny blue film; the roll
   // stands next to it, the film still on the stack.
@@ -477,12 +361,10 @@ export default {
     <g>
       <Ground cx={60} cy={104} rx={48} ry={4} />
       <g transform="translate(60 104) scale(0.84) translate(-60 -104)">
-        <Van />
+        <Bus x={60} y={106} s={1.12} />
         {/* Crumpled corner, scratches, the broken light */}
-        <path d="M8 72L18 79L11 85L20 92H8Z" fill={PAL.steel} />
-        <rect x="8" y="46" width="7" height="13" rx="2" fill={PAL.red} />
-        <path d="M8 52L15 49M11 59L13 53" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" />
-        <path d="M22 34L36 46L29 52L46 62M40 32L54 46M24 56L38 62" fill="none" stroke={PAL.slate} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M6 76L15 82L10 88L18 95L7 94Z" fill={PAL.steelDark} />
+        <path d="M18 40L31 52L25 58L42 70M36 40L48 54M20 63L33 71" fill="none" stroke={PAL.slate} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
       </g>
       <circle cx="34" cy="21.500" r="14" fill={PAL.redShade} />
       <circle cx="34" cy="20" r="14" fill={PAL.red} />
@@ -495,20 +377,12 @@ export default {
   'w.deuk': () => (
     <g>
       <Ground cx={60} cy={100} rx={52} ry={4} />
-      {/* The car: body, roof and windows, wheels */}
-      <path d="M8 84V66Q8 58 16 56L32 52L44 36Q48 32 54 32H82Q88 32 92 38L102 52Q112 54 112 64V84Z" fill={PAL.sky} />
-      <path d="M8 76H112V86H8Z" fill={PAL.skyShade} />
-      <path d="M48 38H66V54H38Z" fill={PAL.ice} />
-      <path d="M70 38H84Q88 38 90 42L96 54H70Z" fill={PAL.ice} />
-      <path d="M68 36V84" stroke={PAL.skyShade} strokeWidth="2" />
-      <path d="M30 56V84" stroke={PAL.skyShade} strokeWidth="2" />
-      <circle cx="28" cy="88" r="11" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <circle cx="28" cy="88" r="4.5" fill={PAL.steel} />
-      <circle cx="92" cy="88" r="11" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <circle cx="92" cy="88" r="4.5" fill={PAL.steel} />
+      <Auto kleur={PAL.sky} y={102} />
       {/* The dent in the front door */}
-      <ellipse cx="50" cy="68" rx="11" ry="8" fill={PAL.skyShade} />
-      <path d="M41 72Q50 79 60 70" fill="none" stroke={PAL.ice} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M40 65L45 61L51 62.5L58 61.5L61 67L58 73L51 75.5L43 73Z" fill="#134a73" />
+      <path d="M45 61L48 67.5L43 73L40 65ZM51 62.5L58 61.5L54 67Z" fill="#0c3654" />
+      <path d="M48 67.5L54 67L58 73L51 75.5Z" fill="#4fa9e0" />
+      <path d="M43 73.5L51 76.4L58.6 73.6L61.5 67" fill="none" stroke="#c4e6f8" strokeWidth="1.4" strokeLinejoin="round" strokeLinecap="round" />
       <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
     </g>
   ),
@@ -619,12 +493,12 @@ export default {
   'w.file': () => (
     <g>
       <Ground cx={60} cy={55} rx={52} ry={3} />
-      <Car x={24} y={50} k={0.38} body={PAL.green} shade={PAL.greenShade} />
-      <Car x={60} y={50} k={0.38} body={PAL.steel} shade={PAL.slate} />
-      <Car x={96} y={50} k={0.38} body={PAL.clay} shade={PAL.clayShade} />
+      <Auto kleur={PAL.green} x={22} y={52} s={0.34} />
+      <Auto kleur="#c9d0d5" x={60} y={52} s={0.34} />
+      <Auto kleur={PAL.red} x={98} y={52} s={0.34} />
       <Ground cx={60} cy={101} rx={54} ry={4} />
-      <Car x={35} y={95} k={0.52} body={PAL.blue} shade={PAL.blueShade} />
-      <Car x={85} y={95} k={0.52} body={PAL.yellow} shade={PAL.yellowShade} />
+      <Auto kleur={PAL.blue} x={31} y={101} s={0.5} />
+      <Auto kleur={PAL.yellow} x={89} y={101} s={0.5} />
     </g>
   ),
 

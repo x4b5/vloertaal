@@ -3,6 +3,7 @@ import type { JSX } from 'react';
 import { Arrow, CurveArrow, Ground, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Vest } from './gear';
 import { Bust } from './bust';
+import { stukken } from './echt/textiel';
 
 /**
  * Word pictures, group 18 (keyed by id): the first day (l.arrive: entrance, reception, canteen,
@@ -169,11 +170,8 @@ export default {
       <rect x="10" y="16" width="100" height="8" rx="3" fill={PAL.wood} />
       <rect x="10" y="21" width="100" height="3" rx="1.5" fill={PAL.cardDark} />
       <path d="M38 22V30M84 22V30" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      {/* Green fleece jacket: body, sleeves, collar, zip */}
-      <path d="M22 34Q24 29 32 28H44Q52 29 54 34L58 70H50L49 48V78H27V48L26 70H18Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M49 48V78H44V30Q52 31 54 34L58 70H50Z" fill={PAL.greenShade} opacity=".6" />
-      <path d="M32 28L38 36L44 28" fill="none" stroke={PAL.greenShade} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M38 36V76" stroke={PAL.lime} strokeWidth="2" />
+      {/* Green work jacket on its hanger */}
+      <g transform="translate(9 25) scale(.5)">{stukken.werkhemd()}</g>
       {/* Hi-vis vest */}
       <Vest x={84} y={30} s={0.5} />
       {/* Bench */}

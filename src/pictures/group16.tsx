@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Arrow, Box, Bubble, Calendar, Clock, ExclaimMark, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick, limb } from './kit';
 import { Bust, Figure } from './bust';
 import { Pose } from './poses';
+import { alsEenTrein } from './echt/weg';
 
 /**
  * Word pictures, group 16 (keyed by id): "Uitdrukkingen en gezegden" (src/content/sayings.ts).
@@ -64,29 +65,7 @@ export default {
   // "als een trein": like a train (going very well) — a modern yellow train at full speed on the
   // rails, speed lines behind it (style B, 2 December 2026: no longer a toy steam engine).
   // On the intro card: the train drives in from the left along the rail and stops (once, slowly).
-  'w.alseentrein': () => (
-    <g strokeLinejoin="round">
-      {/* Style B (2 December 2026): a modern train at full speed, no longer a toy steam engine */}
-      <rect x="4" y="100" width="112" height="4" rx="1" fill={PAL.slate} />
-      <path d="M2 58H14M6 68H18M2 78H14" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".8" />
-      <Move kind="slow" dx={-44} once>
-        {/* The bogies and wheels */}
-        <rect x="24" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
-        <rect x="70" y="86" width="26" height="6" rx="1" fill={PAL.slateDark} />
-        {[30, 44, 76, 90].map((cx) => <circle key={cx} cx={cx} cy={95} r="4.6" fill={PAL.slate} />)}
-        {/* The body: a long carriage with a sloping nose to the right */}
-        <path d="M20 48H82Q96 48 104 62L110 78Q111.4 86 104 86H20Q18 86 18 84V50Q18 48 20 48Z" fill={PAL.yellow} />
-        <path d="M18 78H110.4Q111 86 104 86H20Q18 86 18 84Z" fill={PAL.yellowShade} />
-        <path d="M18 70H108L109.4 74.6H18Z" fill={PAL.blue} />
-        {/* Windows, the door, the cab window and the head light */}
-        {[24, 40, 56].map((x) => <rect key={x} x={x} y="54" width="12" height="10" rx="1.4" fill={PAL.slateDark} />)}
-        <rect x="72" y="53" width="8" height="25" rx="1" fill={PAL.yellowShade} />
-        <path d="M86 53H90Q97 54 101 64H86Z" fill={PAL.slateDark} />
-        <circle cx="106" cy="81" r="2.2" fill={PAL.white} />
-        <Shine d="M24 51H66" width={2.4} opacity={0.6} color={PAL.yellowShine} />
-      </Move>
-    </g>
-  ),
+  'w.alseentrein': alsEenTrein,
 
   // "de handen uit de mouwen": the hands out of the sleeves (to get going, work hard) — round 8
   // (5 December 2026), the meaning as a scene: Bram, ready to start, rolls up the sleeve of his raised

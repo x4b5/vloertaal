@@ -1,5 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { aardbei, appel } from '../echt/eten';
+import { Kruin } from '../echt/groen';
 
 /**
  * Word pictures of "Picking fruit" (u.field, l.fruit). The six are shown side by side as answer
@@ -49,11 +51,7 @@ const tree = (x: number, y: number, s: number, far = false) => (
     <ellipse cx="0" cy="0" rx="13" ry="2.6" fill="#000" opacity=".14" />
     <path d="M-2.6 0L-2.2 -16H2.2L2.6 0Z" fill={far ? PAL.woodShade : PAL.wood} />
     <path d="M0 -14L-6 -22M0 -15L6 -23" stroke={far ? PAL.woodShade : PAL.wood} strokeWidth="2.6" strokeLinecap="round" />
-    <Shade color={far ? PAL.okShade : PAL.greenShade} opacity={1} at={[14, -26, 9, 18]}>
-      <circle cx="0" cy="-32" r="15" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="-9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-      <circle cx="9" cy="-24" r="9" fill={far ? PAL.greenShade : PAL.green} />
-    </Shade>
+    <Kruin bollen={[[0, -32, 14], [-9, -24, 9], [9, -24, 9]]} kleur={far ? '#2c6e38' : '#3a8a45'} />
     {[[-7, -36], [5, -40], [8, -27], [-6, -24], [0, -30]].map(([ax, ay]) => (
       <circle key={`${ax}${ay}`} cx={ax} cy={ay} r="3.3" fill={PAL.red} />
     ))}
@@ -63,42 +61,10 @@ const tree = (x: number, y: number, s: number, far = false) => (
 export default {
   // "de aardbei": the strawberry — one big red berry, wide at the top and pointed at the bottom,
   // dotted with yellow seeds, under its green crown of pointed leaves and a short stalk.
-  'w.aardbei': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={105} rx={26} ry={4} />
-      <Shade color={PAL.redShade} opacity={1} at={[94, 64, 22, 46]}>
-        <path d="M60 104C44 98 22 76 22 54C22 38 38 32 60 36C82 32 98 38 98 54C98 76 76 98 60 104Z" fill={PAL.red} />
-      </Shade>
-      {/* The seeds, in rows that follow the berry */}
-      {[
-        [38, 52], [52, 50], [68, 50], [82, 52],
-        [32, 64], [46, 63], [60, 62], [74, 63], [88, 64],
-        [40, 76], [54, 75], [68, 75], [80, 76],
-        [48, 87], [60, 87], [72, 87], [60, 97],
-      ].map(([sx, sy]) => (
-        <ellipse key={`${sx}-${sy}`} cx={sx} cy={sy} rx="1.7" ry="2.7" fill={PAL.yellowLight} transform={`rotate(${(sx - 60) * 0.5} ${sx} ${sy})`} />
-      ))}
-      <Shine d="M30 56Q30 46 38 43" width={4} opacity={0.55} />
-      {/* The crown: pointed leaves spread over the top, and the stalk */}
-      <g fill={PAL.green}>
-        <path d="M60 40L30 38Q40 30 54 33Z" />
-        <path d="M60 40L90 38Q80 30 66 33Z" fill={PAL.greenShade} />
-        <path d="M60 41L40 52Q44 40 56 37Z" />
-        <path d="M60 41L80 52Q76 40 64 37Z" fill={PAL.greenShade} />
-        <path d="M60 42L56 30Q60 26 64 30Z" />
-        <path d="M60 42L50 28Q48 34 54 39Z" fill={PAL.leaf} />
-      </g>
-      <path d="M60 34Q60 22 66 14" fill="none" stroke={PAL.greenShade} strokeWidth="4.4" />
-    </g>
-  ),
+  'w.aardbei': aardbei,
 
   // "de appel": the apple — one big shiny red apple with its brown stalk and a green leaf.
-  'w.appel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={104} rx={30} ry={4.5} />
-      <Apple x={60} y={66} r={38} leafy />
-    </g>
-  ),
+  'w.appel': appel,
 
   // "de boomgaard": the orchard — two rows of small apple trees, red apples in every crown, on a
   // strip of grass: the back row smaller and darker (further away), the front row large.

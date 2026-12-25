@@ -2,6 +2,7 @@ import { useId, type CSSProperties, type ReactNode } from 'react';
 import type { CharacterId } from './Characters';
 import type { Expr, TalkFrame } from './Faces';
 import { PAL, SKIN, r1 } from '../pictures/kit';
+import { soft } from '../pictures/licht';
 
 /**
  * The cast's heads with more life (the owner, 23 December 2026: "het lijkt nog te veel op houten
@@ -12,14 +13,9 @@ import { PAL, SKIN, r1 } from '../pictures/kit';
  * the celebrations and the logo busts all draw this one.
  */
 
-const INK = '#2f2a28';
 export const DARK = '#5e2723';
 export const ln = (d: string, c: string, w: number, o?: number) => <path d={d} fill="none" stroke={c} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={o} />;
 
-/** The eyes' middles: the near one (left) and the far one, a little narrower. */
-const N = 56.4;
-const F = 70;
-const Y = 60;
 
 export interface Face {
   /** Brow heights (inner, outer end) and arch: the near brow, the far brow. */
@@ -30,38 +26,48 @@ export interface Face {
   /** Closed eyes: a line that bends down (asleep, > 0), up (laughing, < 0), or squeezed. */
   shut?: number | 'tight';
   look?: [number, number];
-  mouth: ReactNode | ((lip: string) => ReactNode);
+  mouth: Mond;
   cheeks?: number;
   /** Two short lines between the brows. */
   frown?: boolean;
 }
 
-export const teeth = (d: string) => <path d={d} fill="#fff" />;
-export const under = (lip: string) => ln('M61.8 81.4Q64.4 82.2 66.6 81.2', lip, 1.2, 0.35);
+/**
+ * A mouth. Closed: how much the corners go up (+) or down (-), and how far the middle of the line
+ * bends (`mid`, + down), with `scheef` for a corner that goes the other way. Open: which shape.
+ */
+export type Mond = { hoek: number; mid?: number; scheef?: number; dun?: boolean } | 'praat' | 'klein' | 'rond' | 'lach' | 'schreeuw' | 'pijn' | 'schrik' | 'tanden';
 
 export const FACE: Record<Expr | 'talk', Face> = {
-  neutral: { brow: [-9.2, -8, -1.8, -9.4, -7.8, -1.6], open: 1.12, mouth: (l) => <>{ln('M59.2 76.4C61.4 77.9 66 77.8 68.6 75.9', l, 1.7)}{under(l)}</> },
-  thinking: { brow: [-7, -7.4, -0.8, -11, -9.2, -2], open: 0.95, look: [1, -1], mouth: (l) => <>{ln('M60.6 77.6C62.4 76.2 65.4 76.8 67.6 75.4', l, 1.8)}{under(l)}</> },
-  pleased: { brow: [-9.4, -8, -2, -9.6, -7.8, -1.8], open: 1.08, low: 0.4, cheeks: 0.55, mouth: (l) => <>{ln('M57.8 74.8C60.2 79 66.8 79.2 69.8 74.2', l, 1.9)}{ln('M56.9 74.9Q57.4 73.9 58.5 73.8', l, 1.3, 0.7)}{under(l)}</> },
-  joy: {
-    brow: [-10.4, -8.6, -2.4, -10.6, -8.4, -2.2], open: 0.8, low: 0.8, cheeks: 0.75,
-    mouth: (
-      <>
-        <path d="M56.9 73.2C60.6 74.8 67 74.6 70.6 72.6C70.6 78.4 67.4 81.6 63.6 81.5C59.9 81.3 57.2 78 56.9 73.2Z" fill={DARK} />
-        {teeth('M58 74.1C61.2 75.2 66.8 75 69.8 73.4C69.6 74.9 69.2 75.8 68.6 76.4C65.6 77.3 61.8 77.3 59.2 76.7C58.6 76 58.2 75.2 58 74.1Z')}
-        <path d="M60.8 80.1C62.4 78.6 65.6 78.6 67 79.6C65.6 81.6 62.6 81.9 60.8 80.1Z" fill="#b5544c" />
-      </>
-    ),
-  },
-  disappointed: { brow: [-10.4, -7, 0, -10.4, -6.8, 0], open: 0.72, look: [0.2, 0.7], mouth: (l) => <>{ln('M59.4 78.4C61.6 75.8 66 75.6 68.4 77.6', l, 1.8)}{under(l)}</> },
-  talk: {
-    brow: [-9.6, -8.4, -2, -9.8, -8.2, -1.8], open: 1,
-    mouth: <><path d="M59.4 75.4C62 74.2 66.2 74 68.6 74.8C69 78.4 66.8 80.6 64.2 80.6C61.6 80.6 59.4 78.6 59.4 75.4Z" fill={DARK} />{teeth('M60.5 75.9C62.8 75.1 65.8 74.9 67.7 75.4L67.3 76.8C65 76.5 62.8 76.7 60.9 77.2Z')}<path d="M61.6 79.4C62.8 78.2 65.4 78.2 66.6 79.2C65.4 80.6 63 80.8 61.6 79.4Z" fill="#b5544c" /></>,
-  },
+  neutral: { brow: [-9.2, -8, -1.8, -9.4, -7.8, -1.6], open: 1.12, mouth: { hoek: 1.5 } },
+  thinking: { brow: [-7, -7.4, -0.8, -11, -9.2, -2], open: 0.95, look: [1, -1], mouth: { hoek: -1, scheef: 4, dun: true } },
+  pleased: { brow: [-9.4, -8, -2, -9.6, -7.8, -1.8], open: 1.02, low: 0.4, cheeks: 0.55, mouth: { hoek: 9, mid: 3 } },
+  joy: { brow: [-10.4, -8.6, -2.4, -10.6, -8.4, -2.2], open: 0.86, low: 0.8, cheeks: 0.8, mouth: 'lach' },
+  disappointed: { brow: [-10.4, -7, 0, -10.4, -6.8, 0], open: 0.72, look: [0.2, 0.7], mouth: { hoek: -7, mid: -2 } },
+  talk: { brow: [-9.6, -8.4, -2, -9.8, -8.2, -1.8], open: 1, mouth: 'praat' },
 };
-/** Between closed and open, and a rounded mouth, while talking. */
-const SMALL = <path d="M59.8 76C62.2 75.2 66 75 68.4 75.4C68 77.8 66 78.8 64 78.8C62 78.8 60.2 77.8 59.8 76Z" fill={DARK} />;
-const ROUND = <ellipse cx="64" cy="77.6" rx="3.2" ry="3" fill={DARK} />;
+
+/** A colour part of the way to another one. */
+export const meng = (a: string, b: string, k: number): string =>
+  `#${[1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('')}`;
+/** Skin goes warm in the shade (toward red brown), not grey: its light, its shade, its deepest lines, its lips and its cheeks. */
+const tones = new Map<string, Record<'licht' | 'schaduw' | 'diep' | 'lip' | 'wang', string>>();
+export function huid(skin: string) {
+  let t = tones.get(skin);
+  if (!t) {
+    tones.set(skin, (t = {
+      licht: meng(skin, '#fff0d8', 0.42), schaduw: meng(skin, '#7a2f1c', 0.4), diep: meng(skin, '#3d130c', 0.7), lip: meng(skin, '#a8323a', 0.44), wang: meng(skin, '#d6543c', 0.34),
+    }));
+  }
+  return t;
+}
+/** A soft spot of light or shade. */
+export const Gloed = ({ x, y, rx, ry, c, o = 0.6, r }: { x: number; y: number; rx: number; ry: number; c: string; o?: number; r?: number }) => (
+  <ellipse cx={x} cy={y} rx={rx} ry={ry} fill={soft(c)} opacity={o} transform={r ? `rotate(${r} ${x} ${y})` : undefined} />
+);
+
+/** The big box a face is drawn in: the middle of the face at 0, 0, the chin at 114, the hairline at -110. */
+const GROOT = 'translate(58.2 61.3) scale(.217)';
 
 /** What makes a face someone's own: the brows, the eyes, the lips. */
 export interface Trekken { brow: string; bw: number; iris: string; lip: string; lash?: boolean; older?: boolean; /** A child: a small nose, rounder eyes, no lines in the skin. */ child?: boolean }
@@ -72,67 +78,150 @@ const LOOK: Record<CharacterId, Trekken> = {
   jada: { brow: '#1e1512', bw: 2.1, iris: '#4a2d1a', lip: '#54271d', lash: true },
 };
 
-function Eye({ cx, far, f, own, look }: { cx: number; far: boolean; f: Face; own: Trekken; look: [number, number] }) {
+/** An eye in the big box, `w` half its width: white in its own shade, iris, light, lid, crease, lashes. */
+function Eye({ x, w, far, f, own, look, h }: { x: number; w: number; far: boolean; f: Face; own: Trekken; look: [number, number]; h: ReturnType<typeof huid> }) {
   const id = `oog-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const { iris, lash } = own;
-  const w = far ? 3.1 : 3.8;
-  if (f.shut === 'tight') {
-    return ln(far ? `M${cx + 2.6} ${Y - 1.6}L${cx - 2.2} ${Y + 0.3}L${cx + 2.6} ${Y + 1.7}` : `M${cx - 3} ${Y - 1.6}L${cx + 2.6} ${Y + 0.3}L${cx - 3} ${Y + 1.7}`, INK, 1.7);
-  }
+  const y = -6;
+  const { iris, lash, child } = own;
+  const lid = lash ? '#1d100c' : h.diep;
+  const socket = !child && <Gloed x={x} y={y - 3} rx={w * 1.6} ry={w * 1.25} c={h.schaduw} o={0.45} />;
+  const uit = far ? 1 : -1; // where the outer corner is
   if (f.shut !== undefined) {
-    return <>{ln(`M${r1(cx - w)} ${Y + 0.4}Q${cx} ${r1(Y + 0.4 + (f.shut as number) * 1.5)} ${r1(cx + w)} ${Y + 0.2}`, INK, 1.8)}{lash && f.shut > 0 && ln(far ? `M${cx + w} ${Y + 0.2}l1.4 .8` : `M${cx - w} ${Y + 0.4}l-1.5 .8`, INK, 1.1)}</>;
+    const bend = f.shut === 'tight' ? 6 : f.shut * 4.5;
+    return (
+      <>
+        {socket}
+        {ln(`M${x - w} ${y + 1}C${x - w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w * 0.4} ${r1(y + 1 + bend * 1.3)} ${x + w} ${y + 1}`, lid, 4.6)}
+        {lash && f.shut !== 'tight' && ln(`M${x + uit * w} ${y + 1}l${uit * 7} ${bend > 0 ? 4 : -4}M${x + uit * w * 0.6} ${r1(y + bend * 0.7)}l${uit * 5} ${bend > 0 ? 6 : -5}`, lid, 3)}
+        {f.shut === 'tight' && ln(`M${x - w * 0.8} ${y - 8}C${x - w * 0.3} ${y - 11} ${x + w * 0.4} ${y - 11} ${x + w * 0.85} ${y - 7}M${x - w * 0.6} ${y + 14}C${x - w * 0.1} ${y + 17} ${x + w * 0.4} ${y + 16} ${x + w * 0.7} ${y + 13}M${x + uit * (w + 4)} ${y - 5}l${uit * 9} -5M${x + uit * (w + 4)} ${y + 3}l${uit * 10} 2`, h.schaduw, 2.4)}
+      </>
+    );
   }
-  const top = 2.75 * f.open;
-  const low = 1.9 - (f.low ?? 0) * 1.5;
-  const shape = `M${r1(cx - w)} ${Y + 0.5}C${r1(cx - w * 0.5)} ${r1(Y - top)} ${r1(cx + w * 0.5)} ${r1(Y - top)} ${r1(cx + w)} ${Y + 0.2}C${r1(cx + w * 0.5)} ${r1(Y + low)} ${r1(cx - w * 0.5)} ${r1(Y + low)} ${r1(cx - w)} ${Y + 0.5}Z`;
-  const ix = r1(cx + 0.5 + look[0] * 1.1);
-  const iy = r1(Y - 0.1 + look[1] * 0.9);
+  const top = w * 0.66 * f.open;
+  const low = w * (0.5 - (f.low ?? 0) * 0.26);
+  const rand = `M${x - w} ${y + (far ? -1 : 2)}C${r1(x - w * 0.5)} ${r1(y - top)} ${r1(x + w * 0.45)} ${r1(y - top * 1.04)} ${x + w} ${y + (far ? 2 : -1)}`;
+  const vorm = `${rand}C${r1(x + w * 0.5)} ${r1(y + low)} ${r1(x - w * 0.5)} ${r1(y + low)} ${x - w} ${y + (far ? -1 : 2)}Z`;
+  const ix = r1(x + 2 + look[0] * w * 0.28);
+  const iy = r1(y - 0.6 + look[1] * 4);
+  const r = w * (child ? 0.6 : 0.5);
   return (
     <>
-      <clipPath id={id}><path d={shape} /></clipPath>
-      <path d={shape} fill="#f8f1e8" />
+      {socket}
+      <clipPath id={id}><path d={vorm} /></clipPath>
+      <path d={vorm} fill="#f8f3ec" />
       <g clipPath={`url(#${id})`}>
-        <ellipse cx={ix} cy={iy} rx={(far ? 1.75 : 1.95) * (own.child ? 1.15 : 1)} ry={own.child ? 2.4 : 2.05} fill={iris} />
-        <ellipse cx={ix} cy={iy} rx={far ? 1.05 : 1.2} ry="1.3" fill={INK} />
-        <circle cx={ix + 0.7} cy={iy - 0.7} r=".55" fill="#fff" />
+        <ellipse cx={ix} cy={iy} rx={r1(r)} ry={r1(r * 1.1)} fill={iris} />
+        <ellipse cx={ix} cy={r1(iy + r * 0.45)} rx={r1(r * 0.65)} ry={r1(r * 0.45)} fill={meng(iris, '#ffdca8', 0.4)} opacity=".6" />
+        <ellipse cx={ix} cy={iy} rx={r1(r * 0.5)} ry={r1(r * 0.56)} fill="#120a08" />
+        {ln(rand, '#4a2c22', w * 0.42, 0.26)}
+        <circle cx={r1(ix - r * 0.34)} cy={r1(iy - r * 0.42)} r={r1(r * 0.26)} fill="#fff" />
       </g>
-      {/* The upper lid: the line that gives an eye its look */}
-      {ln(`M${r1(cx - w)} ${Y + 0.5}C${r1(cx - w * 0.5)} ${r1(Y - top)} ${r1(cx + w * 0.5)} ${r1(Y - top)} ${r1(cx + w)} ${Y + 0.2}`, INK, 1.35)}
-      {lash && ln(far ? `M${r1(cx + w)} ${Y + 0.2}l1.3 -1` : `M${r1(cx - w)} ${Y + 0.5}l-1.6 -1`, INK, 1.2)}
+      {ln(rand, lid, lash ? 4 : 3.2)}
+      {lash && ln(`M${x + uit * w} ${y + 1.5}l${uit * 5} -4`, lid, 3)}
+      {f.open > 0.65 && ln(`M${r1(x - w * 0.9)} ${r1(y - top * 1.05)}C${r1(x - w * 0.4)} ${r1(y - top * 1.6)} ${r1(x + w * 0.4)} ${r1(y - top * 1.6)} ${r1(x + w * 0.9)} ${r1(y - top * 1.05)}`, h.diep, 1.8, 0.5)}
+      {ln(`M${r1(x - w * 0.7)} ${r1(y + low * 0.75)}C${r1(x - w * 0.2)} ${r1(y + low * 1.1)} ${r1(x + w * 0.3)} ${r1(y + low * 1.08)} ${r1(x + w * 0.75)} ${r1(y + low * 0.7)}`, h.diep, 1.5, 0.45)}
     </>
   );
 }
 
-export function Features({ own, shade, f, look, moustache = false, blink = 4.2 }: { own: Trekken; shade: string; f: Face; look: [number, number]; moustache?: boolean; blink?: number }) {
-  const { brow, bw, lip, older, child } = own;
-  const smile = child ? 0 : f.cheeks ?? 0;
-  const [ni, no, na, fi, fo, fa] = f.brow;
-  const mouthDown = moustache ? 1.4 : 0;
+const DONKER = '#4a120f';
+/** The mouth in the big box: its middle at x 33, y 66. */
+function Lippen({ m, own, h }: { m: Mond; own: Trekken; h: ReturnType<typeof huid> }) {
+  const vol = own.lash ? 1 : own.child ? 0.7 : 0.55;
+  const lip = own.lip;
+  const boven = meng(lip, h.diep, 0.24);
+  if (typeof m === 'object') {
+    // Two lips round the line between them; the corners up in a smile, down in sadness
+    const { hoek, mid = 0, scheef = 0 } = m;
+    const v = m.dun ? vol * 0.6 : vol;
+    const [xl, xr] = [6 - Math.max(0, hoek) * 0.5, 60 + Math.max(0, hoek) * 0.35];
+    const [yl, yr] = [r1(66 - hoek), r1(64 - hoek * 0.9 - scheef)];
+    const q = 67 + mid;
+    const lijn = `M${xl} ${yl}C${xl + 12} ${r1(q - 1)} 26 ${r1(q - 1)} 34 ${q}C43 ${r1(q - 1)} ${xr - 9} ${r1(q - 2)} ${xr} ${yr}`;
+    return (
+      <>
+        <path d={`${lijn}C${xr - 6} ${r1(q - 8 * v - 2)} 42 ${r1(q - 11 * v - 2)} 35 ${r1(q - 8 * v - 1)}C27 ${r1(q - 11 * v - 2)} ${xl + 12} ${r1(q - 8 * v - 1)} ${xl} ${yl}Z`} fill={boven} />
+        <path d={`${lijn}C${xr - 7} ${r1(q + 10 * v + 2)} 45 ${r1(q + 13 * v + 4)} 34 ${r1(q + 13 * v + 4)}C22 ${r1(q + 13 * v + 4)} ${xl + 9} ${r1(q + 9 * v + 2)} ${xl} ${yl}Z`} fill={lip} />
+        <Gloed x={34} y={q + 6 * v + 3} rx={13} ry={4} c={h.licht} o={0.5} />
+        {ln(lijn, h.diep, 3)}
+        {hoek > 5 && ln(`M${xl - 4} ${yl - 5}Q${xl - 4} ${yl + 1} ${xl + 1} ${yl + 3}M${xr + 3} ${yr - 5}Q${xr + 4} ${yr} ${xr} ${yr + 3}`, h.schaduw, 2.6, 0.9)}
+        {hoek < -4 && ln(`M${xl - 3} ${yl + 1}l-3 6M${xr + 2} ${yr + 1}l3 6`, h.schaduw, 2.6, 0.8)}
+      </>
+    );
+  }
+  // An open mouth: its outline, the teeth, the tongue, the lips round it
+  const VORM: Record<Extract<Mond, string>, [string, string?, string?]> = {
+    praat: ['M8 62C18 57 28 54 35 56C41 54 50 56 58 61C57 77 47 85 34 85C21 85 11 76 8 62Z', 'M13 62C24 59 44 58 54 61C52 67 46 69 34 69C24 69 16 67 13 62Z', 'M18 79C24 73 42 73 48 78C44 84 40 85 34 85C27 85 21 83 18 79Z'],
+    klein: ['M12 64C22 59 28 58 35 59C41 58 48 59 55 63C52 73 45 77 34 77C23 77 15 73 12 64Z', 'M17 64C26 61 42 61 50 63C46 67 42 68 34 68C26 68 21 67 17 64Z'],
+    rond: ['M18 68C18 58 26 54 34 54C43 54 50 59 50 68C50 79 43 84 34 84C25 84 18 79 18 68Z'],
+    lach: ['M0 54C16 59 48 59 65 52C63 74 50 84 35 84C19 84 5 74 0 54Z', 'M3 56C18 61 47 61 63 54C60 67 49 72 35 72C20 72 8 67 3 56Z', 'M18 79C26 72 44 72 51 78C46 83 41 84 35 84C28 84 22 82 18 79Z'],
+    schreeuw: ['M2 54C16 47 50 46 64 53C68 74 58 98 34 98C10 98 -2 76 2 54Z', 'M7 56C20 50 48 50 60 55C59 62 50 63 34 63C18 63 9 62 7 56Z', 'M14 90C22 79 46 79 54 88C48 95 42 98 34 98C26 98 18 95 14 90Z'],
+    pijn: ['M4 74C15 60 28 56 36 57C45 56 56 60 63 71C57 82 46 84 34 84C21 84 10 82 4 74Z', 'M9 73C20 62 47 61 58 71C52 80 43 81 34 81C23 81 14 80 9 73Z'],
+    schrik: ['M12 74C12 58 24 52 34 52C45 52 55 58 55 72C53 82 45 86 34 86C22 86 14 82 12 74Z', 'M17 64C24 56 44 56 50 63C45 65 40 65 34 65C27 65 22 65 17 64Z'],
+    tanden: ['M4 62C16 58 50 57 62 60C62 74 52 80 34 80C16 80 6 74 4 62Z', 'M8 64C18 61 48 60 58 62C57 72 49 76 34 76C19 76 10 72 8 64Z'],
+  };
+  const [vorm, tand, tong] = VORM[m];
   return (
     <>
+      <path d={vorm} fill={DONKER} stroke={lip} strokeWidth={r1(5 + vol * 5)} strokeLinejoin="round" />
+      <path d={vorm} fill={DONKER} />
+      {tand && <path d={tand} fill="#fcf8f1" />}
+      {(m === 'lach' || m === 'pijn' || m === 'tanden') && ln('M18 62V72M27 62V74M36 62V74M45 62V73M53 60V70', '#cdbfb0', 1, 0.7)}
+      {tong && <path d={tong} fill="#c25a52" />}
+      <Gloed x={34} y={91} rx={12} ry={3.4} c={h.licht} o={0.55} />
+    </>
+  );
+}
+
+export function Features({ own, skin, f, look, moustache = false, blink = 4.2 }: { own: Trekken; skin: string; f: Face; look: [number, number]; moustache?: boolean; blink?: number }) {
+  const { brow, bw, older, child } = own;
+  const h = huid(skin);
+  const smile = child ? 0 : f.cheeks ?? 0;
+  const [ni, no, na, fi, fo, fa] = f.brow;
+  // The brow heights are in the character box, from the eyes
+  const b = (v: number) => r1(-6 + v / 0.217 + 8);
+  const d = bw * 1.7;
+  const wb = (x0: number, y0: number, x1: number, y1: number, arch: number, dik0: number, dik1: number) => {
+    const [mx, my] = [(x0 + x1) / 2, r1((y0 + y1) / 2 + arch * 4.2)];
+    return `M${x0} ${r1(y0 - dik0 / 2)}Q${mx} ${r1(my - d * 0.55)} ${x1} ${r1(y1 - dik1 / 2)}L${x1} ${r1(y1 + dik1 / 2)}Q${mx} ${r1(my + d * 0.65)} ${x0} ${r1(y0 + dik0 / 2)}Z`;
+  };
+  return (
+    <g transform={GROOT}>
       <g className={f.shut === undefined ? 'ch-eyes' : undefined} style={{ '--blink': `${blink}s` } as CSSProperties}>
-        <Eye cx={N} far={false} f={f} own={own} look={look} />
-        <Eye cx={F} far f={f} own={own} look={look} />
+        <Eye x={0} w={child ? 18 : 17.5} far={false} f={f} own={own} look={look} h={h} />
+        <Eye x={58} w={child ? 15 : 13.5} far f={f} own={own} look={look} h={h} />
       </g>
-      {/* The lid's crease, and the lower lid that a smile pushes up */}
-      {f.shut === undefined && f.open > 0.65 && ln(`M${N - 3} ${r1(Y - 3.3 * f.open)}Q${N} ${r1(Y - 4.9 * f.open)} ${N + 3.2} ${r1(Y - 3.2 * f.open)}M${F - 2.6} ${r1(Y - 3.3 * f.open)}Q${F} ${r1(Y - 4.8 * f.open)} ${F + 2.4} ${r1(Y - 3.2 * f.open)}`, shade, 1)}
-      {(older || smile > 0.6) && ln(`M${N - 2.6} 63.7Q${N} 64.8 ${N + 2.6} 63.7M${F - 2.2} 63.5Q${F} 64.5 ${F + 2.2} 63.4`, shade, 1.1, 0.8)}
-      {/* The brows, thicker at the nose */}
-      {ln(`M${N - 4.8} ${r1(Y + no)}Q${N - 0.6} ${r1(Y + (ni + no) / 2 + na)} ${N + 4.2} ${r1(Y + ni)}`, brow, bw)}
-      {ln(`M${F - 3.2} ${r1(Y + fi)}Q${F + 0.6} ${r1(Y + (fi + fo) / 2 + fa)} ${F + 3.8} ${r1(Y + fo)}`, brow, bw)}
-      {f.frown && ln('M62.4 52.4L63 55.4M65.6 52.4L65.2 55.2', shade, 1.2)}
-      {/* The nose: its ridge on the far side, the tip and the near wing */}
-      {child ? ln('M66.4 65.2C67 66.6 67.8 67.8 67 68.8C66.2 69.6 65 69.5 64 69', shade, 1.6) : (
+      {(older || smile > 0.6) && ln('M-14 12Q0 18 13 12M48 12Q58 17 68 11', h.schaduw, 2.2, 0.55)}
+      {/* The brows: full at the nose, thin at the temple */}
+      <path d={wb(-22, b(no), 24, b(ni), na, d * 0.35, d)} fill={brow} />
+      <path d={wb(45, b(fi), 77, b(fo), fa, d, d * 0.35)} fill={brow} />
+      {f.frown && ln('M31 -36Q36 -30 34 -22M44 -36Q41 -30 42 -23', h.schaduw, 3)}
+      {/* The nose: the far side in shade, light along its ridge, the wing and the nostrils */}
+      {child ? (
         <>
-          {ln('M66 60.6C66.9 64 69 66.8 68.6 69C68.2 70.7 66 71 64 70.4', shade, 1.7)}
-          {ln('M61.4 69.4Q60.8 70.6 61.8 71.2', shade, 1.3, 0.8)}
+          {ln('M44 24C50 29 50 36 43 38C38 40 32 39 29 36', h.schaduw, 3.6, 0.9)}
+          <Gloed x={42} y={29} rx={9} ry={7} c={h.licht} o={0.8} />
+        </>
+      ) : (
+        <>
+          <path d="M46 -20C43 -8 48 8 58 23C63 31 59 39 50 40L43 36C48 30 48 24 44 14C40 2 39 -8 46 -20Z" fill={h.schaduw} opacity=".55" />
+          {ln('M45 -8C46 2 50 12 58 23C63 31 59 39 51 40', h.diep, 2.2, 0.6)}
+          <Gloed x={40} y={6} rx={6} ry={27} c={h.licht} o={0.8} r={-14} />
+          <Gloed x={48} y={27} rx={9} ry={8} c={h.licht} o={0.85} />
+          {ln('M22 27C17 31 18 40 25 40C30 38 34 41 39 43C44 44 48 42 52 40', h.diep, 2.2, 0.65)}
+          <ellipse cx="33" cy="39" rx="5" ry="2.4" fill={h.diep} opacity=".8" />
+          <ellipse cx="50" cy="39" rx="3" ry="1.8" fill={h.diep} opacity=".65" />
         </>
       )}
-      {/* The folds of a smile */}
-      {smile > 0 && ln(`M58.8 70C57 71.4 56 72.8 55.6 74.4M71.6 69.8Q72.4 71.2 72.4 72.6`, shade, 1.1, smile * 0.8)}
-      {older && ln('M58.8 70.2C57 71.8 56.2 73.8 56.2 76M71.6 70Q72.2 72 71.8 74M49 57.6L46.8 56.6M49 60.4L46.6 60.6M55.6 46.6Q63 45 70.6 46.4', shade, 1.1, 0.75)}
-      <g transform={mouthDown ? `translate(0 ${mouthDown})` : undefined}>{typeof f.mouth === 'function' ? f.mouth(lip) : f.mouth}</g>
-    </>
+      {/* A child's lower face is short: a smaller mouth, higher and nearer the middle, or it hangs over the chin */}
+      <g transform={moustache ? 'translate(0 5)' : child ? 'translate(27 53) scale(.8) translate(-33 -66)' : undefined}>
+        <Lippen m={f.mouth} own={own} h={h} />
+      </g>
+      {!child && <Gloed x={34} y={99} rx={20} ry={5} c={h.schaduw} o={0.55} />}
+      {/* The folds of a smile, and the lines of someone older */}
+      {(smile > 0 || older) && ln('M17 40C7 45 -1 53 -4 63M64 40C69 46 71 53 70 59', h.schaduw, older ? 3 : 2.4, older ? 0.75 : r1(smile * 0.75))}
+      {older && ln('M-24 -10L-34 -15M-24 -4L-36 -3M-23 2L-33 8M-14 -62C6 -69 40 -69 64 -62M-6 -76C14 -82 38 -82 58 -76', h.schaduw, 2.4, 0.6)}
+    </g>
   );
 }
 
@@ -142,33 +231,52 @@ export const SIDE_D = 'M71 37.4C75 42 77 48 76.6 55C76.4 58 77.4 60 77.2 62.4C77
 export const EAR_D = 'M45.6 55.6C41.6 53.2 38.6 56 39.2 60.4C39.8 64.6 42 68 45.6 67.4Z';
 export const NECK_SHADE_D = 'M50.8 77C55 84 62 88 68.7 86.4C68.8 88.4 69.2 90.4 69.8 92.4C61.6 92.6 54 88.4 50.3 82.4Z';
 
-/** The skull behind the face: the back of the head on the left. */
-export function Skin({ who }: { who: CharacterId }) {
-  const [skin, shade] = SKIN[who];
+/** The face's skin: the temple, the cheekbone, the jaw and the chin as soft planes. */
+export function Vel({ skin }: { skin: string }) {
+  const h = huid(skin);
+  const id = `vel-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   return (
-    <>
-      <path d={FACE_D} fill={skin} />
-      <path d={SIDE_D} fill={shade} opacity=".6" />
-    </>
+    <g transform={GROOT}>
+      <clipPath id={id}><path d={GELAAT} /></clipPath>
+      <path d={GELAAT} fill={skin} />
+      <g clipPath={`url(#${id})`}>
+        <Gloed x={86} y={0} rx={40} ry={112} c={h.schaduw} o={0.85} />
+        <Gloed x={-62} y={44} rx={48} ry={66} c={h.schaduw} o={0.55} />
+        <Gloed x={-20} y={62} rx={38} ry={24} c={h.schaduw} o={0.4} r={38} />
+        <Gloed x={18} y={122} rx={72} ry={26} c={h.schaduw} o={0.85} />
+        <Gloed x={-10} y={28} rx={30} ry={20} c={h.wang} o={0.6} />
+        <Gloed x={64} y={30} rx={14} ry={16} c={h.wang} o={0.5} />
+        <Gloed x={14} y={-70} rx={54} ry={32} c={h.licht} o={0.7} />
+        <Gloed x={-18} y={12} rx={24} ry={11} c={h.licht} o={0.6} r={18} />
+        <Gloed x={26} y={104} rx={18} ry={10} c={h.licht} o={0.55} />
+      </g>
+    </g>
   );
 }
+const GELAAT = 'M-68 -40C-64 -100 -12 -126 26 -124C62 -122 82 -90 82 -60C82 -46 79 -38 78 -28C77 -18 82 -6 83 6C84 26 76 46 70 62C66 78 61 92 50 104C40 116 16 118 2 112C-24 104 -52 80 -62 52C-70 30 -72 0 -68 -40Z';
+
+/** The skull behind the face: the back of the head on the left. */
+export const Skin = ({ who }: { who: CharacterId }) => <Vel skin={SKIN[who][0]} />;
 
 export function Ear({ who }: { who: CharacterId }) {
-  const [skin, shade] = SKIN[who];
+  const [skin] = SKIN[who];
+  const h = huid(skin);
   return (
     <>
       <path d={EAR_D} fill={skin} />
-      {ln('M42 58.2C40.8 60.4 42 63.6 44 64.8M42.4 60.8Q43.8 60.2 44.4 61.6', shade, 1.2)}
+      {ln('M44.8 57C41.6 55.4 40.2 58 41 61.4M43.8 59.6C42.6 60.8 43.4 62.4 44.2 63.4C44.6 64.6 43.8 65.4 43 65.4', h.schaduw, 1, 0.9)}
     </>
   );
 }
 
 export function Neck({ who }: { who: CharacterId }) {
-  const [skin, shade] = SKIN[who];
+  const [skin] = SKIN[who];
+  const h = huid(skin);
   return (
     <>
       <path d="M50.4 72C51 80 50.6 88 47.6 96.6H71.6C69.2 91 68.6 86 68.6 80Z" fill={skin} />
-      <path d={NECK_SHADE_D} fill={shade} />
+      <path d={NECK_SHADE_D} fill={h.schaduw} opacity=".75" />
+      {ln('M66.4 87C66 90.4 64.6 93.4 62.4 95.6', h.schaduw, 1.1, 0.7)}
     </>
   );
 }
@@ -313,7 +421,7 @@ export function Kop({ who, expr = 'pleased', f = FACE[expr], gaze = [0.4, 0], ne
   /** The features a little further round (px): the moving figures look away or back. */
   shift?: number;
 }) {
-  const face = frame === null ? f : { ...f, mouth: frame === 0 ? FACE.neutral.mouth : frame === 1 ? SMALL : frame === 2 ? FACE.talk.mouth : ROUND };
+  const face: Face = frame === null ? f : { ...f, mouth: frame === 0 ? FACE.neutral.mouth : frame === 1 ? 'klein' : frame === 2 ? 'praat' : 'rond' };
   return (
     <>
       {BACK[who]}
@@ -322,7 +430,7 @@ export function Kop({ who, expr = 'pleased', f = FACE[expr], gaze = [0.4, 0], ne
       <Skin who={who} />
       {who !== 'amina' && <Ear who={who} />}
       <g className="ch-j ch-turn" style={shift ? { translate: `${shift}px 0` } : undefined}>
-        <Features own={LOOK[who]} shade={SKIN[who][1]} f={face} look={f.look ?? gaze} moustache={who === 'henk'} blink={blink} />
+        <Features own={LOOK[who]} skin={SKIN[who][0]} f={face} look={f.look ?? gaze} moustache={who === 'henk'} blink={blink} />
       </g>
       <Front who={who} bare={bare} />
     </>

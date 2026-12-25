@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { ExclaimMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { terras, tafel } from './echt/magazijn';
 
 /**
  * Word pictures, group 44 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -263,52 +264,10 @@ export default {
   ),
 
   // "het terras": the terrace — an orange parasol over a small bare table and two chairs outside
-  'w.terras': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      {/* Chairs */}
-      <g fill={PAL.blue}>
-        <rect x="10" y="64" width="5" height="42" rx="2" />
-        <rect x="10" y="84" width="22" height="5" rx="2" />
-        <rect x="28" y="86" width="4.4" height="20" rx="2" />
-        <rect x="105" y="64" width="5" height="42" rx="2" fill={PAL.blueShade} />
-        <rect x="88" y="84" width="22" height="5" rx="2" fill={PAL.blueShade} />
-        <rect x="87.6" y="86" width="4.4" height="20" rx="2" fill={PAL.blueShade} />
-      </g>
-      {/* Pole and foot */}
-      <rect x="57.5" y="30" width="5" height="74" rx="2" fill={PAL.slate} />
-      <rect x="48" y="100" width="24" height="6" rx="3" fill={PAL.slateDark} />
-      {/* Table */}
-      <ellipse cx="60" cy="77" rx="25" ry="6" fill={PAL.cardDark} />
-      <ellipse cx="60" cy="74" rx="25" ry="6" fill={PAL.card} />
-      {/* Parasol */}
-      <circle cx="60" cy="12" r="3.4" fill={PAL.slate} />
-      <Shade color={PAL.orangeShade} opacity={0.9} at={[108, 34, 22, 30]}>
-        <path d="M10 46C18 22 40 13 60 13C80 13 102 22 110 46Q101 40 93.3 46Q85 40 76.7 46Q68 40 60 46Q52 40 43.3 46Q35 40 26.7 46Q19 40 10 46Z" fill={PAL.orange} />
-      </Shade>
-      <path d="M60 13C50 20 45 32 43.3 46Q52 40 60 46Q68 40 76.7 46C75 32 70 20 60 13Z" fill={PAL.yellow} />
-      <Shine d="M24 34Q32 23 44 19" color={PAL.yellowShine} opacity={0.7} />
-    </g>
-  ),
+  'w.terras': terras,
 
   // "de tafel": the table — one round restaurant table with a long cloth, laid with a plate and a glass
-  'w.tafel': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={30} ry={4} />
-      <rect x="55" y="78" width="10" height="24" fill={PAL.wood} />
-      <rect x="40" y="99" width="40" height="7" rx="3.5" fill={PAL.cardDark} />
-      {/* The cloth: the skirt, then the top */}
-      <Shade color={PAL.steel} opacity={0.5} at={[110, 66, 22, 30]}>
-        <path d="M12 46V80Q20 88 28 80Q36 88 44 80Q52 88 60 80Q68 88 76 80Q84 88 92 80Q100 88 108 80V46Z" fill={PAL.mist} />
-      </Shade>
-      <path d="M28 62V78M44 64V78M60 64V78M76 64V78M92 62V78" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity=".6" />
-      <ellipse cx="60" cy="46" rx="48" ry="15" fill={PAL.paper} />
-      {/* Laid: a plate, cutlery, a glass */}
-      <Glass cx={88} base={44} w={13} h={20} />
-      <Plate cx={56} cy={47} rx={20} ry={7} />
-      <path d="M29 43L26 51M84 49L87 55" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
+  'w.tafel': tafel,
 
   // "het dienblad": the tray — a round tray with two glasses, carried on one hand
   'w.dienblad': () => (

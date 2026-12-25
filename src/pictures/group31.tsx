@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
 import { Bubble, Dots, Ground, Hand, Motion, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
+import { kinderwagen } from './echt/magazijn';
 
 /**
  * Word pictures, group 31 (keyed by id): drawings for emoji in the tips, the rules and the
@@ -113,23 +114,7 @@ export default {
   ),
 
   // "de kinderwagen": the pram — a purple pram with its hood up, two wheels and a handle
-  'e.kinderwagen': () => (
-    <g>
-      <Ground cy={106} rx={42} />
-      <path d="M46 84L38 96M74 84L84 96" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-      <path d="M92 58L102 34H108" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" />
-      <Shade color={PAL.purpleShade} opacity={1} at={[98, 76, 18, 20]}>
-        <path d="M18 56H96Q96 88 66 88H50Q18 88 18 56Z" fill={PAL.purple} />
-      </Shade>
-      <path d="M18 58Q18 22 56 20V58Z" fill={PAL.purpleShade} />
-      <path d="M26 54Q26 30 50 26" fill="none" stroke={PAL.purpleLight} strokeWidth="3" strokeLinecap="round" opacity=".8" />
-      <circle cx="38" cy="96" r="10" fill={PAL.slate} />
-      <circle cx="84" cy="96" r="10" fill={PAL.slate} />
-      <circle cx="38" cy="96" r="4" fill={PAL.mist} />
-      <circle cx="84" cy="96" r="4" fill={PAL.mist} />
-      <Shine d="M30 66Q34 74 44 78" opacity={0.4} width={3} />
-    </g>
-  ),
+  'e.kinderwagen': kinderwagen,
 
   // "de lamp": the light bulb — a yellow bulb that is on, light rays round it
   'e.lamp': () => (

@@ -1,5 +1,6 @@
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shade, Shine, r1, type Pt } from './kit';
+import { boormachine } from './echt/gereedschap';
 
 /**
  * Word pictures, group 62 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -132,27 +133,7 @@ export default {
   // "de boormachine": the power drill with a cable — a long blue drill with a long bit and a narrow
   // grip without a battery; a thick grey cable drops from the grip and lies coiled on the floor.
   // On the intro card the bit turns: its grooves run along it (BitAndChuck).
-  'w.boormachine': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      {/* The cable: down from the grip, then two loose loops lying flat on the floor */}
-      <ellipse cx="44" cy="96" rx="24" ry="6.5" fill="none" stroke={STEEL_DARK} strokeWidth="6" />
-      <ellipse cx="40" cy="92" rx="20" ry="5.5" fill="none" stroke={PAL.line} strokeWidth="6" />
-      <path d="M75 82V88Q75 98 62 97" fill="none" stroke={PAL.line} strokeWidth="6.5" strokeLinecap="round" />
-      <BitAndChuck x0={12} cx={30} y={32} />
-      {/* The narrow grip, ending in the cable's sleeve */}
-      <path d="M64 46H86L83 76H69Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="5" />
-      <path d="M79 46H86L83 76H77Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="3" />
-      <rect x="69" y="75" width="12" height="10" rx="3.5" fill={STEEL_DARK} />
-      <rect x="57" y="50" width="9" height="13" rx="4" fill={PAL.steel} />
-      {/* The long body */}
-      <Shade color={PAL.blueShade} opacity={1} at={[102, 48, 30, 9]}>
-        <path d="M44 24Q44 15 53 15H94Q106 15 106 30Q106 49 94 49H53Q44 49 44 41Z" fill={PAL.blue} />
-      </Shade>
-      <path d="M86 23V39M93 23V39" stroke={PAL.blueShade} strokeWidth="2.6" strokeLinecap="round" />
-      <Shine d="M52 21H78" color={PAL.blueLight} width={3.5} opacity={0.9} />
-    </g>
-  ),
+  'w.boormachine': boormachine,
 
   // "het bitje": the screwdriver bit — one short, fat steel bit, big, lying on the floor: its
   // six-sided end turned to us, the six-sided shank with a groove round it, a narrow neck and a big

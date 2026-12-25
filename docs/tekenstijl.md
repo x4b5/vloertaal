@@ -44,28 +44,40 @@ A sign and the thing it stands for get different pictures: "de EHBO" is the gree
 running to the door; "pas op" is the warning triangle, "gevaarlijk" the skull on a plate with hazard
 stripes.
 
-## "Inkt en kleur" (23 December 2026)
+## "Echt licht" (24 December 2026)
 
-The owner asked for drawings that look more hand-made and chose direction C of the study. It is
-the standard since 23 December 2026 (`INK_LIVE` in `src/lib/inkStyle.ts`), for every
-picture; one phone goes back with `vloertaal.nl/?inkt=0`. In this style:
+The owner: "maak alle tekeningen iets realistischer, zodat de gebruiker ze makkelijker herkent en het er
+volwassener uitziet", then "geef de voertuigen en alle objecten een 3D-effect, dus niet van de platte
+zijkant", and on people: no flat profiles, a head of the right shape, hands that are right. It replaces
+"Inkt en kleur" (23 December 2026): no ink line, no `?inkt=`. Four parts:
 
-- **An ink line round the outside only**, uneven like a pen line. Not round every part: that shows how
-  a figure is put together, and a dog becomes a jointed puppet. Light on the dark card
-  (`--pic-ink`), so black things stand out there.
-- **Made beforehand.** After a new or changed drawing (also a change to `Hand`, `Bust` and other shared
-  blocks) run `node scripts/ink/make-ink.cjs` with the dev server on: it draws only what changed, and
-  `tests/inkStyle.test.ts` fails until then. It writes one small file per topic in
-  `src/pictures/inkLines/` (never by hand), and a phone fetches a file when it shows that topic. A live SVG filter took two to three times as long to draw.
-- **No line round thin loose parts** (arrows, motion lines): they clog at 48 px.
-- **A little warmer and calmer** (`src/pictures/ink.ts`), and no `<Shine>`. Skin keeps its colour.
-- **Safety signs stay as they are** (`SIGNS` in `src/pictures/inkStore.ts`): a learner has to know the
-  sign on the wall. A new picture that is a sign goes in that list.
-- A moving picture gets its line when the movement has ended.
+- **Light on every picture** (`src/pictures/licht.ts`). A drawing keeps its flat palette colours in the
+  code; when it comes on screen each plain `fill` becomes a soft run from lighter (top left) to darker
+  (bottom right), with one set of gradients for the whole page. So keep drawing with flat colours and
+  shade shapes; no gradients of your own in a normal picture, and no gloss on top (`<Shine>` is hidden).
+- **Depth for flat things** (`src/pictures/platen.ts`). A phone, a sheet, a clock, a calendar, a cupboard
+  turns a little away from us and gets a side. The table says which shape is the slab.
+  `node scripts/platen.cjs` makes it (with the dev server on); run it after a change to one of those
+  drawings, `--add w.x` for a new flat thing, `--deep w.x` for a deep one. `tests/echtLicht.test.ts`
+  fails until then. Not for a thing with depth of its own, a scene, or something lying down.
+- **Things drawn again** (`src/pictures/echt/`), for what the light alone does not make real: vehicles,
+  food, a drill, a ladder, shoes. Draw them with `teken` (a box of 480, gradients allowed: `lin`, `rad`,
+  `vol`, `buis`). A solid thing is seen from a corner, never flat from the side: `kijk` in `ruimte.ts`
+  gives the faces of a box in perspective, and `op` draws on such a face. The van, the car and the lorry
+  there are the ones to use in other pictures (`Auto`, `Bus`, `Koelauto`, ...). The parts to build with are in
+  `bouw.tsx` (`stang` a tube, `wiel` a wheel, `prisma` a solid with one side shape, `vel` a sheet) and `doos`
+  in `achterkant.tsx`; ready to use: `Forklift`, `Rek`, `Hond`, `Koe`, `Kat`, `Kruin` (a tree's leaves), `Glove`,
+  and `bovenstuk` and `broek` for clothes (`textiel.tsx`).
+- **People**: one face for everyone (`src/components/Kop.tsx`), at three quarters: both eyes, one ear, the
+  nose with a light and a shade side, two lips, a cheekbone and a jaw as soft light and shade. A feeling
+  is brows, lids and mouth together (`Face`; the mouth is a `Mond`). Skin gets warmer in the shade, not
+  grey (`huid`). `echt/gezicht.tsx` has a part of a face large on a card (`Uitsnede`) and grandma's head.
 
-- **See-through parts** (a glow, glass) get no ink: it would show through them.
+**Safety signs stay as they are** (`SIGNS` in `src/pictures/borden.ts`): flat, in the real colours, because a
+learner has to know the sign on the wall. A new picture that is a sign goes in that list.
 
-Not in this style yet: the big moving cast (`Character`), and the other places of `ThemeScene.tsx`.
+**A new drawing keeps the movement of the old one**: the same `<Move>` with the same meaning (the bit of the
+drill still turns, the van still drives in).
 
 ## Canvas
 
@@ -173,6 +185,7 @@ hand of your own.
 | `thumb` | the front | thumbs up: the curled fingers as in `hold` (round tips left, knuckle bumps right), the thumb straight up |
 | `fist` | the fingers' side | a fist: anger, the union, a knock. The curled fingers side by side, each with a round knuckle on top (a row of bumps, the middle one highest), the thumb across the front with a shadow under it |
 | `hold` | the front | a hand round something held up (a phone, a cup, a radio), and **a handle along the forearm** (a phone at the ear, a torch, a brush held up): draw the thing first, over the gap at y −20, then the hand over it. The fingers lie across its front (knuckle bumps on its right edge, round tips on the left, the middle finger longest); the thumb stands up on the left, apart from them, so the thing shows between thumb and fingertips and above the index finger |
+| `slaap` | its back | a hand at one's own temple (a headache): the bent fingertips to the right, on the head, the thumb behind them |
 | `side` | the side, a little from above | **a flat hand**: giving, receiving, laying down, letting go, washing, a hand on a shoulder, hands stacked ("samen"). The four fingers together as one shape, the thumb apart on the palm side |
 | `press` | the side | **a finger on something**: a button, a mouse, a screen, pointing at a thing ("aanwijzen"). The index finger straight, its pad at (−5, −46); the other fingers curled, the thumb along them |
 | `pinch` | the side | **something small between index finger and thumb**: a pen, a card, a peeler blade. Draw the thing first, through `PINCH` (in the hand's box), then the hand over it |
@@ -315,7 +328,7 @@ styles are in `index.html`; after a change: `npm run splash`).
   `Bivakmuts`. Only someone seen from behind and the far rows of a crowd have none. **Clothes fit the
   role**: a suit is for the office (lawyer, mayor, bailiff, director, a business visitor); a colleague at
   work has a hard hat and a vest (`werk`); a customer or a passer-by a jumper (`trui`).
-  Shoes are brown leather with a sole and a heel (`Schoen`). A waving hand is `open`, never a fist. Two hands shaking are the kit's `Handshake`.
+  Shoes are brown leather with a sole and a heel (`Schoen`). A waving hand is `open`, never a fist. Two hands shaking are `Handshake` (`handen.tsx`).
 - **Arms joined to the body** (owner's choice, 6 December 2026: "de arm staat los van het lijf"): a
   cast member's own hand on a bust picture is drawn with `Bust reach`, never as a loose `Hand` with a
   sleeve stub next to the bust. The arm runs from the shoulder: the upper arm under the clothes'

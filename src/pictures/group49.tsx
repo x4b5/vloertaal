@@ -1,6 +1,9 @@
-import { Splash } from './verf';
+import { Verfplas } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle } from './kit';
+import { Auto } from './echt/voertuigen';
+import { motorkap } from './echt/weg';
+import { lamp, stoel } from './echt/spullen';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -49,35 +52,6 @@ function Drop({ x, y, s, color = PAL.yellowShade, shine = PAL.yellowShine }: { x
   );
 }
 
-/** A car wheel seen from the side. */
-function Wheel({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.52} fill={PAL.mist} />
-      <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/**
- * A small car from the side, nose to the left. (0, 0) is on the sill between the wheels, at
- * the height of the wheel centres; about 90 wide and 51 tall (wheels included) at scale 1.
- */
-function Car({ body, shade }: { body: string; shade: string }) {
-  return (
-    <g>
-      <Shade color={shade} opacity={1} at={[52, -20, 22, 40]}>
-        <path d="M-44 -4V-14Q-44 -21 -37 -22L-26 -24L-15 -38Q-12 -41 -7 -41H14Q19 -41 22 -37L32 -24L39 -22Q46 -20 46 -13V-4Q46 0 42 0H-40Q-44 0 -44 -4Z" fill={body} />
-      </Shade>
-      <path d="M-20 -24L-11 -35Q-10 -36 -7 -36H1V-24Z" fill={PAL.ice} />
-      <path d="M5 -36H13Q16 -36 18 -34L25 -24H5Z" fill={PAL.ice} />
-      <Wheel cx={-25} cy={0} r={10} />
-      <Wheel cx={26} cy={0} r={10} />
-    </g>
-  );
-}
-
 export default {
   /* ---------------------------------------------------------------------------------------
    * l.carparts: parts of the car
@@ -121,42 +95,7 @@ export default {
   // engine bay: the grey engine with a yellow cap, a black battery. Headlights, grille and the two
   // front tyres below. Before, a car from the side with a green rod: the bonnet read as a stick.
   // On the intro card the bonnet rises open from the car, once and slowly, then the rod appears.
-  'w.motorkap': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      {/* The tyres under the corners */}
-      <rect x="16" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
-      <rect x="86" y="86" width="18" height="18" rx="2" fill={PAL.slateDark} />
-      {/* The windscreen and roof behind the bonnet */}
-      <path d="M28 52L36 30Q37 27 41 27H79Q83 27 84 30L92 52Z" fill={PAL.redShade} />
-      <path d="M33 52L39 33H81L87 52Z" fill={PAL.ice} />
-      {/* The body: the wings either side of the bay, the front with grille and lights */}
-      <path d="M10 64Q10 54 18 53H102Q110 54 110 64V88Q110 92 106 92H14Q10 92 10 88Z" fill={PAL.red} />
-      <path d="M100 53Q110 54 110 64V88Q110 92 106 92H98Z" fill={PAL.redShade} />
-      <rect x="14" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
-      <rect x="88" y="66" width="18" height="10" rx="2" fill={PAL.yellowLight} />
-      <rect x="38" y="68" width="44" height="10" rx="2" fill={PAL.slateDark} />
-      <path d="M42 73H78" stroke={PAL.slate} strokeWidth="2" />
-      <rect x="12" y="82" width="96" height="6" rx="2" fill={PAL.steelDark} />
-      {/* The open bay and the engine in it */}
-      <path d="M22 54H98L94 64H26Z" fill={PAL.slateDark} />
-      <rect x="40" y="52" width="40" height="11" rx="2" fill={PAL.steel} />
-      <rect x="40" y="52" width="40" height="3" rx="1.4" fill={PAL.mist} />
-      <circle cx="54" cy="51" r="3.4" fill={PAL.yellow} />
-      <rect x="84" y="52" width="10" height="9" rx="1.4" fill={PAL.line} />
-      <rect x="26" y="56" width="10" height="6" rx="1.4" fill={PAL.blueLight} />
-      {/* The bonnet standing open, its underside to us, and the rod that holds it */}
-      <Move kind="sag" grow={0.15} once>
-        <path d="M20 54L14 12Q14 8 18 8H102Q106 8 106 12L100 54Z" fill={PAL.red} />
-        <path d="M24 50L19 14H101L96 50Z" fill={PAL.redShade} />
-        <path d="M34 20V44M60 18V46M86 20V44M26 32H94" stroke={PAL.red} strokeWidth="3" />
-        <Shine d="M18 14L22 46" opacity={0.5} width={2.6} />
-      </Move>
-      <Move kind="show" once>
-        <path d="M88 56L94 30" stroke={PAL.steelDark} strokeWidth="3" />
-      </Move>
-    </g>
-  ),
+  'w.motorkap': motorkap,
 
   // "de rem": the brake — a round steel brake disc with holes in it and a red caliper gripping
   // its edge (no tyre: "de band" is the black tyre).
@@ -199,31 +138,7 @@ export default {
   // "the car" and was lost on the dark card.
   // On the intro card: the lamp goes on, the bulb's bright centre and the rays appear.
   // On the intro card it plays once and slowly (it happens once: the light goes on).
-  'w.lamp': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The light falling down from it */}
-      <Move kind="show" once>
-        <path d="M44 56L18 104H102L76 56Z" fill={PAL.yellowShine} opacity=".55" />
-      </Move>
-      {/* The cord and the fitting */}
-      <path d="M60 4V24" stroke={PAL.slate} strokeWidth="2.6" />
-      <rect x="55" y="20" width="10" height="10" rx="1.5" fill={PAL.steelDark} />
-      {/* The enamel shade: green outside, white inside, its rim */}
-      <path d="M30 56Q30 30 60 26Q90 30 90 56Z" fill={PAL.green} />
-      <path d="M74 28.6Q90 33 90 56H76Q78 40 74 28.6Z" fill={PAL.greenShade} />
-      <path d="M30 56Q44 50 60 50Q76 50 90 56Z" fill={PAL.paper} />
-      <path d="M28 54.4H92V57.6H28Z" fill={PAL.greenShade} />
-      <Shine d="M38 46Q40 36 50 31" width={3} opacity={0.5} />
-      {/* The bulb */}
-      <circle cx="60" cy="64" r="11" fill={PAL.yellow} />
-      <Move kind="show" once>
-        <circle cx="57.4" cy="61.4" r="5.4" fill={PAL.yellowShine} />
-      </Move>
-      <Move kind="show">
-        <Motion x={60} y={64} dir={90} spread={150} n={5} len={9} gap={17} color={PAL.yellowShade} width={4} />
-      </Move>
-    </g>
-  ),
+  'w.lamp': lamp,
 
 
   // "de ruitenwisser": the windscreen wiper — a windscreen with raindrops on it; one wiper has
@@ -255,29 +170,7 @@ export default {
   ),
 
   // "de stoel": the seat — a tan car seat from the side: seat, back and headrest, on its rails.
-  'w.stoel': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={40} ry={4.5} />
-      <rect x="24" y="94" width="66" height="7" rx="3" fill={PAL.slate} />
-      <rect x="30" y="99" width="8" height="6" rx="2" fill={PAL.slateDark} />
-      <rect x="76" y="99" width="8" height="6" rx="2" fill={PAL.slateDark} />
-      <Shade color={PAL.cardShade} opacity={1} at={[108, 60, 22, 60]}>
-        <g fill={PAL.card}>
-          <g transform="rotate(11 77 90)">
-            <rect x="74.500" y="26" width="5" height="12" fill={PAL.steel} />
-            <rect x="66" y="12" width="22" height="18" rx="7" />
-            <rect x="65" y="34" width="24" height="58" rx="10" />
-          </g>
-          <path d="M22 82Q20 70 32 70H76Q84 70 84 78V88Q84 94 78 94H30Q23 94 22 86Z" />
-        </g>
-      </Shade>
-      <path d="M32 82H68" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M77 46L73 66" stroke={PAL.cardShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M28 76Q30 73 36 73" opacity={0.6} width={3} />
-      {/* Belt buckle */}
-      <rect x="86" y="78" width="7" height="13" rx="2.5" fill={PAL.red} />
-    </g>
-  ),
+  'w.stoel': stoel,
 
   /* ---------------------------------------------------------------------------------------
    * l.carsafe: petrol, gas and power
@@ -292,7 +185,7 @@ export default {
       {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
       <Move kind="turn" turn={-25} at={[80, 93.5]} once>
         <g transform="translate(80 93.500) rotate(24) scale(1.05) translate(-26 0)">
-          <Car body={PAL.navy} shade={PAL.navyShade} />
+          <Auto kleur="#2f5f9a" x={1} y={12} s={0.84} spiegel />
         </g>
       </Move>
       {/* The jack, under the sill */}
@@ -342,7 +235,7 @@ export default {
       <rect x="101" y="57" width="6" height="8" rx="2" fill={PAL.lime} />
       <Move kind="slow" dx={-44} once>
         <g transform="translate(52 93) scale(0.94)">
-          <Car body={PAL.sky} shade={PAL.skyShade} />
+          <Auto kleur={PAL.sky} x={0} y={11} s={0.82} />
         </g>
       </Move>
       {/* Cable and plug */}
@@ -356,7 +249,7 @@ export default {
 
   // "oranje": orange — a splash of paint in hi-vis orange: the same splash as "rood", "blauw",
   // "geel" and "groen" (group45), only the colour differs.
-  'w.oranje': () => <Splash color={PAL.orange} shade={PAL.orangeShade} />,
+  'w.oranje': () => <Verfplas kleur={PAL.orange} />,
 
   // "morsen": to spill — a blue can lies on its side; its golden contents run out into a puddle
   // that spreads over the floor.

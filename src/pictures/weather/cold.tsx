@@ -1,6 +1,7 @@
 import type { JSX } from 'react';
-import { Hand, Motion, PAL, SKIN, Shade, Shine } from '../kit';
+import { Hand, Motion, PAL, SKIN, Shine } from '../kit';
 import { Bust } from '../bust';
+import { gladheid } from '../echt/weg';
 
 /** A light tint of ice for snow and frost: white would vanish on the white card. */
 const SNOW = '#e3f5ff';
@@ -101,33 +102,7 @@ export default {
   // "de gladheid": the slippery roads (ice or snow on the ground) — a road seen from behind a car, the
   // road shining with ice; the car skids sideways on it, its wavy tracks behind it. A memory picture
   // ('hook'); "glad" is the worker slipping on a wet floor.
-  'w.gladheid': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The snowy verges and the road going away into the distance */}
-      <path d="M4 110L52 12H68L116 110Z" fill={SNOW} />
-      <path d="M14 110L55 12H65L106 110Z" fill={PAL.slate} />
-      {/* The ice on it, shining */}
-      <path d="M22 108L40 66Q60 60 80 66L98 108Z" fill={PAL.ice} opacity=".85" />
-      <path d="M50 40L55 26H65L69 40Q60 44 50 40Z" fill={PAL.ice} opacity=".7" />
-      <path d="M32 100L40 84M84 86L90 100M57 34L59 29" stroke={PAL.white} strokeWidth="2.4" opacity=".9" />
-      {/* The wavy tracks from us to the car */}
-      <path d="M40 110Q48 102 43 95Q38 88 47 82M74 110Q82 102 77 95Q72 88 80 78" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" opacity=".75" />
-      {/* The car from behind, turned sideways as it skids */}
-      <g transform="translate(60 64) rotate(-18) scale(0.8) translate(-60 -56)">
-        <rect x="35" y="66" width="10" height="12" rx="2" fill={PAL.tyre} />
-        <rect x="75" y="66" width="10" height="12" rx="2" fill={PAL.tyre} />
-        <path d="M42 50L46 38Q47 34 51 34H69Q73 34 74 38L78 50Z" fill={PAL.blueShade} />
-        <path d="M46 49L49 39Q49.6 37 52 37H68Q70.4 37 71 39L74 49Z" fill={PAL.ice} />
-        <Shade color={PAL.blueShade} opacity={1} at={[86, 62, 10, 20]}>
-          <rect x="34" y="48" width="52" height="22" rx="3" fill={PAL.blue} />
-        </Shade>
-        <rect x="37" y="52" width="10" height="6" rx="1.5" fill={PAL.red} />
-        <rect x="73" y="52" width="10" height="6" rx="1.5" fill={PAL.red} />
-        <rect x="51" y="54" width="18" height="7" rx="1.5" fill={PAL.paper} />
-        <rect x="34" y="63" width="52" height="5" rx="1.5" fill={PAL.slateDark} />
-      </g>
-    </g>
-  ),
+  'w.gladheid': gladheid,
 
   // "strooien": to grit (put salt on ice) — a hand comes in with a metal scoop and throws the white
   // grains of salt in an arc onto a patch of ice on the ground.

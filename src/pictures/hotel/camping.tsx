@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { PAL, Shade, Shine } from '../kit';
+import { PAL, Shade } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /*
  * The tent of "de tent" (./tent.tsx) and the caravan of "de caravan" (./caravan.tsx), copied here
@@ -58,19 +59,7 @@ export default {
       <path d="M6 96Q60 90 114 96V104Q114 108 110 108H10Q6 108 6 104Z" fill={PAL.leafShade} opacity=".45" />
       {/* The tree at the back, behind the caravan */}
       <path d="M92 78V48" stroke={PAL.woodShade} strokeWidth="5" />
-      <g fill={PAL.greenShade}>
-        <circle cx="84" cy="34" r="12" />
-        <circle cx="100" cy="34" r="12" />
-        <circle cx="92" cy="24" r="12" />
-      </g>
-      <Shade color={PAL.greenShade} opacity={1} at={[108, 46, 10, 20]}>
-        <g fill={PAL.green}>
-          <circle cx="82" cy="44" r="9" />
-          <circle cx="92" cy="38" r="11" />
-          <circle cx="102" cy="45" r="8" />
-        </g>
-      </Shade>
-      <Shine d="M83 31Q86 23 92 21" color={PAL.lime} width={2.6} opacity={0.7} />
+      <Kruin bollen={[[83, 34, 12], [101, 34, 12], [92, 23, 12], [82, 45, 9], [92, 40, 11], [102, 46, 9]]} />
       {/* The caravan */}
       <ellipse cx="84" cy="96" rx="24" ry="2.4" fill="#000" opacity=".16" />
       <g transform="translate(82 96) scale(0.46) translate(-60 -104)">
