@@ -1,3 +1,4 @@
+import { stethoscoop } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
 import { Box, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -141,25 +142,7 @@ export default {
 
 
   // "de dokter": the doctor — a stethoscope and a medical cross.
-  'w.dokter': () => (
-    <g>
-      {/* Ear tubes */}
-      <path d="M30 18Q24 48 44 58M58 18Q64 48 44 58" fill="none" stroke={PAL.steel} strokeWidth="4.5" strokeLinecap="round" />
-      <circle cx="30" cy="16" r="4.5" fill={PAL.slate} />
-      <circle cx="58" cy="16" r="4.5" fill={PAL.slate} />
-      {/* Tube down and round to the chest piece */}
-      <path d="M44 58Q40 98 64 98Q86 98 86 80" fill="none" stroke={PAL.blue} strokeWidth="7" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={1} at={[100, 72, 8, 20]}>
-        <circle cx="86" cy="72" r="14" fill={PAL.mist} />
-      </Shade>
-      <circle cx="86" cy="72" r="8" fill={PAL.steel} />
-      <Shine d="M76 68A10 10 0 0 1 82 61" opacity={0.8} width={3} />
-      {/* Medical cross badge */}
-      <circle cx="88" cy="32" r="18" fill={PAL.paperShade} />
-      <circle cx="88" cy="29" r="18" fill={PAL.white} />
-      <path d="M88 19V39M78 29H98" stroke={PAL.red} strokeWidth="7" strokeLinecap="round" />
-    </g>
-  ),
+  'w.dokter': stethoscoop,
 
   // "de pijn": the pain — Bram squeezes his eyes shut, grimaces and grips his sore upper arm;
   // short red throb marks where it hurts.

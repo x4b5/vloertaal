@@ -1,3 +1,4 @@
+import { oorkap } from './echt/dagelijks';
 import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
@@ -382,22 +383,7 @@ export default {
   'w.vonk': vonk,
 
   // "de gehoorbescherming": hearing protection — big orange ear muffs on their head band
-  'w.gehoorbescherming': () => (
-    <g>
-      <path d="M30 66Q28 16 60 16Q92 16 90 66" fill="none" stroke={PAL.slate} strokeWidth="10" strokeLinecap="round" />
-      <path d="M36 40Q42 24 58 22" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-      {[[30, false], [90, true]].map(([cx, right]) => (
-        <g key={String(cx)}>
-          <rect x={(cx as number) - 7} y="52" width="14" height="22" rx="4" fill={PAL.slateDark} />
-          <Shade color={PAL.orangeShade} opacity={1} at={[(cx as number) + 18, 78, 10, 30]}>
-            <rect x={(cx as number) - 16} y="50" width="32" height="50" rx="14" fill={PAL.orange} />
-          </Shade>
-          <rect x={right ? (cx as number) - 20 : (cx as number) + 12} y="56" width="8" height="38" rx="4" fill={PAL.slateDark} />
-          {!right && <Shine d={`M${(cx as number) - 10} 66Q${(cx as number) - 9} 58 ${(cx as number) - 3} 56`} opacity={0.6} />}
-        </g>
-      ))}
-    </g>
-  ),
+  'w.gehoorbescherming': oorkap,
 
   // "het lawaai": the noise — a loudspeaker blasting big red sound waves
   // On the intro card the sound waves go out of the speaker in pulses, each fading as it goes (the owner, 30 November 2026).

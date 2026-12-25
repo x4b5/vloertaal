@@ -1,3 +1,4 @@
+import { hamer } from './echt/dagelijks';
 import { houtbeitel } from './echt/klein';
 import { handzaag, kapzaag } from './echt/snijden';
 import type { JSX } from 'react';
@@ -113,19 +114,7 @@ export default {
   // "de timmermanshamer": the carpenter's hammer — a long, slim steel head with a square striking
   // face at one end and a wedge-shaped pen at the other, the light wooden handle through its middle.
   // On the intro card it swings down once from higher up, round the end of its handle.
-  'w.timmermanshamer': () => (
-    <Move kind="turn" turn={35} at={[97, 50]}>
-    <g transform="translate(60 60) rotate(-18) translate(-66 -55) scale(1.04)">
-      {/* The handle, reaching into the head */}
-      <Part d={HAMMER_HANDLE} fill={PAL.card} edge={PAL.cardDark} />
-      <Shine d="M50 53.5H96" color={WOOD_LIGHT} width={2.2} opacity={0.9} />
-      {/* The head: the slim bar with its pen, and the striking face */}
-      <Part d={HAMMER_HEAD} fill={PAL.steel} edge={STEEL_DARK} />
-      <Part d={HAMMER_FACE} fill={PAL.steel} edge={STEEL_DARK} />
-      <Shine d="M31.5 41V66" width={2.4} opacity={0.6} />
-    </g>
-    </Move>
-  ),
+  'w.timmermanshamer': hamer,
 
   // "de houten hamer": the mallet — a big square-cornered block of light wood on a thick darker
   // wooden handle, the handle's end showing on its top. On the intro card it swings down once

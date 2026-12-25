@@ -1,3 +1,4 @@
+import { water } from '../echt/dagelijks';
 import { zout } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
@@ -180,13 +181,7 @@ export default {
   // "koken": a pan on the fire, someone stirs.
   'w.koken': koken,
   // "het water": a glass of water.
-  'w.water': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={28} ry={4} />
-      <path d="M32 14H88L80 104H40Z" fill={PAL.white} opacity=".75" stroke={PAL.line} strokeWidth="3" /><path d="M35.4 42Q48 36 60 42T84.6 42L79 102H41Z" fill={PAL.ice} /><path d="M72 40Q78 39 84.6 42L79 102H68Z" fill={PAL.blueLight} />
-      <path d="M44 52L47 84" stroke={PAL.white} strokeWidth="5" />
-    </g>
-  ),
+  'w.water': water,
   // "de thee": a cup with the tea bag's label hanging out.
   'w.thee': () => (
     <g strokeLinejoin="round" strokeLinecap="round">

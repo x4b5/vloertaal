@@ -1,3 +1,4 @@
+import { tandje } from '../echt/dagelijks';
 import type { JSX } from 'react';
 import { PAL, Shade, Shine, r1 } from '../kit';
 
@@ -44,27 +45,5 @@ const NEW = tooth(BIG.cx, BIG.cy, BIG.ro, BIG.ri, BIG.n, BIG.phase + GAP * 30, 5
 export default {
   // "een tandje bijzetten" (literally: to put on a little tooth): to go a notch faster — two gears in
   // mesh; the big one misses one tooth, and the new tooth, in orange, is going into that gap.
-  'w.tandje': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The small gear, behind */}
-      <Shade color={PAL.steelDark} opacity={0.6} at={[SMALL.cx + 22, SMALL.cy + 6, 14, 30]}>
-        <path d={gear(SMALL.cx, SMALL.cy, SMALL.ro, SMALL.ri, SMALL.n, SMALL.phase)} fill={PAL.steel} />
-      </Shade>
-      <circle cx={SMALL.cx} cy={SMALL.cy} r="7" fill={PAL.steelDark} />
-      <circle cx={SMALL.cx} cy={SMALL.cy} r="3" fill={PAL.mist} />
-      {/* The big gear, with the gap */}
-      <Shade color={PAL.steelDark} opacity={0.6} at={[BIG.cx + 38, BIG.cy + 10, 22, 50]}>
-        <path d={gear(BIG.cx, BIG.cy, BIG.ro, BIG.ri, BIG.n, BIG.phase, GAP)} fill={PAL.mist} />
-      </Shade>
-      <circle cx={BIG.cx} cy={BIG.cy} r="17" fill={PAL.paperShade} />
-      <circle cx={BIG.cx} cy={BIG.cy} r="10" fill={PAL.steel} />
-      <circle cx={BIG.cx} cy={BIG.cy} r="4.4" fill={PAL.slate} />
-      <Shine d="M20 76Q19 60 28 50" color={PAL.white} width={3} opacity={0.8} />
-      {/* The new tooth going in, with the lines of its way in */}
-      <g transform={NEW.transform}>
-        <path d={NEW.d} fill={PAL.orange} />
-      </g>
-      <path d="M31 26.2L27.7 19M22 30.4L18.7 23.2" stroke={PAL.orange} strokeWidth="3" opacity=".8" />
-    </g>
-  ),
+  'w.tandje': tandje,
 } as Record<string, () => JSX.Element>;

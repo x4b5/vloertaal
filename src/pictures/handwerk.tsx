@@ -32,7 +32,7 @@ export function WritingHand({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sle
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${scale})`}>
       {sleeve && <g transform={`translate(${off(1)}) rotate(-68)`}><MouwIn c={sleeve} w={11} arm={arm} /></g>}
-      <path d={limb([42, 0], off(8), 19, 15)} fill={s} />
+      <path d={limb([42, 0], off(0), 19, 14)} fill={s} />
       {/* The ring and little finger, curled under the hand on the paper */}
       <path d={digit([42, 11], [30, 17], [22.6, 13.4], 9, 7)} fill={sh} />
       <path d={digit([38, 6], [24, 12], [16.6, 8.2], 9, 7.2)} fill={s} />
@@ -85,23 +85,28 @@ export function ThumbUp({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sleeve,
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${mirror ? -scale : scale} ${scale})`}>
       {sleeve && <g transform="translate(-4 4.2) rotate(90)"><MouwIn c={sleeve} arm={arm} /></g>}
       <path d="M-7 -5.2H-12V13.6H-7Z" fill={s} />
-      {/* The hand from the wrist. The thumb is thick at its ball, narrow between its joints, full at the top, and bends back a little */}
-      <path d="M-8 -5.2C-2 -5.2 2.6 -6 6 -8.6C9.4 -11.4 11.2 -15 11.6 -18.6C12 -21.6 11 -24 9.8 -27.4C8.6 -31 9.4 -35.4 13 -36.8C16.8 -38.2 20.6 -36 21.8 -32.2C22.6 -29.4 22.4 -26.8 23.2 -24.2C24.2 -21 26 -18.6 27 -14.6L37 -11L35 19.6C30 22.8 19 23 11.6 19.2C6 16.2 -1 13.6 -8 13.6Z" fill={s} />
-      {/* Its shade: along the fingers' side of the thumb, and under the ball down to the wrist */}
-      <path d="M17.6 -37.2C20 -36.4 21.2 -34.4 21.8 -32.2C22.6 -29.4 22.4 -26.8 23.2 -24.2C24.2 -21 26 -18.6 27 -14.6L21 -13C20.6 -18 18.6 -22.6 18.2 -27C18 -31 18.8 -34 17.6 -37.2Z" fill={sh} opacity=".55" />
+      {/* The hand from the wrist, seen from the side of the palm. The thumb: narrow between its joints, the pad full
+          on the side of the fingers, the tip slanting up to the nail, which looks away from us (only its edge shows) */}
+      <path d="M-8 -5.2C-1 -5.2 4.4 -7.4 7.4 -12.1C10 -14.4 11.7 -16.8 12.4 -19.1C12.9 -21.2 12.7 -22.8 12.2 -24.7C11.7 -26.5 11.6 -28.8 11.8 -31C11.9 -32.6 12.6 -33.7 13.9 -33.9C16.3 -34 18.5 -32.3 19.7 -30C20.7 -28.1 21 -26.3 20.3 -24.5C20 -23.7 20 -22.8 20.4 -21.5C21.2 -18.6 24.6 -12.6 37 -11L35 19.6C30 22.8 19 23 11.6 19.2C6 16.2 -1 13.6 -8 13.6Z" fill={s} />
+      {/* Its shade: along the pad and the side of the fingers, in the bend above the index finger, and under the ball down to the wrist */}
+      <path d="M15.9 -33.5C17.6 -32.7 19 -31.4 19.7 -30C20.7 -28.1 21 -26.3 20.3 -24.5C20 -23.7 20 -22.8 20.4 -21.5C21.2 -18.6 23.6 -15 27.4 -12.9L22 -12.4C20.4 -15.6 18.5 -18.9 18 -21.6C17.7 -23.1 18.1 -24.1 18.3 -25.4C18.6 -28.1 17.6 -31.2 15.9 -33.5Z" fill={sh} opacity=".5" />
+      {!back && <path d="M10.5 -12.4C15.3 -14.6 20.8 -14.9 26.6 -13.9L37 -11V-8H12Z" fill={huid.lijn} opacity=".22" />}
       <path d="M-8 13.6C-1 13.6 6 16.2 11.6 19.2C19 23 30 22.8 35 19.6L33 13C22 17.4 8 11.6 -8 8.6Z" fill={sh} opacity=".5" />
       {!back && <path d="M11 -9C6.4 -4.6 6.4 5 12.4 11.6C15 8 16.6 -6 17.6 -12Z" fill={sh} opacity=".22" />}
-      {/* The nail from the side, and the folds at the joint and at the root of the thumb */}
-      <path className="pic-fine" d="M9.5 -30.4C9 -34 10.8 -36.2 13.4 -36.8C13.4 -33.6 12.6 -30.8 11.2 -28C10.2 -28.4 9.7 -29.2 9.5 -30.4Z" fill="#ffe6da" fillOpacity=".65" stroke={huid.lijn} strokeWidth=".5" strokeOpacity=".5" />
-      {lijn('M12.6 -24.2Q15.4 -25.6 18.2 -24.6M13.2 -22.2Q15.4 -23.2 17.4 -22.6', 0.8)}
-      {!back && lijn('M12.6 -14.4C8.6 -8 9 4 14.6 12', 1.1, 0.5)}
-      {fingers.map(([yc, h, tx, kx]) => (
+      <path className="pic-fine" d="M12.7 -33.5C11.7 -32.7 11.7 -31.2 11.7 -29.6C11.7 -28.4 11.9 -27.4 12.2 -26.7C12.8 -27.4 13 -28.8 13 -30.3C13 -31.7 13 -32.7 13.4 -33.7Z" fill="#ffe6da" fillOpacity=".7" />
+      {lijn('M20.1 -24.1Q17.6 -23.1 15.4 -23.8M20.1 -22.8Q18.3 -22.1 16.6 -22.5', 0.8)}
+      {!back && lijn('M12.4 -13.9C8.4 -8 9 4 14.6 12', 1.1, 0.5)}
+      {!back && fingers.map(([yc, h, tx, kx]) => (
         <Vinger key={yc} q={[[kx - h * 0.42, yc + 0.5], [kx * 0.68 + tx * 0.32 - 1.6, yc - 0.8], [kx * 0.33 + tx * 0.67 - 1.4, yc - 0.4], [tx - h * 0.34, yc + 1]]} w={h} huid={huid} nagel={back ? undefined : 0.3} knok />
       ))}
       {/* The bend of each finger at its middle joint */}
       {!back && lijn(fingers.map(([yc, h, tx, kx]) => `M${r1((tx + kx) / 2 + 2)} ${r1(yc - h * 0.3)}Q${r1((tx + kx) / 2 + 3)} ${yc} ${r1((tx + kx) / 2 + 1.8)} ${r1(yc + h * 0.26)}`).join(''), 0.8, 0.35)}
       {/* The back of the hand: the knuckles in a row, the fingers going away behind them */}
-      {back && lijn(fingers.map(([yc, , , kx]) => `M${kx - 8.6} ${yc - 2.4}Q${kx - 6.4} ${yc - 0.4} ${kx - 8.2} ${yc + 2}`).join(''), 1.1)}
+      {back && <><path d="M24 -12.6C31 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21C28 22 18 22 11.6 19.2Z" fill={s} />
+{lijn('M27 -13.2C32 -14.4 37 -13.4 39.6 -10.6C41.4 -8.4 41 -5.6 40.2 -4.2C42 -2 42.2 2.4 40.6 4.8C42 7.4 41.4 11.4 39.4 13.2C40 16.6 38 20 34.4 21', .9, .6)}
+{lijn('M40.2 -4.2Q37 -4.8 34.6 -4.2M40.6 4.8Q37.4 4.4 35 4.8M39.4 13.2Q36.6 12.8 34.4 13', .9, .6)}
+{lijn('M31.4 -11Q33.6 -8.6 32 -6M32.4 -2Q34.6 .4 33 3M32 6.8Q34 9 32.4 11.4M30.4 14.8Q32 16.4 30.8 18.4', 1, .45)}
+{lijn('M27 -7.4L12 -2M28 .8L12 3M27.6 8.6L13 8', .8, .2)}</>}
       {sleeve && <g transform="translate(-4 4.2) rotate(90)"><MouwUit c={sleeve} /></g>}
     </g>
   );

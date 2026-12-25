@@ -1,3 +1,4 @@
+import { bezem } from './echt/dagelijks';
 import { Huis } from './echt/huis';
 import { useId, type JSX } from 'react';
 import { Bubble, Clock, Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
@@ -51,26 +52,7 @@ export default {
   ),
 
   // 🧹 "de bezem": the broom — a straw broom sweeping, a puff of dust flying off
-  'e.bezem': () => (
-    <g>
-      <Ground cy={106} rx={38} />
-      <circle cx="22" cy="96" r="7" fill={PAL.mist} />
-      <circle cx="31" cy="90" r="4.6" fill={PAL.mist} />
-      <circle cx="16" cy="86" r="3.6" fill={PAL.mist} />
-      <g transform="rotate(-28 62 102)">
-        <rect x="58" y="14" width="8" height="62" rx="4" fill={PAL.wood} />
-        <rect x="62" y="14" width="4" height="62" rx="2" fill={PAL.cardDark} />
-        <rect x="51" y="70" width="22" height="9" rx="3" fill={PAL.red} />
-        <rect x="65" y="70" width="8" height="9" rx="3" fill={PAL.redShade} />
-        <Shade color={PAL.yellowShade} opacity={1} at={[84, 92, 12, 20]}>
-          <path d="M51 79H73L84 104H40Z" fill={PAL.yellow} strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="3" />
-        </Shade>
-        <path d="M56 84L51 102M62 84V102M68 84L73 102" stroke={PAL.yellowShade} strokeWidth="1.8" strokeLinecap="round" />
-        <Shine d="M60 20V40" width={3} opacity={0.4} />
-      </g>
-      <Motion x={30} y={78} dir={-160} spread={50} len={8} gap={4} />
-    </g>
-  ),
+  'e.bezem': bezem,
 
   // 🤐 "geheim, privé": you need not tell it — a speech bubble locked with a padlock
   'e.geheim': () => (

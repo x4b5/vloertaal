@@ -110,17 +110,17 @@ export function Handshake({ x = 60, y = 70, s = 1, rotate = 0, left = SKIN.henk,
   const fingers: [number, number, number][] = [[7, -0.6, 2.4], [1.6, -6.6, 0.4], [-3.8, -12, 1.6], [-9, -16.2, 4.4]];
   /** A finger (or the thumb) from a to its round tip at b, with a shadow on the front hand under it and a nail. */
   const curl = (a: Pt, b: Pt, w0: number, w1: number, k: string) => {
-    const d = limb(a, b, w0, w1);
+    const d = k === 't' ? digit([14.4, -7], [4, -14], [-6.4, -9.4], 8, 5.6) : limb(a, b, w0, w1);
     const len = Math.hypot(b[0] - a[0], b[1] - a[1]);
     const u: Pt = [(b[0] - a[0]) / len, (b[1] - a[1]) / len];
     return (
       <g key={k}>
         <g transform="translate(-0.6 1.6)" opacity=".9">
           <path d={d} fill={left[1]} />
-          <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={left[1]} />
+          {k !== 't' && <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={left[1]} />}
         </g>
         <path d={d} fill={right[0]} />
-        <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={right[0]} />
+        {k !== 't' && <circle cx={r1(b[0])} cy={r1(b[1])} r={r1(w1 / 2)} fill={right[0]} />}
         {k !== 't' && <circle cx={r1(a[0])} cy={r1(a[1])} r={r1(w0 / 2)} fill={right[0]} />}
         <ellipse className="pic-fine" cx={r1(b[0] - u[0] * 1.6)} cy={r1(b[1] - u[1] * 1.6)} rx={r1(w1 * 0.26)} ry={r1(w1 * 0.36)} fill="#fff" opacity=".2" transform={`rotate(${r1((Math.atan2(u[1], u[0]) * 180) / Math.PI + 90)} ${r1(b[0] - u[0] * 1.6)} ${r1(b[1] - u[1] * 1.6)})`} />
       </g>

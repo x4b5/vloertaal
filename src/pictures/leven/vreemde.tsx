@@ -1,5 +1,5 @@
 import type { Expr } from '../../components/Faces';
-import { Boord, Ear, Helm, Neck, KRUIN, Skin, ln, type Trekken } from '../../components/Kop';
+import { Boord, Ear, Helm, Neck, KRUIN, Skin, lokken, type Trekken } from '../../components/Kop';
 import { PAL, SKIN } from '../kit';
 import { Gezicht, type Gevoel } from './kop';
 
@@ -30,13 +30,14 @@ export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm =
       <Gezicht own={OWN} skin={SKIN.henk[0]} expr={expr} emotion={emotion} gaze={gaze && (look === 'l' ? [Math.abs(gaze[0]), gaze[1]] : gaze)} />
       {helm ? (
         <>
-          <path d="M41.2 45.6H48.4C48 50 47.4 53.6 45.6 57.2L42.6 55.4C41.4 52.4 41 49 41.2 45.6Z" fill={HAIR} />
+          <path d="M41.2 45.6H49.8C49.8 50 49.6 54.4 48.6 58.6L47.4 57.6C46.8 54.8 45.2 53 42.6 53.3C41.4 51 41 48.6 41.2 45.6Z" fill={HAIR} />
           <Helm hat={[PAL.blue, PAL.blueShade, PAL.blueShade, PAL.blueLight]} />
         </>
       ) : (
         <g transform={KRUIN}>
-          <path d="M41.8 57.6C38.8 45.6 41.2 34.4 50.6 30C60 26 72.4 28 76.8 37C78.4 40.8 78.4 45.4 77.2 49.6C75.8 45.6 73.6 42.8 70 41.8C64 42.4 57 42.8 52 41.4C49.6 44.6 48.6 48.6 48 52.8L45.8 57.8Z" fill={HAIR} stroke="#6b5446" strokeWidth="2" paintOrder="stroke" strokeLinejoin="round" />
-          {ln('M48.6 36.4C54.6 31.8 62.4 31 69.8 33.8M53 38.2C59 35.6 65.6 35.6 72 37.8', '#5a4639', 1.3)}
+          <path d="M41.8 52.6C39.2 44.6 41.2 34.4 50.6 30C60 26 72.4 28 76.8 37C78.4 40.8 78.4 45.4 77.2 49.6C75.8 45.6 73.6 42.8 70 41.8C64 42.4 57 42.8 52 41.4C49.6 44.6 49.6 48.6 49.4 52.8L48.4 57.4C47.4 53.8 45 51.6 41.8 52.6Z" fill={HAIR} stroke="#6b5446" strokeWidth="2" paintOrder="stroke" strokeLinejoin="round" />
+          {lokken([44, 40, 49, 29, 63, 26, 75.6, 38], [51, 41, 56, 39, 66, 38, 76.6, 47], 16, ['#1c130e', '#574238'], 0.5)}
+          {lokken([42, 51.8, 40.8, 46, 42, 39, 46, 35], [48.8, 54, 48.8, 48, 49.4, 44, 51, 41], 10, ['#1c130e', '#574238'], 0.5)}
         </g>
       )}
     </g>

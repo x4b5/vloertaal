@@ -1,7 +1,7 @@
 import { Voorkant } from './zitten';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
-import { Bubble, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { BUST_SLEEVE, Bubble, Clock, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { Bust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
@@ -577,7 +577,7 @@ export default {
       <Bust who="amina" x={90} y={128} scale={0.76} emotion="proud" tilt={-5} flip />
       {/* His own right hand, across his chest: the back of the hand is in sight */}
       <Bust who="henk" x={33} y={128} scale={0.74} expr="joy" talk
-        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={46} y={108} scale={0.6} rotate={-12} skin={SKIN.henk} back /> }]} />
+        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={45} y={108} scale={0.5} rotate={-12} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
       <Sparkle x={62} y={22} r={11} />
     </g>
   ),

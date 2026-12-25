@@ -93,7 +93,7 @@ export const deel = (huid: Huid, d: string) => <path d={d} fill={huid.s} />;
 export const streep = (huid: Huid, d: string, o = 0.5, w = 0.8) => <path className="pic-fine" d={d} fill="none" stroke={huid.lijn} strokeWidth={w} strokeLinecap="round" opacity={o} />;
 
 /** Four fingers folded over each other's edge: the middle height, the width, the tip and the knuckle of each. */
-export const rij = (huid: Huid, f: [number, number, number, number][], nagel?: number) => f.map(([y, h, tx, kx]) => <Vinger key={y} q={[[kx - h / 2 + 0.6, y + 0.2], [(kx * 2 + tx) / 3, y - 1.1], [(kx + tx * 2) / 3, y - 0.9], [tx - 1.6, y + 0.8]]} w={h} huid={huid} nagel={nagel} knok />);
+export const rij = (huid: Huid, f: [number, number, number, number][], nagel?: number) => f.map(([y, h, tx, kx]) => <Vinger key={y} q={[[kx - h / 2 + 0.6, y - 0.5], [(kx * 2 + tx) / 3, y - 0.7], [(kx + tx * 2) / 3, y - 0.2], [tx - 1.6, y + 1]]} w={h} huid={huid} nagel={nagel} knok />);
 
 /** The hand of one pose, in the box of `Hand`: the wrist at 0, the fingers up. */
 export function handVorm(pose: HandPose, s: string, sh: string, rechts = true): ReactNode {
@@ -125,27 +125,26 @@ export function handVorm(pose: HandPose, s: string, sh: string, rechts = true): 
     case 'thumb':
       return (
         <>
-          <Vinger q={[[-1.6, -12], [-2.4, -24], [-3.6, -31.4], [-6.8, -41.6]]} w={9} huid={huid} duim nagel={-0.4} />
-          {vlak('M6.8 1.4C7 -1.4 9.6 -2.6 10.2 -6L10.4 -21Q9 -24.8 2 -24.8C-2 -24.8 -5 -23.4 -6 -21L-6.4 -4C-7 -2 -6.8 -.6 -6.8 1.4Z')}
-          {rij(huid, [[-4.8, 5.8, -7, 7.8], [-10, 6.4, -9.6, 9.4], [-15.8, 6.8, -10.4, 9.8], [-21.8, 6.7, -9.2, 9]])}
+          <Vinger q={[[-1.6, -12], [-2, -23], [-2.8, -29.4], [-5.2, -38]]} w={8.4} huid={huid} duim nagel={-0.4} />
+          {vlak('M-6.8 1.4C-6.8 -2 -9.4 -5 -9.6 -10C-9.6 -15 -7.6 -18.4 -6.6 -23L2.2 -23.6C3.4 -20.4 5.6 -19.8 8 -19.4C11 -18.6 11.6 -15 11 -10.6C10.4 -5 7 -3 6.8 1.4Z')}{lijn('M2.4 -23C3.2 -19.6 5.6 -19.6 8 -19.4C11 -18.6 11.6 -15 11 -10.6', .6, .7)}{lijn('M3.6 -17.4C2 -14 1.8 -10 2.6 -6.4', .35)}{lijn('M-5.4 -22.4Q-2.4 -21.2 .4 -22.8', .4)}
         </>
       );
     default: {
       const point = pose === 'point';
       // Four fingers folded down side by side: [x, top, width, tip]; the middle one's knuckle is the highest
-      const f: [number, number, number, number][] = [[10, -23.4, 6, -7.6], [4.6, -26.2, 6.8, -5.8], [-1.8, -27.2, 7.1, -5.4], [-8.2, -25.2, 6.9, -6.8]];
+      const f: [number, number, number, number][] = [[9.8, -22.8, 5.7, -10.8], [4.4, -25.8, 6.6, -9.6], [-1.8, -27.2, 7.1, -9.2], [-8.2, -25.8, 6.9, -9.6]];
       return (
         <>
           {vlak('M-6.8 1.4C-7 -1.8 -10.8 -3.6 -11.8 -8.4L-11.2 -20H12.4C13 -14 12.6 -9 10.6 -5.4C8.8 -2.6 7.2 -1.2 6.8 1.4Z')}
-          {point && <Vinger q={[[-7.4, -13], [-8.6, -28], [-8.8, -36], [-8, -47]]} w={7.1} huid={huid} plooi />}
+          {point && <Vinger q={[[-7.4, -13], [-8.6, -28], [-8.9, -35], [-8.2, -44.6]]} w={7.1} huid={huid} plooi />}
           {f.slice(0, point ? 3 : 4).map(([x, top, w, tip]) => (
             <g key={x}>
               <Vinger q={[[x, top + w / 2], [x + 0.3, top * 0.72 + tip * 0.28], [x + 0.2, (top + tip) / 2], [x - 0.5, tip]]} w={w} huid={huid} knok />
               {lijn(`M${r1(x - w * 0.24)} ${r1(top + 5.6)}Q${x} ${r1(top + 6.5)} ${r1(x + w * 0.24)} ${r1(top + 5.6)}`, 0.35)}
             </g>
           ))}
-          <path d={vinger([[-6, -6], [-5, -10], [-0.8, -11.4], [7, -10]], 7.6, true)} fill={huid.lijn} opacity=".38" />
-          <Vinger q={[[-7, -7], [-6.2, -12], [-1.8, -13.6], [6.6, -12]]} w={7.6} huid={huid} duim nagel={-0.4} />
+          <path d={vinger([[-6, -6], [-5.4, -11], [-1.8, -13.6], [4.2, -13.4]], 7.2, true)} fill={huid.lijn} opacity=".38" />
+          <Vinger q={[[-7, -7], [-6.6, -12.4], [-2.6, -15.2], [3.6, -15.4]]} w={7.2} huid={huid} duim nagel={-0.4} />
           {vlak('M-6.8 1.2C-7 -1.8 -10.4 -3.4 -11 -7.4C-10 -9.8 -5 -9.4 -3.8 -7C-2.6 -4.6 -2.8 -1.4 -3 1.2Z')}
         </>
       );

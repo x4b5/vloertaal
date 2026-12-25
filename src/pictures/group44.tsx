@@ -1,3 +1,5 @@
+import { glas } from './echt/dagelijks';
+import { bestek } from './echt/dagelijks';
 import { heet } from './echt/werkvloer';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
@@ -146,47 +148,10 @@ export default {
   ),
 
   // "het glas": the glass — one tall empty drinking glass, light blue
-  'w.glas': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={26} ry={5} />
-      <Glass cx={60} base={104} w={56} h={86} />
-      <path d="M40.5 92H79.5V98Q79.5 104 73 104H47Q40.5 104 40.5 98Z" fill={PAL.blueLight} />
-    </g>
-  ),
+  'w.glas': glas,
 
   // "het bestek": the cutlery — a fork, a knife and a spoon side by side, all steel
-  'w.bestek': () => (
-    <g>
-      {/* Fork */}
-      <Shade color={PAL.slate} opacity={0.4} at={[44, 60, 11, 60]}>
-        <g fill={PAL.steel}>
-          <rect x="18" y="14" width="5.6" height="34" rx="2.8" />
-          <rect x="26.2" y="14" width="5.6" height="34" rx="2.8" />
-          <rect x="34.4" y="14" width="5.6" height="34" rx="2.8" />
-          <path d="M18 38H40V44Q40 56 29 56Q18 56 18 44Z" />
-          <rect x="25" y="50" width="8" height="56" rx="4" />
-        </g>
-      </Shade>
-      {/* Knife */}
-      <Shade color={PAL.slate} opacity={0.4} at={[72, 60, 10, 60]}>
-        <g fill={PAL.steel}>
-          <path d="M54 62V20Q54 14 58 14Q68 22 68 48V62Z" />
-          <rect x="55" y="58" width="11" height="48" rx="5" />
-        </g>
-      </Shade>
-      <path d="M55 61H67" stroke={PAL.slate} strokeWidth="2.4" strokeLinecap="round" opacity=".5" />
-      <Shine d="M56.5 24V50" width={2.6} opacity={0.55} />
-      <Shine d="M20.8 18V40" width={2.2} opacity={0.5} />
-      {/* Spoon */}
-      <Shade color={PAL.slate} opacity={0.4} at={[104, 60, 11, 60]}>
-        <g fill={PAL.steel}>
-          <ellipse cx="90" cy="33" rx="12.5" ry="19" />
-          <rect x="86" y="46" width="8" height="60" rx="4" />
-        </g>
-      </Shade>
-      <ellipse cx="88.5" cy="32" rx="6.5" ry="12" fill={PAL.mist} opacity=".9" />
-    </g>
-  ),
+  'w.bestek': bestek,
 
   // "afdrogen": to dry with a cloth — a hand rubs a red tea towel over a plate; it shines. On the
   // intro card the hand rubs the towel over the plate, out and back, then the sparkles.

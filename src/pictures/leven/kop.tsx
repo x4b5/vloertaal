@@ -1,6 +1,6 @@
 import type { CharacterId } from '../../components/Characters';
 import type { Emotion, Expr } from '../../components/Faces';
-import { FACE as CALM, Features, KRUIN, Kop as AppKop, ln, type Face, type Trekken } from '../../components/Kop';
+import { FACE as CALM, Features, KRUIN, Kop as AppKop, lokken, type Face, type Trekken } from '../../components/Kop';
 
 /**
  * What the word pictures add to the cast's head (src/components/Kop.tsx): the feelings, the head turned
@@ -28,8 +28,9 @@ const FACE: Record<Expr | Gevoel | 'talk', Face> = {
 /** Bram's own brown hair, cut short, a little to the side. */
 const HAIR = (
   <g transform={KRUIN}>
-    <path d="M41.6 58C39 45 41 32.6 52 28.6C62 25.4 73.4 28 76.8 37C78 41 78 45.6 77 50C75.6 45.4 73 42.4 69 41.6C63 41.8 57 42.6 51.6 41C49.4 44.6 48.6 49 48 53L45.6 58Z" fill="#6b3f22" />
-    {ln('M48 35.6C54 31.6 62 30.8 69.4 33.4M52 38C58 36 64 36 71 38', '#8a5632', 1.4)}
+    <path d="M41.8 52.6C39.4 44 41 32.6 52 28.6C62 25.4 73.4 28 76.8 37C78 41 78 45.6 77 50C75.6 45.4 73 42.4 69 41.6C63 41.8 57 42.6 51.6 41C49.4 44.6 49.6 49 49.4 53L48.4 57.4C47.4 53.8 45 51.6 41.8 52.6Z" fill="#6b3f22" />
+    {lokken([44, 40, 49, 28, 63, 25, 75.6, 37], [51, 40.6, 56, 38, 66, 37, 76.6, 47], 16, ['#532f17', '#865634'], 0.5)}
+    {lokken([42, 51.8, 40.6, 45, 42, 38, 46, 34], [48.8, 54, 48.8, 48, 49.4, 44, 51, 40.6], 10, ['#532f17', '#865634'], 0.5)}
   </g>
 );
 
@@ -37,7 +38,7 @@ export function Kop({ who, expr = 'pleased', emotion, gaze, talk = false, neck, 
   who: CharacterId; expr?: Expr; emotion?: Gevoel; gaze?: [number, number]; talk?: boolean; neck?: boolean; collar?: boolean;
   /** Which way the head is turned. */
   look?: 'l' | 'r';
-  /** Without the hard hat or the safety glasses: under another hat, or in bed. */
+  /** Without the hard hat: under another hat, or in bed. */
   bare?: boolean;
 }) {
   // Talking in anger or in fear is shouting: the mouth wide open
