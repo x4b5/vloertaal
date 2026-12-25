@@ -1,3 +1,4 @@
+import { veld } from '../echt/lijfdingen';
 import { Blad } from '../zitten';
 import { BabyInDoek } from '../baby';
 import { Fingers } from '../samen';
@@ -129,8 +130,7 @@ export default {
   // "voetballen": to play football — Bram in full stride kicks the ball away over the grass.
   'w.voetballen': () => (
     <g strokeLinecap="round">
-      <path d="M8 101H112V110H8Z" fill={PAL.leaf} />
-      <path d="M8 107H112V110H8Z" fill={PAL.leafShade} />
+      {veld()}
       <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
       <Ball x={96} y={80} r={14} />
     </g>

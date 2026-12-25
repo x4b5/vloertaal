@@ -1,9 +1,10 @@
+import { onbekende } from './echt/lijfdingen';
 import { horlogeArm } from './echt/horloge';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
 import { Arrow } from './kitMeer';
-import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Bubble, Clock } from './kitMeer';
 
 /**
@@ -101,7 +102,6 @@ export default {
     </g>
   ),
 
-
   /* ---------------------------------------------------------------------------------------
    * l.mayask: may I ask something?
    * ------------------------------------------------------------------------------------- */
@@ -123,14 +123,8 @@ export default {
   // "wie": who — a grey figure without a face: a question mark where the face is.
   'w.wie': () => (
     <g>
-      <Shade color={PAL.slate} opacity={0.55} at={[104, 70, 30, 60]}>
-        <g fill={PAL.steel}>
-          <circle cx="60" cy="42" r="27" />
-          <path d="M16 110Q16 80 42 75H78Q104 80 104 110Z" />
-        </g>
-      </Shade>
-      <QuestionMark x={60} y={43} size={36} color={PAL.white} />
-      <Shine d="M38 36A24 24 0 0 1 50 21" opacity={0.4} />
+      {onbekende()}
+      <QuestionMark x={60} y={36} size={32} color={PAL.white} />
     </g>
   ),
 
