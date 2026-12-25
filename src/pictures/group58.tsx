@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
@@ -139,7 +140,7 @@ export default {
   // the front, the darker short end on the right.
   'w.baksteen': () => (
     <g>
-      <path d="M10 94L88 94L112 74L34 74Z" fill="#000" opacity="0.14" />
+      <Slag d="M10 94L88 94L112 74L34 74Z" />
       {face('M12 68L86 68L86 90L12 90Z', PAL.clay)}
       {face('M86 68L108 50L108 72L86 90Z', PAL.clayShade)}
       {face('M12 68L86 68L108 50L34 50Z', PAL.clayLight)}

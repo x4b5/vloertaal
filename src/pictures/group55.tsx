@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
@@ -95,7 +96,7 @@ export default {
     const mid = D / 2;
     return (
       <Move kind="from" dx={-24} dy={6}>
-        <path d={spaanQuad(spaanIso(3, -3), spaanIso(W + 3, -3), spaanIso(W + 3, D - 3), spaanIso(3, D - 3))} fill="#000" opacity="0.14" />
+        <Slag d={spaanQuad(spaanIso(3, -3), spaanIso(W + 3, -3), spaanIso(W + 3, D - 3), spaanIso(3, D - 3))} />
         {/* The steel plate: thin front and side edge, top */}
         <path d={spaanQuad(spaanIso(0, 0, 0), spaanIso(W, 0, 0), spaanIso(W, 0, T), spaanIso(0, 0, T))} fill={STEEL_DARK} />
         <path d={spaanQuad(spaanIso(W, 0, 0), spaanIso(W, D, 0), spaanIso(W, D, T), spaanIso(W, 0, T))} fill={PAL.slate} />

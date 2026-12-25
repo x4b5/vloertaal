@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import { hoed } from './echt/stoffen';
 import { Huis } from './echt/huis';
 import { ArmErbij } from './handen';
@@ -31,7 +32,7 @@ function Person({ who, torso, hat, x = 60, y = 110, scale = 0.7, expr = 'neutral
   return (
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
       {torso}
-      <path d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" fill="#000" opacity=".13" />
+      <Slag d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" />
       <Kop who={who} expr={expr} emotion={emotion} bare={!!hat} />
       {hat}
     </g>

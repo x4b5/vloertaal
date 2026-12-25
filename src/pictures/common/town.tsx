@@ -1,3 +1,6 @@
+import { Clock } from '../kit';
+import { bioscoop } from '../echt/allerlei';
+import { lunch } from '../echt/allerlei';
 import { tuin } from '../echt/buiten';
 import { stad } from '../echt/plekken';
 import { vogel } from '../echt/huishoud';
@@ -201,11 +204,9 @@ export default {
   'w.zout': zout,
   // "de lunch": a sandwich, an apple and a glass at noon.
   'w.lunch': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <ellipse cx="52" cy="98" rx="46" ry="9" fill={PAL.mist} /><ellipse cx="52" cy="95" rx="46" ry="9" fill={PAL.white} />
-      <path d="M14 90L52 58L86 90Z" fill={PAL.cardLight} /><path d="M14 80L52 48L86 80V84Q76 90 68 84Q58 90 50 84Q40 90 32 84Q24 90 14 84Z" fill={PAL.leaf} /><path d="M14 78H86V82H14Z" fill={PAL.red} /><path d="M14 74L52 40L86 74V78H14Z" fill={PAL.card} /><path d="M18 73L52 45L82 73Z" fill={PAL.tape} />
-      <path d="M90 46H112L109 92H93Z" fill={PAL.orange} opacity=".9" /><path d="M89 36H113L112 48H90Z" fill={PAL.white} stroke={PAL.line} strokeWidth="1.4" />
-      <circle cx="28" cy="26" r="17" fill={PAL.white} stroke={PAL.sky} strokeWidth="5" /><path d="M28 27V15" stroke={PAL.slate} strokeWidth="4.6" />
+    <g>
+      {lunch()}
+      <Clock cx={24} cy={24} r={19} hour={12} minute={0} />
     </g>
   ),
 
@@ -220,11 +221,8 @@ export default {
   ),
   // "de film": the screen in the dark, two people watching.
   'w.film': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <rect x="6" y="10" width="108" height="98" rx="4" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <rect x="16" y="18" width="88" height="52" fill={PAL.ice} /><path d="M16 60Q40 44 60 58T104 52V70H16Z" fill={PAL.leaf} /><circle cx="84" cy="34" r="8" fill={PAL.yellow} />
-      <path d="M52 34V56L70 45Z" fill={PAL.white} stroke={PAL.navy} strokeWidth="2.4" />
-      {[38, 80].map((x) => <g key={x}><path d={`M${x - 17} 108V96Q${x - 17} 88 ${x} 88T${x + 17} 96V108Z`} fill={PAL.red} /><circle cx={x} cy="84" r="9" fill={PAL.brown} /></g>)}
+    <g>
+      {bioscoop()}
     </g>
   ),
   // "de sport": a ball, a racket and a shoe's track: things to play with.

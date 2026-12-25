@@ -1,3 +1,4 @@
+import { afwas } from './echt/allerlei';
 import { glas } from './echt/dagelijks';
 import { bestek } from './echt/dagelijks';
 import { heet } from './echt/werkvloer';
@@ -76,14 +77,6 @@ function Glass({ cx, base, w = 22, h = 34, drink }: { cx: number; base: number; 
   );
 }
 
-/** A round foam bubble of the suds. */
-const sud = (x: number, y: number, r: number, key: number) => (
-  <g key={key}>
-    <circle cx={x + 1} cy={y + 1.4} r={r} fill={PAL.ice} />
-    <circle cx={x} cy={y} r={r} fill={TINT} />
-  </g>
-);
-
 /** The chef's jacket over a bust's shoulders (in the bust's own box), with an open V at the neck. */
 const JACKET = 'M25 134L26.5 109Q28.5 96.5 42 93.5H47L60 111L73 93.5H78Q91.5 96.5 93.5 109L95 134Z';
 
@@ -91,25 +84,7 @@ export default {
   // "de afwas": the washing-up — a steel sink with plates and a blue cup standing in the suds
   'w.afwas': () => (
     <g>
-      {/* The tap */}
-      <path d="M102 58V30Q102 18 90 18H84V26" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-      {/* What stands in the sink */}
-      <PlateUp cx={30} cy={42} ry={22} rx={7} rot={-10} />
-      <PlateUp cx={44} cy={42} ry={22} rx={7} rot={-10} />
-      <PlateUp cx={58} cy={42} ry={22} rx={7} rot={-10} />
-      <path d="M86 44H96Q101 44 101 50Q101 56 96 56H86" fill="none" stroke={PAL.blueShade} strokeWidth="4.5" />
-      <rect x="66" y="36" width="24" height="28" rx="4" fill={PAL.blue} />
-      <rect x="66" y="36" width="24" height="6" rx="3" fill={PAL.blueLight} />
-      {/* The sink */}
-      <Shade color={PAL.steel} opacity={0.75} at={[112, 84, 28, 40]}>
-        <path d="M12 62H108L101 98Q100 104 94 104H26Q20 104 19 98Z" fill={PAL.mist} />
-      </Shade>
-      <rect x="8" y="58" width="104" height="9" rx="4.5" fill={PAL.steel} />
-      <Shine d="M24 76L27 92" width={3.4} opacity={0.7} />
-      {/* Suds along the rim */}
-      {[[18, 56, 7], [30, 59, 8], [44, 55, 9], [58, 59, 8], [70, 56, 7], [82, 59, 8], [94, 57, 6]].map(([x, y, r], i) => sud(x, y, r, i))}
-      {sud(14, 30, 4.5, 90)}
-      {sud(74, 20, 3.6, 91)}
+      {afwas()}
     </g>
   ),
 

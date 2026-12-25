@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Move, PAL, Shade, Shine } from '../kit';
 
@@ -9,7 +10,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the sticker is put on).
   'w.goedkeursticker': () => (
     <g strokeLinejoin="round">
-      <path d="M10 104L88 104L106 90L28 90Z" fill="#000" opacity="0.14" />
+      <Slag d="M10 104L88 104L106 90L28 90Z" />
       {/* The grey housing: side, top, front */}
       <path d="M86 102L86 34L106 18L106 86Z" fill={STEEL_DARK} />
       <path d="M12 34L86 34L106 18L32 18Z" fill={PAL.mist} />

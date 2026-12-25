@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Move, PAL, Shine, r1 } from '../kit';
 
@@ -59,7 +60,7 @@ export default {
     return (
       <g strokeLinejoin="round">
         {/* Shadow on the ground, under the footprint */}
-        <path d={quad(iso(-3, -2, 0), iso(BW + 3, -2, 0), iso(BW + 3, BD + 2, 0), iso(-3, BD + 2, 0))} fill="#000" opacity="0.14" />
+        <Slag d={quad(iso(-3, -2, 0), iso(BW + 3, -2, 0), iso(BW + 3, BD + 2, 0), iso(-3, BD + 2, 0))} />
         {/* The steel base */}
         <Block u={0} v={0} z={0} w={BW} d={BD} h={BH} top={PAL.mist} front={PAL.steel} side={STEEL_DARK} />
         <Shine d={`M${iso(4, 0, BH - 3).join(' ')}L${iso(30, 0, BH - 3).join(' ')}`} width={2.4} opacity={0.7} />

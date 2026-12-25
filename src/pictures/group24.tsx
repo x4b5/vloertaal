@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
@@ -579,7 +580,7 @@ export default {
       <Plant x={88} y={90} h={50} lean={8} />
       <Plant x={60} y={90} h={74} />
       <path d="M10 104Q10 90 24 88Q60 82 96 88Q110 90 110 104Z" fill={PAL.brown} />
-      <path d="M78 87Q110 90 110 104H88Z" fill="#000" opacity=".15" />
+      <Slag d="M78 87Q110 90 110 104H88Z" />
       <path d="M22 96H32M48 99H58M70 95H82" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
     </g>
   ),

@@ -5,6 +5,17 @@
 import type { ReactNode } from 'react';
 import { PAL, Shine, pts, r1, type Pt } from './kit';
 
+/** The shadow of a thing on the ground (`d` its footprint), soft at its edge: dark under the thing, gone a little further out. */
+export function Slag({ d }: { d: string }) {
+  return (
+    <g fill="#1c2a33" stroke="#1c2a33" strokeLinejoin="round">
+      {[0, 1, 2, 3, 4, 5, 6, 7].map((w) => (
+        <path key={w} d={d} strokeWidth={w} opacity="0.03" />
+      ))}
+    </g>
+  );
+}
+
 /** Three "talking" dots for inside a bubble, centred on (cx, cy). */
 export function Dots({ cx = 49, cy = 37, color = PAL.line, gap = 13, r = 4.5 }: { cx?: number; cy?: number; color?: string; gap?: number; r?: number }) {
   return (

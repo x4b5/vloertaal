@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
 
@@ -63,7 +64,7 @@ export default {
       <circle cx="49.6" cy="54" r="2.4" fill="#ebb590" />
       <circle cx="70.4" cy="54" r="2.4" fill="#cf9470" />
       <circle cx="60" cy="50" r="11.5" fill={PAL.brown} />
-      <path d="M66 41Q72 46 71 55Q68 60 62 61Z" fill="#000" opacity=".18" />
+      <Slag d="M66 41Q72 46 71 55Q68 60 62 61Z" />
       {/* The chair back in front of him */}
       <rect x="45" y="78" width="30" height="17" rx="6" fill={PAL.slate} />
       <rect x="64" y="78" width="11" height="17" rx="5" fill={PAL.slateDark} />

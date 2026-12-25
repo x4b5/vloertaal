@@ -1,3 +1,4 @@
+import { stengel } from './echt/allerlei';
 import { bloem } from './echt/markt';
 import { useId, type JSX } from 'react';
 import { Tick } from './kitMeer';
@@ -112,21 +113,7 @@ export default {
   // leaves on its side shoots are small and pale
   'w.stengel': () => (
     <g>
-      <Ground cy={106} rx={26} ry={4} />
-      {/* Side shoots with pale leaves */}
-      <path d="M60 80L36 66M61 54L86 40M61 30L42 18" stroke={PAL.lime} strokeWidth="3.4" strokeLinecap="round" />
-      <ellipse cx="29" cy="62" rx="12" ry="6.5" fill={PAL.lime} transform="rotate(28 29 62)" />
-      <ellipse cx="93" cy="36" rx="12" ry="6.5" fill={PAL.lime} transform="rotate(-28 93 36)" />
-      <ellipse cx="36" cy="15" rx="10" ry="5.5" fill={PAL.lime} transform="rotate(28 36 15)" />
-      {/* The stem */}
-      <path d="M60 96Q57 56 62 12" fill="none" stroke={PAL.greenShade} strokeWidth="12" strokeLinecap="round" />
-      <path d="M58 96Q55 56 60 13" fill="none" stroke={PAL.green} strokeWidth="6.5" strokeLinecap="round" />
-      <ellipse cx="59.6" cy="80" rx="9" ry="4.2" fill={PAL.greenShade} />
-      <ellipse cx="59.6" cy="54" rx="9" ry="4.2" fill={PAL.greenShade} />
-      <ellipse cx="60.6" cy="30" rx="9" ry="4.2" fill={PAL.greenShade} />
-      {/* Growing block */}
-      <rect x="42" y="90" width="36" height="16" rx="3" fill={PAL.paper} />
-      <rect x="42" y="100" width="36" height="6" rx="3" fill={PAL.mist} />
+      {stengel()}
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import { useId, type JSX } from 'react';
 import { Move, PAL, Shade, Shine, r1 } from '../kit';
 
@@ -63,7 +64,7 @@ export default {
     return (
       <g strokeLinejoin="round">
         {/* Shadow on the ground, under the housing's footprint */}
-        <path d={quad(iso(-3, -2, -2), iso(HW + 4, -2, -2), iso(HW + 4, HD + 2, -2), iso(-3, HD + 2, -2))} fill="#000" opacity="0.14" />
+        <Slag d={quad(iso(-3, -2, -2), iso(HW + 4, -2, -2), iso(HW + 4, HD + 2, -2), iso(-3, HD + 2, -2))} />
         {/* The button box: right side, front, top */}
         <path d={quad(iso(HW, 0), iso(HW, HD), iso(HW, HD, HH), iso(HW, 0, HH))} fill={STEEL_DARK} />
         <path d={quad(iso(0, 0), iso(HW, 0), iso(HW, 0, HH), iso(0, 0, HH))} fill={PAL.steel} />

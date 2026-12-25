@@ -1,3 +1,4 @@
+import { Slag } from './kitMeer';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from './kit';
 
@@ -169,7 +170,7 @@ export default {
   // posts over it, and a red slide whose big orange lever is pressed down to score and snap the tile.
   'w.tegelsnijder': () => (
     <g transform="translate(60 64) scale(1.22) translate(-60 -64)">
-      <path d="M15.1 88.8L90.1 88.8L104.9 69.4L29.9 69.4Z" fill="#000" opacity="0.14" />
+      <Slag d="M15.1 88.8L90.1 88.8L104.9 69.4L29.9 69.4Z" />
       {/* The base */}
       {face('M17.7 86.3L88 86.3L88 81.2L17.7 81.2Z', PAL.blueShade)}
       {face('M88 86.3L101.1 69.1L101.1 64L88 81.2Z', BLUE_DEEP)}

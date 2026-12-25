@@ -1,3 +1,4 @@
+import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
@@ -21,7 +22,7 @@ export default {
   // A thing: it stays still.
   'w.diepvries': () => (
     <g strokeLinejoin="round">
-      <path d={quad(iso(-3, -3, -1), iso(W + 3, -3, -1), iso(W + 3, D + 2, -1), iso(-3, D + 2, -1))} fill="#000" opacity=".14" />
+      <Slag d={quad(iso(-3, -3, -1), iso(W + 3, -3, -1), iso(W + 3, D + 2, -1), iso(-3, D + 2, -1))} />
       {/* Body: right side, front */}
       <path d={quad(iso(W, 0), iso(W, D), iso(W, D, H), iso(W, 0, H))} fill={PAL.paperShade} />
       <path d={quad(iso(0, 0), iso(W, 0), iso(W, 0, H), iso(0, 0, H))} fill={PAL.paper} />

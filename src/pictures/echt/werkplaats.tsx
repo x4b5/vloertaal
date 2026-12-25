@@ -6,13 +6,13 @@ import { blok, rond, teken, tint, type Pt, type Teken } from './teken';
 
 const HOUT = '#c98f55';
 const STAAL = '#a9b5bc';
-const kist = (p: Teken, r: Plek, [x, y, z]: Punt, l: number, b: number, h: number, kleur: string): void => {
+export const kist = (p: Teken, r: Plek, [x, y, z]: Punt, l: number, b: number, h: number, kleur: string): void => {
   p.op(bovenop(r, z + h), () => p.p(`M${x} ${y}H${x + l}V${y + b}H${x}Z`, tint(kleur, 0.28)));
   p.op(voor(r, z + h, x + l), () => p.p(`M${y} 0H${y + b}V${h}H${y}Z`, tint(kleur, -0.32)));
   const [a, c] = [r(x, y, z + h), r(x + l, y, z)];
   p.op(zij(r, z + h, y), () => p.p(`M${x} 0H${x + l}V${h}H${x}Z`, p.lin(a[0], a[1], c[0], c[1], [0, tint(kleur, 0.12)], [1, tint(kleur, -0.14)])));
 };
-const grond = (p: Teken, r: Plek, l: number, b: number, w: number, h: number): void => {
+export const grond = (p: Teken, r: Plek, l: number, b: number, w: number, h: number): void => {
   const [x, y] = r(l / 2, b / 2, 0);
   p.grond(x, y, w, h, 0.4);
 };

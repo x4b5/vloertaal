@@ -1,5 +1,6 @@
+import { autoband } from '../echt/allerlei';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine, r1 } from '../kit';
+import { Move, PAL, Shade, Shine, r1 } from '../kit';
 
 /** The darker side of the black parts. */
 const INK = '#1b232a';
@@ -22,21 +23,7 @@ export default {
     const nt = (NEEDLE * Math.PI) / 180;
     return (
       <g strokeLinejoin="round">
-        <Ground cx={46} cy={104} rx={40} ry={4.5} />
-        {/* The tyre (lower left): tread, sidewall, the rim inside */}
-        <circle cx="38" cy="78" r="28" fill={PAL.slate} />
-        <path d="M58 58A28 28 0 0 1 38 106A28 28 0 0 0 58 58Z" fill={INK} opacity=".5" />
-        <circle cx="38" cy="78" r="17" fill={PAL.mist} />
-        <circle cx="38.8" cy="78.6" r="13" fill={PAL.steel} />
-        <circle cx="38" cy="78" r="6" fill={PAL.mist} />
-        <Shine d="M16 70Q19 58 30 52" color={PAL.steel} width={3} opacity={0.9} />
-        {/* The valve stem sticking out of the rim, top right */}
-        <path d="M49 67L55 61" stroke={INK} strokeWidth="5.5" strokeLinecap="round" />
-        {/* The short hose from the chuck up to the gauge */}
-        <path d="M60 55Q66 50 60 44Q55 39 56 33" stroke={PAL.slateDark} strokeWidth="5" strokeLinecap="round" fill="none" />
-        {/* The steel chuck pressed onto the valve */}
-        <rect x="53" y="51" width="9" height="13" rx="3" fill={PAL.mist} transform="rotate(45 57.5 57.5)" />
-        <rect x="57" y="51" width="5" height="13" rx="2.5" fill={PAL.steel} transform="rotate(45 57.5 57.5)" />
+        {autoband()}
         {/* The gauge: black rubber ring, white face, ticks, needle */}
         <Shade color={INK} opacity={1} at={[DCX + 22, DCY + 10, 16, 30]}>
           <circle cx={DCX} cy={DCY} r={DR} fill={PAL.slateDark} />
