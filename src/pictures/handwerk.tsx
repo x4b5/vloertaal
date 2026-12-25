@@ -11,11 +11,6 @@ import { MouwIn, MouwUit, PAL, SKIN, Shade, limb, r1, type Pt } from './kit';
 
 const fine = (d: string, color: string, w = 1) => <path className="pic-fine" d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" opacity=".8" />;
 
-  const n: Pt = [-(b[1] - a[1]) / l, (b[0] - a[0]) / l];
-  const c = (p: Pt, h: number) => `${r1(p[0] + n[0] * h)} ${r1(p[1] + n[1] * h)}`;
-  return `M${c(a, w0 / 2)}L${c(b, w1 / 2)}L${c(b, -w1 / 2)}L${c(a, -w0 / 2)}Z`;
-};
-
 /**
  * A right hand writing, with its pen. (x, y) is the pen's point on the paper; the hand rests to the
  * right of it and the forearm goes off to the lower right. The pen lies between the thumb and the
