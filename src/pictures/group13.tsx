@@ -1,4 +1,4 @@
-import { Munt, Zon } from './echt/vast';
+import { Munt, Zon, MuntStapel } from './echt/vast';
 import { aktetas } from './echt/stoffen';
 import { kliniek } from './echt/gebouwen';
 import { useId, type JSX, type ReactNode } from 'react';
@@ -34,26 +34,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-/** A stack of coins seen from the side, bottom centred on (cx, base). */
-function CoinStack({ cx, base, n = 4, rx = 13 }: { cx: number; base: number; n?: number; rx?: number }) {
-  const ry = rx * 0.38;
-  const h = 6;
-  return (
-    <g>
-      {Array.from({ length: n }, (_, i) => {
-        const y = base - ry - i * h;
-        return (
-          <g key={i}>
-            <path d={`M${cx - rx} ${y - h}V${y}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}Z`} fill={PAL.yellowShade} />
-            <path d={`M${cx + rx * 0.45} ${y + ry * 0.9}A${rx} ${ry} 0 0 0 ${cx + rx} ${y}V${y - h}H${cx + rx * 0.45}Z`} fill="#c48f00" opacity=".6" />
-            <ellipse cx={cx} cy={y - h} rx={rx} ry={ry} fill={PAL.yellow} />
-          </g>
-        );
-      })}
-      <ellipse cx={cx} cy={base - ry - n * h} rx={rx * 0.62} ry={ry * 0.6} fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-    </g>
-  );
-}
 
 /** A euro banknote, top-left (x, y), rotated `rot` degrees about its centre. */
 function Note({ x, y, w = 60, h = 32, color, shade, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade: string; rot?: number }) {
@@ -127,7 +107,7 @@ export default {
       </Shade>
       <path d="M16 44L54 66L92 44" fill="none" stroke={PAL.cardShade} strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
       <Shine d="M22 54V50" width={3} opacity={0.5} />
-      <CoinStack cx={94} base={106} n={4} rx={13} />
+      <MuntStapel step={6} cx={94} base={106} n={4} rx={13} />
     </g>
   ),
 

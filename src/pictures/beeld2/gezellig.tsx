@@ -1,3 +1,4 @@
+import { hanglamp } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { PAL, Shade } from '../kit';
 import { Bust } from '../bust';
@@ -22,11 +23,7 @@ export default {
   'w.gezellig': () => (
     <g>
       {/* The lamp over the table and its warm glow */}
-      <path d="M60 6V14" stroke={PAL.steelDark} strokeWidth="2" strokeLinecap="round" />
-      <ellipse cx="60" cy="27" rx="13" ry="8" fill={PAL.yellowLight} opacity=".45" />
-      <path d="M48 24Q48 12 60 12Q72 12 72 24Z" fill={PAL.clay} />
-      <path d="M64 13Q72 15 72 24H66Q66 17 64 13Z" fill={PAL.clayShade} />
-      <ellipse cx="60" cy="25" rx="7" ry="3.4" fill={PAL.yellowShine} />
+      {hanglamp()}
       <Bust who="jada" x={35} y={107} scale={0.64} expr="joy" squint tilt={8} bold />
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={85} y={107} scale={0.64} expr="joy" squint tilt={-8} flip bold />
       {/* The break table, its top and its front */}

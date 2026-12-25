@@ -1,3 +1,4 @@
+import { lijmkam, mixer } from './echt/apparaten';
 import { Slag } from './kitMeer';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from './kit';
@@ -30,8 +31,6 @@ const STEEL_DARK = '#5d6a75';
 const BLUE_DEEP = '#0e5690';
 /** The dark side of the red slide: one step under PAL.redShade. */
 const RED_DEEP = '#8f2a19';
-/** The mortar in the mixer's tub: between PAL.line and PAL.mist. */
-const MORTAR = '#b3bdc4';
 
 /** A line with round ends: a handle, a rail, a strand. */
 const line = (d: string, stroke: string, w: number, extra: { opacity?: number; clip?: string; cap?: 'round' | 'butt' } = {}) => (
@@ -52,32 +51,14 @@ const face = (d: string, fill: string) => <path d={d} fill={fill} />;
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
-/** One flat ribbon of the mixer's paddle: half a turn round the shaft (x 60), from y0 down. */
-const ribbon = (y0: number, front: boolean, r = 17, drop = 9) =>
-  Array.from({ length: 31 }, (_, k) => {
-    const t = (Math.PI * k) / 30;
-    const x = front ? 60 - r * Math.cos(t) : 60 + r * Math.cos(t);
-    const y = y0 + (drop * k) / 30 + (front ? 5 : -5) * Math.sin(t);
-    return `${k ? 'L' : 'M'}${r1(x)} ${r1(y)}`;
-  }).join('');
+/** The trowel's blade seen from above: a point on the left, a straight back on the right. */
+const TROWEL = 'M12 82Q38 60 68 60Q73 60 74.5 65L79 82Q80 87 75 88Q42 94 12 82Z';
 
 /** The marks on one length of the folding ruler, its top edge at y: a long mark every fifth. */
 const rulerMarks = (y: number) =>
   range(13)
     .map((i) => `M${24 + i * 6} ${r1(y + 0.8)}V${r1(y + (i % 5 === 0 ? 5.5 : 3.2))}`)
     .join('');
-
-/** The notched trowel's blade and its eight teeth. */
-const BLADE = 'M31 67.7L95.7 67.7L108.3 29.2L43.7 29.2Z';
-const BLADE_TEETH = range(8).map((i) => {
-  const x = 29 + i * 8.7;
-  return `M${r1(x)} 73.7L${r1(x + 3.8)} 73.7L${r1(x + 5.9)} 67.3L${r1(x + 2.15)} 67.3Z`;
-});
-/** The seven ridges of glue the teeth leave on the plate: x is the front left corner. */
-const RIDGES = range(7).map((i) => r1(20.6 + i * 8.7));
-
-/** The trowel's blade seen from above: a point on the left, a straight back on the right. */
-const TROWEL = 'M12 82Q38 60 68 60Q73 60 74.5 65L79 82Q80 87 75 88Q42 94 12 82Z';
 
 /** One length of the folding ruler, its top edge at y, with marks and a steel end. */
 const rulerLength = (y: number, tipX: number) => (
@@ -100,50 +81,8 @@ const hinge = (cx: number, cy: number) => (
 export default {
   // "de lijmkam": the notched trowel — a steel blade with square teeth and a wooden grip, standing
   // on a white glue plate combed into ridges.
-  'w.lijmkam': () => {
-    const id = `lk-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    return (
-      <g>
-        {/* The glue plate: a back strip and a front slab with its edges */}
-        {face('M24.9 71.1L97.8 71.1L108.3 57.4L35.3 57.4Z', PAL.mist)}
-        {face('M97.8 71.1L108.3 57.4L108.3 62.5L97.8 76.2Z', PAL.line)}
-        {face('M11.7 91L84.6 91L97.8 73.7L24.9 73.7Z', PAL.mist)}
-        {face('M11.7 91L84.6 91L84.6 93.5L11.7 93.5Z', PAL.line)}
-        {face('M84.6 91L97.8 73.7L97.8 76.2L84.6 93.5Z', PAL.steel)}
-        {/* The combed ridges of glue: on the intro card they rise behind the trowel as it drags back */}
-        <Move kind="sag" grow={0.12}>
-        {RIDGES.map((x) => (
-          <g key={x}>
-            {face(`M${x} 87L${r1(x + 5)} 87L${r1(x + 17.1)} 71.1L${r1(x + 12.2)} 71.1Z`, PAL.paper)}
-            {face(`M${r1(x + 5)} 87L${r1(x + 17.1)} 71.1L${r1(x + 17.1)} 73.7L${r1(x + 5)} 89.7Z`, PAL.mist)}
-            {face(`M${x} 87L${r1(x + 5)} 87L${r1(x + 5)} 89.7L${x} 89.7Z`, PAL.paperShade)}
-          </g>
-        ))}
-        </Move>
-        {/* The trowel drags back over the plate (intro card), combing the glue */}
-        <Move kind="slow" dx={-12} dy={16}>
-        {/* The blade with its teeth, shaded on the right */}
-        {face(BLADE, PAL.steel)}
-        {BLADE_TEETH.map((d) => <path key={d} d={d} fill={PAL.steel} />)}
-        <clipPath id={id}>
-          <path d={[BLADE, ...BLADE_TEETH].join(' ')} />
-        </clipPath>
-        <ellipse cx="104.3" cy="51.5" rx="16.6" ry="33.2" fill={PAL.slate} opacity="0.3" clipPath={`url(#${id})`} />
-        <Shine d="M46.4 33.5L63.8 33.5" width={2.2} opacity={0.6} />
-        {face('M43.7 29.2L108.3 29.2L108 28.5L43.3 28.5Z', PAL.mist)}
-        {line('M49.6 54L94.4 54', PAL.slate, 6.6, { opacity: 0.38, clip: `url(#${id})` })}
-        {/* The grip */}
-        {line('M53.2 48L50 41.6M86.4 48L83.1 41.6', PAL.slate, 5)}
-        {line('M44.2 41.6L88.9 41.6', PAL.cardDark, 9.1)}
-        {line('M43.8 40.9L88.6 40.9', PAL.wood, 5.8)}
-        {line('M47.6 40.2L71.6 40.2', PAL.card, 2)}
-        </Move>
-      </g>
-    );
-  },
+  'w.lijmkam': lijmkam,
 
-  // "de troffel": the trowel — a flat pointed steel blade with a dark depth edge, a bent neck up to
-  // a wooden handle with a steel ferrule.
   'w.troffel': () => {
     const id = `tf-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
     return (
@@ -233,39 +172,8 @@ export default {
 
   // "de mixer": the paddle mixer — a grey bucket of mortar; the steel shaft comes down into it, its
   // flat spiral paddle half out of the mortar, and a curved arrow round it on the surface: it stirs.
-  'w.mixer': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={36} ry={4} />
-      {/* The bucket: body, the far rim, the mortar in it */}
-      <path d="M26 58L33 101Q60 107 87 101L94 58Z" fill={PAL.sky} />
-      <path d="M77 58L94 58L87 101Q82 102.5 76 103.5Z" fill={PAL.skyShade} />
-      <ellipse cx="60" cy="58" rx="34" ry="9" fill={PAL.skyShade} />
-      <ellipse cx="60" cy="59" rx="30" ry="7" fill={MORTAR} />
-      {/* On the intro card the paddle goes down into the mortar, then the arrow shows it stirs */}
-      <Move kind="from" dy={-26}>
-      {/* The back half of the paddle, in the mortar */}
-      <path d={ribbon(42, false)} fill="none" stroke={STEEL_DARK} strokeWidth="6" strokeLinecap="round" />
-      {/* The shaft, from the chuck at the top into the mortar */}
-      <path d="M60 10V60" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M60 8V22" stroke={PAL.slate} strokeWidth="8" />
-      {/* The front half of the paddle, light steel, going under the mortar at the bottom */}
-      <path d={ribbon(37, true)} fill="none" stroke={PAL.mist} strokeWidth="6.5" strokeLinecap="round" />
-      <path d={ribbon(51, true, 17, 7)} fill="none" stroke={PAL.mist} strokeWidth="6.5" strokeLinecap="round" />
-      </Move>
-      {/* The mortar closes over the lowest turn */}
-      <path d="M31 60Q60 70 89 60Q89 66 60 66Q31 66 31 60Z" fill={MORTAR} />
-      {/* The stirring arrow on the mortar */}
-      <Move kind="show">
-        <path d="M38 63Q60 71 80 64" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
-        <path d="M74 60L82 63.5L76 69" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      </Move>
-      {/* A light streak on the bucket */}
-      <Shine d="M32 70Q34 84 37 95" width={3.2} opacity={0.5} />
-    </g>
-  ),
+  'w.mixer': mixer,
 
-  // "de duimstok": the folding ruler — two yellow lengths with brown marks joined by a folded
-  // diagonal length, steel hinges at the corners.
   'w.duimstok': () => (
     <g>
       <Ground cx={60} cy={100} rx={48} ry={4} />

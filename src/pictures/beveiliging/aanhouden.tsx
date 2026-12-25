@@ -1,3 +1,4 @@
+import { straat } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { politie } from '../echt/voertuigen';
 import { JAS } from '../leven/vreemde';
@@ -12,7 +13,8 @@ export default {
     return (
       <g strokeLinejoin="round">
         {/* The police are coming */}
-        <g transform="translate(-4 -14) scale(.56)">{politie()}</g>
+        <g transform="translate(0 13)">{straat()}</g>
+        <g transform="translate(27 1) scale(.5)">{politie()}</g>
         {/* The person he holds: a stranger, not one of the cast */}
         <StrangerBust x={38} y={124} scale={0.64} emotion="worried" trui={JAS} />
         {/* Henk, the guard: his arm from his own shoulder, his hand round the person's upper arm */}

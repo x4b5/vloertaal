@@ -1,16 +1,8 @@
+import { Munt } from '../echt/vast';
 import type { JSX } from 'react';
 import { Bust, StrangerBust } from '../bust';
 import { CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
-
-/** A gold coin, seen a little from the side. */
-const coin = (x: number, y: number) => (
-  <g>
-    <ellipse cx={x} cy={y + 2.4} rx="8" ry="7" fill={PAL.yellowShade} />
-    <ellipse cx={x} cy={y} rx="8" ry="7" fill={PAL.yellow} />
-    <ellipse cx={x} cy={y} rx="4.4" ry="3.6" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" />
-  </g>
-);
 
 export default {
   // "de tussenpersoon": the middleman (someone who arranges work for money) — a man in a dark suit (no
@@ -27,7 +19,7 @@ export default {
       <CurveArrow from={[67, 38]} to={[95, 40]} bend={12} color={PAL.sky} width={5} head={9} />
       {/* The coin he earns with it */}
       <Move kind="slow" dy={-6} once>
-        {coin(60, 46)}
+        <Munt x={60} y={46} r={8} />
       </Move>
     </g>
   ),

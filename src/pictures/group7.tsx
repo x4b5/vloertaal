@@ -1,9 +1,11 @@
+import { Rook } from './echt/rook';
+import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
 import { kraan, last, lopendeband, productie } from './echt/werkvloer';
 import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Pose } from './poses';
@@ -11,63 +13,6 @@ import { Betonmixer } from './echt/voertuigen';
 import { steiger } from './echt/magazijn';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A gear wheel centred on (cx, cy): `n` square teeth, a hub hole. */
-function Gear({ cx, cy, r, n = 8, color = PAL.yellow, shade = PAL.yellowShade, hole = PAL.slate }: {
-  cx: number; cy: number; r: number; n?: number; color?: string; shade?: string; hole?: string;
-}) {
-  const tw = r * 0.5;
-  return (
-    <g>
-      <Shade color={shade} opacity={1} at={[cx + r * 1.2, cy + r * 0.3, r * 0.7, r * 1.6]}>
-        <g>
-          {Array.from({ length: n }, (_, i) => (
-            <rect key={i} x={cx - tw / 2} y={cy - r * 1.28} width={tw} height={r * 0.6} rx={tw * 0.25} fill={color} transform={`rotate(${(360 / n) * i} ${cx} ${cy})`} />
-          ))}
-          <circle cx={cx} cy={cy} r={r} fill={color} />
-        </g>
-      </Shade>
-      <circle cx={cx} cy={cy} r={r * 0.36} fill={hole} />
-    </g>
-  );
-}
-
-/** An industrial machine: blue cabinet, a window with a gear, a control panel and a beacon. */
-export function Machine({ fault = false, run = false }: { fault?: boolean; run?: boolean }) {
-  return (
-    <g>
-      <Ground cx={60} cy={105} rx={48} ry={4.5} />
-      {/* Feet */}
-      <rect x="22" y="94" width="12" height="10" rx="2" fill={PAL.slateDark} />
-      <rect x="84" y="94" width="12" height="10" rx="2" fill={PAL.slateDark} />
-      {/* Beacon on top */}
-      <rect x="76" y="26" width="16" height="8" rx="2" fill={PAL.slate} />
-      <path d="M78 27V20A6 6 0 0 1 90 20V27Z" fill={fault ? PAL.red : PAL.leaf} />
-      <path d="M81 19A3 3 0 0 1 84 16" fill="none" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-      {fault && <Motion x={84} y={20} dir={-90} spread={150} n={5} len={6} gap={10} color={PAL.red} width={3.4} />}
-      {/* Cabinet */}
-      {/* Blue when it runs; grey (switched off) when it has broken down */}
-      <Shade color={fault ? PAL.slate : PAL.blueShade} opacity={fault ? 0.5 : 1} at={[110, 64, 14, 50]}>
-        <rect x="14" y="32" width="92" height="66" rx="7" fill={fault ? PAL.steel : PAL.blue} />
-      </Shade>
-      <path d="M20 37H76" stroke={fault ? PAL.mist : PAL.blueLight} strokeWidth="2.6" strokeLinecap="round" opacity=".8" />
-      {/* Window with the gear inside */}
-      <rect x="22" y="44" width="44" height="44" rx="5" fill={PAL.slateDark} />
-      {run ? (
-        <Move kind="turn" turn={-100} at={[44, 66]}>
-          <Gear cx={44} cy={66} r={12} n={8} color={PAL.yellow} shade={PAL.yellowShade} hole={PAL.slateDark} />
-        </Move>
-      ) : (
-        <Gear cx={44} cy={66} r={12} n={8} color={fault ? PAL.steel : PAL.yellow} shade={fault ? PAL.slate : PAL.yellowShade} hole={PAL.slateDark} />
-      )}
-      {/* Control panel */}
-      <rect x="72" y="44" width="26" height="44" rx="4" fill={PAL.paper} />
-      <rect x="72" y="84" width="26" height="4" rx="2" fill={PAL.paperShade} />
-      <circle cx="85" cy="56" r="6" fill={PAL.leaf} />
-      <circle cx="85" cy="74" r="6" fill={PAL.red} />
-    </g>
-  );
-}
 
 export default {
   // "de steiger": the scaffold — blue frames, wooden plank decks on two levels, a ladder
@@ -184,13 +129,7 @@ export default {
     <g>
       <Machine fault />
       <Move kind="rise" dy={12}>
-        {/* Smoke */}
-        <g fill={PAL.mist}>
-          <circle cx="30" cy="24" r="9" />
-          <circle cx="42" cy="18" r="10" />
-          <circle cx="52" cy="26" r="8" />
-        </g>
-        <circle cx="26" cy="22" r="3" fill={PAL.white} opacity=".6" />
+        <Rook x={34} y={36} h={34} />
       </Move>
       {/* Warning sign, big, in front of the machine */}
       <path d="M50 52L76 98H24Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="9" strokeLinejoin="round" transform="translate(0 3)" />
@@ -261,7 +200,7 @@ export default {
   'w.weigeren': () => (
     <g>
       {/* Her hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
       {/* The danger she refuses */}
       <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />
       <ExclaimMark x={96} y={28} size={15} color={PAL.ink} />

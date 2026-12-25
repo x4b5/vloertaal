@@ -1,3 +1,4 @@
+import { gootsteen, natDoek } from './echt/werktuig';
 import { gordijn } from './echt/ruimtes';
 import { openRaam } from './echt/ruimtes';
 import { Rook } from './echt/rook';
@@ -388,16 +389,11 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Tap x={50} y={35} s={1.1} />
       <Stream x={55} y0={37} y1={62} w={8} />
-      {/* Sink basin */}
-      <path d="M14 88H104Q102 106 84 106H34Q16 106 14 88Z" fill={PAL.mist} />
-      <path d="M80 88H104Q102 106 84 106H76Z" fill={PAL.steel} opacity=".45" />
-      <rect x="10" y="84" width="98" height="8" rx="4" fill={PAL.paperShade} />
+      {gootsteen()}
       {/* The wet cloth, held by one corner, hanging in the stream */}
       <Move kind="from" dx={16}>
       <Move kind="then" dx={-16}>
-      <path d="M78 52Q66 50 48 58Q44 70 48 82Q54 78 58 84Q63 79 68 84Q72 76 76 80Q80 66 78 52Z" fill={PAL.sky} />
-      <path d="M78 52Q70 54 66 60Q68 72 68 84Q72 76 76 80Q80 66 78 52Z" fill={PAL.skyShade} />
-      <path d="M52 64Q58 62 64 64M52 72Q56 71 62 72" fill="none" stroke={PAL.skyShade} strokeWidth="1.8" strokeLinecap="round" />
+      {natDoek()}
       {/* The corner between finger and thumb (the kit's pinching hand, 5 December 2026) */}
       <Hand pose="pinch" x={104.8} y={46.2} rotate={-90} scale={0.75} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>

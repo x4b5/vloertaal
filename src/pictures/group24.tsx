@@ -1,4 +1,4 @@
-import { Munt } from './echt/vast';
+import { Munt, MuntStapel } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
 import { rugtasRood } from './echt/bijmensen';
 import { Slag } from './kitMeer';
@@ -124,16 +124,6 @@ function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?:
       <circle cx="0" cy="2" r="8" fill={PAL.red} />
       <circle cx="2.4" cy="4" r="4.6" fill={PAL.redShade} opacity=".6" />
       <path d={`M3 ${-len * 0.7}H6M3 ${-len * 0.5}H6M3 ${-len * 0.3}H6`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A coin lying flat in a stack, seen a little from above, centred on (x, y). */
-function FlatCoin({ x, y, rx = 11 }: { x: number; y: number; rx?: number }) {
-  return (
-    <g>
-      <ellipse cx={x} cy={y + 2.4} rx={rx} ry={rx * 0.36} fill={PAL.yellowShade} />
-      <ellipse cx={x} cy={y} rx={rx} ry={rx * 0.36} fill={PAL.yellow} />
     </g>
   );
 }
@@ -523,8 +513,11 @@ export default {
       {/* The glass jar: an opaque light tint (a see-through jar turned dark grey on the dark card) */}
       <path d="M30 44Q26 48 26 56V96Q26 104 34 104H82Q90 104 90 96V56Q90 48 86 44Z" fill={TINT} />
       {/* The coins inside, seen through the glass */}
-      {[98, 92, 86, 80, 74].map((y, i) => <FlatCoin key={y} x={56 + (i % 2 ? 2 : -2)} y={y} rx={22} />)}
-      <FlatCoin x={48} y={68} rx={12} />
+      <MuntStapel cx={49} base={97} n={4} rx={10} />
+      <MuntStapel cx={69} base={98} n={3} rx={10} />
+      <MuntStapel cx={42} base={102} n={2} rx={10} />
+      <MuntStapel cx={61} base={103} n={2} rx={10} />
+      <MuntStapel cx={77} base={102} n={1} rx={10} />
       <path d="M80 44Q90 48 90 56V96Q90 104 82 104H78V44Z" fill={PAL.sky} opacity=".2" />
       <Shine d="M32 60V92" opacity={0.85} width={4} />
       {/* The lid with a slot */}
