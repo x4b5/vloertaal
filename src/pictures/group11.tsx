@@ -1,3 +1,4 @@
+import { cursisten } from './echt/achter';
 import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
 import { Blad, Voorkant } from './zitten';
@@ -278,14 +279,7 @@ export default {
       {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
       <path d="M80 92H121V120H80Z" fill={PAL.navy} />
       <Bust who="henk" x={97} y={96} scale={0.52} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 72, y: 66, rotate: -40, scale: 0.42, mirror: true, elbow: [72, 92] }]} />
-      {/* Learners from behind */}
-      <path d="M10 120L11.5 108Q13 100.5 21 99.5H43Q51 100.5 52.5 108L54 120Z" fill={PAL.green} />
-      <path d="M21 90C21 81 25.6 76 32 76C38.4 76 43 81 43 90C43 96 41.6 100 39.5 102.5H24.5C22.4 100 21 96 21 90Z" fill={PAL.purple} />
-      <path d="M37.4 77.6C41 80 43 84.4 43 90C43 96 41.6 100 39.5 102.5H36C38 99 38.8 95 38.8 90C38.8 84.6 38.4 80.6 37.4 77.6Z" fill={PAL.purpleShade} />
-      <path d="M66 120L67.5 110Q69 102.5 77 101.5H99Q107 102.5 108.5 110L110 120Z" fill={PAL.orange} />
-      <rect x={82.5} y={88} width={11} height={14} fill={SKIN.bram[1]} />
-      <path d="M76 92C76 81 81 75 88 75C95 75 100 81 100 92Z" fill={PAL.yellow} />
-      <rect x={73} y={90} width={30} height={4.4} rx="1.2" fill={PAL.yellowShade} />
+      {cursisten()}
     </g>
   ),
 

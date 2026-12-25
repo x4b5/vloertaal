@@ -1,6 +1,6 @@
 import { wiegAchter, wiegVoor } from '../echt/kinder';
 import { pindaKlein } from '../echt/thuis';
-import { vlekje } from '../echt/achter';
+import { bloedbuis, stuwband, vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
 import { weegschaalAchter } from '../echt/zorgding';
 import { meetlat } from '../echt/zorgding';
@@ -146,15 +146,8 @@ export default {
   'w.bloedprikken': () => (
     <g strokeLinecap="round">
       <Onderarm from={[-6, 74]} to={[84, 90]} skin={SKIN.amina} scale={0.86} />
-      <path d="M19.4 65.6Q14.6 78 13.2 92" fill="none" stroke={PAL.blueShade} strokeWidth="8.6" />
-      <path d="M18.6 65.6Q13.8 78 12.4 91.6" fill="none" stroke={PAL.blue} strokeWidth="6.4" />
-      <circle cx="46" cy="78" r="3" fill={PAL.redShade} />
-      <path d="M46 78L58 60" stroke={PAL.steel} strokeWidth="2.6" />
-      <g transform="rotate(34 58 60)">
-        <rect x="50" y="18" width="16" height="42" rx="3" fill={PAL.ice} stroke={PAL.steel} strokeWidth="1.6" />
-        <rect x="52" y="34" width="12" height="24" rx="1.4" fill={PAL.red} /><rect x="60" y="34" width="4" height="24" fill={PAL.redShade} />
-        <rect x="49" y="12" width="18" height="9" rx="2" fill={PAL.purple} />
-      </g>
+      {stuwband()}
+      {bloedbuis()}
       <Hand pose="pinch" x={104} y={52} rotate={-68} scale={0.72} skin={SKIN.bram} sleeve={[PAL.white, PAL.paperShade]} arm={24} />
     </g>
   ),

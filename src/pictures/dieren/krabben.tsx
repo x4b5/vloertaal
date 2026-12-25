@@ -1,3 +1,4 @@
+import { vlekje } from '../echt/achter';
 import { KrabHand } from '../handen';
 import type { JSX } from 'react';
 import { Mouw, Onderarm } from '../onderarm';
@@ -15,12 +16,7 @@ export default {
         <Onderarm from={[2, 102]} to={[90, 73]} scale={0.84} skin={SKIN.amina} />
         <Mouw from={[-14, 107]} to={[24, 94.6]} w={25} cloth={[PAL.green, PAL.greenShade]} />
         {/* Red itchy spots */}
-        <g fill={PAL.red} opacity=".75">
-          <circle cx="46" cy="84" r="2.4" />
-          <circle cx="54" cy="88" r="2" />
-          <circle cx="60" cy="80" r="2.2" />
-          <circle cx="40" cy="90" r="1.8" />
-        </g>
+        {[[46, 84], [54, 88], [62, 79], [39, 90], [70, 82]].map(([x, y]) => <g key={x} transform={`translate(${x} ${y})`}>{vlekje()}</g>)}
         {/* The scratching hand from above, the curled fingers' nails on the skin */}
         <KrabHand x={56} y={82} s={0.78} rotate={16} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
         <Motion x={32} y={70} dir={200} spread={30} n={2} len={8} gap={6} color={PAL.line} width={3} />
