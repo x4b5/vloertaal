@@ -1,3 +1,4 @@
+import { jongplantje } from './echt/figspul';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { Zon } from './echt/vast';
 import { bespoten, gewas, oogstplant } from './echt/gewas';
@@ -661,7 +662,7 @@ export default {
   'w.bukken': () => (
     <g>
       <Ground cx={64} cy={105} rx={40} ry={3.5} />
-      <Plant x={90} y={104} h={22} />
+      {jongplantje()}
       <Move kind="show" once>
         <Arrow from={[18, 30]} to={[18, 62]} color={PAL.sky} width={5} head={9} />
       </Move>

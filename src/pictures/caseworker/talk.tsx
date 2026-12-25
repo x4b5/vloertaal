@@ -1,3 +1,5 @@
+import { wachtruimte } from '../echt/figspul';
+import { kamerdeur } from '../echt/vakdingen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Dots } from '../kitMeer';
@@ -89,13 +91,9 @@ export default {
   'w.wachtkamer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The wall and the floor */}
-      <rect x="4" y="8" width="112" height="90" rx="3" fill="#dcebe6" />
-      <path d="M4 90H116V104Q116 107 113 107H7Q4 107 4 104Z" fill={PAL.silverShade} />
+      {wachtruimte()}
       {/* The door */}
-      <rect x="87" y="28" width="25" height="64" rx="1.4" fill={PAL.woodShade} />
-      <rect x="89.6" y="30.6" width="19.8" height="61.4" fill={PAL.wood} />
-      <rect x="93" y="36" width="13" height="16" rx="1" fill={PAL.ice} />
-      <path d="M92.6 64H97.4" stroke={PAL.slateDark} strokeWidth="3" />
+      <g transform="translate(78.6 15.8) scale(.52 .72)">{kamerdeur()}</g>
       {/* The clock */}
       <Clock cx={46} cy={27} r={14} hour={10} minute={10} rim={PAL.slate} rimShade={PAL.slateDark} />
       {/* The two who wait, facing each other */}

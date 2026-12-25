@@ -1,7 +1,8 @@
+import { procesketel } from '../echt/figspul';
 import { Figure } from '../bust';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "de operator": the operator — Bram in navy work clothes with reflective bands, safety glasses and orange
@@ -11,15 +12,7 @@ export default {
       <g strokeLinejoin="round" strokeLinecap="round">
         <Ground cx={64} cy={104} rx={48} ry={4} />
         {/* The tank, with the pipe from its side running left and down to the floor */}
-        <path d="M14 104V44Q14 38 20 38H78" fill="none" stroke={PAL.steel} strokeWidth="9" />
-        <path d="M14 104V44Q14 38 20 38H78" fill="none" stroke={PAL.mist} strokeWidth="3" opacity=".7" transform="translate(-1.5 -1.5)" />
-        <rect x="70" y="32" width="8" height="12" rx="1.5" fill={PAL.slate} />
-        <Shade color={PAL.steel} opacity={1} at={[110, 60, 12, 60]}>
-          <path d="M76 26Q76 18 92 18Q108 18 108 26V100Q108 104 92 104Q76 104 76 100Z" fill={PAL.mist} />
-        </Shade>
-        <path d="M76 26Q92 32 108 26" fill="none" stroke={PAL.steel} strokeWidth="2" />
-        <path d="M76 66Q92 72 108 66" fill="none" stroke={PAL.steel} strokeWidth="2" />
-        <Shine d="M81 30V58" width={3} opacity={0.8} />
+        {procesketel()}
         {/* Bram in navy with reflective bands; ear defenders and safety glasses; the tablet in both hands */}
         <Figure who="bram" x={42} y={105} s={0.96} step={0.2} clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.navy, PAL.navyShade]}
           near={[[14.4, -57], [15.4, -52]]} far={[[-14, -57], [-3, -51]]}

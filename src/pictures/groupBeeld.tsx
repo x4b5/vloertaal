@@ -1,3 +1,4 @@
+import { kamerdeur } from './echt/vakdingen';
 import { Biljet } from './echt/biljet';
 import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
@@ -141,9 +142,7 @@ export default {
   // the two of them.
   'w.ondervierogen': () => (
     <g>
-      <rect x="44" y="8" width="32" height="114" rx="2" fill={PAL.woodShade} />
-      <rect x="46" y="10" width="28" height="112" rx="1.6" fill={PAL.wood} />
-      <circle cx="69" cy="62" r="2.4" fill={PAL.slate} />
+      <g transform="translate(21 -8) scale(.96 1.2)">{kamerdeur()}</g>
       <Bust who="henk" x={20} y={126} scale={0.68} />
       <Bust who="jada" x={100} y={126} scale={0.68} flip />
     </g>
