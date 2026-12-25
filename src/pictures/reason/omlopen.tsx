@@ -13,13 +13,13 @@ export default {
       <path d="M42 94Q50 108 66 107Q84 106 92 96" fill="none" stroke={PAL.sky} strokeWidth="5.4" strokeDasharray="8 7" />
       <path d="M98.3 88.2L96.9 101.2L85.9 92.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />
       {/* The cone in the way */}
-      <path d="M50 90L54 84H78L82 90Z" fill={PAL.slate} />
+      <g transform="translate(66 90) scale(0.72) translate(-66 -90)"><path d="M50 90L54 84H78L82 90Z" fill={PAL.slate} />
       <Shade color={PAL.orangeShade} opacity={1} at={[76, 60, 6, 30]}>
         <path d="M64 40Q66 38.4 68 40L77 84H55Z" fill={PAL.orange} />
       </Shade>
       <path d="M61.2 54H70.8L72.6 63H59.4Z" fill={PAL.white} />
       <path d="M58.2 69H73.8L75.4 76H56.6Z" fill={PAL.white} />
-      <Shine d="M63.6 45L59.6 64" color={PAL.orangeLight} width={2.6} opacity={0.9} />
+      <Shine d="M63.6 45L59.6 64" color={PAL.orangeLight} width={2.6} opacity={0.9} /></g>
       {/* Henk on his way */}
       <Figure who="henk" x={24} y={90} s={0.72} step={0.8} expr="neutral" />
     </g>

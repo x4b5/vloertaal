@@ -132,7 +132,8 @@ export default {
       <Ground cx={60} cy={106} rx={44} ry={4} />
       <path d="M23 84H28L27 104H23.6ZM92 84H97L96.4 104H93Z" fill={PAL.cardDark} />
       <Blad x0={10} x1={110} y={77} h={5} />
-      {[[24, PAL.blue, PAL.blueShade], [70, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
+      <g transform="translate(24 30.800) scale(.6)">
+      {[[8, PAL.blue, PAL.blueShade], [84, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
         <g key={x as number}>
           <path d={`M${(x as number) + 22} 62Q${(x as number) + 32} 62 ${(x as number) + 30} 70Q${(x as number) + 28} 76 ${(x as number) + 20} 74`} fill="none" stroke={sh as string} strokeWidth="4" strokeLinecap="round" />
           <Shade color={sh as string} opacity={1} at={[(x as number) + 26, 68, 6, 14]}>
@@ -141,6 +142,7 @@ export default {
           <ellipse cx={(x as number) + 12} cy={56} rx={12} ry={3} fill={PAL.brown} />
         </g>
       ))}
+      </g>
       <Bubble x={8} y={10} w={44} h={26} tail="left">
         <Dots cx={30} cy={23} gap={10} r={3.4} color={PAL.skyShade} />
       </Bubble>

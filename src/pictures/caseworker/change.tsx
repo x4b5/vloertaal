@@ -99,10 +99,10 @@ export default {
       {/* The couple on the step, with their faces to us; she holds up the key (24 December 2026) */}
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={28} y={118} scale={0.5} expr="joy" bold tilt={4} />
       <Bust who="jada" x={62} y={118} scale={0.5} expr="joy" bold reach={[{ side: 'r', pose: 'pinch', x: 89, y: 94, rotate: 4, scale: 0.44, elbow: [91, 114], keep: true, hold: (
-        <g fill="none" stroke={PAL.yellow}>
+        <g transform="translate(93 82) scale(0.5) translate(-93 -82)"><g fill="none" stroke={PAL.yellow}>
           <circle cx="93" cy="75" r="4.6" strokeWidth="3.2" />
           <path d="M93 70V56M93 57H98M93 62H97" strokeWidth="3" />
-        </g>
+        </g></g>
       ) }]} />
     </g>
   ),

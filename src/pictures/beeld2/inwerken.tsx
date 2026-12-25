@@ -58,7 +58,7 @@ export default {
       </g>
       <g transform="translate(-12 -22) scale(1.2)">
         <Bust who="jada" x={90} y={124} scale={0.56} bold expr="thinking" flip />
-        <Bust who="bram" x={31} y={122} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 58, y: 88, rotate: 8, scale: 0.42, elbow: [60, 118], keep: true, hold: <Scanner x={47} y={46} s={0.92} /> }]} />
+        <Bust who="bram" x={31} y={122} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 58, y: 88, rotate: 8, scale: 0.42, elbow: [60, 118], keep: true, hold: <Scanner x={51.6} y={57} s={0.62} /> }]} />
       </g>
     </g>
   ),

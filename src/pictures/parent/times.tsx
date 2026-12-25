@@ -101,7 +101,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={60} cy={105} rx={50} ry={4} />
       {/* The school, with its clock and door */}
-      <School x={64} y={105} w={50} />
+      <School x={38} y={98} w={78} />
       {/* The calendar: one week, five days ticked, the weekend free */}
       <rect x="8" y="14" width="62" height="34" rx="2" fill={PAL.paperShade} />
       <rect x="8" y="11" width="62" height="34" rx="2" fill={PAL.white} />
@@ -114,7 +114,7 @@ export default {
       <rect x="53" y="28" width="6" height="7" rx="1" fill={PAL.mist} />
       <rect x="61" y="28" width="6" height="7" rx="1" fill={PAL.mist} />
       {/* The child walking to the door, the bag on its back */}
-      <Child x={32} y={104.4} s={1.05} step={0.6} skin={SKIN.henk} hair="short" tone="red" expr="pleased"
+      <Child x={26} y={109} s={0.8} step={0.6} skin={SKIN.henk} hair="short" tone="red" expr="pleased"
         top={[PAL.green, PAL.greenShade]} legs={[PAL.navy, PAL.navyShade]} shoes={PAL.slateDark}>
         <g transform="translate(-4.4 -43) scale(.6)">{rugtasOranje()}</g>
       </Child>

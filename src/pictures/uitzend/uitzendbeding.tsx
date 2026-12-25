@@ -11,7 +11,7 @@ export default {
   'w.uitzendbeding': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={56} cy={105} rx={52} ry={4} />
-      <g transform="translate(58 42) scale(.57)">{fabriek()}</g>
+      <g transform="translate(44 20) scale(.7)">{fabriek()}</g>
       {/* The contract, struck through */}
       <g transform="rotate(-6 30 30)">
         <rect x="10" y="10" width="40" height="48" rx="2" fill={PAL.paperShade} transform="translate(2 2)" />
@@ -21,7 +21,7 @@ export default {
       </g>
       <path d="M4 62L58 6" stroke={PAL.red} strokeWidth="6" />
       {/* Bram walking out, to the left, his box in his arms */}
-      <Figure who="bram" x={62} y={104} s={0.78} step={0.6} left expr="disappointed" near={[[6, -58], [18, -50]]} far={[[12, -58], [20, -49]]}>
+      <Figure who="bram" x={48} y={110} s={0.6} step={0.6} left expr="disappointed" near={[[6, -58], [18, -50]]} far={[[12, -58], [20, -49]]}>
         <Box x={6} y={-64} w={20} h={15} depth={7} tape={false} open />
       </Figure>
     </g>

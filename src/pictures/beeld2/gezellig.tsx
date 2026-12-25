@@ -30,9 +30,9 @@ export default {
       <path d="M4 98L9 90H111L116 98Z" fill={PAL.wood} />
       <rect x="4" y="98" width="112" height="9" rx="1.4" fill={PAL.woodShade} />
       <path d="M12 107V114M108 107V114" stroke={PAL.woodShade} strokeWidth="5" />
-      <Mug x={24} y={95} s={0.8} color={PAL.sky} shade={PAL.skyShade} />
+      <Mug x={26} y={96} s={0.56} color={PAL.sky} shade={PAL.skyShade} />
       {/* No steam on Bram's mug: it rose over his chin and read as stubble or whiskers */}
-      <Mug x={92} y={95} s={0.8} steam={false} />
+      <Mug x={92} y={96} s={0.56} steam={false} />
       {/* The plate of biscuits */}
       <ellipse cx="60" cy="95" rx="15" ry="3.6" fill={PAL.steel} />
       <ellipse cx="60" cy="93.6" rx="15" ry="3.6" fill={PAL.white} />

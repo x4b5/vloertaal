@@ -13,10 +13,10 @@ export default {
       {/* The radio in his hand (a lighter rim under the black radio, for the dark card), his fingers
           round it (pose "hold"), his arm from the shoulder, the elbow down and out (6 December 2026) */}
       <Bust who="bram" x={44} y={124} scale={0.74} expr="neutral" tilt={10} reach={[{ side: 'l', pose: 'hold', x: 21, y: 86, rotate: -4, scale: 0.6, mirror: true, elbow: [14, 120], hold: <>
-        <rect x="20" y="36" width="4" height="12" rx="1.5" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
+        <g transform="translate(21 72) scale(0.82) translate(-21 -72)"><rect x="20" y="36" width="4" height="12" rx="1.5" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
         <rect x="14" y="44" width="14" height="32" rx="3" fill={PAL.ink} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
         <rect x="17" y="48" width="8" height="6" rx="1" fill={PAL.ok} />
-        <path d="M18 59H24M18 63H24" stroke={PAL.slate} strokeWidth="1.6" />
+        <path d="M18 59H24M18 63H24" stroke={PAL.slate} strokeWidth="1.6" /></g>
       </> }]} />
       {/* The manhole and the ladder sticking out of it */}
       {putladder()}

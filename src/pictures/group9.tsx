@@ -465,11 +465,13 @@ export default {
   'w.afruimen': () => (
     <g>
       {/* Tray, held on a flat hand, with a stack of used plates */}
+      <g transform="translate(37.440 14.720) scale(.68)">
       <Hand pose="side" x={117} y={59} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
       {dienblad()}
-      <Move kind="from" dx={-47} dy={43} once>{bordOpBlad()}</Move>
+      <Move kind="from" dx={-65} dy={53} once>{bordOpBlad()}</Move>
+      </g>
       {eettafel()}
-      <CurveArrow from={[30, 66]} to={[54, 26]} bend={-14} color={PAL.sky} width={6} head={11} />
+      <CurveArrow from={[36, 66]} to={[70, 34]} bend={-14} color={PAL.sky} width={6} head={11} />
     </g>
   ),
 

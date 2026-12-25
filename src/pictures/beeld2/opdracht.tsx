@@ -29,11 +29,11 @@ export default {
   'w.opdracht': () => (
     <g strokeLinejoin="round">
       <Ground cx={62} cy={105} rx={54} ry={4} />
-      <g transform="translate(50 104) scale(0.64) translate(-12 -104)">
+      <g transform="translate(38 95) scale(0.78) translate(-12 -104)">
         <Hall />
       </g>
-      <CurveArrow from={[50, 20]} to={[84, 40]} bend={12} color={PAL.orange} width={5} head={10} />
-      <Figure who="bram" x={28} y={104} s={0.92} step={0.7} expr="pleased" near={[[16, -58], [22, -70]]}>
+      <CurveArrow from={[44, 28]} to={[82, 28]} bend={12} color={PAL.orange} width={5} head={10} />
+      <Figure who="bram" x={22} y={109} s={0.72} step={0.7} expr="pleased" near={[[16, -58], [22, -70]]}>
         <JobCard x={12} y={-98} />
       </Figure>
     </g>

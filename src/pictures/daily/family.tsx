@@ -132,7 +132,7 @@ export default {
     <g strokeLinecap="round">
       {veld()}
       <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
-      <Ball x={96} y={80} r={14} />
+      <Ball x={90} y={93} r={7.6} />
     </g>
   ),
 
@@ -204,7 +204,7 @@ export default {
       <g transform="translate(-11 -19) scale(1.18)">
         <Blad x0={6} x1={114} y={98} h={6.6} />
         {[46, 74].map((cx) => (
-          <g key={cx}>
+          <g key={cx} transform={`translate(${cx} 98) scale(.7) translate(${-cx} -98)`}>
             <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />
             <path d={`M${cx + 6.4} 87Q${cx + 12} 87 ${cx + 11} 91Q${cx + 10} 95 ${cx + 5.6} 94`} fill="none" stroke={PAL.sky} strokeWidth="2.4" />
             <ellipse cx={cx} cy="84" rx="7" ry="2" fill={PAL.brown} />

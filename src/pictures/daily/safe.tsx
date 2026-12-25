@@ -65,9 +65,9 @@ export default {
   'w.scheiding': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
-      <g transform="translate(0 17)">{halfHuisLinks()}{halfHuisRechts()}</g>
-      <Figure who="bram" x={18} y={107} s={0.62} step={0.9} left expr="disappointed" />
-      <Figure who="jada" x={102} y={107} s={0.62} step={0.9} expr="disappointed" />
+      <g transform="translate(-9 2) scale(1.15)">{halfHuisLinks()}{halfHuisRechts()}</g>
+      <Figure who="bram" x={15} y={110} s={0.5} step={0.9} left expr="disappointed" />
+      <Figure who="jada" x={105} y={110} s={0.5} step={0.9} expr="disappointed" />
     </g>
   ),
 

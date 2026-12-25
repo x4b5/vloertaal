@@ -13,13 +13,13 @@ export default {
   'w.inlener': () => (
     <g strokeLinejoin="round">
       <Ground cx={64} cy={105} rx={50} ry={4} />
-      <g transform="translate(48 33) scale(.67)">{fabriek()}</g>
+      <g transform="translate(32 6) scale(.84)">{fabriek()}</g>
       {/* The agency, small at the side */}
       {uitzendwinkel()}
       {/* From the agency to the factory */}
-      <CurveArrow from={[26, 60]} to={[66, 40]} bend={12} color={PAL.orange} width={6} head={11} />
+      <CurveArrow from={[20, 58]} to={[56, 34]} bend={12} color={PAL.orange} width={6} head={11} />
       {/* Bram on his way there */}
-      <Figure who="bram" x={52} y={104} s={0.6} step={0.75} />
+      <Figure who="bram" x={50} y={109} s={0.46} step={0.75} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

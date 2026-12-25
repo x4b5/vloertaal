@@ -16,7 +16,7 @@ export default {
         <Move kind="pulse" dx={10}>
           <path d="M75 63A9 9 0 0 0 75 77M69 59A15 15 0 0 0 69 81" fill="none" stroke={PAL.sky} strokeWidth="4" />
         </Move>
-        <g transform="rotate(8 93 60)">
+        <g transform="rotate(8 93 60) translate(92 84) scale(.72) translate(-92 -84)">
           <rect x="79.5" y="29" width="30" height="58" rx="6" fill={PAL.slateDark} />
           <rect x="77" y="26" width="30" height="58" rx="6" fill={PAL.slate} />
           <rect x="80" y="32" width="24" height="46" rx="3" fill="#e3f5ff" />

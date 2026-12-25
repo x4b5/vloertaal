@@ -11,11 +11,11 @@ export default {
     <g>
       {/* The toddler (child.tsx): head and shoulders, its ear to the thermometer */}
       <ChildBust x={64} y={126} turn="r" scale={0.92} age="toddler" skin={SKIN.jada} hair="short" tone="dark" shirt={[PAL.green, PAL.greenShade]} expr="neutral" look={[-1, 0]} />
-      <g transform="translate(9 53) scale(.64)">
+      <g transform="translate(17 63) scale(.5)">
         <Move kind="grow" grow={0.98}>{oorthermometer()}</Move>
       </g>
       {/* The adult's fist round the handle, the arm in from the left (5 December 2026, pose "grip") */}
-      <Hand pose="grip" x={18} y={105} rotate={90} scale={0.62} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="grip" x={22} y={105} rotate={90} scale={0.56} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

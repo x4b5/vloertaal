@@ -176,7 +176,7 @@ export default {
             <path d="M24 121H51M69 121H96" stroke={PAL.silverShade} strokeWidth="1.6" />
             <path d="M86 102C94 108 98 120 98 134H86Z" fill={PAL.orangeShade} opacity=".7" />
           </>}
-          reach={[{ side: 'r', pose: 'hold', x: 82, y: 104, rotate: 2, scale: 0.56, elbow: [90, 124], hold: <g transform="translate(-13 11)">
+          reach={[{ side: 'r', pose: 'hold', x: 82, y: 104, rotate: 2, scale: 0.56, elbow: [90, 124], hold: <g transform="translate(-13 11) translate(95 74) scale(.7) translate(-95 -74)">
             <path d="M96 50V36" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
             <rect x="86" y="48" width="18" height="34" rx="5" fill={PAL.slate} />
             <rect x="90" y="54" width="10" height="9" rx="2" fill={PAL.ice} />

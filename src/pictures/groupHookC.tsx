@@ -157,7 +157,7 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Bust who="jada" x={60} y={126} scale={0.78} expr="thinking" reach={[
         { side: 'l', mirror: true, pose: 'hold', x: 19, y: 86, rotate: -6, scale: 0.66, elbow: [16, 120], hold: (
-          <g>
+          <g transform="translate(19 79) scale(.74) translate(-19 -79)">
             <circle cx="19" cy="67" r="13" fill={PAL.redShade} />
             <Shade color={PAL.redShade} opacity={1} at={[33, 67, 6, 15]}>
               <circle cx="19" cy="66" r="13" fill={PAL.red} />
@@ -167,7 +167,7 @@ const pictures: Record<string, () => JSX.Element> = {
           </g>
         ) },
         { side: 'r', pose: 'hold', x: 101, y: 86, rotate: 6, scale: 0.66, elbow: [104, 120], hold: (
-          <g>
+          <g transform="translate(101 78) scale(.74) translate(-101 -78)">
             <Shade color={PAL.leafShade} opacity={1} at={[116, 68, 6, 20]}>
               <path d="M101 46Q107 46 107 54Q107 58 110 62Q114 69 109 74Q101 79 93 74Q88 69 92 62Q95 58 95 54Q95 46 101 46Z" fill={PAL.leaf} />
             </Shade>

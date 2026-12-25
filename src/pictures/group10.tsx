@@ -428,11 +428,11 @@ export default {
   // "de huisbaas": the landlord — Henk holds up the house keys, in front of the house.
   'w.huisbaas': () => (
     <g>
-      <Ground cx={90} cy={106} rx={26} ry={4} />
-      <House x={92} y={106} s={0.78} />
+      <Ground cx={88} cy={104} rx={30} ry={4} />
+      <House x={87} y={104} s={1.06} />
       {/* He holds the ring up between thumb and finger; the keys hang behind his hand; his arm from
           the shoulder (6 December 2026) */}
-      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={71.6} y={49} s={0.86} /> }]} />
+      <Bust who="henk" x={34} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 63, y: 66, rotate: 4, scale: 0.56, elbow: [70, 98], keep: true, hold: <Keys x={72} y={45} s={0.5} /> }]} />
     </g>
   ),
 
