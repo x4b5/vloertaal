@@ -1,3 +1,4 @@
+import { rijstkom } from '../echt/voedsel';
 import { groente } from '../echt/markt';
 import { fruit } from '../echt/markt';
 import type { JSX } from 'react';
@@ -61,22 +62,7 @@ export default {
   'w.fruit': fruit,
 
   // "de rijst": the rice — a red bowl heaped with white rice, grains on it, two chopsticks across.
-  'w.rijst': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={106} rx={34} ry={4} />
-      <path d="M18 64Q22 28 60 28T102 64Z" fill={PAL.paperShade} />
-      <path d="M18 62Q22 26 58 26Q92 26 98 62Z" fill={PAL.white} />
-      <path d="M34 48L39 45M48 38L54 38M66 36L71 39M80 47L84 51M44 56L49 53M58 50L64 50M72 58L76 55M30 60L35 58" stroke={PAL.line} strokeWidth="3" />
-      <path d="M88 14L62 50M100 20L70 52" stroke={PAL.woodShade} strokeWidth="4.4" />
-      <path d="M10 62H110Q106 98 74 102H46Q14 98 10 62Z" fill={PAL.red} />
-      <path d="M94 62H110Q106 98 74 102H62Q92 94 94 62Z" fill={PAL.redShade} />
-      <path d="M14 72Q60 82 106 72" stroke={PAL.yellowLight} strokeWidth="3.4" fill="none" />
-      <rect x="44" y="100" width="32" height="6" rx="2" fill={PAL.redShade} />
-    </g>
-  ),
-
-  // "de supermarkt": the supermarket — the shop from the street: fruit crates in the window, a
-  // striped awning and a trolley at the door.
+  'w.rijst': () => rijstkom(),
   'w.supermarkt': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={52} ry={4} />

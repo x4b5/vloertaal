@@ -1,3 +1,5 @@
+import { rotteAppel } from '../echt/stoffen';
+import { vlieg } from '../echt/voedsel';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
 import { HandRug } from '../handrug';
@@ -142,33 +144,9 @@ export default {
   // "rot": rotten (bad, you cannot eat it) — a sunken, dull apple with a big brown rotten patch,
   // grey-white mould on it, a wilted brown leaf, and a fly circling over it.
   'w.rot': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cy={105} rx={32} ry={4.2} />
-      {/* The stalk and a wilted leaf */}
-      <path d="M54 48Q53 38 58 32" fill="none" stroke={PAL.brown} strokeWidth="3.4" />
-      <path d="M57 35Q70 30 76 40Q66 42 57 35Z" fill={PAL.cardShade} />
-      {/* The apple, low and a little slumped, dull red */}
-      <Shade color={PAL.redShade} opacity={1} at={[96, 84, 18, 34]}>
-        <path d="M54 52C40 44 18 48 18 72C18 92 34 104 52 102Q58 100 64 102C84 104 100 92 100 74C100 50 74 44 60 52Z" fill={PAL.clayShade} />
-      </Shade>
-      {/* The rotten patch: dark brown, wavy, with a lighter edge and rings of grey mould */}
-      <path d="M44 64Q50 56 60 60Q70 54 80 62Q92 64 90 76Q96 86 84 92Q78 100 66 96Q56 102 48 94Q36 90 40 80Q34 70 44 64Z" fill={PAL.cardDark} />
-      <path d="M50 68Q56 62 62 65Q70 60 78 67Q86 69 84 77Q88 85 80 88Q75 94 66 91Q58 95 52 89Q44 86 46 79Q42 72 50 68Z" fill={PAL.brown} />
-      {[[66, 77, 3.4], [58, 72, 2.4], [74, 71, 2.4], [80, 79, 2.4], [75, 87, 2.4], [64, 88, 2.4], [53, 82, 2.4]].map(([mx, my, mr]) => (
-        <circle key={`${mx}-${my}`} cx={mx} cy={my} r={mr} fill={PAL.mist} />
-      ))}
-      <path d="M28 66Q32 62 36 64M24 80Q28 78 32 80" fill="none" stroke={PAL.redShade} strokeWidth="2" />
-      <Shine d="M26 66Q30 56 40 54" width={3} opacity={0.35} />
-      {/* The fly, and its loop over the apple */}
-      <path d="M58 42Q66 22 84 28" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeDasharray="1 5.5" />
-      <g transform="translate(96 24) scale(1.45) rotate(-20) translate(-96 -24)">
-        <ellipse cx="92" cy="19" rx="6.5" ry="4" fill={PAL.ice} opacity=".9" transform="rotate(-30 92 19)" />
-        <ellipse cx="101" cy="19" rx="6.5" ry="4" fill={PAL.ice} opacity=".9" transform="rotate(30 101 19)" />
-        <ellipse cx="96.5" cy="27" rx="4.6" ry="6.4" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.2" />
-        <circle cx="96.5" cy="20" r="3.4" fill={PAL.slateDark} stroke={PAL.steel} strokeWidth="1.2" />
-        <circle cx="95.3" cy="19.5" r="1.1" fill={PAL.red} />
-        <circle cx="97.7" cy="19.5" r="1.1" fill={PAL.red} />
-      </g>
+    <g>
+      {rotteAppel()}
+      {vlieg()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;
