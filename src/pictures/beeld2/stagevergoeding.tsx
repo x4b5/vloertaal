@@ -14,7 +14,7 @@ export default {
       <PlaceBadge cx={26} cy={28} r={21}>
         <g>
           <Ground cx={60} cy={105} rx={50} ry={4} />
-          <Hall fine={false} />
+          <Hall />
         </g>
       </PlaceBadge>
       <Bust

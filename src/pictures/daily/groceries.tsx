@@ -1,3 +1,4 @@
+import { supermarkt } from '../echt/panden';
 import { rijstkom } from '../echt/voedsel';
 import { groente } from '../echt/markt';
 import { fruit } from '../echt/markt';
@@ -63,24 +64,7 @@ export default {
 
   // "de rijst": the rice — a red bowl heaped with white rice, grains on it, two chopsticks across.
   'w.rijst': () => rijstkom(),
-  'w.supermarkt': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <rect x="10" y="20" width="100" height="86" rx="2" fill={PAL.paper} />
-      <rect x="100" y="20" width="10" height="86" fill={PAL.paperShade} />
-      <rect x="10" y="14" width="100" height="18" rx="2" fill={PAL.green} />
-      <path d="M48 19H51L54 27H66L69 21H53" fill="none" stroke={PAL.white} strokeWidth="2.6" /><circle cx="56" cy="30" r="1.6" fill={PAL.white} /><circle cx="65" cy="30" r="1.6" fill={PAL.white} />
-      {[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => <path key={i} d={`M${10 + i * 10} 32H${20 + i * 10}V42A5 5 0 0 1 ${10 + i * 10} 42Z`} fill={i % 2 ? PAL.white : PAL.red} />)}
-      <rect x="16" y="52" width="50" height="40" fill={PAL.ice} />
-      <path d="M16 72H66" stroke={PAL.wood} strokeWidth="4" />
-      {[23, 33, 43].map((x) => <circle key={x} cx={x} cy="65" r="5" fill={PAL.red} />)}
-      <rect x="51" y="57" width="11" height="13" fill={PAL.blue} />
-      {[23, 33].map((x) => <circle key={x} cx={x} cy="87" r="5" fill={PAL.orange} />)}
-      <circle cx="47" cy="86" r="6" fill={PAL.leaf} /><circle cx="58" cy="86" r="6" fill={PAL.leafShade} />
-      <rect x="12" y="92" width="58" height="8" fill={PAL.wood} />
-      <rect x="76" y="50" width="24" height="56" fill={PAL.slate} /><rect x="78" y="52" width="9.4" height="54" fill={PAL.ice} /><rect x="89" y="52" width="9.4" height="54" fill={PAL.ice} />
-    </g>
-  ),
+  'w.supermarkt': () => supermarkt(),
 
   // "de boodschappen": the groceries — a full paper bag: bread, milk, a carrot and an apple stick out.
   'w.boodschappen': () => (

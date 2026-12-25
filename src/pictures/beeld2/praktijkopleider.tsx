@@ -1,5 +1,6 @@
+import { halBlauw } from '../echt/panden';
 import { useId, type JSX, type ReactNode } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Bust } from '../bust';
 import type { CharacterId } from '../../components/Characters';
 
@@ -29,31 +30,11 @@ export function LearnerBadge({ cx, cy, w = 15 }: { cx: number; cy: number; w?: n
  * door and a small front door; `sign` puts the learner badge on the wall above the front door. Drawn
  * in the 120 box (ground at y 104); place it smaller with a transform.
  */
-export function Hall({ sign = false, fine = true }: { sign?: boolean; fine?: boolean }) {
+export function Hall({ sign = false }: { sign?: boolean }) {
   return (
     <g strokeLinejoin="round">
-      {/* The sawtooth roof: three teeth, the steep glass side to the right */}
-      {[14, 45, 76].map((x) => (
-        <g key={x}>
-          <path d={`M${x} 48L${x + 26} 28V48Z`} fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" />
-          <path d={`M${x + 26} 28L${x + 31} 30V48H${x + 26}Z`} fill={PAL.ice} stroke={PAL.ice} strokeWidth="1.4" />
-        </g>
-      ))}
-      {/* The wall: blue cladding, the right side in shade */}
-      <Shade color={PAL.blueShade} opacity={1} at={[112, 76, 14, 40]}>
-        <rect x="12" y="46" width="96" height="58" rx="1.5" fill={PAL.blue} />
-      </Shade>
-      <rect x="12" y="46" width="96" height="4" fill={PAL.navy} />
-      {fine && <path d="M20 52V102M28 52V102M88 52V102M96 52V102M104 52V102" stroke={PAL.blueShade} strokeWidth="1.3" className="pic-fine" />}
-      {/* The roller door */}
-      <rect x="50" y="58" width="36" height="46" fill={PAL.mist} />
-      <path d="M50 66H86M50 74H86M50 82H86M50 90H86M50 98H86" stroke={PAL.line} strokeWidth="1.6" />
-      <rect x="50" y="56" width="36" height="5" rx="1" fill={PAL.slate} />
-      {/* The front door, with its window */}
-      <rect x="22" y="78" width="16" height="26" rx="1" fill={PAL.paper} />
-      <rect x="25" y="81" width="10" height="9" rx="1" fill={PAL.ice} />
-      <rect x="33" y="92" width="2.6" height="5" rx="1" fill={PAL.steelDark} />
-      {sign && <LearnerBadge cx={30} cy={64} w={24} />}
+      {halBlauw()}
+      {sign && <LearnerBadge cx={64} cy={76} w={27} />}
     </g>
   );
 }
@@ -101,7 +82,7 @@ export default {
     <Guide who="henk" place={(
       <g>
         <Ground cx={60} cy={105} rx={50} ry={4} />
-        <Hall fine={false} />
+        <Hall />
       </g>
     )} />
   ),

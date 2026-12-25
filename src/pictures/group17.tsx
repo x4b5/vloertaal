@@ -1,3 +1,4 @@
+import { deurBlauw, zaakje } from './echt/panden';
 import { moerOpBout } from './echt/maten';
 import { Slag } from './kitMeer';
 import { hoed } from './echt/stoffen';
@@ -148,35 +149,7 @@ export default {
 
   // "de zaak": the shop — a small shop front: red and white awning, a big window with goods,
   // the door on the right.
-  'w.kl.zaak': () => (
-    <g>
-      <Ground cx={60} cy={105} rx={48} ry={4} />
-      {/* Facade */}
-      <Shade color={PAL.blueShade} opacity={1} at={[108, 70, 10, 40]}>
-        <rect x="16" y="26" width="88" height="78" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="12" y="16" width="96" height="10" rx="3" fill={PAL.slate} />
-      {/* Window with goods on a shelf */}
-      <rect x="22" y="56" width="48" height="40" rx="2" fill={PAL.ice} />
-      <rect x="22" y="80" width="48" height="4" fill={PAL.white} opacity=".9" />
-      <circle cx="32" cy="74" r="6" fill={PAL.red} />
-      <rect x="42" y="64" width="10" height="16" rx="2" fill={PAL.leaf} />
-      <path d="M56 80Q56 68 63 68Q70 68 70 80Z" fill={PAL.card} />
-      <Shine d="M27 61L33 61" width={2.6} opacity={0.8} />
-      {/* Door */}
-      <rect x="76" y="54" width="22" height="50" rx="2" fill={PAL.wood} />
-      <rect x="80" y="59" width="14" height="18" rx="2" fill={PAL.ice} />
-      <circle cx="93" cy="84" r="2.4" fill={PAL.yellow} />
-      {/* Awning: stripes and a scalloped edge */}
-      {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (
-        <g key={i} fill={i % 2 ? PAL.white : PAL.red}>
-          <rect x={12 + i * 12} y="26" width="12" height="14" />
-          <path d={`M${12 + i * 12} 40A6 6 0 0 0 ${24 + i * 12} 40Z`} />
-        </g>
-      ))}
-      <rect x="12" y="26" width="96" height="3.5" fill={PAL.redShade} />
-    </g>
-  ),
+  'w.kl.zaak': () => zaakje(),
 
   // "de ui": the onion — a red onion with its pointed top, dry roots and a green shoot.
   'w.kl.ui': ui,
@@ -276,24 +249,7 @@ export default {
 
   // "de deur": the door — a plain blue front door in its frame, with a little window and a
   // brass knob, on a doorstep.
-  'w.kl.deur': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={44} ry={4} />
-      <rect x="22" y="100" width="76" height="7" rx="2.5" fill={PAL.slate} />
-      <Shade color={PAL.paperShade} opacity={1} at={[96, 60, 8, 50]}>
-        <rect x="28" y="10" width="64" height="92" rx="3" fill={PAL.paper} />
-      </Shade>
-      <rect x="28" y="10" width="64" height="92" rx="3" fill="none" />
-      <Shade color={PAL.blueShade} opacity={1} at={[90, 60, 9, 50]}>
-        <rect x="35" y="17" width="50" height="85" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="42" y="24" width="36" height="18" rx="3" fill={PAL.ice} />
-      <rect x="42" y="50" width="36" height="20" rx="2.5" fill={PAL.blueShade} />
-      <rect x="42" y="76" width="36" height="20" rx="2.5" fill={PAL.blueShade} />
-      <circle cx="76" cy="66" r="3.6" fill={PAL.yellow} />
-      <Shine d="M38 34V50" width={2.6} opacity={0.5} />
-    </g>
-  ),
+  'w.kl.deur': () => deurBlauw(),
 
   // "duur": expensive — a red price tag with three big euro signs: it costs a lot.
   'w.kl.duur': () => (

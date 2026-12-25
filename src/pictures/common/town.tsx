@@ -1,3 +1,4 @@
+import { winkeltje } from '../echt/panden';
 import { landDag, landMiddag, landNacht } from '../echt/maanden';
 import { Thermometer } from '../echt/thermometer';
 import { Zon } from '../echt/vast';
@@ -129,16 +130,7 @@ export default {
     </g>
   ),
   // "de winkel": the shop with its awning and window.
-  'w.winkel': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <path d="M14 22H106V104H14Z" fill={PAL.clayLight} /><path d="M94 22H106V104H94Z" fill={PAL.clay} />
-      <path d="M12 16H108V28H12Z" fill={PAL.navy} /><path d="M40 22H80" stroke={PAL.white} strokeWidth="4" />
-      <rect x="20" y="54" width="46" height="36" fill={PAL.ice} stroke={PAL.white} strokeWidth="3" /><rect x="74" y="52" width="22" height="52" fill={PAL.green} /><rect x="78" y="57" width="14" height="24" fill={PAL.ice} />
-      <path d="M28 88V72H38V88ZM44 88V66H54V88Z" fill={PAL.red} /><circle cx="60" cy="84" r="4" fill={PAL.orange} />
-      {[0, 1, 2, 3, 4, 5].map((i) => <path key={i} d={`M${10 + i * 16.7} 32H${26.7 + i * 16.7}V46Q${18.4 + i * 16.7} 56 ${10 + i * 16.7} 46Z`} fill={i % 2 ? PAL.white : PAL.red} />)}
-    </g>
-  ),
+  'w.winkel': () => winkeltje(),
   // "de markt": a stall with fruit under a striped cloth.
   'w.markt': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
