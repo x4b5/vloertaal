@@ -1,3 +1,4 @@
+import { gang } from './echt/gangen';
 import { verdiepingen } from './echt/signaal';
 import { vaatspons, zeepbellen, zeepstuk } from './echt/huisspul';
 import { doekstapel } from './echt/gerei';
@@ -25,10 +26,6 @@ import { kantoor } from './echt/kamer';
  *    cloth nor the block of the sponge, and neither of those two has one of the four colours.
  */
 
-/** A door in a side wall of the corridor, as a quad (the wall runs to the vanishing point). */
-const DOORS_LEFT = ['18 41.4 32 45.9 32 89.9 18 101.4', '36 47.2 42 49.1 42 81.6 36 86.6'];
-const DOORS_RIGHT = ['102 41.4 88 45.9 88 89.9 102 101.4', '84 47.2 78 49.1 78 81.6 84 86.6'];
-
 export default {
   // "het kantoor": the office — a wooden desk with a screen on it and a blue office chair on wheels.
   'w.kantoor': kantoor,
@@ -42,22 +39,7 @@ export default {
   ),
 
   // "de gang": the hallway, the corridor — a corridor in perspective, blue doors on both sides, a window at the end.
-  'w.gang': () => (
-    <g strokeLinejoin="round">
-      <rect x="10" y="12" width="100" height="96" rx="4" fill={PAL.paperShade} />
-      <polygon points="10 12 44 38 44 80 10 108" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" />
-      <polygon points="110 12 76 38 76 80 110 108" fill="#b4c0c8" stroke="#b4c0c8" strokeWidth="2" />
-      <polygon points="10 108 44 80 76 80 110 108" fill={PAL.card} stroke={PAL.card} strokeWidth="2" />
-      <path d="M60 82V106" stroke="#f0c48a" strokeWidth="3" strokeLinecap="round" />
-      {/* The end wall with a window */}
-      <rect x="44" y="38" width="32" height="42" fill={PAL.steel} />
-      <rect x="52" y="45" width="16" height="20" rx="2" fill={PAL.ice} />
-      {DOORS_LEFT.map((p) => <polygon key={p} points={p} fill={PAL.blue} />)}
-      {DOORS_RIGHT.map((p) => <polygon key={p} points={p} fill={PAL.blueShade} />)}
-      <circle cx="29" cy="68" r="2.4" fill={PAL.yellow} />
-      <circle cx="91" cy="68" r="2.4" fill={PAL.yellow} />
-    </g>
-  ),
+  'w.gang': () => gang(),
 
   // "het toiletpapier": the toilet paper — one white roll with its cardboard core, a sheet hanging down.
   'w.toiletpapier': () => (

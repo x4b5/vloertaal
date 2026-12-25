@@ -1,3 +1,4 @@
+import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
@@ -367,32 +368,13 @@ export default {
   // On the intro card the wind blows the flag out from the pole (three rounds).
   'w.gemeente': () => (
     <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <path d="M60 22V6" stroke={PAL.steel} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M58 26V3" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" />
       <Move kind="grow" grow={0.4}>
-        <rect x="60" y="6" width="20" height="4.5" fill={PAL.red} />
-        <rect x="60" y="10.5" width="20" height="4.5" fill={PAL.white} />
-        <rect x="60" y="15" width="20" height="4.5" fill={PAL.blue} />
+        <path d="M58 3.4Q64 1.6 69 3.6T80 3.4V7.4Q74 9.4 69 7.6T58 7.4Z" fill={PAL.red} />
+        <path d="M58 7.4Q64 5.6 69 7.6T80 7.4V11.4Q74 13.4 69 11.6T58 11.4Z" fill={PAL.white} />
+        <path d="M58 11.4Q64 9.6 69 11.6T80 11.4V15.4Q74 17.4 69 15.6T58 15.4Z" fill={PAL.blue} />
       </Move>
-      <path d="M46 36L60 22L74 36Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="3" strokeLinejoin="round" />
-      <Shade color={PAL.cardShade} opacity={1} at={[76, 50, 6, 20]}>
-        <rect x="48" y="34" width="24" height="30" fill={PAL.card} />
-      </Shade>
-      <circle cx="60" cy="46" r="7" fill={PAL.white} />
-      <path d="M60 46V41.5M60 46H63.5" stroke={PAL.ink} strokeWidth="1.8" strokeLinecap="round" />
-      <path d="M12 58H108L102 50H18Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="3" strokeLinejoin="round" />
-      <Shade color={PAL.cardShade} opacity={1} at={[116, 80, 16, 30]}>
-        <rect x="16" y="56" width="88" height="44" fill={PAL.card} />
-      </Shade>
-      {[22, 36, 76, 90].map((x) => (
-        <g key={x}>
-          <rect x={x} y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-          <rect x={x} y="82" width="9" height="12" rx="4.5" fill={PAL.sky} />
-        </g>
-      ))}
-      <path d="M52 100V80A8 8 0 0 1 68 80V100Z" fill={PAL.brown} />
-      <rect x="10" y="98" width="100" height="7" rx="2" fill={PAL.mist} />
-      <rect x="44" y="100" width="32" height="6" rx="2" fill={PAL.steel} />
+      {stadhuis()}
     </g>
   ),
 
@@ -436,28 +418,7 @@ export default {
   ),
 
   // "de kamer": the (rented) room — a bed, a window and a small table, in one room.
-  'w.kamer': () => (
-    <g>
-      <rect x="10" y="12" width="100" height="74" rx="6" fill={TINT} />
-      <path d="M10 86H110V100A6 6 0 0 1 104 106H16A6 6 0 0 1 10 100Z" fill={PAL.card} />
-      <path d="M10 86H110" stroke={PAL.cardShade} strokeWidth="2.4" />
-      <rect x="64" y="22" width="34" height="30" rx="3" fill={PAL.white} />
-      <rect x="67" y="25" width="28" height="24" rx="2" fill={PAL.ice} />
-      <path d="M81 25V49M67 37H95" stroke={PAL.white} strokeWidth="3" />
-      {/* Bed */}
-      <rect x="16" y="54" width="7" height="44" rx="3" fill={PAL.wood} />
-      <rect x="20" y="70" width="44" height="18" rx="4" fill={PAL.paper} />
-      <rect x="22" y="64" width="16" height="10" rx="4" fill={PAL.white} />
-      <rect x="36" y="68" width="30" height="20" rx="4" fill={PAL.blue} />
-      <rect x="36" y="68" width="30" height="5" rx="2.5" fill={PAL.blueLight} />
-      <rect x="20" y="86" width="48" height="6" rx="2" fill={PAL.wood} />
-      <rect x="61" y="80" width="6" height="18" rx="2" fill={PAL.wood} />
-      {/* Table with a mug */}
-      <rect x="78" y="76" width="26" height="5" rx="2" fill={PAL.wood} />
-      <path d="M82 81V98M100 81V98" stroke={PAL.cardDark} strokeWidth="3.6" strokeLinecap="round" />
-      <rect x="86" y="67" width="9" height="9" rx="2" fill={PAL.red} />
-    </g>
-  ),
+  'w.kamer': () => slaapkamer(),
 
   // "het huurcontract": the rental contract — a contract with a house on top, signed.
   'w.huurcontract': () => (

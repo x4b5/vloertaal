@@ -1,3 +1,4 @@
+import { mandjeAchter, mandjeVoor } from '../echt/gangen';
 import { supermarkt } from '../echt/panden';
 import { rijstkom } from '../echt/voedsel';
 import { groente } from '../echt/markt';
@@ -112,15 +113,10 @@ export default {
   // "het mandje": the shopping basket — a red plastic basket with its two handles up, a few things in it.
   'w.mandje': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={42} ry={4} />
-      <path d="M26 58Q30 18 60 18T94 58" fill="none" stroke={PAL.steelDark} strokeWidth="5" />
-      <path d="M34 58Q40 28 60 28T86 58" fill="none" stroke={PAL.slate} strokeWidth="5" />
+      {mandjeAchter()}
       <Apple x={44} y={54} r={10} color={PAL.leaf} shade={PAL.leafShade} />
       <rect x="58" y="40" width="18" height="24" rx="2" fill={PAL.blue} /><rect x="58" y="47" width="18" height="8" fill={PAL.white} />
-      <path d="M12 58H108L98 104H22Z" fill={PAL.red} />
-      <path d="M94 58H108L98 104H86Z" fill={PAL.redShade} />
-      <rect x="9" y="55" width="102" height="9" rx="3" fill={PAL.redShade} />
-      {[74, 86].map((y) => <path key={y} d={`M30 ${y}H36M44 ${y}H50M58 ${y}H64M72 ${y}H78M86 ${y}H90`} stroke={PAL.redShade} strokeWidth="6" />)}
+      {mandjeVoor()}
     </g>
   ),
 
