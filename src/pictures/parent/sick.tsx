@@ -63,7 +63,7 @@ export default {
         <circle key={`${row}-${i}`} cx={18 + i * 4.6} cy={22 + row * 10} r="2.6" fill={i < 3 ? PAL.red : PAL.white} />
       )))}
       {/* Henk with the open book held up */}
-      <Bust who="henk" x={50} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 91, y: 103, scale: 0.56, elbow: [97, 122], hold: (
+      <Bust who="henk" x={50} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 88, y: 104, scale: 0.56, elbow: [97, 122], hold: (
         <g>
           {/* The open book, its pages towards us */}
           <path d="M70 52L90 56V86L70 82Z" fill={PAL.white} />

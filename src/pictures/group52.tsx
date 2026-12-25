@@ -186,10 +186,9 @@ export default {
   'w.vasthouden': () => (
     <g>
       <Box x={36} y={42} w={44} h={44} depth={12} />
-      {/* Two flat hands seen from the side (5 December 2026, pose "side"), the palms tight on the
-          sides of the box, the arms from below */}
-      <Hand pose="side" x={31} y={90} rotate={6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
-      <Hand pose="side" x={97} y={84} rotate={-6} scale={0.86} skin={SKIN.amina} sleeve={GREEN} mirror />
+      {/* The hands round the two sides of the box (pose "rand"), the palms tight on them, the arms from below */}
+      <Hand pose="rand" mirror x={33.6} y={93} rotate={10} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
+      <Hand pose="rand" x={91} y={89} rotate={-10} scale={0.86} skin={SKIN.amina} sleeve={GREEN} />
       <path d="M10 60L17 64M110 54L103 58M22 34L30 26M98 34L90 26" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
     </g>
   ),

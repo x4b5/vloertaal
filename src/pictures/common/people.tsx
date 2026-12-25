@@ -89,7 +89,8 @@ export default {
   'w.heten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="amina" x={60} y={114} scale={0.84} expr="pleased" talk bold reach={[
-        { side: 'l', mirror: true, pose: 'grip', x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
+        { side: 'l', pose: 'pinch', samen: true, x: 25, y: 105, rotate: 62, scale: 0.54, elbow: [11, 128], keep: true, hold: (
           <>
             <rect x="30" y="78" width="60" height="37" rx="4" fill={PAL.redShade} />
             <rect x="30" y="77" width="60" height="37" rx="4" fill={PAL.red} />
@@ -98,7 +99,6 @@ export default {
             <path d="M42 101Q46 90 49 101T56 101Q59 92 62 101T69 100Q73 93 76 100T81 99" fill="none" stroke={PAL.navy} strokeWidth="3" />
           </>
         ) },
-        { side: 'r', pose: 'grip', x: 95, y: 105, rotate: -62, scale: 0.54, elbow: [109, 128] },
       ]} />
     </g>
   ),

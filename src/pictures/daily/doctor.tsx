@@ -115,7 +115,7 @@ export default {
   'w.doktersassistente': () => (
     <g>
       <CareCross x={92} y={28} r={14} color={PAL.ok} /><circle cx="92" cy="28" r="14" fill="none" stroke={PAL.ok} strokeWidth="2.4" />
-      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 77, y: 76, rotate: 0, scale: 0.66, elbow: [92, 100] }]} />
+      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 72.6, y: 73, rotate: 0, scale: 0.66, elbow: [92, 100] }]} />
       <Desk y={94} />
       <rect x="14" y="80" width="26" height="16" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" /><path d="M18 85H36M18 90H30" stroke={PAL.line} strokeWidth="2" />
     </g>

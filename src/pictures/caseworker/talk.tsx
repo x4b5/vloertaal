@@ -181,7 +181,7 @@ export default {
         <Clock cx={85} cy={51} r={16} hour={3} minute={0} />
         <path d="M70 36L100 66M100 36L70 66" stroke={PAL.red} strokeWidth="5" />
       </g>
-      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'bel', x: 65, y: 90, rotate: 2, scale: 0.6, elbow: [76, 114] }]} />
+      <Bust who="jada" look="l" x={36} y={118} scale={0.72} expr="neutral" talk bold reach={[{ side: 'r', pose: 'bel', x: 60, y: 89, rotate: 2, scale: 0.6, elbow: [76, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

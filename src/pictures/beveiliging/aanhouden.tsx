@@ -19,7 +19,7 @@ export default {
         {/* The person he holds: a stranger, not one of the cast */}
         <StrangerBust x={38} y={124} scale={0.64} emotion="worried" trui={JAS} />
         {/* Henk, the guard: his arm from his own shoulder, his hand round the person's upper arm */}
-        <Bust who="henk" x={88} y={122} scale={0.62} expr="neutral" bold reach={[{ side: 'l', mirror: true, pose: 'grip', x: 64, y: 107, rotate: -84, scale: 0.52, elbow: [86, 114], move: { kind: 'from', dx: 16, once: true } }]} />
+        <Bust who="henk" x={88} y={122} scale={0.62} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 66, y: 109, rotate: -78, scale: 0.52, elbow: [86, 114], move: { kind: 'from', dx: 16, once: true } }]} />
       </g>
     );
   },

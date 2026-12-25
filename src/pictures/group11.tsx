@@ -684,7 +684,7 @@ export default {
     <g>
       {/* His fingers round the lower end of the phone (the hold pose); his arm from the shoulder, the
           elbow down and out (6 December 2026) */}
-      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 68, y: 86, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
+      <Bust who="bram" look="l" x={46} y={122} scale={0.68} expr="joy" reach={[{ side: 'r', pose: 'bel', x: 65.6, y: 87, rotate: 8, scale: 0.56, elbow: [82, 114] }]} />
       <Waves x={86} y={52} dir={1} n={2} r0={6} gap={6} color={PAL.sky} />
       <Tick x={96} y={98} r={14} />
       <Sun cx={20} cy={22} r={9} />

@@ -8,7 +8,7 @@ export default {
   'w.vastekracht': () => (
     <g strokeLinejoin="round">
       <Bust who="jada" x={44} y={130} scale={0.86} expr="joy"
-        reach={[{ side: 'r', x: 97, y: 103, rotate: -8, scale: 0.66, pose: 'grip', elbow: [98, 134], hold: (
+        reach={[{ side: 'r', x: 90, y: 112, rotate: 2, scale: 0.6, pose: 'pinch', elbow: [98, 134], hold: (
           <g transform="rotate(7 92 66)">
             <rect x="72" y="34" width="42" height="56" rx="3" fill={PAL.mist} transform="translate(1.8 2.8)" />
             <Shade color={PAL.paperShade} opacity={1} at={[116, 60, 7, 40]}>

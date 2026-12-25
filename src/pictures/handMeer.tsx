@@ -10,6 +10,14 @@ MEER.hold = (huid) => (
     {rij(huid, [[-11.6, 5.7, -1.4, 9.4], [-17.6, 6.8, -5, 10.6], [-24.4, 7.2, -6.8, 11], [-31.4, 7, -4.6, 10.2]], 0.5)}
   </>
 );
+// "rand": round the edge of a box or a board from outside: the palm on its side, four fingertips over its front
+MEER.rand = (huid) => (
+  <>
+    {deel(huid, 'M6.8 1.4C7 -2.2 9.4 -5 10.6 -9.6L11.6 -29.6Q10.6 -34.6 5.6 -34.6L4 -20L-1 -10Q-5.6 -5 -6.8 1.4Z')}
+    {rij(huid, [[-11.4, 5.9, -5, 9.8], [-17.8, 6.9, -8.6, 11.2], [-24.8, 7.2, -9.6, 11.8], [-31.6, 6.9, -7, 10.6]], 0.3)}
+    {streep(huid, 'M6.8 -13.4Q5.6 -11.6 6.8 -9.6M7.6 -20.4Q6.2 -18 7.4 -15.6M8 -27.4Q6.6 -25 7.8 -22.4', 0.4)}
+  </>
+);
 // "bel": the phone at the ear, seen from outside: its back, the fingers round it, the thumb behind it (the
 // owner, 25 December 2026: "de duim moet achter de telefoon"). The phone comes with the hand.
 MEER.bel = (huid) => (

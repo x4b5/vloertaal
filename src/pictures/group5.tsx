@@ -133,7 +133,7 @@ export default {
     <g>
       {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge); his
           arm from the shoulder brings it up, the elbow down and out (6 December 2026) */}
-      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 75.6, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true } }]} />
+      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 72, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true } }]} />
       <Move kind="show">
         <Motion x={88} y={44} dir={-40} spread={70} n={3} len={8} gap={8} color={PAL.sky} width={3.8} />
       </Move>

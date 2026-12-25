@@ -11,8 +11,8 @@ export default {
   'w.doorverbinden': () => (
     <g strokeLinejoin="round">
       {/* Henk with the handset at his ear */}
-      <Bust who="henk" look="l" x={83} y={124} scale={0.62} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 101, y: 91, rotate: -4, scale: 0.5, elbow: [109, 116], keep: true, hold: (
-        <g>
+      <Bust who="henk" look="l" x={83} y={124} scale={0.62} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 99, y: 93, rotate: -4, scale: 0.5, elbow: [109, 116], keep: true, hold: (
+        <g transform="translate(-3.4 3)">
           <path d="M100 58Q105 58 105 66V82Q105 90 100 90" fill="none" stroke={PAL.slate} strokeWidth="7" strokeLinecap="round" />
           <rect x="93" y="52" width="10" height="11" rx="4" fill={PAL.slate} />
           <rect x="93" y="85" width="10" height="11" rx="4" fill={PAL.slate} />
