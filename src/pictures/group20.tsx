@@ -1,3 +1,4 @@
+import { papierenTasAchter, papierenTasVoor, uitDeTas } from './echt/bijmensen';
 import { kanLiter } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
 import { cent } from './echt/klein';
@@ -80,20 +81,13 @@ export default {
     <g>
       <Bust who="amina" x={42} y={124} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'grip', x: 85, y: 62, rotate: 4, scale: 0.5, elbow: [82, 108], under: (
         <>
-      {/* The shopping bag in front of her, full: a baguette and a leek stick out */}
-      <rect x="70" y="40" width="10" height="34" rx="5" fill={PAL.card} transform="translate(-5 0) rotate(-12 75 57)" />
-      <path d="M71 52L73 46" stroke={PAL.cardShade} strokeWidth="1.6" strokeLinecap="round" />
-      <path d="M102 34L99 70" stroke={PAL.leaf} strokeWidth="7" strokeLinecap="round" />
-      <path d="M102.4 34L101 46" stroke={PAL.green} strokeWidth="7" strokeLinecap="round" />
-      <path d="M76 66V58Q76 51 86 51Q96 51 96 58V66" fill="none" stroke={PAL.orangeShade} strokeWidth="3.4" strokeLinecap="round" />
+      {papierenTasAchter()}
+      {/* Full: a baguette and a leek stick out */}
+      {uitDeTas()}
         </>
       ), over: (
         <>
-      <Shade color={PAL.orangeShade} opacity={1} at={[112, 88, 9, 30]}>
-        <path d="M66 64H106L110 104Q110 108 106 108H66Q62 108 62 104Z" fill={PAL.orange} />
-      </Shade>
-      <rect x="66" y="64" width="40" height="6" fill={PAL.orangeShade} opacity=".45" />
-      <Shine d="M68 76L67 96" width={3} opacity={0.45} />
+      {papierenTasVoor()}
         </>
       ) }]} />
     </g>

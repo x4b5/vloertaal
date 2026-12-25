@@ -124,8 +124,8 @@ const FIT_ARM: [number, number] = [17, 15.5];
  */
 export function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
   const [[ax, ay], [bx, by]] = FLANK;
-  const r = right === 'hang' ? 'L76 -40L76 92.6Q92 95 95 104L95 180' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 180`;
-  const l = left === 'hang' ? 'L25 180L25 104Q28 95 44 92.6L44 -40' : `L${120 - bx} 180L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
+  const r = right === 'hang' ? 'L76 -40L76 92.6Q92 95 95 104L95 134.2' : `L${ax} -40L${ax} ${ay}L${bx} ${by}L${bx} 134.2`;
+  const l = left === 'hang' ? 'L25 134.2L25 104Q28 95 44 92.6L44 -40' : `L${120 - bx} 134.2L${120 - bx} ${by}L${120 - ax} ${ay}L${120 - ax} -40`;
   return `M60 -40${r}${l}Z`;
 }
 

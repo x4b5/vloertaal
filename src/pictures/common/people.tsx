@@ -1,3 +1,4 @@
+import { tranenHenk } from '../echt/bijmensen';
 import { boeket } from '../echt/buiten';
 import { tand } from '../echt/huisraad';
 import { vuil } from '../echt/huisraad';
@@ -115,7 +116,7 @@ export default {
   'w.verdrietig': () => (
     <g>
       <Bust who="henk" x={60} y={118} scale={0.88} emotion="sad" bold />
-      <path transform="translate(73 61) scale(.68) translate(-73 -66)" d="M73 66Q78 73 78 76A5 5 0 0 1 68 76Q68 73 73 66Z" fill={PAL.ice} stroke={PAL.sky} strokeWidth="1.4" />
+      {tranenHenk()}
     </g>
   ),
   // "de honger" (memory picture): an empty plate, and someone who thinks of bread.

@@ -1,3 +1,4 @@
+import { rugtasOranje } from '../echt/bijmensen';
 import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
 import { Voorkant } from '../zitten';
@@ -137,8 +138,7 @@ export default {
       {/* The child walking to the door, the bag on its back */}
       <Child x={32} y={104.4} s={1.05} step={0.6} skin={SKIN.henk} hair="short" tone="red" expr="pleased"
         top={[PAL.green, PAL.greenShade]} legs={[PAL.navy, PAL.navyShade]} shoes={PAL.slateDark}>
-        <path d="M-12.2 -42.4H-4.6V-27.6H-12.2Q-14 -27.6 -14 -29.4V-40.6Q-14 -42.4 -12.2 -42.4Z" fill={PAL.orange} />
-        <path d="M-14 -33.4H-4.6V-27.6H-12.2Q-14 -27.6 -14 -29.4Z" fill={PAL.orangeShade} />
+        <g transform="translate(-4.4 -43) scale(.6)">{rugtasOranje()}</g>
       </Child>
     </g>
   ),

@@ -1,3 +1,4 @@
+import { koksjas, koksmuts } from './echt/bijmensen';
 import { afwas } from './echt/allerlei';
 import { glas } from './echt/dagelijks';
 import { bestek } from './echt/dagelijks';
@@ -76,9 +77,6 @@ function Glass({ cx, base, w = 22, h = 34, drink }: { cx: number; base: number; 
     </g>
   );
 }
-
-/** The chef's jacket over a bust's shoulders (in the bust's own box), with an open V at the neck. */
-const JACKET = 'M25 134L26.5 109Q28.5 96.5 42 93.5H47L60 111L73 93.5H78Q91.5 96.5 93.5 109L95 134Z';
 
 export default {
   // "de afwas": the washing-up — a steel sink with plates and a blue cup standing in the suds
@@ -161,31 +159,10 @@ export default {
   // "de chef": the chef, the boss of the kitchen — Henk in a tall white chef's hat and a white jacket
   'w.chef': () => (
     <g>
-      <Bust who="henk" x={60} y={126} scale={0.72} expr="pleased" />
+      <Bust who="henk" x={60} y={126} scale={0.72} expr="pleased" trui={['#eef2f4', '#a9b7bf']} />
       <g transform="translate(60 126) scale(0.72) translate(-60 -134)">
-        {/* White jacket with two rows of buttons */}
-        <path d={JACKET} fill={PAL.paper} />
-        <path d="M80 94Q91.5 96.5 93.5 109L95 134H82Z" fill={PAL.mist} />
-        <path d="M47 93.5L60 111L73 93.5" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinejoin="round" />
-        <g fill={PAL.slate}>
-          <circle cx="50" cy="116" r="2.6" /><circle cx="70" cy="116" r="2.6" />
-          <circle cx="50" cy="127" r="2.6" /><circle cx="70" cy="127" r="2.6" />
-        </g>
-        {/* The hat, as wide as his head */}
-        <g transform="translate(60 38) scale(.82) translate(-60 -39)">
-        <Shade color={PAL.mist} opacity={1} at={[98, 6, 24, 50]}>
-          <g fill={PAL.paperShade}>
-            <circle cx="40" cy="-4" r="17" />
-            <circle cx="60" cy="-12" r="20" />
-            <circle cx="80" cy="-4" r="17" />
-            <rect x="33" y="-2" width="54" height="30" />
-          </g>
-        </Shade>
-        <rect x="31" y="22" width="58" height="17" rx="3" fill={PAL.mist} />
-        <rect x="74" y="22" width="15" height="17" rx="3" fill={PAL.steel} opacity=".55" />
-        <path d="M47 4V18M60 0V18" stroke={PAL.mist} strokeWidth="2.6" strokeLinecap="round" />
-        <Shine d="M30 -8Q34 -18 44 -19" width={4} opacity={0.9} />
-        </g>
+        {koksjas()}
+        <g transform="translate(0 20)">{koksmuts()}</g>
       </g>
     </g>
   ),

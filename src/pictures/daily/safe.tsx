@@ -1,3 +1,4 @@
+import { tranenAmina } from '../echt/bijmensen';
 import { openHuisGroen } from '../echt/gebouwen';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
@@ -33,7 +34,7 @@ export default {
   'w.huilen': () => (
     <g>
       <Bust who="amina" x={60} y={116} scale={0.92} emotion="sad" bold />
-      {[[52, 63], [69, 63], [51, 73], [70, 74]].map(([x, y]) => <path key={x} transform={`translate(${x} ${y}) scale(.7) translate(${-x} ${-y})`} d={`M${x} ${y - 7}Q${x + 5.6} ${y + 1} ${x + 5.6} ${y + 3.6}A5.6 5.6 0 0 1 ${x - 5.6} ${y + 3.6}Q${x - 5.6} ${y + 1} ${x} ${y - 7}Z`} fill={PAL.sky} stroke={PAL.ice} strokeWidth="1.4" />)}
+      {tranenAmina()}
     </g>
   ),
 

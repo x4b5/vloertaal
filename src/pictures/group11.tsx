@@ -198,7 +198,7 @@ export default {
     <g>
       <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 89, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], keep: true, hold: (
         <>
-      <g transform="translate(6 -8) rotate(8 88 66)">
+      <g transform="translate(35 32) scale(.62) rotate(8 88 66)">
         <Phone x={70} y={28} w={36} h={70}>
           <rect x={76} y={40} width={24} height={20} rx="6" fill={PAL.white} />
           <path d="M80 50V50M84 46V54M88 43V57M92 47V53M96 49V51" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />

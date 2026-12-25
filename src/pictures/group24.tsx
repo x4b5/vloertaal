@@ -1,3 +1,4 @@
+import { rugtasRood } from './echt/bijmensen';
 import { Slag } from './kitMeer';
 import { sleutel } from './echt/alledag';
 import { plukkar } from './echt/schuur';
@@ -391,8 +392,7 @@ export default {
         top={[PAL.sky, PAL.skyShade]} legs={[PAL.slate, PAL.slateDark]} shoes={PAL.slateDark}
         near={[[9.6, -33.6], [14.6, -37]]}
       >
-        <path d="M-11.2 -41.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2V-39.8Q-12.8 -41.4 -11.2 -41.4Z" fill={PAL.red} />
-        <path d="M-12.8 -33.4H-4.6V-28.6H-11.2Q-12.8 -28.6 -12.8 -30.2Z" fill={PAL.redShade} />
+        <g transform="translate(-4.4 -42) scale(.56)">{rugtasRood()}</g>
         <path d="M-4.4 -40.6Q1.2 -41 2.2 -36.6" fill="none" stroke={PAL.redShade} strokeWidth="1.6" strokeLinecap="round" />
       </Child>
       <Move kind="show">
