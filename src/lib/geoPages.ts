@@ -6,7 +6,8 @@ import { LANG_PAGES } from './langPages';
 import { LEARN_PAGES } from './learnPages';
 import { LEARN } from '../content/learn';
 import { linkRows } from './linkRows';
-import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH } from './paths';
+import { BELGIUM_PATH, COACH_PATH, PRIVACY_PATH, RULES_PATH, TOPICS_PATH, TRAINING_PATH, TRAINING_SECTOR_PATHS } from './paths';
+import { TRAINING_SECTORS } from './trainingPages';
 import { PRIVACY_SHORT_PAGES } from './privacyShortPage';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
 import { SECTOR_PAGES } from './sectorPages';
@@ -165,6 +166,8 @@ ${link('/', 'Vloertaal', 'de app')}
 ${link(BELGIUM_PATH, 'Werken in België (Vlaanderen)')}
 ${link(RULES_PATH, 'Werkregels', 'de regels op het werk')}
 ${link(COACH_PATH, 'Voor begeleiders en werkgevers')}
+${link(TRAINING_PATH, 'Taaltraining op de werkvloer', 'gratis oefenmateriaal voor werkgevers, met een plan voor vier weken')}
+${TRAINING_SECTORS.map((id) => link(TRAINING_SECTOR_PATHS[id], `Taaltraining ${SECTOR_PAGES.find((p) => p.id === id)!.name.toLowerCase()}`)).join('\n')}
 ${link(TOPICS_PATH, 'Alle onderwerpen')}
 ${link('/intro/', 'Waarom Vloertaal?')}
 ${link('/nieuw/', 'Wat is er nieuw?', 'het logboek')}

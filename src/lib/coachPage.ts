@@ -7,7 +7,7 @@ import { THEMES } from '../content/themes';
 import { KUN_REGELS, KUN_TAAL, niveauLabel, type KunOnderwerp } from '../content/kunJeNu';
 import { languageNav } from './langPages';
 import { APP_DATA, breadcrumbs, esc, plainPage, SITE } from './plainPage';
-import { appLink, ASK_PATH, COACH_PATH, GROEP_PATH } from './paths';
+import { appLink, ASK_PATH, COACH_PATH, GROEP_PATH, TRAINING_PATH } from './paths';
 import { sectorNav } from './sectorPages';
 import { TOPIC_LINKS } from './topicPages';
 
@@ -130,7 +130,7 @@ ${proLayout().map(block).join('\n')}
 ${sectorNav()}
 <h2>In de eigen taal van je leerlingen</h2>
 ${languageNav()}
-<p><a href="${GROEP_PATH}">Groepsoverzicht (zonder namen)</a> · <a href="/intro/">Waarom Vloertaal?</a> · <a href="/nieuw/">Wat is er nieuw?</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
+<p><a href="${TRAINING_PATH}">Taaltraining op de werkvloer: een plan per sector</a> · <a href="${GROEP_PATH}">Groepsoverzicht (zonder namen)</a> · <a href="/intro/">Waarom Vloertaal?</a> · <a href="/nieuw/">Wat is er nieuw?</a> · <a href="/privacy/">Privacy</a> · <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></p>
 </footer>
 ${shareCounting()}`,
   );
