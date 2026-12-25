@@ -57,10 +57,13 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   const torso = trui ? <path d={BUST} fill={trui[0]} /> : BUST_TORSO[who](id);
   const navy = who === 'henk' && !trui;
   const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
+  // A woman's shoulders are narrower: her clothes and arms, not her head
+  const smal = breedte(who);
+  const lijf = smal < 1 ? `${box} translate(${r1(60 - 60 * smal)} 0) scale(${smal} 1)` : box;
   const shadeFlank = reaches.some((a) => a.side === 'r');
   return (
     <g>
-      <g transform={box}>
+      <g transform={lijf}>
         <defs>
           <clipPath id={`${id}-cut`}><path d={shoulderClip(cutL ? 'reach' : 'hang', cutR ? 'reach' : 'hang')} /></clipPath>
         </defs>
@@ -73,7 +76,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           (behind the torso, a raised arm came out of the side of the chest: 23 December 2026) */}
       {parts.map((p, i) => {
         if (!p.outward) return <g key={i}>{p.upper}</g>;
-        const place = `translate(${r1(x)} ${r1(y)}) scale(${reaches[i].side === 'r' ? scale : -scale} ${scale}) translate(-60 -134)`;
+        const place = `translate(${r1(x)} ${r1(y)}) scale(${(reaches[i].side === 'r' ? scale : -scale) * smal} ${scale}) translate(-60 -134)`;
         const hole = (n: number) => <clipPath id={`${id}-hole${i}${n}`}><path d={ARMHOLE} transform={`${place} translate(${n * 1.4} 0)`} /></clipPath>;
         // The arm in the seam's shade, and over it the arm itself a line's width further out.
         return (
@@ -85,11 +88,19 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           </g>
         );
       })}
+      {(hangL || hangR) && <g transform={lijf}><HangArms who={trui ? 'stranger' : who} trui={trui} id={id} left={hangL} right={hangR} slank={smal < 1} /></g>}
       <g transform={box}>
-        {(hangL || hangR) && <HangArms who={trui ? 'stranger' : who} trui={trui} id={id} left={hangL} right={hangR} />}
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           {/* The head turns by itself: `flip` mirrors the body */}
           {kop((look === 'l') !== flip ? 'l' : 'r')}
+          {/* The round neck of a jumper */}
+          {trui && who !== 'amina' && (
+            <>
+              <path className="echt" d="M48.4 91C51.4 103 68.4 103.6 71.8 90.8Z" fill={HALS[who]} />
+              <path d="M45.6 92.8C49 107.2 71 107.8 74.6 92.6L71.8 90.8C68.4 102 51.4 101.4 48.4 91Z" fill={trui[0]} />
+              <path d="M45.6 92.8C49 107.2 71 107.8 74.6 92.6" fill="none" stroke={trui[1]} strokeWidth="1" strokeLinecap="round" />
+            </>
+          )}
         </g>
         {arms && ARMEN.art && <ARMEN.art who={who} arms={arms} />}
       </g>
@@ -98,6 +109,11 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
     </g>
   );
 }
+
+/** The skin at the foot of the neck, in the head's own shade there. */
+const HALS: Partial<Record<CharacterId, string>> = { bram: '#ebba95', henk: '#e5ae8a', jada: '#85543a' };
+/** How wide the body is drawn: the owner on Jada, 25 December 2026: "te mannelijk, ik denk door de schouders". */
+const breedte = (who: CharacterId) => (who === 'jada' || who === 'amina' ? 0.92 : 1);
 
 /** `arms="forehead"` on the sloping bust: the arm from the box's left shoulder, the elbow up and out,
  *  a flat hand (pose "side") across the forehead, the back of the hand to us; placed as the bust. */
@@ -135,21 +151,21 @@ export function shoulderClip(left: 'hang' | 'reach', right: 'hang' | 'reach') {
  * the body (as a loose rounded bar it read as a doll's arm stuck on: the owner on the proportions,
  * 23 December 2026). The shoulders are about 2.3 faces wide.
  */
-export function HangArms({ who, id, left, right, trui }: { who: CharacterId | 'stranger'; id: string; left: boolean; right: boolean; /** A stranger's jumper instead of his suit. */ trui?: [string, string] }) {
+export function HangArms({ who, id, left, right, trui, slank = false }: { who: CharacterId | 'stranger'; id: string; left: boolean; right: boolean; /** A woman's arm: it goes straight down. */ slank?: boolean; /** A stranger's jumper instead of his suit. */ trui?: [string, string] }) {
   const [sleeve, cuff] = who === 'stranger' ? trui ?? [PAL.slate, PAL.slateDark] : BUST_SLEEVE[who];
   const [skin, shade] = SKIN[who === 'stranger' ? 'henk' : who];
   const bare = who === 'jada';
-  const outer = 'M36 96.6C27 97.4 21.4 101.4 19.8 109C18.4 116 18.6 124 16.6 142H31.4C32.6 132 34.2 122 33.6 113Q32.6 103 36 96.6Z';
+  const outer = slank ? 'M36 96.8C28 98 22.6 102 21.2 109.6C20.2 116 21.2 125 20.4 142H32.4C33 132 34.2 122 33.6 113Q32.6 103 36 96.8Z' : 'M36 96.6C27 97.4 21.4 101.4 19.8 109C18.4 116 18.6 124 16.6 142H31.4C32.6 132 34.2 122 33.6 113Q32.6 103 36 96.6Z';
   /** `lit`: the arm on the light side; the other one has its shade along the outside. */
   const arm = (lit: boolean) => (
     <>
-      {bare && <path d="M20.4 114C18.8 122 18.8 130 17.6 142H30.6C31.6 132 33 122 33 114Z" fill={skin} stroke={shade} strokeWidth="1.3" paintOrder="stroke" />}
-      {bare && !lit && <path d="M20.4 114C18.8 122 18.8 130 17.6 142H22C22.6 130 23 122 24.6 114Z" fill={shade} opacity=".7" />}
-      <path d={bare ? 'M36 96.6C27 97.4 21.4 101.4 19.8 109L17.6 122.2C22 124.6 29 125 33.8 123.4L33.4 113Q32.4 103 36 96.6Z' : outer} fill={sleeve} stroke={who === 'henk' ? PAL.navyRim : who === 'stranger' && !trui ? PAL.steelDark : 'none'} strokeWidth="2.4" paintOrder="stroke" />
-      {!lit && <path d={bare ? 'M28 98.6C23.4 100.6 20.8 104 19.8 109L17.6 122.2L22.4 123.7C22.6 114 23.6 106 28 98.6Z' : 'M28 98.6C23.4 100.6 20.8 104 19.8 109C18.4 116 18.6 124 16.6 142H22.4C23.6 126 22.6 110 28 98.6Z'} fill={cuff} opacity=".75" />}
+      {bare && <path d="M22 114C21.4 122 22 130 21.4 142H31.4C31.8 132 32.6 122 32.4 114Z" fill={skin} stroke={shade} strokeWidth="1.3" paintOrder="stroke" />}
+      {bare && !lit && <path d="M22 114C21.4 122 22 130 21.4 142H24.4C24.8 130 24.8 122 25.8 114Z" fill={shade} opacity=".7" />}
+      <path d={bare ? 'M36 96.8C28 98 22.6 102 21.2 109.6L19.8 121.4C24 123.4 29.6 123.6 33.6 122.4L33.4 113Q32.4 103 36 96.8Z' : outer} fill={sleeve} stroke={who === 'henk' ? PAL.navyRim : who === 'stranger' && !trui ? PAL.steelDark : 'none'} strokeWidth="2.4" paintOrder="stroke" />
+      {!lit && <path d={bare ? 'M28.6 99.2C24.6 101.4 22 104.6 21.2 109.6L19.8 121.4L24 122.7C24 114 24.6 106 28.6 99.2Z' : slank ? 'M28.6 99.2C24.6 101.4 22 104.6 21.2 109.6C20.2 116 21.2 125 20.4 142H25C25.4 126 24 111 28.6 99.2Z' : 'M28 98.6C23.4 100.6 20.8 104 19.8 109C18.4 116 18.6 124 16.6 142H22.4C23.6 126 22.6 110 28 98.6Z'} fill={cuff} opacity=".75" />}
       {/* The fold between the arm and the body, and the creases of a sleeve at the elbow */}
       <path d={who === 'bram' ? 'M36 96.6Q32.4 103 33.6 113C34 122 32.6 132 31.4 142' : bare ? 'M33 106Q33 109 33.4 113V122' : 'M33 106C34.2 116 32.8 130 31.4 142'} fill="none" stroke={cuff} strokeWidth="1.4" strokeLinecap="round" />
-      {!bare && <path className="pic-fine" d={plooi([32.8, 127.6], [21.4, 124], 2.4, 1.2) + plooi([33.4, 121], [24, 116], 2, 1) + plooi([18, 130.4], [27.6, 132], 1.8, -0.8) + plooi([34, 107.6], [26.6, 103.4], 1.8, 0.8)} fill={cuff} opacity=".75" />}
+      {!bare && <path className="pic-fine" d={plooi([32.8, 127.6], [21.4, 124], 2.4, 1.2) + plooi([33.4, 121], [24, 116], 2, 1) + plooi([slank ? 21.6 : 18, 130.4], [27.6, 132], 1.8, -0.8) + plooi([34, 107.6], [26.6, 103.4], 1.8, 0.8)} fill={cuff} opacity=".75" />}
     </>
   );
   return (
@@ -223,7 +239,7 @@ function reachParts(who: CharacterId, bx: number, by: number, k: number, a: Reac
   const [sleeve, cuff] = trui ?? BUST_SLEEVE[who];
   const skin = SKIN[who];
   const bare = who === 'jada' && !trui;
-  const S0: Pt = [bx + ((a.side === 'l' ? 26.4 : 93.6) - 60) * k, by + (104 - 134) * k];
+  const S0: Pt = [bx + ((a.side === 'l' ? 26.4 : 93.6) - 60) * k * breedte(who), by + (104 - 134) * k];
   const W0: Pt = [a.x, a.y];
   const along = a.elbow ? (Math.atan2(W0[0] - a.elbow[0], a.elbow[1] - W0[1]) * 180) / Math.PI : 0;
   const rot = a.rotate ?? along;

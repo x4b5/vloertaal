@@ -1,8 +1,7 @@
 import type { JSX } from 'react';
 import { TRUI } from '../leven/vreemde';
-import { ArmErbij } from '../handen';
-import { Ground, SKIN } from '../kit';
-import { StrangerBust } from '../bust';
+import { Ground, PAL } from '../kit';
+import { Figure } from '../bust';
 import { ZitHond } from '../echt/dieren';
 
 export default {
@@ -12,11 +11,12 @@ export default {
   // and looks up at him: it is his. Round 8: the man big, as a bust, his hand on the dog.
   'w.eigenaar': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={84} cy={106} rx={30} ry={4} />
-      <StrangerBust x={36} y={126} scale={0.72} expr="pleased" trui={TRUI} />
-      <ZitHond x={99} y={106} s={0.66} flip up />
-      {/* His arm round to the dog, the hand on its neck */}
-      <ArmErbij from={[58, 107]} elbow={[63, 119]} to={[81, 95]} w={13.4} rotate={40} scale={0.5} skin={SKIN.henk} sleeve={TRUI} />
+      <Ground cx={56} cy={110} rx={50} ry={4} />
+      {/* The owner with the dog on its lead: the loop round the fist, the other end at the collar */}
+      <path d="M53 66Q68 96 89.500 83" fill="none" stroke={PAL.redShade} strokeWidth="1.800" />
+      <Figure who="stranger" trui={TRUI} x={34} y={109} s={1.06} step={0.1} expr="pleased" near={[[12, -58], [18, -44]]} />
+      <path d="M50 60Q46 66 51 69Q56 69 55 63" fill="none" stroke={PAL.red} strokeWidth="1.800" />
+      <ZitHond x={95} y={109} s={0.58} flip up />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

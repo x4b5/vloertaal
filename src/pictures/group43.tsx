@@ -159,10 +159,9 @@ export default {
       {/* Her hand flat on her chest, her arm from the shoulder, the elbow down (6 December 2026) */}
       <Bust who="amina" x={50} y={128} scale={0.84} emotion="worried" talk bold reach={[{ side: 'r', pose: 'side', x: 73, y: 113, rotate: -66, scale: 0.59, elbow: [84, 125] }]} />
       {/* Breath: three short puffs going out from the mouth */}
-      <g fill="none" stroke={PAL.blueLight} strokeWidth="4.6" strokeLinecap="round">
-        <path d="M82 79L91 73M84 89H94M82 99L91 105" />
+      <g fill="none" stroke={PAL.blueLight} strokeWidth="3" strokeLinecap="round">
+        <path d="M70 76L77 72M71 81H79M70 86L77 90" />
       </g>
-      <path d="M96 60a5 5 0 0 1 8 -3a5 5 0 0 1 6 6a4.5 4.5 0 0 1 -2 8.5h-10a5 5 0 0 1 -2 -11.5z" fill={PAL.ice} transform="translate(-3 19)" />
     </g>
   ),
 

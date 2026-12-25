@@ -1,6 +1,6 @@
 import { useId, type ReactNode } from 'react';
 import { huid, Features, Neck, Skin, ln, FACE, type Trekken } from '../../components/Kop';
-import { PAL, SKIN } from '../kit';
+import { SKIN } from '../kit';
 
 /** A part of a face, large on a round card: what `children` draws, `zoom` times as big, with (x, y) in the middle. */
 export function Uitsnede({ x, y, zoom, children, over }: { x: number; y: number; zoom: number; children: ReactNode; over?: ReactNode }) {
@@ -36,7 +36,7 @@ export function Oor({ skin }: { skin: string }) {
 
 const OMA: Trekken = { brow: '#a7adb3', bw: 1.8, iris: '#5f7f8f', lip: '#b0594f', lash: true, older: true };
 const GRIJS = ['#c4cad0', '#9aa3ab', '#e4e8eb'];
-/** Grandma's head: grey hair up in a bun, round glasses and pearl earrings. In the 120 x 140 character box, as the cast's. */
+/** Grandma's head: grey hair up in a bun and round glasses. In the 120 x 140 character box, as the cast's. */
 export function OmaKop() {
   return (
     <>
@@ -55,7 +55,6 @@ export function OmaKop() {
         <ellipse cx="70.8" cy="60" rx="5" ry="6.4" />
       </g>
       {ln('M63.2 59.4Q64.6 58.2 65.8 59.4M50 59L45.4 60', '#7a4a86', 1.5)}
-      <circle cx="44.8" cy="71.4" r="1.9" fill={PAL.white} stroke={PAL.line} strokeWidth=".7" />
     </>
   );
 }

@@ -101,6 +101,8 @@ export const vallendeMok = teken('vallendemok', (p) => {
   p.p('M0 246L160 238V256C158 262 154 264 148 264L0 272Z', p.lin(0, 240, 0, 272, [0, '#a5713a'], [1, '#7a5026']));
   p.l('M0 230C50 226 100 232 154 229', '#a5713a', 2.5, { o: 0.5 });
   p.p('M22 270L52 268L46 424H28Z', p.lin(22, 0, 52, 0, [0, '#b98650'], [0.5, '#96642f'], [1, '#6b4620']));
+  // The mug and its coffee, a normal mug beside the table
+  p.g('translate(58 88) scale(.64)', () => {
   // The coffee: one pour that breaks up into drops
   p.g('translate(-12 -4)', () => {
   const K = p.lin(230, 300, 290, 400, [0, '#8a5a34'], [0.5, '#5f3a1e'], [1, '#3a2210']);
@@ -115,6 +117,7 @@ export const vallendeMok = teken('vallendemok', (p) => {
     p.p('M-46 -50H46L42 48C40 60 28 64 0 64S-40 60 -42 48Z', p.lin(-46, 0, 46, 0, [0, '#a5261b'], [0.3, '#e2574a'], [0.6, '#cf3e32'], [1, '#8f1d14']));
     p.e(0, -50, 46, 13, '#f3f5f6').e(0, -49, 39, 9.5, p.lin(-39, 0, 39, 0, [0, '#3a2210'], [1, '#6e4524']));
     p.l('M-30 -28C-30 0 -28 24 -26 42', '#ffffff', 6, { o: 0.45 });
+  });
   });
 });
 

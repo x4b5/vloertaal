@@ -94,7 +94,7 @@ export const PAL = {
   wood: '#b98a57',
   woodShade: '#946a3f',
   brown: '#6b3f22',
-  // Brass (buttons, Jada's earrings)
+  // Brass (buttons, fittings)
   brass: '#c9a23a',
   // Faces
   mouth: '#7a2433',

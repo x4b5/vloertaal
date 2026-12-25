@@ -3,7 +3,7 @@ import { Wolk } from '../echt/vast';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine } from '../kit';
 import { twinkle } from '../kit';
-import { Bust } from '../bust';
+import { Figure } from '../bust';
 import { Kruin } from '../echt/groen';
 
 /**
@@ -169,7 +169,7 @@ export default {
       <ellipse cx="28" cy="105" rx="20" ry="3.5" fill={PAL.sky} opacity=".35" />
       {/* The shelter: two posts and a lean-to roof */}
       {afdak()}
-      <Bust who="bram" x={80} y={130} scale={0.56} bold />
+      <Figure who="bram" x={82} y={106} s={0.5} step={0.08} expr="neutral" />
       {afdakdak()}
       {/* The water running off its low edge */}
       <path d="M43 68l-1 6M41 78l-1 6" stroke={PAL.sky} strokeWidth="3.2" />

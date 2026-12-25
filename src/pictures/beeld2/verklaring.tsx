@@ -31,7 +31,7 @@ export default {
         <path d="M67 89H90" stroke={PAL.line} strokeWidth="2" />
       </g>
       {/* The pen, still on the last line */}
-      <g transform="rotate(38 92 76)">
+      <g transform="translate(35 32) scale(.6) rotate(38 92 76)">
         <rect x="88" y="50" width="8" height="34" rx="2" fill={PAL.blue} />
         <rect x="94" y="50" width="2.4" height="34" fill={PAL.blueShade} />
         <rect x="88" y="50" width="8" height="5" rx="1.4" fill={PAL.slate} />

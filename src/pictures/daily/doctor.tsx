@@ -46,8 +46,8 @@ export default {
   'w.hoesten': () => (
     <g strokeLinecap="round">
       <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [19, 108] }]} />
-      <path d="M82 58L96 50M84 66H102M82 74L96 82" stroke={PAL.sky} strokeWidth="4.6" />
-      <circle cx="104" cy="46" r="3" fill={PAL.sky} /><circle cx="109" cy="60" r="2.6" fill={PAL.sky} /><circle cx="104" cy="88" r="3" fill={PAL.sky} />
+      <path d="M80 60L88 55M80 76L88 81" stroke={PAL.sky} strokeWidth="2.600" />
+      <path d="M88 60h.1M94 63h.1M91 70h.1M99 58h.1M100 72h.1M106 66h.1M96 78h.1M107 76h.1" stroke={PAL.sky} strokeWidth="2.800" />
     </g>
   ),
 
@@ -61,8 +61,8 @@ export default {
   // "de oorpijn": the earache — Bram holds his hand at his ear, which throbs red.
   'w.oorpijn': () => (
     <g strokeLinecap="round">
-      <Bust who="bram" look="l" x={52} y={114} scale={0.84} emotion="pain" bold tilt={8} reach={[{ side: 'r', pose: 'side', x: 88, y: 82, rotate: -26, scale: 0.62, elbow: [100, 108] }]} />
-      <Hurt x={82} y={50} r={10} />
+      <Bust who="bram" bare look="l" x={52} y={114} scale={0.84} emotion="pain" bold tilt={8} reach={[{ side: 'r', pose: 'side', x: 82, y: 82, rotate: -22, scale: 0.6, elbow: [100, 108] }]} />
+      <Hurt x={77} y={55} r={8} />
       <path d="M96 40L104 33M100 50L111 48" stroke={PAL.red} strokeWidth="4.4" />
     </g>
   ),
@@ -102,7 +102,7 @@ export default {
     <g>
       {pindaKlein()}
       <Bust who="henk" x={78} y={114} scale={0.74} emotion="worried" bold />
-      <Spots at={[[68, 67], [83, 68], [73, 47], [81, 75], [70, 75], [75, 84]]} />
+      <Spots at={[[70, 62], [84, 62], [72, 51.500], [84, 72], [70.500, 73], [74, 87]]} />
       <Arrow from={[22, 78]} to={[42, 92]} color={PAL.red} width={7} head={12} />
     </g>
   ),

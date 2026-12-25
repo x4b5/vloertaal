@@ -212,7 +212,7 @@ export default {
   'w.vraagstellen': () => (
     <g>
       {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 93, y: 64, rotate: 6, scale: 0.66, elbow: [89, 96], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 86, y: 74, rotate: 4, scale: 0.6, elbow: [82, 106], move: { kind: 'turn', turn: 40, once: true } }]} />
       <Move kind="show">
         <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]} zak={11.5}>
           <QuestionMark x={51} y={23} size={26} color={PAL.sky} />
@@ -516,13 +516,13 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" gaze={[0, 1.4]} reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
         <>
       <g transform="translate(5.4 28.4) scale(.84)">{roodBoek()}</g>
         </>
       ) }]} />
       <Move kind="show" once>
-        <Bulb cx={94} cy={30} r={12} />
+        <Bulb cx={94} cy={30} r={9} />
       </Move>
     </g>
   ),

@@ -12,7 +12,7 @@ export default {
         <QuestionMark x={24} y={23} size={24} color={PAL.sky} />
       </Bubble>
       {/* The phone at her ear, her fingers round it, her arm from her own shoulder, the elbow out */}
-      <Bust who="jada" x={50} y={124} scale={0.8} expr="neutral" talk bold look="l" reach={[{ side: 'r', pose: 'bel', x: 69.4, y: 91, rotate: 4, scale: 0.66, elbow: [92, 119] }]} />
+      <Bust who="jada" x={50} y={124} scale={0.8} expr="neutral" talk bold look="l" reach={[{ side: 'r', pose: 'bel', x: 69.4, y: 91, rotate: 4, scale: 0.66, elbow: [84, 126] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

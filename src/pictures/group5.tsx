@@ -106,7 +106,7 @@ export default {
   'w.ziek': () => (
     <g>
       <Bust who="amina" x={58} y={120} scale={0.78} emotion="sick" arms="forehead" bold />
-      <g transform="translate(62 77.4) rotate(24) scale(.72)">{koortsstaaf()}</g>
+      <g transform="translate(62.600 73.800) rotate(24) scale(.72)">{koortsstaaf()}</g>
       {/* Sweat drop */}
       <path d="M98 34Q104 44 104 48A6 6 0 0 1 92 48Q92 44 98 34Z" fill={PAL.ice} />
       <Motion x={58} y={20} dir={-90} spread={80} n={3} len={6} gap={10} color={PAL.red} width={3.4} />

@@ -19,7 +19,7 @@ export default {
       <Child
         x={49} y={105} s={1.72} age="toddler" sit="side" skin={SKIN.bram} hair="bob" tone="brown" expr="pleased"
         top={[PAL.red, PAL.redShade]} sleeves="short" legs={[SKIN.bram[0], SKIN.bram[1]]} shoes={PAL.white}
-        near={[[6.4, -18.6], [11, -16.4]]} far={[[3, -19], [9, -17]]}
+        near={[[4.6, -17.6], [9.6, -13.6]]} far={[[3, -19], [9.600, -14.200]]}
       />
       <Shine d="M36 95L37 101" width={2.6} opacity={0.6} />
     </g>

@@ -3,6 +3,7 @@ import { useId } from 'react';
 export { Munt as Coin, Telefoon as Phone } from '../echt/vast';
 import { Huis, WIT } from '../echt/huis';
 import type { ReactNode } from 'react';
+import { HangArms } from '../bustBody';
 import { OmaKop } from '../echt/gezicht';
 import { PAL, SKIN, Shade, limb, r1, type Pt } from '../kit';
 
@@ -99,8 +100,8 @@ export function Forearm({ from, to, skin = SKIN.amina, sleeve }: { from: Pt; to:
 export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: number }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M18 134L20 114Q22 103 34 99.6L51 93.6H69L86 99.6Q98 103 100 114L102 134Z" fill={PAL.purple} />
-      <path d="M69 93.6L86 99.6Q98 103 100 114L102 134H88Q88 112 76 97Z" fill={PAL.purpleShade} />
+      <path d="M26 134L27 112Q28 101 37.4 97.4L51 93.4H69L82.6 97.4Q92 101 93 112L94 134Z" fill={PAL.purple} />
+      <g transform="translate(4.8 0) scale(.92 1)"><HangArms who="stranger" trui={[PAL.purple, PAL.purpleShade]} id="oma" left right slank /></g>
       <path d="M50 94L60 116L70 94Z" fill={PAL.paper} />
       <path d="M60 116V134" stroke={PAL.purpleShade} strokeWidth="1.8" />
       <circle cx="56" cy="123" r="1.8" fill={PAL.yellowLight} />

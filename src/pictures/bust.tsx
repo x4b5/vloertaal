@@ -5,7 +5,7 @@ import './bustArmen';
 import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
-import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SHOULDERS, SIDE_ON, Schoen, Schouder, armLength, isRaised, isSide, shoulderTo } from './leven/lijf';
+import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SIDE_ON, Schoen, Schouder, armLength, bouwVan, isRaised, isSide, kap, schouders, shoulderTo } from './leven/lijf';
 import { BUST, PAL, SKIN, r1, type Pt } from './kit';
 
 export { type Reach } from './bustBody';
@@ -140,7 +140,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? (werk ? WERK : trui ? [...trui, ...trui, PAL.navyLight, PAL.navy] : FIG_CLOTHES[who]);
   // Whose own clothes these are: nobody's when others are given
   const own = clothes || werk || trui ? undefined : who;
-  const strap = own === 'bram' || werk ? PAL.silver : own === 'jada' ? PAL.blue : undefined;
+  const strap = own === 'bram' || werk ? PAL.silver : undefined;
   const st = step;
   // Standing (a small step), the weight is on the front leg: the hips go over it, the shoulders tilt the
   // other way and the back knee is loose. Walking, the arms swing against the legs.
@@ -149,30 +149,32 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const nearLeg: [Pt, Pt, Pt] = [[-2 + 3.4 * rest + hx, -46], [3.4 + 5.8 * st, -24.4], [3 + 12 * st, -4.6]];
   const farLeg: [Pt, Pt, Pt] = [[1.6 - 5.2 * rest + hx, -46], [-1.6 - 3 * st - 1.4 * rest, -25], [-3 - 12 * st - 2.6 * rest, -4.6 - 2.4 * st]];
   const side = isSide(near, far);
-  const [nearX, farX] = side ? SHOULDERS.side : SHOULDERS.front;
-  const nearS = shoulderTo([nearX, -71], near?.[1] ?? [nearX, -47]);
-  const farS = shoulderTo([farX, -71.6], far?.[1] ?? [farX, -47]);
-  const nearArm = armLength(nearS, near ?? [[12.8 + 1.4 * st, -59.4], [12 + 6 * st, -47.6]]);
-  const farArm = armLength(farS, far ?? [[-13.4 - 1 * st, -59.8], [-11.4 - 4.6 * st, -48]]);
+  const { breed, arm: dik } = bouwVan(werk ? 'stranger' : who);
+  const [nearX, farX, topY] = schouders(werk ? 'stranger' : who, side);
+  const nearS = shoulderTo([nearX, topY], near?.[1] ?? [nearX, -47]);
+  const farS = shoulderTo([farX, topY - 0.5], far?.[1] ?? [farX, -47]);
+  const nearArm = armLength(nearS, near ?? [[12.8 * breed + 1.4 * st, -58.6], [12 * breed + 6 * st, -46.6]]);
+  const farArm = armLength(farS, far ?? [[-13.4 * breed - 1 * st, -59], [-11.6 * breed - 4.6 * st, -47]]);
   const nearUp = !side && isRaised(nearS, nearArm);
   const farUp = !side && isRaised(farS, farArm);
-  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} flip={!near} />;
-  const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!far && !open} />;
+  const op = (S: Pt, [e]: [Pt, Pt], k: 1 | -1) => (!side && k * e[0] >= 9.4 * breed && e[1] > S[1] + 7 ? kap(S, k, breed, dik) : '');
+  const nearArt = <Arm joints={[nearS, ...nearArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!near && !open} hand={hand} flip={!near} scale={dik} top={op(nearS, nearArm, 1)} />;
+  const farArt = <Arm joints={[farS, ...farArm]} cloth={sleeve} shade={own === 'bram' ? PAL.blueShade : werk ? backSleeve : topShade} skin={skin} bare={own === 'jada'} grip={!!far && !open} scale={dik} top={op(farS, farArm, -1)} />;
   // An arm beside the body comes out of a seam in the clothes, as on a bust: its round top does not lie on the chest
   const naad = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const inNaad = (kant: 1 | -1, [e]: [Pt, Pt], art: ReactNode) =>
-    side || kant * e[0] < 9.4 ? art : (
+    side || kant * e[0] < 9.4 * breed ? art : (
       <>
-        <clipPath id={`${naad}${kant}`}><path d="M5.6 -90L6.4 -75C7.6 -71 7.4 -66 8.4 -61.4L6 -57L-14 -40V10H60V-90Z" transform={kant < 0 ? 'scale(-1 1)' : undefined} /></clipPath>
+        <clipPath id={`${naad}${kant}`}><path d="M5.6 -90L6.4 -75C7.6 -71 7.4 -66 8.4 -61.4L6 -57L-14 -40V10H60V-90Z" transform={`scale(${kant * breed} 1)`} /></clipPath>
         <g clipPath={`url(#${naad}${kant})`}>{art}</g>
-        <path className="pic-fine" d="M6.8 -74.4C7.6 -71 7.4 -66 8.3 -61.6" transform={kant < 0 ? 'scale(-1 1)' : undefined} fill="none" stroke={own === 'bram' || werk ? backSleeve : topShade} strokeWidth=".9" strokeLinecap="round" opacity=".8" />
+        <path className="pic-fine" d="M7.1 -73.2C7.6 -71 7.4 -66 8.3 -61.6" transform={`scale(${kant * breed} 1)`} fill="none" stroke={own === 'bram' || werk ? backSleeve : topShade} strokeWidth=".9" strokeLinecap="round" opacity=".8" />
       </>
     );
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${left ? -s : s} ${s})`}>
-      {side && <Arm joints={[farS, ...farArm]} cloth={backSleeve} shade={backSleeve} skin={[skin[1], skin[1]]} bare={bare} grip />}
+      {side && <Arm joints={[farS, ...farArm]} cloth={backSleeve} shade={backSleeve} skin={[skin[1], skin[1]]} bare={bare} grip scale={dik} />}
       <Schoen at={farLeg[2]} turn={20 * st} short={rest > 0} far />
       <Been joints={farLeg} cloth={legsShade} shade={legsShade} />
       <Schoen at={nearLeg[2]} turn={-4 * st} />
@@ -180,7 +182,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       {farUp && farArt}
       {nearUp && nearArt}
       <g transform={`rotate(${r1(lean)} 0 -50)`}>
-        <g transform={side ? `scale(${SIDE_ON} 1)` : hx ? `translate(${r1(hx * 0.6)} 0)` : undefined}>
+        <g transform={`translate(${side ? 0 : r1(hx * 0.6)} 0) scale(${(side ? SIDE_ON : 1) * breed} 1)`}>
           <Romp who={werk ? 'bram' : who} own={!!own || werk} top={top} shade={topShade} sway={0.8 * rest + 0.3} side={side} shirt={werk ? sleeve : undefined} />
       {own === 'stranger' && (
         <>
@@ -203,7 +205,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       {!side && !farUp && inNaad(-1, farArm, farArt)}
       {children}
       {!nearUp && inNaad(1, nearArm, nearArt)}
-      {side && near && !clothes && <g transform={`rotate(${r1(lean)} 0 -50)`}><Schouder top={top} shade={topShade} /></g>}
+      {side && near && !strap && <g transform={`rotate(${r1(lean)} 0 -50)`}><g transform={`translate(0 ${breed < 1 ? 1 : 0}) scale(${breed} 1)`}><Schouder shade={topShade} /></g></g>}
       {strap && !side && !wear && (
         <g transform={`rotate(${r1(lean)} 0 -50)${hx ? ` translate(${r1(hx * 0.6)} 0)` : ''}`}>
           <Armsgat near={!nearUp && nearArm[0][0] > 8} far={!farUp && farArm[0][0] < -8} top={top} shade={topShade} strap={strap} />

@@ -173,7 +173,7 @@ export default {
       <Move kind="turn" turn={-30} at={[72, 100]} once>
         <Pose who="bram" x={52} y={66} s={0.94} lean={48} open emotion="afraid" gaze={[1, 0.4]}
           near={[[14, 18], [21, 36]]} far={[[-12, 14], [-28, 20]]} farFoot={-30}
-          nearArm={[[32, -10], [43, -2]]} farArm={[[30, -20], [44, -18]]}
+          nearArm={[[29, -13], [38.6, -5]]} farArm={[[30, -21], [42, -18.6]]}
         />
       </Move>
       <Move kind="show">

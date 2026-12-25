@@ -75,8 +75,8 @@ export default {
   'w.bezichtiging': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {legekamer()}
-      <Figure who="amina" x={28} y={105} s={0.84} step={0.4} expr="joy" near={[[20, -66], [32, -76]]} />
-      <Figure who="bram" x={58} y={107} s={0.86} step={0} expr="pleased" head={<Kop who="bram" expr="pleased" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />
+      <Figure who="amina" x={58} y={105} s={0.84} step={0.4} expr="joy" near={[[18, -70], [27, -83]]} open />
+      <Figure who="bram" x={30} y={107} s={0.86} step={0} expr="pleased" head={<Kop who="bram" expr="pleased" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />
     </g>
   ),
 
@@ -109,8 +109,8 @@ export default {
   'w.onderhoud': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {verfMuur()}
-      <Figure who="bram" x={40} y={88} s={0.78} step={0.2} expr="pleased" near={[[19, -64], [29, -56]]}>
-        <path d="M31 -53L40 -48" stroke={PAL.woodShade} strokeWidth="4" /><path d="M38 -52L46 -47L42 -41L35 -46Z" fill={PAL.green} />
+      <Figure who="bram" x={48.500} y={81} s={0.74} step={0.1} expr="pleased" near={[[14, -66], [22, -58]]}>
+        <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.500 -61.500H29.500V-54.500H26.500Z" fill={PAL.steel} /><path d="M29.500 -61.500L36 -60.500Q37.500 -58 36 -55.500L29.500 -54.500Z" fill={PAL.green} />
       </Figure>
     </g>
   ),
