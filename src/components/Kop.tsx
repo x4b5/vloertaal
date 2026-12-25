@@ -346,9 +346,9 @@ export function Neck({ who }: { who: CharacterId }) {
 }
 
 /** A fixed number between 0 and 1 for each place: the same head every time, but no pattern in it. */
-const los = (i: number) => (Math.sin(i * 127.1) * 43758.5) % 1;
+export const los = (i: number) => (Math.sin(i * 127.1) * 43758.5) % 1;
 /** One curl: an open ring, turned any way. */
-const krul = (x: number, y: number, r: number, a: number) => `M${r1(x)} ${r1(y)}a${r1(r)} ${r1(r * 0.86)} 0 1 1 ${r1(Math.cos(a) * r)} ${r1(Math.sin(a) * r)}`;
+export const krul = (x: number, y: number, r: number, a: number) => `M${r1(x)} ${r1(y)}a${r1(r)} ${r1(r * 0.86)} 0 1 1 ${r1(Math.cos(a) * r)} ${r1(Math.sin(a) * r)}`;
 /** The outline of her short, close curls: uneven, as real hair (the owner, 25 December 2026: "het haar ziet er nog te gemaakt uit"). */
 const CURL = (() => {
   let d = '';

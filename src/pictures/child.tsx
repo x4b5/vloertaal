@@ -1,7 +1,9 @@
-import type { ReactNode } from 'react';
+import { useId, type ReactNode } from 'react';
 import type { Emotion, Expr } from '../components/Faces';
+import { krul, lokken, los } from '../components/Kop';
 import { Gezicht } from './leven/kop';
 import { Handje } from './leven/lijf';
+import { toward } from './licht';
 import { dark, tube, type Profile } from './leven/vorm';
 import { Hand, PAL, SKIN, Shade, r1, type HandPose, type Pt } from './kit';
 
@@ -44,7 +46,7 @@ const HAIR: Record<HairTone, { fill: string; shade: string; brow: string; rim?: 
 const HEADS: Record<ChildAge, { h: number; top: number; chin: number; face: string }> = {
   child: {
     h: 19.4, top: 33.2, chin: 81,
-    face: 'M40.6 57.6C40.6 42 48.8 33.2 60 33.2C71.2 33.2 79.4 42 79.4 57.6C79.4 62 79 66.2 77.8 69.8C75.2 76.8 68.6 81 60 81C51.4 81 44.8 76.8 42.2 69.8C41 66.2 40.6 62 40.6 57.6Z',
+    face: 'M40.6 57.6C40.4 42 48.6 33.2 60 33.2C71.4 33.2 79.4 42 79.2 54.6C79 57.6 78.2 59.4 78.5 62C78.9 66 77.8 70.4 75.6 73.8C72.4 78.8 68.4 81.4 64 81.4C57 81.4 48.8 78 44.4 71.6C41.8 67.6 40.6 62.6 40.6 57.6Z',
   },
   toddler: {
     h: 20.6, top: 32.4, chin: 79.6,
@@ -66,50 +68,122 @@ const ln = (d: string, stroke: string, w: number, opacity?: number) => (
   <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={opacity} />
 );
 
-/** The hair pieces of one style: `back` behind the head, `front` over the face (with its shade), `ties` the pigtails' ties. */
-function hairArt(style: ChildHair, h: number, top: number): { back?: string; front?: string; ties?: string } {
-  const L = 60 - h;
-  const R = 60 + h;
-  const t = top;
+/**
+ * The hair of one style on a school child's head (half the width 19.4, the skull's top at 33.2; the other ages
+ * stretch it): locks with a loose edge and the strands in them (25 December 2026, the owner: not built from
+ * standard shapes). `back` lies behind the head, `front` over the forehead.
+ */
+const KRULLEN = (() => {
+  let rand = '';
+  for (let i = 0; i <= 26; i++) {
+    const a = Math.PI * (0.8 + (1.4 * i) / 26);
+    const uit = 1 + los(i + 3) * 0.05;
+    const [x, y] = [60 + Math.cos(a) * 23.4 * uit, 54 + Math.sin(a) * 25.4 * uit];
+    rand += i ? `A${r1(2.4 + los(i) * 0.7)} 2.6 0 0 1 ${r1(x)} ${r1(y)}` : `M${r1(x)} ${r1(y)}`;
+  }
+  let ring = '';
+  for (let i = 1; i < 190; i++) {
+    const [r, a] = [Math.sqrt(i / 190), i * 2.39996];
+    const [x, y] = [60 + Math.cos(a) * 21.4 * r + los(i), 52 + Math.sin(a) * 23.4 * r + los(i + 9)];
+    if (y > 45.6 + Math.abs(x - 60) ** 2 * 0.028 && Math.abs(x - 60) < 20.4) continue;
+    if (((x - 60) / 22.4) ** 2 + ((y - 53) / 24) ** 2 > 1) continue;
+    ring += krul(x, y, 1.5 + los(i + 5) * 0.45, los(i + 2) * 6.3);
+  }
+  return [`${rand}Z`, ring];
+})();
+const STAART = 'M42 46.6C37 41.6 29.6 43 27.8 50C26.4 56 28.6 63.6 34 68.4C33.4 64 34.4 62.6 36.8 60.4C39.8 57.6 41.6 54.4 42.6 51Z';
+
+/** The front hair's outline per style. */
+const VOOR: Partial<Record<ChildHair, string>> = {
+  short: 'M39.6 62C36.8 50 38.4 38 47 32.2C51.6 28.4 59.6 27.8 66 29.4C75.4 31 82 39.6 81.6 51C81.4 55 80.8 58.4 80 61.4L78.6 60.6C78.8 55.6 77.8 51.8 75.8 48.6C74.4 50.4 71.8 50 70.2 47.2C67.8 50.4 63.4 50.4 61.4 46.4C58.6 50.2 53.8 50.2 51.8 46.8C50 49.8 46.6 50.4 44.8 49.4C43 52.6 42.4 57 42.8 61.6Z',
+  bob: 'M39 66C36.6 46 44.6 29.8 60 29.8C75.6 29.8 83 44 81.2 65C80.6 57 78.6 51.4 75.4 47.4C70 50 61.6 49 56.4 43.8C52.8 48.6 47.4 50.8 43.8 51C41.6 55 40.2 60.4 39 66Z',
+  tails: 'M40.2 59.6C37.6 44 45 30 60 30C75 30 82.4 44 79.8 59.6C79 53.6 76.6 48.6 72.8 46C68.4 44.6 63.6 42.8 60.4 39.6C56.8 43 51.6 44.8 47.2 46C43.4 48.6 41 53.6 40.2 59.6Z',
+};
+
+function Haar({ style, kleur: { fill, shade, rim }, deel }: { style: ChildHair; kleur: { fill: string; shade: string; rim?: string }; deel: 'back' | 'front' }) {
+  const licht = toward(fill, [255, 240, 210], rim ? 0.36 : 0.3);
+  const id = useId().replace(/[^a-zA-Z0-9_-]/g, '');
+  /** The strands stay inside the hair (its outline is VOOR[style]). */
+  const voor = VOOR[style];
+  const plukken = (van: number[], naar: number[], n: number) => <g className="pic-fine">{lokken(van, naar, n, [shade, licht], 0.55)}</g>;
+  if (deel === 'back') {
+    if (style === 'bob') {
+      return (
+        <>
+          <path d="M37.4 58C36.4 40 46 28.8 60 28.8C74.4 28.8 83.6 40 83 57C83.2 65 85 71.6 83 78.6C78.6 82.6 73 82 69.6 79H50.6C47.4 82 41 82.6 37.2 78.8C35 72 36.8 65.4 37.4 58Z" fill={shade} />
+          {plukken([38.4, 56, 37.4, 64, 35.8, 72, 38.6, 79.4], [46, 60, 45, 68, 46, 76, 49.6, 79.4], 9)}
+          {plukken([81.8, 56, 82, 64, 84.6, 72, 81.4, 79.6], [75, 60, 76, 68, 74, 76, 70.6, 79.4], 9)}
+        </>
+      );
+    }
+    if (style === 'curls') return <path d={KRULLEN[0]} fill={fill} />;
+    if (style === 'tails') {
+      return (
+        <>
+          {[undefined, 'translate(120 0) scale(-1 1)'].map((t) => (
+            <g key={t ?? ''} transform={t}>
+              <path d={STAART} fill={fill} />
+              {plukken([41.4, 47.4, 36, 43, 29.4, 46, 28.8, 53], [42, 50.6, 39, 53.6, 35.6, 57, 34, 65.6], 8)}
+              <path d="M39.6 44.8C41.6 45.6 43.4 47.4 43.6 49.6C43.4 51.4 42.4 52.6 41 53C39.4 50.6 38.8 47.6 39.6 44.8Z" fill={PAL.red} />
+            </g>
+          ))}
+        </>
+      );
+    }
+    return null;
+  }
   switch (style) {
     case 'short':
-      return {
-        front: `M${r1(L - 1.4)} 60C${r1(L - 2.8)} ${r1(t + 12)} ${r1(L + 6)} ${r1(t - 3.2)} 60 ${r1(t - 3.2)}C${r1(R - 6)} ${r1(t - 3.2)} ${r1(R + 2.8)} ${r1(t + 12)} ${r1(R + 1.4)} 60L${r1(R - 0.8)} 60.4C${r1(R - 1.2)} 52 ${r1(R - 3)} 47.6 ${r1(R - 5.4)} 45C${r1(R - 10)} 47.2 ${r1(R - 14.6)} 47.4 61 46C57 47.4 ${r1(L + 10)} 47.6 ${r1(L + 6.4)} 45.4C${r1(L + 3.6)} 48.2 ${r1(L + 1.4)} 53 ${r1(L + 0.8)} 60.4Z`,
-      };
+      return (
+        <>
+          <clipPath id={id}><path d={voor} /></clipPath>
+          <path d={voor} fill={fill} />
+          <g clipPath={`url(#${id})`}>
+          {plukken([40, 60, 37.8, 48, 42, 36, 55, 29.6], [54, 48, 48.6, 43, 49, 36, 57, 30], 15)}
+          {plukken([54.6, 48.4, 53, 42, 54, 35, 58, 30], [79.8, 59, 81, 47, 77, 35, 63, 29.6], 21)}
+          </g>
+        </>
+      );
     case 'bob':
-      return {
-        back: `M${r1(L - 3)} 58C${r1(L - 3.4)} ${r1(t + 8)} ${r1(L + 5)} ${r1(t - 4)} 60 ${r1(t - 4)}C${r1(R - 5)} ${r1(t - 4)} ${r1(R + 3.4)} ${r1(t + 8)} ${r1(R + 3)} 58L${r1(R + 3.6)} 75.4Q${r1(R + 3.8)} 78.6 ${r1(R + 0.6)} 78.6H${r1(L - 0.6)}Q${r1(L - 3.8)} 78.6 ${r1(L - 3.6)} 75.4Z`,
-        front: `M${r1(L - 1)} 62C${r1(L - 2)} ${r1(t + 11)} ${r1(L + 6)} ${r1(t - 3.2)} 60 ${r1(t - 3.2)}C${r1(R - 6)} ${r1(t - 3.2)} ${r1(R + 2)} ${r1(t + 11)} ${r1(R + 1)} 62H${r1(R - 1.6)}C${r1(R - 2)} 54 ${r1(R - 3)} 49.6 ${r1(R - 4.6)} 47.2Q${r1(R - 11)} 48.8 60 48.4Q${r1(L + 11)} 48.8 ${r1(L + 4.6)} 47.2C${r1(L + 3)} 49.6 ${r1(L + 2)} 54 ${r1(L + 1.6)} 62Z`,
-      };
-    case 'curls': {
-      // Close curls with a fine scalloped edge (as Jada's), and a hairline of curls over the forehead.
-      const cy = t + 21.6;
-      const rx = h + 4.4;
-      const ry = 25;
-      const n = 18;
-      let d = '';
-      for (let i = 0; i <= n; i++) {
-        const a = Math.PI * (0.8 + (1.4 * i) / n);
-        const x = 60 + Math.cos(a) * rx;
-        const y = cy + Math.sin(a) * ry;
-        d += i === 0 ? `M${r1(x)} ${r1(y)}` : `A3.1 3.1 0 0 1 ${r1(x)} ${r1(y)}`;
-      }
-      return {
-        back: `${d}Z`,
-        front: `M${r1(L + 0.6)} 56C${r1(L - 0.4)} ${r1(t + 8)} ${r1(L + 7)} ${r1(t - 2.4)} 60 ${r1(t - 2.4)}C${r1(R - 7)} ${r1(t - 2.4)} ${r1(R + 0.4)} ${r1(t + 8)} ${r1(R - 0.6)} 56C${r1(R - 3.4)} 51 ${r1(R - 7)} 48 ${r1(R - 10.4)} 47.2A2.8 2.8 0 0 0 63.2 46.1A2.8 2.8 0 0 0 57.6 46.3A2.8 2.8 0 0 0 ${r1(L + 10.4)} 47C${r1(L + 6.8)} 48 ${r1(L + 3.4)} 51 ${r1(L + 0.6)} 56Z`,
-      };
-    }
+      return (
+        <>
+          <clipPath id={id}><path d={voor} /></clipPath>
+          <path d={voor} fill={fill} />
+          <g clipPath={`url(#${id})`}>
+          {plukken([39.4, 64, 37.6, 48, 43, 34, 56, 30.4], [55.6, 43.8, 54.4, 39.4, 55, 34.6, 57, 30.4], 14)}
+          {plukken([57, 44, 57.6, 39, 58, 34, 58, 30.4], [80.8, 63, 82, 46, 75.6, 32.6, 61, 30], 20)}
+          </g>
+        </>
+      );
+    case 'curls':
+      return (
+        <>
+          <path d="M41 60C38 44 46 31 60 31C74 31 82 44 79 60C77.4 54.4 75.4 51 72.4 48.8A3 3 0 0 0 67.4 47A3 3 0 0 0 62 46A3 3 0 0 0 56.4 46.2A3 3 0 0 0 50.8 47.2A3 3 0 0 0 46.4 50C43.6 52.4 42 56 41 60Z" fill={fill} />
+          {ln(KRULLEN[1], toward(shade, [0, 0, 0], 0.2), 1, 0.7)}
+          <g className="pic-fine" transform="translate(-.4 -.5)">{ln(KRULLEN[1], licht, 0.6, 0.75)}</g>
+        </>
+      );
     case 'tails':
-      return {
-        // Two short pigtails low at the sides, each with a red tie
-        back: `M${r1(L + 1)} 47Q${r1(L - 9)} 43 ${r1(L - 11.4)} 53Q${r1(L - 12.6)} 61.6 ${r1(L - 6)} 66Q${r1(L - 6.4)} 57.4 ${r1(L + 0.6)} 53.4ZM${r1(R - 1)} 47Q${r1(R + 9)} 43 ${r1(R + 11.4)} 53Q${r1(R + 12.6)} 61.6 ${r1(R + 6)} 66Q${r1(R + 6.4)} 57.4 ${r1(R - 0.6)} 53.4Z`,
-        ties: `M${r1(L - 1.6)} 45.2L${r1(L + 1.4)} 47.4L${r1(L - 1)} 52L${r1(L - 3.8)} 49.4ZM${r1(R + 1.6)} 45.2L${r1(R - 1.4)} 47.4L${r1(R + 1)} 52L${r1(R + 3.8)} 49.4Z`,
-        front: `M${r1(L - 0.4)} 58C${r1(L - 1.6)} ${r1(t + 11)} ${r1(L + 6)} ${r1(t - 3)} 60 ${r1(t - 3)}C${r1(R - 6)} ${r1(t - 3)} ${r1(R + 1.6)} ${r1(t + 11)} ${r1(R + 0.4)} 58L${r1(R - 1.4)} 58C${r1(R - 2)} 52 ${r1(R - 4.6)} 47.4 ${r1(R - 8.6)} 45.4Q60 42.4 ${r1(L + 8.6)} 45.4C${r1(L + 4.6)} 47.4 ${r1(L + 2)} 52 ${r1(L + 1.4)} 58Z`,
-      };
+      return (
+        <>
+          <clipPath id={id}><path d={voor} /></clipPath>
+          <path d={voor} fill={fill} />
+          <g clipPath={`url(#${id})`}>
+          {plukken([40.4, 57, 39.6, 46, 45, 34, 59.6, 30.6], [60, 39.6, 60, 36, 60, 33, 60, 30.6], 14)}
+          {plukken([60.6, 39.6, 60.4, 36, 60.2, 33, 60.2, 30.6], [79.6, 57, 80.4, 46, 75, 34, 60.6, 30.6], 14)}
+          {ln('M60.3 39.4V30.4', shade, 0.8)}
+          </g>
+        </>
+      );
     case 'baby':
-      return { front: `M58.4 ${r1(t + 2.2)}Q57.2 ${r1(t - 4)} 63.8 ${r1(t - 4.2)}Q60.6 ${r1(t - 2)} 61.4 ${r1(t + 2.4)}Z` };
+      return (
+        <>
+          {ln('M58 35.6C57 31.6 59.6 29 64 29.4C61.6 30.8 61.4 33 62 35.4', fill, 1.6)}
+          {ln('M55 36C53.6 33.4 54.6 31 57.4 30M65 36C66 34 66.4 32.6 65.6 31', fill, 1)}
+        </>
+      );
     default:
-      return {};
+      return null;
   }
 }
 
@@ -142,11 +216,10 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
   const { h, top, chin, face } = HEADS[age];
   const [sk, sh] = skin;
   const hc = HAIR[tone];
-  const art = hairArt(hair, h, top);
+  const rek = `translate(60 ${r1(top - 33.2)}) scale(${r1((h / 19.4) * 100) / 100} 1) translate(-60 0)`;
   const own = { brow: hc.brow, bw: age === 'baby' ? 1.2 : 1.8, iris: skin === SKIN.bram || skin === SKIN.henk ? '#4f7a96' : '#4a2d1a', lip: lipOf(sk), lash, child: true };
   const L = 60 - h;
   const R = 60 + h;
-  const rim = hc.rim;
   const k = bold ? FEAT * 1.12 : FEAT;
   // The head is turned a little to the right: the features sit off the middle of the round face
   const feat = `translate(63.4 62.4) scale(${r1(k * 100) / 100}) translate(-63.6 -61.4)`;
@@ -160,18 +233,11 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
         </>
       )}
       <g transform={`translate(0 ${DROP})`}>
-        {/* Behind the head: the bob, the curls, the pigtails; and the rim of the front hair's outline */}
-        {art.back && <path d={art.back} fill={hc.fill} stroke={rim ?? 'none'} strokeWidth="2.6" paintOrder="stroke" strokeLinejoin="round" />}
-        {art.back && hair === 'bob' && (
-          <Shade color={hc.shade} opacity={1} at={[R + 4, 66, 5, 16]}>
-            <path d={art.back} fill="none" />
-          </Shade>
-        )}
-        {art.ties && <path d={art.ties} fill={PAL.red} />}
-        {rim && art.front && hair !== 'curls' && <path d={art.front} fill="none" stroke={rim} strokeWidth="2.6" strokeLinejoin="round" />}
+        <g transform={rek}><Haar style={hair} kleur={hc} deel="back" /></g>
         {/* The ear on the near side (the other one is behind the turned head) */}
         <path d={`M${r1(L + 3)} 57.4C${r1(L - 1.4)} 55 ${r1(L - 4)} 58 ${r1(L - 3.4)} 62C${r1(L - 2.8)} 66 ${r1(L - 0.4)} 69 ${r1(L + 3.4)} 68.4Z`} fill={sk} />
         {ln(`M${r1(L - 0.8)} 60.4Q${r1(L - 1)} 63.6 ${r1(L + 1.2)} 65.4`, sh, 1.3)}
+        {ln(`M${r1(L - 1.6)} 59.6C${r1(L - 0.4)} 58 ${r1(L + 1.6)} 58.2 ${r1(L + 2.4)} 59.6`, sh, 0.9, 0.7)}
         {/* The face and its one shade on the right */}
         <Shade color={sh} opacity={0.7} at={[R + 2.8, 62, 8.4, 28]}>
           <path d={face} fill={sk} />
@@ -180,12 +246,9 @@ export function ChildHeadArt({ age = 'child', skin = SKIN.bram, hair = 'short', 
         <g transform={feat}>
           <Gezicht own={own} skin={sk} expr={expr} emotion={emotion} mouth={mouth} gaze={look} />
         </g>
-        {/* The hair over the forehead */}
-        {art.front && (
-          <Shade color={hc.shade} opacity={1} at={[R + 3.4, top + 16, 6.4, 24]}>
-            <path d={art.front} fill={hc.fill} />
-          </Shade>
-        )}
+        {/* The hair over the forehead, and its soft shade on the skin */}
+        {hair in VOOR && ln('M44.6 52.6C48 52.6 52 51.8 56 50.4C62 52.4 70 52.6 75.4 51.4', sh, 2.4, 0.3)}
+        <g transform={rek}><Haar style={hair} kleur={hc} deel="front" /></g>
         {cap && <Cap h={h} top={top} />}
       </g>
     </g>
@@ -250,6 +313,10 @@ export function ChildBust({ x = 60, y = 110, scale = 0.6, flip = false, turn = x
         <Shade color={cs} opacity={1} at={[96, 118, 13, 24]}>
           <path d={CHILD_BUST} fill={c} />
         </Shade>
+        {/* The sleeves hang beside the body, with the folds of the cloth at the armpit and the elbow */}
+        {ln('M38.4 107C36.2 115 35.4 124 35.6 133.6M81.6 107C83.8 115 84.6 124 84.4 133.6', cs, 1.6)}
+        {ln('M37.4 111.4C40.4 113.8 43.6 114.6 47 114M37 116C39 118.4 41 119.6 43.4 120M82.6 111.4C79.6 113.8 76.4 114.6 73 114M83 116C81 118.4 79 119.6 76.6 120M26.4 122.6C29.2 123.6 32 123 34.4 121.2M93.6 122.6C90.8 123.6 88 123 85.6 121.2', cs, 1.3, 0.7)}
+        {ln('M41 103.4C34.6 105.6 30.4 109.4 28.8 116', '#ffffff', 2.2, 0.16)}
       </g>
       <g transform={(turn === 'l') !== flip ? 'translate(120 0) scale(-1 1)' : undefined}>
         {/* A baby has no neck: the head sits on the shoulders, not above them */}
