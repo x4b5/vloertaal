@@ -1,3 +1,4 @@
+import { dweilemmerLeeg, mopdraden } from './echt/restjes';
 import { haarnet } from './echt/lijfdingen';
 import { flesBlauw, flesGeel } from './echt/gieten';
 import { deurNaarBuiten } from './echt/laatste';
@@ -18,22 +19,6 @@ import { stofzuiger } from './echt/heffen';
 import { werkkleding } from './echt/textiel';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** A mop bucket (yellow, with a wringer on top), bottom-left of the body at (x, y). */
-function MopBucket({ x, y, s = 1, color = PAL.yellow, shade = PAL.yellowShade }: { x: number; y: number; s?: number; color?: string; shade?: string }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <circle cx="6" cy="2" r="4" fill={PAL.slate} />
-      <circle cx="34" cy="2" r="4" fill={PAL.slate} />
-      <Shade color={shade} opacity={1} at={[44, -16, 12, 30]}>
-        <path d="M-2 -34H42L38 -2Q38 0 36 0H4Q2 0 2 -2Z" fill={color} />
-      </Shade>
-      <rect x="-4" y="-38" width="48" height="7" rx="3.5" fill={shade} />
-      <path d="M6 -26H34" stroke={shade} strokeWidth="2" strokeLinecap="round" opacity=".7" />
-      <Shine d="M3 -27V-8" color={PAL.yellowShine} opacity={0.8} />
-    </g>
-  );
-}
 
 /** A plain round bucket, bottom middle at (x, y), about 36 wide and 32 tall at s = 1. */
 function Bucket({ x, y, s = 1, color = PAL.sky, shade = PAL.skyShade }: { x: number; y: number; s?: number; color?: string; shade?: string }) {
@@ -215,7 +200,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="grow" grow={0.15}>
         <ellipse cx="34" cy="102" rx="24" ry="5" fill={PAL.ice} opacity=".8" />
       </Move>
-      <MopBucket x={64} y={102} s={1} />
+      <g transform="translate(-4 26)">{dweilemmerLeeg()}</g>
       {/* On the intro card the mop wipes in from the left and the wet shine grows behind it */}
       <Move kind="from" dx={-16}>
         {/* Stick */}
@@ -223,17 +208,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <path d="M61 14L58 24" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
         {/* Mop head: floppy strands */}
         <rect x="30" y="84" width="16" height="8" rx="3" fill={PAL.steel} />
-        <g stroke={PAL.mist} strokeWidth="5" strokeLinecap="round" fill="none">
-          <path d="M32 90Q24 94 16 100" />
-          <path d="M34 91Q28 97 24 103" />
-          <path d="M38 92Q37 98 34 104" />
-          <path d="M42 92Q45 98 46 104" />
-          <path d="M44 91Q51 95 56 101" />
-        </g>
-        <g stroke={PAL.paper} strokeWidth="2.2" strokeLinecap="round" fill="none" opacity=".9">
-          <path d="M32 90Q26 93 21 97" />
-          <path d="M38 92Q37 96 36 99" />
-        </g>
+        {mopdraden()}
         <Motion x={28} y={98} dir={-160} spread={40} n={2} len={6} gap={14} color={PAL.sky} width={3} />
       </Move>
     </g>
@@ -293,7 +268,6 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
     </g>
   ),
-
 
   // "het bordje": the sign — a yellow wet-floor sign with the slipping-person pictogram
   'w.bordje': () => (
@@ -606,7 +580,6 @@ const pictures: Record<string, () => JSX.Element> = {
       </g>
     </g>
   ),
-
 
   // "de werkkleding": work clothes — a blue overall with reflective stripes on a hanger
   'w.werkkleding': werkkleding,

@@ -1,3 +1,4 @@
+import { mortelkuip } from './echt/slotronde';
 import { baksteen } from './echt/maten';
 import { handveger } from './echt/werkplaats';
 import type { JSX } from 'react';
@@ -58,12 +59,6 @@ const handle = (ax: number, ay: number, bx: number, by: number, w = 14) => {
   );
 };
 
-/** The tub: its wall below the rim. */
-const TUB = 'M14 54L24 92Q60 104 96 92L106 54Z';
-
-/** The mortar heaped up in the tub, above the rim. */
-const HEAP = 'M22 56Q24 44 38 41Q46 30 60 31Q74 29 84 38Q96 42 98 56Q60 66 22 56Z';
-
 /** The brick trowel's blade, flat on the ground: a sharp point on the left, a broad heel on the right
  *  (the approved trowel of group53, drawn a little longer). */
 const BLADE = 'M11 84Q38 59 71 58Q77 58 78.5 64L83 82Q84 88 78 89Q44 96 11 84Z';
@@ -74,27 +69,7 @@ const SACK = 'M25 40Q59 52 94 40Q100 70 94 100Q59 107 24 100Q18 70 25 40Z';
 export default {
   // "de speciekuip": the mortar tub — a wide, low green tub seen at an angle, a thick grey heap of
   // mortar rising above its rim.
-  'w.speciekuip': () => (
-    <g>
-      <Ground cx={60} cy={100} rx={46} ry={5} />
-      <Shade color={PAL.greenShade} opacity={1} at={[110, 76, 24, 40]}>
-        <path d={TUB} fill={PAL.green} />
-      </Shade>
-      {line('M18 71Q60 84 102 71', PAL.greenShade, 3)}
-      {/* The rim (shaded on the right) and the dark inside wall */}
-      <Shade color={PAL.green} opacity={1} at={[112, 56, 22, 20]}>
-        <ellipse cx="60" cy="54" rx="48" ry="14" fill={PAL.leaf} />
-      </Shade>
-      <ellipse cx="60" cy="55" rx="42" ry="10" fill={PAL.greenShade} />
-      {/* The thick mortar heaped up above the rim, its right side in shade */}
-      <Shade color={PAL.line} opacity={1} at={[100, 50, 22, 26]}>
-        <path d={HEAP} fill={MORTAR} />
-      </Shade>
-      {line('M44 50Q56 44 70 47', PAL.line, 2.4)}
-      <Shine d="M32 47Q38 40 46 39" color={PAL.white} width={3} opacity={0.8} />
-      <Shine d="M21 66Q23 75 27 83" color={PAL.lime} width={3.2} opacity={0.7} />
-    </g>
-  ),
+  'w.speciekuip': () => mortelkuip(),
 
   // "de metseltroffel": the brick trowel — a pointed steel blade flat on the ground with a heap of
   // grey mortar on it, a dark cranked neck rising from its heel to a wooden handle at the top right.

@@ -1,3 +1,4 @@
+import { roerlat, verfemmer, verfrand } from './echt/slotronde';
 import { penseel, verfstreek } from './echt/huiselijk';
 import { kwastje, vaatje } from './echt/plaatsen';
 import type { JSX } from 'react';
@@ -32,9 +33,6 @@ import { kwast } from './echt/spullen';
 
 /** Blue paint (de verf, de roerstok, the brush tips, the kettle): base, shade, highlight. */
 const PAINT = [PAL.sky, PAL.skyShade, PAL.ice] as const;
-
-/** Light wood of bristles and a cut slat end (the light step of cardboard / wood). */
-const LIGHT_WOOD = '#f0c48a';
 
 /** A drip of paint hanging from y `top`: `w` wide there, narrowing, ending in a round drop. */
 const drip = (x: number, top: number, len: number, w: number) => {
@@ -97,32 +95,19 @@ export default {
   // On the intro card the slat swings through the paint, as the arrow goes.
   'w.roerstok': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={42} ry={4} />
-      {/* The bucket: its body, the inside back wall, the paint */}
-      <Shade color={PAL.steel} opacity={1} at={[92, 82, 16, 50]}>
-        <path d="M24 62L32 102Q33 106 37 106H83Q87 106 88 102L96 62Z" fill={PAL.mist} />
-      </Shade>
-      <ellipse cx="60" cy="62" rx="36" ry="9" fill={PAL.steel} />
-      <ellipse cx="60" cy="64" rx="32" ry="7" fill={PAINT[0]} />
-      <path d="M28 64A32 7 0 0 0 92 64" fill="none" stroke={PAINT[1]} strokeWidth="2.4" />
-      <path d="M30 74H90" stroke={PAL.steel} strokeWidth="2" />
+      {verfemmer()}
       {/* The back half of the stirring arrow, behind the slat */}
       <path d="M36 46A26 7 0 0 1 86 46" fill="none" stroke={PAL.orange} strokeWidth="5" />
       {/* The slat, standing in the paint */}
       <Move kind="turn" turn={-18} at={[62, 66]}>
-        <polygon points="66,4 78,7 66,66 56,64" fill={PAL.card} />
-        <polygon points="78,7 81,6 69,66 66,66" fill={PAL.cardDark} />
-        <polygon points="66,4 78,7 81,6 69,3" fill={LIGHT_WOOD} />
-        <polygon points="60,46 71,48 66,66 56,64" fill={PAINT[0]} />
-        <path d="M64 50L61 62" stroke={PAINT[2]} strokeWidth="1.8" />
-        <Shine d="M68 12L64 34" width={2.6} opacity={0.6} />
+        {roerlat()}
       </Move>
       {/* The paint closing round the slat, and the front half of the arrow with its head */}
       <ellipse cx="61" cy="65" rx="8" ry="2.4" fill={PAINT[1]} />
       <path d="M86 46A26 7 0 0 1 44 52.6" fill="none" stroke={PAL.orange} strokeWidth="5" />
       <polygon points="46,45 32,52 46,59" fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.6" />
       {/* The rim in front */}
-      <path d="M24 62A36 9 0 0 0 96 62" fill="none" stroke={PAL.mist} strokeWidth="3" />
+      {verfrand()}
     </g>
   ),
 

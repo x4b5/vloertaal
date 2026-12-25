@@ -1,3 +1,6 @@
+import { pakje } from './echt/dagding';
+import { flesGeel } from './echt/gieten';
+import { kratBlauwAchter, kratBlauwVoor } from './echt/kratten';
 import { lampdoosje } from './echt/signaal';
 import { tankvlak, vulpistool } from './echt/werkspul';
 import { parkeren } from './echt/huisraad';
@@ -167,26 +170,19 @@ export default {
   // On the intro card: the red product comes in from the right to above the bin.
   'w.verzamelen': () => (
     <g>
-      <Ground cx={60} cy={105} rx={42} ry={4.5} />
-      {/* What is in the bin already */}
-      <rect x="34" y="52" width="16" height="16" rx="1.5" fill={PAL.yellow} />
-      <rect x="54" y="48" width="14" height="20" rx="1.5" fill={PAL.green} />
-      {/* The bin */}
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 82, 20, 30]}>
-        <path d="M17 62H103L95 102H25Z" fill={PAL.blue} stroke={PAL.blue} strokeWidth="3" strokeLinejoin="round" />
-      </Shade>
-      <rect x="13" y="58" width="94" height="10" rx="2" fill={PAL.blueShade} />
-      <rect x="47" y="78" width="26" height="8" rx="2" fill={PAL.blueShade} />
+      <g transform="translate(20 38) scale(.66)">{kratBlauwAchter()}</g>
+      <g transform="translate(46 60) scale(.62) translate(-60 -44)">{pakje()}</g>
+      <g transform="translate(68 59) scale(.52) translate(-60 -44)">{flesGeel()}</g>
+      <g transform="translate(20 38) scale(.66)">{kratBlauwVoor()}</g>
       {/* Three more, from three sides */}
-      <rect x="6" y="10" width="16" height="20" rx="1.5" fill={PAL.purple} />
-      <Arrow from={[20, 34]} to={[34, 50]} color={PAL.sky} width={5} head={9} />
-      <rect x="52" y="6" width="16" height="16" rx="1.5" fill={PAL.orange} />
-      <Arrow from={[60, 26]} to={[60, 44]} color={PAL.sky} width={5} head={9} />
+      <g transform="translate(15 20) scale(.66) translate(-61 -45)">{pakje()}</g>
+      <Arrow from={[24, 37]} to={[36, 50]} color={PAL.sky} width={5} head={9} />
+      <g transform="translate(60 14.5) scale(.52) translate(-60 -40)">{flesGeel()}</g>
+      <Arrow from={[60, 30]} to={[60, 46]} color={PAL.sky} width={5} head={9} />
       <Move kind="from" dx={24}>
-        <rect x="96" y="10" width="16" height="22" rx="2" fill={PAL.red} />
-        <rect x="96" y="17" width="16" height="8" fill={PAL.paper} />
+        <Box x={92} y={13} w={18} h={16} depth={5} />
       </Move>
-      <Arrow from={[98, 36]} to={[86, 50]} color={PAL.sky} width={5} head={9} />
+      <Arrow from={[96, 37]} to={[84, 50]} color={PAL.sky} width={5} head={9} />
     </g>
   ),
 

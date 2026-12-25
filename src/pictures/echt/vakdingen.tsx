@@ -50,11 +50,6 @@ export const vloervlak = teken('vloervlak', (p) => {
   const w = F(0, 0, 0); const o = F(VL, 0, 0); const r = F(VL, VB, 0); maat([w[0] - 6, w[1] + 40], [o[0] - 12, o[1] + 40]); maat([o[0] + 24, o[1] + 34], [r[0] + 20, r[1] + 28]);
 });
 
-/** A glass tube with steel ends; what fills it goes between `buis` and `buisglas`. */
-export const buis = teken('buis', (p) => { p.grond(240, 330, 190, 12); p.p(blok(40, 190, 400, 100, 50), p.lin(0, 190, 0, 290, [0, '#dfe5e8'], [0.5, '#aab5bc'], [1, '#59646c'])).p(blok(54, 204, 372, 72, 36), p.lin(0, 204, 0, 276, [0, '#5c6a72'], [0.4, '#c4ced4'], [1, '#eef3f4'])); });
-export const buisvulling = teken('buisvulling', (p) => { p.p('M90 206H352C366 206 368 274 352 274H90C44 274 44 206 90 206Z', p.lin(0, 206, 0, 274, [0, '#b9560c'], [0.3, '#ffa24d'], [0.6, '#ea7a1e'], [1, '#8f3f06'])).e(356, 240, 11, 33, '#ffc68a'); for (const [x, y, r] of [[300, 222, 5], [322, 252, 4], [276, 258, 3], [230, 226, 3]]) p.e(x, y, r, r, '#ffe0ba', { o: 0.8 }); });
-export const buisglas = teken('buisglas', (p) => { p.l('M92 216H390', '#ffffff', 9, { o: 0.65 }).l('M110 266H372', '#ffffff', 3, { o: 0.35 }); });
-
 /** A dock of a warehouse: a panelled wall, a blue sectional door in a black rubber seal, bumpers, a light and a lamp. */
 export const dock = teken('dock', (p) => {
   p.grond(240, 432, 214, 12); p.p(blok(30, 44, 420, 384, 3), p.lin(30, 44, 450, 428, [0, '#f6f8f9'], [0.6, '#cdd6da'], [1, '#98a5ad'])); let g = ''; for (let x = 52; x < 450; x += 22) g += `M${x} 44V428`; p.l(g, '#77858f', 1.6, { o: 0.45 }).p(blok(24, 34, 432, 16, 3), '#59646c').l('M26 36H454', '#c4ced4', 2);
@@ -95,3 +90,4 @@ function treden(p: Teken, st: { x: number; w: number; y: number; k: string }[], 
 }
 export const betontrap = teken('betontrap', (p) => treden(p, [0, 1, 2, 3].map((i) => ({ x: 32 + i * 96, w: 96, y: 368 - i * 68, k: '#98a5ad' })), [36, -25], true));
 export const fasetrap = teken('fasetrap', (p) => treden(p, [['#2f74b5', 352], ['#ea7a1e', 296], ['#c4ced4', 240]].map(([k, y], i) => ({ x: 24 + i * 134, w: 134, y: +y, k: String(k) })), [36, -24], false));
+export const taaltrap = teken('taaltrap', (p) => treden(p, [['#8cc4ea', 32, 128, 360], ['#3f97d6', 160, 136, 304], ['#2f74b5', 296, 128, 248]].map(([k, x, w, y]) => ({ x: +x, w: +w, y: +y, k: String(k) })), [28, -20], false));

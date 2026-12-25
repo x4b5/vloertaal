@@ -1,3 +1,4 @@
+import { taaltrap } from '../echt/vakdingen';
 import type { JSX } from 'react';
 import { blauwBoek } from '../echt/boek';
 import { Bust } from '../bust';
@@ -142,13 +143,7 @@ export default {
   // bigger and says more. A hook picture for the intro card. (Not "het niveau": the gauge on a tank.)
   'w.taalniveau': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={107} rx={52} ry={3.4} />
-      {/* The steps, each one higher and a tone deeper */}
-      <path d="M8 90H40V106H8Z" fill={PAL.blueLight} />
-      <path d="M40 76H74V106H40Z" fill={PAL.sky} />
-      <path d="M74 62H112V106H74Z" fill={PAL.blue} />
-      <path d="M8 90H40V94H8ZM40 76H74V80H40ZM74 62H112V66H74Z" fill={PAL.ice} />
-      <path d="M105 66H112V106H105Z" fill={PAL.blueShade} />
+      {taaltrap()}
       {/* The bubbles: a dot, two lines, a full story */}
       <g transform="translate(13 60) scale(0.62)"><Bubble x={0} y={0} w={34} h={25} tail="left"><circle cx="17" cy="12.5" r="5" fill={PAL.sky} /></Bubble></g>
       <g transform="translate(39 36) scale(0.78)"><Bubble x={0} y={0} w={40} h={33} tail="left" fill={PAL.yellowLight} depth={PAL.yellowShade}>{talkLines(8, 11.6, 24, 2, PAL.yellowDark, 9.6, 4)}</Bubble></g>

@@ -1,9 +1,10 @@
+import { akker } from './echt/slotronde';
 import { plantblad } from './echt/groei';
 import { rijpeTomaat } from './echt/voedsel';
 import { Wolk, Zon } from './echt/vast';
 import { stengel } from './echt/allerlei';
 import { bloem } from './echt/markt';
-import { useId, type JSX } from 'react';
+import { type JSX } from 'react';
 import { Tick } from './kitMeer';
 import { Motion, Move, PAL } from './kit';
 import { tomaat } from './echt/eten';
@@ -35,34 +36,6 @@ function Drop({ x, y, s = 1, slant = 18 }: { x: number; y: number; s?: number; s
     <g transform={`translate(${x} ${y}) rotate(${slant}) scale(${s})`}>
       <path d="M0 -9Q6 -1 6 3A6 6 0 0 1 -6 3Q-6 -1 0 -9Z" fill={PAL.sky} />
       <path d="M0 -9Q6 -1 6 3A6 6 0 0 1 0 9Z" fill={PAL.skyShade} opacity=".55" />
-    </g>
-  );
-}
-
-/** The field: a framed view with rounded corners (the clip needs its own id). */
-function Field() {
-  const id = `fld-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <defs>
-        <clipPath id={id}><rect x="10" y="14" width="100" height="92" rx="12" /></clipPath>
-      </defs>
-      <g clipPath={`url(#${id})`}>
-        <rect x="10" y="14" width="100" height="34" fill={PAL.ice} />
-        {/* Trees far away on the horizon */}
-        <circle cx="26" cy="41" r="7" fill={PAL.greenShade} />
-        <circle cx="37" cy="43" r="5" fill={PAL.greenShade} />
-        <circle cx="96" cy="43" r="5" fill={PAL.greenShade} />
-        <rect x="10" y="46" width="100" height="60" fill={PAL.cardDark} />
-        {/* Crop rows running to one point on the horizon */}
-        {[-12, 24, 60, 96, 132].map((c) => (
-          <polygon key={c} points={`60 44 ${c - 10} 106 ${c + 10} 106`} fill={PAL.leaf} />
-        ))}
-        {[-12, 24, 60, 96, 132].map((c) => (
-          <polygon key={c} points={`60 44 ${c + 3} 106 ${c + 10} 106`} fill={PAL.leafShade} />
-        ))}
-        <rect x="10" y="44" width="100" height="4" fill={PAL.greenShade} />
-      </g>
     </g>
   );
 }
@@ -128,11 +101,7 @@ export default {
       <Tick x={94} y={24} r={15} />
     </g>
   ),
-  'w.land': () => (
-    <g>
-      <Field />
-    </g>
-  ),
+  'w.land': () => akker(),
 
   // "de regen": the rain — a light grey cloud with many blue drops falling from it.
   // On the intro card the drops fall out of the cloud.

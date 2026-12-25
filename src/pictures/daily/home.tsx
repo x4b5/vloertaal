@@ -1,3 +1,4 @@
+import { gasfornuis } from '../echt/slotronde';
 import { flatThuis } from '../echt/gebouwen';
 import { MuntStapel } from '../echt/vast';
 import { verfMuur } from '../echt/bijdingen';
@@ -138,16 +139,7 @@ export default {
   ),
 
   // "het gas": the gas — a burning gas ring on the cooker, blue flames, the knob and the gas pipe.
-  'w.gas': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={44} ry={3.5} />
-      {[-32, -20, -8, 8, 20, 32].map((dx) => <Flame key={dx} x={60 + dx} y={54} s={1.4} blue />)}
-      <path d="M20 52H100" stroke={PAL.slate} strokeWidth="7" /><path d="M24 50V32M96 50V32M16 30H40M80 30H104" stroke={PAL.steelDark} strokeWidth="5" />
-      <rect x="10" y="60" width="100" height="46" rx="3" fill={PAL.steel} /><rect x="96" y="60" width="14" height="46" fill={PAL.steelDark} /><rect x="10" y="56" width="100" height="8" rx="2" fill={PAL.mist} />
-      {[34, 60].map((x) => <g key={x}><circle cx={x} cy="84" r="10" fill={PAL.slate} /><path d={`M${x} 84V77`} stroke={PAL.white} strokeWidth="2.8" /></g>)}
-      <circle cx="86" cy="84" r="10" fill={PAL.slate} /><path d="M86 84L92 80" stroke={PAL.red} strokeWidth="3" />
-    </g>
-  ),
+  'w.gas': () => gasfornuis(),
 
   // "het termijnbedrag": the monthly amount (memory picture) — one calendar leaf after the other, on each the same coin.
   'w.termijnbedrag': () => (

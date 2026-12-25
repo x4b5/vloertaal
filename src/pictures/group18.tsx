@@ -1,4 +1,4 @@
-import { buis, buisglas, buisvulling } from './echt/vakdingen';
+import { buis, buisglas, buisvulling } from './echt/buis';
 import { baliebel, balievoor } from './echt/lijfdingen';
 import { gevel, kleedbank } from './echt/gevel';
 import { fabriekBlauw, fabriekGroen } from './echt/eerste';

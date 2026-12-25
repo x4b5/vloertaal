@@ -4,30 +4,8 @@ import { appel, brood, melk } from './eten';
 import { kijk, voor, zij, type Plek } from './ruimte';
 import { stang, vel, wiel } from './bouw';
 
-/** Things of every day with their real outline: a cut key, a phone that is on, a bike lock, a motor, a till. */
+/** Things of every day with their real outline: a phone that is on, a bike lock, a motor, a till. */
 
-export const sleutel = teken('huissleutel', (p) => {
-  p.grond(236, 420, 190, 20, 0.22);
-  p.g('rotate(-34 240 240)', () => {
-    // The blade: milled groove, teeth of different depth
-    const blad = 'M196 212H424L446 226L452 238L438 250L426 262L414 250L402 262L390 256L378 268L364 254L350 266L336 256L322 270L306 256L292 262L280 254H196Z';
-    p.p(blad, '#5d666c', { t: 'translate(3 6)' });
-    p.v(blad, p.lin(0, 210, 0, 270, [0, '#f6f8f8'], [0.35, '#c5cdd1'], [0.7, '#9ea9af'], [1, '#737f86']), () => {
-      p.p('M190 226H430L440 232H190Z', '#6c777e').l('M190 233H440', '#ffffff', 1.8, { o: 0.9 }).p('M190 240H420L412 245H190Z', '#8b969c');
-    });
-    const kop = 'M96 164C118 148 152 146 172 160C186 170 190 186 200 196C212 204 214 262 200 270C190 280 186 298 170 308C150 320 116 318 96 304C70 286 56 262 56 234C56 206 70 182 96 164Z';
-    p.p(kop, '#4e575d', { t: 'translate(4 8)' });
-    p.p(`${kop}M100 212A22 22 0 1 0 100 256A22 22 0 1 0 100 212Z`, p.lin(80, 150, 180, 320, [0, '#ffffff'], [0.3, '#d2d9dc'], [0.6, '#a5b0b6'], [0.8, '#c4ccd0'], [1, '#7c878d']));
-    p.l('M104 176C122 164 146 162 160 172C174 184 180 198 190 206V262C180 270 174 286 158 296C142 304 118 302 104 292', '#717c83', 3, { o: 0.8 }).l('M106 179C124 167 146 165 158 175C172 187 178 201 187 209', '#ffffff', 2, { o: 0.9 });
-    p.text(152, 243, 21, 'VLT', '#6b767d', { t: 'rotate(90 152 236)' });
-    p.l('M78 234A22 22 0 0 1 100 212A22 22 0 0 1 122 234', '#4e575d', 4);
-  });
-  // Ring and a worn leather tag
-  p.l('M118 318C84 300 60 326 70 356C80 384 116 388 130 364C138 348 134 328 118 318Z', '#6d777d', 11).l('M118 318C84 300 60 326 70 356C80 384 116 388 130 364C138 348 134 328 118 318Z', '#e3e8ea', 5, { t: 'translate(-1.5 -1.5)' });
-  p.v('M92 372C104 362 118 362 128 370L170 414C176 424 168 446 156 456C142 466 122 466 112 458L76 404C74 392 82 380 92 372Z', p.lin(80, 370, 168, 460, [0, '#b8703a'], [0.5, '#8e4d22'], [1, '#5a2c10']), () => p.gloed(110, 396, 30, 16, '#e7aa74', 0.6, 'rotate(45 110 396)'));
-  p.l('M96 382C106 374 114 374 121 379L158 418C162 426 156 438 149 444C138 452 126 452 119 447L87 402C86 394 90 387 96 382Z', '#e9c79a', 2.2, { dash: '6 5' }).e(108, 384, 7, 6, '#2c1608');
-  p.l('M112 383C100 388 86 382 76 370', '#e3e8ea', 5);
-});
 
 const app = (p: Teken, x: number, y: number, c: string, d: string) => p.p(blok(x, y, 38, 38, 10), p.vol(c, x, y, x + 38, y + 38, 0.6)).p(d, '#ffffff', { t: `translate(${x + 19} ${y + 19})` });
 export const telefoon = teken('smartphone', (p) => {

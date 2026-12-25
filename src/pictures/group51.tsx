@@ -1,4 +1,4 @@
-import { sleutel } from './echt/alledag';
+import { sleutel } from './echt/sleutel';
 import { onbekende } from './echt/lijfdingen';
 import { horlogeArm } from './echt/horloge';
 import type { JSX, ReactNode } from 'react';

@@ -1,3 +1,5 @@
+
+import { klosmuur, profielmuur } from './echt/slotronde';
 import { kopSteen, strekSteen } from './echt/maten';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
@@ -126,27 +128,7 @@ export default {
   // down along the end), the orange string wound round its leg and pulled tight from it along the
   // front of the wall, level, to the far corner off the card: the line for the next course. Before,
   // the block alone, which read as a boot.
-  'w.klos': () => {
-    const P = view(64, 102);
-    const y = 60;
-    return (
-      <g>
-        <Ground cx={58} cy={103} rx={54} ry={4} />
-        {/* The wall: four courses, its end at the right */}
-        <Cube P={P} x0={-64} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
-        <path d={joints(P, -64, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
-        {/* The block: the foot on the wall's top, the leg down along its end */}
-        <Cube P={P} x0={-18} x1={0} y0={48} y1={66} z0={2} z1={20} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
-        <Cube P={P} x0={0} x1={17} y0={16} y1={66} z0={2} z1={20} front={PAL.wood} side={PAL.cardDark} top={PAL.card} />
-        {[26, 33, 40].map((t) => (
-          <g key={t}>{bar(P(-0.5, t, 2), P(17.5, t + 1, 2), 3.6, PAL.orange)}</g>
-        ))}
-        <Shine d={`M${P(4, 58, 2).join(' ')}L${P(4, 46, 2).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
-        {/* The string, tight and level along the front of the wall */}
-        {bar(P(1, y, 2), P(-70, y, 0), 3.6, PAL.orange)}
-      </g>
-    );
-  },
+  'w.klos': () => klosmuur(),
 
   // "de lagenmaatlat": the gauge rod (round 7, 5 December 2026) — a tall wooden lath held upright
   // against the front of a brick wall, its dark marks exactly level with the wall's bed joints, one
@@ -177,27 +159,7 @@ export default {
   // "het profiel": the corner profile — one tall blue post (a strong colour, so it stands out from the
   // wall) at the end of a low brick wall, a mark on the post at every joint of the wall, and the orange
   // mason's line tied to it at the next course, pulled along the wall.
-  'w.profiel': () => {
-    const P = view(76, 104);
-    const marks = Array.from({ length: 6 }, (_, i) => {
-      const y = 12 + i * 12;
-      return `M${P(0, y, 0).join(' ')}L${P(6, y, 0).join(' ')}`;
-    }).join('');
-    return (
-      <g>
-        <Ground cx={56} cy={105} rx={44} ry={4} />
-        {/* The low wall, four courses, its end against the post */}
-        <Cube P={P} x0={-60} x1={0} y0={0} y1={48} z0={0} z1={22} {...CLAY} />
-        <path d={joints(P, -60, 0, 4)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
-        {/* The post, much taller than the wall */}
-        <Cube P={P} x0={0} x1={12} y0={0} y1={84} z0={0} z1={12} front={PAL.sky} side={PAL.skyShade} top={PAL.ice} />
-        <path d={marks} stroke={PAL.navy} strokeWidth="2" strokeLinecap="round" />
-        {/* The mason's line tied to the post at the next course, pulled along the wall */}
-        {bar(P(-60, 54, 0), P(0, 54, 0), 2.4, PAL.orange)}
-        {bar(P(-1, 52, 0), P(-1, 57, 0), 3.4, PAL.orange)}
-      </g>
-    );
-  },
+  'w.profiel': () => profielmuur(),
 
   // "de kop": the header — one brick seen end-on, its long side going back into the picture: the short
   // end towards us is the kop, in a lighter tint and ringed in blue, and a blue arrow points straight at it.
