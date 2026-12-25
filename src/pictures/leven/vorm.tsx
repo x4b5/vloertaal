@@ -19,8 +19,8 @@ const wAt = (p: Profile, t: number) => {
 export const mix = (a: Pt, b: Pt, t: number): Pt => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
 export const dist = (a: Pt, b: Pt) => Math.hypot(b[0] - a[0], b[1] - a[1]);
 
-/** Points along the bend p-q-s: straight, round the joint, straight; t is 0 to 0.5 at the joint, 1 at the end. */
-export function line([p, q, s]: [Pt, Pt, Pt], soft = 0.34) {
+/** Points along the bend p-q-s: straight, round the joint (`soft`: rounder where the limb folds far), straight; t is 0 to 0.5 at the joint, 1 at the end. */
+export function line([p, q, s]: [Pt, Pt, Pt], soft = 0.25 + 0.14 * Math.min(1, Math.max(0, 0.4 - ((q[0] - p[0]) * (s[0] - q[0]) + (q[1] - p[1]) * (s[1] - q[1])) / ((dist(p, q) || 1) * (dist(q, s) || 1))))) {
   const a = mix(q, p, soft);
   const b = mix(q, s, soft);
   const out: { at: Pt; t: number }[] = [];
@@ -43,6 +43,9 @@ const curve = (pts: Pt[]) => {
 export function tube(joints: [Pt, Pt, Pt], w: Profile, { from = -1, to = 1, t0 = 0, t1 = 1, calf = 0, round = false }: { from?: number; to?: number; t0?: number; t1?: number; calf?: number; round?: boolean } = {}) {
   const pts = line(joints).filter(({ t }) => t >= t0 - 0.001 && t <= t1 + 0.001);
   const strip = from === -1 && to === 1 ? 0 : to === 1 ? 1 : -1;
+  // The bone of the elbow or the knee stands out a little on the outside of the bend
+  const [p, q, s] = joints;
+  const bocht = ((q[0] - p[0]) * (s[1] - q[1]) - (q[1] - p[1]) * (s[0] - q[0])) / ((dist(p, q) || 1) * (dist(q, s) || 1));
   const side = (k: number): Pt[] => pts.map(({ at, t }, i) => {
     const a = (pts[i - 1] ?? pts[i]).at;
     const b = (pts[i + 1] ?? pts[i]).at;
@@ -51,7 +54,7 @@ export function tube(joints: [Pt, Pt, Pt], w: Profile, { from = -1, to = 1, t0 =
     // A shade strip runs out to a point at its upper end
     const e = strip ? strip + (k - strip) * Math.min(1, (t - t0) / 0.22) : k;
     // Cloth and skin are never quite even: the edge gives a little along the way, each side its own
-    const off = ((e * wAt(w, t)) / 2) * (1 + 0.045 * Math.sin(t * 21 + k * 1.7)) + (k > 0 ? calf * Math.max(0, Math.sin((t - 0.5) * 2 * Math.PI)) : 0);
+    const off = ((e * wAt(w, t)) / 2) * (1 + 0.045 * Math.sin(t * 21 + k * 1.7)) + (k > 0 ? calf * Math.max(0, Math.sin((t - 0.5) * 2 * Math.PI)) : 0) - (k * bocht < 0 ? k * Math.abs(bocht) * -0.1 * wAt(w, 0.5) * Math.exp(-(((t - 0.5) / 0.07) ** 2)) : 0);
     return [at[0] + n[0] * off, at[1] + n[1] * off];
   });
   const L = side(to);
