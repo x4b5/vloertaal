@@ -1,9 +1,13 @@
+import { Arrow } from './kitMeer';
+import { meetlint } from './echt/werkplaats';
+import { balk } from './echt/werkplaats';
+import { rolmaat } from './echt/dagelijks';
 import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Pose } from './poses';
 import { ExclaimMark, Tick } from './kitMeer';
-import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { HardHat } from './gear';
 import { container } from './echt/heffen';
 
@@ -30,7 +34,6 @@ import { container } from './echt/heffen';
  *    "vallen" and no ice as "glad").
  */
 
-
 /** A piece of brick wall: `rows` courses of `rh` high, the joints in the shade colour. */
 function Bricks({ x, y, w, rows, rh = 10, bw = 16 }: { x: number; y: number; w: number; rows: number; rh?: number; bw?: number }) {
   const joints: string[] = [];
@@ -46,47 +49,12 @@ function Bricks({ x, y, w, rows, rh = 10, bw = 16 }: { x: number; y: number; w: 
   );
 }
 
-/** The yellow case of a tape measure, (x, y) its top-left corner, `s` its size. */
-function TapeCase({ x, y, s }: { x: number; y: number; s: number }) {
-  return (
-    <g>
-      <rect x={x + s * 0.56} y={y - s * 0.08} width={s * 0.3} height={s * 0.2} rx={s * 0.05} fill={PAL.slate} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[x + s * 1.1, y + s * 0.5, s * 0.3, s]}>
-        <rect x={x} y={y} width={s} height={s} rx={s * 0.22} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={x + s * 0.5} cy={y + s * 0.5} r={s * 0.28} fill={PAL.yellowShade} />
-      <circle cx={x + s * 0.5} cy={y + s * 0.5} r={s * 0.12} fill={PAL.slate} />
-    </g>
-  );
-}
-
-/** A strip of measuring tape from x0 to x1 (top at y), with short and long marks. */
-function Tape({ x0, x1, y, h = 12 }: { x0: number; x1: number; y: number; h?: number }) {
-  const marks: string[] = [];
-  for (let x = x0 + 6, i = 0; x < x1 - 3; x += 6, i += 1) marks.push(`M${x} ${y}V${y + (i % 2 ? h * 0.38 : h * 0.62)}`);
-  return (
-    <g>
-      <rect x={x0} y={y} width={x1 - x0} height={h} fill={PAL.yellowShine} />
-      <rect x={x0} y={y + h - 2.4} width={x1 - x0} height="2.4" fill={PAL.yellowLight} />
-      <path d={marks.join('')} stroke={PAL.ink} strokeWidth="1.8" />
-    </g>
-  );
-}
-
-
 export default {
   // "de rolmaat": the tape measure — a square yellow case, the tape pulled out to the right with
   // its marks and a metal hook at the end.
   'w.rolmaat': () => (
     <g>
-      <Ground cx={58} cy={104} rx={48} ry={4} />
-      {/* On the intro card the tape comes out of the case (it slides out from under it) */}
-      <Move kind="from" dx={-40}>
-        <Tape x0={56} x1={106} y={82} h={15} />
-        <rect x="104" y="78" width="5.5" height="24" rx="1.5" fill={PAL.slate} />
-      </Move>
-      <TapeCase x={12} y={42} s={58} />
-      <Shine d="M21 62Q23 53 33 50" color={PAL.yellowShine} width={4.5} opacity={0.85} />
+      {rolmaat()}
     </g>
   ),
 
@@ -99,23 +67,13 @@ export default {
   // the tape runs out of it along the plank.
   'w.meten': () => (
     <g>
-      <Ground cx={58} cy={104} rx={50} ry={4} />
-      {/* The double arrow */}
-      <path d="M22 30H78" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" />
-      <path d="M24 20L12 30L24 40ZM76 20L88 30L76 40Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" strokeLinejoin="round" />
-      {/* The plank */}
-      <rect x="10" y="70" width="98" height="30" rx="2" fill={PAL.card} />
-      <rect x="10" y="90" width="98" height="10" rx="2" fill={PAL.cardShade} />
-      <path d="M18 78H52M64 83H98" stroke={PAL.cardShade} strokeWidth="1.8" strokeLinecap="round" />
-      {/* The tape, hooked over the end */}
-      <Move kind="grow" grow={0.4}>
-        <Tape x0={11} x1={78} y={59} h={11} />
+      {balk()}
+      <Move kind="grow" grow={0.5}>
+        <Arrow from={[70, 41.700]} to={[34, 34]} color={PAL.sky} width={6} head={12} />
+        <Arrow from={[70, 41.700]} to={[110, 50]} color={PAL.sky} width={6} head={12} />
       </Move>
-      <rect x="8" y="57" width="4.5" height="19" rx="1.5" fill={PAL.slate} />
-      <Move kind="slow" dx={-40}>
-        <TapeCase x={70} y={42} s={30} />
-        {/* The flat hand on the case, palm down (5 December 2026, pose "side"), the arm from the right */}
-        <Hand pose="side" x={114} y={46} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      <Move kind="from" dx={24} dy={6}>
+        {meetlint()}
       </Move>
     </g>
   ),

@@ -1,3 +1,9 @@
+import { schuifmaat } from './echt/werkplaats';
+import { passenVoor } from './echt/werkplaats';
+import { passenStuk } from './echt/werkplaats';
+import { passenBlok } from './echt/werkplaats';
+import { meetlintHoog } from './echt/werkplaats';
+import { staalblok } from './echt/werkplaats';
 import { Rook } from './echt/rook';
 import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
@@ -67,49 +73,17 @@ export default {
   // dimension line above gives the whole length.
   'w.maat': () => (
     <g>
-      <Ground cx={60} cy={104} rx={50} ry={4} />
-      <Shade color={PAL.slate} opacity={0.5} at={[108, 90, 20, 30]}>
-        <rect x="22" y="70" width="84" height="32" rx="2" fill={PAL.steel} />
-      </Shade>
-      <Shine d="M28 96H52" width={2.6} opacity={0.5} />
-      {/* The tape along the top of the part */}
-      <rect x="20" y="64" width="88" height="8" rx="1" fill={PAL.yellow} />
-      <path d="M30 64V68M40 64V70M50 64V68M60 64V70M70 64V68M80 64V70M90 64V68M100 64V70" stroke={PAL.ink} strokeWidth="1.4" />
-      <rect x="104" y="62" width="4" height="12" rx="1" fill={PAL.steelDark} />
-      {/* The case */}
-      <rect x="6" y="52" width="24" height="26" rx="3" fill={PAL.yellowShade} />
-      <rect x="6" y="52" width="22" height="24" rx="3" fill={PAL.yellow} />
-      <circle cx="17" cy="64" r="6" fill={PAL.slate} />
-      {/* The measure: a red mark and the dimension line */}
-      <path d="M106 58V80" stroke={PAL.red} strokeWidth="3" strokeLinecap="round" />
-      <path d="M22 48V30M106 48V30" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      <Dim from={[24, 38]} to={[104, 38]} color={PAL.sky} width={6} head={12} />
+      {staalblok()}
+      {meetlintHoog()}
+      <Dim from={[32, 34]} to={[111, 50]} color={PAL.sky} width={6} head={12} />
     </g>
   ),
 
   // "de schuifmaat": the caliper — a steel beam with marks, a fixed jaw and a sliding dark-blue jaw;
   // a small blue disc sits between the jaws.
   'w.schuifmaat': () => (
-    <g transform="translate(0 4)">
-      {/* The part that is measured */}
-      <Shade color={PAL.blueShade} opacity={1} at={[52, 72, 10, 22]}>
-        <circle cx="37.5" cy="70" r="13.5" fill={PAL.blue} />
-      </Shade>
-      <Shine d="M29 66Q30 60 36 59.5" width={2.6} opacity={0.6} />
-      {/* The fixed jaw and the beam */}
-      <path d="M10 32H24V90L15 80V48H10Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M14 32V20L23 32Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="10" y="32" width="100" height="15" rx="2" fill={PAL.mist} />
-      <rect x="10" y="42" width="100" height="5" rx="2" fill={PAL.steel} />
-      <path d="M30 33V39M38 33V37M46 33V39M86 33V39M94 33V37M102 33V39" stroke={PAL.slate} strokeWidth="1.8" strokeLinecap="round" />
-      {/* The sliding jaw: on the intro card it slides in and closes on the disc */}
-      <Move kind="from" dx={30}>
-        <path d="M51 46H61V80L51 90Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M52 30V20L60 30Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="2" strokeLinejoin="round" />
-        <rect x="50" y="28" width="30" height="23" rx="3" fill={PAL.navy} />
-        <rect x="57" y="34" width="17" height="7" rx="1.5" fill={PAL.mist} />
-        <circle cx="73" cy="54" r="5" fill={PAL.navyShade} />
-      </Move>
+    <g>
+      {schuifmaat()}
     </g>
   ),
 
@@ -118,19 +92,14 @@ export default {
   // Once and slowly (it fits in: it happens once).
   'w.passen': () => (
     <g>
-      <Ground cx={60} cy={104} rx={46} ry={4} />
-      <Shade color={PAL.slate} opacity={0.5} at={[106, 80, 22, 40]}>
-        <path d="M16 62H42V88H78V62H104V102H16Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="3" strokeLinejoin="round" />
-      </Shade>
+      {passenBlok()}
       <Move kind="from" dy={-26} once>
-        <Shade color={PAL.yellowShade} opacity={1} at={[82, 62, 12, 40]}>
-          <rect x="44" y="40" width="32" height="40" rx="3" fill={PAL.yellow} />
-        </Shade>
-        <Shine d="M49 46V60" color={PAL.yellowShine} width={3} opacity={0.8} />
+        {passenStuk()}
       </Move>
-      <Arrow from={[60, 10]} to={[60, 34]} color={PAL.sky} width={7} head={11} />
+      {passenVoor()}
+      <Arrow from={[60, 6]} to={[60, 26]} color={PAL.sky} width={7} head={11} />
       <Move kind="show">
-        <Tick x={94} y={30} r={14} />
+        <Tick x={99} y={24} r={14} />
       </Move>
     </g>
   ),

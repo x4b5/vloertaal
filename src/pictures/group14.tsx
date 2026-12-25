@@ -1,3 +1,5 @@
+import { belhendel } from './echt/werkplaats';
+import { stuur } from './echt/werkplaats';
 import { slot } from './echt/alledag';
 import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
@@ -529,30 +531,15 @@ export default {
   // On the intro card: the thumb flicks the lever over, then the ringing lines appear.
   'w.bel': () => (
     <g>
-      {/* Front of the bike: head tube, fork and the top of the front wheel */}
-      <path d="M8 120A26 26 0 0 1 60 120" fill="none" stroke={PAL.slate} strokeWidth="6" />
-      <path d="M4 116A30 30 0 0 1 64 116" fill="none" stroke={PAL.blueShade} strokeWidth="3" />
-      <path d="M34 84V112" stroke={PAL.blue} strokeWidth="7" strokeLinecap="round" />
-      {/* Handlebar and grip */}
-      <path d="M4 88Q30 80 70 82" fill="none" stroke={PAL.steel} strokeWidth="8" strokeLinecap="round" />
-      <path d="M70 82H112" stroke={PAL.ink} strokeWidth="14" strokeLinecap="round" />
-      {/* Bell, clamped on the bar */}
-      <rect x="44" y="72" width="14" height="14" rx="3" fill={PAL.slate} />
-      <ellipse cx="51" cy="68" rx="28" ry="6.6" fill={PAL.skyShade} />
-      <Shade color={PAL.skyShade} opacity={1} at={[82, 50, 12, 28]}>
-        <path d="M23 66Q23 34 51 34Q79 34 79 66Q79 70 51 70Q23 70 23 66Z" fill={PAL.sky} />
-      </Shade>
-      <circle cx="51" cy="33" r="4.6" fill={PAL.slate} />
-      <Shine d="M31 58Q33 45 44 40" width={4.4} opacity={0.75} />
+      {stuur()}
       {/* Lever, under the thumb */}
-      <Move kind="turn" turn={40} at={[56, 74]}>
-        <path d="M56 74L76 72" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
+      <Move kind="turn" turn={-14} at={[53, 76]}>
+        {belhendel()}
       </Move>
-      {/* Rider's fist round the grip (5 December 2026, pose "grip"), the thumb towards the lever */}
-      <Hand pose="grip" x={88} y={94} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} mirror />
+      <Hand pose="grip" x={101} y={96} scale={0.8} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} mirror />
       {/* Ringing */}
       <Move kind="show">
-        <path d="M14 46Q8 36 14 26M24 32Q22 20 32 14M76 14Q86 18 88 30" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
+        <path d="M10 44Q8 30 16 20M22 14Q28 8 36 8M80 14Q92 24 94 40" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
       </Move>
     </g>
   ),

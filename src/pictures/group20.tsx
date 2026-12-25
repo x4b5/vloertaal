@@ -1,3 +1,4 @@
+import { kanLiter } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
 import { cent } from './echt/klein';
 import type { JSX } from 'react';
@@ -252,21 +253,7 @@ export default {
   // "de liter": the litre — a see-through measuring jug, filled with water up to its top line.
   'w.liter': () => (
     <g>
-      <Ground cx={56} cy={106} rx={32} ry={4} />
-      {/* handle */}
-      <path d="M82 36H92Q100 36 100 46V70Q100 80 90 80H84" fill="none" stroke={PAL.mist} strokeWidth="7" strokeLinecap="round" />
-      {/* jug */}
-      <Shade color={PAL.paperShade} opacity={1} at={[90, 70, 10, 40]}>
-        <path d="M26 22H84L80 102Q80 106 76 106H34Q30 106 30 102L28 34Q22 30 20 24Z" fill="#e3f5ff" />
-      </Shade>
-      {/* water, up to the top line */}
-      <path d="M29.5 44H83L80 102Q80 106 76 106H34Q30 106 30 102Z" fill={PAL.blueLight} />
-      <path d="M72 44H83L80 102Q80 106 76 106H72Z" fill={PAL.blue} opacity=".55" />
-      <path d="M30 44H83" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-      {/* the scale on the side */}
-      <path d="M36 44H48M36 59H43M36 74H48M36 89H43" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-      <path d="M36 30H48" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M33 50V86" width={3} opacity={0.5} />
+      {kanLiter()}
     </g>
   ),
 

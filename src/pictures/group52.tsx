@@ -1,3 +1,7 @@
+import { tapStraal } from './echt/werkplaats';
+import { kanHalf } from './echt/werkplaats';
+import { kraantje } from './echt/werkplaats';
+import { kanVol } from './echt/werkplaats';
 import { deurKier } from './echt/ruimtes';
 import { deurOpen } from './echt/ruimtes';
 import { deuropening } from './echt/ruimtes';
@@ -60,31 +64,6 @@ function Table({ y = 94 }: { y?: number }) {
       <rect x="6" y={y + 6} width="108" height="5" rx="1.2" fill={PAL.cardDark} />
       <rect x="6" y={y} width="108" height="8" rx="1.4" fill={PAL.wood} />
       <path d={`M10 ${y + 2.4}H70`} stroke={PAL.card} strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A clear jug standing on the floor (x 30-86, y 46-104), water up to `level` (a y). */
-function Jug({ level, rise }: { level: number; rise?: boolean }) {
-  return (
-    <g>
-      <Ground cx={58} cy={105} rx={34} ry={4} />
-      {/* The ear */}
-      <path d="M84 60H96Q102 60 102 66V82Q102 88 96 88H84" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" />
-      <Shade color={PAL.steel} opacity={0.5} at={[90, 76, 10, 40]}>
-        <path d="M28 46H88L84 99Q84 104 78 104H38Q32 104 32 99Z" fill={PAL.mist} />
-      </Shade>
-      <path d={`M33.6 52H82.4L79.4 97Q79.2 99.500 77 99.500H39Q36.800 99.500 36.600 97Z`} fill={PAL.white} />
-      {(() => {
-        const water = (
-          <g>
-            <path d={`M${33.6 + (level - 52) * 0.067} ${level}H${82.4 - (level - 52) * 0.067}L79.400 97Q79.200 99.500 77 99.500H39Q36.800 99.500 36.600 97Z`} fill={PAL.sky} />
-            <rect x={35 + (level - 52) * 0.067} y={level} width={46 - (level - 52) * 0.134} height="4" rx="2" fill={PAL.ice} />
-          </g>
-        );
-        return rise ? <Move kind="sag" grow={0.25}>{water}</Move> : water;
-      })()}
-      <Shine d="M40 60V90" width={3} opacity={0.6} />
     </g>
   );
 }
@@ -355,12 +334,12 @@ export default {
   // intro card the water rises in the jug.
   'w.vullen': () => (
     <g>
-      <Jug level={76} rise />
-      <rect x="54" y="30" width="8" height="48" rx="4" fill={PAL.ice} />
-      <path d="M8 18H50Q58 18 58 26V30" fill="none" stroke={PAL.steel} strokeWidth="10" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x="24" y="4" width="20" height="7" rx="3.500" fill={PAL.red} />
-      <rect x="31" y="9" width="6" height="7" fill={PAL.slate} />
-      <Arrow from={[110, 98]} to={[110, 60]} color={PAL.sky} width={7} head={12} />
+      <g transform="translate(0 8)">
+        {kraantje()}
+        <g transform="translate(14 36) scale(.68)">{kanHalf()}</g>
+        <g transform="translate(0 0)">{tapStraal()}</g>
+      </g>
+      <Arrow from={[109, 98]} to={[109, 60]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 
@@ -429,8 +408,7 @@ export default {
   // "vol": full — the jug of "vullen": the water is at the brim, the tap is gone.
   'w.vol': () => (
     <g>
-      <Jug level={54} />
-      <path d="M22 40L28 46M58 30V38M94 40L88 46" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
+      {kanVol()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

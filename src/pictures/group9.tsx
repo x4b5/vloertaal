@@ -1,3 +1,5 @@
+import { fietslamp } from './echt/werkplaats';
+import { lichtbundel } from './echt/werkplaats';
 import { keuken } from './echt/plekken';
 import { snijden } from './echt/snijden';
 import { Capuchon } from './leven/vreemde';
@@ -171,28 +173,10 @@ export default {
   // Once and slowly (a lamp goes on: it happens once).
   'w.licht': () => (
     <g>
-      <Ground cx={38} cy={106} rx={26} ry={4} />
-      {/* Beam */}
       <Move kind="show" once>
-        <path d="M58 40L112 14V80Z" fill={PAL.yellowLight} opacity=".55" />
-        <path d="M58 40L112 30V58Z" fill={PAL.yellowShine} opacity=".9" />
+        {lichtbundel()}
       </Move>
-      {/* Front wheel and fork */}
-      <circle cx="38" cy="80" r="24" fill="none" stroke={PAL.ink} strokeWidth="6" />
-      <circle cx="38" cy="80" r="17" fill="none" stroke={PAL.mist} strokeWidth="1.6" />
-      <circle cx="38" cy="80" r="3.6" fill={PAL.steel} />
-      <path d="M38 80L48 34" stroke={PAL.blue} strokeWidth="6" strokeLinecap="round" />
-      <path d="M48 34L50 22" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M36 22H60" stroke={PAL.steel} strokeWidth="5" strokeLinecap="round" />
-      <path d="M22 24L34 22" stroke={PAL.ink} strokeWidth="7" strokeLinecap="round" />
-      {/* Lamp */}
-      <rect x="40" y="31" width="20" height="17" rx="5" fill={PAL.slate} />
-      <ellipse cx="59" cy="39.5" rx="4" ry="8" fill={PAL.yellow} />
-      <ellipse cx="59" cy="39.5" rx="2" ry="4.6" fill={PAL.white} />
-      <Shine d="M44 35H52" width={2.4} opacity={0.5} />
-      <Move kind="show">
-        <Motion x={90} y={44} dir={0} spread={60} n={3} len={8} gap={16} color={PAL.yellowShade} width={3.6} />
-      </Move>
+      {fietslamp()}
     </g>
   ),
 
