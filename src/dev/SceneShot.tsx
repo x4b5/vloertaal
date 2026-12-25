@@ -28,7 +28,7 @@ export function SceneShot({ lang, gender, q }: { lang: string | null; gender?: G
   if (state === 'topic' && unit) {
     const completed = Object.fromEntries(unit.lessons.map((x) => [x.id, { best: 1, times: 1 }]));
     const progress: Progress = { ...emptyProgress, onboarded: true, completed };
-    return <TopicPage unit={unit} progress={progress} lang={l} onBack={() => {}} onStart={() => {}} onPocket={() => {}} onScene={() => {}} />;
+    return <TopicPage unit={unit} progress={progress} lang={l} onBack={() => {}} onStart={() => {}} onScene={() => {}} />;
   }
   const url = sceneUrl(index ?? null, id, l?.gender);
   if (!url) return null;

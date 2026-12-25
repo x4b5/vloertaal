@@ -3811,7 +3811,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .unit-tool-label .bi-help { --help-size: 0.72rem; font-weight: 400; }
 .offline-saving, .offline-saved { flex: 1.5 1 0; }
 .unit-tool-label { hyphens: auto; overflow-wrap: anywhere; }
-.pocket-open:not(.cert-pocket) { flex: 1 1 0; padding-inline: 10px; }
 /* Saving: the chip fills with kraft from the start side, like tape being pulled. */
 .offline-saving { border-color: var(--kraft); }
 /* Saved: a calm green tick in a tray, the size, and a small cross to remove it again. */
@@ -4319,12 +4318,32 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .cert-list .theme-head:first-child { margin-top: 0; }
 .topics-screen .topics { padding-bottom: calc(110px + env(safe-area-inset-bottom)); }
 
-/* A topic page: the sign, the pocket card and the certificate side by side, then the lessons. */
+/* A topic page: the sign, its tools (start again, certificate), then the lessons. */
 .topic-page { padding-top: 8px; }
 .topic-tools { display: flex; flex-wrap: wrap; align-items: stretch; gap: 8px; margin: 12px 0 2px; }
-.topic-tools .pocket-open { flex: 1 1 140px; }
 .topic-tools .cert-badge { flex: 1 1 140px; justify-content: center; min-height: 48px; }
 .topic-page .full-only-note { margin-top: 12px; }
+/* A low sign, the next lesson over the full width (its number in the card) and the other lessons
+   folded, as on the home; then the row to the other topics (the owner, 25 December 2026). */
+.topic-sign .rb-pic { width: 50px; height: 50px; margin-top: -10px; }
+.topic-sign .scene-back { min-height: 54px; }
+.topic-next { padding: 12px 0 0; }
+.topic-next::before { display: none; }
+.topic-next .bay { display: block; }
+.topic-next .bay-marker { display: none; }
+.topic-page .rb-more { margin-top: 14px; }
+.topic-all {
+  display: flex; align-items: center; gap: 12px; width: 100%; min-height: 60px; margin-top: 10px; padding: 8px 14px;
+  background: var(--card); border: 2px solid var(--line); border-radius: var(--radius); color: var(--ink);
+  font: inherit; font-size: 1.05rem; font-weight: 600; text-align: start; cursor: pointer;
+}
+@media (hover: hover) { .topic-all:hover { border-color: var(--ink-3); } }
+.topic-all-pics { flex: none; display: flex; gap: 4px; }
+.topic-all-pics > * { width: 36px; height: 36px; }
+.topic-all-text { flex: 1; min-width: 0; }
+.topic-all-go { flex: none; color: var(--ink-3); }
+[dir='rtl'] .topic-all-go { transform: scaleX(-1); }
+@media (max-width: 340px) { .topic-all-pics > :nth-child(3) { display: none; } }
 .topic-screen .rb-all-head h1 { min-width: 0; }
 .topic-screen .rb-all-head h1 .bi { overflow-wrap: anywhere; }
 
