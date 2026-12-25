@@ -1,3 +1,4 @@
+import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -151,20 +152,13 @@ export default {
   // On the intro card: the finger comes to the bell button, then the ringing lines appear.
   'w.aanbellen': () => (
     <g>
-      <rect x="22" y="10" width="44" height="98" rx="3" fill={PAL.mist} />
-      <rect x="26" y="10" width="40" height="98" fill={PAL.navy} opacity=".18" />
-      {/* Bell plate with its button */}
-      <rect x="66" y="24" width="30" height="46" rx="8" fill={PAL.steel} transform="translate(0 3)" />
-      <rect x="66" y="24" width="30" height="46" rx="8" fill={PAL.paper} />
-      <circle cx="81" cy="40" r="9" fill={PAL.yellowShade} />
-      <circle cx="81" cy="39" r="8" fill={PAL.yellow} />
-      <rect x="72" y="56" width="18" height="6" rx="2" fill={PAL.line} />
+      {belwand()}
       <Move kind="show">
         <Motion x={81} y={39} dir={-60} spread={60} n={3} len={8} gap={14} color={PAL.sky} width={3.4} />
       </Move>
       <Move kind="from" dx={14} dy={18}>
         {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
-        <Hand pose="press" x={88.1} y={87.7} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
+        <Hand pose="press" x={80.6} y={84.2} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
       </Move>
     </g>
   ),

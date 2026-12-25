@@ -1,3 +1,5 @@
+import { gordijn } from './echt/ruimtes';
+import { openRaam } from './echt/ruimtes';
 import { Rook } from './echt/rook';
 import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
@@ -364,19 +366,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // On the intro card the air streams in through the open window.
   'w.luchten': () => (
     <g>
-      {/* Wall opening with the outside sky */}
-      <rect x="12" y="14" width="64" height="86" rx="6" fill={PAL.paperShade} />
-      <rect x="18" y="20" width="52" height="74" rx="3" fill="#e3f5ff" />
-      <circle cx="54" cy="36" r="8" fill={PAL.yellow} opacity=".9" />
-      {/* Fixed left pane */}
-      <rect x="18" y="20" width="26" height="74" rx="3" fill={PAL.white} />
-      <rect x="22" y="24" width="18" height="66" rx="2" fill={PAL.ice} />
-      <Shine d="M26 30L26 46" opacity={0.7} />
-      {/* Right pane swung open towards the viewer */}
-      <path d="M70 20L92 12V104L70 94Z" fill={PAL.white} />
-      <path d="M74 26L88 21V95L74 89Z" fill={PAL.ice} />
-      <path d="M90 13V103" stroke={PAL.paperShade} strokeWidth="3" />
-      <rect x="64" y="54" width="4" height="10" rx="2" fill={PAL.steel} />
+      {openRaam()}
+      <Move kind="sag" grow={-0.12}>{gordijn()}</Move>
       {/* Fresh air flowing in */}
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.sky} strokeWidth="4.5" strokeLinecap="round">

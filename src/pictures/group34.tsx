@@ -1,3 +1,4 @@
+import { eenPinda } from './echt/thuis';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, CurveArrow, ExclaimMark } from './kitMeer';
@@ -175,17 +176,7 @@ export default {
   // "de allergie": the allergy — a peanut with a red warning badge: some food can make you ill.
   'w.allergie': () => (
     <g>
-      <Ground cx={52} cy={104} rx={30} ry={4} />
-      <g transform="rotate(-28 52 72)">
-        <Shade color={PAL.cardShade} opacity={1} at={[78, 72, 12, 30]}>
-          <g fill={PAL.card}>
-            <ellipse cx="52" cy="52" rx="19" ry="23" />
-            <ellipse cx="52" cy="90" rx="19" ry="23" />
-            <rect x="40" y="56" width="24" height="30" />
-          </g>
-        </Shade>
-        <path d="M44 42Q52 46 60 42M44 98Q52 102 60 98M42 70Q52 74 62 70" fill="none" stroke={PAL.cardShade} strokeWidth="2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(-6 0)">{eenPinda()}</g>
       <circle cx="90" cy="34" r="20" fill={PAL.redShade} />
       <circle cx="90" cy="31" r="20" fill={PAL.red} />
       <ExclaimMark x={90} y={31} size={26} color={PAL.white} />

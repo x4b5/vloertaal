@@ -1,3 +1,4 @@
+import { eenPinda } from './echt/thuis';
 import { aktetas } from './echt/stoffen';
 import type { JSX, ReactNode } from 'react';
 import group25 from './group25';
@@ -148,21 +149,7 @@ export default {
   // 🥜 "de allergie" (the peanut, ask in the kitchen): a peanut in its shell, and a red warning.
   'e.pinda': () => (
     <g>
-      <Ground cx={56} cy={104} rx={34} ry={4.5} />
-      <g transform="rotate(-38 56 64)">
-        <Shade color={PAL.cardShade} opacity={1} at={[84, 64, 16, 50]}>
-          <g fill={PAL.card}>
-            <ellipse cx="56" cy="40" rx="21" ry="24" />
-            <ellipse cx="56" cy="88" rx="22" ry="25" />
-            <rect x="40" y="52" width="32" height="24" />
-          </g>
-        </Shade>
-        {/* The waist and the shell's net */}
-        <path d="M36 64Q56 70 76 64" fill="none" stroke={PAL.cardShade} strokeWidth="4" strokeLinecap="round" />
-        <path d="M44 30V50M56 24V52M68 30V50M44 80V100M56 76V106M68 80V100" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <path d="M40 40H72M38 90H74" stroke={PAL.cardDark} strokeWidth="1.8" strokeLinecap="round" opacity=".7" />
-        <Shine d="M40 30Q42 22 50 19" width={3.4} opacity={0.5} />
-      </g>
+      <g transform="translate(-6 0)">{eenPinda()}</g>
       {/* Careful: allergy */}
       <circle cx="94" cy="30" r="15" fill={PAL.redShade} />
       <circle cx="94" cy="28" r="15" fill={PAL.red} />

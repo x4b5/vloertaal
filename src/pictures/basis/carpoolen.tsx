@@ -1,15 +1,8 @@
-import { Kop } from '../leven/kop';
+import { Inzittend } from '../basis/inzittend';
+import { Ground } from '../kit';
+import { Auto } from '../echt/voertuigen';
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
-
-/** One of the four, with their own face, behind the car window (the chin at the window's edge). */
-const TOP = { amina: PAL.green, henk: PAL.navy, jada: PAL.yellow, bram: PAL.orange };
-const head = (who: 'amina' | 'bram' | 'henk' | 'jada', x: number) => (
-  <g transform={`translate(${x} 58) scale(.29) translate(-60 -92)`}>
-    <path d="M34 98Q36 80 52 78H68Q84 80 86 98Z" fill={TOP[who]} />
-    <Kop who={who} expr="pleased" gaze={[0.6, 0]} bare />
-  </g>
-);
+import { Move, PAL } from '../kit';
 
 export default {
   // "carpoolen": to carpool (drive to work together in one car) — one small blue car, full: four
@@ -17,32 +10,13 @@ export default {
   // drives in from the left and stops (once, slowly: a vehicle comes in).
   'w.carpoolen': () => (
     <g strokeLinejoin="round">
-      {/* The road */}
-      <rect x="6" y="96" width="108" height="12" rx="4" fill={PAL.slate} />
-      <path d="M14 102H28M42 102H56M70 102H84M98 102H108" stroke={PAL.paperShade} strokeWidth="2.4" strokeLinecap="round" />
+      <Ground cx={60} cy={95} rx={52} ry={6} />
       <Move kind="slow" dx={-44} once>
-        {/* The body */}
-        <Shade color={PAL.blueShade} opacity={1} at={[112, 72, 20, 40]}>
-          <path d="M10 86V60Q10 50 18 45L28 37Q32 34 38 34H70Q76 34 80 38L94 54L104 57Q110 59 110 66V86Q110 90 106 90H14Q10 90 10 86Z" fill={PAL.blue} />
-        </Shade>
-        {/* The windows and the four colleagues */}
-        <path d="M18 56V50Q18 46 21 44L30 39H51V56Z" fill={PAL.ice} />
-        <path d="M55 39H70Q73 39 75 41L88 56H55Z" fill={PAL.ice} />
-        {head('amina', 29)}
-        {head('henk', 43.4)}
-        {head('jada', 62)}
-        {head('bram', 76)}
-        <rect x="10" y="56" width="98" height="3" fill={PAL.blueShade} opacity=".5" />
-        <path d="M53 58V84" stroke={PAL.blueShade} strokeWidth="1.8" strokeLinecap="round" />
-        <rect x="58" y="62" width="8" height="3" rx="1.5" fill={PAL.blueShade} />
-        <rect x="102" y="61" width="8" height="6" rx="2.5" fill={PAL.yellowLight} />
-        <rect x="10" y="60" width="5" height="9" rx="2" fill={PAL.red} />
-        <Shine d="M22 44L30 37.5" width={3} opacity={0.7} />
-        {/* The wheels */}
-        <circle cx="30" cy="90" r="11" fill={PAL.slateDark} />
-        <circle cx="30" cy="90" r="4.6" fill={PAL.steel} />
-        <circle cx="88" cy="90" r="11" fill={PAL.slateDark} />
-        <circle cx="88" cy="90" r="4.6" fill={PAL.steel} />
+        <Auto kleur={PAL.blue} x={60} y={102} s={1.02} />
+        <Inzittend who="amina" raam="M19.0 61.2L25.2 55.2L39.8 55.0L37.2 62.8Z" x={27.8} y={62.8} s={0.115} />
+        <Inzittend who="henk" raam="M19.0 61.2L25.2 55.2L39.8 55.0L37.2 62.8Z" x={35.0} y={63.2} s={0.105} />
+        <Inzittend who="jada" raam="M39.6 63.2L42.2 55.4L46.8 55.6L51.2 57.0L55.6 65.1Z" x={45.2} y={64.0} s={0.115} />
+        <Inzittend who="bram" raam="M55.9 56.0L72.2 53.0L86.5 60.9L63.5 65.2Z" x={68.8} y={62.8} s={0.115} />
       </Move>
     </g>
   ),

@@ -1,3 +1,4 @@
+import { noodstop } from './echt/thuis';
 import { kraan, last, lopendeband, productie } from './echt/werkvloer';
 import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
@@ -201,27 +202,7 @@ export default {
   // "de noodstop": the emergency stop — a big red mushroom button on a yellow box.
   // On the intro card the red cap is pushed down into place.
   // On the intro card it plays once and slowly (it happens once: the button is pushed in once).
-  'w.noodstop': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={44} ry={4.5} />
-      {/* Box: top face and front */}
-      <path d="M22 66L32 54H88L98 66Z" fill={PAL.yellowLight} stroke={PAL.yellowLight} strokeWidth="3" />
-      <Shade color={PAL.yellowShade} opacity={1} at={[104, 86, 14, 30]}>
-        <rect x="20" y="64" width="80" height="38" rx="5" fill={PAL.yellow} />
-      </Shade>
-      <path d="M26 69H80" stroke={PAL.yellowShine} strokeWidth="2.4" strokeLinecap="round" opacity=".9" />
-      {/* Collar and stem */}
-      <ellipse cx="60" cy="60" rx="22" ry="6" fill={PAL.slate} />
-      <Move kind="fast" dy={-15} once>
-        <rect x="49" y="44" width="22" height="16" fill={PAL.redShade} />
-        {/* Mushroom cap */}
-        <Shade color={PAL.redShade} opacity={1} at={[96, 36, 16, 24]}>
-          <path d="M24 44Q24 16 60 16Q96 16 96 44Q96 50 60 50Q24 50 24 44Z" fill={PAL.red} />
-        </Shade>
-        <Shine d="M34 34Q38 24 52 21" width={4.5} opacity={0.55} />
-      </Move>
-    </g>
-  ),
+  'w.noodstop': noodstop,
 
   // "inpakken": to pack — two hands lower a blue product into an open cardboard box. On the
   // intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the hands lower it in from above.

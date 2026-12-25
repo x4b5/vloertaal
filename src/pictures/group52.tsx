@@ -1,3 +1,6 @@
+import { deurKier } from './echt/ruimtes';
+import { deurOpen } from './echt/ruimtes';
+import { deuropening } from './echt/ruimtes';
 import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
 import { HandRug } from './handrug';
@@ -82,17 +85,6 @@ function Jug({ level, rise }: { level: number; rise?: boolean }) {
         return rise ? <Move kind="sag" grow={0.25}>{water}</Move> : water;
       })()}
       <Shine d="M40 60V90" width={3} opacity={0.6} />
-    </g>
-  );
-}
-
-/** A door post with a bright doorway (x 44-102, y 34-106), for the door of "opendoen" and "dichtdoen". */
-function Doorway() {
-  return (
-    <g>
-      <Ground cx={66} cy={106} rx={46} ry={3.5} />
-      <rect x="44" y="34" width="58" height="72" rx="3" fill={PAL.slate} />
-      <rect x="50" y="40" width="46" height="66" fill={PAL.yellowShine} />
     </g>
   );
 }
@@ -244,16 +236,8 @@ export default {
   // Once and slowly (a door opens: it happens once).
   'w.opendoen': () => (
     <g>
-      <Doorway />
-      <g transform="translate(100 0) scale(-1 1)">
-        <Move kind="grow" grow={-1.25} once>
-          <g transform="translate(100 0) scale(-1 1)">
-            <path d="M50 40L20 30V114L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
-            <path d="M26 32L20 30V114L26 112.400Z" fill={PAL.greenShade} />
-            <rect x="24" y="68" width="22" height="6" rx="1.2" fill={PAL.yellow} />
-          </g>
-        </Move>
-      </g>
+      {deuropening()}
+      <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
       {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
       <Hand pose="grip" x={35} y={81.8} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} arm={52} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
@@ -266,12 +250,8 @@ export default {
   // Once and slowly (a door closes: it happens once).
   'w.dichtdoen': () => (
     <g>
-      <Doorway />
-      <Move kind="grow" grow={-0.8} once>
-        <path d="M50 40L88 36V110L50 106Z" fill={PAL.green} stroke={PAL.green} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M80 36.800L88 36V110L80 109.200Z" fill={PAL.greenShade} />
-        <rect x="68" y="66" width="12" height="6" rx="1.2" fill={PAL.yellow} />
-      </Move>
+      {deuropening()}
+      <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
       {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
       <HandRug x={62} y={110} rotate={-6} scale={0.76} skin={SKIN.amina} sleeve={GREEN} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
@@ -419,7 +399,6 @@ export default {
       <Arrow from={[102, 22]} to={[102, 60]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
-
 
   // "schoonmaken": to clean — a hand wipes a worktop with a yellow sponge: clean and shining
   // where it has been, spots where it has not. On the intro card the sponge wipes from the left
