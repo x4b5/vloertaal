@@ -1,3 +1,4 @@
+import { haarnet } from './echt/lijfdingen';
 import { flesBlauw, flesGeel } from './echt/gieten';
 import { deurNaarBuiten } from './echt/laatste';
 import { dompelkraan } from './echt/spulletjes';
@@ -398,14 +399,7 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Bust who="henk" x={60} y={124} scale={0.86} expr="neutral" />
       <g transform="translate(60 124) scale(0.86) translate(-60 -134) translate(60 22) scale(.72) translate(-60 -14)">
-        {/* Net cap over the head */}
-        <path d="M28 54C26 26 42 14 60 14C78 14 94 26 92 54Q60 44 28 54Z" fill="#e3f5ff" opacity=".9" />
-        <g stroke={PAL.sky} strokeWidth="1.6" opacity=".7" fill="none">
-          <path d="M36 26L82 50M30 38L70 58M46 18L90 40M58 14L92 30" />
-          <path d="M84 26L38 50M90 38L50 58M74 18L30 40M62 14L28 30" />
-        </g>
-        <path d="M27 54Q34 49 41 52T55 49T69 49T83 52T93 54" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
-        <Shine d="M40 26Q48 18 58 17" opacity={0.9} width={3} />
+        <g transform="translate(57 0) scale(.93 1) translate(-60 2)">{haarnet()}</g>
       </g>
     </g>
   ),

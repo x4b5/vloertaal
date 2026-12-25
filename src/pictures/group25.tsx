@@ -1,3 +1,4 @@
+import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
 import { accu } from './echt/apparaten';
@@ -309,21 +310,13 @@ export default {
   // Once and slowly (it is put away: it happens once).
   'w.opruimen': () => (
     <g>
-      <Ground cy={106} rx={42} />
-      {/* Crate: back, what is already in it, the wrench going in, then the front */}
-      <path d="M20 58H100L96 66H24Z" fill={PAL.blueShade} />
-      <rect x="32" y="48" width="9" height="18" rx="3" fill={PAL.yellow} />
-      <rect x="45" y="44" width="10" height="22" rx="3" fill={PAL.red} />
+      {kistAchter()}
       <Move kind="from" dy={-30} once>
         <Wrench x={66} y={42} rotate={-90} len={44} />
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
         <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={70} />
       </Move>
-      <Shade color={PAL.blueShade} opacity={1} at={[106, 86, 16, 30]}>
-        <path d="M18 62H102L98 104H22Z" fill={PAL.blue} />
-      </Shade>
-      <rect x="44" y="74" width="32" height="8" rx="4" fill={PAL.blueShade} />
-      <Shine d="M24 68H46" opacity={0.45} width={3} />
+      {kistVoor()}
       <Move kind="show">
         <Sparkle x={104} y={16} r={8} />
         <Sparkle x={16} y={42} r={5} color={PAL.yellowLight} />

@@ -1,3 +1,4 @@
+import { hoornspeaker } from '../echt/lijfdingen';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Bubble } from '../kitMeer';
@@ -11,11 +12,7 @@ export default {
   'w.omroepen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The loudspeaker horn on its bracket, and the sound */}
-      <path d="M86 46V30" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <path d="M74 26H82L98 16V42L82 32H74Z" fill={PAL.paperShade} />
-      <path d="M82 26L98 16V42L82 32Z" fill={PAL.mist} />
-      <rect x="70" y="24" width="7" height="10" rx="1.4" fill={PAL.steelDark} />
-      <path d="M96 18.6V39.4" stroke={PAL.steel} strokeWidth="2" />
+      <g transform="translate(-4 0)">{hoornspeaker()}</g>
       <path d="M102 21Q106 29 102 37M107 16Q114 29 107 42" fill="none" stroke={PAL.sky} strokeWidth="3" />
       <g transform="translate(-7 -21) scale(1.18)">
         {/* Jada at the microphone */}

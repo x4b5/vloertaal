@@ -1,3 +1,4 @@
+import { baliebel, balievoor } from './echt/lijfdingen';
 import { gevel, kleedbank } from './echt/gevel';
 import { fabriekBlauw, fabriekGroen } from './echt/eerste';
 import { kantine } from './echt/kantine';
@@ -80,20 +81,8 @@ export default {
   'w.receptie': () => (
     <g>
       <Bust who="amina" x={46} y={88} scale={0.66} expr="pleased" bold />
-      {/* The counter: light top, wooden front */}
-      <Ground cx={60} cy={106} rx={52} ry={4} />
-      <Shade color={PAL.cardShade} opacity={1} at={[116, 92, 16, 26]}>
-        <rect x="8" y="80" width="104" height="25" rx="3" fill={PAL.card} />
-      </Shade>
-      <rect x="6" y="74" width="108" height="9" rx="3" fill={PAL.paperShade} />
-      <rect x="6" y="72" width="108" height="8" rx="3" fill={PAL.white} />
-      <path d="M20 90H52M20 97H44" stroke={PAL.cardShade} strokeWidth="2" strokeLinecap="round" />
-      {/* Desk bell */}
-      <rect x="78" y="67" width="28" height="6" rx="3" fill={PAL.slate} />
-      <path d="M80 67A12 12 0 0 1 104 67Z" fill={PAL.yellow} />
-      <path d="M96 56.4A12 12 0 0 1 104 67H96Z" fill={PAL.yellowShade} />
-      <rect x="90" y="50" width="4" height="6" rx="1.5" fill={PAL.slate} />
-      <Shine d="M85 63Q86 59.5 89.5 58" color={PAL.yellowShine} width={2.6} opacity={0.8} />
+      {balievoor()}
+      {baliebel()}
     </g>
   ),
 

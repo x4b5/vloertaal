@@ -1,3 +1,4 @@
+import { tafelkleed } from './echt/lijfdingen';
 import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
 import { Thermometer } from './echt/thermometer';
@@ -400,10 +401,7 @@ export default {
     <g>
       <Bust who="amina" x={60} y={100} scale={0.62} expr="joy" />
       {/* Table with a cloth */}
-      <rect x="8" y="84" width="104" height="26" rx="4" fill={PAL.paperShade} />
-      <rect x="8" y="80" width="104" height="10" rx="4" fill={PAL.white} />
-      <rect x="8" y="88" width="104" height="22" fill={PAL.red} opacity=".85" />
-      <path d="M26 88V110M46 88V110M66 88V110M86 88V110M106 88V110" stroke={PAL.white} strokeWidth="5" opacity=".7" />
+      {tafelkleed()}
       <Plate cx={58} cy={82} rx={20} food />
       {/* Fork and knife */}
       {/* Fork and knife flat on the cloth, beside the plate */}
