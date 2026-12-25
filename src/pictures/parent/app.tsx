@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildHead } from '../child';
 import { CurveArrow, Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { stukken } from '../echt/textiel';
 
 /** A sneaker from the side, toe right, its heel at (x, y) on the floor; `c` is the upper [colour, shade]. */
 const sneaker = (x: number, y: number, c: [string, string]) => (
@@ -171,13 +172,9 @@ export default {
       <circle cx="16" cy="37" r="2.6" fill={PAL.slate} />
       <circle cx="48" cy="37" r="2.6" fill={PAL.slate} />
       <Shine d="M20 46V62" width={2.6} opacity={0.4} />
-      {/* The T-shirt */}
-      <path d="M70 12L77 10Q83 14.6 89 10L96 12L107 22L101.6 28.4L97 25V46H69V25L64.4 28.4L59 22Z" fill={PAL.sky} />
-      <path d="M89 10L96 12L107 22L101.6 28.4L97 25V46H89Z" fill={PAL.skyShade} />
-      <path d="M77 10Q83 15.6 89 10" fill="none" stroke={PAL.skyShade} strokeWidth="2.4" />
-      {/* The shorts */}
-      <path d="M68 52H98L102 74H86L83 62L80 74H64Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" />
-      <rect x="68" y="50" width="30" height="5" rx="1" fill={PAL.navyLight} />
+      {/* The T-shirt and the shorts */}
+      <g transform="translate(55 2) scale(.47)">{stukken.sportshirt()}</g>
+      <g transform="translate(57.5 47) scale(.42)">{stukken.sportbroek()}</g>
       {/* The sneakers */}
       {sneaker(56, 100, [PAL.orangeLight, PAL.orange])}
       {sneaker(64, 105, [PAL.orange, PAL.orangeShade])}

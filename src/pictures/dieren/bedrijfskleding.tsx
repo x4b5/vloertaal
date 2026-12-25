@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shine, limb } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
+import { bedrijfskleding } from '../echt/textiel';
 
 /**
  * A green rubber boot, side view, toe to the right: the tall shaft with its top band, the foot, the
@@ -26,27 +27,7 @@ export default {
   'w.bedrijfskleding': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={86} cy={104} rx={24} ry={3.4} />
-      {/* The hook and the hanger */}
-      <path d="M44 9V12Q44 16 40 16" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
-      <path d="M28 24L40 16L52 24" fill="none" stroke={PAL.wood} strokeWidth="3" />
-      {/* The overall: the far arm, the legs, the body, the near arm, with a lighter rim for the dark card */}
-      <g stroke={PAL.navyRim} strokeWidth="2.6" paintOrder="stroke">
-        <path d={limb([60, 26], [66, 72], 11, 9)} fill={PAL.navyShade} />
-        <path d="M27 60H43L42 100H28Z" fill={PAL.navy} />
-        <path d="M45 60H61L60 100H46Z" fill={PAL.navyShade} />
-        <path d="M30 20L39 18H49L58 20Q62 21 62 26L60 64H28L26 26Q26 21 30 20Z" fill={PAL.navy} />
-        <path d={limb([28, 26], [22, 72], 11, 9)} fill={PAL.navy} />
-      </g>
-      <path d="M28 64H43L42 100H28Z" fill={PAL.navy} />
-      {/* Collar, zip and its pull, chest pocket, the waist elastic, cuffs */}
-      <path d="M37 18L44 25L51 18" fill={PAL.navyLight} />
-      <path d="M44 25V62" stroke={PAL.navyShade} strokeWidth="1.6" />
-      <rect x="42.6" y="27" width="2.8" height="4.4" rx=".8" fill={PAL.silver} />
-      <path d="M31 32H39V38H31Z" fill="none" stroke={PAL.navyShade} strokeWidth="1.6" />
-      <path d="M28 54H60" stroke={PAL.navyShade} strokeWidth="2" />
-      <path d="M44 62V68" stroke={PAL.navyShade} strokeWidth="1.6" />
-      <path d="M17.6 70.4L26.4 71.6M61.6 70.6L70.4 71.4M28 96H42M46 96H60" stroke={PAL.navyShade} strokeWidth="2.2" />
-      <Shine d="M31 24Q29 32 30 42" width={2.4} opacity={0.35} />
+      <g transform="translate(2 1)">{bedrijfskleding()}</g>
       {/* The boots */}
       <RubberBoot x={70} y={102} s={0.96} far />
       <RubberBoot x={78} y={103} s={1} />

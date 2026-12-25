@@ -4,6 +4,7 @@ import { Pose } from './poses';
 import { Arrow, Clock, Ground, Hand, Motion, Move, PAL, SKIN, Shade, Shine, Sparkle, Tick } from './kit';
 import { Bust } from './bust';
 import { stofzuiger } from './echt/heffen';
+import { werkkleding } from './echt/textiel';
 
 /** Word pictures, group 8 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -678,27 +679,7 @@ const pictures: Record<string, () => JSX.Element> = {
 
 
   // "de werkkleding": work clothes — a blue overall with reflective stripes on a hanger
-  'w.werkkleding': () => (
-    <g>
-      {/* Hanger */}
-      <path d="M60 18V12Q60 7 64 7Q68 7 68 11" fill="none" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M60 18L28 32H92Z" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinejoin="round" />
-      {/* Overall */}
-      <Shade color={PAL.blueShade} opacity={1} at={[100, 70, 16, 60]}>
-        <path d="M28 30H48L60 40L72 30H92L100 56L90 60L86 50V112H64L60 76L56 112H34V50L30 60L20 56Z" fill={PAL.blue} />
-      </Shade>
-      <path d="M48 30L60 40L72 30" fill="none" stroke={PAL.blueShade} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M60 40V74" stroke={PAL.blueShade} strokeWidth="2" />
-      <rect x="40" y="50" width="12" height="10" rx="2" fill={PAL.blueShade} />
-      <rect x="34" y="66" width="52" height="5" fill={PAL.navy} />
-      {/* Reflective stripes: silver tape round the legs */}
-      <rect x="34" y="92" width="22" height="5" fill={PAL.silver} />
-      <rect x="64" y="92" width="22" height="5" fill={PAL.silver} />
-      <rect x="34" y="96" width="22" height="1.4" fill={PAL.silverShade} />
-      <rect x="64" y="96" width="22" height="1.4" fill={PAL.silverShade} />
-      <Shine d="M30 36L24 52" opacity={0.5} />
-    </g>
-  ),
+  'w.werkkleding': werkkleding,
 
   // "schoon": clean — a gleaming white plate with sparkles
   'w.schoon': () => (

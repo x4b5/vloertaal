@@ -2,6 +2,7 @@ import { useId, type JSX } from 'react';
 import { Ground, Motion, Move, PAL, Shade, Shine, Tick } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
+import { regenpak } from './echt/textiel';
 
 /**
  * Word pictures, group 47 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -241,17 +242,7 @@ export default {
   // On the intro card: the rain drops fall past the suit, three rounds (it keeps raining).
   'w.regenpak': () => (
     <g>
-      <Shade color={PAL.yellowShade} opacity={1} at={[98, 60, 28, 60]}>
-        <g fill={PAL.yellow}>
-          <path d="M45 30Q44 10 60 10Q76 10 75 30Z" />
-          <path d="M42 27H78L104 60L93 69L81 54V64H39V54L27 69L16 60Z" strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="3" />
-          <path d="M40 69H80L84 108H66L60 80L54 108H36Z" strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="2" />
-        </g>
-      </Shade>
-      {/* Hood opening, zip, and the dark gap between jacket and trousers */}
-      <ellipse cx="60" cy="22" rx="9" ry="8" fill={PAL.orangeShade} />
-      <path d="M60 32V64" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinecap="round" />
-      <path d="M46 44H54M66 44H74" stroke={PAL.yellowShade} strokeWidth="2.6" strokeLinecap="round" />
+      {regenpak()}
       <Move kind="from" dy={-22}>
         <Drop x={20} y={24} s={0.8} />
         <Drop x={98} y={22} s={0.8} />

@@ -3,7 +3,7 @@ import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
 import { CalPage, Ground, Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
-import { Kruin } from '../echt/groen';
+import { Kruin, winter } from '../echt/groen';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
 const View = ({ sky, land = PAL.leaf, children }: { sky: string; land?: string; children?: ReactNode }) => (
@@ -98,13 +98,7 @@ export default {
       {[[24, 78, PAL.orange], [94, 82, PAL.red], [36, 98, PAL.yellow], [84, 101, PAL.orange], [18, 100, PAL.red], [104, 98, PAL.yellow]].map(([x, y, c]) => <path key={x as number} d={`M${x} ${(y as number) - 6}q7 4 0 12q-7 -8 0 -12Z`} fill={c as string} transform={`rotate(${(x as number) * 3} ${x} ${y})`} />)}
     </Season>
   ),
-  'w.winter': () => (
-    <Season ground={PAL.white}>
-      <path d="M36 40Q40 38 45 45M76 42Q80 36 84 40M56 26Q60 20 64 26M34 51H44M76 50L88 51" stroke={PAL.white} strokeWidth="5" fill="none" />
-      <path d="M14 103Q36 92 60 98T106 103Q84 112 60 112T14 103Z" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.6" />
-      {[[20, 28], [100, 26], [26, 70], [96, 72], [16, 50], [104, 50], [78, 20]].map(([x, y]) => <path key={`${x}${y}`} d={`M${x - 4} ${y}H${x + 4}M${x - 2} ${y - 3.5}L${x + 2} ${y + 3.5}M${x + 2} ${y - 3.5}L${x - 2} ${y + 3.5}`} stroke={PAL.blueLight} strokeWidth="1.8" />)}
-    </Season>
-  ),
+  'w.winter': winter,
   // "warm": the thermometer is high, the sun beside it.
   'w.warm': () => (
     <g strokeLinecap="round" strokeLinejoin="round">

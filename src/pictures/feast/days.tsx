@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
+import { Kruin } from '../echt/groen';
 
 /** A white dove flying to the right (the body at x, y): a grey shade under the body and on the far
  *  wing, so the white bird also reads on the white card. `twig` puts a green olive twig in its beak. */
@@ -141,14 +142,7 @@ export default {
       <Ground cx={60} cy={104} rx={46} ry={4} />
       {/* Tree */}
       <rect x="86" y="66" width="6" height="38" rx="1" fill={PAL.woodShade} />
-      <Shade color={PAL.leafShade} opacity={1} at={[108, 60, 14, 30]}>
-        <g fill={PAL.leaf}>
-          <circle cx="89" cy="46" r="17" />
-          <circle cx="78" cy="58" r="11" />
-          <circle cx="100" cy="60" r="10" />
-        </g>
-      </Shade>
-      <Shine d="M78 40Q81 34 87 32" color={PAL.lime} width={3} opacity={0.9} />
+      <Kruin bollen={[[89, 46, 16], [78, 58, 11], [100, 60, 10]]} />
       {/* Calendar */}
       <CalBlock x={14} y={58} w={60} h={44} head={11} />
       {[0, 1, 2, 3, 4, 5, 6, 7].map((i) => (

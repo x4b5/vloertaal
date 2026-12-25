@@ -117,6 +117,14 @@ const pompHendel = teken('pomphendel', (p) => {
   stang(p, r, [[4, 75, 270], [-2, 112, 294], [-14, 106, 330], [-14, 44, 330], [-2, 38, 294], [4, 75, 270]], 14, '#2c353a', 18);
   stang(p, r, [[-4, 72, 300], [-10, 72, 316]], 9, '#d5382c');
 });
+/** Standing still. */
+export const pompwagenStil = () => (
+  <g>
+    {pomp()}
+    {pompVork()}
+    {pompHendel()}
+  </g>
+);
 export const pompwagen = () => (
   <g>
     {pomp()}
@@ -220,7 +228,7 @@ export const container = teken('container', (p) => {
 
 /* ---- The lawnmower and the vacuum cleaner ---- */
 
-const maaier = teken('grasmaaier', (p) => {
+export const maaier = teken('grasmaaier', (p) => {
   const r = kijk(440, 190, 330, { hoek: 32, neer: 16, ver: 1600 }, [10, 470, 420]);
   const R = '#cf3b2f';
   schaduwOnder(p, r, 230, 95, 210, 44);

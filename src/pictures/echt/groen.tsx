@@ -116,3 +116,28 @@ export const heg = teken('heg', (p) => {
   kant(voor(r, 210, 440), 0, 0, 130, 186, '#28693a');
   kant(zij(r, 210, 0), 0, 0, 440, 186, GROEN);
 });
+
+/** A bare tree in the snow. */
+export const winter = teken('winter', (p) => {
+  const H = '#6b4a34';
+  p.p('M22 412C80 366 160 380 236 372S400 366 458 408C440 452 330 462 236 460S44 456 22 412Z', p.lin(0, 366, 0, 460, [0, '#ffffff'], [0.6, '#e6eef4'], [1, '#b7c9d6']));
+  p.gloed(262, 412, 110, 18, '#7f9bb0', 0.4);
+  let zaad = 5;
+  const kans = () => (zaad = (zaad * 16807) % 2147483647) / 2147483647;
+  const tak = (x: number, y: number, a: number, l: number, w: number, diep: number): void => {
+    const [bx, by] = [x + Math.cos(a) * l, y + Math.sin(a) * l];
+    const [cx, cy] = [(x + bx) / 2 + (kans() - 0.5) * l * 0.25, (y + by) / 2 - l * 0.06];
+    const lijn = `M${r1(x)} ${r1(y)}Q${r1(cx)} ${r1(cy)} ${r1(bx)} ${r1(by)}`;
+    p.l(lijn, tint(H, -0.35), w).l(lijn, tint(H, 0.25), r1(w * 0.35), { t: `translate(${r1(-w * 0.2)} 0)`, o: 0.7 });
+    if (diep > 0 && Math.abs(Math.cos(a)) > 0.32) p.l(lijn, '#ffffff', r1(Math.max(4, w * 0.6)), { t: `translate(0 ${r1(-w * 0.45)})` }).l(lijn, '#c9dbe7', 1.6, { t: `translate(0 ${r1(-w * 0.12)})` });
+    if (diep === 4) return;
+    const n = diep < 2 ? 3 : 2;
+    for (let i = 0; i < n; i++) tak(bx, by, a + (i - (n - 1) / 2) * 0.62 + (kans() - 0.5) * 0.3, l * (0.72 + kans() * 0.12), w * 0.62, diep + 1);
+  };
+  tak(240, 408, -Math.PI / 2, 112, 36, 0);
+  p.p('M196 414C212 396 226 392 240 392S270 396 286 414C262 424 220 424 196 414Z', '#ffffff');
+  for (let i = 0; i < 22; i++) {
+    const [x, y, s] = [20 + ((i * 137) % 440), 24 + ((i * 89) % 330), 5 + (i % 4) * 2.4];
+    p.e(x, y, s, s, p.rad(x - 1, y - 1, s, s, [0, '#ffffff'], [0.7, '#cfe6f5'], [1, '#8fc0e0']));
+  }
+});

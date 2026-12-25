@@ -78,7 +78,7 @@ function gradient(hex: string): string {
 }
 
 const HEX = /^#[0-9a-f]{6}$/;
-const plain = (el: Element): string => (el.getAttribute('fill') ?? '').toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
+const plain = (el: Element, what = 'fill'): string => (el.getAttribute(what) ?? '').toLowerCase().replace(/^#(.)(.)(.)$/, '#$1$1$2$2$3$3');
 
 /** How many steps of depth a slab gets: a sheet of paper is thin, a phone thicker, a cupboard deep. */
 const steps = (hex: string, diep: boolean): number => (diep ? 13 : rgb(hex).reduce((a, b) => a + b) > 650 ? 3 : 7);
@@ -111,6 +111,12 @@ export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   if (!g || g.dataset.licht) return;
   g.dataset.licht = '1';
   if (slab) addDepth(g, slab);
+  // A line round a shape in the shape's own colour only makes it rounder: it gets the same light.
+  for (const el of g.querySelectorAll('[stroke]')) {
+    const line = plain(el, 'stroke');
+    const shape = el.closest('[fill]');
+    if (HEX.test(line) && shape && plain(shape) === line && !el.closest('.pic-side, .echt')) el.setAttribute('stroke', `url(#${gradient(line)})`);
+  }
   for (const el of g.querySelectorAll('[fill]')) {
     const fill = plain(el);
     if (HEX.test(fill) && !el.closest('.pic-side, .pic-ground, .echt, clipPath, mask')) el.setAttribute('fill', `url(#${gradient(fill)})`);

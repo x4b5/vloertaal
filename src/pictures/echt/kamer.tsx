@@ -1,5 +1,6 @@
-import { Move } from '../kit';
+import { Move, Sparkle } from '../kit';
 import { doos } from './achterkant';
+import { stang } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Plane, type Teken } from './teken';
 
@@ -16,17 +17,18 @@ function wieltje(p: Teken, r: Plek, x: number, y: number, s: number): void {
   });
 }
 
-/** The bed in care: on wheels, the head end up, the blanket turned down. */
-export const bed = teken('bed', (p) => {
-  const [L, B] = [470, 210];
-  const r = kijk(L, B, 250, { hoek: 26, neer: 18, ver: 1900 }, [10, 470, 426]);
-  const [mx, my] = r(L / 2, B / 2, 0);
+const [LANG, BREED] = [470, 210];
+const bedR = kijk(LANG, BREED, 250, { hoek: 26, neer: 18, ver: 1900 }, [10, 470, 426]);
+/** The bed on its wheels: the head end up, the mattress and the pillow. */
+function bedOnder(p: Teken): void {
+  const r = bedR;
+  const [mx, my] = r(LANG / 2, BREED / 2, 0);
   p.grond(mx, my, 230, 46, 0.42);
-  for (const x of [40, 420]) wieltje(p, r, x, B - 20, 20);
+  for (const x of [40, 420]) wieltje(p, r, x, BREED - 20, 20);
   // The head end stands behind, the frame
-  vlak(p, r, 0, 0, 40, 16, B, 210, HOUT);
-  vlak(p, r, 16, 6, 70, 440, B - 12, 22, '#7d8a92');
-  vlak(p, r, 170, 4, 92, 290, B - 8, 40, '#eef2f4');
+  vlak(p, r, 0, 0, 40, 16, BREED, 210, HOUT);
+  vlak(p, r, 16, 6, 70, 440, BREED - 12, 22, '#7d8a92');
+  vlak(p, r, 170, 4, 92, 290, BREED - 8, 40, '#eef2f4');
   // The raised part of the mattress, with the pillow on it
   const op = (y: number): Plane => (u, v) => r(30 + u * 0.86, y, 92 + (150 - u) * 0.62 + (40 - v));
   p.op(op(4), () => p.p('M0 0H168V40H0Z', p.lin(0, 0, 0, 40, [0, '#ffffff'], [1, '#c3ccd2'])));
@@ -36,23 +38,107 @@ export const bed = teken('bed', (p) => {
     p.p('M14 14Q50 6 88 14Q96 50 88 86Q50 94 14 86Q6 50 14 14Z', p.rad(46, 40, 60, 60, [0, '#ffffff'], [0.7, '#d9eaf4'], [1, '#a9c4d4']), { stroke: '#a9c4d4', sw: 1.5 });
     p.l('M22 22Q34 50 24 78M78 22Q68 50 78 80', '#a9c4d4', 2.4, { o: 0.7 });
   });
-  // The blanket hangs over the side, its sheet turned back
-  const G = '#3f9a5c';
+}
+/** The blanket hangs over the side, its sheet turned back. */
+function deken(p: Teken, G: string): void {
+  const r = bedR;
   p.op(bovenop(r, 137), () => {
-    p.p(blok(200, -2, 262, B + 4, 6), p.lin(200, 0, 462, B, [0, tint(G, 0.15)], [1, tint(G, 0.45)]));
+    p.p(blok(200, -2, 262, BREED + 4, 6), p.lin(200, 0, 462, BREED, [0, tint(G, 0.15)], [1, tint(G, 0.45)]));
     p.l('M262 20Q300 60 290 120Q284 160 330 200M360 14Q386 80 372 130Q366 170 410 206', tint(G, -0.35), 4, { o: 0.4 });
-    p.p(blok(178, -2, 44, B + 4, 6), p.lin(178, 0, 222, 0, [0, '#ffffff'], [1, '#d3dce1']));
+    p.p(blok(178, -2, 44, BREED + 4, 6), p.lin(178, 0, 222, 0, [0, '#ffffff'], [1, '#d3dce1']));
   });
   p.op(zij(r, 137, -3), () => {
     p.p('M200 0H462V74Q440 82 418 75Q396 82 374 75Q352 82 330 75Q308 82 286 75Q264 82 242 75Q220 82 200 74Z', p.lin(0, 0, 0, 78, [0, tint(G, 0.2)], [0.5, G], [1, tint(G, -0.35)]));
     p.l('M250 8V72M306 8V72M362 8V72M418 8V72', tint(G, -0.45), 5, { o: 0.4 });
     p.p('M178 0H222V74Q200 80 178 74Z', p.lin(178, 0, 222, 0, [0, '#ffffff'], [1, '#c3ccd2']));
   });
-  p.op(voor(r, 137, 463), () => p.p(blok(0, 0, B, 60, 3), p.lin(0, 0, B, 60, [0, tint(G, -0.1)], [1, tint(G, -0.45)])));
-  vlak(p, r, 456, 0, 40, 16, B, 130, HOUT);
-  // The rail on our side
-  p.op(zij(r, 200, -8), () => p.l('M232 84V36H330V84M232 60H330M264 36V84M298 36V84', '#5f6b73', 9).l('M232 82V34H330V82M232 58H330', '#dfe6ea', 4));
-  for (const x of [40, 420]) wieltje(p, r, x, 4, 20);
+  p.op(voor(r, 137, 463), () => p.p(blok(0, 0, BREED, 60, 3), p.lin(0, 0, BREED, 60, [0, tint(G, -0.1)], [1, tint(G, -0.45)])));
+}
+/** The foot end and the near wheels. */
+function bedVoor(p: Teken): void {
+  vlak(p, bedR, 456, 0, 40, 16, BREED, 130, HOUT);
+  for (const x of [40, 420]) wieltje(p, bedR, x, 4, 20);
+}
+export const bed = teken('bed', (p) => {
+  bedOnder(p);
+  deken(p, '#3f9a5c');
+  bedVoor(p);
+});
+const hekBed = teken('bedhekbed', (p) => {
+  bedOnder(p);
+  deken(p, '#3f9a5c');
+  bedVoor(p);
+});
+const hek = teken('bedhek', (p) => {
+  for (const x of [150, 296, 440]) stang(p, bedR, [[x, -10, 96], [x, -10, 236]], 15, '#8d999f');
+  for (const z of [186, 230]) stang(p, bedR, [[136, -12, z], [454, -12, z]], 21, '#d9a35f');
+});
+/** The rail along the bed goes up. */
+export const bedhek = () => (
+  <g>
+    {hekBed()}
+    <Move kind="from" dy={16} once>
+      {hek()}
+    </Move>
+  </g>
+);
+const [kaal, sprei, eind] = [teken('opmaakbed', bedOnder), teken('opmaakdeken', (p) => deken(p, '#2f86cf')), teken('opmaakeind', bedVoor)];
+/** Making the bed: the clean blanket comes down on it. */
+export const opmaken = () => (
+  <g>
+    {kaal()}
+    <Move kind="from" dy={-26} once>
+      {sprei()}
+    </Move>
+    {eind()}
+    <Move kind="show">
+      <Sparkle x={104} y={24} r={9} />
+      <Sparkle x={86} y={16} r={6} />
+    </Move>
+  </g>
+);
+
+/** The cot: bars on all sides. */
+export const bedje = teken('bedje', (p) => {
+  const r = kijk(400, 210, 270, { hoek: 28, neer: 16, ver: 1700 }, [10, 470, 424]);
+  const [mx, my] = r(200, 105, 0);
+  p.grond(mx, my, 220, 44, 0.42);
+  const zijkant = (y: number, w: number) => {
+    for (let x = 34; x < 380; x += 33) stang(p, r, [[x, y, 84], [x, y, 226]], w, HOUT);
+    stang(p, r, [[10, y, 84], [390, y, 84]], w * 1.8, HOUT);
+    stang(p, r, [[10, y, 230], [390, y, 230]], w * 2, HOUT);
+  };
+  const einde = (x: number) => {
+    for (let y = 40; y < 180; y += 33) stang(p, r, [[x, y, 84], [x, y, 236]], 8, tint(HOUT, -0.1));
+    stang(p, r, [[x, 200, 84], [x, 10, 84]], 16, tint(HOUT, -0.1));
+    stang(p, r, [[x, 200, 244], [x, 10, 244]], 19, tint(HOUT, -0.05));
+  };
+  const paal = (x: number, y: number) => {
+    stang(p, r, [[x, y, 0], [x, y, 262]], 21, HOUT);
+    const [a, b] = r(x, y, 268);
+    p.e(a, b, 14, 14, p.rad(a - 4, b - 5, 18, 18, [0, tint(HOUT, 0.6)], [0.5, HOUT], [1, tint(HOUT, -0.4)]));
+  };
+  zijkant(204, 7);
+  paal(4, 204);
+  einde(4);
+  vlak(p, r, 14, 12, 92, 372, 186, 34, '#eef2f4');
+  p.op(bovenop(r, 127), () => {
+    p.p('M30 46Q66 36 104 46Q112 105 104 164Q66 174 30 164Q22 105 30 46Z', p.rad(62, 90, 74, 90, [0, '#ffffff'], [0.7, '#e3edf3'], [1, '#b3c8d5']));
+    p.p(blok(150, 14, 234, 182, 6), p.lin(150, 14, 384, 196, [0, '#c4a4dd'], [1, '#8f63b8'])).p(blok(134, 14, 40, 182, 6), '#ffffff');
+    for (const [x, y] of [
+      [220, 60],
+      [290, 110],
+      [230, 150],
+      [340, 50],
+      [350, 160],
+    ])
+      p.e(x, y, 13, 13, '#ffffff', { o: 0.55 });
+  });
+  paal(396, 204);
+  einde(396);
+  zijkant(6, 9);
+  paal(4, 6);
+  paal(396, 6);
 });
 
 /** The office: a desk with a screen on it, and the chair. */

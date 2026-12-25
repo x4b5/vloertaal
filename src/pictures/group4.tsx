@@ -3,60 +3,7 @@ import type { JSX } from 'react';
 import { Arrow, Box, Ground, Move, PAL, SKIN, Shade, Shine, fingerPath } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
-
-/** A flat cardboard box seen from the front (for on a shelf): front, shade side, tape. */
-function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.card} />
-      <rect x={x + w * 0.72} y={y} width={w * 0.28} height={h} rx="2" fill={PAL.cardShade} />
-      <rect x={x + w / 2 - 3} y={y} width="6" height={h * 0.4} fill="#f6dcae" />
-      <path d={`M${x + 2.5} ${y + 2}H${x + w * 0.68}`} stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/**
- * A warehouse shelving rack seen from the front: blue uprights, orange beams at three levels.
- * `boxes` lists which levels (0 = top, 2 = bottom) carry boxes.
- */
-function Rack({ x0 = 16, x1 = 104, boxes = [0, 1, 2], full = true }: { x0?: number; x1?: number; boxes?: number[]; full?: boolean }) {
-  const beams = [38, 70, 102];
-  const inner = x1 - x0 - 16;
-  return (
-    <g>
-      <Ground cx={(x0 + x1) / 2} cy={105} rx={(x1 - x0) / 2 + 6} ry={4} />
-      {/* Boxes sit on the beams */}
-      {beams.map((by, level) =>
-        boxes.includes(level) ? (
-          full ? (
-            <g key={level}>
-              <FlatBox x={x0 + 11} y={by - 22} w={inner * 0.5 - 4} h={22} />
-              <FlatBox x={x0 + 11 + inner * 0.5 + 1} y={by - (level === 1 ? 16 : 20)} w={inner * 0.5 - 6} h={level === 1 ? 16 : 20} />
-            </g>
-          ) : (
-            <FlatBox key={level} x={(x0 + x1) / 2 - 17} y={by - 24} w={34} h={24} />
-          )
-        ) : null,
-      )}
-      {/* Uprights */}
-      {[x0, x1 - 8].map((ux) => (
-        <g key={ux}>
-          <rect x={ux} y="12" width="8" height="94" rx="2.5" fill={PAL.blue} />
-          <rect x={ux + 5} y="12" width="3" height="94" rx="1.5" fill={PAL.blueShade} />
-          <path d={`M${ux + 3} 18V100`} stroke={PAL.blueShade} strokeWidth="1.6" strokeLinecap="round" strokeDasharray="2 5" />
-        </g>
-      ))}
-      {/* Beams */}
-      {beams.map((by) => (
-        <g key={by}>
-          <rect x={x0 + 4} y={by} width={x1 - x0 - 8} height="7" rx="2" fill={PAL.orange} />
-          <rect x={x0 + 4} y={by + 4.5} width={x1 - x0 - 8} height="2.5" rx="1.2" fill={PAL.orangeShade} />
-        </g>
-      ))}
-    </g>
-  );
-}
+import { Rek } from './echt/magazijn';
 
 /** A thick bent "turn" arrow: up from the floor, then off to the left (mirror it for right). */
 function TurnArrow({ mirror = false }: { mirror?: boolean }) {
@@ -131,7 +78,7 @@ export default {
   // "de stelling": the shelving rack — blue uprights, orange beams, boxes on every level
   'w.stelling': () => (
     <g>
-      <Rack />
+      <Rek />
     </g>
   ),
 
@@ -188,7 +135,7 @@ export default {
   // "boven": at the top — a rack with one box on the top shelf, an arrow pointing up
   'w.boven': () => (
     <g>
-      <Rack x0={12} x1={76} boxes={[0]} full={false} />
+      <g transform="translate(-10 4) scale(.96)"><Rek dozen={[0]} vol={false} lang={230} /></g>
       <Arrow from={[96, 96]} to={[96, 16]} color={PAL.sky} width={10} head={15} />
     </g>
   ),
@@ -196,7 +143,7 @@ export default {
   // "beneden": at the bottom — a rack with one box on the bottom shelf, an arrow pointing down
   'w.beneden': () => (
     <g>
-      <Rack x0={12} x1={76} boxes={[2]} full={false} />
+      <g transform="translate(-10 4) scale(.96)"><Rek dozen={[2]} vol={false} lang={230} /></g>
       <Arrow from={[96, 16]} to={[96, 100]} color={PAL.sky} width={10} head={15} />
     </g>
   ),

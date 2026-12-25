@@ -3,6 +3,7 @@ import { Arrow, Ground, Hand, PAL, SKIN } from '../kit';
 import { Coin } from './parts';
 import { brood, kaas, melk } from '../echt/eten';
 import { schoenen } from '../echt/kleding';
+import { kleren, shirt, spijkerbroek, trui } from '../echt/textiel';
 import { sokken } from '../echt/spullen';
 
 /** An apple with its stem and leaf. */
@@ -210,42 +211,13 @@ export default {
   ),
 
   // "de kleren": the clothes — a rail with a dress, a shirt and trousers on hangers.
-  'w.kleren': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={107} rx={50} ry={3.5} />
-      <path d="M14 104V18H106V104M8 106H22M98 106H112" fill="none" stroke={PAL.steelDark} strokeWidth="4" />
-      {[34, 61, 88].map((x) => <path key={x} d={`M${x} 18V26M${x - 11} 34L${x} 26L${x + 11} 34`} fill="none" stroke={PAL.steel} strokeWidth="2.6" />)}
-      <path d="M26 31L34 38L42 31L46 36L42 52L50 88H18L26 52L22 36Z" fill={PAL.red} /><path d="M42 31L46 36L42 52L50 88H40L37 52V36Z" fill={PAL.redShade} />
-      <path d="M50 31H56Q61 37 66 31H72L80 44L74 48L71 44V76H51V44L48 48L42 44Z" fill={PAL.sky} /><path d="M66 31H72L80 44L74 48L71 44V76H64Z" fill={PAL.skyShade} />
-      <path d="M78 32H98L101 94H91L88 50L85 94H75Z" fill={PAL.navyLight} stroke={PAL.navyRim} strokeWidth="1.2" /><path d="M92 32H98L101 94H94Z" fill={PAL.navy} />
-    </g>
-  ),
+  'w.kleren': kleren,
 
   // "de broek": the trousers — a pair of jeans, front, with a belt loop, pockets and a button.
-  'w.broek': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M32 12H88L98 108H70L60 48L50 108H22Z" fill={PAL.blue} />
-      <path d="M74 12H88L98 108H84Z" fill={PAL.blueShade} />
-      <path d="M50 108L60 48L70 108H66L60 70L54 108Z" fill={PAL.blueShade} />
-      <rect x="31" y="10" width="58" height="9" rx="1.5" fill={PAL.blueShade} />
-      <circle cx="60" cy="15" r="3" fill={PAL.brass} />
-      <path d="M60 20V44M34 22Q36 34 46 34L48 20M86 22Q84 34 74 34L72 20" fill="none" stroke={PAL.blueLight} strokeWidth="2" />
-      <path d="M24 100H51M69 100H97" stroke={PAL.blueLight} strokeWidth="2.4" />
-    </g>
-  ),
+  'w.broek': spijkerbroek,
 
   // "de trui": the sweater — a warm knitted jumper with a round collar, ribbed cuffs and a pattern.
-  'w.trui': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M42 18H78L96 28L112 86L96 92L86 58V104H34V58L24 92L8 86L24 28Z" fill={PAL.orange} />
-      <path d="M78 18L96 28L112 86L96 92L86 58V104H76V30Z" fill={PAL.orangeShade} />
-      <path d="M42 18Q60 34 78 18L74 13H46Z" fill={PAL.orangeShade} />
-      <path d="M46 14Q60 25 74 14" fill="none" stroke={PAL.orangeLight} strokeWidth="3" />
-      <path d="M35 52L43 44L51 52L59 44L67 52L75 44L85 53" fill="none" stroke={PAL.yellowShine} strokeWidth="4" />
-      <path d="M35 64H85" stroke={PAL.yellowShine} strokeWidth="3" strokeDasharray="4 6" />
-      <path d="M36 97H84M42 94V104M52 94V104M62 94V104M72 94V104M11 80L26 86M110 80L94 86" stroke={PAL.orangeLight} strokeWidth="2.4" />
-    </g>
-  ),
+  'w.trui': trui,
 
   // "de schoenen": the shoes — a pair of brown lace-up shoes.
   'w.schoenen': schoenen,
@@ -254,12 +226,5 @@ export default {
   'w.sokken': sokken,
 
   // "het shirt": the T-shirt — a plain short-sleeved shirt with a round neck.
-  'w.shirt': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M42 16Q60 30 78 16L112 36L100 60L86 53V106H34V53L20 60L8 36Z" fill={PAL.purpleLight} />
-      <path d="M78 16L112 36L100 60L86 53V106H74V24Z" fill={PAL.purple} />
-      <path d="M42 16Q60 32 78 16" fill="none" stroke={PAL.purpleShade} strokeWidth="4" />
-      <path d="M13 40L24 56M107 40L97 55M36 100H84" stroke={PAL.purpleShade} strokeWidth="1.8" fill="none" />
-    </g>
-  ),
+  'w.shirt': shirt,
 } as Record<string, () => JSX.Element>;
