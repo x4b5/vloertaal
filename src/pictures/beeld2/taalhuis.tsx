@@ -45,7 +45,7 @@ export default {
       <Bust who="amina" x={34} y={100} scale={0.52} expr="pleased" talk bold />
       <Bust who="henk" x={88} y={100} scale={0.52} expr="pleased" flip bold wear={TABARD} />
       {/* The table, with the open book */}
-      <Voorkant x0={10} x1={110} y={98} floor={113} />
+      <Voorkant x0={10} x1={110} y={98} floor={126} />
       <Blad x0={6} x1={114} y={91} h={5.5} />
       <path d="M44 94L60 90L76 94V97L60 93L44 97Z" fill={PAL.blueShade} />
       <path d="M45 92L60 86V92L45 96Z" fill={PAL.white} />

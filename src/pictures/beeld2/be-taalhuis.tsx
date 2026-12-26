@@ -32,7 +32,7 @@ export default {
       <Bust who="amina" x={34} y={98} scale={0.5} bold talk expr="pleased" />
       <Bust who="bram" x={86} y={98} scale={0.5} bold talk expr="pleased" flip />
       {/* The table */}
-      <Voorkant x0={12} x1={108} y={94} floor={109} />
+      <Voorkant x0={12} x1={108} y={94} floor={126} />
       <Blad x0={8} x1={112} y={85} h={5.5} />
       <Cup x={46} y={86} />
       <Cup x={76} y={86} flip />

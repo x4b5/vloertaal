@@ -1,3 +1,4 @@
+import { hartkaart } from '../echt/zesentwintigste';
 import { Zwangere } from '../leven/zwanger';
 import { pindaKlein } from '../echt/thuis';
 import { bloedbuis, stuwband, vlekje } from '../echt/achter';
@@ -45,7 +46,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 57, y: 77, rotate: 10, scale: 0.64, elbow: [19, 108] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'rug', x: 56, y: 79, rotate: 14, scale: 0.64, elbow: [19, 108] }]} />
       <path d="M80 60L88 55M80 76L88 81" stroke={PAL.sky} strokeWidth="2.600" />
       <path d="M88 60h.1M94 63h.1M91 70h.1M99 58h.1M100 72h.1M106 66h.1M96 78h.1M107 76h.1" stroke={PAL.sky} strokeWidth="2.800" />
     </g>
@@ -132,10 +133,7 @@ export default {
   // tunic points at the big heart on the chart.
   'w.specialist': () => (
     <g strokeLinejoin="round">
-      <rect x="58" y="10" width="52" height="60" rx="3" fill={PAL.mist} /><rect x="61" y="13" width="46" height="54" fill={PAL.white} />
-      <path d="M84 60C70 50 66 42 68 33C71 24 80 25 84 31C89 24 99 26 100 35C101 45 94 53 84 60Z" fill={PAL.red} />
-      <path d="M92 28C99 27 101 34 100 38C99 47 92 55 84 60C92 48 96 40 92 28Z" fill={PAL.redShade} />
-      <path d="M80 28V18M88 28Q88 18 95 18" stroke={PAL.sky} strokeWidth="5" fill="none" strokeLinecap="round" />
+      {hartkaart()}
       <Bust who="jada" x={38} y={116} scale={0.74} expr="pleased" bold
         wear={TUNIC}
         reach={[{ side: 'r', pose: 'press', x: 80, y: 84, scale: 0.56, elbow: [86, 104] }]} />

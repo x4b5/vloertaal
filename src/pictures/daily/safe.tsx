@@ -83,7 +83,7 @@ export default {
       <PolitiePet x={56} y={88} scale={0.66} />
       {/* The desk top between them, the form lying on it */}
       <rect x="6" y="80" width="108" height="30" rx="2" fill={PAL.card} />
-      <rect x="6" y="104" width="108" height="8" rx="2" fill={PAL.cardShade} />
+      <rect x="6" y="106" width="108" height="20" fill={PAL.cardShade} />
       <path d="M34 84H74L78 100H28Z" fill={PAL.white} /><path d="M39 88H62M37 93H58" stroke={PAL.line} strokeWidth="2" />
       <WritingHand x={66} y={97} scale={0.5} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
     </g>

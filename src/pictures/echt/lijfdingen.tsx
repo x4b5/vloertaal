@@ -94,10 +94,9 @@ export const baliebel = teken('baliebel', (p) => {
 
 /** A laid table with a red checked cloth that hangs in folds, across the card; its top edge at y 336. */
 export const tafelkleed = teken('tafelkleed', (p) => {
-  const d = 'M32 344H448L456 436C446 444 434 430 420 438C404 446 392 430 376 438C360 446 346 430 330 438C314 446 300 430 284 438C268 446 254 430 238 438C222 446 208 430 192 438C176 446 162 430 146 438C130 446 116 430 100 438C84 446 70 430 54 438C42 444 30 438 24 436Z';
-  p.grond(240, 462, 200, 10); for (const x of [58, 404]) p.p(blok(x, 420, 18, 44, 2), p.lin(x, 0, x + 18, 0, [0, '#c08a50'], [1, '#6b4018']));
+  const d = 'M32 344H448L460 486H20Z';
   p.p('M60 314H420L448 346H32Z', '#f3f5f6'); p.v('M60 314H420L448 346H32Z', 'none', () => { for (let i = 0; i < 9; i++) p.p(`M${66 + i * 40} 314H${86 + i * 40}L${66 + i * 46.2 - 28} 346H${44 + i * 46.2 - 28}Z`, '#d5392d', { o: 0.5 }); p.p('M54 322H426L434 332H46Z', '#d5392d', { o: 0.5 }); });
-  p.p(d, '#f3f5f6'); p.v(d, 'none', () => { for (let i = 0; i < 9; i++) p.p(`M${38 + i * 46.2} 344H${61 + i * 46.2}V446H${38 + i * 46.2}Z`, '#d5392d', { o: 0.55 }); for (const y of [362, 402]) p.p(`M20 ${y}H460V${y + 20}H20Z`, '#d5392d', { o: 0.55 }); for (let i = 0; i < 10; i++) p.p(`M${46 + i * 46} 344L${54 + i * 46} 444H${66 + i * 46}L${56 + i * 46} 344Z`, '#5c0e08', { o: 0.2 }).p(`M${30 + i * 46} 344L${32 + i * 46} 444H${42 + i * 46}L${36 + i * 46} 344Z`, '#ffffff', { o: 0.25 }); p.p('M20 344H460V354H20Z', '#5c0e08', { o: 0.18 }); });
+  p.p(d, '#f3f5f6'); p.v(d, 'none', () => { for (let i = 0; i < 9; i++) p.p(`M${38 + i * 46.2} 344H${61 + i * 46.2}V486H${38 + i * 46.2}Z`, '#d5392d', { o: 0.55 }); for (const y of [362, 402, 442]) p.p(`M20 ${y}H460V${y + 20}H20Z`, '#d5392d', { o: 0.55 }); for (let i = 0; i < 10; i++) p.p(`M${46 + i * 46} 344L${56 + i * 46} 486H${72 + i * 46}L${56 + i * 46} 344Z`, '#5c0e08', { o: 0.2 }).p(`M${30 + i * 46} 344L${32 + i * 46} 486H${46 + i * 46}L${36 + i * 46} 344Z`, '#ffffff', { o: 0.25 }); p.p('M20 344H460V354H20Z', '#5c0e08', { o: 0.18 }); });
 });
 
 /** A neighbourhood house from the front: brick, a broad window (72 to 296, 232 to 368), a glass door, a flat roof with a deep edge. */

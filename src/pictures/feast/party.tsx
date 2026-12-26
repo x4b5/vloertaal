@@ -53,6 +53,7 @@ export default {
   'w.taart': () => roomtaart(),
   'w.borrel': () => (
     <g transform="translate(-9 -16) scale(1.15)">
+      <g transform="translate(0 14)">
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={23} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 51.6, y: 66, rotate: 6, scale: 0.5, elbow: [53, 90], keep: true, hold: (
         <g transform="translate(0 8) rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}
@@ -70,9 +71,7 @@ export default {
         </g>
       ) }]} />
       {/* Standing table */}
-      <Ground cx={60} cy={107} rx={20} ry={3} />
-      <rect x="57" y="96" width="6" height="10" fill={PAL.slate} />
-      <ellipse cx="60" cy="106" rx="14" ry="3" fill={PAL.slate} />
+      <rect x="57" y="96" width="6" height="14" fill={PAL.slate} />
       <ellipse cx="60" cy="96" rx="48" ry="6" fill={PAL.slateDark} />
       <ellipse cx="60" cy="93.6" rx="48" ry="6" fill={PAL.wood} />
       {/* Bowl of bitterballen */}
@@ -84,6 +83,7 @@ export default {
       ))}
       <path d="M45 86H75Q74 95 60 95Q46 95 45 86Z" fill={PAL.sky} />
       <path d="M67 86H75Q74 94 65 94.8Z" fill={PAL.skyShade} />
+      </g>
     </g>
   ),
 

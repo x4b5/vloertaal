@@ -40,7 +40,7 @@ function Reuse({ draw, x, y, s }: { draw: () => JSX.Element; x: number; y: numbe
 function Desk() {
   return (
     <g>
-      <Voorkant x0={14} x1={106} y={76} floor={105} />
+      <Voorkant x0={14} x1={106} y={76} floor={126} />
       <Blad x0={10} x1={110} y={67.4} h={5.4} />
     </g>
   );

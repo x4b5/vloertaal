@@ -1,3 +1,4 @@
+import { koortsthermometer } from './echt/zesentwintigste';
 import { Zwangere } from './leven/zwanger';
 import { spuitmiddel } from './echt/zestiende';
 import { Bus } from './echt/voertuigen';
@@ -119,20 +120,6 @@ function NameCard({ x, y, w, h, band = PAL.red, rot = 0 }: { x: number; y: numbe
       <rect x={x} y={y} width={w} height={h} rx="5" fill={PAL.white} />
       <path d={`M${x} ${y + bh}V${y + 5}Q${x} ${y} ${x + 5} ${y}H${x + w - 5}Q${x + w} ${y} ${x + w} ${y + 5}V${y + bh}Z`} fill={band} />
       <path d={`M${x + w * 0.18} ${y + bh + (h - bh) * 0.52}H${x + w * 0.82}`} stroke={PAL.ink} strokeWidth="4.2" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** A thermometer, bulb at (x, y), leaning `rot` degrees, the red column high (fever). */
-function Thermometer({ x, y, rot = 18, len = 40 }: { x: number; y: number; rot?: number; len?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(${rot})`}>
-      <rect x="-5.5" y={-len} width="11" height={len} rx="5.5" fill={PAL.paperShade} />
-      <rect x="-5.5" y={-len} width="9" height={len} rx="4.5" fill={PAL.white} />
-      <rect x="-2" y={-len * 0.82} width="4" height={len * 0.82} rx="2" fill={PAL.red} />
-      <circle cx="0" cy="2" r="8" fill={PAL.red} />
-      <circle cx="2.4" cy="4" r="4.6" fill={PAL.redShade} opacity=".6" />
-      <path d={`M3 ${-len * 0.7}H6M3 ${-len * 0.5}H6M3 ${-len * 0.3}H6`} stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
     </g>
   );
 }
@@ -333,7 +320,7 @@ export default {
           <path d="M40.8 52.6Q60 48.2 80.4 53.6L80 57Q60 51.6 41 56Z" fill={PAL.blueLight} />
         </g>
       )} />
-      <Thermometer x={84} y={40} rot={24} len={36} />
+      {koortsthermometer()}
     </g>
   ),
 

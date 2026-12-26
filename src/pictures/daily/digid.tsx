@@ -98,7 +98,7 @@ export default {
   // "schatten": to estimate (memory picture) — Amina thinks: about how many coins are in the jar?
   'w.schatten': () => (
     <g strokeLinecap="round">
-      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', mirror: true, pose: 'fist', x: 33, y: 92, rotate: 24, scale: 0.46, elbow: [14, 116] }]} />
+      <Bust who="amina" x={36} y={116} scale={0.68} expr="thinking" bold tilt={-4} reach={[{ side: 'l', mirror: true, pose: 'rug', x: 33, y: 95, rotate: 26, scale: 0.46, elbow: [14, 116] }]} />
       {muntenpot()}
       <path d="M77 14Q83 6 89 14T101 14M77 25Q83 17 89 25T101 25" stroke={PAL.sky} strokeWidth="5" fill="none" />
     </g>

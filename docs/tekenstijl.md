@@ -1054,3 +1054,10 @@ recht, de cao, de wet, de vakbond, het UWV, de WW, de Belastingdienst, the allow
 subjects where a drawing makes light of it or points at someone (geweld, bedreigen, uitschelden,
 discriminatie, mensenhandel, uitbuiting, het slachtoffer, het strafblad, de drugs), and eerlijk (two
 meanings).
+
+## Who sits, sits (26 December 2026)
+
+- A whole person who sits is a `Pose` on a real chair: the hip on the seat, the knee at the edge, the feet on the floor. Never loose legs drawn under a table.
+- People drawn as a `Bust` behind a table are a close-up. The front of that table runs out of the picture at the bottom (`Voorkant` with `floor` past 120). A low table with short feet leaves no room for their legs.
+- The table is as wide as the people behind it: no body may show beside or under its top.
+- A hand at your own face, or on what you point at with your back to us, shows its back: pose `rug` or `press`, not `fist` or `point`.

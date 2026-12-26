@@ -15,7 +15,7 @@ export default {
       {/* She writes the last point of her list; the pad lies flat on the table, the bag for tomorrow stands ready */}
       <Bust who="amina" x={42} y={94} scale={0.72} expr="thinking" gaze={[-0.2, 1]} bold />
       <rect x="4" y="84" width="112" height="20" rx="2.500" fill={PAL.card} />
-      <rect x="4" y="99" width="112" height="7" rx="1.600" fill={PAL.cardShade} />
+      <rect x="4" y="101" width="112" height="25" fill={PAL.cardShade} />
       <g transform="translate(112 54) scale(1.3)">{rugtasRood()}</g>
       <path d="M16 82H62L68 98.5H8Z" fill={PAL.paperShade} transform="translate(0 1.400)" />
       <path d="M16 82H62L68 98.5H8Z" fill={PAL.white} />

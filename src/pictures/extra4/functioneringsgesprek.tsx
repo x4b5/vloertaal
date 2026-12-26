@@ -29,7 +29,7 @@ export default {
 </>
 ) }]} />
       {/* The table */}
-      <Voorkant x0={11} x1={109} y={96} floor={109} />
+      <Voorkant x0={11} x1={109} y={96} floor={126} />
       <Blad x0={6} x1={114} y={91} h={4.6} />
     </g>
   ),

@@ -546,7 +546,7 @@ export default {
         );
       }))}
       {/* Covering hand, its finger on a key */}
-      <Hand pose="point" x={100} y={108} rotate={-34} scale={0.74} arm={40} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="press" x={92.5} y={109} rotate={-26} scale={0.74} arm={40} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
     </g>
   ),
 

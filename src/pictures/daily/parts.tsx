@@ -114,7 +114,7 @@ export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: num
 export function Desk({ y = 92, color = PAL.wood, shade = PAL.woodShade }: { y?: number; color?: string; shade?: string }) {
   return (
     <g>
-      <Voorkant x0={12} x1={108} y={y + 7} floor={110} />
+      <Voorkant x0={12} x1={108} y={y + 7} floor={126} />
       <Blad x0={8} x1={112} y={y + 1} top={color === PAL.wood ? undefined : color} edge={color === PAL.wood ? undefined : shade} />
     </g>
   );

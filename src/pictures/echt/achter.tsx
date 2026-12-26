@@ -192,12 +192,12 @@ export const cursisten = teken('cursisten', (p) => {
   rugje(p, 352, 484, 0.98, { haar: '#6b4226', huid: HUID.licht, shirt: '#ea7a1e' });
 });
 
-/** The operator on an office chair, seen from behind, both hands on the desk in front. The seat's foot stands at (240, 416). */
+/** The operator on an office chair, seen from behind, both hands on the desk in front. The seat's foot stands at (240, 462). */
 export const operator = teken('operator', (p) => {
   const huid = '#e9b694';
-  p.p('M236 372H246V404H236Z', p.lin(236, 0, 246, 0, [0, '#8b98a1'], [1, '#2d373e']));
-  p.p('M240 396C214 398 190 404 178 414L186 418C204 410 224 408 240 408S276 410 294 418L302 414C290 404 266 398 240 396Z', p.lin(0, 396, 0, 418, [0, '#4a565f'], [1, '#171d22']));
-  for (const x of [182, 240, 298]) p.e(x, 419, 7, 5, '#171d22');
+  p.p('M234 392H248V446H234Z', p.lin(234, 0, 248, 0, [0, '#8b98a1'], [1, '#2d373e']));
+  p.p('M240 434C206 436 176 444 160 456L170 462C192 452 218 449 240 449S288 452 310 462L320 456C304 444 274 436 240 434Z', p.lin(0, 434, 0, 462, [0, '#4a565f'], [1, '#171d22']));
+  for (const x of [166, 240, 314]) p.e(x, x === 240 ? 456 : 463, 9, 7, '#171d22');
   for (const k of [-1, 1]) {
     p.g(`translate(240 0) scale(${k} 1)`, () => {
       // The hand flat on the desk, the forearm from the elbow up to it, then the upper arm from the shoulder
@@ -207,6 +207,8 @@ export const operator = teken('operator', (p) => {
     });
   }
   rugje(p, 240, 378, 0.92, { haar: '#6b4226', huid, shirt: '#2f74b5' });
+  // His hips on the seat, the seat wider than the back
+  p.p('M178 376C176 396 180 408 194 412H286C300 408 304 396 302 376Z', p.lin(0, 376, 0, 412, [0, '#2c4660'], [1, '#14222f'])).p('M150 402C150 394 160 390 172 392C214 398 266 398 308 392C320 390 330 394 330 402C330 416 318 422 300 422H180C162 422 150 416 150 402Z', p.lin(0, 390, 0, 422, [0, '#55636d'], [0.5, '#323e46'], [1, '#12171b'])).l('M160 400C210 406 270 406 320 400', '#ffffff', 2, { o: 0.25 });
   p.p('M184 316C196 306 284 306 296 316C302 334 300 362 294 380C278 390 202 390 186 380C180 362 178 334 184 316Z', p.lin(180, 306, 300, 390, [0, '#6c7a84'], [0.35, '#3c4850'], [1, '#12171b'])).l('M192 320C216 312 264 312 288 320', '#ffffff', 2.4, { o: 0.35 }).l('M196 334V374M284 334V374', '#0d1114', 2.4, { o: 0.5 });
 });
 

@@ -124,7 +124,7 @@ export default {
     <g>
       <Bust who="bram" x={33} y={106} scale={0.6} expr="pleased" />
       <Bust who="amina" x={88} y={106} scale={0.66} expr="pleased" talk />
-      <Voorkant x0={11} x1={109} y={104} floor={117} />
+      <Voorkant x0={11} x1={109} y={104} floor={126} />
       <Blad x0={6} x1={114} y={97} h={5.5} />
     </g>
   ),

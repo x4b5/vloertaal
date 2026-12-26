@@ -149,7 +149,7 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
 function Table({ x0, x1, y }: { x0: number; x1: number; y: number }) {
   return (
     <g>
-      <Voorkant x0={x0 + 3} x1={x1 - 3} y={y + 6} />
+      <Voorkant x0={x0 + 3} x1={x1 - 3} y={y + 6} floor={126} />
       <Blad x0={x0} x1={x1} y={y + 1} h={4.8} />
     </g>
   );

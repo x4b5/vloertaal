@@ -1,7 +1,7 @@
 import { gesprek } from './echt/achtste';
 import { voetspoor } from './echt/figspul2';
 import { bedieningspaneel } from './echt/eenentwintigste';
-import { Blad } from './zitten';
+import { Blad, Voorkant } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
@@ -130,7 +130,8 @@ export default {
   // talking on their feet, nor the job interview).
   'w.gesprek': () => gesprek(
     <g>
-      <Blad x0={4} x1={116} y={100} h={7} />
+      <Voorkant x0={-6} x1={126} y={108} floor={130} />
+      <Blad x0={-8} x1={128} y={100} h={7} />
       <g transform="translate(35.400 63) scale(.42)">
       {[[8, PAL.blue, PAL.blueShade], [84, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
         <g key={x as number}>
