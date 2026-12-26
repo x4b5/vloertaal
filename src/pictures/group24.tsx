@@ -1,7 +1,7 @@
+import { Zwangere } from './leven/zwanger';
 import { spuitmiddel } from './echt/zestiende';
 import { Bus } from './echt/voertuigen';
 import { beerEnBlokken } from './echt/veertiende';
-import { Babybuik } from './gedeeld';
 import { spellen } from './echt/vijfde';
 import { ontbijt } from './echt/vijfde';
 import { Waarschuwing } from './echt/borden';
@@ -289,9 +289,7 @@ export default {
   'w.zwanger': () => (
     <g>
       <Ground cx={58} cy={106} rx={30} ry={4} />
-      <Figure who="amina" x={54} y={106} s={1.08} step={0.12} expr="pleased" near={[[3, -57], [15, -62]]} far={[[2, -50], [14, -43.5]]}>
-        <Babybuik />
-      </Figure>
+      <Zwangere x={54} y={106} s={1.08} />
     </g>
   ),
 

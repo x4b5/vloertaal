@@ -1,18 +1,17 @@
+import { Bus } from '../echt/voertuigen';
 import { halWit } from '../echt/panden';
 import type { JSX } from 'react';
-import { Arrow } from '../kitMeer';
-import { Box, PAL } from '../kit';
+import { Box } from '../kit';
 
 export default {
-  // "de leverancier": the supplier (the company that sends the goods) — the supplier's building, a
-  // factory hall with a saw-tooth roof and a loading door, and a box going out of it on a sky-blue arrow:
-  // the company that sends.
+  // "de leverancier": the supplier (the company that sends the goods) — the van of the supplier has come to the
+  // hall, the boxes it brought stand beside it.
   'w.leverancier': () => (
     <g strokeLinejoin="round">
-      <g transform="translate(-2 8) scale(.9)">{halWit()}</g>
-      {/* A box goes out */}
-      <Box x={84} y={80} w={22} h={20} depth={7} />
-      <Arrow from={[80, 60]} to={[112, 60]} color={PAL.sky} width={7} head={12} />
+      <g transform="translate(30 -10) scale(.78)">{halWit()}</g>
+      <Bus kleur="#2f78b4" x={44} y={106} s={0.72} />
+      <Box x={90} y={84} w={20} h={18} depth={7} />
+      <Box x={92} y={68} w={17} h={16} depth={6} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
