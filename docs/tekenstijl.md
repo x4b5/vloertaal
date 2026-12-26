@@ -792,6 +792,16 @@ The owner asked whether the earplug sign was right, and to check that the signs 
 - The stop sign (de stop) is the real one with the word on it (the owner, 26 December 2026: a sign with a hand does not exist). It is an exception to "No text in pictures".
 - Escape and first aid: green with a white symbol; the man runs through a door.
 
+## Where an arm comes from
+
+The owner, 26 December 2026: a hand "comes from below, that is just not right", and a screwdriver held the wrong way round.
+
+- An arm comes into the picture from where the person stands: beside a door, behind a workbench, in front of a shelf. Not straight up from the bottom edge because there is room.
+- A tool in a fist: the thumb is on the side of the tool's working end. Something with a handle is held by the handle.
+- A key, a knock or a push is shown from the side, so that you see the hand touch the door.
+- A hard hat on a head is `HelmOp` (`src/pictures/bust.tsx`): it is turned with the head. `HardHat` is for a helmet that lies somewhere.
+- Cars stand along the road: turn the road, not the cars.
+
 ## Template
 
 ```tsx
