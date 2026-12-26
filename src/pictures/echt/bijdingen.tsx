@@ -110,13 +110,13 @@ export const halfHuisRechts = halfHuis(true);
 /** The wall of a house with a window whose frame is half painted green, a ladder and a paint bucket. */
 export const verfMuur = teken('verfmuur', (p) => {
   p.grond(250, 428, 205, 16, 0.4);
-  p.v(blok(248, 40, 196, 386), p.lin(248, 40, 444, 426, [0, '#d98a68'], [0.5, '#c06a4a'], [1, '#8f4430']), () => stenen(p, 248, 446, 46, 430, '#b8593d'));
-  p.p(blok(236, 30, 216, 16, 2), p.lin(0, 30, 0, 46, [0, '#ffffff'], [1, '#a9b3b8']));
+  p.v(blok(150, 40, 294, 386), p.lin(150, 40, 444, 426, [0, '#d98a68'], [0.5, '#c06a4a'], [1, '#8f4430']), () => stenen(p, 150, 446, 46, 430, '#b8593d'));
+  p.p(blok(138, 30, 314, 16, 2), p.lin(0, 30, 0, 46, [0, '#ffffff'], [1, '#a9b3b8']));
   ruit(p, 304, 148, 96, 122);
   p.p('M296 140H352V150H306V250L300 246L296 252Z', p.lin(296, 140, 312, 250, [0, '#4fae6c'], [1, '#2c7a46']));
-  p.p(blok(248, 404, 196, 22), '#59646c', { o: 0.75 });
-  for (const d of ['M136 424L200 160', 'M208 424L252 160']) buis(p, d, 13);
-  for (let i = 0; i < 6; i++) { const t = 0.1 + i * 0.155; p.l(`M${136 + 64 * t} ${424 - 264 * t}L${208 + 44 * t} ${424 - 264 * t}`, '#5c6870', 11, { cap: 'butt' }).l(`M${136 + 64 * t} ${421 - 264 * t}L${208 + 44 * t} ${421 - 264 * t}`, '#dfe6ea', 5, { cap: 'butt' }); }
+  p.p(blok(150, 404, 294, 22), '#59646c', { o: 0.75 });
+  for (const d of ['M160 424L176 104', 'M250 424L242 104']) buis(p, d, 13);
+  for (let i = 0; i < 8; i++) { const t = 0.08 + i * 0.12; p.l(`M${160 + 16 * t} ${424 - 320 * t}L${250 - 8 * t} ${424 - 320 * t}`, '#5c6870', 11, { cap: 'butt' }).l(`M${160 + 16 * t} ${421 - 320 * t}L${250 - 8 * t} ${421 - 320 * t}`, '#dfe6ea', 5, { cap: 'butt' }); }
   p.p('M38 368H114L106 424H46Z', p.lin(38, 0, 114, 0, [0, '#eef2f4'], [0.35, '#c3ccd2'], [1, '#6d7b85'])).e(76, 368, 38, 9, '#8a98a2').e(76, 369, 33, 7, '#3f9a5c').e(70, 367, 14, 2.6, '#9ad9ae', { o: 0.8 });
   p.p('M46 372C50 384 54 392 56 400C60 396 58 384 60 374Z', '#3f9a5c').l('M40 368C44 322 108 322 112 368', '#5c6870', 4);
 });
@@ -265,14 +265,3 @@ export const hal = teken('halopen', (p) => {
   p.p('M376 180L424 160V440L376 424Z', p.lin(376, 0, 424, 0, [0, '#c3ced5'], [1, '#f8fafb'])).p('M388 200L412 192V248L388 252Z', '#a9c9de').l('M384 300V328', '#46525a', 7);
 });
 
-/** A two-post car lift: the arms with their pads reach under the car. */
-export const hefbrug = teken('hefbrug', (p) => {
-  p.grond(56, 424, 44, 10, 0.4).grond(424, 424, 44, 10, 0.4);
-  for (const [x, r] of [[34, false], [414, true]] as const) {
-    p.p(blok(x - 12, 412, 56, 12, 2), '#59646c');
-    p.p(blok(x, 40, 32, 374, 3), p.lin(x, 0, x + 32, 0, [0, '#6fb4e6'], [0.35, '#2f78b7'], [1, '#143a5e'])).p(blok(r ? x + 3 : x + 17, 48, 12, 360), '#11293f', { o: 0.75 });
-    p.p(blok(x - 5, 206, 42, 56, 4), p.lin(x, 0, x + 36, 0, [0, '#f6c945'], [1, '#a5771a']));
-  }
-  p.p('M64 226H416V242H64Z', p.lin(0, 226, 0, 242, [0, '#c3ced5'], [0.4, '#7d8b95'], [1, '#333d44']));
-  for (const x of [150, 330]) p.p(blok(x - 14, 212, 28, 14, 3), '#20272c');
-});

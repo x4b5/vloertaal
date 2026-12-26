@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Ground, PAL, Shine, limb, type Pt } from '../kit';
-import { Boot } from '../gear';
+import { Boot } from '../echt/werkschoen';
 
 const NEAR: [Pt, Pt, Pt] = [[56, 26], [82, 52], [72, 82]];
 const FAR: [Pt, Pt, Pt] = [[40, 26], [50, 58], [34, 82]];

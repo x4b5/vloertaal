@@ -7,7 +7,7 @@ import { PoseFrame, poseParts } from '../poses';
 const PLEK = { x: 85, y: 84, s: 1.05, left: true };
 /** Bram on his knees, bent over the chest, his arms straight down from his shoulders. */
 const helper = poseParts({
-  who: 'bram', ...PLEK, lean: 40, tilt: -6, emotion: 'serious', gaze: [0.4, 1], hand: false, thighFront: true,
+  who: 'bram', ...PLEK, lean: 40, tilt: -6, emotion: 'serious', gaze: [0.2, 1.8], hand: false, thighFront: true,
   near: [[10, 11], [-14, 10]], far: [[13, 10], [-10, 9]], nearArm: [[29.5, -15], [30, -1]], farArm: [[28, -14], [28, 1]],
 });
 
@@ -28,8 +28,9 @@ export default {
       <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<Kop who="henk" emotion="rest" gaze={[0, 0]} />} />
       {/* The two flat hands on the chest, one on the other */}
       <Move kind="fast" dy={-20}>
+        <Hand pose="side" x={62} y={87.4} rotate={-84} scale={0.33} skin={SKIN.bram} mirror />
         <PoseFrame {...PLEK}>{helper.nearArm}</PoseFrame>
-        <Hand pose="side" x={57} y={86} rotate={-80} scale={0.31} skin={SKIN.bram} mirror />
+        <Hand pose="side" x={60.5} y={83.6} rotate={-96} scale={0.33} skin={SKIN.bram} mirror />
       </Move>
       <Motion x={53} y={78} dir={205} spread={30} n={2} len={6} gap={15} color={PAL.line} width={2.6} />
     </g>

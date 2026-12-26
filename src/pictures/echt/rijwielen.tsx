@@ -14,7 +14,7 @@ const onder = (p: Teken, r: Plek, x: number, y: number, w: number, h = 34): void
 const DONKER = '#39434a';
 
 /** The bike: the middle at depth 60, the front wheel to the right. */
-function fietsArt(p: Teken, kleur: string, accu: boolean): void {
+function fietsArt(p: Teken, kleur: string, accu: boolean, lek = false): void {
   const r = kijk(470, 120, 300, { hoek: 30, neer: 11, ver: 1700 }, [0, 480, 418]);
   onder(p, r, 235, 60, 216, 30);
   const y = 60;
@@ -34,8 +34,13 @@ function fietsArt(p: Teken, kleur: string, accu: boolean): void {
   // The far crank and pedal, the wheels in their mudguards
   stang(p, r, [[214, 72, 84], [240, 76, 122]], 9, '#aab5bc');
   stang(p, r, [[230, 78, 124], [250, 78, 124]], 13, DONKER);
-  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu ? undefined : -200 });
-  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu ? undefined : -200 });
+  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu || lek ? undefined : -200 });
+  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu || lek ? undefined : -200 });
+  if (lek) {
+    // The front tyre is flat: it lies spread out on the ground under the rim
+    const [u, v] = r(384, y - 9, 0);
+    p.p(`M${u - 56} ${v - 44}C${u - 62} ${v - 22} ${u - 74} ${v - 6} ${u - 60} ${v + 4}C${u - 30} ${v + 10} ${u + 26} ${v + 14} ${u + 58} ${v + 12}C${u + 72} ${v + 4} ${u + 58} ${v - 18} ${u + 52} ${v - 34}C${u + 30} ${v - 2} ${u - 34} ${v - 10} ${u - 56} ${v - 44}Z`, p.lin(0, v - 40, 0, v + 12, [0, '#39434a'], [0.6, '#1f262b'], [1, '#0a0d0f'])).l(`M${u - 48} ${v - 6}C${u - 20} ${v + 2} ${u + 16} ${v - 2} ${u + 46} ${v + 3}`, '#77858f', 2.4);
+  }
   // The rack with its stays
   stang(p, r, [[30, 78, 196], [150, 78, 200]], 7, DONKER);
   stang(p, r, [[88, 74, 90], [70, 78, 196]], 7, DONKER);
@@ -86,6 +91,7 @@ function fietsArt(p: Teken, kleur: string, accu: boolean): void {
   p.p(blok(lx - 16, ly - 15, 27, 30, 9), p.lin(0, ly - 15, 0, ly + 15, [0, '#7d8a92'], [1, '#1b2125'])).e(lx + 11, ly, 12, 16, '#eef2f4').e(lx + 12, ly, 9, 13, p.rad(lx + 11, ly - 2, 10, 14, [0, '#fffce0'], [0.6, '#ffe27a'], [1, '#e0a21c']));
 }
 export const fiets = rijdt(teken('fiets', (p) => fietsArt(p, '#2f78c0', false)), 'slow', -40, 0);
+export const fietsLek = teken('fiets-lek', (p) => fietsArt(p, '#2f78c0', false, true));
 export const ebike = teken('ebike', (p) => fietsArt(p, '#2f9152', true));
 
 /** The wheelchair: it faces right, to us. */

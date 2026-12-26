@@ -170,10 +170,10 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="bram" x={34} y={118} scale={0.72} expr="neutral" bold bare trui={[PAL.sky, PAL.skyShade]} />
       {/* The doctor listens: the tube runs from her ears to the disc on his chest */}
-      <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'l', pose: 'pinch', x: 63, y: 107, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
+      <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'l', pose: 'pinch', x: 58, y: 106, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
         <g>
-          <path d="M92.5 105Q90 114 74 109Q60 104 48 102" fill="none" stroke={PAL.slateDark} strokeWidth="3" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.mist} strokeWidth="1" />
-          <circle cx="45" cy="102" r="7" fill={PAL.steelDark} /><circle cx="44.4" cy="101.4" r="5.2" fill={PAL.silver} />
+          <path d="M92.5 105Q88 116 71 110Q56 104 43 101" fill="none" stroke={PAL.slateDark} strokeWidth="3" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.mist} strokeWidth="1" />
+          <circle cx="40" cy="101" r="7" fill={PAL.steelDark} /><circle cx="39.4" cy="100.4" r="5.2" fill={PAL.silver} />
         </g>
       ), keep: true }]} />
     </g>

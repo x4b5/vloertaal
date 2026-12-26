@@ -1,4 +1,4 @@
-import { zebravloer } from '../echt/figspul2';
+import { oversteek } from '../echt/zesde';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Forklift } from '../gear';
@@ -11,13 +11,13 @@ export default {
   'w.voetganger': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The floor: the grey lane far back, the crossing in front */}
-      {zebravloer()}
+      {oversteek()}
       {/* The small forklift far back in the lane */}
-      <g transform="translate(84 38) scale(0.26)">
+      <g transform="translate(52 34) scale(0.27)">
         <Forklift load={false} />
       </g>
       {/* Bram walking across */}
-      <Figure who="bram" x={52} y={104} s={0.9} step={0.7} />
+      <Figure who="bram" x={42} y={102} s={0.9} step={0.7} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

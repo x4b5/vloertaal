@@ -1,7 +1,7 @@
 import { treden } from '../echt/plekken';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
-import { Boot } from '../gear';
+import { Boot } from '../echt/werkschoen';
 
 export default {
   // "de stap": the step (one small part of a task) — a task as three steps up to the tick at the top

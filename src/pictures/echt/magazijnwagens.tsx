@@ -137,8 +137,10 @@ export const staliftAchter = teken('staliftachter', (p) => {
 export const staliftVoor = teken('staliftvoor', (p) => {
   const r = lift;
   // The knee pad and the mast before the client's knees
-  stang(p, r, [[326, 85, 120], [286, 85, 124]], 12, STAAL);
-  kist(p, r, [262, 40, 88], 22, 92, 70, '#22282c');
+  stang(p, r, [[326, 85, 120], [216, 85, 124]], 12, STAAL);
+  kist(p, r, [194, 40, 88], 20, 92, 70, '#22282c');
+  // The two grips the client holds
+  for (const y of [118, 52]) stang(p, r, [[326, y, 236], [246, y, 246]], 12, STAAL);
   kist(p, r, [318, 68, 24], 32, 36, 356, '#2c7fc0');
   p.op(zij(r, 380, 67), () => p.p(blok(322, 150, 24, 60, 4), '#ffffff').p('M327 156H341V172H327Z', '#3f9a4a').p('M327 180H341V200H327Z', '#c9d2d7'));
   stang(p, r, [[20, 10, 22], [330, 10, 22]], 18, '#c3ccd2');

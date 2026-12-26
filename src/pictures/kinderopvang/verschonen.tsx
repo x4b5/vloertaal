@@ -1,7 +1,8 @@
+import { verschonen } from '../echt/zesde';
 import { luier, verschoonkussen } from '../echt/bijplekken';
 import { ChildHead } from '../child';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, limb } from '../kit';
+import { PAL, SKIN, limb } from '../kit';
 
 export default {
   // "verschonen": to change (a nappy) — round 8, 5 December 2026: seen from the side, a baby lies on
@@ -9,7 +10,7 @@ export default {
   // clean white nappy down to it, a sparkle on it. Before, only the mat and the nappies: the
   // perspective was strange and nobody was being changed.
   // On the intro card the hand brings the clean nappy down (once: one change).
-  'w.verschonen': () => (
+  'w.verschonen': () => verschonen(
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The changing mat from the side: padded, with raised ends */}
       {verschoonkussen()}
@@ -38,12 +39,7 @@ export default {
       <path className="pic-fine" d="M65.4 68.6Q64.6 70.4 62.8 70.8M67.6 70.6Q66.6 72.4 64.6 72.6M68 73.4Q66.8 74.6 65 74.4M60 71.6Q62.4 72 62 74.6" fill="none" stroke={SKIN.bram[1]} strokeWidth=".9" />
       <ChildHead x={43.6} y={73} s={0.6} rot={-78} age="baby" hair="baby" tone="blond" skin={SKIN.bram} expr="joy" bold />
       <path d="M41 66Q46.6 71 43 83" fill="none" stroke={PAL.yellowShade} strokeWidth="2.6" />
-      {/* One hand of the carer round the ankles, the other closes the tape */}
-      <Hand pose="grip" x={102.6} y={43} rotate={-96} scale={0.6} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={44} />
-      <Move kind="from" dy={-14} once>
-        <path d="M70 67.4L81.4 65.4L82.4 72L71 73.4Z" fill={PAL.sky} />
-        <Hand pose="pinch" x={57} y={48} rotate={140} scale={0.54} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={130} mirror />
-      </Move>
-    </g>
+    </g>,
+    <path d="M70 67.4L81.4 65.4L82.4 72L71 73.4Z" fill={PAL.sky} />,
   ),
 } as Record<string, () => JSX.Element>;

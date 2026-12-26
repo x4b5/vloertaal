@@ -1,8 +1,9 @@
+import { veilig } from './echt/zesde';
 import { Telefoon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
-import { ExclaimMark, Tick } from './kitMeer';
+import { ExclaimMark } from './kitMeer';
 import { Box, QuestionMark, Ground, PAL, Shade, Shine, r1 } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
@@ -100,14 +101,7 @@ const pictures: Record<string, () => JSX.Element> = {
 
   // "veilig": safe — the same orange ladder against the same wall, standing as it should: both
   // rubber feet on the floor, the top against the wall, and a green tick badge.
-  'w.veilig': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={44} ry={4} />
-      <Wall />
-      <Ladder x={42} y={102} />
-      <Tick x={20} y={40} r={13} color={PAL.ok} shade={PAL.okShade} />
-    </g>
-  ),
+  'w.veilig': veilig,
 
   // "er is iets mis": something is wrong — Bram, worried, tells Henk; his bubble holds a red "!"
   // (the conversation of "vragen" and the Gesprek family).

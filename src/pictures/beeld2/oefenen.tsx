@@ -34,7 +34,7 @@ export default {
   // choice, the right card ticked green, the progress bar half full. A memory picture ('hook').
   'w.oefenen': () => (
     <g>
-      <Bust who="bram" x={40} y={128} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 86, y: 100, rotate: 4, scale: 0.6, elbow: [99, 128], keep: true, hold: <g transform="translate(25.800 25.200) scale(.7)"><PracticePhone x={68} y={20} /></g> }]} />
+      <Bust who="bram" x={40} y={128} scale={0.74} expr="pleased" gaze={[1.6, 0.5]} bold reach={[{ side: 'r', pose: 'vel', x: 86, y: 100, rotate: 4, scale: 0.6, elbow: [99, 128], keep: true, hold: <g transform="translate(86 66) skewY(12) scale(.56 .72) translate(-86 -58)"><PracticePhone x={68} y={20} /></g> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,3 +1,4 @@
+import { veiligheidsschoenen } from './echt/zesde';
 import { stopbord } from './echt/borden';
 import { vluchtman } from './echt/borden';
 import { vuur, vuurdoos } from './echt/werkspul';
@@ -5,7 +6,7 @@ import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
 import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Bust, HelmOp } from './bust';
-import { Boot, Glove, HardHat, Vest } from './gear';
+import { Glove, HardHat, Vest } from './gear';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -29,13 +30,7 @@ export default {
   ),
 
   // "de veiligheidsschoenen": the safety shoes — a pair of boots with steel toe caps
-  'w.veiligheidsschoenen': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4.5} />
-      <Boot x={22} y={-6} s={0.84} dark />
-      <Boot x={-4} y={6} s={0.96} />
-    </g>
-  ),
+  'w.veiligheidsschoenen': veiligheidsschoenen,
 
   // "het hesje": the safety vest — an orange hi-vis vest with silver reflective bands, a zip and an
   // ID holder on the chest

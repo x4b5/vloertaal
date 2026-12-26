@@ -1,3 +1,4 @@
+import { formulierTafel } from './echt/vierde';
 import { Biljet } from './echt/biljet';
 import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
@@ -276,10 +277,11 @@ export default {
       <JobCard x={46} y={8} icon="box" />
       <JobCard x={78} y={10} icon="leaf" rot={4} />
       <Bust who="amina" x={40} y={87} scale={0.44} expr="pleased" />
-      <rect x="70" y="58" width="34" height="24" rx="3" fill={PAL.slate} />
-      <rect x="73" y="61" width="28" height="18" rx="2" fill={TINT} />
-      <rect x="84" y="81" width="6" height="6" fill={PAL.slateDark} />
+      {/* Her screen, its back to us */}
+      <path d="M58 60L84 57V80L58 82Z" fill={PAL.slate} /><path d="M58 60L56.500 61.500V82.500L58 82Z" fill={PAL.slateDark} /><path d="M69 81H76V86H69ZM64 85H81V87H64Z" fill={PAL.slateDark} /><circle cx="71" cy="69" r="2.4" fill={PAL.steel} />
       <Table x0={6} x1={114} y={86} />
+      {/* The one who looks for work, before the desk */}
+      <Bust who="bram" bare x={97} y={122} scale={0.56} expr="pleased" />
     </g>
   ),
 
@@ -343,15 +345,15 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 76, y: 112, rotate: 6, scale: 0.46, elbow: [68, 124], keep: true, hold: (
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 81, y: 104, rotate: 4, scale: 0.6, elbow: [84, 122], keep: true, hold: (
         <Move kind="turn" turn={-25} at={[75, 96]}>
-          <g transform="rotate(6 75 80)">
-            <Telefoon x={65} y={60} w={20} h={37} />
+          <g transform="rotate(4 78 78)">
+            <Telefoon x={68.5} y={56} w={20} h={38} />
           </g>
         </Move>
       ) }]} />
-      <Bubble x={64} y={4} w={48} h={42} naar={[48.3, 81.9, 74]} zak={7.5}>
-        <Calendar x={74} y={15} w={28} h={26} mark={6} />
+      <Bubble x={66} y={3} w={46} h={38} naar={[48.3, 81.9, 74]} zak={7.5}>
+        <Calendar x={76} y={12} w={26} h={24} mark={6} />
       </Bubble>
     </g>
   ),
@@ -375,22 +377,9 @@ export default {
   // On the intro card it plays once and slowly (it happens once: you sign up once).
   'w.inschrijven': () => (
     <g>
-      <Paper x={22} y={10} w={62} h={74}>
-        <path d="M30 20H60" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
-        {[0, 1, 2, 3].map((i) => (
-          <g key={i}>
-            <rect x="30" y={30 + i * 13} width="8" height="8" rx="2" fill="none" stroke={PAL.sky} strokeWidth="2.2" />
-            <path d={`M43 ${34 + i * 13}H${[74, 68, 74, 62][i]}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-          </g>
-        ))}
-        <path d="M31 33.5L33.5 36L38 30.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M31 46.5L33.5 49L38 43.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      </Paper>
-      <rect x="4" y="86" width="112" height="24" rx="3" fill={PAL.wood} />
-      <rect x="4" y="80" width="112" height="9" rx="3" fill={PAL.card} />
-      <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
+      {formulierTafel()}
       <Move kind="from" dx={-6} dy={-24} once>
-        <WritingHand x={62} y={58} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
+        <WritingHand x={58} y={74} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       </Move>
     </g>
   ),

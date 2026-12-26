@@ -1,3 +1,4 @@
+import { rookplek } from './echt/vijfde';
 import { doekGeel } from './echt/streng';
 import { gladplas } from './echt/figspul2';
 import { hangslotDicht } from './echt/dagelijks';
@@ -389,29 +390,7 @@ const pictures: Record<string, () => JSX.Element> = {
 
   // "de rookplek": the smoking area — an outdoor bench next to a standing ashtray with a smoking cigarette
   // On the intro card the smoke rises from the cigarette: it dissolves as it rises, then comes again (the owner, 30 November 2026).
-  'w.rookplek': () => (
-    <g>
-      <Ground cx={56} cy={105} rx={48} ry={4.5} />
-      {/* Bench */}
-      <rect x="12" y="58" width="56" height="8" rx="3" fill={PAL.wood} />
-      <rect x="12" y="70" width="56" height="8" rx="3" fill={PAL.wood} />
-      <rect x="10" y="80" width="60" height="8" rx="3" fill={PAL.card} />
-      <path d="M18 88V104M62 88V104M18 66V82M62 66V82" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-      {/* Standing ashtray */}
-      <rect x="80" y="54" width="22" height="50" rx="5" fill={PAL.steel} />
-      <rect x="94" y="54" width="8" height="50" rx="4" fill={PAL.slate} opacity=".5" />
-      <ellipse cx="91" cy="52" rx="15" ry="5" fill={PAL.slate} />
-      <ellipse cx="91" cy="51" rx="11" ry="3" fill={PAL.slateDark} />
-      <Shine d="M84 62V92" opacity={0.5} />
-      {/* Cigarette and smoke */}
-      <rect x="76" y="44" width="20" height="5" rx="2.5" fill={PAL.white} transform="rotate(-14 86 46)" />
-      <rect x="76" y="46" width="6" height="5" rx="2" fill={PAL.clay} transform="rotate(-14 86 46)" />
-      <Move kind="rise" dy={12}>
-        <circle cx="96" cy="43" r="2.4" fill={PAL.red} />
-        <path d="M98 38Q92 30 100 24T98 10" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
-      </Move>
-    </g>
-  ),
+  'w.rookplek': rookplek,
 
   // "buiten": outside — a door stands open onto green grass, a tree and the sun
   'w.buiten': () => deurNaarBuiten(),

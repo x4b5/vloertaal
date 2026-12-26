@@ -1,3 +1,4 @@
+import { nummer } from './echt/vierde';
 import { Padlock } from './gedeeld';
 import { bakjeAchter, bakjeVoor } from './echt/slotronde';
 import { glaskas } from './echt/laatste';
@@ -328,26 +329,7 @@ export default {
   ),
 
   // "het nummer": a phone keypad and a contact card with a number (blocks, no digits)
-  'w.nummer': () => (
-    <g>
-      {/* Keypad, behind */}
-      <rect x="10" y="14" width="56" height="78" rx="10" fill={PAL.slateDark} />
-      <rect x="10" y="10" width="56" height="78" rx="10" fill={PAL.slate} />
-      {Array.from({ length: 4 }, (_, r) =>
-        Array.from({ length: 3 }, (_, c) => <circle key={`${r}-${c}`} cx={22 + c * 16} cy={24 + r * 17} r={6.4} fill={PAL.mist} />),
-      )}
-      {/* Contact card, in front */}
-      <rect x="44" y="58" width="68" height="46" rx="8" fill={PAL.paperShade} />
-      <rect x="44" y="54" width="68" height="46" rx="8" fill={PAL.white} />
-      <circle cx="60" cy="72" r="9" fill={PAL.purpleLight} />
-      <circle cx="60" cy="69" r="3.6" fill={PAL.white} />
-      <path d="M53.6 78Q60 72 66.4 78" fill={PAL.white} />
-      {/* The number: a row of dark blocks */}
-      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={74 + i * 6.6} y={68} width="5" height="8" rx="1.4" fill={PAL.slateDark} />)}
-      <rect x="52" y="86" width="52" height="8" rx="4" fill={PAL.ok} />
-      <Handset x={78} y={90} k={0.28} />
-    </g>
-  ),
+  'w.nummer': nummer,
 
   // "de planning": a cork board with coloured notes in day columns
   'w.planning': () => (

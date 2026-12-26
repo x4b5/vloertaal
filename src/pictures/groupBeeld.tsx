@@ -1,3 +1,4 @@
+import { spanningsloos } from './echt/vijfde';
 import { still } from './gedeeld';
 import { voordeurOpen } from './echt/bijmensen';
 import { kamerdeur } from './echt/vakdingen';
@@ -223,12 +224,7 @@ export default {
   ),
 
   // "spanningsloos": dead, safe — the same cable end, no bolt, and a green tick: safe to touch.
-  'w.spanningsloos': () => (
-    <g>
-      <CableEnd x={58} y={80} />
-      <Tick x={88} y={34} r={20} color={PAL.ok} shade={PAL.okShade} />
-    </g>
-  ),
+  'w.spanningsloos': spanningsloos,
 
   // "de millimeter": the millimetre — a ruler seen very close: two arrows point at the space between
   // two of its smallest marks.

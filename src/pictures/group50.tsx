@@ -1,3 +1,4 @@
+import { schade } from './echt/vijfde';
 import { file } from './echt/derde';
 import { PalletFront, Pin } from './gedeeld';
 import { pakje } from './echt/dagding';
@@ -293,21 +294,16 @@ export default {
 
   // "de schade": the damage — the white van of "de bestelbus": long scratches, a crumpled corner
   // and a broken light at its back, with a red warning mark above them.
-  'w.schade': () => (
+  'w.schade': () => schade(
     <g>
       <Ground cx={60} cy={104} rx={48} ry={4} />
-      <g transform="translate(60 104) scale(0.84) translate(-60 -104)">
-        <Bus x={60} y={106} s={1.12} />
-        {/* A dent in the side, with scratches in the paint */}
-        <ellipse cx="27" cy="68" rx="15" ry="9.5" fill="#59656d" opacity=".55" transform="rotate(6 27 68)" />
-        <ellipse cx="28.5" cy="69.5" rx="12" ry="7" fill="#c9d1d5" transform="rotate(6 28 69)" />
-        <path d="M16 63Q26 57.5 39 62.5" fill="none" stroke="#39434a" strokeWidth="1.4" strokeLinecap="round" />
-        <path d="M18 72L44 66M22 75.5L48 70M30 63L50 61.5" stroke="#7b3a30" strokeWidth="1.2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(60 104) scale(0.84) translate(-60 -104)"><Bus x={60} y={106} s={1.12} /></g>
+    </g>,
+    <g>
       <circle cx="34" cy="21.500" r="14" fill={PAL.redShade} />
       <circle cx="34" cy="20" r="14" fill={PAL.red} />
       <ExclaimMark x={34} y={20} size={18} color={PAL.white} />
-    </g>
+    </g>,
   ),
 
   // "de deuk": the dent — a small car from the side, and in its front door a clear dent: a hollow pressed

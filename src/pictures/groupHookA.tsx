@@ -93,6 +93,8 @@ export default {
       <rect x="4" y="36" width="62" height="5" rx="1.4" fill={PAL.steel} />
       <rect x="4" y="40" width="62" height="2.6" fill={PAL.steelDark} />
       <rect x="8" y="41" width="4" height="66" rx="1" fill={PAL.steelDark} />
+      <rect x="57" y="41" width="4" height="66" rx="1" fill={PAL.steelDark} />
+      <path d="M12 88H57" stroke={PAL.steelDark} strokeWidth="3" />
       <Box x={14} y={18} w={20} h={18} depth={7} />
       {/* The box on its way down, tipping, the lines above it where it came from */}
       <path d="M64 44V54M74 42V54M84 46V56" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".75" />

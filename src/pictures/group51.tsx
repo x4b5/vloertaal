@@ -5,7 +5,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Entrance } from './group18';
 import { Arrow } from './kitMeer';
-import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Box, Motion, QuestionMark, Ground, Hand, Move, PAL, SKIN } from './kit';
 import { Bubble, Clock } from './kitMeer';
 
 /**
@@ -223,18 +223,10 @@ export default {
   // rack, "boven/beneden") and no bracket (it read as a handle); no arrow down ("neerzetten", "beneden"),
   // no ring ("aanwijzen"), no arrow sideways ("daar").
   'w.naast': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={100} rx={54} ry={4} />
-      {/* The one meant: the yellow glow behind the crate */}
-      <ellipse cx={86} cy={74} rx={30} ry={32} fill={PAL.yellowLight} opacity=".85" />
-      {/* The big box on the left */}
-      <Box x={10} y={46} w={50} h={54} depth={13} />
-      {/* The blue crate right against it */}
-      <Shade color={PAL.blueShade} opacity={1} at={[104, 80, 10, 36]}>
-        <rect x="62" y="64" width="44" height="36" rx="2" fill={PAL.blue} />
-      </Shade>
-      <rect x="62" y="64" width="44" height="5" rx="1.6" fill={PAL.blueLight} />
-      <rect x="75" y="76" width="18" height="6" rx="2" fill={PAL.blueShade} />
+    <g>
+      <Box x={8} y={52} w={42} h={48} depth={11} />
+      <g transform="translate(66 0)"><Box x={0} y={66} w={40} h={34} depth={9} /></g>
+      <Arrow from={[90, 24]} to={[90, 50]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

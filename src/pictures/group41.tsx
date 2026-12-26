@@ -1,3 +1,4 @@
+import { rechtlijn } from './echt/vijfde';
 import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
@@ -9,7 +10,7 @@ import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, HelmOp } from './bust';
 import { Pose } from './poses';
-import { ExclaimMark, Tick } from './kitMeer';
+import { ExclaimMark } from './kitMeer';
 import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { container } from './echt/heffen';
 
@@ -35,21 +36,6 @@ import { container } from './echt/heffen';
  *    out) and to trip (a boot catching on a plank on the ground: only legs, no falling figure as
  *    "vallen" and no ice as "glad").
  */
-
-/** A piece of brick wall: `rows` courses of `rh` high, the joints in the shade colour. */
-function Bricks({ x, y, w, rows, rh = 10, bw = 16 }: { x: number; y: number; w: number; rows: number; rh?: number; bw?: number }) {
-  const joints: string[] = [];
-  for (let r = 0; r < rows; r += 1) {
-    if (r > 0) joints.push(`M${x} ${y + r * rh}H${x + w}`);
-    for (let jx = x + (r % 2 ? bw / 2 : bw); jx < x + w - 2; jx += bw) joints.push(`M${jx} ${y + r * rh}V${y + (r + 1) * rh}`);
-  }
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={rows * rh} rx="1.5" fill={PAL.clay} />
-      <path d={joints.join('')} stroke={PAL.clayShade} strokeWidth="1.6" />
-    </g>
-  );
-}
 
 export default {
   // "de rolmaat": the tape measure — a square yellow case, the tape pulled out to the right with
@@ -82,18 +68,7 @@ export default {
 
   // "recht": straight, not crooked — a brick wall standing perfectly upright, a plumb line
   // hanging exactly along it, and a tick.
-  'w.rechtlijn': () => (
-    <g>
-      <Ground cx={46} cy={105} rx={32} ry={4} />
-      <Bricks x={22} y={24} w={36} rows={8} bw={18} />
-      <rect x="46" y="24" width="12" height="80" fill="#000" opacity=".12" />
-      {/* The plumb line */}
-      <rect x="40" y="13" width="34" height="6" rx="2" fill={PAL.slate} />
-      <path d="M68 18V78" stroke={PAL.slate} strokeWidth="2.2" />
-      <path d="M62 76H74L68 96Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2.4" strokeLinejoin="round" />
-      <Tick x={95} y={52} r={14} />
-    </g>
-  ),
+  'w.rechtlijn': rechtlijn,
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.

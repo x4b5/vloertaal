@@ -29,22 +29,6 @@ const touw = (p: Teken, x: number, y0: number, y1: number, w: number): void => {
 };
 export const belTouw = teken('beltouw', (p) => { touw(p, 232, 320, 480, 17); p.p('M222 318C222 308 242 308 242 318L246 336H218Z', '#8f6a3c'); });
 
-export const deurMetSlot = teken('deurmetslot', (p) => {
-  // A painted front door, shut in its white frame; the bolt goes across the gap into the frame
-  p.p('M384 14H396V470H384Z', '#0b1f17').p('M394 10H456V470H394Z', p.lin(394, 0, 456, 0, [0, '#c5cdd1'], [0.12, '#ffffff'], [0.8, '#e6eaec'], [1, '#aeb8bd'])).l('M414 10V470', '#b9c2c7', 3).p('M380 272H400V304H380Z', p.lin(0, 272, 0, 304, [0, '#ffe9a6'], [0.5, '#c39431'], [1, '#6f4e12']));
-  p.p(blok(24, 26, 364, 444, 2), p.lin(24, 26, 388, 470, [0, '#4a9a78'], [0.5, '#2f7a5c'], [1, '#1f5741']));
-  for (const [y, h] of [[62, 150], [252, 190]]) {
-    p.p(blok(56, y, 184, h, 2), '#1c4a38').p(blok(62, y + 6, 178, h - 6, 2), '#62b18f').p(blok(64, y + 8, 170, h - 14, 2), p.lin(64, y, 234, y + h, [0, '#2a7053'], [1, '#358464']));
-    p.p(`M64 ${y + 8}H234L222 ${y + 20}H76V${y + h - 18}L64 ${y + h - 6}Z`, '#1c4a38', { o: 0.5 });
-  }
-  // The long plate with its screws, the lever
-  p.p(blok(266, 58, 66, 296, 16), '#0e2a1f', { o: 0.45, t: 'translate(6 9)' }).p(blok(266, 58, 66, 296, 16), metaal(p, 266, 0, 332, 0, '#a9b4bb'));
-  for (const y of [78, 334]) p.e(299, y, 7, 7, '#5d6870').l(`M294 ${y + 3}L304 ${y - 3}`, '#dfe5e8', 2.4);
-  p.p('M188 104C178 104 174 112 176 120C178 130 190 130 198 129L300 128V104Z', '#12291f', { o: 0.4, t: 'translate(5 12)' });
-  p.p('M184 100C172 100 168 110 171 118C174 128 188 127 196 126L300 128A16 16 0 0 0 300 96Z', p.lin(0, 96, 0, 128, [0, '#ffffff'], [0.35, '#cdd5da'], [0.7, '#7d8a93'], [1, '#aeb9c0'])).e(299, 112, 18, 18, metaal(p, 284, 96, 316, 128, '#a9b4bb'));
-  // The cylinder
-  p.p('M299 262A25 25 0 0 1 314 307V322A15 15 0 0 1 284 322V307A25 25 0 0 1 299 262Z', p.lin(276, 262, 322, 336, [0, '#ffe9a6'], [0.5, '#c39431'], [1, '#6f4e12'])).e(299, 288, 14, 14, '#7a5714').p('M296 276H302V300H296Z', '#22190a');
-});
 /** The key in that lock: it goes straight into the door, so it comes out towards us, down to the left. */
 export const sleutelInSlot = teken('sleutelinslot', (p) => {
   p.p('M291 279L307 297L262 334L246 314Z', p.lin(262, 290, 280, 316, [0, '#ffffff'], [0.5, '#a9b4bb'], [1, '#59646c'])).l('M300 291L256 326', '#59646c', 2.4);

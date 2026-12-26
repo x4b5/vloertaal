@@ -1,4 +1,4 @@
-import { Person } from './gedeeld';
+import { verpleegkundige } from './echt/zesde';
 import { tafelkleed } from './echt/lijfdingen';
 import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
@@ -55,9 +55,9 @@ function CardPole({ x, y = 50, lamp = PAL.ok }: { x: number; y?: number; lamp?: 
     <g>
       <Ground cx={x} cy={105} rx={18} ry={4} />
       <Shade color={PAL.slateDark} opacity={1} at={[x + 10, 80, 5, 40]}>
-        <rect x={x - 7} y={y} width="14" height="56" rx="4" fill={PAL.slate} />
+        <rect x={x - 7} y={y} width="14" height={102 - y} fill={PAL.slate} />
       </Shade>
-      <rect x={x - 12} y={101} width="24" height="5" rx="2.5" fill={PAL.slateDark} />
+      <path d={`M${x - 14} 101H${x + 14}L${x + 18} 106H${x - 18}Z`} fill={PAL.slateDark} /><path d={`M${x - 18} 106H${x + 18}V108H${x - 18}Z`} fill={PAL.ink} />
       {/* Head of the pole: yellow housing with the reader face */}
       <rect x={x - 19} y={y - 46} width="38" height="52" rx="10" fill={PAL.yellowShade} transform="translate(2 3)" />
       <Shade color={PAL.yellowShade} opacity={1} at={[x + 24, y - 20, 9, 40]}>
@@ -298,33 +298,7 @@ export default {
 
   // "de verpleegkundige": the nurse — Jada in a white nurse's tunic with a fob watch and a
   // red cross badge
-  'w.verpleegkundige': () => (
-    <g>
-      <Person
-        who="jada"
-        x={60}
-        y={124}
-        scale={0.88}
-        expr="pleased"
-        torso={(
-          <>
-            <path d="M22 134C22 107 38 96 60 96C82 96 98 107 98 134Z" fill={PAL.white} />
-            <path d="M84 104C92 110 98 120 98 134H82C84 122 85 112 84 104Z" fill={PAL.paperShade} />
-            <path d="M48 96L60 112L72 96Z" fill={PAL.sky} />
-            <path d="M46 96L60 114L74 96" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinejoin="round" />
-            <path d="M28 134V118M92 134V118" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" />
-            {/* Fob watch */}
-            <path d="M40 106V114" stroke={PAL.sky} strokeWidth="2.4" />
-            <circle cx="40" cy="119" r="5.6" fill={PAL.skyShade} />
-            <circle cx="40" cy="119" r="3.6" fill={PAL.white} />
-            {/* Cross badge */}
-            <rect x="70" y="112" width="16" height="16" rx="4" fill={PAL.red} />
-            <path d="M78 115.5V124.5M73.5 120H82.5" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-          </>
-        )}
-      />
-    </g>
-  ),
+  'w.verpleegkundige': verpleegkundige,
 
   // "gevallen": fallen — Henk has fallen and sits half up on the floor, leaning back on his hands,
   // his knees bent, his face in pain; his walking stick lies on the floor beside him (the posed figure
