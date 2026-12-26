@@ -290,12 +290,12 @@ export default {
     <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
       {/* He takes the other edge of the sheet (6 December 2026) */}
-      <Bust who="henk" x={95} y={110} scale={0.58} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 80, y: 88, rotate: -56, scale: 0.42, mirror: true, elbow: [78, 104] }]} />
+      <Bust who="henk" x={95} y={110} scale={0.58} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 77, y: 91, rotate: -56, scale: 0.42, mirror: true, elbow: [78, 104] }]} />
       <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
       <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
       <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
-        <CvSheet x={45} y={47} w={30} h={40} who="jada" rot={6} id="g10-sol-cv" />
+        <CvSheet x={46} y={55} w={24} h={32} who="jada" rot={6} id="g10-sol-cv" />
       ) }]} />
     </g>
   ),

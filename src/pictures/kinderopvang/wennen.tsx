@@ -14,7 +14,7 @@ export default {
       <Ground cx={60} cy={105} rx={50} ry={4} />
       {/* The doorway, the parent in it waving a small goodbye */}
       <g transform="translate(-46.8 8.6) scale(.82 .91)">{voordeurOpen()}</g>
-      <Figure who="henk" x={22} y={104} s={0.62} step={0} expr="pleased" near={[[17, -80], [19, -94]]} open />
+      <Figure who="henk" x={21} y={104} s={0.74} step={0} expr="pleased" near={[[17, -80], [19, -94]]} open />
       {/* The toddler, holding her hand, looking back at the door */}
       <Move kind="from" dx={-12} once>
         <Child

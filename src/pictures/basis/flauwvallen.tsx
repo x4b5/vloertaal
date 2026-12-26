@@ -13,12 +13,12 @@ export default {
     <g strokeLinecap="round">
       <Ground cx={58} cy={105} rx={34} ry={4} />
       {/* The lines of going down, over him */}
-      <path d="M28 30V42M88 24V36M94 40V50" stroke={PAL.line} strokeWidth="3.2" opacity=".75" />
+      <path d="M16 14V26M88 24V36M94 40V50" stroke={PAL.line} strokeWidth="3.2" opacity=".75" />
       <Move kind="slow" dy={-16} once>
-        <Pose who="bram" x={58} y={68} s={1.22} lean={-14} tilt={34} emotion="rest" gaze={[0, 1]}
+        <Pose who="bram" x={58} y={68} s={1.22} lean={-30} tilt={-12} emotion="rest" gaze={[0, 1]}
           near={[[17, 12], [4, 26.6]]} far={[[6, 20.4], [-12, 26.4]]}
           nearFoot={4} farFoot={40}
-          nearArm={[[13, -10], [13.4, -1.4]]} farArm={[[-13.4, -10.6], [-14, 2.6]]}
+          nearArm={[[-8, -13], [-6, 0]]} farArm={[[-27, -15], [-29, -2]]} open
         />
       </Move>
     </g>

@@ -8,8 +8,6 @@ export default {
   'w.bezoeker': () => (
     <g strokeLinejoin="round">
       <Bust who="jada" x={58} y={124} scale={0.84} expr="pleased" bold />
-      {/* The bag strap across the chest and the bag at her side */}
-      <path d="M36 92L79 124" stroke={PAL.brown} strokeWidth="4.5" strokeLinecap="round" />
       {/* The visitor pass: a white card with an orange band, clipped on (on the chest, clear of the
           hanging arm, 6 December 2026) */}
       <rect x="56" y="96" width="22" height="18" rx="3" fill={PAL.paperShade} transform="translate(1.5 2.5)" />

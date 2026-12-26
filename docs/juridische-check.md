@@ -144,7 +144,7 @@ De tips staan in de volgorde van de lessen in de app.
 
 **Tekst (Engels, wordt vertaald):**
 
-> Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"
+> Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Take off rings, necklaces and earrings before you work at a machine: they can get caught. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"
 >
 > *(geen slotregel)*
 

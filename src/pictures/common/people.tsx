@@ -102,7 +102,7 @@ export default {
             <rect x="30" y="77" width="60" height="37" rx="4" fill={PAL.red} />
             <rect x="30" y="87.6" width="60" height="21" fill="#fbfcfd" />
             <path d="M46 82.4H74" stroke={PAL.white} strokeWidth="3" />
-            <path d="M42 101Q46 90 49 101T56 101Q59 92 62 101T69 100Q73 93 76 100T81 99" fill="none" stroke={PAL.navy} strokeWidth="3" />
+            <text x="60" y="102.4" fontSize="13" fontWeight="700" fontFamily="Arial, Helvetica, sans-serif" textAnchor="middle" fill={PAL.navy}>Amina</text>
           </>
         ) },
       ]} />

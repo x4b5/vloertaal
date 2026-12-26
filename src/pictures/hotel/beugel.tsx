@@ -19,8 +19,8 @@ export default {
       <>
         {pretbeugel()}
         {/* Her hands on the bar */}
-        <Hand pose="grip" x={44} y={84} rotate={12} scale={0.5} skin={SKIN.jada} arm={0} />
-        <Hand pose="grip" x={76} y={84} rotate={-12} scale={0.5} skin={SKIN.jada} arm={0} mirror />
+        <Hand pose="grip" x={47} y={82} rotate={10} scale={0.46} skin={SKIN.jada} arm={0} />
+        <Hand pose="grip" x={73} y={82} rotate={-10} scale={0.46} skin={SKIN.jada} arm={0} mirror />
       </>
       {pretneus()}
       <Arrow from={[108, 24]} to={[108, 58]} color={PAL.sky} width={7} head={12} />

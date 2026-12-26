@@ -47,7 +47,7 @@ const t: CultureTranslation = {
     'c.ask.o3': "Raali gelin ka bixi Af-Holandiiskaaga oo bilow shaqada.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.ask.w': "Madaxda halkan waxay filayaan su'aalo. Waxaa fiican inaad laba jeer weydiiso intii aad khalad samayn lahayd.", // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': "Xeerarka ammaanku qof walba way khuseeyaan", // nieuw, nalezen // nagelezen AI 22 nov
-    'c.gear.b': "Xeerarka ku saabsan koofiyadaha adag, kabaha iyo gacmo-gashiyada ma aha talo keliya: qof walba wuu raacaa, xitaa madaxa. Loo-shaqeeyahaagu waa inuu ku siiyaa qalabka ilaalinta ee aad u baahan tahay, bilaash. Qalab aan kugu habboonayn si fiican kuuma ilaaliyo. Sidaas darteed weydii cabbirkaaga: “Heb je dit ook in mijn maat?”",
+    'c.gear.b': "Xeerarka ku saabsan koofiyadaha adag, kabaha iyo gacmo-gashiyada ma aha talo keliya: qof walba wuu raacaa, xitaa madaxa. Iska bixi faraantiyada, silsiladaha iyo hilqadaha ka hor intaadan mashiin ku shaqayn: way ku dhegi karaan. Loo-shaqeeyahaagu waa inuu ku siiyaa qalabka ilaalinta ee aad u baahan tahay, bilaash. Qalab aan kugu habboonayn si fiican kuuma ilaaliyo. Sidaas darteed weydii cabbirkaaga: “Heb je dit ook in mijn maat?”", // sieraden: nieuw, nalezen
     'c.gear.p': "Gacmo-gashiyadaydu way jeexmeen. Xaggee ka helaa kuwo cusub?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear.s': "Gacmo-gashiyadaadu way jeexmeen. Maxaad samaynaysaa?", // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear.o1': "Madaxaaga ka codso gacmo-gashiyo cusub.", // nieuw, nalezen // nagelezen AI 22 nov

@@ -14,9 +14,9 @@ export default {
       {tentFrame()}
       {tentDoek()}
       {/* Bram under the bare half, lifting a roof bar down */}
-      <Figure who="bram" x={78} y={104} s={0.82} step={0.2} expr="neutral" near={[[14, -82], [15, -96]]} far={[[-12, -82], [-13, -96]]}>
-        <path d="M-26 -97H30" stroke={PAL.steel} strokeWidth="5.4" />
-        <path d="M-26 -98.6H30" stroke={PAL.mist} strokeWidth="1.5" />
+      <Figure who="bram" x={78} y={104} s={0.82} step={0.2} expr="neutral" near={[[14, -87], [15, -101]]} far={[[-12, -87], [-13, -101]]}>
+        <path d="M-26 -103H30" stroke={PAL.steel} strokeWidth="5.4" />
+        <path d="M-26 -104.6H30" stroke={PAL.mist} strokeWidth="1.5" />
       </Figure>
       <Arrow from={[107, 34]} to={[107, 82]} color={PAL.sky} width={6} head={10} />
     </g>

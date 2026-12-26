@@ -112,7 +112,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.meeting': [0, 1, 2, 3, 4], // the werkoverleg; your opinion is welcome; a question is a contribution; wait for your turn, then speak
   // The first three sentences, with one of them split in two or three (short sentences, 8 November 2026).
   'c.warning': [0, 1, 2, 3, 4],
-  'c.gear': [0, 1, 2, 3],
+  'c.gear': [0, 1, 2, 3, 4], // jewellery off at a machine (25 December 2026)
   'c.task': [0, 1, 2, 3],
   'c.details': [0, 1, 2, 3],
 };

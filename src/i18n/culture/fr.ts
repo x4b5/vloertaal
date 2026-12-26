@@ -46,7 +46,7 @@ const t: CultureTranslation = {
     'c.ask.o3': 'Excuse-toi pour ton néerlandais et commence à travailler.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.ask.w': 'Ici, les responsables s’attendent à des questions. Mieux vaut demander deux fois que faire une erreur.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.gear': 'Les règles de sécurité sont pour tout le monde',
-    'c.gear.b': 'Les règles sur les casques, les chaussures et les gants ne sont pas des conseils : tout le monde les suit, même le patron. Ton employeur doit te donner gratuitement l’équipement de protection dont tu as besoin. Un équipement qui ne te va pas te protège mal. Alors demande ta taille : “Heb je dit ook in mijn maat?”',
+    'c.gear.b': 'Les règles sur les casques, les chaussures et les gants ne sont pas des conseils : tout le monde les suit, même le patron. Enlève tes bagues, colliers et boucles d’oreilles avant de travailler sur une machine : ils peuvent se coincer. Ton employeur doit te donner gratuitement l’équipement de protection dont tu as besoin. Un équipement qui ne te va pas te protège mal. Alors demande ta taille : “Heb je dit ook in mijn maat?”', // sieraden: nieuw, nalezen
     'c.gear.p': 'Mes gants sont abîmés. Où est-ce que j’en trouve de nouveaux ?',
     'c.gear.s': 'Tes gants sont déchirés. Que fais-tu ?',
     'c.gear.o1': 'Demande des gants neufs à ton responsable.',

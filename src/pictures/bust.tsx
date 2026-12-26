@@ -191,8 +191,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
           <path d="M-0.9 -75.6H0.9L1.4 -65L0 -63L-1.4 -65Z" fill={PAL.red} />
           <path d="M-4.8 -77.2L-0.6 -62.6L-3.6 -61.6L-8.6 -74.6ZM4.8 -77.2L0.6 -62.6L3.6 -61.6L8.6 -74.6Z" fill={PAL.slateDark} />
           <path d="M0 -62V-38" stroke={PAL.slateDark} strokeWidth="1.3" />
-          <path d="M-10.6 -46H10.6L11.6 -36H-11.6Z" fill={PAL.slate} />
-          <path d="M6.2 -46H10.6L11.6 -36H6.4Z" fill={PAL.slateDark} />
+          <path className="echt" d="M-10.6 -47H10.6L11.6 -36H-11.6Z" fill={PAL.slateDark} />
         </>
       )}
         {trui && <path d="M-4.6 -76.8C-3 -73.4 3 -73.2 4.8 -76.8" fill="none" stroke={topShade} strokeWidth="1.5" />}

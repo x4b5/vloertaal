@@ -9,11 +9,11 @@ export default {
   'w.menigte': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* Each row fills the gaps of the one in front, whose shoulders cover where it ends */}
-      <StrangerBust x={46} y={96} scale={0.38} expr="neutral" trui={[PAL.purple, PAL.purpleShade]} />
-      <StrangerBust x={74} y={96} scale={0.38} expr="pleased" flip trui={[PAL.green, PAL.greenShade]} />
+      <Bust who="jada" x={46} y={96} scale={0.38} expr="neutral" trui={[PAL.purple, PAL.purpleShade]} />
+      <Bust who="henk" x={74} y={96} scale={0.38} bare flip trui={[PAL.green, PAL.greenShade]} />
       <StrangerBust x={32} y={110} scale={0.42} trui={TRUI} />
       <Bust who="bram" x={60} y={109} scale={0.42} expr="neutral" />
-      <StrangerBust x={88} y={110} scale={0.42} flip trui={JAS} />
+      <Bust who="bram" x={88} y={110} scale={0.42} bare flip trui={JAS} />
       <Bust who="henk" x={102} y={124} scale={0.46} expr="neutral" flip />
       <Bust who="jada" x={18} y={124} scale={0.46} expr="pleased" />
       <Bust who="amina" x={46} y={125} scale={0.46} expr="pleased" />

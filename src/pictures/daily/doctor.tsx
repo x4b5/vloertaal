@@ -183,10 +183,10 @@ export default {
   'w.zwangerschap': () => (
     <g>
       <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[-3.6, -60.4], [8.4, -59.4]]} far={[[-1, -54], [6, -50]]}>
+      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[9, -61], [14.4, -53]]} far={[[-1, -54], [6, -50]]}>
         {/* The round belly, one line with the chest and the hem: one hand rests on it, the other holds it from below */}
-        <path d="M3 -72C8.4 -70.6 11 -67.4 14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42L-3 -66Z" fill={PAL.green} />
-        <path d="M14.4 -63.4C19.4 -57.6 20.6 -51 16.8 -46.4C13.8 -42.8 7 -41.4 -3 -42C7 -44.4 13.4 -47.4 14.8 -52.4C15.8 -56.4 15.4 -60 14.4 -63.4Z" fill={PAL.greenShade} opacity=".65" />
+        <path d="M5 -69C10 -67 13.4 -63.4 15.6 -59.5C18.6 -54 19 -49 16 -45.6C13 -42.6 7 -42 -2 -42.4L-2 -62Z" fill={PAL.green} />
+        <path d="M15.6 -59.5C18.6 -54 19 -49 16 -45.6C13 -42.6 7 -42 -2 -42.4C7 -44 13 -47 14.4 -51C15.4 -54 15.8 -57 15.6 -59.5Z" fill={PAL.greenShade} opacity=".65" />
       </Figure>
     </g>
   ),
@@ -245,8 +245,7 @@ export default {
   // measuring rule with an arrow up beside it: is the baby growing well?
   'w.consultatiebureau': () => (
     <g>
-      {meetlat()}
-      <Arrow from={[88, 60]} to={[88, 16]} color={PAL.ok} width={6} head={11} />
+      <g transform="translate(36 34) scale(.64)">{meetlat()}</g>
       {weegschaalAchter()}
       <ChildBust x={47} y={88} scale={0.6} age="baby" skin={SKIN.amina} hair="baby" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="joy" bold />
       <KindArm van={[34, 72]} elleboog={[24, 71]} pols={[19, 61]} w={7.4} shirt={[PAL.sky, PAL.skyShade]} skin={SKIN.amina} open />
