@@ -58,7 +58,6 @@ const PLATEN: Record<string, string> = {
   '0,0.91,-0.5': 'w.rapport',
   '1,0.88,-0.55': 'w.rekening',
   '1,0.9,-0.52': 'w.schoolapp',
-  '4,1.08,-0.48': 'w.seizoen',
   '0,0.99,-0.3': 'w.tegoedbon',
   '0,0.9,-0.52': 'w.verslag',
   '1,0.92,-0.49': 'w.werkorder',
