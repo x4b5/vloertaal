@@ -1,3 +1,5 @@
+import { Figure } from '../bust';
+import { JAS } from '../leven/vreemde';
 import { camerabeelden } from '../echt/allerlei';
 import type { JSX } from 'react';
 
@@ -8,6 +10,8 @@ export default {
   'w.camerabeelden': () => (
     <g>
       {camerabeelden()}
+      {/* The visitor who walks through the hall */}
+      <g transform="rotate(2 56 60)"><Figure who="stranger" x={57} y={76.5} s={0.48} step={0.6} trui={JAS} /></g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

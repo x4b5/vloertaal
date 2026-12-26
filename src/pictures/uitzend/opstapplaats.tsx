@@ -1,5 +1,7 @@
+import { werktas } from '../echt/veertiende';
+import { Pose } from '../poses';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
 import { Clock } from '../kitMeer';
 
 export default {
@@ -27,13 +29,9 @@ export default {
       <Shine d="M18 20Q19 16 23 15" width={2.4} opacity={0.5} />
       {/* The clock of the pick-up time */}
       <Clock cx={38} cy={68} r={12} hour={7} minute={0} />
-      {/* The bag */}
-      <Shade color={PAL.navyShade} opacity={1} at={[96, 88, 8, 16]}>
-        <rect x="66" y="74" width="32" height="26" rx="6" fill={PAL.navy} />
-      </Shade>
-      <path d="M74 75V69Q74 64 79 64H85Q90 64 90 69V75" fill="none" stroke={PAL.slate} strokeWidth="4" />
-      <rect x="66" y="82" width="32" height="4" fill={PAL.navyShade} />
-      <Shine d="M70 80V92" width={2.6} opacity={0.35} />
+      {/* Bram waits in the box, his bag on the ground beside him */}
+      <Pose who="bram" x={84} y={64.5} s={0.86} left gaze={[-1, 0]} expr="neutral" near={[[1, 20], [0, 39.5]]} far={[[-4, 20], [-5, 39.5]]} nearArm={[[4, -12], [3, 2]]} farArm={[[-7, -12], [-6, 2]]} />
+      <g transform="translate(94 88) scale(.4)">{werktas()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -56,7 +56,7 @@ export const wervelwind = teken('wervelwind', (p) => {
 /** A motorway with its hard shoulder tinted yellow at the right, a crash barrier and grass. */
 export const vluchtstrook = teken('vluchtstrook', (p) => p.v(blok(24, 48, 432, 384, 8), '#6aa53a', () => {
   p.p('M24 48H456V150H24Z', p.lin(0, 48, 0, 150, [0, '#7fbfe6'], [1, '#eaf6fb'])).p('M24 146C90 126 150 142 220 132C300 124 380 140 456 128V160H24Z', '#7fae6a').p('M24 152H456V432H24Z', p.lin(0, 152, 0, 432, [0, '#8cc05c'], [1, '#4a8a2c'])).p('M222 150H268L456 432H-20Z', p.lin(0, 150, 0, 432, [0, '#8b98a1'], [1, '#39434a']));
-  p.p('M258 150H268L466 440H336Z', '#f2b632', { o: 0.72 }).l('M256 150L330 440', '#ffffff', 9).l('M266 150L452 432', '#ffffff', 4); p.p('M225 150H227L4 432H-10Z', '#ffffff'); for (const [y, h, w] of [[162, 14, 2], [196, 24, 4], [244, 36, 6], [312, 52, 9], [400, 40, 12]]) { const c = (v: number) => 241 - (v - 150) * 0.22; p.p(`M${c(y) - w / 2} ${y}H${c(y) + w / 2}L${c(y + h) + w * 0.7} ${y + h}H${c(y + h) - w * 0.7}Z`, '#ffffff'); }
+  p.p('M258 150H268L466 440H336Z', '#7d878d', { o: 0.95 }).l('M256 150L330 440', '#ffffff', 9).l('M266 150L452 432', '#ffffff', 4); p.p('M225 150H227L4 432H-10Z', '#ffffff'); for (const [y, h, w] of [[162, 14, 2], [196, 24, 4], [244, 36, 6], [312, 52, 9], [400, 40, 12]]) { const c = (v: number) => 241 - (v - 150) * 0.22; p.p(`M${c(y) - w / 2} ${y}H${c(y) + w / 2}L${c(y + h) + w * 0.7} ${y + h}H${c(y + h) - w * 0.7}Z`, '#ffffff'); }
   p.p('M276 146L470 330V372L276 154Z', p.lin(276, 146, 470, 372, [0, '#aab5bc'], [1, '#eef3f4'])).l('M276 150L470 351', '#59646c', 4).l('M300 172V186M336 210V232M384 260V292M440 318V360', '#59646c', 7);
 }));
 

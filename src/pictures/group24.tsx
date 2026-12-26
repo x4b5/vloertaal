@@ -1,3 +1,5 @@
+import { Bus } from './echt/voertuigen';
+import { beerEnBlokken } from './echt/veertiende';
 import { Babybuik } from './gedeeld';
 import { spellen } from './echt/vijfde';
 import { ontbijt } from './echt/vijfde';
@@ -15,7 +17,7 @@ import { HandRug } from './handrug';
 import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
 import { Arrow, CurveArrow, ExclaimMark } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
 import { Bust, Figure } from './bust';
@@ -293,49 +295,7 @@ export default {
   ),
 
   // "de kinderopvang": the childcare, the daycare — a teddy bear sitting by a stack of toy blocks
-  'w.kinderopvang': () => {
-    const block = (x: number, y: number, s: number, c: string, sh: string, light: string, mark: ReactNode) => (
-      <g>
-        <path d={`M${x} ${y}L${x + 6} ${y - 5}H${x + s + 6}L${x + s} ${y}Z`} fill={light} />
-        <path d={`M${x + s} ${y}L${x + s + 6} ${y - 5}V${y + s - 5}L${x + s} ${y + s}Z`} fill={sh} />
-        <rect x={x} y={y} width={s} height={s} rx="2" fill={c} />
-        {mark}
-      </g>
-    );
-    return (
-      <g>
-        <Ground cx={60} cy={106} rx={48} ry={4} />
-        {/* Toy blocks */}
-        {block(66, 86, 18, PAL.red, PAL.redShade, PAL.redLight, <circle cx="75" cy="95" r="4.4" fill={PAL.white} opacity=".8" />)}
-        {block(86, 86, 18, PAL.yellow, PAL.yellowShade, PAL.yellowShine, <path d="M90 99L95 90L100 99Z" fill={PAL.white} opacity=".8" />)}
-        {block(76, 68, 18, PAL.sky, PAL.skyShade, PAL.ice, <rect x="81" y="73" width="8" height="8" rx="1" fill={PAL.white} opacity=".8" />)}
-        {/* Teddy bear */}
-        <g>
-          <ellipse cx="26" cy="100" rx="10" ry="7" fill={PAL.cardShade} />
-          <ellipse cx="52" cy="100" rx="10" ry="7" fill={PAL.cardShade} />
-          <Shade color={PAL.cardShade} opacity={1} at={[60, 84, 10, 24]}>
-            <ellipse cx="39" cy="82" rx="19" ry="21" fill={PAL.card} />
-          </Shade>
-          <ellipse cx="39" cy="86" rx="10" ry="11" fill="#f0c48a" />
-          <ellipse cx="20" cy="78" rx="6" ry="10" fill={PAL.card} transform="rotate(20 20 78)" />
-          <ellipse cx="58" cy="78" rx="6" ry="10" fill={PAL.cardShade} transform="rotate(-20 58 78)" />
-          <circle cx="24" cy="32" r="7.5" fill={PAL.card} />
-          <circle cx="54" cy="32" r="7.5" fill={PAL.cardShade} />
-          <circle cx="24" cy="32" r="3.6" fill="#f0c48a" />
-          <circle cx="54" cy="32" r="3.6" fill="#f0c48a" />
-          <Shade color={PAL.cardShade} opacity={1} at={[58, 50, 8, 22]}>
-            <circle cx="39" cy="46" r="18" fill={PAL.card} />
-          </Shade>
-          <ellipse cx="39" cy="53" rx="8.4" ry="6.4" fill="#f0c48a" />
-          <ellipse cx="39" cy="50" rx="3.4" ry="2.4" fill={PAL.ink} />
-          <path d="M39 52V55.4M36 56Q39 58 42 56" fill="none" stroke={PAL.ink} strokeWidth="1.4" strokeLinecap="round" />
-          <circle cx="32.4" cy="43" r="2.4" fill={PAL.ink} />
-          <circle cx="45.6" cy="43" r="2.4" fill={PAL.ink} />
-          <Shine d="M26 40Q27 33 33 30" opacity={0.5} width={3} />
-        </g>
-      </g>
-    );
-  },
+  'w.kinderopvang': beerEnBlokken,
 
   // "ophalen": to pick up (go and get someone) — a parent and a child walk home hand in hand. On
   // the intro card (docs/tekenstijl.md "Beweging", second round, 5 November 2026) Jada walks in
@@ -501,11 +461,11 @@ export default {
   'w.verhuizen': () => (
     <g>
       <Ground cx={60} cy={106} rx={52} ry={4} />
-      <House x={10} y={104} w={30} grijs />
-      <House x={80} y={104} w={30} />
+      <House x={4} y={94} w={26} grijs />
+      <House x={86} y={94} w={26} />
       <CurveArrow from={[28, 44]} to={[94, 44]} bend={18} color={PAL.sky} width={7} head={12} />
       <Move kind="from" dx={-30} once>
-        <Box x={44} y={76} w={26} h={24} depth={8} />
+        <Bus kleur="#e3e8ea" x={60} y={106} s={0.56} />
       </Move>
     </g>
   ),

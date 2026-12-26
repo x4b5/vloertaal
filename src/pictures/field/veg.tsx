@@ -1,3 +1,4 @@
+import { preistengel } from '../echt/veertiende';
 import { kool } from '../echt/hapje';
 import { aspergebed } from '../echt/stoffen';
 import { modder } from '../echt/stoffen';
@@ -87,27 +88,7 @@ export default {
 
   // "de prei": the leek — one long leek, slanting: a thick white shaft with its roots at the foot,
   // turning light green, then a fan of flat dark-green leaves.
-  'w.prei': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="translate(60 61) scale(.9) rotate(32) translate(-60 -59)">
-        {/* The leaves: flat blades fanning out, each with its fold */}
-        <path d="M54 46Q42 28 30 8Q33 4 38 6Q50 24 60 44Z" fill={PAL.greenShade} />
-        <path d="M62 44Q70 24 86 8Q91 9 92 14Q78 30 68 48Z" fill={PAL.green} />
-        <path d="M54 48Q56 24 56 2Q60 -1 64 2Q66 24 66 48Z" fill={PAL.green} />
-        <path d="M60 46V4" stroke={PAL.greenShade} strokeWidth="1.6" />
-        <path d="M65 44Q74 28 88 12" fill="none" stroke={PAL.greenShade} strokeWidth="1.6" />
-        {/* Where white turns into green */}
-        <path d="M49 60V50Q49 44 54 44H66Q71 44 71 50V60Z" fill={PAL.leaf} />
-        <path d="M49 66V58Q49 54 52 54H68Q71 54 71 58V66Z" fill={PAL.lime} />
-        {/* The white shaft and the root plate */}
-        <path d="M49 64H71V100Q71 104 67 104H53Q49 104 49 100Z" fill={IVORY} />
-        <path d="M63 64H71V100Q71 104 67 104H63Z" fill={IVORY_SHADE} />
-        <path d="M54 72V96" stroke={PAL.white} strokeWidth="2.6" opacity=".8" />
-        <path d="M50 104H70V107H50Z" fill={IVORY_SHADE} />
-        <path d="M52 107L48 116M56 107L55 117M60 107V118M64 107L65 117M68 107L72 116" stroke={PAL.cardShade} strokeWidth="1.8" />
-      </g>
-    </g>
-  ),
+  'w.prei': () => preistengel(),
 
   // "de kool": the cabbage — one round pale-green head with the edges of its wrapped leaves,
   // sitting in its spread darker outer leaves with their pale veins.

@@ -1,3 +1,4 @@
+import { prop } from './echt/veertiende';
 import { bestek } from './echt/tiende';
 import { aankleden } from './echt/zesde';
 import { teilAchter, teilVoor } from './echt/dagding';
@@ -503,8 +504,7 @@ export default {
       <Shine d="M36 20Q42 12 54 10" width={3} opacity={0.35} />
       {/* Opening and rubbish */}
       <ellipse cx="58" cy="44" rx="32" ry="8" fill={PAL.ink} />
-      <path d="M37 40L41 32L49 31L55 37L53 45L44 47Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M41 32L46 39L37 40M46 39L55 37M46 39L44 47" fill="none" stroke={PAL.steel} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+      <g transform="translate(46 38) scale(.8) translate(-60 -60)">{prop()}</g>
       <path d="M56 44Q58 30 72 30Q68 38 70 44Z" fill={PAL.yellow} />
       <path d="M62 44Q70 34 80 38Q74 40 74 44Z" fill={PAL.yellowShade} />
       {/* Body */}
@@ -517,10 +517,9 @@ export default {
       <rect x="44" y="100" width="22" height="7" rx="3.5" fill={PAL.slate} />
       {/* Paper ball dropping in */}
       <Move kind="from" dx={22} dy={-20} once>
-        <path d="M90 18L95 11L103 12L107 19L104 27L96 29L90 25Z" fill={PAL.mist} stroke={PAL.mist} strokeWidth="2" strokeLinejoin="round" />
-        <path d="M95 11L98 19L90 25M98 19L107 19M98 19L96 29" fill="none" stroke={PAL.steel} strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" />
+        <g transform="translate(99 20) scale(.95) translate(-60 -60)">{prop()}</g>
       </Move>
-      <Arrow from={[100, 36]} to={[90, 50]} color={PAL.sky} width={4.4} head={8} />
+      <Arrow from={[108, 38]} to={[98, 54]} color={PAL.sky} width={4.4} head={8} />
     </g>
   ),
 

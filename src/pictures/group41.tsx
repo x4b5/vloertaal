@@ -1,3 +1,4 @@
+import { bouwplan } from './echt/veertiende';
 import { houtschroef } from './echt/dertiende';
 import { rechtlijn } from './echt/vijfde';
 import { houtplank } from './echt/huisspul';
@@ -81,16 +82,9 @@ export default {
   'w.bouwplaats': () => bouwplaats(),
   'w.uitvoerder': () => (
     <g>
-      {/* The plan: a blue sheet with the white lines of a floor plan. His hand holds the sheet by its
-          edge, between finger and thumb (pose "pinch"), his arm from the shoulder (6 December 2026) */}
-      <Bust who="henk" x={44} y={120} scale={0.7} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 69.7, y: 124.5, rotate: -8, scale: 0.62, elbow: [84, 138], hold: (
-        <g transform="rotate(-6 84 82)">
-          <rect x="58" y="62" width="52" height="42" rx="3" fill={PAL.blueShade} />
-          <rect x="58" y="60" width="52" height="42" rx="3" fill={PAL.blue} />
-          <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
-        </g>
-      ) }]} />
-      <HelmOp x={44} y={120} scale={0.7} />
+      {/* He reads the plan, a hand at each side: the fingers behind the sheet, the thumbs in front */}
+      <Bust who="henk" x={60} y={112} scale={0.74} expr="pleased" emotion="leest" reach={[{ side: 'r', pose: 'vel', x: 92.5, y: 119, rotate: -34, scale: 0.42, elbow: [88, 126], samen: true }, { side: 'l', pose: 'vel', x: 27.5, y: 119, rotate: 34, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: <g transform="translate(9.6 19) scale(.84)">{bouwplan()}</g> }]} />
+      <HelmOp x={60} y={112} scale={0.74} />
     </g>
   ),
 
