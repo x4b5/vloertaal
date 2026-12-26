@@ -1,3 +1,4 @@
+import { draagradio } from '../echt/tweeentwintigste';
 import { vloed } from '../echt/slotronde4';
 import { wervelwind } from '../echt/slotronde2';
 import { Blad } from '../zitten';
@@ -111,14 +112,8 @@ export default {
   // "de radio": the radio — a portable set with a long aerial, a round speaker and a dial; music and talk come out.
   'w.radio': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={48} ry={4} />
-      <path d="M86 46L106 12" stroke={PAL.steelDark} strokeWidth="3.4" /><circle cx="106" cy="12" r="3" fill={PAL.steel} />
-      <path d="M32 46V36H78V46" fill="none" stroke={PAL.brown} strokeWidth="6" />
-      <rect x="10" y="46" width="100" height="58" rx="6" fill={PAL.redShade} /><rect x="10" y="44" width="100" height="56" rx="6" fill={PAL.red} />
-      <circle cx="37" cy="72" r="20" fill={PAL.slate} /><path d="M24 64H50M20 72H54M24 80H50" stroke={PAL.steel} strokeWidth="3" />
-      <rect x="64" y="53" width="38" height="16" rx="2" fill={PAL.yellowShine} /><path d="M69 65V60M76 65V62M83 65V60M90 65V62M97 65V60" stroke={PAL.ink} strokeWidth="1.8" /><path d="M80 55V67" stroke={PAL.red} strokeWidth="2.4" />
-      <circle cx="74" cy="84" r="8" fill={PAL.paper} /><path d="M74 84L78 79" stroke={PAL.slate} strokeWidth="2.6" /><circle cx="94" cy="84" r="8" fill={PAL.paper} /><path d="M94 84V77" stroke={PAL.slate} strokeWidth="2.6" />
-      <Motion x={24} y={38} dir={-120} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={4} />
+      {draagradio()}
+      <Motion x={20} y={34} dir={-120} spread={60} n={3} len={9} gap={8} color={PAL.sky} width={4} />
     </g>
   ),
 

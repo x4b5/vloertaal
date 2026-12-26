@@ -1,4 +1,4 @@
-import { spanningsloos } from './echt/vijfde';
+import { onderspanning, spanningsloos } from './echt/vijfde';
 import { still } from './gedeeld';
 import { voordeurOpen } from './echt/bijmensen';
 import { kamerdeur } from './echt/vakdingen';
@@ -9,8 +9,8 @@ import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { Blad, Voorkant } from './zitten';
 import { type JSX } from 'react';
-import { Arrow, Cross, ExclaimMark, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Arrow, Cross, Tick } from './kitMeer';
+import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
 import { Bust, Figure } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';
@@ -34,35 +34,6 @@ import brandweer from './beveiliging/brandweer';
  */
 function Reuse({ draw, x, y, s }: { draw: () => JSX.Element; x: number; y: number; s: number }) {
   return <g transform={`translate(${x} ${y}) scale(${s})`}>{still(draw())}</g>;
-}
-
-/** A grey power cable coming in from the left, its end at (x, y) with three bare copper wires. */
-function CableEnd({ x, y }: { x: number; y: number }) {
-  return (
-    <g strokeLinecap="round">
-      <path d={`M-4 ${y + 22}C${x - 50} ${y + 22} ${x - 40} ${y} ${x - 14} ${y}`} fill="none" stroke={PAL.slateDark} strokeWidth="13" />
-      <path d={`M-4 ${y + 22}C${x - 50} ${y + 22} ${x - 40} ${y} ${x - 14} ${y}`} fill="none" stroke={PAL.steelDark} strokeWidth="9" />
-      <path d={`M${x - 60} ${y + 15}C${x - 44} ${y + 8} ${x - 36} ${y - 2} ${x - 18} ${y - 2.6}`} fill="none" stroke={PAL.white} strokeWidth="2" opacity=".35" />
-      {/* The three wires: brown, blue, green-yellow, with their copper ends */}
-      <path d={`M${x - 15} ${y - 3}L${x} ${y - 9}`} stroke="#8a5a32" strokeWidth="4" />
-      <path d={`M${x - 15} ${y}L${x + 2} ${y}`} stroke={PAL.blue} strokeWidth="4" />
-      <path d={`M${x - 15} ${y + 3}L${x} ${y + 9}`} stroke={PAL.leaf} strokeWidth="4" />
-      <path d={`M${x - 15} ${y + 3}L${x} ${y + 9}`} stroke={PAL.yellow} strokeWidth="4" strokeDasharray="3 3" />
-      <path d={`M${x} ${y - 9}L${x + 6} ${y - 11}M${x + 2} ${y}H${x + 8}M${x} ${y + 9}L${x + 6} ${y + 11}`} stroke="#d0843a" strokeWidth="2.6" />
-    </g>
-  );
-}
-
-/** A lightning bolt (the drawing of "de stroom"), its box 66 x 104 moved to (x, y) and scaled. */
-function Bolt({ x, y, s }: { x: number; y: number; s: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-28 -8)`}>
-      <Shade color={PAL.yellowShade} opacity={1} at={[96, 60, 22, 70]}>
-        <path d="M70 8L28 66H56L44 112L94 46H66L80 8Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="5" strokeLinejoin="round" />
-      </Shade>
-      <Shine d="M64 18L44 48" color={PAL.yellowShine} width={4} opacity={0.8} />
-    </g>
-  );
 }
 
 /** A desk seen from the front, a little from above, its top at y 70. */
@@ -214,14 +185,7 @@ export default {
       <Tick x={30} y={26} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
-  'w.onderspanning': () => (
-    <g>
-      <CableEnd x={58} y={80} />
-      <Bolt x={78} y={8} s={0.5} />
-      <Motion x={72} y={80} dir={0} spread={90} n={3} len={7} gap={5} color={PAL.yellowShade} />
-      <ExclaimMark x={26} y={28} size={34} />
-    </g>
-  ),
+  'w.onderspanning': onderspanning,
 
   // "spanningsloos": dead, safe — the same cable end, no bolt, and a green tick: safe to touch.
   'w.spanningsloos': spanningsloos,

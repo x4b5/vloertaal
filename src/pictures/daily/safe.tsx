@@ -1,3 +1,5 @@
+import { BustBody } from '../bustBody';
+import { BLOND, JAS, TRUI, VreemdeKop } from '../leven/vreemde';
 import { PolitiePet } from '../echt/streng';
 import { halfHuisLinks, halfHuisRechts } from '../echt/bijdingen';
 import { tranenAmina } from '../echt/bijmensen';
@@ -16,11 +18,12 @@ export default {
   // "de ruzie": the argument — two people with angry faces, over them two jagged red clouds that clash.
   'w.ruzie': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M10 14L20 18L28 9L34 18L46 11L46 22L56 26L47 32L50 42L38 38L32 48L26 39L13 43L17 32L7 26L17 23Z" fill={PAL.red} />
-      <path d="M110 14L100 18L92 9L86 18L74 11L74 22L64 26L73 32L70 42L82 38L88 48L94 39L107 43L103 32L113 26L103 23Z" fill={PAL.orange} />
-      <path d="M25 29H39M81 29H95" stroke={PAL.white} strokeWidth="5" />
-      <Bust who="bram" x={22} y={124} scale={0.72} emotion="angry" talk bold tilt={5} />
-      <Bust who="jada" x={98} y={124} scale={0.72} emotion="angry" flip talk bold tilt={-5} />
+      {/* Two strangers: the cast sets the example */}
+      <BustBody who="henk" x={24} y={124} scale={0.76} tilt={5} trui={TRUI} kop={(look) => <VreemdeKop emotion="angry" talk look={look} />} />
+      <BustBody who="henk" x={96} y={124} scale={0.76} tilt={-5} flip trui={JAS} kop={() => <VreemdeKop emotion="angry" talk haar={BLOND} />} />
+      <path d="M10 10L20 14L28 5L34 14L46 7L46 18L56 22L47 28L50 38L38 34L32 44L26 35L13 39L17 28L7 22L17 19Z" fill={PAL.red} />
+      <path d="M110 10L100 14L92 5L86 14L74 7L74 18L64 22L73 28L70 38L82 34L88 44L94 35L107 39L103 28L113 22L103 19Z" fill={PAL.orange} />
+      <path d="M22 26L27 20L31 28L36 20L41 26M79 26L84 20L89 28L93 20L98 26" fill="none" stroke={PAL.white} strokeWidth="3.4" />
     </g>
   ),
 

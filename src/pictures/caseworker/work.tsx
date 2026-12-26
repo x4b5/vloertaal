@@ -1,12 +1,11 @@
+import { Box } from '../kit';
 import { Biljet } from '../echt/biljet';
 import { MuntStapel } from '../echt/vast';
-import { ArmErbij } from '../handen';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { QuestionMark, Ground, PAL, SKIN, Shade, r1 } from '../kit';
-import { Bubble, HardHat } from '../kitMeer';
+import { QuestionMark, Ground, PAL, r1 } from '../kit';
+import { HardHat } from '../kitMeer';
 import { Bust } from '../bust';
-import { ThumbUp } from '../handwerk';
 
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
 function Note({ x, y, w = 52, h = 30, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
@@ -59,25 +58,13 @@ export default {
   // ('hook'). Not "de begeleiding" (Henk points at the scanner) or "de stagebegeleider" (the school badge).
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="translate(8 0) scale(0.9)">
-        <Bubble x={52} y={5} w={46} h={35} naar={[82, 83.9, 68.2]} zak={3}>
-          <ThumbUp x={86} y={25} mirror scale={0.5} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={18} />
-        </Bubble>
-      </g>
-      <g transform="translate(-9 -16) scale(1.15)">
-        <Bust who="amina" x={90} y={116} scale={0.6} bold expr="pleased" talk flip />
-        <Bust who="bram" x={35} y={105} scale={0.6} bold expr="pleased" />
-        <Bench x={4} y={98} w={62} to={116} />
-        {/* The box he packs, and his hands on it */}
-        <path d="M20 84L22.5 79.5H47.5L50 84Z" fill={PAL.cardShade} />
-        <path d="M20 84L14 79H29L33 84ZM50 84L56 79H42L38 84Z" fill={PAL.cardLight} />
-        <Shade color={PAL.cardShade} opacity={1} at={[54, 94, 9, 20]}>
-          <rect x="19" y="83" width="32" height="15" rx="1" fill={PAL.card} />
-        </Shade>
-        <rect x="32" y="83" width="6" height="7" fill={PAL.tape} />
-        <ArmErbij from={[15, 88]} elbow={[9.500, 96]} to={[13, 95]} w={9} rotate={62} scale={0.34} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-        <ArmErbij from={[55, 88]} elbow={[60.500, 96]} to={[57, 95]} w={9} rotate={-62} scale={0.34} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      </g>
+      {/* The coach stands beside him, her thumb up */}
+      <Bust who="amina" x={88} y={104} scale={0.66} bold expr="pleased" talk flip reach={[{ side: 'l', mirror: true, pose: 'thumb', x: 66, y: 47, scale: 0.44, elbow: [62, 76] }]} />
+      <Bust who="bram" x={36} y={106} scale={0.7} bold expr="pleased" gaze={[0.7, 0.8]} reach={[
+        { side: 'l', pose: 'rand', mirror: true, x: 14, y: 101, rotate: 8, scale: 0.5, elbow: [10, 106], hold: <Box x={15} y={82} w={34} h={18} depth={9} /> },
+        { side: 'r', pose: 'rand', x: 58.500, y: 99, rotate: -8, scale: 0.5, elbow: [63, 106] },
+      ]} />
+      <Bench x={1} y={101} w={118} to={118} />
     </g>
   ),
 

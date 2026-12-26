@@ -193,11 +193,18 @@ export default {
   // "de verloskundige": the midwife — Jada in a light tunic with the newborn in her arms.
   'w.verloskundige': () => (
     <g strokeLinejoin="round">
-      <Bust who="jada" x={56} y={116} scale={0.88} expr="joy" bold
-        wear={TUNIC}
+      <Bust who="jada" x={58} y={112} scale={0.86} expr="joy" bold gaze={[0.2, 1]} trui={['#d3e6ec', '#9db7c1']}
+        wear={(
+          <g fill="none" strokeLinecap="round">
+            <path d="M47 95L60 111L73 95" stroke="#9db7c1" strokeWidth="2.4" />
+            {/* The stethoscope round her neck */}
+            <path d="M44 93C40 104 42 112 47 118M76 93C80 104 79 110 74 116" stroke={PAL.slateDark} strokeWidth="3.4" />
+            <path d="M43.4 95C40 104 41.4 110 45.4 115.600" stroke={PAL.steel} strokeWidth="1" />
+          </g>
+        )}
         reach={[
-          { side: 'l', pose: 'side', x: 62, y: 112, rotate: 82, scale: 0.56, elbow: [27, 112], under: <BabyInDoek x={62} y={96} s={1.2} cloth={[PAL.yellowLight, PAL.yellowShade]} line={PAL.yellowShade} rot={-10} /> },
-          { side: 'r', pose: 'side', x: 86, y: 100, rotate: -82, scale: 0.52, elbow: [104, 112] },
+          { side: 'l', pose: 'side', x: 66, y: 113, rotate: 82, scale: 0.54, elbow: [29, 112], under: <BabyInDoek x={62} y={101} s={1.06} cloth={['#fbfcfc', '#cdd8dd']} line="#a9b9c1" rot={-10} /> },
+          { side: 'r', pose: 'side', x: 86, y: 104, rotate: -82, scale: 0.5, elbow: [103, 113] },
         ]} />
     </g>
   ),
