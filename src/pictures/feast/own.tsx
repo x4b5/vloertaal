@@ -1,3 +1,4 @@
+import { feestweide } from '../echt/zeventiende';
 import { schaap } from '../echt/slotronde2';
 import { feestkleed } from '../echt/dagding';
 import { moskee } from '../echt/zalen';
@@ -97,18 +98,7 @@ export default {
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         <Maan x={22} y={22} r={9} />
-        {/* The grass */}
-        <path d="M8 104Q8 66 60 62Q112 60 112 104Z" fill={PAL.leaf} />
-        <path d="M84 61.6Q112 64 112 104H96Q100 78 84 61.6Z" fill={PAL.leafShade} opacity=".7" />
-        {/* The family table in the background, with a pot and bowls */}
-        <rect x="68" y="38" width="38" height="12" rx="1.5" fill={PAL.redLight} />
-        <path d="M68 46H106V50H68Z" fill={PAL.red} opacity=".5" />
-        <path d="M72 50V64M102 50V64" stroke={PAL.woodShade} strokeWidth="3" />
-        <path d="M80 38V31Q80 27 87 27Q94 27 94 31V38Z" fill={PAL.clay} />
-        <path d="M89 27.4Q94 28 94 31V38H89Z" fill={PAL.clayShade} />
-        <path d="M84 26.5H90" stroke={PAL.clayShade} strokeWidth="2.6" />
-        <path d="M71 38Q71 33.5 75 33.5Q79 33.5 79 38Z" fill={PAL.sky} />
-        <path d="M95 38Q95 33.5 99 33.5Q103 33.5 103 38Z" fill={PAL.sky} />
+        {feestweide()}
         {schaap()}
       </g>
     );

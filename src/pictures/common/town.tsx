@@ -1,3 +1,4 @@
+import { jaarpijl, jaarring } from '../echt/zeventiende';
 import { Auto } from '../echt/voertuigen';
 import { sportspullen } from '../echt/veertiende';
 import { suikerpot } from '../echt/dertiende';
@@ -70,11 +71,9 @@ export default {
   ),
   // "het jaar" (memory picture): the twelve months in one circle, in the colours of the seasons.
   'w.jaar': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {Array.from({ length: 12 }, (_, i) => (
-        <path key={i} d="M50.5 14.8A46 46 0 0 1 69.5 14.8L64.8 38A22 22 0 0 0 55.2 38Z" transform={`rotate(${i * 30} 60 60)`} stroke={PAL.white} strokeWidth="1.6" fill={[PAL.blueLight, PAL.blueLight, PAL.leaf, PAL.leaf, PAL.leaf, PAL.yellow, PAL.yellow, PAL.yellow, PAL.orange, PAL.orange, PAL.orange, PAL.blueLight][i]} />
-      ))}
-      <path d="M70 66A12 12 0 1 1 70 53M70 45V54H61" fill="none" stroke={PAL.slate} strokeWidth="4" />
+    <g>
+      {jaarring()}
+      {jaarpijl()}
     </g>
   ),
   // "soms" and "vaak" (memory pictures): a calendar with a tick now and then, and one nearly full.
