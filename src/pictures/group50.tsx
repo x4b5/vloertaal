@@ -1,4 +1,4 @@
-import { snelweg } from './echt/tweede';
+import { file } from './echt/derde';
 import { PalletFront, Pin } from './gedeeld';
 import { pakje } from './echt/dagding';
 import { flesGeel } from './echt/gieten';
@@ -388,16 +388,7 @@ export default {
 
   // "de file": the traffic jam — two rows of cars standing bumper to bumper, their brake lights
   // on.
-  'w.file': () => (
-    <g>
-      <clipPath id="file-weg"><rect x="2" y="14" width="116" height="92" rx="2" /></clipPath>
-      <g clipPath="url(#file-weg)">
-        {snelweg()}
-        {(['#b92a21', '#c9d0d5', PAL.green, PAL.blue] as const).map((k, i) => <Auto key={k} kleur={k} x={10 + i * 33} y={75} s={0.33} />)}
-        {(['#c9d0d5', PAL.yellow, '#b92a21'] as const).map((k, i) => <Auto key={k} kleur={k} x={14 + i * 45} y={102} s={0.45} />)}
-      </g>
-    </g>
-  ),
+  'w.file': file,
 
   // "de vertraging": the delay — a clock: the half hour that came on top is marked orange, with
   // a red plus ("te laat" has Bram coming in, "duren" is an hourglass).

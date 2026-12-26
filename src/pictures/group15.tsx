@@ -191,14 +191,14 @@ export default {
   // "het wisselgeld": the change — coins dropped into an open hand, an arrow from above (given back).
   'w.wisselgeld': () => (
     <g>
-      <Hand pose="open" x={58} y={112} rotate={0} scale={1.25} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      {/* Coins on the palm, two more falling into it */}
-      <Munt x={46} y={96} r={8.4} />
-      <Munt x={63} y={95} r={8.4} />
-      <Munt x={54} y={84} r={8.4} />
+      {/* The palm flat and up, so the coins lie on it */}
+      <Hand pose="side" x={112} y={106} rotate={-80} scale={1.35} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Munt x={62} y={81} r={8.4} />
+      <Munt x={79} y={80} r={8.4} />
+      <Munt x={70} y={72} r={8.4} />
       <g transform="rotate(-20 88 30) translate(88 30) scale(1 .8)"><Munt x={0} y={0} r={9} /></g>
       <g transform="rotate(28 70 16) translate(70 16) scale(.62 1)"><Munt x={0} y={0} r={9} /></g>
-      <path d="M96 46Q94 56 86 60M80 40Q78 50 72 54" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <path d="M92 42Q90 52 82 58M72 30Q70 42 64 52" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
     </g>
   ),
 

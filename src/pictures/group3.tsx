@@ -4,7 +4,7 @@ import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
 import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
-import { Bust } from './bust';
+import { Bust, HelmOp } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -91,7 +91,9 @@ export default {
         </g>
       )} />
       {/* The hat goes on her head */}
-      <Move kind="from" dy={-12}><HardHat x={56} y={49} s={0.56} worn /></Move>
+      <Move kind="from" dy={-12}>
+        <HelmOp x={56} y={118} scale={0.72} ruim />
+      </Move>
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { Helm } from '../components/Kop';
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
@@ -86,6 +87,12 @@ export function StrangerBust({ x = 60, y = 110, scale = 0.7, flip = false, look 
       </g>
     </g>
   );
+}
+
+/** A yellow or a white hard hat on the head of a `Bust` (its own x, y and scale), turned with the head; `ruim` for a headscarf under it. */
+export function HelmOp({ x, y, scale, wit, ruim }: { x: number; y: number; scale: number; wit?: boolean; ruim?: boolean }) {
+  const hat = wit ? [PAL.white, PAL.silver, PAL.steel, PAL.white] : [PAL.yellow, PAL.yellowShade, PAL.yellowDark, PAL.yellowShine];
+  return <g transform={`translate(${x} ${y}) scale(${scale}) translate(${ruim ? '-63 -135.8) scale(1.05 1.04' : '-60 -134'})`}><Helm hat={hat} /></g>;
 }
 
 type Joint = [number, number];

@@ -7,11 +7,10 @@ import { balk } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
 import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
-import { Bust } from './bust';
+import { Bust, HelmOp } from './bust';
 import { Pose } from './poses';
 import { ExclaimMark, Tick } from './kitMeer';
 import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
-import { HardHat } from './gear';
 import { container } from './echt/heffen';
 
 /**
@@ -131,7 +130,7 @@ export default {
           <path d="M67 69H101V93H67ZM67 81H84M84 69V86M92 93V84" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinejoin="round" strokeLinecap="round" />
         </g>
       ) }]} />
-      <HardHat x={44} y={60.5} s={0.42} worn />
+      <HelmOp x={44} y={120} scale={0.7} />
     </g>
   ),
 

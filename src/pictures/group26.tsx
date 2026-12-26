@@ -93,7 +93,8 @@ export default {
       <Move kind="show">{vonken()}</Move>
       <Move kind="from" dx={24}>
         {slijptol()}
-        <Hand pose="grip" x={94} y={78} scale={0.86} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
+        <Hand pose="stang" x={57} y={40} rotate={172} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
+        <Hand pose="stang" mirror x={94} y={40} rotate={190} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
       </Move>
     </g>
   ),

@@ -5,7 +5,7 @@ import { CalPage, Cross, CurveArrow, Tick } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust } from './bust';
+import { Bust, HelmOp } from './bust';
 import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -184,7 +184,7 @@ export default {
             <path d="M91 69H99M91 74H99" stroke={PAL.slateDark} strokeWidth="2" strokeLinecap="round" />
           </g> }]} />
         {/* White leader's helmet */}
-        <HardHat x={50} y={60.5} s={0.42} worn color="white" />
+        <HelmOp x={50} y={120} scale={0.7} wit />
       </g>
       <Motion x={86} y={46} dir={-50} spread={60} n={2} len={6} gap={7} color={PAL.sky} width={3.2} />
     </g>
