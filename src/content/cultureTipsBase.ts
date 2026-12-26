@@ -147,7 +147,7 @@ export const baseTips: CultureTip[] = [
     lessonId: 'l.gear',
     emoji: '⛑️',
     title: 'Safety rules are for everyone',
-    body: 'Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"',
+    body: 'Rules about helmets, shoes and gloves are not a suggestion: everyone follows them, also the boss. Take off rings, necklaces and earrings before you work at a machine: they can get caught. Your employer must give you the protective gear you need, for free. Gear that does not fit does not protect you well. So ask for your size: "Heb je dit ook in mijn maat?"',
     phrase: { id: 'c.gear.p', nl: 'Mijn handschoenen zijn kapot. Waar krijg ik nieuwe?', en: 'My gloves are broken. Where do I get new ones?' },
     situation: { id: 'c.gear.s', en: 'Your gloves are torn. What do you do?' },
     options: [

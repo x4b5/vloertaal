@@ -70,6 +70,15 @@ export const veiligUnit: RuleUnit = {
           answer: true,
           why: 'Je hebt recht op uitleg over de gevaren en over veilig werken.', whyMore: 'Dat geldt ook als je nieuw bent of uitzendkracht. Snap je het niet? Vraag het nog een keer.',
         },
+        // Sieraden bij een machine (wens van de eigenaar, 25 december 2026). Veiligheidsgewoonte, geen
+        //   officiële pagina gevonden die dit zegt: daarom geen "Bron".
+        {
+          kind: 'truefalse',
+          id: 'r.l.veilig.1.tf2',
+          statement: 'Bij een draaiende machine mag je een ring of ketting dragen.',
+          answer: false,
+          why: 'Een ring, ketting of oorbel kan blijven haken. Dan trekt de machine je mee.', whyMore: 'Doe je sieraden af voor je begint, ook je horloge. Draag lang haar vast. Op veel werkplekken is dit een vaste regel.',
+        },
         {
           kind: 'whatdo',
           id: 'r.l.veilig.1.wd2',
