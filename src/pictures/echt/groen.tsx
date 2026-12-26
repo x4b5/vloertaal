@@ -138,6 +138,6 @@ export const winter = teken('winter', (p) => {
   p.p('M196 414C212 396 226 392 240 392S270 396 286 414C262 424 220 424 196 414Z', '#ffffff');
   for (let i = 0; i < 22; i++) {
     const [x, y, s] = [20 + ((i * 137) % 440), 24 + ((i * 89) % 330), 5 + (i % 4) * 2.4];
-    p.e(x, y, s, s, p.rad(x - 1, y - 1, s, s, [0, '#ffffff'], [0.7, '#cfe6f5'], [1, '#8fc0e0']));
+    p.e(x, y, s, s, p.rad(x, y, s, s, [0, '#ffffff'], [0.72, '#ffffff'], [1, '#b7cfdf']));
   }
 });

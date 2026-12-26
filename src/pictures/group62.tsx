@@ -1,6 +1,6 @@
+import { spijkerInHout } from './echt/dertiende';
 import { schroevendraaier } from './echt/tangen';
 import { bitje } from './echt/werktuig';
-import { Slag } from './kitMeer';
 import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
 import { Ground, PAL, Shine } from './kit';
@@ -115,24 +115,5 @@ export default {
 
   // "de spijker": the nail — one big steel nail standing half hammered into a block of wood: a
   // round flat head, a smooth shank (no thread: that is "de schroef") going into the wood.
-  'w.spijker': () => (
-    <g strokeLinejoin="round">
-      {/* The block's shadow, its front, right side and lit top, with grain on the front */}
-      <Slag d="M14 104H90L108 90H32Z" />
-      <path d="M16 78H86V100H16Z" fill={PAL.wood} />
-      <path d="M86 78L104 64V86L86 100Z" fill={PAL.cardDark} />
-      <path d="M16 78H86L104 64H34Z" fill={PAL.card} />
-      <path d="M24 86H54M62 92H80M28 94H44" stroke={PAL.cardDark} strokeWidth="2" strokeLinecap="round" />
-      {/* The hole where the nail goes in */}
-      <ellipse cx="60" cy="71" rx="7" ry="2.6" fill={PAL.cardDark} />
-      {/* The shank: lit left, dark right side */}
-      <rect x="55" y="18" width="10" height="54" rx="1.5" fill={PAL.steel} />
-      <rect x="61" y="18" width="4" height="54" rx="1.5" fill={STEEL_DARK} />
-      <Shine d="M57.8 28V64" width={2.2} opacity={0.75} />
-      {/* The flat head: its dark edge under the lit top */}
-      <ellipse cx="60" cy="19.5" rx="12.5" ry="4.8" fill={STEEL_DARK} />
-      <ellipse cx="60" cy="16" rx="12.5" ry="4.8" fill={PAL.mist} />
-      <Shine d="M52 15Q56 12.6 61 12.6" width={2.4} opacity={0.9} />
-    </g>
-  ),
+  'w.spijker': () => spijkerInHout(),
 } as Record<string, () => JSX.Element>;

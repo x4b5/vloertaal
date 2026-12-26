@@ -1,3 +1,4 @@
+import { houtschroef } from './echt/dertiende';
 import { rechtlijn } from './echt/vijfde';
 import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
@@ -73,23 +74,7 @@ export default {
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.
   'w.plank': () => houtplank(),
-  'w.schroef': () => (
-    <g>
-      <Ground cx={48} cy={104} rx={26} ry={3.5} />
-      <g transform="rotate(28 60 60)">
-        <Shade color={PAL.slate} opacity={0.55} at={[76, 60, 12, 60]}>
-          <g>
-            <path d="M34 20H86L70 40H50Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-            <path d="M51 38H69V88L60 108L51 88Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-            {/* The thread: slanting ridges that stick out on both sides */}
-            <path d="M46 52L74 45M46 64L74 57M46 76L74 69M47 88L73 81" stroke={PAL.mist} strokeWidth="5" strokeLinecap="round" />
-          </g>
-        </Shade>
-        <ellipse cx="60" cy="19" rx="27" ry="8" fill={PAL.mist} />
-        <path d="M46 19H74M60 14V24" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
-      </g>
-    </g>
-  ),
+  'w.schroef': () => houtschroef(),
 
   // "de bouwplaats": the building site — a half-built brick wall and a heap of sand with a
   // shovel, behind a red and white barrier.

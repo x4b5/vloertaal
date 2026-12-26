@@ -103,11 +103,11 @@ export default {
   // neat row on the warehouse floor, each in its yellow floor bay, ready to be loaded. (No load and
   // no tick: "klaar" is the full pallet with the tick.)
   'w.klaarzetten': () => {
-    const row: [number, number][] = [[54, 54], [32, 76], [10, 98]];
+    const row: [number, number][] = [[54, 50], [32, 76], [10, 102]];
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         {row.map(([x, y]) => {
-          const w = 50;
+          const w = 42;
           const d = w * 0.34;
           const m = 4;
           const fp: Pt[] = [[x - m, y + m * 0.6], [x + w + m, y + m * 0.6], [x + w + d + m, y - d * 0.62 - m * 0.6], [x + d - m, y - d * 0.62 - m * 0.6]];

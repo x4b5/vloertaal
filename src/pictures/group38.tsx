@@ -34,7 +34,7 @@ export default {
   'w.zwaarwerk': () => (
     <g>
       <Ground cx={56} cy={105} rx={34} ry={4} />
-      <Pose who="bram" x={48} y={64} s={0.98} lean={-6} emotion="pain" gaze={[1, 0]}
+      <Pose who="bram" x={48} y={64} s={1.04} lean={-11} emotion="pain" gaze={[1, 0]}
         near={[[9, 19], [5, 40]]} far={[[-6, 19], [-9, 40]]}
         nearArm={[[2, -15], [14.8, -7.4]]} farArm={[[12, -16], [19, -6.4]]}
       >
@@ -44,7 +44,6 @@ export default {
       </Pose>
       {/* The sweat */}
       <path d="M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12ZM16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z" fill={PAL.sky} />
-      <Motion x={60} y={104} dir={0} spread={30} n={2} len={6} gap={6} color={PAL.line} width={3} />
     </g>
   ),
 

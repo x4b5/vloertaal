@@ -70,11 +70,11 @@ export const houtenhamer = teken('houtenhamer', hamerkop);
 
 /** The red jerrycan: pressed ribs that cross, three handles, the spout with its cap. */
 export const jerrycan = teken('jerrycan', (p) => {
-  const r = kijk(270, 120, 350, { hoek: 30, neer: 14, ver: 1700 }, [96, 392, 432]);
+  const r = kijk(270, 120, 350, { hoek: 30, neer: 14, ver: 1700 }, [104, 380, 432]);
   const rood = '#c93127';
   grond(p, r, 270, 120, 20, 0);
   vel(p, r, [[270, 0, 0], [270, 120, 0], [270, 120, 352], [270, 0, 352]], p.lin(330, 0, 392, 0, [0, tint(rood, -0.3)], [1, tint(rood, -0.62)]));
-  vel(p, r, [[0, 0, 340], [30, 0, 352], [270, 0, 352], [270, 120, 352], [30, 120, 352], [0, 120, 340]], tint(rood, 0.24));
+  vel(p, r, [[0, 0, 322], [26, 0, 350], [270, 0, 351], [270, 120, 352], [30, 120, 352], [0, 120, 326]], tint(rood, 0.24));
   vel(p, r, [[0, 0, 0], [270, 0, 0], [270, 0, 350], [26, 0, 350], [0, 0, 322]], p.lin(100, 60, 330, 430, [0, tint(rood, 0.22)], [0.45, rood], [1, tint(rood, -0.3)]));
   p.op(zij(r, 350), () => {
     p.l('M30 40H242V322H30Z', tint(rood, -0.42), 9).l('M34 43H240', tint(rood, 0.45), 3, { o: 0.8 }).l('M33 44V318', tint(rood, 0.45), 3, { o: 0.6 });
@@ -90,8 +90,8 @@ export const jerrycan = teken('jerrycan', (p) => {
     p.l(d, tint(rood, -0.55), 17, { t: 'translate(2 3)' }).l(d, p.lin(0, 40, 0, 90, [0, tint(rood, 0.35)], [1, tint(rood, -0.2)]), 15).l(d, '#ff9c8d', 2.6, { t: 'translate(-1 -4)', o: 0.7 });
   }
   // The spout and its cap
-  const [x, y] = r(38, 60, 350);
-  p.g(`translate(${x} ${y}) rotate(-24)`, () => {
+  const [x, y] = r(20, 60, 340);
+  p.g(`translate(${x} ${y}) rotate(-32) scale(.86)`, () => {
     p.p('M-20 6L-17 -26H17L20 6Z', p.lin(-20, 0, 20, 0, [0, '#8d99a1'], [0.35, '#eef2f4'], [1, '#5b6770']));
     p.p(blok(-23, -48, 46, 25, 6), p.lin(-23, 0, 23, 0, [0, '#3a444b'], [0.35, '#7c8890'], [1, '#1c2226']));
     for (let i = -18; i < 22; i += 7) p.l(`M${i} -44V-27`, '#12171a', 2, { o: 0.6 });

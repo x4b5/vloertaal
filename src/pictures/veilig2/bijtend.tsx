@@ -25,7 +25,6 @@ export default {
       <path d={diamond(60, 62, 48)} fill={PAL.redShade} stroke={PAL.redShade} strokeWidth="8" />
       <path d={diamond(60, 58, 48)} fill={PAL.red} stroke={PAL.red} strokeWidth="8" />
       <path d={diamond(60, 58, 37)} fill={PAL.white} stroke={PAL.white} strokeWidth="4" />
-      <path d="M60 95L97 58L80 58L60 78Z" fill={PAL.paperShade} opacity=".7" />
       {/* The tubes, both pouring down to the left */}
       {tube(42, 40, -35)}
       {tube(70, 40, -35)}

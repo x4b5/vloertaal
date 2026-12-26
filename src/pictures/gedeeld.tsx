@@ -270,3 +270,15 @@ export function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutr
     </g>
   );
 }
+
+/** The round belly of a pregnant woman, inside a `Figure`: `k` is how far it comes out (1 = nearly due). One line from the chest to the hem. */
+export const Babybuik = ({ k = 1 }: { k?: number }) => {
+  const x = (v: number) => Math.round((6 + v * k) * 10) / 10;
+  return (
+    <>
+      <path d={`M4 -69C${x(4)} -67 ${x(11)} -63.6 ${x(14.4)} -58C${x(17.4)} -52.4 ${x(16)} -45.6 ${x(9)} -42.6C${x(4)} -41.2 4 -41.6 -2 -42L-2 -62Z`} fill={PAL.green} />
+      <path d={`M${x(12)} -61.600C${x(16)} -57.400 ${x(17.4)} -52.4 ${x(14.8)} -47.600C${x(12)} -42.6 ${x(4)} -41.2 0 -41.9C${x(4)} -44 ${x(10)} -46.6 ${x(12)} -51.6C${x(13)} -55 ${x(12.8)} -58.6 ${x(12)} -61.600Z`} fill={PAL.greenShade} opacity=".6" />
+      {k > 0.3 && <path d={`M${x(3)} -64.6Q${x(8)} -62.6 ${x(10)} -58.4`} fill="none" stroke="#8ccb98" strokeWidth="1.600" strokeLinecap="round" opacity=".55" />}
+    </>
+  );
+};

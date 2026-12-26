@@ -36,10 +36,9 @@ const PAINT = [PAL.sky, PAL.skyShade, PAL.ice] as const;
 
 /** A drip of paint hanging from y `top`: `w` wide there, narrowing, ending in a round drop. */
 const drip = (x: number, top: number, len: number, w: number) => {
-  const n = w * 0.3;
-  const r = w * 0.48;
-  return `M${x - w / 2} ${top}H${x + w / 2}Q${x + n} ${top + len * 0.45} ${x + n} ${top + len}` +
-    `A${r} ${r} 0 1 1 ${x - n} ${top + len}Q${x - n} ${top + len * 0.45} ${x - w / 2} ${top}Z`;
+  const [n, r, b] = [w * 0.24, w * 0.34, top + len];
+  return `M${x - w * 1.1} ${top - 1}Q${x} ${top + 4} ${x + w * 1.1} ${top - 1}C${x + w * 0.6} ${top + 3} ${x + n} ${top + 5} ${x + n} ${top + len * 0.5}` +
+    `C${x + n} ${b - 5} ${x + r} ${b - 3} ${x + r} ${b + 1}C${x + r} ${b + 6} ${x - r} ${b + 6} ${x - r} ${b + 1}C${x - r} ${b - 3} ${x - n} ${b - 5} ${x - n} ${top + len * 0.5}C${x - n} ${top + 5} ${x - w * 0.6} ${top + 3} ${x - w * 1.1} ${top - 1}Z`;
 };
 
 /** An ellipse as a closed path (for shapes with a hole, filled with evenodd). */

@@ -377,9 +377,6 @@ export default {
 
   'w.monteur': () => (
     <g>
-      <Badge x={95} y={22} r={15} fill={PAL.mist} depth={PAL.steel}>
-        <Tyre x={95} y={22} r={11} />
-      </Badge>
       {/* The wrench upright in her fist */}
       <Bust who="amina" x={46} y={118} scale={0.76} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 92, y: 100, rotate: 4, scale: 0.6, elbow: [84, 119], keep: true, hold: (
         <Wrench x={94} y={77} rotate={-86} len={54} color={PAL.steel} shade={PAL.slate} />

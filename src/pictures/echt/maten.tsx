@@ -97,19 +97,6 @@ export const moerOpBout = teken('moeropbout', (p) => {
   p.e(240, 78, 48, 15, p.lin(190, 66, 290, 92, [0, '#ffffff'], [1, '#aab5bc']));
   p.l('M158 304C200 297 280 297 322 304', '#ffffff', 2.6, { o: 0.7 }).l('M156 306V392M324 306V392', '#ffffff', 1.8, { o: 0.3 });
 });
-/** A flat washer on the ground and the bolt that goes through it. */
-export const ringEnBout = teken('ringenbout', (p) => {
-  p.grond(240, 404, 176, 24);
-  p.p('M72 306V326C72 366 148 396 240 396S408 366 408 326V306Z', p.lin(72, 0, 408, 0, [0, '#8b98a1'], [0.3, '#dfe5e8'], [0.6, '#8b98a1'], [1, '#39434a']));
-  p.e(240, 306, 168, 74, p.lin(90, 240, 390, 370, [0, '#ffffff'], [0.45, '#cfd8dc'], [1, '#93a1a9']));
-  for (const [rx, o] of [[158, 0.5], [140, 0.25], [118, 0.25], [92, 0.3]]) p.e(240, 306, rx, rx * 0.44, 'none', { stroke: '#7a8790', sw: 1.6, o });
-  p.e(240, 306, 62, 28, '#171d22').l('M180 310C188 326 214 334 240 334S292 326 300 310', '#dfe5e8', 4, { o: 0.8 });
-  draad(p, 240, 176, 312, 36);
-  p.p('M204 120H276V182H204Z', p.lin(204, 0, 276, 0, [0, '#6c7882'], [0.22, '#eef2f4'], [0.5, '#aab5bc'], [1, '#39434a']));
-  p.p('M170 62L206 50H274L310 62V104L274 118H206L170 104Z', '#59646c');
-  p.p('M170 62L206 72V120L170 106Z', p.lin(170, 0, 206, 0, [0, '#aab5bc'], [1, '#dfe5e8'])).p('M206 72H274V120H206Z', p.lin(206, 0, 274, 0, [0, '#f3f6f8'], [1, '#98a5ad'])).p('M274 72L310 62V106L274 120Z', p.lin(274, 0, 310, 0, [0, '#59646c'], [1, '#2d373e']));
-  p.p('M170 62L206 50H274L310 62L274 72H206Z', p.lin(170, 50, 310, 72, [0, '#ffffff'], [1, '#aab5bc'])).e(240, 61, 44, 8.6, '#ffffff', { o: 0.5 });
-});
 
 /** The brake disc on its hub, seen a little from the side, with holes, the wear marks and the red caliper with its bolts. */
 export const remschijf = teken('remschijf', (p) => {

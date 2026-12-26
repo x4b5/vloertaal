@@ -3,6 +3,7 @@ import { smalrek } from './echt/mensspul';
 import { leegschap } from './echt/slotronde3';
 import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
+import { Munt } from './echt/vast';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
@@ -99,8 +100,15 @@ export default {
       {/* The offer sign */}
       <Burst cx={80} cy={43} r={29} fill={PAL.redShade} />
       <Burst cx={80} cy={40} r={29} fill={PAL.red} />
-      <Sparkle x={80} y={40} r={15} color={PAL.white} />
       <Shine d="M61 30Q65 21 73 17" width={3} opacity={0.45} />
+      {/* It was three coins, now it is one */}
+      <g opacity=".75">
+        <Munt x={67} y={32} r={6.5} />
+        <Munt x={80} y={32} r={6.5} />
+        <Munt x={93} y={32} r={6.5} />
+      </g>
+      <path d="M58 36L102 28" stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" />
+      <Munt x={80} y={51} r={10} />
     </g>
   ),
 

@@ -34,7 +34,7 @@ const PLATEN: Record<string, string> = {
   '102,1.02,0.2': 'w.bandenprofiel',
   '0,0.6,-0.17': 'w.bankpas',
   '0,1.01,-0.45': 'w.bedrag',
-  'd2': 'w.bewaren w.compleet w.cvketel w.droger w.koelvak w.koffieautomaat w.muziek w.oplegger w.stoplicht w.vaatwasser w.wasmachine zg.temooi',
+  'd2': 'w.bewaren w.cvketel w.droger w.koelvak w.koffieautomaat w.muziek w.oplegger w.stoplicht w.vaatwasser w.wasmachine zg.temooi',
   '0,0.98,-0.35': 'w.bezoekerspasje w.boodschappenlijstje w.ontvangstbewijs w.recept zg.zwartwit',
   'd1': 'w.bibliotheek w.minibar w.schap w.zekering',
   '0,0.92,-0.49': 'w.bijlage w.contract w.lening',

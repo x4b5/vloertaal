@@ -111,7 +111,7 @@ export default {
       <Shine d="M29 46Q29 38 36 37" width={3} opacity={0.35} />
       {/* Contactless waves */}
       <Move kind="show" once>
-        <path d="M80 50Q85 56 80 62M86 46Q93 56 86 66" fill="none" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M40 25Q48 18 56 25M34 19Q48 7 62 19" fill="none" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
       {/* Card */}
       <Move kind="from" dx={22} dy={-18}>

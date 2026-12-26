@@ -3,14 +3,11 @@ import type { JSX } from 'react';
 import { Ground, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
-/** An empty canteen chair behind the table, seen from the front: its back above the table top, its
- *  legs under it. */
+/** An empty canteen chair behind the table, seen from the front: its back above the table top. */
 function Chair({ x }: { x: number }) {
   const back = `M${x - 11} 60Q${x} 53 ${x + 11} 60V76H${x - 11}Z`;
   return (
     <g>
-      <rect x={x - 9} y="92" width="3.4" height="13" rx="1" fill={PAL.steelDark} />
-      <rect x={x + 5.6} y="92" width="3.4" height="13" rx="1" fill={PAL.steelDark} />
       <rect x={x - 8.4} y="74" width="3.4" height="12" fill={PAL.steelDark} />
       <rect x={x + 5} y="74" width="3.4" height="12" fill={PAL.steelDark} />
       <path d={back} fill={PAL.skyShade} transform="translate(0 2.4)" />
