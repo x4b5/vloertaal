@@ -1,5 +1,4 @@
 import { Waarschuwing } from './echt/borden';
-import { hoofdset } from './echt/tuin';
 import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
@@ -137,12 +136,12 @@ export default {
   'w.ziekenhuis': () => ziekenhuis(),
   'w.gevaarlijk': () => <Waarschuwing x={60} y={64} s={1.02} soort="dood" />,
 
-  // "de intercedent": the agency contact person — Amina in a blazer with a headset, smiling,
-  // a folder on the desk in front of her
+  // "de intercedent": the agency contact person — Amina at the desk with a worker,
+  // telling him about a job
   'w.intercedent': () => (
     <g>
-      <Bust who="amina" x={58} y={104} scale={0.74} expr="pleased" />
-      <g transform="translate(9.7 18.7) scale(.74 .66)">{hoofdset()}</g>
+      <Bust who="bram" x={33} y={106} scale={0.6} expr="pleased" />
+      <Bust who="amina" x={88} y={106} scale={0.66} expr="pleased" talk />
       <Voorkant x0={11} x1={109} y={104} floor={117} />
       <Blad x0={6} x1={114} y={97} h={5.5} />
     </g>

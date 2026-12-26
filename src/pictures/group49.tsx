@@ -1,3 +1,4 @@
+import { gevallenBlik, plas } from './echt/vijftiende';
 import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
 import { remschijf } from './echt/maten';
@@ -179,30 +180,12 @@ export default {
   // On the intro card it plays once and slowly (it happens once: something spills).
   'w.morsen': () => (
     <g>
-      {/* The puddle */}
-      <Move kind="show" once>
-      <path d="M40 90Q58 84 78 88Q104 86 109 95Q112 105 94 106Q66 110 44 106Q28 102 40 90Z" fill={PAL.yellowShade} />
-      <path d="M56 100Q72 103 90 100" fill="none" stroke={PAL.yellowShine} strokeWidth="2.6" strokeLinecap="round" opacity=".8" />
-      {/* The stream out of the can */}
-      <path d="M60 62Q74 68 74 94H54Q60 82 54 74Z" fill={PAL.yellowShade} />
-      </Move>
-      {/* The can, tipped over */}
-      <Move kind="turn" turn={-30} at={[10, 78]}>
-      <g transform="rotate(14 38 64)">
-        <Shade color={PAL.blueShade} opacity={1} at={[38, 88, 40, 12]}>
-          <rect x="12" y="44" width="50" height="40" rx="5" fill={PAL.blue} />
-        </Shade>
-        <rect x="26" y="44" width="20" height="40" fill={PAL.paper} />
-        <path d="M31 54V74M38 54V68" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        <ellipse cx="62" cy="64" rx="6" ry="20" fill={PAL.slateDark} />
-        <ellipse cx="62" cy="72" rx="4" ry="11" fill={PAL.yellowShade} />
-        <Shine d="M17 50H24" opacity={0.6} width={3} />
-      </g>
-      </Move>
+      <Move kind="show" once>{plas()}</Move>
+      <Move kind="turn" turn={-30} at={[10, 78]}>{gevallenBlik()}</Move>
       {/* Splashes */}
       <Move kind="show">
-        <Drop x={96} y={64} s={13} />
-        <Drop x={86} y={50} s={10} />
+        <Drop x={98} y={72} s={11} />
+        <Drop x={86} y={58} s={8} />
       </Move>
     </g>
   ),

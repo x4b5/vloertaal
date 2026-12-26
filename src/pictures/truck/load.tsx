@@ -1,5 +1,5 @@
+import { bandOverLading } from '../echt/vijftiende';
 import { PalletFront } from '../gedeeld';
-import { spanband } from '../echt/huiselijk';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
@@ -108,7 +108,7 @@ export default {
   // "de spanband": the ratchet strap — a thick orange strap with the steel ratchet buckle in the
   // middle (the toothed wheel, the strap wound on it, the lever with its black grip) and a steel
   // J-hook at each end.
-  'w.spanband': () => spanband(),
+  'w.spanband': bandOverLading,
 
   // "verschuiven": to shift — inside the trailer, seen from the open back: the stack of boxes has
   // slid to the right wall and leans against it; a dashed outline on the floor in the middle shows

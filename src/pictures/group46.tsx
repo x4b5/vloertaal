@@ -1,3 +1,6 @@
+import { jaspand } from './echt/vijftiende';
+import { VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
 import { kassa } from './echt/alledag';
 import { smalrek } from './echt/mensspul';
 import { leegschap } from './echt/slotronde3';
@@ -278,33 +281,29 @@ export default {
   // anyone looking?); up in the corner a camera watches him. Before, a hand took a tin under a red cross:
   // it read as "do not touch".
   // On the intro card the tin slides down into the pocket, once and slowly (it happens once).
-  'w.stelen': () => {
-    const thief = <Figure who="stranger" x={70} y={112} s={1.04} step={0.15} left near={[[-12, -60], [-7.4, -51.6]]} trui={JAS} emotion="serious" gaze={[-1, 0]} far={[[-3, -58], [-3, -48]]}>
-      <Move kind="from" dy={-14} once><Tin x={-15} y={-56} w={12.6} h={17} /></Move>
-    </Figure>;
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <Ground cx={60} cy={105} rx={52} ry={4} />
-        {/* The shelf unit with tins */}
+  'w.stelen': () => (
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The shelf unit with tins, one is gone */}
+      <g transform="translate(0 -9)">
         {smalrek()}
         <Tin x={8} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
         <Tin x={21} y={26} w={11} h={17} color={PAL.blue} shade={PAL.blueShade} />
         <Tin x={8} y={56} w={11} h={17} />
-        {/* The camera up in the corner, looking down at him */}
-        <path d="M114 8V18H106" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
-        <g transform="rotate(32 100 20)">
-          <rect x="86" y="14" width="22" height="11" rx="2" fill={PAL.slate} stroke={PAL.steel} strokeWidth="1.6" paintOrder="stroke" />
-          <rect x="82" y="16" width="5" height="7" rx="1" fill={PAL.slateDark} />
-        </g>
-        <circle cx="103" cy="23" r="2" fill={PAL.red} />
-        {/* The thief, rimmed for the dark card */}
-        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
-        {thief}
-        {/* The tin going into his pocket, the pocket's flap over it */}
-        <rect x="70" y="67" width="17" height="10" rx="1.6" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.6" paintOrder="stroke" />
       </g>
-    );
-  },
+      {/* The camera up in the corner, looking down at him */}
+      <path d="M116 6V15H108" fill="none" stroke={PAL.steelDark} strokeWidth="3" />
+      <g transform="rotate(32 104 17)">
+        <rect x="92" y="11" width="20" height="10" rx="2" fill={PAL.slate} />
+        <rect x="88" y="13" width="5" height="6" rx="1" fill={PAL.slateDark} />
+      </g>
+      {/* A stranger puts a tin away inside his jacket and looks round at the camera's side */}
+      <BustBody who="henk" trui={JAS} x={78} y={122} scale={0.8} look="l" kop={(look) => <VreemdeKop look={look} emotion="serious" />}
+        reach={[{ side: 'l', mirror: true, pose: 'hold', x: 83, y: 109, rotate: 40, scale: 0.54, elbow: [50, 128], keep: true, hold: (
+          <Move kind="from" dy={-14} once><Tin x={76} y={92} w={14} h={21} /></Move>
+        ) }]} />
+      <g transform="translate(10 17)">{jaspand()}</g>
+    </g>
+  ),
 
   // "schreeuwen": to shout — Jada with her mouth wide open; three big red jagged lines come out.
   // On the intro card the jagged lines shoot out from her mouth.
