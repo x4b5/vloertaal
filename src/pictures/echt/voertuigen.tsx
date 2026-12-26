@@ -606,12 +606,9 @@ export function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, ko
   opbouw?.(p, r);
   p.op(zij(r, GROND, B + 12), () => p.p(blok(430, 152, 20, 52, 6), '#20272c'));
 }
-export const vrachtwagen = rijdt(
-  teken('vrachtwagen', (p) => vrachtauto(p, '#b92a21', (q) => q.p('M14 214H314V232H14Z', '#2f78b4').p('M14 236H314V242H14Z', '#b92a21'))),
-  'slow',
-  -44,
-  -5,
-);
+/** The lorry, standing still. */
+export const vrachtwagenStil = teken('vrachtwagen', (p) => vrachtauto(p, '#b92a21', (q) => q.p('M14 214H314V232H14Z', '#2f78b4').p('M14 236H314V242H14Z', '#b92a21')));
+export const vrachtwagen = rijdt(vrachtwagenStil, 'slow', -44, -5);
 const vlok = (p: Teken, x: number, y: number, r: number): void => {
   for (let a = 0; a < 180; a += 60)
     p.l(`M${x} ${y - r}V${y + r}M${x - r * 0.3} ${y - r * 0.85}L${x} ${y - r * 0.55}L${x + r * 0.3} ${y - r * 0.85}M${x - r * 0.3} ${y + r * 0.85}L${x} ${y + r * 0.55}L${x + r * 0.3} ${y + r * 0.85}`, '#2a8fd0', 8, {

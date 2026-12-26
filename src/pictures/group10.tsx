@@ -277,10 +277,11 @@ export default {
       <JobCard x={46} y={8} icon="box" />
       <JobCard x={78} y={10} icon="leaf" rot={4} />
       <Bust who="amina" x={40} y={87} scale={0.44} expr="pleased" />
-      <rect x="70" y="58" width="34" height="24" rx="3" fill={PAL.slate} />
-      <rect x="73" y="61" width="28" height="18" rx="2" fill={TINT} />
-      <rect x="84" y="81" width="6" height="6" fill={PAL.slateDark} />
+      {/* Her screen, its back to us */}
+      <path d="M58 60L84 57V80L58 82Z" fill={PAL.slate} /><path d="M58 60L56.500 61.500V82.500L58 82Z" fill={PAL.slateDark} /><path d="M69 81H76V86H69ZM64 85H81V87H64Z" fill={PAL.slateDark} /><circle cx="71" cy="69" r="2.4" fill={PAL.steel} />
       <Table x0={6} x1={114} y={86} />
+      {/* The one who looks for work, before the desk */}
+      <Bust who="bram" bare x={97} y={122} scale={0.56} expr="pleased" />
     </g>
   ),
 

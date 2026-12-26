@@ -288,44 +288,6 @@ const vest = teken('hesje', (p) => {
 /** About 74 wide and 92 tall at s = 1; (x, y) is the middle of its neckline at the top. */
 export const Vest = ({ x = 60, y = 12, s = 1 }: { x?: number; y?: number; s?: number }) => <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -12)`}>{vest()}</g>;
 
-/** The washcloth on a hand, over the wash basin with its soap. */
-export const washandje = teken('washandje', (p) => {
-  const c = '#3a8fce';
-  // The basin with water in it
-  p.grond(240, 456, 190, 14, 0.36);
-  p.p('M30 340H450C446 400 412 456 372 456H108C68 456 34 400 30 340Z', p.lin(30, 0, 450, 0, [0, '#dfe5e9'], [0.3, '#ffffff'], [1, '#aebbc3']));
-  p.e(240, 340, 212, 34, p.lin(0, 306, 0, 374, [0, '#ffffff'], [1, '#c9d3d9'])).e(240, 344, 190, 26, p.lin(60, 320, 420, 370, [0, '#9fd2ee'], [1, '#4f9fce'])).l('M110 340Q150 332 190 340M290 352Q340 346 380 350', '#ffffff', 4, { o: 0.7 });
-  p.p(blok(50, 302, 84, 34, 14), p.lin(0, 302, 0, 336, [0, '#fbe08a'], [0.5, '#eab51c'], [1, '#a87412'])).p(blok(62, 306, 58, 9, 5), '#fff6d2', { o: 0.8 });
-  // The arm comes from the right, the cloth over the hand
-  p.v('M480 176L330 196C318 226 322 266 338 286L480 300Z', p.lin(0, 176, 0, 300, [0, '#d29a72'], [0.35, '#b47b55'], [1, '#70432c']), () => p.l('M344 210C338 232 340 256 350 274', '#5e3522', 4, { o: 0.4 }));
-  p.p('M480 150L414 164C404 210 406 270 420 316L480 326Z', p.lin(0, 150, 0, 326, [0, '#a57bd0'], [0.4, '#7b4fa8'], [1, '#432763']));
-  p.l('M416 168C406 212 408 268 422 312', '#5d3a85', 9);
-  p.p('M150 210C140 168 156 118 190 96C206 92 218 104 214 122C206 146 206 168 214 190Z', p.lin(150, 100, 214, 200, [0, tint(c, 0.4)], [0.5, c], [1, tint(c, -0.35)]));
-  const d = 'M348 180C300 160 236 150 176 160C108 172 58 200 54 238C52 280 104 306 176 314C240 320 300 314 352 302C364 262 362 216 348 180Z';
-  p.v(d, p.lin(0, 156, 0, 316, [0, tint(c, 0.4)], [0.4, c], [1, tint(c, -0.45)]), () => {
-    // Loops of towelling
-    for (let i = 0; i < 230; i++) {
-      const [x, y] = [58 + ((i * 67) % 256), 160 + ((i * 43) % 152)];
-      p.l(`M${x} ${y}q4 -5 8 0`, tint(c, i % 2 ? 0.55 : -0.4), 3, { o: 0.42 });
-    }
-    plooi(p, 'M120 232C170 224 220 226 270 236', c, 0.8);
-    plooi(p, 'M112 266C160 262 210 266 250 276', c, 0.6);
-    p.p('M306 150H372V320H306C318 270 318 210 306 150Z', p.lin(0, 160, 0, 316, [0, '#ffffff'], [1, '#aebbc3'])).l('M326 150C338 210 338 270 326 320', c, 6).l('M314 150C326 210 326 270 314 320', '#aebbc3', 2.5, { dash: '6 4' });
-  });
-  p.l('M340 176C356 146 380 150 378 170C376 186 360 190 350 188', '#c3ccd2', 7).l('M340 175C356 145 380 149 378 169C376 185 360 189 350 187', '#ffffff', 4);
-  // Foam
-  for (const [x, y, r] of [
-    [76, 176, 22],
-    [106, 148, 16],
-    [52, 206, 15],
-    [84, 134, 10],
-    [128, 170, 11],
-    [120, 300, 17],
-    [150, 316, 12],
-    [96, 312, 10],
-  ])
-    p.e(x, y, r, r, p.rad(x - r * 0.3, y - r * 0.35, r * 1.25, r * 1.25, [0, '#ffffff'], [0.6, '#e6f4fb'], [1, '#8fc4e0'])).e(x - r * 0.35, y - r * 0.4, r * 0.25, r * 0.2, '#ffffff');
-});
 
 /** The shirt: light blue cotton with a stiff collar, buttons and a breast pocket. */
 export const overhemd = teken('overhemd', (p) => bovenstuk(p, { c: '#8fc3e6', sluit: 'knopen', hals: 'kraag', zakken: 'borst' }));

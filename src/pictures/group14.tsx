@@ -1,3 +1,4 @@
+import { aankleden } from './echt/zesde';
 import { teilAchter, teilVoor } from './echt/dagding';
 import './handwerk';
 import { belhendel } from './echt/werkplaats';
@@ -7,7 +8,7 @@ import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Calendar, Cross, CurveArrow } from './kitMeer';
 import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust, Figure } from './bust';
+import { Figure } from './bust';
 import { Pose } from './poses';
 import { Fingers } from './samen';
 import { trein } from './echt/trein';
@@ -545,17 +546,7 @@ export default {
 
   // "aankleden": helping someone get dressed — Henk has his arms in a cardigan, still open over his white
   // vest; Amina does up the buttons. On the intro card her hand comes to the button, once.
-  'w.aankleden': () => (
-    <g>
-      <Bust who="henk" x={84} y={122} scale={0.74} expr="pleased" trui={[PAL.clay, PAL.clayShade]} wear={<>
-        <path d="M46 88H74L70 136H50Z" fill={SKIN.henk[0]} />
-        <path d="M49 88L50 100Q60 112 70 100L71 88L76 90L71 136H49L44 90Z" fill={PAL.white} />
-        <path d="M44 90L49 136M76 90L71 136" stroke={PAL.clayShade} strokeWidth="4" fill="none" />
-        {[108, 119, 130].map((y) => <circle key={y} cx={73.4} cy={y} r="2" fill={PAL.paper} />)}
-      </>} />
-      <Bust who="amina" x={28} y={122} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'pinch', x: 84, y: 110, rotate: 62, scale: 0.46, elbow: [56, 121], move: { kind: 'from', dx: -8, once: true } }]} />
-    </g>
-  ),
+  'w.aankleden': aankleden,
 
   // "de pincode": the PIN — a card terminal with the bank card in it and the code hidden as
   // four stars; one hand types, the other hand covers the keypad

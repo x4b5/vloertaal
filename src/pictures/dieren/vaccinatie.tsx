@@ -1,3 +1,4 @@
+import { vaccinatie } from '../echt/zesde';
 import type { JSX } from 'react';
 import { Ground, PAL } from '../kit';
 import { Hond } from '../echt/dieren';
@@ -20,18 +21,6 @@ const SYRINGE = (
 
 export default {
   // "de vaccinatie": the vaccination — the brown dog standing; a syringe with the vaccine at the scruff
-  // of its neck; a small plaster beside it on its back.
-  'w.vaccinatie': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={58} cy={104} rx={38} ry={4} />
-      <Hond x={56} y={104} s={0.86} />
-      {/* The plaster on the shoulder */}
-      <g transform="rotate(-6 52 58)">
-        <rect x="45" y="55" width="15" height="7" rx="1.6" fill={PAL.tape} />
-        <rect x="50" y="56" width="5" height="5" rx="1" fill={PAL.cardLight} />
-      </g>
-      {/* The syringe, its needle at the shoulder */}
-      <g transform="translate(66 55) rotate(-128) scale(0.82)">{SYRINGE}</g>
-    </g>
-  ),
+  // of its neck.
+  'w.vaccinatie': () => vaccinatie(<g><Ground cx={58} cy={104} rx={38} ry={4} /><Hond x={56} y={104} s={0.86} /></g>, SYRINGE),
 } as Record<string, () => JSX.Element>;

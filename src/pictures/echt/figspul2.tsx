@@ -37,7 +37,6 @@ const vloer = (p: Teken, pad: boolean) => {
   });
 };
 export const halvloer = teken('halvloer', (p) => vloer(p, false));
-export const zebravloer = teken('zebravloer', (p) => vloer(p, true));
 
 /** An empty room to look at: wall, skirting, oak boards, a window with a view, a radiator under it. */
 export const legekamer = teken('legekamer', (p) => {

@@ -1,3 +1,4 @@
+import { zelfscankassa } from '../echt/zesde';
 import { mandjeAchter, mandjeVoor } from '../echt/gangen';
 import { supermarkt } from '../echt/panden';
 import { rijstkom } from '../echt/voedsel';
@@ -5,7 +6,7 @@ import { groente } from '../echt/markt';
 import { fruit } from '../echt/markt';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Coin } from './parts';
 import { brood, kaas, melk } from '../echt/eten';
 import { schoenen } from '../echt/kleding';
@@ -45,6 +46,15 @@ const Baguette = ({ x, y, rot = 0 }: { x: number; y: number; rot?: number }) => 
     <rect x={x - 6} y={y - 46} width="12" height="50" rx="6" fill={PAL.card} />
     <path d={`M${x - 3} ${y - 34}L${x + 3} ${y - 38}M${x - 3} ${y - 24}L${x + 3} ${y - 28}M${x - 3} ${y - 14}L${x + 3} ${y - 18}`} stroke={PAL.cardDark} strokeWidth="2.2" />
   </g>
+);
+
+const mandje = () => (
+    <g strokeLinecap="round" strokeLinejoin="round">
+      {mandjeAchter()}
+      <Apple x={44} y={54} r={10} color={PAL.leaf} shade={PAL.leafShade} />
+      <rect x="58" y="40" width="18" height="24" rx="2" fill={PAL.blue} /><rect x="58" y="47" width="18" height="8" fill={PAL.white} />
+      {mandjeVoor()}
+    </g>
 );
 
 export default {
@@ -111,33 +121,11 @@ export default {
   ),
 
   // "het mandje": the shopping basket — a red plastic basket with its two handles up, a few things in it.
-  'w.mandje': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {mandjeAchter()}
-      <Apple x={44} y={54} r={10} color={PAL.leaf} shade={PAL.leafShade} />
-      <rect x="58" y="40" width="18" height="24" rx="2" fill={PAL.blue} /><rect x="58" y="47" width="18" height="8" fill={PAL.white} />
-      {mandjeVoor()}
-    </g>
-  ),
+  'w.mandje': mandje,
 
   // "de zelfscankassa": the self-checkout — a till with a screen and a card reader, a hand moves the
   // milk over the red light of the scanner.
-  'w.zelfscankassa': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={56} cy={107} rx={46} ry={3.5} />
-      <rect x="46" y="44" width="10" height="34" fill={PAL.steelDark} />
-      <rect x="12" y="10" width="62" height="42" rx="4" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
-      <rect x="17" y="15" width="52" height="32" rx="1" fill="#e3f5ff" />
-      <Apple x={30} y={31} r={8} /><path d="M44 25H62M44 32H58" stroke={PAL.line} strokeWidth="3" /><rect x="44" y="38" width="20" height="6" rx="2" fill={PAL.ok} />
-      <rect x="10" y="76" width="82" height="30" rx="3" fill={PAL.steel} />
-      <rect x="82" y="76" width="10" height="30" fill={PAL.steelDark} />
-      <rect x="10" y="73" width="82" height="8" rx="2" fill={PAL.mist} />
-      <path d="M22 77H50" stroke={PAL.red} strokeWidth="3.4" />
-      <path d="M24 74L30 60M48 74L42 60" stroke={PAL.redLight} strokeWidth="2.4" />
-      <Carton x={70} y={72} s={0.5} />
-      <Hand pose="hold" x={104} y={66} rotate={-80} scale={0.66} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={50} />
-    </g>
-  ),
+  'w.zelfscankassa': () => zelfscankassa(mandje()),
 
   // "goedkoop": cheap (memory picture) — a price tag with one small coin on it and a green arrow down.
   'w.goedkoop': () => (
