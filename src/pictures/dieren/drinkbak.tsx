@@ -1,14 +1,11 @@
 import { type JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
-import { KoeKop } from '../echt/dieren';
+import { Ground, PAL, Shine } from '../kit';
+import { KoeKop, halsDrinkbak } from '../echt/dieren';
 
 /*
  * The cow of the sector Dieren (4 December 2026), copied from "de koe" (./koe.tsx) so the farm
  * words read as a set: a black-and-white dairy cow, side view, head to the left.
  */
-
-/** The white of the cow and its shade side; the black patches and their lighter rim for the dark card. */
-const COW = { white: PAL.paper, shade: PAL.paperShade, far: PAL.mist, patch: PAL.ink, rim: PAL.steelDark, pink: PAL.redLight, pinkShade: '#d99a90' };
 
 
 export default {
@@ -28,10 +25,7 @@ export default {
       <path d="M8 58L14 46H96L102 58Z" fill={PAL.steel} />
       <path d="M10 57L14.6 50H95.4L100 57Z" fill={PAL.ice} />
       {/* The cow's neck from the top right, its head down to the water */}
-      <Shade color={PAL.steel} opacity={0.3} at={[96, 62, 44, 12]}>
-        <path d="M54 32Q80 12 122 10V62Q92 62 56 58Z" fill={COW.white} />
-      </Shade>
-      <path d="M86 15Q90 28 102 28Q114 26 122 18V10Q100 10 86 15Z" fill={COW.patch} stroke={COW.rim} strokeWidth="2.6" paintOrder="stroke" />
+      {halsDrinkbak()}
       <g transform="translate(28.2 -10.7) scale(1.1) rotate(-20 28 40)">
         <KoeKop />
       </g>

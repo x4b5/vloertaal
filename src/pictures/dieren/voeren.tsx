@@ -1,15 +1,12 @@
 import { type JSX } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
-import { KoeKop } from '../echt/dieren';
+import { KoeKop, halsVoeren } from '../echt/dieren';
 
 /*
  * The cow of the sector Dieren (4 December 2026), copied from "de koe" (./koe.tsx) so the farm
  * words read as a set: a black-and-white dairy cow, side view, head to the left.
  */
-
-/** The white of the cow and its shade side; the black patches and their lighter rim for the dark card. */
-const COW = { white: PAL.paper, shade: PAL.paperShade, far: PAL.mist, patch: PAL.ink, rim: PAL.steelDark, pink: PAL.redLight, pinkShade: '#d99a90' };
 
 
 /** The feed in the alley: PAL.card pellets and mash, a heap with lighter and darker bits. */
@@ -22,10 +19,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={54} ry={3.4} />
       {/* The cow's neck through the fence, from the right */}
-      <Shade color={PAL.steel} opacity={0.3} at={[100, 90, 30, 12]}>
-        <path d="M74 66Q92 46 122 42V86Q100 86 80 84Z" fill={COW.white} />
-      </Shade>
-      <path d="M96 46Q98 58 108 60Q118 58 122 52V42Q106 42 96 46Z" fill={COW.patch} stroke={COW.rim} strokeWidth="2.6" paintOrder="stroke" />
+      {halsVoeren()}
       {/* The feed fence: the top and bottom rails, the posts */}
       <path d="M78 36H112M78 86H112" stroke={PAL.yellowShade} strokeWidth="4" />
       <path d="M84 36V104M106 36V104" stroke={PAL.yellow} strokeWidth="4.4" />

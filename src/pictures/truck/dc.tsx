@@ -120,19 +120,12 @@ export default {
   // "de wachttijd": the waiting time — a lorry stands still before a closed dock door with a red
   // light over it; an hourglass above the lorry: you wait.
   'w.wachttijd': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={64} cy={104} rx={50} ry={3.5} />
-      {/* The end of the hall: a closed dock door, its red light on */}
-      <Shade color={PAL.line} opacity={1} at={[40, 70, 4, 40]}>
-        <rect x="6" y="34" width="32" height="70" rx="1" fill={PAL.mist} />
-      </Shade>
-      <DockDoor x={10} y={48} w={24} h={30} windows={false} />
-      <rect x="8" y="78" width="28" height="26" fill={PAL.paperShade} />
-      <rect x="15" y="37" width="14" height="8" rx="1.5" fill={PAL.slate} />
-      <circle cx="22" cy="41" r="3" fill={PAL.red} />
-      {/* The lorry, waiting */}
-      <Wachtend />
-      <Hourglass x={66} y={4} s={0.42} />
+    <g>
+      <g transform="translate(-4 6) scale(.8)">{laadhal()}</g>
+      <g transform="translate(2 3)">
+        <Wachtend />
+      </g>
+      <Hourglass x={86} y={4} s={0.42} />
     </g>
   ),
 

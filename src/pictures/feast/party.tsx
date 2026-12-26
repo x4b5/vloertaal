@@ -1,3 +1,4 @@
+import { kerstdoosAchter, kerstdoosVoor } from '../echt/achttiende';
 import { roomtaart } from '../echt/huisspul';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
@@ -90,46 +91,8 @@ export default {
   // a jar of jam, a packet of biscuits and a fir twig.
   'w.kerstpakket': () => (
     <g>
-      <Ground cx={60} cy={105} rx={46} ry={4.5} />
-      {/* The opening */}
-      <path d="M16 64L32 52H104L88 64Z" fill={PAL.slateDark} />
-      {/* Fir twig at the back left */}
-      <g stroke={PAL.greenShade} strokeWidth="2.4" strokeLinecap="round">
-        <path d="M26 62L16 30" />
-        <path d="M23 52L14 48M22 46L13 41M20 40L12 35M24 52L31 46M22 45L29 39M20 38L26 32" stroke={PAL.green} strokeWidth="3" />
-      </g>
-      <circle cx="28" cy="44" r="3" fill={PAL.red} />
-      {/* Bottle */}
-      <path d="M40 64V36Q40 30 45 28V16H51V28Q56 30 56 36V64Z" fill={PAL.okShade} />
-      <path d="M51 28Q56 30 56 36V64H51.6Z" fill="#0a4430" />
-      <rect x="44.4" y="12" width="7.2" height="7" rx="1" fill={PAL.red} />
-      <rect x="40" y="40" width="16" height="12" fill={PAL.paper} />
-      <Shine d="M42.6 36Q42.6 32 45 30.6" width={2.4} opacity={0.5} />
-      {/* Jar of jam */}
-      <rect x="59" y="38" width="17" height="24" rx="2" fill={PAL.red} />
-      <rect x="70" y="38" width="6" height="24" rx="1" fill={PAL.redShade} />
-      <rect x="58" y="32" width="19" height="7" rx="1" fill={PAL.brass} />
-      <rect x="61" y="46" width="13" height="8" fill={PAL.paper} />
-      {/* Packet of biscuits, leaning */}
-      <g transform="rotate(16 90 50)">
-        <rect x="80" y="30" width="18" height="34" rx="1.5" fill={PAL.blue} />
-        <circle cx="89" cy="42" r="6" fill={PAL.card} />
-        <circle cx="89" cy="42" r="3.6" fill="none" stroke={PAL.cardShade} strokeWidth="1.2" />
-        <rect x="80" y="30" width="18" height="4" fill={PAL.blueShade} />
-      </g>
-      {/* Side and front of the box */}
-      <path d="M88 64L104 52V92L88 104Z" fill={PAL.greenShade} />
-      <rect x="16" y="64" width="72" height="40" rx="1" fill={PAL.green} />
-      {/* Red ribbon round the box */}
-      <rect x="46" y="64" width="10" height="40" fill={PAL.red} />
-      <rect x="16" y="79" width="72" height="9" fill={PAL.red} />
-      <path d="M88 79L104 67V76L88 88Z" fill={PAL.redShade} />
-      <path d="M53 64V104" stroke={PAL.redShade} strokeWidth="2" opacity=".6" />
-      {/* The bow on the front */}
-      <path d="M51 82Q38 72 36 78Q34 86 51 84Z" fill={PAL.red} />
-      <path d="M51 82Q64 72 66 78Q68 86 51 84Z" fill={PAL.redShade} />
-      <path d="M50 84L44 96M52 84L58 96" stroke={PAL.redShade} strokeWidth="3.4" />
-      <circle cx="51" cy="83" r="3.6" fill={PAL.redShade} />
+      {kerstdoosAchter()}
+      {kerstdoosVoor()}
     </g>
   ),
 

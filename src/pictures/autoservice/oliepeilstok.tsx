@@ -1,4 +1,6 @@
-import { motorblok, oliedruppel, peilstok } from '../echt/gieten';
+import { peilbuis } from '../echt/achttiende';
+import { motor } from '../echt/alledag';
+import { oliedruppel, peilstok } from '../echt/gieten';
 import type { JSX } from 'react';
 import { Move, r1 } from '../kit';
 
@@ -16,7 +18,8 @@ export default {
   // notches with a golden oil film between them, and a drop of oil falls from it.
   'w.oliepeilstok': () => (
     <g>
-      {motorblok()}
+      <g transform="translate(-6 46) scale(.6)">{motor()}</g>
+      {peilbuis()}
       <Move kind="from" dx={r1(UX * 22)} dy={r1(UY * 22)}>
         <g transform="translate(24 15) rotate(37)">{peilstok()}</g>
       </Move>

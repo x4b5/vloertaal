@@ -1,14 +1,11 @@
 import { type JSX } from 'react';
-import { PAL, Shade } from '../kit';
-import { KoeKop } from '../echt/dieren';
+import { PAL } from '../kit';
+import { KoeKop, halsOormerk } from '../echt/dieren';
 
 /*
  * The cow of the sector Dieren (4 December 2026), copied from "de koe" (./koe.tsx) so the farm
  * words read as a set: a black-and-white dairy cow, side view, head to the left.
  */
-
-/** The white of the cow and its shade side; the black patches and their lighter rim for the dark card. */
-const COW = { white: PAL.paper, shade: PAL.paperShade, far: PAL.mist, patch: PAL.ink, rim: PAL.steelDark, pink: PAL.redLight, pinkShade: '#d99a90' };
 
 
 export default {
@@ -18,11 +15,9 @@ export default {
   'w.oormerk': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The neck, off to the bottom right */}
-      <Shade color={PAL.steel} opacity={0.3} at={[100, 110, 30, 20]}>
-        <path d="M60 30Q90 34 116 62L118 120H56Q64 96 54 74Z" fill={COW.white} />
-      </Shade>
+      {halsOormerk()}
       <g transform="translate(-14 -40) scale(2.3)">
-        <KoeKop />
+        <KoeKop kaal />
       </g>
       <g transform="translate(26.6 7.5) scale(.72)">
       {/* The tag: the stud through the ear, the flat tag hanging from it */}

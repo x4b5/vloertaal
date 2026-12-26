@@ -25,7 +25,7 @@ const autoVoor = (p: Teken, x: number, y: number, s: number) => p.g(`translate($
   for (const m of [-1, 1]) p.p(`M${94 * m} -92C${78 * m} -96 ${62 * m} -92 ${54 * m} -82C${62 * m} -72 ${84 * m} -72 ${96 * m} -78Z`, '#f3f8fa', { stroke: '#4a555c', sw: 2 }).e(76 * m, -83, 6, 6, '#8fb3c4');
   p.p('M-46 -88H46L40 -72H-40Z', '#14181b').l('M-42 -83H42M-40 -77H40', '#77858f', 2).p(blok(-27, -64, 54, 13, 2), '#f6c21c', { stroke: '#22292e', sw: 1.4 }).p('M-88 -56C-60 -48 60 -48 88 -56L84 -46C60 -40 -60 -40 -84 -46Z', '#14181b', { o: 0.75 });
 });
-const autoOpBrug = teken('auto-op-brug', (p) => {
+export const autoOpBrug = teken('auto-op-brug', (p) => {
   // The arms come from the posts and end under the sills
   for (const [x, m] of [[58, 1], [422, -1]]) p.p(blok(x - 24, 218, 48, 58, 3), p.lin(x - 24, 0, x + 24, 0, [0, '#8b98a1'], [1, '#39434a'])).p(`M${x} 250L${x + 118 * m} 256V270L${x} 276Z`, p.lin(0, 250, 0, 276, [0, '#aab5bc'], [0.4, '#59646c'], [1, '#20282e'])).p(blok(x + 100 * m - 14, 238, 28, 18, 3), '#12181c');
   autoVoor(p, 240, 262, 1.2);
