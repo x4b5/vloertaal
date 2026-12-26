@@ -19,7 +19,7 @@ export const wordSlug = (nl: string): string =>
   nl.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 /** Raise after a new round of pictures, or a browser keeps the old ones. */
-const V = 16;
+const V = 17;
 const images = IMAGES as Readonly<Record<string, string>>;
 
 /** The picture of a word, or undefined when there is none. */

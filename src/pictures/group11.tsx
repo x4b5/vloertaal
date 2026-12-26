@@ -464,7 +464,8 @@ export default {
     </g>
   ),
 
-  // "de instructie": the instruction — a sheet with three picture steps (one, two, three dots).
+  // "de instructie": the instruction — Henk explains a sheet with three steps to Jada: a box, an arrow,
+  // a tick.
   'w.instructie': () => {
     const badge = (y: number, n: number) => (
       <g>
@@ -477,6 +478,9 @@ export default {
     );
     return (
       <g>
+        {/* Henk explains the steps to Jada */}
+        <Bust who="jada" x={98} y={124} scale={0.5} />
+        <g transform="translate(35 2) scale(.52)">
         <Sheet x={20} y={8} w={80} h={100} rx={6}>
           {badge(28, 1)}
           {/* 1: a box */}
@@ -493,6 +497,8 @@ export default {
           <path d="M82 88H90" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
           <path d="M28 43H92M28 73H92" stroke={PAL.paperShade} strokeWidth="2" strokeLinecap="round" />
         </Sheet>
+        </g>
+        <Bust who="henk" x={24} y={124} scale={0.62} talk reach={[{ side: 'r', pose: 'press', x: 47, y: 70, rotate: 24, scale: 0.44, elbow: [48, 104] }]} />
       </g>
     );
   },

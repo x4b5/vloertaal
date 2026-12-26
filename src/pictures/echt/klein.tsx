@@ -29,8 +29,8 @@ function munt(p: Teken, x: number, y: number, s: number, rand: string, hart: str
 }
 export const cent = teken('munten', (p) => {
   p.grond(250, 424, 190, 16, 0.4);
-  munt(p, 176, 220, 146, '#c3ccd2', '#e0b341', '1', 'EURO');
-  munt(p, 340, 326, 86, '#c9764a', '#c9764a', '1', 'CENT');
+  munt(p, 334, 210, 100, '#d8a53a', '#d8a53a', '10', 'CENT');
+  munt(p, 180, 278, 138, '#c9764a', '#c9764a', '1', 'CENT');
 });
 
 const mesLijf = teken('afbreekmes', (p) => {

@@ -1,3 +1,5 @@
+import { autozij } from './echt/tiende';
+import { deukplek } from './echt/elfde';
 import { schade } from './echt/vijfde';
 import { file } from './echt/derde';
 import { PalletFront, Pin } from './gedeeld';
@@ -13,7 +15,7 @@ import { Bust } from './bust';
 import { Arrow, ExclaimMark } from './kitMeer';
 import { Box, QuestionMark, Ground, Move, PAL, Shade } from './kit';
 import { Clock } from './kitMeer';
-import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
+import { Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
 import { pompwagen } from './echt/heffen';
 
@@ -306,19 +308,11 @@ export default {
     </g>,
   ),
 
-  // "de deuk": the dent — a small car from the side, and in its front door a clear dent: a hollow pressed
-  // in, dark at the top left, light on its lower edge, with a red ring round it.
+  // "de deuk": the dent — the side of a blue car: the door is pushed in, the light bends round the dent.
   'w.deuk': () => (
     <g>
-      <Ground cx={60} cy={100} rx={52} ry={4} />
-      <Auto kleur={PAL.sky} y={102} />
-      {/* The dent in the front door */}
-      <g transform="translate(20.5 33.5) scale(.68)">
-        <path d="M39.5 66C42 59.5 51 58.5 57 61C62.5 63.5 62 71.5 57.5 75C51 78.5 43 77.5 40.5 73C39 70.5 38.8 68.5 39.5 66Z" fill="#17527f" />
-        <path d="M40.5 72C40 64 48 60.5 57 62.5C52 64 45 66 40.5 72Z" fill="#0c3654" opacity=".7" />
-        <path d="M41.5 74C46 78.5 55 78 59 73.5C61 71 61.5 68.5 61.2 66" fill="none" stroke="#c4e6f8" strokeWidth="1.8" strokeLinecap="round" />
-        <circle cx="50" cy="68" r="18" fill="none" stroke={PAL.red} strokeWidth="4.4" />
-      </g>
+      {autozij()}
+      {deukplek()}
     </g>
   ),
 

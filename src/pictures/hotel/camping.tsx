@@ -1,9 +1,10 @@
 import type { JSX } from 'react';
-import { PAL, Shade } from '../kit';
+import { PAL } from '../kit';
+import { caravan3d } from '../echt/elfde';
 import { Kruin } from '../echt/groen';
 
 /*
- * The tent of "de tent" (./tent.tsx) and the caravan of "de caravan" (./caravan.tsx), copied here
+ * The tent of "de tent" (./tent.tsx) and the caravan of "de caravan" (../echt/elfde.tsx), here
  * small, so the campsite reads as the place of those two words.
  */
 
@@ -23,32 +24,6 @@ function Tent({ color }: { color: [string, string, string] }) {
   );
 }
 
-/** The caravan of "de caravan", side view, towing end on the left, in its own 120 box (the ground at y 104). */
-function Caravan() {
-  return (
-    <g>
-      <path d="M30 86L13 92" stroke={PAL.steelDark} strokeWidth="4" />
-      <rect x="8" y="88.6" width="9" height="6" rx="1.6" fill={PAL.slate} />
-      <path d="M19 90V100" stroke={PAL.steel} strokeWidth="3" />
-      <path d="M102 90L104 104" stroke={PAL.steelDark} strokeWidth="3" />
-      <Shade color={PAL.paperShade} opacity={1} at={[118, 64, 12, 40]}>
-        <path d="M24 60Q26 40 40 38H102Q108 38 108 44V88Q108 92 104 92H28Q24 92 24 88Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M24 78H108V88Q108 92 104 92H28Q24 92 24 88Z" fill={PAL.mist} />
-      <path d="M38 38.6H102Q106.6 38.6 107.4 43" fill="none" stroke={PAL.steel} strokeWidth="3" />
-      <path d="M24.6 70H108V76H24.4Z" fill={PAL.sky} />
-      <path d="M28 60Q29.6 48 38 47H50V62H28Z" fill={PAL.slate} />
-      <rect x="84" y="48" width="17" height="14" rx="1.6" fill={PAL.slate} />
-      <rect x="58" y="46" width="18" height="44" rx="1.6" fill={PAL.paperShade} />
-      <path d="M58 70H76V76H58Z" fill={PAL.skyShade} />
-      <rect x="62" y="50" width="10" height="10" rx="1.4" fill={PAL.slate} />
-      <path d="M36 92A13 13 0 0 1 62 92Z" fill={PAL.slate} />
-      <circle cx="49" cy="95" r="9" fill={PAL.tyre} />
-      <circle cx="49" cy="95" r="4" fill={PAL.steel} />
-    </g>
-  );
-}
-
 export default {
   // "de camping": the campsite — a grassy field with an orange and a blue tent (the tent of "de
   // tent") on the left and the white caravan of "de caravan" under a tree on the right.
@@ -60,16 +35,13 @@ export default {
       {/* The tree at the back, behind the caravan */}
       <path d="M92 78V48" stroke={PAL.woodShade} strokeWidth="5" />
       <Kruin bollen={[[83, 34, 12], [101, 34, 12], [92, 23, 12], [82, 45, 9], [92, 40, 11], [102, 46, 9]]} />
-      {/* The caravan */}
-      <ellipse cx="84" cy="96" rx="24" ry="2.4" fill="#000" opacity=".16" />
-      <g transform="translate(82 96) scale(0.46) translate(-60 -104)">
-        <Caravan />
-      </g>
-      {/* The blue tent at the back, the orange tent in front */}
+      {/* The blue tent at the back, the caravan, the orange tent in front */}
       <ellipse cx="46" cy="84" rx="15" ry="2" fill="#000" opacity=".14" />
       <g transform="translate(46 84) scale(0.32) translate(-60 -100)">
         <Tent color={[PAL.sky, PAL.skyShade, PAL.ice]} />
       </g>
+      {/* The caravan */}
+      <g transform="translate(83 99) scale(0.52) translate(-60 -104)">{caravan3d()}</g>
       <ellipse cx="32" cy="102" rx="22" ry="2.6" fill="#000" opacity=".16" />
       <g transform="translate(32 102) scale(0.46) translate(-60 -100)">
         <Tent color={[PAL.orange, PAL.orangeShade, PAL.orangeLight]} />

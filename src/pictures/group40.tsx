@@ -115,7 +115,7 @@ export default {
   'w.idee': () => (
     <g>
       <Move kind="show" once>
-        <Motion x={60} y={17} dir={-90} spread={120} n={5} len={8} gap={6} color={PAL.yellowShade} width={4} />
+        <Motion x={60} y={47} dir={-90} spread={200} n={7} len={7} gap={39} color={PAL.yellowShade} width={4} />
       </Move>
       {lamp()}
     </g>

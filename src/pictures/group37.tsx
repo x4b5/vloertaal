@@ -170,12 +170,16 @@ export default {
   ),
 
 
-  // "automatisch": automatic, by itself — a sliding door has opened with nobody near it; the
-  // sensor over it is lit. On the intro card the two glass panels slide apart on their own.
-  // On the intro card it plays once and slowly (it happens once: the door opens).
+  // "automatisch": automatic, by itself — glass sliding doors with a sensor above: they open by
+  // themselves for somebody whose hands are full.
   'w.automatisch': () => (
     <g>
-      <rect x="28" y="30" width="64" height="76" fill={PAL.paperShade} />
+      <rect x="28" y="30" width="64" height="76" fill="#e6f2f8" />
+      <path d="M28 92H92V106H28Z" fill={PAL.mist} />
+      {/* Somebody with full hands: the door opens by itself */}
+      <Figure who="amina" x={60} y={104} s={0.72} step={0.5} near={[[6, -56], [17, -54]]} far={[[8, -56], [18, -53]]}>
+        <Box x={8} y={-66} w={17} h={14} depth={4} />
+      </Figure>
       <Ground cx={60} cy={106} rx={50} ry={3.5} />
       <Move kind="from" dx={24} once>
         <rect x="8" y="30" width="32" height="76" rx="2" fill={PAL.slate} />
@@ -239,7 +243,7 @@ export default {
       <CheckBox x={28} y={80} />
       <path d="M44 80H70" stroke={PAL.mist} strokeWidth="4" strokeLinecap="round" />
       <Move kind="show" once>
-        <Tick x={28} y={37} r={10} />
+        <Tick x={28} y={37} r={12.5} />
       </Move>
       <Move kind="from" dx={30}>
         {/* The index finger on the top row (hands of 5 December 2026, pose "press") */}
@@ -256,12 +260,12 @@ export default {
     <g>
       <Sheet x={10} y={14} w={84} h={90} />
       <rect x="14" y="63" width="76" height="34" rx="5" fill={PAL.yellowShine} />
-      <Tick x={28} y={37} r={10} />
+      <Tick x={28} y={37} r={12.5} />
       <path d="M44 37H76" stroke={PAL.mist} strokeWidth="4" strokeLinecap="round" />
       <CheckBox x={28} y={80} />
       <path d="M44 80H70" stroke={PAL.cardShade} strokeWidth="4" strokeLinecap="round" />
       <Move kind="show" once>
-        <Tick x={28} y={80} r={10} />
+        <Tick x={28} y={80} r={12.5} />
       </Move>
       <Move kind="from" dy={-43}>
         {/* The index finger on the bottom row (pose "press") */}

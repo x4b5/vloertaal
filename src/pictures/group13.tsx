@@ -1,3 +1,4 @@
+import { reddingsboei } from './echt/elfde';
 import { roker } from './echt/tiende';
 import { Person } from './gedeeld';
 import { Biljet } from './echt/biljet';
@@ -294,27 +295,8 @@ export default {
   // On the intro card the police car drives in from the left and stops. Once and slowly (it drives in and stops: it happens once).
   'w.politie': politie,
 
-  // "de hulp": the help — a red-and-white life ring (help for someone in trouble)
-  'w.hulp': () => {
-    const cx = 60;
-    const cy = 58;
-    const seg = (a0: number, a1: number) => {
-      const p = (r: number, a: number) => `${r1(cx + Math.cos((a * Math.PI) / 180) * r)} ${r1(cy + Math.sin((a * Math.PI) / 180) * r)}`;
-      return `M${p(44, a0)}A44 44 0 0 1 ${p(44, a1)}L${p(22, a1)}A22 22 0 0 0 ${p(22, a0)}Z`;
-    };
-    const ring = `M${cx - 44} ${cy}A44 44 0 1 0 ${cx + 44} ${cy}A44 44 0 1 0 ${cx - 44} ${cy}ZM${cx - 22} ${cy}A22 22 0 1 1 ${cx + 22} ${cy}A22 22 0 1 1 ${cx - 22} ${cy}Z`;
-    return (
-      <g>
-        {/* Rope */}
-        <path d="M24 40Q6 58 22 84M96 76Q114 58 98 32M78 22Q60 6 40 20M40 98Q60 112 82 96" fill="none" stroke={PAL.card} strokeWidth="3.6" strokeLinecap="round" />
-        <path d={ring} fill={PAL.redShade} fillRule="evenodd" transform="translate(0 4)" />
-        <path d={ring} fill={PAL.red} fillRule="evenodd" />
-        {[-70, 20, 110, 200].map((a) => <path key={a} d={seg(a, a + 40)} fill={PAL.white} />)}
-        <path d={seg(20, 60)} fill={PAL.paperShade} />
-        <Shine d="M24 44A40 40 0 0 1 40 24" width={4} opacity={0.5} />
-      </g>
-    );
-  },
+  // "de hulp": the help — a lifebuoy: a red ring with four white bands and the grab rope round it.
+  'w.hulp': () => reddingsboei(),
 
   // "het gevaar": the danger — the Dutch road sign for danger: a white triangle with a red
   // border and a black exclamation mark (cf. "pas op": a yellow warning sign)

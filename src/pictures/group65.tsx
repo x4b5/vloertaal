@@ -1,8 +1,9 @@
+import { stenenboog } from './echt/elfde';
 
 import { cilinder, winkelhaak } from './echt/vakdingen';
 import { geo, gradenboog } from './echt/maten';
 import type { JSX } from 'react';
-import { PAL, Shine, r1, type Pt } from './kit';
+import { PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 65 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -30,12 +31,6 @@ import { PAL, Shine, r1, type Pt } from './kit';
  *    from above).
  */
 
-/** A point at `deg` degrees (0 = right, counter-clockwise, as on a protractor) and radius r. */
-const polar = (c: Pt, r: number, deg: number): Pt => [
-  r1(c[0] + r * Math.cos((deg * Math.PI) / 180)),
-  r1(c[1] - r * Math.sin((deg * Math.PI) / 180)),
-];
-
 /** The approved depth edge of a flat cut-out: the same shape in its shade colour, moved down. */
 const DEPTH = 'translate(0 4)';
 
@@ -60,28 +55,8 @@ export default {
   // scale with a few ticks inside and ruler marks along the long side.
   'w.geodriehoek': () => geo(),
 
-  // "de boog": the arc — one thick purple piece of a circle, the rest of the circle dotted.
-  'w.boog': () => {
-    const c: Pt = [60, 60];
-    const R = 42;
-    const a = polar(c, R, 75);
-    const b = polar(c, R, 215);
-    const band = `M${a[0]} ${a[1]}A${R} ${R} 0 0 0 ${b[0]} ${b[1]}`;
-    const r0 = polar(c, R, 228);
-    const r1End = polar(c, R, 62);
-    const rest = `M${r0[0]} ${r0[1]}A${R} ${R} 0 1 0 ${r1End[0]} ${r1End[1]}`;
-    const s0 = polar(c, R + 2, 165);
-    const s1 = polar(c, R + 2, 115);
-    return (
-      <g>
-        <path d={rest} fill="none" stroke={PAL.line} strokeWidth="3.6" strokeDasharray="0 8.6" strokeLinecap="round" />
-        <circle cx={c[0]} cy={c[1]} r="4" fill={PAL.steel} />
-        <path d={band} fill="none" stroke={PAL.purpleShade} strokeWidth="13" strokeLinecap="round" transform={DEPTH} />
-        <path d={band} fill="none" stroke={PAL.purple} strokeWidth="13" strokeLinecap="round" />
-        <Shine d={`M${s0[0]} ${s0[1]}A${R + 2} ${R + 2} 0 0 1 ${s1[0]} ${s1[1]}`} width={3.4} opacity={0.6} />
-      </g>
-    );
-  },
+  // "de boog": the arc — a brick arch over a passage, the curve itself marked in purple.
+  'w.boog': () => stenenboog(),
 
   // "de cilinder": the cylinder — a red round block, a light top, its hidden bottom edge dashed.
   'w.cilinder': () => cilinder(),
