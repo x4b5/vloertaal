@@ -178,7 +178,7 @@ const kruispunt = (kant: 'links' | 'rechts' | 'door') => teken(`kruispunt-${kant
     // The way to go: a band along the middle of the lane, then the head
     const w = 27, x = 60;
     const lijn: [number, number, number][] = [[x, -8, 0]];
-    if (kant === 'door') lijn.push([x, 560, 0]);
+    if (kant === 'door') lijn.push([x, 400, 0]);
     else {
       const s = kant === 'links' ? -1 : 1, doel = kant === 'links' ? 330 : 210, straal = kant === 'links' ? 120 : 62;
       for (let i = 0; i <= 14; i++) { const a = (i / 14) * (Math.PI / 2); lijn.push([x + s * straal * (1 - Math.cos(a)), doel - straal + straal * Math.sin(a), s * a]); }
@@ -187,7 +187,7 @@ const kruispunt = (kant: 'links' | 'rechts' | 'door') => teken(`kruispunt-${kant
     const kantlijn = (d: number) => lijn.map(([u, z, a]): [number, number] => [u + Math.cos(a) * d, z - Math.sin(a) * d]);
     const [u, z, a] = lijn[lijn.length - 1];
     const uit = (d: number, v: number): [number, number] => [u + Math.cos(a) * d + Math.sin(a) * v, z - Math.sin(a) * d + Math.cos(a) * v];
-    const pijl = vlak(...kantlijn(-w), uit(-66, 0), uit(0, kant === 'door' ? 260 : 100), uit(66, 0), ...kantlijn(w).reverse());
+    const pijl = vlak(...kantlijn(-w), uit(kant === 'door' ? -96 : -72, 0), uit(0, kant === 'door' ? 420 : 110), uit(kant === 'door' ? 96 : 72, 0), ...kantlijn(w).reverse());
     p.p(pijl, '#14303f', { o: 0.45, t: 'translate(3 9)' }).p(pijl, '#155584', { t: 'translate(0 5)' }).p(pijl, p.lin(100, 100, 340, 440, [0, '#5bb4e8'], [1, '#1f7fc0']));
   });
 });
@@ -295,4 +295,23 @@ export const inhoudsbak = teken('inhoud', (p) => {
 export const laatsteBlokje = teken('laatsteblokje', (p) => {
   p.p('M250 58H306V114H250Z', p.lin(250, 58, 306, 114, [0, '#f8cc5c'], [1, '#d99a14'])).p('M250 58L280 40H336L306 58Z', '#ffe59a').p('M306 58L336 40V96L306 114Z', '#a8720c');
   p.p('M284 130H300V158H314L292 184L270 158H284Z', p.lin(0, 130, 0, 184, [0, '#f58a2c'], [1, '#c4570c']));
+});
+
+/** The open left side of the thief's jacket, folded outward: the lining with its inside pocket, over the lower half of the tin. */
+export const jaspand = teken('jaspand', (p) => {
+  p.p('M330 366C352 372 372 384 384 402L400 480H292C296 440 306 398 330 366Z', '#0b1016', { o: 0.4, t: 'translate(-5 4)' });
+  p.p('M330 366C352 372 372 384 384 402L400 480H292C296 440 306 398 330 366Z', p.lin(292, 366, 400, 480, [0, '#6d7a85'], [0.5, '#4a555f'], [1, '#2b343c'])).p('M330 366C306 398 296 440 292 480H304C308 440 316 402 338 370Z', '#8b99a1');
+  p.p('M312 428L386 420L396 480H306Z', p.lin(306, 420, 396, 480, [0, '#59656e'], [1, '#343e47'])).l('M312 430L386 422', '#aab6bc', 4).l('M316 438L386 430', '#aab6bc', 2, { dash: '5 5' });
+});
+
+/** A tall upright fridge with a glass door, lit inside: shelves with milk, meat and vegetables. */
+export const koelkast = teken('koelkast', (p) => {
+  p.grond(372, 422, 76, 10, 0.42);
+  p.p('M432 166L456 178V410L432 418Z', '#8b99a1').p(blok(310, 162, 124, 256, 8), p.lin(310, 0, 434, 0, [0, '#ffffff'], [0.7, '#e4eaed'], [1, '#b4c0c6'])).p('M310 192V170Q310 162 318 162H426Q434 162 434 170V192Z', p.lin(0, 162, 0, 192, [0, '#5bb4e8'], [1, '#1f6ea6']));
+  p.p(blok(324, 204, 92, 200, 4), p.lin(0, 204, 0, 404, [0, '#e9f7fd'], [1, '#8fbdd4']));
+  for (const y of [268, 334, 398]) p.p(blok(324, y, 92, 6), '#7b8a93').l(`M326 ${y + 1}H414`, '#ffffff', 2);
+  for (const [x, y] of [[332, 268], [352, 268]]) p.p(`M${x} ${y - 36}L${x + 8} ${y - 46}L${x + 16} ${y - 36}V${y}H${x}Z`, p.lin(x, 0, x + 16, 0, [0, '#ffffff'], [1, '#c3cdd2'])).p(blok(x, y - 24, 16, 10), '#2d8bcc');
+  for (const x of [384, 400]) p.e(x, 260, 9, 9, p.rad(x - 3, 256, 12, 12, [0, '#ff9a8c'], [1, '#a51f16']));
+  p.p(blok(380, 312, 32, 22, 3), '#f3ae9f').l('M384 320H408', '#ffffff', 3).p(blok(334, 374, 36, 24, 3), '#dcab70').p('M382 398C376 382 386 372 398 374C410 374 414 386 408 398Z', p.rad(392, 380, 24, 24, [0, '#a9d68c'], [1, '#2f7a32']));
+  p.p('M330 208L352 208L336 340H328Z', '#ffffff', { o: 0.4 }).l('M422 260V336', '#59656c', 7).l('M420 262V334', '#dfe6e9', 2.5);
 });
