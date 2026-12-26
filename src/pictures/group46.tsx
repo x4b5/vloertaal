@@ -9,7 +9,7 @@ import { loodsgang } from './echt/gangen';
 import { Biljet } from './echt/biljet';
 import { Munt } from './echt/vast';
 import { tasAchter, tasVoor } from './echt/lijfdingen';
-import { JAS } from './leven/vreemde';
+import { JAS, TRUI } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, Cross } from './kitMeer';
@@ -288,7 +288,8 @@ export default {
   // On the intro card the jagged lines shoot out from her mouth.
   'w.schreeuwen': () => (
     <g>
-      <Bust who="jada" x={44.4} y={124} scale={0.74} emotion="angry" talk />
+      {/* A stranger: the cast sets the example */}
+      <BustBody who="henk" x={42} y={122} scale={0.78} trui={TRUI} kop={(look) => <VreemdeKop emotion="angry" talk look={look} />} />
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.red} strokeWidth="5.5" strokeLinecap="round" strokeLinejoin="round">
         <path d="M66 64L78 50L82 60L98 40" />

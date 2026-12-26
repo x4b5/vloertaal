@@ -2,7 +2,7 @@ import { JAS } from '../leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { GRIP, Ground, Hand, Move, PAL, SKIN } from '../kit';
-import { Bubble, Tick } from '../kitMeer';
+import { ExclaimMark, Bubble, Tick } from '../kitMeer';
 import { Kruin } from './groen';
 import { metselwerk } from './steen';
 import { blok, teken, tint, type Teken } from './teken';
@@ -55,7 +55,7 @@ export const Season = ({ ground, crown, children }: { ground: string; crown?: st
 );
 
 /** A two-pole tester with its points on the bare ends: the window reads 0 volt, no lamp is lit. */
-const tester = teken('spanningsloos', (p) => {
+const tester = (naam: string, volt: string, maat: number, lamp: string) => teken(naam, (p) => {
   const kern = ['#8a5a30', '#2a78b4'];
   p.p('M0 268H150V348H0Z', p.lin(0, 268, 0, 348, [0, '#8b98a1'], [0.4, '#59646c'], [1, '#20282e'])).e(150, 308, 12, 40, '#39434a');
   for (const [i, k] of kern.entries()) { const y = 292 + i * 34; p.l(`M146 ${y}H232`, tint(k, -0.4), 21, { cap: 'butt' }).l(`M146 ${y - 2}H232`, k, 15, { cap: 'butt' }).l(`M146 ${y - 6}H232`, tint(k, 0.5), 3, { cap: 'butt' }).l(`M232 ${y}H274`, '#8f4a1c', 11).l(`M232 ${y - 2}H272`, '#f0a860', 4); }
@@ -63,11 +63,15 @@ const tester = teken('spanningsloos', (p) => {
   for (const [d, k] of [['M330 206C330 236 316 250 300 262L268 288', '#c9372c'], ['M392 206C400 300 350 352 300 336L270 328', '#20282e']] as const) p.l(d, '#14181b', 11).l(d, k, 7);
   for (const [x, y, a, k] of [[304, 259, 141, '#c9372c'], [318, 340, 194, '#20282e']] as const) p.g(`translate(${x} ${y}) rotate(${a})`, () => p.p('M-34 -11H8L18 -6V6L8 11H-34Z', p.lin(0, -11, 0, 11, [0, tint(k, 0.45)], [0.5, k], [1, tint(k, -0.4)])).p('M18 -4H40L46 0L40 4H18Z', '#dfe6e9').l('M-24 -9V9M-14 -9V9M-4 -9V9', '#0a0d0f', 2, { o: 0.5 }));
   p.p(blok(292, 32, 138, 182, 16), '#0a0d0f', { o: 0.3, t: 'translate(6 7)' }).p(blok(292, 32, 138, 182, 16), p.lin(292, 32, 430, 214, [0, '#ffd45e'], [0.5, '#f0ae1c'], [1, '#b87a0c'])).p(blok(306, 48, 110, 152, 9), '#22292e');
-  p.p(blok(316, 60, 90, 60, 5), p.lin(316, 60, 406, 120, [0, '#dcebd6'], [1, '#a9c0a2'])).text(361, 108, 46, '0 V', '#1b2125');
-  for (let i = 0; i < 4; i++) p.e(326 + i * 23, 142, 8, 8, '#4a555c').e(324 + i * 23, 140, 3, 3, '#8b98a1');
+  p.p(blok(316, 60, 90, 60, 5), p.lin(316, 60, 406, 120, [0, '#dcebd6'], [1, '#a9c0a2'])).text(361, maat > 40 ? 108 : 102, maat, volt, '#1b2125');
+  for (let i = 0; i < 4; i++) p.e(326 + i * 23, 142, 8, 8, lamp).e(324 + i * 23, 140, 3, 3, '#8b98a1');
   p.e(361, 176, 16, 16, p.rad(356, 170, 18, 18, [0, '#aab5bc'], [1, '#4a555c']));
 });
-export const spanningsloos = () => <g>{tester()}<Tick x={30} y={32} r={18} color={PAL.ok} shade={PAL.okShade} /></g>;
+const zonderStroom = tester('spanningsloos', '0 V', 46, '#4a555c');
+const metStroom = tester('onderspanning', '230 V', 30, '#ff5a44');
+export const spanningsloos = () => <g>{zonderStroom()}<Tick x={30} y={32} r={18} color={PAL.ok} shade={PAL.okShade} /></g>;
+/** The same cable with power on it: the window reads 230 volt, the lamps are lit. */
+export const onderspanning = () => <g>{metStroom()}<circle cx={30} cy={33.4} r={18} fill={PAL.redShade} /><circle cx={30} cy={32} r={18} fill={PAL.red} /><ExclaimMark x={30} y={32} size={24} color={PAL.white} /></g>;
 
 /** Jan, one letter at a time: he points at the one he says. */
 const naamkaartjes = teken('spellen', (p) => {

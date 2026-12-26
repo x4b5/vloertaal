@@ -114,7 +114,7 @@ export const jaarpijl = teken('jaarpijl', (p) => {
 /** A bundle of flat boxes tied together, and an open box behind it. */
 export const kartonstapel = teken('kartonstapel', (p) => {
   const r = kijk(420, 260, 330, { hoek: 30, neer: 16, ver: 1500 }, [12, 468, 426]);
-  p.p(vier(r(-6, -6, 0), r(428, -6, 0), r(428, 262, 0), r(-6, 262, 0)), '#000000', { o: 0.18 });
+  { const [a, b] = r(215, 62, 0); p.g(`translate(${a.toFixed(0)} ${b.toFixed(0)}) rotate(12)`, () => p.grond(0, 0, 214, 34, 0.42)); const [c, d] = r(190, 190, 0); p.grond(c, d + 14, 150, 26, 0.36); }
   // The open box
   const [x, y, l, b, h] = [70, 130, 230, 120, 170];
   p.p(vier(r(x, y + b, 0), r(x + l, y + b, 0), r(x + l, y + b, h), r(x, y + b, h)), '#a8753c').p(vier(r(x, y, 0), r(x, y + b, 0), r(x, y + b, h), r(x, y, h)), '#8a5c2c');

@@ -1,3 +1,4 @@
+import { theeglas } from '../echt/tweeentwintigste';
 import { jaarpijl, jaarring } from '../echt/zeventiende';
 import { Auto } from '../echt/voertuigen';
 import { sportspullen } from '../echt/veertiende';
@@ -39,15 +40,6 @@ const Row = ({ on }: { on: readonly number[] }) => (
     <CalPage y={18} h={86} cell={(i, x, y) => (on.includes(i) ? (
       <><circle cx={x} cy={y} r="8.6" fill={PAL.yellow} /><path d={`M${x - 4.4} ${y}L${x - 1} ${y + 4}L${x + 5} ${y - 4.4}`} fill="none" stroke={PAL.slate} strokeWidth="3" /></>
     ) : null)} />
-  </g>
-);
-
-const Cup = ({ x, y, children }: { x: number; y: number; children?: ReactNode }) => (
-  <g transform={`translate(${x} ${y})`} strokeLinejoin="round">
-    <path d="M56 8Q74 6 72 22T50 34" fill="none" stroke={PAL.mist} strokeWidth="7" />
-    <path d="M0 0H60Q60 40 40 46H20Q0 40 0 0Z" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.6" /><path d="M46 0H60Q60 40 40 46H32Q46 36 46 0Z" fill={PAL.paperShade} />
-    <ellipse cx="30" cy="0" rx="30" ry="6.6" fill={PAL.paperShade} />
-    {children}
   </g>
 );
 
@@ -140,13 +132,7 @@ export default {
   // "het water": a glass of water.
   'w.water': water,
   // "de thee": a cup with the tea bag's label hanging out.
-  'w.thee': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M38 34Q32 26 38 18M54 34Q48 25 54 16M70 34Q64 26 70 18" fill="none" stroke={PAL.line} strokeWidth="4" />
-      <ellipse cx="54" cy="100" rx="46" ry="7" fill={PAL.mist} />
-      <Cup x={24} y={50}><ellipse cx="30" cy="1" rx="25" ry="4.8" fill={PAL.orangeShade} /><path d="M12 2Q6 14 12 22" fill="none" stroke={PAL.steel} strokeWidth="1.8" /><path d="M4 20H20V36H4Z" fill={PAL.green} /><path d="M12 24Q17 28 12 33Q7 28 12 24Z" fill={PAL.lime} /></Cup>
-    </g>
-  ),
+  'w.thee': theeglas,
   // "de suiker": sugar cubes and a spoon full.
   'w.suiker': () => suikerpot(),
   // "het zout": the salt shaker, grains fall out.

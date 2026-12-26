@@ -1,3 +1,4 @@
+import { vlaamsstadhuis } from './echt/tweeentwintigste';
 import { Telefoon } from './echt/vast';
 import { eenPinda } from './echt/thuis';
 import { aktetas } from './echt/stoffen';
@@ -300,34 +301,5 @@ export default {
 
   // "het gemeentehuis": the town hall — a Flemish town hall with stepped gables and its bell
   // tower with a clock (no flag).
-  'be.w.gemeentehuis': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      {/* The bell tower */}
-      <path d="M60 8L70 28H50Z" fill={PAL.slate} stroke={PAL.slate} strokeWidth="3" strokeLinejoin="round" />
-      <rect x="50" y="27" width="20" height="30" fill={PAL.card} />
-      <rect x="64" y="27" width="6" height="30" fill={PAL.cardShade} />
-      <circle cx="60" cy="40" r="6.4" fill={PAL.white} />
-      <path d="M60 40V36M60 40H63" stroke={PAL.ink} strokeWidth="1.6" strokeLinecap="round" />
-      {/* Two stepped gables and the hall between them */}
-      <Shade color={PAL.clayShade} opacity={1} at={[116, 80, 14, 40]}>
-        <g fill={PAL.clay}>
-          <path d="M12 104V56H16V50H21V44H29V50H34V56H38V104Z" />
-          <path d="M82 104V56H86V50H91V44H99V50H104V56H108V104Z" />
-          <rect x="36" y="56" width="48" height="48" />
-        </g>
-      </Shade>
-      <rect x="36" y="54" width="48" height="5" fill={PAL.clayShade} />
-      {[18, 88].map((x) => (
-        <g key={x}>
-          <rect x={x} y="62" width="14" height="12" rx="5" fill={PAL.sky} />
-          <rect x={x} y="82" width="14" height="12" rx="5" fill={PAL.sky} />
-        </g>
-      ))}
-      <rect x="42" y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-      <rect x="69" y="64" width="9" height="12" rx="4.5" fill={PAL.sky} />
-      <path d="M52 104V88A8 8 0 0 1 68 88V104Z" fill={PAL.brown} />
-      <rect x="10" y="102" width="100" height="5" rx="2" fill={PAL.mist} />
-    </g>
-  ),
+  'be.w.gemeentehuis': vlaamsstadhuis,
 } as Record<string, () => JSX.Element>;

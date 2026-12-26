@@ -1,15 +1,16 @@
 import type { JSX } from 'react';
-import { Motion, PAL } from '../kit';
-import { Bust } from '../bust';
+import { BustBody } from '../bustBody';
+import { PAL } from '../kit';
+import { JAS, VreemdeKop } from '../leven/vreemde';
 
 export default {
-  // "de agressie": the aggression (angry, violent behaviour) — Bram, furious, raises a fist high beside
+  // "de agressie": the aggression (angry, violent behaviour) — a stranger (never one of the cast), furious, raises a fist high beside
   // his head, ready to hit; red jagged anger lines burst out around him.
   'w.agressie': () => (
     <g strokeLinejoin="round">
-      {/* The raised fist, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={52} y={120} scale={0.74} emotion="angry" bold reach={[{ side: 'r', pose: 'fist', x: 96, y: 68, scale: 0.76, elbow: [100, 98] }]} />
-      <Motion x={94} y={36} dir={-70} spread={70} n={3} len={8} gap={8} color={PAL.red} width={3.4} />
+      {/* The raised fist, the arm from the shoulder */}
+      <BustBody who="henk" x={50} y={120} scale={0.78} tilt={4} trui={JAS} kop={(look) => <VreemdeKop emotion="angry" talk look={look} />}
+        reach={[{ side: 'r', pose: 'fist', x: 97, y: 66, scale: 0.74, elbow: [101, 97] }]} />
       {/* Anger bursting out */}
       <path d="M12 30L20 36L14 42L24 46" fill="none" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
       <path d="M22 14L28 22L22 26L30 32" fill="none" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
