@@ -68,6 +68,9 @@ const hekBed = teken('bedhekbed', (p) => {
   bedOnder(p);
   deken(p, '#3f9a5c');
   bedVoor(p);
+  // The rail on the frame that holds the posts
+  stang(p, bedR, [[118, -8, 92], [470, -8, 92]], 13, '#6f7c84');
+  for (const x of [150, 296, 440]) stang(p, bedR, [[x - 12, -12, 92], [x + 12, -12, 92]], 24, '#4b565e');
 });
 const hek = teken('bedhek', (p) => {
   for (const x of [150, 296, 440]) stang(p, bedR, [[x, -10, 96], [x, -10, 236]], 15, '#8d999f');

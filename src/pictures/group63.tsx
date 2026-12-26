@@ -1,10 +1,11 @@
+import { kruisdraaier, plattedraaier } from './echt/twaalfde';
 import { bevestigen } from './echt/derde';
 import { ring, zeskant } from './echt/sleutels';
 import { lijmblok, lijmfles, lijmstreep } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Hand, Move, PAL, SKIN } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -21,117 +22,14 @@ import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
  *    band; a straight line of white glue runs along the top of a wooden block to the nozzle.
  *  - the Allen key (de inbussleutel): one big L of six-sided bar, the long arm about twice the short
  *    one, a purple coating with the bare steel ends showing, a six-sided face at each end.
- *  - the Phillips screwdriver (de kruisschroevendraaier): a yellow screwdriver with a pointed tip in
- *    a screw with a cross (+) in a plank.
- *  - the flat screwdriver (de platte schroevendraaier): a red screwdriver with a long thin shaft and
- *    a straight, flat tip, sitting in a screw with one straight slot in the same plank.
+ *  - the Phillips and the flat screwdriver (./echt/twaalfde.tsx): a yellow and a red one upright in a
+ *    screw in a plank, with the head of that screw from above in a round picture beside it.
  *
  * The six stand side by side in a picture choice, so each has its own main shape and colour: a red
  * wall with a hand on a board, an orange plate with a fist and a round arrow, a white bottle in a
  * hand over wood, a purple L, and two screwdrivers with their own handle colour, tip and screw head
  * (a point in a cross, a flat tip in one slot). The three verbs each have a hand doing the action.
  */
-
-/** The darker facet of bare steel (the owner's approved pincers, group53). */
-const STEEL_DARK = '#5d6a75';
-
-/** Light end grain and top of the wood. */
-const WOOD_LIGHT = '#f0c48a';
-
-const r1 = (n: number) => Math.round(n * 10) / 10;
-const pts = (p: Pt[]) => p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join(' ');
-
-/** A line with round ends: a bar, a bead of glue. */
-const line = (d: string, stroke: string, w: number, opacity?: number) => (
-  <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" opacity={opacity} />
-);
-
-/**
- * A block in the slanted view: the front face (x, y, w, h), its top going back `d` units to the top
- * right, and its right side.
- */
-function Slab({ x, y, w, h, d, front, top, side }: { x: number; y: number; w: number; h: number; d: number; front: string; top: string; side: string }) {
-  const dx = d * 0.7;
-  const dy = -d * 0.55;
-  return (
-    <g strokeLinejoin="round">
-      <polygon points={pts([[x + w, y], [x + w + dx, y + dy], [x + w + dx, y + h + dy], [x + w, y + h]])} fill={side} stroke={side} strokeWidth="1.2" />
-      <polygon points={pts([[x, y], [x + w, y], [x + w + dx, y + dy], [x + dx, y + dy]])} fill={top} stroke={top} strokeWidth="1.2" />
-      <rect x={x} y={y} width={w} height={h} fill={front} />
-    </g>
-  );
-}
-
-/** A wooden block in the slanted view. */
-const Wood = (p: { x: number; y: number; w: number; h: number; d: number }) => (
-  <Slab {...p} front={PAL.card} top={WOOD_LIGHT} side={PAL.cardShade} />
-);
-
-/* ------------------------------------------------------------------------------------------
- * Screwdrivers
- * ---------------------------------------------------------------------------------------- */
-
-/** Handle colours of a screwdriver: [base, shade, light]. */
-type Grip = [string, string, string];
-
-/**
- * A screwdriver with its tip at `tip`, its handle going up to the right at `ang` degrees: a sharp
- * point, or a flat tip as wide as the shaft and cut off straight; the steel shaft, a dark collar and
- * a chunky handle with its shade side and two grooves.
- */
-function Screwdriver({ tip, ang, flat, grip }: { tip: Pt; ang: number; flat: boolean; grip: Grip }) {
-  const [base, shade, light] = grip;
-  const shaft = flat ? 30 : 24;
-  const h0 = shaft + 7;
-  return (
-    <g transform={`translate(${tip[0]} ${tip[1]}) rotate(${ang})`}>
-      {flat ? (
-        <>
-          {/* A long thin shaft ending in a straight flat tip, its last bit ground a little thinner */}
-          <rect x="8" y="-3" width={shaft} height="6" fill={PAL.steel} />
-          <rect x="8" y="0.6" width={shaft} height="2.4" fill={STEEL_DARK} />
-          <path d="M9 -3L0.6 -2.4V2.4L9 3Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M9 0.6L0.6 0.3V2.4L9 3Z" fill={STEEL_DARK} />
-        </>
-      ) : (
-        <>
-          <rect x="10" y="-3.4" width={shaft} height="6.8" fill={PAL.steel} />
-          <rect x="10" y="0.8" width={shaft} height="2.6" fill={STEEL_DARK} />
-          {/* A sharp point, its ridge darker */}
-          <path d="M13 -3.4L5 -2.8L-3 0L5 2.8L13 3.4Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="1.2" strokeLinejoin="round" />
-          <path d="M13 0.6L5 0.4L-3 0L5 2.8L13 3.4Z" fill={STEEL_DARK} />
-        </>
-      )}
-      <rect x={h0 - 7} y="-6" width="7" height="12" rx="2" fill={PAL.slate} />
-      <Shade color={shade} opacity={1} at={[h0 + 16, 14, 30, 9]}>
-        <rect x={h0 - 2} y="-9.5" width="30" height="19" rx="8" fill={base} />
-      </Shade>
-      {line(`M${h0 + 5} -3.5H${h0 + 22}M${h0 + 5} 2.5H${h0 + 22}`, shade, 2)}
-      <Shine d={`M${h0 + 3} -6.5H${h0 + 21}`} color={light} width={2.6} opacity={0.8} />
-    </g>
-  );
-}
-
-/**
- * A plank in the slanted view with one screw head in its top, and a screwdriver in it: the screw's
- * mark is a cross or one slot, and the screwdriver's tip sits in the middle of it.
- */
-function ScrewScene({ flat, grip }: { flat: boolean; grip: Grip }) {
-  const c: Pt = [52, 78.5];
-  return (
-    <g>
-      <Ground cx={60} cy={100} rx={46} ry={4} />
-      <Wood x={12} y={86} w={70} h={12} d={28} />
-      {/* The screw head lying in the plank's top: a depth edge, a light face */}
-      <ellipse cx={c[0]} cy={c[1] + 2.2} rx="17" ry="7" fill={PAL.steel} />
-      <ellipse cx={c[0]} cy={c[1]} rx="17" ry="7" fill={PAL.mist} />
-      {flat
-        ? line(`M${c[0] - 6} ${c[1]}H${c[0] + 6}`, PAL.slate, 3.4)
-        : line(`M${c[0] - 10} ${c[1] - 3.2}L${c[0] + 10} ${c[1] + 3.2}M${c[0] + 10} ${c[1] - 3.2}L${c[0] - 10} ${c[1] + 3.2}`, PAL.slate, 3.4)}
-      <Screwdriver tip={[c[0], c[1]]} ang={-90} flat={flat} grip={grip} />
-    </g>
-  );
-}
 
 /* ------------------------------------------------------------------------------------------
  * Hands and the nut (vastzetten, lijmen)
@@ -193,9 +91,9 @@ export default {
 
   // "de kruisschroevendraaier": the Phillips screwdriver — a yellow one with a pointed tip, in a
   // screw with a cross in a plank.
-  'w.kruisschroevendraaier': () => <ScrewScene flat={false} grip={[PAL.yellow, PAL.yellowShade, PAL.yellowShine]} />,
+  'w.kruisschroevendraaier': () => kruisdraaier(),
 
   // "de platte schroevendraaier": the flat screwdriver — a red one with a long thin shaft and a
   // straight flat tip, in a screw with one slot in a plank.
-  'w.platteschroevendraaier': () => <ScrewScene flat grip={[PAL.red, PAL.redShade, PAL.redLight]} />,
+  'w.platteschroevendraaier': () => plattedraaier(),
 } as Record<string, () => JSX.Element>;

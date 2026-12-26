@@ -1,5 +1,6 @@
+import { straal } from '../echt/twaalfde';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN, Shine } from '../kit';
+import { Hand, Move, PAL, SKIN } from '../kit';
 
 const SK = SKIN.jada;
 const drop = (x: number, y: number, r = 3.4) =>
@@ -23,15 +24,13 @@ export default {
         <rect x="40" y="33" width="14" height="6" rx="2" fill={PAL.slate} />
         <rect x="22" y="9" width="12" height="6" rx="2.4" fill={PAL.sky} />
         <path d="M28 15V20" stroke={PAL.steel} strokeWidth="3" />
-        {/* The stream (still), onto the back of the hand */}
-        <path d="M44 40V69M50 40V70M56 40V69" stroke={PAL.ice} strokeWidth="5" strokeLinecap="round" opacity=".85" />
-        <path d="M47 40V70" stroke={PAL.sky} strokeWidth="3" strokeLinecap="round" opacity=".6" />
+        {/* The stream (still), onto the back of the hand, where it spreads */}
+        <g transform="translate(-16 0)">{straal()}</g>
         {/* Running water drops */}
         <Move kind="from" dy={-22}>
           <path d={drop(46, 52)} fill={PAL.sky} />
           <path d={drop(54, 58, 3)} fill={PAL.sky} />
         </Move>
-        <Shine d="M40 44V58" color={PAL.white} width={2} opacity={0.8} />
       </g>
       {/* Splashes off the hand */}
       <path d={drop(46, 70, 3)} fill={PAL.sky} />
