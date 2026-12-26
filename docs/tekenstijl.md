@@ -88,6 +88,9 @@ niet te veel", "de helm zit niet goed", "handen kloppen niet".
   0.255 (child) of the figure in `child.tsx`. A helmet sits on the head, its brim over the brow, never on top.
 - **Vehicles** keep the measures of the real ones (length against height, size of wheels and windows): use
   `echt/voertuigen.tsx` (`Bus open` has its sliding door open), do not stretch one. The train is an intercity.
+  Their nose and tail go round in one curve from wheel to wheel (`ronding`, `rondom`), the roof is a little
+  round across (`dakbogen`), the paint has one run of light (`lak`): a box with flat faces reads as blocks
+  (the owner, 25 December 2026: "de auto's zien er nog te blokkerig uit"). The police cap is `PolitiePet`.
 - **Arms and hands**: a bare forearm is `Onderarm` (with `Mouw`), fingers round a handle are `Greep`, a hand seen
   from its back (flat on something, or round an apple) is `HandRug`. The kit's `open` hand shows its palm.
 - **Things** come in 3D from their front corner. Ready ones: `echt/werkvloer.tsx` (conveyor, crane, load),

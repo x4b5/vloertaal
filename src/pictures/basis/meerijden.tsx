@@ -12,8 +12,8 @@ export default {
       <Ground cx={60} cy={95} rx={52} ry={6} />
       <Move kind="slow" dx={-44} once>
         <Auto kleur={PAL.red} x={60} y={102} s={1.02} />
-        <Inzittend who="henk" raam="M55.9 56.0L72.2 53.0L86.5 60.9L63.5 65.2Z" x={68.8} y={62.8} s={0.115} />
-        <Inzittend who="jada" raam="M39.6 63.2L42.2 55.4L46.8 55.6L51.2 57.0L55.6 65.1Z" x={45.2} y={64.0} s={0.115} />
+        <Inzittend who="henk" raam="M55.6 58.7L66.3 56L73.2 55.2L86.6 66.5L78.9 68.8L64.3 71.8Z" x={69} y={66.5} s={0.125} />
+        <Inzittend who="jada" raam="M40.1 67.4L42.7 56.5L47.8 57.1L51.7 60.3L59.2 71.3Z" x={46.6} y={67} s={0.125} />
       </Move>
     </g>
   ),

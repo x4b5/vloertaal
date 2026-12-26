@@ -9,7 +9,7 @@ import { trein } from './trein';
 /** What happens on the road, with the vehicles of `voertuigen.tsx` and `achterkant.tsx`. */
 
 /** The headlight of `Auto` on our side, the other one, and the corner beside it where the indicator is. */
-const [LX, LY] = [92, 77.3];
+const [LX, LY] = [87.6, 86.6];
 
 /** The headlight: the nose of the car close by, in the dark, its lamps on. */
 export const koplamp = () => (
@@ -17,26 +17,23 @@ export const koplamp = () => (
     <rect width="140" height="140" fill="#33424c" />
     <Auto x={60} y={104} />
     <Move kind="show" once>
-      <path d="M107 71L150 59V93L107 76Z" fill="#fff3b8" opacity=".5" />
-      <path d={`M${LX} ${LY - 2}L150 75V117L${LX} ${LY + 2}Z`} fill="#fff3b8" opacity=".6" />
+      <path d="M107 79L150 66V101L107 83.5Z" fill="#fff3b8" opacity=".5" />
+      <path d={`M${LX} ${LY - 2}L150 82V126L${LX} ${LY + 2}Z`} fill="#fff3b8" opacity=".6" />
       <circle cx={LX} cy={LY} r="8" fill="#fff6cf" opacity=".5" />
-      <ellipse cx={LX} cy={LY} rx="4" ry="2.6" fill="#ffffff" />
-      <circle cx="107.2" cy="74.4" r="5.5" fill="#fff6cf" opacity=".5" />
-      <ellipse cx="107.2" cy="74.4" rx="1.8" ry="2.4" fill="#ffffff" />
+      <ellipse cx={LX} cy={LY} rx="3.4" ry="1.9" fill="#ffffff" transform={`rotate(12 ${LX} ${LY})`} />
+      <circle cx="106.8" cy="81.2" r="5" fill="#fff6cf" opacity=".5" />
+      <ellipse cx="106.8" cy="81.2" rx=".9" ry="1.8" fill="#ffffff" />
     </Move>
   </Uitsnede>
 );
 /** The indicator: the orange lamp at the corner of the same nose. */
 export const knipperlicht = () => (
-  <Uitsnede x={90} y={76} zoom={2}>
+  <Uitsnede x={87} y={80} zoom={2}>
     <rect width="140" height="140" fill="#33424c" />
     <Auto kleur="#eef1f3" x={60} y={104} />
-    <g transform="translate(1.4 5.8)">
-      <circle cx="87.5" cy="72.6" r="8" fill={PAL.orange} opacity=".4" />
-      <path d="M86 68.800Q89.4 69 90.2 69.400L91 75.200Q88.6 75.4 87.4 75Q86 72 86 68.800Z" fill="#ff8a1c" stroke="#a84f06" strokeWidth=".5" />
-      <path d="M87 70L88.4 74" stroke="#ffe2b0" strokeWidth="1" strokeLinecap="round" />
-      <path d="M78 65.500l-4.5 -3M76.5 73h-5.500M78 80.500l-4.5 3" stroke={PAL.orange} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
+    <circle cx="83.4" cy="85" r="6" fill={PAL.orange} opacity=".4" />
+    <path d="M81.2 83L85.8 84.2L85.2 87.6Q82.4 86.8 81.2 83Z" fill="#ff8a1c" stroke="#a84f06" strokeWidth=".4" />
+    <path d="M77 78.5l-3.2 -2.4M75.6 84h-4M77 89.5l-3.2 2.4" stroke={PAL.orange} strokeWidth="2" strokeLinecap="round" />
   </Uitsnede>
 );
 
@@ -57,7 +54,7 @@ export const verkeer = () => (
   <g>
     <path d="M2 52L118 38V104L2 118Z" fill="#6b767d" />
     <path d="M2 52L118 38V41L2 55ZM2 115L118 101V104L2 118Z" fill="#dfe4e7" />
-    <path d="M8 84L26 82M40 80L58 78M72 76.4L90 74.400M102 73L116 71.4" stroke="#ffffff" strokeWidth="2.6" />
+    <path d="M8 84L26 82M40 80L58 78M72 76.4L90 74.4M102 73L116 71.4" stroke="#ffffff" strokeWidth="2.6" />
     <Move kind="from" dx={26} dy={-4}>
       <Bus kleur="#2f78b4" x={72} y={72} s={0.52} spiegel />
     </Move>

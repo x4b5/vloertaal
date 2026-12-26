@@ -165,8 +165,8 @@ export default {
       </Move>
       {/* Cable and plug */}
       <Move kind="show">
-        <path d="M100 68C100 98 87 100 87 84" fill="none" stroke={PAL.yellow} strokeWidth="4.5" strokeLinecap="round" />
-        <rect x="82.500" y="74" width="9" height="10" rx="2.500" fill={PAL.slateDark} />
+        <path d="M100 68C100 104 87 108 87 94" fill="none" stroke={PAL.yellow} strokeWidth="4.5" strokeLinecap="round" />
+        <rect x="82.500" y="84" width="9" height="10" rx="2.500" fill={PAL.slateDark} />
       </Move>
       <Bolt x={50} y={30} s={40} />
     </g>

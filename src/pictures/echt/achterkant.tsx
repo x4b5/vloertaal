@@ -4,7 +4,7 @@ import { doos, pallet } from './doos';
 import { Uitsnede } from './gezicht';
 import { bovenop, kijk, maten, voor, zij, type Plek } from './ruimte';
 import { at, blok, r1, teken, tint, type Plane, type Pt, type Teken } from './teken';
-import { AUTO_B, autoDak, autoInset, autoMaat, autoZij, bocht, GROND, schaduw, strook, VRACHT_B, VRACHT_LANGER, vrachtZij, wielen } from './voertuigen';
+import { type Achter, AUTO_B, autoAchter, GROND, schaduw, strook, VRACHT_B, VRACHT_LANGER, vrachtZij, wielen } from './voertuigen';
 
 /**
  * Vehicles from their back corner: the back to the right. `x` still runs from the back to the front of
@@ -15,75 +15,9 @@ const om =
   (x, y, z) =>
     r(l - x, y, z);
 
-interface Achter {
-  /** The lamps burn. */
-  licht?: boolean;
-  /** The number plate: how much bigger than real. */
-  plaat?: number;
-}
-/** The hatchback from its back corner, in the space of `r`. */
-function autoAchter(p: Teken, r: Plek, kleur: string, { licht, plaat = 1 }: Achter = {}): void {
-  p.p(`M${at(r(436, 12, 24))}L${at(r(36, 12, 24))}L${at(r(36, AUTO_B - 12, 24))}L${at(r(36, AUTO_B - 12, 60))}L${at(r(436, 12, 60))}Z`, '#0c0f11');
-  p.op(zij(r, GROND, AUTO_B - 30), () => p.e(118, 378, 38, 38, '#0d1012'));
-  const d = r(200, 40, 210);
-  p.p(strook(r, AUTO_B, autoInset, autoDak()), p.lin(d[0], d[1] - 26, d[0] + 10, d[1] + 12, [0, tint(kleur, 0.12)], [1, tint(kleur, 0.45)]));
-  // The tail door: its window slopes, then the back goes down to the bumper
-  const ruit: Pt[] = [
-    [116, 220],
-    [40, 276],
-  ];
-  p.p(strook(r, AUTO_B, autoInset, ruit), tint(kleur, 0.1));
-  p.op(
-    (u, v) => {
-      const [x, z] = [116 - 0.76 * v, 196 - 0.56 * v];
-      const i = autoInset(x, z);
-      return r(x, i + ((AUTO_B - 2 * i) * u) / 100, z);
-    },
-    () => {
-      p.p('M8 8Q50 4 92 8L95 88Q50 92 5 88Z', '#171d21');
-      p.p('M12 13Q50 9 88 13L91 83Q50 87 9 83Z', p.lin(0, 10, 0, 86, [0, '#cfe5ee'], [0.5, '#7ea6b8'], [1, '#446577']));
-      p.p('M22 12H46L32 84H12Z', '#ffffff', { o: 0.22 }).l('M50 88L78 66', '#171d21', 2.4);
-    },
-  );
-  const staart = bocht([40, 276], [28, 284], [22, 304], [21, 326]);
-  staart.push([20, 346], [23, 368], [30, 388]);
-  const T: Plane = (u, v) => {
-    const i = Math.min(staart.length - 1.001, (v / 100) * (staart.length - 1));
-    const [a, b] = [staart[Math.floor(i)], staart[Math.floor(i) + 1]];
-    const f = i - Math.floor(i);
-    const [x, y] = [a[0] + (b[0] - a[0]) * f, a[1] + (b[1] - a[1]) * f];
-    const s = autoInset(x, GROND - y);
-    return r(x - 9 * (1 - ((u - 50) / 50) ** 2), s + ((AUTO_B - 2 * s) * u) / 100, GROND - y);
-  };
-  p.op(T, () => {
-    p.v('M0 0Q50 0 100 0V100Q50 100 0 100Z', p.lin(0, 40, 100, 40, [0, tint(kleur, 0.06)], [0.4, tint(kleur, -0.1)], [1, tint(kleur, -0.42)]), () => {
-      p.p('M0 0Q50 0 100 0V10Q50 10 0 10Z', tint(kleur, 0.35), { o: 0.6 });
-      p.l('M24 4L26 78Q50 80 74 78L76 4', tint(kleur, -0.55), 2, { o: 0.8 });
-      p.p('M0 82Q50 80 100 82V100Q50 100 0 100Z', '#20272c').p('M66 92H82V98H66Z', '#8d989f');
-      const [w, h] = [36 * plaat, 13 * plaat];
-      p.p(blok(50 - w / 2, 62 - h / 2, w, h, 2), '#f6c21c', {
-        stroke: '#22292e',
-        sw: 1.6,
-      });
-      p.p(blok(50 - w / 2, 62 - h / 2, w * 0.1, h, 1), '#1f56a8');
-      p.text(50 + w * 0.05, 62 + h * 0.24, h * 0.56, 'V-LT-24', '#1b1b1b', {}, 'middle', w * 0.78);
-      for (const [a, b] of [
-        [1, 21],
-        [99, 79],
-      ]) {
-        const m = (a + b) / 2;
-        p.p(`M${a} 30Q${m} 27 ${b} 33L${b - (b - a) * 0.12} 70Q${m} 74 ${a} 76Z`, licht ? '#ff3b2e' : p.lin(a, 28, b, 74, [0, '#e0453c'], [1, '#8e1712']), { stroke: '#4c0c08', sw: 1.4 });
-        p.p(blok(Math.min(a + (b - a) * 0.12, b - (b - a) * 0.2), 56, 13, 9, 2), '#ffd9a0');
-        if (licht) p.gloed(m, 44, 9, 12, '#fff1ee', 0.95);
-      }
-    });
-  });
-  autoZij(p, r, kleur, undefined, -1);
-}
-
 const autoVanAchter = (id: string, kleur: string, o?: Achter, hoek = 40) =>
   teken(id, (p) => {
-    const r = om(autoMaat(kijk(476, AUTO_B, 178, { hoek, neer: 10, ver: 2600 })), 476);
+    const r = om(kijk(476, AUTO_B, 152, { hoek, neer: 10, ver: 2300 }), 476);
     schaduw(p, r, 476, AUTO_B);
     autoAchter(p, r, kleur, o);
   });
@@ -114,7 +48,7 @@ export const achterlamp = () => (
 /** A parking space seen from a corner: the lines on the asphalt and a car between two of them. */
 export const parkeerplaats = teken('parkeerplaats', (p) => {
   const ruimte = kijk(600, 470, 60, { hoek: 38, neer: 20, ver: 1900 }, [4, 476, 440]);
-  const r = autoMaat((x, y, z) => ruimte(540 - x, y + 140, z));
+  const r = (x: number, y: number, z: number) => ruimte(540 - x, y + 140, z);
   const G = bovenop(r, 0);
   p.op(G, () => {
     p.p(blok(-56, -140, 592, 466, 20), p.lin(500, -140, 0, 320, [0, '#8b979f'], [1, '#5f6b73']));

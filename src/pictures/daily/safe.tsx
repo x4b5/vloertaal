@@ -77,7 +77,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="henk" x={56} y={88} scale={0.66} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
       {/* The police cap */}
-      <PolitiePet x={56} y={31} s={0.8} />
+      <PolitiePet x={56} y={88} scale={0.66} />
       {/* The desk top between them, the form lying on it */}
       <rect x="6" y="80" width="108" height="30" rx="2" fill={PAL.card} />
       <rect x="6" y="104" width="108" height="8" rx="2" fill={PAL.cardShade} />
