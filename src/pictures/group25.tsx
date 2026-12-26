@@ -1,3 +1,4 @@
+import { lezen } from './echt/vierde';
 import { schroevendraaier } from './echt/tangen';
 import { werkbank } from './echt/tweede';
 import { hamerZelf } from './echt/dagelijks';
@@ -7,7 +8,6 @@ import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
 import { accu } from './echt/apparaten';
-import { blauwBoek } from './echt/boek';
 import { School } from './echt/loods';
 import { luidspreker } from './echt/huishoud';
 import { oorkap } from './echt/dagelijks';
@@ -274,15 +274,7 @@ export default {
   ),
 
   // "lezen": to read — Jada reads an open book
-  'w.lezen': () => (
-    <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" gaze={[-0.2, 1.4]} reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
-        <>
-      {blauwBoek()}
-        </>
-      ) }]} />
-    </g>
-  ),
+  'w.lezen': lezen,
 
   // "de handtekening": the signature — a blue signature on the line of a form, the pen beside it
   'w.handtekening': () => (

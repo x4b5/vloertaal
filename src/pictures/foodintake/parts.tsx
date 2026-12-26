@@ -107,20 +107,6 @@ export function Knife({ x, y, rot = 0, s = 1 }: { x: number; y: number; rot?: nu
   );
 }
 
-/** A piece of red meat with a strip of fat (the steak of "het vlees"), centred on (cx, cy), `s` its size (about 76 × 52 at 1). */
-export function Meat({ cx, cy, s = 1 }: { cx: number; cy: number; s?: number }) {
-  return (
-    <g transform={`translate(${r1(cx)} ${r1(cy)}) scale(${s}) translate(-60 -52)`}>
-      <path d="M22 52Q20 30 46 26Q74 22 92 34Q104 44 96 60Q88 76 62 78Q32 80 22 52Z" fill={PAL.redLight} />
-      <Shade color={PAL.redShade} opacity={1} at={[92, 60, 16, 26]}>
-        <path d="M28 52Q28 34 48 31Q72 28 87 38Q96 46 90 58Q82 71 61 72Q36 73 28 52Z" fill={PAL.red} />
-      </Shade>
-      <path d="M50 36Q56 52 50 68" fill="none" stroke={PAL.paper} strokeWidth="6" strokeLinecap="round" />
-      <Shine d="M32 46Q34 38 42 35" opacity={0.5} width={3} />
-    </g>
-  );
-}
-
 /** Dough colours: a warm cream with a light-brown shade. */
 export const DOUGH = { base: '#f1dcb4', shade: '#d9b98a', light: '#faf0dc', crust: '#c98a45', crustShade: '#a86d33', crustLight: '#e0aa66' } as const;
 

@@ -25,8 +25,8 @@ MEER_GEZICHT.kindneus = (h) => (
   </>
 );
 
-/** What a head can feel: the app's own list, tired (heavy lids, the brows up to keep them open) and serious (a straight mouth, level brows). */
-export type Gevoel = Emotion | 'tired' | 'serious';
+/** What a head can feel: the app's own list, tired (heavy lids, the brows up to keep them open) serious (a straight mouth, level brows) and reading (the eyes down at the page). */
+export type Gevoel = Emotion | 'tired' | 'serious' | 'leest';
 
 const FACE: Record<Expr | Gevoel | 'talk', Face> = {
   ...CALM,
@@ -40,6 +40,7 @@ const FACE: Record<Expr | Gevoel | 'talk', Face> = {
   confused: { brow: [-6, -7.6, -0.6, -11.6, -9.4, -2.6], open: 1.02, look: [0.5, -0.3], mouth: { hoek: -4, scheef: 9, dun: true } },
   rest: { brow: [-7.6, -6.6, -1.4, -7.8, -6.4, -1.2], open: 1, shut: 1.9, mouth: { hoek: 4, mid: 1 } },
   tired: { brow: [-10, -7.4, -1, -10.2, -7.2, -1], open: 0.42, look: [0, 0.7], cheeks: 0.35, mouth: { hoek: -4, mid: -1 } },
+  leest: { brow: [-7.6, -7, -1, -7.8, -6.8, -1], open: 0.5, look: [0.1, 1], mouth: { hoek: 2 } },
   proud: { brow: [-10, -8.6, -2.4, -10.2, -8.4, -2.2], open: 1, shut: -2.3, cheeks: 0.8, mouth: 'lach' },
 };
 

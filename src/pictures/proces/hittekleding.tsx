@@ -13,9 +13,8 @@ export default {
       {/* The furnace, behind him */}
       <g transform="translate(-8 47) scale(.55)">{smeltovenLijf()}</g>
       {/* Legs and boots */}
-      <path d="M62 80L60 100M76 80L78 100" stroke={PAL.mist} strokeWidth="11" />
-      <path d="M62 80L60 100" stroke={PAL.paper} strokeWidth="4" opacity=".7" />
-      <path d="M76 80L78 100" stroke={PAL.steel} strokeWidth="11" />
+      <path d="M52 80H71L68 98H51Z" fill={PAL.mist} />
+      <path d="M69 80H88V98H72Z" fill={PAL.steel} />
       {/* Silver boots with a thick dark sole, seen from the front */}
       <path d="M53 92H66V101H51V96Q51 92 53 92Z" fill={PAL.silver} />
       <path d="M62 92H66V101H62Z" fill={PAL.silverShade} />

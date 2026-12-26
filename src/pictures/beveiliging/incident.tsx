@@ -1,27 +1,19 @@
-import { Waarschuwing } from '../echt/borden';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { Figure } from '../bust';
+import { Box, Ground } from '../kit';
+import { Waarschuwing } from '../echt/borden';
 
 export default {
-  // "het incident": the incident (something that went wrong) — a big warning sign (a white triangle with
-  // a thick red edge and a black exclamation mark), and at its foot a cardboard box that fell over and
-  // burst open, some of what was in it spilled on the floor.
+  // "het incident": the incident (something that went wrong) — a stack of boxes has come down on the shop
+  // floor; Bram stands by it, startled, a hand up to keep others away; the general warning sign above.
   'w.incident': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={105} rx={48} ry={4} />
-      {/* The warning sign */}
-      <Waarschuwing x={50} y={53} s={0.86} />
-      {/* The box that fell over */}
-      <g transform="rotate(-24 88 92)">
-        <Shade color={PAL.cardShade} opacity={1} at={[106, 92, 8, 20]}>
-          <rect x="72" y="78" width="34" height="26" rx="2.5" fill={PAL.card} />
-        </Shade>
-        <path d="M72 78L64 70M106 78L112 68" stroke={PAL.cardDark} strokeWidth="4" strokeLinecap="round" />
-      </g>
-      {/* What spilled out */}
-      <circle cx="58" cy="100" r="5" fill={PAL.sky} />
-      <rect x="40" y="96" width="10" height="8" rx="2" fill={PAL.yellow} transform="rotate(20 45 100)" />
-      <circle cx="30" cy="102" r="3.5" fill={PAL.leaf} />
+      <Ground cx={60} cy={106} rx={54} ry={5} />
+      <Waarschuwing x={34} y={27} s={0.42} />
+      <Box x={4} y={82} w={28} h={23} depth={8} />
+      <g transform="rotate(-24 34 74)"><Box x={18} y={64} w={26} h={20} depth={8} /></g>
+      <g transform="rotate(38 58 96)"><Box x={44} y={84} w={25} h={20} depth={8} /></g>
+      <Figure who="bram" x={96} y={106} s={0.88} step={0.1} left expr="neutral" emotion="afraid" near={[[14, -64], [27, -74]]} open />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

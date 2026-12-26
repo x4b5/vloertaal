@@ -1,3 +1,4 @@
+import { formulierTafel } from './echt/vierde';
 import { Biljet } from './echt/biljet';
 import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
@@ -375,22 +376,9 @@ export default {
   // On the intro card it plays once and slowly (it happens once: you sign up once).
   'w.inschrijven': () => (
     <g>
-      <Paper x={22} y={10} w={62} h={74}>
-        <path d="M30 20H60" stroke={PAL.navy} strokeWidth="4.4" strokeLinecap="round" />
-        {[0, 1, 2, 3].map((i) => (
-          <g key={i}>
-            <rect x="30" y={30 + i * 13} width="8" height="8" rx="2" fill="none" stroke={PAL.sky} strokeWidth="2.2" />
-            <path d={`M43 ${34 + i * 13}H${[74, 68, 74, 62][i]}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-          </g>
-        ))}
-        <path d="M31 33.5L33.5 36L38 30.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-        <path d="M31 46.5L33.5 49L38 43.5" fill="none" stroke={PAL.ok} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      </Paper>
-      <rect x="4" y="86" width="112" height="24" rx="3" fill={PAL.wood} />
-      <rect x="4" y="80" width="112" height="9" rx="3" fill={PAL.card} />
-      <rect x="4" y="80" width="112" height="3" rx="1.5" fill="#f0c48a" />
+      {formulierTafel()}
       <Move kind="from" dx={-6} dy={-24} once>
-        <WritingHand x={62} y={58} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
+        <WritingHand x={58} y={74} scale={0.72} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
       </Move>
     </g>
   ),

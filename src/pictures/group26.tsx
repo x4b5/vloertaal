@@ -1,4 +1,4 @@
-import { hefarmen, hefpalen } from './echt/slotronde';
+import { hefbrug } from './echt/vierde';
 import { staafOpBlok, vonken, slijptol } from './echt/klusspul';
 import { rugHoofd, rugLijf } from './echt/achter';
 import { kabel } from './echt/huisraad';
@@ -8,7 +8,6 @@ import { Arrow, Cross } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust, StrangerBust } from './bust';
 import { Pose } from './poses';
-import { Auto } from './echt/voertuigen';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -114,21 +113,7 @@ export default {
 
   // "de hefbrug": the car lift — a car up on two blue posts, an arrow under it
   // On the intro card: the car goes up on the lift, then the arrow, once and slowly (the car goes up: it happens once).
-  'w.hefbrug': () => (
-    <g>
-      {hefpalen()}
-      {/* On the intro card the arms and the car go up the posts from the floor */}
-      <Move kind="slow" dy={34} once>
-        {/* Lift arms under the car */}
-        {hefarmen()}
-        <Auto kleur="#b92a21" x={61} y={65} s={0.72} />
-      </Move>
-      {/* Going up (on the intro card it comes at the end, so it is not over the car going up) */}
-      <Move kind="show">
-        <Arrow from={[60, 100]} to={[60, 72]} color={PAL.sky} width={7} head={12} />
-      </Move>
-    </g>
-  ),
+  'w.hefbrug': hefbrug,
 
   // "lek": flat — a tyre seen from the side, squashed flat at the bottom, a nail in the tread
   // and air hissing out sideways. On the intro card (docs/tekenstijl.md "Beweging", second round,

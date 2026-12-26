@@ -1,3 +1,4 @@
+import { metseltouw } from './echt/vierde';
 
 import { klosmuur, profielmuur } from './echt/slotronde';
 import { kopSteen, strekSteen } from './echt/maten';
@@ -40,11 +41,6 @@ const poly = (p: Pt[], fill: string, opacity?: number) => (
   <path d={`M${p.map(([x, y]) => `${x} ${y}`).join('L')}Z`} fill={fill} opacity={opacity} />
 );
 
-/** A straight line from a to b with round ends. */
-const bar = (a: Pt, b: Pt, w: number, color: string) => (
-  <path d={`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`} stroke={color} strokeWidth={w} strokeLinecap="round" />
-);
-
 /** A box from (x0, y0, z0) to (x1, y1, z1) in the slanted view: its front, right side and top. */
 function Cube({ P, x0, x1, y0, y1, z0, z1, front, side, top }: {
   P: Proj; x0: number; x1: number; y0: number; y1: number; z0: number; z1: number; front: string; side: string; top: string;
@@ -71,57 +67,10 @@ function joints(P: Proj, x0: number, x1: number, rows: number) {
   return d.join('');
 }
 
-/** The size of an L-shaped line block: leg width t, leg height h, total width w, foot height f, depth d. */
-type LSize = { t: number; h: number; w: number; f: number; d: number };
-
-/**
- * A wooden L-shaped line block in the slanted view: a tall leg and a low foot, light tops, dark right
- * sides. `flip` puts the leg on the right and the foot on the left. `turns` are the heights of the
- * turns of string wound round the leg.
- */
-function LineBlock({ P, s, flip = false, turns }: { P: Proj; s: LSize; flip?: boolean; turns: number[] }) {
-  const { t, h, w, f, d } = s;
-  const [l0, l1] = flip ? [w - t, w] : [0, t];
-  const [f0, f1] = flip ? [0, w - t] : [t, w];
-  const front = flip
-    ? [P(0, 0, 0), P(w, 0, 0), P(w, h, 0), P(l0, h, 0), P(l0, f, 0), P(0, f, 0)]
-    : [P(0, 0, 0), P(w, 0, 0), P(w, f, 0), P(t, f, 0), P(t, h, 0), P(0, h, 0)];
-  const side = (x: number, y0: number, y1: number) => poly([P(x, y0, 0), P(x, y0, d), P(x, y1, d), P(x, y1, 0)], PAL.cardDark);
-  const top = (x0: number, x1: number, y: number) => poly([P(x0, y, 0), P(x1, y, 0), P(x1, y, d), P(x0, y, d)], PAL.card);
-  return (
-    <g>
-      {flip ? null : side(t, f, h)}
-      {top(f0, f1, f)}
-      {flip ? side(w, 0, h) : side(w, 0, f)}
-      {top(l0, l1, h)}
-      {poly(front, PAL.wood)}
-      {turns.map((y) => (
-        <g key={y}>{bar(P(l0 - 0.5, y, 0), P(l1 + 0.5, y + 1, 0), 3.4, PAL.orange)}</g>
-      ))}
-    </g>
-  );
-}
-
 export default {
-  // "het metseltouw": the brick line — a thick orange string pulled tight and level between two
-  // wooden L-shaped line blocks facing each other.
-  'w.metseltouw': () => {
-    const s: LSize = { t: 15, h: 46, w: 30, f: 15, d: 12 };
-    const L = view(12, 98);
-    const R = view(70, 98);
-    const y = 36;
-    return (
-      <g>
-        <Ground cx={31} cy={99} rx={22} ry={3.5} />
-        <Ground cx={89} cy={99} rx={22} ry={3.5} />
-        <LineBlock P={L} s={s} turns={[26, 31]} />
-        {/* The string, tight and level from block to block */}
-        {bar(L(s.t, y, s.d / 2), R(s.w - s.t, y, s.d / 2), 3.6, PAL.orange)}
-        <LineBlock P={R} s={s} flip turns={[26, 31]} />
-        <Shine d={`M${L(3, 42, 0).join(' ')}L${L(3, 32, 0).join(' ')}`} color={PAL.card} width={2.6} opacity={1} />
-      </g>
-    );
-  },
+  // "het metseltouw": the brick line — an orange string pulled tight between the two higher ends of a
+  // half-built wall, a wooden block at each end; the next brick is laid along it.
+  'w.metseltouw': metseltouw,
 
   // "de klos": the line block (round 7, 5 December 2026) — at the corner of a brick wall going back
   // to the left, one wooden block hooked over the corner (its foot on the top of the wall, its leg

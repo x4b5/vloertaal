@@ -12,10 +12,11 @@ export default {
   'w.instappen': () => (
     <g>
       <Bus kleur="#e3e8ea" ramen open x={57} y={102} s={0.98} />
-      <Move kind="slow" dx={28} once>
-        <Pose who="amina" x={43} y={76} s={0.68} left lean={12} near={[[14, 9], [10, 25.500]]} far={[[5, 20], [-3, 40]]} farFoot={14} nearArm={[[15, -14], [21, -29]]} farArm={[[-6, -9], [-1, 2]]} />
+      {/* She comes from behind the van's door: one foot on the step, a hand at the grip, her face to the seat */}
+      <Move kind="slow" dx={-24} once>
+        <Pose who="amina" x={33} y={76} s={0.68} lean={14} near={[[15, 9], [13, 25]]} far={[[-3, 20], [-10, 40]]} farFoot={14} nearArm={[[14, -14], [22, -27]]} farArm={[[-6, -9], [2, 0]]} />
       </Move>
-      <Arrow from={[112, 16]} to={[66, 16]} color={PAL.ok} width={7} head={12} />
+      <Arrow from={[8, 20]} to={[50, 20]} color={PAL.ok} width={7} head={12} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -265,14 +265,3 @@ export const hal = teken('halopen', (p) => {
   p.p('M376 180L424 160V440L376 424Z', p.lin(376, 0, 424, 0, [0, '#c3ced5'], [1, '#f8fafb'])).p('M388 200L412 192V248L388 252Z', '#a9c9de').l('M384 300V328', '#46525a', 7);
 });
 
-/** A two-post car lift: the arms with their pads reach under the car. */
-export const hefbrug = teken('hefbrug', (p) => {
-  p.grond(56, 424, 44, 10, 0.4).grond(424, 424, 44, 10, 0.4);
-  for (const [x, r] of [[34, false], [414, true]] as const) {
-    p.p(blok(x - 12, 412, 56, 12, 2), '#59646c');
-    p.p(blok(x, 40, 32, 374, 3), p.lin(x, 0, x + 32, 0, [0, '#6fb4e6'], [0.35, '#2f78b7'], [1, '#143a5e'])).p(blok(r ? x + 3 : x + 17, 48, 12, 360), '#11293f', { o: 0.75 });
-    p.p(blok(x - 5, 206, 42, 56, 4), p.lin(x, 0, x + 36, 0, [0, '#f6c945'], [1, '#a5771a']));
-  }
-  p.p('M64 226H416V242H64Z', p.lin(0, 226, 0, 242, [0, '#c3ced5'], [0.4, '#7d8b95'], [1, '#333d44']));
-  for (const x of [150, 330]) p.p(blok(x - 14, 212, 28, 14, 3), '#20272c');
-});
