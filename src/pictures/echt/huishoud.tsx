@@ -149,9 +149,9 @@ export const luidspreker = teken('luidspreker', (p) => {
 
 /** The pull-along cart: a blue tray on four wheels, its bar and handle to the left. */
 export const bolderkar = teken('bolderkar', (p) => {
-  const r = kijk(300, 170, 190, { hoek: 26, neer: 15, ver: 1500 }, [196, 474, 420]);
+  const r = kijk(300, 170, 190, { hoek: 26, neer: 15, ver: 1500 }, [240, 474, 404]);
   const [mx, my] = r(150, 85, 0);
-  p.grond(mx, my + 4, 150, 34, 0.42);
+  p.grond(mx, my + 4, 124, 28, 0.42);
   const B = '#2f78b4';
   for (const x of [56, 246]) wiel(p, r, x, 178, 34, 34, { naaf: '#c3cdd3' });
   vel(p, r, [[0, 0, 60], [300, 0, 60], [300, 170, 60], [0, 170, 60]], '#1c2a38');

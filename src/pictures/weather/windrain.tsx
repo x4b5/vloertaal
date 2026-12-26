@@ -1,3 +1,4 @@
+import { doosVliegt, dozenInWind } from '../echt/veertiende';
 import { onweer } from '../echt/negende';
 import { afdak, afdakdak } from '../echt/dagding';
 import { Wolk } from '../echt/vast';
@@ -154,40 +155,13 @@ export default {
     </g>
   ),
 
-  // "wegwaaien": to blow away — a stack of plywood sheets on the ground; the top sheet has blown off
-  // and tumbles through the air to the top right, the wind behind it. On the intro card the sheet
-  // lifts off the stack and turns over as it flies (once: it is gone).
+  // "wegwaaien": to blow away — a closed box stays, an empty one and sheets of paper fly off to the top
+  // right, the wind behind them. On the intro card the box lifts off and turns over (once: it is gone).
   'w.wegwaaien': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={40} cy={105} rx={32} ry={4} />
-      {/* The stack */}
-      {[0, 1, 2, 3].map((i) => {
-        const y = 98 - i * 6;
-        return (
-          <g key={i}>
-            <path d={`M14 ${y}H62L72 ${y - 6}V${y}L62 ${y + 6}Z`} fill={PAL.woodShade} />
-            <rect x="14" y={y} width="48" height="6" fill={i % 2 ? PAL.wood : PAL.card} />
-            <path d={`M15 ${y + 3}H61`} stroke={PAL.woodShade} strokeWidth="1.2" />
-          </g>
-        );
-      })}
-      <path d="M14 80H62L72 74H24Z" fill={PAL.cardLight} />
-      {/* The wind */}
-      <g fill="none" stroke={PAL.sky} strokeWidth="3.6">
-        <path d="M10 46H40Q48 46 48 39Q48 33 42 33" />
-        <path d="M12 60H46" />
-      </g>
-      {/* Its way through the air */}
-      <path d="M58 70Q60 54 70 46" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="3 5" />
+    <g>
+      {dozenInWind()}
       <Move kind="from" dx={-44} dy={46} once>
-        <Move kind="turn" turn={-40} at={[86, 34]}>
-          <g transform="rotate(-28 86 34)">
-            <path d="M104 30L114 18V23L104 35Z" fill={PAL.woodShade} />
-            <rect x="58" y="30" width="46" height="5" fill={PAL.wood} />
-            <path d="M58 30H104L114 18H68Z" fill={PAL.cardLight} />
-            <Shine d="M70 21H92" width={2.4} opacity={0.6} />
-          </g>
-        </Move>
+        <Move kind="turn" turn={-40} at={[84, 30]}>{doosVliegt()}</Move>
       </Move>
     </g>
   ),

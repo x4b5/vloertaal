@@ -1,3 +1,4 @@
+import { autoWeg } from '../echt/achterkant';
 import { vluchtstrook } from '../echt/slotronde2';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
@@ -72,8 +73,8 @@ export default {
 
   // "de vluchtstrook": the hard shoulder — a motorway seen from behind, running away to the top: two
   // lanes with a dashed line between them, then the solid line, and right of it the narrow emergency
-  // lane, lit yellow.
-  'w.vluchtstrook': () => vluchtstrook(),
+  // lane, where a car with a breakdown stands.
+  'w.vluchtstrook': () => <g>{vluchtstrook()}<g transform="translate(76 65) scale(.33)">{autoWeg()}</g></g>,
 
   // "de vangrail": the guardrail — a grey steel crash barrier running away along the edge of the road:
   // its W profile (two ridges, a groove between) shows at the near end, the beam bolted to posts with

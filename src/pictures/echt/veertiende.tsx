@@ -378,3 +378,129 @@ export const voerschep = teken('voer', (p) => {
   for (const [x, y] of [[354, 292], [344, 318]]) p.e(x, y, 6, 6, '#59656c').e(x - 1, y - 1, 4, 4, '#dfe6e9');
   for (const [x, y, h, k] of [[34, 408, 20, 0], [70, 424, -30, 2], [388, 402, 14, 1], [418, 414, -40, 2], [360, 420, 70, 0]]) { p.e(x + 2, y + 7, 16, 4, '#000000', { o: 0.25 }); brok(x, y, h, k); }
 });
+
+/** A flame that licks up from (x, y), `h` high: ragged tongues, orange outside and nearly white at the foot. */
+function vlam(p: Teken, x: number, y: number, s: number): void {
+  p.g(`translate(${x} ${y}) scale(${s})`, () => {
+    p.gloed(0, -50, 78, 92, '#ff9a2e', 0.4);
+    p.p('M-40 0C-62 -34 -40 -56 -44 -86C-24 -74 -26 -56 -20 -50C-26 -92 6 -104 -4 -148C28 -122 32 -92 26 -66C36 -72 38 -84 36 -98C58 -72 60 -26 38 0Z', p.lin(0, -148, 0, 0, [0, '#e2481a'], [0.5, '#f47a1c'], [1, '#ffb52e']));
+    p.p('M-26 0C-40 -22 -26 -36 -26 -54C-12 -46 -12 -34 -6 -30C-10 -62 10 -72 6 -98C26 -72 20 -50 16 -36C24 -40 26 -48 26 -56C38 -36 36 -12 24 0Z', p.lin(0, -98, 0, 0, [0, '#fba12a'], [1, '#ffe27a']));
+    p.p('M-12 0C-20 -16 -6 -26 -4 -46C10 -30 8 -20 10 -16C18 -12 16 -4 10 0Z', '#fff6c9', { o: 0.95 });
+  });
+}
+
+/** A waste bin that has caught fire, the smoke drifting up to the right: "ik ruik brand". */
+export const prullenbrand = teken('prullenbrand', (p) => {
+  p.grond(84, 452, 72, 12, 0.45);
+  for (const [x, y, a, b, o] of [[92, 236, 34, 28, 0.55], [110, 200, 40, 30, 0.5], [142, 170, 42, 28, 0.44], [180, 158, 40, 24, 0.36], [216, 162, 34, 20, 0.28], [126, 142, 30, 22, 0.28]]) p.gloed(x, y, a, b, '#59646b', o);
+  p.e(84, 346, 58, 15, '#1b2125').e(84, 348, 48, 10, '#d9601a');
+  vlam(p, 62, 352, 0.62); vlam(p, 108, 354, 0.56); vlam(p, 84, 358, 0.86);
+  p.p('M26 346C40 366 128 366 142 346L128 440C122 454 46 454 40 440Z', p.lin(26, 0, 142, 0, [0, '#79858c'], [0.28, '#c3cdd2'], [0.6, '#6b777f'], [1, '#2b3338'])).l('M26 346C40 366 128 366 142 346', '#e9eef0', 5);
+  p.p('M34 366C62 382 108 382 136 364L134 386C108 398 62 398 37 388Z', '#1b2125', { o: 0.35 });
+});
+
+/** A magnifying glass with one louse in it, big enough to see its legs; the hair is behind the glass. */
+export const loep = teken('luizenloep', (p) => {
+  p.l('M182 398L236 456', '#14191c', 30).l('M180 394L234 452', '#4d585f', 14).l('M168 384L186 402', '#c9d3d8', 24);
+  p.e(108, 326, 92, 92, '#39434a').e(106, 323, 90, 90, p.lin(20, 240, 190, 410, [0, '#ffffff'], [0.5, '#a9b6bd'], [1, '#59656c'])).e(106, 323, 77, 77, p.rad(80, 290, 130, 130, [0, '#fbe3a2'], [1, '#d3a243']));
+  p.v('M106 246C149 246 183 280 183 323S149 400 106 400S29 366 29 323S63 246 106 246Z', 'none', () => { for (let i = 0; i < 9; i++) p.l(`M${20 + i * 22} 240C${10 + i * 22} 290 ${28 + i * 22} 350 ${14 + i * 22} 410`, i % 2 ? '#b9852c' : '#fff0c4', 5, { o: 0.5 }); });
+});
+export const loepglans = teken('luizenloepglans', (p) => { p.p('M44 300C52 270 76 254 104 252C80 266 64 284 58 312Z', '#ffffff', { o: 0.6 }); });
+
+/** A building plan on a big sheet, held open: white lines on blue, a fold down the middle. */
+export const bouwplan = teken('bouwplan', (p) => {
+  p.p('M92 316L240 330L388 316L398 474L240 488L82 474Z', '#0c2c4a', { o: 0.4, t: 'translate(3 5)' });
+  p.p('M92 316L240 330V488L82 474Z', p.lin(82, 316, 240, 480, [0, '#3f8bc6'], [1, '#1d5c92'])).p('M240 330L388 316L398 474L240 488Z', p.lin(240, 330, 398, 480, [0, '#2a6da6'], [1, '#164a78']));
+  p.l('M112 338L222 348L221 462L106 452ZM258 348L370 338L376 452L258 462Z', '#ffffff', 5).l('M168 343V386M110 396L190 403M221 403H206M168 420V457M314 343L316 400M316 420L317 457M258 402H298M336 398L373 395', '#ffffff', 5).l('M190 403C190 420 180 432 168 432M298 402C298 384 306 376 316 376', '#cfe6f7', 3);
+  p.l('M92 316L240 330L388 316', '#9fcdf0', 4).l('M240 332V486', '#0c2c4a', 3, { o: 0.6 });
+});
+
+/** A worker's bag on the ground, seen a little from the side: canvas, a zip, two handles that fall over. */
+export const werktas = teken('werktas', (p) => {
+  p.grond(80, 178, 84, 12, 0.4);
+  p.l('M44 70C44 10 104 10 106 68', '#121c2c', 13).l('M56 70C56 26 92 26 94 68', '#2c4266', 9);
+  p.p('M8 92C8 72 24 64 44 64H122C142 64 152 76 152 94V160C152 172 144 178 132 178H26C14 178 8 172 8 160Z', p.lin(8, 64, 152, 178, [0, '#476190'], [0.5, '#2b4168'], [1, '#141f35']));
+  p.l('M16 82C50 74 110 74 146 84', '#0c1422', 5).l('M20 80C50 72 110 72 142 81', '#93a9cc', 2, { dash: '4 3' }).p(blok(40, 108, 76, 50, 7), '#1c2c49').l('M40 118H116', '#6f88b3', 3);
+});
+
+/** Fur: short strokes along the outline of a round part, light at the top left. */
+function pluis(p: Teken, x: number, y: number, a: number, b: number, zaad: number): void {
+  const kans = toeval(zaad); const n = Math.round((a + b) * 1.1);
+  p.e(x, y, a, b, p.rad(x - a * 0.35, y - b * 0.4, a * 1.5, b * 1.5, [0, '#e3b27a'], [0.55, '#c08a50'], [1, '#7d4f24']));
+  for (const [kleur, dik] of [['#7d4f24', 0.5], ['#f0cd9c', 0.6]] as const) {
+    let d = '';
+    for (let i = 0; i < n; i++) { const h = kans() * Math.PI * 2, u = Math.sqrt(kans()) * 1.01, [X, Y] = [x + Math.cos(h) * a * u, y + Math.sin(h) * b * u]; d += `M${X.toFixed(0)} ${Y.toFixed(0)}l${(Math.cos(h) * 7 + 1).toFixed(0)} ${(Math.sin(h) * 6 + 5).toFixed(0)}`; }
+    p.l(d, kleur, 2.2, { o: dik });
+  }
+}
+
+/** A plush teddy bear that sits, a ribbon round its neck, next to three wooden toy blocks. */
+export const beerEnBlokken = teken('kinderopvang', (p) => {
+  p.grond(240, 424, 214, 22, 0.42);
+  pluis(p, 96, 126, 32, 32, 3); pluis(p, 218, 122, 32, 32, 4); p.e(97, 130, 17, 17, '#f0d3aa').e(217, 126, 17, 17, '#e3c094');
+  pluis(p, 80, 292, 26, 56, 5); pluis(p, 238, 290, 26, 56, 6); pluis(p, 158, 316, 78, 92, 7);
+  p.e(156, 330, 46, 58, p.rad(140, 304, 64, 74, [0, '#fbe6c6'], [1, '#d9b283'])).l('M156 276V386', '#a8743a', 2.5, { dash: '6 5' });
+  pluis(p, 157, 176, 80, 72, 8);
+  p.e(155, 206, 36, 27, p.rad(144, 194, 46, 36, [0, '#fdeed6'], [1, '#d9b283'])).p('M140 188C146 182 166 182 172 188C172 198 162 204 156 206C150 204 140 198 140 188Z', '#2b1a10').l('M148 189H156', '#8f7a6c', 3).l('M156 206V214M142 214C146 222 154 220 156 214C158 220 166 222 170 214', '#4a2c14', 3);
+  for (const x of [124, 188]) p.e(x, 168, 8, 9, '#1b110a').e(x - 3, 165, 2.6, 2.6, '#ffffff');
+  p.p('M100 240C130 258 184 258 214 238L218 252C186 274 128 274 98 256Z', p.lin(0, 238, 0, 270, [0, '#e2483b'], [1, '#8e1912'])).p('M156 258L120 240V282ZM156 258L192 238V282Z', p.lin(0, 238, 0, 282, [0, '#f0665a'], [1, '#a51f16'])).e(156, 260, 10, 11, '#c2342a');
+  for (const [x, z] of [[92, 9], [226, 10]]) { pluis(p, x, 392, 42, 38, z); p.e(x, 396, 25, 24, p.rad(x - 6, 388, 30, 30, [0, '#fbe6c6'], [1, '#d9b283'])).e(x, 402, 11, 9, '#b98a56'); for (const k of [-13, 0, 13]) p.e(x + k, 384 - (k ? 0 : 3), 4.5, 5, '#b98a56'); }
+  // Blocks with their thickness: front, top, right side
+  const blok3 = (x: number, y: number, k: string, vorm: () => void) => {
+    p.p(`M${x} ${y}L${x + 22} ${y - 18}H${x + 100}L${x + 78} ${y}Z`, tint(k, 0.45)).p(`M${x + 78} ${y}L${x + 100} ${y - 18}V${y + 60}L${x + 78} ${y + 78}Z`, tint(k, -0.4));
+    p.p(blok(x, y, 78, 78, 3), p.lin(x, y, x + 78, y + 78, [0, tint(k, 0.15)], [1, tint(k, -0.12)])).p(blok(x + 8, y + 8, 62, 62, 4), '#f3dcb4'); for (const h of [22, 36, 52]) p.l(`M${x + 10} ${y + h}C${x + 30} ${y + h - 4} ${x + 50} ${y + h + 4} ${x + 68} ${y + h - 1}`, '#d1a86c', 1.6, { o: 0.7 });
+    p.g(`translate(${x + 39} ${y + 39})`, vorm);
+  };
+  blok3(284, 346, '#d8352a', () => p.e(0, 0, 20, 20, p.rad(-6, -6, 26, 26, [0, '#f0665a'], [1, '#b02a20'])));
+  blok3(384, 346, '#e8a90f', () => p.p('M0 -22L22 18H-22Z', '#e0a010'));
+  blok3(332, 250, '#2d8bcc', () => p.p('M0 -24L7 -8L24 -7L11 4L15 21L0 12L-15 21L-11 4L-24 -7L-7 -8Z', '#2478b4'));
+});
+
+/** The pile of boxes the wind has got hold of: two closed ones that stay, and the sheets of paper that are blown off. */
+export const dozenInWind = teken('dozeninwind', (p) => {
+  p.grond(156, 420, 136, 20, 0.45);
+  const doos = (x: number, y: number, w: number, h: number) => {
+    p.p(`M${x} ${y}L${x + 40} ${y - 32}H${x + w + 40}L${x + w} ${y}Z`, p.lin(x, y - 32, x + w, y, [0, '#f0cb98'], [1, '#d5a467'])).p(`M${x + w} ${y}L${x + w + 40} ${y - 32}V${y + h - 34}L${x + w} ${y + h}Z`, p.lin(x + w, 0, x + w + 40, 0, [0, '#a8743a'], [1, '#855829']));
+    p.p(blok(x, y, w, h), p.lin(x, y, x + w, y + h, [0, '#dcab70'], [1, '#bb8545'])).p(`M${x + w / 2 - 12} ${y}L${x + w / 2 + 28} ${y - 32}H${x + w / 2 + 46}L${x + w / 2 + 8} ${y}V${y + 28}H${x + w / 2 - 12}Z`, '#ecdab8', { o: 0.85 });
+  };
+  doos(36, 330, 206, 88);
+  p.l('M24 176C74 160 128 190 176 172C210 160 204 128 178 134M20 222C82 204 136 232 214 210M40 268C80 256 104 272 140 262', '#7fb9dc', 9, { o: 0.75 }).l('M24 173C74 157 128 187 176 169M20 219C82 201 136 229 214 207', '#d9effa', 3);
+});
+/** An empty cardboard box that tumbles away, open, and two sheets of paper with it. */
+export const doosVliegt = teken('doosvliegt', (p) => {
+  const vel2 = (x: number, y: number, h: number, s: number) => p.g(`translate(${x} ${y}) rotate(${h}) scale(${s})`, () => { p.p('M-44 -52C-18 -64 18 -40 44 -52L52 48C24 62 -12 36 -38 52Z', p.lin(-44, -52, 50, 50, [0, '#ffffff'], [0.6, '#e6ecef'], [1, '#aab7be'])); for (const q of [-28, -10, 8, 26]) p.l(`M-28 ${q}C-8 ${q - 6} 12 ${q + 8} 32 ${q}`, '#8b99a1', 4); });
+  vel2(250, 236, -26, 0.62); vel2(420, 196, 32, 0.56); vel2(216, 80, 12, 0.46);
+  p.g('translate(334 134) rotate(-24) scale(.95)', () => {
+    p.p('M-78 -40L-44 -70H76L44 -40Z', '#6e4a20').p('M-78 -40L-44 -70H76L44 -40V-30H-78Z', p.lin(0, -70, 0, -30, [0, '#8a5f2e'], [1, '#54371a'])).p('M44 -40L76 -70V22L44 56Z', p.lin(44, 0, 76, 0, [0, '#a8743a'], [1, '#855829'])).p(blok(-78, -40, 122, 96), p.lin(-78, -40, 44, 56, [0, '#e3b47c'], [1, '#bb8545']));
+    p.p('M-78 -40L-112 -62L-80 -94L-44 -70Z', p.lin(-112, -90, -50, -40, [0, '#f0cb98'], [1, '#cf9c60'])).p('M44 -40L76 -70L112 -74L82 -36Z', '#e3b47c').p('M-78 -40H44L38 -14H-86Z', '#ecc48f').l('M-78 -40H44', '#a8743a', 2.5).p('M-44 -70H76L88 -98H-30Z', '#c9965a');
+    p.l('M-60 34H-20M-60 42H-32', '#7d5226', 4);
+  });
+});
+
+/** A disposable lighter with its flame: see-through plastic with the gas in it, the wheel, the steel hood. */
+export const aansteker = teken('aansteker', (p) => {
+  p.grond(244, 446, 66, 10, 0.45);
+  p.p(blok(186, 306, 112, 138, 16), p.lin(186, 0, 298, 0, [0, '#7cc0ec'], [0.3, '#2d8bcc'], [0.75, '#1a659c'], [1, '#0d3b60'])).p('M196 350C220 344 260 356 288 350V424C288 432 282 436 276 436H208C200 436 196 432 196 424Z', '#bfe4f8', { o: 0.3 }).l('M196 350C220 344 260 356 288 350', '#dff3fd', 3, { o: 0.8 }).l('M262 312V424', '#0d3b60', 7, { o: 0.4 }).l('M202 322V420', '#ffffff', 8, { o: 0.65 });
+  p.p('M252 270H300L306 288H252Z', p.lin(0, 270, 0, 288, [0, '#4d585f'], [1, '#14191c'])).e(274, 262, 21, 21, '#14191c').e(274, 262, 15, 15, p.rad(268, 256, 20, 20, [0, '#c9d3d8'], [1, '#59656c'])); for (let i = 0; i < 16; i++) p.l('M0 -20V-15', '#aab6bc', 3, { t: `translate(274 262) rotate(${i * 22.5})` });
+  p.p('M190 236C190 230 194 228 200 228H254V308H190Z', p.lin(190, 0, 254, 0, [0, '#8b99a1'], [0.3, '#ffffff'], [0.65, '#c3cdd2'], [1, '#6b777f'])).l('M206 250V284M220 250V284M234 250V284', '#59656c', 6).l('M192 232H252', '#ffffff', 3);
+});
+export const aanstekervlam = teken('aanstekervlam', (p) => {
+  p.gloed(224, 160, 96, 120, '#ff9a2e', 0.4);
+  p.p('M224 238C190 226 180 190 194 154C204 128 222 104 228 58C246 96 272 130 268 176C266 210 250 232 224 238Z', p.lin(0, 58, 0, 238, [0, '#f0701c'], [0.45, '#fba12a'], [0.8, '#ffd35a'], [1, '#6aa8f0', 0.9]));
+  p.p('M224 230C204 218 200 194 210 170C218 150 226 136 230 112C240 138 254 160 250 186C248 208 240 224 224 230Z', p.lin(0, 112, 0, 230, [0, '#ffd35a'], [0.6, '#fff6c9'], [1, '#9cc6f6', 0.8]));
+});
+
+/** A molar with the grooves on its chewing side, and the filling of `kiesvulling` in the hole. */
+export const kies = teken('kies', (p) => {
+  p.p('M106 178C94 226 116 262 128 300C138 344 138 404 160 428C178 440 190 414 194 380C200 344 212 326 236 326S276 344 284 380C290 414 302 440 320 428C342 404 340 344 352 300C366 262 386 226 372 178Z', p.lin(100, 0, 380, 0, [0, '#fffdf4'], [0.4, '#fbf3df'], [0.75, '#e6d6b4'], [1, '#b39c72']));
+  p.p('M128 300C138 344 138 404 160 428C178 440 190 414 194 380C200 344 212 326 236 326S276 344 284 380C290 414 302 440 320 428C342 404 340 344 352 300C300 318 180 318 128 300Z', p.lin(0, 300, 0, 430, [0, '#e0c795', 0], [1, '#c79f5c', 0.75]));
+  p.l('M126 216C126 244 138 270 146 300', '#ffffff', 14, { o: 0.95 });
+  // The chewing side: four cusps with grooves
+  p.p('M104 176C92 136 122 98 162 102C182 82 214 84 238 100C262 82 298 82 318 104C358 98 386 138 374 178C372 210 336 226 312 216C292 236 258 236 240 220C220 236 186 236 166 216C140 226 108 208 104 176Z', p.lin(100, 84, 380, 230, [0, '#ffffff'], [0.6, '#f8efda'], [1, '#d6c298']));
+  p.p('M150 168C148 142 172 126 196 134C214 124 262 122 282 134C308 126 332 146 328 170C328 188 308 196 288 188C268 200 212 200 192 188C170 196 150 188 150 168Z', p.lin(0, 124, 0, 198, [0, '#c9b182'], [1, '#efe2c4']));
+  p.l('M164 158C188 150 210 162 238 156C268 150 290 164 314 156M238 128V194', '#a78c58', 4, { o: 0.6 });
+  p.p('M196 160C194 142 214 138 238 138S286 142 284 162C284 180 262 186 238 186S198 180 196 160Z', '#3f2a18');
+});
+export const kiesvulling = teken('kiesvulling', (p) => {
+  p.p('M190 160C188 140 212 134 238 134S290 140 290 162C290 184 264 190 238 190S192 182 190 160Z', p.lin(190, 134, 290, 190, [0, '#ffffff'], [0.3, '#c3cdd2'], [0.6, '#eef2f4'], [1, '#7b8a93'])).l('M206 162C222 154 254 170 274 160M238 144V180', '#7b8a93', 3, { o: 0.7 }).l('M202 150C212 142 226 140 240 140', '#ffffff', 5);
+});

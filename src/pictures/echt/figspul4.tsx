@@ -70,9 +70,9 @@ export const levenslijn = teken('levenslijn', (p) => {
 
 /** A window with a dark curtain rail and drawn curtains, daylight at the edges. */
 export const daggordijn = teken('daggordijn', (p) => {
-  p.p(blok(164, 44, 184, 146, 3), p.lin(164, 0, 348, 0, [0, '#ffffff'], [1, '#c4ced4'])).p(blok(174, 54, 164, 126), '#fff0b8').p(blok(152, 186, 208, 12, 3), p.lin(0, 186, 0, 198, [0, '#ffffff'], [1, '#a4b1b8']));
+  p.p(blok(190, 40, 250, 152, 3), p.lin(190, 0, 440, 0, [0, '#ffffff'], [1, '#c4ced4'])).p(blok(200, 50, 230, 134), p.lin(0, 50, 0, 184, [0, '#5fb0e4'], [1, '#dff3fc'])).gloed(316, 104, 62, 62, '#fff2b0', 0.95).e(316, 104, 25, 25, p.rad(308, 96, 32, 32, [0, '#fffbe0'], [1, '#ffc928'])).p('M262 184C290 168 340 166 376 184Z', '#6aa84f').l('M316 50V184', '#ffffff', 5).p(blok(178, 186, 274, 12, 3), p.lin(0, 186, 0, 198, [0, '#ffffff'], [1, '#a4b1b8']));
   const g = (l: number, r: number, k: number) => { const d = `M${l} 36H${r}C${r - k} 90 ${r + k} 140 ${r} 194C${(l + r) / 2 + 14} 202 ${(l + r) / 2 - 14} 192 ${l} 196C${l + k} 140 ${l - k} 90 ${l} 36Z`; p.v(d, p.lin(l, 0, r, 0, [0, '#33527c'], [0.5, '#1f365a'], [1, '#14243e']), () => { for (let i = 0; i < 6; i++) { const x = l + 10 + (i * (r - l - 12)) / 5; p.l(`M${x} 36C${x - 4} 90 ${x + 5} 140 ${x} 198`, '#0c1728', 6, { o: 0.55 }).l(`M${x + 6} 36C${x + 2} 90 ${x + 11} 140 ${x + 6} 198`, '#6f92c0', 2.6, { o: 0.65 }); } }); };
-  g(166, 254, 4); g(257, 346, -4); p.l('M255.5 40V190', '#ffe9a0', 2.4).l('M140 34H372', '#4e3015', 11).l('M140 32H372', '#c08a50', 4).e(138, 34, 9, 9, '#8a5c30').e(374, 34, 9, 9, '#8a5c30');
+  g(182, 284, 4); g(346, 446, -4); p.l('M166 34H464', '#4e3015', 11).l('M166 32H464', '#c08a50', 4).e(164, 34, 9, 9, '#8a5c30').e(466, 34, 9, 9, '#8a5c30');
 });
 /** The same window with the moon behind it, or full daylight with the sun left out (it is drawn on top). */
 const raam = (p: Teken, x: number, y: number, w: number, h: number, nacht: boolean) => {

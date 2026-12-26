@@ -1,3 +1,4 @@
+import { loep, loepglans } from '../echt/veertiende';
 import { rugtasRood } from '../echt/bijmensen';
 import { huisraam } from '../echt/figspul';
 import { kamerdeur } from '../echt/vakdingen';
@@ -115,14 +116,20 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cy={117} rx={48} ry={2} />
       <g transform="translate(-6 -2)">{achterhoofd()}</g>
-      <g transform="translate(16 40) rotate(-24 34 34) scale(.44)">{luis()}</g>
-      <g transform="translate(40 58) rotate(20 28 28) scale(.36)">{luis()}</g>
+      <g transform="translate(30 50) rotate(-24 9 9) scale(.13)">{luis()}</g>
+      <g transform="translate(64 66) rotate(70 9 9) scale(.13)">{luis()}</g>
+      <g transform="translate(26 28) rotate(110 9 9) scale(.12)">{luis()}</g>
+      <g transform="translate(52 60) rotate(20 9 9) scale(.13)">{luis()}</g>
       {/* The lice comb goes through the hair; one louse sits between its teeth */}
       <g transform="translate(18 -18) rotate(-24 60 60)">
         {luizenkam()}
         <Hand pose="grip" x={106} y={56} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
       </g>
-      <g transform="translate(57 34) rotate(50 22 22) scale(.36)">{luis()}</g>
+      <g transform="translate(68 46) rotate(50 9 9) scale(.13)">{luis()}</g>
+      {/* One of them under a magnifying glass */}
+      {loep()}
+      <g transform="translate(5 59.5) rotate(24 21.6 21.6) scale(.36)">{luis()}</g>
+      {loepglans()}
     </g>
   ),
 
