@@ -1,3 +1,4 @@
+import { Babybuik } from '../gedeeld';
 import { pindaKlein } from '../echt/thuis';
 import { bloedbuis, stuwband, vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
@@ -181,12 +182,11 @@ export default {
   // "de zwangerschap": the pregnancy — a woman from the side with a round belly, her hand on it.
   'w.zwangerschap': () => (
     <g>
-      <Ground cx={56} cy={108} rx={26} ry={4} />
-      <Figure who="amina" x={56} y={108} s={1} step={0.1} expr="joy" near={[[9, -61], [14.4, -53]]} far={[[-1, -54], [6, -50]]}>
-        {/* The round belly, one line with the chest and the hem: one hand rests on it, the other holds it from below */}
-        <path d="M5 -69C10 -67 13.4 -63.4 15.6 -59.5C18.6 -54 19 -49 16 -45.6C13 -42.6 7 -42 -2 -42.4L-2 -62Z" fill={PAL.green} />
-        <path d="M15.6 -59.5C18.6 -54 19 -49 16 -45.6C13 -42.6 7 -42 -2 -42.4C7 -44 13 -47 14.4 -51C15.4 -54 15.8 -57 15.6 -59.5Z" fill={PAL.greenShade} opacity=".65" />
-      </Figure>
+      {/* Three times the same woman, further on each time */}
+      <Ground cx={60} cy={108} rx={54} ry={4} />
+      <Figure who="amina" x={20} y={106} s={0.92} step={0.1} expr="pleased" near={[[-1, -57], [6, -52]]} far={[[0, -50], [5, -46]]}><Babybuik k={0.1} /></Figure>
+      <Figure who="amina" x={56} y={106} s={0.92} step={0.1} expr="pleased" near={[[2, -57], [12, -59.500]]} far={[[1, -50], [10, -44.500]]}><Babybuik k={0.52} /></Figure>
+      <Figure who="amina" x={93} y={106} s={0.92} step={0.1} expr="joy" near={[[3, -57], [15, -62]]} far={[[2, -50], [14, -43.5]]}><Babybuik /></Figure>
     </g>
   ),
 

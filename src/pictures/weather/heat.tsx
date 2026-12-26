@@ -70,11 +70,12 @@ export default {
       <Bust who="jada" x={60} y={132} scale={0.9} emotion="tired" bold />
       {/* The drops, placed in the bust's own box: by the temples, on a cheek, two flying off */}
       <g transform="translate(60 132) scale(0.9) translate(-60 -134)">
-        {drop(45, 45, 2.4)}
-        {drop(57, 43, 2.2)}
-        {drop(70, 46, 2.6)}
-        {drop(41, 66, 2.6)}
-        {drop(74, 72, 2.6)}
+        {drop(56, 53, 1.7)}
+        {drop(63, 51.5, 1.5)}
+        {drop(70, 54, 1.7)}
+        {drop(49.5, 66, 1.8)}
+        {drop(55, 76, 1.6)}
+        {drop(74.5, 71, 1.7)}
       </g>
     </g>
   ),
