@@ -1,3 +1,6 @@
+import type { ReactNode } from 'react';
+import { BustBody } from '../bustBody';
+import { JAS, VreemdeKop } from '../leven/vreemde';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** The weaker pictures of the review of 26 December 2026, group 7: clothes, tools and a wet floor with their real shape. */
@@ -151,6 +154,17 @@ export const bestek = teken('bestekplat', (p) => {
   p.p('M20 206H25V240H29V206H34V240H38V206H43V240H47V206H52V246C52 262 44 268 41 274L43 372C43 380 29 380 29 372L31 274C28 268 20 262 20 246Z', staal(36), { stroke: '#69767e', sw: 1.4 });
   p.p('M434 204C450 208 458 226 458 252V286H444L446 372C446 380 432 380 432 372Z', staal(444), { stroke: '#69767e', sw: 1.4 }).l('M438 214V280', '#ffffff', 2.4);
 });
+
+/**
+ * Someone who smokes: a stranger in a grey jumper, never one of the cast, because they set the example
+ * (Xavier, 26 December 2026). `hold` is what is between the fingers, its end between the lips at (0, 0).
+ */
+export const roker = (hold: ReactNode) => (
+  <BustBody
+    who="henk" trui={JAS} x={46} y={120} scale={0.84} kop={(look) => <VreemdeKop look={look} expr="neutral" gaze={[0.6, 0.3]} />}
+    reach={[{ side: 'r', pose: 'pinch', x: 71, y: 93, rotate: -6, scale: 0.62, elbow: [92, 118], hold: <g transform="translate(50.500 71.800) rotate(-1)">{hold}</g> }]}
+  />
+);
 
 /** A slim e-cigarette, its mouthpiece at (0, 0), lying to the right. */
 export const vape = teken('vape', (p) => {

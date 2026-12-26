@@ -1,15 +1,16 @@
+import { JAS, VreemdeKop } from '../leven/vreemde';
 import type { JSX } from 'react';
 import { Move, PAL } from '../kit';
 import { Bubble } from '../kitMeer';
-import { Bust } from '../bust';
+import { StrangerBust } from '../bust';
 
 export default {
-  // "schelden": to swear at someone — Henk, angry, shouts at someone; his speech bubble holds no words,
+  // "schelden": to swear at someone — a stranger (not the cast), angry, shouts at someone; his speech bubble holds no words,
   // only a red lightning bolt and two black jagged lines: the ugly words (no letters or signs that read as letters).
   // On the intro card the bubble comes out of his mouth: three rounds (he goes on and on).
   'w.schelden': () => (
     <g strokeLinejoin="round">
-      <Bust who="henk" x={36} y={120} scale={0.7} emotion="angry" talk bold />
+      <StrangerBust x={36} y={120} scale={0.7} trui={JAS} head={<VreemdeKop emotion="angry" talk />} />
       <Move kind="from" dx={-22} dy={14}>
         <g transform="translate(20 0) scale(.84)">
         <Bubble x={50} y={12} w={60} h={42} fill="#ffe3dd" depth={PAL.redLight} naar={[34.3, 93.2, 61.9]} zak={28}>

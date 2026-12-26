@@ -1,4 +1,4 @@
-import { vape } from './echt/tiende';
+import { vape, roker } from './echt/tiende';
 import { rookplek } from './echt/vijfde';
 import { doekGeel } from './echt/streng';
 import { gladplas } from './echt/figspul2';
@@ -401,8 +401,8 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.buiten': () => deurNaarBuiten(),
   'w.esigaret': () => (
     <g>
-      {/* The slim device between his fingers, at his mouth */}
-      <Bust who="bram" x={46} y={120} scale={0.84} expr="neutral" bold reach={[{ side: 'r', pose: 'pinch', x: 71, y: 94, rotate: -6, scale: 0.62, elbow: [92, 118], hold: <g transform="translate(53.500 73.500) rotate(-4)">{vape()}</g> }]} />
+      {/* The slim device between the fingers of a stranger, at his mouth */}
+      {roker(vape())}
       <Move kind="grow" grow={0.3}>
         <Rook x={88} y={60} h={44} soort="wit" />
       </Move>

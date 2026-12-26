@@ -795,6 +795,10 @@ The owner asked whether the earplug sign was right, and to check that the signs 
 - The stop sign (de stop) is the real one with the word on it (the owner, 26 December 2026: a sign with a hand does not exist). It is an exception to "No text in pictures".
 - Escape and first aid: green with a white symbol; the man runs through a door.
 
+### Not the cast for a bad example (26 December 2026)
+Bram, Amina, Henk and Jada set the example. Somebody who smokes, vapes, bullies or swears is a stranger (`roker` in
+`echt/tiende.tsx`, `<Figure who="stranger" trui={JAS}>`), "want ze hebben een voorbeeldfunctie" (Xavier).
+
 ## Where an arm comes from
 
 The owner, 26 December 2026: a hand "comes from below, that is just not right", and a screwdriver held the wrong way round.

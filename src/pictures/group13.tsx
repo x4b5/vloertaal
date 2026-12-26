@@ -1,3 +1,4 @@
+import { roker } from './echt/tiende';
 import { Person } from './gedeeld';
 import { Biljet } from './echt/biljet';
 import { alcohol } from './echt/hapje';
@@ -123,20 +124,20 @@ export default {
     </g>
   ),
 
-  // "roken": to smoke — a lit cigarette (orange filter, glowing tip) with curling smoke
+  // "roken": to smoke — a stranger (never one of the cast: they set the example) with a lit cigarette at his mouth, curling smoke
   // On the intro card the smoke rises from the glowing tip: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.roken': () => (
     <g>
-      {/* The cigarette between his fingers, at his mouth */}
-      <Bust who="henk" x={46} y={120} scale={0.84} expr="neutral" bold reach={[{ side: 'r', pose: 'pinch', x: 71, y: 99, rotate: -6, scale: 0.62, elbow: [92, 118], hold: (
-        <g transform="rotate(-8 56 79)">
-          <rect x="56" y="77.400" width="9" height="3.400" rx=".8" fill={PAL.orange} />
-          <rect x="64" y="77.400" width="21" height="3.400" fill={PAL.white} />
-          <rect x="64" y="79.600" width="21" height="1.200" fill={PAL.paperShade} />
-          <rect x="85" y="77.400" width="3" height="3.400" rx="1" fill={PAL.red} />
+      {/* The cigarette between the fingers of a stranger, at his mouth */}
+      {roker(
+        <g transform="translate(0 -1.700)">
+          <rect width="9" height="3.400" rx=".8" fill={PAL.orange} />
+          <rect x="8" width="21" height="3.400" fill={PAL.white} />
+          <rect x="8" y="2.200" width="21" height="1.200" fill={PAL.paperShade} />
+          <rect x="29" width="3" height="3.400" rx="1" fill={PAL.red} />
         </g>
-      ) }]} />
-      <g transform="translate(-10 13)">
+      )}
+      <g transform="translate(-4 3)">
       <Move kind="rise" dy={12}>
         {/* Smoke */}
         <path d="M94 68Q86 58 94 48Q104 38 96 26" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" opacity=".6" />
