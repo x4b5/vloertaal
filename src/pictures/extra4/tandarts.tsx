@@ -22,7 +22,7 @@ export default {
         near={[[20, 1], [36, 13]]} far={[[19, 0], [34, 12]]}
         nearArm={[[-4, -13], [7, -7]]} farArm={[[-3, -14], [9, -8]]} />
       {/* The dentist stands at the chair's head end, the mirror to his teeth */}
-      <Figure who="amina" x={17} y={106} s={1.04} step={0.1} expr="pleased" gaze={[1, 0.6]}
+      <Figure who="amina" x={17} y={106} s={1.04} step={0.1} expr="pleased" gaze={[1.4, 1.8]}
         clothes={[JAS[0], JAS[1], JAS[0], JAS[1], PAL.skyShade, PAL.blue]}
         near={[[10, -56], [17.6, -55]]}>
         <path d="M18 -55.6L30.6 -58.6" stroke={PAL.steelDark} strokeWidth="1.8" />

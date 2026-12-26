@@ -573,8 +573,8 @@ export default {
       <Panel />
       {/* Henk's finger on the green button, Bram's on the red one: he does it with him; each arm from
           its own shoulder */}
-      <Bust who="henk" x={19} y={112} scale={0.56} expr="pleased" reach={[{ side: 'r', pose: 'press', x: 44, y: 95, rotate: 62, scale: 0.42, elbow: [33, 110] }]} />
-      <Bust who="bram" x={101} y={112} scale={0.56} expr="thinking" flip reach={[{ side: 'l', pose: 'press', x: 77, y: 105, rotate: -76, scale: 0.42, mirror: true, elbow: [88, 114] }]} />
+      <Bust who="henk" x={19} y={112} scale={0.56} expr="pleased" gaze={[1.4, 1.4]} reach={[{ side: 'r', pose: 'press', x: 44, y: 95, rotate: 62, scale: 0.42, elbow: [33, 110] }]} />
+      <Bust who="bram" x={101} y={112} scale={0.56} expr="thinking" gaze={[1.4, 1.6]} flip reach={[{ side: 'l', pose: 'press', x: 77, y: 105, rotate: -76, scale: 0.42, mirror: true, elbow: [88, 114] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

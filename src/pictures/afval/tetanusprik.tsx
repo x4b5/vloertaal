@@ -13,7 +13,7 @@ export default {
       <Bust who="jada" x={42} y={116} scale={0.8} expr="neutral" />
       {/* The syringe, its needle at her shoulder */}
       <Move kind="from" dx={24} dy={-8} once>
-        <g transform="translate(-8 20) rotate(-24 74 90)">
+        <g transform="translate(-11 8) rotate(-24 74 90)">
           <g transform="translate(70 61) scale(.49)">{spuit()}</g>
           <Hand pose="pinch" x={108} y={107} rotate={-4} scale={0.58} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
         </g>

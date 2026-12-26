@@ -516,7 +516,7 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the idea comes once).
   'w.leren': () => (
     <g>
-      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" gaze={[0, 1.4]} reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
+      <Bust who="amina" x={56} y={122} scale={0.66} expr="pleased" emotion="leest" reach={[{ side: 'r', pose: 'vel', x: 92.1, y: 120.3, rotate: -40, scale: 0.42, elbow: [80, 126], samen: true }, { side: 'l', pose: 'vel', x: 19.9, y: 120.3, rotate: 40, scale: 0.42, elbow: [32, 126], mirror: true, samen: true, keep: true, hold: (
         <>
       <g transform="translate(5.4 28.4) scale(.84)">{roodBoek()}</g>
         </>
