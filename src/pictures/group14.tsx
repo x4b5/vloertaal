@@ -1,5 +1,6 @@
+import { gratislabel } from './echt/vijfentwintigste';
+import { couvert, loep, loepglans, warmbord } from './echt/drieentwintigste';
 import { prop } from './echt/veertiende';
-import { bestek } from './echt/tiende';
 import { aankleden } from './echt/zesde';
 import { teilAchter, teilVoor } from './echt/dagding';
 import './handwerk';
@@ -145,18 +146,10 @@ export default {
   'w.zoeken': () => (
     <g>
       <path d="M20 96Q10 74 22 54" fill="none" stroke={PAL.mist} strokeWidth="4" strokeLinecap="round" strokeDasharray="1 9" />
-      <Motion x={52} y={48} dir={200} spread={50} n={3} len={8} gap={38} color={PAL.line} width={3.4} />
       <Move kind="from" dx={-30} dy={26}>
-      {/* Handle */}
-      <path d="M73 69L98 96" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
-      {/* A red grip (an ink-black grip was lost on the dark card) */}
-      <path d="M80 77L100 98" stroke={PAL.red} strokeWidth="13" strokeLinecap="round" />
-      <path d="M84 77L102 96" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
-      {/* Lens and rim */}
-      <circle cx="54" cy="50" r="28" fill="#e3f5ff" />
-      <circle cx="54" cy="50" r="28" fill="none" stroke={PAL.slate} strokeWidth="8" />
-      <QuestionMark x={54} y={51} size={34} color={PAL.sky} />
-      <Shine d="M36 44A19 19 0 0 1 48 31" width={4} opacity={0.9} />
+        {loep()}
+        <QuestionMark x={54} y={51} size={34} color={PAL.sky} />
+        {loepglans()}
       </Move>
     </g>
   ),
@@ -198,15 +191,12 @@ export default {
   // "gratis": free — a price tag that says €0, with sparkles: it costs nothing
   'w.gratis': () => (
     <g>
+      {gratislabel()}
       <g transform="rotate(-14 60 62)">
-        <path d="M16 62L36 34H100Q106 34 106 40V84Q106 90 100 90H36Z" fill={PAL.leafShade} stroke={PAL.leafShade} strokeWidth="6" strokeLinejoin="round" transform="translate(0 4)" />
-        <path d="M16 62L36 34H100Q106 34 106 40V84Q106 90 100 90H36Z" fill={PAL.leaf} stroke={PAL.leaf} strokeWidth="6" strokeLinejoin="round" />
-        <circle cx="32" cy="62" r="5" fill={PAL.white} />
         <EuroSign cx={56} cy={62} s={11} color={PAL.white} width={5} />
         <Digits x={74} y={46} h={32} text="0" color={PAL.white} width={6} />
-        <Shine d="M40 40H62" width={3} opacity={0.6} />
       </g>
-      <path d="M32 58Q20 40 30 22" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M31 68Q15 44 30 22" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
       <Sparkle x={98} y={22} r={9} />
       <Sparkle x={104} y={98} r={6} />
     </g>
@@ -361,27 +351,11 @@ export default {
   // On the intro card the steam rises up from behind the plate: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.eten': () => (
     <g>
-      <Ground cx={60} cy={96} rx={50} ry={6} />
       <Move kind="rise" dy={14}>
-        <path d="M44 34Q38 26 44 18M60 32Q54 24 60 14M76 34Q70 26 76 18" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
+        <path d="M44 42Q38 34 44 26M60 40Q54 32 60 22M76 42Q70 34 76 26" fill="none" stroke={PAL.mist} strokeWidth="3.6" strokeLinecap="round" />
       </Move>
-      <ellipse cx="60" cy="74" rx="46" ry="22" fill={PAL.steel} />
-      <ellipse cx="60" cy="70" rx="46" ry="22" fill={PAL.white} />
-      <ellipse cx="60" cy="71" rx="34" ry="15" fill={PAL.paperShade} />
-      {/* Potatoes */}
-      <ellipse cx="42" cy="66" rx="9" ry="7" fill={PAL.yellowShade} />
-      <ellipse cx="41" cy="65" rx="8" ry="6" fill={PAL.yellowLight} />
-      <ellipse cx="52" cy="74" rx="9" ry="7" fill={PAL.yellowShade} />
-      <ellipse cx="51" cy="73" rx="8" ry="6" fill={PAL.yellowLight} />
-      {/* Meat */}
-      <ellipse cx="74" cy="76" rx="13" ry="8" fill={PAL.brown} />
-      <path d="M66 74Q74 70 82 74" fill="none" stroke={PAL.cardDark} strokeWidth="2" strokeLinecap="round" />
-      {/* Vegetables (broccoli) */}
-      <circle cx="68" cy="61" r="5" fill={PAL.green} />
-      <circle cx="75" cy="59" r="5" fill={PAL.green} />
-      <circle cx="80" cy="64" r="4.6" fill={PAL.greenShade} />
-      <circle cx="61" cy="64" r="4.4" fill={PAL.greenShade} />
-      {bestek()}
+      {warmbord()}
+      {couvert()}
     </g>
   ),
 

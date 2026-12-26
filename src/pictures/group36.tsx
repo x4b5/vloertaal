@@ -1,3 +1,4 @@
+import { keukenmes, stuurwiel } from './echt/vierentwintigste';
 import { vriesruimte } from './echt/vijftiende';
 import { inladen } from './echt/achtste';
 import { Figure } from './bust';
@@ -5,7 +6,7 @@ import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
-import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, Ground, Hand, Move, PAL, SKIN } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
 import { bestelbus } from './echt/voertuigen';
@@ -103,14 +104,7 @@ export default {
   // On the intro card: the hands turn the steering wheel back to straight.
   'w.rijden': () => (
     <Move kind="turn" turn={-35} at={[60, 64]}>
-      {/* A lighter rim under the dark wheel, for the dark card (docs/tekenstijl.md, 5 December 2026) */}
-      <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.steelDark} strokeWidth="14.4" />
-      <path d="M24 66H96M60 66V100" stroke={PAL.steelDark} strokeWidth="13.4" strokeLinecap="round" />
-      <circle cx="60" cy="64" r="38" fill="none" stroke={PAL.slate} strokeWidth="10" />
-      <path d="M30 42A38 38 0 0 1 56 26" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" opacity=".7" />
-      <path d="M24 66H96M60 66V100" stroke={PAL.slate} strokeWidth="9" strokeLinecap="round" />
-      <circle cx="60" cy="66" r="13" fill={PAL.slateDark} />
-      <circle cx="60" cy="66" r="5" fill={PAL.steel} />
+      {stuurwiel()}
       {/* Two fists round the rim (5 December 2026: the kit's pose "grip", the rim through the fist,
           the thumbs on top), the arms up from below, from where the driver sits */}
       <Hand pose="grip" x={15} y={89.500} rotate={60} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
@@ -143,19 +137,7 @@ export default {
   ),
 
   // "het mes": the knife — one big knife with a blue handle, lying on its side
-  'w.mes': () => (
-    <g transform="rotate(-28 60 62)">
-      <path d="M8 66H64V54L60 52Q30 52 8 66Z" fill={PAL.mist} />
-      <path d="M8 66Q30 58 64 58V66Z" fill={PAL.steel} opacity=".55" />
-      <Shine d="M24 58Q40 53 56 54" opacity={0.9} width={2.6} />
-      <rect x="62" y="50" width="7" height="20" rx="2.5" fill={PAL.slate} />
-      <Shade color={PAL.blueShade} opacity={1} at={[100, 70, 40, 6]}>
-        <rect x="68" y="53" width="44" height="14" rx="6" fill={PAL.blue} />
-      </Shade>
-      <circle cx="80" cy="60" r="2" fill={PAL.paper} />
-      <circle cx="98" cy="60" r="2" fill={PAL.paper} />
-    </g>
-  ),
+  'w.mes': keukenmes,
 
   // "de snijhandschoen": the cut-resistant glove — the shared work glove (./gear.tsx), made of steel
   // mesh, with a red strap and buckle at the wrist

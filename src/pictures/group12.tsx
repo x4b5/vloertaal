@@ -1,3 +1,4 @@
+import { baretdiploma, fototoestel } from './echt/drieentwintigste';
 import { Telefoon } from './echt/vast';
 import { roodBoek } from './echt/boek';
 import { telefoon } from './echt/alledag';
@@ -99,21 +100,8 @@ export default {
   // "de camera": the camera — a compact camera with a big lens, a flash and a shutter button.
   'w.camera': () => (
     <g>
-      <Ground cy={102} rx={44} ry={4.5} />
-      <rect x={26} y={26} width={30} height={16} rx="5" fill={PAL.slateDark} />
-      <rect x={28} y={30} width={14} height={8} rx="3" fill={PAL.red} />
-      <Shade color={PAL.slateDark} opacity={1} at={[118, 66, 16, 44]}>
-        <rect x={12} y={36} width={96} height={62} rx="11" fill={PAL.slate} />
-      </Shade>
-      <rect x={12} y={54} width={96} height={30} fill={PAL.slateDark} opacity=".45" />
-      <rect x={84} y={42} width={16} height={9} rx="2.5" fill={PAL.paper} />
-      <circle cx={60} cy={67} r={27} fill={PAL.mist} />
-      <circle cx={60} cy={67} r={22} fill={PAL.slateDark} />
-      <circle cx={60} cy={67} r={15} fill={PAL.navy} />
-      <circle cx={60} cy={67} r={8} fill={PAL.blue} />
-      <circle cx={54} cy={61} r={4} fill={PAL.white} opacity=".75" />
-      <Shine d="M18 52Q19 44 26 42" width={3.5} opacity={0.45} />
-      <Motion x={92} y={46} dir={-60} spread={70} n={3} len={7} gap={10} color={PAL.yellowShade} width={3.4} />
+      {fototoestel()}
+      <Motion x={97} y={36} dir={-60} spread={70} n={3} len={7} gap={10} color={PAL.yellowShade} width={3.4} />
     </g>
   ),
 
@@ -176,26 +164,7 @@ export default {
   ),
 
   // "de opleiding": the education, the training — a graduation cap on a rolled-up diploma.
-  'w.opleiding': () => (
-    <g>
-      <Ground cy={104} rx={40} ry={4.5} />
-      {/* Diploma roll with a red ribbon */}
-      <rect x={18} y={80} width={84} height={20} rx="10" fill={PAL.paperShade} transform="translate(0 2)" />
-      <rect x={18} y={80} width={84} height={20} rx="10" fill={PAL.paper} />
-      <ellipse cx={98} cy={90} rx={5} ry={10} fill={PAL.paperShade} />
-      <ellipse cx={98} cy={90} rx={2} ry={4} fill={PAL.mist} />
-      <rect x={54} y={79} width={10} height={22} rx="2" fill={PAL.red} />
-      <path d="M57 100L52 110M61 100L66 110" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
-      {/* Cap */}
-      <path d="M36 44V60Q60 72 84 60V44Z" fill={PAL.navyShade} />
-      <path d="M60 14L106 34L60 54L14 34Z" fill={PAL.navy} stroke={PAL.navy} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M60 54L106 34L84 24Z" fill={PAL.navyShade} opacity=".5" />
-      <circle cx={60} cy={34} r={4} fill={PAL.yellow} />
-      <path d="M60 34L92 44V62" fill="none" stroke={PAL.yellow} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-      <rect x={88} y={60} width={8} height={12} rx="3" fill={PAL.yellowShade} />
-      <Shine d="M30 34L52 24" width={3} opacity={0.4} />
-    </g>
-  ),
+  'w.opleiding': baretdiploma,
 
   // "begroeten": to greet — Amina and Henk shake hands.
   // On the intro card their hands come up and meet in the middle.

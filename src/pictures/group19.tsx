@@ -1,3 +1,4 @@
+import { verbandkoffer } from './echt/vijfentwintigste';
 import { Waarschuwing } from './echt/borden';
 import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
@@ -95,26 +96,7 @@ export default {
   // "de EHBO-doos": the first-aid kit (style B) — a green hard case with small corners: the white cross
   // on the lid, the seam between lid and box, two catches and a carrying handle on top. A case you
   // carry, so it does not look like the green first-aid sign on the wall ("de EHBO", src/pictures/beveiliging).
-  'w.ehbodoos': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={102} rx={46} ry={4.5} />
-      {/* The handle and its two mounts */}
-      <path d="M42 36V25Q42 22 45 22H75Q78 22 78 25V36" fill="none" stroke={PAL.slate} strokeWidth="6" />
-      <rect x="38" y="32" width="10" height="6" rx="1.5" fill={PAL.slateDark} />
-      <rect x="72" y="32" width="10" height="6" rx="1.5" fill={PAL.slateDark} />
-      {/* The case */}
-      <rect x="14" y="36" width="92" height="64" rx="3" fill={PAL.greenShade} transform="translate(0 4)" />
-      <Shade color={PAL.greenShade} opacity={1} at={[112, 68, 14, 40]}>
-        <rect x="14" y="36" width="92" height="64" rx="3" fill={PAL.green} />
-      </Shade>
-      {/* The seam of the lid and the two catches */}
-      <path d="M14 51H106" stroke={PAL.greenShade} strokeWidth="2.4" />
-      <rect x="24" y="46" width="9" height="10" rx="1.5" fill={PAL.slate} />
-      <rect x="87" y="46" width="9" height="10" rx="1.5" fill={PAL.slate} />
-      <path d={plus(60, 76, 17, 12)} fill={PAL.white} />
-      <Shine d="M20 44H40" width={2.6} opacity={0.5} />
-    </g>
-  ),
+  'w.ehbodoos': verbandkoffer,
 
   // "de BHV'er": the company emergency helper — Henk in a yellow hi-vis vest with reflective
   // stripes and a round first-aid badge (green cross) on his chest

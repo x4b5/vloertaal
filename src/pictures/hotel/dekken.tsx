@@ -1,3 +1,4 @@
+import { couvert, dektafel } from '../echt/drieentwintigste';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
 import { Hand, PAL, SKIN, Shade, Shine } from '../kit';
@@ -9,19 +10,11 @@ export default {
   // up), puts the plate down on its place between them; its shadow already on the table, a short arrow.
   'w.dekken': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The table: the top, the front edge, two legs */}
-      <path d="M10 114V90M110 114V90" stroke={PAL.woodShade} strokeWidth="6" />
-      <path d="M18 68H102L110 86H10Z" fill={PAL.wood} />
-      <rect x="8" y="85" width="104" height="7" rx="1.2" fill={PAL.woodShade} />
-      <path d="M20 70.6H100" stroke={PAL.cardLight} strokeWidth="1.6" opacity=".8" />
+      {dektafel()}
       {/* Where the plate goes: its shadow on the table */}
       <ellipse cx="60" cy="78" rx="16" ry="3.6" fill="#000" opacity=".14" />
-      <g transform="translate(19 26.400) scale(.68)">
-      {/* The fork (left) and the knife (right), lying ready, pointing away from us */}
-      <path d="M27 86L30.4 76" stroke={PAL.steel} strokeWidth="4" />
-      <path d="M29 77L31.4 69.4M32 77.6L34.6 70.2M26.4 76.6L28.4 69" stroke={PAL.steel} strokeWidth="2" />
-      <path d="M93 86L90 75.6" stroke={PAL.steelDark} strokeWidth="4" />
-      <path d="M90.4 77L87.6 67.6Q90.6 66.8 92.4 71L93 77Z" fill={PAL.steel} stroke={PAL.steel} strokeWidth="1.4" />
+      <g transform="translate(60 78) scale(.52 .36) translate(-60 -77)">{couvert()}</g>
+      <g transform="translate(12.5 26.400) scale(.68)">
       {/* The glass at the back, on the left */}
       <path d="M12 50H26L24.2 72H13.8Z" fill={PAL.ice} opacity=".85" />
       <path d="M21.4 50H26L24.2 72H20.6Z" fill={PAL.sky} opacity=".55" />

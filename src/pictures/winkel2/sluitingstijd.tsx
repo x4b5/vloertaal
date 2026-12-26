@@ -1,6 +1,7 @@
+import { winkeldeur } from '../echt/drieentwintigste';
 import { Figure } from '../bust';
 import type { JSX } from 'react';
-import { Move, PAL, Shine } from '../kit';
+import { Move, PAL } from '../kit';
 import { Clock } from '../kitMeer';
 
 export default {
@@ -10,12 +11,7 @@ export default {
   'w.sluitingstijd': () => (
     <g strokeLinejoin="round">
       <ellipse cx="54" cy="107" rx="48" ry="4" fill="#000" opacity=".14" />
-      {/* The shop door: frame, glass, handle */}
-      <rect x="12" y="44" width="52" height="62" rx="2" fill={PAL.slate} />
-      <rect x="17" y="49" width="42" height="57" fill={PAL.ice} />
-      <rect x="47" y="49" width="12" height="57" fill={PAL.sky} opacity=".25" />
-      <rect x="50" y="72" width="4" height="16" rx="2" fill={PAL.steel} />
-      <Shine d="M21 54V74" width={2.6} opacity={0.7} />
+      {winkeldeur()}
       {/* The closed sign */}
       <Move kind="show" once>
         <path d="M28 64L37 56L46 64" fill="none" stroke={PAL.slateDark} strokeWidth="1.8" strokeLinecap="round" />

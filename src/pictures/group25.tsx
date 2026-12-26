@@ -1,3 +1,4 @@
+import { computermuis } from './echt/vierentwintigste';
 import { politieJas } from './echt/elfde';
 import { PolitiePet } from './echt/streng';
 import { VreemdeKop } from './leven/vreemde';
@@ -616,13 +617,7 @@ export default {
   // On the intro card the finger comes down on the button, then the click lines.
   'w.klikken': () => (
     <g>
-      <Ground cx={50} cy={96} rx={28} ry={4} />
-      <Shade color={PAL.steel} opacity={0.9} at={[80, 60, 14, 40]}>
-        <rect x="22" y="22" width="56" height="72" rx="26" fill={PAL.mist} />
-      </Shade>
-      <path d="M50 22V50M22 50H78" stroke={PAL.steel} strokeWidth="2" />
-      <path d="M48 22H46Q22 22 22 46V48H48Z" fill={PAL.sky} />
-      <rect x="47" y="30" width="6" height="12" rx="3" fill={PAL.slate} />
+      <g transform="translate(51 62) scale(.86) translate(-50 -58)">{computermuis()}</g>
       <Move kind="from" dx={8} dy={-18}>
         {/* The hand rests on the mouse, the index finger on the left button */}
         <HandRug x={60} y={91} rotate={-12} scale={1.12} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={50} />
