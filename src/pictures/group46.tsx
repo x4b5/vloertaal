@@ -1,3 +1,4 @@
+import { koffiepak } from './echt/twintigste';
 import { jaspand } from './echt/vijftiende';
 import { VreemdeKop } from './leven/vreemde';
 import { BustBody } from './bustBody';
@@ -51,20 +52,6 @@ function Tin({ x, y, w = 16, h = 22, color = PAL.red, shade = PAL.redShade }: { 
   );
 }
 
-/** A shelf board of a shop gondola seen from the front, with white price strips on its edge. */
-function ShelfBoard({ x, y, w, strips = 3 }: { x: number; y: number; w: number; strips?: number }) {
-  const gap = w / strips;
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height="9" rx="2" fill={PAL.steel} />
-      <rect x={x} y={y} width={w} height="3" rx="1.5" fill={PAL.line} />
-      {Array.from({ length: strips }, (_, i) => (
-        <rect key={i} x={r1(x + gap * i + gap / 2 - 7)} y={y + 3.4} width="14" height="4.6" rx="1.2" fill={PAL.white} />
-      ))}
-    </g>
-  );
-}
-
 /** A star-burst (an offer sign): `n` points round (cx, cy). */
 function Burst({ cx, cy, r, n = 12, fill }: { cx: number; cy: number; r: number; n?: number; fill: string }) {
   const points = Array.from({ length: n * 2 }, (_, i) => {
@@ -91,15 +78,7 @@ export default {
   // "de aanbieding": the special offer — a pack of coffee on a shelf edge, a big red star-burst on it.
   'w.aanbieding': () => (
     <g>
-      {/* The pack of coffee */}
-      <path d="M20 40L24 28H60L64 40Z" fill={PAL.cardDark} />
-      <Shade color="#4d2c17" opacity={1} at={[70, 64, 14, 40]}>
-        <rect x="20" y="38" width="44" height="50" rx="3" fill={PAL.brown} />
-      </Shade>
-      <rect x="20" y="52" width="44" height="22" fill={PAL.card} />
-      <ellipse cx="38" cy="63" rx="6" ry="8" fill={PAL.brown} transform="rotate(24 38 63)" />
-      <path d="M36 57Q41 63 39 70" fill="none" stroke={PAL.card} strokeWidth="1.8" strokeLinecap="round" />
-      <ShelfBoard x={10} y={88} w={100} />
+      {koffiepak()}
       {/* The offer sign */}
       <Burst cx={80} cy={43} r={29} fill={PAL.redShade} />
       <Burst cx={80} cy={40} r={29} fill={PAL.red} />

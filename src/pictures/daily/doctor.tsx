@@ -1,4 +1,4 @@
-import { Babybuik } from '../gedeeld';
+import { Zwangere } from '../leven/zwanger';
 import { pindaKlein } from '../echt/thuis';
 import { bloedbuis, stuwband, vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
@@ -11,7 +11,7 @@ import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
 import { BedBust, BedHead, Lap } from '../bed';
 import type { JSX } from 'react';
-import { Bust, Figure } from '../bust';
+import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN } from '../kit';
@@ -184,9 +184,9 @@ export default {
     <g>
       {/* Three times the same woman, further on each time */}
       <Ground cx={60} cy={108} rx={54} ry={4} />
-      <Figure who="amina" x={20} y={106} s={0.92} step={0.1} expr="pleased" near={[[-1, -57], [6, -52]]} far={[[0, -50], [5, -46]]}><Babybuik k={0.1} /></Figure>
-      <Figure who="amina" x={56} y={106} s={0.92} step={0.1} expr="pleased" near={[[2, -57], [12, -59.500]]} far={[[1, -50], [10, -44.500]]}><Babybuik k={0.52} /></Figure>
-      <Figure who="amina" x={93} y={106} s={0.92} step={0.1} expr="joy" near={[[3, -57], [15, -62]]} far={[[2, -50], [14, -43.5]]}><Babybuik /></Figure>
+      <Zwangere x={22} y={106} s={0.92} k={0.22} />
+      <Zwangere x={57} y={106} s={0.92} k={0.52} />
+      <Zwangere x={92} y={106} s={0.92} expr="joy" />
     </g>
   ),
 

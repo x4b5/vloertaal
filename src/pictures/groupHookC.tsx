@@ -1,3 +1,4 @@
+import { laadhal } from './echt/gebouwen';
 import { Pose } from './poses';
 import { veilig } from './echt/zesde';
 import { Telefoon } from './echt/vast';
@@ -67,20 +68,6 @@ function CallButton({ cx, cy, r, color, down = false }: { cx: number; cy: number
 /** A small house (as in group34), its base centred on (x, y): `s` = 1 is 42 wide. */
 const House = ({ x, y, s = 1 }: { x: number; y: number; s?: number }) => <Huis x={x} y={y} s={s * 0.88} muur={WIT} dak={PANNEN} deur={PAL.wood} />;
 
-/** A warehouse with a flat roof and a roller door, its base centred on (x, y). */
-function Warehouse({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.steelDark} opacity={0.5} at={[30, -20, 12, 40]}>
-        <rect x="-26" y="-40" width="52" height="40" rx="1.5" fill={PAL.steel} />
-      </Shade>
-      <rect x="-29" y="-44" width="58" height="6" rx="1.5" fill={PAL.slate} />
-      <rect x="-14" y="-24" width="28" height="24" fill={PAL.slateDark} />
-      <path d="M-14 -20H14M-14 -15H14M-14 -10H14M-14 -5H14" stroke={PAL.steelDark} strokeWidth="1.4" />
-    </g>
-  );
-}
-
 const pictures: Record<string, () => JSX.Element> = {
   // "onveilig": unsafe — a ladder against the wall whose feet stand on a cardboard box; Bram on it leans out
   // too far and loses his balance. Wobble lines and a red "!" badge say it.
@@ -136,9 +123,8 @@ const pictures: Record<string, () => JSX.Element> = {
   // at home: he stands in the door of his own house.
   'w.wegblijven': () => (
     <g>
-      <Ground cx={26} cy={56} rx={20} ry={2.5} />
-      <Warehouse x={26} y={56} s={0.66} />
-      <Clock cx={26} cy={22} r={8} hour={8} minute={0} />
+      <g transform="translate(-1 12) scale(.5)">{laadhal()}</g>
+      <Clock cx={26} cy={23} r={8} hour={8} minute={0} />
       <Ground cx={80} cy={106} rx={32} ry={4} />
       <House x={80} y={104} s={1.3} />
       <Figure who="bram" x={80} y={108} s={0.5} step={0.1} head={<Kop who="bram" expr="neutral" bare />} clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} />

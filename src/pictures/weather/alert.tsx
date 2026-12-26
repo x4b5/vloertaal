@@ -90,8 +90,8 @@ export default {
   // op"), and behind it, top right, the dark rain cloud the warning is about.
   'w.waarschuwing': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <RainCloud x={62} y={8} w={50} h={26} />
-      <g transform="translate(-2 30) scale(0.86)">
+      <RainCloud x={64} y={6} w={50} h={26} />
+      <g transform="translate(-4 33) scale(0.76)">
         <path d="M60 17L105 97H15Z" fill={PAL.yellowDark} stroke={PAL.yellowDark} strokeWidth="16" transform="translate(0 3.5)" />
         <path d="M60 17L105 97H15Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="16" />
         <path d="M60 17L105 97H15Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="9" />
