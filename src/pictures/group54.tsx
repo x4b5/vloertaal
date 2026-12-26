@@ -1,3 +1,4 @@
+import { lijmkamStil } from './echt/apparaten';
 import { middenplaat } from './echt/vakdingen';
 import { tegelkruis } from './echt/straat';
 import { vloertegel } from './echt/huisspul';
@@ -50,7 +51,8 @@ export default {
   'w.tegel': () => vloertegel(),
   'w.tegellijm': () => (
     <g>
-      <Ground cx={60} cy={104} rx={40} ry={4.5} />
+      <Ground cx={46} cy={104} rx={40} ry={4.5} />
+      <g transform="translate(-14 0)">
       <Shade color={PAL.cardDark} opacity={0.5} at={[98, 66, 20, 42]}>
         <path d="M30 30Q27 66 31 100Q60 105 89 100Q93 66 90 30Z" fill={PAL.card} />
       </Shade>
@@ -62,9 +64,9 @@ export default {
       <FrontTile x={44} y={50} w={15} h={15} face={12.5} />
       <path d="M64 53H76M64 60H73M45 71H75" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
       <Shine d="M35 40Q33.5 58 35.5 76" width={3} opacity={0.4} />
-      {/* The heap of glue */}
-      <path d="M78 106Q78 93 90 94Q95 85 101 94Q110 97 108 106Z" fill={PAL.line} />
-      <path d="M83 100Q84 96.5 90 97" fill="none" stroke={PAL.mist} strokeWidth="2.4" strokeLinecap="round" />
+      </g>
+      {/* The notched trowel with its ribs of glue */}
+      <g transform="translate(50 57) scale(.56)">{lijmkamStil()}</g>
     </g>
   ),
 

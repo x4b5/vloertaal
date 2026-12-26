@@ -12,39 +12,72 @@ function kist(p: Teken, r: Plek, [x, y, z]: number[], [l, b, h]: number[], hex: 
   p.p(vier(r(x, y, z + h), r(x + l, y, z + h), r(x + l, y + b, z + h), r(x, y + b, z + h)), tint(hex, 0.36));
 }
 
-/** Winter: a bare tree with snow on its boughs before a white field, while it snows. */
-export const winter = teken('winter', (p) => {
+/** What changes from season to season round the one tree. */
+interface Jaargetij { lucht: [string, string, string]; bos: string; verte: string; veld: [string, string]; voor: [string, string]; dak: [string, string]; blad?: string[] }
+const JAAR: Record<'lente' | 'zomer' | 'herfst' | 'winter', Jaargetij> = {
+  lente: { lucht: ['#8ec5ea', '#c9e4f4', '#eef7fb'], bos: '#9cc08a', verte: '#a9cf86', veld: ['#a6d073', '#7fb84f'], voor: ['#8cc45a', '#5f9a38'], dak: ['#b8644c', '#8f4634'], blad: ['#c77f98', '#e6a2b7', '#f3c3d1', '#ffe9ef'] },
+  zomer: { lucht: ['#4f9fd8', '#9fd0ee', '#e2f2fa'], bos: '#5f9560', verte: '#d9c878', veld: ['#ecd27c', '#c9a845'], voor: ['#6fae48', '#437f2b'], dak: ['#b8543c', '#8c3a28'], blad: ['#1f5a2a', '#34803a', '#56a04a', '#8cc562'] },
+  herfst: { lucht: ['#8da3b0', '#c5cfd2', '#eadfca'], bos: '#a8794a', verte: '#b39a6a', veld: ['#c2a56c', '#94774a'], voor: ['#9c8a4e', '#6f5c30'], dak: ['#a5523c', '#7c3a2a'], blad: ['#8f3d12', '#c95d14', '#ea8a24', '#f6bc3c'] },
+  winter: { lucht: ['#8fa9bd', '#c3d2dc', '#e8eef1'], bos: '#9fb2bf', verte: '#c4d1d9', veld: ['#ffffff', '#c3d3de'], voor: ['#ffffff', '#d3e0e8'], dak: ['#ffffff', '#d5e0e7'] },
+};
+/** One tree on one field, in the four seasons: in blossom, in full leaf, losing its leaves, bare in the snow. */
+const jaargetij = (soort: keyof typeof JAAR) => teken(soort, (p) => {
   const H = '#5f4636';
-  const lucht = 'M28 16H452Q466 16 466 30V446Q466 460 452 460H28Q14 460 14 446V30Q14 16 28 16Z';
+  const { lucht, bos, verte, veld, voor: gras, dak, blad } = JAAR[soort];
+  const sneeuw = soort === 'winter';
   let zaad = 5;
   const kans = () => (zaad = (zaad * 16807) % 2147483647) / 2147483647;
   const n = (v: number) => v.toFixed(1);
-  p.v(lucht, p.lin(0, 16, 0, 360, [0, '#8fa9bd'], [0.6, '#c3d2dc'], [1, '#e8eef1']), () => {
-    // Far away: the edge of the wood in the snowy air, a farm with a white roof
-    let bos = 'M10 340'; for (let x = 10; x <= 470; x += 12) bos += `L${x} ${n(292 + kans() * 22 + Math.sin(x / 50) * 8)}`; p.p(`${bos}V350H10Z`, '#9fb2bf').p('M10 326C120 312 300 320 470 308V360H10Z', '#c4d1d9');
-    p.p('M352 306H420V336H352Z', '#8a5648').p('M420 306L440 300V330L420 336Z', '#6d4238').p('M344 308L362 276H424L426 308Z', p.lin(0, 276, 0, 308, [0, '#ffffff'], [1, '#d5e0e7'])).p('M424 276L446 300L426 308Z', '#b9c9d4').p('M364 316H376V326H364ZM392 316H404V326H392Z', '#ffd98a');
-    p.p('M10 340C120 322 220 336 320 332S430 326 470 334V470H10Z', p.lin(0, 326, 0, 460, [0, '#f3f7f9'], [0.5, '#ffffff'], [1, '#c3d3de']));
-    p.p('M10 402C110 380 170 396 250 404S410 420 470 396V470H10Z', p.lin(0, 386, 0, 460, [0, '#ffffff'], [1, '#d3e0e8'])).l('M10 402C110 380 170 396 250 404S410 420 470 396', '#b2c5d2', 2, { o: 0.6 });
-    // Fence posts with a cap of snow
-    for (const [x, y, h] of [[52, 372, 44], [112, 364, 38], [384, 366, 38], [444, 374, 44]]) p.p(blok(x - 5, y - h, 10, h), p.lin(x - 5, 0, x + 5, 0, [0, '#8d6d54'], [1, '#4b372a'])).p(`M${x - 8} ${y - h + 3}Q${x} ${y - h - 11} ${x + 8} ${y - h + 3}Z`, '#ffffff');
+  p.v('M28 16H452Q466 16 466 30V446Q466 460 452 460H28Q14 460 14 446V30Q14 16 28 16Z', p.lin(0, 16, 0, 360, [0, lucht[0]], [0.6, lucht[1]], [1, lucht[2]]), () => {
+    if (soort === 'zomer') p.gloed(404, 74, 74, 74, '#fff3b0', 0.9).e(404, 74, 30, 30, p.rad(396, 66, 38, 38, [0, '#fffbe0'], [1, '#ffd23e']));
+    if (soort === 'lente' || soort === 'herfst') for (const [x, y, s] of [[92, 70, 1], [404, 92, 0.8]]) p.gloed(x, y, 58 * s, 17 * s, '#ffffff', 0.95).gloed(x + 20 * s, y - 12 * s, 30 * s, 16 * s, '#ffffff', 0.95);
+    // Far away: the edge of the wood, a farm
+    let rand = 'M10 340'; for (let x = 10; x <= 470; x += 12) rand += `L${x} ${n(292 + kans() * 22 + Math.sin(x / 50) * 8)}`; p.p(`${rand}V350H10Z`, bos).p('M10 326C120 312 300 320 470 308V360H10Z', verte);
+    p.p('M352 306H420V336H352Z', '#8a5648').p('M420 306L440 300V330L420 336Z', '#6d4238').p('M344 308L362 276H424L426 308Z', p.lin(0, 276, 0, 308, [0, dak[0]], [1, dak[1]])).p('M424 276L446 300L426 308Z', tint(dak[1], -0.12)).p('M364 316H376V326H364ZM392 316H404V326H392Z', sneeuw ? '#ffd98a' : '#dcecf4');
+    p.p('M10 340C120 322 220 336 320 332S430 326 470 334V470H10Z', p.lin(0, 326, 0, 460, [0, sneeuw ? '#f3f7f9' : veld[0]], [0.5, sneeuw ? '#ffffff' : veld[0]], [1, veld[1]]));
+    p.p('M10 402C110 380 170 396 250 404S410 420 470 396V470H10Z', p.lin(0, 386, 0, 460, [0, gras[0]], [1, gras[1]])).l('M10 402C110 380 170 396 250 404S410 420 470 396', sneeuw ? '#b2c5d2' : tint(gras[0], 0.35), 2, { o: 0.6 });
+    // Fence posts, in winter with a cap of snow
+    for (const [x, y, h] of [[52, 372, 44], [112, 364, 38], [384, 366, 38], [444, 374, 44]]) { p.p(blok(x - 5, y - h, 10, h), p.lin(x - 5, 0, x + 5, 0, [0, '#8d6d54'], [1, '#4b372a'])); if (sneeuw) p.p(`M${x - 8} ${y - h + 3}Q${x} ${y - h - 11} ${x + 8} ${y - h + 3}Z`, '#ffffff'); }
     p.l('M52 344Q82 346 112 340M52 358Q82 360 112 352M384 342Q414 348 444 346M384 354Q414 360 444 360', '#59656c', 1.8);
+    if (!sneeuw) { let g = ''; for (let i = 0; i < 90; i++) { const [x, y] = [18 + kans() * 446, 408 + kans() * 50]; g += `M${n(x)} ${n(y)}L${n(x + kans() * 6 - 3)} ${n(y - 7 - kans() * 7)}`; } p.l(g, tint(gras[1], -0.15), 1.8, { o: 0.6 }); }
   });
-  p.gloed(268, 418, 96, 12, '#6e8aa0', 0.5);
+  p.gloed(268, 418, blad ? 130 : 96, 12, sneeuw ? '#6e8aa0' : '#1f2a12', 0.5);
+  const toppen: [number, number, number][] = [];
   const tak = (x: number, y: number, a: number, l: number, w: number, diep: number): void => {
     const [bx, by] = [x + Math.cos(a) * l, y + Math.sin(a) * l];
     const [cx, cy] = [(x + bx) / 2 + (kans() - 0.5) * l * 0.25, (y + by) / 2 - l * 0.06];
     const lijn = `M${n(x)} ${n(y)}Q${n(cx)} ${n(cy)} ${n(bx)} ${n(by)}`;
     p.l(lijn, tint(H, -0.4), w).l(lijn, tint(H, 0.2), +n(w * 0.35), { t: `translate(${n(-w * 0.2)} 0)`, o: 0.7 });
-    if (diep > 0 && Math.abs(Math.cos(a)) > 0.32) p.l(lijn, '#ffffff', +n(Math.max(3.4, w * 0.5)), { t: `translate(0 ${n(-w * 0.45)})` });
+    if (sneeuw && diep > 0 && Math.abs(Math.cos(a)) > 0.32) p.l(lijn, '#ffffff', +n(Math.max(3.4, w * 0.5)), { t: `translate(0 ${n(-w * 0.45)})` });
+    if (diep > 1) toppen.push([bx, by, diep]);
     if (diep === 4) return;
     const m = diep < 2 ? 3 : 2;
     for (let i = 0; i < m; i++) tak(bx, by, a + (i - (m - 1) / 2) * 0.62 + (kans() - 0.5) * 0.3, l * (0.72 + kans() * 0.12), w * 0.62, diep + 1);
   };
   tak(240, 408, -Math.PI / 2, 108, 34, 0);
+  if (blad) {
+    // The crown: loose leaves round every twig, dark below and light where the sun is
+    const dicht = soort === 'herfst' ? 15 : 26;
+    const lagen = blad.map(() => '');
+    const los = (x: number, y: number, s: number): string => { const a = kans() * 6.3; const [c, d] = [Math.cos(a) * s, Math.sin(a) * s]; return `M${n(x - c)} ${n(y - d)}Q${n(x - d * 0.8)} ${n(y + c * 0.8)} ${n(x + c)} ${n(y + d)}Q${n(x + d * 0.8)} ${n(y - c * 0.8)} ${n(x - c)} ${n(y - d)}Z`; };
+    for (const [x, y] of toppen) for (let i = 0; i < dicht; i++) {
+      const [a, r] = [kans() * 6.3, Math.sqrt(kans()) * 33];
+      const [u, v] = [Math.max(24, Math.min(456, x + Math.cos(a) * r)), Math.max(28, y + Math.sin(a) * r * 0.86)];
+      const hoogte = (300 - v) / 260 + (240 - u) / 900 - Math.sin(a) * 0.25 + kans() * 0.5 - 0.2;
+      lagen[Math.max(0, Math.min(3, Math.floor(hoogte * 3.2)))] += los(u, v, 5.5 + kans() * 3.5);
+    }
+    lagen.forEach((d, i) => p.p(d, blad[i]));
+    let grond = ['', '']; const val = soort === 'zomer' ? 0 : soort === 'herfst' ? 80 : 34;
+    for (let i = 0; i < val; i++) { const [u, v] = [30 + kans() * 420, i % 9 === 0 ? 300 + kans() * 90 : 408 + kans() * 44]; grond = i % 2 ? [grond[0] + los(u, v, 6), grond[1]] : [grond[0], grond[1] + los(u, v, 6)]; }
+    if (val) p.p(grond[0], blad[1]).p(grond[1], blad[3]);
+  }
+  if (soort === 'lente') for (const [x, y, k, s] of [[64, 442, '#d8352a', 1], [92, 450, '#f2b632', 0.9], [118, 438, '#d8352a', 0.8], [368, 444, '#f2b632', 0.85], [396, 450, '#d8352a', 1], [424, 440, '#f2b632', 0.8]] as const) p.g(`translate(${x} ${y}) scale(${s})`, () => p.l('M0 4V-34', '#3f7a34', 4).p('M0 2C-14 -6 -16 -22 -14 -28C-6 -20 -1 -10 0 2ZM0 2C12 -4 16 -16 15 -24C7 -18 2 -10 0 2Z', '#5b9a42').p('M-11 -54L-5 -48L0 -58L5 -48L11 -54C15 -36 8 -30 0 -30S-15 -36 -11 -54Z', p.lin(-11, 0, 11, 0, [0, tint(k, 0.4)], [0.5, k], [1, tint(k, -0.3)])));
+  if (!sneeuw) return;
   p.p('M190 424C206 402 226 396 242 398S276 404 292 424C266 434 216 434 190 424Z', '#ffffff');
   // Snow: near flakes large and soft, far ones small
   for (let i = 0; i < 46; i++) { const [x, y, s] = [26 + (((i * 7) % 46) + kans()) * 9.3, 28 + (i + kans()) * 8.6, i % 7 === 0 ? 8.5 : i % 3 === 0 ? 5 : 3]; if (s > 8) p.gloed(x, y, s * 1.3, s * 1.3, '#ffffff', 1); else p.e(x, y, s, s, '#ffffff', { o: 0.92 }); }
 });
+export const [lente, zomer, herfst, winter] = [jaargetij('lente'), jaargetij('zomer'), jaargetij('herfst'), jaargetij('winter')];
 
 /** The page of a month: two weeks of work, a week without, two weeks of work again. */
 export const maandGat = teken('maand-gat', (p) => {

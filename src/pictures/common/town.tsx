@@ -3,7 +3,6 @@ import { Auto } from '../echt/voertuigen';
 import { sportspullen } from '../echt/veertiende';
 import { suikerpot } from '../echt/dertiende';
 import { waslijn } from '../echt/negende';
-import { Season } from '../echt/vijfde';
 import { wandelpad } from '../echt/figspul2';
 import { appelkist } from '../echt/dagding';
 import { Blad } from '../zitten';
@@ -27,7 +26,7 @@ import { Coin, House } from '../daily/parts';
 import { CalPage } from '../kitMeer';
 import { Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
-import { winter } from '../echt/achttiende';
+import { herfst, lente, winter, zomer } from '../echt/achttiende';
 import { Kruin } from '../echt/groen';
 import { koken } from '../echt/vuur';
 
@@ -81,19 +80,10 @@ export default {
   'w.soms': () => <Row on={[2, 9]} />,
   'w.vaak': () => <Row on={[0, 1, 2, 4, 5, 6, 7, 9, 10]} />,
 
-  // The four seasons: one tree, in blossom, in full leaf, losing its leaves, bare in the snow.
-  'w.lente': () => (
-    <Season ground={PAL.leaf} crown="#f2b8c6">
-      {[[52, 30], [70, 40], [36, 46], [84, 54], [60, 60]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="3.4" fill={PAL.white} />)}
-      {[[22, 100], [96, 100]].map(([x, y]) => <g key={x}><path d={`M${x} ${y}V${y - 12}`} stroke={PAL.greenShade} strokeWidth="3" /><path d={`M${x - 6} ${y - 22}L${x - 3} ${y - 18}L${x} ${y - 23}L${x + 3} ${y - 18}L${x + 6} ${y - 22}Q${x + 6} ${y - 11} ${x} ${y - 11}T${x - 6} ${y - 22}Z`} fill={PAL.red} /></g>)}
-    </Season>
-  ),
-  'w.zomer': () => <Season ground={PAL.leaf} crown="#3a8a45"><Zon x={98} y={24} r={10} /></Season>,
-  'w.herfst': () => (
-    <Season ground={PAL.cardShade} crown={PAL.orange}>
-      {[[24, 78, PAL.orange], [94, 82, PAL.red], [36, 98, PAL.yellow], [84, 101, PAL.orange], [18, 100, PAL.red], [104, 98, PAL.yellow]].map(([x, y, c]) => <path key={x as number} d={`M${x} ${(y as number) - 6}q7 4 0 12q-7 -8 0 -12Z`} fill={c as string} transform={`rotate(${(x as number) * 3} ${x} ${y})`} />)}
-    </Season>
-  ),
+  // The four seasons: one tree on one field, in blossom, in full leaf, losing its leaves, bare in the snow.
+  'w.lente': lente,
+  'w.zomer': zomer,
+  'w.herfst': herfst,
   'w.winter': winter,
   // "warm": the thermometer is high, the sun beside it.
   'w.warm': () => (

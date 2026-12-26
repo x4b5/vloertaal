@@ -16,7 +16,7 @@ import { House } from '../daily/parts';
 import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Oor, Uitsnede } from '../echt/gezicht';
-import { Verfplas } from '../echt/verf';
+import { Verfvlak } from '../echt/verf';
 import { Kop } from '../leven/kop';
 import { jurk } from '../echt/spullen';
 
@@ -219,10 +219,10 @@ export default {
   'w.dun': dun,
 
   // The colours: the same splash of paint as the other colours.
-  'w.wit': () => <Verfplas kleur="#ffffff" />,
-  'w.zwart': () => <Verfplas kleur="#1d2226" />,
-  'w.grijs': () => <Verfplas kleur={PAL.steel} />,
-  'w.bruin': () => <Verfplas kleur={PAL.brown} />,
+  'w.wit': () => <Verfvlak kleur="#ffffff" />,
+  'w.zwart': () => <Verfvlak kleur="#1d2226" />,
+  'w.grijs': () => <Verfvlak kleur={PAL.steel} />,
+  'w.bruin': () => <Verfvlak kleur={PAL.brown} />,
   // "de jurk": the dress. "het hemd": the shirt with a collar and buttons.
   'w.jurk': jurk,
   'w.hemd': () => overhemd(),

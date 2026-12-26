@@ -4,7 +4,7 @@ import { laadpaal, laadkabel } from './echt/negende';
 import { remschijf } from './echt/maten';
 import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
-import { Verfplas } from './echt/verf';
+import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -172,7 +172,7 @@ export default {
 
   // "oranje": orange — a splash of paint in hi-vis orange: the same splash as "rood", "blauw",
   // "geel" and "groen" (group45), only the colour differs.
-  'w.oranje': () => <Verfplas kleur={PAL.orange} />,
+  'w.oranje': () => <Verfvlak kleur={PAL.orange} />,
 
   // "morsen": to spill — a blue can lies on its side; its golden contents run out into a puddle
   // that spreads over the floor.

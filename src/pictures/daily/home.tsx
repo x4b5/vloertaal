@@ -1,3 +1,4 @@
+import { stroommeter } from '../echt/negentiende';
 import { Kop } from '../leven/kop';
 import { legekamer } from '../echt/figspul2';
 import { gasfornuis } from '../echt/slotronde';
@@ -20,18 +21,6 @@ const Flame = ({ x, y, s = 1, blue = false }: { x: number; y: number; s?: number
     <path d="M0 0C-5 -1 -4 -7 0 -11C5 -7 5 -1 0 0Z" fill={blue ? PAL.ice : PAL.yellowLight} />
   </g>
 );
-/** A wall clock-like meter dial with a needle. */
-function Meter({ x, y, r = 22, needle = 40 }: { x: number; y: number; r?: number; needle?: number }) {
-  return (
-    <g strokeLinecap="round">
-      <circle cx={x} cy={y} r={r} fill={PAL.steelDark} /><circle cx={x} cy={y} r={r * 0.84} fill={PAL.white} />
-      <path d={`M${x - r * 0.6} ${y + r * 0.2}A${r * 0.63} ${r * 0.63} 0 0 1 ${x - r * 0.2} ${y - r * 0.6}`} fill="none" stroke={PAL.ok} strokeWidth={r * 0.2} />
-      <path d={`M${x + r * 0.02} ${y - r * 0.63}A${r * 0.63} ${r * 0.63} 0 0 1 ${x + r * 0.46} ${y - r * 0.42}`} fill="none" stroke={PAL.yellow} strokeWidth={r * 0.2} />
-      <path d={`M${x + r * 0.58} ${y - r * 0.24}A${r * 0.63} ${r * 0.63} 0 0 1 ${x + r * 0.6} ${y + r * 0.2}`} fill="none" stroke={PAL.red} strokeWidth={r * 0.2} />
-      <path d={`M${x} ${y}V${y - r * 0.6}`} stroke={PAL.ink} strokeWidth={r * 0.13} transform={`rotate(${needle} ${x} ${y})`} /><circle cx={x} cy={y} r={r * 0.13} fill={PAL.ink} />
-    </g>
-  );
-}
 
 export default {
   // "het appartement": the flat — a block of flats with balconies, one flat lit in yellow.
@@ -157,11 +146,10 @@ export default {
 
   // "het verbruik": the usage (memory picture) — the meter in the cupboard with its needle, a bolt and a flame.
   'w.verbruik': () => (
-    <g strokeLinejoin="round">
-      <rect x="16" y="10" width="88" height="98" rx="5" fill={PAL.steelDark} /><rect x="16" y="8" width="88" height="97" rx="5" fill={PAL.mist} />
-      <Meter x={60} y={46} r={31} needle={62} />
-      <rect x="28" y="84" width="64" height="15" rx="2" fill={PAL.slate} /><path d="M41 84V99M54 84V99M67 84V99M80 84V99" stroke={PAL.steel} strokeWidth="1.6" />
-      <Bolt x={29} y={74} s={0.62} /><Flame x={91} y={82} s={0.7} />
+    <g>
+      {stroommeter()}
+      <Bolt x={104} y={36} s={0.9} />
+      <Flame x={104} y={92} s={0.9} />
     </g>
   ),
 
