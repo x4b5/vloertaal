@@ -218,6 +218,8 @@ export default {
   // On the intro card the newest message comes up from behind the keyboard.
   'w.appen': () => (
     <g>
+      <Hand pose="vel" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} />
+      <Hand pose="vel" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} mirror />
       <Telefoon x={34} y={8} w={52} h={88}>
         <Msg x={41} y={19} w={28} h={10} />
         <Msg x={51} y={35} w={28} h={10} sent />
@@ -227,8 +229,8 @@ export default {
         <rect x={40} y={68} width={40} height={20} rx="3" fill={PAL.mist} />
         <path d="M44 73H76M44 78H76M48 83H72" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="2.6 3.2" />
       </Telefoon>
-      <Hand pose="thumb" x={30} y={120} rotate={32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      <Hand pose="thumb" x={90} y={120} rotate={-32} scale={0.95} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
+      <Hand pose="velduim" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
+      <Hand pose="velduim" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
     </g>
   ),
 
@@ -519,10 +521,10 @@ export default {
   // smiles, proud; one star. (Without the thumb until 23 December 2026: in some cultures it is rude.)
   'w.compliment': () => (
     <g>
-      <Bust who="amina" x={95} y={128} scale={0.7} emotion="proud" tilt={-5} flip />
+      <Bust who="amina" x={99} y={128} scale={0.7} emotion="proud" tilt={-5} flip />
       {/* His thumb up between the two of them */}
-      <Bust who="henk" x={28} y={128} scale={0.7} expr="joy" talk
-        reach={[{ side: 'r', x: 60, y: 93, elbow: [57, 121], ownHand: <ThumbUp x={59.5} y={89} scale={0.42} rotate={-6} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
+      <Bust who="henk" x={24} y={128} scale={0.7} expr="joy" talk
+        reach={[{ side: 'r', x: 55, y: 95, elbow: [53, 121], ownHand: <ThumbUp x={54.5} y={91} scale={0.42} rotate={-6} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
       <Sparkle x={62} y={22} r={11} />
     </g>
   ),

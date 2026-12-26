@@ -245,7 +245,7 @@ export default {
         <circle cx="32" cy="52" r="6" fill={PAL.yellow} />
       </g>
       {/* The flat hand under the box, palm up (5 December 2026, pose "side"), the arm in from the left */}
-      <Hand pose="side" x={6} y={97} rotate={78} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
+      <Hand pose="palm" x={6} y={97} rotate={78} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
       </Move>
       <CurveArrow from={[56, 28]} to={[88, 58]} bend={-14} color={PAL.sky} width={6} head={11} />
       <Move kind="show">

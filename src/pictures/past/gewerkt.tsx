@@ -16,7 +16,7 @@ export default {
       <Box x={82} y={76} w={20} h={20} depth={7} tape={false} />
       <Box x={66} y={56} w={22} h={20} depth={7} tape={false} />
       {/* Bram, wiping his forehead */}
-      <Figure who="bram" x={34} y={104} s={0.98} step={0.15} expr="pleased" near={[[24, -83], [11, -94]]} />
+      <Figure who="bram" x={34} y={104} s={0.98} step={0.15} expr="pleased" near={[[23, -78], [8.4, -88.6]]} />
       {/* A sweat drop */}
       <path transform="translate(4 -9)" d="M14 22Q9.6 29 9.6 31.6A4.4 4.4 0 0 0 18.4 31.6Q18.4 29 14 22Z" fill={PAL.sky} />
     </g>

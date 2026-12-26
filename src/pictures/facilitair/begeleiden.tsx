@@ -23,7 +23,7 @@ export default {
         {/* The host (Bram), his hand out in front to show the way */}
         <Figure who="bram" x={69} y={104} s={1} step={0.8} clothes={[PAL.blue, PAL.blueShade, PAL.blue, PAL.blueShade, PAL.navy, PAL.navyShade]} near={[[17, -58], [28, -58]]} hand={false}>
           {/* His open hand, palm up: "this way" (pose "side") */}
-          <Hand pose="side" x={27.4} y={-57.6} rotate={84} scale={0.27} skin={SKIN.bram} mirror />
+          <Hand pose="palm" x={27.4} y={-57.6} rotate={84} scale={0.27} skin={SKIN.bram} mirror />
         </Figure>
       </Move>
     </g>

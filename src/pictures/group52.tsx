@@ -147,9 +147,9 @@ export default {
   'w.geven': () => (
     <g>
       {/* Two flat hands seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="side" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
+      <Hand pose="palm" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <Move kind="from" dx={-22} once>
-        <Hand pose="side" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
+        <Hand pose="palm" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
         <Box x={24} y={40} w={24} h={21} depth={8} />
       </Move>
       <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />

@@ -116,7 +116,7 @@ export default {
       {belTouw()}
       
       <Move kind="from" dy={-18}>
-        <Hand pose="hold" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        <Hand pose="fist" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       <Move kind="show">
         <Motion x={58} y={42} dir={180} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />

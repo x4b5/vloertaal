@@ -192,7 +192,7 @@ export default {
   'w.wisselgeld': () => (
     <g>
       {/* The palm flat and up, so the coins lie on it */}
-      <Hand pose="side" x={112} y={106} rotate={-80} scale={1.35} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="palm" x={112} y={106} rotate={-80} scale={1.35} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       <Munt x={62} y={81} r={8.4} />
       <Munt x={79} y={80} r={8.4} />
       <Munt x={70} y={72} r={8.4} />

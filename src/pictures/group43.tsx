@@ -3,7 +3,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from './bust';
 import { Arrow } from './kitMeer';
 import { Sparkle, Ground, Move, PAL, r1, type Pt } from './kit';
-import { Pose, PoseFrame, poseParts } from './poses';
+import { PoseFrame, poseParts } from './poses';
 import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';
 import { tillift } from './echt/heffen';
@@ -70,47 +70,31 @@ const SIT_S = 1.15;
 const FOOT: Pt = [67, 99.4];
 /** Picture units to the posed figure's units (hip at 0, 0). */
 const toFig = (hip: Pt, p: Pt): Pt => [r1((p[0] - hip[0]) / SIT_S), r1((p[1] - hip[1]) / SIT_S)];
-/** Henk sitting on the seat: the thighs level, the shins straight down, the hands on the thighs. */
-const SIT_HIP: Pt = [43.4, 77.2];
-const SIT_KNEE: Pt = [67, 77.2];
-/** Henk getting up: the hips off the seat, the knees ahead of the feet, the body forward, the hands on the knees. */
-const RISE_SHIN = 16;
-const RISE_THIGH = 48;
-const RISE_LEAN = 27;
+/** Getting up: the hips off the seat, the knees ahead of the feet, the body forward, the hands on the knees. Sitting down: lower, the hips back. */
+const OP: Stand = [16, 48, 27];
+const NEER: Stand = [12, 24, 32];
 const rad = (d: number) => (d * Math.PI) / 180;
-const RISE_KNEE: Pt = [FOOT[0] + 22.2 * Math.sin(rad(RISE_SHIN)), FOOT[1] - 22.2 * Math.cos(rad(RISE_SHIN))];
-const RISE_HIP: Pt = [RISE_KNEE[0] - 24 * Math.cos(rad(RISE_THIGH)), RISE_KNEE[1] - 24 * Math.sin(rad(RISE_THIGH))];
+/** Shin, thigh and body, in degrees: 0 is seated upright. */
+type Stand = [shin: number, thigh: number, lean: number];
 
-/** Henk sitting down on the chair. */
-function Sitting() {
-  const h = SIT_HIP;
-  return (
-    <Pose who="henk" x={h[0]} y={h[1]} s={SIT_S} expr="pleased" thighFront
-      near={[toFig(h, SIT_KNEE), toFig(h, FOOT)]}
-      far={[toFig(h, [SIT_KNEE[0] - 2, SIT_KNEE[1] + 0.6]), toFig(h, [FOOT[0] - 2.4, FOOT[1]])]}
-      nearArm={[[11.6, -12.6], [17.4, -6.2]]}
-      farArm={[[-3, -14], [10, -7.6]]}
-    />
-  );
-}
-
-/** Henk getting up from the chair: drawn in the rising pose, with the chain that brings him up from the seat. */
-function Rising() {
-  const h = RISE_HIP;
+/** Henk between sitting and standing, drawn in pose `op`, with the chain that brings him there from pose `van`. */
+function Rising({ op: [S, T, L], van, once }: { op: Stand; van: Stand; once?: boolean }) {
+  const RISE_KNEE: Pt = [FOOT[0] + 22.2 * Math.sin(rad(S)), FOOT[1] - 22.2 * Math.cos(rad(S))];
+  const h: Pt = [RISE_KNEE[0] - 24 * Math.cos(rad(T)), RISE_KNEE[1] - 24 * Math.sin(rad(T))];
   const k = toFig(h, RISE_KNEE);
   const f = toFig(h, FOOT);
   const hand = toFig(h, [RISE_KNEE[0] - 1.4, RISE_KNEE[1] - 6.8]);
   const p = poseParts({
-    who: 'henk', x: h[0], y: h[1], s: SIT_S, lean: RISE_LEAN, expr: 'neutral', gaze: [1, 0.4],
+    who: 'henk', x: h[0], y: h[1], s: SIT_S, lean: L, expr: 'neutral', gaze: [1, 0.4],
     near: [k, f],
     far: [[k[0] - 1.8, k[1] + 0.6], [f[0] - 2.1, f[1]]],
     nearArm: [toFig(h, [RISE_KNEE[0] - 12, RISE_KNEE[1] - 16]), hand],
     farArm: [toFig(h, [RISE_KNEE[0] - 15, RISE_KNEE[1] - 14]), [hand[0] - 2, hand[1] + 1]],
   });
-  // Seated, the shin is straight up, the thigh level and the body upright: each turns back from that.
-  const shin = (c: ReactNode) => <Move kind="turn" turn={-RISE_SHIN} at={f}>{c}</Move>;
-  const thigh = (c: ReactNode) => shin(<Move kind="turn" turn={RISE_SHIN - RISE_THIGH} at={k}>{c}</Move>);
-  const body = (c: ReactNode) => thigh(<Move kind="turn" turn={RISE_THIGH - RISE_LEAN} at={[0, 0]}>{c}</Move>);
+  const [ds, dt, dl] = [van[0] - S, van[1] - T, van[2] - L];
+  const shin = (c: ReactNode) => <Move kind="turn" once={once} turn={ds} at={f}>{c}</Move>;
+  const thigh = (c: ReactNode) => shin(<Move kind="turn" once={once} turn={dt - ds} at={k}>{c}</Move>);
+  const body = (c: ReactNode) => thigh(<Move kind="turn" once={once} turn={dl - dt} at={[0, 0]}>{c}</Move>);
   return (
     <PoseFrame x={h[0]} y={h[1]} s={SIT_S}>
       {body(p.farArm)}
@@ -199,7 +183,7 @@ export default {
     <g>
       <Ground cx={54} cy={106} rx={42} ry={3.6} />
       <Chair />
-      <Rising />
+      <Rising op={OP} van={[0, 0, 0]} />
       <Arrow from={[104, 94]} to={[104, 22]} color={PAL.leafShade} width={9} head={14} />
     </g>
   ),
@@ -210,9 +194,7 @@ export default {
     <g>
       <Ground cx={54} cy={106} rx={42} ry={3.6} />
       <Chair />
-      <Move kind="from" dy={-18} once>
-        <Sitting />
-      </Move>
+      <Rising op={NEER} van={[4, 76, 8]} once />
       <Arrow from={[104, 22]} to={[104, 94]} color={PAL.orange} width={9} head={14} />
     </g>
   ),

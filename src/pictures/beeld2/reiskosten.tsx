@@ -28,7 +28,7 @@ export default {
         </g>
       </g>
       <CurveArrow from={[78, 26]} to={[96, 62]} bend={-16} color={PAL.green} width={5} head={9} />
-      <Hand pose="side" x={114} y={114} rotate={-72} scale={1} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      <Hand pose="palm" x={114} y={114} rotate={-72} scale={1} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
       <Coin cx={86} cy={80} r={12} />
     </g>
   ),

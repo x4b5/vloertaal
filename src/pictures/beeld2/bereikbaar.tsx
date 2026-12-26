@@ -33,8 +33,8 @@ export default {
   // bars ("bereik") and the green call button: you can call her now.
   'w.bereikbaar': () => (
     <g>
-      <Bust who="amina" x={36} y={126} scale={0.7} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 82, y: 92, rotate: 8, scale: 0.7, elbow: [92, 128], hold: (
-        <g transform="rotate(8 86 48) translate(87 82) scale(.68) translate(-87 -82)">
+      <Bust who="amina" x={36} y={126} scale={0.7} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 76, y: 97, rotate: 6, scale: 0.62, elbow: [84, 123], hold: (
+        <g transform="translate(-6 7) rotate(6 86 48) translate(87 82) scale(.68) translate(-87 -82)">
           <rect x={66} y={8} width={42} height={76} rx="5" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={66} y={8} width={42} height={76} rx="5" fill={PAL.slate} />
           <rect x={69.5} y={14} width={35} height={64} rx="3" fill="#e3f5ff" />

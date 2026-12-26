@@ -22,7 +22,7 @@ export default {
   'w.lichtwerk': () => (
     <g>
       {/* The light box lies on her hand; her arm from the shoulder lifts it with ease (6 December 2026) */}
-      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'side', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], move: { kind: 'turn', turn: 24 }, over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
+      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], move: { kind: 'turn', turn: 24 }, over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
       <Move kind="show">
       <Motion x={93} y={39} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
       </Move>

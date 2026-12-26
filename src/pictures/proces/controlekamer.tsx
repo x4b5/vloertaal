@@ -40,6 +40,8 @@ export default {
           <circle cx="60" cy="26" r="2.6" fill={PAL.leaf} />
         </g>
       ))}
+      {/* Each screen on its stand on the desk */}
+      <path d="M23 47H29L30 60H22ZM91 47H97L98 60H90ZM56 47H64V60H56Z" fill={PAL.slateDark} />
       {/* The long desk: top, front edge, legs */}
       <path d="M6 66L12 58H114L108 66Z" fill={PAL.card} />
       <rect x="6" y="66" width="102" height="7" rx="1.5" fill={PAL.cardShade} />
@@ -48,7 +50,8 @@ export default {
       <rect x="99" y="73" width="5" height="31" fill={PAL.slate} />
       <Shine d="M16 61H40" color={PAL.white} width={2.4} opacity={0.5} />
       {/* A keyboard on the desk */}
-      <path d="M40 65.4L41.5 60.4H78.5L80 65.4Z" fill={PAL.mist} />
+      <path d="M31 66L33.500 59.200H86.500L89 66V67.600H31Z" fill={PAL.slateDark} />
+      <path d="M35.500 61.400H84.500M34.600 63.800H85.400" stroke={PAL.mist} strokeWidth="1.500" strokeDasharray="2 1.200" strokeLinecap="butt" />
       {operator()}
     </g>
   ),

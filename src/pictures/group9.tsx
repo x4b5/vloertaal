@@ -359,17 +359,24 @@ export default {
   // "de gast": the guest — Amina sits at a laid restaurant table, plate and glass in front of her
   'w.gast': () => (
     <g>
-      <Bust who="amina" x={60} y={100} scale={0.62} expr="joy" />
+      <Bust who="amina" x={58} y={96} scale={0.62} expr="joy" bold reach={[
+        { side: 'l', mirror: true, pose: 'hold', x: 30, y: 82, rotate: 14, scale: 0.4, elbow: [26, 99], keep: true, hold: (
+          <path d="M32.500 74L34.400 58M31.800 50.500L32.200 56Q34.400 60 37 56.600L37.600 51.200M34.700 51V58" fill="none" stroke={PAL.steelDark} strokeWidth="1.500" strokeLinecap="round" />
+        ) },
+        { side: 'r', pose: 'hold', x: 86, y: 82, rotate: -14, scale: 0.4, elbow: [90, 99], keep: true, hold: (
+          <path d="M83.500 74L82 62L80.400 50Q78.200 56 79.600 62.500L81.500 62.300" fill={PAL.steel} stroke={PAL.steelDark} strokeWidth="1.100" strokeLinejoin="round" />
+        ) },
+      ]} />
       {/* Table with a cloth */}
       {tafelkleed()}
       <Plate cx={58} cy={82} rx={20} food />
-      {/* Fork and knife */}
-      {/* Fork and knife flat on the cloth, beside the plate */}
-      <path d="M24 86L31 80M28.6 78.4L31.6 81.4M30.8 77.2L33.6 80.2M85 79L91 86" fill="none" stroke={PAL.steelDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* Glass */}
+      <g transform="translate(3 4)">
       <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
       <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />
-      <path d="M100 68V80M94 81H106" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
+      <path d="M100 68V79.500" stroke={PAL.ice} strokeWidth="1.800" />
+      <ellipse cx="100" cy="80" rx="5.600" ry="1.500" fill={PAL.ice} />
+      </g>
     </g>
   ),
 

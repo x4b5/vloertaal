@@ -321,7 +321,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Bucket x={38} y={104} s={1} />
       <g transform="translate(-29 -35) scale(1.3)">
         {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
-        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'side', x: 103, y: 100.500, rotate: -62, scale: 0.42, elbow: [109, 121] }]} />
+        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'side', x: 101, y: 98, rotate: -78, scale: 0.46, elbow: [109, 119] }]} />
       </g>
     </g>
   ),
@@ -511,7 +511,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="from" dx={14}>
         <Move kind="then" dx={-14}>
           {/* The right hand, palm up, from the right */}
-          <Hand pose="side" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+          <Hand pose="palm" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
         </Move>
       </Move>
       {/* Foam between the hands */}

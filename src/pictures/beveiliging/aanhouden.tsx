@@ -19,7 +19,7 @@ export default {
         {/* The person he holds: a stranger, not one of the cast */}
         <StrangerBust x={34} y={124} scale={0.58} emotion="worried" trui={JAS} />
         {/* Henk, the guard: his arm from his own shoulder, bent at the elbow, his hand round the person's upper arm */}
-        <Bust who="henk" x={89} y={123} scale={0.58} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 65, y: 113, rotate: -72, scale: 0.42, elbow: [77, 125], move: { kind: 'from', dx: 16, once: true } }]} />
+        <Bust who="henk" x={89} y={123} scale={0.58} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 64, y: 113, rotate: -78, scale: 0.52, elbow: [77, 124], move: { kind: 'from', dx: 16, once: true } }]} />
         <PolitiePet x={89} y={123} scale={0.58} links />
       </g>
     );

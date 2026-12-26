@@ -38,7 +38,7 @@ export default {
   'w.vrijwilligerswerk': () => (
     <g strokeLinejoin="round">
       <Bust who="jada" x={42} y={124} scale={0.82} expr="pleased" bold wear={TABARD} reach={[
-        { side: 'r', pose: 'side', x: 74, y: 90, rotate: 90, mirror: true, scale: 0.52, elbow: [77, 118], over: <FoodBox x={68} y={70} /> },
+        { side: 'r', pose: 'palm', x: 74, y: 90, rotate: 90, mirror: true, scale: 0.52, elbow: [77, 118], over: <FoodBox x={68} y={70} /> },
       ]} />
     </g>
   ),

@@ -85,8 +85,8 @@ export default {
   'w.verhuurder': () => (
     <g transform="translate(60 118) scale(.9) translate(-60 -118)">
       <Bust who="henk" x={60} y={118} scale={0.76} expr="neutral" bold reach={[
-        { side: 'l', pose: 'side', x: 22, y: 90, rotate: -62, scale: 0.54, elbow: [33, 111] },
-        { side: 'r', pose: 'side', x: 98, y: 90, rotate: 62, mirror: true, scale: 0.54, elbow: [87, 111] },
+        { side: 'l', pose: 'palm', x: 22, y: 90, rotate: -62, scale: 0.54, elbow: [33, 111] },
+        { side: 'r', pose: 'palm', x: 98, y: 90, rotate: 62, mirror: true, scale: 0.54, elbow: [87, 111] },
       ]} />
       <House x={18} y={82} w={34} />
       <Coin x={100} y={73} r={8} /><Coin x={92} y={60} r={8} /><Coin x={105} y={56} r={8} />

@@ -23,7 +23,7 @@ export default {
       <rect x="0" y="83" width="120" height="3" fill={PAL.paperShade} />
       <Shine d="M8 79.6H40" width={1.6} opacity={1} />
       {/* The receptionist's flat hand, from the right, palm up, ready to take it */}
-      <Hand pose="side" x={119} y={70} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
+      <Hand pose="palm" x={119} y={70} rotate={-90} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

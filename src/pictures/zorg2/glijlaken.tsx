@@ -32,14 +32,14 @@ export default {
           {/* The slide sheet: a shiny blue double layer on the mattress, its near edge rolled */}
           {glijdoek()}
           {/* The client, lying on his back on it */}
-          <Pose who="henk" x={66} y={60} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]} bare
+          <Pose who="henk" x={66} y={63} s={0.98} lean={-90} expr="neutral" gaze={[0, -1]} bare
             clothes={[...PYJAMA, ...PYJAMA, ...PYJAMA]}
             near={[[20.6, 0.4], [40, 0.6]]} far={[[20.6, -0.6], [40, -0.4]]}
             nearFoot={-80} farFoot={-80}
             nearArm={[[-14, -3], [-2, -1.6]]} farArm={[[-15, -4], [-3, -2.6]]}
           />
           {/* The blanket over his legs */}
-          {beendeken()}
+          <g transform="translate(0 2.600)">{beendeken()}</g>
           {/* The carer's hands round the rolled edge (pose "rug": their backs towards us) */}
           <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />
           <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />

@@ -97,7 +97,7 @@ export default {
   'w.makkelijk': () => (
     <g>
       {/* One arm from the shoulder, the elbow low and bent, the box light on the flat hand */}
-      <Bust who="jada" x={42} y={122} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 80, y: 82, rotate: 74, mirror: true, scale: 0.6, elbow: [73, 109],
+      <Bust who="jada" x={42} y={122} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'palm', x: 80, y: 82, rotate: 74, mirror: true, scale: 0.6, elbow: [73, 109],
         hold: <Box x={76} y={48} w={30} h={25} depth={9} />, keep: true }]} />
       <Motion x={94} y={34} dir={-90} spread={60} n={3} len={6} gap={2} />
     </g>

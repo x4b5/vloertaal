@@ -2,40 +2,30 @@ import type { JSX } from 'react';
 import { Box, PAL, Shine } from '../kit';
 import { Bust } from '../bust';
 
-/** A purple school backpack (the colour of the straps of "de leerling") hanging from one shoulder:
- *  the strap over the shoulder, the bag at her side with its zip and front pocket. */
+/** A purple school backpack (the colour of the straps of "de leerling") on her back: the bag behind her shoulders, its top loop. */
 function Backpack() {
   return (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M27 86Q20 87 16 94" fill="none" stroke={PAL.purpleShade} strokeWidth="5" />
-      <path d="M4 108V98Q4 90 16 90Q28 90 28 98V112H4Z" fill={PAL.purple} />
-      <path d="M22.6 91.2Q28 93.6 28 98V112H23.4Q24.4 100 22.6 91.2Z" fill={PAL.purpleShade} />
-      <path d="M7 98Q8 93.4 16 93.2Q24 93.4 25 98" fill="none" stroke={PAL.purpleShade} strokeWidth="1.6" />
-      <rect x="7.6" y="101" width="15" height="11" rx="1.6" fill={PAL.purpleShade} />
-      <Shine d="M7 97Q8 93 12.6 92" color={PAL.purpleLight} width={2.6} opacity={0.8} />
+      <path d="M28 120V88Q28 73 42 72H70Q84 73 84 88V120Z" fill={PAL.purple} />
+      <path d="M31.500 104V88Q32 76 43 75.200H69Q80 76 80.500 88V104" fill="none" stroke={PAL.purpleShade} strokeWidth="1.600" />
+      <Shine d="M33.500 85Q35 79 41 78" color={PAL.purpleLight} width={2.4} opacity={0.8} />
     </g>
   );
 }
+/** Its straps over both shoulders. */
+const banden = <path d="M42 89.500Q40 95 40.500 106M69.500 89.500Q72 95 71.500 106" fill="none" stroke={PAL.purpleShade} strokeWidth="5" />;
 
 export default {
   // "de bijbaan": the side job (a small job next to school) — Jada, the learner (the green badge with the
-  // mortarboard of "de stage", her school backpack on one shoulder), carries a box at work: next to
+  // mortarboard of "de stage", her school backpack on her back), carries a box in both hands at work: next to
   // school she works a few hours. A memory picture ('hook').
   'w.bijbaan': () => (
     <g>
-      <Bust
-        who="jada"
-        x={44}
-        y={120}
-        scale={0.7}
-        expr="pleased"
-        bold
-        reach={[{ side: 'r', pose: 'side', x: 78, y: 90, rotate: 74, mirror: true, scale: 0.56, elbow: [70, 113],
-          hold: <Box x={72} y={56} w={32} h={26} depth={10} />, keep: true }]}
-      />
-      <g transform="translate(0 6)">
-        <Backpack />
-      </g>
+      <Backpack />
+      <Bust who="jada" x={56} y={118} scale={0.74} expr="pleased" bold reach={[
+        { side: 'l', pose: 'rand', mirror: true, x: 33, y: 120, rotate: 10, scale: 0.56, elbow: [25, 131], under: banden, hold: <Box x={34} y={99} w={36} h={20} depth={10} /> },
+        { side: 'r', pose: 'rand', x: 80.500, y: 118, rotate: -10, scale: 0.56, elbow: [89, 131] },
+      ]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

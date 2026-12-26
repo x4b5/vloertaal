@@ -319,7 +319,7 @@ export default {
   'w.geldterug': () => (
     <g>
       {/* The flat hand seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      <Hand pose="palm" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
       <Biljet cx={44} cy={78} w={54} rot={-8} kleur="blauw" />
