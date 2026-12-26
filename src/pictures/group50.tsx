@@ -484,11 +484,9 @@ export default {
       <rect x="68" y="98" width="30" height="6" rx="3" fill={PAL.steel} />
       <rect x="58" y="26" width="52" height="52" rx="6" fill={PAL.slate} />
       <rect x="63" y="31" width="42" height="40" rx="3" fill={TINT} />
-      <path d="M70 62L80 44L90 58L98 40" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      <circle cx="70" cy="62" r="4" fill={PAL.navy} />
-      <circle cx="80" cy="44" r="4" fill={PAL.orange} />
-      <circle cx="90" cy="58" r="4" fill={PAL.orange} />
-      <circle cx="98" cy="40" r="4" fill={PAL.red} />
+      {/* The week: a column for each day, a block for each job */}
+      <path d="M71.4 32V70M79.8 32V70M88.2 32V70M96.6 32V70M64 38H104" stroke={PAL.line} strokeWidth=".9" />
+      {([[64.5, 41, 14.2, 'sky'], [72.9, 50, 14.2, 'orange'], [89.7, 41, 14.2, 'leaf'], [64.5, 59, 5.8, 'red'], [81.3, 59, 14.2, 'sky'], [98.1, 59, 5.8, 'orange']] as const).map(([x, y, w, k]) => <rect key={x + y} x={x} y={y} width={w} height="7" rx="1.4" fill={PAL[k]} />)}
     </g>
   ),
 

@@ -40,7 +40,7 @@ export default {
       <path d="M8 46Q4 34 16 32Q18 20 30 24Q40 18 46 28Q54 30 50 38Q48 46 38 46Z" fill={PAL.steel} opacity=".85" /><path d="M10 58Q18 52 26 58M6 70Q14 64 22 70" stroke={PAL.steel} strokeWidth="4" fill="none" />
       <g transform="translate(22 14) scale(0.79)">{openHuis()}</g>
       <rect x="33" y="66" width="7" height="40" rx="1" fill={PAL.green} /><circle cx="43" cy="86" r="2" fill={PAL.brass} />
-      <Bust who="amina" x={76} y={106} scale={0.68} expr="neutral" bold />
+      <Bust who="amina" x={70} y={105} scale={0.5} expr="neutral" bold />
     </g>
   ),
 

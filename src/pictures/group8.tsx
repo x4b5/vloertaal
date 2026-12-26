@@ -528,7 +528,7 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.handenwassen': () => (
     <g>
       <Tap x={64} y={22} s={1} />
-      <Stream x={68} y0={24} y1={50} w={7} />
+      <Stream x={68} y0={24} y1={64} w={7} />
       <Move kind="from" dx={14}>
         <Move kind="then" dx={-14}>
           {/* The right hand, palm up, from the right */}

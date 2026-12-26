@@ -148,7 +148,7 @@ export const uitslag = teken('uitslag', (p) => {
 /** A bump on the forehead: raised skin, red and a little blue at its edge. */
 export const buil = teken('buil', (p) => {
   p.gloed(276, 182, 46, 36, '#a8436a', 0.6);
-  p.e(276, 178, 27, 21, p.rad(268, 168, 34, 28, [0, '#f8cdb8'], [0.5, '#eba08c'], [0.85, '#cf6a5c'], [1, '#b0566a', 0.6]));
+  p.e(276, 178, 27, 21, p.rad(268, 168, 34, 28, [0, '#fbd9c4'], [0.55, '#f0b79e'], [0.85, '#d9806c'], [1, '#c4706c', 0]));
   p.l('M256 190C264 202 288 202 297 188', '#8a3350', 3.4, { o: 0.6 }).l('M262 170C266 163 272 161 278 161', '#ffffff', 3, { o: 0.4 });
 });
 /** A grape that shoots out. */

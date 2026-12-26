@@ -241,7 +241,7 @@ export default {
   // lines at his hand. His silhouette has a rim in PAL.steel (the figure drawn once more under itself
   // with a stroke), for the dark card. Before, a grey coat with a hand: no person, no deed.
   'w.dief': () => {
-    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left trui={JAS} emotion="serious" near={[[20, -57], [27.8, -48]]} far={[[-8, -58], [-6, -46]]} />;
+    const thief = <Figure who="stranger" x={79} y={105} s={0.98} step={0.35} left trui={JAS} emotion="serious" near={[[17, -55], [28, -57]]} far={[[-8, -58], [-6, -46]]} />;
     return (
       <g strokeLinecap="round" strokeLinejoin="round">
         <Ground cx={60} cy={105} rx={52} ry={4} />
@@ -253,13 +253,11 @@ export default {
         {/* The handbag on it, open at the top, its handles */}
         {tasAchter()}
         {/* The wallet, coming out of the bag in his hand */}
-        <g transform="translate(3 11) rotate(-14 46 44)">
-          <rect x="36" y="36" width="22" height="15" rx="2" fill={PAL.cardDark} />
-          <rect x="36" y="36" width="22" height="5" rx="1.5" fill={PAL.brown} />
-          <circle cx="54" cy="44" r="1.8" fill={PAL.brass} />
+        <g transform="translate(-1 8) rotate(-38 46 44)">
+          <rect x="35" y="34" width="21" height="15" rx="2" fill={PAL.cardDark} />
+          <rect x="35" y="34" width="21" height="5" rx="1.5" fill={PAL.brown} />
         </g>
         {tasVoor()}
-        <g stroke={PAL.steelDark} strokeWidth="1.2">{thief}</g>
         {thief}
         <Motion x={44} y={34} dir={-110} spread={60} n={3} len={8} gap={6} color={PAL.line} width={3} />
       </g>

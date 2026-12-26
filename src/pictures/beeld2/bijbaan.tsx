@@ -17,18 +17,6 @@ function Backpack() {
   );
 }
 
-/** The learner badge of "de stage": a white mortarboard on green, on her chest. */
-function LearnerBadge({ x, y }: { x: number; y: number }) {
-  return (
-    <g>
-      <rect x={x} y={y + 1.5} width="15" height="11" rx="1.4" fill={PAL.okShade} />
-      <rect x={x} y={y} width="15" height="11" rx="1.4" fill={PAL.ok} />
-      <path d={`M${x + 2} ${y + 4.6}L${x + 7.5} ${y + 2}L${x + 13} ${y + 4.6}L${x + 7.5} ${y + 7.2}Z`} fill={PAL.white} />
-      <path d={`M${x + 4.6} ${y + 6}V${y + 8.6}Q${x + 7.5} ${y + 10} ${x + 10.4} ${y + 8.6}V${y + 6}`} fill={PAL.white} />
-    </g>
-  );
-}
-
 export default {
   // "de bijbaan": the side job (a small job next to school) — Jada, the learner (the green badge with the
   // mortarboard of "de stage", her school backpack on one shoulder), carries a box at work: next to
@@ -48,7 +36,6 @@ export default {
       <g transform="translate(0 6)">
         <Backpack />
       </g>
-      <LearnerBadge x={28} y={95} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

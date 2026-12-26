@@ -15,7 +15,7 @@ export default {
       </g>
       {/* The bench: top, front with doors */}
       {labBank()}
-      {microscoop()}
+      <g transform="translate(9 23.5) scale(.68)">{microscoop()}</g>
       {labPotjes()}
     </g>
   ),

@@ -122,7 +122,7 @@ export default {
         {/* The sling: a cloth round her neck, her forearm level in it, the hand out at the end */}
         {mitellaBand()}
         <path d={limb([24, 119], [86, 114], 15, 11)} fill={SKIN.jada[0]} />
-        <Hand pose="fist" x={84} y={114} rotate={86} scale={0.5} skin={SKIN.jada} mirror />
+        <Hand pose="fist" x={86} y={114} rotate={80} scale={0.62} skin={SKIN.jada} mirror />
         {mitella()}
       </InBust>
     </g>

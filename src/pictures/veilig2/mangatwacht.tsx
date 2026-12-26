@@ -1,7 +1,7 @@
 import { putladder } from '../echt/figspul4';
 import type { JSX } from 'react';
-import { PAL } from '../kit';
-import { Bust } from '../bust';
+import { Ground, PAL } from '../kit';
+import { Figure } from '../bust';
 
 export default {
   // "de mangatwacht": the hole watch — Bram in his orange hi-vis vest stands next to an open manhole on
@@ -9,17 +9,13 @@ export default {
   // black radio in his raised hand on the left.
   'w.mangatwacht': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* Bram */}
-      {/* The radio in his hand (a lighter rim under the black radio, for the dark card), his fingers
-          round it (pose "hold"), his arm from the shoulder, the elbow down and out (6 December 2026) */}
-      <Bust who="bram" x={44} y={124} scale={0.74} expr="neutral" tilt={10} reach={[{ side: 'l', pose: 'hold', x: 21, y: 86, rotate: -4, scale: 0.6, mirror: true, elbow: [14, 120], hold: <>
-        <g transform="translate(21 72) scale(0.82) translate(-21 -72)"><rect x="20" y="36" width="4" height="12" rx="1.5" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
-        <rect x="14" y="44" width="14" height="32" rx="3" fill={PAL.ink} stroke={PAL.steelDark} strokeWidth="2.4" paintOrder="stroke" />
-        <rect x="17" y="48" width="8" height="6" rx="1" fill={PAL.ok} />
-        <path d="M18 59H24M18 63H24" stroke={PAL.slate} strokeWidth="1.6" /></g>
-      </> }]} />
+      {/* Bram stands beside it, the radio at his mouth */}
+      <Ground cx={34} cy={106} rx={24} ry={3.4} />
+      <Figure who="bram" x={34} y={106} s={1} step={0.2} expr="neutral" near={[[17, -62], [13, -80]]}>
+        <path d="M16 -99V-90" stroke={PAL.slateDark} strokeWidth="1.6" /><rect x="10.5" y="-92" width="7" height="15" rx="1.6" fill={PAL.ink} stroke={PAL.steelDark} strokeWidth=".8" /><rect x="12" y="-90" width="4" height="3" fill={PAL.ok} />
+      </Figure>
       {/* The manhole and the ladder sticking out of it */}
-      {putladder()}
+      <g transform="translate(2 2)">{putladder()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

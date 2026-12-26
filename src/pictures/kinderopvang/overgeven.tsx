@@ -19,7 +19,7 @@ export default {
         near={[[10.4, -24.6], [15.4, -29.2]]} far={[[9, -27], [14, -32]]}
       />
       {/* The stream into the bucket */}
-      {overgeefsel()}
+      <g transform="translate(28 0) scale(.55 1)">{overgeefsel()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
