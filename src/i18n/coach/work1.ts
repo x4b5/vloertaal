@@ -39,7 +39,7 @@ export const work1Nl: Readonly<Record<string, string>> = {
   'c.interview.o3': 'Meer over jezelf vertellen, om te laten zien dat je een goede werker bent.',
   'c.interview.w': 'Met vragen laat je zien dat je interesse hebt in de baan. Werkgevers verwachten ze hier vaak.',
   'c.findwork': 'Zorg dat je contract op papier staat',
-  'c.findwork.b': 'Vraag altijd om een schriftelijk contract en een kopie voor jezelf. Lees het voordat je tekent, of vraag iemand die je vertrouwt om je te helpen. Een uitzendbureau mag je geen geld vragen om werk voor je te vinden. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
+  'c.findwork.b': 'Vraag altijd om een schriftelijk contract en een kopie voor jezelf. Lees het voordat je tekent, of vraag iemand die je vertrouwt om je te helpen. Met de camera van Google Translate kun je het in je eigen taal lezen. Dek eerst je BSN af. De app maakt fouten, dus vraag ook een persoon om het uit te leggen. Een uitzendbureau mag je geen geld vragen om werk voor je te vinden. Algemene informatie. Vraag voor jouw situatie je werkgever, een vakbond of het Juridisch Loket.',
   'c.findwork.s': 'Een nieuwe werkgever zegt: "Teken hier maar meteen. Lezen kan later wel." Wat doe je?',
   'c.findwork.o1': 'Om tijd vragen om het te lezen, of om een kopie.',
   'c.findwork.o2': 'Snel tekenen, zodat je de baan niet kwijtraakt.',

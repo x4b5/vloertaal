@@ -75,7 +75,7 @@ const tips = [
       lessonId: 'l.findwork',
       emoji: '📄',
       title: 'Get your contract on paper',
-      body: `Always ask for a written contract and a copy for yourself. A contract for a fixed time (bepaalde tijd) or a part-time contract must be on paper when you start. Read it before you sign, or ask someone you trust to help you. Before your first day, your employer reports you to the social security: the Dimona. An interim office (interimkantoor) may not ask you for money to find you a job. ${BE_ADVICE}`,
+      body: `Always ask for a written contract and a copy for yourself. A contract for a fixed time (bepaalde tijd) or a part-time contract must be on paper when you start. Read it before you sign, or ask someone you trust to help you. With the camera in Google Translate you can read it in your own language. First cover your national number (rijksregisternummer). The app makes mistakes, so also ask a person to explain it. Before your first day, your employer reports you to the social security: the Dimona. An interim office (interimkantoor) may not ask you for money to find you a job. ${BE_ADVICE}`,
       phrase: ['Mag ik het contract eerst lezen?', 'May I read the contract first?'],
       situation: 'A new employer says: "Sign here now. You can read it later." What do you do?',
       options: [
@@ -85,6 +85,7 @@ const tips = [
       ],
       why: 'Your contract says what you earn and what your rights are. A good employer gives you time to read it. You may ask about everything you do not understand.',
     }),
+    lead: [0, 2, 3, 4, 5], // read before you sign; the camera of Google Translate (cover your number, ask a person too)
   },
   // ⚖️ check: The trial period (proefbeding) was abolished for contracts that start from 1 January
   // 2014 ⚖️ (Wet eenheidsstatuut 26 december 2013; werk.belgie.be "opzeggingstermijnen vanaf 1
