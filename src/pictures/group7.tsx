@@ -1,3 +1,4 @@
+import { Waarschuwing } from './echt/borden';
 import { levenslijn } from './echt/figspul4';
 import { koffiepak } from './echt/signaal';
 import { Rook } from './echt/rook';
@@ -6,7 +7,6 @@ import { noodstop } from './echt/thuis';
 import { kraan, last, lopendeband, productie } from './echt/werkvloer';
 import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
-import { ExclaimMark } from './kitMeer';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
@@ -128,9 +128,7 @@ export default {
         <Rook x={34} y={36} h={34} />
       </Move>
       {/* Warning sign, big, in front of the machine */}
-      <path d="M50 52L76 98H24Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="9" strokeLinejoin="round" transform="translate(0 3)" />
-      <path d="M50 52L76 98H24Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="9" strokeLinejoin="round" />
-      <ExclaimMark x={50} y={81} size={28} color={PAL.ink} />
+      <Waarschuwing x={50} y={80} s={0.6} />
     </g>
   ),
 
@@ -188,8 +186,7 @@ export default {
       {/* Her hand up: no. The arm from the shoulder (6 December 2026) */}
       <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
       {/* The danger she refuses */}
-      <path d="M96 12L110 36H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />
-      <ExclaimMark x={96} y={28} size={15} color={PAL.ink} />
+      <Waarschuwing x={96} y={27} s={0.36} />
     </g>
   ),
 

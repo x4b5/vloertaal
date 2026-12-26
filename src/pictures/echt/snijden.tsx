@@ -188,13 +188,12 @@ export const Blazer = teken('bladblazer', (p) => {
 export const stekker = teken('stekker', (p) => {
   // The socket on the wall, seen from its side a little
   p.p('M388 104L456 92Q466 92 466 102V346Q466 356 456 356L388 340Q382 338 382 330V114Q382 106 388 104Z', p.lin(382, 0, 466, 0, [0, '#ffffff'], [1, '#c9ced0']), { stroke: '#a3abb0', sw: 2.5 });
-  p.p('M382 114V330L370 324V120Z', '#a3abb0');
   p.e(424, 222, 29, 74, '#a9b1b6').e(427, 222, 25, 67, p.lin(400, 0, 452, 0, [0, '#8b959b'], [0.6, '#d4d9dc'], [1, '#eef0f1']));
   p.e(428, 194, 6, 11, '#14181b').e(428, 250, 6, 11, '#14181b').p('M416 156H434V166H416ZM416 278H434V288H416Z', '#b98a2c');
   // The cable
   p.l('M112 226C40 226 30 300 70 336C110 372 200 350 220 408', '#14181b', 24).l('M110 221C38 222 24 300 66 338', '#6b777f', 6, { o: 0.8 });
   // The two pins and the earth clips
-  for (const y of [190, 246]) p.p(blok(318, y, 64, 15, 7), p.buis('#c9ced2', 0, y, 0, y + 15)).p(blok(318, y, 28, 15), '#39434a');
+  for (const y of [190, 246]) p.p(blok(318, y + 4, 108, 14, 7), p.buis('#c9ced2', 0, y + 4, 0, y + 18)).p(blok(318, y + 4, 28, 14), '#39434a');
   // The body: the round front, the grip with its ridges, the sleeve round the cable
   p.p('M100 210H166V244H100Z', p.buis('#39434a', 0, 208, 0, 246));
   for (let x = 108; x < 164; x += 12) p.l(`M${x} 209V245`, '#0f1316', 3.4);

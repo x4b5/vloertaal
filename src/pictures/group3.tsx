@@ -1,3 +1,4 @@
+import { vluchtman } from './echt/borden';
 import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
@@ -162,22 +163,10 @@ export default {
   ),
   'w.nooduitgang': () => (
     <g>
-      <rect x="10" y="24" width="100" height="76" rx="4" fill={PAL.okShade} transform="translate(0 4)" />
-      <rect x="10" y="24" width="100" height="76" rx="4" fill={PAL.ok} />
-      {/* Door frame with the dark doorway */}
-      <rect x="74" y="34" width="28" height="56" rx="1.5" fill={PAL.white} />
-      <rect x="80" y="40" width="16" height="50" rx="1" fill={PAL.okShade} />
-      {/* Running figure */}
-      <g stroke={PAL.white} strokeWidth="6.4" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        <path d="M56 50L48 68" />
-        <path d="M54 54L62 60L70 54M54 54L44 52L38 58" />
-        <path d="M48 68L58 74L58 86M48 68L40 78L30 78" />
-      </g>
-      <circle cx="61" cy="42" r="6" fill={PAL.white} />
-      {/* Arrow */}
-      <path d="M18 90H40" stroke={PAL.white} strokeWidth="5" strokeLinecap="round" />
-      <path d="M38 84L46 90L38 96Z" fill={PAL.white} stroke={PAL.white} strokeWidth="3" strokeLinejoin="round" />
-      <Shine d="M18 40Q18 32 26 32" width={3.5} opacity={0.5} />
+      <rect x="6" y="25" width="110" height="74" rx="2.5" fill={PAL.okShade} />
+      <rect x="5" y="22" width="110" height="74" rx="2.5" fill={PAL.ok} />
+      {vluchtman(8.5, 23.5, 0.455)}
+      <path d="M83 59H105M95 47L107 59L95 71" fill="none" stroke={PAL.white} strokeWidth="6.4" />
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { sleutelInSlot } from './echt/ambacht';
 import { Sweat } from './gedeeld';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
@@ -147,14 +148,12 @@ export default {
       <rect x="94" y="40" width="16" height="40" rx="4" fill={PAL.steel} />
       <circle cx="102" cy="56" r="3.4" fill={PAL.slateDark} />
       <path d="M100.6 57H103.4L104.4 66H99.6Z" fill={PAL.slateDark} />
-      {/* The key being tried, pointing at the keyhole; the other keys of the bunch hang from its ring */}
-      <g transform="translate(15 -1)">
-      <circle cx="50" cy="72" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
-      <Key x={46} y={88} rotate={100} s={0.7} />
-      <Key x={54} y={86} rotate={68} s={0.7} />
-      <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
-      </g>
+      {/* The key being tried goes into the lock, away from us; the other keys of the bunch hang from its bow */}
+      <circle cx="78" cy="83" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
+      <Key x={73} y={98} rotate={100} s={0.62} />
+      <Key x={82} y={97} rotate={70} s={0.62} />
+      <g transform="translate(27.25 -13)">{sleutelInSlot()}</g>
+      <Hand pose="pinch" x={56} y={76} rotate={64} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

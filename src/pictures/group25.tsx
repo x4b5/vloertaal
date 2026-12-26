@@ -1,3 +1,4 @@
+import { steek, zeskant } from './echt/sleutels';
 import { hoofdset } from './echt/tuin';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
@@ -494,11 +495,10 @@ export default {
       {/* The part with its nut */}
       <rect x="10" y="22" width="56" height="50" rx="8" fill={PAL.mist} />
       <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
-      <polygon points="38,32 50,39 50,53 38,60 26,53 26,39" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <circle cx="38" cy="46" r="5" fill={PAL.slate} />
-      {/* The wrench on the nut, handle down to the right, held by the hand */}
+      {/* The wrench round the nut, handle down to the right, held by the hand */}
+      <g transform="translate(38 46) rotate(45)">{zeskant()}</g>
       <Move kind="turn" turn={-30} at={[38, 46]}>
-        <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
+        <g transform="translate(38 46) rotate(45)">{steek()}</g>
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
         <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
       </Move>

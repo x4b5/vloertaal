@@ -132,8 +132,10 @@ export default {
   // "de tijd": the time — a watch on a wrist (the time you have; no wall clock, no time of day).
   'w.tijd': () => (
     <g>
-      {horlogeArm()}
-      <Clock cx={63} cy={66} r={27} hour={10} minute={10} rim="#b7c2c9" rimShade="#6d7a82" />
+      <g transform="translate(60 60) scale(1.25) translate(-64 -67.5)">
+        {horlogeArm()}
+        <Clock cx={63} cy={67.5} r={16.6} hour={10} minute={10} rim="#b7c2c9" rimShade="#6d7a82" />
+      </g>
     </g>
   ),
 

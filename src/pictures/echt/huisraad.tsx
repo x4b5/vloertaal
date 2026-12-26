@@ -150,9 +150,9 @@ export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
   }
   for (let i = 0; i < 34; i++) p.p(blok(Math.round(118 + ((i * 47) % 62) + Math.sin(i) * 14), 232 + ((i * 53) % 130), 6, 6), i % 3 ? '#c3cdd3' : '#8fa0aa');
   // The glass shaker, tipped, its steel cap with the holes to the pile
-  p.g('translate(158 202) rotate(-128)', () => {
+  p.g('translate(108 172) rotate(-52)', () => {
     p.p('M-54 0L-66 -190Q-66 -206 -50 -206H50Q66 -206 66 -190L54 0Z', p.lin(-66, 0, 66, 0, [0, '#8fbccf'], [0.25, '#e6f4fa'], [0.7, '#c3dfea'], [1, '#6f9db3']));
-    p.p('M-52 -4L-59 -120L60 -150L52 -4Z', p.lin(-58, 0, 58, 0, [0, '#d3dade'], [0.35, '#ffffff'], [1, '#aeb9bf']));
+    p.p('M-52 -4L-62 -168L52 -14V-4Z', p.lin(-58, 0, 58, 0, [0, '#d3dade'], [0.35, '#ffffff'], [1, '#aeb9bf']));
     p.l('M-40 -186L-34 -10', '#ffffff', 8, { o: 0.75 }).p('M-54 0L-66 -190Q-66 -206 -50 -206H50Q66 -206 66 -190L54 0Z', 'none', { stroke: '#5f8ba2', sw: 3.4 });
     p.p('M-60 -14H60V26Q56 62 0 66Q-56 62 -60 26Z', p.buis('#a9b5bc', -60, 0, 60, 0)).l('M-60 2H60M-60 14H60', '#5f6c74', 2.6, { o: 0.6 });
     for (const [x, y] of [[-26, 40], [0, 46], [26, 40], [-13, 54], [13, 54]]) p.e(x, y, 5, 4, '#20272c');

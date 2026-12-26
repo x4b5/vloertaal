@@ -1,7 +1,7 @@
+import { Waarschuwing } from '../echt/borden';
 import { deurblad, deurgat } from '../echt/vakdingen';
 import type { JSX } from 'react';
-import { ExclaimMark } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { Move } from '../kit';
 
 export default {
   // "openstaan": to be open (a door or window that should be closed) — a door in its grey frame stands
@@ -16,9 +16,7 @@ export default {
         {deurblad()}
       </Move>
       {/* The warning */}
-      <path d="M98 30L114 58H82Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="6" strokeLinejoin="round" transform="translate(0 3)" />
-      <path d="M98 30L114 58H82Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />
-      <ExclaimMark x={98} y={47} size={19} color={PAL.ink} />
+      <Waarschuwing x={98} y={47} s={0.36} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

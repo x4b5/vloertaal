@@ -1,3 +1,4 @@
+import { Waarschuwing } from './echt/borden';
 import { jongplantje } from './echt/figspul';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { Zon } from './echt/vast';
@@ -650,7 +651,7 @@ export default {
   ),
 
   // "bespoten": sprayed (with crop sprays) — a plant wet with spray, a warning sign in front of it
-  'w.bespoten': () => bespoten(),
+  'w.bespoten': () => <g>{bespoten()}<Waarschuwing x={32} y={65} s={0.46} /></g>,
   'w.plukkar': plukkar,
 
   // "bukken": to bend down — the safe way (the owner's "go on", 5 November 2026; until then Amina

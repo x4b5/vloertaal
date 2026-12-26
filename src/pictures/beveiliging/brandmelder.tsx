@@ -17,8 +17,8 @@ export default {
       {/* The glass window and the button */}
       <rect x="32" y="28" width="48" height="48" rx="4" fill={PAL.white} />
       <rect x="32" y="70" width="48" height="6" rx="3" fill={PAL.paperShade} />
-      <circle cx="56" cy="52" r="12" fill={PAL.slateDark} />
-      <circle cx="54" cy="50" r="4" fill={PAL.slate} />
+      <circle cx="56" cy="52" r="9" fill={PAL.slateDark} />
+      <path d="M36 52H42M76 52H70M40 47L45 52L40 57ZM72 47L67 52L72 57Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" />
       {/* The finger, its pad on the button (the press pose of 5 December 2026) */}
       <Move kind="from" dx={24} dy={24} once>
         <Hand pose="press" x={85.1} y={81.8} rotate={-38} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={71} />

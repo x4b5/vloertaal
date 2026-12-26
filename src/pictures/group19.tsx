@@ -1,9 +1,10 @@
+import { Waarschuwing } from './echt/borden';
 import { hoofdset } from './echt/tuin';
 import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { Blad, Voorkant } from './zitten';
-import { useId, type JSX, type ReactNode } from 'react';
+import { type JSX, type ReactNode } from 'react';
 import { Box, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
@@ -39,31 +40,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
       strokeWidth={w}
       strokeLinecap="round"
     />
-  );
-}
-
-/**
- * A square danger plate with the black-and-yellow hazard stripes round its edge (as on a barrier or
- * a machine guard), a white field inside: (x, y) top left, `w` square, `b` the striped band.
- */
-function HazardPlate({ x, y, w, b }: { x: number; y: number; w: number; b: number }) {
-  const id = `hz-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  const ring = `M${x} ${y}H${x + w}V${y + w}H${x}Z M${x + b} ${y + b}V${y + w - b}H${x + w - b}V${y + b}Z`;
-  const stripes = Array.from({ length: 12 }, (_, i) => {
-    const o = x - w + i * 16;
-    return `M${o} ${y + w}L${o + w} ${y}H${o + w + 8}L${o + 8} ${y + w}Z`;
-  }).join('');
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={w} rx="2" fill={PAL.slateDark} transform="translate(0 4)" />
-      <rect x={x} y={y} width={w} height={w} rx="2" fill={PAL.yellow} />
-      <clipPath id={id}>
-        <path d={ring} />
-      </clipPath>
-      <path d={stripes} fill={PAL.ink} clipPath={`url(#${id})`} />
-      <rect x={x + b} y={y + b} width={w - 2 * b} height={w - 2 * b} fill={PAL.white} />
-      <path d={`M${x + w - b} ${y + b}V${y + w - b}H${x + b}Z`} fill={PAL.paperShade} opacity=".7" />
-    </g>
   );
 }
 
@@ -159,23 +135,7 @@ export default {
   // "het ziekenhuis": the hospital — a tall white building with rows of windows, a wide glass
   // entrance and a big red cross on a sign at the top
   'w.ziekenhuis': () => ziekenhuis(),
-  'w.gevaarlijk': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <HazardPlate x={14} y={14} w={92} b={11} />
-      {/* The crossbones, under the skull */}
-      <path d="M38 72L82 94M82 72L38 94" stroke={PAL.ink} strokeWidth="6.5" />
-      <circle cx="36.5" cy="70" r="4" fill={PAL.ink} />
-      <circle cx="35" cy="95" r="4" fill={PAL.ink} />
-      <circle cx="83.5" cy="70" r="4" fill={PAL.ink} />
-      <circle cx="85" cy="95" r="4" fill={PAL.ink} />
-      {/* The skull: cranium, cheekbones, jaw */}
-      <path d="M60 30C72 30 79 38 79 49C79 56 75 60 71 62V70Q71 73 68 73H52Q49 73 49 70V62C45 60 41 56 41 49C41 38 48 30 60 30Z" fill={PAL.ink} />
-      <ellipse cx="52.5" cy="50" rx="5.6" ry="6.4" fill={PAL.white} />
-      <ellipse cx="67.5" cy="50" rx="5.6" ry="6.4" fill={PAL.white} />
-      <path d="M60 56L56.5 63H63.5Z" fill={PAL.white} />
-      <path d="M55 67V73M60 67V73M65 67V73" stroke={PAL.white} strokeWidth="1.8" />
-    </g>
-  ),
+  'w.gevaarlijk': () => <Waarschuwing x={60} y={64} s={1.02} soort="dood" />,
 
   // "de intercedent": the agency contact person — Amina in a blazer with a headset, smiling,
   // a folder on the desk in front of her

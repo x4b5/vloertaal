@@ -1,5 +1,5 @@
+import { Waarschuwing } from '../echt/borden';
 import type { JSX } from 'react';
-import { ExclaimMark } from '../kitMeer';
 import { Ground, Move, PAL } from '../kit';
 import { HardHat } from '../gear';
 
@@ -10,9 +10,7 @@ export default {
   'w.bedrijfsongeval': () => (
     <g strokeLinejoin="round">
       {/* The warning triangle */}
-      <path d="M72 14L108 74H36Z" fill={PAL.yellowShade} stroke={PAL.yellowShade} strokeWidth="8" transform="translate(0 3)" />
-      <path d="M72 14L108 74H36Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="8" />
-      <ExclaimMark x={72} y={52} size={30} color={PAL.ink} />
+      <Waarschuwing x={72} y={50} s={0.76} />
       <Ground cx={58} cy={104} rx={50} ry={4.5} />
       {/* The hard hat, lying on the floor */}
       <HardHat x={92} y={96} s={0.43} rotate={-16} />

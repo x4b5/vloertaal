@@ -1,3 +1,4 @@
+import { helmBord } from './echt/borden';
 import { Glas } from './echt/glazen';
 import { straal, Vol } from './echt/eerste';
 import type { JSX, ReactNode } from 'react';
@@ -196,17 +197,7 @@ export default {
     </g>
   ),
   // "verplicht": the real sign "helm verplicht", a white hard hat on blue.
-  'w.verplicht': () => (
-    <RoundSign color={PAL.blue} shade={PAL.blueShade}>
-      {/* As on the real sign: a head with a helmet on */}
-      <g fill={PAL.white}>
-        <path d="M43 62C43 82 50 90 60 90S77 82 77 62Z" />
-        <path d="M36 101C38 93 46 91 52 87C56 91 64 91 68 87C74 91 82 93 84 101Z" />
-        <path d="M37 57C35 33 47 24 60 24S85 33 83 57C87 58 91 60 92 63C82 60 38 60 28 63C29 60 33 58 37 57Z" />
-      </g>
-      <path d="M52 27C50 36 49 45 49 55M68 27C70 36 71 45 71 55" fill="none" stroke={PAL.blue} strokeWidth="2.4" strokeLinecap="round" />
-    </RoundSign>
-  ),
+  'w.verplicht': () => helmBord(60, 58, 50),
   'w.ikmoet': () => <MeAndSign sign={MUST(26, 90, 34)} />,
   // "ik mag": Bram in the glow of "ik", the blue tick of the drawing set above him (drawing review,
   // 20 December 2026: the green sign read as "your answer is right").

@@ -50,16 +50,18 @@ export const spuit = teken('spuit', (p) => {
 
 /** The dust mask, seen as his face turns: the cup with its seam and valve, over nose, mouth and chin. */
 export const kapje = teken('kapje', (p) => {
-  const d = 'M244 196C266 188 288 204 302 236C328 262 340 296 330 330C322 360 280 376 246 372C208 372 168 352 162 320C156 290 176 260 204 240C214 212 226 198 244 196Z';
-  p.p(d, '#76848d', { t: 'translate(3 5)' });
-  p.v(d, p.rad(220, 260, 160, 150, [0, '#ffffff'], [0.5, '#eef3f5'], [1, '#aebcc4']), () => {
-    p.l('M166 312C200 336 290 344 334 312', '#93a2ab', 4, { o: 0.7 }).l('M168 306C202 330 290 338 332 306', '#ffffff', 4);
-    for (let i = 0; i < 5; i++) p.l(`M${190 + i * 8} ${262 + i * 14}C${220 + i * 4} ${252 + i * 14} ${270 + i * 2} ${252 + i * 14} ${312 + i * 3} ${266 + i * 14}`, '#c9d4da', 2, { o: 0.7 });
-    p.gloed(210, 262, 40, 24, '#ffffff', 0.9);
+  // Two elastic bands: one over the cheek and above the ear, one under the ear round the neck
+  for (const b of ['M226 244C214 226 200 204 190 172', 'M214 290C200 280 186 264 175 246']) p.l(b, '#2f74b5', 6.4, { cap: 'butt' }).l(b, '#8cc2ec', 1.8, { cap: 'butt', t: 'translate(1 -1)' });
+  // The edge lies on the bridge of the nose, along the cheek and under the chin
+  const d = 'M268 208C280 208 288 220 296 234C310 246 319 262 315 283C311 306 290 324 262 325C236 324 215 306 210 281C206 257 221 240 238 232C248 224 254 208 268 208Z';
+  p.p(d, '#7a4a30', { o: 0.32, t: 'translate(-4 5)' }).p(d, p.lin(210, 220, 316, 316, [0, '#ffffff'], [0.6, '#d5dde1'], [1, '#8d9aa2']));
+  const bol = 'M269 217C279 217 285 228 292 241C305 252 312 266 308 283C304 301 287 315 263 316C242 314 225 300 220 280C217 261 229 249 245 241C254 233 259 217 269 217Z';
+  p.v(bol, p.rad(252, 262, 72, 66, [0, '#ffffff'], [0.55, '#f0f4f6'], [1, '#aab8c0']), () => {
+    for (const y of [256, 268, 294, 304]) p.l(`M216 ${y + 4}C240 ${y - 5} 284 ${y - 5} 314 ${y + 4}`, '#b9c6cd', 2.2, { o: 0.8 }).l(`M216 ${y + 6}C240 ${y - 3} 284 ${y - 3} 314 ${y + 6}`, '#ffffff', 1.6);
   });
-  p.p('M222 222C236 206 262 204 276 220C278 228 272 232 266 228C254 220 242 222 232 230C224 232 218 228 222 222Z', p.lin(220, 204, 276, 230, [0, '#ffffff'], [0.5, '#aab6bd'], [1, '#6b767e']));
-  p.e(262, 320, 27, 24, '#59646c').e(260, 318, 26, 23, p.rad(252, 308, 34, 32, [0, '#8ccaf0'], [0.6, '#2c7fc0'], [1, '#17507f']));
-  for (let i = 0; i < 4; i++) p.l(`M${242 + (i === 0 || i === 3 ? 5 : 0)} ${307 + i * 7}H${278 - (i === 0 || i === 3 ? 5 : 0)}`, '#0f3f69', 3);
+  // The metal clip, bent over the nose, and the valve
+  p.l('M249 240C256 224 262 220 270 220C278 220 283 226 289 239', '#6b767e', 7.5).l('M249 239C256 223 262 219 270 219C278 219 283 225 289 238', '#dfe6ea', 4.6);
+  p.e(274, 284, 15, 14, '#59646c').e(273, 283, 14, 13, p.rad(268, 277, 19, 18, [0, '#8ccaf0'], [0.6, '#2c7fc0'], [1, '#17507f'])).l('M265 278H281M263 283H283M265 288H281', '#0f3f69', 2);
 });
 
 /** The scales of the health clinic with the tray for the baby: the back half and the front half, the baby between them. */

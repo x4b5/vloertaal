@@ -67,9 +67,6 @@ export const bespoten = teken('bespoten', (p) => {
   plant(p, 316, 420, 372, '#4f9a3a', false);
   for (const [x, y, s] of [[206, 112, 1], [388, 88, 1.1], [428, 176, 1], [262, 196, 0.8], [366, 206, 1.1], [420, 284, 1.2], [348, 322, 1], [268, 290, 0.9], [390, 372, 1]]) druppel(p, x, y, s);
   p.p('M118 300H134V420H118Z', p.lin(118, 0, 134, 0, [0, '#6f7c85'], [0.35, '#e3e9ec'], [1, '#5b6770']));
-  const d = 'M126 160C134 160 140 164 144 172L224 312C230 324 224 334 210 334H42C28 334 22 324 28 312L108 172C112 164 118 160 126 160Z';
-  p.p(d, '#7d1512', { t: 'translate(5 4)' }).p(d, p.lin(40, 170, 200, 340, [0, '#ea4a3c'], [1, '#b81f1a']));
-  p.p('M126 202L190 312H62Z', p.lin(70, 200, 180, 320, [0, '#ffffff'], [1, '#e3e8ea'])).p('M117 226H135L131 274H121Z', '#1c2226').e(126, 292, 8.5, 8.5, '#1c2226');
 });
 
 /** The watering can; the water is apart. */
@@ -91,11 +88,6 @@ export const gieterKan = teken('gieter', (p) => {
 /** Hay: a heap of long dry stalks, with a fork in it. */
 export const hooi = teken('hooi', (p) => {
   p.grond(230, 416, 216, 22, 0.45);
-  p.g('rotate(17 372 250)', () => {
-    p.l('M372 360V190', '#6f4a28', 17).l('M368 360V190', '#c0905a', 7, { o: 0.9 });
-    p.p('M364 214H380L378 170H366Z', p.lin(364, 0, 380, 0, [0, '#dfe6ea'], [1, '#59656d']));
-    for (const [a, b] of [['M372 174C330 176 322 150 320 60', 1], ['M372 174C356 168 354 140 354 54', 1], ['M372 174C388 168 390 140 390 54', 1], ['M372 174C414 176 424 150 424 60', 1]] as const) p.l(a, '#4b565e', 8 * b).l(a, '#d5dde1', 3, { t: 'translate(-1.5 0)' });
-  });
   const hoop = 'M26 412C24 372 40 330 78 300C84 262 122 232 158 216C196 188 248 188 280 212C326 226 362 262 372 300C408 330 426 372 424 412C300 424 120 424 26 412Z';
   p.v(hoop, p.rad(170, 250, 290, 230, [0, '#efdc8c'], [0.5, '#cdb052'], [1, '#7c6322']), () => {
     p.gloed(330, 390, 130, 70, '#4d3a10', 0.55).gloed(130, 400, 90, 26, '#4d3a10', 0.4);
@@ -110,6 +102,13 @@ export const hooi = teken('hooi', (p) => {
     const l = 30 + ((i * 13) % 34);
     p.l(`M${Math.round(x - l * Math.cos(h))} ${Math.round(Math.min(418, y - l * Math.sin(h) * 0.7))}Q${Math.round(x)} ${Math.round(y - 9)} ${Math.round(x + l * Math.cos(h))} ${Math.round(Math.min(418, y + l * Math.sin(h) * 0.7))}`, kleur[i % 6], 2.2 + (i % 3) * 0.7, { o: 0.85 });
   }
+  // The fork stands in the heap: its tines go down into the hay, the handle up
+  p.g('translate(322 252) rotate(24)', () => {
+    p.l('M0 -6V-226', '#6f4a28', 17).l('M-4 -6V-226', '#c0905a', 7, { o: 0.9 });
+    for (const a of ['M0 0C-42 -2 -52 22 -50 74', 'M0 0C-16 4 -18 34 -17 82', 'M0 0C16 4 18 34 17 82', 'M0 0C42 -2 52 22 50 74']) p.l(a, '#4b565e', 8).l(a, '#d5dde1', 3, { t: 'translate(-1.5 0)' });
+    p.p('M-8 -44H8L6 4H-6Z', p.lin(-8, 0, 8, 0, [0, '#dfe6ea'], [1, '#59656d']));
+  });
+  for (let i = 0; i < 26; i++) { const x = 236 + ((i * 47) % 104); const y = 312 + ((x - 236) * 0.44) + ((i * 19) % 26); p.l(`M${x - 22} ${y + ((i * 7) % 19) - 9}Q${x} ${y - 8} ${x + 24} ${y + ((i * 11) % 21) - 10}`, kleur[i % 6], 3); }
 });
 
 /** Manure: a wet dark heap with straw through it. */
