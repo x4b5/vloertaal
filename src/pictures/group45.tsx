@@ -3,7 +3,7 @@ import { gang } from './echt/gangen';
 import { verdiepingen } from './echt/signaal';
 import { vaatspons, zeepbellen, zeepstuk } from './echt/huisspul';
 import { doekstapel } from './echt/gerei';
-import { Verfplas } from './echt/verf';
+import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
 import { Move, PAL, Shade, Shine } from './kit';
@@ -22,8 +22,8 @@ import { kantoor } from './echt/kamer';
  *    Six silhouettes, six main colours: wood, grey/yellow, a full square, white, purple, blue.
  *  - "Colours and cloths" (l.colours): the cloth (a folded grey cloth: low, three soft
  *    layers with round folds, a stitched hem), the sponge (a thick tan block with holes and a dark scouring pad)
- *    and the four colours of the colour code. The colours are one and the same paint splash
- *    (`Verfplas`), so only the colour differs; it is round, with lobes and loose drops, so it is neither the folded
+ *    and the four colours of the colour code. The colours are one and the same painted
+ *    board with its brush (`Verfvlak`), so only the colour differs; it is neither the folded
  *    cloth nor the block of the sponge, and neither of those two has one of the four colours.
  */
 
@@ -87,14 +87,14 @@ export default {
   // "de doek": the cloth — a grey microfibre cloth, folded: three soft layers with round folds, a stitched hem on top.
   'w.doek': () => doekstapel(),
   'w.spons': () => vaatspons(),
-  'w.rood': () => <Verfplas kleur={PAL.red} />,
+  'w.rood': () => <Verfvlak kleur={PAL.red} />,
 
   // "blauw": blue — the same splash of paint, in blue.
-  'w.blauw': () => <Verfplas kleur={PAL.blue} />,
+  'w.blauw': () => <Verfvlak kleur={PAL.blue} />,
 
   // "geel": yellow — the same splash of paint, in yellow.
-  'w.geel': () => <Verfplas kleur={PAL.yellow} />,
+  'w.geel': () => <Verfvlak kleur={PAL.yellow} />,
 
   // "groen": green — the same splash of paint, in green.
-  'w.groen': () => <Verfplas kleur={PAL.green} />,
+  'w.groen': () => <Verfvlak kleur={PAL.green} />,
 } as Record<string, () => JSX.Element>;

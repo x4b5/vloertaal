@@ -432,6 +432,8 @@ export const lijmkam = () => (
     <Move kind="slow" dx={-12} dy={16}>{kam()}</Move>
   </g>
 );
+/** The same trowel, lying still beside something else. */
+export const lijmkamStil = () => <g>{lijmVloer()}{lijmRillen()}{kam()}</g>;
 
 /* The burr: a ragged edge of thin steel left on a sawn tube. */
 export const braam = teken('braam', (p) => {

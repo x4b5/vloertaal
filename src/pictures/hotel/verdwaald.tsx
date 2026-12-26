@@ -1,5 +1,6 @@
+import { gang } from '../echt/gangen';
 import type { JSX } from 'react';
-import { QuestionMark, Ground, PAL } from '../kit';
+import { QuestionMark, PAL } from '../kit';
 import { LostBoy } from '../child';
 
 export default {
@@ -8,11 +9,14 @@ export default {
   // question mark over him.
   'w.verdwaald': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={50} cy={104} rx={26} ry={3.6} />
-      <LostBoy x={50} y={104} s={1.42} sad look={[-1, 0]} />
-      {/* A tear on his cheek */}
-      <path d="M45.9 33.4Q47.6 36 47.6 37.1A1.7 1.7 0 0 1 44.2 37.1Q44.2 36 45.9 33.4Z" fill={PAL.ice} />
-      <QuestionMark x={90} y={30} size={36} color={PAL.sky} />
+      {gang()}
+      <ellipse cx="60" cy="108" rx="20" ry="3" opacity=".3" />
+      <g transform="translate(10 4)">
+        <LostBoy x={50} y={104} s={1.1} sad look={[-1, 0]} />
+        {/* A tear on his cheek */}
+        <path d="M46.8 49.3Q48.1 51.3 48.1 52.2A1.3 1.3 0 0 1 45.5 52.2Q45.5 51.3 46.8 49.3Z" fill={PAL.ice} />
+      </g>
+      <QuestionMark x={88} y={27} size={30} color={PAL.sky} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,3 +1,4 @@
+import { mengkraan } from './negentiende';
 import { Arrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
 import { doos } from './doos';
@@ -22,7 +23,7 @@ export const verstopt = teken('verstopt', (p) => {
   p.e(226, 146, 174, 43, p.lin(60, 110, 380, 190, [0, '#8fb3bd'], [0.5, '#6d8f94'], [1, '#48686e'])).l('M92 138C140 118 200 112 262 114M280 176C320 172 348 164 366 154', '#e3f1f4', 5, { o: 0.8 });
   for (const [x, y, s] of [[170, 156, 10], [196, 166, 6], [152, 168, 5], [288, 140, 8], [306, 148, 5]]) p.e(x, y, s, s * 0.5, '#dfeef0', { o: 0.85 });
   // The tap behind it
-  p.p('M206 34H246V100H206Z', p.buis('#b4bec4', 206, 0, 246, 0)).e(226, 100, 26, 9, '#7b878f').l('M226 50C226 24 250 20 268 34C276 42 276 54 276 66', '#6b777f', 24).l('M224 48C224 26 250 18 266 32C272 40 272 54 272 64', '#e9eef0', 7);
+  mengkraan(p);
 });
 
 /* ---- Cooling down ---- */
