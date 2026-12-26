@@ -83,14 +83,6 @@ export const profiel = teken('profiel', (p) => {
   p.p('M250 196L240 202L250 208Z', '#d5392d').l('M206 126V304', '#ffffff', 4, { o: 0.6 }); for (const y of [288, 296, 304]) p.l(`M208 ${y}H272`, '#7a4f08', 2, { o: 0.6 });
 });
 
-/** The engine: ribbed cover with a filler cap, block with bolts, the dipstick's tube at the left. */
-export const motorblok = teken('motorblok', (p) => {
-  p.grond(170, 420, 160, 14);
-  p.p('M34 318H270L292 300V398L270 418H34Z', p.lin(34, 0, 292, 0, [0, '#98a5ad'], [0.6, '#59646c'], [1, '#2d373e'])).p('M34 318H270V418H34Z', p.lin(0, 318, 0, 418, [0, '#8b98a1'], [1, '#39434a'])).l('M34 342H270M34 398H270', '#2d373e', 2.4, { o: 0.7 }); for (const x of [54, 104, 154, 204, 252]) { p.p(blok(x - 16, 350, 32, 40, 4), '#39434a', { o: 0.55 }).e(x, 330, 5, 5, '#dfe5e8'); }
-  p.p('M50 270H254L276 256V300L258 318H46Z', '#151b1f').p('M50 270C50 264 54 262 60 262H246C252 262 256 266 256 270L260 318H44Z', p.lin(0, 262, 0, 318, [0, '#59646c'], [0.5, '#20282e'], [1, '#0a0d0f'])); for (let x = 74; x < 244; x += 20) p.l(`M${x} 270V310`, '#77858f', 3, { o: 0.5 });
-  p.e(214, 262, 24, 8, '#0a0d0f').p('M192 246H236V262C236 268 192 268 192 262Z', p.lin(192, 0, 236, 0, [0, '#59646c'], [1, '#0a0d0f'])).e(214, 246, 22, 7, '#4b565e');
-  p.l('M76 276C72 250 62 232 56 204', '#20282e', 17).l('M75 276C71 250 61 232 55 204', '#aab5bc', 9).e(55, 202, 14, 5, '#e3b448').e(55, 202, 7, 2.6, '#20282e');
-});
 /** The dipstick along the x axis, from its ring at (0, 0) to its tip at (432, 0). */
 export const peilstok = teken('peilstok', (p) => {
   p.p('M70 -7H330V7H70Z', p.lin(0, -7, 0, 7, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c'])).p('M322 -11H424C430 -11 434 -5 434 0C434 6 430 11 424 11H322Z', p.lin(0, -11, 0, 11, [0, '#ffffff'], [0.5, '#c4ced4'], [1, '#77858f']));

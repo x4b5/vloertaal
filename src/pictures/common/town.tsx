@@ -27,7 +27,8 @@ import { Coin, House } from '../daily/parts';
 import { CalPage } from '../kitMeer';
 import { Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
-import { Kruin, winter } from '../echt/groen';
+import { winter } from '../echt/achttiende';
+import { Kruin } from '../echt/groen';
 import { koken } from '../echt/vuur';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
