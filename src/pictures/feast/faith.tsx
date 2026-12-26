@@ -1,3 +1,4 @@
+import { gevouwenDoek } from '../echt/tiende';
 import { bidkleed } from '../echt/figspul';
 import { stilleKamer } from '../echt/spulletjes';
 import { varkensvlees } from '../echt/huisraad';
@@ -54,16 +55,7 @@ export default {
   'w.hoofddoek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Bust who="amina" x={42} y={112} scale={0.8} expr="pleased" bold />
-      <Ground cx={93} cy={104.6} rx={23} ry={3} />
-      {/* The folded scarf: soft layers of purple cloth, one corner hanging over the front */}
-      <g transform="translate(93 104) scale(1.18) translate(-93 -104)">
-      <path d="M74 88Q74 83 79 83.4Q93 82 107 83.4Q112 83 112 88L111.4 99Q111 104 106 104H80Q75 104 74.6 99Z" fill={PAL.purple} />
-      <path d="M96 83L107 83.4Q112 83 112 88L111.4 99Q111 104 106 104H98Z" fill={PAL.purpleShade} opacity=".6" />
-      <path d="M74.4 92Q93 94.6 111.8 92M74.6 97.6Q93 100.2 111.6 97.6" fill="none" stroke={PAL.purpleShade} strokeWidth="1.3" />
-      <path d="M76 83.6Q93 81 110 83.6" fill="none" stroke={PAL.purpleLight} strokeWidth="1.6" />
-      <path d="M83 84Q93 86 103 84L95 100Q93 102.4 91 100Z" fill={PAL.purpleLight} />
-      <path d="M93 85.6L93.6 99" fill="none" stroke={PAL.purple} strokeWidth="1" opacity=".7" />
-      </g>
+      <g transform="translate(70 81) scale(.98)">{gevouwenDoek()}</g>
     </g>
   ),
 

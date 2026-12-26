@@ -1,3 +1,4 @@
+import { JAS } from '../leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { GRIP, Ground, Hand, Move, PAL, SKIN } from '../kit';
@@ -304,7 +305,7 @@ const peuk = teken('peuk', (p) => p.g('translate(66 14) rotate(-8 290 156)', () 
 export const rookplek = () => (
   <g>
     {rookhok()}
-    <Figure who="henk" x={64} y={108} s={0.94} step={0.12} expr="neutral" gaze={[1, 0.2]} near={[[15, -58], [25, -66]]} />
+    <Figure who="stranger" trui={JAS} x={64} y={108} s={0.94} step={0.12} expr="neutral" gaze={[1, 0.2]} near={[[15, -58], [25, -66]]} />
     {peuk()}
     <Move kind="rise" dy={12}><path d="M100 36Q96 31 101 27T100 17" fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" /></Move>
   </g>

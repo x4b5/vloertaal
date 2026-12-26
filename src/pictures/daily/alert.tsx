@@ -57,14 +57,15 @@ export default {
     </g>
   ),
 
-  // "evacueren": to evacuate (memory picture) — two people with a bag walk away from a house with smoke, along the arrow.
+  // "evacueren": to evacuate — (memory picture): people leave a building with smoke, along the arrow.
   'w.evacueren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       <g transform="translate(14 85) scale(1.3) translate(-14 -85)"><Rook x={26} y={62} h={60} />
       <House x={28} y={106} w={42} />{uitslaandeVlam()}</g>
-      <Figure who="jada" x={72} y={109} s={0.6} step={1} expr="neutral" />
-      <Figure who="bram" x={98} y={109} s={0.6} step={1} expr="neutral"><path d="M-22 -47H-8V-32H-22Z" fill={PAL.woodShade} /><path d="M-19 -47Q-15 -54 -11 -47" fill="none" stroke={PAL.brown} strokeWidth="2" /></Figure>
+      <Figure who="jada" x={74} y={109} s={0.52} step={1.15} expr="neutral" />
+      <Figure who="stranger" trui={[PAL.navyLight, PAL.navy]} x={90} y={109} s={0.54} step={1.1} />
+      <Figure who="bram" x={106} y={109} s={0.54} step={1.15} expr="neutral" />
       <Arrow from={[58, 13]} to={[108, 13]} color={PAL.ok} width={6} head={11} />
     </g>
   ),

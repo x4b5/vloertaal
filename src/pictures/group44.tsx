@@ -177,7 +177,7 @@ export default {
   'w.dienblad': () => (
     <g>
       {/* The flat hand under the tray, palm up (5 December 2026, pose "side"), the arm from the right */}
-      <Hand pose="side" x={90} y={93} rotate={-90} scale={0.95} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
+      <Hand pose="palm" x={84} y={92} rotate={-90} scale={0.95} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
       <ellipse cx="60" cy="72" rx="50" ry="15" fill={PAL.slateDark} />
       <ellipse cx="60" cy="67" rx="50" ry="15" fill={PAL.steel} />
       <ellipse cx="60" cy="67" rx="43" ry="11" fill={PAL.slate} />

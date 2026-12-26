@@ -51,18 +51,19 @@ export default {
     </g>
   ),
 
-  // "de blaar": the blister (a bubble of skin from rubbing) — an open palm, and at the base of the
-  // fingers a pale raised bubble of skin with a pink rim and a shine. (Not "de brandwond": no red
-  // patch, no pain lines.)
+  // "de blaar": the blister — an open palm with a small pale raised bubble of skin with a pink rim and a
+  // shine at the base of the little finger. (Not "de brandwond": no red patch, no pain lines.)
   'w.blaar': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Hand pose="open" x={56} y={104} scale={1.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
       {/* The blister: a pink rim of rubbed skin, the pale bubble, its shadow side and a shine */}
+      <g transform="translate(71 55) scale(.5) translate(-62 -70)">
       <ellipse cx="62" cy="70" rx="15" ry="12" fill={PAL.redLight} />
       <Shade color={PAL.yellowLight} opacity={1} at={[72, 75, 8, 9]}>
         <ellipse cx="61.6" cy="69.2" rx="11.6" ry="9.2" fill={PAL.yellowShine} />
       </Shade>
       <path d="M54 65.6Q57 62 62 62" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity=".95" />
+      </g>
     </g>
   ),
 

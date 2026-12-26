@@ -1,12 +1,12 @@
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
+import { PAL, Shine, SKIN } from '../kit';
 
 const ROWS = [30, 48, 66, 84];
 
 export default {
-  // "de checklist": the checklist — a dark clipboard with a white list of four jobs, each with a
-  // check box in front: the top three have a blue tick, the last box is still empty. A pen is
-  // clipped on at the top.
+  // "de checklist": the checklist — a dark clipboard with a list of four jobs, each with a check box in
+  // front: three have a blue tick, and a hand with a pen is at the last, empty box.
   'w.checklist': () => (
     <g strokeLinejoin="round">
       {/* The board: depth edge, face */}
@@ -26,7 +26,8 @@ export default {
       {/* The clip with the pen */}
       <rect x="44" y="10" width="32" height="12" rx="4" fill={PAL.steel} />
       <rect x="50" y="14" width="20" height="4" rx="2" fill={PAL.slate} />
-      <rect x="80" y="6" width="7" height="34" rx="3" fill={PAL.orange} transform="rotate(14 83 23)" />
+      {/* A hand with a pen at the last box */}
+      <WritingHand x={44} y={92} scale={0.7} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
       <Shine d="M26 26V44" width={2.6} opacity={0.4} />
     </g>
   ),

@@ -13,12 +13,14 @@ import { Gezicht, type Gevoel } from './kop';
 const HAIR = '#33261f';
 const OWN: Trekken = { brow: '#2e2019', bw: 2.4, iris: '#5b4030', lip: '#94523f' };
 
-export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm = false }: {
+export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm = false, talk }: {
   expr?: Expr; emotion?: Gevoel; gaze?: [number, number];
   /** Which way the head is turned. */
   look?: 'l' | 'r';
   /** A colleague at work: a blue hard hat and the collar of a work shirt. */
   helm?: boolean;
+  /** Mouth open, mid-word. */
+  talk?: boolean;
 }) {
   return (
     <g transform={look === 'l' ? 'translate(120 0) scale(-1 1)' : undefined}>
@@ -27,7 +29,7 @@ export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm =
       {helm && <Boord c={PAL.line} d={PAL.steel} doek={PAL.steel} hals={SKIN.henk[0]} />}
       <Skin who="henk" />
       <Ear who="henk" />
-      <Gezicht own={OWN} skin={SKIN.henk[0]} expr={expr} emotion={emotion} gaze={gaze && (look === 'l' ? [Math.abs(gaze[0]), gaze[1]] : gaze)} />
+      <Gezicht own={OWN} skin={SKIN.henk[0]} expr={expr} emotion={emotion} mouth={talk ? 'open' : undefined} gaze={gaze && (look === 'l' ? [Math.abs(gaze[0]), gaze[1]] : gaze)} />
       {helm ? (
         <>
           <path d="M41.2 45.6H49.8C49.8 50 49.6 54.4 48.6 58.6L47.4 57.6C46.8 54.8 45.2 53 42.6 53.3C41.4 51 41 48.6 41.2 45.6Z" fill={HAIR} />

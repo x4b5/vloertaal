@@ -1,10 +1,11 @@
+import { veiligheidsbril } from './echt/tiende';
 import { veiligheidsschoenen } from './echt/zesde';
 import { stopbord } from './echt/borden';
 import { vluchtman } from './echt/borden';
 import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
+import { Box, Motion, Ground, Move, PAL, Shine } from './kit';
 import { Bust, HelmOp } from './bust';
 import { Glove, HardHat, Vest } from './gear';
 
@@ -40,33 +41,10 @@ export default {
     </g>
   ),
 
-  // "de veiligheidsbril": safety glasses (style B, 2 December 2026) — one clear wraparound lens under a
-  // yellow brow bar, the side shields with their vent slots at both ends, grey nose pads, and the
-  // temples going back: the brow bar and the side shields say "safety glasses", not sunglasses or
+  // "de veiligheidsbril": safety glasses — one clear wraparound lens under a yellow brow bar, seen a
+  // little from the side, with a side shield and both arms going back: safety glasses, not sunglasses or
   // swimming goggles.
-  'w.bril': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The temples, going back from the hinges */}
-      <path d="M15 44L25 22M105 44L95 22" stroke={PAL.slate} strokeWidth="5" />
-      {/* The side shields */}
-      <path d="M15 44L7 50V70L15 76Z" fill={PAL.ice} opacity=".85" />
-      <path d="M105 44L113 50V70L105 76Z" fill={PAL.sky} opacity=".55" />
-      <path d="M10.5 55V67M109.5 55V67" stroke={PAL.skyShade} strokeWidth="1.6" opacity=".8" />
-      {/* The lens: one piece, a notch for the nose */}
-      <Shade color={PAL.sky} opacity={0.4} at={[106, 64, 22, 34]}>
-        <path d="M14 45H106V62Q106 82 88 82H73Q68 82 66 77L64 71Q60 64 56 71L54 77Q52 82 47 82H32Q14 82 14 62Z" fill={PAL.ice} opacity=".7" />
-      </Shade>
-      <path d="M14 62Q14 82 32 82H47Q52 82 54 77L56 71Q60 64 64 71L66 77Q68 82 73 82H88Q106 82 106 62" fill="none" stroke={PAL.skyShade} strokeWidth="1.6" opacity=".7" />
-      {/* The nose pads */}
-      <path d="M55.5 70L52.5 78M64.5 70L67.5 78" stroke={PAL.steel} strokeWidth="3" />
-      {/* The brow bar */}
-      <path d="M12 38H108Q110 38 110 40V46Q110 48 108 48H12Q10 48 10 46V40Q10 38 12 38Z" fill={PAL.yellow} />
-      <path d="M84 38H108Q110 38 110 40V46Q110 48 108 48H84Z" fill={PAL.yellowShade} />
-      <path d="M16 41.5H44" stroke={PAL.yellowShine} strokeWidth="2.2" opacity=".9" />
-      {/* Glare on the lens */}
-      <path d="M24 74L34 54M31 76L38 63M80 74L88 58" stroke={PAL.white} strokeWidth="3" opacity=".75" />
-    </g>
-  ),
+  'w.bril': () => veiligheidsbril(),
 
   // "dragen": to wear (clothes, gear) — drawing review 20 December 2026: before, Amina simply had her gear
   // on, with a green tick: that read as "well dressed" or as "het hesje" (the same lesson), and "dragen"

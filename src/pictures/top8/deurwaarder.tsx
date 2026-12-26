@@ -12,7 +12,7 @@ export default {
       <Ground cx={66} cy={105} rx={46} ry={4} />
       {/* The front door in its frame, a step under it */}
       {voordeurDicht()}
-      <g transform="translate(14 -1) rotate(-8 40 52)">
+      <g transform="translate(24.500 14) rotate(-8 40 52) scale(.7)">
         <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.paperShade} transform="translate(2 3)" />
         <rect x="28" y="36" width="26" height="32" rx="1.6" fill={PAL.white} />
         <path d="M33 43H49M33 49H49M33 55H43" stroke={PAL.line} strokeWidth="2" />

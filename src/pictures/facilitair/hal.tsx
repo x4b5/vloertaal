@@ -1,10 +1,11 @@
+import { halplant } from '../echt/tiende';
 import type { JSX } from 'react';
 import { PAL, Shine } from '../kit';
 
 export default {
-  // "de hal": the hall — the big room just inside the entrance, seen from inside: a wide tiled floor
-  // going back, the tall glass front doors in the back wall with daylight behind them, a pillar on each
-  // side and a big round lamp hanging from the ceiling.
+  // "de hal": the hall — the big room just inside the entrance, seen from inside: a tiled floor, the
+  // glass front doors with daylight behind them, a mat, a tall plant in a pot, a pillar on each side and
+  // a lamp.
   'w.hal': () => (
     <g strokeLinejoin="round">
       {/* The back wall */}
@@ -20,10 +21,8 @@ export default {
       <path d="M46 40L54 40L46 54Z" fill={PAL.white} opacity=".6" />
       <path d="M57 50V58M63 50V58" stroke={PAL.slate} strokeWidth="2.4" strokeLinecap="round" />
       {/* The mat in front of the doors */}
-      <path d="M34 80L38 72H82L86 80Z" fill={PAL.slate} />
-      {/* A tall plant in a pot by the doors */}
-      <path d="M28 74Q22 60 26 46M30 74Q32 58 38 50M29 74Q26 64 20 58" fill="none" stroke={PAL.green} strokeWidth="6" strokeLinecap="round" />
-      <path d="M23 74H35L33 86H25Z" fill={PAL.clay} />
+      <path d="M39 82L43 74H77L81 82Z" fill={PAL.slate} />
+      <g transform="translate(31 82) scale(1.1)">{halplant()}</g>
       {/* The pillars */}
       <rect x="8" y="10" width="14" height="98" fill={PAL.paperShade} />
       <rect x="17" y="10" width="5" height="98" fill={PAL.mist} />

@@ -1,8 +1,9 @@
+import { Payslip } from './beeld2/tekort';
 import { Munt, MuntStapel } from './echt/vast';
 import { eenPinda } from './echt/thuis';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
-import { Arrow, Calendar, CurveArrow, ExclaimMark } from './kitMeer';
+import { Calendar, CurveArrow, ExclaimMark } from './kitMeer';
 import { Ground, Hand, PAL, SKIN, Shade } from './kit';
 import { StrangerBust } from './bust';
 
@@ -117,15 +118,17 @@ export default {
     </g>
   ),
 
-  // "netto": net — the same stack, but the top part has gone (faded, an arrow takes it away).
+  // "netto": net — the payslip with a red line that goes off and the green line that is left; that money
+  // lies in your hand.
   'w.netto': () => (
     <g>
-      <Ground cx={52} cy={106} rx={34} ry={4} />
-      <MuntStapel cx={52} base={106} n={7} rx={22} />
-      <g transform="translate(0 -49)">
-        <MuntStapel cx={52} base={106} n={4} rx={22} ghost />
-      </g>
-      <Arrow from={[82, 34]} to={[106, 18]} color={PAL.red} width={6} head={10} />
+      <Payslip x={2} y={4} s={0.9}>
+        {/* What goes off: the red line with the minus */}
+        <path d="M36 76H48M72 76H84" stroke={PAL.red} strokeWidth="4.400" strokeLinecap="round" />
+      </Payslip>
+      {/* What is left comes into your hand */}
+      <Hand pose="palm" x={110} y={98} rotate={-84} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <MuntStapel cx={83} base={93} n={2} rx={11} />
     </g>
   ),
 
