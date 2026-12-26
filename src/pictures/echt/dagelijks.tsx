@@ -9,7 +9,7 @@ const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number): string
 const hout = (p: Teken, x1: number, y1: number, x2: number, y2: number): string => p.lin(x1, y1, x2, y2, [0, '#c98f55'], [0.25, '#efc48e'], [0.55, '#c78a4e'], [1, '#7c4a20']);
 
 const hamerGrond = teken('klauwhamergrond', (p) => { p.grond(238, 424, 200, 20, 0.26); });
-const hamerZelf = teken('klauwhamer', (p) => {
+export const hamerZelf = teken('klauwhamer', (p) => {
   p.g('rotate(52 240 240)', () => {
     // The hickory handle: thin at its neck, full in the grip, a knob at the end
     const steel = 'M221 120H259C257 170 254 206 256 244C259 290 270 330 270 384C270 420 266 446 258 456C250 462 230 462 222 456C214 446 210 420 210 384C210 330 221 290 224 244C226 206 223 170 221 120Z';

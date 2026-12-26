@@ -385,7 +385,7 @@ export const stuur = teken('stuurbel', (p) => {
   p.p(blok(318, 300, 180, 58, 22), p.lin(0, 300, 0, 358, [0, '#6b767e'], [0.35, '#2b343a'], [1, '#0f1417']));
   for (let i = 0; i < 12; i++) p.l(`M${338 + i * 13} 306V352`, '#0b0f12', 4, { o: 0.6 });
   p.p('M170 290H232L240 350C236 362 166 362 162 350Z', p.lin(162, 0, 240, 0, [0, '#6b767e'], [0.4, '#2b343a'], [1, '#0f1417'])).e(200, 292, 40, 11, '#1c2226');
-  p.g('translate(74 108) scale(.63)', () => {
+  p.g('translate(99 142) scale(.51)', () => {
   // The dome: one round piece of brass with its rim
   p.p('M62 256C62 270 120 292 202 292S342 270 342 256L336 246H68Z', '#6b4a0c');
   p.p('M66 252C62 146 122 82 202 82S342 146 338 252C310 274 262 282 202 282S94 274 66 252Z', p.rad(146, 140, 220, 200, [0, '#fff6d0'], [0.25, '#f3cf72'], [0.6, '#cf9a2c'], [1, '#6b4a0c']));
@@ -394,7 +394,7 @@ export const stuur = teken('stuurbel', (p) => {
   });
 });
 export const belhendel = teken('belhendel', (p) => {
-  p.p('M206 296L306 276C326 272 338 282 336 296C334 308 320 312 306 310L212 316Z', p.lin(206, 270, 206, 316, [0, '#ffffff'], [0.4, '#aab6bd'], [1, '#4a555d'])).e(212, 304, 13, 11, '#59646c').e(210, 302, 6, 5, '#e6ebee');
+  p.p('M204 298L250 300C286 304 312 322 334 344C344 356 336 368 322 364C300 352 280 334 248 326L206 318Z', p.lin(230, 296, 220, 356, [0, '#ffffff'], [0.4, '#aab6bd'], [1, '#4a555d'])).e(212, 306, 13, 11, '#59646c').e(210, 304, 6, 5, '#e6ebee');
 });
 
 /** The front lamp of a bike on its bracket, a bit of the handlebar; the light falls to the right. */

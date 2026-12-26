@@ -535,10 +535,10 @@ export default {
         {belhendel()}
       </Move>
       {/* A right hand round the grip, its back towards us, the thumb on the lever */}
-      <Hand pose="stang" x={100} y={103} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
+      <Hand pose="stang" x={99} y={103} rotate={-5} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
       {/* Ringing */}
       <Move kind="show">
-        <path d="M20 58Q18.6 48 24 41M28.5 36Q33 31.6 39 31.4M70 36Q78.6 43 80 55" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
+        <path d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
       </Move>
     </g>
   ),

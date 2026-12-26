@@ -150,10 +150,11 @@ export default {
       <path d="M89.6 80H101M89.6 92H101" stroke={PAL.woodShade} strokeWidth="2" />
       <rect x="58" y="63" width="57" height="6.4" rx="1.4" fill={PAL.card} />
       <rect x="58" y="67.2" width="57" height="2.2" rx="1" fill={PAL.cardShade} />
-      {/* The screen */}
-      <path d="M100 62V54M94 62.4H106" stroke={PAL.steelDark} strokeWidth="3" />
-      <rect x="85" y="37" width="30" height="20" rx="1.8" fill={PAL.slateDark} />
-      <rect x="87.4" y="39.4" width="25.2" height="15.2" rx="1" fill={PAL.sky} opacity=".55" />
+      {/* The screen from its side, turned to him; the keyboard under his hands */}
+      <path d="M100 62V48M92 62.6H107" stroke={PAL.steelDark} strokeWidth="3" />
+      <path d="M94 35.6L97.4 36V57.4L92.6 57Z" fill={PAL.sky} />
+      <path d="M97 35H100.4Q102 35.4 102 37V54Q102 57 99.4 57.8H96Z" fill={PAL.slateDark} />
+      <path d="M64 63L66 61H82L83 63Z" fill={PAL.slate} />
     </g>
   ),
 

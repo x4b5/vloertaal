@@ -1,7 +1,7 @@
 import { Arrow, CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
 import { doos } from './doos';
-import { stang, vel, wiel } from './bouw';
+import { stang, vel } from './bouw';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, teken, tint, type Teken } from './teken';
 
@@ -130,24 +130,6 @@ export const glasbreuk = teken('glasbreuk', (p) => {
 });
 
 /* ---- The bicycle pump ---- */
-
-const FR = kijk(200, 200, 200, { hoek: 30, neer: 12, ver: 1700 }, [220, 476, 420]);
-export const fietspomp = teken('fietspomp', (p) => {
-  p.grond(240, 428, 214, 20, 0.42);
-  wiel(p, FR, 118, 90, 98, 98, { dik: 26, band: 20, spaken: 18 });
-  p.p('M276 246L290 236L298 248L284 258Z', '#8d99a1');
-  // The hose to the valve
-  p.l('M136 388C190 440 246 420 252 360C256 312 260 284 284 248', '#14181b', 15).l('M134 384C188 434 242 416 248 358C252 312 258 282 281 246', '#6b777f', 4, { o: 0.8 });
-  p.p('M268 258L294 234L304 246L280 272Z', '#2b343a');
-  // The barrel, the rod, the grip, the foot
-  p.p('M122 92H138V170H122Z', p.buis('#c3ccd2', 122, 0, 138, 0));
-  p.p('M104 164H156V394H104Z', p.buis('#c4332a', 104, 0, 156, 0)).e(130, 164, 26, 8, '#59656d').p('M102 158H158V176Q130 186 102 176Z', p.buis('#39434a', 102, 0, 158, 0));
-  p.l('M116 184V316', '#ffffff', 4, { o: 0.5 });
-  p.p(blok(52, 62, 156, 34, 17), p.lin(0, 62, 0, 96, [0, '#6b777f'], [0.35, '#2b343a'], [1, '#0d1012'])).p(blok(112, 60, 36, 38, 6), '#59656d');
-  p.p('M52 396Q52 384 66 384H196Q210 384 210 396V410Q210 418 200 418H62Q52 418 52 410Z', p.lin(0, 384, 0, 418, [0, '#6b777f'], [0.4, '#39434a'], [1, '#14181b']));
-  p.e(130, 356, 33, 33, '#2b343a').e(130, 356, 26, 26, '#fdfdfb').l('M130 356L144 340', '#d5382c', 5).e(130, 356, 4, 4, '#1b2125');
-  for (let i = 0; i < 7; i++) p.l('M130 334V339', '#39434a', 2.4, { t: `rotate(${-120 + i * 40} 130 356)` });
-});
 
 /* ---- The gutter under the tiles, from its corner ---- */
 

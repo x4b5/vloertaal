@@ -1,3 +1,6 @@
+import { schroevendraaier } from './echt/tangen';
+import { werkbank } from './echt/tweede';
+import { hamerZelf } from './echt/dagelijks';
 import { steek, zeskant } from './echt/sleutels';
 import { hoofdset } from './echt/tuin';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
@@ -333,25 +336,11 @@ export default {
   // "het gereedschap": the tools — a red toolbox with a screwdriver, a hammer and a wrench in it
   'w.gereedschap': () => (
     <g>
-      <Ground cy={106} rx={46} />
-      {/* Tools sticking out of the box */}
-      <g transform="rotate(-14 38 50)">
-        <rect x="35" y="16" width="5" height="26" rx="2" fill={PAL.steel} />
-        <rect x="31" y="34" width="13" height="26" rx="4" fill={PAL.yellow} />
-      </g>
-      <g transform="rotate(10 64 46)">
-        <rect x="60" y="24" width="7" height="40" rx="3" fill={PAL.wood} />
-        <rect x="50" y="16" width="28" height="11" rx="3" fill={PAL.slate} />
-      </g>
-      <Wrench x={86} y={42} rotate={-70} len={40} />
-      {/* The box */}
-      <path d="M44 62V54Q44 50 48 50H72Q76 50 76 54V62" fill="none" stroke={PAL.slate} strokeWidth="5" />
-      <Shade color={PAL.redShade} opacity={1} at={[112, 84, 18, 30]}>
-        <rect x="14" y="60" width="92" height="44" rx="6" fill={PAL.red} />
-      </Shade>
-      <rect x="14" y="70" width="92" height="5" fill={PAL.redShade} />
-      <rect x="52" y="66" width="16" height="12" rx="2.4" fill={PAL.mist} />
-      <Shine d="M20 84V96" opacity={0.45} />
+      <Ground cy={101} rx={52} />
+      {werkbank()}
+      <g transform="translate(-9 14) scale(.72)">{hamerZelf()}</g>
+      <g transform="translate(64 80) rotate(-52) scale(.4)">{steek()}</g>
+      <g transform="translate(91 66) rotate(-42) scale(.56) translate(-60 -60)">{schroevendraaier()}</g>
     </g>
   ),
 

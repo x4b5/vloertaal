@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { Move, PAL } from '../kit';
+import { teken } from './teken';
 
 /**
  * Safety signs as they hang on a real work floor. Each one is laid next to the sign of ISO 7010 (its number is
@@ -103,3 +104,18 @@ export const oogdoucheBord = () => (
     </g>
   </g>
 );
+
+/** B7, the stop sign as it stands on the street: a red octagon, a white edge, the word STOP in white capitals. */
+export const stopbord = teken('stopbord', (p) => {
+  const acht = (r: number) => `M${Array.from({ length: 8 }, (_, i) => `${(240 + r * Math.cos(Math.PI * (i / 4 + 0.125))).toFixed(1)} ${(218 + r * Math.sin(Math.PI * (i / 4 + 0.125))).toFixed(1)}`).join('L')}Z`;
+  p.p('M226 400H254V478H226Z', p.lin(226, 0, 254, 0, [0, '#7d8a92'], [0.35, '#eef2f4'], [1, '#59656d']));
+  p.p(acht(214), '#8d9aa2', { t: 'translate(4 7)' }).p(acht(214), p.lin(60, 20, 420, 420, [0, '#ffffff'], [1, '#d3dade'])).p(acht(200), p.lin(60, 20, 420, 420, [0, '#d8352b'], [0.5, '#c4261e'], [1, '#a31a14']));
+  // The letters, drawn as on the sign: narrow, thick capitals
+  p.g('translate(240 220) scale(.9) translate(-241 -224)', () => {
+    p.l('M126 184C122 160 72 158 72 188C72 218 128 212 128 246C128 278 74 276 70 250', '#ffffff', 21, { cap: 'butt' });
+    p.l('M144 172H214M179 172V276', '#ffffff', 21, { cap: 'butt' });
+    p.e(268, 218, 32, 47.5, 'none', { stroke: '#ffffff', sw: 21 });
+    p.l('M338 276V172H366C414 172 414 232 366 232H338', '#ffffff', 21, { cap: 'butt' });
+  });
+  p.p('M118 32L362 32L240 210L30 306V130Z', '#ffffff', { o: 0.07 });
+});

@@ -1,5 +1,6 @@
+import { bevestigen } from './echt/tweede';
 import { ring, zeskant } from './echt/sleutels';
-import { lijmblok, lijmfles, lijmstreep, plankOpMuur, schroefMetDraaier } from './echt/handdingen';
+import { lijmblok, lijmfles, lijmstreep } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
@@ -144,22 +145,7 @@ export default {
   // "bevestigen": to fix, attach firmly to a wall — a hand presses a wooden board flat against a brick
   // wall; one screw is all the way in, the second goes in along a sky-blue arrow, and a tick: it sits
   // firm. On the intro card the second screw goes into the wall, along the arrow.
-  'w.bevestigen': () => {
-    const hole: Pt = [67, 52];
-    const out: Pt = [-0.786, 0.618];
-    const across: Pt = [-out[1], out[0]];
-    const at = (k: number, side = 0): Pt => [hole[0] + out[0] * k + across[0] * side, hole[1] + out[1] * k + across[1] * side];
-    return (
-      <g>
-        {plankOpMuur()}
-        <Move kind="from" dx={r1(out[0] * 18)} dy={r1(out[1] * 18)}>
-          {schroefMetDraaier()}
-          <Hand pose="grip" x={r1(at(57)[0] + 5.7)} y={r1(at(57)[1] + 7.3)} rotate={-38} scale={0.66} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-        </Move>
-        <Tick x={100} y={24} r={13} />
-      </g>
-    );
-  },
+  'w.bevestigen': bevestigen,
 
   // "vastzetten": to tighten — from the front: a ring spanner round the hex nut on a bolt in a blue steel
   // plate, its handle out to the lower right; a sky-blue arrow goes round the nut clockwise, and a tick:

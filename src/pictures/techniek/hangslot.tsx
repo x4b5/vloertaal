@@ -1,3 +1,4 @@
+import { krammetje } from '../echt/tweede';
 import { hangslotDicht } from '../echt/dagelijks';
 import { overval } from '../echt/werkplaats';
 import type { JSX } from 'react';
@@ -13,6 +14,7 @@ export default {
       <Move kind="from" dy={-9} once>
         <g transform="translate(15 13) scale(.75)">{hangslotDicht()}</g>
       </Move>
+      {krammetje()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

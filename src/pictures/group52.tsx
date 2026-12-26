@@ -269,7 +269,7 @@ export default {
     <g>
       {wijzerplaat()}
       <Move kind="turn" turn={-90} at={[60, 58]}>{draaigreep()}</Move>
-      <Hand pose="grip" x={60} y={72.5} scale={0.9} skin={SKIN.bram} sleeve={BLUE} arm={67} />
+      <Hand pose="stang" x={62} y={78} scale={0.95} skin={SKIN.bram} sleeve={BLUE} arm={67} />
       <CurveArrow from={[18, 40]} to={[100, 36]} bend={30} color={PAL.sky} width={8} head={13} />
     </g>
   ),

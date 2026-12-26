@@ -789,6 +789,7 @@ The owner asked whether the earplug sign was right, and to check that the signs 
 - Mandatory: a blue disc with a **white** symbol only. No coloured object in the disc; the real thing may lie in front of it (de oordoppen).
 - Warning: a yellow triangle with a **black edge** and a black symbol (`Waarschuwing`). The white triangle with a red edge is a road sign (het gevaar).
 - Prohibition: a red ring and bar, black symbol. A person who may not enter: the walking man (P004), not the road sign for vehicles.
+- The stop sign (de stop) is the real one with the word on it (the owner, 26 December 2026: a sign with a hand does not exist). It is an exception to "No text in pictures".
 - Escape and first aid: green with a white symbol; the man runs through a door.
 
 ## Template
