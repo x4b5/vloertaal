@@ -1,3 +1,4 @@
+import { betonhoop, stortgoot } from './echt/tweede';
 import { Waarschuwing } from './echt/borden';
 import { levenslijn } from './echt/figspul4';
 import { koffiepak } from './echt/signaal';
@@ -30,13 +31,10 @@ export default {
   'w.beton': () => (
     <g>
       <Ground cx={56} cy={104} rx={50} ry={4} />
-      {/* Grey concrete stream and heap */}
-      <path d="M98 66Q104 70 104 80V96" stroke={PAL.line} strokeWidth="6" strokeLinecap="round" fill="none" />
-      <Move kind="sag" grow={0.3} once>
-        <path d="M88 104Q90 92 102 90Q114 92 116 104Z" fill={PAL.line} />
-        <path d="M104 92Q112 94 114 102H106Z" fill={PAL.steel} />
-      </Move>
-      <Betonmixer x={52} y={105} s={0.88} spiegel />
+      <Betonmixer x={48} y={105} s={0.84} spiegel />
+      {/* Out of the drum, down the chute, onto the heap */}
+      <Move kind="sag" grow={0.3} once>{betonhoop()}</Move>
+      {stortgoot()}
     </g>
   ),
 

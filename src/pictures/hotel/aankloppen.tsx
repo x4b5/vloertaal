@@ -35,7 +35,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <RoomDoor led={PAL.red} />
       {/* The fist, knuckles to the door */}
-      <Hand pose="fist" x={46} y={88} rotate={-8} scale={0.92} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="rug" x={46} y={88} rotate={4} scale={0.92} skin={SKIN.bram} sleeve={[PAL.purple, PAL.purpleShade]} />
       {/* The knock */}
       <g fill="none" stroke={PAL.slateDark} strokeWidth="3.4">
         <path d="M30 52Q24 62 30 72" />

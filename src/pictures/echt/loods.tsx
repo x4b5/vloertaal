@@ -1,3 +1,4 @@
+import { beamerRug } from './tweede';
 import { CurveArrow, Tick } from '../kitMeer';
 import { Move, PAL } from '../kit';
 import { doos, pallet } from './doos';
@@ -152,25 +153,14 @@ const dia = teken('projectiebeeld', (p) => {
     p.e(214, 92, 19, 19, '#ffd95e').p('M44 176L104 108L150 158L186 124L270 190V212H44Z', '#5f9a4a').p('M44 196Q120 172 180 190T270 186V212H44Z', '#3f7a38').p('M104 108L124 130L110 134L98 126L88 126Z', '#eef6f8');
   });
 });
-const beamerArt = teken('beamer', (p) => {
-  p.grond(344, 420, 124, 22, 0.42);
-  // Seen from its front corner: the lens in the front, on our left
-  p.p('M236 340L236 396Q238 404 246 406L344 424Q352 424 360 420L452 376Q458 372 458 364V314Z', '#a9b3b9');
-  p.p('M236 336Q236 328 246 324L346 288Q352 286 360 288L450 304Q458 306 458 314L352 354Z', p.lin(236, 290, 458, 354, [0, '#ffffff'], [1, '#d3dade']));
-  p.p('M236 336L352 354V424Q346 424 340 423L246 406Q236 404 236 396Z', p.lin(236, 336, 352, 424, [0, '#eef1f2'], [1, '#c0c9ce']));
-  p.p('M352 354L458 314V364Q458 372 452 376L360 420Q356 424 352 424Z', p.lin(352, 0, 458, 0, [0, '#b4bec4'], [1, '#8b979f']));
-  p.e(284, 374, 33, 31, '#2b343a').e(283, 373, 25, 24, p.rad(276, 364, 30, 30, [0, '#8fd0f0'], [0.45, '#2f6f96'], [1, '#0c1a24'])).e(275, 364, 6, 5, '#ffffff', { o: 0.9 });
-  p.l('M328 366V404M338 368V406', '#8b979f', 4).l('M374 372L440 342M374 384L440 354M374 396L440 366', '#59656d', 4, { o: 0.8 });
-  p.p('M330 312L372 300L400 306L358 319Z', '#59656d').e(366, 309, 6, 3, '#6fdc7a');
-});
 export const beamer = () => (
   <g>
     {doek()}
     <Move kind="show" once>
       {dia()}
-      <path d="M71 90L11 13L67.5 53Z" fill="#fff3bd" opacity=".45" />
-      <path d="M71 90L11 53L67.5 13Z" fill="#fff3bd" opacity=".32" />
+      <path d="M58 82L10 12H69L66 82Z" fill="#fff3bd" opacity=".34" />
+      <path d="M58 82L10 54H69L66 82Z" fill="#fff3bd" opacity=".3" />
     </Move>
-    {beamerArt()}
+    {beamerRug()}
   </g>
 );

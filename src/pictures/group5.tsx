@@ -1,5 +1,4 @@
 import { koortsstaaf } from './echt/mensspul';
-import { stethoscoop } from './echt/dagelijks';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
 import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -131,7 +130,19 @@ export default {
 
 
   // "de dokter": the doctor — a stethoscope and a medical cross.
-  'w.dokter': stethoscoop,
+  'w.dokter': () => (
+    <g>
+      <Bust who="henk" x={54} y={124} scale={0.86} expr="pleased" trui={['#eef2f4', '#aebac2']} reach={[{ side: 'r', pose: 'pinch', x: 92, y: 96, rotate: -8, scale: 0.6, elbow: [104, 122], keep: true, hold: (
+        <>
+          {/* The stethoscope round his neck; he holds its end to listen */}
+          <path d="M41 84C40 100 46 108 54 110C63 108 68 100 67 84M54 110C54 124 76 126 82 108L92 82" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" strokeLinecap="round" />
+          <path d="M41 84C40 100 46 108 54 110C63 108 68 100 67 84M54 110C54 124 76 126 82 108L92 82" fill="none" stroke={PAL.steel} strokeWidth="1" strokeLinecap="round" />
+          <circle cx="93" cy="76" r="7.4" fill={PAL.steelDark} />
+          <circle cx="92.4" cy="75.4" r="5.4" fill={PAL.mist} />
+        </>
+      ) }]} />
+    </g>
+  ),
 
   // "de pijn": the pain — Bram squeezes his eyes shut, grimaces and grips his sore upper arm;
   // short red throb marks where it hurts.

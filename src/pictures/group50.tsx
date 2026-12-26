@@ -1,3 +1,4 @@
+import { snelweg } from './echt/tweede';
 import { PalletFront, Pin } from './gedeeld';
 import { pakje } from './echt/dagding';
 import { flesGeel } from './echt/gieten';
@@ -389,13 +390,12 @@ export default {
   // on.
   'w.file': () => (
     <g>
-      <Ground cx={60} cy={55} rx={52} ry={3} />
-      <Auto kleur={PAL.green} x={22} y={52} s={0.34} />
-      <Auto kleur="#c9d0d5" x={60} y={52} s={0.34} />
-      <Auto kleur="#b92a21" x={98} y={52} s={0.34} />
-      <Ground cx={60} cy={101} rx={54} ry={4} />
-      <Auto kleur={PAL.blue} x={31} y={101} s={0.5} />
-      <Auto kleur={PAL.yellow} x={89} y={101} s={0.5} />
+      <clipPath id="file-weg"><rect x="2" y="14" width="116" height="92" rx="2" /></clipPath>
+      <g clipPath="url(#file-weg)">
+        {snelweg()}
+        {(['#b92a21', '#c9d0d5', PAL.green, PAL.blue] as const).map((k, i) => <Auto key={k} kleur={k} x={10 + i * 33} y={75} s={0.33} />)}
+        {(['#c9d0d5', PAL.yellow, '#b92a21'] as const).map((k, i) => <Auto key={k} kleur={k} x={14 + i * 45} y={102} s={0.45} />)}
+      </g>
     </g>
   ),
 

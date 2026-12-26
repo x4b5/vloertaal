@@ -21,8 +21,8 @@ export default {
       <path d="M52 60Q60 66 68 60M34 88Q58 92 84 88M46 70Q50 75 49 81M74 70Q70 75 71 81" fill="none" stroke={DOUGH.shade} strokeWidth="1.8" />
       <Shine d="M25 78Q26 67 35 60" color={DOUGH.light} width={3.4} opacity={0.9} />
       {/* The two hands kneading it: the heels in the dough, the fingers over its top */}
-      <Hand pose="side" x={22} y={27} rotate={146} scale={0.86} skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
-      <Hand pose="side" x={98} y={27} rotate={-146} scale={0.86} mirror skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
+      <Hand pose="side" x={22} y={27} rotate={146} scale={0.86} mirror skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
+      <Hand pose="side" x={98} y={27} rotate={-146} scale={0.86} skin={SKIN.amina} sleeve={['#f4f7f9', '#d3dde3']} />
       <g fill="#fff" opacity=".9">
         <circle cx="28" cy="93" r="1.4" /><circle cx="92" cy="94" r="1.6" /><circle cx="102" cy="88" r="1.2" /><circle cx="18" cy="86" r="1.2" />
       </g>

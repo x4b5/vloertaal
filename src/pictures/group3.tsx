@@ -1,8 +1,9 @@
+import { stopbord } from './echt/borden';
 import { vluchtman } from './echt/borden';
 import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Motion, Ground, Hand, Move, PAL, Shade, Shine } from './kit';
+import { Box, Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { Boot, Glove, HardHat, Vest } from './gear';
 
@@ -88,16 +89,9 @@ export default {
           <path d="M24 122H53M67 122H96" stroke={PAL.silver} strokeWidth="7" />
           <path d="M24 125H53M67 125H96" stroke={PAL.silverShade} strokeWidth="2" />
         </g>
-      )} reach={[
-        { side: 'l', pose: 'side', x: 32, y: 50, rotate: 6, scale: 0.5, elbow: [16, 82], keep: true, hold: (
-          <Move kind="from" dy={-12}>
-            <HardHat x={56} y={37} s={0.54} worn />
-          </Move>
-        ) },
-        { side: 'r', pose: 'side', x: 80, y: 50, rotate: -6, scale: 0.5, mirror: true, elbow: [96, 82] },
-      ]} />
-      {/* Short lines beside the hat: it is coming down */}
-      <path d="M18 10V22M94 10V22" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".75" />
+      )} />
+      {/* The hat goes on her head */}
+      <Move kind="from" dy={-12}><HardHat x={56} y={49} s={0.56} worn /></Move>
     </g>
   ),
 
@@ -121,16 +115,7 @@ export default {
   ),
 
   // "stop": a red octagon with a raised flat hand (the stop gesture)
-  'w.stop': () => (
-    <g>
-      <path d="M43 12H77L106 41V75L77 104H43L14 75V41Z" fill={PAL.redShade} stroke={PAL.redShade} strokeWidth="6" strokeLinejoin="round" transform="translate(0 4)" />
-      <Shade color={PAL.redShade} opacity={1} at={[112, 60, 22, 60]}>
-        <path d="M43 12H77L106 41V75L77 104H43L14 75V41Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
-      </Shade>
-      <path d="M45 18H75L100 43V73L75 98H45L20 73V43Z" fill="none" stroke={PAL.white} strokeWidth="3.4" strokeLinejoin="round" opacity=".9" />
-      <Hand pose="stop" x={60} y={90} scale={1.12} skin={[PAL.white, PAL.paperShade]} />
-    </g>
-  ),
+  'w.stop': stopbord,
 
   // "help": Jada calls for help — both arms up, waving her hands. Drawing review 20 December 2026: with a
   // calm face the raised arms read as "hooray"; now her face is afraid (brows pulled up), her mouth wide

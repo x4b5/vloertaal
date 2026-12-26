@@ -1,5 +1,4 @@
-import { kopwand, metselwerk } from './steen';
-import { blok, teken, tint, type Teken } from './teken';
+import { blok, teken, tint } from './teken';
 
 /** Things that a hand in a picture holds or takes, in "Echt licht". */
 
@@ -77,38 +76,6 @@ export const kruiden = teken('hand-kruiden', (p) => {
   }
 });
 
-/** A brick wall with a wooden board on it: one screw is in, the other hole waits. */
-export const plankOpMuur = teken('hand-plankmuur', (p) => {
-  p.grond(200, 432, 180, 14, 0.4);
-  metselwerk(p, 34, 84, 318, 346, { sl: 92, sh: 34 });
-  kopwand(p, 352, 84, 52, 346, 30, 34);
-  p.p('M34 84L86 54H404L352 84Z', '#c9775a').l('M60 69H378', '#8f8375', 3, { o: 0.6 });
-  p.p(blok(66, 158, 262, 112, 3), '#2b1206', { o: 0.4, t: 'translate(8 10)' });
-  p.p('M328 154L340 148V258L328 266Z', '#7a5026').p('M60 154L72 148H340L328 154Z', '#f3dcb4');
-  p.v(blok(60, 154, 268, 112, 2), p.lin(60, 154, 328, 266, [0, '#e5bd84'], [1, '#c08d50']), () => {
-    for (let i = 0; i < 11; i++) p.l(`M56 ${162 + i * 10}C120 ${156 + i * 10 + los(i, 8)} 200 ${170 + i * 10 - los(i + 3, 10)} 332 ${160 + i * 10}`, '#8f5f2c', 1.4 + los(i + 5, 1.6), { o: 0.4 });
-    p.e(206, 226, 17, 8, '#8f5f2c', { o: 0.6 }).e(206, 226, 9, 4, '#5e3a16', { o: 0.7 });
-  });
-  schroefkop(p, 104, 208, 19);
-  p.e(268, 208, 11, 11, '#3a200c').e(270, 210, 8, 8, '#1b0d04');
-});
-/** The head of a cross-head screw. */
-const schroefkop = (p: Teken, x: number, y: number, r: number) => {
-  p.e(x + 2, y + 4, r, r, '#2b1206', { o: 0.45 }).e(x, y, r, r, p.rad(x - r * 0.4, y - r * 0.5, r * 1.8, r * 1.8, [0, '#ffffff'], [0.5, '#b7c2c9'], [1, '#59656d']));
-  const [a, b] = [r * 0.2, r * 0.68];
-  p.p(`M${x - a} ${y - b}H${x + a}V${y - a}H${x + b}V${y + a}H${x + a}V${y + b}H${x - a}V${y + a}H${x - b}V${y - a}H${x - a}Z`, '#39434a').l(`M${x - a} ${y - b}V${y - a}H${x - b}`, '#1b2226', 1.6, { o: 0.7 });
-};
-/** The second screw half in the wood and the screwdriver on it: drawn along the x axis from the hole at (0, 0). */
-export const schroefMetDraaier = teken('hand-draaier', (p) => p.g('translate(268 208) rotate(141.8)', () => {
-  p.p('M0 -7L62 -9V9L0 7Z', p.lin(0, -9, 0, 9, [0, '#f4f7f8'], [0.45, '#a9b5bc'], [1, '#55616a']));
-  for (let i = 0; i < 6; i++) p.p(`M${6 + i * 9.5} -11L${12 + i * 9.5} -12L${8 + i * 9.5} 12L${2 + i * 9.5} 11Z`, '#7b8890').l(`M${7 + i * 9.5} -10L${4 + i * 9.5} 10`, '#f4f7f8', 1.6);
-  p.p('M60 -9L74 -20V20L60 9Z', p.lin(0, -20, 0, 20, [0, '#ffffff'], [0.5, '#a9b5bc'], [1, '#4a555d'])).p('M74 -20Q80 0 74 20Z', '#8d99a1');
-  // The blade, then the handle: two materials, ribs for the fingers
-  p.p('M76 -5L86 -8H150V8H86L76 5Z', p.lin(0, -8, 0, 8, [0, '#f4f7f8'], [0.45, '#98a5ad'], [1, '#48535b']));
-  p.p('M148 -13H160C168 -20 180 -22 192 -20C222 -15 258 -17 276 -22C294 -24 302 -14 302 0S294 24 276 22C258 17 222 15 192 20C180 22 168 20 160 13H148Z', p.lin(0, -22, 0, 22, [0, '#ffb16a'], [0.35, '#ee7a22'], [1, '#8f3d06']));
-  for (const y of [-12, 0, 12]) p.p(`M184 ${y - 3}H278V${y + 3}H184Z`, '#232b30', { o: 0.8 });
-  p.l('M160 -12C180 -18 240 -10 284 -17', '#ffe2c2', 3, { o: 0.7 });
-}));
 
 /** A piece of wood with a bead of glue on it, and the bottle that lays it (`lijmfles`: its nozzle at (232, 280)). */
 export const lijmblok = teken('hand-lijmblok', (p) => {
