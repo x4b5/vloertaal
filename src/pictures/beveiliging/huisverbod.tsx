@@ -6,8 +6,8 @@ import { Figure } from '../bust';
 import { Ground, PAL } from '../kit';
 
 export default {
-  // "het huisverbod": the ban — a guard sends a person away from the front of a shop, where they may not
-  // come in any more.
+  // "het huisverbod": the ban — the front of a shop with a big "no entry for people" sign on it, and a
+  // person in a grey hood who walks away from it.
   'w.huisverbod': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={52} ry={4} />

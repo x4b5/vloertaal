@@ -13,7 +13,7 @@ const PLATEN: Record<string, string> = {
   '2': 'w.alarmlabel w.brandbaar w.chatbot w.duren w.filmpje w.huisregels w.inloggen w.nlalert w.opladen w.post w.schakelaar w.stopcontact w.tegellijm w.telefoonnummer w.tht w.uitloggen w.uitnodiging w.uren w.virus w.waterdruk w.weerbericht w.werktijd',
   '3': 'w.alarmmelding w.echo w.gevarendriehoek w.halfuur w.kwartier w.lagenmaatlat w.meterkast w.multimeter w.sollicitatiebrief w.spiegel w.straatnaam w.uur w.vangplaat',
   '4': 'w.alarmlichten w.babyfoon w.computer w.kl.pak w.klok w.minuut w.scanner w.scherm w.systeem w.tas w.werkinstructie',
-  '5': 'w.beeldscherm w.bestand w.labjas w.laskap w.pinapparaat w.spuitmiddelen w.vuilniszak w.whiteboard zg.batterij',
+  '5': 'w.beeldscherm w.bestand w.laskap w.pinapparaat w.spuitmiddelen w.vuilniszak w.whiteboard zg.batterij',
   '7': 'w.portofoon w.wijzigen',
   '8': 'w.zorgdossier',
   '9': 'e.brievenbus w.meterstand',

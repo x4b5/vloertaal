@@ -82,7 +82,8 @@ export default {
     </g>
   ),
 
-  // "de hobby": the hobby — something for your free time: a guitar.
+  // "de hobby": the hobby — (memory picture): things for free time together: a guitar, a painter's
+  // palette with a brush and a football.
   'w.hobby': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={48} ry={4} />
