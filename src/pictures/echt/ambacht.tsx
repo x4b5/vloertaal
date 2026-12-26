@@ -30,8 +30,9 @@ const touw = (p: Teken, x: number, y0: number, y1: number, w: number): void => {
 export const belTouw = teken('beltouw', (p) => { touw(p, 232, 320, 480, 17); p.p('M222 318C222 308 242 308 242 318L246 336H218Z', '#8f6a3c'); });
 
 export const deurMetSlot = teken('deurmetslot', (p) => {
-  // A painted front door, a bit open to us on the right edge
-  p.p('M388 26L420 10V452L388 470Z', p.lin(388, 0, 420, 0, [0, '#1c4a38'], [1, '#0e2a1f'])).p(blok(24, 26, 364, 444, 2), p.lin(24, 26, 388, 470, [0, '#4a9a78'], [0.5, '#2f7a5c'], [1, '#1f5741']));
+  // A painted front door, shut in its white frame; the bolt goes across the gap into the frame
+  p.p('M384 14H396V470H384Z', '#0b1f17').p('M394 10H456V470H394Z', p.lin(394, 0, 456, 0, [0, '#c5cdd1'], [0.12, '#ffffff'], [0.8, '#e6eaec'], [1, '#aeb8bd'])).l('M414 10V470', '#b9c2c7', 3).p('M380 272H400V304H380Z', p.lin(0, 272, 0, 304, [0, '#ffe9a6'], [0.5, '#c39431'], [1, '#6f4e12']));
+  p.p(blok(24, 26, 364, 444, 2), p.lin(24, 26, 388, 470, [0, '#4a9a78'], [0.5, '#2f7a5c'], [1, '#1f5741']));
   for (const [y, h] of [[62, 150], [252, 190]]) {
     p.p(blok(56, y, 184, h, 2), '#1c4a38').p(blok(62, y + 6, 178, h - 6, 2), '#62b18f').p(blok(64, y + 8, 170, h - 14, 2), p.lin(64, y, 234, y + h, [0, '#2a7053'], [1, '#358464']));
     p.p(`M64 ${y + 8}H234L222 ${y + 20}H76V${y + h - 18}L64 ${y + h - 6}Z`, '#1c4a38', { o: 0.5 });
@@ -44,10 +45,13 @@ export const deurMetSlot = teken('deurmetslot', (p) => {
   // The cylinder
   p.p('M299 262A25 25 0 0 1 314 307V322A15 15 0 0 1 284 322V307A25 25 0 0 1 299 262Z', p.lin(276, 262, 322, 336, [0, '#ffe9a6'], [0.5, '#c39431'], [1, '#6f4e12'])).e(299, 288, 14, 14, '#7a5714').p('M296 276H302V300H296Z', '#22190a');
 });
-/** The key in that lock, its bow to the left: turns with the hand. */
+/** The key in that lock: it goes straight into the door, so it comes out towards us, down to the left. */
 export const sleutelInSlot = teken('sleutelinslot', (p) => {
-  p.p('M206 281H299V295H206Z', p.lin(0, 281, 0, 295, [0, '#ffffff'], [0.5, '#a9b4bb'], [1, '#59646c'])).l('M214 288H290', '#59646c', 2);
-  p.p('M112 262C128 244 166 246 182 258C194 266 210 268 210 288S194 310 182 318C166 330 128 332 112 314C100 300 100 276 112 262ZM132 274A14 14 0 1 0 132 302A14 14 0 1 0 132 274Z', p.lin(110, 246, 190, 330, [0, '#ffffff'], [0.35, '#c3ccd2'], [0.7, '#87949c'], [1, '#59646c']));
+  p.p('M291 279L307 297L262 334L246 314Z', p.lin(262, 290, 280, 316, [0, '#ffffff'], [0.5, '#a9b4bb'], [1, '#59646c'])).l('M300 291L256 326', '#59646c', 2.4);
+  p.g('translate(226 344) rotate(-39)', () => {
+    const d = 'M32 -13C24 -36 -4 -42 -26 -32C-46 -22 -46 22 -26 32C-4 42 24 36 32 13Z';
+    p.p(d, '#4b565e', { t: 'translate(-1 6)' }).p(d, p.lin(0, -36, 0, 36, [0, '#ffffff'], [0.4, '#c3ccd2'], [1, '#7d8a93'])).p('M20 -10C14 -24 -6 -28 -20 -22', 'none', { stroke: '#ffffff', sw: 3, o: 0.8 });
+  });
 });
 
 export const lakplaat = teken('lakplaat', (p) => {

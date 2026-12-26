@@ -1,4 +1,4 @@
-import { teken, tint, type Teken } from './teken';
+import { blok, teken, tint, type Teken } from './teken';
 
 /** Tools with a long stick and a pair of scissors, redrawn in the round of 26 December 2026. In a box of 480. */
 
@@ -77,4 +77,18 @@ export const hoofdset = teken('hoofdset', (p) => {
   p.l(band, '#14181b', 17).l(band, '#7b878f', 5, { t: 'translate(-2 -3)' });
   p.p('M154 180Q156 166 174 166H190Q204 168 206 184L208 232Q206 250 190 250H172Q156 248 154 232Z', p.lin(154, 0, 208, 0, [0, '#8b98a0'], [0.4, '#39434a'], [1, '#14181b'])).p('M162 186Q164 176 174 176H182V240H174Q164 238 162 230Z', '#aeb9c0', { o: 0.35 });
   p.l('M182 246C190 280 222 292 262 280', '#20272c', 8).p('M254 268Q276 264 280 276T262 292Q250 290 254 268Z', '#14181b');
+});
+
+/** The control room's desk with a screen turned to the one who sits at its left, and the office chair (its hip at (104, 312)). */
+export const meldtafel = teken('meldtafel', (p) => {
+  p.grond(250, 428, 216, 14, 0.4);
+  // The chair
+  p.l('M104 340V398M62 414L104 398L148 414M104 398V414', '#39434a', 9).e(62, 419, 7, 7, '#14181b').e(104, 420, 7, 7, '#14181b').e(148, 419, 7, 7, '#14181b');
+  p.p('M44 214C44 202 64 202 66 214L78 330H58Z', p.lin(44, 0, 78, 0, [0, '#2b343a'], [0.5, '#59646c'], [1, '#20272c'])).p(blok(56, 326, 104, 20, 9), p.lin(0, 326, 0, 346, [0, '#6b777f'], [1, '#20272c']));
+  // The desk
+  p.p('M196 292H210V424H196ZM400 292H440V424H400Z', p.lin(196, 0, 440, 0, [0, '#8b98a0'], [1, '#59646c'])).p('M172 276L198 260H462L444 276Z', p.lin(0, 260, 0, 276, [0, '#f4f6f7'], [1, '#cfd6da'])).p('M172 276H444V292H172Z', p.lin(0, 276, 0, 292, [0, '#aeb9c0'], [1, '#6f7c85'])).p('M444 276L462 260V274L444 292Z', '#4b565e');
+  p.p('M198 272L212 264H284L274 272Z', '#20272c').l('M212 267H278M206 270H274', '#8b98a0', 1.6);
+  // The screen, its picture to the left: a plan of the building with the alarm
+  p.e(362, 268, 36, 6, '#20272c').p('M354 240H374L378 268H348Z', '#4b565e').p('M408 146L418 150V244L408 250Z', '#0b0e10').p('M306 166L408 146V250L306 242Z', '#20272c');
+  p.p('M313 172L401 155V242L313 236Z', p.lin(313, 155, 401, 242, [0, '#2f6f9f'], [1, '#16384f'])).l('M326 186L386 176V226L326 222ZM352 182V198M326 204L352 202M386 204L366 204V225', '#cfe6f3', 2.6).e(376, 190, 6, 7, '#ef4a38').e(376, 190, 11, 12, 'none', { stroke: '#ef4a38', sw: 2 });
 });
