@@ -15,8 +15,8 @@ export default {
       {/* The machine and its open inside */}
       {schakelkast()}
       {/* Bram reaching in with the screwdriver */}
-      <Figure who="bram" x={84} y={104} s={0.92} step={0.3} left expr="thinking" near={[[16, -66], [28, -64]]}>
-        <g transform="translate(30 -64)">
+      <Figure who="bram" x={84} y={104} s={0.92} step={0.3} left expr="thinking" gaze={[1, 0.5]} near={[[13, -62], [25, -62]]}>
+        <g transform="translate(26 -62) rotate(-24) scale(.8 1)">
           <g transform="translate(0 -60)">{draaier()}</g>
         </g>
       </Figure>

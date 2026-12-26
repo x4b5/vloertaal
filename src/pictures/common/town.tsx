@@ -1,3 +1,4 @@
+import { Season } from '../echt/vijfde';
 import { wandelpad } from '../echt/figspul2';
 import { appelkist } from '../echt/dagding';
 import { Blad } from '../zitten';
@@ -26,18 +27,6 @@ import { koken } from '../echt/vuur';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
 const View = ({ land, children }: { land: () => JSX.Element; children?: ReactNode }) => <g strokeLinejoin="round" strokeLinecap="round">{land()}{children}</g>;
-
-const CROWN = [[60, 34, 22], [38, 50, 18], [82, 50, 18], [60, 56, 22]] as const;
-/** The same tree in the four seasons. */
-const Season = ({ ground, crown, children }: { ground: string; crown?: string; children?: ReactNode }) => (
-  <g strokeLinecap="round" strokeLinejoin="round">
-    <ellipse cx="60" cy="103" rx="48" ry="8" fill={ground} />
-    <path d="M54 104Q57 84 55 62H65Q63 84 66 104Z" fill={PAL.brown} />
-    <path d="M59 68L40 44M61 66L80 42M60 62V28M48 54L36 54M72 52L86 54M60 44L70 32M60 48L50 34" fill="none" stroke={PAL.brown} strokeWidth="4.4" />
-    {crown && <Kruin bollen={CROWN} kleur={crown} />}
-    {children}
-  </g>
-);
 
 /** A calendar page; a tick is a day it happens. */
 const Row = ({ on }: { on: readonly number[] }) => (

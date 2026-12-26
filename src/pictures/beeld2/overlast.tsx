@@ -20,8 +20,8 @@ export default {
       </g>
       {/* Henk on the other side, his hands over his ears */}
       <Bust who="henk" x={90} y={126} scale={0.6} emotion="pain" bold reach={[
-        { side: 'l', pose: 'side', x: 75.5, y: 90, rotate: 10, scale: 0.4, elbow: [70, 108] },
-        { side: 'r', pose: 'side', x: 104.5, y: 90, rotate: -10, scale: 0.4, mirror: true, elbow: [111, 108] },
+        { side: 'l', pose: 'side', x: 71.5, y: 96, rotate: 14, scale: 0.46, elbow: [63, 114] },
+        { side: 'r', pose: 'side', x: 108.5, y: 96, rotate: -14, scale: 0.46, mirror: true, elbow: [116, 114] },
       ]} />
     </g>
   ),

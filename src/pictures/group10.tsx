@@ -344,15 +344,15 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 76, y: 112, rotate: 6, scale: 0.46, elbow: [68, 124], keep: true, hold: (
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 81, y: 104, rotate: 4, scale: 0.6, elbow: [84, 122], keep: true, hold: (
         <Move kind="turn" turn={-25} at={[75, 96]}>
-          <g transform="rotate(6 75 80)">
-            <Telefoon x={65} y={60} w={20} h={37} />
+          <g transform="rotate(4 78 78)">
+            <Telefoon x={68.5} y={56} w={20} h={38} />
           </g>
         </Move>
       ) }]} />
-      <Bubble x={64} y={4} w={48} h={42} naar={[48.3, 81.9, 74]} zak={7.5}>
-        <Calendar x={74} y={15} w={28} h={26} mark={6} />
+      <Bubble x={66} y={3} w={46} h={38} naar={[48.3, 81.9, 74]} zak={7.5}>
+        <Calendar x={76} y={12} w={26} h={24} mark={6} />
       </Bubble>
     </g>
   ),

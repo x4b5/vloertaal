@@ -242,14 +242,14 @@ export const ringEnHorloge = teken('ring-en-horloge', (p) => {
 
 /** An oil can with its long spout over a gear wheel. */
 export const oliekan = teken('oliekan', (p) => {
-  p.grond(330, 436, 120, 18, 0.42);
+  p.grond(372, 436, 90, 16, 0.42);
   // The gear
-  p.g('translate(340 354)', () => {
+  p.g('translate(376 354)', () => {
     let d = ''; const n = 11;
     for (let i = 0; i < n; i++) { const a = (i / n) * 6.2832; const q = (s: number, h: number) => `${(Math.cos(a + h) * s).toFixed(1)} ${(Math.sin(a + h) * s).toFixed(1)}`; d += `${i ? 'L' : 'M'}${q(64, -0.2)}L${q(84, -0.12)}L${q(84, 0.12)}L${q(64, 0.2)}`; }
     p.p(`${d}Z`, '#39434a', { t: 'translate(13 -5)' }).p(`${d}Z`, '#59656d', { t: 'translate(6 -2)' }).p(`${d}Z`, p.lin(-80, -80, 80, 80, [0, '#f1f4f5'], [0.45, '#a5b1b8'], [1, '#59656d']));
     p.e(0, 0, 50, 50, 'none', { stroke: '#6b7881', sw: 3 }).e(0, 0, 25, 25, '#39434a').e(4, -2, 20, 21, '#fffef8').p('M-6 -30H8V-18H-6Z', '#39434a');
-    p.gloed(-6, -60, 34, 9, '#d99a1c', 0.8);
+    p.gloed(36, -62, 30, 9, '#d99a1c', 0.8);
   });
   p.g('translate(148 214) rotate(24)', () => {
     p.l('M-60 -46C-124 -76 -146 6 -92 58', '#1c2429', 20).l('M-62 -50C-120 -78 -144 4 -96 50', '#7f8c95', 5);

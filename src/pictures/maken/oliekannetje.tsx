@@ -10,7 +10,7 @@ export default {
     <g>
       {oliekan()}
       <Move kind="drop" dy={-6}>
-        <path d="M91.5 58Q96 64 96 67A4.5 4.5 0 0 1 87 67Q87 64 91.5 58Z" fill={PAL.yellowShade} />
+        <path transform="translate(11.5 -2)" d="M91.5 58Q96 64 96 67A4.5 4.5 0 0 1 87 67Q87 64 91.5 58Z" fill={PAL.yellowShade} />
       </Move>
     </g>
   ),

@@ -1,7 +1,8 @@
+import { spellen } from './echt/vijfde';
+import { ontbijt } from './echt/vijfde';
 import { Waarschuwing } from './echt/borden';
 import { jongplantje } from './echt/figspul';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
-import { Zon } from './echt/vast';
 import { bespoten, gewas, oogstplant } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
 import { oogDichtbij } from './echt/bijplekken';
@@ -176,27 +177,7 @@ export default {
 
   // "spellen": to spell — Bram says a word one letter at a time: in his bubble three separate letter
   // blocks with a dot between each (no letters drawn: no text in pictures), and his finger up: one by one.
-  'w.spellen': () => (
-    <g>
-      <g transform="translate(13 0) scale(0.88)">
-        <Bubble x={40} y={10} w={72} h={40} naar={[40.3, 93.6, 54.8]} zak={6.5}>
-          {[54, 76, 98].map((cx) => (
-            <g key={cx}>
-              <rect x={cx - 8} y={23} width="16" height="17" rx="1.5" fill={PAL.yellowShade} />
-              <rect x={cx - 8} y={20} width="16" height="17" rx="1.5" fill={PAL.yellow} />
-              <rect x={cx - 4.5} y={23.5} width="9" height="10" rx="1" fill={PAL.yellowShine} />
-            </g>
-          ))}
-          <circle cx="65" cy="30" r="2" fill={PAL.line} />
-          <circle cx="87" cy="30" r="2" fill={PAL.line} />
-        </Bubble>
-      </g>
-      <g transform="translate(-7 -21) scale(1.18)">
-        {/* His finger up, the arm from the shoulder (6 December 2026) */}
-        <Bust who="bram" x={36} y={124} scale={0.6} talk bold reach={[{ side: 'r', pose: 'point', x: 80, y: 92, rotate: -4, scale: 0.56, elbow: [78, 118] }]} />
-      </g>
-    </g>
-  ),
+  'w.spellen': spellen,
 
   // "het telefoonnummer": the phone number — a phone with its keypad, the number typed above it
   // and the green call button
@@ -461,28 +442,7 @@ export default {
   ),
 
   // "het ontbijt": the breakfast — bread with cheese on a plate, a glass of milk, the morning sun
-  'w.ontbijt': () => (
-    <g>
-      <Ground cy={100} rx={46} ry={4} />
-      {/* Sun */}
-      <Zon x={24} y={26} r={12.5} />
-      {/* Plate */}
-      <ellipse cx="50" cy="92" rx="38" ry="11" fill={PAL.paperShade} />
-      <ellipse cx="50" cy="90" rx="38" ry="10" fill={PAL.white} />
-      <ellipse cx="50" cy="90" rx="26" ry="6.4" fill={PAL.paper} />
-      {/* A slice of bread standing up, a slice of cheese on it */}
-      <path d="M28 90V60Q22 54 26 48Q30 40 42 42Q50 36 58 42Q70 40 74 48Q78 54 72 60V90Z" fill={PAL.cardShade} />
-      <path d="M32 88V60Q27 55 30 50Q33 45 42 47Q50 42 58 47Q67 45 70 50Q73 55 68 60V88Z" fill="#f0c48a" />
-      <path d="M34 64H70L66 84H38Z" fill={PAL.yellow} />
-      <circle cx="46" cy="72" r="3" fill={PAL.yellowShade} />
-      <circle cx="58" cy="77" r="2.4" fill={PAL.yellowShade} />
-      {/* Glass of milk */}
-      <path d="M82 48H106L103 96Q103 98 100 98H88Q85 98 85 96Z" fill={PAL.ice} opacity=".5" />
-      <path d="M83.4 58H104.6L103 96Q103 98 100 98H88Q85 98 85 96Z" fill={PAL.white} />
-      <path d="M96 58H104.6L103 96Q103 98 100 98H96Z" fill={PAL.paperShade} />
-      <Shine d="M88 64V86" opacity={0.9} color={PAL.ice} width={3} />
-    </g>
-  ),
+  'w.ontbijt': ontbijt,
 
   // "bewegen": to move, to be active — Jada walks with big steps, swinging her arms. On the intro
   // card she walks in from the left.
