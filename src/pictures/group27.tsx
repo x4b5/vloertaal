@@ -115,7 +115,7 @@ function TwoWeeks({ next }: { next: boolean }) {
       <Week y={bottom} h={h} filled={next ? () => true : undefined} extra={next ? undefined : sun} />
       {next
         ? <Arrow from={[ax, top + h + 9]} to={[ax, bottom - 2]} color={PAL.navy} width={5} head={8} />
-        : <Arrow from={[ax, bottom - 4]} to={[ax, top + h + 9]} color={PAL.navy} width={5} head={8} />}
+        : <Arrow from={[ax, bottom - 2]} to={[ax, top + h + 7.5]} color={PAL.navy} width={4.4} head={6.5} />}
     </g>
   );
 }

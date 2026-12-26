@@ -1,3 +1,4 @@
+import { lasthaak } from '../echt/veertiende';
 import { useId, type JSX } from 'react';
 import { Move, PAL, Shade, Shine, r1 } from '../kit';
 
@@ -68,9 +69,7 @@ export default {
       </g>
       <Move kind="from" dy={18}>
         {chain(55, 61, 82)}
-        <rect x="50" y="80" width="10" height="7" rx="2" fill={PAL.slate} />
-        <path d="M55 86V90A11 11 0 0 1 33 90V87" fill="none" stroke={PAL.steel} strokeWidth="7.5" strokeLinecap="round" />
-        <path d="M53.4 87V90A9.4 9.4 0 0 1 50.6 96.6" fill="none" stroke={PAL.mist} strokeWidth="2.4" strokeLinecap="round" />
+        {lasthaak()}
       </Move>
       {/* The pendant with its up and down buttons */}
       <rect x="79" y="64" width="16" height="32" rx="4" fill={PAL.slate} />

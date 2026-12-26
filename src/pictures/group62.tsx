@@ -1,9 +1,9 @@
+import { muurplug } from './echt/veertiende';
 import { spijkerInHout } from './echt/dertiende';
 import { schroevendraaier } from './echt/tangen';
 import { bitje } from './echt/werktuig';
 import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
-import { Ground, PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 62 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -33,34 +33,6 @@ import { Ground, PAL, Shine } from './kit';
  * red ribbed plug with a screw in it, a green handle on a long steel shaft, a nail upright in wood.
  */
 
-/** A darker step of steel, for the shade side of metal parts (reads on the dark card). */
-const STEEL_DARK = '#6b7680';
-
-/**
- * A tool lying on the floor, drawn along the x axis around (0, 0) and turned by `angle` about
- * (cx, cy): its ground shadow turns with it and sits just under it, and a dark depth edge (the
- * silhouette again in slate, 3.5 lower) carries the outline.
- * `children(fill)` draws the silhouette: in `fill` for the edge, in its own colours when undefined.
- */
-function Lying({ cx, cy, angle, len, children }: {
-  cx: number;
-  cy: number;
-  angle: number;
-  len: number;
-  children: (fill?: string) => JSX.Element;
-}) {
-  const turn = `translate(${cx} ${cy}) rotate(${angle})`;
-  return (
-    <g>
-      <g transform={`rotate(${angle} ${cx} ${cy + 9})`}>
-        <Ground cx={cx} cy={cy + 9} rx={len / 2} ry={6} />
-      </g>
-      <g transform={`translate(0 3.5) ${turn}`}>{children(PAL.slate)}</g>
-      <g transform={turn}>{children()}</g>
-    </g>
-  );
-}
-
 export default {
   // "de accuboor": the cordless drill — one orange drill with a short bit; the grip ends in a wide
   // orange foot with a grey battery clicked under it.
@@ -78,36 +50,7 @@ export default {
   // bit holder with an open six-sided socket, so the bit reads as the tip of a screwdriver.
   'w.bitje': bitje,
 
-  'w.plug': () => (
-    <g strokeLinejoin="round">
-      <Lying cx={60} cy={58} angle={-6} len={96}>
-        {(fill) => (
-          <g transform="scale(0.94)">
-            {/* The body with barbs that lean back to the collar, and its round front end */}
-            <path d="M-16 -13H-4L4 -20V-13H12L20 -20V-13H28L36 -20V-13H42Q50 -13 50 0Q50 13 42 13H36V20L28 13H20V20L12 13H4V20L-4 13H-16Z" fill={fill ?? PAL.red} />
-            <ellipse cx="-16" cy="0" rx="7" ry="22" fill={fill ?? PAL.redShade} />
-            <ellipse cx="-20" cy="0" rx="7" ry="22" fill={fill ?? PAL.red} />
-            {/* The screw going in: a flat head and a threaded shank */}
-            <rect x="-44" y="-4.5" width="25" height="9" rx="1.5" fill={fill ?? PAL.steel} />
-            <path d="M-52 -13H-47L-41 -5V5L-47 13H-52Z" fill={fill ?? PAL.steel} />
-            {!fill && (
-              <g>
-                <path d="M-16 4H50Q50 13 42 13H36V20L28 13H20V20L12 13H4V20L-4 13H-16Z" fill={PAL.redShade} />
-                {/* The split that lets the plug spread */}
-                <path d="M16 0L50 -2.2V2.2Z" fill={PAL.slateDark} />
-                <ellipse cx="-21" cy="0" rx="3.6" ry="9" fill={PAL.slateDark} />
-                <rect x="-44" y="-4.5" width="25" height="9" rx="1.5" fill={PAL.steel} />
-                <path d="M-40 -4V4M-35 -4V4M-30 -4V4M-25 -4V4" stroke={STEEL_DARK} strokeWidth="1.8" strokeLinecap="round" transform="skewX(-25)" />
-                <path d="M-52 -13H-47L-46 -11.5H-52Z" fill={PAL.mist} />
-                <path d="M-52 4H-41V5L-47 13H-52Z" fill={STEEL_DARK} />
-                <Shine d="M-12 -8H38" color={PAL.white} width={3} opacity={0.55} />
-              </g>
-            )}
-          </g>
-        )}
-      </Lying>
-    </g>
-  ),
+  'w.plug': () => muurplug(),
 
   // "de schroevendraaier": the screwdriver — a long screwdriver seen from the side, lying on the
   // floor: a fat green handle with grip grooves, a steel ferrule, a long thin shaft, a cross tip.

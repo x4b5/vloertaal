@@ -1,3 +1,4 @@
+import { sportspullen } from '../echt/veertiende';
 import { suikerpot } from '../echt/dertiende';
 import { waslijn } from '../echt/negende';
 import { Season } from '../echt/vijfde';
@@ -22,7 +23,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
 import { CalPage } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 import { dorpFietser } from './cyclist';
 import { Kruin, winter } from '../echt/groen';
 import { koken } from '../echt/vuur';
@@ -184,14 +185,7 @@ export default {
     </g>
   ),
   // "de sport": a ball, a racket and a shoe's track: things to play with.
-  'w.sport': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={106} rx={46} ry={4} />
-      <g transform="rotate(38 84 42)"><ellipse cx="84" cy="34" rx="19" ry="24" fill={PAL.paper} stroke={PAL.red} strokeWidth="5" /><path d="M72 22H96M68 34H100M72 46H96M76 14V54M84 12V56M92 14V54" stroke={PAL.line} strokeWidth="1.6" /><path d="M84 60V98" stroke={PAL.wood} strokeWidth="7" /></g>
-      <circle cx="36" cy="78" r="26" fill={PAL.orange} /><path d="M36 52A26 26 0 0 1 36 104Q54 78 36 52Z" fill={PAL.orangeShade} /><path d="M10 78H62M36 52V104M18 60Q32 78 18 96M54 60Q40 78 54 96" fill="none" stroke={PAL.slateDark} strokeWidth="2.6" />
-      <circle cx="96" cy="96" r="8" fill={PAL.lime} /><path d="M90 92Q96 96 92 102" fill="none" stroke={PAL.white} strokeWidth="2" />
-    </g>
-  ),
+  'w.sport': sportspullen,
   // "de vogel": a small blue bird on a branch.
   'w.vogel': vogel,
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
