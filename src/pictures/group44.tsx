@@ -1,3 +1,4 @@
+import { schoonbord, serveerblad, theedoek } from './echt/drieentwintigste';
 import { vaatwasmachine } from './echt/zestiende';
 import { etensbord } from './echt/elfde';
 import { koksjas, koksmuts } from './echt/bijmensen';
@@ -8,7 +9,7 @@ import { heet } from './echt/werkvloer';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Sparkle, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Sparkle, Hand, Move, PAL, SKIN } from './kit';
 import { terras, tafel } from './echt/magazijn';
 
 /**
@@ -28,32 +29,6 @@ import { terras, tafel } from './echt/magazijn';
  *    on one hand). "wachten" has no picture.
  */
 
-const TINT = '#e3f5ff';
-
-/** A drinking glass (a light-blue tumbler), standing on `base`; `drink` fills it for two thirds. */
-function Glass({ cx, base, w = 22, h = 34, drink }: { cx: number; base: number; w?: number; h?: number; drink?: string }) {
-  const top = base - h;
-  const a = w / 2;
-  const b = w * 0.36;
-  const r = Math.min(4, w * 0.12);
-  const lvl = base - h * 0.62;
-  const al = b + (a - b) * 0.62;
-  const cup = (x0: number, y0: number) =>
-    `M${cx - x0} ${y0}H${cx + x0}L${cx + b} ${base - r}Q${cx + b} ${base} ${cx + b - r} ${base}H${cx - b + r}Q${cx - b} ${base} ${cx - b} ${base - r}Z`;
-  return (
-    <g>
-      <Shade color={PAL.sky} opacity={0.45} at={[cx + a, base - h / 2, a * 0.6, h]}>
-        <g>
-          <path d={cup(a, top)} fill={PAL.ice} />
-          {drink && <path d={cup(al, lvl)} fill={drink} />}
-        </g>
-      </Shade>
-      <ellipse cx={cx} cy={top} rx={a} ry={Math.max(1.6, w * 0.1)} fill={TINT} />
-      <ellipse cx={cx} cy={top + 0.4} rx={a * 0.78} ry={Math.max(1, w * 0.06)} fill={PAL.blueLight} />
-      <Shine d={`M${cx - a * 0.62} ${top + h * 0.22}L${cx - b * 0.72} ${base - h * 0.2}`} width={Math.max(2, w * 0.1)} opacity={0.75} />
-    </g>
-  );
-}
 
 export default {
   // "de afwas": the washing-up — a steel sink with plates and a blue cup standing in the suds
@@ -80,17 +55,11 @@ export default {
   // intro card the hand rubs the towel over the plate, out and back, then the sparkles.
   'w.afdrogen': () => (
     <g>
-      <circle cx="48" cy="66" r="36" fill={PAL.steel} />
-      <circle cx="46" cy="62" r="36" fill={PAL.paper} />
-      <circle cx="46" cy="62" r="29" fill="none" stroke={PAL.blueLight} strokeWidth="3.4" />
-      <circle cx="46" cy="63" r="20" fill={PAL.paperShade} />
+      {schoonbord()}
       {/* The tea towel */}
       <Move kind="from" dx={-20} dy={14}>
         <Move kind="then" dx={20} dy={-14}>
-          <Shade color={PAL.redShade} opacity={0.9} at={[112, 70, 16, 44]}>
-            <path d="M58 40Q80 28 104 38Q110 62 108 96Q98 104 88 96Q78 106 66 96Q54 70 58 40Z" fill={PAL.red} />
-          </Shade>
-          <path d="M68 42Q64 68 74 96M82 37Q80 66 88 93" fill="none" stroke={PAL.redLight} strokeWidth="3.4" strokeLinecap="round" />
+          {theedoek()}
           {/* The flat hand on the towel, seen from the back (5 December 2026), the arm from the bottom right */}
           <HandRug x={100} y={92} rotate={-40} mirror scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
         </Move>
@@ -128,11 +97,7 @@ export default {
     <g>
       {/* The flat hand under the tray, palm up (5 December 2026, pose "side"), the arm from the right */}
       <Hand pose="palm" x={84} y={92} rotate={-90} scale={0.95} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
-      <ellipse cx="60" cy="72" rx="50" ry="15" fill={PAL.slateDark} />
-      <ellipse cx="60" cy="67" rx="50" ry="15" fill={PAL.steel} />
-      <ellipse cx="60" cy="67" rx="43" ry="11" fill={PAL.slate} />
-      <Glass cx={42} base={68} w={26} h={42} drink={PAL.orange} />
-      <Glass cx={78} base={66} w={26} h={42} drink={PAL.sky} />
+      {serveerblad()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

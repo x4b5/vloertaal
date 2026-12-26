@@ -1,3 +1,4 @@
+import { iris, knaller, oogband, oogwit, verjaardagstaart } from './echt/drieentwintigste';
 import { reddingsboei } from './echt/elfde';
 import { roker } from './echt/tiende';
 import { Person } from './gedeeld';
@@ -6,9 +7,9 @@ import { alcohol } from './echt/hapje';
 import { Munt, Zon, MuntStapel } from './echt/vast';
 import { aktetas } from './echt/stoffen';
 import { kliniek } from './echt/gebouwen';
-import { useId, type JSX, type ReactNode } from 'react';
+import { type JSX, type ReactNode } from 'react';
 import { Dots } from './kitMeer';
-import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { ambulance, politie } from './echt/voertuigen';
@@ -213,57 +214,10 @@ export default {
   ),
 
   // "de verjaardag": the birthday — a cake with three lit candles
-  'w.verjaardag': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={46} ry={4.5} />
-      <ellipse cx="60" cy="101" rx="46" ry="7" fill={PAL.steel} />
-      <ellipse cx="60" cy="98" rx="46" ry="7" fill={PAL.white} />
-      {/* Cake */}
-      <Shade color={PAL.cardShade} opacity={1} at={[102, 80, 14, 30]}>
-        <path d="M22 60H98V92Q98 98 60 98Q22 98 22 92Z" fill={PAL.card} />
-      </Shade>
-      <path d="M22 78Q60 84 98 78" fill="none" stroke={PAL.redLight} strokeWidth="4" />
-      {/* Icing with drips */}
-      <path d="M22 58Q22 52 60 52Q98 52 98 58V66Q94 72 90 66Q84 74 78 66Q70 74 62 66Q54 74 46 66Q38 74 32 66Q26 72 22 66Z" fill={PAL.white} />
-      <ellipse cx="60" cy="56" rx="38" ry="5" fill={PAL.paper} />
-      <path d="M86 58Q94 60 96 64" fill="none" stroke={PAL.paperShade} strokeWidth="3" strokeLinecap="round" />
-      {/* Candles */}
-      {[[40, PAL.sky], [60, PAL.red], [80, PAL.leaf]].map(([x, c]) => (
-        <g key={x as number}>
-          <rect x={(x as number) - 3.5} y="30" width="7" height="26" rx="2" fill={c as string} />
-          <path d={`M${x} 16Q${(x as number) + 6} 24 ${x} 28Q${(x as number) - 6} 24 ${x} 16Z`} fill={PAL.orange} />
-          <path d={`M${x} 21Q${(x as number) + 3} 25 ${x} 27Q${(x as number) - 3} 25 ${x} 21Z`} fill={PAL.yellow} />
-        </g>
-      ))}
-    </g>
-  ),
+  'w.verjaardag': verjaardagstaart,
 
   // "gefeliciteerd": congratulations — a party popper bursting with confetti and streamers
-  'w.gefeliciteerd': () => (
-    <g>
-      {/* Confetti */}
-      <Sparkle x={70} y={20} r={8} />
-      <Sparkle x={100} y={56} r={7} color={PAL.sky} />
-      <Sparkle x={40} y={30} r={6} color={PAL.leaf} />
-      <rect x="84" y="24" width="8" height="5" rx="1.5" fill={PAL.red} transform="rotate(30 88 26)" />
-      <rect x="54" y="38" width="8" height="5" rx="1.5" fill={PAL.sky} transform="rotate(-20 58 40)" />
-      <rect x="92" y="80" width="8" height="5" rx="1.5" fill={PAL.purple} transform="rotate(50 96 82)" />
-      <circle cx="82" cy="46" r="3.6" fill={PAL.orange} />
-      <circle cx="24" cy="44" r="3.2" fill={PAL.red} />
-      <circle cx="104" cy="34" r="3" fill={PAL.leaf} />
-      {/* Streamers */}
-      <path d="M54 62Q50 48 60 44Q70 40 66 28" fill="none" stroke={PAL.purple} strokeWidth="4" strokeLinecap="round" />
-      <path d="M60 68Q72 56 82 64Q92 72 102 66" fill="none" stroke={PAL.red} strokeWidth="4" strokeLinecap="round" />
-      <path d="M58 64Q74 42 90 40" fill="none" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
-      {/* Popper cone */}
-      <g transform="rotate(45 38 82)">
-        <path d="M24 64H52L42 108Q38 112 34 108Z" fill={PAL.sky} />
-        <path d="M26 74H50M29 86H47M32 98H44" stroke={PAL.yellow} strokeWidth="5" />
-        <path d="M44 64H52L42 108Q40 110 38 110Z" fill={PAL.skyShade} opacity=".6" />
-        <ellipse cx="38" cy="64" rx="14" ry="4.5" fill={PAL.yellowShade} />
-      </g>
-    </g>
-  ),
+  'w.gefeliciteerd': knaller,
 
   // "de vakantiedagen": the days off — a calendar page with a whole row of days marked, and
   // a beach umbrella in front
@@ -339,34 +293,14 @@ export default {
   // "kijken": to look, to check — a pair of grown-up eyes under their brows, looking to the side
   // On the intro card: the pupils move from the left to the side they look at.
   // On the intro card it plays once and slowly (it happens once: the eyes turn to one side).
-  'w.kijken': () => {
-    // Style B (2 December 2026): a pair of grown-up eyes (almond shapes, a lid line, brows) that
-    // look to the right, no longer round cartoon eyes.
-    const id = `kk-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    const eye = (cx: number) => `M${cx - 21} 64Q${cx - 2} 44 ${cx + 21} 62Q${cx + 2} 80 ${cx - 21} 64Z`;
-    return (
-      <g strokeLinecap="round" strokeLinejoin="round">
-        {[34, 86].map((cx) => (
-          <g key={cx}>
-            <clipPath id={`${id}-${cx}`}><path d={eye(cx)} /></clipPath>
-            <path d={eye(cx)} fill={PAL.paperShade} transform="translate(0 2.4)" />
-            <path d={eye(cx)} fill={PAL.white} />
-            <g clipPath={`url(#${id}-${cx})`}>
-              <Move kind="from" dx={-14} once>
-                <circle cx={cx + 7} cy={62} r="11" fill={PAL.brown} />
-                <circle cx={cx + 7.6} cy={62} r="5.2" fill={PAL.ink} />
-                <circle cx={cx + 4} cy={58.4} r="2.6" fill={PAL.white} />
-              </Move>
-              <path d={`M${cx - 22} 64Q${cx - 2} 44 ${cx + 22} 62V40H${cx - 22}Z`} fill={PAL.paperShade} opacity=".6" transform="translate(0 2)" />
-            </g>
-            {/* The upper lid line, and the brow */}
-            <path d={`M${cx - 21} 64Q${cx - 2} 44 ${cx + 21} 62`} fill="none" stroke={PAL.ink} strokeWidth="2.6" />
-            <path d={`M${cx - 19} 38Q${cx} 30 ${cx + 20} 36`} fill="none" stroke={PAL.brown} strokeWidth="4.4" />
-          </g>
-        ))}
-      </g>
-    );
-  },
+  'w.kijken': () => (
+    // A strip of a real face: brows, lids, lashes; the eyes go to the right
+    <g>
+      {oogwit()}
+      <Move kind="from" dx={-9} once>{iris()}</Move>
+      {oogband()}
+    </g>
+  ),
 
   // "het diploma": the diploma — a rolled-up certificate tied with a red ribbon and a
   // graduation cap

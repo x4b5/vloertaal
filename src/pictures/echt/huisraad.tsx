@@ -111,11 +111,9 @@ export const deken = teken('dekens', (p) => {
 export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
   p.grond(150, 430, 124, 16, 0.4);
   p.p('M34 426Q70 398 112 372Q138 354 160 372Q206 398 246 426Q146 444 34 426Z', p.lin(60, 360, 230, 440, [0, '#ffffff'], [0.5, '#dbe2e6'], [1, '#97a5ad']));
-  for (let i = 0; i < 46; i++) {
-    const [x, y] = [58 + ((i * 83) % 170), 392 + ((i * 29) % 38)];
-    if (Math.abs(x - 144) < (y - 366) * 1.7) p.p(blok(x, y, 5, 5), i % 2 ? '#ffffff' : '#a9b5bc');
-  }
-  for (let i = 0; i < 34; i++) p.p(blok(Math.round(118 + ((i * 47) % 62) + Math.sin(i) * 14), 232 + ((i * 53) % 130), 6, 6), i % 3 ? '#c3cdd3' : '#8fa0aa');
+  // Fine grains, on the pile and falling in a widening stream
+  for (let i = 0; i < 90; i++) { const [x, y] = [52 + ((i * 83) % 180), 384 + ((i * 29) % 46)]; if (Math.abs(x - 140) < (y - 362) * 1.6) p.e(x, y, 2.2, 1.8, i % 2 ? '#ffffff' : '#94a3ab'); }
+  for (let i = 0; i < 100; i++) { const t = ((i * 53) % 100) / 100; p.e(150 + ((((i * i * 37) % 101) / 50 - 1) * (12 + t * 22)), 228 + t * 140, 2.6, 2.6, i % 3 ? '#b7c3ca' : '#8495a0'); }
   // The glass shaker, tipped, its steel cap with the holes to the pile
   p.g('translate(108 172) rotate(-52)', () => {
     p.p('M-54 0L-66 -190Q-66 -206 -50 -206H50Q66 -206 66 -190L54 0Z', p.lin(-66, 0, 66, 0, [0, '#8fbccf'], [0.25, '#e6f4fa'], [0.7, '#c3dfea'], [1, '#6f9db3']));

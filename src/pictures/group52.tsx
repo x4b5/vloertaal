@@ -1,3 +1,4 @@
+import { emmertje } from './echt/vierentwintigste';
 import { bakAchter, bakVoor, prulbak } from './echt/dagding';
 import { Blad } from './zitten';
 import { afzethek } from './echt/plaatsen';
@@ -92,14 +93,9 @@ export default {
     <g>
       <Table />
       <Move kind="from" dy={-26} once>
-        <path d="M30 56V40Q30 30 40 30H60Q70 30 70 40V56" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />
+        {emmertje()}
         {/* The fist round the handle from above (5 December 2026, pose "grip"): the bar shows on both sides */}
-        <Hand pose="grip" x={50} y={17.2} rotate={180} scale={0.85} skin={SKIN.bram} sleeve={ORANGE} />
-        <Shade color={PAL.skyShade} opacity={1} at={[78, 74, 12, 30]}>
-          <path d="M24 52H76L70 90Q69.5 94 65 94H35Q30.5 94 30 90Z" fill={PAL.sky} />
-        </Shade>
-        <rect x="22" y="48" width="56" height="8" rx="1.6" fill={PAL.skyShade} />
-        <Shine d="M33 62L36 86" width={3.4} opacity={0.5} />
+        <Hand pose="grip" x={50} y={18.4} rotate={180} scale={0.85} skin={SKIN.bram} sleeve={ORANGE} />
       </Move>
       <Arrow from={[98, 30]} to={[98, 84]} color={PAL.sky} />
     </g>
