@@ -1,8 +1,9 @@
+import { verfblik } from './echt/zevenentwintigste';
 import { roerlat, verfemmer, verfrand } from './echt/slotronde';
 import { penseel, verfstreek } from './echt/huiselijk';
 import { kwastje, vaatje } from './echt/plaatsen';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shade, Shine } from './kit';
+import { Ground, Move, PAL, Shine } from './kit';
 import { kwast } from './echt/spullen';
 
 /**
@@ -34,13 +35,6 @@ import { kwast } from './echt/spullen';
 /** Blue paint (de verf, de roerstok, the brush tips, the kettle): base, shade, highlight. */
 const PAINT = [PAL.sky, PAL.skyShade, PAL.ice] as const;
 
-/** A drip of paint hanging from y `top`: `w` wide there, narrowing, ending in a round drop. */
-const drip = (x: number, top: number, len: number, w: number) => {
-  const [n, r, b] = [w * 0.24, w * 0.34, top + len];
-  return `M${x - w * 1.1} ${top - 1}Q${x} ${top + 4} ${x + w * 1.1} ${top - 1}C${x + w * 0.6} ${top + 3} ${x + n} ${top + 5} ${x + n} ${top + len * 0.5}` +
-    `C${x + n} ${b - 5} ${x + r} ${b - 3} ${x + r} ${b + 1}C${x + r} ${b + 6} ${x - r} ${b + 6} ${x - r} ${b + 1}C${x - r} ${b - 3} ${x - n} ${b - 5} ${x - n} ${top + len * 0.5}C${x - n} ${top + 5} ${x - w * 0.6} ${top + 3} ${x - w * 1.1} ${top - 1}Z`;
-};
-
 /** An ellipse as a closed path (for shapes with a hole, filled with evenodd). */
 const oval = (cx: number, cy: number, rx: number, ry: number) =>
   `M${cx - rx} ${cy}A${rx} ${ry} 0 1 1 ${cx + rx} ${cy}A${rx} ${ry} 0 1 1 ${cx - rx} ${cy}Z`;
@@ -50,24 +44,7 @@ export default {
   // on the paint, the paint running over the front rim in drips; a bail handle with a wooden grip.
   'w.verf': () => (
     <g strokeLinejoin="round">
-      <Ground cx={60} cy={103} rx={40} ry={4.5} />
-      {/* The bail handle, behind the tin, with a wooden grip */}
-      <path d="M23 54Q17 14 60 14Q103 14 97 54" fill="none" stroke={PAL.steel} strokeWidth="4.4" strokeLinecap="round" />
-      <rect x="46" y="9.5" width="28" height="9" rx="4.5" fill={PAL.wood} />
-      {/* The tin */}
-      <Shade color={PAL.steel} opacity={0.9} at={[102, 74, 18, 44]}>
-        <path d="M22 50V92A38 10 0 0 0 98 92V50Z" fill={PAL.mist} />
-      </Shade>
-      <circle cx="23" cy="56" r="4" fill={PAL.slate} />
-      <circle cx="97" cy="56" r="4" fill={PAL.slate} />
-      {/* The open top: the rim, the paint filling it, running over the front */}
-      <ellipse cx="60" cy="50" rx="38" ry="11.5" fill={PAL.steel} />
-      <ellipse cx="60" cy="49.5" rx="34" ry="9" fill={PAINT[0]} />
-      <path d={drip(36, 55, 24, 10)} fill={PAINT[0]} />
-      <path d={drip(57, 57, 13, 9)} fill={PAINT[0]} />
-      <path d={drip(81, 54, 32, 10)} fill={PAINT[1]} />
-      <Shine d="M38 48Q46 43.5 60 43.5" color={PAINT[2]} width={3.4} opacity={1} />
-      <Shine d="M30 72V88" width={4} opacity={0.75} />
+      {verfblik()}
     </g>
   ),
 

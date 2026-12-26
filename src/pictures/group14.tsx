@@ -1,3 +1,4 @@
+import { spuitfles } from './echt/zevenentwintigste';
 import { gratislabel } from './echt/vijfentwintigste';
 import { couvert, loep, loepglans, warmbord } from './echt/drieentwintigste';
 import { prop } from './echt/veertiende';
@@ -444,22 +445,7 @@ export default {
         <circle cx="110" cy="23" r="2.2" fill={PAL.sky} />
         <circle cx="96" cy="35" r="2" fill={PAL.sky} />
       </Move>
-      {/* Trigger head */}
-      <path d="M58 30Q54 42 60 50" fill="none" stroke={PAL.blueShade} strokeWidth="6" strokeLinecap="round" />
-      <path d="M40 32Q40 18 54 18H82Q88 18 88 24V30H74L72 38H44Z" fill={PAL.blue} />
-      <path d="M44 38H72L74 30H88Q88 34 84 34H76L74 42H44Z" fill={PAL.blueShade} />
-      <rect x="86" y="21" width="6" height="7" rx="2" fill={PAL.slate} />
-      <Shine d="M46 28Q47 23 53 22" width={2.6} opacity={0.6} />
-      <rect x="42" y="40" width="30" height="8" rx="2" fill={PAL.slate} />
-      {/* Bottle */}
-      <Shade color={PAL.leafShade} opacity={1} at={[86, 80, 12, 34]}>
-        <path d="M44 48H70Q74 56 80 64V100Q80 106 74 106H40Q34 106 34 100V64Q40 56 44 48Z" fill={PAL.leaf} />
-      </Shade>
-      <rect x="40" y="70" width="34" height="24" rx="3" fill={PAL.white} />
-      <circle cx="50" cy="82" r="4.4" fill="none" stroke={PAL.sky} strokeWidth="2" />
-      <circle cx="60" cy="78" r="3" fill="none" stroke={PAL.sky} strokeWidth="2" />
-      <circle cx="62" cy="87" r="2.6" fill="none" stroke={PAL.sky} strokeWidth="2" />
-      <Shine d="M39 66V96" width={3} opacity={0.5} />
+      {spuitfles()}
       <Sparkle x={102} y={60} r={7} color={PAL.sky} />
       <Sparkle x={18} y={42} r={6} color={PAL.yellow} />
     </g>

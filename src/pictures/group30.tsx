@@ -1,6 +1,7 @@
+import { aardbol, reageerglas } from './echt/zevenentwintigste';
 import { bezem } from './echt/dagelijks';
 import { Huis } from './echt/huis';
-import { useId, type JSX } from 'react';
+import { type JSX } from 'react';
 import { Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
 import { Bubble, Clock } from './kitMeer';
 
@@ -32,19 +33,7 @@ export default {
   'e.reageerbuis': () => (
     <g>
       <g transform="rotate(16 60 60)">
-        <Shade color={PAL.ice} opacity={1} at={[78, 60, 9, 60]}>
-          <path d="M45 20V84A15 15 0 0 0 75 84V20Z" fill={GLASS} />
-        </Shade>
-        <Shade color={PAL.leafShade} opacity={1} at={[76, 74, 9, 30]}>
-          <path d="M49 52V84A11 11 0 0 0 71 84V52Z" fill={PAL.leaf} />
-        </Shade>
-        <ellipse cx="60" cy="52" rx="11" ry="3" fill={PAL.lime} />
-        <circle cx="56" cy="76" r="3.6" fill={PAL.white} opacity=".75" />
-        <circle cx="64" cy="66" r="2.6" fill={PAL.white} opacity=".75" />
-        <circle cx="58" cy="88" r="2.2" fill={PAL.white} opacity=".75" />
-        <rect x="40" y="13" width="40" height="10" rx="4" fill={PAL.steel} />
-        <rect x="68" y="13" width="12" height="10" rx="4" fill={PAL.slate} opacity=".5" />
-        <Shine d="M51 30V46" width={4} opacity={0.9} />
+        {reageerglas()}
       </g>
       <circle cx="78" cy="30" r="4" fill={PAL.lime} />
       <circle cx="88" cy="18" r="3" fill={PAL.lime} />
@@ -89,27 +78,7 @@ export default {
   },
 
   // 🌍 "de wereld": for people from all over the world — the globe, land and sea
-  'e.wereldbol': () => {
-    const id = `wb-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-    return (
-      <g>
-        <defs>
-          <clipPath id={id}><circle cx="60" cy="60" r="46" /></clipPath>
-        </defs>
-        <circle cx="60" cy="60" r="46" fill={PAL.sky} />
-        <g clipPath={`url(#${id})`} fill={PAL.leaf}>
-          {/* Europe, Africa, the Americas on the left edge, Asia on the right */}
-          <path d="M50 28Q58 20 70 24Q76 32 70 40Q60 44 52 40Q46 34 50 28Z" />
-          <path d="M54 50Q64 44 76 50Q82 60 78 70Q72 84 66 96Q58 90 58 80Q50 72 50 62Q50 54 54 50Z" />
-          <path d="M6 30Q20 22 30 30Q34 42 28 50Q24 58 30 68Q36 82 28 98Q16 88 14 74Q6 56 6 30Z" />
-          <path d="M80 26Q98 22 112 38Q114 52 104 56Q94 52 86 46Q76 36 80 26Z" />
-          <path d="M92 74Q102 70 108 78Q104 88 96 86Q90 82 92 74Z" />
-          <ellipse cx="104" cy="60" rx="24" ry="52" fill={PAL.skyShade} opacity=".45" />
-        </g>
-        <Shine d="M24 46A38 38 0 0 1 44 20" width={4} opacity={0.55} />
-      </g>
-    );
-  },
+  'e.wereldbol': () => <g>{aardbol()}</g>,
 
   // 🧮 "rekenen": to work it out — a calculator with its screen and keys
   'e.rekenmachine': () => {
