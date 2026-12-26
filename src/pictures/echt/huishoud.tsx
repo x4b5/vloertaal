@@ -159,13 +159,13 @@ export const bolderkar = teken('bolderkar', (p) => {
   vel(p, r, [[8, 8, 66], [8, 162, 66], [8, 162, 190], [8, 8, 190]], tint(B, -0.25));
   // The bar runs on to the hand
   const [ax, ay] = r(0, 85, 74);
-  p.l(`M${ax} ${ay}L158 284`, '#39434b', 16).l(`M${ax - 2} ${ay - 3}L156 281`, '#b9c3c9', 8);
+  p.l(`M${ax} ${ay}L64 158`, '#39434b', 15).l(`M${ax - 2} ${ay - 3}L62 156`, '#b9c3c9', 7);
   vel(p, r, [[0, 0, 60], [300, 0, 60], [300, 0, 180], [0, 0, 180]], p.lin(196, 250, 420, 400, [0, tint(B, 0.35)], [0.5, B], [1, tint(B, -0.25)]));
   vel(p, r, [[300, 0, 60], [300, 170, 60], [300, 170, 180], [300, 0, 180]], p.lin(420, 250, 474, 400, [0, tint(B, -0.25)], [1, tint(B, -0.55)]));
   for (const z of [88, 118, 148]) stang(p, r, [[10, 0, z], [290, 0, z]], 3, tint(B, -0.2));
   stang(p, r, [[0, 170, 182], [0, 0, 182], [300, 0, 182], [300, 170, 182]], 9, tint(B, 0.3));
   for (const x of [56, 246]) wiel(p, r, x, -6, 34, 36, { naaf: '#dfe5e8' });
-  p.l('M156 206V354', '#22292e', 24).l('M152 208V350', '#6b767e', 8);
+  p.l('M42 172L84 142', '#22292e', 20).l('M42 168L82 139', '#6b767e', 6);
 });
 
 /** The barrier at a border: the post with its motor box, the striped boom, the rest it lies on. */

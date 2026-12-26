@@ -1,6 +1,6 @@
 import { gesprek } from './echt/achtste';
 import { voetspoor } from './echt/figspul2';
-import { seinlamp } from './echt/signaal';
+import { bedieningspaneel } from './echt/eenentwintigste';
 import { Blad } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
@@ -53,12 +53,12 @@ export default {
   // Once and slowly (a light goes on: it happens once).
   'w.lampje': () => (
     <g>
-      {seinlamp()}
+      {bedieningspaneel()}
       <Move kind="show" once>
-        <ellipse cx="60" cy="62" rx="13" ry="19" fill={PAL.redLight} opacity=".5" />
+        <circle cx="55.5" cy="46" r="10" fill="#ffd9c2" opacity=".55" />
       </Move>
       <Move kind="show">
-        <Motion x={60} y={56} dir={-90} spread={150} n={5} len={9} gap={30} color={PAL.red} width={4.2} />
+        <Motion x={55.5} y={46} dir={-90} spread={150} n={5} len={8} gap={17} color={PAL.red} width={3.8} />
       </Move>
     </g>
   ),

@@ -3,7 +3,6 @@ import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { GRIP, Ground, Hand, Move, PAL, SKIN } from '../kit';
 import { Bubble, Tick } from '../kitMeer';
-import { appelkist } from './dagding';
 import { Kruin } from './groen';
 import { metselwerk } from './steen';
 import { blok, teken, tint, type Teken } from './teken';
@@ -52,19 +51,6 @@ export const Season = ({ ground, crown, children }: { ground: string; crown?: st
     <path d="M59 68L40 44M61 66L80 42M60 62V28M48 54L36 54M72 52L86 54M60 44L70 32M60 48L50 34" fill="none" stroke={PAL.brown} strokeWidth="4.4" />
     {crown && <Kruin bollen={CROWN} kleur={crown} />}
     {children}
-  </g>
-);
-/** The time of the harvest: the trees full of fruit, the crates full beside them. */
-export const seizoen = () => (
-  <g>
-    <Zon x={100} y={20} r={10} />
-    <g transform="translate(-12 -4) scale(.88)">
-      <Season ground={PAL.leaf} crown="#3a8a45">
-        {[[34, 46], [50, 30], [70, 36], [84, 50], [58, 52], [44, 62], [74, 66], [62, 18]].map(([x, y]) => <g key={x}><circle cx={x} cy={y} r="4.4" fill={PAL.red} /><path d={`M${x} ${y - 4}V${y - 7}`} stroke={PAL.brown} strokeWidth="1.4" /></g>)}
-      </Season>
-    </g>
-    <g transform="translate(56 44) scale(.6)">{appelkist()}</g>
-    <g transform="translate(12 62) scale(.5)">{appelkist()}</g>
   </g>
 );
 
