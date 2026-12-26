@@ -4,10 +4,9 @@ import { Ground, PAL } from '../kit';
 import { LigHond } from '../echt/dieren';
 
 export default {
-  // "lusteloos": listless (tired, no energy) — the brown dog of the lesson lies flat on the floor,
-  // its chin on its paws and its eyes heavy (open, not asleep), its tail flat; above it the nearly
-  // empty battery of "moe": no energy. A memory picture ('hook'), a pair with "de eetlust" (the
-  // same dog eating eagerly).
+  // "lusteloos": listless (tired, no energy) — the brown dog of the lesson lies flat on the floor, its chin on
+  // its paws and its eyes heavy (open, not asleep), a full bowl of food untouched before it; above it the nearly
+  // empty battery of "moe". A memory picture ('hook'), a pair with "de eetlust" (the same dog eating eagerly).
   'w.lusteloos': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={58} cy={104} rx={50} ry={4} />

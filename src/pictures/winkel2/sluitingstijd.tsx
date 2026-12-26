@@ -4,9 +4,9 @@ import { Move, PAL, Shine } from '../kit';
 import { Clock } from '../kitMeer';
 
 export default {
-  // "de sluitingstijd": the closing time — a big clock at nine o'clock over a small shop door, and on the
-  // door's glass a red hanging sign (closed, no text) on its string. On the intro card the hands run on to
-  // nine (Clock `ran`), then the red sign appears on the door: once (the shop closes once a day).
+  // "de sluitingstijd": the closing time — a clock at nine over the shop door, on the door a red sign with a cross,
+  // and Jada who locks it. On the intro card the hands run on to nine (Clock `ran`), then the red sign appears on
+  // the door: once (the shop closes once a day).
   'w.sluitingstijd': () => (
     <g strokeLinejoin="round">
       <ellipse cx="54" cy="107" rx="48" ry="4" fill="#000" opacity=".14" />

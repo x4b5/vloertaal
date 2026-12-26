@@ -6,9 +6,8 @@ import { Tick } from '../kitMeer';
 import { Move, PAL } from '../kit';
 
 export default {
-  // "de ronde": the round (a walk past every room) — three closed doors in a row, a blue route line
-  // walks along under them and turns back at the end, and each door has a green tick above it: all checked.
-  // Once: the route grows from the left past the three doors, then the ticks appear.
+  // "de ronde": the round (a walk past every room) — a guard walks along three closed doors on a blue route line; the
+  // two behind him have a green tick: checked. Once: the route grows from the left, then the ticks appear.
   'w.ronde': () => (
     <g strokeLinejoin="round">
       {deurenrij()}

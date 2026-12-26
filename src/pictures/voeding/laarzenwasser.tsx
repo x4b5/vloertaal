@@ -5,11 +5,9 @@ import type { JSX } from 'react';
 import { Move, Hand, PAL, SKIN } from '../kit';
 
 export default {
-  // "de laarzenwasser": the boot washer (brushes that clean your boots) — a steel trough with round blue
-  // brush rollers (one under the boot, one upright on each side) and a rail to hold; a green rubber boot
-  // is scrubbed between them, big water drops splashing up (round 8, 5 December 2026: the white boot
-  // did not show on the white card).
-  // On the intro card the boot moves along over the brushes: three rounds (back and forth, as you scrub).
+  // "de laarzenwasser": the boot washer (brushes that clean your boots) — a steel trough with blue brush rollers, green
+  // rubber boots scrubbed between them, water on the brushes, a hand on the rail.
+  // On the intro card the boots move along over the brushes: three rounds (back and forth, as you scrub).
   'w.laarzenwasser': () => (
     <g>
       {wasser()}

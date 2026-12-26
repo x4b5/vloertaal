@@ -676,6 +676,6 @@ export default {
     </g>
   ),
 
-  // "de ICT-afdeling": the IT department — Amina with a headset, behind a laptop with a gear
+  // "de ICT-afdeling": the IT department — Amina puts a cable in an open computer
   'w.ictafdeling': () => ictafdeling(),
 } as Record<string, () => JSX.Element>;

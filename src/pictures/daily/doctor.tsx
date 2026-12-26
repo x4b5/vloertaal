@@ -227,7 +227,7 @@ export default {
     </g>
   ),
 
-  // "de kraamzorg": the maternity care (memory picture) — the nurse at home by the cradle, a house round them.
+  // "de kraamzorg": the maternity care (memory picture) — the nurse holds the baby beside the mother in bed.
   'w.kraamzorg': () => (
     <g strokeLinejoin="round" strokeLinecap="round" transform="translate(0 -9)">
       <g transform="translate(-4 24) scale(.76)">

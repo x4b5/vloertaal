@@ -79,9 +79,8 @@ export default {
     </g>
   ),
 
-  // "inladen": to load — the back of the van open, a parcel goes in (an arrow)
-  // On the intro card: the front parcel goes up into the van.
-  // Once and slowly (it is put in: it happens once).
+  // "inladen": to load — a colleague puts a parcel in the open side of the van
+  // On the intro card: he walks up to the van with it. Once (it is put in: it happens once).
   'w.inladen': () => inladen(),
 
   // "aanbellen": to ring the doorbell — a finger presses the bell button next to the door; the

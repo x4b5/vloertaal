@@ -327,8 +327,8 @@ export default {
   // On the intro card: the knife comes down into the carrot.
   'w.snijden': snijden,
 
-  // "de koelcel": the walk-in cold room — a heavy steel door with a big handle, a
-  // snowflake sign and a thermometer far below zero
+  // "de koelcel": the walk-in cold room — the thick door stands open, racks with crates in the cold light, a
+  // colleague carries a crate out, 2 degrees on the display
   'w.koelcel': () => koelcel(),
 
   // "de gast": the guest — Amina sits at a laid restaurant table, plate and glass in front of her

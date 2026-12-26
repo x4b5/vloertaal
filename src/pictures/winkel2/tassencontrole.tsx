@@ -3,9 +3,8 @@ import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine } from '../kit';
 
 export default {
-  // "de tassencontrole": the bag check — an open brown shoulder bag with its flap folded back and a few
-  // things inside (a bottle, a box), and a big magnifying glass looking into it. On the intro card the
-  // glass moves across the opening: three rounds (looking through the bag).
+  // "de tassencontrole": the bag check — an open brown bag with a few things inside (a bottle, a box); the guard
+  // behind it shines a torch in it. On the intro card he bends over it: three rounds.
   'w.tassencontrole': () => (
     <g className="pic-glad">{tassencontrole(<g strokeLinejoin="round">
       <Ground cx={52} cy={105} rx={40} ry={4} />

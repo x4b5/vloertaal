@@ -11,8 +11,8 @@ const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: st
 );
 
 export default {
-  // "de bladblazer": the leaf blower — an orange motor body with a dark handle on top, a long dark blow
-  // tube down to the left, and autumn leaves flying out of its end with lines of air.
+  // "de bladblazer": the leaf blower — a hand holds an orange motor body by its dark handle, a long dark blow tube
+  // down to the left, and autumn leaves flying out of its end with lines of air.
   // On the intro card the leaves are blown out of the tube (three rounds: the machine at work).
   'w.bladblazer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
