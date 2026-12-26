@@ -72,7 +72,7 @@ export function Kop({ who, expr = 'pleased', emotion, gaze, talk = false, neck, 
 export function Gezicht({ own, skin, expr = 'pleased', emotion, mouth, gaze }: {
   own: Trekken; skin: string; expr?: Expr; emotion?: Gevoel; mouth?: 'o' | 'open'; gaze?: [number, number];
 }) {
-  const f = { ...FACE[emotion ?? expr], ...(mouth ? { mouth: mouth === 'o' ? ('rond' as const) : ('praat' as const) } : {}) };
+  const f = { ...FACE[emotion ?? expr], ...(mouth ? { mouth: mouth === 'o' ? ('rond' as const) : emotion === 'angry' ? ('schreeuw' as const) : ('praat' as const) } : {}) };
   // A child's eyes are larger and rounder
   if (own.child && f.open > 0.6) f.open = Math.max(1.2, f.open * 1.25);
   return <Features own={own} skin={skin} f={f} look={f.look ?? gaze ?? [0.4, 0]} />;

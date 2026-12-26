@@ -11,9 +11,12 @@ import { Gezicht, type Gevoel } from './kop';
  */
 
 const HAIR = '#33261f';
+const DONKER = [HAIR, '#6b5446', '#1c130e', '#574238'];
+/** The hair of a second stranger. */
+export const BLOND = ['#b98a4a', '#7d5a2c', '#7d5a2c', '#ecc98c'];
 const OWN: Trekken = { brow: '#2e2019', bw: 2.4, iris: '#5b4030', lip: '#94523f' };
 
-export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm = false, talk }: {
+export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm = false, talk, haar = DONKER }: {
   expr?: Expr; emotion?: Gevoel; gaze?: [number, number];
   /** Which way the head is turned. */
   look?: 'l' | 'r';
@@ -21,10 +24,13 @@ export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm =
   helm?: boolean;
   /** Mouth open, mid-word. */
   talk?: boolean;
+  /** Another man: his hair, its edge, its dark and light locks. */
+  haar?: typeof DONKER;
 }) {
+  const [k, rand, diep, licht] = haar;
   return (
     <g transform={look === 'l' ? 'translate(120 0) scale(-1 1)' : undefined}>
-      <path transform={KRUIN} d="M41.8 41C38.6 49 39.4 58 43.4 65L48 61L49 42Z" fill={HAIR} stroke="#6b5446" strokeWidth="2" paintOrder="stroke" />
+      <path transform={KRUIN} d="M41.8 41C38.6 49 39.4 58 43.4 65L48 61L49 42Z" fill={k} stroke={rand} strokeWidth="2" paintOrder="stroke" />
       <Neck who="henk" />
       {helm && <Boord c={PAL.line} d={PAL.steel} doek={PAL.steel} hals={SKIN.henk[0]} />}
       <Skin who="henk" />
@@ -37,9 +43,9 @@ export function VreemdeKop({ expr = 'neutral', emotion, gaze, look = 'r', helm =
         </>
       ) : (
         <g transform={KRUIN}>
-          <path d="M41.8 52.6C39.2 44.6 41.2 34.4 50.6 30C60 26 72.4 28 76.8 37C78.4 40.8 78.4 45.4 77.2 49.6C75.8 45.6 73.6 42.8 70 41.8C64 42.4 57 42.8 52 41.4C49.6 44.6 49.6 48.6 49.4 52.8L48.4 57.4C47.4 53.8 45 51.6 41.8 52.6Z" fill={HAIR} stroke="#6b5446" strokeWidth="2" paintOrder="stroke" strokeLinejoin="round" />
-          {lokken([44, 40, 49, 29, 63, 26, 75.6, 38], [51, 41, 56, 39, 66, 38, 76.6, 47], 16, ['#1c130e', '#574238'], 0.5)}
-          {lokken([42, 51.8, 40.8, 46, 42, 39, 46, 35], [48.8, 54, 48.8, 48, 49.4, 44, 51, 41], 10, ['#1c130e', '#574238'], 0.5)}
+          <path d="M41.8 52.6C39.2 44.6 41.2 34.4 50.6 30C60 26 72.4 28 76.8 37C78.4 40.8 78.4 45.4 77.2 49.6C75.8 45.6 73.6 42.8 70 41.8C64 42.4 57 42.8 52 41.4C49.6 44.6 49.6 48.6 49.4 52.8L48.4 57.4C47.4 53.8 45 51.6 41.8 52.6Z" fill={k} stroke={rand} strokeWidth="2" paintOrder="stroke" strokeLinejoin="round" />
+          {lokken([44, 40, 49, 29, 63, 26, 75.6, 38], [51, 41, 56, 39, 66, 38, 76.6, 47], 16, [diep, licht], 0.5)}
+          {lokken([42, 51.8, 40.8, 46, 42, 39, 46, 35], [48.8, 54, 48.8, 48, 49.4, 44, 51, 41], 10, [diep, licht], 0.5)}
         </g>
       )}
     </g>

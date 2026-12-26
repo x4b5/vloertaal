@@ -54,18 +54,6 @@ export const krasLijn = teken('kraslijn', (p) => {
   p.p('M150 300L166 284L170 296L158 308ZM228 250L246 232L248 246L236 260ZM98 334L112 322L114 332Z', '#c9d1d6');
 });
 
-export const aardeklem = teken('aardeklem', (p) => {
-  p.grond(372, 358, 96, 13, 0.4).grond(66, 408, 40, 7, 0.25);
-  // A brass rail with screws on a grey foot
-  p.p('M300 262L330 236H462L440 262Z', '#dfe5e8').p('M440 262L462 236V330L440 356Z', '#6f7b83').p(blok(300, 262, 140, 94, 4), p.lin(300, 262, 440, 356, [0, '#d5dce0'], [1, '#97a3ab']));
-  p.p('M306 208L324 192H452L436 208Z', '#fff0b0').p('M436 208L452 192V250L436 268Z', '#7a5510').p(blok(306, 208, 130, 60, 2), p.lin(0, 208, 0, 268, [0, '#f4d27a'], [0.5, '#cf9f38'], [1, '#8d6519']));
-  for (const x of [336, 402]) p.p(`M${x - 13} 204V178H${x + 13}V204Z`, metaal(p, x - 13, 0, x + 13, 0)).e(x, 178, 13, 5.5, '#e3e8ea').l(`M${x - 8} 180L${x + 8} 176`, '#3a444b', 3.4).e(x, 238, 13, 13, '#4a3107');
-  // The stripped copper, then the wire: green with a yellow stripe that winds round it
-  for (const i of [-1, 0, 1]) p.l(`M262 ${240 + i * 5}C290 ${238 + i * 5} 310 ${238 + i * 4} 338 ${238 + i * 3}`, ['#e59a66', '#b9622f', '#7d3c18'][i + 1], 5);
-  const d = 'M54 404C70 330 110 312 160 272C214 228 236 150 190 104C156 72 100 90 98 146C96 210 160 246 262 240';
-  p.l(d, '#0f3a22', 25).l(d, '#2f8f55', 21).l(d, '#f0c53a', 21, { cap: 'butt', dash: '15 19' }).l(d, '#0f3a22', 6, { t: 'translate(5 7)', o: 0.32 }).l(d, '#ffffff', 3.6, { t: 'translate(-4 -5)', o: 0.6 });
-});
-
 export const spaanMetSpecie = teken('spaanmetspecie', (p) => {
   p.grond(244, 440, 130, 16, 0.42);
   // The handle: a turned wooden grip under the plate
