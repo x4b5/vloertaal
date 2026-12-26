@@ -17,7 +17,7 @@ export default {
   // food on the left; on the right a big peanut under a red no-sign: this one must not be in it.
   'w.allergeen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={50} ry={4} />
+      <Ground cx={34} cy={98} rx={30} ry={5} />
       {/* The plate of food */}
       <ellipse cx="34" cy="90" rx="26" ry="9" fill={PAL.paperShade} />
       <ellipse cx="34" cy="88" rx="26" ry="9" fill={PAL.white} />

@@ -174,8 +174,7 @@ export const nummerbord = teken('nummerbord', (p) => {
     p.p(blok(8, 8, 54, 96, 5), p.lin(8, 8, 62, 104, [0, '#3a78d0'], [1, '#123a86']));
     for (let i = 0; i < 12; i++) { const a = (i * Math.PI) / 6; p.e(35 + 15 * Math.cos(a), 36 + 15 * Math.sin(a), 2.6, 2.6, '#ffe071'); }
     p.p(blok(24, 68, 22, 24, 3), '#ffffff');
-    for (const [x, w] of [[82, 32], [126, 32], [196, 32], [240, 32], [284, 32], [354, 32], [398, 32]] as const) p.p(blok(x + 2, 24, w, 68, 5), '#8a6410', { o: 0.7 }).p(blok(x, 21, w, 68, 5), p.lin(x, 21, x + w, 89, [0, '#3a3a38'], [1, '#0e0e0c'])).l(`M${x + 5} 27V80`, '#8a8a80', 2, { o: 0.6 });
-    for (const x of [170, 328]) p.p(blok(x, 50, 16, 10, 3), '#1f1a08');
+    p.text(273, 92, 98, 'VT-00-TV', '#8a6410', { o: 0.7 }, 'middle', 376).text(271, 89, 98, 'VT-00-TV', '#1f1a08', {}, 'middle', 376);
     for (const x of [72, 476]) p.e(x, 56, 6, 6, '#8a6410').e(x - 1, 55, 4.500, 4.500, '#e9eef0').l(`M${x - 4} 57L${x + 2} 52`, '#4b565e', 1.8);
     p.p('M60 8H190L150 104H20Z', '#ffffff', { o: 0.16 });
   });

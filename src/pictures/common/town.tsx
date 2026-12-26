@@ -71,7 +71,7 @@ export default {
       {Array.from({ length: 12 }, (_, i) => (
         <path key={i} d="M50.5 14.8A46 46 0 0 1 69.5 14.8L64.8 38A22 22 0 0 0 55.2 38Z" transform={`rotate(${i * 30} 60 60)`} stroke={PAL.white} strokeWidth="1.6" fill={[PAL.blueLight, PAL.blueLight, PAL.leaf, PAL.leaf, PAL.leaf, PAL.yellow, PAL.yellow, PAL.yellow, PAL.orange, PAL.orange, PAL.orange, PAL.blueLight][i]} />
       ))}
-      <path d="M50 66A12 12 0 1 0 50 53M50 45V54H59" fill="none" stroke={PAL.slate} strokeWidth="4" />
+      <path d="M70 66A12 12 0 1 1 70 53M70 45V54H61" fill="none" stroke={PAL.slate} strokeWidth="4" />
     </g>
   ),
   // "soms" and "vaak" (memory pictures): a calendar with a tick now and then, and one nearly full.

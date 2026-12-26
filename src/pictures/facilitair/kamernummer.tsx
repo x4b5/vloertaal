@@ -1,6 +1,6 @@
 import { kamerdeur } from '../echt/vakdingen';
 import type { JSX } from 'react';
-import { Box, PAL } from '../kit';
+import { PAL } from '../kit';
 
 /** The strokes of 1 and 2, as on the house-number plate (basis/huisnummer.tsx), copied so this picture does not pull in that group. */
 const DIGIT = ['M-5 -8L2 -13V13', 'M-8 -6Q-8 -13 0 -13Q8 -13 8 -6Q8 0 0 5L-9 13H9'];
@@ -22,19 +22,13 @@ function Plate({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
 
 export default {
   // "het kamernummer": the room number (round 7, 5 December 2026) — a closed office door in its frame
-  // with the room's blue enamel plate beside it at eye level (white rim, as the house number), and on
-  // the floor a moving box with the same blue plate on its front ("Schrijf het kamernummer op elke
-  // doos": the box goes to this room). The number is 12 in white strokes, like the house number:
+  // with the room's blue enamel plate beside it at eye level (white rim, as the house number). The number is 12 in white strokes, like the house number:
   // the owner allowed digits here too (docs/tekenstijl.md). Before: a navy sign with three dots, which read as "typing".
   'w.kamernummer': () => (
     <g strokeLinejoin="round">
       {kamerdeur()}
       {/* The room's plate beside the door */}
-      <Plate x={75} y={22} w={36} h={26} />
-      {/* The box for this room, with the same plate */}
-      <ellipse cx="91" cy="106" rx="20" ry="3.4" fill="#000" opacity=".14" />
-      <Box x={72} y={76} w={30} h={28} depth={9} tape={false} />
-      <Plate x={77} y={83} w={20} h={14.4} />
+      <Plate x={74} y={38} w={38} h={27.4} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
