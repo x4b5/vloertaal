@@ -225,7 +225,7 @@ export default {
         <circle cx="86" cy="78" r="12" fill={PAL.skyShade} />
         <circle cx="84.5" cy="76.5" r="11" fill={PAL.sky} />
         <circle cx="84.5" cy="76.5" r="5" fill={PAL.card} />
-        <Hand pose="hold" x={86} y={98} rotate={4} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={55} />
+        <Hand pose="hold" mirror x={105} y={86} rotate={-68} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={55} />
       </Move>
     </g>
   ),

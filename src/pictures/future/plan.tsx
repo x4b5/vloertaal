@@ -95,7 +95,7 @@ export default {
       <Box x={12} y={88} w={38} h={18} depth={8} open tape={false} />
       {/* The hand with the pack, over the gap */}
       <CoffeePack x={73} y={62} />
-      <Hand pose="hold" x={74} y={74} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
+      <Hand pose="hold" mirror x={92} y={56} rotate={-78} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
     </g>
   ),
 

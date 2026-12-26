@@ -1,6 +1,3 @@
-import { Hand, Move, PAL, SKIN } from '../kit';
-import { Tick } from '../kitMeer';
-import { metselwerk } from './steen';
 import { stoel } from './spullen';
 import { blok, teken } from './teken';
 
@@ -29,41 +26,14 @@ export const beschermhoes = () => <g>{stoel()}{hoes()}</g>;
 
 /** Concrete slides down the chute of the mixer and piles up. */
 export const stortgoot = teken('stortgoot', (p) => {
-  p.l('M348 250L372 330', '#59656d', 7);
-  p.p('M330 226L352 214L436 306L418 322Z', p.lin(340, 220, 430, 320, [0, '#e3e9ec'], [0.5, '#98a5ad'], [1, '#59656d'])).p('M342 226L352 219L434 308L424 316Z', '#a39d95').l('M352 214L436 306', '#ffffff', 3, { o: 0.8 });
+  p.l('M330 262L352 336', '#59656d', 7);
+  p.p('M302 252L326 240L436 306L420 324Z', p.lin(320, 240, 430, 320, [0, '#e3e9ec'], [0.5, '#98a5ad'], [1, '#59656d'])).p('M313 252L325 246L434 308L424 316Z', '#a39d95').l('M326 240L436 306', '#ffffff', 3, { o: 0.8 });
   p.p('M418 318C432 312 442 318 444 334C448 360 446 384 450 412H418C424 384 424 350 418 318Z', p.lin(416, 0, 450, 0, [0, '#c3beb6'], [0.5, '#a39d95'], [1, '#7a756e'])).l('M430 330C434 356 430 384 434 408', '#dcd8d1', 3, { o: 0.8 });
 });
 export const betonhoop = teken('betonhoop', (p) => {
   p.p('M356 424C366 404 392 398 412 390C426 382 446 384 456 394C468 402 478 412 484 424C450 432 390 432 356 424Z', p.lin(0, 384, 0, 430, [0, '#cdc8c0'], [0.5, '#a39d95'], [1, '#6f6a63']));
   for (const [x, y] of [[396, 408], [418, 402], [440, 412], [410, 420], [462, 418], [380, 420]]) p.e(x, y, 5, 3.4, '#7a756e').e(x - 1, y - 1, 3.4, 2, '#dcd8d1');
 });
-
-/** The wall and the board from the side: one screw is in, the other goes in straight. */
-const muurDoorsnee = teken('muur-opzij', (p) => {
-  metselwerk(p, 348, 40, 132, 392, { sl: 74, sh: 30 });
-  p.p('M340 40H350V432H340Z', '#8f8375');
-  p.p(blok(286, 100, 56, 252, 2), p.lin(286, 0, 342, 0, [0, '#edc994'], [0.5, '#d6a463'], [1, '#a9743a']));
-  for (const x of [296, 306, 318, 330]) p.l(`M${x} 102C${x + 5} 170 ${x - 5} 260 ${x + 2} 350`, '#8f5f2c', 1.8, { o: 0.5 });
-  // The first screw: only its head shows, flat on the board
-  p.p('M286 146L276 150V178L286 182Z', p.lin(0, 146, 0, 182, [0, '#ffffff'], [1, '#6b777f']));
-  p.p('M286 270H312V286H286Z', '#3a200c');
-});
-const draaierRecht = teken('schroef-recht', (p) => p.g('translate(312 278)', () => {
-  p.p('M0 0L-14 -7H-62V7H-14Z', p.lin(0, -9, 0, 9, [0, '#f4f7f8'], [0.45, '#a9b5bc'], [1, '#55616a']));
-  for (let i = 0; i < 6; i++) p.l(`M${-14 - i * 8} -9L${-18 - i * 8} 9`, '#59646c', 3);
-  p.p('M-60 -8L-74 -18V18L-60 8Z', p.lin(0, -18, 0, 18, [0, '#ffffff'], [1, '#59656d'])).p('M-74 -5L-86 -8H-150V8H-86L-74 5Z', p.lin(0, -8, 0, 8, [0, '#f4f7f8'], [0.45, '#98a5ad'], [1, '#48535b']));
-  p.p('M-148 -13H-160C-180 -24 -200 -20 -222 -17C-244 -15 -262 -22 -278 -20C-294 -18 -298 -10 -298 0S-294 18 -278 20C-262 22 -244 15 -222 17C-200 20 -180 24 -160 13H-148Z', p.lin(0, -22, 0, 22, [0, '#ffb16a'], [0.35, '#ee7a22'], [1, '#8f3d06']));
-}));
-export const bevestigen = () => (
-  <g>
-    {muurDoorsnee()}
-    <Move kind="from" dx={-14}>
-      {draaierRecht()}
-      <Hand pose="grip" x={24} y={87} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
-    </Move>
-    <Tick x={40} y={28} r={14} />
-  </g>
-);
 
 /** Rear wheel of a bike, big, its valve at the inside of the rim; the pump head sits on it. */
 export const pompwiel = teken('pompwiel', (p) => {
@@ -85,14 +55,6 @@ export const pomp = teken('voetpomp', (p) => {
   p.p(blok(6, 56, 124, 32, 16), p.lin(0, 56, 0, 88, [0, '#6b777f'], [0.35, '#2b343a'], [1, '#0d1012'])).p(blok(52, 54, 32, 36, 6), '#59656d');
   p.p('M6 396Q6 384 20 384H122Q136 384 136 396V412Q136 420 126 420H16Q6 420 6 410Z', p.lin(0, 384, 0, 418, [0, '#6b777f'], [0.4, '#39434a'], [1, '#14181b']));
   p.e(68, 350, 30, 30, '#2b343a').e(68, 350, 23, 23, '#fdfdfb').l('M68 350L82 336', '#d5382c', 5).e(68, 350, 4, 4, '#1b2125');
-});
-
-/** A motorway: the road runs across, green and sky behind it. */
-export const snelweg = teken('snelweg', (p) => {
-  p.p('M8 60H472V200H8Z', p.lin(0, 60, 0, 200, [0, '#8cc6ea'], [1, '#e4f3fa'])).p('M8 178C80 150 150 176 230 160S400 150 472 172V240H8Z', '#6fa35a').p('M8 204H472V236H8Z', '#8fbf6e');
-  p.p('M8 226H472V420H8Z', p.lin(0, 226, 0, 420, [0, '#6b757c'], [1, '#444d53'])).l('M8 234H472M8 410H472', '#f4f6f6', 5).l('M20 318H472', '#f4f6f6', 6, { dash: '34 26' });
-  p.l('M8 206H472', '#aab5bc', 8).l('M8 203H472', '#eef2f4', 3);
-  for (let i = 0; i < 9; i++) p.l(`M${30 + i * 54} 208V226`, '#87939b', 5);
 });
 
 /** The eye of the hasp: it goes round the shackle of the padlock. */

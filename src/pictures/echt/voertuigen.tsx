@@ -138,6 +138,8 @@ function lak(p: Teken, kleur: string, a: Pt, b: Pt, h: number): string {
   return p.lin(a[0], a[1], r1(a[0] - dy * k), r1(a[1] + dx * k), [0, tint(kleur, 0.34)], [0.16, tint(kleur, 0.16)], [0.42, kleur], [0.62, tint(kleur, -0.16)], [0.8, tint(kleur, -0.3)], [1, tint(kleur, -0.55)]);
 }
 const RUIT = '#161c20';
+/** The number plate: it reads the same when the vehicle is mirrored (`spiegel`). */
+const KENTEKEN = 'VT-00-TV';
 /** The near side of the hatchback, with its wheels and its mirror; `kant` -1: the front is on the left. */
 function autoZij(p: Teken, r: Plek, kleur: string, op?: (p: Teken) => void, kant: 1 | -1 = 1): void {
   const naad = tint(kleur, -0.5);
@@ -221,7 +223,7 @@ function plaatje(p: Teken, x: number, y: number, w: number, h: number, leeg = fa
   if (!leeg)
     p.op(
       (u, v) => [l + (w * u) / 100, o + (h * v) / 24],
-      () => p.text(55, 19, 19, 'V-LT-24', '#1b1b1b', {}, 'middle', 76),
+      () => p.text(55, 19, 19, KENTEKEN, '#1b1b1b', {}, 'middle', 76),
     );
 }
 /** A shape and its mirror image on the far side. */
@@ -584,7 +586,7 @@ export function vrachtauto(p: Teken, cabine: string, op?: (p: Teken) => void, ko
       .p(blok(82, 250, 26, 11, 3), '#dfe5e8');
     p.p('M0 322C40 326 150 326 190 322V390H0Z', '#20272c')
       .p(blok(66, 346, 58, 18, 2), '#f6c21c')
-      .text(95, 360, 13, '24-VLT-2', '#1b1b1b', {}, 'middle', 50);
+      .text(95, 360, 13, KENTEKEN, '#1b1b1b', {}, 'middle', 50);
     twee((x) => {
       const q = (u: number) => x(u) * 1.9;
       p.p(`M${q(4)} 292C${q(10)} 288 ${q(18)} 292 ${q(22)} 298L${q(23)} 326C${q(18)} 330 ${q(10)} 328 ${q(6)} 322C${q(4)} 312 ${q(4)} 302 ${q(4)} 292Z`, p.lin(q(5), 292, q(22), 328, [0, '#ffffff'], [1, '#9fb3bd']), { stroke: '#323b41', sw: 1.8 });
@@ -712,14 +714,22 @@ const mixer = teken('betonmixer', (p) =>
   vrachtauto(p, '#2f78b4', undefined, undefined, {
     opbouw: (q, r) =>
       q.op(trommel(r), () => {
-        const d = 'M34 176C28 152 40 120 66 112L226 78C262 74 296 112 298 164C300 214 280 262 244 262L78 238C52 232 38 204 34 176Z';
-        q.p('M52 330L82 232H104L92 330ZM216 330L232 254H262L268 330Z', q.lin(0, 230, 0, 330, [0, '#5b676f'], [1, '#262e33']));
-        q.v(d, q.lin(150, 84, 176, 262, [0, '#ffb964'], [0.35, '#f0862a'], [0.75, '#c75f10'], [1, '#7c3705']), () => {
-          for (const x of [40, 116, 192, 268]) q.p(`M${x} 60C${x + 46} 120 ${x + 46} 200 ${x - 6} 280H${x + 24}C${x + 80} 200 ${x + 78} 120 ${x + 32} 60Z`, q.lin(0, 80, 0, 270, [0, '#ffffff'], [0.6, '#e8e2d8'], [1, '#a59b8c']));
-          q.gloed(160, 120, 120, 18, '#ffffff', 0.5, 'rotate(-11 160 120)');
+        const d = 'M60 91L136 76C170 69 205 74 228 85L275 111C302 126 317 142 312 162C308 190 300 215 288 233C272 252 246 255 226 251L172 243C148 238 120 220 98 199L44 141Z';
+        // The frame under the drum: a leg at the cab, two at the back with the roller the drum turns on, the water tank
+        q.p('M20 304H310V352H20Z', '#1f262b').p('M236 304L252 226H292L304 304Z', q.lin(0, 226, 0, 304, [0, '#5b676f'], [1, '#262e33']));
+        q.l('M84 308L108 196L142 308M94 262H128', '#39434a', 11).p(blok(158, 258, 66, 38, 17), q.lin(0, 258, 0, 296, [0, '#f4f7f8'], [0.45, '#a9b5bc'], [1, '#4c575e'])).l('M176 259V295M206 259V295', '#59656d', 3);
+        q.v(d, q.lin(196, 70, 164, 250, [0, '#ffffff'], [0.4, '#eceff0'], [0.75, '#b3bcc1'], [1, '#6d777d']), () => {
+          // Two bands run round the drum in a spiral, from the mouth to the cab
+          const op = (x: number, y: number) => `${(52 + x * 0.951 - y * 0.309).toFixed(1)} ${(116 + x * 0.309 + y * 0.951).toFixed(1)}`;
+          const band = q.lin(196, 70, 164, 250, [0, '#ff9f45'], [0.4, '#ee7a22'], [1, '#8f3d06']);
+          for (const x of [-6, 56, 120, 184, 246]) q.p(`M${op(x, -110)}C${op(x + 46, -50)} ${op(x + 40, 56)} ${op(x - 22, 110)}L${op(x + 6, 110)}C${op(x + 68, 56)} ${op(x + 72, -50)} ${op(x + 24, -110)}Z`, band);
+          q.gloed(170, 104, 110, 15, '#ffffff', 0.75, 'rotate(4 170 104)');
         });
-        q.e(44, 178, 15, 48, q.lin(30, 0, 58, 0, [0, '#4a555c'], [1, '#14181b']), { t: 'rotate(-8 44 178)' });
-        q.p('M40 214L18 296L34 300L62 226Z', q.lin(18, 0, 60, 0, [0, '#9aa6ad'], [1, '#4c575e']));
+        // The track for the rollers, the mouth, the funnel over it and the spout under it
+        q.l('M108 80C126 112 122 160 92 193', '#59656d', 9).l('M106 82C122 112 118 158 90 190', '#c4ced4', 3).p(blok(98, 194, 24, 15, 6), '#14181b');
+        q.e(52, 116, 9, 26, '#14181b', { t: 'rotate(18 52 116)' });
+        q.p('M18 52L84 62L66 104L42 98Z', q.lin(18, 0, 84, 0, [0, '#c4ced4'], [1, '#59656d'])).p('M18 52L84 62L80 70L22 61Z', '#eef2f4');
+        q.p('M28 128L64 146L54 192L30 188Z', q.lin(26, 0, 64, 0, [0, '#c4ced4'], [1, '#4c575e'])).l('M66 306V150M84 306V158M66 176L84 180M66 202L84 206M66 228L84 232M66 254L84 258M66 280L84 284', '#7d8a92', 3.6);
       }),
   }),
 );

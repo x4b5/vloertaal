@@ -1,4 +1,4 @@
-import { bevestigen } from './echt/tweede';
+import { bevestigen } from './echt/derde';
 import { ring, zeskant } from './echt/sleutels';
 import { lijmblok, lijmfles, lijmstreep } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
