@@ -581,7 +581,7 @@ const t: CultureTranslation = {
     'c.interview.o3': 'Parle plus de toi, pour montrer que tu travailles bien.', // nagelezen (2e lezing) // nagelezen AI 22 nov
     'c.interview.w': 'Les questions montrent que le travail t’intéresse. Ici, les employeurs en attendent souvent.', // nieuw, nalezen // nagelezen AI 22 nov
     'c.findwork': 'Ton contrat par écrit',
-    'c.findwork.b': 'Demande toujours un contrat écrit et une copie pour toi. Lis-le avant de signer, ou demande de l’aide à une personne de confiance. Une agence d’intérim (uitzendbureau) n’a pas le droit de te demander de l’argent pour te trouver un emploi. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.',
+    'c.findwork.b': 'Demande toujours un contrat écrit et une copie pour toi. Lis-le avant de signer, ou demande de l’aide à une personne de confiance. Avec l’appareil photo de Google Traduction, tu peux le lire dans ta langue. Cache d’abord ton BSN. L’appli fait des erreurs, alors demande aussi à une personne de te l’expliquer. Une agence d’intérim (uitzendbureau) n’a pas le droit de te demander de l’argent pour te trouver un emploi. Informations générales. Pour ta situation : demande à ton employeur, au syndicat ou au Juridisch Loket.',
     'c.findwork.p': 'Je peux d’abord lire le contrat ?',
     'c.findwork.s': 'Un nouvel employeur dit : “Signe ici maintenant. Tu pourras le lire plus tard.” Que fais-tu ?',
     'c.findwork.o1': 'Demande du temps pour le lire, ou une copie.', // nagelezen (2e lezing) // nagelezen AI 22 nov
