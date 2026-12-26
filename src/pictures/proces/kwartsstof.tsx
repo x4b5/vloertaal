@@ -1,34 +1,9 @@
-import { Rook } from '../echt/rook';
+import { kapje } from '../echt/zorgding';
+import { kwartsstof } from '../echt/achtste';
 import type { JSX } from 'react';
-import { Ground, Move, PAL } from '../kit';
-import { Bust } from '../bust';
-
-/** The dust: small grey dots rising from the heap and drifting to his face. */
-const DOTS: [number, number, number][] = [
-  [26, 70, 2.6], [35, 66, 2.2], [22, 60, 2], [31, 56, 2.8], [41, 59, 2.4], [37, 48, 2.2], [47, 51, 2.6],
-  [29, 44, 1.8], [45, 40, 2], [55, 45, 2.4], [53, 57, 2], [61, 51, 2.2], [63, 62, 2], [57, 67, 2.2],
-  [44, 67, 1.8], [52, 34, 1.6], [67, 72, 1.8], [62, 77, 2], [70, 81, 1.6],
-];
 
 export default {
-  // "het kwartsstof": the quartz dust — a heap of light sand at the bottom left; a cloud of fine grey dust
-  // rises from it and drifts to the face of Bram (the kit's Bust), who wears no mask: he feels sick from it. On the intro card the dust keeps drifting from the heap to his
-  // face (three rounds).
-  'w.kwartsstof': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={28} cy={105} rx={22} ry={3.4} />
-      {/* The heap of sand */}
-      <path d="M6 104Q11 84 27 80Q41 82 50 104Z" fill={PAL.card} />
-      <path d="M33 81Q44 86 50 104H38Q40 90 33 81Z" fill={PAL.cardShade} />
-      <circle cx="18" cy="96" r="1.6" fill={PAL.cardDark} />
-      <circle cx="28" cy="90" r="1.6" fill={PAL.cardDark} />
-      <circle cx="36" cy="98" r="1.6" fill={PAL.cardDark} />
-      <Bust who="bram" x={80} y={124} scale={0.75} emotion="sick" bold />
-      {/* The dust drifting to his face */}
-      <Move kind="from" dx={-20} dy={22}>
-        <Rook x={14} y={86} h={58} soort="stof" />
-        <g transform="translate(-9 3)">{DOTS.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={r * 0.6} fill={PAL.woodShade} opacity=".8" />)}</g>
-      </Move>
-    </g>
-  ),
+  // "het kwartsstof": the quartz dust — Bram grinds a concrete kerb with a dust mask on; a cloud of fine grey
+  // dust comes from the cut. On the intro card the dust keeps blowing out of the cut (three rounds).
+  'w.kwartsstof': () => kwartsstof(kapje()),
 } as Record<string, () => JSX.Element>;

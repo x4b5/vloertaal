@@ -1,3 +1,5 @@
+import { BEWAKER } from '../echt/achtste';
+import { Figure } from '../bust';
 import { deurenrij } from '../echt/allerlei';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
@@ -17,8 +19,8 @@ export default {
       <Move kind="show">
         <Tick x={20} y={16} r={11} color={PAL.ok} shade={PAL.okShade} />
         <Tick x={58} y={17} r={11} color={PAL.ok} shade={PAL.okShade} />
-        <Tick x={97} y={18} r={11} color={PAL.ok} shade={PAL.okShade} />
       </Move>
+      <Figure who="henk" x={90} y={113} s={0.86} step={0.7} expr="neutral" gaze={[-1.2, 0]} clothes={BEWAKER} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

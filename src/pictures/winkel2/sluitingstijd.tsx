@@ -1,3 +1,4 @@
+import { Figure } from '../bust';
 import type { JSX } from 'react';
 import { Move, PAL, Shine } from '../kit';
 import { Clock } from '../kitMeer';
@@ -8,7 +9,7 @@ export default {
   // nine (Clock `ran`), then the red sign appears on the door: once (the shop closes once a day).
   'w.sluitingstijd': () => (
     <g strokeLinejoin="round">
-      <ellipse cx="38" cy="106" rx="30" ry="4" fill="#000" opacity=".14" />
+      <ellipse cx="54" cy="107" rx="48" ry="4" fill="#000" opacity=".14" />
       {/* The shop door: frame, glass, handle */}
       <rect x="12" y="44" width="52" height="62" rx="2" fill={PAL.slate} />
       <rect x="17" y="49" width="42" height="57" fill={PAL.ice} />
@@ -20,10 +21,12 @@ export default {
         <path d="M28 64L37 56L46 64" fill="none" stroke={PAL.slateDark} strokeWidth="1.8" strokeLinecap="round" />
         <rect x="22" y="64" width="30" height="16" rx="3" fill={PAL.redShade} />
         <rect x="22" y="62" width="30" height="16" rx="3" fill={PAL.red} />
-        <path d="M28 70H46" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
+        <path d="M33 66L41 74M41 66L33 74" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
       </Move>
       {/* The clock at nine */}
-      <Clock cx={78} cy={42} r={30} hour={9} minute={0} ran={60} />
+      <Clock cx={38} cy={22} r={17} hour={9} minute={0} ran={60} />
+      {/* She locks the door */}
+      <Figure who="jada" left x={84} y={107} s={0.86} step={0.3} expr="neutral" gaze={[1, 0.8]} near={[[13, -48], [30, -39]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

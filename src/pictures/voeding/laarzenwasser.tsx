@@ -1,7 +1,8 @@
+import { spatwater } from '../echt/achtste';
 import { laarzen } from '../echt/spullen';
 import { wasser } from '../echt/werkplaats';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { Move, Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "de laarzenwasser": the boot washer (brushes that clean your boots) — a steel trough with round blue
@@ -15,6 +16,8 @@ export default {
       <Move kind="from" dx={-14}>
         <g transform="translate(36 24) scale(.52)">{laarzen()}</g>
       </Move>
+      {spatwater()}
+      <Hand pose="stang" x={82} y={11} rotate={184} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={20} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

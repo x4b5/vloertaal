@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Blazer } from '../echt/snijden';
-import { Move, PAL } from '../kit';
+import { Move, PAL, Hand, SKIN } from '../kit';
 
 /** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right), with its midrib. */
 const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: string) => (
@@ -17,7 +17,8 @@ export default {
   'w.bladblazer': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <ellipse cx="60" cy="105" rx="48" ry="3.4" fill="#000" opacity=".14" />
-      {Blazer()}
+      <g transform="translate(4 20) scale(.84)">{Blazer()}</g>
+      <Hand pose="stang" x={77} y={29.500} rotate={176} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
       {/* The air and the leaves blown out of the tube */}
       <path d="M26 86L14 94M30 94L20 102" stroke={PAL.ice} strokeWidth="3.4" />
       {/* Each leaf flies out from the mouth of the tube (36, 85) to where it is */}

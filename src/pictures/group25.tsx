@@ -1,10 +1,10 @@
+import { ictafdeling } from './echt/achtste';
 import { HandRug } from './handrug';
 import { lezen } from './echt/vierde';
 import { schroevendraaier } from './echt/tangen';
 import { werkbank } from './echt/tweede';
 import { hamerZelf } from './echt/dagelijks';
 import { steek, zeskant } from './echt/sleutels';
-import { hoofdset } from './echt/tuin';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
@@ -99,19 +99,6 @@ function Wrench({ x, y, rotate = 0, len = 70, color = PAL.mist, shade = PAL.stee
         <path d={`M${-half + r * 1.4} ${r * 0.42}H${half - r * 1.4}`} stroke={shade} strokeWidth={r * 0.36} strokeLinecap="round" />
       </g>
       <circle cx={-half + r * 0.4} cy={0} r={r * 0.3} fill={shade} />
-    </g>
-  );
-}
-
-/** A gear: a disc with eight teeth and a hole, centred on (x, y), radius `r`. */
-function Gear({ x, y, r, color, hole }: { x: number; y: number; r: number; color: string; hole: string }) {
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      {Array.from({ length: 8 }, (_, i) => (
-        <rect key={i} x={-r * 0.22} y={-r * 1.18} width={r * 0.44} height={r * 0.6} rx={r * 0.1} fill={color} transform={`rotate(${i * 45})`} />
-      ))}
-      <circle r={r * 0.86} fill={color} />
-      <circle r={r * 0.36} fill={hole} />
     </g>
   );
 }
@@ -690,18 +677,5 @@ export default {
   ),
 
   // "de ICT-afdeling": the IT department — Amina with a headset, behind a laptop with a gear
-  'w.ictafdeling': () => (
-    <g>
-      <Ground cy={108} rx={46} ry={4} />
-      <Bust who="amina" x={60} y={92} scale={0.66} expr="pleased" />
-      <g transform="translate(16.6 14.4) scale(.66 .56)">{hoofdset()}</g>
-      {/* The laptop, seen from the back */}
-      {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
-      <Shade color={PAL.steel} opacity={1} at={[98, 92, 10, 26]}>
-        <path d="M28 80Q28 76 32 76H88Q92 76 92 80L94 104H26Z" fill={PAL.mist} />
-      </Shade>
-      <rect x="14" y="102" width="92" height="6" rx="3" fill={PAL.steel} />
-      <Gear x={60} y={90} r={9} color={PAL.sky} hole={PAL.mist} />
-    </g>
-  ),
+  'w.ictafdeling': () => ictafdeling(),
 } as Record<string, () => JSX.Element>;

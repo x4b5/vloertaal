@@ -15,14 +15,14 @@ export default {
         <Hand pose="open" x={60} y={76} scale={1.06} skin={SKIN.henk} />
         <g transform="translate(8.400 0) scale(.86 1)">
         {/* The loose ends of the band */}
-        <path d="M74 89L82 104M76 87L86 100" stroke={PAL.purple} strokeWidth="3.4" />
+        <path d="M68 92L71 109M70 92L77 107" stroke={PAL.purple} strokeWidth="3.4" />
         {/* The band round the wrist */}
-        <path d="M45 81Q60 85 76 81V95Q60 99 45 95Z" fill={PAL.purple} />
-        <path d="M69 82.6Q73 82 76 81V95Q73 96 69 96.6Z" fill={PAL.purpleShade} />
+        <path d="M46 80Q60 87 76 80Q77 87 76 94Q60 102 45.500 94Q45 87 46 80Z" fill={PAL.purple} />
+        <path d="M69 83Q73 82 76 80Q77 87 76 94Q73 96 69 97.600Z" fill={PAL.purpleShade} />
         <path d="M47 89.6L51 86.6L55 90.6L59 87.6L63 91.6L67 88.6L71 92" fill="none" stroke={PAL.yellow} strokeWidth="1.8" />
-        <path d="M45 82.4Q60 86.4 76 82.4" fill="none" stroke={PAL.purpleLight} strokeWidth="1.4" />
+        <path d="M46.500 81.800Q60 88.400 75.500 81.800" fill="none" stroke={PAL.purpleLight} strokeWidth="1.4" />
         {/* The slider that closes it */}
-        <rect x="70" y="82.4" width="9.4" height="13" rx="1.6" fill={PAL.silver} stroke={PAL.steel} strokeWidth="1.6" />
+        <rect x="64" y="83" width="9.4" height="13" rx="1.6" transform="rotate(-9 68 90)" fill={PAL.silver} stroke={PAL.steel} strokeWidth="1.6" />
         </g>
       </g>
     );

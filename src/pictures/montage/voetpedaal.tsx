@@ -1,4 +1,5 @@
-import { schoenen } from '../echt/kleding';
+import { Boot } from '../echt/werkschoen';
+import { broekspijp } from '../echt/achtste';
 import { pedaalkap } from '../echt/allerlei';
 import { pedaal } from '../echt/allerlei';
 import type { JSX } from 'react';
@@ -14,7 +15,8 @@ export default {
     <g>
       <g transform="translate(156 0) scale(-1 1)">{pedaal()}</g>
       <Move kind="from" dy={-14} dx={-8}>
-        <g transform="translate(-2 24) scale(.62)">{schoenen()}</g>
+        <g transform="translate(9 0) scale(.74 .86)">{broekspijp()}</g>
+        <Boot x={9} y={30} s={0.6} />
       </Move>
       <g transform="translate(156 0) scale(-1 1)">{pedaalkap()}</g>
     </g>

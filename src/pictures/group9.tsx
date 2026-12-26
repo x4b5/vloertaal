@@ -1,8 +1,8 @@
+import { koelcel } from './echt/achtste';
 import { verpleegkundige } from './echt/zesde';
 import { tafelkleed } from './echt/lijfdingen';
 import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
-import { Thermometer } from './echt/thermometer';
 import { Maan, Munt } from './echt/vast';
 import { fietslamp } from './echt/werkplaats';
 import { lichtbundel } from './echt/werkplaats';
@@ -329,33 +329,7 @@ export default {
 
   // "de koelcel": the walk-in cold room — a heavy steel door with a big handle, a
   // snowflake sign and a thermometer far below zero
-  'w.koelcel': () => {
-    const flake = Array.from({ length: 3 }, (_, k) => {
-      const a = (k * Math.PI) / 3;
-      return `M${48 - Math.cos(a) * 11} ${40 - Math.sin(a) * 11}L${48 + Math.cos(a) * 11} ${40 + Math.sin(a) * 11}`;
-    }).join('');
-    return (
-      <g>
-        <Ground cx={56} cy={106} rx={42} ry={4} />
-        <rect x="16" y="10" width="76" height="96" rx="6" fill={PAL.steel} />
-        <Shade color={PAL.steel} opacity={1} at={[96, 60, 14, 60]}>
-          <rect x="20" y="14" width="64" height="92" rx="4" fill={PAL.mist} />
-        </Shade>
-        <path d="M22 30H82M22 90H82" stroke={PAL.paperShade} strokeWidth="2" />
-        {/* Frost along the bottom and the edge */}
-        <path d="M20 100Q28 94 34 100Q42 94 50 100Q58 94 66 100Q74 94 84 100V106H20Z" fill={PAL.white} />
-        {/* Snowflake sign */}
-        <circle cx="48" cy="40" r="16" fill={PAL.sky} />
-        <path d={flake} stroke={PAL.white} strokeWidth="3.4" strokeLinecap="round" />
-        {/* Big handle */}
-        <rect x="70" y="52" width="9" height="30" rx="4.5" fill={PAL.slate} />
-        <rect x="64" y="56" width="10" height="5" rx="2" fill={PAL.slateDark} />
-        <rect x="64" y="73" width="10" height="5" rx="2" fill={PAL.slateDark} />
-        {/* Thermometer, low */}
-        <Thermometer x={102} y={92} h={66} stand={0.2} koud />
-      </g>
-    );
-  },
+  'w.koelcel': () => koelcel(),
 
   // "de gast": the guest — Amina sits at a laid restaurant table, plate and glass in front of her
   'w.gast': () => (

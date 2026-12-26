@@ -86,8 +86,8 @@ export const dakrand = teken('plaats-dakrand', (p) => {
   p.p('M18 220H282V238H18Z', p.lin(0, 220, 0, 238, [0, '#eef1f2'], [0.4, '#b4bfc5'], [1, '#76838b'])).p('M282 220L342 170V184L282 238Z', p.lin(282, 200, 342, 190, [0, '#76838b'], [1, '#59656d'])).p('M18 220L24 214L276 214L334 166L342 170L282 220Z', '#ffffff', { o: 0.75 });
   // The warning line painted along the edge
   for (let i = 0; i < 5; i++) p.p(`M${252 + i * 13} ${207 - i * 10.4}L${262 + i * 13} ${199 - i * 10.4}L${250 + i * 13} ${199 - i * 10.4}L${240 + i * 13} ${207 - i * 10.4}Z`, i % 2 ? '#1b2226' : '#ffc51f');
-  // How deep it goes
-  p.l('M364 190V418', '#cf3b2a', 5, { dash: '14 10' }).p('M364 432L352 406H376Z', '#cf3b2a').l('M350 178H378', '#cf3b2a', 5);
+  // The edge itself, lit up in red
+  p.l('M22 229H282L342 177', '#ff5a47', 20, { o: 0.3 }).l('M22 229H282L342 177', '#e23b2a', 8);
 });
 
 /** A bare lower leg with a support stocking half on: skin (its `licht` and `donker`), the woven stocking with its darker heel and toe, the turned band at y 208. */
