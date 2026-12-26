@@ -68,7 +68,7 @@ const traan = (p: Teken, x: number, y: number, lang: number, k = 1, buig = 0) =>
     p.l('M-6 6C-6 1 -4 -2 -2 -6', '#ffffff', 3).l('M4 15C7 13 8 11 8 8', '#ffffff', 2, { o: 0.7 });
   });
 });
-export const tranenAmina = teken('tranenamina', (p) => { traan(p, 210, 224, 38, 0.95, -3); traan(p, 275, 226, 30, 0.95, 2); traan(p, 216, 224, 80, 0.7, -10); });
+export const tranenAmina = teken('tranenamina', (p) => { traan(p, 208, 222, 52, 0.6, -5); traan(p, 283, 224, 34, 0.6, 3); });
 export const tranenHenk = teken('tranenhenk', (p) => { traan(p, 233, 214, 44, 0.95, -4); });
 
 /** A child's rucksack from the side, its back panel at x 0, its top at y 0: 62 wide, 110 high. */

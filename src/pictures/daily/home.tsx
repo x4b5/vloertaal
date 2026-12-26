@@ -66,7 +66,7 @@ export default {
       <House x={82} y={90} w={54} wall={PAL.paper} wallShade={PAL.paperShade} door={PAL.red} />
       <path d="M100 106V74" stroke={PAL.woodShade} strokeWidth="4" /><rect x="86" y="70" width="26" height="19" rx="1.5" fill={PAL.orange} /><path d="M93 82V78L99 73.6L105 78V82Z" fill={PAL.white} />
       <Bust who="henk" x={36} y={116} scale={0.7} expr="pleased" bold
-        wear={<g><path d="M48 92L60 134L72 92Z" fill={PAL.white} /><path d="M57 100H63L65 122L60 128L55 122Z" fill={PAL.orange} /></g>}
+        wear={<g><path d="M48 92L60 134L72 92Z" fill={PAL.white} /></g>}
         reach={[{ side: 'r', pose: 'pinch', x: 72, y: 84, rotate: -8, scale: 0.56, elbow: [78, 106], hold: <Key x={72.5} y={70} s={0.5} rot={-72} /> }]} />
     </g>
   ),

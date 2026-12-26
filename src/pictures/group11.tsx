@@ -164,7 +164,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 89, y: 108.7, rotate: 0, scale: 0.56, elbow: [98, 128], keep: true, hold: (
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 86, y: 108, rotate: 6, scale: 0.6, elbow: [96, 128], keep: true, hold: (
         <>
       <g transform="translate(35 32) scale(.62) rotate(8 88 66)">
         <Telefoon x={70} y={28} w={36} h={70}>
@@ -278,9 +278,8 @@ export default {
       <circle cx={61} cy={36} r={7} fill="none" stroke={PAL.sky} strokeWidth="3" />
       {/* Teacher */}
       {/* His index finger points at the board (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <path d="M80 92H121V120H80Z" fill={PAL.navy} />
-      <Bust who="henk" x={97} y={96} scale={0.52} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 72, y: 66, rotate: -40, scale: 0.42, mirror: true, elbow: [72, 92] }]} />
-      {cursisten()}
+      <Bust who="henk" x={100} y={118} scale={0.66} expr="pleased" flip reach={[{ side: 'l', pose: 'press', x: 73, y: 74, rotate: -30, scale: 0.46, mirror: true, elbow: [70, 101] }]} />
+      <g transform="translate(-10 6)">{cursisten()}</g>
     </g>
   ),
 
@@ -534,10 +533,10 @@ export default {
   // smiles, proud; one star. (Without the thumb until 23 December 2026: in some cultures it is rude.)
   'w.compliment': () => (
     <g>
-      <Bust who="amina" x={90} y={128} scale={0.76} emotion="proud" tilt={-5} flip />
-      {/* His own right hand, across his chest: the back of the hand is in sight */}
-      <Bust who="henk" x={33} y={128} scale={0.74} expr="joy" talk
-        reach={[{ side: 'l', x: 46, y: 108, elbow: [15, 125], ownHand: <ThumbUp x={45} y={108} scale={0.5} rotate={-12} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
+      <Bust who="amina" x={95} y={128} scale={0.7} emotion="proud" tilt={-5} flip />
+      {/* His thumb up between the two of them */}
+      <Bust who="henk" x={28} y={128} scale={0.7} expr="joy" talk
+        reach={[{ side: 'r', x: 60, y: 93, elbow: [57, 121], ownHand: <ThumbUp x={59.5} y={89} scale={0.42} rotate={-6} skin={SKIN.henk} sleeve={BUST_SLEEVE.henk} arm={4} back /> }]} />
       <Sparkle x={62} y={22} r={11} />
     </g>
   ),

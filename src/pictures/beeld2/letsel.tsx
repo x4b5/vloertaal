@@ -24,7 +24,7 @@ export default {
         </g>
         {mitellaBand()}
         <path d={limb([24, 119], [86, 114], 15, 11)} fill={SKIN.bram[0]} />
-        <Hand pose="fist" x={84} y={114} rotate={86} scale={0.5} skin={SKIN.bram} mirror />
+        <Hand pose="fist" x={86} y={114} rotate={80} scale={0.62} skin={SKIN.bram} mirror />
         {mitellaSchoon()}
       </InBust>
     </g>

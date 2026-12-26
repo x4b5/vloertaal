@@ -49,8 +49,9 @@ export default {
       <Ground cx={34} cy={105} rx={30} ry={4} />
       <House x={38} y={104} s={1.16} />
       <StrangerBust x={90} y={124} scale={0.52} />
-      <Munt cx={73.4} cy={99.4} r={8} />
-      <Hand pose="side" x={90} y={114} rotate={-86} scale={0.45} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={36} />
+      <Hand pose="pinch" x={74} y={112} rotate={-24} scale={0.46} skin={SKIN.henk} sleeve={[PAL.slate, PAL.slateDark]} arm={26} />
+      <Munt cx={67.4} cy={95} r={7} />
+      <Hand pose="knijp" x={74} y={112} rotate={-24} scale={0.46} skin={SKIN.henk} />
     </g>
   ),
 

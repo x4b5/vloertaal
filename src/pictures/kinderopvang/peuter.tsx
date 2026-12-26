@@ -31,9 +31,9 @@ export default {
           >
             {/* The ball in its arms */}
             <Shade color={PAL.redShade} opacity={1} at={[9.6, -14, 3.6, 10]}>
-              <circle cx="1.6" cy="-17.4" r="8.4" fill={PAL.red} />
+              <circle cx="1.6" cy="-17.4" r="7" fill={PAL.red} />
             </Shade>
-            <path d="M-6.4 -19.6Q1.6 -14.2 9.6 -19.6" fill="none" stroke={PAL.white} strokeWidth="1.5" />
+            <path d="M-4.9 -19.2Q1.6 -14.8 8.1 -19.2" fill="none" stroke={PAL.white} strokeWidth="1.5" />
             <Shine d="M-3.4 -22.6Q-2 -24.6 0.6 -25" width={1.6} opacity={0.8} />
           </Child>
         </g>
