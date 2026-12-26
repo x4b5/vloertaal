@@ -1,3 +1,4 @@
+import { stadhuis } from '../echt/gangen';
 import { Biljet } from '../echt/biljet';
 import { busLip, envelop, postbusOranje } from '../echt/spulletjes';
 import { Munt } from '../echt/vast';
@@ -21,16 +22,7 @@ export default {
   'w.inkomsten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <HardHat x={23} y={29} s={0.44} />
-      {/* The town hall, small: the clock tower, the roof, the arched door */}
-      <g>
-        <path d="M89 12L97 4L105 12Z" fill={PAL.clayShade} stroke={PAL.clayShade} strokeWidth="2.4" />
-        <rect x="90.4" y="12" width="13.2" height="12" fill={PAL.cardShade} />
-        <circle cx="97" cy="17" r="3.4" fill={PAL.white} />
-        <path d="M79 25L82 20.4H112L115 25Z" fill={PAL.clay} stroke={PAL.clay} strokeWidth="2.4" />
-        <rect x="80.6" y="24.6" width="32.8" height="17.4" rx=".6" fill={PAL.card} />
-        <path d="M93.4 42V33.6A3.6 3.6 0 0 1 100.6 33.6V42Z" fill={PAL.brown} />
-        <path d="M85.6 30.6V35M89 30.6V35M105 30.6V35M108.4 30.6V35" stroke={PAL.skyShade} strokeWidth="2.2" strokeLinecap="butt" />
-      </g>
+      <g transform="translate(74 -3) scale(.4)">{stadhuis()}</g>
       <CurveArrow from={[20, 42]} to={[37, 61]} bend={-8} color={PAL.green} width={5.6} head={10} />
       <CurveArrow from={[100, 48]} to={[83, 63]} bend={6} color={PAL.green} width={5.6} head={10} />
       {/* The wallet of "de portemonnee", open: the back half, the coins going in, the front half */}

@@ -1,7 +1,7 @@
+import { modderpad } from '../echt/zestiende';
 import { preistengel } from '../echt/veertiende';
 import { kool } from '../echt/hapje';
 import { aspergebed } from '../echt/stoffen';
-import { modder } from '../echt/stoffen';
 import type { JSX } from 'react';
 import { GRIP, Ground, Hand, PAL, SKIN, Shine } from '../kit';
 import { aardappel } from '../echt/eten';
@@ -95,7 +95,7 @@ export default {
   'w.kool': () => kool(),
   'w.aardappel': aardappel,
 
-  // "de modder": the mud — a green rubber boot sunk to the ankle in a wide brown puddle of mud,
-  // mud on the boot, thick brown splashes flying up.
-  'w.modder': modder,
+  // "de modder": the mud — two green rubber boots deep in the brown mud of a path, mud on the boots, the prints
+  // of the soles beside them.
+  'w.modder': modderpad,
 } as Record<string, () => JSX.Element>;

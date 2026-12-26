@@ -1,3 +1,4 @@
+import { vaatwasmachine } from './echt/zestiende';
 import { etensbord } from './echt/elfde';
 import { koksjas, koksmuts } from './echt/bijmensen';
 import { afwas } from './echt/allerlei';
@@ -7,7 +8,7 @@ import { heet } from './echt/werkvloer';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Sparkle, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { terras, tafel } from './echt/magazijn';
 
 /**
@@ -28,17 +29,6 @@ import { terras, tafel } from './echt/magazijn';
  */
 
 const TINT = '#e3f5ff';
-
-/** A plate standing on its edge, seen almost from the side (in a sink or a rack). */
-function PlateUp({ cx, cy, rx = 6, ry = 20, rot = 0 }: { cx: number; cy: number; rx?: number; ry?: number; rot?: number }) {
-  return (
-    <g transform={`rotate(${rot} ${cx} ${cy + ry})`}>
-      <ellipse cx={cx + 3} cy={cy} rx={rx} ry={ry} fill={PAL.steel} />
-      <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={PAL.paper} />
-      <ellipse cx={cx - 0.4} cy={cy} rx={rx * 0.5} ry={ry * 0.66} fill={PAL.paperShade} />
-    </g>
-  );
-}
 
 /** A drinking glass (a light-blue tumbler), standing on `base`; `drink` fills it for two thirds. */
 function Glass({ cx, base, w = 22, h = 34, drink }: { cx: number; base: number; w?: number; h?: number; drink?: string }) {
@@ -74,29 +64,7 @@ export default {
   ),
 
   // "de vaatwasser": the dishwasher — a machine with its door open; a blue rack of plates pulled out
-  'w.vaatwasser': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      <Shade color={PAL.steel} opacity={0.7} at={[100, 44, 16, 50]}>
-        <rect x="24" y="10" width="72" height="68" rx="6" fill={PAL.mist} />
-      </Shade>
-      <path d="M24 16Q24 10 30 10H90Q96 10 96 16V23H24Z" fill={PAL.slate} />
-      <circle cx="34" cy="16.5" r="3" fill={PAL.leaf} />
-      <rect x="66" y="14" width="22" height="5" rx="2.5" fill={PAL.steel} />
-      {/* The dark inside */}
-      <rect x="30" y="28" width="60" height="46" rx="3" fill={PAL.slateDark} />
-      {/* The open door, lying flat towards us */}
-      <path d="M27 74H93L107 98H13Z" fill={PAL.paperShade} stroke={PAL.paperShade} strokeWidth="2" strokeLinejoin="round" />
-      <rect x="12" y="97" width="96" height="7" rx="3.5" fill={PAL.steel} />
-      {/* The rack with plates */}
-      <path d="M36 62H84" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
-      <PlateUp cx={40} cy={60} rx={5.5} ry={19} />
-      <PlateUp cx={53} cy={60} rx={5.5} ry={19} />
-      <PlateUp cx={66} cy={60} rx={5.5} ry={19} />
-      <PlateUp cx={79} cy={60} rx={5.5} ry={19} />
-      <path d="M36 62L27 88H93L84 62M27 76H93" fill="none" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
-    </g>
-  ),
+  'w.vaatwasser': vaatwasmachine,
 
   // "het bord": the plate — a white dinner plate on the table: a raised rim with a thin blue line, the
   // well lies deeper.

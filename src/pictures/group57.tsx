@@ -1,3 +1,4 @@
+import { plakmuur, plakrol, plakstrook, plakverf } from './echt/zestiende';
 import { schilfers } from './echt/streng';
 import { stofhoop, handveger } from './echt/werkplaats';
 import { verfplank, krabber } from './echt/straat';
@@ -204,27 +205,14 @@ export default {
   // skirting and the tape grows behind it, then the paint. (No brush: "de kwast" is in the same lesson.)
   // On the intro card it plays once and slowly (it happens once: a job with an end: taped, then painted).
   'w.afplakken': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The wall, the skirting board and the floor */}
-      <rect x="6" y="10" width="108" height="76" fill={PAL.paperShade} />
-      <rect x="6" y="82" width="108" height="16" fill={PAL.white} />
-      <rect x="6" y="96" width="108" height="3" fill={PAL.mist} />
-      <rect x="6" y="99" width="108" height="9" fill={PAL.wood} />
-      {/* Green paint on the wall; it runs onto the tape, the skirting stays clean */}
-      <Move kind="show">
-        <path d="M6 10H62V86H6Z" fill={PAL.green} />
-        <path d="M12 18H40" stroke={PAL.lime} strokeWidth="2.6" />
-      </Move>
-      {/* The tape along the top of the skirting, from the left up to the roll */}
+    <g>
+      {plakmuur()}
+      <Move kind="show">{plakverf()}</Move>
       <Move kind="grow" grow={0.2} once>
-        <rect x="6" y="80" width="76" height="9" fill={PAL.sky} />
-        <rect x="6" y="80" width="76" height="2.4" fill={PAL.ice} opacity="0.7" />
+        {plakstrook()}
       </Move>
-      {/* The roll in the hand, at the end of the strip */}
       <Move kind="slow" dx={-56}>
-        <circle cx="86" cy="78" r="12" fill={PAL.skyShade} />
-        <circle cx="84.5" cy="76.5" r="11" fill={PAL.sky} />
-        <circle cx="84.5" cy="76.5" r="5" fill={PAL.card} />
+        {plakrol()}
         <Hand pose="hold" mirror x={105} y={86} rotate={-68} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={55} />
       </Move>
     </g>

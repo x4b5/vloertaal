@@ -1,3 +1,4 @@
+import { spuitmiddel } from './echt/zestiende';
 import { Bus } from './echt/voertuigen';
 import { beerEnBlokken } from './echt/veertiende';
 import { Babybuik } from './gedeeld';
@@ -16,7 +17,7 @@ import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';
 import { type JSX, type ReactNode } from 'react';
 import { Pose } from './poses';
-import { Arrow, CurveArrow, ExclaimMark } from './kitMeer';
+import { Arrow, CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
@@ -548,26 +549,9 @@ export default {
     </g>
   ),
 
-  // "de spuitmiddelen": the crop sprays — a can of chemicals with a warning diamond, a drop leaking
-  'w.spuitmiddelen': () => (
-    <g>
-      <Ground cy={106} rx={34} ry={4} />
-      {/* Handle and cap */}
-      <path d="M34 40V26Q34 20 40 20H58" fill="none" stroke={PAL.paperShade} strokeWidth="8" strokeLinecap="round" />
-      <rect x="64" y="14" width="18" height="16" rx="3" fill={PAL.orange} />
-      <rect x="74" y="14" width="8" height="16" rx="3" fill={PAL.orangeShade} />
-      <Shade color={PAL.paperShade} opacity={1} at={[92, 70, 14, 50]}>
-        <path d="M28 40Q28 30 38 30H82Q90 30 90 40V98Q90 104 84 104H34Q28 104 28 98Z" fill={PAL.paper} />
-      </Shade>
-      <path d="M28 96H90V98Q90 104 84 104H34Q28 104 28 98Z" fill={PAL.mist} />
-      {/* Warning diamond */}
-      <rect x="40" y="52" width="38" height="38" rx="4" fill={PAL.red} transform="rotate(45 59 71)" />
-      <rect x="45" y="57" width="28" height="28" rx="2" fill={PAL.white} transform="rotate(45 59 71)" />
-      <ExclaimMark x={59} y={71} size={22} color={PAL.ink} />
-      {/* A drop */}
-      <path d="M102 62Q108 72 108 76A6 6 0 0 1 96 76Q96 72 102 62Z" fill={PAL.leaf} />
-    </g>
-  ),
+  // "de spuitmiddelen": the crop sprays — a can and a bottle with the warning diamond, a plant on the label,
+  // and the jug to measure with
+  'w.spuitmiddelen': spuitmiddel,
 
   // "bespoten": sprayed (with crop sprays) — a plant wet with spray, a warning sign in front of it
   'w.bespoten': () => <g>{bespoten()}<Waarschuwing x={32} y={65} s={0.46} /></g>,

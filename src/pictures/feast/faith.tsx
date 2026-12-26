@@ -1,9 +1,10 @@
 import { gevouwenDoek } from '../echt/tiende';
 import { bidkleed } from '../echt/figspul';
 import { stilleKamer } from '../echt/spulletjes';
-import { varkensvlees } from '../echt/huisraad';
+import { bladteken, groentebord, karbonade } from '../echt/zestiende';
+import { varken } from '../echt/dieren';
 import type { JSX } from 'react';
-import { Hand, Ground, PAL, SKIN, limb } from '../kit';
+import { Hand, Ground, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
 import { PoseFrame, poseParts } from '../poses';
 
@@ -59,41 +60,21 @@ export default {
     </g>
   ),
 
-  // "het varkensvlees": pork — a raw pork chop (pink meat, a creamy fat rim, the bone) and two
-  // rashers of streaky bacon on a wooden board; above them a pink pig's head from the front (the
-  // animal it comes from).
-  'w.varkensvlees': varkensvlees,
+  // "het varkensvlees": pork — a raw pork chop (pink meat, a creamy fat rim, the rib) on a wooden board;
+  // behind it a pink pig (the animal it comes from).
+  'w.varkensvlees': () => (
+    <g>
+      <g transform="translate(2 -9) scale(.5)">{varken()}</g>
+      <g transform="translate(12 13) scale(.88)">{karbonade()}</g>
+    </g>
+  ),
 
-  // "vegetarisch": vegetarian — a plate with only vegetables (broccoli, tomato, carrot sticks, peas)
+  // "vegetarisch": vegetarian — a plate with only vegetables and rice (broccoli, tomato, carrot, peas)
   // and next to it a round green badge with a white leaf: no meat.
   'w.vegetarisch': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={54} cy={102} rx={46} ry={4} />
-      {/* The plate, a little from above */}
-      <ellipse cx="54" cy="80" rx="46" ry="20" fill={PAL.paperShade} />
-      <ellipse cx="54" cy="78" rx="46" ry="20" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" />
-      <ellipse cx="54" cy="78" rx="32" ry="13" fill={PAL.paper} />
-      {/* Carrot sticks */}
-      <path d={limb([26, 84], [44, 74], 5, 3.4)} fill={PAL.orange} />
-      <path d={limb([30, 89], [48, 80], 5, 3.4)} fill={PAL.orangeShade} />
-      {/* Tomato halves */}
-      <circle cx="70" cy="84" r="8" fill={PAL.red} />
-      <circle cx="70" cy="84" r="5.6" fill="#e86a5e" />
-      {[[67.6, 82.4], [72.4, 82.4], [67.6, 85.8], [72.4, 85.8]].map(([x, y]) => <ellipse key={x * 100 + y} cx={x} cy={y} rx="1" ry="1.4" fill={PAL.yellowLight} />)}
-      {/* Broccoli */}
-      <path d="M54 80L52 70H60L58 80Z" fill={PAL.lime} />
-      <circle cx="48" cy="66" r="7" fill={PAL.green} />
-      <circle cx="62" cy="65" r="7.4" fill={PAL.greenShade} />
-      <circle cx="55" cy="60" r="8" fill={PAL.green} />
-      <circle cx="52" cy="58" r="2.4" fill={PAL.leaf} opacity=".8" />
-      {/* Peas */}
-      {[[80, 72], [85, 75], [79, 77]].map(([x, y]) => <circle key={x * 100 + y} cx={x} cy={y} r="2.6" fill={PAL.leaf} />)}
-      {/* The green leaf badge */}
-      <g transform="translate(94 30)">
-        <circle r="18" fill={PAL.green} />
-        <path d="M-9 9Q-10 -8 9 -10Q10 9 -9 9Z" fill={PAL.white} />
-        <path d="M-9 9L4 -4" stroke={PAL.green} strokeWidth="1.8" />
-      </g>
+    <g>
+      {groentebord()}
+      {bladteken()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

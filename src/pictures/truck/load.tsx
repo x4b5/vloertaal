@@ -1,5 +1,5 @@
+import { vrachtLading } from '../echt/zestiende';
 import { bandOverLading } from '../echt/vijftiende';
-import { PalletFront } from '../gedeeld';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
@@ -70,35 +70,10 @@ export default {
     </g>
   ),
 
-  // "de lading": the load — an open flat trailer bed, side on, full of cardboard: two pallets with
-  // stacks of boxes and a headboard at the front. The boxes are the subject (not the grey closed box of
+  // "de lading": the load — an open flat trailer, seen from its corner, full of cardboard boxes on pallets with
+  // a strap over them and a headboard at the front. The boxes are the subject (not the grey closed box of
   // "de oplegger").
-  'w.lading': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={54} ry={4} />
-      {/* The headboard at the front (right) */}
-      <rect x="104" y="30" width="7" height="52" rx="1.5" fill={PAL.steelDark} />
-      <path d="M107.5 36V76" stroke={PAL.steel} strokeWidth="1.6" />
-      {/* Pallet one: a block of four boxes and one on top */}
-      <PalletFront x={10} y={70} w={44} />
-      <FlatBox x={10} y={50} w={22} h={20} />
-      <FlatBox x={32} y={50} w={22} h={20} />
-      <FlatBox x={10} y={30} w={22} h={20} />
-      <FlatBox x={32} y={30} w={22} h={20} />
-      <FlatBox x={18} y={14} w={28} h={16} />
-      {/* Pallet two: a stack of three */}
-      <PalletFront x={58} y={70} w={44} />
-      <FlatBox x={58} y={46} w={44} h={24} />
-      <FlatBox x={62} y={24} w={36} h={22} />
-      {/* The bed and the chassis */}
-      <rect x="6" y="82" width="106" height="6" rx="1.5" fill={PAL.wood} />
-      <rect x="6" y="86" width="106" height="2" fill={PAL.woodShade} />
-      <rect x="10" y="88" width="102" height="4" fill={PAL.slate} />
-      <Wheel cx={22} cy={95} r={9} />
-      <Wheel cx={42} cy={95} r={9} />
-      <Wheel cx={92} cy={95} r={9} />
-    </g>
-  ),
+  'w.lading': vrachtLading,
 
   // "de laadklep": the tail lift — the back of a lorry, side on: the steel platform hangs half-way
   // between the floor of the box and the road, on its lift arms, with a pallet and a box on it and

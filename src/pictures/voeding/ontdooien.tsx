@@ -1,5 +1,4 @@
-import { ontdooiIjs } from '../echt/allerlei';
-import { ontdooiKip } from '../echt/allerlei';
+import { kipHeel, kipIjs } from '../echt/zestiende';
 import { ontdooiBord } from '../echt/allerlei';
 import type { JSX } from 'react';
 import { Move, PAL } from '../kit';
@@ -12,9 +11,9 @@ export default {
   'w.ontdooien': () => (
     <g>
       {ontdooiBord()}
-      {ontdooiKip()}
+      {kipHeel()}
       <Move kind="sag" grow={1.5} once>
-        {ontdooiIjs()}
+        {kipIjs()}
       </Move>
       <Move kind="drop" dy={-14} once>
         <g fill={PAL.sky}>
