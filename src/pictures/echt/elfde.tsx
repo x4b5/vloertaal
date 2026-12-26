@@ -1,6 +1,6 @@
 import { kijk, zij } from './ruimte';
 import { blok, teken, tint } from './teken';
-import { GROND, schaduw, wielen } from './voertuigen';
+import { GROND, wielen } from './voertuigen';
 
 /** The weaker pictures of the review of 26 December 2026, group 8: small things of the house and the workshop. */
 
@@ -130,7 +130,8 @@ export const caravan3d = teken('caravan3d', (p) => {
   const r = kijk(452, B, 190, { hoek: 36, neer: 9, ver: 1900 }, [10, 470, 428]);
   const naar = ([x, y]: readonly [number, number]) => `${x.toFixed(1)} ${y.toFixed(1)}`;
   const vlak = (pts: [number, number, number][]) => `M${pts.map((q) => naar(r(...q))).join('L')}Z`;
-  schaduw(p, r, 374, B);
+  const [mx, my] = r(187, B / 2, 0);
+  p.grond(mx, my + 6, 192, 46, 0.5);
   p.p(vlak([[18, 10, 0], [356, 10, 0], [356, B, 0], [18, B, 0]]), '#0c0f11', { o: 0.4 });
   // Under the floor: dark, the far wheel, the steadies
   p.p(vlak([[20, 12, 14], [350, 12, 14], [350, B - 12, 14], [350, B - 12, 36], [20, B - 12, 36], [20, 12, 36]]), '#14181b');
