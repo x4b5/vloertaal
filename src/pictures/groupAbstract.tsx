@@ -270,8 +270,11 @@ export default {
       </g>
       <g transform="translate(12 0) scale(0.85)">
         <Bubble x={70} y={8} w={46} h={40} fill="#fdeceb" depth={PAL.redLight} naar={[86.4, 110, 81.6]} zak={20.5}>
-          <path d="M80 40L96 18M88 26L100 34" stroke={PAL.steelDark} strokeWidth="5" strokeLinecap="round" />
-          <path d="M78 42L84 34" stroke={PAL.woodShade} strokeWidth="6" strokeLinecap="round" />
+          <g transform="rotate(38 92 28)">
+            <path d="M90 24H94L95 46Q92 48 89 46Z" fill="#b9803f" />
+            <path d="M78 18Q82 14 88 15H98V25H88Q82 23 78 18Z" fill="#59656c" />
+            <path d="M97 14H103V26H97ZM88 15H97V17H86Z" fill="#aab6bc" />
+          </g>
         </Bubble>
       </g>
       <g transform="translate(9 0) scale(0.85)">

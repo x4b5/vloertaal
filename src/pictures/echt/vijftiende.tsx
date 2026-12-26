@@ -157,3 +157,76 @@ export const vriesruimte = teken('vriescel', (p) => {
   p.g('translate(360 180) skewY(15)', () => { for (let i = 0; i < 6; i++) p.l('M0 0V-40M0 -26L-11 -37M0 -26L11 -37', '#2d8bcc', 6, { t: `rotate(${i * 60})` }); });
   for (const [x, y, a, b, o] of [[110, 420, 90, 26, 0.95], [200, 430, 100, 24, 0.95], [290, 436, 90, 18, 0.8], [160, 396, 70, 20, 0.6], [70, 438, 60, 14, 0.7]]) p.gloed(x, y, a, b, '#f4fbfe', o);
 });
+
+/** A crossing seen from a little above, the driver's own road in front; the blue arrow lies on the road. */
+const kruispunt = (kant: 'links' | 'rechts' | 'door') => teken(`kruispunt-${kant}`, (p) => {
+  const g = (u: number, z: number) => { const s = 300 / (300 + z); return `${(240 + u * s * 1.24).toFixed(1)} ${(64 + 390 * s).toFixed(1)}`; };
+  const vlak = (...q: [number, number][]) => `M${q.map(([u, z]) => g(u, z)).join('L')}Z`;
+  const [A, B, W, VER] = [150, 390, 118, 5200];
+  p.v(blok(16, 40, 448, 400, 20), p.lin(0, 40, 0, 440, [0, '#a8cf7a'], [1, '#5b983d']), () => {
+    p.p(blok(16, 40, 448, 48), p.lin(0, 40, 0, 88, [0, '#8cc6ea'], [1, '#e2f3fb'])).p('M16 78C90 58 150 74 220 66C300 58 390 76 464 64V100H16Z', '#7fae6a');
+    const wegdek = p.lin(0, 80, 0, 440, [0, '#8b959b'], [1, '#4d575e']);
+    // Pavement edges first, then the two roads in one piece
+    p.p(vlak([-W - 16, -20], [-W - 16, VER], [W + 16, VER], [W + 16, -20]), '#d9dfe2').p(vlak([-1400, A - 16], [-1400, B + 16], [1400, B + 16], [1400, A - 16]), '#d9dfe2');
+    p.p(vlak([-W, -20], [-W, VER], [W, VER], [W, -20]), wegdek).p(vlak([-1400, A], [-1400, B], [1400, B], [1400, A]), wegdek);
+    const m = (A + B) / 2;
+    for (const z of [-10, 48, 440, 520, 610, 720, 860, 1050, 1350]) p.p(vlak([-4, z], [-4, z + 36 + z * 0.06], [4, z + 36 + z * 0.06], [4, z]), '#ffffff');
+    for (let i = 0; i < 7; i++) for (const s of [1, -1]) { const u = 150 + i * 70; p.p(vlak([s * u, m - 5], [s * u, m + 5], [s * (u + 38), m + 5], [s * (u + 38), m - 5]), '#ffffff'); }
+    // The stop line on the own half of the road
+    for (let i = 0; i < 4; i++) p.p(vlak([14 + i * 26, 128], [14 + i * 26, 142], [30 + i * 26, 142], [30 + i * 26, 128]), '#ffffff');
+    boom(p, 66, 206, 0.82, false); boom(p, 414, 202, 0.76, false); boom(p, 128, 128, 0.36, false); boom(p, 350, 126, 0.34, false);
+    // The way to go: a band along the middle of the lane, then the head
+    const w = 27, x = 60;
+    const lijn: [number, number, number][] = [[x, -8, 0]];
+    if (kant === 'door') lijn.push([x, 560, 0]);
+    else {
+      const s = kant === 'links' ? -1 : 1, doel = kant === 'links' ? 330 : 210, straal = kant === 'links' ? 120 : 62;
+      for (let i = 0; i <= 14; i++) { const a = (i / 14) * (Math.PI / 2); lijn.push([x + s * straal * (1 - Math.cos(a)), doel - straal + straal * Math.sin(a), s * a]); }
+      lijn.push([s * (kant === 'links' ? 215 : 172), doel, s * (Math.PI / 2)]);
+    }
+    const kantlijn = (d: number) => lijn.map(([u, z, a]): [number, number] => [u + Math.cos(a) * d, z - Math.sin(a) * d]);
+    const [u, z, a] = lijn[lijn.length - 1];
+    const uit = (d: number, v: number): [number, number] => [u + Math.cos(a) * d + Math.sin(a) * v, z - Math.sin(a) * d + Math.cos(a) * v];
+    const pijl = vlak(...kantlijn(-w), uit(-66, 0), uit(0, kant === 'door' ? 260 : 100), uit(66, 0), ...kantlijn(w).reverse());
+    p.p(pijl, '#14303f', { o: 0.45, t: 'translate(3 9)' }).p(pijl, '#155584', { t: 'translate(0 5)' }).p(pijl, p.lin(100, 100, 340, 440, [0, '#5bb4e8'], [1, '#1f7fc0']));
+  });
+});
+export const linksKruis = kruispunt('links'), rechtsKruis = kruispunt('rechts'), rechtdoorKruis = kruispunt('door');
+
+/** A charging post; the cable hangs in a bend and ends in the car (`Auto`) that stands left of it. */
+export const laadzuil = teken('laadzuil', (p) => {
+  p.grond(392, 432, 66, 10, 0.42);
+  p.p(blok(338, 412, 112, 20, 4), p.lin(0, 412, 0, 432, [0, '#dfe6e9'], [1, '#7b8a93']));
+  p.p('M432 64L452 76V410L432 416Z', '#8b99a1').p('M348 84C348 66 360 58 376 58H418C430 58 434 64 434 76V416H348Z', p.lin(348, 0, 434, 0, [0, '#ffffff'], [0.7, '#eef2f4'], [1, '#c3cdd2'])).p('M348 142V84C348 66 360 58 376 58H418C430 58 434 64 434 76V142Z', p.lin(348, 58, 434, 142, [0, '#4fb868'], [1, '#1f7a3a']));
+  p.p('M400 72L374 108H390L382 132L410 96H394Z', '#ffffff').p(blok(362, 158, 58, 44, 6), '#14191c').p(blok(367, 163, 48, 34, 3), p.lin(0, 163, 0, 197, [0, '#1f4d5c'], [1, '#0e2a33'])).l('M374 174H400', '#8ff0a4', 5).l('M374 186H390', '#dff7e6', 4);
+  p.e(391, 246, 25, 25, '#4d585f').e(391, 246, 18, 18, '#14191c').l('M356 90V396', '#ffffff', 5, { o: 0.9 });
+});
+export const laadslang = teken('laadslang', (p) => {
+  const d = 'M388 250C376 300 392 408 344 414C300 418 276 372 246 342';
+  p.l(d, '#14191c', 15).l(d, '#59656c', 4, { t: 'translate(-3 -2)', o: 0.8 }).p('M372 240L398 232L408 256L382 266Z', '#2b3338');
+  p.g('translate(-28 74)', () => p.p('M284 280L262 250C256 240 246 238 238 244L228 252L250 284L268 294Z', p.lin(228, 240, 284, 290, [0, '#59656c'], [1, '#14191c'])).l('M242 250L262 278', '#4fb868', 5));
+});
+
+/** A chopping board with raw chicken on the left and sliced cucumber on the right; the knife lies between them. */
+export const snijplankKip = teken('kruisbesmetting', (p) => {
+  p.grond(240, 420, 216, 16, 0.42);
+  p.p('M34 376L78 250H446L418 376Z', p.lin(60, 250, 420, 376, [0, '#e6bd84'], [1, '#c08c4e'])).p('M34 376H418V402H34Z', p.lin(0, 376, 0, 402, [0, '#b07c40'], [1, '#6f471d'])).p('M418 376L446 250V276L418 402Z', '#6f471d').l('M70 274H436M62 300C160 292 300 308 430 300M54 326H424M46 352C180 344 300 358 420 350', '#a8743a', 2.4, { o: 0.55 });
+  // Two raw chicken fillets
+  const filet = (t: string) => p.g(t, () => { p.p('M-72 14C-78 -14 -52 -34 -20 -36C16 -40 58 -30 72 -8C78 8 60 26 30 32C-6 40 -62 40 -72 14Z', '#8a4a3a', { o: 0.35, t: 'translate(4 8)' }).p('M-72 14C-78 -14 -52 -34 -20 -36C16 -40 58 -30 72 -8C78 8 60 26 30 32C-6 40 -62 40 -72 14Z', p.lin(-60, -36, 50, 36, [0, '#ffd9cf'], [0.5, '#f3ae9f'], [1, '#cf7a6b'])).l('M-56 4C-30 -12 10 -14 56 -8M-44 18C-14 6 20 8 48 8', '#fff0ea', 3.5, { o: 0.75 }).l('M-40 -20C-14 -30 18 -28 40 -20', '#ffffff', 6, { o: 0.8 }); });
+  filet('translate(150 292) rotate(-8)'); filet('translate(132 336) rotate(6) scale(.94)');
+  const plak = (x: number, y: number) => { p.e(x + 2, y + 8, 31, 18, '#5a3a14', { o: 0.35 }).e(x, y + 5, 30, 18, '#1f5a26').e(x, y, 30, 18, '#3f8f3a').e(x, y - 1, 26, 15, p.rad(x - 6, y - 5, 34, 20, [0, '#f0f8cf'], [1, '#c2dd8a'])); for (let i = 0; i < 9; i++) { const a = (i / 9) * Math.PI * 2; p.e(+(x + Math.cos(a) * 13).toFixed(1), +(y - 1 + Math.sin(a) * 7.5).toFixed(1), 3.4, 1.8, '#fbfdf0'); } };
+  p.p('M318 262C318 246 420 240 428 262C430 282 324 290 318 270Z', p.lin(0, 246, 0, 284, [0, '#5fae4a'], [0.5, '#2f7a32'], [1, '#16441c'])).l('M330 260C360 254 396 252 418 258', '#a9d68c', 3, { o: 0.7 }).e(320, 267, 9, 12, '#e4f2bd');
+  plak(290, 314); plak(338, 306); plak(386, 318); plak(312, 346); plak(362, 348);
+});
+
+/** A can of oil that has fallen over, its golden stream and the puddle apart, for the movements. */
+export const gevallenBlik = teken('morsblik', (p) => p.g('translate(150 262) rotate(12)', () => {
+  p.p('M-112 -82H88V82H-112C-128 82 -128 -82 -112 -82Z', p.lin(0, -82, 0, 82, [0, '#1f5f92'], [0.25, '#7cc0ec'], [0.55, '#2d7cb8'], [1, '#0f3654'])).p('M-66 -82H42V82H-66Z', p.lin(0, -82, 0, 82, [0, '#c9d3d8'], [0.25, '#ffffff'], [0.6, '#dfe6e9'], [1, '#8b99a1']));
+  p.l('M-104 -82C-118 -82 -118 82 -104 82M-94 -82C-108 -82 -108 82 -94 82M74 -82V82', '#0f3654', 3, { o: 0.6 }).p('M-12 -34C8 -8 14 4 14 16C14 32 2 42 -12 42S-38 32 -38 16C-38 4 -32 -8 -12 -34Z', p.lin(-38, -34, 14, 42, [0, '#ffd35a'], [1, '#b87a08']));
+  p.e(88, 0, 24, 84, p.lin(64, 0, 112, 0, [0, '#dfe6e9'], [1, '#7b8a93'])).e(89, 0, 18, 74, '#14191c').p('M74 22C84 6 98 6 106 18C104 52 98 74 89 74C80 74 76 50 74 22Z', p.lin(0, 6, 0, 74, [0, '#ffd35a'], [1, '#b87a08']));
+}));
+export const plas = teken('morsplas', (p) => {
+  p.p('M236 300C262 292 282 304 290 332C296 356 306 366 330 370H210C222 356 224 322 236 300Z', p.lin(210, 0, 320, 0, [0, '#ffe08a'], [0.4, '#eeb021'], [1, '#a86c06']));
+  p.p('M150 388C156 362 214 352 270 356C322 346 402 352 436 370C466 382 462 410 424 418C400 436 330 430 296 436C250 446 206 432 184 424C148 420 136 404 150 388Z', p.lin(150, 350, 450, 440, [0, '#ffd35a'], [0.5, '#e0a016'], [1, '#a86c06'])).p('M150 392C140 408 152 420 184 424C206 432 250 446 296 436C330 430 400 436 424 418C446 412 456 402 456 392C440 410 404 408 380 416C330 418 300 424 262 428C214 424 170 416 150 392Z', '#7a4d02', { o: 0.5 });
+  p.l('M190 384C220 370 268 372 300 372', '#fff6d2', 8, { o: 0.9 }).l('M340 380C370 372 400 376 416 384', '#fff6d2', 5, { o: 0.75 });
+});
