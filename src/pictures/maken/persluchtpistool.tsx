@@ -1,7 +1,7 @@
 import { blaaspistool } from '../echt/apparaten';
 import { Rook } from '../echt/rook';
 import { useId, type JSX } from 'react';
-import { Ground, Move, PAL, r1 } from '../kit';
+import { Ground, Move, PAL, r1, Hand, SKIN } from '../kit';
 
 /** The depth axis of the slanted view (as in group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -83,6 +83,8 @@ export default {
         <g transform={`translate(${T[0]} ${T[1]}) rotate(${ANGLE})`}>
           {blaaspistool()}
         </g>
+        {/* The hand round the grip, the fingers on the trigger */}
+        <Hand pose="grip" x={110} y={56} rotate={-104} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
         {/* The front halves of the hose loops */}
         <path d={c.front} fill="none" stroke={PAL.green} strokeWidth="3.6" strokeLinecap="round" />
         {/* The air going from the nozzle to the plate (Move: it streams out of the nozzle tip; clipped

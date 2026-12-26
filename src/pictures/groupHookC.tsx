@@ -1,3 +1,4 @@
+import { Pose } from './poses';
 import { veilig } from './echt/zesde';
 import { Telefoon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
@@ -81,21 +82,20 @@ function Warehouse({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 }
 
 const pictures: Record<string, () => JSX.Element> = {
-  // "onveilig": unsafe — the ladder of "veilig", but its feet stand on a cardboard box: it leans
-  // over to one side, one foot in the air, and wobble lines and a red "!" badge say it.
+  // "onveilig": unsafe — a ladder against the wall whose feet stand on a cardboard box; Bram on it leans out
+  // too far and loses his balance. Wobble lines and a red "!" badge say it.
   'w.onveilig': () => (
     <g>
       <Ground cx={52} cy={106} rx={44} ry={4} />
       <Wall />
-      <Box x={16} y={82} w={46} h={22} depth={9} tape={false} />
-      {/* Tipped round its right foot: the left foot is off the box */}
-      <g transform="rotate(-9 54 82)">
-        <Ladder x={32} y={82} />
-      </g>
-      <path d="M46 10Q40 18 42 28M38 12Q32 20 34 30M84 8Q90 16 88 26" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <circle cx="20" cy="42" r="13" fill={PAL.redShade} />
-      <circle cx="20" cy="40" r="13" fill={PAL.red} />
-      <ExclaimMark x={20} y={40} size={18} color={PAL.white} />
+      <Box x={24} y={82} w={46} h={22} depth={9} tape={false} />
+      <Ladder x={39} y={82} />
+      {/* He leans out too far on it */}
+      <Pose who="bram" x={57} y={46} s={0.6} lean={-16} tilt={-8} emotion="afraid" near={[[11, 9], [8, 27]]} far={[[8, 14], [6, 34]]} nearArm={[[-22, -24], [-38, -32]]} farArm={[[12, -28], [22, -30]]} />
+      <path d="M22 18Q17 24 18 32M88 14Q93 20 91 28" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
+      <circle cx="16" cy="58" r="12" fill={PAL.redShade} />
+      <circle cx="16" cy="56" r="12" fill={PAL.red} />
+      <ExclaimMark x={16} y={56} size={17} color={PAL.white} />
     </g>
   ),
 

@@ -202,7 +202,7 @@ export default {
           <path d="M38 82V52Q38 46 44 46H56Q62 46 64 52L70 62Q86 66 98 70Q106 74 104 82Z" fill={PAL.sky} />
         </Shade>
         <path d="M38 50H52Q56 50 56 46" fill="none" stroke={PAL.skyShade} strokeWidth="3" strokeLinecap="round" />
-        <path d="M62 58L70 54M67 64L75 60M72 68L80 64" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
+        <path d="M57 58L64.500 55M61 64L69 61M67 69.500L77 66" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
         <path d="M86 74Q96 74 103 80" fill="none" stroke={PAL.ice} strokeWidth="3" strokeLinecap="round" />
         <path d="M42 58V76" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
         <Shine d="M44 52Q46 50 50 50" width={3} opacity={0.7} />

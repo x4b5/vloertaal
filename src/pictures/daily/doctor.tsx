@@ -1,18 +1,17 @@
-import { wiegAchter, wiegVoor } from '../echt/kinder';
 import { pindaKlein } from '../echt/thuis';
 import { bloedbuis, stuwband, vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
 import { weegschaalAchter } from '../echt/zorgding';
 import { meetlat } from '../echt/zorgding';
 import { KindArm } from '../kindarm';
-import { kliniek, openHuis } from '../echt/gebouwen';
+import { kliniek } from '../echt/gebouwen';
 import { KrabHand } from '../handen';
 import { Onderarm } from '../onderarm';
 import { BabyInDoek } from '../baby';
 import { BedBust, BedHead, Lap } from '../bed';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { ChildBust, ChildHead } from '../child';
+import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN } from '../kit';
 import { CareCross, Desk, Envelope, Hurt } from './parts';
@@ -228,16 +227,18 @@ export default {
     </g>
   ),
 
-  // "de kraamzorg": the maternity care (memory picture) — the nurse at home by the cradle, a house round them.
+  // "de kraamzorg": the maternity care (memory picture) — the nurse holds the baby beside the mother in bed.
   'w.kraamzorg': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {openHuis()}
-      <Bust who="jada" x={38} y={106} scale={0.6} expr="joy" bold wear={TUNIC} />
-      <g transform="translate(47 42) scale(.6)">
-        {wiegAchter()}
-        <ChildHead x={54} y={64} s={0.5} rot={-30} age="baby" hair="baby" tone="dark" skin={SKIN.amina} emotion="rest" bold neck={false} />
-        {wiegVoor()}
+    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(0 -9)">
+      <g transform="translate(-4 24) scale(.76)">
+        <BedHead x={8} w={92} />
+        <BedBust who="amina" x={52} y={96} scale={0.68} expr="pleased" bold />
+        <Lap x={8} w={92} />
       </g>
+      <Bust who="jada" look="l" x={88} y={118} scale={0.7} expr="joy" gaze={[0.4, 1.8]} bold wear={TUNIC} reach={[
+        { side: 'l', pose: 'side', x: 92, y: 109, rotate: 84, scale: 0.46, elbow: [66, 113], under: <BabyInDoek x={90} y={94} s={0.9} skin={SKIN.amina} cloth={[PAL.yellowLight, PAL.yellow]} line={PAL.yellowShade} rot={-12} /> },
+        { side: 'r', pose: 'side', x: 104, y: 98, rotate: -80, scale: 0.44, elbow: [113, 110] },
+      ]} />
     </g>
   ),
 

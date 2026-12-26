@@ -25,7 +25,7 @@ export default {
           {schepzand()}
           {/* The two hands round the shaft, the sleeves running off the card */}
           <Hand pose="grip" x={64} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
-          <Hand pose="grip" x={96} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
+          <Hand pose="grip" x={110} y={60 - GRIP[1] * S} scale={S} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={123} />
         </g>
       </Move>
       {/* Grains falling back from the blade */}

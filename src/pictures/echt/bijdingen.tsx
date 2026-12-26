@@ -184,15 +184,16 @@ const schakel = (p: Teken, x: number, y: number, w: number, h: number) => {
 export const schakelaarGroot = teken('schakelaargroot', (p) => schakel(p, 60, 180, 236, 236));
 export const schakelaarUit = teken('schakelaaruit', (p) => schakel(p, 222, 118, 196, 212));
 /** A hanging lamp of dark metal: (cx, y) its cord's end. `aan`: the bulb is lit. */
-const hanglamp = (p: Teken, cx: number, y: number, s: number, aan: boolean) => p.g(`translate(${cx} ${y}) scale(${s})`, () => {
+const hanglamp = (p: Teken, cx: number, y: number, s: number, aan: boolean, gloed = aan) => p.g(`translate(${cx} ${y}) scale(${s})`, () => {
   p.l('M0 -60V6', '#2b3338', 5).p('M-9 0H9V16H-9Z', '#59646c');
-  if (aan) p.gloed(0, 100, 130, 96, '#ffd75a', 0.75);
+  if (gloed) p.gloed(0, 100, 130, 96, '#ffd75a', 0.75);
   p.e(0, 78, 27, 30, aan ? p.rad(-6, 82, 34, 36, [0, '#ffffff'], [0.5, '#fff0ac'], [1, '#f2c230']) : p.rad(-9, 78, 38, 40, [0, '#ffffff'], [0.6, '#dfe6ea'], [1, '#8a98a2']));
   p.p('M-10 14H10C34 18 58 40 64 74C40 84 -40 84 -64 74C-58 40 -34 18 -10 14Z', p.lin(-64, 14, 64, 80, [0, '#8a98a2'], [0.3, '#59646c'], [1, '#1b2126']));
   p.p('M-64 74C-40 84 40 84 64 74C58 80 40 88 0 88S-58 80 -64 74Z', aan ? '#fff0ac' : '#8a98a2').l('M-46 50C-38 34 -26 26 -14 22', '#dfe6ea', 5, { o: 0.7 });
 });
 export const lampAan = teken('lampaan', (p) => { p.p('M296 128L236 250H452L392 128Z', p.lin(0, 128, 0, 250, [0, '#ffe58a', 0.5], [1, '#ffe58a', 0])); hanglamp(p, 344, 62, 0.8, true); });
-export const lampBrandt = teken('lampbrandt', (p) => hanglamp(p, 130, 66, 1.06, true));
+/** The lamp of "uitdoen" before it goes out: no glow round it, for the picture at rest shows the lamp that is off. */
+export const lampBrandt = teken('lampbrandt', (p) => hanglamp(p, 130, 66, 1.06, true, false));
 export const lampUit = teken('lampuit', (p) => { hanglamp(p, 130, 66, 1.06, false); });
 
 /** A pump bottle with hand gel: clear plastic, the gel in it, a label with a cross. */

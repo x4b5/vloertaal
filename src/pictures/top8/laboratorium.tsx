@@ -9,9 +9,9 @@ export default {
   'w.laboratorium': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* Jada in her lab coat, behind the bench */}
-      {labjas()}
-      <g transform="translate(88 48) scale(0.36) translate(-60 -96)">
-        <Kop who="jada" look="l" expr="thinking" gaze={[-1, 0.4]} />
+      <g transform="translate(-56 0)">{labjas()}</g>
+      <g transform="translate(31 47) rotate(-8) scale(0.36) translate(-60 -96)">
+        <Kop who="jada" look="l" expr="thinking" gaze={[-1.4, 1.6]} />
       </g>
       {/* The bench: top, front with doors */}
       {labBank()}

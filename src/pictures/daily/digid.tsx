@@ -119,7 +119,7 @@ export default {
     <g>
       <Ground cx={60} cy={107} rx={44} ry={4} />
       <Child x={60} y={107} s={1.06} skin={SKIN.amina} hair="short" tone="dark" top={[PAL.yellow, PAL.yellowShade]} legs={[PAL.red, PAL.redShade]} near={[[10, -33.6], [9.4, -37]]} far={[[-10, -33.6], [-9.4, -37]]} expr="joy" bold />
-      <Figure who="henk" x={28} y={107} s={0.98} step={0} expr="joy" near={[[13, -58], [22, -44]]} />
+      <Figure who="stranger" trui={[PAL.navyLight, PAL.navy]} x={28} y={107} s={0.98} step={0} expr="joy" near={[[13, -58], [22, -44]]} />
       <Figure who="amina" x={92} y={107} s={0.94} step={0} left expr="joy" near={[[14, -58], [21, -45.5]]} />
     </g>
   ),

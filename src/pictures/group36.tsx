@@ -1,10 +1,10 @@
+import { inladen } from './echt/achtste';
+import { Figure } from './bust';
 import { vriesdeur } from './echt/slotronde2';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
-import { pakje } from './echt/allerlei';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
-import { Arrow } from './kitMeer';
 import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
@@ -30,16 +30,6 @@ import { steekwagen } from './echt/rijwielen';
  *    icy blue door with icicles; "de koelcel" is a grey door with a sign and a thermometer), the
  *    jewellery (a ring and a watch), the plaster (one blue plaster), the meat (a steak on a tray).
  */
-
-/** A wheel seen from the side. */
-function Wheel({ cx, cy, r = 11 }: { cx: number; cy: number; r?: number }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
-      <circle cx={cx} cy={cy} r={r * 0.42} fill={PAL.steel} />
-    </g>
-  );
-}
 
 /** A barcode: dark bars of two widths. */
 function Barcode({ x, y, h }: { x: number; y: number; h: number }) {
@@ -80,39 +70,18 @@ export default {
   'w.bezorgen': () => (
     <g>
       {huisdeur()}
+      {/* The courier walks up to the door with the parcel in both arms */}
       <Move kind="from" dx={24} once>
-        {pakje()}
+        <Figure who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[11, -55], [21, -58]]} far={[[13, -57], [23, -61]]}>
+          <Box x={14} y={-66} w={19} h={15} depth={5} />
+        </Figure>
       </Move>
-      <Arrow from={[112, 38]} to={[74, 38]} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
-  // "inladen": to load — the back of the van open, a parcel goes in (an arrow)
-  // On the intro card: the front parcel goes up into the van.
-  // Once and slowly (it is put in: it happens once).
-  'w.inladen': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={50} ry={4} />
-      {/* The van's back, seen from behind */}
-      <Shade color={PAL.paperShade} opacity={1} at={[104, 60, 14, 60]}>
-        <rect x="18" y="14" width="84" height="80" rx="8" fill={PAL.paper} />
-      </Shade>
-      <rect x="27" y="22" width="66" height="62" rx="3" fill={PAL.slateDark} />
-      <rect x="27" y="76" width="66" height="8" fill={PAL.slate} />
-      {/* Open doors at both sides */}
-      <rect x="8" y="18" width="12" height="70" rx="3" fill={PAL.mist} />
-      <rect x="100" y="18" width="12" height="70" rx="3" fill={PAL.mist} />
-      <rect x="18" y="88" width="84" height="7" rx="2" fill={PAL.slate} />
-      <Wheel cx={32} cy={98} r={8} />
-      <Wheel cx={88} cy={98} r={8} />
-      {/* One parcel already inside, one going in */}
-      <Box x={66} y={60} w={20} h={16} depth={6} tape={false} />
-      <Move kind="from" dy={22} once>
-        <Box x={34} y={50} w={28} h={24} depth={9} />
-      </Move>
-      <Arrow from={[48, 106]} to={[48, 82]} color={PAL.sky} width={8} head={12} />
-    </g>
-  ),
+  // "inladen": to load — a colleague puts a parcel in the open side of the van
+  // On the intro card: he walks up to the van with it. Once (it is put in: it happens once).
+  'w.inladen': () => inladen(),
 
   // "aanbellen": to ring the doorbell — a finger presses the bell button next to the door; the
   // bell rings (lines)

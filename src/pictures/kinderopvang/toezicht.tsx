@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN } from '../kit';
 import { Child } from '../child';
-import { Bust } from '../bust';
+import { Figure } from '../bust';
 
 export default {
   // "het toezicht": the supervision — Amina, the worker, stands at the back and keeps her eyes on two
@@ -9,8 +9,8 @@ export default {
   // over both children.
   'w.toezicht': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={74} cy={106} rx={38} ry={3.5} />
-      <Bust who="amina" look="r" x={30} y={110} scale={0.62} expr="pleased" bold />
+      <Ground cx={62} cy={106} rx={52} ry={3.5} />
+      <Figure who="amina" x={24} y={105} s={1.06} step={0.2} expr="pleased" gaze={[1, 1.4]} />
       {/* The first toddler (child.tsx), sitting with a ball */}
       <Child x={63} y={105} s={0.86} age="toddler" sit skin={SKIN.bram} hair="short" tone="light" top={[PAL.orange, PAL.orangeShade]} legs={[PAL.navyLight, PAL.navy]} near={[[12, -16], [16.4, -12]]} />
       <circle cx="82" cy="99.6" r="5.4" fill={PAL.red} />

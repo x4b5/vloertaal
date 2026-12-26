@@ -15,7 +15,7 @@ export default {
         <path key={i} d={`M${x + 11} ${y - 5}l.9 1.1M${x + 13.6} ${y - 3.4}l.6 1.2M${x + 15.8} ${y - 5.4}l.8 1M${x + 12.4} ${y - 1}l.7 1.1M${x + 16.4} ${y - 1.6}l.7 1`} stroke="#77716c" strokeWidth=".55" opacity=".75" />
       ))}
       <Move kind="from" dy={20}>
-        <g transform="translate(3 15) translate(47 82) scale(.72) translate(-47 -82)">
+        <g transform="translate(-7 7) translate(47 82) scale(.72) translate(-47 -82)">
         <g transform="translate(46 81) rotate(-60) scale(.55) translate(-60 -14)">{tondeuse()}</g>
         {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right */}
         <Hand pose="grip" x={94} y={98} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />

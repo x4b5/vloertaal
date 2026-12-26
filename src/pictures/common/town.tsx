@@ -126,7 +126,7 @@ export default {
   'w.markt': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {kraamAchter()}
-      <g transform="translate(0 -3)"><Bust who="amina" x={60} y={82} scale={0.42} expr="joy" bold /></g>
+      <g transform="translate(0 -3)"><Bust who="amina" x={60} y={86} scale={0.4} expr="joy" bold /></g>
       {kraamVoor()}
       {kraamDoek()}
     </g>

@@ -333,6 +333,7 @@ const pictures: Record<string, () => JSX.Element> = {
       {openRaam()}
       <Move kind="sag" grow={-0.12}>{gordijn()}</Move>
       {/* Fresh air flowing in */}
+      <g transform="translate(130 0) scale(-1 1)">
       <Move kind="from" dx={-18}>
       <g fill="none" stroke={PAL.sky} strokeWidth="4.5" strokeLinecap="round">
         <path d="M28 44Q44 36 58 46T96 46" />
@@ -342,6 +343,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <path d="M96 61L105 68L96 75" fill="none" stroke={PAL.sky} strokeWidth="4.5" strokeLinecap="round" strokeLinejoin="round" />
       <path d="M26 86Q40 80 54 86" fill="none" stroke={PAL.skyShade} strokeWidth="3.4" strokeLinecap="round" opacity=".6" />
       </Move>
+      </g>
     </g>
   ),
 

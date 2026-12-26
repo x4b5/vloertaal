@@ -46,7 +46,7 @@ export default {
     <g strokeLinecap="round">
       <Bubble x={12} y={10} w={46} h={28} naar={[43, 67.8, 48]}><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
       <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
-      <Bust who="henk" x={88} y={102} scale={0.58} expr="pleased" flip bold />
+      <Bust who="henk" x={82} y={102} scale={0.55} expr="pleased" flip bold />
       <Desk y={92} color={PAL.card} shade={PAL.cardShade} />
       <Sheet x={58} y={84} w={26} h={16} lines={2} top={5} />
     </g>

@@ -127,26 +127,22 @@ export default {
   // On the intro card the smoke rises from the glowing tip: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.roken': () => (
     <g>
-      <g transform="rotate(-18 60 78)">
-        {/* Body */}
-        <rect x="14" y="74" width="80" height="15" rx="4" fill={PAL.paperShade} />
-        <rect x="14" y="71" width="80" height="15" rx="4" fill={PAL.white} />
-        <rect x="14" y="83" width="80" height="4" fill={PAL.paperShade} />
-        {/* Filter */}
-        <path d="M18 71H38V89H18Q14 89 14 85V75Q14 71 18 71Z" fill={PAL.orange} />
-        <path d="M18 85H38V89H18Q14 89 14 85Z" fill={PAL.orangeShade} />
-        <circle cx="24" cy="77" r="1.4" fill={PAL.orangeShade} />
-        <circle cx="31" cy="80" r="1.4" fill={PAL.orangeShade} />
-        {/* Ash and ember */}
-        <rect x="88" y="71" width="10" height="17" rx="2" fill={PAL.steel} />
-        <path d="M96 71H100Q104 71 104 75V84Q104 88 100 88H96Z" fill={PAL.red} />
-        <path d="M98 74H101V85H98Z" fill={PAL.orangeLight} />
-      </g>
+      {/* The cigarette between his fingers, at his mouth */}
+      <Bust who="henk" x={46} y={120} scale={0.84} expr="neutral" bold reach={[{ side: 'r', pose: 'pinch', x: 71, y: 99, rotate: -6, scale: 0.62, elbow: [92, 118], hold: (
+        <g transform="rotate(-8 56 79)">
+          <rect x="56" y="77.400" width="9" height="3.400" rx=".8" fill={PAL.orange} />
+          <rect x="64" y="77.400" width="21" height="3.400" fill={PAL.white} />
+          <rect x="64" y="79.600" width="21" height="1.200" fill={PAL.paperShade} />
+          <rect x="85" y="77.400" width="3" height="3.400" rx="1" fill={PAL.red} />
+        </g>
+      ) }]} />
+      <g transform="translate(-10 13)">
       <Move kind="rise" dy={12}>
         {/* Smoke */}
-        <path d="M100 56Q90 46 100 36Q110 26 100 16" fill="none" stroke={PAL.steel} strokeWidth="6" strokeLinecap="round" opacity=".75" />
-        <path d="M84 50Q78 42 84 34" fill="none" stroke={PAL.steel} strokeWidth="4.5" strokeLinecap="round" opacity=".55" />
+        <path d="M94 68Q86 58 94 48Q104 38 96 26" fill="none" stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" opacity=".6" />
+        <path d="M84 60Q79 53 84 46" fill="none" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" opacity=".45" />
       </Move>
+      </g>
     </g>
   ),
 
