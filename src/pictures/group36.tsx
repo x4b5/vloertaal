@@ -1,6 +1,6 @@
+import { vriesruimte } from './echt/vijftiende';
 import { inladen } from './echt/achtste';
 import { Figure } from './bust';
-import { vriesdeur } from './echt/slotronde2';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
@@ -168,7 +168,7 @@ export default {
 
   // "de vriescel": the freezer room — a thick ice-blue door with icicles along the top, a big
   // snowflake and frost at the bottom
-  'w.vriescel': () => vriesdeur(),
+  'w.vriescel': vriesruimte,
 
   // "de sieraden": the jewellery — a gold ring with a stone and a watch
   'w.sieraden': () => ringEnHorloge(),

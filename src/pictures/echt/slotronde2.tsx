@@ -24,15 +24,6 @@ export const lockers = teken('lockers', (p) => {
   for (let i = 0; i < 3; i++) { const x = 58 + i * 121; p.p(blok(x, 60, 114, 342, 3), p.lin(x, 60, x + 114, 402, [0, '#5aa9e0'], [0.45, '#2f7ec0'], [1, '#1d5a92'])).l(`M${x + 3} 398V63H${x + 111}`, '#a9d6f5', 2.6, { o: 0.8 }); for (const b of [80, 344]) for (let j = 0; j < 4; j++) p.p(blok(x + 28, b + j * 11, 58, 5, 2.5), '#0f2c44').l(`M${x + 30} ${b + 6 + j * 11}H${x + 84}`, '#8cc4ea', 1.4); p.p(blok(x + 36, 140, 42, 22, 2), p.lin(0, 140, 0, 162, [0, '#ffffff'], [1, '#c4ced4'])).l(`M${x + 46} 151H${x + 68}`, '#59646c', 4).p(blok(x + 84, 206, 18, 56, 5), '#0f2c44').p(blok(x + 88, 212, 10, 44, 4), p.lin(x + 88, 0, x + 98, 0, [0, '#ffffff'], [1, '#77858f'])); for (const y of [96, 330]) p.p(blok(x - 3, y, 5, 26), '#12334f'); }
 });
 
-/** The insulated door of a walk-in freezer: white panels, frost along the edges, icicles, a big steel lever handle, strip hinges. */
-export const vriesdeur = teken('vriesdeur', (p) => {
-  p.grond(240, 426, 190, 12); p.p(blok(44, 36, 392, 390, 3), p.lin(44, 36, 436, 426, [0, '#aab5bc'], [1, '#59646c'])).p(blok(76, 66, 328, 360), '#20282e').p(blok(84, 74, 312, 346, 6), p.lin(84, 74, 396, 420, [0, '#ffffff'], [0.5, '#e4eef2'], [1, '#a9bcc6'])).p(blok(98, 88, 284, 318, 4), 'none', { stroke: '#8fa3ae', sw: 2.4 });
-  for (const y of [120, 330]) p.p(blok(60, y, 92, 24, 4), p.lin(0, y, 0, y + 24, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c'])).e(108, y + 12, 5, 5, '#39434a').e(138, y + 12, 5, 5, '#39434a');
-  p.p(blok(338, 196, 34, 104, 6), '#39434a').p(blok(334, 192, 34, 104, 6), p.lin(334, 0, 368, 0, [0, '#ffffff'], [1, '#8b98a1'])).l('M351 222H276', '#39434a', 20).l('M351 218H276', '#dfe5e8', 14).l('M346 213H280', '#ffffff', 3);
-  const ijs = 'M84 74H396V96C388 100 386 134 380 134C374 134 372 104 362 102C352 102 350 158 344 158C338 158 336 106 324 104C310 102 308 128 302 128C296 128 294 104 280 102C262 100 262 146 256 146C250 146 248 104 232 102C214 102 214 170 208 170C202 170 200 106 184 104C168 102 168 134 162 134C156 134 154 104 140 102C126 102 124 152 118 152C112 152 108 104 84 100Z'; p.p(ijs, p.lin(0, 74, 0, 170, [0, '#ffffff'], [0.5, '#dff2fa'], [1, '#8cc9e6'])).l('M118 110V140M208 110V156M256 110V134M344 110V146', '#ffffff', 3);
-  p.p('M84 420V396C104 380 122 398 146 392C176 382 196 402 226 394C262 384 286 402 316 392C344 384 372 396 396 386V420Z', '#ffffff').p('M44 426C84 410 130 420 176 416C240 408 330 422 436 414V430H44Z', '#eaf6fb');
-});
-
 /** A sheep standing with its head to the left: curly fleece, dark face with ears, thin legs with hooves. */
 export const schaap = teken('schaap', (p) => {
   p.grond(246, 420, 144, 14); for (const [x, k] of [[190, -0.2], [318, -0.2], [168, 0], [340, 0]]) p.p(`M${x - 11} 350L${x - 6} 402H${x + 9}L${x + 12} 350Z`, tint('#59504a', k)).p(`M${x - 8} 400H${x + 10}L${x + 11} 418H${x - 10}Z`, '#1f1a17');

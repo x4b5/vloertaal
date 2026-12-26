@@ -21,10 +21,10 @@ export default {
       <Shade color={PAL.steel} opacity={0.3} at={[100, 110, 30, 20]}>
         <path d="M60 30Q90 34 116 62L118 120H56Q64 96 54 74Z" fill={COW.white} />
       </Shade>
-      <path d="M86 40Q84 58 98 66Q110 70 118 64V56Q104 42 86 40Z" fill={COW.patch} stroke={COW.rim} strokeWidth="2.6" paintOrder="stroke" />
       <g transform="translate(-14 -40) scale(2.3)">
         <KoeKop />
       </g>
+      <g transform="translate(26.6 7.5) scale(.72)">
       {/* The tag: the stud through the ear, the flat tag hanging from it */}
       <path d="M86 32H104L106 60Q106 64 102 64H90Q86 64 86 60Z" fill={PAL.yellow} transform="rotate(-8 95 32)" />
       <path d="M100 32H104L106 60Q106 64 102 64H100Z" fill={PAL.yellowShade} transform="rotate(-8 95 32)" />
@@ -34,6 +34,7 @@ export default {
         <circle cx="90.6" cy="50" r="1.8" fill={PAL.ink} />
         <circle cx="95.6" cy="50" r="1.8" fill={PAL.ink} />
         <circle cx="100.6" cy="50" r="1.8" fill={PAL.ink} />
+      </g>
       </g>
     </g>
   ),

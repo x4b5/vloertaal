@@ -144,6 +144,7 @@ import lusteloos from './beeld2/lusteloos';
 // Portie 7: tijd (the owner, 21 December 2026: "maak alles in 1 keer af").
 import zometeen from './beeld2/zometeen';
 import vanmiddag from './beeld2/vanmiddag';
+import vanochtend from './beeld2/vanochtend';
 import vanavond from './beeld2/vanavond';
 import morgenvroeg from './beeld2/morgenvroeg';
 import binnenkort from './beeld2/binnenkort';
@@ -362,6 +363,7 @@ export default {
   ...lusteloos,
   ...zometeen,
   ...vanmiddag,
+  ...vanochtend,
   ...vanavond,
   ...morgenvroeg,
   ...binnenkort,

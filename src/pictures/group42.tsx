@@ -1,6 +1,7 @@
+import { laatWerk, nachtWerk, vroegWerk } from './echt/vijftiende';
 import type { JSX, ReactNode } from 'react';
-import { Bust } from './bust';
-import { Sparkle, PAL, Shade, Shine } from './kit';
+import { Bust, Figure } from './bust';
+import { PAL } from './kit';
 import { Clock } from './kitMeer';
 
 /**
@@ -23,85 +24,27 @@ import { Clock } from './kitMeer';
  * "de overdracht" and "aflossen" have no picture.
  */
 
-const SKY_CX = 52;
-const SKY_CY = 52;
-const SKY_R = 42;
 
-/** The ground of a sky badge: the part of the round below the horizon at `y`. */
-function horizon(y: number): string {
-  const dx = Math.sqrt(SKY_R * SKY_R - (y - SKY_CY) * (y - SKY_CY));
-  return `M${(SKY_CX - dx).toFixed(1)} ${y}A${SKY_R} ${SKY_R} 0 0 0 ${(SKY_CX + dx).toFixed(1)} ${y}Z`;
-}
-
-/** A round piece of sky with a depth edge; `children` stand in it, the shift's clock in front. */
-function ShiftSky({ sky, edge, hour, children }: { sky: string; edge: string; hour: number; children: ReactNode }) {
+/** A shift: the warehouse at that time of the day, Bram who walks to work, and the clock. */
+function Dienst({ hour, children }: { hour: number; children: ReactNode }) {
   return (
     <g>
-      <circle cx={SKY_CX} cy={SKY_CY + 3.5} r={SKY_R} fill={edge} />
-      <circle cx={SKY_CX} cy={SKY_CY} r={SKY_R} fill={sky} />
       {children}
-      {/* A ring in the card's grey keeps the clock apart from the sky */}
-      <circle cx="84" cy="83" r="26.5" fill={PAL.slateDark} opacity=".28" />
-      <Clock cx={84} cy={82} r={24} hour={hour} minute={0} rim={PAL.steel} rimShade={PAL.slate} />
+      <Figure who="bram" x={32} y={107} s={0.5} step={0.8} />
+      <Clock cx={99} cy={94} r={16.5} hour={hour} minute={0} />
     </g>
   );
 }
 
 export default {
-  // "de vroege dienst": the early shift — a light-blue morning sky, half a sun with rays coming up
-  // over the ground; the clock stands at six.
-  'w.vroegedienst': () => {
-    const cx = 44;
-    const cy = 64;
-    const r = 19;
-    const rays = [-165, -127.5, -90, -52.5, -15].map((deg) => {
-      const a = (deg * Math.PI) / 180;
-      return `M${(cx + Math.cos(a) * r * 1.3).toFixed(1)} ${(cy + Math.sin(a) * r * 1.3).toFixed(1)}L${(cx + Math.cos(a) * r * 1.8).toFixed(1)} ${(cy + Math.sin(a) * r * 1.8).toFixed(1)}`;
-    });
-    return (
-      <ShiftSky sky={PAL.ice} edge={PAL.sky} hour={6}>
-        <path d={rays.join('')} stroke={PAL.orange} strokeWidth="5.5" strokeLinecap="round" />
-        <Shade color={PAL.orange} opacity={0.5} at={[cx + r * 1.1, cy, r * 0.55, r * 1.3]}>
-          <path d={`M${cx - r} ${cy}A${r} ${r} 0 0 1 ${cx + r} ${cy}Z`} fill={PAL.yellow} />
-        </Shade>
-        <Shine d={`M${cx - r * 0.62} ${cy - r * 0.2}A${r * 0.66} ${r * 0.66} 0 0 1 ${cx - r * 0.1} ${cy - r * 0.62}`} color={PAL.yellowShine} width={3.6} opacity={0.9} />
-        <path d={horizon(cy)} fill={PAL.green} />
-      </ShiftSky>
-    );
-  },
+  // "de vroege dienst": the early shift — the sun comes up behind the warehouse; the clock stands at six.
+  'w.vroegedienst': () => <Dienst hour={6}>{vroegWerk()}</Dienst>,
 
-  // "de late dienst": the late shift — an orange evening sky, a round sun without rays going down
-  // behind dark ground; the clock stands at three.
-  'w.latedienst': () => (
-    <ShiftSky sky={PAL.orangeLight} edge={PAL.orangeShade} hour={3}>
-      <circle cx="42" cy="59" r="25" fill={PAL.yellowLight} opacity=".45" />
-      <circle cx="42" cy="59" r="18" fill={PAL.yellow} />
-      <Shine d="M29.5 56A13 13 0 0 1 39 46.5" color={PAL.yellowShine} width={3.6} opacity={0.9} />
-      <path d={horizon(66)} fill={PAL.purpleShade} />
-    </ShiftSky>
-  ),
+  // "de late dienst": the late shift — evening, the lamps in the warehouse are on; the clock stands at ten.
+  'w.latedienst': () => <Dienst hour={10}>{laatWerk()}</Dienst>,
 
-  // "de nachtdienst": the night shift — a navy night sky with a crescent moon and stars; the clock
-  // stands at eleven.
-  'w.nachtdienst': () => {
-    const x = 42;
-    const y = 48;
-    const r = 21;
-    const moon =
-      `M${x + r * 0.15} ${y - r}A${r} ${r} 0 1 0 ${x + r * 0.95} ${y + r * 0.35}` +
-      `A${r * 0.82} ${r * 0.82} 0 0 1 ${x + r * 0.15} ${y - r}Z`;
-    return (
-      <ShiftSky sky={PAL.navy} edge={PAL.navyShade} hour={11}>
-        <Shade color={PAL.yellowShade} opacity={0.9} at={[x + r * 0.5, y + r * 1.1, r * 0.9, r * 0.5]}>
-          <path d={moon} fill={PAL.yellow} />
-        </Shade>
-        <Shine d={`M${x - r * 0.72} ${y + r * 0.1}A${r * 0.74} ${r * 0.74} 0 0 1 ${x - r * 0.3} ${y - r * 0.6}`} color={PAL.yellowShine} width={3.6} opacity={0.9} />
-        <Sparkle x={74} y={30} r={7.5} color={PAL.yellowLight} />
-        <Sparkle x={60} y={46} r={4.5} color={PAL.white} />
-        <Sparkle x={30} y={82} r={5} color={PAL.white} />
-      </ShiftSky>
-    );
-  },
+  // "de nachtdienst": the night shift — a dark night with the moon and stars; the clock stands at two.
+  'w.nachtdienst': () => <Dienst hour={2}>{nachtWerk()}</Dienst>,
 
   // "de teamleider": the team leader — Amina in front in a yellow hi-vis vest, a clipboard in her
   // hand; her team (Bram and Jada, small) stands behind her.

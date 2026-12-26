@@ -304,17 +304,6 @@ export default {
       <CurveArrow from={[66, 58]} to={[39, 58]} bend={18} color={PAL.orange} width={7} head={12} />
     </g>
   ),
-  // "vanochtend": the sun just up, and from the clock of now an arrow back to it.
-  'w.vanochtend': () => (
-    <g>
-      <path d="M6 96H114" stroke={PAL.line} strokeWidth="4" strokeLinecap="round" />
-      <path d="M8 96A22 22 0 0 1 52 96Z" fill={PAL.yellow} />
-      <path d="M30 96V74A22 22 0 0 1 52 96Z" fill={PAL.yellowShade} opacity=".35" />
-      <path d="M30 66V58M12 72L7 67M48 72L53 67M4 88H-2" stroke={PAL.yellow} strokeWidth="4" strokeLinecap="round" />
-      <Clock cx={86} cy={52} r={22} hour={10} minute={10} />
-      <CurveArrow from={[70, 70]} to={[44, 70]} bend={-12} color={PAL.orange} width={6} head={11} />
-    </g>
-  ),
   // "nu": the thing is right at the clock: now.
   'w.nu': () => (
     <TimeLine>
