@@ -1,3 +1,4 @@
+import { raam } from '../gedeeld';
 import { Move } from '../kit';
 import { vel } from './bouw';
 import { kist } from './kantine';
@@ -5,11 +6,6 @@ import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** Places, built in space: a factory, a city, a kitchen, the canteen's table, stairs; and the tape gun on its box. */
-
-const raam = (p: Teken, x: number, y: number, w: number, h: number, n = 2) => {
-  p.p(blok(x - 4, y - 4, w + 8, h + 8, 1), '#f3f5f6').p(blok(x, y, w, h), p.lin(x, y, x + w, y + h, [0, '#cfe9f6'], [0.5, '#7fb4cf'], [1, '#3e6e88'])).p(`M${x} ${y + h}V${y + h * 0.4}L${x + w * 0.6} ${y}H${x + w * 0.9}L${x} ${y + h}Z`, '#ffffff', { o: 0.3 });
-  for (let i = 1; i < n; i++) p.l(`M${x + (w * i) / n} ${y}V${y + h}`, '#f3f5f6', 4);
-};
 
 /** The factory: a brick hall under a saw-tooth roof, a roll door, a chimney that smokes. */
 export const fabriek = teken('fabriek', (p) => {
@@ -143,11 +139,11 @@ export const treden = teken('treden', (p) => {
 /** The door that fell into the house, over the house of ./huis.tsx (its own units): the dark doorway, the door on the ground. */
 export const deurInHuis = (
   <g strokeLinejoin="round">
-    <path d="M-22.600 -4L-11 -3V-26L-22.600 -25.600Z" fill="#1c2429" />
-    <path d="M-22.600 -4L-11 -3L-13 -7.400L-21 -8Z" fill="#6b4a2c" />
-    <path d="M-20.400 -4.600L-9.400 -3.800L-1.600 7.600L-15.400 8.400Z" fill="#1d4a30" />
-    <path d="M-20.400 -6L-9.400 -5.200L-1.600 6.200L-15.400 7Z" fill="#35885a" />
-    <path d="M-17.400 -4.600L-11.800 -4.200L-9.600 -1L-15.800 -1.200ZM-15.200 .4L-8.600 .6L-5.400 5L-12.800 5.400Z" fill="none" stroke="#1d4a30" strokeWidth=".8" />
+    <path d="M-22.6 -4L-11 -3V-26L-22.6 -25.6Z" fill="#1c2429" />
+    <path d="M-22.6 -4L-11 -3L-13 -7.4L-21 -8Z" fill="#6b4a2c" />
+    <path d="M-20.4 -4.6L-9.4 -3.8L-1.6 7.6L-15.4 8.4Z" fill="#1d4a30" />
+    <path d="M-20.4 -6L-9.4 -5.2L-1.6 6.2L-15.4 7Z" fill="#35885a" />
+    <path d="M-17.4 -4.6L-11.8 -4.2L-9.6 -1L-15.8 -1.2ZM-15.2 .4L-8.6 .6L-5.4 5L-12.8 5.4Z" fill="none" stroke="#1d4a30" strokeWidth=".8" />
     <circle cx="-5" cy="3.400" r="1" fill="#f3cf5a" />
   </g>
 );

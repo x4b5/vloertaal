@@ -1,3 +1,4 @@
+import { Padlock } from './gedeeld';
 import { bakjeAchter, bakjeVoor } from './echt/slotronde';
 import { glaskas } from './echt/laatste';
 import { snelheidsmeter, wijzer } from './echt/ambacht';
@@ -25,7 +26,6 @@ import { Auto } from './echt/voertuigen';
  * They stay apart from the drawn phones (w.app, w.bellen, w.bericht, w.telefoon, w.terugbellen),
  * the roster grid (w.rooster) and the scanner (w.scanner). See docs/tekenstijl.md and ./kit.tsx.
  */
-
 
 /** A plain sheet of paper with grey text lines, top-left (x, y). */
 function Paper({ x, y, w, h, lines = 4 }: { x: number; y: number; w: number; h: number; lines?: number }) {
@@ -65,21 +65,6 @@ function Avatar({ x, y }: { x: number; y: number }) {
       <circle cx={x} cy={y} r="13" fill={PAL.purpleLight} />
       <circle cx={x} cy={y - 4} r="5" fill={PAL.white} />
       <path d={`M${x - 9} ${y + 8}Q${x} ${y - 1} ${x + 9} ${y + 8}`} fill={PAL.white} />
-    </g>
-  );
-}
-
-/** A padlock, bottom-middle of the body at (x, y), body `w` wide. */
-function Padlock({ x, y, w = 26 }: { x: number; y: number; w?: number }) {
-  const h = w * 0.82;
-  return (
-    <g>
-      <path d={`M${x - w * 0.3} ${y - h}V${y - h - w * 0.28}A${w * 0.3} ${w * 0.3} 0 0 1 ${x + w * 0.3} ${y - h - w * 0.28}V${y - h}`} fill="none" stroke={PAL.steel} strokeWidth={w * 0.16} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[x + w * 0.6, y - h / 2, w * 0.3, h]}>
-        <rect x={x - w / 2} y={y - h} width={w} height={h} rx={w * 0.16} fill={PAL.yellow} />
-      </Shade>
-      <circle cx={x} cy={y - h * 0.58} r={w * 0.1} fill={PAL.slateDark} />
-      <rect x={x - w * 0.045} y={y - h * 0.58} width={w * 0.09} height={h * 0.3} rx={w * 0.04} fill={PAL.slateDark} />
     </g>
   );
 }

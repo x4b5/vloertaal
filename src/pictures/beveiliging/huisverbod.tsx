@@ -1,8 +1,9 @@
+import { verbodenBord } from '../veilig2/verbodentoegang';
 import { winkeldeur } from '../echt/figspul';
 import type { JSX } from 'react';
 import { Capuchon } from '../leven/vreemde';
 import { Figure } from '../bust';
-import { Ground, PAL, Shine } from '../kit';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "het huisverbod": the ban (you may not come in here any more) — a shop's glass entrance door with a
@@ -13,10 +14,7 @@ export default {
       {/* The door */}
       {winkeldeur()}
       {/* The no-entry sign */}
-      <circle cx="40" cy="52" r="20" fill={PAL.redShade} transform="translate(0 2)" />
-      <circle cx="40" cy="52" r="20" fill={PAL.red} />
-      <rect x="27" y="47" width="26" height="10" rx="2" fill={PAL.white} />
-      <Shine d="M25 44Q28 36 35 33" width={2.6} opacity={0.5} />
+      <g transform="translate(16 28) scale(.4)">{verbodenBord()}</g>
       {/* The banned person walks off */}
       <Figure who="stranger" x={90} y={104} s={0.92} step={0.8} clothes={['#8a96a1', '#5d6a76', '#8a96a1', '#5d6a76', PAL.slate, PAL.slateDark]} headSize={0.34}
         head={<Capuchon c={['#8a96a1', '#5d6a76']} emotion="sad" />}

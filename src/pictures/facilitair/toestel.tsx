@@ -26,7 +26,7 @@ export default {
       <rect x="28" y="78" width="12" height="8" rx="2" fill={PAL.leaf} />
       <rect x="44" y="78" width="12" height="8" rx="2" fill={PAL.red} />
       {/* The curly cord */}
-      <path d="M14 70Q8 74 12 78Q16 82 10 86Q6 90 12 92" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
+      <path d="M20 46C12 48 8 48 10 50c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1c-6 0 -6 5.4 0 5.4s5 -4.4 0 -1C10 92 12 94 18 95" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" strokeLinecap="round" />
       {/* The handset lying on top */}
       <path d="M14 40Q12 30 22 30H96Q106 30 104 40L102 46Q100 52 92 50L86 48Q82 46 80 42H38Q36 46 32 48L26 50Q18 52 16 46Z" fill={PAL.slateDark} transform="translate(0 4)" />
       <path d="M14 40Q12 30 22 30H96Q106 30 104 40L102 46Q100 52 92 50L86 48Q82 46 80 42H38Q36 46 32 48L26 50Q18 52 16 46Z" fill={PAL.slate} />

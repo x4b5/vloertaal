@@ -1,3 +1,4 @@
+import { Waarschuwing } from '../echt/borden';
 import type { JSX } from 'react';
 import { Move, PAL, Shine } from '../kit';
 
@@ -26,10 +27,7 @@ export default {
       <path d="M28 48V76M48 48V76M72 48V76M92 48V76" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="butt" />
       <path d="M13 46V78M107 46V78" stroke={PAL.slateDark} strokeWidth="5" strokeLinecap="butt" />
       {/* The hot-surface warning sign */}
-      <path d="M60 36L80 72H40Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="7" />
-      <path d="M60 41L76 69H44Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="3" />
-      <path d="M53 61q-2.5 -3 0 -6t0 -6M60 61q-2.5 -3 0 -6t0 -6M67 61q-2.5 -3 0 -6t0 -6" fill="none" stroke={PAL.ink} strokeWidth="2.2" />
-      <path d="M50 65H70" stroke={PAL.ink} strokeWidth="2.6" />
+      <Waarschuwing x={60} y={59} s={0.45} soort="heet" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

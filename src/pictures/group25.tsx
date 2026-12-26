@@ -1,3 +1,5 @@
+import { steek, zeskant } from './echt/sleutels';
+import { hoofdset } from './echt/tuin';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
@@ -493,11 +495,10 @@ export default {
       {/* The part with its nut */}
       <rect x="10" y="22" width="56" height="50" rx="8" fill={PAL.mist} />
       <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
-      <polygon points="38,32 50,39 50,53 38,60 26,53 26,39" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      <circle cx="38" cy="46" r="5" fill={PAL.slate} />
-      {/* The wrench on the nut, handle down to the right, held by the hand */}
+      {/* The wrench round the nut, handle down to the right, held by the hand */}
+      <g transform="translate(38 46) rotate(45)">{zeskant()}</g>
       <Move kind="turn" turn={-30} at={[38, 46]}>
-        <Wrench x={59} y={65} rotate={-135} len={64} color={PAL.blue} shade={PAL.blueShade} />
+        <g transform="translate(38 46) rotate(45)">{steek()}</g>
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
         <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
       </Move>
@@ -711,11 +712,7 @@ export default {
     <g>
       <Ground cy={108} rx={46} ry={4} />
       <Bust who="amina" x={60} y={92} scale={0.66} expr="pleased" />
-      {/* The headset, close on the headscarf, the microphone at her mouth */}
-      <path d="M43.4 43Q42.6 18.6 60 18.6Q77.4 18.6 76.6 43" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <rect x="40" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
-      <rect x="72.6" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
-      <path d="M43.6 50Q45 57.6 54 57.4" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" strokeLinecap="round" />
+      <g transform="translate(16.6 14.4) scale(.66 .56)">{hoofdset()}</g>
       {/* The laptop, seen from the back */}
       {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
       <Shade color={PAL.steel} opacity={1} at={[98, 92, 10, 26]}>

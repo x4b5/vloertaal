@@ -1,5 +1,5 @@
+import { Waarschuwing } from '../echt/borden';
 import type { JSX } from 'react';
-import { ExclaimMark } from '../kitMeer';
 import { PAL } from '../kit';
 
 export default {
@@ -23,9 +23,7 @@ export default {
       <path d="M45 53L42 60L48 58Z" fill={PAL.steelDark} stroke={PAL.steelDark} strokeWidth="1.6" />
       <path d="M63.6 33V50" stroke={PAL.mist} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
       {/* The warning: a small orange triangle at the corner */}
-      <path d="M94 74L111 104H77Z" fill={PAL.orangeShade} transform="translate(0 2.4)" stroke={PAL.orangeShade} strokeWidth="5" />
-      <path d="M94 74L111 104H77Z" fill={PAL.orange} stroke={PAL.orange} strokeWidth="5" />
-      <ExclaimMark x={94} y={92} size={19} color={PAL.white} />
+      <Waarschuwing x={94} y={93} s={0.36} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

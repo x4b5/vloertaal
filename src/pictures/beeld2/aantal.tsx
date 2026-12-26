@@ -1,17 +1,6 @@
+import { PalletFront } from '../gedeeld';
 import type { JSX } from 'react';
 import { Box, Ground, Hand, PAL, SKIN, Shade } from '../kit';
-
-/** A wooden pallet seen from the front, `w` wide, standing on y + 12 (as in ../group50.tsx). */
-function PalletFront({ x, y, w }: { x: number; y: number; w: number }) {
-  return (
-    <g>
-      <rect x={x} y={y + 3} width={w} height="6" fill={PAL.brown} opacity=".85" />
-      <rect x={x} y={y} width={w} height="4" rx="1.5" fill={PAL.card} />
-      {[x, x + w / 2 - 3.5, x + w - 7].map((bx) => <rect key={bx} x={bx} y={y + 3} width="7" height="6" fill={PAL.cardShade} />)}
-      <rect x={x} y={y + 8} width={w} height="4" rx="1.5" fill={PAL.card} />
-    </g>
-  );
-}
 
 export default {
   // "het aantal": the number (how many) — six boxes on a pallet, a finger counting them (the

@@ -1,17 +1,8 @@
+import { NoCoin } from '../gedeeld';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL } from '../kit';
-import { Coin, EuroSign, MonthSheet } from './lening';
-
-/** A coin that is not there: only its dashed outline and a faint euro sign (dashed = not (yet) there, docs/tekenstijl.md). */
-function NoCoin({ cx, cy, r, fill = 'none' }: { cx: number; cy: number; r: number; fill?: string }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={fill} stroke={PAL.steel} strokeWidth={Math.max(2, r * 0.2)} strokeDasharray={`${(r * 0.42).toFixed(1)} ${(r * 0.36).toFixed(1)}`} strokeLinecap="round" />
-      <g opacity=".7"><EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.steel} /></g>
-    </g>
-  );
-}
+import { Coin, MonthSheet } from './lening';
 
 export default {
   // "de nabetaling": the back pay — the month sheets of "per maand": on last month's sheet the coin is

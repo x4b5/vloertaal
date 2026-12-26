@@ -1,17 +1,7 @@
+import { star } from '../gedeeld';
 import type { JSX } from 'react';
 import { PAL, SKIN, Shade } from '../kit';
 import { WritingHand } from '../handwerk';
-
-/** A five-pointed star centred on (cx, cy), outer radius r (as on the sheet of "het beoordelingsgesprek"). */
-function star(cx: number, cy: number, r: number) {
-  const p: string[] = [];
-  for (let i = 0; i < 10; i++) {
-    const a = (Math.PI / 5) * i - Math.PI / 2;
-    const k = i % 2 ? r * 0.46 : r;
-    p.push(`${(cx + Math.cos(a) * k).toFixed(1)} ${(cy + Math.sin(a) * k).toFixed(1)}`);
-  }
-  return `M${p.join('L')}Z`;
-}
 
 /** A round badge with an open eye: "seen" (not a tick: seen is not the same as agreed). */
 function EyeBadge({ cx, cy, r }: { cx: number; cy: number; r: number }) {

@@ -1,3 +1,4 @@
+import { PalletFront } from '../gedeeld';
 import { spanband } from '../echt/huiselijk';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
@@ -20,18 +21,6 @@ function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
       <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
       <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
       <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/** A wooden pallet seen from the front, `w` wide, standing on y + 12 (the pallet of "lossen"). */
-function PalletFront({ x, y, w }: { x: number; y: number; w: number }) {
-  return (
-    <g>
-      <rect x={x} y={y + 3} width={w} height="6" fill={PAL.brown} opacity=".85" />
-      <rect x={x} y={y} width={w} height="4" rx="1.5" fill={PAL.card} />
-      {[x, x + w / 2 - 3.5, x + w - 7].map((bx) => <rect key={bx} x={bx} y={y + 3} width="7" height="6" fill={PAL.cardShade} />)}
-      <rect x={x} y={y + 8} width={w} height="4" rx="1.5" fill={PAL.card} />
     </g>
   );
 }

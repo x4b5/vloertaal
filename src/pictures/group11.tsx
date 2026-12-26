@@ -1,3 +1,4 @@
+import { CallButton } from './gedeeld';
 import { Leunmouw } from './samen';
 import { kamerdeur } from './echt/vakdingen';
 import { cursisten } from './echt/achter';
@@ -13,21 +14,6 @@ import { BedBust, BedHead, Lap } from './bed';
 import { ThumbUp, WritingHand } from './handwerk';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
-
-/** The green call button with a white handset, centred on (cx, cy). */
-function CallButton({ cx, cy, r = 11, color = PAL.ok }: { cx: number; cy: number; r?: number; color?: string }) {
-  const s = r / 11;
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={color} />
-      <g transform={`translate(${cx} ${cy}) scale(${s}) rotate(-45)`}>
-        <path d="M-6 -3Q0 3 6 -3" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-        <rect x="-9" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(30 -6 -3)" />
-        <rect x="3.6" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(-30 6 -3)" />
-      </g>
-    </g>
-  );
-}
 
 /** A small chat message on a phone screen (white = received, lime = sent). */
 function Msg({ x, y, w, h = 10, sent = false }: { x: number; y: number; w: number; h?: number; sent?: boolean }) {
@@ -293,10 +279,10 @@ export default {
       <rect x="4" y="99" width="112" height="7" rx="1.600" fill={PAL.cardShade} />
       <path d="M18 84H66L71 97H11Z" fill={PAL.paperShade} transform="translate(0 1.200)" />
       <path d="M18 84H66L71 97H11Z" fill={PAL.white} />
-      <path d="M20.500 88.400L22.400 90.200L26 86.400" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-      <path d="M30 88.400H40M28 93.400H38" stroke={PAL.line} strokeWidth="2" />
+      <path d="M20.5 88.4L22.4 90.2L26 86.4" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
+      <path d="M30 88.4H40M28 93.4H38" stroke={PAL.line} strokeWidth="2" />
       <rect x="18.600" y="91.400" width="4.600" height="4" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.2" />
-      <Leunmouw c={[PAL.green, PAL.greenShade]} d="M67 69.500C76 69 85.500 74 91 83C94.500 89 93.500 95 88 96.400C82 97.200 76.500 96.200 72 95.600L71.600 86C74 86.400 77 86.600 79 85.800C75 82.600 71 80 67.400 78.400Z" plooi="M79 85.800Q83 86.200 85.800 84.200M80.500 88.400Q85.500 89.400 89 86.800M70 73Q76 75 80 79" />
+      <Leunmouw c={[PAL.green, PAL.greenShade]} d="M67 69.5C76 69 85.5 74 91 83C94.5 89 93.5 95 88 96.4C82 97.2 76.5 96.2 72 95.6L71.6 86C74 86.4 77 86.6 79 85.8C75 82.6 71 80 67.4 78.4Z" plooi="M79 85.8Q83 86.2 85.8 84.2M80.5 88.4Q85.5 89.4 89 86.8M70 73Q76 75 80 79" />
       <WritingHand x={45} y={94} scale={0.45} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
@@ -654,7 +640,7 @@ export default {
       <Bust who="henk" x={44} y={122} scale={0.68} expr="pleased" trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'r', pose: 'vel', x: 87, y: 113.5, rotate: 0, scale: 0.5, elbow: [97, 126], keep: true, hold: (
         <>
           {/* The stethoscope round his neck, the clipboard with a hard hat in his hand */}
-          <path d="M34 91Q34 103 44 106.500Q53 103 53.500 91M44 106.500V112" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
+          <path d="M34 91Q34 103 44 106.5Q53 103 53.5 91M44 106.5V112" fill="none" stroke={PAL.slate} strokeWidth="3" strokeLinecap="round" />
           <circle cx="44" cy="115" r="4" fill={PAL.steel} />
           <g transform="translate(-1 -3)">
       <g transform="rotate(8 92 80)">

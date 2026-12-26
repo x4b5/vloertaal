@@ -1,18 +1,10 @@
-import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Ground, Move } from '../kit';
+import { still } from '../gedeeld';
+import { type JSX } from 'react';
+import { Ground } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Figure } from '../bust';
 import { machine as Machine } from '../echt/apparaten';
 import group7 from '../group7';
-
-/** The same drawing standing still (as `Reuse` in groupBeeld.tsx): a Move drawn where it ends. */
-function still(node: ReactNode): ReactNode {
-  if (Array.isArray(node)) return Children.map(node, still);
-  if (!isValidElement(node)) return node;
-  const el = node as ReactElement<{ children?: ReactNode }>;
-  if (el.type === Move) return <g>{still(el.props.children)}</g>;
-  return el.props.children === undefined ? el : cloneElement(el, undefined, still(el.props.children));
-}
 
 export default {
   // "de overdracht": the handover — at the machine, Bram (his shift is over) tells Jada (the next

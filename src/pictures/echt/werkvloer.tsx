@@ -1,4 +1,4 @@
-import { ExclaimMark } from '../kitMeer';
+import { Waarschuwing } from './borden';
 import { Move, PAL } from '../kit';
 import { doos } from './doos';
 import { stang, vel } from './bouw';
@@ -50,7 +50,7 @@ export const lopendeband = () => (
   <g>
     {band()}
     <Move kind="slow" {...langs(-90)}>{tweeDozen()}</Move>
-    <path d="M13 31L33 35.600M13 31L19 27M33 35.600L27.6 38.6" fill="none" />
+    <path d="M13 31L33 35.6M13 31L19 27M33 35.6L27.6 38.6" fill="none" />
   </g>
 );
 export const stilstaan = () => (
@@ -239,7 +239,6 @@ export const heet = () => (
     <Move kind="rise" dy={12}>
       <path d="M40 49Q33 41 40 33Q47 25 40 15M60 47Q53 38 60 29Q67 20 60 9M80 49Q73 41 80 33Q87 25 80 15" fill="none" stroke={PAL.red} strokeWidth="5.2" strokeLinecap="round" />
     </Move>
-    <path d="M60 72L74 97H46Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="4.6" strokeLinejoin="round" />
-    <ExclaimMark x={60} y={87.4} size={17} color={PAL.ink} />
+    <Waarschuwing x={60} y={88} s={0.32} soort="heet" />
   </g>
 );

@@ -1,5 +1,5 @@
+import { Waarschuwing } from '../echt/borden';
 import type { JSX } from 'react';
-import { ExclaimMark } from '../kitMeer';
 import { Ground, PAL, Shade } from '../kit';
 
 export default {
@@ -10,10 +10,7 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={48} ry={4} />
       {/* The warning sign */}
-      <path d="M50 12L88 78H12Z" fill={PAL.redShade} stroke={PAL.redShade} strokeWidth="10" transform="translate(0 3)" />
-      <path d="M50 12L88 78H12Z" fill={PAL.red} stroke={PAL.red} strokeWidth="10" />
-      <path d="M50 28L74 70H26Z" fill={PAL.white} stroke={PAL.white} strokeWidth="4" />
-      <ExclaimMark x={50} y={53} size={28} color={PAL.ink} />
+      <Waarschuwing x={50} y={53} s={0.86} />
       {/* The box that fell over */}
       <g transform="rotate(-24 88 92)">
         <Shade color={PAL.cardShade} opacity={1} at={[106, 92, 8, 20]}>

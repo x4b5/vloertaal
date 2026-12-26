@@ -143,7 +143,7 @@ export default {
       {/* The hand flat over the mouth, its back to us, the fingers across it (the kit's open hand,
           5 December 2026), his arm from the shoulder, the elbow down (6 December 2026); the green
           cheeks under it */}
-      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'r', pose: 'side', x: 77, y: 89, rotate: -66, scale: 0.77, elbow: [92, 124], under: (
+      <Bust who="bram" x={54} y={128} scale={0.92} emotion="sick" tilt={-5} bold reach={[{ side: 'l', mirror: true, pose: 'side', x: 36.5, y: 83.5, rotate: 66, scale: 0.74, elbow: [17, 121], under: (
         <OnBust x={54} y={128} scale={0.92}>
           <ellipse cx="53" cy="66" rx="11" ry="15" fill={soft(PAL.leaf)} opacity=".34" />
           <ellipse cx="69" cy="67" rx="5" ry="10" fill={soft(PAL.leaf)} opacity=".34" />

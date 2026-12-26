@@ -1,3 +1,4 @@
+import { FormSheet } from '../gedeeld';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 
@@ -11,22 +12,6 @@ const script = (x: number, y: number, w: number) => {
   for (let i = 0; i < n; i++) d += `q${(step / 2).toFixed(1)} ${i % 2 ? 4.5 : -4.5} ${step.toFixed(1)} 0`;
   return d;
 };
-
-/**
- * The form of l.forms (the sheet of "invullen": a depth edge, a navy title bar, label lines over
- * tinted fields). The same sheet in "het verplichte veld", "de postcode" and "de hoofdletters": only
- * the one field that is the word changes.
- */
-function FormSheet({ children }: { children?: JSX.Element }) {
-  return (
-    <g>
-      <rect x="10" y="16" width="76" height="92" rx="4" fill={PAL.paperShade} />
-      <rect x="10" y="12" width="76" height="92" rx="4" fill={PAL.white} />
-      <rect x="18" y="20" width="32" height="7" rx="2" fill={PAL.navy} />
-      {children}
-    </g>
-  );
-}
 
 /** A field on the form: its label line at y, the tinted field under it (y + 5 to y + 19). */
 const field = (y: number, label: number, w = 60) => (

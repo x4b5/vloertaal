@@ -1,15 +1,7 @@
-import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Move, PAL, r1 } from '../kit';
+import { still } from '../gedeeld';
+import { type JSX } from 'react';
+import { PAL, r1 } from '../kit';
 import group10 from '../group10';
-
-/** The same drawing standing still (as `Reuse` in groupBeeld.tsx): a Move drawn where it ends. */
-function still(node: ReactNode): ReactNode {
-  if (Array.isArray(node)) return Children.map(node, still);
-  if (!isValidElement(node)) return node;
-  const el = node as ReactElement<{ children?: ReactNode }>;
-  if (el.type === Move) return <g>{still(el.props.children)}</g>;
-  return el.props.children === undefined ? el : cloneElement(el, undefined, still(el.props.children));
-}
 
 /** Two green arrows going round (cx, cy) on a white disc: the sign of "de update" (beeld2/update.tsx). */
 function UpdateSign({ cx, cy, r }: { cx: number; cy: number; r: number }) {

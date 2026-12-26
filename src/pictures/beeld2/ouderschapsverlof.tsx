@@ -1,19 +1,8 @@
+import { LeaveCalendar } from '../gedeeld';
 import { Pose } from '../poses';
 import type { JSX } from 'react';
-import { Calendar } from '../kitMeer';
 import { Ground, PAL, SKIN } from '../kit';
 import { Child } from '../child';
-
-/**
- * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top
- * left, and beside it the one thing you take the leave for. Only that thing changes between
- * calamiteitenverlof, ouderschapsverlof, zorgverlof and geboorteverlof.
- */
-const LeaveCalendar = () => (
-  <g transform="translate(8 14) scale(0.68)">
-    <Calendar x={0} y={0} mark={5} header={PAL.green} />
-  </g>
-);
 
 export default {
   // "het ouderschapsverlof": the parental leave — the leave calendar, and a toddler that holds its

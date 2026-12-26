@@ -276,7 +276,7 @@ export const zaklamp = () => <><Move kind="show" once>{straal()}</Move>{staaflam
 const lint = teken('rolmaatlint', (p) => {
   p.p('M242 356L440 356L446 386L250 392Z', p.lin(0, 356, 0, 392, [0, '#ffe487'], [0.4, '#f3c02c'], [1, '#b98106'])).l('M250 390L446 385', '#7f5703', 4);
   for (let i = 0; i < 19; i++) p.l(`M${268 + i * 9} 357V${i % 5 ? 367 : 378}`, '#241c0c', i % 5 ? 1.8 : 2.8, { cap: 'butt' });
-  for (const [s, x] of [['1', 304], ['2', 349], ['3', 394]] as const) p.text(x + 12, 384, 17, s, '#241c0c');
+  for (const [s, x] of [['3', 282], ['2', 327], ['1', 372]] as const) p.text(x + 12, 384, 17, s, '#241c0c');
   p.p('M436 342H450C454 342 456 346 456 350V404C456 408 450 410 446 406L440 394H434Z', staal(p, 434, 342, 456, 408)).e(443, 366, 3, 3, '#4b565e');
 });
 const rolmaathuis = teken('rolmaat', (p) => {

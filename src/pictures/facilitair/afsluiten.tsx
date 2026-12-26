@@ -4,19 +4,18 @@ import { CurveArrow } from '../kitMeer';
 import { Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
-  // "afsluiten": to lock up — a hand turns a brass key in the lock of a wooden door (the key's bow lies
-  // flat, turned), next to the door handle; a curved blue arrow shows the turn.
-  // Once: the key turns a quarter in the lock, from upright to flat (the door is locked once).
+  // "afsluiten": to lock up — a hand turns the key in the lock of the shut front door, under the handle, and the
+  // bolt stands in the frame; a curved blue arrow shows the turn.
+  // Once: the key turns a quarter in the lock, (the door is locked once).
   'w.afsluiten': () => (
     <g strokeLinejoin="round">
       {deurMetSlot()}
       {/* The key and the hand turn together */}
-      <Move kind="turn" turn={90} at={[74, 72]} once>
+      <Move kind="turn" turn={60} at={[74.75, 72]} once>
         {sleutelInSlot()}
-        {/* The bow between finger and thumb (5 December 2026, pose "pinch") */}
-        <Hand pose="pinch" x={35.4} y={94.9} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+        <Hand pose="pinch" x={49} y={109} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
-      <CurveArrow from={[64, 44]} to={[22, 52]} bend={10} color={PAL.sky} width={6} head={11} />
+      <CurveArrow from={[64, 52]} to={[34, 68]} bend={10} color={PAL.sky} width={6} head={11} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

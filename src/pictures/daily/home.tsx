@@ -110,7 +110,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       {verfMuur()}
       <Figure who="bram" x={48.500} y={81} s={0.74} step={0.1} expr="pleased" near={[[14, -66], [22, -58]]}>
-        <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.500 -61.500H29.500V-54.500H26.500Z" fill={PAL.steel} /><path d="M29.500 -61.500L36 -60.500Q37.500 -58 36 -55.500L29.500 -54.500Z" fill={PAL.green} />
+        <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.5 -61.5H29.5V-54.5H26.5Z" fill={PAL.steel} /><path d="M29.5 -61.5L36 -60.5Q37.5 -58 36 -55.5L29.5 -54.5Z" fill={PAL.green} />
       </Figure>
     </g>
   ),

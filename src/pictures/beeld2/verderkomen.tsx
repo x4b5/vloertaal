@@ -1,23 +1,8 @@
+import { Scroll } from '../gedeeld';
 import { heuvel } from '../echt/dagding';
 import type { JSX } from 'react';
-import { Sparkle, PAL } from '../kit';
+import { Sparkle } from '../kit';
 import { Figure } from '../bust';
-
-/** The rolled diploma of "het diploma" (group13), without the cap: a paper roll with a red ribbon. */
-function Scroll() {
-  return (
-    <g>
-      <rect x="16" y="70" width="92" height="22" rx="11" fill={PAL.paperShade} />
-      <rect x="16" y="68" width="92" height="22" rx="11" fill={PAL.paper} />
-      <rect x="16" y="82" width="92" height="8" rx="4" fill={PAL.paperShade} />
-      <ellipse cx="104" cy="79" rx="6" ry="11" fill={PAL.mist} />
-      <ellipse cx="104" cy="79" rx="2.6" ry="5" fill={PAL.steel} />
-      <rect x="56" y="66" width="10" height="26" fill={PAL.red} />
-      <path d="M60 90L52 106L58 103L61 108L64 92Z" fill={PAL.redShade} />
-      <path d="M62 90L70 104L64 102L62 108Z" fill={PAL.red} />
-    </g>
-  );
-}
 
 export default {
   // "verder komen": to get ahead — a path winds up a green hill; Jada walks up it, and at the top

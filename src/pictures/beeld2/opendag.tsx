@@ -30,10 +30,10 @@ export default {
       <g transform="translate(16 4) scale(0.88)">
         {group25['w.school']()}
         {/* The door wide open: the dark hall behind it, the door leaf swung out */}
-        <path d="M38.4 76.4L47.6 78.700V98.400L38.4 96.200Z" fill={PAL.slateDark} />
-        <path d="M38.4 96.200L47.6 98.400L45 92L40.6 91Z" fill="#c9a56b" />
-        <path d="M38.4 76.4L32.6 79.6V101L38.4 96.200Z" fill="#2f7a4c" />
-        <path d="M47.6 78.700L52.4 83.600V105L47.6 98.400Z" fill="#26653f" />
+        <path d="M38.4 76.4L47.6 78.7V98.4L38.4 96.2Z" fill={PAL.slateDark} />
+        <path d="M38.4 96.2L47.6 98.4L45 92L40.6 91Z" fill="#c9a56b" />
+        <path d="M38.4 76.4L32.6 79.6V101L38.4 96.2Z" fill="#2f7a4c" />
+        <path d="M47.6 78.7L52.4 83.6V105L47.6 98.4Z" fill="#26653f" />
         <Bunting from={[30, 50]} to={[4, 62]} n={3} sag={4} />
         <Bunting from={[63, 51]} to={[116, 68]} n={5} sag={5} />
       </g>

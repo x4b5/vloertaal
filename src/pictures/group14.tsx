@@ -538,7 +538,7 @@ export default {
       <Hand pose="stang" x={100} y={103} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
       {/* Ringing */}
       <Move kind="show">
-        <path d="M20 58Q18.600 48 24 41M28.500 36Q33 31.600 39 31.400M70 36Q78.600 43 80 55" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
+        <path d="M20 58Q18.6 48 24 41M28.5 36Q33 31.6 39 31.4M70 36Q78.6 43 80 55" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
       </Move>
     </g>
   ),

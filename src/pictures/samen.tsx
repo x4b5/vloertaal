@@ -25,7 +25,7 @@ export function Fingers({ x, y, turn = 0, s = 1, r = false, skin }: { x: number;
   const f = [omArm(-7, 13.4, 5, 2.2), omArm(-2.3, 15.4, 5, 2.4), omArm(2.4, 14.4, 4.8, 2.4), omArm(6.7, 11, 4.2, 2)];
   return (
     <g transform={`translate(${x} ${y}) rotate(${turn}) scale(${r ? -s : s} ${s})`} strokeLinecap="round" strokeLinejoin="round">
-      <path className="pic-fine" d="M1 -8.500C6 -9 12 -6 15.500 -2L16.600 3L13 9.600L2 9.800Z" fill="#000" opacity=".16" transform="translate(.8 1.4)" />
+      <path className="pic-fine" d="M1 -8.5C6 -9 12 -6 15.5 -2L16.6 3L13 9.6L2 9.8Z" fill="#000" opacity=".16" transform="translate(.8 1.4)" />
       {f.map((v) => (
         <g key={v.vorm}>
           <path d={v.vorm} fill={skin[0]} stroke={lijn} strokeWidth=".45" />

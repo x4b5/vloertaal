@@ -1,3 +1,4 @@
+import { verzamelbord, vluchtman } from './echt/borden';
 import { vluchtweg } from './echt/gangen';
 import { alarmbel } from './echt/eerste';
 import { trap } from './echt/eerste';
@@ -62,16 +63,6 @@ export function NumberLabel({ digits }: { digits: string }) {
   );
 }
 
-/** One person on a sign, seen from the front: a head and round shoulders, in white. */
-function Figure({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`} fill={PAL.white}>
-      <circle cx="0" cy="-15" r="5.5" />
-      <path d="M-8 12V-1Q-8 -7 0 -7Q8 -7 8 -1V12Z" />
-    </g>
-  );
-}
-
 export default {
   // "één" … "twintig": the numbers of "Basis" (u.basis, 5 December 2026), each on its own label as
   // the numbers of l.counting below (a single digit in the middle of the label).
@@ -132,17 +123,9 @@ export default {
   // of the other green signs (style B: PAL.ok, small corners).
   'w.verzamelplaats': () => (
     <g>
-      <Ground cx={60} cy={106} rx={20} ry={3.5} />
-      <rect x="56" y="76" width="8" height="30" rx="2" fill={PAL.steel} />
-      <rect x="16" y="18" width="88" height="62" rx="3" fill={PAL.okShade} />
-      <rect x="16" y="14" width="88" height="62" rx="3" fill={PAL.ok} />
-      <Figure x={46} y={54} s={0.9} />
-      <Figure x={60} y={52} />
-      <Figure x={74} y={54} s={0.9} />
-      <Arrow from={[24, 21]} to={[33, 30]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[96, 21]} to={[87, 30]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[24, 69]} to={[33, 60]} color={PAL.white} width={3.6} head={6} />
-      <Arrow from={[96, 69]} to={[87, 60]} color={PAL.white} width={3.6} head={6} />
+      <Ground cx={60} cy={108} rx={24} ry={3.5} />
+      <rect x="57" y="78" width="6" height="30" rx="2" fill={PAL.steel} />
+      {verzamelbord(24, 6)}
     </g>
   ),
 
@@ -162,8 +145,7 @@ export default {
       <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.okShade} transform="translate(0 2.5)" />
       <rect x="10" y="8" width="100" height="26" rx="2" fill={PAL.ok} />
       <Arrow from={[22, 21]} to={[74, 21]} color={PAL.white} width={6} head={11} />
-      <rect x="82" y="12" width="20" height="18" rx="1" fill="none" stroke={PAL.white} strokeWidth="3" />
-      <rect x="85" y="15" width="7" height="12" fill={PAL.white} />
+      {vluchtman(81, 8.4, 0.16)}
       <Move kind="show" once>
         <Motion x={14} y={70} dir={180} spread={24} n={2} len={8} gap={4} color={PAL.line} width={3} />
       </Move>

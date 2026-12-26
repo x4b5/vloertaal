@@ -13,7 +13,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round" transform="translate(9 20) scale(0.84)">
       <Ground cx={60} cy={106} rx={52} ry={4} />
       {/* Amina stands behind him, her hand on his back */}
-      <Figure who="amina" x={41} y={104} s={1.02} step={0.1} expr="pleased" gaze={[1, 0.4]} near={[[12, -58], [20, -51]]} />
+      <Figure who="amina" x={92} y={100} s={1.02} left step={0.1} expr="pleased" gaze={[-1, 0.4]} near={[[10, -57], [19, -62]]} />
       {/* The bed's end */}
       {transferAchter()}
       {transferBlad()}

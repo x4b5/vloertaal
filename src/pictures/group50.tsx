@@ -1,3 +1,4 @@
+import { PalletFront, Pin } from './gedeeld';
 import { pakje } from './echt/dagding';
 import { flesGeel } from './echt/gieten';
 import { kratBlauwAchter, kratBlauwVoor } from './echt/kratten';
@@ -77,18 +78,6 @@ function Bars({ x, y, h, k = 1 }: { x: number; y: number; h: number; k?: number 
   );
 }
 
-/** A map pin, its point at (x, y), `s` tall. */
-function Pin({ x, y, s }: { x: number; y: number; s: number }) {
-  const d = 'M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z';
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s / 41}) translate(-60 -52)`}>
-      <path d={d} fill={PAL.redShade} transform="translate(1.5 2)" />
-      <path d={d} fill={PAL.red} />
-      <circle cx="60" cy="26" r="6" fill={PAL.white} />
-    </g>
-  );
-}
-
 /** A drop, its point up at (x, y), `s` tall. */
 function Drop({ x, y, s }: { x: number; y: number; s: number }) {
   return (
@@ -106,18 +95,6 @@ function Bolt({ x, y, s }: { x: number; y: number; s: number }) {
       <Shade color={PAL.yellowShade} opacity={1} at={[96, 60, 22, 70]}>
         <path d="M70 8L28 66H56L44 112L94 46H66L80 8Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="6" strokeLinejoin="round" />
       </Shade>
-    </g>
-  );
-}
-
-/** A wooden pallet seen from the front, `w` wide, standing on y + 12. */
-function PalletFront({ x, y, w }: { x: number; y: number; w: number }) {
-  return (
-    <g>
-      <rect x={x} y={y + 3} width={w} height="6" fill={PAL.brown} opacity=".85" />
-      <rect x={x} y={y} width={w} height="4" rx="1.5" fill={PAL.card} />
-      {[x, x + w / 2 - 3.5, x + w - 7].map((bx) => <rect key={bx} x={bx} y={y + 3} width="7" height="6" fill={PAL.cardShade} />)}
-      <rect x={x} y={y + 8} width={w} height="4" rx="1.5" fill={PAL.card} />
     </g>
   );
 }
@@ -436,7 +413,7 @@ export default {
       />
       <circle cx="94" cy="25.500" r="14" fill={PAL.redShade} />
       <circle cx="94" cy="24" r="14" fill={PAL.red} />
-      <path d="M94 16.500V31.500M86.500 24H101.500" stroke={PAL.white} strokeWidth="4.5" strokeLinecap="round" />
+      <path d="M94 16.5V31.5M86.5 24H101.5" stroke={PAL.white} strokeWidth="4.5" strokeLinecap="round" />
     </g>
   ),
 

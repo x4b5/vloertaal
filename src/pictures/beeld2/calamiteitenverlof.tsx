@@ -1,20 +1,10 @@
+import { LeaveCalendar } from '../gedeeld';
 import { PANNEN } from '../echt/huis';
 import { WIT } from '../echt/huis';
 import { Huis } from '../echt/huis';
 import type { JSX } from 'react';
-import { Calendar, ExclaimMark } from '../kitMeer';
+import { ExclaimMark } from '../kitMeer';
 import { Ground, PAL, Shine } from '../kit';
-
-/**
- * The leave family (memory pictures, 'hook'): the calendar of "het verlof" (green, a day marked) top
- * left, and beside it the one thing you take the leave for. Only that thing changes between
- * calamiteitenverlof, ouderschapsverlof, zorgverlof and geboorteverlof.
- */
-const LeaveCalendar = () => (
-  <g transform="translate(8 14) scale(0.68)">
-    <Calendar x={0} y={0} mark={5} header={PAL.green} />
-  </g>
-);
 
 export default {
   // "het calamiteitenverlof": the emergency leave — the leave calendar, and a house with a red alarm

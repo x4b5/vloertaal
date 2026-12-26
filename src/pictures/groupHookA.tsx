@@ -1,3 +1,5 @@
+import { sleutelInSlot } from './echt/ambacht';
+import { Sweat } from './gedeeld';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
 import { Box, Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
@@ -9,16 +11,6 @@ import { Bust } from './bust';
  * (picture: false) but have one plain scene from working life to hang the word on (the owner: "maak
  * zelf de afweging"). See docs/tekenstijl.md "Geheugenplaatjes" and group34.tsx.
  */
-
-/** A bead of sweat, its tip at (x, y). */
-function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 0Q6 9 6 13A6 6 0 0 1 -6 13Q-6 9 0 0Z" fill={PAL.ice} />
-      <path d="M-2.5 12.5A3 3 0 0 0 -1 15" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".8" />
-    </g>
-  );
-}
 
 /** The hourglass of "duren" (group20), standing still, its box 60 x 96 from (x, y), scaled. */
 function Hourglass({ x, y, s }: { x: number; y: number; s: number }) {
@@ -156,14 +148,12 @@ export default {
       <rect x="94" y="40" width="16" height="40" rx="4" fill={PAL.steel} />
       <circle cx="102" cy="56" r="3.4" fill={PAL.slateDark} />
       <path d="M100.6 57H103.4L104.4 66H99.6Z" fill={PAL.slateDark} />
-      {/* The key being tried, pointing at the keyhole; the other keys of the bunch hang from its ring */}
-      <g transform="translate(15 -1)">
-      <circle cx="50" cy="72" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
-      <Key x={46} y={88} rotate={100} s={0.7} />
-      <Key x={54} y={86} rotate={68} s={0.7} />
-      <Key x={54} y={60} rotate={-2} s={0.9} />
-      <Hand pose="pinch" x={28} y={67} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
-      </g>
+      {/* The key being tried goes into the lock, away from us; the other keys of the bunch hang from its bow */}
+      <circle cx="78" cy="83" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
+      <Key x={73} y={98} rotate={100} s={0.62} />
+      <Key x={82} y={97} rotate={70} s={0.62} />
+      <g transform="translate(27.25 -13)">{sleutelInSlot()}</g>
+      <Hand pose="pinch" x={56} y={76} rotate={64} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

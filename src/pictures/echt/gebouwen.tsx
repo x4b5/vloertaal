@@ -1,3 +1,4 @@
+import { raam } from '../gedeeld';
 import type { JSX } from 'react';
 import { prisma, vel, type Punt } from './bouw';
 import { kijk, voor, zij, type Plek } from './ruimte';
@@ -5,10 +6,6 @@ import { blok, teken, tint, type Teken } from './teken';
 
 /** Buildings that come back in many pictures: the flats, the shop, the clinic, the loading hall, the open house. */
 
-const raam = (p: Teken, x: number, y: number, w: number, h: number, n = 2) => {
-  p.p(blok(x - 4, y - 4, w + 8, h + 8, 1), '#f3f5f6').p(blok(x, y, w, h), p.lin(x, y, x + w, y + h, [0, '#cfe9f6'], [0.5, '#7fb4cf'], [1, '#3e6e88'])).p(`M${x} ${y + h}V${y + h * 0.4}L${x + w * 0.6} ${y}H${x + w * 0.9}L${x} ${y + h}Z`, '#ffffff', { o: 0.3 });
-  for (let i = 1; i < n; i++) p.l(`M${x + (w * i) / n} ${y}V${y + h}`, '#f3f5f6', 4);
-};
 /** The walls and the flat roof of a block. */
 function muren(p: Teken, r: Plek, l: number, b: number, h: number, kleur: string, dak = '#8a969e'): void {
   const [a, c] = [r(0, 0, h), r(0, 0, 0)];

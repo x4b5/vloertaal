@@ -782,6 +782,15 @@ ziet rijden." Wat in het echt beweegt, mag dat nu ook op de woordkaart:
 Stil blijven: personen, gebouwen en plaatsen, documenten en borden, gevoelens en tijd, en alles wat
 zou knipperen. 63 tekeningen bewegen sinds deze ronde (MOTION_ROUND4 in tests/motionPictures.test.ts).
 
+### Safety signs are the real ones (26 December 2026)
+
+The owner asked whether the earplug sign was right, and to check that the signs exist. A sign in a picture is the sign that hangs on a real work floor: shape, colours and symbol as in ISO 7010, with GHS diamonds for substances. Lay it next to the real one before drawing. The shared pieces are in `src/pictures/echt/borden.tsx`:
+
+- Mandatory: a blue disc with a **white** symbol only. No coloured object in the disc; the real thing may lie in front of it (de oordoppen).
+- Warning: a yellow triangle with a **black edge** and a black symbol (`Waarschuwing`). The white triangle with a red edge is a road sign (het gevaar).
+- Prohibition: a red ring and bar, black symbol. A person who may not enter: the walking man (P004), not the road sign for vehicles.
+- Escape and first aid: green with a white symbol; the man runs through a door.
+
 ## Template
 
 ```tsx

@@ -1,3 +1,4 @@
+import { ring, zeskant } from './echt/sleutels';
 import { lijmblok, lijmfles, lijmstreep, plankOpMuur, schroefMetDraaier } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
@@ -124,9 +125,9 @@ function ScrewScene({ flat, grip }: { flat: boolean; grip: Grip }) {
       <ellipse cx={c[0]} cy={c[1] + 2.2} rx="17" ry="7" fill={PAL.steel} />
       <ellipse cx={c[0]} cy={c[1]} rx="17" ry="7" fill={PAL.mist} />
       {flat
-        ? line(`M${c[0] - 11} ${c[1]}H${c[0] + 11}`, PAL.slate, 4.6)
+        ? line(`M${c[0] - 6} ${c[1]}H${c[0] + 6}`, PAL.slate, 3.4)
         : line(`M${c[0] - 11} ${c[1]}H${c[0] + 11}M${c[0]} ${c[1] - 4.6}V${c[1] + 4.6}`, PAL.slate, 4.2)}
-      <Screwdriver tip={flat ? [c[0] + 1, c[1] - 1] : [c[0] + 2, c[1] - 8]} ang={flat ? -62 : -60} flat={flat} grip={grip} />
+      <Screwdriver tip={[c[0], c[1]]} ang={-90} flat={flat} grip={grip} />
     </g>
   );
 }
@@ -164,8 +165,6 @@ export default {
   // plate, its handle out to the lower right; a sky-blue arrow goes round the nut clockwise, and a tick:
   // now it is tight. On the intro card the spanner turns the nut clockwise into place.
   'w.vastzetten': () => {
-    const c: Pt = [42, 56];
-    const hex = (r: number) => Array.from({ length: 6 }, (_, k): Pt => [c[0] + r * Math.cos((k * Math.PI) / 3), c[1] + r * Math.sin((k * Math.PI) / 3)]);
     return (
       <g>
         {/* The steel plate */}
@@ -173,15 +172,10 @@ export default {
         <rect x="10" y="22" width="68" height="72" rx="2" fill={PAL.blue} />
         <circle cx="20" cy="84" r="3" fill={PAL.blueShade} />
         <circle cx="68" cy="32" r="3" fill={PAL.blueShade} />
-        <Move kind="turn" turn={-40} at={c}>
-          {/* The nut */}
-          <path d={`M${pts(hex(11))}Z`} fill={PAL.mist} stroke={STEEL_DARK} strokeWidth="1.6" strokeLinejoin="round" />
-          <circle cx={c[0]} cy={c[1]} r="5" fill={PAL.steel} />
-          {/* The ring spanner round it, its handle to the lower right */}
-          <path d={`M${c[0] + 10} ${c[1] + 8}L${c[0] + 62} ${c[1] + 44}`} stroke={STEEL_DARK} strokeWidth="13" strokeLinecap="round" />
-          <path d={`M${c[0] + 10} ${c[1] + 8}L${c[0] + 62} ${c[1] + 44}`} stroke={PAL.steel} strokeWidth="9" strokeLinecap="round" />
-          <circle cx={c[0]} cy={c[1]} r="17" fill="none" stroke={STEEL_DARK} strokeWidth="9" />
-          <circle cx={c[0]} cy={c[1]} r="17" fill="none" stroke={PAL.steel} strokeWidth="6" />
+        <Move kind="turn" turn={-40} at={[42, 56]}>
+          {/* The nut and the ring spanner round it, a fist on its handle */}
+          <g transform="translate(42 56) rotate(45)">{zeskant()}{ring()}</g>
+          <Hand pose="grip" x={66.7} y={96.7} rotate={45} scale={0.85} skin={SKIN.bram} sleeve={[PAL.blueLight, PAL.blue]} arm={70} />
         </Move>
         {/* Clockwise round the nut */}
         <CurveArrow from={[16, 40]} to={[50, 22]} bend={14} color={PAL.sky} width={6} head={11} />
