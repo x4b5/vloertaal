@@ -22,7 +22,7 @@ export default {
         {/* The staff badge on her chest */}
         <rect x="-5" y="-58.500" width="8.500" height="6" rx="1" fill={PAL.white} stroke={PAL.line} strokeWidth=".5" />
         <circle cx="-2.700" cy="-55.500" r="1.300" fill={PAL.blue} />
-        <path d="M-.5 -56.500H2.500M-.5 -54.500H1.700" stroke={PAL.steelDark} strokeWidth=".8" />
+        <path d="M-.5 -56.5H2.5M-.5 -54.5H1.7" stroke={PAL.steelDark} strokeWidth=".8" />
       </Figure>
     </g>
   ),

@@ -12,9 +12,9 @@ export default {
       {deurMetSlot()}
       {/* The key and the hand turn together */}
       <Move kind="turn" turn={90} at={[74, 72]} once>
-        {sleutelInSlot()}
+        <g transform="translate(74 72) scale(.72) translate(-74 -72)">{sleutelInSlot()}</g>
         {/* The bow between finger and thumb (5 December 2026, pose "pinch") */}
-        <Hand pose="pinch" x={35.4} y={94.9} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
+        <Hand pose="pinch" x={42} y={94.6} scale={0.62} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
       </Move>
       <CurveArrow from={[64, 44]} to={[22, 52]} bend={10} color={PAL.sky} width={6} head={11} />
     </g>

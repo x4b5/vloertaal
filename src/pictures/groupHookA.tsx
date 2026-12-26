@@ -1,3 +1,4 @@
+import { Sweat } from './gedeeld';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
 import { Box, Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
@@ -9,16 +10,6 @@ import { Bust } from './bust';
  * (picture: false) but have one plain scene from working life to hang the word on (the owner: "maak
  * zelf de afweging"). See docs/tekenstijl.md "Geheugenplaatjes" and group34.tsx.
  */
-
-/** A bead of sweat, its tip at (x, y). */
-function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 0Q6 9 6 13A6 6 0 0 1 -6 13Q-6 9 0 0Z" fill={PAL.ice} />
-      <path d="M-2.5 12.5A3 3 0 0 0 -1 15" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".8" />
-    </g>
-  );
-}
 
 /** The hourglass of "duren" (group20), standing still, its box 60 x 96 from (x, y), scaled. */
 function Hourglass({ x, y, s }: { x: number; y: number; s: number }) {

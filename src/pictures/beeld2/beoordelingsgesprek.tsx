@@ -1,18 +1,8 @@
+import { star } from '../gedeeld';
 import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
-
-/** A five-pointed star centred on (cx, cy), outer radius r. */
-function star(cx: number, cy: number, r: number) {
-  const p: string[] = [];
-  for (let i = 0; i < 10; i++) {
-    const a = (Math.PI / 5) * i - Math.PI / 2;
-    const k = i % 2 ? r * 0.46 : r;
-    p.push(`${(cx + Math.cos(a) * k).toFixed(1)} ${(cy + Math.sin(a) * k).toFixed(1)}`);
-  }
-  return `M${p.join('L')}Z`;
-}
 
 /** The score sheet Henk holds up: three stars (two yellow) and lines under them. */
 const SHEET = (

@@ -1,3 +1,4 @@
+import { Pin } from '../gedeeld';
 import { tachograaf } from '../echt/werkplaats';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
@@ -11,19 +12,6 @@ import { Kruin } from '../echt/groen';
  * main shapes: the black box in the dashboard with a card in it, the blue card itself, two lorry
  * fronts under a tree, the cab at night under the moon, and the winding road to a pin.
  */
-
-
-/** A map pin, its point at (x, y), `s` tall (the pin of "de locatie", ./group50.tsx). */
-function Pin({ x, y, s }: { x: number; y: number; s: number }) {
-  const d = 'M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z';
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s / 41}) translate(-60 -52)`}>
-      <path d={d} fill={PAL.redShade} transform="translate(1.5 2)" />
-      <path d={d} fill={PAL.red} />
-      <circle cx="60" cy="26" r="6" fill={PAL.white} />
-    </g>
-  );
-}
 
 /** A small lorry symbol (cab right, box left) as one flat shape in `color`, its wheels cut out in `bg`; 26 x 14 at (x, y). */
 function LorrySymbol({ x, y, k = 1, color, bg }: { x: number; y: number; k?: number; color: string; bg: string }) {

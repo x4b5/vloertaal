@@ -1,3 +1,4 @@
+import { Person } from './gedeeld';
 import { tafelkleed } from './echt/lijfdingen';
 import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
@@ -8,10 +9,7 @@ import { lichtbundel } from './echt/werkplaats';
 import { keuken } from './echt/plekken';
 import { snijden } from './echt/snijden';
 import { Capuchon } from './leven/vreemde';
-import type { JSX, ReactNode } from 'react';
-import type { CharacterId } from '../components/Characters';
-import { Kop } from './leven/kop';
-import type { Expr } from '../components/Faces';
+import type { JSX } from 'react';
 import { Arrow, CurveArrow, ExclaimMark, Tick } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
@@ -47,18 +45,6 @@ function BankCard({ x, y, w = 60, rot = 0 }: { x: number; y: number; w?: number;
       <path d="M44 9Q48 15 44 21M49 7Q54 15 49 23" fill="none" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".85" />
       <path d="M7 34H24M29 34H38" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
       <Shine d="M4 8Q4 4 8 4" width={2.4} opacity={0.6} />
-    </g>
-  );
-}
-
-/** A cast head on custom clothes (a bust like the kit's, but with `torso` drawn in the 120 x 134 bust box). */
-function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', flip = false }: {
-  who: CharacterId; torso: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; flip?: boolean;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {torso}
-      <Kop who={who} expr={expr} />
     </g>
   );
 }

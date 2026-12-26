@@ -1,3 +1,4 @@
+import { still } from './gedeeld';
 import { voordeurOpen } from './echt/bijmensen';
 import { kamerdeur } from './echt/vakdingen';
 import { Biljet } from './echt/biljet';
@@ -6,9 +7,9 @@ import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { Blad, Voorkant } from './zitten';
-import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
+import { type JSX } from 'react';
 import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';
@@ -25,15 +26,6 @@ import brandweer from './beveiliging/brandweer';
  * Where it fits they reuse the drawings of the app (the train, the ambulance, the door mat), so
  * the same thing looks the same everywhere.
  */
-
-/** The same drawing standing still: a moving part (Move) drawn where it ends, as a plain group. */
-function still(node: ReactNode): ReactNode {
-  if (Array.isArray(node)) return Children.map(node, still);
-  if (!isValidElement(node)) return node;
-  const el = node as ReactElement<{ children?: ReactNode }>;
-  if (el.type === Move) return <g>{still(el.props.children)}</g>;
-  return el.props.children === undefined ? el : cloneElement(el, undefined, still(el.props.children));
-}
 
 /**
  * Another word's drawing, moved and scaled, and standing still: its own movement belongs on its own

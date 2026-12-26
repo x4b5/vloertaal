@@ -1,22 +1,6 @@
+import { Scanner } from '../gedeeld';
 import type { JSX } from 'react';
-import { PAL, Shade } from '../kit';
 import { Bust } from '../bust';
-
-/** The handheld scanner of "de scanner" (group4), small: yellow body, dark front, a screen with two lines. */
-function Scanner({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <Shade color={PAL.yellowShade} opacity={1} at={[24, 30, 6, 30]}>
-        <rect x="0" y="0" width="24" height="34" rx="5" fill={PAL.yellow} />
-      </Shade>
-      <rect x="2.6" y="2.6" width="18.8" height="29" rx="3.6" fill={PAL.slate} />
-      <rect x="5" y="5.6" width="14" height="11" rx="1.4" fill={PAL.ice} />
-      <path d="M7.4 9.4H16M7.4 13H13.4" stroke={PAL.sky} strokeWidth="1.6" strokeLinecap="round" />
-      <rect x="8" y="20" width="8" height="4" rx="1" fill={PAL.yellow} />
-      <rect x="9" y="-3" width="6" height="4" rx="1" fill={PAL.red} />
-    </g>
-  );
-}
 
 export default {
   // "de begeleiding": the guidance (help from your guide) — Jada at work with the scanner, and Henk,

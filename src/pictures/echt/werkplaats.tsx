@@ -116,7 +116,7 @@ export const glazuurGlans = teken('glazuurglans', (p) => {
 export const berm = teken('berm', (p) => {
   p.v(blok(16, 16, 448, 448, 20), p.lin(0, 20, 0, 200, [0, '#a5d6f0'], [1, '#e8f5fb']), () => {
     p.p('M0 176C90 150 170 168 260 158C340 150 420 170 480 158V230H0Z', '#5f9457').p('M0 200H480V480H0Z', p.lin(0, 200, 0, 460, [0, '#8cc152'], [1, '#4c8f2f']));
-    p.p('M20 200H52L230 460H-120Z', '#4a545b').p('M20 200H52L230 460H60Z', '#5b666d').p('M48 200H51.500L222 460H196Z', '#ffffff');
+    p.p('M20 200H52L230 460H-120Z', '#4a545b').p('M20 200H52L230 460H60Z', '#5b666d').p('M48 200H51.5L222 460H196Z', '#ffffff');
     // Tufts of long grass, larger as they come nearer
     for (let i = 0; i < 150; i++) {
       const v = Math.sqrt(i / 150);
@@ -128,7 +128,7 @@ export const berm = teken('berm', (p) => {
     }
     const paal = (x: number, y: number, k: number) =>
       p.g(`translate(${x} ${y}) scale(${k})`, () => {
-        p.gloed(20, 0, 50, 9, '#17330c', 0.55).p('M-17 0L-15 -200C-14 -212 14 -222 17 -212L19 0Z', p.lin(-17, 0, 19, 0, [0, '#ffffff'], [0.6, '#eef2f4'], [1, '#aab6be'])).p('M-15.500 -178L17.800 -190V-140L-15.700 -128Z', '#1c2226').p('M-7 -168L9 -174V-150L-7 -144Z', '#ef6a2a');
+        p.gloed(20, 0, 50, 9, '#17330c', 0.55).p('M-17 0L-15 -200C-14 -212 14 -222 17 -212L19 0Z', p.lin(-17, 0, 19, 0, [0, '#ffffff'], [0.6, '#eef2f4'], [1, '#aab6be'])).p('M-15.5 -178L17.8 -190V-140L-15.7 -128Z', '#1c2226').p('M-7 -168L9 -174V-150L-7 -144Z', '#ef6a2a');
         p.l('M-20 2q-2 -16 -10 -28M-8 4q0 -18 -4 -30M6 4q2 -18 8 -30M18 2q2 -16 12 -26', '#3a7a24', 4);
       });
     paal(96, 214, 0.2);

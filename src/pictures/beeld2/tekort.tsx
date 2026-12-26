@@ -1,3 +1,4 @@
+import { NoCoin } from '../gedeeld';
 import type { JSX, ReactNode } from 'react';
 import { Hand, PAL, Shade, SKIN } from '../kit';
 import { Coin, EuroSign } from './lening';
@@ -29,16 +30,6 @@ export function Payslip({ x, y, s = 1, glow, glowTo = 88, under, children }: { x
       <rect x="34" y="84" width="52" height="12" rx="4" fill={PAL.lime} />
       <path d="M40 90H52M68 90H82" stroke={PAL.okShade} strokeWidth="3.4" strokeLinecap="round" />
       {children}
-    </g>
-  );
-}
-
-/** A coin that is not there: only its dashed outline and a faint euro sign (dashed = not (yet) there, docs/tekenstijl.md). */
-function NoCoin({ cx, cy, r, fill = 'none' }: { cx: number; cy: number; r: number; fill?: string }) {
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={fill} stroke={PAL.steel} strokeWidth={Math.max(2, r * 0.2)} strokeDasharray={`${(r * 0.42).toFixed(1)} ${(r * 0.36).toFixed(1)}`} strokeLinecap="round" />
-      <g opacity=".7"><EuroSign cx={cx} cy={cy} s={r * 0.44} color={PAL.steel} /></g>
     </g>
   );
 }

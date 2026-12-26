@@ -11,7 +11,7 @@ export default {
     <g>
       <Bust who="bram" x={60} y={128} scale={1.02} expr="neutral" />
       {/* The two elastic bands, over the cheek to the back of the head */}
-      <path d="M44 74Q39 66 36 61M44 80Q39 83 37.500 86" stroke={PAL.sky} strokeWidth="2.6" fill="none" />
+      <path d="M44 74Q39 66 36 61M44 80Q39 83 37.5 86" stroke={PAL.sky} strokeWidth="2.6" fill="none" />
       <g transform="translate(5 9) scale(.92)">{kapje()}</g>
     </g>
   ),

@@ -8,7 +8,7 @@ import { Pose } from '../poses';
 
 /** Where the carer's two hands hold the sheet's rolled near edge (y), and the hands' size. */
 const EDGE = 77;
-const HS = 0.58;
+const HS = 0.42;
 /** The wrist of a "grip" hand turned `turn` degrees, so the bar runs through its GRIP at (x, EDGE). */
 const wrist = (x: number, turn: number): Pt => {
   const a = (turn * Math.PI) / 180;
@@ -41,8 +41,8 @@ export default {
           {/* The blanket over his legs */}
           {beendeken()}
           {/* The carer's hands round the rolled edge (pose "rug": their backs towards us) */}
-          <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
-          <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={60} />
+          <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />
+          <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />
         </Move>
         <Arrow from={[96, 30]} to={[50, 30]} color={PAL.sky} width={7} head={12} />
       </g>

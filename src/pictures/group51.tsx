@@ -45,7 +45,7 @@ function Pin({ x, y, s }: { x: number; y: number; s: number }) {
       <path d={d} fill={PAL.redShade} transform="translate(1.5 2)" />
       <path d={d} fill={PAL.red} />
       <circle cx="60" cy="26" r="6" fill={PAL.white} />
-      <path d="M50 24A10.500 10.500 0 0 1 56 16.500" fill="none" stroke={PAL.redLight} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M50 24A10.5 10.5 0 0 1 56 16.5" fill="none" stroke={PAL.redLight} strokeWidth="2.4" strokeLinecap="round" />
     </g>
   );
 }

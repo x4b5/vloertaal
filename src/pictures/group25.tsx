@@ -1,3 +1,4 @@
+import { hoofdset } from './echt/tuin';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
@@ -711,11 +712,7 @@ export default {
     <g>
       <Ground cy={108} rx={46} ry={4} />
       <Bust who="amina" x={60} y={92} scale={0.66} expr="pleased" />
-      {/* The headset, close on the headscarf, the microphone at her mouth */}
-      <path d="M43.4 43Q42.6 18.6 60 18.6Q77.4 18.6 76.6 43" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" />
-      <rect x="40" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
-      <rect x="72.6" y="38" width="7.4" height="13" rx="3.4" fill={PAL.slateDark} />
-      <path d="M43.6 50Q45 57.6 54 57.4" fill="none" stroke={PAL.slateDark} strokeWidth="2.2" strokeLinecap="round" />
+      <g transform="translate(16.6 14.4) scale(.66 .56)">{hoofdset()}</g>
       {/* The laptop, seen from the back */}
       {/* A silver lid (a slate one was lost on the dark card), the gear in sky blue */}
       <Shade color={PAL.steel} opacity={1} at={[98, 92, 10, 26]}>

@@ -1,12 +1,9 @@
+import { hoofdset } from './echt/tuin';
 import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
-import { Slag } from './kitMeer';
 import { Blad, Voorkant } from './zitten';
 import { useId, type JSX, type ReactNode } from 'react';
-import type { CharacterId } from '../components/Characters';
-import { Kop } from './leven/kop';
-import type { Emotion, Expr } from '../components/Faces';
 import { Box, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
@@ -21,26 +18,6 @@ import { Bust } from './bust';
  */
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
-
-/** The bust outline of the kit (Bust), for people in their own clothes. */
-const BUST = 'M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z';
-
-/**
- * A cast head on clothes of the picture's own (`torso`, in the bust's 120 x 134 box), bottom
- * middle at (x, y); `over` is drawn over the head in the same box (a bandage, a headset).
- */
-function Person({ who, torso, over, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion }: {
-  who: CharacterId; torso: ReactNode; over?: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; emotion?: Emotion;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
-      {torso}
-      <Slag d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" />
-      <Kop who={who} expr={expr} emotion={emotion} gaze={[0, 0]} />
-      {over}
-    </g>
-  );
-}
 
 /** Draws `art` in the bust's own 120 x 134 box, placed like <Bust x y scale>. */
 function InBust({ x, y, scale, children }: { x: number; y: number; scale: number; children: ReactNode }) {
@@ -168,24 +145,14 @@ export default {
   // stripes and a round first-aid badge (green cross) on his chest
   "w.bhver": () => (
     <g>
-      <Person
-        who="henk"
-        x={60}
-        y={128}
-        scale={0.98}
-        expr="pleased"
-        torso={
-          <>
-            <path d={BUST} fill={PAL.blue} />
-            <path d="M33 134L34 108Q36 99 46 96L52 94L60 112L68 94L74 96Q84 99 86 108L87 134Z" fill={PAL.yellowLight} />
-            <path d="M34 118H86V125H34Z" fill={PAL.silver} />
-            <path d="M34 123.4H86V125H34Z" fill={PAL.silverShade} />
-            <path d="M46 96L52 94L60 112L68 94L74 96" fill="none" stroke={PAL.yellowShade} strokeWidth="2" strokeLinejoin="round" />
-            <circle cx="73" cy="109" r="9.5" fill={PAL.white} />
-            <path d={plus(73, 109, 6.5, 4)} fill={PAL.green} />
-          </>
-        }
-      />
+      <Bust who="henk" x={60} y={128} scale={0.94} expr="pleased" />
+      <InBust x={60} y={128} scale={0.94}>
+        <path d="M36 134L37 104Q40 97 46 95L60 122L74 95Q80 97 83 104L84 134Z" fill={PAL.yellow} />
+        <path d="M36.5 118.6H83.5V123.6H36.4Z" fill={PAL.silver} />
+        <path d="M46 95L60 122L74 95M60 122V134" fill="none" stroke={PAL.yellowShade} strokeWidth="1.6" strokeLinejoin="round" />
+        <circle cx="74.5" cy="108.6" r="6.6" fill={PAL.white} />
+        <path d={plus(74.5, 108.6, 4.6, 2.9)} fill={PAL.green} />
+      </InBust>
     </g>
   ),
 
@@ -214,29 +181,8 @@ export default {
   // a folder on the desk in front of her
   'w.intercedent': () => (
     <g>
-      <Person
-        who="amina"
-        x={58}
-        y={116}
-        scale={0.86}
-        expr="pleased"
-        torso={
-          <>
-            <path d={BUST} fill={PAL.purple} />
-            <path d="M50 92H70L60 112Z" fill={PAL.paper} />
-            <path d="M48 93L58 112L52 116L44 98ZM72 93L62 112L68 116L76 98Z" fill={PAL.purpleShade} />
-          </>
-        }
-        over={
-          <>
-            <path d="M37.4 52Q36 17 58.4 17Q81 17 79.4 52" fill="none" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-            <rect x="33" y="46" width="9" height="16" rx="4" fill={PAL.slateDark} />
-            <rect x="75.6" y="46" width="9" height="16" rx="4" fill={PAL.slateDark} />
-            <path d="M37 60Q38 71 51 71" fill="none" stroke={PAL.slate} strokeWidth="2.6" strokeLinecap="round" />
-            <circle cx="52" cy="71" r="2.6" fill={PAL.slateDark} />
-          </>
-        }
-      />
+      <Bust who="amina" x={58} y={104} scale={0.74} expr="pleased" />
+      <g transform="translate(9.7 18.7) scale(.74 .66)">{hoofdset()}</g>
       <Voorkant x0={11} x1={109} y={104} floor={117} />
       <Blad x0={6} x1={114} y={97} h={5.5} />
     </g>

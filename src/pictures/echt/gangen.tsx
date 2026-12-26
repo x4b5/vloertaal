@@ -29,10 +29,10 @@ const zijdeur = (p: Teken, m: typeof links, u0: number, u1: number, kleur: strin
 /** The hallway: two doors on each side, a window at the end, a runner on a wooden floor. */
 export const gang = teken('gang', (p) => {
   koker(p, '#e9e2d2', '#c99a62');
-  p.op(vloer, () => { for (let i = 1; i < 10; i++) p.l(`M${i / 10} 0V1`, '#7d5028', 1.6, { o: 0.5 }); for (const y of [0.06, 0.14, 0.26, 0.42, 0.66]) p.l(`M0 ${y}H1`, '#7d5028', 1.2, { o: 0.3 }); p.p('M0.33 0H0.67V1H0.33Z', '#8f3a30').l('M0.37 0V1M0.63 0V1', '#e8c98a', 4, { o: 0.8 }); });
+  p.op(vloer, () => { for (let i = 1; i < 10; i++) p.l(`M${i / 10} 0V1`, '#7d5028', 1.6, { o: 0.5 }); for (const y of [0.06, 0.14, 0.26, 0.42, 0.66]) p.l(`M0 ${y}H1`, '#7d5028', 1.2, { o: 0.3 }); p.p('M0.3 0H0.7V1H0.3Z', '#8f3a30').l('M0.4 0V1M0.6 0V1', '#e8c98a', 4, { o: 0.8 }); });
   p.p(blok(210, 172, 60, 74, 2), '#ffffff').p(blok(216, 178, 48, 62), p.lin(216, 178, 264, 240, [0, '#e4f4fb'], [1, '#8fc4de'])).l('M240 178V240M216 206H264', '#ffffff', 5).p(blok(204, 246, 72, 6, 1), '#aab5bc').p('M216 262H264L282 306H198Z', '#ffffff', { o: 0.16 });
   for (const [a, b] of [[0.12, 0.4], [0.58, 0.78]]) { zijdeur(p, links, a, b, '#2f74b5'); zijdeur(p, rechts, a, b, '#28639b'); }
-  p.op(links, () => p.p('M0.45 0.36H0.53V0.52H0.45Z', '#8a5a30').p('M0.46 0.375H0.52V0.505H0.46Z', '#cfe3c8'));
+  p.op(links, () => p.p('M0.5 0.4H0.5V0.5H0.5Z', '#8a5a30').p('M0.5 0.4H0.5V0.5H0.5Z', '#cfe3c8'));
 });
 
 const NOOD = '#138a55';
@@ -44,10 +44,10 @@ const nooduit = (p: Teken, x: number, y: number, s: number) => p.g(`translate(${
 /** The escape route: a green lane with white arrows on the floor of a corridor, up to the open exit under its sign. */
 export const vluchtweg = teken('vluchtweg', (p) => {
   koker(p, '#d9e0e3', '#8b98a1');
-  p.op(vloer, () => { p.p('M0.27 0H0.73V1H0.27Z', NOOD).l('M0.27 0V1M0.73 0V1', '#ffffff', 3.4, { o: 0.9 }); for (const [y, h] of [[0.62, 0.2], [0.33, 0.13], [0.15, 0.08], [0.05, 0.04]]) p.p(`M0.5 ${y}L0.66 ${y + h * 0.7}V${y + h * 1.12}L0.5 ${y + h * 0.42}L0.34 ${y + h * 1.12}V${y + h * 0.7}Z`, '#ffffff'); });
+  p.op(vloer, () => { p.p('M0.3 0H0.7V1H0.3Z', NOOD).l('M0.3 0V1M0.7 0V1', '#ffffff', 3.4, { o: 0.9 }); for (const [y, h] of [[0.62, 0.2], [0.33, 0.13], [0.15, 0.08], [0.05, 0.04]]) p.p(`M0.5 ${y}L0.66 ${y + h * 0.7}V${y + h * 1.12}L0.5 ${y + h * 0.42}L0.34 ${y + h * 1.12}V${y + h * 0.7}Z`, '#ffffff'); });
   p.p(blok(204, 184, 72, 122), '#59646c').p(blok(210, 190, 60, 116), p.lin(0, 190, 0, 306, [0, '#a8d8f0'], [0.62, '#e4f4fb'], [0.63, '#7fb35c'], [1, '#4d8a3a'])).p('M270 190L298 178V318L270 306Z', p.lin(270, 0, 298, 0, [0, '#c4ced4'], [1, '#77858f'])).p(blok(290, 246, 5, 16, 2), '#39434a');
   p.gloed(240, 162, 60, 28, '#4fe09a', 0.5); nooduit(p, 240, 162, 0.62);
-  p.op(links, () => p.p('M0.3 0.4H0.46V0.52H0.3Z', '#f3f5f6').p('M0.62 0.52H0.7V0.82H0.62Z', '#cf3228').p('M0.64 0.5H0.68V0.53H0.64Z', '#20282e'));
+  p.op(links, () => p.p('M0.3 0.4H0.5V0.5H0.3Z', '#f3f5f6').p('M0.6 0.5H0.7V0.8H0.6Z', '#cf3228').p('M0.6 0.5H0.7V0.5H0.6Z', '#20282e'));
   zijdeur(p, rechts, 0.24, 0.5, '#77858f');
 });
 
@@ -63,7 +63,7 @@ export const looppad = teken('looppad', (p) => {
     p.p('M100 420L120 380L150 400L140 432ZM280 300L300 296L306 320L288 322Z', '#2a7a4a', { o: 0.35 });
   });
   const m = plane([163, 238], [277, 238], [322, 404], [112, 404]);
-  p.op(m, () => { p.e(0.52, 0.1, 0.1, 0.085, '#ffffff'); p.l('M0.5 0.27L0.47 0.56', '#ffffff', 19).l('M0.47 0.56L0.6 0.72L0.64 0.95M0.47 0.56L0.38 0.76L0.24 0.92M0.5 0.27L0.66 0.4L0.76 0.38M0.49 0.27L0.34 0.38L0.31 0.52', '#ffffff', 12); });
+  p.op(m, () => { p.e(0.52, 0.1, 0.1, 0.085, '#ffffff'); p.l('M0.5 0.3L0.5 0.6', '#ffffff', 19).l('M0.5 0.6L0.6 0.7L0.6 0.9M0.5 0.6L0.4 0.8L0.2 0.9M0.5 0.3L0.7 0.4L0.8 0.4M0.5 0.3L0.3 0.4L0.3 0.5', '#ffffff', 12); });
   const paal = (x: number, y: number, s: number) => { p.e(x + 4 * s, y, 20 * s, 7 * s, '#39434a', { o: 0.35 }); p.p(blok(x - 9 * s, y - 118 * s, 18 * s, 118 * s, 3 * s), p.lin(x - 9 * s, 0, x + 9 * s, 0, [0, '#ffe08a'], [0.4, '#f2b632'], [1, '#a5740c'])); for (const k of [30, 66]) p.p(blok(x - 9 * s, y - k * s, 18 * s, 15 * s), '#20282e'); };
   for (const h of [0.86, 0.46]) { const q = (x: number, y: number, s: number, t: number) => `${x} ${(y - 118 * s * (h + t)).toFixed(1)}`; p.p(`M${q(292, 172, 0.42, 0.07)}L${q(408, 420, 1.12, 0.07)}L${q(408, 420, 1.12, -0.07)}L${q(292, 172, 0.42, -0.07)}Z`, p.lin(0, 100, 0, 380, [0, '#dba21c'], [1, '#ffd454'])); }
   paal(292, 172, 0.42); paal(336, 268, 0.7); paal(408, 420, 1.12);
@@ -137,7 +137,7 @@ export const mandjeVoor = teken('mandje-voor', (p) => {
 export const loodsgang = teken('loodsgang', (p) => {
   koker(p, '#c9d3d8', '#a3adb3');
   p.p(blok(206, 214, 68, 92), p.lin(0, 214, 0, 306, [0, '#dfe5e8'], [1, '#aab5bc'])); for (let i = 1; i < 6; i++) p.l(`M206 ${214 + i * 15}H274`, '#8b98a1', 1.4); p.l('M206 306V214H274V306', '#f2b632', 4);
-  p.op(vloer, () => p.p('M0.3 0H0.33V1H0.3ZM0.67 0H0.7V1H0.67Z', '#f2b632'));
+  p.op(vloer, () => p.p('M0.3 0H0.3V1H0.3ZM0.7 0H0.7V1H0.7Z', '#f2b632'));
   const doos = ['#d6a566', '#c08d50', '#e0b67c', '#b98247'];
   for (const [m, d] of [[links, 0], [rechts, -0.16]] as const) p.op(m, () => {
     p.p('M0 0.2H1V1H0Z', '#1b2126', { o: 0.72 });

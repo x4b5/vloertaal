@@ -1,21 +1,7 @@
+import { CallButton } from '../gedeeld';
 import { Telefoon } from '../echt/vast';
 import type { JSX } from 'react';
 import { PAL, r1 } from '../kit';
-
-/** The green call button with a white handset, centred on (cx, cy) (group11). */
-function CallButton({ cx, cy, r = 11, color = PAL.ok }: { cx: number; cy: number; r?: number; color?: string }) {
-  const s = r / 11;
-  return (
-    <g>
-      <circle cx={cx} cy={cy} r={r} fill={color} />
-      <g transform={`translate(${cx} ${cy}) scale(${s}) rotate(-45)`}>
-        <path d="M-6 -3Q0 3 6 -3" fill="none" stroke={PAL.white} strokeWidth="3" strokeLinecap="round" />
-        <rect x="-9" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(30 -6 -3)" />
-        <rect x="3.6" y="-6" width="5.4" height="6" rx="2" fill={PAL.white} transform="rotate(-30 6 -3)" />
-      </g>
-    </g>
-  );
-}
 
 /** The round "again" arrow of "overdoen" (beeld2/overdoen.tsx): most of a circle, clockwise. */
 function Again({ cx, cy, r, width = 4.4 }: { cx: number; cy: number; r: number; width?: number }) {

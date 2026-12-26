@@ -48,7 +48,7 @@ export default {
       <rect x="99" y="73" width="5" height="31" fill={PAL.slate} />
       <Shine d="M16 61H40" color={PAL.white} width={2.4} opacity={0.5} />
       {/* A keyboard on the desk */}
-      <path d="M40 65.400L41.500 60.400H78.500L80 65.400Z" fill={PAL.mist} />
+      <path d="M40 65.4L41.5 60.4H78.5L80 65.4Z" fill={PAL.mist} />
       {operator()}
     </g>
   ),

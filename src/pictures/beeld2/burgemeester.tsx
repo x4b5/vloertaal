@@ -1,5 +1,6 @@
-import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
-import { Ground, Move } from '../kit';
+import { still } from '../gedeeld';
+import { type JSX } from 'react';
+import { Ground } from '../kit';
 import { StrangerBust } from '../bust';
 import group10 from '../group10';
 
@@ -9,15 +10,6 @@ import group10 from '../group10';
  * on his own in the middle (the mayor), or a row of people at a long table (the council). No mayor's
  * chain: it is a symbol you must learn first (docs/tekenstijl.md "Geheugenplaatjes").
  */
-
-/** The same drawing standing still: a moving part (Move) drawn where it ends, as a plain group (as in groupBeeld.tsx). */
-function still(node: ReactNode): ReactNode {
-  if (Array.isArray(node)) return Children.map(node, still);
-  if (!isValidElement(node)) return node;
-  const el = node as ReactElement<{ children?: ReactNode }>;
-  if (el.type === Move) return <g>{still(el.props.children)}</g>;
-  return el.props.children === undefined ? el : cloneElement(el, undefined, still(el.props.children));
-}
 
 /** The town hall of "de gemeente", standing still (its flag does not blow), smaller and up at the back. */
 export function TownHall() {

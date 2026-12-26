@@ -12,7 +12,7 @@ function Bidder() {
     who: 'amina', x: 46, y: 83, lean: 4, tilt: 10, emotion: 'rest', near: [[19, 11.6], [-3, 13.4]], far: [[17, 11.6], [-5, 13.4]],
     hand: false, nearArm: [[7, -10.5], [20, -12.500]], farArm: [[10, -11.5], [26, -16.500]],
   });
-  const sok = 'M3 8.600C-3 8 -10 9.800 -16 12.400C-20 14 -20.600 17.400 -17 17.900C-10 18.600 -3 18.200 3 17.800Z';
+  const sok = 'M3 8.6C-3 8 -10 9.8 -16 12.4C-20 14 -20.6 17.4 -17 17.9C-10 18.6 -3 18.2 3 17.8Z';
   return (
     <PoseFrame x={46} y={83} s={1.36}>
       {p.farArm}
@@ -20,7 +20,7 @@ function Bidder() {
       <path d={sok} fill={PAL.steel} transform="translate(-3 -1.500)" />
       {p.farShin}
       <path d={sok} fill={PAL.silver} />
-      <path d="M-15.500 14.200C-13 13.400 -12 15.800 -13.500 17.600M-1 10.200Q-3 13.400 -1 17" fill="none" stroke={PAL.steel} strokeWidth=".9" />
+      <path d="M-15.5 14.2C-13 13.4 -12 15.8 -13.5 17.6M-1 10.2Q-3 13.4 -1 17" fill="none" stroke={PAL.steel} strokeWidth=".9" />
       {p.nearShin}
       {p.nearUpper}
       {p.body}

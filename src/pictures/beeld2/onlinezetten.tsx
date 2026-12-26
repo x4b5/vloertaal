@@ -1,21 +1,8 @@
+import { Photo } from '../gedeeld';
 import { Telefoon } from '../echt/vast';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL, Shade, Shine } from '../kit';
-
-/** The landscape photo of "de foto" (sun, hills) in a white print; (x, y) = top left. */
-function Photo({ x, y, w, h, rot = 0 }: { x: number; y: number; w: number; h: number; rot?: number }) {
-  const b = 3;
-  return (
-    <g transform={`rotate(${rot} ${x + w / 2} ${y + h / 2})`}>
-      <rect x={x + 1.5} y={y + 2.5} width={w} height={h} rx="2" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.white} />
-      <rect x={x + b} y={y + b} width={w - 2 * b} height={h - 2 * b} rx="1" fill={PAL.ice} />
-      <circle cx={x + w * 0.68} cy={y + h * 0.32} r={h * 0.13} fill={PAL.yellow} />
-      <path d={`M${x + b} ${y + h * 0.72}Q${x + w * 0.3} ${y + h * 0.42} ${x + w * 0.55} ${y + h * 0.66}Q${x + w * 0.75} ${y + h * 0.52} ${x + w - b} ${y + h * 0.64}V${y + h - b}H${x + b}Z`} fill={PAL.green} />
-    </g>
-  );
-}
 
 /** A globe (the internet): a sky-blue ball with its meridians and latitude lines. */
 function Globe({ cx, cy, r }: { cx: number; cy: number; r: number }) {

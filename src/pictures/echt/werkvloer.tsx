@@ -50,7 +50,7 @@ export const lopendeband = () => (
   <g>
     {band()}
     <Move kind="slow" {...langs(-90)}>{tweeDozen()}</Move>
-    <path d="M13 31L33 35.600M13 31L19 27M33 35.600L27.6 38.6" fill="none" />
+    <path d="M13 31L33 35.6M13 31L19 27M33 35.6L27.6 38.6" fill="none" />
   </g>
 );
 export const stilstaan = () => (

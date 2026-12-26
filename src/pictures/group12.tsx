@@ -120,7 +120,7 @@ export default {
   // "het briefje": the note — a small handwritten slip of paper held between the fingers.
   'w.briefje': () => (
     <g>
-      <Hand pose="pinch" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
+      <Hand pose="vel" x={59.7} y={102} rotate={-4} scale={0.92} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
       <g transform="rotate(-8 60 50)">
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.paperShade} transform="translate(2 4)" />
         <rect x={24} y={16} width={70} height={64} rx="3" fill={PAL.white} />
@@ -129,8 +129,8 @@ export default {
         <WaveScript x={32} y={40} w={36} color={PAL.navy} width={3.2} />
         <WaveScript x={32} y={58} w={44} color={PAL.navy} width={3.2} />
       </g>
-      {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "pinch") */}
-      <Hand pose="knijp" x={59.7} y={111} rotate={-4} scale={0.92} skin={SKIN.henk} />
+      {/* Held by its lower edge between thumb and index finger (hands of 5 December 2026, pose "vel") */}
+      <Hand pose="velduim" x={59.7} y={102} rotate={-4} scale={0.92} skin={SKIN.henk} />
     </g>
   ),
 

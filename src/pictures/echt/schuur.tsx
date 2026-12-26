@@ -153,7 +153,3 @@ export const TafelLeeg = teken('tafel-leeg', (p) => blad(p, false));
 /* ---- A truck that broke down ---- */
 
 export const pechTruck = teken('pechtruck', (p) => vrachtauto(p, '#2b6ca3'));
-export const rook = teken('motorrook', (p) => {
-  for (const [x, y, s] of [[392, 262, 26], [420, 226, 34], [386, 186, 42], [424, 142, 50], [380, 96, 56], [424, 52, 58]])
-    p.e(x, y, s, s, p.rad(x - s * 0.3, y - s * 0.35, s * 1.3, s * 1.3, [0, '#c9d0d4', 0.95], [0.6, '#8b979f', 0.9], [1, '#59656d', 0.55]));
-});

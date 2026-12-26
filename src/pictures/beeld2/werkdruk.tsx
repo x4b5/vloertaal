@@ -1,17 +1,8 @@
+import { Sweat } from '../gedeeld';
 import type { JSX } from 'react';
 import { Box, Motion, Ground, PAL } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
-
-/** A bead of sweat, its tip at (x, y). */
-function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 0Q6 9 6 13A6 6 0 0 1 -6 13Q-6 9 0 0Z" fill={PAL.ice} />
-      <path d="M-2.5 12.5A3 3 0 0 0 -1 15" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".8" />
-    </g>
-  );
-}
 
 export default {
   // "de werkdruk": the pressure of work (too much work in too little time) — a tower of boxes

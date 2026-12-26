@@ -93,7 +93,7 @@ export default {
       <path d="M27 26H93Q97 26 98 30L104 82Q104 87 100 87H20Q16 87 16 82L22 30Q23 26 27 26Z" fill={PAL.ice} />
       {/* The wiped arc (on the intro card it appears once the wiper has swept) */}
       <Move kind="show">
-        <path d="M17.500 53.500A46 46 0 0 1 87.700 59.600L59 79.100A11 11 0 0 0 42.200 78.200Z" fill="#e3f5ff" />
+        <path d="M17.5 53.5A46 46 0 0 1 87.7 59.6L59 79.1A11 11 0 0 0 42.2 78.2Z" fill="#e3f5ff" />
       </Move>
       {/* Rain on the rest of the glass */}
       <g fill={PAL.blue}>
@@ -106,7 +106,7 @@ export default {
       {/* Arm and blade: on the intro card they sweep across from the left around the pivot */}
       <Move kind="turn" turn={-80} at={[50, 86]}>
         <path d="M50 86L69 63.400" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-        <path d="M58.400 76L84.500 56.900" stroke={PAL.slateDark} strokeWidth="5.5" strokeLinecap="round" />
+        <path d="M58.4 76L84.5 56.9" stroke={PAL.slateDark} strokeWidth="5.5" strokeLinecap="round" />
       </Move>
       <circle cx="50" cy="86" r="5" fill={PAL.slateDark} />
       <Shine d="M24 34L22 48" opacity={0.6} width={3} />

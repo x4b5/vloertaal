@@ -75,7 +75,7 @@ export const sleutelbos = teken('sleutelbos', (p) => {
   sleutel(20, messing, null, 172);
   sleutel(-14, metaal, '#c2382c', 164);
   ring('M174 106A66 66 0 0 1 240 40');
-  ring('M196 156A66 66 0 0 0 250 171.300');
+  ring('M196 156A66 66 0 0 0 250 171.3');
 });
 
 /** The hacksaw: the bow of flat steel, the pistol grip, the thin blade between two pins and its wing nut. */

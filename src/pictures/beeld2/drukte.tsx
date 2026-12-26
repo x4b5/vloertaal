@@ -1,3 +1,4 @@
+import { Sweat } from '../gedeeld';
 import type { JSX } from 'react';
 import { Box, Ground, PAL } from '../kit';
 import { Bust } from '../bust';
@@ -11,16 +12,6 @@ function Pallet({ x, y, w }: { x: number; y: number; w: number }) {
       <rect x={x + w / 2 - 5} y={y + 5} width="10" height="6" rx="1" fill={PAL.woodShade} />
       <rect x={x + w - 12} y={y + 5} width="10" height="6" rx="1" fill={PAL.woodShade} />
       <rect x={x} y={y + 10} width={w} height="4" rx="1.4" fill={PAL.woodShade} />
-    </g>
-  );
-}
-
-/** A bead of sweat, its tip at (x, y). */
-function Sweat({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M0 0Q6 9 6 13A6 6 0 0 1 -6 13Q-6 9 0 0Z" fill={PAL.ice} />
-      <path d="M-2.5 12.5A3 3 0 0 0 -1 15" fill="none" stroke={PAL.white} strokeWidth="1.8" strokeLinecap="round" opacity=".8" />
     </g>
   );
 }

@@ -1,3 +1,4 @@
+import { Pin } from '../gedeeld';
 import { dock } from '../echt/vakdingen';
 import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
@@ -18,7 +19,6 @@ import { Wachtend } from '../echt/weg';
 
 const TINT = '#e3f5ff';
 
-
 /** A dock door in a wall: the blue sectional door with grooves and a row of small windows, `w` x `h` from (x, y). */
 function DockDoor({ x, y, w, h, windows = true }: { x: number; y: number; w: number; h: number; windows?: boolean }) {
   const n = 4;
@@ -32,18 +32,6 @@ function DockDoor({ x, y, w, h, windows = true }: { x: number; y: number; w: num
       {windows && Array.from({ length: 4 }, (_, i) => (
         <rect key={i} x={x + w * (0.08 + i * 0.235)} y={y + ph * 1.25} width={w * 0.16} height={ph * 0.5} rx="1" fill={PAL.ice} />
       ))}
-    </g>
-  );
-}
-
-/** The map pin of "de locatie" (group50), its point at (x, y), `s` tall. */
-function Pin({ x, y, s }: { x: number; y: number; s: number }) {
-  const d = 'M60 52C52 42 45 34 45 26A15 15 0 0 1 75 26C75 34 68 42 60 52Z';
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s / 41}) translate(-60 -52)`}>
-      <path d={d} fill={PAL.redShade} transform="translate(1.5 2)" />
-      <path d={d} fill={PAL.red} />
-      <circle cx="60" cy="26" r="6" fill={PAL.white} />
     </g>
   );
 }

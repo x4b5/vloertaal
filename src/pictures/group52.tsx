@@ -96,7 +96,7 @@ export default {
         {/* The fist round the handle from above (5 December 2026, pose "grip"): the bar shows on both sides */}
         <Hand pose="grip" x={50} y={17.2} rotate={180} scale={0.85} skin={SKIN.bram} sleeve={ORANGE} />
         <Shade color={PAL.skyShade} opacity={1} at={[78, 74, 12, 30]}>
-          <path d="M24 52H76L70 90Q69.500 94 65 94H35Q30.500 94 30 90Z" fill={PAL.sky} />
+          <path d="M24 52H76L70 90Q69.5 94 65 94H35Q30.5 94 30 90Z" fill={PAL.sky} />
         </Shade>
         <rect x="22" y="48" width="56" height="8" rx="1.6" fill={PAL.skyShade} />
         <Shine d="M33 62L36 86" width={3.4} opacity={0.5} />
@@ -251,7 +251,7 @@ export default {
       <Shade color={PAL.blueShade} opacity={1} at={[84, 70, 12, 20]}>
         <path d="M42 80Q42 60 62 60Q82 60 82 80Z" fill={PAL.blue} />
       </Shade>
-      <Shine d="M49 72Q51 66 58 64.500" width={3} opacity={0.6} />
+      <Shine d="M49 72Q51 66 58 64.5" width={3} opacity={0.6} />
       <Move kind="from" dy={-22}>
         {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={51} y={23.2} rotate={170} scale={0.84} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />

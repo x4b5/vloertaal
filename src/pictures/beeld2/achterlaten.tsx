@@ -1,17 +1,9 @@
-import { Children, cloneElement, isValidElement, type JSX, type ReactElement, type ReactNode } from 'react';
+import { still } from '../gedeeld';
+import { type JSX } from 'react';
 import { Arrow } from '../kitMeer';
-import { Ground, Move, PAL } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 import opgeruimd from '../past/opgeruimd';
-
-/** The same drawing standing still (as `Reuse` in groupBeeld.tsx): a Move drawn where it ends. */
-function still(node: ReactNode): ReactNode {
-  if (Array.isArray(node)) return Children.map(node, still);
-  if (!isValidElement(node)) return node;
-  const el = node as ReactElement<{ children?: ReactNode }>;
-  if (el.type === Move) return <g>{still(el.props.children)}</g>;
-  return el.props.children === undefined ? el : cloneElement(el, undefined, still(el.props.children));
-}
 
 export default {
   // "achterlaten": to leave behind (how you leave your place) — Bram goes home with his bag (the

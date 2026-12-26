@@ -69,7 +69,7 @@ export default {
         <Bust who="bram" x={35} y={105} scale={0.6} bold expr="pleased" />
         <Bench x={4} y={98} w={62} to={116} />
         {/* The box he packs, and his hands on it */}
-        <path d="M20 84L22.500 79.500H47.500L50 84Z" fill={PAL.cardShade} />
+        <path d="M20 84L22.5 79.5H47.5L50 84Z" fill={PAL.cardShade} />
         <path d="M20 84L14 79H29L33 84ZM50 84L56 79H42L38 84Z" fill={PAL.cardLight} />
         <Shade color={PAL.cardShade} opacity={1} at={[54, 94, 9, 20]}>
           <rect x="19" y="83" width="32" height="15" rx="1" fill={PAL.card} />

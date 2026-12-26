@@ -171,7 +171,7 @@ const lasklemHuis = teken('lasklem', (p) => {
 });
 /** A lever, folded down over the top at x. */
 const lasklemHendel = (x: number) => teken(`lasklem-${x}`, (p) => {
-  p.op(plane([x - 54, 166], [x + 44, 166], [x + 116, 100], [x + 18, 100]), () => p.p('M0.02 0.02H0.98V0.98H0.02Z', '#8a3507', { o: 0.6 }));
+  p.op(plane([x - 54, 166], [x + 44, 166], [x + 116, 100], [x + 18, 100]), () => p.p('M0 0H1V1H0Z', '#8a3507', { o: 0.6 }));
   p.p(`M${x - 54} 160H${x + 44}V178H${x - 54}Z`, verf(p, 0, 156, 0, 182, '#e8711b')).p(`M${x + 44} 160L${x + 112} 96V112L${x + 44} 178Z`, '#9a4208').p(`M${x - 54} 160L${x + 16} 96H${x + 112}L${x + 44} 160Z`, p.lin(x - 54, 160, x + 112, 96, [0, '#f7a05a'], [0.5, '#f0822c'], [1, '#d5651d']));
   for (let k = 0; k < 4; k++) p.l(`M${x - 34 + k * 9} ${152 - k * 8.4}H${x + 42 + k * 9}`, '#b34a0c', 3.4, { o: 0.75 }).l(`M${x - 34 + k * 9} ${149 - k * 8.4}H${x + 42 + k * 9}`, '#ffd0a6', 2, { o: 0.8 });
 });
@@ -195,7 +195,7 @@ export const zolder = teken('zolder', (p) => {
   for (const m of [L, R]) p.op(m, () => { for (let i = 1; i < 9; i++) p.l(`M0 ${i / 9}H1`, '#7d4a22', 2, { o: 0.45 }); });
   p.op(L, () => { for (const u of [0, 0.42, 0.74]) p.p(`M${u} 0H${u + 0.1}V1H${u}Z`, '#8a5427').p(`M${u} 0H${u + 0.06}V1H${u}Z`, '#e0ac74'); });
   p.op(R, () => {
-    p.p('M0.2 0.36H0.84V0.62H0.2Z', '#f7f3ea').p('M0.24 0.385H0.8V0.595H0.24Z', p.lin(0.2, 0.36, 0.84, 0.62, [0, '#cfeefb'], [1, '#6fb9e0'])).p('M0.4 0.385H0.52L0.44 0.595H0.32Z', '#ffffff', { o: 0.6 });
+    p.p('M0.2 0.4H0.8V0.6H0.2Z', '#f7f3ea').p('M0.2 0.4H0.8V0.6H0.2Z', p.lin(0.2, 0.36, 0.84, 0.62, [0, '#cfeefb'], [1, '#6fb9e0'])).p('M0.4 0.4H0.5L0.4 0.6H0.3Z', '#ffffff', { o: 0.6 });
     for (const u of [0.02, 0.9]) p.p(`M${u} 0H${u + 0.1}V1H${u}Z`, '#6f3f1a').p(`M${u + 0.03} 0H${u + 0.1}V1H${u + 0.03}Z`, '#b87b43');
   });
   // Light from the window on the floor, the collar beam

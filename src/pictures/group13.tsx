@@ -1,12 +1,10 @@
+import { Person } from './gedeeld';
 import { Biljet } from './echt/biljet';
 import { alcohol } from './echt/hapje';
 import { Munt, Zon, MuntStapel } from './echt/vast';
 import { aktetas } from './echt/stoffen';
 import { kliniek } from './echt/gebouwen';
 import { useId, type JSX, type ReactNode } from 'react';
-import type { CharacterId } from '../components/Characters';
-import { Kop } from './leven/kop';
-import type { Expr } from '../components/Faces';
 import { Dots } from './kitMeer';
 import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
@@ -36,7 +34,6 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
   );
 }
 
-
 /** A euro banknote, top-left (x, y), rotated `rot` degrees about its centre. */
 function Note({ x, y, w = 60, h = 32, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
   return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
@@ -54,18 +51,6 @@ function Envelope({ x, y, w, h, fill = PAL.white, shade = PAL.paperShade, depth 
       </Shade>
       <path d={`M${x + 3} ${y + 3}L${x + w / 2} ${y + h * 0.56}L${x + w - 3} ${y + 3}`} fill="none" stroke={shade} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
       {children}
-    </g>
-  );
-}
-
-/** A cast head on custom clothes, in the kit's 120 x 134 bust box. */
-function Person({ who, torso, x = 60, y = 110, scale = 0.7, expr = 'neutral', flip = false }: {
-  who: CharacterId; torso: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; flip?: boolean;
-}) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      {torso}
-      <Kop who={who} expr={expr} />
     </g>
   );
 }
