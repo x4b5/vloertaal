@@ -234,7 +234,7 @@ export default {
   ),
   'w.nieuw': () => (
     <g>
-      <Ground cy={104} rx={36} />
+      <Ground cy={91} rx={38} />
       <HardHat x={56} y={83.2} s={0.8} />
       {/* Tag on a string */}
       <path d="M86 86Q96 88 98 76" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />

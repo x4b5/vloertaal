@@ -1,9 +1,10 @@
+import { blikje, winkelstelling, winkelstellingGat } from './echt/eenentwintigste';
 import { Clock } from './kitMeer';
 import { Munt } from './echt/vast';
 import { kassa } from './echt/alledag';
-import type { JSX, ReactNode } from 'react';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust } from './bust';
+import type { JSX } from 'react';
+import { Move, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Figure } from './bust';
 
 /**
  * Word pictures, group 15 (keyed by word id): "In the shop" and "Time, money and measures"
@@ -34,99 +35,23 @@ function TimeSpan({ part }: { part: number }) {
     : <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 ${part > 0.5 ? 1 : 0} 1 ${ex} ${ey}Z`} fill={PAL.orange} />;
   // The arrow round the rim: from just after 12 to the end of the stretch (a full hour stops short of 12).
   const ar = r + 11;
-  const end = part >= 1 ? 0.93 : part;
+  const end = part >= 1 ? 0.9 : part;
   const [sx, sy] = at(cx, cy, ar, 0.02);
   const [tx, ty] = at(cx, cy, ar, end - 0.035);
   const [hx, hy] = at(cx, cy, ar, end);
   const tang = end * 2 * Math.PI; // direction of travel (clockwise), relative to "right"
   const ux = Math.cos(tang);
   const uy = Math.sin(tang);
-  const head = 7;
-  const tip: [number, number] = [r1(hx + ux * head * 0.6), r1(hy + uy * head * 0.6)];
-  const back: [number, number] = [hx - ux * head * 0.8, hy - uy * head * 0.8];
-  const l: [number, number] = [r1(back[0] - uy * head), r1(back[1] + ux * head)];
-  const rr: [number, number] = [r1(back[0] + uy * head), r1(back[1] - ux * head)];
+  const head = 7.4;
+  const tip: [number, number] = [r1(hx + ux * head * 1.9), r1(hy + uy * head * 1.9)];
+  const back: [number, number] = [hx - ux * head * 0.6, hy - uy * head * 0.6];
+  const l: [number, number] = [r1(back[0] - uy * head * 0.72), r1(back[1] + ux * head * 0.72)];
+  const rr: [number, number] = [r1(back[0] + uy * head * 0.72), r1(back[1] - ux * head * 0.72)];
   return (
     <g>
       <path d={`M${sx} ${sy}A${ar} ${ar} 0 ${end > 0.5 ? 1 : 0} 1 ${tx} ${ty}`} fill="none" stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />
       <polygon points={`${tip.join(' ')} ${l.join(' ')} ${rr.join(' ')}`} fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.5" strokeLinejoin="round" />
       <Clock cx={cx} cy={cy} r={r} hour={part >= 1 ? 1 : 12} minute={part >= 1 ? 0 : part * 60} face={<g opacity=".6">{sector}</g>} />
-    </g>
-  );
-}
-
-/** A shelf board with its price strip, products standing on it (front at y). */
-function Board({ x, y, w, children }: { x: number; y: number; w: number; children?: ReactNode }) {
-  return (
-    <g>
-      {children}
-      <rect x={x} y={y} width={w} height="7" rx="1.5" fill={PAL.paperShade} />
-      <rect x={x} y={y} width={w} height="4.5" rx="1.5" fill={PAL.white} />
-      <rect x={r1(x + w * 0.2)} y={y + 1} width="7" height="5" rx="1" fill={PAL.yellow} />
-      <rect x={r1(x + w * 0.66)} y={y + 1} width="7" height="5" rx="1" fill={PAL.yellow} />
-    </g>
-  );
-}
-
-/** A tin can standing with its bottom at y. */
-function Can({ x, y, w = 11, h = 15, color, shade }: { x: number; y: number; w?: number; h?: number; color: string; shade: string }) {
-  return (
-    <g>
-      <rect x={x} y={y - h} width={w} height={h} rx="2" fill={color} />
-      <rect x={x + w * 0.62} y={y - h} width={w * 0.38} height={h} rx="1.5" fill={shade} />
-      <rect x={x} y={y - h * 0.68} width={w} height={h * 0.34} fill={PAL.white} opacity=".85" />
-      <rect x={x - 0.5} y={y - h - 1} width={w + 1} height="2.4" rx="1" fill={PAL.mist} />
-    </g>
-  );
-}
-
-/** A cereal-style box standing with its bottom at y. */
-function Pack({ x, y, w = 13, h = 19, color, shade }: { x: number; y: number; w?: number; h?: number; color: string; shade: string }) {
-  return (
-    <g>
-      <rect x={x} y={y - h} width={w} height={h} rx="1.5" fill={color} />
-      <rect x={x + w * 0.66} y={y - h} width={w * 0.34} height={h} rx="1" fill={shade} />
-      <circle cx={x + w * 0.38} cy={y - h * 0.58} r={w * 0.22} fill={PAL.yellowLight} />
-    </g>
-  );
-}
-
-/** A bottle standing with its bottom at y. */
-function Bottle({ x, y, color, shade }: { x: number; y: number; color: string; shade: string }) {
-  return (
-    <g>
-      <path d={`M${x + 3} ${y - 22}h4v4q4 2 4 7v11h-12v-11q0 -5 4 -7z`} fill={color} />
-      <path d={`M${x + 7} ${y - 18}q4 2 4 7v11h-4z`} fill={shade} />
-      <rect x={x + 2.5} y={y - 25} width="5" height="4" rx="1" fill={PAL.red} />
-    </g>
-  );
-}
-
-/** The shop shelf: a grey gondola with three boards of products and price strips. */
-function ShopShelf({ x, y, w, h, full = true }: { x: number; y: number; w: number; h: number; full?: boolean }) {
-  const b1 = y + h * 0.3;
-  const b2 = y + h * 0.62;
-  const b3 = y + h * 0.94;
-  const step = (w - 8) / 4;
-  const row = (by: number, kind: number, n = 4) => Array.from({ length: n }, (_, i) => {
-    const px = x + 5 + i * step;
-    const k = (kind + i) % 3;
-    return k === 0
-      ? <Can key={i} x={px} y={by} color={PAL.red} shade={PAL.redShade} />
-      : k === 1
-        ? <Pack key={i} x={px} y={by} color={PAL.blue} shade={PAL.blueShade} />
-        : <Bottle key={i} x={px} y={by} color={PAL.green} shade={PAL.greenShade} />;
-  });
-  return (
-    <g>
-      {/* Back panel and uprights */}
-      <rect x={x} y={y - 6} width={w} height={h + 8} rx="3" fill={PAL.mist} />
-      <rect x={x + w - 10} y={y - 6} width="10" height={h + 8} rx="3" fill={PAL.line} opacity=".55" />
-      <rect x={x - 3} y={y - 8} width="5" height={h + 12} rx="2" fill={PAL.slate} />
-      <rect x={x + w - 2} y={y - 8} width="5" height={h + 12} rx="2" fill={PAL.slateDark} />
-      <Board x={x} y={b1} w={w}>{row(b1, 0)}</Board>
-      <Board x={x} y={b2} w={w}>{row(b2, 1, full ? 4 : 2)}</Board>
-      <Board x={x} y={b3} w={w}>{row(b3, 2)}</Board>
     </g>
   );
 }
@@ -163,24 +88,17 @@ export default {
   ),
 
   // "het schap": the shelf in a shop — a shop gondola with tins, boxes and bottles, price strips.
-  'w.schap': () => (
-    <g>
-      <Ground cx={60} cy={108} rx={46} ry={4} />
-      <ShopShelf x={16} y={18} w={88} h={88} />
-    </g>
-  ),
+  'w.schap': () => winkelstelling(),
 
   // "vakken vullen": to stock the shelves — Jada puts a tin on a half-empty shop shelf.
   // On the intro card: her hand brings the tin from her side up to the gap on the shelf.
   'w.vakkenvullen': () => (
     <g>
-      <Ground cx={78} cy={108} rx={32} ry={4} />
-      <ShopShelf x={58} y={16} w={50} h={90} full={false} />
-      {/* The tin held up to the gap on the middle board, her fingers round its lower half (the hold
-          pose); her arm from the shoulder brings it up (6 December 2026) */}
-      <Bust who="jada" x={37.1} y={128} scale={0.6} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 70, y: 104, rotate: 0, scale: 0.62, elbow: [72, 126], move: { kind: 'turn', turn: -30 }, hold: (
-        <Can x={63} y={88} w={14} h={19} color={PAL.red} shade={PAL.redShade} />
-      ) }]} />
+      {winkelstellingGat()}
+      <Move kind="from" dx={-14}>
+        <g transform="translate(62.5 55)">{blikje()}</g>
+        <Figure who="jada" x={34} y={107} s={1.02} step={0.35} expr="pleased" gaze={[1, 0.1]} near={[[12, -55], [22, -57]]} far={[[14, -60], [24, -58]]} />
+      </Move>
     </g>
   ),
 

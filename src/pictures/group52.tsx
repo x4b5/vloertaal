@@ -314,11 +314,10 @@ export default {
   'w.trekken': () => (
     <g>
       <Move kind="slow" dx={24}>
-      {bolderkar()}
-      {/* The fist round the handle (5 December 2026, pose "grip"), the thumb over it */}
-      <Hand pose="grip" x={24.5} y={70} rotate={90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
+        <g transform="translate(37 40) scale(.66)">{bolderkar()}</g>
+        <Figure who="amina" x={29} y={106} s={0.98} step={0.9} left expr="neutral" gaze={[1, 0]} near={[[-8, -50], [-18, -43]]} far={[[6, -54], [9, -42]]} />
       </Move>
-      <Arrow from={[84, 26]} to={[16, 26]} color={PAL.sky} />
+      <Arrow from={[92, 20]} to={[48, 20]} color={PAL.sky} />
     </g>
   ),
 

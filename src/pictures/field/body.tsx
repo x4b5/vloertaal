@@ -1,5 +1,7 @@
 import { kniestuk } from '../echt/signaal';
 import type { JSX } from 'react';
+import { Figure } from '../bust';
+import { bezem } from '../echt/dagelijks';
 import { CurveArrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
 import { Pose } from '../poses';
@@ -10,8 +12,8 @@ import { FruitBox } from './season';
  * style B). The six words appear side by side in a choice, so each has its own main shape: Amina
  * upright on both knees (knielen), a pair of knee pads (de kniebeschermers), Jada low on her flat
  * feet with her knees up (hurken), a palm with a blister (de blaar), Bram standing with his arms
- * up over his head (uitrekken), and a fruit box and a basket with two arrows going round between
- * them (afwisselen). Kneeling is not "onder de knie" (Bram on one knee with a tile and a tick),
+ * up over his head (uitrekken), and Amina twice, with a box and with a broom, two arrows going round
+ * between them (afwisselen). Kneeling is not "onder de knie" (Bram on one knee with a tile and a tick),
  * squatting not "bukken" (Amina reaching to a low plant, an arrow down).
  */
 
@@ -79,23 +81,20 @@ export default {
     </g>
   ),
 
-  // "afwisselen": to take turns, to change from one task to another — a fruit box of strawberries
-  // and a wicker picking basket, and two curved arrows going round between them: from the one job
-  // to the other, and back.
+  // "afwisselen": to change from one task to another — Amina carries a box of strawberries, then she
+  // sweeps, and two curved arrows go round between the two jobs.
   'w.afwisselen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={89} rx={54} ry={3.4} />
-      <FruitBox x={8} y={60} w={38} h={28} />
-      {/* The basket: a handle, a woven body narrowing to the foot */}
-      <path d="M78 60Q78 42 94 42Q110 42 110 60" fill="none" stroke={PAL.woodShade} strokeWidth="4" />
-      <Shade color={PAL.woodShade} opacity={1} at={[112, 74, 8, 18]}>
-        <path d="M74 60H114L110 86Q109.6 88 107.6 88H80.4Q78.4 88 78 86Z" fill={PAL.wood} />
-      </Shade>
-      <path d="M75.4 67H112.6M76.4 74H111.6M77.4 81H110.6" stroke={PAL.woodShade} strokeWidth="1.6" />
-      <rect x="72" y="57" width="44" height="5" rx="1.6" fill={PAL.woodShade} />
-      {/* Round and round: over the top to the basket, under the bottom back to the box */}
-      <CurveArrow from={[22, 40]} to={[72, 32]} bend={14} color={PAL.sky} width={6} head={11} />
-      <CurveArrow from={[96, 98]} to={[30, 98]} bend={12} color={PAL.sky} width={6} head={11} />
+      <Ground cx={29} cy={100} rx={26} ry={3} />
+      <Ground cx={92} cy={100} rx={26} ry={3} />
+      <Figure who="amina" x={17} y={100} s={0.7} step={0.7} expr="pleased" near={[[8, -52], [17, -50]]} far={[[10, -54], [19, -52]]} />
+      <g transform="translate(25 44) scale(.62)"><FruitBox x={0} y={10} w={30} h={24} /></g>
+      <path d="M102.6 75L92 45" fill="none" stroke={PAL.woodShade} strokeWidth="2" />
+      <path d="M102.3 75L91.7 45" fill="none" stroke={PAL.wood} strokeWidth="1" />
+      <g transform="translate(122.4 71) scale(-.26 .26)">{bezem()}</g>
+      <Figure who="amina" x={78} y={100} s={0.7} step={0.4} expr="pleased" gaze={[1, 0.6]} near={[[9, -51], [19.6, -60]]} far={[[14, -52], [25.4, -48]]} />
+      <CurveArrow from={[34, 24]} to={[82, 22]} bend={13} color={PAL.sky} width={5} head={10} />
+      <CurveArrow from={[84, 107]} to={[36, 107]} bend={8} color={PAL.sky} width={5} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

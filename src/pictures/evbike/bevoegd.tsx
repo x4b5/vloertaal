@@ -2,33 +2,29 @@ import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
-import { Glove } from '../gear';
+import { schakelkast } from '../echt/figspul2';
 import { Bolt } from './parts';
 
 export default {
   // "bevoegd": authorised — Henk, in his work jacket, holds up his certificate card (a white card with a
-  // yellow lightning bolt and a green tick: trained for high-voltage work) and in his other hand one of
-  // the red insulating gloves.
+  // yellow lightning bolt and a green tick: trained for high-voltage work); the open switch cabinet is behind him.
   'w.bevoegd': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(-2 4) scale(.82)">{schakelkast()}</g>
       <Bust
-        who="henk" x={52} y={126} scale={0.64} expr="pleased"
+        who="henk" x={70} y={126} scale={0.64} expr="pleased"
         reach={[
           {
-            side: 'r', pose: 'vel', x: 76, y: 82, rotate: 6, scale: 0.6, elbow: [94, 112],
+            side: 'r', pose: 'vel', x: 97, y: 84, rotate: 6, scale: 0.6, elbow: [111, 114],
             hold: (
               <g>
-                <rect x="62" y="38" width="40" height="30" rx="2" fill={PAL.paperShade} transform="translate(1.6 2)" />
-                <rect x="62" y="38" width="40" height="30" rx="2" fill={PAL.white} />
-                <path d="M62 40Q62 38 64 38H100Q102 38 102 40V45H62Z" fill={PAL.blue} />
-                <Bolt x={74} y={56} s={17} />
-                <Tick x={91} y={56} r={7.4} color={PAL.ok} shade={PAL.okShade} />
+                <rect x="77" y="42" width="40" height="30" rx="2" fill={PAL.paperShade} transform="translate(1.6 2)" />
+                <rect x="77" y="42" width="40" height="30" rx="2" fill={PAL.white} />
+                <path d="M77 44Q77 42 79 42H115Q117 42 117 44V49H77Z" fill={PAL.blue} />
+                <Bolt x={88} y={60} s={17} />
+                <Tick x={105} y={60} r={7.4} color={PAL.ok} shade={PAL.okShade} />
               </g>
             ),
-          },
-          {
-            side: 'l', pose: 'hold', x: 24, y: 92, rotate: -6, scale: 0.6, mirror: true, elbow: [12, 116],
-            hold: <Glove x={25} y={70} s={0.44} rotate={-6} kind="rubber" />,
           },
         ]}
       />

@@ -28,8 +28,6 @@ export const zwaailamp = teken('zwaailamp', (p) => {
   p.e(240, 378, 124, 14, '#5a3f05', { o: 0.4 });
   zwaai(p, 240, 378, 176, 262, '#f08a1c');
 });
-/** The small red signal lamp on its foot. */
-export const seinlamp = teken('seinlamp', (p) => { p.grond(240, 412, 130, 16); zwaai(p, 240, 408, 164, 244, '#d8322a'); });
 /** The amber lamp on top of a machine: housing with a screen, a green and a red button. */
 export const machinelamp = teken('machinelamp', (p) => {
   p.p('M40 332L92 296H436L444 304V432L432 440H40Z', '#2d373e');

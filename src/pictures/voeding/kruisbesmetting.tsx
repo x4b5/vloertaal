@@ -1,15 +1,11 @@
 import { snijplankKip } from '../echt/vijftiende';
 import type { JSX } from 'react';
+import { ziektekiem } from '../echt/eenentwintigste';
 import { CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
 
-/** A germ: a small red dot with a darker edge. */
-const germ = (x: number, y: number, r = 3) => (
-  <g key={`${x}-${y}`}>
-    <circle cx={x} cy={y} r={r + 0.8} fill={PAL.redShade} />
-    <circle cx={x} cy={y} r={r} fill={PAL.red} />
-  </g>
-);
+/** A germ, seen much too large: `r` is its size. */
+const germ = (x: number, y: number, r = 3) => <g key={`${x}-${y}`} transform={`translate(${x} ${y}) scale(${(r * 0.42).toFixed(2)})`}>{ziektekiem()}</g>;
 
 export default {
   // "de kruisbesmetting": the cross-contamination (germs going from raw food into food where they should not
