@@ -321,7 +321,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Bucket x={38} y={104} s={1} />
       <g transform="translate(-29 -35) scale(1.3)">
         {/* Her fingers pinch her nose shut (the kit's pinching hand), the elbow down and out (6 December 2026) */}
-        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'side', x: 103, y: 100.500, rotate: -62, scale: 0.42, elbow: [109, 121] }]} />
+        <Bust who="amina" x={88} y={124} scale={0.5} expr="disappointed" squint reach={[{ side: 'r', pose: 'side', x: 101, y: 98, rotate: -78, scale: 0.46, elbow: [109, 119] }]} />
       </g>
     </g>
   ),
@@ -352,6 +352,7 @@ const pictures: Record<string, () => JSX.Element> = {
       {dompelkraan()}
       {gootsteen()}
       {/* The wet cloth, held by one corner, hanging in the stream */}
+      <g transform="translate(0 -9)">
       <Move kind="from" dx={16}>
       <Move kind="then" dx={-16}>
       {natDoek()}
@@ -359,13 +360,14 @@ const pictures: Record<string, () => JSX.Element> = {
       <Hand pose="pinch" x={104.8} y={46.2} rotate={-90} scale={0.75} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
       </Move>
       </Move>
+      </g>
       {/* Drips */}
       <Move kind="show">
-        <g fill={PAL.ice}>
+        <g fill={PAL.ice} transform="translate(0 -13)">
           <path d="M52 88Q55 92 55 94A3 3 0 0 1 49 94Q49 92 52 88Z" />
           <path d="M62 90Q65 94 65 96A3 3 0 0 1 59 96Q59 94 62 90Z" />
         </g>
-        <Motion x={56} y={84} dir={-90} spread={140} n={3} len={5} gap={22} color={PAL.sky} width={3} />
+        <Motion x={56} y={82} dir={-90} spread={140} n={3} len={5} gap={22} color={PAL.sky} width={3} />
       </Move>
     </g>
   ),
@@ -511,7 +513,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="from" dx={14}>
         <Move kind="then" dx={-14}>
           {/* The right hand, palm up, from the right */}
-          <Hand pose="side" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+          <Hand pose="palm" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
         </Move>
       </Move>
       {/* Foam between the hands */}

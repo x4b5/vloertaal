@@ -3,7 +3,7 @@ import { Blad, Voorkant } from './zitten';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { CurveArrow, Dots } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Move, PAL } from './kit';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
 import { Bubble } from './kitMeer';
 
 /**
@@ -57,9 +57,11 @@ export default {
       {/* The roll of tape at the back end of the strip: on the intro card it rolls over the box
           along the strip to here (taping it shut) */}
       <Move kind="from" dx={-30} dy={8} once>
+        <Hand pose="pinch" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
         <circle cx="68" cy="42" r="12" fill="#f6dcae" />
         <circle cx="68" cy="42" r="11" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
         <circle cx="68" cy="42" r="5" fill={PAL.cardDark} />
+        <Hand pose="knijp" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} />
       </Move>
       <CurveArrow from={[22, 40]} to={[52, 20]} bend={-8} color={PAL.green} width={6} head={11} />
     </g>

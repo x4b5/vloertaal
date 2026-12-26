@@ -84,9 +84,9 @@ function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
         <g>
           {/* Both forearms out from the elbows, the open hands palm up beside the shoulders */}
           {fore([27, 134], [18, 108], 13)}
-          <Hand pose="side" x={18} y={108} rotate={-60} scale={0.64} skin={skin} />
+          <Hand pose="palm" x={18} y={108} rotate={-60} scale={0.64} skin={skin} />
           {fore([93, 134], [102, 108], 13)}
-          <Hand pose="side" x={102} y={108} rotate={60} scale={0.64} skin={skin} mirror />
+          <Hand pose="palm" x={102} y={108} rotate={60} scale={0.64} skin={skin} mirror />
         </g>
       );
     // An arm from the shoulder, like a Reach (see BustBody)

@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { Hand, Move, PAL, SKIN } from '../kit';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint, type Teken } from './teken';
 
@@ -355,6 +355,8 @@ export const hogedrukspuit = () => (
     {spuitMachine()}
     <Move kind="grow" grow={0.15}>{spuitStraal()}</Move>
     {spuitLans()}
+    {/* The user's hand round the grip */}
+    <Hand pose="fist" x={27} y={39} rotate={72} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
   </g>
 );
 

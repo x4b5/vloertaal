@@ -29,8 +29,7 @@ export default {
       <path d="M14.6 54L15.4 66" stroke={PAL.white} strokeWidth="1.8" opacity=".9" />
       </g>
       <g transform="translate(18.600 21.500) scale(.68)">
-      {/* The hand under the plate, from the right */}
-      <Hand pose="side" x={116} y={48} rotate={-90} scale={0.8} arm={70} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="pinch" x={107} y={59} rotate={-84} scale={0.86} arm={80} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
       {/* The plate, coming down: its rim and well */}
       <ellipse cx="58" cy="47" rx="27" ry="7.4" fill={PAL.steel} />
       <Shade color={PAL.mist} opacity={1} at={[86, 42, 14, 12]}>
@@ -39,6 +38,8 @@ export default {
       <ellipse cx="58" cy="45.4" rx="22" ry="5.6" fill="none" stroke={PAL.blueLight} strokeWidth="1.8" />
       <ellipse cx="58" cy="45.6" rx="14" ry="3.4" fill={PAL.paperShade} />
       <Shine d="M36 43Q40 40.4 47 39.6" width={2.4} opacity={0.9} />
+      {/* The hand from the right, the thumb on the rim, the fingers under it */}
+      <Hand pose="knijp" x={107} y={59} rotate={-84} scale={0.86} skin={SKIN.henk} />
       </g>
       <Arrow from={[58, 56]} to={[58, 73]} color={PAL.sky} width={5} head={8} />
     </g>

@@ -45,7 +45,7 @@ export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 58, y: 81, rotate: 14, scale: 0.6, elbow: [19, 108] }]} />
+      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'fist', x: 57, y: 77, rotate: 10, scale: 0.64, elbow: [19, 108] }]} />
       <path d="M80 60L88 55M80 76L88 81" stroke={PAL.sky} strokeWidth="2.600" />
       <path d="M88 60h.1M94 63h.1M91 70h.1M99 58h.1M100 72h.1M106 66h.1M96 78h.1M107 76h.1" stroke={PAL.sky} strokeWidth="2.800" />
     </g>

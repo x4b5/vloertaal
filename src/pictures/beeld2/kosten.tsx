@@ -21,7 +21,7 @@ export default {
         <EuroSign cx={79} cy={72} s={6.4} color={PAL.ink} width={2.8} />
         <path d="M90 72H102" stroke={PAL.ink} strokeWidth="4" />
       </g>
-      <Hand pose="side" x={10} y={112} rotate={72} mirror scale={1} skin={SKIN.henk} sleeve={[PAL.orange, PAL.orangeShade]} arm={30} />
+      <Hand pose="palm" x={10} y={112} rotate={72} mirror scale={1} skin={SKIN.henk} sleeve={[PAL.orange, PAL.orangeShade]} arm={30} />
       <Coin cx={36} cy={80} r={11} />
       <Arrow from={[36, 60]} to={[60, 44]} color={PAL.red} width={5} head={9} />
     </g>

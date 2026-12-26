@@ -174,7 +174,7 @@ export function Shine({ d, color = PAL.white, width = 3.5, opacity = 0.6 }: { d:
  * Hands
  * ---------------------------------------------------------------------------------------- */
 
-export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel' | 'knijp' | 'rug' | 'rand' | 'vel' | 'velduim' | 'stop' | 'stang';
+export type HandPose = 'open' | 'point' | 'thumb' | 'fist' | 'hold' | 'side' | 'press' | 'pinch' | 'grip' | 'slaap' | 'bel' | 'knijp' | 'rug' | 'rand' | 'vel' | 'velduim' | 'stop' | 'stang' | 'palm';
 
 /** Where the thing held by `Hand pose="pinch"` goes, and the middle of the bar of pose "grip", in the hand's own box. */
 export const PINCH: Pt = [10, -34.6];
@@ -220,6 +220,7 @@ export const MouwUit = ({ c, w = 11.6 }: { c: [string, string]; w?: number }) =>
  * across the front of the held thing (their knuckles as bumps on its right edge, round tips on the
  * left) and the thumb standing up apart from them on the left. A handle along the forearm (a phone
  * at the ear, a torch, a brush held up) is 'hold'; a handle across it is 'grip'.
+ * - 'palm' (26 December 2026): the flat hand palm up, seen from a little above; stands as 'side' does.
  * - 'slaap' (24 December 2026): a hand at one's own temple, seen from its back, the fingertips to the right.
  * Fine details (nails, knuckle creases, finger gaps) have the class `pic-fine`: hidden at icon size.
  */
@@ -241,7 +242,7 @@ export function Hand({ pose = 'open', x = 60, y = 90, rotate = 0, scale = 1, ski
   const [s, sh] = skin;
   // The side poses have a narrower wrist and sleeve. The shade is on whichever side ends up below or
   // right on the card (light from the top left), so a palm held up is lit.
-  const side = pose === 'slaap' || pose === 'side' || pose === 'press' || pose === 'pinch' || pose === 'knijp';
+  const side = pose === 'slaap' || pose === 'side' || pose === 'palm' || pose === 'press' || pose === 'pinch' || pose === 'knijp';
   const rad = (rotate * Math.PI) / 180;
   const downX = (mirror ? -1 : 1) * (Math.cos(rad) + Math.sin(rad)) > 0;
   // The sleeve (5 December 2026): the forearm in its sleeve widens a little away from the hand, the

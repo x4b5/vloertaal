@@ -13,6 +13,7 @@ export default {
         <path d={limb([62, 124], [60, 74], 27, 21)} fill={s} />
         <path d="M68 120L66 80L71 76L76 124Z" fill={sh} opacity=".7" />
         <Hand pose="open" x={60} y={76} scale={1.06} skin={SKIN.henk} />
+        <g transform="translate(8.400 0) scale(.86 1)">
         {/* The loose ends of the band */}
         <path d="M74 89L82 104M76 87L86 100" stroke={PAL.purple} strokeWidth="3.4" />
         {/* The band round the wrist */}
@@ -22,6 +23,7 @@ export default {
         <path d="M45 82.4Q60 86.4 76 82.4" fill="none" stroke={PAL.purpleLight} strokeWidth="1.4" />
         {/* The slider that closes it */}
         <rect x="70" y="82.4" width="9.4" height="13" rx="1.6" fill={PAL.silver} stroke={PAL.steel} strokeWidth="1.6" />
+        </g>
       </g>
     );
   },

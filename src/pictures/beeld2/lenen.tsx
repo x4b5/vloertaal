@@ -13,9 +13,9 @@ export default {
     <g>
       <CurveArrow from={[32, 46]} to={[90, 48]} bend={22} color={PAL.sky} width={6} head={10} />
       <Coin cx={60} cy={34} r={11} />
-      <Hand pose="side" x={4} y={84} rotate={90} scale={1} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} arm={20} mirror />
+      <Hand pose="palm" x={4} y={84} rotate={90} scale={1} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} arm={20} mirror />
       <MuntStapel cx={34} base={76} n={2} rx={11} />
-      <Hand pose="side" x={116} y={84} rotate={-90} scale={1} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
+      <Hand pose="palm" x={116} y={84} rotate={-90} scale={1} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={20} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

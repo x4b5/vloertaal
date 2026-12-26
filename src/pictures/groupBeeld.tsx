@@ -144,7 +144,7 @@ export default {
   'w.uitbetalen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The money goes from one hand into the other */}
-      <Hand pose="side" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
+      <Hand pose="palm" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
       <Munt cx={58} cy={74} r={11} />
       <Munt cx={58} cy={64} r={11} />
       <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />

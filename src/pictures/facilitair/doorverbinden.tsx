@@ -13,7 +13,7 @@ export default {
     <g strokeLinejoin="round">
       {/* Henk with the handset at his ear */}
       <Bust who="henk" look="l" x={83} y={124} scale={0.62} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 99, y: 93, rotate: -4, scale: 0.5, elbow: [109, 116], keep: true, hold: (
-        <g transform="translate(-3.4 3)">
+        <g transform="rotate(14 97 76) translate(-3 6)">
           {hoorn()}
         </g>
       ) }]} />

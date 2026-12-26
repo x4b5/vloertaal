@@ -127,7 +127,7 @@ function ScrewScene({ flat, grip }: { flat: boolean; grip: Grip }) {
       <ellipse cx={c[0]} cy={c[1]} rx="17" ry="7" fill={PAL.mist} />
       {flat
         ? line(`M${c[0] - 6} ${c[1]}H${c[0] + 6}`, PAL.slate, 3.4)
-        : line(`M${c[0] - 11} ${c[1]}H${c[0] + 11}M${c[0]} ${c[1] - 4.6}V${c[1] + 4.6}`, PAL.slate, 4.2)}
+        : line(`M${c[0] - 10} ${c[1] - 3.2}L${c[0] + 10} ${c[1] + 3.2}M${c[0] + 10} ${c[1] - 3.2}L${c[0] - 10} ${c[1] + 3.2}`, PAL.slate, 3.4)}
       <Screwdriver tip={[c[0], c[1]]} ang={-90} flat={flat} grip={grip} />
     </g>
   );

@@ -29,7 +29,7 @@ export default {
         <Box x={5} y={-68} w={26} h={22} depth={8} />
       </Figure>
       <Bust who="henk" x={95} y={122} scale={0.62} expr="thinking" flip bold reach={[
-        { side: 'l', pose: 'hold', x: 60, y: 104, rotate: -10, scale: 0.46, mirror: true, elbow: [76, 118], keep: true, hold: <g transform="translate(-5 6)">{CLIPBOARD}</g> },
+        { side: 'l', pose: 'vel', x: 60, y: 104, rotate: -10, scale: 0.46, mirror: true, elbow: [76, 118], keep: true, hold: <g transform="translate(-5 6)">{CLIPBOARD}</g> },
       ]} />
     </g>
   ),

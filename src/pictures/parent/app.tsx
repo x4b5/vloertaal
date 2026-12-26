@@ -159,7 +159,7 @@ export default {
         <g transform="translate(-4.4 -42.4) scale(.56)">{rugtasOranje()}</g>
       </Child>
       {/* The parent's hand from the left, the lunch box on the palm */}
-      <Hand pose="side" x={39} y={76.500} rotate={90} scale={0.54} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={76} mirror />
+      <Hand pose="palm" x={39} y={76.500} rotate={90} scale={0.54} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={76} mirror />
       <g transform="translate(29 35.500) scale(.56)">
         {trommelDicht()}
       </g>

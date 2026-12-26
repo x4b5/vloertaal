@@ -195,7 +195,7 @@ export default {
       <g transform="translate(66 28) scale(.5)">{kassa()}</g>
       {/* The clipboard she holds up, a list of tick boxes on it, her flat hand under it; her arm from
           the shoulder (6 December 2026) */}
-      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 95, y: 117, rotate: -14, scale: 0.6, elbow: [97, 128], keep: true, hold: (
+      <Bust who="amina" x={52} y={122} scale={0.8} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 95, y: 117, rotate: -14, scale: 0.6, elbow: [97, 128], keep: true, hold: (
         <g transform="rotate(8 86 88)">
           <rect x="70" y="66" width="32" height="42" rx="2" fill={PAL.wood} />
           <rect x="73" y="70" width="26" height="35" rx="1" fill={PAL.white} />
@@ -319,7 +319,7 @@ export default {
   'w.geldterug': () => (
     <g>
       {/* The flat hand seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="side" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      <Hand pose="palm" x={8} y={101} rotate={90} scale={1.1} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} mirror />
       {/* The banknote, on the palm */}
       <Move kind="from" dx={36} dy={-44} once>
       <Biljet cx={44} cy={78} w={54} rot={-8} kleur="blauw" />

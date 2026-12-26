@@ -51,7 +51,7 @@ export default {
             </g>
           </>
         ) },
-        { side: 'l', pose: 'grip', x: 71, y: 96, rotate: 76, scale: 0.72, mirror: true, elbow: [27, 124] },
+        { side: 'l', pose: 'rand', x: 70, y: 98, rotate: 72, scale: 0.72, mirror: true, elbow: [27, 124] },
       ]} />
     </g>
   ),
@@ -116,7 +116,7 @@ export default {
       {belTouw()}
       
       <Move kind="from" dy={-18}>
-        <Hand pose="hold" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+        <Hand pose="fist" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
       </Move>
       <Move kind="show">
         <Motion x={58} y={42} dir={180} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />

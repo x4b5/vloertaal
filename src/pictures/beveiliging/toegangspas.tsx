@@ -25,7 +25,7 @@ export default {
       {/* The hand with the card */}
       <Move kind="from" dx={-30} dy={14}>
         <Hand pose="pinch" x={47.5} y={92.3} rotate={-14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} />
-        <g transform="rotate(-14 50 54)">
+        <g transform="translate(3 9) rotate(-14 50 54)">
           <rect x="34" y="30" width="44" height="30" rx="4" fill={PAL.blueShade} transform="translate(2 3)" />
           <rect x="34" y="30" width="44" height="30" rx="4" fill={PAL.sky} />
           <rect x="40" y="38" width="10" height="8" rx="1.6" fill={PAL.yellow} />

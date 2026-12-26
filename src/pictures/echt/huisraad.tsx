@@ -1,5 +1,6 @@
 import { Arrow } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { HandRug } from '../handrug';
+import { Hand, Move, PAL, SKIN } from '../kit';
 import { doos } from './doos';
 import { varken } from './dieren';
 import { vis, vlees } from './eten';
@@ -267,7 +268,9 @@ export const uitbenen = () => (
     {bout()}
     <Move kind="from" dx={-14} dy={-12}>
       <g transform="translate(118 1) scale(-.86 .86) rotate(-34 60 60)">{fileermes()}</g>
+      <Hand pose="grip" x={46} y={20} rotate={213} scale={0.76} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
     </Move>
+    <HandRug x={4} y={78} rotate={62} scale={0.72} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={40} mirror />
   </g>
 );
 

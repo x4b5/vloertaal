@@ -25,7 +25,7 @@ export default {
         expr="pleased"
         bold
         flip
-        reach={[{ side: 'l', pose: 'side', x: 50, y: 98, rotate: -80, scale: 0.5, elbow: [59, 118] }]}
+        reach={[{ side: 'l', pose: 'palm', x: 50, y: 98, rotate: -80, scale: 0.5, elbow: [59, 118] }]}
       />
       <LearnerBadge cx={80 + (60 - 49) * 0.62} cy={124 + (104 - 134) * 0.62} w={11} />
       <Coin cx={42} cy={84} r={10} />

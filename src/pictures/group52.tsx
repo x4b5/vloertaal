@@ -147,9 +147,9 @@ export default {
   'w.geven': () => (
     <g>
       {/* Two flat hands seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="side" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
+      <Hand pose="palm" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
       <Move kind="from" dx={-22} once>
-        <Hand pose="side" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
+        <Hand pose="palm" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
         <Box x={24} y={40} w={24} h={21} depth={8} />
       </Move>
       <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />
@@ -345,6 +345,7 @@ export default {
       {bakAchter()}
       <PaperBall x={90} y={78} s={0.9} />
       <Move kind="turn" turn={-80} at={[40, 36]} once>
+      <Hand pose="vel" mirror x={6} y={78} rotate={40} scale={0.8} skin={SKIN.bram} sleeve={ORANGE} />
       <g transform="translate(40 36) rotate(140) translate(-60 -60)">{prulbak()}</g>
       {/* The fist round the bottom edge of the bin (5 December 2026, pose "grip") */}
       <Hand pose="grip" x={18.4} y={8.6} rotate={140} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} />
@@ -370,12 +371,13 @@ export default {
       <Move kind="grow" grow={0.3}>
         <rect x="10" y="68" width="52" height="26" rx="13" fill={PAL.white} />
       </Move>
-      <circle cx="96" cy="70" r="5" fill={PAL.wood} />
-      <circle cx="104" cy="88" r="4" fill={PAL.wood} />
-      <circle cx="88" cy="92" r="5.500" fill={PAL.wood} />
+      <path d="M84 68C86 62 94 66 99 63C106 64 104 70 108 73C106 79 98 75 94 79C88 80 90 73 84 68ZM98 86C102 82 109 84 110 89C107 95 100 95 97 91ZM80 92C84 87 90 91 94 94C94 100 86 99 82 98Z" fill="#8f7355" opacity=".85" />
+      <path d="M90 70L96 68M101 89L105 88M85 94L89 95" stroke="#6d553d" strokeWidth="1.600" strokeLinecap="round" opacity=".7" />
       <Move kind="from" dx={-30}>
         <rect x="44" y="70" width="34" height="22" rx="5" fill={PAL.yellowShade} />
-        <rect x="44" y="67" width="34" height="20" rx="5" fill={PAL.yellow} />
+        <rect x="44" y="67" width="34" height="20" rx="4" fill={PAL.yellow} />
+        <rect x="44" y="84" width="34" height="7" rx="3" fill={PAL.greenShade} />
+        <path d="M48 81h.1M53 78h.1M58 82h.1M64 79h.1M69 82h.1M74 78h.1M50 74h.1M73 73h.1" stroke={PAL.yellowShade} strokeWidth="2" strokeLinecap="round" />
         {/* The flat hand on the sponge, seen from the side, palm down (5 December 2026, pose "side") */}
         <Hand pose="side" x={86} y={59} rotate={-100} scale={0.92} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
       </Move>

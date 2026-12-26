@@ -143,9 +143,9 @@ export default {
       <circle cx="60" cy="66" r="13" fill={PAL.slateDark} />
       <circle cx="60" cy="66" r="5" fill={PAL.steel} />
       {/* Two fists round the rim (5 December 2026: the kit's pose "grip", the rim through the fist,
-          the thumbs on top), the arms in from both sides */}
-      <Hand pose="grip" x={9.4} y={72.9} rotate={80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Hand pose="grip" x={110.6} y={72.9} rotate={-80} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+          the thumbs on top), the arms up from below, from where the driver sits */}
+      <Hand pose="grip" x={15} y={89.500} rotate={60} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="grip" x={105} y={89.500} rotate={-60} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
     </Move>
   ),
 

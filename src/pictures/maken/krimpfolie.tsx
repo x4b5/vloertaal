@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Ground, Hand, SKIN, Move, PAL, Shine, r1 } from '../kit';
 
 /** The depth axis of the slanted view (as in group55): one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -24,7 +24,7 @@ const FILM = PAL.ice;
 const FILM_END = PAL.blueLight;
 
 /** The tip of the heat gun's nozzle. */
-const GUN: [number, number] = [86, 28];
+const GUN: [number, number] = [75, 32];
 
 const pts = (p: [number, number][]) => p.map(([a, b]) => `${r1(a)},${r1(b)}`).join(' ');
 
@@ -117,6 +117,7 @@ export default {
           <rect x="10" y="-7.5" width="24" height="15" rx="6" fill={PAL.orange} />
           <rect x="10" y="2" width="24" height="5.5" rx="2.7" fill={PAL.orangeShade} />
           <rect x="21" y="4" width="8.5" height="15" rx="3" fill={PAL.slateDark} />
+          <Hand pose="grip" x={35.500} y={12} rotate={-90} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
         </g>
         {/* Heat waves from the nozzle to the pack */}
         {[-5, 0, 5].map((o) => {

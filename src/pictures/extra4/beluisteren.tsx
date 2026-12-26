@@ -11,7 +11,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* His hand round the lower end of the phone, beside his head (the hold pose, the phone over its
           gap), his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={44} y={126} scale={0.74} expr="thinking" tilt={8} bold reach={[{ side: 'r', pose: 'hold', x: 93, y: 97, rotate: 8, scale: 0.62, elbow: [90, 123], hold: <>
+      <Bust who="bram" x={44} y={126} scale={0.74} expr="thinking" tilt={8} bold reach={[{ side: 'r', pose: 'vel', x: 93, y: 97, rotate: 8, scale: 0.62, elbow: [90, 123], hold: <>
         {/* The sound, from the phone to his ear */}
         <Move kind="pulse" dx={10}>
           <path d="M75 63A9 9 0 0 0 75 77M69 59A15 15 0 0 0 69 81" fill="none" stroke={PAL.sky} strokeWidth="4" />

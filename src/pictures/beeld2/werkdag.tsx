@@ -18,10 +18,11 @@ export default {
   // whole working day marked orange on it, from eight to five. A memory picture ('hook').
   'w.werkdag': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="bram" x={40} y={128} scale={0.78} expr="pleased" bold
-        reach={[{ side: 'r', pose: 'side', x: 80, y: 98, rotate: 74, mirror: true, scale: 0.56, elbow: [71, 119],
-          hold: <Box x={70} y={66} w={34} h={28} depth={10} />, keep: true }]} />
-      <Clock cx={84} cy={32} r={25} hour={8} minute={0} face={<path d={hours(84, 32, 20, 8, 5)} fill={PAL.orangeLight} />} />
+      <Bust who="bram" x={38} y={122} scale={0.76} expr="pleased" bold reach={[
+        { side: 'l', pose: 'rand', mirror: true, x: 13.500, y: 122, rotate: 10, scale: 0.56, elbow: [8, 136], hold: <Box x={15} y={101} w={38} h={21} depth={11} /> },
+        { side: 'r', pose: 'rand', x: 65, y: 118, rotate: -10, scale: 0.56, elbow: [73, 134] },
+      ]} />
+      <Clock cx={90} cy={30} r={24} hour={8} minute={0} face={<path d={hours(90, 30, 19, 8, 5)} fill={PAL.orangeLight} />} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

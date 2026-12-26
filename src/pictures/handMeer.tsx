@@ -83,6 +83,36 @@ MEER.side = (huid) => (
   </>
 );
 
+/** The skin of the palm: lighter than the back, most of all on a dark hand. */
+const palmHuid = ({ s, sh, ...h }: Huid): Huid => {
+  const m = (a: string, b: string, k: number) => `#${[1, 3, 5].map((i) => Math.round(parseInt(a.slice(i, i + 2), 16) * (1 - k) + parseInt(b.slice(i, i + 2), 16) * k).toString(16).padStart(2, '0')).join('')}`;
+  const k = parseInt(s.slice(1, 3), 16) < 190 ? 0.42 : 0.18;
+  return { ...h, s: m(s, '#f6cbb0', k), sh: m(sh, '#d9987a', k) };
+};
+/**
+ * "palm" (26 December 2026): the flat hand held palm up, seen from a little above: to receive, to carry, to give.
+ * The palm is on the side where "side" has it (unmirrored to the right), so the two poses can change places: the
+ * near edge of the hand is below, the thumb lies out at the far side, the fingers curl up a little.
+ */
+MEER.palm = (huid) => {
+  const h = palmHuid(huid);
+  return (
+    <>
+      <Vinger q={[[4.6, -5], [11, -11], [14.6, -17.4], [16, -25.6]]} w={6.8} huid={huid} duim />
+      <Vinger q={[[5.6, -18], [6.6, -29], [7.6, -35.6], [10.4, -42]]} w={5.7} huid={h} />
+      <Vinger q={[[1.6, -18], [2.2, -32], [3.2, -39.4], [6.2, -46.6]]} w={5.9} huid={h} />
+      <Vinger q={[[-2.6, -18], [-2.6, -32], [-1.8, -39], [1.2, -45.6]]} w={5.7} huid={h} />
+      <Vinger q={[[-6.4, -16], [-7.2, -26.4], [-6.8, -32], [-4.4, -38]]} w={5.2} huid={h} />
+      {/* The near edge of the hand: its back begins there */}
+      {deel(huid, 'M-7 1.4C-6.8 -3 -10 -7 -10.6 -13C-10.8 -17 -10.4 -20 -9.2 -22.6L-2 -20L0 1.4Z')}
+      {deel(h, 'M7 1.4C8.4 -2 12.4 -6.4 12.8 -9.4C10.4 -14 9 -18 8.2 -21.4C5 -23.4 -5 -23 -8.4 -20.8C-9.4 -14 -8 -7 -4.8 1.4Z')}
+      {streep(h, 'M9.8 -11.4C5.4 -12 2 -8.6 1.4 -1M7.8 -16.4C3 -17.6 -2.6 -15.6 -7.4 -10.8M-7.8 -17.4C-3 -17.4 2 -18.6 4.8 -21.4', 0.42, 0.9)}
+      {[[-6.8, -21.2], [-2.6, -22.2], [1.7, -22.4], [5.8, -21.6]].map(([x, y]) => streep(h, `M${r1(x - 1.8)} ${y}Q${x} ${y + 0.8} ${r1(x + 1.8)} ${y}`, 0.4, 0.8))}
+      {[[-7, -28.4], [-2.4, -32], [2.6, -32.6], [6.8, -30]].map(([x, y]) => streep(h, `M${r1(x - 1.8)} ${y}Q${x} ${y + 0.7} ${r1(x + 1.8)} ${y}`, 0.3, 0.7))}
+    </>
+  );
+};
+
 MEER.slaap = (huid) => {
   // At one's own temple: its back towards us, the bent fingertips to the right (on the head), the thumb behind them
   const f: [Pt[], number][] = [

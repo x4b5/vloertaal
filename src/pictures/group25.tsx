@@ -1,3 +1,4 @@
+import { HandRug } from './handrug';
 import { lezen } from './echt/vierde';
 import { schroevendraaier } from './echt/tangen';
 import { werkbank } from './echt/tweede';
@@ -662,8 +663,8 @@ export default {
       <path d="M48 22H46Q22 22 22 46V48H48Z" fill={PAL.sky} />
       <rect x="47" y="30" width="6" height="12" rx="3" fill={PAL.slate} />
       <Move kind="from" dx={8} dy={-18}>
-        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
-        <Hand pose="press" x={65.4} y={60.9} rotate={-52} scale={0.86} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={78} mirror />
+        {/* The hand rests on the mouse, the index finger on the left button */}
+        <HandRug x={60} y={91} rotate={-12} scale={1.12} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={50} />
       </Move>
       <Move kind="show">
         <Motion x={34} y={30} dir={-135} spread={80} n={3} len={7} gap={12} color={PAL.sky} width={3} />

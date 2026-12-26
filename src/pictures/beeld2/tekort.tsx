@@ -40,7 +40,7 @@ export default {
   'w.tekort': () => (
     <g>
       <Payslip x={6} y={6} s={0.66} />
-      <Hand pose="side" x={116} y={112} rotate={-78} scale={1.15} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      <Hand pose="palm" x={116} y={112} rotate={-78} scale={1.15} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
       <Coin cx={66} cy={78} r={10} />
       <Coin cx={85} cy={80} r={10} />
       <NoCoin cx={104} cy={82} r={10} />
