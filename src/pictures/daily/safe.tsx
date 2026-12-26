@@ -1,3 +1,4 @@
+import { PolitiePet } from '../echt/streng';
 import { halfHuisLinks, halfHuisRechts } from '../echt/bijdingen';
 import { tranenAmina } from '../echt/bijmensen';
 import { openHuisGroen } from '../echt/gebouwen';
@@ -76,10 +77,12 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="henk" x={56} y={88} scale={0.66} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
       {/* The police cap */}
-      <g transform="translate(56 31) scale(.8) translate(-56 -36)"><path d="M34 28Q56 6 78 28L74 35H38Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="1.4" /><path d="M36 35Q56 29 76 35L74 41Q56 35 38 41Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1" /><circle cx="56" cy="24" r="4" fill={PAL.yellow} /></g>
-      <Desk y={82} color={PAL.blue} shade={PAL.blueShade} />
-      <path d="M22 88H76L84 108H14Z" fill={PAL.white} /><path d="M28 94H58M25 101H50" stroke={PAL.line} strokeWidth="2.6" />
-      <WritingHand x={71} y={106} scale={0.56} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+      <PolitiePet x={56} y={88} scale={0.66} />
+      {/* The desk top between them, the form lying on it */}
+      <rect x="6" y="80" width="108" height="30" rx="2" fill={PAL.card} />
+      <rect x="6" y="104" width="108" height="8" rx="2" fill={PAL.cardShade} />
+      <path d="M34 84H74L78 100H28Z" fill={PAL.white} /><path d="M39 88H62M37 93H58" stroke={PAL.line} strokeWidth="2" />
+      <WritingHand x={66} y={97} scale={0.5} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
     </g>
   ),
 

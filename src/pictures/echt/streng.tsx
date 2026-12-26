@@ -1,3 +1,4 @@
+import { PAL } from '../kit';
 import { bovenstuk, broek } from './textiel';
 import { blok, teken, tint, type Teken } from './teken';
 
@@ -238,3 +239,21 @@ export const gaas = teken('gaas', (p) => {
     p.l(k, '#8b9aa4', 1, { o: 0.28 });
   }).l(r, '#ffffff', 3, { o: 0.9 });
 });
+
+/** The police cap on a bust: the same place and scale as the `Bust` under it; `links`: the head is turned to the left. */
+export const PolitiePet = ({ x, y, scale, links }: { x: number; y: number; scale: number; links?: boolean }) => (
+  <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
+    <g transform={links ? 'translate(120 0) scale(-1 1)' : undefined}>
+      <path d="M43.5 49.500Q60 53 79 47.5" fill="none" stroke="#5a2a1a" strokeWidth="3" opacity=".25" />
+      <path d="M40.6 48.600C38 34 43 23.4 55 21C68 19 78.6 26 80 43.400C66 41.6 52 43.6 40.6 48.600Z" fill={PAL.navyLight} />
+      <path d="M40.6 48.600C38 34 43 23.4 55 21C47.6 27 45.4 36 46.4 46.200Z" fill={PAL.navyShade} opacity=".75" />
+      <path d="M61 20.600C54.4 27 52 34.6 52.6 44M61 20.600C71 25.6 74.6 32.6 75.2 42.6" fill="none" stroke={PAL.navyShade} strokeWidth=".9" />
+      <path d="M57.6 20.700Q61 18.9 64.4 20.9" fill="none" stroke={PAL.navyShade} strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M50.6 45.400C60 40.6 72 39.6 79.6 41.400C88 43.6 94.4 47.6 95.2 51.400C94.6 53 92.6 52.8 90.6 52C79 48.4 64 48.6 52 51.200C50 49.6 49.8 47 50.6 45.400Z" fill={PAL.navy} />
+      <path d="M52 51.200C64 48.6 79 48.4 90.6 52C92.6 52.8 94.6 53 95.2 51.400C82 46.4 64 46.6 51 49.400Z" fill="#10182a" />
+      <path d="M58 43.800C66 41.6 74 41.6 80 43.2" fill="none" stroke="#7f97bd" strokeWidth="1" opacity=".7" strokeLinecap="round" />
+      <path d="M64.2 24.600l1.3 2.2 2.5.5-1.7 1.9.3 2.5-2.4-1-2.3 1.1.2-2.6-1.7-1.9 2.5-.500Z" fill={PAL.yellow} />
+    </g>
+    <text x={links ? 55.4 : 64.6} y="38.6" fontSize="5.2" fontWeight="700" fontFamily="Arial, Helvetica, sans-serif" textAnchor="middle" fill="#ffffff">POLITIE</text>
+  </g>
+);

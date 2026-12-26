@@ -59,12 +59,12 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={62} cy={111} rx={40} ry={3.600} />
       {/* The full bag hangs by its handles from her hand: a baguette and a leek stick out */}
-      <g transform="translate(76 63) scale(.56) translate(-85 -48)">
+      <g transform="translate(70.6 60.3) scale(.56) translate(-85 -48)">
         {papierenTasAchter()}
         {uitDeTas()}
         {papierenTasVoor()}
       </g>
-      <Figure who="amina" x={50} y={110} s={1.08} step={0.12} near={[[15.500, -56], [23.500, -43]]} />
+      <Figure who="amina" x={50} y={110} s={1.08} step={0.12} near={[[12.8, -57.4], [18.5, -45.5]]} />
     </g>
   ),
 

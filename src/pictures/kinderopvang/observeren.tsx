@@ -14,7 +14,7 @@ export default {
       {/* Henk watches, the clipboard in his hand */}
       {/* The clipboard on his forearm in front of him, his other hand writes down what he sees */}
       <Bust who="henk" look="r" x={32} y={124} scale={0.74} expr="neutral" bold reach={[
-        { side: 'l', pose: 'side', x: 24, y: 118, rotate: 76, scale: 0.42, mirror: true, elbow: [4, 126], under: (
+        { side: 'l', pose: 'vel', x: 25, y: 126, rotate: 24, scale: 0.42, mirror: true, elbow: [6, 130], hold: (
           <g transform="rotate(4 36 104)">
             <rect x="22" y="90" width="30" height="36" rx="3" fill={PAL.card} />
             <rect x="25" y="95" width="24" height="30" rx="1.5" fill={PAL.white} />

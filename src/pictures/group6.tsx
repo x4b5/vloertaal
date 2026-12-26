@@ -45,10 +45,10 @@ export default {
   'w.nietfijn': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={68} y={122} scale={0.76} emotion="pain" tilt={12} bold reach={[
-        { side: 'l', pose: 'side', x: 50, y: 80, rotate: 12, scale: 0.5, elbow: [32, 108] },
+        { side: 'l', pose: 'side', x: 53, y: 80, rotate: 14, scale: 0.5, elbow: [32, 108] },
       ]} />
       {/* The noise, coming in from the left edge */}
-      <g fill="none" stroke={PAL.red} strokeWidth="4.6">
+      <g fill="none" stroke={PAL.red} strokeWidth="2.800">
         <path d="M4 30L12 40L18 30L26 40L32 32" />
         <path d="M2 56L10 52L14 60L22 54L30 58" />
         <path d="M4 80L12 74L18 82L26 74L32 78" />

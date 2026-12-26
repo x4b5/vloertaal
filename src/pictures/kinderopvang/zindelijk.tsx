@@ -21,7 +21,7 @@ export default {
       <Child
         x={46} y={88} s={1.6} age="toddler" sit="side" skin={SKIN.jada} hair="curls" tone="dark" expr="joy"
         top={[PAL.yellow, PAL.yellowShade]} sleeves="short" legs={[SKIN.jada[0], SKIN.jada[1]]} shoes={PAL.red}
-        near={[[6.4, -18.6], [11, -16.4]]} far={[[3, -19], [9, -17]]}
+        near={[[4.6, -17.6], [9.6, -13.6]]} far={[[3, -19], [9.600, -14.200]]}
       />
       <Tick x={98} y={32} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>

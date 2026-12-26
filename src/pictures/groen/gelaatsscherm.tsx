@@ -12,7 +12,7 @@ export default {
       <Bust who="bram" x={60} y={126} scale={0.92} expr="neutral" />
       <Move kind="from" dy={-28} once>
         {/* The see-through visor: a light tint, a lighter rim, one glint */}
-        <path d="M30 50H90L89 86Q88 98 76 100H44Q32 98 31 86Z" fill={PAL.ice} opacity=".42" />
+        <path d="M30 50H90L89 86Q88 98 76 100H44Q32 98 31 86Z" fill={PAL.ice} opacity=".2" />
         <path d="M30 50H90L89 86Q88 98 76 100H44Q32 98 31 86Z" fill="none" stroke={PAL.sky} strokeWidth="2.2" />
         <path d="M36 58Q36 78 40 92" fill="none" stroke={PAL.white} strokeWidth="3" opacity=".8" />
       </Move>

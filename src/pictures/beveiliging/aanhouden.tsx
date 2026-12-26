@@ -1,3 +1,4 @@
+import { PolitiePet } from '../echt/streng';
 import { straat } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { politie } from '../echt/voertuigen';
@@ -13,12 +14,13 @@ export default {
     return (
       <g strokeLinejoin="round">
         {/* The police are coming */}
-        <g transform="translate(0 13)">{straat()}</g>
-        <g transform="translate(27 1) scale(.5)">{politie()}</g>
+        <g transform="translate(0 7)">{straat()}</g>
+        <g transform="translate(26 2) scale(.5)">{politie()}</g>
         {/* The person he holds: a stranger, not one of the cast */}
-        <StrangerBust x={38} y={124} scale={0.64} emotion="worried" trui={JAS} />
-        {/* Henk, the guard: his arm from his own shoulder, his hand round the person's upper arm */}
-        <Bust who="henk" x={88} y={122} scale={0.62} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 66, y: 109, rotate: -78, scale: 0.52, elbow: [86, 114], move: { kind: 'from', dx: 16, once: true } }]} />
+        <StrangerBust x={34} y={124} scale={0.58} emotion="worried" trui={JAS} />
+        {/* Henk, the guard: his arm from his own shoulder, bent at the elbow, his hand round the person's upper arm */}
+        <Bust who="henk" x={89} y={123} scale={0.58} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 65, y: 113, rotate: -72, scale: 0.42, elbow: [77, 125], move: { kind: 'from', dx: 16, once: true } }]} />
+        <PolitiePet x={89} y={123} scale={0.58} links />
       </g>
     );
   },

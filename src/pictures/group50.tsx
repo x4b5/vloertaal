@@ -339,12 +339,11 @@ export default {
       <Ground cx={60} cy={100} rx={52} ry={4} />
       <Auto kleur={PAL.sky} y={102} />
       {/* The dent in the front door */}
-      <g transform="translate(3 9)">
-        <path d="M40 65L45 61L51 62.5L58 61.5L61 67L58 73L51 75.5L43 73Z" fill="#134a73" />
-        <path d="M45 61L48 67.5L43 73L40 65ZM51 62.5L58 61.5L54 67Z" fill="#0c3654" />
-        <path d="M48 67.5L54 67L58 73L51 75.5Z" fill="#4fa9e0" />
-        <path d="M43 73.5L51 76.4L58.6 73.6L61.5 67" fill="none" stroke="#c4e6f8" strokeWidth="1.4" strokeLinejoin="round" strokeLinecap="round" />
-        <circle cx="50" cy="68" r="17" fill="none" stroke={PAL.red} strokeWidth="3.6" />
+      <g transform="translate(20.5 33.5) scale(.68)">
+        <path d="M39.5 66C42 59.5 51 58.5 57 61C62.5 63.5 62 71.5 57.5 75C51 78.5 43 77.5 40.5 73C39 70.5 38.8 68.5 39.5 66Z" fill="#17527f" />
+        <path d="M40.5 72C40 64 48 60.5 57 62.5C52 64 45 66 40.5 72Z" fill="#0c3654" opacity=".7" />
+        <path d="M41.5 74C46 78.5 55 78 59 73.5C61 71 61.5 68.5 61.2 66" fill="none" stroke="#c4e6f8" strokeWidth="1.8" strokeLinecap="round" />
+        <circle cx="50" cy="68" r="18" fill="none" stroke={PAL.red} strokeWidth="4.4" />
       </g>
     </g>
   ),

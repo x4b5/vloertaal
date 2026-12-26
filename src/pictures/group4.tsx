@@ -138,11 +138,11 @@ export default {
       {/* Bram, the knees bent and the back straight, the box close to his body in both hands */}
       <Pose who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
         near={[[19, 9], [10, 31]]} far={[[17, 8], [3, 31]]}
-        nearArm={[[15, -13], [27, -3]]} farArm={[[20, -14], [32, -4]]}
+        nearArm={[[12, -15], [22.9, -6.5]]} farArm={[[18, -16], [28, -7]]}
       >
-        <rect x="18" y="-28" width="28" height="26" rx="1" fill={PAL.card} />
-        <rect x="39" y="-28" width="7" height="26" fill={PAL.cardShade} />
-        <rect x="27" y="-28" width="6" height="9" fill={PAL.tape} />
+        <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
+        <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
+        <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />
       </Pose>
       {/* Up: lift with the legs */}
       <Move kind="from" dy={22} once>

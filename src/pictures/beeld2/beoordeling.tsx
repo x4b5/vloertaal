@@ -35,8 +35,8 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={34} cy={105} rx={26} ry={3.5} />
       <Figure who="jada" x={26} y={104} s={0.86} step={0.5} expr="pleased" gaze={[1, 0.1]}
-        near={[[8, -57], [18.6, -46.6]]} far={[[5, -56], [15, -48]]}>
-        <Box x={8} y={-66} w={26} h={22} depth={8} />
+        near={[[7, -58], [15.4, -48.6]]} far={[[5, -57], [13, -50]]}>
+        <Box x={5} y={-68} w={26} h={22} depth={8} />
       </Figure>
       <Bust who="henk" x={95} y={122} scale={0.62} expr="thinking" flip bold reach={[
         { side: 'l', pose: 'hold', x: 60, y: 104, rotate: -10, scale: 0.46, mirror: true, elbow: [76, 118], keep: true, hold: <g transform="translate(-5 6)">{CLIPBOARD}</g> },

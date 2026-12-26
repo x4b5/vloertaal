@@ -88,6 +88,9 @@ niet te veel", "de helm zit niet goed", "handen kloppen niet".
   0.255 (child) of the figure in `child.tsx`. A helmet sits on the head, its brim over the brow, never on top.
 - **Vehicles** keep the measures of the real ones (length against height, size of wheels and windows): use
   `echt/voertuigen.tsx` (`Bus open` has its sliding door open), do not stretch one. The train is an intercity.
+  Their nose and tail go round in one curve from wheel to wheel (`ronding`, `rondom`), the roof is a little
+  round across (`dakbogen`), the paint has one run of light (`lak`): a box with flat faces reads as blocks
+  (the owner, 25 December 2026: "de auto's zien er nog te blokkerig uit"). The police cap is `PolitiePet`.
 - **Arms and hands**: a bare forearm is `Onderarm` (with `Mouw`), fingers round a handle are `Greep`, a hand seen
   from its back (flat on something, or round an apple) is `HandRug`. The kit's `open` hand shows its palm.
 - **Things** come in 3D from their front corner. Ready ones: `echt/werkvloer.tsx` (conveyor, crane, load),
@@ -145,6 +148,10 @@ complex wordt", "niets mag zweven", "vooral de poppetjes, vooral de handen". Che
   with the pose `vel`: the thumb in front, the fingers behind. A hand on somebody's far shoulder is `Fingers`, small, at the
   outer edge of the upper arm. An arm that leans on a table is one whole sleeve (`Leunmouw`). Cloth, fur, gauze and paint
   flakes are never a row of the same shape: folds, uneven edges, hairs close to the colour below them (`echt/streng.tsx`).
+- **Shoulders and arms** (25 December 2026). Jada and Amina have narrower, sloping shoulders, a waist and thinner arms
+  (`bouwVan` in `leven/lijf.tsx`, `breedte` in `bustBody.tsx`). The shoulder line runs on over the sleeve in one curve
+  (`kap`): no ball beside the body. From the shoulder to the hand a whole figure's arm is at most about 29 units: bring the
+  thing nearer, do not stretch the arm. No earrings and no necklace on anybody: many workplaces forbid them.
 
 ## Canvas
 
@@ -184,7 +191,7 @@ Style B: the cast's colour families, a little calmer. Use the tokens, not hex va
 | Paper / metal | `paper` `#eef2f4`, `mist` `#cfd8de` | `paperShade` `#d6dee3`, `steel` `#8a96a0`, `steelDark` `#5d6a75` (forks, chain) | `white` |
 | Dark metal / plastic, tyres | `slate` `#3c4a56`, `tyre` `#38444f` | `slateDark` `#26313a` | – |
 | Coffee / hair brown | `brown` `#6b3f22` | – | – |
-| Brass (buttons, Jada's earrings) | `brass` `#c9a23a` | – | – |
+| Brass (buttons, fittings) | `brass` `#c9a23a` | – | – |
 | Ink (eyes, clock hands) | `ink` `#2f2a28` | – | – |
 
 Skin `[base, shade]` (`SKIN`): Bram `#f0c19c/#d8a079`, Amina `#b47b55/#976244`, Henk `#ebb590/#cf9470`, Jada `#8a5739/#6b4129`. Vary the skin tones across pictures. Don't add new hues. If you need another tone, mix a lighter or darker step of a palette colour.
@@ -338,7 +345,7 @@ styles are in `index.html`; after a change: `npm run splash`).
   shoulders; a green fleece with a zip and a name badge with a seedling; thin brows, a lash line.
 - **Henk**: short grey hair receding at the temples, glasses, a trimmed moustache, a line on the
   forehead; a navy work jacket with a silver band, a white shirt collar and a red pen.
-- **Jada**: close curls, the safety goggles pushed up, small gold hoops; a yellow T-shirt under
+- **Jada**: close curls, the safety goggles pushed up; a yellow T-shirt under
   blue dungarees with brass buttons.
 - **Faces**: small eyes under an upper lid crease, one nose line, calm closed mouths; pleased lifts
   the cheeks and shows the folds from nose to mouth (no blush). The nine feelings (`emotion`) are

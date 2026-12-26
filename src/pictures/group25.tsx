@@ -271,7 +271,7 @@ export default {
   // "lezen": to read — Jada reads an open book
   'w.lezen': () => (
     <g>
-      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
+      <Bust who="jada" x={60} y={118} scale={0.8} expr="thinking" gaze={[-0.2, 1.4]} reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: (
         <>
       {blauwBoek()}
         </>
