@@ -2,16 +2,11 @@ import { Arrow } from '../kitMeer';
 import { HandRug } from '../handrug';
 import { Hand, Move, PAL, SKIN } from '../kit';
 import { doos } from './doos';
-import { varken } from './dieren';
-import { vis, vlees } from './eten';
+import { vis } from './eten';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
-import { at, blok, rond, teken, tint, type Teken } from './teken';
+import { at, blok, teken, tint, type Teken } from './teken';
 import { bovenstuk } from './textiel';
 import { Auto, autoKijk } from './voertuigen';
-
-/** Books, a set table, blankets, salt, teeth, a cable, meat and fish on the board (25 December 2026). */
-
-const HOUT = '#c98d4e';
 
 /* ---- Thick, thin, small ---- */
 
@@ -83,35 +78,6 @@ export const vuil = teken('vuil-shirt', (p) => p.g('translate(0 -6)', () => bove
 
 /* ---- The set table, folded blankets ---- */
 
-const TR = kijk(460, 330, 30, { hoek: 9, neer: 46, ver: 1900 }, [6, 474, 426]);
-export const servet = teken('servet', (p) => {
-  doos(p, TR, 0, 0, 0, 460, 330, 22, HOUT, false);
-  const T = bovenop(TR, 22);
-  p.op(T, () => {
-    for (const y of [66, 132, 198, 264]) p.l(`M0 ${y}H460`, tint(HOUT, -0.35), 2.4, { o: 0.6 });
-    p.l('M20 30C140 22 300 40 440 28M20 98C160 106 280 88 440 100M20 232C160 224 300 242 440 230', tint(HOUT, -0.3), 2, { o: 0.4 });
-  });
-  const cirkel = (cx: number, cy: number, s: number, c: string, dz = 0) => p.p(rond(bovenop(TR, 22 + dz), cx, cy, s, s, 40), c);
-  cirkel(306, 158, 122, '#7a5228', 0);
-  const [a, b] = [TR(200, 260, 30), TR(410, 60, 30)];
-  cirkel(300, 165, 118, '#c3ccd0', 5);
-  cirkel(300, 165, 118, p.lin(a[0], a[1], b[0], b[1], [0, '#ffffff'], [1, '#dfe5e8']), 11);
-  cirkel(300, 165, 108, '#2f78b4', 11.5);
-  cirkel(300, 165, 102, '#fdfefe', 11.6);
-  cirkel(300, 165, 76, p.lin(a[0], a[1], b[0], b[1], [0, '#ccd5da'], [1, '#ffffff']), 11.7);
-  // The napkin: linen, folded in three, in the light
-  doos(p, TR, 34, 24, 22, 122, 280, 7, '#d5695a', false);
-  doos(p, TR, 38, 24, 29, 118, 280, 7, '#dd7466', false);
-  p.op(bovenop(TR, 36), () => {
-    p.p(blok(38, 24, 118, 280), p.lin(38, 24, 156, 304, [0, '#f2a598'], [0.5, '#e07c6d'], [1, '#c9584a']));
-    p.l('M48 34H146V294H48Z', '#fbe3dd', 3, { dash: '7 5' }).l('M76 24V304', '#b34a3d', 3, { o: 0.45 });
-    // The fork on it
-    p.p('M89 280Q88 288 97 288Q106 288 105 280L101 176H93Z', '#7b878f', { t: 'translate(3 -3)' });
-    p.p('M89 280Q88 288 97 288Q106 288 105 280L101 176Q114 168 114 148V92H109V142H104V90H99.5V142H94.5V90H90V142H85V92H80V148Q80 168 93 176Z', p.lin(80, 90, 114, 288, [0, '#ffffff'], [0.5, '#c3ccd2'], [1, '#97a3aa']));
-  });
-  // The knife on the right
-  p.op(T, () => p.p('M438 60Q452 80 450 170H440Z', p.lin(438, 60, 450, 170, [0, '#ffffff'], [1, '#97a3aa'])).p(blok(438, 170, 13, 116, 6), '#39434a'));
-});
 export const deken = teken('dekens', (p) => {
   const r = kijk(380, 240, 250, { hoek: 30, neer: 17, ver: 1800 }, [18, 466, 424]);
   const [mx, my] = r(190, 120, 0);
@@ -216,12 +182,6 @@ export const kabel = teken('kabelrol', (p) => {
 
 /* ---- Pig, meat and fish ---- */
 
-export const varkensvlees = () => (
-  <g>
-    <g transform="translate(29 -8) scale(.6)">{varken()}</g>
-    <g transform="translate(6 27) scale(.9)">{vlees()}</g>
-  </g>
-);
 const plank = teken('visplank', (p) => {
   p.grond(240, 424, 226, 18, 0.42);
   p.p('M18 380H462V404Q462 412 452 412H28Q18 412 18 404Z', p.lin(0, 380, 0, 412, [0, '#c48f50'], [1, '#80552a'])).p('M18 382L58 282Q62 274 72 274H408Q418 274 422 282L462 382Z', p.lin(60, 274, 420, 382, [0, '#efd0a0'], [1, '#d3a365']));

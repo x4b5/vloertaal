@@ -1,3 +1,4 @@
+import { Auto } from '../echt/voertuigen';
 import { sportspullen } from '../echt/veertiende';
 import { suikerpot } from '../echt/dertiende';
 import { waslijn } from '../echt/negende';
@@ -12,7 +13,7 @@ import { Zon } from '../echt/vast';
 import { kraamAchter, kraamDoek, kraamVoor } from '../echt/bijplekken';
 import { roodBoek } from '../echt/boek';
 import { Clock } from '../kitMeer';
-import { bioscoop } from '../echt/allerlei';
+import { filmpubliek, filmzaal } from '../echt/zestiende';
 import { lunch } from '../echt/allerlei';
 import { tuin } from '../echt/buiten';
 import { stad } from '../echt/plekken';
@@ -178,10 +179,12 @@ export default {
       </g>
     </g>
   ),
-  // "de film": the screen in the dark, two people watching.
+  // "de film": the screen in the dark, with people watching it from their seats.
   'w.film': () => (
     <g>
-      {bioscoop()}
+      {filmzaal()}
+      <Auto kleur="#c23a2e" x={57} y={57} s={0.26} />
+      {filmpubliek()}
     </g>
   ),
   // "de sport": a ball, a racket and a shoe's track: things to play with.

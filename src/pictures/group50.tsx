@@ -1,3 +1,4 @@
+import { omleiding } from './echt/zestiende';
 import { autozij } from './echt/tiende';
 import { deukplek } from './echt/elfde';
 import { schade } from './echt/vijfde';
@@ -400,20 +401,7 @@ export default {
 
   // "de omleiding": the diversion — the road straight on is closed by a red and white barrier; a
   // blue arrow goes round it and comes back onto the road.
-  'w.omleiding': () => (
-    <g>
-      <rect x="38" y="8" width="28" height="104" rx="3" fill={PAL.slate} />
-      <path d="M52 14V108" stroke={PAL.paper} strokeWidth="3" strokeDasharray="8 8" />
-      {/* The way round */}
-      <path d="M52 94H88Q100 94 100 82V34Q100 22 88 22H82" fill="none" stroke={PAL.sky} strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M66 22L82 10V34Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" strokeLinejoin="round" />
-      {/* The barrier */}
-      <path d="M30 62V74M74 62V74" stroke={PAL.steel} strokeWidth="4.5" strokeLinecap="round" />
-      <rect x="20" y="49" width="64" height="16" rx="3.500" fill={PAL.redShade} />
-      <rect x="20" y="46" width="64" height="16" rx="3.500" fill={PAL.red} />
-      <path d="M32 46H42L34 62H24ZM52 46H62L54 62H44ZM72 46H82L74 62H64Z" fill={PAL.white} />
-    </g>
-  ),
+  'w.omleiding': omleiding,
 
   // "de navigatie": the navigation — a phone with a road map: the way in blue, an arrow where
   // you are and a pin where you go ("de route" is a folded paper map).
