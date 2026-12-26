@@ -1,3 +1,4 @@
+import { specie, vuist } from './echt/zevende';
 import { mortelkuip } from './echt/slotronde';
 import { baksteen } from './echt/maten';
 import { handveger } from './echt/werkplaats';
@@ -33,7 +34,6 @@ import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
  */
 
 /** The mortar and the cement powder: between PAL.line and PAL.mist (as in group53). */
-const MORTAR = '#b3bdc4';
 
 /** A line with round ends: a handle, a neck, a rib. */
 const line = (d: string, stroke: string, w: number, extra: { opacity?: number; cap?: 'round' | 'butt' } = {}) => (
@@ -83,12 +83,12 @@ export default {
       </Shade>
       <Shine d="M22 80Q40 67 62 64" width={3.2} opacity={0.6} />
       {/* A heap of mortar on the blade: that is what this trowel carries to the wall */}
-      <path d="M28 80Q27 66 40 62Q46 52 56 58Q68 58 66 70Q70 78 62 82Q44 86 28 80Z" fill={MORTAR} />
-      <path d="M36 66Q40 60 47 60" fill="none" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" opacity="0.7" />
+      {specie()}
       {/* The cranked neck from the heel up to the handle */}
       {line('M75 77L79.5 57Q80.5 52 85 49L89 46', PAL.slate, 6.5)}
-      {handle(89, 46, 103, 32, 15)}
-      {line('M85.5 49.5L90.5 44.5', PAL.steel, 15.5, { cap: 'butt' })}
+      {handle(89, 46, 107, 28, 11)}
+      {line('M85.5 49.5L90.5 44.5', PAL.steel, 13, { cap: 'butt' })}
+      {vuist(106, 48, -45, 0.84, 'bram')}
     </g>
   ),
 

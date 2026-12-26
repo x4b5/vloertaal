@@ -11,7 +11,7 @@ export default {
       {blik()}
       <>
         {handveger()}
-        <Hand pose="grip" x={112} y={75.500} rotate={-62} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={20} />
+        <Hand pose="grip" x={106} y={75} rotate={166} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
       </>
     </g>
   ),

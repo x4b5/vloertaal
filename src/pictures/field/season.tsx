@@ -1,3 +1,4 @@
+import { WritingHand } from '../handwerk';
 import { aardbeibed, strohoed } from '../echt/mensspul';
 import { Munt } from '../echt/vast';
 export { Munt as Coin } from '../echt/vast';
@@ -133,14 +134,8 @@ export default {
           </g>
         );
       })}
-      {/* The pen, lying across the page's corner */}
-      <g transform="rotate(-38 92 78)">
-        <rect x="70" y="74" width="40" height="8" rx="1.6" fill={PAL.red} />
-        <rect x="70" y="78" width="40" height="4" rx="1.4" fill={PAL.redShade} />
-        <path d="M110 74L119 78L110 82Z" fill={PAL.card} />
-        <path d="M116.6 76.9L119 78L116.6 79.1Z" fill={PAL.ink} />
-        <rect x="74" y="72" width="12" height="3" rx="1" fill={PAL.steel} />
-      </g>
+      {/* The hand sets the next mark */}
+      <WritingHand x={44} y={95} scale={0.7} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} pen={[PAL.red, PAL.redShade]} tip={PAL.card} end={PAL.redLight} />
     </g>
   ),
 

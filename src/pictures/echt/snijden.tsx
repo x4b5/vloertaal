@@ -1,4 +1,5 @@
-import { Move } from '../kit';
+import { HandRug } from '../handrug';
+import { Hand, Move, PAL, SKIN } from '../kit';
 import { at, blok, r1, teken, tint, type Teken } from './teken';
 
 /** Tools that cut and grip, garden machines and small steel things, drawn as they are (25 December 2026). */
@@ -253,7 +254,9 @@ export const snijden = () => (
     {wortel()}
     <Move kind="from" dy={-18} dx={4}>
       <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
+      <Hand pose="grip" x={97} y={33} rotate={166} scale={0.74} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
     </Move>
+    <HandRug pose="om" x={108} y={108} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={40} />
   </g>
 );
 

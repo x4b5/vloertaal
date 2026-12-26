@@ -51,7 +51,7 @@ export default {
             </g>
           </>
         ) },
-        { side: 'l', pose: 'grip', x: 71, y: 96, rotate: 76, scale: 0.72, mirror: true, elbow: [27, 124] },
+        { side: 'l', pose: 'rand', x: 70, y: 98, rotate: 72, scale: 0.72, mirror: true, elbow: [27, 124] },
       ]} />
     </g>
   ),

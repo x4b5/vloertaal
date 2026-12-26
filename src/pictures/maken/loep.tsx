@@ -1,3 +1,4 @@
+import { vuist } from '../echt/zevende';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from '../kit';
 
@@ -42,7 +43,7 @@ const scratch = (cx: number, cy: number, k: number) => (
 );
 
 export default {
-  // "de loep": the magnifying glass — a yellow loupe held over a blue painted plate; in the lens the
+  // "de loep": the magnifying glass — a loupe held in the hand over a blue painted plate; in the lens the
   // plate shows big, with a bright sliver of a scratch through the paint; the same scratch is small on the plate.
   'w.loep': () => {
     const id = `lp-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
@@ -61,8 +62,9 @@ export default {
           <ellipse cx="58" cy="84" rx="20" ry="4.5" fill={PAL.blue} />
           {/* The handle: a steel neck and a yellow grip, to the top right */}
           <path d={`M${n0[0]} ${n0[1]}L${n1[0]} ${n1[1]}`} stroke={PAL.steel} strokeWidth="7" strokeLinecap="round" />
-          <path d={`M${g0[0]} ${g0[1]}L${g1[0]} ${g1[1]}`} stroke={PAL.yellow} strokeWidth="12" strokeLinecap="round" />
-          <path d={`M${along(LR + 15)[0] + 2.2} ${along(LR + 15)[1] + 3}L${along(LR + 38)[0] + 2.2} ${along(LR + 38)[1] + 3}`} stroke={PAL.yellowShade} strokeWidth="4" strokeLinecap="round" />
+          <path d={`M${g0[0]} ${g0[1]}L${g1[0]} ${g1[1]}`} stroke={PAL.slateDark} strokeWidth="9" strokeLinecap="round" />
+          <path d={`M${along(LR + 15)[0] + 2.2} ${along(LR + 15)[1] + 3}L${along(LR + 38)[0] + 2.2} ${along(LR + 38)[1] + 3}`} stroke={PAL.ink} strokeWidth="3" strokeLinecap="round" />
+          {vuist(84, 34, HANDLE, 0.8)}
           {/* In the lens: the plate's paint, big, with the scratch big */}
           <clipPath id={id}>
             <circle cx={LX} cy={LY} r={LR} />
@@ -72,15 +74,15 @@ export default {
             <Move kind="show">{scratch(LX, LY + 1, 1.55)}</Move>
           </g>
           {/* The rim: yellow, its lower right half in the shade step */}
-          <circle cx={LX} cy={LY} r={LR} fill="none" stroke={PAL.yellow} strokeWidth="7" />
+          <circle cx={LX} cy={LY} r={LR} fill="none" stroke={PAL.steelDark} strokeWidth="5" />
           <path
             d={`M${r1(LX + LR * Math.cos(-0.35))} ${r1(LY + LR * Math.sin(-0.35))}A${LR} ${LR} 0 0 1 ${r1(LX - LR * 0.7)} ${r1(LY + LR * 0.71)}`}
             fill="none"
-            stroke={PAL.yellowShade}
-            strokeWidth="7"
+            stroke={PAL.slate}
+            strokeWidth="5"
           />
           <Shine d={`M${LX - 17} ${LY - 4}A18 18 0 0 1 ${LX - 5} ${LY - 17}`} width={3.4} opacity={0.85} />
-          <Shine d={`M${LX - 22} ${LY - 13}A26 26 0 0 1 ${LX - 13} ${LY - 22}`} color={PAL.yellowShine} width={2.4} opacity={0.8} />
+          <Shine d={`M${LX - 22} ${LY - 13}A26 26 0 0 1 ${LX - 13} ${LY - 22}`} color={PAL.white} width={2.4} opacity={0.8} />
         </Move>
       </g>
     );

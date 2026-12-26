@@ -1,6 +1,6 @@
 import { rasp, kaasstuk } from '../echt/ambacht';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "raspen": to grate — a steel box grater standing up, rows of dark grating holes on its face and a black
@@ -12,6 +12,7 @@ export default {
       {/* The cheese block, pushed down along the face */}
       <Move kind="from" dy={-30}>
         {kaasstuk()}
+        <Hand pose="rand" x={96} y={62} rotate={-84} scale={0.84} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={60} />
       </Move>
     </g>
   ),

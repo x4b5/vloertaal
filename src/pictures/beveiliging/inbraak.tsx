@@ -1,7 +1,7 @@
 import { inbraak } from '../echt/ruimtes';
 import type { JSX } from 'react';
 import { ExclaimMark } from '../kitMeer';
-import { PAL } from '../kit';
+import { Hand, PAL } from '../kit';
 
 export default {
   // "de inbraak": the break-in (someone gets in to steal) — a window with its pane smashed (a hole with
@@ -11,6 +11,8 @@ export default {
   'w.inbraak': () => (
     <g strokeLinejoin="round">
       {inbraak()}
+      {/* The glove of the burglar round the crowbar */}
+      <Hand pose="grip" x={104} y={86} rotate={-30} scale={0.7} skin={['#4a555d', '#232b30']} sleeve={[PAL.slateDark, PAL.ink]} arm={70} />
       {/* The alarm badge */}
       <circle cx="94" cy="26" r="15" fill={PAL.redShade} />
       <circle cx="94" cy="24" r="15" fill={PAL.red} />

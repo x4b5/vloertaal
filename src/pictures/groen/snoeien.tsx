@@ -24,6 +24,8 @@ export default {
       <Ground cx={58} cy={103} rx={48} ry={4} />
       {/* The branch up out of the bush, cut at the shears */}
       <path d="M38 70L46 44" stroke={PAL.wood} strokeWidth="6" />
+      {leaf(41, 60, 12, -150, PAL.leaf)}
+      {leaf(44, 51, 12, -20, PAL.green)}
       {/* The bush */}
       <Kruin bollen={[[24, 78, 15], [40, 71, 16], [54, 84, 14], [20, 90, 12], [38, 90, 13]]} />
       {/* The cut-off top: it falls from the branch and lies on the ground */}

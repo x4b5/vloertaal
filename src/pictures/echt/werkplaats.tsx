@@ -334,8 +334,8 @@ export const handveger = teken('handveger', (p) => {
     const [a, b] = [r(x, y, 46), r(x - 10 + x * 0.07, y - 2, (x * 3) % 5)];
     p.l(`M${a[0].toFixed(1)} ${a[1].toFixed(1)}L${b[0].toFixed(1)} ${b[1].toFixed(1)}`, ['#39434b', '#1c2226', '#59646c'][(x + y) % 3], 5);
   }
-  prisma(p, r, [[0, 44], [0, 58], [16, 68], [112, 70], [132, 58], [132, 44]], 0, 58, HOUT);
-  stang(p, r, [[110, 28, 62], [150, 28, 82], [236, 28, 128]], 20, HOUT, 16);
+  prisma(p, r, [[0, 44], [0, 58], [16, 67], [96, 68], [134, 62], [146, 50], [130, 44]], 0, 58, HOUT);
+  stang(p, r, [[128, 28, 55], [160, 28, 66], [200, 28, 84], [240, 28, 100]], 18, HOUT, 16);
 });
 
 /** The foot bath with purple disinfectant; `laars` stands in it in between the two halves. */

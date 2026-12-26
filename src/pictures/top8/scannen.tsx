@@ -1,5 +1,6 @@
+import { scanpistool } from '../echt/zevende';
 import type { JSX } from 'react';
-import { Box, Hand, Move, PAL, SKIN, Shade, Shine } from '../kit';
+import { Box, Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
   // "scannen": to scan — a hand holds a pistol-grip scanner up to a cardboard box; its red beam lies as
@@ -23,16 +24,10 @@ export default {
       {/* The hand with the scanner */}
       <Move kind="from" dx={-20} dy={18}>
         <g transform="rotate(-22 34 82)">
-          <rect x="22" y="84" width="11" height="22" rx="4" fill={PAL.slateDark} />
-          <Shade color={PAL.yellowShade} opacity={1} at={[40, 90, 14, 8]}>
-            <rect x="14" y="72" width="34" height="14" rx="5" fill={PAL.yellow} />
-          </Shade>
-          <rect x="44" y="72" width="7" height="14" rx="2.4" fill={PAL.slate} />
-          <rect x="49" y="75" width="3" height="8" rx="1.2" fill={PAL.red} />
-          <Shine d="M19 76H34" width={2.4} opacity={0.7} color={PAL.yellowShine} />
+          {scanpistool()}
           {/* The fingers round the pistol grip, the grip showing above and below (the kit's "grip",
               5 December 2026) */}
-          <Hand pose="grip" x={17} y={96} rotate={90} scale={0.7} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
+          <Hand pose="grip" x={15} y={99} rotate={86} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
         </g>
       </Move>
     </g>

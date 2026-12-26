@@ -13,7 +13,7 @@ export default {
       {/* The hand puts the red can on the top shelf */}
       <Move kind="from" dx={-30} dy={-8} once>
         {benzinekan()}
-        <Hand pose="stang" x={60} y={21.5} rotate={128} scale={0.6} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={84} />
+        <Hand pose="grip" x={71} y={19.500} rotate={160} scale={0.6} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={84} />
       </Move>
     </g>
   ),
