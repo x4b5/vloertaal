@@ -1,3 +1,4 @@
+import { stopwatch } from './echt/vijftiende';
 import { Munt } from './echt/vast';
 import { Biljet } from './echt/biljet';
 import { papierenTasAchter, papierenTasVoor, uitDeTas } from './echt/bijmensen';
@@ -18,12 +19,6 @@ import { Figure } from './bust';
  */
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
-
-/** A point on a circle, `turns` clockwise from 12 o'clock. */
-const at = (cx: number, cy: number, r: number, turns: number): [number, number] => {
-  const a = turns * 2 * Math.PI - Math.PI / 2;
-  return [r1(cx + Math.cos(a) * r), r1(cy + Math.sin(a) * r)];
-};
 
 /** A red apple centred on (cx, cy), radius r, with a stalk and a leaf. */
 function Apple({ cx, cy, r }: { cx: number; cy: number; r: number }) {
@@ -138,37 +133,7 @@ export default {
 
   // "de minuut": the minute — a stopwatch (button on top) whose hand has gone one small step:
   // a thin slice of the face, nothing like the filled quarter, half or whole of the clocks.
-  'w.minuut': () => {
-    const cx = 60;
-    const cy = 66;
-    const r = 38;
-    const face = r * 0.8;
-    const part = 1 / 12;
-    const [ex, ey] = at(cx, cy, face, part);
-    const [hx, hy] = at(cx, cy, face * 0.9, part);
-    const ticks = Array.from({ length: 12 }, (_, k) => {
-      const [x0, y0] = at(cx, cy, face * (k % 3 === 0 ? 0.72 : 0.82), k / 12);
-      const [x1, y1] = at(cx, cy, face * 0.94, k / 12);
-      return `M${x0} ${y0}L${x1} ${y1}`;
-    });
-    return (
-      <g>
-        {/* crown and the side button */}
-        <rect x="53" y="14" width="14" height="8" rx="3" fill={PAL.red} />
-        <rect x="57" y="20" width="6" height="10" fill={PAL.slateDark} />
-        <rect x="83" y="27" width="10" height="7" rx="2.5" fill={PAL.slateDark} transform="rotate(42 88 30)" />
-        <Shade color={PAL.slateDark} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.slate} />
-        </Shade>
-        <circle cx={cx} cy={cy} r={face} fill={PAL.white} />
-        <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 0 1 ${ex} ${ey}Z`} fill={PAL.yellow} />
-        <path d={ticks.join('')} stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-        <path d={`M${cx} ${cy}L${hx} ${hy}`} stroke={PAL.red} strokeWidth="3.6" strokeLinecap="round" />
-        <circle cx={cx} cy={cy} r="4" fill={PAL.red} />
-        <Shine d={`M${r1(cx - r * 0.74)} ${r1(cy - r * 0.3)}A${r * 0.8} ${r * 0.8} 0 0 1 ${r1(cx - r * 0.3)} ${r1(cy - r * 0.74)}`} width={3} opacity={0.45} />
-      </g>
-    );
-  },
+  'w.minuut': stopwatch,
 
   // "duren": to last, to take (time) — an hourglass, the sand running from the top to the bottom.
   // On the intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the sand runs: the top sinks, the heap grows (2 s).

@@ -230,3 +230,69 @@ export const plas = teken('morsplas', (p) => {
   p.p('M150 388C156 362 214 352 270 356C322 346 402 352 436 370C466 382 462 410 424 418C400 436 330 430 296 436C250 446 206 432 184 424C148 420 136 404 150 388Z', p.lin(150, 350, 450, 440, [0, '#ffd35a'], [0.5, '#e0a016'], [1, '#a86c06'])).p('M150 392C140 408 152 420 184 424C206 432 250 446 296 436C330 430 400 436 424 418C446 412 456 402 456 392C440 410 404 408 380 416C330 418 300 424 262 428C214 424 170 416 150 392Z', '#7a4d02', { o: 0.5 });
   p.l('M190 384C220 370 268 372 300 372', '#fff6d2', 8, { o: 0.9 }).l('M340 380C370 372 400 376 416 384', '#fff6d2', 5, { o: 0.75 });
 });
+
+/** A steel stopwatch with sixty marks: the red hand goes once all the way round, the yellow ring shows it. */
+export const stopwatch = teken('minuut', (p) => {
+  const [x, y] = [236, 268];
+  p.grond(240, 440, 110, 12, 0.42);
+  p.p(blok(214, 58, 44, 42, 6), p.lin(214, 0, 258, 0, ...STAAL)).p(blok(198, 30, 76, 36, 10), p.lin(198, 0, 274, 0, [0, '#ff7a63'], [0.35, '#d8352a'], [1, '#7a140e'])); for (let i = 208; i < 270; i += 9) p.l(`M${i} 34V62`, '#7a140e', 2.5, { o: 0.6 });
+  p.g(`rotate(42 ${x} ${y})`, () => p.p(blok(x - 15, 84, 30, 34, 4), p.lin(x - 15, 0, x + 15, 0, ...STAAL)).p(blok(x - 21, 68, 42, 20, 6), p.lin(x - 21, 0, x + 21, 0, [0, '#59656c'], [0.4, '#c9d3d8'], [1, '#2b3338'])));
+  p.e(x + 6, y + 6, 166, 166, '#39434a').e(x, y, 166, 166, p.lin(80, 110, 390, 420, [0, '#ffffff'], [0.4, '#9ca9b0'], [0.7, '#e3eaed'], [1, '#4d585f'])).e(x, y, 146, 146, '#4d585f').e(x + 1, y + 2, 142, 142, p.lin(140, 160, 330, 380, [0, '#ffffff'], [1, '#e9eef0']));
+  p.e(x, y, 118, 118, 'none', { stroke: '#ffcf3a', sw: 26 });
+  for (let i = 0; i < 60; i++) p.l(`M${rond(x, y, i * 6, i % 5 ? 126 : 112)}L${rond(x, y, i * 6, 138)}`, '#2b3338', i % 5 ? 2.2 : 5.5);
+  // Once round: the arrow head arrives at the top again
+  p.l(boogje(x, y, -84, 252, 78), '#e07a12', 11).p(`M${rond(x, y, 268, 78)}L${rond(x, y, 243, 100)}L${rond(x, y, 247, 56)}Z`, '#e07a12');
+  p.l(`M${x} ${y + 34}V${y - 122}`, '#000000', 7, { o: 0.2, t: 'translate(5 6)' }).l(`M${x} ${y + 34}V${y - 122}`, '#d8352a', 7).e(x, y, 15, 15, p.rad(x - 5, y - 5, 18, 18, [0, '#ff9a8c'], [1, '#8e1912'])).e(x, y, 5, 5, '#ffffff');
+  p.p(`M${x - 128} ${y - 40}C${x - 104} ${y - 104} ${x - 50} ${y - 134} ${x + 10} ${y - 134}C${x - 40} ${y - 104} ${x - 92} ${y - 60} ${x - 108} ${y + 6}Z`, '#ffffff', { o: 0.45 });
+});
+
+/** An open till drawer with its notes and coins, seen from above and in front. */
+export const geldlade = teken('kasverschil', (p) => {
+  p.grond(236, 428, 216, 16, 0.42);
+  p.p('M56 196H424V262H56Z', p.lin(0, 196, 0, 262, [0, '#4d585f'], [1, '#14191c'])).p('M56 196L78 178H402L424 196Z', '#7b8a93').p(blok(196, 212, 88, 20, 4), '#14191c').e(240, 222, 7, 7, '#c9d3d8');
+  // The drawer
+  p.p('M66 256H414L454 380H26Z', p.lin(0, 256, 0, 380, [0, '#1b2125'], [1, '#39434a'])).p('M26 380H454V424H26Z', p.lin(0, 380, 0, 424, [0, '#dfe6e9'], [0.3, '#aab6bc'], [1, '#59656c'])).p(blok(190, 392, 100, 14, 7), '#2b3338').l('M28 381H452', '#ffffff', 3);
+  const vak = (a: number, b: number) => `M${66 + a * 348} 258L${66 + b * 348} 258L${26 + b * 428 - 6} 330L${26 + a * 428 + 6 + (1 - a) * 10} 330Z`;
+  const kl: [string, string][] = [['#8fbfe0', '#4a88b8'], ['#f0a08c', '#c0563f'], ['#f2c078', '#cf8430'], ['#a9cf96', '#5f9a4c']];
+  for (let i = 0; i < 4; i++) {
+    const d = vak(i / 4 + 0.012, (i + 1) / 4 - 0.012); p.p(d, '#07090b', { t: 'translate(0 3)' }).p(d, p.lin(0, 258, 0, 330, [0, kl[i][1]], [1, kl[i][0]]));
+    const m = 66 + ((i + 0.5) / 4) * 348 + ((i + 0.5) / 4 - 0.5) * 50; p.e(m, 296, 17, 11, '#ffffff', { o: 0.55 }).l(`M${m - 30} 270H${m + 24}M${m - 32} 320H${m + 32}`, '#ffffff', 3, { o: 0.6 });
+  }
+  for (const [i, [k, l]] of ([['#d9a52a', '#fbe08a'], ['#c9d3d8', '#ffffff'], ['#b8703a', '#f0b080'], ['#d9a52a', '#fbe08a'], ['#c9d3d8', '#ffffff']] as const).entries()) {
+    const x = 78 + i * 81; p.e(x, 352, 36, 17, '#07090b'); for (const [dx, dy] of [[-14, 3], [12, 4], [-2, -4], [4, 1]]) p.e(x + dx, 350 + dy + 3, 15, 8, tint(k, -0.4)).e(x + dx, 350 + dy, 15, 8, p.lin(x + dx - 14, 342, x + dx + 14, 358, [0, l], [1, k]));
+  }
+});
+/** The two amounts that ought to be the same: the slip of the till, and the slip of what was counted. */
+export const kasbonnen = teken('kasbonnen', (p) => {
+  const bon = (x: number, h: number, k: string, n: number) => p.g(`translate(${x} 20) rotate(${h})`, () => {
+    const d = 'M0 0H112V140L102 132L93 140L84 132L75 140L65 132L56 140L47 132L37 140L28 132L19 140L10 132L0 140Z'; p.p(d, '#14191c', { o: 0.3, t: 'translate(4 6)' }).p(d, p.lin(0, 0, 112, 140, [0, '#ffffff'], [1, '#dfe6e9'])).l('M16 20H96M16 38H80', '#aab6bc', 6);
+    p.p(blok(12, 58, 88, 50, 6), k); for (let i = 0; i < n; i++) p.p(blok(20 + i * 18.5, 66 + (3 - i) * 0, 13, 34, 3), '#ffffff', { o: 0.95 });
+  });
+  bon(56, -5, '#2478b4', 4); bon(312, 5, '#d8352a', 3);
+  // Not the same
+  p.e(240, 96, 42, 42, '#7a140e', { t: 'translate(0 5)' }).e(240, 96, 42, 42, p.rad(228, 80, 56, 56, [0, '#f0665a'], [1, '#b02a20'])).l('M218 84H262M218 108H262M254 68L226 124', '#ffffff', 9);
+});
+
+/** An open box with see-through sides, filled up to the rim with cubes: what goes in is the content. */
+export const inhoudsbak = teken('inhoud', (p) => {
+  p.grond(236, 424, 190, 18, 0.42);
+  const O = [84, 392], A = [214, 40], U = [104, -62], h = 170;
+  const q = (a: number, b: number, c: number) => `${(O[0] + A[0] * a + U[0] * b).toFixed(1)} ${(O[1] + A[1] * a * 0.55 + U[1] * b - h * c).toFixed(1)}`;
+  const v = (...l: [number, number, number][]) => `M${l.map((k) => q(...k)).join('L')}Z`;
+  p.p(v([0, 1, 0], [1, 1, 0], [1, 1, 1.28], [0, 1, 1.28]), '#cfe9f6', { o: 0.7 }).p(v([0, 0, 0], [0, 1, 0], [0, 1, 1.28], [0, 0, 1.28]), '#b4d8ea', { o: 0.7 });
+  const kl = ['#f2b632', '#3f9a4d', '#d8453a', '#2d8bcc'];
+  for (let c = 0; c < 3; c++) for (let b = 2; b >= 0; b--) for (let a = 0; a < 4; a++) {
+    if (c === 2 && a === 3 && b === 0) continue;
+    const [a0, a1, b0, b1, c0, c1] = [a / 4, (a + 1) / 4 - 0.012, b / 3, (b + 1) / 3 - 0.012, c / 3, (c + 1) / 3 - 0.01]; const k = kl[(a * 3 + b * 2 + c) % 4];
+    p.p(v([a1, b0, c0], [a1, b1, c0], [a1, b1, c1], [a1, b0, c1]), tint(k, -0.4)).p(v([a0, b0, c1], [a1, b0, c1], [a1, b1, c1], [a0, b1, c1]), tint(k, 0.4)).p(v([a0, b0, c0], [a1, b0, c0], [a1, b0, c1], [a0, b0, c1]), k);
+  }
+  p.p(v([0, 0, 0], [1, 0, 0], [1, 0, 1.28], [0, 0, 1.28]), '#dff3fb', { o: 0.28 }).p(v([1, 0, 0], [1, 1, 0], [1, 1, 1.28], [1, 0, 1.28]), '#8cc6e4', { o: 0.25 });
+  const rand = (...l: [number, number, number][]) => p.l(`M${l.map((k) => q(...k)).join('L')}`, '#5f9cc0', 5);
+  rand([0, 0, 0], [1, 0, 0], [1, 1, 0]); rand([0, 0, 0], [0, 0, 1.28]); rand([1, 0, 0], [1, 0, 1.28]); rand([1, 1, 0], [1, 1, 1.28]); rand([0, 0, 1.28], [1, 0, 1.28], [1, 1, 1.28], [0, 1, 1.28], [0, 0, 1.28]);
+  p.l(`M${q(0.06, 0, 1.18)}L${q(0.06, 0, 0.3)}`, '#ffffff', 6, { o: 0.8 });
+});
+/** The last cube, on its way into the box. */
+export const laatsteBlokje = teken('laatsteblokje', (p) => {
+  p.p('M250 58H306V114H250Z', p.lin(250, 58, 306, 114, [0, '#f8cc5c'], [1, '#d99a14'])).p('M250 58L280 40H336L306 58Z', '#ffe59a').p('M306 58L336 40V96L306 114Z', '#a8720c');
+  p.p('M284 130H300V158H314L292 184L270 158H284Z', p.lin(0, 130, 0, 184, [0, '#f58a2c'], [1, '#c4570c']));
+});
