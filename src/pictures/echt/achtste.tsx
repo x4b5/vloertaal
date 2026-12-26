@@ -179,3 +179,24 @@ export const tassencontrole = (tas: JSX.Element) => (
     {lichtje()}
   </g>
 );
+
+/** The chain of office on the shoulders of the mayor (a bust at (60, 118), scale .62). */
+export const ambtsketen = teken('ambtsketen', (p) => {
+  const n = 17;
+  for (let i = 0; i < n; i++) {
+    const t = (i / (n - 1)) * 2 - 1;
+    const [x, y] = [240 + t * 58, 446 - Math.pow(Math.abs(t), 1.7) * 62];
+    p.g(`translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(-t * 62).toFixed(0)})`, () => (i % 2 ? p.p(blok(-5.5, -4, 11, 8, 2), p.lin(0, -4, 0, 4, [0, '#ffe9a0'], [0.5, '#e0ac2c'], [1, '#8f6210'])) : p.e(0, 0, 5.4, 5.4, '#7a5410').e(0, -0.6, 4.6, 4.4, '#f3cc55').e(0, 0, 2, 2, '#8f6210')));
+  }
+  p.e(240, 461, 14.500, 14.500, '#7a5410').e(240, 460, 13, 13, p.rad(235, 454, 18, 18, [0, '#fff3c0'], [0.6, '#e9b93a'], [1, '#a37215']));
+  p.p('M233 453H247V461C247 466 243 468 240 470C237 468 233 466 233 461Z', '#a3201a').l('M240 455V466M236 460H244', '#ffe9a0', 1.8);
+});
+
+/** "het gesprek": two colleagues at one table talk, a cup before each. */
+export const gesprek = (kopjes: JSX.Element) => (
+  <g>
+    <Bust who="henk" x={27} y={104} scale={0.62} expr="pleased" gaze={[1, 0.2]} talk />
+    <Bust who="amina" look="l" x={93} y={104} scale={0.62} expr="joy" gaze={[1, 0.2]} />
+    {kopjes}
+  </g>
+);

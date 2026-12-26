@@ -379,7 +379,7 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Bust who="henk" x={60} y={124} scale={0.86} expr="neutral" />
       <g transform="translate(60 124) scale(0.86) translate(-60 -134) translate(60 22) scale(.72) translate(-60 -14)">
-        <g transform="translate(57 0) scale(.93 1) translate(-60 2)">{haarnet()}</g>
+        <g transform="translate(58 -1) scale(1 1.03) translate(-60 2)">{haarnet()}</g>
       </g>
     </g>
   ),
@@ -515,7 +515,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="from" dx={14}>
         <Move kind="then" dx={-14}>
           {/* The right hand, palm up, from the right */}
-          <Hand pose="palm" x={102} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+          <Hand pose="palm" x={96} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
         </Move>
       </Move>
       {/* Foam between the hands */}
@@ -526,7 +526,7 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="from" dx={-14}>
         <Move kind="then" dx={14}>
           {/* The left hand, palm down, from the left, over it */}
-          <Hand pose="side" x={18} y={60} rotate={90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+          <Hand pose="side" x={24} y={62} rotate={90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
           {/* Foam on its back */}
           <g fill={PAL.white} stroke={PAL.ice} strokeWidth="1.8">
             <circle cx="46" cy="51" r="6.4" />

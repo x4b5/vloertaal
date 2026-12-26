@@ -1,3 +1,4 @@
+import { ambtsketen } from '../echt/achtste';
 import { still } from '../gedeeld';
 import { type JSX } from 'react';
 import { Ground } from '../kit';
@@ -29,6 +30,7 @@ export default {
     <g>
       <TownHall />
       <StrangerBust x={60} y={118} scale={0.62} />
+      {ambtsketen()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

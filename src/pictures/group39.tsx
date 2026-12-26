@@ -1,3 +1,4 @@
+import { gesprek } from './echt/achtste';
 import { voetspoor } from './echt/figspul2';
 import { seinlamp } from './echt/signaal';
 import { Blad } from './zitten';
@@ -127,12 +128,10 @@ export default {
 
   // "het gesprek": the talk — a table with two mugs facing each other and a bubble above each:
   // sitting down to talk it over (not "praten", two people talking, nor the job interview).
-  'w.gesprek': () => (
+  'w.gesprek': () => gesprek(
     <g>
-      <Ground cx={60} cy={106} rx={44} ry={4} />
-      <path d="M23 84H28L27 104H23.6ZM92 84H97L96.4 104H93Z" fill={PAL.cardDark} />
-      <Blad x0={10} x1={110} y={77} h={5} />
-      <g transform="translate(24 30.800) scale(.6)">
+      <Blad x0={4} x1={116} y={100} h={7} />
+      <g transform="translate(35.400 63) scale(.42)">
       {[[8, PAL.blue, PAL.blueShade], [84, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
         <g key={x as number}>
           <path d={`M${(x as number) + 22} 62Q${(x as number) + 32} 62 ${(x as number) + 30} 70Q${(x as number) + 28} 76 ${(x as number) + 20} 74`} fill="none" stroke={sh as string} strokeWidth="4" strokeLinecap="round" />
@@ -143,11 +142,8 @@ export default {
         </g>
       ))}
       </g>
-      <Bubble x={8} y={10} w={44} h={26} tail="left">
-        <Dots cx={30} cy={23} gap={10} r={3.4} color={PAL.skyShade} />
-      </Bubble>
-      <Bubble x={68} y={18} w={44} h={26} tail="right" fill="#fff3d6" depth={PAL.yellowLight}>
-        <Dots cx={90} cy={31} gap={10} r={3.4} color={PAL.yellowShade} />
+      <Bubble x={34} y={6} w={34} h={20} tail="left">
+        <Dots cx={51} cy={16} gap={8} r={2.6} color={PAL.skyShade} />
       </Bubble>
     </g>
   ),

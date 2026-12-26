@@ -1,3 +1,4 @@
+import { gitaar } from '../echt/negende';
 import { veld } from '../echt/lijfdingen';
 import { Blad } from '../zitten';
 import { BabyInDoek } from '../baby';
@@ -87,16 +88,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={48} ry={4} />
       {/* The guitar */}
-      <g transform="rotate(14 38 60)">
-        <rect x="35" y="12" width="7" height="50" rx="1.5" fill={PAL.brown} />
-        <rect x="33" y="9" width="11" height="12" rx="2" fill={PAL.slate} />
-        <Shade color={PAL.cardDark} opacity={1} at={[60, 82, 12, 34]}>
-          <path d="M38 52C50 50 53 60 49 68C60 74 60 102 38 102S16 74 28 68C24 60 27 50 38 52Z" fill={PAL.card} />
-        </Shade>
-        <circle cx="38.5" cy="73" r="6.5" fill={PAL.brown} />
-        <path d="M37 20V92M40.4 20V92" stroke={PAL.paper} strokeWidth="1.2" />
-        <rect x="30" y="89" width="17" height="4" rx="1" fill={PAL.brown} />
-      </g>
+      <g transform="translate(14 3) rotate(10 25 50) scale(.98)">{gitaar()}</g>
       {/* The palette and the brush */}
       <path d="M86 14C104 14 112 26 110 38C108 50 96 46 93 51C90 57 84 58 76 54C62 47 64 14 86 14Z" fill={PAL.tape} />
       <circle cx="75" cy="30" r="5" fill={PAL.red} /><circle cx="86" cy="22" r="5" fill={PAL.yellow} />

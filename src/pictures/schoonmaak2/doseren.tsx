@@ -23,7 +23,7 @@ export default {
       <path d="M56 78H70" stroke={PAL.red} strokeWidth="3.4" strokeLinecap="round" />
       {/* The stream */}
       <Move kind="show">
-        <path d="M66 52Q71 60 72 77" fill="none" stroke={PAL.purple} strokeWidth="4.4" strokeLinecap="round" />
+        <path d="M65.500 60.500Q71.500 62 72 77" fill="none" stroke={PAL.purple} strokeWidth="4.4" strokeLinecap="round" />
       </Move>
       {/* The bottle, tipped over the cup */}
       <Move kind="turn" turn={-75} at={[38, 44]} once>

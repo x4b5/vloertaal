@@ -1,3 +1,4 @@
+import { cementzak } from './echt/negende';
 import { specie, vuist } from './echt/zevende';
 import { mortelkuip } from './echt/slotronde';
 import { baksteen } from './echt/maten';
@@ -63,9 +64,6 @@ const handle = (ax: number, ay: number, bx: number, by: number, w = 14) => {
  *  (the approved trowel of group53, drawn a little longer). */
 const BLADE = 'M11 84Q38 59 71 58Q77 58 78.5 64L83 82Q84 88 78 89Q44 96 11 84Z';
 
-/** The standing cement sack, a little wider at the foot. */
-const SACK = 'M25 40Q59 52 94 40Q100 70 94 100Q59 107 24 100Q18 70 25 40Z';
-
 export default {
   // "de speciekuip": the mortar tub — a wide, low green tub seen at an angle, a thick grey heap of
   // mortar rising above its rim.
@@ -98,32 +96,7 @@ export default {
 
   // "het cement": the cement — a grey paper sack, open at the top with a rounded heap of grey powder
   // in it, a heap of powder at its foot, and on its label a grey heap and grey lines.
-  'w.cement': () => (
-    <g>
-      <Ground cx={60} cy={104} rx={42} ry={4.5} />
-      {/* The back of the open sack, its paper edge in soft folds, then the powder heaped up in it */}
-      <path d="M27 46Q25 33 34 31Q40 25 47 30Q53 23 60 28Q67 22 74 29Q81 25 87 31Q95 33 92 46Z" fill={PAL.line} />
-      <Shade color={PAL.slate} opacity={0.45} at={[92, 34, 16, 16]}>
-        <path d="M30 46Q33 33 47 32Q58 23 71 28Q86 30 90 46Z" fill={PAL.steel} />
-      </Shade>
-      {/* The front of the sack, its top edge dipping where it is open; its right side in shade */}
-      <Shade color={PAL.steel} opacity={0.75} at={[102, 70, 16, 44]}>
-        <path d={SACK} fill={PAL.mist} />
-      </Shade>
-      {line('M27 41Q59 52 93 41', PAL.paper, 3)}
-      {/* The label: a little grey heap and two grey lines, no words */}
-      <rect x="36" y="56" width="44" height="31" rx="3" fill={PAL.paperShade} />
-      <rect x="36" y="56" width="44" height="28" rx="3" fill={PAL.white} />
-      <path d="M41 76Q42 67 50 67Q54 60 59 66Q65 67 66 76Z" fill={PAL.steel} />
-      {line('M69 66H75', PAL.line, 2.4)}
-      {line('M69 73H75', PAL.line, 2.4)}
-      <Shine d="M28 52Q25.5 66 27.5 84" width={3} opacity={0.6} />
-      {/* The heap of spilled powder at its foot */}
-      <path d="M76 106Q76 93 88 93Q94 83 101 93Q110 96 109 106Z" fill={PAL.steel} />
-      <path d="M101 93Q110 96 109 106H100Q104 99 101 93Z" fill={PAL.slate} opacity="0.55" />
-      <path d="M82 99Q84 95.5 89 96" fill="none" stroke={PAL.mist} strokeWidth="2.4" strokeLinecap="round" />
-    </g>
-  ),
+  'w.cement': () => cementzak(),
 
   // "het voegijzer": the jointer, to smooth the joints between bricks (round 8, 5 December 2026) —
   // a wall of red bricks across the card; a hand in a work sleeve holds the jointer by its wooden

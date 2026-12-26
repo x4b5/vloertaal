@@ -1,8 +1,8 @@
+import { onweer } from '../echt/negende';
 import { afdak, afdakdak } from '../echt/dagding';
 import { Wolk } from '../echt/vast';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine } from '../kit';
-import { twinkle } from '../kit';
 import { Figure } from '../bust';
 import { Kruin } from '../echt/groen';
 
@@ -127,28 +127,7 @@ export default {
   // "de bliksem": the lightning — the flash itself: a night sky in a frame, one bright forked flash of
   // lightning from the clouds down to the ground, where it strikes with a burst of light. ("Het
   // onweer" is the dark cloud with a cartoon bolt.)
-  'w.bliksem': () => {
-    const main = 'M54 22L62 38L52 50L66 66L57 78L66 92';
-    const forks = 'M62 38L78 46L76 56M52 50L38 58L34 70M66 66L80 72';
-    return (
-      <g strokeLinejoin="round" strokeLinecap="round">
-        <rect x="10" y="10" width="100" height="100" rx="5" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" />
-        {/* The clouds along the top and the dark ground */}
-        <path d="M10 15Q10 10 15 10H105Q110 10 110 15V24Q100 30 90 25Q80 32 68 26Q56 32 44 26Q32 32 22 25Q16 28 10 24Z" fill={PAL.slate} />
-        <path d="M10 94Q36 88 60 92Q84 96 110 90V105Q110 110 105 110H15Q10 110 10 105Z" fill={PAL.greenShade} />
-        {/* The glow, the flash and its white-hot core */}
-        <g fill="none">
-          <path d={`${main}${forks}`} stroke={PAL.yellow} strokeWidth="12" opacity=".3" />
-          <path d={forks} stroke={PAL.yellow} strokeWidth="3.4" />
-          <path d={main} stroke={PAL.yellow} strokeWidth="6" />
-          <path d={main} stroke={PAL.yellowShine} strokeWidth="2.2" />
-        </g>
-        {/* Where it strikes */}
-        <path d={twinkle(66, 93, 11)} fill={PAL.yellow} />
-        <path d={twinkle(66, 93, 5)} fill={PAL.yellowShine} />
-      </g>
-    );
-  },
+  'w.bliksem': () => onweer(),
 
   // "schuilen": to take shelter (wait in a safe place until it is over) — Bram stands dry under a
   // lean-to roof on two posts; the rain from the grey cloud drums on the roof and pours down beside it.

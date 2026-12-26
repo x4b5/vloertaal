@@ -1,3 +1,4 @@
+import { laadpaal, laadkabel } from './echt/negende';
 import { remschijf } from './echt/maten';
 import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
@@ -156,8 +157,7 @@ export default {
     <g>
       <Ground cx={58} cy={104} rx={50} ry={4} />
       {/* Charging post */}
-      <rect x="98" y="52" width="12" height="52" rx="3.500" fill={PAL.slate} />
-      <rect x="101" y="57" width="6" height="8" rx="2" fill={PAL.lime} />
+      {laadpaal()}
       <Move kind="slow" dx={-44} once>
         <g transform="translate(52 93) scale(0.94)">
           <Auto kleur={PAL.sky} x={0} y={11} s={0.82} />
@@ -165,8 +165,7 @@ export default {
       </Move>
       {/* Cable and plug */}
       <Move kind="show">
-        <path d="M100 68C100 104 87 108 87 94" fill="none" stroke={PAL.yellow} strokeWidth="4.5" strokeLinecap="round" />
-        <rect x="82.500" y="84" width="9" height="10" rx="2.500" fill={PAL.slateDark} />
+        {laadkabel()}
       </Move>
       <Bolt x={50} y={30} s={40} />
     </g>

@@ -1,3 +1,4 @@
+import { waslijn } from '../echt/negende';
 import { Season } from '../echt/vijfde';
 import { wandelpad } from '../echt/figspul2';
 import { appelkist } from '../echt/dagding';
@@ -100,13 +101,9 @@ export default {
   ),
   // "droog" (memory picture): dry laundry on the line in the sun.
   'w.droog': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Zon x={96} y={22} r={9} />
-      <path d="M6 42Q60 52 114 42" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" />
-      <path d="M14 46H48V92H14Z" fill={PAL.orange} /><path d="M40 46H48V92H40Z" fill={PAL.orangeShade} /><path d="M14 80H48" stroke={PAL.orangeLight} strokeWidth="4" />
-      <path d="M62 49Q74 56 86 49L106 58L99 73L94 70V104H56V70L51 73L44 58Z" fill={PAL.blueLight} transform="translate(6 0)" />
-      <path d="M86 49L106 58L99 73L94 70V104H84V54Z" fill={PAL.blue} transform="translate(6 0)" />
-      {[19, 43, 68, 92].map((x) => <path key={x} d={`M${x} 38V52`} stroke={PAL.wood} strokeWidth="4.4" />)}
+    <g>
+      <Zon x={101} y={17} r={9} />
+      {waslijn()}
     </g>
   ),
 
