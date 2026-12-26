@@ -1,3 +1,4 @@
+import { laadruimteScheef } from '../echt/zeventiende';
 import { vrachtLading } from '../echt/zestiende';
 import { bandOverLading } from '../echt/vijftiende';
 import { ruwmat } from '../echt/werkspul';
@@ -21,18 +22,6 @@ function Wheel({ cx, cy, r = 10 }: { cx: number; cy: number; r?: number }) {
       <circle cx={cx} cy={cy} r={r} fill={PAL.slateDark} />
       <circle cx={cx} cy={cy} r={r * 0.5} fill={PAL.mist} />
       <circle cx={cx} cy={cy} r={r * 0.2} fill={PAL.steel} />
-    </g>
-  );
-}
-
-/** A flat cardboard box seen from the front (the boxes of "de stelling"), top left at (x, y). */
-function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={h} rx="1.5" fill={PAL.card} />
-      <rect x={x + w * 0.72} y={y} width={w * 0.28} height={h} rx="1.5" fill={PAL.cardShade} />
-      <rect x={x + w / 2 - 3} y={y} width="6" height={h * 0.4} fill={PAL.tape} />
-      <path d={`M${x + 2.5} ${y + 2}H${x + w * 0.66}`} stroke={PAL.cardLight} strokeWidth="1.8" strokeLinecap="round" />
     </g>
   );
 }
@@ -89,25 +78,9 @@ export default {
   // slid to the right wall and leans against it; a dashed outline on the floor in the middle shows
   // where it stood, a small arrow goes from there to it. A still picture (no movement in this unit).
   'w.verschuiven': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The rear frame of the trailer */}
-      <rect x="8" y="12" width="104" height="92" rx="3" fill={PAL.steel} />
-      {/* The inside: ceiling, walls, floor and the front wall */}
-      <path d="M15 19H105L90 32H30Z" fill={PAL.steelDark} />
-      <path d="M15 19L30 32V80L15 97Z" fill={PAL.mist} />
-      <path d="M105 19L90 32V80L105 97Z" fill={PAL.paperShade} />
-      <rect x="30" y="32" width="60" height="48" fill={PAL.silverShade} />
-      <path d="M15 97L30 80H90L105 97Z" fill={PAL.wood} />
-      <path d="M22 89H98" stroke={PAL.woodShade} strokeWidth="1.4" />
-      {/* Where the stack stood: a dashed outline */}
-      <rect x="38" y="42" width="26" height="46" rx="1" fill="none" stroke={PAL.slate} strokeWidth="2" strokeDasharray="4 3.4" />
-      {/* The stack, slid to the right and leaning on the wall */}
-      <g transform="rotate(9 94 90)">
-        <FlatBox x={68} y={70} w={26} h={20} />
-        <FlatBox x={70} y={52} w={24} h={18} />
-        <FlatBox x={72} y={36} w={20} h={16} />
-      </g>
-      <Arrow from={[44, 66]} to={[68, 66]} color={PAL.sky} width={6} head={10} />
+    <g>
+      {laadruimteScheef()}
+      <Arrow from={[38, 68]} to={[70, 68]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 

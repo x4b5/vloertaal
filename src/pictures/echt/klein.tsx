@@ -1,3 +1,4 @@
+import { sorteergoten, sorteerkap } from './zeventiende';
 import { Arrow, CurveArrow } from '../kitMeer';
 import { Move, PAL } from '../kit';
 import { doos } from './doos';
@@ -233,7 +234,6 @@ const sorteerband = teken('sorteerband', (p) => {
     for (let x = 20; x < 330; x += 26) p.l(`M${x} 6V64`, '#14191c', 3);
   });
   p.op(zij(r, 24, 0), () => [18, 96, 174, 252, 312].forEach((x) => p.e(x, 12, 6, 6, '#39434a')));
-  p.p('M208 176H280L244 236Z', p.lin(208, 176, 280, 236, [0, '#dfe5e8'], [1, '#6b777f']), { stroke: '#4d5860', sw: 3 });
 });
 const bol = (p: Teken, x: number, y: number, s: number, c: string) => p.e(x, y, s, s * 0.9, p.rad(x - s * 0.35, y - s * 0.4, s * 1.4, s * 1.3, [0, tint(c, 0.55)], [0.4, c], [1, tint(c, -0.45)])).l(`M${x - s * 0.35} ${y - s * 0.85}L${x} ${y - s * 0.6}L${x + s * 0.35} ${y - s * 0.9}M${x} ${y - s * 0.6}V${y - s}`, '#2f7a34', s * 0.18);
 const ROOD = '#d8372a';
@@ -244,10 +244,12 @@ const rode = inKrat('krat-rood', ROOD);
 const groene = inKrat('krat-groen', GROEN);
 export const sorteermachine = () => (
   <g>
+    {sorteergoten()}
     {sorteerband()}
     {opBand()}
-    <Arrow from={[51, 55]} to={[34, 71]} color={PAL.red} width={7} head={12} />
-    <Arrow from={[71, 55]} to={[88, 71]} color={PAL.leaf} width={7} head={12} />
+    {sorteerkap()}
+    <Arrow from={[37, 50]} to={[28, 67]} color={PAL.red} width={6} head={10} />
+    <Arrow from={[83, 51]} to={[94, 67]} color={PAL.leaf} width={6} head={10} />
     {krat()}
     <Move kind="drop" dy={-14}>{rode()}</Move>
     <g transform="translate(61 0)">

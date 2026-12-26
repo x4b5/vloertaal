@@ -1,7 +1,8 @@
+import { alarmgloed } from '../echt/zeventiende';
 import { autoWeg } from '../echt/achterkant';
 import { vluchtstrook } from '../echt/slotronde2';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { PAL, Shade, Shine } from '../kit';
 import { Bust } from '../bust';
 import { takelwagen } from '../echt/machines';
 import { Rook } from '../echt/rook';
@@ -17,17 +18,6 @@ import { pechTruck } from '../echt/schuur';
  * yellow tow truck with its boom and hook (de takelwagen).
  */
 
-/** Rays round a lit light at (x, y): `n` short strokes between the angles a0 and a1 (degrees). */
-function Rays({ x, y, a0, a1, n = 4, r0 = 9, len = 8 }: { x: number; y: number; a0: number; a1: number; n?: number; r0?: number; len?: number }) {
-  const d = Array.from({ length: n }, (_, i) => {
-    const a = ((a0 + ((a1 - a0) * i) / (n - 1)) * Math.PI) / 180;
-    const c = Math.cos(a);
-    const s = Math.sin(a);
-    return `M${(x + c * r0).toFixed(1)} ${(y + s * r0).toFixed(1)}L${(x + c * (r0 + len)).toFixed(1)} ${(y + s * (r0 + len)).toFixed(1)}`;
-  }).join('');
-  return <path d={d} stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" />;
-}
-
 export default {
   // "de pech": the breakdown — the lorry of "de vrachtwagen" stands still with its red cab tipped
   // forward, grey smoke rising from the bare engine; Bram, the driver, worried beside it.
@@ -40,34 +30,12 @@ export default {
     </g>
   ),
 
-  // "de alarmlichten": the hazard lights — the back of a lorry's trailer, doors shut; both orange
-  // indicator lights low on the corners are on, rays round each.
+  // "de alarmlichten": the hazard lights — a car seen from behind; both orange indicator lights
+  // are on, rays round each.
   'w.alarmlichten': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={105} rx={44} ry={3.5} />
-      <rect x="24" y="86" width="15" height="18" rx="2" fill={PAL.tyre} />
-      <rect x="81" y="86" width="15" height="18" rx="2" fill={PAL.tyre} />
-      {/* The doors */}
-      <Shade color={PAL.paperShade} opacity={1} at={[104, 50, 12, 50]}>
-        <rect x="20" y="14" width="80" height="72" rx="2" fill={PAL.paper} />
-      </Shade>
-      <path d="M60 16V84" stroke={PAL.steel} strokeWidth="2" />
-      <path d="M33 18V70M47 18V70M73 18V70M87 18V70" stroke={PAL.steel} strokeWidth="2.6" />
-      <path d="M44 46H50M70 46H76" stroke={PAL.steelDark} strokeWidth="3" />
-      <Shine d="M26 20V40" opacity={0.7} width={3} />
-      {/* The bumper and the light clusters */}
-      <rect x="16" y="84" width="88" height="7" rx="1.5" fill={PAL.slate} />
-      <rect x="20" y="72" width="22" height="11" rx="1.5" fill={PAL.slateDark} />
-      <rect x="78" y="72" width="22" height="11" rx="1.5" fill={PAL.slateDark} />
-      <rect x="32" y="74" width="8" height="7" rx="1" fill={PAL.redShade} />
-      <rect x="80" y="74" width="8" height="7" rx="1" fill={PAL.redShade} />
-      {/* The lit indicators */}
-      <rect x="22" y="74" width="9" height="7" rx="1" fill={PAL.orange} />
-      <rect x="89" y="74" width="9" height="7" rx="1" fill={PAL.orange} />
-      <rect x="24" y="75.5" width="5" height="3" rx="1" fill={PAL.yellowShine} />
-      <rect x="91" y="75.5" width="5" height="3" rx="1" fill={PAL.yellowShine} />
-      <Rays x={26.5} y={77.5} a0={135} a1={225} />
-      <Rays x={93.5} y={77.5} a0={-45} a1={45} />
+    <g>
+      {autoWeg()}
+      {alarmgloed()}
     </g>
   ),
 

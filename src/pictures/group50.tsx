@@ -1,3 +1,4 @@
+import { stellingplek } from './echt/zeventiende';
 import { omleiding } from './echt/zestiende';
 import { autozij } from './echt/tiende';
 import { deukplek } from './echt/elfde';
@@ -179,24 +180,9 @@ export default {
     </g>
   ),
 
-  // "de locatie": the location — a rack seen close up: the label on the beam says which place it
-  // is, and a red pin points at it.
-  'w.locatie': () => (
-    <g>
-      {/* Upright with its holes */}
-      <rect x="8" y="10" width="18" height="100" rx="3" fill={PAL.blue} />
-      <rect x="20" y="10" width="6" height="100" rx="2" fill={PAL.blueShade} />
-      <path d="M15 20V102" stroke={PAL.blueShade} strokeWidth="3" strokeLinecap="round" strokeDasharray="3 9" />
-      {/* Beam */}
-      <rect x="24" y="64" width="88" height="24" rx="3" fill={PAL.orange} />
-      <rect x="24" y="81" width="88" height="7" rx="3" fill={PAL.orangeShade} />
-      {/* The label */}
-      <rect x="42" y="65" width="54" height="20" rx="3" fill={PAL.white} />
-      <Bars x={47} y={69} h={12} k={1.1} />
-      <path d="M74 72H90M74 78H84" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-      <Pin x={69} y={62} s={50} />
-    </g>
-  ),
+  // "de locatie": the location — a warehouse rack, full but for one lit place, with a label on
+  // every beam; a red pin points at that place.
+  'w.locatie': stellingplek,
 
   /* ---------------------------------------------------------------------------------------
    * l.loading: loading and unloading

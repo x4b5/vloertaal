@@ -1,7 +1,8 @@
+import { pauzemok, pauzetafel } from './echt/zeventiende';
 import { koortsstaaf } from './echt/mensspul';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shine } from './kit';
 import { Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
@@ -26,22 +27,12 @@ export default {
   // Moves: the steam rises out of the coffee: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.pauze': () => (
     <g>
-      <Ground cx={58} cy={104} rx={44} ry={5} />
-      <HardHat x={30} y={90.7} s={0.3} />
-      {/* Steam: drawn before the mug, so the mug hides it as it rises out of the coffee */}
+      {pauzetafel()}
+      <HardHat x={39} y={78} s={0.62} />
       <Move kind="rise" dy={14}>
-        <path d="M58 40Q52 32 58 24Q64 16 58 8M74 40Q68 32 74 24Q80 16 74 10" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
+        <path d="M74 50Q68 42 74 34Q80 26 74 18M90 50Q84 42 90 34Q96 26 90 20" fill="none" stroke={PAL.mist} strokeWidth="4.5" strokeLinecap="round" />
       </Move>
-      {/* Handle */}
-      <path d="M90 58Q106 58 106 72Q106 86 88 88" fill="none" stroke={PAL.paperShade} strokeWidth="8" strokeLinecap="round" />
-      <Shade color={PAL.paperShade} opacity={1} at={[96, 76, 12, 40]}>
-        <path d="M42 46H94V92Q94 104 82 104H54Q42 104 42 92Z" fill={PAL.white} />
-      </Shade>
-      <ellipse cx="68" cy="46" rx="26" ry="6" fill={PAL.paperShade} />
-      <ellipse cx="68" cy="47" rx="22" ry="4.2" fill={PAL.brown} />
-      <rect x="42" y="64" width="52" height="9" fill={PAL.sky} />
-      <rect x="82" y="64" width="12" height="9" fill={PAL.skyShade} />
-      <Shine d="M48 56V88" opacity={0.9} color={PAL.paperShade} width={3} />
+      {pauzemok()}
     </g>
   ),
 

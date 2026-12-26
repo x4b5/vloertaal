@@ -1,4 +1,4 @@
-import { kamerdeur } from '../echt/vakdingen';
+import { kamergang } from '../echt/zeventiende';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 
@@ -26,7 +26,7 @@ export default {
   // the owner allowed digits here too (docs/tekenstijl.md). Before: a navy sign with three dots, which read as "typing".
   'w.kamernummer': () => (
     <g strokeLinejoin="round">
-      {kamerdeur()}
+      {kamergang()}
       {/* The room's plate beside the door */}
       <Plate x={74} y={38} w={38} h={27.4} />
     </g>
