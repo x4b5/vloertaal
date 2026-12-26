@@ -8,8 +8,8 @@ const grain = (x: number, y: number, r: number, fill: string) => (
 );
 
 export default {
-  // "glutenvrij": gluten-free (without gluten) — an ear of wheat (the sign of "de gluten") struck through in a
-  // red ring with a red bar, and in front a round loaf of bread: this bread has no wheat in it.
+  // "glutenvrij": gluten-free — an ear of wheat struck through in a red ring, and in front a real loaf:
+  // this bread has no wheat in it.
   'w.glutenvrij': () => (
     <g strokeLinejoin="round">
       <g transform="translate(29 33) scale(.76)">{brood()}</g>

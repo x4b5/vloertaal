@@ -126,8 +126,8 @@ export default {
     </g>
   ),
 
-  // "het gesprek": the talk — a table with two mugs facing each other and a bubble above each:
-  // sitting down to talk it over (not "praten", two people talking, nor the job interview).
+  // "het gesprek": the talk — two people sit at a table and talk it over (not "praten", two people
+  // talking on their feet, nor the job interview).
   'w.gesprek': () => gesprek(
     <g>
       <Blad x0={4} x1={116} y={100} h={7} />

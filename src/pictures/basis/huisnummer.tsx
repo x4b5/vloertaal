@@ -28,6 +28,7 @@ export default {
       <rect x="21" y="48" width="20" height="18" rx="1" fill={PAL.ice} opacity=".8" />
       <rect x="23" y="78" width="16" height="4" rx="1" fill={PAL.yellowShade} />
       <rect x="36" y="88" width="5" height="3" rx="1" fill={PAL.yellow} />
+      <g transform="translate(37 32) scale(.46)">
       {/* The number plate: blue enamel, a white rim, the number 12 */}
       <rect x="55" y="35" width="53" height="42" rx="3" fill={PAL.navyShade} transform="translate(0 3)" />
       <rect x="55" y="35" width="53" height="42" rx="3" fill={PAL.blue} />
@@ -42,6 +43,7 @@ export default {
           strokeWidth="5.4"
         />
       ))}
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

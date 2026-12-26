@@ -1,3 +1,4 @@
+import { bestek } from './echt/tiende';
 import { aankleden } from './echt/zesde';
 import { teilAchter, teilVoor } from './echt/dagding';
 import './handwerk';
@@ -379,9 +380,7 @@ export default {
       <circle cx="75" cy="59" r="5" fill={PAL.green} />
       <circle cx="80" cy="64" r="4.6" fill={PAL.greenShade} />
       <circle cx="61" cy="64" r="4.4" fill={PAL.greenShade} />
-      {/* Fork and knife */}
-      <path d="M10 60V92M6 60V68Q6 72 10 72Q14 72 14 68V60" fill="none" stroke={PAL.steel} strokeWidth="2.8" strokeLinecap="round" />
-      <path d="M110 92V60Q104 64 104 74H110" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />
+      {bestek()}
     </g>
   ),
 

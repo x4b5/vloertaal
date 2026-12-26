@@ -99,7 +99,7 @@ export default {
       <Thermometer x={40} y={112} h={108} stand={0.88} />
     </g>
   ),
-  // "droog" (memory picture): dry laundry on the line in the sun.
+  // "droog": (memory picture): dry laundry on the line in the sun.
   'w.droog': () => (
     <g>
       <Zon x={101} y={17} r={9} />

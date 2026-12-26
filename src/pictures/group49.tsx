@@ -1,3 +1,4 @@
+import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
 import { remschijf } from './echt/maten';
 import { benzine } from './echt/apparaten';
@@ -30,9 +31,6 @@ import { lamp, stoel } from './echt/spullen';
  *    of the other colour words, in hi-vis orange), to spill (a blue can on its side, its golden contents running out into a puddle)
  *    and the rag (a crumpled red rag in a puddle of oil, a hand wiping with it).
  */
-
-/** The rag: a red shop rag, crumpled (its fold in the red shade, a turned-over corner lighter). */
-const RAG = { base: PAL.blue, shade: PAL.blueShade, light: PAL.blueLight } as const;
 
 /** A lightning bolt, `s` tall, centred on (x, y). */
 function Bolt({ x, y, s, color = PAL.yellow, shade = PAL.yellowShade }: { x: number; y: number; s: number; color?: string; shade?: string }) {
@@ -209,10 +207,9 @@ export default {
     </g>
   ),
 
-  // "de lap": the rag (round 8, 5 December 2026) — a blue cleaning rag under a flat hand (a navy
-  // sleeve from the top left) wipes along a grey worktop towards a brown dirty spot on the right;
-  // behind the rag the top is clean and shines, motion lines trail behind. A clean, folded cloth is
-  // "de doek"; before, a red rag with a smear on it, which read as a bag.
+  // "de lap": the rag — a yellow cloth spread under a flat hand wipes along a grey worktop towards a
+  // brown dirty spot on the right; behind it the top is clean and shines. A clean, folded cloth is "de
+  // doek".
   'w.lap': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {/* The worktop, seen from the front and a little above */}
@@ -229,11 +226,7 @@ export default {
       <path d="M14 80H38" stroke={PAL.white} strokeWidth="3" />
       <Sparkle x={18} y={74} r={6} color={PAL.white} />
       <Motion x={34} y={58} dir={180} spread={40} n={3} len={10} gap={7} color={PAL.line} width={3.2} />
-      {/* The rag, bunched up under the hand */}
-      <path d="M40 88Q36 76 42 66Q52 58 64 62Q76 60 80 70Q84 80 76 88Q60 94 40 88Z" fill={RAG.base} />
-      <path d="M64 62Q76 60 80 70Q84 80 76 88Q70 90 66 90Q74 80 70 70Z" fill={RAG.shade} />
-      <path d="M46 80Q54 74 60 80M50 70Q58 66 64 70" fill="none" stroke={RAG.shade} strokeWidth="2.2" />
-      <path d="M42 86L36 94L46 92Z" fill={RAG.light} />
+      {poetsdoek()}
       {/* The hand flat on it, palm down, the arm from the top left */}
       <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={76} />
     </g>

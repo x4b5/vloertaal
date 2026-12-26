@@ -1,3 +1,4 @@
+import { vape } from './echt/tiende';
 import { rookplek } from './echt/vijfde';
 import { doekGeel } from './echt/streng';
 import { gladplas } from './echt/figspul2';
@@ -400,19 +401,10 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.buiten': () => deurNaarBuiten(),
   'w.esigaret': () => (
     <g>
-      <Ground cx={52} cy={106} rx={20} ry={3.5} />
-      <g transform="rotate(18 52 70)">
-        <rect x="40" y="30" width="24" height="10" rx="4" fill={PAL.slateDark} />
-        <Shade color={PAL.slateDark} opacity={1} at={[72, 70, 10, 40]}>
-          <rect x="36" y="38" width="32" height="66" rx="10" fill={PAL.slate} />
-        </Shade>
-        <rect x="43" y="46" width="12" height="22" rx="4" fill={PAL.purple} />
-        <rect x="43" y="46" width="12" height="9" rx="4" fill={PAL.purpleLight} />
-        <circle cx="49" cy="86" r="3" fill={PAL.ice} />
-        <Shine d="M40 54V84" opacity={0.35} />
-      </g>
+      {/* The slim device between his fingers, at his mouth */}
+      <Bust who="bram" x={46} y={120} scale={0.84} expr="neutral" bold reach={[{ side: 'r', pose: 'pinch', x: 71, y: 94, rotate: -6, scale: 0.62, elbow: [92, 118], hold: <g transform="translate(53.500 73.500) rotate(-4)">{vape()}</g> }]} />
       <Move kind="grow" grow={0.3}>
-        <Rook x={62} y={34} h={34} soort="wit" />
+        <Rook x={88} y={60} h={44} soort="wit" />
       </Move>
     </g>
   ),

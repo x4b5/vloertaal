@@ -57,7 +57,7 @@ export default {
     </g>
   ),
 
-  // "evacueren": to evacuate (memory picture) — two people with a bag walk away from a house with smoke, along the arrow.
+  // "evacueren": to evacuate — (memory picture): people leave a building with smoke, along the arrow.
   'w.evacueren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />

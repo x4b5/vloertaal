@@ -94,8 +94,7 @@ export default {
   // the front, the darker short end on the right.
   'w.baksteen': () => baksteen(),
 
-  // "het cement": the cement — a grey paper sack, open at the top with a rounded heap of grey powder
-  // in it, a heap of powder at its foot, and on its label a grey heap and grey lines.
+  // "het cement": the cement — a grey paper sack of cement, with grey powder beside it, no text.
   'w.cement': () => cementzak(),
 
   // "het voegijzer": the jointer, to smooth the joints between bricks (round 8, 5 December 2026) —

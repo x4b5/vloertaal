@@ -124,9 +124,7 @@ export default {
     </g>
   ),
 
-  // "de bliksem": the lightning — the flash itself: a night sky in a frame, one bright forked flash of
-  // lightning from the clouds down to the ground, where it strikes with a burst of light. ("Het
-  // onweer" is the dark cloud with a cartoon bolt.)
+  // "de bliksem": the lightning — a forked flash of lightning from dark clouds down to the ground.
   'w.bliksem': () => onweer(),
 
   // "schuilen": to take shelter (wait in a safe place until it is over) — Bram stands dry under a
