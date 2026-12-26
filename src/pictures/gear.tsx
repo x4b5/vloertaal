@@ -1,5 +1,3 @@
-import { werkschoen } from './echt/zesde';
-import { r1 } from './kit';
 
 // The hard hat lives in the kit (a unit banner on the first screen has it). Import all gear from here.
 export { HardHat } from './kitMeer';
@@ -27,16 +25,6 @@ export { Glove } from './echt/handschoen';
  * Safety boot
  * ---------------------------------------------------------------------------------------- */
 
-/**
- * A leather safety boot seen from the side, toe to the right: padded collar and pull tab, laces in
- * eyelets, a silver steel toe cap, a yellow welt and a thick sole with a heel and deep tread (what
- * makes it a safety boot and not a shoe). Drawn in the 120 box, 90 wide and 81 tall at s = 1, with
- * its top left corner (the pull tab) near (16, 18); (x, y) moves it, s scales it from (0, 0).
- * `dark` gives the second boot of a pair, a step darker.
- */
-export function Boot({ x = 0, y = 0, s = 1, dark = false }: { x?: number; y?: number; s?: number; dark?: boolean }) {
-  return <g transform={`translate(${r1(x)} ${r1(y)}) scale(${s})`}>{werkschoen(dark)}</g>;
-}
 
 /* ------------------------------------------------------------------------------------------
  * Hi-vis vest

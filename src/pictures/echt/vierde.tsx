@@ -131,10 +131,3 @@ export const nakijken = () => (
     <Bust who="henk" x={90} y={130} scale={0.66} bold expr="neutral" gaze={[1.6, 1.8]} tilt={-6} flip reach={[{ side: 'l', mirror: true, pose: 'hold', x: 65, y: 112, rotate: -46, scale: 0.46, elbow: [76, 124], hold: <Magnifier cx={42} cy={90} r={14} /> }]} />
   </g>
 );
-export const naast = () => (
-  <g>
-    <Box x={8} y={52} w={42} h={48} depth={11} />
-    <g transform="translate(66 0)"><Box x={0} y={66} w={40} h={34} depth={9} /></g>
-    <Arrow from={[90, 24]} to={[90, 50]} color={PAL.sky} width={7} head={12} />
-  </g>
-);

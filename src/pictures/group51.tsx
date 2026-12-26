@@ -1,4 +1,3 @@
-import { naast } from './echt/vierde';
 import { sleutel } from './echt/sleutel';
 import { onbekende } from './echt/lijfdingen';
 import { horlogeArm } from './echt/horloge';
@@ -223,5 +222,11 @@ export default {
   // marked with the app's own yellow glow (as "jij" marks the one person meant). No shelf (it read as a
   // rack, "boven/beneden") and no bracket (it read as a handle); no arrow down ("neerzetten", "beneden"),
   // no ring ("aanwijzen"), no arrow sideways ("daar").
-  'w.naast': naast,
+  'w.naast': () => (
+    <g>
+      <Box x={8} y={52} w={42} h={48} depth={11} />
+      <g transform="translate(66 0)"><Box x={0} y={66} w={40} h={34} depth={9} /></g>
+      <Arrow from={[90, 24]} to={[90, 50]} color={PAL.sky} width={7} head={12} />
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;
