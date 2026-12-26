@@ -26,7 +26,7 @@ export default {
       <path d="M42 69V81" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" />
       <Shine d="M27 60H52" width={2.6} opacity={0.4} />
       {/* The moon: for the night */}
-      <path d="M22 8A12 12 0 1 0 34 26A9.5 9.5 0 1 1 22 8Z" fill={PAL.yellow} />
+      <path transform="translate(72 -4)" d="M22 8A12 12 0 1 0 34 26A9.5 9.5 0 1 1 22 8Z" fill={PAL.yellow} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

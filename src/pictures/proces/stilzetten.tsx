@@ -24,12 +24,12 @@ export default {
         <Shine d="M23 52V98" width={2.6} opacity={0.5} />
         {/* The dark stop button with its white square */}
         <circle cx="56" cy="76" r="20" fill={PAL.mist} />
-        <circle cx="56" cy="78" r="15" fill={PAL.slateDark} />
-        <circle cx="56" cy="75.5" r="15" fill={PAL.slate} />
+        <circle cx="56" cy="78" r="15" fill={PAL.redShade} />
+        <circle cx="56" cy="75.5" r="15" fill={PAL.red} />
         <rect x="48.5" y="68" width="15" height="15" rx="2" fill={PAL.white} />
         {/* A small lamp */}
         <circle cx="86" cy="58" r="6" fill={PAL.slateDark} />
-        <circle cx="86" cy="58" r="4" fill={PAL.leaf} />
+        <circle cx="86" cy="58" r="4" fill={PAL.red} />
         {/* The hand, from above: the index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Move kind="from" dy={-24} once>
           <Hand pose="press" x={wx} y={wy} rotate={160} scale={0.82} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={67} />

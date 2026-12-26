@@ -1,6 +1,6 @@
+import { Figure } from './bust';
 import { vriesdeur } from './echt/slotronde2';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
-import { pakje } from './echt/allerlei';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
@@ -80,10 +80,12 @@ export default {
   'w.bezorgen': () => (
     <g>
       {huisdeur()}
+      {/* The courier walks up to the door with the parcel in both arms */}
       <Move kind="from" dx={24} once>
-        {pakje()}
+        <Figure who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[11, -55], [21, -58]]} far={[[13, -57], [23, -61]]}>
+          <Box x={14} y={-66} w={19} h={15} depth={5} />
+        </Figure>
       </Move>
-      <Arrow from={[112, 38]} to={[74, 38]} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 

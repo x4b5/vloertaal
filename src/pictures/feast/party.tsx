@@ -32,11 +32,11 @@ export default {
   // "jarig": having your birthday — Henk, beaming, in a striped party hat, with two balloons behind him.
   'w.jarig': () => (
     <g>
-      <Balloon x={22} y={30} color={PAL.red} shade={PAL.redShade} string="M22 43.4Q26 56 20 70Q16 80 24 92" />
-      <Balloon x={98} y={24} color={PAL.sky} shade={PAL.skyShade} string="M98 37.4Q94 50 100 64Q104 76 96 90" />
-      <Bust who="henk" x={60} y={124} scale={0.76} expr="joy" squint bold />
+      <Balloon x={82} y={34} color={PAL.red} shade={PAL.redShade} string="M82 47.400Q84 60 90 70Q93 78 94 92" />
+      <Balloon x={104} y={22} color={PAL.sky} shade={PAL.skyShade} string="M104 35.400Q100 50 101 64Q98 78 95 92" />
+      <Bust who="henk" x={42} y={124} scale={0.76} expr="joy" squint bold reach={[{ side: 'r', pose: 'fist', x: 91, y: 102, rotate: 6, scale: 0.6, elbow: [88, 124] }]} />
       {/* The party hat on his head, in the bust's own box */}
-      <g transform="translate(60 124) scale(0.76) translate(-60 -134)">
+      <g transform="translate(42 124) scale(0.76) translate(-60 -134)">
         <g transform="rotate(10 60 36)">
           <path d="M43 38L60 2L77 38Q60 42 43 38Z" fill={PAL.purple} />
           <path d="M60 2L77 38Q70 39.6 64 40Z" fill={PAL.purpleShade} />
@@ -44,7 +44,7 @@ export default {
           <circle cx="60" cy="3" r="5.4" fill={PAL.yellow} />
         </g>
       </g>
-      <Sparkle x={36} y={14} r={5.5} />
+      <Sparkle x={16} y={26} r={5.5} />
     </g>
   ),
 

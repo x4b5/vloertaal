@@ -48,13 +48,15 @@ export default {
   // class, reading aloud; a school counting frame (rekenrek, red and white beads) on the wall.
   'w.meester': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The counting frame on the wall, top left */}
+      {/* The counting frame on the wall, over the book */}
+      <g transform="translate(62 -4)">
       <rect x="10" y="12" width="40" height="30" rx="2.4" fill={PAL.wood} />
       <rect x="14" y="16" width="32" height="22" rx="1" fill={PAL.paper} />
       <path d="M14 22H46M14 32H46" stroke={PAL.steel} strokeWidth="1.6" />
       {[0, 1].map((row) => [0, 1, 2, 3, 4].map((i) => (
         <circle key={`${row}-${i}`} cx={18 + i * 4.6} cy={22 + row * 10} r="2.6" fill={i < 3 ? PAL.red : PAL.white} />
       )))}
+      </g>
       {/* Henk with the open book held up */}
       <Bust who="henk" x={40} y={120} scale={0.76} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 88, y: 106, rotate: -4, scale: 0.56, elbow: [94, 128], hold: (
         <g>

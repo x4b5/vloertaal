@@ -202,16 +202,18 @@ export default {
   'w.inloggen': () => (
     <g>
       <Laptop />
-      {/* The account: an avatar circle */}
-      <Avatar x={40} y={47} />
-      {/* The door, open, with the arrow going in */}
-      <rect x="70" y="28" width="22" height="38" rx="2" fill={PAL.slateDark} />
+      {/* The account, the name, the hidden password and the button */}
+      <g transform="translate(60 31) scale(.62) translate(-40 -47)"><Avatar x={40} y={47} /></g>
+      <path d="M36 43H84V50H36ZM36 53H84V60H36Z" fill={PAL.white} stroke={PAL.steel} strokeWidth="1.200" strokeLinejoin="round" />
+      <path d="M40 46.500H62" stroke={PAL.navy} strokeWidth="2.600" strokeLinecap="round" />
       <Move kind="grow" grow={0.2} once>
-        <path d="M70 28L80 32V70L70 66Z" fill={PAL.wood} />
-        <circle cx="77.5" cy="50" r="1.6" fill={PAL.yellow} />
+        <path d="M41 56.500h.1M46.500 56.500h.1M52 56.500h.1M57.500 56.500h.1M63 56.500h.1M68.500 56.500h.1" stroke={PAL.navy} strokeWidth="3.200" strokeLinecap="round" />
       </Move>
-      <Move kind="from" dx={-20}>
-        <Arrow from={[52, 47]} to={[88, 47]} color={PAL.green} width={7} head={11} />
+      <rect x="46" y="63" width="28" height="8.500" rx="2" fill={PAL.green} />
+      <path d="M54 67.200H64M61 64.800L64.600 67.200L61 69.600" fill="none" stroke={PAL.white} strokeWidth="1.700" strokeLinecap="round" strokeLinejoin="round" />
+      {/* The finger that logs in */}
+      <Move kind="from" dx={20}>
+        <Hand pose="press" mirror x={91} y={100} rotate={-40} scale={0.76} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={50} />
       </Move>
     </g>
   ),

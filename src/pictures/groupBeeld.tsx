@@ -9,9 +9,9 @@ import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { Blad, Voorkant } from './zitten';
 import { type JSX } from 'react';
-import { Arrow, Cross, CurveArrow, ExclaimMark, Tick } from './kitMeer';
+import { Arrow, Cross, ExclaimMark, Tick } from './kitMeer';
 import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';
 import group14 from './group14';
@@ -174,15 +174,13 @@ export default {
       <rect x="78" y="14" width="34" height="94" rx="2" fill={PAL.slate} />
       <rect x="82" y="18" width="26" height="90" rx="1.4" fill={PAL.slateDark} />
       <path d="M82 18L100 24V102L82 108Z" fill={PAL.steel} />
-      <Box x={14} y={64} w={46} h={38} depth={14} open />
-      {/* The plant and the mug in the open box */}
-      <path d="M26 66Q16 44 24 32Q34 48 32 66Z" fill={PAL.leaf} />
-      <path d="M32 66Q34 40 46 34Q48 52 38 66Z" fill={PAL.green} />
-      <rect x="44" y="48" width="14" height="16" rx="2" fill={PAL.white} />
-      <rect x="44" y="48" width="14" height="4" rx="1" fill={PAL.red} />
-      <path d="M58 53Q65 55 58 61" fill="none" stroke={PAL.white} strokeWidth="2.6" />
-      <path d="M14 64H60L56 70H18Z" fill={PAL.card} />
-      <CurveArrow from={[50, 30]} to={[76, 40]} bend={-12} color={PAL.sky} width={6} head={11} />
+      {/* Out of the door, his own things in the box */}
+      <Figure who="henk" x={29} y={108} s={0.98} step={0.7} expr="neutral" gaze={[1, 0.6]} near={[[12, -54], [23, -56]]} far={[[14, -56], [25, -59]]}>
+        <path d="M22 -66Q15 -78 20 -86Q28 -76 27 -65ZM26 -66Q28 -82 36 -86Q37 -74 31 -65Z" fill={PAL.green} />
+        <rect x="32" y="-74" width="8" height="10" rx="1.200" fill={PAL.white} />
+        <rect x="32" y="-74" width="8" height="2.600" rx=".6" fill={PAL.red} />
+        <Box x={16} y={-66} w={24} h={16} depth={6} tape={false} />
+      </Figure>
     </g>
   ),
 
@@ -211,7 +209,9 @@ export default {
   'w.klaarleggen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {werkblad()}
-      <Tick x={98} y={22} r={15} color={PAL.ok} shade={PAL.okShade} />
+      {/* The last one is laid down */}
+      <Hand pose="rand" x={104} y={66} rotate={204} scale={0.62} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
+      <Tick x={30} y={26} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
   'w.onderspanning': () => (
