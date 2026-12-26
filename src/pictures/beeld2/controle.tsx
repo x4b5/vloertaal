@@ -49,7 +49,7 @@ export default {
             <path d="M48 119H52.4M48 122.6H51" stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
           </g>
         )}
-        reach={[{ side: 'r', pose: 'hold', x: 64, y: 110, scale: 0.47, elbow: [76, 126], keep: true, hold: <Clipboard x={50} y={76} w={24} /> }]}
+        reach={[{ side: 'r', pose: 'vel', x: 64, y: 110, scale: 0.47, elbow: [76, 126], keep: true, hold: <Clipboard x={50} y={76} w={24} /> }]}
       />
     </g>
   ),

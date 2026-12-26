@@ -42,7 +42,7 @@ export default {
         scale={0.74}
         expr="pleased"
         bold
-        reach={[{ side: 'r', pose: 'hold', x: 80, y: 106, scale: 0.6, elbow: [92, 124], rotate: 0,
+        reach={[{ side: 'r', pose: 'vel', x: 80, y: 106, scale: 0.6, elbow: [92, 124], rotate: 0,
           hold: <Certificate x={62} y={30} w={46} h={60} />, keep: true }]}
       />
       <Sparkle x={56} y={26} r={6} />

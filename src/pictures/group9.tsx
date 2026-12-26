@@ -286,9 +286,10 @@ export default {
       <path d="M36 96V108M44 96V108" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
       <g transform="translate(40 88) scale(.92) translate(-60 -96)"><Capuchon c={[PAL.steel, HOOD_SHADE]} emotion="angry" /></g>
       {/* Phone in his hand, with a fishing line and hook */}
+      <Hand pose="vel" x={71} y={106} scale={0.56} skin={SKIN.henk} sleeve={['#8a96a1', HOOD_SHADE]} />
       <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
       <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />
-      <Hand pose="hold" x={68} y={104} scale={0.5} skin={SKIN.henk} sleeve={['#8a96a1', HOOD_SHADE]} />
+      <Hand pose="velduim" x={71} y={106} scale={0.56} skin={SKIN.henk} />
       <path d="M70 70Q78 30 96 22V44" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       <BankCard x={80} y={50} w={30} />
       <path d="M96 42V52Q96 58 101 56" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />

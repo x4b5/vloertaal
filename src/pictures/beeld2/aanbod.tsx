@@ -13,7 +13,7 @@ export default {
         { side: 'r', pose: 'pinch', x: 53, y: 84, rotate: 34, scale: 0.4, elbow: [44, 95] },
       ]} />
       <Bust who="henk" x={92} y={106} scale={0.54} expr="pleased" talk flip bold reach={[
-        { side: 'l', pose: 'hold', x: 70, y: 84, rotate: -14, scale: 0.42, mirror: true, elbow: [80, 100], keep: true, hold: <JobCard x={48} y={42} s={0.95} /> },
+        { side: 'l', pose: 'vel', x: 70, y: 84, rotate: -14, scale: 0.42, mirror: true, elbow: [80, 100], keep: true, hold: <JobCard x={48} y={42} s={0.95} /> },
       ]} />
       {/* The table */}
       <Voorkant x0={11} x1={109} y={102} floor={112} />

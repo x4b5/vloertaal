@@ -345,7 +345,7 @@ export default {
     <g>
       {/* His hand round the lower half of the ringing phone (the hold pose, the phone over its gap),
           his arm from the shoulder, the elbow down (6 December 2026) */}
-      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 81, y: 104, rotate: 4, scale: 0.6, elbow: [84, 122], keep: true, hold: (
+      <Bust who="bram" x={36} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 81, y: 104, rotate: 4, scale: 0.6, elbow: [84, 122], keep: true, hold: (
         <Move kind="turn" turn={-25} at={[75, 96]}>
           <g transform="rotate(4 78 78)">
             <Telefoon x={68.5} y={56} w={20} h={38} />

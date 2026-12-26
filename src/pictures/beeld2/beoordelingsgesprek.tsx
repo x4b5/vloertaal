@@ -25,7 +25,7 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13 -24) scale(1.22)">
       <Bust who="jada" x={29} y={104} scale={0.52} expr="neutral" bold />
       <Bust who="henk" x={91} y={104} scale={0.52} expr="neutral" talk bold flip reach={[
-        { side: 'l', pose: 'hold', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
+        { side: 'l', pose: 'vel', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
       ]} />
       {/* The table */}
       <Voorkant x0={11} x1={109} y={100} floor={110} />

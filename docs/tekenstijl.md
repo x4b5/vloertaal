@@ -261,6 +261,7 @@ hand of your own.
 | `hold` | the front | a hand round something held up (a phone, a cup, a radio), and **a handle along the forearm** (a phone at the ear, a torch, a brush held up): draw the thing first, over the gap at y −20, then the hand over it. The fingers lie across its front (knuckle bumps on its right edge, round tips on the left, the middle finger longest); the thumb stands up on the left, apart from them, so the thing shows between thumb and fingertips and above the index finger |
 | `slaap` | its back | a hand at one's own temple (a headache): the bent fingertips to the right, on the head, the thumb behind them |
 | `side` | the side, a little from above | **a flat hand**: giving, receiving, laying down, letting go, washing, a hand on a shoulder, hands stacked ("samen"). The four fingers together as one shape, the thumb apart on the palm side |
+| `palm` | the palm, open and up | **a hand that carries or receives**: money, a box, a pass; the arms of `shrug`. Same place and turn as `side`, so they can be swapped. Not for a hand under a tray or lying on something |
 | `press` | the side | **a finger on something**: a button, a mouse, a screen, pointing at a thing ("aanwijzen"). The index finger straight, its pad at (−5, −46); the other fingers curled, the thumb along them |
 | `pinch` | the side | **something small between index finger and thumb**: a pen, a card, a peeler blade. Draw the thing first, through `PINCH` (in the hand's box), then the hand over it |
 | `grip` | the fingers' side | **a fist round a bar across the hand**: a steering wheel, a rail, a tool handle, a peeler. Draw the bar first, along the hand's x through `GRIP`, then the hand over it; the bar shows on both sides. The same fist as `fist` (knuckle row on top), the thumb over the front of the bar. A handle along the forearm is `hold` |
@@ -323,7 +324,7 @@ hand of your own.
   other hand's thumb over its top and its four fingers round under it, curled up onto its back.
   The body language of `Bust arms` uses hands of about the size of the face: `forehead` a flat
   `side` hand across the forehead, `clutch` a `hold` round the other upper arm, `crossed` one hand
-  tucked away and a `grip` fist round the other upper arm, `shrug` two flat `side` hands palm up
+  tucked away and a `grip` fist round the other upper arm, `shrug` two open `palm` hands
   beside the shoulders.
 - The trial sheet of 5 December 2026 (w.samen, w.leggen, w.loslaten, w.koelen, w.aanraken,
   w.krabben, w.nee, w.schillen, w.aanwijzen, w.rijden, w.klikken, w.opnemen) uses the new poses; the
@@ -800,6 +801,7 @@ The owner, 26 December 2026: a hand "comes from below, that is just not right", 
 
 - An arm comes into the picture from where the person stands: beside a door, behind a workbench, in front of a shelf. Not straight up from the bottom edge because there is room.
 - A tool in a fist: the thumb is on the side of the tool's working end. Something with a handle is held by the handle.
+- A phone, a card, a clipboard or a sheet whose front we see: the fingers are behind it, only the thumb in front (`vel`, on a bust `reach` with pose `vel`). Fingers over the screen are wrong (the owner, 26 December 2026). `hold` is for round things: a bottle, a spanner, a radio.
 - A key, a knock or a push is shown from the side, so that you see the hand touch the door.
 - A hard hat on a head is `HelmOp` (`src/pictures/bust.tsx`): it is turned with the head. `HardHat` is for a helmet that lies somewhere.
 - Cars stand along the road: turn the road, not the cars.

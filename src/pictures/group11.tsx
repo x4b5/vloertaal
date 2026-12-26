@@ -150,7 +150,7 @@ export default {
   // voice message (sound bars) and a red record button.
   'w.inspreken': () => (
     <g>
-      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'hold', x: 86, y: 108, rotate: 6, scale: 0.6, elbow: [96, 128], keep: true, hold: (
+      <Bust who="jada" x={38} y={126} scale={0.75} expr="pleased" talk reach={[{ side: 'r', pose: 'vel', x: 86, y: 108, rotate: 6, scale: 0.6, elbow: [96, 128], keep: true, hold: (
         <>
       <g transform="translate(35 32) scale(.62) rotate(8 88 66)">
         <Telefoon x={70} y={28} w={36} h={70}>
@@ -430,7 +430,7 @@ export default {
       <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" gaze={[1.4, -0.7]} flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 56, y: 93, rotate: 4, scale: 0.6, elbow: [55, 118], move: { kind: 'turn', turn: 16, once: true }, hold: (
+      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 56, y: 93, rotate: 4, scale: 0.6, elbow: [55, 118], move: { kind: 'turn', turn: 16, once: true }, hold: (
         <g transform="translate(58 64) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
