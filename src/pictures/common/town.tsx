@@ -1,3 +1,4 @@
+import { suikerpot } from '../echt/dertiende';
 import { waslijn } from '../echt/negende';
 import { Season } from '../echt/vijfde';
 import { wandelpad } from '../echt/figspul2';
@@ -155,16 +156,7 @@ export default {
     </g>
   ),
   // "de suiker": sugar cubes and a spoon full.
-  'w.suiker': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={60} cy={104} rx={48} ry={4} />
-      {[[14, 72], [46, 72], [30, 46]].map(([x, y]) => (
-        <g key={x} stroke={PAL.line} strokeWidth="1.4"><path d={`M${x} ${y + 6}H${x + 26}V${y + 30}H${x}Z`} fill={PAL.white} /><path d={`M${x} ${y + 6}L${x + 7} ${y}H${x + 33}L${x + 26} ${y + 6}Z`} fill={PAL.paper} /><path d={`M${x + 26} ${y + 6}L${x + 33} ${y}V${y + 24}L${x + 26} ${y + 30}Z`} fill={PAL.mist} /></g>
-      ))}
-      <path d="M96 50L108 14" stroke={PAL.steel} strokeWidth="6" /><ellipse cx="91" cy="64" rx="13" ry="17" fill={PAL.steel} transform="rotate(18 91 64)" /><path d="M80 60Q90 44 102 62Q92 74 80 60Z" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" />
-      {[[86, 88], [94, 92], [90, 98], [98, 99], [84, 96]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="2" fill={PAL.white} stroke={PAL.line} strokeWidth=".8" />)}
-    </g>
-  ),
+  'w.suiker': () => suikerpot(),
   // "het zout": the salt shaker, grains fall out.
   'w.zout': zout,
   // "de lunch": a sandwich, an apple and a glass at noon.

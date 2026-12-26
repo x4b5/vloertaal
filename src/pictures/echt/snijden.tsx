@@ -92,7 +92,13 @@ export const zagen = () => (
     {plankAchter()}
     <g transform="translate(120 0) scale(-1 1) translate(4 -6) rotate(27 54 88) translate(-2 22)">
       <Move kind="from" dx={-20}>
-        <Move kind="then" dx={20}>{zaagArt()}</Move>
+        <Move kind="then" dx={20}>
+          {zaagArt()}
+          {/* The hand, set back upright out of the saw's own slant */}
+          <g transform="translate(2 -22) rotate(-27 54 88) translate(-4 6) scale(-1 1) translate(-120 0)">
+            <Hand pose="grip" x={110.9} y={50.3} rotate={-124} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blueLight, PAL.blue]} arm={60} />
+          </g>
+        </Move>
       </Move>
     </g>
     {plankVoor()}
