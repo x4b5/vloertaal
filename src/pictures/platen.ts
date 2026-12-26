@@ -38,7 +38,7 @@ const PLATEN: Record<string, string> = {
   '0,0.98,-0.35': 'w.bezoekerspasje w.boodschappenlijstje w.ontvangstbewijs w.recept zg.zwartwit',
   'd1': 'w.bibliotheek w.minibar w.schap w.zekering',
   '0,0.92,-0.49': 'w.bijlage w.contract w.lening',
-  'd4': 'w.camera w.caravan w.ehbodoos w.kilo w.oven w.veiligheidskast',
+  'd4': 'w.camera w.ehbodoos w.kilo w.oven w.veiligheidskast',
   '0,1,-0.28': 'w.envelop w.roosterapp w.zorgverzekering',
   '0,0.86,-0.58': 'w.foto',
   '3,0.76,-0.34': 'w.foutmelding',
