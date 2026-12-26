@@ -67,8 +67,8 @@ export const natteVloer = teken('nattevloer', (p) => {
   for (const [x, y, s] of [[70, 178, 1.1], [116, 128, 0.8], [386, 150, 1], [420, 214, 0.8]]) p.g(`translate(${x} ${y}) scale(${s})`, () => p.p('M0 -30C12 -12 20 0 20 12C20 24 11 32 0 32S-20 24 -20 12C-20 0 -12 -12 0 -30Z', p.rad(-6, 4, 26, 34, [0, '#cdefff'], [0.5, '#4fb0e2'], [1, '#1a6fa6'])).e(-8, 12, 4, 7, '#ffffff', { o: 0.8 }));
 });
 
-/** The side of a car: door, window, handle, and a deep scratch in the paint. */
-export const autodeur = teken('autodeur', (p) => {
+/** The side of a car: doors, windows, a handle. Then a deep scratch in its paint. */
+export const autozij = teken('autozij', (p) => {
   const lijf = 'M12 236C120 222 360 220 468 232V414C360 424 120 424 12 414Z';
   p.v('M12 60H468V424H12Z', 'none', () => {
     p.p('M60 232L128 84C240 70 360 72 436 84L468 232Z', '#2b343a').p('M88 226L144 100C190 94 230 92 262 92V224Z', p.lin(90, 90, 260, 230, [0, '#dff2fa'], [0.5, '#8fb4c6'], [1, '#3e6072'])).p('M280 92C330 92 380 94 418 100L444 226H280Z', p.lin(280, 90, 440, 230, [0, '#b9d6e3'], [0.6, '#5f879a'], [1, '#2f4c5b'])).p('M118 226L172 97H206L152 226Z', '#ffffff', { o: 0.35 });
@@ -77,6 +77,8 @@ export const autodeur = teken('autodeur', (p) => {
     p.l('M84 230V414M270 224V420M452 232V414', '#0a2038', 5).l('M89 232V412M275 226V418', '#7cbcf0', 2, { o: 0.7 });
     p.p(blok(196, 272, 58, 16, 8), '#0a2038').p(blok(194, 268, 58, 15, 7), p.lin(0, 268, 0, 283, [0, '#ffffff'], [0.5, '#aab6bd'], [1, '#59656d']));
   });
+});
+export const krasplek = teken('krasplek', (p) => {
   const kras = 'M96 362C130 350 158 346 186 334C214 324 236 312 262 306C296 296 322 286 346 280C366 274 384 266 398 262';
   p.l(kras, '#0a2038', 9, { o: 0.5, t: 'translate(1 4)' }).l(kras, '#eef2f4', 5.4).l(kras, '#8d99a1', 1.8, { t: 'translate(0 1)' });
   p.l('M140 366C170 356 200 348 232 336M226 338L250 330M300 312C326 306 350 298 374 290M206 316C226 310 242 304 256 300', '#dfe6ea', 2.4);

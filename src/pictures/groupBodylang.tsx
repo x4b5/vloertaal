@@ -1,8 +1,8 @@
 import type { JSX } from 'react';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import { Handshake } from './handen';
 import { Arrow } from './kitMeer';
-import { Motion, Sparkle, Hand, Move, PAL, SKIN } from './kit';
+import { Motion, Sparkle, Hand, Move, PAL, SKIN, Ground } from './kit';
 import { ThumbUp } from './handwerk';
 
 /**
@@ -32,16 +32,14 @@ function SoundIn({ x, y }: { x: number; y: number }) {
 }
 
 export default {
-  // "een hand geven": to shake hands — two hands from both sides shake (the kit's handshake, as
-  // "de afspraak", w.afspraak, but without its tick), a short up-and-down arrow on each side.
+  // "een hand geven": to shake hands — Henk and Amina stand opposite each other and shake hands, both
+  // pleased.
   'w.handgeven': () => (
     <g>
-      <Handshake x={60} y={70} s={1.06} rotate={-8} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
-      {/* Short up-and-down arrows on both sides: the hands shake */}
-      <g stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" fill="none">
-        <path d="M22 28V50M17 33L22 27L27 33M17 45L22 51L27 45" />
-        <path d="M98 90V112M93 95L98 89L103 95M93 107L98 113L103 107" />
-      </g>
+      <Ground cx={60} cy={106} rx={48} ry={4} />
+      <Figure who="henk" x={27} y={106} s={1} step={0.15} hand={false} near={[[13, -61], [23, -62]]} />
+      <Figure who="amina" x={93} y={106} s={1} step={0.15} left hand={false} near={[[13, -61], [23, -62]]} />
+      <Handshake x={60} y={44} s={0.36} rotate={-4} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
@@ -58,12 +56,10 @@ export default {
     </g>
   ),
 
-  // "glimlachen": to smile — Jada, close up, with a warm smile; a sparkle beside her face.
+  // "glimlachen": to smile — Jada's face, large, with a clear smile.
   'w.glimlachen': () => (
     <g>
-      <Bust who="jada" x={58} y={124} scale={0.8} expr="pleased" />
-      <Sparkle x={100} y={40} r={9} color={PAL.yellow} />
-      <Sparkle x={18} y={58} r={6} color={PAL.yellow} />
+      <Bust who="jada" x={60} y={142} scale={1.12} expr="joy" />
     </g>
   ),
 

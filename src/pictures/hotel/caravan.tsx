@@ -27,19 +27,19 @@ export default {
       {/* The blue stripe along the side */}
       <path d="M24.6 70H108V75H24.4Z" fill={PAL.sky} />
       {/* The front window, the side window */}
-      <path d="M28 60Q29.6 48 38 47H50V62H28Z" fill={PAL.slate} />
+      <path d="M28 60Q29.6 48 38 47H43V62H28Z" fill={PAL.slate} />
       <path d="M33 58Q34 51 39 50" fill="none" stroke={PAL.ice} strokeWidth="2" opacity=".8" />
       <rect x="84" y="48" width="17" height="14" rx="1.6" fill={PAL.slate} />
       <path d="M88 58L94 51" stroke={PAL.ice} strokeWidth="2" opacity=".8" />
       {/* The door with its small window and handle */}
-      <rect x="58" y="46" width="18" height="44" rx="1.6" fill={PAL.paperShade} />
-      <path d="M58 70H76V75H58Z" fill={PAL.skyShade} />
-      <rect x="62" y="50" width="10" height="10" rx="1.4" fill={PAL.slate} />
-      <rect x="70" y="78" width="4" height="3" rx=".8" fill={PAL.steelDark} />
+      <rect x="48" y="46" width="18" height="44" rx="1.6" fill={PAL.paperShade} />
+      <path d="M48 70H66V75H48Z" fill={PAL.skyShade} />
+      <rect x="52" y="50" width="10" height="10" rx="1.4" fill={PAL.slate} />
+      <rect x="60" y="78" width="4" height="3" rx=".8" fill={PAL.steelDark} />
       {/* The wheel under its arch */}
-      <path d="M36 92A13 13 0 0 1 62 92Z" fill={PAL.slate} />
-      <circle cx="49" cy="95" r="9" fill={PAL.tyre} />
-      <circle cx="49" cy="95" r="4" fill={PAL.steel} />
+      <path d="M65 92A13 13 0 0 1 91 92Z" fill={PAL.slate} />
+      <circle cx="78" cy="95" r="9" fill={PAL.tyre} />
+      <circle cx="78" cy="95" r="4" fill={PAL.steel} />
       <Shine d="M30 52Q32 44 38 42" width={2.6} opacity={0.9} />
     </g>
   ),

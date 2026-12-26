@@ -5,9 +5,8 @@ import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
 import type { JSX } from 'react';
 import { Arrow, Cross } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust, StrangerBust } from './bust';
-import { Pose } from './poses';
+import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bust, StrangerBust, Figure } from './bust';
 
 /**
  * Word pictures, group 26 (keyed by id): words that were "abstract" (picture: false) but are
@@ -50,11 +49,10 @@ function BellyView() {
   return (
     <g>
       <Ground cx={58} cy={107} rx={34} ry={3.6} />
-      <Pose who="jada" x={52} y={60} s={1.08} lean={14} tilt={4} emotion="pain"
-        near={[[5, 21], [1, 40]]} far={[[1, 21], [-5, 40]]}
-        nearArm={[[-3, -13], [9, -7]]} farArm={[[12, -14], [10, -8.6]]} />
-      {/* Where it hurts */}
-      <Motion x={74} y={52} dir={0} spread={80} n={3} len={8} gap={6} color={PAL.red} width={3.8} />
+      <Figure who="stranger" trui={[PAL.sky, PAL.skyShade]} x={60} y={106} s={1.02} step={0.1} />
+      {/* Where the belly is */}
+      <circle cx="60" cy="53" r="13" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
+      <Arrow from={[104, 53]} to={[79, 53]} color={PAL.sky} width={6} head={10} />
     </g>
   );
 }
@@ -70,7 +68,8 @@ export default {
     </g>
   ),
 
-  // "de buik": the belly — Jada from the front, half length, both hands on her belly
+  // "de buik": the belly — a person from the front, a yellow ring round the belly and a blue arrow to
+  // it. No pain.
   'w.buik': () => (
     <g>
       <BellyView />

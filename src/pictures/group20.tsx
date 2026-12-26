@@ -215,8 +215,8 @@ export default {
     </g>
   ),
 
-  // "de cent": the cent — one small copper cent standing in front, its thick rim and its shine, and behind
-  // it a big euro coin (silver ring, gold centre) for the size: the cent is the small one.
+  // "de cent": the cent — two coins with their value on them: 1 cent, copper, in front, and 10 cent
+  // behind it.
   'w.cent': cent,
 
   // "de liter": the litre — a see-through measuring jug, filled with water up to its top line.

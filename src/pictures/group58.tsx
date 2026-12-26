@@ -1,3 +1,4 @@
+import { veegsel } from './echt/elfde';
 import { cementzak } from './echt/negende';
 import { specie, vuist } from './echt/zevende';
 import { mortelkuip } from './echt/slotronde';
@@ -134,16 +135,12 @@ export default {
     </g>
   ),
 
-  // "de handveger": the hand brush — from the side, a wooden back running out into a long handle with
-  // a hanging hole, soft yellow bristles splaying out at the bottom, a little heap of sand.
-  // On the intro card the brush sweeps in from the left towards the heap of sand.
+  // "de handveger": the hand brush — a wooden hand brush with dark bristles, and dust and crumbs in
+  // front of it.
   'w.handveger': () => (
     <g strokeLinejoin="round">
       <Ground cx={58} cy={102} rx={50} ry={4.5} />
-      {/* The sand */}
-      <path d="M84 102Q86 93 92 93Q96 88 101 93Q108 95 109 102Z" fill={PAL.card} />
-      <path d="M101 93Q108 95 109 102H102Q104 97 101 93Z" fill={PAL.cardShade} />
-      <circle cx="79" cy="100" r="2.4" fill={PAL.card} />
+      {veegsel()}
       <Move kind="from" dx={-26}>
       <g transform="translate(-80 -78) scale(1.68)">{handveger()}</g>
       </Move>

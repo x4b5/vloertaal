@@ -90,7 +90,7 @@ function ShelfRow({ pick }: { pick: 'front' | 'back' }) {
       <path d="M24 104L32 108V112L24 108Z" fill={PAL.steelDark} />
       <path d="M32 108L118 63V67L32 112Z" fill={PAL.steelDark} />
       {boxes.map((b) => (
-        <g key={b.x} opacity={b === target ? 1 : 0.55}>
+        <g key={b.x} filter={b === target ? undefined : 'grayscale(1) brightness(1.12)'}>
           <Box x={b.x} y={b.y} w={b.w} h={b.h} depth={b.d} tape={b === target} />
         </g>
       ))}

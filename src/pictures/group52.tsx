@@ -302,8 +302,8 @@ export default {
         <Pose who="bram" x={36} y={65} s={0.94} lean={30} tilt={-6} expr="neutral" gaze={[1, 0]}
           near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
           hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]} />
-        <Hand pose="side" x={67} y={47} rotate={8} scale={0.3} skin={SKIN.bram} />
-        <Hand pose="side" x={65.4} y={51.6} rotate={6} scale={0.3} skin={SKIN.bram} />
+        <Hand pose="rand" x={66.4} y={48} rotate={4} scale={0.34} skin={SKIN.bram} />
+        <Hand pose="rand" x={65} y={53.6} rotate={4} scale={0.34} skin={SKIN.bram} />
       </Move>
       <Arrow from={[68, 16]} to={[112, 16]} color={PAL.sky} />
     </g>

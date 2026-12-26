@@ -1,3 +1,7 @@
+import { politieJas } from './echt/elfde';
+import { PolitiePet } from './echt/streng';
+import { VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
 import { ictafdeling } from './echt/achtste';
 import { HandRug } from './handrug';
 import { lezen } from './echt/vierde';
@@ -17,8 +21,8 @@ import { oliedruppel, oliekan } from './echt/schuur';
 import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
 import { CurveArrow } from './kitMeer';
-import { Motion, Sparkle, BUST, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
-import { Bust, StrangerBust } from './bust';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Bust } from './bust';
 import { Auto } from './echt/voertuigen';
 
 /**
@@ -157,37 +161,6 @@ function Envelope({ x, y, w, h }: { x: number; y: number; w: number; h: number }
       <rect x={x} y={y + 3} width={w} height={h} rx="4" fill={PAL.paperShade} />
       <rect x={x} y={y} width={w} height={h} rx="4" fill={PAL.white} />
       <path d={`M${x + 2} ${y + 3}L${x + w / 2} ${y + h * 0.58}L${x + w - 2} ${y + 3}`} fill="none" stroke={PAL.mist} strokeWidth="3" strokeLinecap="round" />
-    </g>
-  );
-}
-
-/** The stranger (StrangerBust) as a police officer: the uniform, the cap and the badge over his suit. */
-function PoliceOfficer() {
-  const id = `po-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return (
-    <g>
-      <StrangerBust x={60} y={124} scale={0.8} />
-      <g transform="translate(60 124) scale(0.8) translate(-60 -134)">
-        <defs>
-          <clipPath id={id}><path d={BUST} /></clipPath>
-        </defs>
-        {/* The uniform: navy with its lighter rim, the light-blue shirt in the V */}
-        <path d={BUST} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
-        <g clipPath={`url(#${id})`}>
-          <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={PAL.navyShade} />
-          <path d="M48 92.8L60 112L72 92.8Z" fill={PAL.blueLight} />
-          <path d="M60 112V134" stroke={PAL.navyShade} strokeWidth="1.6" />
-          <rect x="18" y="104" width="16" height="9" rx="1.6" fill={PAL.sky} />
-        </g>
-        {/* The gold badge on the chest */}
-        <path d="M74 110L80 107L86 110V117Q86 121 80 124Q74 121 74 117Z" fill={PAL.yellow} />
-        <path d="M80 107L86 110V117Q86 121 80 124Z" fill={PAL.yellowShade} />
-        {/* The peaked cap */}
-        <path d="M40 42Q40 20 60 19Q80 20 80 42Z" fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2" />
-        <rect x="40" y="37" width="40" height="7" fill={PAL.blue} />
-        <path d="M38 44H82Q80 52 60 52Q40 52 38 44Z" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="1.6" />
-        <path d="M60 25L64 28V32Q64 34 60 36Q56 34 56 32V28Z" fill={PAL.yellow} />
-      </g>
     </g>
   );
 }
@@ -578,10 +551,14 @@ export default {
     </g>
   ),
 
-  // "de agent": the police officer — round 8 (5 December 2026): not one of the cast (Henk is the boss),
-  // but the stranger in a dark-blue police uniform: a peaked cap with a badge, a light-blue
-  // shirt collar, a gold badge on the chest and a shoulder patch (neutral, no weapon).
-  'w.agent': () => <PoliceOfficer />,
+  // "de agent": the police officer — a stranger in the uniform of the Dutch police: the cap, and a dark
+  // jacket with the yellow band POLITIE (the real uniform has that text).
+  'w.agent': () => (
+    <g>
+      <BustBody who="henk" trui={[PAL.navy, PAL.navyShade]} x={60} y={124} scale={0.84} kop={(look) => <VreemdeKop look={look} />} wear={politieJas()} />
+      <PolitiePet x={60} y={124} scale={0.84} />
+    </g>
+  ),
 
   /* ---------------------------------------------------------------------------------------
    * l.login / l.phish: logging in; fake e-mails

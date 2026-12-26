@@ -1,3 +1,4 @@
+import { etensbord } from './echt/elfde';
 import { koksjas, koksmuts } from './echt/bijmensen';
 import { afwas } from './echt/allerlei';
 import { glas } from './echt/dagelijks';
@@ -27,20 +28,6 @@ import { terras, tafel } from './echt/magazijn';
  */
 
 const TINT = '#e3f5ff';
-
-/** A plate seen at an angle: a depth edge, the rim with a blue band, the well. */
-function Plate({ cx, cy, rx, ry, band = true }: { cx: number; cy: number; rx: number; ry: number; band?: boolean }) {
-  return (
-    <g>
-      <ellipse cx={cx} cy={cy + Math.max(2, ry * 0.14)} rx={rx} ry={ry} fill={PAL.steel} />
-      <Shade color={PAL.mist} opacity={0.8} at={[cx + rx, cy, rx * 0.55, ry * 1.3]}>
-        <ellipse cx={cx} cy={cy} rx={rx} ry={ry} fill={PAL.paper} />
-      </Shade>
-      {band && <ellipse cx={cx} cy={cy} rx={rx * 0.84} ry={ry * 0.82} fill="none" stroke={PAL.blueLight} strokeWidth={Math.max(1.4, rx * 0.07)} />}
-      <ellipse cx={cx} cy={cy + ry * 0.05} rx={rx * 0.6} ry={ry * 0.56} fill={PAL.paperShade} />
-    </g>
-  );
-}
 
 /** A plate standing on its edge, seen almost from the side (in a sink or a rack). */
 function PlateUp({ cx, cy, rx = 6, ry = 20, rot = 0 }: { cx: number; cy: number; rx?: number; ry?: number; rot?: number }) {
@@ -111,14 +98,9 @@ export default {
     </g>
   ),
 
-  // "het bord": the plate — one empty plate with a blue band, seen at an angle (no food: "eten")
-  'w.bord': () => (
-    <g>
-      <Ground cx={60} cy={98} rx={46} ry={6} />
-      <Plate cx={60} cy={60} rx={48} ry={33} />
-      <Shine d="M24 50Q30 36 48 31" width={4} opacity={0.9} />
-    </g>
-  ),
+  // "het bord": the plate — a white dinner plate on the table: a raised rim with a thin blue line, the
+  // well lies deeper.
+  'w.bord': () => etensbord(),
 
   // "het glas": the glass — one tall empty drinking glass, light blue
   'w.glas': glas,

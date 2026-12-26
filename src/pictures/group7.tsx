@@ -98,15 +98,11 @@ export default {
       {/* Side and top faces, the top caved in on the right */}
       <path d="M82 46L100 34L100 90L82 102Z" fill={PAL.cardShade} stroke={PAL.cardShade} strokeWidth="2" />
       <path d="M18 46L36 34H70L78 42L92 38L100 34L82 46Z" fill="#f0c48a" stroke="#f0c48a" strokeWidth="2" />
-      <path d="M70 34L76 44L90 38" fill="none" stroke={PAL.cardDark} strokeWidth="2.4" strokeLinecap="round" />
       {/* Front face with a dented top-right corner */}
       <path d="M18 48Q18 46 20 46H66L74 54L82 50V100Q82 102 80 102H20Q18 102 18 100Z" fill={PAL.card} />
-      <path d="M66 46L74 54L82 50" fill="none" stroke={PAL.cardShade} strokeWidth="3" strokeLinecap="round" />
       {/* Rip with a torn flap */}
       <path d="M30 66L38 60L44 68L52 62L58 72L54 84L46 80L38 88L32 80Z" fill={PAL.brown} />
       <path d="M52 62L64 58L58 72Z" fill="#f0c48a" />
-      {/* Crease lines */}
-      <path d="M24 92L34 86M62 88L74 94M70 64L78 70" stroke={PAL.cardDark} strokeWidth="2.2" strokeLinecap="round" />
       <path d="M21 50H60" stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
     </g>
   ),
