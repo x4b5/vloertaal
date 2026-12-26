@@ -1,3 +1,4 @@
+import { gratislabel } from './echt/vijfentwintigste';
 import { couvert, loep, loepglans, warmbord } from './echt/drieentwintigste';
 import { prop } from './echt/veertiende';
 import { aankleden } from './echt/zesde';
@@ -190,15 +191,12 @@ export default {
   // "gratis": free — a price tag that says €0, with sparkles: it costs nothing
   'w.gratis': () => (
     <g>
+      {gratislabel()}
       <g transform="rotate(-14 60 62)">
-        <path d="M16 62L36 34H100Q106 34 106 40V84Q106 90 100 90H36Z" fill={PAL.leafShade} stroke={PAL.leafShade} strokeWidth="6" strokeLinejoin="round" transform="translate(0 4)" />
-        <path d="M16 62L36 34H100Q106 34 106 40V84Q106 90 100 90H36Z" fill={PAL.leaf} stroke={PAL.leaf} strokeWidth="6" strokeLinejoin="round" />
-        <circle cx="32" cy="62" r="5" fill={PAL.white} />
         <EuroSign cx={56} cy={62} s={11} color={PAL.white} width={5} />
         <Digits x={74} y={46} h={32} text="0" color={PAL.white} width={6} />
-        <Shine d="M40 40H62" width={3} opacity={0.6} />
       </g>
-      <path d="M32 58Q20 40 30 22" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
+      <path d="M31 68Q15 44 30 22" fill="none" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
       <Sparkle x={98} y={22} r={9} />
       <Sparkle x={104} y={98} r={6} />
     </g>

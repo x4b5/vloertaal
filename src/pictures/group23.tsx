@@ -1,3 +1,4 @@
+import { bureaucomputer } from './echt/vijfentwintigste';
 import { nummer } from './echt/vierde';
 import { Padlock } from './gedeeld';
 import { bakjeAchter, bakjeVoor } from './echt/slotronde';
@@ -363,26 +364,7 @@ export default {
   ),
 
   // "de computer": a desktop monitor on its stand, and a keyboard
-  'w.computer': () => (
-    <g>
-      <Ground cy={106} rx={46} ry={4} />
-      <path d="M52 76H68L72 92H48Z" fill={PAL.steel} />
-      <rect x="40" y="90" width="40" height="6" rx="3" fill={PAL.slate} />
-      <Shade color={PAL.slateDark} opacity={1} at={[112, 46, 10, 40]}>
-        <rect x="10" y="12" width="100" height="66" rx="7" fill={PAL.slate} />
-      </Shade>
-      <rect x="16" y="18" width="88" height="52" rx="3" fill={PAL.sky} />
-      {/* Two windows on the screen */}
-      <rect x="22" y="24" width="40" height="28" rx="2" fill={PAL.white} />
-      <rect x="22" y="24" width="40" height="6" rx="2" fill={PAL.ice} />
-      <rect x="58" y="36" width="40" height="28" rx="2" fill={PAL.paper} />
-      <rect x="58" y="36" width="40" height="6" rx="2" fill={PAL.yellowLight} />
-      <path d="M64 50H90M64 56H82" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M14 98H106L110 108H10Z" fill={PAL.mist} />
-      <path d="M22 102H98" stroke={PAL.steel} strokeWidth="2" strokeDasharray="4 3" />
-      <Shine d="M14 18Q14 14 18 14" opacity={0.4} />
-    </g>
-  ),
+  'w.computer': bureaucomputer,
 
   // "het tempo": a speed dial (green to red, the needle high) over a hand scanner
   // On the intro card: the needle swings up from the green to the red (fast).
