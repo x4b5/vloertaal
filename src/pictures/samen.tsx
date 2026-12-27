@@ -37,14 +37,6 @@ export function Fingers({ x, y, turn = 0, s = 1, r = false, skin }: { x: number;
   );
 }
 
-/** One whole sleeve of an arm that leans on a table: the outline `d` from the shoulder round the elbow to the wrist, and its folds. */
-export const Leunmouw = ({ d, c, plooi }: { d: string; c: [string, string]; plooi?: string }) => (
-  <>
-    <path d={d} fill={c[0]} stroke={c[1]} strokeWidth=".5" strokeLinejoin="round" />
-    {plooi && <path className="pic-fine" d={plooi} fill="none" stroke={c[1]} strokeWidth="1.1" strokeLinecap="round" />}
-  </>
-);
-
 const SLEEVE = {
   amina: [PAL.green, PAL.greenShade], bram: [PAL.blue, PAL.blueShade], henk: [PAL.navyLight, PAL.navy],
 } satisfies Record<string, [string, string]>;

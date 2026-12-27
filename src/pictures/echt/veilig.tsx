@@ -92,17 +92,6 @@ export const sappak = teken('veilig-sappak', (p) => {
   p.p('M128 274C138 264 150 266 154 274C146 282 136 282 128 274Z', '#3f8f3a').l('M62 262V370', '#ffffff', 3, { o: 0.8 });
 });
 
-/** The kitchen table with a checked cloth hanging over its edge, seen from the front; the top runs from y 318 to 372. */
-export const tafelkleed = teken('veilig-tafel', (p) => {
-  const rand = 'M34 318H446L470 372V424C450 432 436 420 416 426C396 432 380 420 358 426C336 432 318 420 296 426C274 432 256 420 234 426C212 432 196 420 174 426C152 432 136 420 114 426C92 432 74 420 54 426L10 424V372Z';
-  p.v(rand, '#fdfaf4', () => {
-    for (let i = 0; i < 12; i++) { const [a, b] = [34 + i * 34.4, 10 + i * 38.4]; p.p(`M${a} 318H${a + 17.2}L${b + 19.2} 372H${b}Z`, '#cf3b2a', { o: 0.5 }).p(`M${b} 372H${b + 19.2}V434H${b}Z`, '#cf3b2a', { o: 0.5 }); }
-    for (const [y, h] of [[322, 9], [342, 13], [378, 17], [410, 17]]) p.p(blok(0, y, 480, h, 0), '#cf3b2a', { o: 0.5 });
-    p.p('M10 372H470V384H10Z', '#4d120a', { o: 0.22 });
-    for (let i = 0; i < 8; i++) p.p(`M${40 + i * 58} 380C${46 + i * 58} 400 ${42 + i * 58} 416 ${36 + i * 58} 430H${58 + i * 58}C${56 + i * 58} 410 ${54 + i * 58} 394 ${40 + i * 58} 380Z`, '#4d120a', { o: 0.2 });
-    p.p('M10 372L34 318H200L160 434H0Z', '#ffffff', { o: 0.14 });
-  });
-});
 /** A desk lamp on two sprung arms, its shade turned down to the right. */
 export const leeslamp = teken('veilig-leeslamp', (p: Teken) => {
   p.gloed(182, 262, 96, 80, '#fff0b0', 0.55);

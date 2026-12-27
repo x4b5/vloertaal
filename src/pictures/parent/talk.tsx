@@ -1,15 +1,13 @@
-import { Armen, Plaats } from '../echt/tafelmens';
-import { tafelvlak } from '../echt/aantafel';
+import { Armen, KindPlaats, KindSchrijft, Plaats } from '../echt/tafelmens';
+import { kleedvlak, tafelvlak } from '../echt/aantafel';
 import { meetpost } from '../echt/figspul2';
-import { leeslamp, schrift, tafelkleed } from '../echt/veilig';
+import { leeslamp, schrift } from '../echt/veilig';
 import { klasKinderen, schoolbord } from '../echt/achter';
-import { Leunmouw } from '../samen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
 import { Ground, PAL, SKIN, Shine } from '../kit';
-import { WritingHand } from '../handwerk';
 
 export default {
   // "het oudergesprek": the talk between parent and teacher — a mother (Jada) and the teacher (Henk)
@@ -51,13 +49,13 @@ export default {
   // tablecloth), writing in an open exercise book under a desk lamp.
   'w.huiswerk': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <ChildBust x={64} y={95} scale={0.8} skin={SKIN.bram} hair="short" tone="brown" shirt={[PAL.red, PAL.redShade]} />
-      {tafelkleed()}
-      <g transform="translate(-3 13) scale(.86)">{leeslamp()}</g>
-      {schrift()}
-      {/* His arm from the shoulder, the elbow on the table, his hand writing with the pencil */}
-      <Leunmouw c={[PAL.red, PAL.redShade]} d="M80 65.4C91 65 102 71 107.6 79.8C111 85.6 109.8 91.6 104.4 92.6C100 93 97 92 93 91.6L92.6 82.2C94.8 82.6 97.4 82.6 99 81.6C94 78 88 76.4 82 76.6Z" plooi="M99 81.6Q102.6 81.8 105 79.8M100.6 84Q104.6 84.6 107.6 82.4M85 69.6Q91.6 70.8 96 74.6" />
-      <WritingHand x={68} y={92} scale={0.44} rotate={-18} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+      <KindPlaats x={68} k={0.8} y={82} kleur={PAL.red}>
+        <ChildBust x={68} y={82} scale={0.8} skin={SKIN.bram} hair="short" tone="brown" look={[-0.2, 1]} shirt={[PAL.red, PAL.redShade]} />
+      </KindPlaats>
+      {kleedvlak()}
+      <g transform="translate(-4 24) scale(.86)">{leeslamp()}</g>
+      <g transform="translate(4 29.400) scale(1 .85)">{schrift()}</g>
+      <KindSchrijft x={68} k={0.8} y={82} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} />
     </g>
   ),
 

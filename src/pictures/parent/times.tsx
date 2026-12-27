@@ -1,4 +1,4 @@
-import { Armen, Romp } from '../echt/tafelmens';
+import { Armen, KindArmen, KindPlaats, Plaats, Romp } from '../echt/tafelmens';
 import { leuningLeer, tafelvlak } from '../echt/aantafel';
 import { dichteSchool } from '../echt/straat';
 import { Zon } from '../echt/vast';
@@ -49,27 +49,40 @@ export default {
   // carer (Amina) with them, their school bags on hooks on the wall and the low afternoon sun in the window.
   'w.bso': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(0 -6)">
       {/* The window with the low afternoon sun */}
       <rect x="80" y="8" width="30" height="28" rx="2" fill={PAL.slate} />
       <rect x="83" y="11" width="24" height="22" rx="1" fill={PAL.yellowShine} />
       <path d="M86 33A9 9 0 0 1 104 33Z" fill={PAL.orange} />
       <path d="M95 11V33M83 22H107" stroke={PAL.slate} strokeWidth="2.4" />
       {/* The rail with the school bags */}
-      <rect x="10" y="14" width="62" height="4" rx="1.5" fill={PAL.woodShade} />
-      {Bag(22, 18, PAL.red, PAL.redShade)}
-      {Bag(41, 18, PAL.blue, PAL.blueShade)}
-      {Bag(60, 18, PAL.green, PAL.greenShade)}
+      <rect x="10" y="11" width="62" height="4" rx="1.5" fill={PAL.woodShade} />
+      {Bag(22, 15, PAL.red, PAL.redShade)}
+      {Bag(41, 15, PAL.blue, PAL.blueShade)}
+      {Bag(60, 15, PAL.green, PAL.greenShade)}
+      </g>
       {/* The carer and two school children behind the table */}
-      <Bust who="amina" x={90} y={95} scale={0.52} expr="pleased" bold />
-      <ChildBust x={28} y={94} scale={0.42} skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.red, PAL.redShade]} expr="pleased" bold />
-      <ChildBust x={58} y={94} scale={0.42} skin={SKIN.bram} hair="bob" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
-      {/* The low table with a puzzle and blocks */}
-      <Blad x0={8} x1={116} y={87} h={4.6} />
-      <Voorkant x0={12} x1={112} y={95} floor={126} />
-      <rect x="32" y="80" width="12" height="7" rx="1" fill={PAL.red} />
-      <rect x="44" y="80" width="12" height="7" rx="1" fill={PAL.yellow} />
-      <rect x="60" y="76" width="9" height="11" rx="1" fill={PAL.sky} />
-      <rect x="69" y="80" width="9" height="7" rx="1" fill={PAL.green} />
+      <KindPlaats x={22} k={0.47} y={86} kleur={PAL.red}>
+        <ChildBust x={22} y={86} scale={0.47} skin={SKIN.jada} hair="curls" tone="dark" shirt={[PAL.red, PAL.redShade]} expr="pleased" bold />
+      </KindPlaats>
+      <KindPlaats x={55} k={0.47} y={86} kleur={PAL.sky}>
+        <ChildBust x={55} y={86} scale={0.47} skin={SKIN.bram} hair="bob" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
+      </KindPlaats>
+      <Plaats who="amina" x={93} k={0.52} y={84}>
+        <Bust who="amina" x={93} y={84} scale={0.52} expr="pleased" bold />
+      </Plaats>
+      {/* The table with blocks */}
+      {tafelvlak()}
+      <KindArmen x={22} k={0.47} y={86} skin={SKIN.jada} sleeve={[PAL.red, PAL.redShade]} />
+      <KindArmen x={55} k={0.47} y={86} skin={SKIN.bram} sleeve={[PAL.sky, PAL.skyShade]} />
+      <Armen who="amina" x={93} k={0.52} y={84} sleeve={[PAL.green, PAL.greenShade]} />
+      {([[33.500, 112, 'red'], [44.500, 112, 'yellow'], [39, 102, 'sky'], [70, 112, 'green']] as const).map(([x, y, c]) => (
+        <g key={x} strokeWidth=".6">
+          <path d={`M${x - 5} ${y - 9}L${x - 2} ${y - 12}H${x + 8}L${x + 5} ${y - 9}Z`} fill={PAL[c]} /><path d={`M${x - 5} ${y - 9}L${x - 2} ${y - 12}H${x + 8}L${x + 5} ${y - 9}Z`} fill={PAL.white} opacity=".4" />
+          <path d={`M${x - 5} ${y - 9}H${x + 5}V${y + 1}H${x - 5}Z`} fill={PAL[c]} />
+          <path d={`M${x + 5} ${y - 9}L${x + 8} ${y - 12}V${y - 2}L${x + 5} ${y + 1}Z`} fill={PAL[`${c}Shade`]} />
+        </g>
+      ))}
     </g>
   ),
 
