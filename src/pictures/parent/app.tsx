@@ -7,10 +7,10 @@ import { schoolbus } from '../echt/voertuigen';
 import { Zon } from '../echt/vast';
 import { rugtasOranje, trommelDicht, voordeurOpen } from '../echt/bijmensen';
 import type { JSX } from 'react';
-import { Bust } from '../bust';
+import { Bust, Figure } from '../bust';
 import { Child } from '../child';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shine } from '../kit';
 import { stukken } from '../echt/textiel';
 
 /** A sneaker from the side, toe right, its heel at (x, y) on the floor; `c` is the upper [colour, shade]. */
@@ -127,7 +127,7 @@ export default {
   'w.schoolreisje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Zon x={18} y={16} r={9} />
-      <g transform="translate(56 0) scale(.62)">{boom()}</g>
+      <g transform="translate(53 1.500) scale(.6)">{boom()}</g>
       {schoolbus()}
     </g>
   ),
@@ -161,12 +161,12 @@ export default {
       >
         <g transform="translate(-4.4 -42.4) scale(.56)">{rugtasOranje()}</g>
       </Child>
-      {/* The parent's hand from the left, the lunch box on the palm */}
-      <Hand pose="palm" x={39} y={76.500} rotate={90} scale={0.54} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={76} mirror />
-      <g transform="translate(29 35.500) scale(.56)">
+      {/* The parent, who holds out the lunch box */}
+      <Figure who="amina" x={27} y={106} s={0.98} step={0.25} expr="pleased" gaze={[1, 0.8]} near={[[16, -58], [25, -48.500]]} />
+      <g transform="translate(29 31.500) scale(.56)">
         {trommelDicht()}
       </g>
-      <CurveArrow from={[22, 34]} to={[60, 30]} bend={-10} color={PAL.sky} width={7} head={12} />
+      <CurveArrow from={[41, 24]} to={[66, 24]} bend={-6} color={PAL.sky} width={5} head={10} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -271,3 +271,61 @@ export const schepMetPuin = langeSchep('schep-puin', (p) => {
     p.p('M-15 -8L-10 -13H17V5L12 10H-15Z', tint(c, -0.4), { t }).p('M-15 -8H12V10H-15Z', c, { t }).p('M-15 -8L-10 -13H17L12 -8Z', tint(c, 0.35), { t });
   }
 });
+
+/** One leaf on a twig, from its stalk at (x, y), `l` long, pointing `a` radians: a pointed oval that bends a little. */
+const blaadje = (x: number, y: number, l: number, a: number) => {
+  const [c, s] = [Math.cos(a), Math.sin(a)];
+  const q = (u: number, v: number) => `${r1(x + (u * c - v * s) * l)} ${r1(y + (u * s + v * c) * l)}`;
+  return `M${q(0, 0)}C${q(0.2, -0.36)} ${q(0.7, -0.3)} ${q(1, 0.06)}C${q(0.7, 0.26)} ${q(0.25, 0.3)} ${q(0, 0)}Z`;
+};
+
+/** A shrub in the garden: stems from one foot, leaves that lie over each other from dark (inside) to light (where the sun falls); `scheut`: one long shoot at the top right, cut at (193, 204). */
+const bladstruik = (id: string, scheut: boolean) => teken(id, (p) => {
+  let zaad = 7;
+  const w = () => { zaad = (zaad * 16807) % 2147483647; return zaad / 2147483647; };
+  p.grond(122, 424, 104, 13, 0.4);
+  const tak = (d: string, b: number) => p.l(d, '#4a2f18', b + 2).l(d, '#8a5f38', b).l(d, '#c49a68', b * 0.3, { t: `translate(${-b * 0.2} 0)` });
+  for (const [d, b] of [['M116 424C108 370 76 320 58 256', 9], ['M120 424C118 360 108 290 104 206', 10], ['M126 424C134 366 160 330 182 288', 9], ['M112 424C92 396 62 372 42 338', 7], ['M130 424C146 400 160 384 172 350', 6]] as const) tak(d, b);
+  const laag = (n: number, k: string, r0: number, rr: number, l: number, dx: number, dy: number) => {
+    let d = '';
+    for (let i = 0; i < n; i++) {
+      const a = w() * Math.PI * 2, r = r0 + rr * Math.sqrt(w());
+      // Wider at the top than at the foot, with an uneven edge
+      const y = 278 + dy + Math.sin(a) * r * 104, x = 118 + dx + Math.cos(a) * r * (92 - Math.max(0, y - 300) * 0.26) + Math.sin(y * 0.09) * 8;
+      d += blaadje(x, y, l * (0.8 + w() * 0.5), Math.atan2(y - 330, x - 118) + (w() - 0.5) * 1.7);
+    }
+    p.p(d, k);
+  };
+  laag(120, '#1d4a22', 0, 0.9, 30, 0, 6); laag(110, '#2f6b2e', 0, 0.98, 27, 0, 2);
+  laag(95, '#4a8a38', 0, 0.98, 25, -6, -8); laag(60, '#74b04c', 0, 0.86, 23, -20, -28); laag(26, '#a5d072', 0, 0.7, 19, -32, -46);
+  if (!scheut) return;
+  // The long shoot that is being cut, clear of the leaves
+  tak('M160 296C176 280 190 250 193 206', 8); p.e(193, 205, 5.500, 2.500, '#f0d9ae');
+  p.p(blaadje(186, 262, 28, 0.2) + blaadje(180, 274, 26, -2.6), '#2f6b2e').p(blaadje(191, 238, 27, -0.5) + blaadje(172, 284, 28, 0.7), '#5a9a3c').p(blaadje(178, 292, 32, -2.9) + blaadje(150, 312, 30, -0.9) + blaadje(148, 286, 28, 0.5), '#4a8a38').p(blaadje(152, 306, 26, -0.3), '#74b04c');
+});
+export const snoeistruik = bladstruik('snoeistruik', true);
+export const struik = bladstruik('struik', false);
+
+/** The top that was cut off the shoot, lying on the ground: twigs with their leaves. */
+export const snoeitak = teken('snoeitak', (p) => {
+  p.grond(268, 428, 56, 7, 0.32);
+  for (const [d, b] of [['M222 424C250 416 280 414 312 398', 7], ['M262 417C274 404 284 396 290 382', 4]] as const) p.l(d, '#4a2f18', b + 2).l(d, '#8a5f38', b).l(d, '#c49a68', b * 0.3);
+  p.e(221, 424, 3, 5, '#f0d9ae');
+  p.p([[250, 417, 1.1], [276, 412, 0.9], [300, 404, 0.8], [290, 384, 0.1], [278, 398, 2.9]].map(([x, y, a]) => blaadje(x!, y!, 27, a!)).join(''), '#2f6b2e');
+  p.p([[246, 418, -1.9], [268, 413, -2.2], [311, 398, 0.1], [310, 398, -0.8], [290, 383, -1.4], [290, 384, -2.3], [296, 406, -1]].map(([x, y, a]) => blaadje(x!, y!, 28, a!)).join(''), '#5a9a3c');
+});
+
+/** Long loppers, their bolt at (0, 0): the hook and the lower handle (to (112, 14)), and the upper handle (to (100, -26)). */
+const greep = (p: Teken, x: number, y: number) => {
+  const [mx, my] = [x * 0.52, y * 0.3];
+  p.l(`M4 ${y > 0 ? 3 : -3}Q${mx} ${my} ${r1(x * 0.62)} ${r1(y * 0.62)}`, '#39434a', 9).l(`M4 ${y > 0 ? 3 : -3}Q${mx} ${my} ${r1(x * 0.62)} ${r1(y * 0.62)}`, '#c3ced5', 5);
+  p.l(`M${r1(x * 0.58)} ${r1(y * 0.56)}L${x} ${y}`, '#7a1710', 13).l(`M${r1(x * 0.58)} ${r1(y * 0.56)}L${x} ${y}`, '#d8402f', 10).l(`M${r1(x * 0.62)} ${r1(y * 0.6 - 2.5)}L${x - 4} ${r1(y - 2.5)}`, '#ffb0a0', 2, { o: 0.8 });
+};
+export const takkenschaar = teken('takkenschaar', (p) => {
+  greep(p, 126, -26); greep(p, 128, 14);
+  p.p('M8 7C-14 13 -44 13 -62 1C-66 -3 -60 -6 -56 -4C-40 4 -20 3 -4 -7Z', p.lin(0, -6, 0, 18, [0, '#c3ced5'], [1, '#4b565e']));
+});
+export const takkenmes = teken('takkenmes', (p) => {
+  p.p('M8 -7C-14 -17 -44 -16 -64 -4C-46 0 -22 5 -2 7Z', p.lin(0, -20, 0, 8, [0, '#8d9aa3'], [0.55, '#dfe5e8'], [1, '#ffffff'])).l('M-62 -4C-46 0 -22 5 -4 6', '#ffffff', 1.6);
+  p.e(1, 1, 9, 9, '#39434a').e(0, 0, 7.500, 7.500, p.lin(-6, -6, 6, 6, [0, '#ffffff'], [1, '#7f8c95'])).p('M-4 -1H4V1H-4Z', '#39434a');
+});
