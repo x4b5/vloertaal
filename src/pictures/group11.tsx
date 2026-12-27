@@ -1,8 +1,9 @@
+import { Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
 import { klokBlauw } from './echt/dertigste';
 import { JAS, TRUI, VreemdeKop } from './leven/vreemde';
 import { BustBody } from './bustBody';
 import { CallButton } from './gedeeld';
-import { Leunmouw } from './samen';
 import { kamerdeur } from './echt/vakdingen';
 import { cursisten } from './echt/achter';
 import { Thermometer } from './echt/thermometer';
@@ -277,18 +278,21 @@ export default {
   // "het examen": the exam — Amina at a desk with a test paper, a stopwatch running.
   // On the intro card: the stopwatch's hand runs on (three rounds: the time keeps running).
   'w.examen': () => (
-    <g>
-      {/* The test paper flat on the desk, her arm from the shoulder, the elbow on the desk, the hand writing */}
-      <Bust who="amina" x={46} y={94} scale={0.72} emotion="serious" gaze={[-0.4, 1]} />
-      <rect x="4" y="84" width="112" height="20" rx="2.500" fill={PAL.card} />
-      <rect x="4" y="101" width="112" height="25" fill={PAL.cardShade} />
-      <path d="M18 84H66L71 97H11Z" fill={PAL.paperShade} transform="translate(0 1.200)" />
-      <path d="M18 84H66L71 97H11Z" fill={PAL.white} />
-      <path d="M20.5 88.4L22.4 90.2L26 86.4" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
-      <path d="M30 88.4H40M28 93.4H38" stroke={PAL.line} strokeWidth="2" />
-      <rect x="18.600" y="91.400" width="4.600" height="4" rx=".8" fill="none" stroke={PAL.line} strokeWidth="1.2" />
-      <Leunmouw c={[PAL.green, PAL.greenShade]} d="M67 69.5C76 69 85.5 74 91 83C94.5 89 93.5 95 88 96.4C82 97.2 76.5 96.2 72 95.6L71.6 86C74 86.4 77 86.6 79 85.8C75 82.6 71 80 67.4 78.4Z" plooi="M79 85.8Q83 86.2 85.8 84.2M80.5 88.4Q85.5 89.4 89 86.8M70 73Q76 75 80 79" />
-      <WritingHand x={45} y={94} scale={0.45} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={5} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={44} y={82} k={0.62}>
+        <Bust who="amina" x={44} y={82} scale={0.62} emotion="serious" gaze={[0.3, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      {/* The test paper flat on the desk */}
+      <path d="M37 96H70L75 113H33Z" fill={PAL.brown} opacity=".3" transform="translate(1 1.200)" />
+      <path d="M37 96H70L75 113H33Z" fill={PAL.white} />
+      <path d="M39.500 100.500L41 102L44 98.500" fill="none" stroke={PAL.ok} strokeWidth="1.600" />
+      <path d="M47 100.500H60M46 105H54" stroke={PAL.line} strokeWidth="1.700" />
+      <rect x="38.500" y="103" width="4" height="3.600" rx=".7" fill="none" stroke={PAL.line} strokeWidth="1.100" />
+      <Rusthand x={24} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
+      <Tafelarm who="amina" x={44} y={82} scale={0.62} side="l" elbow={[22, 91]} to={[24.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <WritingHand x={49} y={109.500} scale={0.4} rotate={-22} skin={SKIN.amina} arm={0} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+      <Tafelarm who="amina" x={44} y={82} scale={0.62} side="r" elbow={[67.500, 91]} to={[71.500, 105.500]} sleeve={[PAL.green, PAL.greenShade]} />
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
       <circle cx={94} cy={34} r={18} fill={PAL.redShade} />
