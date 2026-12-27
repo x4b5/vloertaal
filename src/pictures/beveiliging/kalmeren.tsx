@@ -1,3 +1,4 @@
+import { Reikt } from '../reikt';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
 import { PAL } from '../kit';
@@ -16,7 +17,7 @@ export default {
       <path d="M78 21H108" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" />
       <Bust who="amina" x={98} y={122} scale={0.6} emotion="rest" flip bold />
       {/* Bram's flat hand, palm down, going down: easy now */}
-      <Bust who="bram" x={24} y={122} scale={0.66} expr="neutral" talk bold reach={[{ side: 'r', pose: 'open', x: 62, y: 97, rotate: 6, scale: 0.46, elbow: [57, 118], move: { kind: 'slow', turn: -14 } }]} />
+      <Reikt ms={3000} momenten={[[0, { zwenk: -26 }], [0.3, { zwenk: 2 }], [0.6, { zwenk: -22 }]]} who="bram" x={24} y={122} scale={0.66} expr="neutral" talk bold reach={[{ side: 'r', pose: 'open', x: 62, y: 97, rotate: 6, scale: 0.46, elbow: [57, 118] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

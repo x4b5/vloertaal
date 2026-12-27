@@ -158,6 +158,11 @@ const FILM = [
   'w.handenwassen', 'w.snijden', 'w.wassen', 'w.schoonmaakmiddel', 'w.typen', 'w.zagen', 'w.afdrogen', 'w.ijzerzaag', 'w.snoeizaag', 'w.hark',
   'w.schoffel', 'w.fileren', 'w.borstel', 'w.ontstopper', 'w.schillen', 'w.raspen', 'w.scheren', 'w.fietspomp', 'w.stucspaan', 'w.sponsspaan',
   'w.plamuurmes', 'w.verfkrabber', 'w.stoffertje', 'w.schuren', 'w.voegijzer', 'w.handveger', 'w.kapzaag', 'w.handschaaf',
+  // Arms that reach, hands that write, pick, chop and hammer
+  'w.pakken', 'w.dweil', 'w.stoffen', 'w.opschrijven', 'w.rust', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.neezeggen',
+  'w.hamer', 'w.oogsten', 'w.drinken', 'w.handtekening', 'w.repareren', 'w.slijpen', 'w.handopsteken', 'w.knippen', 'w.poetsdoek', 'w.momentsleutel',
+  'w.snoeien', 'w.wieden', 'w.schep', 'w.whiteboard', 'w.reanimeren', 'w.kalmeren', 'w.verslikken', 'w.hakken', 'w.tandenpoetsen', 'w.kammen',
+  'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
 ];
 const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];

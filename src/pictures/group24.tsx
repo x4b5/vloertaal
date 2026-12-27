@@ -1,3 +1,5 @@
+import { Film } from './film';
+import { Reikt, type Moment } from './reikt';
 import { Doet } from './doet';
 import { Loopt } from './loopt';
 import { koortsthermometer } from './echt/zesentwintigste';
@@ -135,6 +137,9 @@ function Sheet({ x, y, w, h, rot = 0, fill = PAL.white, children }: { x: number;
     </g>
   );
 }
+
+/** Her hand at the ripe tomato on the plant ("oogsten"). */
+const PLUK: Moment[1] = { x: 90, y: 72, rotate: 18, elbow: [80, 108] };
 
 export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
@@ -482,9 +487,11 @@ export default {
   'w.oogsten': () => (
     <g>
       {oogstplant()}
+      {/* On the intro card the tomato hangs on the plant until she takes it */}
+      <Film ms={3000} draw={(t) => <>{t < 0.45 && <Tomato x={95} y={58} r={9} />}</>} />
       {/* Her hand, holding the tomato she just picked, brought down from the plant; her arm from the
           shoulder (6 December 2026) */}
-      <Bust who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], move: { kind: 'turn', turn: 25 }, over: <Tomato x={78} y={83} r={9} /> }]} />
+      <Reikt ms={3000} momenten={[[0, {}], [0.4, PLUK], [0.5, PLUK]]} bij={(t) => (t < 0.45 ? { over: undefined } : {})} who="amina" x={39.2} y={126} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 74, y: 98, rotate: 14, scale: 0.6, elbow: [70, 122], over: <Tomato x={78} y={83} r={9} /> }]} />
     </g>
   ),
 

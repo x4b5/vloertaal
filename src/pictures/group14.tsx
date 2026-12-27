@@ -20,7 +20,7 @@ import { Fingers } from './samen';
 import { trein } from './echt/trein';
 import { bus } from './echt/voertuigen';
 import { ladder } from './echt/gereedschap';
-import { hamer } from './echt/spullen';
+import { hamerArt, plank } from './echt/spullen';
 import { fiets, rolstoel } from './echt/rijwielen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -103,6 +103,19 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
     />
   );
 }
+
+/** The hammer drives the nail into the plank: three blows. */
+const hamer = () => (
+  <g>
+    {plank()}
+    <Move kind="show">
+      <path d="M17 61L10 57M16 71L8 72M18 80L12 85" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />
+    </Move>
+    <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
+      <g transform="translate(0 1)">{hamerArt()}</g>
+    </Strijkt>
+  </g>
+);
 
 export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through

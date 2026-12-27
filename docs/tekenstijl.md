@@ -817,6 +817,9 @@ moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje,
   binnenrijdt, vooruit of achteruit, en staan stil als het stilstaat. Geef een velg iets waaraan je het rollen ziet.
 - Gereedschap: `Strijkt` met `zaag` blijft op het werk (zagen, schuren, raspen, typen); zonder `zaag` tilt de hand op
   over `op` en begint opnieuw (harken, krabben, vegen).
+- Armen: `Reikt` (src/pictures/reikt.tsx) is een `Bust` waarvan de eerste arm langs `momenten` naar zijn plek gaat (hand
+  opsteken, drinken, kammen); elleboog, bovenarm en wat hij vasthoudt gaan mee. `Schrijft`: de lijn komt uit de pen.
+- `Langs` (film.tsx): een hand of ding langs een paar plekken, zoals eerst naar de doos en dan met het blik omhoog.
 - Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
 - De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 

@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { flens, momentsleutel, vuist } from '../echt/zevende';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
@@ -13,10 +14,10 @@ export default {
       {/* The turning arrow round the nut */}
       <CurveArrow from={[101, 70]} to={[84, 102]} bend={-10} color={PAL.sky} width={6} head={10} />
       {/* The wrench turns round the nut into place, the fist at the end of the grip */}
-      <Move kind="turn" turn={-28} at={[31, 82.5]}>
+      <Strijkt zaag n={2} ms={1500} turn={-22} at={[31, 82.5]}>
         {momentsleutel()}
         {vuist(107, 47, -34, 0.76)}
-      </Move>
+      </Strijkt>
       {/* The click: short lines above the scale */}
       <Move kind="show">
         <Motion x={68} y={46} dir={-110} spread={70} n={3} len={7} gap={9} color={PAL.line} width={3} />

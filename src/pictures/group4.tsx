@@ -1,3 +1,4 @@
+import { Langs } from './film';
 import { zacht } from './gang';
 import { Doet } from './doet';
 import { plukTomaat, tomatenkrat } from './echt/fabriek';
@@ -169,9 +170,9 @@ export default {
     <g>
       {tomatenkrat()}
       {/* The tomato being taken, lifted out of the crate */}
-      <Move kind="from" dy={30} once>
+      <Langs ms={2800} weg={[[0, 0, 30], [0.5, 0, 30]]}><g transform="translate(56 52) scale(0.88) translate(-56 -53)">{plukTomaat()}</g></Langs>
+      <Langs ms={2800} weg={[[0, 0, -16], [0.42, 0, 30], [0.5, 0, 30]]}>
       <g transform="translate(56 52) scale(0.88) translate(-52 -58)">
-      <g transform="translate(52 58) scale(1) translate(-56 -53)">{plukTomaat()}</g>
       {/* Arm and hand coming in from the top right, fingers wrapped over the tomato. The kit has no
           pose for a hand round a ball from above, so it is drawn here with the kit's fingers
           (fingerPath: tapered, round tips) and the kit's sleeve shape (hands of 5 December 2026) */}
@@ -196,7 +197,7 @@ export default {
         <path className="pic-fine" d="M42 30Q52 34 62 30" fill="none" stroke={SKIN.amina[1]} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
       </g>
       </g>
-      </Move>
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

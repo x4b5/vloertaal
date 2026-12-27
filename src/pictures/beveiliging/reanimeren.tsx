@@ -1,6 +1,7 @@
+import { Strijkt } from '../film';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { Motion, Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Motion, Ground, Hand, PAL, SKIN } from '../kit';
 import { Lying } from '../liggend';
 import { PoseFrame, poseParts } from '../poses';
 
@@ -21,17 +22,17 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={62} cy={104} rx={54} ry={5} />
       <PoseFrame {...PLEK}>{helper.farShin}{helper.nearShin}{helper.farUpper}{helper.nearUpper}</PoseFrame>
-      <Move kind="fast" dy={-20}>
+      <Strijkt zaag n={5} ms={3000} dy={-6}>
         <PoseFrame {...PLEK}>{helper.farArm}{helper.body}</PoseFrame>
-      </Move>
+      </Strijkt>
       {/* Henk on his back, eyes closed */}
       <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<Kop who="henk" emotion="rest" gaze={[0, 0]} />} />
       {/* The two flat hands on the chest, one on the other */}
-      <Move kind="fast" dy={-20}>
+      <Strijkt zaag n={5} ms={3000} dy={-6}>
         <Hand pose="side" x={62} y={87.4} rotate={-84} scale={0.33} skin={SKIN.bram} mirror />
         <PoseFrame {...PLEK}>{helper.nearArm}</PoseFrame>
         <Hand pose="side" x={60.5} y={83.6} rotate={-96} scale={0.33} skin={SKIN.bram} mirror />
-      </Move>
+      </Strijkt>
       <Motion x={53} y={78} dir={205} spread={30} n={2} len={6} gap={15} color={PAL.line} width={2.6} />
     </g>
   ),

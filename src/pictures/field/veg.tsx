@@ -1,9 +1,10 @@
+import { Langs } from '../film';
 import { modderpad } from '../echt/zestiende';
 import { preistengel } from '../echt/veertiende';
 import { kool } from '../echt/hapje';
 import { aspergebed } from '../echt/stoffen';
 import type { JSX } from 'react';
-import { GRIP, Ground, Hand, PAL, SKIN, Shine, Move } from '../kit';
+import { GRIP, Ground, Hand, PAL, SKIN, Shine } from '../kit';
 import { aardappel } from '../echt/eten';
 
 /**
@@ -74,7 +75,7 @@ export default {
         {/* The ridge, cut open: soil, the spear in it */}
         {aspergebed()}
         {/* The knife: wooden handle, steel ferrule, a long shank, a notched blade */}
-        <Move kind="from" dx={10} dy={-20}>
+        <Langs ms={2800} weg={[[0, 10, -20], [0.3, 2, -4], [0.5, 7, -14], [0.8, 0, 0]]}>
         <g transform={`translate(96 18) rotate(${ang})`}>
           <rect x="-4.5" y="0" width="9" height="22" rx="2" fill={PAL.wood} />
           <rect x="1.5" y="0" width="3" height="22" rx="1.5" fill={PAL.woodShade} />
@@ -84,7 +85,7 @@ export default {
           <path d="M0.8 24V72L4 76V88L1.5 86Z" fill={PAL.steelDark} opacity=".6" />
         </g>
         <Hand pose="grip" x={wrist[0]} y={wrist[1]} rotate={t} scale={s} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={64} />
-        </Move>
+        </Langs>
       </g>
     );
   },

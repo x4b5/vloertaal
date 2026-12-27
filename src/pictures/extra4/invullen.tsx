@@ -1,5 +1,6 @@
+import { Schrijft } from '../reikt';
 import type { JSX } from 'react';
-import { Move, PAL, SKIN } from '../kit';
+import { PAL, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
 
 const TINT = '#e3f5ff';
@@ -33,13 +34,11 @@ export default {
       {/* Field one is filled in */}
       <path d={script(24, 45, 42)} fill="none" stroke={PAL.blueShade} strokeWidth="2.6" />
       {/* Field two is being filled in */}
-      <Move kind="grow" grow={0.1}>
-        <path d={script(24, 67, 28)} fill="none" stroke={PAL.blueShade} strokeWidth="2.6" />
-      </Move>
-      <Move kind="from" dx={-26}>
-        {/* The pen, its tip on the end of the written line */}
-        <WritingHand x={53} y={67} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />
-      </Move>
+      <Schrijft
+        d={script(24, 67, 28)}
+        lijn={<path fill="none" stroke={PAL.blueShade} strokeWidth="2.6" />}
+        pen={<WritingHand x={53} y={67} scale={0.8} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} />}
+      />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

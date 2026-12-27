@@ -206,7 +206,7 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       <g transform="translate(-4 26)">{dweilemmerLeeg()}</g>
       {/* On the intro card the mop wipes in from the left and the wet shine grows behind it */}
-      <Move kind="from" dx={-16}>
+      <Strijkt zaag n={3} ms={3200} dx={-12} turn={9} at={[62, 12]}>
         {/* Stick */}
         <path d="M62 12L38 88" stroke={PAL.wood} strokeWidth="5.5" strokeLinecap="round" />
         <path d="M61 14L58 24" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
@@ -214,7 +214,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <rect x="30" y="84" width="16" height="8" rx="3" fill={PAL.steel} />
         {mopdraden()}
         <Motion x={28} y={98} dir={-160} spread={40} n={2} len={6} gap={14} color={PAL.sky} width={3} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 
@@ -264,13 +264,13 @@ const pictures: Record<string, () => JSX.Element> = {
           <circle cx="92" cy="33" r="1.200" />
         </g>
       </Move>
-      <Move kind="from" dx={-20} dy={-5}>
+      <Strijkt zaag n={3} ms={3000} dx={-20} dy={-5}>
         <g transform="translate(4 -12)">
         {/* The cloth, bunched on the shelf under the hand */}
         <g transform="translate(16 26) scale(.62)">{doekGeel()}</g>
         <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
         </g>
-      </Move>
+      </Strijkt>
     </g>
   ),
 

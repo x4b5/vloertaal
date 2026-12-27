@@ -1,6 +1,6 @@
+import { Langs } from '../film';
 import { aardeAchter, aardeVoor, spa } from '../echt/eenendertigste';
 import type { JSX } from 'react';
-import { Move } from '../kit';
 
 export default {
   // "de schep": the shovel, the spade — a garden spade standing upright in a heap of soil: a black D-grip,
@@ -9,9 +9,9 @@ export default {
   'w.schep': () => (
     <g strokeLinejoin="round">
       {aardeAchter()}
-      <Move kind="from" dy={-22}>
+      <Langs ms={3000} at={[60, 90]} weg={[[0, 0, -30], [0.22, 0, -8], [0.34, 0, -12], [0.5, 0, 3], [0.68, -3, 0, -14], [0.84, 0, 0, 5]]}>
         <g transform="rotate(7 60 100) translate(0 -4)">{spa()}</g>
-      </Move>
+      </Langs>
       {/* The front of the heap, over the lower part of the blade */}
       {aardeVoor()}
     </g>
