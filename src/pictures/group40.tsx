@@ -1,4 +1,6 @@
-import { leuning, Mouwarm, tafelblad, tafelvlak } from './echt/aantafel';
+import { WritingHand } from './handwerk';
+import { Armen, Romp, Tafelarm } from './echt/tafelmens';
+import { leuning, tafelblad, tafelvlak } from './echt/aantafel';
 import { lamp } from './echt/werkspul';
 import type { JSX } from 'react';
 import { Bust } from './bust';
@@ -79,23 +81,24 @@ export default {
   // people read as "a conversation" (see "het gesprek", w.gesprek), not as the team.
   'w.werkoverleg': () => (
     <g>
-      <g transform="translate(21 66) scale(0.68)">{leuning()}</g>
-      <g transform="translate(60 66) scale(0.68)">{leuning()}</g>
-      <g transform="translate(99 66) scale(0.68)">{leuning()}</g>
-      <Bust who="amina" x={21} y={96} scale={0.46} expr="pleased" />
-      <Bust who="bram" x={99} y={96} scale={0.46} expr="pleased" flip />
-      <Bust who="henk" x={60} y={96} scale={0.47} expr="pleased" talk />
+      <g transform="translate(21 57) scale(0.68)">{leuning()}</g>
+      <g transform="translate(60 57) scale(0.68)">{leuning()}</g>
+      <g transform="translate(99 57) scale(0.68)">{leuning()}</g>
+      <Romp who="amina" x={21} y={85} scale={0.46} />
+      <Romp who="bram" x={99} y={85} scale={0.46} />
+      <Romp who="henk" x={60} y={85} scale={0.46} />
+      <Bust who="amina" x={21} y={85} scale={0.46} expr="pleased" />
+      <Bust who="bram" x={99} y={85} scale={0.46} expr="pleased" flip />
+      <Bust who="henk" x={60} y={85} scale={0.46} expr="pleased" talk />
       {tafelvlak()}
-      {[22, 60, 98].map((x) => <g key={x} transform={`translate(${x} 109) scale(.72)`}>{tafelblad()}</g>)}
-      <Mouwarm from={[7.5, 84.5]} elbow={[3, 98]} to={[16, 103]} w={9} pose="side" rotate={84} scale={0.29} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <path d="M22.500 107.500L30 96" stroke={PAL.navy} strokeWidth="1.500" strokeLinecap="round" />
-      <Mouwarm from={[34.5, 84.5]} elbow={[39, 98]} to={[31, 103]} w={9} pose="pinch" rotate={-72} scale={0.29} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Mouwarm from={[46.5, 84.5]} elbow={[42, 98]} to={[55, 102]} w={9} pose="side" rotate={84} scale={0.29} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <Mouwarm from={[73.5, 84.5]} elbow={[78, 99]} to={[71, 94]} w={9} pose="palm" rotate={-38} scale={0.29} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <Mouwarm from={[85.5, 84.5]} elbow={[80, 97]} to={[91, 101]} w={9} pose="side" rotate={84} scale={0.29} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Mouwarm from={[112.5, 84.5]} elbow={[118, 97]} to={[107, 102]} w={9} pose="side" rotate={-84} scale={0.29} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Bubble x={68} y={8} w={36} h={21} naar={[68, 60, 78]}>
-        <Dots cx={86} cy={18.5} gap={8} r={2.7} />
+      {[21, 60, 99].map((x) => <g key={x} transform={`translate(${x} 109) scale(.72)`}>{tafelblad()}</g>)}
+      <Armen who="amina" x={21} y={85} k={0.46} sleeve={[PAL.green, PAL.greenShade]} wat="l" />
+      <WritingHand x={20} y={107} scale={0.3} rotate={-24} skin={SKIN.amina} arm={0} />
+      <Tafelarm who="amina" x={21} y={85} scale={0.46} side="r" elbow={[37.500, 93]} to={[33, 103]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={60} y={85} k={0.46} />
+      <Armen who="bram" x={99} y={85} k={0.46} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Bubble x={64} y={3} w={36} h={21} naar={[68, 60, 78]}>
+        <Dots cx={82} cy={13.5} gap={8} r={2.7} />
       </Bubble>
     </g>
   ),

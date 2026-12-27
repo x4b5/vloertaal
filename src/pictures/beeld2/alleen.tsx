@@ -1,6 +1,6 @@
-import { leuning, mokWit, Mouwarm, tafelvlak } from '../echt/aantafel';
+import { Armen, Romp } from '../echt/tafelmens';
+import { leuning, mokWit, tafelvlak } from '../echt/aantafel';
 import { Bust } from '../bust';
-import { PAL, SKIN } from '../kit';
 import type { JSX } from 'react';
 
 export default {
@@ -8,14 +8,13 @@ export default {
   // the other side of the table is empty.
   'w.alleen': () => (
     <g>
-      <g transform="translate(15 66) scale(0.6)">{leuning()}</g>
-      <g transform="translate(105 66) scale(0.6)">{leuning()}</g>
-      <g transform="translate(60 60) scale(1)">{leuning()}</g>
-      <Bust who="henk" x={60} y={98} scale={0.62} emotion="sad" gaze={[0, 1]} tilt={4} bold />
+      <g transform="translate(14 56) scale(0.6)">{leuning()}</g>
+      <g transform="translate(106 56) scale(0.6)">{leuning()}</g>
+      <g transform="translate(60 46)">{leuning()}</g>
+      <Romp who="henk" x={60} y={82} scale={0.62} />
+      <Bust who="henk" x={60} y={82} scale={0.62} emotion="sad" gaze={[0, 1]} tilt={4} bold />
       {tafelvlak()}
-      <g transform="translate(60 107) scale(1.05)">{mokWit()}</g>
-      <Mouwarm from={[41, 81.5]} elbow={[29, 99]} to={[43, 103]} w={12.5} pose="side" rotate={78} scale={0.4} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <Mouwarm from={[79, 81.5]} elbow={[91, 99]} to={[77, 103]} w={12.5} pose="side" rotate={-78} scale={0.4} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Armen who="henk" x={60} y={82} k={0.62} mok={mokWit()} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

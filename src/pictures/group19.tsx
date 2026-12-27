@@ -1,10 +1,11 @@
+import { Armen, Plaats } from './echt/tafelmens';
+import { tafelblad, tafelvlak } from './echt/aantafel';
 import { prijslabel } from './echt/dertigste';
 import { verbandkoffer } from './echt/vijfentwintigste';
 import { Waarschuwing } from './echt/borden';
 import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
-import { Blad, Voorkant } from './zitten';
 import { type JSX, type ReactNode } from 'react';
 import { Box, Ground, Hand, PAL, SKIN, Shade, limb } from './kit';
 import { Clock } from './kitMeer';
@@ -122,11 +123,17 @@ export default {
   // "de intercedent": the agency contact person — Amina at the desk with a worker,
   // telling him about a job
   'w.intercedent': () => (
-    <g>
-      <Bust who="bram" x={33} y={106} scale={0.6} expr="pleased" />
-      <Bust who="amina" x={88} y={106} scale={0.66} expr="pleased" talk />
-      <Voorkant x0={11} x1={109} y={104} floor={126} />
-      <Blad x0={6} x1={114} y={97} h={5.5} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="bram" x={31} k={0.56}>
+        <Bust who="bram" x={31} y={84} scale={0.56} expr="pleased" />
+      </Plaats>
+      <Plaats who="amina" x={89} k={0.56}>
+        <Bust who="amina" x={89} y={84} scale={0.56} expr="pleased" talk />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="bram" x={31} k={0.56} />
+      <g transform="translate(84 109) scale(0.8)">{tafelblad()}</g>
+      <Armen who="amina" x={89} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 

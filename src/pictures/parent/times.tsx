@@ -1,4 +1,5 @@
-import { leuningLeer, Mouwarm, tafelvlak } from '../echt/aantafel';
+import { Armen, Romp } from '../echt/tafelmens';
+import { leuningLeer, tafelvlak } from '../echt/aantafel';
 import { dichteSchool } from '../echt/straat';
 import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
@@ -131,11 +132,11 @@ export default {
       <rect x="13" y="15" width="30" height="24" rx="1" fill="#e3f5ff" />
       <School x={17} y={37} w={22} />
       {/* Henk in his chair at the desk, his forearms on the table top */}
-      <g transform="translate(64 62)">{leuningLeer()}</g>
-      <Bust who="henk" x={64} y={98} scale={0.62} expr="pleased" bold />
+      <g transform="translate(64 47)">{leuningLeer()}</g>
+      <Romp who="henk" x={64} y={82} scale={0.62} />
+      <Bust who="henk" x={64} y={82} scale={0.62} expr="pleased" bold />
       {tafelvlak()}
-      <Mouwarm from={[45, 81.5]} elbow={[33, 99]} to={[52, 104]} w={12.5} pose="side" rotate={86} scale={0.42} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <Mouwarm from={[83, 81.5]} elbow={[95, 99]} to={[76, 105]} w={12.5} pose="side" rotate={-86} scale={0.42} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Armen who="henk" x={64} y={82} k={0.62} />
       {/* The nameplate and the pens */}
       <path d="M6 108L9 96H33L36 108Z" fill={PAL.slate} />
       <rect x="11" y="99" width="20" height="6" rx="1" fill={PAL.brass} />

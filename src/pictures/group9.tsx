@@ -1,4 +1,5 @@
-import { avondeten, kleedvlak, leuning, Mouwarm } from './echt/aantafel';
+import { Romp, Tafelarm } from './echt/tafelmens';
+import { avondeten, kleedvlak, leuning } from './echt/aantafel';
 import { koekenpan } from './echt/vierentwintigste';
 import { koelcel } from './echt/achtste';
 import { verpleegkundige } from './echt/zesde';
@@ -313,15 +314,18 @@ export default {
   // "de gast": the guest — Amina sits at a laid restaurant table, plate and glass in front of her
   'w.gast': () => (
     <g>
-      <g transform="translate(60 60) scale(1)">{leuning()}</g>
-      <Bust who="amina" x={60} y={98} scale={0.62} expr="joy" bold />
+      <g transform="translate(60 46)">{leuning()}</g>
+      <Romp who="amina" x={60} y={82} scale={0.62} />
+      <Bust who="amina" x={60} y={82} scale={0.62} expr="joy" bold />
       {kleedvlak()}
       <g transform="translate(60 105)">{avondeten()}</g>
       {/* The fork and the knife, from her fists down to the plate */}
-      <path d="M36 95L50 102.500M50 100.500L55 103M49.200 102.200L54.400 105M48.400 103.800L53.600 106.600" fill="none" stroke={PAL.steelDark} strokeWidth="1.600" strokeLinecap="round" />
-      <path d="M84 95L71 101.500L64.500 105.500Q66 108 71 104.500L85 97Z" fill={PAL.steel} stroke={PAL.steelDark} strokeWidth=".900" strokeLinejoin="round" />
-      <Mouwarm from={[41, 81.5]} elbow={[28, 100]} to={[34, 99]} w={12.5} pose="rug" rotate={70} scale={0.36} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Mouwarm from={[79, 81.5]} elbow={[92, 100]} to={[86, 99]} w={12.5} pose="rug" rotate={-70} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <path transform="translate(3 1.500)" d="M36 95L50 102.500M50 100.500L55 103M49.200 102.200L54.400 105M48.400 103.800L53.600 106.600" fill="none" stroke={PAL.steelDark} strokeWidth="1.600" strokeLinecap="round" />
+      <path transform="translate(-3 1.500)" d="M84 95L71 101.500L64.500 105.500Q66 108 71 104.500L85 97Z" fill={PAL.steel} stroke={PAL.steelDark} strokeWidth=".900" strokeLinejoin="round" />
+      <Hand pose="rug" x={37.500} y={98.500} rotate={98} scale={0.38} mirror skin={SKIN.amina} />
+      <Hand pose="rug" x={82.500} y={98.500} rotate={-98} scale={0.38} skin={SKIN.amina} />
+      <Tafelarm who="amina" x={60} y={82} scale={0.62} side="l" elbow={[33, 92]} to={[38.500, 98.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Tafelarm who="amina" x={60} y={82} scale={0.62} side="r" elbow={[87, 92]} to={[81.500, 98.500]} sleeve={[PAL.green, PAL.greenShade]} />
       <g transform="translate(6 18)">
         <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
         <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />

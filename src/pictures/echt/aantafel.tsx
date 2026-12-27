@@ -1,4 +1,3 @@
-import { Hand, PAL, SKIN, type HandPose } from '../kit';
 import { blok, teken, type Stop } from './teken';
 
 /**
@@ -28,37 +27,6 @@ const rugsteun = (id: string, a: string, b: string, c: string, d0: string) => te
 });
 export const leuning = rugsteun('leuning', '#5fa8e2', '#3a86c8', '#2a6fae', '#143c66');
 export const leuningLeer = rugsteun('leuning-leer', '#6c7a84', '#3f4b53', '#262f35', '#0d1114');
-
-type P2 = [number, number];
-const n1 = (v: number) => Math.round(v * 10) / 10;
-
-/** A sleeved arm in one piece, from the shoulder round the elbow to the hand: no joint shows. `w` is its width at the shoulder. */
-export function Mouwarm({ from, elbow, to, w = 14, pose, rotate, scale = 0.5, mirror, skin = SKIN.henk, sleeve }: {
-  from: P2; elbow: P2; to: P2; w?: number; pose: HandPose; rotate: number; scale?: number; mirror?: boolean; skin?: [string, string]; sleeve: [string, string];
-}) {
-  const u = (a: P2, b: P2): P2 => { const l = Math.hypot(b[0] - a[0], b[1] - a[1]); return [(b[0] - a[0]) / l, (b[1] - a[1]) / l]; };
-  const a = u(from, elbow), b = u(elbow, to);
-  // The outer side is the one away from the bend
-  const k = a[0] * b[1] - a[1] * b[0] > 0 ? 1 : -1;
-  const na: P2 = [a[1] * k, -a[0] * k], nb: P2 = [b[1] * k, -b[0] * k];
-  const q = (c: P2, n: P2, s: number, d: P2, t: number) => `${n1(c[0] + n[0] * s + d[0] * t)} ${n1(c[1] + n[1] * s + d[1] * t)}`;
-  const [h0, h1, h2] = [w / 2, w * 0.46, w * 0.36];
-  const bis: P2 = u([0, 0], [na[0] + nb[0], na[1] + nb[1]]);
-  const d = `M${q(from, na, h0, a, 0)}L${q(elbow, na, h1, a, -h1 * 0.7)}C${q(elbow, na, h1, a, h1 * 0.5)} ${q(elbow, nb, h1, b, -h1 * 0.5)} ${q(elbow, nb, h1, b, h1 * 0.7)}L${q(to, nb, h2, b, 0)}L${q(to, nb, -h2, b, 0)}L${q(elbow, nb, -h1, b, h1 * 1.1)}Q${q(elbow, bis, -h1 * 1.05, a, 0)} ${q(elbow, na, -h1, a, -h1 * 1.1)}L${q(from, na, -h0, a, 0)}C${q(from, na, -h0 * 0.9, a, -h0 * 1.25)} ${q(from, na, h0 * 0.9, a, -h0 * 1.25)} ${q(from, na, h0, a, 0)}Z`;
-  const rand = `M${q(from, na, h0, a, h0 * 1.2)}L${q(elbow, na, h1, a, -h1 * 0.7)}C${q(elbow, na, h1, a, h1 * 0.5)} ${q(elbow, nb, h1, b, -h1 * 0.5)} ${q(elbow, nb, h1, b, h1 * 0.7)}L${q(to, nb, h2, b, 0)}M${q(to, nb, -h2, b, 0)}L${q(elbow, nb, -h1, b, h1 * 1.1)}Q${q(elbow, bis, -h1 * 1.05, a, 0)} ${q(elbow, na, -h1, a, -h1 * 1.1)}L${q(from, na, -h0, a, h0 * 0.6)}`;
-  const i = (s: number, t: number, e: number) => `M${q(elbow, bis, -h1 * 0.95, b, t)}Q${q(elbow, bis, -h1 * 0.3, b, t + s)} ${q(elbow, bis, h1 * e, b, t + s * 2)}`;
-  return (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={d} fill={sleeve[0]} />
-      <path className="pic-fine" d={rand} fill="none" stroke={sleeve[1]} strokeWidth=".7" />
-      <path className="pic-fine" d={`${i(1.6, 0.6, 0.35)}${i(-1, -0.6, 0.2)}${i(3, 2.6, 0.05)}`} fill="none" stroke={sleeve[1]} strokeWidth="1" />
-      <Hand pose={pose} x={to[0]} y={to[1]} rotate={rotate} scale={scale} mirror={mirror} skin={skin} sleeve={sleeve} arm={4} />
-    </g>
-  );
-}
-
-/** The soft shadow of a forearm or a thing on the table. */
-export const Tafelschaduw = ({ x, y, rx, ry = 2 }: { x: number; y: number; rx: number; ry?: number }) => <ellipse cx={x} cy={y} rx={rx} ry={ry} fill={PAL.brown} opacity=".28" />;
 
 /** The top of a table with a checked cloth, the same place as `tafelvlak`. */
 export const kleedvlak = teken('kleedvlak', (p) => {

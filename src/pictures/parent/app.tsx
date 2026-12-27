@@ -1,3 +1,5 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { kapstokrail } from '../echt/figspul4';
 import { gymtas } from '../echt/figspul3';
 import { boom } from '../echt/groen';
@@ -105,16 +107,17 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The coat rail with the empty hooks and the coloured name tags */}
       {kapstokrail()}
-      <g transform="translate(-11 -19) scale(1.18)">
-        {/* The two teachers */}
-        <Bust who="henk" x={36} y={100} scale={0.52} expr="thinking" bold />
-        <Bust who="jada" x={84} y={100} scale={0.52} expr="pleased" flip bold />
-        {/* The table with the open books */}
-        <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
-        <rect x="6" y="102" width="108" height="20" fill={PAL.cardShade} />
-        {book(36, 94, PAL.red)}
-        {book(84, 94, PAL.blue)}
-      </g>
+      <Plaats who="henk" x={31} k={0.5} y={86}>
+        <Bust who="henk" x={31} y={86} scale={0.5} expr="thinking" bold />
+      </Plaats>
+      <Plaats who="jada" x={89} k={0.5} y={86}>
+        <Bust who="jada" x={89} y={86} scale={0.5} expr="pleased" flip bold />
+      </Plaats>
+      {tafelvlak()}
+      {book(31, 104, PAL.red)}
+      {book(89, 104, PAL.blue)}
+      <Armen who="henk" x={31} k={0.5} y={86} wat="l" />
+      <Armen who="jada" x={89} k={0.5} y={86} wat="r" />
     </g>
   ),
 

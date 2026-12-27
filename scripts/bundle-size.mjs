@@ -158,6 +158,8 @@ import { gzipSync } from 'node:zlib';
  * nieuw?" and the card for a colleague are files of their own now, src/lazyScreens.tsx.)
  * dist 7900 -> 8000 (26 December 2026, the owner's choice): the round that redraws the weaker word pictures,
  * people and hands first, put dist at 7897.9 kB. The limits of the start and the first home stay.
+ * dist 8000 -> 8100 (27 December 2026, the owner's choice): the people at a table are drawn again, with
+ * shoulders, arms and hands that are right. The limits of the start and the first home stay.
  * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
  * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
  * behind them. Lowered to about 5% above what it is now, so it stays that way.
@@ -167,7 +169,7 @@ export const LIMITS = {
   start: 402,
   // 24 December 2026: only the pictures of the first topics (see above).
   'first home': 975,
-  dist: 8000,
+  dist: 8100,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).

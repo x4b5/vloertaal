@@ -1,5 +1,6 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { star } from '../gedeeld';
-import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL } from '../kit';
@@ -22,14 +23,18 @@ export default {
   // judgement: he holds up the score sheet (stars, two of three yellow) towards Jada, and Jada listens
   // (no bubbles: one person judges, the other hears it). In "het functioneringsgesprek" both talk.
   'w.beoordelingsgesprek': () => (
-    <g strokeLinecap="round" strokeLinejoin="round" transform="translate(-13 -24) scale(1.22)">
-      <Bust who="jada" x={29} y={104} scale={0.52} expr="neutral" bold />
-      <Bust who="henk" x={91} y={104} scale={0.52} expr="neutral" talk bold flip reach={[
-        { side: 'l', pose: 'vel', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
-      ]} />
-      {/* The table */}
-      <Voorkant x0={11} x1={109} y={100} floor={126} />
-      <Blad x0={6} x1={114} y={97} h={3.6} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={29} k={0.56}>
+        <Bust who="jada" x={29} y={84} scale={0.56} expr="neutral" bold />
+      </Plaats>
+      <Plaats who="henk" x={91} k={0.56}>
+        <Bust who="henk" x={91} y={84} scale={0.56} expr="neutral" talk bold flip reach={[
+          { side: 'l', pose: 'vel', x: 71, y: 72, rotate: -8, scale: 0.46, mirror: true, elbow: [71, 90], keep: true, hold: <g transform="translate(9 -2) scale(.86)">{SHEET}</g> },
+        ]} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="jada" x={29} k={0.56} />
+      <Armen who="henk" x={91} k={0.56} wat="r" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

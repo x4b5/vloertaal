@@ -1,3 +1,5 @@
+import { Armen, Plaats } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
 import { duimstok } from './echt/zevenentwintigste';
 import { onderspanning, spanningsloos } from './echt/vijfde';
 import { still } from './gedeeld';
@@ -203,11 +205,12 @@ export default {
 
   // "aanwezig": present — the trainee at the desk.
   'w.aanwezig': () => (
-    <g>
-      <g transform="translate(-8 -3) scale(1.15)">
-        <Bust who="amina" x={52} y={70} scale={0.56} expr="pleased" />
-        <Desk />
-      </g>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={52} k={0.62} y={82}>
+        <Bust who="amina" x={52} y={82} scale={0.62} expr="pleased" />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={52} k={0.62} y={82} sleeve={[PAL.green, PAL.greenShade]} />
       <Tick x={102} y={26} r={14} color={PAL.ok} shade={PAL.okShade} />
     </g>
   ),
