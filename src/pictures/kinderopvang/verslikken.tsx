@@ -23,7 +23,7 @@ export default {
       <Motion x={88} y={84} dir={18} spread={64} n={3} len={6} gap={7} width={2.4} color={PAL.line} />
       </g>
       {/* Amina beside it, her flat hand patting the back */}
-      <Bust who="amina" x={24} y={122} scale={0.7} emotion="worried" reach={[{ side: 'r', pose: 'side', x: 58, y: 103, rotate: 38, scale: 0.56, elbow: [55, 119], move: { kind: 'fast', dx: -5 } }]} />
+      <Bust who="amina" x={24} y={122} scale={0.7} emotion="worried" reach={[{ side: 'r', pose: 'side', x: 57, y: 109, rotate: 60, scale: 0.54, elbow: [48, 121], move: { kind: 'fast', dx: -5 } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -159,10 +159,10 @@ export default {
   'w.meekijken': () => (
     <g>
       <Plaats who="amina" x={34} k={0.6}>
-        <Bust who="amina" x={34} y={84} scale={0.6} tilt={12} expr="thinking" gaze={[0.6, 1]} />
+        <Bust who="amina" x={34} y={84} scale={0.6} tilt={12} gaze={[0.5, 1]} />
       </Plaats>
       <Plaats who="henk" x={86} k={0.6}>
-        <Bust who="henk" x={86} y={84} scale={0.6} tilt={-12} expr="neutral" gaze={[0.6, 1]} />
+        <Bust who="henk" x={86} y={84} scale={0.6} tilt={-12} gaze={[0.6, 1]} />
       </Plaats>
       {tafelvlak()}
       <g transform="translate(60 101) scale(1.3)">{tafelblad()}</g>
