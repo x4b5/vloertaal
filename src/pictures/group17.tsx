@@ -1,3 +1,4 @@
+import { plastictas } from './echt/zevenentwintigste';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { deurBlauw, zaakje } from './echt/panden';
 import { moerOpBout } from './echt/maten';
@@ -128,23 +129,7 @@ export default {
   // "de zak": the bag — a plastic carrier bag with two loop handles, bread and a leek in it.
   'w.kl.zak': () => (
     <g>
-      <Ground cx={60} cy={105} rx={40} ry={4.5} />
-      {/* Handles (the back one first) */}
-      <path d="M66 50Q64 18 79 18Q92 18 90 50" fill="none" stroke={PAL.ice} strokeWidth="6" strokeLinecap="round" />
-      {/* What is in it */}
-      <g transform="rotate(-16 46 40)">
-        <rect x="38" y="16" width="16" height="44" rx="8" fill={PAL.card} />
-        <path d="M42 24L50 21M42 32L50 29M42 40L50 37" stroke={PAL.cardShade} strokeWidth="2.6" strokeLinecap="round" />
-      </g>
-      <path d="M64 50L70 22M66 50L80 26" stroke={PAL.leaf} strokeWidth="6" strokeLinecap="round" />
-      {/* The bag */}
-      <Shade color={PAL.ice} opacity={1} at={[106, 80, 18, 40]}>
-        <path d="M24 46H96L102 98Q102 104 96 104H24Q18 104 18 98Z" fill="#e3f5ff" />
-      </Shade>
-      <path d="M30 48Q28 18 43 18Q56 18 54 48" fill="none" stroke="#e3f5ff" strokeWidth="6" strokeLinecap="round" />
-      <path d="M30 48Q28 18 43 18" fill="none" stroke={PAL.ice} strokeWidth="2" strokeLinecap="round" opacity=".8" />
-      <path d="M40 62L46 90M70 60L66 92" stroke={PAL.ice} strokeWidth="2" strokeLinecap="round" />
-      <rect x="18" y="46" width="84" height="5" rx="2.5" fill={PAL.ice} />
+      {plastictas()}
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { potloodje } from './echt/zevenentwintigste';
 import { lijmkamStil } from './echt/apparaten';
 import { middenplaat } from './echt/vakdingen';
 import { tegelkruis } from './echt/straat';
@@ -28,8 +29,6 @@ import { Ground, PAL, Shade, Shine, r1 } from './kit';
  * red line, flat wood board with tiles, red stick.
  */
 
-/** Light wood (the cut face of a board, a sharpened pencil): one step lighter than PAL.card. */
-const WOOD_LIGHT = '#f0c48a';
 /** Combed tile glue: between PAL.line and PAL.mist. */
 const MORTAR = '#b3bdc4';
 
@@ -132,13 +131,7 @@ export default {
     <g>
       <path d="M21 89Q52 103 96 95" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <g transform="rotate(-35 60 60)">
-        <rect x="34" y="53" width="72" height="14" rx="3.5" fill={PAL.redShade} />
-        <path d="M34 53H102.5Q106 53 106 56.5V60H34Z" fill={PAL.red} />
-        <path d="M34 53V67L15 60Z" fill={PAL.card} />
-        <path d="M34 53V60H15Z" fill={WOOD_LIGHT} />
-        {/* Graphite lead in steel grey (approved: ink), so the point reads on the dark card too */}
-        <path d="M22.5 57.2V62.8L12 60Z" fill={PAL.steel} />
-        <Shine d="M42 56.3H82" color={PAL.redLight} width={2.2} opacity={0.85} />
+        {potloodje()}
       </g>
     </g>
   ),

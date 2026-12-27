@@ -1,3 +1,4 @@
+import { duimstok } from './echt/zevenentwintigste';
 import { onderspanning, spanningsloos } from './echt/vijfde';
 import { still } from './gedeeld';
 import { voordeurOpen } from './echt/bijmensen';
@@ -194,12 +195,7 @@ export default {
   // two of its smallest marks.
   'w.millimeter': () => (
     <g strokeLinecap="round">
-      <rect x="4" y="54" width="112" height="40" rx="2" fill={PAL.yellowShade} />
-      <rect x="4" y="50" width="112" height="40" rx="2" fill={PAL.yellow} />
-      {Array.from({ length: 11 }, (_, i) => 10 + i * 10).map((x, i) => (
-        <path key={x} d={`M${x} 50V${i % 5 === 0 ? 74 : 64}`} stroke={PAL.ink} strokeWidth="2" />
-      ))}
-      <path d="M50 50V64M60 50V64" stroke={PAL.red} strokeWidth="2.6" />
+      {duimstok()}
       <Arrow from={[28, 30]} to={[48, 44]} color={PAL.red} width={5} head={9} />
       <Arrow from={[82, 30]} to={[62, 44]} color={PAL.red} width={5} head={9} />
     </g>

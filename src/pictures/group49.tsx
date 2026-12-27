@@ -1,3 +1,4 @@
+import { voorruit } from './echt/zevenentwintigste';
 import { gevallenBlik, plas } from './echt/vijftiende';
 import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
@@ -89,11 +90,10 @@ export default {
   // wiped a clean arc.
   'w.ruitenwisser': () => (
     <g>
-      <path d="M26 20H94Q102 20 104 28L110 84Q111 94 102 94H18Q9 94 10 84L16 28Q18 20 26 20Z" fill={PAL.slate} />
-      <path d="M27 26H93Q97 26 98 30L104 82Q104 87 100 87H20Q16 87 16 82L22 30Q23 26 27 26Z" fill={PAL.ice} />
+      {voorruit()}
       {/* The wiped arc (on the intro card it appears once the wiper has swept) */}
       <Move kind="show">
-        <path d="M17.5 53.5A46 46 0 0 1 87.7 59.6L59 79.1A11 11 0 0 0 42.2 78.2Z" fill="#e3f5ff" />
+        <path d="M17.5 53.5A46 46 0 0 1 87.7 59.6L59 79.1A11 11 0 0 0 42.2 78.2Z" fill="#e3f5ff" opacity=".6" />
       </Move>
       {/* Rain on the rest of the glass */}
       <g fill={PAL.blue}>

@@ -1,3 +1,4 @@
+import { busdeur } from './echt/zevenentwintigste';
 import { vlaamsstadhuis } from './echt/tweeentwintigste';
 import { Telefoon } from './echt/vast';
 import { eenPinda } from './echt/thuis';
@@ -261,12 +262,7 @@ export default {
   'be.w.inchecken': () => (
     <g>
       {/* The bus behind: its side with a window and the open door */}
-      <rect x="54" y="10" width="62" height="84" rx="3" fill={PAL.sky} />
-      <rect x="54" y="10" width="62" height="10" rx="3" fill={PAL.skyShade} />
-      <rect x="60" y="24" width="20" height="18" rx="1.5" fill={PAL.ice} />
-      <rect x="86" y="24" width="24" height="70" rx="1" fill={PAL.slate} />
-      <rect x="89" y="28" width="18" height="62" rx="1" fill={PAL.slateDark} />
-      <circle cx="70" cy="96" r="9" fill={PAL.tyre} stroke={PAL.steelDark} strokeWidth="1.4" />
+      {busdeur()}
       {/* The ticket, held up */}
       <g transform="rotate(-12 44 50)">
         <rect x="16" y="34" width="56" height="34" rx="2" fill={PAL.orangeShade} transform="translate(0 3)" />

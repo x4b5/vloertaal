@@ -1,3 +1,4 @@
+import { wolbol, zeilbootje } from './echt/zevenentwintigste';
 import { hartRiem } from './echt/streng';
 import { Wolk } from './echt/vast';
 import { Thermometer } from './echt/thermometer';
@@ -200,22 +201,12 @@ export default {
   // well) — a sailboat on the water with an eye in its sail.
   'zg.zeil': () => (
     <g>
-      {/* Water */}
-      <path d="M10 98Q20 93 30 98T50 98T70 98T90 98T110 98V106H10Z" fill={PAL.sky} />
-      {/* Sails */}
-      <Shade color={PAL.paperShade} opacity={1} at={[96, 70, 18, 40]}>
-        <path d="M62 12L62 80H102Z" fill={PAL.paper} stroke={PAL.paper} strokeWidth="4" strokeLinejoin="round" />
-      </Shade>
-      <path d="M56 22L56 80H28Z" fill="#e3f5ff" stroke="#e3f5ff" strokeWidth="4" strokeLinejoin="round" />
-      <rect x="57" y="10" width="5" height="76" rx="2" fill={PAL.wood} />
+      {zeilbootje()}
       {/* The eye in the sail, looking out */}
       <path d="M64 58Q74 46 86 58Q74 70 64 58Z" fill={PAL.white} />
       <path d="M64 58Q74 46 86 58" fill="none" stroke={PAL.ink} strokeWidth="2.4" strokeLinecap="round" />
       <circle cx="77" cy="58" r="5" fill={PAL.sky} />
       <circle cx="78" cy="58" r="2.4" fill={PAL.ink} />
-      {/* Hull */}
-      <path d="M20 84H106L94 100H32Z" fill={PAL.red} stroke={PAL.red} strokeWidth="3" strokeLinejoin="round" />
-      <path d="M26 90H101" stroke={PAL.redShade} strokeWidth="4" strokeLinecap="round" />
     </g>
   ),
 
@@ -254,24 +245,7 @@ export default {
   // a tangled thread hanging out.
   'zg.pluis': () => (
     <g>
-      <Ground cx={56} cy={100} rx={32} ry={5} />
-      <Shade color={PAL.purpleShade} opacity={1} at={[92, 76, 22, 36]}>
-        <circle cx="54" cy="60" r="36" fill={PAL.purple} />
-      </Shade>
-      <g fill="none" stroke={PAL.purpleShade} strokeWidth="2.4" strokeLinecap="round">
-        <path d="M26 44Q54 28 84 48" />
-        <path d="M20 62Q54 42 90 66" />
-        <path d="M26 82Q56 60 86 84" />
-        <path d="M44 26Q30 58 46 94" />
-      </g>
-      <g fill="none" stroke={PAL.purpleLight} strokeWidth="2.6" strokeLinecap="round">
-        <path d="M34 34Q42 30 48 36Q42 44 52 46" />
-        <path d="M60 30Q70 24 76 32" />
-      </g>
-      {/* Fluff sticking out and a loose, tangled thread */}
-      <path d="M40 22L36 14M58 22L60 13M74 28L80 20" stroke={PAL.purpleLight} strokeWidth="3" strokeLinecap="round" />
-      <path d="M86 74Q104 74 102 88Q100 100 88 96Q78 92 88 86Q98 82 104 96Q107 104 96 106" fill="none" stroke={PAL.purple} strokeWidth="3.4" strokeLinecap="round" />
-      <Shine d="M30 52Q32 40 40 34" width={3.5} opacity={0.4} />
+      {wolbol()}
     </g>
   ),
 
