@@ -55,7 +55,10 @@ export default {
   // intro card the hand rubs the towel over the plate, out and back, then the sparkles.
   'w.afdrogen': () => (
     <g>
+      {/* The other hand holds the plate at its edge: the fingers behind it, the thumb on the rim */}
+      <Hand pose="vel" x={11} y={97} rotate={40} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       {schoonbord()}
+      <Hand pose="velduim" x={11} y={97} rotate={40} scale={0.8} skin={SKIN.bram} />
       {/* The tea towel */}
       <Move kind="from" dx={-20} dy={14}>
         <Move kind="then" dx={20} dy={-14}>

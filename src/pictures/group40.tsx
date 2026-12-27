@@ -115,7 +115,7 @@ export default {
   'w.handopsteken': () => (
     <g>
       {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}
-      <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 92, y: 52, rotate: 4, scale: 0.6, elbow: [94, 84], move: { kind: 'turn', turn: 50, once: true } }]} />
+      <Bust who="jada" x={48} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', x: 92, y: 62, rotate: 6, scale: 0.62, elbow: [89, 88], move: { kind: 'turn', turn: 50, once: true } }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -483,8 +483,8 @@ export default {
     return (
       <g>
         {/* Henk explains the steps to Jada */}
-        <Bust who="jada" x={98} y={124} scale={0.5} />
-        <g transform="translate(35 2) scale(.52)">
+        <Bust who="jada" x={99} y={124} scale={0.5} />
+        <g transform="translate(33 1) scale(.62)">
         <Sheet x={20} y={8} w={80} h={100} rx={6}>
           {badge(28, 1)}
           {/* 1: a box */}
@@ -502,7 +502,8 @@ export default {
           <path d="M28 43H92M28 73H92" stroke={PAL.paperShade} strokeWidth="2" strokeLinecap="round" />
         </Sheet>
         </g>
-        <Bust who="henk" x={24} y={124} scale={0.62} talk reach={[{ side: 'r', pose: 'press', x: 47, y: 70, rotate: 24, scale: 0.44, elbow: [48, 104] }]} />
+        {/* Close to the sheet: the upper arm from his shoulder, the elbow bent, the finger on step three */}
+        <Bust who="henk" x={24} y={124} scale={0.62} talk reach={[{ side: 'r', pose: 'press', x: 57, y: 83, rotate: 2, scale: 0.5, elbow: [60, 108] }]} />
       </g>
     );
   },
@@ -546,11 +547,11 @@ export default {
   // grin, a finger aimed at Jada; she stands apart on the right, turned away, sad, a tear.
   'w.pesten': () => (
     <g>
-      <StrangerBust x={20} y={122} scale={0.64} trui={JAS} expr="joy" />
+      <StrangerBust x={17} y={121} scale={0.58} trui={JAS} expr="joy" />
       {/* His index finger points at Jada (pose "press"), his arm from the shoulder (6 December 2026) */}
-      <BustBody who="henk" trui={TRUI} x={50} y={126} scale={0.6} kop={(look) => <VreemdeKop look={look} expr="joy" helm />} reach={[{ side: 'r', pose: 'press', x: 74, y: 105, rotate: 66, scale: 0.46, elbow: [72, 122] }]} />
-      <Bust who="jada" x={100} y={125} scale={0.6} expr="disappointed" tilt={8} />
-      <g transform="translate(-13 -25.6) scale(1.22)">
+      <BustBody who="henk" trui={TRUI} x={43} y={122} scale={0.57} kop={(look) => <VreemdeKop look={look} expr="joy" helm />} reach={[{ side: 'r', pose: 'press', x: 76, y: 99, rotate: 66, scale: 0.42, elbow: [67, 115.500] }]} />
+      <Bust who="jada" x={103} y={125} scale={0.56} expr="disappointed" tilt={8} />
+      <g transform="translate(-10 -23.6) scale(1.22)">
       <path d="M101 88Q103.6 92 103.6 93.4A2.6 2.6 0 0 1 98.4 93.4Q98.4 92 101 88Z" fill={PAL.ice} />
       </g>
     </g>
