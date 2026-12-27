@@ -9,7 +9,7 @@ export default {
   // litre of milk is as tall as her face without the forehead. A person: it stays still.
   'w.kassamedewerker': () => (
     <Bust who="amina" x={64} y={87} scale={0.68} look="l" expr="pleased" reach={[
-      { side: 'l', pose: 'grip', x: 47, y: 77, rotate: 78, scale: 0.46, elbow: [33, 82], keep: true, hold: literpak(), under: <>{kassameubel()}{bandspul()}</> },
+      { side: 'l', pose: 'pinch', mirror: true, x: 47, y: 77, rotate: 78, scale: 0.46, elbow: [33, 82], keep: true, hold: literpak(), under: <>{kassameubel()}{bandspul()}</> },
     ]} />
   ),
 } as Record<string, () => JSX.Element>;

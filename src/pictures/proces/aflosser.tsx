@@ -23,7 +23,7 @@ export default {
       {/* Both arms from the shoulders with the elbows down: his hand gives, hers takes, the fingers behind the vest
           and the thumbs over its edge (27 December 2026) */}
       <Bust who="bram" x={21} y={120} scale={0.66} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 100, rotate: 6, scale: 0.46, elbow: [48, 119] }]} />
-      <Bust who="jada" x={99} y={120} scale={0.66} expr="pleased" flip reach={[{ side: 'l', pose: 'vel', x: 70, y: 100, rotate: -6, scale: 0.46, elbow: [72, 119], keep: true, hold: (
+      <Bust who="jada" x={99} y={120} scale={0.66} expr="pleased" flip reach={[{ side: 'l', pose: 'vel', mirror: true, x: 70, y: 100, rotate: -6, scale: 0.46, elbow: [72, 119], keep: true, hold: (
         <Move kind="slow" dx={-10} once>
           {vest(60, 80)}
         </Move>

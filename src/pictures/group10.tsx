@@ -433,7 +433,7 @@ export default {
         {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
         <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
         {/* His arm from his shoulder, his fingers behind the passport, his thumb on it; the passport comes to his hand */}
-        <BustBody who="henk" trui={JAS} x={96} y={124} scale={0.54} kop={(look) => <VreemdeKop look={look} emotion="angry" />} reach={[{ side: 'l', pose: 'vel', x: 74, y: 95, rotate: 4, scale: 0.5, elbow: [70.500, 114.500], keep: true, hold: (
+        <BustBody who="henk" trui={JAS} x={96} y={124} scale={0.54} kop={(look) => <VreemdeKop look={look} emotion="angry" />} reach={[{ side: 'l', pose: 'vel', mirror: true, x: 74, y: 95, rotate: 4, scale: 0.5, elbow: [70.500, 114.500], keep: true, hold: (
           <Move kind="from" dx={-30} dy={20} once>
             <Passport cx={76} cy={66} s={0.38} rot={8} />
           </Move>
