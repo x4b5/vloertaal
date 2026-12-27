@@ -1,7 +1,7 @@
 import { JAS } from '../leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
-import { GRIP, Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Ground, Hand, Move, PAL, SKIN } from '../kit';
 import { ExclaimMark, Bubble, Tick } from '../kitMeer';
 import { Kruin } from './groen';
 import { metselwerk } from './steen';
@@ -205,24 +205,6 @@ export const schroefmachine = (tool: JSX.Element) => (
       <g transform="translate(68 41) rotate(90) scale(.76)">{tool}</g>
       <Hand pose="fist" x={43} y={41} rotate={82} scale={0.66} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
     </Move>
-  </g>
-);
-
-/** Two hands lift a shovel with broken bricks out of the heap. */
-const S = 0.66;
-const schepblad = teken('puinschepblad', (p) => {
-  p.p('M22 252L148 228V254Q90 288 26 290Z', p.lin(20, 230, 60, 290, [0, '#aab5bc'], [1, '#39434a']));
-  for (const [x, y, a, c] of [[52, 226, -14, '#b9583a'], [100, 214, 12, '#c0623f'], [78, 200, 34, '#b3b2ab']] as const) p.p('M-24 -14L16 -18L26 -8L22 16L-20 18Z', p.lin(-20, -16, 20, 18, [0, tint(c, 0.35)], [1, tint(c, -0.35)]), { t: `translate(${x} ${y}) rotate(${a})` }).p('M16 -18L26 -8L22 16L14 8Z', tint(c, -0.5), { t: `translate(${x} ${y}) rotate(${a})` });
-});
-export const puinruimen = (hoop: JSX.Element) => (
-  <g strokeLinejoin="round" strokeLinecap="round">
-    <g transform="translate(-4 30) scale(.72)">{hoop}</g>
-    <g transform="translate(5 -15) rotate(-27 60 60)">
-      <rect x="34" y="57.6" width="74" height="4.8" rx="1" fill={PAL.wood} />
-      <path d="M106 60L115 53V67Z" fill="none" stroke={PAL.slate} strokeWidth="3.4" />
-      {schepblad()}
-      {[64, 96].map((x) => <Hand key={x} pose="grip" x={x} y={60 - GRIP[1] * S} scale={S} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={123} />)}
-    </g>
   </g>
 );
 

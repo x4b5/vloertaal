@@ -4,8 +4,8 @@ import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
-import { Motion, Hand, PAL, SKIN } from '../kit';
-import { Bust } from '../bust';
+import { Motion, PAL } from '../kit';
+import { Bust, Figure } from '../bust';
 import { gladheid } from '../echt/weg';
 
 /** A light tint of ice for snow and frost: white would vanish on the white card. */
@@ -70,9 +70,10 @@ export default {
   'w.strooien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {ijsplek()}
-      {zoutKorrels()}
-      {zoutSchep()}
-      <Hand pose="hold" x={110} y={40} rotate={-74} scale={0.86} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g>
+      <Figure who="amina" x={95} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[14, -58], [25, -56]]} far={[[-14, -58], [-12, -45]]}>
+        <g transform="translate(60.500 -69) scale(-.36 .36)">{zoutSchep()}</g>
+      </Figure>
     </g>
   ),
 

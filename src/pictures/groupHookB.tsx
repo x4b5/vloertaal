@@ -3,7 +3,7 @@ import type { JSX } from 'react';
 import { Arrow, Cross, Dots } from './kitMeer';
 import { Box, Ground, PAL } from './kit';
 import { Bubble } from './kitMeer';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch B of 12 December 2026: words that were abstract
@@ -133,12 +133,15 @@ const pictures: Record<string, () => JSX.Element> = {
   // same spanner in the same way (the dotted line from Henk's spanner to Bram's).
   'w.nadoen': () => (
     <g>
-      <g transform="translate(-10 -9) scale(1.07)">
-        <Bust who="henk" x={25} y={124} scale={0.5} bold expr="pleased" reach={[{ side: 'r', pose: 'hold', x: 44, y: 96, rotate: 6, scale: 0.46, elbow: [46, 120], hold: <Spanner x={45} y={89} rotate={12} s={0.64} /> }]} />
-        <Bust who="bram" x={81} y={124} scale={0.5} bold expr="thinking" reach={[{ side: 'r', pose: 'hold', x: 100, y: 96, rotate: 6, scale: 0.46, elbow: [102, 120], hold: <Spanner x={101} y={89} rotate={12} s={0.64} /> }]} />
-      </g>
-      <path d="M58 40Q80 18 98 38" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
-      <path d="M93 32L99 40L89 42" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      <Ground cx={30} cy={110} rx={20} ry={3} />
+      <Ground cx={84} cy={110} rx={20} ry={3} />
+      {([['henk', 28], ['bram', 82]] as const).map(([who, x]) => (
+        <Figure key={who} who={who} x={x} y={110} s={0.93} step={0.12} expr={who === 'henk' ? 'pleased' : 'thinking'} near={[[14, -56], [24, -59]]}>
+          <Spanner x={24.500} y={-63} rotate={12} s={0.5} />
+        </Figure>
+      ))}
+      <path d="M38 18Q56 3 72 11" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
+      <path d="M69 5.500L74.500 12.500L65.500 14.500" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
     </g>
   ),
 };

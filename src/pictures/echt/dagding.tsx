@@ -71,12 +71,6 @@ export const zandberg = teken('zandberg', (p) => {
   for (const [x, y, r] of [[318, 420, 6], [336, 424, 4], [292, 426, 5]]) p.e(x, y, r, r * 0.7, '#b98a48');
 });
 
-/** A load of sand lying on the blade of a shovel, seen from the side: the blade runs from (16, 256) to (152, 232). */
-export const schepzand = teken('schepzand', (p) => {
-  const d = 'M14 262C22 238 34 226 44 204C54 184 72 172 92 168C112 166 118 182 132 194C146 206 150 220 154 234C118 252 60 262 14 262Z';
-  p.p(d, p.lin(20, 180, 150, 260, [0, '#f3d79a'], [0.5, '#d9ab5f'], [1, '#a5763a'])); p.v(d, 'none', () => { p.p('M92 168C112 166 118 182 132 194C146 206 150 220 154 234L100 250C116 220 112 190 92 168Z', '#8a5a24', { o: 0.4 }); for (let i = 0; i < 44; i++) p.e(22 + ((i * 47) % 130), 174 + ((i * 29) % 84), 1.8 + (i % 3) * 0.8, 1.4, i % 3 ? '#8a5a24' : '#fff0c9', { o: 0.6 }); });
-});
-
 /** A small open shelter of wood with a felt roof that slopes to the left: back wall and posts, then the roof. */
 export const afdak = teken('afdak', (p) => {
   p.p('M206 246L442 190V432H206Z', p.lin(206, 0, 442, 0, [0, '#7d4e24'], [1, '#a5713e'])); for (let x = 226; x < 442; x += 24) p.l(`M${x} ${246 - (x - 206) * 0.237}V432`, '#4a2810', 2.4, { o: 0.6 });
