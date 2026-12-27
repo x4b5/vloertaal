@@ -280,7 +280,7 @@ export default {
       {/* The test paper flat on the desk, her arm from the shoulder, the elbow on the desk, the hand writing */}
       <Bust who="amina" x={46} y={94} scale={0.72} emotion="serious" gaze={[-0.4, 1]} />
       <rect x="4" y="84" width="112" height="20" rx="2.500" fill={PAL.card} />
-      <rect x="4" y="99" width="112" height="7" rx="1.600" fill={PAL.cardShade} />
+      <rect x="4" y="101" width="112" height="25" fill={PAL.cardShade} />
       <path d="M18 84H66L71 97H11Z" fill={PAL.paperShade} transform="translate(0 1.200)" />
       <path d="M18 84H66L71 97H11Z" fill={PAL.white} />
       <path d="M20.5 88.4L22.4 90.2L26 86.4" fill="none" stroke={PAL.ok} strokeWidth="1.8" />
@@ -723,7 +723,7 @@ export default {
   'w.vandaag': () => (
     <g>
       <CalPage cell={(i, cx, cy, r) => (i === 5 ? <circle cx={cx} cy={cy} r={r * 1.1} fill={PAL.orange} /> : null)} />
-      <Hand pose="point" x={64} y={106} rotate={-14} scale={0.7} arm={40} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Hand pose="press" x={62} y={107} rotate={-10} scale={0.7} arm={40} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 

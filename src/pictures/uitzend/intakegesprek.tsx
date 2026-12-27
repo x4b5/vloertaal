@@ -21,7 +21,7 @@ export default {
       {/* Bram fills in the form: his arm from the shoulder, the elbow on the desk */}
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={90} y={96} scale={0.67} emotion="serious" gaze={[0.6, 1]} look="l" bold />
       <rect x="0" y="82" width="120" height="17" fill={PAL.card} />
-      <rect x="0" y="98" width="120" height="7" rx="1" fill={PAL.cardShade} />
+      <rect x="0" y="98" width="120" height="28" fill={PAL.cardShade} />
       <path d="M40 84H76L80 96H34Z" fill={PAL.woodShade} opacity=".4" transform="translate(1 1.6)" />
       <path d="M40 84H76L80 96H34Z" fill={PAL.white} />
       <path d="M46 87.6H58M44 91H66M43 94H58" stroke={PAL.line} strokeWidth="1.6" strokeLinecap="round" />

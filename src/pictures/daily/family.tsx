@@ -1,6 +1,6 @@
 import { gitaar } from '../echt/negende';
 import { veld } from '../echt/lijfdingen';
-import { Blad } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import { BabyInDoek } from '../baby';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
@@ -194,7 +194,8 @@ export default {
       <Bust who="bram" x={28} y={101} scale={0.71} expr="joy" bold tilt={4} />
       <Bust who="henk" x={92} y={101} scale={0.71} expr="joy" flip bold tilt={-4} />
       <g transform="translate(-11 -19) scale(1.18)">
-        <Blad x0={6} x1={114} y={98} h={6.6} />
+        <Voorkant x0={-6} x1={126} y={106} floor={136} />
+        <Blad x0={-8} x1={128} y={98} h={6.6} />
         {[46, 74].map((cx) => (
           <g key={cx} transform={`translate(${cx} 98) scale(.7) translate(${-cx} -98)`}>
             <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />

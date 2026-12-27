@@ -1,6 +1,7 @@
 import { nachtraam } from '../echt/figspul4';
 import { ArmErbij } from '../handen';
 import { prentenboek } from '../echt/boek';
+import { plaid } from '../echt/zesentwintigste';
 import type { JSX } from 'react';
 import { PAL, SKIN } from '../kit';
 import { ChildBust } from '../child';
@@ -14,28 +15,15 @@ export default {
       {/* The window with the moon */}
       {nachtraam()}
       {/* The back of the sofa */}
-      <rect x="8" y="58" width="104" height="40" rx="10" fill={PAL.purple} />
+      <rect x="8" y="58" width="104" height="66" rx="10" fill={PAL.purple} />
       {/* Amina */}
       <Bust who="amina" x={40} y={106} scale={0.66} expr="pleased" bold />
       {/* The toddler next to her */}
       <ChildBust x={86} y={106} scale={0.5} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="joy" />
-      {/* The seat of the sofa, its arms and feet, and their legs over the edge */}
-      <path d="M16 106V113M104 106V113" stroke={PAL.wood} strokeWidth="4" />
-      <rect x="8" y="98" width="104" height="10" rx="4" fill={PAL.purpleShade} />
-      <rect x="4" y="74" width="12" height="34" rx="5" fill={PAL.purpleLight} />
-      <rect x="104" y="74" width="12" height="34" rx="5" fill={PAL.purpleShade} />
-      {[32, 49].map((x) => (
-        <g key={x}>
-          <path d={`M${x - 7} 101Q${x - 7} 95 ${x} 95Q${x + 7} 95 ${x + 7} 101V114H${x - 7}Z`} fill={PAL.navyLight} />
-          <path d={`M${x - 7} 117Q${x - 7} 112 ${x} 112Q${x + 7} 112 ${x + 7} 117Z`} fill={PAL.slateDark} />
-        </g>
-      ))}
-      {[80, 91].map((x) => (
-        <g key={x}>
-          <path d={`M${x - 4.4} 100Q${x - 4.4} 96 ${x} 96Q${x + 4.4} 96 ${x + 4.4} 100V107H${x - 4.4}Z`} fill={PAL.orange} />
-          <path d={`M${x - 5} 110.500Q${x - 5} 105 ${x} 105Q${x + 5} 105 ${x + 5} 110.500Q${x} 112.600 ${x - 5} 110.500Z`} fill={PAL.red} />
-        </g>
-      ))}
+      {/* The arms of the sofa, and one blanket over both their laps, out of the picture at the bottom */}
+      <rect x="2" y="76" width="15" height="50" rx="6" fill={PAL.purpleLight} />
+      <rect x="103" y="76" width="15" height="50" rx="6" fill={PAL.purpleShade} />
+      {plaid()}
       {/* The open picture book between them */}
       <g transform="translate(32 43) scale(.52)">{prentenboek()}</g>
       <ArmErbij from={[24, 92]} elbow={[24, 102]} to={[32, 96]} w={11} pose="pinch" rotate={52} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />

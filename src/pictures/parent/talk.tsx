@@ -20,7 +20,7 @@ export default {
       <Bust who="jada" x={31} y={85.6} scale={0.5} expr="pleased" talk bold />
       <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
       {/* The small table on its legs */}
-      <Voorkant x0={13} x1={107} y={84} floor={106} />
+      <Voorkant x0={13} x1={107} y={84} floor={126} />
       <Blad x0={8} x1={112} y={79} h={4.6} />
       {/* The child's report: an open blue folder with lines and a gold star */}
       <path d="M40 70H80L84 80H36Z" fill={PAL.blueShade} />

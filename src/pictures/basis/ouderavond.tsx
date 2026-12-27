@@ -29,8 +29,8 @@ export default {
 </>
 ) }]} />
         {/* The table */}
-        <Voorkant x0={12} x1={108} y={99} floor={114} />
-        <Blad x0={8} x1={112} y={94} h={5} />
+        <Voorkant x0={2} x1={118} y={99} floor={130} />
+        <Blad x0={-2} x1={122} y={94} h={5} />
       </g>
     </g>
   ),

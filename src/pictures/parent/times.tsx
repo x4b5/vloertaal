@@ -5,7 +5,7 @@ import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
 import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shine, r1 } from '../kit';
+import { Ground, PAL, SKIN, r1 } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
@@ -63,7 +63,7 @@ export default {
       <ChildBust x={58} y={94} scale={0.42} skin={SKIN.bram} hair="bob" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
       {/* The low table with a puzzle and blocks */}
       <Blad x0={8} x1={116} y={87} h={4.6} />
-      <Voorkant x0={12} x1={112} y={95} floor={107} />
+      <Voorkant x0={12} x1={112} y={95} floor={126} />
       <rect x="32" y="80" width="12" height="7" rx="1" fill={PAL.red} />
       <rect x="44" y="80" width="12" height="7" rx="1" fill={PAL.yellow} />
       <rect x="60" y="76" width="9" height="11" rx="1" fill={PAL.sky} />
@@ -132,10 +132,8 @@ export default {
       {/* Henk behind the desk */}
       <Bust who="henk" x={66} y={96} scale={0.68} expr="pleased" bold />
       {/* The desk */}
-      <rect x="6" y="84" width="108" height="8" rx="1.5" fill={PAL.woodShade} />
-      <rect x="10" y="92" width="100" height="16" fill={PAL.wood} />
-      <rect x="84" y="92" width="26" height="16" fill={PAL.woodShade} />
-      <Shine d="M10 86H50" width={2} opacity={0.35} />
+      <Voorkant x0={9} x1={111} y={90} floor={126} />
+      <Blad x0={4} x1={116} y={84} h={5} />
       {/* The nameplate: a dark block with a brass plate, no text */}
       <path d="M20 84L23 72H47L50 84Z" fill={PAL.slate} />
       <rect x="25" y="75" width="20" height="6" rx="1" fill={PAL.brass} />

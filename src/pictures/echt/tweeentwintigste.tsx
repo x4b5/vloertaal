@@ -1,6 +1,6 @@
 import { kijk, voor, zij } from './ruimte';
 import { metselwerk } from './steen';
-import { blok, teken, tint, type Stop } from './teken';
+import { blok, teken, tint } from './teken';
 
 /** Things of the eighteenth group of the weaker pictures (26 December 2026). */
 
@@ -62,26 +62,7 @@ export const aardeblok = teken('aardeblok', (p) => {
 });
 
 /** Someone sits at a canteen table for four and the other chairs are empty: the table, seen from its long side. Goes over the ones who sit. */
-export const langetafel = teken('langetafel', (p) => {
-  const staal: Stop[] = [[0, '#eef2f4'], [0.4, '#9aa8b0'], [1, '#4f5c64']];
-  // His legs under it: the shins and the shoes, the thighs coming towards us
-  p.p('M92 300H176L172 338C160 348 146 346 138 334H130C122 346 106 348 96 338Z', p.lin(0, 300, 0, 346, [0, '#1f2c3a'], [1, '#55657a']));
-  for (const x of [112, 154]) p.p(`M${x - 13} 330H${x + 13}L${x + 9} 402H${x - 9}Z`, p.lin(x - 13, 0, x + 13, 0, [0, '#6d7f95'], [0.4, '#4a5a6e'], [1, '#263341'])).p(`M${x - 11} 400H${x + 11}C${x + 16} 414 ${x + 16} 424 ${x + 10} 426H${x - 10}C${x - 16} 424 ${x - 16} 414 ${x - 11} 400Z`, p.lin(0, 400, 0, 426, [0, '#7a4a2a'], [1, '#3a2010']));
-  for (const x of [54, 416]) p.p(blok(x, 300, 14, 126, 3), p.lin(x, 0, x + 14, 0, ...staal)).p(blok(x - 5, 420, 24, 8, 3), '#2b343a');
-  p.p('M66 268H414L456 292H24Z', p.lin(66, 268, 414, 292, [0, '#f2d3a0'], [1, '#c9955a'])).l('M100 276H372M70 284H410', '#a8753c', 1.8, { o: 0.45 }).p(blok(24, 292, 432, 13, 3), p.lin(0, 292, 0, 305, [0, '#d9a566'], [1, '#8a5a30']));
-  // His mug
-  p.e(190, 283, 28, 5, '#5e3a1a', { o: 0.35 }).l('M202 256C220 252 222 274 203 274', '#d5dde1', 6).p('M164 246V276C164 284 206 284 206 276V246Z', p.lin(164, 0, 206, 0, [0, '#dfe6e9'], [0.3, '#ffffff'], [1, '#a9b6bd'])).e(185, 246, 21, 5.4, '#f4f7f8').e(185, 247, 17, 3.8, '#5b3417');
-});
 /** An empty canteen chair from the front: a blue shell on four steel legs. Its middle at x 0, the floor at 416. */
-export const kuipstoel = teken('kuipstoel', (p) => {
-  p.g('translate(240 0)', () => {
-    p.grond(0, 418, 54, 8, 0.36);
-    for (const [a, b] of [[-28, -24], [28, 24]]) p.l(`M${a} 300L${b} 400`, '#5b6870', 7).l(`M${a - 1} 300L${b - 1} 400`, '#c9d3d8', 2.4);
-    p.p('M-44 176C-42 160 -26 154 0 154S42 160 44 176L40 262H-40Z', p.lin(-44, 154, 44, 262, [0, '#6fb9e8'], [0.5, '#2f86c6'], [1, '#195680'])).p(blok(-16, 172, 32, 12, 6), '#123f63').l('M-36 178C-34 168 -20 162 0 162', '#d5edfb', 4, { o: 0.8 });
-    p.p('M-42 262H42C50 280 52 292 48 302H-48C-52 292 -50 280 -42 262Z', p.lin(0, 262, 0, 302, [0, '#1d6296'], [0.6, '#4a9fd8'], [1, '#195680']));
-    for (const s of [-1, 1]) p.l(`M${s * 42} 300L${s * 46} 414`, '#4f5c64', 8).l(`M${s * 42 - 1.5} 300L${s * 46 - 1.5} 412`, '#dfe6e9', 2.6).e(s * 46, 415, 6, 4, '#20282e');
-  });
-});
 
 /** A glass jar with coins in a heap: more than you can count at a glance. */
 export const muntenpot = teken('muntenpot', (p) => {

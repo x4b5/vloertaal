@@ -1,4 +1,4 @@
-import { Blad } from '../zitten';
+import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL } from '../kit';
@@ -18,7 +18,8 @@ export default {
       </g>
       <g transform="translate(-11 -19) scale(1.18)">
         {/* The table: its top, then its front */}
-        <Blad x0={6} x1={114} y={96} h={7} />
+        <Voorkant x0={-6} x1={126} y={104} floor={136} />
+        <Blad x0={-8} x1={128} y={96} h={7} />
         <path d="M48 98.5L52 93H70L66 98.5Z" fill={PAL.white} />
       </g>
     </g>

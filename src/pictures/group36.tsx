@@ -107,8 +107,8 @@ export default {
       {stuurwiel()}
       {/* Two fists round the rim (5 December 2026: the kit's pose "grip", the rim through the fist,
           the thumbs on top), the arms up from below, from where the driver sits */}
-      <Hand pose="grip" x={15} y={89.500} rotate={60} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Hand pose="grip" x={105} y={89.500} rotate={-60} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
+      <Hand pose="rug" x={17} y={92} rotate={14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Hand pose="rug" x={103} y={92} rotate={-14} scale={0.9} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} mirror />
     </Move>
   ),
 

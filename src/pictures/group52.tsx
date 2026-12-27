@@ -1,3 +1,4 @@
+import { drukknop } from './echt/zesentwintigste';
 import { emmertje } from './echt/vierentwintigste';
 import { bakAchter, bakVoor, prulbak } from './echt/dagding';
 import { Blad } from './zitten';
@@ -17,7 +18,7 @@ import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Pose } from './poses';
 import { Arrow, CurveArrow } from './kitMeer';
-import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -239,15 +240,7 @@ export default {
   // card the finger comes down onto the button.
   'w.drukken': () => (
     <g>
-      <Ground cx={62} cy={106} rx={40} ry={4} />
-      <Shade color={PAL.slateDark} opacity={1} at={[100, 94, 14, 20]}>
-        <rect x="26" y="84" width="72" height="21" rx="2" fill={PAL.slate} />
-      </Shade>
-      <rect x="38" y="78" width="48" height="9" rx="1.6" fill={PAL.steel} />
-      <Shade color={PAL.blueShade} opacity={1} at={[84, 70, 12, 20]}>
-        <path d="M42 80Q42 60 62 60Q82 60 82 80Z" fill={PAL.blue} />
-      </Shade>
-      <Shine d="M49 72Q51 66 58 64.5" width={3} opacity={0.6} />
+      {drukknop()}
       <Move kind="from" dy={-22}>
         {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={51} y={23.2} rotate={170} scale={0.84} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />

@@ -1,3 +1,4 @@
+import { Voorkant } from '../zitten';
 import { Box } from '../kit';
 import { Biljet } from '../echt/biljet';
 import { MuntStapel } from '../echt/vast';
@@ -64,7 +65,8 @@ export default {
         { side: 'l', pose: 'rand', mirror: true, x: 14, y: 101, rotate: 8, scale: 0.5, elbow: [10, 106], hold: <Box x={15} y={82} w={34} h={18} depth={9} /> },
         { side: 'r', pose: 'rand', x: 58.500, y: 99, rotate: -8, scale: 0.5, elbow: [63, 106] },
       ]} />
-      <Bench x={1} y={101} w={118} to={118} />
+      <Voorkant x0={-6} x1={126} y={106} floor={130} />
+      <Bench x={-6} y={101} w={132} to={118} />
     </g>
   ),
 
@@ -78,6 +80,7 @@ export default {
       <g transform="translate(-7 -13) scale(1.12)">
         <Bust who="henk" x={89} y={110} scale={0.56} bold expr="pleased" flip />
         <Bust who="jada" x={33} y={112} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 62, y: 84, rotate: 6, scale: 0.43, elbow: [55, 102], keep: true, hold: <Hammer x={63} y={77} /> }]} />
+        <Voorkant x0={6} x1={114} y={103} floor={128} />
         <Bench x={3} y={97} w={114} />
         {/* The plank with the nail */}
         <rect x="58" y="91" width="50" height="6.4" rx="1" fill={PAL.cardLight} />

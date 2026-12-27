@@ -111,7 +111,7 @@ export default {
         <Bust who="jada" x={84} y={100} scale={0.52} expr="pleased" flip bold />
         {/* The table with the open books */}
         <rect x="6" y="90" width="108" height="16" rx="3" fill={PAL.card} />
-        <rect x="6" y="100" width="108" height="6" rx="2" fill={PAL.cardShade} />
+        <rect x="6" y="102" width="108" height="20" fill={PAL.cardShade} />
         {book(36, 94, PAL.red)}
         {book(84, 94, PAL.blue)}
       </g>

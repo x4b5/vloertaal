@@ -24,7 +24,7 @@ import { Bubble } from './kitMeer';
 function Table({ x = 10, y = 84, w = 100 }: { x?: number; y?: number; w?: number }) {
   return (
     <g>
-      <Voorkant x0={x + 5} x1={x + w - 5} y={y + 8} floor={y + 19} />
+      <Voorkant x0={x + 5} x1={x + w - 5} y={y + 8} floor={126} />
       <Blad x0={x} x1={x + w} y={y + 1} h={5.2} />
     </g>
   );
@@ -93,7 +93,7 @@ export default {
         <Bust who="amina" x={23} y={101} scale={0.5} expr="pleased" />
         <Bust who="bram" x={97} y={101} scale={0.5} expr="pleased" flip />
         <Bust who="henk" x={60} y={100} scale={0.52} expr="pleased" talk />
-        <Table x={4} y={90} w={112} />
+        <Table x={-6} y={90} w={132} />
         {[[16, 30], [50, 70], [86, 104]].map(([a, b]) => (
           <g key={a}>
             <path d={`M${a} 93H${b}L${b + 2} 89.4H${a + 2}Z`} fill={PAL.paper} />

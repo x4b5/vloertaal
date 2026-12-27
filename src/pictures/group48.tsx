@@ -1,3 +1,4 @@
+import { brandplek } from './echt/zesentwintigste';
 import { afzuigkap, werkbank } from './echt/werktuig';
 import { bout } from './echt/metaal';
 import { schuifmaat } from './echt/werkplaats';
@@ -170,8 +171,7 @@ export default {
   'w.brandwond': () => (
     <g>
       <Hand pose="open" x={52} y={100} scale={1.6} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      <ellipse cx="53" cy="76" rx="14" ry="12" fill={PAL.redLight} />
-      <path d="M44 76C44 69 50 67 55 69C61 68 64 73 62 78C62 83 56 85 51 83C47 83 44 80 44 76Z" fill={PAL.red} />
+      {brandplek()}
       <Motion x={53} y={76} dir={-25} spread={56} n={3} len={10} gap={30} color={PAL.red} width={4} />
     </g>
   ),

@@ -14,8 +14,8 @@ export default {
       <Bust who="bram" x={36} y={94} scale={0.52} expr="neutral" bold />
       <StrangerBust x={99} y={92} scale={0.56} flip />
       {/* The table: its top, then its front */}
-      <Voorkant x0={9} x1={105} y={93} floor={109} />
-      <Blad x0={4} x1={116} y={85} h={5.5} />
+      <Voorkant x0={-6} x1={126} y={93} floor={126} />
+      <Blad x0={-8} x1={128} y={85} h={5.5} />
       {/* Papers on the table */}
       <path d="M26 90.5L30 86.5H46L42 90.5Z" fill={PAL.white} />
       <path d="M84 90.5L88 86.5H104L100 90.5Z" fill={PAL.white} />

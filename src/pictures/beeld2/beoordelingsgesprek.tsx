@@ -28,7 +28,7 @@ export default {
         { side: 'l', pose: 'vel', x: 70, y: 82, rotate: -10, scale: 0.44, mirror: true, elbow: [84, 96], keep: true, hold: SHEET },
       ]} />
       {/* The table */}
-      <Voorkant x0={11} x1={109} y={100} floor={110} />
+      <Voorkant x0={11} x1={109} y={100} floor={126} />
       <Blad x0={6} x1={114} y={97} h={3.6} />
     </g>
   ),
