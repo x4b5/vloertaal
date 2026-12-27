@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import type { CharacterId } from '../../components/Characters';
+import { WritingHand } from '../handwerk';
 import { diep, Vinger, type Huid } from '../hand';
 import { leuning } from './aantafel';
 import { BUST_SLEEVE, PAL, SKIN, type Pt } from '../kit';
@@ -17,15 +18,15 @@ const ROMP: Record<CharacterId, string> = { bram: PAL.blue, amina: PAL.green, he
 export const Romp = ({ who, x, y, scale: k, kleur }: { who: CharacterId; x: number; y: number; scale: number; kleur?: string }) => <path d={`M${s1(x - 33 * k, y - 34 * k)}H${n1(x + 33 * k)}V${n1(y + 24 * k)}H${n1(x - 33 * k)}Z`} fill={kleur ?? ROMP[who]} />;
 
 /** One arm of the bust at (x, y, scale), on the viewer's left ('l') or right: elbow and wrist on the card. */
-export function Tafelarm({ who, x, y, scale: k, side, elbow: E, to: W, sleeve }: { who: CharacterId; x: number; y: number; scale: number; side: 'l' | 'r'; elbow: Pt; to: Pt; sleeve?: [string, string] }) {
+export function Tafelarm({ who, x, y, scale: k, side, elbow: E, to: W, sleeve, kind }: { who: CharacterId; x: number; y: number; scale: number; side: 'l' | 'r'; elbow: Pt; to: Pt; sleeve?: [string, string]; /** A child's narrower shoulders (ChildBust). */ kind?: boolean }) {
   const m = side === 'l' ? 1 : -1;
-  const smal = who === 'jada' || who === 'amina' ? 0.92 : 1;
+  const smal = kind ? 0.74 : who === 'jada' || who === 'amina' ? 0.92 : 1;
   // Jada's own T-shirt has short sleeves: her arm is bare
   const bloot = who === 'jada' && !sleeve;
   const [kleur, donker] = bloot ? SKIN.jada : sleeve ?? BUST_SLEEVE[who];
   /** A point of the bust's own box, given for the left arm. */
-  const b = (px: number, py: number) => s1(x - m * (60 - px) * k * smal, y + (py - 134) * k);
-  const h = 7.6 * k * (smal < 1 ? 0.94 : 1), hw = 5.6 * k;
+  const b = (px: number, py: number) => s1(x - m * (60 - px) * k * smal, y + (py - 134) * k * (kind ? 0.95 : 1));
+  const h = 7.6 * k * (kind ? 0.82 : smal < 1 ? 0.94 : 1), hw = 5.6 * k * (kind ? 0.84 : 1);
   const l = Math.hypot(W[0] - E[0], W[1] - E[1]);
   const u: Pt = [(W[0] - E[0]) / l, (W[1] - E[1]) / l];
   // Square to the forearm, to the near side
@@ -144,3 +145,30 @@ export function Armen({ who, x, k = 0.56, y = 84, wat = 'elkaar', mok, sleeve, d
     </>
   );
 }
+
+/** A child behind the table, as `Plaats`: the chair, the body, the ChildBust itself with its foot at `y`. */
+export const KindPlaats = ({ x, k, y, kleur, children }: { x: number; k: number; y: number; kleur: string; children: ReactNode }) => (
+  <>
+    <g transform={`translate(${x} ${n1(y - 50 * k)}) scale(${n1(k * 124) / 100})`}>{leuning()}</g>
+    <path d={`M${s1(x - 24 * k, y - 30 * k)}H${n1(x + 24 * k)}V${n1(y + 24 * k)}H${n1(x - 24 * k)}Z`} fill={kleur} />
+    {children}
+  </>
+);
+
+/** A child's arms, its hands on each other on the table. */
+export const KindArmen = ({ x, k, y, skin, sleeve }: { x: number; k: number; y: number; skin: [string, string]; sleeve: [string, string] }) => (
+  <>
+    <HandenOpElkaar x={x} y={100.6} s={0.46 * k} skin={skin} />
+    {(['l', 'r'] as const).map((s) => <Tafelarm key={s} kind who="bram" x={x} y={y} scale={k} side={s} elbow={[x + (s === 'l' ? -28.6 : 28.6) * k, 92.4]} to={[x + (s === 'l' ? -14.6 : 14.6) * k, 98.4]} sleeve={sleeve} />)}
+  </>
+);
+
+/** A child that writes: the left hand holds the book, the right one writes at (x + 9, 109). Draw it after the book. */
+export const KindSchrijft = ({ x, k, y, skin, sleeve }: { x: number; k: number; y: number; skin: [string, string]; sleeve: [string, string] }) => (
+  <>
+    <Rusthand x={x - 19.4} y={100} s={0.34} rotate={26} skin={skin} />
+    <Tafelarm kind who="bram" x={x} y={y} scale={k} side="l" elbow={[x - 22.4, 91]} to={[x - 19, 99.5]} sleeve={sleeve} />
+    <WritingHand x={x + 9} y={109} scale={0.36} rotate={-22} skin={skin} arm={0} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
+    <Tafelarm kind who="bram" x={x} y={y} scale={k} side="r" elbow={[x + 23.4, 91]} to={[x + 29, 105]} sleeve={sleeve} />
+  </>
+);

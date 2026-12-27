@@ -1,6 +1,7 @@
 import { Envelope } from '../gedeeld';
 import type { JSX } from 'react';
-import { PAL } from '../kit';
+import { tafelvlak } from '../echt/aantafel';
+import { Armen, Plaats } from '../echt/tafelmens';
 import { Bust } from '../bust';
 
 export default {
@@ -9,9 +10,11 @@ export default {
   // lesson) is the box with your things going out of the door.
   'w.ontslagnemen': () => (
     <g>
-      <Bust who="henk" x={96} y={98} scale={0.64} expr="thinking" flip />
-      <rect x="56" y="90" width="64" height="8" rx="1" fill={PAL.wood} />
-      <rect x="56" y="98" width="64" height="22" fill={PAL.woodShade} />
+      <Plaats who="henk" x={90} k={0.6} y={82}>
+        <Bust who="henk" x={90} y={82} scale={0.6} expr="thinking" flip />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="henk" x={90} k={0.6} y={82} />
       <Bust who="bram" x={30} y={122} scale={0.7} expr="neutral" reach={[{ side: 'r', pose: 'vel', x: 62, y: 110, rotate: 14, scale: 0.56, elbow: [58, 126], keep: true, hold: (
         <Envelope x={53} y={73} w={28} h={20} rot={-4} />
       ) }]} />

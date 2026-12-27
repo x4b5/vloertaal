@@ -7,7 +7,6 @@ import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
-import { Blad, Voorkant } from './zitten';
 import { JAS } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
@@ -148,16 +147,6 @@ function CvSheet({ x, y, w, h, who = 'jada', rot = 0, id }: {
   );
 }
 
-/** A table seen from the front: wooden top with a light edge, a closed front. */
-function Table({ x0, x1, y }: { x0: number; x1: number; y: number }) {
-  return (
-    <g>
-      <Voorkant x0={x0 + 3} x1={x1 - 3} y={y + 6} floor={126} />
-      <Blad x0={x0} x1={x1} y={y + 1} h={4.8} />
-    </g>
-  );
-}
-
 /** A closed passport booklet (burgundy, gold crest and the chip symbol), centred on (cx, cy). */
 function Passport({ cx, cy, s = 1, rot = 0 }: { cx: number; cy: number; s?: number; rot?: number }) {
   return (
@@ -280,13 +269,18 @@ export default {
   // "het uitzendbureau": the temp agency — an agent at her desk, job cards on the wall behind.
   'w.uitzendbureau': () => (
     <g>
-      <JobCard x={14} y={10} icon="hat" rot={-4} />
-      <JobCard x={46} y={8} icon="box" />
-      <JobCard x={78} y={10} icon="leaf" rot={4} />
-      <Bust who="amina" x={40} y={87} scale={0.44} expr="pleased" />
+      <g transform="translate(40 -1) scale(.72)">
+        <JobCard x={14} y={10} icon="hat" rot={-4} />
+        <JobCard x={46} y={8} icon="box" />
+        <JobCard x={78} y={10} icon="leaf" rot={4} />
+      </g>
+      <Plaats who="amina" x={30} k={0.5} y={84}>
+        <Bust who="amina" x={30} y={84} scale={0.5} expr="pleased" />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={30} k={0.5} y={84} sleeve={[PAL.green, PAL.greenShade]} />
       {/* Her screen, its back to us */}
       <path d="M58 60L84 57V80L58 82Z" fill={PAL.slate} /><path d="M58 60L56.500 61.500V82.500L58 82Z" fill={PAL.slateDark} /><path d="M69 81H76V86H69ZM64 85H81V87H64Z" fill={PAL.slateDark} /><circle cx="71" cy="69" r="2.4" fill={PAL.steel} />
-      <Table x0={6} x1={114} y={86} />
       {/* The one who looks for work, before the desk */}
       <Bust who="bram" bare x={97} y={122} scale={0.56} expr="pleased" />
     </g>
@@ -299,9 +293,11 @@ export default {
     <g transform="translate(-7 -14) scale(1.12)">
       {/* Henk behind his desk */}
       {/* He takes the other edge of the sheet (6 December 2026) */}
-      <Bust who="henk" x={95} y={110} scale={0.58} expr="pleased" reach={[{ side: 'l', pose: 'pinch', x: 77, y: 91, rotate: -56, scale: 0.42, mirror: true, elbow: [78, 104] }]} />
-      <rect x="54" y="98" width="66" height="8" rx="1" fill={PAL.wood} />
-      <rect x="54" y="106" width="66" height="14" fill={PAL.woodShade} />
+      <Plaats who="henk" x={88} k={0.54} y={86}>
+        <Bust who="henk" x={88} y={86} scale={0.54} expr="pleased" flip />
+      </Plaats>
+      <g transform="translate(6.250 12.500) scale(.893)">{tafelvlak()}</g>
+      <Armen who="henk" x={88} k={0.54} y={86} />
       {/* Jada, handing over her CV, her arm from the shoulder brings it */}
       <Bust who="jada" x={26} y={124} scale={0.54} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 50, y: 108, rotate: 10, scale: 0.62, elbow: [52, 130], move: { kind: 'turn', turn: -25, once: true }, keep: true, hold: (
         <CvSheet x={46} y={55} w={24} h={32} who="jada" rot={6} id="g10-sol-cv" />
