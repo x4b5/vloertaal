@@ -87,12 +87,6 @@ export const afdakdak = teken('afdakdak', (p) => {
   p.p('M168 236L466 160V184L168 262Z', p.lin(0, 180, 0, 262, [0, '#c08a50'], [1, '#6b4018'])).p('M172 218L452 146L470 158L166 238Z', p.lin(200, 210, 440, 170, [0, '#59646c'], [1, '#98a5ad'])).p('M166 238L470 158V168L166 248Z', '#2d373e'); for (let i = 1; i < 6; i++) p.l(`M${172 + i * 48} ${218 - i * 12.3}L${166 + i * 50} ${238 - i * 13.2}`, '#39434a', 2, { o: 0.6 });
 });
 
-/** A festive table seen from the front: a rose cloth with a gold border, its top edge at y 330. */
-export const feestkleed = teken('feestkleed', (p) => {
-  p.p('M34 306H446L470 336H10Z', p.lin(0, 306, 0, 336, [0, '#d98a94'], [1, '#f3bcc2']));
-  const d = 'M10 336H470V424C440 432 420 420 390 428C360 434 340 420 310 428C280 434 260 420 230 428C200 434 180 420 150 428C120 434 100 420 70 428C44 434 24 426 10 424Z';
-  p.p(d, p.lin(0, 336, 0, 430, [0, '#e59aa3'], [1, '#b0505f'])); p.v(d, 'none', () => { for (let i = 0; i < 8; i++) p.p(`M${44 + i * 58} 336L${36 + i * 58} 434H${58 + i * 58}L${54 + i * 58} 336Z`, '#6d1f2d', { o: 0.22 }).p(`M${22 + i * 58} 336L${18 + i * 58} 434H${28 + i * 58}Z`, '#ffffff', { o: 0.22 }); p.l('M10 408C24 410 44 418 70 412C100 404 120 418 150 412C180 404 200 418 230 412C260 404 280 418 310 412C340 404 360 418 390 412C420 404 440 416 470 408', '#e8b93a', 6); });
-});
 
 /** A wooden market counter with two crates of apples in depth: what the coin buys. */
 const [L, B, H] = [200, 130, 74];

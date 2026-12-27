@@ -1,3 +1,5 @@
+import { Armen, Plaats } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
 import { klokNavy } from './echt/dertigste';
 import { formulierTafel } from './echt/vierde';
 import { Biljet } from './echt/biljet';
@@ -223,14 +225,18 @@ export default {
   // "het sollicitatiegesprek": the job interview — Amina and Henk face each other across a
   // table; Henk has her CV in front of him.
   'w.sollicitatiegesprek': () => (
-    <g transform="translate(-13 -23) scale(1.22)">
-      <Bust who="amina" x={31} y={98} scale={0.52} expr="pleased" />
-      <Bust who="henk" x={91} y={98} scale={0.52} expr="neutral" flip reach={[{ side: 'l', pose: 'pinch', x: 84.9, y: 86.3, rotate: -52, scale: 0.4, elbow: [80, 97], mirror: true, keep: true, hold: (
-        <>
-      <CvSheet x={48} y={60} w={24} h={29} who="amina" rot={-8} id="g10-gesprek-cv" />
-        </>
-      ) }]} />
-      <Table x0={6} x1={114} y={86} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="amina" x={31} k={0.56}>
+        <Bust who="amina" x={31} y={84} scale={0.56} expr="pleased" />
+      </Plaats>
+      <Plaats who="henk" x={89} k={0.56}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="neutral" flip reach={[{ side: 'l', pose: 'vel', x: 70, y: 74, rotate: -8, scale: 0.42, mirror: true, elbow: [69, 90], keep: true, hold: (
+          <CvSheet x={46} y={40} w={27} h={33} who="amina" rot={-6} id="g10-gesprek-cv" />
+        ) }]} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={89} k={0.56} wat="r" />
     </g>
   ),
 

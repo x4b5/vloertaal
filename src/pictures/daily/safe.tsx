@@ -1,3 +1,5 @@
+import { Armen, Plaats, Tafelarm } from '../echt/tafelmens';
+import { tafelblad, tafelvlak } from '../echt/aantafel';
 import { BustBody } from '../bustBody';
 import { BLOND, JAS, TRUI, VreemdeKop } from '../leven/vreemde';
 import { PolitiePet } from '../echt/streng';
@@ -12,7 +14,6 @@ import { Dots } from '../kitMeer';
 import { Ground, PAL, SKIN } from '../kit';
 import { Bubble } from '../kitMeer';
 import { WritingHand } from '../handwerk';
-import { Desk, Sheet } from './parts';
 
 export default {
   // "de ruzie": the argument — two people with angry faces, over them two jagged red clouds that clash.
@@ -46,12 +47,20 @@ export default {
   // "de maatschappelijk werker": the social worker (memory picture) — at a table Henk listens to a
   // mother and makes notes; her worry is in the bubble.
   'w.maatschappelijkwerker': () => (
-    <g strokeLinecap="round">
-      <Bubble x={12} y={10} w={46} h={28} naar={[43, 67.8, 48]}><Dots cx={35} cy={24} gap={11} r={3.8} /></Bubble>
-      <Bust who="jada" x={32} y={102} scale={0.56} emotion="worried" bold />
-      <Bust who="henk" x={82} y={102} scale={0.55} expr="pleased" flip bold />
-      <Desk y={92} color={PAL.card} shade={PAL.cardShade} />
-      <Sheet x={58} y={84} w={26} h={16} lines={2} top={5} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={31} k={0.56}>
+        <Bust who="jada" x={31} y={84} scale={0.56} emotion="worried" bold />
+      </Plaats>
+      <Plaats who="henk" x={89} k={0.56}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="pleased" flip bold />
+      </Plaats>
+      <Bubble x={42} y={2} w={34} h={20} naar={[43, 52, 52]}><Dots cx={59} cy={12} gap={8} r={2.8} /></Bubble>
+      {tafelvlak()}
+      <Armen who="jada" x={31} k={0.56} />
+      <g transform="translate(84 109) scale(0.8)">{tafelblad()}</g>
+      <Armen who="henk" x={89} wat="l" />
+      <WritingHand x={83} y={107} scale={0.36} rotate={-24} skin={SKIN.henk} arm={0} />
+      <Tafelarm who="henk" x={89} y={84} scale={0.56} side="r" elbow={[110, 93]} to={[98.500, 103]} />
     </g>
   ),
 

@@ -1,6 +1,7 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { feestweide } from '../echt/zeventiende';
 import { schaap } from '../echt/slotronde2';
-import { feestkleed } from '../echt/dagding';
 import { moskee } from '../echt/zalen';
 import { kerk } from '../echt/kratten';
 import { legeTafel } from '../echt/fabriek';
@@ -63,17 +64,20 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The decoration: a crescent on a thread */}
       <path d="M60 4V17" stroke={PAL.line} strokeWidth="1.4" />
-      <Maan x={58} y={25} r={8.5} />
-      <g transform="translate(-11 -19) scale(1.18)">
-        <Bust who="amina" x={34} y={99} scale={0.56} expr="joy" bold />
-        <Bust who="jada" x={84} y={99} scale={0.56} expr="joy" flip bold />
-      </g>
-      <g transform="translate(0 7)">{feestkleed()}</g>
-      <g transform="translate(10 5) scale(.86)">
-        {/* The dish on a low foot */}
-        <path d="M44 96H62L60 91H46Z" fill={PAL.paperShade} />
-        <ellipse cx="53" cy="89" rx="24" ry="5" fill={PAL.paperShade} />
-        <ellipse cx="53" cy="88" rx="24" ry="4.4" fill={PAL.white} />
+      <Maan x={58} y={20} r={8} />
+      <Plaats who="amina" x={31} k={0.56}>
+        <Bust who="amina" x={31} y={84} scale={0.56} expr="joy" bold />
+      </Plaats>
+      <Plaats who="jada" x={89} k={0.56}>
+        <Bust who="jada" x={89} y={84} scale={0.56} expr="joy" flip bold />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="jada" x={89} k={0.56} />
+      <g transform="translate(26.600 48) scale(.63)">
+        <ellipse cx="53" cy="93" rx="25" ry="8" fill={PAL.brown} opacity=".3" />
+        <ellipse cx="53" cy="91" rx="24" ry="7" fill={PAL.paperShade} />
+        <ellipse cx="53" cy="89.500" rx="24" ry="6.6" fill={PAL.white} />
         {/* Sugared biscuits (round, domed) and dates (brown ovals) */}
         {[[38, 84], [66, 84], [52, 76]].map(([x, y]) => (
           <g key={`b${x}`}>

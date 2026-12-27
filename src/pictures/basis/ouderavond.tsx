@@ -1,4 +1,5 @@
-import { Blad, Voorkant } from '../zitten';
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { PAL, Shade } from '../kit';
@@ -9,14 +10,16 @@ export default {
   // above: it is in the evening.
   'w.ouderavond': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(0 -6)">
       {/* The evening: a crescent moon */}
       <path d="M66 10A13 13 0 1 0 74 34A10 10 0 1 1 66 10Z" fill={PAL.yellow} />
-      <g transform="translate(-12 -21) scale(1.2)">
-        <Bust who="henk" x={88} y={104} scale={0.56} expr="pleased" talk flip bold />
-        <Bust who="amina" x={32} y={104} scale={0.56} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 32.1, y: 90.3, rotate: 52, scale: 0.4, elbow: [48, 103], keep: true, hold: (
-<>
-        {/* The child's drawing on the table */}
-        <g transform="rotate(-4 60 82) translate(6 14.4) scale(0.9)">
+      </g>
+      <Plaats who="henk" x={91} k={0.56}>
+        <Bust who="henk" x={91} y={84} scale={0.56} expr="pleased" talk flip bold />
+      </Plaats>
+      <Plaats who="amina" x={29} k={0.56}>
+        <Bust who="amina" x={29} y={84} scale={0.56} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 48, y: 74, rotate: 10, scale: 0.44, elbow: [48, 90], keep: true, hold: (
+          <g transform="rotate(-4 60 82) translate(5 -20) scale(0.92)">
           <rect x="40" y="66" width="40" height="30" rx="2" fill={PAL.paperShade} transform="translate(0 2.5)" />
           <Shade color={PAL.paperShade} opacity={1} at={[84, 82, 6, 20]}>
             <rect x="40" y="66" width="40" height="30" rx="2" fill={PAL.white} />
@@ -25,13 +28,12 @@ export default {
           <path d="M46 92V82L54 75L62 82V92Z" fill={PAL.red} />
           <rect x="52" y="85" width="4" height="7" fill={PAL.white} />
           <path d="M44 93H76" stroke={PAL.leaf} strokeWidth="2.4" />
-        </g>
-</>
-) }]} />
-        {/* The table */}
-        <Voorkant x0={2} x1={118} y={99} floor={130} />
-        <Blad x0={-2} x1={122} y={94} h={5} />
-      </g>
+          </g>
+        ) }]} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="henk" x={91} k={0.56} />
+      <Armen who="amina" x={29} k={0.56} wat="l" sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

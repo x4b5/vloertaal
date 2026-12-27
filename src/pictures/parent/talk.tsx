@@ -1,8 +1,9 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { meetpost } from '../echt/figspul2';
 import { leeslamp, schrift, tafelkleed } from '../echt/veilig';
 import { klasKinderen, schoolbord } from '../echt/achter';
 import { Leunmouw } from '../samen';
-import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
@@ -15,19 +16,24 @@ export default {
   // sit across a small table on its legs; the child's report
   // (a blue folder, lines and a star) lies open between them.
   'w.oudergesprek': () => (
-    <g strokeLinejoin="round" strokeLinecap="round" transform="translate(-12 -21) scale(1.2)">
-      <Ground cx={60} cy={106} rx={44} ry={3.6} />
-      <Bust who="jada" x={31} y={85.6} scale={0.5} expr="pleased" talk bold />
-      <Bust who="henk" x={89} y={85.6} scale={0.5} expr="pleased" flip bold />
-      {/* The small table on its legs */}
-      <Voorkant x0={13} x1={107} y={84} floor={126} />
-      <Blad x0={8} x1={112} y={79} h={4.6} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={31} k={0.56}>
+        <Bust who="jada" x={31} y={84} scale={0.56} expr="pleased" talk bold />
+      </Plaats>
+      <Plaats who="henk" x={89} k={0.56}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="pleased" flip bold />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="jada" x={31} k={0.56} />
+      <Armen who="henk" x={89} k={0.56} />
       {/* The child's report: an open blue folder with lines and a gold star */}
+      <g transform="translate(6 40) scale(.9)">
       <path d="M40 70H80L84 80H36Z" fill={PAL.blueShade} />
       <path d="M42 68H59.4V78H38.6Z" fill={PAL.white} />
       <path d="M60.6 68H78L81.4 78H60.6Z" fill={PAL.paperShade} />
       <path d="M43 71.4H56M42 74.6H55" stroke={PAL.line} strokeWidth="1.4" />
       <path d="M70.4 69.6L71.6 72.2L74.4 72.4L72.3 74.2L73 77L70.4 75.4L67.8 77L68.5 74.2L66.4 72.4L69.2 72.2Z" fill={PAL.yellow} />
+      </g>
     </g>
   ),
 

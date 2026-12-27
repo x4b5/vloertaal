@@ -1,4 +1,5 @@
-import { leuning, mokBlauw, mokOranje, Mouwarm, tafelvlak } from './echt/aantafel';
+import { Armen, Romp } from './echt/tafelmens';
+import { leuning, mokBlauw, mokOranje, tafelvlak } from './echt/aantafel';
 import { voetspoor } from './echt/figspul2';
 import { bedieningspaneel } from './echt/eenentwintigste';
 import { Telefoon, MuntStapel } from './echt/vast';
@@ -129,17 +130,16 @@ export default {
   // talking on their feet, nor the job interview).
   'w.gesprek': () => (
     <g>
-      <g transform="translate(31 62) scale(0.88)">{leuning()}</g>
-      <g transform="translate(89 62) scale(0.88)">{leuning()}</g>
-      <Bust who="henk" x={31} y={98} scale={0.56} expr="pleased" gaze={[1, 0.2]} talk />
-      <Bust who="amina" look="l" x={89} y={98} scale={0.56} expr="joy" gaze={[1, 0.2]} />
+      <g transform="translate(31 51) scale(0.88)">{leuning()}</g>
+      <g transform="translate(89 51) scale(0.88)">{leuning()}</g>
+      <Romp who="henk" x={31} y={84} scale={0.56} />
+      <Romp who="amina" x={89} y={84} scale={0.56} />
+      <Bust who="henk" x={31} y={84} scale={0.56} expr="pleased" gaze={[1, 0.2]} talk />
+      <Bust who="amina" look="l" x={89} y={84} scale={0.56} expr="joy" gaze={[1, 0.2]} />
       {tafelvlak()}
-      <Mouwarm from={[14.5, 84]} elbow={[7, 98]} to={[25, 104]} w={11} pose="side" rotate={84} scale={0.36} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <Mouwarm from={[47.5, 84]} elbow={[52, 101]} to={[43, 94]} w={11} pose="palm" rotate={-38} scale={0.36} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
-      <g transform="translate(46 111) scale(.8)">{mokBlauw()}</g>
-      <g transform="translate(89 109) scale(0.86)">{mokOranje()}</g>
-      <Mouwarm from={[72.5, 84]} elbow={[64, 99]} to={[75, 105]} w={11} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
-      <Mouwarm from={[105.5, 84]} elbow={[114, 99]} to={[103, 105]} w={11} pose="side" rotate={-78} scale={0.33} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={31} />
+      <g transform="translate(58 111) scale(.8)">{mokBlauw()}</g>
+      <Armen who="amina" x={89} sleeve={[PAL.green, PAL.greenShade]} mok={mokOranje()} />
       <Bubble x={42} y={6} w={34} h={20} tail="left">
         <Dots cx={59} cy={16} gap={8} r={2.6} color={PAL.skyShade} />
       </Bubble>

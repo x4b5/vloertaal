@@ -1,7 +1,8 @@
-import { Blad, Voorkant } from '../zitten';
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { PAL, Shine } from '../kit';
+import { PAL } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
@@ -42,17 +43,22 @@ export default {
         );
       })}
       <rect x="11" y="62" width="98" height="20" fill={PAL.cardDark} />
-      <Bust who="amina" x={34} y={100} scale={0.52} expr="pleased" talk bold />
-      <Bust who="henk" x={88} y={100} scale={0.52} expr="pleased" flip bold wear={TABARD} />
-      {/* The table, with the open book */}
-      <Voorkant x0={10} x1={110} y={98} floor={126} />
-      <Blad x0={6} x1={114} y={91} h={5.5} />
+      <Plaats who="amina" x={31} k={0.56}>
+        <Bust who="amina" x={31} y={84} scale={0.56} expr="pleased" talk bold />
+      </Plaats>
+      <Plaats who="henk" x={89} k={0.56}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="pleased" flip bold wear={TABARD} />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(0 13)">
       <path d="M44 94L60 90L76 94V97L60 93L44 97Z" fill={PAL.blueShade} />
       <path d="M45 92L60 86V92L45 96Z" fill={PAL.white} />
       <path d="M75 92L60 86V92L75 96Z" fill={PAL.paper} />
-      <Shine d="M12 92H26" width={2.4} opacity={0.5} />
-      <Bubble x={10} y={6} w={40} h={22} naar={[44.5, 68.2, 40]}>
-        <Dots cx={30} cy={17} gap={9} r={3.2} />
+      </g>
+      <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
+      <Armen who="henk" x={89} k={0.56} />
+      <Bubble x={42} y={2} w={34} h={20} naar={[43.500, 52, 51]}>
+        <Dots cx={59} cy={12} gap={8} r={2.8} />
       </Bubble>
     </g>
   ),

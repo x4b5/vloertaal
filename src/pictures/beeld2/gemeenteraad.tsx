@@ -1,4 +1,5 @@
-import { balievoor } from '../echt/lijfdingen';
+import { tafelvlak } from '../echt/aantafel';
+import { Armen, Plaats } from '../echt/tafelmens';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { TownHall } from './burgemeester';
@@ -11,10 +12,15 @@ export default {
   'w.gemeenteraad': () => (
     <g>
       <TownHall />
-      <Bust who="amina" x={28} y={114} scale={0.48} expr="neutral" bold />
-      <Bust who="jada" x={92} y={114} scale={0.48} expr="neutral" bold />
-      <Bust who="henk" x={60} y={114} scale={0.5} expr="neutral" bold />
-      <g transform="translate(0 28)">{balievoor()}</g>
+      <g transform="translate(0 13)">
+        <Plaats who="amina" x={21} k={0.46} y={85}><Bust who="amina" x={21} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        <Plaats who="jada" x={99} k={0.46} y={85}><Bust who="jada" x={99} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        <Plaats who="henk" x={60} k={0.46} y={85}><Bust who="henk" x={60} y={85} scale={0.46} expr="neutral" bold /></Plaats>
+        {tafelvlak()}
+        <Armen who="amina" x={21} k={0.46} y={85} />
+        <Armen who="jada" x={99} k={0.46} y={85} />
+        <Armen who="henk" x={60} k={0.46} y={85} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

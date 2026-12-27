@@ -1,5 +1,5 @@
-import { SKIN } from '../kit';
-import { leuning, mokBlauw, mokRood, Mouwarm, tafelvlak } from '../echt/aantafel';
+import { Armen, Romp } from '../echt/tafelmens';
+import { leuning, mokBlauw, mokRood, tafelvlak } from '../echt/aantafel';
 import { hanglamp } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
@@ -12,17 +12,15 @@ export default {
     <g>
       {/* The lamp over the table and its warm glow */}
       {hanglamp()}
-      <g transform="translate(32 62) scale(0.84)">{leuning()}</g>
-      <g transform="translate(88 62) scale(0.84)">{leuning()}</g>
-      <Bust who="jada" x={32} y={98} scale={0.54} expr="joy" squint tilt={8} bold />
-      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={88} y={98} scale={0.54} expr="joy" squint tilt={-8} flip bold />
+      <g transform="translate(32 52) scale(0.84)">{leuning()}</g>
+      <g transform="translate(88 52) scale(0.84)">{leuning()}</g>
+      <Romp who="jada" x={32} y={84} scale={0.54} />
+      <Romp who="bram" x={88} y={84} scale={0.54} />
+      <Bust who="jada" x={32} y={84} scale={0.54} expr="joy" squint tilt={8} bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={88} y={84} scale={0.54} expr="joy" squint tilt={-8} flip bold />
       {tafelvlak()}
-      <g transform="translate(32 109) scale(0.86)">{mokBlauw()}</g>
-      <Mouwarm from={[16, 84]} elbow={[7, 99]} to={[18, 105]} w={10.5} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-      <Mouwarm from={[48, 84]} elbow={[54, 97]} to={[46, 105]} w={10.5} pose="side" rotate={-78} scale={0.33} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-      <g transform="translate(88 109) scale(0.86)">{mokRood()}</g>
-      <Mouwarm from={[72, 84]} elbow={[66, 97]} to={[74, 105]} w={10.5} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-      <Mouwarm from={[104, 84]} elbow={[113, 99]} to={[102, 105]} w={10.5} pose="side" rotate={-78} scale={0.33} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Armen who="jada" x={32} k={0.54} mok={mokBlauw()} />
+      <Armen who="bram" x={88} k={0.54} sleeve={[PAL.blue, PAL.blueShade]} mok={mokRood()} />
       {/* The plate of biscuits */}
       <g transform="translate(0 16.500)">
       <ellipse cx="60" cy="95" rx="11" ry="3.6" fill={PAL.steel} />
