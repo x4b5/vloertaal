@@ -240,6 +240,7 @@ export default {
   'w.lezen': lezen,
 
   // "de handtekening": the signature — a blue signature on the line of a form, the pen beside it
+  // On the intro card the pen writes the name.
   'w.handtekening': () => (
     <g>
       <rect x="10" y="30" width="100" height="64" rx="5" fill={PAL.paperShade} />
@@ -248,20 +249,20 @@ export default {
       {/* The line to sign on, with a small cross */}
       <path d="M20 78H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       <path d="M20 66L26 72M26 66L20 72" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-      <path
+      <Move kind="grow" once><path
         d="M30 72Q34 50 40 58Q44 66 38 74Q46 56 52 62Q54 70 58 64Q62 56 66 66Q70 74 74 62Q76 56 80 64"
         fill="none"
         stroke={PAL.blue}
         strokeWidth="3.6"
         strokeLinecap="round"
         strokeLinejoin="round"
-      />
+      /></Move>
       {/* The pen, its tip at the end of the signature */}
-      <g transform="rotate(38 82 64)">
+      <Move kind="from" dx={-50} once><g transform="rotate(38 82 64)">
         <path d="M80 64L84 64L83 56H81Z" fill={PAL.slate} />
         <rect x="78.5" y="20" width="9" height="38" rx="3" fill={PAL.slateDark} />
         <rect x="78.5" y="20" width="9" height="8" rx="2" fill={PAL.yellow} />
-      </g>
+      </g></Move>
     </g>
   ),
 

@@ -17,7 +17,7 @@ const luchtpijlen = teken('luchtpijlen', (p) => {
     p.g(`translate(${x} ${y}) rotate(${a}) scale(${s})`, () => p.p(d, '#ffffff', { stroke: '#ffffff', sw: 10, o: 0.9 }).p(d, p.lin(0, 0, 176, 20, [0, '#a9dcf5'], [0.4, '#4aa8e8'], [1, '#1c6aa8'])));
   }
 });
-export const ventilatie = (kast: JSX.Element) => <g><g transform="translate(-6 -6) scale(.96)">{kast}</g><g transform="translate(16 12)">{luchtpijlen()}</g></g>;
+export const ventilatie = (kast: JSX.Element) => <g><g transform="translate(-6 -6) scale(.96)">{kast}</g><Move kind="pulse" dx={-14} dy={-9}><g transform="translate(16 12)">{luchtpijlen()}</g></Move></g>;
 
 /** The ladder of "de ladder" stands well: a colleague holds it at the foot. */
 export const veilig = () => (

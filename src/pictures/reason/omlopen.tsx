@@ -1,17 +1,20 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine, Move } from '../kit';
 import { Figure } from '../bust';
 
 export default {
   // "omlopen": to walk around — the way ahead is blocked by a traffic cone; Henk walks towards it and
   // a dashed blue arrow on the floor shows the way round it: out to the front, past the cone and
   // back in on the far side.
+  // On the intro card the way round the cone is drawn.
   'w.omlopen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={90} rx={50} ry={3.4} />
       {/* The way round, on the floor: a dashed arrow passing in front of the cone */}
+      <Move kind="grow" once>
       <path d="M42 94Q50 108 66 107Q84 106 92 96" fill="none" stroke={PAL.sky} strokeWidth="5.4" strokeDasharray="8 7" />
       <path d="M98.3 88.2L96.9 101.2L85.9 92.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />
+      </Move>
       {/* The cone in the way */}
       <g transform="translate(66 90) scale(0.72) translate(-66 -90)"><path d="M50 90L54 84H78L82 90Z" fill={PAL.slate} />
       <Shade color={PAL.orangeShade} opacity={1} at={[76, 60, 6, 30]}>

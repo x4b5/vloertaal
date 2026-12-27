@@ -1,7 +1,7 @@
 import { rotteAppel } from '../echt/stoffen';
 import { vlieg } from '../echt/voedsel';
 import type { JSX } from 'react';
-import { Ground, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, PAL, SKIN, Shade, Shine, Move } from '../kit';
 import { HandRug } from '../handrug';
 import { aardbei, appel } from '../echt/eten';
 import { Kruin } from '../echt/groen';
@@ -86,6 +86,7 @@ export default {
 
   // "plukken": to pick (fruit, by hand) — a hand closes round a red apple that still hangs by its
   // stalk on a leafy branch, to take it off.
+  // On the intro card the hand goes up to the apple.
   'w.plukken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The branch across the top, with its leaves */}
@@ -100,7 +101,7 @@ export default {
       <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
       {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
       <g transform="translate(28 24) scale(.54)">{appel()}</g>
-      <HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      <Move kind="from" dy={24} once><HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} /></Move>
     </g>
   ),
 

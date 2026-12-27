@@ -177,6 +177,11 @@ export const laadklep = teken('laadklep', (p) => {
   });
   const X = TRUCK - 14;
   for (const y of [40, 150]) p.l(`M${at(r(X - 30, y, 60))}L${at(r(X + 40, y, 44))}`, '#7d8c95', 9);
+});
+/** The platform of that tail lift with its load: it goes up and down. */
+export const klepplaat = teken('klepplaat', (p) => {
+  const r = klepR;
+  const X = TRUCK - 14;
   doos(p, r, X + 6, 0, 44, 196, VRACHT_B, 9, '#aab5bc', false);
   p.op(bovenop(r, 53), () => {
     for (let x = X + 22; x < X + 196; x += 18) p.l(`M${x} 8V${VRACHT_B - 8}`, '#8b979f', 3, { o: 0.7 });

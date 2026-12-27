@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Calendar, CurveArrow } from '../kitMeer';
-import { Box, Ground, Hand, PAL, PINCH, SKIN, type Pt } from '../kit';
+import { Box, Ground, Hand, PAL, PINCH, SKIN, type Pt, Move } from '../kit';
 import { HardHat } from '../kitMeer';
 
 /**
@@ -79,6 +79,7 @@ export default {
   // with a short row of the same coffee packs; a hand puts one more next to them on the half-empty board,
   // and the open carton of stock stands on the floor in front. (Not "vakken vullen", which is
   // Jada at the whole shop gondola.)
+  // On the intro card the hand puts the next pack on the shelf.
   'w.aanvullen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={38} cy={107} rx={30} ry={3.5} />
@@ -94,8 +95,10 @@ export default {
       {/* The carton of stock on the floor in front of the shelf, open */}
       <Box x={12} y={88} w={38} h={18} depth={8} open tape={false} />
       {/* The hand with the pack, over the gap */}
+      <Move kind="from" dx={26} once>
       <CoffeePack x={73} y={62} />
       <Hand pose="rand" x={96} y={58} rotate={-80} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
+      </Move>
     </g>
   ),
 
@@ -125,6 +128,7 @@ export default {
   // "inplannen": to schedule (put someone on the rota) — the rota board, days across and people
   // down, each shift a name chip with a small person (no letters); a hand puts one more chip into
   // the empty, dashed day: that person is now on the rota.
+  // On the intro card the hand puts the chip on its day.
   'w.inplannen': () => {
     const chips: [number, number, string, string, string][] = [
       [0, 0, PAL.orange, PAL.orangeShade, SKIN.bram[0]], [1, 0, PAL.orange, PAL.orangeShade, SKIN.bram[0]], [3, 0, PAL.orange, PAL.orangeShade, SKIN.bram[0]],
@@ -152,8 +156,10 @@ export default {
         {/* The empty day, where the chip goes */}
         <rect x={RC(3) + 0.8} y={RR(1) + 0.8} width={RW - 1.6} height={RH - 1.6} rx="1.4" fill={PAL.white} stroke={PAL.green} strokeWidth="1.8" strokeDasharray="3 2.2" />
         {/* The new chip in the hand */}
+        <Move kind="from" dx={16} dy={26} once>
         <Chip x={pin[0]} y={pin[1]} r={7.6} color={PAL.green} shade={PAL.greenShade} skin={SKIN.amina[0]} />
         <Hand pose="pinch" x={wrist[0]} y={wrist[1]} rotate={rot} scale={s} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={60} />
+        </Move>
       </g>
     );
   },
@@ -161,6 +167,7 @@ export default {
   // "verzetten": to move (an appointment) to another time — the wall calendar: the appointment (a
   // red day with a small clock) was on an early day, now a dashed empty ring; a curved arrow carries
   // it to a later day. (Not "inplannen": no rota board, no people.)
+  // On the intro card the appointment goes from the early day to the later one.
   'w.verzetten': () => {
     const cx = (c: number) => 31.5 + c * 19;
     const cy = (r: number) => 57 + r * 18;
@@ -172,9 +179,11 @@ export default {
         {/* Where it was: an empty dashed ring */}
         <circle cx={from[0]} cy={from[1]} r="8.4" fill={PAL.white} stroke={PAL.red} strokeWidth="2" strokeDasharray="3.2 2.4" />
         {/* Where it is now: the red day with a small clock */}
+        <Move kind="slow" dx={from[0] - to[0]} once>
         <circle cx={to[0]} cy={to[1]} r="8.8" fill={PAL.red} />
         <circle cx={to[0]} cy={to[1]} r="5.6" fill={PAL.white} />
         <path d={`M${to[0]} ${to[1] - 3.6}V${to[1]}H${to[0] + 2.8}`} fill="none" stroke={PAL.ink} strokeWidth="1.6" />
+        </Move>
         <CurveArrow from={[from[0] + 2, from[1] - 10]} to={[to[0] - 3, to[1] - 11]} bend={26} color={PAL.sky} width={5.4} head={10} />
       </g>
     );

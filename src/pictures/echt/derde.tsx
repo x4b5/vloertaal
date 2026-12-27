@@ -59,7 +59,7 @@ export const aankloppen = () => (
   <g strokeLinejoin="round">
     {gangdeur()}
     <Bust who="jada" x={36} y={122} scale={0.78} expr="pleased" look="r" reach={[{ side: 'r', pose: 'rug', x: 71, y: 62, rotate: 62, scale: 0.66, elbow: [66, 96] }]} />
-    <Motion x={93} y={51} dir={0} spread={120} n={3} len={8} gap={4} color={PAL.orange} width={3.6} />
+    <Move kind="pulse" dx={-5}><Motion x={93} y={51} dir={0} spread={120} n={3} len={8} gap={4} color={PAL.orange} width={3.6} /></Move>
   </g>
 );
 

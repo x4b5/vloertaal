@@ -131,7 +131,19 @@ const MOTION_ROUND4 = [
   // Drawing review (20 December 2026): "dragen" is now putting the hard hat on, and the hat comes down onto her head.
   'w.dragen',
 ];
-const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
+/**
+ * Round 6 (the owner, 27 December 2026: "make animations of pictures where movement makes it clearer"):
+ * the actions of the units made after round 5, which still stood still.
+ */
+const MOTION_ROUND6 = [
+  'w.omvallen', 'w.afzetten', 'w.opvegen', 'w.omlopen', 'w.uitglijden', 'w.knikken', 'w.fotomaken', 'w.fietsen', 'w.wandelen', 'w.weglopen',
+  'w.binnenkomen', 'w.stofzuigen', 'w.voeren', 'w.uitmesten', 'w.uitlaten', 'w.krabben', 'w.aaien', 'w.borstelen', 'w.aankloppen', 'w.plakken',
+  'w.fietspomp', 'w.rijzen', 'w.ventilatie', 'w.strooien', 'w.bui', 'w.storm', 'w.sneeuw', 'w.aanvullen', 'w.verzetten', 'w.inplannen',
+  'w.plukken', 'w.steken', 'w.verschuiven', 'w.laadklep', 'w.palletruil', 'w.hoesten', 'w.rechtdoor', 'w.linksaf', 'w.rechtsaf', 'w.wegwijzen',
+  'w.terugkomen', 'w.wiebelen', 'w.inleveren', 'w.handtekening', 'w.optellen', 'w.opsturen', 'w.doorsturen', 'w.nogeenkeer', 'w.wind', 'w.douchen',
+  'w.dekken', 'w.kopen', 'w.geur', 'w.snappen', 'w.zwaarder',
+];
+const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [
   ['w.ontruimen', 'l.alarm'], ['w.bijna', 'l.task'],

@@ -1,10 +1,11 @@
 import type { JSX } from 'react';
-import { Ground, PAL } from '../kit';
+import { Ground, PAL, Move } from '../kit';
 import { Figure } from '../bust';
 
 export default {
   // "binnenkomen": to come in — a front door standing open inwards, the hall behind it lit; Bram
   // steps in from the mat outside, his front foot already on the threshold.
+  // On the intro card he walks up to the door and steps in.
   'w.binnenkomen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={52} ry={3.4} />
@@ -21,7 +22,7 @@ export default {
       <rect x="56" y="102" width="50" height="4" rx="1" fill={PAL.woodShade} />
       <rect x="16" y="102.5" width="38" height="3.4" rx="1" fill={PAL.brown} />
       {/* Bram stepping in */}
-      <Figure who="bram" x={42} y={104} s={0.9} step={1} expr="pleased" />
+      <Move kind="from" dx={-36} once><Figure who="bram" x={42} y={104} s={0.9} step={1} expr="pleased" /></Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

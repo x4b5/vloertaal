@@ -785,6 +785,21 @@ ziet rijden." Wat in het echt beweegt, mag dat nu ook op de woordkaart:
 Stil blijven: personen, gebouwen en plaatsen, documenten en borden, gevoelens en tijd, en alles wat
 zou knipperen. 63 tekeningen bewegen sinds deze ronde (MOTION_ROUND4 in tests/motionPictures.test.ts).
 
+### Ronde 6: handelingen die nog stilstonden (27 december 2026)
+
+De eigenaar: "Maak animatie van afbeeldingen waarbij beweging voor meer duidelijkheid zorgt." Alle plaatjes op
+de woordkaart die nog stilstonden zijn nagelopen: 55 bewegen sindsdien (MOTION_ROUND6 in
+tests/motionPictures.test.ts), vooral uit de onderwerpen die na ronde 5 kwamen. Boven elke tekening staat wat er
+beweegt. De stilstaande tekening is dezelfde gebleven.
+
+- **De handeling zelf**: opvegen, krabben, aaien, borstelen, plukken, steken, plakken, voeren.
+- **Een verandering van A naar B**: verzetten (de afspraak gaat naar een andere dag), palletruil, optellen, zwaarder.
+- **De weg**: rechtdoor, linksaf en rechtsaf (eerst rechtdoor, dan de bocht), omlopen, wegwijzen.
+- **Iets gaat mis**: uitglijden, omvallen, verschuiven, wiebelen.
+
+Stil gebleven, omdat beweging het niet duidelijker maakt of niet goed te tonen is: vouwen, knielen, hurken, koken,
+voetballen, draaimolen, wasmachine, overgeven, bijten en alles wat zou knipperen.
+
 ### Safety signs are the real ones (26 December 2026)
 
 The owner asked whether the earplug sign was right, and to check that the signs exist. A sign in a picture is the sign that hangs on a real work floor: shape, colours and symbol as in ISO 7010, with GHS diamonds for substances. Lay it next to the real one before drawing. The shared pieces are in `src/pictures/echt/borden.tsx`:

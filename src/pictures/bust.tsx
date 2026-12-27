@@ -7,7 +7,7 @@ import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
 import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SIDE_ON, Schoen, Schouder, armLength, bouwVan, isRaised, isSide, kap, schouders, shoulderTo } from './leven/lijf';
-import { BUST, PAL, SKIN, r1, type Pt } from './kit';
+import { BUST, PAL, SKIN, r1, type Pt, Move } from './kit';
 
 export { type Reach } from './bustBody';
 
@@ -18,7 +18,7 @@ export { type Reach } from './bustBody';
  * For pictures about feelings: `emotion` gives a clear (still calm, adult) face, `tilt` tilts
  * the head (degrees, + is clockwise) and `arms` adds body language (see BustArms).
  */
-export function Bust({ expr = 'neutral', emotion, talk, bare, gaze, ...body }: Omit<Parameters<typeof BustBody>[0], 'kop'> & {
+export function Bust({ expr = 'neutral', emotion, talk, bare, gaze, knik, ...body }: Omit<Parameters<typeof BustBody>[0], 'kop'> & {
   expr?: Expr;
   /** A clear feeling instead of the calm `expr`. */
   emotion?: Gevoel;
@@ -31,8 +31,10 @@ export function Bust({ expr = 'neutral', emotion, talk, bare, gaze, ...body }: O
   bare?: boolean;
   /** Where the eyes look (-1 to 1 each way, + is where the head is turned, and down): at the work. */
   gaze?: [number, number];
+  /** The head nods on the intro card ("knikken"). */
+  knik?: boolean;
 }) {
-  return <BustBody {...body} kop={(look) => <Kop who={body.who} expr={expr} emotion={emotion} talk={talk} bare={bare} gaze={gaze} collar={!body.trui} look={look} />} />;
+  return <BustBody {...body} kop={(look) => { const kop = <Kop who={body.who} expr={expr} emotion={emotion} talk={talk} bare={bare} gaze={gaze} collar={!body.trui} look={look} />; return knik ? <Move kind="wave" turn={9} at={[60, 92]}>{kop}</Move> : kop; }} />;
 }
 
 /** The stranger's suit on the cast's shoulders (BUST), in the character box. */
