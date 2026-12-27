@@ -1,3 +1,4 @@
+import { Langs } from '../film';
 import { rotteAppel } from '../echt/stoffen';
 import { vlieg } from '../echt/voedsel';
 import type { JSX } from 'react';
@@ -61,6 +62,9 @@ const tree = (x: number, y: number, s: number, far = false) => (
   </g>
 );
 
+/** The hand comes up round the apple and twists it on its stalk. */
+const PLUKT: [number, number, number, number][] = [[0, 0, 24, 0], [0.4, 0, 0, 0], [0.55, 0, 0, 11], [0.7, 0, 0, -9], [0.85, 0, 0, 6]];
+
 export default {
   // "de aardbei": the strawberry — one big red berry, wide at the top and pointed at the bottom,
   // dotted with yellow seeds, under its green crown of pointed leaves and a short stalk.
@@ -86,6 +90,7 @@ export default {
 
   // "plukken": to pick (fruit, by hand) — a hand closes round a red apple that still hangs by its
   // stalk on a leafy branch, to take it off.
+  // On the intro card the hand goes up to the apple.
   'w.plukken': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The branch across the top, with its leaves */}
@@ -97,10 +102,12 @@ export default {
       {leaf(98, 24, 20, 30, PAL.green, PAL.greenShade)}
       {leaf(48, 25, 18, -70, PAL.leaf, PAL.leafShade)}
       {/* The apple on its stalk, and the hand round it */}
-      <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
-      {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
-      <g transform="translate(28 24) scale(.54)">{appel()}</g>
-      <HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} />
+      <Langs ms={3000} at={[62, 27]} weg={PLUKT.map(([t, , , d]) => [t, 0, 0, d])}>
+        <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
+        {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
+        <g transform="translate(28 24) scale(.54)">{appel()}</g>
+      </Langs>
+      <Langs ms={3000} at={[62, 27]} weg={PLUKT}><HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} /></Langs>
     </g>
   ),
 

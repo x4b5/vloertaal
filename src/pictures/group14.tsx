@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { verkeerslicht } from './echt/achtentwintigste';
 import { spuitfles } from './echt/zevenentwintigste';
 import { gratislabel } from './echt/vijfentwintigste';
@@ -19,7 +20,7 @@ import { Fingers } from './samen';
 import { trein } from './echt/trein';
 import { bus } from './echt/voertuigen';
 import { ladder } from './echt/gereedschap';
-import { hamer } from './echt/spullen';
+import { hamerArt, plank } from './echt/spullen';
 import { fiets, rolstoel } from './echt/rijwielen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -102,6 +103,19 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
     />
   );
 }
+
+/** The hammer drives the nail into the plank: three blows. */
+const hamer = () => (
+  <g>
+    {plank()}
+    <Move kind="show">
+      <path d="M17 61L10 57M16 71L8 72M18 80L12 85" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />
+    </Move>
+    <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
+      <g transform="translate(0 1)">{hamerArt()}</g>
+    </Strijkt>
+  </g>
+);
 
 export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through
@@ -321,12 +335,10 @@ export default {
       <path d="M50 58L60 62L72 56" fill="none" stroke={PAL.blueShade} strokeWidth="2" strokeLinecap="round" />
       {teilVoor()}
       {/* The two hands rubbing it */}
-      <Move kind="from" dx={-12}>
-        <Move kind="then" dx={12}>
+      <Strijkt dx={-12} n={4} ms={3000} zaag>
           <Hand pose="side" x={22} y={50} rotate={110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} />
           <Hand pose="side" x={98} y={48} rotate={-110} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={57} mirror />
-        </Move>
-      </Move>
+      </Strijkt>
       <Move kind="show">
         {[[40, 60, 5], [48, 52, 3.6], [74, 52, 4.4], [84, 60, 3.4], [62, 50, 3], [32, 54, 2.8]].map(([cx, cy, r], i) => (
           <circle key={i} cx={cx} cy={cy} r={r} fill={PAL.white} stroke={PAL.ice} strokeWidth="1.6" />
@@ -426,13 +438,13 @@ export default {
     <g>
       <Ground cx={56} cy={106} rx={28} ry={4} />
       {/* Spray */}
-      <Move kind="from" dx={-22}>
+      <Strijkt dx={-22} n={2} ms={2900} op={[0, 0]}>
         <circle cx="96" cy="24" r="2.6" fill={PAL.sky} />
         <circle cx="104" cy="31" r="2.6" fill={PAL.sky} />
         <circle cx="102" cy="17" r="2.2" fill={PAL.sky} />
         <circle cx="110" cy="23" r="2.2" fill={PAL.sky} />
         <circle cx="96" cy="35" r="2" fill={PAL.sky} />
-      </Move>
+      </Strijkt>
       {spuitfles()}
       <Sparkle x={102} y={60} r={7} color={PAL.sky} />
       <Sparkle x={18} y={42} r={6} color={PAL.yellow} />

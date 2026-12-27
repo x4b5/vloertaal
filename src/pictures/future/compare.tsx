@@ -1,7 +1,7 @@
 import { balansarm, balansvoet } from '../echt/drieentwintigste';
 import { ladders } from '../echt/buiten';
 import type { JSX } from 'react';
-import { Box, PAL, r1 } from '../kit';
+import { Box, PAL, r1, Move } from '../kit';
 
 /**
  * Word pictures of "Straks en morgen" (u.future), lesson "Heavier, longer, just as big": two of the
@@ -11,6 +11,7 @@ import { Box, PAL, r1 } from '../kit';
 export default {
   // "zwaarder": heavier (from zwaar: heavy) — a beam balance with the same box on each pan: the left
   // side hangs clearly down, so that box is the heavier one. (Not "zwaar": the iron weight on the floor.)
+  // On the intro card the scales are level, then the heavy side goes down.
   'w.zwaarder': () => {
     const pivot = [60, 30] as const;
     const tilt = (16 * Math.PI) / 180;
@@ -28,12 +29,17 @@ export default {
     return (
       <g strokeLinejoin="round" strokeLinecap="round">
         {balansvoet()}
-        {/* The boxes on the pans (the same size), then the pans over their bottoms */}
-        <Box x={L[0] - 15} y={L[1] + hang - 22} w={24} h={22} depth={7} />
-        <Box x={R[0] - 15} y={R[1] + hang - 22} w={24} h={22} depth={7} />
-        {pan(L[0], L[1])}
-        {pan(R[0], R[1])}
-        <g transform="rotate(-16 60 30)">{balansarm()}</g>
+        {/* The boxes on the pans (the same size), each with its pan over its bottom; a pan hangs upright
+            while the beam turns */}
+        <Move kind="turn" turn={16} at={[60, 30]} once>
+          {[L, R].map(([x, y]) => (
+            <Move key={x} kind="turn" turn={-16} at={[x, y]} once>
+              <Box x={x - 15} y={y + hang - 22} w={24} h={22} depth={7} />
+              {pan(x, y)}
+            </Move>
+          ))}
+          <g transform="rotate(-16 60 30)">{balansarm()}</g>
+        </Move>
       </g>
     );
   },

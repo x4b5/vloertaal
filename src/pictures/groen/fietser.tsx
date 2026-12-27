@@ -1,4 +1,4 @@
-import { achterwiel, fietsRood, voorwiel } from '../echt/fietszij';
+import { achterwiel, crank, fietsRood, pedaal, voorwiel } from '../echt/fietszij';
 import type { JSX } from 'react';
 import { Ground, Move, r1, type Pt } from '../kit';
 import { PoseFrame, poseParts } from '../poses';
@@ -35,7 +35,7 @@ export default {
             {p.farThigh}
             {p.farShoe}
           </PoseFrame>
-          {fietsRood()}
+          {fietsRood()}{crank()}{pedaal()}
           {/* Amina: the body, the near leg on the pedal, the near arm to the handlebar */}
           <PoseFrame x={HIP[0]} y={HIP[1]} s={S}>
             {p.body}

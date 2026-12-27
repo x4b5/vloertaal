@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { veegsel } from './echt/elfde';
 import { cementzak } from './echt/negende';
 import { specie, vuist } from './echt/zevende';
@@ -5,7 +6,7 @@ import { mortelkuip } from './echt/slotronde';
 import { baksteen } from './echt/maten';
 import { handveger } from './echt/werkplaats';
 import type { JSX } from 'react';
-import { GRIP, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 58 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -125,13 +126,13 @@ export default {
         <circle cx="106" cy="79" r="1.6" />
       </g>
       {/* The jointer and the hand that draws it */}
-      <Move kind="from" dx={-24}>
+      <Strijkt dx={-24} n={2} ms={3000} op={[0, -6]}>
         {line('M38 77H66', PAL.slate, 7)}
         {line('M39 76H64', PAL.mist, 2.6)}
         {line('M64 77Q70 77 68 66L64 44', PAL.slate, 5)}
         {handle(40, 40, 70, 40, 12)}
         <Hand pose="grip" x={55} y={40 + GRIP[1] * 0.74} rotate={180} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={56} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 
@@ -141,9 +142,9 @@ export default {
     <g strokeLinejoin="round">
       <Ground cx={58} cy={102} rx={50} ry={4.5} />
       {veegsel()}
-      <Move kind="from" dx={-26}>
+      <Strijkt dx={-26} n={3} ms={3000} op={[-2, -7]}>
       <g transform="translate(-80 -78) scale(1.68)">{handveger()}</g>
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

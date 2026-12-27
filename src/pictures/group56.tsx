@@ -1,3 +1,4 @@
+import { Langs } from './film';
 import { verfblik } from './echt/zevenentwintigste';
 import { roerlat, verfemmer, verfrand } from './echt/slotronde';
 import { penseel, verfstreek } from './echt/huiselijk';
@@ -75,9 +76,9 @@ export default {
       {/* The back half of the stirring arrow, behind the slat */}
       <path d="M36 46A26 7 0 0 1 86 46" fill="none" stroke={PAL.orange} strokeWidth="5" />
       {/* The slat, standing in the paint */}
-      <Move kind="turn" turn={-18} at={[62, 66]}>
+      <Langs ms={3200} at={[62, 66]} weg={[[0, 0, 0, -16], [0.2, 0, 0, 12], [0.4, 0, 0, -16], [0.6, 0, 0, 12], [0.8, 0, 0, -16]]}>
         {roerlat()}
-      </Move>
+      </Langs>
       {/* The paint closing round the slat, and the front half of the arrow with its head */}
       <ellipse cx="61" cy="65" rx="8" ry="2.4" fill={PAINT[1]} />
       <path d="M86 46A26 7 0 0 1 44 52.6" fill="none" stroke={PAL.orange} strokeWidth="5" />

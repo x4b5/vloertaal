@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { Armen, Plaats } from './echt/tafelmens';
 import { tafelvlak } from './echt/aantafel';
 import { hefbrug } from './echt/vierde';
@@ -91,11 +92,11 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {staafOpBlok()}
       <Move kind="show">{vonken()}</Move>
-      <Move kind="from" dx={24}>
+      <Strijkt zaag n={3} ms={3200} dx={16}>
         {slijptol()}
         <Hand pose="grip" x={58} y={53} rotate={172} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
         <Hand pose="grip" mirror x={94} y={55} rotate={190} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
-      </Move>
+      </Strijkt>
     </g>
   ),
   'w.kabel': kabel,

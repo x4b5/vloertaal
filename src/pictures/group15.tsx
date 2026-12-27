@@ -1,10 +1,12 @@
+import { Film } from './film';
+import { pose } from './gang';
 import { blikje, winkelstelling, winkelstellingGat } from './echt/eenentwintigste';
 import { Clock } from './kitMeer';
 import { Munt } from './echt/vast';
 import { kassa } from './echt/alledag';
 import type { JSX } from 'react';
-import { Move, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
-import { Figure } from './bust';
+import { Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Figure, type FigureArm } from './bust';
 
 /**
  * Word pictures, group 15 (keyed by word id): "In the shop" and "Time, money and measures"
@@ -95,10 +97,17 @@ export default {
   'w.vakkenvullen': () => (
     <g>
       {winkelstellingGat()}
-      <Move kind="from" dx={-14}>
-        <g transform="translate(62.5 55)">{blikje()}</g>
-        <Figure who="jada" x={34} y={107} s={1.02} step={0.35} expr="pleased" gaze={[1, 0.1]} near={[[12, -55], [22, -57]]} far={[[14, -60], [24, -58]]} />
-      </Move>
+      <Film ms={2300} draw={(t) => {
+        // The tin from close to her body up and forward into the gap, held in both hands
+        const p = pose(t, [0, { x: 8, y: 12, near: [[13, -57], [17, -45.2]], far: [[15, -58], [19, -46.2]] }], [0.15, { x: 8, y: 12, near: [[13, -57], [17, -45.2]], far: [[15, -58], [19, -46.2]] }], [0.6, { x: 9, y: -2, near: [[11, -58], [15, -59]], far: [[13, -62], [17, -60]] }], [0.92, { x: 0, y: 0, near: [[12, -55], [22, -57]], far: [[14, -60], [24, -58]] }]) as unknown as { x: number; y: number; near: FigureArm; far: FigureArm };
+        const af = 34 - p.x * 0.35;
+        return (
+          <>
+            <g transform={`translate(${r1(62.5 - p.x)} ${r1(55 + p.y)})`}>{blikje()}</g>
+            <Figure who="jada" x={af} y={107} s={1.02} step={0.35} expr="pleased" gaze={[1, 0.1]} near={p.near} far={p.far} />
+          </>
+        );
+      }} />
     </g>
   ),
 

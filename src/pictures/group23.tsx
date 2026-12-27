@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { tafelvlak } from './echt/aantafel';
 import { Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
 import { toetsenvlak } from './echt/eenendertigste';
@@ -250,10 +251,8 @@ export default {
       {tafelvlak()}
       {toetsenvlak()}
       {/* Her fingers come down on the keys, out of her sleeves */}
-      <Move kind="from" dy={-3}>
-        <Rusthand x={45} y={93} s={0.36} rotate={52} skin={SKIN.jada} />
-        <Rusthand x={75} y={93} s={0.36} rotate={-52} mirror skin={SKIN.jada} />
-      </Move>
+      <Strijkt zaag n={5} ms={3000} dy={-3.6}><Rusthand x={45} y={93} s={0.36} rotate={52} skin={SKIN.jada} /></Strijkt>
+      <Strijkt zaag n={6} ms={3000} dy={-3.6}><Rusthand x={75} y={93} s={0.36} rotate={-52} mirror skin={SKIN.jada} /></Strijkt>
       <Tafelarm who="jada" x={60} y={82} scale={0.62} side="l" elbow={[37.500, 86]} to={[44.500, 92.500]} />
       <Tafelarm who="jada" x={60} y={82} scale={0.62} side="r" elbow={[82.500, 86]} to={[75.500, 92.500]} />
       <Move kind="show">

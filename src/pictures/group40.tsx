@@ -1,3 +1,4 @@
+import { Reikt } from './reikt';
 import { Armen, Romp, Schrijfarm } from './echt/tafelmens';
 import { leuning, tafelblad, tafelvlak } from './echt/aantafel';
 import { lamp } from './echt/werkspul';
@@ -115,7 +116,7 @@ export default {
   'w.handopsteken': () => (
     <g>
       {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}
-      <Bust who="jada" x={52} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 92, y: 52, rotate: 4, scale: 0.6, elbow: [94, 84], move: { kind: 'turn', turn: 50, once: true } }]} />
+      <Reikt momenten={[[0, { x: 74, y: 117, rotate: -62, elbow: [87, 126] }], [0.4, { x: 97, y: 86, rotate: 10, elbow: [95, 110] }]]} who="jada" x={52} y={122} scale={0.66} expr="pleased" reach={[{ side: 'r', x: 92, y: 52, rotate: 4, scale: 0.6, elbow: [94, 84] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

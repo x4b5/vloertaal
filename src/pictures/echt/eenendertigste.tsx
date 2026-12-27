@@ -1,3 +1,4 @@
+import { Rol } from './bouw';
 import { blok, plane, r1, teken, tint, type Plane, type Stop, type Teken } from './teken';
 
 /** Round of 27 December 2026 ("leg de lat nog iets hoger"): places and things that stood straight from the front. */
@@ -165,7 +166,7 @@ export const pijlkar = teken('pijlkar', (p) => {
   p.l('M120 366L30 384', '#262f35', 16).l('M120 362L32 380', '#76838b', 5).p(blok(18, 370, 30, 18, 8), '#14191d').l('M52 382V420', '#59666e', 9).e(52, 421, 14, 5, '#262f35');
   const wiel = (x: number, y: number) => {
     p.e(x + 12, y, 30, 40, '#0d1114').e(x, y, 30, 40, p.rad(x - 6, y - 10, 34, 46, [0, '#4a565e'], [0.7, '#20292e'], [1, '#0d1114'])).e(x, y, 17, 24, '#8d9ba3').e(x, y, 14, 20, p.rad(x - 4, y - 6, 18, 24, [0, '#ffffff'], [0.6, '#b4c0c6'], [1, '#59666e']));
-    p.e(x, y, 5, 7, '#39434a'); for (const [a, b] of [[-8, 0], [8, 0], [0, -12], [0, 12]]) p.e(x + a, y + b, 2, 2.6, '#39434a');
+    p.e(x, y, 5, 7, '#39434a').los(<g transform={`translate(${x} ${y}) scale(.7 1)`}><Rol>{[0, 90, 180, 270].map((h) => <circle key={h} cy="-12" r="2.7" transform={`rotate(${h})`} fill="#39434a" />)}</Rol></g>);
   };
   wiel(366, 380);
   // The post and its brace

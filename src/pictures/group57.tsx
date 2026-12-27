@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { plakmuur, plakrol, plakstrook, plakverf } from './echt/zestiende';
 import { schilfers } from './echt/streng';
 import { stofhoop, handveger } from './echt/werkplaats';
@@ -93,7 +94,7 @@ export default {
       <g transform="rotate(-47 66 66)">
         <Ground cx={66} cy={68} rx={46} ry={7} />
       </g>
-      <Move kind="from" dx={16} dy={-17}>
+      <Strijkt dx={16} dy={-17} n={2} ms={2800} op={[6, 0]}>
       {/* The handle and the ferrule, thick: underside first */}
       <Flat {...PK_AT} lift={1}>
         <path d={PK_HANDLE} fill={PAL.orangeShade} />
@@ -123,7 +124,7 @@ export default {
       <Flat {...PK_AT} lift={5}>
         <path d={PK_FILLER} fill={PAL.white} />
       </Flat>
-      </Move>
+      </Strijkt>
     </g>
   ),
 
@@ -155,16 +156,16 @@ export default {
   'w.verfkrabber': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {verfplank()}
-      <Move kind="from" dx={-24} dy={-10}>{krabber()}</Move>
+      <Strijkt dx={-24} dy={-10} n={3} ms={3000} op={[-2, -7]}>{krabber()}</Strijkt>
       <Move kind="show">{schilfers()}</Move>
     </g>
   ),
   'w.stoffertje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(-2 -6)">{stofhoop()}</g>
-      <Move kind="from" dx={24}>
+      <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
         <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
-      </Move>
+      </Strijkt>
     </g>
   ),
   'w.schuren': () => (
@@ -180,8 +181,7 @@ export default {
         <path d="M86 81Q87 75 92 76Q96 74 98 79L98 81Z" fill={PAL.paper} />
       </Move>
       {/* The sandpaper: thick, its grit on the front edge, then the block on it */}
-      <Move kind="from" dx={-16}>
-      <Move kind="then" dx={16}>
+      <Strijkt dx={-16} n={4} ms={3000} zaag>
       <polygon points="34,78 80,78 92,69 92,76 80,86 34,86" fill={GRIT.shade} />
       <polygon points="34,78 80,78 80,86 34,86" fill={GRIT.base} />
       <Grit x={34} y={78} w={46} h={8} step={4.4} />
@@ -191,8 +191,7 @@ export default {
       {/* The hand flat on the block, seen from the side (5 December 2026, pose "side", palm down),
           the fingers forward, the sleeve to the right */}
       <Hand pose="side" x={98} y={55} rotate={-97} scale={0.84} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
-      </Move>
-      </Move>
+      </Strijkt>
       {/* Back and forth */}
       <Arrow from={[52, 22]} to={[14, 22]} color={PAL.sky} width={7} head={12} />
       <Arrow from={[48, 22]} to={[86, 22]} color={PAL.sky} width={7} head={12} />

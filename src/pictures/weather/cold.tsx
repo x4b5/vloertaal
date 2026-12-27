@@ -4,7 +4,7 @@ import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
-import { Motion, PAL } from '../kit';
+import { Motion, PAL, Move } from '../kit';
 import { Bust, Figure } from '../bust';
 import { gladheid } from '../echt/weg';
 
@@ -57,20 +57,22 @@ export default {
   ),
 
   // "de sneeuw": the snow — big snowflakes falling onto a thick white layer of snow on the ground.
+  // On the intro card the snow falls.
   'w.sneeuw': () => (
     <g>
       {sneeuwlucht()}
-      {sneeuwvlokken()}
+      <Move kind="rise" dy={-12}>{sneeuwvlokken()}</Move>
     </g>
   ),
   'w.gladheid': gladheid,
 
   // "strooien": to grit (put salt on ice) — a hand comes in with a metal scoop and throws the white
   // grains of salt in an arc onto a patch of ice on the ground.
+  // On the intro card the salt falls on the ice.
   'w.strooien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {ijsplek()}
-      <g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g>
+      <Move kind="rise" dy={-12}><g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g></Move>
       <Figure who="amina" x={95} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[14, -58], [25, -56]]} far={[[-14, -58], [-12, -45]]}>
         <g transform="translate(60.500 -69) scale(-.36 .36)">{zoutSchep()}</g>
       </Figure>

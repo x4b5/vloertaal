@@ -1,5 +1,5 @@
 import { zandhoop, zandschep } from '../echt/ambacht';
-import { ShakeHands } from '../samen';
+import { ShakeHands } from '../schudden';
 import type { JSX } from 'react';
 
 export default {

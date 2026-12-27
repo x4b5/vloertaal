@@ -1,7 +1,8 @@
-import type { JSX } from 'react';
+import type { CSSProperties, JSX } from 'react';
 import { Move } from '../kit';
 import { bovenop, kijk, maten, voor, zij, type Plek } from './ruimte';
-import { at, blok, r1, teken, tint, type Plane, type Pt, type Teken } from './teken';
+import { Rol } from './bouw';
+import { at, blok, daar, r1, teken, tint, type Plane, type Pt, type Teken } from './teken';
 
 /**
  * Vehicles in "Echt licht". `Auto` and `Bus` are blocks for other pictures too (a car on the lift, a van
@@ -27,11 +28,15 @@ function wiel(p: Teken, x: number, y: number, r: number, spaken = 5): void {
   p.e(x, y, r, r, p.rad(x - r * 0.2, y - r * 0.3, r * 1.3, r * 1.3, [0, '#4a5259'], [0.7, '#23292e'], [1, '#101316']));
   p.e(x, y, r * 0.66, r * 0.66, '#0f1214');
   p.e(x, y, r * 0.62, r * 0.62, p.lin(x - r * 0.4, y - r * 0.5, x + r * 0.4, y + r * 0.5, [0, '#f1f4f5'], [0.5, '#b4bec4'], [1, '#76828a']));
-  for (let i = 0; i < spaken; i++)
-    p.p(`M${x - r * 0.13} ${y - r * 0.2}L${x - r * 0.2} ${y - r * 0.54}Q${x} ${y - r * 0.62} ${x + r * 0.2} ${y - r * 0.54}L${x + r * 0.13} ${y - r * 0.2}Z`, '#2a3137', {
-      t: `rotate(${(360 / spaken) * (i + 0.5)} ${x} ${y})`,
-      o: 0.85,
-    });
+  p.los(
+    <g transform={daar(p.plek, x, y)}>
+      <Rol>
+        {Array.from({ length: spaken }, (_, i) => (
+          <path key={i} d={`M${r1(-r * 0.13)} ${r1(-r * 0.2)}L${r1(-r * 0.2)} ${r1(-r * 0.54)}Q0 ${r1(-r * 0.62)} ${r1(r * 0.2)} ${r1(-r * 0.54)}L${r1(r * 0.13)} ${r1(-r * 0.2)}Z`} transform={`rotate(${r1((360 / spaken) * (i + 0.5))})`} fill="#2a3137" opacity=".85" />
+        ))}
+      </Rol>
+    </g>,
+  );
   p.e(x, y, r * 0.15, r * 0.15, '#dfe5e8').e(x, y, r * 0.08, r * 0.08, '#6a757c');
 }
 /** The wheels: the tread behind the near face, as far as the arch shows it, so a tyre has its width. `kant` -1: the front is on the left. */
@@ -415,10 +420,12 @@ export interface Plaats {
   spiegel?: boolean;
 }
 const plaats = ({ x = 60, y = 104, s = 1, spiegel }: Plaats): string => `translate(${r1(x - (spiegel ? -60 : 60) * s)} ${r1(y - 104 * s)}) scale(${spiegel ? -s : s} ${s})`;
+/** Mirrored, its wheels turn the other way. */
+const om = ({ spiegel }: Plaats) => (spiegel ? ({ '--rol': -3 } as CSSProperties) : undefined);
 /** A car in this colour; (x, y) is the ground under its middle, `s` its scale (1 = 113 wide, 66 high). */
 export function Auto({ kleur = '#2f78b4', ...waar }: Plaats) {
   autos[kleur] ??= teken(`auto${kleur.slice(1)}`, (p) => auto(p, kleur, undefined, undefined, true));
-  return <g transform={plaats(waar)}>{autos[kleur]()}</g>;
+  return <g transform={plaats(waar)} style={om(waar)}>{autos[kleur]()}</g>;
 }
 /** The red car with its bonnet up; the bonnet is apart, so that it can go up on the intro card. */
 export const autoOpen = teken('autoOpen', (p) => auto(p, '#b92a21', undefined, undefined, false, true));
@@ -446,7 +453,7 @@ const bussen: Record<string, () => JSX.Element> = {};
 export function Bus({ kleur = '#eef2f4', ramen = false, open = false, ...waar }: Plaats & { ramen?: boolean; open?: boolean }) {
   const key = `${kleur}${ramen}${open}`;
   bussen[key] ??= teken(`bus${kleur.slice(1)}${ramen ? 'r' : ''}${open ? 'o' : ''}`, (p) => busje(p, kleur, { ramen, open }));
-  return <g transform={plaats(waar)}>{bussen[key]()}</g>;
+  return <g transform={plaats(waar)} style={om(waar)}>{bussen[key]()}</g>;
 }
 
 /** A blue light bar across the roof, from `x` to `x + l`, at height `z`. */
@@ -633,7 +640,7 @@ export const koelwagen = teken('koelwagen', (p) =>
 );
 
 /** The refrigerated truck as a block, placed as `Auto`. */
-export const Koelauto = (waar: Plaats) => <g transform={plaats(waar)}>{koelwagen()}</g>;
+export const Koelauto = (waar: Plaats) => <g transform={plaats(waar)} style={om(waar)}>{koelwagen()}</g>;
 
 /** The fire engine: roller shutters along the side, the yellow band, the ladder and the blue lights on top. */
 export const brandweer = rijdt(
@@ -696,7 +703,7 @@ const vuilnisauto = teken('vuilniswagen', (p) =>
   ),
 );
 export const vuilniswagen = rijdt(vuilnisauto, 'slow', -40, -5);
-export const Vuilnisauto = (waar: Plaats) => <g transform={plaats(waar)}>{vuilnisauto()}</g>;
+export const Vuilnisauto = (waar: Plaats) => <g transform={plaats(waar)} style={om(waar)}>{vuilnisauto()}</g>;
 
 /** The drum is drawn flat, over the frame from x 14 to 314: this puts it there. */
 const trommel = (r: Plek): Plane => {
@@ -730,7 +737,7 @@ const mixer = teken('betonmixer', (p) =>
       }),
   }),
 );
-export const Betonmixer = (waar: Plaats) => <g transform={plaats(waar)}>{mixer()}</g>;
+export const Betonmixer = (waar: Plaats) => <g transform={plaats(waar)} style={om(waar)}>{mixer()}</g>;
 
 /** The city bus, line 12 to the station; its doors are on the right, as here. */
 const grotebus = (id: string, lijn: string, bord: string) => teken(id, (p) => {

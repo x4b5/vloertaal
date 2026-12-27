@@ -89,15 +89,18 @@ export const lapStof = teken('lapstof', (p) => {
 });
 
 /** Risen dough over the edge of its bowl, a cloth beside it. */
-export const deegInKom = teken('deeginkom', (p) => {
-  p.grond(204, 424, 180, 18, 0.45);
-  const deeg = 'M40 262C22 216 44 172 82 148C104 118 146 110 178 104C214 88 262 102 292 122C332 138 366 176 364 216C366 236 360 252 356 264Z';
-  p.v(deeg, p.lin(90, 100, 330, 270, [0, '#fff8e6'], [0.45, '#f1dfb8'], [1, '#c9a56c']), () => {
+/** Dough that rises ("rijzen"): the dough by itself, then the bowl in front of it. */
+export const deeg = teken('deeg', (p) => {
+  const vorm = 'M40 262C22 216 44 172 82 148C104 118 146 110 178 104C214 88 262 102 292 122C332 138 366 176 364 216C366 236 360 252 356 264Z';
+  p.v(vorm, p.lin(90, 100, 330, 270, [0, '#fff8e6'], [0.45, '#f1dfb8'], [1, '#c9a56c']), () => {
     p.gloed(146, 158, 70, 34, '#ffffff', 0.75, 'rotate(-24 146 158)').gloed(330, 236, 70, 60, '#a47a3e', 0.4);
     p.l('M210 118C196 146 224 168 208 200M120 182C146 176 160 196 188 190M262 160C280 178 272 200 298 212', '#b98f54', 4, { o: 0.45 }).l('M214 118C200 146 228 168 212 200', '#ffffff', 3, { o: 0.6 });
     for (const [x, y, s] of [[164, 134, 7], [248, 142, 9], [100, 196, 6], [302, 186, 7], [226, 208, 5], [150, 214, 6]]) p.e(x, y, s, s * 0.72, '#d9bd88').e(x - 1.5, y - 1.5, s * 0.7, s * 0.46, '#fff8e6');
     p.gloed(200, 104, 130, 16, '#ffffff', 0.5);
   });
+});
+export const deegkom = teken('deegkom', (p) => {
+  p.grond(204, 424, 180, 18, 0.45);
   const kom = 'M30 252H374C372 330 340 392 288 410H116C64 392 32 330 30 252Z';
   p.v(kom, p.lin(30, 0, 374, 0, [0, '#c9d1d6'], [0.16, '#ffffff'], [0.4, '#e6ebee'], [0.75, '#a4b0b8'], [1, '#6f7c86']), () => {
     p.l('M36 296C140 312 264 312 370 296M40 308C140 324 264 324 366 308', '#3b7fb8', 6).gloed(330, 370, 80, 60, '#3a4650', 0.35).l('M64 276C70 330 96 372 122 392', '#ffffff', 9, { o: 0.8 });

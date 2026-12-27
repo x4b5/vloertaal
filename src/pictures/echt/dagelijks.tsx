@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { drinkglas } from './glazen';
 import { Move } from '../kit';
 import { bovenop, kijk, voor, zij } from './ruimte';
@@ -252,7 +253,7 @@ const ontstopperZelf = teken('ontstopper', (p) => {
   p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
-export const ontstopper = () => <>{ontstopperGrond()}<Move kind="from" dy={-12}>{ontstopperZelf()}</Move></>;
+export const ontstopper = () => <>{ontstopperGrond()}<Strijkt dy={-12} n={4} ms={3000} zaag>{ontstopperZelf()}</Strijkt></>;
 
 const straal = teken('staaflampstraal', (p) => {
   p.p('M330 196L480 96V384L330 284Z', p.lin(330, 0, 480, 0, [0, '#ffe27a', 0.95], [0.5, '#ffeeb0', 0.55], [1, '#fff6d2', 0]));

@@ -26,12 +26,13 @@ export default {
   ),
 
   // "nog een keer": one more time — Jada cups her hand to her ear: "say it again?"
+  // On the intro card the sound comes to the ear again and again.
   'w.nogeenkeer': () => (
     <g>
       {/* Hand cupped behind the ear, the elbow down and out (6 December 2026) */}
       <Bust who="jada" look="l" x={46} y={118} scale={0.72} expr="thinking" reach={[{ side: 'r', pose: 'side', mirror: true, x: 59.5, y: 88, rotate: 20, scale: 0.56, elbow: [76, 118] }]} />
       {/* Sound arriving at the ear */}
-      <path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
+      <Move kind="pulse" dx={12}><path d="M92 54Q97 62 92 70M100 50Q108 62 100 76" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" /></Move>
       {/* Her question: "again?" — a bubble with a loop-back arrow */}
       <Bubble x={2} y={8} w={48} h={30} naar={[32.9, 74.3, 20]}>
         <CurveArrow from={[41, 30]} to={[14, 28]} bend={-13} color={PAL.sky} width={5} head={10} />

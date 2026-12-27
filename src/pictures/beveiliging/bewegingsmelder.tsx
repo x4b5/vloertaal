@@ -1,8 +1,8 @@
+import { Loopt } from '../loopt';
 import { beweeglens, beweeglicht } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { TRUI } from '../leven/vreemde';
 import { Ground, Move, PAL } from '../kit';
-import { Figure } from '../bust';
 
 export default {
   // "de bewegingsmelder": the motion sensor (it sees when something moves) — a white sensor high on the
@@ -18,10 +18,7 @@ export default {
         <path d="M46 52Q54 48 52 40M54 62Q68 54 64 38M62 72Q82 60 76 36" fill="none" stroke={PAL.sky} strokeWidth="4" />
       </Move>
       {/* The person walking past: a stranger (nobody we know), the kit's Figure */}
-      <Move kind="from" dx={-30}>
-        <Ground cx={90} cy={105} rx={16} ry={2.6} />
-        <Figure who="stranger" x={90} y={103} s={0.76} step={1} trui={TRUI} />
-      </Move>
+      <Loopt n={3} who="stranger" x={90} y={103} s={0.76} step={1} trui={TRUI} mee={<Ground cx={90} cy={105} rx={16} ry={2.6} />} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

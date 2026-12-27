@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { Move } from '../kit';
 import { stang, vel, wiel } from './bouw';
 import { kijk, voor, zij } from './ruimte';
@@ -100,7 +101,7 @@ const zaag = teken('ijzerzaag', (p) => {
 
 const zaagSchaduw = teken('ijzerzaag-grond', (p) => { p.grond(250, 436, 206, 14, 0.24); });
 /** One stroke: back and forward again. */
-export const ijzerzaag = () => <g>{zaagSchaduw()}<Move kind="from" dx={-20}><Move kind="then" dx={20}>{zaag()}</Move></Move></g>;
+export const ijzerzaag = () => <g>{zaagSchaduw()}<Strijkt dx={-20} n={4} ms={3000} zaag>{zaag()}</Strijkt></g>;
 
 /** The desk chair, three quarters from the front: a curved back, the seat, arm rests, a gas lift on five castors. */
 export const bureaustoel = teken('bureaustoel', (p) => {

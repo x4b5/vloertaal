@@ -131,7 +131,41 @@ const MOTION_ROUND4 = [
   // Drawing review (20 December 2026): "dragen" is now putting the hard hat on, and the hat comes down onto her head.
   'w.dragen',
 ];
-const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4];
+/**
+ * Round 6 (the owner, 27 December 2026: "make animations of pictures where movement makes it clearer"):
+ * the actions of the units made after round 5, which still stood still.
+ */
+const MOTION_ROUND6 = [
+  'w.omvallen', 'w.afzetten', 'w.opvegen', 'w.omlopen', 'w.uitglijden', 'w.knikken', 'w.fotomaken', 'w.fietsen', 'w.wandelen', 'w.weglopen',
+  'w.binnenkomen', 'w.stofzuigen', 'w.voeren', 'w.uitmesten', 'w.uitlaten', 'w.krabben', 'w.aaien', 'w.borstelen', 'w.aankloppen', 'w.plakken',
+  'w.fietspomp', 'w.rijzen', 'w.ventilatie', 'w.strooien', 'w.bui', 'w.storm', 'w.sneeuw', 'w.aanvullen', 'w.verzetten', 'w.inplannen',
+  'w.plukken', 'w.steken', 'w.verschuiven', 'w.laadklep', 'w.palletruil', 'w.hoesten', 'w.rechtdoor', 'w.linksaf', 'w.rechtsaf', 'w.wegwijzen',
+  'w.terugkomen', 'w.wiebelen', 'w.inleveren', 'w.handtekening', 'w.optellen', 'w.opsturen', 'w.doorsturen', 'w.nogeenkeer', 'w.wind', 'w.douchen',
+  'w.dekken', 'w.kopen', 'w.geur', 'w.snappen', 'w.zwaarder',
+];
+/**
+ * Drawn anew for every moment (src/pictures/film.tsx Film; the owner, 27 December 2026: "Ik wil echte
+ * animaties"): legs walk, wheels turn, an arm knocks, a hand strokes. Those of FILM_NIEUW stood still before.
+ */
+const FILM = [
+  'w.tillen', 'w.vallen', 'w.glad', 'w.vakkenvullen', 'w.handje', 'w.ophalen', 'w.bewegen', 'w.bukken', 'w.bezorgen', 'w.komen',
+  'w.struikelen', 'w.brengen', 'w.duwen', 'w.trekken', 'w.schoonmaken', 'w.begeleiden', 'w.surveilleren', 'w.bewegingsmelder', 'w.aanhouden', 'w.opscheppen',
+  'w.thuiszorg', 'w.terugbrengen', 'w.flauwvallen', 'w.opwachten', 'w.eerderweg', 'w.naarhuis', 'w.instappen', 'w.overstappen', 'w.vegen', 'w.meelopen',
+  'w.uitglijden', 'w.opvegen', 'w.omlopen', 'w.terugkomen', 'w.binnenkomen', 'w.stofzuigen', 'w.weglopen', 'w.voeren', 'w.uitmesten', 'w.ventilatie',
+  'w.uitlaten', 'w.aaien', 'w.borstelen', 'w.dekken', 'w.aankloppen', 'w.knielen', 'w.hurken', 'w.uitrekken', 'w.voetballen', 'w.fietsen',
+  'w.wandelen',
+  // Tools at work: they saw, rub, rake and type
+  'w.handenwassen', 'w.snijden', 'w.wassen', 'w.schoonmaakmiddel', 'w.typen', 'w.zagen', 'w.afdrogen', 'w.ijzerzaag', 'w.snoeizaag', 'w.hark',
+  'w.schoffel', 'w.fileren', 'w.borstel', 'w.ontstopper', 'w.schillen', 'w.raspen', 'w.scheren', 'w.fietspomp', 'w.stucspaan', 'w.sponsspaan',
+  'w.plamuurmes', 'w.verfkrabber', 'w.stoffertje', 'w.schuren', 'w.voegijzer', 'w.handveger', 'w.kapzaag', 'w.handschaaf',
+  // Arms that reach, hands that write, pick, chop and hammer
+  'w.pakken', 'w.dweil', 'w.stoffen', 'w.opschrijven', 'w.rust', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.neezeggen',
+  'w.hamer', 'w.oogsten', 'w.drinken', 'w.handtekening', 'w.repareren', 'w.slijpen', 'w.handopsteken', 'w.knippen', 'w.poetsdoek', 'w.momentsleutel',
+  'w.snoeien', 'w.wieden', 'w.schep', 'w.whiteboard', 'w.reanimeren', 'w.kalmeren', 'w.verslikken', 'w.hakken', 'w.tandenpoetsen', 'w.kammen',
+  'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
+];
+const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
+const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [
   ['w.ontruimen', 'l.alarm'], ['w.bijna', 'l.task'],
@@ -185,12 +219,31 @@ describe('moving word pictures: the trial', () => {
   it('each moving word has a picture with a moving part', () => {
     for (const id of MOVING) {
       expect(words[id], id).toBeDefined();
-      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse)( mv-once)?( mv-late)?"/);
+      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse|film)( mv-once)?( mv-late)?"/);
     }
   });
 
+  it('a film plays long enough to see and stops within 5 s', () => {
+    for (const id of FILM) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      const ms = Number(/class="mv-film" style="--mv-ms:(\d+)ms"/.exec(html)?.[1]);
+      expect(ms, id).toBeGreaterThanOrEqual(1000);
+      expect(ms + 400, id).toBeLessThanOrEqual(5000);
+    }
+  });
+
+  // A wheel has its own turning part (echt/bouw.tsx Rol). It takes its turn from the slide round it.
+  it('the wheels of a vehicle that comes in roll with it, those of a parked one stand still', () => {
+    for (const id of ['w.vrachtwagen', 'w.kruiwagen', 'w.vuilniswagen']) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      expect(html, id).toMatch(/class="mv-(from|slow)[^>]*--mv-dx[\s\S]*class="mv-turn mv-rol" style="--mv-turn:calc\(atan2\(var\(--mv-dx, 0px\)/);
+    }
+    expect(keyframes('mvA-turn')).toMatch(/70%, 100% \{ transform: none/);
+    expect(keyframes('mvA-slide')).toMatch(/70%, 100% \{ transform: none/);
+  });
+
   it('no other picture moves (only the words chosen, one by one)', () => {
-    const moving = Object.entries(words).filter(([, draw]) => /class="mv-/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
+    const moving = Object.entries(words).filter(([, draw]) => /class="mv-(?!turn mv-rol)/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
     // A Belgian twin of a moving word shares its picture (and moves on its own intro card too).
     const twins = MOVING.map((id) => `be.${id}`).filter((id) => words[id] && words[id] === words[id.slice(3)]);
     expect(moving.sort()).toEqual([...MOVING, ...twins].sort());
@@ -262,7 +315,9 @@ describe('moving word pictures: the motion (styles.css)', () => {
    * Every other rule is a one-way move (mvA-, mvB-): from where a part comes from to the still picture.
    */
   const isCyclic = (r: { body: string }) => /animation\s*:\s*mvW-/.test(r.body);
-  const oneWay = animating.filter((r) => !isCyclic(r));
+  /** The clock of a film (mvF-) moves nothing itself: film.tsx reads how far it is. */
+  const isClock = (r: { body: string }) => /animation\s*:\s*mvF-/.test(r.body);
+  const oneWay = animating.filter((r) => !isCyclic(r) && !isClock(r));
   const cyclic = animating.filter(isCyclic);
 
   it('only a rule under .intro-card moves a picture', () => {
@@ -278,7 +333,7 @@ describe('moving word pictures: the motion (styles.css)', () => {
   });
 
   it('every kind of moving part has its rule', () => {
-    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse']) {
+    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse', 'film']) {
       expect(animating.some((r) => r.sel.includes(`.mv-${kind}`)), kind).toBe(true);
     }
   });
@@ -305,6 +360,13 @@ describe('moving word pictures: the motion (styles.css)', () => {
       // Ends on the still picture (no fill "forwards" that would hold a frame other than the last).
       expect(decl, r.sel).toMatch(/\bbackwards\b/);
     }
+  });
+
+  it('the clock of a film runs once, evenly, and changes nothing by itself', () => {
+    const clocks = animating.filter(isClock);
+    expect(clocks.map((r) => r.sel)).toEqual(['.intro-card .word-pic .mv-film']);
+    expect(clocks[0].body).toMatch(/animation:\s*mvF-clock var\(--mv-ms, 3s\) linear 0?\.4s 1 backwards/);
+    expect(keyframes('mvF-clock')!.trim()).toMatch(/^0% \{ opacity: 1;? \} 100% \{ opacity: 1;? \}$/);
   });
 
   it('each round starts where a part comes from and ends on the still picture: its base style', () => {

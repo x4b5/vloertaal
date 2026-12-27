@@ -1,3 +1,4 @@
+import { Doet, HANGT } from '../doet';
 import { Hand, SKIN } from '../kit';
 import { Armen, Plaats, Tafelarm } from './tafelmens';
 import { tafelvlak } from './aantafel';
@@ -5,7 +6,6 @@ import type { JSX } from 'react';
 import { Bust, Figure, type FigureClothes } from '../bust';
 import { Arrow } from '../kitMeer';
 import { Box, Move, PAL } from '../kit';
-import { Pose } from '../poses';
 import { slijptol } from './klusspul';
 import { Bus } from './voertuigen';
 import { blok, teken, tint } from './teken';
@@ -155,9 +155,7 @@ export const volleBak = teken('vollebak', (p) => {
 export const uitstappen = () => (
   <g>
     <Bus kleur="#e3e8ea" ramen open x={62} y={102} s={0.98} />
-    <Move kind="slow" dx={16} once>
-      <Pose who="amina" left x={37} y={76} s={0.68} lean={8} near={[[12, 17], [9, 40]]} far={[[0, 19], [-13, 29]]} farFoot={18} nearArm={[[9, -12], [15, -2]]} farArm={[[-12, -15], [-20, -26]]} />
-    </Move>
+    <Doet ms={2200} momenten={[[0, { x: 49, y: 73, lean: 12, near: [53, 95], nearFoot: 0, farFoot: 0, ...HANGT }], [0.5, { x: 44, y: 72, near: [38, 90], farFoot: 4 }]]} who="amina" left x={37} y={76} s={0.68} lean={8} near={[[12, 17], [9, 40]]} far={[[0, 19], [-13, 29]]} farFoot={18} nearArm={[[9, -12], [15, -2]]} farArm={[[-12, -15], [-20, -26]]} />
     <Arrow from={[46, 22]} to={[8, 22]} color={PAL.orange} width={7} head={12} />
   </g>
 );

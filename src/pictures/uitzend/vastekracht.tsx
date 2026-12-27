@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { ShakeHands } from '../samen';
+import { ShakeHands } from '../schudden';
 import { vastekracht } from '../echt/zesde';
 
 export default {

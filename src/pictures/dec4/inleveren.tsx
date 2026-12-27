@@ -1,10 +1,11 @@
 import { Blad } from '../zitten';
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, SKIN, Shine } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shine, Move } from '../kit';
 
 export default {
   // "inleveren": to hand in — a counter with a blue tray on it; a hand from above lowers the staff
   // card into the tray, where the keys already lie. The card's lower half is already inside the tray.
+  // On the intro card the hand lowers the card into the tray.
   'w.inleveren': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={54} ry={3.4} />
@@ -23,6 +24,7 @@ export default {
       <path d="M76.6 60.4L68 62" stroke={PAL.steel} strokeWidth="3.4" />
       <circle cx="76.4" cy="60.4" r="3.4" fill={PAL.steelDark} />
       {/* The staff card going in: a blue band with the slot, a photo, two lines */}
+      <Move kind="from" dy={-26} once>
       <g transform="translate(0 6) rotate(-7 56 50)">
         <rect x="44" y="27.5" width="25" height="38" rx="1.6" fill={PAL.paperShade} />
         <rect x="43" y="25" width="25" height="38" rx="1.6" fill={PAL.white} />
@@ -36,6 +38,7 @@ export default {
       {/* The hand from above, the top of the card between finger and thumb (the kit's "pinch", 5
           December 2026) */}
       <Hand pose="pinch" x={55.8} y={6} rotate={173} scale={0.74} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      </Move>
       {/* The front of the tray, over the card's lower half */}
       <path d="M32 63H104L100 80H36Z" fill={PAL.sky} />
       <path d="M88 63H104L100 80H86Z" fill={PAL.skyShade} />

@@ -3,7 +3,7 @@ import { dock } from '../echt/vakdingen';
 import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine, Move } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 import { Wachtend } from '../echt/weg';
@@ -163,12 +163,13 @@ export default {
 
   // "de palletruil": the pallet exchange — two empty wooden pallets, one high on the left and one low
   // on the right, two blue arrows going round between them: you give one, you get one.
+  // On the intro card the two pallets change places.
   'w.palletruil': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={83} cy={105} rx={28} ry={3} />
       <Ground cx={37} cy={58} rx={28} ry={3} />
-      <Pallet x={8} y={34} s={0.56} />
-      <Pallet x={56} y={80} s={0.56} />
+      <Move kind="from" dx={48} dy={46} once><Pallet x={8} y={34} s={0.56} /></Move>
+      <Move kind="from" dx={-48} dy={-46} once><Pallet x={56} y={80} s={0.56} /></Move>
       <CurveArrow from={[74, 28]} to={[98, 70]} bend={-14} color={PAL.sky} width={7} head={12} />
       <CurveArrow from={[46, 100]} to={[20, 66]} bend={-14} color={PAL.sky} width={7} head={12} />
     </g>

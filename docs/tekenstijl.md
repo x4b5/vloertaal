@@ -597,7 +597,7 @@ The limits:
   to its sleeve, since the intro card shows it.
 - **CSS only**: a part is wrapped in `<Move kind=… />` (`src/pictures/kit.tsx`), a `<g class="mv-…">`
   animated by `@keyframes` in styles.css with only a `from` frame. No SVG `<animate>` (SMIL), no
-  `requestAnimationFrame`. So with the phone's "less motion" and with "Rustig scherm" (both:
+  `requestAnimationFrame` (except in a film, see "Films"). So with the phone's "less motion" and with "Rustig scherm" (both:
   `animation: none !important`) nothing moves and the still picture is all there is.
 - The kinds: `from` / `slow` / `fast` (slide in from `dx`, `dy`: 1.2 s, 2 s, 0.5 s), `drop` (a
   slide speeding up, 0.7 s: with `tip` it makes one fall, see "vallen"), `then` (the slide of `from`,
@@ -784,6 +784,44 @@ ziet rijden." Wat in het echt beweegt, mag dat nu ook op de woordkaart:
 
 Stil blijven: personen, gebouwen en plaatsen, documenten en borden, gevoelens en tijd, en alles wat
 zou knipperen. 63 tekeningen bewegen sinds deze ronde (MOTION_ROUND4 in tests/motionPictures.test.ts).
+
+### Ronde 6: handelingen die nog stilstonden (27 december 2026)
+
+De eigenaar: "Maak animatie van afbeeldingen waarbij beweging voor meer duidelijkheid zorgt." Alle plaatjes op
+de woordkaart die nog stilstonden zijn nagelopen: 55 bewegen sindsdien (MOTION_ROUND6 in
+tests/motionPictures.test.ts), vooral uit de onderwerpen die na ronde 5 kwamen. Boven elke tekening staat wat er
+beweegt. De stilstaande tekening is dezelfde gebleven.
+
+- **De handeling zelf**: opvegen, krabben, aaien, borstelen, plukken, steken, plakken, voeren.
+- **Een verandering van A naar B**: verzetten (de afspraak gaat naar een andere dag), palletruil, optellen, zwaarder.
+- **De weg**: rechtdoor, linksaf en rechtsaf (eerst rechtdoor, dan de bocht), omlopen, wegwijzen.
+- **Iets gaat mis**: uitglijden, omvallen, verschuiven, wiebelen.
+
+Stil gebleven, omdat beweging het niet duidelijker maakt of niet goed te tonen is: vouwen, knielen, hurken, koken,
+voetballen, draaimolen, wasmachine, overgeven, bijten en alles wat zou knipperen.
+
+### Films: het lichaam en het ding bewegen zelf (27 december 2026)
+
+De eigenaar over ronde 6: "Het is niet echt een animatie, met een verplaatsing. Ik wil echte animaties." Een
+tekening die alleen verschuift is dus niet genoeg. `Film` (src/pictures/film.tsx) tekent het plaatje voor elk
+moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje, dat overal elders staat).
+
+- De klok is een CSS-animatie (`mvF-clock`), dus een film wacht op het woord en stopt bij "Rustig scherm" en
+  minder beweging, net als `Move`. Alleen films gebruiken `requestAnimationFrame`.
+- Lopen: `loop()` in src/pictures/gang.ts. De voet op de grond staat stil terwijl het lichaam verder gaat; de laatste
+  stap is precies de stilstaande houding. Knie en elleboog: `gewricht()`. Houdingen achter elkaar: `pose()`.
+- Kant-en-klaar: `Loopt` (src/pictures/loopt.tsx) is een `Figure` die komt aanlopen, `Doet` (doet.tsx) een `Pose` die
+  langs een paar momenten naar zijn houding gaat (bukken, tillen, vallen), `Strijkt` (film.tsx) een hand die een paar
+  keer strijkt, veegt of borstelt. Armen die recht hangen: `HANGT`, anders kruisen ze voor het lichaam.
+- Wielen: `Rol` (src/pictures/echt/bouw.tsx) om spaken, gaten of bouten. Ze rollen mee zolang het voertuig met `Move`
+  binnenrijdt, vooruit of achteruit, en staan stil als het stilstaat. Geef een velg iets waaraan je het rollen ziet.
+- Gereedschap: `Strijkt` met `zaag` blijft op het werk (zagen, schuren, raspen, typen); zonder `zaag` tilt de hand op
+  over `op` en begint opnieuw (harken, krabben, vegen).
+- Armen: `Reikt` (src/pictures/reikt.tsx) is een `Bust` waarvan de eerste arm langs `momenten` naar zijn plek gaat (hand
+  opsteken, drinken, kammen); elleboog, bovenarm en wat hij vasthoudt gaan mee. `Schrijft`: de lijn komt uit de pen.
+- `Langs` (film.tsx): een hand of ding langs een paar plekken, zoals eerst naar de doos en dan met het blik omhoog.
+- Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
+- De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 
 ### Safety signs are the real ones (26 December 2026)
 
