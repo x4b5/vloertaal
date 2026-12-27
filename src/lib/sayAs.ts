@@ -65,10 +65,10 @@ const HAS_LETTERS = /\b(WW|UWV|OR)\b/;
 const LETTERS_ALL = /\b(WW|UWV|OR)\b/g;
 
 /** "NL-Alert" was said as "NL streepje alert", and "bso" as one word (27 December 2026). Also in lower
- *  case: the tiles are "nl-alert" and "bso". */
+ *  case: the tiles are "nl-alert" and "bso". Not "bee-es-oo": the voices made that "beezo". */
 const SPELLED: [RegExp, string][] = [
   [/\bnl-alert\b/gi, 'en-el alert'],
-  [/\bbso\b/gi, 'bee-es-oo'],
+  [/\bbso\b/gi, 'BSO'],
 ];
 const HAS_SPELLED = /\b(nl-alert|bso)\b/i;
 
@@ -104,15 +104,16 @@ export const APP_TAKE = 9;
 /** Take 14: every line with WW, UWV or OR (LETTERS): said with the English letter names before
  *  21 December 2026 ("double u"). Older clips stop playing; the phone says "wee-wee". */
 export const LETTERS_TAKE = 14;
-/** Take 17: every line with NL-Alert or bso (SPELLED). */
+/** Every line with NL-Alert (take 17) or bso (take 18: take 17 said "beezo"). See SPELLED. */
 export const SPELLED_TAKE = 17;
+export const BSO_TAKE = 18;
 const HAS_APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/i;
 export function minTake(text: string): number {
   const tile = text.trim().toLowerCase();
   if (ALONE[tile] || REDO.has(tile)) return TILE_TAKE[tile] ?? ALONE_TAKE;
   if (TILE_TAKE[tile]) return TILE_TAKE[tile];
   if (HAS_LETTERS.test(text)) return LETTERS_TAKE;
-  if (HAS_SPELLED.test(text)) return SPELLED_TAKE;
+  if (HAS_SPELLED.test(text)) return /\bbso\b/i.test(text) ? BSO_TAKE : SPELLED_TAKE;
   if (HAS_APP.test(text)) return APP_TAKE;
   return /\bcao('s)?\b/i.test(text) ? CAO_TAKE : 0;
 }
