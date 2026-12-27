@@ -163,6 +163,8 @@ const FILM = [
   'w.hamer', 'w.oogsten', 'w.drinken', 'w.handtekening', 'w.repareren', 'w.slijpen', 'w.handopsteken', 'w.knippen', 'w.poetsdoek', 'w.momentsleutel',
   'w.snoeien', 'w.wieden', 'w.schep', 'w.whiteboard', 'w.reanimeren', 'w.kalmeren', 'w.verslikken', 'w.hakken', 'w.tandenpoetsen', 'w.kammen',
   'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
+  // Made after real people (src/pictures/mens)
+  'w.zwaaien', 'w.bellen', 'w.opstaan',
 ];
 const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];

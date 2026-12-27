@@ -1,12 +1,10 @@
 import { Langs } from './film';
-import { pose } from './gang';
-import { Doet, type Stand } from './doet';
 import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
 import type { JSX } from 'react';
 import { fingerPath } from './handMeer';
 import { Arrow } from './kitMeer';
-import { Box, Ground, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
 import { Rek } from './echt/magazijn';
@@ -30,20 +28,6 @@ function TurnArrow({ mirror = false }: { mirror?: boolean }) {
     </g>
   );
 }
-
-/** "tillen": `[moment, how low the box still is against the body, the body]`. He takes hold, the legs push first, then the back comes up; the weight of the box comes after. */
-const TILT: [number, number, Partial<Stand>][] = [
-  [0, 17, { x: 38, y: 88, lean: 46 }],
-  [0.14, 17, { x: 37.6, y: 89, lean: 49, tilt: 5 }],
-  [0.24, 17, { x: 38, y: 88, lean: 47, tilt: 4 }],
-  [0.54, 11, { x: 41, y: 76, lean: 37, tilt: 0 }],
-  [0.78, 2.6, { x: 44.6, y: 68.6, lean: 11, tilt: -3 }],
-  [0.9, -0.6, { x: 44, y: 70.8, lean: 17.4, tilt: 1 }],
-];
-const inHanden = (laag: number): Pick<Stand, 'nearArm' | 'farArm'> => {
-  const u = laag / 17;
-  return { nearArm: [[12 + 5 * u, -15 + 11 * u], [22.9, -6.5 + laag]], farArm: [[18 + 6 * u, -16 + 12 * u], [28, -7 + laag]] };
-};
 
 export default {
   // "de doos": the box — a big taped cardboard box with a shipping label
@@ -141,34 +125,6 @@ export default {
     <g>
       <g transform="translate(-10 4) scale(.96)"><Rek dozen={[2]} vol={false} lang={230} /></g>
       <Arrow from={[96, 16]} to={[96, 100]} color={PAL.sky} width={10} head={15} />
-    </g>
-  ),
-
-  // "tillen": to lift — the safe way (the owner's request, 5 November 2026; redrawn in style B on
-  // 2 December 2026): a worker in a blue shirt and a hi-vis vest, seen from the side, squats with the
-  // knees bent and the back straight, the box close to the body, and lifts it with the legs: the up
-  // arrow. On the intro card the arrow goes up beside him, once and slowly (it happens once).
-  'w.tillen': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={34} ry={3.6} />
-      {/* Bram, the knees bent and the back straight, the box close to his body in both hands */}
-      <Doet ms={3000} momenten={TILT.map(([t, laag, p]) => [t, { ...p, ...inHanden(laag) }])}
-        who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
-        near={[[19, 9], [10, 31]]} far={[[17, 8], [3, 31]]}
-        nearArm={[[12, -15], [22.9, -6.5]]} farArm={[[18, -16], [28, -7]]}
-      >
-        {(t) => (
-          <g transform={`translate(0 ${r1(pose(t, ...[...TILT, [1, 0] as const].map(([m, laag]) => [m, { laag }] as [number, { laag: number }])).laag)})`}>
-            <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
-            <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
-            <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />
-          </g>
-        )}
-      </Doet>
-      {/* Up: lift with the legs */}
-      <Move kind="from" dy={22} once>
-        <Arrow from={[104, 74]} to={[104, 36]} color={PAL.sky} width={6.4} head={10} />
-      </Move>
     </g>
   ),
 

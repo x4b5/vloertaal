@@ -44,6 +44,40 @@ Let op: het OFL-bestand van `@fontsource/big-shoulders-stencil-display` noemt al
 "Google Inc.", niet de makers van het lettertype. Dat staat er zoals Fontsource het levert; de
 makers staan in de tabel hierboven.
 
+## Handen en bewegingen in de tekeningen
+
+Sinds 27 december 2026 zijn een aantal handen en bewegingen in de plaatjes (`src/pictures/mens/`) afgekeken van echte
+handen en mensen. In de site zitten alleen onze eigen tekeningen en gemeten getallen, niet de bronnen zelf.
+
+- **Handen:** nagetekend van het 3D-model `generic-hand` uit
+  [`@webxr-input-profiles/assets`](https://www.npmjs.com/package/@webxr-input-profiles/assets) 1.0.20 (MIT):
+
+  > MIT License
+  >
+  > Copyright (c) 2019 Amazon
+  >
+  > Permission is hereby granted, free of charge, to any person obtaining a copy
+  > of this software and associated documentation files (the "Software"), to deal
+  > in the Software without restriction, including without limitation the rights
+  > to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  > copies of the Software, and to permit persons to whom the Software is furnished
+  > to do so, subject to the following conditions:
+  >
+  > The above copyright notice and this permission notice (including the next
+  > paragraph) shall be included in all copies or substantial portions of the
+  > Software.
+  >
+  > THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  > IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+  > FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+  > OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+  > WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+  > OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+- **Bewegingen:** gemeten in de CMU Graphics Lab Motion Capture Database, vrij te gebruiken, ook commercieel. De makers
+  vragen deze tekst: "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with
+  funding from NSF EIA-0196217."
+
 ## Stemmen (ElevenLabs)
 
 De Nederlandse opnames in `public/audio-el/` zijn gemaakt met [ElevenLabs](https://elevenlabs.io).

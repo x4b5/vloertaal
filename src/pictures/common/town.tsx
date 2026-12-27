@@ -1,12 +1,9 @@
-import { Film } from '../film';
-import { loop } from '../gang';
 import { theeglas } from '../echt/tweeentwintigste';
 import { jaarpijl, jaarring } from '../echt/zeventiende';
 import { Auto } from '../echt/voertuigen';
 import { sportspullen } from '../echt/veertiende';
 import { suikerpot } from '../echt/dertiende';
 import { waslijn } from '../echt/negende';
-import { wandelpad } from '../echt/figspul2';
 import { appelkist } from '../echt/dagding';
 import { Blad } from '../zitten';
 import { winkeltje } from '../echt/panden';
@@ -24,13 +21,12 @@ import { vogel } from '../echt/huishoud';
 import { water } from '../echt/dagelijks';
 import { zout } from '../echt/huisraad';
 import type { JSX, ReactNode } from 'react';
-import { Bust, Figure } from '../bust';
+import { Bust } from '../bust';
 import { Coin, House } from '../daily/parts';
 import { CalPage } from '../kitMeer';
 import { Hand, PAL, SKIN, Move } from '../kit';
 import { dorpFietser } from './cyclist';
 import { herfst, lente, winter, zomer } from '../echt/achttiende';
-import { Kruin } from '../echt/groen';
 import { koken } from '../echt/vuur';
 
 /** A window on the sky over a field with a house, for the parts of the day. */
@@ -175,13 +171,4 @@ export default {
   'w.vogel': vogel,
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
   'w.tuin': tuin,
-  // "wandelen": someone walks on a path in the green.
-  // On the intro card he walks in.
-  'w.wandelen': () => (
-    <Film ms={2600} draw={(t) => <g strokeLinejoin="round" strokeLinecap="round">
-      {wandelpad()}
-      <g transform="translate(-27 -19) scale(1.24)"><path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} /></g>
-      <Figure who="henk" y={104} s={0.8} step={0.95} {...loop(t, { x: 38, s: 0.8, step: 0.95, n: 4 })} />
-    </g>} />
-  ),
 } as Record<string, () => JSX.Element>;

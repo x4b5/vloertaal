@@ -14,7 +14,6 @@ import klagen from './customers/klagen';
 import binnenkomen from './customers/binnenkomen';
 import overschoen from './customers/overschoen';
 import woonkamer from './customers/woonkamer';
-import stofzuigen from './customers/stofzuigen';
 import reparatie from './customers/reparatie';
 import weglopen from './customers/weglopen';
 import stof from './customers/stof';
@@ -31,7 +30,6 @@ export default {
   ...binnenkomen,
   ...overschoen,
   ...woonkamer,
-  ...stofzuigen,
   ...reparatie,
   ...weglopen,
   ...stof,

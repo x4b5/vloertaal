@@ -71,7 +71,6 @@ const FOOT: Pt = [67, 99.4];
 /** Picture units to the posed figure's units (hip at 0, 0). */
 const toFig = (hip: Pt, p: Pt): Pt => [r1((p[0] - hip[0]) / SIT_S), r1((p[1] - hip[1]) / SIT_S)];
 /** Getting up: the hips off the seat, the knees ahead of the feet, the body forward, the hands on the knees. Sitting down: lower, the hips back. */
-const OP: Stand = [16, 48, 27];
 const NEER: Stand = [12, 24, 32];
 const rad = (d: number) => (d * Math.PI) / 180;
 /** Shin, thigh and body, in degrees: 0 is seated upright. */
@@ -175,18 +174,6 @@ export default {
 
   // "het bed": the bed — a care bed from the side: the head end raised, a pillow, a green blanket, wheels.
   'w.bed': bed,
-
-  // "opstaan": to get up — Henk gets up from the chair: his hips off the seat, the body forward, the
-  // hands pushing on the knees; a green arrow up. On the intro card he rises from the seat (the pose
-  // of "gaan zitten"): the shins, the thighs and the back turn up into this pose (Rising).
-  'w.opstaan': () => (
-    <g>
-      <Ground cx={54} cy={106} rx={42} ry={3.6} />
-      <Chair />
-      <Rising op={OP} van={[0, 0, 0]} />
-      <Arrow from={[104, 94]} to={[104, 22]} color={PAL.leafShade} width={9} head={14} />
-    </g>
-  ),
 
   // "gaan zitten": to sit down — Henk sits down on the seat of the same chair; an orange arrow down.
   // On the intro card he comes down onto the seat, once and slowly (it happens once: sitting down).

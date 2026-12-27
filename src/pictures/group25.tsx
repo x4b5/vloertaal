@@ -1,6 +1,6 @@
 import { Strijkt } from './film';
 import { Schrijft } from './reikt';
-import { Reikt } from './reikt';
+import { stekker } from './echt/snijden';
 import { sleutel } from './echt/sleutel';
 import { computermuis } from './echt/vierentwintigste';
 import { politieJas } from './echt/elfde';
@@ -23,7 +23,6 @@ import { luidspreker } from './echt/huishoud';
 import { oorkap } from './echt/dagelijks';
 import { vonk } from './echt/klein';
 import { oliedruppel, oliekan } from './echt/schuur';
-import { stekker, zagen } from './echt/snijden';
 import { useId, type JSX } from 'react';
 import { CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -175,26 +174,6 @@ export default {
    * l.greensafe: safe in the greenhouse
    * ------------------------------------------------------------------------------------- */
 
-  // "drinken": to drink — Amina drinks from a water bottle (in the heat, drink enough)
-  // On the intro card her arm brings the bottle up from below to her lips.
-  // Once and slowly (one drink: it happens once).
-  'w.drinken': () => (
-    <g>
-      {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
-          pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
-      <Reikt ms={3000} momenten={[[0, { x: 97, y: 92, rotate: 2, elbow: [98, 120] }], [0.1, { x: 98, y: 94, rotate: 6, elbow: [98, 121], zak: 1.2 }], [0.42, { tilt: -3, lijf: -1 }], [0.52, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }], [0.62, { x: 90.6, y: 62.4, rotate: -35, tilt: -5, lijf: -1.6 }], [0.72, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }], [0.84, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }]]} who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, hold: (
-        <g transform="translate(56 73) rotate(-34)">
-          <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.mist} />
-          <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
-          <rect x="11" y="-10" width="40" height="20" rx="6" fill={PAL.ice} />
-          <rect x="11" y="-10" width="22" height="20" rx="6" fill={PAL.sky} opacity=".6" />
-          <rect x="11" y="2" width="40" height="8" rx="4" fill={PAL.sky} opacity=".35" />
-          <path d="M16 -6H44" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" opacity=".8" />
-        </g>
-      ) }]} />
-    </g>
-  ),
-
   // "de hitte": the heat — a hot sun over a thermometer that is red to the top
   // On the intro card the heat waves rise from the ground: it dissolves as it rises, then comes again (the owner, 30 November 2026).
   'w.hitte': () => (
@@ -298,9 +277,6 @@ export default {
       <g transform="translate(91 66) rotate(-42) scale(.56) translate(-60 -60)">{schroevendraaier()}</g>
     </g>
   ),
-
-  // "zagen": to saw — a hand saws a wooden plank; sawdust falls from the cut
-  'w.zagen': zagen,
 
   // "de vonk": the spark — sparks fly off the end of a metal bar
   // On the intro card the sparks appear once at the end of the bar (one fade, no flashing).

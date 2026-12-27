@@ -62,7 +62,6 @@ import kaartje from './basis/kaartje';
 import checklist from './basis/checklist';
 import afvinken from './basis/afvinken';
 import terugzetten from './basis/terugzetten';
-import vegen from './basis/vegen';
 import vloer from './basis/vloer';
 import uitdoen from './basis/uitdoen';
 import stageplek from './basis/stageplek';
@@ -147,7 +146,6 @@ export default {
   ...checklist,
   ...afvinken,
   ...terugzetten,
-  ...vegen,
   ...vloer,
   ...uitdoen,
   ...stageplek,
