@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { HandRug } from '../handrug';
 import { Hand, Move, PAL, SKIN } from '../kit';
 import { at, blok, r1, teken, tint, type Teken } from './teken';
@@ -66,9 +67,9 @@ export const handzaag = () => (
 );
 export const kapzaag = () => (
   <g transform="rotate(-6 60 60)">
-    <Move kind="from" dx={-18}>
-      <Move kind="then" dx={18}>{kapzaagArt()}</Move>
-    </Move>
+    <Strijkt dx={-18} n={4} ms={3000} zaag>
+      {kapzaagArt()}
+    </Strijkt>
   </g>
 );
 
@@ -91,15 +92,13 @@ export const zagen = () => (
   <g>
     {plankAchter()}
     <g transform="translate(120 0) scale(-1 1) translate(4 -6) rotate(27 54 88) translate(-2 22)">
-      <Move kind="from" dx={-20}>
-        <Move kind="then" dx={20}>
+      <Strijkt dx={-20} n={4} ms={3000} zaag>
           {zaagArt()}
           {/* The hand, set back upright out of the saw's own slant */}
           <g transform="translate(2 -22) rotate(-27 54 88) translate(-4 6) scale(-1 1) translate(-120 0)">
             <Hand pose="grip" x={110.9} y={50.3} rotate={-124} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blueLight, PAL.blue]} arm={60} />
           </g>
-        </Move>
-      </Move>
+      </Strijkt>
     </g>
     {plankVoor()}
     <Move kind="show">{zaagsel()}</Move>
@@ -258,10 +257,10 @@ export const snijden = () => (
     {snijplank()}
     {schijfjes()}
     {wortel()}
-    <Move kind="from" dy={-18} dx={4}>
+    <Strijkt dy={-16} n={4} ms={3000} zaag>
       <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
       <Hand pose="grip" x={97} y={33} rotate={166} scale={0.74} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
-    </Move>
+    </Strijkt>
     <HandRug pose="om" x={108} y={108} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={40} />
   </g>
 );

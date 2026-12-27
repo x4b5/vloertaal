@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { Doet, HANGT } from './doet';
 import { brandkan } from './echt/dertigste';
 import { klokkast } from './echt/negenentwintigste';
@@ -491,19 +492,16 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Tap x={64} y={22} s={1} />
       <Stream x={68} y0={24} y1={64} w={7} />
-      <Move kind="from" dx={14}>
-        <Move kind="then" dx={-14}>
+      <Strijkt dx={14} n={4} ms={3000} zaag>
           {/* The right hand, palm up, from the right */}
           <Hand pose="palm" x={96} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
-        </Move>
-      </Move>
+      </Strijkt>
       {/* Foam between the hands */}
       <g fill={PAL.white} stroke={PAL.ice} strokeWidth="1.8">
         <circle cx="54" cy="71" r="5.4" />
         <circle cx="66" cy="72" r="4.4" />
       </g>
-      <Move kind="from" dx={-14}>
-        <Move kind="then" dx={14}>
+      <Strijkt dx={-14} n={4} ms={3000} zaag>
           {/* The left hand, palm down, from the left, over it */}
           <Hand pose="side" x={24} y={62} rotate={90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
           {/* Foam on its back */}
@@ -512,8 +510,7 @@ const pictures: Record<string, () => JSX.Element> = {
             <circle cx="57" cy="50" r="5" />
             <circle cx="36" cy="53" r="4.4" />
           </g>
-        </Move>
-      </Move>
+      </Strijkt>
       <g fill="#e3f5ff" stroke={PAL.sky} strokeWidth="1.6">
         <circle cx="30" cy="32" r="4.6" />
         <circle cx="94" cy="50" r="4" />

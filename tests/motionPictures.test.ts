@@ -154,6 +154,10 @@ const FILM = [
   'w.uitglijden', 'w.opvegen', 'w.omlopen', 'w.terugkomen', 'w.binnenkomen', 'w.stofzuigen', 'w.weglopen', 'w.voeren', 'w.uitmesten', 'w.ventilatie',
   'w.uitlaten', 'w.aaien', 'w.borstelen', 'w.dekken', 'w.aankloppen', 'w.knielen', 'w.hurken', 'w.uitrekken', 'w.voetballen', 'w.fietsen',
   'w.wandelen',
+  // Tools at work: they saw, rub, rake and type
+  'w.handenwassen', 'w.snijden', 'w.wassen', 'w.schoonmaakmiddel', 'w.typen', 'w.zagen', 'w.afdrogen', 'w.ijzerzaag', 'w.snoeizaag', 'w.hark',
+  'w.schoffel', 'w.fileren', 'w.borstel', 'w.ontstopper', 'w.schillen', 'w.raspen', 'w.scheren', 'w.fietspomp', 'w.stucspaan', 'w.sponsspaan',
+  'w.plamuurmes', 'w.verfkrabber', 'w.stoffertje', 'w.schuren', 'w.voegijzer', 'w.handveger', 'w.kapzaag', 'w.handschaaf',
 ];
 const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
@@ -223,8 +227,18 @@ describe('moving word pictures: the trial', () => {
     }
   });
 
+  // A wheel has its own turning part (echt/bouw.tsx Rol). It takes its turn from the slide round it.
+  it('the wheels of a vehicle that comes in roll with it, those of a parked one stand still', () => {
+    for (const id of ['w.vrachtwagen', 'w.kruiwagen', 'w.vuilniswagen']) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      expect(html, id).toMatch(/class="mv-(from|slow)[^>]*--mv-dx[\s\S]*class="mv-turn mv-rol" style="--mv-turn:calc\(atan2\(var\(--mv-dx, 0px\)/);
+    }
+    expect(keyframes('mvA-turn')).toMatch(/70%, 100% \{ transform: none/);
+    expect(keyframes('mvA-slide')).toMatch(/70%, 100% \{ transform: none/);
+  });
+
   it('no other picture moves (only the words chosen, one by one)', () => {
-    const moving = Object.entries(words).filter(([, draw]) => /class="mv-/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
+    const moving = Object.entries(words).filter(([, draw]) => /class="mv-(?!turn mv-rol)/.test(renderToStaticMarkup(createElement(draw)))).map(([id]) => id);
     // A Belgian twin of a moving word shares its picture (and moves on its own intro card too).
     const twins = MOVING.map((id) => `be.${id}`).filter((id) => words[id] && words[id] === words[id.slice(3)]);
     expect(moving.sort()).toEqual([...MOVING, ...twins].sort());

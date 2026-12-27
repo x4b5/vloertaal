@@ -813,6 +813,10 @@ moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje,
 - Kant-en-klaar: `Loopt` (src/pictures/loopt.tsx) is een `Figure` die komt aanlopen, `Doet` (doet.tsx) een `Pose` die
   langs een paar momenten naar zijn houding gaat (bukken, tillen, vallen), `Strijkt` (film.tsx) een hand die een paar
   keer strijkt, veegt of borstelt. Armen die recht hangen: `HANGT`, anders kruisen ze voor het lichaam.
+- Wielen: `Rol` (src/pictures/echt/bouw.tsx) om spaken, gaten of bouten. Ze rollen mee zolang het voertuig met `Move`
+  binnenrijdt, vooruit of achteruit, en staan stil als het stilstaat. Geef een velg iets waaraan je het rollen ziet.
+- Gereedschap: `Strijkt` met `zaag` blijft op het werk (zagen, schuren, raspen, typen); zonder `zaag` tilt de hand op
+  over `op` en begint opnieuw (harken, krabben, vegen).
 - Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
 - De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 
