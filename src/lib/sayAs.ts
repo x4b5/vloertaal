@@ -14,7 +14,8 @@ const ALONE: Record<string, string> = { tot: 'tot!', wc: 'wee cee', digid: 'die-
 // A tile fixed again later gets a higher take: "wee-cee" still came out English (take 7); "duh"
 // came out as a long, disapproving "Duhhh" (the owner, 12 December 2026): take 10 cuts "de" and
 // "we" from a short line (RECORD_CUT).
-const TILE_TAKE: Record<string, number> = { wc: 8, de: 16, we: 10 };
+// Take 17 (27 December 2026): words the voice acted out or misread, now cut from a line ("hoesten").
+const TILE_TAKE: Record<string, number> = { wc: 8, de: 16, we: 10, hoesten: 17, lachen: 17, juf: 17, echo: 17, vuil: 17 };
 /**
  * A tile cut from a short line (the owner, 12 December 2026): on its own the voice says "de" as the
  * letter "dee", as a drawn-out "duh", or cut off; "we" as the English "wee". So the voice says a
@@ -29,6 +30,13 @@ const TILE_TAKE: Record<string, number> = { wc: 8, de: 16, we: 10 };
 const RECORD_CUT: Record<string, { line: string; last?: boolean }> = {
   de: { line: 'Is het de, of is het het? Het is de koe. De... koe. De.', last: true },
   we: { line: 'We gaan.' },
+  // On their own (checked with a phoneme model, 27 December 2026): "hoesten." was a cough, "lachen." a
+  // laugh, "juf." became "juffrouw", "echo." and "vuil." could not be made out.
+  hoesten: { line: 'Het woord is: hoesten.', last: true },
+  lachen: { line: 'Het woord is: lachen.', last: true },
+  juf: { line: 'Het woord is: juf.', last: true },
+  echo: { line: 'Het woord is: echo.', last: true },
+  vuil: { line: 'Het woord is: vuil.', last: true },
 };
 
 /**
@@ -56,6 +64,14 @@ const LETTERS: Record<string, string> = { WW: 'wee-wee', UWV: 'uu-wee-vee', OR: 
 const HAS_LETTERS = /\b(WW|UWV|OR)\b/;
 const LETTERS_ALL = /\b(WW|UWV|OR)\b/g;
 
+/** "NL-Alert" was said as "NL streepje alert", and "bso" as one word (27 December 2026). Also in lower
+ *  case: the tiles are "nl-alert" and "bso". */
+const SPELLED: [RegExp, string][] = [
+  [/\bnl-alert\b/gi, 'en-el alert'],
+  [/\bbso\b/gi, 'bee-es-oo'],
+];
+const HAS_SPELLED = /\b(nl-alert|bso)\b/i;
+
 /** "app" → "epp", "appen" → "eppen", "groepsapp" → "groepsepp": always the double p, so the
  *  e stays short and "ep." is never read as the short form of "episode" (the owner heard the word and
  *  the sentences said wrong, 10 November 2026). Times,
@@ -65,7 +81,7 @@ export function sayAs(text: string): string {
   if (alone) return alone;
   // "ID" (identity card) is said letter by letter: "ie-dee"; so is "cao" ("cee-aa-oo", the owner,
   // 5 November 2026: the voices said it as one word).
-  return sayNumbers(text).replace(/\bID\b/g, 'ie-dee').replace(LETTERS_ALL, (m) => LETTERS[m]).replace(/\bcao('s)?\b/gi, (_m, s: string | undefined) => `cee-aa-oo${s ? "'s" : ''}`).replace(APP, (_m, pre: string | undefined, end: string | undefined) => {
+  return SPELLED.reduce((t, [from, to]) => t.replace(from, to), sayNumbers(text)).replace(/\bID\b/g, 'ie-dee').replace(LETTERS_ALL, (m) => LETTERS[m]).replace(/\bcao('s)?\b/gi, (_m, s: string | undefined) => `cee-aa-oo${s ? "'s" : ''}`).replace(APP, (_m, pre: string | undefined, end: string | undefined) => {
     return `${pre ?? ''}epp${end ?? ''}`;
   });
 }
@@ -88,12 +104,15 @@ export const APP_TAKE = 9;
 /** Take 14: every line with WW, UWV or OR (LETTERS): said with the English letter names before
  *  21 December 2026 ("double u"). Older clips stop playing; the phone says "wee-wee". */
 export const LETTERS_TAKE = 14;
+/** Take 17: every line with NL-Alert or bso (SPELLED). */
+export const SPELLED_TAKE = 17;
 const HAS_APP = /\b(groeps|vertaal)?app(en|e|je|jes|t|te|s)?\b/i;
 export function minTake(text: string): number {
   const tile = text.trim().toLowerCase();
   if (ALONE[tile] || REDO.has(tile)) return TILE_TAKE[tile] ?? ALONE_TAKE;
   if (TILE_TAKE[tile]) return TILE_TAKE[tile];
   if (HAS_LETTERS.test(text)) return LETTERS_TAKE;
+  if (HAS_SPELLED.test(text)) return SPELLED_TAKE;
   if (HAS_APP.test(text)) return APP_TAKE;
   return /\bcao('s)?\b/i.test(text) ? CAO_TAKE : 0;
 }
