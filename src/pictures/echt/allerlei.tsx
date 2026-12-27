@@ -159,18 +159,20 @@ export const soep = teken('soep', (p) => {
 
 /** What is left of the dinner on a dirty plate, and the box to keep it in. */
 export const restjes = teken('restjes', (p) => {
-  p.g('translate(-4 66) scale(.93)', () => bord(p, 316, () => {
+  p.g('translate(-6 104) scale(.8)', () => bord(p, 316, () => {
     p.gloed(230, 330, 110, 30, '#8a4d24', 0.3).l('M120 336C160 352 190 332 214 346M280 360C310 350 330 362 356 344', '#8a4d24', 6, { o: 0.45 });
     biefstuk(p, 158, 306, 0.9);
     for (const [x, y] of [[270, 336], [286, 328], [300, 340], [282, 350], [316, 330], [262, 352]]) p.e(x + 1, y + 3, 9, 8, '#24541a').e(x, y, 9, 8.500, p.rad(x - 3, y - 4, 12, 12, [0, '#c4ea94'], [0.5, '#5fa83a'], [1, '#2c6a1c']));
     p.p('M250 296C246 272 282 262 306 270C328 276 330 300 312 308C290 316 254 314 250 296Z', p.lin(250, 262, 326, 314, [0, '#ffe9a8'], [0.5, '#f0c74e'], [1, '#b98718']), { stroke: '#8a5c12', sw: 3 });
   }));
-  const r = kijk(150, 110, 100, { hoek: 28, neer: 22, ver: 1400 }, [312, 476, 196]);
-  grond(p, r, 150, 110, 96, 20);
-  kist(p, r, [0, 0, 0], 150, 110, 74, '#a9d8ef');
-  p.op(zij(r, 74, -0.5), () => p.p('M8 22H142V68H8Z', '#8a4d24', { o: 0.6 }).p('M8 40C30 30 52 46 78 36C104 28 122 42 142 34V68H8Z', '#5fa83a', { o: 0.55 }).p('M10 6H22V66H10Z', '#ffffff', { o: 0.6 }));
-  kist(p, r, [-5, -4, 72], 160, 118, 14, '#2c7fc0');
-  p.op(bovenop(r, 86.5), () => p.p(blok(14, 12, 122, 86, 12), 'none', { stroke: '#8ccaf0', sw: 4 }));
+  p.g('translate(-200 -26) scale(1.4)', () => {
+    const r = kijk(150, 110, 100, { hoek: 28, neer: 22, ver: 1400 }, [312, 476, 196]);
+    grond(p, r, 150, 110, 96, 20);
+    kist(p, r, [0, 0, 0], 150, 110, 74, '#a9d8ef');
+    p.op(zij(r, 74, -0.5), () => p.p('M8 22H142V68H8Z', '#8a4d24', { o: 0.6 }).p('M8 40C30 30 52 46 78 36C104 28 122 42 142 34V68H8Z', '#5fa83a', { o: 0.55 }).p('M10 6H22V66H10Z', '#ffffff', { o: 0.6 }));
+    kist(p, r, [-5, -4, 72], 160, 118, 14, '#2c7fc0');
+    p.op(bovenop(r, 86.5), () => p.p(blok(14, 12, 122, 86, 12), 'none', { stroke: '#8ccaf0', sw: 4 }));
+  });
 });
 
 /** A steak sealed in plastic: the film lies tight round the meat, its flat edge welded. */

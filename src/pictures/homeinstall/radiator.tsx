@@ -8,6 +8,8 @@ export default {
   // knob at the bottom right.
   'w.radiator': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The wall, the skirting board and the floor */}
+      <path d="M4 4H116V98H4Z" fill="#f1ece0" /><path d="M4 98H116V103H4Z" fill={PAL.white} /><path d="M4 103H116L118 114H2Z" fill={PAL.wood} />
       {/* The window and the sill */}
       <rect x="28" y="8" width="64" height="40" rx="1.6" fill={PAL.mist} />
       <rect x="32" y="12" width="56" height="32" fill={PAL.ice} />

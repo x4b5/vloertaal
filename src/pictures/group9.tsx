@@ -16,7 +16,7 @@ import type { JSX } from 'react';
 import { Arrow, CurveArrow, ExclaimMark, Tick } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import { Pose } from './poses';
 import { WritingHand } from './handwerk';
 
@@ -384,14 +384,14 @@ export default {
   // Once and slowly (it is put away: it happens once).
   'w.afruimen': () => (
     <g>
-      {/* Tray, held on a flat hand, with a stack of used plates */}
-      <g transform="translate(37.440 14.720) scale(.68)">
-      <Hand pose="side" x={117} y={59} rotate={-90} scale={0.7} skin={SKIN.jada} sleeve={[PAL.slate, PAL.slateDark]} />
+      <g transform="translate(-5 0)">{eettafel()}</g>
+      {/* Jada at the table, the tray with the stack of used plates in her hands */}
+      <g transform="translate(13.500 23.500) scale(.66)">
       {dienblad()}
       <Move kind="from" dx={-65} dy={53} once>{bordOpBlad()}</Move>
       </g>
-      {eettafel()}
-      <CurveArrow from={[36, 66]} to={[70, 34]} bend={-14} color={PAL.sky} width={6} head={11} />
+      <Figure who="jada" x={98} y={109} s={0.92} step={0.3} left expr="neutral" near={[[13, -58], [25, -53]]} />
+      <CurveArrow from={[22, 70]} to={[50, 42]} bend={-12} color={PAL.sky} width={6} head={11} />
     </g>
   ),
 

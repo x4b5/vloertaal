@@ -251,3 +251,23 @@ export const vuisthamer = teken('vuisthamer', (p) => {
   p.p('M64 -10C64 -24 58 -34 44 -40C60 -42 76 -36 82 -22L84 -8L86 12H64Z', p.lin(62, 0, 88, 0, [0, '#eef2f4'], [0.4, '#93a0a8'], [1, '#39434a']));
   p.p('M66 10H84V18H66Z', '#59666e').p('M62 17H88V29C84 32 66 32 62 29Z', p.lin(62, 0, 88, 0, [0, '#ffffff'], [0.45, '#a9b5bb'], [1, '#4a565e'])).l('M68 -10V8', '#ffffff', 2.4, { o: 0.7 });
 });
+
+/** A long shovel lying level: the D-grip at (0, 0), the shaft to the right, the blade from 200 to 300; `last` lies on it. */
+const langeSchep = (id: string, last?: (p: Teken) => void) => teken(id, (p) => {
+  p.l('M-8 -15V15M-6 -15L16 -4M-6 15L16 4', '#262f35', 9).l('M-9 -13V8', '#76838b', 2.6);
+  p.p('M12 -6.500H214V6.500H12Z', p.lin(0, -7, 0, 7, [0, '#f0cf9c'], [0.45, '#c99a62'], [1, '#7a4f28'])).l('M24 -2H190', '#8a5a2c', 1.2, { o: 0.5 });
+  p.p('M182 -8L226 -9V10L182 8Z', p.lin(0, -9, 0, 10, [0, '#eef2f4'], [0.5, '#8d9ba3'], [1, '#39434a']));
+  last?.(p);
+  p.p('M218 -12C236 -16 246 -6 256 0C274 8 292 6 304 2L300 14C284 24 250 26 230 18C222 14 216 4 218 -12Z', p.lin(218, -14, 262, 24, [0, '#dfe5e8'], [0.4, '#93a0a8'], [1, '#3b454c'])).l('M222 -10C238 -12 246 -2 258 3C274 10 290 8 301 4', '#ffffff', 2.6, { o: 0.8 });
+});
+export const schepMetZand = langeSchep('schep-zand', (p) => {
+  const d = 'M222 0C228 -22 246 -36 262 -34C280 -30 292 -14 300 6L256 12Z';
+  p.p(d, p.lin(230, -34, 290, 12, [0, '#f8e2ae'], [0.5, '#d9ab5f'], [1, '#a5763a']));
+  for (let i = 0; i < 22; i++) p.e(r1(234 + los(i, 56)), r1(-14 + los(i + 30, 18)), 1.7, 1.3, i % 2 ? '#8a5a24' : '#fff0c9');
+});
+export const schepMetPuin = langeSchep('schep-puin', (p) => {
+  for (const [x, y, a, s, c] of [[236, -6, -14, 1, '#b5583c'], [272, -4, 20, 1.1, '#8f9ba2'], [254, -22, 8, 1.05, '#c96f50'], [288, -2, -30, 0.7, '#b5583c']] as const) {
+    const t = `translate(${x} ${y}) rotate(${a}) scale(${s})`;
+    p.p('M-15 -8L-10 -13H17V5L12 10H-15Z', tint(c, -0.4), { t }).p('M-15 -8H12V10H-15Z', c, { t }).p('M-15 -8L-10 -13H17L12 -8Z', tint(c, 0.35), { t });
+  }
+});

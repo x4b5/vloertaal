@@ -1,6 +1,7 @@
 import { snoeiHaak, snoeiMes } from '../echt/spulletjes';
 import type { JSX } from 'react';
-import { Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Figure } from '../bust';
+import { Ground, Move, PAL } from '../kit';
 import { Kruin } from '../echt/groen';
 
 /** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right). */
@@ -12,11 +13,11 @@ const leaf = (x: number, y: number, len: number, deg: number, c: string) => (
 const PX = 62;
 const PY = 42;
 const LIE = -90;
-const K = 0.62;
+const K = 0.5;
 
 export default {
-  // "snoeien": to prune — a green bush with one branch growing up out of it; a hand from the right
-  // holds red pruning shears round the branch, and the cut-off top, with its leaves, lies on the ground.
+  // "snoeien": to prune — a green bush with one branch growing up out of it; Jada stands beside it
+  // with red pruning shears round the branch, and the cut-off top, with its leaves, lies on the ground.
   // On the intro card the shears close, then the top falls off the branch onto the ground (once: a
   // story with an end).
   'w.snoeien': () => (
@@ -47,8 +48,8 @@ export default {
           {snoeiMes()}
         </g>
       </Move>
-      {/* The hand from above round both handles (the kit's "grip", 5 December 2026) */}
-      <Hand pose="grip" x={86} y={30} rotate={180} scale={0.86} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} />
+      {/* Jada stands behind them, her fist round both handles */}
+      <Figure who="jada" x={101} y={107} s={0.98} step={0.35} left expr="neutral" gaze={[1, 0.3]} near={[[13, -57], [22, -65.500]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

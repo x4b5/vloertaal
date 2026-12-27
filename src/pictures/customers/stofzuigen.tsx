@@ -1,4 +1,5 @@
-import { Hand, PAL, SKIN } from '../kit';
+import { Figure } from '../bust';
+import { Ground } from '../kit';
 import { stofzuiger } from '../echt/huiselijk';
 import type { JSX } from 'react';
 
@@ -9,8 +10,9 @@ export default {
   // canister standing still.
   'w.stofzuigen': () => (
     <g>
-      {stofzuiger()}
-      <Hand pose="grip" x={108} y={16} rotate={-72} scale={0.66} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Ground cx={92} cy={107} rx={22} ry={3} />
+      <g transform="translate(16 51.500) scale(.53)">{stofzuiger()}</g>
+      <Figure who="amina" x={96} y={107} s={1} step={0.45} left expr="neutral" gaze={[1, 1]} near={[[13, -57], [23, -47]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
