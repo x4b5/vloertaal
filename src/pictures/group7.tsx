@@ -1,3 +1,4 @@
+import { Doet, HANGT } from './doet';
 import { veiligheidsbril } from './echt/tiende';
 import { oorkap } from './echt/dagelijks';
 import { betonhoop, stortgoot } from './echt/tweede';
@@ -13,7 +14,6 @@ import { type JSX } from 'react';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
-import { Pose } from './poses';
 import { Betonmixer } from './echt/voertuigen';
 import { steiger } from './echt/magazijn';
 
@@ -76,16 +76,18 @@ export default {
       <Move kind="show" once>
         <path d="M78 16V28M90 12V26M102 16V28" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".75" />
       </Move>
-      <Move kind="drop" dy={-20}>
-        <Move kind="tip" turn={50} at={[62, 62]}>
-          {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
-          <Pose who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" open gaze={[0, -1]}
-            near={[[16, -10], [30, -6.4]]} far={[[14, 5], [23.4, 18]]}
-            nearFoot={-66} farFoot={-40}
-            nearArm={[[-6, -34], [5.4, -39.4]]} farArm={[[-37, 1], [-47, -8]]}
-          />
-        </Move>
-      </Move>
+      {/* Bram tipped over backwards, legs kicked up, arms flung up (the posed figure of ./poses.tsx) */}
+      <Doet ms={2400}
+        momenten={[
+          [0, { x: 54, y: 60, lean: 0, near: [58, 105], nearFoot: 0, far: [50, 105], farFoot: 0, ...HANGT }],
+          [0.3, { x: 54, y: 60, lean: 9, near: [60, 105], nearFoot: 0, far: [49, 104], farFoot: 10, nearArm: [[13, -18], [23, -21]], farArm: [[-6, -15], [-15, -21]] }],
+          [0.6, { x: 58, y: 57, lean: -26, near: [90, 80], nearFoot: -40, far: [68, 101], farFoot: -14, nearArm: [[5, -36], [13, -46]], farArm: [[-28, -26], [-37, -37]] }],
+        ]}
+        who="bram" x={62} y={62} s={1.12} lean={-58} emotion="afraid" open gaze={[0, -1]}
+        near={[[16, -10], [30, -6.4]]} far={[[14, 5], [23.4, 18]]}
+        nearFoot={-66} farFoot={-40}
+        nearArm={[[-6, -34], [5.4, -39.4]]} farArm={[[-37, 1], [-47, -8]]}
+      />
     </g>
   ),
 

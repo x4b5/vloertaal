@@ -1,3 +1,4 @@
+import { Langs } from '../film';
 import { modderpad } from '../echt/zestiende';
 import { preistengel } from '../echt/veertiende';
 import { kool } from '../echt/hapje';
@@ -57,6 +58,7 @@ export default {
   // "steken": to cut out asparagus with the long asparagus knife — a ridge of soil, cut open to show
   // a white spear in it whose tip just breaks the top; a hand pushes the long, narrow knife with its
   // notched blade down through the soil to the foot of the spear.
+  // On the intro card the knife goes down into the soil.
   'w.steken': () => {
     // The knife runs from the end of its handle at (96, 18) down to its blade at about (57, 96)
     const ang = 26.6;
@@ -73,6 +75,7 @@ export default {
         {/* The ridge, cut open: soil, the spear in it */}
         {aspergebed()}
         {/* The knife: wooden handle, steel ferrule, a long shank, a notched blade */}
+        <Langs ms={2800} weg={[[0, 10, -20], [0.3, 2, -4], [0.5, 7, -14], [0.8, 0, 0]]}>
         <g transform={`translate(96 18) rotate(${ang})`}>
           <rect x="-4.5" y="0" width="9" height="22" rx="2" fill={PAL.wood} />
           <rect x="1.5" y="0" width="3" height="22" rx="1.5" fill={PAL.woodShade} />
@@ -82,6 +85,7 @@ export default {
           <path d="M0.8 24V72L4 76V88L1.5 86Z" fill={PAL.steelDark} opacity=".6" />
         </g>
         <Hand pose="grip" x={wrist[0]} y={wrist[1]} rotate={t} scale={s} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={64} />
+        </Langs>
       </g>
     );
   },

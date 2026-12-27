@@ -1,14 +1,15 @@
 import type { JSX } from 'react';
-import { Motion, PAL, Shade, Shine } from '../kit';
+import { Motion, PAL, Shade, Shine, Move } from '../kit';
 import { Bust } from '../bust';
 
 export default {
   // "snappen": to get it — Amina, pleased, with a lit light bulb above her head and short rays round
   // it: the idea comes, she understands.
+  // On the intro card the light goes on (one fade): she gets it.
   'w.snappen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Bust who="amina" x={60} y={126} scale={0.78} expr="pleased" />
-      <g transform="translate(13 1) scale(0.78)">
+      <Move kind="show" once><g transform="translate(13 1) scale(0.78)">
         {/* The rays of the lit bulb */}
         <Motion x={60} y={28} dir={-90} spread={180} n={5} len={6} gap={19} color={PAL.yellowShade} width={3.4} />
         {/* The bulb: glass, then the screw base */}
@@ -20,7 +21,7 @@ export default {
         <rect x="55.6" y="48.6" width="8.8" height="3.6" rx="1.4" fill={PAL.slate} />
         <path d="M56.6 41V34L60 30.6L63.4 34V41" fill="none" stroke={PAL.yellowShade} strokeWidth="1.8" />
         <Shine d="M50.6 24Q51.4 18.4 56.6 16.4" color={PAL.yellowShine} width={3} opacity={0.85} />
-      </g>
+      </g></Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

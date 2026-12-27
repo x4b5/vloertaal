@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { schaarhelft, schaarschroef, takBoven, takOnder } from './echt/tuin';
 import { akker } from './echt/slotronde';
 import { plantblad } from './echt/groei';
@@ -64,8 +65,8 @@ export default {
       <Move kind="drop" dy={-16}>{takOnder()}</Move>
       <Motion x={98} y={62} dir={0} spread={50} n={3} len={7} gap={4} />
       <g transform="translate(-8 2)">
-        <Move kind="turn" turn={25} at={[60, 60]}><g transform="translate(60 60) rotate(14) scale(1 -1) translate(-60 -60)">{schaarhelft()}</g></Move>
-        <Move kind="turn" turn={-25} at={[60, 60]}><g transform="rotate(-14 60 60)">{schaarhelft()}</g></Move>
+        <Strijkt zaag n={2} ms={1300} turn={25} at={[60, 60]}><g transform="translate(60 60) rotate(14) scale(1 -1) translate(-60 -60)">{schaarhelft()}</g></Strijkt>
+        <Strijkt zaag n={2} ms={1300} turn={-25} at={[60, 60]}><g transform="rotate(-14 60 60)">{schaarhelft()}</g></Strijkt>
         {schaarschroef()}
       </g>
     </g>

@@ -1,9 +1,9 @@
+import { Loopt } from '../loopt';
 import { bus } from '../echt/voertuigen';
 import { trein } from '../echt/trein';
 import type { JSX } from 'react';
-import { Figure } from '../bust';
 import { CurveArrow } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { PAL } from '../kit';
 
 export default {
   // "overstappen": to change (to another train or bus) — on the left a yellow train, on the right a red
@@ -18,13 +18,11 @@ export default {
       {/* The arrow from the train to the bus */}
       <CurveArrow from={[78, 24]} to={[100, 48]} bend={-9} color={PAL.sky} width={6} head={11} />
       {/* The traveller with her bag, walking to the right */}
-      <Move kind="slow" dx={-24} once>
-        <Figure who="jada" x={34} y={108} s={0.46} step={0.75} near={[[13.6, -59], [14.2, -46]]}>
-          <path d="M15 -46Q17 -51 20 -46" fill="none" stroke={PAL.orangeShade} strokeWidth="1.6" />
-          <path d="M11.4 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H11.4Q10 -31 10 -32.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.orange} />
-          <path d="M20 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H20Z" fill={PAL.orangeShade} />
-        </Figure>
-      </Move>
+      <Loopt n={4} who="jada" x={34} y={108} s={0.46} step={0.75} near={[[13.6, -59], [14.2, -46]]}>
+        <path d="M15 -46Q17 -51 20 -46" fill="none" stroke={PAL.orangeShade} strokeWidth="1.6" />
+        <path d="M11.4 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H11.4Q10 -31 10 -32.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.orange} />
+        <path d="M20 -46H23.6Q25 -46 25 -44.6V-32.4Q25 -31 23.6 -31H20Z" fill={PAL.orangeShade} />
+      </Loopt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

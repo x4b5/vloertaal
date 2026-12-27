@@ -44,10 +44,10 @@ export default {
   ),
 
   // "knikken": to nod — Bram, pleased, his head tipped forward a little; beside his chin a short
-  // arrow with a head at both ends, up and down. On the intro card the head nods once.
+  // arrow with a head at both ends, up and down. On the intro card the head nods.
   'w.knikken': () => (
     <g>
-      <Bust who="bram" x={52} y={122} scale={0.74} expr="pleased" tilt={6} />
+      <Bust who="bram" x={52} y={122} scale={0.74} expr="pleased" tilt={6} knik />
       <g strokeLinecap="round" strokeLinejoin="round">
         <path d="M96 38V82" stroke={PAL.sky} strokeWidth="6" />
         <path d="M86 46L96 33L106 46Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="3" />

@@ -1,6 +1,7 @@
 import { CurveArrow, Tick } from '../kitMeer';
 import { Hand, Motion, Move, PAL, SKIN } from '../kit';
 import { Bust } from '../bust';
+import { Film } from '../film';
 import { Auto } from './voertuigen';
 import { metselwerk } from './steen';
 import { blok, teken, type Teken } from './teken';
@@ -55,12 +56,20 @@ const gangdeur = teken('gangdeur', (p) => {
   });
   p.p('M296 304C300 298 308 298 312 302L352 308C360 310 360 324 352 324L306 320C298 320 294 312 296 304Z', p.lin(0, 298, 0, 324, [0, '#ffffff'], [0.5, '#a9b5bc'], [1, '#59656d']));
 });
+/** On the intro card the hand knocks three times on the door, and each knock sounds. */
 export const aankloppen = () => (
-  <g strokeLinejoin="round">
-    {gangdeur()}
-    <Bust who="jada" x={36} y={122} scale={0.78} expr="pleased" look="r" reach={[{ side: 'r', pose: 'rug', x: 71, y: 62, rotate: 62, scale: 0.66, elbow: [66, 96] }]} />
-    <Motion x={93} y={51} dir={0} spread={120} n={3} len={8} gap={4} color={PAL.orange} width={3.6} />
-  </g>
+  <Film ms={2600} draw={(t) => {
+    // The hand off the door (0..1): three short knocks, then it rests on the door
+    const los = t < 0.84 ? (1 + Math.cos((t / 0.84) * 6 * Math.PI)) / 2 : 0;
+    const klank = t > 0.92 ? 1 : 1 - Math.min(1, los * 2.2);
+    return (
+      <g strokeLinejoin="round">
+        {gangdeur()}
+        <Bust who="jada" x={36} y={122} scale={0.78} expr="pleased" look="r" reach={[{ side: 'r', pose: 'rug', x: 71 - 10 * los, y: 62 + 2 * los, rotate: 62 - 34 * los, scale: 0.66, elbow: [66 - 2 * los, 96] }]} />
+        <g opacity={klank}><Motion x={93} y={51} dir={0} spread={120} n={3} len={8} gap={4} color={PAL.orange} width={3.6} /></g>
+      </g>
+    );
+  }} />
 );
 
 /** The wall and the board from the side: one screw is in, the other goes in straight. */

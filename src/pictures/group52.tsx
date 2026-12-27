@@ -1,3 +1,7 @@
+import { r1 } from './kit';
+import { Strijkt } from './film';
+import { Doet } from './doet';
+import { Loopt } from './loopt';
 import { tafelvlak } from './echt/aantafel';
 import { liggendBoek } from './echt/eenendertigste';
 import { drukknop } from './echt/zesentwintigste';
@@ -18,7 +22,6 @@ import { peerAan, peerUit } from './echt/snijden';
 import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
-import { Pose } from './poses';
 import { Arrow, CurveArrow } from './kitMeer';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
 
@@ -124,12 +127,10 @@ export default {
   'w.brengen': () => (
     <g>
       <Ground cx={40} cy={105} rx={26} ry={3.5} />
-      <Move kind="from" dx={-26} once>
-        {/* Jada walks with the box in her arms (style B: the cast's whole figure) */}
-        <Figure who="jada" x={36} y={105} s={0.86} step={0.7} near={[[6, -59], [18, -54]]} far={[[12, -59], [22, -53]]}>
-          <Box x={2} y={-71} w={23} h={18} depth={7} />
-        </Figure>
-      </Move>
+      {/* Jada walks with the box in her arms (style B: the cast's whole figure) */}
+      <Loopt n={3} who="jada" x={36} y={105} s={0.86} step={0.7} near={[[6, -59], [18, -54]]} far={[[12, -59], [22, -53]]}>
+        <Box x={2} y={-71} w={23} h={18} depth={7} />
+      </Loopt>
       <ellipse cx="96" cy="100" rx="15" ry="4.6" fill="none" stroke={PAL.sky} strokeWidth="3.4" />
       <ellipse cx="96" cy="100" rx="6" ry="2" fill={PAL.sky} />
       <CurveArrow from={[70, 40]} to={[97, 88]} bend={16} color={PAL.sky} width={8} head={13} />
@@ -283,15 +284,22 @@ export default {
   // On the intro card he pushes the box to the right.
   'w.duwen': () => (
     <g>
-      <Move kind="slow" dx={-14}>
-        <Ground cx={62} cy={108} rx={54} ry={4} />
-        <Box x={69} y={42} w={36} h={65} depth={10} />
-        <Pose who="bram" x={36} y={65} s={0.94} lean={30} tilt={-6} expr="neutral" gaze={[1, 0]}
-          near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
-          hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]} />
-        <Hand pose="rand" x={66.4} y={48} rotate={4} scale={0.34} skin={SKIN.bram} />
-        <Hand pose="rand" x={65} y={53.6} rotate={4} scale={0.34} skin={SKIN.bram} />
-      </Move>
+      <Doet ms={2800} loopt={2} deel={1} momenten={[[0, {}]]}
+        who="bram" x={36} y={65} s={0.94} lean={30} tilt={-6} expr="neutral" gaze={[1, 0]}
+        near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
+        hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]}
+        erbij={(_, p) => (
+          <g transform={`translate(${r1(p.x - 36)} 0)`}>
+            <Ground cx={62} cy={108} rx={54} ry={4} />
+            <Box x={69} y={42} w={36} h={65} depth={10} />
+          </g>
+        )}
+      >
+        <g transform="scale(1.064) translate(-36 -65)">
+          <Hand pose="rand" x={66.4} y={48} rotate={4} scale={0.34} skin={SKIN.bram} />
+          <Hand pose="rand" x={65} y={53.6} rotate={4} scale={0.34} skin={SKIN.bram} />
+        </g>
+      </Doet>
       <Arrow from={[68, 16]} to={[112, 16]} color={PAL.sky} />
     </g>
   ),
@@ -300,11 +308,8 @@ export default {
   // On the intro card the hand pulls the cart in from the right.
   'w.trekken': () => (
     <g>
-      <Move kind="slow" dx={24}>
-        <g transform="translate(37 40) scale(.66)">{bolderkar()}</g>
-        <Figure who="amina" x={29} y={106} s={0.98} step={0.9} left expr="neutral" gaze={[1, 0]} near={[[-8, -50], [-18, -43]]} far={[[6, -54], [9, -42]]} />
-      </Move>
       <Arrow from={[92, 20]} to={[48, 20]} color={PAL.sky} />
+      <Loopt n={2} ms={1800} mee={<g transform="translate(37 40) scale(.66)">{bolderkar()}</g>} who="amina" x={29} y={106} s={0.98} step={0.9} left expr="neutral" gaze={[1, 0]} near={[[-8, -50], [-18, -43]]} far={[[6, -54], [9, -42]]} />
     </g>
   ),
 
@@ -359,14 +364,14 @@ export default {
       </Move>
       <path d="M84 68C86 62 94 66 99 63C106 64 104 70 108 73C106 79 98 75 94 79C88 80 90 73 84 68ZM98 86C102 82 109 84 110 89C107 95 100 95 97 91ZM80 92C84 87 90 91 94 94C94 100 86 99 82 98Z" fill="#8f7355" opacity=".85" />
       <path d="M90 70L96 68M101 89L105 88M85 94L89 95" stroke="#6d553d" strokeWidth="1.600" strokeLinecap="round" opacity=".7" />
-      <Move kind="from" dx={-30}>
+      <Strijkt n={3} ms={3400} dx={-30} op={[0, 0]}>
         <rect x="44" y="70" width="34" height="22" rx="5" fill={PAL.yellowShade} />
         <rect x="44" y="67" width="34" height="20" rx="4" fill={PAL.yellow} />
         <rect x="44" y="84" width="34" height="7" rx="3" fill={PAL.greenShade} />
         <path d="M48 81h.1M53 78h.1M58 82h.1M64 79h.1M69 82h.1M74 78h.1M50 74h.1M73 73h.1" stroke={PAL.yellowShade} strokeWidth="2" strokeLinecap="round" />
         {/* The flat hand on the sponge, seen from the side, palm down (5 December 2026, pose "side") */}
         <Hand pose="side" x={86} y={59} rotate={-100} scale={0.92} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
-      </Move>
+      </Strijkt>
       <Move kind="show">
         <Sparkle x={22} y={44} r={9} />
         <Sparkle x={28} y={81} r={6} color={PAL.sky} />

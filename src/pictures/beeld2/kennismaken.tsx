@@ -1,4 +1,4 @@
-import { ShakeHands } from '../samen';
+import { ShakeHands } from '../schudden';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import type { CharacterId } from '../../components/Characters';

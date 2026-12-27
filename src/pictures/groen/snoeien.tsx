@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { snoeistruik, snoeitak, takkenmes, takkenschaar } from '../echt/eenendertigste';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
@@ -25,7 +26,7 @@ export default {
       <Figure who="jada" x={97} y={108} s={0.98} step={0.35} left expr="neutral" gaze={[1, 0.4]} near={[[-1, -58.8], [12, -55.5]]} far={[[12, -58], [13.500, -63]]}>
         <g transform={`translate(${(97 - PX) / 0.98} ${(PY - 108) / 0.98}) scale(-1.02 1.02)`}>
           {takkenschaar()}
-          <Move kind="turn" turn={-24} at={[0, 0]}>{takkenmes()}</Move>
+          <Strijkt zaag n={2} ms={1300} turn={-24}>{takkenmes()}</Strijkt>
         </g>
         {/* The fingers of her far hand, round the upper handle */}
         <path d={VINGERS} stroke={diep(SKIN.jada[1])} strokeWidth="2.5" />

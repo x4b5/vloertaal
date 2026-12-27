@@ -9,7 +9,7 @@ import { Fingers } from '../samen';
 import { Bust } from '../bust';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, r1 } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade, r1, Move } from '../kit';
 import { HardHat } from '../kitMeer';
 
 const heart = (x: number, y: number, s: number) =>
@@ -133,12 +133,13 @@ export default {
   // "opsturen": to send in — a hand puts a big closed envelope into the slot of an orange postbox. Close
   // by, with the hand: not "de post" (letters at the postbox), "de brievenbus" (the green one at home)
   // or "versturen" (an e-mail). No form or tick boxes on the envelope: with those it read as voting.
+  // On the intro card the hand puts the envelope into the slot.
   'w.opsturen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {postbusOranje()}
-      <g transform="translate(54 48) rotate(-5) scale(.95)">{envelop()}</g>
+      <Move kind="from" dx={3} dy={-24} once><g transform="translate(54 48) rotate(-5) scale(.95)">{envelop()}</g></Move>
       {busLip()}
-      <Hand pose="pinch" x={105} y={9} rotate={-134} mirror scale={0.86} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} />
+      <Move kind="from" dx={3} dy={-24} once><Hand pose="pinch" x={105} y={9} rotate={-134} mirror scale={0.86} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} arm={24} /></Move>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

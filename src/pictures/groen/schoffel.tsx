@@ -1,6 +1,6 @@
+import { Strijkt } from '../film';
 import { kiemplant, schoffel, schoffelaarde } from '../echt/vijfentwintigste';
 import type { JSX } from 'react';
-import { Move } from '../kit';
 
 export default {
   // "de schoffel": the hoe — a long wooden handle down to a flat steel blade that lies on the soil and
@@ -10,9 +10,9 @@ export default {
     <g strokeLinejoin="round">
       {kiemplant()}
       {schoffelaarde()}
-      <Move kind="from" dx={24} dy={-4}>
+      <Strijkt dx={24} dy={-4} n={3} ms={3200} op={[0, -7]}>
         {schoffel()}
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

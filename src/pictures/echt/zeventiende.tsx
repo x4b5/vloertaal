@@ -191,6 +191,9 @@ export const laadruimteScheef = teken('laadruimte-scheef', (p) => {
   p.p('M118 354L148 322H232L210 354Z', '#ffd84a', { o: 0.5 }).l('M118 354L148 322H232L210 354ZM118 354V190M210 354V190M118 190H210', '#e8782a', 5, { dash: '13 10', cap: 'butt' });
   // The marks it left on the floor and the load itself, crooked, against the wall
   for (const y of [340, 356]) p.l(`M222 ${y}C250 ${y - 2} 280 ${y + 3} 312 ${y}`, '#3a2411', 5, { o: 0.4 });
+});
+/** The load of that trailer by itself: it slides ("verschuiven"). */
+export const ladingScheef = teken('lading-scheef', (p) => {
   p.e(352, 372, 88, 13, '#000000', { o: 0.4 });
   const d = (x: number, y: number, l: number, h: number, q: number, kl: string) => p.g(`translate(${x} ${y}) rotate(${q})`, () => { p.p(`M0 ${-h}L-16 ${-h - 15}H${l - 20}L${l} ${-h}Z`, tint(kl, 0.36)).p(`M0 0V${-h}L-16 ${-h - 15}V-15Z`, tint(kl, -0.34)).p(blok(0, -h, l, h), p.lin(0, -h, l, 0, [0, tint(kl, 0.16)], [1, tint(kl, -0.12)])).p(blok(l / 2 - 8, -h, 16, h * 0.28), '#efe0c2', { o: 0.9 }).p(blok(8, -22, 24, 12), '#ffffff', { o: 0.85 }); });
   d(302, 382, 108, 80, 3, '#cf9a5c'); d(312, 300, 96, 72, 8, '#c48f52'); d(330, 230, 80, 60, 15, '#d8a76a');

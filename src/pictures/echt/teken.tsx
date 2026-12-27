@@ -142,6 +142,10 @@ export class Teken {
     this.vlak = was;
     return this;
   }
+  /** The plane it draws on now. */
+  get plek(): Plane {
+    return this.vlak ?? ((x, y) => [x, y]);
+  }
   /** The path as it comes on the card. */
   private d(d: string, t?: string): string {
     const m = this.vlak;

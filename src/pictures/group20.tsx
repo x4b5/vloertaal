@@ -166,6 +166,7 @@ export default {
   ),
 
   // "optellen": to add up — two apples plus one apple, an arrow down, and the three together.
+  // On the intro card the two and the one come down together: three.
   'w.optellen': () => (
     <g>
       <Apple cx={20} cy={30} r={9.5} />
@@ -174,9 +175,9 @@ export default {
       <Apple cx={91} cy={30} r={9.5} />
       <Arrow from={[60, 50]} to={[60, 70]} color={PAL.orange} width={7} head={11} />
       <Ground cx={60} cy={104} rx={40} ry={4} />
-      <Apple cx={36} cy={90} r={12} />
-      <Apple cx={60} cy={90} r={12} />
-      <Apple cx={84} cy={90} r={12} />
+      <Move kind="from" dx={-16} dy={-60} once><Apple cx={36} cy={90} r={12} /></Move>
+      <Move kind="from" dx={-19} dy={-60} once><Apple cx={60} cy={90} r={12} /></Move>
+      <Move kind="from" dx={7} dy={-60} once><Apple cx={84} cy={90} r={12} /></Move>
     </g>
   ),
 

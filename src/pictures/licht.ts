@@ -97,6 +97,10 @@ export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   if (!g || g.dataset.licht) return;
   g.dataset.licht = '1';
   meer?.(g, slab);
+  lightNew(g);
+}
+/** Light on the shapes that have none yet: a whole drawing, or a part a film (./film.tsx) draws later. */
+export function lightNew(g: SVGGElement): void {
   // A line round a shape in the shape's own colour only makes it rounder: it gets the same light.
   for (const el of g.querySelectorAll('[stroke]')) {
     const line = plain(el, 'stroke');

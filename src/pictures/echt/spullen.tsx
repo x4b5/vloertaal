@@ -1,4 +1,4 @@
-import { Motion, Move, PAL } from '../kit';
+import { Motion, Move } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** Things from the house and the shed in "Echt licht". */
@@ -8,7 +8,7 @@ const hout = (p: Teken, x1: number, y1: number, x2: number, y2: number, c = '#c9
 const staal = (p: Teken, x1: number, y1: number, x2: number, y2: number) =>
   p.lin(x1, y1, x2, y2, [0, '#6d7981'], [0.2, '#eef2f4'], [0.45, '#aab4bb'], [0.8, '#5f6b73'], [1, '#8b979f']);
 
-const plank = teken('hamerplank', (p) => {
+export const plank = teken('hamerplank', (p) => {
   p.grond(240, 424, 214, 20, 0.45);
   p.p('M40 352L84 326H452L432 352Z', hout(p, 40, 320, 440, 352, '#ddae74')).p('M432 352L452 326V384L432 416Z', '#7d5024');
   p.p('M40 352H432V416H40Z', hout(p, 0, 352, 0, 416));
@@ -17,7 +17,7 @@ const plank = teken('hamerplank', (p) => {
   p.e(134, 342, 17, 5, '#4a2c10', { o: 0.5 });
   p.p('M127 290H141V341Q134 345 127 341Z', staal(p, 127, 0, 141, 0)).e(134, 290, 21, 7, '#7d8a92').e(134, 286, 21, 7, '#dfe6ea');
 });
-const hamerArt = teken('hamer', (p) => {
+export const hamerArt = teken('hamer', (p) => {
   // The handle: ash wood, a black rubber grip at the end
   p.p('M150 190L300 206L452 208Q466 212 466 232Q466 252 450 256L300 250L150 232Z', hout(p, 0, 190, 0, 254));
   p.l('M168 204C220 212 270 212 306 218M170 222C214 226 262 232 300 234', '#8a5a28', 2.2, { o: 0.5 });
@@ -31,18 +31,6 @@ const hamerArt = teken('hamer', (p) => {
   p.p('M106 242H164L160 262H110Z', staal(p, 106, 0, 164, 0)).p('M106 242H164V247H106Z', '#4c575e', { o: 0.7 });
   p.p('M96 262Q134 254 172 262V276Q134 290 96 276Z', staal(p, 96, 0, 172, 0)).e(134, 277, 38, 8, '#4c575e').e(134, 275, 38, 7, '#8b979f');
 });
-export const hamer = () => (
-  <g>
-    {plank()}
-    <Move kind="show">
-      <path d="M17 61L10 57M16 71L8 72M18 80L12 85" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />
-    </Move>
-    <Move kind="turn" turn={40} at={[112, 58]}>
-      <g transform="translate(0 1)">{hamerArt()}</g>
-    </Move>
-  </g>
-);
-
 export const kwast = teken('kwast', (p) => {
   p.grond(250, 414, 190, 22, 0.35);
   p.g('rotate(-32 240 240)', () => {

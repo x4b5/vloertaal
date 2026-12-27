@@ -1,6 +1,7 @@
+import { Strijkt } from '../film';
 import { druif } from '../echt/bijplekken';
 import type { JSX } from 'react';
-import { Motion, Hand, Move, PAL, SKIN } from '../kit';
+import { Motion, Hand, PAL, SKIN } from '../kit';
 import { ChildBust } from '../child';
 
 export default {
@@ -20,9 +21,9 @@ export default {
       {druif()}
       <Motion x={78} y={83} dir={18} spread={64} n={3} len={6} gap={7} width={2.4} color={PAL.line} />
       {/* The adult's flat hand, patting the back (hands of 5 December 2026, pose "side") */}
-      <Move kind="fast" dx={-22}>
+      <Strijkt zaag n={3} ms={2200} dx={-15} dy={3}>
         <Hand pose="side" x={25} y={108} rotate={34} scale={0.66} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

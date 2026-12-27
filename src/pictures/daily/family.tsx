@@ -10,9 +10,11 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
 import { CurveArrow } from '../kitMeer';
-import { Ground, PAL, SKIN, r1 } from '../kit';
+import { Ground, PAL, SKIN, r1, type Pt } from '../kit';
 import { Bubble } from '../kitMeer';
-import { Pose } from '../poses';
+import { Film } from '../film';
+import { gewricht, pose, zacht } from '../gang';
+import { Pose, type PoseLimb } from '../poses';
 import { Grandma, House } from './parts';
 
 type Kid = { hair: ChildHair; tone: HairTone; lash?: boolean; shirt: [string, string]; skin?: [string, string] };
@@ -112,12 +114,30 @@ export default {
   ),
 
   // "voetballen": to play football — Bram in full stride kicks the ball away over the grass.
+  // On the intro card he takes two steps, swings his leg back and kicks; the ball rolls off.
   'w.voetballen': () => (
-    <g strokeLinecap="round">
-      {veld()}
-      <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={44} y={63} s={1} lean={-9} near={[[14, 14], [29, 27]]} far={[[-3, 20], [-9, 38]]} nearFoot={-12} farFoot={8} nearArm={[[19, -17], [28, -27]]} farArm={[[-17, -14], [-25, -5]]} expr="joy" />
-      <Ball x={90} y={93} r={7.6} />
-    </g>
+    <Film ms={2600} draw={(t) => {
+      const p = pose(t,
+        [0, { x: -10, y: 60, lean: 6, near: [16, 40.5], far: [-12, 37], voet: [-4, 26], na: [[16, -14], [24, -6]], fa: [[-17, -14], [-22, -4]] }],
+        [0.18, { x: 6, y: 58.6, lean: 7, near: [1, 42], far: [2, 34], voet: [0, 18], na: [[13, -14], [15, -3]], fa: [[-14, -14], [-14, -2]] }],
+        [0.36, { x: 22, y: 60.4, lean: 5, near: [-15, 37], far: [13, 40], voet: [26, -6], na: [[10, -14], [6, -3]], fa: [[-15, -15], [-13, -4]] }],
+        [0.54, { x: 38, y: 63, lean: -4, near: [-27, 24], far: [-3, 38], voet: [48, 0], na: [[20, -20], [30, -24]], fa: [[-18, -18], [-28, -15]] }],
+        [0.7, { x: 43, y: 63.4, lean: -7, near: [14, 37], far: [-8, 37.6], voet: [0, 4], na: [[19, -16], [28, -20]], fa: [[-17, -15], [-26, -10]] }],
+        [0.8, { x: 44, y: 62.4, lean: -13, near: [32, 20], far: [-9, 38.6], voet: [-18, 10], na: [[19, -19], [27, -31]], fa: [[-17, -13], [-24, -2]] }],
+        [1, { x: 44, y: 63, lean: -9, near: [29, 27], far: [-9, 38], voet: [-12, 8], na: [[19, -17], [28, -27]], fa: [[-17, -14], [-25, -5]] }],
+      );
+      const [dicht, ver] = [p.near, p.far] as Pt[];
+      const rol = 20 * (1 - zacht(t, 0.68, 1));
+      return (
+        <g strokeLinecap="round">
+          {veld()}
+          <Pose who="bram" bare clothes={[PAL.red, PAL.redShade, PAL.red, PAL.redShade, PAL.navyLight, PAL.navy]} x={p.x} y={p.y} s={1} lean={p.lean}
+            near={[gewricht([2, 0], dicht, 18.6, 20), dicht]} far={[gewricht([-2, 0], ver, 20.2, 19), ver]} nearFoot={p.voet[0]} farFoot={p.voet[1]}
+            nearArm={p.na as PoseLimb} farArm={p.fa as PoseLimb} expr="joy" />
+          <g transform={`rotate(${-rol * 8} ${90 - rol * 0.45} 93)`}><Ball x={90 - rol * 0.45} y={93} r={7.6} /></g>
+        </g>
+      );
+    }} />
   ),
 
   // "de leeftijd": the age (memory picture) — the same person as a toddler, as a schoolgirl and as a

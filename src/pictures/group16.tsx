@@ -1,3 +1,5 @@
+import { Film } from './film';
+import { zacht } from './gang';
 import { MuntStapel } from './echt/vast';
 import { geschenk, muntklok } from './echt/dertigste';
 import { kroon } from './echt/achtentwintigste';
@@ -11,7 +13,7 @@ import { deurInHuis } from './echt/plekken';
 import { Huis } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
 import { Onderarm } from './onderarm';
@@ -66,11 +68,17 @@ export default {
   'w.handje': () => (
     <g>
       <Ground cx={64} cy={105} rx={46} ry={4} />
-      <Move kind="from" dy={16} once>
-        <Box x={41.5} y={41} w={34} h={22} depth={10} />
-      </Move>
-      <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7, -55], [11, -46]]} far={[[12, -55], [15, -46.5]]} />
-      <Figure who="jada" x={96} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8, -56], [14, -47]]} far={[[12, -57], [16.5, -48.5]]} />
+      <Film ms={2400} draw={(t) => {
+        // The hands go up together, the box on them
+        const d = 9 * (1 - zacht(t, 0.2, 0.9));
+        return (
+          <>
+            <g transform={`translate(0 ${r1(d)})`}><Box x={41.5} y={41} w={34} h={22} depth={10} /></g>
+            <Figure who="bram" x={32} y={104} s={0.94} step={0.2} expr="neutral" near={[[7 + d * 0.1, -55 + d * 0.3], [11, -46 + d * 1.06]]} far={[[12, -55 + d * 0.3], [15, -46.5 + d * 1.06]]} />
+            <Figure who="jada" x={96} y={104} s={0.88} step={0.2} left expr="pleased" near={[[8 + d * 0.1, -56 + d * 0.3], [14, -47 + d * 1.13]]} far={[[12, -57 + d * 0.3], [16.5, -48.5 + d * 1.13]]} />
+          </>
+        );
+      }} />
       <Arrow from={[60, 32]} to={[60, 6]} color={PAL.sky} width={6} head={10} />
     </g>
   ),

@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { Move } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
 
@@ -194,7 +195,7 @@ const schaaf = teken('handschaaf', (p) => {
 const plankje = teken('schaafplank', (p) => {
   p.p('M10 388H470V430H10Z', p.lin(0, 388, 0, 430, [0, '#dba96c'], [0.3, '#c08a4c'], [1, '#7d5024'])).p('M10 380H470V390H10Z', '#f0cf9c').l('M24 402C120 396 210 410 320 402S430 400 462 404M24 416C140 422 260 412 462 418', '#7d5024', 2.4, { o: 0.55 });
 });
-export const handschaaf = () => (<g>{plankje()}<Move kind="from" dx={-24}>{schaaf()}</Move></g>);
+export const handschaaf = () => (<g>{plankje()}<Strijkt dx={-24} n={2} ms={2900} op={[0, -6]}>{schaaf()}</Strijkt></g>);
 
 /** A hexagon bolt lying aslant: the head with its chamfer and grade marks, a bare shank, rolled thread. */
 export const bout = teken('bout', (p) => {

@@ -1,6 +1,7 @@
+import { Strijkt } from '../film';
 import { tak, handzaag } from '../echt/werkspul';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "de snoeizaag": the pruning saw — a curved steel saw blade with big teeth and an orange pistol grip,
@@ -9,10 +10,10 @@ export default {
   'w.snoeizaag': () => (
     <g>
       {tak()}
-      <Move kind="from" dx={24} dy={-4}>
+      <Strijkt dx={24} dy={-4} n={4} ms={3000} zaag>
         {handzaag()}
         <Hand pose="grip" x={110.6} y={68.6} rotate={-115} scale={0.85} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={60} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

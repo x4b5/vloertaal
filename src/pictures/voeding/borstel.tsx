@@ -1,6 +1,6 @@
+import { Strijkt } from '../film';
 import { borstel } from '../echt/werkplaats';
 import type { JSX } from 'react';
-import { Move } from '../kit';
 
 export default {
   // "de borstel": the brush — a blue scrubbing brush with stiff white bristles and a long blue handle,
@@ -8,9 +8,9 @@ export default {
   // On the intro card the brush scrubs to and fro (three rounds: the tool at work).
   'w.borstel': () => (
     <g>
-      <Move kind="from" dx={-24}>
+      <Strijkt dx={-24} n={4} ms={3000} zaag>
         {borstel()}
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

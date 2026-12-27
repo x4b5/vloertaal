@@ -1,3 +1,5 @@
+import { Film } from '../film';
+import { loop } from '../gang';
 import { theeglas } from '../echt/tweeentwintigste';
 import { jaarpijl, jaarring } from '../echt/zeventiende';
 import { Auto } from '../echt/voertuigen';
@@ -25,7 +27,7 @@ import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
 import { Coin, House } from '../daily/parts';
 import { CalPage } from '../kitMeer';
-import { Hand, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN, Move } from '../kit';
 import { dorpFietser } from './cyclist';
 import { herfst, lente, winter, zomer } from '../echt/achttiende';
 import { Kruin } from '../echt/groen';
@@ -93,12 +95,15 @@ export default {
   ),
 
   // "kopen" (memory picture): money on the counter, the apple comes back.
+  // On the intro card the hand gives the money.
   'w.kopen': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Blad x0={4} x1={116} y={84} />
       <g transform="translate(-3 -4)">{appelkist()}</g>
+      <Move kind="from" dx={-24} once>
       <Hand pose="pinch" x={18} y={70} rotate={64} scale={0.8} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
       <Coin x={52} y={56} r={13} />
+      </Move>
       <path d="M40 20H76M68 12L77 20L68 28" fill="none" stroke={PAL.sky} strokeWidth="6" />
     </g>
   ),
@@ -125,6 +130,7 @@ export default {
     </g>
   ),
   // "fietsen": someone rides a bike.
+  // On the intro card she rides in.
   'w.fietsen': dorpFietser,
 
   // "koken": a pan on the fire, someone stirs.
@@ -170,11 +176,12 @@ export default {
   // "de tuin": the garden behind the house: grass, flowers, a tree and a fence.
   'w.tuin': tuin,
   // "wandelen": someone walks on a path in the green.
+  // On the intro card he walks in.
   'w.wandelen': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
+    <Film ms={2600} draw={(t) => <g strokeLinejoin="round" strokeLinecap="round">
       {wandelpad()}
       <g transform="translate(-27 -19) scale(1.24)"><path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} /></g>
-      <Figure who="henk" x={38} y={104} s={0.8} step={0.95} />
-    </g>
+      <Figure who="henk" y={104} s={0.8} step={0.95} {...loop(t, { x: 38, s: 0.8, step: 0.95, n: 4 })} />
+    </g>} />
   ),
 } as Record<string, () => JSX.Element>;

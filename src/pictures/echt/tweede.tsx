@@ -46,13 +46,17 @@ export const pompwiel = teken('pompwiel', (p) => {
   }
   p.e(x, y, 17, 17, '#59656d').e(x - 2, y - 2, 13, 13, p.rad(x - 6, y - 6, 18, 18, [0, '#ffffff'], [1, '#77858d'])).e(x, y, 5, 5, '#2b343a');
 });
+/** The pump's handle on its rod: it goes up and down, so it is on its own, behind the barrel. */
+export const pompgreep = teken('pompgreep', (p) => {
+  p.p('M60 84H76V260H60Z', p.buis('#c3ccd2', 60, 0, 76, 0));
+  p.p(blok(6, 56, 124, 32, 16), p.lin(0, 56, 0, 88, [0, '#6b777f'], [0.35, '#2b343a'], [1, '#0d1012'])).p(blok(52, 54, 32, 36, 6), '#59656d');
+});
 export const pomp = teken('voetpomp', (p) => {
   // The hose goes over the tyre to the valve inside the rim
   const s = 'M112 396C160 440 178 380 176 340C174 316 190 318 214 330';
   p.l(s, '#14181b', 14).l(s, '#6b777f', 4, { t: 'translate(-2 -2)', o: 0.8 });
   p.l('M205 333L236 316', '#c39a3c', 8).p('M196 322L216 312L228 334L208 344Z', '#2b343a').l('M206 320L198 304', '#c4332a', 7);
-  p.p('M60 84H76V170H60Z', p.buis('#c3ccd2', 60, 0, 76, 0)).p('M42 162H94V392H42Z', p.buis('#c4332a', 42, 0, 94, 0)).p('M40 156H96V174Q68 184 40 174Z', p.buis('#39434a', 40, 0, 96, 0)).l('M54 184V312', '#ffffff', 4, { o: 0.5 });
-  p.p(blok(6, 56, 124, 32, 16), p.lin(0, 56, 0, 88, [0, '#6b777f'], [0.35, '#2b343a'], [1, '#0d1012'])).p(blok(52, 54, 32, 36, 6), '#59656d');
+  p.p('M42 162H94V392H42Z', p.buis('#c4332a', 42, 0, 94, 0)).p('M40 156H96V174Q68 184 40 174Z', p.buis('#39434a', 40, 0, 96, 0)).l('M54 184V312', '#ffffff', 4, { o: 0.5 });
   p.p('M6 396Q6 384 20 384H122Q136 384 136 396V412Q136 420 126 420H16Q6 420 6 410Z', p.lin(0, 384, 0, 418, [0, '#6b777f'], [0.4, '#39434a'], [1, '#14181b']));
   p.e(68, 350, 30, 30, '#2b343a').e(68, 350, 23, 23, '#fdfdfb').l('M68 350L82 336', '#d5382c', 5).e(68, 350, 4, 4, '#1b2125');
 });
