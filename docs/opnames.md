@@ -76,6 +76,19 @@ gesprekje, chat en losse tegels). `check` schatte 2.336, werkelijk 1.072 (46%). 
 19.354, daarna 18.282. Per Nederlandse stem ontbreekt nu alleen nog `t.ze` (Simon en Iris),
 plus de `be.`-clips die we daar niet opnemen.
 
+**27 december 2026:** alle ontbrekende woorden, tegels en zinnen (`w.`, `t.`, `s.`) in twee stemmen,
+Thijmen en Sandrine (elk 581 clips), en hun regels van Het verhaal (`v.`), en die van Simon. Het tegoed (8.463)
+was te klein voor vier stemmen. Mist Simon of Iris een regel, dan speelt de app Thijmen of Sandrine
+(`clipFor` in `src/lib/audio.ts`), dus de telefoonstem is voor deze regels niet meer nodig.
+Werkelijk ±49% van de schatting. **Nog open:**
+
+- de gesprekken (`c.`): ±4.200 tekens per stem, ±2.050 credits; begin met `voices=thijmen,ariel` en `clips=^c\.`;
+- de regels van Jada in Het verhaal (`voices=noa`, `clips=^v\.`): 19 clips, ±300 credits;
+- dezelfde woorden, tegels en zinnen in Simon en Iris: ±3.900 credits per stem (niet dringend).
+
+Let op bij werkwoorden voor een geluid: "hoesten." los werd een kuch en "lachen." een lach. Zulke
+woorden staan in `RECORD_CUT` (`src/lib/sayAs.ts`) en worden uit een zin geknipt.
+
 **Vlaamse stemmen** (alleen voor wie in België werkt; zie `src/lib/voices.ts`). Wat een Vlaamse
 stem nog niet heeft, speelt eerst een andere Vlaamse stem van hetzelfde geslacht (zo spreekt
 Philip voorlopig ook voor Henk, en Evie voor Jada), en anders de Nederlandse stem van hetzelfde personage.
