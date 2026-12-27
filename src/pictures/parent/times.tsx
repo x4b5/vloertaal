@@ -1,11 +1,10 @@
 import { Armen, KindArmen, KindPlaats, Plaats, Romp } from '../echt/tafelmens';
-import { leuningLeer, tafelvlak } from '../echt/aantafel';
+import { leuningLeer, mokWit, tafelvlak } from '../echt/aantafel';
 import { dichteSchool } from '../echt/straat';
 import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
 import { openHuis } from '../echt/gebouwen';
 import { School } from '../echt/loods';
-import { Blad, Voorkant } from '../zitten';
 import type { JSX } from 'react';
 import { Ground, PAL, SKIN, r1 } from '../kit';
 import { Clock } from '../kitMeer';
@@ -93,14 +92,20 @@ export default {
       {/* The house, open at the front */}
       {openHuis()}
       {/* Jada and two toddlers at the table */}
-      <Bust who="jada" x={60} y={96} scale={0.48} expr="pleased" bold />
-      <ChildBust x={30} y={96} scale={0.36} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} expr="joy" bold />
-      <ChildBust x={90} y={96} scale={0.36} age="toddler" skin={SKIN.amina} hair="short" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
-      {/* The kitchen table */}
-      <Blad x0={14} x1={106} y={91} h={3.6} />
-      <Voorkant x0={18} x1={102} y={97} floor={106} />
-      <rect x="52" y="84" width="8" height="7" rx="1" fill={PAL.white} />
-      <rect x="57" y="84" width="3" height="7" fill={PAL.paperShade} />
+      <KindPlaats x={36} k={0.38} y={84} kleur={PAL.purple}>
+        <ChildBust x={36} y={84} scale={0.38} skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.purple, PAL.purpleShade]} expr="joy" bold />
+      </KindPlaats>
+      <KindPlaats x={84} k={0.38} y={84} kleur={PAL.sky}>
+        <ChildBust x={84} y={84} scale={0.38} skin={SKIN.amina} hair="short" tone="dark" shirt={[PAL.sky, PAL.skyShade]} expr="pleased" bold />
+      </KindPlaats>
+      <Romp who="jada" x={60} y={82} scale={0.42} />
+      <Bust who="jada" x={60} y={82} scale={0.42} expr="pleased" bold />
+      <g transform="translate(18.600 23.500) scale(.69)">
+        {tafelvlak()}
+        <KindArmen x={25.200} k={0.55} y={87.700} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} />
+        <KindArmen x={94.800} k={0.55} y={87.700} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
+        <Armen who="jada" x={60} k={0.61} y={84.800} mok={mokWit()} />
+      </g>
     </g>
   ),
 

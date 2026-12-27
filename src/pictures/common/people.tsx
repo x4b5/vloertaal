@@ -1,3 +1,5 @@
+import { Armen, Plaats, Rusthand, Tafelarm } from '../echt/tafelmens';
+import { mokBlauw, mokOranje, tafelvlak } from '../echt/aantafel';
 import { heg } from '../echt/figspul4';
 import { dodePlant } from '../echt/voedsel';
 import { overhemd } from '../echt/textiel';
@@ -23,15 +25,6 @@ import { jurk } from '../echt/spullen';
 /** A face cut out large on a round card, for the parts of the head: the yellow ring says which one. */
 const Ring = ({ x, y, r }: { x: number; y: number; r: number }) => (
   <circle cx={x} cy={y} r={r} fill="none" stroke={PAL.yellow} strokeWidth="4.6" />
-);
-
-/** A plate, seen from above at a slant. */
-const Plate = ({ x, y, rx }: { x: number; y: number; rx: number }) => (
-  <g>
-    <ellipse cx={x} cy={y + 2.4} rx={rx} ry={rx * 0.34} fill={PAL.line} />
-    <ellipse cx={x} cy={y} rx={rx} ry={rx * 0.34} fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" />
-    <ellipse cx={x} cy={y} rx={rx * 0.68} ry={rx * 0.21} fill={PAL.paperShade} />
-  </g>
 );
 
 /** The pair of legs from the hips down, in shorts and shoes, seen from the front. */
@@ -67,20 +60,16 @@ export default {
   'w.vrouw': () => <Bust who="jada" x={60} y={118} scale={0.84} expr="pleased" bold />,
   // "de vriendin" (memory picture): two friends side by side, a heart between them.
   'w.vriendin': () => (
-    <g>
-      <Bust who="jada" x={35} y={114} scale={0.66} expr="joy" bold />
-      <Bust who="amina" x={85} y={114} scale={0.66} expr="joy" flip bold />
-      <g transform="translate(0 7)">
-        <rect x="8" y="98" width="104" height="13" rx="2" fill={PAL.wood} />
-        <rect x="8" y="106" width="104" height="5" rx="1" fill={PAL.woodShade} />
-        {[46, 74].map((cx, i) => (
-          <g key={cx} transform={`translate(${cx} 99) scale(.68) translate(${-cx} -99)`}>
-            <path d={`M${cx - 8} 82H${cx + 8}L${cx + 6} 99H${cx - 6}Z`} fill={i ? PAL.orange : PAL.sky} />
-            <path d={`M${cx + 7.4} 86Q${cx + 13.6} 86 ${cx + 12.6} 90.6Q${cx + 11.6} 95 ${cx + 6.6} 94`} fill="none" stroke={i ? PAL.orange : PAL.sky} strokeWidth="2.6" />
-            <ellipse cx={cx} cy="82" rx="8" ry="2.2" fill={PAL.brown} />
-          </g>
-        ))}
-      </g>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={31}>
+        <Bust who="jada" x={31} y={84} scale={0.56} expr="joy" bold tilt={4} />
+      </Plaats>
+      <Plaats who="amina" x={89}>
+        <Bust who="amina" x={89} y={84} scale={0.56} expr="joy" flip bold tilt={-4} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="jada" x={31} mok={mokBlauw()} />
+      <Armen who="amina" x={89} mok={mokOranje()} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
   // "de buurman": the man next door, waving over the hedge in front of his house.
@@ -125,12 +114,25 @@ export default {
   // "de honger" (memory picture): an empty plate, and someone who thinks of bread.
   'w.honger': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bubble x={56} y={8} w={56} h={38} naar={[51.8, 58.3, 66]}>
-        <path d="M66 36V25Q62 16 74 16H94Q106 16 102 25V36Z" fill={PAL.card} /><path d="M70 33V25Q68 20 76 20H92Q100 20 98 25V33Z" fill={PAL.tape} />
+      <Plaats who="jada" x={42} y={82} k={0.62}>
+        <Bust who="jada" x={42} y={82} scale={0.62} emotion="worried" gaze={[0.2, 1]} bold />
+      </Plaats>
+      <Bubble x={70} y={1} w={46} h={34} naar={[62, 46, 78]}>
+        <g transform="translate(0 -5)">
+        <path d="M80 34V25Q76.500 16.500 87 16.500H100Q110 16.500 106.500 25V34Z" fill={PAL.card} /><path d="M83.500 31V24.500Q81.500 20 88 20H98.500Q105 20 103 24.500V31Z" fill={PAL.tape} />
+        </g>
       </Bubble>
-      <Bust who="jada" x={40} y={96} scale={0.62} emotion="worried" bold />
-      <path d="M6 92H114V104H6Z" fill={PAL.wood} /><path d="M6 100H114V106H6Z" fill={PAL.woodShade} />
-      <Plate x={76} y={92} rx={17} />
+      {tafelvlak()}
+      {/* Her plate is empty; the fork lies beside it */}
+      <ellipse cx="43.500" cy="106" rx="17" ry="6.400" fill={PAL.brown} opacity=".28" />
+      <ellipse cx="42.500" cy="105" rx="16.500" ry="6.200" fill={PAL.mist} />
+      <ellipse cx="42.500" cy="104.200" rx="16.500" ry="6.200" fill={PAL.white} />
+      <ellipse cx="42.500" cy="104.500" rx="11" ry="3.800" fill={PAL.paperShade} />
+      <path d="M77 111L74 100M72 98L73.500 101.500L76 100.500L75.800 97M74 97.500L74.800 101" fill="none" stroke={PAL.steelDark} strokeWidth="1.300" />
+      <Rusthand x={21.500} y={100} s={0.36} rotate={38} skin={SKIN.jada} />
+      <Tafelarm who="jada" x={42} y={82} scale={0.62} side="l" elbow={[20, 91]} to={[21.800, 99.500]} />
+      <Rusthand x={63.500} y={100} s={0.36} rotate={-38} mirror skin={SKIN.jada} />
+      <Tafelarm who="jada" x={42} y={82} scale={0.62} side="r" elbow={[64, 91]} to={[63.200, 99.500]} />
     </g>
   ),
   // "lachen": two colleagues laugh together.

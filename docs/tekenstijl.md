@@ -146,7 +146,7 @@ complex wordt", "niets mag zweven", "vooral de poppetjes, vooral de handen". Che
 
 - **The strict round of the evening** (25 December 2026). A flat thing (paper, card, phone, clipboard) is held at its lower edge
   with the pose `vel`: the thumb in front, the fingers behind. A hand on somebody's far shoulder is `Fingers`, small, at the
-  outer edge of the upper arm. An arm that leans on a table is one whole sleeve (`Leunmouw`). Cloth, fur, gauze and paint
+  outer edge of the upper arm. An arm that leans on a table is `Tafelarm`, both arms are `Armen` (`echt/tafelmens.tsx`). Cloth, fur, gauze and paint
   flakes are never a row of the same shape: folds, uneven edges, hairs close to the colour below them (`echt/streng.tsx`).
 - **Shoulders and arms** (25 December 2026). Jada and Amina have narrower, sloping shoulders, a waist and thinner arms
   (`bouwVan` in `leven/lijf.tsx`, `breedte` in `bustBody.tsx`). The shoulder line runs on over the sleeve in one curve
@@ -1063,3 +1063,15 @@ meanings).
 - Shoulders and hands at the table (27 December 2026, the owner: "schouders kloppen niet en handen met handen kloppen ook niet", "ze zitten te laag ten opzichte van de tafel"): use `Plaats` and `Armen` of `src/pictures/echt/tafelmens.tsx`. The table comes at the elbows, never at the chest. The sleeve runs on from the shoulder line and the upper arm hangs beside the body. A hand goes on in the line of its forearm, without a kink at the wrist. Jada's arms are bare below her T-shirt.
 - The table is as wide as the people behind it: no body may show beside or under its top.
 - A hand at your own face, or on what you point at with your back to us, shows its back: pose `rug` or `press`, not `fist` or `point`.
+
+## The higher bar (27 December 2026)
+
+The owner: "leg de lat nog iets hoger". A picture is good when all of this holds at 220 px:
+
+- **Nobody is half a person.** Who is at a table shows both arms and hands on it (`Plaats`, `Armen`, a child `KindPlaats`,
+  `KindArmen`); a table is `tafelvlak`, seen a little from above, never a flat front that hides the body.
+- **A hand does something**: it holds, points, rests or carries, and its forearm runs to somebody or out of the picture.
+- **Everything has depth**: a road, a wall, a cupboard or a car is seen from a corner, not straight from the front.
+- **No plain shapes for real things**: no bare circle, bar or row of dashes where the thing itself can be drawn.
+- **One moment, one idea**: at most two signs (arrow, tick, stripes) beside the thing itself.
+- **It looks like the thing the learner meets** at work, in the shop or in the street.

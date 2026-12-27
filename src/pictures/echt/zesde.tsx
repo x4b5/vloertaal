@@ -1,3 +1,6 @@
+import { Plaats, Rusthand, Tafelarm } from './tafelmens';
+import { tafelvlak } from './aantafel';
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Hand, Motion, Move, PAL, SKIN, limb } from '../kit';
@@ -26,21 +29,20 @@ export const veilig = () => (
   </g>
 );
 
-/** She writes down what happened: the sheet flat on the table before her, her eyes on it. */
-const schrijftafel = teken('schrijftafel', (p) => {
-  p.p('M22 372H458L478 440H2Z', p.lin(0, 372, 0, 440, [0, '#c8955a'], [1, '#e0b27a'])).p('M2 440H478V458H2Z', '#8a5a30');
-  p.p('M176 384H330L352 434H160Z', '#3a200c', { o: 0.25, t: 'translate(4 5)' }).p('M176 382H330L352 432H160Z', p.lin(170, 382, 340, 432, [0, '#ffffff'], [1, '#e4e9ec']));
-  for (let i = 0; i < 4; i++) { const y = 391 + i * 9; const [a, b] = [184 - i * 3, [322, 325, 328, 250][i]]; let d = `M${a} ${y}`; for (let x = a; x < b; x += 12) d += 'q3 -4 6 0t6 0'; p.l(d, '#1f3d7a', 2.4); }
-});
-const pen = teken('schrijfpen', (p) => p.g('translate(250 416) rotate(34)', () => p.p('M-3 0L-7 -16H7L3 0Z', '#dfe6e9').p(blok(-7, -84, 14, 70, 4), p.lin(-7, 0, 7, 0, [0, '#5aa9e0'], [1, '#155a8c']))));
 export const verklaring = (doos: JSX.Element) => (
-  <g>
-    <Bubble x={5} y={4} w={48} h={34} naar={[52, 62, 47]} zak={7}>{doos}</Bubble>
-    <Bust who="jada" x={64} y={112} scale={0.68} emotion="leest" tilt={-5} flip look="l" />
-    {schrijftafel()}
-    {pen()}
-    <Hand pose="pinch" x={83} y={92} rotate={-150} scale={0.5} skin={SKIN.jada} arm={9} mirror />
-    <Hand pose="side" x={45} y={93} rotate={-146} scale={0.42} skin={SKIN.jada} arm={9} />
+  <g strokeLinejoin="round" strokeLinecap="round">
+    <Plaats who="jada" x={76} y={82} k={0.62}>
+      <Bust who="jada" x={76} y={82} scale={0.62} emotion="leest" bold flip look="l" />
+    </Plaats>
+    <Bubble x={3} y={4} w={46} h={33} naar={[57, 45, 42]}><g transform="translate(-2 -.500)">{doos}</g></Bubble>
+    {tafelvlak()}
+    <path d="M70 94H102L108 113H65Z" fill={PAL.brown} opacity=".3" transform="translate(1 1.200)" />
+    <path d="M70 94H102L108 113H65Z" fill={PAL.white} />
+    <path d="M73.500 97.500H92M72.800 101H97M71.800 104.800H94M71 108.800H83" stroke={PAL.navy} strokeWidth="1.100" />
+    <Rusthand x={56} y={100} s={0.36} rotate={26} skin={SKIN.jada} />
+    <Tafelarm who="jada" x={76} y={82} scale={0.62} side="l" elbow={[54, 91]} to={[56.500, 99.500]} />
+    <WritingHand x={84.500} y={109} scale={0.38} rotate={-22} skin={SKIN.jada} arm={0} />
+    <Tafelarm who="jada" x={76} y={82} scale={0.62} side="r" elbow={[99, 91]} to={[105.500, 105]} />
   </g>
 );
 
