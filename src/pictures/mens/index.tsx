@@ -86,7 +86,7 @@ export default {
   'w.drinken': () => <Gemeten clip={clips.drinken} traag={1.35} k={7} eind={[92.6, 67.4]} grip="fles" rot={-42} draaiMee={0.55} begin={26} hoofd={0.35} lijf={0.3} ding={vast('fles', fles)} who="amina" x={49.9} y={120} scale={0.84} />,
 
   // "kammen": to comb — Henk combs his own grey hair, the comb in his fist. As somebody who combed.
-  'w.kammen': () => <Gemeten clip={clips.kammen} van={1} tot={20} traag={1.7} k={8} eind={[95.4, 72]} grip="kam" rot={-106} draaiMee={0.3} hoofd={0.45} rustig ding={vast('kam', kam, 180)} who="henk" x={50} y={148} scale={0.95} expr="pleased" />,
+  'w.kammen': () => <Gemeten clip={clips.kammen} van={1} tot={20} traag={1.7} k={8} eind={[91.4, 72]} grip="kam" rot={-106} draaiMee={0.3} hoofd={0.45} rustig ding={vast('kam', kam, 180)} who="henk" x={46} y={148} scale={0.95} expr="pleased" />,
 
   // "hakken": to chop (very small) — a cook's knife, its point on the board, rocks over green herbs.
   'w.hakken': () => <g strokeLinejoin="round">{snijplank()}{kruiden()}<Film ms={3000} draw={hak} /></g>,
