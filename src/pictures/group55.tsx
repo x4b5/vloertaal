@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { pleistermuur, rei } from './echt/plaatsen';
 import './handwerk';
 import { spaan } from './echt/klusspul';
@@ -67,7 +68,7 @@ export default {
     const T = 3;
     const mid = D / 2;
     return (
-      <Move kind="from" dx={-24} dy={6}>
+      <Strijkt dx={-24} dy={6} n={2} ms={3000} op={[4, -4]}>
         <Slag d={spaanQuad(spaanIso(3, -3), spaanIso(W + 3, -3), spaanIso(W + 3, D - 3), spaanIso(3, D - 3))} />
         {/* The steel plate: thin front and side edge, top */}
         <path d={spaanQuad(spaanIso(0, 0, 0), spaanIso(W, 0, 0), spaanIso(W, 0, T), spaanIso(0, 0, T))} fill={STEEL_DARK} />
@@ -84,7 +85,7 @@ export default {
         <path d={`M${spaanIso(14, mid, T + 13).join(' ')}Q${spaanIso(W / 2, mid, T + 30).join(' ')} ${spaanIso(W - 14, mid, T + 13).join(' ')}`} fill="none" stroke={PAL.cardDark} strokeWidth="11" strokeLinecap="round" />
         <path d={`M${spaanIso(14, mid, T + 14.5).join(' ')}Q${spaanIso(W / 2, mid, T + 31.5).join(' ')} ${spaanIso(W - 14, mid, T + 14.5).join(' ')}`} fill="none" stroke={PAL.wood} strokeWidth="7.5" strokeLinecap="round" />
         <path d={`M${spaanIso(24, mid, T + 19.5).join(' ')}Q${spaanIso(34, mid, T + 25).join(' ')} ${spaanIso(44, mid, T + 25.5).join(' ')}`} fill="none" stroke={PAL.card} strokeWidth="2.4" strokeLinecap="round" />
-      </Move>
+      </Strijkt>
     );
   },
 
@@ -134,9 +135,9 @@ export default {
   // along, out and back.
   'w.sponsspaan': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Move kind="from" dx={-18}>
-        <Move kind="then" dx={18}>{spaan()}</Move>
-      </Move>
+      <Strijkt dx={-18} n={3} ms={3000} zaag>
+        {spaan()}
+      </Strijkt>
     </g>
   ),
   'w.hoekprofiel': () => {

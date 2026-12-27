@@ -1,3 +1,4 @@
+import { Doet, HANGT } from './doet';
 import { bouwplan } from './echt/veertiende';
 import { houtschroef } from './echt/dertiende';
 import { rechtlijn } from './echt/vijfde';
@@ -11,7 +12,6 @@ import { rolmaat } from './echt/dagelijks';
 import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, HelmOp } from './bust';
-import { Pose } from './poses';
 import { ExclaimMark } from './kitMeer';
 import { Motion, Ground, Move, PAL, Shade, Shine } from './kit';
 import { container } from './echt/heffen';
@@ -123,12 +123,16 @@ export default {
       {/* The cable on the floor */}
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.slateDark} strokeWidth="4" strokeLinecap="round" />
       <path d="M6 104Q30 98 52 103Q64 106 70 100Q76 94 84 102Q96 108 114 102" fill="none" stroke={PAL.orange} strokeWidth="1.6" strokeLinecap="round" />
-      <Move kind="turn" turn={-30} at={[72, 100]} once>
-        <Pose who="bram" x={52} y={66} s={0.94} lean={48} open emotion="afraid" gaze={[1, 0.4]}
+      <Doet ms={2900} loopt={2} deel={0.42}
+        momenten={[
+          [0.42, { x: 42, y: 62.6, lean: 3, tilt: 0, near: [52, 100.6], far: [30, 98.6], farFoot: 20, ...HANGT }],
+          [0.56, { x: 48, y: 63, lean: 14, near: [61, 98], farFoot: 24, far: [31, 97], nearArm: [[12, -16], [21, -13]], farArm: [[16, -18], [25, -18]] }],
+          [0.82, { x: 53, y: 67, lean: 55, near: [71.7, 99.8], far: [28, 80], nearArm: [[31, -9], [40, 1]], farArm: [[32, -17], [43, -12]] }],
+        ]}
+        who="bram" x={52} y={66} s={0.94} lean={48} open emotion="afraid" gaze={[1, 0.4]}
           near={[[14, 18], [21, 36]]} far={[[-12, 14], [-28, 20]]} farFoot={-30}
-          nearArm={[[29, -13], [38.6, -5]]} farArm={[[30, -21], [42, -18.6]]}
-        />
-      </Move>
+        nearArm={[[29, -13], [38.6, -5]]} farArm={[[30, -21], [42, -18.6]]}
+      />
       <Move kind="show">
         <Motion x={74} y={94} dir={-60} spread={80} n={3} len={7} gap={5} color={PAL.orange} width={3.2} />
         <ExclaimMark x={100} y={30} size={28} />

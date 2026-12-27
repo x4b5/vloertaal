@@ -1,10 +1,12 @@
+import { Langs } from './film';
+import { zacht } from './gang';
+import { Doet } from './doet';
 import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
-import { Pose } from './poses';
 import type { JSX } from 'react';
 import { fingerPath } from './handMeer';
 import { Arrow } from './kitMeer';
-import { Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Ground, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
 import { Rek } from './echt/magazijn';
@@ -136,14 +138,24 @@ export default {
     <g>
       <Ground cx={56} cy={106} rx={34} ry={3.6} />
       {/* Bram, the knees bent and the back straight, the box close to his body in both hands */}
-      <Pose who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
+      <Doet ms={3000}
+        momenten={[
+          // Down at the box on the floor, his hands under it
+          [0, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
+          [0.2, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
+        ]}
+        who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
         near={[[19, 9], [10, 31]]} far={[[17, 8], [3, 31]]}
         nearArm={[[12, -15], [22.9, -6.5]]} farArm={[[18, -16], [28, -7]]}
       >
-        <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
-        <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
-        <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />
-      </Pose>
+        {(t) => (
+          <g transform={`translate(0 ${r1(17 * (1 - zacht(t, 0.2, 1)))})`}>
+            <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
+            <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
+            <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />
+          </g>
+        )}
+      </Doet>
       {/* Up: lift with the legs */}
       <Move kind="from" dy={22} once>
         <Arrow from={[104, 74]} to={[104, 36]} color={PAL.sky} width={6.4} head={10} />
@@ -158,9 +170,9 @@ export default {
     <g>
       {tomatenkrat()}
       {/* The tomato being taken, lifted out of the crate */}
-      <Move kind="from" dy={30} once>
+      <Langs ms={2800} weg={[[0, 0, 30], [0.5, 0, 30]]}><g transform="translate(56 52) scale(0.88) translate(-56 -53)">{plukTomaat()}</g></Langs>
+      <Langs ms={2800} weg={[[0, 0, -16], [0.42, 0, 30], [0.5, 0, 30]]}>
       <g transform="translate(56 52) scale(0.88) translate(-52 -58)">
-      <g transform="translate(52 58) scale(1) translate(-56 -53)">{plukTomaat()}</g>
       {/* Arm and hand coming in from the top right, fingers wrapped over the tomato. The kit has no
           pose for a hand round a ball from above, so it is drawn here with the kit's fingers
           (fingerPath: tapered, round tips) and the kit's sleeve shape (hands of 5 December 2026) */}
@@ -185,7 +197,7 @@ export default {
         <path className="pic-fine" d="M42 30Q52 34 62 30" fill="none" stroke={SKIN.amina[1]} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
       </g>
       </g>
-      </Move>
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

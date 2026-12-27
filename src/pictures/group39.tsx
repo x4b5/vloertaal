@@ -1,3 +1,4 @@
+import { Loopt } from './loopt';
 import { Armen, Romp } from './echt/tafelmens';
 import { leuning, mokBlauw, mokOranje, tafelvlak } from './echt/aantafel';
 import { voetspoor } from './echt/figspul2';
@@ -74,9 +75,7 @@ export default {
       {/* The footsteps behind him */}
       {voetspoor()}
       <Figure who="jada" x={94} y={105} s={0.86} step={0} left expr="pleased" gaze={[1, -0.3]} />
-      <Move kind="from" dx={-22} once>
-        <Figure who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />
-      </Move>
+      <Loopt n={3} who="henk" x={32} y={105} s={0.86} step={0.8} expr="pleased" />
       <Arrow from={[48, 50]} to={[78, 50]} color={PAL.sky} width={8} head={13} />
     </g>
   ),

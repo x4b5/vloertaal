@@ -1,3 +1,6 @@
+import { Strijkt } from './film';
+import { Schrijft } from './reikt';
+import { Reikt } from './reikt';
 import { sleutel } from './echt/sleutel';
 import { computermuis } from './echt/vierentwintigste';
 import { politieJas } from './echt/elfde';
@@ -179,7 +182,7 @@ export default {
     <g>
       {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
           pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
-      <Bust who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, move: { kind: 'turn', turn: 22, once: true }, hold: (
+      <Reikt ms={3000} momenten={[[0, { x: 97, y: 92, rotate: 2 }], [0.35, { x: 94, y: 66, rotate: -26 }], [0.6, {}], [0.78, { x: 91.5, y: 65, rotate: -30 }]]} who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, hold: (
         <g transform="translate(56 73) rotate(-34)">
           <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.mist} />
           <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />
@@ -240,6 +243,7 @@ export default {
   'w.lezen': lezen,
 
   // "de handtekening": the signature — a blue signature on the line of a form, the pen beside it
+  // On the intro card the pen writes the name.
   'w.handtekening': () => (
     <g>
       <rect x="10" y="30" width="100" height="64" rx="5" fill={PAL.paperShade} />
@@ -248,20 +252,16 @@ export default {
       {/* The line to sign on, with a small cross */}
       <path d="M20 78H96" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       <path d="M20 66L26 72M26 66L20 72" stroke={PAL.line} strokeWidth="2.2" strokeLinecap="round" />
-      <path
+      <Schrijft
         d="M30 72Q34 50 40 58Q44 66 38 74Q46 56 52 62Q54 70 58 64Q62 56 66 66Q70 74 74 62Q76 56 80 64"
-        fill="none"
-        stroke={PAL.blue}
-        strokeWidth="3.6"
-        strokeLinecap="round"
-        strokeLinejoin="round"
+        ms={3000}
+        lijn={<path fill="none" stroke={PAL.blue} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<g transform="rotate(38 82 64)">
+          <path d="M80 64L84 64L83 56H81Z" fill={PAL.slate} />
+          <rect x="78.5" y="20" width="9" height="38" rx="3" fill={PAL.slateDark} />
+          <rect x="78.5" y="20" width="9" height="8" rx="2" fill={PAL.yellow} />
+        </g>}
       />
-      {/* The pen, its tip at the end of the signature */}
-      <g transform="rotate(38 82 64)">
-        <path d="M80 64L84 64L83 56H81Z" fill={PAL.slate} />
-        <rect x="78.5" y="20" width="9" height="38" rx="3" fill={PAL.slateDark} />
-        <rect x="78.5" y="20" width="9" height="8" rx="2" fill={PAL.yellow} />
-      </g>
     </g>
   ),
 
@@ -432,11 +432,11 @@ export default {
       <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
       {/* The wrench round the nut, handle down to the right, held by the hand */}
       <g transform="translate(38 46) rotate(45)">{zeskant()}</g>
-      <Move kind="turn" turn={-30} at={[38, 46]}>
+      <Strijkt zaag n={2} ms={3000} turn={-30} at={[38, 46]}>
         <g transform="translate(38 46) rotate(45)">{steek()}</g>
         {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
         <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
-      </Move>
+      </Strijkt>
       <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
   ),

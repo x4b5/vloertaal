@@ -1,7 +1,7 @@
+import { Loopt } from '../loopt';
 import { voordeurOpen } from '../echt/bijmensen';
 import type { JSX } from 'react';
-import { Figure } from '../bust';
-import { Ground, Move, PAL } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Clock } from '../kitMeer';
 
 export default {
@@ -16,13 +16,11 @@ export default {
       {/* The door, open */}
       <g transform="translate(-6 26) scale(.78 .745)">{voordeurOpen()}</g>
       {/* Henk, walking out with his bag */}
-      <Move kind="slow" dx={-30} once>
-        <Figure who="henk" x={92} y={104} s={0.7} step={0.8} near={[[13.6, -59], [14.2, -46]]}>
-          <path d="M15.4 -46Q18 -52 21 -46" fill="none" stroke={PAL.brown} strokeWidth="1.8" />
-          <path d="M11.4 -46H25.6Q27 -46 27 -44.6V-33.4Q27 -32 25.6 -32H11.4Q10 -32 10 -33.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.brown} />
-          <path d="M10 -40.6H27" stroke="#4e2d18" strokeWidth="1.3" />
-        </Figure>
-      </Move>
+      <Loopt n={2} who="henk" x={92} y={104} s={0.7} step={0.8} near={[[13.6, -59], [14.2, -46]]}>
+        <path d="M15.4 -46Q18 -52 21 -46" fill="none" stroke={PAL.brown} strokeWidth="1.8" />
+        <path d="M11.4 -46H25.6Q27 -46 27 -44.6V-33.4Q27 -32 25.6 -32H11.4Q10 -32 10 -33.4V-44.6Q10 -46 11.4 -46Z" fill={PAL.brown} />
+        <path d="M10 -40.6H27" stroke="#4e2d18" strokeWidth="1.3" />
+      </Loopt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1854,6 +1854,9 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-turn { animation: mvB-turn 3.6s ease-in-out 0.4s 1 backwards; }
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-grow { animation: mvB-grow 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
 .intro-card .word-pic:has(.mv-then, .mv-drop, .mv-tip, .mv-show) .mv-sag { animation: mvB-sag 3.6s cubic-bezier(0.45, 0.2, 0.55, 0.8) 0.4s 1 backwards; }
+/* A film (src/pictures/film.tsx): drawn anew for every moment; this animation is only its clock. */
+.intro-card .word-pic .mv-film { animation: mvF-clock var(--mv-ms, 3s) linear 0.4s 1 backwards; }
+@keyframes mvF-clock { 0% { opacity: 1; } 100% { opacity: 1; } }
 .intro-card .word-pic .mv-then { animation: mvB-then 3.6s cubic-bezier(0.4, 0.3, 0.4, 1) 0.4s 1 backwards; }
 .intro-card .word-pic .mv-drop { animation: mvB-late 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }
 .intro-card .word-pic .mv-tip { animation: mvB-late-turn 3.6s cubic-bezier(0.55, 0, 0.7, 0.6) 0.4s 1 backwards; }

@@ -1,6 +1,7 @@
+import { Strijkt } from '../film';
 import { rasp, kaasstuk } from '../echt/ambacht';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "raspen": to grate — a steel box grater standing up, rows of dark grating holes on its face and a black
@@ -10,10 +11,10 @@ export default {
     <g strokeLinejoin="round">
       {rasp()}
       {/* The cheese block, pushed down along the face */}
-      <Move kind="from" dy={-30}>
+      <Strijkt dy={-20} n={4} ms={3000} zaag>
         {kaasstuk()}
         <Hand pose="rand" x={96} y={62} rotate={-84} scale={0.84} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={60} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

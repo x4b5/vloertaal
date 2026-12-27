@@ -1,7 +1,7 @@
+import { Strijkt } from '../film';
 import type { JSX } from 'react';
 import { snoeihoop } from '../echt/huisspul';
 import { hark } from '../echt/tuin';
-import { Move } from '../kit';
 
 export default {
   // "de hark": the rake — a fan rake for leaves and clippings: a long wooden handle down from the top
@@ -13,7 +13,7 @@ export default {
       {/* The heap the rake has pulled together */}
       <g transform="translate(66 69) scale(.32)">{snoeihoop()}</g>
       <ellipse cx="42" cy="105" rx="34" ry="3.4" fill="#000" opacity=".14" />
-      <Move kind="from" dx={-24}>{hark()}</Move>
+      <Strijkt dx={-24} n={3} ms={3200} op={[0, -7]}>{hark()}</Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

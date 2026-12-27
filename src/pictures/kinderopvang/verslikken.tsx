@@ -1,7 +1,7 @@
+import { Reikt, type Moment } from '../reikt';
 import { druif } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Motion, PAL, SKIN } from '../kit';
-import { Bust } from '../bust';
 import { ChildBust } from '../child';
 
 export default {
@@ -23,7 +23,7 @@ export default {
       <Motion x={88} y={84} dir={18} spread={64} n={3} len={6} gap={7} width={2.4} color={PAL.line} />
       </g>
       {/* Amina beside it, her flat hand patting the back */}
-      <Bust who="amina" x={24} y={122} scale={0.7} emotion="worried" reach={[{ side: 'r', pose: 'side', x: 57, y: 109, rotate: 60, scale: 0.54, elbow: [48, 121], move: { kind: 'fast', dx: -5 } }]} />
+      <Reikt ms={2200} momenten={Array.from({ length: 6 }, (_, i): Moment => [i / 6, { x: i % 2 ? 57 : 50 }])} who="amina" x={24} y={122} scale={0.7} emotion="worried" reach={[{ side: 'r', pose: 'side', x: 57, y: 109, rotate: 60, scale: 0.54, elbow: [48, 121] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

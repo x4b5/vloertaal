@@ -1,8 +1,9 @@
+import { Strijkt } from '../film';
 import { mes, snijplank } from '../echt/snijden';
 import { kruiden } from '../echt/handdingen';
 import '../handwerk';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "hakken": to chop (very small) — on a wooden board a heap of tiny green herb bits; a chef's knife with its
@@ -13,13 +14,13 @@ export default {
       {snijplank()}
       {kruiden()}
       {/* The knife, its point on the board, rocking over the herbs */}
-      <Move kind="turn" turn={-28} at={[12, 86]}>
+      <Strijkt zaag n={5} ms={3000} turn={-15} at={[12, 86]}>
         <g transform="translate(8 11) rotate(-17 8 74)">
           {mes()}
           {/* The hand from above, its back towards us, the fingers round the handle */}
           <Hand pose="stang" x={102} y={36} rotate={186} scale={0.78} skin={SKIN.henk} sleeve={[PAL.paper, PAL.paperShade]} arm={90} />
         </g>
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

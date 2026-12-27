@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { Arrow } from '../kitMeer';
 import { HandRug } from '../handrug';
 import { Hand, Move, PAL, SKIN } from '../kit';
@@ -198,9 +199,9 @@ export const fileren = () => (
     {plank()}
     <g transform="translate(4 2) scale(.9)">{vis()}</g>
     <g transform="translate(-1 2)">{filet()}</g>
-    <Move kind="from" dx={22}>
+    <Strijkt dx={22} n={2} ms={2900} op={[0, -6]}>
       <g transform="translate(2 24) scale(.94) rotate(-6 60 60)">{fileermes()}</g>
-    </Move>
+    </Strijkt>
   </g>
 );
 const fileermes = teken('fileermes', (p) => {

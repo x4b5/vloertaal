@@ -1,9 +1,11 @@
+import { Schrijft } from './reikt';
+import { Reikt } from './reikt';
 import { likeje } from './echt/negenentwintigste';
 import { baretdiploma, fototoestel } from './echt/drieentwintigste';
 import { Telefoon } from './echt/vast';
 import { roodBoek } from './echt/boek';
 import { telefoon } from './echt/alledag';
-import { ShakeHands } from './samen';
+import { ShakeHands } from './schudden';
 import type { JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
@@ -144,7 +146,7 @@ export default {
   'w.luisteren': () => (
     <g>
       {/* His hand behind his ear, the arm from his own shoulder */}
-      <Bust who="henk" look="r" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 52, y: 85, rotate: -14, scale: 0.56, elbow: [34, 112] }]} />
+      <Reikt ms={1500} momenten={[[0, { x: 56, y: 114, rotate: 34, elbow: [39, 126] }], [0.4, { x: 44, y: 98, rotate: 8, elbow: [35, 120] }]]} who="henk" look="r" x={68} y={122} scale={0.74} expr="thinking" reach={[{ side: 'l', pose: 'side', x: 52, y: 85, rotate: -14, scale: 0.56, elbow: [34, 112] }]} />
       <Move kind="from" dx={-20}>
         <Waves x={4} y={62} dir={1} n={3} r0={6} gap={8} width={5} color={PAL.sky} />
       </Move>
@@ -169,7 +171,7 @@ export default {
   'w.vraagstellen': () => (
     <g>
       {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 86, y: 74, rotate: 4, scale: 0.6, elbow: [82, 106], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Reikt ms={2000} momenten={[[0, { x: 65, y: 119, rotate: -62, elbow: [77, 128] }], [0.4, { x: 90, y: 98, rotate: 10, elbow: [85, 119] }]]} who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 86, y: 74, rotate: 4, scale: 0.6, elbow: [82, 106] }]} />
       <Move kind="show">
         <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]} zak={11.5}>
           <QuestionMark x={51} y={23} size={26} color={PAL.sky} />
@@ -187,19 +189,11 @@ export default {
       <rect x={6} y={44} width={104} height={64} rx="5" fill={PAL.white} />
       <path d="M16 56H70M16 66H58" stroke={PAL.mist} strokeWidth="3.2" strokeLinecap="round" />
       <path d="M16 96H100" stroke={PAL.steel} strokeWidth="2.6" strokeLinecap="round" />
-      <Move kind="grow" grow={0.1} once>
-        <path
-          d="M18 92C22 74 30 68 30 78S24 96 34 88 42 74 46 82 48 92 54 86 60 80 64 86"
-          fill="none"
-          stroke={PAL.navy}
-          strokeWidth="3.6"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-        />
-      </Move>
-      <Move kind="from" dx={-42}>
-        <WritingHand x={64} y={86} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
-      </Move>
+      <Schrijft
+        d="M18 92C22 74 30 68 30 78S24 96 34 88 42 74 46 82 48 92 54 86 60 80 64 86"
+        lijn={<path fill="none" stroke={PAL.navy} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<WritingHand x={64} y={86} scale={0.82} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />}
+      />
     </g>
   ),
 
@@ -491,7 +485,7 @@ export default {
   'w.neezeggen': () => (
     <g>
       {/* His hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116], move: { kind: 'turn', turn: 30 } }]} />
+      <Reikt ms={1600} momenten={[[0, { x: 67, y: 119, rotate: -62, elbow: [80, 128] }], [0.5, { x: 74, y: 100, rotate: -8, elbow: [82, 122] }]]} who="bram" x={44} y={124} scale={0.66} expr="neutral" reach={[{ side: 'r', x: 86, y: 88, rotate: 4, scale: 0.6, elbow: [86, 116] }]} />
       <Motion x={20} y={76} dir={180} spread={40} n={2} len={7} gap={8} color={PAL.line} width={3} />
       <Bubble x={64} y={8} w={46} h={38} fill="#ffe1db" depth={PAL.redLight} naar={[56.3, 83.9, 74]} zak={7.5}>
         <Move kind="show" once>

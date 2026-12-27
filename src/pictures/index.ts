@@ -150,6 +150,9 @@ export function pictureCast(id: string): CharacterId | undefined {
     const props = node.props as { who?: CharacterId | 'stranger'; scale?: number; s?: number; children?: unknown };
     const scale = CAST_SIZE.get(node.type)?.(props) ?? 0;
     if (scale && props.who && props.who !== 'stranger' && (!best || scale > best.scale)) best = { who: props.who, scale };
+    // A film (./film.tsx): its last moment
+    const { draw: film } = node.props as { draw?: unknown };
+    if (typeof film === 'function') walk(film(1));
     walk(props.children);
   };
   try {

@@ -75,6 +75,7 @@ export default {
 
   // "de storm": the storm (very strong wind) — under a dark storm cloud, a tree bent far over to the
   // right, its crown blown flat, a branch torn off and leaves flying; three heavy gusts.
+  // On the intro card the gusts blow, and the branch and the leaves fly off.
   'w.storm': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={46} cy={106} rx={34} ry={4} />
@@ -85,36 +86,37 @@ export default {
       {/* The crown, blown out flat to the right */}
       <Kruin bollen={[[64, 58, 10], [78, 60, 11], [92, 65, 11], [102, 72, 8], [86, 72, 7]]} />
       {/* The torn-off branch and leaves flying */}
-      <g transform="rotate(-24 100 90)">
+      <Move kind="from" dx={-34} dy={-14} once><g transform="rotate(-24 100 90)">
         <path d="M88 90H110" stroke={PAL.woodShade} strokeWidth="3" />
         <path d="M96 90L100 84M104 90L108 95" stroke={PAL.woodShade} strokeWidth="2" />
         <ellipse cx="101" cy="83" rx="4" ry="2.4" fill={PAL.leaf} />
         <ellipse cx="109" cy="96" rx="4" ry="2.4" fill={PAL.leaf} />
-      </g>
+      </g></Move>
       <ellipse cx="106" cy="48" rx="4.5" ry="2.6" fill={PAL.leaf} transform="rotate(30 106 48)" />
       {/* Three heavy gusts */}
-      <g fill="none" stroke={PAL.sky} strokeWidth="4.4">
+      <Move kind="pulse" dx={-16}><g fill="none" stroke={PAL.sky} strokeWidth="4.4">
         <path d="M10 52H40Q48 52 48 46Q48 41 43 41" />
         <path d="M14 70H34" />
         <path d="M8 86H26Q34 86 34 92Q34 97 29 97" />
-      </g>
+      </g></Move>
     </g>
   ),
 
   // "de bui": the shower (a short, heavy rain) — a heavy blue-grey cloud pouring a dense curtain of
   // rain streaks (not the drops of "de regen") onto a puddle that splashes up.
+  // On the intro card the rain pours down.
   'w.bui': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <ellipse cx="60" cy="103" rx="46" ry="5.5" fill={PAL.sky} opacity=".35" />
       {/* The curtain of rain */}
-      <g stroke={PAL.sky} strokeWidth="3.6">
+      <Move kind="rise" dy={-14}><g stroke={PAL.sky} strokeWidth="3.6">
         {[18, 28, 38, 48, 58, 68, 78, 88, 98].map((x, i) => (
           <g key={x}>
             <path d={`M${x + 2} ${i % 2 ? 52 : 58}l-3 14`} />
             <path d={`M${x - 3} ${i % 2 ? 74 : 80}l-3 14`} />
           </g>
         ))}
-      </g>
+      </g></Move>
       {/* Splashes in the puddle */}
       <g fill="none" stroke={PAL.skyShade} strokeWidth="2.4">
         {[28, 60, 92].map((x) => (

@@ -17,7 +17,7 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Ground, Hand, PAL, SKIN, Move } from '../kit';
 import { CareCross, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
@@ -46,11 +46,14 @@ const TUNIC = <path d="M8 136L11 116Q13 103 28 99L47 93L60 112L73 93L92 99Q107 1
 
 export default {
   // "hoesten": to cough — Henk coughs into his elbow, the little drops fly off.
+  // On the intro card the drops fly off, three times: he coughs and coughs.
   'w.hoesten': () => (
     <g strokeLinecap="round">
       <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'rug', x: 56, y: 79, rotate: 14, scale: 0.64, elbow: [19, 108] }]} />
+      <Move kind="pulse" dx={-10}>
       <path d="M80 60L88 55M80 76L88 81" stroke={PAL.sky} strokeWidth="2.600" />
       <path d="M88 60h.1M94 63h.1M91 70h.1M99 58h.1M100 72h.1M106 66h.1M96 78h.1M107 76h.1" stroke={PAL.sky} strokeWidth="2.800" />
+      </Move>
     </g>
   ),
 

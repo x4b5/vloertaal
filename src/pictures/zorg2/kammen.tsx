@@ -1,5 +1,5 @@
+import { Reikt } from '../reikt';
 import type { JSX } from 'react';
-import { Bust } from '../bust';
 import { PAL } from '../kit';
 
 export default {
@@ -9,7 +9,7 @@ export default {
   'w.kammen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* He combs his own hair: the handle upright in his fist, his thumb along it, the teeth in the hair */}
-      <Bust who="henk" x={50} y={148} scale={0.95} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 90, y: 72, rotate: -52, scale: 0.8, elbow: [107, 106], move: { kind: 'turn', turn: 9 }, keep: true, hold: (
+      <Reikt ms={3400} momenten={[[0, { zwenk: -9 }], [0.18, { zwenk: 9 }], [0.36, { zwenk: -9 }], [0.54, { zwenk: 9 }], [0.72, { zwenk: -9 }]]} who="henk" x={50} y={148} scale={0.95} expr="pleased" bold reach={[{ side: 'r', pose: 'hold', x: 90, y: 72, rotate: -52, scale: 0.8, elbow: [107, 106], keep: true, hold: (
         <g transform="translate(90 72) rotate(-52) scale(.8 .84)">
           <path d="M-1 0V-62" stroke={PAL.orangeShade} strokeWidth="8" />
           <path d="M-2 0V-62" stroke={PAL.orange} strokeWidth="6" />

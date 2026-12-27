@@ -1,3 +1,4 @@
+import { Strijkt } from './film';
 import { schoonbord, serveerblad, theedoek } from './echt/drieentwintigste';
 import { vaatwasmachine } from './echt/zestiende';
 import { etensbord } from './echt/elfde';
@@ -60,13 +61,11 @@ export default {
       {schoonbord()}
       <Hand pose="velduim" x={11} y={97} rotate={40} scale={0.8} skin={SKIN.bram} />
       {/* The tea towel */}
-      <Move kind="from" dx={-20} dy={14}>
-        <Move kind="then" dx={20} dy={-14}>
+      <Strijkt dx={-20} dy={14} n={3} ms={3000} zaag>
           {theedoek()}
           {/* The flat hand on the towel, seen from the back (5 December 2026), the arm from the bottom right */}
           <HandRug x={100} y={92} rotate={-40} mirror scale={0.82} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
-        </Move>
-      </Move>
+      </Strijkt>
       <Move kind="show">
         <Sparkle x={22} y={22} r={9} />
         <Sparkle x={48} y={12} r={5} />

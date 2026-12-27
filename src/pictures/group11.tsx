@@ -1,3 +1,5 @@
+import { Schrijft } from './reikt';
+import { Reikt } from './reikt';
 import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './echt/tafelmens';
 import { tafelvlak } from './echt/aantafel';
 import { klokBlauw } from './echt/dertigste';
@@ -519,14 +521,13 @@ export default {
         ))}
         <path d="M22 40H76M22 52H76M22 64H76M22 76H76M22 88H76" stroke={PAL.paperShade} strokeWidth="2" strokeLinecap="round" />
         <WaveScript x={24} y={51} w={48} color={PAL.navy} width={2.8} />
-        <Move kind="grow">
-          <WaveScript x={24} y={63} w={28} color={PAL.navy} width={2.8} />
-        </Move>
       </Sheet>
       {/* Hand holding the pencil, tip on the end of the written line */}
-      <Move kind="from" dx={-26}>
-      <WritingHand x={53} y={63} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} arm={90} />
-      </Move>
+      <Schrijft
+        d="M24 63q3.5 -5 7 0q3.5 5 7 0q3.5 -5 7 0q3.5 5 7 0"
+        lijn={<path fill="none" stroke={PAL.navy} strokeWidth="2.8" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<WritingHand x={52} y={63} scale={0.8} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} arm={90} />}
+      />
     </g>
   ),
 
@@ -606,7 +607,7 @@ export default {
       {/* Her fingers round the mug (the hold pose), her arm from the shoulder (6 December 2026);
           the bust leans, the mug and the hand stand upright */}
       <g transform="rotate(-7 50 122)">
-        <Bust who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'grip', x: 109, y: 104, rotate: -48, scale: 0.56, elbow: [98, 130], hold: (
+        <Reikt ms={3200} momenten={[[0, {}], [0.3, { x: 84, y: 86, rotate: -52, elbow: [93, 121] }], [0.55, { x: 84, y: 84, rotate: -60, elbow: [93, 120] }]]} who="jada" x={50} y={122} scale={0.72} emotion="rest" tilt={-6} bold reach={[{ side: 'r', pose: 'grip', x: 109, y: 104, rotate: -48, scale: 0.56, elbow: [98, 130], hold: (
           <g transform="rotate(7 50 122)">
             <path d="M96 84A8 8 0 0 1 96 100" fill="none" stroke={PAL.paperShade} strokeWidth="4.5" strokeLinecap="round" />
             <rect x={76} y={84} width={21} height={22} rx="4" fill={PAL.white} />

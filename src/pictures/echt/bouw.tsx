@@ -1,3 +1,4 @@
+import type { CSSProperties, ReactNode } from 'react';
 import { Move } from '../kit';
 import { zij, type Plek } from './ruimte';
 import { at, daar, r1, rond, tint, type Pt, type Teken } from './teken';
@@ -38,6 +39,13 @@ export interface Wiel {
   /** Turns by this much as it rolls in (./kit, Move). */
   draait?: number;
 }
+/**
+ * What turns in a wheel, drawn round (0, 0). On the intro card it rolls about three quarters of a turn while the picture
+ * slides (`Move kind="from"`), the way it slides: `atan2` makes some 90 degrees of any `--mv-dx`, with its sign. Without
+ * a slide it stands still. `--rol` is -3 on a mirrored vehicle.
+ */
+const ROL = { '--mv-turn': 'calc(atan2(var(--mv-dx, 0px), 1px) * var(--rol, 3))', animationTimingFunction: 'cubic-bezier(0.4, 0.3, 0.4, 1)' } as CSSProperties;
+export const Rol = ({ children }: { children: ReactNode }) => <g className="mv-turn mv-rol" style={ROL}>{children}</g>;
 /** A wheel with its middle at (x, z), its near side at depth y. */
 export function wiel(p: Teken, r: Plek, x: number, y: number, z: number, s: number, { dik = s * 0.45, band = s * 0.32, spaken, naaf = '#dfe5e8', draait }: Wiel = {}): void {
   const kant = (d: number) => zij(r, z, y + d);
@@ -63,7 +71,7 @@ export function wiel(p: Teken, r: Plek, x: number, y: number, z: number, s: numb
             {lijnen}
           </Move>
         ) : (
-          lijnen
+          <Rol>{lijnen}</Rol>
         )}
       </g>,
     );
@@ -76,6 +84,15 @@ export function wiel(p: Teken, r: Plek, x: number, y: number, z: number, s: numb
     p.op(kant(0), () => {
       p.e(x, 0, n, n, p.lin(x - n, -n, x + n, n, [0, tint(naaf, 0.3)], [0.5, naaf], [1, tint(naaf, -0.45)]));
       p.e(x, 0, n * 0.72, n * 0.72, p.lin(x - n, -n, x + n, n, [0, tint(naaf, -0.35)], [1, tint(naaf, 0.2)]));
+    });
+    // Five holes in the rim, so you see it roll
+    const naad = tint(naaf, -0.62);
+    p.los(
+      <g transform={daar(kant(0), x, 0)}>
+        <Rol>{[0, 72, 144, 216, 288].map((h) => <ellipse key={h} cy={r1(-n * 0.52)} rx={r1(n * 0.13)} ry={r1(n * 0.12)} transform={`rotate(${h})`} fill={naad} />)}</Rol>
+      </g>,
+    );
+    p.op(kant(0), () => {
       p.e(x, 0, n * 0.3, n * 0.3, '#59646b').e(x - n * 0.06, -n * 0.06, n * 0.16, n * 0.16, '#c9d1d6');
     });
   } else {

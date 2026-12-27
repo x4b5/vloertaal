@@ -127,6 +127,8 @@ interface Hondje {
   rustig?: boolean;
   /** The coat. */
   jas?: string;
+  /** Walking: how far its legs are turned, in degrees. */
+  poten?: number;
 }
 function hondKop(p: Teken, jas: string, rustig = false): void {
   const licht = tint(jas, 0.55);
@@ -141,17 +143,22 @@ function hondKop(p: Teken, jas: string, rustig = false): void {
   // The soft ear hangs down over the cheek
   p.p('M302 14C324 4 340 16 336 40C332 66 326 88 312 98C296 102 284 82 282 54C282 34 290 20 302 14Z', p.lin(286, 20, 334, 96, [0, tint(jas, -0.15)], [0.5, tint(jas, -0.45)], [1, tint(jas, -0.65)])).gloed(302, 44, 8, 24, tint(jas, 0.4), 0.45, 'rotate(8 302 44)');
 }
-function hondArt(p: Teken, { mank, rustig, eet: eten, jas = '#b0743c' }: Hondje): void {
+function hondArt(p: Teken, { mank, rustig, eet: eten, jas = '#b0743c', poten = 0 }: Hondje): void {
   const licht = tint(jas, 0.55);
   const vel = p.lin(0, 100, 0, 320, [0, tint(jas, 0.3)], [0.3, jas], [0.6, tint(jas, -0.2)], [1, tint(jas, 0.1)]);
   const ver = p.lin(0, 200, 0, 320, [0, tint(jas, -0.5)], [1, tint(jas, -0.25)]);
   const poot = (x: number, c: string) => p.p(`M${x - 16} 320C${x - 20} 304 ${x - 8} 298 ${x + 4} 300C${x + 20} 300 ${x + 30} 310 ${x + 28} 320Z`, p.lin(0, 298, 0, 320, [0, tint(c, 0.2)], [1, tint(c, -0.35)])).l(`M${x + 8} 308V319M${x + 18} 310V319`, '#4a2a14', 2, { o: 0.7 });
   p.p(mank ? 'M92 126C62 134 44 160 40 200C52 206 58 200 62 186C70 168 84 158 100 152Z' : 'M84 146C56 128 34 96 30 52C36 44 46 48 50 60C58 90 76 108 104 118Z', p.lin(30, 50, 96, 140, [0, tint(jas, 0.35)], [1, tint(jas, -0.15)]));
-  // The far legs
-  p.p('M118 190C120 230 160 230 148 252C138 264 122 266 122 278C126 292 130 304 132 316H150C150 300 146 288 148 276C164 262 184 240 182 190Z', ver);
-  p.p('M222 190C224 240 236 270 236 316H260C260 280 262 240 274 190Z', ver);
-  poot(134, tint(jas, -0.25));
-  poot(244, tint(jas, -0.25));
+  // The far legs; walking (`poten`), each leg turns about its hip, crosswise in pairs
+  const been = (hoek: number, hx: number, hy: number, fn: () => void) => (hoek ? p.g(`rotate(${hoek} ${hx} ${hy})`, fn) : fn());
+  been(-poten, 150, 196, () => {
+    p.p('M118 190C120 230 160 230 148 252C138 264 122 266 122 278C126 292 130 304 132 316H150C150 300 146 288 148 276C164 262 184 240 182 190Z', ver);
+    poot(134, tint(jas, -0.25));
+  });
+  been(poten, 248, 196, () => {
+    p.p('M222 190C224 240 236 270 236 316H260C260 280 262 240 274 190Z', ver);
+    poot(244, tint(jas, -0.25));
+  });
   const lijf = 'M94 118C130 104 196 112 236 104C262 100 300 110 322 140C330 176 312 214 282 222C250 226 214 206 182 204C150 204 134 216 110 222C84 210 70 180 74 150C76 132 82 122 94 118Z';
   p.v(lijf, vel, () => {
     p.gloed(200, 216, 90, 20, '#3a1c08', 0.4).gloed(190, 122, 80, 10, '#ffe2bd', 0.5);
@@ -171,14 +178,18 @@ function hondArt(p: Teken, { mank, rustig, eet: eten, jas = '#b0743c' }: Hondje)
       p.e(318, 144, 10, 10, p.lin(308, 134, 328, 154, [0, '#ffe08a'], [1, '#a87412']));
     });
   // The near legs: the thigh with its hock, the straight foreleg
-  p.p('M82 142C64 180 70 212 90 236C86 252 74 262 76 276C80 290 86 300 88 314H112C112 300 106 290 106 276C114 262 134 248 142 222C152 194 146 160 126 138Z', vel).gloed(108, 180, 22, 36, '#ffe2bd', 0.28).l('M140 160C150 184 146 212 132 232', '#3a1c08', 5, { o: 0.25 });
-  poot(104, licht);
+  been(poten, 112, 178, () => {
+    p.p('M82 142C64 180 70 212 90 236C86 252 74 262 76 276C80 290 86 300 88 314H112C112 300 106 290 106 276C114 262 134 248 142 222C152 194 146 160 126 138Z', vel).gloed(108, 180, 22, 36, '#ffe2bd', 0.28).l('M140 160C150 184 146 212 132 232', '#3a1c08', 5, { o: 0.25 });
+    poot(104, licht);
+  });
   if (mank) {
     p.p('M250 182C254 206 264 226 272 246C268 262 256 266 250 274C252 290 266 294 276 288C290 278 300 262 302 246C304 220 308 196 302 178C290 160 260 160 250 182Z', vel);
     p.p('M248 270C242 284 254 298 272 296C286 292 286 278 278 272Z', licht);
   } else {
-    p.p('M254 186C254 222 264 254 266 314H292C290 280 294 244 302 214C308 196 306 184 302 176C290 160 262 162 254 186Z', vel).l('M296 180C294 220 284 250 284 300', '#3a1c08', 5, { o: 0.2 });
-    poot(282, licht);
+    been(-poten, 280, 190, () => {
+      p.p('M254 186C254 222 264 254 266 314H292C290 280 294 244 302 214C308 196 306 184 302 176C290 160 262 162 254 186Z', vel).l('M296 180C294 220 284 250 284 300', '#3a1c08', 5, { o: 0.2 });
+      poot(282, licht);
+    });
   }
 }
 /** The coat of a dog from its back at `y0` to the ground. */
@@ -232,7 +243,7 @@ export const EetHond = (q: Plek) => <Neer {...q} art={eet} />;
 
 const honden: Record<string, () => ReactNode> = {};
 export function Hond({ x, y, s = 1, flip = false, ...h }: Hondje & { x: number; y: number; s?: number; flip?: boolean }) {
-  const key = `${h.mank ? 'm' : ''}${h.rustig ? 'r' : ''}${h.jas?.slice(1) ?? ''}`;
+  const key = `${h.mank ? 'm' : ''}${h.rustig ? 'r' : ''}${h.jas?.slice(1) ?? ''}${h.poten ? `p${h.poten}` : ''}`;
   honden[key] ??= teken(`hond${key}`, (p) => hondArt(p, h));
   return <g transform={`translate(${x} ${y}) scale(${flip ? -s : s} ${s}) translate(-50 -80)`}>{honden[key]()}</g>;
 }

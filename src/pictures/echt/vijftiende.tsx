@@ -1,3 +1,4 @@
+import { Move } from '../kit';
 import { loof } from './groen';
 import { blok, teken, tint, type Stop, type Teken } from './teken';
 
@@ -158,10 +159,11 @@ export const vriesruimte = teken('vriescel', (p) => {
   for (const [x, y, a, b, o] of [[110, 420, 90, 26, 0.95], [200, 430, 100, 24, 0.95], [290, 436, 90, 18, 0.8], [160, 396, 70, 20, 0.6], [70, 438, 60, 14, 0.7]]) p.gloed(x, y, a, b, '#f4fbfe', o);
 });
 
+/** A place on the crossroads, `u` to the side and `z` ahead, and a shape on its ground. */
+const kruisPlek = (u: number, z: number) => { const s = 300 / (300 + z); return `${(240 + u * s * 1.24).toFixed(1)} ${(64 + 390 * s).toFixed(1)}`; };
+const vlak = (...q: [number, number][]) => `M${q.map(([u, z]) => kruisPlek(u, z)).join('L')}Z`;
 /** A crossing seen from a little above, the driver's own road in front; the blue arrow lies on the road. */
-const kruispunt = (kant: 'links' | 'rechts' | 'door') => teken(`kruispunt-${kant}`, (p) => {
-  const g = (u: number, z: number) => { const s = 300 / (300 + z); return `${(240 + u * s * 1.24).toFixed(1)} ${(64 + 390 * s).toFixed(1)}`; };
-  const vlak = (...q: [number, number][]) => `M${q.map(([u, z]) => g(u, z)).join('L')}Z`;
+const kruisweg = teken('kruisweg', (p) => {
   const [A, B, W, VER] = [150, 390, 118, 5200];
   p.v(blok(16, 40, 448, 400, 20), p.lin(0, 40, 0, 440, [0, '#a8cf7a'], [1, '#5b983d']), () => {
     p.p(blok(16, 40, 448, 48), p.lin(0, 40, 0, 88, [0, '#8cc6ea'], [1, '#e2f3fb'])).p('M16 78C90 58 150 74 220 66C300 58 390 76 464 64V100H16Z', '#7fae6a');
@@ -175,23 +177,35 @@ const kruispunt = (kant: 'links' | 'rechts' | 'door') => teken(`kruispunt-${kant
     // The stop line on the own half of the road
     for (let i = 0; i < 4; i++) p.p(vlak([14 + i * 26, 128], [14 + i * 26, 142], [30 + i * 26, 142], [30 + i * 26, 128]), '#ffffff');
     boom(p, 66, 206, 0.82, false); boom(p, 414, 202, 0.76, false); boom(p, 128, 128, 0.36, false); boom(p, 350, 126, 0.34, false);
-    // The way to go: a band along the middle of the lane, then the head
-    const w = 27, x = 60;
-    const lijn: [number, number, number][] = [[x, -8, 0]];
-    if (kant === 'door') lijn.push([x, 400, 0]);
-    else {
-      const s = kant === 'links' ? -1 : 1, doel = kant === 'links' ? 330 : 210, straal = kant === 'links' ? 120 : 62;
-      for (let i = 0; i <= 14; i++) { const a = (i / 14) * (Math.PI / 2); lijn.push([x + s * straal * (1 - Math.cos(a)), doel - straal + straal * Math.sin(a), s * a]); }
-      lijn.push([s * (kant === 'links' ? 215 : 172), doel, s * (Math.PI / 2)]);
-    }
-    const kantlijn = (d: number) => lijn.map(([u, z, a]): [number, number] => [u + Math.cos(a) * d, z - Math.sin(a) * d]);
-    const [u, z, a] = lijn[lijn.length - 1];
-    const uit = (d: number, v: number): [number, number] => [u + Math.cos(a) * d + Math.sin(a) * v, z - Math.sin(a) * d + Math.cos(a) * v];
-    const pijl = vlak(...kantlijn(-w), uit(kant === 'door' ? -96 : -72, 0), uit(0, kant === 'door' ? 420 : 110), uit(kant === 'door' ? 96 : 72, 0), ...kantlijn(w).reverse());
-    p.p(pijl, '#14303f', { o: 0.45, t: 'translate(3 9)' }).p(pijl, '#155584', { t: 'translate(0 5)' }).p(pijl, p.lin(100, 100, 340, 440, [0, '#5bb4e8'], [1, '#1f7fc0']));
   });
 });
-export const linksKruis = kruispunt('links'), rechtsKruis = kruispunt('rechts'), rechtdoorKruis = kruispunt('door');
+/** The way to go: a band along the middle of the lane, then the head. In two parts for the intro card: first
+    straight on, then the turn (`deel` 1 and 2). */
+const kruispijl = (kant: 'links' | 'rechts' | 'door', deel: 1 | 2) => teken(`kruispijl-${kant}-${deel}`, (p) => {
+  const w = 27, x = 60;
+  const lijn: [number, number, number][] = [[x, 20, 0]];
+  if (kant === 'door') lijn.push([x, 400, 0]);
+  else {
+    const s = kant === 'links' ? -1 : 1, doel = kant === 'links' ? 330 : 210, straal = kant === 'links' ? 120 : 62;
+    for (let i = 0; i <= 14; i++) { const a = (i / 14) * (Math.PI / 2); lijn.push([x + s * straal * (1 - Math.cos(a)), doel - straal + straal * Math.sin(a), s * a]); }
+    lijn.push([s * (kant === 'links' ? 215 : 172), doel, s * (Math.PI / 2)]);
+  }
+  const kantlijn = (d: number) => lijn.map(([u, z, a]): [number, number] => [u + Math.cos(a) * d, z - Math.sin(a) * d]);
+  const [u, z, a] = lijn[lijn.length - 1];
+  const uit = (d: number, v: number): [number, number] => [u + Math.cos(a) * d + Math.sin(a) * v, z - Math.sin(a) * d + Math.cos(a) * v];
+  const kop = [uit(kant === 'door' ? -96 : -72, 0), uit(0, kant === 'door' ? 420 : 110), uit(kant === 'door' ? 96 : 72, 0)] as [number, number][];
+  const [l, r] = [kantlijn(-w), kantlijn(w)];
+  // The first part goes on a little under the turn: no seam between the two
+  const verder = (d: number): [number, number] => [x + d, lijn[1][1] + 6];
+  const pijl = kant === 'door' ? vlak(...l, ...kop, ...r.reverse()) : deel === 1 ? vlak(l[0], verder(-w), verder(w), r[0]) : vlak(...l.slice(1), ...kop, ...r.slice(1).reverse());
+  p.p(pijl, '#14303f', { o: 0.45, t: 'translate(3 9)' }).p(pijl, '#155584', { t: 'translate(0 5)' }).p(pijl, p.lin(100, 100, 340, 440, [0, '#5bb4e8'], [1, '#1f7fc0']));
+});
+
+/** The crossroads with the way to go. On the intro card the arrow goes straight on, then turns. */
+export const linksKruis = () => <g>{kruisweg()}<Move kind="show" once>{links2()}</Move><Move kind="sag" grow={0.1} once>{links1()}</Move></g>;
+export const rechtsKruis = () => <g>{kruisweg()}<Move kind="show" once>{rechts2()}</Move><Move kind="sag" grow={0.1} once>{rechts1()}</Move></g>;
+export const rechtdoorKruis = () => <g>{kruisweg()}<Move kind="sag" grow={0.1} once>{door()}</Move></g>;
+const [links1, links2, rechts1, rechts2, door] = [kruispijl('links', 1), kruispijl('links', 2), kruispijl('rechts', 1), kruispijl('rechts', 2), kruispijl('door', 1)];
 
 /** A charging post; the cable hangs in a bend and ends in the car (`Auto`) that stands left of it. */
 export const laadzuil = teken('laadzuil', (p) => {

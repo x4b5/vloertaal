@@ -1,5 +1,6 @@
+import { Schrijft } from '../reikt';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from '../kit';
+import { Ground, PAL, Shine } from '../kit';
 
 export default {
   // "het whiteboard": the whiteboard — a white board in a grey frame on a stand with wheels, a blue line
@@ -26,17 +27,16 @@ export default {
       <rect x="72" y="74" width="18" height="7" rx="2" fill={PAL.slateDark} />
       <rect x="72" y="74" width="18" height="3" rx="1.5" fill={PAL.yellow} />
       {/* The line drawn in blue */}
-      <Move kind="grow" grow={0.1}>
-        <path d="M22 64L40 44L54 56L74 30" fill="none" stroke={PAL.blue} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
-      </Move>
-      {/* The marker at the end of the line */}
-      <Move kind="from" dx={-48} dy={30}>
-        <g transform="rotate(35 74 30)">
+      <Schrijft
+        d="M22 64L40 44L54 56L74 30"
+        ms={2200}
+        lijn={<path fill="none" stroke={PAL.blue} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />}
+        pen={<g transform="rotate(35 74 30)">
           <path d="M71.5 36L74 30L76.5 36Z" fill={PAL.blue} />
           <rect x="70" y="36" width="8" height="10" fill={PAL.white} />
           <rect x="70" y="44" width="8" height="20" rx="2" fill={PAL.blue} />
-        </g>
-      </Move>
+        </g>}
+      />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

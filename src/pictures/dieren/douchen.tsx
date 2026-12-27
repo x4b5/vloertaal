@@ -1,7 +1,7 @@
 import { doucheboog, douchestralen } from '../echt/figspul4';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { BUST, PAL, SKIN } from '../kit';
+import { BUST, PAL, SKIN, Move } from '../kit';
 
 /** A falling drop of water, its tip up, its round bottom at (x, y). */
 const drop = (x: number, y: number, s: number) =>
@@ -10,6 +10,7 @@ const drop = (x: number, y: number, s: number) =>
 export default {
   // "douchen": to shower (on a farm: before you go to the pigs) — Henk, shoulders up, his eyes shut,
   // under a shower head on its pipe; streams of water fall on his head, drops run off his shoulders.
+  // On the intro card the water falls.
   'w.douchen': () => {
     const [skin, shade] = SKIN.bram;
     return (
@@ -23,7 +24,7 @@ export default {
           <Kop who="bram" bare expr="pleased" emotion="rest" />
         </g>
         {/* The streams of water, spreading a little as they fall */}
-        {douchestralen()}
+        <Move kind="rise" dy={-12}>{douchestralen()}</Move>
         {/* Drops running off the head and shoulders */}
         <path d={drop(30, 78, 0.8)} fill={PAL.sky} />
         <path d={drop(84, 74, 0.8)} fill={PAL.sky} />

@@ -1,3 +1,4 @@
+import { Strijkt } from '../film';
 import { doekRood } from '../echt/streng';
 import type { JSX } from 'react';
 import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from '../kit';
@@ -58,10 +59,10 @@ export default {
           <Shine d={line(top(0.04, 0.5), top(0.16, 0.5))} width={3.4} opacity={0.9} />
         </Move>
         {/* The rag, crumpled under the flat hand, the hand wiping with it */}
-        <Move kind="from" dx={-26}>
+        <Strijkt zaag n={3} ms={3000} dx={-24}>
           <g transform="translate(9 33) scale(.68)">{doekRood()}</g>
           <Hand pose="side" x={30} y={84} rotate={74} scale={0.56} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={76} />
-        </Move>
+        </Strijkt>
       </g>
     );
   },

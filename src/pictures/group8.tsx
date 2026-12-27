@@ -1,3 +1,5 @@
+import { Strijkt } from './film';
+import { Doet, HANGT } from './doet';
 import { brandkan } from './echt/dertigste';
 import { klokkast } from './echt/negenentwintigste';
 import { vape, roker } from './echt/tiende';
@@ -18,7 +20,6 @@ import { Rook } from './echt/rook';
 import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
-import { Pose } from './poses';
 import { Arrow, Tick } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Clock } from './kitMeer';
@@ -205,7 +206,7 @@ const pictures: Record<string, () => JSX.Element> = {
       </Move>
       <g transform="translate(-4 26)">{dweilemmerLeeg()}</g>
       {/* On the intro card the mop wipes in from the left and the wet shine grows behind it */}
-      <Move kind="from" dx={-16}>
+      <Strijkt zaag n={3} ms={3200} dx={-12} turn={9} at={[62, 12]}>
         {/* Stick */}
         <path d="M62 12L38 88" stroke={PAL.wood} strokeWidth="5.5" strokeLinecap="round" />
         <path d="M61 14L58 24" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
@@ -213,7 +214,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <rect x="30" y="84" width="16" height="8" rx="3" fill={PAL.steel} />
         {mopdraden()}
         <Motion x={28} y={98} dir={-160} spread={40} n={2} len={6} gap={14} color={PAL.sky} width={3} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 
@@ -229,11 +230,15 @@ const pictures: Record<string, () => JSX.Element> = {
       <g transform="translate(-4 18) scale(.83)">{gladplas()}</g>
       <WetSign x={96} y={104} s={0.5} />
       {/* The slipping figure: legs fly forward, arms up */}
-      <Move kind="tip" turn={20} at={[46, 100]} once>
-        <Pose who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" open thighFront
+      <Doet ms={2700} loopt={2} deel={0.44}
+        momenten={[
+          [0.44, { x: 36, y: 62.4, lean: 2, near: [46, 100.6], nearFoot: 0, far: [25, 98.6], farFoot: 20, ...HANGT }],
+          [0.56, { x: 37, y: 62.4, lean: 12, near: [58, 100], nearFoot: -8, far: [27, 99.6], farFoot: 10, nearArm: [[12, -20], [22, -22]], farArm: [[-10, -19], [-19, -24]] }],
+          [0.78, { x: 39, y: 62, lean: -20, near: [74, 74], nearFoot: -45, far: [54, 99], farFoot: -8, nearArm: [[8, -34], [15, -45]], farArm: [[-24, -29], [-31, -41]] }],
+        ]}
+        who="bram" x={40} y={70} s={0.94} lean={-34} emotion="afraid" open thighFront
           near={[[20, -4], [36, -14]]} nearFoot={-62} far={[[13, 13], [28, 22]]} farFoot={-28}
           nearArm={[[2, -31], [10, -44]]} farArm={[[-27, -25], [-33, -38]]} />
-      </Move>
       <Move kind="show">
         <Motion x={60} y={98} dir={0} spread={30} n={2} len={8} gap={6} color={PAL.sky} width={3.2} />
       </Move>
@@ -259,13 +264,13 @@ const pictures: Record<string, () => JSX.Element> = {
           <circle cx="92" cy="33" r="1.200" />
         </g>
       </Move>
-      <Move kind="from" dx={-20} dy={-5}>
+      <Strijkt zaag n={3} ms={3000} dx={-20} dy={-5}>
         <g transform="translate(4 -12)">
         {/* The cloth, bunched on the shelf under the hand */}
         <g transform="translate(16 26) scale(.62)">{doekGeel()}</g>
         <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
         </g>
-      </Move>
+      </Strijkt>
     </g>
   ),
 
@@ -487,19 +492,16 @@ const pictures: Record<string, () => JSX.Element> = {
     <g>
       <Tap x={64} y={22} s={1} />
       <Stream x={68} y0={24} y1={64} w={7} />
-      <Move kind="from" dx={14}>
-        <Move kind="then" dx={-14}>
+      <Strijkt dx={14} n={4} ms={3000} zaag>
           {/* The right hand, palm up, from the right */}
           <Hand pose="palm" x={96} y={80} rotate={-90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
-        </Move>
-      </Move>
+      </Strijkt>
       {/* Foam between the hands */}
       <g fill={PAL.white} stroke={PAL.ice} strokeWidth="1.8">
         <circle cx="54" cy="71" r="5.4" />
         <circle cx="66" cy="72" r="4.4" />
       </g>
-      <Move kind="from" dx={-14}>
-        <Move kind="then" dx={14}>
+      <Strijkt dx={-14} n={4} ms={3000} zaag>
           {/* The left hand, palm down, from the left, over it */}
           <Hand pose="side" x={24} y={62} rotate={90} scale={1.15} skin={SKIN.amina} sleeve={[PAL.sky, PAL.skyShade]} />
           {/* Foam on its back */}
@@ -508,8 +510,7 @@ const pictures: Record<string, () => JSX.Element> = {
             <circle cx="57" cy="50" r="5" />
             <circle cx="36" cy="53" r="4.4" />
           </g>
-        </Move>
-      </Move>
+      </Strijkt>
       <g fill="#e3f5ff" stroke={PAL.sky} strokeWidth="1.6">
         <circle cx="30" cy="32" r="4.6" />
         <circle cx="94" cy="50" r="4" />

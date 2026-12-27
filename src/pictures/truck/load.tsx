@@ -1,11 +1,11 @@
-import { laadruimteScheef } from '../echt/zeventiende';
+import { laadruimteScheef, ladingScheef } from '../echt/zeventiende';
 import { vrachtLading } from '../echt/zestiende';
 import { bandOverLading } from '../echt/vijftiende';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, Shade, Shine } from '../kit';
-import { laadklep } from '../echt/achterkant';
+import { Ground, PAL, Shade, Shine, Move } from '../kit';
+import { klepplaat, laadklep } from '../echt/achterkant';
 
 /**
  * Word pictures of "Securing the load" (u.truck, l.load): de oplegger, de lading, de laadklep, de
@@ -67,7 +67,8 @@ export default {
   // "de laadklep": the tail lift — the back of a lorry, side on: the steel platform hangs half-way
   // between the floor of the box and the road, on its lift arms, with a pallet and a box on it and
   // an orange marker flag on its outer corner ("lossen" is the arrow out to the floor).
-  'w.laadklep': laadklep,
+  // On the intro card the platform comes up from the road.
+  'w.laadklep': () => <g>{laadklep()}<Move kind="from" dy={12} once>{klepplaat()}</Move></g>,
 
   // "de spanband": the ratchet strap — a thick orange strap with the steel ratchet buckle in the
   // middle (the toothed wheel, the strap wound on it, the lever with its black grip) and a steel
@@ -76,10 +77,12 @@ export default {
 
   // "verschuiven": to shift — inside the trailer, seen from the open back: the stack of boxes has
   // slid to the right wall and leans against it; a dashed outline on the floor in the middle shows
-  // where it stood, a small arrow goes from there to it. A still picture (no movement in this unit).
+  // where it stood, a small arrow goes from there to it.
+  // On the intro card the boxes slide from the middle to the wall.
   'w.verschuiven': () => (
     <g>
       {laadruimteScheef()}
+      <Move kind="from" dx={-46} once>{ladingScheef()}</Move>
       <Arrow from={[38, 68]} to={[70, 68]} color={PAL.sky} width={6} head={10} />
     </g>
   ),

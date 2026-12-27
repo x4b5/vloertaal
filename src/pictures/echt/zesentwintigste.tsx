@@ -52,14 +52,16 @@ export const koortsthermometer = teken('koortsthermometer', (p) => p.g('rotate(2
 }));
 
 /** A place that is closed off: two posts on rubber feet with two lengths of barrier tape that hang and twist. */
+/** Barrier tape between two posts: the tape by itself, so that it can be pulled out ("afzetten"). */
 export const afzetlint = teken('afzetlint', (p) => {
-  p.grond(240, 416, 214, 14, 0.36);
   const lint = (y: number, z: number, k: number) => {
     const f = (x: number) => y + z * Math.sin(((x - 84) / 312) * Math.PI) + Math.sin(x / 36 + k) * 4; const h = (x: number) => 27 + Math.sin(x / 50 + k) * 7; const n = 60; const b = (a: number, c: number) => { let d = ''; const r: string[] = []; for (let i = 0; i <= 6; i++) { const x = a + ((c - a) * i) / 6; d += `${i ? 'L' : 'M'}${x.toFixed(0)} ${f(x).toFixed(0)}`; r.push(`L${x.toFixed(0)} ${(f(x) + h(x)).toFixed(0)}`); } return `${d}${r.reverse().join('')}Z`; };
     p.p(b(84, 396), '#20282e', { o: 0.15, t: 'translate(3 9)' }).p(b(84, 396), p.lin(84, 0, 396, 0, [0, '#c3cdd2'], [0.2, '#ffffff'], [0.45, '#dbe2e6'], [0.7, '#ffffff'], [1, '#b4c0c6']));
     p.in(b(84, 396), () => { for (let i = 0; i < 9; i++) { const x = 78 + i * 38; const y0 = f(x) - 22; p.p(`M${x + 16} ${y0}H${x + 35}L${x + 13} ${y0 + n + 12}H${x - 6}Z`, p.lin(84, 0, 396, 0, [0, '#a81c1c'], [0.25, '#f0453a'], [0.5, '#c22a24'], [0.75, '#f0453a'], [1, '#8b1420'])); } });
   };
   lint(158, 26, 0); lint(268, 34, 2);
+});
+export const afzetpalen = teken('afzetpalen', (p) => {
   for (const x of [74, 406]) {
     p.p(`M${x - 48} 404L${x - 36} 376H${x + 36}L${x + 48} 404C${x + 48} 414 ${x - 48} 414 ${x - 48} 404Z`, p.lin(x - 48, 0, x + 48, 0, [0, '#59666e'], [0.35, '#39434a'], [1, '#0b0f12'])).l(`M${x - 34} 379H${x + 34}`, '#93a1a9', 3, { o: 0.7 });
     p.v(`M${x - 15} 104H${x + 15}V382C${x + 15} 388 ${x - 15} 388 ${x - 15} 382Z`, p.lin(x - 15, 0, x + 15, 0, [0, '#b4c0c6'], [0.3, '#ffffff'], [1, '#8d9ba3']), () => { for (const y of [130, 222, 314]) p.p(`M${x - 18} ${y}C${x - 10} ${y + 7} ${x + 10} ${y + 7} ${x + 18} ${y}V${y + 44}C${x + 10} ${y + 51} ${x - 10} ${y + 51} ${x - 18} ${y + 44}Z`, p.lin(x - 15, 0, x + 15, 0, [0, '#a81c1c'], [0.3, '#ff7a6a'], [1, '#8b1420'])); });
@@ -82,9 +84,12 @@ export const melkarm = teken('melkarm', (p) => {
 });
 
 /** A step ladder with one foot on a stone. */
-export const wiebeltrap = teken('wiebeltrap', (p) => {
+/** A ladder with one foot on a stone ("wiebelen"): the stone, then the ladder, which rocks. */
+export const wiebelsteen = teken('wiebelsteen', (p) => {
   p.grond(248, 424, 190, 12, 0.36);
   p.p('M302 420C300 400 312 386 330 380C346 372 366 378 374 394C382 402 384 412 382 420Z', p.rad(330, 390, 60, 44, [0, '#e4eaed'], [0.5, '#93a1a9'], [1, '#4a565e'])).l('M326 394L340 402L336 414M352 386L362 398', '#59666e', 3, { o: 0.7 });
+});
+export const wiebeltrap = teken('wiebeltrap', (p) => {
   p.g('translate(342 376.800) rotate(-6.500) translate(-356 -388)', () => {
     const buis = (a: number, b: number, c: number, d: number, w: number, s: Stop[]) => p.p(`M${a - w} ${b}H${a + w}L${c + w} ${d}H${c - w}Z`, p.lin(Math.min(a, c) - w, 0, Math.max(a, c) + w, 0, ...s));
     const DIEP: Stop[] = [[0, '#59666e'], [0.5, '#93a1a9'], [1, '#39434a']];
