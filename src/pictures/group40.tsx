@@ -1,5 +1,4 @@
-import { WritingHand } from './handwerk';
-import { Armen, Romp, Tafelarm } from './echt/tafelmens';
+import { Armen, Romp, Schrijfarm } from './echt/tafelmens';
 import { leuning, tafelblad, tafelvlak } from './echt/aantafel';
 import { lamp } from './echt/werkspul';
 import type { JSX } from 'react';
@@ -93,8 +92,7 @@ export default {
       {tafelvlak()}
       {[21, 60, 99].map((x) => <g key={x} transform={`translate(${x} 109) scale(.72)`}>{tafelblad()}</g>)}
       <Armen who="amina" x={21} y={85} k={0.46} sleeve={[PAL.green, PAL.greenShade]} wat="l" />
-      <WritingHand x={20} y={107} scale={0.3} rotate={-24} skin={SKIN.amina} arm={0} />
-      <Tafelarm who="amina" x={21} y={85} scale={0.46} side="r" elbow={[37.500, 93]} to={[33, 103]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Schrijfarm who="amina" x={21} y={85} scale={0.46} elbow={[41, 91.500]} pen={[21, 107.500]} s={0.29} sleeve={[PAL.green, PAL.greenShade]} />
       <Armen who="henk" x={60} y={85} k={0.46} />
       <Armen who="bram" x={99} y={85} k={0.46} sleeve={[PAL.blue, PAL.blueShade]} />
       <Bubble x={64} y={3} w={36} h={21} naar={[68, 60, 78]}>

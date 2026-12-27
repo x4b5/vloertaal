@@ -163,12 +163,30 @@ export const KindArmen = ({ x, k, y, skin, sleeve }: { x: number; k: number; y: 
   </>
 );
 
-/** A child that writes: the left hand holds the book, the right one writes at (x + 9, 109). Draw it after the book. */
+/**
+ * The arm on the viewer's right that writes, the point of the pen at `pen`. The hand turns until its wrist runs
+ * straight on from the forearm (27 December 2026, the owner: "de arm en pols klopt niet"): give the elbow, not the turn.
+ */
+export function Schrijfarm({ who, x, y, scale: k, elbow: E, pen: [px, py], s, skin = SKIN[who], sleeve, kind, potlood, wrap = (hand) => hand }: { who: CharacterId; x: number; y: number; scale: number; elbow: Pt; pen: Pt; s: number; skin?: [string, string]; sleeve?: [string, string]; kind?: boolean; /** A yellow pencil instead of the blue pen. */ potlood?: boolean; wrap?: (hand: ReactNode) => ReactNode }) {
+  // The wrist of WritingHand lies at (57, 6) from the pen's point and its forearm runs on at 21.7 degrees, so
+  // that line passes the point at 15.5: turn it until it goes through the elbow
+  const graad = 180 / Math.PI;
+  const draai = Math.atan2(E[1] - py, E[0] - px) * graad - 21.7 + Math.asin((15.5 * s) / Math.hypot(E[0] - px, E[1] - py)) * graad;
+  const [c, z] = [Math.cos(draai / graad), Math.sin(draai / graad)];
+  const W: Pt = [px + s * (57 * c - 6 * z), py + s * (57 * z + 6 * c)];
+  return (
+    <>
+      {wrap(<WritingHand x={px} y={py} scale={s} rotate={n1(draai)} skin={skin} arm={0} {...(potlood ? { pen: [PAL.yellow, PAL.yellowShade] as [string, string], tip: PAL.card, end: PAL.redLight } : {})} />)}
+      <Tafelarm kind={kind} who={who} x={x} y={y} scale={k} side="r" elbow={E} to={[n1(W[0]), n1(W[1])]} sleeve={sleeve} />
+    </>
+  );
+}
+
+/** A child that writes: the left hand holds the book, the right one writes at (x, 109). Draw it after the book. */
 export const KindSchrijft = ({ x, k, y, skin, sleeve }: { x: number; k: number; y: number; skin: [string, string]; sleeve: [string, string] }) => (
   <>
     <Rusthand x={x - 19.4} y={100} s={0.34} rotate={26} skin={skin} />
     <Tafelarm kind who="bram" x={x} y={y} scale={k} side="l" elbow={[x - 22.4, 91]} to={[x - 19, 99.5]} sleeve={sleeve} />
-    <WritingHand x={x + 9} y={109} scale={0.36} rotate={-22} skin={skin} arm={0} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
-    <Tafelarm kind who="bram" x={x} y={y} scale={k} side="r" elbow={[x + 23.4, 91]} to={[x + 29, 105]} sleeve={sleeve} />
+    <Schrijfarm kind who="bram" x={x} y={y} scale={k} elbow={[x + 25, 90.500]} pen={[x + 1, 109]} s={0.34} skin={skin} sleeve={sleeve} potlood />
   </>
 );

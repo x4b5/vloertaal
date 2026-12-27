@@ -1,6 +1,5 @@
-import { Plaats, Rusthand, Tafelarm } from '../echt/tafelmens';
+import { Plaats, Rusthand, Schrijfarm, Tafelarm } from '../echt/tafelmens';
 import { tafelvlak } from '../echt/aantafel';
-import { WritingHand } from '../handwerk';
 import { rugtasRood } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
@@ -29,10 +28,7 @@ export default {
       </Move>
       <Rusthand x={22} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
       <Tafelarm who="amina" x={42} y={82} scale={0.62} side="l" elbow={[20, 91]} to={[22.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
-      <Move kind="turn" turn={-10} at={[66, 104]}>
-        <WritingHand x={51} y={109.500} scale={0.4} rotate={-22} skin={SKIN.amina} arm={0} />
-      </Move>
-      <Tafelarm who="amina" x={42} y={82} scale={0.62} side="r" elbow={[66, 91]} to={[73, 105.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Schrijfarm who="amina" x={42} y={82} scale={0.62} elbow={[69, 90]} pen={[46, 109.500]} s={0.37} sleeve={[PAL.green, PAL.greenShade]} wrap={(hand) => <Move kind="turn" turn={-10} at={[64, 98]}>{hand}</Move>} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

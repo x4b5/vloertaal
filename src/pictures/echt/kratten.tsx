@@ -124,9 +124,3 @@ export const bungalow = teken('bungalow', (p) => {
   vel(p, r, [[-22, -72, 116], [l + 22, -72, 116], [l + 22, 0, 142], [-22, 0, 142]], p.lin(0, r(0, 0, 142)[1], 0, r(l, -72, 116)[1], [0, '#a04a32'], [1, '#d07a58'])); vel(p, r, [[-22, -72, 106], [l + 22, -72, 106], [l + 22, -72, 116], [-22, -72, 116]], '#7d3322');
 });
 
-/** A piece of a brick front with the gutter above it: what hangs on it is drawn on top. x 32 to 448, y 80 to 440. */
-export const muurstuk = teken('muurstuk', (p) => {
-  metselwerk(p, 32, 84, 416, 356, { sl: 60, sh: 21, voeg: 4 });
-  p.p('M12 78H468V98C468 108 460 112 448 112H32C20 112 12 108 12 98Z', p.lin(0, 78, 0, 112, [0, '#dfe5e8'], [0.4, '#98a5ad'], [1, '#4b565e'])).p('M32 112H448V128H32Z', '#1b1a2a', { o: 0.25 }).p('M44 30H436L468 80H12Z', p.lin(0, 30, 0, 80, [0, '#6c7a84'], [1, '#2d373e']));
-  for (let i = 0; i < 15; i++) p.l(`M${50 + i * 27} 32L${20 + i * 31} 78`, '#171d22', 2, { o: 0.4 }); p.l('M34 48H446M22 64H458', '#171d22', 2, { o: 0.4 }).l('M16 82H464', '#ffffff', 2.6, { o: 0.7 });
-});

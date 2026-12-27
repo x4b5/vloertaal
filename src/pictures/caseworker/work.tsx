@@ -8,7 +8,8 @@ import type { JSX } from 'react';
 import { Arrow, CurveArrow } from '../kitMeer';
 import { QuestionMark, Ground, PAL, r1 } from '../kit';
 import { HardHat } from '../kitMeer';
-import { Bust } from '../bust';
+import { Bust, Figure } from '../bust';
+import { timmerbank, vuisthamer } from '../echt/eenendertigste';
 
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
 function Note({ x, y, w = 52, h = 30, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
@@ -22,17 +23,6 @@ function Loaf({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
       <path d="M-15 0Q-19 -5 -15 -10Q-10 -16 0 -16Q10 -16 15 -10Q19 -5 15 0Z" fill={PAL.cardShade} />
       <path d="M-14 -3Q-16 -7 -12 -10.6Q-7 -14.6 0 -14.6Q7 -14.6 11 -10.6Q13 -7 10 -3Z" fill={PAL.card} />
       <path d="M-8 -5L-4.4 -12M-1.4 -5L2.2 -12.4M5.4 -5L8.4 -11" stroke={PAL.tape} strokeWidth="2.6" />
-    </g>
-  );
-}
-
-/** A claw hammer, the grip in the hand on (x, y), its head at the top. */
-function Hammer({ x, y }: { x: number; y: number }) {
-  return (
-    <g transform={`translate(${x} ${y}) rotate(10) scale(0.86)`}>
-      <rect x="-2.4" y="-22" width="4.8" height="36" rx="1.2" fill={PAL.orange} />
-      <path d="M-8 -28H9V-20.4H-3Q-7 -21 -11 -18Q-11 -25 -8 -28Z" fill={PAL.steelDark} />
-      <rect x="8" y="-29.4" width="4.6" height="10.4" rx="1" fill={PAL.steel} />
     </g>
   );
 }
@@ -68,32 +58,19 @@ export default {
     </g>
   ),
 
-  // "de werkervaringsplek": the work experience place — Jada learns at a workbench: she drives a nail
-  // into a plank with a hammer; her colleague Henk stands next to her. Above them a star: her
-  // experience grows. No money: usually there is no wage. A memory picture ('hook').
+  // "de werkervaringsplek": the work experience place — Jada learns at a workbench: she stands and drives a
+  // nail into a plank, her fist round the hammer; her colleague Henk stands across and shows her where. Above
+  // them a star: her experience grows. No money: usually there is no wage. A memory picture ('hook').
+  // Standing, not at a table (27 December 2026, the owner: "misschien niet aan tafel?").
   'w.werkervaringsplek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={starPath(62, 15, 13)} fill={PAL.yellowShade} transform="translate(1.200 1.600)" />
-      <path d={starPath(62, 15, 13)} fill={PAL.yellow} />
-      <Plaats who="henk" x={92} y={87} k={0.54}>
-        <Bust who="henk" x={92} y={87} scale={0.54} bold expr="pleased" gaze={[1, 1]} flip />
-      </Plaats>
-      <Plaats who="jada" x={29} k={0.56}>
-        <Bust who="jada" x={29} y={84} scale={0.56} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 58, y: 70, rotate: 6, scale: 0.4, elbow: [50, 84], keep: true, hold: <Hammer x={59} y={63.500} /> }]} />
-      </Plaats>
-      {tafelvlak()}
-      {/* The plank with the nail */}
-      <path d="M45 104H93L97 111H44Z" fill={PAL.brown} opacity=".3" />
-      <path d="M46 98H88L92 103.500H45Z" fill={PAL.cardLight} />
-      <path d="M45 103.500H92V108H45Z" fill={PAL.cardShade} />
-      <path d="M50 100H70M58 101.700H84" stroke={PAL.cardShade} strokeWidth=".800" opacity=".7" />
-      <path d="M70.700 92.500L71 100.500L71.800 100.700L72.200 92.500Z" fill={PAL.steelDark} />
-      <path d="M71 93L71.200 99.500" fill="none" stroke={PAL.white} strokeWidth=".4" opacity=".7" />
-      <ellipse cx="71.500" cy="92.400" rx="2.400" ry="1" fill={PAL.steelDark} />
-      <ellipse cx="71.500" cy="91.900" rx="2.400" ry="1" fill={PAL.steel} />
-      <Rusthand x={18} y={100} s={0.35} rotate={14} skin={SKIN.jada} />
-      <Tafelarm who="jada" x={29} y={84} scale={0.56} side="l" elbow={[9, 92]} to={[17.500, 99.500]} />
-      <Armen who="henk" x={92} y={87} k={0.54} wat="r" />
+      <path d={starPath(64, 13, 10)} fill={PAL.yellowShade} transform="translate(1 1.400)" />
+      <path d={starPath(64, 13, 10)} fill={PAL.yellow} />
+      <Figure who="henk" x={103} y={108} s={0.94} step={0.15} left expr="pleased" gaze={[1, 1]} near={[[12, -56], [21, -50.500]]} />
+      {timmerbank()}
+      <Figure who="jada" x={29} y={110} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[13, -58], [25, -63]]} far={[[17, -56], [30, -48]]}>
+        <g transform="translate(25 -63) rotate(-12)">{vuisthamer()}</g>
+      </Figure>
     </g>
   ),
 

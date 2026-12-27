@@ -1,3 +1,6 @@
+import { tafelvlak } from './echt/aantafel';
+import { Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
+import { toetsenvlak } from './echt/eenendertigste';
 import { wachtwoordveld } from './echt/dertigste';
 import { bureaucomputer } from './echt/vijfentwintigste';
 import { nummer } from './echt/vierde';
@@ -240,25 +243,22 @@ export default {
   // "typen": two hands with fingers on a keyboard, tapping
   // On the intro card: both hands come down onto the keys, then the tap lines.
   'w.typen': () => (
-    <g>
-      {/* Keyboard, seen from the front and a little from above */}
-      <path d="M12 46H108L114 78H6Z" fill={PAL.slate} />
-      <path d="M6 78H114V84Q114 86 112 86H8Q6 86 6 84Z" fill={PAL.slateDark} />
-      {Array.from({ length: 3 }, (_, r) =>
-        Array.from({ length: 8 }, (_, c) => (
-          <rect key={`${r}-${c}`} x={15 + c * 11.6 - r * 1.6} y={50 + r * 9} width="9" height="6.4" rx="1.6" fill={PAL.paperShade} />
-        )),
-      )}
-      <rect x="34" y="73" width="52" height="4" rx="1.6" fill={PAL.paperShade} />
-      {/* Hands from below, a finger down on a key */}
-      <Move kind="from" dy={18}>
-        {/* An index finger on a key, seen from the side (hands of 5 December 2026, pose "press") */}
-        <Hand pose="press" x={25.5} y={95} scale={0.72} rotate={14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-        <Hand pose="press" x={92.5} y={95} scale={0.72} rotate={-14} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="jada" x={60} k={0.62} y={82}>
+        <Bust who="jada" x={60} y={82} scale={0.62} expr="neutral" gaze={[0, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      {toetsenvlak()}
+      {/* Her fingers come down on the keys, out of her sleeves */}
+      <Move kind="from" dy={-3}>
+        <Rusthand x={45} y={93} s={0.36} rotate={52} skin={SKIN.jada} />
+        <Rusthand x={75} y={93} s={0.36} rotate={-52} mirror skin={SKIN.jada} />
       </Move>
+      <Tafelarm who="jada" x={60} y={82} scale={0.62} side="l" elbow={[37.500, 86]} to={[44.500, 92.500]} />
+      <Tafelarm who="jada" x={60} y={82} scale={0.62} side="r" elbow={[82.500, 86]} to={[75.500, 92.500]} />
       <Move kind="show">
-        <Motion x={34} y={58} dir={-90} spread={80} len={6} gap={7} color={PAL.sky} width={2.8} />
-        <Motion x={86} y={58} dir={-90} spread={80} len={6} gap={7} color={PAL.sky} width={2.8} />
+        <Motion x={25} y={102} dir={180} spread={70} len={5} gap={4} color={PAL.sky} width={2.400} />
+        <Motion x={95} y={102} dir={0} spread={70} len={5} gap={4} color={PAL.sky} width={2.400} />
       </Move>
     </g>
   ),

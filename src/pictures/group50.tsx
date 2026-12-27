@@ -1,7 +1,6 @@
 import { autospiegel } from './echt/achtentwintigste';
 import { stellingplek } from './echt/zeventiende';
 import { omleiding } from './echt/zestiende';
-import { autozij } from './echt/tiende';
 import { deukplek } from './echt/elfde';
 import { schade } from './echt/vijfde';
 import { file } from './echt/derde';
@@ -18,7 +17,7 @@ import { Bust } from './bust';
 import { Arrow, ExclaimMark } from './kitMeer';
 import { Box, QuestionMark, Ground, Move, PAL, Shade } from './kit';
 import { Clock } from './kitMeer';
-import { Bus, vrachtwagen } from './echt/voertuigen';
+import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
 import { pompwagen } from './echt/heffen';
 
@@ -299,8 +298,8 @@ export default {
   // "de deuk": the dent — the side of a blue car: the door is pushed in, the light bends round the dent.
   'w.deuk': () => (
     <g>
-      {autozij()}
-      {deukplek()}
+      <Auto x={85} y={108} s={1.7} />
+      <g transform="translate(15 9) scale(.7)">{deukplek()}</g>
     </g>
   ),
 

@@ -1,6 +1,5 @@
-import { Plaats, Rusthand, Tafelarm } from './tafelmens';
+import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './tafelmens';
 import { tafelvlak } from './aantafel';
-import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Hand, Motion, Move, PAL, SKIN, limb } from '../kit';
@@ -41,8 +40,7 @@ export const verklaring = (doos: JSX.Element) => (
     <path d="M73.500 97.500H92M72.800 101H97M71.800 104.800H94M71 108.800H83" stroke={PAL.navy} strokeWidth="1.100" />
     <Rusthand x={56} y={100} s={0.36} rotate={26} skin={SKIN.jada} />
     <Tafelarm who="jada" x={76} y={82} scale={0.62} side="l" elbow={[54, 91]} to={[56.500, 99.500]} />
-    <WritingHand x={84.500} y={109} scale={0.38} rotate={-22} skin={SKIN.jada} arm={0} />
-    <Tafelarm who="jada" x={76} y={82} scale={0.62} side="r" elbow={[99, 91]} to={[105.500, 105]} />
+    <Schrijfarm who="jada" x={76} y={82} scale={0.62} elbow={[104, 90]} pen={[83, 109]} s={0.36} />
   </g>
 );
 

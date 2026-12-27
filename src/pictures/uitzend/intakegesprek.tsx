@@ -1,9 +1,8 @@
-import { Armen, Plaats, Tafelarm } from '../echt/tafelmens';
+import { Armen, Plaats, Schrijfarm } from '../echt/tafelmens';
 import { tafelblad, tafelvlak } from '../echt/aantafel';
-import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
 import { Dots } from '../kitMeer';
-import { PAL, SKIN } from '../kit';
+import { PAL } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Bust } from '../bust';
 
@@ -24,10 +23,9 @@ export default {
       </Bubble>
       {tafelvlak()}
       <Armen who="amina" x={31} k={0.56} sleeve={[PAL.green, PAL.greenShade]} />
-      <g transform="translate(80 108) scale(0.95)">{tafelblad()}</g>
+      <g transform="translate(87 108.500) scale(0.9)">{tafelblad()}</g>
       <Armen who="bram" x={89} wat="l" sleeve={[PAL.blue, PAL.blueShade]} />
-      <WritingHand x={83} y={107} scale={0.36} rotate={-24} skin={SKIN.bram} arm={0} />
-      <Tafelarm who="bram" x={89} y={84} scale={0.56} side="r" elbow={[110, 93]} to={[98.500, 103]} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Schrijfarm who="bram" x={89} y={84} scale={0.56} elbow={[113, 91]} pen={[91, 108]} s={0.35} sleeve={[PAL.blue, PAL.blueShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

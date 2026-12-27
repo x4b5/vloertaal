@@ -1,4 +1,4 @@
-import { Armen, Plaats, Tafelarm } from '../echt/tafelmens';
+import { Armen, Plaats, Schrijfarm } from '../echt/tafelmens';
 import { tafelblad, tafelvlak } from '../echt/aantafel';
 import { BustBody } from '../bustBody';
 import { BLOND, JAS, TRUI, VreemdeKop } from '../leven/vreemde';
@@ -57,10 +57,9 @@ export default {
       <Bubble x={42} y={2} w={34} h={20} naar={[43, 52, 52]}><Dots cx={59} cy={12} gap={8} r={2.8} /></Bubble>
       {tafelvlak()}
       <Armen who="jada" x={31} k={0.56} />
-      <g transform="translate(84 109) scale(0.8)">{tafelblad()}</g>
+      <g transform="translate(89 109) scale(0.8)">{tafelblad()}</g>
       <Armen who="henk" x={89} wat="l" />
-      <WritingHand x={83} y={107} scale={0.36} rotate={-24} skin={SKIN.henk} arm={0} />
-      <Tafelarm who="henk" x={89} y={84} scale={0.56} side="r" elbow={[110, 93]} to={[98.500, 103]} />
+      <Schrijfarm who="henk" x={89} y={84} scale={0.56} elbow={[113, 91]} pen={[91, 108]} s={0.35} />
     </g>
   ),
 
