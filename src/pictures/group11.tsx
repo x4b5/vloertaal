@@ -1,4 +1,4 @@
-import { Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
+import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './echt/tafelmens';
 import { tafelvlak } from './echt/aantafel';
 import { klokBlauw } from './echt/dertigste';
 import { JAS, TRUI, VreemdeKop } from './leven/vreemde';
@@ -291,8 +291,7 @@ export default {
       <rect x="38.500" y="103" width="4" height="3.600" rx=".7" fill="none" stroke={PAL.line} strokeWidth="1.100" />
       <Rusthand x={24} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
       <Tafelarm who="amina" x={44} y={82} scale={0.62} side="l" elbow={[22, 91]} to={[24.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
-      <WritingHand x={49} y={109.500} scale={0.4} rotate={-22} skin={SKIN.amina} arm={0} pen={[PAL.yellow, PAL.yellowShade]} tip={PAL.card} end={PAL.redLight} />
-      <Tafelarm who="amina" x={44} y={82} scale={0.62} side="r" elbow={[67.500, 91]} to={[71.500, 105.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Schrijfarm who="amina" x={44} y={82} scale={0.62} elbow={[71, 90]} pen={[46, 109]} s={0.37} sleeve={[PAL.green, PAL.greenShade]} potlood />
       {/* Stopwatch */}
       <rect x={90} y={10} width={8} height={7} rx="2" fill={PAL.slate} />
       <circle cx={94} cy={34} r={18} fill={PAL.redShade} />

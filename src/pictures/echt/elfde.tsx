@@ -92,7 +92,7 @@ export const stenenboog = teken('stenenboog', (p) => {
   p.l('M122 250A118 118 0 0 1 358 250', '#5b2a86', 17).l('M122 248A118 118 0 0 1 358 248', '#9a5fd0', 11);
 });
 
-/** A dent in the door of a car: the paint folds in, the light bends round the edge. In the box of `autodeur`. */
+/** A dent in the door of a car: the paint folds in, the light bends round the edge. Drawn in its own box, set on a door of `Auto`. */
 export const deukplek = teken('deukplek', (p) => {
   const d = 'M196 318C190 300 214 290 238 294C262 284 306 290 318 312C332 330 316 352 292 356C264 368 222 362 208 346C196 340 192 330 196 318Z';
   p.gloed(256, 326, 92, 54, '#0a2038', 0.5).p(d, p.rad(250, 312, 78, 48, [0, '#0f3357'], [0.5, '#1a5488'], [1, '#2f7ab8']));

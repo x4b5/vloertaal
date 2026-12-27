@@ -1,5 +1,5 @@
 import { metselwerk, kopwand } from './steen';
-import { blok, teken, tint } from './teken';
+import { blok, teken } from './teken';
 
 /** Places seen a little from above and small scenes round a hand, in "Echt licht". */
 
@@ -24,19 +24,6 @@ export const afzethek = teken('plaats-hek', (p) => {
     p.p(`M292 ${y + 26}L300 ${y + 23}V${y + 82}L292 ${y + 86}Z`, '#8f9ba2').p(`M222 ${y}L230 ${y - 3}L300 ${y + 23}L292 ${y + 26}Z`, '#e6ebee');
   }
   p.p(blok(243, 74, 14, 22, 4), '#39434a').e(250, 70, 17, 17, '#a35606').e(250, 68, 16, 16, p.rad(244, 62, 22, 22, [0, '#fff0b0'], [0.5, '#ffb02e'], [1, '#c26a05']));
-});
-
-/** The pavement along a street, seen a little from above: grey slabs, the kerb, asphalt with its line. Walk at y 310. */
-export const stoep = teken('plaats-stoep', (p) => {
-  p.p('M16 250H464V342H16Z', '#8f8a80');
-  const rij = [[250, 24], [274, 29], [303, 36]] as const;
-  rij.forEach(([y, h], r) => { const w = 52 + r * 8; for (let i = -1; i < 9; i++) { const x = 16 + i * w + (r % 2 ? w / 2 : 0); const [a, b] = [Math.max(16, x + 1.5), Math.min(464, x + w - 1.5)]; if (b <= a) continue; const c = tint('#b9b4a9', los(r * 9 + i + 4, 0.26) - 0.13); p.p(`M${a} ${y + 1.5}H${b}V${y + h - 1.5}H${a}Z`, c).l(`M${a + 1} ${y + 2.5}H${b - 1}`, '#e6e2d8', 1.6, { o: 0.7 }); for (let k = 0; k < 7; k++) p.e(a + los(i * 7 + k + r, b - a), y + 4 + los(k + i, h - 8), 1.6, 1, k % 2 ? '#7d786e' : '#d9d5ca', { o: 0.7 }); } });
-  p.p('M16 339H464V356H16Z', p.lin(0, 339, 0, 356, [0, '#dedbd3'], [1, '#c3bfb5'])).p('M16 356H464V378H16Z', p.lin(0, 356, 0, 378, [0, '#8f8b82'], [1, '#6a675f']));
-  for (let i = 0; i < 5; i++) p.l(`M${64 + i * 92} 340V377`, '#5b5850', 2.4, { o: 0.7 });
-  p.p('M16 378H464V452H16Z', p.lin(0, 378, 0, 452, [0, '#2f373d'], [0.3, '#4a5359'], [1, '#3a4248']));
-  for (let i = 0; i < 160; i++) p.e(16 + los(i, 448), 382 + los(i + 60, 68), 1.5, 1.1, i % 3 ? '#6b757c' : '#1f262b', { o: 0.7 });
-  for (let i = 0; i < 4; i++) p.p(`M${34 + i * 116} 412H${100 + i * 116}L${98 + i * 116} 421H${30 + i * 116}Z`, '#f4f2ea', { o: 0.92 });
-  p.l('M88 380C92 384 120 384 124 380', '#14191c', 2).p(blok(300, 379, 52, 9, 1), '#14191c').l('M308 381V387M316 381V387M324 381V387M332 381V387M340 381V387', '#6b757c', 2.4);
 });
 
 /** A station platform in perspective: a yellow train in the distance, the platform with its safety line, the roof and a sign. Stand at about (300, 400). */

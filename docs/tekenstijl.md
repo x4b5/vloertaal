@@ -1075,3 +1075,6 @@ The owner: "leg de lat nog iets hoger". A picture is good when all of this holds
 - **No plain shapes for real things**: no bare circle, bar or row of dashes where the thing itself can be drawn.
 - **One moment, one idea**: at most two signs (arrow, tick, stripes) beside the thing itself.
 - **It looks like the thing the learner meets** at work, in the shop or in the street.
+- **Who writes**: `Schrijfarm` (`echt/tafelmens.tsx`); it turns the hand so that the wrist runs straight on from the forearm.
+- **A handle goes through the fist, across the fingers**, never along the forearm: a hammer in a fist whose fingers stand
+  upright lies level, and its end comes out on the other side of the hand.

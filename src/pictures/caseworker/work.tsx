@@ -29,8 +29,8 @@ function Loaf({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 /** A claw hammer, the grip in the hand on (x, y), its head at the top. */
 function Hammer({ x, y }: { x: number; y: number }) {
   return (
-    <g transform={`translate(${x} ${y}) rotate(10) scale(0.86)`}>
-      <rect x="-2.4" y="-22" width="4.8" height="36" rx="1.2" fill={PAL.orange} />
+    <g transform={`translate(${x} ${y}) rotate(66) scale(0.8)`}>
+      <rect x="-2.400" y="-22" width="4.800" height="33" rx="1.200" fill={PAL.orange} />
       <path d="M-8 -28H9V-20.4H-3Q-7 -21 -11 -18Q-11 -25 -8 -28Z" fill={PAL.steelDark} />
       <rect x="8" y="-29.4" width="4.6" height="10.4" rx="1" fill={PAL.steel} />
     </g>
@@ -73,13 +73,13 @@ export default {
   // experience grows. No money: usually there is no wage. A memory picture ('hook').
   'w.werkervaringsplek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={starPath(62, 15, 13)} fill={PAL.yellowShade} transform="translate(1.200 1.600)" />
-      <path d={starPath(62, 15, 13)} fill={PAL.yellow} />
-      <Plaats who="henk" x={92} y={87} k={0.54}>
-        <Bust who="henk" x={92} y={87} scale={0.54} bold expr="pleased" gaze={[1, 1]} flip />
+      <path d={starPath(63, 14, 11)} fill={PAL.yellowShade} transform="translate(1.200 1.600)" />
+      <path d={starPath(63, 14, 11)} fill={PAL.yellow} />
+      <Plaats who="henk" x={96} y={86} k={0.5}>
+        <Bust who="henk" x={96} y={86} scale={0.5} bold expr="pleased" gaze={[1, 1]} flip />
       </Plaats>
       <Plaats who="jada" x={29} k={0.56}>
-        <Bust who="jada" x={29} y={84} scale={0.56} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 58, y: 70, rotate: 6, scale: 0.4, elbow: [50, 84], keep: true, hold: <Hammer x={59} y={63.500} /> }]} />
+        <Bust who="jada" x={29} y={84} scale={0.56} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 55, y: 72, rotate: -4, scale: 0.4, elbow: [52, 86], keep: true, hold: <Hammer x={56.500} y={65.500} /> }]} />
       </Plaats>
       {tafelvlak()}
       {/* The plank with the nail */}
@@ -93,7 +93,7 @@ export default {
       <ellipse cx="71.500" cy="91.900" rx="2.400" ry="1" fill={PAL.steel} />
       <Rusthand x={18} y={100} s={0.35} rotate={14} skin={SKIN.jada} />
       <Tafelarm who="jada" x={29} y={84} scale={0.56} side="l" elbow={[9, 92]} to={[17.500, 99.500]} />
-      <Armen who="henk" x={92} y={87} k={0.54} wat="r" />
+      <Armen who="henk" x={96} y={86} k={0.5} wat="r" />
     </g>
   ),
 

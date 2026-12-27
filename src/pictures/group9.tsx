@@ -1,3 +1,4 @@
+import { fietspadland } from './echt/eenendertigste';
 import { Romp, Tafelarm } from './echt/tafelmens';
 import { avondeten, kleedvlak, leuning } from './echt/aantafel';
 import { koekenpan } from './echt/vierentwintigste';
@@ -99,13 +100,10 @@ export default {
   // white bike painted on it; a round blue bike sign beside it
   'w.fietspad': () => (
     <g>
-      <path d="M6 108L44 20H76L114 108Z" fill={PAL.leaf} opacity=".55" />
-      <Shade color="#000" opacity={0.16} at={[112, 64, 30, 60]}>
-        <path d="M20 108L50 20H70L100 108Z" fill={PAL.redShade} />
-      </Shade>
-      <path d="M26 104L52 26M94 104L68 26" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" strokeDasharray="7 6" opacity=".9" />
-      <BikeSign x={60} y={78} s={1.15} sy={0.62} w={4.2} />
-      <BikeSign x={60} y={42} s={0.55} sy={0.6} w={4} />
+      {fietspadland()}
+      <path d="M22 109L54.500 47M98 109L65.500 47" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" strokeDasharray="7 6" opacity=".9" />
+      <BikeSign x={60} y={86} s={1} sy={0.62} w={4.2} />
+      <BikeSign x={60} y={58} s={0.42} sy={0.55} w={4} />
       {/* Blue round sign on a pole */}
       <rect x="99" y="34" width="4" height="40" rx="2" fill={PAL.steel} />
       <circle cx="101" cy="30" r="12" fill={PAL.white} />

@@ -1,3 +1,5 @@
+import { tafelvlak } from './echt/aantafel';
+import { liggendBoek } from './echt/eenendertigste';
 import { drukknop } from './echt/zesentwintigste';
 import { emmertje } from './echt/vierentwintigste';
 import { bakAchter, bakVoor, prulbak } from './echt/dagding';
@@ -107,16 +109,12 @@ export default {
   // Once and slowly (it is put down: it happens once).
   'w.leggen': () => (
     <g>
-      <Table />
+      {tafelvlak()}
       <Move kind="from" dy={-28} once>
-        <rect x="20" y="78" width="66" height="16" rx="3" fill={PAL.purple} />
-        <rect x="24" y="82" width="62" height="8" fill={PAL.paper} />
-        <path d="M26 86H84" stroke={PAL.line} strokeWidth="1.4" strokeLinecap="round" />
-        <rect x="20" y="90" width="66" height="4" rx="2" fill={PAL.purpleShade} />
+        <g transform="translate(62 98)">{liggendBoek()}</g>
         {/* The flat hand seen from the side (5 December 2026), palm down on the book */}
-        <Hand pose="side" x={20} y={69.8} rotate={90} scale={1.1} skin={SKIN.henk} sleeve={NAVY} />
+        <Hand pose="side" x={12} y={82} rotate={92} scale={0.84} skin={SKIN.henk} sleeve={NAVY} />
       </Move>
-      <Arrow from={[100, 26]} to={[100, 82]} color={PAL.sky} />
     </g>
   ),
 
@@ -169,18 +167,18 @@ export default {
   // Once and slowly (something falls: it happens once).
   'w.loslaten': () => (
     <g>
+      <Ground cx={62} cy={110} rx={46} ry={4} />
       <Move kind="drop" dy={-34} once>
-        <g transform="rotate(9 58 84)">
-          <Box x={38} y={64} w={40} h={38} depth={11} />
+        <g transform="rotate(9 86 94)">
+          <Box x={70} y={80} w={30} h={26} depth={9} />
         </g>
       </Move>
       <Move kind="show">
-        <path d="M46 34V48M60 28V46M74 34V48" stroke={PAL.line} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
+        <path d="M76 56V68M87 52V66M98 56V68" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".8" />
       </Move>
-      {/* The two flat hands seen from the side (5 December 2026), palms towards the box, opened
-          outwards: they have just let it go */}
-      <Hand pose="side" x={34} y={12} rotate={214} scale={0.88} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} mirror />
-      <Hand pose="side" x={86} y={12} rotate={146} scale={0.88} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      {/* Her arms still out in front of her, the hands open */}
+      <Figure who="jada" x={38} y={110} s={1} step={0.3} expr="thinking" gaze={[1, 1]} near={[[13, -58], [30, -66]]} far={[[16, -61], [31, -67]]} hand={false} />
+      <Hand pose="palm" x={67} y={44.500} rotate={78} mirror scale={0.3} skin={SKIN.jada} arm={0} />
     </g>
   ),
 

@@ -1,4 +1,4 @@
-import { stoep } from '../echt/plaatsen';
+import { stoepSchuin } from '../echt/eenendertigste';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 
@@ -8,9 +8,9 @@ export default {
   // pavement of grey tiles behind it Amina walking.
   'w.stoep': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {stoep()}
+      {stoepSchuin()}
       {/* Amina, walking on the pavement */}
-      <Figure who="amina" x={56} y={89.500} s={0.82} step={0.9} expr="neutral" />
+      <Figure who="amina" x={56} y={82} s={0.82} step={0.9} expr="neutral" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
