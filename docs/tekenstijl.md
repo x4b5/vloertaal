@@ -1059,5 +1059,6 @@ meanings).
 
 - A whole person who sits is a `Pose` on a real chair: the hip on the seat, the knee at the edge, the feet on the floor. Never loose legs drawn under a table.
 - People drawn as a `Bust` behind a table are a close-up. The front of that table runs out of the picture at the bottom (`Voorkant` with `floor` past 120). A low table with short feet leaves no room for their legs.
+- Better still (27 December 2026, the owner: "deze moeten nog beter"): the parts of `src/pictures/echt/aantafel.tsx`. We look down on the table top (`tafelvlak`, `kleedvlak`), a chair back (`leuning`) stands behind the shoulders, and both forearms lie on the table (`Mouwarm`, one shape from shoulder to hand) round a mug, folded, writing or explaining. On a sofa the knees show (`schootNavy`).
 - The table is as wide as the people behind it: no body may show beside or under its top.
 - A hand at your own face, or on what you point at with your back to us, shows its back: pose `rug` or `press`, not `fist` or `point`.

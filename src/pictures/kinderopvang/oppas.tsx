@@ -1,7 +1,6 @@
+import { Mouwarm, schootNavy, schootRood, zitbank, zitbankLeuningen } from '../echt/aantafel';
 import { nachtraam } from '../echt/figspul4';
-import { ArmErbij } from '../handen';
 import { prentenboek } from '../echt/boek';
-import { plaid } from '../echt/zesentwintigste';
 import type { JSX } from 'react';
 import { PAL, SKIN } from '../kit';
 import { ChildBust } from '../child';
@@ -12,21 +11,16 @@ export default {
   // toddler and reads it a picture book; the moon is in the window.
   'w.oppas': () => (
     <g strokeLinejoin="round">
-      {/* The window with the moon */}
       {nachtraam()}
-      {/* The back of the sofa */}
-      <rect x="8" y="58" width="104" height="66" rx="10" fill={PAL.purple} />
-      {/* Amina */}
-      <Bust who="amina" x={40} y={106} scale={0.66} expr="pleased" bold />
-      {/* The toddler next to her */}
-      <ChildBust x={86} y={106} scale={0.5} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="joy" />
-      {/* The arms of the sofa, and one blanket over both their laps, out of the picture at the bottom */}
-      <rect x="2" y="76" width="15" height="50" rx="6" fill={PAL.purpleLight} />
-      <rect x="103" y="76" width="15" height="50" rx="6" fill={PAL.purpleShade} />
-      {plaid()}
-      {/* The open picture book between them */}
-      <g transform="translate(32 43) scale(.52)">{prentenboek()}</g>
-      <ArmErbij from={[24, 92]} elbow={[24, 102]} to={[32, 96]} w={11} pose="pinch" rotate={52} scale={0.44} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      {zitbank()}
+      <Bust who="amina" x={42} y={104} scale={0.62} expr="pleased" bold />
+      <ChildBust x={82} y={106} scale={0.5} age="toddler" skin={SKIN.henk} hair="tails" tone="blond" lash shirt={[PAL.sky, PAL.skyShade]} expr="joy" />
+      {/* Their knees toward us, the book on them */}
+      <g transform="translate(42 104)">{schootNavy()}</g>
+      <g transform="translate(83 107) scale(.7)">{schootRood()}</g>
+      {zitbankLeuningen()}
+      <g transform="translate(33 50) scale(.5)">{prentenboek()}</g>
+      <Mouwarm from={[24, 86]} elbow={[17, 101]} to={[33, 100]} w={12} pose="velduim" rotate={70} scale={0.4} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

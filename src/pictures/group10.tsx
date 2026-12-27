@@ -1,3 +1,4 @@
+import { klokNavy } from './echt/dertigste';
 import { formulierTafel } from './echt/vierde';
 import { Biljet } from './echt/biljet';
 import { slaapkamer, stadhuis } from './echt/gangen';
@@ -508,14 +509,8 @@ export default {
     const [mx, my] = pt(cx, cy, r * 0.6, 0);
     return (
       <g>
-        <Shade color={PAL.navyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.navy} />
-        </Shade>
-        <Shade color={PAL.paperShade} opacity={1} at={[cx + r * 1.1, cy, r * 0.55, r * 1.2]}>
-          <circle cx={cx} cy={cy} r={f} fill={PAL.white} />
-        </Shade>
+        <g transform="translate(54 62) scale(1.6)">{klokNavy()}</g>
         <path d={`M${cx} ${cy}L${ax} ${ay}A${f} ${f} 0 0 1 ${bx} ${by}Z`} fill={PAL.orangeLight} />
-        <path d={`M${cx} ${cy - f * 0.78}V${cy - f * 0.9}M${cx + f * 0.78} ${cy}H${cx + f * 0.9}M${cx - f * 0.78} ${cy}H${cx - f * 0.9}`} stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${hx} ${hy}`} stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${mx} ${my}`} stroke={PAL.ink} strokeWidth="3.4" strokeLinecap="round" />
         <circle cx={cx} cy={cy} r="3.6" fill={PAL.red} />

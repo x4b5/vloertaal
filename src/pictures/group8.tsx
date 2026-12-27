@@ -1,3 +1,4 @@
+import { brandkan } from './echt/dertigste';
 import { klokkast } from './echt/negenentwintigste';
 import { vape, roker } from './echt/tiende';
 import { rookplek } from './echt/vijfde';
@@ -408,20 +409,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // "brandbaar": flammable — a red fuel can with the white diamond flame pictogram
   'w.brandbaar': () => (
     <g>
-      <Ground cx={60} cy={106} rx={38} ry={4.5} />
-      {/* Spout and handle */}
-      <path d="M30 32L20 16" stroke={PAL.redShade} strokeWidth="7" strokeLinecap="round" />
-      <path d="M58 22H84" stroke={PAL.redShade} strokeWidth="7" strokeLinecap="round" />
-      <path d="M58 22V32M84 22V32" stroke={PAL.redShade} strokeWidth="6" strokeLinecap="round" />
-      <Shade color={PAL.redShade} opacity={1} at={[104, 70, 12, 50]}>
-        <path d="M24 40L36 28H90Q96 28 96 34V98Q96 104 90 104H30Q24 104 24 98Z" fill={PAL.red} />
-      </Shade>
-      {/* Diamond pictogram */}
-      <rect x="40" y="48" width="38" height="38" rx="4" fill={PAL.white} transform="rotate(45 59 67)" />
-      <rect x="44" y="52" width="30" height="30" rx="3" fill="none" stroke={PAL.red} strokeWidth="3.4" transform="rotate(45 59 67)" />
-      <path d="M59 50Q66 58 66 66Q70 64 70 60Q75 66 74 72Q73 80 64 81H54Q46 80 45 72Q44 66 50 60Q50 66 54 66Q52 58 59 50Z" fill={PAL.ink} />
-      <rect x="47" y="82" width="24" height="3.6" rx="1.8" fill={PAL.ink} />
-      <Shine d="M30 46V90" opacity={0.45} />
+      {brandkan()}
     </g>
   ),
 

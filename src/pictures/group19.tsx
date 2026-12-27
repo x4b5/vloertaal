@@ -1,3 +1,4 @@
+import { prijslabel } from './echt/dertigste';
 import { verbandkoffer } from './echt/vijfentwintigste';
 import { Waarschuwing } from './echt/borden';
 import { mitella, mitellaBand } from './echt/lijfdingen';
@@ -5,7 +6,7 @@ import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { Blad, Voorkant } from './zitten';
 import { type JSX, type ReactNode } from 'react';
-import { Box, Ground, Hand, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Box, Ground, Hand, PAL, SKIN, Shade, limb } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
 
@@ -166,14 +167,9 @@ export default {
     <g>
       <path d="M34 34Q20 18 30 10Q40 4 46 14" fill="none" stroke={PAL.slate} strokeWidth="3.4" strokeLinecap="round" />
       <g transform="rotate(32 60 60)">
-        <path d="M22 60L40 38H100Q106 38 106 44V76Q106 82 100 82H40Z" fill={PAL.yellowShade} transform="translate(0 4)" strokeLinejoin="round" />
-        <Shade color={PAL.yellowShade} opacity={1} at={[110, 60, 14, 30]}>
-          <path d="M22 60L40 38H100Q106 38 106 44V76Q106 82 100 82H40Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="3" strokeLinejoin="round" />
-        </Shade>
-        <circle cx="38" cy="60" r="5.5" fill={PAL.white} />
+        <g transform="translate(36 60) scale(1.12)">{prijslabel()}</g>
         <EuroSign cx={74} cy={60} s={13} color={PAL.slateDark} width={5} />
       </g>
-      <Shine d="M44 30L56 22" color={PAL.yellowShine} width={3.4} opacity={0.7} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

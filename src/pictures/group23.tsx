@@ -1,3 +1,4 @@
+import { wachtwoordveld } from './echt/dertigste';
 import { bureaucomputer } from './echt/vijfentwintigste';
 import { nummer } from './echt/vierde';
 import { Padlock } from './gedeeld';
@@ -186,13 +187,8 @@ export default {
   // "het wachtwoord": a password field with hidden dots, and a padlock
   'w.wachtwoord': () => (
     <g>
-      <rect x="12" y="58" width="96" height="34" rx="10" fill={PAL.mist} />
-      <rect x="12" y="54" width="96" height="34" rx="10" fill={PAL.white} />
-      <rect x="15" y="57" width="90" height="28" rx="8" fill="#e3f5ff" />
-      {[0, 1, 2, 3, 4].map((i) => <circle key={i} cx={32 + i * 13} cy={71} r={4.6} fill={PAL.slateDark} />)}
-      <rect x="96" y="62" width="3.4" height="18" rx="1.7" fill={PAL.sky} />
+      {wachtwoordveld()}
       <Padlock x={60} y={46} w={30} />
-      <Shine d="M17 60Q18 56 23 56" opacity={0.5} width={3} />
     </g>
   ),
 

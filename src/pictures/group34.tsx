@@ -1,3 +1,4 @@
+import { reistrolley } from './echt/dertigste';
 import { belastingkantoor } from './echt/negenentwintigste';
 import { Payslip } from './beeld2/tekort';
 import { Munt, MuntStapel } from './echt/vast';
@@ -5,7 +6,7 @@ import { eenPinda } from './echt/thuis';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import type { JSX } from 'react';
 import { Calendar, CurveArrow, ExclaimMark } from './kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade } from './kit';
+import { Ground, Hand, PAL, SKIN } from './kit';
 import { StrangerBust } from './bust';
 
 /**
@@ -82,14 +83,8 @@ export default {
   // "het verlof": the leave — a calendar and a suitcase: days off work, approved.
   'w.verlof': () => (
     <g>
-      <Ground cx={78} cy={106} rx={26} ry={4} />
       <Calendar x={12} y={16} w={62} h={64} mark={6} header={PAL.green} />
-      <rect x="70" y="56" width="16" height="10" rx="4" fill="none" stroke={PAL.slate} strokeWidth="4" />
-      <rect x="56" y="64" width="46" height="40" rx="6" fill={PAL.orangeShade} />
-      <Shade color={PAL.orangeShade} opacity={1} at={[104, 84, 8, 24]}>
-        <rect x="56" y="62" width="46" height="40" rx="6" fill={PAL.orange} />
-      </Shade>
-      <path d="M68 62V102M90 62V102" stroke={PAL.orangeShade} strokeWidth="3" />
+      {reistrolley()}
     </g>
   ),
 

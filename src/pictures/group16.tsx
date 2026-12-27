@@ -1,3 +1,5 @@
+import { MuntStapel } from './echt/vast';
+import { geschenk, muntklok } from './echt/dertigste';
 import { kroon } from './echt/achtentwintigste';
 import { wolbol, zeilbootje } from './echt/zevenentwintigste';
 import { hartRiem } from './echt/streng';
@@ -290,18 +292,7 @@ export default {
   // twinkles all round.
   'zg.temooi': () => (
     <g>
-      <Ground cx={60} cy={105} rx={40} ry={5} />
-      <Shade color={PAL.purpleShade} opacity={1} at={[96, 80, 12, 30]}>
-        <rect x="26" y="56" width="68" height="48" rx="3" fill={PAL.purple} />
-      </Shade>
-      <rect x="22" y="44" width="76" height="16" rx="3" fill={PAL.purpleLight} />
-      <rect x="53" y="44" width="14" height="60" fill={PAL.yellow} />
-      <rect x="61" y="44" width="6" height="60" fill={PAL.yellowShade} />
-      {/* Bow */}
-      <path d="M60 44Q42 22 36 34Q32 46 60 44Z" fill={PAL.yellow} />
-      <path d="M60 44Q78 22 84 34Q88 46 60 44Z" fill={PAL.yellowShade} />
-      <circle cx="60" cy="43" r="5" fill={PAL.yellowLight} />
-      <Shine d="M30 66V86" width={3.4} opacity={0.4} />
+      {geschenk()}
       <Sparkle x={98} y={22} r={10} />
       <Sparkle x={18} y={26} r={7} />
       <Sparkle x={106} y={58} r={5} />
@@ -361,26 +352,9 @@ export default {
   'zg.tijdgeld': () => (
     <g>
       <Ground cx={60} cy={106} rx={44} ry={4} />
-      {/* The stack of coins in front, bottom left */}
-      {[100, 92, 84].map((y) => (
-        <g key={y}>
-          <ellipse cx="30" cy={y + 3} rx="18" ry="6" fill={PAL.yellowShade} />
-          <rect x="12" y={y - 2} width="36" height="5" fill={PAL.yellowShade} />
-          <ellipse cx="30" cy={y - 2} rx="18" ry="6" fill={PAL.yellow} />
-        </g>
-      ))}
-      {/* The coin-clock, standing on its edge */}
-      <circle cx="70" cy="58" r="38" fill={PAL.yellowShade} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[112, 56, 18, 50]}>
-        <circle cx="66" cy="56" r="38" fill={PAL.yellow} />
-      </Shade>
-      <circle cx="66" cy="56" r="29" fill={PAL.yellowLight} />
-      <path d="M66 31V36M91 56H86M66 81V76M41 56H46" stroke={PAL.yellowShade} strokeWidth="3.4" strokeLinecap="round" />
-      <path d="M66 56V37M66 56L80 64" stroke={PAL.ink} strokeWidth="4.4" strokeLinecap="round" />
-      <circle cx="66" cy="56" r="4" fill={PAL.ink} />
-      <Shine d="M36 44A32 32 0 0 1 52 24" color={PAL.yellowShine} width={4} opacity={0.8} />
+      {muntklok()}
+      <MuntStapel cx={30} base={105} n={3} rx={18} />
       <Sparkle x={104} y={16} r={8} />
-      <ellipse cx="30" cy="82" rx="10" ry="3" fill={PAL.yellowLight} opacity=".8" />
     </g>
   ),
 
