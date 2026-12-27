@@ -106,6 +106,7 @@ export const rij = (huid: Huid, f: [number, number, number, number][], nagel?: n
 /** The hand of one pose, in the box of `Hand`: the wrist at 0, the fingers up. */
 export function handVorm(pose: HandPose, s: string, sh: string, rechts = true): ReactNode {
   const huid: Huid = { s, sh, lijn: diep(sh), rechts };
+  if ((globalThis as { SIMPEL?: number }).SIMPEL) return simpel(pose, huid);
   const meer = MEER[pose];
   if (meer) return meer(huid);
   const lijn = (d: string, o?: number, w?: number) => streep(huid, d, o, w);
@@ -167,4 +168,22 @@ export function handVorm(pose: HandPose, s: string, sh: string, rechts = true): 
       );
     }
   }
+}
+
+/** Proef B: one quiet shape, the fingers together, no nails or creases; a little smaller. */
+function simpel(pose: HandPose, h: Huid): ReactNode {
+  const vuist = 'M-6.6 2C-6.8 -3 -10.4 -5 -10.8 -11C-11.2 -19 -8 -24.6 0 -24.8C8 -24.8 11.4 -20 11 -12C10.8 -6 6.8 -3 6.6 2Z';
+  const duim = 'M-9.6 -8C-9.6 -14.4 -4 -16.6 3.4 -15.4C6.4 -14.8 6.6 -10.6 3.6 -10.2C-.6 -9.8 -3 -8.8 -4 -5Z';
+  const vlak = 'M-6.4 2C-6.8 -3 -9.6 -6 -9.8 -14C-10 -24 -7 -40 0 -42C7 -42 9.8 -24 9.6 -13C9.4 -6 6.6 -3 6.4 2Z';
+  const duimop = 'M-8 -5C-13 -10 -17.6 -16 -18.4 -22.6C-18 -26 -14 -26 -12.6 -22.8C-11 -19 -9 -17 -5 -14Z';
+  const open = ['open', 'stop', 'side', 'press', 'palm', 'velduim'].includes(pose);
+  return (
+    <g transform="scale(.86)">
+      {open && <path d={duimop} fill={h.s} />}
+      <path d={open ? vlak : vuist} fill={h.s} />
+      <path d={open ? 'M9.6 -13C9.4 -6 6.6 -3 6.4 2H1.6C2.4 -6 5.4 -10 5.6 -20C5.8 -30 4 -38 1.6 -41.8C7.4 -40 9.8 -24 9.6 -13Z' : 'M11 -12C10.8 -6 6.8 -3 6.6 2H2C3 -5 6.6 -8 7 -14C7.2 -19 5.4 -23 2.4 -24.7C8.8 -24.4 11.4 -19.6 11 -12Z'} fill={h.sh} opacity=".45" />
+      {!open && <path d={duim} fill={h.s} />}
+      {!open && <path d="M-4 -5C-3 -8.8 -.6 -9.8 3.6 -10.2" fill="none" stroke={h.lijn} strokeWidth="1" opacity=".5" strokeLinecap="round" />}
+    </g>
+  );
 }
