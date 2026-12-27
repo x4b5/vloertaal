@@ -1,3 +1,4 @@
+import { donkereKamer } from '../echt/negenentwintigste';
 import { draagradio } from '../echt/tweeentwintigste';
 import { vloed } from '../echt/slotronde4';
 import { wervelwind } from '../echt/slotronde2';
@@ -99,13 +100,7 @@ export default {
   ),
   'w.stroomuitval': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <rect x="10" y="10" width="100" height="98" rx="4" fill={PAL.slateDark} stroke={PAL.steelDark} strokeWidth="2" />
-      <path d="M36 10V26" stroke={PAL.steel} strokeWidth="3" /><path d="M20 46Q22 26 36 26T52 46Z" fill={PAL.steelDark} /><path d="M29 47A7 7 0 0 0 43 47Z" fill={PAL.steel} />
-      <path d="M22 56L50 20" stroke={PAL.red} strokeWidth="5" />
-      <circle cx="78" cy="56" r="26" fill={PAL.yellow} opacity=".22" /><circle cx="78" cy="56" r="16" fill={PAL.yellowLight} opacity=".35" />
-      <path d="M78 66C68 63 71 53 78 42C86 53 88 63 78 66Z" fill={PAL.orange} /><path d="M78 65C73 63 75 57 78 52C82 57 83 63 78 65Z" fill={PAL.yellowShine} />
-      <path d="M70 70H86V94H70Z" fill={PAL.paper} /><path d="M81 70H86V94H81Z" fill={PAL.paperShade} /><path d="M78 70V65" stroke={PAL.ink} strokeWidth="1.8" /><path d="M60 94H96L92 100H64Z" fill={PAL.brass} />
-      <path d="M12 100H108V104Q108 106 106 106H14Q12 106 12 104Z" fill={PAL.brown} />
+      {donkereKamer()}
     </g>
   ),
 

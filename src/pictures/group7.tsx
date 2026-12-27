@@ -1,3 +1,5 @@
+import { veiligheidsbril } from './echt/tiende';
+import { oorkap } from './echt/dagelijks';
 import { betonhoop, stortgoot } from './echt/tweede';
 import { Waarschuwing } from './echt/borden';
 import { levenslijn } from './echt/figspul4';
@@ -189,21 +191,8 @@ export default {
     <g>
       {/* Hard hat */}
       <HardHat x={36} y={40} s={0.5} />
-      {/* Ear muffs */}
-      <g transform="translate(86 34)">
-        <path d="M-17 6A17 18 0 0 1 17 6" fill="none" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
-        <rect x="-24" y="2" width="13" height="22" rx="6.5" fill={PAL.red} />
-        <rect x="11" y="2" width="13" height="22" rx="6.5" fill={PAL.redShade} />
-        <rect x="-20" y="6" width="4" height="12" rx="2" fill={PAL.white} opacity=".45" />
-      </g>
-      {/* Goggles */}
-      <g transform="translate(36 86)">
-        <path d="M-24 0H24" stroke={PAL.slate} strokeWidth="4" strokeLinecap="round" />
-        <rect x="-20" y="-10" width="40" height="20" rx="9" fill={PAL.yellow} />
-        <rect x="-16" y="-6" width="14" height="12" rx="5" fill={PAL.ice} />
-        <rect x="2" y="-6" width="14" height="12" rx="5" fill={PAL.ice} />
-        <path d="M-13 3L-8 -3M5 3L10 -3" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" />
-      </g>
+      <g transform="translate(61 4) scale(.44)">{oorkap()}</g>
+      <g transform="translate(5 54) scale(.52)">{veiligheidsbril()}</g>
       {/* Glove */}
       <Glove x={86} y={104} rotate={12} s={0.6} />
     </g>

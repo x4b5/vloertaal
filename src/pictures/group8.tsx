@@ -1,3 +1,4 @@
+import { klokkast } from './echt/negenentwintigste';
 import { vape, roker } from './echt/tiende';
 import { rookplek } from './echt/vijfde';
 import { doekGeel } from './echt/streng';
@@ -92,13 +93,8 @@ function WetSign({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
 function TimeClock({ x, y, s = 1, card = true, hour = 8 }: { x: number; y: number; s?: number; card?: boolean; hour?: number }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <rect x="0" y="4" width="50" height="76" rx="9" fill={PAL.slateDark} />
-      <rect x="0" y="0" width="50" height="76" rx="9" fill={PAL.slate} />
-      <rect x="40" y="0" width="10" height="76" rx="5" fill={PAL.slateDark} opacity=".45" />
+      {klokkast()}
       <Clock cx={25} cy={25} r={18} hour={hour} minute={0} />
-      {/* Card reader: a green light and a slot */}
-      <rect x="9" y="50" width="32" height="18" rx="4" fill={PAL.slateDark} />
-      <rect x="13" y="57" width="24" height="4" rx="2" fill="#141b21" />
       {card && (
         <g>
           <rect x="16" y="40" width="18" height="21" rx="2.5" fill={PAL.paperShade} />
@@ -442,8 +438,7 @@ const pictures: Record<string, () => JSX.Element> = {
   // "de prikklok": the time clock — a clock box on the wall, a staff card in its slot
   'w.prikklok': () => (
     <g>
-      <rect x="20" y="6" width="80" height="108" rx="8" fill={PAL.paperShade} opacity=".7" />
-      <TimeClock x={30} y={14} s={1.2} />
+      <TimeClock x={24} y={8} s={1.36} />
     </g>
   ),
 

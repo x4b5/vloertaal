@@ -1,3 +1,4 @@
+import { likeje } from './echt/negenentwintigste';
 import { baretdiploma, fototoestel } from './echt/drieentwintigste';
 import { Telefoon } from './echt/vast';
 import { roodBoek } from './echt/boek';
@@ -66,19 +67,6 @@ function Waves({ x, y, dir = 1, n = 2, color = PAL.sky, r0 = 6, gap = 6, width =
     return `M${r1(x0)} ${r1(y - Math.sin(a) * r)}A${r} ${r} 0 0 ${dir === 1 ? 1 : 0} ${r1(x0)} ${r1(y + Math.sin(a) * r)}`;
   }).join('');
   return <path d={d} fill="none" stroke={color} strokeWidth={width} strokeLinecap="round" />;
-}
-
-/** A heart ("like"), centred on (cx, cy), about 2r wide. */
-function Heart({ cx, cy, r, color = PAL.red, shade = PAL.redShade }: { cx: number; cy: number; r: number; color?: string; shade?: string }) {
-  const d = (dy: number) =>
-    `M${cx} ${r1(cy + r * 0.95 + dy)}C${r1(cx - r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${r1(cx - r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${cx} ${r1(cy - r * 0.45 + dy)}` +
-    `C${r1(cx + r * 0.95)} ${r1(cy - r * 1.35 + dy)} ${r1(cx + r * 1.7)} ${r1(cy - r * 0.05 + dy)} ${cx} ${r1(cy + r * 0.95 + dy)}Z`;
-  return (
-    <g>
-      <path d={d(r * 0.16)} fill={shade} />
-      <path d={d(0)} fill={color} />
-    </g>
-  );
 }
 
 /** A light bulb (an idea), centred on the glass at (cx, cy). */
@@ -303,9 +291,9 @@ export default {
         </g>
       </Move>
       <Move kind="show">
-        <Heart cx={96} cy={72} r={8} />
-        <Heart cx={80} cy={86} r={6} />
-        <Heart cx={100} cy={96} r={5} />
+        <g transform="translate(96 72) scale(0.8)">{likeje()}</g>
+        <g transform="translate(80 86) scale(0.6)">{likeje()}</g>
+        <g transform="translate(100 96) scale(0.5)">{likeje()}</g>
       </Move>
     </g>
   ),
