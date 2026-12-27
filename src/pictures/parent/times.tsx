@@ -1,3 +1,4 @@
+import { leuningLeer, Mouwarm, tafelvlak } from '../echt/aantafel';
 import { dichteSchool } from '../echt/straat';
 import { Zon } from '../echt/vast';
 import { rugtasOranje } from '../echt/bijmensen';
@@ -129,17 +130,17 @@ export default {
       <rect x="10" y="12" width="36" height="30" rx="1.5" fill={PAL.cardDark} />
       <rect x="13" y="15" width="30" height="24" rx="1" fill="#e3f5ff" />
       <School x={17} y={37} w={22} />
-      {/* Henk behind the desk */}
-      <Bust who="henk" x={66} y={96} scale={0.68} expr="pleased" bold />
-      {/* The desk */}
-      <Voorkant x0={9} x1={111} y={90} floor={126} />
-      <Blad x0={4} x1={116} y={84} h={5} />
-      {/* The nameplate: a dark block with a brass plate, no text */}
-      <path d="M20 84L23 72H47L50 84Z" fill={PAL.slate} />
-      <rect x="25" y="75" width="20" height="6" rx="1" fill={PAL.brass} />
-      {/* A pen holder */}
-      <rect x="92" y="72" width="10" height="12" rx="1.5" fill={PAL.slate} />
-      <path d="M95 72L93 64M99 72L101 63" stroke={PAL.red} strokeWidth="2.4" />
+      {/* Henk in his chair at the desk, his forearms on the table top */}
+      <g transform="translate(64 62)">{leuningLeer()}</g>
+      <Bust who="henk" x={64} y={98} scale={0.62} expr="pleased" bold />
+      {tafelvlak()}
+      <Mouwarm from={[45, 81.5]} elbow={[33, 99]} to={[52, 104]} w={12.5} pose="side" rotate={86} scale={0.42} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Mouwarm from={[83, 81.5]} elbow={[95, 99]} to={[76, 105]} w={12.5} pose="side" rotate={-86} scale={0.42} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      {/* The nameplate and the pens */}
+      <path d="M6 108L9 96H33L36 108Z" fill={PAL.slate} />
+      <rect x="11" y="99" width="20" height="6" rx="1" fill={PAL.brass} />
+      <path d="M108 92L106 80M112 92L115 79" stroke={PAL.red} strokeWidth="2.4" />
+      <path d="M104 90H116L115 105Q110 107 105 105Z" fill={PAL.slate} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

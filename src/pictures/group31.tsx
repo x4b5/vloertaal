@@ -1,3 +1,5 @@
+import { loketglas, loketmuur } from './echt/dagding';
+import { gezichtsmasker } from './echt/dertigste';
 import { kompas } from './echt/achtentwintigste';
 import { Biljet } from './echt/biljet';
 import { fabriek } from './echt/plekken';
@@ -119,15 +121,7 @@ export default {
   // "het masker": the mask — a blank mask on a stick, held up by a hand: a fake face
   'e.masker': () => (
     <g>
-      <rect x="57.5" y="70" width="5" height="40" rx="2" fill={PAL.wood} />
-      <path d="M26 18Q60 8 94 18Q96 58 60 84Q24 58 26 18Z" fill={PAL.mist} transform="translate(0 4)" />
-      <Shade color={PAL.paperShade} opacity={1} at={[94, 46, 16, 40]}>
-        <path d="M26 18Q60 8 94 18Q96 58 60 84Q24 58 26 18Z" fill={PAL.paper} />
-      </Shade>
-      <ellipse cx="44" cy="38" rx="8" ry="4.5" fill={PAL.slateDark} />
-      <ellipse cx="76" cy="38" rx="8" ry="4.5" fill={PAL.slateDark} />
-      <path d="M50 62Q60 66 70 62" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <Shine d="M32 24Q32 40 36 50" opacity={0.7} width={3.5} color={PAL.white} />
+      {gezichtsmasker()}
       {/* A fist round the stick, the arm in from the right (hands of 5 December 2026, pose "grip") */}
       <Hand pose="grip" x={69.9} y={96} rotate={-90} scale={0.66} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={94} />
     </g>
@@ -162,14 +156,9 @@ export default {
   // "het loket": the service counter — Amina behind a glass window, a counter shelf in front
   'e.loket': () => (
     <g>
-      <rect x="10" y="14" width="100" height="92" rx="5" fill={PAL.mist} />
-      <rect x="22" y="24" width="76" height="56" rx="3" fill={PAL.ice} />
-      <Bust who="amina" x={60} y={82} scale={0.43} expr="pleased" />
-      <path d="M30 30L42 30L30 46Z" fill={PAL.white} opacity=".45" />
-      <rect x="22" y="24" width="76" height="56" rx="3" fill="none" stroke={PAL.steel} strokeWidth="4" />
-      <rect x="44" y="75" width="32" height="5" rx="2" fill={PAL.slateDark} />
-      <rect x="16" y="84" width="88" height="6" rx="2" fill={PAL.cardDark} />
-      <rect x="16" y="80" width="88" height="7" rx="2" fill={PAL.wood} />
+      {loketmuur()}
+      <Bust who="amina" x={60} y={86} scale={0.52} expr="pleased" />
+      {loketglas()}
     </g>
   ),
 

@@ -1,22 +1,9 @@
-import { Blad, Voorkant } from '../zitten';
+import { SKIN } from '../kit';
+import { leuning, mokBlauw, mokRood, Mouwarm, tafelvlak } from '../echt/aantafel';
 import { hanglamp } from '../echt/werktuig';
 import type { JSX } from 'react';
-import { PAL, Shade } from '../kit';
+import { PAL } from '../kit';
 import { Bust } from '../bust';
-
-/** A coffee mug seen from the side, the handle on the right, its bottom centred on (x, y). */
-function Mug({ x, y, s = 1, color = PAL.red, shade = PAL.redShade, steam = true }: { x: number; y: number; s?: number; color?: string; shade?: string; steam?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s})`}>
-      <path d="M9 -17Q17 -17 16 -10Q15 -4 8 -5" fill="none" stroke={shade} strokeWidth="3.6" strokeLinecap="round" />
-      <Shade color={shade} opacity={1} at={[12, -10, 5, 22]}>
-        <path d="M-10 -22H10V-3Q10 0 7 0H-7Q-10 0 -10 -3Z" fill={color} />
-      </Shade>
-      <ellipse cx="0" cy="-22" rx="10" ry="2.6" fill={PAL.brown} />
-      {steam && <path d="M-4 -28Q-7 -32 -4 -36M3 -29Q0 -33 3 -37" fill="none" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" opacity=".8" />}
-    </g>
-  );
-}
 
 export default {
   // "gezellig": cosy, nice together — Jada and Bram sit close together at the break table under a warm
@@ -25,23 +12,25 @@ export default {
     <g>
       {/* The lamp over the table and its warm glow */}
       {hanglamp()}
-      <Bust who="jada" x={35} y={107} scale={0.64} expr="joy" squint tilt={8} bold />
-      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={85} y={107} scale={0.64} expr="joy" squint tilt={-8} flip bold />
-      {/* The break table, its top and its front */}
-      <Voorkant x0={5} x1={115} y={101} floor={126} />
-      <Blad x0={0} x1={120} y={94} h={5} />
-      <Mug x={26} y={96} s={0.56} color={PAL.sky} shade={PAL.skyShade} />
-      {/* No steam on Bram's mug: it rose over his chin and read as stubble or whiskers */}
-      <Mug x={92} y={96} s={0.56} steam={false} />
+      <g transform="translate(32 62) scale(0.84)">{leuning()}</g>
+      <g transform="translate(88 62) scale(0.84)">{leuning()}</g>
+      <Bust who="jada" x={32} y={98} scale={0.54} expr="joy" squint tilt={8} bold />
+      <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={88} y={98} scale={0.54} expr="joy" squint tilt={-8} flip bold />
+      {tafelvlak()}
+      <g transform="translate(32 109) scale(0.86)">{mokBlauw()}</g>
+      <Mouwarm from={[16, 84]} elbow={[7, 99]} to={[18, 105]} w={10.5} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      <Mouwarm from={[48, 84]} elbow={[54, 97]} to={[46, 105]} w={10.5} pose="side" rotate={-78} scale={0.33} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
+      <g transform="translate(88 109) scale(0.86)">{mokRood()}</g>
+      <Mouwarm from={[72, 84]} elbow={[66, 97]} to={[74, 105]} w={10.5} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Mouwarm from={[104, 84]} elbow={[113, 99]} to={[102, 105]} w={10.5} pose="side" rotate={-78} scale={0.33} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
       {/* The plate of biscuits */}
-      <ellipse cx="60" cy="95" rx="15" ry="3.6" fill={PAL.steel} />
-      <ellipse cx="60" cy="93.6" rx="15" ry="3.6" fill={PAL.white} />
-      <ellipse cx="54" cy="91" rx="6" ry="2.6" fill={PAL.cardShade} />
-      <ellipse cx="54" cy="90" rx="6" ry="2.6" fill={PAL.card} />
-      <ellipse cx="65" cy="91" rx="6" ry="2.6" fill={PAL.cardShade} />
-      <ellipse cx="65" cy="90" rx="6" ry="2.6" fill={PAL.card} />
-      <ellipse cx="60" cy="87.6" rx="6" ry="2.6" fill={PAL.cardShade} />
-      <ellipse cx="60" cy="86.6" rx="6" ry="2.6" fill={PAL.cardLight} />
+      <g transform="translate(0 16.500)">
+      <ellipse cx="60" cy="95" rx="11" ry="3.6" fill={PAL.steel} />
+      <ellipse cx="60" cy="94" rx="11" ry="3.6" fill={PAL.white} />
+      <ellipse cx="56" cy="92.500" rx="5" ry="2.2" fill={PAL.cardShade} /><ellipse cx="56" cy="91.700" rx="5" ry="2.2" fill={PAL.card} />
+      <ellipse cx="64" cy="92.500" rx="5" ry="2.2" fill={PAL.cardShade} /><ellipse cx="64" cy="91.700" rx="5" ry="2.2" fill={PAL.card} />
+      <ellipse cx="60" cy="90" rx="5" ry="2.2" fill={PAL.cardShade} /><ellipse cx="60" cy="89.200" rx="5" ry="2.2" fill={PAL.cardLight} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

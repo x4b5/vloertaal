@@ -1,7 +1,7 @@
+import { avondeten, kleedvlak, leuning, Mouwarm } from './echt/aantafel';
 import { koekenpan } from './echt/vierentwintigste';
 import { koelcel } from './echt/achtste';
 import { verpleegkundige } from './echt/zesde';
-import { tafelkleed } from './echt/lijfdingen';
 import { bordOpBlad, dienblad, eettafel, potAchter, potVoor } from './echt/spulletjes';
 import { nachtpost } from './echt/gebouwtjes';
 import { Maan, Munt } from './echt/vast';
@@ -313,23 +313,20 @@ export default {
   // "de gast": the guest — Amina sits at a laid restaurant table, plate and glass in front of her
   'w.gast': () => (
     <g>
-      <Bust who="amina" x={58} y={96} scale={0.62} expr="joy" bold reach={[
-        { side: 'l', mirror: true, pose: 'hold', x: 30, y: 82, rotate: 14, scale: 0.4, elbow: [26, 99], keep: true, hold: (
-          <path d="M32.500 74L34.400 58M31.800 50.500L32.200 56Q34.400 60 37 56.600L37.600 51.200M34.700 51V58" fill="none" stroke={PAL.steelDark} strokeWidth="1.500" strokeLinecap="round" />
-        ) },
-        { side: 'r', pose: 'hold', x: 86, y: 82, rotate: -14, scale: 0.4, elbow: [90, 99], keep: true, hold: (
-          <path d="M83.500 74L82 62L80.400 50Q78.200 56 79.600 62.500L81.500 62.300" fill={PAL.steel} stroke={PAL.steelDark} strokeWidth="1.100" strokeLinejoin="round" />
-        ) },
-      ]} />
-      {/* Table with a cloth */}
-      {tafelkleed()}
-      <Plate cx={58} cy={82} rx={20} food />
-      {/* Glass */}
-      <g transform="translate(3 4)">
-      <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
-      <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />
-      <path d="M100 68V79.500" stroke={PAL.ice} strokeWidth="1.800" />
-      <ellipse cx="100" cy="80" rx="5.600" ry="1.500" fill={PAL.ice} />
+      <g transform="translate(60 60) scale(1)">{leuning()}</g>
+      <Bust who="amina" x={60} y={98} scale={0.62} expr="joy" bold />
+      {kleedvlak()}
+      <g transform="translate(60 105)">{avondeten()}</g>
+      {/* The fork and the knife, from her fists down to the plate */}
+      <path d="M36 95L50 102.500M50 100.500L55 103M49.200 102.200L54.400 105M48.400 103.800L53.600 106.600" fill="none" stroke={PAL.steelDark} strokeWidth="1.600" strokeLinecap="round" />
+      <path d="M84 95L71 101.500L64.500 105.500Q66 108 71 104.500L85 97Z" fill={PAL.steel} stroke={PAL.steelDark} strokeWidth=".900" strokeLinejoin="round" />
+      <Mouwarm from={[41, 81.5]} elbow={[28, 100]} to={[34, 99]} w={12.5} pose="rug" rotate={70} scale={0.36} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Mouwarm from={[79, 81.5]} elbow={[92, 100]} to={[86, 99]} w={12.5} pose="rug" rotate={-70} scale={0.36} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <g transform="translate(6 18)">
+        <path d="M94 52H106L104 66Q100 70 96 66Z" fill={PAL.ice} />
+        <path d="M95.5 58H104.5L103.6 65Q100 68 96.4 65Z" fill={PAL.sky} opacity=".8" />
+        <path d="M100 68V79.500" stroke={PAL.ice} strokeWidth="1.800" />
+        <ellipse cx="100" cy="80" rx="5.600" ry="1.500" fill={PAL.ice} />
       </g>
     </g>
   ),

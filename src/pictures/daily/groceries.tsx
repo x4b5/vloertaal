@@ -1,3 +1,4 @@
+import { prijslabel } from '../echt/dertigste';
 import { zelfscankassa } from '../echt/zesde';
 import { mandjeAchter, mandjeVoor } from '../echt/gangen';
 import { supermarkt } from '../echt/panden';
@@ -130,9 +131,7 @@ export default {
   // "goedkoop": cheap (memory picture) — a price tag with one small coin on it and a green arrow down.
   'w.goedkoop': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d="M12 42L34 18H80Q84 18 84 22V84Q84 88 80 88H34Q30 88 28 84L12 66Q9 54 12 42Z" fill={PAL.yellowShade} transform="translate(2 3)" />
-      <path d="M12 42L34 18H80Q84 18 84 22V84Q84 88 80 88H34Q30 88 28 84L12 66Q9 54 12 42Z" fill={PAL.yellow} />
-      <circle cx="25" cy="53" r="5" fill={PAL.white} stroke={PAL.yellowDark} strokeWidth="2" />
+      <g transform="translate(24 53)">{prijslabel()}</g>
       <Coin x={57} y={53} r={16} />
       <Arrow from={[98, 24]} to={[98, 104]} color={PAL.ok} width={11} head={18} />
     </g>

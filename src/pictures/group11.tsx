@@ -1,3 +1,4 @@
+import { klokBlauw } from './echt/dertigste';
 import { JAS, TRUI, VreemdeKop } from './leven/vreemde';
 import { BustBody } from './bustBody';
 import { CallButton } from './gedeeld';
@@ -580,10 +581,7 @@ export default {
     const [ex, ey] = at(4, f - 6);
     return (
       <g>
-        <Shade color={PAL.skyShade} opacity={1} at={[cx + r * 1.25, cy, r * 0.6, r * 1.4]}>
-          <circle cx={cx} cy={cy} r={r} fill={PAL.sky} />
-        </Shade>
-        <circle cx={cx} cy={cy} r={f} fill={PAL.white} />
+        <g transform="translate(60 62) scale(1.76)">{klokBlauw()}</g>
         <path d={`M${p(8, f - 6)}A${f - 6} ${f - 6} 0 1 1 ${p(4, f - 6)}`} fill="none" stroke={PAL.lime} strokeWidth="11" />
         <path d={`M${cx} ${cy}L${p(10, f * 0.5)}`} stroke={PAL.ink} strokeWidth="5" strokeLinecap="round" />
         <path d={`M${cx} ${cy}L${p(0, f * 0.7)}`} stroke={PAL.ink} strokeWidth="3.6" strokeLinecap="round" />
@@ -592,7 +590,6 @@ export default {
         <path d={`M${sx - 2.5} ${sy - 4.5}L${sx + 4.5} ${sy}L${sx - 2.5} ${sy + 4.5}Z`} fill={PAL.white} stroke={PAL.white} strokeWidth="1.4" strokeLinejoin="round" />
         <circle cx={ex} cy={ey} r={9} fill={PAL.red} />
         <rect x={ex - 3.6} y={ey - 3.6} width="7.2" height="7.2" rx="1.4" fill={PAL.white} />
-        <Shine d={`M${cx - r * 0.86} ${cy - r * 0.3}A${r * 0.9} ${r * 0.9} 0 0 1 ${cx - r * 0.32} ${cy - r * 0.86}`} width={3.4} opacity={0.6} />
       </g>
     );
   },

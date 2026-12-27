@@ -1,7 +1,6 @@
-import { gesprek } from './echt/achtste';
+import { leuning, mokBlauw, mokOranje, Mouwarm, tafelvlak } from './echt/aantafel';
 import { voetspoor } from './echt/figspul2';
 import { bedieningspaneel } from './echt/eenentwintigste';
-import { Blad, Voorkant } from './zitten';
 import { Telefoon, MuntStapel } from './echt/vast';
 import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
@@ -128,23 +127,21 @@ export default {
 
   // "het gesprek": the talk — two people sit at a table and talk it over (not "praten", two people
   // talking on their feet, nor the job interview).
-  'w.gesprek': () => gesprek(
+  'w.gesprek': () => (
     <g>
-      <Voorkant x0={-6} x1={126} y={108} floor={130} />
-      <Blad x0={-8} x1={128} y={100} h={7} />
-      <g transform="translate(35.400 63) scale(.42)">
-      {[[8, PAL.blue, PAL.blueShade], [84, PAL.orange, PAL.orangeShade]].map(([x, c, sh]) => (
-        <g key={x as number}>
-          <path d={`M${(x as number) + 22} 62Q${(x as number) + 32} 62 ${(x as number) + 30} 70Q${(x as number) + 28} 76 ${(x as number) + 20} 74`} fill="none" stroke={sh as string} strokeWidth="4" strokeLinecap="round" />
-          <Shade color={sh as string} opacity={1} at={[(x as number) + 26, 68, 6, 14]}>
-            <path d={`M${x} 56H${(x as number) + 24}V72Q${(x as number) + 24} 77 ${(x as number) + 19} 77H${(x as number) + 5}Q${x} 77 ${x} 72Z`} fill={c as string} />
-          </Shade>
-          <ellipse cx={(x as number) + 12} cy={56} rx={12} ry={3} fill={PAL.brown} />
-        </g>
-      ))}
-      </g>
-      <Bubble x={34} y={6} w={34} h={20} tail="left">
-        <Dots cx={51} cy={16} gap={8} r={2.6} color={PAL.skyShade} />
+      <g transform="translate(31 62) scale(0.88)">{leuning()}</g>
+      <g transform="translate(89 62) scale(0.88)">{leuning()}</g>
+      <Bust who="henk" x={31} y={98} scale={0.56} expr="pleased" gaze={[1, 0.2]} talk />
+      <Bust who="amina" look="l" x={89} y={98} scale={0.56} expr="joy" gaze={[1, 0.2]} />
+      {tafelvlak()}
+      <Mouwarm from={[14.5, 84]} elbow={[7, 98]} to={[25, 104]} w={11} pose="side" rotate={84} scale={0.36} mirror skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <Mouwarm from={[47.5, 84]} elbow={[52, 101]} to={[43, 94]} w={11} pose="palm" rotate={-38} scale={0.36} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} />
+      <g transform="translate(46 111) scale(.8)">{mokBlauw()}</g>
+      <g transform="translate(89 109) scale(0.86)">{mokOranje()}</g>
+      <Mouwarm from={[72.5, 84]} elbow={[64, 99]} to={[75, 105]} w={11} pose="side" rotate={78} scale={0.33} mirror skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Mouwarm from={[105.5, 84]} elbow={[114, 99]} to={[103, 105]} w={11} pose="side" rotate={-78} scale={0.33} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} />
+      <Bubble x={42} y={6} w={34} h={20} tail="left">
+        <Dots cx={59} cy={16} gap={8} r={2.6} color={PAL.skyShade} />
       </Bubble>
     </g>
   ),

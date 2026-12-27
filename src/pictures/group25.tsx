@@ -1,3 +1,4 @@
+import { sleutel } from './echt/sleutel';
 import { computermuis } from './echt/vierentwintigste';
 import { politieJas } from './echt/elfde';
 import { PolitiePet } from './echt/streng';
@@ -399,13 +400,7 @@ export default {
         <path d="M10 62H18M6 72H16M12 82H18" />
       </g>
       {/* The key */}
-      <g transform="rotate(-20 32 30)">
-        <circle cx="22" cy="30" r="10" fill={PAL.yellow} />
-        <circle cx="20" cy="30" r="3.4" fill={PAL.yellowShade} />
-        <rect x="30" y="27" width="22" height="6" rx="2" fill={PAL.steel} />
-        <rect x="44" y="31" width="4" height="6" rx="1" fill={PAL.steel} />
-        <rect x="38" y="31" width="4" height="5" rx="1" fill={PAL.steel} />
-      </g>
+      <g transform="translate(8 -6) scale(.52)">{sleutel()}</g>
     </g>
   ),
 

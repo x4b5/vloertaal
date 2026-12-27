@@ -1,3 +1,4 @@
+import { huisschild } from './echt/dertigste';
 import { brievenbusAchter, brievenbusVoor, schakels, zwaailamp } from './echt/achtentwintigste';
 import { aardbol, reageerglas } from './echt/zevenentwintigste';
 import { bezem } from './echt/dagelijks';
@@ -215,13 +216,7 @@ export default {
   // 🛡 "veilig thuis": safe at home — a blue shield with a white house on it
   'e.schild': () => (
     <g>
-      <path d="M60 16L100 28V58Q100 90 60 108Q20 90 20 58V28Z" fill={PAL.blueShade} />
-      <Shade color={PAL.blueShade} opacity={1} at={[102, 60, 42, 60]}>
-        <path d="M60 12L100 24V54Q100 86 60 104Q20 86 20 54V24Z" fill={PAL.blue} />
-      </Shade>
-      <path d="M38 56L60 36L82 56V80H38Z" fill={PAL.white} strokeLinejoin="round" stroke={PAL.white} strokeWidth="4" />
-      <rect x="54" y="62" width="12" height="18" rx="2" fill={PAL.blue} />
-      <Shine d="M28 30V52" width={4} opacity={0.5} />
+      {huisschild()}
     </g>
   ),
 
