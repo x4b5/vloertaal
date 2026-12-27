@@ -1190,11 +1190,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 .answer-line .stamp-word { font-size: 1.3rem; }
 .answer-line .stamp-wrong .stamp-word { font-size: 0.95rem; }
 .answer-line .stamp-sub { margin-top: 1px; }
-.answer-mark {
-  position: absolute; top: 14px; inset-inline-end: 12px; display: grid; place-items: center; width: 36px; height: 36px;
-  border-radius: 50%; color: var(--on-go); background: var(--go-right);
-  animation: stamp-in 0.16s var(--ease-out) 0.06s both;
-}
 /* The right sentence in the feedback label, as tiles; a word that was out of place or missing
    is underlined in red (thick, so it is not only a colour). */
 .pair-tiles { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 4px; }
@@ -1405,7 +1400,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
   .ex-enter > .ex-tag,
   .ex-enter .exercise > * { animation: rm-fade 0.15s linear var(--in, 0.12s) both !important; }
   .ex-leave { animation: rm-fade-out 0.12s linear both !important; }
-  .choice .stamp, .answer-line .stamp, .answer-mark { animation: rm-fade 0.15s linear 0.06s both !important; }
+  .choice .stamp, .answer-line .stamp { animation: rm-fade 0.15s linear 0.06s both !important; }
   .feedback { animation: rm-fade 0.15s linear 0.12s both !important; }
   .run-label { animation: rm-label 1.5s linear both !important; }
   .btn-go { animation: rm-fade 0.15s linear both !important; }
@@ -5275,14 +5270,12 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   .player-top > .report-hint { right: 12px; }
   .player-top > .report-hint::before { right: 28px; }
   .player-rtl .player-top > .report-hint, .player-rtl .player-top > .report-hint::before { right: auto; }
-  .answer-mark { right: 12px; }
   .stamp { right: -8px; }
   .choices:not(.choices-pics) .stamp, .choices-pics .stamp { right: 8px; }
   .answer-line .stamp { right: 0; }
   .choices:not(.choices-pics) .choice-wrap .choice > .stamp, .choices:not(.choices-pics) .stamp.stamp-wrong { right: 10px; }
   .answer-line .stamp.stamp-wrong { right: 9px; }
   .stamp.stamp-wrong .stamp-sub { right: -4px; }
-  .player-rtl .answer-mark { right: auto; left: 12px; }
   .player-rtl .stamp { right: auto; left: -8px; }
   .player-rtl .choices .stamp, .player-rtl .choices .stamp.stamp-wrong { right: auto; left: 8px; }
   .player-rtl .answer-line .stamp, .player-rtl .answer-line .stamp.stamp-wrong { right: auto; left: 4px; }

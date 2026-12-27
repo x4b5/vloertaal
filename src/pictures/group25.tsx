@@ -182,7 +182,7 @@ export default {
     <g>
       {/* The bottle, its cap at her lips, tipped up; her hand round it (the kit's fist round a bar,
           pose "grip"), her arm from the shoulder, the elbow out to the side (6 December 2026) */}
-      <Reikt ms={3000} momenten={[[0, { x: 97, y: 92, rotate: 2 }], [0.35, { x: 94, y: 66, rotate: -26 }], [0.6, {}], [0.78, { x: 91.5, y: 65, rotate: -30 }]]} who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, hold: (
+      <Reikt ms={3000} momenten={[[0, { x: 97, y: 92, rotate: 2, elbow: [98, 120] }], [0.1, { x: 98, y: 94, rotate: 6, elbow: [98, 121], zak: 1.2 }], [0.42, { tilt: -3, lijf: -1 }], [0.52, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }], [0.62, { x: 90.6, y: 62.4, rotate: -35, tilt: -5, lijf: -1.6 }], [0.72, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }], [0.84, { x: 90, y: 61.6, rotate: -38, tilt: -7, lijf: -2 }]]} who="amina" x={49.9} y={120} scale={0.84} reach={[{ side: 'r', pose: 'grip', x: 90.4, y: 63.2, rotate: -34, scale: 0.74, fore: 30, hold: (
         <g transform="translate(56 73) rotate(-34)">
           <rect x="-2" y="-5" width="8" height="10" rx="2" fill={PAL.mist} />
           <rect x="5" y="-6.5" width="8" height="13" rx="2" fill={PAL.ice} />

@@ -1,6 +1,6 @@
 import { Langs } from './film';
-import { zacht } from './gang';
-import { Doet } from './doet';
+import { pose } from './gang';
+import { Doet, type Stand } from './doet';
 import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
 import type { JSX } from 'react';
@@ -30,6 +30,20 @@ function TurnArrow({ mirror = false }: { mirror?: boolean }) {
     </g>
   );
 }
+
+/** "tillen": `[moment, how low the box still is against the body, the body]`. He takes hold, the legs push first, then the back comes up; the weight of the box comes after. */
+const TILT: [number, number, Partial<Stand>][] = [
+  [0, 17, { x: 38, y: 88, lean: 46 }],
+  [0.14, 17, { x: 37.6, y: 89, lean: 49, tilt: 5 }],
+  [0.24, 17, { x: 38, y: 88, lean: 47, tilt: 4 }],
+  [0.54, 11, { x: 41, y: 76, lean: 37, tilt: 0 }],
+  [0.78, 2.6, { x: 44.6, y: 68.6, lean: 11, tilt: -3 }],
+  [0.9, -0.6, { x: 44, y: 70.8, lean: 17.4, tilt: 1 }],
+];
+const inHanden = (laag: number): Pick<Stand, 'nearArm' | 'farArm'> => {
+  const u = laag / 17;
+  return { nearArm: [[12 + 5 * u, -15 + 11 * u], [22.9, -6.5 + laag]], farArm: [[18 + 6 * u, -16 + 12 * u], [28, -7 + laag]] };
+};
 
 export default {
   // "de doos": the box — a big taped cardboard box with a shipping label
@@ -138,18 +152,13 @@ export default {
     <g>
       <Ground cx={56} cy={106} rx={34} ry={3.6} />
       {/* Bram, the knees bent and the back straight, the box close to his body in both hands */}
-      <Doet ms={3000}
-        momenten={[
-          // Down at the box on the floor, his hands under it
-          [0, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
-          [0.2, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
-        ]}
+      <Doet ms={3000} momenten={TILT.map(([t, laag, p]) => [t, { ...p, ...inHanden(laag) }])}
         who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
         near={[[19, 9], [10, 31]]} far={[[17, 8], [3, 31]]}
         nearArm={[[12, -15], [22.9, -6.5]]} farArm={[[18, -16], [28, -7]]}
       >
         {(t) => (
-          <g transform={`translate(0 ${r1(17 * (1 - zacht(t, 0.2, 1)))})`}>
+          <g transform={`translate(0 ${r1(pose(t, ...[...TILT, [1, 0] as const].map(([m, laag]) => [m, { laag }] as [number, { laag: number }])).laag)})`}>
             <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
             <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
             <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />

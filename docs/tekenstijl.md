@@ -820,6 +820,10 @@ moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje,
 - Armen: `Reikt` (src/pictures/reikt.tsx) is een `Bust` waarvan de eerste arm langs `momenten` naar zijn plek gaat (hand
   opsteken, drinken, kammen); elleboog, bovenarm en wat hij vasthoudt gaan mee. `Schrijft`: de lijn komt uit de pen.
 - `Langs` (film.tsx): een hand of ding langs een paar plekken, zoals eerst naar de doos en dan met het blik omhoog.
+- Niet mechanisch (de eigenaar, 27 december: "nog best mechanisch"). `pose()` loopt door langs de momenten en stopt alleen
+  waar het lichaam keert of rust. `Reikt` draait in schouder en elleboog, de hand komt na en veert uit (`veren()`), het
+  lijf en het hoofd doen mee (`lijf`, `zak`, `tilt`). Eerst een kleine beweging terug, dan de echte. Wie tilt: eerst de
+  benen, dan de rug, en het gewicht komt na. Hakken en slaan: `Strijkt klap`, langzaam omhoog, snel neer, nooit gelijk.
 - Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
 - De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 

@@ -14,7 +14,7 @@ export default {
       {snijplank()}
       {kruiden()}
       {/* The knife, its point on the board, rocking over the herbs */}
-      <Strijkt zaag n={5} ms={3000} turn={-15} at={[12, 86]}>
+      <Strijkt klap n={6} ms={3000} turn={-17} at={[12, 86]}>
         <g transform="translate(8 11) rotate(-17 8 74)">
           {mes()}
           {/* The hand from above, its back towards us, the fingers round the handle */}
