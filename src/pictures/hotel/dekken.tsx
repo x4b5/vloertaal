@@ -1,8 +1,10 @@
+import { Film } from '../film';
+import { zacht } from '../gang';
 import { couvert, dektafel } from '../echt/drieentwintigste';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Arrow } from '../kitMeer';
-import { PAL, Shade, Shine, Move } from '../kit';
+import { PAL, Shade, Shine, r1 } from '../kit';
 
 export default {
   // "dekken": to lay the table — a table seen from the front, a little from above (one view for all of
@@ -25,9 +27,12 @@ export default {
       <path d="M14.6 54L15.4 66" stroke={PAL.white} strokeWidth="1.8" opacity=".9" />
       </g>
       </g>
-      <Move kind="from" dx={26} once>
-      <Figure who="henk" x={100} y={112} s={0.95} step={0.3} left expr="neutral" gaze={[1, 0.8]} near={[[15, -61], [27, -58]]} />
-      <g transform="translate(29 33) scale(.52)">
+      <Film ms={2300} draw={(t) => {
+        // The plate from in front of him to its place
+        const d = 1 - zacht(t, 0.15, 0.9);
+        return <>
+      <Figure who="henk" x={100 + d * 4} y={112} s={0.95} step={0.3} left expr="neutral" gaze={[1, 0.8]} near={[[15 - d * 3, -61 + d * 4], [27 - d * 7, -58 - d * 1]]} />
+      <g transform={`translate(${r1(29 + d * 10.6)} ${r1(33 - d * 1)}) scale(.52)`}>
       {/* The plate, coming down: its rim and well */}
       <ellipse cx="58" cy="47" rx="27" ry="7.4" fill={PAL.steel} />
       <Shade color={PAL.mist} opacity={1} at={[86, 42, 14, 12]}>
@@ -37,7 +42,8 @@ export default {
       <ellipse cx="58" cy="45.6" rx="14" ry="3.4" fill={PAL.paperShade} />
       <Shine d="M36 43Q40 40.4 47 39.6" width={2.4} opacity={0.9} />
       </g>
-      </Move>
+        </>;
+      }} />
       <Arrow from={[57, 65]} to={[57, 82]} color={PAL.sky} width={5} head={8} />
     </g>
   ),

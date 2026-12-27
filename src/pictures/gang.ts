@@ -64,3 +64,45 @@ export function loop(t: number, { x, s, step = 1, n = 4, left = false }: { x: nu
     gang: { near: [gewricht([-2, -46], na, 24.2, 20.5), na], far: [gewricht([1.6, -46], fa, 22, 20.5), fa], nearTurn, farTurn, arm: Math.cos(2 * Math.PI * fase) * step, hop: hop * s },
   };
 }
+
+/**
+ * A leg from the hip at `heup` to the foot at `voet`. Its bones are those of the still pose `[knee, foot]` at `u` = 1;
+ * before that long enough to stand on (a bent leg is often drawn a little short).
+ */
+export function been(heup: Pt, [knie, stil]: [Pt, Pt], voet: Pt, u: number): [Pt, Pt] {
+  const l1 = Math.hypot(knie[0] - heup[0], knie[1] - heup[1]);
+  const l2 = Math.hypot(stil[0] - knie[0], stil[1] - knie[1]);
+  const lang = Math.max(1, 41.6 / (l1 + l2));
+  const m = lang + (1 - lang) * u;
+  return [gewricht(heup, voet, l1 * m, l2 * m), voet];
+}
+
+/**
+ * The feet of a posed figure that takes `n` steps in `t` 0..1 and ends with its near foot at `voor` and its far foot
+ * at `achter` (a place and a turn, from the hip). `x` is how far the body still has to go, in the same units.
+ */
+export function stappen(t: number, n: number, voor: [Pt, number], achter: [Pt, number]): { x: number; near: [Pt, number]; far: [Pt, number] } {
+  const weg = (1 - Math.min(1, t)) * n;
+  const [[[vx, vy], vt], [[ax, ay], at]] = [voor, achter];
+  const waar = (f: number): [Pt, number] => {
+    const p = f - Math.floor(f);
+    if (p < 0.5) {
+      const los = zacht(p, 0.28, 0.5);
+      return [[vx + (ax - vx) * p * 2, vy + (ay - vy) * los], vt + (at - vt) * los];
+    }
+    const u = zacht(p, 0.5, 1);
+    return [[ax + (vx - ax) * u, ay + (vy - ay) * u - 5 * Math.sin(Math.PI * u)], at + (vt - at) * u + 14 * Math.sin(Math.PI * Math.min(1, u * 1.6)) * (1 - u)];
+  };
+  return { x: weg * (ax - vx), near: waar(-weg / 2), far: waar(0.5 - weg / 2) };
+}
+
+/** A stroke done `n` times: how far the hand still has to go (1..0) and how far it is off the surface (0..1). */
+export function slag(t: number, n: number): [number, number] {
+  if (t >= 1) return [0, 0];
+  // The way back takes a third of a round; the last stroke ends on the still picture
+  const r = t * (n - 0.34);
+  const p = r - Math.floor(r);
+  if (p < 0.66) return [1 - zacht(p, 0, 0.66), 0];
+  const u = (p - 0.66) / 0.34;
+  return [zacht(u), Math.sin(Math.PI * u)];
+}

@@ -1,7 +1,8 @@
+import { Strijkt } from '../film';
 import { handveger } from '../echt/werkplaats';
 import { blik } from '../echt/werkplaats';
 import type { JSX } from 'react';
-import { Hand, PAL, SKIN, Move } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
 
 export default {
   // "opvegen": to sweep up — seen from the side: a hand brush sweeps crumbs of dirt along the floor into a
@@ -10,10 +11,10 @@ export default {
   'w.opvegen': () => (
     <g>
       {blik()}
-      <Move kind="from" dx={24}>
+      <Strijkt n={3} ms={3000} dx={24} op={[2, -7]}>
         {handveger()}
         <Hand pose="grip" x={106} y={75} rotate={166} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
-      </Move>
+      </Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

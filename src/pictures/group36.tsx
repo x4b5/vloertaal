@@ -1,7 +1,7 @@
+import { Loopt } from './loopt';
 import { keukenmes, stuurwiel } from './echt/vierentwintigste';
 import { vriesruimte } from './echt/vijftiende';
 import { inladen } from './echt/achtste';
-import { Figure } from './bust';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { huisdeur } from './echt/allerlei';
 import { belwand } from './echt/ruimtes';
@@ -72,11 +72,9 @@ export default {
     <g>
       {huisdeur()}
       {/* The courier walks up to the door with the parcel in both arms */}
-      <Move kind="from" dx={24} once>
-        <Figure who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[11, -55], [21, -58]]} far={[[13, -57], [23, -61]]}>
-          <Box x={14} y={-66} w={19} h={15} depth={5} />
-        </Figure>
-      </Move>
+      <Loopt n={2} who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[11, -55], [21, -58]]} far={[[13, -57], [23, -61]]}>
+        <Box x={14} y={-66} w={19} h={15} depth={5} />
+      </Loopt>
     </g>
   ),
 

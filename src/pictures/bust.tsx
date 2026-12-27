@@ -163,13 +163,15 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const farLeg: [Pt, Pt, Pt] = [[1.6 - 5.2 * rest + hx, -46], [-1.6 - 3 * st - 1.4 * rest, -25], [-3 - 12 * st - 2.6 * rest, -4.6 - 2.4 * st]];
   if (gang) farLeg.splice(1, 2, ...gang.far);
   const zw = gang?.arm ?? st;
+  // The hands keep beside the hips when they swing back: they never meet in front of the body
+  const zi = zw < 0 ? zw * 0.35 : zw;
   const side = isSide(near, far);
   const { breed, arm: dik } = bouwVan(werk ? 'stranger' : who);
   const [nearX, farX, topY] = schouders(werk ? 'stranger' : who, side);
   const nearS = shoulderTo([nearX, topY], near?.[1] ?? [nearX, -47]);
   const farS = shoulderTo([farX, topY - 0.5], far?.[1] ?? [farX, -47]);
-  const nearArm = armLength(nearS, near ?? [[12.8 * breed + 1.4 * zw, -58.6], [12 * breed + 6 * zw, -46.6]]);
-  const farArm = armLength(farS, far ?? [[-13.4 * breed - 1 * zw, -59], [-11.6 * breed - 4.6 * zw, -47]]);
+  const nearArm = armLength(nearS, near ?? [[12.8 * breed + 1.4 * zw, -58.6], [12 * breed + 6 * zi, -46.6]]);
+  const farArm = armLength(farS, far ?? [[-13.4 * breed - 1 * zw, -59], [-11.6 * breed - 4.6 * zi, -47]]);
   const nearUp = !side && isRaised(nearS, nearArm);
   const farUp = !side && isRaised(farS, farArm);
   const op = (S: Pt, [e]: [Pt, Pt], k: 1 | -1) => (!side && k * e[0] >= 9.4 * breed && e[1] > S[1] + 7 ? kap(S, k, breed, dik) : '');

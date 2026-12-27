@@ -1,7 +1,7 @@
+import { Loopt } from '../loopt';
 import { rekachter, voetspoor } from '../echt/figspul2';
 import type { JSX } from 'react';
-import { Figure } from '../bust';
-import { Ground, Move } from '../kit';
+import { Ground } from '../kit';
 
 export default {
   // "meelopen": to go along with a colleague (and watch how they work) — 20 December 2026, drawing
@@ -17,12 +17,10 @@ export default {
       <Ground cx={60} cy={106} rx={54} ry={4} />
       {voetspoor()}
       <g transform="translate(46 0)">{voetspoor()}</g>
-      <Move kind="from" dx={-34} once>
-        {/* Jada follows right behind him, looking at him */}
-        <Figure who="jada" x={36} y={105} s={0.84} step={0.9} gaze={[1, 0]} />
-        {/* Bram ahead, walking on */}
-        <Figure who="bram" x={84} y={105} s={0.86} step={0.9} gaze={[1, 0]} />
-      </Move>
+      {/* Jada follows right behind him, looking at him */}
+      <Loopt n={3} who="jada" x={36} y={105} s={0.84} step={0.9} gaze={[1, 0]} />
+      {/* Bram ahead, walking on */}
+      <Loopt n={3} who="bram" x={84} y={105} s={0.86} step={0.9} gaze={[1, 0]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

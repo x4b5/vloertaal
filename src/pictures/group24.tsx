@@ -1,3 +1,5 @@
+import { Doet } from './doet';
+import { Loopt } from './loopt';
 import { koortsthermometer } from './echt/zesentwintigste';
 import { Zwangere } from './leven/zwanger';
 import { spuitmiddel } from './echt/zestiende';
@@ -17,12 +19,11 @@ import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { HandRug } from './handrug';
 import { type JSX, type ReactNode } from 'react';
-import { Pose } from './poses';
 import { Arrow, CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
-import { Bust, Figure } from './bust';
+import { Bust } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
 import { personenbusje } from './echt/voertuigen';
 
@@ -291,10 +292,8 @@ export default {
     <g>
       <Ground cx={88} cy={94} rx={30} ry={4} /><Ground cx={46} cy={109} rx={30} ry={3} />
       <House x={66} y={93} w={47} />
-      <g transform="translate(40 109) scale(0.74) translate(-40 -109)"><Move kind="from" dx={-40} once>
-        {/* The parent (Jada), walking, her near hand down to the child's */}
-        <Figure who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
-      </Move>
+      <g transform="translate(40 109) scale(0.74) translate(-40 -109)">{/* The parent (Jada), walking, her near hand down to the child's */}
+        <Loopt n={3} who="jada" x={40} y={105} s={0.8} step={0.6} near={[[16, -57], [24.5, -46]]} />
       {/* The child (child.tsx), facing her, a red school bag on its back, its near hand up in hers */}
       <Child
         x={74} y={104.4} s={0.95} left skin={SKIN.amina} hair="short" tone="dark" expr="pleased"
@@ -394,10 +393,7 @@ export default {
   'w.bewegen': () => (
     <g>
       <Ground cy={106} rx={32} ry={4} />
-      <Move kind="from" dx={-26}>
-        <Figure who="jada" x={58} y={105} s={0.94} step={1} expr="joy" near={[[16.4, -62], [24.4, -56]]} far={[[-14.6, -61], [-21, -50.6]]} />
-      </Move>
-      <Motion x={24} y={62} dir={180} spread={50} len={9} gap={2} />
+      <Loopt n={3} mee={<Motion x={24} y={62} dir={180} spread={50} len={9} gap={2} />} who="jada" x={58} y={105} s={0.94} step={1} expr="joy" near={[[16.4, -62], [24.4, -56]]} far={[[-14.6, -61], [-21, -50.6]]} />
     </g>
   ),
 
@@ -555,7 +551,13 @@ export default {
       <Move kind="show" once>
         <Arrow from={[18, 30]} to={[18, 62]} color={PAL.sky} width={5} head={9} />
       </Move>
-      <Pose who="amina" x={48} y={86} s={1.08} lean={46} expr="neutral" gaze={[1, 1]} thighFront
+      <Doet ms={2800}
+        momenten={[
+          [0, { x: 53, y: 59.6, lean: 0, nearArm: [[-3, -13], [4, -1]], farArm: [[7, -13], [11, -2]] }],
+          [0.12, { x: 53, y: 59.6, lean: 2, nearArm: [[-3, -13], [4, -1]], farArm: [[7, -13], [11, -2]] }],
+          [0.6, { x: 49, y: 77, lean: 34, nearArm: [[13, -11], [22, -2]], farArm: [[14, -12], [23, -3]] }],
+        ]}
+        who="amina" x={48} y={86} s={1.08} lean={46} expr="neutral" gaze={[1, 1]} thighFront
         near={[[17, -7], [9, 14]]} far={[[13, -6], [3, 13.6]]}
         nearArm={[[21, -8], [31, 6]]} farArm={[[18, -9], [28, 4]]} />
     </g>

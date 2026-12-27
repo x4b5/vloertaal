@@ -1,6 +1,6 @@
+import { Loopt } from '../loopt';
 import type { JSX } from 'react';
 import { Ground, PAL, Shade, Shine, Move } from '../kit';
-import { Figure } from '../bust';
 
 export default {
   // "omlopen": to walk around — the way ahead is blocked by a traffic cone; Henk walks towards it and
@@ -24,7 +24,7 @@ export default {
       <path d="M58.2 69H73.8L75.4 76H56.6Z" fill={PAL.white} />
       <Shine d="M63.6 45L59.6 64" color={PAL.orangeLight} width={2.6} opacity={0.9} /></g>
       {/* Henk on his way */}
-      <Figure who="henk" x={24} y={90} s={0.72} step={0.8} expr="neutral" />
+      <Loopt n={3} who="henk" x={24} y={90} s={0.72} step={0.8} expr="neutral" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

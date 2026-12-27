@@ -1,6 +1,7 @@
+import { Loopt } from '../loopt';
 import { deurgat } from '../echt/vakdingen';
 import type { JSX } from 'react';
-import { Ground, Move } from '../kit';
+import { Ground } from '../kit';
 import { Clock } from '../kitMeer';
 import { Figure } from '../bust';
 
@@ -17,9 +18,7 @@ export default {
       {/* Bram in front of the door, his hand raised */}
       <Figure who="bram" x={38} y={104} s={0.92} step={0} expr="pleased" near={[[19, -82], [20.6, -96.4]]} open />
       {/* The visitor walking up */}
-      <Move kind="from" dx={36} once>
-        <Figure who="stranger" x={88} y={104} s={0.92} step={0.8} left />
-      </Move>
+      <Loopt n={2} who="stranger" x={88} y={104} s={0.92} step={0.8} left />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

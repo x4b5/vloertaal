@@ -1,4 +1,6 @@
-import { useLayoutEffect, useRef, useState, type CSSProperties, type JSX } from 'react';
+import { useLayoutEffect, useRef, useState, type CSSProperties, type JSX, type ReactNode } from 'react';
+import { slag } from './gang';
+import { r1 } from './kit';
 import { lightNew } from './licht';
 
 /**
@@ -28,4 +30,17 @@ export function Film({ ms = 3000, draw }: { ms?: number; draw: (t: number) => JS
   // A part that is drawn in another order (an arm that goes up behind the body) is a new shape: it gets its light
   useLayoutEffect(() => { if (g.current && t < 1) lightNew(g.current); }, [t]);
   return <g ref={g} className="mv-film" style={{ '--mv-ms': `${ms}ms` } as CSSProperties}>{draw(t)}</g>;
+}
+
+/**
+ * A hand (with its brush, its sponge) that strokes, `n` times: from (`dx`, `dy`) to where it is drawn, then off the
+ * surface over `op` and back for the next one.
+ */
+export function Strijkt({ n = 3, ms = n * 950, dx = 0, dy = 0, op = [0, -5], children }: { n?: number; ms?: number; dx?: number; dy?: number; op?: [number, number]; children: ReactNode }) {
+  return (
+    <Film ms={ms} draw={(t) => {
+      const [ver, los] = slag(t, n);
+      return <g transform={`translate(${r1(dx * ver + op[0] * los)} ${r1(dy * ver + op[1] * los)})`}>{children}</g>;
+    }} />
+  );
 }

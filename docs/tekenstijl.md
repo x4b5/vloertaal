@@ -800,7 +800,7 @@ beweegt. De stilstaande tekening is dezelfde gebleven.
 Stil gebleven, omdat beweging het niet duidelijker maakt of niet goed te tonen is: vouwen, knielen, hurken, koken,
 voetballen, draaimolen, wasmachine, overgeven, bijten en alles wat zou knipperen.
 
-### Films: het lichaam en het ding bewegen zelf (proef, 27 december 2026)
+### Films: het lichaam en het ding bewegen zelf (27 december 2026)
 
 De eigenaar over ronde 6: "Het is niet echt een animatie, met een verplaatsing. Ik wil echte animaties." Een
 tekening die alleen verschuift is dus niet genoeg. `Film` (src/pictures/film.tsx) tekent het plaatje voor elk
@@ -810,6 +810,9 @@ moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje,
   minder beweging, net als `Move`. Alleen films gebruiken `requestAnimationFrame`.
 - Lopen: `loop()` in src/pictures/gang.ts. De voet op de grond staat stil terwijl het lichaam verder gaat; de laatste
   stap is precies de stilstaande houding. Knie en elleboog: `gewricht()`. Houdingen achter elkaar: `pose()`.
+- Kant-en-klaar: `Loopt` (src/pictures/loopt.tsx) is een `Figure` die komt aanlopen, `Doet` (doet.tsx) een `Pose` die
+  langs een paar momenten naar zijn houding gaat (bukken, tillen, vallen), `Strijkt` (film.tsx) een hand die een paar
+  keer strijkt, veegt of borstelt. Armen die recht hangen: `HANGT`, anders kruisen ze voor het lichaam.
 - Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
 - De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 

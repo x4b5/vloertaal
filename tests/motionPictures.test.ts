@@ -145,10 +145,18 @@ const MOTION_ROUND6 = [
 ];
 /**
  * Drawn anew for every moment (src/pictures/film.tsx Film; the owner, 27 December 2026: "Ik wil echte
- * animaties"): legs walk, wheels turn, an arm knocks. The proof; the last two stood still before.
+ * animaties"): legs walk, wheels turn, an arm knocks, a hand strokes. Those of FILM_NIEUW stood still before.
  */
-const FILM = ['w.wandelen', 'w.weglopen', 'w.binnenkomen', 'w.uitglijden', 'w.fietsen', 'w.stofzuigen', 'w.aankloppen', 'w.ventilatie', 'w.voetballen', 'w.knielen'];
-const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, 'w.voetballen', 'w.knielen'];
+const FILM = [
+  'w.tillen', 'w.vallen', 'w.glad', 'w.vakkenvullen', 'w.handje', 'w.ophalen', 'w.bewegen', 'w.bukken', 'w.bezorgen', 'w.komen',
+  'w.struikelen', 'w.brengen', 'w.duwen', 'w.trekken', 'w.schoonmaken', 'w.begeleiden', 'w.surveilleren', 'w.bewegingsmelder', 'w.aanhouden', 'w.opscheppen',
+  'w.thuiszorg', 'w.terugbrengen', 'w.flauwvallen', 'w.opwachten', 'w.eerderweg', 'w.naarhuis', 'w.instappen', 'w.overstappen', 'w.vegen', 'w.meelopen',
+  'w.uitglijden', 'w.opvegen', 'w.omlopen', 'w.terugkomen', 'w.binnenkomen', 'w.stofzuigen', 'w.weglopen', 'w.voeren', 'w.uitmesten', 'w.ventilatie',
+  'w.uitlaten', 'w.aaien', 'w.borstelen', 'w.dekken', 'w.aankloppen', 'w.knielen', 'w.hurken', 'w.uitrekken', 'w.voetballen', 'w.fietsen',
+  'w.wandelen',
+];
+const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
+const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [
   ['w.ontruimen', 'l.alarm'], ['w.bijna', 'l.task'],

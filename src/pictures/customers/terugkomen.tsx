@@ -1,7 +1,7 @@
+import { Loopt } from '../loopt';
 import { winkeltje } from '../echt/panden';
 import type { JSX } from 'react';
-import { Ground, PAL, Move } from '../kit';
-import { Figure } from '../bust';
+import { Ground, PAL } from '../kit';
 
 export default {
   // "terugkomen": to come back — a shop on the left; a blue U-turn arrow goes away from it, turns round and
@@ -20,7 +20,7 @@ export default {
       <path d="M28 9H86Q102 9 102 20Q102 31 86 31H42" fill="none" stroke={PAL.sky} strokeWidth="8" />
       <path d="M26 31L42 21.6V40.4Z" fill={PAL.sky} stroke={PAL.sky} strokeWidth="4" />
       {/* Jada on her way back */}
-      <Move kind="from" dx={30} once><Figure who="jada" x={92} y={105} s={0.62} step={0.8} left expr="pleased" /></Move>
+      <Loopt n={3} who="jada" x={92} y={105} s={0.62} step={0.8} left expr="pleased" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
