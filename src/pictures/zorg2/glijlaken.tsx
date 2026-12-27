@@ -41,8 +41,8 @@ export default {
           {/* The blanket over his legs */}
           <g transform="translate(0 2.600)">{beendeken()}</g>
           {/* The carer's hands round the rolled edge (pose "rug": their backs towards us) */}
-          <Hand pose="rug" x={ax} y={ay} rotate={-4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />
-          <Hand pose="rug" mirror x={bx} y={by} rotate={4} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={110} />
+          <Hand pose="rug" x={ax} y={ay} rotate={-8} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={125} mouw={-4} />
+          <Hand pose="rug" mirror x={bx} y={by} rotate={8} scale={HS} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={125} mouw={4} />
         </Move>
         <Arrow from={[96, 30]} to={[50, 30]} color={PAL.sky} width={7} head={12} />
       </g>

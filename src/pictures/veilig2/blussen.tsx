@@ -3,14 +3,16 @@ import type { JSX } from 'react';
 import { Hand, Move, PAL, SKIN } from '../kit';
 
 export default {
-  // "blussen": to put out a fire — the red extinguisher stands on the left; a hand holds its black hose up
-  // and aims the nozzle down, and a white cloud of powder shoots from it to the base of a small fire on the
+  // "blussen": to put out a fire — the red extinguisher stands on the left; one hand squeezes the levers on
+  // top, the other holds the nozzle at the end of the black hose and aims it down, and a white cloud of powder shoots from it to the base of a small fire on the
   // floor on the right.
   // The powder shoots out from the nozzle to the fire (three rounds: the extinguisher at work).
   'w.blussen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {vlam()}
       {bluscilinder()}
+      {/* The other hand squeezes the levers on top */}
+      <Hand pose="grip" x={11.500} y={33} rotate={30} mirror scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={95} />
       <path d="M42 77.7L65 85.4" stroke={PAL.slateDark} strokeWidth="7" />
       {/* The fist round the nozzle, the thumb over it (5 December 2026, pose "grip") */}
       <Hand pose="grip" x={49.2} y={89.6} rotate={18} scale={0.6} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={73} />
