@@ -1,14 +1,10 @@
+import { likeje } from '../echt/negenentwintigste';
 import type { JSX } from 'react';
 import type { CharacterId } from '../../components/Characters';
 import { PAL } from '../kit';
 import { Bust } from '../bust';
 
 const SCREEN = '#e3f5ff';
-
-/** A heart (a like), centred on (cx, cy). */
-function Heart({ cx, cy, r }: { cx: number; cy: number; r: number }) {
-  return <path d={`M${cx} ${cy + r}C${cx - r * 1.6} ${cy - r * 0.1} ${cx - r * 0.9} ${cy - r * 1.4} ${cx} ${cy - r * 0.5}C${cx + r * 0.9} ${cy - r * 1.4} ${cx + r * 1.6} ${cy - r * 0.1} ${cx} ${cy + r}Z`} fill={PAL.red} />;
-}
 
 /** A round profile photo of a cast member, as in "de groepsapp". */
 function Avatar({ cx, cy, r, who, bg, id }: { cx: number; cy: number; r: number; who: CharacterId; bg: string; id: string }) {
@@ -39,14 +35,14 @@ export default {
       <rect x={42} y={40} width={32} height={26} rx="2" fill={PAL.ice} />
       <circle cx={66} cy={46} r={3.6} fill={PAL.yellow} />
       <path d="M42 60Q52 50 60 58Q66 54 74 57V64Q74 66 72 66H44Q42 66 42 64Z" fill={PAL.green} />
-      <Heart cx={47} cy={74} r={4} />
+      <g transform="translate(47 74) scale(0.44)">{likeje()}</g>
       <path d="M55 74H68M44 82H62" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
       <Avatar cx={20} cy={24} r={11} who="jada" bg={PAL.yellowLight} id="sm-a1" />
       <Avatar cx={100} cy={22} r={11} who="henk" bg={PAL.blueLight} id="sm-a2" />
       <Avatar cx={18} cy={92} r={11} who="amina" bg={PAL.purpleLight} id="sm-a3" />
       <Avatar cx={102} cy={92} r={11} who="bram" bg={PAL.orangeLight} id="sm-a4" />
-      <Heart cx={30} cy={12} r={4.4} />
-      <Heart cx={112} cy={78} r={4.4} />
+      <g transform="translate(30 12) scale(0.49)">{likeje()}</g>
+      <g transform="translate(112 78) scale(0.49)">{likeje()}</g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

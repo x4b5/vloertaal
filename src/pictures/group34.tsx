@@ -1,3 +1,4 @@
+import { belastingkantoor } from './echt/negenentwintigste';
 import { Payslip } from './beeld2/tekort';
 import { Munt, MuntStapel } from './echt/vast';
 import { eenPinda } from './echt/thuis';
@@ -157,14 +158,9 @@ export default {
   'w.belasting': () => (
     <g>
       <Ground cx={60} cy={106} rx={50} ry={4} />
+      {belastingkantoor()}
       <MuntStapel cx={26} base={106} n={6} rx={16} />
-      <CurveArrow from={[30, 50]} to={[62, 38]} bend={-10} color={PAL.sky} width={6} head={10} />
-      <path d="M62 44L86 28L110 44Z" fill={PAL.mist} />
-      <rect x="64" y="44" width="44" height="7" fill={PAL.paperShade} />
-      {[68, 80, 92, 104].map((x) => (
-        <rect key={x} x={x - 3} y="51" width="7" height="44" fill={PAL.paper} />
-      ))}
-      <rect x="60" y="95" width="52" height="10" rx="2" fill={PAL.mist} />
+      <CurveArrow from={[30, 44]} to={[62, 27]} bend={-10} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 

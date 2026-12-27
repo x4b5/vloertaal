@@ -1,3 +1,4 @@
+import { loonzakAchter, loonzakVoor } from './echt/negenentwintigste';
 import { postbusAchter, postbusVoor } from './echt/achtentwintigste';
 import { iris, knaller, oogband, oogwit, verjaardagstaart } from './echt/drieentwintigste';
 import { reddingsboei } from './echt/elfde';
@@ -79,16 +80,10 @@ export default {
   'w.loon': () => (
     <g>
       <Ground cx={56} cy={106} rx={44} ry={4.5} />
-      {/* Notes in the envelope */}
+      {loonzakAchter()}
       <Note x={22} y={24} w={52} h={30} color={PAL.sky} shade={PAL.skyShade} rot={-10} />
       <Note x={36} y={20} w={52} h={30} color={PAL.green} shade={PAL.greenShade} rot={6} />
-      {/* Kraft envelope, open at the top */}
-      <rect x="16" y="44" width="76" height="60" rx="5" fill={PAL.cardDark} />
-      <Shade color={PAL.cardShade} opacity={1} at={[98, 74, 14, 40]}>
-        <rect x="16" y="42" width="76" height="60" rx="5" fill={PAL.card} />
-      </Shade>
-      <path d="M16 44L54 66L92 44" fill="none" stroke={PAL.cardShade} strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" />
-      <Shine d="M22 54V50" width={3} opacity={0.5} />
+      {loonzakVoor()}
       <MuntStapel step={6} cx={94} base={106} n={4} rx={13} />
     </g>
   ),

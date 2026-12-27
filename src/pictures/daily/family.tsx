@@ -1,3 +1,5 @@
+import { luidspreker } from '../echt/huishoud';
+import { muzieknoten } from '../echt/negenentwintigste';
 import { gitaar } from '../echt/negende';
 import { veld } from '../echt/lijfdingen';
 import { Blad, Voorkant } from '../zitten';
@@ -7,7 +9,7 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child, ChildBust, type ChildHair, type HairTone } from '../child';
 import { CurveArrow } from '../kitMeer';
-import { Ground, PAL, SKIN, Shade, r1 } from '../kit';
+import { Ground, PAL, SKIN, r1 } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Pose } from '../poses';
 import { Grandma, House } from './parts';
@@ -103,19 +105,8 @@ export default {
   // "de muziek": the music — a loudspeaker with big notes coming out of it.
   'w.muziek': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Ground cx={38} cy={106} rx={30} ry={4} />
-      <Shade color={PAL.slateDark} opacity={1} at={[66, 70, 10, 50]}>
-        <rect x="12" y="40" width="50" height="66" rx="5" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.6" />
-      </Shade>
-      <circle cx="37" cy="55" r="8" fill={PAL.steel} /><circle cx="37" cy="55" r="3.4" fill={PAL.slateDark} />
-      <circle cx="37" cy="83" r="17" fill={PAL.steel} /><circle cx="37" cy="83" r="12" fill={PAL.steelDark} /><circle cx="37" cy="83" r="5" fill={PAL.slateDark} />
-      {/* A pair of notes and a single one */}
-      <path d="M62 34V12L92 8V28" fill="none" stroke={PAL.purple} strokeWidth="5" />
-      <path d="M62 18L92 14" stroke={PAL.purple} strokeWidth="6" />
-      <ellipse cx="56" cy="35" rx="8" ry="6" transform="rotate(-18 56 35)" fill={PAL.purple} />
-      <ellipse cx="86" cy="30" rx="8" ry="6" transform="rotate(-18 86 30)" fill={PAL.purple} />
-      <path d="M96 82V52Q98 60 107 62" fill="none" stroke={PAL.sky} strokeWidth="5" />
-      <ellipse cx="89" cy="84" rx="8.5" ry="6.4" transform="rotate(-18 89 84)" fill={PAL.sky} />
+      <g transform="translate(-2 26) scale(.78)">{luidspreker()}</g>
+      {muzieknoten()}
     </g>
   ),
 
