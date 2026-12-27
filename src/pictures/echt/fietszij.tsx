@@ -39,8 +39,6 @@ const frame = (id: string, lak: readonly [string, string, string]) =>
     buis(p, `M${T} 350L206 326M196 326H214`, 7, ZWART);
     p.p(`M${A - 4} ${AS - 15}L${T - 4} 326C${T + 30} 326 ${T + 34} 374 ${T - 2} 376L${A} ${AS + 16}C${A - 18} ${AS + 14} ${A - 20} ${AS - 13} ${A - 4} ${AS - 15}Z`, p.lin(0, 326, 0, 378, [0, '#7f8c95'], [0.3, '#2b343a'], [1, '#0d1215']));
     p.e(T, 350, 11, 11, p.rad(T - 3, 346, 14, 14, [0, '#ffffff'], [1, '#6b7881'])).e(A, AS, 5, 5, '#c3ced4').e(V, AS, 5, 5, '#c3ced4');
-    buis(p, `M${T} 350L244 366`, 9, STAAL);
-    p.p('M230 366h32q4 0 4 4v3q0 4-4 4h-32q-4 0-4-4v-3q0-4 4-4z', '#1c2429');
     // Saddle on its post
     buis(p, 'M190 242L186 226', 8, STAAL);
     p.p('M152 222C152 210 172 210 190 215C206 219 222 218 226 223C222 230 204 230 196 234C182 242 156 242 152 222Z', p.lin(0, 210, 0, 242, [0, '#a5653c'], [0.5, '#6b3a1c'], [1, '#33190a'])).l('M160 218C172 214 184 218 198 221', '#e0b088', 2.4, { o: 0.8 }).l('M170 240v-4m10 6v-5', '#8d9aa3', 4);
@@ -52,3 +50,6 @@ const frame = (id: string, lak: readonly [string, string, string]) =>
   });
 export const fietsRood = frame('fiets-zij-rood', ['#7a1610', '#cf3527', '#ff9a86']);
 export const fietsBlauw = frame('fiets-zij-blauw', ['#123f68', '#2f7fc0', '#a9d6f5']);
+/** The near crank with its pedal, on the axle at (56, 87.5): on its own, so that it can go round. */
+export const crank = teken('fiets-crank', (p) => buis(p, `M${T} 350L244 366`, 9, STAAL));
+export const pedaal = teken('fiets-pedaal', (p) => p.p('M230 366h32q4 0 4 4v3q0 4-4 4h-32q-4 0-4-4v-3q0-4 4-4z', '#1c2429'));

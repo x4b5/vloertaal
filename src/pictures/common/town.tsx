@@ -1,3 +1,5 @@
+import { Film } from '../film';
+import { loop } from '../gang';
 import { theeglas } from '../echt/tweeentwintigste';
 import { jaarpijl, jaarring } from '../echt/zeventiende';
 import { Auto } from '../echt/voertuigen';
@@ -176,10 +178,10 @@ export default {
   // "wandelen": someone walks on a path in the green.
   // On the intro card he walks in.
   'w.wandelen': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
+    <Film ms={2600} draw={(t) => <g strokeLinejoin="round" strokeLinecap="round">
       {wandelpad()}
       <g transform="translate(-27 -19) scale(1.24)"><path d="M94 86V64" stroke={PAL.brown} strokeWidth="6" /><Kruin bollen={[[86, 52, 12], [102, 52, 12], [94, 41, 13], [94, 57, 11]]} /></g>
-      <Move kind="from" dx={-32} once><Figure who="henk" x={38} y={104} s={0.8} step={0.95} /></Move>
-    </g>
+      <Figure who="henk" y={104} s={0.8} step={0.95} {...loop(t, { x: 38, s: 0.8, step: 0.95, n: 4 })} />
+    </g>} />
   ),
 } as Record<string, () => JSX.Element>;

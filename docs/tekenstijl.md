@@ -597,7 +597,7 @@ The limits:
   to its sleeve, since the intro card shows it.
 - **CSS only**: a part is wrapped in `<Move kind=… />` (`src/pictures/kit.tsx`), a `<g class="mv-…">`
   animated by `@keyframes` in styles.css with only a `from` frame. No SVG `<animate>` (SMIL), no
-  `requestAnimationFrame`. So with the phone's "less motion" and with "Rustig scherm" (both:
+  `requestAnimationFrame` (except in a film, see "Films"). So with the phone's "less motion" and with "Rustig scherm" (both:
   `animation: none !important`) nothing moves and the still picture is all there is.
 - The kinds: `from` / `slow` / `fast` (slide in from `dx`, `dy`: 1.2 s, 2 s, 0.5 s), `drop` (a
   slide speeding up, 0.7 s: with `tip` it makes one fall, see "vallen"), `then` (the slide of `from`,
@@ -799,6 +799,19 @@ beweegt. De stilstaande tekening is dezelfde gebleven.
 
 Stil gebleven, omdat beweging het niet duidelijker maakt of niet goed te tonen is: vouwen, knielen, hurken, koken,
 voetballen, draaimolen, wasmachine, overgeven, bijten en alles wat zou knipperen.
+
+### Films: het lichaam en het ding bewegen zelf (proef, 27 december 2026)
+
+De eigenaar over ronde 6: "Het is niet echt een animatie, met een verplaatsing. Ik wil echte animaties." Een
+tekening die alleen verschuift is dus niet genoeg. `Film` (src/pictures/film.tsx) tekent het plaatje voor elk
+moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje, dat overal elders staat).
+
+- De klok is een CSS-animatie (`mvF-clock`), dus een film wacht op het woord en stopt bij "Rustig scherm" en
+  minder beweging, net als `Move`. Alleen films gebruiken `requestAnimationFrame`.
+- Lopen: `loop()` in src/pictures/gang.ts. De voet op de grond staat stil terwijl het lichaam verder gaat; de laatste
+  stap is precies de stilstaande houding. Knie en elleboog: `gewricht()`. Houdingen achter elkaar: `pose()`.
+- Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
+- De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
 
 ### Safety signs are the real ones (26 December 2026)
 

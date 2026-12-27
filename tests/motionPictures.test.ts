@@ -143,7 +143,12 @@ const MOTION_ROUND6 = [
   'w.terugkomen', 'w.wiebelen', 'w.inleveren', 'w.handtekening', 'w.optellen', 'w.opsturen', 'w.doorsturen', 'w.nogeenkeer', 'w.wind', 'w.douchen',
   'w.dekken', 'w.kopen', 'w.geur', 'w.snappen', 'w.zwaarder',
 ];
-const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6];
+/**
+ * Drawn anew for every moment (src/pictures/film.tsx Film; the owner, 27 December 2026: "Ik wil echte
+ * animaties"): legs walk, wheels turn, an arm knocks. The proof; the last two stood still before.
+ */
+const FILM = ['w.wandelen', 'w.weglopen', 'w.binnenkomen', 'w.uitglijden', 'w.fietsen', 'w.stofzuigen', 'w.aankloppen', 'w.ventilatie', 'w.voetballen', 'w.knielen'];
+const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, 'w.voetballen', 'w.knielen'];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [
   ['w.ontruimen', 'l.alarm'], ['w.bijna', 'l.task'],
@@ -197,7 +202,16 @@ describe('moving word pictures: the trial', () => {
   it('each moving word has a picture with a moving part', () => {
     for (const id of MOVING) {
       expect(words[id], id).toBeDefined();
-      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse)( mv-once)?( mv-late)?"/);
+      expect(renderToStaticMarkup(createElement(words[id])), id).toMatch(/class="mv-(from|slow|fast|drop|then|steps|turn|tip|grow|sag|show|wave|rise|pulse|film)( mv-once)?( mv-late)?"/);
+    }
+  });
+
+  it('a film plays long enough to see and stops within 5 s', () => {
+    for (const id of FILM) {
+      const html = renderToStaticMarkup(createElement(words[id]));
+      const ms = Number(/class="mv-film" style="--mv-ms:(\d+)ms"/.exec(html)?.[1]);
+      expect(ms, id).toBeGreaterThanOrEqual(1000);
+      expect(ms + 400, id).toBeLessThanOrEqual(5000);
     }
   });
 
@@ -274,7 +288,9 @@ describe('moving word pictures: the motion (styles.css)', () => {
    * Every other rule is a one-way move (mvA-, mvB-): from where a part comes from to the still picture.
    */
   const isCyclic = (r: { body: string }) => /animation\s*:\s*mvW-/.test(r.body);
-  const oneWay = animating.filter((r) => !isCyclic(r));
+  /** The clock of a film (mvF-) moves nothing itself: film.tsx reads how far it is. */
+  const isClock = (r: { body: string }) => /animation\s*:\s*mvF-/.test(r.body);
+  const oneWay = animating.filter((r) => !isCyclic(r) && !isClock(r));
   const cyclic = animating.filter(isCyclic);
 
   it('only a rule under .intro-card moves a picture', () => {
@@ -290,7 +306,7 @@ describe('moving word pictures: the motion (styles.css)', () => {
   });
 
   it('every kind of moving part has its rule', () => {
-    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse']) {
+    for (const kind of ['from', 'slow', 'fast', 'drop', 'then', 'steps', 'turn', 'tip', 'grow', 'sag', 'show', 'wave', 'rise', 'pulse', 'film']) {
       expect(animating.some((r) => r.sel.includes(`.mv-${kind}`)), kind).toBe(true);
     }
   });
@@ -317,6 +333,13 @@ describe('moving word pictures: the motion (styles.css)', () => {
       // Ends on the still picture (no fill "forwards" that would hold a frame other than the last).
       expect(decl, r.sel).toMatch(/\bbackwards\b/);
     }
+  });
+
+  it('the clock of a film runs once, evenly, and changes nothing by itself', () => {
+    const clocks = animating.filter(isClock);
+    expect(clocks.map((r) => r.sel)).toEqual(['.intro-card .word-pic .mv-film']);
+    expect(clocks[0].body).toMatch(/animation:\s*mvF-clock var\(--mv-ms, 3s\) linear 0?\.4s 1 backwards/);
+    expect(keyframes('mvF-clock')!.trim()).toMatch(/^0% \{ opacity: 1;? \} 100% \{ opacity: 1;? \}$/);
   });
 
   it('each round starts where a part comes from and ends on the still picture: its base style', () => {

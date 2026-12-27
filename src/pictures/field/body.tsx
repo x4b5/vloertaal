@@ -3,8 +3,10 @@ import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { bezem } from '../echt/dagelijks';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
-import { Pose } from '../poses';
+import { Ground, Hand, PAL, SKIN, Shade, type Pt } from '../kit';
+import { Film } from '../film';
+import { gewricht, pose } from '../gang';
+import { Pose, type PoseLimb } from '../poses';
 import { FruitBox } from './season';
 
 /**
@@ -20,14 +22,28 @@ import { FruitBox } from './season';
 export default {
   // "knielen": to kneel — Amina, side on, upright on both knees on the ground, her shins flat on
   // the floor behind her, her hands resting on her thighs. (No knee pads: those are their own word.)
+  // On the intro card she stands, goes down on one knee and then on the other.
   'w.knielen': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={56} cy={104} rx={40} ry={3.6} />
-      <Pose who="amina" x={60} y={74} s={1.2} lean={2} expr="neutral" gaze={[1, 0.1]}
-        near={[[5, 21], [-16, 21.6]]} far={[[1, 21], [-19, 21.6]]} nearFoot={160} farFoot={160}
-        nearArm={[[-3, -12], [6, -2]]} farArm={[[8, -13], [11, -2.4]]}
-      />
-    </g>
+    <Film ms={3200} draw={(t) => {
+      const p = pose(t,
+        [0, { x: 60, y: 50, lean: 0, near: [3, 40.5], far: [-3, 40.5], voet: [0, 0], na: [[-3, -13], [6, -1]], fa: [[8, -13], [11, -1]] }],
+        [0.18, { x: 58, y: 52, lean: 4, near: [-12, 38], far: [11, 38.8], voet: [34, 0], na: [[-3, -12], [7, -3]], fa: [[9, -13], [14, -3]] }],
+        [0.5, { x: 59, y: 73, lean: 7, near: [-19, 22], far: [19, 21.4], voet: [158, 0], na: [[-2, -11], [10, -4]], fa: [[13, -13], [19, -3]] }],
+        [0.62, { x: 59, y: 73, lean: 5, near: [-18, 22], far: [17, 21.4], voet: [160, 6], na: [[-2, -11], [9, -4]], fa: [[12, -13], [17, -3]] }],
+        [0.8, { x: 60, y: 71.4, lean: 5, near: [-16.4, 23.6], far: [-9, 21.6], voet: [160, 62], na: [[-3, -12], [7, -3]], fa: [[9, -13], [13, -3]] }],
+        [1, { x: 60, y: 74, lean: 2, near: [-16, 21.6], far: [-19, 21.6], voet: [160, 160], na: [[-3, -12], [6, -2]], fa: [[8, -13], [11, -2.4]] }],
+      );
+      const [dicht, ver] = [p.near, p.far] as Pt[];
+      return (
+        <g strokeLinejoin="round" strokeLinecap="round">
+          <Ground cx={56} cy={104} rx={40} ry={3.6} />
+          <Pose who="amina" x={p.x} y={p.y} s={1.2} lean={p.lean} expr="neutral" gaze={[1, 0.1]}
+            near={[gewricht([2, 0], dicht, 21.2, 21), dicht]} far={[gewricht([-2, 0], ver, 21.2, 20), ver]} nearFoot={p.voet[0]} farFoot={p.voet[1]}
+            nearArm={p.na as PoseLimb} farArm={p.fa as PoseLimb}
+          />
+        </g>
+      );
+    }} />
   ),
 
   // "de kniebeschermers": the knee pads — the pair, standing side by side: a grey foam pad with an

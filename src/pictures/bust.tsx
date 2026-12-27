@@ -1,3 +1,4 @@
+import type { Gang } from './gang';
 import { Helm } from '../components/Kop';
 import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
@@ -126,7 +127,7 @@ const WERK: FigureClothes = [PAL.orange, PAL.orangeShade, '#5d6a76', PAL.slate, 
  * positive; the shoulders are at (±10, -73)). `children` are drawn in the same units between the
  * body and the near arm, so a carried box sits in the hands.
  */
-export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = who === 'stranger' ? 'neutral' : 'pleased', emotion, gaze = [1, 0], clothes, wear, head, headSize = HOOFD, hand = true, werk = false, trui, open = false, children }: {
+export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, expr = who === 'stranger' ? 'neutral' : 'pleased', emotion, gaze = [1, 0], clothes, wear, head, headSize = HOOFD, hand = true, werk = false, trui, open = false, gang, children }: {
   /** A cast member, or 'stranger' (the man in the suit of StrangerBust). */
   who: CharacterId | 'stranger'; x: number; y: number; s?: number; step?: number; left?: boolean;
   near?: FigureArm; far?: FigureArm; expr?: Expr;
@@ -144,6 +145,8 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   trui?: [string, string];
   /** The hands of `near` and `far` open (waving) instead of closed round something. */
   open?: boolean;
+  /** Walking, at one moment of it (./gang.ts `loop`): the legs, the swing of the arms, the body up and down. */
+  gang?: Gang;
 }) {
   const skin = SKIN[who === 'stranger' ? 'henk' : who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? (werk ? WERK : trui ? [...trui, ...trui, PAL.navyLight, PAL.navy] : FIG_CLOTHES[who]);
@@ -156,14 +159,17 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const rest = Math.max(0, 1 - st / 0.6);
   const hx = 1.6 * rest;
   const nearLeg: [Pt, Pt, Pt] = [[-2 + 3.4 * rest + hx, -46], [3.4 + 5.8 * st, -24.4], [3 + 12 * st, -4.6]];
+  if (gang) nearLeg.splice(1, 2, ...gang.near);
   const farLeg: [Pt, Pt, Pt] = [[1.6 - 5.2 * rest + hx, -46], [-1.6 - 3 * st - 1.4 * rest, -25], [-3 - 12 * st - 2.6 * rest, -4.6 - 2.4 * st]];
+  if (gang) farLeg.splice(1, 2, ...gang.far);
+  const zw = gang?.arm ?? st;
   const side = isSide(near, far);
   const { breed, arm: dik } = bouwVan(werk ? 'stranger' : who);
   const [nearX, farX, topY] = schouders(werk ? 'stranger' : who, side);
   const nearS = shoulderTo([nearX, topY], near?.[1] ?? [nearX, -47]);
   const farS = shoulderTo([farX, topY - 0.5], far?.[1] ?? [farX, -47]);
-  const nearArm = armLength(nearS, near ?? [[12.8 * breed + 1.4 * st, -58.6], [12 * breed + 6 * st, -46.6]]);
-  const farArm = armLength(farS, far ?? [[-13.4 * breed - 1 * st, -59], [-11.6 * breed - 4.6 * st, -47]]);
+  const nearArm = armLength(nearS, near ?? [[12.8 * breed + 1.4 * zw, -58.6], [12 * breed + 6 * zw, -46.6]]);
+  const farArm = armLength(farS, far ?? [[-13.4 * breed - 1 * zw, -59], [-11.6 * breed - 4.6 * zw, -47]]);
   const nearUp = !side && isRaised(nearS, nearArm);
   const farUp = !side && isRaised(farS, farArm);
   const op = (S: Pt, [e]: [Pt, Pt], k: 1 | -1) => (!side && k * e[0] >= 9.4 * breed && e[1] > S[1] + 7 ? kap(S, k, breed, dik) : '');
@@ -182,11 +188,11 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
   const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
   const bare = own === 'jada';
   return (
-    <g transform={`translate(${r1(x)} ${r1(y)}) scale(${left ? -s : s} ${s})`}>
+    <g transform={`translate(${r1(x)} ${r1(y - (gang?.hop ?? 0))}) scale(${left ? -s : s} ${s})`}>
       {side && <Arm joints={[farS, ...farArm]} cloth={backSleeve} shade={backSleeve} skin={[skin[1], skin[1]]} bare={bare} grip scale={dik} />}
-      <Schoen at={farLeg[2]} turn={20 * st} short={rest > 0} far />
+      <Schoen at={farLeg[2]} turn={gang?.farTurn ?? 20 * st} short={rest > 0} far />
       <Been joints={farLeg} cloth={legsShade} shade={legsShade} />
-      <Schoen at={nearLeg[2]} turn={-4 * st} />
+      <Schoen at={nearLeg[2]} turn={gang?.nearTurn ?? -4 * st} />
       <Been joints={nearLeg} cloth={legs} shade={legsShade} />
       {farUp && farArt}
       {nearUp && nearArt}

@@ -1,5 +1,7 @@
+import { Film } from '../film';
+import { loop } from '../gang';
 import type { JSX } from 'react';
-import { Ground, PAL, Move } from '../kit';
+import { Ground, PAL } from '../kit';
 import { Figure } from '../bust';
 
 export default {
@@ -7,7 +9,7 @@ export default {
   // steps in from the mat outside, his front foot already on the threshold.
   // On the intro card he walks up to the door and steps in.
   'w.binnenkomen': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
+    <Film ms={2600} draw={(t) => <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={106} rx={52} ry={3.4} />
       {/* The door frame (white, with a shade side) and the lit hall inside */}
       <rect x="53" y="12" width="57" height="94" rx="1.2" fill={PAL.paperShade} />
@@ -22,7 +24,7 @@ export default {
       <rect x="56" y="102" width="50" height="4" rx="1" fill={PAL.woodShade} />
       <rect x="16" y="102.5" width="38" height="3.4" rx="1" fill={PAL.brown} />
       {/* Bram stepping in */}
-      <Move kind="from" dx={-36} once><Figure who="bram" x={42} y={104} s={0.9} step={1} expr="pleased" /></Move>
-    </g>
+      <Figure who="bram" y={104} s={0.9} step={1} expr="pleased" {...loop(t, { x: 42, s: 0.9, n: 4 })} />
+    </g>} />
   ),
 } as Record<string, () => JSX.Element>;
