@@ -68,8 +68,8 @@ export default {
       <path d={starPath(64, 13, 10)} fill={PAL.yellow} />
       <Figure who="henk" x={103} y={108} s={0.94} step={0.15} left expr="pleased" gaze={[1, 1]} near={[[12, -56], [21, -50.500]]} />
       {timmerbank()}
-      <Figure who="jada" x={29} y={110} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[13, -58], [25, -63]]} far={[[17, -56], [30, -48]]}>
-        <g transform="translate(25 -63) rotate(-12)">{vuisthamer()}</g>
+      <Figure who="jada" x={38} y={111.500} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[-1, -59], [11.500, -61.500]]} far={[[9, -58.500], [15, -47.500]]}>
+        <g transform="translate(11.500 -61.500) rotate(-20)">{vuisthamer()}</g>
       </Figure>
     </g>
   ),
