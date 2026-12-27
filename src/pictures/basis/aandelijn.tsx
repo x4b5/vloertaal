@@ -11,7 +11,7 @@ export default {
   'w.aandelijn': () => (
     <g strokeLinejoin="round">
       {/* The phone at his ear, his fingers round it; his arm from the shoulder, the elbow down */}
-      <Bust who="henk" look="l" x={50} y={124} scale={0.7} expr="neutral" bold reach={[{ side: 'r', pose: 'bel', x: 77, y: 94.5, rotate: 1, scale: 0.62, elbow: [87.5, 116.5] }]} />
+      <Bust who="henk" look="l" x={50} y={124} scale={0.7} expr="neutral" bold reach={[{ side: 'r', pose: 'bel', x: 74, y: 93, rotate: -4, scale: 0.62, elbow: [87, 115.5] }]} />
       <Move kind="show">
         <Motion x={90} y={72} dir={-10} spread={70} n={3} len={7} gap={5} color={PAL.sky} width={3.2} />
       </Move>

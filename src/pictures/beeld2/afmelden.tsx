@@ -23,7 +23,7 @@ export default {
           reach={[{ side: 'l', mirror: true, x: 20.5, y: 97, rotate: -4, scale: 0.46, elbow: [17, 111] }]}
         />
       </g>
-      <g transform="translate(10 0) scale(0.85)">
+      <g transform="translate(19 -2) scale(0.85)">
         <Bubble x={38} y={8} w={50} h={38} naar={[41.6, 99.4, 56.4]} zak={7}>
           <Tick x={63} y={26} r={13} />
         </Bubble>
