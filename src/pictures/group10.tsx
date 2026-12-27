@@ -1,4 +1,4 @@
-import { Armen, Plaats } from './echt/tafelmens';
+import { Armen, Plaats, Tafelarm } from './echt/tafelmens';
 import { tafelvlak } from './echt/aantafel';
 import { klokNavy } from './echt/dertigste';
 import { formulierTafel } from './echt/vierde';
@@ -196,19 +196,6 @@ const pt = (cx: number, cy: number, r: number, t: number): [number, number] => {
   const a = (t * Math.PI) / 180;
   return [r1(cx + Math.sin(a) * r), r1(cy - Math.cos(a) * r)];
 };
-
-/** The training's control panel with a green and a red button. */
-function Panel() {
-  return (
-    <g>
-      <rect x="32" y="74" width="56" height="38" rx="2" fill={PAL.steelDark} transform="translate(2 3)" />
-      <rect x="32" y="74" width="56" height="38" rx="2" fill={PAL.steel} />
-      <rect x="36" y="78" width="48" height="30" rx="1" fill={PAL.mist} />
-      <circle cx="60" cy="87" r="6" fill={PAL.ok} />
-      <circle cx="60" cy="101" r="6" fill={PAL.red} />
-    </g>
-  );
-}
 
 export default {
   // "het sollicitatiegesprek": the job interview — Amina and Henk face each other across a
@@ -566,12 +553,27 @@ export default {
   // at the control panel of a machine, each with a finger on a button: Henk shows how it goes and Bram
   // does it with him: he learns by doing it.
   'w.training': () => (
-    <g transform="translate(-8 -8) scale(1.14)">
-      <Panel />
-      {/* Henk's finger on the green button, Bram's on the red one: he does it with him; each arm from
-          its own shoulder */}
-      <Bust who="henk" x={19} y={112} scale={0.56} expr="pleased" gaze={[1.4, 1.4]} reach={[{ side: 'r', pose: 'press', x: 44, y: 95, rotate: 62, scale: 0.42, elbow: [33, 110] }]} />
-      <Bust who="bram" x={101} y={112} scale={0.56} expr="thinking" gaze={[1.4, 1.6]} flip reach={[{ side: 'l', pose: 'press', x: 77, y: 105, rotate: -76, scale: 0.42, mirror: true, elbow: [88, 114] }]} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="henk" x={21} k={0.52}>
+        <Bust who="henk" x={21} y={84} scale={0.52} expr="pleased" gaze={[1.2, 1.4]} bold />
+      </Plaats>
+      <Plaats who="bram" x={99} k={0.52}>
+        <Bust who="bram" x={99} y={84} scale={0.52} expr="thinking" gaze={[1.2, 1.4]} flip bold />
+      </Plaats>
+      {tafelvlak()}
+      {/* The practice panel lies between them: Henk's finger on the green button, Bram's on the red one */}
+      <path d="M41 93H79L85 111H35Z" fill={PAL.brown} opacity=".35" transform="translate(1.500 2.500)" />
+      <path d="M35 108H85V112.500H35Z" fill={PAL.steelDark} />
+      <path d="M41 90H79L85 108H35Z" fill={PAL.steel} />
+      <path d="M43.500 92H76.500L81 106H39Z" fill={PAL.mist} />
+      <ellipse cx="61.500" cy="96" rx="5" ry="2.800" fill={PAL.greenShade} /><ellipse cx="61.500" cy="95" rx="5" ry="2.800" fill={PAL.ok} />
+      <ellipse cx="60" cy="103.500" rx="5.600" ry="3.100" fill={PAL.redShade} /><ellipse cx="60" cy="102.400" rx="5.600" ry="3.100" fill={PAL.red} />
+      <Hand pose="press" x={43.500} y={95} rotate={92} scale={0.38} skin={SKIN.henk} />
+      <Tafelarm who="henk" x={21} y={84} scale={0.52} side="r" elbow={[39.500, 90]} to={[44, 94.500]} />
+      <Hand pose="press" x={78.500} y={102} rotate={-90} scale={0.38} skin={SKIN.bram} mirror />
+      <Tafelarm who="bram" x={99} y={84} scale={0.52} side="l" elbow={[80.500, 92]} to={[78, 101.500]} />
+      <Armen who="henk" x={21} k={0.52} wat="l" />
+      <Armen who="bram" x={99} k={0.52} wat="r" />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

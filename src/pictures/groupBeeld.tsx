@@ -1,5 +1,5 @@
 import { Armen, Plaats } from './echt/tafelmens';
-import { tafelvlak } from './echt/aantafel';
+import { leuning, tafelvlak } from './echt/aantafel';
 import { duimstok } from './echt/zevenentwintigste';
 import { onderspanning, spanningsloos } from './echt/vijfde';
 import { still } from './gedeeld';
@@ -10,7 +10,6 @@ import { paalHoog } from './echt/handdingen';
 import { werkblad } from './echt/fabriek';
 import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
-import { Blad, Voorkant } from './zitten';
 import { type JSX } from 'react';
 import { Arrow, Cross, Tick } from './kitMeer';
 import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
@@ -37,16 +36,6 @@ import brandweer from './beveiliging/brandweer';
  */
 function Reuse({ draw, x, y, s }: { draw: () => JSX.Element; x: number; y: number; s: number }) {
   return <g transform={`translate(${x} ${y}) scale(${s})`}>{still(draw())}</g>;
-}
-
-/** A desk seen from the front, a little from above, its top at y 70. */
-function Desk() {
-  return (
-    <g>
-      <Voorkant x0={14} x1={106} y={76} floor={126} />
-      <Blad x0={10} x1={110} y={67.4} h={5.4} />
-    </g>
-  );
 }
 
 /** A shelf seen from its side: three boxes in a row, the front one nearest (left, low, big), the back one far (right, high, small). `pick`: the box the arrow points at. */
@@ -217,14 +206,12 @@ export default {
 
   // "afwezig": absent — the same desk, and only a dashed outline where the trainee would sit.
   'w.afwezig': () => (
-    <g>
-      {/* As "aanwezig", but nobody behind the desk: only the outline of who should be there */}
-      <g transform="translate(-8 -3) scale(1.15)">
-        <path d="M22 72Q22 56 40 53L45 50V46Q38 40 38 29A14.5 15.5 0 0 1 67 29Q67 40 60 46V50L65 53Q83 56 83 72Z" fill={PAL.mist} opacity=".55" />
-        <path d="M22 72Q22 56 40 53L45 50V46Q38 40 38 29A14.5 15.5 0 0 1 67 29Q67 40 60 46V50L65 53Q79 55 81.6 62" fill="none" stroke={PAL.steel} strokeWidth="2.8" strokeDasharray="5.4 4.6" strokeLinecap="round" />
-        <Desk />
-      </g>
-      <Cross x={102} y={26} r={14} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      {/* As "aanwezig", but the chair is empty: only the outline of who should be there */}
+      <g transform="translate(52 42) scale(1.12)">{leuning()}</g>
+      <path d="M35 85V70Q35 57 47 54.500Q50 53 49.500 48.500Q43 43 43 32A12 14 0 0 1 67 32Q67 43 60.500 48.500Q60 53 63 54.500Q75 57 75 70V85" transform="translate(-3 0)" fill={PAL.white} fillOpacity=".55" stroke={PAL.slate} strokeWidth="1.800" strokeDasharray="3.600 3.400" />
+      {tafelvlak()}
+      <Cross x={102} y={24} r={14} />
     </g>
   ),
 

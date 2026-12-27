@@ -1,4 +1,6 @@
-import { Voorkant } from '../zitten';
+import { SKIN } from '../kit';
+import { Armen, Plaats, Rusthand, Tafelarm } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { Box } from '../kit';
 import { Biljet } from '../echt/biljet';
 import { MuntStapel } from '../echt/vast';
@@ -11,17 +13,6 @@ import { Bust } from '../bust';
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
 function Note({ x, y, w = 52, h = 30, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
   return <Biljet cx={x + w / 2} cy={y + h / 2} w={w} rot={rot} kleur={color === PAL.orange ? 'oranje' : color === PAL.green ? 'groen' : 'blauw'} />;
-}
-
-/** A wooden workbench, its top from x to x + w at height y, standing on y `to`. */
-function Bench({ x, y, w, to = 114 }: { x: number; y: number; w: number; to?: number }) {
-  return (
-    <g>
-      <rect x={x + 5} y={y + 7} width={w - 10} height={to - y - 7} rx="1" fill={PAL.woodShade} />
-      <rect x={x} y={y} width={w} height="9" rx="1.5" fill={PAL.wood} />
-      <rect x={x} y={y + 6.4} width={w} height="2.6" rx="1" fill={PAL.cardDark} />
-    </g>
-  );
 }
 
 /** A loaf of bread from the side, the middle of its bottom on (x, y): a brown crust with three cuts. */
@@ -59,14 +50,21 @@ export default {
   // ('hook'). Not "de begeleiding" (Henk points at the scanner) or "de stagebegeleider" (the school badge).
   'w.jobcoach': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The coach stands beside him, her thumb up */}
-      <Bust who="amina" x={88} y={104} scale={0.66} bold expr="pleased" talk flip reach={[{ side: 'l', mirror: true, pose: 'thumb', x: 66, y: 47, scale: 0.44, elbow: [62, 76] }]} />
-      <Bust who="bram" x={36} y={106} scale={0.7} bold expr="pleased" gaze={[0.7, 0.8]} reach={[
-        { side: 'l', pose: 'rand', mirror: true, x: 14, y: 101, rotate: 8, scale: 0.5, elbow: [10, 106], hold: <Box x={15} y={82} w={34} h={18} depth={9} /> },
-        { side: 'r', pose: 'rand', x: 58.500, y: 99, rotate: -8, scale: 0.5, elbow: [63, 106] },
-      ]} />
-      <Voorkant x0={-6} x1={126} y={106} floor={130} />
-      <Bench x={-6} y={101} w={132} to={118} />
+      <Plaats who="bram" x={33} y={83} k={0.58}>
+        <Bust who="bram" x={33} y={83} scale={0.58} bold expr="pleased" gaze={[0.5, 0.9]} />
+      </Plaats>
+      {/* The coach beside him, her thumb up */}
+      <Plaats who="amina" x={90} y={87} k={0.56}>
+        <Bust who="amina" x={90} y={87} scale={0.56} bold expr="pleased" talk flip reach={[{ side: 'l', mirror: true, pose: 'thumb', x: 67, y: 56, scale: 0.42, elbow: [66, 82] }]} />
+      </Plaats>
+      {tafelvlak()}
+      <path d="M20 113H56L60 108H24Z" fill={PAL.brown} opacity=".3" />
+      <Box x={19} y={92} w={28} h={20} depth={8} />
+      <Rusthand x={12.500} y={98.500} s={0.36} rotate={22} skin={SKIN.bram} />
+      <Tafelarm who="bram" x={33} y={83} scale={0.58} side="l" elbow={[11, 90.500]} to={[13, 98]} />
+      <Rusthand x={56} y={98.500} s={0.36} rotate={-38} mirror skin={SKIN.bram} />
+      <Tafelarm who="bram" x={33} y={83} scale={0.58} side="r" elbow={[57.500, 90]} to={[57.500, 97]} />
+      <Armen who="amina" x={90} y={87} wat="r" sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 
@@ -75,18 +73,27 @@ export default {
   // experience grows. No money: usually there is no wage. A memory picture ('hook').
   'w.werkervaringsplek': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <path d={starPath(62, 21, 17)} fill={PAL.yellowShade} transform="translate(1.4 2)" />
-      <path d={starPath(62, 21, 17)} fill={PAL.yellow} />
-      <g transform="translate(-7 -13) scale(1.12)">
-        <Bust who="henk" x={89} y={110} scale={0.56} bold expr="pleased" flip />
-        <Bust who="jada" x={33} y={112} scale={0.6} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 62, y: 84, rotate: 6, scale: 0.43, elbow: [55, 102], keep: true, hold: <Hammer x={63} y={77} /> }]} />
-        <Voorkant x0={6} x1={114} y={103} floor={128} />
-        <Bench x={3} y={97} w={114} />
-        {/* The plank with the nail */}
-        <rect x="58" y="91" width="50" height="6.4" rx="1" fill={PAL.cardLight} />
-        <rect x="58" y="95" width="50" height="2.4" rx="1" fill={PAL.cardShade} />
-        <path d="M77 91V84M74.4 83.8H79.6" stroke={PAL.steelDark} strokeWidth="2.2" />
-      </g>
+      <path d={starPath(62, 15, 13)} fill={PAL.yellowShade} transform="translate(1.200 1.600)" />
+      <path d={starPath(62, 15, 13)} fill={PAL.yellow} />
+      <Plaats who="henk" x={92} y={87} k={0.54}>
+        <Bust who="henk" x={92} y={87} scale={0.54} bold expr="pleased" gaze={[1, 1]} flip />
+      </Plaats>
+      <Plaats who="jada" x={29} k={0.56}>
+        <Bust who="jada" x={29} y={84} scale={0.56} bold expr="pleased" reach={[{ side: 'r', pose: 'grip', x: 58, y: 70, rotate: 6, scale: 0.4, elbow: [50, 84], keep: true, hold: <Hammer x={59} y={63.500} /> }]} />
+      </Plaats>
+      {tafelvlak()}
+      {/* The plank with the nail */}
+      <path d="M45 104H93L97 111H44Z" fill={PAL.brown} opacity=".3" />
+      <path d="M46 98H88L92 103.500H45Z" fill={PAL.cardLight} />
+      <path d="M45 103.500H92V108H45Z" fill={PAL.cardShade} />
+      <path d="M50 100H70M58 101.700H84" stroke={PAL.cardShade} strokeWidth=".800" opacity=".7" />
+      <path d="M70.700 92.500L71 100.500L71.800 100.700L72.200 92.500Z" fill={PAL.steelDark} />
+      <path d="M71 93L71.200 99.500" fill="none" stroke={PAL.white} strokeWidth=".4" opacity=".7" />
+      <ellipse cx="71.500" cy="92.400" rx="2.400" ry="1" fill={PAL.steelDark} />
+      <ellipse cx="71.500" cy="91.900" rx="2.400" ry="1" fill={PAL.steel} />
+      <Rusthand x={18} y={100} s={0.35} rotate={14} skin={SKIN.jada} />
+      <Tafelarm who="jada" x={29} y={84} scale={0.56} side="l" elbow={[9, 92]} to={[17.500, 99.500]} />
+      <Armen who="henk" x={92} y={87} k={0.54} wat="r" />
     </g>
   ),
 

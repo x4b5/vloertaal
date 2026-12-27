@@ -1,3 +1,6 @@
+import { Hand, SKIN } from '../kit';
+import { Armen, Plaats, Tafelarm } from './tafelmens';
+import { tafelvlak } from './aantafel';
 import type { JSX } from 'react';
 import { Bust, Figure, type FigureClothes } from '../bust';
 import { Arrow } from '../kitMeer';
@@ -32,9 +35,6 @@ const computerOpen = teken('computeropen', (p) => {
   p.l('M364 366C396 366 420 350 408 320', '#d6483a', 6).l('M364 374C404 376 426 356 416 322', '#e8b423', 6).l('M364 382C410 386 432 362 424 326', '#14181b', 6);
 });
 
-const bankblad = teken('bankblad', (p) => {
-  p.p('M0 408H480V436H0Z', p.lin(0, 408, 0, 436, [0, '#d9a96c'], [1, '#a8703a'])).p('M0 436H480V452H0Z', '#7a4c22');
-});
 /** The plug at the end of the red cable, between her fingers. */
 const stekkertje = teken('stekkertje', (p) => {
   p.l('M300 372C330 380 350 330 312 300', '#8e1f16', 7).l('M300 371C330 378 349 330 312 299', '#d6483a', 5);
@@ -43,11 +43,16 @@ const stekkertje = teken('stekkertje', (p) => {
 
 /** "de ICT-afdeling": she has an open computer before her and puts a cable in it. */
 export const ictafdeling = () => (
-  <g>
+  <g strokeLinejoin="round" strokeLinecap="round">
+    <Plaats who="amina" x={33} k={0.6} y={83}>
+      <Bust who="amina" x={33} y={83} scale={0.6} expr="thinking" gaze={[1.6, 1.4]} bold />
+    </Plaats>
+    {tafelvlak()}
     {computerOpen()}
     {stekkertje()}
-    <Bust who="amina" x={34} y={112} scale={0.68} expr="thinking" gaze={[1.6, 1.4]} reach={[{ side: 'r', pose: 'pinch', x: 66, y: 80, rotate: 62, scale: 0.44, elbow: [54, 98] }]} />
-    {bankblad()}
+    <Hand pose="pinch" x={66} y={80} rotate={62} scale={0.42} skin={SKIN.amina} />
+    <Tafelarm who="amina" x={33} y={83} scale={0.6} side="r" elbow={[53, 91]} to={[65, 80.500]} sleeve={[PAL.green, PAL.greenShade]} />
+    <Armen who="amina" x={33} k={0.6} y={83} wat="l" sleeve={[PAL.green, PAL.greenShade]} />
   </g>
 );
 

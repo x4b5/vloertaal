@@ -1,8 +1,9 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { mokBlauw, mokOranje, tafelvlak } from '../echt/aantafel';
 import { luidspreker } from '../echt/huishoud';
 import { muzieknoten } from '../echt/negenentwintigste';
 import { gitaar } from '../echt/negende';
 import { veld } from '../echt/lijfdingen';
-import { Blad, Voorkant } from '../zitten';
 import { BabyInDoek } from '../baby';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
@@ -181,20 +182,16 @@ export default {
 
   // "de vriend": the friend (memory picture) — Bram and Henk laugh together over a cup of coffee.
   'w.vriend': () => (
-    <g>
-      <Bust who="bram" x={28} y={101} scale={0.71} expr="joy" bold tilt={4} />
-      <Bust who="henk" x={92} y={101} scale={0.71} expr="joy" flip bold tilt={-4} />
-      <g transform="translate(-11 -19) scale(1.18)">
-        <Voorkant x0={-6} x1={126} y={106} floor={136} />
-        <Blad x0={-8} x1={128} y={98} h={6.6} />
-        {[46, 74].map((cx) => (
-          <g key={cx} transform={`translate(${cx} 98) scale(.7) translate(${-cx} -98)`}>
-            <path d={`M${cx - 7} 84H${cx + 7}L${cx + 5} 98H${cx - 5}Z`} fill={PAL.sky} />
-            <path d={`M${cx + 6.4} 87Q${cx + 12} 87 ${cx + 11} 91Q${cx + 10} 95 ${cx + 5.6} 94`} fill="none" stroke={PAL.sky} strokeWidth="2.4" />
-            <ellipse cx={cx} cy="84" rx="7" ry="2" fill={PAL.brown} />
-          </g>
-        ))}
-      </g>
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="bram" x={31}>
+        <Bust who="bram" x={31} y={84} scale={0.56} expr="joy" bold tilt={4} />
+      </Plaats>
+      <Plaats who="henk" x={89}>
+        <Bust who="henk" x={89} y={84} scale={0.56} expr="joy" flip bold tilt={-4} />
+      </Plaats>
+      {tafelvlak()}
+      <Armen who="bram" x={31} mok={mokBlauw()} />
+      <Armen who="henk" x={89} mok={mokOranje()} />
     </g>
   ),
 

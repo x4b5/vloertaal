@@ -1,3 +1,5 @@
+import { Armen } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { kerstdoosAchter, kerstdoosVoor } from '../echt/achttiende';
 import { roomtaart } from '../echt/huisspul';
 import type { JSX } from 'react';
@@ -52,8 +54,9 @@ export default {
   // "de taart": the cake — a round cream cake with strawberries on top, one slice cut out, on a plate.
   'w.taart': () => roomtaart(),
   'w.borrel': () => (
-    <g transform="translate(-9 -16) scale(1.15)">
-      <g transform="translate(0 14)">
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <g transform="translate(6 -8) scale(.9)">
+      <g transform="translate(0 0)">
       <Bust who="bram" bare trui={[PAL.blue, PAL.blueShade]} x={23} y={106} scale={0.6} expr="joy" squint bold reach={[{ side: 'r', pose: 'hold', x: 51.6, y: 66, rotate: 6, scale: 0.5, elbow: [53, 90], keep: true, hold: (
         <g transform="translate(0 8) rotate(8 52 40)">
           {/* A glass of beer with its head of foam */}
@@ -70,10 +73,10 @@ export default {
           <path d="M70.4 31H74.4L73.6 52H69.6Z" fill={PAL.orangeShade} />
         </g>
       ) }]} />
-      {/* Standing table */}
-      <rect x="57" y="96" width="6" height="14" fill={PAL.slate} />
-      <ellipse cx="60" cy="96" rx="48" ry="6" fill={PAL.slateDark} />
-      <ellipse cx="60" cy="93.6" rx="48" ry="6" fill={PAL.wood} />
+      </g>
+      </g>
+      {tafelvlak()}
+      <g transform="translate(0 13)">
       {/* Bowl of bitterballen */}
       {[[51, 83], [57.4, 81], [64, 81.4], [69.6, 83.4], [54.4, 85.6], [61, 85], [67, 86]].map(([x, y]) => (
         <g key={`${x}-${y}`}>
@@ -84,6 +87,8 @@ export default {
       <path d="M45 86H75Q74 95 60 95Q46 95 45 86Z" fill={PAL.sky} />
       <path d="M67 86H75Q74 94 65 94.8Z" fill={PAL.skyShade} />
       </g>
+      <Armen who="bram" x={26.7} y={87} k={0.54} wat="l" />
+      <Armen who="jada" x={93.3} y={87} k={0.54} wat="r" />
     </g>
   ),
 
