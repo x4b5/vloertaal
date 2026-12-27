@@ -12,12 +12,12 @@ const rail = (y: number) => 40 + (104 - y) / 4;
 const RUNGS = [92, 80, 68, 56, 44, 32, 20];
 
 /* The climber: the hip at H, the scale S; every joint in picture units, turned into the figure's own. */
-const H: Pt = [35, 59];
-const S = 0.76;
+const H: Pt = [30.500, 60];
+const S = 0.86;
 const own = ([x, y]: Pt): Pt => [(x - H[0]) / S, (y - H[1]) / S];
 const limbOf = (a: Pt, b: Pt): PoseLimb => [own(a), own(b)];
-const nearArm = limbOf([48, 50], [52.8, 42.600]);
-const farArm = limbOf([49, 40], [55, 31.500]);
+const nearArm = limbOf([42, 50], [52, 45]);
+const farArm = limbOf([46, 41], [55.200, 33]);
 
 export default {
   // "klimmen": to climb — Bram halfway up a ladder that leans against a wall: face to the ladder, one foot
@@ -36,7 +36,7 @@ export default {
       ))}
       <rect x="49" y="101" width="11" height="5" rx="1.2" fill={PAL.slate} />
       <Pose who="bram" x={H[0]} y={H[1]} s={S} lean={12} tilt={-10} expr="neutral" gaze={[1, -1]}
-        near={limbOf([50.500, 62], [46.500, 76])} far={limbOf([44, 73], [44.500, 87.500])}
+        near={limbOf([47, 59.500], [48.500, 75.500])} far={limbOf([38, 74], [46, 87.500])}
         nearArm={nearArm} farArm={farArm} hand={false} />
       {/* The near rail, in front of his feet, and his fists round it */}
       <path d={`M${rail(104)} 104L${rail(12)} 12`} stroke={PAL.orange} strokeWidth="6" strokeLinecap="round" />
