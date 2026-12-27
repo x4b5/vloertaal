@@ -1,3 +1,4 @@
+import { postbusAchter, postbusVoor } from './echt/achtentwintigste';
 import { iris, knaller, oogband, oogwit, verjaardagstaart } from './echt/drieentwintigste';
 import { reddingsboei } from './echt/elfde';
 import { roker } from './echt/tiende';
@@ -389,23 +390,13 @@ export default {
   'w.post': () => (
     <g>
       <Ground cx={52} cy={106} rx={30} ry={4} />
-      <rect x="46" y="84" width="12" height="22" rx="2" fill={PAL.slate} />
-      {/* Box */}
-      <rect x="22" y="36" width="64" height="54" rx="8" fill={PAL.orangeShade} transform="translate(2 3)" />
-      <Shade color={PAL.orangeShade} opacity={1} at={[92, 64, 12, 40]}>
-        <rect x="22" y="36" width="64" height="54" rx="8" fill={PAL.orange} />
-      </Shade>
-      <path d="M22 44Q22 26 54 26Q86 26 86 44Z" fill={PAL.orangeShade} />
-      <path d="M26 42Q28 30 54 30Q80 30 82 42Z" fill={PAL.orange} />
-      <rect x="32" y="50" width="44" height="7" rx="3.5" fill={PAL.slateDark} />
-      <rect x="40" y="66" width="28" height="14" rx="3" fill={PAL.orangeLight} />
-      <path d="M44 73H64" stroke={PAL.orangeShade} strokeWidth="2.4" strokeLinecap="round" />
-      <Shine d="M27 50V60" width={3} opacity={0.5} />
+      {postbusAchter()}
       <Move kind="from" dx={24} dy={-26} once>
         {/* Letters */}
         <Envelope x={46} y={30} w={34} h={22} rot={-28} />
         <Envelope x={78} y={14} w={30} h={20} rot={-16} />
       </Move>
+      {postbusVoor()}
     </g>
   ),
 

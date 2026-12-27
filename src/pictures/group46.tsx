@@ -1,3 +1,4 @@
+import { draagtas } from './echt/achtentwintigste';
 import { koffiepak } from './echt/twintigste';
 import { jaspand } from './echt/vijftiende';
 import { VreemdeKop } from './leven/vreemde';
@@ -13,7 +14,7 @@ import { JAS, TRUI } from './leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, Cross } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 46 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -131,16 +132,7 @@ export default {
   // "de tas": the bag — one purple shopping bag with two rope handles.
   'w.tas': () => (
     <g>
-      <Ground cx={60} cy={106} rx={40} ry={4.5} />
-      <path d="M52 40Q50 12 68 12Q86 12 86 40" fill="none" stroke={PAL.yellowShade} strokeWidth="5" strokeLinecap="round" />
-      <path d="M26 46L38 38H98L86 46Z" fill={PAL.slateDark} />
-      <path d="M86 46L98 38L100 98L88 105Z" fill={PAL.purpleShade} />
-      <path d="M26 46H86L88 105H24Z" fill={PAL.purple} stroke={PAL.purple} strokeWidth="2" strokeLinejoin="round" />
-      <path d="M38 48Q36 16 56 16Q76 16 74 48" fill="none" stroke={PAL.yellow} strokeWidth="5" strokeLinecap="round" />
-      <circle cx="38" cy="50" r="3.4" fill={PAL.purpleShade} />
-      <circle cx="74" cy="50" r="3.4" fill={PAL.purpleShade} />
-      <Sparkle x={56} y={78} r={14} color={PAL.purpleLight} />
-      <Shine d="M31 54L30 84" width={3.4} opacity={0.35} />
+      {draagtas()}
     </g>
   ),
 

@@ -1,3 +1,4 @@
+import { verkeerslicht } from './echt/achtentwintigste';
 import { spuitfles } from './echt/zevenentwintigste';
 import { gratislabel } from './echt/vijfentwintigste';
 import { couvert, loep, loepglans, warmbord } from './echt/drieentwintigste';
@@ -115,20 +116,7 @@ export default {
   'w.stoplicht': () => (
     <g>
       <Ground cx={60} cy={106} rx={20} ry={4} />
-      <rect x="56" y="84" width="8" height="22" rx="3" fill={PAL.steel} />
-      <rect x="40" y="10" width="40" height="80" rx="11" fill={PAL.slateDark} transform="translate(2.5 3)" />
-      <Shade color={PAL.slateDark} opacity={1} at={[84, 50, 8, 44]}>
-        <rect x="40" y="10" width="40" height="80" rx="11" fill={PAL.slate} />
-      </Shade>
-      {/* Red, on: with a glow */}
-      <circle cx="60" cy="27" r="16" fill={PAL.red} opacity=".25" />
-      <circle cx="60" cy="27" r="11" fill={PAL.red} />
-      <Shine d="M53.5 25A7 7 0 0 1 58 20.5" width={2.6} opacity={0.75} />
-      {/* Amber and green, off */}
-      <circle cx="60" cy="50" r="11" fill={PAL.yellowShade} opacity=".35" />
-      <circle cx="60" cy="73" r="11" fill={PAL.ok} opacity=".45" />
-      {/* Visors */}
-      <path d="M48 20A13 13 0 0 1 72 20M48 43A13 13 0 0 1 72 43M48 66A13 13 0 0 1 72 66" fill="none" stroke={PAL.slateDark} strokeWidth="3.4" strokeLinecap="round" />
+      {verkeerslicht()}
       <Motion x={60} y={27} dir={180} spread={70} n={3} len={6} gap={20} color={PAL.red} width={3} />
       <Motion x={60} y={27} dir={0} spread={70} n={3} len={6} gap={20} color={PAL.red} width={3} />
     </g>
