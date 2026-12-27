@@ -1,6 +1,7 @@
 import { kniestuk } from '../echt/signaal';
 import type { JSX } from 'react';
-import { Figure } from '../bust';
+import { Figure, type FigureArm } from '../bust';
+import { Vuist } from '../vuist';
 import { bezem } from '../echt/dagelijks';
 import { CurveArrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN, Shade } from '../kit';
@@ -16,6 +17,9 @@ import { FruitBox } from './season';
  * between them (afwisselen). Kneeling is not "onder de knie" (Bram on one knee with a tile and a tick),
  * squatting not "bukken" (Amina reaching to a low plant, an arrow down).
  */
+
+/** Amina's far arm on the broom: the lower hand. */
+const VEEGT: FigureArm = [[9.500, -57], [18.500, -50]];
 
 export default {
   // "knielen": to kneel — Amina, side on, upright on both knees on the ground, her shins flat on
@@ -89,10 +93,14 @@ export default {
       <Ground cx={92} cy={100} rx={26} ry={3} />
       <Figure who="amina" x={17} y={100} s={0.7} step={0.7} expr="pleased" near={[[8, -52], [17, -50]]} far={[[10, -54], [19, -52]]} />
       <g transform="translate(25 44) scale(.62)"><FruitBox x={0} y={10} w={30} h={24} /></g>
-      <path d="M102.6 75L92 45" fill="none" stroke={PAL.woodShade} strokeWidth="2" />
-      <path d="M102.3 75L91.7 45" fill="none" stroke={PAL.wood} strokeWidth="1" />
-      <g transform="translate(122.4 71) scale(-.26 .26)">{bezem()}</g>
-      <Figure who="amina" x={78} y={100} s={0.7} step={0.4} expr="pleased" gaze={[1, 0.6]} near={[[9, -51], [19.6, -60]]} far={[[14, -52], [25.4, -48]]} />
+      <Figure who="amina" x={82} y={100} s={0.7} step={0.4} expr="pleased" gaze={[1, 0.6]} near={[[2.500, -57.500], [13, -61]]} far={VEEGT}>
+        <g transform="scale(1.4286) translate(-82 -100)">
+          <g transform="translate(122.4 71) scale(-.26 .26)">{bezem()}</g>
+          <path d="M102.400 80.300L88.900 43.200" fill="none" stroke={PAL.woodShade} strokeWidth="2.200" />
+          <path d="M102 80L88.500 43" fill="none" stroke={PAL.wood} strokeWidth="1.100" />
+        </g>
+        <Vuist arm={VEEGT} skin={SKIN.amina[1]} s={0.88} />
+      </Figure>
       <CurveArrow from={[34, 24]} to={[82, 22]} bend={13} color={PAL.sky} width={5} head={10} />
       <CurveArrow from={[84, 107]} to={[36, 107]} bend={8} color={PAL.sky} width={5} head={10} />
     </g>

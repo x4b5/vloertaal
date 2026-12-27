@@ -1,7 +1,11 @@
 import { veegbezem, zwerfvuil } from '../echt/lijfdingen';
 import type { JSX } from 'react';
-import { Ground } from '../kit';
-import { Figure } from '../bust';
+import { Ground, SKIN } from '../kit';
+import { Vuist } from '../vuist';
+import { Figure, type FigureArm } from '../bust';
+
+/** His far arm, the upper hand on the handle. */
+const VER: FigureArm = [[0.500, -59], [6.500, -61.500]];
 
 export default {
   // "de kantjes ervan aflopen" (literally: to walk the little edges off it): to do as little as you
@@ -12,10 +16,11 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={105} rx={54} ry={4} />
       {zwerfvuil()}
-      {veegbezem()}
-      {/* Bram leaning on it, both hands on the top of the handle */}
-        <Figure who="bram" x={30} y={104} s={0.96} step={0.25} expr="neutral" gaze={[1, 0]}
-          near={[[19, -58], [21, -64]]} far={[[8, -58], [19, -66]]} />
+      {/* Bram leaning on it: one fist at the top of the handle, the other a hand lower, his elbows down */}
+      <Figure who="bram" x={33} y={104} s={0.96} step={0.25} expr="neutral" gaze={[1, 0]} near={[[-2.500, -58.500], [9.400, -54.400]]} far={VER}>
+        <g transform="scale(1.042) translate(-33 -104)">{veegbezem()}</g>
+        <Vuist arm={VER} skin={SKIN.henk[1]} />
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
