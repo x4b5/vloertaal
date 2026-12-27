@@ -21796,7 +21796,21 @@
     "c.truckload.p": "Is de lading goed vastgezet?",
     "c.drivetimes.p": "Ik moet nu eerst pauze nemen.",
     "c.timeslot.p": "Ik schrijf de schade op de vrachtbrief.",
-    "c.breakdown.p": "Ik heb pech. Ik sta op de vluchtstrook."
+    "c.breakdown.p": "Ik heb pech. Ik sta op de vluchtstrook.",
+    "v.1.1": "Goedemorgen! Welkom bij het team.",
+    "v.1.2": "Dit is jouw kluisje, nummer zeven.",
+    "v.6.2": "Wat doen jullie hier?",
+    "v.6.3": "Er staat een doos. Is die van jou?",
+    "v.8.r": "Kom morgen vroeg. Dan vertel ik alles.",
+    "v.9.1": "Ja, ik schrijf de briefjes.",
+    "v.9.2": "Dertig jaar geleden was ik hier nieuw.",
+    "v.9.3": "Niemand praatte met mij. Dat was moeilijk.",
+    "v.9.4": "Toen kreeg ik een briefje van een collega.",
+    "v.9.r": "Morgen komt hier iemand nieuw. Help jij mij?",
+    "v.10.1": "Vandaag begint Sara. Zij is nieuw.",
+    "v.10.2": "Hier is de blauwe pen.",
+    "v.10.3": "Schrijf jij vandaag het briefje?",
+    "v.10.r": "Heel goed! Nu schrijf jij de briefjes."
    },
    "takes": {
     "w.hallo": 3,
@@ -28661,7 +28675,21 @@
     "c.truckload.p": 3,
     "c.drivetimes.p": 3,
     "c.timeslot.p": 3,
-    "c.breakdown.p": 3
+    "c.breakdown.p": 3,
+    "v.1.1": 3,
+    "v.1.2": 3,
+    "v.6.2": 3,
+    "v.6.3": 3,
+    "v.8.r": 3,
+    "v.9.1": 3,
+    "v.9.2": 3,
+    "v.9.3": 3,
+    "v.9.4": 3,
+    "v.9.r": 3,
+    "v.10.1": 3,
+    "v.10.2": 3,
+    "v.10.3": 3,
+    "v.10.r": 3
    }
   },
   {
