@@ -3,25 +3,27 @@ import { straat } from '../echt/werktuig';
 import type { JSX } from 'react';
 import { politie } from '../echt/voertuigen';
 import { JAS } from '../leven/vreemde';
-import { Bust, StrangerBust } from '../bust';
+import { Figure } from '../bust';
+import { Ground, Move } from '../kit';
+import { Kop } from '../leven/kop';
 
 export default {
   // "aanhouden": to hold someone (until the police come) — Henk, the guard in his navy uniform (right),
   // holds a man in a dark jumper (left; the stranger, StrangerBust) firmly by the upper arm; a blue police light
   // (top left) says the police are on their way.
   // On the intro card Henk's hand comes to the person's arm and takes hold. Once (it happens once).
-  'w.aanhouden': () => {
-    return (
-      <g strokeLinejoin="round">
-        {/* The police are coming */}
-        <g transform="translate(0 7)">{straat()}</g>
-        <g transform="translate(26 2) scale(.5)">{politie()}</g>
-        {/* The person he holds: a stranger, not one of the cast */}
-        <StrangerBust x={34} y={124} scale={0.58} emotion="worried" trui={JAS} />
-        {/* Henk, the guard: his arm from his own shoulder, bent at the elbow, his hand round the person's upper arm */}
-        <Bust who="henk" x={89} y={123} scale={0.58} expr="neutral" bold reach={[{ side: 'l', pose: 'rand', x: 64, y: 113, rotate: -78, scale: 0.52, elbow: [77, 124], move: { kind: 'from', dx: 16, once: true } }]} />
-        <PolitiePet x={89} y={123} scale={0.58} links />
-      </g>
-    );
-  },
+  'w.aanhouden': () => (
+    <g strokeLinejoin="round">
+      {/* The police are coming */}
+      <g transform="translate(0 7)">{straat()}</g>
+      <g transform="translate(4 2) scale(.5)">{politie()}</g>
+      <Ground cx={74} cy={113} rx={42} ry={4} />
+      {/* The person he holds: a stranger, not one of the cast */}
+      <Figure who="stranger" x={56} y={113} s={0.9} step={0.35} left emotion="worried" trui={JAS} />
+      {/* Henk, the guard, one step behind: his fist round the person's upper arm */}
+      <Move kind="from" dx={16} once>
+        <Figure who="henk" x={92} y={113} s={0.9} step={0.5} left expr="neutral" near={[[15, -60], [27, -61]]} head={<><Kop who="henk" expr="neutral" /><g transform="translate(120 0) scale(-1 1)"><PolitiePet x={60} y={134} scale={1} links /></g></>} />
+      </Move>
+    </g>
+  ),
 } as Record<string, () => JSX.Element>;
