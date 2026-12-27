@@ -1,4 +1,5 @@
 import { prisma, stang, vel, type Punt } from './bouw';
+import { loof } from './groen';
 import { bovenop, kijk, zij, type Plek } from './ruimte';
 import { at, blok, teken, tint, type Pt, type Teken } from './teken';
 
@@ -40,7 +41,7 @@ export const straat = teken('straat', (p) => {
     for (const [x, k] of [[92, 0.5], [386, 0.56], [58, 0.92], [430, 0.98]] as const) {
       const [a, b] = naar(x, 470, k * 0.8);
       p.gloed(a, b, 40 * k, 9 * k, '#1c2226', 0.5).p(`M${a - 5 * k} ${b}L${a - 4 * k} ${b - 80 * k}H${a + 4 * k}L${a + 5 * k} ${b}Z`, '#6b4a2c');
-      for (const [dx, dy, s] of [[0, -112, 40], [-24, -92, 28], [24, -94, 30], [2, -142, 26]]) p.e(a + dx * k, b + dy * k, s * k, s * k * 0.92, p.rad(a + (dx - 12) * k, b + (dy - 14) * k, s * 1.3 * k, s * 1.2 * k, [0, '#a9d670'], [0.5, '#5f9a3e'], [1, '#2f5c22']));
+      loof(p, a, b - 106 * k, 58 * k, '#4f9440');
     }
   });
 });

@@ -22,7 +22,7 @@ export default {
       <path d="M44 16Q54 22 64 16V40Q54 46 44 40Z" fill={PAL.orangeShade} />
       {/* The tree, bent over to the right */}
       <path d="M82 106Q84 86 96 72L101 75Q92 88 92 106Z" fill={PAL.wood} />
-      <Kruin bollen={[[101, 56, 11], [108, 64, 10], [94, 66, 10], [105, 74, 9]]} />
+      <Kruin bollen={[[100, 56, 11], [106, 64, 10], [93, 66, 10], [104, 74, 9]]} />
       {/* The wind lines */}
       <g fill="none" stroke={PAL.sky} strokeWidth="3.4">
         <path d="M8 56H48Q58 56 58 48Q58 42 52 42" />

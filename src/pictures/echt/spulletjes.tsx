@@ -53,17 +53,6 @@ export const dienblad = teken('dienblad', (p) => {
 });
 export const bordOpBlad = teken('bord-op-blad', (p) => eetbord(p, 325, 151, 0.94));
 
-/** Pruners with their bolt at (0, 0), blades up: the hook with its handle, and the cutting blade with its own. */
-export const snoeiHaak = teken('snoei-haak', (p) => {
-  p.p('M-6 4C14 -20 26 -56 12 -104C8 -114 -4 -112 -2 -100C4 -66 -4 -36 -18 -8Z', p.lin(-10, 0, 26, 0, [0, '#8d9aa3'], [0.5, '#dfe5e8'], [1, '#4b565e']));
-  p.p('M2 -6L22 8C44 62 60 120 52 190C50 206 28 208 26 192C28 130 14 78 -10 26Z', p.lin(-10, 90, 60, 90, [0, '#5c0f0a'], [0.3, '#f07a68'], [0.55, '#c92f22'], [1, '#6b120c'])).l('M16 34C32 80 42 130 40 186', '#ffb8a8', 4, { o: 0.6 });
-});
-export const snoeiMes = teken('snoei-mes', (p) => {
-  p.p('M8 6C-22 -16 -42 -66 -10 -124C26 -96 32 -40 18 -4Z', '#4b565e', { t: 'translate(2 3)' }).p('M8 6C-22 -16 -42 -66 -10 -124C26 -96 32 -40 18 -4Z', p.lin(-34, -60, 26, -50, [0, '#ffffff'], [0.3, '#dfe5e8'], [0.45, '#8d9aa3'], [1, '#c9d2d7'])).l('M-10 -122C-38 -66 -20 -20 6 4', '#ffffff', 4);
-  p.p('M-2 -6L-22 8C-44 62 -60 120 -52 190C-50 206 -28 208 -26 192C-28 130 -14 78 10 26Z', p.lin(-60, 90, 10, 90, [0, '#8a1c12'], [0.35, '#ff8f7c'], [0.6, '#d8402f'], [1, '#7a1710'])).l('M-22 34C-38 80 -46 130 -42 186', '#ffd0c4', 4, { o: 0.7 });
-  p.e(1, 2, 17, 17, '#39434a').e(0, 0, 15, 15, p.lin(-12, -12, 12, 12, [0, '#ffffff'], [1, '#7f8c95'])).p('M-9 -2H9V3H-9Z', '#39434a');
-});
-
 /** The quiet room: a soft wall and a window, a chair, a rug, a plant, the door with its sign beside it. */
 export const stilleKamer = teken('stille-kamer', (p) => {
   p.v(blok(22, 40, 436, 392, 8), p.lin(0, 40, 0, 432, [0, '#dcd5e6'], [0.7, '#efeaf3'], [1, '#d2cadd']), () => {
