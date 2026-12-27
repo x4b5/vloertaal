@@ -10,7 +10,8 @@ export default {
     <g>
       {bandlichten()}
       {lichter()}
-      <Hand pose="hold" x={79} y={117} rotate={-13} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      {/* His fist round it, the arm from below on the right */}
+      <Hand pose="grip" x={88} y={105} rotate={-66} scale={0.9} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -141,8 +141,8 @@ export default {
   // an arrow, a shelf), with an empty box to tick when it is done.
   'w.taak': () => (
     <g>
-      {/* The clipboard and its one job, his hand round its corner, the arm from the shoulder (6 December 2026) */}
-      <Bust who="bram" x={90} y={124} scale={0.6} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'vel', x: 64, y: 108, rotate: -14, scale: 0.5, elbow: [62, 128], keep: true, hold: <g transform="translate(-4 4)">
+      {/* The clipboard and its one job, his hand under its middle, the elbow bent */}
+      <Bust who="bram" x={90} y={124} scale={0.6} expr="thinking" flip reach={[{ side: 'l', mirror: true, pose: 'vel', x: 52, y: 102, rotate: -10, scale: 0.5, elbow: [58, 117], keep: true, hold: <g transform="translate(10 14) scale(.82)">
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.woodShade} transform="translate(2 3)" />
         <rect x="10" y="12" width="64" height="82" rx="2" fill={PAL.wood} />
         <rect x="14" y="18" width="56" height="72" rx="1" fill={PAL.paper} />
