@@ -30,8 +30,10 @@ export default {
       </Move>
       {/* The new bulb, held from below, comes up into the socket */}
       <Move kind="then" dy={30}>
+        {/* The fingers behind the glass, the thumb in front of it */}
+        <Hand pose="vel" x={72} y={92} rotate={-6} scale={0.84} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={60} />
         {bulb(68, 58, PAL.yellow, PAL.yellowShade, PAL.steel)}
-        <Hand pose="hold" x={70} y={94} rotate={4} scale={0.84} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={40} />
+        <Hand pose="velduim" x={72} y={92} rotate={-6} scale={0.84} skin={SKIN.amina} />
         <Shine d="M58 50Q57 58 61 64" color={PAL.yellowShine} width={3.4} opacity={0.9} />
       </Move>
     </g>

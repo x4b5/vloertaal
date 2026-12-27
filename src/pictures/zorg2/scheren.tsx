@@ -17,8 +17,8 @@ export default {
       <Move kind="from" dy={20}>
         <g transform="translate(-7 7) translate(47 82) scale(.72) translate(-47 -82)">
         <g transform="translate(46 81) rotate(-60) scale(.55) translate(-60 -14)">{tondeuse()}</g>
-        {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right */}
-        <Hand pose="grip" x={94} y={98} rotate={-110} scale={0.8} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
+        {/* The carer's fist round the shaver (5 December 2026, pose "grip"), the arm from the right, on to the edge */}
+        <Hand pose="grip" x={94} y={98} rotate={-122} scale={0.8} arm={110} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} />
         </g>
       </Move>
     </g>

@@ -9,6 +9,8 @@ export default {
   // On the intro card the foam bubbles fall from the plate's edge (three rounds: work you do again and again).
   'w.naspoelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      {/* The hand holding the plate, its fingers under it */}
+      <Hand pose="vel" x={15} y={77} rotate={62} scale={0.7} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={60} />
       {spoelbord()}
       {spoelwater()}
       {spoelslang()}
@@ -19,8 +21,8 @@ export default {
           <circle key={`${x}${y}`} cx={x} cy={y} r={r} fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" />
         ))}
       </Move>
-      {/* The hand holding the plate's rim */}
-      <Hand pose="pinch" x={-3} y={61} rotate={80} scale={0.84} skin={SKIN.amina} sleeve={[PAL.white, PAL.paperShade]} arm={18} />
+      {/* The thumb of the hand on top of the plate's rim */}
+      <Hand pose="velduim" x={15} y={77} rotate={62} scale={0.7} skin={SKIN.amina} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

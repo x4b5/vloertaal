@@ -89,15 +89,15 @@ export default {
           </g>
         )}
         reach={[
-        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 81, y: 110, rotate: -66, scale: 0.44, elbow: [86, 128] },
-        { side: 'l', pose: 'pinch', samen: true, x: 1, y: 110, rotate: 66, scale: 0.44, elbow: [-4, 128], keep: true, hold: (
-            <>
+        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 76.500, y: 112, rotate: -50, scale: 0.44, elbow: [77, 130] },
+        { side: 'l', pose: 'pinch', samen: true, x: 9.500, y: 112, rotate: 50, scale: 0.44, elbow: [9, 130], keep: true, hold: (
+            <g transform="translate(43 104) scale(.8 .92) translate(-41 -104)">
               <Loaf x={23} y={99} s={0.78} />
               <Loaf x={59} y={99} s={0.78} />
               <Loaf x={41} y={101} s={0.94} />
               <path d="M4 99H78L75 107H7Z" fill={PAL.steelDark} />
               <path d="M4 99H78L77.2 101.6H4.8Z" fill={PAL.steel} />
-            </>
+            </g>
           ) },
       ]}
       />

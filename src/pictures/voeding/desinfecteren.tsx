@@ -10,7 +10,7 @@ export default {
     <g strokeLinejoin="round">
       <g transform="translate(-8 0)">{pompfles()}</g>
       {/* The flat hand under the nozzle, palm up (the side pose of 5 December 2026, as in "koelen") */}
-      <Hand pose="palm" x={79} y={90} rotate={-94} scale={0.8} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} />
+      <Hand pose="palm" x={87} y={90} rotate={-94} scale={0.8} skin={SKIN.amina} sleeve={[PAL.paper, PAL.paperShade]} arm={60} />
       {/* The drop */}
       <g transform="translate(-11 2)">
       <Move kind="drop" dy={-24}>

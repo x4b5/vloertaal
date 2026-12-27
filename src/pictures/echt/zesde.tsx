@@ -54,9 +54,9 @@ export const verpleegkundige = () => <g><Bust who="jada" x={60} y={124} scale={0
 /** The carer behind the changing table: both arms from the shoulders, one hand holds the feet, the other closes the tape. */
 export const verschonen = (kind: JSX.Element, plakker: JSX.Element) => (
   <g strokeLinejoin="round" strokeLinecap="round">
-    <Bust who="henk" x={72} y={82} scale={0.62} trui={[PAL.purple, PAL.purpleShade]} expr="pleased" gaze={[0.2, 1.4]} look="l" reach={[{ side: 'r', x: 104, y: 56, elbow: [104, 74], ownHand: <g /> }]} />
+    <Bust who="henk" x={72} y={82} scale={0.62} trui={[PAL.purple, PAL.purpleShade]} expr="pleased" gaze={[0.2, 1.4]} look="l" reach={[{ side: 'r', x: 97.5, y: 54, elbow: [108, 69], ownHand: <g /> }]} />
     {kind}
-    <Hand pose="grip" x={103} y={57} rotate={-6} scale={0.5} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={8} />
+    <Hand pose="grip" x={97.5} y={54} rotate={-48} scale={0.56} skin={SKIN.henk} sleeve={[PAL.purple, PAL.purpleShade]} arm={8} />
     <Move kind="from" dy={-14} once>
       {plakker}
       <path d={limb([55.5, 62], [63, 62], 12, 10)} fill={PAL.purpleShade} />
