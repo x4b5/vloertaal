@@ -4,7 +4,7 @@ import type { JSX } from 'react';
 import { politie } from '../echt/voertuigen';
 import { JAS } from '../leven/vreemde';
 import { Figure } from '../bust';
-import { Ground, Move } from '../kit';
+import { Ground, Hand, Move, SKIN } from '../kit';
 import { Kop } from '../leven/kop';
 
 export default {
@@ -22,7 +22,9 @@ export default {
       <Figure who="stranger" x={56} y={113} s={0.9} step={0.35} left emotion="worried" trui={JAS} />
       {/* Henk, the guard, one step behind: his fist round the person's upper arm */}
       <Move kind="from" dx={16} once>
-        <Figure who="henk" x={92} y={113} s={0.9} step={0.5} left expr="neutral" near={[[15, -60], [27, -61]]} head={<><Kop who="henk" expr="neutral" /><g transform="translate(120 0) scale(-1 1)"><PolitiePet x={60} y={134} scale={1} links /></g></>} />
+        <Figure who="henk" x={96} y={113} s={0.9} step={0.5} left expr="neutral" hand={false} near={[[17, -58.500], [25, -62]]} head={<><Kop who="henk" expr="neutral" /><g transform="translate(120 0) scale(-1 1)"><PolitiePet x={60} y={134} scale={1} links /></g></>} />
+        {/* His hand round it: the fingers over the front of the sleeve */}
+        <Hand pose="rand" x={73.500} y={57.200} rotate={-84} scale={0.3} skin={SKIN.henk} />
       </Move>
     </g>
   ),

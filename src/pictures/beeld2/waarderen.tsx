@@ -30,7 +30,7 @@ function Magnifier({ cx, cy, r }: { cx: number; cy: number; r: number }) {
   const hy = cy + r * 0.72;
   return (
     <g strokeLinecap="round">
-      <path d={`M${hx} ${hy}L${hx + r * 1.2} ${hy + r * 1.2}`} stroke={PAL.slate} strokeWidth={r * 0.5} />
+      <path d={`M${hx} ${hy}L${hx + r * 0.95} ${hy + r * 0.95}`} stroke={PAL.slate} strokeWidth={r * 0.5} />
       <circle cx={cx} cy={cy} r={r} fill={PAL.ice} opacity=".55" />
       <circle cx={cx} cy={cy} r={r} fill="none" stroke={PAL.orange} strokeWidth={r * 0.3} />
       <path d={`M${cx + r} ${cy}A${r} ${r} 0 0 1 ${cx} ${cy + r}`} fill="none" stroke={PAL.orangeShade} strokeWidth={r * 0.3} />
@@ -53,8 +53,8 @@ export default {
         scale={0.6}
         expr="thinking"
         flip
-        reach={[{ side: 'l', mirror: true, pose: 'hold', x: 71, y: 81, rotate: -45, scale: 0.48, elbow: [79, 107],
-          hold: <Magnifier cx={46} cy={56} r={15} />, keep: true }]}
+        reach={[{ side: 'l', mirror: true, pose: 'hold', x: 57, y: 87, rotate: -30, scale: 0.48, elbow: [61, 104],
+          hold: <g transform="rotate(15 57 87)"><Magnifier cx={32} cy={62} r={15} /></g>, keep: true }]}
       />
     </g>
   ),

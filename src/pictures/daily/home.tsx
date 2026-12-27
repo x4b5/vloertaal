@@ -98,8 +98,10 @@ export default {
   'w.onderhoud': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       {verfMuur()}
-      <Figure who="bram" x={48.500} y={81} s={0.74} step={0.1} expr="pleased" near={[[14, -66], [22, -58]]}>
+      <Figure who="bram" x={51.5} y={81} s={0.74} step={0.1} expr="pleased" near={[[15, -61], [18, -58]]} far={[[-20, -62], [-14.6, -51]]}>
+        <g transform="translate(-4 0)">
         <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.5 -61.5H29.5V-54.5H26.5Z" fill={PAL.steel} /><path d="M29.5 -61.5L36 -60.5Q37.5 -58 36 -55.5L29.5 -54.5Z" fill={PAL.green} />
+        </g>
       </Figure>
     </g>
   ),

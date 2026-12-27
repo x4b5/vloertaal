@@ -17,10 +17,10 @@ export default {
       </g>
       <path d="M33 79.4Q45 87 42 103.6H34Q38 89 30 79Z" fill={PAL.slateDark} />
       <path d="M17 86Q19 82 23 81" fill="none" stroke={PAL.steel} strokeWidth="2.4" opacity=".6" />
-      <Pose who="bram" x={64} y={59} s={1.05} left lean={26} emotion="pain" gaze={[1, 0.3]}
-        near={[[8.4, 18], [1.6, 38.6]]} far={[[4.4, 18.6], [-2.6, 38.6]]}
-        nearArm={[[18, -7], [13.6, 4.6]]}
-        farArm={[[-11.4, -24], [-10.4, -12.4]]}
+      <Pose who="bram" x={64} y={62.4} s={1.05} left lean={34} emotion="pain" gaze={[1, 0.3]}
+        near={[[13.4, 16.6], [3.4, 35.4]]} far={[[10, 18], [-1.4, 35.4]]}
+        nearArm={[[26, -4.6], [17.4, 7]]}
+        farArm={[[-9, -26], [-10, -13]]}
       />
       {/* The pain: red lines out from the small of his back, by his hand */}
       <path d="M84 42L93 35M86 50H97M84 58L93 65" stroke={PAL.red} strokeWidth="3.8" />

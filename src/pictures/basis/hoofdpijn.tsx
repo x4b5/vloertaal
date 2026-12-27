@@ -21,8 +21,8 @@ export default {
       {/* Her fingertips on both temples, the back of the hands to us, her arms from the shoulders with
           the elbows down and out */}
       <Bust who="amina" x={60} y={126} scale={0.82} emotion="pain" bold reach={[
-        { side: 'l', pose: 'slaap', x: 36, y: 88, rotate: 4, scale: 0.62, elbow: [22, 118] },
-        { side: 'r', pose: 'slaap', x: 87, y: 88, rotate: -4, scale: 0.62, mirror: true, elbow: [98, 118] },
+        { side: 'l', pose: 'slaap', x: 33.5, y: 85.5, rotate: 8, scale: 0.62, elbow: [18.5, 106.5] },
+        { side: 'r', pose: 'slaap', x: 86.5, y: 85.5, rotate: -8, scale: 0.62, mirror: true, elbow: [101.5, 106.5] },
       ]} />
       {throb(20, 46, -1)}
       {throb(100, 46, 1)}

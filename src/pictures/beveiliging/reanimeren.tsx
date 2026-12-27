@@ -7,8 +7,8 @@ import { PoseFrame, poseParts } from '../poses';
 const PLEK = { x: 85, y: 84, s: 1.05, left: true };
 /** Bram on his knees, bent over the chest, his arms straight down from his shoulders. */
 const helper = poseParts({
-  who: 'bram', ...PLEK, lean: 40, tilt: -6, emotion: 'serious', gaze: [0.2, 1.8], hand: false, thighFront: true,
-  near: [[10, 11], [-14, 10]], far: [[13, 10], [-10, 9]], nearArm: [[29.5, -15], [30, -1]], farArm: [[28, -14], [28, 1]],
+  who: 'bram', ...PLEK, lean: 28, tilt: 2, emotion: 'serious', gaze: [0.2, 1.8], hand: false, thighFront: true,
+  near: [[10, 11], [-14, 10]], far: [[13, 10], [-10, 9]], nearArm: [[14, -14], [21.5, -1]], farArm: [[21, -9], [21.5, 1]],
 });
 
 export default {

@@ -12,7 +12,7 @@ import { PAL, limb } from './kit';
 export function Lying({ who, x = 8, y = 104, clothes, head }: { who: CharacterId; x?: number; y?: number; clothes?: FigureClothes; head: ReactNode }) {
   return (
     <g transform={`translate(${x + 104} ${y - 13}) rotate(-90)`}>
-      <Figure who={who} x={0} y={0} step={0.1} clothes={clothes} head={head} headSize={0.4} far={[[-15, -58], [-14, -45]]} near={[[14.6, -59], [13, -46]]} />
+      <Figure who={who} x={0} y={0} step={0.1} clothes={clothes} head={head} headSize={0.4} far={[[-15, -58], [-14, -45]]} near={[[13.5, -58.5], [4, -50]]} />
     </g>
   );
 }

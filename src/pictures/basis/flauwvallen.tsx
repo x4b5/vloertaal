@@ -18,7 +18,7 @@ export default {
         <Pose who="bram" x={58} y={68} s={1.22} lean={-30} tilt={-12} emotion="rest" gaze={[0, 1]}
           near={[[17, 12], [4, 26.6]]} far={[[6, 20.4], [-12, 26.4]]}
           nearFoot={4} farFoot={40}
-          nearArm={[[-8, -13], [-6, 0]]} farArm={[[-27, -15], [-29, -2]]} open
+          nearArm={[[-5.600, -14.800], [-10.600, -3]]} farArm={[[-26.500, -6.400], [-26, 6.400]]} open="slap"
         />
       </Move>
     </g>

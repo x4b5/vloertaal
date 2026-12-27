@@ -436,8 +436,8 @@ export default {
       <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" gaze={[1.4, -0.7]} flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 56, y: 93, rotate: 4, scale: 0.6, elbow: [55, 118], move: { kind: 'turn', turn: 16, once: true }, hold: (
-        <g transform="translate(58 64) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
+      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], move: { kind: 'turn', turn: 16, once: true }, hold: (
+        <g transform="translate(59.5 68) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
           <rect x={49.8} y={22} width={20.4} height={34} rx="2.4" fill={PAL.ice} />
@@ -446,7 +446,7 @@ export default {
         </g>
       ) }]} />
       <Move kind="show">
-        <Motion x={59} y={68} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
+        <Motion x={60} y={72} dir={-90} spread={140} n={3} len={5} gap={21} color={PAL.sky} width={3.2} />
       </Move>
     </g>
   ),

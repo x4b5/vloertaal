@@ -76,7 +76,7 @@ export default {
   'w.buurman': () => (
     <g strokeLinejoin="round">
       <House x={86} y={104} w={60} wall={PAL.paper} wallShade={PAL.paperShade} door={PAL.blue} />
-      <Bust who="henk" x={48} y={104} scale={0.66} expr="pleased" bold reach={[{ side: 'l', x: 11, y: 54, scale: 0.52, mirror: true, elbow: [12, 81] }]} />
+      <Bust who="henk" x={48} y={104} scale={0.66} expr="pleased" bold reach={[{ side: 'l', x: 12, y: 64, scale: 0.52, mirror: true, elbow: [12, 81.5] }]} />
       {heg()}
     </g>
   ),

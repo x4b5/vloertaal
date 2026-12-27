@@ -11,16 +11,16 @@ export default {
   'w.afmelden': () => (
     <g>
       <g transform="translate(-15 -28) scale(1.25)">
-        <Bust who="henk" x={90} y={124} scale={0.56} flip bold expr="pleased" />
+        <Bust who="henk" x={92} y={124} scale={0.56} flip bold expr="pleased" />
         <Bust
           who="bram"
-          x={38}
+          x={43.5}
           y={124}
           scale={0.56}
           bold
           talk
           expr="pleased"
-          reach={[{ side: 'l', mirror: true, x: 21.5, y: 92, rotate: -8, scale: 0.46, elbow: [17, 114] }]}
+          reach={[{ side: 'l', mirror: true, x: 20.5, y: 97, rotate: -4, scale: 0.46, elbow: [17, 111] }]}
         />
       </g>
       <g transform="translate(10 0) scale(0.85)">

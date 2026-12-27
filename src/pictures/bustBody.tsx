@@ -119,8 +119,8 @@ const breedte = (who: CharacterId) => (who === 'jada' || who === 'amina' ? 0.92 
  *  a flat hand (pose "side") across the forehead, the back of the hand to us; placed as the bust. */
 function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
   const at = ([bx, by]: Pt): Pt => [x + (flip ? -1 : 1) * (bx - 60) * k, y + (by - 134) * k];
-  const [wx, wy] = at([34, 51]);
-  return { side: flip ? 'r' : 'l', pose: 'side', x: wx, y: wy, rotate: flip ? -80 : 80, mirror: flip, scale: 0.8 * k, elbow: at([8, 76]) };
+  const [wx, wy] = at([28, 55.5]);
+  return { side: flip ? 'r' : 'l', pose: 'side', x: wx, y: wy, rotate: flip ? -76 : 76, mirror: flip, scale: 0.8 * k, elbow: at([6.5, 80]) };
 }
 
 /**
