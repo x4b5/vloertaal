@@ -228,7 +228,7 @@ export default {
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
       <Ground cx={82} cy={114} rx={16} ry={2.600} />
-      <Figure who="amina" x={80} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[18, -60], [24, -54]]} />
+      <Figure who="amina" x={80} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[18, -61.500], [24.500, -58]]} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
