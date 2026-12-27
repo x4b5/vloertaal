@@ -1118,3 +1118,11 @@ The owner: "leg de lat nog iets hoger". A picture is good when all of this holds
   upright lies level, and its end comes out on the other side of the hand.
 
 **Leaves, tools and arms (27 December 2026).** A bush or a tree is never a row of round balls: `Kruin` and `loof` (`echt/groen.tsx`) give a crown a ragged edge with leaves that stick out, and `struik` (`echt/eenendertigste.tsx`) shows its stems. A long tool with two handles has a hand round each, with the fingers in front of the handle. A hand that works stays close to the body with the elbow bent: move the person nearer instead of stretching the arm.
+
+**Who holds it, holds it** (posture, arms and grip, 777 pictures checked on 27 December 2026):
+
+- A tool drawn as `children` of a `Figure` covers the far hand, so the handle seems to lie on the fist. Draw that fist
+  again over the handle with `Vuist`, and a thumb over a board or tablet with `DuimVoor` (`src/pictures/vuist.tsx`).
+- A sleeve runs on to the edge of the picture. It never stops in mid-air.
+- `stang` and `rug` lie on something. Whoever holds something uses `grip`.
+- A lone arm at a door or on a ladder becomes a whole person.

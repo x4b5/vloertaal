@@ -198,13 +198,13 @@ export default {
   'w.chauffeur': () => (
     <g>
       {/* The wheel in front of him, a fist round the rim on each side */}
-      <Bust who="bram" x={60} y={103} scale={0.7} expr="pleased" reach={[
-        { side: 'l', mirror: true, pose: 'grip', x: 33.4, y: 100, rotate: 74, scale: 0.5, elbow: [22, 114], hold: <>
-          <circle cx="60" cy="97" r="19" fill="none" stroke={PAL.slate} strokeWidth="5.6" />
-          <path d="M43 96H77M60 97V115" stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-          <circle cx="60" cy="97" r="6.4" fill={PAL.steel} />
+      <Bust who="bram" x={60} y={120} scale={0.8} expr="pleased" reach={[
+        { side: 'l', mirror: true, pose: 'grip', x: 36, y: 109, rotate: 66, scale: 0.5, elbow: [25, 117], hold: <>
+          <circle cx="60" cy="99" r="17.600" fill="none" stroke={PAL.slate} strokeWidth="4.800" />
+          <path d="M44 97H76M60 98V115" stroke={PAL.slate} strokeWidth="5" />
+          <path d="M53 93H67L65.500 102Q60 105 54.500 102Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
         </>, keep: true },
-        { side: 'r', pose: 'grip', x: 86.6, y: 100, rotate: -74, scale: 0.5, elbow: [98, 114] },
+        { side: 'r', pose: 'grip', x: 84, y: 109, rotate: -66, scale: 0.5, elbow: [95, 117] },
       ]} />
     </g>
   ),

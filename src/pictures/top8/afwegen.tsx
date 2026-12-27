@@ -41,7 +41,7 @@ export default {
           <path d="M34 30L52 33Q55 40 51 45L36 45Z" fill={PAL.steel} />
           <path d="M36 45L51 45Q53 43 53 40L38 38Z" fill={PAL.mist} />
           {/* The fist round the handle, the arm from below (the grip pose of 5 December 2026) */}
-          <Hand pose="grip" x={20} y={46} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={84} />
+          <Hand pose="grip" x={20} y={46} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={150} />
         </g>
       </Move>
     </g>

@@ -386,11 +386,12 @@ export default {
     <g>
       <g transform="translate(-5 0)">{eettafel()}</g>
       {/* Jada at the table, the tray with the stack of used plates in her hands */}
-      <g transform="translate(13.500 23.500) scale(.66)">
-      {dienblad()}
-      <Move kind="from" dx={-65} dy={53} once>{bordOpBlad()}</Move>
-      </g>
-      <Figure who="jada" x={98} y={109} s={0.92} step={0.3} left expr="neutral" near={[[13, -58], [25, -53]]} />
+      <Figure who="jada" x={95} y={109} s={0.92} step={0.3} left expr="neutral" near={[[1.500, -57.500], [14, -53.500]]} far={[[10, -58], [19, -54]]}>
+        <g transform="scale(-1.087 1.087) translate(-95 -109) translate(16.500 24.500) scale(.66)">
+          {dienblad()}
+          <Move kind="from" dx={-65} dy={53} once>{bordOpBlad()}</Move>
+        </g>
+      </Figure>
       <CurveArrow from={[22, 70]} to={[50, 42]} bend={-12} color={PAL.sky} width={6} head={11} />
     </g>
   ),

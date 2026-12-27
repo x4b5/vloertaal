@@ -19,7 +19,6 @@ import { deurOpen } from './echt/ruimtes';
 import { deuropening } from './echt/ruimtes';
 import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
-import { HandRug } from './handrug';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Arrow, CurveArrow } from './kitMeer';
@@ -207,7 +206,7 @@ export default {
     </g>
   ),
 
-  // "opendoen": to open — the green door is swung wide open, the bright doorway is free; a hand
+  // "opendoen": to open — the green door is swung wide open; Bram stands in front of it with his hand
   // on the handle, the arrow goes away from the post. On the intro card the door swings open
   // from shut (the door is mirrored about its hinge, so the hinge is the left edge that grows).
   // Once and slowly (a door opens: it happens once).
@@ -215,22 +214,22 @@ export default {
     <g>
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
-      {/* The fist round the handle (5 December 2026, pose "grip"), the arm from below */}
-      <Hand pose="stang" x={55} y={66} rotate={-52} scale={0.5} skin={SKIN.bram} sleeve={ORANGE} arm={170} />
+      <Ground cx={71} cy={114} rx={16} ry={2.600} />
+      <Figure who="bram" x={69} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[19, -59], [25.500, -52.500]]} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
-  // "dichtdoen": to close — the same door, nearly shut: only a strip of the doorway is left; a
-  // flat hand pushes it, the arrow goes to the post. On the intro card the door swings shut from
+  // "dichtdoen": to close — the same door, nearly shut: only a strip of the doorway is left; Amina
+  // has the handle in her hand and pulls it to, the arrow goes to the post. On the intro card the door swings shut from
   // wide open (it grows from its hinge, the left edge, out of a mirrored open door).
   // Once and slowly (a door closes: it happens once).
   'w.dichtdoen': () => (
     <g>
       {deuropening()}
       <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
-      {/* The flat hand on the door, seen from the back (5 December 2026), the arm from below */}
-      <HandRug x={77} y={86} rotate={-50} scale={0.46} arm={150} skin={SKIN.amina} sleeve={GREEN} />
+      <Ground cx={82} cy={114} rx={16} ry={2.600} />
+      <Figure who="amina" x={80} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[18, -61.500], [24.500, -58]]} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -296,8 +295,11 @@ export default {
         )}
       >
         <g transform="scale(1.064) translate(-36 -65)">
-          <Hand pose="rand" x={66.4} y={48} rotate={4} scale={0.34} skin={SKIN.bram} />
-          <Hand pose="rand" x={65} y={53.6} rotate={4} scale={0.34} skin={SKIN.bram} />
+          {/* Both palms flat against the side of the box, the wrists bent back: seen from the edge, so narrow */}
+          <g transform="translate(68.300 50) scale(.5 1)">
+            <Hand pose="side" x={1.500} y={0} rotate={4} scale={0.27} skin={[SKIN.bram[1], SKIN.bram[1]]} />
+            <Hand pose="side" x={-1} y={4} rotate={4} scale={0.27} skin={SKIN.bram} />
+          </g>
         </g>
       </Doet>
       <Arrow from={[68, 16]} to={[112, 16]} color={PAL.sky} />

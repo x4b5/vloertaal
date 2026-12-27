@@ -6,7 +6,7 @@ import { PAL, SKIN, limb } from '../kit';
 
 export default {
   // "verschonen": to change (a nappy) — round 8, 5 December 2026: seen from the side, a baby lies on
-  // its back on a padded green changing mat, head on the left, legs up a little; a hand brings a
+  // its back on a padded green changing mat, head on the left; Henk holds both ankles up, his other hand brings a
   // clean white nappy down to it, a sparkle on it. Before, only the mat and the nappies: the
   // perspective was strange and nobody was being changed.
   // On the intro card the hand brings the clean nappy down (once: one change).

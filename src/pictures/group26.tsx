@@ -94,8 +94,8 @@ export default {
       <Move kind="show">{vonken()}</Move>
       <Strijkt zaag n={3} ms={3200} dx={16}>
         {slijptol()}
-        <Hand pose="stang" x={57} y={40} rotate={172} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
-        <Hand pose="stang" mirror x={94} y={40} rotate={190} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={70} />
+        <Hand pose="grip" x={58} y={53} rotate={172} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
+        <Hand pose="grip" mirror x={94} y={55} rotate={190} scale={0.76} skin={SKIN.amina} sleeve={[PAL.blue, PAL.blueShade]} arm={90} />
       </Strijkt>
     </g>
   ),

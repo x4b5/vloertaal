@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
-import { Move, PAL } from '../kit';
-import { Bust } from '../bust';
+import { Ground, Move, PAL } from '../kit';
+import { Figure } from '../bust';
 
 /** A cupcake: paper case, pink icing, a cherry. (x, y) is the bottom middle. */
 function Cupcake({ x, y }: { x: number; y: number }) {
@@ -15,21 +15,24 @@ function Cupcake({ x, y }: { x: number; y: number }) {
 }
 
 export default {
-  // "trakteren": to treat (bring something nice for everyone) — Bram, smiling, holds out a tray with four
-  // cupcakes to his colleagues. On the intro card he brings the tray forward (once).
+  // "trakteren": to treat (bring something nice for everyone) — Bram brings a tray with cupcakes to his
+  // colleagues; Amina has one in her hand already. On the intro card he walks up to them with the tray (once).
   'w.trakteren': () => (
-    <Move kind="from" dy={20} once>
-      {/* His arms from his shoulders, the elbows down, a fist round each end of the tray */}
-      <Bust who="bram" x={60} y={115} scale={0.68} expr="joy" squint reach={[
-        { side: 'r', pose: 'pinch', samen: true, mirror: true, x: 109, y: 111, rotate: -66, scale: 0.52, elbow: [112, 128] },
-        { side: 'l', pose: 'pinch', samen: true, x: 11, y: 111, rotate: 66, scale: 0.52, elbow: [8, 128], keep: true, hold: (
-          <g transform="translate(0 3)">
-            <rect x="16" y="98" width="88" height="10" rx="4" fill={PAL.steel} />
-            <rect x="16" y="96" width="88" height="7" rx="3.5" fill={PAL.mist} />
-            {[34, 60, 86].map((x) => <g key={x} transform={`translate(${x} 98) scale(.74)`}><Cupcake x={0} y={0} /></g>)}
+    <g>
+      <Ground cx={60} cy={108} rx={52} ry={4} />
+      <Move kind="from" dx={-14} once>
+        <Figure who="bram" x={20} y={108} s={0.98} step={0.35} expr="pleased" near={[[1, -58.5], [13, -54]]} far={[[13, -60], [21, -56]]}>
+          <g transform="translate(27 -56)">
+            <path d="M-15 2L-11 -2.500H15L19 2Z" fill={PAL.mist} /><path d="M-15 2H19L18 4.600H-14Z" fill={PAL.steel} />
+            {[-6, 3.500, 13].map((x) => <g key={x} transform={`translate(${x} .6) scale(.44)`}><Cupcake x={0} y={0} /></g>)}
           </g>
-        ) },
-      ]} />
-    </Move>
+        </Figure>
+      </Move>
+      {/* His colleagues: Amina has one already, Henk is next */}
+      <Figure who="henk" x={101} y={105} s={0.95} step={0.2} left expr="pleased" />
+      <Figure who="amina" x={81} y={109} s={0.96} step={0.2} left expr="pleased" near={[[1, -58.500], [11, -64]]}>
+        <g transform="translate(12 -65) scale(.44)"><Cupcake x={0} y={0} /></g>
+      </Figure>
+    </g>
   ),
 } as Record<string, () => JSX.Element>;
