@@ -1,4 +1,5 @@
 import { Move } from '../kit';
+import { loof } from './groen';
 import { blok, teken, tint, type Stop, type Teken } from './teken';
 
 /** Things of the eleventh group of the weaker pictures (26 December 2026). */
@@ -14,10 +15,9 @@ const LUCHT: Record<Uur, Stop[]> = {
 
 /** A tree with a full crown, dark after sunset. */
 function boom(p: Teken, x: number, y: number, s: number, donker: boolean): void {
-  const g = donker ? ['#3c5a48', '#1b3327'] : ['#8cc261', '#2f6a2c'];
   p.g(`translate(${x} ${y}) scale(${s})`, () => {
     p.p('M-7 0C-5 -26 -6 -50 -10 -70H10C6 -50 5 -26 8 0Z', donker ? '#2b2018' : '#6b4a2a');
-    p.p('M-12 -56C-44 -52 -58 -78 -44 -98C-54 -122 -30 -144 -10 -136C2 -156 34 -148 38 -126C60 -116 60 -86 42 -76C36 -58 8 -52 -12 -56Z', p.rad(-20, -122, 90, 96, [0, g[0]], [1, g[1]]));
+    loof(p, -2, -98, 52, donker ? '#2c4a3a' : '#4f9440');
   });
 }
 

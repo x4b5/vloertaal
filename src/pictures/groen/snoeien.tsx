@@ -1,55 +1,36 @@
-import { snoeiHaak, snoeiMes } from '../echt/spulletjes';
+import { snoeistruik, snoeitak, takkenmes, takkenschaar } from '../echt/eenendertigste';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
-import { Ground, Move, PAL } from '../kit';
-import { Kruin } from '../echt/groen';
+import { diep } from '../hand';
+import { Ground, Move, SKIN } from '../kit';
 
-/** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right). */
-const leaf = (x: number, y: number, len: number, deg: number, c: string) => (
-  <path transform={`translate(${x} ${y}) rotate(${deg})`} d={`M0 0Q${len * 0.45} ${-len * 0.36} ${len} 0Q${len * 0.45} ${len * 0.36} 0 0Z`} fill={c} />
-);
-
-/** The bolt of the shears, and how they lie: blades to the left round the branch, handles to the right. */
-const PX = 62;
-const PY = 42;
-const LIE = -90;
-const K = 0.5;
+/** The bolt of the loppers: the blades lie to the left, round the shoot. */
+const PX = 56;
+const PY = 50.5;
+const VINGERS = 'M11 -65.2L11.5 -62.2M13 -65.6L13.5 -62.500M15 -65.700L15.400 -62.900M16.900 -65.400L17.200 -63.100';
 
 export default {
-  // "snoeien": to prune — a green bush with one branch growing up out of it; Jada stands beside it
-  // with red pruning shears round the branch, and the cut-off top, with its leaves, lies on the ground.
-  // On the intro card the shears close, then the top falls off the branch onto the ground (once: a
+  // "snoeien": to prune — a garden shrub with one long shoot; Jada stands beside it with long loppers,
+  // a hand round each handle, the blades round the shoot; the top that was cut off lies on the ground.
+  // On the intro card the blade closes, then the top falls off the shoot onto the ground (once: a
   // story with an end).
   'w.snoeien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Ground cx={58} cy={103} rx={48} ry={4} />
-      {/* The branch up out of the bush, cut at the shears */}
-      <path d="M38 70L46 44" stroke={PAL.wood} strokeWidth="6" />
-      {leaf(41, 60, 12, -150, PAL.leaf)}
-      {leaf(44, 51, 12, -20, PAL.green)}
-      {/* The bush */}
-      <Kruin bollen={[[24, 78, 15], [40, 71, 16], [54, 84, 14], [20, 90, 12], [38, 90, 13]]} />
-      {/* The cut-off top: it falls from the branch and lies on the ground */}
-      <Move kind="drop" dx={-34} dy={-66} once>
-        <Move kind="tip" turn={-55} at={[84, 94]}>
-          <path d="M70 100L98 88" stroke={PAL.wood} strokeWidth="5" />
-          {leaf(98, 88, 15, -60, PAL.leaf)}
-          {leaf(98, 88, 14, 10, PAL.green)}
-          {leaf(86, 93, 13, -110, PAL.leaf)}
-        </Move>
+      <Ground cx={96} cy={108} rx={19} ry={3} />
+      {snoeistruik()}
+      {/* The cut-off top: it falls from the shoot and lies on the ground */}
+      <Move kind="drop" dx={-9} dy={-62} once>
+        <Move kind="tip" turn={-55} at={[56, 106]}>{snoeitak()}</Move>
       </Move>
-      {/* The shears: the fixed half (anvil and handle) */}
-      <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-        {snoeiHaak()}
-      </g>
-      {/* The moving half: the blade and the other handle */}
-      <Move kind="turn" turn={-28} at={[PX, PY]}>
-        <g transform={`translate(${PX} ${PY}) rotate(${LIE}) scale(${K})`}>
-          {snoeiMes()}
+      <Figure who="jada" x={97} y={108} s={0.98} step={0.35} left expr="neutral" gaze={[1, 0.4]} near={[[-1, -58.8], [12, -55.5]]} far={[[12, -58], [13.500, -63]]}>
+        <g transform={`translate(${(97 - PX) / 0.98} ${(PY - 108) / 0.98}) scale(-1.02 1.02)`}>
+          {takkenschaar()}
+          <Move kind="turn" turn={-24} at={[0, 0]}>{takkenmes()}</Move>
         </g>
-      </Move>
-      {/* Jada stands behind them, her fist round both handles */}
-      <Figure who="jada" x={101} y={107} s={0.98} step={0.35} left expr="neutral" gaze={[1, 0.3]} near={[[13, -57], [22, -65.500]]} />
+        {/* The fingers of her far hand, round the upper handle */}
+        <path d={VINGERS} stroke={diep(SKIN.jada[1])} strokeWidth="2.5" />
+        <path d={VINGERS} stroke={SKIN.jada[1]} strokeWidth="1.9" />
+      </Figure>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
