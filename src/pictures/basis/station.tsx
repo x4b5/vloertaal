@@ -1,4 +1,5 @@
 import { stationshal, treinbord } from '../echt/slotronde';
+import { stationZij } from '../echt/eenendertigste';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
 import { Clock } from '../kitMeer';
@@ -9,10 +10,14 @@ export default {
   // a white train front (the station sign).
   'w.station': () => (
     <g strokeLinejoin="round">
+      {stationZij()}
+      {/* The front, a little askew: we stand to its left */}
+      <g transform="matrix(.87 -.1 0 1 15 2)">
       {stationshal()}
       <Clock cx={60} cy={44} r={11} hour={8} minute={0} rim={PAL.slate} rimShade={PAL.slateDark} />
-      {treinbord()}
       {/* The station sign: a blue square with a white train front */}
+      {treinbord()}
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

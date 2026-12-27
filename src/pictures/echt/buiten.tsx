@@ -81,7 +81,7 @@ export const tuin = teken('tuin', (p) => {
   });
   // A round bush, flowers in the border, a tree that gives shade
   p.gloed(420, 330, 60, 16, '#16280e', 0.45);
-  for (const [x, y, s] of [[408, 296, 38], [438, 304, 30], [424, 276, 30]]) p.e(x, y, s, s * 0.9, p.rad(x - 12, y - 14, s * 1.3, s * 1.2, [0, '#a5d672'], [0.5, '#4f8a35'], [1, '#234c1a']));
+  p.l('M410 334L402 300M416 334V296M424 334L434 302', '#5a3a1a', 6); loof(p, 420, 284, 50, '#4f9440');
   const planten: [number, number, number, string][] = [[96, 250, 0.62, '#e0508a'], [140, 246, 0.6, '#f0a020'], [186, 250, 0.62, '#8f5fc4'], [222, 262, 0.56, '#e8483a'], [82, 282, 0.8, '#f0c22c'], [128, 284, 0.84, '#e8483a'], [176, 280, 0.8, '#f3f0f8'], [58, 312, 0.9, '#8f5fc4'], [104, 314, 0.94, '#e0508a']];
   for (const [x, y, k] of planten) p.l(`M${x} ${y}Q${x + 4} ${y + 22 * k} ${x + 1} ${y + 44 * k}`, '#3f7a2c', 5 * k).p(`M${x + 1} ${y + 36 * k}Q${x + 22 * k} ${y + 16 * k} ${x + 30 * k} ${y + 26 * k}Q${x + 18 * k} ${y + 42 * k} ${x + 1} ${y + 36 * k}Z`, '#5b9238');
   for (const [x, y, k, c] of planten) bloem(p, x, y, k, c);
