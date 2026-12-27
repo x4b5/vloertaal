@@ -17,13 +17,12 @@ import { rugtasRood } from './echt/bijmensen';
 import { sleutel } from './echt/sleutel';
 import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
-import { HandRug } from './handrug';
 import { type JSX, type ReactNode } from 'react';
 import { Arrow, CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
 import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
-import { Bust } from './bust';
+import { Bust, Figure } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
 import { personenbusje } from './echt/voertuigen';
 
@@ -493,14 +492,13 @@ export default {
     </g>
   ),
 
-  // "sorteren": to sort — two hands (Amina's green sleeves) come down from above, the left one puts a red
-  // tomato into the crate of red ones, the right one a green tomato into the crate of green ones; two
-  // small arrows into the crates.
-  // On the intro card (docs/tekenstijl.md "Beweging", second round) the two hands with their tomatoes
-  // go out from the middle, the red one to the left and the green one to the right, and the arrows come
-  // when they are there.
+  // "sorteren": to sort — Amina stands behind a table with two crates and puts a red tomato with the red
+  // ones and a green tomato with the green ones; two small arrows into the crates.
+  // On the intro card the tomatoes come from the middle to her hands over the right crate.
   'w.sorteren': () => (
     <g>
+      <Figure who="amina" x={57} y={113} s={1.03} step={0} expr="neutral" gaze={[0.4, 1]} near={[[16, -58.500], [24.500, -51]]} far={[[-16, -58.500], [-24.500, -51]]} />
+      <path d="M2 102H118V108H2Z" fill={PAL.wood} /><path d="M2 108H118V115H2Z" fill={PAL.woodShade} />
       <Crate x={6} y={80} w={44} h={26} color={PAL.blue} shade={PAL.blueShade}>
         <Tomato x={16} y={76} r={6.5} />
         <Tomato x={29} y={76} r={6.5} />
@@ -512,16 +510,14 @@ export default {
         <Tomato x={100} y={76} r={6.5} ripe={false} />
       </Crate>
       <Move kind="show">
-        <path d="M14 52V62M100 52V62" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
-        <path d="M10 59L14 64L18 59M96 59L100 64L104 59" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M12 50V60M102 50V60" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
+        <path d="M8 57L12 62L16 57M98 57L102 62L106 57" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
       </Move>
       <Move kind="from" dx={20} dy={4}>
-        <Tomato x={31} y={56} r={8.4} />
-        <HandRug pose="om" x={31} y={28} rotate={178} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} />
+        <Tomato x={30.500} y={65.500} r={5.500} />
       </Move>
       <Move kind="from" dx={-20} dy={4}>
-        <Tomato x={85} y={56} r={8.4} ripe={false} />
-        <HandRug pose="om" x={85} y={28} rotate={-178} scale={0.62} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={40} mirror />
+        <Tomato x={83.500} y={65.500} r={5.500} ripe={false} />
       </Move>
     </g>
   ),

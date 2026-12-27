@@ -5,6 +5,7 @@ export { Munt as Coin } from '../echt/vast';
 import type { JSX } from 'react';
 import { SKIN, Ground, PAL, Shade, r1 } from '../kit';
 import { Figure } from '../bust';
+import { DuimVoor } from '../vuist';
 import { Pose } from '../poses';
 
 /**
@@ -159,17 +160,19 @@ export default {
       {/* Henk in front */}
       <Ground cx={36} cy={105} rx={22} ry={3} />
       <Figure who="henk" x={34} y={105} s={0.96} step={0.2} expr="neutral" gaze={[1, 0]}
-        near={[[4, -58], [13, -52]]} far={[[18, -72], [30.4, -76]]}
+        near={[[21.500, -69], [32, -74.500]]} far={[[-13.400, -58.500], [-4.500, -47]]}
       >
-        {/* The clipboard held against his chest */}
-        <g transform="rotate(-8 6 -60)">
-          <rect x="-2" y="-72" width="18" height="24" rx="1.6" fill={PAL.wood} />
-          <rect x="0.5" y="-69" width="13" height="18" rx="1" fill={PAL.white} />
-          <rect x="3" y="-74" width="8" height="4" rx="1" fill={PAL.steelDark} />
-          <path d="M3 -64H11M3 -59H10M3 -54H9" stroke={PAL.line} strokeWidth="1.4" />
-        </g>
         {/* His finger to the row */}
-        <path d="M34 -77.4L40.4 -78.6" stroke={SKIN.henk[1]} strokeWidth="2.4" />
+        <path d="M36 -78L42.400 -80" stroke={SKIN.henk[0]} strokeWidth="2.300" />
+        {/* The clipboard before his chest: the fingers of his other hand behind it, the thumb in front */}
+        <g transform="translate(-1.500 5) rotate(-8 6 -60)">
+          <rect x="-2" y="-69" width="17" height="23" rx="1.200" fill={PAL.woodShade} transform="translate(.7 .7)" />
+          <rect x="-2" y="-69" width="17" height="23" rx="1.200" fill={PAL.wood} />
+          <rect x="0" y="-66" width="13" height="18" rx=".5" fill={PAL.white} />
+          <rect x="3" y="-70.600" width="7" height="3.600" rx=".8" fill={PAL.steelDark} />
+          <path d="M2.600 -61.500H10.500M2.600 -57.500H9.600M2.600 -53.500H8.500" stroke={PAL.line} strokeWidth="1.300" />
+        </g>
+        <DuimVoor x={-1.500} y={-45} skin={SKIN.henk} />
       </Figure>
     </g>
   ),

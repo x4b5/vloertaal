@@ -273,6 +273,33 @@ export const schepMetPuin = langeSchep('schep-puin', (p) => {
   }
 });
 
+/** A coil of electric wire, tied together at two places; the end sticks out, stripped to the copper. */
+export const draadbos = teken('draadbos', (p) => {
+  p.grond(236, 404, 182, 20, 0.38);
+  const lus = (i: number, voor: boolean) => {
+    // Each turn lies a little differently: a bit wider, lower or askew
+    const [a, b] = [Math.sin(i * 2.3), Math.cos(i * 1.7)];
+    const [cx, cy, rx, ry] = [228 + a * 9, 236 + i * 5.500, 158 + b * 9, 116 + a * 7];
+    const d = voor ? `M${r1(cx - rx)} ${r1(cy)}C${r1(cx - rx)} ${r1(cy + ry * 1.32)} ${r1(cx + rx)} ${r1(cy + ry * 1.32)} ${r1(cx + rx)} ${r1(cy)}` : `M${r1(cx - rx)} ${r1(cy)}C${r1(cx - rx)} ${r1(cy - ry * 1.32)} ${r1(cx + rx)} ${r1(cy - ry * 1.32)} ${r1(cx + rx)} ${r1(cy)}`;
+    p.l(d, '#0f3a66', 11).l(d, voor ? '#2f86cc' : '#1f6aa6', 8).l(d, '#9fd3f5', 2, { t: 'translate(-1 -2)', o: voor ? 0.85 : 0.5 });
+  };
+  for (let i = 0; i < 9; i++) lus(i, false);
+  for (let i = 0; i < 9; i++) lus(i, true);
+  // The ties
+  for (const [x, y, t] of [[66, 262, -84], [390, 262, 84]] as const) p.g(`translate(${x} ${y}) rotate(${t})`, () => p.p(blok(-38, -9, 78, 17, 7), p.lin(0, -9, 0, 8, [0, '#59666e'], [0.4, '#262f35'], [1, '#0d1114'])));
+  // The loose end
+  const eind = 'M330 366C372 396 398 372 424 380';
+  p.l(eind, '#0f3a66', 13).l(eind, '#2f86cc', 10).l(eind, '#9fd3f5', 2.4, { t: 'translate(-1 -2)' });
+  p.l('M426 380L464 388', '#7a3d14', 8, { cap: 'butt' }).l('M426 379L464 387', '#e08a4a', 5.500, { cap: 'butt' }).l('M428 377L462 384', '#ffd9b0', 1.4).e(426, 380, 3, 6, '#0f3a66');
+});
+
+/** The end of the station that runs away to the left: its wall and the slope of its roof (the front is `stationshal`, set askew). */
+export const stationZij = teken('station-zij', (p) => {
+  p.p('M24 230L80 248V428L24 402Z', '#7f3a27');
+  p.v('M24 230L80 248V428L24 402Z', 'none', () => p.op(maat(plane([24, 230], [80, 248], [80, 428], [24, 402]), 80, 182), () => { for (let r = 0; r < 15; r++) { p.l(`M0 ${r * 13}H80`, '#c9a792', 1.2, { o: 0.5 }); for (let i = 0; i < 4; i++) p.l(`M${i * 26 + (r % 2) * 13} ${r * 13}V${r * 13 + 13}`, '#c9a792', 1.2, { o: 0.4 }); } }));
+  p.p('M24 384L80 408V428L24 402Z', '#59666e').p('M14 226L74 250L98 204L56 190Z', p.lin(14, 190, 98, 250, [0, '#4a565e'], [1, '#262f35'])).l('M14 228L74 252', '#c9bda6', 5);
+});
+
 /** One leaf on a twig, from its stalk at (x, y), `l` long, pointing `a` radians: a pointed oval that bends a little. */
 const blaadje = (x: number, y: number, l: number, a: number) => {
   const [c, s] = [Math.cos(a), Math.sin(a)];

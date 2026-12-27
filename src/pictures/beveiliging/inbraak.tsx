@@ -12,7 +12,7 @@ export default {
     <g strokeLinejoin="round">
       {inbraak()}
       {/* The glove of the burglar round the crowbar */}
-      <Hand pose="grip" x={104} y={86} rotate={-30} scale={0.7} skin={['#4a555d', '#232b30']} sleeve={[PAL.slateDark, PAL.ink]} arm={70} />
+      <Hand pose="grip" x={99} y={71} rotate={-127} scale={0.66} skin={['#4a555d', '#232b30']} sleeve={[PAL.slateDark, PAL.ink]} arm={70} />
       {/* The alarm badge */}
       <circle cx="94" cy="26" r="15" fill={PAL.redShade} />
       <circle cx="94" cy="24" r="15" fill={PAL.red} />

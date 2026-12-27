@@ -14,7 +14,7 @@ export const veld = teken('veld', (p) => {
 
 /** The push broom on its head: a wooden stick, a wooden block, dense dark bristles; a cup, a paper ball and dry leaves in front of it. */
 export const veegbezem = teken('veegbezem', (p) => {
-  p.p('M202 160L216 159L242 386H222Z', p.lin(204, 0, 240, 0, [0, '#e4bd86'], [0.4, '#c08a50'], [1, '#7d4e24']));
+  p.p('M154 166C156 158 168 156 171 162L242 386H224Z', p.lin(188, 276, 206, 270, [0, '#e4bd86'], [0.4, '#c08a50'], [1, '#7d4e24']));
   p.p('M216 372H248V392H214Z', p.lin(214, 0, 248, 0, [0, '#dfe5e8'], [1, '#59646c']));
   p.p('M156 386C156 382 160 380 164 380H300C304 380 308 382 308 386L310 402H154Z', p.lin(0, 380, 0, 402, [0, '#d9a566'], [1, '#8a5a30']));
   p.p('M156 402H308L318 428H148Z', p.lin(0, 402, 0, 428, [0, '#7a140d'], [0.4, '#b52d22'], [1, '#5c0e08'])); let d = ''; for (let i = 0; i < 38; i++) { const x = 158 + i * 4; const u = (x - 232) * 1.1 + 232; d += `M${x} 402L${u.toFixed(1)} ${427 + (i % 3) * 1.4}`; } p.l(d, '#e8685c', 1.6, { o: 0.6 });

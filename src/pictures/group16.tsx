@@ -315,9 +315,10 @@ export default {
       <Ground cx={60} cy={105} rx={46} ry={4} />
       <Clock cx={98} cy={20} r={11} hour={8} minute={55} />
       <Figure who="bram" x={58} y={104} s={0.96} step={1} expr="neutral"
-        near={[[19, -60], [26, -66]]} far={[[6, -60], [22, -70]]}>
-        <rect x="14" y="-82" width="22" height="18" rx="1.4" fill={PAL.card} />
-        <rect x="28" y="-82" width="8" height="18" rx="1.4" fill={PAL.cardShade} />
+        near={[[-1, -59], [11, -55]]} far={[[11, -59], [22, -54.500]]}>
+        <rect x="8" y="-72" width="22" height="18" rx=".8" fill={PAL.card} />
+        <rect x="23" y="-72" width="7" height="18" rx=".8" fill={PAL.cardShade} />
+        <rect x="13.500" y="-72" width="4.500" height="6" fill={PAL.tape} />
       </Figure>
       {/* The box that falls off behind him */}
       <g transform="rotate(-30 22 50)">
@@ -373,8 +374,8 @@ export default {
     <g>
       {/* She holds her wallet open upside down: empty, the last coin dropping out */}
       <Calendar x={78} y={10} w={34} h={36} mark={11} />
-      <Bust who="amina" x={36} y={124} scale={0.66} emotion="worried" reach={[{ side: 'r', pose: 'grip', x: 68, y: 91, rotate: 20, scale: 0.5, elbow: [62, 116], keep: true, hold: (
-        <g transform="translate(6 -6)">
+      <Bust who="amina" x={36} y={124} scale={0.66} emotion="worried" reach={[{ side: 'r', pose: 'vel', x: 73, y: 95, rotate: 12, scale: 0.5, elbow: [64, 116], keep: true, hold: (
+        <g transform="translate(18.500 16) rotate(6 86 72) scale(.74)">
           <path d="M66 58H106Q108 58 108 60V84Q108 86 106 86H66Q64 86 64 84V60Q64 58 66 58Z" fill={PAL.brown} stroke="#8a5a36" strokeWidth="2.4" paintOrder="stroke" />
           <path d="M64 66H108" stroke="#4e2c16" strokeWidth="2" />
           <path d="M70 86L74 92H98L102 86Z" fill="#4e2c16" />
