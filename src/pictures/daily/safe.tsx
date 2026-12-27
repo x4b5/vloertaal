@@ -86,15 +86,17 @@ export default {
 
   // "aangifte doen": to report a crime — at the police desk an officer writes down what happened.
   'w.aangiftedoen': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="henk" x={56} y={88} scale={0.66} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="henk" x={54} y={82} k={0.62}>
+        <Bust who="henk" x={54} y={82} scale={0.62} expr="neutral" bold wear={<g><path d="M20 112H100V119H20Z" fill={PAL.yellow} /></g>} />
+      </Plaats>
       {/* The police cap */}
-      <PolitiePet x={56} y={88} scale={0.66} />
-      {/* The desk top between them, the form lying on it */}
-      <rect x="6" y="80" width="108" height="30" rx="2" fill={PAL.card} />
-      <rect x="6" y="106" width="108" height="20" fill={PAL.cardShade} />
-      <path d="M34 84H74L78 100H28Z" fill={PAL.white} /><path d="M39 88H62M37 93H58" stroke={PAL.line} strokeWidth="2" />
-      <WritingHand x={66} y={97} scale={0.5} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
+      <PolitiePet x={54} y={82} scale={0.62} />
+      {tafelvlak()}
+      {/* The form lying between them */}
+      <path d="M34 102H74L78 116H30Z" fill={PAL.white} /><path d="M39 105.500H62M37 110H56" stroke={PAL.line} strokeWidth="1.800" />
+      <Armen who="henk" x={54} k={0.62} y={82} dy={-6} />
+      <WritingHand x={64} y={112} scale={0.44} skin={SKIN.jada} sleeve={[PAL.green, PAL.greenShade]} arm={70} />
     </g>
   ),
 

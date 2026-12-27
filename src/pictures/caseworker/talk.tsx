@@ -1,3 +1,5 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { wachtruimte } from '../echt/figspul';
 import { kamerdeur } from '../echt/vakdingen';
 import type { JSX } from 'react';
@@ -38,13 +40,13 @@ export default {
   // not the job interview side by side on a bench.)
   'w.klantmanager': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="henk" x={39} y={88} scale={0.68} expr="pleased" talk bold />
-      <Bubble x={68} y={12} w={42} h={24} naar={[51.6, 47.5, 78]}><Dots cx={89} cy={24} gap={10.5} r={3.4} color={PAL.sky} /></Bubble>
-      {/* The desk: the top, seen a little from above, and the closed front */}
-      <path d="M12 78H108L114 94H6Z" fill={PAL.card} />
-      <rect x="6" y="94" width="108" height="5" rx="1" fill={PAL.cardShade} />
-      <rect x="10" y="99" width="100" height="15" fill={PAL.cardDark} />
+      <Plaats who="henk" x={34} k={0.56}>
+        <Bust who="henk" x={34} y={84} scale={0.56} expr="pleased" talk bold />
+      </Plaats>
+      <Bubble x={56} y={4} w={38} h={22} naar={[47, 52, 64]}><Dots cx={75} cy={15} gap={9} r={3} color={PAL.sky} /></Bubble>
+      {tafelvlak()}
       {/* The open file with the papers */}
+      <g transform="translate(-4 26) scale(.92)">
       <path d="M17 77H40L41 74H52L53 77H64L68 92.6H13Z" fill={PAL.yellowShade} transform="translate(0 1.2)" />
       <path d="M17 77H40V92.6H13Z" fill={PAL.yellow} />
       <path d="M40 77L41 74H52L53 77H64L68 92.6H40Z" fill={PAL.yellowLight} />
@@ -53,8 +55,10 @@ export default {
       <path d="M43 78.6H60L62.6 90.6H43.6Z" fill={PAL.white} />
       <path d="M23 82H34M22 86.4H31M53 82H58M53.4 86.4H59.4" stroke={PAL.steel} strokeWidth="2" />
       <rect x="45.4" y="80.6" width="5.4" height="7" rx=".6" fill={PAL.sky} />
+      </g>
+      <Armen who="henk" x={34} k={0.56} dy={-3} />
       {/* The visitor on our side of the desk */}
-      {aminaBack(84, 118, 1.02)}
+      {aminaBack(90, 121, 1.02)}
     </g>
   ),
 

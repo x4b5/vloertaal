@@ -1,3 +1,5 @@
+import { Armen, Plaats } from '../echt/tafelmens';
+import { tafelblad, tafelvlak } from '../echt/aantafel';
 import { hartkaart } from '../echt/zesentwintigste';
 import { Zwangere } from '../leven/zwanger';
 import { pindaKlein } from '../echt/thuis';
@@ -16,7 +18,7 @@ import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
 import { Ground, Hand, PAL, SKIN } from '../kit';
-import { CareCross, Desk, Envelope, Hurt } from './parts';
+import { CareCross, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
 const Spots = ({ at }: { at: [number, number][] }) => <g>{at.map(([x, y]) => <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>{vlekje()}</g>)}</g>;
@@ -110,11 +112,14 @@ export default {
 
   // "de doktersassistente": the doctor's assistant — Amina at the desk with the phone, a care cross on the wall.
   'w.doktersassistente': () => (
-    <g>
+    <g strokeLinejoin="round" strokeLinecap="round">
       <CareCross x={92} y={28} r={14} color={PAL.ok} /><circle cx="92" cy="28" r="14" fill="none" stroke={PAL.ok} strokeWidth="2.4" />
-      <Bust who="amina" x={50} y={104} scale={0.76} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 72.6, y: 73, rotate: 0, scale: 0.66, elbow: [92, 100] }]} />
-      <Desk y={94} />
-      <rect x="14" y="80" width="26" height="16" rx="2" fill={PAL.white} stroke={PAL.mist} strokeWidth="1.4" /><path d="M18 85H36M18 90H30" stroke={PAL.line} strokeWidth="2" />
+      <Plaats who="amina" x={48} y={82} k={0.62}>
+        <Bust who="amina" x={48} y={82} scale={0.62} expr="pleased" talk bold reach={[{ side: 'r', pose: 'bel', x: 66.4, y: 56.7, rotate: 0, scale: 0.54, elbow: [80, 80] }]} />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(84 106) scale(0.9)">{tafelblad()}</g>
+      <Armen who="amina" x={48} k={0.62} y={82} wat="l" sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 

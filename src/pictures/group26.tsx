@@ -1,3 +1,5 @@
+import { Armen, Plaats } from './echt/tafelmens';
+import { tafelvlak } from './echt/aantafel';
 import { hefbrug } from './echt/vierde';
 import { staafOpBlok, vonken, slijptol } from './echt/klusspul';
 import { rugHoofd, rugLijf } from './echt/achter';
@@ -149,9 +151,10 @@ export default {
   // black gown with the white bands (the Dutch judge's toga and bef), behind a table with a case file on
   // it. No gavel: Dutch judges don't use one.
   'w.rechter': () => (
-    <g>
-      <StrangerBust x={60} y={104} scale={0.78} />
-      <g transform="translate(60 104) scale(0.78) translate(-60 -134)">
+    <g strokeLinejoin="round" strokeLinecap="round">
+      <Plaats who="bram" x={52} y={82} k={0.62} kleur={PAL.slateDark}>
+        <StrangerBust x={52} y={82} scale={0.62} />
+        <g transform="translate(52 82) scale(0.62) translate(-60 -134)">
         {/* The gown over his suit, a step lighter than slate, so it keeps its shape on the dark card */}
         <path d="M14 152C14 108 34 97 52 96L60 104L68 96C86 97 106 108 106 152Z" fill={GOWN} stroke={PAL.steelDark} strokeWidth="2.6" paintOrder="stroke" />
         <path d="M22 140C22 120 30 108 42 102" fill="none" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".3" />
@@ -160,15 +163,16 @@ export default {
         <path d="M46 99L52 152M74 99L68 152" stroke={PAL.slateDark} strokeWidth="7" strokeLinecap="round" />
         <path d="M53 101H67L66 122Q60 125 54 122Z" fill={PAL.white} />
         <path d="M60 102V123" stroke={PAL.paperShade} strokeWidth="2.2" />
-      </g>
-      {/* The table in front, with the case file on it */}
-      <rect x="8" y="104" width="104" height="18" rx="2" fill={PAL.cardShade} />
-      <rect x="92" y="104" width="20" height="18" rx="2" fill={PAL.cardDark} />
-      <rect x="8" y="102" width="104" height="5" rx="2" fill={PAL.card} />
+        </g>
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(22 28) scale(.75)">
       <rect x="72" y="91" width="38" height="11" rx="2" fill={PAL.paperShade} />
       <path d="M75 94.5H107M75 98.5H107" stroke={PAL.white} strokeWidth="1.8" />
       <rect x="70" y="88" width="40" height="5" rx="1.8" fill={PAL.sky} />
       <rect x="70" y="99" width="40" height="4" rx="1.6" fill={PAL.skyShade} />
+      </g>
+      <Armen who="bram" x={52} k={0.62} y={82} sleeve={[GOWN, PAL.slateDark]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

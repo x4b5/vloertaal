@@ -1,5 +1,6 @@
+import { Plaats, Rusthand, Tafelarm } from '../echt/tafelmens';
+import { tafelvlak } from '../echt/aantafel';
 import { WritingHand } from '../handwerk';
-import { Leunmouw } from '../samen';
 import { rugtasRood } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
@@ -11,24 +12,27 @@ export default {
   // On the intro card her hand writes the third point of the list from left to right (three rounds:
   // writing).
   'w.voorbereiden': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
+    <g strokeLinejoin="round" strokeLinecap="round">
       {/* She writes the last point of her list; the pad lies flat on the table, the bag for tomorrow stands ready */}
-      <Bust who="amina" x={42} y={94} scale={0.72} expr="thinking" gaze={[-0.2, 1]} bold />
-      <rect x="4" y="84" width="112" height="20" rx="2.500" fill={PAL.card} />
-      <rect x="4" y="101" width="112" height="25" fill={PAL.cardShade} />
-      <g transform="translate(112 54) scale(1.3)">{rugtasRood()}</g>
-      <path d="M16 82H62L68 98.5H8Z" fill={PAL.paperShade} transform="translate(0 1.400)" />
-      <path d="M16 82H62L68 98.5H8Z" fill={PAL.white} />
-      <path d="M16 82H62L63.2 85.2H14.5Z" fill={PAL.purple} />
-      <path d="M18 88.4H18.2M16.6 91.9H16.8M15.2 95.5H15.4" stroke={PAL.purple} strokeWidth="2.8" />
-      <path d="M22.5 88.4H40M21.2 91.9H36" stroke={PAL.navy} strokeWidth="1.900" />
+      <Plaats who="amina" x={42} y={82} k={0.62}>
+        <Bust who="amina" x={42} y={82} scale={0.62} expr="thinking" gaze={[0.2, 1]} bold />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(107 62) scale(1.15)">{rugtasRood()}</g>
+      <path d="M36 94H68L74 113H31Z" fill={PAL.brown} opacity=".3" transform="translate(1 1.200)" />
+      <path d="M36 94H68L74 113H31Z" fill={PAL.white} />
+      <path d="M36 94H68L69 97H35.200Z" fill={PAL.purple} />
+      <path d="M38.500 100.500H38.700M37.500 104.800H37.700M36.500 109.500H36.700" stroke={PAL.purple} strokeWidth="2.400" />
+      <path d="M42 100.500H58M41.500 104.800H53" stroke={PAL.navy} strokeWidth="1.700" />
       <Move kind="grow" grow={0.1}>
-        <path d="M20 95.500H38" stroke={PAL.navy} strokeWidth="1.900" />
+        <path d="M41 109.500H50" stroke={PAL.navy} strokeWidth="1.700" />
       </Move>
-      <Leunmouw c={[PAL.green, PAL.greenShade]} d="M63 69.5C72 69 81.5 74 87 83C90.5 89 89.5 95 84 96.4C78 97.2 72.5 96.2 68 95.6L67.6 86C70 86.4 73 86.6 75 85.8C71 82.6 67 80 63.4 78.4Z" plooi="M75 85.8Q79 86.2 81.8 84.2M76.5 88.4Q81.5 89.4 85 86.8M66 73Q72 75 76 79" />
-      <Move kind="turn" turn={-10} at={[70, 92]}>
-        <WritingHand x={40} y={95.500} scale={0.45} rotate={-14} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={5} />
+      <Rusthand x={22} y={100} s={0.38} rotate={26} skin={SKIN.amina} />
+      <Tafelarm who="amina" x={42} y={82} scale={0.62} side="l" elbow={[20, 91]} to={[22.5, 99.500]} sleeve={[PAL.green, PAL.greenShade]} />
+      <Move kind="turn" turn={-10} at={[66, 104]}>
+        <WritingHand x={51} y={109.500} scale={0.4} rotate={-22} skin={SKIN.amina} arm={0} />
       </Move>
+      <Tafelarm who="amina" x={42} y={82} scale={0.62} side="r" elbow={[66, 91]} to={[73, 105.500]} sleeve={[PAL.green, PAL.greenShade]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
