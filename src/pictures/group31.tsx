@@ -1,3 +1,4 @@
+import { kompas } from './echt/achtentwintigste';
 import { Biljet } from './echt/biljet';
 import { fabriek } from './echt/plekken';
 import { slagboom } from './echt/huishoud';
@@ -36,19 +37,7 @@ export default {
   // "het kompas": the compass — a round compass, the red needle points the way
   'e.kompas': () => (
     <g>
-      <circle cx="60" cy="16" r="6" fill="none" stroke={PAL.navy} strokeWidth="4" />
-      <circle cx="60" cy="66" r="42" fill={PAL.navyShade} />
-      <Shade color={PAL.navyShade} opacity={1} at={[100, 70, 16, 50]}>
-        <circle cx="60" cy="62" r="42" fill={PAL.navy} />
-      </Shade>
-      <circle cx="60" cy="62" r="33" fill={PAL.paper} />
-      <path d="M60 33V40M60 84V91M31 62H38M82 62H89" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
-      <g transform="rotate(35 60 62)">
-        <polygon points="60 34 68 62 52 62" fill={PAL.red} stroke={PAL.red} strokeWidth="2" strokeLinejoin="round" />
-        <polygon points="60 90 68 62 52 62" fill={PAL.steel} stroke={PAL.steel} strokeWidth="2" strokeLinejoin="round" />
-      </g>
-      <circle cx="60" cy="62" r="5" fill={PAL.ink} />
-      <Shine d="M26 50Q30 34 44 26" opacity={0.45} width={4} />
+      {kompas()}
     </g>
   ),
 

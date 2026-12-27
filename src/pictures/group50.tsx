@@ -1,3 +1,4 @@
+import { autospiegel } from './echt/achtentwintigste';
 import { stellingplek } from './echt/zeventiende';
 import { omleiding } from './echt/zestiende';
 import { autozij } from './echt/tiende';
@@ -307,16 +308,7 @@ export default {
   // door, light-blue glass with a glint.
   'w.spiegel': () => (
     <g>
-      {/* The door it sits on */}
-      <rect x="6" y="10" width="22" height="100" rx="4" fill={PAL.mist} />
-      <rect x="20" y="10" width="8" height="100" rx="3" fill={PAL.steel} opacity=".6" />
-      <path d="M26 74H46" stroke={PAL.slate} strokeWidth="10" strokeLinecap="round" />
-      <Shade color={PAL.slateDark} opacity={1} at={[104, 62, 14, 50]}>
-        <rect x="40" y="20" width="62" height="84" rx="16" fill={PAL.slate} />
-      </Shade>
-      <rect x="48" y="28" width="46" height="68" rx="10" fill={PAL.ice} />
-      <rect x="48" y="78" width="46" height="18" rx="9" fill={PAL.sky} opacity=".35" />
-      <path d="M56 62L72 38M66 70L78 52" stroke={PAL.white} strokeWidth="4.5" strokeLinecap="round" opacity=".8" />
+      {autospiegel()}
     </g>
   ),
 

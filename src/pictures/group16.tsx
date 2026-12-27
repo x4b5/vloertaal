@@ -1,3 +1,4 @@
+import { kroon } from './echt/achtentwintigste';
 import { wolbol, zeilbootje } from './echt/zevenentwintigste';
 import { hartRiem } from './echt/streng';
 import { Wolk } from './echt/vast';
@@ -351,21 +352,7 @@ export default {
   // "de klant is koning": the customer is king — a golden crown with jewels.
   'zg.koning': () => (
     <g>
-      <Ground cx={60} cy={100} rx={40} ry={5} />
-      <Shade color={PAL.yellowShade} opacity={1} at={[100, 64, 18, 40]}>
-        <path d="M18 36L38 58L60 28L82 58L102 36L96 86H24Z" fill={PAL.yellow} stroke={PAL.yellow} strokeWidth="4" strokeLinejoin="round" />
-      </Shade>
-      <rect x="22" y="80" width="76" height="16" rx="4" fill={PAL.yellowShade} />
-      <circle cx="18" cy="34" r="6" fill={PAL.yellowLight} />
-      <circle cx="60" cy="25" r="7" fill={PAL.yellowLight} />
-      <circle cx="102" cy="34" r="6" fill={PAL.yellowLight} />
-      <circle cx="60" cy="66" r="7" fill={PAL.red} />
-      <circle cx="38" cy="72" r="5" fill={PAL.sky} />
-      <circle cx="82" cy="72" r="5" fill={PAL.green} />
-      <circle cx="40" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <circle cx="60" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <circle cx="80" cy="88" r="3.2" fill={PAL.yellowLight} />
-      <Shine d="M30 54L28 68" color={PAL.yellowShine} width={3.5} opacity={0.8} />
+      {kroon()}
       <Sparkle x={100} y={14} r={7} />
     </g>
   ),

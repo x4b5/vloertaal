@@ -1,3 +1,4 @@
+import { heuvelland, megafoon } from './echt/achtentwintigste';
 import { busdeur } from './echt/zevenentwintigste';
 import { vlaamsstadhuis } from './echt/tweeentwintigste';
 import { Telefoon } from './echt/vast';
@@ -70,17 +71,7 @@ export default {
   // 📣 "melden" (report it, make it heard): a red megaphone, sound waves coming out.
   'e.megafoon': () => (
     <g transform="rotate(-12 60 60)">
-      {/* The handle under the horn */}
-      <rect x="40" y="62" width="11" height="30" rx="4" fill={PAL.slateDark} transform="rotate(10 45 62)" />
-      {/* The back and the horn */}
-      <rect x="12" y="47" width="18" height="26" rx="5" fill={PAL.slate} />
-      <Shade color={PAL.redShade} opacity={1} at={[60, 90, 50, 18]}>
-        <path d="M26 50L80 28V92L26 70Z" fill={PAL.red} strokeLinejoin="round" stroke={PAL.red} strokeWidth="4" />
-      </Shade>
-      <ellipse cx="80" cy="60" rx="9" ry="33" fill={PAL.redShade} />
-      <ellipse cx="81" cy="60" rx="5.5" ry="26" fill={PAL.slateDark} />
-      <rect x="44" y="45" width="6" height="30" rx="3" fill={PAL.white} opacity=".85" />
-      <Shine d="M34 50L64 38" width={3} opacity={0.55} />
+      {megafoon()}
       {/* The sound */}
       <path d="M96 46Q102 60 96 74" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
       <path d="M105 38Q114 60 105 82" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" />
@@ -235,16 +226,7 @@ export default {
   // 🏞️ "de regio" (Zuid-Limburg, its hills): a landscape tile — hills, a river, the sun.
   'e.heuvels': () => (
     <g>
-      <rect x="12" y="20" width="96" height="84" rx="12" fill={PAL.greenShade} transform="translate(0 4)" />
-      <svg x="12" y="20" width="96" height="84" viewBox="12 20 96 84" overflow="hidden">
-        <rect x="12" y="20" width="96" height="84" rx="12" fill={PAL.ice} />
-        <circle cx="86" cy="40" r="10" fill={PAL.yellow} />
-        <path d="M0 74Q30 44 62 70Q86 52 120 64V110H0Z" fill={PAL.leaf} />
-        <path d="M0 86Q40 66 74 84Q96 72 120 80V110H0Z" fill={PAL.green} />
-        <path d="M58 104Q50 94 66 88Q80 82 70 76" fill="none" stroke={PAL.sky} strokeWidth="7" strokeLinecap="round" />
-        <circle cx="34" cy="64" r="6" fill={PAL.greenShade} />
-        <rect x="32.8" y="66" width="2.4" height="7" fill={PAL.brown} />
-      </svg>
+      {heuvelland()}
     </g>
   ),
 

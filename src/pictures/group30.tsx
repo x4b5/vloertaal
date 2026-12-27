@@ -1,3 +1,4 @@
+import { brievenbusAchter, brievenbusVoor, schakels, zwaailamp } from './echt/achtentwintigste';
 import { aardbol, reageerglas } from './echt/zevenentwintigste';
 import { bezem } from './echt/dagelijks';
 import { Huis } from './echt/huis';
@@ -153,22 +154,7 @@ export default {
 
   // ⛓ "uitbuiting": exploitation — a heavy steel chain: four equal oval links in a row, each one through
   // the next (no bar: that read as handcuffs or a dumbbell).
-  'e.ketting': () => {
-    const xs = [22, 46, 70, 94];
-    const link = (x: number, k: number) => (
-      <ellipse key={k} cx={x} cy="60" rx="15" ry={k % 2 ? 7 : 11} fill="none" stroke={k % 2 ? PAL.steelDark : PAL.steel} strokeWidth="6.4" />
-    );
-    return (
-      <g strokeLinecap="round" transform="rotate(-24 60 60)">
-        {xs.map((x, k) => link(x, k))}
-        {/* Where each link passes over the next one again */}
-        {xs.slice(0, 3).map((x, k) => (
-          <path key={k} d={`M${x + 13} ${k % 2 ? 56 : 54}Q${x + 15.5} 60 ${x + 13} ${k % 2 ? 64 : 66}`} fill="none" stroke={k % 2 ? PAL.steelDark : PAL.steel} strokeWidth="6.4" />
-        ))}
-        <path d="M10 54Q14 49.5 20 49.4M58 54Q62 49.5 68 49.4" fill="none" stroke={PAL.white} strokeWidth="2.2" opacity=".6" />
-      </g>
-    );
-  },
+  'e.ketting': () => <g transform="translate(3 7) rotate(-24 60 60) scale(.88)">{schakels()}</g>,
 
   // ⭐ "de kwaliteit": quality, good work — a big yellow star
   'e.ster': () => {
@@ -209,17 +195,10 @@ export default {
   // 🚨 "het zwaailicht": the emergency light (112) — a flashing blue light
   'e.zwaailicht': () => (
     <g>
-      <Ground cy={104} rx={36} />
-      <Motion x={60} y={44} dir={-90} spread={70} n={3} len={12} gap={34} color={PAL.blue} width={5} />
+      <Motion x={60} y={44} dir={-90} spread={70} n={3} len={11} gap={29} color={PAL.blue} width={5} />
       <Motion x={60} y={60} dir={180} spread={40} n={2} len={10} gap={36} color={PAL.blue} width={5} />
       <Motion x={60} y={60} dir={0} spread={40} n={2} len={10} gap={36} color={PAL.blue} width={5} />
-      <Shade color={PAL.blueShade} opacity={1} at={[84, 64, 12, 40]}>
-        <path d="M34 84V58A26 26 0 0 1 86 58V84Z" fill={PAL.sky} />
-      </Shade>
-      <rect x="52" y="44" width="16" height="36" rx="5" fill={PAL.ice} opacity=".7" />
-      <Shine d="M40 70V58A20 20 0 0 1 48 42" width={4} opacity={0.6} />
-      <rect x="26" y="82" width="68" height="18" rx="4" fill={PAL.slate} />
-      <rect x="74" y="82" width="20" height="18" rx="4" fill={PAL.slateDark} />
+      {zwaailamp()}
     </g>
   ),
 
@@ -249,8 +228,7 @@ export default {
   // 📬 "de post, de brievenbus": your mail — a green letterbox on a post, letters sticking out
   'e.brievenbus': () => (
     <g>
-      <Ground cy={106} rx={30} />
-      <rect x="54" y="84" width="12" height="22" rx="2" fill={PAL.slate} />
+      {brievenbusAchter()}
       {/* Letters in the slot */}
       <g transform="rotate(-12 46 28)">
         <rect x="28" y="14" width="36" height="28" rx="3" fill={PAL.mist} />
@@ -262,12 +240,7 @@ export default {
         <rect x="56" y="14" width="34" height="26" rx="3" fill={PAL.orangeLight} />
         <path d="M58 16L73 28L88 16" fill="none" stroke={PAL.orangeShade} strokeWidth="2.4" strokeLinejoin="round" />
       </g>
-      <Shade color={PAL.greenShade} opacity={1} at={[100, 66, 14, 30]}>
-        <rect x="22" y="38" width="76" height="48" rx="9" fill={PAL.green} />
-      </Shade>
-      <rect x="32" y="40" width="56" height="6" rx="3" fill={PAL.greenShade} />
-      <rect x="48" y="58" width="24" height="7" rx="3.5" fill={PAL.greenShade} />
-      <Shine d="M28 52V70" color={PAL.lime} width={3.4} opacity={0.7} />
+      {brievenbusVoor()}
     </g>
   ),
 } as Record<string, () => JSX.Element>;
