@@ -289,7 +289,7 @@ export default {
           near={[[11, 17], [5, 40.6]]} far={[[-9, 20], [-25, 35]]} farFoot={36}
           hand={false} nearArm={[[21, -16], [32, -16]]} farArm={[[25, -20], [33, -21]]} />
         {/* Both palms flat against the side of the box, the wrists bent back: seen from the edge, so narrow */}
-        <g transform="translate(66.500 50) scale(.5 1)">
+        <g transform="translate(68.300 50) scale(.5 1)">
           <Hand pose="side" x={1.500} y={0} rotate={4} scale={0.27} skin={[SKIN.bram[1], SKIN.bram[1]]} />
           <Hand pose="side" x={-1} y={4} rotate={4} scale={0.27} skin={SKIN.bram} />
         </g>
