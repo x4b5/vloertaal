@@ -47,7 +47,7 @@ const zaag = (id: string, naam?: string) => teken(id, (p) => {
   schroef(p, 126, 300);
 });
 const handzaagArt = zaag('handzaag', 'HOUT 550 mm');
-const zaagArt = zaag('zaag');
+export const zaagBlad = zaag('zaag');
 const kapzaagArt = teken('kapzaag', (p) => {
   p.p(tanden(140, 330, 446, 330, 40, 9), '#6b777f');
   p.v('M130 180H448V332H130Z', blad(p, 180, 332), () => {
@@ -74,37 +74,20 @@ export const kapzaag = () => (
 );
 
 /** The plank, cut from its edge: what lies before the saw, over its blade. */
-const plankAchter = teken('zaagplank-achter', (p) => {
+export const plankAchter = teken('zaagplank-achter', (p) => {
   p.grond(240, 440, 220, 18, 0.42);
   p.p('M20 340L70 290H464L414 340Z', p.lin(0, 290, 0, 340, [0, '#e9c491'], [1, '#d8a868']));
   p.l('M60 322C160 312 260 326 400 316M80 304C180 298 300 308 440 300', '#a9753a', 2.4, { o: 0.55 });
   p.p('M36 334L46 324H300L296 334Z', '#3f2812');
 });
-const plankVoor = teken('zaagplank-voor', (p) => {
+export const plankVoor = teken('zaagplank-voor', (p) => {
   p.p('M414 340L464 290V338L414 388Z', '#8f5f2c').p('M20 340H414V388H20Z', p.lin(0, 340, 0, 388, [0, '#d8a868'], [1, '#a9753a']));
   p.l('M30 356C120 348 220 364 400 352M30 374C140 368 260 380 404 372', '#8a5a28', 2.4, { o: 0.55 });
 });
-const zaagsel = teken('zaagsel', (p) => {
+export const zaagsel = teken('zaagsel', (p) => {
   p.p('M150 440Q170 408 206 402Q246 408 262 440Z', p.lin(0, 402, 0, 440, [0, '#f0d3a0'], [1, '#c08a4e']));
   for (const [x, y] of [[196, 392], [222, 396], [208, 406], [178, 420], [240, 422], [136, 436], [276, 436]]) p.e(x, y, 5, 4, '#e6c08a');
 });
-export const zagen = () => (
-  <g>
-    {plankAchter()}
-    <g transform="translate(120 0) scale(-1 1) translate(4 -6) rotate(27 54 88) translate(-2 22)">
-      <Strijkt dx={-20} n={4} ms={3000} zaag>
-          {zaagArt()}
-          {/* The hand, set back upright out of the saw's own slant */}
-          <g transform="translate(2 -22) rotate(-27 54 88) translate(-4 6) scale(-1 1) translate(-120 0)">
-            <Hand pose="grip" x={110.9} y={50.3} rotate={-124} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blueLight, PAL.blue]} arm={60} />
-          </g>
-      </Strijkt>
-    </g>
-    {plankVoor()}
-    <Move kind="show">{zaagsel()}</Move>
-  </g>
-);
-
 /* ---- The chain saw ---- */
 
 const zwaard = teken('zaagblad', (p) => {

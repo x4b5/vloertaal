@@ -1,12 +1,10 @@
 import { Langs } from './film';
-import { zacht } from './gang';
-import { Doet } from './doet';
 import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
 import type { JSX } from 'react';
 import { fingerPath } from './handMeer';
 import { Arrow } from './kitMeer';
-import { Box, Ground, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
 import { Rek } from './echt/magazijn';
@@ -127,39 +125,6 @@ export default {
     <g>
       <g transform="translate(-10 4) scale(.96)"><Rek dozen={[2]} vol={false} lang={230} /></g>
       <Arrow from={[96, 16]} to={[96, 100]} color={PAL.sky} width={10} head={15} />
-    </g>
-  ),
-
-  // "tillen": to lift — the safe way (the owner's request, 5 November 2026; redrawn in style B on
-  // 2 December 2026): a worker in a blue shirt and a hi-vis vest, seen from the side, squats with the
-  // knees bent and the back straight, the box close to the body, and lifts it with the legs: the up
-  // arrow. On the intro card the arrow goes up beside him, once and slowly (it happens once).
-  'w.tillen': () => (
-    <g>
-      <Ground cx={56} cy={106} rx={34} ry={3.6} />
-      {/* Bram, the knees bent and the back straight, the box close to his body in both hands */}
-      <Doet ms={3000}
-        momenten={[
-          // Down at the box on the floor, his hands under it
-          [0, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
-          [0.2, { x: 38, y: 88, lean: 46, nearArm: [[17, -4], [22.9, 10.5]], farArm: [[24, -4], [28, 10]] }],
-        ]}
-        who="bram" x={44} y={70} s={1} lean={16} expr="neutral" gaze={[1, 0]} thighFront
-        near={[[19, 9], [10, 31]]} far={[[17, 8], [3, 31]]}
-        nearArm={[[12, -15], [22.9, -6.5]]} farArm={[[18, -16], [28, -7]]}
-      >
-        {(t) => (
-          <g transform={`translate(0 ${r1(17 * (1 - zacht(t, 0.2, 1)))})`}>
-            <rect x="14.4" y="-31" width="28" height="26" rx="1" fill={PAL.card} />
-            <rect x="35.4" y="-31" width="7" height="26" fill={PAL.cardShade} />
-            <rect x="23.4" y="-31" width="6" height="9" fill={PAL.tape} />
-          </g>
-        )}
-      </Doet>
-      {/* Up: lift with the legs */}
-      <Move kind="from" dy={22} once>
-        <Arrow from={[104, 74]} to={[104, 36]} color={PAL.sky} width={6.4} head={10} />
-      </Move>
     </g>
   ),
 

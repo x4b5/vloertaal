@@ -5,7 +5,6 @@
 import washandje from './zorg2/washandje';
 import douchestoel from './zorg2/douchestoel';
 import tandenpoetsen from './zorg2/tandenpoetsen';
-import kammen from './zorg2/kammen';
 import scheren from './zorg2/scheren';
 import steunkous from './zorg2/steunkous';
 import rapporteren from './zorg2/rapporteren';
@@ -31,7 +30,6 @@ export default {
   ...washandje,
   ...douchestoel,
   ...tandenpoetsen,
-  ...kammen,
   ...scheren,
   ...steunkous,
   ...rapporteren,

@@ -187,7 +187,8 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
         <path className="pic-fine" d="M7.1 -73.2C7.6 -71 7.4 -66 8.3 -61.6" transform={`scale(${kant * breed} 1)`} fill="none" stroke={own === 'bram' || werk ? backSleeve : topShade} strokeWidth=".9" strokeLinecap="round" opacity=".8" />
       </>
     );
-  const lean = 2.5 * Math.min(st, 1) - 1.4 * rest;
+  const lean = 2.5 * Math.min(st, 1) - 1.4 * rest + (gang?.wieg ?? 0);
+  const buig = `rotate(${r1(lean)} 0 -50)`;
   const bare = own === 'jada';
   return (
     <g transform={`translate(${r1(x)} ${r1(y - (gang?.hop ?? 0))}) scale(${left ? -s : s} ${s})`}>
@@ -198,7 +199,7 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       <Been joints={nearLeg} cloth={legs} shade={legsShade} />
       {farUp && farArt}
       {nearUp && nearArt}
-      <g transform={`rotate(${r1(lean)} 0 -50)`}>
+      <g transform={buig}>
         <g transform={`translate(${side ? 0 : r1(hx * 0.6)} 0) scale(${(side ? SIDE_ON : 1) * breed} 1)`}>
           <Romp who={werk ? 'bram' : who} own={!!own || werk} top={top} shade={topShade} sway={0.8 * rest + 0.3} side={side} shirt={werk ? sleeve : undefined} />
       {own === 'stranger' && (
@@ -221,9 +222,9 @@ export function Figure({ who, x, y, s = 1, step = 0.7, left = false, near, far, 
       {!side && !farUp && inNaad(-1, farArm, farArt)}
       {children}
       {!nearUp && inNaad(1, nearArm, nearArt)}
-      {side && near && !strap && <g transform={`rotate(${r1(lean)} 0 -50)`}><g transform={`translate(0 ${breed < 1 ? 1 : 0}) scale(${breed} 1)`}><Schouder shade={topShade} /></g></g>}
+      {side && near && !strap && <g transform={buig}><g transform={`translate(0 ${breed < 1 ? 1 : 0}) scale(${breed} 1)`}><Schouder shade={topShade} /></g></g>}
       {strap && !side && !wear && (
-        <g transform={`rotate(${r1(lean)} 0 -50)${hx ? ` translate(${r1(hx * 0.6)} 0)` : ''}`}>
+        <g transform={`${buig}${hx ? ` translate(${r1(hx * 0.6)} 0)` : ''}`}>
           <Armsgat near={!nearUp && nearArm[0][0] > 8} far={!farUp && farArm[0][0] < -8} top={top} shade={topShade} strap={strap} />
         </g>
       )}

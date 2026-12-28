@@ -1,5 +1,5 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties, type JSX, type ReactNode } from 'react';
-import { pose, slag } from './gang';
+import { klap, pose, slag } from './gang';
 import { r1 } from './kit';
 import { lightNew } from './licht';
 
@@ -35,12 +35,12 @@ export function Film({ ms = 3000, draw }: { ms?: number; draw: (t: number) => JS
 /**
  * A hand (with its brush, its sponge) that strokes, `n` times: from (`dx`, `dy`) to where it is drawn, then off the
  * surface over `op` and back for the next one. `zaag`: it keeps to the surface, to and fro, as a saw does.
- * `turn` about `at` instead of a slide: a hammer, a knife that rocks.
+ * `turn` about `at` instead of a slide: a hammer, a knife that rocks; `klap`: down with force.
  */
-export function Strijkt({ n = 3, ms = n * 950, dx = 0, dy = 0, turn, at = [0, 0], op = [0, -5], zaag, children }: { zaag?: boolean; turn?: number; at?: [number, number]; n?: number; ms?: number; dx?: number; dy?: number; op?: [number, number]; children: ReactNode }) {
+export function Strijkt({ n = 3, ms = n * 950, dx = 0, dy = 0, turn, at = [0, 0], op = [0, -5], zaag, klap: hak, children }: { zaag?: boolean; klap?: boolean; turn?: number; at?: [number, number]; n?: number; ms?: number; dx?: number; dy?: number; op?: [number, number]; children: ReactNode }) {
   return (
     <Film ms={ms} draw={(t) => {
-      const [ver, los] = zaag ? [(1 + Math.cos(Math.PI * (2 * n - 1) * t)) / 2, 0] : slag(t, n);
+      const [ver, los] = hak ? [klap(t, n), 0] : zaag ? [(1 + Math.cos(Math.PI * (2 * n - 1) * t)) / 2, 0] : slag(t, n);
       return <g transform={`translate(${r1(dx * ver + op[0] * los)} ${r1(dy * ver + op[1] * los)})${turn ? ` rotate(${r1(turn * ver)} ${at.join(' ')})` : ''}`}>{children}</g>;
     }} />
   );

@@ -2,7 +2,7 @@ import type { JSX } from 'react';
 import { Bust, Figure } from './bust';
 import { Handshake } from './handen';
 import { Arrow } from './kitMeer';
-import { Motion, Sparkle, Hand, Move, PAL, SKIN, Ground } from './kit';
+import { Sparkle, Hand, Move, PAL, SKIN, Ground } from './kit';
 import { ThumbUp } from './handwerk';
 
 /**
@@ -83,16 +83,6 @@ export default {
     <g>
       <ThumbUp x={79} y={69} mirror scale={1.42} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
       <Sparkle x={94} y={30} r={9} color={PAL.yellow} />
-    </g>
-  ),
-
-  // "zwaaien": to wave — Amina waves her raised hand to and fro (short marks beside it). On the
-  // intro card the hand waves.
-  'w.zwaaien': () => (
-    <g>
-      <Bust who="amina" x={44} y={122} scale={0.7} expr="pleased" reach={[{ side: 'r', x: 95, y: 62, rotate: 6, scale: 0.72, fore: 27, move: { kind: 'wave', turn: -16 } }]} />
-      <Motion x={88} y={22} dir={-150} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
-      <Motion x={102} y={30} dir={-30} spread={40} n={2} len={7} gap={8} color={PAL.sky} width={3.6} />
     </g>
   ),
 

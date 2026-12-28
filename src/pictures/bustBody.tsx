@@ -113,7 +113,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
 /** The skin at the foot of the neck, in the head's own shade there. */
 const HALS: Partial<Record<CharacterId, string>> = { bram: '#ebba95', henk: '#e5ae8a', jada: '#85543a' };
 /** How wide the body is drawn: the owner on Jada, 25 December 2026: "te mannelijk, ik denk door de schouders". */
-const breedte = (who: CharacterId) => (who === 'jada' || who === 'amina' ? 0.92 : 1);
+export const breedte = (who: CharacterId) => (who === 'jada' || who === 'amina' ? 0.92 : 1);
 
 /** `arms="forehead"` on the sloping bust: the arm from the box's left shoulder, the elbow up and out,
  *  a flat hand (pose "side") across the forehead, the back of the hand to us; placed as the bust. */
@@ -131,7 +131,7 @@ function foreheadReach(x: number, y: number, k: number, flip: boolean): Reach {
  * drawn at this size); FIT_ARM the arm's least width at the shoulder and at the elbow, in the
  * bust's own units (the hanging arm is 15 and 13 there).
  */
-const FIT_HAND = 0.84;
+export const FIT_HAND = 0.84;
 const FIT_ARM: [number, number] = [17, 15.5];
 
 /**

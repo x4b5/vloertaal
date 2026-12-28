@@ -5,7 +5,6 @@
 import koksmes from './horeca2/koksmes';
 import dunschiller from './horeca2/dunschiller';
 import schillen from './horeca2/schillen';
-import hakken from './horeca2/hakken';
 import raspen from './horeca2/raspen';
 import blokjes from './horeca2/blokjes';
 import rauw from './horeca2/rauw';
@@ -31,7 +30,6 @@ export default {
   ...koksmes,
   ...dunschiller,
   ...schillen,
-  ...hakken,
   ...raspen,
   ...blokjes,
   ...rauw,

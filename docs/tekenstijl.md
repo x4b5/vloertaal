@@ -820,8 +820,26 @@ moment opnieuw: `draw(t)`, met `t` van 0 (begin) tot 1 (het stilstaande plaatje,
 - Armen: `Reikt` (src/pictures/reikt.tsx) is een `Bust` waarvan de eerste arm langs `momenten` naar zijn plek gaat (hand
   opsteken, drinken, kammen); elleboog, bovenarm en wat hij vasthoudt gaan mee. `Schrijft`: de lijn komt uit de pen.
 - `Langs` (film.tsx): een hand of ding langs een paar plekken, zoals eerst naar de doos en dan met het blik omhoog.
+- Niet mechanisch (de eigenaar, 27 december: "nog best mechanisch"). `pose()` loopt door langs de momenten en stopt alleen
+  waar het lichaam keert of rust. `Reikt` draait in schouder en elleboog, de hand komt na en veert uit (`veren()`), het
+  lijf en het hoofd doen mee (`lijf`, `zak`, `tilt`). Eerst een kleine beweging terug, dan de echte. Wie tilt: eerst de
+  benen, dan de rug, en het gewicht komt na. Hakken en slaan: `Strijkt klap`, langzaam omhoog, snel neer, nooit gelijk.
 - Een voet, hand of wiel blijft vast aan het lichaam of het ding. Bekijk een film beeld voor beeld.
 - De vormen blijven gelijk van moment tot moment, alleen hun plaats verandert: anders klopt het licht niet.
+
+### Handen en beweging afgekeken van echte mensen (27 december 2026)
+
+De eigenaar: "bewegingen die mechanisch uitzien, handen die niet juist grijpen". Na een proef koos hij: afkijken van
+echte mensen. Die plaatjes staan in `src/pictures/mens/`.
+
+- `HandEcht` (hand.tsx) tekent een hand die om het ding sluit. Er is een vaste set grepen in `handen.json` (fles, kam,
+  mes, zaag, sleutel, bel, open, draag, rust): gebruik die opnieuw, een nieuwe greep kost ongeveer 2 kB. `omDing()` zegt
+  waar de pols komt als het handvat vastligt. Het ding ligt onder de vingers (`onder`) of is al getekend.
+- `Onderarm`: een hand met mouw voor een plaatje van dichtbij. De elleboog ligt buiten de kaart, waar de mens staat.
+- `Gemeten` (meet.tsx) is een `Bust` waarvan de arm een opname volgt, `Lijf` een heel mens. De opnames staan in
+  `clips.json`, 15 beelden per seconde. Kies het begin en het eind zo, dat het laatste beeld het stilstaande plaatje is.
+- Een opname is niet heilig: een voet staat op de grond, een hand blijft op de steel (`samen`), niets gaat door iets heen.
+- De bronnen staan in THIRD_PARTY_NOTICES.md.
 
 ### Safety signs are the real ones (26 December 2026)
 

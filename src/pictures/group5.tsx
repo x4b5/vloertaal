@@ -103,23 +103,6 @@ export default {
     </g>
   ),
 
-  // "bellen": to call — Henk holds his phone to his ear (round 7, 5 December 2026: a person calling;
-  // before, a phone held up from the front, the fingers lying across it like bars, no thumb), his
-  // mouth open mid-word, sound lines at the phone.
-  // On the intro card the hand brings the phone up to his ear, then the lines appear (once, no blinking).
-  // On the intro card it plays once and slowly (it happens once: one call).
-  'w.bellen': () => (
-    <g>
-      {/* The phone along his cheek, the hand round it (pose "hold": the thumb up its near edge); his
-          arm from the shoulder brings it up, the elbow down and out (6 December 2026) */}
-      <Bust who="henk" look="l" x={50} y={124} scale={0.8} expr="pleased" talk reach={[{ side: 'r', pose: 'bel', x: 72, y: 92, rotate: 2, scale: 0.72, elbow: [94, 121], move: { kind: 'turn', turn: 30, once: true } }]} />
-      <Move kind="show">
-        <Motion x={88} y={44} dir={-40} spread={70} n={3} len={8} gap={8} color={PAL.sky} width={3.8} />
-      </Move>
-    </g>
-  ),
-
-
   // "de dokter": the doctor — a stethoscope and a medical cross.
   'w.dokter': () => (
     <g>
