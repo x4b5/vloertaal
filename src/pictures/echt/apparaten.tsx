@@ -1,5 +1,5 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, Move, PAL, SKIN, r1 } from '../kit';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint, type Teken } from './teken';
 
@@ -50,7 +50,7 @@ export const accu = teken('accu', (p) => {
 });
 
 /* The tyre changer: cabinet with pedals, turning table with the wheel on it, column with the arm. */
-const wisselOnder = teken('bandenwisselaar-onder', (p) => {
+export const wisselOnder = teken('bandenwisselaar-onder', (p) => {
   p.grond(238, 426, 196, 20, 0.45);
   // Column at the back
   kast(p, 352, 62, 40, 260, 26, 16, '#c8332e', 5);
@@ -63,39 +63,37 @@ const wisselOnder = teken('bandenwisselaar-onder', (p) => {
   // The turning table with its clamps
   p.p('M176 284H224V310H176Z', staal(p, 176, 0, 224, 0, '#7d8a93')).p('M104 262V276C120 304 280 304 296 276V262Z', staal(p, 104, 0, 296, 0, '#8d99a1')).e(200, 262, 96, 26, '#6b7780');
 });
-const wisselWiel = teken('bandenwisselaar-wiel', (p) => {
+const wielVast = teken('bandenwisselaar-wiel', (p) => {
   p.p('M56 196C52 212 52 236 58 250C78 292 322 292 342 250C348 236 348 212 344 196Z', p.lin(52, 0, 348, 0, [0, '#1a1f23'], [0.25, '#4a545b'], [0.5, '#2a3136'], [1, '#0d1012']));
-  // Tread blocks on the side of the tyre
-  for (let i = 0; i <= 21; i++) {
-    const a = Math.PI * (0.07 + 0.84 * (i / 21));
-    const [x, y] = [200 - 146 * Math.cos(a), 208 + 42 * Math.sin(a)];
-    p.l(`M${Math.round(x)} ${Math.round(y)}L${Math.round(x + 4)} ${Math.round(y + 30)}`, '#0b0e10', 4.5, { cap: 'butt', o: 0.85 });
-  }
   p.l('M56 230C80 272 320 272 344 230', '#0b0e10', 3.4);
   p.e(200, 196, 146, 46, p.lin(70, 160, 330, 236, [0, '#5b666e'], [0.35, '#333c42'], [1, '#14191c'])).e(200, 195, 122, 37, 'none', { stroke: '#6d7981', sw: 2, o: 0.7 }).e(200, 196, 98, 29, '#0d1012');
   // Rim: outer lip, the well, five spokes
   p.e(200, 194, 92, 27, staal(p, 110, 170, 290, 220, '#b9c3ca')).e(200, 197, 80, 22.5, '#4b565e');
-  for (let i = 0; i < 5; i++) {
-    const a = (i * 2 * Math.PI) / 5 + 0.35;
-    p.p(`M${200 + 14 * Math.cos(a - 0.6)} ${199 + 4 * Math.sin(a - 0.6)}L${200 + 78 * Math.cos(a - 0.2)} ${196 + 22 * Math.sin(a - 0.2)}L${200 + 78 * Math.cos(a + 0.2)} ${196 + 22 * Math.sin(a + 0.2)}L${200 + 14 * Math.cos(a + 0.6)} ${199 + 4 * Math.sin(a + 0.6)}Z`.replace(/\d+\.\d+/g, (n) => (+n).toFixed(1)), staal(p, 130, 176, 270, 220, '#c8d0d6'));
-  }
+});
+const wielNaaf = teken('bandenwisselaar-naaf', (p) => {
   p.e(200, 199, 24, 7.5, staal(p, 176, 192, 224, 206, '#c8d0d6')).e(200, 200, 10, 3.4, '#1b2125');
 });
-const wisselArm = teken('bandenwisselaar-arm', (p) => {
+/** The five spokes and the tread blocks at `g` degrees: a wheel lying flat on the turning table, seen from the side. */
+export const wisselWiel = (g: number) => {
+  const q = (a: number, r: number, y: number): string => `${r1(50 + (r * Math.cos(a)) / 4)} ${r1(y + (r * Math.sin(a) * 0.285) / 4)}`;
+  const h = (g * Math.PI) / 180;
+  const stap = Math.PI / 25;
+  return (
+    <g>
+      {wielVast()}
+      {Array.from({ length: 25 }, (_, i) => { const a = 0.06 + (((-h % stap) + stap) % stap) + i * stap; return a < 3.08 && <path key={i} d={`M${q(a, 146, 52)}l${r1(-Math.cos(a) * 0.6)} 7.4`} stroke="#0b0e10" strokeWidth="1.1" opacity=".85" />; })}
+      {[0, 1, 2, 3, 4].map((i) => { const a = (i * 2 * Math.PI) / 5 - h; return <path key={i} d={`M${q(a - 0.6, 14, 49.7)}L${q(a - 0.2, 78, 49)}L${q(a + 0.2, 78, 49)}L${q(a + 0.6, 14, 49.7)}Z`} fill="#c8d0d6" stroke="#8b98a1" strokeWidth=".5" />; })}
+      {wielNaaf()}
+    </g>
+  );
+};
+export const wisselArm = teken('bandenwisselaar-arm', (p) => {
   p.e(268, 34, 10, 4, '#59656d').p('M258 34C262 38 274 38 278 34V172H258Z', staal(p, 258, 0, 278, 0)).l('M264 38V168', '#ffffff', 2, { o: 0.8 });
   p.p('M236 64L254 52H352V64Z', '#e88a84').p('M236 64H352V96H236Z', verf(p, 236, 60, 240, 100, '#c8332e')).p('M246 56H290V104H246Z', verf(p, 246, 56, 290, 104, '#39434b')).l('M290 80H312', '#14191c', 9).e(316, 80, 9, 9, '#14191c').e(314, 77, 4, 3, '#7d8a93');
 });
-const wisselKop = teken('bandenwisselaar-kop', (p) => {
+export const wisselKop = teken('bandenwisselaar-kop', (p) => {
   p.p('M250 140H286V166H250Z', verf(p, 250, 140, 286, 166, '#4b565e')).p('M240 164H288C300 164 306 172 304 182L298 206C286 214 262 212 256 204L250 186L236 178Z', verf(p, 240, 160, 300, 212, '#2b343a')).l('M246 169H288', '#8a969e', 4, { o: 0.8 });
 });
-export const bandenwisselaar = () => (
-  <g>
-    {wisselOnder()}
-    {wisselWiel()}
-    <Move kind="from" dy={-22}>{wisselKop()}</Move>
-    {wisselArm()}
-  </g>
-);
 
 /* The baler: cardboard under the press plate, the finished bale behind the door. */
 const persAchter = teken('balenpers-achter', (p) => {

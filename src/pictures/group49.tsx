@@ -7,7 +7,6 @@ import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
 import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
-import { Arrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Auto } from './echt/voertuigen';
 import { motorkap } from './echt/weg';
@@ -85,7 +84,6 @@ export default {
   // On the intro card it plays once and slowly (it happens once: the light goes on).
   'w.lamp': lamp,
 
-
   // "de ruitenwisser": the windscreen wiper — the front of a red car from the corner, its windscreen
   // full of rain; the wiper has wiped a clean arc.
   'w.ruitenwisser': () => (
@@ -104,34 +102,6 @@ export default {
   /* ---------------------------------------------------------------------------------------
    * l.carsafe: petrol, gas and power
    * ------------------------------------------------------------------------------------- */
-
-  // "de krik": the jack — a yellow scissor jack lifts the front of a navy car: the car tilts,
-  // its front wheel is off the ground, an arrow points up.
-  // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.krik': () => (
-    <g>
-      <Ground cx={62} cy={106} rx={48} ry={4} />
-      <g transform="translate(33 43) scale(.6)">
-      {/* The jack, under the sill */}
-      <rect x="35" y="100" width="34" height="5" rx="2" fill={PAL.slate} />
-      {/* ... while the jack opens up from low under it */}
-      <Move kind="sag" grow={0.55}>
-        <path d="M26 91H66" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
-        <path d="M52 83L35 91L52 100L69 91Z" fill="none" stroke={PAL.yellow} strokeWidth="5.5" strokeLinejoin="round" />
-        <path d="M52 83L69 91L52 100" fill="none" stroke={PAL.yellowShade} strokeWidth="5.5" strokeLinejoin="round" strokeLinecap="round" />
-        <rect x="44" y="78" width="16" height="6" rx="2" fill={PAL.slate} />
-        <circle cx="25" cy="91" r="3.600" fill={PAL.slate} />
-      </Move>
-      </g>
-      {/* On the intro card the front of the car comes up off the ground, on its rear wheel */}
-      <Move kind="turn" turn={-8} at={[92, 105]} once>
-        <g transform="rotate(8 92 105)">
-          <Auto kleur="#2f5f9a" x={62} y={109} s={0.98} spiegel />
-        </g>
-      </Move>
-      <Arrow from={[15, 90]} to={[15, 68]} color={PAL.sky} width={6} head={9} />
-    </g>
-  ),
 
   // "de benzine": the petrol — a green petrol pump with its hose and nozzle; a big golden drop on
   // its front.

@@ -6,12 +6,9 @@ import wielbout from './autoservice/wielbout';
 import bandenspanningsmeter from './autoservice/bandenspanningsmeter';
 import bandenprofiel from './autoservice/bandenprofiel';
 import velg from './autoservice/velg';
-import bandenwisselaar from './autoservice/bandenwisselaar';
 import oliefilter from './autoservice/oliefilter';
-import oliepeilstok from './autoservice/oliepeilstok';
 import opvangbak from './autoservice/opvangbak';
 import trechter from './autoservice/trechter';
-import aftapplug from './autoservice/aftapplug';
 import olievat from './autoservice/olievat';
 import remschijf from './autoservice/remschijf';
 import remblok from './autoservice/remblok';
@@ -31,12 +28,9 @@ export default {
   ...bandenspanningsmeter,
   ...bandenprofiel,
   ...velg,
-  ...bandenwisselaar,
   ...oliefilter,
-  ...oliepeilstok,
   ...opvangbak,
   ...trechter,
-  ...aftapplug,
   ...olievat,
   ...remschijf,
   ...remblok,

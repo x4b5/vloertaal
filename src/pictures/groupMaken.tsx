@@ -22,8 +22,6 @@ import vulmateriaal from './maken/vulmateriaal';
 import afbreekmes from './maken/afbreekmes';
 import tapepistool from './maken/tapepistool';
 import persluchtpistool from './maken/persluchtpistool';
-import oliekannetje from './maken/oliekannetje';
-import smeerpistool from './maken/smeerpistool';
 import lekbak from './maken/lekbak';
 import poetsdoek from './maken/poetsdoek';
 
@@ -47,8 +45,6 @@ export default {
   ...afbreekmes,
   ...tapepistool,
   ...persluchtpistool,
-  ...oliekannetje,
-  ...smeerpistool,
   ...lekbak,
   ...poetsdoek,
 };
