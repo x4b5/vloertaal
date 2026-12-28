@@ -1,3 +1,4 @@
+import { Film } from '../film';
 import { januari, februari, maart, april, mei, juni, juli, augustus, september, oktober, november, december, landAvond, landOchtend, lantaarn } from '../echt/maanden';
 import type { JSX } from 'react';
 import { NumberLabel } from '../group35';
@@ -27,7 +28,12 @@ export default {
     <g strokeLinejoin="round">
       <path d="M44 74H76V104Q60 112 44 104Z" fill={PAL.woodShade} />
       <rect x="48" y="76" width="24" height="26" fill={PAL.ice} />
-      <path d="M60 76V92" stroke={PAL.yellowDark} strokeWidth="2.6" /><circle cx="60" cy="94" r="6" fill={PAL.yellow} />
+      {/* The pendulum swings to and fro, each swing a little smaller, and hangs still */}
+      <Film ms={4400} draw={(t) => (
+        <g transform={`rotate(${(t >= 1 ? 0 : 15 * Math.sin(t * 8 * Math.PI) * (1 - t * 0.5)).toFixed(1)} 60 74)`}>
+          <path d="M60 76V92" stroke={PAL.yellowDark} strokeWidth="2.6" /><circle cx="60" cy="94" r="6" fill={PAL.yellow} />
+        </g>
+      )} />
       <Clock cx={60} cy={46} r={36} hour={10} minute={10} rim={PAL.wood} rimShade={PAL.woodShade} />
     </g>
   ),
