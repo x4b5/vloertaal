@@ -1205,4 +1205,8 @@ does it for every word picture by itself, so **a drawing needs nothing for it**:
 - **In a film** the line and the strokes go along with their shape; `Move` groups are copied for the line, with their class.
 - No live SVG filter: it took a film from 211 to 95 frames. The shapes are measured by `omtrek.ts` for the same reason.
 
+- **The moving cast** (`Character`, larger than 64 px) gets the strokes and the grain, not the loose line: that lies behind the
+  whole drawing and would not go along with an arm that turns. The four on the start screen get both, in their files
+  (`src/dev/WelkomArt.tsx`, `scripts/icons/make-welkom.cjs`); their heads are 0.82 of a bust's, as only the shoulders show.
+
 Do not draw pencil strokes, grain or an outline in a picture itself: it would get them twice.

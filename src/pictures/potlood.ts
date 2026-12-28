@@ -1,5 +1,6 @@
 import { zetBij } from './film';
 import { gelijk, lengte, omtrek, type Punt } from './omtrek';
+import { figuur } from './licht';
 import { later } from './stof';
 
 /**
@@ -325,7 +326,8 @@ export function potlood(top: SVGGElement): void {
   const laag = maak('g', { class: 'potlood' });
   const id = `potlood${teller++}`;
   const defs = maak('defs', {}, laag);
-  defs.innerHTML = `<clipPath id="${id}"><rect x="-1" y="-1" width="122" height="121"/></clipPath>`;
+  const { width, height } = svg.viewBox.baseVal;
+  defs.innerHTML = `<clipPath id="${id}"><rect x="-1" y="-1" width="${width + 2}" height="${height + 1}"/></clipPath>`;
   const blad = papier();
   if (blad) maak('image', { href: blad, width: 30, height: 30 }, maak('pattern', { id: `${id}p`, 'data-korrel': '', patternUnits: 'userSpaceOnUse', width: 30, height: 30 }, defs));
   laag.setAttribute('clip-path', `url(#${id})`);
@@ -380,8 +382,40 @@ function volg(film: SVGGElement): void {
   }
 }
 
+/**
+ * The moving cast (components/Characters.tsx): the strokes and the grain only, in the fill of each shape, so they go
+ * along with an arm that turns. No loose line: it lies behind the whole drawing and would stay where it was.
+ * Again after another pose, for the shapes that came with it.
+ */
+function kleurFiguur(svg: SVGSVGElement): void {
+  if (svg.classList.contains('ch-headonly') || Number(svg.getAttribute('height')) <= 64) return;
+  let defs = svg.querySelector(':scope > .potlood');
+  if (!defs) {
+    defs = maak('defs', { class: 'potlood' }, svg);
+    const blad = papier();
+    if (blad) maak('image', { href: blad, width: 30, height: 30 }, maak('pattern', { id: `potlood${teller++}p`, 'data-korrel': '', patternUnits: 'userSpaceOnUse', width: 30, height: 30 }, defs));
+  }
+  let nr = 0;
+  const nog = new Set<string>();
+  for (const el of svg.querySelectorAll<SVGGeometryElement>(VORMEN)) {
+    nr++;
+    const al = /^url\(#(potlood\d+)\)/.exec(el.getAttribute('fill') ?? '')?.[1];
+    if (al) { nog.add(al); continue; }
+    if (el.closest(`${NIET}, .ch-eyes, .ch-shadow`) || /line$/.test(el.tagName) || !dekt(el, svg)) continue;
+    const kleur = vol(el, 'fill');
+    if (!kleur) continue;
+    streken(el, omtrek(el), kleur, plek(el, svg), defs, dobbel(7 + nr * 97));
+    const nu = /^url\(#(potlood\d+)\)/.exec(el.getAttribute('fill') ?? '')?.[1];
+    if (nu) nog.add(nu);
+  }
+  // What belonged to a hand or a thing that is gone
+  for (const oud of defs.querySelectorAll('[id]')) if (!oud.hasAttribute('data-korrel') && !nog.has(oud.id.replace(/[dl]$/, ''))) oud.remove();
+}
+figuur.kleur = (svg) => { try { kleurFiguur(svg); } catch { /* the figure stays as it is */ } };
+
 // After the light (./licht.ts), which comes right after `later`; before the screen is drawn
 later.push((g) => queueMicrotask(() => potlood(g)));
 // Decoration only: a phone that cannot do this still has to get its film
 zetBij((film) => { try { volg(film); } catch { /* the drawing goes on without its line */ } });
 if (typeof document !== 'undefined') for (const g of document.querySelectorAll<SVGGElement>('svg.word-pic > g[data-licht]')) potlood(g);
+if (typeof document !== 'undefined') for (const svg of document.querySelectorAll<SVGSVGElement>('svg.ch')) figuur.kleur(svg);

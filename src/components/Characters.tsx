@@ -1,4 +1,4 @@
-import { useEffect, useId, useLayoutEffect, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { stillMotion } from '../lib/calm';
 import { lastSaying, onSpeech, onSpeechLength } from '../lib/audio';
 import { spokenMs } from '../lib/clipTime';
@@ -6,6 +6,7 @@ import { mouthNow } from '../lib/mouthBeats';
 import type { Expr, TalkFrame } from './Faces';
 import { Kop } from './Kop';
 import { BUST_SLEEVE, BUST_TORSO, Hand, type HandPose } from '../pictures/kit';
+import { figuur } from '../pictures/licht';
 import { tipGender, type CultureTip } from '../content/tipTypes';
 import type { Gender } from '../i18n/types';
 import { learnerCharacter } from '../lib/voices';
@@ -453,6 +454,9 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
   className?: string;
 }) {
   const look = LOOKS[who];
+  const svg = useRef<SVGSVGElement>(null);
+  // The pencil (src/pictures/potlood.ts), again for the hand and the thing of another pose
+  useEffect(() => { figuur.kleur?.(svg.current!); }, [who, mood]);
   // The smile shows first and holds for 760 ms; only then may the mouth talk, so the reaction is
   // never swallowed by the spoken answer that starts at 700 ms (see LessonPlayer).
   const reacting = useOneShot(mood === 'happy', 760);
@@ -508,6 +512,7 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
   );
   return (
     <svg
+      ref={svg}
       className={`ch ch-${who} ch-${mood} ch-x-${expr} ${talking ? 'ch-talking' : ''} ${crop === 'head' ? 'ch-headonly' : ''} ${className ?? ''}`}
       viewBox={viewBox}
       width={Math.round(size * ratio)}

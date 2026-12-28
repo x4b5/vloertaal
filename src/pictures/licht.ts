@@ -92,6 +92,9 @@ export const turned = ({ diep }: Plaat): string => (diep ? 'matrix(.83 .1 0 .92 
 let meer: ((g: SVGGElement, slab?: Plaat) => void) | undefined;
 export const zetMeer = (fn: typeof meer): void => { meer = fn; };
 
+/** The pencil on the moving cast, put here when the word pictures load (./potlood.ts). */
+export const figuur: { kleur?: (svg: SVGSVGElement) => void } = {};
+
 /** Puts the light on a drawing on screen, once (a ref on the picture's own group). */
 export function lightDrawing(g: SVGGElement | null, slab?: Plaat): void {
   if (!g || g.dataset.licht) return;
