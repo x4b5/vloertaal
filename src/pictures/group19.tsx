@@ -97,7 +97,8 @@ export default {
         const s = Math.min(1, 0.3 + q * 2.500);
         return <>{y < 23 && <g transform={`translate(70 ${r1(62 + y)}) scale(${s.toFixed(2)}) translate(-70 -62)`}>{bloeddruppel()}</g>}</>;
       }} />
-      {bloedplas()}
+      {/* A few drops on the floor, no pool (28 December 2026: the owner wants no heavy wounds) */}
+      <g transform="translate(71.500 104) scale(.34) translate(-71.500 -102.500)">{bloedplas()}</g>
     </g>
   ),
 

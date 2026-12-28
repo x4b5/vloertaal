@@ -174,7 +174,8 @@ export default {
   'w.brandwond': () => (
     <g>
       <Hand pose="open" x={52} y={100} scale={1.6} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} />
-      {brandplek()}
+      {/* Smaller and paler: a burn you recognise, not a raw wound (28 December 2026) */}
+      <g transform="translate(53 72) scale(.78) translate(-53 -72)" opacity=".8">{brandplek()}</g>
       <Motion x={53} y={76} dir={-25} spread={56} n={3} len={10} gap={30} color={PAL.red} width={4} />
     </g>
   ),
