@@ -22,4 +22,10 @@ describe('every lesson screen on one screen (Xavier, 25 December 2026)', () => {
     const css = readFileSync('src/fit.css', 'utf8');
     for (let n = 1; n <= FIT_STEPS_SCREEN; n++) expect(css).toContain(`.player[data-fit~='${n}']`);
   });
+  it('lets the drawings grow only through --grow, which FitScreen.ts turns down until all of it fits (28 December 2026)', () => {
+    const css = readFileSync('src/fit.css', 'utf8');
+    for (const pic of ['.intro-card', '.tip-page-read .tip-pic svg', '.choice-pic:not(.hear-pick-pic)', '.choices-pics svg.pic-emoji']) {
+      expect(css, pic).toMatch(new RegExp(`\\.player\\[data-grow\\] [^{]*${pic.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\{[^}]*var\\(--grow\\)`));
+    }
+  });
 });
