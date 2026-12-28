@@ -1,3 +1,4 @@
+import { Vat } from './vak/delen';
 import { type Pt, r1 } from './kit';
 import { Doet } from './doet';
 import { Loopt } from './loopt';
@@ -293,12 +294,10 @@ export default {
       {/* The fist round the bar turns with the knob, twice; in between it lets go and takes hold again */}
       <Film ms={3800} draw={(t) => {
         const [knop, hand, op] = pose(t, [0, { p: [-90, -45, 0] }], [0.4, { p: [-45, 0, 0] }], [0.48, { p: [-45, -10, 3] }], [0.58, { p: [-45, -45, 0] }], [1, { p: [0, 0, 0] }]).p;
-        const a = (hand * Math.PI) / 180;
-        const [dx, dy] = [2, 20 + op];
         return (
           <>
             <g transform={`rotate(${r1(knop)} 60 58)`}>{draaigreep()}</g>
-            <Hand pose="stang" x={r1(60 + dx * Math.cos(a) - dy * Math.sin(a))} y={r1(58 + dx * Math.sin(a) + dy * Math.cos(a))} rotate={r1(hand)} mouw={r1(-hand * 0.8)} scale={0.95} skin={SKIN.bram} sleeve={BLUE} arm={90} />
+            <g transform={`rotate(${r1(hand)} 60 58) translate(0 ${r1(op)})`}><Vat v="stuur" spiegel op={[60, 58]} as={-90} s={1.2} arm={[30, 60]} wie={{ skin: SKIN.bram, kleur: BLUE }} /></g>
           </>
         );
       }} />
