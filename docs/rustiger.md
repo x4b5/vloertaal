@@ -64,6 +64,8 @@ regels die we in de code aanhouden, en wat er al gedaan is.
   - Op de pagina staat een klein voorbeeld van de startpagina dat meteen verandert. Je blijft op de pagina na het kiezen.
 
 - **Lettergrootte in oefeningen:** drie vaste maten en een kleine (`--fs-word` 28 px, `--fs-question` 22 px, `--fs-answer` 18 px, `--fs-small` 16 px), in rem zodat "Tekstgrootte" ze meeschaalt. Arabisch, Farsi, Dari en Tigrinya: antwoorden 2 px groter.
+  - Op een breed scherm (vanaf 760 px) heeft een les precies vier maten: 32 px voor het Nederlandse woord, 22 px voor de opdracht en Nederlandse zinnen, 20 px voor antwoorden en betekenissen, 16 px voor kleine tekst. Het Nederlandse woord is altijd het grootst (Xavier, 28 december 2026; `src/tekst.css`, getest in `e2e/fit.flow.ts`).
+  - Op een telefoon volgen woorden en zinnen de breedte; labels en kleine regels zijn 16 px.
 - **Uitleg in Werkregels (keuze B):**
   - Een goed antwoord geeft geen eigen reactie ("Goed. Zo weet …") meer, alleen de uitleg.
   - De uitleg is de kern in één of twee zinnen (`why`). Voorzichtige woorden ("meestal", "in de meeste bedrijven") blijven in beeld.

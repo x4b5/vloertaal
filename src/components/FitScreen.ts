@@ -1,3 +1,4 @@
+import '../tekst.css';
 import '../fit.css';
 import type { FitMemory } from './useFitScreen';
 
