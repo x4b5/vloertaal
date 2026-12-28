@@ -101,7 +101,7 @@ const krab = (t: number) => {
   const ver = Math.min(u, ...DUW.filter(([m]) => m <= t).map(([, v]) => v));
   // The edge of the scraper runs from up left to down right; it goes down to the left
   const [nx, ny] = [-0.72, 0.69];
-  const p = (a: number, b: number) => `${r1(60.500 - nx * a + 0.695 * b)} ${r1(69.700 - ny * a + 0.72 * b)}`;
+  const p = (a: number, b: number) => `${r1(60.5 - nx * a + 0.695 * b)} ${r1(69.7 - ny * a + 0.72 * b)}`;
   const rand = Array.from({ length: 9 }, (_, i) => p(ver + (i % 2 ? 1.4 : -1.2) * (0.4 + los(i)), -14 + i * 3.5));
   return (
     <g className="echt">
@@ -146,7 +146,7 @@ const snijden = (t: number) => {
         {tegelwagen()}
         <g transform={`rotate(${r1(h)} ${r1(ax)} ${r1(ay)})`}>
           {tegelhefboom()}
-          <Vat op={[ax + 27, ay - 12.500]} as={-23} s={0.74} arm={[38, 60 - h]} wie={AMINA} />
+          <Vat op={[ax + 27, ay - 12.5]} as={-23} s={0.74} arm={[38, 60 - h]} wie={AMINA} />
         </g>
       </g>
     </g>
@@ -227,7 +227,7 @@ export default {
           <Tot id="rei" h={80 + y} y={-20}>{ruw()}</Tot>
           <g transform={zet(x, y, 2.4 * Math.cos(t * Math.PI * 7) * v, [60, 59])}>
             {rei()}
-            {([[33, -1], [83, 1]] as const).map(([hx, k]) => <Vat key={k} op={[hx, 58.500]} as={k < 0 ? 4 : -4} s={0.86} arm={[k * 9, 84]} wie={BRAM} />)}
+            {([[33, -1], [83, 1]] as const).map(([hx, k]) => <Vat key={k} op={[hx, 58.5]} as={k < 0 ? 4 : -4} s={0.86} arm={[k * 9, 84]} wie={BRAM} />)}
           </g>
         </g>
       );

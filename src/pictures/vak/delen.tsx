@@ -24,7 +24,8 @@ export const zet = (x: number, y: number, h = 0, at: Pt = [0, 0]) => `translate(
  */
 export function Vat({ v = 'sleutel', op, as, s = 0.9, arm, wie }: { v?: Greep; op: Pt; as: number; s?: number; arm: Pt; wie: Wie }) {
   const m = omDing(v, op, as, s);
-  return <Onderarm v={v} {...m} scale={s} el={[m.x + arm[0], m.y + arm[1]]} {...wie} />;
+  const k = Math.max(1, 125 / Math.hypot(...arm));
+  return <Onderarm v={v} {...m} scale={s} el={[m.x + arm[0] * k, m.y + arm[1] * k]} {...wie} />;
 }
 
 /** Numbers along moments, `[moment, ...numbers]`: see `pose`. */

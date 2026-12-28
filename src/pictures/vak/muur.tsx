@@ -133,11 +133,11 @@ const voegen = (t: number) => {
       <g transform={zet(bx - 12, by)}>
         {voegbord()}
         <path d={`M-17 -1.6Q-16 ${r1(-9 * rest - 2)} -4 ${r1(-11 * rest - 2)}Q10 ${r1(-10 * rest - 2)} ${r1(14 + 4 * rest)} -1.6Q0 .8 -17 -1.6Z`} fill="#c3beb4" />
-        <path d={`M-13 ${r1(-6 * rest - 2)}Q-8 ${r1(-9.500 * rest - 2)} 2 ${r1(-9.500 * rest - 2)}`} fill="none" stroke="#efece6" strokeWidth="1.4" strokeLinecap="round" />
+        <path d={`M-13 ${r1(-6 * rest - 2)}Q-8 ${r1(-9.5 * rest - 2)} 2 ${r1(-9.5 * rest - 2)}`} fill="none" stroke="#efece6" strokeWidth="1.4" strokeLinecap="round" />
       </g>
-      <g transform={zet(x, 50.900 + z, z > 0 ? z * 0.6 : z)}>
+      <g transform={zet(x, 50.9 + z, z > 0 ? z * 0.6 : z)}>
         {voegijzer()}
-        <Vat op={[30.500, 15.500]} as={18} s={0.86} arm={[22, 62]} wie={JADA} />
+        <Vat op={[30.5, 15.5]} as={18} s={0.86} arm={[22, 62]} wie={JADA} />
       </g>
     </g>
   );
@@ -157,7 +157,7 @@ export default {
           <>
             <g transform={zet(x, y)}>{lijnsteen()}</g>
             {lijn()}
-            {t < 1 && <Steenhand x={51.500 + x + hx} y={64 + y + hy} s={0.5} />}
+            {t < 1 && <Steenhand x={51.5 + x + hx} y={64 + y + hy} s={0.5} />}
           </>
         );
       }} />

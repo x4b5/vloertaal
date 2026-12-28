@@ -2,11 +2,10 @@ import { Strijkt } from './film';
 import { kruisdraaier, plattedraaier } from './echt/twaalfde';
 import { bevestigen } from './echt/derde';
 import { ring, zeskant } from './echt/sleutels';
-import { lijmblok, lijmfles, lijmstreep } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
-import { Hand, Move, PAL, SKIN } from './kit';
+import { Hand, PAL, SKIN } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -65,23 +64,6 @@ export default {
         {/* Clockwise round the nut */}
         <CurveArrow from={[16, 40]} to={[50, 22]} bend={14} color={PAL.sky} width={6} head={11} />
         <Tick x={98} y={24} r={13} />
-      </g>
-    );
-  },
-
-  // "lijmen": to glue — a hand holds a fat white glue bottle by its end, nozzle down; a thick line
-  // of white glue runs along the top of a darker wooden block to the nozzle. On the intro card the
-  // bottle moves to the right and the line of glue runs out behind it.
-  'w.lijmen': () => {
-    return (
-      <g>
-        {lijmblok()}
-        {/* The line of glue, ending at the nozzle */}
-        <Move kind="grow" grow={0.15}>{lijmstreep()}</Move>
-        <Move kind="slow" dx={-30}>
-          {lijmfles()}
-          <Hand pose="hold" x={104} y={31} rotate={-76} scale={0.8} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
-        </Move>
       </g>
     );
   },
