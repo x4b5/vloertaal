@@ -68,13 +68,13 @@ const hak = (t: number) => {
   const eindig = Math.max(0, (t - 0.86) / 0.14);
   const op = eindig * 0.55 + (1 - eindig) * tussen(clips.hakken.map((v) => [v]), Math.min(t, 0.9))[0];
   const h = -7 - op * 19;
-  const m = omDing('hamer', [97, 55.4], 0, 1);
+  const m = omDing('boven', [97, 55.4], 180, 1, true);
   const w = draai([m.x - 8, m.y - 74], h);
   const pols: Pt = [15 + w[0], 84 + w[1]];
   return (
     <>
       <g transform={`translate(15 84) rotate(${r1(h)}) translate(-8 -74)`}>{mes()}</g>
-      <Onderarm v="hamer" x={pols[0]} y={pols[1]} rotate={m.rotate + h} scale={1} el={[pols[0] + 60, pols[1] - 30 + op * 4]} skin={SKIN.henk} />
+      <Onderarm v="boven" spiegel x={pols[0]} y={pols[1]} rotate={m.rotate + h} scale={1} el={[pols[0] + 26, pols[1] - 62 + op * 4]} skin={SKIN.henk} />
     </>
   );
 };

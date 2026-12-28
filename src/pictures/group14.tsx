@@ -116,7 +116,7 @@ const hamer = () => (
     <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
       <g transform="translate(0 1)">{hamerArt()}</g>
       {/* The hand at the end of the handle: it swings from the elbow */}
-      <Vat v="hamer" op={[101, 58]} as={0} s={0.8} arm={[60, 40]} wie={BRAM} />
+      <Vat v="boven" spiegel op={[101, 58]} as={180} s={0.8} arm={[36, -60]} wie={BRAM} />
     </Strijkt>
   </g>
 );
