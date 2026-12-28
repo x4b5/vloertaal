@@ -4,7 +4,6 @@ import { schilfers } from './echt/streng';
 import { stofhoop, handveger } from './echt/werkplaats';
 import { verfplank, krabber } from './echt/straat';
 import type { JSX, ReactNode } from 'react';
-import { Arrow } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 
 /**
@@ -166,35 +165,6 @@ export default {
       <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
         <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
       </Strijkt>
-    </g>
-  ),
-  'w.schuren': () => (
-    <g strokeLinejoin="round">
-      <Ground cx={60} cy={102} rx={50} ry={4} />
-      {/* The board: front, side, top */}
-      <polygon points="10,90 88,90 88,98 10,98" fill={PAL.line} />
-      <polygon points="88,90 110,74 110,82 88,98" fill={PAL.steel} />
-      <polygon points="10,90 88,90 110,74 32,74" fill={PAL.mist} />
-      {/* Dust at both ends of the block */}
-      <Move kind="show">
-        <path d="M18 88Q19 81 25 82Q29 79 32 84L33 88Z" fill={PAL.paper} />
-        <path d="M86 81Q87 75 92 76Q96 74 98 79L98 81Z" fill={PAL.paper} />
-      </Move>
-      {/* The sandpaper: thick, its grit on the front edge, then the block on it */}
-      <Strijkt dx={-16} n={4} ms={3000} zaag>
-      <polygon points="34,78 80,78 92,69 92,76 80,86 34,86" fill={GRIT.shade} />
-      <polygon points="34,78 80,78 80,86 34,86" fill={GRIT.base} />
-      <Grit x={34} y={78} w={46} h={8} step={4.4} />
-      <polygon points="80,78 92,69 92,57 80,66" fill={PAL.slateDark} />
-      <rect x="36" y="66" width="44" height="12" fill={PAL.slate} />
-      <polygon points="36,66 80,66 92,57 48,57" fill={PAL.steel} />
-      {/* The hand flat on the block, seen from the side (5 December 2026, pose "side", palm down),
-          the fingers forward, the sleeve to the right */}
-      <Hand pose="side" x={98} y={55} rotate={-97} scale={0.84} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} mirror />
-      </Strijkt>
-      {/* Back and forth */}
-      <Arrow from={[52, 22]} to={[14, 22]} color={PAL.sky} width={7} head={12} />
-      <Arrow from={[48, 22]} to={[86, 22]} color={PAL.sky} width={7} head={12} />
     </g>
   ),
 

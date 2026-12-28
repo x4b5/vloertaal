@@ -45,7 +45,6 @@ import eigenaar from './dieren/eigenaar';
 import huisdier from './dieren/huisdier';
 import vaccinatie from './dieren/vaccinatie';
 import chip from './dieren/chip';
-import borstelen from './dieren/borstelen';
 import vacht from './dieren/vacht';
 
 export default {
@@ -91,6 +90,5 @@ export default {
   ...huisdier,
   ...vaccinatie,
   ...chip,
-  ...borstelen,
   ...vacht,
 };

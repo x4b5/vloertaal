@@ -74,12 +74,13 @@ CAST_SIZE.set(Gemeten, CAST_SIZE.get(Bust)!);
  * A whole figure whose every joint follows a person who was filmed; `y` is the height of the hip at the end.
  * `stand`: 'zij' side-on, 'loop' as a walker is drawn, a little towards us, 'til' side-on with both hands under a box.
  */
-export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, hand, handRot, ver, samen, voet = 24, hiel = 1, thighFront, ding, voor, expr }: {
+export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, hand, handRot, ver, samen, voet = 24, hiel = 1, thighFront, ding, voor, pak, expr }: {
   clip: Clip; who: CharacterId; x: number; y: number; s: number; traag?: number; stand?: 'zij' | 'loop' | 'til'; /** Added to the measured lean, in degrees. */ recht?: number;
   hand: Greep; handRot: (onderarm: number, near: Pt, far: Pt) => number; /** The far hand's turn, when it holds something too. */ ver?: (near: Pt, far: Pt) => number; /** The far hand's own place on that thing. */ samen?: (near: Pt, far: Pt) => Pt;
+  /** Where a hand is on something that stands still, both in the units of the picture (`i` 1: the far hand). */ pak?: (hand: Pt, i: 0 | 1) => Pt;
   voet?: number; hiel?: number; thighFront?: boolean; expr?: 'pleased' | 'neutral';
   /** What it holds, in the figure's units (the hip at 0): `grond` is the floor there. */
-  ding?: (near: Pt, far: Pt, grond: number) => ReactNode; voor?: (near: Pt, far: Pt) => ReactNode;
+  ding?: (near: Pt, far: Pt, grond: number, heup: Pt) => ReactNode; voor?: (near: Pt, far: Pt) => ReactNode;
 }) {
   const til = stand === 'til';
   const zij = stand !== 'loop';
@@ -94,6 +95,7 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
     const lean = p[20] + (til ? 27 * diep : zij ? recht : 9);
     const op = til ? p[1] * 0.18 : 0;
     const Y = y + (p[1] - op) * s;
+    const X = x + p[0] * s;
     const arm = (i: number, sx: number): PoseLimb => {
       const S = draai([sx, top], lean);
       return [[S[0] + mee(p[i], sx) * 26, S[1] + p[i + 1] * 26], [S[0] + mee(p[i + 2], sx) * 26, S[1] + (zij ? p[i + 3] : 0.5 + p[i + 3] * 0.48) * 26]];
@@ -107,8 +109,14 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
       na[0] = [(na[1][0] + S[0]) / 2 - 4, (na[1][1] + S[1]) / 2 + 2];
       fa[1] = [na[1][0] + 9, na[1][1] + 0.4];
     }
+    if (pak) {
+      for (const [i, a, sx] of [[0, na, nx], [1, fa, fx]] as const) {
+        const q = pak([X + a[1][0] * s, Y + a[1][1] * s], i);
+        a[1] = [(q[0] - X) / s, (q[1] - Y) / s];
+        a[0] = gewricht(draai([sx, top], lean), a[1], 13.4, 13, -1);
+      }
+    }
     if (samen) fa[1] = samen(na[1], fa[1]);
-    const X = x + p[0] * s;
     const been = (heup: Pt, v: Pt, k: Pt): PoseLimb => (zij ? [gewricht(heup, v, 21.4, 20.6), v] : [k, v]);
     const h = Math.atan2(na[1][1] - na[0][1], na[1][0] - na[0][0]) / GRAAD;
     const hs = (zij ? 0.235 : 0.21) * bouwVan(who).arm;
@@ -117,7 +125,7 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
         <Pose who={who} x={X} y={Y} s={s} lean={lean} tilt={r1((p[21] - lean) * 0.4)} expr={expr} thighFront={thighFront} hand={false}
           near={been([2, 0], [2 + p[4], p[5] + op], [2 + p[2], p[3]])} far={been([-2, 0], [-2 + p[8], p[9] + op], [-2 + p[6], p[7]])}
           nearArm={na} farArm={fa} nearFoot={(p[18] - voet) * hiel} farFoot={(p[19] - voet) * hiel}>
-          {ding?.(na[1], fa[1], vloer - p[1])}
+          {ding?.(na[1], fa[1], vloer - p[1], [X, Y])}
           {ver && <HandEcht v={hand} x={fa[1][0]} y={fa[1][1]} rotate={ver(na[1], fa[1])} scale={hs} skin={SKIN[who]} />}
         </Pose>
         <g transform={`translate(${r1(X)} ${r1(Y)}) scale(${s})`}>

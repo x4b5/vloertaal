@@ -13,10 +13,11 @@ import { Arrow, CurveArrow } from '../kitMeer';
 import { Onderarm, draai, inHand, omDing, type Greep } from './hand';
 import { Gemeten, Lijf, tussen } from './meet';
 import clips from './clips.json';
+import tweede from './tweede';
 
 /*
  * The first group of pictures made after real people (Xavier, 27 December 2026): the hands of ./hand.tsx, the movement
- * of ./meet.tsx. draw(1) of each film is the still picture.
+ * of ./meet.tsx. draw(1) of each film is the still picture. The second group is in ./tweede.tsx.
  */
 
 /** What a hand holds, in the hand's units: `h` turns it over. */
@@ -82,6 +83,7 @@ const hak = (t: number) => {
 const hoek = (a: Pt, b: Pt) => (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
 
 export default {
+  ...tweede,
   // "drinken": to drink — Amina brings a bottle of water to her lips, her hand round it. As a man who drank from a bottle.
   'w.drinken': () => <Gemeten clip={clips.drinken} traag={1.35} k={7} eind={[92.6, 67.4]} grip="fles" rot={-42} draaiMee={0.55} begin={26} hoofd={0.35} lijf={0.3} ding={vast('fles', fles)} who="amina" x={49.9} y={120} scale={0.84} />,
 
