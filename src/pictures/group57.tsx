@@ -1,3 +1,4 @@
+import { HENK, Vat } from './vak/delen';
 import { Strijkt } from './film';
 import { stofhoop, handveger } from './echt/werkplaats';
 import type { JSX } from 'react';
@@ -91,6 +92,7 @@ export default {
       <g transform="translate(-2 -6)">{stofhoop()}</g>
       <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
         <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
+        <Vat op={[101, 71]} as={-10} s={0.62} arm={[40, 30]} wie={HENK} />
       </Strijkt>
     </g>
   ),

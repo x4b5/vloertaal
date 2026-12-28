@@ -1,3 +1,4 @@
+import { AMINA, Vat } from '../vak/delen';
 import { Strijkt } from '../film';
 import { kiemplant, schoffel, schoffelaarde } from '../echt/vijfentwintigste';
 import type { JSX } from 'react';
@@ -12,6 +13,7 @@ export default {
       {schoffelaarde()}
       <Strijkt dx={24} dy={-4} n={3} ms={3200} op={[0, -7]}>
         {schoffel()}
+        <Vat op={[96, 26]} as={-57} s={0.62} arm={[40, 44]} wie={AMINA} />
       </Strijkt>
     </g>
   ),

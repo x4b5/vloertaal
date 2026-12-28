@@ -1,3 +1,4 @@
+import { JADA, Vat } from './vak/delen';
 import { Film, Langs, Strijkt } from './film';
 import { Doet, HANGT } from './doet';
 import { brandkan } from './echt/dertigste';
@@ -212,6 +213,7 @@ const pictures: Record<string, () => JSX.Element> = {
         <rect x="30" y="84" width="16" height="8" rx="3" fill={PAL.steel} />
         {mopdraden()}
         <Motion x={28} y={98} dir={-160} spread={40} n={2} len={6} gap={14} color={PAL.sky} width={3} />
+        <Vat op={[55, 34]} as={-72} s={0.62} arm={[46, 16]} wie={JADA} />
       </Strijkt>
     </g>
   ),
