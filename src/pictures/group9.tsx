@@ -10,7 +10,6 @@ import { Maan, Munt } from './echt/vast';
 import { fietslamp } from './echt/werkplaats';
 import { lichtbundel } from './echt/werkplaats';
 import { keuken } from './echt/plekken';
-import { snijden } from './echt/snijden';
 import { Capuchon } from './leven/vreemde';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, ExclaimMark, Tick } from './kitMeer';
@@ -300,10 +299,6 @@ export default {
 
   // "de keuken": the (professional) kitchen — a steel cooker with pots, steam and the hood
   'w.keuken': keuken,
-
-  // "snijden": to cut — a knife slicing a carrot on a wooden board
-  // On the intro card: the knife comes down into the carrot.
-  'w.snijden': snijden,
 
   // "de koelcel": the walk-in cold room — the thick door stands open, racks with crates in the cold light, a
   // colleague carries a crate out, 2 degrees on the display

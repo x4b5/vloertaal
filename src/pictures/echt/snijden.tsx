@@ -1,6 +1,5 @@
 import { Strijkt } from '../film';
-import { HandRug } from '../handrug';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Move } from '../kit';
 import { at, blok, r1, teken, tint, type Teken } from './teken';
 
 /** Tools that cut and grip, garden machines and small steel things, drawn as they are (25 December 2026). */
@@ -211,28 +210,17 @@ export const snijplank = teken('snijplank', (p) => {
   p.p('M24 374L74 296Q78 290 88 290H400Q410 290 414 296L456 374Z', p.lin(60, 290, 420, 374, [0, '#efd0a0'], [1, '#d3a365']));
   p.l('M60 352C160 344 280 358 430 346M84 320C180 312 300 324 410 314', '#a9753a', 2.4, { o: 0.45 }).e(408, 306, 11, 5, '#8a5a28');
 });
-const wortel = teken('wortel-heel', (p) => {
+export const wortel = teken('wortel-heel', (p) => {
   p.e(330, 348, 116, 9, '#4d2f0c', { o: 0.35 });
   p.p('M426 300C440 280 462 268 474 270C462 284 456 290 450 300C462 296 474 298 478 304C466 312 448 318 430 318Z', p.lin(426, 268, 470, 318, [0, '#7cc25a'], [1, '#2f7a34']));
   p.p('M222 304C280 288 380 282 420 290Q438 296 438 312Q438 328 420 334C380 346 280 348 222 338Z', p.lin(0, 284, 0, 346, [0, '#ffb35c'], [0.4, '#ee7f22'], [1, '#a94a0c']));
   p.l('M270 300Q276 308 272 316M320 294Q326 302 322 310M374 292Q380 300 376 310M300 330Q304 336 300 342M352 326Q356 332 352 338', '#b5560f', 3, { o: 0.7 });
   p.e(222, 321, 9, 17, '#d9661a').e(221, 321, 7, 15, '#ffc27c').e(221, 321, 3, 8, '#f08a35');
 });
-const schijfjes = teken('wortel-schijfjes', (p) => {
-  for (const [x, y] of [[176, 344], [142, 334], [106, 348], [140, 362]]) p.e(x, y + 6, 23, 11, '#a94a0c').e(x, y, 23, 11, p.rad(x - 5, y - 3, 26, 13, [0, '#ffcf95'], [1, '#f0903a'])).e(x, y, 9, 4.5, '#e87a22');
-});
-export const snijden = () => (
-  <g>
-    {snijplank()}
-    {schijfjes()}
-    {wortel()}
-    <Strijkt dy={-16} n={4} ms={3000} zaag>
-      <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
-      <Hand pose="grip" x={97} y={33} rotate={166} scale={0.74} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
-    </Strijkt>
-    <HandRug pose="om" x={108} y={108} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={40} />
-  </g>
-);
+/** The slices, in the order in which they lie on each other. */
+export const schijfjes = [[176, 344], [142, 334], [106, 348], [140, 362]].map(([x, y], i) => teken(`wortel-schijf${i}`, (p) => {
+  p.e(x, y + 6, 23, 11, '#a94a0c').e(x, y, 23, 11, p.rad(x - 5, y - 3, 26, 13, [0, '#ffcf95'], [1, '#f0903a'])).e(x, y, 9, 4.5, '#e87a22');
+}));
 
 /* ---- A lit bulb, a full glass, a flat tyre ---- */
 

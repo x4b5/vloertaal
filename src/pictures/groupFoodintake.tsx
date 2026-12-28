@@ -17,7 +17,6 @@ import oven from './foodintake/oven';
 import bakplaat from './foodintake/bakplaat';
 import ovenwanten from './foodintake/ovenwanten';
 import malienhandschoen from './foodintake/malienhandschoen';
-import aanzetstaal from './foodintake/aanzetstaal';
 import messenhouder from './foodintake/messenhouder';
 import vleeshaak from './foodintake/vleeshaak';
 import gehaktmolen from './foodintake/gehaktmolen';
@@ -43,7 +42,6 @@ export default {
   ...bakplaat,
   ...ovenwanten,
   ...malienhandschoen,
-  ...aanzetstaal,
   ...messenhouder,
   ...vleeshaak,
   ...gehaktmolen,

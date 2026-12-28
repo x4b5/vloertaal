@@ -1,4 +1,3 @@
-import { kruisdraaier, plattedraaier } from './echt/twaalfde';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
 
@@ -39,11 +38,4 @@ export default {
   // short one, in three facets, a purple coating with the bare steel ends, a six-sided end face.
   'w.inbussleutel': inbussleutel,
 
-  // "de kruisschroevendraaier": the Phillips screwdriver — a yellow one with a pointed tip, in a
-  // screw with a cross in a plank.
-  'w.kruisschroevendraaier': () => kruisdraaier(),
-
-  // "de platte schroevendraaier": the flat screwdriver — a red one with a long thin shaft and a
-  // straight flat tip, in a screw with one slot in a plank.
-  'w.platteschroevendraaier': () => plattedraaier(),
 } as Record<string, () => JSX.Element>;

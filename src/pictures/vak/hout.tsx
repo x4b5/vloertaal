@@ -28,8 +28,8 @@ const bok = teken('vak-bok', (p) => {
   p.p('M96 400L60 452H84L122 400ZM330 400L366 452H342L304 400Z', '#7a4f26').p(blok(30, 384, 400, 34, 4), p.lin(0, 384, 0, 418, [0, '#c08a50'], [1, '#6d451f'])).l('M34 387H426', '#e8bd86', 3);
 });
 const balk = teken('vak-balk', (p) => {
-  p.p('M130 256L152 236H334L312 256Z', p.lin(0, 236, 0, 256, [0, '#f0d2a4'], [1, '#e0b47c'])).p('M312 256L334 236V376L312 394Z', '#8a5c2e');
-  kops(p, 130, 256, 182, 138);
+  p.p('M96 256L118 236H270L248 256Z', p.lin(0, 236, 0, 256, [0, '#f0d2a4'], [1, '#e0b47c'])).p('M248 256L270 236V376L248 394Z', '#8a5c2e');
+  kops(p, 96, 256, 152, 138);
 });
 const lat = teken('vak-lat', (p) => {
   // The bench hook: the batten lies against its far block, the end towards us
@@ -131,18 +131,19 @@ const paal = teken('vak-paal', (p) => p.v(blok(4, 20, 84, 440, 3), p.lin(4, 0, 8
 
 export default {
   // "de handzaag": the hand saw — it cuts as it is pushed away, at 45 degrees; it sinks into the beam stroke by stroke.
+  // The stroke ends well before the handle comes to the beam (the owner, 28 December 2026: "handvat gaat nu ook door hout").
   'w.handzaag': () => (
     <Film ms={4600} draw={(t) => {
-      const [d, z] = [halen(t, 5) * 17, langs(t, [0, 0], [0.14, 1.5], [0.94, 15], [1, 15])[0]];
+      const [d, z] = [halen(t, 5) * 13, langs(t, [0, 0], [0.14, 1.5], [0.94, 15], [1, 15])[0]];
       return (
         <g className="echt">
           {bok()}
-          <g transform={zet(-d * 0.891 + 1 - z * 0.454, d * 0.454 - 24 + z * 0.891)}>
+          <g transform={zet(-d * 0.891 + 1, d * 0.454 - 24 + z)}>
             <Om><g transform="translate(4 -6) rotate(27 54 88) translate(-2 22)">{zaagBlad()}</g></Om>
             <Vat v="zaag" op={[98.3, 56.2]} as={63} s={0.92} arm={[60, -22]} wie={BRAM} />
           </g>
           {balk()}
-          {gruis(t, 40, 97, 106, '#e8c48e', 26)}
+          {gruis(t, 34, 97, 106, '#e8c48e', 20)}
         </g>
       );
     }} />

@@ -1,8 +1,6 @@
-import { autoruit, geveegd, wisser } from './echt/tweeendertigste';
 import { gevallenBlik, plas } from './echt/vijftiende';
 import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
-import { remschijf } from './echt/maten';
 import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
 import { Verfvlak } from './echt/verf';
@@ -72,10 +70,6 @@ export default {
   // On the intro card the bonnet rises open from the car, once and slowly, then the rod appears.
   'w.motorkap': motorkap,
 
-  // "de rem": the brake — a round steel brake disc with holes in it and a red caliper gripping
-  // its edge (no tyre: "de band" is the black tyre).
-  'w.rem': () => remschijf(),
-
   // "de lamp": the lamp, the light (round 7, 5 December 2026) — a workshop lamp hanging from its cord:
   // a green enamel shade, white inside, a big bulb under it, lit, and the light coming down from it
   // in a pale cone with rays. Before, a dark car from the front with its headlights, which read as
@@ -83,18 +77,6 @@ export default {
   // On the intro card: the lamp goes on, the bulb's bright centre and the rays appear.
   // On the intro card it plays once and slowly (it happens once: the light goes on).
   'w.lamp': lamp,
-
-  // "de ruitenwisser": the windscreen wiper — the front of a red car from the corner, its windscreen
-  // full of rain; the wiper has wiped a clean arc.
-  'w.ruitenwisser': () => (
-    <g>
-      {autoruit()}
-      {/* The wiped arc (on the intro card it appears once the wiper has swept) */}
-      <Move kind="show">{geveegd()}</Move>
-      {/* Arm and blade: on the intro card they sweep across from the left around the pivot */}
-      <Move kind="turn" turn={-74} at={[53.75, 86]}>{wisser()}</Move>
-    </g>
-  ),
 
   // "de stoel": the seat — a tan car seat from the side: seat, back and headrest, on its rails.
   'w.stoel': stoel,

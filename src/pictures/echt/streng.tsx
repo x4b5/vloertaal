@@ -222,12 +222,19 @@ export const profiel = teken('profiel', (p) => {
 });
 
 /** Gauze round a hand and wrist: slanting turns that follow the hand's own edge, and the loose end to the roll. */
-export const gaas = teken('gaas', (p) => {
-  const wit = (x0: number, x1: number) => p.lin(x0, 0, x1, 0, [0, '#cfd8dc'], [0.25, '#ffffff'], [0.6, '#eef1f2'], [1, '#9fadb6']);
-  p.p('M250 262C290 246 320 238 366 176L396 214C350 270 310 296 262 306Z', p.lin(250, 0, 396, 0, [0, '#aab6bd'], [0.5, '#f4f6f7'], [1, '#c3ced5'])).l('M262 268C304 250 334 238 372 188M266 296C312 284 346 262 390 214', '#ffffff', 2, { o: 0.8 });
+/** The roll of gauze, its middle at (384, 208). */
+export const gaasrol = teken('gaasrol', (p) => {
   p.e(392, 216, 54, 54, p.rad(376, 198, 78, 78, [0, '#b7c3ca'], [1, '#6c7a84'])).e(384, 208, 54, 54, p.rad(366, 186, 84, 84, [0, '#ffffff'], [0.7, '#e6ebed'], [1, '#b3bfc6']));
   for (const r of [45, 37, 29, 21]) p.e(384, 208, r, r, 'none', { stroke: '#aebbc2', sw: 2.2, o: 0.75 });
   p.e(384, 208, 12, 12, '#8b9aa4').e(386, 210, 9, 9, '#59656d');
+});
+/** The strip from the hand to the roll. */
+export const gaasstrook = teken('gaasstrook', (p) => {
+  p.p('M250 262C290 246 320 238 366 176L396 214C350 270 310 296 262 306Z', p.lin(250, 0, 396, 0, [0, '#aab6bd'], [0.5, '#f4f6f7'], [1, '#c3ced5'])).l('M262 268C304 250 334 238 372 188M266 296C312 284 346 262 390 214', '#ffffff', 2, { o: 0.8 });
+});
+/** The turns round the hand and the wrist. */
+export const gaas = teken('gaas', (p) => {
+  const wit = (x0: number, x1: number) => p.lin(x0, 0, x1, 0, [0, '#cfd8dc'], [0.25, '#ffffff'], [0.6, '#eef1f2'], [1, '#9fadb6']);
   for (const [d, r] of [
     ['M128 394C170 410 214 404 250 372L240 420C206 440 164 438 134 430Z', 'M130 398C172 414 214 408 249 376'],
     ['M112 360C160 380 214 372 258 336L248 384C210 412 164 414 130 404C122 392 116 376 112 360Z', 'M114 364C162 384 214 376 257 340'],

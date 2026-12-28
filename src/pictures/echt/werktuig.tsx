@@ -52,13 +52,13 @@ export const huisOpen = teken('demonteren-huis', (p) => {
   p.e(176, 344, 44, 44, '#23412d', { o: 0.5 }).e(172, 340, 42, 42, staal(p, 130, 298, 214, 382, '#8d99a1')).e(172, 340, 27, 27, '#39434b').e(172, 340, 18, 18, staal(p, 154, 322, 190, 358));
   for (let i = 0; i < 6; i++) bout(p, 172 + 34 * Math.cos(i * 1.047), 340 + 34 * Math.sin(i * 1.047), 4);
   for (const x of [70, 288]) for (const y of [296, 392]) bout(p, x, y, 6);
-  // Loose bolts on the floor
-  for (const [x, y, r] of [[26, 420, -12], [398, 404, 24], [438, 424, -32]] as const) p.g(`translate(${x} ${y}) rotate(${r})`, () => {
-    p.p('M-6 -7H34V7H-6Z', staal(p, 0, -7, 0, 7)).l('M8 -6L12 6M16 -6L20 6M24 -6L28 6', '#59656d', 2.4).p('M-20 -13H-4V13H-20Z', staal(p, 0, -13, 0, 13, '#7d8991')).l('M-20 -4H-4M-20 5H-4', '#4b565e', 1.8);
-  });
+});
+/** A bolt along x, the middle under its head at (0, 0). */
+export const losseBout = teken('losse-bout', (p) => {
+  p.p('M-6 -7H34V7H-6Z', staal(p, 0, -7, 0, 7)).l('M8 -6L12 6M16 -6L20 6M24 -6L28 6', '#59656d', 2.4).p('M-20 -13H-4V13H-20Z', staal(p, 0, -13, 0, 13, '#7d8991')).l('M-20 -4H-4M-20 5H-4', '#4b565e', 1.8);
 });
 export const huisDeksel = teken('demonteren-deksel', (p) => {
-  p.g('rotate(-14 296 120)', () => {
+  p.g('translate(0 0)', () => {
     p.p('M168 122L238 74H482L412 122Z', p.lin(168, 122, 482, 74, [0, '#6f9f7f'], [0.5, '#a5d0b3'], [1, '#6f9f7f'])).p('M168 122H412V142H168Z', verf(p, 0, 120, 0, 144, '#5d9470')).p('M412 122L482 74V94L412 142Z', '#33573f').p('M232 112L266 88H420L386 112Z', '#5d9470').p('M240 109L270 90H410L380 109Z', '#86b996');
     for (const [x, y] of [[190, 115], [250, 80], [456, 80], [398, 115]]) p.e(x, y, 7, 3.6, '#1c3324');
   });

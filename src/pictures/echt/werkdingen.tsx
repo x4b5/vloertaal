@@ -7,7 +7,7 @@ const buis = (p: Teken, d: string, w: number, c = '#a7b4bc') => {
 };
 
 /** A wheel at the hub: the tyre with its tread and letters' ring, the steel rim with slots, five nuts, and the cross wrench on one of them. */
-export const wielMetSleutel = teken('wielmetsleutel', (p) => {
+export const wielMetMoeren = teken('wielmetmoeren', (p) => {
   p.grond(226, 432, 170, 18, 0.45);
   p.p('M216 62C330 62 402 140 402 246S330 430 230 430H256C362 428 432 350 432 246S362 64 246 62Z', p.lin(300, 60, 432, 430, [0, '#46525a'], [0.5, '#20272c'], [1, '#0c1013']));
   for (let i = 0; i < 26; i++) { const a = -1.45 + i * 0.116; p.l(`M${(214 + Math.cos(a) * 181).toFixed(1)} ${(246 + Math.sin(a) * 184).toFixed(1)}l22 2`, '#080b0d', 5, { o: 0.75 }); }
@@ -19,12 +19,26 @@ export const wielMetSleutel = teken('wielmetsleutel', (p) => {
   p.e(216, 246, 33, 33, p.rad(206, 234, 44, 44, [0, '#eef2f4'], [0.6, '#98a6af'], [1, '#4b555c'])).e(216, 246, 20, 20, p.rad(210, 240, 26, 26, [0, '#7d8b95'], [1, '#20272c']));
   const moer = (x: number, y: number) => { p.e(x, y, 20, 20, '#59646c', { o: 0.55 }); p.p(`M${x - 14} ${y}L${x - 7} ${y - 12.5}H${x + 7}L${x + 14} ${y}L${x + 7} ${y + 12.5}H${x - 7}Z`, p.lin(x - 14, y - 12, x + 14, y + 12, [0, '#ffffff'], [0.5, '#a7b4bc'], [1, '#46525a'])).e(x, y, 6, 6, '#2b3338').e(x - 1, y - 1, 3, 3, '#8a98a2'); };
   for (let i = 0; i < 5; i++) { const a = (i * 72 - 90) * Math.PI / 180; moer(216 + Math.cos(a) * 62, 246 + Math.sin(a) * 62); }
-  // The cross wrench, standing on the right top nut
-  p.g('translate(275 227) rotate(-24)', () => {
-    p.g('translate(8 14)', () => p.l('M-52 0H168M58 -104V104', '#0c1013', 19, { o: 0.22 }));
-    buis(p, 'M58 -108V108', 17, '#98a6af'); buis(p, 'M0 0H170', 17, '#98a6af');
-    for (const [x, y, w, h] of [[-20, -15, 34, 30], [156, -14, 30, 28], [44, -128, 28, 30], [44, 98, 28, 30]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
-    p.e(58, 0, 16, 16, p.rad(53, -5, 21, 21, [0, '#eef2f4'], [1, '#59646c']));
+});
+/** The shaft of a cross wrench along x, its socket at (0, 0); the bar across it is `kruisstang`, about x = 58. */
+export const kruisschacht = teken('kruisschacht', (p) => {
+  p.g('translate(8 14)', () => p.l('M-12 0H168', '#0c1013', 19, { o: 0.22 }));
+  buis(p, 'M0 0H170', 17, '#98a6af');
+  for (const [x, y, w, h] of [[-20, -15, 34, 30], [156, -14, 30, 28]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
+});
+export const kruisstang = teken('kruisstang', (p) => {
+  buis(p, 'M58 -108V108', 17, '#98a6af');
+  for (const [x, y, w, h] of [[44, -128, 28, 30], [44, 98, 28, 30]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
+  p.e(58, 0, 16, 16, p.rad(53, -5, 21, 21, [0, '#eef2f4'], [1, '#59646c']));
+});
+/** A wheel bolt lying down: the hex head, the cone that sits in the rim, the thread. */
+export const wielboutLos = teken('wielbout-los', (p) => {
+  p.grond(120, 262, 110, 12, 0.35);
+  p.g('translate(120 200) rotate(-30)', () => {
+    const st = (a: number, b: number) => p.lin(0, a, 0, b, [0, '#ffffff'], [0.4, '#aab5bc'], [1, '#4b565e']);
+    p.p('M-22 -22H86L94 -14V14L86 22H-22Z', st(-22, 22));
+    for (let i = 0; i < 11; i++) p.l(`M${-12 + i * 9} 22L${-7 + i * 9} -22`, '#4b565e', 3).l(`M${-9 + i * 9} 21L${-4 + i * 9} -21`, '#ffffff', 1.4, { o: 0.8 });
+    p.p('M-46 -36L-20 -23V23L-46 36Z', st(-36, 36)).p('M-104 -34H-58L-46 -36V36L-58 34H-104L-112 22V-22Z', st(-36, 36)).p('M-112 -13H-46V13H-112Z', '#ffffff', { o: 0.35 }).l('M-111 -13H-46M-111 13H-46', '#4b565e', 2.4, { o: 0.7 });
   });
 });
 

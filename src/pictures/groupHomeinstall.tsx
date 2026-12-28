@@ -13,7 +13,6 @@ import kruipruimte from './homeinstall/kruipruimte';
 import cvketel from './homeinstall/cvketel';
 import radiator from './homeinstall/radiator';
 import waterdruk from './homeinstall/waterdruk';
-import ontluchten from './homeinstall/ontluchten';
 import thermostaat from './homeinstall/thermostaat';
 import gasleiding from './homeinstall/gasleiding';
 import zonnepaneel from './homeinstall/zonnepaneel';
@@ -40,7 +39,6 @@ export default {
   ...cvketel,
   ...radiator,
   ...waterdruk,
-  ...ontluchten,
   ...thermostaat,
   ...gasleiding,
   ...zonnepaneel,

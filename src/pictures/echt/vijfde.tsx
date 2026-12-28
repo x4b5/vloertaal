@@ -31,16 +31,17 @@ const ontbijttafel = teken('ontbijt', (p) => {
 export const ontbijt = () => <g><Zon x={24} y={22} r={11} />{ontbijttafel()}</g>;
 
 /** A brick wall with a plumb line from a nail at its top: the edge and the string run the same way. */
-const loodmuur = teken('loodmuur', (p) => {
+export const loodmuur = teken('loodmuur', (p) => {
   p.grond(190, 412, 160, 14);
   metselwerk(p, 36, 60, 190, 350, { sl: 76, sh: 29 });
   p.p('M226 60L262 48V396L226 410Z', p.lin(226, 0, 262, 0, [0, '#7d3826'], [1, '#4f1f12'])); for (let i = 1; i < 12; i++) p.l(`M226 ${60 + i * 29}L262 ${48 + i * 29}`, '#a5988a', 2.4);
   p.p('M36 60L74 48H262L226 60Z', '#cf8a6c').p(blok(196, 26, 106, 18, 3), p.lin(0, 26, 0, 44, [0, '#e4bd88'], [1, '#94622f'])).p('M196 44H302L290 50H206Z', '#6b4320', { o: 0.5 });
-  // The string from the slot in the wood, the brass bob with its point
+});
+/** The string from the slot in the wood, at (290, 30), the brass bob with its point. */
+export const schietlood = teken('schietlood', (p) => {
   p.l('M290 30V320', '#f2f5f6', 5).l('M290 30V320', '#c9372c', 2.6).e(290, 30, 5, 5, '#39434a').p(blok(283, 316, 14, 12, 3), '#8a5e10');
   p.p('M272 330Q290 322 308 330L306 366L290 404L274 366Z', p.lin(272, 0, 308, 0, [0, '#8a5e10'], [0.3, '#ffe49a'], [0.55, '#d9a22e'], [1, '#6e480a'])).l('M273 346H307M274 364H306', '#6e480a', 2.4);
 });
-export const rechtlijn = () => <g>{loodmuur()}<Tick x={98} y={52} r={14} /></g>;
 
 const CROWN = [[60, 34, 22], [38, 50, 18], [82, 50, 18], [60, 56, 22]] as const;
 /** The same tree in the four seasons. */

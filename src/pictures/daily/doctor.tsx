@@ -3,7 +3,7 @@ import { tafelblad, tafelvlak } from '../echt/aantafel';
 import { hartkaart } from '../echt/zesentwintigste';
 import { Zwangere } from '../leven/zwanger';
 import { pindaKlein } from '../echt/thuis';
-import { bloedbuis, stuwband, vlekje } from '../echt/achter';
+import { vlekje } from '../echt/achter';
 import { weegschaalVoor } from '../echt/zorgding';
 import { weegschaalAchter } from '../echt/zorgding';
 import { meetlat } from '../echt/zorgding';
@@ -17,7 +17,7 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Move } from '../kit';
+import { Ground, PAL, SKIN, Move } from '../kit';
 import { CareCross, Envelope, Hurt } from './parts';
 
 /** Red spots of a rash. */
@@ -145,16 +145,6 @@ export default {
       <Bust who="jada" x={38} y={116} scale={0.74} expr="pleased" bold
         wear={TUNIC}
         reach={[{ side: 'r', pose: 'press', x: 80, y: 84, scale: 0.56, elbow: [86, 104] }]} />
-    </g>
-  ),
-
-  // "bloed prikken": to take blood — a bare arm with a tight band, the needle in the elbow and the tube filling red.
-  'w.bloedprikken': () => (
-    <g strokeLinecap="round">
-      <Onderarm from={[-6, 74]} to={[84, 90]} skin={SKIN.amina} scale={0.86} />
-      {stuwband()}
-      {bloedbuis()}
-      <Hand pose="pinch" x={104} y={52} rotate={-68} scale={0.72} skin={SKIN.bram} sleeve={[PAL.white, PAL.paperShade]} arm={24} />
     </g>
   ),
 

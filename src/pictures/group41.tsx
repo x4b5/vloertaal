@@ -1,7 +1,6 @@
 import { Doet, HANGT } from './doet';
 import { bouwplan } from './echt/veertiende';
 import { houtschroef } from './echt/dertiende';
-import { rechtlijn } from './echt/vijfde';
 import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
@@ -63,9 +62,6 @@ export default {
     </g>
   ),
 
-  // "recht": straight, not crooked — a brick wall standing perfectly upright, a plumb line
-  // hanging exactly along it, and a tick.
-  'w.rechtlijn': rechtlijn,
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.

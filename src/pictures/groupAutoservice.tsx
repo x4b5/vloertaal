@@ -2,7 +2,6 @@
  * Word pictures of the second Garage unit "Banden, olie en remmen" (22 November 2026): four lessons (Banden wisselen, Olie verversen, Remmen en lampen, Uitlezen en de werkorder), one file per word in
  * ./autoservice. The lessons themselves are not in the course yet; the pictures wait for them.
  */
-import wielbout from './autoservice/wielbout';
 import bandenspanningsmeter from './autoservice/bandenspanningsmeter';
 import bandenprofiel from './autoservice/bandenprofiel';
 import velg from './autoservice/velg';
@@ -24,7 +23,6 @@ import autosleutel from './autoservice/autosleutel';
 import stoelhoes from './autoservice/stoelhoes';
 
 export default {
-  ...wielbout,
   ...bandenspanningsmeter,
   ...bandenprofiel,
   ...velg,
