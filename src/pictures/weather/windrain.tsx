@@ -160,6 +160,7 @@ export default {
       <Wolk x={6} y={4} w={104} h={26} fill={PAL.steel} shade={PAL.steelDark} depth={PAL.slate} />
       {/* The rain: out in the open on the left, and onto the roof */}
       <g stroke={PAL.sky} strokeWidth="3.2">
+        <Valt h={23} dx={-4} n={6} ms={3400} vak={[0, 32, 58, 70]}>
         {[14, 24, 34, 44].map((x, i) => (
           <g key={x}>
             <path d={`M${x + 4} ${i % 2 ? 38 : 44}l-2.4 11`} />
@@ -167,7 +168,10 @@ export default {
             <path d={`M${x - 4} ${i % 2 ? 84 : 90}l-2 9`} />
           </g>
         ))}
+        </Valt>
+        <Valt h={12} dx={-2.6} n={8} ms={3400} vak={[56, 30, 50, 14]}>
         <path d="M64 36l-1.6 7M80 34l-1.6 7M96 34l-1.4 6" />
+        </Valt>
       </g>
       <ellipse cx="28" cy="105" rx="20" ry="3.5" fill={PAL.sky} opacity=".35" />
       {/* The shelter: two posts and a lean-to roof */}
