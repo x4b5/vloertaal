@@ -51,17 +51,27 @@ export const Boord = ({ x, y, hoek, w, kleur }: { x: number; y: number; hoek: nu
 );
 
 /** A hand with the forearm it is on, for a close-up: the wrist at (`x`, `y`), the elbow at `el` (off the card). */
-export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, kleur = [PAL.paper, PAL.paperShade] }: { v: Greep; x: number; y: number; rotate: number; scale: number; spiegel?: boolean; onder?: ReactNode; el: Pt; skin: [string, string]; kleur?: [string, string] }) {
+export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, vrij, kleur = [PAL.paper, PAL.paperShade] }: { v: Greep; x: number; y: number; rotate: number; scale: number; spiegel?: boolean; onder?: ReactNode; vrij?: boolean; el: Pt; skin: [string, string]; kleur?: [string, string] }) {
   const [ex, ey] = draai([0, 7 * scale], rotate);
   const P: Pt = [x + ex, y + ey];
-  const h = Math.atan2(y - el[1], x - el[0]) / GRAAD;
+  // The cuff lies in line with the hand and the sleeve bends a little further on, so the hand never sits askew on its arm.
+  const as = draai([0, 1], rotate);
+  const J: Pt = vrij ? P : [P[0] + as[0] * 13 * scale, P[1] + as[1] * 13 * scale];
+  // A wrist bends only so far: an elbow that asks for more is turned back towards the line of the hand.
+  const wil = Math.atan2(J[1] - el[1], J[0] - el[0]) / GRAAD;
+  const knik = ((wil + 90 - rotate) % 360 + 540) % 360 - 180;
+  const h = vrij ? wil : wil - knik + Math.max(-32, Math.min(32, knik));
+  const ver = Math.hypot(J[0] - el[0], J[1] - el[1]);
+  el = [J[0] - Math.cos(h * GRAAD) * ver, J[1] - Math.sin(h * GRAAD) * ver];
   const n = draai([1, 0], h + 90);
-  const punt = (p: Pt, w: number) => `${r1(p[0] + n[0] * w * scale)} ${r1(p[1] + n[1] * w * scale)}`;
+  const m = vrij ? n : draai([1, 0], rotate);
+  const punt = (p: Pt, w: number, q: Pt = n) => `${r1(p[0] + q[0] * w * scale)} ${r1(p[1] + q[1] * w * scale)}`;
   return (
     <>
-      <path d={`M${punt(P, -10.6)}L${punt(el, -15)}L${punt(el, 15)}L${punt(P, 10.6)}Z`} fill={kleur[0]} />
+      <path d={`M${punt(P, -10.6, m)}L${punt(J, -11.2, m)}L${punt(J, 11.2, m)}L${punt(P, 10.6, m)}ZM${punt(J, -11.2)}L${punt(el, -15)}L${punt(el, 15)}L${punt(J, 11.2)}Z`} fill={kleur[0]} />
+      <circle cx={r1(J[0])} cy={r1(J[1])} r={r1(11.2 * scale)} fill={kleur[0]} />
       <HandEcht v={v} x={x} y={y} rotate={rotate} scale={scale} spiegel={spiegel} skin={skin} onder={onder} />
-      <Boord x={P[0]} y={P[1]} hoek={h + 90} w={10.8 * scale} kleur={kleur} />
+      <Boord x={P[0]} y={P[1]} hoek={vrij ? h + 90 : rotate} w={10.8 * scale} kleur={kleur} />
     </>
   );
 }
