@@ -89,7 +89,7 @@ export default {
             <g transform={zet(s[0] * (val - 22), s[1] * (val - 22) + val * 0.3)}>{striptangHuls()}</g>
             {stripHelft[0](zet(0, 0, op, [62.4, 51.4]))}
             {stripPen()}
-            <Vat v="mes" op={[59 + g[0], 53.5 + g[1]]} as={148} s={1} arm={[20, 60]} wie={JADA} />
+            <Vat v="kam" op={[55 + g[0], 61 + g[1]]} as={148} s={1.25} arm={[20, 60]} wie={JADA} />
           </g>
         );
       }} />
@@ -270,7 +270,7 @@ export default {
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
               <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="mes" op={[30, 65]} as={174} s={1.2} arm={[0, 60]} wie={AMINA} />
+              <Vat v="kam" op={[32, 72]} as={120} s={1.45} arm={[0, 60]} wie={AMINA} />
             </g>
           </g>
         </g>

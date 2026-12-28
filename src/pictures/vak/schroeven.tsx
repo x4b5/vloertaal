@@ -175,7 +175,7 @@ export default {
             <Hand pose="grip" x={113} y={88} rotate={-84} scale={0.84} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
             {sis > 0 && <g opacity={r1(sis * (t < 0.66 || t >= 1 ? 1 : 0.55) * 10) / 10} transform={`translate(${r1(t < 1 ? 0.8 * Math.sin(t * 70) : 0)} ${r1(44 - 44 * sis)}) scale(1 ${r1(sis * 100) / 100})`}>{luchtje()}</g>}
             <g transform={`translate(0 50.250) scale(1 ${r1((Math.abs(c) < 0.15 ? 0.15 : Math.abs(c)) * 100) / 100}) translate(0 -50.250)`}>{sleuteltje()}</g>
-            <Hand pose="pinch" x={141} y={52 - 1.6 * Math.sin(d * Math.PI)} rotate={-90 - 9 * Math.sin(d * Math.PI)} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+            <Hand pose="pinch" x={133} y={52 - 1.6 * Math.sin(d * Math.PI)} rotate={-90 - 9 * Math.sin(d * Math.PI)} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
           </g>
         </g>
       );

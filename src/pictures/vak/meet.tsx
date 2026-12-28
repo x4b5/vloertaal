@@ -191,7 +191,7 @@ export default {
           {steunen()}
           <g transform={`translate(${r1(-16 * (6 - h) / 6 + 16)} 0)`}>
             {keg()}
-            <Vat v="kam" op={[108, 113]} as={8} s={0.8} arm={[60, 10]} wie={HENK} />
+            <Vat v="kam" op={[112, 109]} as={188} s={0.8} arm={[60, 14]} wie={HENK} />
           </g>
           <g transform={zet(0, 0, h, [14, 86])}>
             {ligger()}
