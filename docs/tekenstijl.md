@@ -843,6 +843,9 @@ echte mensen. Die plaatjes staan in `src/pictures/mens/`.
 - Voor een hand die wrijft of trekt is alleen het ritme gemeten (`veeg`, `snij`, `zagen`, `trekken`): een rij getallen
   van 0 tot 1. Een ladder of leuning staat stil: `pak` van `Lijf` legt de handen erop.
 - Een opname is niet heilig: een voet staat op de grond, een hand blijft op de steel (`samen`), niets gaat door iets heen.
+- De handeling klopt ook technisch, zoals een vakman het doet (de eigenaar, 28 december 2026: "metselen moet dan ook
+  technisch kloppen"). Zoek de volgorde op voordat je tekent. Een sleutel draait de moer mee en gaat los voor een nieuwe
+  slag, een ladder staat onder 75 graden, een borstel gaat met de haren mee en is op de terugweg los.
 - De bronnen staan in THIRD_PARTY_NOTICES.md.
 
 ### Safety signs are the real ones (26 December 2026)

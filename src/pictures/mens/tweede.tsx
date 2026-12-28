@@ -30,31 +30,44 @@ const maat = (clip: number[], eind: number) => {
   };
 };
 const snij = maat(clips.snij, 0);
-const trek = maat(clips.sleutel, 1);
 const zaag = maat(clips.zagen, 0);
 const ruk = maat(clips.trekken, 1);
 /** How far a wiping hand is from where it ends. */
 const veeg = (t: number): Pt => tussen(clips.veeg, Math.min(1, t / 0.96)) as Pt;
 const schuif = (p: Pt) => `translate(${r1(p[0])} ${r1(p[1])})`;
 
-const sleutelaan = (sleutel: JSX.Element, [mx, my]: Pt, skin: [string, string], kleur: [string, string]) => (
-  <Film ms={3600} draw={(t) => {
-    const h = (trek(t) - 1) * 21;
+/** Smoothly from 0 to 1 while `t` goes from `a` to `b`. */
+const glij = (t: number, a: number, b: number) => {
+  const u = Math.min(1, Math.max(0, (t - a) / (b - a)));
+  return u * u * (3 - 2 * u);
+};
+/**
+ * A spanner that tightens a nut as it is really done: a sixth of a turn clockwise with the nut, then off the nut, back,
+ * on it again (a hexagon fits every sixth) and once more. An open jaw slides off (`los` 16), a ring is lifted off (0).
+ */
+const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [string, string], kleur: [string, string]) => (
+  <Film ms={4200} draw={(t) => {
+    const terug = glij(t, 0.46, 0.6);
+    const h = 60 * (glij(t, 0.04, 0.38) - terug + glij(t, 0.68, 1) - 1);
+    const af = glij(t, 0.39, 0.46) - glij(t, 0.6, 0.67);
     const m = omDing('sleutel', [mx + 34, my + 34], 45, 0.94);
     const p = draai([m.x - mx, m.y - my], h);
-    const w: Pt = [mx + p[0], my + p[1]];
+    const weg = draai([los * af, 0], 45 + h);
+    if (!los) weg[1] -= 7 * af;
+    const w: Pt = [mx + p[0] + weg[0], my + p[1] + weg[1]];
     return (
       <>
-        <g transform={`translate(${mx} ${my}) rotate(${r1(45 + h)})`}>{sleutel}</g>
-        <Onderarm v="sleutel" x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[m.x - 34, m.y + 50]} skin={skin} kleur={kleur} />
+        <g transform={`translate(${mx} ${my}) rotate(${r1(45 + (terug > 0 ? 60 * (glij(t, 0.68, 1) - 1) : h))})`}>{zeskant()}</g>
+        <g transform={`translate(${r1(mx + weg[0])} ${r1(my + weg[1])}) rotate(${r1(45 + h)})`}>{sleutel}</g>
+        <Onderarm v="sleutel" x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[w[0] - 34 - h * 0.8, 140]} skin={skin} kleur={kleur} />
       </>
     );
   }} />
 );
 
-/** The ladder of "klimmen": its near rail, the far one 14 to the right. */
-const rail = (y: number) => 41 + (104 - y) * 0.31;
-const RAIL = 107.2;
+/** The ladder of "klimmen", at 75 degrees as it must stand (4 up, 1 out): its near rail, the far one 14 to the right. */
+const rail = (y: number) => 43 + (104 - y) * 0.268;
+const RAIL = 105;
 
 export default {
   // "schillen": to peel — one hand holds the potato, the other pulls the peeler down along it, a ribbon of peel at the blade.
@@ -192,14 +205,13 @@ export default {
     </g>
   ),
 
-  // "repareren": to repair — a hand turns a big nut with a spanner, as somebody who tightened a bolt.
+  // "repareren": to repair — a hand turns a big nut tight with an open spanner.
   'w.repareren': () => (
     <g>
       <rect x="10" y="22" width="56" height="50" rx="8" fill={PAL.mist} />
       <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
-      <g transform="translate(38 46) rotate(45)">{zeskant()}</g>
-      {sleutelaan(steek(), [38, 46], SKIN.jada, [PAL.orange, PAL.orangeShade])}
       <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
+      {sleutelaan(steek(), 16, [38, 46], SKIN.jada, [PAL.orange, PAL.orangeShade])}
     </g>
   ),
 
@@ -210,9 +222,9 @@ export default {
       <rect x="10" y="22" width="68" height="72" rx="2" fill={PAL.blue} />
       <circle cx="20" cy="84" r="3" fill={PAL.blueShade} />
       <circle cx="68" cy="32" r="3" fill={PAL.blueShade} />
-      {sleutelaan(<>{zeskant()}{ring()}</>, [42, 52], SKIN.bram, [PAL.blueLight, PAL.blue])}
       <CurveArrow from={[16, 40]} to={[50, 22]} bend={14} color={PAL.sky} width={6} head={11} />
-      <Tick x={98} y={24} r={13} />
+      {sleutelaan(ring(), 0, [42, 52], SKIN.bram, [PAL.blueLight, PAL.blue])}
+      <Move kind="show"><Tick x={98} y={24} r={13} /></Move>
     </g>
   ),
 
@@ -223,9 +235,11 @@ export default {
       <Hond x={58} y={104} s={0.82} flip rustig />
       <Film ms={3600} draw={(t) => {
         const d = snij(t);
+        // On the way back to the neck the brush is off the coat; along the back it goes with the hairs
+        const op = Math.max(0, Math.min(1, (snij(Math.min(1, t + 0.02)) - d) * 9)) * 4 * (t < 0.9 ? 1 : 0);
         const m = omDing('mes', [84, 46.200], -11, 0.62);
         return (
-          <g transform={schuif([-d * 9, -d * (1 - d) * 10])}>
+          <g transform={schuif([-d * 9, -op])}>
             <path d="M47 55V61.6M51 55V62M55 55V62.2M59 55V62.2M63 55V62M67 55V61.6" stroke={PAL.steelDark} strokeWidth="1.6" />
             <rect x="43" y="45" width="28" height="11" rx="1.6" fill={PAL.sky} />
             <rect x="43" y="53" width="28" height="3" rx="1" fill={PAL.skyShade} />
@@ -296,11 +310,12 @@ export default {
   'w.klimmen': () => (
     <g>
       <Ground cx={64} cy={105} rx={40} ry={3.5} />
-      <rect x="86" y="10" width="23" height="96" rx="1.5" fill={PAL.mist} />
+      <rect x="83" y="10" width="26" height="96" rx="1.5" fill={PAL.mist} />
       <rect x="102" y="10" width="7" height="96" fill={PAL.paperShade} />
-      <path d="M86 30H109M86 54H109M86 78H109M98 10V30M95 54V78M98 78V106M102 30V54" stroke={PAL.line} strokeWidth="1.4" />
+      <path d="M83 30H109M83 54H109M83 78H109M98 10V30M95 54V78M98 78V106M102 30V54" stroke={PAL.line} strokeWidth="1.4" />
       <path d={`M${r1(rail(104) + 14)} 104L${r1(rail(8) + 14)} 8`} stroke={PAL.orangeShade} strokeWidth="5" strokeLinecap="round" />
       {[95, 83.6, 72.2, 60.8, 49.4, 38, 26.6, 15.2].map((y) => <path key={y} d={`M${r1(rail(y))} ${y}H${r1(rail(y) + 14)}`} stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />)}
+      <rect x="52" y="101" width="10" height="5" rx="1.2" fill={PAL.slate} />
       <Lijf clip={clips.klimmen} who="bram" x={42} y={45} s={0.86} traag={1.6} recht={4} hand="sleutel" expr="neutral"
         pak={([, y], i) => [rail(y - 9) + 14 * i, y - 9]}
         handRot={() => RAIL - inHand('sleutel')[2]} ver={() => RAIL - inHand('sleutel')[2]}
@@ -309,6 +324,7 @@ export default {
             <path d={`M${r1(rail(104))} 104L${r1(rail(8))} 8`} stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />
           </g>
         )} />
+      <rect x="38" y="101" width="10" height="5" rx="1.2" fill={PAL.slate} />
       <Arrow from={[13, 84]} to={[13, 36]} color={PAL.sky} width={6} head={11} />
     </g>
   ),
