@@ -119,8 +119,10 @@ async function ttsCut(voice, text, id, cutAt, cutFrom) {
       const { starts, ends } = silences(file);
       const near = ends.filter((t) => Math.abs(t - at) < 0.25).sort((a, b) => Math.abs(a - at) - Math.abs(b - at))[0];
       from = Math.max(0, (near ?? at) - 0.02);
-      stop = starts.find((t) => t > from + 0.12) ?? from + 0.6;
-      stop = Math.min(stop, from + 0.6);
+      // A longer word can hold a short silence itself (the "t" of "hoesten"): not before its last letter.
+      const said = alignment.character_end_times_seconds?.[text.length - 2] ?? 0;
+      const longest = Math.max(from + 0.6, said + 0.25);
+      stop = Math.min(starts.find((t) => t > Math.max(from + 0.12, said - 0.08)) ?? longest, longest);
     } else {
       // The first silence after the word, if it comes before that letter.
       const quiet = silences(file, at).starts.find((t) => t > 0.08);
