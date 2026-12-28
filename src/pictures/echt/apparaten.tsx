@@ -457,10 +457,10 @@ export const benzine = teken('benzine', (p) => {
 });
 
 /* The pipe cutter, seen along the pipe it goes round. */
-const buisAchter = teken('pijpsnijder-achter', (p) => {
+export const buisAchter = teken('pijpsnijder-achter', (p) => {
   p.p('M206 126L420 40C446 40 466 66 466 94C466 120 452 134 440 138L236 224Z', p.lin(300, 72, 336, 178, [0, '#b8622f'], [0.14, '#ffd9bf'], [0.3, '#d98a5a'], [0.6, '#a5502a'], [0.9, '#6b2c12'], [1, '#a5502a'])).l('M260 112L430 44', '#fff3ea', 4, { o: 0.7 });
 });
-const snijder = teken('pijpsnijder-lijf', (p) => {
+export const snijder = teken('pijpsnijder-lijf', (p) => {
   const c = '#c8332e';
   const lijf = 'M176 92C196 48 306 40 348 88C384 130 384 214 350 254L330 280H188C178 280 174 272 176 262L182 240C184 234 190 232 196 232H274C310 206 312 138 284 114C262 98 232 102 212 124C202 134 188 130 182 122C176 112 172 102 176 92Z';
   p.p(lijf, tint(c, -0.6), { t: 'translate(12 -7)' }).p(lijf, p.lin(180, 60, 370, 270, [0, tint(c, 0.4)], [0.35, c], [1, tint(c, -0.42)])).l('M184 94C206 58 300 52 338 94C366 126 368 196 346 236', '#ffc9c4', 5, { o: 0.65 }).p('M322 128C344 158 344 198 326 226C334 192 334 160 322 128Z', tint(c, -0.5), { o: 0.6 });
@@ -471,30 +471,18 @@ const snijder = teken('pijpsnijder-lijf', (p) => {
   p.p('M206 322C206 310 296 310 296 322V410C290 432 212 432 206 410Z', p.lin(206, 0, 296, 0, [0, tint(c, -0.2)], [0.22, tint(c, 0.5)], [0.45, c], [1, tint(c, -0.55)])).e(251, 320, 45, 9, tint(c, 0.35));
   for (const x of [218, 232, 246, 260, 274, 286]) p.l(`M${x} 336V414`, tint(c, -0.55), 4, { o: 0.7 });
 });
-const buisVoor = teken('pijpsnijder-voor', (p) => {
+export const buisVoor = teken('pijpsnijder-voor', (p) => {
   // The end of the pipe comes toward us, past the cutter
   p.p('M222 118C250 122 268 148 266 178C264 200 254 214 242 220L166 252C132 252 112 226 112 196C112 170 128 154 142 150Z', p.lin(170, 130, 206, 238, [0, '#c26d3f'], [0.14, '#ffe3cf'], [0.32, '#d98a5a'], [0.65, '#a5502a'], [1, '#6b2c12']));
   p.l('M222 118C250 122 268 148 266 178C264 200 254 214 242 220', '#4a1c0a', 4, { o: 0.75 });
   p.e(152, 200, 44, 52, p.lin(110, 150, 196, 252, [0, '#ffe3cf'], [0.5, '#d98a5a'], [1, '#a5502a'])).e(153, 200, 34, 42, p.lin(120, 0, 190, 0, [0, '#3a1206'], [0.7, '#8a4424'], [1, '#b8683e']));
 });
-const snijPijl = teken('pijpsnijder-pijl', (p) => {
-  const d = 'M392 58C436 122 440 214 402 276';
-  p.l(d, '#ffffff', 17, { o: 0.9 }).l(d, '#2f8fce', 11).p('M418 264L382 312L380 256Z', '#2f8fce', { stroke: '#ffffff', sw: 3 });
-});
-export const pijpsnijder = () => (
-  <g>
-    {buisAchter()}
-    {snijder()}
-    {buisVoor()}
-    <Move kind="turn" turn={-80} at={[62, 42]}>{snijPijl()}</Move>
-  </g>
-);
 
 /* The hand rivet gun, lying along x with its nose to the right. */
-const popOnder = teken('popnageltang-onder', (p) => {
+export const popOnder = teken('popnageltang-onder', (p) => {
   p.p('M276 236L300 262L196 326C186 330 176 318 182 308Z', staal(p, 230, 260, 250, 296, '#8d99a1')).p('M222 288C206 290 186 300 168 308L30 352C8 358 4 388 26 394C36 396 44 394 52 390L196 338C214 330 228 322 236 312Z', p.lin(110, 310, 130, 376, [0, '#e0504a'], [0.35, '#b72823'], [1, '#5e100d'])).l('M40 364L186 318', '#ffb3ae', 4, { o: 0.55 }).l('M70 352L78 376M96 344L104 368M122 336L130 360M148 326L156 350', '#5e100d', 5, { o: 0.6 });
 });
-const popBoven = teken('popnageltang-boven', (p) => {
+export const popBoven = teken('popnageltang-boven', (p) => {
   p.p('M150 206L262 190V246L150 252Z', staal(p, 0, 194, 0, 250, '#8d99a1')).p('M196 196C170 198 130 200 100 204L26 212C4 216 4 256 26 260L120 262C150 264 178 260 200 256C208 240 208 212 196 196Z', p.lin(0, 200, 0, 262, [0, '#ef6d67'], [0.35, '#c9302c'], [1, '#6b1411'])).l('M34 222C90 214 140 208 188 206', '#ffc9c4', 5, { o: 0.7 }).l('M62 236V256M86 234V256M110 234V258M134 234V258', '#6b1411', 5, { o: 0.6 });
   // Cast head, tapering to the nose, with its spare nose pieces and the pivot
   p.p('M244 192C250 178 266 172 284 172H372C388 172 396 180 402 192L420 204V256L402 268C396 282 386 288 372 288H286C262 288 246 276 242 258Z', p.lin(0, 172, 0, 288, [0, '#d5dce0'], [0.2, '#ffffff'], [0.42, '#a9b4bb'], [0.8, '#5f6b73'], [1, '#8a969e'])).l('M262 190H384', '#ffffff', 5, { o: 0.85 }).p('M300 200H378L388 210V226H300C292 226 288 204 300 200Z', '#59656d', { o: 0.35 });
@@ -504,12 +492,6 @@ const popBoven = teken('popnageltang-boven', (p) => {
   // Blind rivet: flange and sleeve, the head of the mandrel at its tip
   p.p('M460 194C470 196 474 214 474 230C474 246 470 262 460 264Z', staal(p, 0, 194, 0, 264, '#c3ccd1')).p('M472 210H524V248H472Z', staal(p, 0, 210, 0, 248, '#c3ccd1')).p('M524 208C536 212 540 220 540 229C540 238 536 246 524 250Z', staal(p, 0, 208, 0, 250, '#8a969e'));
 });
-export const popnageltang = () => (
-  <g>
-    <Move kind="turn" turn={-28} at={[70, 65]}>{popOnder()}</Move>
-    {popBoven()}
-  </g>
-);
 
 /* The air gun of the workshop, lying along x with its nozzle to the left. */
 export const blaaspistool = teken('persluchtpistool', (p) => {

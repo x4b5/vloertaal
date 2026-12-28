@@ -121,7 +121,7 @@ export const schaduw = () => (
 );
 
 /** A car wheel that faces the right, five nuts round its hub. */
-const autowiel = teken('wiel-met-moeren', (p) => {
+export const autowiel = teken('wiel-met-moeren', (p) => {
   p.grond(170, 418, 150, 14);
   p.p('M62 60C20 60 6 150 6 236S20 412 62 412H170V60Z', p.lin(6, 0, 170, 0, [0, '#0a0d0f'], [0.5, '#2f383e'], [1, '#14181b']));
   for (let i = 0; i < 13; i++) { const y = 74 + i * 26.5; const d = 34 * Math.sqrt(Math.max(0, 1 - ((y - 236) / 176) ** 2)); p.l(`M${64 - d} ${y}L${108 - d} ${y + 6}`, '#000000', 5, { o: 0.7 }); }
@@ -132,7 +132,7 @@ const autowiel = teken('wiel-met-moeren', (p) => {
   for (let i = 0; i < 5; i++) { const [x, y] = P(-0.25 + i * 1.2566 + 0.63, 42); p.e(x, y, 7.5, 11, '#39434a').p(`M${x - 5} ${y - 6}L${x + 1} ${y - 9}L${x + 6} ${y - 4}V${y + 5}L${x} ${y + 9}L${x - 5} ${y + 5}Z`, '#cfd9df'); }
 });
 /** The impact wrench: the socket at (0, 0), the body to the right, the grip down. */
-const slagsleutel = teken('slagsleutel', (p) => {
+export const slagsleutel = teken('slagsleutel', (p) => {
   p.p(blok(0, -14, 34, 28, 4), p.lin(0, -14, 0, 14, [0, '#eef2f4'], [0.4, '#8b98a1'], [1, '#39434a'])).p(blok(34, -9, 16, 18), '#aab5bc').e(1, 0, 5, 13, '#59646c');
   p.p('M50 -18L84 -30H100V32H84L50 18Z', p.lin(0, -30, 0, 32, [0, '#66747c'], [0.35, '#2b343a'], [1, '#0a0d0f'])).l('M62 -20V20M74 -25V25', '#77858f', 2, { o: 0.6 });
   p.p('M150 24L176 24C186 60 196 92 204 122H158C150 90 144 60 140 34Z', p.lin(146, 0, 200, 0, [0, '#4a555c'], [0.5, '#22292e'], [1, '#0a0d0f']));
@@ -140,17 +140,6 @@ const slagsleutel = teken('slagsleutel', (p) => {
   p.p('M136 36C128 50 130 62 140 72L148 68C142 58 142 50 148 38Z', '#c9372c');
   p.p(blok(140, 120, 92, 40, 7), p.lin(0, 120, 0, 160, [0, '#4a555c'], [1, '#0a0d0f'])).p(blok(140, 120, 92, 9, 3), '#c9372c');
 });
-export const slagmoersleutel = () => (
-  <g strokeLinejoin="round">
-    {autowiel()}
-    <Move kind="from" dx={22}>
-      <g transform="translate(49.4 49.6) scale(1)">
-        {slagsleutel()}
-        <Hand pose="fist" x={44} y={18.5} rotate={-78} scale={0.7} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
-      </g>
-    </Move>
-  </g>
-);
 
 /** What a knock did to the van: the panel pushed in, the paint scraped off, the headlamp broken. */
 const kras = teken('schade', (p) => {
@@ -167,25 +156,14 @@ const scherven = teken('scherven', (p) => {
 export const schade = (wagen: JSX.Element, teken: JSX.Element) => <g>{wagen}{kras()}{scherven()}{teken}</g>;
 
 /** The air screwdriver stands straight on its screw, a hand round the grip, the hose out of the top. */
-const plaatdeel = teken('plaatdeel', (p) => {
+export const plaatdeel = teken('plaatdeel', (p) => {
   p.grond(262, 424, 190, 14).p('M110 356H400L444 326H154Z', p.lin(110, 326, 444, 356, [0, '#eef2f4'], [1, '#aab5bc'])).p(blok(110, 356, 290, 56), p.lin(0, 356, 0, 412, [0, '#8b98a1'], [1, '#59646c'])).p('M400 356L444 326V380L400 412Z', '#4a555c');
   p.e(272, 341, 15, 6, '#14181b'); for (const x of [180, 364]) p.e(x, 341, 19, 7, '#77858f').e(x, 339, 18, 6.6, p.lin(x - 18, 0, x + 18, 0, [0, '#ffffff'], [1, '#8b98a1'])).l(`M${x - 8} 339H${x + 8}M${x} 336V342`, '#39434a', 3);
 });
-const schroefje = teken('schroefje', (p) => {
+export const schroefje = teken('schroefje', (p) => {
   p.p('M263 320H281V341Q272 346 263 341Z', p.lin(263, 0, 281, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#4a555c'])).l('M263 326L281 330M263 334L281 338', '#59646c', 2.4);
   p.p('M252 310Q272 304 292 310L282 322H262Z', p.lin(252, 0, 292, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c'])).e(272, 310, 20, 6, '#dfe6e9').e(272, 310, 7, 2.4, '#22292e');
 });
-export const schroefmachine = (tool: JSX.Element) => (
-  <g strokeLinejoin="round">
-    {plaatdeel()}
-    <Move kind="from" dy={-12}>{schroefje()}</Move>
-    <Move kind="from" dy={-12}>
-      <path d="M68 12C67 -2 78 2 84 -8" fill="none" stroke={PAL.greenShade} strokeWidth="5" /><path d="M67 12C66 -2 77 2 83 -8" fill="none" stroke={PAL.green} strokeWidth="2.6" />
-      <g transform="translate(68 41) rotate(90) scale(.76)">{tool}</g>
-      <Hand pose="fist" x={43} y={41} rotate={82} scale={0.66} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
-    </Move>
-  </g>
-);
 
 /** The same pipe twice: it leaks over the floor; then it has a clamp round it and the floor is dry. */
 const leiding = (p: Teken, x: number, heel: boolean) => p.g(`translate(${x} 0)`, () => {

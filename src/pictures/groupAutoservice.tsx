@@ -3,7 +3,6 @@
  * ./autoservice. The lessons themselves are not in the course yet; the pictures wait for them.
  */
 import wielbout from './autoservice/wielbout';
-import slagmoersleutel from './autoservice/slagmoersleutel';
 import bandenspanningsmeter from './autoservice/bandenspanningsmeter';
 import bandenprofiel from './autoservice/bandenprofiel';
 import velg from './autoservice/velg';
@@ -29,7 +28,6 @@ import stoelhoes from './autoservice/stoelhoes';
 
 export default {
   ...wielbout,
-  ...slagmoersleutel,
   ...bandenspanningsmeter,
   ...bandenprofiel,
   ...velg,
