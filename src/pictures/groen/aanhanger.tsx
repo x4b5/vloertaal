@@ -1,6 +1,6 @@
 import { Rol } from '../echt/bouw';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from '../kit';
+import { Ground, PAL, Shine, r1 } from '../kit';
 import { Kruin } from '../echt/groen';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
@@ -18,7 +18,7 @@ export default {
     return (
       <g strokeLinejoin="round">
         <Ground cx={60} cy={104} rx={52} ry={4} />
-        <Move kind="slow" dx={44} once>
+        <g>
         {/* The drawbar, the coupling and the small jockey wheel */}
         <path d="M24 82L6 90" stroke={PAL.slate} strokeWidth="5" strokeLinecap="round" />
         <circle cx="8" cy="89" r="4.4" fill={PAL.slateDark} />
@@ -42,7 +42,7 @@ export default {
         <circle cx="60" cy="92" r="4.4" fill={PAL.steel} />
         {/* Four wheel nuts, so you see the wheel roll */}
         <g transform="translate(60 92)"><Rol>{[0, 90, 180, 270].map((h) => <circle key={h} cy="-7" r="1.3" transform={`rotate(${h})`} fill={PAL.steel} />)}</Rol></g>
-        </Move>
+        </g>
       </g>
     );
   },

@@ -49,6 +49,7 @@ const frame = (id: string, lak: readonly [string, string, string]) =>
     buis(p, 'M322 184L298 178', 11, ZWART);
   });
 export const fietsRood = frame('fiets-zij-rood', ['#7a1610', '#cf3527', '#ff9a86']);
+export const fietsGroen = frame('fiets-zij-groen', ['#14502b', '#2f9152', '#a8e0bd']);
 export const fietsBlauw = frame('fiets-zij-blauw', ['#123f68', '#2f7fc0', '#a9d6f5']);
 /** The near crank with its pedal, on the axle at (56, 87.5): on its own, so that it can go round. */
 export const crank = teken('fiets-crank', (p) => buis(p, `M${T} 350L244 366`, 9, STAAL));

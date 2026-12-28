@@ -1,4 +1,3 @@
-import { Move } from '../kit';
 import { Uitsnede } from './gezicht';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { Rol } from './bouw';
@@ -87,7 +86,7 @@ const trekkerArt = teken('trekker', (p) => {
 });
 
 /** The tractor drives in, its wheels rolling. */
-export const trekker = () => <Move kind="from" dx={-34} dy={-7} once>{trekkerArt()}</Move>;
+export const trekker = () => <g>{trekkerArt()}</g>;
 
 /** The wheel loader: the bucket on the ground in front, the arms to it, four huge tyres. */
 const shovelArt = teken('shovel', (p) => {
@@ -127,9 +126,9 @@ const shovelArt = teken('shovel', (p) => {
   band(p, r, 330, 0, s, 50, '#d79c12', 16);
 });
 export const shovel = () => (
-  <Move kind="from" dx={-40} dy={-8} once>
+  <g>
     {shovelArt()}
-  </Move>
+  </g>
 );
 
 /** The tow truck: a heavy yellow truck with an amber light bar, the crane boom behind the cab going up to the back. */
