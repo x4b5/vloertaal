@@ -187,27 +187,15 @@
 /* ---- Larger drawings where there is room (Xavier, 28 December 2026) ----
    FitScreen.ts sets --grow (0 to 1) on .player: the most that still leaves everything on one screen.
    Each drawing: its size of styles.css plus a part of --grow. */
-/* (Never wider than about half the card: a moving picture goes outside its square, up to the card's edge.) */
 .player[data-grow] .intro-card svg.emoji-xl {
   width: var(--card-pic); height: auto; aspect-ratio: 1;
 }
-.player[data-grow] .intro-card { --card-pic: min(calc(140px + 220px * var(--grow)), 45vw); }
-/* On a phone the word card's drawing gets the empty room around it and a little of Bram's. */
-@media (max-width: 759px) {
-  .player[data-grow] .intro-card { --card-gap: 9px; gap: 9px; padding-bottom: 14px; }
-  .player[data-grow] .intro-card:has(> .intro-time-btn):not(.intro-word-only) { padding-top: 54px; }
-  .player[data-grow] .intro-card:not(.intro-word-only) + .intro-say > .intro-bram { width: 76px; height: 89px; }
-  .player[data-grow] .exercise:has(> .intro-card) > .prompt { margin-bottom: 6px; }
-  .player[data-grow]:has(.intro-card) .player-foot { margin-top: 10px; }
-}
+.player[data-grow] .intro-card { --card-pic: min(calc(140px + 220px * var(--grow)), var(--pic-max, 45vw)); }
 .player[data-grow] .tip-page-read .tip-pic svg { width: min(calc(120px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
 .player[data-grow] .saying-card svg.saying-picture { width: min(calc(116px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
 .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 28px * var(--grow)); height: auto; aspect-ratio: 1; }
 .player[data-grow] .choices-pics svg.pic-emoji { width: min(calc(104px + 100px * var(--grow)), 88%); height: auto; }
 .player[data-grow] .rule-stage-char .ch { height: calc(112px + 60px * var(--grow)); }
-@media (max-width: 380px) { .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(48px + 24px * var(--grow)); } }
-/* "Nog eens" stands in the wrong option: its text needs the width there. */
-@media (max-width: 759px) { .player[data-grow] .choices-rows .choice:has(> .stamp) .choice-pic:not(.hear-pick-pic) { width: 48px; } }
 
 /* A tablet, a laptop, a desktop: the colleagues too, and the pictures in the answers much larger. */
 @media (min-width: 760px) {
@@ -243,3 +231,51 @@
   .player[data-grow] .tip-page-read .tip-pic svg { width: calc(170px + 130px * var(--grow)); height: auto; }
   .player[data-fit] .tip-page-read .tip-body { clear: none; }
 }
+
+/* ---- A phone: less empty room, so more drawing (Xavier, 28 December 2026: "ook minder padding") ---- */
+@media (max-width: 759px) {
+  .player .player-body { padding-inline: 10px; }
+  .player .player-foot { padding-inline: 10px; }
+  .player .ex-ghost { inset-inline: 10px; }
+  .player.player .exercise > .intro-word-only { padding-top: 24px; }
+  .player.player .intro-card > svg.emoji-xl { align-self: center; }
+  .player.player .intro-card > .intro-again { align-self: flex-end; margin-inline: 0; }
+  .player[data-grow] .intro-card { --card-gap: 8px; gap: 8px; --card-pic: min(calc(100px + 200px * var(--grow)), var(--pic-max, 45vw)); }
+  .player[data-grow] .intro-card:not(.intro-word-only) + .intro-say > .intro-bram { width: 72px; height: 84px; }
+  .player[data-grow]:has(.intro-card) .player-foot { margin-top: 8px; }
+  /* Less room between the blocks too ("En margin?"). */
+  .player[data-grow] .player-body { padding-top: 6px; }
+  .player[data-grow] .exercise > .prompt:not(.sr-only) { margin: 0 0 6px; }
+  .player[data-grow] .exercise > .speaker:not(.speaker-build) { margin-bottom: 8px; }
+  /* The answers: less room around a larger picture. */
+  .player[data-grow] .choices-rows .choice:has(> .choice-pic) { gap: 10px; padding: 4px 10px; }
+  .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 52px * var(--grow)); }
+  .player[data-grow] .choices-pics { gap: 8px; }
+  .player[data-grow] .choices-pics .choice { padding: 6px; }
+  .player[data-grow] .choices-pics svg.pic-emoji { width: min(calc(100px + 70px * var(--grow)), 100%); }
+  .player[data-grow] .tip-page-read .tip-pic { margin: 0; }
+  .player[data-grow] .tip-page-read .tip-pic svg { width: min(calc(120px + 180px * var(--grow)), 76vw); }
+  .player[data-grow] .tip-say-page .tip-char .ch { height: calc(60px + 18px * var(--grow)); width: auto; }
+  .player[data-grow] .chat-char { font-size: calc(84px + 26px * var(--grow)); }
+  .player[data-grow] .chat-me .chat-char { font-size: calc(56px + 24px * var(--grow)); }
+  .player[data-grow] .build-steps .speaker-char { font-size: calc(60px + 32px * var(--grow)); }
+}
+@media (min-width: 360px) and (max-width: 759px) {
+  /* The word card. "Meer tijd" stands beside the question, above the card, instead of on a row of its
+     own in it: the drawing gets that row. (A narrower phone has no room for both on one line.) */
+  .player .exercise:has(> .intro-card > .intro-time-btn) { position: relative; }
+  .player .exercise:has(> .intro-card > .intro-time-btn):not(:has(> .prompt:not(.sr-only), > .prompt-say)) { padding-top: 50px; }
+  .player .exercise:has(> .intro-card > .intro-time-btn) > :is(.prompt:not(.sr-only), .prompt-say) {
+    display: flex; align-items: center; min-height: 44px; margin: 0 0 6px; padding-inline-end: calc(var(--time-w, 160px) + 8px);
+  }
+  .player .exercise:has(> .intro-card > .intro-time-btn) > .prompt-say > .prompt { margin: 0; }
+  .player .intro-card { position: static; }
+  .player .intro-card > .icon-btn.intro-time-btn { top: 0; inset-inline-end: 0; max-width: 72%; padding: 2px 8px; gap: 6px; white-space: nowrap; }
+  .player.player .exercise > .intro-card:not(.intro-word-only) { padding: max(10px, calc(var(--pic-up, 0) * var(--card-pic, 112px))) 12px 12px; }
+}
+@media (max-width: 380px) { .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(48px + 40px * var(--grow)); } }
+@media (min-width: 381px) and (max-width: 759px) {
+  .player[data-grow] .speaker-word:not(.len-m, .len-l) .speaker-char { font-size: calc(84px + 24px * var(--grow)); }
+}
+/* "Nog eens" stands in the wrong option: its text needs the width there. */
+@media (max-width: 759px) { .player[data-grow] .choices-rows .choice:has(> .stamp) .choice-pic:not(.hear-pick-pic) { width: 48px; } }
