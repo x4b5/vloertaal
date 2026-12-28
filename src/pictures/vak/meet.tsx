@@ -210,7 +210,7 @@ export default {
     const P: Pt = [64, 85];
     return (
       <Film ms={4600} draw={(t) => {
-        const [th, op, lift] = langs(t, [0, 0, 1, 12], [0.1, 0, 1, 0], [0.16, 0, 0, 0], [0.36, 58, 0, 0], [0.4, 56, 0.7, 0], [0.5, 0, 0.8, 0], [0.56, 0, 0, 0], [0.8, 64, 0, 0], [0.86, 54, 0, 10], [1, 36, 0, 14]);
+        const [th, op, lift] = langs(t, [0, 0, 0.6, 12], [0.1, 0, 0.6, 0], [0.16, 0, 0, 0], [0.36, 58, 0, 0], [0.4, 56, 0.5, 0], [0.5, 0, 0.6, 0], [0.56, 0, 0, 0], [0.8, 64, 0, 0], [0.86, 54, 0, 10], [1, 36, 0, 14]);
         const om = (q: Pt, h: number): Pt => { const [a, b] = draai([q[0] - P[0], q[1] - P[1]], h); return [P[0] + a, P[1] + b]; };
         const G = om([H[0], H[1] - 1], th);
         const pivot = om([H[0], H[1] - 1 - 27], th);
@@ -228,15 +228,17 @@ export default {
             <ellipse cx={H[0]} cy={H[1] + 0.4} rx="2.4" ry="1" fill="#3a210c" />
             <g transform={zet(0, -lift)}>
               <g transform={`translate(${r1(pivot[0])} ${r1(pivot[1])}) rotate(${r1(192 + th)}) scale(.72) translate(-60 -44)`}>
-                <g transform={zet(0, 0, -op * 13, [60, 44])}>{nijpL()}</g>
+                <g transform={zet(0, 0, op * 13, [60, 44])}>{nijpL()}</g>
               </g>
-              <path d={`M${punt.map(r1).join(' ')}Q${buig.map(r1).join(' ')} ${kop.map(r1).join(' ')}`} fill="none" stroke="#7d8a92" strokeWidth="3" /><path d={`M${punt.map(r1).join(' ')}Q${buig.map(r1).join(' ')} ${kop.map(r1).join(' ')}`} fill="none" stroke="#dfe5e8" strokeWidth="1.2" />
-              <ellipse cx={r1(kop[0])} cy={r1(kop[1])} rx="5" ry="1.8" fill="#b9c5cb" stroke="#59656d" strokeWidth=".7" transform={`rotate(${r1(vast || t >= 0.56 ? th : t < 0.16 ? 0 : 24)} ${r1(kop[0])} ${r1(kop[1])})`} />
+              <g transform={zet(0, t < 0.16 ? lift : 0)}>
+                <path d={`M${punt.map(r1).join(' ')}Q${buig.map(r1).join(' ')} ${kop.map(r1).join(' ')}`} fill="none" stroke="#7d8a92" strokeWidth="3" /><path d={`M${punt.map(r1).join(' ')}Q${buig.map(r1).join(' ')} ${kop.map(r1).join(' ')}`} fill="none" stroke="#dfe5e8" strokeWidth="1.2" />
+                <ellipse cx={r1(kop[0])} cy={r1(kop[1])} rx="5" ry="1.8" fill="#b9c5cb" stroke="#59656d" strokeWidth=".7" transform={`rotate(${r1(vast || t >= 0.56 ? th : t < 0.16 ? 0 : 24)} ${r1(kop[0])} ${r1(kop[1])})`} />
+              </g>
               <g transform={`translate(${r1(pivot[0])} ${r1(pivot[1])}) rotate(${r1(192 + th)}) scale(.72) translate(-60 -44)`}>
-                <g transform={zet(0, 0, op * 13, [60, 44])}>{nijpR()}</g>
+                <g transform={zet(0, 0, -op * 13, [60, 44])}>{nijpR()}</g>
                 {nijpAs()}
               </g>
-              <Vat v="fles" op={hand} as={-90 + th} s={0.86} arm={[60, 10 - th * 0.3]} wie={BRAM} />
+              <Vat op={hand} as={-90 + th} s={0.96} arm={[60, 10 - th * 0.3]} wie={BRAM} />
             </g>
           </g>
         );
