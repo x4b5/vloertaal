@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "ኣብ ሓድሽ ቦታ ክጅምር ተሓቲቱ: እወ፡ ብዛዕባ ሰዓት ሕቶ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "ስራሕ ከም ዝውዳእ ተነጊሩ: ሕራይ፡ ካልእ ስራሕ ድማ ምሕታት።", // nieuw, nalezen // nagelezen AI 15 dec
     'c.deductions.a.why': "ብዛዕባ ቁርጸት ተነጊሩ: ይፍቀድ ድዩ ምሕታት፡ ምርግጋጽ ድማ።", // nieuw, nalezen // nagelezen AI 15 dec
+    'c.breaking.a.why': "እንታይ ከም ዘጋጠመ ይሕተት: እንታይ ከም ዝወደቐን ከም ዝተሰብረን ብቕንዕና ምዝራብ።", // nieuw, nalezen
     'c.agencyhome.a.why': "ቀልጢፉ ክወጽእ ተነጊሩ: እዚ ሓጺር እዩ፡ ቅድም ድማ ምኽሪ ምድላይ።", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "መደብ ስራሕ ከም ዝተቐየረ ተነጊሩ: ሕራይ፡ ኣየናይ መዓልቲ ድማ።", // nieuw, nalezen // nagelezen AI 28 nov

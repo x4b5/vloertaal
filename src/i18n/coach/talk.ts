@@ -296,6 +296,7 @@ export const talkNl: Readonly<Record<string, string>> = {
   'c.hirer.a.why': 'De vraag is of je ergens nieuw wilt beginnen: ja, en een vraag over de tijd.',
   'c.phases.a.why': 'Je hoort dat de opdracht stopt: oké, en je vraagt om ander werk.',
   'c.deductions.a.why': 'Je hoort over een inhouding: je vraagt of dat mag, en zoekt het uit.',
+  'c.breaking.a.why': 'De vraag is wat er is gebeurd: je zegt eerlijk wat er viel, en dat het kapot is.',
   'c.agencyhome.a.why': 'Je moet snel uit de woning: dat is kort, en eerst vraag je advies.',
   'c.size.a.why': 'De vraag is hoe groot de vloer is: de berekening, en de uitkomst.',
   'c.vancheck.a.why': 'De vraag is of de bus in orde is: nee, en wat er kapot is.',

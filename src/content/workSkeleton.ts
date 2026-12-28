@@ -88,6 +88,7 @@ export const workSkeleton: SkeletonUnit[] = [
       { id: "l.hirer", title: "The agency and the hirer" },
       { id: "l.phases", title: "Your contract and the phases" },
       { id: "l.deductions", title: "Pay and deductions" },
+      { id: "l.breaking", title: "You break something" },
       { id: "l.agencyhome", title: "Housing and help" },
       { id: "l.vog", title: "Your past: the VOG" },
   ] },

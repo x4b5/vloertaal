@@ -4338,6 +4338,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Nimic: iei autobuzul în fiecare zi.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Nu mai iei autobuzul și mergi pe jos.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Din salariul minim se pot reține doar chiria și asigurarea de sănătate, și doar cu acordul tău scris. Sindicatul sau Juridisch Loket te pot ajuta.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Strici ceva", // nieuw, nalezen
+    'w.latenvallen': "a scăpa din mână (ceva îți cade din mâini)", // nieuw, nalezen
+    'w.metopzet': "intenționat (ai vrut s-o faci)", // nieuw, nalezen
+    'w.kapotmaken': "a strica, a sparge", // nieuw, nalezen
+    'w.aansprakelijk': "răspunzător (trebuie să plătești dauna)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "asigurarea de răspundere civilă (plătește dacă strici ceva al altcuiva în timpul liber)", // nieuw, nalezen
+    'w.verstandig': "înțelept (o idee bună)", // nieuw, nalezen
+    's.breaking.1': "Am stricat ceva din greșeală.", // nieuw, nalezen
+    's.breaking.2': "Vreau să anunț dauna imediat.", // nieuw, nalezen
+    's.breaking.3': "Cine plătește dauna?", // nieuw, nalezen
+    'c.breaking.q': "Ce s-a întâmplat?", // nieuw, nalezen
+    'c.breaking.a': "Scanerul a căzut. E stricat.", // nieuw, nalezen
+    'c.breaking': "Ceva stricat: cine plătește?", // nieuw, nalezen
+    'c.breaking.b': "Ai stricat ceva la lucru din greșeală? Anunță imediat. De obicei dauna o plătește angajatorul, nu tu. Poate fi altfel dacă ai făcut-o intenționat sau dacă știai că e foarte periculos. Ai stricat ceva al altcuiva în timpul liber? Atunci de multe ori trebuie să plătești tu. Pentru asta există asigurarea de răspundere civilă (aansprakelijkheidsverzekering). Nu e obligatorie, dar e o idee bună. Angajatorul vrea să-ți ia bani din salariu pentru daună? Nu semna imediat. Cere întâi ajutor, de exemplu la Juridisch Loket. Informații generale. Pentru situația ta: întreabă sindicatul, Juridisch Loket sau FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Trebuie să plătesc eu dauna asta?", // nieuw, nalezen
+    'c.breaking.s': "Scapi un scaner din mână la lucru. E stricat. Ce faci?", // nieuw, nalezen
+    'c.breaking.o1': "Îl anunți imediat pe supervizor.", // nieuw, nalezen
+    'c.breaking.o2': "Pui scanerul la loc și nu spui nimic.", // nieuw, nalezen
+    'c.breaking.o3': "Spui că a făcut-o un coleg.", // nieuw, nalezen
+    'c.breaking.w': "Oricui i se poate întâmpla. Anunță imediat: de obicei dauna o plătește angajatorul, nu tu.", // nieuw, nalezen
     'l.agencyhome': "Locuința și ajutorul", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "locuința (un loc unde stai, aranjat de agenție)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "colegul de casă (o persoană care locuiește în aceeași casă)", // nieuw, nalezen // nagelezen AI 28 nov

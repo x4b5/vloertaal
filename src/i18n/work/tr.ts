@@ -4338,6 +4338,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Hiçbir şey: her gün otobüse biniyorsun.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Otobüse binmeyi bırakır ve yürürsün.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Asgari ücretten sadece kira ve sağlık sigortası kesilebilir, ve sadece yazılı onayınla. Sendika ya da Juridisch Loket sana yardım edebilir.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Bir şey kırıyorsun", // nieuw, nalezen
+    'w.latenvallen': "elinden düşürmek", // nieuw, nalezen
+    'w.metopzet': "bilerek (bunu yapmak istedin)", // nieuw, nalezen
+    'w.kapotmaken': "kırmak, bozmak", // nieuw, nalezen
+    'w.aansprakelijk': "sorumlu (zararı ödemen gerekir)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "sorumluluk sigortası (boş zamanında başkasının bir eşyasını bozarsan öder)", // nieuw, nalezen
+    'w.verstandig': "akıllıca (iyi bir fikir)", // nieuw, nalezen
+    's.breaking.1': "Yanlışlıkla bir şey kırdım.", // nieuw, nalezen
+    's.breaking.2': "Hasarı hemen bildirmek istiyorum.", // nieuw, nalezen
+    's.breaking.3': "Hasarı kim ödüyor?", // nieuw, nalezen
+    'c.breaking.q': "Ne oldu?", // nieuw, nalezen
+    'c.breaking.a': "Barkod okuyucu düştü. Bozuldu.", // nieuw, nalezen
+    'c.breaking': "Bir şey kırıldı: kim öder?", // nieuw, nalezen
+    'c.breaking.b': "İşte yanlışlıkla bir şey mi kırdın? Hemen bildir. Hasarı genellikle sen değil, işverenin öder. Bunu bilerek yaptıysan ya da çok tehlikeli olduğunu biliyorsan durum farklı olabilir. Boş zamanında başkasının bir eşyasını mı bozdun? O zaman çoğu zaman kendin ödemen gerekir. Sorumluluk sigortası (aansprakelijkheidsverzekering) bunun içindir. Zorunlu değildir ama akıllıcadır. İşverenin hasar için maaşından para mı kesmek istiyor? Hemen imzalama. Önce yardım iste, örneğin Juridisch Loket’ten. Genel bilgi. Kendi durumun için sendikaya, Juridisch Loket’e veya FairWork’e sor.", // nieuw, nalezen
+    'c.breaking.p': "Bu hasarı kendim mi ödemeliyim?", // nieuw, nalezen
+    'c.breaking.s': "İşte bir barkod okuyucuyu düşürüyorsun. Bozuldu. Ne yaparsın?", // nieuw, nalezen
+    'c.breaking.o1': "Bunu hemen amirine bildirirsin.", // nieuw, nalezen
+    'c.breaking.o2': "Barkod okuyucuyu yerine koyar ve hiçbir şey söylemezsin.", // nieuw, nalezen
+    'c.breaking.o3': "Bunu iş arkadaşının yaptığını söylersin.", // nieuw, nalezen
+    'c.breaking.w': "Herkesin başına bir kaza gelebilir. Hemen bildir: hasarı genellikle sen değil, işverenin öder.", // nieuw, nalezen
     'l.agencyhome': "Konut ve yardım", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "konut (ajansın ayarladığı, yaşanacak bir yer)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "ev arkadaşı (aynı evde yaşayan kişi)", // nieuw, nalezen // nagelezen AI 28 nov

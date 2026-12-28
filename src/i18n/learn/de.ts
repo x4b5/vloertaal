@@ -288,6 +288,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Gefragt, ob du woanders neu anfängst: ja, und eine Frage nach der Uhrzeit.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Gesagt, dass der Einsatz endet: okay, und du fragst nach anderer Arbeit.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Von einem Abzug gehört: Du fragst, ob er erlaubt ist, und prüfst es.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Gefragt, was passiert ist: Du sagst ehrlich, was heruntergefallen ist und dass es kaputt ist.", // nieuw, nalezen
     'c.agencyhome.a.why': "Gesagt, bald auszuziehen: Das ist kurz, und du holst dir zuerst Rat.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Gesagt, dass sich der Dienstplan geändert hat: okay, und welcher Tag.", // nieuw, nalezen // nagelezen AI 28 nov

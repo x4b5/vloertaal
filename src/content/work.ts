@@ -3399,6 +3399,29 @@ const uitzendUnit = unit('uitzend', 'Temp agency work', 'Werken via een uitzendb
     ],
     [['We houden de kosten van de bus in op je loon.', 'We take the cost of the bus off your pay.'], ['Mag dat? Dat vraag ik eerst na.', 'Is that allowed? I will check that first.']],
   ),
+  // "You break something" (l.breaking, 28 December 2026, the owner's request): who pays for damage at
+  // work, and what liability insurance is for in your own time. Right after l.deductions, which is full
+  // (pay, costs and health insurance). Already words of other lessons, used here in a sentence or the
+  // chat only: "de schade" (l.vancheck), "per ongeluk" and "gebeurd" (l.happened), "kapot", "melden",
+  // "de scanner" and "gevallen". Belgium: other rules (Arbeidsovereenkomstenwet art. 18), so NL-only.
+  lesson(
+    'breaking',
+    'You break something',
+    [
+      ['latenvallen', 'laten vallen', 'to drop (something falls out of your hands)', '🫳'],
+      ['metopzet', 'met opzet', 'on purpose (you wanted to do it)', '😈', false],
+      ['kapotmaken', 'kapotmaken', 'to break (make something broken)', '🔨', false],
+      ['aansprakelijk', 'aansprakelijk', 'liable (you must pay for the damage)', '⚖️', false],
+      ['aansprakelijkheidsverzekering', 'de aansprakelijkheidsverzekering', 'the liability insurance (it pays if you break something of someone else in your free time)', '☂️', 'hook'],
+      ['verstandig', 'verstandig', 'sensible (a good idea)', '💡', false],
+    ],
+    [
+      ['Ik heb per ongeluk iets kapotgemaakt.', 'I have broken something by accident.'],
+      ['Ik wil de schade meteen melden.', 'I want to report the damage straight away.'],
+      ['Wie betaalt de schade?', 'Who pays for the damage?'],
+    ],
+    [['Wat is er gebeurd?', 'What has happened?'], ['De scanner is gevallen. Hij is kapot.', 'The scanner fell. It is broken.']],
+  ),
   lesson(
     'agencyhome',
     'Housing and help',

@@ -228,6 +228,7 @@ const reasons: Record<string, string> = {
   'c.hirer.a': 'Asked to start somewhere new: yes, and a question about the time.',
   'c.phases.a': 'Told the job stops: okay, and you ask for other work.',
   'c.deductions.a': 'Told about a deduction: you ask if it is allowed, and check.',
+  'c.breaking.a': 'Asked what happened: you say what fell, and that it is broken.',
   'c.agencyhome.a': 'Told to leave soon: that is short, and you get advice first.',
   'c.size.a': 'Asked how big the floor is: the sum, and the answer.',
   'c.vancheck.a': 'Asked if the van is fine: no, and what is broken.',

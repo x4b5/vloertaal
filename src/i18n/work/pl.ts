@@ -4339,6 +4339,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Nic: przecież codziennie jeździsz busem.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Przestajesz jeździć busem i chodzisz pieszo.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Z płacy minimalnej można potrącić tylko czynsz i ubezpieczenie zdrowotne, i tylko za twoją pisemną zgodą. Związek zawodowy albo Juridisch Loket może ci pomóc.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Coś się zepsuło przez ciebie", // nieuw, nalezen
+    'w.latenvallen': "upuścić (coś wypada ci z rąk)", // nieuw, nalezen
+    'w.metopzet': "specjalnie, celowo (chcesz to zrobić)", // nieuw, nalezen
+    'w.kapotmaken': "zepsuć, rozbić", // nieuw, nalezen
+    'w.aansprakelijk': "odpowiedzialny (musi zapłacić za szkodę)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "ubezpieczenie od odpowiedzialności cywilnej (OC: płaci, gdy w wolnym czasie zepsujesz cudzą rzecz)", // nieuw, nalezen
+    'w.verstandig': "rozsądny (to dobry pomysł)", // nieuw, nalezen
+    's.breaking.1': { m: "Niechcący coś zepsułem.", f: "Niechcący coś zepsułam.", x: "Niechcący coś mi się zepsuło." }, // nieuw, nalezen
+    's.breaking.2': "Chcę od razu zgłosić szkodę.", // nieuw, nalezen
+    's.breaking.3': "Kto płaci za szkodę?", // nieuw, nalezen
+    'c.breaking.q': "Co się stało?", // nieuw, nalezen
+    'c.breaking.a': "Skaner spadł. Jest zepsuty.", // nieuw, nalezen
+    'c.breaking': "Coś zepsute: kto płaci?", // nieuw, nalezen
+    'c.breaking.b': "W pracy niechcący coś się przez ciebie zepsuło? Zgłoś to od razu. Zwykle za szkodę płaci pracodawca, nie ty. Może być inaczej, jeśli to było specjalnie albo jeśli było ci wiadomo, że to bardzo niebezpieczne. W wolnym czasie zepsuła się przez ciebie cudza rzecz? Wtedy często musisz zapłacić z własnej kieszeni. Do tego służy ubezpieczenie OC (aansprakelijkheidsverzekering). Nie jest obowiązkowe, ale jest rozsądne. Pracodawca chce potrącić ci pieniądze z wypłaty za szkodę? Nie podpisuj od razu. Najpierw poproś o pomoc, na przykład w Juridisch Loket. To ogólne informacje. W twojej sytuacji zapytaj związek zawodowy, Juridisch Loket albo FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Czy muszę zapłacić za tę szkodę z własnej kieszeni?", // nieuw, nalezen
+    'c.breaking.s': "W pracy upuszczasz skaner. Jest zepsuty. Co robisz?", // nieuw, nalezen
+    'c.breaking.o1': "Od razu zgłaszasz to przełożonemu.", // nieuw, nalezen
+    'c.breaking.o2': "Odkładasz skaner i nic nie mówisz.", // nieuw, nalezen
+    'c.breaking.o3': "Mówisz, że to zrobił ktoś z zespołu.", // nieuw, nalezen
+    'c.breaking.w': "Każdemu może się to zdarzyć. Zgłoś to od razu: zwykle za szkodę płaci pracodawca, nie ty.", // nieuw, nalezen
     'l.agencyhome': "Mieszkanie i pomoc", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "zakwaterowanie (mieszkanie załatwione przez agencję)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "współlokator (osoba, która mieszka w tym samym domu)", // nieuw, nalezen // nagelezen AI 28 nov

@@ -151,6 +151,8 @@ export const tipIcons: Readonly<Record<string, string>> = {
   '😷': 'w.stofmasker',
   '🧣': 'w.blusdeken',
   '📁': 'w.vog',
+  // "Something broken: who pays?" (c.breaking): the umbrella over the broken television, not the one of health insurance.
+  '🌂': 'w.aansprakelijkheidsverzekering',
   // "Werken op hoogte" (l.height, 5 December 2026): the climber of "klimmen".
   '🧗': 'w.klimmen',
   // "Wat is er gebeurd?" (4 December 2026): the broken glass of l.happened.

@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "طلب البدء في مكان جديد: نعم، وسؤال عن الوقت.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "خبر توقّف العمل: حسناً، وطلب عمل آخر.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "خبر عن خصم: السؤال هل هو مسموح، والتحقّق.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "السؤال عمّا حدث: الجواب بصدق عمّا وقع، وأنه مكسور.", // nieuw, nalezen
     'c.agencyhome.a.why': "طلب المغادرة قريباً: هذا قصير، وطلب النصيحة أولاً.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "خبر تغيّر الجدول: حسناً، وأي يوم.", // nieuw, nalezen // nagelezen AI 28 nov

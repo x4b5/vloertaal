@@ -284,6 +284,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Waxaa la weydiiyay inaad meel cusub ka bilowdo: haa, iyo su'aal ku saabsan waqtiga.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Waxaa la sheegay in shaqadu joogsanayso: hagaag, oo shaqo kale ayaad weydiinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Waxaa lagu sheegay jarid: waxaad weydiinaysaa in la oggol yahay, oo waad hubinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Waxaa la weydiinayaa waxa dhacay: si daacad ah ayaad u sheegaysaa waxa dhacay iyo inuu jabay.", // nieuw, nalezen
     'c.agencyhome.a.why': "Waxaa la yiri dhowaan ka bax: taasi waa gaaban tahay, oo marka hore talo ayaad weydiinaysaa.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Waxaa la sheegay in jadwalku isbeddelay: hagaag, iyo maalintee.", // nieuw, nalezen // nagelezen AI 28 nov

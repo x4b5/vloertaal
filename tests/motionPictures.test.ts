@@ -77,7 +77,7 @@ const MOTION_ROUND4 = [
   'w.dichtdoen', 'w.drukken', 'w.draaien', 'w.stoppen', 'w.duwen', 'w.trekken', 'w.vullen', 'w.leegmaken', 'w.schoonmaken', 'w.bijvullen',
   'w.hallo', 'w.goedemorgen', 'w.totmorgen', 'w.werk', 'w.afdrogen', 'w.passen', 'w.lassen', 'w.stucspaan', 'w.rei', 'w.sponsspaan',
   'w.handzaag', 'w.kapzaag', 'w.houtbeitel', 'w.handschaaf', 'w.timmermanshamer', 'w.houtenhamer', 'w.helpen', 'w.plamuurmes', 'w.stoffertje', 'w.schuren',
-  'w.afplakken', 'w.ijzerzaag', 'w.vertalen', 'w.opschrijven', 'w.latenzien', 'w.ondertiteling', 'w.appen', 'w.handenwassen', 'w.stoffen', 'w.luchten',
+  'w.afplakken', 'w.ijzerzaag', 'w.vertalen', 'w.opschrijven', 'w.latenzien', 'w.latenvallen', 'w.ondertiteling', 'w.appen', 'w.handenwassen', 'w.stoffen', 'w.luchten',
   'w.spoelen', 'w.stilstaan', 'w.lampje', 'w.komen', 'w.aankijken', 'w.ademhalen', 'w.opnemen', 'w.knippen', 'w.regen', 'w.meten',
   'w.struikelen', 'w.vinden', 'w.opstaan', 'w.gaanzitten', 'w.bevestigen', 'w.vastzetten', 'w.lijmen', 'w.opbouwen', 'w.lichtwerk', 'w.welkomterug',
   'w.diagnosecomputer', 'w.koppeling', 'w.spreken', 'w.luisteren', 'w.begroeten', 'w.vraagstellen', 'w.tekenen', 'w.uitleggen', 'w.leren',

@@ -179,6 +179,7 @@ export const TAAL_BE_INVENTORY: Record<string, BeUnitInventory> = {
     'l.hirer': L('C', 'C', 'het uitzendbureau → het interimkantoor; de inlener → de gebruiker; de intercedent → de consulent; ziekmelden en veiligheid volgens het Belgische recht'),
     'l.phases': L('C', 'C', 'geen fasen A, B en C en geen uitzendbeding in België: interimcontracten (ook dagcontracten) volgens de Uitzendarbeidswet en PC 322'),
     'l.deductions': L('C', 'C', 'de loonstrook → de loonbrief; de Nederlandse regel over inhoudingen op het minimumloon geldt niet; Belgische regels over inhoudingen (Loonbeschermingswet)'),
+    'l.breaking': L('C', 'C', 'schade op het werk: Arbeidsovereenkomstenwet art. 18 (bedrog, zware schuld, lichte schuld die vaak voorkomt) in plaats van het Nederlandse recht; de familiale verzekering in plaats van de aansprakelijkheidsverzekering'),
     'l.agencyhome': L('C', 'C', 'Wet goed verhuurderschap, Juridisch Loket, FairWork en de Nederlandse Arbeidsinspectie → Vlaamse huurregels, justitiehuis, Payoke, Toezicht op de Sociale Wetten'),
     // The VOG (23 November 2026): Belgium has no VOG, no Justis, no personenregister and no beveiligerspas.
     'l.vog': L('C', 'C', 'de VOG en Justis → het uittreksel uit het strafregister (model 1, model 2 voor werk met kinderen), aan te vragen bij de gemeente of online; het personenregister kinderopvang bestaat niet; de beveiligerspas → de identificatiekaart (FOD Binnenlandse Zaken); DigiD → itsme'),
