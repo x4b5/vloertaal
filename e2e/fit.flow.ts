@@ -21,6 +21,15 @@ for (const [width, height] of [[393, 646], [375, 553], [1366, 650], [1440, 800]]
       await expect
         .poll(() => page.evaluate(() => document.documentElement.scrollHeight - window.innerHeight), { message: `step ${await lessonPlace(page)}`, timeout: 3000 })
         .toBeLessThanOrEqual(1);
+      // Four text sizes on a wide screen (src/tekst.css); the stamp's own letters are a drawing.
+      if (width >= 760) {
+        const other = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('.player *')]
+          .filter((el) => !el.closest('svg, .stamp-word, .sr-only') && el.checkVisibility()
+            && [...el.childNodes].some((n) => n.nodeType === Node.TEXT_NODE && /[\p{L}\d]/u.test(n.textContent ?? '')))
+          .filter((el) => ![16, 20, 22, 32].includes(parseFloat(getComputedStyle(el).fontSize)))
+          .map((el) => `${getComputedStyle(el).fontSize} ${el.className}: ${el.textContent}`));
+        expect(other, `step ${await lessonPlace(page)}`).toEqual([]);
+      }
       await lessonStep(page);
     }
     expect(await lessonPlace(page)).toBeGreaterThanOrEqual(9);

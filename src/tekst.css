@@ -1,0 +1,46 @@
+/* The text sizes of a lesson (Xavier, 28 December 2026: too many different sizes, on the desktop most
+   of all). The steps of docs/rustiger.md, for every exercise: the Dutch you learn, the question, the
+   answers and meanings, and the small lines. A desktop has exactly four sizes: 32, 22, 20 and 16 px.
+   A phone keeps its words and sentences (they follow the width); only what is small there has one
+   size too. In rem, so "Tekstgrootte" scales them all.
+   Imported by src/components/FitScreen.ts before src/fit.css, whose steps (a screen that does not fit)
+   still go before these: the same weight or more, and later. */
+
+/* ---- Small lines: names, labels, "Zeg het hardop" ---- */
+.player.player :is(
+  .lesson-name, .lesson-nl, .lesson-report-label, .run-label-text,
+  .intro-time-text, .intro-time-nl, .say-aloud-nl, .tip-badge-main, .tip-badge-nl,
+  .tag-nl, .tag-count, .tag-help:not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
+  .build-earlier, .build-earlier-nl, .info-more-summary, .say-privacy, .skip-sound,
+  .play-gain, .choice-gloss-nl, .match-made, .feedback-title, .klank-speed-now
+) { font-size: var(--fs-small); }
+.player.player .tip-say-label .bi-en:not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: var(--fs-small); }
+.player.player .say-aloud .bi-help { --help-size: var(--fs-small); }
+
+/* ---- Answers, meanings, buttons and what is said in the help language ---- */
+.player.player :is(
+  .situation-text, .situation-nl, .chat-hint, .build-gloss,
+  .tile, .btn-go, .pair-nl, .situation-show, .say-reveal, .record-self-mic, .feedback-help:not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs'])
+) { font-size: var(--fs-answer); }
+.player.player :is(.chat-hint, .btn-go .btn-label) .bi-en:not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: var(--fs-answer); }
+/* (A meaning in an answer and the "why" of the feedback stay 17 px on a phone: src/styles.css, G4 r4.) */
+.player.player .tip-phrase .bi { font-size: var(--fs-small); }
+
+/* "Komt later terug" under the ring was under 11 px: a little wider, so it stays on two lines. */
+.player.player .choices .stamp.stamp-wrong .stamp-sub:not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']) { font-size: 0.8125rem; }
+.player.player .choices:not(.choices-pics) .stamp.stamp-wrong .stamp-sub { max-width: 92px; }
+.player.player .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { padding-inline-end: 108px; }
+
+/* ---- A tablet, a laptop, a desktop: four sizes ---- */
+@media (min-width: 760px) {
+  .player { --fs-word: 2rem; --fs-answer: 1.25rem; }
+  .player.player :is(.intro-nl, .speaker-nl) { font-size: var(--fs-word); }
+  .player.player :is(.prompt, .tip-title, .chat-line, .tip-phrase-nl, .build-front-line, .pair-main, .run-label-n) { font-size: var(--fs-question); }
+  .player.player :is(.intro-meaning, .tip-body, .tip-phrase .bi, .choice-num) { font-size: var(--fs-answer); }
+  .player.player :is(.choice-gloss:not(.choice-gloss-nl) > .bi-en, .chat-hint .bi-en, .feedback-pair > .bi-help, .feedback-pair > .pair-gloss, .feedback-why > .bi-help):not([lang='ti'], [lang='ar'], [lang='fa'], [lang='prs']),
+  .player.player .situation .choices-rows .bi, .player.player :is(.say-aloud-instead, .say-off, .say-work-meaning) { font-size: var(--fs-answer); }
+  /* Room for the line at the small size, beside the ring's row. */
+  .player.player .choices:not(.choices-pics) .stamp.stamp-wrong .stamp-sub { max-width: 170px; font-size: var(--fs-small); }
+  .player.player .choices-pics .stamp.stamp-wrong .stamp-sub { max-width: 120px; font-size: var(--fs-small); }
+  .player.player .choices:not(.choices-pics) .choice:has(> .stamp-wrong) { padding-inline-end: 184px; }
+}
