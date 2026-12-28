@@ -62,7 +62,7 @@ const snoeiLos = teken('snoei-los', (p) => p.g(ST, () => {
   greep(p, 'M12 30C2 62 -18 90 -34 130C-46 162 -46 200 -48 232C-50 254 -84 252 -84 230C-86 186 -82 140 -64 98C-50 66 -44 44 -40 18C-34 4 16 14 12 30Z', -86, 10, '#d5392d'); p.l('M-32 26C-38 58 -58 92 -68 128C-76 162 -74 198 -72 232', '#ffd3ca', 5, { o: 0.75 }).l('M4 40C-8 70 -26 98 -40 132C-48 160 -50 196 -52 228', '#12181c', 6, { o: 0.45 });
 }));
 const snoeiAs = teken('snoei-as', (p) => naald(p, 252, 196, 18));
-export const snoeischaar = () => <g>{snoeiVast()}<Film ms={3000} draw={(t) => <g transform={`rotate(${r1(-28 * (1 - zacht(t, 0.12, 0.3) + zacht(t, 0.42, 0.62) - zacht(t, 0.72, 0.9)))} 63 49)`}>{snoeiLos()}</g>} />{snoeiAs()}<Onderarm v="knijp" {...omDing('knijp', [40, 86], 128, 1.25)} scale={1.25} el={[-60, 40]} {...AMINA} /></g>;
+export const snoeischaar = () => <g>{snoeiVast()}<Film ms={3000} draw={(t) => <g transform={`rotate(${r1(-28 * (1 - zacht(t, 0.12, 0.3) + zacht(t, 0.42, 0.62) - zacht(t, 0.72, 0.9)))} 63 49)`}>{snoeiLos()}</g>} />{snoeiAs()}<Onderarm v="kam" {...omDing('kam', [47, 87], 220, 1.8)} scale={1.8} el={[-60, 20]} {...AMINA} /></g>;
 
 /** The cross-head screwdriver, lying: a grip with soft black ribs, the chrome shaft, the ground tip. */
 export const schroevendraaier = teken('schroevendraaier', (p) => {

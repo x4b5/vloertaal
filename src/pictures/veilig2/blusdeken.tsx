@@ -1,6 +1,7 @@
 import { blusKoker, blusLap } from '../echt/veilig';
 import type { JSX } from 'react';
-import { Hand, Move, SKIN } from '../kit';
+import { Move } from '../kit';
+import { AMINA, Vat } from '../vak/delen';
 
 export default {
   // "de blusdeken": the fire blanket — a red pouch on the wall with a white flame mark, and two hands
@@ -12,8 +13,8 @@ export default {
       <Move kind="from" dy={-30} once>
         {blusLap()}
         {/* A fist round each tape */}
-        <Hand pose="fist" x={41} y={112} rotate={-4} scale={0.62} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={70} />
-        <Hand pose="fist" mirror x={95} y={111} rotate={4} scale={0.62} skin={SKIN.amina} sleeve={['#357646', '#2a5e38']} arm={70} />
+        <Vat v="kam" op={[41, 106]} as={90} s={0.62} arm={[4, 60]} wie={AMINA} />
+        <g transform="translate(136 0) scale(-1 1)"><Vat v="kam" op={[41, 106]} as={90} s={0.62} arm={[4, 60]} wie={AMINA} /></g>
       </Move>
       {blusKoker()}
     </g>

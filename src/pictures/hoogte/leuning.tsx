@@ -14,7 +14,7 @@ export default {
         {leuning()}
         {/* The hand over the top rail as the one who holds on sees it: knuckles on top, the thumb under the rail
             (grip `stuur`, 28 December 2026: the flat hand looked stuck on), the forearm coming up from the bottom right */}
-        <Vat v="stuur" op={[46, 33]} as={3} s={1.3} arm={[48, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.blue, PAL.blueShade] }} />
+        <Vat v="kam" op={[46, 33]} as={165} s={1.3} arm={[48, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.blue, PAL.blueShade] }} />
       </g>
     );
   },
