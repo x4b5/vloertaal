@@ -24,7 +24,7 @@ export default {
         <Film ms={3200} draw={(t) => {
           // Short strokes to and fro over the itch, with a rest in between
           const s = (zacht(t, 0.06, 0.12) - zacht(t, 0.4, 0.46) + zacht(t, 0.54, 0.6) - zacht(t, 0.92, 1)) * Math.sin(t * Math.PI * 18);
-          return <g transform={`translate(${r1(4.500 * s)} ${r1(-1.500 * s)}) rotate(${r1(-3 * s)} 66 10)`}><KrabHand x={56} y={82} s={0.78} rotate={16} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} /></g>;
+          return <g transform={`translate(${r1(9 * s)} ${r1(-2.4 * s)}) rotate(${r1(-5 * s)} 66 10)`}><KrabHand x={56} y={82} s={0.78} rotate={16} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} /></g>;
         }} />
         <Motion x={32} y={70} dir={200} spread={30} n={2} len={8} gap={6} color={PAL.line} width={3} />
         <Motion x={80} y={62} dir={-20} spread={30} n={2} len={8} gap={6} color={PAL.line} width={3} />

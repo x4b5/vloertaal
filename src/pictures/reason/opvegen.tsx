@@ -13,9 +13,9 @@ export default {
       {blik()}
       <Strijkt n={3} ms={3000} dx={24} op={[2, -7]}>
         {handveger()}
-        <Hand pose="grip" x={106} y={75} rotate={166} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={170} />
+        <Hand pose="grip" x={106} y={75} rotate={204} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={170} />
       </Strijkt>
-      <Hand pose="grip" mirror x={14} y={51} rotate={214} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={170} />
+      <Hand pose="grip" mirror x={14} y={51} rotate={172} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={170} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
