@@ -270,7 +270,7 @@ function Hakt() {
           </g>
           <g transform={zet(0, diep, k * 34, [112, 20])}>
             <g transform="translate(42.6 38.6) rotate(-90) scale(.48)">{houtenhamer()}</g>
-            <Vat op={[90, 8.6]} as={0} s={0.8} arm={[60, 30]} wie={AMINA} />
+            <Vat v="hamer" op={[90, 8.6]} as={0} s={0.8} arm={[60, 30]} wie={AMINA} />
           </g>
         </g>
       );
@@ -293,7 +293,7 @@ function Spijkert({ hand }: { hand?: boolean }) {
           <g transform="translate(40 87)">{nagel(uit)}</g>
           <g transform={zet(40, 86 - uit, k * 46 + weg, [84, 0])}>
             <g transform="scale(.8) translate(-23.5 -86.5) rotate(-142 60 60)">{hamerZelf()}</g>
-            <Vat op={[63, -21]} as={0} s={0.86} arm={[60, 44]} wie={hand ? HENK : BRAM} />
+            <Vat v="hamer" op={[63, -21]} as={0} s={0.86} arm={[60, 44]} wie={hand ? HENK : BRAM} />
           </g>
         </g>
       );
