@@ -1,3 +1,4 @@
+import { spackmes } from './echt/tweeendertigste';
 import { Strijkt } from './film';
 import { pleistermuur, rei } from './echt/plaatsen';
 import './handwerk';
@@ -6,7 +7,7 @@ import { spaanMetSpecie } from './echt/ambacht';
 import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 55 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -43,8 +44,6 @@ const DY = -0.8;
 
 const pts = (p: [number, number][]) => p.map(([a, b]) => `${a},${b}`).join(' ');
 
-/** The filling knife's blade: very wide at the top edge, a little narrower at the neck. */
-const BLADE = 'M17 18H103Q106.5 18 105.8 21.5L100.5 46Q99.6 50 95.5 50H24.5Q20.4 50 19.5 46L14.2 21.5Q13.5 18 17 18Z';
 
 /** Fresh plaster on the trowel: a warm off-white. */
 const PLASTER = '#e8dccb';
@@ -93,26 +92,7 @@ export default {
   // on the dark round handle under its middle.
   'w.oplegspaan': spaanMetSpecie,
 
-  'w.spackmes': () => (
-    <g strokeLinejoin="round">
-      {/* The blade: its depth edge, then the steel with its shade on the right */}
-      <path d={BLADE} fill={PAL.slate} transform="translate(0 3)" />
-      <Shade color={PAL.slate} opacity={0.3} at={[114, 34, 22, 30]}>
-        <path d={BLADE} fill={PAL.steel} />
-      </Shade>
-      <Shine d="M22 23.5H58" width={3} opacity={0.7} />
-      {/* The neck with two rivets */}
-      <path d="M48.5 50H71.5L67.5 64H52.5Z" fill={PAL.slate} />
-      <circle cx="55.5" cy="56" r="2.3" fill={PAL.steel} />
-      <circle cx="64.5" cy="56" r="2.3" fill={PAL.steel} />
-      {/* The handle, its hanging hole near the end */}
-      <Shade color={PAL.orangeShade} opacity={1} at={[77, 84, 9, 30]}>
-        <path d="M52 61H68Q71.5 61 71 65L69.5 97Q69 106 60 106Q51 106 50.5 97L49 65Q48.5 61 52 61Z" fill={PAL.orange} />
-      </Shade>
-      <ellipse cx="60" cy="96" rx="3.2" ry="3.8" fill={PAL.slate} />
-      <Shine d="M54.5 68V84" width={3} opacity={0.6} />
-    </g>
-  ),
+  'w.spackmes': () => spackmes(),
 
   // "de rei": the straightedge — two hands pull a long aluminium bar up a freshly plastered wall: below and
   // behind the bar the plaster is smooth, above it still rough with lumps; an arrow: it goes up.

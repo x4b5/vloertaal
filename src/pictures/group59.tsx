@@ -1,10 +1,11 @@
+import { lagenmaatlat } from './echt/tweeendertigste';
 import { metseltouw } from './echt/vierde';
 
 import { klosmuur, profielmuur } from './echt/slotronde';
 import { kopSteen, strekSteen } from './echt/maten';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Ground, PAL, Shine, r1, type Pt } from './kit';
+import { PAL } from './kit';
 
 /**
  * Word pictures, group 59 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -31,42 +32,6 @@ import { Ground, PAL, Shine, r1, type Pt } from './kit';
  * towards us.
  */
 
-type Proj = (x: number, y: number, z: number) => Pt;
-
-/** The slanted view: x to the right, y up, z back into the picture (drawn up and to the right). */
-const view = (ox: number, oy: number, kx = 0.55, ky = 0.45): Proj => (x, y, z) => [r1(ox + x + z * kx), r1(oy - y - z * ky)];
-
-/** A flat face through the points `p`. */
-const poly = (p: Pt[], fill: string, opacity?: number) => (
-  <path d={`M${p.map(([x, y]) => `${x} ${y}`).join('L')}Z`} fill={fill} opacity={opacity} />
-);
-
-/** A box from (x0, y0, z0) to (x1, y1, z1) in the slanted view: its front, right side and top. */
-function Cube({ P, x0, x1, y0, y1, z0, z1, front, side, top }: {
-  P: Proj; x0: number; x1: number; y0: number; y1: number; z0: number; z1: number; front: string; side: string; top: string;
-}) {
-  return (
-    <g>
-      {poly([P(x1, y0, z0), P(x1, y0, z1), P(x1, y1, z1), P(x1, y1, z0)], side)}
-      {poly([P(x0, y1, z0), P(x1, y1, z0), P(x1, y1, z1), P(x0, y1, z1)], top)}
-      {poly([P(x0, y0, z0), P(x1, y0, z0), P(x1, y1, z0), P(x0, y1, z0)], front)}
-    </g>
-  );
-}
-
-const CLAY = { front: PAL.clay, side: PAL.clayShade, top: PAL.clayLight };
-
-/** The mortar joints on the front of a wall from x0 to x1, courses of 12 high, half-brick bond. */
-function joints(P: Proj, x0: number, x1: number, rows: number) {
-  const d: string[] = [];
-  for (let r = 0; r < rows; r += 1) {
-    const y = r * 12;
-    if (r > 0) d.push(`M${P(x0, y, 0).join(' ')}L${P(x1, y, 0).join(' ')}`);
-    for (let jx = x1 - (r % 2 ? 12 : 24); jx > x0 + 3; jx -= 24) d.push(`M${P(jx, y, 0).join(' ')}L${P(jx, y + 12, 0).join(' ')}`);
-  }
-  return d.join('');
-}
-
 export default {
   // "het metseltouw": the brick line — an orange string pulled tight between the two higher ends of a
   // half-built wall, a wooden block at each end; the next brick is laid along it.
@@ -83,27 +48,7 @@ export default {
   // against the front of a brick wall, its dark marks exactly level with the wall's bed joints, one
   // mark for every course; a hole at its foot. "Het profiel" is a steel post at the end of a low
   // wall; this lath stands in front of a wall as tall as itself. Before, a lath without a wall.
-  'w.lagenmaatlat': () => {
-    const P = view(12, 104);
-    const rows = 7;
-    const [lx0, lx1] = [52, 66];
-    const marks = Array.from({ length: rows - 1 }, (_, i) => {
-      const y = (i + 1) * 12;
-      return `M${P(lx0, y, -4).join(' ')}L${P(lx1, y, -4).join(' ')}`;
-    }).join('');
-    return (
-      <g>
-        <Ground cx={58} cy={105} rx={52} ry={4} />
-        <Cube P={P} x0={0} x1={84} y0={0} y1={rows * 12} z0={0} z1={14} {...CLAY} />
-        <path d={joints(P, 0, 84, rows)} fill="none" stroke={PAL.clayShade} strokeWidth="1.6" strokeLinecap="round" />
-        {/* The lath, just in front of the wall's face */}
-        <Cube P={P} x0={lx0} x1={lx1} y0={0} y1={rows * 12 + 4} z0={-8} z1={-4} front={PAL.wood} side={PAL.woodShade} top={PAL.card} />
-        <path d={marks} stroke={PAL.brown} strokeWidth="2.6" />
-        <circle cx={P((lx0 + lx1) / 2, 5, -8)[0]} cy={P((lx0 + lx1) / 2, 5, -8)[1]} r={2} fill={PAL.brown} />
-        <Shine d={`M${P(lx0 + 3, rows * 12, -8).join(' ')}L${P(lx0 + 3, rows * 12 - 9, -8).join(' ')}`} color={PAL.card} width={2.4} opacity={1} />
-      </g>
-    );
-  },
+  'w.lagenmaatlat': () => lagenmaatlat(),
 
   // "het profiel": the corner profile — one tall blue post (a strong colour, so it stands out from the
   // wall) at the end of a low brick wall, a mark on the post at every joint of the wall, and the orange

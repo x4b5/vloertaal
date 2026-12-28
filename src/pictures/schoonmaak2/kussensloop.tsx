@@ -1,12 +1,8 @@
-import { sloop } from '../echt/bijdingen';
+import { kussensloop } from '../echt/drieendertigste';
 import type { JSX } from 'react';
 
 export default {
-  // "de kussensloop": the pillowcase — a white pillowcase with a blue band at its open end; the light-blue
-  // pillow sticks out of the opening on the right (half in).
-  'w.kussensloop': () => (
-    <g strokeLinejoin="round">
-      {sloop()}
-    </g>
-  ),
+  // "de kussensloop": the pillowcase — a light-blue striped case, its white mouth open at the right, the plump
+  // white pillow half in it.
+  'w.kussensloop': () => kussensloop(),
 } as Record<string, () => JSX.Element>;
