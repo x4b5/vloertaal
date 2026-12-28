@@ -112,7 +112,7 @@ export default {
           {kuipVoor()}
           <g transform={zet(0, y)}>
             {mixerHuis()}
-            {([1, -1] as const).map((k) => <Vat key={k} v={k > 0 ? 'sleutel' : 'mes'} op={[60 + k * 30, 7.5]} as={k > 0 ? 115 : 64} s={0.86} arm={[k * -16, -80]} wie={HENK} />)}
+            {[0, 1].map((k) => <g key={k} transform={k ? "translate(120 0) scale(-1 1)" : undefined}><Vat v="kam" op={[90, 7.5]} as={0} s={0.86} arm={[10, -80]} wie={HENK} /></g>)}
           </g>
         </g>
       );
