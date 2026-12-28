@@ -1,3 +1,4 @@
+import { JADA, Vat } from '../vak/delen';
 import { Strijkt } from '../film';
 import { borstel } from '../echt/werkplaats';
 import type { JSX } from 'react';
@@ -10,6 +11,7 @@ export default {
     <g>
       <Strijkt dx={-24} n={4} ms={3000} zaag>
         {borstel()}
+        <Vat op={[92, 24]} as={-46} s={0.62} arm={[36, 44]} wie={JADA} />
       </Strijkt>
     </g>
   ),

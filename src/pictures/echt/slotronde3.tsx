@@ -1,3 +1,4 @@
+import { AMINA, Vat } from '../vak/delen';
 import { Film } from '../film';
 import { r1 } from '../kit';
 import { blok, teken } from './teken';
@@ -46,7 +47,7 @@ const wcvoor = teken('wcvoor', (p) => {
   p.p('M140 262C146 288 302 288 308 262L290 408C286 428 162 428 158 408Z', p.lin(140, 0, 308, 0, [0, '#dfe5e8'], [0.25, '#ffffff'], [0.6, '#eef1f3'], [1, '#98a5ad'])).l('M140 262C146 288 302 288 308 262', '#ffffff', 7).l('M141 268C152 294 296 294 307 268', '#aab5bc', 2.6).l('M166 306L174 392', '#ffffff', 8).l('M158 404C170 420 278 420 290 404', '#aab5bc', 3);
 });
 /** The brush goes up and down in its holder. */
-export const wcborstel = () => <>{wcbeker()}<Film ms={3400} draw={(t) => { const op = 4 - 4 * Math.cos(t * Math.PI * 6); return <g transform={`translate(${r1(op * 0.38)} ${r1(-op * 0.92)}) rotate(${r1(3 * Math.sin(t * Math.PI * 6))} 56 58)`}>{wcsteel()}</g>; }} />{wcvoor()}</>;
+export const wcborstel = () => <>{wcbeker()}<Film ms={3400} draw={(t) => { const op = 4 - 4 * Math.cos(t * Math.PI * 6); return <g transform={`translate(${r1(op * 0.38)} ${r1(-op * 0.92)}) rotate(${r1(3 * Math.sin(t * Math.PI * 6))} 56 58)`}>{wcsteel()}<Vat op={[74, 18]} as={-66} s={0.6} arm={[40, 10]} wie={AMINA} /></g>; }} />{wcvoor()}</>;
 
 /** A green bottle broken on the floor: the neck with its sharp edge, curved shards, splinters. */
 export const flesscherven = teken('flesscherven', (p) => {

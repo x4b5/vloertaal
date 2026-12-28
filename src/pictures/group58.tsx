@@ -1,3 +1,4 @@
+import { AMINA, Vat } from './vak/delen';
 import { Strijkt } from './film';
 import { veegsel } from './echt/elfde';
 import { cementzak } from './echt/negende';
@@ -58,6 +59,7 @@ export default {
       {veegsel()}
       <Strijkt dx={-26} n={3} ms={3000} op={[-2, -7]}>
       <g transform="translate(-80 -78) scale(1.68)">{handveger()}</g>
+      <Vat op={[103, 63]} as={-11} s={0.62} arm={[36, 34]} wie={AMINA} />
       </Strijkt>
     </g>
   ),

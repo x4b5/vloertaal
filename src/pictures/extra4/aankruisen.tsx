@@ -1,5 +1,6 @@
+import { WritingHand } from '../handwerk';
 import type { JSX } from 'react';
-import { PAL, r1 } from '../kit';
+import { PAL, r1, SKIN } from '../kit';
 import { Film } from '../film';
 import { zacht } from '../gang';
 
@@ -31,13 +32,8 @@ export default {
           <>
             {a > 0 && <path d={`M35 51L${r1(35 - 12 * a)} ${r1(51 + 12 * a)}`} stroke={PAL.blueShade} strokeWidth="5.4" />}
             {c > 0 && <path d={`M23 51L${r1(23 + 12 * c)} ${r1(51 + 12 * c)}`} stroke={PAL.blueShade} strokeWidth="5.4" />}
-            <g transform={`translate(${r1(35 - 12 * a + 13 * c + 12 * ver)} ${r1(51 + 12 * a - 12 * b + 13 * c + 8 * ver - 4 * Math.sin(Math.PI * b))}) rotate(36)`}>
-              <path d="M0 0L10 -4.6V4.6Z" fill={PAL.mist} />
-              <path d="M0 0L3.4 -1.6V1.6Z" fill={PAL.ink} />
-              <rect x="10" y="-4.8" width="54" height="9.6" rx="2.2" fill={PAL.blue} />
-              <rect x="10" y="0.8" width="54" height="4" rx="1.6" fill={PAL.blueShade} />
-              <rect x="60" y="-5.2" width="11" height="10.4" rx="2.6" fill={PAL.slate} />
-              <rect x="44" y="-8" width="18" height="3.4" rx="1.6" fill={PAL.slate} />
+            <g transform={`translate(${r1(35 - 12 * a + 13 * c + 12 * ver)} ${r1(51 + 12 * a - 12 * b + 13 * c + 8 * ver - 4 * Math.sin(Math.PI * b))})`}>
+              <WritingHand x={0} y={0} scale={0.62} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} arm={120} />
             </g>
           </>
         );

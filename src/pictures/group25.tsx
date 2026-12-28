@@ -1,3 +1,4 @@
+import { WritingHand } from './handwerk';
 import { Schrijft } from './reikt';
 import { stekker } from './echt/snijden';
 import { sleutel } from './echt/sleutel';
@@ -235,11 +236,7 @@ export default {
         d="M30 72Q34 50 40 58Q44 66 38 74Q46 56 52 62Q54 70 58 64Q62 56 66 66Q70 74 74 62Q76 56 80 64"
         ms={3000}
         lijn={<path fill="none" stroke={PAL.blue} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />}
-        pen={<g transform="rotate(38 82 64)">
-          <path d="M80 64L84 64L83 56H81Z" fill={PAL.slate} />
-          <rect x="78.5" y="20" width="9" height="38" rx="3" fill={PAL.slateDark} />
-          <rect x="78.5" y="20" width="9" height="8" rx="2" fill={PAL.yellow} />
-        </g>}
+        pen={<WritingHand x={80} y={64} scale={0.6} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} pen={[PAL.slateDark, PAL.ink]} arm={120} />}
       />
     </g>
   ),

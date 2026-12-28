@@ -1,3 +1,4 @@
+import { AMINA, Vat } from '../vak/delen';
 import { kijk, voor, zij } from './ruimte';
 import { vel } from './bouw';
 import { metselwerk } from './steen';
@@ -94,6 +95,11 @@ export const gasfornuis = () => (
       </>
     )} />
     {gasrooster()}
+    <Film ms={4000} draw={(t) => {
+      const naar = zacht(t, 0.22, 0.3);
+      const weg = zacht(t, 0.5, 0.7);
+      return <g transform={`translate(${r1(30.5 * naar)} ${r1(50 * weg + 40 * (1 - zacht(t, 0, 0.06)))}) rotate(${r1(62 * (zacht(t, 0.06, 0.2) - naar + zacht(t, 0.3, 0.44)))} 60 90.25)`}><Vat v="bol" op={[60, 90]} as={-90} s={0.6} arm={[8, 44]} wie={AMINA} /></g>;
+    }} />
   </>
 );
 

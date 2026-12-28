@@ -1,4 +1,4 @@
-import { Vat, JADA } from '../vak/delen';
+import { JADA, Vat } from '../vak/delen';
 import { Film, Strijkt } from '../film';
 import { Arrow } from '../kitMeer';
 import { Move, PAL, r1 } from '../kit';
@@ -137,7 +137,7 @@ export const zout = () => (
         {zoutberg()}
         <clipPath id="zoutstraal"><rect x="30" y="57" width="60" height="35.500" /></clipPath>
         <g clipPath="url(#zoutstraal)"><g transform={`translate(0 ${val})`}>{zoutstraal()}</g>{val > 0 && <g transform={`translate(0 ${r1(val - 35)})`}>{zoutstraal()}</g>}</g>
-        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}>{zoutvat()}</g>
+        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}>{zoutvat()}<Vat v="fles" op={[20, 24]} as={39} s={0.8} arm={[-40, -6]} wie={JADA} /></g>
       </>
     );
   }} />

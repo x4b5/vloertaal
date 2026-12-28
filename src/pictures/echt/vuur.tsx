@@ -1,3 +1,4 @@
+import { JADA, Vat } from '../vak/delen';
 import { Film } from '../film';
 import { r1 } from '../kit';
 import { at, plane, teken, vak, type Pt } from './teken';
@@ -51,7 +52,7 @@ export const koken = () => (
     return (
       <g>
         {kookpan()}
-        <g transform={`translate(${r1(-12 + 12 * Math.cos(a))} ${r1(3 * Math.sin(a))}) rotate(${r1(5 - 5 * Math.cos(a))} 73 49)`}>{pollepel()}</g>
+        <g transform={`translate(${r1(-12 + 12 * Math.cos(a))} ${r1(3 * Math.sin(a))}) rotate(${r1(5 - 5 * Math.cos(a))} 73 49)`}>{pollepel()}<Vat op={[88, 16]} as={-66} s={0.55} arm={[40, 30]} wie={JADA} /></g>
         <g transform={`translate(${r1(1.500 * Math.sin(a))} ${r1(-1.500 + 1.500 * Math.cos(a * 2))})`}>{damp()}</g>
       </g>
     );

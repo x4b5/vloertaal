@@ -1,3 +1,4 @@
+import { HENK, Vat } from '../vak/delen';
 import { pookBalg, pookKnop, pookSteel, pookSpoor, pookvoet } from '../echt/gieten';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
@@ -17,7 +18,7 @@ export default {
         // The stick turns about its foot under the boot; the leather boot goes with it at the top
         const u = 1 - zacht(t, 0.2, 0.8);
         const om = `rotate(${r1(-49 * u)} 60 92)`;
-        return <><g transform={om}>{pookSteel()}</g><g transform={`matrix(1 0 ${(0.97 * u).toFixed(3)} 1 ${(-88.300 * u).toFixed(2)} 0)`}>{pookBalg()}</g><g transform={om}><g transform={`rotate(${r1(49 * u)} 84.500 34.500)`}>{pookKnop()}</g></g></>;
+        return <><g transform={om}>{pookSteel()}</g><g transform={`matrix(1 0 ${(0.97 * u).toFixed(3)} 1 ${(-88.300 * u).toFixed(2)} 0)`}>{pookBalg()}</g><g transform={om}><g transform={`rotate(${r1(49 * u)} 84.500 34.500)`}>{pookKnop()}<Vat v="bol" op={[84.5, 33]} as={-90} s={0.7} arm={[40, 24]} wie={HENK} /></g></g></>;
       }} />
       <CurveArrow from={[38, 13]} to={[72, 12]} bend={8} color={PAL.sky} width={5} head={9} />
     </g>

@@ -1,5 +1,6 @@
+import { Film } from '../film';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine, r1 } from '../kit';
 
 export default {
   // "de meterstand": the meter reading — a grey gas meter with its two yellow pipes on top and a
@@ -32,7 +33,15 @@ export default {
           </g>
         ))}
         <rect x="78" y="54" width="10" height="18" rx="2" fill={PAL.red} />
-        <rect x="81" y="58" width="4" height="10" rx="1.5" fill={PAL.white} />
+        <clipPath id="meterstand-rol"><rect x="78" y="54" width="10" height="18" rx="2" /></clipPath>
+        <g clipPath="url(#meterstand-rol)">
+          <Film ms={3600} draw={(t) => {
+            // The last wheel rolls on, one number after another, and stops
+            const u = (t * 4) % 1;
+            const y = t >= 1 ? 0 : 18 * (u < 0.6 ? 0 : (u - 0.6) / 0.4);
+            return <g transform={`translate(0 ${r1(-y)})`}><rect x="81" y="58" width="4" height="10" rx="1.5" fill={PAL.white} /><rect x="80" y="76" width="6" height="10" rx="3" fill="none" stroke={PAL.white} strokeWidth="2" /></g>;
+          }} />
+        </g>
         {/* The label plate under it */}
         <rect x="30" y="84" width="40" height="10" rx="2" fill={PAL.paper} />
         <path d="M34 89H60" stroke={PAL.line} strokeWidth="2" strokeLinecap="round" />
