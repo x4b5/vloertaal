@@ -13,7 +13,7 @@ function ExampleCard({ x, y }: { x: number; y: number }) {
     </g>
   );
   return (
-    <g transform={`translate(${x} ${y}) scale(1.06)`}>
+    <g transform={`translate(${x} ${y}) scale(.86)`}>
       <rect x="2" y="3" width="46" height="42" rx="2" fill={PAL.paperShade} />
       <rect x="0" y="0" width="46" height="42" rx="2" fill={PAL.white} />
       <rect x="3.5" y="3.5" width="39" height="35" rx="1" fill="#e3f5ff" />
@@ -35,9 +35,9 @@ export default {
   // stacked the right way. This is how it must look. A memory picture ('hook'): "voor" + "beeld", a
   // picture held up in front of you.
   'w.voorbeeld': () => (
-    <g transform="translate(-7 -13) scale(1.12)">
-      <Bust who="bram" x={27} y={126} scale={0.52} bold expr="thinking" />
-      <Bust who="henk" x={93} y={126} scale={0.52} bold flip talk reach={[{ side: 'l', mirror: true, pose: 'vel', x: 66, y: 86, rotate: -4, scale: 0.42, elbow: [72, 110], keep: true, hold: <ExampleCard x={36} y={32} /> }]} />
+    <g>
+      <Bust who="bram" x={26} y={122} scale={0.53} bold expr="thinking" />
+      <Bust who="henk" x={94.5} y={122} scale={0.53} bold flip talk reach={[{ side: 'l', mirror: true, pose: 'vel', x: 63.5, y: 101, rotate: -4, scale: 0.44, elbow: [66, 114.5], keep: true, hold: <ExampleCard x={42.5} y={56} /> }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

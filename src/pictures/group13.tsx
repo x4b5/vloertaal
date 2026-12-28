@@ -14,6 +14,7 @@ import { Dots } from './kitMeer';
 import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust } from './bust';
+import { handenOp } from './reiken';
 import { ambulance, politie } from './echt/voertuigen';
 import { koffie } from './echt/spullen';
 
@@ -267,7 +268,7 @@ export default {
   // hands up in front of him, shaking (tremble lines) and sweating
   'w.bang': () => (
     <g>
-      <Bust who="bram" x={60} y={126} scale={0.8} emotion="afraid" arms="raised" tilt={-3} bold />
+      <Bust who="bram" x={60} y={126} scale={0.8} emotion="afraid" reach={handenOp(60, 126, 0.8)} tilt={-3} bold />
       <path d="M16 40Q11 50 16 60M8 34Q1 50 8 66M104 40Q109 50 104 60M112 34Q119 50 112 66" fill="none" stroke={PAL.line} strokeWidth="3.6" strokeLinecap="round" />
       <path d="M90 22Q96 31 96 35A6 6 0 0 1 84 35Q84 31 90 22Z" fill={PAL.ice} />
     </g>

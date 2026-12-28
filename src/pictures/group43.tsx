@@ -113,7 +113,7 @@ export default {
   // "duizelig": dizzy — Jada, her head tilted, a hand on her forehead; a big blue spiral above her head.
   'w.duizelig': () => (
     <g>
-      <Bust who="jada" x={56} y={126} scale={0.72} emotion="confused" arms="forehead" tilt={9} bold />
+      <Bust who="jada" x={56} y={126} scale={0.72} emotion="confused" arms="forehead" tilt={-7} bold />
       <Spiral cx={66} cy={24} r={17} width={5} />
       <Sparkle x={96} y={44} r={6} />
       <Sparkle x={24} y={30} r={4.5} />

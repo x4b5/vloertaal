@@ -79,7 +79,14 @@ function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
           {over()}
         </g>
       );
+    // An arm from the shoulder, like a Reach (see BustBody)
+    case 'forehead':
+      return null;
+    case 'clutch':
+      // The hand round the other upper arm, as the front arm of 'crossed'
+      return over();
     case 'shrug':
+    default:
       return (
         <g>
           {/* Both forearms out from the elbows, the open hands palm up beside the shoulders */}
@@ -87,22 +94,6 @@ function BustArmsArt({ who, arms }: { who: CharacterId; arms: BustArms }) {
           <Hand pose="palm" x={18} y={108} rotate={-60} scale={0.64} skin={skin} />
           {fore([93, 134], [102, 108], 13)}
           <Hand pose="palm" x={102} y={108} rotate={60} scale={0.64} skin={skin} mirror />
-        </g>
-      );
-    // An arm from the shoulder, like a Reach (see BustBody)
-    case 'forehead':
-      return null;
-    case 'clutch':
-      // The hand round the other upper arm, as the front arm of 'crossed'
-      return over();
-    case 'raised':
-    default:
-      return (
-        <g>
-          {fore([25, 136], [21, 104], 13)}
-          {fore([95, 136], [99, 104], 13)}
-          <Hand pose="open" x={21} y={106} rotate={-6} scale={0.62} skin={skin} mirror />
-          <Hand pose="open" x={99} y={106} rotate={6} scale={0.62} skin={skin} />
         </g>
       );
   }

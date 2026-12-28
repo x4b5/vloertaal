@@ -22,7 +22,7 @@ export default {
       {/* The clock at nine */}
       <Clock cx={38} cy={22} r={17} hour={9} minute={0} ran={60} />
       {/* She locks the door */}
-      <Figure who="jada" left x={84} y={107} s={0.86} step={0.3} expr="neutral" gaze={[1, 0.8]} near={[[13, -48], [30, -39]]} />
+      <Figure who="jada" left x={77} y={107} s={0.86} step={0.2} expr="neutral" gaze={[1, 0.8]} near={[[10.500, -56], [20.500, -48]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

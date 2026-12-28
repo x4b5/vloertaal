@@ -8,6 +8,8 @@ export default {
   // under the valve catches a drop of water.
   'w.ontluchten': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
+      {/* Far enough to the left for both hands to be in sight up to the wrist */}
+      <g transform="translate(-20 0)">
       {radiatorHoek()}
       {opvangdoek()}
       <path d="M85 58.6Q88 63 88 65A3 3 0 0 1 82 65Q82 63 85 58.6Z" fill={PAL.sky} />
@@ -16,6 +18,7 @@ export default {
       {luchtje()}
       {sleuteltje()}
       <Hand pose="pinch" x={141} y={52} rotate={-90} scale={0.86} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

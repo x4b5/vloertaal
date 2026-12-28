@@ -17,6 +17,7 @@ import { Arrow, CurveArrow, ExclaimMark, Tick } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust, Figure } from './bust';
+import { BustBody } from './bustBody';
 import { Pose } from './poses';
 import { WritingHand } from './handwerk';
 
@@ -257,20 +258,19 @@ export default {
   // fishing line: he is fishing for your bank card
   'w.oplichter': () => (
     <g>
-      {/* Hooded figure, in a grey hoodie: a slate one was lost on the dark card */}
-      <path d="M8 118C8 92 22 80 40 80C58 80 72 92 72 118Z" fill={PAL.steel} />
-      <path d="M58 86C66 92 72 102 72 118H60C62 104 61 94 58 86Z" fill={HOOD_SHADE} />
-      <path d="M33 86L40 98L47 86" fill="none" stroke={HOOD_SHADE} strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M36 96V108M44 96V108" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
-      <g transform="translate(40 88) scale(.92) translate(-60 -96)"><Capuchon c={[PAL.steel, HOOD_SHADE]} emotion="angry" /></g>
-      {/* Phone in his hand, with a fishing line and hook */}
-      <Hand pose="vel" x={71} y={106} scale={0.56} skin={SKIN.henk} sleeve={['#8a96a1', HOOD_SHADE]} />
-      <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
-      <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />
-      <Hand pose="velduim" x={71} y={106} scale={0.56} skin={SKIN.henk} />
-      <path d="M70 70Q78 30 96 22V44" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
-      <BankCard x={80} y={50} w={30} />
-      <path d="M96 42V52Q96 58 101 56" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
+      {/* Hooded figure, in a grey hoodie: a slate one was lost on the dark card. The phone in his hand, the arm from his shoulder */}
+      <BustBody who="henk" trui={['#8a96a1', HOOD_SHADE]} x={36} y={122} scale={0.76} kop={() => null} reach={[{ side: 'r', pose: 'vel', x: 74, y: 95, rotate: 6, scale: 0.56, elbow: [71, 116], keep: true, hold: (
+        <g transform="translate(6.5 -10) rotate(4 69 82)">
+          <rect x="62" y="70" width="14" height="24" rx="3" fill={PAL.ink} />
+          <rect x="64" y="73" width="10" height="16" rx="1.5" fill={PAL.ice} />
+        </g>
+      ) }]} />
+      <g transform="translate(36 91) scale(.8) translate(-60 -96)"><Capuchon c={[PAL.steel, HOOD_SHADE]} emotion="angry" /></g>
+      <path d="M31 104V114M41 104V114" stroke={PAL.mist} strokeWidth="2" strokeLinecap="round" />
+      {/* Out of the phone a fishing line with its hook */}
+      <path d="M75 60Q79 20 98 14V36" fill="none" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
+      <BankCard x={82} y={41} w={30} />
+      <path d="M98 33V43Q98 49 103 47" fill="none" stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
       <ExclaimMark x={100} y={92} size={24} />
     </g>
   ),
@@ -279,7 +279,7 @@ export default {
   // red cross badge
   'w.verpleegkundige': verpleegkundige,
 
-  // "gevallen": fallen — Henk has fallen and sits half up on the floor, leaning back on his hands,
+  // "gevallen": fallen — Henk has fallen and sits half up on the floor, leaning back on one hand, the other on his sore leg,
   // his knees bent, his face in pain; his walking stick lies on the floor beside him (the posed figure
   // of ./poses.tsx). Red lines at his head, an exclamation mark.
   'w.gevallen': () => (
@@ -291,7 +291,7 @@ export default {
       <Pose who="henk" x={56} y={97} s={1.08} lean={-40} emotion="pain" gaze={[1, -0.4]} thighFront
         near={[[13, -17], [26, 0.6]]} far={[[21, -4], [36.4, 0.6]]}
         nearFoot={-4} farFoot={0}
-        nearArm={[[-22, -11], [-22.400, 0.4]]} farArm={[[-30, -9], [-32, 1.6]]}
+        nearArm={[[-1, -15], [8, -19.500]]} farArm={[[-34, -7], [-35, 1.6]]}
       />
       <Motion x={30} y={58} dir={-90} spread={90} n={3} len={7} gap={10} color={PAL.red} width={3.4} />
       <ExclaimMark x={88} y={40} size={30} />

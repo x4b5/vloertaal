@@ -63,9 +63,9 @@ export default {
         <Bubble x={36} y={8} w={48} h={30} tail="none"><TownHall x={60} y={33} s={0.94} /></Bubble>
       </g>
       {/* Her hand gives the key, his takes it: both arms from the shoulders */}
-      <Bust who="amina" x={22} y={120} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'palm', x: 47, y: 102, rotate: 68, scale: 0.46, elbow: [43, 117] }]} />
-      <Bust who="bram" x={98} y={120} scale={0.66} expr="joy" flip bold reach={[{ side: 'l', pose: 'palm', x: 76, y: 110, rotate: -72, scale: 0.46, elbow: [82, 121] }]} />
-      <Key x={59} y={93.6} s={0.44} rot={10} />
+      <Bust who="amina" x={18} y={120} scale={0.66} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 49, y: 99, rotate: 78, scale: 0.46, elbow: [42, 114.5] }]} />
+      <Bust who="bram" x={99} y={120} scale={0.66} expr="joy" flip bold reach={[{ side: 'l', pose: 'palm', x: 80, y: 112, rotate: -76, scale: 0.46, elbow: [90, 121] }]} />
+      <Key x={65.5} y={101} s={0.4} rot={90} />
     </g>
   ),
 
