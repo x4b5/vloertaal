@@ -105,7 +105,7 @@ export default {
           <g transform={zet(v, 0)}>{wortel()}</g>
           <g transform={`rotate(${r1(-15 * h)} 22 86)`}>
             <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
-            <Hand pose="grip" x={97} y={33} rotate={166} scale={0.74} skin={SKIN.jada} sleeve={WIT} arm={50} />
+            <Hand pose="hold" x={121} y={44} rotate={-76} scale={0.74} skin={SKIN.jada} sleeve={WIT} arm={50} />
           </g>
           <g transform={zet(v, 0)}><HandRug pose="om" x={107} y={101} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={WIT} arm={40} /></g>
         </g>
