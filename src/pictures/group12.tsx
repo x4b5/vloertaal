@@ -9,7 +9,7 @@ import { ShakeHands } from './schudden';
 import type { JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Arrow, Cross, Dots, ExclaimMark, Tick } from './kitMeer';
-import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, type Pt } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust } from './bust';
 import { WritingHand } from './handwerk';
@@ -161,24 +161,6 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one handshake).
   'w.begroeten': () => <ShakeHands left="amina" right="henk" once />,
 
-
-  // "een vraag stellen": to ask a question — Jada raises her hand and asks: a question mark
-  // in her speech bubble. Drawing review 20 December 2026: the raised hand was mirrored, so its thumb
-  // pointed outward; an open hand with the palm to us has its thumb on the side of the head (as in
-  // "je hand opsteken" and "hallo"), so the hand is no longer mirrored.
-  // On the intro card her hand goes up, then the bubble with the question mark appears.
-  // On the intro card it plays once and slowly (it happens once: one question is asked).
-  'w.vraagstellen': () => (
-    <g>
-      {/* Her hand goes up, the arm from the shoulder (6 December 2026) */}
-      <Reikt ms={2000} momenten={[[0, { x: 65, y: 119, rotate: -62, elbow: [77, 128] }], [0.4, { x: 90, y: 98, rotate: 10, elbow: [85, 119] }]]} who="jada" x={44} y={124} scale={0.62} expr="pleased" reach={[{ side: 'r', x: 86, y: 74, rotate: 4, scale: 0.6, elbow: [82, 106] }]} />
-      <Move kind="show">
-        <Bubble x={30} y={6} w={42} h={34} naar={[55.8, 86.3, 62]} zak={11.5}>
-          <QuestionMark x={51} y={23} size={26} color={PAL.sky} />
-        </Bubble>
-      </Move>
-    </g>
-  ),
 
   // "tekenen": to sign — a hand with a pen finishes a signature on the signature line.
   // On the intro card the pen writes the signature: the hand goes along the line, the signature grows.

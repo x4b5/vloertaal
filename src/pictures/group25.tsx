@@ -1,4 +1,3 @@
-import { Strijkt } from './film';
 import { Schrijft } from './reikt';
 import { stekker } from './echt/snijden';
 import { sleutel } from './echt/sleutel';
@@ -13,7 +12,7 @@ import { lezen } from './echt/vierde';
 import { schroevendraaier } from './echt/tangen';
 import { werkbank } from './echt/tweede';
 import { hamerZelf } from './echt/dagelijks';
-import { steek, zeskant } from './echt/sleutels';
+import { steek } from './echt/sleutels';
 import { kistAchter, kistVoor } from './echt/lijfdingen';
 import { Thermometer } from './echt/thermometer';
 import { Zon } from './echt/vast';
@@ -396,24 +395,6 @@ export default {
         <circle cx="26" cy="0" r="10" fill={PAL.purpleShade} />
       </g>
       <path d="M56 68H100M56 76H90M56 84H96" stroke={PAL.line} strokeWidth="2.6" strokeLinecap="round" />
-    </g>
-  ),
-
-  // "repareren": to repair, to fix — a hand turns a big nut tight with a wrench
-  // On the intro card the wrench and the hand turn the nut round, the way the arrow goes.
-  'w.repareren': () => (
-    <g>
-      {/* The part with its nut */}
-      <rect x="10" y="22" width="56" height="50" rx="8" fill={PAL.mist} />
-      <rect x="10" y="66" width="56" height="8" rx="4" fill={PAL.steel} />
-      {/* The wrench round the nut, handle down to the right, held by the hand */}
-      <g transform="translate(38 46) rotate(45)">{zeskant()}</g>
-      <Strijkt zaag n={2} ms={3000} turn={-30} at={[38, 46]}>
-        <g transform="translate(38 46) rotate(45)">{steek()}</g>
-        {/* The fist round the handle (5 December 2026, pose "grip"), the arm up from below */}
-        <Hand pose="grip" x={62.7} y={86.7} rotate={45} scale={0.85} skin={SKIN.jada} sleeve={[PAL.orange, PAL.orangeShade]} arm={70} />
-      </Strijkt>
-      <CurveArrow from={[72, 12]} to={[106, 48]} bend={12} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 

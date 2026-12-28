@@ -4,7 +4,6 @@ import { brandkan } from './echt/dertigste';
 import { klokkast } from './echt/negenentwintigste';
 import { vape, roker } from './echt/tiende';
 import { rookplek } from './echt/vijfde';
-import { doekGeel } from './echt/streng';
 import { gladplas } from './echt/figspul2';
 import { hangslotDicht } from './echt/dagelijks';
 import { lockers } from './echt/slotronde2';
@@ -17,7 +16,6 @@ import { gootsteen, natDoek } from './echt/werktuig';
 import { gordijn } from './echt/ruimtes';
 import { openRaam } from './echt/ruimtes';
 import { Rook } from './echt/rook';
-import { TafelLeeg } from './echt/schuur';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
 import { Arrow, Tick } from './kitMeer';
@@ -242,35 +240,6 @@ const pictures: Record<string, () => JSX.Element> = {
       <Move kind="show">
         <Motion x={60} y={98} dir={0} spread={30} n={2} len={8} gap={6} color={PAL.sky} width={3.2} />
       </Move>
-    </g>
-  ),
-
-  // "stoffen": to dust (round 8, 5 December 2026) — a hand wipes a yellow duster cloth along a wall
-  // shelf: ahead of it the shelf is grey with dust, behind it clean and shining, and grey dust puffs
-  // fly up off the cloth. Before, a purple feather duster: it read as a flower. ("de lap" is the blue
-  // rag on a worktop with a dirty spot: wet work, no puffs.)
-  // On the intro card the cloth wipes along the shelf from the left, then the dust puffs show.
-  'w.stoffen': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {TafelLeeg()}
-      {/* The dust lying ahead of the cloth, and what flies up */}
-      <path d="M66 50L98 56L88 66L62 61Z" fill="#cfd2cf" opacity=".85" />
-      <Move kind="show">
-        <g fill="#a9b0b0" opacity=".45">
-          <circle cx="74" cy="46" r="2.8" />
-          <circle cx="82" cy="38" r="2" />
-          <circle cx="76" cy="30" r="1.500" />
-          <circle cx="90" cy="47" r="1.800" />
-          <circle cx="92" cy="33" r="1.200" />
-        </g>
-      </Move>
-      <Strijkt zaag n={3} ms={3000} dx={-20} dy={-5}>
-        <g transform="translate(4 -12)">
-        {/* The cloth, bunched on the shelf under the hand */}
-        <g transform="translate(16 26) scale(.62)">{doekGeel()}</g>
-        <Hand pose="side" x={36} y={43} rotate={120} scale={0.7} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={77} />
-        </g>
-      </Strijkt>
     </g>
   ),
 

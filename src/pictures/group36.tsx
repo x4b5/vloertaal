@@ -4,9 +4,8 @@ import { vriesruimte } from './echt/vijftiende';
 import { inladen } from './echt/achtste';
 import { kogelgewicht, pleistertje, ringEnHorloge } from './echt/huisspul';
 import { huisdeur } from './echt/allerlei';
-import { belwand } from './echt/ruimtes';
 import type { JSX } from 'react';
-import { Box, Motion, Ground, Hand, Move, PAL, SKIN } from './kit';
+import { Box, Ground, Hand, Move, PAL, SKIN } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
 import { bestelbus } from './echt/voertuigen';
@@ -81,22 +80,6 @@ export default {
   // "inladen": to load — a colleague puts a parcel in the open side of the van
   // On the intro card: he walks up to the van with it. Once (it is put in: it happens once).
   'w.inladen': () => inladen(),
-
-  // "aanbellen": to ring the doorbell — a finger presses the bell button next to the door; the
-  // bell rings (lines)
-  // On the intro card: the finger comes to the bell button, then the ringing lines appear.
-  'w.aanbellen': () => (
-    <g>
-      {belwand()}
-      <Move kind="show">
-        <Motion x={81} y={39} dir={-60} spread={60} n={3} len={8} gap={14} color={PAL.sky} width={3.4} />
-      </Move>
-      <Move kind="from" dx={14} dy={18}>
-        {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
-        <Hand pose="press" x={80.6} y={84.2} rotate={-15} scale={1} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={40} mirror />
-      </Move>
-    </g>
-  ),
 
   // "rijden": to drive — two hands on the steering wheel
   // On the intro card: the hands turn the steering wheel back to straight.

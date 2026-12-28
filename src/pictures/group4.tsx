@@ -1,10 +1,7 @@
-import { Langs } from './film';
-import { plukTomaat, tomatenkrat } from './echt/fabriek';
 import { palletLeeg } from './echt/loods';
 import type { JSX } from 'react';
-import { fingerPath } from './handMeer';
 import { Arrow } from './kitMeer';
-import { Box, Ground, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Ground, Move, PAL, Shade, Shine } from './kit';
 import { Forklift } from './gear';
 import { kar } from './echt/kamer';
 import { Rek } from './echt/magazijn';
@@ -128,41 +125,4 @@ export default {
     </g>
   ),
 
-  // "pakken": to take — a hand grabs one tomato and takes it out of a full crate
-  // On the intro card: the hand lifts the tomato up out of the crate.
-  // Once and slowly (one tomato is taken: it happens once).
-  'w.pakken': () => (
-    <g>
-      {tomatenkrat()}
-      {/* The tomato being taken, lifted out of the crate */}
-      <Langs ms={2800} weg={[[0, 0, 30], [0.5, 0, 30]]}><g transform="translate(56 52) scale(0.88) translate(-56 -53)">{plukTomaat()}</g></Langs>
-      <Langs ms={2800} weg={[[0, 0, -16], [0.42, 0, 30], [0.5, 0, 30]]}>
-      <g transform="translate(56 52) scale(0.88) translate(-52 -58)">
-      {/* Arm and hand coming in from the top right, fingers wrapped over the tomato. The kit has no
-          pose for a hand round a ball from above, so it is drawn here with the kit's fingers
-          (fingerPath: tapered, round tips) and the kit's sleeve shape (hands of 5 December 2026) */}
-      <g transform="rotate(32 52 58)">
-        <path d="M38.4 14L36 -16H68L65.6 14Z" fill={PAL.blue} />
-        <path d="M60 14L60.6 -16H68L65.6 14Z" fill={PAL.blueShade} />
-        <path d="M40.6 12V20H63.4V12Z" fill={SKIN.amina[1]} />
-        <rect x={37.6} y={8} width={28.8} height={9} rx="3" fill={PAL.blueShade} />
-        <Shade color={SKIN.amina[1]} opacity={1} at={[74, 40, 9, 30]}>
-          <g fill={SKIN.amina[0]}>
-            {/* The back of the hand */}
-            <path d="M40.6 17H63.6Q67 17 67.4 20.4L68.4 37.6Q68 41.6 64 41.6H40Q36 41.6 35.8 37.6L37.2 20.4Q37.6 17 40.6 17Z" />
-            {/* Thumb round the left side */}
-            <path d={fingerPath(38.4, 27, 5, 9.6, 7.2)} transform="rotate(200 38.4 27)" />
-            {/* Four curled fingers over the front of the tomato */}
-            {([[41.8, 21, 7.8], [49.8, 24, 8.2], [57.8, 23, 8], [65.2, 18, 7.2]] as const).map(([fx, len, w]) => (
-              <path key={fx} d={fingerPath(fx, 36, 36 - len, w, w - 1.4)} transform={`rotate(180 ${fx} 36)`} />
-            ))}
-          </g>
-        </Shade>
-        <path d="M45.8 40V54M53.8 40V56M61.6 40V52" stroke={SKIN.amina[1]} strokeWidth="1.4" strokeLinecap="round" />
-        <path className="pic-fine" d="M42 30Q52 34 62 30" fill="none" stroke={SKIN.amina[1]} strokeWidth="1.3" strokeLinecap="round" opacity=".8" />
-      </g>
-      </g>
-      </Langs>
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

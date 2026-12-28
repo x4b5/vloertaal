@@ -165,8 +165,10 @@ const FILM = [
   'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
   // Made after real people (src/pictures/mens)
   'w.zwaaien', 'w.bellen', 'w.opstaan',
+  // The second group made after real people (28 December 2026)
+  'w.aanbellen', 'w.klimmen',
 ];
-const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
+const FILM_NIEUW = ['w.klimmen', 'w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [

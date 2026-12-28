@@ -833,11 +833,15 @@ De eigenaar: "bewegingen die mechanisch uitzien, handen die niet juist grijpen".
 echte mensen. Die plaatjes staan in `src/pictures/mens/`.
 
 - `HandEcht` (hand.tsx) tekent een hand die om het ding sluit. Er is een vaste set grepen in `handen.json` (fles, kam,
-  mes, zaag, sleutel, bel, open, draag, rust): gebruik die opnieuw, een nieuwe greep kost ongeveer 2 kB. `omDing()` zegt
+  mes, zaag, sleutel, bel, open, draag, rust, plat, wijs, bol): gebruik die opnieuw, een nieuwe greep kost ongeveer 2 kB. `omDing()` zegt
   waar de pols komt als het handvat vastligt. Het ding ligt onder de vingers (`onder`) of is al getekend.
 - `Onderarm`: een hand met mouw voor een plaatje van dichtbij. De elleboog ligt buiten de kaart, waar de mens staat.
 - `Gemeten` (meet.tsx) is een `Bust` waarvan de arm een opname volgt, `Lijf` een heel mens. De opnames staan in
   `clips.json`, 15 beelden per seconde. Kies het begin en het eind zo, dat het laatste beeld het stilstaande plaatje is.
+- De andere hand is dezelfde greep met `spiegel`. Kies de greep op de duim: `sleutel` en `mes` zien we op de rug, `zaag`
+  op de vingers. De duim ligt aan de werkkant, de arm komt uit de richting van de mens.
+- Voor een hand die wrijft of trekt is alleen het ritme gemeten (`veeg`, `snij`, `zagen`, `trekken`): een rij getallen
+  van 0 tot 1. Een ladder of leuning staat stil: `pak` van `Lijf` legt de handen erop.
 - Een opname is niet heilig: een voet staat op de grond, een hand blijft op de steel (`samen`), niets gaat door iets heen.
 - De bronnen staan in THIRD_PARTY_NOTICES.md.
 

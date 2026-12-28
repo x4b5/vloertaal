@@ -4,8 +4,6 @@
  */
 import koksmes from './horeca2/koksmes';
 import dunschiller from './horeca2/dunschiller';
-import schillen from './horeca2/schillen';
-import raspen from './horeca2/raspen';
 import blokjes from './horeca2/blokjes';
 import rauw from './horeca2/rauw';
 import gaar from './horeca2/gaar';
@@ -29,8 +27,6 @@ import apartbetalen from './horeca2/apartbetalen';
 export default {
   ...koksmes,
   ...dunschiller,
-  ...schillen,
-  ...raspen,
   ...blokjes,
   ...rauw,
   ...gaar,

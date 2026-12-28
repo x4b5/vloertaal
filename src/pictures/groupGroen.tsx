@@ -26,7 +26,6 @@ import bladblazer from './groen/bladblazer';
 import bladeren from './groen/bladeren';
 import jerrycan from './groen/jerrycan';
 import onkruid from './groen/onkruid';
-import wieden from './groen/wieden';
 import schoffel from './groen/schoffel';
 import perk from './groen/perk';
 import onkruidbrander from './groen/onkruidbrander';
@@ -75,7 +74,6 @@ export default {
   ...bladeren,
   ...jerrycan,
   ...onkruid,
-  ...wieden,
   ...schoffel,
   ...perk,
   ...onkruidbrander,

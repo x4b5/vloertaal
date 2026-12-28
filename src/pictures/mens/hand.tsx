@@ -17,20 +17,20 @@ export const draai = ([x, y]: Pt, h: number): Pt => [x * Math.cos(h * GRAAD) - y
 /** The held thing's place in a hand: [x, y, turn]. */
 export const inHand = (v: Greep): [number, number, number] => (handen[v] as { ding?: number[] }).ding as [number, number, number];
 
-/** Where the wrist is and how the hand is turned, to hold a thing at `op` whose axis has angle `as`. */
-export function omDing(v: Greep, op: Pt, as: number, scale: number): { x: number; y: number; rotate: number } {
+/** Where the wrist is and how the hand is turned, to hold a thing at `op` whose axis has angle `as`; `spiegel`: the other hand. */
+export function omDing(v: Greep, op: Pt, as: number, scale: number, spiegel = false): { x: number; y: number; rotate: number } {
   const [x, y, h] = inHand(v);
-  const rotate = as - h;
-  const [dx, dy] = draai([x * scale, y * scale], rotate);
+  const rotate = spiegel ? as + h : as - h;
+  const [dx, dy] = draai([x * (spiegel ? -scale : scale), y * scale], rotate);
   return { x: op[0] - dx, y: op[1] - dy, rotate };
 }
 
 /** A hand in grip `v`, its wrist at (`x`, `y`); `onder` is what it holds, in the hand's own units, under the fingers. */
-export function HandEcht({ v, x, y, rotate, scale, skin, onder }: { v: Greep; x: number; y: number; rotate: number; scale: number; skin: [string, string]; onder?: ReactNode }) {
+export function HandEcht({ v, x, y, rotate, scale, spiegel, skin, onder }: { v: Greep; x: number; y: number; rotate: number; scale: number; spiegel?: boolean; skin: [string, string]; onder?: ReactNode }) {
   const h = handen[v];
   const [s, d] = skin;
   return (
-    <g className="echt" transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(rotate)}) scale(${scale.toFixed(3)})`}>
+    <g className="echt" transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(rotate)}) scale(${spiegel ? `-${scale.toFixed(3)} ` : ''}${scale.toFixed(3)})`}>
       {onder}
       <path d={h.vorm} fill={s} />
       <path d={h.licht} fill={toward(s, [255, 246, 230], 0.3)} />
@@ -51,7 +51,7 @@ export const Boord = ({ x, y, hoek, w, kleur }: { x: number; y: number; hoek: nu
 );
 
 /** A hand with the forearm it is on, for a close-up: the wrist at (`x`, `y`), the elbow at `el` (off the card). */
-export function Onderarm({ v, x, y, rotate, scale, el, skin, kleur = [PAL.paper, PAL.paperShade] }: { v: Greep; x: number; y: number; rotate: number; scale: number; el: Pt; skin: [string, string]; kleur?: [string, string] }) {
+export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, kleur = [PAL.paper, PAL.paperShade] }: { v: Greep; x: number; y: number; rotate: number; scale: number; spiegel?: boolean; onder?: ReactNode; el: Pt; skin: [string, string]; kleur?: [string, string] }) {
   const [ex, ey] = draai([0, 7 * scale], rotate);
   const P: Pt = [x + ex, y + ey];
   const h = Math.atan2(y - el[1], x - el[0]) / GRAAD;
@@ -60,7 +60,7 @@ export function Onderarm({ v, x, y, rotate, scale, el, skin, kleur = [PAL.paper,
   return (
     <>
       <path d={`M${punt(P, -10.6)}L${punt(el, -15)}L${punt(el, 15)}L${punt(P, 10.6)}Z`} fill={kleur[0]} />
-      <HandEcht v={v} x={x} y={y} rotate={rotate} scale={scale} skin={skin} />
+      <HandEcht v={v} x={x} y={y} rotate={rotate} scale={scale} spiegel={spiegel} skin={skin} onder={onder} />
       <Boord x={P[0]} y={P[1]} hoek={h + 90} w={10.8 * scale} kleur={kleur} />
     </>
   );

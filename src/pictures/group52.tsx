@@ -1,5 +1,4 @@
 import { r1 } from './kit';
-import { Strijkt } from './film';
 import { Doet } from './doet';
 import { Loopt } from './loopt';
 import { tafelvlak } from './echt/aantafel';
@@ -22,7 +21,7 @@ import { peerAan, peerUit } from './echt/snijden';
 import type { JSX } from 'react';
 import { Figure } from './bust';
 import { Arrow, CurveArrow } from './kitMeer';
-import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
+import { Box, Ground, Hand, Move, PAL, SKIN } from './kit';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -351,33 +350,6 @@ export default {
       {/* The front of the container, over what fell in */}
       {bakVoor()}
       <Arrow from={[102, 22]} to={[102, 60]} color={PAL.sky} width={6} head={10} />
-    </g>
-  ),
-
-  // "schoonmaken": to clean — a hand wipes a worktop with a yellow sponge: clean and shining
-  // where it has been, spots where it has not. On the intro card the sponge wipes from the left
-  // to where it is drawn, the clean strip growing behind it, then the sparkles.
-  'w.schoonmaken': () => (
-    <g>
-      <rect x="6" y="62" width="108" height="46" rx="6" fill={PAL.steel} />
-      <rect x="6" y="58" width="108" height="46" rx="6" fill={PAL.mist} />
-      <Move kind="grow" grow={0.3}>
-        <rect x="10" y="68" width="52" height="26" rx="13" fill={PAL.white} />
-      </Move>
-      <path d="M84 68C86 62 94 66 99 63C106 64 104 70 108 73C106 79 98 75 94 79C88 80 90 73 84 68ZM98 86C102 82 109 84 110 89C107 95 100 95 97 91ZM80 92C84 87 90 91 94 94C94 100 86 99 82 98Z" fill="#8f7355" opacity=".85" />
-      <path d="M90 70L96 68M101 89L105 88M85 94L89 95" stroke="#6d553d" strokeWidth="1.600" strokeLinecap="round" opacity=".7" />
-      <Strijkt n={3} ms={3400} dx={-30} op={[0, 0]}>
-        <rect x="44" y="70" width="34" height="22" rx="5" fill={PAL.yellowShade} />
-        <rect x="44" y="67" width="34" height="20" rx="4" fill={PAL.yellow} />
-        <rect x="44" y="84" width="34" height="7" rx="3" fill={PAL.greenShade} />
-        <path d="M48 81h.1M53 78h.1M58 82h.1M64 79h.1M69 82h.1M74 78h.1M50 74h.1M73 73h.1" stroke={PAL.yellowShade} strokeWidth="2" strokeLinecap="round" />
-        {/* The flat hand on the sponge, seen from the side, palm down (5 December 2026, pose "side") */}
-        <Hand pose="side" x={86} y={59} rotate={-100} scale={0.92} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} mirror />
-      </Strijkt>
-      <Move kind="show">
-        <Sparkle x={22} y={44} r={9} />
-        <Sparkle x={28} y={81} r={6} color={PAL.sky} />
-      </Move>
     </g>
   ),
 
