@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Waxba: maalin kasta baska ayaad raacdaa.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Jooji raacista baska, oo lugee.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Mushaharka ugu yar waxaa laga jari karaa oo keliya kirada iyo caymiska caafimaadka, oo keliya haddii aad qoraal ku oggolaatay. Ururka shaqaalaha ama Juridisch Loket ayaa ku caawin kara.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Wax baad jebinaysaa", // nieuw, nalezen
+    'w.latenvallen': "gacanta ka ridid (wax gacmahaaga ka dhaca)", // nieuw, nalezen
+    'w.metopzet': "si ula kac ah (waad rabtay inaad samayso)", // nieuw, nalezen
+    'w.kapotmaken': "jebin, kharribid", // nieuw, nalezen
+    'w.aansprakelijk': "mas’uul ka ah (waa inuu waxyeellada bixiyo)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "caymiska mas’uuliyadda (wuu bixiyaa haddii aad waqtigaaga firaaqada jebiso wax qof kale leeyahay)", // nieuw, nalezen
+    'w.verstandig': "caqli-gal (fikrad fiican)", // nieuw, nalezen
+    's.breaking.1': "Si kama’ ah ayaan wax u jebiyay.", // nieuw, nalezen
+    's.breaking.2': "Waxaan rabaa inaan waxyeellada isla markiiba soo sheego.", // nieuw, nalezen
+    's.breaking.3': "Yaa bixinaya waxyeellada?", // nieuw, nalezen
+    'c.breaking.q': "Maxaa dhacay?", // nieuw, nalezen
+    'c.breaking.a': "Iskaanarku wuu dhacay. Wuu jabay.", // nieuw, nalezen
+    'c.breaking': "Wax baa jabay: yaa bixinaya?", // nieuw, nalezen
+    'c.breaking.b': "Shaqada ma ku jebisay wax si kama’ ah? Isla markiiba soo sheeg. Badanaa waxyeellada waxaa bixiya loo-shaqeeyahaaga, adiga maaha. Way ka duwanaan kartaa haddii aad ula kac u samaysay, ama aad ogayd inay aad khatar u tahay. Waqtigaaga firaaqada ma jebisay wax qof kale leeyahay? Markaas badanaa adiga ayaa bixinaya. Caymiska mas’uuliyadda (aansprakelijkheidsverzekering) ayaa taas loogu talagalay. Qasab maaha, laakiin waa caqli-gal. Loo-shaqeeyahaagu ma rabaa inuu mushaharkaaga lacag uga jaro waxyeello? Isla markiiba ha saxiixin. Marka hore caawimaad raadso, tusaale ahaan Juridisch Loket. Macluumaad guud. Xaaladdaada gaarka ah: weydii ururka shaqaalaha, Juridisch Loket ama FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Aniga ma inaan bixiyaa waxyeelladan?", // nieuw, nalezen
+    'c.breaking.s': "Shaqada ayaad iskaanar gacanta kaga riddaa. Wuu jabay. Maxaad samaynaysaa?", // nieuw, nalezen
+    'c.breaking.o1': "Isla markiiba u sheeg madaxaaga.", // nieuw, nalezen
+    'c.breaking.o2': "Iskaanarka meeshiisa ku celi, oo waxba ha dhihin.", // nieuw, nalezen
+    'c.breaking.o3': "Dheh saaxiibkaaga shaqada ayaa sameeyay.", // nieuw, nalezen
+    'c.breaking.w': "Qof walba way ku dhici kartaa. Isla markiiba soo sheeg: badanaa waxyeellada waxaa bixiya loo-shaqeeyahaaga, adiga maaha.", // nieuw, nalezen
     'l.agencyhome': "Guriga iyo caawimaadda", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "hoyga (meel lagu noolaado, oo xafiiska shaqo-qoristu diyaariyo)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "qofka guriga la deggan (qof isla guriga ku nool)", // nieuw, nalezen // nagelezen AI 28 nov

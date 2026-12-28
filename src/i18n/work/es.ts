@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Nada: coges el autobús todos los días.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Dejas de coger el autobús, y vas andando.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Del salario mínimo solo se pueden descontar el alquiler y el seguro de salud, y solo con tu sí por escrito. El sindicato o el Juridisch Loket te pueden ayudar.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Rompes algo", // nieuw, nalezen
+    'w.latenvallen': "dejar caer (algo se te cae de las manos)", // nieuw, nalezen
+    'w.metopzet': "a propósito (querías hacerlo)", // nieuw, nalezen
+    'w.kapotmaken': "romper, estropear", // nieuw, nalezen
+    'w.aansprakelijk': "responsable (tiene que pagar el daño)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "el seguro de responsabilidad civil (paga si rompes algo de otra persona en tu tiempo libre)", // nieuw, nalezen
+    'w.verstandig': "sensato (una buena idea)", // nieuw, nalezen
+    's.breaking.1': "He roto algo sin querer.", // nieuw, nalezen
+    's.breaking.2': "Quiero avisar del daño enseguida.", // nieuw, nalezen
+    's.breaking.3': "¿Quién paga el daño?", // nieuw, nalezen
+    'c.breaking.q': "¿Qué ha pasado?", // nieuw, nalezen
+    'c.breaking.a': "El escáner se ha caído. Está roto.", // nieuw, nalezen
+    'c.breaking': "Algo roto: ¿quién paga?", // nieuw, nalezen
+    'c.breaking.b': "¿Has roto algo en el trabajo sin querer? Avisa enseguida. Normalmente el daño lo paga la empresa, no tú. Puede ser distinto si lo hiciste a propósito, o si sabías que era muy peligroso. ¿Has roto algo de otra persona en tu tiempo libre? Entonces muchas veces tienes que pagar tú. Para eso es el seguro de responsabilidad civil (aansprakelijkheidsverzekering). No es obligatorio, pero es sensato. ¿Tu empresa quiere quitarte dinero del sueldo por un daño? No firmes enseguida. Pide ayuda primero, por ejemplo en el Juridisch Loket. Es información general. Para tu situación: pregunta al sindicato, al Juridisch Loket o a FairWork.", // nieuw, nalezen
+    'c.breaking.p': "¿Tengo que pagar yo este daño?", // nieuw, nalezen
+    'c.breaking.s': "Se te cae un escáner en el trabajo. Está roto. ¿Qué haces?", // nieuw, nalezen
+    'c.breaking.o1': "Avisas enseguida a tu encargado.", // nieuw, nalezen
+    'c.breaking.o2': "Dejas el escáner en su sitio, y no dices nada.", // nieuw, nalezen
+    'c.breaking.o3': "Dices que lo ha hecho tu compañero.", // nieuw, nalezen
+    'c.breaking.w': "Le puede pasar a cualquiera. Avisa enseguida: normalmente el daño lo paga la empresa, no tú.", // nieuw, nalezen
     'l.agencyhome': "La vivienda y la ayuda", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "la vivienda (un sitio para vivir, que organiza la agencia)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "el compañero de piso (una persona que vive en la misma casa)", // nieuw, nalezen // nagelezen AI 28 nov

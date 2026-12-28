@@ -35,6 +35,7 @@ const SEAMS: [whole: string, at: number | number[]][] = [
   ['schoonmaakmiddel', 10],
   ['identiteitsbewijs', 11],
   ['zorgverzekering', 4],
+  ['aansprakelijkheidsverzekering', [13, 18]],
   ['belastingdienst', 9],
   ['verpleegkundige', 8],
   ['bedrijfsleider', 8],

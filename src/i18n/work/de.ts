@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Nichts: Du fährst ja jeden Tag mit dem Bus.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Fahr nicht mehr mit dem Bus, und geh zu Fuß.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Vom Mindestlohn dürfen nur Miete und Krankenversicherung abgehen, und nur mit deinem schriftlichen Ja. Die Gewerkschaft oder das Juridisch Loket kann dir helfen.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Du machst etwas kaputt", // nieuw, nalezen
+    'w.latenvallen': "fallen lassen (etwas fällt dir aus den Händen)", // nieuw, nalezen
+    'w.metopzet': "mit Absicht (du wolltest es tun)", // nieuw, nalezen
+    'w.kapotmaken': "kaputt machen", // nieuw, nalezen
+    'w.aansprakelijk': "haftbar (muss den Schaden bezahlen)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "die Haftpflichtversicherung (sie zahlt, wenn du in deiner Freizeit etwas von anderen kaputt machst)", // nieuw, nalezen
+    'w.verstandig': "vernünftig (eine gute Idee)", // nieuw, nalezen
+    's.breaking.1': "Ich habe aus Versehen etwas kaputt gemacht.", // nieuw, nalezen
+    's.breaking.2': "Ich möchte den Schaden sofort melden.", // nieuw, nalezen
+    's.breaking.3': "Wer bezahlt den Schaden?", // nieuw, nalezen
+    'c.breaking.q': "Was ist passiert?", // nieuw, nalezen
+    'c.breaking.a': "Der Scanner ist heruntergefallen. Er ist kaputt.", // nieuw, nalezen
+    'c.breaking': "Etwas kaputt: Wer bezahlt?", // nieuw, nalezen
+    'c.breaking.b': "Hast du bei der Arbeit aus Versehen etwas kaputt gemacht? Melde es sofort. Meistens bezahlt dein Arbeitgeber den Schaden, nicht du. Das kann anders sein, wenn du es mit Absicht getan hast oder wusstest, dass es sehr gefährlich war. Hast du in deiner Freizeit etwas von anderen kaputt gemacht? Dann musst du oft selbst bezahlen. Dafür ist die Haftpflichtversicherung (aansprakelijkheidsverzekering). Sie ist nicht Pflicht, aber vernünftig. Will dein Arbeitgeber wegen eines Schadens Geld von deinem Lohn abziehen? Unterschreib nicht sofort. Hol dir zuerst Hilfe, zum Beispiel beim Juridisch Loket. Allgemeine Informationen. Für deine Situation: Frag die Gewerkschaft, das Juridisch Loket oder FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Muss ich diesen Schaden selbst bezahlen?", // nieuw, nalezen
+    'c.breaking.s': "Dir fällt bei der Arbeit ein Scanner herunter. Er ist kaputt. Was machst du?", // nieuw, nalezen
+    'c.breaking.o1': "Melde es sofort deinem Vorgesetzten.", // nieuw, nalezen
+    'c.breaking.o2': "Leg den Scanner zurück, und sag nichts.", // nieuw, nalezen
+    'c.breaking.o3': "Sag, dass es dein Kollege war.", // nieuw, nalezen
+    'c.breaking.w': "Das kann allen passieren. Melde es sofort: Meistens bezahlt dein Arbeitgeber den Schaden, nicht du.", // nieuw, nalezen
     'l.agencyhome': "Wohnen und Hilfe", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "die Unterkunft (ein Ort zum Wohnen, den die Zeitarbeitsfirma organisiert)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "der Mitbewohner (eine Person, die im selben Haus wohnt)", // nieuw, nalezen // nagelezen AI 28 nov

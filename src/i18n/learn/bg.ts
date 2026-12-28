@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Питат за начало на ново място: да, и въпрос за часа.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Казват, че работата спира: добре, и молба за друга работа.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Казват за удръжка: въпрос дали е разрешено, и проверка.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Питат какво се е случило: казваш честно какво е паднало и че е счупено.", // nieuw, nalezen
     'c.agencyhome.a.why': "Казват ти да напуснеш скоро: срокът е кратък и първо търсиш съвет.", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Графикът се промени: добре, и въпрос кой ден.", // nieuw, nalezen // nagelezen AI 28 nov

@@ -112,7 +112,7 @@ Bijna elke tip eindigt met een van deze drie vaste slotregels:
 | Slotregel (Engels, letterlijk) | Bij welke tips | Waarom deze |
 |---|---|---|
 | *General information. For your situation: ask your employer, the union or the Juridisch Loket.* | c.accident, c.agency, c.hirer, c.phases, c.aiplan, c.bsn, c.carjob, c.contract, c.diploma, c.extra, c.findwork, c.greensafe, c.health, c.illness, c.insurance, c.jobends, c.kids, c.leave, c.letters, c.payslip, c.permit, c.power, c.sick, c.site, c.transit, c.workshop, c.ww | rechten en regels uit de wet |
-| *General information. For your situation: ask the union, the Juridisch Loket or FairWork.* | c.agencyhome, c.deductions, c.gethelp, c.harvest, c.housing, c.newjob, c.rights, c.road, c.warning | de werkgever of het bureau kan zelf het probleem zijn, dus we sturen niet terug naar de werkgever |
+| *General information. For your situation: ask the union, the Juridisch Loket or FairWork.* | c.agencyhome, c.breaking, c.deductions, c.gethelp, c.harvest, c.housing, c.newjob, c.rights, c.road, c.warning | de werkgever of het bureau kan zelf het probleem zijn, dus we sturen niet terug naar de werkgever |
 | *Rules differ per company: ask your supervisor what the rules are where you work.* | c.callin, c.clock, c.hygiene, c.line, c.privacy, c.smoking | huisregels |
 | (geen slotregel) | c.bike, c.boundaries, c.certs, c.doctor, c.gear, c.gossip, c.interview, c.notyet, c.respect, c.unsafe | gedragstips; sommige noemen zelf een loket |
 
@@ -2128,6 +2128,50 @@ ______________________________________________________________
 - „Tax and premiums come off by law”: is dit genoeg, of moeten pensioenpremie (StiPP) en loonbeslag ook genoemd worden?
 - De situatie gaat over kosten voor de bus van het minimumloon. Is het goede antwoord „this is not allowed” zo stellig houdbaar?
 - Nieuw op 24 december 2026, de zorgverzekering (Zvw art. 2; Rijksoverheid, 4 maart 2026: binnen 4 maanden, bewust niet als getal in de tip; Cao voor Uitzendkrachten 2026-2028, art. 49). Klopt „Health insurance does not always come with the job” en „arrange it yourself quickly”, ook voor wie kort in Nederland werkt?
+
+**Oordeel deskundige:**
+
+- [ ] klopt
+- [ ] aanpassen: ______________________________________________
+
+Opmerkingen:
+
+______________________________________________________________
+
+______________________________________________________________
+
+---
+
+### c.breaking — Something broken: who pays? (nieuw, 28 december 2026)
+
+*Unit „Werken via een uitzendbureau”, les „You break something” (`l.breaking`)*
+
+**Samenvatting (NL):** Maak je op je werk per ongeluk iets kapot? Meld het meteen. Meestal betaalt de werkgever de schade, niet jij. Dat kan anders zijn bij opzet, of als je wist dat het heel gevaarlijk was. Maak je in je vrije tijd iets van een ander kapot, dan moet je vaak zelf betalen; daarvoor is de aansprakelijkheidsverzekering, die niet verplicht maar wel verstandig is. Wil de werkgever geld van je loon halen voor schade? Teken niet meteen en vraag eerst hulp.
+
+**Tekst (Engels, wordt vertaald):**
+
+> Did you break something at work by accident? Report it straight away. Usually your employer pays for the damage, not you. That can be different if you did it on purpose, or knew it was very dangerous. Did you break something of someone else in your free time? Then you often have to pay yourself. Liability insurance (aansprakelijkheidsverzekering) is for that. It is not compulsory, but it is sensible. Does your employer want to take money off your pay for damage? Do not sign straight away. Ask for help first, for example at the Juridisch Loket.
+>
+> *General information. For your situation: ask the union, the Juridisch Loket or FairWork.*
+
+**Grondslag (onze lezing):** Schade aan de werkgever of aan een derde bij het werk: BW 7:661 lid 1 (de werknemer is niet aansprakelijk tegenover de werkgever, behalve bij opzet of bewuste roekeloosheid) en BW 6:170 (de werkgever is aansprakelijk tegenover de derde). Afwijken ten nadele van de werknemer: alleen schriftelijk en voor zover de werknemer verzekerd is (BW 7:661 lid 2). Verrekenen met loon: BW 7:632. Vrije tijd: BW 6:162. Verzekering niet verplicht: geen wet die haar eist. **De wettekst is alleen in zoekresultaten en commentaren gelezen, niet op wetten.overheid.nl.** Er is geen pagina van de overheid gevonden, dus de tip toont geen „Bron”.
+
+**Zeg het zo (Nederlands):** „Moet ik deze schade zelf betalen?” — *Do I have to pay for this damage myself?*
+
+**Situatie in de les:** You drop a scanner at work. It is broken. What do you do?  
+**Goede antwoord:** Tell your supervisor straight away.  
+**Uitleg na het antwoord (`c.breaking.w`):** An accident can happen to anyone. Report it straight away: usually your employer pays for the damage, not you.
+
+**Uitleg bij het gesprekje (`c.breaking.a.why`):** „Wat is er gebeurd?” → „De scanner is gevallen. Hij is kapot.”: Asked what happened: you say what fell, and that it is broken.
+
+**⚠ Getallen en termijnen:** geen getallen in de tip.
+
+**Onze eigen vraag hierbij:**
+- Klopt „usually your employer pays” ook als een uitzendkracht schade maakt bij de inlener?
+- Wanneer mag het uitzendbureau of de inlener schade van het loon halen?
+- Moet de tip zeggen dat een contract kan afwijken (schriftelijk, en alleen voor zover je verzekerd bent)?
+- Is „knew it was very dangerous” een goede, eenvoudige uitleg van bewuste roekeloosheid?
+- Moet er iets bij over schade met een auto of bestelbus?
 
 **Oordeel deskundige:**
 

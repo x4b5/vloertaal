@@ -99,6 +99,7 @@ const DUTCH_IN_TIP: Readonly<Record<string, readonly string[]>> = {
   'c.dates': ['juni'],
   'c.illness': ['ABU', 'NBBU'],
   'c.deductions': ['polis'], // "police" in Turkish
+  'c.breaking': ['aansprakelijkheidsverzekering'],
   'be.c.letters': ['CAW'],
   'be.c.housing': ['CAW'],
 };

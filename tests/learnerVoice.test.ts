@@ -17,6 +17,7 @@ const chats = [...allLessons, ...allRegionUnits('taal').flatMap((u) => u.lessons
  *  Zuid-Limburg": recorded on the next 'Record ElevenLabs voices' run (the phone voice says them meanwhile). */
 const PENDING_RECORDING = new Set<string>([
   // Add a new reply here until the next 'Record ElevenLabs voices' run.
+  'De scanner is gevallen. Hij is kapot.', // l.breaking (28 December 2026)
   // Every sector unit at four lessons (17 new lessons, 14 November 2026):
   'Negentig centimeter. Ik schrijf het op.',
   'Ja. De band stond een half uur stil.',

@@ -99,6 +99,7 @@ const HOOKS = ['w.huur', 'w.borg', 'w.boete', 'w.verlof', 'w.wachtdag', 'w.bruto
   'w.digid', 'w.activeren', 'w.activeringscode', 'w.machtigen', 'w.berichtenbox', 'w.kwartaal', 'w.schatten', 'w.stopzetten',
   'w.verbieden', 'w.maatschappelijkwerker', 'w.opvang', 'w.scheiding', 'w.steunen',
   'w.binnenblijven', 'w.evacueren', 'w.ramp', 'w.houdbaar',
+  'w.aansprakelijkheidsverzekering', // the umbrella over a broken television (l.breaking, 28 December 2026)
 ];
 
 describe('memory pictures', () => {

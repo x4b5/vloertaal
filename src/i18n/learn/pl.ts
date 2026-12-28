@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Pytanie o start w nowym miejscu: tak, i pytanie o godzinę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Wiadomość, że praca się kończy: dobrze, i prośba o inną pracę.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Wiadomość o potrąceniu: pytanie, czy to dozwolone, i sprawdzenie.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Pytanie, co się stało: uczciwa odpowiedź, co spadło i że jest zepsute.", // nieuw, nalezen
     'c.agencyhome.a.why': "Polecenie szybkiej wyprowadzki: to krótko, i najpierw rada.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Wiadomość o zmianie w grafiku: zgoda i pytanie o dzień.", // nieuw, nalezen // nagelezen AI 28 nov

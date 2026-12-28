@@ -287,6 +287,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Pedem para começar num sítio novo: sim, e uma pergunta sobre a hora.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Dizem que o trabalho acaba: está bem, e pedes outro trabalho.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Falam de um desconto: perguntas se é permitido, e confirmas.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Perguntam o que aconteceu: dizes com sinceridade o que caiu, e que está partido.", // nieuw, nalezen
     'c.agencyhome.a.why': "Dizem para sair em breve: é pouco tempo, e primeiro pedes conselho.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Dizem-te que o horário mudou: está bem, e perguntas que dia.", // nieuw, nalezen // nagelezen AI 28 nov

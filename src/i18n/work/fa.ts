@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "هیچ کاری نمی‌کنی: هر روز سوار اتوبوس می‌شوی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "دیگر سوار اتوبوس نمی‌شوی، و پیاده می‌روی.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "از حداقل دستمزد فقط اجاره و بیمهٔ درمانی را می‌شود کم کرد، و فقط با موافقت کتبی تو. اتحادیهٔ کارگری یا Juridisch Loket می‌تواند کمکت کند.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "چیزی را خراب می‌کنی", // nieuw, nalezen
+    'w.latenvallen': "از دست انداختن (چیزی از دستت می‌افتد)", // nieuw, nalezen
+    'w.metopzet': "از عمد (می‌خواستی این کار را بکنی)", // nieuw, nalezen
+    'w.kapotmaken': "خراب کردن، شکستن", // nieuw, nalezen
+    'w.aansprakelijk': "مسئول (باید خسارت را بپردازد)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "بیمهٔ مسئولیت (اگر در وقت آزادت چیزی از کس دیگری را خراب کنی، پولش را می‌دهد)", // nieuw, nalezen
+    'w.verstandig': "عاقلانه (فکر خوب)", // nieuw, nalezen
+    's.breaking.1': "ناخواسته چیزی را خراب کردم.", // nieuw, nalezen
+    's.breaking.2': "می‌خواهم خسارت را فوراً گزارش بدهم.", // nieuw, nalezen
+    's.breaking.3': "چه کسی خسارت را می‌پردازد؟", // nieuw, nalezen
+    'c.breaking.q': "چه اتفاقی افتاده؟", // nieuw, nalezen
+    'c.breaking.a': "اسکنر افتاد. خراب شده است.", // nieuw, nalezen
+    'c.breaking': "چیزی خراب شد: چه کسی می‌پردازد؟", // nieuw, nalezen
+    'c.breaking.b': "سر کار ناخواسته چیزی را خراب کردی؟ فوراً گزارش بده. معمولاً کارفرما خسارت را می‌پردازد، نه تو. اگر از عمد این کار را کردی، یا می‌دانستی که خیلی خطرناک است، ممکن است فرق کند. در وقت آزادت چیزی از کس دیگری را خراب کردی؟ پس اغلب باید خودت بپردازی. بیمهٔ مسئولیت (aansprakelijkheidsverzekering) برای همین است. اجباری نیست، ولی عاقلانه است. کارفرما می‌خواهد به خاطر خسارت از حقوقت پول کم کند؟ فوراً امضا نکن. اول کمک بگیر، مثلاً از Juridisch Loket. اطلاعات کلی. برای وضعیت خودت: از اتحادیهٔ کارگری، Juridisch Loket یا FairWork بپرس.", // nieuw, nalezen
+    'c.breaking.p': "آیا باید این خسارت را خودم بپردازم؟", // nieuw, nalezen
+    'c.breaking.s': "سر کار یک اسکنر از دستت می‌افتد. خراب شده است. چه کار می‌کنی؟", // nieuw, nalezen
+    'c.breaking.o1': "فوراً به سرپرستت خبر می‌دهی.", // nieuw, nalezen
+    'c.breaking.o2': "اسکنر را سر جایش می‌گذاری، و چیزی نمی‌گویی.", // nieuw, nalezen
+    'c.breaking.o3': "می‌گویی که همکارت این کار را کرد.", // nieuw, nalezen
+    'c.breaking.w': "برای هر کسی ممکن است پیش بیاید. فوراً گزارش بده: معمولاً کارفرما خسارت را می‌پردازد، نه تو.", // nieuw, nalezen
     'l.agencyhome': "مسکن و کمک", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "مسکن (جای زندگی که شرکت کاریابی جور می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "هم‌خانه (کسی که در همان خانه زندگی می‌کند)", // nieuw, nalezen // nagelezen AI 28 nov

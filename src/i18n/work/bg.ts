@@ -4338,6 +4338,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Нищо: нали всеки ден пътуваш с буса.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Спираш да пътуваш с буса и ходиш пеша.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "От минималната заплата може да се удържат само наемът и здравната застраховка, и само с твое писмено съгласие. Синдикатът или Juridisch Loket могат да ти помогнат.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Счупваш нещо", // nieuw, nalezen
+    'w.latenvallen': "изпускам (нещо пада от ръцете ти)", // nieuw, nalezen
+    'w.metopzet': "нарочно (искаш да го направиш)", // nieuw, nalezen
+    'w.kapotmaken': "счупвам, развалям", // nieuw, nalezen
+    'w.aansprakelijk': "отговорен (трябва да плати щетата)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "застраховката „Гражданска отговорност“ (плаща, ако в свободното си време счупиш чужда вещ)", // nieuw, nalezen
+    'w.verstandig': "разумно (добра идея)", // nieuw, nalezen
+    's.breaking.1': "Без да искам, счупих нещо.", // nieuw, nalezen
+    's.breaking.2': "Искам веднага да съобщя за щетата.", // nieuw, nalezen
+    's.breaking.3': "Кой плаща щетата?", // nieuw, nalezen
+    'c.breaking.q': "Какво се е случило?", // nieuw, nalezen
+    'c.breaking.a': "Скенерът падна. Счупен е.", // nieuw, nalezen
+    'c.breaking': "Нещо счупено: кой плаща?", // nieuw, nalezen
+    'c.breaking.b': "Счупи нещо на работа, без да искаш? Съобщи веднага. Обикновено щетата я плаща работодателят, а не ти. Може да е различно, ако е било нарочно или ако ти е било ясно, че е много опасно. Счупи чужда вещ в свободното си време? Тогава често трябва да платиш ти. За това е застраховката „Гражданска отговорност“ (aansprakelijkheidsverzekering). Не е задължителна, но е разумна. Работодателят иска да удържи пари от заплатата ти за щета? Не подписвай веднага. Първо потърси помощ, например от Juridisch Loket. Това е обща информация. За твоя случай питай синдиката, Juridisch Loket или FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Трябва ли аз да платя тази щета?", // nieuw, nalezen
+    'c.breaking.s': "Изпускаш скенер на работа. Счупен е. Какво правиш?", // nieuw, nalezen
+    'c.breaking.o1': "Веднага съобщаваш на прекия си ръководител.", // nieuw, nalezen
+    'c.breaking.o2': "Връщаш скенера на място и не казваш нищо.", // nieuw, nalezen
+    'c.breaking.o3': "Казваш, че го е направил колега.", // nieuw, nalezen
+    'c.breaking.w': "На всеки може да се случи. Съобщи веднага: обикновено щетата я плаща работодателят, а не ти.", // nieuw, nalezen
     'l.agencyhome': "Жилище и помощ", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "жилището (място за живеене, уредено от агенцията)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "съквартирантът (човек, който живее в същата къща)", // nieuw, nalezen // nagelezen AI 28 nov

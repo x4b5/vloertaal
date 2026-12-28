@@ -289,6 +289,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "Ți se cere să începi într-un loc nou: da, și o întrebare despre oră.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "Ți se spune că munca se oprește: bine, și ceri altă muncă.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "Ți se spune de o reținere: întrebi dacă e permisă și verifici.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "Întrebarea e ce s-a întâmplat: spui sincer ce a căzut și că e stricat.", // nieuw, nalezen
     'c.agencyhome.a.why': "Ți se spune să pleci curând: e puțin timp, și ceri întâi un sfat.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "Ți se spune că programul s-a schimbat: spui bine și întrebi ce zi.", // nieuw, nalezen // nagelezen AI 28 nov

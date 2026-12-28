@@ -287,6 +287,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "On demande de commencer ailleurs : oui, et une question sur l’heure.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.phases.a.why': "On dit que la mission s’arrête : d’accord, et on demande un autre travail.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.a.why': "On parle d’une retenue : on demande si c’est permis, et on vérifie.", // nieuw, nalezen // nagelezen AI 28 nov
+    'c.breaking.a.why': "On demande ce qui s’est passé : tu dis honnêtement ce qui est tombé, et que c’est cassé.", // nieuw, nalezen
     'c.agencyhome.a.why': "On dit de partir bientôt : c’est court, et on demande d’abord conseil.", // nieuw, nalezen // nagelezen AI 28 nov
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "On dit que le planning a changé : d’accord, et quel jour.", // nieuw, nalezen // nagelezen AI 28 nov

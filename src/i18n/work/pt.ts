@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Nada: vais de carrinha todos os dias.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Deixas de ir de carrinha, e vais a pé.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Do salário mínimo só podem ser descontados a renda e o seguro de saúde, e só com o teu sim por escrito. O sindicato ou o Juridisch Loket podem ajudar-te.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Partes alguma coisa", // nieuw, nalezen
+    'w.latenvallen': "deixar cair (uma coisa cai-te das mãos)", // nieuw, nalezen
+    'w.metopzet': "de propósito (querias fazê-lo)", // nieuw, nalezen
+    'w.kapotmaken': "partir, estragar", // nieuw, nalezen
+    'w.aansprakelijk': "responsável (tem de pagar o dano)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "o seguro de responsabilidade civil (paga se partires uma coisa de outra pessoa no teu tempo livre)", // nieuw, nalezen
+    'w.verstandig': "sensato (uma boa ideia)", // nieuw, nalezen
+    's.breaking.1': "Parti uma coisa sem querer.", // nieuw, nalezen
+    's.breaking.2': "Quero comunicar o dano já.", // nieuw, nalezen
+    's.breaking.3': "Quem paga o dano?", // nieuw, nalezen
+    'c.breaking.q': "O que aconteceu?", // nieuw, nalezen
+    'c.breaking.a': "O leitor caiu. Está partido.", // nieuw, nalezen
+    'c.breaking': "Uma coisa partida: quem paga?", // nieuw, nalezen
+    'c.breaking.b': "Partiste alguma coisa no trabalho sem querer? Comunica logo. Normalmente quem paga o dano é a entidade patronal, não tu. Pode ser diferente se foi de propósito, ou se sabias que era muito perigoso. Partiste uma coisa de outra pessoa no teu tempo livre? Então muitas vezes tens de pagar tu. O seguro de responsabilidade civil (aansprakelijkheidsverzekering) é para isso. Não é obrigatório, mas é sensato. A entidade patronal quer tirar-te dinheiro do salário por causa de um dano? Não assines logo. Pede ajuda primeiro, por exemplo no Juridisch Loket. Informação geral. Para a tua situação: pergunta ao sindicato, ao Juridisch Loket ou à FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Tenho de ser eu a pagar este dano?", // nieuw, nalezen
+    'c.breaking.s': "Deixas cair um leitor no trabalho. Está partido. O que fazes?", // nieuw, nalezen
+    'c.breaking.o1': "Avisas logo o teu chefe.", // nieuw, nalezen
+    'c.breaking.o2': "Pões o leitor no sítio, e não dizes nada.", // nieuw, nalezen
+    'c.breaking.o3': "Dizes que foi o teu colega.", // nieuw, nalezen
+    'c.breaking.w': "Pode acontecer a qualquer pessoa. Comunica logo: normalmente quem paga o dano é a entidade patronal, não tu.", // nieuw, nalezen
     'l.agencyhome': "A casa e a ajuda", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "o alojamento (um sítio para viver, arranjado pela agência)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "o colega de casa (uma pessoa que vive na mesma casa)", // nieuw, nalezen // nagelezen AI 28 nov
