@@ -1533,7 +1533,7 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 /* The hall behind them: scenery in one muted colour, as on the topics' signs (ThemeScene). */
 .cel-place { color: #568f9c; }
 .cel-svg, .streak-svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.fig, .fig-arm, .fig-leg, .fig-hand, .fig-head, .lv-bram, .lv-jada, .lv-shadow, .sk-bram, .sk-jump, .sk-idle, .sk-flame { transform-box: view-box; }
+.fig, .fig-arm, .fig-leg, .fig-hand, .fig-head, .lv-bram, .lv-jada, .lv-shadow, .sk-bram, .sk-flame { transform-box: view-box; }
 .cel-svg, .streak-svg { animation: calm-up 0.3s var(--ease-out) both; }
 /* Blink: the eyes close for a beat every ~3 s. */
 .cel-scene .ch-eyes, .streak-hero .ch-eyes { animation: cel-blink var(--blink, 2.8s) 0.9s infinite; }
@@ -1931,6 +1931,8 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 /* Not !important (the reduced-motion rule must win): a selector stronger than every moving rule
    above ((0,6,0) against at most (0,5,0)), and after them. */
 .card.intro-card.pic-wait .word-pic:has([class*="mv-"]) [class*="mv-"] { animation-play-state: paused; }
+/* The word is said over a picture that stands still (IntroCard, "Luister"). */
+.card.intro-card.pic-still .word-pic:has([class*="mv-"]) [class*="mv-"] { animation: none; }
 .word-emoji { display: inline-flex; align-items: center; justify-content: center; }
 
 /* Drawn word pictures scale with their slot */
@@ -3763,15 +3765,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 }
 /* The colour of its tile (ink; dark ink on the yellow picked tile, also in dark mode). */
 .text-size-a { font-weight: 600; line-height: 1; color: inherit; }
-/* Settings > Weergave: each colour as a round swatch of its floor and its strong colour. Fixed
-   colours on purpose: a swatch shows that palette, whatever the current one is. */
-.theme-swatch { display: block; width: 40px; height: 40px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--edge); }
-/* Floor, ink and the colour's own "doe dit" colour (4 November 2026): the swatch shows what makes
-   each colour its own, not only light or dark. Keep in step with the tokens on :root. */
-.theme-swatch-light { background: linear-gradient(135deg, #eee1cc 50%, #2b2620 50% 72%, #eec46a 72%); }
-.theme-swatch-haven { background: linear-gradient(135deg, #d0e9e8 50%, #0f4c55 50% 72%, #ffd54f 72%); }
-.theme-swatch-werkjas { background: linear-gradient(135deg, #d9e4f3 50%, #1b3354 50% 72%, #ff9f4a 72%); }
-.theme-swatch-dark { background: linear-gradient(135deg, #1b1916 50%, #2f2a25 50% 72%, #ffc414 72%); }
 /* The first run's colour page: Continue pinned at the bottom of the screen, always in view, over
    the full width (the screen's own side padding taken back). */
 /* Fixed px, so the three A's keep their steps whatever the size now is. */
