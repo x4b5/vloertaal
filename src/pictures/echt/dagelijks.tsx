@@ -1,3 +1,4 @@
+import { AMINA, Vat } from '../vak/delen';
 import { Film, Strijkt } from '../film';
 import { drinkglas } from './glazen';
 import { Move, r1 } from '../kit';
@@ -267,7 +268,7 @@ const ontstopperZelf = teken('ontstopper', (p) => {
   p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
-export const ontstopper = () => <>{ontstopperGrond()}<Strijkt dy={-12} n={4} ms={3000} zaag>{ontstopperZelf()}</Strijkt></>;
+export const ontstopper = () => <>{ontstopperGrond()}<Strijkt dy={-12} n={4} ms={3000} zaag>{ontstopperZelf()}<Vat op={[60, 21]} as={-90} s={0.6} arm={[54, -22]} wie={AMINA} /><Vat op={[60, 33]} as={-90} s={0.6} arm={[58, 2]} wie={AMINA} /></Strijkt></>;
 
 const straal = teken('staaflampstraal', (p) => {
   p.p('M330 196L480 96V384L330 284Z', p.lin(330, 0, 480, 0, [0, '#ffe27a', 0.95], [0.5, '#ffeeb0', 0.55], [1, '#fff6d2', 0]));

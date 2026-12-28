@@ -8,7 +8,7 @@ import { kruisschacht, kruisstang, wielboutLos, wielMetMoeren } from '../echt/we
 import { Film } from '../film';
 import { Hand, PAL, SKIN, r1 } from '../kit';
 import { Tick } from '../kitMeer';
-import { Tot, langs, zacht, zet } from './delen';
+import { BRAM, Tot, Vat, langs, zacht, zet } from './delen';
 
 /* Screwing, tightening and checking: turned to the right it goes in. */
 
@@ -40,6 +40,8 @@ function Schroef({ plat, kleur }: { plat: boolean; kleur: string }) {
                 return c > 0.12 && <path key={k} d={`M${r1(x - w)} 74Q${r1(x)} 64 ${r1(x + w)} 74L${r1(x + w * 0.85)} 144Q${r1(x)} 152 ${r1(x - w * 0.85)} 144Z`} fill={kleur} opacity=".86" />;
               })}
             </g>
+            {/* The hand round the handle: it turns it from the wrist */}
+            <g transform={`translate(47 0) scale(${r1((1 - 0.08 * Math.sin((slagen % 1) * Math.PI)) * 100) / 100} 1) translate(-47 0)`}><Vat op={[47, 27]} as={-90} s={0.78} arm={[56, 26]} wie={BRAM} /></g>
           </g>
           {schroeflens()}
           <g transform={`rotate(${r1(a)} 87 43.250)`}>{plat ? platBoven() : kruisBoven()}</g>
