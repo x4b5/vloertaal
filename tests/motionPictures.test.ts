@@ -136,7 +136,7 @@ const MOTION_ROUND4 = [
  * the actions of the units made after round 5, which still stood still.
  */
 const MOTION_ROUND6 = [
-  'w.omvallen', 'w.afzetten', 'w.opvegen', 'w.omlopen', 'w.uitglijden', 'w.knikken', 'w.fotomaken', 'w.fietsen', 'w.wandelen', 'w.weglopen',
+  'w.trekker', 'w.omvallen', 'w.afzetten', 'w.opvegen', 'w.omlopen', 'w.uitglijden', 'w.knikken', 'w.fotomaken', 'w.fietsen', 'w.wandelen', 'w.weglopen',
   'w.binnenkomen', 'w.stofzuigen', 'w.voeren', 'w.uitmesten', 'w.uitlaten', 'w.krabben', 'w.aaien', 'w.borstelen', 'w.aankloppen', 'w.plakken',
   'w.fietspomp', 'w.rijzen', 'w.ventilatie', 'w.strooien', 'w.bui', 'w.storm', 'w.sneeuw', 'w.aanvullen', 'w.verzetten', 'w.inplannen',
   'w.plukken', 'w.steken', 'w.verschuiven', 'w.laadklep', 'w.palletruil', 'w.hoesten', 'w.rechtdoor', 'w.linksaf', 'w.rechtsaf', 'w.wegwijzen',

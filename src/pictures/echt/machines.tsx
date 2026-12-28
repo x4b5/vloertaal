@@ -1,7 +1,8 @@
 import { Move } from '../kit';
 import { Uitsnede } from './gezicht';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
-import { at, blok, r1, teken, tint, type Pt, type Teken } from './teken';
+import { Rol } from './bouw';
+import { at, blok, daar, r1, teken, tint, type Pt, type Teken } from './teken';
 import { GROND, schaduw, Vuilnisauto, vrachtauto } from './voertuigen';
 
 /** Heavy machines from their front corner, the front to the right. */
@@ -20,7 +21,15 @@ function band(p: Teken, r: Plek, x: number, y: number, s: number, d: number, vel
     p.e(x, cy, s * 0.6, s * 0.6, tint(velg, -0.5));
     p.e(x, cy, s * 0.55, s * 0.55, p.lin(x - s * 0.4, cy - s * 0.4, x + s * 0.4, cy + s * 0.4, [0, tint(velg, 0.45)], [0.5, velg], [1, tint(velg, -0.35)]));
     p.e(x, cy, s * 0.24, s * 0.24, tint(velg, -0.3)).e(x, cy, s * 0.15, s * 0.15, '#cfd8dc');
-    for (let i = 0; i < 6; i++) p.e(x + s * 0.38 * Math.cos(i * 1.047), cy + s * 0.38 * Math.sin(i * 1.047), s * 0.04, s * 0.04, '#3a444b');
+    // The wheel nuts and two spokes of shade on the rim, so you see it roll (`Rol`)
+    p.los(
+      <g transform={daar(p.plek, x, cy)}>
+        <Rol>
+          {[0, 180].map((h) => <path key={h} d={`M${r1(-s * 0.07)} ${r1(-s * 0.27)}L${r1(-s * 0.12)} ${r1(-s * 0.52)}H${r1(s * 0.12)}L${r1(s * 0.07)} ${r1(-s * 0.27)}Z`} transform={`rotate(${h})`} fill={tint(velg, -0.45)} opacity=".7" />)}
+          {[0, 60, 120, 180, 240, 300].map((h) => <circle key={h} cy={r1(-s * 0.38)} r={r1(s * 0.04)} transform={`rotate(${h})`} fill="#3a444b" />)}
+        </Rol>
+      </g>,
+    );
   });
 }
 /** A block with rounded edges: top, front and near side in one colour. */
@@ -50,7 +59,7 @@ function glaskooi(p: Teken, r: Plek, x: number, y: number, z: number, l: number,
   stuk(p, r, x - 12, y - 8, z + h, l + 26, b + 16, 16, dak);
 }
 
-export const trekker = teken('trekker', (p) => {
+const trekkerArt = teken('trekker', (p) => {
   const r = kijk(450, 210, 330, { hoek: 36, neer: 10, ver: 1900 });
   schaduw(p, r, 450, 210);
   // The wheels on the far side
@@ -76,6 +85,9 @@ export const trekker = teken('trekker', (p) => {
   p.op(zij(r, GROND, -6), () => p.p('M8 260C28 186 88 170 130 176C180 180 222 206 240 260L222 266C204 220 176 198 126 196C80 194 46 214 26 266Z', p.lin(0, 176, 0, 266, [0, tint(GROEN, 0.4)], [1, tint(GROEN, -0.2)])));
   band(p, r, 378, 6, 62, 36, '#f0c02a', 14);
 });
+
+/** The tractor drives in, its wheels rolling. */
+export const trekker = () => <Move kind="from" dx={-34} dy={-7} once>{trekkerArt()}</Move>;
 
 /** The wheel loader: the bucket on the ground in front, the arms to it, four huge tyres. */
 const shovelArt = teken('shovel', (p) => {
