@@ -20,21 +20,24 @@
 .player[data-fit~='3'] .prompt { font-size: 1.2rem; line-height: 1.2; }
 
 /* ---- A new word's card ---- */
-.player[data-fit~='1'] .intro-card { gap: 8px; padding-bottom: 12px; }
+.player[data-fit~='1'] .intro-card { --card-gap: 8px; gap: 8px; padding-bottom: 12px; }
 .player[data-fit~='1'] .intro-card:has(> .intro-time-btn) { padding-top: 54px; }
 .player[data-fit~='1'] .intro-card svg.emoji-xl { width: 112px; height: 112px; }
 .player[data-fit~='1'] .intro-word-only { padding-bottom: 16px; }
 .player[data-fit~='1'] .intro-say { margin-top: 6px; }
 .player[data-fit~='1'] .intro-bram { width: 80px; height: 93px; }
-.player[data-fit~='2'] .intro-card { gap: 6px; }
+.player[data-fit~='2'] .intro-card { --card-gap: 6px; gap: 6px; }
 .player[data-fit~='2'] .intro-card svg.emoji-xl { width: 88px; height: 88px; }
 .player[data-fit~='2'] .intro-bram { width: 66px; height: 77px; }
 /* The drawing beside "More time" instead of under it. */
 .player[data-fit~='3'] .intro-card:has(> .intro-time-btn):not(.intro-word-only) { padding-top: 10px; }
 .player[data-fit~='3'] .intro-card > svg.emoji-xl { align-self: flex-start; }
+/* "Nog een keer" then stands right beside the drawing (its width and 6 px), clear of "More time". */
+.player[data-fit~='3'] .intro-card > .intro-again { align-self: flex-start; margin-inline: 94px 0; }
 .player[data-fit~='3'] .intro-card .intro-meaning { font-size: 1.125rem; line-height: 1.25; }
 .player[data-fit~='4'] .intro-card svg.emoji-xl { width: 64px; height: 64px; }
-.player[data-fit~='4'] .intro-card { gap: 4px; padding-bottom: 10px; }
+.player[data-fit~='4'] .intro-card > .intro-again { margin-inline-start: 70px; }
+.player[data-fit~='4'] .intro-card { --card-gap: 4px; gap: 4px; padding-bottom: 10px; }
 .player[data-fit~='4'] .intro-card .intro-nl { font-size: 1.6rem; gap: 4px 10px; }
 .player[data-fit~='4'] .intro-card .saying-lines { gap: 4px; }
 .player[data-fit~='4'] .intro-bram { width: 54px; height: 63px; }

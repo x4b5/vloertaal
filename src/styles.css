@@ -1933,20 +1933,6 @@ h1[tabindex="-1"]:focus, .onboarding-title[tabindex="-1"]:focus { outline: none;
 .card.intro-card.pic-wait .word-pic:has([class*="mv-"]) [class*="mv-"] { animation-play-state: paused; }
 .word-emoji { display: inline-flex; align-items: center; justify-content: center; }
 
-/* Dev page /?shot=pictures */
-.pics-page { padding: 16px; max-width: 1200px; margin: 0 auto; }
-.pics-unit { margin: 24px 0 8px; display: flex; align-items: center; gap: 12px; }
-.pics-banner { width: 72px; height: 72px; border-radius: 16px; display: grid; place-items: center; }
-.pics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
-.pics-cell { border: 2px solid var(--line); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
-.pics-row { display: flex; align-items: flex-end; gap: 10px; }
-.pics-nl { font-weight: 600; }
-.pics-id { font-size: 0.75rem; color: var(--muted); font-family: ui-monospace, monospace; }
-.pics-missing { opacity: 0.55; }
-/* Abstract words: no picture in the course; the stored emoji is shown greyed for reference. */
-.pics-abstract { background: var(--line); border-style: dashed; }
-.pics-abstract .pics-row { filter: grayscale(1); opacity: 0.35; }
-.pics-none { font-size: 0.85rem; font-weight: 600; color: var(--muted); letter-spacing: 0.01em; }
 /* Drawn word pictures scale with their slot */
 svg.pic-emoji { width: min(110px, 72%); height: auto; aspect-ratio: 1; }
 svg.emoji-xl { width: 140px; height: 140px; }
@@ -6315,6 +6301,14 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 .intro-time-nl { font-size: 0.78rem; font-weight: 400; color: var(--ink-2); }
 /* The button has its own row: the picture never runs under it. */
 .intro-card:has(> .intro-time-btn) { padding-top: 58px; }
+/* "Nog een keer" (Xavier, 28 December 2026): plays the moving picture again, without the sound. It stands
+   beside the picture's foot and takes no height of its own (the negative margin is its height and the
+   card's gap), so the card keeps its size. Only with a picture that moves, once it has moved. */
+.icon-btn.intro-again {
+  z-index: 1; align-self: flex-end; width: 44px; height: 44px; margin-block-start: calc(-44px - var(--card-gap, 12px)); margin-inline-end: -8px;
+  border: 2px solid var(--line); border-radius: 12px; background: var(--card); color: var(--ink-2);
+}
+.pic-wait .intro-again, .word-pic:not(:has([class*='mv-'])) + .intro-again { display: none; }
 /* Bram, small, under the picture at the start side, with "Zeg het hardop" beside him as what he says.
    He stands in for the lips there, so the line has one sign.
    Who has the turn stands in front (Xavier, 23 December 2026: "een stap terug"): he steps forward to
