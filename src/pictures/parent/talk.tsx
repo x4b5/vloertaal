@@ -1,3 +1,5 @@
+import { Onderarm } from '../mens/hand';
+import { JADA } from '../vak/delen';
 import { Armen, KindPlaats, KindSchrijft, Plaats } from '../echt/tafelmens';
 import { kleedvlak, tafelvlak } from '../echt/aantafel';
 import { meetpost } from '../echt/figspul2';
@@ -91,7 +93,16 @@ export default {
         <rect x="100" y="98" width="14" height="5" rx="1.4" fill={PAL.woodShade} />
         {/* Two rods with ten beads each: five red, five white */}
         <path d="M16 44H104M16 70H104" stroke={PAL.steel} strokeWidth="2" />
-        <Film ms={4400} draw={(t) => <>{row(t, 0.06, 44, 5, 'a')}{row(t, 0.72, 70, 2, 'b')}</>} />
+        <Film ms={4400} draw={(t) => {
+          // A fingertip pushes each bead: on the upper rod from above, on the lower one from below
+          const boven = t < 0.7;
+          const [begin, y, n] = boven ? [0.06, 44, 5] : [0.72, 70, 2];
+          const i = Math.max(0, Math.min(n - 1, Math.floor((t - begin) / 0.12)));
+          const cx = 99.6 - (9 - i) * 7.6 - 10.8 * zacht(t, begin + i * 0.12, begin + i * 0.12 + 0.1) + 4;
+          return <>{row(t, 0.06, 44, 5, 'a')}{row(t, 0.72, 70, 2, 'b')}{t < 1 && (boven
+            ? <Onderarm v="wijs" x={r1(cx + 0.2)} y={y - 30.8} rotate={190} scale={0.5} el={[r1(cx + 14), -90]} {...JADA} />
+            : <Onderarm v="wijs" x={r1(cx - 0.2)} y={y + 30.8} rotate={10} scale={0.5} el={[r1(cx + 14), 200]} {...JADA} />)}</>;
+        }} />
         <Shine d="M13 30V52" width={2} opacity={0.7} />
       </g>
     );

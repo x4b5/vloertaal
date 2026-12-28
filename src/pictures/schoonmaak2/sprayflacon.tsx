@@ -1,3 +1,5 @@
+import { Onderarm, omDing } from '../mens/hand';
+import { JADA } from '../vak/delen';
 import { sproeifles, sproeimist, sproeitrekker } from '../echt/veertiende';
 import type { JSX } from 'react';
 import { r1 } from '../kit';
@@ -18,6 +20,7 @@ export default {
         <>
           <g transform={`rotate(${r1(17 * trek - 17)} 59 26)`}>{sproeitrekker()}</g>
           {sproeifles()}
+          <Onderarm v="spuit" {...omDing('spuit', [48, 42], 90, 1.1)} scale={1.1} el={[-20, 120]} {...JADA} />
           {mist > 0 && <g opacity={r1(weg * 10) / 10} transform={`translate(82.500 20.500) scale(${r1((0.25 + 0.75 * mist) * 100) / 100}) translate(-82.500 -20.500)`}>{sproeimist()}</g>}
         </>
       );

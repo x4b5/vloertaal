@@ -1,3 +1,5 @@
+import { Onderarm, omDing } from '../mens/hand';
+import { BRAM } from '../vak/delen';
 import type { JSX } from 'react';
 import { sorteergoten, sorteerkap } from './zeventiende';
 import { Arrow, CurveArrow } from '../kitMeer';
@@ -69,6 +71,7 @@ export const afbreekmes = () => (
         <g clipPath="url(#afbreekmes-uit)"><g transform={`translate(${x} 0)`}>{mesBlad()}</g></g>
         {mesLijf()}
         <g transform={`translate(${r1(x * 0.5)} 0)`}>{mesSchuif()}</g>
+        <Onderarm v="mes" {...omDing('mes', [40, 61], 180, 1.15)} scale={1.15} el={[36, 170]} {...BRAM} />
       </g>
     );
   }} />
