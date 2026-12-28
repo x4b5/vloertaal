@@ -212,7 +212,7 @@ const karArt = teken('kar', (p) => {
   for (const x of [50, 370]) wieltje(p, r, x, 14, 26);
 });
 export const kar = () => (
-  <Move kind="from" dx={36} dy={5} once>
+  <g>
     {karArt()}
-  </Move>
+  </g>
 );

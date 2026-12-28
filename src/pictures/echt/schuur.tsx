@@ -100,7 +100,7 @@ const kar = teken('oogstkar', (p) => {
 export const plukkar = () => (
   <g>
     {buizen()}
-    <Move kind="from" dx={-26} dy={-4} once>{kar()}</Move>
+    <g>{kar()}</g>
   </g>
 );
 

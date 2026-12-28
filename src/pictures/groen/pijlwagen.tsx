@@ -1,6 +1,5 @@
 import { pijlkar } from '../echt/eenendertigste';
 import type { JSX } from 'react';
-import { Move } from '../kit';
 
 export default {
   // "de pijlwagen": the arrow trailer (a trailer with a big arrow that warns drivers) — a yellow road trailer
@@ -9,9 +8,9 @@ export default {
   // On the intro card the trailer rolls in from the right (towed by its drawbar) and stops: once, slowly.
   'w.pijlwagen': () => (
     <g strokeLinejoin="round">
-      <Move kind="slow" dx={40} once>
+      <g>
         {pijlkar()}
-      </Move>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

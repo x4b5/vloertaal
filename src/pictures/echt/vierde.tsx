@@ -141,7 +141,7 @@ export const kiespijn = (wang: JSX.Element) => <Bust who="henk" look="l" x={52} 
 export const lekkeband = () => (
   <g>
     {fietsLek()}
-    <Motion x={104} y={96} dir={-20} spread={70} n={3} len={6} gap={4} color={PAL.sky} width={3} />
+    <Motion x={106} y={97} dir={-20} spread={70} n={3} len={5} gap={3} color={PAL.sky} width={3} />
   </g>
 );
 export const nakijken = () => (

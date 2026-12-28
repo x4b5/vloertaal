@@ -1,6 +1,5 @@
 import { postwagen } from '../echt/tweeentwintigste';
 import type { JSX } from 'react';
-import { Move } from '../kit';
 
 export default {
   // "de postkar": the post trolley — a blue trolley on four wheels with a push handle on the right: a
@@ -8,9 +7,9 @@ export default {
   // On the intro card: the trolley rolls in from the right, handle first behind it, and stops (once, slowly).
   'w.postkar': () => (
     <g strokeLinejoin="round">
-      <Move kind="slow" dx={40} once>
+      <g>
       {postwagen()}
-      </Move>
+      </g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
