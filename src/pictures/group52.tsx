@@ -21,6 +21,7 @@ import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
 import type { JSX } from 'react';
 import { Figure } from './bust';
+import { Vuist } from './vuist';
 import { Arrow, CurveArrow } from './kitMeer';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
 
@@ -170,15 +171,17 @@ export default {
       <Ground cx={62} cy={110} rx={46} ry={4} />
       <Move kind="drop" dy={-34} once>
         <g transform="rotate(9 86 94)">
-          <Box x={70} y={80} w={30} h={26} depth={9} />
+          <Box x={66} y={80} w={30} h={26} depth={9} />
         </g>
       </Move>
       <Move kind="show">
-        <path d="M76 56V68M87 52V66M98 56V68" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".8" />
+        <path d="M77 62V72M88 60V71M99 62V72" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" opacity=".8" />
       </Move>
-      {/* Her arms still out in front of her, the hands open */}
-      <Figure who="jada" x={38} y={110} s={1} step={0.3} expr="thinking" gaze={[1, 1]} near={[[13, -58], [30, -66]]} far={[[16, -61], [31, -67]]} hand={false} />
-      <Hand pose="palm" x={67} y={44.500} rotate={78} mirror scale={0.3} skin={SKIN.jada} arm={0} />
+      {/* She stands at the box, both elbows bent, the hands still where they held it, now open: the far palm, the back of the near hand */}
+      <Figure who="jada" x={46} y={110} s={1} step={0.3} expr="thinking" gaze={[1, 1]} near={[[0, -57.500], [12, -53.500]]} far={[[9, -60], [18, -64]]} hand={false}>
+        <Hand pose="palm" x={17} y={-63.600} rotate={72} mirror scale={0.27} skin={SKIN.jada} arm={0} />
+      </Figure>
+      <Hand pose="side" x={57} y={56.800} rotate={72} mirror scale={0.28} skin={SKIN.jada} arm={0} />
     </g>
   ),
 
@@ -330,27 +333,36 @@ export default {
 
   // "leegmaken": to empty — a grey waste bin held over a big green container and tipped; the rubbish
   // falls out of it into the container, a blue arrow down (round 7, 5 December 2026: before, the bin
-  // alone, and you could not see what was emptied, or into what). On the intro card the hand tips
+  // alone, and you could not see what was emptied, or into what). Since 27 December 2026 Bram does it, one hand
+  // under the bottom and one round the side: two loose hands only lay against it. On the intro card he tips
   // the bin over, then the rubbish is out of it (one fade).
   // Once and slowly (a bin empties: it happens once).
   'w.leegmaken': () => (
     <g strokeLinejoin="round">
-      {bakAchter()}
-      <PaperBall x={90} y={78} s={0.9} />
-      <Move kind="turn" turn={-80} at={[40, 36]} once>
-      <Hand pose="vel" mirror x={6} y={78} rotate={40} scale={0.8} skin={SKIN.bram} sleeve={ORANGE} />
-      <g transform="translate(40 36) rotate(140) translate(-60 -60)">{prulbak()}</g>
-      {/* The fist round the bottom edge of the bin (5 December 2026, pose "grip") */}
-      <Hand pose="grip" x={18.4} y={8.6} rotate={140} scale={0.72} skin={SKIN.bram} sleeve={ORANGE} />
-      </Move>
-      <Move kind="show">
-        <PaperBall x={66} y={62} s={1.1} />
-        <path d="M74 72Q78 60 90 70Q82 72 82 78Z" fill={PAL.yellow} />
-        <rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" />
-      </Move>
-      {/* The front of the container, over what fell in */}
-      {bakVoor()}
-      <Arrow from={[102, 22]} to={[102, 60]} color={PAL.sky} width={6} head={10} />
+      <Ground cx={26} cy={108.500} rx={20} ry={3} />
+      <g transform="translate(18 16.5) scale(.85)">
+        {bakAchter()}
+        <PaperBall x={90} y={78} s={0.9} />
+      </g>
+      <Figure who="bram" x={24} y={108.500} s={0.96} step={0.4} expr="neutral" gaze={[1, 1]} near={[[2, -60], [14.500, -65]]} far={[[9, -56], [16.500, -49.500]]}>
+        {/* The bin in card units */}
+        <g transform="scale(1.0417) translate(-24 -108.5)">
+          <Move kind="turn" turn={-80} at={[40, 48]} once>
+            <g transform="translate(51 53) rotate(125) scale(.55) translate(-60 -60)">{prulbak()}</g>
+          </Move>
+        </g>
+        <Vuist arm={[[9, -56], [16.500, -49.500]]} skin={SKIN.bram[1]} />
+      </Figure>
+      <g transform="translate(18 16.5) scale(.85)">
+        <Move kind="show">
+          <PaperBall x={62} y={62} s={1.1} />
+          <path d="M74 72Q78 60 90 70Q82 72 82 78Z" fill={PAL.yellow} />
+          <rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" />
+        </Move>
+        {/* The front of the container, over what fell in */}
+        {bakVoor()}
+      </g>
+      <Arrow from={[98, 22]} to={[98, 60]} color={PAL.sky} width={6} head={10} />
     </g>
   ),
 

@@ -176,7 +176,7 @@ export function Schrijfarm({ who, x, y, scale: k, elbow: E, pen: [px, py], s, sk
   const W: Pt = [px + s * (57 * c - 6 * z), py + s * (57 * z + 6 * c)];
   return (
     <>
-      {wrap(<WritingHand x={px} y={py} scale={s} rotate={n1(draai)} skin={skin} arm={0} {...(potlood ? { pen: [PAL.yellow, PAL.yellowShade] as [string, string], tip: PAL.card, end: PAL.redLight } : {})} />)}
+      {wrap(<WritingHand x={px} y={py} scale={s} rotate={n1(draai)} skin={skin} arm={0} hoek={-17} len={62} {...(potlood ? { pen: [PAL.yellow, PAL.yellowShade] as [string, string], tip: PAL.card, end: PAL.redLight } : {})} />)}
       <Tafelarm kind={kind} who={who} x={x} y={y} scale={k} side="r" elbow={E} to={[n1(W[0]), n1(W[1])]} sleeve={sleeve} />
     </>
   );

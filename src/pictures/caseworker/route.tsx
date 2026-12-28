@@ -72,7 +72,7 @@ export default {
       <path d="M15 21H33M15 29H28M15 37H24" stroke={PAL.white} strokeWidth="2.8" opacity=".9" />
       {/* Jada, pointing at the board */}
       
-      <Bust who="jada" x={56} y={94} scale={0.52} expr="pleased" talk bold reach={[{ side: 'l', pose: 'press', x: 38, y: 60, rotate: -30, scale: 0.44, mirror: true, elbow: [35, 78] }]} />
+      <Bust who="jada" x={56} y={94} scale={0.52} expr="pleased" talk bold reach={[{ side: 'l', pose: 'press', x: 31, y: 58.5, rotate: -10, scale: 0.44, mirror: true, elbow: [28.5, 71] }]} />
       {/* Her desk */}
       <rect x="34" y="91" width="46" height="27" fill={PAL.woodShade} />
       <rect x="32" y="88.500" width="50" height="6" rx="1" fill={PAL.wood} />
@@ -125,9 +125,9 @@ export default {
       <path d="M106 40H110V56H106Z" fill={PAL.orangeShade} />
       <path d="M76 62H104L111 69L104 76H76Z" fill={PAL.steel} />
       <Bust who="jada" x={40} y={112} scale={0.72} expr="pleased" bold reach={[
-        { side: 'l', pose: 'hold', x: 13, y: 111, rotate: 10, scale: 0.5, mirror: true, elbow: [12, 122], keep: true },
-        { side: 'r', pose: 'hold', x: 70, y: 111, rotate: -8, scale: 0.5, elbow: [72, 122], keep: true, under: (
-          <g transform="translate(0 9) rotate(-3 40 94)">
+        { side: 'r', pose: 'pinch', samen: true, x: 73, y: 110, rotate: -40, scale: 0.5, mirror: true, elbow: [80, 121] },
+        { side: 'l', pose: 'pinch', samen: true, x: 9, y: 113, rotate: 40, scale: 0.5, elbow: [6, 124], keep: true, hold: (
+          <g transform="translate(0 4) rotate(-3 40 94)">
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.line} transform="translate(1 2)" />
             <rect x="15" y="76" width="52" height="38" rx="1.6" fill={PAL.white} />
             <circle cx="28" cy="86" r="5" fill={PAL.sky} />

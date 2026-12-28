@@ -108,11 +108,11 @@ export default {
       <Zijstoel x={19} y={72.6} s={0.95} />
       <Pose who="amina" x={19} y={72.6} s={0.95} expr="neutral" thighFront
         near={[[17, 0.8], [18, 22]]} far={[[15, 1.4], [15.6, 22]]}
-        nearArm={[[6.4, -11.4], [15, -3.6]]} farArm={[[4, -12], [17, -4.4]]} />
+        nearArm={[[2, -11.4], [10.5, -3.4]]} farArm={[[10, -13], [19.5, -4.6]]} />
       <Zijstoel x={77} y={72.6} s={0.95} left />
       <Pose who="jada" x={77} y={72.6} s={0.95} expr="neutral" thighFront left
         near={[[17, 0.8], [18, 22]]} far={[[15, 1.4], [15.6, 22]]}
-        nearArm={[[6.4, -11.4], [15, -3.6]]} farArm={[[4, -12], [17, -4.4]]} />
+        nearArm={[[2, -11.4], [10.5, -3.4]]} farArm={[[10, -13], [19.5, -4.6]]} />
     </g>
   ),
 

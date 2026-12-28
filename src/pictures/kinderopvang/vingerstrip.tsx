@@ -1,7 +1,8 @@
 import { vingerstripDeur } from '../echt/zeventiende';
 import type { JSX } from 'react';
 import { Tick } from '../kitMeer';
-import { Hand, PAL, SKIN } from '../kit';
+import { PAL, SKIN } from '../kit';
+import { HandRug } from '../handrug';
 
 export default {
   // "de vingerstrip": the finger guard — round 8, 5 December 2026: a close-up of the hinge side of an
@@ -12,7 +13,7 @@ export default {
   'w.vingerstrip': () => (
     <g>
       {vingerstripDeur()}
-      <Hand pose="open" x={88} y={96} rotate={-8} scale={0.66} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={70} />
+      <HandRug x={88} y={96} rotate={-10} scale={0.62} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={70} />
       <Tick x={102} y={20} r={13} color={PAL.green} shade={PAL.greenShade} />
     </g>
   ),

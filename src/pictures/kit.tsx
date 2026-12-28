@@ -451,9 +451,8 @@ export const BUST_SLEEVE: Record<CharacterId, [string, string]> = {
  *  - forehead: a flat hand (pose "side") across the forehead, the back of the hand to us (sick, feverish).
  *  - clutch: one hand (pose "hold") round the other upper arm, the fingers round its outside and
  *    the thumb in front (pain there).
- *  - raised: both hands up in front of the chest, palms out (afraid, "stop").
  */
-export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch' | 'raised';
+export type BustArms = 'crossed' | 'shrug' | 'forehead' | 'clutch';
 
 /**
  * A cardboard box seen a little from above and from the right. (x, y) is the top-left corner

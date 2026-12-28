@@ -1,6 +1,6 @@
 import { Strijkt } from './film';
-import { tafelvlak } from './echt/aantafel';
-import { Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
+import { tafelblad, tafelvlak } from './echt/aantafel';
+import { Armen, Plaats, Rusthand, Tafelarm } from './echt/tafelmens';
 import { toetsenvlak } from './echt/eenendertigste';
 import { wachtwoordveld } from './echt/dertigste';
 import { bureaucomputer } from './echt/vijfentwintigste';
@@ -156,35 +156,21 @@ export default {
   ),
 
   // "meekijken": to look along with someone — Amina and Henk, big, bend their heads together over one
-  // small paper held between them: both look at it.
+  // paper on the table between them: both look at it, each a hand on its edge.
   'w.meekijken': () => (
     <g>
-      <Bust
-        who="amina"
-        x={34}
-        y={124}
-        scale={0.62}
-        tilt={14}
-        expr="thinking"
-        reach={[
-          {
-            side: 'l',
-            pose: 'vel',
-            x: 40,
-            y: 125,
-            rotate: 26,
-            scale: 0.42,
-            elbow: [12, 122],
-            mirror: true,
-          },
-        ]}
-      />
-      {/* The sheet between them: each holds an edge, both look at it */}
-      <Bust who="henk" x={86} y={124} scale={0.62} tilt={-14} expr="neutral" reach={[{ side: 'r', pose: 'vel', x: 80, y: 125, rotate: -26, scale: 0.42, elbow: [108, 122], keep: true, hold: (
-        <g transform="rotate(-4 60 96)">
-          <Paper x={41} y={92} w={38} h={26} lines={3} />
-        </g>
-      ) }]} />
+      <Plaats who="amina" x={34} k={0.6}>
+        <Bust who="amina" x={34} y={84} scale={0.6} tilt={12} gaze={[0.5, 1]} />
+      </Plaats>
+      <Plaats who="henk" x={86} k={0.6}>
+        <Bust who="henk" x={86} y={84} scale={0.6} tilt={-12} gaze={[0.6, 1]} />
+      </Plaats>
+      {tafelvlak()}
+      <g transform="translate(60 101) scale(1.3)">{tafelblad()}</g>
+      <Armen who="amina" x={34} k={0.6} wat="r" />
+      <Armen who="amina" x={34} k={0.6} wat="l" />
+      <Armen who="henk" x={86} k={0.6} wat="l" />
+      <Armen who="henk" x={86} k={0.6} wat="r" />
     </g>
   ),
 
@@ -354,7 +340,7 @@ export default {
   'w.mens': () => (
     <g>
       <Ground cx={60} cy={108} rx={26} ry={3.6} />
-      <Figure who="amina" x={60} y={109} s={1.07} step={0.12} expr="joy" near={[[14, -65], [12.6, -52]]} far={[[-15, -65], [-13, -52]]} />
+      <Figure who="amina" x={60} y={109} s={1.07} step={0.12} expr="joy" near={[[17, -60.500], [9.600, -52.500]]} far={[[-17.400, -60.500], [-10, -52.500]]} />
     </g>
   ),
 

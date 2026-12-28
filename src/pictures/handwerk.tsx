@@ -55,17 +55,28 @@ const fine = (d: string, color: string, w = 1) => <path className="pic-fine" d={
  * ring and little finger are curled under the hand, on the paper. About 58 wide at scale 1 without
  * the sleeve. `rotate` turns it all about the pen's point.
  */
-export function WritingHand({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sleeve, arm = 40, pen = [PAL.blue, PAL.blueShade], tip = PAL.mist, end = PAL.slate, len = 56 }: {
+export function WritingHand({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sleeve, arm = 40, pen = [PAL.blue, PAL.blueShade], tip = PAL.mist, end = PAL.slate, len = 56, hoek }: {
   x: number; y: number; scale?: number; rotate?: number; skin?: [string, string]; sleeve?: [string, string];
   /** How far the sleeve runs from the wrist. */
   arm?: number;
   /** The pen: [colour, shade], the cone at its point, its end, its length. */
   pen?: [string, string]; tip?: string; end?: string; len?: number;
+  /** How the pen lies in the hand (default -44): flatter, it rests in the web between the thumb and the index finger. */
+  hoek?: number;
 }) {
   const [s, sh] = skin;
   const wrist: Pt = [55, 5];
   const u: Pt = [0.93, 0.37];
   const off = (d: number): Pt => [wrist[0] + u[0] * d, wrist[1] + u[1] * d];
+  const potlood = (
+    <g transform={`rotate(${hoek ?? -44})`}>
+      <path d="M0 0L10 -3.6V3.6Z" fill={tip} />
+      <path d="M0 0L3.4 -1.3V1.3Z" fill={PAL.ink} />
+      <rect x="9.6" y="-3.7" width={len - 9.6} height="7.4" rx="1.6" fill={pen[0]} />
+      <rect x="9.6" y=".8" width={len - 9.6} height="2.9" rx="1.2" fill={pen[1]} />
+      <rect x={len - 5} y="-3.9" width="7" height="7.8" rx="1.8" fill={end} />
+    </g>
+  );
   return (
     <g transform={`translate(${x} ${y}) rotate(${rotate}) scale(${scale})`}>
       {sleeve && <g transform={`translate(${off(1)}) rotate(-68)`}><MouwIn c={sleeve} w={11} arm={arm} /></g>}
@@ -77,18 +88,12 @@ export function WritingHand({ x, y, scale = 1, rotate = 0, skin = SKIN.bram, sle
       {/* The middle finger, under the pen */}
       <path d={digit([34, -2], [22, 6.4], [12.4, 1.8], 9, 7)} fill={s} />
       {fine('M32 5Q22 9 14 5.4', sh)}
-      {/* The pen */}
-      <g transform="rotate(-44)">
-        <path d="M0 0L10 -3.6V3.6Z" fill={tip} />
-        <path d="M0 0L3.4 -1.3V1.3Z" fill={PAL.ink} />
-        <rect x="9.6" y="-3.7" width={len - 9.6} height="7.4" rx="1.6" fill={pen[0]} />
-        <rect x="9.6" y=".8" width={len - 9.6} height="2.9" rx="1.2" fill={pen[1]} />
-        <rect x={len - 5} y="-3.9" width="7" height="7.8" rx="1.8" fill={end} />
-      </g>
+      {hoek === undefined && potlood}
       {/* The back of the hand, from the knuckles to the wrist */}
       <Shade color={sh} opacity={0.6} at={[48, 14, 26, 9]}>
         <path d="M59 16.3C49 13.6 40 12 32 6L18 -7L24 -15C29 -21.4 36 -21.4 42 -17C49 -11.6 56 -5 65 -0.6Z" fill={s} />
       </Shade>
+      {hoek !== undefined && potlood}
       {/* The thumb, on the near side of the pen */}
       <path d={digit([37, 3.4], [25, 4.4], [13.6, -3.2], 10, 7)} fill={sh} opacity=".85" />
       <path d={digit([37, 1.4], [25, 2.4], [13.8, -5.2], 10, 7)} fill={s} />

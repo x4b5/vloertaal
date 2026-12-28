@@ -13,7 +13,9 @@ export default {
       {/* The hand puts the red can on the top shelf */}
       <Move kind="from" dx={-30} dy={-8} once>
         {benzinekan()}
-        <Hand pose="grip" x={71} y={19.500} rotate={160} scale={0.6} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={84} />
+        {/* The handle on top of the can, through his fist */}
+        <path d="M61 32V27Q61 24 64 24H77Q80 24 80 27V32" fill="none" stroke="#8e1f17" strokeWidth="4" />
+        <Hand pose="grip" x={69} y={15.500} rotate={172} scale={0.52} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={84} />
       </Move>
     </g>
   ),

@@ -7,7 +7,11 @@ import { Arrow, CurveArrow, Tick, Cross } from './kitMeer';
 import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, type Pt } from './kit';
 import { HardHat } from './gear';
 import { BUST_TORSO } from './kit';
-import { Figure, Bust } from './bust';
+import { Figure, Bust, type FigureArm } from './bust';
+import { Vuist } from './vuist';
+
+/** Henk's far arm on the heavy spanner ("voordoen"), near the nut. */
+const SLEUTELARM: FigureArm = [[13, -58], [21, -56.500]];
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -158,14 +162,15 @@ export default {
     <g>
       <CurveArrow from={[42, 26]} to={[78, 26]} bend={10} color={PAL.sky} width={6} head={10} />
       {/* Both arms from the shoulders, a hand on each side of the sheet */}
-      <Bust who="henk" x={95} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'l', pose: 'pinch', x: 82, y: 100, rotate: -52, scale: 0.44, mirror: true, elbow: [78, 119] }]} />
-      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'pinch', x: 38, y: 100, rotate: 52, scale: 0.44, elbow: [42, 119], keep: true, hold: (
+      <Bust who="jada" x={25} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'r', pose: 'vel', x: 51, y: 99, rotate: 4, scale: 0.44, elbow: [50, 119] }]} />
+      <Bust who="henk" x={95} y={120} scale={0.64} expr="pleased" bold reach={[{ side: 'l', pose: 'vel', mirror: true, x: 69, y: 99, rotate: -4, scale: 0.44, elbow: [70, 119], keep: true, hold: (
         <Move kind="from" dx={-10} dy={2} once>
-          <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
-          <rect x="49" y="68" width="22" height="30" rx="1.5" fill={PAL.white} />
-          <path d="M53.4 75.6H66.6M53.4 82.6H66.6M53.4 89.6H62.6" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
+          <rect x="45" y="51" width="30" height="38" rx="1.5" fill={PAL.paperShade} transform="translate(0 2.4)" />
+          <rect x="45" y="51" width="30" height="38" rx="1.5" fill={PAL.white} />
+          <path d="M50 59H70M50 66.6H70M50 74.200H63" stroke={PAL.line} strokeWidth="2.4" strokeLinecap="round" />
         </Move>
       ) }]} />
+      <Hand pose="velduim" x={51} y={99} rotate={4} scale={0.49} skin={SKIN.jada} />
     </g>
   ),
 
@@ -285,13 +290,14 @@ export default {
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
       {/* The pipe on its foot, with the nut */}
       {pijpmoer()}
-      <Figure who="henk" x={28} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[14, -52], [21, -55]]}>
-        {/* The spanner in his hand (drawn in card units), its open end round the nut */}
-        <g transform={`scale(${1 / 0.86}) translate(-28 -105)`}>
+      <Figure who="henk" x={33} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[0, -58], [11, -54.500]]} far={SLEUTELARM}>
+        {/* The heavy spanner in both hands (drawn in card units), its open end round the nut */}
+        <g transform={`scale(${1 / 0.86}) translate(-33 -105)`}>
           <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
             {pijpsleutel()}
           </Move>
         </g>
+        <Vuist arm={SLEUTELARM} skin={SKIN.henk[1]} />
       </Figure>
       {/* The turn */}
       <CurveArrow from={[80, 70]} to={[54, 72]} bend={10} color={PAL.orange} width={4} head={8} />

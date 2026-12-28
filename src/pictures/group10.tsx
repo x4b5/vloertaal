@@ -7,7 +7,8 @@ import { slaapkamer, stadhuis } from './echt/gangen';
 import { kantoorpand } from './echt/spulletjes';
 import { Munt, Telefoon, Zon } from './echt/vast';
 import { Huis, PANNEN, WIT } from './echt/huis';
-import { JAS } from './leven/vreemde';
+import { JAS, VreemdeKop } from './leven/vreemde';
+import { BustBody } from './bustBody';
 import type { JSX, ReactNode } from 'react';
 import { Kop } from './leven/kop';
 import type { CharacterId } from '../components/Characters';
@@ -15,7 +16,7 @@ import { Arrow, Calendar } from './kitMeer';
 import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust, StrangerBust } from './bust';
+import { Bust } from './bust';
 import { WritingHand } from './handwerk';
 
 /** Word pictures, group 10 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -431,13 +432,12 @@ export default {
       <g transform="translate(-15 -28) scale(1.25)">
         {/* Her empty hand, reaching after it, the arm from her shoulder (6 December 2026) */}
         <Bust who="amina" x={28} y={124} scale={0.54} emotion="worried" reach={[{ side: 'r', x: 56, y: 99, rotate: 22, scale: 0.46, elbow: [53, 115] }]} />
-        <StrangerBust x={98} y={124} scale={0.54} emotion="angry" trui={JAS} />
-        <Move kind="from" dx={-30} dy={20} once>
-          {/* His fingers behind the passport, his thumb on it */}
-          <Hand pose="vel" x={77} y={98} rotate={-6} scale={0.5} skin={SKIN.henk} sleeve={JAS} arm={58} />
-          <Passport cx={73} cy={68} s={0.38} rot={8} />
-          <Hand pose="velduim" x={77} y={98} rotate={-6} scale={0.5} skin={SKIN.henk} />
-        </Move>
+        {/* His arm from his shoulder, his fingers behind the passport, his thumb on it; the passport comes to his hand */}
+        <BustBody who="henk" trui={JAS} x={96} y={124} scale={0.54} kop={(look) => <VreemdeKop look={look} emotion="angry" />} reach={[{ side: 'l', pose: 'vel', mirror: true, x: 74, y: 95, rotate: 4, scale: 0.5, elbow: [70.500, 114.500], keep: true, hold: (
+          <Move kind="from" dx={-30} dy={20} once>
+            <Passport cx={76} cy={66} s={0.38} rot={8} />
+          </Move>
+        ) }]} />
         <Move kind="show">
           <Motion x={56} y={64} dir={180} spread={50} n={3} len={7} gap={4} color={PAL.line} width={3.2} />
         </Move>

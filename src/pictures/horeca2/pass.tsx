@@ -36,12 +36,14 @@ export default {
       <rect x="12" y="76" width="96" height="28" fill={PAL.steel} />
       <rect x="12" y="76" width="96" height="3" fill={PAL.slate} opacity="0.5" />
       <Shine d="M18 84V98" width={2.4} opacity={0.6} />
+      {/* The cook's hand (from the kitchen) and the waiter's hand (to the restaurant): the fingers under the rim, the thumb on it */}
+      <Hand pose="vel" x={16} y={67} rotate={90} scale={0.5} skin={SKIN.bram} sleeve={[PAL.white, PAL.paperShade]} arm={40} />
+      <Hand pose="vel" x={104} y={67} rotate={-90} mirror scale={0.5} skin={SKIN.jada} sleeve={[PAL.ink, PAL.slateDark]} arm={40} />
       {/* The plates waiting under the lamps */}
       {dish(44, 66)}
       {dish(76, 66)}
-      {/* The cook's hand (from the kitchen) and the waiter's hand (to the restaurant) */}
-      <Hand pose="side" x={10} y={60} rotate={90} scale={0.5} skin={SKIN.bram} sleeve={[PAL.white, PAL.paperShade]} arm={30} />
-      <Hand pose="side" x={110} y={60} rotate={-90} mirror scale={0.5} skin={SKIN.jada} sleeve={[PAL.ink, PAL.slateDark]} arm={30} />
+      <Hand pose="velduim" x={16} y={67} rotate={90} scale={0.5} skin={SKIN.bram} />
+      <Hand pose="velduim" x={104} y={67} rotate={-90} mirror scale={0.5} skin={SKIN.jada} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

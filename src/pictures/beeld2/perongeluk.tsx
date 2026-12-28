@@ -2,6 +2,7 @@ import { vallendeMok } from '../echt/bijmensen';
 import type { JSX } from 'react';
 import { Ground } from '../kit';
 import { Bust } from '../bust';
+import { handenOp } from '../reiken';
 
 export default {
   // "per ongeluk": by accident (not on purpose) — Bram turns round at the work table and his elbow
@@ -13,7 +14,7 @@ export default {
       {/* The mug tips over the edge of the table, the coffee flies out */}
       {vallendeMok()}
       {/* Bram, startled, a hand to his cheek */}
-      <Bust who="bram" x={86} y={124} scale={0.58} emotion="afraid" bold arms="raised" />
+      <Bust who="bram" x={87.2} y={124} scale={0.52} emotion="afraid" bold reach={handenOp(87.2, 124, 0.52)} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
