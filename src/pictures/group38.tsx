@@ -5,6 +5,7 @@ import { CurveArrow } from './kitMeer';
 import { Box, Ground, Motion, Move, PAL, r1, Sparkle } from './kit';
 import { Doet } from './doet';
 import { Film } from './film';
+import { Reikt } from './reikt';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -23,7 +24,7 @@ export default {
   'w.lichtwerk': () => (
     <g>
       {/* The light box lies on her hand; her arm from the shoulder lifts it with ease (6 December 2026) */}
-      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], move: { kind: 'turn', turn: 24 }, over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
+      <Reikt ms={3200} momenten={[[0, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.18, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.5, { x: 79, y: 78, elbow: [69, 105] }], [0.66, { x: 77, y: 85 }], [0.82, { x: 79, y: 79 }]]} who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
       <Move kind="show">
       <Motion x={93} y={39} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
       </Move>

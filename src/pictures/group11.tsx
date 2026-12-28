@@ -443,7 +443,7 @@ export default {
       <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" gaze={[1.4, -0.7]} flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], move: { kind: 'turn', turn: 16, once: true }, hold: (
+      <Reikt ms={2800} momenten={[[0, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.2, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.64, {}]]} who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], hold: (
         <g transform="translate(59.5 68) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />
