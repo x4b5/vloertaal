@@ -1,6 +1,5 @@
 import { laadruimteScheef, ladingScheef } from '../echt/zeventiende';
 import { vrachtLading } from '../echt/zestiende';
-import { bandOverLading } from '../echt/vijftiende';
 import { ruwmat } from '../echt/werkspul';
 import type { JSX } from 'react';
 import { Arrow } from '../kitMeer';
@@ -69,11 +68,6 @@ export default {
   // an orange marker flag on its outer corner ("lossen" is the arrow out to the floor).
   // On the intro card the platform comes up from the road.
   'w.laadklep': () => <g>{laadklep()}<Move kind="from" dy={12} once>{klepplaat()}</Move></g>,
-
-  // "de spanband": the ratchet strap — a thick orange strap with the steel ratchet buckle in the
-  // middle (the toothed wheel, the strap wound on it, the lever with its black grip) and a steel
-  // J-hook at each end.
-  'w.spanband': bandOverLading,
 
   // "verschuiven": to shift — inside the trailer, seen from the open back: the stack of boxes has
   // slid to the right wall and leans against it; a dashed outline on the floor in the middle shows

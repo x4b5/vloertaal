@@ -117,12 +117,16 @@ export const bandOverLading = teken('spanband', (p) => {
   doos(56, 268, 156, 128); doos(214, 268, 156, 128); doos(56, 138, 156, 128); doos(214, 138, 156, 128);
   // The strap: from the hook at the front, up over the top and down the back
   const O: Stop[] = [[0, '#c65a0c'], [0.3, '#ff9a42'], [0.7, '#ea7a1e'], [1, '#a84f0c']];
-  p.p('M192 138L232 112H270L230 138Z', p.lin(192, 0, 260, 0, ...O)).p('M192 138H230V392H192Z', p.lin(192, 0, 230, 0, ...O)).l('M198 140V390M224 140V390M198 138L238 112M224 138L264 112', '#fff0dc', 2.6, { o: 0.85 }).p('M230 140H238V392H230Z', '#5b3a16', { o: 0.35 });
+  p.p('M192 138L232 112H270L230 138Z', p.lin(192, 0, 260, 0, ...O)).l('M198 138L238 112M224 138L264 112', '#fff0dc', 2.6, { o: 0.85 });
   p.l('M211 390V408C211 420 194 420 194 406', '#2b3338', 11).l('M209 390V406', '#aab6bc', 4);
-  // The ratchet
+});
+/** The ratchet of the strap, and its lever apart. */
+export const ratel = teken('ratel', (p) => {
   p.p('M178 244H244V330H178Z', '#1b2125', { o: 0.4, t: 'translate(6 5)' }).p('M178 238C178 232 184 230 188 230H234C240 230 244 234 244 238V322C244 328 240 330 234 330H188C182 330 178 328 178 322Z', p.lin(178, 0, 244, 0, ...STAAL)).p('M190 242H232V318H190Z', '#39434a');
   p.e(211, 280, 30, 13, p.lin(0, 267, 0, 293, [0, '#ff9a42'], [1, '#a84f0c'])).l('M184 274Q211 262 238 274M184 284Q211 272 238 284', '#ffd9b0', 2.5);
   for (const x of [184, 238]) { p.e(x, 280, 15, 17, '#59656c'); for (let i = 0; i < 9; i++) p.l('M0 -17V-12', '#dfe6e9', 4, { t: `translate(${x} 280) rotate(${i * 40})` }); p.e(x, 280, 6, 7, '#1b2125'); }
+});
+export const ratelHendel = teken('ratelhendel', (p) => {
   p.p('M172 236L160 168C160 160 166 156 174 156H250C258 156 262 160 262 168L250 236H236L244 180H180L186 236Z', p.lin(160, 0, 262, 0, ...STAAL)).p(blok(162, 152, 98, 26, 9), p.lin(0, 152, 0, 178, [0, '#59656c'], [1, '#14191c'])).l('M174 160H248', '#aab6bc', 3);
 });
 

@@ -4,7 +4,7 @@ import { omleiding } from './echt/zestiende';
 import { deukplek } from './echt/elfde';
 import { schade } from './echt/vijfde';
 import { file } from './echt/derde';
-import { PalletFront, Pin } from './gedeeld';
+import { Pin } from './gedeeld';
 import { pakje } from './echt/dagding';
 import { flesGeel } from './echt/gieten';
 import { kratBlauwAchter, kratBlauwVoor } from './echt/kratten';
@@ -61,17 +61,6 @@ import { lossen } from './echt/achterkant';
 const TINT = '#e3f5ff';
 
 /** A flat cardboard box seen from the front (the boxes of "de stelling", ./group4.tsx). */
-function FlatBox({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
-  return (
-    <g>
-      <rect x={x} y={y} width={w} height={h} rx="2" fill={PAL.card} />
-      <rect x={x + w * 0.72} y={y} width={w * 0.28} height={h} rx="2" fill={PAL.cardShade} />
-      <rect x={x + w / 2 - 3} y={y} width="6" height={h * 0.4} fill="#f6dcae" />
-      <path d={`M${x + 2.5} ${y + 2}H${x + w * 0.68}`} stroke="#f6d3a2" strokeWidth="2" strokeLinecap="round" />
-    </g>
-  );
-}
-
 /** A barcode: dark bars of two widths. */
 function Bars({ x, y, h, k = 1 }: { x: number; y: number; h: number; k?: number }) {
   const widths = [2.4, 1.2, 1.2, 2.4, 1.2, 2.4, 1.2, 2.4];
@@ -212,35 +201,6 @@ export default {
   // that stand on a pallet on the floor ("inladen" is an arrow into a van).
   // On the intro card: the box on its pallet comes out of the trailer onto the floor.
   'w.lossen': lossen,
-
-  // "de folie": the wrap — a stack of boxes on a pallet under thin shiny blue film; the roll
-  // stands next to it, the film still on the stack.
-  // On the intro card it plays once and slowly (it happens once: the stack gets wrapped).
-  'w.folie': () => (
-    <g>
-      <Ground cx={58} cy={106} rx={52} ry={4} />
-      <PalletFront x={12} y={92} w={72} />
-      <FlatBox x={16} y={68} w={32} h={24} />
-      <FlatBox x={50} y={68} w={30} h={24} />
-      <FlatBox x={19} y={44} w={28} h={24} />
-      <FlatBox x={49} y={46} w={30} h={22} />
-      {/* On the intro card the film winds up the stack from the pallet */}
-      <Move kind="sag" grow={0.2} once>
-        {/* The film from the stack to the roll */}
-        <path d="M84 46L96 58V98L84 88Z" fill={PAL.ice} opacity=".75" />
-        {/* The film round the stack */}
-        <rect x="11" y="39" width="74" height="56" rx="6" fill={PAL.ice} opacity=".62" />
-        <path d="M11 57H85M11 75H85" stroke={PAL.sky} strokeWidth="2" opacity=".45" />
-        <path d="M22 86L42 48M44 88L58 60" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".8" />
-      </Move>
-      {/* The roll */}
-      <Shade color={PAL.sky} opacity={0.55} at={[112, 78, 8, 30]}>
-        <rect x="94" y="54" width="17" height="50" rx="3.500" fill={PAL.ice} />
-      </Shade>
-      <ellipse cx="102.500" cy="54" rx="8.500" ry="3.600" fill={PAL.sky} />
-      <ellipse cx="102.500" cy="54" rx="3.600" ry="1.600" fill={PAL.cardDark} />
-    </g>
-  ),
 
   // "de vrachtbrief": the waybill — a form with a small truck at the top, rows of what is in the
   // load and a signature; its pink and yellow copies lie under it.

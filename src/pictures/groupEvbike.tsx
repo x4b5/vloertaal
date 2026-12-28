@@ -14,7 +14,6 @@ import apk from './evbike/apk';
 import keurmeester from './evbike/keurmeester';
 import goedgekeurd from './evbike/goedgekeurd';
 import afgekeurd from './evbike/afgekeurd';
-import profielmeter from './evbike/profielmeter';
 import knipperlicht from './evbike/knipperlicht';
 import wasstraat from './evbike/wasstraat';
 import vloermat from './evbike/vloermat';
@@ -23,7 +22,6 @@ import ruit from './evbike/ruit';
 import sleutelkast from './evbike/sleutelkast';
 import kilometerstand from './evbike/kilometerstand';
 import ebike from './evbike/ebike';
-import ketting from './evbike/ketting';
 import binnenband from './evbike/binnenband';
 import plakken from './evbike/plakken';
 import fietspomp from './evbike/fietspomp';
@@ -41,7 +39,6 @@ export default {
   ...keurmeester,
   ...goedgekeurd,
   ...afgekeurd,
-  ...profielmeter,
   ...knipperlicht,
   ...wasstraat,
   ...vloermat,
@@ -50,7 +47,6 @@ export default {
   ...sleutelkast,
   ...kilometerstand,
   ...ebike,
-  ...ketting,
   ...binnenband,
   ...plakken,
   ...fietspomp,

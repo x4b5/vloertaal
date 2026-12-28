@@ -1,7 +1,7 @@
 import { JAS } from '../leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
-import { Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Ground, Move, PAL } from '../kit';
 import { ExclaimMark, Bubble, Tick } from '../kitMeer';
 import { Kruin } from './groen';
 import { metselwerk } from './steen';
@@ -195,28 +195,19 @@ export const opdracht = (hal: JSX.Element) => (
 );
 
 /** A dripping tap over a basin: a hand turns the nut under it with a pair of pliers. */
-const kraanlek = teken('kraanlek', (p) => {
+export const kraanlek = teken('kraanlek', (p) => {
   p.p(blok(20, 340, 440, 26, 5), p.lin(0, 340, 0, 366, [0, '#ffffff'], [1, '#c4d0d6'])).p('M196 340H430C426 402 384 422 312 422S200 402 196 340Z', p.lin(196, 340, 430, 422, [0, '#ffffff'], [0.5, '#e4eaed'], [1, '#a3b1b9'])).p('M206 341H420L408 354H218Z', '#8b98a1');
   // The swan neck, the body with its lever, the nut on the basin
   const d = 'M136 178V120C136 40 312 40 312 124V164'; p.l(d, '#59646c', 38).l(d, '#c4ced4', 30).l(d, '#ffffff', 9, { t: 'translate(-6 -4)' }).p(blok(292, 158, 40, 20, 4), p.lin(292, 0, 332, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c']));
   p.p(blok(110, 164, 54, 124, 7), p.lin(110, 0, 164, 0, [0, '#8b98a1'], [0.3, '#ffffff'], [0.6, '#c4ced4'], [1, '#59646c'])).p('M160 200L214 182L220 194L164 218Z', p.lin(160, 186, 168, 216, [0, '#ffffff'], [1, '#77858f'])).e(137, 164, 27, 7, '#eef2f4');
   p.p('M98 288H176L186 300V324L176 338H98L88 324V300Z', p.lin(88, 0, 186, 0, [0, '#8b98a1'], [0.3, '#f4f7f8'], [0.6, '#aab5bc'], [1, '#4a555c'])).l('M118 289V337M156 289V337', '#59646c', 3);
-  for (const [y, s] of [[184, 0.8], [252, 1.15]] as const) p.p('M0 0C10 16 16 24 16 34A16 16 0 0 1 -16 34C-16 24 -10 16 0 0Z', p.lin(-14, 0, 14, 46, [0, '#bfe6fa'], [1, '#1c78ba']), { t: `translate(312 ${y}) scale(${s})` });
 });
 /** The spanner lies flat round the nut: its near jaw goes in front of it. */
-const kraansleutel = teken('kraansleutel', (p) => {
+export const kraansleutel = teken('kraansleutel', (p) => {
   const staal = p.lin(0, 296, 0, 340, [0, '#ffffff'], [0.4, '#aab5bc'], [1, '#4a555c']);
   p.p('M-40 322L112 302L118 322L-38 346Z', '#22292e', { t: 'translate(2 7)' }).p('M-40 322L112 302L118 322L-38 346Z', staal).l('M-20 334L96 316', '#59646c', 3, { o: 0.7 });
   p.p('M104 300C120 294 136 296 146 302L148 318C176 326 222 324 250 312L268 318C250 342 176 348 136 336C112 330 98 316 104 300Z', '#22292e', { t: 'translate(0 7)' }).p('M104 300C120 294 136 296 146 302L148 318C176 326 222 324 250 312L268 318C250 342 176 348 136 336C112 330 98 316 104 300Z', staal);
 });
-export const reparatie = () => (
-  <g>
-    <g transform="translate(14 0)">{kraanlek()}</g>
-    {kraansleutel()}
-    <Hand pose="fist" x={19} y={98} rotate={-14} scale={0.8} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
-  </g>
-);
-
 /** A shelter outside with a bench and an ash post; the smoker stands by it. */
 const rookhok = teken('rookhok', (p) => {
   p.p('M16 414H464L440 436H-4Z', p.lin(0, 414, 0, 436, [0, '#b7c4cb'], [1, '#8b98a1']));

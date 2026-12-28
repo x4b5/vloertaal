@@ -15,7 +15,6 @@ import stilstand from './proces/stilstand';
 import opstarten from './proces/opstarten';
 import stilzetten from './proces/stilzetten';
 import technischedienst from './proces/technischedienst';
-import onderhoudsmonteur from './proces/onderhoudsmonteur';
 import resetten from './proces/resetten';
 import ploeg from './proces/ploeg';
 import ploegwissel from './proces/ploegwissel';
@@ -41,7 +40,6 @@ export default {
   ...opstarten,
   ...stilzetten,
   ...technischedienst,
-  ...onderhoudsmonteur,
   ...resetten,
   ...ploeg,
   ...ploegwissel,

@@ -15,7 +15,6 @@ import zekering from './techniek/zekering';
 import aardedraad from './techniek/aardedraad';
 import buis from './techniek/buis';
 import teflontape from './techniek/teflontape';
-import vijl from './techniek/vijl';
 import braam from './techniek/braam';
 
 export default {
@@ -30,6 +29,5 @@ export default {
   ...aardedraad,
   ...buis,
   ...teflontape,
-  ...vijl,
   ...braam,
 };

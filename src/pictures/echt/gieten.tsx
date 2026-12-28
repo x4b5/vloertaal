@@ -69,16 +69,21 @@ export const teflon = teken('teflon', (p) => {
 });
 
 /** The tread gauge standing in the groove of a tyre. */
-export const profiel = teken('profiel', (p) => {
+export const profielBand = teken('profielband', (p) => {
   p.v(blok(0, 270, 480, 170), 'none', () => {
     p.e(240, 780, 520, 460, '#0f1417').e(240, 786, 512, 452, p.lin(0, 330, 0, 470, [0, '#59646c'], [0.4, '#2d373e'], [1, '#151b1f']));
     for (const [x, a] of [[24, -24], [84, -17], [144, -10], [336, 10], [396, 17], [456, 24]]) p.g(`translate(${x} ${786 - 452 * Math.sqrt(1 - ((x - 240) / 512) ** 2)}) rotate(${a})`, () => p.p('M-11 -4H11V60C11 72 -11 72 -11 60Z', '#07090b').l('M-12 0V58M12 0V58', '#77858f', 2, { o: 0.6 }));
     p.p('M226 330H254V404C254 416 226 416 226 404Z', '#07090b').l('M225 336V402M255 336V402', '#77858f', 2, { o: 0.6 });
     for (const x of [54, 114, 184, 296, 366, 426]) p.l(`M${x} 372L${x + (x < 240 ? 16 : -16)} 440`, '#0a0d0f', 5, { o: 0.7 });
   });
+});
+/** The pin of the gauge with its slide: they go down into the groove, out of the barrel. */
+export const profielPen = teken('profielpen', (p) => {
   p.p('M236 320H244V398L240 404L236 398Z', p.lin(236, 0, 244, 0, [0, '#ffffff'], [1, '#77858f']));
+  p.p(blok(218, 60, 44, 220, 3), p.lin(218, 0, 262, 0, [0, '#ffffff'], [0.5, '#c4ced4'], [1, '#77858f'])); for (let i = 0; i < 7; i++) p.l(`M222 ${70 + i * 11}H${i % 2 ? 234 : 242}`, '#20282e', 2.4);
+});
+export const profielHuis = teken('profielhuis', (p) => {
   p.p('M176 312H304C310 312 312 316 312 320V330C312 334 310 336 304 336H176C170 336 168 334 168 330V320C168 316 170 312 176 312Z', p.lin(0, 312, 0, 336, [0, '#ffffff'], [0.4, '#aab5bc'], [1, '#4b565e']));
-  p.p(blok(218, 24, 44, 130, 3), p.lin(218, 0, 262, 0, [0, '#ffffff'], [0.5, '#c4ced4'], [1, '#77858f'])); for (let i = 0; i < 9; i++) p.l(`M222 ${36 + i * 11}H${i % 2 ? 234 : 242}`, '#20282e', 2.4);
   p.p(blok(200, 116, 80, 200, 8), '#7a4f08', { t: 'translate(3 3)' }).p(blok(200, 116, 80, 200, 8), p.lin(200, 0, 280, 0, [0, '#ffe08a'], [0.35, '#f2b632'], [1, '#a5740c'])).p(blok(214, 138, 40, 140, 3), '#fffdf2'); for (let i = 0; i < 14; i++) p.l(`M216 ${146 + i * 9.6}H${i % 5 ? 228 : 240}`, '#20282e', 2);
   p.p('M250 196L240 202L250 208Z', '#d5392d').l('M206 126V304', '#ffffff', 4, { o: 0.6 }); for (const y of [288, 296, 304]) p.l(`M208 ${y}H272`, '#7a4f08', 2, { o: 0.6 });
 });
