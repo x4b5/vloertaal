@@ -73,8 +73,8 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {ijsplek()}
       <Move kind="rise" dy={-12}><g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g></Move>
-      <Figure who="amina" x={95} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[14, -58], [25, -56]]} far={[[-14, -58], [-12, -45]]}>
-        <g transform="translate(60.500 -69) scale(-.36 .36)">{zoutSchep()}</g>
+      <Figure who="amina" x={89} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[8, -56], [19, -55]]} far={[[-14, -58], [-12, -45]]}>
+        <g transform="translate(54.500 -68) scale(-.36 .36)">{zoutSchep()}</g>
       </Figure>
     </g>
   ),

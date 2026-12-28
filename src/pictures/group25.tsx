@@ -243,18 +243,17 @@ export default {
     </g>
   ),
 
-  // "opruimen": to tidy up, to put away — a hand puts the wrench away in a crate, all neat. On the
+  // "opruimen": to tidy up, to put away — Henk stands behind his toolbox and puts the wrench away in it, all neat. On the
   // intro card (docs/tekenstijl.md "Beweging", the last round, 5 November 2026) the hand lowers the wrench into the crate, then the sparkles come.
   // Once and slowly (it is put away: it happens once).
   'w.opruimen': () => (
     <g>
-      {kistAchter()}
-      <Move kind="from" dy={-30} once>
-        <Wrench x={66} y={42} rotate={-90} len={44} />
-        {/* The fist round the handle (5 December 2026, pose "grip"), the arm in from the right */}
-        <Hand pose="grip" x={77.7} y={34} rotate={-90} scale={0.78} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={70} />
-      </Move>
-      {kistVoor()}
+      <Bust who="henk" x={56} y={79} scale={0.61} expr="pleased" gaze={[0.6, 1]} bold reach={[{
+        side: 'r', pose: 'grip', x: 86, y: 59, rotate: -66, scale: 0.47, elbow: [93, 71], move: { kind: 'turn', turn: 28, once: true },
+        under: <g transform="translate(16.8 30) scale(.72)">{kistAchter()}</g>,
+        hold: <Wrench x={77} y={58} rotate={-90} len={36} />, keep: true,
+      }]} />
+      <g transform="translate(16.8 30) scale(.72)">{kistVoor()}</g>
       <Move kind="show">
         <Sparkle x={104} y={16} r={8} />
         <Sparkle x={16} y={42} r={5} color={PAL.yellowLight} />

@@ -174,10 +174,10 @@ export default {
   // "het onderzoek": the examination — the stethoscope on Bram's chest: the doctor listens.
   'w.onderzoek': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <Bust who="bram" x={34} y={118} scale={0.72} expr="neutral" bold bare trui={[PAL.sky, PAL.skyShade]} />
+      <Bust who="bram" x={34} y={122} scale={0.76} expr="neutral" bold bare trui={[PAL.sky, PAL.skyShade]} />
       {/* The doctor listens: the tube runs from her ears to the disc on his chest */}
-      <Bust who="jada" x={94} y={118} scale={0.62} expr="neutral" bold bare trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'l', pose: 'pinch', x: 58, y: 106, rotate: -62, scale: 0.5, mirror: true, elbow: [78, 116], hold: (
-        <g>
+      <Bust who="jada" x={93} y={122} scale={0.7} expr="neutral" bold bare trui={["#d5dee3", "#9fadb6"]} reach={[{ side: 'l', pose: 'pinch', x: 55.5, y: 107, rotate: -56, scale: 0.52, mirror: true, elbow: [71, 123], hold: (
+        <g transform="translate(93 122) scale(1.129) translate(-94 -118)">
           <path d="M92.5 105Q88 116 71 110Q56 104 43 101" fill="none" stroke={PAL.slateDark} strokeWidth="3" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.steelDark} strokeWidth="2.6" /><path d="M81.6 76Q77.5 90 85 98Q89 101.5 92.5 105Q97 101 100.5 98Q107.5 90 104.8 76" fill="none" stroke={PAL.mist} strokeWidth="1" />
           <circle cx="40" cy="101" r="7" fill={PAL.steelDark} /><circle cx="39.4" cy="100.4" r="5.2" fill={PAL.silver} />
         </g>
