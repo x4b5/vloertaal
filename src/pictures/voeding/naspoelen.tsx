@@ -1,7 +1,7 @@
 import { spoelbord, spoelslang, spoelwater } from '../echt/werkdingen';
 import type { JSX } from 'react';
 import { Sparkle, Hand, PAL, SKIN } from '../kit';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 export default {
   // "naspoelen": to rinse (to wash off with clean water) — a hand holds a white plate tilted under the

@@ -27,7 +27,7 @@ import { CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { Auto } from './echt/voertuigen';
-import { Drupt } from './stroomt';
+import { Drupt } from './film';
 
 /**
  * Word pictures, group 25 (keyed by id): the Entree topics at the end of the Taal track that

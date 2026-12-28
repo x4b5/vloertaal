@@ -12,7 +12,7 @@ import { Motion, Move, PAL } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
 import { regenpak } from './echt/textiel';
-import { Valt } from './stroomt';
+import { Valt } from './film';
 
 /**
  * Word pictures, group 47 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.

@@ -1,7 +1,7 @@
 import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { PAL, Shine, r1 } from '../kit';
-import { Drupt } from '../stroomt';
+import { Drupt } from '../film';
 
 /** The depth axis of the slanted view (as group55): one unit of depth goes this far right and up. */
 const DX = 0.6;

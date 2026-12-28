@@ -2,7 +2,7 @@ import { doucheboog, douchestralen } from '../echt/figspul4';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { BUST, PAL, SKIN } from '../kit';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 /** A falling drop of water, its tip up, its round bottom at (x, y). */
 const drop = (x: number, y: number, s: number) =>

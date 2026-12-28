@@ -16,7 +16,7 @@ import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
 import { Loopt } from '../loopt';
 import { Film } from '../film';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 import { zacht } from '../gang';
 
 /** A tin with a band. */

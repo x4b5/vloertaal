@@ -1,7 +1,7 @@
 import { straal } from '../echt/twaalfde';
 import type { JSX } from 'react';
 import { Hand, PAL, SKIN } from '../kit';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 const SK = SKIN.jada;
 const drop = (x: number, y: number, r = 3.4) =>

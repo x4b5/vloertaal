@@ -1,7 +1,7 @@
 import type { JSX } from 'react';
 import { plasje } from '../echt/huishoud';
 import { wc } from '../echt/eerste';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 export default {
   // "plassen": to pee — the toilet, and yellow drops falling into the bowl.

@@ -5,7 +5,7 @@ import { Uitsnede } from './gezicht';
 import { teken, r1 } from './teken';
 import { Auto, autoOpen, Bus, motorkap as kap, steun, vrachtauto, type Plaats } from './voertuigen';
 import { trein } from './trein';
-import { Knippert } from '../stroomt';
+import { Knippert } from '../film';
 import { Langs } from '../film';
 
 /** What happens on the road, with the vehicles of `voertuigen.tsx` and `achterkant.tsx`. */

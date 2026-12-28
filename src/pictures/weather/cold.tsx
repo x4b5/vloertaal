@@ -8,7 +8,7 @@ import { Motion, PAL, r1 } from '../kit';
 import { Bust, Figure } from '../bust';
 import { gladheid } from '../echt/weg';
 import { Film } from '../film';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 /** A light tint of ice for snow and frost: white would vanish on the white card. */
 const SNOW = '#e3f5ff';

@@ -1,7 +1,7 @@
 import { druppelpot, druppelslang, druppeltje } from '../echt/tiende';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
-import { Drupt } from '../stroomt';
+import { Drupt } from '../film';
 
 export default {
   // "de druppelaar": the dripper — a young plant in a black pot; a thin black tube comes in from the

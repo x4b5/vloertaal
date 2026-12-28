@@ -8,7 +8,7 @@ import { Figure } from '../bust';
 import { Kruin } from '../echt/groen';
 import { Film } from '../film';
 import { recht } from '../gang';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 /**
  * "Wind, regen en onweer" (l.windrain, u.weather, 19 December 2026). Six pictures that must not look

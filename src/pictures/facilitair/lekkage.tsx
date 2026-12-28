@@ -1,6 +1,6 @@
 import { sifon, lekdruppels } from '../echt/tiende';
 import type { JSX } from 'react';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 export default {
   // "de lekkage": the leak — under a sink: water drips from the nut of the trap into a red bucket, and

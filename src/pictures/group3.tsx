@@ -10,7 +10,7 @@ import { Bust, HelmOp } from './bust';
 import { Glove, HardHat, Vest } from './gear';
 import { Film } from './film';
 import { recht, zacht } from './gang';
-import { Brandt } from './stroomt';
+import { Brandt } from './film';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 

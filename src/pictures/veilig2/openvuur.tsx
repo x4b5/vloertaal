@@ -1,6 +1,6 @@
 import { aansteker, aanstekervlam } from '../echt/veertiende';
 import type { JSX } from 'react';
-import { Brandt } from '../stroomt';
+import { Brandt } from '../film';
 
 export default {
   // "open vuur": open fire — a big flame from a plain lighter: a blue lighter body with a steel wind hood

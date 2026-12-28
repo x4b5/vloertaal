@@ -1,7 +1,7 @@
 import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
 import { Motion, PAL, Shade, Shine } from '../kit';
-import { Knippert } from '../stroomt';
+import { Knippert } from '../film';
 
 /** The tower's round column: centre x, half width, and the curve of its rings seen from above. */
 const CX = 60;

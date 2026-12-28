@@ -855,7 +855,7 @@ helpt als het woord een handeling, een beweging of iets wat verandert is. Een di
 
 - Wat valt, valt steeds opnieuw: regen, sneeuw en stromend water met `Valt`, een lek met `Drupt` (de druppel
   zwelt, laat los, versnelt en maakt een kring), een lamp die knippert met `Knippert`, een vlam met `Brandt`
-  (`src/pictures/stroomt.tsx`).
+  (`src/pictures/film.tsx`).
 - Eerst de oorzaak, dan het gevolg: de vinger drukt, dan pas gaat de lamp uit; de hand duwt, dan pas toetert het.
 - Een hand hoort bij wat beweegt: wie een sleutel draait, een bed omhoog doet of een doos tilt, heeft de hand
   de hele film aan het ding.

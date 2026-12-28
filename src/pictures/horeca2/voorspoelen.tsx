@@ -1,7 +1,7 @@
 import { spoelbord, spoelslang, spoelwater } from '../echt/werkdingen';
 import type { JSX } from 'react';
 import { Hand, PAL, SKIN } from '../kit';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 import { Langs } from '../film';
 
 export default {

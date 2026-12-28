@@ -1,7 +1,7 @@
 import { douchestoel } from '../echt/thuis';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
-import { Valt } from '../stroomt';
+import { Valt } from '../film';
 
 
 export default {

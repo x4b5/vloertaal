@@ -1,7 +1,7 @@
 import { lekkan } from '../echt/slotronde4';
 import type { JSX } from 'react';
 import { PAL } from '../kit';
-import { Drupt } from '../stroomt';
+import { Drupt } from '../film';
 
 /** A drop with its point up at (x, y), `s` times the size of a 12-tall drop. */
 const drop = (x: number, y: number, s = 1) =>
