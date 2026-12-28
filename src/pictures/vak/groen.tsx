@@ -107,8 +107,8 @@ export default {
             <g transform={zet(0, t < 0.94 ? Math.sin(t * 70) * 0.8 : 0)}>{snippers()}</g>
             <g transform="translate(-3 9) scale(.86)">{maaier()}</g>
             {/* Two hands push it by its bar: a mower does not mow by itself (28 December 2026) */}
-            <Vat v="stuur" spiegel op={[6, 20.600]} as={-12} s={0.6} arm={[-60, 26]} wie={BRAM} />
-            <Vat v="stuur" op={[18, 18]} as={-12} s={0.6} arm={[-60, 34]} wie={BRAM} />
+            <Vat v="stuur" spiegel op={[6, 20.600]} as={78} s={0.6} arm={[-60, 26]} wie={BRAM} />
+            <Vat v="stuur" op={[18, 18]} as={78} s={0.6} arm={[-60, 34]} wie={BRAM} />
           </g>
           <Tot id="gras" x={97 + dx} w={160}>
             {[-34, -17, 0].map((x) => <g key={x} transform={zet(x, 0)}>{hoogGras()}</g>)}

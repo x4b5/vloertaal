@@ -129,8 +129,9 @@ const kruiwagenArt = teken('kruiwagen', (p) => {
   onder(p, r, 230, 100, 210, 44);
   // The far leg and handle, the wheel in its fork
   stang(p, r, [[150, 150, 96], [130, 156, 6], [176, 156, 6], [196, 150, 96]], 11, '#4c575e', 12);
-  wiel(p, r, 408, 84, 54, 54, { dik: 32, band: 20, naaf: '#e7a51f' });
   for (const y of [150, 50]) {
+    // The wheel sits between the two arms of the fork: after the far one, before the near one
+    if (y < 100) wiel(p, r, 408, 84, 54, 54, { dik: 32, band: 20, naaf: '#e7a51f' });
     stang(p, r, [[408, y > 100 ? 124 : 76, 54], [330, y, 84], [130, y, 108], [0, y, 142]], 14, '#6d7981', 30);
     stang(p, r, [[42, y, 131], [-6, y, 144]], 24, '#22292e');
     if (y < 100) stang(p, r, [[150, y, 98], [130, y - 6, 4], [176, y - 6, 4], [196, y, 96]], 12, '#4c575e', 12);
