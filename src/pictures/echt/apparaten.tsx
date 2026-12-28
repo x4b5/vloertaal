@@ -96,7 +96,7 @@ export const wisselKop = teken('bandenwisselaar-kop', (p) => {
 });
 
 /* The baler: cardboard under the press plate, the finished bale behind the door. */
-const persAchter = teken('balenpers-achter', (p) => {
+export const persAchter = teken('balenpers-achter', (p) => {
   p.grond(232, 434, 190, 20, 0.45);
   // Cylinder with its hoses and the pump
   p.p('M250 84H330V104H250Z', verf(p, 250, 84, 330, 104, '#4b565e')).p('M214 18H252V100H214Z', staal(p, 214, 0, 252, 0, '#8d99a1')).p('M208 12H258V26H208Z', staal(p, 208, 0, 258, 0, '#69747b')).l('M252 30C290 30 288 56 288 88', '#14191c', 7).p(blok(284, 58, 56, 34, 8), verf(p, 284, 58, 340, 92, '#4b565e')).l('M296 62V88M306 62V88M316 62V88', '#20272c', 3);
@@ -106,15 +106,15 @@ const persAchter = teken('balenpers-achter', (p) => {
   });
   p.p(blok(112, 156, 196, 124, 3), p.lin(0, 156, 0, 280, [0, '#0d1418'], [1, '#27323a']));
 });
-const persKarton = teken('balenpers-karton', (p) => {
+export const persKarton = teken('balenpers-karton', (p) => {
   const c = '#c99a63';
   p.p('M112 280V250L150 244L196 252L240 243L308 250V280Z', verf(p, 0, 244, 0, 282, c)).p('M124 252L160 230L206 240L198 254L150 250Z', tint(c, 0.25)).p('M206 240L262 226L296 246L240 252Z', tint(c, 0.1));
   p.l('M112 262H308M112 271H308', '#8a5f31', 2.4, { o: 0.7 }).l('M160 230L150 250M262 226L250 248', '#8a5f31', 2);
 });
-const persPlaat = teken('balenpers-plaat', (p) => {
+export const persPlaat = teken('balenpers-plaat', (p) => {
   p.p('M112 60H308V218H112Z', p.lin(112, 0, 308, 0, [0, '#59656d'], [0.3, '#a9b4bb'], [1, '#59656d'])).p('M190 60H230V212H190Z', staal(p, 190, 0, 230, 0)).p('M108 210H312V232H108Z', verf(p, 0, 208, 0, 234, '#69747b')).l('M112 213H308', '#dfe5e8', 3);
 });
-const persVoor = teken('balenpers-voor', (p) => {
+export const persVoor = teken('balenpers-voor', (p) => {
   p.l('M112 280V156H308', '#0f3252', 5, { o: 0.7 }).l('M112 281H308V158', '#8dbfe6', 4, { o: 0.8 });
   // Safety strip and the bar of the sliding gate
   p.v(blok(104, 136, 212, 16, 2), '#efb82e', () => { for (let x = 90; x < 330; x += 28) p.p(`M${x} 152L${x + 16} 136H${x + 30}L${x + 14} 152Z`, '#20272c'); });
@@ -124,17 +124,6 @@ const persVoor = teken('balenpers-voor', (p) => {
   for (const y of [314, 392]) p.p(blok(98, y - 11, 22, 22, 3), staal(p, 98, y - 11, 98, y + 11, '#7d8a93'));
   p.e(264, 355, 27, 27, '#0f2b45', { o: 0.5 }).e(262, 352, 25, 25, 'none', { stroke: '#20272c', sw: 8 }).l('M262 328V376M238 352H286', '#20272c', 6).e(262, 352, 7, 7, '#a9b4bb').l('M244 336C250 329 258 327 264 328', '#8a969e', 3);
 });
-export const balenpers = () => (
-  <g>
-    <defs><clipPath id="echt-balenpers-mond"><path d="M28 39H77V70H28Z" /></clipPath></defs>
-    {persAchter()}
-    <g clipPath="url(#echt-balenpers-mond)">
-      {persKarton()}
-      <Move kind="from" dy={-20}>{persPlaat()}</Move>
-    </g>
-    {persVoor()}
-  </g>
-);
 
 /* The pipe rail trolley of a greenhouse: it drives on the heating pipes, with a scissor lift. */
 function railbuis(p: Teken, x0: number, x1: number, y: number, r: number): void {

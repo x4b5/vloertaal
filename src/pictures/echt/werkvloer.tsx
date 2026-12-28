@@ -1,5 +1,6 @@
+import type { ReactNode } from 'react';
 import { Waarschuwing } from './borden';
-import { Move, PAL } from '../kit';
+import { Move, PAL, r1 } from '../kit';
 import { doos } from './doos';
 import { stang, vel } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
@@ -15,11 +16,6 @@ const GEEL = '#eeb21e';
 
 const [L, B, Z] = [440, 120, 104];
 const R = kijk(L, B, 210, { hoek: 26, neer: 15, ver: 2200 }, [10, 470, 424]);
-/** How far a thing goes on the card when it goes `d` along the belt. */
-const langs = (d: number) => {
-  const [a, b] = [R(L / 2 + d, B / 2, Z), R(L / 2, B / 2, Z)];
-  return { dx: Math.round((a[0] - b[0]) / 4), dy: Math.round((a[1] - b[1]) / 4) };
-};
 const band = teken('lopendeband', (p) => {
   const [mx, my] = R(L / 2, B / 2, 0);
   p.grond(mx, my + 4, 238, 44, 0.42);
@@ -35,7 +31,6 @@ const band = teken('lopendeband', (p) => {
   p.op(voor(R, Z, L), () => p.p(blok(0, 0, B, 30, 3), p.lin(0, 0, 0, 30, [0, '#4a545b'], [0.4, '#2a3238'], [1, '#0f1316'])));
   p.op(bovenop(R, Z), () => {
     p.p(blok(6, 0, L - 12, B), p.lin(0, 0, L, 0, [0, '#39434a'], [0.6, '#4d5860'], [1, '#2b343a']));
-    for (let x = 34; x < L - 10; x += 34) p.l(`M${x} 6V${B - 6}`, '#262e33', 2, { o: 0.7 });
     p.p(blok(0, 0, L, 7), '#b9c4ca').p(blok(0, B - 7, L, 7), '#8d99a1');
   });
   p.op(S, () => {
@@ -45,26 +40,23 @@ const band = teken('lopendeband', (p) => {
   });
 });
 const opBand = (id: string, plekken: number[], h = 74) => teken(id, (p) => plekken.forEach((x) => doos(p, R, x, 24, Z, 92, 72, h)));
-const tweeDozen = opBand('banddozen', [56, 230]);
-export const lopendeband = () => (
-  <g>
-    {band()}
-    <Move kind="slow" {...langs(-90)}>{tweeDozen()}</Move>
-    <path d="M13 31L33 35.6M13 31L19 27M33 35.6L27.6 38.6" fill="none" />
-  </g>
-);
-export const stilstaan = () => (
-  <g>
-    {band()}
-    <Move kind="from" {...langs(-90)} once>{tweeDozen()}</Move>
-    <Move kind="show">
-      <circle cx="86" cy="23" r="19" fill="#1c6fae" />
-      <circle cx="86" cy="21.6" r="19" fill={PAL.sky} />
-      <rect x="77" y="12" width="6.4" height="19.6" rx="1.6" fill={PAL.white} />
-      <rect x="88.6" y="12" width="6.4" height="19.6" rx="1.6" fill={PAL.white} />
-    </Move>
-  </g>
-);
+export const tweeDozen = opBand('banddozen', [56, 230]);
+/** The belt with what lies on it, `d` along: its seams, the marks on its end rollers and the load all go as far. */
+export function Lopend({ d = 0, children }: { d?: number; children?: ReactNode }) {
+  const op = (x: number, y: number, z: number): string => { const q = R(x, y, z); return `${r1(q[0] / 4)} ${r1(q[1] / 4)}`; };
+  const [a, b] = [R(L / 2 + d, B / 2, Z), R(L / 2, B / 2, Z)];
+  const [c, s] = [7 * Math.cos(d / 10), 7 * Math.sin(d / 10)];
+  let naden = '';
+  for (let x = 10 + (((d % 34) + 34) % 34); x < L - 8; x += 34) naden += `M${op(x, 8, Z)}L${op(x, B - 8, Z)}`;
+  return (
+    <g>
+      {band()}
+      <path d={naden} stroke="#1b2125" strokeWidth=".7" opacity=".8" />
+      <path d={[15, L - 15].map((x) => `M${op(x - c, 0, Z - 15 + s)}L${op(x + c, 0, Z - 15 - s)}`).join('')} stroke="#39434a" strokeWidth="1.1" strokeLinecap="round" />
+      <g transform={`translate(${r1((a[0] - b[0]) / 4)} ${r1((a[1] - b[1]) / 4)})`}>{children}</g>
+    </g>
+  );
+}
 /** A jar on the belt at `x`. */
 const pot = (p: Teken, x: number) => {
   const [mx, my] = R(x, 58, Z);
@@ -73,9 +65,9 @@ const pot = (p: Teken, x: number) => {
   p.p(`M${mx - 21} ${my - 42}Q${mx} ${my - 33} ${mx + 21} ${my - 42}V${my - 14}Q${mx} ${my - 5} ${mx - 21} ${my - 14}Z`, p.buis('#f4eedf', mx - 21, 0, mx + 21, 0));
   p.e(mx, my - 22, 7, 7, '#d5382c').p(`M${mx - 16} ${my - 80}V${my - 65}Q${mx} ${my - 58} ${mx + 16} ${my - 65}V${my - 80}Z`, p.buis(GEEL, mx - 16, 0, mx + 16, 0)).e(mx, my - 80, 16, 5, tint(GEEL, 0.45));
 };
-const potten = teken('bandpotten', (p) => [238, 316, 394].forEach((x) => pot(p, x)));
+export const potten = teken('bandpotten', (p) => [238, 316, 394].forEach((x) => pot(p, x)));
 /** The machine at the start of the line: a cabinet over the belt with its opening, a screen and lamps. */
-const machine = teken('bandmachine', (p) => {
+export const machine = teken('bandmachine', (p) => {
   doos(p, R, 10, -8, Z - 4, 168, B + 16, 178, '#3b78b0', false);
   p.op(voor(R, Z + 174, 178), () => {
     p.p(blok(12, 92, B - 24, 82), '#10161a');
@@ -88,13 +80,6 @@ const machine = teken('bandmachine', (p) => {
     p.p(blok(28, 98, 128, 58, 4), tint('#3b78b0', -0.2)).l('M44 112H140M44 126H140M44 140H140', tint('#3b78b0', -0.5), 4);
   });
 });
-export const productie = () => (
-  <g>
-    {band()}
-    <Move kind="slow" {...langs(-60)}>{potten()}</Move>
-    {machine()}
-  </g>
-);
 
 /* ---- What hangs from a crane ---- */
 
@@ -162,7 +147,7 @@ function vakwerk(p: Teken, van: number, tot: number, o: number, d: number, staan
   for (const [a, b] of [[0, 0], [1, 0]] as const) p.l(`M${at(K(...q(van, a, b)))}L${at(K(...q(tot, a, b)))}`, tint(GEEL, -0.2), 7).l(`M${at(K(...q(van, a, b)))}L${at(K(...q(tot, a, b)))}`, tint(GEEL, 0.25), 3);
 }
 const M0 = 318;
-const kraanArt = teken('torenkraan', (p) => {
+export const kraanArt = teken('torenkraan', (p) => {
   const [mx, my] = K(M0 + 16, 30, 0);
   p.grond(mx, my + 4, 84, 16, 0.42);
   doos(p, K, M0 - 26, -4, 0, 84, 68, 18, '#98a3aa', false);
@@ -179,20 +164,13 @@ const kraanArt = teken('torenkraan', (p) => {
   // The trolley on the jib
   doos(p, K, 66, 8, 366, 34, 44, 12, '#39434a', false);
 });
-const [HX, HY] = K(83, 30, 366);
-const takel = teken('kraantakel', (p) => {
-  p.l(`M${HX - 5} ${HY - 40}V230M${HX + 5} ${HY - 40}V230`, '#39434a', 2.6);
+export const [HX, HY] = K(83, 30, 366);
+/** The hook of the crane, a beam load in two slings under it. */
+export const kraanlast = teken('kraantakel', (p) => {
+  p.l(`M${HX} 282L${HX - 34} 318M${HX} 282L${HX + 34} 318`, '#30383e', 2.6);
+  p.p(`M${HX - 62} 318L${HX - 50} 308H${HX + 74}L${HX + 62} 318Z`, '#d9a064').p(`M${HX + 62} 318L${HX + 74} 308V328L${HX + 62} 340Z`, '#6d431c').p(`M${HX - 62} 318H${HX + 62}V340H${HX - 62}Z`, p.lin(0, 318, 0, 340, [0, '#c08a4e'], [1, '#8a5a2c'])).l(`M${HX - 62} 329H${HX + 62}`, '#5f3c1a', 2).l(`M${HX - 34} 316V341M${HX + 34} 316V341`, '#30383e', 3.4);
   p.g(`translate(${HX} 230) scale(.62)`, () => haak(p, 0, 0));
 });
-export const kraan = () => (
-  <g>
-    <clipPath id="kraan-takel"><path d={`M0 ${HY / 4}H120V130H0Z`} /></clipPath>
-    {kraanArt()}
-    <g clipPath="url(#kraan-takel)">
-      <Move kind="from" dy={30} once>{takel()}</Move>
-    </g>
-  </g>
-);
 
 /* ---- The level and the hot pan ---- */
 

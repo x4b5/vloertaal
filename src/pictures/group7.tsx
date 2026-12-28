@@ -8,7 +8,7 @@ import { koffiepak } from './echt/signaal';
 import { Rook } from './echt/rook';
 import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
-import { kraan, last, lopendeband, productie } from './echt/werkvloer';
+import { last } from './echt/werkvloer';
 import { type JSX } from 'react';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
@@ -34,10 +34,6 @@ export default {
       {stortgoot()}
     </g>
   ),
-
-  // "de kraan": the crane — a yellow tower crane: lattice mast, long jib, counterweight, hook
-  // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.kraan': kraan,
 
   // "de valbeveiliging": fall protection — Bram in a dark harness, his red lanyard clipped to a
   // steel lifeline above him
@@ -85,10 +81,6 @@ export default {
       />
     </g>
   ),
-
-  // "de lopende band": the conveyor belt — a long dark belt on rollers and legs, boxes riding
-  // on it, motion lines behind them
-  'w.lopendeband': lopendeband,
 
   // "beschadigd": damaged — a cardboard box with a crushed, torn corner and a big rip in front
   'w.beschadigd': () => (
@@ -158,10 +150,6 @@ export default {
       </g>
     );
   },
-
-  // "de productie": production — a machine on a line turns out a row of identical yellow products.
-  // On the intro card the products come out of the machine and run along the belt to the right.
-  'w.productie': productie,
 
   // "het product": the product — a finished, packed item: a blue retail box with a label and barcode
   'w.product': () => (

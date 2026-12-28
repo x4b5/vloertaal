@@ -19,7 +19,6 @@ import { Box, QuestionMark, Ground, Move, PAL, Shade } from './kit';
 import { Clock } from './kitMeer';
 import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
-import { pompwagen } from './echt/heffen';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -213,11 +212,6 @@ export default {
   // that stand on a pallet on the floor ("inladen" is an arrow into a van).
   // On the intro card: the box on its pallet comes out of the trailer onto the floor.
   'w.lossen': lossen,
-
-  // "de pompwagen": the pallet truck — long low steel forks under a pallet with a box, an orange
-  // pump on a big wheel and a long handle to pull it by.
-  // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.pompwagen': pompwagen,
 
   // "de folie": the wrap — a stack of boxes on a pallet under thin shiny blue film; the roll
   // stands next to it, the film still on the stack.

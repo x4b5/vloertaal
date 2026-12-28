@@ -4,7 +4,6 @@ import { leuning, mokBlauw, mokOranje, tafelvlak } from './echt/aantafel';
 import { voetspoor } from './echt/figspul2';
 import { bedieningspaneel } from './echt/eenentwintigste';
 import { Telefoon, MuntStapel } from './echt/vast';
-import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, Figure } from './bust';
 import { Arrow, CurveArrow, Dots } from './kitMeer';
@@ -43,12 +42,6 @@ function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y:
 }
 
 export default {
-  // "stilstaan": to stand still — the belt with two boxes on it, no motion lines, and above it a
-  // big round pause sign (two bars): the line has stopped. On the intro card the boxes ride in and
-  // come to a stop, then the pause sign shows.
-  // Once and slowly (the line stops: it happens once).
-  'w.stilstaan': stilstaan,
-
   // "het lampje": the (warning) light — a red signal light on its dark foot, lit: light rays
   // come off its dome. On the intro card the light goes on (one fade of its glow and rays).
   // Once and slowly (a light goes on: it happens once).

@@ -7,7 +7,7 @@ import { grond, kist } from './werkplaats';
 const los = (i: number, n: number) => ((((Math.sin(i * 12.9898 + 4.1) * 43758.5453) % 1) + 1) % 1) * n;
 
 /* The tray sealer: a steel table with a food tray in its mould, the hot head on two rods above it. */
-const sealR = kijk(210, 150, 190, { hoek: 32, neer: 20 }, [30, 452, 426]);
+export const sealR = kijk(210, 150, 190, { hoek: 32, neer: 20 }, [30, 452, 426]);
 const vak = (p: Teken, z: number, m: number, f: string, o = 1) => p.op(bovenop(sealR, z), () => p.p(`M${46 + m} ${34 + m}H${164 - m}Q${168 - m} ${34 + m} ${168 - m} ${38 + m}V${112 - m}Q${168 - m} ${116 - m} ${164 - m} ${116 - m}H${46 + m}Q${42 + m} ${116 - m} ${42 + m} ${112 - m}V${38 + m}Q${42 + m} ${34 + m} ${46 + m} ${34 + m}Z`, f, { o }));
 export const sealOnder = teken('seal-onder', (p) => {
   const r = sealR;

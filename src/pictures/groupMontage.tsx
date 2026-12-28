@@ -11,7 +11,6 @@ import montagetafel from './montage/montagetafel';
 import voetpedaal from './montage/voetpedaal';
 import sluitring from './montage/sluitring';
 import klinknagel from './montage/klinknagel';
-import takel from './montage/takel';
 import hijshaak from './montage/hijshaak';
 import tilhulp from './montage/tilhulp';
 import onderdelenkar from './montage/onderdelenkar';
@@ -33,7 +32,6 @@ export default {
   ...voetpedaal,
   ...sluitring,
   ...klinknagel,
-  ...takel,
   ...hijshaak,
   ...tilhulp,
   ...onderdelenkar,
