@@ -77,6 +77,7 @@ import groupHotel from './groupHotel';
 import groupBeeld from './groupBeeld';
 import groupBodylang from './groupBodylang';
 import mens from './mens';
+import vak from './vak';
 import groupBeeld2 from './groupBeeld2';
 import groupHookA from './groupHookA';
 import groupHookB from './groupHookB';
@@ -263,6 +264,8 @@ const words: Record<string, () => JSX.Element> = {
   ...groupBeeld2,
   // Hands and movement after real people (Xavier, 27 December 2026).
   ...mens,
+  // Trades as the job is done (Xavier, 28 December 2026).
+  ...vak,
 };
 export default words;
 export { platen } from './platen';

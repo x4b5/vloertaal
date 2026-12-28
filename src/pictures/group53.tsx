@@ -1,6 +1,4 @@
 import { nijptang } from './echt/tangen';
-import { tegelbank, tegelkras, tegelrails, tegelslede } from './echt/restjes';
-import { lijmkam, mixer } from './echt/apparaten';
 import { useId, type JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from './kit';
 
@@ -70,10 +68,6 @@ const hinge = (cx: number, cy: number) => (
 );
 
 export default {
-  // "de lijmkam": the notched trowel — a steel blade with square teeth and a wooden grip, standing
-  // on a white glue plate combed into ridges.
-  'w.lijmkam': lijmkam,
-
   'w.troffel': () => {
     const id = `tf-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
     return (
@@ -96,22 +90,7 @@ export default {
     );
   },
 
-  // "de tegelsnijder": the tile cutter — big: a long blue base with a white tile on it, a steel rail on
-  // posts over it, and a red slide whose big orange lever is pressed down to score and snap the tile.
-  'w.tegelsnijder': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {tegelbank()}
-      {/* The scratch is drawn as the wheel runs along the tile */}
-      <Move kind="grow" grow={0.1}>{tegelkras()}</Move>
-      {tegelrails()}
-      <Move kind="from" dx={-34} dy={5}>{tegelslede()}</Move>
-    </g>
-  ),
   'w.nijptang': () => nijptang(),
-
-  // "de mixer": the paddle mixer — a grey bucket of mortar; the steel shaft comes down into it, its
-  // flat spiral paddle half out of the mortar, and a curved arrow round it on the surface: it stirs.
-  'w.mixer': mixer,
 
   'w.duimstok': () => (
     <g>

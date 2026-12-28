@@ -283,20 +283,20 @@ export const mengvat = (draait = true) => {
 
 /* The mortar mixer: a two-handed tool with a spiral paddle, in a builder's bucket. */
 const MORTEL = '#9a958a';
-const kuip = teken('mixer-kuip', (p) => {
+export const kuip = teken('mixer-kuip', (p) => {
   p.grond(240, 432, 164, 18, 0.45);
   p.e(240, 274, 142, 36, '#0f1315').e(240, 282, 128, 30, p.lin(112, 0, 368, 0, [0, '#6f6a60'], [0.4, '#b5b0a4'], [1, '#6a655b']));
   p.l('M150 280C180 262 300 262 334 282M172 292C200 276 280 278 308 294', '#d2cdc1', 5, { o: 0.65 }).l('M160 290C190 304 290 304 322 288', '#6a655b', 5, { o: 0.6 });
 });
-const spindel = teken('mixer-spindel', (p) => {
-  p.p('M233 116H247V330H233Z', staal(p, 233, 0, 247, 0));
-  for (const [y, k] of [[196, 0], [236, 0], [276, 0]] as const) {
-    p.l(`M186 ${y}C200 ${y - 16} 280 ${y - 18} 296 ${y - 4}`, '#4e5960', 11, { o: 1 - k });
+/** The shaft with its spiral; the coils lie 40 apart, so a turn is a shift of 40 (./../vak). */
+export const spindelas = teken('mixer-as', (p) => p.p('M233 116H247V330H233Z', staal(p, 233, 0, 247, 0)).p('M224 92H256L252 124H228Z', staal(p, 224, 0, 256, 0, '#69747b')));
+export const spiraal = teken('mixer-spiraal', (p) => {
+  for (const y of [156, 196, 236, 276, 316]) {
+    p.l(`M186 ${y}C200 ${y - 16} 280 ${y - 18} 296 ${y - 4}`, '#4e5960', 11);
     p.l(`M296 ${y - 4}C300 ${y + 16} 190 ${y + 22} 184 ${y + 40}`, '#59656d', 15, { cap: 'butt' }).l(`M296 ${y - 6}C300 ${y + 13} 190 ${y + 19} 184 ${y + 37}`, '#c3ccd1', 9, { cap: 'butt' }).l(`M290 ${y + 2}C270 ${y + 12} 220 ${y + 18} 196 ${y + 26}`, '#ffffff', 2.6, { o: 0.8 });
   }
-  p.p('M224 92H256L252 124H228Z', staal(p, 224, 0, 256, 0, '#69747b'));
 });
-const mixerHuis = teken('mixer-huis', (p) => {
+export const mixerHuis = teken('mixer-huis', (p) => {
   // The frame with its two grips, then the motor in the middle
   for (const s of [1, -1]) p.g(s > 0 ? undefined : 'translate(480 0) scale(-1 1)', () => {
     p.l('M262 74C300 78 330 72 352 46', '#14191c', 22).l('M262 72C300 76 330 70 352 44', '#4b565e', 14).l('M352 52L372 10', '#0d1012', 28).l('M351 48L370 10', '#39434b', 19).l('M346 42L361 12', '#8a969e', 3.4, { o: 0.7 });
@@ -306,27 +306,11 @@ const mixerHuis = teken('mixer-huis', (p) => {
   for (let y = 28; y < 50; y += 8) p.l(`M214 ${y}H266`, '#0a3539', 3.4);
   p.p(blok(218, 58, 44, 18, 2), '#ffffff', { o: 0.92 }).l('M225 67H254', '#26919a', 6);
 });
-const kuipVoor = teken('mixer-kuipvoor', (p) => {
+export const kuipVoor = teken('mixer-kuipvoor', (p) => {
   p.p('M112 284C128 316 352 316 368 284L366 296H114Z', MORTEL).l('M130 298C180 312 300 312 350 298', '#c6c1b5', 4, { o: 0.7 });
   p.p('M98 274C108 324 372 324 382 274L352 416C346 436 134 436 128 416Z', p.lin(98, 0, 382, 0, [0, '#20272c'], [0.16, '#6a767e'], [0.34, '#39434b'], [0.75, '#171d21'], [1, '#2b343a'])).l('M99 276C112 324 368 324 381 276', '#7d8a93', 5).l('M106 304C124 346 356 346 374 304', '#0d1113', 5, { o: 0.8 });
   p.p('M112 300C100 298 92 306 96 318H114ZM368 300C380 298 388 306 384 318H366Z', '#20272c').l('M104 312C112 372 170 398 240 398C310 398 368 372 376 312', '#8a969e', 5).p('M196 392H284V404H196Z', verf(p, 0, 392, 0, 404, '#59656d'));
 });
-const roerPijl = teken('mixer-pijl', (p) => {
-  p.l('M168 286C196 304 276 306 312 290', '#ffffff', 12, { o: 0.9 }).l('M168 286C196 304 276 306 306 293', '#e8711b', 8).p('M298 278L330 280L308 304Z', '#e8711b', { stroke: '#ffffff', sw: 3 });
-});
-export const mixer = () => (
-  <g transform="translate(6 10.5) scale(.9)">
-    {kuip()}
-    <Move kind="from" dy={-26}>
-      <defs><clipPath id="echt-mixer-diep"><path d="M0 -40H120V73C90 77 30 77 0 73Z" /></clipPath></defs>
-      <g clipPath="url(#echt-mixer-diep)">{spindel()}</g>
-      {mixerHuis()}
-    </Move>
-    {kuipVoor()}
-    <Move kind="show">{roerPijl()}</Move>
-  </g>
-);
-
 /* The pressure washer: machine on wheels, hose, lance. */
 const spuitMachine = teken('hogedrukspuit-machine', (p) => {
   p.grond(170, 430, 150, 17, 0.42);
@@ -425,13 +409,6 @@ const kam = teken('lijmkam-kam', (p) => {
   p.gloed(284, 186, 100, 14, '#20272c', 0.4);
   p.p('M182 104C184 88 200 84 220 88C250 94 310 94 342 88C364 84 384 88 386 104C388 122 368 128 342 124C310 118 250 118 220 124C200 128 180 122 182 104Z', p.lin(0, 84, 0, 128, [0, '#c98d52'], [0.25, '#f0c491'], [0.5, '#c48647'], [1, '#6f3f1a'])).l('M200 98C240 104 320 104 368 98M214 110C260 106 310 108 350 112', '#8a5427', 2.4, { o: 0.55 }).l('M196 94C214 90 232 96 250 97', '#fff0dc', 4, { o: 0.8 });
 });
-export const lijmkam = () => (
-  <g>
-    {lijmVloer()}
-    <Move kind="sag" grow={0.12}>{lijmRillen()}</Move>
-    <Move kind="slow" dx={-12} dy={16}>{kam()}</Move>
-  </g>
-);
 /** The same trowel, lying still beside something else. */
 export const lijmkamStil = () => <g>{lijmVloer()}{lijmRillen()}{kam()}</g>;
 

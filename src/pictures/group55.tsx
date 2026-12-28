@@ -1,13 +1,9 @@
 import { spackmes } from './echt/tweeendertigste';
-import { Strijkt } from './film';
-import { pleistermuur, rei } from './echt/plaatsen';
 import './handwerk';
-import { spaan } from './echt/klusspul';
 import { spaanMetSpecie } from './echt/ambacht';
-import { Slag } from './kitMeer';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from './kit';
+import { Ground, PAL, Shine, r1 } from './kit';
 
 /**
  * Word pictures, group 55 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -40,86 +36,20 @@ import { Ground, Hand, Move, PAL, SKIN, Shine, r1 } from './kit';
 const DX = 0.6;
 const DY = -0.8;
 
-
-
 const pts = (p: [number, number][]) => p.map(([a, b]) => `${a},${b}`).join(' ');
-
 
 /** Fresh plaster on the trowel: a warm off-white. */
 const PLASTER = '#e8dccb';
 /** Rough plaster and the wall's side: one step darker. */
 const PLASTER_DARK = '#cdbda6';
-/** The trowel plate's thin front edge: one step under PAL.steel. */
-const STEEL_DARK = '#5d6a75';
-
-/** The trowel's plate seen at an angle: (u, v) on the plate, z up from it. */
-const spaanIso = (u: number, v: number, z = 0): [number, number] => [r1(10 + u + 0.4 * v), r1(86 - 0.7 * v - z)];
-const spaanQuad = (...p: [number, number][]) => `M${p.map(([x, y]) => `${x} ${y}`).join('L')}Z`;
-const spaanSeg = (a: [number, number], b: [number, number]) => `M${a[0]} ${a[1]}L${b[0]} ${b[1]}`;
 
 export default {
-  // "de stucspaan": the plastering trowel — a big flat steel plate seen at an angle, its thin edge
-  // showing, a wooden grip standing up on two dark posts, a smear of plaster on the front of the plate.
-  // On the intro card the trowel slides once along, as it smooths.
-  'w.stucspaan': () => {
-    const W = 82;
-    const D = 42;
-    const T = 3;
-    const mid = D / 2;
-    return (
-      <Strijkt dx={-24} dy={6} n={2} ms={3000} op={[4, -4]}>
-        <Slag d={spaanQuad(spaanIso(3, -3), spaanIso(W + 3, -3), spaanIso(W + 3, D - 3), spaanIso(3, D - 3))} />
-        {/* The steel plate: thin front and side edge, top */}
-        <path d={spaanQuad(spaanIso(0, 0, 0), spaanIso(W, 0, 0), spaanIso(W, 0, T), spaanIso(0, 0, T))} fill={STEEL_DARK} />
-        <path d={spaanQuad(spaanIso(W, 0, 0), spaanIso(W, D, 0), spaanIso(W, D, T), spaanIso(W, 0, T))} fill={PAL.slate} />
-        <path d={spaanQuad(spaanIso(0, 0, T), spaanIso(W, 0, T), spaanIso(W, D, T), spaanIso(0, D, T))} fill={PAL.steel} />
-        <path d={spaanSeg(spaanIso(6, D - 6, T), spaanIso(34, D - 6, T))} stroke={PAL.white} strokeWidth="2.8" strokeLinecap="round" opacity="0.6" />
-        {/* A lump of plaster on the front corner of the plate */}
-        <path d={`M${spaanIso(4, 2, T).join(' ')}Q${spaanIso(6, 12, T + 4).join(' ')} ${spaanIso(16, 11, T + 3).join(' ')}Q${spaanIso(26, 9, T + 4).join(' ')} ${spaanIso(28, 2, T).join(' ')}Z`} fill={PLASTER} />
-        <path d={`M${spaanIso(8, 7, T + 3).join(' ')}Q${spaanIso(12, 10, T + 4).join(' ')} ${spaanIso(17, 9, T + 3).join(' ')}`} fill="none" stroke={PAL.white} strokeWidth="2" strokeLinecap="round" opacity="0.8" />
-        {/* The grip: a wooden bow on two dark posts */}
-        {[16, W - 16].map((u) => (
-          <path key={u} d={spaanSeg(spaanIso(u, mid, T), spaanIso(u, mid, T + 13))} stroke={PAL.slate} strokeWidth="6" strokeLinecap="round" />
-        ))}
-        <path d={`M${spaanIso(14, mid, T + 13).join(' ')}Q${spaanIso(W / 2, mid, T + 30).join(' ')} ${spaanIso(W - 14, mid, T + 13).join(' ')}`} fill="none" stroke={PAL.cardDark} strokeWidth="11" strokeLinecap="round" />
-        <path d={`M${spaanIso(14, mid, T + 14.5).join(' ')}Q${spaanIso(W / 2, mid, T + 31.5).join(' ')} ${spaanIso(W - 14, mid, T + 14.5).join(' ')}`} fill="none" stroke={PAL.wood} strokeWidth="7.5" strokeLinecap="round" />
-        <path d={`M${spaanIso(24, mid, T + 19.5).join(' ')}Q${spaanIso(34, mid, T + 25).join(' ')} ${spaanIso(44, mid, T + 25.5).join(' ')}`} fill="none" stroke={PAL.card} strokeWidth="2.4" strokeLinecap="round" />
-      </Strijkt>
-    );
-  },
-
   // "de oplegspaan": the hawk — a square blue board with a big heap of grey plaster on it, standing
   // on the dark round handle under its middle.
   'w.oplegspaan': spaanMetSpecie,
 
   'w.spackmes': () => spackmes(),
 
-  // "de rei": the straightedge — two hands pull a long aluminium bar up a freshly plastered wall: below and
-  // behind the bar the plaster is smooth, above it still rough with lumps; an arrow: it goes up.
-  // On the intro card the bar is pulled up the wall to where it is drawn.
-  'w.rei': () => (
-    <g>
-      {pleistermuur()}
-      <Move kind="slow" dy={26}>
-        {rei()}
-        {/* Two hands round the straightedge */}
-        <Hand pose="stang" x={32} y={75} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={104} mirror />
-        <Hand pose="stang" x={84} y={75} scale={0.8} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={104} />
-      </Move>
-      <Arrow from={[57, 104]} to={[57, 84]} color={PAL.orange} width={6} head={10} />
-    </g>
-  ),
-
-  // "de sponsspaan": the sponge float — seen from the side, a long thin green plate with a thick
-  // yellow sponge under it and a tall green arched grip on top. On the intro card it rubs once
-  // along, out and back.
-  'w.sponsspaan': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      <Strijkt dx={-18} n={3} ms={3000} zaag>
-        {spaan()}
-      </Strijkt>
-    </g>
-  ),
   'w.hoekprofiel': () => {
     // The corner of a wall in the slanted view: the front face, the right face going back, the top.
     const [x0, x1, top, bottom, d] = [18, 60, 34, 104, 28];
