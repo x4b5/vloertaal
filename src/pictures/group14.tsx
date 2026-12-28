@@ -23,6 +23,7 @@ import { ladder } from './echt/gereedschap';
 import { hamerArt, plank } from './echt/spullen';
 import { fiets, rolstoel } from './echt/rijwielen';
 import { recht, zacht } from './gang';
+import { Vat, BRAM } from './vak/delen';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -113,6 +114,8 @@ const hamer = () => (
     </Move>
     <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
       <g transform="translate(0 1)">{hamerArt()}</g>
+      {/* The hand at the end of the handle: it swings from the elbow */}
+      <Vat op={[101, 58]} as={0} s={0.8} arm={[46, 44]} wie={BRAM} />
     </Strijkt>
   </g>
 );
