@@ -99,10 +99,6 @@ export default {
   ),
 
   // "de steekwagen": the hand truck — first it is tipped back until the load leans on it, only then does it roll.
-  'w.steekwagen': () => (
-    <Film ms={3800} draw={(t) => {
-      const [x, h] = langs(t, [0, 34, 8], [0.12, 34, 8], [0.34, 34, -11], [0.94, 0, -11], [1, 0, -11]);
-      return <g transform={`${zet(x, 0)} rotate(${r1(h)} 33 90)`}>{steekwagenArt()}</g>;
-    }} />
-  ),
+  /* It stands tipped back on its wheels, ready to roll: nobody holds it, so it does not ride (28 December 2026) */
+  'w.steekwagen': () => <g transform="rotate(-11 33 90)">{steekwagenArt()}</g>,
 } as Record<string, () => JSX.Element>;

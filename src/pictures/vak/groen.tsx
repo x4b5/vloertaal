@@ -12,7 +12,7 @@ import { krammetje } from '../echt/tweede';
 import { overval } from '../echt/werkplaats';
 import { Film } from '../film';
 import { PAL, r1 } from '../kit';
-import { Tot, langs, zet } from './delen';
+import { BRAM, Tot, Vat, langs, zet } from './delen';
 
 /* Garden machines, and two things of the fitter: what turns, turns; what is cut, is cut where the blade is. */
 
@@ -101,11 +101,14 @@ export default {
     <Film ms={4400} draw={(t) => {
       const dx = langs(t, [0, -36], [0.06, -36], [0.92, 0], [1, 0])[0];
       return (
-        <g>
+        <g transform="translate(15 8) scale(.87)">
           {gazon()}
           <g transform={zet(dx, 0)}>
             <g transform={zet(0, t < 0.94 ? Math.sin(t * 70) * 0.8 : 0)}>{snippers()}</g>
             <g transform="translate(-3 9) scale(.86)">{maaier()}</g>
+            {/* Two hands push it by its bar: a mower does not mow by itself (28 December 2026) */}
+            <Vat v="stuur" spiegel op={[6, 20.600]} as={78} s={0.6} arm={[-60, 26]} wie={BRAM} />
+            <Vat v="stuur" op={[18, 18]} as={78} s={0.6} arm={[-60, 34]} wie={BRAM} />
           </g>
           <Tot id="gras" x={97 + dx} w={160}>
             {[-34, -17, 0].map((x) => <g key={x} transform={zet(x, 0)}>{hoogGras()}</g>)}
