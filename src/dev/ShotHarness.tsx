@@ -10,7 +10,8 @@ import { ColleagueCard } from '../components/ColleagueCard';
 import { sayingForLesson, sayingQuestion } from '../content/sayings';
 import { findLesson } from '../content/curriculum';
 import { useState } from 'react';
-import { LessonPlayer } from '../components/LessonPlayer';
+import { LessonPlayer, setProefFlow } from '../components/LessonPlayer';
+import type { ProefFlow } from '../components/Exercises';
 import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub } from '../components/Screens';
 import { Settings } from '../components/Settings';
 import { Coaches } from '../components/Coaches';
@@ -429,6 +430,13 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
     );
   }
   const { lesson } = findLesson('l.gear')!;
+  // The trial of 28 December 2026: three new words, /?shot=proef&lang=pl&flow=nu|vanzelf|knop&ids=w.tillen,w.hamer,w.helm
+  if (shot === 'proef') {
+    setProefFlow((q.get('flow') ?? 'nu') as ProefFlow);
+    const all = units.flatMap((u) => u.lessons.flatMap((l) => (l.steps?.length ? [] : l.words ?? [])));
+    const list = (q.get('ids') ?? 'w.tillen,w.hamer,w.helm').split(',').map((id) => ({ kind: 'intro' as const, word: all.find((w) => w.id === id)! }));
+    return <QuietLesson quiet={quiet} lesson={lesson} review={false} lang={getHelpLanguage(lang as LangCode, gender)} exercises={list} startAt={0} onQuit={() => {}} onFinish={() => {}} />;
+  }
   if (shot === 'lesson') {
     // &lesson=l.rights plays another lesson (default Safety gear).
     const picked = findLesson(new URLSearchParams(location.search).get('lesson') ?? '')?.lesson ?? lesson;

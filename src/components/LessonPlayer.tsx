@@ -80,6 +80,7 @@ import {
   READ_ALOUD_OFF,
   ReadAloudMode,
 } from './Exercises';
+import type { ProefFlow } from './Exercises';
 import { KlankStep } from './KlankStep';
 
 export interface LessonResult {
@@ -337,6 +338,10 @@ function wordsOf(steps: readonly Exercise[]): Word[] {
   const words = steps.flatMap((e) => (e.kind === 'meaning' || e.kind === 'dutch' || e.kind === 'listen' || e.kind === 'type' ? [e.word] : []));
   return words.filter((w, i) => words.findIndex((x) => x.id === w.id) === i);
 }
+
+/** Trial only: which flow the word card follows (dev: /?shot=proef&flow=knop). */
+export let proefFlow: ProefFlow = 'nu';
+export const setProefFlow = (f: ProefFlow) => { proefFlow = f; };
 
 type PlayerProps = Parameters<typeof LessonRun>[0];
 
@@ -1097,7 +1102,11 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const key = resting ? 'rest' : `${index}`;
   // Continue comes once "Zeg het hardop" is done on a card that asks it (src/lib/goHold.ts): grey until
   // then, then filling in half a second; only the first time the card comes by.
-  const holdId = resting ? undefined : goHoldId(ex, lang);
+  // Trial (28 December 2026): on a new word the footer button first says the Dutch word ('knop').
+  const flow = proefFlow;
+  const [opened, setOpened] = useState('');
+  const asks = flow === 'knop' && !resting && ex.kind === 'intro' && opened !== key;
+  const holdId = resting || asks ? undefined : goHoldId(ex, lang);
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
   const goHold = useRef<GoHold | null>(null);
@@ -1120,6 +1129,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   /** "Verder" only until the button has been used once (src/lib/goKnown.ts); then the arrow alone. */
   const [knowsGo, setKnowsGo] = useState(goKnown);
   const footTap = () => {
+    if (asks) { if (performance.now() - footChanged.current >= 300) { setOpened(key); footChanged.current = performance.now(); } return; }
     // Held: a tap does what Continue waits for (the UX round, 19 December 2026: a learner who taps
     // fast saw a grey button that did nothing and thought the app was broken). On "Zeg het zo"
     // that is listening first: the sentence plays, as the pointing hand asks. Else nothing yet.
@@ -1139,7 +1149,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   let body: React.ReactNode;
   switch (ex.kind) {
     // "Zeg het hardop" under a new word's card asks to say it softly without sound (src/lib/sayAloud.ts).
-    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} />; break;
+    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} flow={flow} opened={opened === key} />; break;
     case 'meaning': body = <MeaningExercise key={key} ex={ex} {...props} />; break;
     case 'dutch': body = <DutchExercise key={key} ex={ex} {...props} />; break;
     case 'listen': body = <ListenExercise key={key} ex={ex} {...props} />; break;
@@ -1581,19 +1591,19 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             {showGo && <button
               key={key}
               type="button"
-              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goClass(holdId, key, goOpened)}`}
+              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo && !asks ? 'btn-icon-only' : ''} ${goClass(holdId, key, goOpened)}`}
               dir={rtl ? 'rtl' : undefined}
               disabled={!answer}
               aria-disabled={held || undefined}
               onClick={footTap}
               ref={goRef}
-              aria-label={goIsContinue && knowsGo ? said(ui('continue', lang)) : undefined}
-              lang={goIsContinue && knowsGo ? saidLang(ui('continue', lang)) : undefined}
+              aria-label={goIsContinue && knowsGo && !asks ? said(ui('continue', lang)) : undefined}
+              lang={goIsContinue && knowsGo && !asks ? saidLang(ui('continue', lang)) : undefined}
             >
               {/* The help language large, the English small under it (just English without one).
                   Continue: its word only until it was used once; then the arrow alone. */}
-              {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(goIsContinue ? 'continue' : 'check', lang)} />}
-              <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />
+              {!(goIsContinue && knowsGo && !asks) && <Bi className="btn-label" text={ui(asks ? 'tagListen' : goIsContinue ? 'continue' : 'check', lang)} />}
+              {asks ? <span className="btn-block" aria-hidden><SpeakerIcon size={26} /></span> : <ButtonBlock icon={(checked && swapped) || autoContinue ? 'next' : 'check'} />}
               {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
               {held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}

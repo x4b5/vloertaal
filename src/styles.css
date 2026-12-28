@@ -6447,3 +6447,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
 }
 .story-stage-small .ch { height: 108px; width: auto; }
 @media (max-height: 640px) { .story-stage-small .ch { height: 80px; } .story-stage:not(.story-stage-small) .ch { height: 128px; width: auto; } }
+
+/* Trial: the word is said over the still picture. */
+.card.intro-card.pic-still .word-pic [class*="mv-"] { animation: none !important; }

@@ -259,7 +259,12 @@ export function wordAfterMeaningMs(factor = wordTimeFactor()): number {
   return Math.round(WORD_AFTER_MEANING_MS * factor);
 }
 
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false }: Props<'intro'> & {
+export type ProefFlow = 'nu' | 'vanzelf' | 'knop';
+
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, flow = 'nu', opened = false }: Props<'intro'> & {
+  /** Trial (28 December 2026): 'nu' as it is; 'vanzelf' the Dutch word waits for the picture's movement; 'knop' it waits for the learner (`opened`). */
+  flow?: ProefFlow;
+  opened?: boolean;
   /** The example in Settings ("Tijd per woord", src/components/WordTimeSetting.tsx): no "tap to hear"
    *  hint, and it does not count as one of the hint's first times. */
   demo?: boolean;
@@ -295,9 +300,13 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
-    const t = window.setTimeout(() => setNlShown(true), wordAfterMeaningMs());
+    if (flow === 'knop') return undefined;
+    // 'vanzelf': the movement first (its first round), then the word.
+    const wait = flow === 'vanzelf' ? stillInMs(card.current?.querySelector('.word-pic')) : 0;
+    const t = window.setTimeout(() => setNlShown(true), Math.max(wait + (wait ? 300 : 0), wordAfterMeaningMs()));
     return () => window.clearTimeout(t);
-  }, [word, run]);
+  }, [word, run, flow]);
+  useEffect(() => { if (flow === 'knop' && opened) setNlShown(true); }, [flow, opened]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
   // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
   // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
@@ -307,9 +316,9 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   const bramTalks = useTalking([word.nl], false);
   useEffect(() => { setMyTurn(false); }, [word, run]);
   const sayWord = useCallback(() => {
-    setPlay((n) => n + 1);
+    if (flow === 'nu') setPlay((n) => n + 1);
     autoSpeak(word.nl);
-  }, [word]);
+  }, [word, flow]);
   const noLine = dutchUi(lang);
   useEffect(() => { if (nlShown && noLine) sayWord(); }, [nlShown, noLine, sayWord]);
   return (
@@ -319,7 +328,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       {/* A moving picture waits at its start until the word is said (`pic-wait`, styles.css), so it
           moves once, with the word: drawn at once with the card, it would start moving before
           the word and start again when the word is said (the owner, 20 December 2026). */}
-      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${play === 0 || !nlShown ? ' pic-wait' : ''}`}>
+      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${flow === 'nu' ? (play === 0 || !nlShown ? ' pic-wait' : '') : nlShown && play === 0 ? ' pic-still' : ''}`}>
         {timeHere && (
           <button
             type="button" className={`icon-btn intro-time-btn${timeOpen ? ' is-open' : ''}`}
@@ -331,7 +340,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
             <span className="intro-time-text"><NlPair nl="Meer tijd" nlClass="intro-time-nl" text={ui('wordTimeMore', lang)} /></span>
           </button>
         )}
-        {introPicture(word) && <WordPicture key={play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
+        {introPicture(word) && <WordPicture key={flow !== 'nu' && nlShown ? `s${play}` : play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />
