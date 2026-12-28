@@ -33,8 +33,8 @@ function fietsArt(p: Teken, kleur: string, accu: boolean, lek = false): void {
   // The far crank and pedal, the wheels in their mudguards
   stang(p, r, [[214, 72, 84], [240, 76, 122]], 9, '#aab5bc');
   stang(p, r, [[230, 78, 124], [250, 78, 124]], 13, DONKER);
-  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu || lek ? undefined : -200 });
-  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18, draait: accu || lek ? undefined : -200 });
+  wiel(p, r, 88, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18 });
+  wiel(p, r, 384, y - 9, 88, 88, { dik: 18, band: 15, spaken: 18 });
   if (lek) {
     // The front tyre is flat: it lies spread out on the ground under the rim
     const [u, v] = r(384, y - 9, 0);
@@ -89,7 +89,8 @@ function fietsArt(p: Teken, kleur: string, accu: boolean, lek = false): void {
   const [lx, ly] = r(348, y - 4, 246);
   p.p(blok(lx - 16, ly - 15, 27, 30, 9), p.lin(0, ly - 15, 0, ly + 15, [0, '#7d8a92'], [1, '#1b2125'])).e(lx + 11, ly, 12, 16, '#eef2f4').e(lx + 12, ly, 9, 13, p.rad(lx + 11, ly - 2, 10, 14, [0, '#fffce0'], [0.6, '#ffe27a'], [1, '#e0a21c']));
 }
-export const fiets = rijdt(teken('fiets', (p) => fietsArt(p, '#2f78c0', false)), 'slow', -40, 0);
+/* A bike with nobody on it stands still (28 December 2026, the owner: it was strange to see it ride by itself). */
+export const fiets = teken('fiets', (p) => fietsArt(p, '#2f78c0', false));
 export const fietsLek = teken('fiets-lek', (p) => fietsArt(p, '#2f78c0', false, true));
 export const ebike = teken('ebike', (p) => fietsArt(p, '#2f9152', true));
 
@@ -157,7 +158,7 @@ const rollatorArt = teken('rollator', (p) => {
   stang(p, r, [[98, 200, 286], [150, 150, 276], [150, 70, 276], [98, 20, 286]], 20, '#3f4a51', 40);
   kant(20);
 });
-export const rollator = rijdt(rollatorArt, 'from', -32, 0);
+export const rollator = rollatorArt;
 
 const kruiwagenArt = teken('kruiwagen', (p) => {
   const r = kijk(480, 200, 250, { hoek: 34, neer: 17, ver: 1600 }, [6, 474, 418]);

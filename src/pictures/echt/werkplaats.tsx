@@ -403,11 +403,14 @@ export const wasser = teken('wasser', (p) => {
 });
 
 /** The handlebar with the brass bell that rings; the grip on the right is free for the hand. */
+const BEL = 'translate(262 328) scale(.58) translate(-200 -326)';
 export const stuur = teken('stuurbel', (p) => {
   p.l('M150 470C156 420 176 380 214 344', '#1c2226', 30).l('M147 466C153 416 172 378 210 342', '#7d8a92', 14);
   p.l('M-10 322C70 296 130 330 210 338S330 330 480 330', '#4a555d', 32).l('M-10 316C70 290 130 324 210 332S330 324 480 324', '#c9d2d7', 17).l('M-10 311C70 285 130 319 210 327S330 319 480 319', '#ffffff', 5);
   p.p(blok(318, 300, 180, 58, 22), p.lin(0, 300, 0, 358, [0, '#6b767e'], [0.35, '#2b343a'], [1, '#0f1417']));
   for (let i = 0; i < 12; i++) p.l(`M${338 + i * 13} 306V352`, '#0b0f12', 4, { o: 0.6 });
+  // The bell is small and sits right beside the hand (28 December 2026, the owner: it sat too far to the left and too big)
+  p.g(BEL, () => {
   p.p('M170 290H232L240 350C236 362 166 362 162 350Z', p.lin(162, 0, 240, 0, [0, '#6b767e'], [0.4, '#2b343a'], [1, '#0f1417'])).e(200, 292, 40, 11, '#1c2226');
   p.g('translate(99 142) scale(.51)', () => {
   // The dome: one round piece of brass with its rim
@@ -416,9 +419,10 @@ export const stuur = teken('stuurbel', (p) => {
   p.l('M68 250C98 272 146 280 202 280S306 272 336 250', '#ffe9a8', 4, { o: 0.8 }).gloed(134, 150, 26, 54, '#ffffff', 0.85, 'rotate(28 134 150)').gloed(292, 220, 30, 46, '#fff0bd', 0.4);
   p.e(202, 82, 17, 9, '#7d5a12').e(200, 76, 14, 10, p.rad(195, 71, 16, 12, [0, '#ffffff'], [0.5, '#c9d2d7'], [1, '#59646c']));
   });
+  });
 });
 export const belhendel = teken('belhendel', (p) => {
-  p.p('M204 298L250 300C286 304 312 322 334 344C344 356 336 368 322 364C300 352 280 334 248 326L206 318Z', p.lin(230, 296, 220, 356, [0, '#ffffff'], [0.4, '#aab6bd'], [1, '#4a555d'])).e(212, 306, 13, 11, '#59646c').e(210, 304, 6, 5, '#e6ebee');
+  p.g(BEL, () => p.p('M204 298L250 300C286 304 312 322 334 344C344 356 336 368 322 364C300 352 280 334 248 326L206 318Z', p.lin(230, 296, 220, 356, [0, '#ffffff'], [0.4, '#aab6bd'], [1, '#4a555d'])).e(212, 306, 13, 11, '#59646c').e(210, 304, 6, 5, '#e6ebee'));
 });
 
 /** The front lamp of a bike on its bracket, a bit of the handlebar; the light falls to the right. */
@@ -427,7 +431,7 @@ export const lichtbundel = teken('lichtbundel', (p) => {
   p.p('M232 176L480 146V310L232 236Z', p.lin(232, 200, 476, 220, [0, '#ffffff', 0.9], [1, '#fff8d8', 0]));
 });
 export const fietslamp = teken('fietslamp', (p) => {
-  const r = kijk(300, 160, 300, { hoek: 32, neer: 10, ver: 1600 }, [6, 330, 470]);
+  const r = kijk(300, 160, 300, { hoek: 58, neer: 10, ver: 1600 }, [6, 330, 470]);
   // The head tube with the handlebar, the fork over the tyre
   stang(p, r, [[96, 80, -60], [66, 80, 150]], 46, '#2c7fc0');
   stang(p, r, [[66, 80, 150], [52, 80, 250]], 26, '#aab6bd');
@@ -436,8 +440,11 @@ export const fietslamp = teken('fietslamp', (p) => {
   stang(p, r, [[52, 176, 262], [30, 230, 262]], 31, '#2b343a');
   stang(p, r, [[70, 60, 172], [124, 60, 182], [140, 60, 150]], 13, '#59646c', 14);
   // The lamp: a black round housing with its chrome ring and the lit glass
+  // The lamp is small beside the handlebar, so that both grips show (28 December 2026, the owner: the handlebar looked strange)
+  p.g('translate(134 206) scale(.6) translate(-134 -206)', () => {
   p.p('M112 206C108 172 150 146 214 148L226 266C164 268 116 244 112 206Z', p.lin(112, 146, 180, 268, [0, '#8a969e'], [0.35, '#39434b'], [1, '#0b0f12'])).gloed(156, 172, 34, 10, '#ffffff', 0.5, 'rotate(-18 156 172)');
   p.p(rond((a, b) => [a, b], 224, 207, 26, 62), '#4a555d').p(rond((a, b) => [a, b], 229, 207, 25, 60), p.lin(204, 147, 254, 267, [0, '#ffffff'], [0.5, '#aab6bd'], [1, '#59646c'])).p(rond((a, b) => [a, b], 232, 207, 20, 50), p.rad(234, 207, 24, 54, [0, '#ffffff'], [0.45, '#fff3b0'], [1, '#f0b91f']));
+  });
 });
 
 /** The tachograph in the dashboard: a dark unit seen from a corner, the driver's card half in its slot. */
