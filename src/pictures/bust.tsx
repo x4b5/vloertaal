@@ -4,7 +4,7 @@ import { useId, type ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import type { Expr } from '../components/Faces';
 import './bustArmen';
-import { BustBody, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
+import { BustBody, breedte, CAST_SIZE, HangArms, shoulderClip } from './bustBody';
 import { Kop, type Gevoel } from './leven/kop';
 import { VreemdeKop } from './leven/vreemde';
 import { Arm, Armsgat, Been, HOOFD, Hoofd, Romp, SIDE_ON, Schoen, Schouder, armLength, bouwVan, isRaised, isSide, kap, schouders, shoulderTo } from './leven/lijf';
@@ -82,9 +82,11 @@ export function StrangerBust({ x = 60, y = 110, scale = 0.7, flip = false, look 
   const id = `sb-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
   return (
     <g transform={`translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`}>
-      <clipPath id={`${id}-cut`}><path d={shoulderClip('hang', 'hang')} /></clipPath>
-      <g clipPath={`url(#${id}-cut)`}>{strangerTorso(id, trui)}</g>
-      <HangArms who="stranger" id={id} left right trui={trui} />
+      <g transform={`translate(60 0) scale(${breedte('stranger')} 1) translate(-60 0)`}>
+        <clipPath id={`${id}-cut`}><path d={shoulderClip('hang', 'hang')} /></clipPath>
+        <g clipPath={`url(#${id}-cut)`}>{strangerTorso(id, trui)}</g>
+        <HangArms who="stranger" id={id} left right trui={trui} />
+      </g>
       <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
         {head ?? <VreemdeKop expr={expr} emotion={emotion} look={(look === 'l') !== flip ? 'l' : 'r'} />}
       </g>

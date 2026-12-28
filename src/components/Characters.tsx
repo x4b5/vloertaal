@@ -40,9 +40,8 @@ interface Look {
   shade: string;
   /** Blink rhythm, so a group of characters doesn't blink in sync. */
   blink: number;
-  /** Shoulder joints (viewer's left, viewer's right) and upper/lower arm lengths. */
-  shoulders: [[number, number], [number, number]];
-  arm: [number, number];
+  /** A woman's narrower body: how wide it is against a man's. */
+  slank?: number;
   /** Short sleeves: bare forearms. */
   bareForearm?: boolean;
 }
@@ -64,28 +63,22 @@ export const SOLID_V = 'M0 0H4.6L7 7.6L9.4 0H14L9.3 12.5H4.7Z';
  * the colours of the word pictures' palette, and the detail that tells who it is.
  */
 /**
- * The rig's body is the bust's clothes (BUST_TORSO) drawn a quarter narrower, and its shoulder joints
- * sit on the shoulder caps of that narrower body: before 2 December 2026 the joints stayed where the
- * old, narrower body had them, so the arms came out of the middle of the vest (the owner: "het hesje
- * zit vreemd").
+ * The figure's measure (28 December 2026, the owner on Jada: "de verhoudingen kloppen nog niet"): the head
+ * was as wide as the chest, with doll's arms and hands beside it. Now everything is in the size of the
+ * head (62 from crown to chin): the shoulders about one and a half heads wide, the elbow at the waist, a hand
+ * three quarters of a face long. The whole figure is drawn at ZOOM, so we see it down to the hips.
  */
-/** Sample sheet 6 December 2026: 'A' (wide, arms beside), 'B' (narrower), 'C' (narrower, the flanks cut so the arms hang over them). */
-const RIG_VARIANT = 'C' as 'A' | 'B' | 'C';
-const RIG_WIDTH = RIG_VARIANT === 'A' ? 0.84 : 0.76;
-/**
- * 6 December 2026 (the owner: "het lichaam klopt niet altijd"): the body a little wider again (0.76 ->
- * 0.84) and the shoulder joints up into the shoulder caps (y 108.5 -> 104.5), so an arm hangs from
- * the shoulder instead of growing out of the side of the chest.
- */
-const RIG_JX = RIG_VARIANT === 'A' ? 32 : RIG_VARIANT === 'B' ? 28 : 22.5;
-const RIG_SHOULDERS: [[number, number], [number, number]] = [[60 - RIG_JX, 103], [60 + RIG_JX, 103]];
-const ARM_W = RIG_VARIANT === 'A' ? 1 : 0.86;
+const ZOOM = 0.78;
+/** The arms are drawn at half size, round their shoulder joint. */
+const ARM = 2;
+/** The chest and the waist between the arms, from the neck down; the shoulder itself is the arm's round top. */
+const ROMP = 'M45 91.6C40 94.6 33 96.4 26 98L27.6 120C29 134 32 144 31.4 154L28 186H92L88.6 154C88 144 91 134 92.4 120L94 98C87 96.4 80 94.6 75 91.6Z';
 
 const LOOKS: Record<CharacterId, Look> = {
-  bram: { shoulders: RIG_SHOULDERS, arm: [17.5, 15.5], skin: '#f0c19c', shade: '#d8a079', blink: 4.2 },
-  amina: { shoulders: RIG_SHOULDERS, arm: [17.5, 15.5], skin: '#b47b55', shade: '#976244', blink: 5.1 },
-  henk: { shoulders: RIG_SHOULDERS, arm: [17.5, 15.5], skin: '#ebb590', shade: '#cf9470', blink: 4.7 },
-  jada: { shoulders: RIG_SHOULDERS, arm: [17, 15.5], bareForearm: true, skin: '#8a5739', shade: '#6b4129', blink: 3.8 },
+  bram: { skin: '#f0c19c', shade: '#d8a079', blink: 4.2 },
+  amina: { slank: 0.92, skin: '#b47b55', shade: '#976244', blink: 5.1 },
+  henk: { skin: '#ebb590', shade: '#cf9470', blink: 4.7 },
+  jada: { slank: 0.92, bareForearm: true, skin: '#8a5739', shade: '#6b4129', blink: 3.8 },
 };
 
 /* ------------------------------------------------------------------------------------------
@@ -112,8 +105,6 @@ interface ArmPose {
   act?: string;
   /** This arm gestures on the beat while talking. */
   beat?: boolean;
-  /** Draw this arm behind the torso. */
-  back?: boolean;
 }
 
 interface Pose {
@@ -133,52 +124,42 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     // The word card (Exercises.tsx, Xavier, 23 December 2026): arms at rest while he says the word...
     tells: {
       lean: 0, tilt: 3, turn: 0.8,
-      l: { a: 108, e: 70, w: 70, hand: 'open' },
-      r: { a: 72, e: 110, w: 110, hand: 'open' },
+      l: { a: 99, e: 84, w: 84, hand: 'open' },
+      r: { a: 81, e: 96, w: 96, hand: 'open' },
     },
     // ...then both arms open, palms up, towards the learner: "nu jij". No pointing finger.
     yourTurn: {
       lean: 0, tilt: 5, turn: 0,
-      l: { a: 104, e: 214, w: 200, hand: 'open', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
+      l: { a: 98, e: 246, w: 216, hand: 'open', m: true },
+      r: { a: 82, e: -66, w: -36, hand: 'open', m: true },
     },
     idle: {
       lean: 2.5, tilt: 6, turn: 1.6,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 58, e: -100, w: -78, hand: 'point', m: true, beat: true },
+      l: { a: 124, e: 14, w: 24, hand: 'fist', m: true },
+      r: { a: 68, e: -92, w: -80, hand: 'point', m: true, beat: true },
     },
     // Right: a calm thumb up, hip hand stays.
     happy: {
       lean: 2, tilt: 5, turn: 1.4,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
+      l: { a: 124, e: 14, w: 24, hand: 'fist', m: true },
+      r: { a: 80, e: -68, w: 0, hand: 'thumb' },
     },
     // Wrong: the head tilts a little, the hands stay where they are.
     sad: {
       lean: 2, tilt: 2, turn: 0.6,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 58, e: -100, w: -78, hand: 'point', m: true },
-    },
-    pleased: {
-      lean: 2, tilt: 5, turn: 1.4,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
+      l: { a: 124, e: 14, w: 24, hand: 'fist', m: true },
+      r: { a: 68, e: -92, w: -80, hand: 'point', m: true },
     },
     wave: {
       lean: 1.5, tilt: 6, turn: 1.4,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
+      l: { a: 124, e: 14, w: 24, hand: 'fist', m: true },
       // m: the thumb on the head side, so the palm (not the back of the hand) faces us.
-      r: { a: -24, e: -78, w: -84, hand: 'open', m: true, act: 'wave' },
+      r: { a: 66, e: -70, w: -80, hand: 'open', m: true, act: 'wave' },
     },
     thinking: {
       lean: 0, tilt: -6, turn: -1.6,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 150, e: -110, w: -100, hand: 'fist', m: true },
-    },
-    cheer: {
-      lean: 2, tilt: 5, turn: 1.4,
-      l: { a: 120, e: 10, w: 20, hand: 'fist', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
+      l: { a: 124, e: 14, w: 24, hand: 'fist', m: true },
+      r: { a: 88, e: -116, w: -100, hand: 'point', m: true },
     },
   },
   // Amina: shy, head tilted away, cradles her seedling pot with both hands.
@@ -186,40 +167,30 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
     yourTurn: {
       lean: 0, tilt: 4, turn: 1,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
+      l: { a: 122, e: 14, w: 2, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 82, e: -66, w: -36, hand: 'open', m: true },
     },
     idle: {
       lean: -2, tilt: -6, turn: 1.2,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 85, e: -161, w: -160, hand: 'grip', beat: true },
+      l: { a: 122, e: 14, w: 2, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 42, e: 170, w: 184, hand: 'grip', beat: true },
     },
     // Right: a calm nod and a smile, the pot in both hands.
     happy: {
       lean: -1, tilt: 6, turn: 1,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 85, e: -161, w: -160, hand: 'grip' },
+      l: { a: 122, e: 14, w: 2, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 42, e: 170, w: 184, hand: 'grip' },
     },
     // Wrong: the head tilts a little further.
     sad: {
       lean: -2, tilt: -9, turn: 0.6,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 85, e: -161, w: -160, hand: 'grip' },
-    },
-    pleased: {
-      lean: -1, tilt: 6, turn: 1,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 85, e: -161, w: -160, hand: 'grip' },
+      l: { a: 122, e: 14, w: 2, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 42, e: 170, w: 184, hand: 'grip' },
     },
     thinking: {
       lean: -2, tilt: -8, turn: 2,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 150, e: -108, w: -100, hand: 'fist', m: true },
-    },
-    cheer: {
-      lean: -1, tilt: 6, turn: 1,
-      l: { a: 95, e: -19, w: -20, hand: 'grip', prop: 'pot', m: true },
-      r: { a: 85, e: -161, w: -160, hand: 'grip' },
+      l: { a: 122, e: 14, w: 2, hand: 'grip', prop: 'pot', m: true },
+      r: { a: 88, e: -116, w: -100, hand: 'point', m: true },
     },
   },
   // Henk: leans back, clipboard under one arm, his coffee mug in the other hand.
@@ -227,40 +198,30 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
     yourTurn: {
       lean: 0, tilt: 3, turn: 1.4,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
+      l: { a: 116, e: 4, w: -4, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 82, e: -66, w: -36, hand: 'open', m: true },
     },
     idle: {
       lean: -2.5, tilt: -4, turn: 1.2,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true, beat: true },
+      l: { a: 116, e: 4, w: -4, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 60, e: -108, w: -92, hand: 'fist', prop: 'mug', m: true, beat: true },
     },
     // Right: lifts his mug a little to you and nods.
     happy: {
       lean: -1, tilt: 3, turn: 1.4,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
-    },
-    pleased: {
-      lean: -1, tilt: 3, turn: 1.4,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
+      l: { a: 116, e: 4, w: -4, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 56, e: -102, w: -88, hand: 'fist', prop: 'mug', m: true },
     },
     // Wrong: the head tilts a little.
     sad: {
       lean: -2.5, tilt: -7, turn: 0.4,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
+      l: { a: 116, e: 4, w: -4, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 60, e: -108, w: -92, hand: 'fist', prop: 'mug', m: true },
     },
     thinking: {
       lean: -2.5, tilt: -8, turn: -2,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 72, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
-    },
-    cheer: {
-      lean: -1, tilt: 3, turn: 1.4,
-      l: { a: 112, e: -8, w: -8, hand: 'grip', prop: 'clipboard', m: true },
-      r: { a: 58, e: -84, w: -84, hand: 'fist', prop: 'mug', m: true },
+      l: { a: 116, e: 4, w: -4, hand: 'grip', prop: 'clipboard', m: true },
+      r: { a: 60, e: -108, w: -92, hand: 'fist', prop: 'mug', m: true },
     },
   },
   // Jada: hip out, hand on that hip, scanner propped up, side-eye and a smirk.
@@ -268,47 +229,38 @@ const POSES: Record<CharacterId, Partial<Record<Mood, Pose>> & { idle: Pose }> =
     // "Nu jij" (Xavier, 23 December 2026): the free hand opens towards the learner.
     yourTurn: {
       lean: 1, tilt: 3, turn: 1.6,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 76, e: -34, w: -20, hand: 'open', m: true },
+      l: { a: 102, e: -76, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 82, e: -66, w: -36, hand: 'open', m: true },
     },
     idle: {
       lean: 4, tilt: -8, turn: 2.2,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true, beat: true },
-      r: { a: 28, e: 154, w: 146, hand: 'fist' },
+      l: { a: 102, e: -76, w: -78, hand: 'grip', prop: 'scanner', m: true, beat: true },
+      r: { a: 48, e: 150, w: 142, hand: 'fist' },
     },
     // Right: a calm thumb up.
     happy: {
       lean: 4, tilt: -5, turn: 2.4,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
-    },
-    pleased: {
-      lean: 4, tilt: -5, turn: 2.4,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
+      l: { a: 102, e: -76, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 80, e: -68, w: 0, hand: 'thumb' },
     },
     // Wrong: the head tilts a little, hand stays on the hip.
     sad: {
       lean: 4, tilt: -4, turn: 0.6,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 28, e: 154, w: 146, hand: 'fist' },
+      l: { a: 102, e: -76, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 48, e: 150, w: 142, hand: 'fist' },
     },
     thinking: {
       lean: 4, tilt: -10, turn: -2,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 28, e: 154, w: 146, hand: 'fist' },
-    },
-    cheer: {
-      lean: 4, tilt: -5, turn: 2.4,
-      l: { a: 100, e: -78, w: -78, hand: 'grip', prop: 'scanner', m: true },
-      r: { a: 62, e: -58, w: 0, hand: 'thumb' },
+      l: { a: 102, e: -76, w: -78, hand: 'grip', prop: 'scanner', m: true },
+      r: { a: 48, e: 150, w: 142, hand: 'fist' },
     },
   },
 };
 
 function poseFor(who: CharacterId, mood: Mood): Pose {
   const sheet = POSES[who];
-  return sheet[mood] ?? (mood === 'wave' ? sheet.happy : undefined) ?? sheet.idle;
+  // Pleased, cheering and (all but Bram) waving: the pose of a right answer
+  return sheet[mood] ?? (mood === 'pleased' || mood === 'cheer' || mood === 'wave' ? sheet.happy : undefined) ?? sheet.idle;
 }
 
 const rot = (deg: number, x: number, y: number): React.CSSProperties => ({ rotate: `${deg}deg`, transformOrigin: `${x}px ${y}px` });
@@ -324,8 +276,11 @@ const HAND_POSE: Record<HandKind, HandPose> = { fist: 'fist', open: 'open', poin
  * the character's left hand, which is the kit's hand as it is (see docs/tekenstijl.md, "Left or right hand").
  */
 function RigHand({ kind, skin }: { kind: HandKind; skin: [string, string] }) {
-  return <Hand pose={HAND_POSE[kind]} x={0} y={0} rotate={kind === 'thumb' ? 0 : 90} scale={0.4} skin={skin} mirror={kind !== 'thumb'} />;
+  return <Hand pose={HAND_POSE[kind]} x={0} y={0} rotate={kind === 'thumb' ? 0 : 90} scale={0.36} skin={skin} mirror={kind !== 'thumb'} />;
 }
+
+/** How large each prop is against the hand that holds it. */
+const PROP_SIZE: Record<Prop, number> = { mug: 0.6, clipboard: 0.82, pot: 0.78, scanner: 0.8 };
 
 /** Props, drawn upright around the hand's centre. */
 function PropArt({ prop }: { prop: Prop }) {
@@ -357,7 +312,7 @@ function PropArt({ prop }: { prop: Prop }) {
     case 'pot':
       // A terracotta pot with a seedling (greenhouse).
       return (
-        <g transform="translate(12 -8) scale(1.3)">
+        <g transform="translate(6 -9) scale(1.3)">
           <path d="M0 -4C-3 -9 -7 -10 -9 -9C-8 -5 -4 -4 0 -4ZM0 -6C2 -12 7 -13 9 -12C9 -7 4 -5 0 -5Z" fill="#7ac70c" />
           <path d="M0 -4V3" stroke="#58a700" strokeWidth="1.8" />
           <path d="M-9 1H9L7 14Q6.6 15.6 5 15.6H-5Q-6.6 15.6 -7 14Z" fill="#e0703f" />
@@ -385,51 +340,54 @@ const muscle = (x1: number, x2: number, y: number, w1: number, w2: number) => {
   return `M${r1(x1)} ${r1(y - a)}C${r1(x1 + d * 0.35)} ${r1(y - a * 1.18)} ${r1(x1 + d * 0.7)} ${r1(y - b * 1.08)} ${r1(x2)} ${r1(y - b)}A${r1(b)} ${r1(b)} 0 0 1 ${r1(x2)} ${r1(y + b)}C${r1(x1 + d * 0.7)} ${r1(y + b * 1.1)} ${r1(x1 + d * 0.35)} ${r1(y + a * 1.2)} ${r1(x1)} ${r1(y + a)}A${r1(a)} ${r1(a)} 0 0 1 ${r1(x1)} ${r1(y - a)}Z`;
 };
 
-/** One rigged arm. `side` is the viewer's side. */
+/** The upper arm and the forearm, at half size (see ARM). */
+const [U, F] = [19.5, 16.5];
+
+/** One rigged arm, from its shoulder at (0, 0). `side` is the viewer's side. */
 function Arm({ pose, who, side }: { pose: ArmPose; who: CharacterId; side: 'l' | 'r' }) {
   const look = LOOKS[who];
   const [sleeve, cuff] = BUST_SLEEVE[who];
-  const [sx, sy] = look.shoulders[side === 'l' ? 0 : 1];
-  const [U, F] = look.arm;
-  const ex = sx + U;
-  const wx = ex + F;
+  const wx = U + F;
   const flip = side === 'l' ? !pose.m : !!pose.m;
   const bare = look.bareForearm;
+  const dik = look.slank ?? 1;
   const fore = bare ? look.skin : sleeve;
   /** The side of the arm that lies against the chest, and the side the elbow bends to. */
   const inner = side === 'l' ? -1 : 1;
   const bend = Math.sin(((pose.a - pose.e) * Math.PI) / 180) < 0 ? -1 : 1;
   const vouw = { fill: 'none', stroke: cuff, strokeLinecap: 'round' as const };
   return (
-    <g className={`ch-arm ch-arm-${side} ${pose.act ? `ch-act-${pose.act}` : ''}`} style={at(sx, sy)}>
-      <g className="ch-j" style={rot(pose.a, sx, sy)}>
-        {/* No rim all round (that makes a jointed doll): the shade lies on the side of the chest only */}
-        {bare && <path d={muscle(sx, ex + 1, sy, 10.6 * ARM_W, 9 * ARM_W)} fill={look.skin} />}
-        <path d={bare ? `M${sx - 3} ${sy - 4.8}Q${sx + 3} ${sy - 7.4} ${sx + 10.6} ${sy - 5.8}Q${sx + 12} ${sy} ${sx + 10.6} ${sy + 5.8}Q${sx + 3} ${sy + 7.4} ${sx - 3} ${sy + 4.8}Q${sx - 6} ${sy} ${sx - 3} ${sy - 4.8}Z` : muscle(sx, ex + 1, sy, 12.4 * ARM_W, 10 * ARM_W)} fill={sleeve} />
-        <path d={`M${sx + 1.5} ${sy + 5.6 * inner}Q${sx + U * 0.6} ${sy + 5.9 * inner} ${bare ? sx + 10.4 : ex - 1} ${sy + (bare ? 5.6 : 4.3) * inner}${bare ? `Q${sx + 11.8} ${sy} ${sx + 10.4} ${sy - 5.6 * inner}` : ''}`} {...vouw} strokeWidth="1.2" />
-        <g className={`ch-fore ${pose.beat ? 'ch-beat' : ''}`} style={at(ex, sy)}>
-          <g className="ch-j" style={rot(pose.e - pose.a, ex, sy)}>
-            <path d={muscle(ex, wx - 1, sy, (bare ? 9.2 : 10) * ARM_W, (bare ? 7 : 8.4) * ARM_W)} fill={fore} />
-            {/* The folds in the bend, and the hem round the wrist */}
-            {!bare && (
-              <>
-                <path d={`M${ex - 2.4} ${sy - 1.6 * bend}Q${ex + 1} ${sy - 1.8 * bend} ${ex + 2.8} ${sy - 4 * bend}M${ex + 0.4} ${sy + 0.8 * bend}Q${ex + 3.8} ${sy} ${ex + 5.4} ${sy - 2.4 * bend}`} {...vouw} strokeWidth=".9" />
-                <path d={`M${wx - 4} ${sy - 3.9}H${wx - 0.4}Q${wx + 1} ${sy} ${wx - 0.4} ${sy + 3.9}H${wx - 4}Q${wx - 2.8} ${sy} ${wx - 4} ${sy - 3.9}Z`} fill={sleeve} />
-                <path d={`M${wx - 4} ${sy - 3.9}Q${wx - 2.8} ${sy} ${wx - 4} ${sy + 3.9}M${wx - 0.4} ${sy - 3.9}Q${wx + 1} ${sy} ${wx - 0.4} ${sy + 3.9}`} {...vouw} strokeWidth=".9" />
-              </>
-            )}
-            <g className="ch-j" style={rot(pose.w - pose.e, wx, sy)}>
-              <g className="ch-hand" style={at(wx, sy)}>
-                <g transform={`translate(${wx} ${sy})`}>
-                  {pose.prop && (
-                    <g className="ch-j" style={rot(-pose.w, 5.5, 0)}>
-                      <g transform="translate(5.5 0) scale(.86)">
-                        <PropArt prop={pose.prop} />
+    <g transform={`translate(${60 + (side === 'l' ? -35 : 35) * dik} 107.4) scale(${ARM})`}>
+      <g className={`ch-arm ch-arm-${side} ${pose.act ? `ch-act-${pose.act}` : ''}`} style={at(0, 0)}>
+        <g className="ch-j" style={rot(pose.a, 0, 0)}>
+          {/* No rim all round (that makes a jointed doll): the shade lies on the side of the chest only */}
+          {bare && <path d={muscle(0, U + 0.6, 0, 8.6, 7.4)} fill={look.skin} />}
+          <path d={bare ? 'M0 -4.7Q6 -5.9 12.4 -5.2Q13.4 0 12.4 5.2Q6 5.9 0 4.7A4.7 4.7 0 0 1 0 -4.7Z' : muscle(0, U + 0.6, 0, 9.8 * dik, 8.4 * dik)} fill={sleeve} />
+          <path d={bare ? `M2 ${4.9 * inner}Q8 ${5.5 * inner} 12.1 ${4.9 * inner}Q13 0 12.1 ${-4.9 * inner}` : `M3 ${4.7 * dik * inner}Q${U * 0.6} ${4.8 * dik * inner} ${U - 1} ${3.8 * dik * inner}`} {...vouw} strokeWidth=".7" />
+          <g className={`ch-fore ${pose.beat ? 'ch-beat' : ''}`} style={at(U, 0)}>
+            <g className="ch-j" style={rot(pose.e - pose.a, U, 0)}>
+              <path d={muscle(U, wx - 0.6, 0, (bare ? 7.4 : 8.4) * dik, (bare ? 5 : 6.4) * dik)} fill={fore} />
+              {/* The folds in the bend, and the hem round the wrist */}
+              {!bare && (
+                <>
+                  <path d={`M${U - 2} ${-1.2 * bend}Q${U + 1} ${-1.4 * bend} ${U + 2.4} ${-3.2 * bend}M${U + 0.4} ${0.8 * bend}Q${U + 3.2} 0 ${U + 4.6} ${-2 * bend}`} {...vouw} strokeWidth=".6" />
+                  <path d={`M${wx - 3} -3.1H${wx - 0.3}Q${wx + 0.7} 0 ${wx - 0.3} 3.1H${wx - 3}Q${wx - 2.1} 0 ${wx - 3} -3.1Z`} fill={sleeve} />
+                  <path d={`M${wx - 3} -3.1Q${wx - 2.1} 0 ${wx - 3} 3.1M${wx - 0.3} -3.1Q${wx + 0.7} 0 ${wx - 0.3} 3.1`} {...vouw} strokeWidth=".6" />
+                </>
+              )}
+              <g className="ch-j" style={rot(pose.w - pose.e, wx, 0)}>
+                <g className="ch-hand" style={at(wx, 0)}>
+                  <g transform={`translate(${wx} 0)`}>
+                    {pose.prop && (
+                      <g className="ch-j" style={rot(-pose.w, 5.5, 0)}>
+                        <g transform={`translate(5.5 0) scale(${PROP_SIZE[pose.prop]})`}>
+                          <PropArt prop={pose.prop} />
+                        </g>
                       </g>
+                    )}
+                    <g transform={flip ? 'scale(1 -1)' : undefined}>
+                      <RigHand kind={pose.hand} skin={[look.skin, look.shade]} />
                     </g>
-                  )}
-                  <g transform={flip ? 'scale(1 -1)' : undefined}>
-                    <RigHand kind={pose.hand} skin={[look.skin, look.shade]} />
                   </g>
                 </g>
               </g>
@@ -527,25 +485,13 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
             (lean) goes into the head's tilt instead (6 December 2026). */}
         {/* The lower edge fades out, like a portrait, instead of a hard cut */}
         <g className="ch-j" mask={crop !== 'head' ? `url(#${torsoClip}-m)` : undefined}>
+          <g transform={crop === 'head' ? undefined : `translate(60 18) scale(${ZOOM}) translate(-60 -19)`}>
           <g className="ch-pulse">
             {crop !== 'head' && (
               <>
-                {arms.filter((_, i) => (i === 0 ? pose.l : pose.r).back)}
-                {/* The bust's broad clothes, a quarter narrower: the rig's arms hang from its shoulders
-                    (RIG_SHOULDERS) and still fit the 120-wide box when they point or wave. */}
-                <g transform={`translate(60 0) scale(${RIG_WIDTH} 1) translate(-60 0)`}>
-                  {RIG_VARIANT === 'C' ? (
-                    <>
-                      {/* The flanks: the bust's rounded sides would read as arms glued to the body,
-                          so they are cut to a chest that narrows a little to the waist; the rig's
-                          own arms hang over them. */}
-                      <clipPath id={`${torsoClip}-flank`}>
-                        <path d="M0 0H120V92.6H76Q93 94 96.6 102.4L95.4 136H24.6L23.4 102.4Q27 94 44 92.6H0Z" />
-                      </clipPath>
-                      <g clipPath={`url(#${torsoClip}-flank)`}>{BUST_TORSO[who](torsoClip)}</g>
-                    </>
-                  ) : BUST_TORSO[who](torsoClip)}
-                </g>
+                {/* The bust's clothes, cut to a chest that narrows to the waist: the arms hang beside it */}
+                <clipPath id={`${torsoClip}-romp`}><path d={ROMP} transform={`translate(60 0) scale(${look.slank ?? 1} 1) translate(-60 0)`} /></clipPath>
+                <g clipPath={`url(#${torsoClip}-romp)`}>{BUST_TORSO[who](torsoClip)}</g>
               </>
             )}
             <g className="ch-j" style={rot(pose.tilt + pose.lean, 60, 94)}>
@@ -553,7 +499,8 @@ export function Character({ who, mood = 'idle', talking: talkingProp, size = 120
                 <Kop who={who} expr={expr} blink={look.blink} frame={frame} shift={r1(pose.turn * 0.5)} collar />
               </g>
             </g>
-            {crop !== 'head' && arms.filter((_, i) => !(i === 0 ? pose.l : pose.r).back)}
+            {crop !== 'head' && arms}
+          </g>
           </g>
         </g>
       </g>
