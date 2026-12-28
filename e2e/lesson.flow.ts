@@ -62,6 +62,25 @@ test('after lesson 3: the next lesson stays, one question a day as a line under 
   await expect(page.locator('.offer-line')).toHaveCount(0);
 });
 
+test('a new word in steps: the picture and its meaning, "Luister", then the word and Continue', async ({ page }) => {
+  await openAsLearner(page);
+  await page.locator('.home3 button.bay-card').click();
+  const word = page.locator('.player .intro-nl').first();
+  const go = page.locator('.player-foot .btn-go');
+  await expect(word).toHaveClass(/is-waiting/);
+  // It waits for the learner, not for a clock.
+  await page.waitForTimeout(2500);
+  await expect(word).toHaveClass(/is-waiting/);
+  await tapUntilChanged(page, go);
+  await expect(word).toHaveClass(/is-in/);
+  await expect(page.locator('.player .say-aloud.is-waiting')).toHaveCount(0);
+  // The same button is Continue once the word is said again.
+  await expect(go).not.toHaveAttribute('aria-disabled', 'true', { timeout: 20_000 });
+  expect(await lessonPlace(page)).toBe(0);
+  await tapUntilChanged(page, go);
+  await expect.poll(() => lessonPlace(page)).toBe(1);
+});
+
 test('a reload in the middle of a lesson goes on where it was', async ({ page }) => {
   await openAsLearner(page);
   await page.locator('.home3 button.bay-card').click();

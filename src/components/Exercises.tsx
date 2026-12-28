@@ -259,12 +259,9 @@ export function wordAfterMeaningMs(factor = wordTimeFactor()): number {
   return Math.round(WORD_AFTER_MEANING_MS * factor);
 }
 
-export type ProefFlow = 'nu' | 'vanzelf' | 'knop';
-
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, flow = 'nu', opened = false }: Props<'intro'> & {
-  /** Trial (28 December 2026): 'nu' as it is; 'vanzelf' the Dutch word waits for the picture's movement; 'knop' it waits for the learner (`opened`). */
-  flow?: ProefFlow;
-  opened?: boolean;
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, ask = false }: Props<'intro'> & {
+  /** The Dutch word waits for the learner's tap on "Luister", the footer button (LessonPlayer). */
+  ask?: boolean;
   /** The example in Settings ("Tijd per woord", src/components/WordTimeSetting.tsx): no "tap to hear"
    *  hint, and it does not count as one of the hint's first times. */
   demo?: boolean;
@@ -283,6 +280,12 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
   // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
   const [play, setPlay] = useState(0);
+  // In steps (Xavier, 28 December 2026: picture, two words and the voice at once was too much, and
+  // the learner decides when to go on): first the picture moves, with the meaning; a tap on "Luister"
+  // brings the Dutch word and its voice, over a picture that stands `still`. A tap on the speaker
+  // moves it again. Without `ask` (Settings' example, a word seen before) the word comes by itself.
+  const [paced] = useState(ask);
+  const [still, setStill] = useState(false);
   // A hard Dutch sound in the word (ui in "huis"): its letters are marked (src/lib/wordKlank.ts).
   const [klank] = useState(() => (demo || dutchUi(lang) ? undefined : klankMarkDue(word.nl)));
   // First the meaning, then the Dutch word (WORD_AFTER_MEANING_MS).
@@ -300,13 +303,11 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   useEffect(() => { onAnswer({ correct: true }); }, [word, onAnswer]);
   useEffect(() => {
     setNlShown(false);
-    if (flow === 'knop') return undefined;
-    // 'vanzelf': the movement first (its first round), then the word.
-    const wait = flow === 'vanzelf' ? stillInMs(card.current?.querySelector('.word-pic')) : 0;
-    const t = window.setTimeout(() => setNlShown(true), Math.max(wait + (wait ? 300 : 0), wordAfterMeaningMs()));
+    if (ask) return undefined;
+    if (paced && run === 0) { setStill(true); setNlShown(true); return undefined; }
+    const t = window.setTimeout(() => setNlShown(true), wordAfterMeaningMs());
     return () => window.clearTimeout(t);
-  }, [word, run, flow]);
-  useEffect(() => { if (flow === 'knop' && opened) setNlShown(true); }, [flow, opened]);
+  }, [word, run, ask, paced]);
   // The word is said when it appears, by the say-it line (IntroSayLine), right after it starts to
   // follow the word, so its start is never missed. The picture is drawn anew then, so a moving
   // picture moves with the sound. Without that line (the Dutch-only track has no word cards) here.
@@ -316,9 +317,9 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   const bramTalks = useTalking([word.nl], false);
   useEffect(() => { setMyTurn(false); }, [word, run]);
   const sayWord = useCallback(() => {
-    if (flow === 'nu') setPlay((n) => n + 1);
+    if (!paced) setPlay((n) => n + 1);
     autoSpeak(word.nl);
-  }, [word, flow]);
+  }, [word, paced]);
   const noLine = dutchUi(lang);
   useEffect(() => { if (nlShown && noLine) sayWord(); }, [nlShown, noLine, sayWord]);
   return (
@@ -328,7 +329,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       {/* A moving picture waits at its start until the word is said (`pic-wait`, styles.css), so it
           moves once, with the word: drawn at once with the card, it would start moving before
           the word and start again when the word is said (the owner, 20 December 2026). */}
-      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${flow === 'nu' ? (play === 0 || !nlShown ? ' pic-wait' : '') : nlShown && play === 0 ? ' pic-still' : ''}`}>
+      <div ref={card} className={`card intro-card ${introPicture(word) ? '' : 'intro-word-only'}${paced ? (still ? ' pic-still' : '') : play === 0 || !nlShown ? ' pic-wait' : ''}`}>
         {timeHere && (
           <button
             type="button" className={`icon-btn intro-time-btn${timeOpen ? ' is-open' : ''}`}
@@ -340,7 +341,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
             <span className="intro-time-text"><NlPair nl="Meer tijd" nlClass="intro-time-nl" text={ui('wordTimeMore', lang)} /></span>
           </button>
         )}
-        {introPicture(word) && <WordPicture key={flow !== 'nu' && nlShown ? `s${play}` : play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
+        {introPicture(word) && <WordPicture key={still ? 'still' : play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />
@@ -355,7 +356,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
         <div className={`intro-nl ${wordSize(word.nl)} ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}>
           <span lang="nl">{klank ? <KlankWord nl={word.nl} klank={klank} /> : breakable(word.nl)}</span>
           {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
-          <span className="intro-sounds" onClickCapture={() => setPlay((n) => n + 1)}>
+          <span className="intro-sounds" onClickCapture={() => { setStill(false); setPlay((n) => n + 1); }}>
             <SpeakButton text={word.nl} help={lang} />
           </span>
         </div>

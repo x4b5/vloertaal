@@ -1,0 +1,14 @@
+/* Dev page /?shot=pictures */
+.pics-page { padding: 16px; max-width: 1200px; margin: 0 auto; }
+.pics-unit { margin: 24px 0 8px; display: flex; align-items: center; gap: 12px; }
+.pics-banner { width: 72px; height: 72px; border-radius: 16px; display: grid; place-items: center; }
+.pics-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 12px; }
+.pics-cell { border: 2px solid var(--line); border-radius: 16px; padding: 10px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.pics-row { display: flex; align-items: flex-end; gap: 10px; }
+.pics-nl { font-weight: 600; }
+.pics-id { font-size: 0.75rem; color: var(--muted); font-family: ui-monospace, monospace; }
+.pics-missing { opacity: 0.55; }
+/* Abstract words: no picture in the course; the stored emoji is shown greyed for reference. */
+.pics-abstract { background: var(--line); border-style: dashed; }
+.pics-abstract .pics-row { filter: grayscale(1); opacity: 0.35; }
+.pics-none { font-size: 0.85rem; font-weight: 600; color: var(--muted); letter-spacing: 0.01em; }
