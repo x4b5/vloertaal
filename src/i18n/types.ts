@@ -608,6 +608,8 @@ export const uiEn = {
   wordTimeHint: 'For a new word: how much time to look, listen and say it yourself?',
   wordTimeLots: 'Lots of time',
   wordTimeMore: 'More time',
+  /** The button beside a moving picture on a word card: the movement once more, without the sound. */
+  watchAgain: 'Watch again',
   /** Above a sentence to build that comes from a lesson before this one. */
   fromEarlier: 'From an earlier lesson',
   wordTimeLess: 'Less time',

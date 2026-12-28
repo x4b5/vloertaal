@@ -24,7 +24,7 @@ import { InfoMore } from './InfoMore';
 import { SourceNote } from './SourceNote';
 import { NlPair } from './NlPair';
 import { CAST, castFor, Character, colleaguesOf, MeAvatar, sentenceCast, snapColleague, type CharacterId, type Mood, tipCast, useTalking, wordCast } from './Characters';
-import { CheckIcon, ChevronDownIcon, CloseIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
+import { CheckIcon, ChevronDownIcon, CloseIcon, RestartIcon, SayIcon, SlowIcon, SpeakerIcon } from './Icons';
 import { TapHere } from './ShowHow';
 import { BUILD_FORGIVEN_TAPS, cheerFor, matchStart, matchTap, stepGrade, type MatchState } from '../lib/lessonRun';
 import { learnerVoice, voiceFor } from '../lib/voices';
@@ -278,7 +278,8 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
   const [hint] = useState(() => !demo && firstTimes('tap-to-hear', TAP_TO_HEAR_TIMES));
   // A moving picture (docs/tekenstijl.md "Beweging", the owner's trial of 5 November 2026) moves
   // once with the word's sound; a tap on the speaker says the word again and draws the picture
-  // anew (a new key), so it moves again with it. No button of its own (max. 3 per screen).
+  // anew (a new key), so it moves again with it. "Nog een keer" beside the picture (Xavier, 28 December 2026) does that
+  // without the sound.
   const [play, setPlay] = useState(0);
   // In steps (Xavier, 28 December 2026: picture, two words and the voice at once was too much, and
   // the learner decides when to go on): first the picture moves, with the meaning; a tap on "Luister"
@@ -342,6 +343,12 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
           </button>
         )}
         {introPicture(word) && <WordPicture key={still ? 'still' : play} className="emoji-xl" id={word.id} emoji={word.emoji} size={140} />}
+        {/* Shown only while the picture has a moving part (styles.css); nothing to play with less motion. */}
+        {introPicture(word) && !stillMotion() && (
+          <button type="button" className="icon-btn intro-again" aria-label={`Bekijk nog een keer${ui('watchAgain', lang).help ? ` (${ui('watchAgain', lang).help})` : ''}`} onClick={() => { setStill(false); setPlay((n) => n + 1); }}>
+            <RestartIcon size={24} />
+          </button>
+        )}
         {word.literal ? (
           // A saying: what the words say (the picture shows that too), then what it means.
           <SayingLines literal={gloss(`${word.id}.lit`, word.literal, lang)} meaning={gloss(word.id, word.en, lang)} lang={lang} />

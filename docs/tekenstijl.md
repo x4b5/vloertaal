@@ -575,7 +575,10 @@ The limits:
   path, the pocket cards and the lists the same picture stands still (styles.css: only a rule under
   `.intro-card` animates).
 - **Short and once**: 0.4–2 s per movement, it plays once and starts just after the word's sound (0.4 s). A tap on
-  the card's speaker says the word again and plays the movement again: no extra button (max. 3).
+  the card's speaker says the word again and plays the movement again. Since 28 December 2026 (Xavier:
+  "een repeatknop ... zodat je de animatie nog eens kunt afspelen") a round arrow beside the picture plays
+  only the movement again, without the sound. It is there only with a picture that moves, not with less
+  motion or "Rustig scherm", and it takes no height of its own.
   No loop, at most two plays in a row, no step shorter than 0.4 s, no flashing (WCAG 2.3.1).
 - **It waits for the word** (the owner, 20 December 2026: "in het begin verspreidt het en
   vervolgens wordt de hele beweging getoond"). Since the meaning comes first and the Dutch word a

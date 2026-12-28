@@ -1,3 +1,4 @@
+import './pictures.css';
 import { homeFields } from '../lib/home';
 import { setReadAloudNow } from '../lib/readAloud';
 import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
@@ -11,7 +12,6 @@ import { sayingForLesson, sayingQuestion } from '../content/sayings';
 import { findLesson } from '../content/curriculum';
 import { useState } from 'react';
 import { LessonPlayer } from '../components/LessonPlayer';
-import './pics.css';
 import { About, BottomNav, Onboarding, Result, Tips, TopBar, WordsHub } from '../components/Screens';
 import { Settings } from '../components/Settings';
 import { Coaches } from '../components/Coaches';

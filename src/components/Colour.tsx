@@ -2,6 +2,8 @@ import { ui } from '../i18n';
 import type { HelpLanguage } from '../i18n/types';
 import { THEME_COLOURS, type ThemeChoice } from '../lib/progress';
 import type { ChoiceOption } from './Choice';
+// With Settings, not with the start.
+import '../colour.css';
 
 export type ThemeColour = (typeof THEME_COLOURS)[number];
 
