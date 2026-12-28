@@ -247,11 +247,7 @@ export const maaier = teken('grasmaaier', (p) => {
   wiel(p, r, 196, -8, 40, 40, { dik: 24 });
   wiel(p, r, 390, -6, 32, 32, { dik: 22 });
 });
-export const grasmaaier = () => (
-  <Move kind="from" dx={-24}>
-    {maaier()}
-  </Move>
-);
+export const grasmaaier = () => maaier();
 
 export const stofzuiger = teken('stofzuiger', (p) => {
   const r = kijk(470, 200, 360, { hoek: 28, neer: 15, ver: 1700 }, [6, 474, 420]);

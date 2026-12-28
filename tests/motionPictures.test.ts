@@ -87,7 +87,7 @@ const MOTION_ROUND4 = [
   // Groen and Facilitair (23 November 2026): the new sectors' tools and events.
   'w.afsluiten', 'w.afvoer', 'w.airco', 'w.alarmcode', 'w.beamer', 'w.begeleiden', 'w.deurklink', 'w.doorverbinden', 'w.intercom', 'w.koffieautomaat',
   'w.lekkage', 'w.lift', 'w.nachtslot', 'w.postvak', 'w.ronde', 'w.rookmelder', 'w.scharnier', 'w.vervangen', 'w.verwarming', 'w.whiteboard',
-  'w.bladblazer', 'w.bosmaaier', 'w.gelaatsscherm', 'w.grasmaaier', 'w.grijper', 'w.hark', 'w.heggenschaar', 'w.kettingzaag', 'w.maaien', 'w.onkruidbrander',
+  'w.bladblazer', 'w.bosmaaier', 'w.gelaatsscherm', 'w.grijper', 'w.hark', 'w.heggenschaar', 'w.kettingzaag', 'w.maaien', 'w.onkruidbrander',
   'w.planten', 'w.schep', 'w.schoffel', 'w.snoeien', 'w.snoeischaar', 'w.snoeizaag', 'w.verkeer', 'w.wieden', 'w.zeil',
   // Beveiliging, Voedingsindustrie, Afval en recycling and Kinderopvang (23 November 2026).
   'w.aanhouden', 'w.ademen', 'w.bewegingsmelder', 'w.branddeur', 'w.brandmelder', 'w.draaihek', 'w.heterdaad', 'w.inbraak', 'w.inzoomen', 'w.kalmeren',
@@ -103,7 +103,7 @@ const MOTION_ROUND4 = [
   'w.luis', 'w.pijpenstelen', 'w.rust', 'w.dankjewel', 'w.examen', 'w.bericht', 'w.meter', 'w.hitte', 'w.lawaai', 'w.band',
   'w.olie', 'w.brand', 'w.heet', 'w.kopje', 'w.sirene', 'w.vuilniswagen', 'w.pijlwagen', 'w.zitmaaier', 'w.bladeren', 'w.roken',
   'w.koffie', 'w.weer', 'w.politie', 'w.ambulance', 'w.post', 'w.rookplek', 'w.esigaret', 'w.damp', 'w.storing', 'w.bestelbus',
-  'w.kar', 'w.rollator', 'w.shovel', 'w.rups', 'w.fiets', 'w.bus', 'w.trein', 'w.eten', 'w.schoonmaakmiddel', 'w.zeep',
+  'w.kar', 'w.shovel', 'w.rups', 'w.bus', 'w.trein', 'w.eten', 'w.schoonmaakmiddel', 'w.zeep',
   'w.thermoskan', 'w.schuim', 'w.gemeente', 'w.oproepkracht', 'w.vervuild', 'w.regenpak', 'w.asbest', 'w.spuitbus', 'w.controlepunt', 'w.aanhanger',
   'w.kruiwagen', 'w.sluipwesp', 'w.kerntemperatuur',
   // Second units of Schoonmaak, Horeca, Zorg and Winkel, and the uitzendbureau (23 November 2026).

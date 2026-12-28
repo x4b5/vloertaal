@@ -116,7 +116,7 @@ const hamer = () => (
     <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
       <g transform="translate(0 1)">{hamerArt()}</g>
       {/* The hand at the end of the handle: it swings from the elbow */}
-      <Vat v="hamer" op={[101, 58]} as={0} s={0.8} arm={[60, 40]} wie={BRAM} />
+      <Vat v="boven" spiegel op={[101, 58]} as={180} s={0.8} arm={[36, -60]} wie={BRAM} />
     </Strijkt>
   </g>
 );
@@ -515,10 +515,10 @@ export default {
         const h = t >= 1 ? 0 : los;
         return (
           <>
-            <g transform={`rotate(${r1(-7 * h)} 53 76)`}>{belhendel()}</g>
+            <g transform={`rotate(${r1(-7 * h)} 67.200 78.800)`}>{belhendel()}</g>
             <Hand pose="stang" x={99} y={103} rotate={r1(-5 + 9 * h)} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
             {/* Ringing */}
-            {klinkt && <path d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />}
+            {klinkt && <path transform="translate(65.500 82) scale(.62) translate(-50 -81.500)" d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="6" strokeLinecap="round" />}
           </>
         );
       }} />

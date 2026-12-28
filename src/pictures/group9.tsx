@@ -104,13 +104,12 @@ export default {
     <g>
       {fietspadland()}
       <path d="M22 109L54.500 47M98 109L65.500 47" stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" strokeDasharray="7 6" opacity=".9" />
-      <BikeSign x={60} y={86} s={1} sy={0.62} w={4.2} />
-      <BikeSign x={60} y={58} s={0.42} sy={0.55} w={4} />
+      <BikeSign x={60} y={84} s={1} sy={0.62} w={4.2} />
       {/* Blue round sign on a pole */}
-      <rect x="99" y="34" width="4" height="40" rx="2" fill={PAL.steel} />
-      <circle cx="101" cy="30" r="12" fill={PAL.white} />
-      <circle cx="101" cy="30" r="10.4" fill={PAL.blue} />
-      <BikeSign x={101} y={30} s={0.34} w={6.4} />
+      <rect x="97" y="38" width="4" height="38" rx="2" fill={PAL.steel} />
+      <circle cx="99" cy="27" r="16" fill={PAL.white} />
+      <circle cx="99" cy="27" r="14.4" fill={PAL.blue} />
+      <BikeSign x={99} y={26} s={0.5} w={3.6} />
     </g>
   ),
 
@@ -120,7 +119,7 @@ export default {
   'w.licht': () => (
     <g>
       <Move kind="show" once>
-        {lichtbundel()}
+        <g transform="translate(-9.800 0)">{lichtbundel()}</g>
       </Move>
       {fietslamp()}
     </g>
