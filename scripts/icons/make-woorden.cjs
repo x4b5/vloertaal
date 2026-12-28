@@ -26,27 +26,39 @@ async function webp(png) {
   return canvas.toDataURL('image/webp', 0.8).split(',')[1];
 }
 
+/** Pictures on one page: all of them at once draw very slowly (the pencil, src/pictures/potlood.ts). */
+const DEEL = 60;
+
 (async () => {
   const browser = await playwright.chromium.launch();
-  const p = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 2, reducedMotion: 'reduce' });
-  await p.goto(`${base}/?shot=woorden`);
-  await p.waitForSelector('#woorden svg', { timeout: 60_000 });
-  await p.waitForTimeout(5000);
-  const cells = await p.$$('#woorden > [data-id]');
+  const page = async (van) => {
+    const p = await browser.newPage({ viewport: { width: 1280, height: 1000 }, deviceScaleFactor: 2, reducedMotion: 'reduce' });
+    await p.goto(`${base}/?shot=woorden&van=${van}&tot=${van + DEEL}`);
+    await p.waitForSelector('#woorden .potlood', { state: 'attached', timeout: 120_000 });
+    await p.waitForTimeout(3000);
+    return p;
+  };
+  const first = await page(0);
+  const total = Number(await first.$eval('#woorden', (el) => el.dataset.totaal));
+  await first.close();
   fs.rmSync(map, { recursive: true, force: true });
   fs.mkdirSync(map, { recursive: true });
   const list = {};
   const taken = new Set();
   let bytes = 0;
-  for (const cell of cells) {
-    const { id, slug } = await cell.evaluate((el) => ({ ...el.dataset }));
-    if (!(await cell.$('svg'))) { console.warn(`no drawing: ${id}`); continue; }
-    if (taken.has(slug)) throw new Error(`two words are called ${slug}`);
-    taken.add(slug);
-    const file = Buffer.from(await p.evaluate(webp, (await cell.screenshot()).toString('base64')), 'base64');
-    fs.writeFileSync(path.join(map, `${slug}.webp`), file);
-    list[id] = slug;
-    bytes += file.length;
+  for (let van = 0; van < total; van += DEEL) {
+    const p = await page(van);
+    for (const cell of await p.$$('#woorden > [data-id]')) {
+      const { id, slug } = await cell.evaluate((el) => ({ ...el.dataset }));
+      if (!(await cell.$('svg'))) { console.warn(`no drawing: ${id}`); continue; }
+      if (taken.has(slug)) throw new Error(`two words are called ${slug}`);
+      taken.add(slug);
+      const file = Buffer.from(await p.evaluate(webp, (await cell.screenshot()).toString('base64')), 'base64');
+      fs.writeFileSync(path.join(map, `${slug}.webp`), file);
+      list[id] = slug;
+      bytes += file.length;
+    }
+    await p.close();
   }
   fs.writeFileSync(path.join(root, 'src', 'content', 'wordImages.json'), `${JSON.stringify(list, null, 1)}\n`);
   await browser.close();
