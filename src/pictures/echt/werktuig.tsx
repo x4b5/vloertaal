@@ -157,9 +157,9 @@ export const lasklemHuis = teken('lasklem', (p) => {
   p.l('M242 176V296', '#8fa4b0', 4, { o: 0.7 }).l('M112 178H372', '#ffffff', 4, { o: 0.9 });
   for (const x of [176, 308]) p.e(x, 258, 26, 25, '#59656d').e(x, 258, 21, 20, '#14191c');
 });
-/** The two wires with their stripped ends, seen through the housing. */
-export const lasklemDraad = ([[176, '#2f74ae', 'M170 262C150 300 110 350 52 424'], [308, '#7a4a26', 'M302 262C284 306 250 356 184 432']] as const).map(([x, c, d]) => teken(`lasklem-draad-${x}`, (p) => {
-  p.l(`M${x} 256L${x + 26} 224`, '#a5562c', 15, { cap: 'butt' }).l(`M${x - 2} 254L${x + 24} 222`, '#ffd0a6', 5, { cap: 'butt' });
+/** The two wires: the stripped copper end goes into the hole, the insulation stops just before it. */
+export const lasklemDraad = ([[176, '#2f74ae', 'M158 282C136 318 100 363 52 424', 'M176 258C167 268 163 275 158 282'], [308, '#7a4a26', 'M291 285C272 324 239 369 184 432', 'M308 258C299 269 295 277 291 285']] as const).map(([x, c, d, koper]) => teken(`lasklem-draad-${x}`, (p) => {
+  p.l(koper, '#8a4420', 15, { cap: 'butt' }).l(koper, '#d98a4e', 11, { cap: 'butt' }).l(koper, '#ffd0a6', 3.4, { cap: 'butt', t: 'translate(-3 -2)' });
   p.l(d, tint(c, -0.55), 33).l(d, c, 27).l(d, tint(c, 0.55), 7, { t: 'translate(-7 -4)', o: 0.85 });
 }));
 /** A lever, folded down over the top at x. */

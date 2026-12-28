@@ -20,8 +20,8 @@ export default {
         return (
           <g transform={`translate(${r1(-16 * ver)} ${r1(12.500 * ver)})`}>
             {spanningstester()}
-            <Vat op={[44, 80]} as={-32} s={1.4} arm={[-10, 44]} wie={BRAM} />
-            {(t > 0.62 || (t > 0.52 && t < 0.56)) && neonlicht()}
+            <Vat op={[32, 90]} as={-32} s={1.8} arm={[-10, 44]} wie={BRAM} />
+            {(t > 0.62 || (t > 0.52 && t < 0.56)) && <g transform="translate(10 -7.6)">{neonlicht()}</g>}
           </g>
         );
       }} />

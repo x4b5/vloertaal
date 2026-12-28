@@ -2,7 +2,7 @@ import type { JSX } from 'react';
 import { Film } from '../film';
 import { recht, zacht } from '../gang';
 import { PAL, SKIN, r1 } from '../kit';
-import { Onderarm } from '../mens/hand';
+import { Onderarm, draai } from '../mens/hand';
 
 /** The depth axis of the slanted view: one unit of depth goes this far right and up. */
 const DX = 0.6;
@@ -20,6 +20,11 @@ const RW = 44;
 const RH = 60;
 const OUT = 9;
 
+/** The switch is drawn small enough for the hand: a hand is about twice as long as a rocker is high. */
+const KX = 6;
+const KY = 4;
+const KS = 0.6;
+
 export default {
   // "de schakelaar": the light switch — a white wall plate with one big rocker, tilted: the top half pushed in,
   // the bottom half standing out (its wedge-shaped side and bottom edge show)
@@ -29,6 +34,9 @@ export default {
     const [boven, onder] = [OUT * Math.max(0, -k), OUT * Math.max(0, k)];
     const duw = 1 - zacht(t, 0.1, 0.34) + zacht(t, 0.5, 0.8);
     const dx = r1(T * DX);
+    // The fingertip stays on the same spot of the rocker; the hand behind it is bigger.
+    const top0 = draai([-2 * 0.9, -31 * 0.9], -52);
+    const top1 = draai([-2 * 1.5, -31 * 1.5], -52);
     const dy = r1(T * DY);
     // The rocker's bottom stands OUT towards the viewer: down-left by OUT along the depth axis.
     const [ox, oy, ux, uy] = [-onder * DX, -onder * DY, -boven * DX, -boven * DY].map(r1);
@@ -40,6 +48,7 @@ export default {
     const poly = (p: [number, number][]) => `M${p.map(([x, y]) => `${r1(x)} ${r1(y)}`).join('L')}Z`;
     return (
       <g strokeLinejoin="round">
+        <g transform={`translate(${KX} ${KY}) scale(${KS})`}>
         {/* The plate's top edge (lit) and right edge (shade), going back into the wall */}
         <path d={`M${X + 4} ${Y}L${X + 4 + dx} ${Y + dy}H${X + S + dx - 2}L${X + S} ${Y + 2}Z`} fill={PAL.paperShade} />
         <path d={`M${X + S} ${Y + 3}L${X + S + dx} ${Y + dy + 3}V${Y + S + dy - 4}L${X + S} ${Y + S - 4}Z`} fill={PAL.line} />
@@ -56,7 +65,8 @@ export default {
         <path d={poly(top)} fill={k < 0 ? PAL.white : PAL.paperShade} />
         <path d={poly(bottom)} fill={k < 0 ? PAL.paperShade : PAL.white} />
         <path d={`M${r1(RX + mx + 2)} ${r1(mid + my)}H${r1(RX + RW + mx - 2)}`} stroke={PAL.mist} strokeWidth="1.6" strokeLinecap="round" />
-        {t < 1 && <Onderarm v="wijs" x={r1(76 + duw * 26)} y={r1(68 + duw * 14 + 0)} rotate={-52} scale={0.9} el={[150, 130]} skin={SKIN.jada} kleur={[PAL.yellow, PAL.yellowShade]} />}
+        </g>
+        <Onderarm v="wijs" x={r1(KX + KS * (76 + duw * 26 + top0[0]) - top1[0] + 25)} y={r1(KY + KS * (68 + duw * 14 + top0[1]) - top1[1] + 25)} rotate={-52} scale={1.5} el={[170, 150]} skin={SKIN.jada} kleur={[PAL.yellow, PAL.yellowShade]} />
       </g>
     );
   }} />,

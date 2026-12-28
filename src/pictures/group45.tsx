@@ -91,7 +91,7 @@ export default {
           <g transform={`translate(0 104.500) scale(1 ${r1((0.35 + 0.65 * recht(t, 0.28, 0.96)) * 100) / 100}) translate(0 -104.500)`}>{zeep()}</g>
           {t > 0.25 && straal()}
           {pompglans()}
-          <g transform={`rotate(${r1(-70 * (1 - zacht(t, 0.02, 0.26)))} 57 40)`}><g transform="translate(60 39) rotate(115) translate(-60 -15)">{flesBlauw()}</g><Vat v="fles" op={[28, 26]} as={30} s={1.3} arm={[-40, 10]} wie={AMINA} /></g>
+          <g transform={`rotate(${r1(-70 * (1 - zacht(t, 0.02, 0.26)))} 57 40)`}><g transform="translate(60 39) rotate(115) translate(-60 -15)">{flesBlauw()}</g><Vat v="fles" op={[27, 25]} as={30} s={1.05} arm={[-40, 10]} wie={AMINA} /></g>
         </>
       )} />
       <Arrow from={[103, 100]} to={[103, 64]} color={PAL.green} width={7} head={11} />

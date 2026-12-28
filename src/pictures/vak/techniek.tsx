@@ -293,7 +293,7 @@ export default {
           <g transform={zet(uit ? 0.3 * Math.sin(t * 300) : 0, y, h, [68, 60])}>
             <path d="M68 12C67 -2 78 2 84 -8" fill="none" stroke={PAL.greenShade} strokeWidth="5" /><path d="M67 12C66 -2 77 2 83 -8" fill="none" stroke={PAL.green} strokeWidth="2.6" />
             <g transform="translate(68 41) rotate(90) scale(.76)">{luchtschroever()}</g>
-            <Vat v="zaag" op={[54, 37]} as={172} s={0.8} arm={[-60, 40]} wie={BRAM} />
+            <Vat v="kam" op={[67, 36]} as={-90} s={1} arm={[-60, 6]} wie={BRAM} />
           </g>
         </g>
       );
