@@ -1,6 +1,7 @@
+import { WritingHand } from '../handwerk';
 import { Schrijft } from '../reikt';
 import type { JSX } from 'react';
-import { Ground, PAL, Shine } from '../kit';
+import { Ground, PAL, Shine, SKIN } from '../kit';
 
 export default {
   // "het whiteboard": the whiteboard — a white board in a grey frame on a stand with wheels, a blue line
@@ -31,11 +32,7 @@ export default {
         d="M22 64L40 44L54 56L74 30"
         ms={2200}
         lijn={<path fill="none" stroke={PAL.blue} strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />}
-        pen={<g transform="rotate(35 74 30)">
-          <path d="M71.5 36L74 30L76.5 36Z" fill={PAL.blue} />
-          <rect x="70" y="36" width="8" height="10" fill={PAL.white} />
-          <rect x="70" y="44" width="8" height="20" rx="2" fill={PAL.blue} />
-        </g>}
+        pen={<WritingHand x={74} y={30} scale={0.6} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={120} />}
       />
     </g>
   ),

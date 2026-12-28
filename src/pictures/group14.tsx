@@ -1,3 +1,4 @@
+import { WritingHand } from './handwerk';
 import { Film, Strijkt } from './film';
 import { verkeerslicht } from './echt/achtentwintigste';
 import { spuitfles } from './echt/zevenentwintigste';
@@ -386,15 +387,7 @@ export default {
           <>
             {u >= 1 ? <circle cx="64" cy="73" r="10.6" fill="none" stroke={PAL.red} strokeWidth="3.4" /> : u > 0.01 && <path d={`M71.500 80.500A10.600 10.600 0 ${u > 0.5 ? 1 : 0} 1 ${r1(px)} ${r1(py)}`} fill="none" stroke={PAL.red} strokeWidth="3.4" />}
             <g transform={`translate(${r1(px - 71.500)} ${r1(py - 80.500)})`}>
-      {/* The pen: its tip at the circled day, the body to the bottom right */}
-      <g transform="translate(73 82) rotate(135)">
-        <path d="M0 0L-4.4 -9H4.4Z" fill={PAL.steel} />
-        <circle cx="0" cy="-0.6" r="1.3" fill={PAL.ink} />
-        <rect x="-4.6" y="-42" width="9.2" height="34" rx="1.4" fill={PAL.sky} />
-        <rect x="1.6" y="-42" width="3" height="34" fill={PAL.skyShade} />
-        <rect x="-5" y="-49" width="10" height="9" rx="1.6" fill={PAL.skyShade} />
-        <rect x="-1.3" y="-47" width="2.6" height="20" rx="1" fill={PAL.slate} />
-      </g>
+      <WritingHand x={71.5} y={80.5} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} pen={[PAL.sky, PAL.skyShade]} arm={120} />
             </g>
           </>
         );
