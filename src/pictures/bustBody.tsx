@@ -59,7 +59,8 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
   const box = `translate(${r1(x)} ${r1(y)}) scale(${flip ? -scale : scale} ${scale}) translate(-60 -134)`;
   // A woman's shoulders are narrower: her clothes and arms, not her head
   const smal = breedte(who);
-  const lijf = smal < 1 ? `${box} translate(${r1(60 - 60 * smal)} 0) scale(${smal} 1)` : box;
+  const slank = smal < breedte('stranger');
+  const lijf = `${box} translate(${r1(60 - 60 * smal)} 0) scale(${smal} 1)`;
   const shadeFlank = reaches.some((a) => a.side === 'r');
   return (
     <g>
@@ -88,7 +89,7 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
           </g>
         );
       })}
-      {(hangL || hangR) && <g transform={lijf}><HangArms who={trui ? 'stranger' : who} trui={trui} id={id} left={hangL} right={hangR} slank={smal < 1} /></g>}
+      {(hangL || hangR) && <g transform={lijf}><HangArms who={trui ? 'stranger' : who} trui={trui} id={id} left={hangL} right={hangR} slank={slank} /></g>}
       <g transform={box}>
         <g transform={tilt ? `rotate(${tilt} 60 96)` : undefined}>
           {/* The head turns by itself: `flip` mirrors the body */}
@@ -112,8 +113,9 @@ export function BustBody({ who, x = 60, y = 110, scale = 0.7, flip = false, tilt
 
 /** The skin at the foot of the neck, in the head's own shade there. */
 const HALS: Partial<Record<CharacterId, string>> = { bram: '#ebba95', henk: '#e5ae8a', jada: '#85543a' };
-/** How wide the body is drawn: the owner on Jada, 25 December 2026: "te mannelijk, ik denk door de schouders". */
-export const breedte = (who: CharacterId) => (who === 'jada' || who === 'amina' ? 0.92 : 1);
+/** How wide the body is drawn against the head. 25 December 2026, the owner on Jada: "te mannelijk, ik denk door de
+ *  schouders"; 28 December 2026: "de verhoudingen kloppen nog niet": all shoulders a seventh wider, or the head is too big. */
+export const breedte = (who: CharacterId | 'stranger') => (who === 'jada' || who === 'amina' ? 1.05 : 1.14);
 
 /** `arms="forehead"` on the sloping bust: the arm from the box's left shoulder, the elbow up and out,
  *  a flat hand (pose "side") across the forehead, the back of the hand to us; placed as the bust. */

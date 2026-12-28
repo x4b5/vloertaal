@@ -62,12 +62,14 @@ interface Outfit {
 const slimTorso = (sh: number, hip: number, top: number, bottom: number) =>
   `M${-hip} ${bottom}L${-sh} ${top + 10}Q${-sh + 0.6} ${top + 1.5} ${-sh + 9} ${top}H${sh - 9}` +
   `Q${sh - 0.6} ${top + 1.5} ${sh} ${top + 10}L${hip} ${bottom}Z`;
-const BRAM_TORSO = slimTorso(21.5, 16, -47, 11);
-const JADA_TORSO = slimTorso(18, 14, -41, 10);
+const BRAM_TORSO = slimTorso(24, 16.5, -47, 11);
+const JADA_TORSO = slimTorso(19.5, 14, -41, 10);
 /** The one crisp shade on the right of the clothes (light from the top left). */
 const torsoShade = (x0: number, x1: number) => <path d={`M${x0} -60H34V20H${x1}Z`} fill="#000" opacity=".13" />;
 
 const OUTFITS: Record<HeadId, Outfit> = {
+  // Smaller heads, broader shoulders, longer legs (28 December 2026, the owner: "de verhoudingen kloppen
+  // nog niet"): the head is a good fifth of the height, not a quarter.
   bram: {
     skin: SKIN.bram[0],
     shade: SKIN.bram[1],
@@ -77,11 +79,11 @@ const OUTFITS: Record<HeadId, Outfit> = {
     arm: [24, 22, 10],
     // Longer legs (12 December 2026, the owner: "verbeter de poppetjes"): with 17 + 15 the
     // trousers were a fifth of his height and he looked short and stocky; now about a third.
-    legs: [29, 27, 12.5],
-    shoulder: [18.5, -39],
+    legs: [33, 31, 13],
+    shoulder: [20.5, -39],
     hip: [8, 4],
-    neck: -44,
-    headScale: 0.92,
+    neck: -46,
+    headScale: 0.7,
     torsoPath: BRAM_TORSO,
     torso: (
       <>
@@ -109,11 +111,11 @@ const OUTFITS: Record<HeadId, Outfit> = {
     // Taller (12 December 2026): longer legs and a larger head, so she stands as an adult colleague
     // beside Bram (about nine tenths of his height), not as a child.
     arm: [20, 19, 8.5],
-    legs: [25, 23, 11],
-    shoulder: [15.5, -33.5],
+    legs: [29, 27, 11.5],
+    shoulder: [16.5, -33.5],
     hip: [6.5, 4],
-    neck: -38,
-    headScale: 0.86,
+    neck: -39.6,
+    headScale: 0.66,
     torsoPath: JADA_TORSO,
     torso: (
       <>
@@ -253,7 +255,7 @@ function Figure({ who, pose, blink }: { who: HeadId; pose: ActionPose; blink?: n
  * the fist of before read as a loose paw (owner, 6 December 2026).
  */
 const BRAM_STAND: ActionPose = {
-  pelvis: [100, 179],
+  pelvis: [100, 171],
   tilt: 0,
   head: 3,
   gaze: [0.4, 0],
@@ -267,7 +269,7 @@ const BRAM_STAND: ActionPose = {
 
 /** Jada stands beside him and raises an open hand: a small, friendly wave. */
 const JADA_STAND: ActionPose = {
-  pelvis: [178, 188],
+  pelvis: [178, 180],
   tilt: 0,
   head: -4,
   gaze: [-0.6, 0],
@@ -309,7 +311,7 @@ export function LessonCelebration({ className }: { className?: string }) {
 }
 
 /** On the podium: the same calm stance, thumb up, turned a little towards the flame. */
-const BRAM_PODIUM: ActionPose = { ...BRAM_STAND, pelvis: [158, 118], head: -3, gaze: [-0.4, 0] };
+const BRAM_PODIUM: ActionPose = { ...BRAM_STAND, pelvis: [158, 110], head: -3, gaze: [-0.4, 0] };
 
 /** Day-streak milestone: Bram stands on the podium next to the streak flame, thumb up. */
 export function StreakHero({ lit = false, className }: { lit?: boolean; className?: string }) {

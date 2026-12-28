@@ -340,9 +340,9 @@ export function Move({ kind, dx = 0, dy = 0, turn = 0, at, grow = 0.1, once = fa
  */
 export const BUST = 'M9.5 134L11 116.5Q12.9 102.9 27.6 99.2L48.1 92.8H71.9L92.4 99.2Q107.1 102.9 109 116.5L110.5 134Z';
 /** The one shade on the right of the clothes (light from the top left). */
-const bustShade = (fill: string) => <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 134H92.4Z" fill={fill} />;
+const bustShade = (fill: string) => <path d="M90.2 98.8Q107.1 102.9 109 116.5L110.5 186H91L92.4 134Z" fill={fill} />;
 /** The side seams from the shoulder down. */
-const seams = (color: string) => <path d="M28.7 99.9Q31.9 115.4 30.8 134M91.3 99.9Q88.1 115.4 89.2 134" fill="none" stroke={color} strokeWidth="1.4" strokeLinecap="round" />;
+const seams = (color: string) => <path d="M28.7 99.9Q31.9 115.4 30.8 134L34 186M91.3 99.9Q88.1 115.4 89.2 134L86 186" fill="none" stroke={color} strokeWidth="1.4" strokeLinecap="round" />;
 /** A silver reflective band across the body at y (its lower edge in silverShade). */
 const band = (y: number) => (
   <>
@@ -350,10 +350,12 @@ const band = (y: number) => (
     <rect x="8" y={y + 4.3} width="104" height="1.6" fill={PAL.silverShade} />
   </>
 );
+/** The clothes run on to the hips for the moving figures (Characters.tsx); a `Bust` is cut off at y 134. */
+const LANG = `${BUST.slice(0, -1)}V186H9.5Z`;
 const bustClip = (id: string, art: ReactNode) => (
   <>
     <defs>
-      <clipPath id={id}><path d={BUST} /></clipPath>
+      <clipPath id={id}><path d={LANG} /></clipPath>
     </defs>
     <g clipPath={`url(#${id})`}>{art}</g>
   </>
@@ -371,24 +373,25 @@ const bustClip = (id: string, art: ReactNode) => (
 export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   bram: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.blue} />
-      <path d="M9.5 134L11 116.5Q12.9 102.9 27.6 99.2L46 93.4L57.8 134ZM110.5 134L109 116.5Q107.1 102.9 92.4 99.2L74 93.4L62.2 134Z" fill={PAL.orange} />
+      <path d={LANG} fill={PAL.blue} />
+      <path d="M9.5 174V116.5Q12.9 102.9 27.6 99.2L46 93.4L57.8 134V174ZM110.5 174V116.5Q107.1 102.9 92.4 99.2L74 93.4L62.2 134V174Z" fill={PAL.orange} />
       {bustShade(PAL.orangeShade)}
-      <path d="M46.4 94.5L57.4 134M73.6 94.5L62.6 134M28.5 100.3Q30.8 115.4 29.8 134" fill="none" stroke={PAL.orangeShade} strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M46.4 94.5L57.4 134V174M73.6 94.5L62.6 134V174M28.5 100.3Q30.8 115.4 29.8 134" fill="none" stroke={PAL.orangeShade} strokeWidth="1.5" strokeLinecap="round" />
       {/* Reflective braces and band: silver, like all reflective tape (never white) */}
-      <path d="M36.9 97.5L33.6 134M83.1 97.5L86.4 134" stroke={PAL.silver} strokeWidth="5.4" />
-      <path d="M39.3 97.9L36 134M85.5 97.9L88.7 134" stroke={PAL.silverShade} strokeWidth="1.3" />
+      <path d="M36.9 97.5L33.6 134V174M83.1 97.5L86.4 134V174" fill="none" stroke={PAL.silver} strokeWidth="5.4" />
+      <path d="M39.3 97.9L36 134V174M85.5 97.9L88.7 134V174" fill="none" stroke={PAL.silverShade} strokeWidth="1.3" />
       {band(121.9)}
+      {band(147)}
       <rect x="66.5" y="107.9" width="11.9" height="9.7" rx="1.1" fill={PAL.orangeShade} />
       <rect x="69.7" y="104.6" width="1.9" height="5.4" rx=".6" fill={PAL.slate} />
     </>
   )),
   amina: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.green} />
+      <path d={LANG} fill={PAL.green} />
       {bustShade(PAL.greenShade)}
       {seams(PAL.greenShade)}
-      <path d="M60 106.8V134" stroke={PAL.greenShade} strokeWidth="1.9" />
+      <path d="M60 106.8V186" stroke={PAL.greenShade} strokeWidth="1.9" />
       <rect x="58.5" y="109" width="3" height="5.4" rx=".9" fill={PAL.steel} />
       <rect x="66.5" y="114.4" width="14" height="9.7" rx="1.1" fill={PAL.white} />
       <rect x="68.2" y="116.1" width="3.9" height="6.3" rx=".6" fill={PAL.green} />
@@ -399,13 +402,13 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   henk: (id) => (
     <>
       {/* The navy jacket's rim: a stroke under the fill, half of it outside the edge (as Jada's curls) */}
-      <path d={BUST} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
+      <path d={LANG} fill={PAL.navy} stroke={PAL.navyRim} strokeWidth="2.6" strokeLinejoin="round" />
       {bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.navy} />
+      <path d={LANG} fill={PAL.navy} />
       {bustShade(PAL.navyShade)}
       {seams(PAL.navyShade)}
-      <path d="M60 111.1V134" stroke={PAL.navyShade} strokeWidth="1.7" />
+      <path d="M60 111.1V186" stroke={PAL.navyShade} strokeWidth="1.7" />
       {band(123)}
       <rect x="68.6" y="106.8" width="15.1" height="14" rx="1.1" fill={PAL.navyShade} />
       <rect x="68.6" y="106.8" width="15.1" height="4.3" rx="1.1" fill={PAL.navyLight} />
@@ -416,16 +419,16 @@ export const BUST_TORSO: Record<CharacterId, (id: string) => ReactNode> = {
   ),
   jada: (id) => bustClip(id, (
     <>
-      <path d={BUST} fill={PAL.yellow} />
+      <path d={LANG} fill={PAL.yellow} />
       {bustShade(PAL.yellowShade)}
-      <path d="M28.2 100.3Q30.8 113.3 30.2 124.1M91.8 100.3Q89.2 113.3 89.8 124.1" fill="none" stroke={PAL.yellowShade} strokeWidth="1.4" strokeLinecap="round" />
-      <path d="M40.6 119.8H79.4V134H40.6ZM6 127.3H114V134H6Z" fill={PAL.blue} />
+      <path d="M28.2 100.3Q30.8 113.3 30.2 140M91.8 100.3Q89.2 113.3 89.8 140" fill="none" stroke={PAL.yellowShade} strokeWidth="1.4" strokeLinecap="round" />
+      <path d="M40.6 119.8H79.4C80 132 84 141 114 144V186H6V144C36 141 40 132 40.6 119.8Z" fill={PAL.blue} />
       <path d="M38 96.6L42.7 119.8M82 96.6L77.3 119.8" stroke={PAL.blue} strokeWidth="5.4" />
       <rect x="40.6" y="117" width="4.3" height="4.3" rx=".9" fill={PAL.brass} />
       <rect x="75.1" y="117" width="4.3" height="4.3" rx=".9" fill={PAL.brass} />
       <rect x="52.4" y="123" width="15.1" height="8.6" rx="1.1" fill={PAL.blueShade} />
       <path d="M40.6 119.8H79.4" stroke={PAL.blueShade} strokeWidth="1.4" />
-      <path d="M92.4 127.3H114V134H94.6Z" fill={PAL.blueShade} />
+      <path d="M85 141Q92 143 114 144V186H87Z" fill={PAL.blueShade} />
     </>
   )),
 };

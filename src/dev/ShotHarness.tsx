@@ -390,7 +390,7 @@ export function ShotHarness({ shot, lang, word }: { shot: string; lang: string |
   }
   // The whole cast in every mood, big, for judging the drawings.
   if (shot === 'cast') {
-    const moods: Mood[] = ['idle', 'happy', 'sad', 'pleased', 'thinking', 'cheer'];
+    const moods: Mood[] = ['idle', 'happy', 'sad', 'thinking', 'wave', 'tells', 'yourTurn'];
     return (
       <div style={{ display: 'grid', gridTemplateColumns: `repeat(${moods.length}, 1fr)`, gap: 8, padding: 16 }}>
         {CAST.flatMap((who) => moods.map((m) => <Character key={who + m} who={who} mood={m} size={150} />))}

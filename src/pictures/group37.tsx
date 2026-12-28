@@ -1,12 +1,11 @@
 import { pijpmoer, pijpsleutel } from './echt/figspul2';
-import { useId, type JSX } from 'react';
+import { type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
-import type { Expr } from '../components/Faces';
 import { Arrow, CurveArrow, Tick, Cross } from './kitMeer';
 import { Box, Ground, Hand, Motion, Move, PAL, type Pt, r1, Shade, SKIN } from './kit';
 import { HardHat } from './gear';
-import { BUST_TORSO } from './kit';
+import { BustBody } from './bustBody';
 import { Figure, Bust, type FigureArm } from './bust';
 import { Vuist } from './vuist';
 import { Film, Langs } from './film';
@@ -25,23 +24,12 @@ import { pose } from './gang';
  * word's voice stays the default one (pictureCast finds no bust).
  */
 
-/** A cast member's head, centred on (x, y), `s` times its own size. */
-function Head({ who, x, y, s, expr = 'pleased', collar = false }: { who: CharacterId; x: number; y: number; s: number; expr?: Expr; collar?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>
-      <Kop who={who} expr={expr} gaze={[0, 0]} collar={collar} />
-    </g>
-  );
-}
-
 /**
- * The cast member's own shoulders and clothes (style B, the same as on a bust) under a head centred
- * on (x, y) at scale `s` (give the head `collar`). Not a `Bust`, so the word's voice stays the
- * default one (pictureCast).
+ * A cast member down to the chest under a head centred on (x, y) at scale `s`. Not a `Bust`, so the word's
+ * voice stays the default one (pictureCast).
  */
 function Shoulders({ who, x, y, s }: { who: CharacterId; x: number; y: number; s: number }) {
-  const id = `sh-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
-  return <g transform={`translate(${x} ${y}) scale(${s}) translate(-60 -58)`}>{BUST_TORSO[who](id)}</g>;
+  return <BustBody who={who} x={x} y={y + 76 * s} scale={s} look={x > 60 ? 'l' : 'r'} kop={(look) => <Kop who={who} gaze={[0, 0]} look={look} collar />} />;
 }
 
 /** A shift card, centred on (x, y): a day shift (a sun) or an evening shift (a moon). */
@@ -112,10 +100,8 @@ export default {
   // On the intro card it plays once and slowly (it happens once: one swap).
   'w.ruilen': () => (
     <g>
-      <Shoulders who="bram" x={30} y={30} s={0.32} />
-      <Head who="bram" x={30} y={30} s={0.32} collar />
-      <Shoulders who="jada" x={90} y={30} s={0.32} />
-      <Head who="jada" x={90} y={30} s={0.32} collar />
+      <Shoulders who="bram" x={30} y={30} s={0.4} />
+      <Shoulders who="jada" x={90} y={30} s={0.4} />
       <Move kind="show" once>
         <CurveArrow from={[46, 98]} to={[74, 98]} bend={-8} color={PAL.sky} width={4.6} head={8} />
         <CurveArrow from={[74, 64]} to={[48, 64]} bend={-8} color={PAL.sky} width={4.6} head={8} />

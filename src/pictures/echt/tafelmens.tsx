@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { CharacterId } from '../../components/Characters';
 import { WritingHand } from '../handwerk';
 import { diep, Vinger, type Huid } from '../hand';
+import { breedte } from '../bustBody';
 import { leuning } from './aantafel';
 import { BUST_SLEEVE, PAL, SKIN, type Pt } from '../kit';
 
@@ -15,18 +16,18 @@ const s1 = (...v: number[]) => v.map(n1).join(' ');
 
 const ROMP: Record<CharacterId, string> = { bram: PAL.blue, amina: PAL.green, henk: PAL.navy, jada: PAL.blue };
 /** The body on below the bust, down behind the table: draw it before the bust, so the table comes at the elbows and not at the chest. */
-export const Romp = ({ who, x, y, scale: k, kleur }: { who: CharacterId; x: number; y: number; scale: number; kleur?: string }) => <path d={`M${s1(x - 33 * k, y - 34 * k)}H${n1(x + 33 * k)}V${n1(y + 24 * k)}H${n1(x - 33 * k)}Z`} fill={kleur ?? ROMP[who]} />;
+export const Romp = ({ who, x, y, scale: k, kleur }: { who: CharacterId; x: number; y: number; scale: number; kleur?: string }) => <path d={`M${s1(x - 33 * k * breedte(who), y - 34 * k)}h${n1(66 * k * breedte(who))}v${n1(58 * k)}h${n1(-66 * k * breedte(who))}Z`} fill={kleur ?? ROMP[who]} />;
 
 /** One arm of the bust at (x, y, scale), on the viewer's left ('l') or right: elbow and wrist on the card. */
 export function Tafelarm({ who, x, y, scale: k, side, elbow: E, to: W, sleeve, kind }: { who: CharacterId; x: number; y: number; scale: number; side: 'l' | 'r'; elbow: Pt; to: Pt; sleeve?: [string, string]; /** A child's narrower shoulders (ChildBust). */ kind?: boolean }) {
   const m = side === 'l' ? 1 : -1;
-  const smal = kind ? 0.74 : who === 'jada' || who === 'amina' ? 0.92 : 1;
+  const smal = kind ? 0.74 : breedte(who);
   // Jada's own T-shirt has short sleeves: her arm is bare
   const bloot = who === 'jada' && !sleeve;
   const [kleur, donker] = bloot ? SKIN.jada : sleeve ?? BUST_SLEEVE[who];
   /** A point of the bust's own box, given for the left arm. */
   const b = (px: number, py: number) => s1(x - m * (60 - px) * k * smal, y + (py - 134) * k * (kind ? 0.95 : 1));
-  const h = 7.6 * k * (kind ? 0.82 : smal < 1 ? 0.94 : 1), hw = 5.6 * k * (kind ? 0.84 : 1);
+  const h = 7.6 * k * (kind ? 0.82 : who === 'jada' || who === 'amina' ? 0.94 : 1), hw = 5.6 * k * (kind ? 0.84 : 1);
   const l = Math.hypot(W[0] - E[0], W[1] - E[1]);
   const u: Pt = [(W[0] - E[0]) / l, (W[1] - E[1]) / l];
   // Square to the forearm, to the near side

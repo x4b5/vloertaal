@@ -100,8 +100,10 @@ export function Forearm({ from, to, skin = SKIN.amina, sleeve }: { from: Pt; to:
 export function Grandma({ x, y, scale = 1 }: { x: number; y: number; scale?: number }) {
   return (
     <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`} strokeLinecap="round" strokeLinejoin="round">
-      <path d="M26 134L27 112Q28 101 37.4 97.4L51 93.4H69L82.6 97.4Q92 101 93 112L94 134Z" fill={PAL.purple} />
-      <g transform="translate(4.8 0) scale(.92 1)"><HangArms who="stranger" trui={[PAL.purple, PAL.purpleShade]} id="oma" left right slank /></g>
+      <g transform="translate(-7.8 0) scale(1.13 1)">
+        <path d="M26 134L27 112Q28 101 37.4 97.4L51 93.4H69L82.6 97.4Q92 101 93 112L94 134Z" fill={PAL.purple} />
+        <g transform="translate(4.8 0) scale(.92 1)"><HangArms who="stranger" trui={[PAL.purple, PAL.purpleShade]} id="oma" left right slank /></g>
+      </g>
       <path d="M50 94L60 116L70 94Z" fill={PAL.paper} />
       <path d="M60 116V134" stroke={PAL.purpleShade} strokeWidth="1.8" />
       <circle cx="56" cy="123" r="1.8" fill={PAL.yellowLight} />

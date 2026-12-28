@@ -414,6 +414,12 @@ styles are in `index.html`; after a change: `npm run splash`).
   (under the fingers) or `over` (over them), something between forearm and hand in `front`, a table
   under the forearm in `under`, a vest that must follow the cut in `wear`. A hand of someone else (a
   carer, a hand from off the card) stays a `Hand`.
+- **Everything in the size of the head** (28 December 2026, the owner on Jada in a chat: "de verhoudingen kloppen
+  nog niet"): the head was as wide as the chest, with doll's arms and hands. The moving figures (`Characters.tsx`) are
+  now seen down to the hips: shoulders about one and a half heads wide, the elbow at the waist, a hand three quarters
+  of the face, and each prop (`PROP_SIZE`) in the size of that hand. A `Bust` is a seventh wider than before for the
+  same head (`breedte` in `src/pictures/bustBody.tsx`), and the two who stand at the end of a lesson (`Celebrate.tsx`) have a head
+  of a good fifth of their height. Look at them all with `/?shot=cast` after a change.
 - **The hanging bust** (sample sheet, 6 December 2026, `src/pictures/bustBody.tsx`): the
   bust has sloping shoulders, a narrower torso (about 80 wide with its arms at scale 1, not 101) and two
   sleeved upper arms hanging along its sides by default. A `reach` arm replaces the hanging arm on
