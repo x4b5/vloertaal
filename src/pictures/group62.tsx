@@ -1,8 +1,6 @@
 import { muurplug } from './echt/veertiende';
-import { spijkerInHout } from './echt/dertiende';
 import { schroevendraaier } from './echt/tangen';
 import { bitje } from './echt/werktuig';
-import { accuboor, boormachine } from './echt/gereedschap';
 import { type JSX } from 'react';
 
 /**
@@ -34,16 +32,6 @@ import { type JSX } from 'react';
  */
 
 export default {
-  // "de accuboor": the cordless drill — one orange drill with a short bit; the grip ends in a wide
-  // orange foot with a grey battery clicked under it.
-  // On the intro card the bit turns: its grooves run along it (BitAndChuck).
-  'w.accuboor': accuboor,
-
-  // "de boormachine": the power drill with a cable — a long blue drill with a long bit and a narrow
-  // grip without a battery; a thick grey cable drops from the grip and lies coiled on the floor.
-  // On the intro card the bit turns: its grooves run along it (BitAndChuck).
-  'w.boormachine': boormachine,
-
   // "het bitje": the screwdriver bit — one short, fat steel bit, big, lying on the floor: its
   // six-sided end turned to us, the six-sided shank with a groove round it, a narrow neck and a big
   // cross tip (four wings round a dark cross); small beside it the handle it clicks into: a yellow
@@ -56,7 +44,4 @@ export default {
   // floor: a fat green handle with grip grooves, a steel ferrule, a long thin shaft, a cross tip.
   'w.schroevendraaier': () => schroevendraaier(),
 
-  // "de spijker": the nail — one big steel nail standing half hammered into a block of wood: a
-  // round flat head, a smooth shank (no thread: that is "de schroef") going into the wood.
-  'w.spijker': () => spijkerInHout(),
 } as Record<string, () => JSX.Element>;

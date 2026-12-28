@@ -10,7 +10,6 @@ import deurwaarder from './top8/deurwaarder';
 import jaaropgave from './top8/jaaropgave';
 import blauweenvelop from './top8/blauweenvelop';
 import ondernemingsraad from './top8/ondernemingsraad';
-import pers from './top8/pers';
 import glazuur from './top8/glazuur';
 import tunneloven from './top8/tunneloven';
 import scherf from './top8/scherf';
@@ -39,7 +38,6 @@ export default {
   ...jaaropgave,
   ...blauweenvelop,
   ...ondernemingsraad,
-  ...pers,
   ...glazuur,
   ...tunneloven,
   ...scherf,

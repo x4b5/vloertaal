@@ -1,4 +1,3 @@
-import { Move } from '../kit';
 import { at, plane, teken, vak, type Pt } from './teken';
 
 /** Work with heat in "Echt licht": a pan on the gas, a weld. */
@@ -44,10 +43,12 @@ export const koken = teken('koken', (p) => {
 /** The top of the two plates; the seam runs from the back to the front at u = 0.5. */
 const BLAD = plane([112, 272], [404, 246], [462, 356], [22, 396]);
 /** The place where the welding wire touches the steel. */
-const NAAD: Pt = BLAD(0.5, 0.5);
+export const NAAD: Pt = BLAD(0.5, 0.5);
+/** Along the seam: 0 at the front, 1 at NAAD. */
+export const lasplek = (u: number): Pt => BLAD(0.5, 0.94 - 0.44 * u);
 
-/** Two thick steel plates against each other, with the finished half of the weld between them. */
-const stalen = teken('lasplaten', (p) => {
+/** Two thick steel plates against each other, the seam between them. */
+export const stalen = teken('lasplaten', (p) => {
   p.grond(246, 414, 226, 26, 0.38);
   const op = (u: number, v: number, z = 0): Pt => [BLAD(u, v)[0], BLAD(u, v)[1] + z];
   p.p(`M${at(op(1, 0))}L${at(op(1, 1))}L${at(op(1, 1, 28))}L${at(op(1, 0, 22))}Z`, p.lin(462, 356, 404, 246, [0, '#4a555d'], [1, '#232b30']));
@@ -63,18 +64,11 @@ const stalen = teken('lasplaten', (p) => {
   }
   // the dark between the fronts
   p.l(`M${at(op(0.5, 1, 2))}L${at(op(0.5, 1, 26))}`, '#2c353b', 6, { cap: 'butt' });
-  // the open seam, the heat colours beside the finished part, and the weld: ripples one over the other
-  p.l(`M${at(op(0.5, 0))}L${at(NAAD)}`, '#20272c', 6);
-  p.l(`M${at(NAAD)}L${at(op(0.5, 0.93))}`, '#8a5a2c', 44, { o: 0.22 }).l(`M${at(NAAD)}L${at(op(0.5, 0.93))}`, '#38568c', 32, { o: 0.28 });
-  for (let i = 0; i < 10; i++) {
-    const [x, y] = op(0.5, 0.96 - (i / 9) * 0.42);
-    const heet = i > 6;
-    p.e(x, y, 14, 9, p.rad(x - 3, y - 3, 16, 11, [0, heet ? '#fff0b0' : '#eef2f4'], [0.55, heet ? '#ff9a3c' : '#8a959c'], [1, '#3a4248']));
-  }
+  p.l(`M${at(op(0.5, 0))}L${at(op(0.5, 1))}`, '#20272c', 6);
 });
 
 /** The torch: a cable, a black grip with a red trigger, a bent neck and a copper nozzle. */
-const toorts = teken('lastoorts', (p) => {
+export const toorts = teken('lastoorts', (p) => {
   p.l('M424 134C468 150 470 196 446 236', '#14181b', 22).l('M424 131C462 148 464 192 441 230', '#59636a', 5, { o: 0.8 });
   p.l('M330 150C286 158 268 190 252 252', '#5d6971', 26).l('M326 145C282 154 262 186 247 246', '#c9d1d6', 9).l('M324 143C280 152 260 184 245 240', '#ffffff', 3, { o: 0.8 });
   p.p('M234 240L268 249L254 304L228 297Z', p.lin(232, 268, 264, 277, [0, '#f0b285'], [0.35, '#c8733f'], [1, '#6d3415']));
@@ -90,7 +84,7 @@ const toorts = teken('lastoorts', (p) => {
 });
 
 /** The arc: a white-blue light on the seam, and sparks that fly off it. */
-const boog = teken('lasboog', (p) => {
+export const boog = teken('lasboog', (p) => {
   const [x, y] = NAAD;
   p.gloed(x, y, 120, 92, '#6fc4ff', 0.75).gloed(x, y, 60, 46, '#ffffff', 1);
   let ster = '';
@@ -110,12 +104,3 @@ const boog = teken('lasboog', (p) => {
 });
 
 /** "lassen": the torch comes down to the seam between two steel plates, then the light and the sparks. */
-export const lassen = () => (
-  <g>
-    {stalen()}
-    <Move kind="from" dx={8} dy={-22}>
-      {toorts()}
-    </Move>
-    <Move kind="show">{boog()}</Move>
-  </g>
-);

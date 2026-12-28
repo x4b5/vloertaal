@@ -17,7 +17,7 @@ const paal = (p: Teken, r: Plek, x: number, y: number, z0: number, z1: number, w
 };
 
 // ── The tile press ──
-const persR = kijk(330, 200, 430, { hoek: 28, neer: 13, ver: 1700 }, [20, 440, 440]);
+export const persR = kijk(330, 200, 430, { hoek: 28, neer: 13, ver: 1700 }, [20, 440, 440]);
 export const persOnder = teken('pers-onder', (p) => {
   const r = persR;
   grond(p, r, 330, 200, 210, 44);
@@ -33,7 +33,7 @@ export const persOnder = teken('pers-onder', (p) => {
 });
 export const persBlok = teken('pers-blok', (p) => {
   const r = persR;
-  const [a, b] = [r(165, 100, 240), r(165, 100, 380)];
+  const [a, b] = [r(165, 100, 240), r(165, 100, 414)];
   p.p(`M${a[0] - 27} ${a[1]}L${b[0] - 27} ${b[1]}H${b[0] + 27}L${a[0] + 27} ${a[1]}Z`, p.buis('#e3e9ec', a[0] - 27, 0, a[0] + 27, 0));
   kist(p, r, [30, 14, 210], 270, 172, 34, '#2f7fc0');
   kist(p, r, [66, 36, 172], 198, 128, 38, STAAL);

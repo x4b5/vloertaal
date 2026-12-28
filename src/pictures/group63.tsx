@@ -1,9 +1,6 @@
 import { kruisdraaier, plattedraaier } from './echt/twaalfde';
-import { bevestigen } from './echt/derde';
-import { lijmblok, lijmfles, lijmstreep } from './echt/handdingen';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from './kit';
 
 /**
  * Word pictures, group 63 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -38,28 +35,6 @@ import { Hand, Move, PAL, SKIN } from './kit';
  * ---------------------------------------------------------------------------------------- */
 
 export default {
-  // "bevestigen": to fix, attach firmly to a wall — a hand presses a wooden board flat against a brick
-  // wall; one screw is all the way in, the second goes in along a sky-blue arrow, and a tick: it sits
-  // firm. On the intro card the second screw goes into the wall, along the arrow.
-  'w.bevestigen': bevestigen,
-
-  // "lijmen": to glue — a hand holds a fat white glue bottle by its end, nozzle down; a thick line
-  // of white glue runs along the top of a darker wooden block to the nozzle. On the intro card the
-  // bottle moves to the right and the line of glue runs out behind it.
-  'w.lijmen': () => {
-    return (
-      <g>
-        {lijmblok()}
-        {/* The line of glue, ending at the nozzle */}
-        <Move kind="grow" grow={0.15}>{lijmstreep()}</Move>
-        <Move kind="slow" dx={-30}>
-          {lijmfles()}
-          <Hand pose="hold" x={104} y={31} rotate={-76} scale={0.8} skin={SKIN.henk} sleeve={[PAL.green, PAL.greenShade]} />
-        </Move>
-      </g>
-    );
-  },
-
   // "de inbussleutel": the Allen key — one big L of six-sided bar, the long arm longer than the
   // short one, in three facets, a purple coating with the bare steel ends, a six-sided end face.
   'w.inbussleutel': inbussleutel,

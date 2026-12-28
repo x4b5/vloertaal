@@ -142,7 +142,7 @@ export const jampot = teken('jampot', (p) => {
 });
 
 /** The marking gauge: a stem with a pin through a block, on a plank with the line it scratches. */
-const merkR = kijk(400, 150, 26, { hoek: 26, neer: 34 }, [12, 468, 408]);
+export const merkR = kijk(400, 150, 26, { hoek: 26, neer: 34 }, [12, 468, 408]);
 export const merkplank = teken('merkplank', (p) => {
   const r = merkR;
   grond(p, r, 400, 150, 220, 60); kist(p, r, [0, 0, 0], 400, 150, 26, '#dcae72');

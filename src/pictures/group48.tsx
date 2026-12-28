@@ -10,7 +10,6 @@ import { staalblok } from './echt/werkplaats';
 import { Rook } from './echt/rook';
 import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
-import { lassen } from './echt/vuur';
 import { Arrow, CurveArrow, Tick } from './kitMeer';
 import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1, type Pt } from './kit';
 
@@ -110,8 +109,6 @@ export default {
   // "de bout": the bolt — a steel bolt lying slanted: a six-sided head, a smooth neck, thread and
   // a blunt end (not a point).
   'w.bout': bout,
-
-  'w.lassen': lassen,
 
   // "de laskap": the welding helmet — a dark-blue shield for the whole face, with a small dark
   // green window to look through and a knob at each side. The navy rim for the dark card

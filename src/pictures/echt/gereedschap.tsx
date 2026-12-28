@@ -1,11 +1,9 @@
-import { Move } from '../kit';
 import { plane, r1, teken, tint, vak, type Opt, type Pt } from './teken';
 
 /** Tools and building gear in "Echt licht". */
 
 /** A cordless drill: the chuck, the grip and the battery are what tells it from other machines. */
-const machine = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => {
-  p.grond(300, 424, 140, 18, 0.4);
+export const boorArt = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => {
   // bit
   p.p('M22 158L40 148H132V168H40Z', p.lin(0, 146, 0, 170, [0, '#eef2f4'], [0.5, '#a9b3ba'], [1, '#5f6a72']));
   // chuck
@@ -52,24 +50,9 @@ const machine = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => 
 });
 
 /** The flutes of the bit, long enough to run along it while it turns. */
-const groeven = teken('boormachine-groeven', (p) => {
+export const groeven = teken('boormachine-groeven', (p) => {
   for (let x = -58; x < 122; x += 17) p.p(`M${x} 148H${x + 7}L${x + 17} 168H${x + 9}Z`, '#4d5860', { o: 0.75 });
 });
-const boorIn = (naam: string, kleur: string, snoer = false) => {
-  const art = machine(naam, kleur, snoer);
-  return () => (
-    <g>
-      <clipPath id={`${naam}-boor`}><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
-      {art()}
-      <g clipPath={`url(#${naam}-boor)`}>
-        <Move kind="slow" dx={-24}>{groeven()}</Move>
-      </g>
-    </g>
-  );
-};
-export const boormachine = boorIn('boormachine', '#2476a8', true);
-export const accuboor = boorIn('accuboor', '#e8702a');
-export const boor = boorIn('boormachine-geel', '#e6ac1c');
 
 export const ladder = teken('ladder', (p) => {
   // wall

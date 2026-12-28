@@ -48,7 +48,7 @@ const zaag = (id: string, naam?: string) => teken(id, (p) => {
 });
 const handzaagArt = zaag('handzaag', 'HOUT 550 mm');
 export const zaagBlad = zaag('zaag');
-const kapzaagArt = teken('kapzaag', (p) => {
+export const kapzaagArt = teken('kapzaag', (p) => {
   p.p(tanden(140, 330, 446, 330, 40, 9), '#6b777f');
   p.v('M130 180H448V332H130Z', blad(p, 180, 332), () => {
     p.p('M130 196H448V206H130Z', '#4d5860', { o: 0.4 }).l('M150 226L430 226', '#ffffff', 5, { o: 0.5 });
@@ -90,7 +90,7 @@ export const zaagsel = teken('zaagsel', (p) => {
 });
 /* ---- The chain saw ---- */
 
-const zwaard = teken('zaagblad', (p) => {
+export const zwaard = teken('zaagblad', (p) => {
   p.p('M210 214H432C462 214 470 236 470 250C470 266 462 288 432 288H210Z', '#1b2125');
   p.p('M210 225H430C452 225 459 240 459 251C459 262 452 277 430 277H210Z', blad(p, 225, 277));
   p.l('M230 232H430', '#ffffff', 4, { o: 0.7 }).l('M280 251H404', '#7f8b93', 14).l('M280 254H404', '#dfe6ea', 8);
@@ -99,8 +99,10 @@ const zwaard = teken('zaagblad', (p) => {
 const schakels = (id: string, y: number, op: number) =>
   teken(id, (p) => {
     for (let x = 60; x < 640; x += 30) p.p(`M${x} ${y}L${x + op * 4} ${y - op * 13}L${x + op * 14} ${y - op * 11}L${x + 17 * op} ${y}Z`, '#59656d').p(blok(x + (op > 0 ? 0 : -16), y - 5, 17, 10, 3), '#8d99a1');
-  })();
-const motor = teken('zaagmotor', (p) => {
+  });
+export const kettingOp = schakels('zaagketting-op', 214, 1);
+export const kettingNeer = schakels('zaagketting-neer', 288, -1);
+export const zaagmotor = teken('zaagmotor', (p) => {
   // Rear handle with its trigger, the front bow and the hand guard
   p.p('M150 212C110 200 60 204 40 224C26 238 28 300 40 318C54 336 110 334 156 330V300C120 302 86 304 72 296C62 288 62 252 72 244C86 236 120 240 150 246Z', donker(p, 200, 334));
   p.l('M54 226C74 212 116 212 144 220', '#8b979f', 5, { o: 0.7 }).p('M96 246L122 248L116 268L100 264Z', '#c9402c');
@@ -118,30 +120,14 @@ const motor = teken('zaagmotor', (p) => {
   schroef(p, 276, 282);
   p.text(258, 254, 20, '40 cm', '#ffffff');
 });
-export const kettingzaag = () => (
-  <g transform="translate(-1 -2)">
-    <ellipse className="pic-ground" cx="58" cy="90" rx="52" ry="4.5" fill="#000" opacity=".2" />
-    <clipPath id="kettingzaag-loop"><rect x="60" y="46" width="49" height="34" /></clipPath>
-    <g clipPath="url(#kettingzaag-loop)">
-      <Move kind="from" dx={-22}>{schakels('zaagketting-op', 214, 1)}</Move>
-      <Move kind="from" dx={22}>{schakels('zaagketting-neer', 288, -1)}</Move>
-    </g>
-    {zwaard()}
-    {motor()}
-  </g>
-);
 
 /* ---- The hedge trimmer and the leaf blower ---- */
 
-export const heggenschaar = () => (
-  <g>
-    <ellipse className="pic-ground" cx="50" cy="92" rx="42" ry="4.5" fill="#000" opacity=".2" />
-    <Move kind="from" dx={-20}><g transform="rotate(-10 60 60)">{heg()}</g></Move>
-  </g>
-);
-const heg = teken('heggenschaar', (p) => {
-  // The two blades with their teeth, the bar between them
+/** One of the two blades of the hedge trimmer: a row of teeth to both sides. */
+export const hegMes = teken('heggenschaar-mes', (p) => {
   for (let x = 226; x < 456; x += 26) p.p(`M${x} 232L${x + 5} 204L${x + 13} 204L${x + 18} 232ZM${x} 258L${x + 5} 288L${x + 13} 288L${x + 18} 258Z`, p.lin(x, 0, x + 18, 0, [0, '#f1f4f5'], [1, '#7b878f']));
+});
+export const hegLijf = teken('heggenschaar', (p) => {
   p.p('M200 228H456Q472 232 472 245Q472 258 456 262H200Z', blad(p, 228, 262)).l('M210 245H452', '#6b777f', 3);
   for (let x = 240; x < 450; x += 52) p.e(x, 245, 5, 5, '#4d5860');
   // The rear loop handle, the motor, the shield and the front bow
