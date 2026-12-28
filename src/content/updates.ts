@@ -17,6 +17,13 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-27',
+    items: [
+      'Nieuwe opnames: 266 woorden en 133 zinnen uit de nieuwste lessen, zoals gezin, eten, kleren, school, huren en gezondheid, hebben nu een echte opname in een mannenstem en een vrouwenstem. Eerder las de stem van je telefoon ze voor. De nieuwste gesprekken volgen later.',
+      'De afkortingen bso en NL-Alert worden nu goed uitgesproken.',
+    ],
+  },
+  {
     date: '2026-12-25',
     items: [
       'De tip over je contract zegt nu ook hoe je het in je eigen taal leest: met de camera van Google Translate. Dek eerst je BSN af, en vraag ook een persoon om uitleg, want de app maakt fouten.',

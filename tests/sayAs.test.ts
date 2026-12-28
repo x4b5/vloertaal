@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ALONE_TAKE, APP_TAKE, CAO_TAKE, LETTERS_TAKE, minTake, sayAs } from '../src/lib/sayAs';
+import { ALONE_TAKE, APP_TAKE, BSO_TAKE, CAO_TAKE, LETTERS_TAKE, minTake, recordAs, sayAs, SPELLED_TAKE } from '../src/lib/sayAs';
 
 describe('sayAs: how a voice is told to pronounce a line', () => {
   it('says "app" like the English word, always "epp" (never "ep.", read as "episode")', () => {
@@ -25,6 +25,23 @@ describe('sayAs: how a voice is told to pronounce a line', () => {
   it('says "ID" letter by letter', () => {
     expect(sayAs('Mag ik even uw ID zien?')).toBe('Mag ik even uw ie-dee zien?');
     expect(sayAs('Een goed idee')).toBe('Een goed idee');
+  });
+
+  it('says "NL-Alert" without "streepje" and "bso" letter by letter (27 December 2026)', () => {
+    expect(sayAs('de NL-Alert')).toBe('de en-el alert');
+    expect(sayAs('nl-alert')).toBe('en-el alert');
+    expect(sayAs('de bso')).toBe('de BSO');
+    expect(minTake('nl-alert')).toBe(SPELLED_TAKE);
+    expect(minTake('bso')).toBe(BSO_TAKE);
+  });
+
+  it('cuts "hoesten" and "lachen" from a line: on their own the voice coughed and laughed (27 December 2026)', () => {
+    for (const t of ['hoesten', 'lachen']) {
+      const { say, cutFrom } = recordAs(t);
+      expect(say.slice(cutFrom)).toBe(`${t}.`);
+      expect(minTake(t)).toBe(17);
+    }
+    expect(minTake('Waarom lachen jullie?')).toBe(0);
   });
 
   it('leaves other words alone', () => {
