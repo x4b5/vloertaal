@@ -10,6 +10,26 @@ export const FIT_STEPS_SCREEN = 4;
 /** One step more once it is answered: what the learner no longer needs makes room for the feedback. */
 const FIT_STEPS_ANSWERED = 5;
 
+/**
+ * The other way round (Xavier, 28 December 2026: "kunnen de afbeeldingen en animaties iets groter, met
+ * als voorwaarde dat alles op 1 pagina blijft"): where there is room left, the drawings take it. A new
+ * exercise starts at `--grow: 1` (src/fit.css says how large that is) and goes down until it fits.
+ */
+const GROW_STEPS = 10;
+/**
+ * Room kept free under an unanswered question for what comes with the answer, so the drawings do not
+ * jump then: Continue (a word or a picture picked: the options themselves say what is right), or
+ * Continue with the feedback label above it (a sentence, a chat, a situation; beside it on a wide screen).
+ */
+const ANSWER_ROOM = { go: 110, feedback: 170 };
+const ONLY_GO = '.choices-pics, .speaker-word, .match-guided, .hear-pick-choices';
+/** More comes under the question first ("Laat de antwoorden zien", the tiles after the sentence). */
+const MORE_ROOM = 250;
+/** How far each exercise has grown (per exercise its own FitMemory), and whether the footer was still empty then. */
+const grown = new WeakMap<FitMemory, { step: number; empty: boolean }>();
+/** Nothing to answer here: Continue comes a moment after the page, and what is measured with it counts. */
+const NO_QUESTION = '.intro-card, .tip-page-read, .tip-say-page, .saying-card';
+
 /** What can go to a next page, in the order of the page. Never something inside an opened ⓘ. */
 const PAGE_ITEMS = '.tip-line, .tip-body .bi-nl, .rule-line, .be-note, .tip-abroad, .rule-title-help, .rule-advice, .info-more';
 /** Side matter (ⓘ, the source): never alone on a page. */
@@ -60,23 +80,53 @@ export function startFit(p: HTMLElement, s: HTMLElement, f: HTMLElement, mem: Fi
     if (n) p.dataset.fit = Array.from({ length: n }, (_, i) => i + 1).join(' ');
     else delete p.dataset.fit;
   };
-  /** The exercise, and the footer under it, within the height the player always has. */
-  const fits = () => {
-    const room = parseFloat(getComputedStyle(p).minHeight) || window.innerHeight;
-    const end = s.getBoundingClientRect().bottom - p.getBoundingClientRect().top;
-    const margin = parseFloat(getComputedStyle(f).marginTop) || 0;
-    return end + margin + f.offsetHeight <= room + 1;
+  const footEmpty = () => f.classList.contains('foot-empty');
+  const setGrow = (n: number) => {
+    grown.set(mem, { step: n, empty: footEmpty() });
+    if (n) { p.dataset.grow = ''; p.style.setProperty('--grow', String(n / GROW_STEPS)); }
+    else { delete p.dataset.grow; p.style.removeProperty('--grow'); }
   };
+  /** The exercise, and the footer under it, within the height the player always has. */
+  const fits = (keep = 0) => {
+    const room = parseFloat(getComputedStyle(p).minHeight) || window.innerHeight;
+    const box = s.getBoundingClientRect();
+    const body = s.parentElement!;
+    const pad = getComputedStyle(body);
+    // (A wide screen has a little padding under the exercise, a phone none.)
+    const end = box.bottom - p.getBoundingClientRect().top + (parseFloat(pad.paddingBottom) || 0);
+    if (keep) {
+      // On a wide screen the exercise stands in the middle: the room above it counts too.
+      const above = box.top - body.getBoundingClientRect().top - (parseFloat(pad.paddingTop) || 0);
+      keep = Math.max(0, keep - Math.max(0, above));
+    }
+    const margin = parseFloat(getComputedStyle(f).marginTop) || 0;
+    return end + margin + f.offsetHeight + keep <= room + 1;
+  };
+  /** What an unanswered question still needs under it. */
+  const stillToCome = () => {
+    if (checked || !footEmpty()) return 0;
+    const onlyGo = window.innerWidth >= 760 || s.querySelector(`${ONLY_GO}, ${NO_QUESTION}`);
+    return (onlyGo ? ANSWER_ROOM.go : ANSWER_ROOM.feedback) + (s.querySelector('.situation-show') ? MORE_ROOM : 0);
+  };
+  /** Continue came under a page without a question: measure it again, from the largest. */
+  const goCame = () => Boolean(grown.get(mem)?.empty) && !footEmpty() && Boolean(s.querySelector(NO_QUESTION));
   const fit = (fromFull: boolean) => {
     // Something the learner opened (the ⓘ, a source) is longer on purpose: leave the page as it is.
     if (s.querySelector('details[open]')) return;
-    const was = mem.level;
+    const last = grown.get(mem);
+    const fresh = fromFull || !last || goCame();
+    const was = fresh ? 0 : mem.level;
     showOnly(mem.spread.flat(), mem.spread.flat());
     mem.spread = [];
     delete p.dataset.paged;
     // Within one exercise only smaller, so nothing goes up and down while it is being done.
-    let n = fromFull ? 0 : was;
+    let n = was;
+    // The drawings first: as large as there is room for, and within one exercise only smaller too.
+    let g = n ? 0 : fresh ? GROW_STEPS : last.step;
+    const keep = fresh ? stillToCome() : 0;
     setLevel(n);
+    setGrow(g);
+    while (g > 0 && !fits(keep)) setGrow(--g);
     while (n < (checked ? FIT_STEPS_ANSWERED : FIT_STEPS_SCREEN) && !fits()) setLevel(++n);
     // (Very long feedback on a very small phone: the lesson scrolls the answer into view, LessonPlayer.tsx.)
     const ok = fits();
@@ -113,11 +163,14 @@ export function startFit(p: HTMLElement, s: HTMLElement, f: HTMLElement, mem: Fi
   };
   window.addEventListener('resize', onResize);
   // More on the page than a moment ago (the next word's tiles, the reply in the chat, Continue in the footer).
-  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!mem.spread.length && !fits()) fit(false); }) : null;
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => { if (!mem.spread.length && (goCame() || !fits())) fit(false); }) : null;
   ro?.observe(s);
   ro?.observe(f);
   return () => {
     live = false;
+    // The next exercise measures its own (useFitText.ts) before this comes back.
+    delete p.dataset.grow;
+    p.style.removeProperty('--grow');
     window.removeEventListener('resize', onResize);
     ro?.disconnect();
   };

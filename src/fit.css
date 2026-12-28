@@ -19,6 +19,9 @@
 .player[data-fit~='2'] .player-foot { margin-top: 6px; }
 .player[data-fit~='3'] .prompt { font-size: 1.2rem; line-height: 1.2; }
 
+/* The hidden line for screen readers hung 1 px under the screen: a scroll bar on a computer. */
+.player-foot .sr-only { bottom: 2px; }
+
 /* ---- A new word's card ---- */
 .player[data-fit~='1'] .intro-card { gap: 8px; padding-bottom: 12px; }
 .player[data-fit~='1'] .intro-card:has(> .intro-time-btn) { padding-top: 54px; }
@@ -177,3 +180,63 @@
 /* From the second page on: the title and the lines; the drawing was on the first. */
 .player[data-paged='next'] :is(.tip-pic, .tip-badge, .rule-badges, .rule-stage) { display: none; }
 .player[data-paged='next'] .ex-slide > .ex-back { position: static; margin: -4px 0 0; }
+
+/* ---- Larger drawings where there is room (Xavier, 28 December 2026) ----
+   FitScreen.ts sets --grow (0 to 1) on .player: the most that still leaves everything on one screen.
+   Each drawing: its size of styles.css plus a part of --grow. */
+/* (Never wider than about half the card: a moving picture goes outside its square, up to the card's edge.) */
+.player[data-grow] .intro-card svg.emoji-xl {
+  width: var(--card-pic); height: auto; aspect-ratio: 1;
+}
+.player[data-grow] .intro-card { --card-pic: min(calc(140px + 220px * var(--grow)), 45vw); }
+/* On a phone the word card's drawing gets the empty room around it and a little of Bram's. */
+@media (max-width: 759px) {
+  .player[data-grow] .intro-card { --card-gap: 9px; gap: 9px; padding-bottom: 14px; }
+  .player[data-grow] .intro-card:has(> .intro-time-btn):not(.intro-word-only) { padding-top: 54px; }
+  .player[data-grow] .intro-card:not(.intro-word-only) + .intro-say > .intro-bram { width: 76px; height: 89px; }
+  .player[data-grow] .exercise:has(> .intro-card) > .prompt { margin-bottom: 6px; }
+  .player[data-grow]:has(.intro-card) .player-foot { margin-top: 10px; }
+}
+.player[data-grow] .tip-page-read .tip-pic svg { width: min(calc(120px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
+.player[data-grow] .saying-card svg.saying-picture { width: min(calc(116px + 160px * var(--grow)), 60vw); height: auto; aspect-ratio: 1; }
+.player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 28px * var(--grow)); height: auto; aspect-ratio: 1; }
+.player[data-grow] .choices-pics svg.pic-emoji { width: min(calc(104px + 100px * var(--grow)), 88%); height: auto; }
+.player[data-grow] .rule-stage-char .ch { height: calc(112px + 60px * var(--grow)); }
+@media (max-width: 380px) { .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(48px + 24px * var(--grow)); } }
+/* "Nog eens" stands in the wrong option: its text needs the width there. */
+@media (max-width: 759px) { .player[data-grow] .choices-rows .choice:has(> .stamp) .choice-pic:not(.hear-pick-pic) { width: 48px; } }
+
+/* A tablet, a laptop, a desktop: the colleagues too, and the pictures in the answers much larger. */
+@media (min-width: 760px) {
+  .player[data-grow] .choices-rows .choice-pic:not(.hear-pick-pic) { width: calc(56px + 64px * var(--grow)); }
+  .player[data-grow] .build-bubble .build-pic { width: calc(56px + 48px * var(--grow)); height: auto; aspect-ratio: 1; }
+  .player[data-grow] .speaker-char { font-size: calc(150px + 60px * var(--grow)); }
+  .player[data-grow] .prompt-row .speaker-char { font-size: 68px; }
+  .player[data-grow] .speaker-build .speaker-char { font-size: calc(170px + 50px * var(--grow)); }
+  .player[data-grow] .chat-char { font-size: calc(148px + 40px * var(--grow)); }
+}
+/* A low laptop window: from the smaller colleagues of a short screen. */
+@media (min-width: 760px) and (max-height: 700px) {
+  .player[data-grow] .speaker-char { font-size: calc(92px + 90px * var(--grow)); }
+  .player[data-grow] .speaker-build .speaker-char { font-size: calc(80px + 100px * var(--grow)); }
+  .player[data-grow] .chat-char { font-size: calc(84px + 60px * var(--grow)); }
+  .player[data-grow] .chat-me .chat-char { font-size: calc(56px + 50px * var(--grow)); }
+}
+@media (min-width: 760px) { .player[data-grow] .tip-say-page .tip-char .ch { height: calc(76px + 74px * var(--grow)); width: auto; } }
+/* A laptop or a desktop: a wider column, and Bram beside the word card instead of under it, so the
+   card's drawing gets his room. */
+@media (min-width: 1180px) {
+  .player .player-body { max-width: 760px; }
+  .player .foot-inner { max-width: 712px; }
+  .player .exercise:has(> .intro-card) { position: relative; }
+  .player .intro-say { position: absolute; bottom: 0; inset-inline-end: calc(100% + 18px); width: 200px; flex-direction: column; margin: 0; padding: 0; }
+  .player .intro-say > .intro-bram { width: 134px; height: 156px; }
+  .player .intro-say > .say-aloud { flex: none; order: -1; }
+  .player .intro-say::before { inset-inline: auto -28px; bottom: 84px; border-width: 0 0 2px 2px; }
+  [dir='rtl'] .player .intro-say::before, .player[dir='rtl'] .intro-say::before { border-width: 2px 2px 0 0; }
+  /* A tip to read: the drawing beside the text, so a long text leaves it large too. */
+  .player .tip-page-read .tip-pic { float: inline-end; margin: 0; margin-inline-start: 28px; }
+  .player .tip-page-read .tip-pic svg, .player[data-fit] .tip-page-read .tip-pic svg { width: 170px; height: 170px; }
+  .player[data-grow] .tip-page-read .tip-pic svg { width: calc(170px + 130px * var(--grow)); height: auto; }
+  .player[data-fit] .tip-page-read .tip-body { clear: none; }
+}
