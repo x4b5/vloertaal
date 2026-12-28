@@ -1,3 +1,4 @@
+import { AMINA, Vat } from '../vak/delen';
 import { Film } from '../film';
 import { r1 } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
@@ -103,7 +104,7 @@ const suikerlepel = teken('suikerlepel', (p) => {
 export const suikerpot = () => (
   <>
     {suikerkom()}
-    <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-5 + 5 * Math.cos(t * Math.PI * 4))} ${r1(1.500 * Math.sin(t * Math.PI * 4))}) rotate(${r1(7 * Math.sin(t * Math.PI * 4))} 62 53)`}>{suikerlepel()}</g>} />
+    <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-5 + 5 * Math.cos(t * Math.PI * 4))} ${r1(1.500 * Math.sin(t * Math.PI * 4))}) rotate(${r1(7 * Math.sin(t * Math.PI * 4))} 62 53)`}>{suikerlepel()}<Vat op={[85, 21]} as={-55} s={0.5} arm={[40, 30]} wie={AMINA} /></g>} />
   </>
 );
 
