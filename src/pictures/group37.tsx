@@ -2,7 +2,6 @@ import { pijpmoer, pijpsleutel } from './echt/figspul2';
 import { type JSX } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
-import type { Expr } from '../components/Faces';
 import { Arrow, CurveArrow, Tick, Cross } from './kitMeer';
 import { Box, Ground, Hand, Motion, Move, PAL, type Pt, r1, Shade, SKIN } from './kit';
 import { HardHat } from './gear';
