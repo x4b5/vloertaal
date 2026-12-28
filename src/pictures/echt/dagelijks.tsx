@@ -1,5 +1,5 @@
 import { AMINA, Vat } from '../vak/delen';
-import { Film, Strijkt } from '../film';
+import { Film } from '../film';
 import { drinkglas } from './glazen';
 import { Move, r1 } from '../kit';
 import { bovenop, kijk, voor, zij } from './ruimte';
@@ -268,7 +268,29 @@ const ontstopperZelf = teken('ontstopper', (p) => {
   p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
-export const ontstopper = () => <>{ontstopperGrond()}<Strijkt dy={-12} n={4} ms={3000} zaag>{ontstopperZelf()}<Vat op={[60, 21]} as={-90} s={0.6} arm={[54, -22]} wie={AMINA} /><Vat op={[60, 33]} as={-90} s={0.6} arm={[58, 2]} wie={AMINA} /></Strijkt></>;
+/** Plunging: the cup stays on the floor and is squashed flat, the handle and both hands go down with it and come up again. */
+export const ontstopper = () => {
+  const handen = <><Vat op={[60, 21]} as={-90} s={0.6} arm={[54, -22]} wie={AMINA} /><Vat op={[60, 33]} as={-90} s={0.6} arm={[58, 2]} wie={AMINA} /></>;
+  return (
+    <Film ms={3400} draw={(t) => {
+      if (t >= 1) return <>{ontstopperGrond()}{ontstopperZelf()}{handen}</>;
+      const a = Math.abs(Math.sin(t * 4 * Math.PI)) ** 0.8;
+      const sy = 1 - 0.3 * a;
+      return (
+        <>
+          {ontstopperGrond()}
+          <g transform={`translate(60 105) scale(${(1 + 0.07 * a).toFixed(3)} ${sy.toFixed(3)}) translate(-60 -105)`}>
+            <svg x="0" y="63" width="120" height="57" viewBox="0 63 120 57">{ontstopperZelf()}</svg>
+          </g>
+          <g transform={`translate(0 ${(42 * (1 - sy)).toFixed(2)})`}>
+            <svg x="0" y="0" width="120" height="63.4" viewBox="0 0 120 63.4">{ontstopperZelf()}</svg>
+            {handen}
+          </g>
+        </>
+      );
+    }} />
+  );
+};
 
 const straal = teken('staaflampstraal', (p) => {
   p.p('M330 196L480 96V384L330 284Z', p.lin(330, 0, 480, 0, [0, '#ffe27a', 0.95], [0.5, '#ffeeb0', 0.55], [1, '#fff6d2', 0]));
