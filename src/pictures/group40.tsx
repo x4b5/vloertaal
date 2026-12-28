@@ -1,4 +1,3 @@
-import { Reikt } from './reikt';
 import { Armen, Romp, Schrijfarm } from './echt/tafelmens';
 import { leuning, tafelblad, tafelvlak } from './echt/aantafel';
 import { lamp } from './echt/werkspul';
@@ -111,12 +110,6 @@ export default {
         <Motion x={60} y={47} dir={-90} spread={200} n={7} len={7} gap={39} color={PAL.yellowShade} width={4} />
       </Move>
       {lamp()}
-    </g>
-  ),
-  'w.handopsteken': () => (
-    <g>
-      {/* A raised arm from her shoulder, not a hand in the air (6 December 2026) */}
-      <Reikt momenten={[[0, { x: 70, y: 117, rotate: -62, elbow: [84, 126] }], [0.4, { x: 96, y: 92, rotate: 12, elbow: [91, 109] }]]} who="jada" x={48} y={122} scale={0.74} expr="pleased" reach={[{ side: 'r', x: 92, y: 62, rotate: 6, scale: 0.62, elbow: [89, 88] }]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

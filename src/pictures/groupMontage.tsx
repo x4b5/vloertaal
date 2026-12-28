@@ -10,7 +10,6 @@ import rolbaan from './montage/rolbaan';
 import montagetafel from './montage/montagetafel';
 import voetpedaal from './montage/voetpedaal';
 import schroefmachine from './montage/schroefmachine';
-import momentsleutel from './montage/momentsleutel';
 import tiewrap from './montage/tiewrap';
 import sluitring from './montage/sluitring';
 import klinknagel from './montage/klinknagel';
@@ -36,7 +35,6 @@ export default {
   ...montagetafel,
   ...voetpedaal,
   ...schroefmachine,
-  ...momentsleutel,
   ...tiewrap,
   ...sluitring,
   ...klinknagel,

@@ -1,6 +1,5 @@
 import { Film } from './film';
 import { Reikt, type Moment } from './reikt';
-import { Doet } from './doet';
 import { Loopt } from './loopt';
 import { koortsthermometer } from './echt/zesentwintigste';
 import { Zwangere } from './leven/zwanger';
@@ -10,7 +9,6 @@ import { beerEnBlokken } from './echt/veertiende';
 import { spellen } from './echt/vijfde';
 import { ontbijt } from './echt/vijfde';
 import { Waarschuwing } from './echt/borden';
-import { jongplantje } from './echt/figspul';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { bespoten, gewas, oogstplant } from './echt/gewas';
 import { Munt, MuntStapel } from './echt/vast';
@@ -541,28 +539,4 @@ export default {
   'w.bespoten': () => <g>{bespoten()}<Waarschuwing x={32} y={65} s={0.46} /></g>,
   'w.plukkar': plukkar,
 
-  // "bukken": to bend down — the safe way (the owner's "go on", 5 November 2026; until then Amina
-  // bent over at the waist with straight legs, the way that hurts your back): Amina, seen from the
-  // side, squats with her knees bent and her back straight, and her hand reaches the low plant. On
-  // the intro card (docs/tekenstijl.md "Beweging") she goes down from standing: the figure of
-  // "tillen" (group4) the other way round, each joint bending from straight (Bend).
-  // Once and slowly (going down: it happens once).
-  'w.bukken': () => (
-    <g>
-      <Ground cx={64} cy={105} rx={40} ry={3.5} />
-      {jongplantje()}
-      <Move kind="show" once>
-        <Arrow from={[18, 30]} to={[18, 62]} color={PAL.sky} width={5} head={9} />
-      </Move>
-      <Doet ms={2800}
-        momenten={[
-          [0, { x: 53, y: 59.6, lean: 0, nearArm: [[-3, -13], [4, -1]], farArm: [[7, -13], [11, -2]] }],
-          [0.12, { x: 53, y: 59.6, lean: 2, nearArm: [[-3, -13], [4, -1]], farArm: [[7, -13], [11, -2]] }],
-          [0.6, { x: 49, y: 77, lean: 34, nearArm: [[13, -11], [22, -2]], farArm: [[14, -12], [23, -3]] }],
-        ]}
-        who="amina" x={48} y={86} s={1.08} lean={46} expr="neutral" gaze={[1, 1]} thighFront
-        near={[[17, -7], [9, 14]]} far={[[13, -6], [3, 13.6]]}
-        nearArm={[[21, -8], [31, 6]]} farArm={[[18, -9], [28, 4]]} />
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

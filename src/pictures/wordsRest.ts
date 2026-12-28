@@ -76,6 +76,7 @@ import groupDieren from './groupDieren';
 import groupHotel from './groupHotel';
 import groupBeeld from './groupBeeld';
 import groupBodylang from './groupBodylang';
+import mens from './mens';
 import groupBeeld2 from './groupBeeld2';
 import groupHookA from './groupHookA';
 import groupHookB from './groupHookB';
@@ -260,6 +261,8 @@ const words: Record<string, () => JSX.Element> = {
   ...groupBodylang,
   // Words that had none (the owner, 16 December 2026), in portions by theme.
   ...groupBeeld2,
+  // Hands and movement after real people (Xavier, 27 December 2026).
+  ...mens,
 };
 export default words;
 export { platen } from './platen';

@@ -13,7 +13,6 @@ import snoeischaar from './groen/snoeischaar';
 import tak from './groen/tak';
 import struik from './groen/struik';
 import boom from './groen/boom';
-import snoeizaag from './groen/snoeizaag';
 import heg from './groen/heg';
 import heggenschaar from './groen/heggenschaar';
 import kruiwagen from './groen/kruiwagen';
@@ -63,7 +62,6 @@ export default {
   ...tak,
   ...struik,
   ...boom,
-  ...snoeizaag,
   ...heg,
   ...heggenschaar,
   ...kruiwagen,
