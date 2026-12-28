@@ -2424,11 +2424,6 @@ svg.emoji-xl { width: 140px; height: 140px; }
 .reset-wipe-text > span[lang='nl'] { opacity: 1; }
 .keep-hint-code { color: var(--ink-2); font-weight: 600; }
 .reset-actions { margin-top: 18px; }
-/* "Naar Werkregels?" (Settings, page 'switch'): what changes, one line each with its icon. */
-.switch-lines { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
-.switch-lines li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 1.05rem; line-height: 1.4; }
-.switch-lines li > .icon { margin-top: 2px; color: var(--ink-2); }
-.switch-lines .switch-nl { display: block; margin-top: 2px; font-size: 0.9rem; color: var(--muted); }
 .reset-keep { min-height: 64px; }
 .set-remind-now { display: flex; align-items: center; gap: 8px; }
 
@@ -4513,16 +4508,6 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 }
 /* The topic page: "Start again" for its next lesson, beside the pocket card. */
 .topic-tools .bay-restart { flex: 1 1 140px; margin: 0; grid-column: auto; }
-/* Settings → Help language, offline: a calm line above the list, the old language stays. */
-.lang-not-here {
-  display: flex; align-items: flex-start; gap: 10px; margin: 0 0 12px; padding: 12px 14px;
-  background: var(--card); border: 2px solid var(--edge); border-inline-start: 6px solid var(--yellow); border-radius: 12px; color: var(--ink);
-  scroll-margin-top: 88px;
-}
-.lang-not-here > .icon, .lang-not-here > svg { flex: none; margin-top: 2px; color: var(--ink-2); }
-.lang-not-here-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
-.lang-not-here-nl { font-size: 0.85rem; color: var(--muted); }
-.lang-not-here .bi-en { font-size: max(17px, 1.05rem); font-weight: 600; line-height: 1.35; }
 
 /* ---- G4 r4b ---- */
 /* The milestone's tier stamp ("3 OP RIJ"): a small line in the help language under the Dutch. */
@@ -5722,17 +5707,6 @@ a.rh-card:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; 
   :root[data-calm] :is(.say-aloud, .say-aloud *) { animation: none !important; transition: none !important; }
 }
 :root[data-calm] .topbar .stat { display: none; }
-/* The example on its settings page: a piece of the home as it is now; it follows the choice at once. */
-.calm-preview {
-  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 96px;
-  margin: 4px 0 14px; padding: 10px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
-}
-.calm-preview-stats { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink); }
-.calm-preview-stats .icon { color: var(--ink-3); }
-:root[data-calm] .calm-preview-stats { visibility: hidden; }
-.calm-preview-figure { display: block; animation: calm-bob 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
-@keyframes calm-bob { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(-4deg); } }
-@media (prefers-reduced-motion: reduce) { .calm-preview-figure { animation: none; } }
 /* With the count gone, the top bar folds away (its heading stays for screen readers). */
 :root[data-calm] .topbar:not(:has(.sound-off-mark, .bram-greet)) { padding-block: env(safe-area-inset-top) 0; min-height: 0; }
 /* Continue after its first use: the arrow alone, in the middle of the bar (src/lib/goKnown.ts). */

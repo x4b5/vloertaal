@@ -259,9 +259,11 @@ export function wordAfterMeaningMs(factor = wordTimeFactor()): number {
   return Math.round(WORD_AFTER_MEANING_MS * factor);
 }
 
-export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, ask = false }: Props<'intro'> & {
+export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, demo = false, ask = false, reading = false }: Props<'intro'> & {
   /** The Dutch word waits for the learner's tap on "Luister", the footer button (LessonPlayer). */
   ask?: boolean;
+  /** The word is there to be read first; its voice waits (LessonPlayer, src/lib/wordTime.ts readMs). */
+  reading?: boolean;
   /** The example in Settings ("Tijd per woord", src/components/WordTimeSetting.tsx): no "tap to hear"
    *  hint, and it does not count as one of the hint's first times. */
   demo?: boolean;
@@ -363,7 +365,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
         <div className={`intro-nl ${wordSize(word.nl)} ${nlShown ? 'is-in' : 'is-waiting'}`} aria-hidden={nlShown ? undefined : true}>
           <span lang="nl">{klank ? <KlankWord nl={word.nl} klank={klank} /> : breakable(word.nl)}</span>
           {/* One speaker: normal speed, then slowly on the next tap (SpeakButton). */}
-          <span className="intro-sounds" onClickCapture={() => { setStill(false); setPlay((n) => n + 1); }}>
+          <span className="intro-sounds" inert={reading} onClickCapture={() => { setStill(false); setPlay((n) => n + 1); }}>
             <SpeakButton text={word.nl} help={lang} />
           </span>
         </div>
@@ -373,7 +375,7 @@ export function IntroCard({ ex, lang, onAnswer, soundOff = false, onSayDone, dem
       {!dutchUi(lang) && (
         <div className={`intro-say${myTurn ? ' is-mine' : ''}`}>
           <Character who="bram" className="intro-bram" mood={myTurn ? 'yourTurn' : 'tells'} talking={bramTalks && !myTurn} size={104} />
-          {nlShown
+          {nlShown && !reading
             ? <IntroSayLine text={word.nl} soundOff={soundOff} card={card} lang={lang} onSayDone={onSayDone} onStart={sayWord} onTurn={setMyTurn} />
             : <SayAloudLine shown={null} pulse={0} lang={lang} />}
         </div>

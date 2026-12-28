@@ -73,6 +73,8 @@ test('a new word in steps: the picture and its meaning, "Luister", then the word
   await expect(word).toHaveClass(/is-waiting/);
   await tapUntilChanged(page, go);
   await expect(word).toHaveClass(/is-in/);
+  // The word is there to be read first: "Luister" fills up, and full, the voice says it.
+  await expect(page.locator('.player .intro-sounds')).not.toHaveAttribute('inert', { timeout: 5000 });
   await expect(page.locator('.player .say-aloud.is-waiting')).toHaveCount(0);
   // The same button is Continue once the word is said again.
   await expect(go).not.toHaveAttribute('aria-disabled', 'true', { timeout: 20_000 });

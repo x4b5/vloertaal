@@ -16,6 +16,7 @@ import { playing, pointsFor } from '../lib/play';
 import { getSpeakSpeed, resetSpeakSpeed } from '../lib/speakSpeed';
 import { GO_DELAY_MS, goClass, goHeld, goHoldId, goHoldMaxMs, goOpenedKey, shouldHoldGo, startGoHold, type GoHold } from '../lib/goHold';
 import { GoFill } from './GoFill';
+import { readMs } from '../lib/wordTime';
 import { realPaceReplay } from '../lib/tempo';
 import { unitOfLesson } from '../content/courses';
 import { prepareLessonSound } from '../lib/lessonClips';
@@ -1102,7 +1103,16 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // says "Luister"; a tap brings the Dutch word and its voice, and the same button is Continue again.
   const [wordKey, setWordKey] = useState('');
   const asks = ex.kind === 'intro' && sayId !== undefined && shouldHoldGo(sayId) && wordKey !== key;
-  const holdId = asks ? undefined : sayId;
+  // Then the word is there to be read, while the button fills; full, the word is said (Xavier, the same day).
+  const [readKey, setReadKey] = useState('');
+  const toSay = ex.kind === 'intro' && !soundOff && !surelySilent(ex.word.nl) ? ex.word.nl : '';
+  const reading = wordKey === key && readKey !== key && toSay !== '';
+  useEffect(() => {
+    if (!reading) return undefined;
+    const t = setTimeout(() => setReadKey(key), readMs(toSay));
+    return () => clearTimeout(t);
+  }, [reading, key, toSay]);
+  const holdId = asks || reading ? undefined : sayId;
   const [goOpened, setGoOpened] = useState('');
   const [sayTick, setSayTick] = useState(0);
   const goHold = useRef<GoHold | null>(null);
@@ -1133,6 +1143,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
       return;
     }
     if (performance.now() - footChanged.current < 300) return;
+    if (reading) return;
     if (asks) { footChanged.current = performance.now(); setWordKey(key); return; }
     if (turnPage(1)) return;
     if (checked || autoContinue) { if (!knowsGo) { markGoKnown(); setKnowsGo(true); } }
@@ -1145,7 +1156,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   let body: React.ReactNode;
   switch (ex.kind) {
     // "Zeg het hardop" under a new word's card asks to say it softly without sound (src/lib/sayAloud.ts).
-    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} ask={asks} />; break;
+    case 'intro': body = <IntroCard key={key} ex={ex} {...props} soundOff={soundOff} onSayDone={onSayDone} ask={asks} reading={reading} />; break;
     case 'meaning': body = <MeaningExercise key={key} ex={ex} {...props} />; break;
     case 'dutch': body = <DutchExercise key={key} ex={ex} {...props} />; break;
     case 'listen': body = <ListenExercise key={key} ex={ex} {...props} />; break;
@@ -1331,7 +1342,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const showGo = !resting && !speakRating && Boolean(checked || answer || typing);
   /** The footer button is Continue (not Check): after the answer, or on a step that only goes on. */
   /** On a new word: it says "Luister" and brings the word (without sound it is Continue's own button). */
-  const saysListen = asks && !soundOff && ex.kind === 'intro' && !surelySilent(ex.word.nl);
+  const saysListen = (asks && toSay !== '') || reading;
   const goIsContinue = ((checked && swapped) || autoContinue) && !saysListen;
   // A plain right answer where the screen already shows the Dutch and its meaning (the word in
   // the bubble or the prompt, the meaning in the green option): no label that says it all again
@@ -1589,10 +1600,10 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             {showGo && <button
               key={key}
               type="button"
-              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goClass(holdId, key, goOpened)}`}
+              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${reading ? 'btn-filling' : goClass(holdId, key, goOpened)}`}
               dir={rtl ? 'rtl' : undefined}
               disabled={!answer}
-              aria-disabled={held || undefined}
+              aria-disabled={held || reading || undefined}
               onClick={footTap}
               ref={goRef}
               aria-label={goIsContinue && knowsGo ? said(ui('continue', lang)) : undefined}
@@ -1603,6 +1614,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(saysListen ? 'tagListen' : goIsContinue ? 'continue' : 'check', lang)} />}
               <ButtonBlock icon={saysListen ? 'listen' : goIsContinue ? 'next' : 'check'} />
               {/* Held: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
+              {reading && <GoFill ms={readMs(toSay)} />}
               {held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
           </div>}

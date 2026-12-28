@@ -7,3 +7,33 @@
 .theme-swatch-haven { background: linear-gradient(135deg, #d0e9e8 50%, #0f4c55 50% 72%, #ffd54f 72%); }
 .theme-swatch-werkjas { background: linear-gradient(135deg, #d9e4f3 50%, #1b3354 50% 72%, #ff9f4a 72%); }
 .theme-swatch-dark { background: linear-gradient(135deg, #1b1916 50%, #2f2a25 50% 72%, #ffc414 72%); }
+
+/* More that only Settings shows; here because the start file has no room. */
+/* "Naar Werkregels?" (Settings, page 'switch'): what changes, one line each with its icon. */
+.switch-lines { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.switch-lines li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 12px; align-items: start; font-size: 1.05rem; line-height: 1.4; }
+.switch-lines li > .icon { margin-top: 2px; color: var(--ink-2); }
+.switch-lines .switch-nl { display: block; margin-top: 2px; font-size: 0.9rem; color: var(--muted); }
+
+/* Settings → Help language, offline: a calm line above the list, the old language stays. */
+.lang-not-here {
+  display: flex; align-items: flex-start; gap: 10px; margin: 0 0 12px; padding: 12px 14px;
+  background: var(--card); border: 2px solid var(--edge); border-inline-start: 6px solid var(--yellow); border-radius: 12px; color: var(--ink);
+  scroll-margin-top: 88px;
+}
+.lang-not-here > .icon, .lang-not-here > svg { flex: none; margin-top: 2px; color: var(--ink-2); }
+.lang-not-here-text { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.lang-not-here-nl { font-size: 0.85rem; color: var(--muted); }
+.lang-not-here .bi-en { font-size: max(17px, 1.05rem); font-weight: 600; line-height: 1.35; }
+
+/* The example on its settings page: a piece of the home as it is now; it follows the choice at once. */
+.calm-preview {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 96px;
+  margin: 4px 0 14px; padding: 10px 16px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.calm-preview-stats { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--ink); }
+.calm-preview-stats .icon { color: var(--ink-3); }
+:root[data-calm] .calm-preview-stats { visibility: hidden; }
+.calm-preview-figure { display: block; animation: calm-bob 1.8s ease-in-out infinite; transform-origin: 50% 90%; }
+@keyframes calm-bob { 0%, 100% { transform: translateY(0) rotate(0); } 50% { transform: translateY(-6px) rotate(-4deg); } }
+@media (prefers-reduced-motion: reduce) { .calm-preview-figure { animation: none; } }
