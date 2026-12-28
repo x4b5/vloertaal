@@ -200,10 +200,10 @@ export default {
       <Ground cx={92} cy={112} rx={24} ry={3.4} />
       <rect x={74} y={100} width={36} height={12} rx="1.4" fill={PAL.wood} />
       <rect x={74} y={107} width={36} height={5} rx="1.4" fill={PAL.woodShade} />
-      <path d="M97.4 88.4H104.6" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
-      <path d="M101 89V101" stroke={PAL.steelDark} strokeWidth="3" />
-      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" reach={[{ side: 'r', pose: 'grip', x: 70, y: 88, rotate: -10, scale: 0.52, elbow: [70, 109], move: { kind: 'turn', turn: -34 }, keep: true, hold: (
-        <g transform="translate(68.6 80.2) rotate(-6)">
+      <path d="M97.4 95.4H104.6" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
+      <path d="M101 96V101" stroke={PAL.steelDark} strokeWidth="3" />
+      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" reach={[{ side: 'r', pose: 'hold', x: 60, y: 90, rotate: 78, scale: 0.52, elbow: [47, 106], move: { kind: 'turn', turn: -34 }, keep: true, hold: (
+        <g transform="translate(66.6 87.2) rotate(-6)">
           <path d="M-8 0H30" stroke={PAL.wood} strokeWidth="6" strokeLinecap="round" />
           <path d="M-8 1.8H30" stroke={PAL.woodShade} strokeWidth="2" strokeLinecap="round" />
           <g transform="rotate(6 34 0)">
