@@ -177,7 +177,7 @@ const FILM = [
   'w.hendel', 'w.lopendeband', 'w.stilstaan', 'w.productie', 'w.pompwagen', 'w.kraan', 'w.takel',
   'w.kettingzaag', 'w.heggenschaar', 'w.bosmaaier', 'w.maaien', 'w.onkruidbrander', 'w.koppeling', 'w.hangslot',
   // Round 8 (28 December 2026): every picture judged one by one; where a film shows the word better, it got one
-  'w.weigeren', 'w.wegwijzen', 'w.bedanken', 'w.uitleggen', 'w.lichtwerk', 'w.signaalgever', 'w.latenzien', 'w.boertje', 'w.help', 'w.brand', 'w.ongeluk', 'w.beginnen', 'w.beton', 'w.luchten', 'w.spoelen', 'w.fooi', 'w.appen', 'w.betalen',
+  'w.weigeren', 'w.wegwijzen', 'w.bedanken', 'w.uitleggen', 'w.lichtwerk', 'w.signaalgever', 'w.latenzien', 'w.boertje', 'w.ademhalen', 'w.help', 'w.brand', 'w.ongeluk', 'w.beginnen', 'w.beton', 'w.luchten', 'w.spoelen', 'w.fooi', 'w.appen', 'w.betalen',
   'w.verjaardag', 'w.stoplicht', 'w.datum', 'w.prullenbak', 'w.bel', 'w.pincode', 'w.uur', 'w.kwartier', 'w.halfuur', 'w.mouwen',
   'w.aandebel', 'w.bloeden', 'w.minuut', 'w.slapen', 'w.sparen', 'w.sorteren', 'w.lezen', 'w.vonk', 'w.stekker', 'w.olie',
   'w.rug', 'w.zwaarwerk', 'w.voordoen', 'w.tellen', 'w.dichtplakken', 'w.meten', 'w.duizelig', 'w.vaatwasser', 'w.toiletpapier', 'w.bijvullen',
