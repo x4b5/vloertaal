@@ -12,7 +12,7 @@ export default {
   'w.opscheppen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={94} cy={108} rx={20} ry={3} />
-      {zandberg()}
+      <g transform="translate(-7.5 -106) scale(1.25 2)">{zandberg()}</g>
       <Film ms={3200} draw={(t) => {
         // Back, down into the heap, and up with the sand: the shovel turns about her far hand, her hands go along
         const { hoek, x, y } = pose(t, [0, { hoek: 0, x: -7, y: 0 }], [0.15, { hoek: 5, x: -7, y: 1 }], [0.42, { hoek: 14, x: 5, y: 5 }], [0.55, { hoek: 14, x: 5, y: 5 }], [0.88, { hoek: -3, x: 0, y: -1 }], [1, { hoek: 0, x: 0, y: 0 }]);
