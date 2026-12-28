@@ -19,7 +19,7 @@ export const UPDATES: Update[] = [
   {
     date: '2026-12-28',
     items: [
-      'Een nieuw woord komt nu in rustige stappen. Eerst zie je het plaatje met de betekenis in je eigen taal. Tik op "Luister" als je klaar bent: dan komt het Nederlandse woord met de stem.',
+      'Een nieuw woord komt nu in rustige stappen. Eerst zie je het plaatje met de betekenis in je eigen taal. Tik op "Luister" als je klaar bent: dan zie je het Nederlandse woord en kun je het eerst zelf lezen. De knop loopt intussen vol, en als hij vol is hoor je de stem.',
       'Beweegt de tekening bij een nieuw woord? Tik op het ronde pijltje naast de tekening en je ziet de beweging nog een keer, zonder geluid.',
     ],
   },

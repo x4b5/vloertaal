@@ -5,6 +5,7 @@ import { LessonPlayer } from '../src/components/LessonPlayer';
 import { findLesson } from '../src/content/curriculum';
 import { ensureLanguage, getHelpLanguage } from '../src/i18n';
 import { forgetGoHolds, GO_DELAY_MS, startGoHold } from '../src/lib/goHold';
+import { readMs } from '../src/lib/wordTime';
 import { loadPictures } from '../src/pictures';
 
 /*
@@ -26,6 +27,13 @@ describe('a new word in steps', () => {
     expect(html).toContain('kask');
     expect(html).toMatch(/class="intro-nl [^"]*is-waiting" aria-hidden="true"/);
     expect(html).not.toContain('pic-wait');
+  });
+
+  it('gives time to read first: 0.8 s, longer for a longer word and with "Tijd per woord"', () => {
+    expect(readMs('de helm', 1)).toBe(800);
+    expect(readMs('de veiligheidsschoenen', 1)).toBeGreaterThan(1300);
+    expect(readMs('Waar kan ik mijn veiligheidsschoenen vinden?', 1)).toBe(2000);
+    expect(readMs('de helm', 2)).toBe(1600);
   });
 
   it('is not asked on a word seen before, nor in the Dutch-only track', () => {

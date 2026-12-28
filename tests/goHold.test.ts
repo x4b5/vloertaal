@@ -198,7 +198,7 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     expect(src).toContain('goHeld(holdId, key, goOpened)');
     expect(src).toContain('goClass(holdId, key, goOpened)');
     expect(src).toContain('disabled={!answer}');
-    expect(src).toContain('aria-disabled={held || undefined}');
+    expect(src).toContain('aria-disabled={held || reading || undefined}');
     // A tap while held never goes on: it returns before next() and check().
     expect(src).toMatch(/if \(held\) \{[^}]*tip-speak-hand[^}]*return;\s*\}/);
     // While held: all grey until this card's "Zeg het hardop" is done, then filling in GO_DELAY_MS.
