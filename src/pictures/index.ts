@@ -122,6 +122,8 @@ export function WordPicture({ id, emoji, size = 96, className }: {
   return createElement(
     'svg',
     {
+      // Another picture is another drawing: nothing of the last one stays (light, pencil: ./potlood.ts)
+      key,
       // Fine detail (class pic-fine: knuckle creases, nails ...) is hidden at icon size (styles.css).
       className: `word-pic${size <= 64 ? ' word-pic-small' : ''}${licht ? ' word-pic-licht' : ''} ${className ?? ''}`,
       viewBox: '0 0 120 120',
@@ -130,7 +132,7 @@ export function WordPicture({ id, emoji, size = 96, className }: {
       'aria-hidden': true,
       focusable: 'false',
     },
-    licht ? createElement('g', { key, ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
+    licht ? createElement('g', { ref: (g: SVGGElement | null) => lightDrawing(g, slab), transform: slab && turned(slab) }, createElement(draw)) : createElement(draw),
   );
 }
 
