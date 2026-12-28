@@ -201,8 +201,8 @@ export default {
           <g transform={zet(x, y, h, [40, 80])}>
             <g transform="translate(-4 24.6) scale(.62)">{schaaf()}</g>
             {duw > 0.02 && y > -0.5 && <><path d={pad} fill="none" stroke="#a8763f" strokeWidth="4.6" /><path d={pad} fill="none" stroke="#f2d8ab" strokeWidth="3.5" /></>}
-            <Vat vrij v="mes" op={[51, 58]} as={-72} s={0.76} arm={[-50, -42]} wie={BRAM} />
-            <Vat vrij v="zaag" op={[13.5, 60]} as={68} s={0.8} arm={[-60, -26]} wie={BRAM} />
+            <g transform="translate(102 0) scale(-1 1)"><Vat v="boven" op={[51, 58]} as={-72} s={0.76} arm={[-50, -42]} wie={BRAM} /></g>
+            <g transform="translate(27 0) scale(-1 1)"><Vat v="zaag" op={[13.5, 60]} as={68} s={0.8} arm={[-60, -26]} wie={BRAM} /></g>
           </g>
         </g>
       );
