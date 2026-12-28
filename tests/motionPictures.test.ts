@@ -173,6 +173,7 @@ const FILM = [
   'w.schroefmachine', 'w.slagmoersleutel', 'w.tiewrap', 'w.afsluiter',
   'w.krik', 'w.bandenwisselaar', 'w.aftapplug', 'w.oliepeilstok', 'w.smeerpistool', 'w.oliekannetje', 'w.pers', 'w.sealmachine', 'w.balenpers', 'w.tapepistool',
   'w.hendel', 'w.lopendeband', 'w.stilstaan', 'w.productie', 'w.pompwagen', 'w.kraan', 'w.takel',
+  'w.kettingzaag', 'w.heggenschaar', 'w.bosmaaier', 'w.maaien', 'w.onkruidbrander', 'w.koppeling', 'w.hangslot',
 ];
 const FILM_NIEUW = [
   'w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken',

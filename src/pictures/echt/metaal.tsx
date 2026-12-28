@@ -79,21 +79,13 @@ function moer(p: Teken, x: number, w: number, cy: number, s: number): void {
   f(-s, -s * 0.5, '#fff0b8', '#e3b448'); f(-s * 0.5, s * 0.5, '#e8bd55', '#bb8a29'); f(s * 0.5, s, '#a87a20', '#65470d');
   p.l(`M${x + k} ${cy - s * 0.5}H${x + w - k}`, '#fff3c9', 3, { o: 0.8 }).l(`M${x + k} ${cy + s * 0.5}H${x + w - k}`, '#5a3f0b', 3, { o: 0.7 });
 }
-const pijpLinks = teken('koppeling-links', (p) => pijp(p, 44, 150, 176, 288, true));
-const pijpRechts = teken('koppeling-rechts', (p) => pijp(p, 330, 444, 176, 288));
-const koppelstuk = teken('koppeling-stuk', (p) => {
+export const pijpLinks = teken('koppeling-links', (p) => pijp(p, 44, 150, 176, 288, true));
+export const pijpRechts = teken('koppeling-rechts', (p) => pijp(p, 330, 444, 176, 288));
+export const koppelstuk = teken('koppeling-stuk', (p) => {
   for (let i = 0; i < 6; i++) p.p(blok(188 + i * 7, 158, 6, 148, 2), ligt(p, 158, 306, MESSING)).p(blok(256 + i * 7, 158, 6, 148, 2), ligt(p, 158, 306, MESSING));
-  moer(p, 206, 72, 232, 92); moer(p, 104, 88, 232, 106); moer(p, 292, 88, 232, 106);
+  moer(p, 206, 72, 232, 92);
 });
-const grondKoppeling = teken('koppeling-grond', (p) => p.grond(242, 372, 200, 22, 0.42));
-export const koppeling = () => (
-  <g>
-    {grondKoppeling()}
-    <Move kind="from" dx={-16} once>{pijpLinks()}</Move>
-    <Move kind="from" dx={16}>{pijpRechts()}</Move>
-    {koppelstuk()}
-  </g>
-);
+export const grondKoppeling = teken('koppeling-grond', (p) => p.grond(242, 372, 200, 22, 0.42));
 
 export const kraanlijf = teken('afsluiter-lijf', (p) => {
   p.grond(242, 424, 190, 20, 0.42);

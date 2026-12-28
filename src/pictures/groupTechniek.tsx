@@ -12,10 +12,8 @@ import multimeter from './techniek/multimeter';
 import spanningzoeker from './techniek/spanningzoeker';
 import meterkast from './techniek/meterkast';
 import zekering from './techniek/zekering';
-import hangslot from './techniek/hangslot';
 import aardedraad from './techniek/aardedraad';
 import buis from './techniek/buis';
-import koppeling from './techniek/koppeling';
 import teflontape from './techniek/teflontape';
 import vijl from './techniek/vijl';
 import braam from './techniek/braam';
@@ -29,10 +27,8 @@ export default {
   ...spanningzoeker,
   ...meterkast,
   ...zekering,
-  ...hangslot,
   ...aardedraad,
   ...buis,
-  ...koppeling,
   ...teflontape,
   ...vijl,
   ...braam,
