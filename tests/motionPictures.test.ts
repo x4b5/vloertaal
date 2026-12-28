@@ -61,7 +61,7 @@ const MOTION_FUNCTION = [
   'w.hefbrug', 'w.krik', 'w.ruitenwisser', 'w.tillift', 'w.aftapplug', 'w.koplamp', 'w.opvangbak', 'w.stoelhoes',
   'w.popnageltang', 'w.hijshaak', 'w.goedkeursticker', 'w.testbank', 'w.ventilator', 'w.thermometer', 'w.vangplaat', 'w.ontsmettingsmat',
   'w.weegschaal', 'w.sensor', 'w.krimpfolie', 'w.afbreekmes', 'w.steeksleutel', 'w.poetsdoek', 'w.lekbak', 'w.monster', 'w.loep',
-  'w.heftruck', 'w.scanner', 'w.kraan', 'w.lopendeband', 'w.dweil', 'w.steekwagen', 'w.folie', 'w.pompwagen',
+  'w.heftruck', 'w.scanner', 'w.kraan', 'w.lopendeband', 'w.dweil', 'w.folie', 'w.pompwagen',
   // The owner's "look at zagen" (22 November 2026): the saw pulls back and pushes once, the sawdust comes.
   'w.zagen',
 ];
@@ -71,7 +71,7 @@ const MOTION_FUNCTION = [
  */
 const MOTION_ROUND4 = [
   'w.zoeken', 'w.bewaren', 'w.hamer', 'w.afkeuren', 'w.wassen', 'w.prullenbak', 'w.verzamelen', 'w.lossen', 'w.tanken', 'w.opladen', 'w.parkeren', 'w.retour', 'w.typen', 'w.opslaan', 'w.ophangen', 'w.tempo', 'w.vakkenvullen', 'w.pakken', 'w.kruishout', 'w.aftekenen', 'w.mal', 'w.tiewrap',
-  'w.betalen', 'w.pinnen', 'w.kijken', 'w.licht', 'w.snijden', 'w.bezorgen', 'w.inladen', 'w.aanbellen', 'w.rijden', 'w.handje', 'w.aandebel', 'w.motorkap', 'w.lamp', 'w.morsen', 'w.samen', 'w.penseel', 'w.achterlamp', 'w.waarschuwingslampje', 'w.signaallamp', 'w.rolcontainer',
+  'w.betalen', 'w.pinnen', 'w.kijken', 'w.licht', 'w.snijden', 'w.bezorgen', 'w.inladen', 'w.aanbellen', 'w.rijden', 'w.handje', 'w.aandebel', 'w.motorkap', 'w.lamp', 'w.morsen', 'w.samen', 'w.penseel', 'w.achterlamp', 'w.waarschuwingslampje', 'w.signaallamp',
   'w.drinken', 'w.repareren', 'w.stemmen', 'w.klikken', 'w.proefrit', 'w.korting', 'w.bestellen', 'w.stelen', 'w.schreeuwen', 'w.geldterug', 'w.storen', 'w.aanwijzen', 'w.slijpen', 'w.nijptang', 'w.slagmoersleutel', 'w.afscherming', 'w.accuboor', 'w.boormachine', 'w.vonk', 'w.bel', 'w.aankleden',
   'w.bewegen', 'w.sparen', 'w.oogsten', 'w.zetten', 'w.leggen', 'w.brengen', 'w.geven', 'w.loslaten', 'w.aanzetten', 'w.opendoen',
   'w.dichtdoen', 'w.drukken', 'w.draaien', 'w.stoppen', 'w.duwen', 'w.trekken', 'w.vullen', 'w.leegmaken', 'w.schoonmaken', 'w.bijvullen',
@@ -106,7 +106,7 @@ const MOTION_ROUND4 = [
   'w.thermoskan', 'w.schuim', 'w.gemeente', 'w.oproepkracht', 'w.vervuild', 'w.regenpak', 'w.asbest', 'w.spuitbus', 'w.controlepunt', 'w.sluipwesp', 'w.kerntemperatuur',
   // Second units of Schoonmaak, Horeca, Zorg and Winkel, and the uitzendbureau (23 November 2026).
   'w.aflopen', 'w.doorwerken', 'w.inhouding', 'w.vervoer', 'w.navragen', 'w.schillen', 'w.hakken', 'w.raspen', 'w.gaar', 'w.spoelkeuken',
-  'w.voorspoelen', 'w.afdekken', 'w.bon', 'w.warmhoudlamp', 'w.apartbetalen', 'w.ontstopper', 'w.sprayflacon', 'w.schrobzuigmachine', 'w.opmaken', 'w.doseren',
+  'w.voorspoelen', 'w.afdekken', 'w.bon', 'w.warmhoudlamp', 'w.apartbetalen', 'w.ontstopper', 'w.sprayflacon', 'w.opmaken', 'w.doseren',
   'w.terugbrengen', 'w.statiegeld', 'w.kassalade', 'w.afschrijven', 'w.sluitingstijd', 'w.rolluik', 'w.facen', 'w.afprijzen', 'w.uitpakken',
   'w.tassencontrole', 'w.douchestoel', 'w.tandenpoetsen', 'w.kammen', 'w.scheren', 'w.rapporteren', 'w.plassen', 'w.glijlaken', 'w.thuiszorg', 'w.alarmknop',
   'w.stalift', 'w.werkhoogte', 'w.bedhek',
@@ -200,7 +200,6 @@ const FILM = [
   'w.batch', 'w.controleren', 'w.samenwerking', 'w.kruisschroevendraaier', 'w.platteschroevendraaier', 'w.wielbout', 'w.rem', 'w.rechtlijn', 'w.ruitenwisser', 'w.ontluchten',
   'w.aanzetstaal', 'w.uitbenen', 'w.bloedprikken', 'w.verband', 'w.vervangen', 'w.demonteren', 'w.gieter', 'w.onderhoudsmonteur', 'w.reparatie', 'w.blussen',
   'w.folie', 'w.spanband', 'w.profielmeter', 'w.vijl', 'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',
-  'w.steekwagen',
 ];
 const FILM_NIEUW = [
   'w.klimmen',

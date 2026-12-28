@@ -6,13 +6,13 @@ import { blok, teken } from './teken';
 const los = (i: number, n: number) => ((((Math.sin(i * 12.9898 + 4.1) * 43758.5453) % 1) + 1) % 1) * n;
 
 /** A graze on a forearm: broken skin, dark in the middle, the red round it, a drop that ran down. Middle at (200, 266). */
+/* A wound you recognise, not a raw one: a red patch with a few scratches, no open flesh and no blood running
+   (28 December 2026, the owner wants no heavy wounds). */
 export const schaafwond = teken('plaats-wond', (p) => {
-  p.gloed(200, 266, 96, 46, '#d6402e', 0.55);
-  p.p('M146 268C150 250 168 248 182 242C202 236 222 242 240 250C256 256 262 268 250 276C240 288 218 288 200 290C178 294 150 286 146 268Z', p.rad(198, 266, 70, 36, [0, '#8f120a'], [0.6, '#b8281a'], [1, '#d65a48']));
-  p.p('M166 268C172 256 194 254 212 258C228 260 236 266 226 272C212 280 188 280 174 276Z', '#5e0905');
-  for (let i = 0; i < 22; i++) { const x = 156 + los(i, 88); const y = 250 + los(i + 9, 32); p.l(`M${x} ${y}l${10 + los(i + 3, 16)} ${los(i, 5) - 2}`, ['#6d0c06', '#e88474', '#8f120a'][i % 3], 1.6 + los(i, 1.6), { o: 0.75 }); }
-  p.l('M176 256C190 250 208 250 222 254', '#ffd3ca', 3, { o: 0.7 });
-  p.p('M212 284C214 296 208 306 211 318C214 328 220 334 218 342C214 348 206 344 206 336C206 324 202 312 206 300C208 294 208 290 206 286Z', p.lin(204, 0, 220, 0, [0, '#cf2f1f'], [1, '#7d0f09'])).e(212, 334, 1.8, 4, '#ffc4ba');
+  p.gloed(200, 266, 84, 40, '#d6402e', 0.4);
+  p.p('M158 268C161 254 174 252 185 248C200 244 216 248 230 254C242 259 246 268 238 274C230 283 214 283 200 285C183 288 161 282 158 268Z', p.rad(198, 266, 56, 28, [0, '#c8392b'], [0.6, '#d85a48'], [1, '#e88474']));
+  for (let i = 0; i < 16; i++) { const x = 166 + los(i, 66); const y = 254 + los(i + 9, 24); p.l(`M${x} ${y}l${8 + los(i + 3, 12)} ${los(i, 4) - 2}`, ['#a82015', '#f2a093', '#b8281a'][i % 3], 1.5 + los(i, 1.2), { o: 0.7 }); }
+  p.l('M180 258C192 253 206 253 218 256', '#ffd3ca', 2.6, { o: 0.7 });
 });
 
 /** A red and white barrier plank on two feet, seen at an angle: nobody goes on here. */
