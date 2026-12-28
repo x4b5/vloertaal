@@ -427,7 +427,7 @@ export default {
       <g transform="translate(-13 -25) scale(1.22)">
         <Bust who="jada" x={95} y={124} scale={0.44} expr="thinking" flip />
         {/* His open hand explains, the arm from the shoulder (6 December 2026) */}
-        <Bust who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
+        <Reikt ms={3600} momenten={[[0, {}], [0.16, { zwenk: -16 }], [0.32, { zwenk: 5 }], [0.48, { zwenk: -14 }], [0.64, { zwenk: 4 }], [0.8, {}]]} who="henk" x={34} y={124} scale={0.56} expr="pleased" talk reach={[{ side: 'r', x: 65, y: 107, rotate: 6, scale: 0.42, elbow: [61, 126] }]} />
       </g>
       <g transform="translate(6 3) scale(0.9)">
         <Bubble x={40} y={6} w={72} h={40} naar={[39, 91.7, 52.6]} zak={20.5}>

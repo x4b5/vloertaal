@@ -17,6 +17,7 @@ import { Betonmixer } from './echt/voertuigen';
 import { steiger } from './echt/magazijn';
 import { Film } from './film';
 import { recht } from './gang';
+import { Reikt } from './reikt';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -169,7 +170,7 @@ export default {
   'w.weigeren': () => (
     <g>
       {/* Her hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Reikt ms={3200} momenten={[[0, { x: 78, y: 110, rotate: -34, elbow: [82, 126] }], [0.3, {}], [0.44, { zwenk: -13 }], [0.58, { zwenk: 9 }], [0.72, { zwenk: -11 }], [0.86, {}]]} who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112] }]} />
       {/* The danger she refuses */}
       <Waarschuwing x={96} y={27} s={0.36} />
     </g>
