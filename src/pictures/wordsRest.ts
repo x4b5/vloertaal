@@ -1,4 +1,5 @@
 import './toestel';
+import './potlood';
 import type { JSX } from 'react';
 import group3 from './group3';
 import group4 from './group4';

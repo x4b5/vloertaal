@@ -1189,3 +1189,20 @@ The owner: "leg de lat nog iets hoger". A picture is good when all of this holds
 - A sleeve runs on to the edge of the picture. It never stops in mid-air.
 - `stang` and `rug` lie on something. Whoever holds something uses `grip`.
 - A lone arm at a door or on a ladder becomes a whole person.
+
+## Getekend (28 December 2026)
+
+The owner: pictures should feel a little as if somebody drew them by hand; "te glad, te computer" is what bothers him. The
+style he chose ("Beter!"): a loose line and very light pencil, on top of the light of "Echt licht". `src/pictures/potlood.ts`
+does it for every word picture by itself, so **a drawing needs nothing for it**:
+
+- **Soft strokes go round the form**: across the long way of a shape, light on the left and dark on the right. Wide, faint
+  and over each other: shading, never stripes. Skin gets a quarter of it, white things about half.
+- **A loose line round the whole drawing**, a little uneven, here and there with a second try of the pencil. It lies behind
+  the drawing, so there is never a line through an eye or between two parts.
+- **Not on** the safety signs, on icons (64 px and smaller), on shadows on the ground, or on see-through things (steam, glass,
+  glow: opacity 0.85 or less). No line round dashed lines and round shapes with a `clipPath` or `mask`.
+- **In a film** the line and the strokes go along with their shape; `Move` groups are copied for the line, with their class.
+- No live SVG filter: it took a film from 211 to 95 frames. The shapes are measured by `omtrek.ts` for the same reason.
+
+Do not draw pencil strokes, grain or an outline in a picture itself: it would get them twice.

@@ -3,6 +3,10 @@ import { klap, pose, recht, slag, zacht } from './gang';
 import { r1 } from './kit';
 import { lightNew } from './licht';
 
+/** What goes along with a film's next moment: the pencil line of ./potlood.ts. */
+let bij: ((g: SVGGElement) => void) | undefined;
+export const zetBij = (fn: typeof bij): void => { bij = fn; };
+
 /**
  * A picture that is drawn anew for every moment (Xavier, 27 December 2026: "Ik wil echte animaties", not a
  * drawing that shifts): `draw(t)` gives the drawing at `t`, 0 the start, 1 the end. Legs walk, wheels turn, an
@@ -28,7 +32,7 @@ export function Film({ ms = 3000, draw }: { ms?: number; draw: (t: number) => JS
     return () => cancelAnimationFrame(frame);
   }, []);
   // A part that is drawn in another order (an arm that goes up behind the body) is a new shape: it gets its light
-  useLayoutEffect(() => { if (g.current && t < 1) lightNew(g.current); }, [t]);
+  useLayoutEffect(() => { if (!g.current) return; if (t < 1) lightNew(g.current); bij?.(g.current); }, [t]);
   return <g ref={g} className="mv-film" style={{ '--mv-ms': `${ms}ms` } as CSSProperties}>{draw(t)}</g>;
 }
 
