@@ -11,7 +11,7 @@ export default {
       {/* The quarrel is under the sand: they shake hands on it */}
       {zandhoop()}
       {zandschep()}
-      <ShakeHands left="amina" right="henk" />
+      <ShakeHands left="amina" right="henk" once />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

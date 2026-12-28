@@ -38,7 +38,7 @@ export default {
           <NameCard x={76} y={16.6} who="bram" />
         </Bubble>
       </g>
-      <ShakeHands left="amina" right="bram" />
+      <ShakeHands left="amina" right="bram" once />
     </g>
   ),
 } as Record<string, () => JSX.Element>;
