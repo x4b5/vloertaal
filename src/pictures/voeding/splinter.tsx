@@ -1,5 +1,6 @@
 import { vingerSplinter, pincet } from '../echt/huisspul';
 import type { JSX } from 'react';
+import { Langs } from '../film';
 
 export default {
   // "de splinter": the splinter — a fingertip seen from the pad side, a thin dark sliver of wood stuck in it
@@ -8,7 +9,7 @@ export default {
   'w.splinter': () => (
     <g>
       {vingerSplinter()}
-      {pincet()}
+      <Langs ms={2600} at={[110, 6]} weg={[[0, 12, -14, 10], [0.12, 12, -14, 10], [0.6, 3, -3, 3]]}>{pincet()}</Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

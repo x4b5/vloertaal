@@ -94,11 +94,14 @@ export const noodknopVriezer = teken('noodknopvriezer', (p) => {
 });
 
 /** Under a floor: the hatch in the boards, brick feet, sand, the pipes on their brackets. */
+/** The beam of the torch in the crawl space. */
+export const kruiplicht = teken('kruiplicht', (p) => {
+  p.p('M232 180H284L392 440H124Z', p.lin(0, 180, 0, 430, [0, '#fff0ac', 0.75], [1, '#fff0ac', 0.16]));
+  p.gloed(258, 404, 130, 24, '#fff0ac', 0.75);
+});
 export const kruipruimteOnder = teken('kruipruimte', (p) => {
   p.v('M16 186H464V440H16Z', p.lin(0, 186, 0, 440, [0, '#0f1417'], [1, '#3a332a']), () => {
-    p.p('M232 180H284L392 440H124Z', p.lin(0, 180, 0, 430, [0, '#fff0ac', 0.75], [1, '#fff0ac', 0.16]));
     p.p('M10 400C60 380 110 398 170 392C230 382 290 402 350 390C400 384 440 398 470 394V446H10Z', p.lin(0, 384, 0, 440, [0, '#e2c48f'], [1, '#96713f']));
-    p.gloed(258, 404, 130, 24, '#fff0ac', 0.75);
     for (let i = 0; i < 46; i++) p.e(24 + ((i * 97) % 432), 404 + ((i * 41) % 32), 1.8 + (i % 3), 1.5, i % 2 ? '#7a5a30' : '#f6dfb2', { o: 0.6 });
     for (const [x, w] of [[16, 44], [420, 44]] as const) { p.p(blok(x, 186, w, 220), p.lin(x, 0, x + w, 0, [0, '#a4553b'], [1, '#6b2f1e'])); for (let y = 200, r = 0; y < 406; y += 15, r++) p.l(`M${x} ${y}H${x + w}M${x + (r % 2 ? 14 : 30)} ${y}V${y + 15}`, '#d9a78c', 1.8, { o: 0.45 }); }
   });

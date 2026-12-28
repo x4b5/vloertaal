@@ -2,10 +2,12 @@ import { pauzemok, pauzetafel } from './echt/zeventiende';
 import { koortsstaaf } from './echt/mensspul';
 import type { JSX } from 'react';
 import { CurveArrow, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shine } from './kit';
+import { Box, Ground, Hand, Motion, Move, PAL, r1, Shine, SKIN, Sparkle } from './kit';
 import { Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust } from './bust';
+import { Film, Langs } from './film';
+import { zacht } from './gang';
 
 /** Word pictures, group 5 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -44,16 +46,20 @@ export default {
       <rect x="12" y="14" width="70" height="66" rx="10" fill={PAL.slateDark} transform="translate(0 4)" />
       <rect x="12" y="14" width="70" height="66" rx="10" fill={PAL.slate} />
       <circle cx="44" cy="50" r="23" fill={PAL.okShade} />
-      <circle cx="44" cy="47" r="23" fill={PAL.ok} />
-      <path d="M37 35L57 47L37 59Z" fill={PAL.white} stroke={PAL.white} strokeWidth="4" strokeLinejoin="round" />
-      <Shine d="M27 41A18 18 0 0 1 36 30" opacity={0.5} />
-      <Move kind="show" once>
-        <Motion x={44} y={47} dir={-90} spread={100} n={3} len={7} gap={30} color={PAL.ok} width={3.6} />
-      </Move>
-      <Move kind="from" dx={18} dy={18}>
+      <Film ms={2600} draw={(t) => (
+        <>
+          <g transform={`translate(0 ${r1(3 * (zacht(t, 0.36, 0.46) - zacht(t, 0.56, 0.7)))})`}>
+            <circle cx="44" cy="47" r="23" fill={PAL.ok} />
+            <path d="M37 35L57 47L37 59Z" fill={PAL.white} stroke={PAL.white} strokeWidth="4" strokeLinejoin="round" />
+            <Shine d="M27 41A18 18 0 0 1 36 30" opacity={0.5} />
+          </g>
+          {t > 0.5 && <Motion x={44} y={47} dir={-90} spread={100} n={3} len={7} gap={30} color={PAL.ok} width={3.6} />}
+        </>
+      )} />
+      <Langs ms={2600} weg={[[0, 18, 18], [0.36, 0.6, 0.8], [0.46, -0.4, 2.6], [0.56, -0.4, 2.6]]}>
         {/* The kit's pressing hand (5 December 2026): the fingertip on the button */}
         <Hand pose="press" x={85.7} y={94.7} rotate={-45} scale={0.95} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} mirror />
-      </Move>
+      </Langs>
     </g>
   ),
 

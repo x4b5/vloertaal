@@ -1,6 +1,6 @@
-import { Strijkt } from '../film';
+import { Film, Strijkt } from '../film';
 import { Arrow } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { Move, PAL, r1 } from '../kit';
 import { doos } from './doos';
 import { vis } from './eten';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
@@ -108,13 +108,16 @@ export const deken = teken('dekens', (p) => {
 
 /* ---- Salt, a tooth, a set of teeth ---- */
 
-export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
+const zoutberg = teken('zout', (p) => p.g('translate(74 0)', () => {
   p.grond(150, 430, 124, 16, 0.4);
   p.p('M34 426Q70 398 112 372Q138 354 160 372Q206 398 246 426Q146 444 34 426Z', p.lin(60, 360, 230, 440, [0, '#ffffff'], [0.5, '#dbe2e6'], [1, '#97a5ad']));
   // Fine grains, on the pile and falling in a widening stream
   for (let i = 0; i < 90; i++) { const [x, y] = [52 + ((i * 83) % 180), 384 + ((i * 29) % 46)]; if (Math.abs(x - 140) < (y - 362) * 1.6) p.e(x, y, 2.2, 1.8, i % 2 ? '#ffffff' : '#94a3ab'); }
+}));
+const zoutstraal = teken('zoutstraal', (p) => p.g('translate(74 0)', () => {
   for (let i = 0; i < 100; i++) { const t = ((i * 53) % 100) / 100; p.e(150 + ((((i * i * 37) % 101) / 50 - 1) * (12 + t * 22)), 228 + t * 140, 2.6, 2.6, i % 3 ? '#b7c3ca' : '#8495a0'); }
-  // The glass shaker, tipped, its steel cap with the holes to the pile
+}));
+const zoutvat = teken('zoutvat', (p) => p.g('translate(74 0)', () => {
   p.g('translate(108 172) rotate(-52)', () => {
     p.p('M-54 0L-66 -190Q-66 -206 -50 -206H50Q66 -206 66 -190L54 0Z', p.lin(-66, 0, 66, 0, [0, '#8fbccf'], [0.25, '#e6f4fa'], [0.7, '#c3dfea'], [1, '#6f9db3']));
     p.p('M-52 -4L-62 -168L52 -14V-4Z', p.lin(-58, 0, 58, 0, [0, '#d3dade'], [0.35, '#ffffff'], [1, '#aeb9bf']));
@@ -123,6 +126,21 @@ export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
     for (const [x, y] of [[-26, 40], [0, 46], [26, 40], [-13, 54], [13, 54]]) p.e(x, y, 5, 4, '#20272c');
   });
 }));
+/** The shaker goes up and down, and the grains keep falling. */
+export const zout = () => (
+  <Film ms={4000} draw={(t) => {
+    const val = r1(35 * ((t * 5) % 1));
+    const op = r1(2 - 2 * Math.cos(t * Math.PI * 12));
+    return (
+      <>
+        {zoutberg()}
+        <clipPath id="zoutstraal"><rect x="30" y="57" width="60" height="35.500" /></clipPath>
+        <g clipPath="url(#zoutstraal)"><g transform={`translate(0 ${val})`}>{zoutstraal()}</g>{val > 0 && <g transform={`translate(0 ${r1(val - 35)})`}>{zoutstraal()}</g>}</g>
+        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}>{zoutvat()}</g>
+      </>
+    );
+  }} />
+);
 const TAND = 'M240 84C206 62 134 58 120 122C108 186 142 222 150 282C158 342 160 416 190 420C222 420 208 316 240 314C272 316 258 420 290 420C320 416 322 342 330 282C338 222 372 186 360 122C346 58 274 62 240 84Z';
 export const tand = teken('kies', (p) => {
   p.p(TAND, '#8d9aa2', { t: 'translate(5 5)' });

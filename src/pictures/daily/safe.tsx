@@ -8,12 +8,14 @@ import { tranenAmina } from '../echt/bijmensen';
 import { openHuisGroen } from '../echt/gebouwen';
 import { Fingers } from '../samen';
 import type { JSX } from 'react';
-import { Bust, Figure } from '../bust';
+import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Dots } from '../kitMeer';
 import { Ground, PAL, SKIN } from '../kit';
 import { Bubble } from '../kitMeer';
 import { WritingHand } from '../handwerk';
+import { Film, Langs } from '../film';
+import { Loopt } from '../loopt';
 
 export default {
   // "de ruzie": the argument — two people with angry faces, over them two jagged red clouds that clash.
@@ -40,7 +42,7 @@ export default {
   'w.huilen': () => (
     <g>
       <Bust who="amina" x={60} y={116} scale={0.92} emotion="sad" bold />
-      {tranenAmina()}
+      <Film ms={3600} draw={(t) => tranenAmina(t)} />
     </g>
   ),
 
@@ -77,9 +79,9 @@ export default {
   'w.scheiding': () => (
     <g strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
-      <g transform="translate(-9 2) scale(1.15)">{halfHuisLinks()}{halfHuisRechts()}</g>
-      <Figure who="bram" x={15} y={110} s={0.5} step={0.9} left expr="disappointed" />
-      <Figure who="jada" x={105} y={110} s={0.5} step={0.9} expr="disappointed" />
+      <g transform="translate(-9 2) scale(1.15)"><Langs ms={2000} weg={[[0, 4, 0], [0.1, 4, 0]]}>{halfHuisLinks()}</Langs><Langs ms={2000} weg={[[0, -4, 0], [0.1, -4, 0]]}>{halfHuisRechts()}</Langs></g>
+      <Loopt n={2.6} ms={2900} who="bram" x={15} y={110} s={0.5} step={0.9} left expr="disappointed" />
+      <Loopt n={2.6} ms={2900} who="jada" x={105} y={110} s={0.5} step={0.9} expr="disappointed" />
     </g>
   ),
 

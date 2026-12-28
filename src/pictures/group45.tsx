@@ -6,8 +6,10 @@ import { doekstapel } from './echt/gerei';
 import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Move, PAL, Shade, Shine } from './kit';
+import { Move, PAL, r1, Shade, Shine } from './kit';
 import { kantoor } from './echt/kamer';
+import { Film } from './film';
+import { recht, zacht } from './gang';
 
 /**
  * Word pictures, group 45 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -46,9 +48,17 @@ export default {
   'w.toiletpapier': () => (
     <g>
       {/* The hanging sheet, with a tear line */}
+      <Film ms={3000} draw={(t) => {
+        // The paper comes off the roll
+        const y = r1(-32 * (1 - zacht(t, 0.14, 0.88)));
+        return (
+          <g transform={`translate(0 ${y})`}>
       <rect x="52" y="50" width="42" height="56" rx="2" fill={PAL.mist} />
       <rect x="52" y="50" width="34" height="56" rx="2" fill={PAL.paperShade} />
       <path d="M56 88H90" stroke={PAL.steel} strokeWidth="2" strokeDasharray="3 3.6" strokeLinecap="round" />
+          </g>
+        );
+      }} />
       {/* The roll */}
       <Shade color={PAL.mist} opacity={1} at={[64, 80, 50, 18]}>
         <path d="M36 16H88A14 27 0 0 1 88 70H36Z" fill={PAL.paperShade} />
@@ -74,12 +84,15 @@ export default {
   'w.bijvullen': () => (
     <g>
       {pompfles()}
-      <Move kind="sag" grow={0.5}>{zeep()}</Move>
-      <Move kind="show">{straal()}</Move>
-      {pompglans()}
-      <Move kind="turn" turn={-70} at={[57, 40]}>
-        <g transform="translate(60 39) rotate(115) translate(-60 -15)">{flesBlauw()}</g>
-      </Move>
+      {/* The bottle tips, then it pours; the level comes up as long as it pours */}
+      <Film ms={3800} draw={(t) => (
+        <>
+          <g transform={`translate(0 104.500) scale(1 ${r1((0.35 + 0.65 * recht(t, 0.28, 0.96)) * 100) / 100}) translate(0 -104.500)`}>{zeep()}</g>
+          {t > 0.25 && straal()}
+          {pompglans()}
+          <g transform={`rotate(${r1(-70 * (1 - zacht(t, 0.02, 0.26)))} 57 40)`}><g transform="translate(60 39) rotate(115) translate(-60 -15)">{flesBlauw()}</g></g>
+        </>
+      )} />
       <Arrow from={[103, 100]} to={[103, 64]} color={PAL.green} width={7} head={11} />
     </g>
   ),

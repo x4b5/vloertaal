@@ -89,11 +89,19 @@ export const luisblad = teken('luisblad', (p) => {
   p.e(320, 386, 18, 17, p.rad(314, 378, 22, 20, [0, '#dcec8e'], [1, '#6b9a2e'])).e(312, 382, 4.4, 5.4, '#4a1410').l('M308 374C290 366 282 356 268 356M310 398C296 404 286 402 276 408', '#4d6a24', 2.6);
 });
 /** The parasitic wasp: a slim black insect with clear veined wings, amber legs, a narrow waist and an abdomen curled down to its egg tube. */
-export const sluipwesp = teken('sluipwesp', (p) => {
+export const wesppoten = teken('sluipwesp', (p) => {
   const poot = (d: string) => p.l(d, '#6b3a0c', 6.4).l(d, '#d9902f', 3.6);
   poot('M196 214C184 232 160 240 152 262L140 296L128 304'); poot('M212 220C208 244 190 262 194 286L190 322L180 332'); poot('M230 224C240 246 262 258 262 282L250 324L256 336');
+});
+export const wespvlerk1 = teken('sluipwesp-wespvlerk1', (p) => {
   const vlerk = (t: string, l: number, b: number) => p.g(t, () => { const d = `M0 0C${l * 0.2} ${-b} ${l * 0.7} ${-b * 1.25} ${l} ${-b * 0.5}C${l * 1.04} ${b * 0.3} ${l * 0.6} ${b * 0.5} 0 0Z`; p.p(d, p.lin(0, 0, l, 0, [0, '#a9d6ea'], [1, '#e9f6fb']), { o: 0.72, stroke: '#46606e', sw: 2.4 }).l(`M0 0C${l * 0.3} ${-b * 0.6} ${l * 0.7} ${-b * 0.8} ${l * 0.92} ${-b * 0.5}M${l * 0.3} ${-b * 0.42}C${l * 0.5} ${-b * 0.1} ${l * 0.7} 0 ${l * 0.84} ${-b * 0.1}M${l * 0.5} ${-b * 0.62}L${l * 0.56} ${-b * 0.06}M${l * 0.7} ${-b * 0.7}L${l * 0.74} ${-b * 0.04}`, '#46606e', 2, { o: 0.8 }); });
-  vlerk('translate(212 176) rotate(-46)', 176, 40); vlerk('translate(222 184) rotate(-22)', 152, 32);
+  vlerk('translate(212 176) rotate(-46)', 176, 40);
+});
+export const wespvlerk2 = teken('sluipwesp-wespvlerk2', (p) => {
+  const vlerk = (t: string, l: number, b: number) => p.g(t, () => { const d = `M0 0C${l * 0.2} ${-b} ${l * 0.7} ${-b * 1.25} ${l} ${-b * 0.5}C${l * 1.04} ${b * 0.3} ${l * 0.6} ${b * 0.5} 0 0Z`; p.p(d, p.lin(0, 0, l, 0, [0, '#a9d6ea'], [1, '#e9f6fb']), { o: 0.72, stroke: '#46606e', sw: 2.4 }).l(`M0 0C${l * 0.3} ${-b * 0.6} ${l * 0.7} ${-b * 0.8} ${l * 0.92} ${-b * 0.5}M${l * 0.3} ${-b * 0.42}C${l * 0.5} ${-b * 0.1} ${l * 0.7} 0 ${l * 0.84} ${-b * 0.1}M${l * 0.5} ${-b * 0.62}L${l * 0.56} ${-b * 0.06}M${l * 0.7} ${-b * 0.7}L${l * 0.74} ${-b * 0.04}`, '#46606e', 2, { o: 0.8 }); });
+  vlerk('translate(222 184) rotate(-22)', 152, 32);
+});
+export const wesplijf = teken('sluipwesp-wesplijf', (p) => {
   p.p('M244 210C252 210 256 216 262 218C300 218 340 246 344 286C346 312 334 330 322 328C316 300 296 280 270 262C254 250 248 232 244 210Z', p.lin(262, 214, 330, 310, [0, '#59646c'], [0.35, '#20282e'], [1, '#07090b'])).l('M280 224C276 238 276 252 280 266M302 234C294 246 292 262 296 280M322 252C312 262 310 280 314 300M338 276C328 284 324 300 322 318', '#d9902f', 4, { o: 0.9 }).l('M324 326L334 348', '#07090b', 4.4);
   p.p('M168 190C170 168 196 160 220 170C242 180 252 200 244 216C230 230 176 222 168 190Z', p.rad(202, 178, 46, 38, [0, '#77858f'], [0.4, '#2d373e'], [1, '#07090b']));
   p.l('M142 146C122 104 96 82 58 72M150 142C146 104 146 76 124 44', '#07090b', 5);

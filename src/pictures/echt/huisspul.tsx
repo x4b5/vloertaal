@@ -72,9 +72,13 @@ export const waterplas = teken('waterplas', (p) => {
   p.p(d, '#4f4d47', { o: 0.5, t: 'translate(0 -4)' });
   p.v(d, p.lin(100, 270, 380, 390, [0, '#5f7f92'], [0.45, '#a9c6d4'], [1, '#476b80']), () => {
     p.p('M190 262L232 258L252 390L206 396ZM248 258L288 260L314 384L268 390Z', '#f1f8fb', { o: 0.75 }).gloed(120, 330, 50, 30, '#2c4a5c', 0.5).gloed(380, 320, 40, 26, '#2c4a5c', 0.45);
-    p.e(240, 322, 74, 20, 'none', { stroke: '#ffffff', sw: 3, o: 0.75 }).e(240, 322, 44, 12, 'none', { stroke: '#ffffff', sw: 3, o: 0.9 }).e(240, 322, 18, 5, '#ffffff', { o: 0.8 });
   });
   p.l('M82 340C96 356 112 360 130 360C150 386 204 392 250 372C288 386 344 380 368 352', '#ffffff', 3.4, { o: 0.8 });
+});
+export const plasKring = teken('plaskring', (p) => {
+  p.e(240, 322, 74, 20, 'none', { stroke: '#ffffff', sw: 3, o: 0.75 }).e(240, 322, 44, 12, 'none', { stroke: '#ffffff', sw: 3, o: 0.9 }).e(240, 322, 18, 5, '#ffffff', { o: 0.8 });
+});
+export const plasDruppel = teken('plasdruppel', (p) => {
   p.p('M240 60C262 96 276 118 276 142C276 164 260 178 240 178C220 178 204 164 204 142C204 118 218 96 240 60Z', p.rad(228, 128, 52, 60, [0, '#eafaff'], [0.5, '#9fd0e6'], [1, '#3f86aa'])).p('M218 146C218 158 226 166 236 168C226 158 224 150 226 138Z', '#ffffff', { o: 0.95 });
 });
 

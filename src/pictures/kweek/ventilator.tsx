@@ -1,6 +1,8 @@
 import { wandventilator, ventilatorBladen, ventilatorRooster } from '../echt/huisspul';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { r1 } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 export default {
   // "de ventilator": the fan — a big round circulation fan hanging from two rods: a steel ring with a
@@ -8,9 +10,8 @@ export default {
   'w.ventilator': () => (
     <g>
       {wandventilator()}
-      <Move kind="turn" turn={-360} at={[55, 61.5]}>
-        {ventilatorBladen()}
-      </Move>
+      {/* It starts, turns fast and runs down */}
+      <Film ms={4200} draw={(t) => <g transform={`rotate(${r1(-1440 * (1 - zacht(t)))} 55 61.5)`}>{ventilatorBladen()}</g>} />
       {ventilatorRooster()}
     </g>
   ),

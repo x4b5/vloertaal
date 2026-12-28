@@ -1,10 +1,11 @@
 import { CurveArrow, Tick } from '../kitMeer';
-import { Hand, Motion, Move, PAL, SKIN } from '../kit';
+import { Hand, Motion, Move, PAL, r1, SKIN } from '../kit';
 import { Bust } from '../bust';
 import { Film } from '../film';
 import { Auto } from './voertuigen';
 import { metselwerk } from './steen';
 import { blok, teken, type Teken } from './teken';
+import { zacht } from '../gang';
 
 /** Out of the owner's list of 26 December 2026: things seen from the side, so the arm comes in from where the person stands. */
 
@@ -36,11 +37,20 @@ const sleutelOpzij = teken('sleutel-opzij', (p) => p.g('translate(-48 0)', () =>
 export const afsluiten = () => (
   <g strokeLinejoin="round">
     {slotdeur()}
-    <Move kind="from" dx={14} once>
-      {sleutelOpzij()}
-      <Hand pose="pinch" x={106} y={76} rotate={-84} scale={0.8} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} />
-    </Move>
-    <CurveArrow from={[98, 50]} to={[68, 50]} bend={-12} color={PAL.sky} width={6} head={11} />
+    <Film ms={3600} draw={(t) => {
+      // The key goes into the cylinder, then the hand turns it: the flat bow turns its edge towards us and lies flat again
+      const uit = 1 - zacht(t, 0.05, 0.34);
+      const draai = zacht(t, 0.44, 0.82);
+      const plat = Math.cos(draai * Math.PI);
+      const rol = Math.sin(draai * Math.PI);
+      return (
+        <>
+          <g transform={`translate(${r1(15 * uit)} ${r1(73 * (1 - Math.max(0.22, Math.abs(plat))))}) scale(1 ${r1(Math.max(0.22, Math.abs(plat)) * 100) / 100})`}>{sleutelOpzij()}</g>
+          <Hand pose="pinch" x={r1(106 + 15 * uit)} y={r1(76 + 1.500 * rol)} rotate={r1(-84 - 9 * rol)} scale={0.8} skin={SKIN.henk} sleeve={['#3d5a80', PAL.navyShade]} arm={60} />
+          {t > 0.44 && <g opacity={r1(zacht(t, 0.44, 0.6) * 10) / 10}><CurveArrow from={[98, 50]} to={[68, 50]} bend={-12} color={PAL.sky} width={6} head={11} /></g>}
+        </>
+      );
+    }} />
   </g>
 );
 

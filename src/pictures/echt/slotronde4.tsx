@@ -1,4 +1,6 @@
 import { blok, teken } from './teken';
+import { Film } from '../film';
+import { recht } from '../gang';
 
 /** The last weak things (25 December 2026), in "Echt licht": a start button, a floor drain, a rug, flood water, rubble, a stained cloth, two cans, a control desk. */
 
@@ -54,12 +56,18 @@ export const puinhoop = teken('puinhoop', (p) => {
 });
 
 /** A white table cloth with folds and a coffee stain that has a dark edge. */
-export const vlekkleed = teken('vlekkleed', (p) => {
+const tafelkleed = teken('vlekkleed', (p) => {
   p.grond(240, 440, 190, 10); for (const x of [78, 382]) p.p(blok(x, 360, 22, 78, 2), p.lin(x, 0, x + 22, 0, [0, '#a87546'], [1, '#5a3a20'])); p.p('M32 268C28 310 34 350 26 384C48 396 62 376 84 386C104 396 124 378 146 388C170 398 190 378 214 388C238 398 258 378 282 388C304 398 326 378 348 388C370 396 390 378 410 386C428 392 440 384 454 384C446 350 452 310 448 268Z', p.lin(0, 268, 0, 392, [0, '#ffffff'], [1, '#c4ced4']));
   for (const x of [66, 116, 178, 246, 314, 366, 416]) p.p(`M${x} 272C${x + 4} 312 ${x - 8} 350 ${x - 6} 384C${x + 6} 388 ${x + 12} 384 ${x + 16} 382C${x + 10} 350 ${x + 8} 306 ${x + 6} 272Z`, '#98a5ad', { o: 0.38 }); p.p('M84 76H396L448 264Q449 272 440 272H40Q31 272 32 264Z', p.lin(84, 76, 396, 272, [0, '#ffffff'], [1, '#e9edef'])).l('M36 271H444', '#b5c0c6', 3).l('M240 78V270M60 164H420', '#dfe5e8', 3).l('M242 78V270M60 167H420', '#ffffff', 2);
+});
+const kleedvlek = teken('kleedvlek', (p) => {
   const v = 'M146 186C130 164 158 140 186 144C204 122 244 126 258 134C284 120 318 132 318 152C344 158 350 184 330 196C332 218 300 228 276 220C254 234 220 230 206 218C176 226 140 212 146 186Z'; p.p(v, p.rad(236, 176, 110, 56, [0, '#b98a5a', 0.75], [0.7, '#9a683a', 0.85], [1, '#6e4320', 0.95]), { stroke: '#5a3418', sw: 4 }).p('M176 184C168 168 194 158 214 160C234 146 270 150 278 162C300 162 308 184 292 192C278 206 250 200 238 206C216 212 180 204 176 184Z', 'none', { stroke: '#7a4c26', sw: 3, o: 0.7 });
+});
+const kleedspat = teken('kleedspat', (p) => {
   for (const [x, y, r] of [[368, 138, 9], [384, 152, 4], [118, 146, 7], [104, 160, 3.4], [352, 226, 8], [300, 112, 4.4]]) p.e(x, y, r, r * 0.66, '#7a4c26').e(x, y, r * 0.6, r * 0.36, '#a5744a');
 });
+/** The stain soaks into the cloth and spreads. */
+export const vlekkleed = () => <>{tafelkleed()}{kleedspat()}<Film ms={3600} draw={(t) => { const s = (0.18 + 0.82 * (1 - (1 - recht(t, 0.08, 0.94)) ** 2.2)).toFixed(3); return <g transform={`translate(59 45) scale(${s}) translate(-59 -45)`}>{kleedvlek()}</g>; }} /></>;
 
 const kan = (naam: string, a: string, b: string, c: string, etiket: (p: Parameters<Parameters<typeof teken>[1]>[0]) => void) => teken(naam, (p) => {
   p.grond(216, 426, 156, 15); p.p('M284 156L352 124V384L284 420Z', p.lin(284, 0, 352, 0, [0, b], [1, c])).p('M66 156L132 118H344Q352 118 352 126L290 158Z', p.lin(66, 118, 300, 158, [0, '#ffffff'], [1, a]));

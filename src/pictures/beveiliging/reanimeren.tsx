@@ -16,19 +16,19 @@ export default {
   // "reanimeren": to do CPR (to press on the chest to save a life) — Henk lies on his back on the floor
   // (eyes closed); Bram kneels beside him, seen from the side, bent over him, and presses with straight
   // arms and both hands, one on the other, in the middle of his chest; short lines show the push.
-  // On the intro card Bram's upper body pushes down onto the chest: three rounds (the pressing is done
-  // over and over).
+  // On the intro card Bram's upper body pushes down onto the chest: 110 times a minute, five to six
+  // centimetres deep, the arms straight and the chest up again after each push.
   'w.reanimeren': () => (
     <g strokeLinejoin="round">
       <Ground cx={62} cy={104} rx={54} ry={5} />
       <PoseFrame {...PLEK}>{helper.farShin}{helper.nearShin}{helper.farUpper}{helper.nearUpper}</PoseFrame>
-      <Strijkt zaag n={5} ms={3000} dy={-6}>
+      <Strijkt zaag n={8} ms={4100} dy={-4}>
         <PoseFrame {...PLEK}>{helper.farArm}{helper.body}</PoseFrame>
       </Strijkt>
       {/* Henk on his back, eyes closed */}
       <Lying who="henk" clothes={[PAL.purple, PAL.purpleShade, PAL.purple, PAL.purpleShade, PAL.navyLight, PAL.navy]} head={<Kop who="henk" emotion="rest" gaze={[0, 0]} />} />
       {/* The two flat hands on the chest, one on the other */}
-      <Strijkt zaag n={5} ms={3000} dy={-6}>
+      <Strijkt zaag n={8} ms={4100} dy={-4}>
         <Hand pose="side" x={62} y={87.4} rotate={-84} scale={0.33} skin={SKIN.bram} mirror />
         <PoseFrame {...PLEK}>{helper.nearArm}</PoseFrame>
         <Hand pose="side" x={60.5} y={83.6} rotate={-96} scale={0.33} skin={SKIN.bram} mirror />

@@ -15,10 +15,12 @@ import { Rek } from './echt/magazijn';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { Arrow, ExclaimMark } from './kitMeer';
-import { Box, QuestionMark, Ground, Move, PAL, Shade } from './kit';
+import { Box, Ground, Hand, Move, PAL, QuestionMark, r1, Shade, SKIN } from './kit';
 import { Clock } from './kitMeer';
 import { Auto, Bus, vrachtwagen } from './echt/voertuigen';
 import { lossen } from './echt/achterkant';
+import { Film } from './film';
+import { recht, zacht } from './gang';
 
 /**
  * Word pictures, group 50 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -93,6 +95,18 @@ function Bolt({ x, y, s }: { x: number; y: number; s: number }) {
   );
 }
 
+/** Gathering: thing `i` goes from its place into the crate; a new one comes in its place. */
+const inKrat = (t: number, i: number, x: number, y: number, nx: number, ny: number, ding: JSX.Element) => {
+  const u = zacht(t, 0.05 + i * 0.2, 0.3 + i * 0.2);
+  const nieuw = zacht(t, 0.34 + i * 0.2, 0.5 + i * 0.2);
+  return (
+    <g key={i}>
+      {u < 1 && <g transform={`translate(${r1((nx - x) * u)} ${r1((ny - y) * u - 8 * Math.sin(u * Math.PI))})`}>{ding}</g>}
+      {nieuw > 0 && <g transform={`translate(0 ${r1(-34 * (1 - nieuw))})`}>{ding}</g>}
+    </g>
+  );
+};
+
 export default {
   /* ---------------------------------------------------------------------------------------
    * l.picking: order picking
@@ -144,15 +158,16 @@ export default {
       <g transform="translate(20 38) scale(.66)">{kratBlauwAchter()}</g>
       <g transform="translate(46 60) scale(.62) translate(-60 -44)">{pakje()}</g>
       <g transform="translate(68 59) scale(.52) translate(-60 -44)">{flesGeel()}</g>
+      <Film ms={4200} draw={(t) => <>
+        {/* One after the other goes into the crate */}
+        {inKrat(t, 0, 15, 20, 40, 66, <g transform="translate(15 20) scale(.66) translate(-61 -45)">{pakje()}</g>)}
+        {inKrat(t, 1, 60, 14.5, 60, 62, <g transform="translate(60 14.5) scale(.52) translate(-60 -40)">{flesGeel()}</g>)}
+        {inKrat(t, 2, 101, 21, 78, 68, <Box x={92} y={13} w={18} h={16} depth={5} />)}
+      </>} />
       <g transform="translate(20 38) scale(.66)">{kratBlauwVoor()}</g>
       {/* Three more, from three sides */}
-      <g transform="translate(15 20) scale(.66) translate(-61 -45)">{pakje()}</g>
       <Arrow from={[24, 37]} to={[36, 50]} color={PAL.sky} width={5} head={9} />
-      <g transform="translate(60 14.5) scale(.52) translate(-60 -40)">{flesGeel()}</g>
       <Arrow from={[60, 30]} to={[60, 46]} color={PAL.sky} width={5} head={9} />
-      <Move kind="from" dx={24}>
-        <Box x={92} y={13} w={18} h={16} depth={5} />
-      </Move>
       <Arrow from={[96, 37]} to={[84, 50]} color={PAL.sky} width={5} head={9} />
     </g>
   ),
@@ -186,14 +201,24 @@ export default {
   'w.chauffeur': () => (
     <g>
       {/* The wheel in front of him, a fist round the rim on each side */}
+      <Film ms={4200} draw={(t) => {
+        // The wheel turns a little to the left and to the right, and both fists go round with it
+        const a = 16 * Math.sin(t * Math.PI * 4);
+        const c = (x: number, y: number) => {
+          const h = (a * Math.PI) / 180;
+          return { x: r1(60 + (x - 60) * Math.cos(h) - (y - 99) * Math.sin(h)), y: r1(99 + (x - 60) * Math.sin(h) + (y - 99) * Math.cos(h)) };
+        };
+        return (
       <Bust who="bram" x={60} y={120} scale={0.8} expr="pleased" reach={[
-        { side: 'l', mirror: true, pose: 'grip', x: 36, y: 109, rotate: 66, scale: 0.5, elbow: [25, 117], hold: <>
+        { side: 'l', mirror: true, pose: 'grip', ...c(36, 109), rotate: 66 + a, scale: 0.5, elbow: [25, 117], hold: <g transform={`rotate(${r1(a)} 60 99)`}>
           <circle cx="60" cy="99" r="17.600" fill="none" stroke={PAL.slate} strokeWidth="4.800" />
           <path d="M44 97H76M60 98V115" stroke={PAL.slate} strokeWidth="5" />
           <path d="M53 93H67L65.500 102Q60 105 54.500 102Z" fill={PAL.slateDark} stroke={PAL.slateDark} strokeWidth="2" strokeLinejoin="round" />
-        </>, keep: true },
-        { side: 'r', pose: 'grip', x: 84, y: 109, rotate: -66, scale: 0.5, elbow: [95, 117] },
+        </g>, keep: true },
+        { side: 'r', pose: 'grip', ...c(84, 109), rotate: -66 + a, scale: 0.5, elbow: [95, 117] },
       ]} />
+        );
+      }} />
     </g>
   ),
 
@@ -272,10 +297,20 @@ export default {
   'w.tanken': () => (
     <g>
       {tankvlak()}
-      <Move kind="show" once>
-        <Drop x={47} y={78} s={13} />
-      </Move>
-      <Move kind="from" dx={22} dy={-8}>{vulpistool()}</Move>
+      {/* The nozzle goes into the neck; the hand on its grip pulls the trigger */}
+      <Film ms={3200} draw={(t) => {
+        const ver = 1 - zacht(t, 0.06, 0.46);
+        const trek = zacht(t, 0.5, 0.62);
+        return (
+          <>
+            {t > 0.7 && <Drop x={47} y={78} s={13} />}
+            <g transform={`translate(${r1(26 * ver)} ${r1(-11 * ver)})`}>
+              {vulpistool()}
+              <Hand pose="grip" x={121} y={r1(46 - trek * 0.6)} rotate={-78} scale={0.9} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
+            </g>
+          </>
+        );
+      }} />
     </g>
   ),
   'w.opladen': () => (
@@ -285,11 +320,16 @@ export default {
         <rect x="12" y="22" width="86" height="54" rx="10" fill={PAL.slate} />
       </Shade>
       <rect x="19" y="29" width="72" height="40" rx="5" fill={PAL.paper} />
-      <Move kind="grow" grow={0.3} once>
+      <Film ms={4000} draw={(t) => {
+        // It fills, bar by bar; the next one is already coming
+        const w = r1(19 * recht(t, 0.1, 0.6));
+        return <>
         <rect x="23" y="33" width="19" height="32" rx="3" fill={PAL.leaf} />
-        <rect x="45.500" y="33" width="19" height="32" rx="3" fill={PAL.leaf} />
-      </Move>
-      <rect x="68" y="33" width="19" height="32" rx="3" fill={PAL.mist} />
+        <rect x="45.500" y="33" width="19" height="32" rx="3" fill={PAL.mist} />
+        {w > 0 && <rect x="45.500" y="33" width={w} height="32" rx={Math.min(3, w / 2)} fill={PAL.leaf} />}
+        <rect x="68" y="33" width="19" height="32" rx="3" fill={t > 0.6 && t < 1 && (t * 8) % 1 > 0.5 ? "#bfe3a8" : PAL.mist} />
+        </>;
+      }} />
       <Bolt x={55} y={49} s={38} />
       {/* Cable and plug */}
       <path d="M34 76Q34 99 58 98H82" fill="none" stroke={PAL.steel} strokeWidth="5.5" strokeLinecap="round" />

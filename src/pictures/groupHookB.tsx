@@ -1,9 +1,11 @@
 import { handsleutel } from './echt/figspul4';
 import type { JSX } from 'react';
 import { Arrow, Cross, Dots } from './kitMeer';
-import { Box, Ground, PAL } from './kit';
+import { Box, Ground, PAL, r1 } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust, Figure } from './bust';
+import { Film } from './film';
+import { zacht } from './gang';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch B of 12 December 2026: words that were abstract
@@ -132,17 +134,24 @@ const pictures: Record<string, () => JSX.Element> = {
   // "nadoen": to copy — Henk holds the spanner up just so, and Bram, next to him, does the same: the
   // same spanner in the same way (the dotted line from Henk's spanner to Bram's).
   'w.nadoen': () => (
-    <g>
-      <Ground cx={30} cy={110} rx={20} ry={3} />
-      <Ground cx={84} cy={110} rx={20} ry={3} />
-      {([['henk', 28], ['bram', 82]] as const).map(([who, x]) => (
-        <Figure key={who} who={who} x={x} y={110} s={0.93} step={0.12} expr={who === 'henk' ? 'pleased' : 'thinking'} near={[[14, -56], [24, -59]]}>
-          <Spanner x={24.500} y={-63} rotate={12} s={0.5} />
-        </Figure>
-      ))}
-      <path d="M38 18Q56 3 72 11" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
-      <path d="M69 5.500L74.500 12.500L65.500 14.500" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-    </g>
+    <Film ms={3800} draw={(t) => (
+      <g>
+        <Ground cx={30} cy={110} rx={20} ry={3} />
+        <Ground cx={84} cy={110} rx={20} ry={3} />
+        {([['henk', 28, 0.06], ['bram', 82, 0.52]] as const).map(([who, x, m]) => {
+            // Henk shows it first, then Bram does the same
+            const u = zacht(t, m, m + 0.34);
+            const [ex, ey, hx, hy] = [12 + 2 * u, -59 + 3 * u, 13 + 11 * u, -47 - 12 * u];
+            return (
+          <Figure key={who} who={who} x={x} y={110} s={0.93} step={0.12} expr={who === 'henk' ? 'pleased' : 'thinking'} near={[[r1(ex), r1(ey)], [r1(hx), r1(hy)]]}>
+            <g transform={`translate(${r1(hx)} ${r1(hy)}) rotate(${r1(60 * (1 - u))}) translate(-24 59)`}><Spanner x={24.500} y={-63} rotate={12} s={0.5} /></g>
+          </Figure>
+            );
+        })}
+        <path d="M38 18Q56 3 72 11" fill="none" stroke={PAL.navy} strokeWidth="3" strokeDasharray="1 6" strokeLinecap="round" />
+        <path d="M69 5.500L74.500 12.500L65.500 14.500" fill="none" stroke={PAL.navy} strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+      </g>
+    )} />
   ),
 };
 

@@ -1,4 +1,4 @@
-import { Strijkt } from './film';
+import { Film, Strijkt } from './film';
 import { verkeerslicht } from './echt/achtentwintigste';
 import { spuitfles } from './echt/zevenentwintigste';
 import { gratislabel } from './echt/vijfentwintigste';
@@ -13,7 +13,7 @@ import { slot } from './echt/alledag';
 import { gat } from './echt/leiding';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, Calendar, Cross, CurveArrow } from './kitMeer';
-import { Motion, QuestionMark, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, Motion, Move, PAL, QuestionMark, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Figure } from './bust';
 import { Pose } from './poses';
 import { Fingers } from './samen';
@@ -22,10 +22,10 @@ import { bus } from './echt/voertuigen';
 import { ladder } from './echt/gereedschap';
 import { hamerArt, plank } from './echt/spullen';
 import { fiets, rolstoel } from './echt/rijwielen';
+import { recht, zacht } from './gang';
 
 /** Word pictures, group 14 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
-const r1 = (n: number) => Math.round(n * 10) / 10;
 
 /** Digits (and '-') drawn as round strokes, top-left (x, y), `h` tall. */
 function Digits({ x, y, h, text, color, width }: { x: number; y: number; h: number; text: string; color: string; width?: number }) {
@@ -117,6 +117,9 @@ const hamer = () => (
   </g>
 );
 
+/** Where the finger goes for the four keys (2, 5, 7, 9), from the last one. */
+const TOETS = [[-17, -30], [-17, -15], [-34, 0], [0, 0]];
+
 export default {
   // "de fiets": the bike — a Dutch city bike seen from the side: upright handlebar, step-through
   // frame, chain guard, mudguards and a rack on the back
@@ -130,9 +133,11 @@ export default {
   'w.stoplicht': () => (
     <g>
       <Ground cx={60} cy={106} rx={20} ry={4} />
-      {verkeerslicht()}
+      {/* Green, yellow, red: the order in which it really goes */}
+      <Film ms={4200} draw={(t) => verkeerslicht(t < 0.34 ? 2 : t < 0.6 ? 1 : 0)} />
+      <Film ms={4200} draw={(t) => t < 0.6 ? <g /> : <>
       <Motion x={60} y={27} dir={180} spread={70} n={3} len={6} gap={20} color={PAL.red} width={3} />
-      <Motion x={60} y={27} dir={0} spread={70} n={3} len={6} gap={20} color={PAL.red} width={3} />
+      <Motion x={60} y={27} dir={0} spread={70} n={3} len={6} gap={20} color={PAL.red} width={3} /></>} />
     </g>
   ),
 
@@ -369,7 +374,15 @@ export default {
   'w.datum': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
       <Calendar x={16} y={20} w={80} h={84} mark={-1} />
-      <circle cx="64" cy="73" r="10.6" fill="none" stroke={PAL.red} strokeWidth="3.4" />
+      <Film ms={3200} draw={(t) => {
+        // The pen goes round the day once, the line comes out of its tip
+        const u = zacht(t, 0.1, 0.88);
+        const a = Math.PI / 4 + 2 * Math.PI * u;
+        const [px, py] = [64 + 10.600 * Math.cos(a), 73 + 10.600 * Math.sin(a)];
+        return (
+          <>
+            {u >= 1 ? <circle cx="64" cy="73" r="10.6" fill="none" stroke={PAL.red} strokeWidth="3.4" /> : u > 0.01 && <path d={`M71.500 80.500A10.600 10.600 0 ${u > 0.5 ? 1 : 0} 1 ${r1(px)} ${r1(py)}`} fill="none" stroke={PAL.red} strokeWidth="3.4" />}
+            <g transform={`translate(${r1(px - 71.500)} ${r1(py - 80.500)})`}>
       {/* The pen: its tip at the circled day, the body to the bottom right */}
       <g transform="translate(73 82) rotate(135)">
         <path d="M0 0L-4.4 -9H4.4Z" fill={PAL.steel} />
@@ -379,6 +392,10 @@ export default {
         <rect x="-5" y="-49" width="10" height="9" rx="1.6" fill={PAL.skyShade} />
         <rect x="-1.3" y="-47" width="2.6" height="20" rx="1" fill={PAL.slate} />
       </g>
+            </g>
+          </>
+        );
+      }} />
     </g>
   ),
 
@@ -464,7 +481,11 @@ export default {
       <Shine d="M36 20Q42 12 54 10" width={3} opacity={0.35} />
       {/* Opening and rubbish */}
       <ellipse cx="58" cy="44" rx="32" ry="8" fill={PAL.ink} />
-      <g transform="translate(46 38) scale(.8) translate(-60 -60)">{prop()}</g>
+      {/* The first ball falls in here, the next one is on its way */}
+      <Film ms={3000} draw={(t) => {
+        const q = recht(t, 0.04, 0.42);
+        return <g transform={`translate(${r1(108 - 62 * q)} ${r1(6 - 22 * Math.sin(Math.PI * q) + 32 * q * q)}) rotate(${r1(-200 * (1 - q))}) scale(.8) translate(-60 -60)`}>{prop()}</g>;
+      }} />
       <path d="M56 44Q58 30 72 30Q68 38 70 44Z" fill={PAL.yellow} />
       <path d="M62 44Q70 34 80 38Q74 40 74 44Z" fill={PAL.yellowShade} />
       {/* Body */}
@@ -476,9 +497,10 @@ export default {
       {/* Pedal */}
       <rect x="44" y="100" width="22" height="7" rx="3.5" fill={PAL.slate} />
       {/* Paper ball dropping in */}
-      <Move kind="from" dx={22} dy={-20} once>
-        <g transform="translate(99 20) scale(.95) translate(-60 -60)">{prop()}</g>
-      </Move>
+      <Film ms={3000} draw={(t) => {
+        const q = 1 - recht(t, 0.66, 0.94);
+        return <g transform={`translate(${r1(99 + 44 * q)} ${r1(20 - 12 * q)}) rotate(${r1(120 * q)}) scale(.95) translate(-60 -60)`}>{prop()}</g>;
+      }} />
       <Arrow from={[108, 38]} to={[98, 54]} color={PAL.sky} width={4.4} head={8} />
     </g>
   ),
@@ -489,16 +511,21 @@ export default {
   'w.bel': () => (
     <g>
       {stuur()}
-      {/* Lever, under the thumb */}
-      <Move kind="turn" turn={-14} at={[53, 76]}>
-        {belhendel()}
-      </Move>
-      {/* A right hand round the grip, its back towards us, the thumb on the lever */}
-      <Hand pose="stang" x={99} y={103} rotate={-5} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
-      {/* Ringing */}
-      <Move kind="show">
-        <path d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />
-      </Move>
+      {/* A right hand round the grip, its back towards us: the thumb pushes the lever down and lets it come up, twice */}
+      <Film ms={3200} draw={(t) => {
+        const duw = [0.16, 0.5].reduce((s, a) => s + zacht(t, a, a + 0.1) - zacht(t, a + 0.13, a + 0.24), 0);
+        const los = 1 - Math.min(1, duw);
+        const klinkt = t >= 1 || (t > 0.26 && t < 0.46) || t > 0.6;
+        const h = t >= 1 ? 0 : los;
+        return (
+          <>
+            <g transform={`rotate(${r1(-7 * h)} 53 76)`}>{belhendel()}</g>
+            <Hand pose="stang" x={99} y={103} rotate={r1(-5 + 9 * h)} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
+            {/* Ringing */}
+            {klinkt && <path d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="4" strokeLinecap="round" />}
+          </>
+        );
+      }} />
     </g>
   ),
 
@@ -517,9 +544,6 @@ export default {
       <rect x="24" y="14" width="64" height="96" rx="10" fill={PAL.slate} />
       <rect x="34" y="14" width="44" height="4" rx="2" fill={PAL.slateDark} />
       <rect x="30" y="22" width="52" height="18" rx="4" fill="#e3f5ff" />
-      {[38, 50, 62, 74].map((cx) => (
-        <path key={cx} d={`M${cx} 26V36M${cx - 4.4} 28.5L${cx + 4.4} 33.5M${cx - 4.4} 33.5L${cx + 4.4} 28.5`} stroke={PAL.ink} strokeWidth="2.4" strokeLinecap="round" />
-      ))}
       {['123', '456', '789', '-0-'].flatMap((row, r) => [...row].map((c, k) => {
         const x = 31 + k * 17;
         const y = 46 + r * 15;
@@ -531,8 +555,25 @@ export default {
           </g>
         );
       }))}
+      <Film ms={4600} draw={(t) => {
+        // Four keys, one after the other; each one gives a star
+        const keer = Math.min(3, Math.floor(t * 4.2));
+        const p = Math.min(1, t * 4.2 - keer);
+        const [van, naar] = [TOETS[Math.max(0, keer - 1)], TOETS[keer]];
+        const u = zacht(p, 0, 0.5);
+        const duw = t >= 1 ? 0 : zacht(p, 0.55, 0.68) - zacht(p, 0.8, 0.98);
+        return (
+          <g>
+      {[38, 50, 62, 74].slice(0, t >= 1 ? 4 : keer + (p > 0.68 ? 1 : 0)).map((cx) => (
+        <path key={cx} d={`M${cx} 26V36M${cx - 4.4} 28.5L${cx + 4.4} 33.5M${cx - 4.4} 33.5L${cx + 4.4} 28.5`} stroke={PAL.ink} strokeWidth="2.4" strokeLinecap="round" />
+      ))}
+            <g transform={`translate(${r1(van[0] + (naar[0] - van[0]) * u + 1.600 * (1 - duw))} ${r1(van[1] + (naar[1] - van[1]) * u + 2.200 * (1 - duw))}) translate(-1.600 -2.200)`}>
       {/* Covering hand, its finger on a key */}
-      <Hand pose="press" x={92.5} y={109} rotate={-26} scale={0.74} arm={40} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+      <Hand pose="press" x={92.5} y={109} rotate={-26} scale={0.74} arm={90} skin={SKIN.jada} sleeve={[PAL.purple, PAL.purpleShade]} />
+            </g>
+          </g>
+        );
+      }} />
     </g>
   ),
 

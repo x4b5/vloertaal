@@ -10,11 +10,13 @@ import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
 import { last } from './echt/werkvloer';
 import { type JSX } from 'react';
-import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Box, Ground, Hand, Move, PAL, r1, Shade, SKIN, Sparkle } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Betonmixer } from './echt/voertuigen';
 import { steiger } from './echt/magazijn';
+import { Film } from './film';
+import { recht } from './gang';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -30,8 +32,10 @@ export default {
       <Ground cx={56} cy={104} rx={50} ry={4} />
       <Betonmixer x={48} y={105} s={0.84} spiegel />
       {/* Out of the drum, down the chute, onto the heap */}
-      <Move kind="sag" grow={0.3} once>{betonhoop()}</Move>
+      <Film ms={4200} draw={(t) => <g transform={`translate(105 106) scale(${r1((0.35 + 0.65 * recht(t)) * 100) / 100}) translate(-105 -106)`}>{betonhoop()}</g>} />
       {stortgoot()}
+      {/* Lumps in the concrete go down with it */}
+      <Film ms={4200} draw={(t) => <path d="M80 62L107 78Q109.500 82 108.500 92V102" fill="none" stroke="#6f6a63" strokeWidth="2.600" strokeLinecap="round" strokeDasharray="1 6.300 2.200 8.500" strokeDashoffset={r1(-108 * t)} opacity=".55" />} />
     </g>
   ),
 

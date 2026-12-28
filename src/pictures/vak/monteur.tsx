@@ -77,7 +77,7 @@ export default {
   // "blussen": to put out a fire — the nozzle points at the foot of the fire and sweeps from side to side; the flames get
   // lower. One hand squeezes the levers on top, the other holds the nozzle.
   'w.blussen': () => (
-    <Film ms={4800} draw={(t) => {
+    <Film ms={4600} draw={(t) => {
       const aan = recht(t, 0.03, 0.14);
       const w = t >= 1 ? 0 : Math.sin(t * Math.PI * 6) * (1 - zacht(t, 0.85, 1));
       const h = 1.16 - 0.3 * zacht(t, 0.16, 0.95);
@@ -106,7 +106,7 @@ export default {
   // "de folie": the wrap — the pallet turns on the table of the wrapping machine; the roll begins at the bottom, over the
   // edge of the pallet, and goes up, each turn half over the one before.
   'w.folie': () => (
-    <Film ms={4800} draw={(t) => {
+    <Film ms={4600} draw={(t) => {
       const n = 3;
       const g = 28 + 360 * n * (t - 1);
       const op = 36 + 52 * (1 - recht(t, 0.1, 0.92));

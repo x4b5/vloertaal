@@ -1,6 +1,7 @@
 import { lekkan } from '../echt/slotronde4';
 import type { JSX } from 'react';
-import { Move, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Drupt } from '../stroomt';
 
 /** A drop with its point up at (x, y), `s` times the size of a 12-tall drop. */
 const drop = (x: number, y: number, s = 1) =>
@@ -14,9 +15,9 @@ export default {
     <g>
       {lekkan()}
       {/* The falling drop */}
-      <Move kind="drop" dy={-18}>
+      <Drupt at={[70, 82]} van={0} op={14} n={4} ms={4200}>
         <path d={drop(70, 88, 0.6)} fill={PAL.sky} />
-      </Move>
+      </Drupt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,7 +1,9 @@
 import type { JSX } from 'react';
 import { Calendar, CurveArrow } from '../kitMeer';
-import { Box, Ground, Hand, PAL, PINCH, SKIN, type Pt, Move } from '../kit';
+import { Box, Ground, Hand, Move, PAL, PINCH, type Pt, r1, SKIN } from '../kit';
 import { HardHat } from '../kitMeer';
+import { Film } from '../film';
+import { pose } from '../gang';
 
 /**
  * Word pictures of "Straks en morgen" (u.future): plans and the rota. Five verbs and things of
@@ -94,11 +96,20 @@ export default {
       <path d="M18 73.5H26M58 73.5H66" stroke={PAL.white} strokeWidth="1.8" />
       {/* The carton of stock on the floor in front of the shelf, open */}
       <Box x={12} y={88} w={38} h={18} depth={8} open tape={false} />
+      <clipPath id="aanvul-doos"><path d="M-10 -10H140V130H58V88H-10Z" /></clipPath>
       {/* The hand with the pack, over the gap */}
-      <Move kind="from" dx={26} once>
-      <CoffeePack x={73} y={62} />
-      <Hand pose="rand" x={96} y={58} rotate={-80} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={90} />
-      </Move>
+      <Film ms={3400} draw={(t) => {
+        // Out of the carton, over the row, onto the board
+        const [dx, dy] = pose(t, [0, { p: [-40, 44] }], [0.1, { p: [-40, 44] }], [0.42, { p: [-34, -16] }], [0.78, { p: [0, -8] }], [1, { p: [0, 0] }]).p;
+        return (
+          <g clipPath={t < 0.36 ? 'url(#aanvul-doos)' : undefined}>
+            <g transform={`translate(${r1(dx)} ${r1(dy)})`}>
+              <CoffeePack x={73} y={62} />
+              <Hand pose="rand" x={96} y={58} rotate={-80} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={150} />
+            </g>
+          </g>
+        );
+      }} />
     </g>
   ),
 

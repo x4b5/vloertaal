@@ -1,9 +1,11 @@
+import { Film } from '../film';
+import { r1 } from '../kit';
 import { at, plane, teken, vak, type Pt } from './teken';
 
 /** Work with heat in "Echt licht": a pan on the gas, a weld. */
 
 /** "koken": a steel pan of soup on a gas burner, seen from a little above, with a wooden spoon in it. */
-export const koken = teken('koken', (p) => {
+const kookpan = teken('koken', (p) => {
   p.grond(240, 436, 200, 22, 0.36);
   // the burner: a black grate round a ring of flames
   p.p('M70 418H410L430 436Q430 446 420 446H60Q50 446 50 436Z', p.lin(0, 418, 0, 446, [0, '#59636a'], [0.35, '#2c343a'], [1, '#13181b']));
@@ -31,14 +33,30 @@ export const koken = teken('koken', (p) => {
   p.gloed(178, 184, 62, 10, '#fff3cf', 0.6);
   for (const [x, y] of [[150, 200], [206, 210], [262, 212], [346, 194]] as Pt[]) p.e(x, y + 2, 15, 7, '#a8480c').e(x, y, 15, 7, p.lin(x - 14, y - 6, x + 14, y + 6, [0, '#ffc069'], [1, '#e8761a']));
   for (const [x, y, a] of [[180, 206, 20], [232, 200, -25], [318, 208, 10], [128, 190, -10], [284, 178, 30]]) p.p('M-13 0Q0 -9 13 0Q0 8 -13 0Z', p.lin(-13, 0, 13, 0, [0, '#8fc75a'], [1, '#3f8a35']), { t: `translate(${x} ${y}) rotate(${a})` });
-  // the spoon stands in the soup
+});
+const pollepel = teken('pollepel', (p) => {
   p.e(292, 199, 30, 9, '#a8480c', { o: 0.55 });
   p.p('M352 34Q362 26 370 36Q374 42 371 50L306 196Q296 204 280 197Z', p.lin(318, 110, 342, 120, [0, '#e2b57c'], [0.45, '#c08a4e'], [1, '#825327']));
   p.l('M356 46L296 188', '#f3d3a4', 3.4, { o: 0.7 });
   p.l('M270 199Q292 210 318 198', '#ffcf86', 3, { o: 0.8 });
+});
+const damp = teken('kookdamp', (p) => {
   // steam
   for (const [x, y] of [[132, 130], [206, 112], [276, 126]] as Pt[]) p.l(`M${x} ${y}C${x - 26} ${y - 28} ${x + 24} ${y - 46} ${x} ${y - 84}`, '#a9b4bb', 13, { o: 0.34 }).l(`M${x} ${y - 6}C${x - 22} ${y - 30} ${x + 22} ${y - 48} ${x + 2} ${y - 76}`, '#d5dce0', 6, { o: 0.7 });
 });
+/** The spoon goes round through the soup, along the bottom of the pan. */
+export const koken = () => (
+  <Film ms={4400} draw={(t) => {
+    const a = t * Math.PI * 6;
+    return (
+      <g>
+        {kookpan()}
+        <g transform={`translate(${r1(-12 + 12 * Math.cos(a))} ${r1(3 * Math.sin(a))}) rotate(${r1(5 - 5 * Math.cos(a))} 73 49)`}>{pollepel()}</g>
+        <g transform={`translate(${r1(1.500 * Math.sin(a))} ${r1(-1.500 + 1.500 * Math.cos(a * 2))})`}>{damp()}</g>
+      </g>
+    );
+  }} />
+);
 
 /** The top of the two plates; the seam runs from the back to the front at u = 0.5. */
 const BLAD = plane([112, 272], [404, 246], [462, 356], [22, 396]);

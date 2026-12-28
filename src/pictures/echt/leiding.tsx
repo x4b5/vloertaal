@@ -1,15 +1,17 @@
 import { mengkraan } from './negentiende';
 import { Arrow } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { Move, PAL, r1 } from '../kit';
 import { doos } from './doos';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, rond, teken, tint } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** A blocked sink, a mug that cools, a label printer, a hole in the ground (25 December 2026). */
 
 /* ---- The blocked sink: the water stands in it, the clog sits in the pipe ---- */
 
-export const verstopt = teken('verstopt', (p) => {
+const gootsteen = teken('verstopt', (p) => {
   const buis = (d: string, w: number) => p.l(d, '#59656d', w).l(d, '#a9b5bc', w - 7).l(d, '#e9eef0', w * 0.2, { t: 'translate(-6 -5)', o: 0.9 });
   // The pipe with its bend, cut open where the clog is
   buis('M226 268V356C226 440 330 440 330 356V338H452', 46);
@@ -20,11 +22,27 @@ export const verstopt = teken('verstopt', (p) => {
   // The basin: its round body, the rim, the water up to the rim
   p.p('M34 148C44 236 124 276 226 278C328 276 408 236 418 148Z', p.lin(34, 0, 418, 0, [0, '#f4f7f8'], [0.4, '#ffffff'], [1, '#97a5ad'])).p('M80 214C130 262 330 262 374 212C336 262 280 278 226 278S112 262 80 214Z', '#8b99a1', { o: 0.35 });
   p.e(226, 146, 200, 58, '#7b8a93').e(226, 141, 200, 58, p.lin(26, 90, 420, 200, [0, '#ffffff'], [1, '#cfd8dc'])).e(226, 143, 176, 46, '#8b9aa3');
+});
+const gootwater = teken('gootwater', (p) => {
   p.e(226, 146, 174, 43, p.lin(60, 110, 380, 190, [0, '#8fb3bd'], [0.5, '#6d8f94'], [1, '#48686e'])).l('M92 138C140 118 200 112 262 114M280 176C320 172 348 164 366 154', '#e3f1f4', 5, { o: 0.8 });
   for (const [x, y, s] of [[170, 156, 10], [196, 166, 6], [152, 168, 5], [288, 140, 8], [306, 148, 5]]) p.e(x, y, s, s * 0.5, '#dfeef0', { o: 0.85 });
+});
+const gootkraan = teken('gootkraan', (p) => {
   // The tap behind it
   mengkraan(p);
 });
+/** The clog holds: the water in the basin does not go down, it comes up. */
+export const verstopt = () => (
+  <>
+    {gootsteen()}
+    <clipPath id="gootsteen"><ellipse cx="56.500" cy="36.200" rx="44" ry="11.600" /></clipPath>
+    <Film ms={4000} draw={(t) => {
+      const u = 1 - zacht(t, 0.06, 0.94);
+      return <g clipPath="url(#gootsteen)"><g transform={`translate(56.500 ${r1(36.500 + 9 * u)}) scale(${(1 - 0.36 * u).toFixed(3)} ${(1 - 0.3 * u).toFixed(3)}) translate(-56.500 -36.500)`}>{gootwater()}</g></g>;
+    }} />
+    {gootkraan()}
+  </>
+);
 
 /* ---- Cooling down ---- */
 
@@ -45,9 +63,14 @@ const rood = teken('koelwarm', (p) => p.p(blok(328, 96, 20, 160, 10), p.lin(328,
 export const afkoelen = () => (
   <g>
     {Mok()}
-    <path d="M30 46Q24 39 30 32Q36 25 30 18M46 44Q42 39 46 34Q50 29 46 25" fill="none" stroke="#a9b3b9" strokeWidth="4" strokeLinecap="round" opacity=".8" />
+    <Film ms={4200} draw={(t) => {
+      const s = 1 - 0.35 * zacht(t, 0, 0.9);
+      return <path d="M30 46Q24 39 30 32Q36 25 30 18M46 44Q42 39 46 34Q50 29 46 25" fill="none" stroke="#a9b3b9" strokeWidth={r1(5 * s + 0.75)} strokeLinecap="round" opacity={r1(1.2 * s)} transform={`translate(${r1(1.500 * Math.sin(t * Math.PI * 8))} 0)`} />;
+    }} />
     {thermo()}
     {rood()}
+    {/* The coffee cools down: the red column sinks to the blue */}
+    <Film ms={4200} draw={(t) => <rect x="82" y={r1(24 + 39 * zacht(t, 0.06, 0.94))} width="5" height={r1(39.500 * (1 - zacht(t, 0.06, 0.94)))} rx="1" fill="#d8453a" />} />
     <Arrow from={[107, 26]} to={[107, 74]} color={PAL.sky} width={6} head={11} />
   </g>
 );

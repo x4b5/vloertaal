@@ -5,10 +5,12 @@ import { kamerdeur } from '../echt/vakdingen';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Dots } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, Shine } from '../kit';
+import { Ground, Hand, PAL, r1, Shade, Shine, SKIN } from '../kit';
 import { Bubble, Clock } from '../kitMeer';
 import { Pose } from '../poses';
 import { Zijstoel } from '../zitten';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** Amina from behind: her headscarf and shoulders, the middle of the bottom edge at (x, y); about 58 wide and 62 tall at s = 1. */
 const aminaBack = (x: number, y: number, s: number) => (
@@ -166,7 +168,7 @@ export default {
       <circle cx="28" cy="82" r="4.6" fill={PAL.leaf} />
       {/* The slot at the front, and the same page coming out of it */}
       <rect x="50" y="56" width="50" height="6" rx="1.4" fill={PAL.slateDark} />
-      {page(55, 59)}
+      <Film ms={3400} draw={(t) => <><clipPath id="kopie-uit"><path d="M46 59H104V116H46Z" /></clipPath><g clipPath="url(#kopie-uit)">{page(55, r1(59 - 53 * (1 - zacht(t, 0.16, 0.9))))}</g></>} />
     </g>
   ),
 

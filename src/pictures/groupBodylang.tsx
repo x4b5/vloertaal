@@ -2,8 +2,10 @@ import type { JSX } from 'react';
 import { Bust, Figure } from './bust';
 import { Handshake } from './handen';
 import { Arrow } from './kitMeer';
-import { Sparkle, Hand, Move, PAL, SKIN, Ground } from './kit';
+import { Ground, Hand, Move, PAL, r1, SKIN, Sparkle } from './kit';
 import { ThumbUp } from './handwerk';
+import { Film } from './film';
+import { zacht } from './gang';
 
 /**
  * Word pictures of "Lichaamstaal" (l.bodylang) and "Gebaren op de werkvloer" (l.handsigns), in
@@ -35,12 +37,17 @@ export default {
   // "een hand geven": to shake hands — Henk and Amina stand opposite each other and shake hands, both
   // pleased.
   'w.handgeven': () => (
-    <g>
-      <Ground cx={60} cy={106} rx={48} ry={4} />
-      <Figure who="henk" x={27} y={106} s={1} step={0.15} hand={false} near={[[13, -61], [23, -62]]} />
-      <Figure who="amina" x={93} y={106} s={1} step={0.15} left hand={false} near={[[13, -61], [23, -62]]} />
-      <Handshake x={60} y={44} s={0.36} rotate={-4} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
-    </g>
+    <Film ms={2800} draw={(t) => {
+      const d = t >= 1 ? 0 : -2.6 * Math.abs(Math.sin(t * Math.PI * 3)) * (1 - zacht(t, 0.8, 1));
+      return (
+        <g>
+          <Ground cx={60} cy={106} rx={48} ry={4} />
+          <Figure who="henk" x={27} y={106} s={1} step={0.15} hand={false} near={[[13, -61], [23, r1(-62 + d)]]} />
+          <Figure who="amina" x={93} y={106} s={1} step={0.15} left hand={false} near={[[13, -61], [23, r1(-62 + d)]]} />
+          <Handshake x={60} y={r1(44 + d)} s={0.36} rotate={-4} left={SKIN.henk} right={SKIN.amina} leftSleeve={[PAL.navyLight, PAL.navyShade]} rightSleeve={[PAL.green, PAL.greenShade]} />
+        </g>
+      );
+    }} />
   ),
 
   // "knikken": to nod — Bram, pleased, his head tipped forward a little; beside his chin a short

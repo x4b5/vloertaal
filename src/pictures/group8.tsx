@@ -1,4 +1,4 @@
-import { Strijkt } from './film';
+import { Film, Langs, Strijkt } from './film';
 import { Doet, HANGT } from './doet';
 import { brandkan } from './echt/dertigste';
 import { klokkast } from './echt/negenentwintigste';
@@ -19,7 +19,7 @@ import { Rook } from './echt/rook';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
 import { Arrow, Tick } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
 import { stofzuiger } from './echt/heffen';
@@ -303,7 +303,8 @@ const pictures: Record<string, () => JSX.Element> = {
   'w.luchten': () => (
     <g>
       {openRaam()}
-      <Move kind="sag" grow={-0.12}>{gordijn()}</Move>
+      {/* The curtain hangs on its rail and billows in the draught */}
+      <Film ms={3600} draw={(t) => <g transform={`translate(0 11) skewX(${r1(t < 1 ? 8 * Math.sin(t * Math.PI * 4) * Math.min(1, (1 - t) * 3) : 0)}) translate(0 -11)`}>{gordijn()}</g>} />
       {/* Fresh air flowing in */}
       <g transform="translate(130 0) scale(-1 1)">
       <Move kind="from" dx={-18}>
@@ -327,22 +328,20 @@ const pictures: Record<string, () => JSX.Element> = {
       {gootsteen()}
       {/* The wet cloth, held by one corner, hanging in the stream */}
       <g transform="translate(0 -9)">
-      <Move kind="from" dx={16}>
-      <Move kind="then" dx={-16}>
+      <Langs ms={3400} at={[92, 48]} weg={[[0, 22, -4], [0.16, 0, 0], [0.28, -9, 1, 5], [0.4, 3, 0, -4], [0.52, -9, 1, 5], [0.64, 3, 0, -4], [0.76, -9, 1, 5], [0.9, 0, 0]]}>
       {natDoek()}
       {/* The corner between finger and thumb (the kit's pinching hand, 5 December 2026) */}
       <Hand pose="pinch" x={104.8} y={46.2} rotate={-90} scale={0.75} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror />
-      </Move>
-      </Move>
+      </Langs>
       </g>
       {/* Drips */}
-      <Move kind="show">
+      <Film ms={3400} draw={(t) => <>{t > 0.16 && <>
         <g fill={PAL.ice} transform="translate(0 -13)">
-          <path d="M52 88Q55 92 55 94A3 3 0 0 1 49 94Q49 92 52 88Z" />
-          <path d="M62 90Q65 94 65 96A3 3 0 0 1 59 96Q59 94 62 90Z" />
+          <path d="M52 88Q55 92 55 94A3 3 0 0 1 49 94Q49 92 52 88Z" transform={`translate(0 ${r1(t < 1 ? ((t * 9) % 1) * 9 : 0)})`} />
+          <path d="M62 90Q65 94 65 96A3 3 0 0 1 59 96Q59 94 62 90Z" transform={`translate(0 ${r1(t < 1 ? ((t * 9 + 0.5) % 1) * 9 : 0)})`} />
         </g>
         <Motion x={56} y={82} dir={-90} spread={140} n={3} len={5} gap={22} color={PAL.sky} width={3} />
-      </Move>
+      </>}</>} />
     </g>
   ),
 

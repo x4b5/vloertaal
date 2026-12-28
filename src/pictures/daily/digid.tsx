@@ -4,9 +4,11 @@ import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Child } from '../child';
 import { CalPage } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Ground, Hand, PAL, r1, SKIN } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Coin, Envelope, Key, Phone, Sheet } from './parts';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** A person on a card or a screen: a head and shoulders in one colour, the neck at (x, y). */
 const Someone = ({ x, y, s = 1, color = PAL.navyLight }: { x: number; y: number; s?: number; color?: string }) => (
@@ -36,10 +38,20 @@ export default {
   // "activeren": to activate (memory picture) — a finger presses the round switch, and it lights up green.
   'w.activeren': () => (
     <g strokeLinecap="round">
-      {[-60, -30, 0, 30, 60].map((a) => <path key={a} d="M52 14V7" stroke={PAL.leaf} strokeWidth="5" transform={`rotate(${a} 52 50)`} />)}
-      <circle cx="52" cy="53" r="32" fill={PAL.okShade} /><circle cx="52" cy="50" r="32" fill={PAL.ok} />
-      <path d="M41 40A15 15 0 1 0 63 40M52 32V48" fill="none" stroke={PAL.white} strokeWidth="6" />
-      <Hand pose="press" x={92} y={106} rotate={-34} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
+      <Film ms={2800} draw={(t) => {
+        // The finger pushes the button in; only then it is on: green, with its light
+        const duw = zacht(t, 0.3, 0.42) - zacht(t, 0.54, 0.7);
+        const aan = t > 0.4;
+        const ver = 1 - zacht(t, 0.06, 0.3);
+        return (
+          <>
+      {aan && [-60, -30, 0, 30, 60].map((a) => <path key={a} d="M52 14V7" stroke={PAL.leaf} strokeWidth="5" transform={`rotate(${a} 52 50)`} />)}
+      <circle cx="52" cy="53" r="32" fill={aan ? PAL.okShade : PAL.steelDark} /><g transform={`translate(0 ${r1(2.500 * duw)})`}><circle cx="52" cy="50" r="32" fill={aan ? PAL.ok : PAL.steel} />
+      <path d="M41 40A15 15 0 1 0 63 40M52 32V48" fill="none" stroke={PAL.white} strokeWidth="6" /></g>
+      <Hand pose="press" x={r1(92 + 14 * ver - duw)} y={r1(106 + 12 * ver - 1.500 * duw)} rotate={-34} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} mirror />
+          </>
+        );
+      }} />
     </g>
   ),
 

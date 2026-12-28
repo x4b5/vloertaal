@@ -2,6 +2,7 @@ import { langhaar } from '../echt/streng';
 import type { JSX } from 'react';
 import { BUST_SLEEVE, Ground, Hand, SKIN } from '../kit';
 import { Hond } from '../echt/dieren';
+import { Strijkt } from '../film';
 
 export default {
   // "de vacht": the coat, the fur of an animal — the brown dog of these pictures, large, with a long
@@ -18,7 +19,7 @@ export default {
       </g>
       {/* The flat hand on the back, palm down, stroking the fur the way it lies (hands of 5 December
           2026, pose "side"); the arm comes in from the top right */}
-      <Hand pose="side" x={58} y={36} rotate={-138} scale={0.74} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={82} mirror />
+      <Strijkt n={2} ms={3600} dx={14} dy={0} op={[3, -7]}><Hand pose="side" x={58} y={36} rotate={-138} scale={0.74} skin={SKIN.amina} sleeve={BUST_SLEEVE.amina} arm={100} mirror /></Strijkt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

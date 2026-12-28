@@ -9,11 +9,15 @@ import { Rook } from '../echt/rook';
 import { openHuis } from '../echt/gebouwen';
 import { deken } from '../echt/huisraad';
 import type { JSX } from 'react';
-import { Bust, Figure } from '../bust';
+import { Bust } from '../bust';
 import { Arrow } from '../kitMeer';
-import { Motion, Ground, PAL } from '../kit';
+import { Ground, Motion, PAL, r1 } from '../kit';
 import { Auto } from '../echt/voertuigen';
 import { House, Phone } from './parts';
+import { Loopt } from '../loopt';
+import { Film } from '../film';
+import { Valt } from '../stroomt';
+import { zacht } from '../gang';
 
 /** A tin with a band. */
 const Tin = ({ x, y, c, sh }: { x: number; y: number; c: string; sh: string }) => (
@@ -65,9 +69,9 @@ export default {
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       <g transform="translate(14 85) scale(1.3) translate(-14 -85)"><Rook x={26} y={62} h={60} />
       <House x={28} y={106} w={42} />{uitslaandeVlam()}</g>
-      <Figure who="jada" x={74} y={109} s={0.52} step={1.15} expr="neutral" />
-      <Figure who="stranger" trui={[PAL.navyLight, PAL.navy]} x={90} y={109} s={0.54} step={1.1} />
-      <Figure who="bram" x={106} y={109} s={0.54} step={1.15} expr="neutral" />
+      <Loopt n={3} ms={2600} who="jada" x={74} y={109} s={0.52} step={1.15} expr="neutral" />
+      <Loopt n={3} ms={2600} who="stranger" trui={[PAL.navyLight, PAL.navy]} x={90} y={109} s={0.54} step={1.1} />
+      <Loopt n={3} ms={2600} who="bram" x={106} y={109} s={0.54} step={1.15} expr="neutral" />
       <Arrow from={[58, 13]} to={[108, 13]} color={PAL.ok} width={6} head={11} />
     </g>
   ),
@@ -77,18 +81,26 @@ export default {
     <g strokeLinecap="round" strokeLinejoin="round">
       <Ground cx={60} cy={107} rx={52} ry={3.5} />
       {/* The whirlwind: one funnel, with the wind round it */}
-      {wervelwind()}
-      <g transform="rotate(-15 26 106)"><House x={34} y={106} w={44} /></g>
+      <Film ms={4200} draw={(t) => {
+        const a = Math.sin(t * Math.PI * 6);
+        return (
+          <>
+            <g transform={`translate(${r1(-5 * Math.sin(t * Math.PI * 2))} 0) skewX(${r1(3.500 * a)}) translate(${r1(-6.500 * a)} 0)`}>{wervelwind()}</g>
+            <g transform={`rotate(${r1(-15 + 3 * Math.sin(t * Math.PI * 8))} 26 106)`}><House x={34} y={106} w={44} /></g>
+          </>
+        );
+      }} />
     </g>
   ),
 
   // "de overstroming": the flood — brown-blue water up to the window of a house, a car half under, rain.
   'w.overstroming': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" />
+      <Valt h={60} dx={-24} n={4} vak={[4, 2, 112, 66]}><path d="M12 12L8 22M34 10L30 20M88 12L84 22M108 16L104 26M100 36L96 46" stroke={PAL.blueLight} strokeWidth="3.6" /></Valt>
       <House x={46} y={104} w={68} />
       <Auto kleur="#b92a21" x={88} y={94} s={0.46} spiegel />
-      {vloed()}
+      {/* The water comes up against the house */}
+      <Film ms={4000} draw={(t) => <g transform={`translate(0 ${r1(17 * (1 - zacht(t, 0.05, 0.9)))})`}>{vloed()}</g>} />
     </g>
   ),
 

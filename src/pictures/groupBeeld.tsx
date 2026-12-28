@@ -12,12 +12,15 @@ import { legeRol } from './echt/ambacht';
 import { Munt, MuntStapel, Telefoon } from './echt/vast';
 import { type JSX } from 'react';
 import { Arrow, Cross, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, PAL, SKIN } from './kit';
-import { Bust, Figure } from './bust';
+import { Box, Ground, Hand, Motion, PAL, r1, SKIN, Sparkle } from './kit';
+import { Bust } from './bust';
 import { LostBoy } from './child';
 import group13 from './group13';
 import group14 from './group14';
 import brandweer from './beveiliging/brandweer';
+import { Loopt } from './loopt';
+import { Film, Langs } from './film';
+import { recht } from './gang';
 
 /**
  * More words with a picture (the owner, 9 December 2026: "more words get a picture, unless it only
@@ -108,11 +111,15 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {/* The money goes from one hand into the other */}
       <Hand pose="palm" x={16} y={90} rotate={82} scale={0.92} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={30} mirror />
-      <Munt cx={58} cy={74} r={11} />
-      <Munt cx={58} cy={64} r={11} />
+      <Film ms={3000} draw={(t) => {
+        const val = (a: number) => r1(-34 * (1 - recht(t, a, a + 0.16) ** 2));
+        return <>{t > 0.44 && <g transform={`translate(0 ${val(0.44)})`}><Munt cx={58} cy={74} r={11} /></g>}{t > 0.62 && <g transform={`translate(0 ${val(0.62)})`}><Munt cx={58} cy={64} r={11} /></g>}</>;
+      }} />
+      <Langs ms={2600} weg={[[0, 26, -20], [0.08, 26, -20]]}>
       <Hand pose="pinch" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navy]} arm={30} />
       <Biljet cx={67} cy={39} w={52} rot={-12} kleur="oranje" />
       <Hand pose="knijp" x={107} y={19} rotate={-118} scale={0.86} skin={SKIN.henk} />
+      </Langs>
     </g>
   ),
 
@@ -138,12 +145,12 @@ export default {
       <rect x="82" y="18" width="26" height="90" rx="1.4" fill={PAL.slateDark} />
       <path d="M82 18L100 24V102L82 108Z" fill={PAL.steel} />
       {/* Out of the door, his own things in the box */}
-      <Figure who="henk" x={29} y={108} s={0.98} step={0.7} expr="neutral" gaze={[1, 0.6]} near={[[12, -54], [23, -56]]} far={[[14, -56], [25, -59]]}>
+      <Loopt n={1.6} ms={1900} who="henk" x={29} y={108} s={0.98} step={0.7} expr="neutral" gaze={[1, 0.6]} near={[[12, -54], [23, -56]]} far={[[14, -56], [25, -59]]}>
         <path d="M22 -66Q15 -78 20 -86Q28 -76 27 -65ZM26 -66Q28 -82 36 -86Q37 -74 31 -65Z" fill={PAL.green} />
         <rect x="32" y="-74" width="8" height="10" rx="1.200" fill={PAL.white} />
         <rect x="32" y="-74" width="8" height="2.600" rx=".6" fill={PAL.red} />
         <Box x={16} y={-66} w={24} h={16} depth={6} tape={false} />
-      </Figure>
+      </Loopt>
     </g>
   ),
 

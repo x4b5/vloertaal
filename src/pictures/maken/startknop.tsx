@@ -1,6 +1,8 @@
 import { startdop, startkast } from '../echt/slotronde4';
 import { type JSX } from 'react';
-import { Move } from '../kit';
+import { r1 } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 export default {
   // "de startknop": the start button — the green sibling of the emergency stop: one big green push
@@ -10,9 +12,17 @@ export default {
   'w.startknop': () => (
     <g>
       {startkast()}
-      <Move kind="fast" dy={-15} once>
-        {startdop()}
-      </Move>
+      {/* Pushed in, it lights up and comes back */}
+      <Film ms={2600} draw={(t) => {
+        const duw = zacht(t, 0.2, 0.34) - zacht(t, 0.5, 0.68);
+        return (
+          <>
+            {t > 0.3 && t < 1 && <ellipse cx="61.500" cy="50" rx="36" ry="18" fill="#7bf0a4" opacity={r1((1 - zacht(t, 0.7, 1)) * 4) / 10} />}
+            <clipPath id="startdop-in"><path d="M0 0H120V53A26 10.300 0 0 1 35.500 53H0Z" /></clipPath>
+            <g clipPath={duw > 0 ? 'url(#startdop-in)' : undefined}><g transform={`translate(0 ${r1(7 * duw)})`}>{startdop()}</g></g>
+          </>
+        );
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

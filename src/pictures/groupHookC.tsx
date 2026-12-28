@@ -6,9 +6,10 @@ import { Huis, PANNEN, WIT } from './echt/huis';
 import { Kop } from './leven/kop';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, QuestionMark, Ground, PAL, Shade, Shine, r1 } from './kit';
+import { Box, Ground, PAL, QuestionMark, r1, Shade, Shine } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
+import { Film } from './film';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch C of 12 December 2026: words that were abstract
@@ -76,9 +77,11 @@ const pictures: Record<string, () => JSX.Element> = {
       <Ground cx={52} cy={106} rx={44} ry={4} />
       <Wall />
       <Box x={24} y={82} w={46} h={22} depth={9} tape={false} />
+      <Film ms={3600} draw={(t) => <g transform={`rotate(${r1(-3 * Math.sin(t * Math.PI * 6))} 47 82)`}>
       <Ladder x={39} y={82} />
       {/* He leans out too far on it */}
       <Pose who="bram" x={49} y={42} s={0.66} lean={-22} tilt={-6} emotion="afraid" near={[[11, 20], [11, 41]]} far={[[3, 21.500], [0.500, 41]]} nearArm={[[7.5, -17], [15.500, -21.500]]} farArm={[[-29, -21], [-35, -32]]} />
+      </g>} />
       <path d="M17 17Q12 23 13 31M88 14Q93 20 91 28" fill="none" stroke={PAL.line} strokeWidth="3" strokeLinecap="round" />
       <circle cx="16" cy="58" r="12" fill={PAL.redShade} />
       <circle cx="16" cy="56" r="12" fill={PAL.red} />

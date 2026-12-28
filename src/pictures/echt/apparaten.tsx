@@ -2,6 +2,7 @@ import type { JSX } from 'react';
 import { Hand, Move, PAL, SKIN, r1 } from '../kit';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
 
 /** Machines and appliances with their real build, whole pictures with their movement (review of 25 December 2026). In a box of 480. */
 
@@ -261,7 +262,7 @@ export const mengvat = (draait = true) => {
       <defs><clipPath id="echt-mengvat-verf"><path d="M26.5 46C27.5 38.5 42.5 36.8 60 36.8S92.5 38.5 93.5 46C92.5 52.5 77.5 54.3 60 54.3S27.5 52.5 26.5 46Z" /></clipPath></defs>
       {vatOnder()}
       <g clipPath="url(#echt-mengvat-verf)">
-        <g transform="translate(60 45.6) scale(1.15 0.3)">{draait ? <Move kind="turn" turn={-120} at={[0, 0]}>{verfje}</Move> : verfje}</g>
+        <g transform="translate(60 45.6) scale(1.15 0.3)">{draait ? <Film ms={4200} draw={(t) => <g transform={`rotate(${r1(540 * t - 540)})`}>{verfje}</g>} /> : verfje}</g>
       </g>
       {vatRoerder()}
     </g>
@@ -502,7 +503,7 @@ export const luchtschroever = teken('schroefmachine', (p) => {
 });
 
 /* The dough mixer of a bakery: a big steel bowl, the spiral hook, the machine behind it. */
-export const kneedmachine = teken('kneedmachine', (p) => {
+const kneedkast = teken('kneedmachine', (p) => {
   const c = '#e3e7e9';
   p.grond(246, 434, 208, 18, 0.45);
   kast(p, 62, 386, 330, 38, 40, 24, '#c3ccd1', 8);
@@ -511,8 +512,15 @@ export const kneedmachine = teken('kneedmachine', (p) => {
   p.op(zij(296, 112, 104, 280, 40, 24), () => { for (let i = 0; i < 6; i++) p.l(`M0.22 ${0.5 + i * 0.05}H0.78`, '#59656d', 3.4); });
   // Bowl, dough and hook under the head
   p.e(188, 232, 134, 34, '#59656d').e(188, 236, 122, 28, '#20272c');
+});
+const kneeddeeg = teken('kneeddeeg', (p) => {
   p.p('M70 244C66 214 92 198 118 196C138 180 170 184 188 192C214 178 246 186 258 200C288 202 310 220 306 244C290 268 90 268 70 244Z', p.rad(160, 200, 160, 80, [0, '#fff6df'], [0.5, '#f0d9aa'], [1, '#c79c5c'])).p('M112 222C132 208 150 214 160 224C148 232 126 234 112 222ZM216 214C240 206 262 212 272 226C250 234 228 230 216 214Z', '#c79c5c', { o: 0.45 }).l('M100 214C112 204 128 202 138 204M226 198C240 196 250 200 256 206', '#ffffff', 5, { o: 0.7 });
+});
+const kneedhaak = teken('kneedhaak', (p) => {
   p.p('M182 120H202V160H182Z', staal(p, 182, 0, 202, 0)).l('M192 156C232 160 236 176 202 184C166 192 164 206 196 212C214 216 218 224 206 232', '#4b565e', 19).l('M191 155C230 159 234 174 200 182C164 190 162 204 194 210C212 214 216 222 204 230', '#c3ccd1', 12).l('M196 153C222 156 228 166 208 174M172 194C168 200 178 206 190 207', '#ffffff', 3.4);
+});
+const kneedvoor = teken('kneedvoor', (p) => {
+  const c = '#e3e7e9';
   p.p('M258 122H272V236H258Z', staal(p, 258, 0, 272, 0));
   p.p('M54 236C60 282 74 338 96 380C120 398 256 398 280 380C302 338 316 282 322 236C300 272 76 272 54 236Z', p.lin(54, 0, 322, 0, [0, '#7d8991'], [0.1, '#eef2f4'], [0.24, '#ffffff'], [0.42, '#aab5bc'], [0.6, '#dfe5e8'], [0.85, '#6b7780'], [1, '#aab5bc'])).l('M55 236C74 274 302 274 321 236', '#ffffff', 6).l('M56 243C76 281 300 281 320 243', '#59656d', 3).l('M76 330C110 352 266 352 300 330', '#59656d', 3, { o: 0.6 });
   // The head, with the wire guard hanging from it
@@ -525,6 +533,22 @@ export const kneedmachine = teken('kneedmachine', (p) => {
   knop(p, 349, 257, 12, '#d6352f');
   p.e(367, 218, 8, 8, '#a9b4bb');
 });
+/** The spiral turns round its own axis and pulls the dough along. */
+export const kneedmachine = () => (
+  <>
+    {kneedkast()}
+    <Film ms={4200} draw={(t) => {
+      const a = t * Math.PI * 10;
+      return (
+        <>
+          <g transform={`translate(47 58) rotate(${r1(2.500 * Math.sin(a))}) scale(${(1 - 0.03 * Math.sin(a) ** 2).toFixed(3)} ${(1 + 0.08 * Math.sin(a) ** 2).toFixed(3)}) translate(-47 -58)`}>{kneeddeeg()}</g>
+          <g transform={`translate(48 0) scale(${Math.cos(a).toFixed(3)} 1) translate(-48 0)`}>{kneedhaak()}</g>
+        </>
+      );
+    }} />
+    {kneedvoor()}
+  </>
+);
 
 /** A steel stand for the tank of a batch, with the tap in the middle. */
 export const vatRek = teken('batch-rek', (p) => {

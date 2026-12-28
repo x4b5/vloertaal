@@ -2,7 +2,7 @@ import { voetspoor } from '../echt/figspul2';
 import type { JSX } from 'react';
 import { Calendar } from '../kitMeer';
 import { Ground } from '../kit';
-import { Figure } from '../bust';
+import { Loopt } from '../loopt';
 
 export default {
   // "de meeloopdag": the job shadow day (a day you join someone at work) — the two of "meelopen":
@@ -15,9 +15,9 @@ export default {
       {/* The footsteps behind them */}
       <g transform="translate(8 -1)">{voetspoor()}</g>
       {/* Jada follows a step behind, looking where he points */}
-      <Figure who="jada" x={58} y={105} s={0.82} step={0.6} gaze={[1, -0.3]} />
+      <Loopt n={2} ms={2200} who="jada" x={58} y={105} s={0.82} step={0.6} gaze={[1, -0.3]} />
       {/* Bram ahead, his hand out to the work in front of them */}
-      <Figure who="bram" x={95} y={105} s={0.84} step={0.5} gaze={[1, -0.2]} near={[[15, -60], [20, -67]]} />
+      <Loopt n={2} ms={2200} who="bram" x={95} y={105} s={0.84} step={0.5} gaze={[1, -0.2]} near={[[15, -60], [20, -67]]} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -4,14 +4,15 @@ import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Expr } from '../components/Faces';
 import { Arrow, CurveArrow, Tick, Cross } from './kitMeer';
-import { Box, Motion, Ground, Hand, Move, PAL, SKIN, Shade, type Pt } from './kit';
+import { Box, Ground, Hand, Motion, Move, PAL, type Pt, r1, Shade, SKIN } from './kit';
 import { HardHat } from './gear';
 import { BUST_TORSO } from './kit';
 import { Figure, Bust, type FigureArm } from './bust';
 import { Vuist } from './vuist';
+import { Film, Langs } from './film';
+import { pose } from './gang';
 
 /** Henk's far arm on the heavy spanner ("voordoen"), near the nut. */
-const SLEUTELARM: FigureArm = [[13, -58], [21, -56.500]];
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -290,15 +291,24 @@ export default {
       <Ground cx={60} cy={106} rx={54} ry={3.5} />
       {/* The pipe on its foot, with the nut */}
       {pijpmoer()}
-      <Figure who="henk" x={33} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[[0, -58], [11, -54.500]]} far={SLEUTELARM}>
+      <Film ms={3400} draw={(t) => {
+        // He pulls the spanner round the nut, both hands on it, takes it off, goes back and pulls again
+        const [h, op] = pose(t, [0, { p: [-26, 0] }], [0.34, { p: [0, 0] }], [0.42, { p: [-4, 4] }], [0.54, { p: [-26, 4] }], [0.62, { p: [-26, 0] }], [1, { p: [0, 0] }]).p;
+        const mee = ([x, y]: Pt, k = 1): Pt => {
+          const [px, py, a] = [(66.5 - 33) / 0.86, (54.5 - 105) / 0.86, (h * k * Math.PI) / 180];
+          return [r1(px + (x - px) * Math.cos(a) - (y - py) * Math.sin(a) - (op * k) / 0.86), r1(py + (x - px) * Math.sin(a) + (y - py) * Math.cos(a))];
+        };
+        const ver: FigureArm = [mee([13, -58], 0.5), mee([21, -56.5])];
+        return (
+      <Figure who="henk" x={33} y={105} s={0.86} step={0.25} expr="pleased" gaze={[1, 0.3]} near={[mee([0, -58], 0.4), mee([11, -54.5])]} far={ver}>
         {/* The heavy spanner in both hands (drawn in card units), its open end round the nut */}
         <g transform={`scale(${1 / 0.86}) translate(-33 -105)`}>
-          <Move kind="turn" turn={-24} at={[66.5, 54.5]} once>
-            {pijpsleutel()}
-          </Move>
+          <g transform={`translate(${r1(-op)} 0) rotate(${r1(h)} 66.5 54.5)`}>{pijpsleutel()}</g>
         </g>
-        <Vuist arm={SLEUTELARM} skin={SKIN.henk[1]} />
+        <Vuist arm={ver} skin={SKIN.henk[1]} />
       </Figure>
+        );
+      }} />
       {/* The turn */}
       <CurveArrow from={[80, 70]} to={[54, 72]} bend={10} color={PAL.orange} width={4} head={8} />
       {/* Jada watches his hands, empty-handed: a dotted line from her eyes to the spanner on the nut */}
@@ -370,10 +380,10 @@ export default {
     <g>
       <Ground cx={60} cy={104} rx={54} ry={3.5} />
       {[8, 44, 80].map((x) => <Box key={x} x={x} y={74} w={26} h={28} depth={8} />)}
-      <Move kind="steps" dx={-72} once>
+      <Langs ms={3800} weg={[[0, -72, -12], [0.14, -72, 0], [0.22, -72, 0], [0.34, -54, -10], [0.46, -36, 0], [0.54, -36, 0], [0.66, -18, -10], [0.78, 0, 0]]}>
         {/* The index finger taps the box (pose "press") */}
         <Hand pose="press" x={93.8} y={40.6} rotate={180} scale={0.64} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={82} />
-      </Move>
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

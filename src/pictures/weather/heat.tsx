@@ -3,8 +3,9 @@ import { drinkfles } from '../echt/klusspul';
 import { soft } from '../licht';
 import { Zon } from '../echt/vast';
 import type { JSX } from 'react';
-import { PAL, Shine } from '../kit';
+import { PAL, r1, Shine } from '../kit';
 import { Bust } from '../bust';
+import { Film } from '../film';
 
 /** A drop of water (sweat, or water), point up, its round bottom at (x, y + 0), r its radius. */
 const drop = (x: number, y: number, r: number, fill: string = PAL.sky, rot = 0) => (
@@ -70,12 +71,16 @@ export default {
       <Bust who="jada" x={60} y={132} scale={0.9} emotion="tired" bold />
       {/* The drops, placed in the bust's own box: by the temples, on a cheek, two flying off */}
       <g transform="translate(60 132) scale(0.9) translate(-60 -134)">
-        {drop(56, 53, 1.7)}
-        {drop(63, 51.5, 1.5)}
-        {drop(70, 54, 1.7)}
-        {drop(49.5, 66, 1.8)}
-        {drop(55, 76, 1.6)}
-        {drop(74.5, 71, 1.7)}
+        <Film ms={4200} draw={(t) => (
+          <>
+            {[[56, 53, 1.7], [63, 51.5, 1.5], [70, 54, 1.7], [49.5, 66, 1.8], [55, 76, 1.6], [74.5, 71, 1.7]].map(([x, y, r], i) => {
+              // Each drop swells, runs down over the skin and is gone; the next one follows
+              const f = 0.4 + (i % 3) * 0.12;
+              const q = (((t - 1) * 2 + f) % 1 + 1) % 1;
+              return <g key={i} transform={`translate(${x} ${r1(y + (t >= 1 ? 0 : (q - f) * 9))}) scale(${(t >= 1 ? 1 : Math.min(1, q * 4, (1 - q) * 5)).toFixed(2)}) translate(${-x} ${-y})`}>{drop(x, y, r)}</g>;
+            })}
+          </>
+        )} />
       </g>
     </g>
   ),

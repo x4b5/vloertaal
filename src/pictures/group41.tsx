@@ -5,7 +5,7 @@ import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
-import { meetlint } from './echt/werkplaats';
+import { meetlintUit } from './echt/werkplaats';
 import { balk } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
 import type { JSX } from 'react';
@@ -56,9 +56,7 @@ export default {
         <Arrow from={[70, 41.700]} to={[34, 34]} color={PAL.sky} width={6} head={12} />
         <Arrow from={[70, 41.700]} to={[110, 50]} color={PAL.sky} width={6} head={12} />
       </Move>
-      <Move kind="from" dx={24} dy={6}>
-        {meetlint()}
-      </Move>
+      {meetlintUit()}
     </g>
   ),
 

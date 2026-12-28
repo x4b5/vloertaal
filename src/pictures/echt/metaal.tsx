@@ -1,6 +1,7 @@
-import { Strijkt } from '../film';
-import { Move } from '../kit';
+import { Film, Strijkt } from '../film';
+import { Move, r1 } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
+import { recht } from '../gang';
 
 /** Metal tools and fittings with their real outline, whole pictures with their movement (review of 25 December 2026). In a box of 480. */
 
@@ -233,7 +234,17 @@ const trechterVorm = teken('trechter', (p) => {
   p.e(252, 98, 130, 31, '#c9382b').e(252, 97, 126, 28, '#ff9a88').e(252, 100, 119, 25, p.lin(133, 80, 371, 126, [0, '#6b130d'], [1, '#c9382b'])).e(252, 108, 98, 17, p.lin(154, 92, 350, 124, [0, '#e9b84a'], [0.5, '#c48a1c'], [1, '#8a5b08'])).e(222, 104, 38, 5, '#ffe9a6', { o: 0.8 }).e(252, 108, 26, 6, 'none', { stroke: '#ffe9a6', sw: 3 });
 });
 const olie = teken('trechter-olie', (p) => p.p('M242 14C246 50 244 80 240 108C246 114 260 114 264 108C260 80 260 50 264 14Z', p.lin(240, 0, 264, 0, [0, '#a8710e'], [0.35, '#ffe08a'], [0.65, '#dba32c'], [1, '#8a5b08'])));
-export const trechter = () => (<g>{motorblok()}{trechterVorm()}<Move kind="from" dy={-24}>{olie()}</Move></g>);
+export const trechter = () => (<g>{motorblok()}{trechterVorm()}<Film ms={3800} draw={(t) => {
+  // The oil starts, runs on with its shine going down, and makes rings in the funnel
+  const q = recht(t, 0.02, 0.16);
+  const ring = (t * 6) % 1;
+  return (
+    <>
+      <g transform={`translate(0 ${r1(-27 * (1 - q))})`}>{olie()}</g>
+      {t < 1 && q === 1 && <><path d="M63.500 4L62.500 26" stroke="#fff3c4" strokeWidth="1.400" strokeLinecap="round" strokeDasharray="3 6" strokeDashoffset={r1(-108 * t)} opacity=".8" /><ellipse cx="63" cy="27" rx={r1(4 + 16 * ring)} ry={r1(0.8 + 2.6 * ring)} fill="none" stroke="#ffe9a6" strokeWidth=".8" opacity={r1(1 - ring)} /></>}
+    </>
+  );
+}} /></g>);
 
 export const draaihekKast = teken('draaihekkast', (p) => {
   p.grond(170, 414, 170, 16, 0.42);

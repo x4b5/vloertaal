@@ -5,6 +5,8 @@ import { Uitsnede } from './gezicht';
 import { teken, r1 } from './teken';
 import { Auto, autoOpen, Bus, motorkap as kap, steun, vrachtauto, type Plaats } from './voertuigen';
 import { trein } from './trein';
+import { Knippert } from '../stroomt';
+import { Langs } from '../film';
 
 /** What happens on the road, with the vehicles of `voertuigen.tsx` and `achterkant.tsx`. */
 
@@ -31,9 +33,11 @@ export const knipperlicht = () => (
   <Uitsnede x={87} y={80} zoom={2}>
     <rect width="140" height="140" fill="#33424c" />
     <Auto kleur="#eef1f3" x={60} y={104} />
+    <Knippert>
     <circle cx="83.4" cy="85" r="6" fill={PAL.orange} opacity=".4" />
     <path d="M81.2 83L85.8 84.2L85.2 87.6Q82.4 86.8 81.2 83Z" fill="#ff8a1c" stroke="#a84f06" strokeWidth=".4" />
     <path d="M77 78.5l-3.2 -2.4M75.6 84h-4M77 89.5l-3.2 2.4" stroke={PAL.orange} strokeWidth="2" strokeLinecap="round" />
+    </Knippert>
   </Uitsnede>
 );
 
@@ -105,7 +109,9 @@ export const Rustend = () => (
 /** Waiting time: the truck before a closed door of the hall. */
 export const Wachtend = () => <Vracht x={72} y={105} s={0.66} />;
 /** The trip: the truck under way. */
-export const Onderweg = () => <Vracht x={64} y={82} s={0.32} />;
+export const Onderweg = () => (
+  <Langs ms={3200} weg={[[0, -32, 13], [0.4, -13, 13], [0.7, -3, 7]]}><Vracht x={64} y={82} s={0.32} /></Langs>
+);
 
 /** Staying the night: the curtains of the cab are drawn, a lamp burns behind them. */
 const slaapwagen = teken('overnachten', (p) => vrachtauto(p, '#2f78b4', (q) => q.p('M14 214H314V232H14Z', '#8fc3e6'), undefined, { gordijn: true }));
@@ -122,6 +128,9 @@ export const overnachten = () => (
 export const gladheid = () => (
   <g>
     {ijzelweg()}
-    <g transform="translate(61 64) rotate(-10) scale(.56) translate(-60 -66)">{autoWeg()}</g>
+    {/* It slides: the back swings out, he steers against it, it swings the other way */}
+    <Langs ms={3600} at={[61, 64]} weg={[[0, 6, 12, 8], [0.3, -7, 8, -8], [0.62, 6, 4, 14]]}>
+      <g transform="translate(61 64) rotate(-10) scale(.56) translate(-60 -66)">{autoWeg()}</g>
+    </Langs>
   </g>
 );

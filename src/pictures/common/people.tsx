@@ -15,12 +15,13 @@ import type { JSX, ReactNode } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { House } from '../daily/parts';
-import { Ground, PAL, SKIN, Shade } from '../kit';
+import { Ground, PAL, r1, Shade, SKIN } from '../kit';
 import { Bubble } from '../kitMeer';
 import { Oor, Uitsnede } from '../echt/gezicht';
 import { Verfvlak } from '../echt/verf';
 import { Kop } from '../leven/kop';
 import { jurk } from '../echt/spullen';
+import { Film } from '../film';
 
 /** A face cut out large on a round card, for the parts of the head: the yellow ring says which one. */
 const Ring = ({ x, y, r }: { x: number; y: number; r: number }) => (
@@ -147,10 +148,12 @@ export default {
   'w.voelen': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {lapStof()}
+      <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-11 + 11 * Math.cos(t * Math.PI * 4))} ${r1(-1.200 * Math.sin(t * Math.PI * 4) ** 2)})`}>
       <Rusthand x={87} y={66} s={0.86} rotate={-30} mirror skin={SKIN.amina} />
-      <path d="M81.600 59.400L124 32V52.500L88.800 73.500Z" fill={PAL.green} />
-      <path d="M86.400 68.600L88.800 73.500L124 52.500V45Z" fill={PAL.greenShade} opacity=".6" />
+      <path d="M81.600 59.400L152 14V36L88.800 73.500Z" fill={PAL.green} />
+      <path d="M86.400 68.600L88.800 73.500L152 36V27Z" fill={PAL.greenShade} opacity=".6" />
       <path d="M81.600 59.400L86.600 56.400L93.600 70.600L88.800 73.500Z" fill={PAL.greenShade} />
+      </g>} />
       <path d="M22 66Q18 60 22 54M34 62Q30 55 34 49" fill="none" stroke={PAL.yellow} strokeWidth="3.6" />
     </g>
   ),

@@ -8,12 +8,12 @@ import { hartRiem } from './echt/streng';
 import { Wolk } from './echt/vast';
 import { Thermometer } from './echt/thermometer';
 import { eitje } from './echt/hapje';
-import { scheepsbel, belTouw } from './echt/ambacht';
+import { scheepsbel, belbalk, belTouw } from './echt/ambacht';
 import { deurInHuis } from './echt/plekken';
 import { Huis } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1 } from './kit';
+import { Box, Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { Bust, Figure } from './bust';
 import { Onderarm } from './onderarm';
@@ -43,23 +43,30 @@ export default {
   // (5 December 2026), the meaning as a scene: Bram, ready to start, rolls up the sleeve of his raised
   // forearm (an arrow along it shows the sleeve going up); beside him the stack of work waiting.
   'w.mouwen': () => (
-    <g>
-      {/* He rolls up his sleeve: to work */}
-      <Bust who="bram" x={50} y={124} scale={0.9} expr="pleased" reach={[
-        { side: 'r', x: 97, y: 88, rotate: 2, scale: 0.8, elbow: [93, 109], keep: true, ownHand: (
-          <>
-            <Onderarm from={[95.6, 94]} to={[98.6, 60]} pose="fist" bend={3} scale={0.72} skin={SKIN.bram} full={1.6} />
-            {/* The sleeve rolled up in two turns round the arm */}
-            <g strokeLinejoin="round">
-              <path d="M86 86.6Q96 91 106 87.4L105.6 95.4Q95.6 99.6 85.6 94.6Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="3" />
-              <path d="M86.6 82.4Q96.4 86.6 106 83L105.8 89.4Q96 93.4 86.2 88.8Z" fill={PAL.blueLight} stroke={PAL.blueLight} strokeWidth="3" />
-              <path className="pic-fine" d="M88 87.8Q96 91 104 88.4" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
-            </g>
-          </>
-        ) },
-        { side: 'l', pose: 'rand', x: 70, y: 98, rotate: 72, scale: 0.72, mirror: true, elbow: [27, 124] },
-      ]} />
-    </g>
+    <Film ms={3400} draw={(t) => {
+      // Turn by turn the sleeve goes up his arm: the hand pushes it on
+      const op = -15 * (1 - (zacht(t, 0.1, 0.4) + zacht(t, 0.52, 0.86)) / 2);
+      return (
+        <g>
+          {/* He rolls up his sleeve: to work */}
+          <Bust who="bram" x={50} y={124} scale={0.9} expr="pleased" reach={[
+            { side: 'r', x: 97, y: 88, rotate: 2, scale: 0.8, elbow: [93, 109], keep: true, ownHand: (
+              <>
+                <Onderarm from={[95.6, 94]} to={[98.6, 60]} pose="fist" bend={3} scale={0.72} skin={SKIN.bram} full={1.6} />
+                {/* The sleeve rolled up in two turns round the arm */}
+                <path d={`M87 ${r1(88 + op)}L106 ${r1(88 + op)}L107 100H85Z`} fill={PAL.blueLight} />
+                  <g strokeLinejoin="round" transform={`translate(${r1(-op * 0.05)} ${r1(op)})`}>
+                  <path d="M86 86.6Q96 91 106 87.4L105.6 95.4Q95.6 99.6 85.6 94.6Z" fill={PAL.blueShade} stroke={PAL.blueShade} strokeWidth="3" />
+                  <path d="M86.6 82.4Q96.4 86.6 106 83L105.8 89.4Q96 93.4 86.2 88.8Z" fill={PAL.blueLight} stroke={PAL.blueLight} strokeWidth="3" />
+                  <path className="pic-fine" d="M88 87.8Q96 91 104 88.4" fill="none" stroke={PAL.blueShade} strokeWidth="1.2" />
+                </g>
+              </>
+            ) },
+            { side: 'l', pose: 'rand', x: 70, y: r1(98 + op), rotate: 72, scale: 0.72, mirror: true, elbow: [27, 124] },
+          ]} />
+        </g>
+      );
+    }} />
   ),
 
   // "een handje helpen": to lend a little hand (to help a bit) — round 8 (5 December 2026): Bram lifts
@@ -123,13 +130,22 @@ export default {
   // On the intro card: the hand pulls down along the rope, then the bell's ringing lines appear.
   'w.aandebel': () => (
     <g>
-      {scheepsbel()}
-      {/* The rope, pulled down by a hand */}
-      {belTouw()}
-      
-      <Move kind="from" dy={-18}>
-        <Hand pose="fist" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} />
-      </Move>
+      {belbalk()}
+      <Film ms={3600} draw={(t) => {
+        // She pulls the rope, three times: the bell swings on its strap and the clapper strikes
+        const u = Math.min(1, (1 - t) * 4) * zacht(t, 0, 0.12);
+        const h = 13 * u * Math.sin(t * Math.PI * 6);
+        const trek = 5 * u * Math.sin(t * Math.PI * 6 + 0.6);
+        return (
+          <>
+      <g transform={`translate(0 ${r1(trek)}) rotate(${r1(h * 1.4)} 58 118)`}>{belTouw()}</g>
+      <g transform={`rotate(${r1(-h)} 58 26)`}>{scheepsbel()}</g>
+      <g transform={`translate(0 ${r1(trek)})`}>
+        <Hand pose="fist" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={70} />
+      </g>
+          </>
+        );
+      }} />
       <Move kind="show">
         <Motion x={58} y={42} dir={180} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />
         <Motion x={58} y={42} dir={0} spread={50} n={2} len={9} gap={26} color={PAL.orange} width={3.6} />

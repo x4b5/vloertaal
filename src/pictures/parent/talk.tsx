@@ -7,7 +7,9 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Child, ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, SKIN, Shine } from '../kit';
+import { Ground, PAL, r1, Shine, SKIN } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 export default {
   // "het oudergesprek": the talk between parent and teacher — a mother (Jada) and the teacher (Henk)
@@ -69,11 +71,12 @@ export default {
         <ellipse cx={cx} cy={cy} rx="3.8" ry="6.4" fill="none" stroke={red ? PAL.redShade : PAL.line} strokeWidth="1.2" />
       </g>
     );
-    const row = (y: number, moved: number, k: string) => {
+    const row = (t: number, begin: number, y: number, moved: number, k: string) => {
       const out = [];
       for (let i = 0; i < 10; i++) {
-        const left = i < moved;
-        const cx = left ? 20.4 + i * 7.6 : 99.6 - (9 - i) * 7.6;
+        // One bead after another goes to the left: that is how you count
+        const u = i < moved ? zacht(t, begin + i * 0.12, begin + i * 0.12 + 0.1) : 0;
+        const cx = r1(99.6 - (9 - i) * 7.6 - u * 10.8);
         out.push(bead(cx, y, i < 5, `${k}${i}`));
       }
       return out;
@@ -88,8 +91,7 @@ export default {
         <rect x="100" y="98" width="14" height="5" rx="1.4" fill={PAL.woodShade} />
         {/* Two rods with ten beads each: five red, five white */}
         <path d="M16 44H104M16 70H104" stroke={PAL.steel} strokeWidth="2" />
-        {row(44, 5, 'a')}
-        {row(70, 2, 'b')}
+        <Film ms={4400} draw={(t) => <>{row(t, 0.06, 44, 5, 'a')}{row(t, 0.72, 70, 2, 'b')}</>} />
         <Shine d="M13 30V52" width={2} opacity={0.7} />
       </g>
     );

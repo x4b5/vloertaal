@@ -54,7 +54,7 @@ export const groeven = teken('boormachine-groeven', (p) => {
   for (let x = -58; x < 122; x += 17) p.p(`M${x} 148H${x + 7}L${x + 17} 168H${x + 9}Z`, '#4d5860', { o: 0.75 });
 });
 
-export const ladder = teken('ladder', (p) => {
+export const laddermuur = teken('laddermuur', (p) => {
   // wall
   const W = plane([300, 30], [448, 52], [448, 432], [300, 444]);
   p.grond(230, 440, 206, 16, 0.35);
@@ -78,10 +78,12 @@ export const ladder = teken('ladder', (p) => {
   // wall end (thickness)
   // ladder shadow on wall
   p.p('M300 92L322 62L342 66L300 128Z', '#2a120a', { o: 0.3 });
-  // ladder: rails from foot to top; two rails in perspective
-  const A0: Pt = [84, 430];
+});
+/** At about 75 degrees: a quarter of its height from the wall. */
+export const ladderLos = teken('ladder', (p) => {
+  const A0: Pt = [150, 430];
   const A1: Pt = [262, 40];
-  const B0: Pt = [166, 440];
+  const B0: Pt = [226, 440];
   const B1: Pt = [330, 46];
   const at = (P: Pt, Q: Pt, t: number): Pt => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
   const bar = (P: Pt, Q: Pt, w: number, f: string, x: Opt = {}) => {
@@ -118,3 +120,4 @@ export const ladder = teken('ladder', (p) => {
     p.p(`M${P[0] - 13} ${P[1] - 14}L${P[0] + 12} ${P[1] - 5}L${P[0] + 14} ${P[1] + 8}H${P[0] - 20}Z`, '#23292e');
   }
 });
+export const ladder = () => <>{laddermuur()}{ladderLos()}</>;

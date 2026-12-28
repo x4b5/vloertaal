@@ -7,9 +7,10 @@ import { mitella, mitellaBand } from './echt/lijfdingen';
 import { bloeddruppel, bloedplas, snee } from './echt/veilig';
 import { ziekenhuis } from './echt/gebouwtjes';
 import { type JSX, type ReactNode } from 'react';
-import { Box, Ground, Hand, PAL, SKIN, Shade, limb } from './kit';
+import { Box, Ground, Hand, limb, PAL, r1, Shade, SKIN } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
+import { Film } from './film';
 
 /**
  * Word pictures, group 19 (keyed by id): "Een ongeluk melden" (l.accident), "gevaarlijk"
@@ -20,7 +21,6 @@ import { Bust } from './bust';
  * longer looks like the warning triangle of "pas op". See docs/tekenstijl.md and ./kit.tsx.
  */
 
-const r1 = (n: number) => Math.round(n * 10) / 10;
 
 /** Draws `art` in the bust's own 120 x 134 box, placed like <Bust x y scale>. */
 function InBust({ x, y, scale, children }: { x: number; y: number; scale: number; children: ReactNode }) {
@@ -90,7 +90,13 @@ export default {
       {/* The index finger, seen from the side (5 December 2026, pose "press"), blood dripping off its tip */}
       <Hand pose="press" x={17.3} y={38.7} rotate={90} scale={1.1} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={30} />
       {snee()}
-      {bloeddruppel()}
+      <Film ms={4200} draw={(t) => {
+        // The drop hangs, lets go and falls faster and faster into the pool
+        const q = (((t - 1) * 2 + 0.6) % 1 + 1) % 1;
+        const y = t >= 1 ? 0 : -14 + 38 * Math.max(0, (q - 0.28) / 0.72) ** 1.300;
+        const s = Math.min(1, 0.3 + q * 2.500);
+        return <>{y < 23 && <g transform={`translate(70 ${r1(62 + y)}) scale(${s.toFixed(2)}) translate(-70 -62)`}>{bloeddruppel()}</g>}</>;
+      }} />
       {bloedplas()}
     </g>
   ),

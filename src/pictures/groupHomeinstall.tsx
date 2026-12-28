@@ -23,7 +23,6 @@ import filter from './homeinstall/filter';
 import schaduw from './homeinstall/schaduw';
 import dak from './homeinstall/dak';
 import dakpan from './homeinstall/dakpan';
-import dakgoot from './homeinstall/dakgoot';
 import ankerpunt from './homeinstall/ankerpunt';
 import harnas from './homeinstall/harnas';
 import wind from './homeinstall/wind';
@@ -49,7 +48,6 @@ export default {
   ...schaduw,
   ...dak,
   ...dakpan,
-  ...dakgoot,
   ...ankerpunt,
   ...harnas,
   ...wind,

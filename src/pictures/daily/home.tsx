@@ -9,8 +9,9 @@ import { burenBank, burenhuis } from '../echt/bijplekken';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
 import { Arrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN } from '../kit';
+import { Ground, Hand, PAL, r1, SKIN } from '../kit';
 import { Coin, House, Key, Sheet } from './parts';
+import { Film, Langs } from '../film';
 
 /** A bolt of electricity, its middle at (x, y). */
 const Bolt = ({ x, y, s = 1, color = PAL.yellow }: { x: number; y: number; s?: number; color?: string }) => <path transform={`translate(${x} ${y}) scale(${s})`} d="M3 -14L-8 2H-1L-4 14L8 -3H1Z" fill={color} stroke={PAL.yellowDark} strokeWidth="1.2" strokeLinejoin="round" />;
@@ -96,14 +97,20 @@ export default {
 
   // "het onderhoud": the maintenance — Bram on a ladder paints the window frame of the house, tools at his feet.
   'w.onderhoud': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {verfMuur()}
-      <Figure who="bram" x={51.5} y={81} s={0.74} step={0.1} expr="pleased" near={[[15, -61], [18, -58]]} far={[[-20, -62], [-14.6, -51]]}>
-        <g transform="translate(-4 0)">
-        <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.5 -61.5H29.5V-54.5H26.5Z" fill={PAL.steel} /><path d="M29.5 -61.5L36 -60.5Q37.5 -58 36 -55.5L29.5 -54.5Z" fill={PAL.green} />
+    <Film ms={3600} draw={(t) => {
+      // The brush goes down along the frame, with the wood
+      const y = t >= 1 ? 0 : 6 - 6 * Math.cos(t * Math.PI * 6);
+      return (
+        <g strokeLinecap="round" strokeLinejoin="round">
+          {verfMuur()}
+          <Figure who="bram" x={51.5} y={81} s={0.74} step={0.1} expr="pleased" near={[[15, r1(-61 + y * 0.6)], [18, r1(-58 + y)]]} far={[[-20, -62], [-14.6, -51]]}>
+            <g transform={`translate(-4 ${r1(y)})`}>
+            <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.5 -61.5H29.5V-54.5H26.5Z" fill={PAL.steel} /><path d="M29.5 -61.5L36 -60.5Q37.5 -58 36 -55.5L29.5 -54.5Z" fill={PAL.green} />
+            </g>
+          </Figure>
         </g>
-      </Figure>
-    </g>
+      );
+    }} />
   ),
 
   // "de buren": the neighbours — two houses side by side; from both windows a person waves to the other.
@@ -158,10 +165,12 @@ export default {
   // "zuinig": economical (memory picture) — a hand turns the light off; the lamp over it is dark, and a green leaf.
   'w.zuinig': () => (
     <g strokeLinecap="round" strokeLinejoin="round">
-      <path d="M40 8V22" stroke={PAL.steelDark} strokeWidth="3" /><path d="M20 44Q22 22 40 22T60 44Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><path d="M32 45A8 8 0 0 0 48 45Z" fill={PAL.mist} />
+      <Film ms={3000} draw={(t) => t < 0.52 ? <path d="M22 46L8 58H72L58 46Z" fill={PAL.yellowLight} opacity=".7" /> : <g />} />
+      <path d="M40 8V22" stroke={PAL.steelDark} strokeWidth="3" /><path d="M20 44Q22 22 40 22T60 44Z" fill={PAL.slate} stroke={PAL.steelDark} strokeWidth="1.4" /><Film ms={3000} draw={(t) => <path d="M32 45A8 8 0 0 0 48 45Z" fill={t < 0.52 ? PAL.yellow : PAL.mist} />} />
       <path d="M96 14Q110 34 92 44Q74 48 74 32Q78 20 96 14Z" fill={PAL.leaf} /><path d="M96 14Q110 34 92 44Q88 45 84 44.6Q98 32 96 14Z" fill={PAL.leafShade} /><path d="M94 20Q84 32 74 50" stroke={PAL.leafShade} strokeWidth="2.4" fill="none" />
       <rect x="16" y="58" width="40" height="48" rx="4" fill={PAL.white} stroke={PAL.mist} strokeWidth="2" /><rect x="25" y="67" width="22" height="30" rx="2" fill={PAL.paperShade} /><path d="M25 82H47V95Q47 97 45 97H27Q25 97 25 95Z" fill={PAL.white} stroke={PAL.line} strokeWidth="1" />
-      <Hand pose="press" x={74} y={92} rotate={-86} scale={0.86} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={70} mirror />
+      {/* The finger pushes, and the light goes out */}
+      <Langs ms={3000} weg={[[0, 18, 7], [0.1, 18, 7], [0.42, 2, 0.5], [0.5, -1, 0], [0.62, -1, 0]]}><Hand pose="press" x={74} y={92} rotate={-86} scale={0.86} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={90} mirror /></Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

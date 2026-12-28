@@ -1,14 +1,16 @@
-import { gevallenBlik, plas } from './echt/vijftiende';
+import { gevallenBlik, plas, plasStraal } from './echt/vijftiende';
 import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
 import { benzine } from './echt/apparaten';
 import { motor } from './echt/alledag';
 import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Ground, Hand, Motion, Move, PAL, r1, Shade, SKIN, Sparkle } from './kit';
 import { Auto } from './echt/voertuigen';
 import { motorkap } from './echt/weg';
 import { lamp, stoel } from './echt/spullen';
+import { Film } from './film';
+import { recht, zacht } from './gang';
 
 /**
  * Word pictures, group 49 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -116,40 +118,57 @@ export default {
   // On the intro card: the can tips over, then the stream, the puddle and the splashes appear.
   // On the intro card it plays once and slowly (it happens once: something spills).
   'w.morsen': () => (
-    <g>
-      <Move kind="show" once>{plas()}</Move>
-      <Move kind="turn" turn={-30} at={[10, 78]}>{gevallenBlik()}</Move>
-      {/* Splashes */}
-      <Move kind="show">
-        <Drop x={98} y={72} s={11} />
-        <Drop x={86} y={58} s={8} />
-      </Move>
-    </g>
+    <Film ms={3400} draw={(t) => {
+      // The can falls over on its side, bounces a little; the oil runs out and spreads
+      const om = -78 * (1 - recht(t, 0.06, 0.3) ** 2) + (t < 0.46 ? -9 * Math.sin(Math.PI * recht(t, 0.3, 0.42)) : 0);
+      const u = zacht(t, 0.32, 0.96);
+      const spat = zacht(t, 0.3, 0.44);
+      return (
+        <g>
+          {u > 0 && <g transform={`translate(68 95) scale(${r1((0.2 + 0.8 * u) * 100) / 100}) translate(-68 -95)`}>{plas()}</g>}
+          {t > 0.3 && <g transform={`translate(0 ${r1(74 * (1 - spat))}) scale(1 ${r1(spat * 100) / 100})`}>{plasStraal()}</g>}
+          <g transform={`translate(${r1(-0.26 * om)} 0) rotate(${r1(om)} 16 84)`}>{gevallenBlik()}</g>
+          {/* Splashes */}
+          {t > 0.34 && <g transform={`translate(${r1(-18 * (1 - spat))} ${r1(16 * (1 - spat))})`}>
+            <Drop x={98} y={72} s={11} />
+            <Drop x={86} y={58} s={8} />
+          </g>}
+        </g>
+      );
+    }} />
   ),
 
   // "de lap": the rag — a yellow cloth spread under a flat hand wipes along a grey worktop towards a
   // brown dirty spot on the right; behind it the top is clean and shines. A clean, folded cloth is "de
   // doek".
   'w.lap': () => (
-    <g strokeLinecap="round" strokeLinejoin="round">
-      {/* The worktop, seen from the front and a little above */}
-      <path d="M4 62H116V92H4Z" fill={PAL.mist} />
-      <rect x="4" y="92" width="112" height="10" rx="1.6" fill={PAL.steel} />
-      {/* The dirty spot ahead of the rag */}
-      <g fill={PAL.brown} opacity=".85">
-        <path d="M84 70Q92 64 102 68Q112 72 108 80Q104 88 94 86Q82 84 84 70Z" />
-        <circle cx="80" cy="84" r="2.6" />
-        <circle cx="112" cy="66" r="2" />
-      </g>
-      {/* The clean, shining track behind it */}
-      <path d="M10 70H40" stroke={PAL.white} strokeWidth="3" />
-      <path d="M14 80H38" stroke={PAL.white} strokeWidth="3" />
-      <Sparkle x={18} y={74} r={6} color={PAL.white} />
-      <Motion x={34} y={58} dir={180} spread={40} n={3} len={10} gap={7} color={PAL.line} width={3.2} />
-      {poetsdoek()}
-      {/* The hand flat on it, palm down, the arm from the top left */}
-      <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={76} />
-    </g>
+    <Film ms={3800} draw={(t) => {
+      // The rag goes to the right over the dirt, flat under the hand; behind it the top is clean
+      const x = -26 * (1 - zacht(t, 0.08, 0.92)) + (t >= 1 ? 0 : 2.5 * Math.sin(t * 40) * (1 - t));
+      return (
+        <g strokeLinecap="round" strokeLinejoin="round">
+          {/* The worktop, seen from the front and a little above */}
+          <path d="M4 62H116V92H4Z" fill={PAL.mist} />
+          <rect x="4" y="92" width="112" height="10" rx="1.6" fill={PAL.steel} />
+          {/* The dirty spot ahead of the rag */}
+          <clipPath id="lap-vuil"><rect x={r1(58 + x)} y="50" width="90" height="50" /></clipPath>
+              <g fill={PAL.brown} opacity=".85">
+            {t < 1 && <path clipPath="url(#lap-vuil)" d="M26 72Q40 62 58 67Q74 63 88 68V84Q74 90 60 85Q42 90 30 84Q22 80 26 72Z" />}
+                <path d="M84 70Q92 64 102 68Q112 72 108 80Q104 88 94 86Q82 84 84 70Z" />
+            <circle cx="80" cy="84" r="2.6" />
+            <circle cx="112" cy="66" r="2" />
+          </g>
+          {/* The clean, shining track behind it */}
+          <path d={`M10 70H${r1(40 + x)}`} stroke={PAL.white} strokeWidth="3" />
+          <path d={`M12 80H${r1(38 + x)}`} stroke={PAL.white} strokeWidth="3" />
+          <Sparkle x={18} y={74} r={6} color={PAL.white} />
+          <Motion x={34} y={58} dir={180} spread={40} n={3} len={10} gap={7} color={PAL.line} width={3.2} />
+          <g transform={`translate(${r1(x)} 0)`}>{poetsdoek()}
+          {/* The hand flat on it, palm down, the arm from the top left */}
+          <Hand pose="side" x={40} y={44} rotate={124} scale={0.8} skin={SKIN.amina} sleeve={[PAL.navyLight, PAL.navyShade]} arm={76} /></g>
+        </g>
+      );
+    }} />
   ),
 
 } as Record<string, () => JSX.Element>;

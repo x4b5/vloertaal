@@ -1,5 +1,7 @@
+import { Film } from '../film';
+import { zacht } from '../gang';
 import type { ReactNode } from 'react';
-import { Motion } from '../kit';
+import { Motion, r1 } from '../kit';
 import { teken, tint, type Teken } from './teken';
 
 /**
@@ -449,15 +451,23 @@ export const Bijten = ({ children }: { children: ReactNode }) => (
 /** A horse that kicks out behind: on its forelegs, its head down. */
 const paard = teken('paard', (p) => {
   const c = '#8f5227';
-  const M = '#2e1a12';
   p.grond(176, 420, 130, 18, 0.42);
   const hoef = (x: number, y: number, r: number) => p.p('M-17 -4H17L23 20H-21Z', p.lin(-20, 0, 22, 0, [0, '#7d7068'], [1, '#2b2320']), { t: `translate(${x} ${y}) rotate(${r})` });
   const been = (d: string, a: [number, number, number, number], ver: boolean) => p.p(d, p.lin(...a, [0, tint(c, ver ? -0.35 : 0.3)], [0.5, tint(c, ver ? -0.45 : 0)], [1, tint(c, -0.55)]));
   // The far legs
   been('M176 262C182 306 190 332 192 352C196 376 196 388 196 398H222C224 384 220 366 218 350C220 326 232 296 236 262Z', [184, 0, 232, 0], true);
   hoef(210, 400, 0);
+});
+const paardVer = teken('paard-ver', (p) => {
+  const c = '#8f5227';
+  const hoef = (x: number, y: number, r: number) => p.p('M-17 -4H17L23 20H-21Z', p.lin(-20, 0, 22, 0, [0, '#7d7068'], [1, '#2b2320']), { t: `translate(${x} ${y}) rotate(${r})` });
+  const been = (d: string, a: [number, number, number, number], ver: boolean) => p.p(d, p.lin(...a, [0, tint(c, ver ? -0.35 : 0.3)], [0.5, tint(c, ver ? -0.45 : 0)], [1, tint(c, -0.55)]));
   been('M318 178C346 214 368 226 392 226C414 222 430 216 446 212L442 188C424 194 408 200 396 198C384 184 372 160 358 142Z', [370, 170, 380, 232], true);
   hoef(450, 199, -100);
+});
+const paardLijf = teken('paard-lijf', (p) => {
+  const c = '#8f5227';
+  const M = '#2e1a12';
   // The tail flung up
   p.p('M338 104C340 62 372 24 424 26C446 28 460 42 462 62C440 50 424 54 410 66C388 86 376 112 356 130Z', p.lin(340, 30, 440, 100, [0, '#5e3a28'], [0.5, M], [1, '#120a07']));
   for (const d of ['M352 108C360 72 390 44 430 44', 'M346 110C352 78 374 50 404 38', 'M362 116C376 84 400 62 440 54']) p.l(d, '#8a5d44', 3, { o: 0.6 });
@@ -467,10 +477,20 @@ const paard = teken('paard', (p) => {
     p.gloed(324, 118, 44, 26, '#ffdcb5', 0.6).gloed(196, 172, 60, 16, '#ffdcb5', 0.45).gloed(250, 250, 70, 26, '#2c1206', 0.4).gloed(150, 240, 26, 40, '#2c1206', 0.25);
     p.l('M282 122C274 150 280 184 300 206M148 188C140 214 144 244 158 266', tint(c, -0.6), 5, { o: 0.4 });
   });
-  // The near hind leg, kicked straight out
+});
+const paardNa = teken('paard-na', (p) => {
+  const c = '#8f5227';
+  const hoef = (x: number, y: number, r: number) => p.p('M-17 -4H17L23 20H-21Z', p.lin(-20, 0, 22, 0, [0, '#7d7068'], [1, '#2b2320']), { t: `translate(${x} ${y}) rotate(${r})` });
+  const been = (d: string, a: [number, number, number, number], ver: boolean) => p.p(d, p.lin(...a, [0, tint(c, ver ? -0.35 : 0.3)], [0.5, tint(c, ver ? -0.45 : 0)], [1, tint(c, -0.55)]));
   been('M306 112C330 88 366 92 382 118C396 134 410 138 428 128L456 114L466 138C446 150 430 160 412 166C382 170 336 176 306 168Z', [380, 100, 396, 170], false);
   p.l('M392 136C402 146 414 148 424 142', tint(c, -0.55), 4, { o: 0.6 });
   hoef(462, 124, -116);
+});
+const paardVoor = teken('paard-voor', (p) => {
+  const c = '#8f5227';
+  const M = '#2e1a12';
+  const hoef = (x: number, y: number, r: number) => p.p('M-17 -4H17L23 20H-21Z', p.lin(-20, 0, 22, 0, [0, '#7d7068'], [1, '#2b2320']), { t: `translate(${x} ${y}) rotate(${r})` });
+  const been = (d: string, a: [number, number, number, number], ver: boolean) => p.p(d, p.lin(...a, [0, tint(c, ver ? -0.35 : 0.3)], [0.5, tint(c, ver ? -0.45 : 0)], [1, tint(c, -0.55)]));
   // The near foreleg, straight
   been('M108 238C108 286 122 318 126 346C124 372 128 386 128 398H156C158 384 156 366 154 346C158 316 176 284 176 244Z', [112, 0, 172, 0], false);
   p.l('M126 342Q140 350 154 342', tint(c, -0.55), 4, { o: 0.6 });
@@ -491,7 +511,17 @@ const paard = teken('paard', (p) => {
 });
 export const trappen = () => (
   <g>
-    <g transform="translate(0 9.4) scale(.91)">{paard()}</g>
+    <Film ms={3000} draw={(t) => {
+      // Twice the hind legs come in under the rump and shoot out; the body tips over the forelegs with them
+      const p = t >= 1 ? 1 : (t * 2) % 1;
+      const in_ = p < 0.5 ? zacht(p, 0.04, 0.42) : 1 - zacht(p, 0.5, 0.64);
+      const been = (k: number) => `rotate(${r1(k * in_)} 84 34)`;
+      return (
+        <g transform={`translate(0 9.400) scale(.91) rotate(${r1(5 * in_)} 36 104)`}>
+          <g transform={been(48)}>{paardVer()}</g>{paard()}{paardLijf()}<g transform={been(56)}>{paardNa()}</g>{paardVoor()}
+        </g>
+      );
+    }} />
     <Motion x={107} y={29} dir={-24} spread={70} n={3} len={5} gap={3} color="#d5382c" width={2.8} />
   </g>
 );

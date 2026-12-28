@@ -3,6 +3,7 @@ import { Telefoon } from '../echt/vast';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
 import { PAL, Shade } from '../kit';
+import { Langs } from '../film';
 
 /** A grey waste bin (the delete sign of a phone): a tapered body with grooves, and its lid lifted open. */
 function Bin({ x, y, w, h }: { x: number; y: number; w: number; h: number }) {
@@ -33,7 +34,8 @@ export default {
       <Telefoon x={10} y={26} w={46} h={80}>
         <rect x={17} y={46} width={32} height={30} rx="2" fill="none" stroke={PAL.line} strokeWidth="2.4" strokeDasharray="5 4" />
       </Telefoon>
-      <Photo x={72} y={54} w={26} h={24} rot={10} />
+      {/* Off the phone, along the arrow, into the bin */}
+      <Langs ms={2800} at={[85, 66]} weg={[[0, -52, -5, -10], [0.18, -52, -5, -10], [0.46, -26, -36, 0], [0.62, -8, -34, 6], [0.84, 0, 0]]}><Photo x={72} y={54} w={26} h={24} rot={10} /></Langs>
       <Bin x={66} y={72} w={36} h={34} />
       <CurveArrow from={[36, 42]} to={[79, 53]} bend={22} color={PAL.sky} width={7} head={12} />
     </g>

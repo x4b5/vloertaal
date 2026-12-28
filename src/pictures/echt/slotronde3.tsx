@@ -1,3 +1,5 @@
+import { Film } from '../film';
+import { r1 } from '../kit';
 import { blok, teken } from './teken';
 
 /** Still more things of the last strict round (25 December 2026), in "Echt licht": a cow shed, a letter box, a paper bin, a toilet brush, a broken bottle, an empty shop shelf, sun cream, a month sheet. */
@@ -33,11 +35,18 @@ export const papierton = teken('papierton', (p) => {
 });
 
 /** A toilet brush lifted half out of its white pot; bristles are single hairs, the handle is steel. */
-export const wcborstel = teken('wcborstel', (p) => {
-  p.grond(226, 426, 92, 14); p.p('M140 262C140 240 308 240 308 262C308 286 140 286 140 262Z', '#39434a').p('M232 200L300 34C306 22 328 30 324 44L256 210Z', p.lin(270, 100, 296, 112, [0, '#77858f'], [0.35, '#ffffff'], [0.7, '#b5c0c6'], [1, '#59646c'])).p('M292 54L302 30C308 16 332 26 328 40L318 64Z', p.lin(292, 40, 326, 54, [0, '#39434a'], [0.4, '#77858f'], [1, '#12181c']));
+const wcbeker = teken('wcborstel', (p) => {
+  p.grond(226, 426, 92, 14); p.p('M140 262C140 240 308 240 308 262C308 286 140 286 140 262Z', '#39434a');
+});
+const wcsteel = teken('wcsteel', (p) => {
+  p.p('M232 200L300 34C306 22 328 30 324 44L256 210Z', p.lin(270, 100, 296, 112, [0, '#77858f'], [0.35, '#ffffff'], [0.7, '#b5c0c6'], [1, '#59646c'])).p('M292 54L302 30C308 16 332 26 328 40L318 64Z', p.lin(292, 40, 326, 54, [0, '#39434a'], [0.4, '#77858f'], [1, '#12181c']));
   p.p('M176 214C190 178 250 184 268 208C284 232 270 274 224 282C182 280 164 244 176 214Z', '#c9d3d8'); for (let i = 0; i < 110; i++) { const a = i * 2.39996; const q = Math.sqrt((i + 1) / 110); const x = 224 + Math.cos(a) * q * 46; const y = 232 + Math.sin(a) * q * 42; const l = 11 + (i % 5) * 3; p.l(`M${x} ${y}L${x + Math.cos(a) * l} ${y + Math.sin(a) * l}`, i % 3 === 0 ? '#ffffff' : i % 3 === 1 ? '#98a5ad' : '#e4eaed', 2.6); }
+});
+const wcvoor = teken('wcvoor', (p) => {
   p.p('M140 262C146 288 302 288 308 262L290 408C286 428 162 428 158 408Z', p.lin(140, 0, 308, 0, [0, '#dfe5e8'], [0.25, '#ffffff'], [0.6, '#eef1f3'], [1, '#98a5ad'])).l('M140 262C146 288 302 288 308 262', '#ffffff', 7).l('M141 268C152 294 296 294 307 268', '#aab5bc', 2.6).l('M166 306L174 392', '#ffffff', 8).l('M158 404C170 420 278 420 290 404', '#aab5bc', 3);
 });
+/** The brush goes up and down in its holder. */
+export const wcborstel = () => <>{wcbeker()}<Film ms={3400} draw={(t) => { const op = 4 - 4 * Math.cos(t * Math.PI * 6); return <g transform={`translate(${r1(op * 0.38)} ${r1(-op * 0.92)}) rotate(${r1(3 * Math.sin(t * Math.PI * 6))} 56 58)`}>{wcsteel()}</g>; }} />{wcvoor()}</>;
 
 /** A green bottle broken on the floor: the neck with its sharp edge, curved shards, splinters. */
 export const flesscherven = teken('flesscherven', (p) => {

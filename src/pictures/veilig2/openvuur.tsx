@@ -1,6 +1,6 @@
 import { aansteker, aanstekervlam } from '../echt/veertiende';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { Brandt } from '../stroomt';
 
 export default {
   // "open vuur": open fire — a big flame from a plain lighter: a blue lighter body with a steel wind hood
@@ -9,7 +9,7 @@ export default {
   // Once and slowly: the flame comes up from the lighter (it is lit).
   'w.openvuur': () => (
     <g>
-      <Move kind="sag" grow={0.3} once>{aanstekervlam()}</Move>
+      <Brandt at={[56, 59]}>{aanstekervlam()}</Brandt>
       {aansteker()}
     </g>
   ),

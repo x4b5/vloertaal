@@ -1,4 +1,4 @@
-import { Strijkt } from '../film';
+import { Langs, Strijkt } from '../film';
 import { Move } from '../kit';
 import { at, blok, r1, teken, tint, type Teken } from './teken';
 
@@ -159,11 +159,13 @@ export const Blazer = teken('bladblazer', (p) => {
 
 /* ---- The plug, the hex key ---- */
 
-export const stekker = teken('stekker', (p) => {
+export const stopcontactZij = teken('stekker', (p) => {
   // The socket on the wall, seen from its side a little
   p.p('M388 104L456 92Q466 92 466 102V346Q466 356 456 356L388 340Q382 338 382 330V114Q382 106 388 104Z', p.lin(382, 0, 466, 0, [0, '#ffffff'], [1, '#c9ced0']), { stroke: '#a3abb0', sw: 2.5 });
   p.e(424, 222, 29, 74, '#a9b1b6').e(427, 222, 25, 67, p.lin(400, 0, 452, 0, [0, '#8b959b'], [0.6, '#d4d9dc'], [1, '#eef0f1']));
   p.e(428, 194, 6, 11, '#14181b').e(428, 250, 6, 11, '#14181b').p('M416 156H434V166H416ZM416 278H434V288H416Z', '#b98a2c');
+});
+export const stekkerLos = teken('stekker1', (p) => {
   // The cable
   p.l('M112 226C40 226 30 300 70 336C110 372 200 350 220 408', '#14181b', 24).l('M110 221C38 222 24 300 66 338', '#6b777f', 6, { o: 0.8 });
   // The two pins and the earth clips
@@ -175,6 +177,8 @@ export const stekker = teken('stekker', (p) => {
   p.p('M286 150H304Q318 150 318 164V290Q318 304 304 304H286Z', p.lin(0, 150, 0, 304, [0, '#a9b3b9'], [0.4, '#6b777f'], [1, '#20272c']));
   for (let x = 204; x < 270; x += 18) p.l(`M${x} ${196 - (x - 204) * 0.25}V${258 + (x - 204) * 0.25}`, '#14181b', 6, { o: 0.75 }).l(`M${x + 4} ${198 - (x - 204) * 0.25}V${256 + (x - 204) * 0.25}`, '#97a3ab', 2.4, { o: 0.6 });
 });
+/** The plug goes straight into the socket. */
+export const stekker = () => <>{stopcontactZij()}<Langs ms={2600} weg={[[0, -17, 0], [0.12, -17, 0], [0.3, -14, 1], [0.72, 0, 0]]}>{stekkerLos()}</Langs></>;
 /** One hex key: a six-sided steel bar bent to an L, with three of its faces in sight. */
 function sleutel(p: Teken, lang: number, dik: number, hoog: number): void {
   const R0 = dik * 1.4;

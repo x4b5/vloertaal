@@ -1,4 +1,3 @@
-import { muurplug } from './echt/veertiende';
 import { schroevendraaier } from './echt/tangen';
 import { bitje } from './echt/werktuig';
 import { type JSX } from 'react';
@@ -37,8 +36,6 @@ export default {
   // cross tip (four wings round a dark cross); small beside it the handle it clicks into: a yellow
   // bit holder with an open six-sided socket, so the bit reads as the tip of a screwdriver.
   'w.bitje': bitje,
-
-  'w.plug': () => muurplug(),
 
   // "de schroevendraaier": the screwdriver — a long screwdriver seen from the side, lying on the
   // floor: a fat green handle with grip grooves, a steel ferrule, a long thin shaft, a cross tip.

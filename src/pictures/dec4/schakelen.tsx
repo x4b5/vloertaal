@@ -1,7 +1,9 @@
-import { pook, pookSpoor, pookvoet } from '../echt/gieten';
+import { pookBalg, pookKnop, pookSteel, pookSpoor, pookvoet } from '../echt/gieten';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { PAL } from '../kit';
+import { PAL, r1 } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 export default {
   // "snel schakelen" (literally: to change gear fast): to adapt quickly — the gear lever of a car or
@@ -11,7 +13,12 @@ export default {
     <g>
       {pookvoet()}
       {pookSpoor()}
-      {pook()}
+      <Film ms={2800} draw={(t) => {
+        // The stick turns about its foot under the boot; the leather boot goes with it at the top
+        const u = 1 - zacht(t, 0.2, 0.8);
+        const om = `rotate(${r1(-49 * u)} 60 92)`;
+        return <><g transform={om}>{pookSteel()}</g><g transform={`matrix(1 0 ${(0.97 * u).toFixed(3)} 1 ${(-88.300 * u).toFixed(2)} 0)`}>{pookBalg()}</g><g transform={om}><g transform={`rotate(${r1(49 * u)} 84.500 34.500)`}>{pookKnop()}</g></g></>;
+      }} />
       <CurveArrow from={[38, 13]} to={[72, 12]} bend={8} color={PAL.sky} width={5} head={9} />
     </g>
   ),

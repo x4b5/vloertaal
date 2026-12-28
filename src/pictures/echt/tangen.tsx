@@ -1,5 +1,7 @@
-import { Move } from '../kit';
+import { Move, r1 } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** Pincers, pliers, secateurs and a screwdriver (25 December 2026), in "Echt licht": forged steel and dipped grips, each half its own part so it can close. */
 const STAAL = (p: Teken, x0: number, x1: number, donker = false) => p.lin(x0, 0, x1, 0, donker ? [0, '#8b98a1'] : [0, '#f3f6f8'], [0.45, donker ? '#59646c' : '#aab5bc'], [1, donker ? '#20282e' : '#59646c']);
@@ -58,7 +60,7 @@ const snoeiLos = teken('snoei-los', (p) => p.g(ST, () => {
   greep(p, 'M12 30C2 62 -18 90 -34 130C-46 162 -46 200 -48 232C-50 254 -84 252 -84 230C-86 186 -82 140 -64 98C-50 66 -44 44 -40 18C-34 4 16 14 12 30Z', -86, 10, '#d5392d'); p.l('M-32 26C-38 58 -58 92 -68 128C-76 162 -74 198 -72 232', '#ffd3ca', 5, { o: 0.75 }).l('M4 40C-8 70 -26 98 -40 132C-48 160 -50 196 -52 228', '#12181c', 6, { o: 0.45 });
 }));
 const snoeiAs = teken('snoei-as', (p) => naald(p, 252, 196, 18));
-export const snoeischaar = () => <g>{snoeiVast()}<Move kind="turn" turn={-28} at={[63, 49]}>{snoeiLos()}</Move>{snoeiAs()}</g>;
+export const snoeischaar = () => <g>{snoeiVast()}<Film ms={3000} draw={(t) => <g transform={`rotate(${r1(-28 * (1 - zacht(t, 0.12, 0.3) + zacht(t, 0.42, 0.62) - zacht(t, 0.72, 0.9)))} 63 49)`}>{snoeiLos()}</g>} />{snoeiAs()}</g>;
 
 /** The cross-head screwdriver, lying: a grip with soft black ribs, the chrome shaft, the ground tip. */
 export const schroevendraaier = teken('schroevendraaier', (p) => {

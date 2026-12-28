@@ -1,7 +1,8 @@
+import { Reikt } from '../reikt';
 import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { Arrow } from '../kitMeer';
-import { Box, Motion, Move, PAL } from '../kit';
+import { Box, Motion, Move, PAL, r1 } from '../kit';
 import { Magnifier } from '../gedeeld';
 import { openHuis } from './gebouwen';
 import { blauwBoek } from './boek';
@@ -9,6 +10,8 @@ import { fietsLek } from './rijwielen';
 import { hefpalen } from './slotronde';
 import { metselwerk } from './steen';
 import { blok, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** Out of the critical review of 26 December 2026 (group 3): what could not be so in the real world. */
 
@@ -117,7 +120,23 @@ const toestel = teken('telefoonnummer', (p) => {
 });
 export const nummer = () => toestel();
 
-export const lezen = () => <g><Bust who="jada" x={60} y={118} scale={0.8} emotion="leest" tilt={6} reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: blauwBoek() }]} /></g>;
+export const lezen = () => <g><Bust who="jada" x={60} y={118} scale={0.8} emotion="leest" tilt={6} reach={[{ side: 'r', pose: 'vel', x: 100.6, y: 124.9, rotate: -34, scale: 0.5, elbow: [96, 128], samen: true }, { side: 'l', pose: 'vel', x: 19.4, y: 124.9, rotate: 34, scale: 0.5, elbow: [24, 128], mirror: true, samen: true, keep: true, hold: blauwBoek() }]} />
+  {/* A page goes over, from the right to the left */}
+  <Film ms={3000} draw={(t) => {
+    const a = Math.PI * zacht(t, 0.3, 0.82);
+    if (a <= 0 || a >= Math.PI) return <g />;
+    const [c, op] = [Math.cos(a), Math.sin(a)];
+    const x = (d: number) => r1(60 + d * c);
+    const y = (v: number, d: number) => r1(v - d * op);
+    const rij = [84, 89, 94, 99].map((v) => `M${x(12)} ${y(v, 5)}Q${x(22)} ${y(v - 3, 11)} ${x(34)} ${y(v - 3, 15)}`).join('');
+    return (
+      <g>
+        <path d={`M60 81C${x(10)} ${y(76, 6)} ${x(28)} ${y(74, 16)} ${x(39)} ${y(75, 17)}V${y(105, 17)}C${x(28)} ${y(103, 16)} ${x(12)} ${y(104, 6)} 60 109Z`} fill={c > 0 ? '#fffdf4' : '#efe8d6'} stroke="#c9bfa6" strokeWidth=".7" />
+        <path d={rij} fill="none" stroke="#6b6558" strokeWidth="1" />
+      </g>
+    );
+  }} />
+</g>;
 export const kiespijn = (wang: JSX.Element) => <Bust who="henk" look="l" x={52} y={132} scale={0.9} emotion="pain" tilt={10} bold reach={[{ side: 'r', pose: 'side', x: 74, y: 107, rotate: -24, scale: 0.72, elbow: [96, 130], hold: wang }]} />;
 export const lekkeband = () => (
   <g>
@@ -128,6 +147,6 @@ export const lekkeband = () => (
 export const nakijken = () => (
   <g>
     <Box x={6} y={62} w={46} h={44} depth={12} label />
-    <Bust who="henk" x={90} y={130} scale={0.66} bold expr="neutral" gaze={[1.6, 1.8]} tilt={-6} flip reach={[{ side: 'l', mirror: true, pose: 'hold', x: 65, y: 112, rotate: -46, scale: 0.46, elbow: [76, 124], hold: <Magnifier cx={42} cy={90} r={14} /> }]} />
+    <Reikt ms={3600} momenten={[[0, { x: 60, y: 97, elbow: [75, 116] }], [0.16, { x: 60, y: 97, elbow: [75, 116] }], [0.4, { x: 50, y: 99, elbow: [72, 117] }], [0.52, { x: 50, y: 99, elbow: [72, 117] }]]} who="henk" x={90} y={130} scale={0.66} bold expr="neutral" gaze={[1.6, 1.8]} tilt={-6} flip reach={[{ side: 'l', mirror: true, pose: 'hold', x: 65, y: 112, rotate: -46, scale: 0.46, elbow: [76, 124], hold: <Magnifier cx={42} cy={90} r={14} /> }]} />
   </g>
 );

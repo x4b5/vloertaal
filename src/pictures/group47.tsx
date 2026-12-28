@@ -1,4 +1,4 @@
-import { Strijkt } from './film';
+import { Film, Strijkt } from './film';
 import { schaarhelft, schaarschroef, takBoven, takOnder } from './echt/tuin';
 import { akker } from './echt/slotronde';
 import { plantblad } from './echt/groei';
@@ -12,6 +12,7 @@ import { Motion, Move, PAL } from './kit';
 import { tomaat } from './echt/eten';
 import { laarzen } from './echt/spullen';
 import { regenpak } from './echt/textiel';
+import { Valt } from './stroomt';
 
 /**
  * Word pictures, group 47 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -88,14 +89,14 @@ export default {
   // On the intro card the drops fall out of the cloud.
   'w.regen': () => (
     <g>
-      <Move kind="drop" dy={-26}>
+      <Valt h={38} vak={[0, 62, 120, 54]}>
         <Drop x={30} y={82} />
         <Drop x={54} y={82} />
         <Drop x={78} y={82} />
         <Drop x={40} y={101} />
         <Drop x={64} y={101} />
         <Drop x={88} y={101} />
-      </Move>
+      </Valt>
       <Wolk x={12} y={18} w={96} h={58} fill={PAL.white} shade="#aebac3" />
     </g>
   ),
@@ -111,21 +112,29 @@ export default {
   'w.regenpak': () => (
     <g>
       {regenpak()}
-      <Move kind="from" dy={-22}>
+      <Valt h={130} n={3} ms={3900} vak={[0, 0, 120, 120]}>
         <Drop x={20} y={24} s={0.8} />
         <Drop x={98} y={22} s={0.8} />
         <Drop x={104} y={88} s={0.8} />
         <Drop x={18} y={92} s={0.8} />
-      </Move>
+      </Valt>
     </g>
   ),
 
   // "het onweer": the thunderstorm — a dark cloud with a big yellow lightning bolt
   'w.onweer': () => (
-    <g>
-      <Wolk x={12} y={18} w={96} h={58} fill="#6c7a86" shade={PAL.slate} />
-      <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellowShade} transform="translate(2 1.5)" />
-      <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellow} strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="1.5" />
-    </g>
+    <Film ms={3000} draw={(t) => {
+      // The lightning flashes twice, then it stays
+      const flits = (t > 0.14 && t < 0.24) || (t > 0.5 && t < 0.6) || t > 0.78;
+      return (
+        <g>
+          <Wolk x={12} y={18} w={96} h={58} fill="#6c7a86" shade={PAL.slate} />
+          {flits && <>
+          <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellowShade} transform="translate(2 1.5)" />
+          <path d="M60 56L40 86H54L46 110L80 76H65L76 56Z" fill={PAL.yellow} strokeLinejoin="round" stroke={PAL.yellow} strokeWidth="1.5" />
+          </>}
+        </g>
+      );
+    }} />
   ),
 } as Record<string, () => JSX.Element>;

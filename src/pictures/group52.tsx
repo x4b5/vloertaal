@@ -1,20 +1,19 @@
-import { r1 } from './kit';
+import { type Pt, r1 } from './kit';
 import { Doet } from './doet';
 import { Loopt } from './loopt';
 import { tafelvlak } from './echt/aantafel';
 import { liggendBoek } from './echt/eenendertigste';
-import { drukknop } from './echt/zesentwintigste';
+import { drukknop, drukkop } from './echt/zesentwintigste';
 import { emmertje } from './echt/vierentwintigste';
 import { bakAchter, bakVoor, prulbak } from './echt/dagding';
 import { Blad } from './zitten';
 import { afzethek } from './echt/plaatsen';
 import { draaigreep, wijzerplaat } from './echt/laatste';
 import { tapStraal } from './echt/werkplaats';
-import { kanHalf } from './echt/werkplaats';
+import { kanHalf, kan } from './echt/werkplaats';
 import { kraantje } from './echt/werkplaats';
 import { kanVol } from './echt/werkplaats';
-import { deurKier } from './echt/ruimtes';
-import { deurOpen } from './echt/ruimtes';
+import { deurkruk, deurOp } from './echt/ruimtes';
 import { deuropening } from './echt/ruimtes';
 import { bolderkar } from './echt/huishoud';
 import { peerAan, peerUit } from './echt/snijden';
@@ -23,6 +22,8 @@ import { Figure } from './bust';
 import { Vuist } from './vuist';
 import { Arrow, CurveArrow } from './kitMeer';
 import { Box, Ground, Hand, Move, PAL, SKIN } from './kit';
+import { Film, Langs } from './film';
+import { loop, pose, recht, zacht } from './gang';
 
 /**
  * Word pictures, group 52 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -141,13 +142,20 @@ export default {
   // Once and slowly (it is handed over: it happens once).
   'w.geven': () => (
     <g>
-      {/* Two flat hands seen from the side, palm up (5 December 2026, pose "side") */}
-      <Hand pose="palm" x={112} y={90} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
-      <Move kind="from" dx={-22} once>
-        <Hand pose="palm" x={8} y={70} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror />
-        <Box x={24} y={40} w={24} h={21} depth={8} />
-      </Move>
-      <CurveArrow from={[62, 34]} to={[92, 62]} bend={12} color={PAL.sky} width={8} head={13} />
+      {/* He brings the box, she puts her hand under it: the moment both have it (two flat hands, palm up) */}
+      <Film ms={3000} draw={(t) => {
+        const [b, a, y] = pose(t, [0, { p: [-34, 10, 16] }], [0.16, { p: [-34, 8, 14] }], [0.66, { p: [0, 1, 5] }], [0.86, { p: [0, 0, 0] }], [1, { p: [0, 0, 0] }]).p;
+        return (
+          <>
+            <Hand pose="palm" x={r1(107 + a)} y={r1(79 + y)} rotate={-90} scale={0.9} skin={SKIN.amina} sleeve={GREEN} />
+            <g transform={`translate(${r1(b)} 0)`}>
+              <Hand pose="palm" x={15} y={80} rotate={90} scale={0.95} skin={SKIN.bram} sleeve={BLUE} mirror arm={90} />
+              <Box x={43} y={48.500} w={26} h={24} depth={9} />
+            </g>
+          </>
+        );
+      }} />
+      <CurveArrow from={[28, 34]} to={[92, 34]} bend={14} color={PAL.sky} width={8} head={13} />
     </g>
   ),
 
@@ -194,17 +202,19 @@ export default {
   'w.aanzetten': () => (
     <g>
       {peerUit()}
-      <Move kind="show" once>{peerAan()}</Move>
+      {/* The finger pushes the rocker in; only then the lamp burns */}
+      <Film ms={2600} draw={(t) => <>{t > 0.46 && peerAan()}</>} />
       <rect x="47.4" y="60" width="38" height="50" rx="3" fill="#8f999f" />
       <rect x="46" y="58" width="38" height="50" rx="3" fill="#eef1f2" stroke="#aeb7bc" strokeWidth="1" />
       <rect x="55" y="66" width="20" height="34" rx="1.6" fill={PAL.slate} />
       <path d="M55 67.6Q55 66 56.6 66H73.4Q75 66 75 67.6V83H55Z" fill="#f7f9fa" />
       <path d="M55 83H75V98.4Q75 100 73.4 100H56.6Q55 100 55 98.4Z" fill="#c3cbd0" />
       <circle cx="65" cy="93" r="1.5" fill={PAL.leaf} />
-      <Move kind="from" dx={22}>
+      <Film ms={2600} draw={(t) => <path d="M55 67.6Q55 66 56.6 66H73.4Q75 66 75 67.6V83H55Z" fill="#59656d" opacity={r1((zacht(t, 0.36, 0.46) - zacht(t, 0.56, 0.7) * 0.7) * 5) / 10} />} />
+      <Langs ms={2600} weg={[[0, 24, 5], [0.36, 1, 0.6], [0.46, -1.6, 0.4], [0.56, -1.6, 0.4]]}>
         {/* The index finger on the switch, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={104.9} y={82.6} rotate={-84} scale={0.86} skin={SKIN.henk} sleeve={NAVY} mirror />
-      </Move>
+      </Langs>
     </g>
   ),
 
@@ -215,9 +225,20 @@ export default {
   'w.opendoen': () => (
     <g>
       {deuropening()}
-      <g transform="translate(34 0)"><Move kind="grow" grow={1.35} once><g transform="translate(-34 0)">{deurOpen()}</g></Move></g>
-      <Ground cx={71} cy={114} rx={16} ry={2.600} />
-      <Figure who="bram" x={69} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[19, -59], [25.500, -52.500]]} />
+      {/* He walks along with the door, his hand on its handle */}
+      <Film ms={3200} draw={(t) => {
+        const gaat = loop(zacht(t, 0.1, 0.94), { x: 69, s: 0.86, step: 0.3, n: 2, left: true });
+        const g = 48 - 30 * ((gaat.x - 69) / 12.4);
+        const [kx, ky] = [deurkruk(g)[0] - deurkruk(48)[0], deurkruk(g)[1] - deurkruk(48)[1]];
+        const h: Pt = [25.5 - (kx - gaat.x + 69) / 0.86, -52.5 + (ky + (gaat.gang?.hop ?? 0)) / 0.86];
+        return (
+          <>
+            {deurOp(2 * Math.round(g / 2))}
+            <Ground cx={r1(gaat.x + 2)} cy={114} rx={16} ry={2.600} />
+            <Figure who="bram" {...gaat} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[r1(19 + (h[0] - 25.5) / 2), -59], [r1(h[0]), r1(h[1])]]} />
+          </>
+        );
+      }} />
       <CurveArrow from={[92, 24]} to={[30, 18]} bend={-9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -229,9 +250,21 @@ export default {
   'w.dichtdoen': () => (
     <g>
       {deuropening()}
-      <g transform="translate(34 0)"><Move kind="grow" grow={0.4} once><g transform="translate(-34 0)">{deurKier()}</g></Move></g>
-      <Ground cx={82} cy={114} rx={16} ry={2.600} />
-      <Figure who="amina" x={80} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[18, -61.500], [24.500, -58]]} />
+      {/* She walks back with it: the handle in her hand, the door goes to */}
+      <Film ms={3400} draw={(t) => {
+        const gaat = loop(1 - zacht(t, 0.1, 0.94), { x: 63.500, s: 0.86, step: 0.4, n: 2, left: true });
+        const x = t >= 1 ? 80 : gaat.x;
+        const g = 24 + 42 * ((80 - x) / 16.500);
+        const [kx, ky] = [deurkruk(g)[0] - deurkruk(24)[0], deurkruk(g)[1] - deurkruk(24)[1]];
+        const h: Pt = [24.5 - (kx - x + 80) / 0.86, -58 + (ky + (gaat.gang?.hop ?? 0)) / 0.86];
+        return (
+          <>
+            {deurOp(2 * Math.round(g / 2))}
+            <Ground cx={r1(x + 2)} cy={114} rx={16} ry={2.600} />
+            <Figure who="amina" x={r1(x)} gang={t >= 1 ? undefined : gaat.gang} y={115} s={0.86} step={0.2} left expr="neutral" gaze={[1, 0.6]} near={[[r1(18 + (h[0] - 24.5) / 2), -61.5], [r1(h[0]), r1(h[1])]]} />
+          </>
+        );
+      }} />
       <CurveArrow from={[26, 26]} to={[94, 22]} bend={9} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -241,14 +274,14 @@ export default {
   'w.drukken': () => (
     <g>
       {drukknop()}
-      <Move kind="from" dy={-22}>
+      {/* The knob goes down with the finger and comes up with it */}
+      <Film ms={2600} draw={(t) => <g transform={`translate(0 ${r1(3.600 * (zacht(t, 0.34, 0.46) - zacht(t, 0.6, 0.74)))})`}>{drukkop()}</g>} />
+      <Langs ms={2600} weg={[[0, 0, -22], [0.34, 0, 0], [0.46, 0, 3.6], [0.6, 0, 3.6], [0.74, 0, 0]]}>
         {/* The index finger on the button, seen from the side (5 December 2026, pose "press") */}
         <Hand pose="press" x={51} y={23.2} rotate={170} scale={0.84} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} />
-      </Move>
+      </Langs>
       <Arrow from={[20, 22]} to={[20, 68]} color={PAL.sky} />
-      <Move kind="show">
-        <path d="M92 62L100 56M94 72H104" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />
-      </Move>
+      <Film ms={2600} draw={(t) => <>{t > 0.44 && <path d="M92 62L100 56M94 72H104" stroke={PAL.orange} strokeWidth="3.6" strokeLinecap="round" opacity=".85" />}</>} />
     </g>
   ),
 
@@ -257,8 +290,18 @@ export default {
   'w.draaien': () => (
     <g>
       {wijzerplaat()}
-      <Move kind="turn" turn={-90} at={[60, 58]}>{draaigreep()}</Move>
-      <Hand pose="stang" x={62} y={78} scale={0.95} skin={SKIN.bram} sleeve={BLUE} arm={67} />
+      {/* The fist round the bar turns with the knob, twice; in between it lets go and takes hold again */}
+      <Film ms={3800} draw={(t) => {
+        const [knop, hand, op] = pose(t, [0, { p: [-90, -45, 0] }], [0.4, { p: [-45, 0, 0] }], [0.48, { p: [-45, -10, 3] }], [0.58, { p: [-45, -45, 0] }], [1, { p: [0, 0, 0] }]).p;
+        const a = (hand * Math.PI) / 180;
+        const [dx, dy] = [2, 20 + op];
+        return (
+          <>
+            <g transform={`rotate(${r1(knop)} 60 58)`}>{draaigreep()}</g>
+            <Hand pose="stang" x={r1(60 + dx * Math.cos(a) - dy * Math.sin(a))} y={r1(58 + dx * Math.sin(a) + dy * Math.cos(a))} rotate={r1(hand)} mouw={r1(-hand * 0.8)} scale={0.95} skin={SKIN.bram} sleeve={BLUE} arm={90} />
+          </>
+        );
+      }} />
       <CurveArrow from={[18, 40]} to={[100, 36]} bend={30} color={PAL.sky} width={8} head={13} />
     </g>
   ),
@@ -323,8 +366,15 @@ export default {
     <g>
       <g transform="translate(0 8)">
         {kraantje()}
-        <g transform="translate(14 36) scale(.68)">{kanHalf()}</g>
-        <g transform="translate(0 0)">{tapStraal()}</g>
+        <Film ms={4000} draw={(t) => {
+          // The water rises in the jug and the stream gets shorter
+          const v = t < 1 ? 4 + Math.round(38 * recht(t, 0.06, 0.94)) : 42;
+          const k = 1 + ((42 - v) * 0.4964) / 43.5;
+          return <>
+            <g transform="translate(14 36) scale(.68)">{(v === 42 ? kanHalf : kan(`kanv${v}`, v / 100))()}</g>
+            <g transform={`translate(0 39) scale(1 ${k.toFixed(3)}) translate(0 -39)`}>{tapStraal()}</g>
+          </>;
+        }} />
       </g>
       <Move kind="sag" grow={0.2}><Arrow from={[109, 98]} to={[109, 60]} color={PAL.sky} width={7} head={12} /></Move>
     </g>
@@ -346,18 +396,22 @@ export default {
       <Figure who="bram" x={24} y={108.500} s={0.96} step={0.4} expr="neutral" gaze={[1, 1]} near={[[2, -60], [14.500, -65]]} far={[[9, -56], [16.500, -49.500]]}>
         {/* The bin in card units */}
         <g transform="scale(1.0417) translate(-24 -108.5)">
-          <Move kind="turn" turn={-80} at={[40, 48]} once>
-            <g transform="translate(51 53) rotate(125) scale(.55) translate(-60 -60)">{prulbak()}</g>
-          </Move>
+          {/* He tips the bin up, shakes it, and the rubbish comes out */}
+          <Film ms={3200} draw={(t) => <g transform={`rotate(${r1(-62 * (1 - zacht(t, 0.08, 0.42)) + (t > 0.44 && t < 0.8 ? 4 * Math.sin((t - 0.44) * 52) : 0))} 40 48)`}><g transform="translate(51 53) rotate(125) scale(.55) translate(-60 -60)">{prulbak()}</g></g>} />
         </g>
         <Vuist arm={[[9, -56], [16.500, -49.500]]} skin={SKIN.bram[1]} />
       </Figure>
       <g transform="translate(18 16.5) scale(.85)">
-        <Move kind="show">
-          <PaperBall x={62} y={62} s={1.1} />
-          <path d="M74 72Q78 60 90 70Q82 72 82 78Z" fill={PAL.yellow} />
-          <rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" />
-        </Move>
+        <Film ms={3200} draw={(t) => {
+          const val = (a: number) => { const q = recht(t, a, a + 0.18); return { opacity: q > 0 ? 1 : 0, transform: `translate(${r1(-14 * (1 - q))} ${r1(-20 * (1 - q * q))}) rotate(${r1(-90 * (1 - q))} 64 66)` }; };
+          return (
+            <>
+              <g {...val(0.62)}><PaperBall x={62} y={62} s={1.1} /></g>
+              <g {...val(0.5)}><path d="M74 72Q78 60 90 70Q82 72 82 78Z" fill={PAL.yellow} /></g>
+              <g {...val(0.38)}><rect x="56" y="70" width="12" height="8" rx="1.5" fill={PAL.card} transform="rotate(-18 62 74)" /></g>
+            </>
+          );
+        }} />
         {/* The front of the container, over what fell in */}
         {bakVoor()}
       </g>

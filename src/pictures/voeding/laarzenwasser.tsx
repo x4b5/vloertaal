@@ -2,7 +2,8 @@ import { spatwater } from '../echt/achtste';
 import { laarzen } from '../echt/spullen';
 import { wasser } from '../echt/werkplaats';
 import type { JSX } from 'react';
-import { Move, Hand, PAL, SKIN } from '../kit';
+import { Hand, PAL, r1, SKIN } from '../kit';
+import { Film } from '../film';
 
 export default {
   // "de laarzenwasser": the boot washer (brushes that clean your boots) — a steel trough with blue brush rollers, green
@@ -11,10 +12,12 @@ export default {
   'w.laarzenwasser': () => (
     <g>
       {wasser()}
-      <Move kind="from" dx={-14}>
+      <Film ms={3600} draw={(t) => (
+      <g transform={`translate(${r1(5 * Math.sin(t * Math.PI * 6))} ${r1(-Math.abs(Math.sin(t * Math.PI * 6)))})`}>
         <g transform="translate(36 24) scale(.52)">{laarzen()}</g>
-      </Move>
-      {spatwater()}
+      </g>
+      )} />
+      <Film ms={3600} draw={(t) => <g transform={`translate(0 ${r1(3 * ((t * 7) % 1))})`} opacity={t >= 1 ? 1 : r1(1 - ((t * 7) % 1) * 0.7)}>{spatwater()}</g>} />
       <Hand pose="grip" x={82} y={3.500} rotate={184} scale={0.6} skin={SKIN.henk} sleeve={[PAL.navyLight, PAL.navyShade]} arm={20} />
     </g>
   ),

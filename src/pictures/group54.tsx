@@ -5,7 +5,9 @@ import { tegelkruis } from './echt/straat';
 import { vloertegel } from './echt/huisspul';
 import type { JSX } from 'react';
 import { Pose } from './poses';
-import { Ground, PAL, Shade, Shine, r1 } from './kit';
+import { Ground, PAL, r1, Shade, Shine } from './kit';
+import { Film } from './film';
+import { pose } from './gang';
 
 /**
  * Word pictures, group 54 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -118,10 +120,19 @@ export default {
           <path d={`M${iso(26, 3, T + 3).join(' ')}L${iso(26, 41, T + 3).join(' ')}M${iso(48, 3, T + 3).join(' ')}L${iso(48, 22, T + 3).join(' ')}M${iso(3, 22, T + 3).join(' ')}L${iso(68, 22, T + 3).join(' ')}`} stroke={PAL.white} strokeWidth="2.4" strokeLinecap="round" />
         </g>
         {/* Bram kneeling at the board, setting the next tile */}
+        <Film ms={3400} draw={(t) => {
+          // He brings the tile over its place and lets it down flat into the glue
+          const { p: [x, y] } = pose(t, [0, { p: [13, -9] }], [0.12, { p: [13, -9] }], [0.5, { p: [1, -7] }], [0.82, { p: [0, 0] }], [1, { p: [0, 0] }]);
+          const [hx, hy] = [-x / 0.9, y / 0.9];
+          return (
+            <>
         <Pose who="bram" x={88} y={76} s={0.9} left lean={58} expr="pleased" gaze={[1, 0.6]}
           near={[[8, 30], [-14, 27]]} far={[[18, 12], [17, 31]]} nearFoot={85}
-          nearArm={[[22, 2], [37, 9.4]]} farArm={[[12, 2], [20, 10]]} />
-        <g transform="translate(-6 43) scale(.62)">{tile(49, 23, T + 10)}</g>
+          nearArm={[[r1(22 + hx * 0.4), r1(2 + hy * 0.6)], [r1(37 + hx), r1(9.4 + hy)]]} farArm={[[12, 2], [20, 10]]} />
+        <g transform={`translate(${r1(-6 + x)} ${r1(43 + y)}) scale(.62)`}>{tile(49, 23, T + 10)}</g>
+            </>
+          );
+        }} />
       </g>
     );
   },

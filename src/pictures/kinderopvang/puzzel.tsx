@@ -1,7 +1,8 @@
 import { puzzelStuk } from '../echt/werkplaats';
 import { puzzelPlank } from '../echt/werkplaats';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
+import { Langs } from '../film';
 
 export default {
   // "de puzzel": the puzzle — a wooden toddler puzzle: a board with four shapes in their holes (a red
@@ -11,10 +12,11 @@ export default {
   'w.puzzel': () => (
     <g>
       {puzzelPlank()}
-      <Move kind="from" dy={-26} dx={6} once>
+      {/* The piece is held over its hole, turned until it fits, and put in */}
+      <Langs ms={3200} at={[93, 80]} weg={[[0, 12, -30, 34], [0.3, 1, -13, 34], [0.62, 0, -11, 0], [0.7, 0, -11, 0], [0.9, 0, 0, 0]]}>
         {puzzelStuk()}
         <Hand pose="pinch" x={101.9} y={60.3} rotate={-150} scale={0.66} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={73} />
-      </Move>
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

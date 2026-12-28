@@ -1,5 +1,6 @@
 import type { JSX } from 'react';
-import { Ground, PAL, Shade, Shine } from '../kit';
+import { Ground, PAL, Shade, Shine, r1 } from '../kit';
+import { Film } from '../film';
 
 export default {
   // "de wasmachine": the washing machine — a big stainless-steel front loader as in a hotel laundry: a
@@ -33,10 +34,14 @@ export default {
       </defs>
       <g clipPath="url(#wm-glass)">
         {/* The towels, tumbling */}
-        <path d="M42 62Q46 48 60 50Q70 44 80 54L76 70H44Z" fill={PAL.paper} />
-        <path d="M60 50Q70 44 80 54L76 66Q70 58 60 58Z" fill={PAL.paperShade} />
+        <Film ms={4000} draw={(t) => (
+          <g transform={`rotate(${r1(720 * t)} 62 65)`}>
+            <path d="M42 62Q46 48 60 50Q70 44 80 54L76 70H44Z" fill={PAL.paper} />
+            <path d="M60 50Q70 44 80 54L76 66Q70 58 60 58Z" fill={PAL.paperShade} />
+          </g>
+        )} />
         {/* The water with its bubbles */}
-        <path d="M38 70Q50 66 62 70Q74 74 86 70V90H38Z" fill={PAL.sky} opacity=".85" />
+        <Film ms={4000} draw={(t) => <path d={`M38 70Q50 ${r1(66 + 5 * Math.sin(t * 50) * (1 - t))} 62 70Q74 ${r1(74 - 5 * Math.sin(t * 50) * (1 - t))} 86 70V90H38Z`} fill={PAL.sky} opacity=".85" />} />
         <circle cx="50" cy="76" r="2.6" fill={PAL.white} opacity=".8" />
         <circle cx="70" cy="80" r="2" fill={PAL.white} opacity=".8" />
         <circle cx="60" cy="84" r="1.6" fill={PAL.white} opacity=".8" />

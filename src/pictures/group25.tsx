@@ -27,6 +27,7 @@ import { CurveArrow } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
 import { Bust } from './bust';
 import { Auto } from './echt/voertuigen';
+import { Drupt } from './stroomt';
 
 /**
  * Word pictures, group 25 (keyed by id): the Entree topics at the end of the Taal track that
@@ -344,7 +345,7 @@ export default {
   'w.olie': () => (
     <g>
       {oliekan()}
-      <Move kind="drop" dy={-18}>{oliedruppel()}</Move>
+      <Drupt at={[103, 28]} van={5} op={74} n={3}>{oliedruppel()}</Drupt>
     </g>
   ),
 

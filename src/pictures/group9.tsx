@@ -13,12 +13,14 @@ import { keuken } from './echt/plekken';
 import { Capuchon } from './leven/vreemde';
 import type { JSX } from 'react';
 import { Arrow, CurveArrow, ExclaimMark, Tick } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bubble } from './kitMeer';
 import { Bust, Figure } from './bust';
 import { BustBody } from './bustBody';
 import { Pose } from './poses';
 import { WritingHand } from './handwerk';
+import { Film } from './film';
+import { recht, zacht } from './gang';
 
 /** Word pictures, group 9 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -393,22 +395,30 @@ export default {
 
   // "de fooi": the tip — a hand drops a coin into a tip jar full of coins
   'w.fooi': () => (
-    <g>
-      {potAchter()}
-      <Munt cx={38} cy={96} r={8} />
-      <Munt cx={54} cy={98} r={8} />
-      <Munt cx={68} cy={95} r={8} />
-      <Munt cx={46} cy={84} r={8} />
-      <Munt cx={61} cy={83} r={8} />
-      <Munt cx={52} cy={70} r={8} />
-      {potVoor()}
-      {/* Coin about to drop in */}
-      <Munt cx={58} cy={20} r={9} />
-      {/* The coin between thumb and index finger, just before it lets go */}
-      <Hand pose="pinch" x={88.9} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror arm={65} />
-      <Sparkle x={98} y={64} r={7} />
-      <Sparkle x={12} y={24} r={5} />
-    </g>
+    <Film ms={3400} draw={(t) => {
+      // The coin is let go and falls on the others; the hand goes away and comes back with the next one
+      const val = recht(t, 0.2, 0.42) ** 2;
+      const weg = t < 0.44 ? 0 : 1 - zacht(t, 0.62, 0.95);
+      return (
+        <g>
+          {potAchter()}
+          <Munt cx={38} cy={96} r={8} />
+          <Munt cx={54} cy={98} r={8} />
+          <Munt cx={68} cy={95} r={8} />
+          <Munt cx={46} cy={84} r={8} />
+          <Munt cx={61} cy={83} r={8} />
+          {t > 0.42 && <Munt cx={52} cy={70} r={8} />}
+          {t <= 0.42 && val > 0.55 && <Munt cx={r1(58 - 6 * val)} cy={r1(20 + 50 * val)} r={8} />}
+          {potVoor()}
+          {/* Coin about to drop in */}
+          <g transform={`translate(${r1(60 * weg - (t < 0.42 ? 6 * val : 0))} ${r1(t < 0.42 ? 50 * val : 0)})`}>{(t > 0.42 || val <= 0.55) && <Munt cx={58} cy={20} r={9} />}</g>
+          {/* The coin between thumb and index finger, just before it lets go */}
+          <Hand pose="pinch" x={r1(88.9 + 60 * (t < 0.44 ? zacht(t, 0.3, 0.44) : weg))} y={14.1} rotate={-90} scale={0.66} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} mirror arm={65} />
+          <Sparkle x={98} y={64} r={7} />
+          <Sparkle x={12} y={24} r={5} />
+        </g>
+      );
+    }} />
   ),
 
   // "de pan": the frying pan

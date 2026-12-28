@@ -139,7 +139,7 @@ export default {
   // "het verband": the bandage — the roll goes round the hand from the wrist up to the fingers, in front and behind, and
   // each turn lies half over the one before.
   'w.verband': () => (
-    <Film ms={4800} draw={(t) => {
+    <Film ms={4600} draw={(t) => {
       const n = 4;
       const u = Math.min(1, t / 0.92) * n;
       const k = Math.min(n - 1, Math.floor(u));
@@ -175,7 +175,7 @@ export default {
   // "vervangen": to replace — the old lamp is turned out of its socket to the left and put down, the new one is turned in to
   // the right until its thread is in the socket.
   'w.vervangen': () => (
-    <Film ms={4800} draw={(t) => {
+    <Film ms={4600} draw={(t) => {
       const [ox, oy, oh, od] = langs(t, [0, 42, -30, 24, 0], [0.24, 42, -21, 24, -300], [0.42, 0, 0, 0, -300], [1, 0, 0, 0, -300]);
       const [nx, ny, nh] = langs(t, [0, 8, 90, -540], [0.5, 8, 80, -540], [0.66, 0, 10, -540], [0.94, 0, 0, 0], [1, 0, 0, 0]);
       const wrik = (h: number) => 9 * Math.sin((h * Math.PI) / 90);

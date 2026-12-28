@@ -4,8 +4,10 @@ import { lamp } from './echt/werkspul';
 import type { JSX } from 'react';
 import { Bust } from './bust';
 import { CurveArrow, Dots } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN } from './kit';
+import { Box, Ground, Hand, Motion, Move, PAL, r1, SKIN, Sparkle } from './kit';
 import { Bubble } from './kitMeer';
+import { Film } from './film';
+import { zacht } from './gang';
 
 /**
  * Word pictures, group 40 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -44,16 +46,26 @@ export default {
   'w.dichtplakken': () => (
     <g>
       <Ground cx={56} cy={106} rx={46} ry={4} />
-      <Box x={12} y={60} w={68} h={44} depth={20} />
-      {/* The roll of tape at the back end of the strip: on the intro card it rolls over the box
-          along the strip to here (taping it shut) */}
-      <Move kind="from" dx={-30} dy={8} once>
-        <Hand pose="pinch" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
-        <circle cx="68" cy="42" r="12" fill="#f6dcae" />
-        <circle cx="68" cy="42" r="11" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
-        <circle cx="68" cy="42" r="5" fill={PAL.cardDark} />
-        <Hand pose="knijp" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} />
-      </Move>
+      <Box x={12} y={60} w={68} h={44} depth={20} tape={false} />
+      {/* The roll goes over the box, turning, and the tape comes off it behind it */}
+      <Film ms={3000} draw={(t) => {
+        const q = 1 - zacht(t, 0.16, 0.94);
+        const p = r1(q);
+        return (
+          <>
+            <clipPath id="plakband"><path d={`M0 120V${r1(41 + 26 * q)}H120V120Z`} /></clipPath>
+            <g clipPath="url(#plakband)"><Box x={12} y={60} w={68} h={44} depth={20} /></g>
+            <g transform={`translate(${r1(-22 * p)} ${r1(20 * p)})`}>
+              <Hand pose="pinch" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} sleeve={[PAL.blue, PAL.blueShade]} arm={100} />
+              <circle cx="68" cy="42" r="12" fill="#f6dcae" />
+              <circle cx="68" cy="42" r="11" fill="none" stroke={PAL.cardShade} strokeWidth="2.4" />
+              <path d="M68 42V31.500" stroke={PAL.cardShade} strokeWidth="1.200" transform={`rotate(${r1(-140 * q)} 68 42)`} />
+              <circle cx="68" cy="42" r="5" fill={PAL.cardDark} />
+              <Hand pose="knijp" x={102} y={36} rotate={-96} scale={0.8} skin={SKIN.henk} />
+            </g>
+          </>
+        );
+      }} />
       <CurveArrow from={[22, 40]} to={[52, 20]} bend={-8} color={PAL.green} width={6} head={11} />
     </g>
   ),

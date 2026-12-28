@@ -17,8 +17,10 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust } from '../child';
 import { Arrow } from '../kitMeer';
-import { Ground, PAL, SKIN, Move } from '../kit';
+import { Ground, PAL, r1, SKIN } from '../kit';
 import { CareCross, Envelope, Hurt } from './parts';
+import { Film, Strijkt } from '../film';
+import { zacht, recht } from '../gang';
 
 /** Red spots of a rash. */
 const Spots = ({ at }: { at: [number, number][] }) => <g>{at.map(([x, y]) => <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>{vlekje()}</g>)}</g>;
@@ -49,11 +51,19 @@ export default {
   // On the intro card the drops fly off, three times: he coughs and coughs.
   'w.hoesten': () => (
     <g strokeLinecap="round">
-      <Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'rug', x: 56, y: 79, rotate: 14, scale: 0.64, elbow: [19, 108] }]} />
-      <Move kind="pulse" dx={-10}>
+      <Film ms={3200} draw={(t) => {
+        // Three coughs: each one shakes him forward, and the drops fly
+        const f = (t * 3) % 1;
+        const h = t < 1 ? zacht(f, 0.3, 0.4) - zacht(f, 0.45, 0.95) : 0;
+        const weg = t < 1 ? recht(f, 0.36, 0.95) : 0.75;
+        return <>
+      <g transform={`rotate(${r1(5 * h)} 40 114)`}><Bust who="henk" x={52} y={114} scale={0.84} emotion="sick" bold reach={[{ side: 'l', mirror: true, pose: 'rug', x: 56, y: 79, rotate: 14, scale: 0.64, elbow: [19, 108] }]} /></g>
+      {weg > 0 && <g transform={`translate(${r1(-20 * (1 - Math.min(1, weg / 0.75)))} 0)`} opacity={t < 1 ? r1(Math.min(1, (1 - weg) * 3)) : 1}>
       <path d="M80 60L88 55M80 76L88 81" stroke={PAL.sky} strokeWidth="2.600" />
       <path d="M88 60h.1M94 63h.1M91 70h.1M99 58h.1M100 72h.1M106 66h.1M96 78h.1M107 76h.1" stroke={PAL.sky} strokeWidth="2.800" />
-      </Move>
+      </g>}
+        </>;
+      }} />
     </g>
   ),
 
@@ -78,7 +88,7 @@ export default {
     <g strokeLinecap="round">
       <Onderarm from={[-14, 92]} to={[84, 78]} skin={SKIN.bram} scale={0.86} mirror />
       <Spots at={[[26, 80], [34, 90], [44, 78], [54, 88], [62, 78], [20, 92]]} />
-      <KrabHand x={52} y={79} s={0.8} rotate={16} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} />
+      <Strijkt zaag n={5} ms={2800} dx={11} dy={-1.5}><KrabHand x={52} y={79} s={0.8} rotate={16} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} /></Strijkt>
       <path d="M22 62L28 71M13 68L20 75M86 58L80 66" stroke={PAL.red} strokeWidth="3.6" />
     </g>
   ),

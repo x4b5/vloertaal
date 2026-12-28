@@ -4,13 +4,14 @@ import { blok, plane, teken, tint, type Teken } from './teken';
 /** Warning lamps, the bicycle chain, packed goods and a storey of a building (25 December 2026), in "Echt licht". */
 
 /** A beacon: ribbed glass dome over a reflector and its bulb, on a screwed black foot. Middle `x`, foot at `y`, `b` wide, `h` high. */
-function zwaai(p: Teken, x: number, y: number, b: number, h: number, kleur: string): void {
+function zwaai(p: Teken, x: number, y: number, b: number, h: number, kleur: string, aan = true): void {
   const r = b / 2;
+  if (!aan) kleur = tint(kleur, -0.34);
   const kap = `M${x - r} ${y - 34}V${y - h + r * 0.9}C${x - r} ${y - h + r * 0.24} ${x - r * 0.6} ${y - h} ${x} ${y - h}S${x + r} ${y - h + r * 0.24} ${x + r} ${y - h + r * 0.9}V${y - 34}Z`;
-  p.gloed(x, y - h * 0.52, b * 1.05, h * 0.78, tint(kleur, 0.3), 0.55);
+  if (aan) p.gloed(x, y - h * 0.52, b * 1.05, h * 0.78, tint(kleur, 0.3), 0.55);
   p.p(kap, p.lin(x - r, 0, x + r, 0, [0, tint(kleur, 0.3)], [0.4, tint(kleur, 0.1)], [1, tint(kleur, -0.5)]));
   p.v(kap, 'none', () => {
-    p.e(x, y - h * 0.5, r * 0.8, h * 0.42, p.rad(x, y - h * 0.5, r * 0.8, h * 0.42, [0, '#fffbe6'], [0.35, tint(kleur, 0.6)], [1, kleur, 0]));
+    if (aan) p.e(x, y - h * 0.5, r * 0.8, h * 0.42, p.rad(x, y - h * 0.5, r * 0.8, h * 0.42, [0, '#fffbe6'], [0.35, tint(kleur, 0.6)], [1, kleur, 0]));
     p.p(`M${x - r * 0.42} ${y - 34}L${x - r * 0.34} ${y - h * 0.62}H${x + r * 0.34}L${x + r * 0.42} ${y - 34}Z`, tint(kleur, -0.45), { o: 0.35 });
     p.p(`M${x - 9} ${y - 36}V${y - h * 0.44}C${x - 12} ${y - h * 0.62} ${x + 12} ${y - h * 0.62} ${x + 9} ${y - h * 0.44}V${y - 36}Z`, p.lin(0, y - h * 0.6, 0, y - 36, [0, '#ffffff'], [1, '#ffe9a8']));
     for (let i = -4; i <= 4; i++) { const u = x + r * Math.sin(i * 0.36); p.l(`M${u} ${y - 34}V${y - h + r * 0.7}`, tint(kleur, -0.4), 2, { o: 0.35 }).l(`M${u + 3} ${y - 34}V${y - h + r * 0.7}`, '#ffffff', 1.4, { o: 0.25 }); }
@@ -29,14 +30,15 @@ export const zwaailamp = teken('zwaailamp', (p) => {
   zwaai(p, 240, 378, 176, 262, '#f08a1c');
 });
 /** The amber lamp on top of a machine: housing with a screen, a green and a red button. */
-export const machinelamp = teken('machinelamp', (p) => {
+/** `aan`: the lamp shines. */
+export const machinelamp = (aan = true) => teken(`machinelamp${aan}`, (p) => {
   p.p('M40 332L92 296H436L444 304V432L432 440H40Z', '#2d373e');
   p.p('M40 332L92 296H436L432 332Z', p.lin(60, 296, 430, 332, [0, '#f3f6f8'], [1, '#aab5bc'])).p(blok(40, 332, 392, 106, 5), p.lin(40, 332, 432, 438, [0, '#cfd8dc'], [0.6, '#98a5ad'], [1, '#65727b'])).l('M44 334H428', '#ffffff', 2.6, { o: 0.8 });
   p.p(blok(74, 356, 112, 60, 5), '#20282e').p(blok(82, 364, 96, 44, 2), p.lin(82, 364, 178, 408, [0, '#8fd0ee'], [1, '#2f7ca8'])).l('M92 396L112 384L128 390L148 372L168 378', '#eaf7ff', 3.4);
   for (const [x, c] of [[290, '#2f9a5c'], [356, '#cf3228']] as const) p.e(x, 388, 25, 25, '#4b565e').e(x, 386, 19, 19, p.rad(x - 6, 379, 22, 22, [0, tint(c, 0.6)], [0.5, c], [1, tint(c, -0.45)]));
   for (const [x, y] of [[52, 344], [420, 344], [52, 426], [420, 426]]) p.e(x, y, 4, 4, '#4b565e');
-  zwaai(p, 240, 322, 128, 206, '#f29a1e');
-});
+  zwaai(p, 240, 322, 128, 206, '#f29a1e', aan);
+})();
 
 /** The drive of a bicycle: chainring with its teeth and arms, the crank, the small sprocket and the chain, link by link. */
 function kettingwiel(p: Teken, x: number, y: number, r: number, n: number): void {

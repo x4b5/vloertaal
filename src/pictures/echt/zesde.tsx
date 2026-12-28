@@ -2,11 +2,13 @@ import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './tafelmens';
 import { tafelvlak } from './aantafel';
 import type { JSX } from 'react';
 import { Bust, Figure } from '../bust';
-import { Hand, Motion, Move, PAL, SKIN, limb } from '../kit';
+import { Hand, limb, Motion, Move, PAL, r1, SKIN } from '../kit';
 import { Bubble, CalPage, Clock, Tick } from '../kitMeer';
-import { ladder } from './gereedschap';
+import { ladderLos, laddermuur } from './gereedschap';
 import { blok, teken } from './teken';
 import { werkschoen } from './werkschoen';
+import { Film } from '../film';
+import { pose, zacht } from '../gang';
 
 /** Out of the critical review of 26 December 2026 (group 5): what could not be so in the real world. */
 
@@ -22,9 +24,19 @@ export const ventilatie = (kast: JSX.Element) => <g><g transform="translate(-6 -
 /** The ladder of "de ladder" stands well: a colleague holds it at the foot. */
 export const veilig = () => (
   <g>
-    <g transform="translate(6 0)">{ladder()}</g>
-    <Figure who="henk" x={24} y={110} s={0.8} step={0.35} expr="pleased" near={[[14, -55], [24, -60]]} far={[[15, -62], [29, -72]]} />
-    <Tick x={22} y={18} r={13} color={PAL.ok} shade={PAL.okShade} />
+    <Film ms={3400} draw={(t) => {
+      // The foot stays; he lets the top come against the wall. Only then it stands right: about 75 degrees
+      const h = 9 * (1 - zacht(t, 0.14, 0.72));
+      const mee = (x: number, y: number): [number, number] => [r1(x - (h * Math.PI / 180) * -y * 1.050), y];
+      const elleboog = (x: number, y: number): [number, number] => [r1(x - h * 0.42), r1(y + h * 0.2)];
+      return (
+        <>
+          <g transform="translate(6 0)">{laddermuur()}<g transform={`rotate(${r1(-h)} 47 109)`}>{ladderLos()}</g></g>
+          <Figure who="henk" x={33} y={110} s={0.8} step={0.35} expr="pleased" near={[elleboog(14, -55), mee(24, -60)]} far={[elleboog(15, -62), mee(29, -72)]} />
+          {t > 0.76 && <Tick x={22} y={18} r={13} color={PAL.ok} shade={PAL.okShade} />}
+        </>
+      );
+    }} />
   </g>
 );
 
@@ -66,9 +78,14 @@ export const verschonen = (kind: JSX.Element, plakker: JSX.Element) => (
 );
 
 /** A flannel mitt of terry cloth on a hand, wet, with foam. */
-export const washandje = teken('washandje', (p) => {
+const wasbak = teken('washandje', (p) => {
   p.grond(330, 430, 130, 14).p('M226 312H474C470 392 432 424 350 424S230 392 226 312Z', p.lin(226, 312, 474, 424, [0, '#ffffff'], [0.5, '#e4eaed'], [1, '#9dadb6'])).e(350, 312, 124, 20, '#f4f7f8').e(350, 315, 112, 15, p.lin(240, 300, 460, 330, [0, '#a9dcf5'], [1, '#4aa8e8'])).e(320, 312, 40, 5, '#ffffff', { o: 0.6 });
-  p.p('M116 332L212 340L196 480H88Z', p.lin(100, 0, 212, 0, [0, '#c98f68'], [0.4, '#f0c39c'], [1, '#b87a52']));
+});
+const wasschuim = teken('wasschuim', (p) => {
+  for (const [x, y, r] of [[300, 300, 17], [330, 292, 22], [364, 300, 15]]) p.e(x, y, r, r, p.rad(x - r / 3, y - r / 3, r * 1.2, r * 1.2, [0, '#ffffff'], [0.7, '#e3f2fa'], [1, '#a9cfe2']));
+});
+const washand = teken('washand', (p) => {
+  p.p('M116 332L212 340L190 520H80Z', p.lin(100, 0, 212, 0, [0, '#c98f68'], [0.4, '#f0c39c'], [1, '#b87a52']));
   const h = 'M92 70C120 52 214 56 240 78C252 90 250 118 247 150L226 356C224 368 214 370 204 369L102 361C92 360 86 354 86 342L76 96C76 84 82 76 92 70Z';
   p.p(h, '#1c4f78', { t: 'translate(5 7)' });
   p.v(h, p.lin(76, 60, 250, 360, [0, '#8cc6ea'], [0.45, '#3f8fc6'], [1, '#1f5f92']), () => {
@@ -78,8 +95,10 @@ export const washandje = teken('washandje', (p) => {
     p.l('M122 86C126 130 128 170 126 214M162 78C166 130 166 170 162 216M202 84C204 130 202 170 196 214', '#17486e', 7, { o: 0.28 }).p('M80 318L232 330L230 350L82 338Z', '#ffffff', { o: 0.85 });
   });
   p.l('M218 364C246 380 262 366 246 350', '#d6ecf8', 6);
-  for (const [x, y, r] of [[66, 96, 21], [92, 66, 25], [128, 50, 18], [54, 132, 14], [250, 104, 16], [266, 134, 10], [300, 300, 17], [330, 292, 22], [364, 300, 15]]) p.e(x, y, r, r, p.rad(x - r / 3, y - r / 3, r * 1.2, r * 1.2, [0, '#ffffff'], [0.7, '#e3f2fa'], [1, '#a9cfe2']));
+  for (const [x, y, r] of [[66, 96, 21], [92, 66, 25], [128, 50, 18], [54, 132, 14], [250, 104, 16], [266, 134, 10]]) p.e(x, y, r, r, p.rad(x - r / 3, y - r / 3, r * 1.2, r * 1.2, [0, '#ffffff'], [0.7, '#e3f2fa'], [1, '#a9cfe2']));
 });
+/** The hand in the mitt goes to and fro. */
+export const washandje = () => <>{wasbak()}{wasschuim()}<Film ms={3400} draw={(t) => <g transform={`rotate(${r1(7 * Math.sin(t * Math.PI * 6))} 34 122)`}>{washand()}</g>} /></>;
 
 /** A lorry with all its wheels on the plate; the post shows what it weighs. */
 const weegplaat = teken('weegplaat', (p) => {
@@ -188,9 +207,15 @@ export const zelfscankassa = (mand: JSX.Element) => (
   <g>
     {zelfscan()}
     <g transform="translate(74 38) scale(.24)">{mand}</g>
-    <Figure who="jada" x={26} y={109} s={0.98} step={0.15} expr="pleased" gaze={[1, 0.6]} near={[[15, -58], [27.4, -63]]}>
-      <g transform="translate(-26.5 -111.2) scale(1.02)">{pakmelk()}</g>
-    </Figure>
+    <Film ms={3200} draw={(t) => {
+      // The barcode goes over the glass of the scanner, from the basket side
+      const { p: [x, y] } = pose(t, [0, { p: [13, -5] }], [0.14, { p: [13, -5] }], [0.5, { p: [2, 1] }], [0.7, { p: [-4, 0] }], [1, { p: [0, 0] }]);
+      return (
+        <Figure who="jada" x={26} y={109} s={0.98} step={0.15} expr="pleased" gaze={[1, 0.6]} near={[[r1(15 + x * 0.35), r1(-58 + y * 0.6)], [r1(27.4 + x), r1(-63 + y)]]}>
+          <g transform={`translate(${r1(-26.5 + x)} ${r1(-111.2 + y)}) scale(1.02)`}>{pakmelk()}</g>
+        </Figure>
+      );
+    }} />
   </g>
 );
 

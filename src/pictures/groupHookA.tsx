@@ -2,9 +2,10 @@ import { sleutelInSlot } from './echt/ambacht';
 import { Sweat } from './gedeeld';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Motion, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Box, Ground, Hand, Motion, PAL, r1, Shade, Shine, SKIN } from './kit';
 import { Clock } from './kitMeer';
 import { Bust } from './bust';
+import { Film, Langs } from './film';
 
 /**
  * Memory pictures (Word.picture 'hook'), batch A of 12 December 2026: words that were abstract
@@ -98,9 +99,9 @@ export default {
       <Box x={14} y={18} w={20} h={18} depth={7} />
       {/* The box on its way down, tipping, the lines above it where it came from */}
       <path d="M64 44V54M74 42V54M84 46V56" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" opacity=".75" />
-      <g transform="rotate(24 74 74)">
+      <Langs ms={2200} at={[73, 74]} weg={[[0, -26, -50, -24], [0.3, -26, -50, -24], [0.48, -12, -50, -22], [0.62, -4, -38, -8]]}><g transform="rotate(24 74 74)">
         <Box x={60} y={64} w={26} h={22} depth={9} />
-      </g>
+      </g></Langs>
       <circle cx="96" cy="34" r="17" fill={PAL.redShade} />
       <circle cx="96" cy="31" r="17" fill={PAL.red} />
       <ExclaimMark x={96} y={31} size={22} color={PAL.white} />
@@ -151,11 +152,13 @@ export default {
       <circle cx="102" cy="56" r="3.4" fill={PAL.slateDark} />
       <path d="M100.6 57H103.4L104.4 66H99.6Z" fill={PAL.slateDark} />
       {/* The key being tried goes into the lock, away from us; the other keys of the bunch hang from its bow */}
+      <Film ms={3800} draw={(t) => <g transform={`rotate(${r1(t >= 1 ? 0 : 8 * Math.sin(t * Math.PI * 8) * (t > 0.44 && t < 0.56 ? 0.2 : 1))} 100 63)`}>
       <circle cx="78" cy="83" r="8" fill="none" stroke={PAL.steel} strokeWidth="3" />
       <Key x={73} y={98} rotate={100} s={0.62} />
       <Key x={82} y={97} rotate={70} s={0.62} />
       <g transform="translate(27.25 -13)">{sleutelInSlot()}</g>
-      <Hand pose="pinch" x={56} y={76} rotate={64} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={90} />
+      <Hand pose="pinch" x={56} y={76} rotate={64} scale={0.7} skin={SKIN.amina} sleeve={[PAL.orange, PAL.orangeShade]} arm={110} />
+      </g>} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

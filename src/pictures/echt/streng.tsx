@@ -168,17 +168,26 @@ export const hartRiem = teken('hartriem', (p) => {
 });
 
 /** The rim close by: a lever hooks under the bead of the tyre and lifts it over the edge. */
-export const bandlichten = teken('bandlichten', (p) => {
+const lichtband = teken('bandlichten', (p) => {
   const boog = (r: number) => `M${240 - r} 560A${r} ${r} 0 0 1 ${240 + r} 560`;
   p.v('M20 40H460V440H20Z', 'none', () => {
     for (let i = 0; i < 17; i++) { const a = Math.PI * (1.12 + i * 0.0475); p.l(`M240 560L${(240 + Math.cos(a) * 330).toFixed(1)} ${(560 + Math.sin(a) * 330).toFixed(1)}`, '#8a969e', 4).l(`M239 560L${(239 + Math.cos(a) * 330).toFixed(1)} ${(560 + Math.sin(a) * 330).toFixed(1)}`, '#f2f5f6', 1.4); }
     p.l(boog(346), '#59646c', 50, { cap: 'butt' }).l(boog(346), '#aab6bd', 42, { cap: 'butt' }).l(boog(354), '#eef2f4', 10, { cap: 'butt' }).l(boog(332), '#7d8a92', 8, { cap: 'butt' });
     p.l(boog(414), '#101518', 92, { cap: 'butt' }).l(boog(418), '#2b343a', 74, { cap: 'butt' }).l(boog(406), '#4a555d', 8, { cap: 'butt', o: 0.8 }).l(boog(434), '#59656d', 5, { cap: 'butt', o: 0.6 });
     p.l(boog(452), '#0b0f12', 22, { cap: 'butt', dash: '16 7' });
-    // The bead pulled out over the rim by the lever
-    p.p('M196 214C216 214 236 258 270 262C306 258 326 214 348 218C340 252 312 284 270 286C230 284 204 250 196 214Z', p.lin(0, 210, 0, 288, [0, '#59656d'], [0.5, '#2b343a'], [1, '#0f1417'])).l('M206 222C224 236 242 270 270 273C300 270 318 238 338 224', '#8d999f', 4, { o: 0.8 }).p('M214 214C236 214 250 246 270 248C292 246 306 214 330 216C310 204 232 204 214 214Z', '#0a0d0f');
   });
 });
+/** The bead pulled out over the rim by the lever. */
+const lichtkraal = teken('lichtkraal', (p) => {
+  p.p('M196 214C216 214 236 258 270 262C306 258 326 214 348 218C340 252 312 284 270 286C230 284 204 250 196 214Z', p.lin(0, 210, 0, 288, [0, '#59656d'], [0.5, '#2b343a'], [1, '#0f1417'])).l('M206 222C224 236 242 270 270 273C300 270 318 238 338 224', '#8d999f', 4, { o: 0.8 }).p('M214 214C236 214 250 246 270 248C292 246 306 214 330 216C310 204 232 204 214 214Z', '#0a0d0f');
+});
+/** `uit`: how far the bead of the tyre is over the rim. */
+export const bandlichten = (uit = 1) => (
+  <>
+    {lichtband()}
+    {uit > 0 && <g transform={`translate(68 56) scale(${(0.3 + 0.7 * uit).toFixed(2)} ${uit.toFixed(2)}) translate(-68 -56)`}>{lichtkraal()}</g>}
+  </>
+);
 /** The plastic lever itself, its hook under the bead. */
 export const lichter = teken('lichter', (p) => {
   const d = 'M252 214C250 200 262 192 274 194C290 196 294 208 288 220C292 270 306 340 322 398C326 418 298 426 290 408C272 350 256 280 254 232Z';

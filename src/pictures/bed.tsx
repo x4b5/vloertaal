@@ -3,7 +3,7 @@ import type { CharacterId } from '../components/Characters';
 import { Kop, type Gevoel } from './leven/kop';
 import { Bust } from './bust';
 import { toward } from './licht';
-import { Ground, PAL, SKIN, Shine } from './kit';
+import { Ground, PAL, r1, SKIN, Shine } from './kit';
 
 /** What someone wears in bed: [colour, shade]. Never their work clothes (24 December 2026). */
 export const PYJAMA: [string, string] = [PAL.mist, PAL.line];
@@ -18,10 +18,12 @@ const BLUE: [string, string, string] = [PAL.white, PAL.blueLight, PAL.blue];
  * its top up. The blanket goes from the chin over a low shoulder, along the body to the feet: no upright
  * shoulder and no clothes above it. The space above y 48 is free for the moon, a clock or a window.
  */
-export function SideBed({ head, blanket = BLUE, child = false, children }: {
+export function SideBed({ head, blanket = BLUE, child = false, adem = 0, children }: {
   head: ReactNode; blanket?: [string, string, string];
   /** A shorter body: the feet end halfway the bed. */
   child?: boolean;
+  /** Breathing in: 0 to 1. */
+  adem?: number;
   /** Something lying on the blanket. */
   children?: ReactNode;
 }) {
@@ -50,6 +52,7 @@ export function SideBed({ head, blanket = BLUE, child = false, children }: {
         <linearGradient id={id} x1="0" y1="0" x2="0" y2="1"><stop stopColor={toward(blanket[1], [255, 255, 255], 0.22)} /><stop offset=".45" stopColor={blanket[1]} /><stop offset="1" stopColor={toward(blanket[2], blanket[1] === blanket[2] ? [0, 0, 0] : [30, 40, 60], 0.12)} /></linearGradient>
         <clipPath id={`${id}c`}><path d={dek} /></clipPath>
       </defs>
+      <g transform={adem ? `translate(0 ${r1(-3.6 * adem)}) scale(1 ${(1 + 0.038 * adem).toFixed(3)})` : undefined}>
       <path d={dek} fill={`url(#${id})`} />
       <g clipPath={`url(#${id}c)`}>
         <path d={child ? 'M90 65C94 70 100 74 110 75V99H92Q95 78 90 65Z' : 'M95 62C99 58.6 107 60 110 72V99H97Q99.4 76 95 62Z'} fill={blanket[2]} opacity=".45" />
@@ -63,6 +66,7 @@ export function SideBed({ head, blanket = BLUE, child = false, children }: {
       <path d={child ? 'M46.6 94.4C46 86 46.4 77 47 69Q50 60.6 58 60Q55.6 68 57 94.6C53.6 95.8 50 93.6 46.6 94.4Z' : 'M46.6 94.4C46 86 46.4 77 47 69Q50 58 59 57Q55.6 66 57 94.6C53.6 95.8 50 93.6 46.6 94.4Z'} fill={blanket[0]} />
       <path d="M54.4 64Q52.4 74 53.4 94.6L57 94.6Q55.6 68 58 60ZM49.4 71C49 78 49.6 86 49 93.8L50.6 94C51 86 50.4 78 49.4 71Z" fill={PAL.paperShade} opacity=".8" />
       <Shine d={child ? 'M63 63Q69 63.4 74 65.4' : 'M65 60.4Q74 61 82 63.8'} width={2.2} opacity={0.4} />
+      </g>
       {children}
     </g>
   );

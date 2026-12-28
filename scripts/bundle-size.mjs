@@ -160,6 +160,8 @@ import { gzipSync } from 'node:zlib';
  * people and hands first, put dist at 7897.9 kB. The limits of the start and the first home stay.
  * dist 8000 -> 8100 (27 December 2026, the owner's choice): the people at a table are drawn again, with
  * shoulders, arms and hands that are right. The limits of the start and the first home stay.
+ * dist 8100 -> 8200 (28 December 2026, the owner's choice): every picture was judged one by one and some 250
+ * got a film where that shows the word better. The limits of the start and the first home stay.
  * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
  * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
  * behind them. Lowered to about 5% above what it is now, so it stays that way.

@@ -1,3 +1,5 @@
+import { Film } from '../film';
+import { zacht } from '../gang';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { blok, teken, tint, type Stop, type Teken } from './teken';
 
@@ -217,7 +219,9 @@ export const kipIjs = teken('kip-ijs', (p) => {
 });
 
 /** The open dishwasher from the front corner: the door down, the lower rack pulled out with plates and glasses. */
-export const vaatwasmachine = teken('vaatwasmachine', (p) => {
+/** What you see of the rack: through the opening of the machine, and all that is in front of it. */
+const KASTGAT = 'M37 20H86V70H120V120H0V70H37Z';
+const vaatkast = teken('vaatwasmachine', (p) => {
   const [L, D, B, H] = [230, 190, 400, 330];
   const r = kijk(L, B, H, { hoek: 27, neer: 19, ver: 1150 }, [30, 452, 424]);
   const kant = (x0: number, x1: number, z0: number, z1: number, y: number) => vier(r(x0, y, z0), r(x1, y, z0), r(x1, y, z1), r(x0, y, z1));
@@ -236,20 +240,31 @@ export const vaatwasmachine = teken('vaatwasmachine', (p) => {
   // The door, down on its hinges
   p.p(vier(r(0, 0, 22), r(L, 0, 22), r(L, D, 22), r(0, D, 22)), p.lin(60, 300, 330, 400, [0, '#ffffff'], [0.5, '#c3cdd2'], [1, '#a3b0b7'])).p(vier(r(0, 0, 4), r(L, 0, 4), r(L, 0, 22), r(0, 0, 22)), p.lin(30, 0, 330, 0, [0, '#77858f'], [1, '#aab6bc'])).p(vier(r(L, 0, 4), r(L, D, 4), r(L, D, 22), r(L, 0, 22)), '#59656c');
   p.p(vier(r(16, 14, 22), r(L - 16, 14, 22), r(L - 16, D - 6, 22), r(16, D - 6, 22)), '#8b99a1', { o: 0.35 });
+});
+const vaatrek = (diep: number) => teken(`vaatrek${diep}`, (p) => {
+  const [L, , B, H] = [230, 190, 400, 330];
+  const r = kijk(L, B, H, { hoek: 27, neer: 19, ver: 1150 }, [30, 452, 424]);
   // The lower rack: the far wires, the plates one behind the other, the near wires
-  const [x0, x1, y0, y1, z0, z1] = [20, L - 20, 26, 206, 34, 74];
+  const [x0, x1, y0, y1, z0, z1] = [20, L - 20, 26 + diep, 206 + diep, 34, 74];
   const draad = (a: number[], b: number[], w = 3.4) => { const [s, t] = [r(a[0], a[1], a[2]).join(' '), r(b[0], b[1], b[2]).join(' ')]; p.l(`M${s}L${t}`, '#1a5a90', w + 1.4).l(`M${s}L${t}`, '#5fb0e4', w * 0.6); };
   for (let y = y0; y <= y1; y += 30) draad([x0, y, z0], [x1, y, z0], 2);
   for (const z of [z0, z1]) { draad([x0, y0, z], [x0, y1, z]); draad([x0, y1, z], [x1, y1, z]); }
   for (let y = y0; y <= y1; y += 22.5) draad([x0, y, z0], [x0, y, z1], 2);
   for (let x = x0 + 16; x < x1 - 6; x += 25) {
-    const s = (q: number, k: string, m: number, st = false) => p.op(voor(r, 160, x + q), () => (st ? p.e(116, 78, m, m, 'none', { stroke: k, sw: 2 }) : p.e(116, 78, m, m, k)));
+    const s = (q: number, k: string, m: number, st = false) => p.op(voor(r, 160, x + q), () => (st ? p.e(116 + diep, 78, m, m, 'none', { stroke: k, sw: 2 }) : p.e(116 + diep, 78, m, m, k)));
     s(0, '#8fa0a8', 57); s(4, p.lin(0, 180, 0, 330, [0, '#ffffff'], [1, '#d5dfe4']), 57); s(4, '#9fb4be', 38, true);
   }
   for (const z of [z0, z1]) { draad([x1, y0, z], [x1, y1, z]); draad([x0, y0, z], [x1, y0, z]); }
   for (let y = y0; y <= y1; y += 22.5) draad([x1, y, z0], [x1, y, z1], 2);
   for (let x = x0; x <= x1; x += 19) draad([x, y0, z0], [x, y0, z1], 2);
-});
+})();
+/** The rack with the plates rolls out over the door. */
+export const vaatwasmachine = () => (
+  <>
+    {vaatkast()}
+    <Film ms={3200} draw={(t) => <><clipPath id="vaatkast"><path d={KASTGAT} /></clipPath><g clipPath={t < 1 ? 'url(#vaatkast)' : undefined}>{vaatrek(8 * Math.round(20 * (1 - zacht(t, 0.16, 0.86))))}</g></>} />
+  </>
+);
 
 /** The wall that is painted: fresh plaster, a white skirting board, the floor boards. */
 export const plakmuur = teken('plakmuur', (p) => {

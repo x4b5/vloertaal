@@ -4,6 +4,9 @@ import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { bord } from './stoffen';
 import { teken, type Teken } from './teken';
 import { grond, kist } from './werkplaats';
+import { Film } from '../film';
+import { zacht } from '../gang';
+import { r1 } from '../kit';
 
 /** Machines and goods of the factory, the kitchen and the street in "Echt licht". */
 
@@ -70,7 +73,9 @@ export const sensorLicht = teken('sensorlicht', (p) => {
 });
 
 // ── The band saw for meat ──
-export const lintzaag = teken('lintzaag', (p) => {
+const [zaagOp, zaagNeer] = [270, 163].map((z) => kijk(250, 170, 420, { hoek: 30, neer: 12, ver: 1700 }, [96, 420, 444])(70, 40, z).map((v) => r1(v / 4)));
+const ZAAGBAND = `M${zaagOp[0] - 1.3} ${zaagOp[1] + 9}L${zaagNeer[0] - 1.3} ${zaagNeer[1]}`;
+const zaagVoet = teken('lintzaagvoet', (p) => {
   const r = kijk(250, 170, 420, { hoek: 30, neer: 12, ver: 1700 }, [96, 420, 444]);
   grond(p, r, 250, 170, 170, 34);
   const k = '#cfd8dd';
@@ -80,26 +85,43 @@ export const lintzaag = teken('lintzaag', (p) => {
   // Table
   const t = kijk(250, 170, 420, { hoek: 30, neer: 12, ver: 1700 }, [96, 420, 444]);
   kist(p, t, [-90, -40, 150], 330, 210, 12, '#e3e9ec');
-  const [bx, by] = r(70, 40, 163); const [cx, cy] = r(70, 40, 270);
-  // A piece of meat with its bone, half through the blade
+});
+const zaagVlees = teken('lintzaagvlees', (p) => {
+  const r = kijk(250, 170, 420, { hoek: 30, neer: 12, ver: 1700 }, [96, 420, 444]);
+  const [bx, by] = r(70, 40, 163);
   p.gloed(bx - 30, by + 12, 74, 14, '#2b343a', 0.5);
   const m = `M${bx - 104} ${by - 8}C${bx - 112} ${by - 60} ${bx - 60} ${by - 78} ${bx - 14} ${by - 74}C${bx + 34} ${by - 76} ${bx + 58} ${by - 50} ${bx + 54} ${by - 16}C${bx + 50} ${by + 16} ${bx + 10} ${by + 16} ${bx - 26} ${by + 12}C${bx - 64} ${by + 18} ${bx - 100} ${by + 16} ${bx - 104} ${by - 8}Z`;
   p.p(m, '#5c100c', { t: 'translate(3 6)' }).p(m, '#f3ddcf').p(m, p.rad(bx - 40, by - 40, 110, 70, [0, '#e0483c'], [0.6, '#b82a24'], [1, '#7d1511']), { t: `translate(${bx} ${by}) scale(.9) translate(${-bx} ${-by + -2})` });
   p.l(`M${bx - 70} ${by - 50}C${bx - 50} ${by - 40} ${bx - 60} ${by - 20} ${bx - 40} ${by - 8}M${bx + 10} ${by - 58}C${bx + 20} ${by - 40} ${bx + 10} ${by - 26} ${bx + 24} ${by - 8}`, '#fbd9cf', 4.4, { o: 0.8 }).e(bx - 22, by - 32, 17, 14, '#f7ecd8').e(bx - 22, by - 32, 9, 7, '#c97f6a');
-  // Blade, guard and guide
+});
+const zaagKop = teken('lintzaagkop', (p) => {
+  const r = kijk(250, 170, 420, { hoek: 30, neer: 12, ver: 1700 }, [96, 420, 444]);
+  const k = '#cfd8dd';
+  const [bx, by] = r(70, 40, 163); const [cx, cy] = r(70, 40, 270);
   p.p(`M${bx - 4} ${by + 2}L${cx - 4} ${cy}H${cx + 5}L${bx + 5} ${by + 2}Z`, p.lin(bx - 4, 0, bx + 5, 0, [0, '#ffffff'], [1, '#59656d']));
-  for (let y = by - 4; y > cy; y -= 8) p.l(`M${bx - 4} ${y}l-4 -3`, '#59656d', 2);
   kist(p, r, [0, 0, 270], 250, 170, 150, k);
   p.op(zij(r, 420, 0), () => { p.p('M16 14H234V136H16Z', 'none', { stroke: '#8d9aa3', sw: 3 }).e(120, 74, 50, 50, 'none', { stroke: '#a5b1b8', sw: 4 }).e(120, 74, 9, 9, '#6b7881'); p.p('M206 92L228 130H184Z', '#f6c92a', { stroke: '#1c2429', sw: 3 }).l('M206 104V116M206 123V124', '#1c2429', 4.6); });
   p.p(`M${cx - 15} ${cy - 4}H${cx + 17}V${cy + 40}H${cx - 15}Z`, p.lin(cx - 15, 0, cx + 17, 0, [0, '#ffe08a'], [0.5, '#e6ac1c'], [1, '#9c6a08']));
 });
+/** The band goes down through the meat, which is pushed on along the table. */
+export const lintzaag = () => (
+  <Film ms={4200} draw={(t) => (
+    <g>
+      {zaagVoet()}
+      <g transform={`translate(${r1(-15 * (1 - zacht(t, 0.1, 0.95)))} 0)`}>{zaagVlees()}</g>
+      {zaagKop()}
+      <path d={ZAAGBAND} stroke="#59656d" strokeWidth="1.400" strokeDasharray=".6 1.600" strokeDashoffset={r1(-t * 176)} fill="none" />
+    </g>
+  )} />
+);
 
 /** The upright car wash brush, all bristles, over (320..450, 60..420). */
-export const wasborstel = teken('wasborstel', (p) => {
+/** `stand` 0..5: how far the brush has turned. */
+export const wasborstel = (stand = 0) => teken(`wasborstel${stand}`, (p) => {
   p.p('M368 40H392V430H368Z', p.lin(368, 0, 392, 0, [0, '#59656d'], [0.4, '#ffffff'], [1, '#39434a']));
   p.gloed(382, 428, 78, 14, '#1c2a33', 0.5);
-  for (let i = 0; i < 330; i++) { const y = 74 + (i / 330) * 340; const a = los(i, 3.14); const w = 66 + los(i + 9, 12); const x = Math.cos(a) * w; p.l(`M${(380 + x * 0.2).toFixed(1)} ${(y - 6).toFixed(1)}Q${(380 + x * 0.7).toFixed(1)} ${(y - 2).toFixed(1)} ${(380 + x).toFixed(1)} ${(y + 8 + los(i, 8)).toFixed(1)}`, x < -22 ? ['#8fd0f5', '#4fa8e0'][i % 2] : x < 26 ? ['#3f94cc', '#2f7fc0', '#6fbbe8'][i % 3] : ['#1c5c94', '#134066'][i % 2], 4.4); }
-});
+  for (let i = 0; i < 330; i++) { const y = 74 + (i / 330) * 340; const a = (los(i, 3.14) + (stand * 3.14) / 6) % 3.14; const w = 66 + los(i + 9, 12); const x = Math.cos(a) * w; p.l(`M${(380 + x * 0.2).toFixed(1)} ${(y - 6).toFixed(1)}Q${(380 + x * 0.7).toFixed(1)} ${(y - 2).toFixed(1)} ${(380 + x).toFixed(1)} ${(y + 8 + los(i, 8)).toFixed(1)}`, x < -22 ? ['#8fd0f5', '#4fa8e0'][i % 2] : x < 26 ? ['#3f94cc', '#2f7fc0', '#6fbbe8'][i % 3] : ['#1c5c94', '#134066'][i % 2], 4.4); }
+})();
 export const wasportaal = teken('wasportaal', (p) => {
   p.p('M16 440V40C16 26 26 18 40 18H440C454 18 464 26 464 40V440H436V54C436 48 432 46 428 46H52C48 46 44 48 44 54V440Z', p.lin(16, 18, 464, 440, [0, '#5fa3d8'], [0.5, '#2f74ad'], [1, '#123a5c'])).p('M52 46H428V62H52Z', '#8d9aa3').p('M44 54C44 48 48 46 52 46', '#ffffff');
   p.l('M24 430V44C24 32 30 26 42 26H430', '#cfe8fb', 3, { o: 0.7 });

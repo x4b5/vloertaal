@@ -848,6 +848,19 @@ echte mensen. Die plaatjes staan in `src/pictures/mens/`.
   slag, een ladder staat onder 75 graden, een borstel gaat met de haren mee en is op de terugweg los.
 - De bronnen staan in THIRD_PARTY_NOTICES.md.
 
+### Ronde 8: per tekening bekeken of een film helpt (28 december 2026)
+
+De eigenaar: "beoordeel of een animatie van de tekening van meerwaarde is. Zo ja maak een animatie." Een film
+helpt als het woord een handeling, een beweging of iets wat verandert is. Een ding dat stilstaat blijft stil.
+
+- Wat valt, valt steeds opnieuw: regen, sneeuw en stromend water met `Valt`, een lek met `Drupt` (de druppel
+  zwelt, laat los, versnelt en maakt een kring), een lamp die knippert met `Knippert`, een vlam met `Brandt`
+  (`src/pictures/stroomt.tsx`).
+- Eerst de oorzaak, dan het gevolg: de vinger drukt, dan pas gaat de lamp uit; de hand duwt, dan pas toetert het.
+- Een hand hoort bij wat beweegt: wie een sleutel draait, een bed omhoog doet of een doos tilt, heeft de hand
+  de hele film aan het ding.
+- Een film staat niet in een bestand dat op het eerste scherm laadt (group1, 2, 18, 35, 51, groupAbstract).
+
 ### Vakhandelingen kloppen technisch (28 december 2026)
 
 De eigenaar: "let er op dat de handelingen ook technisch correct in beweging worden gebracht. Dus bijvoorbeeld metselen
