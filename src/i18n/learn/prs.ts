@@ -288,6 +288,7 @@ const t: CultureTranslation = {
     'c.hirer.a.why': "از شما خواسته‌اند در جای نو شروع کنید: بلی، و یک سوال دربارهٔ ساعت.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.phases.a.why': "گفته‌اند کار ختم می‌شود: خوب، و کار دیگر می‌خواهید.", // nieuw, nalezen // nagelezen AI 15 dec
     'c.deductions.a.why': "از یک کسر خبر داده‌اند: می‌پرسید که اجازه است یا نی، و کنترول می‌کنید.", // nieuw, nalezen (AI-correctie 15 dec 2026)
+    'c.breaking.a.why': "می‌پرسند چه شده است: صادقانه می‌گویید چه افتاد، و اینکه خراب شده است.", // nieuw, nalezen
     'c.agencyhome.a.why': "گفته‌اند زود از خانه بروید: این زود است، و اول مشوره می‌گیرید.", // nieuw, nalezen // nagelezen AI 15 dec
     // The basis units at four lessons (23 November 2026).
     'c.roster.a.why': "گفته‌اند تقسیم اوقات تغییر کرده: خوب، و کدام روز.", // nieuw, nalezen // nagelezen AI 28 nov

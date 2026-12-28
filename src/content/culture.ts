@@ -60,6 +60,7 @@ export const TIP_LEADS: Readonly<Record<string, readonly number[]>> = {
   'c.leave': [0, 1, 2, 4], // ask for leave in time, in writing
   'c.illness': [0, 3, 4, 5], // the company doctor; call when you are better
   'c.deductions': [1, 4, 7, 8], // on your payslip; transport may not come off the minimum wage (the situation); insured through the agency? ask (the phrase)
+  'c.breaking': [0, 2, 3, 4, 5, 6, 7], // who pays, at work and in your free time; "report it straight away" is the sentence and the situation
   'c.gethelp': [2, 3, 4, 5, 6], // Arbeidsinspectie, 0800-7000, Juridisch Loket, 112
   'c.texting': [0, 1, 2, 5], // the example message (one sentence: quotes are never split); a swap needs the supervisor's yes first
   'c.diploma': [3, 4, 5], // required training is paid working time; ask about courses

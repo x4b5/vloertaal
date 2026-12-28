@@ -3704,6 +3704,31 @@ const vijfUnitsTips = [
     'From the minimum wage, only rent and health insurance may come off, and only with your written yes. The union or the Juridisch Loket can help you.',
     ABUSE_LINE,
   ),
+  // Something broken: who pays? (28 December 2026.) The law was read in search results and commentaries only
+  // (wetten.overheid.nl does not open for us), so there is no "Bron" and a lawyer still has to look at this tip.
+  // ⚖️ check: Usually your employer pays for the damage, not you ⚖️ (BW 7:661
+  // lid 1: a worker who does damage in the work is not liable to the employer; BW 6:170: the employer is liable
+  // towards others). For agency work, damage at the hirer: not confirmed, so "usually".
+  // ⚖️ check: That can be different if you did it on purpose, or knew it was very dangerous ⚖️ (BW 7:661 lid 1: opzet of
+  // bewuste roekeloosheid; other exceptions, such as a written agreement with insurance (lid 2), hence "can").
+  // ⚖️ check: In your free time you often have to pay yourself ⚖️ (BW 6:162).
+  // ⚖️ check: Liability insurance is not compulsory ⚖️ (no law asks for it; only the insurance of a motor vehicle, WAM).
+  // ⚖️ check: Money taken off your pay for damage: do not sign straight away ⚖️ (advice; BW 7:632 limits what may be set off).
+  tipFor(
+    'breaking',
+    '🌂',
+    'Something broken: who pays?',
+    'Did you break something at work by accident? Report it straight away. Usually your employer pays for the damage, not you. That can be different if you did it on purpose, or knew it was very dangerous. Did you break something of someone else in your free time? Then you often have to pay yourself. Liability insurance (aansprakelijkheidsverzekering) is for that. It is not compulsory, but it is sensible. Does your employer want to take money off your pay for damage? Do not sign straight away. Ask for help first, for example at the Juridisch Loket.',
+    ['Moet ik deze schade zelf betalen?', 'Do I have to pay for this damage myself?'],
+    'You drop a scanner at work. It is broken. What do you do?',
+    [
+      'Tell your supervisor straight away.',
+      'Put the scanner back, and say nothing.',
+      'Say that your colleague did it.',
+    ],
+    'An accident can happen to anyone. Report it straight away: usually your employer pays for the damage, not you.',
+    ABUSE_LINE,
+  ),
   // ⚖️ check: Housing through the agency: a rental contract of your own, in writing, apart from your
   // work contract ⚖️ (Wet goed verhuurderschap, in force 1 July 2023: the extra rules for renting to
   // labour migrants, rental contract in writing and separate from the employment contract (check the

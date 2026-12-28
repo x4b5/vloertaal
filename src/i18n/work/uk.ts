@@ -4338,6 +4338,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Нічого: ти ж щодня їздиш автобусом.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Перестанеш їздити автобусом і ходитимеш пішки.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "З мінімальної зарплати можна утримувати тільки оренду й медичне страхування, і тільки з твоєї письмової згоди. Профспілка або Juridisch Loket можуть тобі допомогти.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Щось зламалося через тебе", // nieuw, nalezen
+    'w.latenvallen': "упустити (щось випадає з рук)", // nieuw, nalezen
+    'w.metopzet': "навмисно (з наміром це зробити)", // nieuw, nalezen
+    'w.kapotmaken': "зламати, розбити", // nieuw, nalezen
+    'w.aansprakelijk': "відповідальний (мусить заплатити за шкоду)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "страхування відповідальності (платить, якщо у вільний час зламати чужу річ)", // nieuw, nalezen
+    'w.verstandig': "розумно (гарна ідея)", // nieuw, nalezen
+    's.breaking.1': { m: "Я випадково щось зламав.", f: "Я випадково щось зламала.", x: "У мене випадково щось зламалося." }, // nieuw, nalezen
+    's.breaking.2': "Я хочу одразу повідомити про пошкодження.", // nieuw, nalezen
+    's.breaking.3': "Хто платить за пошкодження?", // nieuw, nalezen
+    'c.breaking.q': "Що сталося?", // nieuw, nalezen
+    'c.breaking.a': "Сканер упав. Він зламаний.", // nieuw, nalezen
+    'c.breaking': "Щось зламано: хто платить?", // nieuw, nalezen
+    'c.breaking.b': "На роботі через тебе випадково щось зламалося? Повідом про це одразу. Зазвичай за шкоду платить роботодавець, а не ти. Може бути інакше, якщо це було навмисно або було відомо, що це дуже небезпечно. У вільний час через тебе зламалася чужа річ? Тоді часто треба платити самостійно. Для цього є страхування відповідальності (aansprakelijkheidsverzekering). Воно не обов’язкове, але розумне. Роботодавець хоче утримати гроші з твоєї зарплати за шкоду? Не підписуй одразу. Спершу попроси допомоги, наприклад у Juridisch Loket. Це загальна інформація. Щодо твоєї ситуації запитай профспілку, Juridisch Loket або FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Чи маю я платити за це пошкодження зі своїх грошей?", // nieuw, nalezen
+    'c.breaking.s': "На роботі ти впускаєш сканер. Він зламаний. Що ти зробиш?", // nieuw, nalezen
+    'c.breaking.o1': "Одразу повідомиш керівника.", // nieuw, nalezen
+    'c.breaking.o2': "Покладеш сканер назад і нічого не скажеш.", // nieuw, nalezen
+    'c.breaking.o3': "Скажеш, що це зробив колега.", // nieuw, nalezen
+    'c.breaking.w': "Таке може статися з кожним. Повідом одразу: зазвичай за шкоду платить роботодавець, а не ти.", // nieuw, nalezen
     'l.agencyhome': "Житло й допомога", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "житло (місце для проживання, яке влаштовує агентство)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "сусід по житлу (людина, яка живе в тому самому будинку)", // nieuw, nalezen // nagelezen AI 28 nov

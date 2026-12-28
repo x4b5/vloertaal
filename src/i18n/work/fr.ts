@@ -4337,6 +4337,26 @@ const t: CultureTranslation = {
     'c.deductions.o2': "Rien : tu prends le bus tous les jours.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.o3': "Tu ne prends plus le bus, et tu marches.", // nieuw, nalezen // nagelezen AI 28 nov
     'c.deductions.w': "Sur le salaire minimum, on peut retenir seulement le loyer et l’assurance maladie, et seulement avec ton accord écrit. Le syndicat ou le Juridisch Loket peut t’aider.", // nieuw, nalezen // nagelezen AI 28 nov
+    'l.breaking': "Tu casses quelque chose", // nieuw, nalezen
+    'w.latenvallen': "laisser tomber (une chose te tombe des mains)", // nieuw, nalezen
+    'w.metopzet': "exprès (tu voulais le faire)", // nieuw, nalezen
+    'w.kapotmaken': "casser, abîmer", // nieuw, nalezen
+    'w.aansprakelijk': "responsable (doit payer le dégât)", // nieuw, nalezen
+    'w.aansprakelijkheidsverzekering': "l’assurance responsabilité civile (elle paie si tu casses quelque chose à quelqu’un pendant ton temps libre)", // nieuw, nalezen
+    'w.verstandig': "raisonnable (une bonne idée)", // nieuw, nalezen
+    's.breaking.1': "J’ai cassé quelque chose sans faire exprès.", // nieuw, nalezen
+    's.breaking.2': "Je veux signaler le dégât tout de suite.", // nieuw, nalezen
+    's.breaking.3': "Qui paie le dégât ?", // nieuw, nalezen
+    'c.breaking.q': "Qu’est-ce qui s’est passé ?", // nieuw, nalezen
+    'c.breaking.a': "Le scanner est tombé. Il est cassé.", // nieuw, nalezen
+    'c.breaking': "Quelque chose de cassé : qui paie ?", // nieuw, nalezen
+    'c.breaking.b': "Tu as cassé quelque chose au travail sans faire exprès ? Signale-le tout de suite. En général, c’est ton employeur qui paie le dégât, pas toi. Cela peut être différent si tu l’as fait exprès, ou si tu savais que c’était très dangereux. Tu as cassé quelque chose à quelqu’un pendant ton temps libre ? Alors tu dois souvent payer toi-même. L’assurance responsabilité civile (aansprakelijkheidsverzekering) sert à cela. Elle n’est pas obligatoire, mais elle est utile. Ton employeur veut retirer de l’argent de ton salaire pour un dégât ? Ne signe pas tout de suite. Demande d’abord de l’aide, par exemple au Juridisch Loket. Informations générales. Pour ta situation : demande au syndicat, au Juridisch Loket ou à FairWork.", // nieuw, nalezen
+    'c.breaking.p': "Est-ce que je dois payer ce dégât moi-même ?", // nieuw, nalezen
+    'c.breaking.s': "Tu laisses tomber un scanner au travail. Il est cassé. Que fais-tu ?", // nieuw, nalezen
+    'c.breaking.o1': "Tu le signales tout de suite à ton responsable.", // nieuw, nalezen
+    'c.breaking.o2': "Tu remets le scanner à sa place, et tu ne dis rien.", // nieuw, nalezen
+    'c.breaking.o3': "Tu dis que c’est ton collègue.", // nieuw, nalezen
+    'c.breaking.w': "Cela peut arriver à tout le monde. Signale-le tout de suite : en général, c’est ton employeur qui paie le dégât, pas toi.", // nieuw, nalezen
     'l.agencyhome': "Le logement et l’aide", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisvesting': "le logement (un endroit pour vivre, organisé par l’agence)", // nieuw, nalezen // nagelezen AI 28 nov
     'w.huisgenoot': "le colocataire (une personne qui vit dans la même maison)", // nieuw, nalezen // nagelezen AI 28 nov
