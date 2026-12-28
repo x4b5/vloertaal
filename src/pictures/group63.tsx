@@ -1,6 +1,5 @@
 import { Strijkt } from './film';
 import { kruisdraaier, plattedraaier } from './echt/twaalfde';
-import { bevestigen } from './echt/derde';
 import { ring, zeskant } from './echt/sleutels';
 import { inbussleutel } from './echt/snijden';
 import type { JSX } from 'react';
@@ -40,11 +39,6 @@ import { Hand, PAL, SKIN } from './kit';
  * ---------------------------------------------------------------------------------------- */
 
 export default {
-  // "bevestigen": to fix, attach firmly to a wall — a hand presses a wooden board flat against a brick
-  // wall; one screw is all the way in, the second goes in along a sky-blue arrow, and a tick: it sits
-  // firm. On the intro card the second screw goes into the wall, along the arrow.
-  'w.bevestigen': bevestigen,
-
   // "vastzetten": to tighten — from the front: a ring spanner round the hex nut on a bolt in a blue steel
   // plate, its handle out to the lower right; a sky-blue arrow goes round the nut clockwise, and a tick:
   // now it is tight. On the intro card the spanner turns the nut clockwise into place.

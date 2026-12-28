@@ -196,33 +196,23 @@ export const kraan = () => (
 
 /* ---- The level and the hot pan ---- */
 
-const W = kijk(460, 56, 92, { hoek: 20, neer: 16, ver: 2200 }, [10, 470, 312]);
-const waterpasArt = teken('waterpas', (p) => {
-  const [mx, my] = W(230, 28, 0);
-  p.grond(mx, my + 14, 236, 34, 0.42);
-  doos(p, W, 0, 0, 0, 460, 56, 92, '#e8b01c', false);
-  p.op(zij(W, 92, 0), () => {
+export const waterpasR = kijk(460, 56, 92, { hoek: 20, neer: 16, ver: 2200 }, [10, 470, 312]);
+export const waterpasArt = teken('waterpas', (p) => {
+  doos(p, waterpasR, 0, 0, 0, 460, 56, 92, '#e8b01c', false);
+  p.op(zij(waterpasR, 92, 0), () => {
     p.p(blok(0, 0, 460, 10), '#fbe08a', { o: 0.8 }).p(blok(0, 74, 460, 18), '#8d6a0c', { o: 0.35 });
     p.p(blok(0, 0, 20, 92), '#20272c').p(blok(440, 0, 20, 92), '#20272c');
     p.p(blok(150, 14, 160, 58, 26), '#20272c');
     p.p(blok(164, 24, 132, 38, 18), p.lin(0, 24, 0, 62, [0, '#eef9a8'], [0.4, '#c3e04a'], [1, '#7fa31f']));
     for (const x of [78, 382]) p.e(x, 45, 32, 30, '#20272c').e(x, 45, 24, 23, p.rad(x - 6, 36, 28, 28, [0, '#eef9a8'], [0.6, '#b5d63c'], [1, '#7fa31f'])).e(x, 45, 8, 8, '#fbffe4');
   });
-  p.op(voor(W, 92, 460), () => p.p(blok(0, 0, 56, 92), '#14191c'));
+  p.op(voor(waterpasR, 92, 460), () => p.p(blok(0, 0, 56, 92), '#14191c'));
 });
-const lijntjes = teken('waterpas-lijn', (p) =>
-  p.op(zij(W, 92, 0), () => p.l('M208 25V61M252 25V61', '#1b2227', 4, { cap: 'butt' }).p(blok(172, 28, 116, 7, 3), '#ffffff', { o: 0.55 })),
+export const waterpasLijn = teken('waterpas-lijn', (p) =>
+  p.op(zij(waterpasR, 92, 0), () => p.l('M208 25V61M252 25V61', '#1b2227', 4, { cap: 'butt' }).p(blok(172, 28, 116, 7, 3), '#ffffff', { o: 0.55 })),
 );
-const [bx, by] = W(230, 0, 50);
-export const waterpas = () => (
-  <g>
-    {waterpasArt()}
-    <Move kind="from" dx={9} dy={1.5}>
-      <ellipse cx={bx / 4} cy={by / 4} rx="4.2" ry="3.4" fill="#fbffe4" stroke="#8fb02a" strokeWidth=".7" />
-    </Move>
-    {lijntjes()}
-  </g>
-);
+export const waterpasBel = waterpasR(230, 0, 50);
+
 
 const pan = teken('hetepan', (p) => {
   p.grond(240, 418, 190, 26, 0.45);

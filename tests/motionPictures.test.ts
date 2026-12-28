@@ -54,7 +54,7 @@ const MOTION_FUNCTION = [
   'w.gieter', 'w.druppelaar', 'w.luchtraam', 'w.kasscherm', 'w.sorteermachine', 'w.etiketpistool', 'w.tomatenschaar', 'w.buisrailkar',
   // Garage (src/pictures/autoservice).
   'w.bandenspanningsmeter', 'w.bandenwisselaar', 'w.trechter', 'w.oliepeilstok',
-  // Bouw (group53, group56, group57, group61).
+  // Bouw (group53, group56, group57, src/pictures/vak).
   'w.tegelsnijder', 'w.duimstok', 'w.roerstok', 'w.verfkrabber', 'w.passer',
   // The second round (the owner: "look further", 22 November 2026).
   'w.lijmkam', 'w.mixer', 'w.zwaaihaak', 'w.rolmaat', 'w.waterpas', 'w.afzuiging', 'w.schuifmaat', 'w.spanningzoeker',
@@ -165,8 +165,15 @@ const FILM = [
   'w.uitpakken', 'w.uitstappen', 'w.invullen', 'w.plukken', 'w.steken', 'w.roerstok', 'w.vastzetten',
   // Made after real people (src/pictures/mens)
   'w.zwaaien', 'w.bellen', 'w.opstaan',
+  // Trades, done as somebody does it who learned it (src/pictures/vak; the owner, 28 December 2026)
+  'w.metseltroffel', 'w.metseltouw', 'w.lijmkam', 'w.rei', 'w.tegelsnijder', 'w.kwast', 'w.penseel', 'w.mixer', 'w.afplakken', 'w.lijmen',
+  'w.handzaag', 'w.houtenhamer', 'w.houtbeitel', 'w.timmermanshamer', 'w.spijker', 'w.boormachine', 'w.accuboor', 'w.boor', 'w.winkelhaak', 'w.verstekhaak',
+  'w.aftekenen', 'w.zwaaihaak', 'w.kruishout', 'w.passer', 'w.duimstok', 'w.waterpas', 'w.nijptang', 'w.bevestigen',
 ];
-const FILM_NIEUW = ['w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken'];
+const FILM_NIEUW = [
+  'w.voetballen', 'w.knielen', 'w.hurken', 'w.uitrekken',
+  'w.metseltroffel', 'w.metseltouw', 'w.kwast', 'w.spijker', 'w.winkelhaak', 'w.verstekhaak',
+];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */
 const MOTION_ONLY: [string, string][] = [

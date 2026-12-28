@@ -73,7 +73,7 @@ export const aankloppen = () => (
 );
 
 /** The wall and the board from the side: one screw is in, the other goes in straight. */
-const muurDoorsnee = teken('muur-opzij', (p) => {
+export const muurDoorsnee = teken('muur-opzij', (p) => {
   metselwerk(p, 384, 40, 96, 392, { sl: 74, sh: 30 });
   p.p('M376 40H386V432H376Z', '#8f8375');
   p.p(blok(322, 100, 56, 252, 2), p.lin(322, 0, 378, 0, [0, '#edc994'], [0.5, '#d6a463'], [1, '#a9743a']));

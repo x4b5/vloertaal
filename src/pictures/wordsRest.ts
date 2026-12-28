@@ -104,7 +104,6 @@ import group57 from './group57';
 import group58 from './group58';
 import group59 from './group59';
 import group60 from './group60';
-import group61 from './group61';
 import group62 from './group62';
 import group63 from './group63';
 import group64 from './group64';
@@ -244,7 +243,6 @@ const words: Record<string, () => JSX.Element> = {
   ...group58,
   ...group59,
   ...group60,
-  ...group61,
   ...group62,
   ...group63,
   // Rekenen (u.numbers, 20 November 2026): l.shapes, l.angles and l.size.

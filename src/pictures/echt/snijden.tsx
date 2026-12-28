@@ -48,7 +48,7 @@ const zaag = (id: string, naam?: string) => teken(id, (p) => {
 });
 const handzaagArt = zaag('handzaag', 'HOUT 550 mm');
 export const zaagBlad = zaag('zaag');
-const kapzaagArt = teken('kapzaag', (p) => {
+export const kapzaagArt = teken('kapzaag', (p) => {
   p.p(tanden(140, 330, 446, 330, 40, 9), '#6b777f');
   p.v('M130 180H448V332H130Z', blad(p, 180, 332), () => {
     p.p('M130 196H448V206H130Z', '#4d5860', { o: 0.4 }).l('M150 226L430 226', '#ffffff', 5, { o: 0.5 });

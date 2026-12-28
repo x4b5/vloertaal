@@ -145,7 +145,7 @@ const voegen = (t: number) => {
 
 export default {
   // "de metseltroffel": the mason's trowel — it spreads the mortar, the brick goes in it, the trowel cuts off what comes out.
-  'w.metseltroffel': () => <Film ms={5000} draw={metselen} />,
+  'w.metseltroffel': () => <Film ms={4600} draw={metselen} />,
 
   // "de metseltouw": the builder's line — a brick is laid level with the line that hangs along the wall.
   'w.metseltouw': () => (
@@ -165,5 +165,5 @@ export default {
   ),
 
   // "het voegijzer": the jointer — from the hawk it pushes mortar into the joint between the bricks and strikes it smooth.
-  'w.voegijzer': () => <Film ms={4800} draw={voegen} />,
+  'w.voegijzer': () => <Film ms={4600} draw={voegen} />,
 } as Record<string, () => JSX.Element>;

@@ -12,9 +12,9 @@ function nijp(p: Teken, donker: boolean): void {
   p.p('M-10 74C-24 128 -26 182 -22 246C-20 266 -50 270 -54 250C-62 184 -58 122 -46 68C-42 56 -8 58 -10 74Z', p.lin(-58, 0, -10, 0, [0, donker ? '#d8453a' : '#f58476'], [0.4, donker ? '#a8281f' : '#d5392d'], [1, '#6d120b']));
   p.l('M-42 82C-50 130 -52 190 -46 244', '#ffd3ca', 4, { o: donker ? 0.4 : 0.8 }).l('M-46 66C-36 60 -18 62 -10 72', '#6d120b', 3, { o: 0.6 });
 }
-const nijpL = teken('nijptang-l', (p) => p.g('translate(240 176) rotate(-12)', () => nijp(p, true)));
-const nijpR = teken('nijptang-r', (p) => p.g('translate(240 176) rotate(-12) scale(-1 1)', () => nijp(p, false)));
-const nijpAs = teken('nijptang-as', (p) => naald(p, 240, 176, 19));
+export const nijpL = teken('nijptang-l', (p) => p.g('translate(240 176) rotate(-12)', () => nijp(p, true)));
+export const nijpR = teken('nijptang-r', (p) => p.g('translate(240 176) rotate(-12) scale(-1 1)', () => nijp(p, false)));
+export const nijpAs = teken('nijptang-as', (p) => naald(p, 240, 176, 19));
 const nijpGrond = teken('nijptang-grond', (p) => p.grond(262, 442, 110, 14, 0.24));
 export const nijptang = () => (
   <g>

@@ -9,7 +9,6 @@ import { Rook } from './echt/rook';
 import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
 import { kraan, last, lopendeband, productie } from './echt/werkvloer';
-import { boor } from './echt/gereedschap';
 import { type JSX } from 'react';
 import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
@@ -22,10 +21,6 @@ import { steiger } from './echt/magazijn';
 export default {
   // "de steiger": the scaffold — blue frames, wooden plank decks on two levels, a ladder
   'w.steiger': steiger,
-
-  // "de boor": the drill — a yellow cordless drill with a black grip and battery, drill bit to the left.
-  // On the intro card the bit turns: its spiral grooves run along it (two grooves), clipped to the bit.
-  'w.boor': boor,
 
   // "het beton": concrete — a concrete mixer truck (striped drum) pouring grey concrete onto a heap.
   // On the intro card the heap of concrete grows up under the chute.

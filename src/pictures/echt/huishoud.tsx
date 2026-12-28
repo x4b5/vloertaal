@@ -80,7 +80,7 @@ export const sleutelbos = teken('sleutelbos', (p) => {
 });
 
 /** The hacksaw: the bow of flat steel, the pistol grip, the thin blade between two pins and its wing nut. */
-const zaag = teken('ijzerzaag', (p) => {
+export const ijzerzaagArt = teken('ijzerzaag', (p) => {
   const beugel = 'M118 250L126 134C128 112 140 102 160 102H410C430 102 440 112 441 132L446 282H420L416 140C416 130 412 126 402 126H168C158 126 153 130 152 140L146 250Z';
   p.p(beugel, '#5f150f', { t: 'translate(7 6)' }).p(beugel, p.lin(0, 100, 0, 284, [0, '#f58d7d'], [0.14, '#d5463a'], [0.6, '#b5302a'], [1, '#7c1b14'])).l('M136 240L142 136C144 122 152 114 166 114H404C420 114 428 122 429 136L433 268', '#ffc1b6', 3, { o: 0.7 });
   // The blade: thin, with its fine teeth down
@@ -101,7 +101,7 @@ const zaag = teken('ijzerzaag', (p) => {
 
 const zaagSchaduw = teken('ijzerzaag-grond', (p) => { p.grond(250, 436, 206, 14, 0.24); });
 /** One stroke: back and forward again. */
-export const ijzerzaag = () => <g>{zaagSchaduw()}<Strijkt dx={-20} n={4} ms={3000} zaag>{zaag()}</Strijkt></g>;
+export const ijzerzaag = () => <g>{zaagSchaduw()}<Strijkt dx={-20} n={4} ms={3000} zaag>{ijzerzaagArt()}</Strijkt></g>;
 
 /** The desk chair, three quarters from the front: a curved back, the seat, arm rests, a gas lift on five castors. */
 export const bureaustoel = teken('bureaustoel', (p) => {

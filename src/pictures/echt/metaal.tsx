@@ -180,7 +180,7 @@ export const klinknagelDoorsnede = teken('klinknagel', (p) => {
 });
 
 /** A bench plane: the cast body with its curved cheeks, wooden handle and knob, the iron with its lever cap. */
-const schaaf = teken('handschaaf', (p) => {
+export const schaaf = teken('handschaaf', (p) => {
   const hout = (x0: number, y0: number, x1: number, y1: number) => p.lin(x0, y0, x1, y1, [0, '#c9814a'], [0.35, '#8f4b22'], [1, '#4a2008']);
   p.p('M88 298C96 262 92 232 76 200C64 176 62 150 82 136C96 128 112 134 118 148C124 162 118 172 124 190C132 220 148 250 150 298Z', hout(70, 140, 150, 290)).l('M84 152C78 164 82 182 92 202C104 230 106 258 104 288', '#f0b88a', 5, { o: 0.6 }).l('M100 150C104 168 100 178 108 198C118 226 128 256 130 290', '#4a2008', 2.4, { o: 0.5 });
   p.p('M334 268H372V298H334Z', hout(334, 0, 372, 0)).e(352, 226, 38, 40, hout(322, 190, 384, 262)).gloed(340, 208, 15, 11, '#ffffff', 0.8, 'rotate(-30 340 208)').l('M322 244C338 254 366 254 382 244', '#4a2008', 3, { o: 0.6 });

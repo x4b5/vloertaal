@@ -9,7 +9,6 @@ import { Arrow } from './kitMeer';
 import { meetlint } from './echt/werkplaats';
 import { balk } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
-import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, HelmOp } from './bust';
 import { ExclaimMark } from './kitMeer';
@@ -47,10 +46,6 @@ export default {
       {rolmaat()}
     </g>
   ),
-
-  // "de waterpas": the spirit level — a long blue bar; in the middle a green glass with the
-  // bubble between two lines, a round glass at each end.
-  'w.waterpas': waterpas,
 
   // "meten": to measure — a plank with the tape along it, a hand on the case, and a double
   // arrow over the length that is measured. On the intro card the case is pulled to the right and
