@@ -1,9 +1,10 @@
+import { passerding, tekenvel } from './echt/drieendertigste';
 import { merkhout, merklijn, merkplank } from './echt/laatste';
 import { hoekboog } from './echt/klusspul';
 import { Timmerpotlood, meetplank, verstekhaakje, winkelhaakje, zwaaiBlad, zwaaiHeft } from './echt/klusspul';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Move, PAL, SKIN, Shine, type Pt } from './kit';
+import { Move, PAL, SKIN, type Pt } from './kit';
 import { WritingHand } from './handwerk';
 
 /**
@@ -25,8 +26,8 @@ import { WritingHand } from './handwerk';
  *    brown stick lying across the plank, through a dark block (the fence) with a brass screw that
  *    rests against the plank's front edge, and the dark line its pin has scratched along the plank,
  *    parallel to the edge.
- *  - the compasses (de passer): two thick steel legs from a dark hinge with a red handle, the needle
- *    in the middle of a dark circle on a small light-blue sheet, a short red pencil on the circle.
+ *  - the compasses (de passer): two steel legs from a round joint with a ribbed grip, the needle in the
+ *    middle of a dark circle on a sheet of squared paper, the lead on the circle.
  *  - to mark out (aftekenen): a plank seen from above, a hand in an orange sleeve holding a red
  *    pencil, drawing a dark line square across the top of the plank.
  *
@@ -38,51 +39,12 @@ import { WritingHand } from './handwerk';
 
 /** Light end grain and top of the wood. */
 const WOOD_LIGHT = '#f0c48a';
-/** A light tint for paper, so it never carries the silhouette in white. */
-const TINT = '#e3f5ff';
 /** One unit of depth, going back to the top right (the slant of the approved tile cutter). */
 const E: Pt = [0.6, -0.78];
-/** Light from the top left: a face turned this way gets the top colour, the others the side colour. */
-const LIGHT: Pt = [-0.6, -0.8];
 
 const pts = (p: Pt[]) => p.map(([x, y]) => `${Math.round(x * 10) / 10} ${Math.round(y * 10) / 10}`).join(' ');
-/** The depth shift for something `t` deep. */
-const dz = (t: number): Pt => [E[0] * t, E[1] * t];
 /** A point in the room (x right, y down, z back) on the picture. */
 const P = (x: number, y: number, z: number): Pt => [x + E[0] * z, y + E[1] * z];
-
-/** A bar from a to b (its centre line), `w` wide, as four corners. */
-const bar = (a: Pt, b: Pt, w: number): Pt[] => {
-  const len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
-  const nx = (-(b[1] - a[1]) / len) * (w / 2);
-  const ny = ((b[0] - a[0]) / len) * (w / 2);
-  return [[a[0] + nx, a[1] + ny], [b[0] + nx, b[1] + ny], [b[0] - nx, b[1] - ny], [a[0] - nx, a[1] - ny]];
-};
-
-/**
- * A flat convex shape `p` standing up, given thickness `d` (its depth shift): the faces along its
- * edges that turn to the viewer, light where they face the light, then the front.
- */
-function Extrude({ p, d, front, top, side }: { p: Pt[]; d: Pt; front: string; top: string; side: string }) {
-  const cx = p.reduce((s, q) => s + q[0], 0) / p.length;
-  const cy = p.reduce((s, q) => s + q[1], 0) / p.length;
-  const faces = p.flatMap((a, i) => {
-    const b = p[(i + 1) % p.length];
-    const len = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
-    let n: Pt = [(b[1] - a[1]) / len, -(b[0] - a[0]) / len];
-    if (n[0] * ((a[0] + b[0]) / 2 - cx) + n[1] * ((a[1] + b[1]) / 2 - cy) < 0) n = [-n[0], -n[1]];
-    if (n[0] * d[0] + n[1] * d[1] <= 0) return [];
-    const fill = n[0] * LIGHT[0] + n[1] * LIGHT[1] > 0.3 ? top : side;
-    const quad: Pt[] = [a, b, [b[0] + d[0], b[1] + d[1]], [a[0] + d[0], a[1] + d[1]]];
-    return [<polygon key={i} points={pts(quad)} fill={fill} stroke={fill} strokeWidth="1.2" strokeLinejoin="round" />];
-  });
-  return (
-    <g>
-      {faces}
-      <polygon points={pts(p)} fill={front} stroke={front} strokeWidth="1.2" strokeLinejoin="round" />
-    </g>
-  );
-}
 
 /** A box in the room from x0..x1, y0..y1 (y down), z0..z1 (back): its right side, top and front. */
 function Slab({ x0, x1, y0, y1, z0, z1, top, front, side }: {
@@ -106,22 +68,6 @@ const footprint = (x0: number, x1: number, y: number, z0: number, z1: number) =>
     opacity=".14"
   />
 );
-
-/** A red pencil, its point at `tip`, lying along `ang` degrees (0 = the point on the left). */
-function Pencil({ tip, ang, len = 52 }: { tip: Pt; ang: number; len?: number }) {
-  return (
-    <g transform={`translate(${tip[0]} ${tip[1]}) rotate(${ang})`}>
-      <rect x="11" y="-4.5" width={len - 11} height="9" rx="2.5" fill={PAL.redShade} />
-      <path d={`M11 -4.5H${len - 2.5}Q${len} -4.5 ${len} -2V0H11Z`} fill={PAL.red} />
-      <path d="M11 -4.5V4.5L0 0Z" fill={PAL.card} stroke={PAL.card} strokeWidth="1" strokeLinejoin="round" />
-      <path d="M11 -4.5V0H0Z" fill={WOOD_LIGHT} />
-      <path d="M4.2 -1.7V1.7L-0.5 0Z" fill={PAL.ink} stroke={PAL.ink} strokeWidth="1" strokeLinejoin="round" />
-    </g>
-  );
-}
-
-/** The steel faces of a thin blade (front, light top edge, dark side edge). */
-const STEEL = { d: dz(3), front: PAL.steel, top: PAL.mist, side: PAL.slate };
 
 export default {
   // "de winkelhaak": the try square (round 8, 5 December 2026) — at work on a plank seen from above:
@@ -172,36 +118,16 @@ export default {
       return [c[0] + ax[0] * Math.cos(t) + ay[0] * Math.sin(t), c[1] + ax[1] * Math.cos(t) + ay[1] * Math.sin(t)];
     };
     const circle = Array.from({ length: 41 }, (_, i) => at(25 + i * 8.4));
-    const pen = at(25);
-    const hinge: Pt = [64, 26];
-    const needle: Pt = [c[0], c[1] - 6];
-    const lead: Pt = [pen[0] - 3.4, pen[1] - 20];
-    const legD = dz(3.4);
-    const sheet: Pt[] = [[20, 102], [80, 102], [96, 76], [36, 76]];
     return (
       <g>
-        <polygon points={pts(sheet.map(([x, y]) => [x, y + 3] as Pt))} fill={PAL.ice} stroke={PAL.ice} strokeWidth="2" strokeLinejoin="round" />
-        <polygon points={pts(sheet)} fill={TINT} stroke={TINT} strokeWidth="2" strokeLinejoin="round" />
-        {/* The circle: the last stretch the pencil drew grows towards it */}
-        <polyline points={pts(circle.slice(3))} fill="none" stroke={PAL.slate} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+        {tekenvel()}
+        {/* The circle: the last stretch the lead drew grows towards it */}
+        <polyline points={pts(circle.slice(3))} fill="none" stroke="#39434a" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
         <Move kind="grow" grow={0.05}>
-          <polyline points={pts(circle.slice(0, 4).reverse())} fill="none" stroke={PAL.slate} strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round" />
+          <polyline points={pts(circle.slice(0, 4).reverse())} fill="none" stroke="#39434a" strokeWidth="1" strokeLinecap="round" strokeLinejoin="round" />
         </Move>
-        {/* The compasses turn round the needle point, the pencil drawing the arc */}
-        <Move kind="turn" turn={-20} at={c}>
-          {/* The needle leg */}
-          <Extrude p={bar(hinge, needle, 13)} {...STEEL} d={legD} />
-          <path d={`M${needle[0]} ${needle[1] - 2}L${pts([c])}`} stroke={PAL.slateDark} strokeWidth="3" strokeLinecap="round" />
-          {/* The pencil leg, holding a short red pencil at its foot */}
-          <Extrude p={bar(hinge, lead, 13)} {...STEEL} d={legD} />
-          <Pencil tip={pen} ang={-98} len={24} />
-          <Shine d={`M${hinge[0] - 6} ${hinge[1] + 14}L${hinge[0] - 10} ${hinge[1] + 36}`} width={2.6} />
-          {/* Handle and hinge */}
-          <rect x={hinge[0] - 5} y={hinge[1] - 19} width="10" height="15" rx="3.5" fill={PAL.red} />
-          <rect x={hinge[0] + 0.6} y={hinge[1] - 19} width="4.4" height="15" rx="2" fill={PAL.redShade} />
-          <circle cx={hinge[0]} cy={hinge[1]} r="10" fill={PAL.slate} />
-          <circle cx={hinge[0] - 2} cy={hinge[1] - 2} r="3.6" fill={PAL.steel} />
-        </Move>
+        {/* The compasses turn round the needle point, the lead drawing the arc */}
+        <Move kind="turn" turn={-20} at={c}>{passerding()}</Move>
       </g>
     );
   },

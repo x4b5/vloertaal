@@ -135,17 +135,6 @@ export const koffiemok = teken('koffiemok', (p) => {
   p.e(104, 262, 68, 17, p.lin(36, 0, 172, 0, [0, '#8cc9f2'], [0.5, '#3f97dc'], [1, '#1a5488'])).e(104, 262, 60, 13, '#123f6b').e(104, 266, 56, 9.500, p.lin(48, 0, 160, 0, [0, '#3a1d0a'], [0.5, '#7a4a22'], [1, '#2a1406'])).l('M64 266C76 260 92 258 108 258', '#d9a870', 2.400, { o: 0.7 });
 });
 
-/** The windscreen from the front with the bonnet's edge and the wing's black frame; the wiper goes over it. The glass is x 68 to 412, y 104 to 348. */
-export const voorruit = teken('voorruit', (p) => {
-  p.p('M100 74H380C402 74 412 86 418 104L454 352C458 376 446 388 424 388H56C34 388 22 376 26 352L62 104C68 86 78 74 100 74Z', p.lin(0, 74, 0, 388, [0, '#5b6870'], [0.12, '#262f35'], [1, '#0c1114']));
-  p.v('M108 100H372C386 100 392 108 396 120L426 336C428 350 420 356 408 356H72C60 356 52 350 54 336L84 120C88 108 94 100 108 100Z', p.lin(0, 100, 0, 356, [0, '#8fb6cc'], [0.4, '#b9d6e4'], [0.62, '#7d95a0'], [1, '#40525c']), () => {
-    // The street behind it, unclear through the rain
-    p.p('M40 236L110 196V250H40ZM140 180H206V250H140ZM296 190H350V250H296ZM372 170H440V250H372Z', '#5d7684', { o: 0.5 }).p('M0 250H480V360H0Z', '#4d5a61', { o: 0.75 }).p('M226 250H254L300 360H180Z', '#6f7c83', { o: 0.7 }).p('M238 258H242L246 284H234ZM232 298H248L252 340H228Z', '#ffffff', { o: 0.7 });
-    p.p('M0 80H480V130H0Z', '#1b2a33', { o: 0.25 }).p('M96 100H190L110 356H54Z', '#ffffff', { o: 0.16 });
-  });
-  p.p('M20 388C120 372 360 372 460 388L472 424H8Z', p.lin(0, 376, 0, 424, [0, '#ef6a5c'], [0.4, '#c62d23'], [1, '#6e100c'])).l('M40 392C140 378 340 378 440 392', '#ffd3cb', 3, { o: 0.7 });
-});
-
 /** A small sailing boat on the water, the mainsail with seams at the right of the mast, the jib at the left. */
 export const zeilbootje = teken('zeilbootje', (p) => {
   p.p('M20 392C60 380 100 398 140 390C190 380 230 400 280 390C330 382 380 398 460 388V440H20Z', p.lin(0, 384, 0, 440, [0, '#4fa9dc'], [1, '#165a8e']));

@@ -30,8 +30,21 @@ export const gevel = teken('gevel', (p) => {
 
 /** A long bench of a changing room, its seat at y 352. */
 export const kleedbank = teken('kleedbank', (p) => {
-  p.grond(240, 436, 204, 14, 0.35);
-  for (const x of [66, 384]) p.p(`M${x} 374H${x + 30}V434H${x}Z`, '#59656d').p(`M${x + 5} 380H${x + 25}V434H${x + 19}V390H${x + 11}V434H${x + 5}Z`, '#22292e').p(`M${x} 374H${x + 4}V434H${x}Z`, '#c3ced4');
-  for (let i = 0; i < 3; i++) { const [y, o] = [340 + i * 11, i * 8]; p.p(`M${34 - o} ${y}H${446 + o}L${449 + o} ${y + 9}H${31 - o}Z`, p.lin(0, y, 0, y + 9, [0, '#edc892'], [1, '#cf9c5e'])); }
-  p.p('M15 371H465V384H15Z', p.lin(0, 371, 0, 384, [0, '#c08a4c'], [1, '#7a4a1f']));
+  // The tiled wall, the floor, and at the right the row of steel lockers that comes towards us
+  p.p('M14 40H356V372H14Z', p.lin(14, 40, 356, 372, [0, '#eef4f5'], [1, '#c6d5da'])).p('M14 372H356L466 458H14Z', p.lin(0, 372, 0, 458, [0, '#7f8e96'], [1, '#b4bfc4']));
+  p.l('M14 206H356M14 262H356M14 318H356M84 206V372M152 206V372M220 206V372M288 206V372', '#aebfc6', 2);
+  for (let i = 0; i < 3; i++) {
+    const [a, b] = [356 + i * 28 + i * i * 3, 356 + (i + 1) * 28 + (i + 1) ** 2 * 3];
+    const [t, u] = [48 - (a - 356) * 0.36, 48 - (b - 356) * 0.36];
+    const [v, w] = [368 + (a - 356) * 0.78, 368 + (b - 356) * 0.78];
+    p.p(`M${a} ${t}L${b} ${u}V${w}L${a} ${v}Z`, p.lin(a, 0, b, 0, [0, '#5f8fb8'], [1, '#3a6a94'])).p(`M${a} ${t}L${b} ${u}V${w}L${a} ${v}Z`, 'none', { stroke: '#234560', sw: 2.4 });
+    for (let j = 0; j < 4; j++) p.l(`M${a + 8} ${t + 24 + j * 10}L${b - 8} ${u + 28 + j * 10}`, '#1f3d56', 3);
+    p.l(`M${b - 9} 214V240`, '#e6ecef', 5);
+  }
+  // The bench, a pair of work shoes under it
+  p.gloed(186, 420, 180, 18, '#1b2429', 0.5);
+  for (const x of [150, 196]) p.p(`M${x} 404C${x} 396 ${x + 2} 388 ${x + 2} 384H${x + 18}C${x + 20} 394 ${x + 38} 396 ${x + 40} 406V412H${x}Z`, p.lin(0, 384, 0, 412, [0, '#c08a4c'], [1, '#6e421a'])).p(`M${x - 1} 410H${x + 41}V416H${x - 1}Z`, '#1f272c');
+  for (const x of [44, 306]) p.p(`M${x} 362H${x + 26}V418H${x}Z`, '#59656d').p(`M${x + 6} 372H${x + 26}V418H${x + 20}V382H${x + 6}Z`, '#22292e').p(`M${x} 362H${x + 4}V418H${x}Z`, '#c3ced4');
+  for (let i = 0; i < 3; i++) { const [y, o] = [326 + i * 11, i * 8]; p.p(`M${28 - o} ${y}H${340 + o}L${343 + o} ${y + 9}H${25 - o}Z`, p.lin(0, y, 0, y + 9, [0, '#edc892'], [1, '#cf9c5e'])); }
+  p.p('M9 358H359V371H9Z', p.lin(0, 358, 0, 371, [0, '#c08a4c'], [1, '#7a4a1f']));
 });

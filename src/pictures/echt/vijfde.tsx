@@ -120,27 +120,6 @@ export const schaduw = () => (
   </g>
 );
 
-/** The small kitchen of an office: a tiled wall, cupboards on it, a worktop with a tap, a kettle and a coffee machine. */
-export const pantry = teken('pantry', (p) => {
-  const hout = (x: number, y: number, w: number, h: number) => p.p(blok(x, y, w, h, 3), p.lin(x, y, x + w, y + h, [0, '#ecca98'], [1, '#c08a4e'])).p(blok(x + 6, y + 6, w - 12, h - 12, 2), 'none', { stroke: '#a5713e', sw: 1.6, o: 0.6 });
-  const greep = (x: number, y: number) => p.p(blok(x, y, 6, 34, 3), p.lin(x, 0, x + 6, 0, [0, '#dfe6e9'], [1, '#59646c']));
-  p.p(blok(24, 30, 432, 384), p.lin(24, 30, 456, 414, [0, '#f6f3ea'], [1, '#e0dacb'])).p(blok(24, 160, 432, 104), '#e8f1f4');
-  for (let x = 24; x <= 456; x += 36) p.l(`M${x} 160V264`, '#bccbd2', 1.6); for (let y = 160; y < 264; y += 26) p.l(`M24 ${y}H456`, '#bccbd2', 1.6);
-  // The wall cupboards and the shade they throw on the tiles
-  p.p(blok(44, 150, 392, 22), '#3a4a55', { o: 0.22 }).p(blok(40, 40, 400, 112, 3), '#8a5a30'); for (let i = 0; i < 4; i++) { hout(43 + i * 99, 43, 96, 104); greep(i % 2 ? 50 + i * 99 : 126 + i * 99, 104); }
-  // The kettle on its base
-  p.p(blok(70, 256, 66, 9, 3), '#20282e').p('M74 256L80 206Q104 194 128 206L134 256Z', p.lin(74, 0, 134, 0, [0, '#66747c'], [0.3, '#f4f7f8'], [1, '#59646c'])).p('M80 214L62 204L66 200L84 204Z', '#aab5bc').l('M126 212C152 208 152 246 134 248', '#20282e', 8).p('M84 204Q104 188 124 204Z', '#20282e').e(104, 194, 6, 4, '#20282e');
-  // The tap over the sink
-  p.l('M226 262V204C226 178 268 178 268 204V214', '#59646c', 12).l('M225 262V204C225 178 267 178 267 204V212', '#eef2f4', 5).p(blok(216, 252, 20, 12, 3), '#8b98a1').l('M236 246L254 240', '#8b98a1', 6);
-  // The coffee machine with a mug
-  p.p(blok(336, 176, 88, 90, 7), p.lin(336, 0, 424, 0, [0, '#4a555c'], [1, '#14181b'])).p(blok(346, 214, 52, 42, 3), '#0a0d0f').p(blok(344, 184, 56, 18, 3), '#7cc4e8').e(412, 194, 5, 5, '#e0533f').p(blok(362, 214, 20, 9, 2), '#aab5bc').p(blok(362, 236, 20, 20, 3), '#ffffff').l('M382 240C392 240 392 252 382 252', '#ffffff', 4).p(blok(344, 256, 58, 6, 2), '#77858f');
-  // The worktop, with the sink let into it, and the cupboards below
-  p.p('M34 262H446L462 284H18Z', p.lin(0, 262, 0, 284, [0, '#8b98a1'], [1, '#66747c'])).p(blok(18, 284, 444, 13, 2), p.lin(0, 284, 0, 297, [0, '#4a555c'], [1, '#20282e'])).p('M196 266H304L312 280H188Z', '#dfe6e9').p('M204 269H296L302 279H198Z', '#59646c');
-  p.p(blok(30, 297, 420, 122), '#7a4a20').p(blok(40, 404, 400, 15), '#2b1a0c');
-  for (let i = 0; i < 3; i++) { hout(33 + i * 104, 300, 101, 102); greep(i === 1 ? 145 : i ? 249 : 118, 312); }
-  for (let i = 0; i < 3; i++) { hout(345, 300 + i * 34, 102, 32); p.p(blok(378, 312 + i * 34, 36, 6, 3), '#77858f'); }
-});
-
 /** A car wheel that faces the right, five nuts round its hub. */
 const autowiel = teken('wiel-met-moeren', (p) => {
   p.grond(170, 418, 150, 14);
