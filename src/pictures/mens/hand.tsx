@@ -68,8 +68,9 @@ export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, vri
   const punt = (p: Pt, w: number, q: Pt = n) => `${r1(p[0] + q[0] * w * scale)} ${r1(p[1] + q[1] * w * scale)}`;
   return (
     <>
-      <path d={`M${punt(P, -10.6, m)}L${punt(J, -11.2, m)}L${punt(J, 11.2, m)}L${punt(P, 10.6, m)}ZM${punt(J, -11.2)}L${punt(el, -15)}L${punt(el, 15)}L${punt(J, 11.2)}Z`} fill={kleur[0]} />
+      {/* The bend, under the sleeve: on top of it the pencil (../potlood.ts) shows it as a ball */}
       <circle cx={r1(J[0])} cy={r1(J[1])} r={r1(11.2 * scale)} fill={kleur[0]} />
+      <path d={`M${punt(P, -10.6, m)}L${punt(J, -11.2, m)}L${punt(J, 11.2, m)}L${punt(P, 10.6, m)}ZM${punt(J, -11.2)}L${punt(el, -15)}L${punt(el, 15)}L${punt(J, 11.2)}Z`} fill={kleur[0]} />
       <HandEcht v={v} x={x} y={y} rotate={rotate} scale={scale} spiegel={spiegel} skin={skin} onder={onder} />
       <Boord x={P[0]} y={P[1]} hoek={vrij ? h + 90 : rotate} w={10.8 * scale} kleur={kleur} />
     </>
