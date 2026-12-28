@@ -200,6 +200,8 @@ export default {
           {t > 0.32 && Array.from({ length: Math.min(7, Math.round((t - 0.3) * 14)) }, (_, i) => <path key={i} d={`M${r1(42 + los(i) * 11)} ${r1(65.5 - los(i + 4) * 1.5)}q1 -2.2 2.2 0`} fill="none" stroke="#e8edf0" strokeWidth=".9" />)}
           {boorHuis()}
           <g transform={zet(0, 0, (u - 0.45) * 130, [88, 38])}>{boorHendel()}</g>
+          {/* A hand round the lever's knob: it pulls the lever down and lets it come up again */}
+          {(() => { const h = (u - 0.45) * 130; const d = draai([19, -4.5], h); return <Vat op={[88 + d[0], 38 + d[1]]} as={-14 + h * 0.5} s={0.62} arm={[46, 40]} wie={BRAM} />; })()}
         </g>
       );
     }} />
