@@ -1,16 +1,20 @@
 import type { JSX } from 'react';
-import { Bust } from '../pictures/bust';
+import { BustBody, type Reach } from '../pictures/bustBody';
+import { Kop } from '../pictures/leven/kop';
+import type { CharacterId } from '../components/Characters';
+import type { Expr } from '../components/Faces';
 import { Lopend, tweeDozen } from '../pictures/echt/werkvloer';
 import { Forklift } from '../pictures/echt/heffen';
 import { lightDrawing } from '../pictures/licht';
 import '../pictures/stof';
+import '../pictures/potlood';
 import { blok, teken, tint, type Teken } from '../pictures/echt/teken';
 
 /**
  * The drawing of the start screen (the owner, 25 December 2026: the welcome page in the new, realistic
  * style): the four colleagues close together, and behind them the hall they work in, with the
  * morning sun in its windows (he asked for "het gevoel van een werkvloer" in place of the street with a mill). Only drawn here, on /?shot=welkom: `node scripts/icons/make-welkom.cjs` writes each
- * layer to public/welkom/*.svg, and src/components/Crew.tsx puts those files on top of each other, so
+ * layer to public/welkom, and src/components/Crew.tsx puts those files on top of each other, so
  * the drawing costs the app's start nothing. Every layer is 360 × 194.
  */
 /** The hall in one-point perspective: the eye is at (720, 440). `x` and `y` are distances from the eye
@@ -115,22 +119,29 @@ const kraan = teken('welkom-kraan', (p) => p.g(DIEP, () => {
   });
 }));
 
+/** The head against the body, as the app's moving cast (`ZOOM` in Characters.tsx): behind the sign only the shoulders
+ *  show, so with a bust's own head it was all heads (the owner, 28 December 2026: "nog in het oude formaat"). */
+const HOOFD = 0.82;
+function Collega({ who, x, y, scale, expr, gaze, flip, reach }: { who: CharacterId; x: number; y: number; scale: number; expr: Expr; gaze: [number, number]; flip: boolean; reach?: Reach[] }) {
+  return <BustBody who={who} x={x} y={y} scale={scale} flip={flip} reach={reach} kop={(look) => <g transform={`translate(60 97) scale(${HOOFD}) translate(-60 -97)`}><Kop who={who} expr={expr} gaze={gaze} look={look} collar /></g>} />;
+}
+
 /** Every layer of the start screen, by the name of its file. */
 export const WELKOM: Record<string, () => JSX.Element> = {
   werkvloer: () => <g opacity=".66">{vloer()}<g transform="translate(80 100) scale(.52)"><Forklift lift rechts /></g><g transform="translate(212 88) scale(.6)"><Lopend>{tweeDozen()}</Lopend></g></g>,
   kraan: () => <g opacity=".82">{kraan()}</g>,
   // Behind: Amina and Henk; before them Bram and Jada. A team photo: everybody looks at you, nobody at Bram
   // (the owner, 25 December 2026), and he only lifts his hand.
-  amina: () => <g transform="translate(12 0)"><Bust who="amina" x={50} y={194} scale={0.98} expr="pleased" gaze={[-0.7, 0]} flip={false} /></g>,
-  henk: () => <Bust who="henk" x={302} y={194} scale={1.02} expr="pleased" gaze={[-0.7, 0]} flip />,
-  jada: () => <g transform="translate(191 0)"><Bust who="jada" x={46} y={200} scale={1.02} expr="pleased" gaze={[-0.6, 0]} flip={false} /></g>,
-  bram: () => <g transform="translate(96 0)"><Bust who="bram" x={46} y={200} scale={1.12} expr="joy" gaze={[-0.6, 0]} flip={false} reach={[{ side: 'r', x: 98, y: 132, rotate: 6, scale: 0.68, fore: 25, move: { kind: 'wave', turn: -10 } }]} /></g>,
+  amina: () => <g transform="translate(2 0)"><Collega who="amina" x={50} y={196} scale={1.16} expr="pleased" gaze={[-0.7, 0]} flip={false} /></g>,
+  henk: () => <Collega who="henk" x={298} y={196} scale={1.1} expr="pleased" gaze={[-0.7, 0]} flip />,
+  jada: () => <g transform="translate(184 0)"><Collega who="jada" x={46} y={200} scale={1.18} expr="pleased" gaze={[-0.6, 0]} flip={false} /></g>,
+  bram: () => <g transform="translate(84 0)"><Collega who="bram" x={46} y={200} scale={1.26} expr="joy" gaze={[-0.6, 0]} flip={false} reach={[{ side: 'r', x: 112, y: 126, rotate: 8, scale: 0.72, elbow: [111, 182], move: { kind: 'wave', turn: -10 } }]} /></g>,
 };
 
 /** All layers, each in a box of its own for the script, and the whole scene on top of it. */
 export function WelkomSheet() {
   const ids = Object.keys(WELKOM);
-  const laag = (id: string) => <svg className="pic" viewBox="0 0 360 194" width="1080" height="582" style={{ position: 'absolute', left: 0, top: 0, maxWidth: 'none' }}><g ref={(g) => lightDrawing(g)}>{WELKOM[id]()}</g></svg>;
+  const laag = (id: string) => <svg className={id === 'werkvloer' ? 'pic' : 'pic word-pic'} viewBox="0 0 360 194" width="1080" height="582" style={{ position: 'absolute', left: 0, top: 0, maxWidth: 'none' }}><g ref={(g) => lightDrawing(g)}>{WELKOM[id]()}</g></svg>;
   return (
     <div style={{ background: '#ede1cb', width: 1080, position: 'fixed', left: 0, top: 0, zIndex: 9 }}>
       <div id="welkom-alles" style={{ position: 'relative', height: 582, overflow: 'hidden' }}>{ids.map((id) => <div key={id} id={`welkom-${id}`}>{laag(id)}</div>)}</div>
