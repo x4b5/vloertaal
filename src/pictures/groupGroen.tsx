@@ -3,10 +3,8 @@
  * PLACEHOLDERS for now (./placeholder.tsx); illustrators replace them one by one in the house style.
  */
 import gras from './groen/gras';
-import maaien from './groen/maaien';
 import grasmaaier from './groen/grasmaaier';
 import zitmaaier from './groen/zitmaaier';
-import bosmaaier from './groen/bosmaaier';
 import gelaatsscherm from './groen/gelaatsscherm';
 import snoeien from './groen/snoeien';
 import snoeischaar from './groen/snoeischaar';
@@ -14,12 +12,10 @@ import tak from './groen/tak';
 import struik from './groen/struik';
 import boom from './groen/boom';
 import heg from './groen/heg';
-import heggenschaar from './groen/heggenschaar';
 import kruiwagen from './groen/kruiwagen';
 import hark from './groen/hark';
 import snoeiafval from './groen/snoeiafval';
 import zeil from './groen/zeil';
-import kettingzaag from './groen/kettingzaag';
 import stam from './groen/stam';
 import zaagbroek from './groen/zaagbroek';
 import bladblazer from './groen/bladblazer';
@@ -28,7 +24,6 @@ import jerrycan from './groen/jerrycan';
 import onkruid from './groen/onkruid';
 import schoffel from './groen/schoffel';
 import perk from './groen/perk';
-import onkruidbrander from './groen/onkruidbrander';
 import wortel from './groen/wortel';
 import planten from './groen/planten';
 import schep from './groen/schep';
@@ -51,10 +46,8 @@ import bewoner from './groen/bewoner';
 
 export default {
   ...gras,
-  ...maaien,
   ...grasmaaier,
   ...zitmaaier,
-  ...bosmaaier,
   ...gelaatsscherm,
   ...snoeien,
   ...snoeischaar,
@@ -62,12 +55,10 @@ export default {
   ...struik,
   ...boom,
   ...heg,
-  ...heggenschaar,
   ...kruiwagen,
   ...hark,
   ...snoeiafval,
   ...zeil,
-  ...kettingzaag,
   ...stam,
   ...zaagbroek,
   ...bladblazer,
@@ -76,7 +67,6 @@ export default {
   ...onkruid,
   ...schoffel,
   ...perk,
-  ...onkruidbrander,
   ...wortel,
   ...planten,
   ...schep,

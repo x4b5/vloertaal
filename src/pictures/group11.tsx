@@ -12,12 +12,13 @@ import { Thermometer } from './echt/thermometer';
 import { Telefoon, Zon } from './echt/vast';
 import type { JSX, ReactNode } from 'react';
 import { Arrow, CalPage, CurveArrow, Tick } from './kitMeer';
-import { BUST_SLEEVE, Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { BUST_SLEEVE, Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bubble, Clock } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust, StrangerBust } from './bust';
 import { BedBust, BedHead, Lap } from './bed';
 import { ThumbUp, WritingHand } from './handwerk';
+import { Film } from './film';
 
 /** Word pictures, group 11 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -229,14 +230,18 @@ export default {
       <Telefoon x={34} y={8} w={52} h={88}>
         <Msg x={41} y={19} w={28} h={10} />
         <Msg x={51} y={35} w={28} h={10} sent />
-        <Move kind="from" dy={18}>
-          <Msg x={41} y={51} w={24} h={10} />
-        </Move>
+        <Film ms={3600} draw={(t) => <>{t > 0.82 && <Msg x={41} y={51} w={24} h={10} />}</>} />
         <rect x={40} y={68} width={40} height={20} rx="3" fill={PAL.mist} />
         <path d="M44 73H76M44 78H76M48 83H72" stroke={PAL.white} strokeWidth="2.6" strokeLinecap="round" strokeDasharray="2.6 3.2" />
       </Telefoon>
-      <Hand pose="velduim" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} />
-      <Hand pose="velduim" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror />
+      {/* The thumbs type, in turn; then the message is there */}
+      <Film ms={3600} draw={(t) => {
+        const tik = (m: number) => (t < 0.8 ? r1(5 * Math.max(0, Math.sin(t * Math.PI * 9 + m))) : 0);
+        return <>
+      <g transform={`rotate(${tik(0)} 35 116)`}><Hand pose="velduim" x={35} y={116} rotate={20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} /></g>
+      <g transform={`rotate(${-tik(Math.PI)} 85 116)`}><Hand pose="velduim" x={85} y={116} rotate={-20} scale={0.9} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} mirror /></g>
+        </>;
+      }} />
     </g>
   ),
 
@@ -438,7 +443,7 @@ export default {
       <Bust who="henk" x={91} y={122} scale={0.5} expr="pleased" gaze={[1.4, -0.7]} flip />
       {/* Her fingers round the lower end of the phone (the hold pose, the phone behind the fingers);
           her arm from the shoulder lifts it up (6 December 2026) */}
-      <Bust who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], move: { kind: 'turn', turn: 16, once: true }, hold: (
+      <Reikt ms={2800} momenten={[[0, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.2, { x: 46, y: 110, rotate: -20, elbow: [50, 122] }], [0.64, {}]]} who="jada" x={29} y={122} scale={0.5} expr="pleased" reach={[{ side: 'r', pose: 'vel', x: 57.5, y: 97, rotate: 4, scale: 0.6, elbow: [57, 111.5], hold: (
         <g transform="translate(59.5 68) rotate(4) skewY(-13) scale(.7 1) translate(-60 -40)">
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slateDark} transform="translate(2 3)" />
           <rect x={47} y={18} width={26} height={42} rx="4" fill={PAL.slate} />

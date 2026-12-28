@@ -7,7 +7,7 @@ const buis = (p: Teken, d: string, w: number, c = '#a7b4bc') => {
 };
 
 /** A wheel at the hub: the tyre with its tread and letters' ring, the steel rim with slots, five nuts, and the cross wrench on one of them. */
-export const wielMetSleutel = teken('wielmetsleutel', (p) => {
+export const wielMetMoeren = teken('wielmetmoeren', (p) => {
   p.grond(226, 432, 170, 18, 0.45);
   p.p('M216 62C330 62 402 140 402 246S330 430 230 430H256C362 428 432 350 432 246S362 64 246 62Z', p.lin(300, 60, 432, 430, [0, '#46525a'], [0.5, '#20272c'], [1, '#0c1013']));
   for (let i = 0; i < 26; i++) { const a = -1.45 + i * 0.116; p.l(`M${(214 + Math.cos(a) * 181).toFixed(1)} ${(246 + Math.sin(a) * 184).toFixed(1)}l22 2`, '#080b0d', 5, { o: 0.75 }); }
@@ -19,12 +19,26 @@ export const wielMetSleutel = teken('wielmetsleutel', (p) => {
   p.e(216, 246, 33, 33, p.rad(206, 234, 44, 44, [0, '#eef2f4'], [0.6, '#98a6af'], [1, '#4b555c'])).e(216, 246, 20, 20, p.rad(210, 240, 26, 26, [0, '#7d8b95'], [1, '#20272c']));
   const moer = (x: number, y: number) => { p.e(x, y, 20, 20, '#59646c', { o: 0.55 }); p.p(`M${x - 14} ${y}L${x - 7} ${y - 12.5}H${x + 7}L${x + 14} ${y}L${x + 7} ${y + 12.5}H${x - 7}Z`, p.lin(x - 14, y - 12, x + 14, y + 12, [0, '#ffffff'], [0.5, '#a7b4bc'], [1, '#46525a'])).e(x, y, 6, 6, '#2b3338').e(x - 1, y - 1, 3, 3, '#8a98a2'); };
   for (let i = 0; i < 5; i++) { const a = (i * 72 - 90) * Math.PI / 180; moer(216 + Math.cos(a) * 62, 246 + Math.sin(a) * 62); }
-  // The cross wrench, standing on the right top nut
-  p.g('translate(275 227) rotate(-24)', () => {
-    p.g('translate(8 14)', () => p.l('M-52 0H168M58 -104V104', '#0c1013', 19, { o: 0.22 }));
-    buis(p, 'M58 -108V108', 17, '#98a6af'); buis(p, 'M0 0H170', 17, '#98a6af');
-    for (const [x, y, w, h] of [[-20, -15, 34, 30], [156, -14, 30, 28], [44, -128, 28, 30], [44, 98, 28, 30]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
-    p.e(58, 0, 16, 16, p.rad(53, -5, 21, 21, [0, '#eef2f4'], [1, '#59646c']));
+});
+/** The shaft of a cross wrench along x, its socket at (0, 0); the bar across it is `kruisstang`, about x = 58. */
+export const kruisschacht = teken('kruisschacht', (p) => {
+  p.g('translate(8 14)', () => p.l('M-12 0H168', '#0c1013', 19, { o: 0.22 }));
+  buis(p, 'M0 0H170', 17, '#98a6af');
+  for (const [x, y, w, h] of [[-20, -15, 34, 30], [156, -14, 30, 28]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
+});
+export const kruisstang = teken('kruisstang', (p) => {
+  buis(p, 'M58 -108V108', 17, '#98a6af');
+  for (const [x, y, w, h] of [[44, -128, 28, 30], [44, 98, 28, 30]] as const) p.p(blok(x, y, w, h, 5), p.lin(x, y, x + w * 0.4, y + h, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#333d44']));
+  p.e(58, 0, 16, 16, p.rad(53, -5, 21, 21, [0, '#eef2f4'], [1, '#59646c']));
+});
+/** A wheel bolt lying down: the hex head, the cone that sits in the rim, the thread. */
+export const wielboutLos = teken('wielbout-los', (p) => {
+  p.grond(120, 262, 110, 12, 0.35);
+  p.g('translate(120 200) rotate(-30)', () => {
+    const st = (a: number, b: number) => p.lin(0, a, 0, b, [0, '#ffffff'], [0.4, '#aab5bc'], [1, '#4b565e']);
+    p.p('M-22 -22H86L94 -14V14L86 22H-22Z', st(-22, 22));
+    for (let i = 0; i < 11; i++) p.l(`M${-12 + i * 9} 22L${-7 + i * 9} -22`, '#4b565e', 3).l(`M${-9 + i * 9} 21L${-4 + i * 9} -21`, '#ffffff', 1.4, { o: 0.8 });
+    p.p('M-46 -36L-20 -23V23L-46 36Z', st(-36, 36)).p('M-104 -34H-58L-46 -36V36L-58 34H-104L-112 22V-22Z', st(-36, 36)).p('M-112 -13H-46V13H-112Z', '#ffffff', { o: 0.35 }).l('M-111 -13H-46M-111 13H-46', '#4b565e', 2.4, { o: 0.7 });
   });
 });
 
@@ -80,11 +94,14 @@ export const noodknopVriezer = teken('noodknopvriezer', (p) => {
 });
 
 /** Under a floor: the hatch in the boards, brick feet, sand, the pipes on their brackets. */
+/** The beam of the torch in the crawl space. */
+export const kruiplicht = teken('kruiplicht', (p) => {
+  p.p('M232 180H284L392 440H124Z', p.lin(0, 180, 0, 430, [0, '#fff0ac', 0.75], [1, '#fff0ac', 0.16]));
+  p.gloed(258, 404, 130, 24, '#fff0ac', 0.75);
+});
 export const kruipruimteOnder = teken('kruipruimte', (p) => {
   p.v('M16 186H464V440H16Z', p.lin(0, 186, 0, 440, [0, '#0f1417'], [1, '#3a332a']), () => {
-    p.p('M232 180H284L392 440H124Z', p.lin(0, 180, 0, 430, [0, '#fff0ac', 0.75], [1, '#fff0ac', 0.16]));
     p.p('M10 400C60 380 110 398 170 392C230 382 290 402 350 390C400 384 440 398 470 394V446H10Z', p.lin(0, 384, 0, 440, [0, '#e2c48f'], [1, '#96713f']));
-    p.gloed(258, 404, 130, 24, '#fff0ac', 0.75);
     for (let i = 0; i < 46; i++) p.e(24 + ((i * 97) % 432), 404 + ((i * 41) % 32), 1.8 + (i % 3), 1.5, i % 2 ? '#7a5a30' : '#f6dfb2', { o: 0.6 });
     for (const [x, w] of [[16, 44], [420, 44]] as const) { p.p(blok(x, 186, w, 220), p.lin(x, 0, x + w, 0, [0, '#a4553b'], [1, '#6b2f1e'])); for (let y = 200, r = 0; y < 406; y += 15, r++) p.l(`M${x} ${y}H${x + w}M${x + (r % 2 ? 14 : 30)} ${y}V${y + 15}`, '#d9a78c', 1.8, { o: 0.45 }); }
   });
@@ -96,19 +113,19 @@ export const kruipruimteOnder = teken('kruipruimte', (p) => {
 });
 
 /** Oil runs out of the sump of a car into a tray. */
-export const carter = teken('carter', (p) => {
+export const lekbak = teken('lekbak', (p) => {
   p.grond(172, 418, 138, 16, 0.42);
+  p.p('M52 352H292L272 408C270 414 266 416 260 416H84C78 416 74 414 72 408Z', p.lin(0, 352, 0, 416, [0, '#59646c'], [0.4, '#2b3338'], [1, '#0f1417'])).e(172, 353, 120, 13, '#76828a').e(172, 354, 111, 10, p.lin(0, 344, 0, 364, [0, '#0b0f12'], [1, '#2b3338']));
+});
+export const carter = teken('carter', (p) => {
   p.p('M12 30H324V74C324 80 320 84 314 84H22C16 84 12 80 12 74Z', p.lin(0, 30, 0, 84, [0, '#6d7b85'], [0.4, '#39444c'], [1, '#14191c'])).l('M22 44H314', '#a7b4bc', 3, { o: 0.4 });
   p.p('M36 78H306V94H36Z', p.lin(0, 78, 0, 94, [0, '#eef2f4'], [1, '#76828a']));
   for (const x of [56, 112, 168, 224, 280]) p.p(`M${x - 9} 78L${x - 5} 71H${x + 5}L${x + 9} 78V84H${x - 9}Z`, p.lin(x - 9, 0, x + 9, 0, [0, '#dfe6ea'], [1, '#46525a']));
   p.p('M46 94H298L280 150C278 160 270 166 258 166H88C76 166 68 160 66 150Z', p.lin(46, 94, 298, 166, [0, '#dbe3e8'], [0.35, '#a7b4bc'], [0.7, '#76828a'], [1, '#46525a']));
   for (const x of [98, 134, 210, 246]) p.l(`M${x} 100L${x + (x < 172 ? 5 : -5)} 156`, '#59646c', 4, { o: 0.45 }).l(`M${x - 4} 100L${x + (x < 172 ? 1 : -9)} 156`, '#ffffff', 2.4, { o: 0.5 });
   p.p('M144 158H200V172H144Z', '#46525a').e(172, 172, 15, 5, '#0f1417');
-  p.p('M162 172H182C180 230 178 300 184 354H158C166 300 164 230 162 172Z', p.lin(158, 0, 184, 0, [0, '#e0a92c'], [0.4, '#9c6a12'], [1, '#4f3206'])).l('M168 178C169 240 168 300 166 350', '#ffe39a', 3, { o: 0.75 });
-  p.p('M52 352H292L272 408C270 414 266 416 260 416H84C78 416 74 414 72 408Z', p.lin(0, 352, 0, 416, [0, '#59646c'], [0.4, '#2b3338'], [1, '#0f1417'])).e(172, 353, 120, 13, '#76828a').e(172, 354, 111, 10, p.lin(60, 0, 284, 0, [0, '#c88f1e'], [0.4, '#8a5c0e'], [1, '#4f3206'])).e(172, 354, 26, 5, '#e0a92c').e(130, 352, 30, 2.6, '#ffe39a', { o: 0.6 });
 });
 /** One drop of oil on the stream. */
-export const olieDruppel = teken('oliedruppel', (p) => { p.p('M172 240C180 256 190 268 190 282C190 294 182 300 172 300S154 294 154 282C154 268 164 256 172 240Z', p.rad(166, 278, 26, 34, [0, '#f0c25a'], [0.5, '#a5721a'], [1, '#5a3a08'])).e(165, 276, 4, 8, '#ffefc0', { o: 0.8 }); });
 /** The drain plug, held up: its thread, the copper ring, the hexagon head. */
 export const plug = teken('plug', (p) => {
   p.p('M362 168C362 162 366 160 372 160H396C402 160 406 162 406 168V262H362Z', p.lin(362, 0, 406, 0, [0, '#eef2f4'], [0.35, '#c3ced5'], [1, '#59646c']));
@@ -165,11 +182,11 @@ export const gedekteTafel = teken('gedektetafel', (p) => {
   p.l('M182 288H238', '#a9874a', 4, { o: 0.8 });
 });
 /** A grease gun: lever, long tank, the hose to the nipple on a bearing block. */
+export const vetHendel = teken('vethendel', (p) => buis(p, 'M304 170L336 290', 15));
 export const vetspuit = teken('vetspuit', (p) => {
   buis(p, 'M34 110V182M34 146H62', 12);
   p.p('M56 108C56 102 60 100 66 100H252V190H66C60 190 56 188 56 182Z', p.lin(0, 100, 0, 190, [0, '#5f8fc0'], [0.25, '#a9d1ee'], [0.5, '#2f78b7'], [1, '#12355a'])).p(blok(48, 96, 18, 98, 4), p.lin(0, 96, 0, 194, [0, '#c3ced5'], [0.5, '#76828a'], [1, '#20272c']));
   p.p(blok(96, 100, 74, 90), '#f6c945', { o: 0.92 }).p('M133 118C142 134 150 146 150 157C150 168 143 173 133 173S116 168 116 157C116 146 124 134 133 118Z', '#20272c').l('M74 114H246', '#ffffff', 6, { o: 0.45 });
   p.p('M248 184H296L280 304C278 312 270 316 262 314L240 310C234 308 230 302 232 296Z', p.lin(236, 0, 296, 0, [0, '#59646c'], [0.5, '#2b3338'], [1, '#0f1417'])).l('M250 214L286 218M248 230L284 234M246 246L282 250M243 262L280 266M241 278L278 282', '#76828a', 2.4, { o: 0.5 });
-  buis(p, 'M304 170L336 290', 15);
   p.p('M242 88C242 82 246 80 252 80H312C324 80 332 88 332 100V176C332 188 324 196 312 196H252C246 196 242 194 242 188Z', p.lin(242, 80, 332, 196, [0, '#f8fafb'], [0.4, '#b7c3ca'], [1, '#46525a'])).e(304, 168, 9, 9, p.rad(301, 165, 12, 12, [0, '#ffffff'], [1, '#59646c'])).l('M254 90V186', '#ffffff', 5, { o: 0.7 });
 });

@@ -144,10 +144,22 @@ const blad = (p: Teken, stof: boolean): void => {
     if (!stof) return;
     p.p('M10 10H410V180H10Z', '#cfd2cf', { o: 0.82 });
     for (let i = 0; i < 46; i++) p.e(18 + ((i * 97) % 384), 16 + ((i * 53) % 158), 3 + (i % 3), 2.4 + (i % 2), i % 2 ? '#9aa09f' : '#eceeec', { o: 0.8 });
-    p.l('M96 104C150 78 214 120 296 74', '#b5713a', 19).l('M96 104C150 78 214 120 296 74', '#c98748', 13);
   });
 };
 export const TafelStof = teken('tafel-stof', (p) => blad(p, true));
+/** The clean line of a finger in the dust, `h` twentieths of it, and where the finger is then (from the end of the line). */
+const veeg = (h: number): [string, [number, number]] => {
+  const t = h / 20;
+  const mix = (a: number[], b: number[]) => a.map((v, i) => v + (b[i] - v) * t);
+  const [a, b, c, d] = [[96, 104], [150, 78], [214, 120], [296, 74]];
+  const [ab, bc, cd] = [mix(a, b), mix(b, c), mix(c, d)];
+  const [abc, bcd] = [mix(ab, bc), mix(bc, cd)];
+  const q = mix(abc, bcd);
+  const [van, naar] = [TR(q[0], q[1], 186), TR(296, 74, 186)];
+  return [`M${a.join(' ')}C${[ab, abc, q].map((w) => w.map((v) => v.toFixed(1)).join(' ')).join(' ')}`, [(van[0] - naar[0]) / 4, (van[1] - naar[1]) / 4]];
+};
+export const stofVeeg = (h: number) => teken(`stof-veeg${h}`, (p) => p.op(bovenop(TR, 186), () => p.l(veeg(h)[0], '#b5713a', 19).l(veeg(h)[0], '#c98748', 13)))();
+export const vingerBij = (h: number) => veeg(h)[1];
 export const TafelLeeg = teken('tafel-leeg', (p) => blad(p, false));
 
 /* ---- A truck that broke down ---- */

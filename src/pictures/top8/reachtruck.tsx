@@ -3,7 +3,8 @@ import { reachVoor } from '../echt/magazijnwagens';
 import { reachAchter } from '../echt/magazijnwagens';
 import type { JSX } from 'react';
 import { Pose } from '../poses';
-import { Move, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Langs } from '../film';
 
 export default {
   // "de reachtruck": the reach truck (a forklift for very high racks; its forks reach forward) — a blue
@@ -21,10 +22,8 @@ export default {
         <circle cx="23" cy="-20.500" r="2.8" fill={PAL.slateDark} />
       </Pose>
       {reachVoor()}
-      {/* The forks reach forward with the pallet */}
-      <Move kind="from" dx={-14} dy={-3} once>
-        {reachVork()}
-      </Move>
+      {/* First up along the mast, then the forks reach forward with the pallet */}
+      <Langs ms={3600} weg={[[0, -13, 40], [0.08, -13, 40], [0.62, -13, 0], [0.7, -13, 0]]}>{reachVork()}</Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

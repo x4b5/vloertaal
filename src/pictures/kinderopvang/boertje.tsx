@@ -2,7 +2,7 @@ import { KindArm } from '../kindarm';
 import type { JSX } from 'react';
 import { Move, PAL, SKIN } from '../kit';
 import { ChildHead } from '../child';
-import { Bust } from '../bust';
+import { Reikt } from '../reikt';
 
 export default {
   // "het boertje": the burp — Amina holds a baby upright against her shoulder and pats its back; the
@@ -14,7 +14,7 @@ export default {
       {/* Her hand patting the baby's back, her arm from the shoulder (6 December 2026); the baby (the
           style-B baby of child.tsx) against her shoulder, between her body and her hand: its romper,
           its arm over her shoulder, then its head with the eyes shut and the mouth round */}
-      <Bust who="amina" x={46} y={128} scale={0.84} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 95, y: 104, rotate: -66, scale: 0.5, elbow: [108, 120], move: { kind: 'fast', turn: 14 }, under: (
+      <Reikt ms={3200} momenten={[[0, {}], [0.12, { zwenk: 16 }], [0.22, {}], [0.34, { zwenk: 16 }], [0.44, {}], [0.56, { zwenk: 16 }], [0.66, {}], [0.78, { zwenk: 14 }], [0.88, {}]]} who="amina" x={46} y={128} scale={0.84} expr="pleased" bold reach={[{ side: 'r', pose: 'side', x: 95, y: 104, rotate: -66, scale: 0.5, elbow: [108, 120], under: (
         <g transform="translate(-6 6)">
           {/* The little body leans on her: the round back, the nappy under the romper, the legs pulled up */}
           <path d="M92 100Q101 101 103.5 107Q104 112 98.5 113.5Q92 114 88 110Z" fill={PAL.blueLight} />

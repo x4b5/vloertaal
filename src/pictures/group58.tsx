@@ -1,12 +1,11 @@
 import { Strijkt } from './film';
 import { veegsel } from './echt/elfde';
 import { cementzak } from './echt/negende';
-import { specie, vuist } from './echt/zevende';
 import { mortelkuip } from './echt/slotronde';
 import { baksteen } from './echt/maten';
 import { handveger } from './echt/werkplaats';
 import type { JSX } from 'react';
-import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground } from './kit';
 
 /**
  * Word pictures, group 58 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -38,59 +37,10 @@ import { GRIP, Ground, Hand, PAL, SKIN, Shade, Shine } from './kit';
 
 /** The mortar and the cement powder: between PAL.line and PAL.mist (as in group53). */
 
-/** A line with round ends: a handle, a neck, a rib. */
-const line = (d: string, stroke: string, w: number, extra: { opacity?: number; cap?: 'round' | 'butt' } = {}) => (
-  <path d={d} fill="none" stroke={stroke} strokeWidth={w} strokeLinecap={extra.cap ?? 'round'} strokeLinejoin="round" opacity={extra.opacity} />
-);
-
-/** A wooden handle from a to b (x, y pairs): a dark underside, the wood, a light stripe. */
-const handle = (ax: number, ay: number, bx: number, by: number, w = 14) => {
-  const len = Math.hypot(bx - ax, by - ay);
-  const nx = ((by - ay) / len) * w * 0.12;
-  const ny = (-(bx - ax) / len) * w * 0.12;
-  const k = 0.18;
-  return (
-    <g>
-      {line(`M${ax} ${ay}L${bx} ${by}`, PAL.cardDark, w)}
-      {line(`M${ax + nx} ${ay + ny}L${bx + nx} ${by + ny}`, PAL.wood, w * 0.64)}
-      {line(
-        `M${ax + (bx - ax) * k + nx * 2.6} ${ay + (by - ay) * k + ny * 2.6}L${bx - (bx - ax) * k + nx * 2.6} ${by - (by - ay) * k + ny * 2.6}`,
-        PAL.card,
-        2.4,
-      )}
-    </g>
-  );
-};
-
-/** The brick trowel's blade, flat on the ground: a sharp point on the left, a broad heel on the right
- *  (the approved trowel of group53, drawn a little longer). */
-const BLADE = 'M11 84Q38 59 71 58Q77 58 78.5 64L83 82Q84 88 78 89Q44 96 11 84Z';
-
 export default {
   // "de speciekuip": the mortar tub — a wide, low green tub seen at an angle, a thick grey heap of
   // mortar rising above its rim.
   'w.speciekuip': () => mortelkuip(),
-
-  // "de metseltroffel": the brick trowel — a pointed steel blade flat on the ground with a heap of
-  // grey mortar on it, a dark cranked neck rising from its heel to a wooden handle at the top right.
-  'w.metseltroffel': () => (
-    <g>
-      <Ground cx={52} cy={95} rx={42} ry={5} />
-      {/* The blade with its dark thick edge, its heel in shade */}
-      <path d={BLADE} fill={PAL.slate} transform="translate(0 3.5)" />
-      <Shade color={PAL.slate} opacity={0.3} at={[90, 78, 21, 28]}>
-        <path d={BLADE} fill={PAL.steel} />
-      </Shade>
-      <Shine d="M22 80Q40 67 62 64" width={3.2} opacity={0.6} />
-      {/* A heap of mortar on the blade: that is what this trowel carries to the wall */}
-      {specie()}
-      {/* The cranked neck from the heel up to the handle */}
-      {line('M75 77L79.5 57Q80.5 52 85 49L89 46', PAL.slate, 6.5)}
-      {handle(89, 46, 107, 28, 11)}
-      {line('M85.5 49.5L90.5 44.5', PAL.steel, 13, { cap: 'butt' })}
-      {vuist(106, 48, -45, 0.84, 'bram')}
-    </g>
-  ),
 
   // "de baksteen": the brick — one orange-red brick as a long block: a light top, the long face at
   // the front, the darker short end on the right.
@@ -99,42 +49,6 @@ export default {
   // "het cement": the cement — a paper sack with a blue band and a drawing of bricks, open at the top
   // with grey powder in it, a heap of powder at its foot.
   'w.cement': () => cementzak(),
-
-  // "het voegijzer": the jointer, to smooth the joints between bricks (round 8, 5 December 2026) —
-  // a wall of red bricks across the card; a hand in a work sleeve holds the jointer by its wooden
-  // handle and draws its steel rod along the joint to the right: behind it (left) the joint is smooth,
-  // light and shining, ahead of it (right) still rough, bumpy mortar. Before, the bent iron alone
-  // over a few bricks: it read as a hook.
-  // On the intro card the jointer is drawn along the joint to the right (smoothing it).
-  'w.voegijzer': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {/* The wall: mortar behind, three courses of bricks */}
-      <rect x="2" y="50" width="116" height="58" fill={PAL.line} />
-      {[[2, 52, 26], [30, 52, 30], [62, 52, 30], [94, 52, 24], [2, 80, 12], [16, 80, 30], [48, 80, 30], [80, 80, 30], [112, 80, 6]].map(([x, y, w]) => (
-        <g key={`${x}-${y}`}>
-          <rect x={x} y={y} width={w} height={22} rx={1.5} fill={PAL.clayShade} />
-          <rect x={x} y={y} width={w} height={19} rx={1.5} fill={PAL.clay} />
-        </g>
-      ))}
-      {/* The bed joint: smooth behind the jointer, rough ahead of it */}
-      <rect x="2" y="74" width="62" height="6" fill={PAL.mist} />
-      <path d="M4 76.4H60" stroke={PAL.white} strokeWidth="1.8" />
-      <path d="M64 74Q68 71 72 74Q76 78 80 73Q85 71 88 75Q92 79 96 73Q100 71 104 75Q108 78 112 73Q116 71 118 74V81H64Z" fill={PAL.steel} />
-      <g fill={PAL.steelDark}>
-        <circle cx="74" cy="78" r="1.6" />
-        <circle cx="92" cy="77" r="1.4" />
-        <circle cx="106" cy="79" r="1.6" />
-      </g>
-      {/* The jointer and the hand that draws it */}
-      <Strijkt dx={-24} n={2} ms={3000} op={[0, -6]}>
-        {line('M38 77H66', PAL.slate, 7)}
-        {line('M39 76H64', PAL.mist, 2.6)}
-        {line('M64 77Q70 77 68 66L64 44', PAL.slate, 5)}
-        {handle(40, 40, 70, 40, 12)}
-        <Hand pose="grip" x={55} y={40 + GRIP[1] * 0.74} rotate={180} scale={0.74} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={56} />
-      </Strijkt>
-    </g>
-  ),
 
   // "de handveger": the hand brush — a wooden hand brush with dark bristles, and dust and crumbs in
   // front of it.

@@ -1,5 +1,5 @@
 import { Film } from './film';
-import { pose } from './gang';
+import { pose, zacht } from './gang';
 import { blikje, winkelstelling, winkelstellingGat } from './echt/eenentwintigste';
 import { Clock } from './kitMeer';
 import { Munt } from './echt/vast';
@@ -26,20 +26,23 @@ const at = (cx: number, cy: number, r: number, turns: number): [number, number] 
  * is filled (a quarter, a half, the whole face), with a curved arrow round the rim the same way.
  * So "het kwartier", "een half uur" and "het uur" read as amounts of time, not as clock times.
  */
-function TimeSpan({ part }: { part: number }) {
+/** The hand goes along the stretch of time, and the colour comes behind it. */
+const TimeSpan = ({ part }: { part: number }) => <Film ms={3600} draw={(t) => <Stuk part={part} ver={zacht(t, 0.1, 0.92)} />} />;
+function Stuk({ part, ver }: { part: number; ver: number }) {
   const cx = 60;
   const cy = 62;
   const r = 34;
   const face = r * 0.89;
-  const [ex, ey] = at(cx, cy, face, part);
-  const sector = part >= 1
+  const nu = part * ver;
+  const [ex, ey] = at(cx, cy, face, nu);
+  const sector = nu >= 1
     ? <circle cx={cx} cy={cy} r={face} fill={PAL.orange} />
-    : <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 ${part > 0.5 ? 1 : 0} 1 ${ex} ${ey}Z`} fill={PAL.orange} />;
+    : <path d={`M${cx} ${cy}V${r1(cy - face)}A${face} ${face} 0 ${nu > 0.5 ? 1 : 0} 1 ${ex} ${ey}Z`} fill={PAL.orange} />;
   // The arrow round the rim: from just after 12 to the end of the stretch (a full hour stops short of 12).
   const ar = r + 11;
   const end = part >= 1 ? 0.9 : part;
   const [sx, sy] = at(cx, cy, ar, 0.02);
-  const [tx, ty] = at(cx, cy, ar, end - 0.035);
+  const [tx, ty] = at(cx, cy, ar, Math.max(0.03, (end - 0.035) * ver));
   const [hx, hy] = at(cx, cy, ar, end);
   const tang = end * 2 * Math.PI; // direction of travel (clockwise), relative to "right"
   const ux = Math.cos(tang);
@@ -51,9 +54,9 @@ function TimeSpan({ part }: { part: number }) {
   const rr: [number, number] = [r1(back[0] + uy * head * 0.72), r1(back[1] - ux * head * 0.72)];
   return (
     <g>
-      <path d={`M${sx} ${sy}A${ar} ${ar} 0 ${end > 0.5 ? 1 : 0} 1 ${tx} ${ty}`} fill="none" stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />
-      <polygon points={`${tip.join(' ')} ${l.join(' ')} ${rr.join(' ')}`} fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.5" strokeLinejoin="round" />
-      <Clock cx={cx} cy={cy} r={r} hour={part >= 1 ? 1 : 12} minute={part >= 1 ? 0 : part * 60} face={<g opacity=".6">{sector}</g>} />
+      {ver > 0.04 && <path d={`M${sx} ${sy}A${ar} ${ar} 0 ${end * ver > 0.5 ? 1 : 0} 1 ${tx} ${ty}`} fill="none" stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />}
+      {ver >= 1 && <polygon points={`${tip.join(' ')} ${l.join(' ')} ${rr.join(' ')}`} fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.5" strokeLinejoin="round" />}
+      <Clock cx={cx} cy={cy} r={r} hour={nu >= 1 ? 1 : 12} minute={nu >= 1 ? 0 : nu * 60} face={<g opacity=".6">{sector}</g>} />
     </g>
   );
 }

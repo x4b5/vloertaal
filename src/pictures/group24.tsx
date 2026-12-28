@@ -19,12 +19,13 @@ import { plukkar } from './echt/schuur';
 import { Huis, PANNEN, WIT } from './echt/huis';
 import { type JSX, type ReactNode } from 'react';
 import { Arrow, CurveArrow } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine, limb } from './kit';
+import { Ground, Hand, limb, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bubble } from './kitMeer';
 import { LyingHead, SideBed } from './bed';
-import { Bust, Figure } from './bust';
+import { Bust, Figure, type FigureArm } from './bust';
 import { Child, ChildBust, ChildHeadArt } from './child';
 import { personenbusje } from './echt/voertuigen';
+import { zacht, recht } from './gang';
 
 /**
  * Word pictures, group 24 (keyed by id): words that had only their emoji, from nine lessons.
@@ -137,6 +138,9 @@ function Sheet({ x, y, w, h, rot = 0, fill = PAL.white, children }: { x: number;
 
 /** Her hand at the ripe tomato on the plant ("oogsten"). */
 const PLUK: Moment[1] = { x: 90, y: 72, rotate: 18, elbow: [80, 108] };
+
+/** Sorting: how far out the hand is (0 at the heap, 1 above the crate), two rounds; at the end both are out. */
+const heen = (t: number, m: number) => { if (t >= 1) return 1; const f = (t * 2 + m) % 1; const u = zacht(f, 0.12, 0.5) - zacht(f, 0.68, 1); return Math.max(u, zacht(t, 0.86, 0.98)); };
 
 export default {
   // "de voornaam": the first name — Jada, on her own, with a name sticker on her chest
@@ -381,7 +385,8 @@ export default {
   // the moon and a star
   'w.slapen': () => (
     <g>
-      <SideBed head={<LyingHead who="henk" emotion="rest" />} />
+      {/* He breathes quietly in and out */}
+      <Film ms={4600} draw={(t) => <SideBed adem={(1 - Math.cos(t * Math.PI * 4)) / 2} head={<LyingHead who="henk" emotion="rest" />} />} />
       <path d="M92 10A14 14 0 1 0 104 32A11 11 0 1 1 92 10Z" fill={PAL.yellow} />
       <Sparkle x={66} y={24} r={6} color={PAL.yellowLight} />
     </g>
@@ -429,9 +434,13 @@ export default {
       {/* The lid with a slot */}
       <rect x="28" y="34" width="60" height="12" rx="4" fill={PAL.slate} />
       <rect x="46" y="37" width="24" height="4.6" rx="2.3" fill={PAL.slateDark} />
-      <Move kind="drop" dy={-22}>
-        <Munt x={58} y={18} r={10} />
-      </Move>
+      <clipPath id="spaargleuf"><rect x="40" y="-30" width="40" height="69.5" /></clipPath>
+      <Film ms={3900} draw={(t) => {
+        // Coin after coin goes into the slot; the last one is on its way
+        const f = (t * 3) % 1;
+        const y = t >= 1 ? 0 : t > 2 / 3 ? -34 * (1 - zacht(f)) : f < 0.45 ? -34 * (1 - zacht(f, 0, 0.45)) : 36 * recht(f, 0.55, 0.85) ** 2;
+        return <g clipPath={t < 1 ? 'url(#spaargleuf)' : undefined}><g transform={`translate(0 ${r1(y)})`}><Munt x={58} y={18} r={10} /></g></g>;
+      }} />
       <Arrow from={[84, 14]} to={[84, 30]} color={PAL.ok} width={5} head={8} />
     </g>
   ),
@@ -497,7 +506,15 @@ export default {
   // On the intro card the tomatoes come from the middle to her hands over the right crate.
   'w.sorteren': () => (
     <g>
-      <Figure who="amina" x={57} y={113} s={1.03} step={0} expr="neutral" gaze={[0.4, 1]} near={[[16, -58.500], [24.500, -51]]} far={[[-16, -58.500], [-24.500, -51]]} />
+      <Film ms={4200} draw={(t) => {
+        // From the heap before her: green to one crate, red to the other, in turn; what she holds she lets go above it
+        const arm = (m: number, k: 1 | -1): FigureArm => { const u = heen(t, m); return [[r1(k * (12 + 4 * u)), r1(-55 - 3.5 * u)], [r1(k * (6 + 18.5 * u)), r1(-43 - 8 * u - 5 * Math.sin(u * Math.PI))]]; };
+        const appel = (m: number, k: 1 | -1) => { const [[x, y]] = [arm(m, k)[1]]; const f = ((t * 2 + m) % 1); const val = t < 1 && f > 0.55 ? ((f - 0.55) * 14) ** 2 : 0; return val < 12 ? <Tomato x={r1(57 + x * 1.03 + 1.3 * k)} y={r1(113 + y * 1.03 + 5 + val)} r={5.5} ripe={k < 0} /> : <></>; };
+        return <>
+          <Figure who="amina" x={57} y={113} s={1.03} step={0} expr="neutral" gaze={[t < 1 ? r1(0.8 * (heen(t, 0) - heen(t, 0.5))) : 0.4, 1]} near={arm(0, 1)} far={arm(0.5, -1)} />
+          {appel(0, 1)}{appel(0.5, -1)}
+        </>;
+      }} />
       <path d="M2 102H118V108H2Z" fill={PAL.wood} /><path d="M2 108H118V115H2Z" fill={PAL.woodShade} />
       <Crate x={6} y={80} w={44} h={26} color={PAL.blue} shade={PAL.blueShade}>
         <Tomato x={16} y={76} r={6.5} />
@@ -512,12 +529,6 @@ export default {
       <Move kind="show">
         <path d="M12 50V60M102 50V60" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" />
         <path d="M8 57L12 62L16 57M98 57L102 62L106 57" fill="none" stroke={PAL.sky} strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round" />
-      </Move>
-      <Move kind="from" dx={20} dy={4}>
-        <Tomato x={30.500} y={65.500} r={5.500} />
-      </Move>
-      <Move kind="from" dx={-20} dy={4}>
-        <Tomato x={83.500} y={65.500} r={5.500} ripe={false} />
       </Move>
     </g>
   ),

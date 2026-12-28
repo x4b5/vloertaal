@@ -1,4 +1,6 @@
-import { Move } from '../kit';
+import { Film } from '../film';
+import { recht, zacht } from '../gang';
+import { Move, r1 } from '../kit';
 import { loof } from './groen';
 import { blok, teken, tint, type Stop, type Teken } from './teken';
 
@@ -76,7 +78,7 @@ const rond = (cx: number, cy: number, h: number, s: number) => `${(cx + Math.cos
 const boogje = (cx: number, cy: number, a: number, b: number, s: number) => `M${rond(cx, cy, a, s)}A${s} ${s} 0 ${b - a > 180 ? 1 : 0} 1 ${rond(cx, cy, b, s)}`;
 
 /** A pressure gauge screwed on a copper water pipe with a red tap: the needle in the green. */
-export const drukmeter = teken('waterdruk', (p) => {
+const drukkast = teken('waterdruk', (p) => {
   p.p('M16 396H464V440H16Z', p.lin(0, 396, 0, 440, ...KOPER)).l('M20 405H460', '#ffe6d2', 4, { o: 0.7 });
   for (const x of [92, 388]) p.p(blok(x - 24, 388, 48, 60, 6), p.lin(0, 388, 0, 448, ...KOPER)).l(`M${x - 24} 398H${x + 24}`, '#ffe6d2', 3);
   p.p(blok(202, 386, 76, 64, 8), p.lin(0, 386, 0, 450, [0, '#ffe9a6'], [0.35, '#d6a53a'], [1, '#7a5712'])).p('M212 332H268V388H212Z', p.lin(212, 0, 268, 0, [0, '#b8862a'], [0.35, '#ffe9a6'], [1, '#7a5712'])).p('M200 344L212 336H268L280 344V368L268 376H212L200 368Z', p.lin(200, 0, 280, 0, [0, '#b8862a'], [0.4, '#fff0bd'], [1, '#6b4a10'])).l('M222 338V374M258 338V374', '#7a5712', 2.5);
@@ -86,24 +88,46 @@ export const drukmeter = teken('waterdruk', (p) => {
   for (const [a, b, k] of [[135, 178, '#d8352a'], [182, 298, '#3a9a4b'], [302, 405, '#d8352a']] as const) p.l(boogje(240, 186, a, b, 104), k, 18, { cap: 'butt' });
   for (let i = 0; i <= 30; i++) { const h = 135 + i * 9; p.l(`M${rond(240, 186, h, i % 5 ? 84 : 76)}L${rond(240, 186, h, 92)}`, '#2b3338', i % 5 ? 2 : 4.5); }
   p.p('M240 232C256 254 262 264 262 274C262 288 252 296 240 296S218 288 218 274C218 264 224 254 240 232Z', p.rad(232, 262, 34, 40, [0, '#a5dcf6'], [0.6, '#2d8bcc'], [1, '#155584']));
+});
+const drukwijzer = teken('drukwijzer', (p) => {
   p.p('M234 190L198 102L248 184Z', '#000000', { o: 0.2, t: 'translate(4 6)' }).p('M232 192L196 104L248 184L256 206L244 210Z', '#1b2125').e(240, 186, 15, 15, p.rad(235, 181, 18, 18, [0, '#c9d3d8'], [1, '#39434a']));
+});
+const drukglas = teken('drukglas', (p) => {
   p.p('M126 138C144 100 184 72 232 66C190 94 158 128 142 172Z', '#ffffff', { o: 0.5 });
 });
+/** The pressure comes up: the hand goes into the green and settles there. */
+export const drukmeter = () => <>{drukkast()}<Film ms={3400} draw={(t) => { const u = recht(t, 0.14, 1); return <g transform={`rotate(${r1(-100 * Math.exp(-6 * u) * Math.cos(9 * u) * (1 - u))} 60 46.500)`}>{drukwijzer()}</g>; }} />{drukglas()}</>;
 
 /** A wood fire on three logs, for "zuurstof": the air streams in from both sides at the foot. */
-export const houtvuur = teken('houtvuur', (p) => {
+const vuurgloed = teken('houtvuur', (p) => {
   p.grond(240, 426, 150, 16, 0.45); p.gloed(240, 250, 170, 190, '#ff9a2e', 0.32);
+});
+const vuurvlam = teken('vuurvlam', (p) => {
   const tong = (d: string, a: string, b: string) => p.p(d, p.lin(0, 70, 0, 380, [0, a], [1, b]));
   tong('M150 372C100 312 130 262 142 226C158 244 160 262 172 268C160 196 214 168 204 96C250 126 268 172 260 214C278 202 282 184 280 166C324 206 346 262 332 316C326 346 312 362 300 374Z', '#dd4314', '#ff9d26');
   tong('M174 374C140 330 164 290 176 266C188 280 190 292 198 296C190 244 230 216 226 168C258 198 266 230 258 262C274 254 278 242 280 230C306 266 306 330 282 374Z', '#f98a1e', '#ffc93c');
   tong('M200 376C180 344 204 320 210 296C220 306 220 318 226 320C224 288 244 272 244 246C266 280 258 300 256 312C266 308 268 300 270 294C284 326 278 352 262 376Z', '#ffd34d', '#fff6c9');
   for (const [x, y] of [[130, 190], [330, 150], [290, 90], [172, 120], [352, 230]]) p.e(x, y, 3.4, 3.4, '#ff9a2e');
+});
+const vuurhout = teken('vuurhout', (p) => {
   const blokhout = (x: number, y: number, l: number, h: number) => p.g(`translate(${x} ${y}) rotate(${h})`, () => {
     p.p(`M0 -23H${l}V23H0Z`, p.lin(0, -23, 0, 23, [0, '#9a6a3c'], [0.4, '#6b4424'], [1, '#2f1b0c'])); for (let i = 0; i < 9; i++) p.l(`M${10 + (i * 37) % (l - 70)} ${-17 + i * 4.4}h${30 + (i * 23) % 44}`, i % 2 ? '#c4935c' : '#2f1b0c', 2.5, { o: 0.6 });
     p.e(0, 0, 14, 23, '#e2b87c').e(0, 0, 9, 15, 'none').l('M-1 -15C-10 -8 -10 8 -1 15M2 -8C-4 -4 -4 4 2 8', '#a8743a', 2.5).l('M0 -5L2 5', '#8a5a2a', 2.5);
   });
   blokhout(128, 414, 240, -17); blokhout(112, 352, 252, 15); p.gloed(238, 376, 66, 26, '#ffb52e', 0.75);
 });
+/** The fire grows with the air that comes to it. */
+export const houtvuur = () => (
+  <>
+    {vuurgloed()}
+    <Film ms={4200} draw={(t) => {
+      const w = Math.min(1, (1 - t) * 5);
+      const s = 0.42 + 0.58 * zacht(t, 0.08, 0.86);
+      return <g transform={`translate(60 94) skewX(${r1(3 * Math.sin(t * 29) * w)}) scale(${(0.55 + 0.45 * s + 0.02 * Math.sin(t * 41) * w).toFixed(3)} ${(s * (1 + 0.05 * Math.sin(t * 37) * w)).toFixed(3)}) translate(-60 -94)`}>{vuurvlam()}</g>;
+    }} />
+    {vuurhout()}
+  </>
+);
 /** Air that streams in from the left, in soft arrows. */
 export const luchtstroom = teken('luchtstroom', (p) => {
   for (const [y, w] of [[250, 0], [322, 14]]) p.p(`M${14 + w} ${y - 9}C${34 + w} ${y - 22} ${50 + w} ${y + 8} ${76 + w} ${y - 8}V${y - 24}L${116 + w} ${y + 2}L${76 + w} ${y + 28}V${y + 11}C${50 + w} ${y + 26} ${34 + w} ${y - 4} ${14 + w} ${y + 9}C${8 + w} ${y + 6} ${8 + w} ${y - 4} ${14 + w} ${y - 9}Z`, p.lin(10, 0, 130, 0, [0, '#bfe6f7'], [1, '#2d8bcc']));
@@ -117,12 +141,16 @@ export const bandOverLading = teken('spanband', (p) => {
   doos(56, 268, 156, 128); doos(214, 268, 156, 128); doos(56, 138, 156, 128); doos(214, 138, 156, 128);
   // The strap: from the hook at the front, up over the top and down the back
   const O: Stop[] = [[0, '#c65a0c'], [0.3, '#ff9a42'], [0.7, '#ea7a1e'], [1, '#a84f0c']];
-  p.p('M192 138L232 112H270L230 138Z', p.lin(192, 0, 260, 0, ...O)).p('M192 138H230V392H192Z', p.lin(192, 0, 230, 0, ...O)).l('M198 140V390M224 140V390M198 138L238 112M224 138L264 112', '#fff0dc', 2.6, { o: 0.85 }).p('M230 140H238V392H230Z', '#5b3a16', { o: 0.35 });
+  p.p('M192 138L232 112H270L230 138Z', p.lin(192, 0, 260, 0, ...O)).l('M198 138L238 112M224 138L264 112', '#fff0dc', 2.6, { o: 0.85 });
   p.l('M211 390V408C211 420 194 420 194 406', '#2b3338', 11).l('M209 390V406', '#aab6bc', 4);
-  // The ratchet
+});
+/** The ratchet of the strap, and its lever apart. */
+export const ratel = teken('ratel', (p) => {
   p.p('M178 244H244V330H178Z', '#1b2125', { o: 0.4, t: 'translate(6 5)' }).p('M178 238C178 232 184 230 188 230H234C240 230 244 234 244 238V322C244 328 240 330 234 330H188C182 330 178 328 178 322Z', p.lin(178, 0, 244, 0, ...STAAL)).p('M190 242H232V318H190Z', '#39434a');
   p.e(211, 280, 30, 13, p.lin(0, 267, 0, 293, [0, '#ff9a42'], [1, '#a84f0c'])).l('M184 274Q211 262 238 274M184 284Q211 272 238 284', '#ffd9b0', 2.5);
   for (const x of [184, 238]) { p.e(x, 280, 15, 17, '#59656c'); for (let i = 0; i < 9; i++) p.l('M0 -17V-12', '#dfe6e9', 4, { t: `translate(${x} 280) rotate(${i * 40})` }); p.e(x, 280, 6, 7, '#1b2125'); }
+});
+export const ratelHendel = teken('ratelhendel', (p) => {
   p.p('M172 236L160 168C160 160 166 156 174 156H250C258 156 262 160 262 168L250 236H236L244 180H180L186 236Z', p.lin(160, 0, 262, 0, ...STAAL)).p(blok(162, 152, 98, 26, 9), p.lin(0, 152, 0, 178, [0, '#59656c'], [1, '#14191c'])).l('M174 160H248', '#aab6bc', 3);
 });
 
@@ -239,14 +267,16 @@ export const gevallenBlik = teken('morsblik', (p) => p.g('translate(150 262) rot
   p.l('M-104 -82C-118 -82 -118 82 -104 82M-94 -82C-108 -82 -108 82 -94 82M74 -82V82', '#0f3654', 3, { o: 0.6 }).p('M-12 -34C8 -8 14 4 14 16C14 32 2 42 -12 42S-38 32 -38 16C-38 4 -32 -8 -12 -34Z', p.lin(-38, -34, 14, 42, [0, '#ffd35a'], [1, '#b87a08']));
   p.e(88, 0, 24, 84, p.lin(64, 0, 112, 0, [0, '#dfe6e9'], [1, '#7b8a93'])).e(89, 0, 18, 74, '#14191c').p('M74 22C84 6 98 6 106 18C104 52 98 74 89 74C80 74 76 50 74 22Z', p.lin(0, 6, 0, 74, [0, '#ffd35a'], [1, '#b87a08']));
 }));
-export const plas = teken('morsplas', (p) => {
+export const plasStraal = teken('morsplas', (p) => {
   p.p('M236 300C262 292 282 304 290 332C296 356 306 366 330 370H210C222 356 224 322 236 300Z', p.lin(210, 0, 320, 0, [0, '#ffe08a'], [0.4, '#eeb021'], [1, '#a86c06']));
+});
+export const plas = teken('morsplas1', (p) => {
   p.p('M150 388C156 362 214 352 270 356C322 346 402 352 436 370C466 382 462 410 424 418C400 436 330 430 296 436C250 446 206 432 184 424C148 420 136 404 150 388Z', p.lin(150, 350, 450, 440, [0, '#ffd35a'], [0.5, '#e0a016'], [1, '#a86c06'])).p('M150 392C140 408 152 420 184 424C206 432 250 446 296 436C330 430 400 436 424 418C446 412 456 402 456 392C440 410 404 408 380 416C330 418 300 424 262 428C214 424 170 416 150 392Z', '#7a4d02', { o: 0.5 });
   p.l('M190 384C220 370 268 372 300 372', '#fff6d2', 8, { o: 0.9 }).l('M340 380C370 372 400 376 416 384', '#fff6d2', 5, { o: 0.75 });
 });
 
 /** A steel stopwatch with sixty marks: the red hand goes once all the way round, the yellow ring shows it. */
-export const stopwatch = teken('minuut', (p) => {
+const stopKast = teken('minuut', (p) => {
   const [x, y] = [236, 268];
   p.grond(240, 440, 110, 12, 0.42);
   p.p(blok(214, 58, 44, 42, 6), p.lin(214, 0, 258, 0, ...STAAL)).p(blok(198, 30, 76, 36, 10), p.lin(198, 0, 274, 0, [0, '#ff7a63'], [0.35, '#d8352a'], [1, '#7a140e'])); for (let i = 208; i < 270; i += 9) p.l(`M${i} 34V62`, '#7a140e', 2.5, { o: 0.6 });
@@ -256,9 +286,17 @@ export const stopwatch = teken('minuut', (p) => {
   for (let i = 0; i < 60; i++) p.l(`M${rond(x, y, i * 6, i % 5 ? 126 : 112)}L${rond(x, y, i * 6, 138)}`, '#2b3338', i % 5 ? 2.2 : 5.5);
   // Once round: the arrow head arrives at the top again
   p.l(boogje(x, y, -84, 252, 78), '#e07a12', 11).p(`M${rond(x, y, 268, 78)}L${rond(x, y, 243, 100)}L${rond(x, y, 247, 56)}Z`, '#e07a12');
+});
+const stopWijzer = teken('minuutwijzer', (p) => {
+  const [x, y] = [236, 268];
   p.l(`M${x} ${y + 34}V${y - 122}`, '#000000', 7, { o: 0.2, t: 'translate(5 6)' }).l(`M${x} ${y + 34}V${y - 122}`, '#d8352a', 7).e(x, y, 15, 15, p.rad(x - 5, y - 5, 18, 18, [0, '#ff9a8c'], [1, '#8e1912'])).e(x, y, 5, 5, '#ffffff');
+});
+const stopGlas = teken('minuutglas', (p) => {
+  const [x, y] = [236, 268];
   p.p(`M${x - 128} ${y - 40}C${x - 104} ${y - 104} ${x - 50} ${y - 134} ${x + 10} ${y - 134}C${x - 40} ${y - 104} ${x - 92} ${y - 60} ${x - 108} ${y + 6}Z`, '#ffffff', { o: 0.45 });
 });
+/** The hand goes round once: a minute. */
+export const stopwatch = () => <Film ms={4600} draw={(t) => <>{stopKast()}<g transform={`rotate(${Math.round(60 * recht(t, 0.06, 0.96)) * 6} 59 67)`}>{stopWijzer()}</g>{stopGlas()}</>} />;
 
 /** An open till drawer with its notes and coins, seen from above and in front. */
 export const geldlade = teken('kasverschil', (p) => {

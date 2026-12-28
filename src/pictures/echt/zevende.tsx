@@ -7,7 +7,6 @@ const HOUT = '#b9793e';
 
 /** A flat file: a slim turned handle, the ferrule, the blade with its fine crossed teeth. */
 export const vijl = teken('vijl', (p) => {
-  p.grond(240, 412, 190, 16, 0.35);
   p.g('translate(226 250) rotate(-32)', () => {
     const blad = 'M-62 -25L150 -24C190 -22 216 -14 228 -5V7C216 16 190 24 150 26L-62 27L-78 9V-7Z';
     p.p(blad, '#2b343a', { t: 'translate(2 9)' }).v(blad, p.lin(0, -26, 0, 28, [0, '#d5dde1'], [0.5, '#9aa7af'], [1, '#6d7a83']), () => {

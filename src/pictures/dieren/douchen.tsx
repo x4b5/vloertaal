@@ -1,7 +1,8 @@
 import { doucheboog, douchestralen } from '../echt/figspul4';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
-import { BUST, PAL, SKIN, Move } from '../kit';
+import { BUST, PAL, SKIN } from '../kit';
+import { Valt } from '../film';
 
 /** A falling drop of water, its tip up, its round bottom at (x, y). */
 const drop = (x: number, y: number, s: number) =>
@@ -24,12 +25,14 @@ export default {
           <Kop who="bram" bare expr="pleased" emotion="rest" />
         </g>
         {/* The streams of water, spreading a little as they fall */}
-        <Move kind="rise" dy={-12}>{douchestralen()}</Move>
+        <Valt h={12} n={9} vak={[24, 30, 66, 28]}>{douchestralen()}</Valt>
         {/* Drops running off the head and shoulders */}
+        <Valt h={40} n={3} vak={[10, 62, 90, 46]}>
         <path d={drop(30, 78, 0.8)} fill={PAL.sky} />
         <path d={drop(84, 74, 0.8)} fill={PAL.sky} />
         <path d={drop(22, 96, 0.7)} fill={PAL.sky} />
         <path d={drop(90, 94, 0.7)} fill={PAL.sky} />
+        </Valt>
       </g>
     );
   },

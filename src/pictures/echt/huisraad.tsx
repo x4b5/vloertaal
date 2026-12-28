@@ -1,7 +1,7 @@
-import { Strijkt } from '../film';
+import { Vat, JADA } from '../vak/delen';
+import { Film, Strijkt } from '../film';
 import { Arrow } from '../kitMeer';
-import { HandRug } from '../handrug';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Move, PAL, r1 } from '../kit';
 import { doos } from './doos';
 import { vis } from './eten';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
@@ -109,13 +109,16 @@ export const deken = teken('dekens', (p) => {
 
 /* ---- Salt, a tooth, a set of teeth ---- */
 
-export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
+const zoutberg = teken('zout', (p) => p.g('translate(74 0)', () => {
   p.grond(150, 430, 124, 16, 0.4);
   p.p('M34 426Q70 398 112 372Q138 354 160 372Q206 398 246 426Q146 444 34 426Z', p.lin(60, 360, 230, 440, [0, '#ffffff'], [0.5, '#dbe2e6'], [1, '#97a5ad']));
   // Fine grains, on the pile and falling in a widening stream
   for (let i = 0; i < 90; i++) { const [x, y] = [52 + ((i * 83) % 180), 384 + ((i * 29) % 46)]; if (Math.abs(x - 140) < (y - 362) * 1.6) p.e(x, y, 2.2, 1.8, i % 2 ? '#ffffff' : '#94a3ab'); }
+}));
+const zoutstraal = teken('zoutstraal', (p) => p.g('translate(74 0)', () => {
   for (let i = 0; i < 100; i++) { const t = ((i * 53) % 100) / 100; p.e(150 + ((((i * i * 37) % 101) / 50 - 1) * (12 + t * 22)), 228 + t * 140, 2.6, 2.6, i % 3 ? '#b7c3ca' : '#8495a0'); }
-  // The glass shaker, tipped, its steel cap with the holes to the pile
+}));
+const zoutvat = teken('zoutvat', (p) => p.g('translate(74 0)', () => {
   p.g('translate(108 172) rotate(-52)', () => {
     p.p('M-54 0L-66 -190Q-66 -206 -50 -206H50Q66 -206 66 -190L54 0Z', p.lin(-66, 0, 66, 0, [0, '#8fbccf'], [0.25, '#e6f4fa'], [0.7, '#c3dfea'], [1, '#6f9db3']));
     p.p('M-52 -4L-62 -168L52 -14V-4Z', p.lin(-58, 0, 58, 0, [0, '#d3dade'], [0.35, '#ffffff'], [1, '#aeb9bf']));
@@ -124,6 +127,21 @@ export const zout = teken('zout', (p) => p.g('translate(74 0)', () => {
     for (const [x, y] of [[-26, 40], [0, 46], [26, 40], [-13, 54], [13, 54]]) p.e(x, y, 5, 4, '#20272c');
   });
 }));
+/** The shaker goes up and down, and the grains keep falling. */
+export const zout = () => (
+  <Film ms={4000} draw={(t) => {
+    const val = r1(35 * ((t * 5) % 1));
+    const op = r1(2 - 2 * Math.cos(t * Math.PI * 12));
+    return (
+      <>
+        {zoutberg()}
+        <clipPath id="zoutstraal"><rect x="30" y="57" width="60" height="35.500" /></clipPath>
+        <g clipPath="url(#zoutstraal)"><g transform={`translate(0 ${val})`}>{zoutstraal()}</g>{val > 0 && <g transform={`translate(0 ${r1(val - 35)})`}>{zoutstraal()}</g>}</g>
+        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}>{zoutvat()}</g>
+      </>
+    );
+  }} />
+);
 const TAND = 'M240 84C206 62 134 58 120 122C108 186 142 222 150 282C158 342 160 416 190 420C222 420 208 316 240 314C272 316 258 420 290 420C320 416 322 342 330 282C338 222 372 186 360 122C346 58 274 62 240 84Z';
 export const tand = teken('kies', (p) => {
   p.p(TAND, '#8d9aa2', { t: 'translate(5 5)' });
@@ -181,7 +199,7 @@ export const kabel = teken('kabelrol', (p) => {
 
 /* ---- Pig, meat and fish ---- */
 
-const plank = teken('visplank', (p) => {
+export const plank = teken('visplank', (p) => {
   p.grond(240, 424, 226, 18, 0.42);
   p.p('M18 380H462V404Q462 412 452 412H28Q18 412 18 404Z', p.lin(0, 380, 0, 412, [0, '#c48f50'], [1, '#80552a'])).p('M18 382L58 282Q62 274 72 274H408Q418 274 422 282L462 382Z', p.lin(60, 274, 420, 382, [0, '#efd0a0'], [1, '#d3a365']));
   p.l('M50 356C160 346 300 362 436 350M74 310C180 302 310 316 414 306', '#a9753a', 2.4, { o: 0.4 });
@@ -201,14 +219,15 @@ export const fileren = () => (
     <g transform="translate(-1 2)">{filet()}</g>
     <Strijkt dx={22} n={2} ms={2900} op={[0, -6]}>
       <g transform="translate(2 24) scale(.94) rotate(-6 60 60)">{fileermes()}</g>
+      <Vat v="mes" op={[94, 73]} as={-6} s={0.8} arm={[30, 60]} wie={JADA} />
     </Strijkt>
   </g>
 );
-const fileermes = teken('fileermes', (p) => {
+export const fileermes = teken('fileermes', (p) => {
   p.p('M70 246C150 210 240 206 314 208V240C230 240 150 246 70 246Z', p.lin(0, 206, 0, 246, [0, '#ffffff'], [0.4, '#aab5bc'], [0.7, '#e9eef0'], [1, '#7b878f']), { stroke: '#7b878f', sw: 2 });
   p.p('M312 202H326V246H312Z', p.buis('#8d99a1', 0, 202, 0, 246)).p('M326 204C370 196 420 200 454 206Q468 214 464 230Q458 246 440 244C400 240 366 246 326 244Z', p.lin(0, 200, 0, 246, [0, '#4f86b8'], [0.4, '#2b5f91'], [1, '#12304f'])).l('M336 211C376 205 420 206 450 212', '#a9cbe6', 4, { o: 0.7 });
 });
-const bout = teken('bout', (p) => {
+export const vleesMetBot = teken('bout', (p) => {
   p.e(236, 350, 176, 20, '#5a2a14', { o: 0.35 });
   // The bone: its near end free, the knob at the right
   p.p('M296 262L404 200C396 174 420 156 436 172C458 160 478 182 464 200C478 218 458 238 440 230L322 306Z', p.lin(360, 200, 390, 260, [0, '#fffaf0'], [0.5, '#eadfc8'], [1, '#a9977a']));
@@ -221,17 +240,6 @@ const bout = teken('bout', (p) => {
   });
   p.p('M262 292L312 256L336 292L284 326Q258 322 262 292Z', p.lin(280, 260, 310, 320, [0, '#fff6e6'], [1, '#b5a382']));
 });
-export const uitbenen = () => (
-  <g>
-    {plank()}
-    {bout()}
-    <Move kind="from" dx={-14} dy={-12}>
-      <g transform="translate(118 1) scale(-.86 .86) rotate(-34 60 60)">{fileermes()}</g>
-      <Hand pose="grip" x={46} y={20} rotate={213} scale={0.76} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
-    </Move>
-    <HandRug x={4} y={78} rotate={62} scale={0.72} skin={SKIN.henk} sleeve={[PAL.white, PAL.paperShade]} arm={40} mirror />
-  </g>
-);
 
 /* ---- A car park: the car drives into the bay between its lines ---- */
 

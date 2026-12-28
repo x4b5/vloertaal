@@ -1,11 +1,9 @@
-import { Move } from '../kit';
 import { plane, r1, teken, tint, vak, type Opt, type Pt } from './teken';
 
 /** Tools and building gear in "Echt licht". */
 
 /** A cordless drill: the chuck, the grip and the battery are what tells it from other machines. */
-const machine = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => {
-  p.grond(300, 424, 140, 18, 0.4);
+export const boorArt = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => {
   // bit
   p.p('M22 158L40 148H132V168H40Z', p.lin(0, 146, 0, 170, [0, '#eef2f4'], [0.5, '#a9b3ba'], [1, '#5f6a72']));
   // chuck
@@ -52,26 +50,11 @@ const machine = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => 
 });
 
 /** The flutes of the bit, long enough to run along it while it turns. */
-const groeven = teken('boormachine-groeven', (p) => {
+export const groeven = teken('boormachine-groeven', (p) => {
   for (let x = -58; x < 122; x += 17) p.p(`M${x} 148H${x + 7}L${x + 17} 168H${x + 9}Z`, '#4d5860', { o: 0.75 });
 });
-const boorIn = (naam: string, kleur: string, snoer = false) => {
-  const art = machine(naam, kleur, snoer);
-  return () => (
-    <g>
-      <clipPath id={`${naam}-boor`}><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
-      {art()}
-      <g clipPath={`url(#${naam}-boor)`}>
-        <Move kind="slow" dx={-24}>{groeven()}</Move>
-      </g>
-    </g>
-  );
-};
-export const boormachine = boorIn('boormachine', '#2476a8', true);
-export const accuboor = boorIn('accuboor', '#e8702a');
-export const boor = boorIn('boormachine-geel', '#e6ac1c');
 
-export const ladder = teken('ladder', (p) => {
+export const laddermuur = teken('laddermuur', (p) => {
   // wall
   const W = plane([300, 30], [448, 52], [448, 432], [300, 444]);
   p.grond(230, 440, 206, 16, 0.35);
@@ -95,10 +78,12 @@ export const ladder = teken('ladder', (p) => {
   // wall end (thickness)
   // ladder shadow on wall
   p.p('M300 92L322 62L342 66L300 128Z', '#2a120a', { o: 0.3 });
-  // ladder: rails from foot to top; two rails in perspective
-  const A0: Pt = [84, 430];
+});
+/** At about 75 degrees: a quarter of its height from the wall. */
+export const ladderLos = teken('ladder', (p) => {
+  const A0: Pt = [150, 430];
   const A1: Pt = [262, 40];
-  const B0: Pt = [166, 440];
+  const B0: Pt = [226, 440];
   const B1: Pt = [330, 46];
   const at = (P: Pt, Q: Pt, t: number): Pt => [P[0] + (Q[0] - P[0]) * t, P[1] + (Q[1] - P[1]) * t];
   const bar = (P: Pt, Q: Pt, w: number, f: string, x: Opt = {}) => {
@@ -135,3 +120,4 @@ export const ladder = teken('ladder', (p) => {
     p.p(`M${P[0] - 13} ${P[1] - 14}L${P[0] + 12} ${P[1] - 5}L${P[0] + 14} ${P[1] + 8}H${P[0] - 20}Z`, '#23292e');
   }
 });
+export const ladder = () => <>{laddermuur()}{ladderLos()}</>;

@@ -1,8 +1,14 @@
 import type { JSX } from 'react';
-import { Move, PAL, Shade, Shine } from '../kit';
+import { PAL, r1, Shade, Shine } from '../kit';
+import { Film } from '../film';
+import { pose } from '../gang';
 
 /** A darker step of the dark rubber base. */
 const INK_DARK = '#1b232a';
+
+const MS = 3200;
+/** Where the stamp is over the sheet (from where it is drawn), and how high: down on the mark, a push, up and away. */
+const plek = (t: number) => pose(t, [0, { p: [-38, 10, 30] }], [0.3, { p: [-38, 10, 0] }], [0.46, { p: [-38, 10, 0] }], [0.66, { p: [-34, 8, 22] }], [1, { p: [0, 0, 12] }]).p;
 
 export default {
   // "de stempel": the stamp — a red-handled rubber stamp just above a sheet of paper that lies flat,
@@ -14,14 +20,19 @@ export default {
       <path d="M10 102L78 102L108 68L40 68Z" fill={PAL.paper} />
       <path d="M50 74H82M45 80H64" stroke={PAL.line} strokeWidth="1.8" strokeLinecap="round" />
       {/* The green stamp mark: a ring and a tick */}
-      <Move kind="show">
+      <Film ms={MS} draw={(t) => <>{t > 0.42 && <>
         <ellipse cx="46" cy="90" rx="17" ry="10" fill="none" stroke={PAL.green} strokeWidth="3.6" />
-        <path d="M37 90L43.5 95L55 85" fill="none" stroke={PAL.green} strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" />
-      </Move>
+        <path d="M37 90L43.5 95L55 85" fill="none" stroke={PAL.green} strokeWidth="4.2" strokeLinecap="round" strokeLinejoin="round" /></>}</>} />
       {/* The shadow of the stamp on the paper */}
-      <ellipse cx="85" cy="82" rx="15" ry="4.5" fill="#000" opacity="0.12" />
+      <Film ms={MS} draw={(t) => {
+        const [x, y, h] = plek(t);
+        return <ellipse cx={r1(85 + x)} cy={r1(82 + y)} rx={r1(15 + h / 5)} ry="4.5" fill="#000" opacity={r1(0.24 - Math.min(0.12, h / 100)) || 0.12} />;
+      }} />
       {/* The stamp: rubber base, block, neck and red knob; it comes down from above */}
-      <Move kind="from" dy={-20}>
+      <Film ms={MS} draw={(t) => {
+        const [x, y, h] = plek(t);
+        return (
+      <g transform={`translate(${r1(x)} ${r1(y - h + 12)})`}>
       <rect x="67" y="62" width="34" height="5" rx="1.5" fill={PAL.green} />
       <Shade color={INK_DARK} opacity={1} at={[102, 56, 8, 12]}>
         <rect x="65" y="48" width="38" height="15" rx="3" fill={PAL.slate} />
@@ -34,7 +45,9 @@ export default {
       </Shade>
       <Shine d="M75 18Q78 14 83 13" opacity={0.6} width={3.2} />
       <path d="M69 52H84" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-      </Move>
+      </g>
+        );
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

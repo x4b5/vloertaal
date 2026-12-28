@@ -4,6 +4,9 @@ import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { biefstuk, bord } from './stoffen';
 import { blok, teken, tint, type Teken } from './teken';
 import { grond, kist } from './werkplaats';
+import { Film } from '../film';
+import { recht, zacht } from '../gang';
+import { r1 } from '../kit';
 
 /** Food, water and feast days, and some machines of the shop floor, with the outline of the real thing. */
 
@@ -129,19 +132,45 @@ export const afwas = teken('afwas', (p) => {
 });
 
 /** The wash basin: a white bowl on its foot, the tap with water running into it. */
-export const wastafel = teken('wastafel', (p) => {
+const waskom = teken('wastafel', (p) => {
   p.grond(240, 450, 110, 16, 0.4);
   p.p('M196 290H284C276 340 280 400 292 444C292 456 188 456 188 444C200 400 204 340 196 290Z', wit(p, 190, 0, 292, 0));
   const kom = 'M28 186C34 268 118 330 240 330C362 330 446 268 452 186Z';
   p.p(kom, p.lin(28, 0, 452, 0, [0, '#dfe6ea'], [0.25, '#ffffff'], [0.65, '#e3e9ec'], [1, '#98a6ae'])).gloed(240, 326, 130, 20, '#59646c', 0.35);
   p.p('M28 186C26 150 120 128 240 128C360 128 454 150 452 186C450 226 360 246 240 246C120 246 30 226 28 186Z', wit(p, 40, 128, 440, 246), { stroke: '#a9b7be', sw: 2 });
-  p.v('M62 188C62 164 140 152 240 152C340 152 418 164 418 188C418 214 340 230 240 230C140 230 62 214 62 188Z', p.lin(0, 152, 0, 232, [0, '#8d9ba3'], [0.4, '#c9d3d9'], [1, '#f6f8f9']), () => p.e(246, 206, 88, 16, '#9bd6f3', { o: 0.8 }).e(244, 208, 16, 5, '#59646c').e(262, 204, 34, 7, '#ffffff', { o: 0.7 }));
+  p.p('M62 188C62 164 140 152 240 152C340 152 418 164 418 188C418 214 340 230 240 230C140 230 62 214 62 188Z', p.lin(0, 152, 0, 232, [0, '#8d9ba3'], [0.4, '#c9d3d9'], [1, '#f6f8f9']));
+  p.e(244, 208, 16, 5, '#59646c');
+});
+const wasplasje = teken('wasplasje', (p) => {
+  p.e(246, 206, 88, 16, '#9bd6f3', { o: 0.8 }).e(244, 208, 16, 5, '#59646c').e(262, 204, 34, 7, '#ffffff', { o: 0.7 });
+});
+const wasstraal = teken('wasstraal', (p) => {
   p.p('M250 168C248 180 254 192 252 204H272C270 190 274 180 272 166Z', p.lin(250, 0, 272, 0, [0, '#5fb4e4', 0.9], [0.4, '#e8f7fe'], [1, '#3f97cf', 0.9]));
+});
+const waskraan = teken('waskraan', (p) => {
   // The tap: a round body with its spout and lever
   p.e(200, 144, 36, 10, '#76828a').p('M174 142V72C174 54 226 54 226 72V142C226 150 174 150 174 142Z', p.lin(174, 0, 226, 0, [0, '#8a969e'], [0.3, '#ffffff'], [0.6, '#aab6bd'], [1, '#59646c']));
   p.p('M206 92C240 84 276 98 282 138V156H246V144C244 128 230 122 206 124Z', p.lin(206, 86, 260, 150, [0, '#ffffff'], [0.5, '#b9c4ca'], [1, '#76828a'])).e(264, 156, 18, 5, '#39434b');
   p.p('M178 60C178 40 222 40 222 60L220 72H180Z', p.lin(178, 0, 222, 0, [0, '#8a969e'], [0.35, '#ffffff'], [1, '#59646c'])).p('M206 52L278 22C290 18 296 34 284 40L214 68Z', p.lin(210, 30, 230, 66, [0, '#ffffff'], [0.5, '#b9c4ca'], [1, '#6b767e']));
 });
+/** The water comes out of the tap and spreads in the basin. */
+export const wastafel = () => (
+  <>
+    {waskom()}
+    <Film ms={3800} draw={(t) => {
+      const val = recht(t, 0.1, 0.2);
+      const plas = zacht(t, 0.18, 0.6) * (1 - 0.05 * Math.sin(t * Math.PI * 12) * (1 - t));
+      return (
+        <>
+          <clipPath id="wasstraal"><rect x="60" y="41" width="12" height={r1(11 * val)} /></clipPath>
+          {plas > 0 && <g transform={`translate(64.500 51.500) scale(${plas.toFixed(3)}) translate(-64.500 -51.500)`}>{wasplasje()}</g>}
+          <g clipPath="url(#wasstraal)">{wasstraal()}{t < 1 && <path d="M65.300 40V52" stroke="#ffffff" strokeWidth="1.300" strokeDasharray="2.500 3" strokeDashoffset={r1(-55 * t)} opacity=".8" />}</g>
+        </>
+      );
+    }} />
+    {waskraan()}
+  </>
+);
 
 /** The soup before the main course: a white bowl on its plate, steam, a spoon beside it. */
 export const soep = teken('soep', (p) => {
@@ -176,19 +205,40 @@ export const restjes = teken('restjes', (p) => {
 });
 
 /** A steak sealed in plastic: the film lies tight round the meat, its flat edge welded. */
-export const vacuum = teken('vacuum', (p) => {
+const vacuumzakSchaduw = teken('vacuumschaduw', (p) => {
   p.gloed(242, 372, 230, 40, '#1c2a33', 0.4);
+});
+const vacuumzak = teken('vacuum', (p) => {
   const zak = 'M24 214C100 196 380 190 456 208C466 260 466 330 456 380C380 398 100 402 24 384C14 330 14 262 24 214Z';
   p.p(zak, '#6f9ab2', { t: 'translate(3 7)' }).p(zak, p.lin(24, 196, 456, 400, [0, '#f4fbff', 0.95], [0.5, '#cfe4ee', 0.95], [1, '#9dbccc', 0.95]));
   p.l('M40 218V380M50 217V381M430 210V380M440 210V380', '#7fa3b6', 3, { o: 0.8 });
+});
+const vacuumvlees = teken('vacuumvlees', (p) => {
   const v = 'M92 300C88 246 150 222 214 228C274 214 372 226 390 280C400 336 342 368 270 360C204 380 98 364 92 300Z';
   p.p(v, '#5d120b', { t: 'translate(3 9)' });
   p.v(v, p.lin(100, 220, 380, 370, [0, '#ec6f64'], [0.45, '#c42f2b'], [1, '#7a1412']), () => {
     p.l('M92 300C88 246 150 222 214 228C274 214 372 226 390 280', '#fbe9d6', 24).l('M150 286C176 270 196 300 222 284M240 312C264 296 286 322 316 304M280 262C300 252 320 268 346 262M160 332C186 320 204 340 226 334', '#ffd4c9', 6, { o: 0.75 });
   });
-  p.l('M112 270C126 246 160 236 196 236M300 236C340 240 366 254 376 276', '#ffffff', 9, { o: 0.85 }).l('M92 300L52 286M96 330L54 352M388 290L430 270M384 326L428 350M214 228L206 206M276 220L290 202M200 366L188 388M300 362L312 388', '#ffffff', 5, { o: 0.9 }).l('M94 304L54 292M386 296L428 278M214 230L210 208', '#6f9ab2', 2.4, { o: 0.7 });
+  p.l('M112 270C126 246 160 236 196 236M300 236C340 240 366 254 376 276', '#ffffff', 9, { o: 0.85 });
   p.gloed(180, 262, 60, 10, '#ffffff', 0.55, 'rotate(-12 180 262)');
 });
+const vacuumplooi = teken('vacuumplooi', (p) => {
+  p.l('M92 300L52 286M96 330L54 352M388 290L430 270M384 326L428 350M214 228L206 206M276 220L290 202M200 366L188 388M300 362L312 388', '#ffffff', 5, { o: 0.9 }).l('M94 304L54 292M386 296L428 278M214 230L210 208', '#6f9ab2', 2.4, { o: 0.7 });
+});
+/** The air goes out: the bag stands round, then it lies tight against the meat and pulls into creases. */
+export const vacuum = () => (
+  <Film ms={3400} draw={(t) => {
+    const bol = 1 - zacht(t, 0.12, 0.78);
+    return (
+      <g>
+        {vacuumzakSchaduw()}
+        <g transform={`translate(60 75) scale(${(1 - 0.04 * bol).toFixed(3)} ${(1 + 0.34 * bol).toFixed(3)}) translate(-60 -75)`}>{vacuumzak()}</g>
+        {vacuumvlees()}
+        {bol < 0.3 && <g opacity={r1(1 - bol * 3.300)}>{vacuumplooi()}</g>}
+      </g>
+    );
+  }} />
+);
 
 /** A frozen chicken that thaws on a plate: the skin gets its colour back, ice on its top, water round it. */
 export const ontdooiBord = teken('ontdooibord', (p) => bord(p, 340, () => {
@@ -235,7 +285,7 @@ export const deurenrij = teken('deurenrij', (p) => {
 });
 
 /** The meat mincer: a steel machine with its tray, the neck with the worm, minced meat that comes out. */
-export const gehaktmolen = teken('gehaktmolen', (p) => {
+const molenkast = teken('gehaktmolen', (p) => {
   const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
   grond(p, r, 240, 150, 190, 34);
   kist(p, r, [10, 10, 0], 230, 130, 140, '#c9d2d7');
@@ -247,15 +297,31 @@ export const gehaktmolen = teken('gehaktmolen', (p) => {
   buis(20, '#8a969e', '#39434b', 0.82, 1.04, 56);
   const kop = [a[0] + (b[0] - a[0]) * 1.04, a[1] + (b[1] - a[1]) * 1.04];
   p.e(kop[0], kop[1], 24, 56, '#76828a').e(kop[0] + 2, kop[1], 17, 44, '#4a555d');
+});
+const molengehakt = teken('molengehakt', (p) => {
+  const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
+  const [a, b] = [r(150, 75, 182), r(318, 75, 182)];
+  const kop = [a[0] + (b[0] - a[0]) * 1.04, a[1] + (b[1] - a[1]) * 1.04];
   for (let i = 0; i < 26; i++) {
     const y = kop[1] - 36 + ((i * 17) % 72);
     const eind = 396 + ((i * 7) % 5) * 5;
     p.l(`M${(kop[0] + ((i * 5) % 14) - 4).toFixed(1)} ${y.toFixed(1)}C${(kop[0] + 34 + (i % 4) * 7).toFixed(1)} ${(y + 6).toFixed(1)} ${(kop[0] + 26 + (i % 6) * 8).toFixed(1)} ${(y + 70).toFixed(1)} ${(kop[0] + 14 + (i % 7) * 9).toFixed(1)} ${eind}`, ['#c4413a', '#e07c70', '#a82f2a', '#f0a598'][i % 4], 7.5);
   }
-  // The bowl under it
+});
+const molenschaal = teken('molenschaal', (p) => {
+  const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
+  const [a, b] = [r(150, 75, 182), r(318, 75, 182)];
+  const kop = [a[0] + (b[0] - a[0]) * 1.04, a[1] + (b[1] - a[1]) * 1.04];
   p.gloed(kop[0] + 36, 440, 70, 10, '#1c2a33', 0.4).p(`M${kop[0] - 34} 384H${kop[0] + 104}C${kop[0] + 100} 420 ${kop[0] + 76} 440 ${kop[0] + 56} 440H${kop[0] + 14}C${kop[0] - 6} 440 ${kop[0] - 30} 420 ${kop[0] - 34} 384Z`, p.lin(kop[0] - 34, 0, kop[0] + 104, 0, [0, '#8a969e'], [0.3, '#ffffff'], [0.6, '#aab6bd'], [1, '#59646c']));
+});
+const molenhoop = teken('molenhoop', (p) => {
+  const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
+  const [a, b] = [r(150, 75, 182), r(318, 75, 182)];
+  const kop = [a[0] + (b[0] - a[0]) * 1.04, a[1] + (b[1] - a[1]) * 1.04];
   for (let i = 0; i < 22; i++) p.l(`M${kop[0] - 22 + i * 5} ${386 - Math.sin((i / 22) * Math.PI) * 18}q8 -10 14 2`, ['#c4413a', '#e07c70', '#a82f2a'][i % 3], 7);
-  // The feed neck and its tray with cubes of meat
+});
+const molentrechter = teken('molentrechter', (p) => {
+  const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
   const [tx, ty] = r(120, 75, 220);
   p.p(`M${tx - 26} ${ty - 78}H${tx + 26}V${ty + 10}H${tx - 26}Z`, p.lin(tx - 26, 0, tx + 26, 0, [0, '#8a969e'], [0.35, '#ffffff'], [1, '#59646c']));
   const schaal = (z: number) => [[10, 0, z], [240, 0, z], [240, 150, z], [10, 150, z]] as Punt[];
@@ -263,8 +329,32 @@ export const gehaktmolen = teken('gehaktmolen', (p) => {
   p.op(zij(r, 304, 0), () => p.p('M10 0H240V18H10Z', p.lin(0, 0, 0, 100, [0, '#eef2f4'], [1, '#aab6bd'])));
   p.op(voor(r, 304, 240), () => p.p('M0 0H150V18H0Z', '#76828a'));
   p.op(bovenop(r, 304), () => p.p('M10 0H240V150H10Z', '#f4f7f8').p('M20 9H230V141H20Z', '#9aa8b0'));
+});
+const molenvlees = teken('molenvlees', (p) => {
+  const r = kijk(330, 150, 330, { hoek: 26, neer: 13, ver: 1700 }, [6, 420, 440]);
   for (const [x, y] of [[190, 100], [160, 110], [204, 64], [172, 72], [150, 40], [196, 28]]) kist(p, r, [x, y, 296], 26, 24, 24, (x + y) % 3 ? '#c4413a' : '#d96a5e');
 });
+/** The mince comes out of the plate in strings and piles up in the bowl. */
+export const gehaktmolen = () => (
+  <>
+    {molenkast()}
+    <Film ms={4200} draw={(t) => {
+      const uit = zacht(t, 0.08, 0.4);
+      const berg = zacht(t, 0.34, 0.92);
+      return (
+        <>
+          <clipPath id="molen-uit"><rect x="70" y="28" width="50" height={r1(4 + 78 * uit)} /></clipPath>
+          <g clipPath={t < 1 ? 'url(#molen-uit)' : undefined}><g transform={`translate(${r1(0.700 * Math.sin(t * Math.PI * 14))} 0)`}>{molengehakt()}</g></g>
+          {molenschaal()}
+          {berg > 0 && <g transform={`translate(0 ${r1(7 * (1 - berg))})`} clipPath="url(#molen-kom)">{molenhoop()}</g>}
+        </>
+      );
+    }} />
+    <clipPath id="molen-kom"><rect x="70" y="60" width="50" height="38" /></clipPath>
+    {molentrechter()}
+    {molenvlees()}
+  </>
+);
 
 /** The foot switch: a yellow hood over the pedal, its cable to the machine. The boot goes in from the left. */
 const voet = kijk(210, 170, 150, { hoek: -32, neer: 16, ver: 1500 }, [150, 440, 436]);
@@ -314,6 +404,9 @@ export const stukDoos = teken('stukdoos', (p) => {
     p.p(`M${x - 38} ${y}V${y0}H${x + 38}V${y}Z`, p.lin(x - 38, 0, x + 38, 0, [0, '#a82f2a'], [0.3, '#f0796a'], [0.6, '#cf3e32'], [1, '#6b1510'])).p(`M${x - 38} ${y}V${y + 14}C${x - 38} ${y + 36} ${x + 38} ${y + 36} ${x + 38} ${y + 14}V${y}Z`, p.lin(x - 38, 0, x + 38, 0, [0, '#8a969e'], [0.3, '#ffffff'], [1, '#59646c']));
     p.e(x, y, 38, 19, '#8a969e').e(x, y - 1, 36, 17, p.lin(x - 36, y - 16, x + 36, y + 16, [0, '#ffffff'], [0.5, '#c3ccd2'], [1, '#8a969e'])).e(x, y, 28, 12, 'none', { stroke: '#8a969e', sw: 2.4 });
   }
+});
+export const stukDoosVoor = teken('stukdoos-voor', (p) => {
+  const r = kijk(300, 210, 110, { hoek: 26, neer: 30, ver: 1600 }, [2, 340, 446]);
   vel(p, r, [[0, 0, 0], [300, 0, 0], [300, 0, 80], [0, 0, 80]], '#d2a066');
   vel(p, r, [[300, 0, 0], [300, 210, 0], [300, 210, 80], [300, 0, 80]], '#a87642');
   p.l(`M${r(0, 0, 80).join(' ')}L${r(300, 0, 80).join(' ')}L${r(300, 210, 80).join(' ')}`, '#f0cb98', 5);

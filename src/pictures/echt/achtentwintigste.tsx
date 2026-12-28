@@ -79,17 +79,18 @@ export const kroon = teken('kroon', (p) => {
 });
 
 /** A traffic light on its pole, red on: a black housing with a pale edge, hoods over the three lenses. Lens middles at (240, 108), (240, 204), (240, 300). */
-export const verkeerslicht = teken('verkeerslicht', (p) => {
+/** `stand`: which light is on, 0 red, 1 yellow, 2 green. */
+export const verkeerslicht = (stand = 0) => teken(`verkeerslicht${stand}`, (p) => {
   p.p(blok(226, 350, 28, 76, 3), p.lin(226, 0, 254, 0, ...STAAL)).p(blok(210, 412, 60, 14, 4), '#4a565e');
   p.p(blok(148, 34, 184, 332, 26), '#0b0f12', { t: 'translate(8 8)' }).p(blok(148, 34, 184, 332, 26), p.lin(148, 34, 332, 366, [0, '#f4f7f8'], [1, '#aab5bb'])).p(blok(158, 44, 164, 312, 19), p.lin(158, 44, 322, 356, [0, '#4a565e'], [0.35, '#262f35'], [1, '#0c1114']));
-  p.gloed(240, 108, 112, 104, '#ff5a48', 0.7);
-  for (const [y, a, b, c] of [[108, '#ffd9cf', '#ff3b28', '#a80f08'], [204, '#8a6a22', '#5e4610', '#2a1f06'], [300, '#2f7a4c', '#1a4f30', '#0a2415']] as const) {
+  p.gloed(240, 108 + stand * 96, 112, 104, ['#ff5a48', '#ffc23a', '#4fd07c'][stand], 0.7);
+  for (const [y, a, b, c] of [stand === 0 ? [108, '#ffd9cf', '#ff3b28', '#a80f08'] : [108, '#8a3a34', '#5e1a14', '#2a0a08'], stand === 1 ? [204, '#fff3c4', '#ffb81f', '#a86a00'] : [204, '#8a6a22', '#5e4610', '#2a1f06'], stand === 2 ? [300, '#d2ffe0', '#2fc062', '#0f6a30'] : [300, '#2f7a4c', '#1a4f30', '#0a2415']] as [number, string, string, string][]) {
     p.e(240, y, 45, 45, '#0b0f12').e(240, y, 40, 40, p.rad(230, y - 10, 50, 50, [0, a], [0.45, b], [1, c]));
     for (let i = -3; i <= 3; i++) p.l(`M${240 - Math.round(Math.sqrt(1500 - i * i * 121))} ${y + i * 11}H${240 + Math.round(Math.sqrt(1500 - i * i * 121))}M${240 + i * 11} ${y - Math.round(Math.sqrt(1500 - i * i * 121))}V${y + Math.round(Math.sqrt(1500 - i * i * 121))}`, '#000000', 1.4, { o: 0.2 });
     // The hood, with its shadow over the lens
     p.p(`M196 ${y - 2}C196 ${y - 66} 284 ${y - 66} 284 ${y - 2}L276 ${y - 10}C268 ${y - 44} 212 ${y - 44} 204 ${y - 10}Z`, '#000000', { o: 0.35, t: 'translate(0 8)' }).p(`M186 ${y + 10}C182 ${y - 74} 298 ${y - 74} 294 ${y + 10}L282 ${y - 4}C278 ${y - 48} 202 ${y - 48} 198 ${y - 4}Z`, p.lin(182, 0, 298, 0, [0, '#59666e'], [0.35, '#39454c'], [1, '#0c1114'])).l(`M192 ${y - 12}C200 ${y - 58} 272 ${y - 60} 286 ${y - 20}`, '#aab5bb', 3, { o: 0.55 });
   }
-});
+})();
 
 /** The body of a post box, from its slot down, so the letters stick in it: back and roof first (`postbusAchter`), then the front. */
 export const postbusAchter = teken('postbus-achter', (p) => {

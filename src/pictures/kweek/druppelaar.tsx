@@ -1,6 +1,7 @@
 import { druppelpot, druppelslang, druppeltje } from '../echt/tiende';
 import type { JSX } from 'react';
-import { Move, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Drupt } from '../film';
 
 export default {
   // "de druppelaar": the dripper — a young plant in a black pot; a thin black tube comes in from the
@@ -9,14 +10,12 @@ export default {
   'w.druppelaar': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {druppelpot()}
-      <Move kind="show">
-        <ellipse cx="60" cy="67" rx="9" ry="2.4" fill={PAL.slateDark} opacity=".6" />
-      </Move>
+      <ellipse cx="60" cy="67" rx="9" ry="2.4" fill={PAL.slateDark} opacity=".6" />
       {druppelslang()}
       {/* The big drop, falling from the peg onto the soil */}
-      <Move kind="drop" dy={-16}>
+      <Drupt at={[76, 64]} van={2} op={8}>
         {druppeltje()}
-      </Move>
+      </Drupt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

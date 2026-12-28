@@ -1,10 +1,13 @@
+import type { JSX } from 'react';
 import { sorteergoten, sorteerkap } from './zeventiende';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { Move, PAL } from '../kit';
+import { Move, PAL, r1 } from '../kit';
 import { doos } from './doos';
 import { stang, vel } from './bouw';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { at, blok, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
+import { recht, zacht } from '../gang';
 
 /** Coins, small tools, a snail, a broken jar, a pump, a gutter, a roof window (25 December 2026). */
 
@@ -43,7 +46,10 @@ const mesLijf = teken('afbreekmes', (p) => {
     p.e(44, 246, 8, 8, '#fffef8').e(44, 246, 8, 8, 'none', { stroke: '#7d5a08', sw: 2 });
   });
   p.p('M286 200L322 214V272L286 286Z', p.lin(0, 200, 0, 286, [0, '#8b979f'], [0.4, '#39434a'], [1, '#14181b']));
-  p.p('M120 222H290V238H120Z', '#1b2125').p('M176 212H236V244H176Z', p.lin(0, 212, 0, 244, [0, '#59656d'], [1, '#14181b']));
+  p.p('M120 222H290V238H120Z', '#1b2125');
+});
+const mesSchuif = teken('afbreekschuif', (p) => {
+  p.p('M176 212H236V244H176Z', p.lin(0, 212, 0, 244, [0, '#59656d'], [1, '#14181b']));
   for (let x = 184; x < 234; x += 9) p.l(`M${x} 215V241`, '#0b0d0f', 3.4).l(`M${x + 3} 215V240`, '#8b979f', 1.2);
 });
 const mesBlad = teken('afbreekblad', (p) => {
@@ -53,16 +59,21 @@ const mesBlad = teken('afbreekblad', (p) => {
     for (let x = 340; x < 450; x += 32) p.l(`M${x + 16} 220L${x} 266`, '#4d5860', 2.6);
   });
 });
+/** The thumb slide pushes the blade out, click by click. */
 export const afbreekmes = () => (
-  <g transform="translate(2 2) rotate(-24 60 60)">
-    <clipPath id="afbreekmes-uit"><path d="M80 40H130V80H80Z" /></clipPath>
-    <g clipPath="url(#afbreekmes-uit)">
-      <Move kind="from" dx={-26}>{mesBlad()}</Move>
-    </g>
-    {mesLijf()}
-  </g>
+  <Film ms={2800} draw={(t) => {
+    const x = r1(-14 * (3 - zacht(t, 0.1, 0.26) - zacht(t, 0.36, 0.52) - zacht(t, 0.62, 0.78)) / 1.5);
+    return (
+      <g transform="translate(2 2) rotate(-24 60 60)">
+        <clipPath id="afbreekmes-uit"><path d="M80 40H130V80H80Z" /></clipPath>
+        <g clipPath="url(#afbreekmes-uit)"><g transform={`translate(${x} 0)`}>{mesBlad()}</g></g>
+        {mesLijf()}
+        <g transform={`translate(${r1(x * 0.5)} 0)`}>{mesSchuif()}</g>
+      </g>
+    );
+  }} />
 );
-const beitel = teken('houtbeitel', (p) => {
+export const beitel = teken('houtbeitel', (p) => {
   p.p('M196 206H232L238 210H444L464 250L444 254H238L232 258H196Z', '#4d5860', { t: 'translate(1 6)' });
   p.p('M196 206H232L238 210H444L464 250L444 254H238L232 258H196Z', staal(p, 0, 206, 0, 258)).p('M430 210H444L464 250L440 254Z', '#ffffff', { o: 0.85 }).l('M240 217H426', '#ffffff', 4, { o: 0.8 });
   p.p('M24 214Q20 200 40 196C80 186 130 200 172 204V260C130 264 80 280 40 270Q20 264 24 252Z', p.lin(0, 190, 0, 276, [0, '#f0c48c'], [0.4, HOUT], [1, '#7a4a1c'])).l('M40 212C90 204 130 214 166 218M36 240C90 236 130 246 168 242', '#8a5524', 2.4, { o: 0.6 });
@@ -103,7 +114,12 @@ const vonken = teken('vonken', (p) => {
 export const vonk = () => (
   <g>
     {slijpstaal()}
-    <Move kind="show">{vonken()}</Move>
+    <Film ms={3000} draw={(t) => {
+      // Five bursts: the sparks fly off the point and go out
+      const f = (t * 5) % 1;
+      const s = t < 1 ? r1((0.15 + 0.95 * f) * 100) / 100 : 1;
+      return <g transform={`translate(53 57.5) rotate(${t < 1 ? [0, 7, -6, 4, -3][Math.floor(t * 5)] : 0}) scale(${s}) translate(-53 -57.5)`} opacity={t < 1 ? r1(Math.min(1, (1 - f) * 2.5)) : 1}>{vonken()}</g>;
+    }} />
   </g>
 );
 
@@ -135,7 +151,7 @@ export const glasbreuk = teken('glasbreuk', (p) => {
 /* ---- The gutter under the tiles, from its corner ---- */
 
 const G = kijk(420, 200, 330, { hoek: 26, neer: 4, ver: 1900 }, [-20, 474, 470]);
-const goot = teken('dakgoot', (p) => {
+export const goot = teken('dakgoot', (p) => {
   // The wall
   p.op(zij(G, 300, 60), () => {
     p.p(blok(-10, 60, 440, 260), p.lin(0, 60, 420, 320, [0, '#d98a66'], [1, '#b0603f']));
@@ -163,18 +179,10 @@ const goot = teken('dakgoot', (p) => {
   stang(p, G, [[392, -6, 232], [392, 40, 190], [392, 40, 40], [392, 10, 14]], 30, '#a9b5bc', 18);
   for (const z of [160, 70]) stang(p, G, [[374, 38, z], [410, 38, z]], 8, '#6b777f');
 });
-const stroom = teken('dakgootwater', (p) => {
+export const stroom = teken('dakgootwater', (p) => {
   const [x, y] = G(392, 6, 12);
   p.p(`M${x - 13} ${y - 4}Q${x - 24} ${y + 24} ${x - 34} ${y + 52}H${x + 16}Q${x + 14} ${y + 20} ${x + 12} ${y - 4}Z`, p.lin(x - 20, 0, x + 14, 0, [0, '#dff1fa'], [1, '#5fa9cf']));
 });
-export const dakgoot = () => (
-  <g>
-    {goot()}
-    {stroom()}
-    <path d="M12 4L9 12M30 3L27 11M50 5L47 13M72 3L69 11" stroke={PAL.sky} strokeWidth="2.6" strokeLinecap="round" />
-  </g>
-);
-
 /* ---- The vent in a greenhouse roof ---- */
 
 const LR = kijk(360, 220, 250, { hoek: 28, neer: 8, ver: 1900 }, [10, 440, 440]);
@@ -242,16 +250,30 @@ const opBand = teken('sorteertomaten', (p) => [100, 178, 256, 334].forEach((x, i
 const inKrat = (id: string, c: string) => teken(id, (p) => ([[62, 316], [110, 320], [156, 326], [40, 338], [88, 342], [134, 348], [182, 340]] as const).forEach(([x, y]) => bol(p, x, y, 23, c)));
 const rode = inKrat('krat-rood', ROOD);
 const groene = inKrat('krat-groen', GROEN);
+const rolrood = teken('sorteer-rood', (p) => bol(p, 0, 0, 25, ROOD));
+const rolgroen = teken('sorteer-groen', (p) => bol(p, 0, 0, 25, GROEN));
+/** The belt brings them under the camera; a red one rolls down to the left, a green one to the right. */
 export const sorteermachine = () => (
   <g>
     {sorteergoten()}
     {sorteerband()}
-    {opBand()}
+    <Film ms={4200} draw={(t) => {
+      const rol = (a: number, x0: number, x1: number, wat: () => JSX.Element) => {
+        const q = recht(t, a, a + 0.2);
+        return q > 0 && q < 1 && <g transform={`translate(${r1(x0 + (x1 - x0) * q)} ${r1(30 + 16 * q + 34 * q * q)}) rotate(${r1((x1 - x0) * 14 * q)})`}>{wat()}</g>;
+      };
+      return (
+        <>
+          {opBand()}
+          {rol(0.06, 38, 25, rolrood)}{rol(0.3, 82, 97, rolgroen)}{rol(0.52, 38, 25, rolrood)}{rol(0.76, 82, 97, rolgroen)}
+        </>
+      );
+    }} />
     {sorteerkap()}
     <Arrow from={[37, 50]} to={[28, 67]} color={PAL.red} width={6} head={10} />
     <Arrow from={[83, 51]} to={[94, 67]} color={PAL.leaf} width={6} head={10} />
     {krat()}
-    <Move kind="drop" dy={-14}>{rode()}</Move>
+    {rode()}
     <g transform="translate(61 0)">
       {krat()}
       {groene()}

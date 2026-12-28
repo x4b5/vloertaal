@@ -1,5 +1,4 @@
 import { lagenmaatlat } from './echt/tweeendertigste';
-import { metseltouw } from './echt/vierde';
 
 import { klosmuur, profielmuur } from './echt/slotronde';
 import { kopSteen, strekSteen } from './echt/maten';
@@ -33,10 +32,6 @@ import { PAL } from './kit';
  */
 
 export default {
-  // "het metseltouw": the brick line — an orange string pulled tight between the two higher ends of a
-  // half-built wall, a wooden block at each end; the next brick is laid along it.
-  'w.metseltouw': metseltouw,
-
   // "de klos": the line block (round 7, 5 December 2026) — at the corner of a brick wall going back
   // to the left, one wooden block hooked over the corner (its foot on the top of the wall, its leg
   // down along the end), the orange string wound round its leg and pulled tight from it along the

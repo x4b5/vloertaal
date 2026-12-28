@@ -1,7 +1,7 @@
 import { JAS } from '../leven/vreemde';
 import type { JSX, ReactNode } from 'react';
 import { Bust, Figure } from '../bust';
-import { Ground, Hand, Move, PAL, SKIN } from '../kit';
+import { Ground, Move, PAL } from '../kit';
 import { ExclaimMark, Bubble, Tick } from '../kitMeer';
 import { Kruin } from './groen';
 import { metselwerk } from './steen';
@@ -31,16 +31,17 @@ const ontbijttafel = teken('ontbijt', (p) => {
 export const ontbijt = () => <g><Zon x={24} y={22} r={11} />{ontbijttafel()}</g>;
 
 /** A brick wall with a plumb line from a nail at its top: the edge and the string run the same way. */
-const loodmuur = teken('loodmuur', (p) => {
+export const loodmuur = teken('loodmuur', (p) => {
   p.grond(190, 412, 160, 14);
   metselwerk(p, 36, 60, 190, 350, { sl: 76, sh: 29 });
   p.p('M226 60L262 48V396L226 410Z', p.lin(226, 0, 262, 0, [0, '#7d3826'], [1, '#4f1f12'])); for (let i = 1; i < 12; i++) p.l(`M226 ${60 + i * 29}L262 ${48 + i * 29}`, '#a5988a', 2.4);
   p.p('M36 60L74 48H262L226 60Z', '#cf8a6c').p(blok(196, 26, 106, 18, 3), p.lin(0, 26, 0, 44, [0, '#e4bd88'], [1, '#94622f'])).p('M196 44H302L290 50H206Z', '#6b4320', { o: 0.5 });
-  // The string from the slot in the wood, the brass bob with its point
+});
+/** The string from the slot in the wood, at (290, 30), the brass bob with its point. */
+export const schietlood = teken('schietlood', (p) => {
   p.l('M290 30V320', '#f2f5f6', 5).l('M290 30V320', '#c9372c', 2.6).e(290, 30, 5, 5, '#39434a').p(blok(283, 316, 14, 12, 3), '#8a5e10');
   p.p('M272 330Q290 322 308 330L306 366L290 404L274 366Z', p.lin(272, 0, 308, 0, [0, '#8a5e10'], [0.3, '#ffe49a'], [0.55, '#d9a22e'], [1, '#6e480a'])).l('M273 346H307M274 364H306', '#6e480a', 2.4);
 });
-export const rechtlijn = () => <g>{loodmuur()}<Tick x={98} y={52} r={14} /></g>;
 
 const CROWN = [[60, 34, 22], [38, 50, 18], [82, 50, 18], [60, 56, 22]] as const;
 /** The same tree in the four seasons. */
@@ -121,7 +122,7 @@ export const schaduw = () => (
 );
 
 /** A car wheel that faces the right, five nuts round its hub. */
-const autowiel = teken('wiel-met-moeren', (p) => {
+export const autowiel = teken('wiel-met-moeren', (p) => {
   p.grond(170, 418, 150, 14);
   p.p('M62 60C20 60 6 150 6 236S20 412 62 412H170V60Z', p.lin(6, 0, 170, 0, [0, '#0a0d0f'], [0.5, '#2f383e'], [1, '#14181b']));
   for (let i = 0; i < 13; i++) { const y = 74 + i * 26.5; const d = 34 * Math.sqrt(Math.max(0, 1 - ((y - 236) / 176) ** 2)); p.l(`M${64 - d} ${y}L${108 - d} ${y + 6}`, '#000000', 5, { o: 0.7 }); }
@@ -132,7 +133,7 @@ const autowiel = teken('wiel-met-moeren', (p) => {
   for (let i = 0; i < 5; i++) { const [x, y] = P(-0.25 + i * 1.2566 + 0.63, 42); p.e(x, y, 7.5, 11, '#39434a').p(`M${x - 5} ${y - 6}L${x + 1} ${y - 9}L${x + 6} ${y - 4}V${y + 5}L${x} ${y + 9}L${x - 5} ${y + 5}Z`, '#cfd9df'); }
 });
 /** The impact wrench: the socket at (0, 0), the body to the right, the grip down. */
-const slagsleutel = teken('slagsleutel', (p) => {
+export const slagsleutel = teken('slagsleutel', (p) => {
   p.p(blok(0, -14, 34, 28, 4), p.lin(0, -14, 0, 14, [0, '#eef2f4'], [0.4, '#8b98a1'], [1, '#39434a'])).p(blok(34, -9, 16, 18), '#aab5bc').e(1, 0, 5, 13, '#59646c');
   p.p('M50 -18L84 -30H100V32H84L50 18Z', p.lin(0, -30, 0, 32, [0, '#66747c'], [0.35, '#2b343a'], [1, '#0a0d0f'])).l('M62 -20V20M74 -25V25', '#77858f', 2, { o: 0.6 });
   p.p('M150 24L176 24C186 60 196 92 204 122H158C150 90 144 60 140 34Z', p.lin(146, 0, 200, 0, [0, '#4a555c'], [0.5, '#22292e'], [1, '#0a0d0f']));
@@ -140,17 +141,6 @@ const slagsleutel = teken('slagsleutel', (p) => {
   p.p('M136 36C128 50 130 62 140 72L148 68C142 58 142 50 148 38Z', '#c9372c');
   p.p(blok(140, 120, 92, 40, 7), p.lin(0, 120, 0, 160, [0, '#4a555c'], [1, '#0a0d0f'])).p(blok(140, 120, 92, 9, 3), '#c9372c');
 });
-export const slagmoersleutel = () => (
-  <g strokeLinejoin="round">
-    {autowiel()}
-    <Move kind="from" dx={22}>
-      <g transform="translate(49.4 49.6) scale(1)">
-        {slagsleutel()}
-        <Hand pose="fist" x={44} y={18.5} rotate={-78} scale={0.7} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
-      </g>
-    </Move>
-  </g>
-);
 
 /** What a knock did to the van: the panel pushed in, the paint scraped off, the headlamp broken. */
 const kras = teken('schade', (p) => {
@@ -167,25 +157,14 @@ const scherven = teken('scherven', (p) => {
 export const schade = (wagen: JSX.Element, teken: JSX.Element) => <g>{wagen}{kras()}{scherven()}{teken}</g>;
 
 /** The air screwdriver stands straight on its screw, a hand round the grip, the hose out of the top. */
-const plaatdeel = teken('plaatdeel', (p) => {
+export const plaatdeel = teken('plaatdeel', (p) => {
   p.grond(262, 424, 190, 14).p('M110 356H400L444 326H154Z', p.lin(110, 326, 444, 356, [0, '#eef2f4'], [1, '#aab5bc'])).p(blok(110, 356, 290, 56), p.lin(0, 356, 0, 412, [0, '#8b98a1'], [1, '#59646c'])).p('M400 356L444 326V380L400 412Z', '#4a555c');
   p.e(272, 341, 15, 6, '#14181b'); for (const x of [180, 364]) p.e(x, 341, 19, 7, '#77858f').e(x, 339, 18, 6.6, p.lin(x - 18, 0, x + 18, 0, [0, '#ffffff'], [1, '#8b98a1'])).l(`M${x - 8} 339H${x + 8}M${x} 336V342`, '#39434a', 3);
 });
-const schroefje = teken('schroefje', (p) => {
+export const schroefje = teken('schroefje', (p) => {
   p.p('M263 320H281V341Q272 346 263 341Z', p.lin(263, 0, 281, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#4a555c'])).l('M263 326L281 330M263 334L281 338', '#59646c', 2.4);
   p.p('M252 310Q272 304 292 310L282 322H262Z', p.lin(252, 0, 292, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c'])).e(272, 310, 20, 6, '#dfe6e9').e(272, 310, 7, 2.4, '#22292e');
 });
-export const schroefmachine = (tool: JSX.Element) => (
-  <g strokeLinejoin="round">
-    {plaatdeel()}
-    <Move kind="from" dy={-12}>{schroefje()}</Move>
-    <Move kind="from" dy={-12}>
-      <path d="M68 12C67 -2 78 2 84 -8" fill="none" stroke={PAL.greenShade} strokeWidth="5" /><path d="M67 12C66 -2 77 2 83 -8" fill="none" stroke={PAL.green} strokeWidth="2.6" />
-      <g transform="translate(68 41) rotate(90) scale(.76)">{tool}</g>
-      <Hand pose="fist" x={43} y={41} rotate={82} scale={0.66} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={60} />
-    </Move>
-  </g>
-);
 
 /** The same pipe twice: it leaks over the floor; then it has a clamp round it and the floor is dry. */
 const leiding = (p: Teken, x: number, heel: boolean) => p.g(`translate(${x} 0)`, () => {
@@ -216,28 +195,19 @@ export const opdracht = (hal: JSX.Element) => (
 );
 
 /** A dripping tap over a basin: a hand turns the nut under it with a pair of pliers. */
-const kraanlek = teken('kraanlek', (p) => {
+export const kraanlek = teken('kraanlek', (p) => {
   p.p(blok(20, 340, 440, 26, 5), p.lin(0, 340, 0, 366, [0, '#ffffff'], [1, '#c4d0d6'])).p('M196 340H430C426 402 384 422 312 422S200 402 196 340Z', p.lin(196, 340, 430, 422, [0, '#ffffff'], [0.5, '#e4eaed'], [1, '#a3b1b9'])).p('M206 341H420L408 354H218Z', '#8b98a1');
   // The swan neck, the body with its lever, the nut on the basin
   const d = 'M136 178V120C136 40 312 40 312 124V164'; p.l(d, '#59646c', 38).l(d, '#c4ced4', 30).l(d, '#ffffff', 9, { t: 'translate(-6 -4)' }).p(blok(292, 158, 40, 20, 4), p.lin(292, 0, 332, 0, [0, '#ffffff'], [0.5, '#aab5bc'], [1, '#59646c']));
   p.p(blok(110, 164, 54, 124, 7), p.lin(110, 0, 164, 0, [0, '#8b98a1'], [0.3, '#ffffff'], [0.6, '#c4ced4'], [1, '#59646c'])).p('M160 200L214 182L220 194L164 218Z', p.lin(160, 186, 168, 216, [0, '#ffffff'], [1, '#77858f'])).e(137, 164, 27, 7, '#eef2f4');
   p.p('M98 288H176L186 300V324L176 338H98L88 324V300Z', p.lin(88, 0, 186, 0, [0, '#8b98a1'], [0.3, '#f4f7f8'], [0.6, '#aab5bc'], [1, '#4a555c'])).l('M118 289V337M156 289V337', '#59646c', 3);
-  for (const [y, s] of [[184, 0.8], [252, 1.15]] as const) p.p('M0 0C10 16 16 24 16 34A16 16 0 0 1 -16 34C-16 24 -10 16 0 0Z', p.lin(-14, 0, 14, 46, [0, '#bfe6fa'], [1, '#1c78ba']), { t: `translate(312 ${y}) scale(${s})` });
 });
 /** The spanner lies flat round the nut: its near jaw goes in front of it. */
-const kraansleutel = teken('kraansleutel', (p) => {
+export const kraansleutel = teken('kraansleutel', (p) => {
   const staal = p.lin(0, 296, 0, 340, [0, '#ffffff'], [0.4, '#aab5bc'], [1, '#4a555c']);
   p.p('M-40 322L112 302L118 322L-38 346Z', '#22292e', { t: 'translate(2 7)' }).p('M-40 322L112 302L118 322L-38 346Z', staal).l('M-20 334L96 316', '#59646c', 3, { o: 0.7 });
   p.p('M104 300C120 294 136 296 146 302L148 318C176 326 222 324 250 312L268 318C250 342 176 348 136 336C112 330 98 316 104 300Z', '#22292e', { t: 'translate(0 7)' }).p('M104 300C120 294 136 296 146 302L148 318C176 326 222 324 250 312L268 318C250 342 176 348 136 336C112 330 98 316 104 300Z', staal);
 });
-export const reparatie = () => (
-  <g>
-    <g transform="translate(14 0)">{kraanlek()}</g>
-    {kraansleutel()}
-    <Hand pose="fist" x={19} y={98} rotate={-14} scale={0.8} mirror skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={50} />
-  </g>
-);
-
 /** A shelter outside with a bench and an ash post; the smoker stands by it. */
 const rookhok = teken('rookhok', (p) => {
   p.p('M16 414H464L440 436H-4Z', p.lin(0, 414, 0, 436, [0, '#b7c4cb'], [1, '#8b98a1']));

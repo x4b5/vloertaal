@@ -4,13 +4,14 @@ import { blok, plane, teken, tint, type Teken } from './teken';
 /** Warning lamps, the bicycle chain, packed goods and a storey of a building (25 December 2026), in "Echt licht". */
 
 /** A beacon: ribbed glass dome over a reflector and its bulb, on a screwed black foot. Middle `x`, foot at `y`, `b` wide, `h` high. */
-function zwaai(p: Teken, x: number, y: number, b: number, h: number, kleur: string): void {
+function zwaai(p: Teken, x: number, y: number, b: number, h: number, kleur: string, aan = true): void {
   const r = b / 2;
+  if (!aan) kleur = tint(kleur, -0.34);
   const kap = `M${x - r} ${y - 34}V${y - h + r * 0.9}C${x - r} ${y - h + r * 0.24} ${x - r * 0.6} ${y - h} ${x} ${y - h}S${x + r} ${y - h + r * 0.24} ${x + r} ${y - h + r * 0.9}V${y - 34}Z`;
-  p.gloed(x, y - h * 0.52, b * 1.05, h * 0.78, tint(kleur, 0.3), 0.55);
+  if (aan) p.gloed(x, y - h * 0.52, b * 1.05, h * 0.78, tint(kleur, 0.3), 0.55);
   p.p(kap, p.lin(x - r, 0, x + r, 0, [0, tint(kleur, 0.3)], [0.4, tint(kleur, 0.1)], [1, tint(kleur, -0.5)]));
   p.v(kap, 'none', () => {
-    p.e(x, y - h * 0.5, r * 0.8, h * 0.42, p.rad(x, y - h * 0.5, r * 0.8, h * 0.42, [0, '#fffbe6'], [0.35, tint(kleur, 0.6)], [1, kleur, 0]));
+    if (aan) p.e(x, y - h * 0.5, r * 0.8, h * 0.42, p.rad(x, y - h * 0.5, r * 0.8, h * 0.42, [0, '#fffbe6'], [0.35, tint(kleur, 0.6)], [1, kleur, 0]));
     p.p(`M${x - r * 0.42} ${y - 34}L${x - r * 0.34} ${y - h * 0.62}H${x + r * 0.34}L${x + r * 0.42} ${y - 34}Z`, tint(kleur, -0.45), { o: 0.35 });
     p.p(`M${x - 9} ${y - 36}V${y - h * 0.44}C${x - 12} ${y - h * 0.62} ${x + 12} ${y - h * 0.62} ${x + 9} ${y - h * 0.44}V${y - 36}Z`, p.lin(0, y - h * 0.6, 0, y - 36, [0, '#ffffff'], [1, '#ffe9a8']));
     for (let i = -4; i <= 4; i++) { const u = x + r * Math.sin(i * 0.36); p.l(`M${u} ${y - 34}V${y - h + r * 0.7}`, tint(kleur, -0.4), 2, { o: 0.35 }).l(`M${u + 3} ${y - 34}V${y - h + r * 0.7}`, '#ffffff', 1.4, { o: 0.25 }); }
@@ -29,43 +30,60 @@ export const zwaailamp = teken('zwaailamp', (p) => {
   zwaai(p, 240, 378, 176, 262, '#f08a1c');
 });
 /** The amber lamp on top of a machine: housing with a screen, a green and a red button. */
-export const machinelamp = teken('machinelamp', (p) => {
+/** `aan`: the lamp shines. */
+export const machinelamp = (aan = true) => teken(`machinelamp${aan}`, (p) => {
   p.p('M40 332L92 296H436L444 304V432L432 440H40Z', '#2d373e');
   p.p('M40 332L92 296H436L432 332Z', p.lin(60, 296, 430, 332, [0, '#f3f6f8'], [1, '#aab5bc'])).p(blok(40, 332, 392, 106, 5), p.lin(40, 332, 432, 438, [0, '#cfd8dc'], [0.6, '#98a5ad'], [1, '#65727b'])).l('M44 334H428', '#ffffff', 2.6, { o: 0.8 });
   p.p(blok(74, 356, 112, 60, 5), '#20282e').p(blok(82, 364, 96, 44, 2), p.lin(82, 364, 178, 408, [0, '#8fd0ee'], [1, '#2f7ca8'])).l('M92 396L112 384L128 390L148 372L168 378', '#eaf7ff', 3.4);
   for (const [x, c] of [[290, '#2f9a5c'], [356, '#cf3228']] as const) p.e(x, 388, 25, 25, '#4b565e').e(x, 386, 19, 19, p.rad(x - 6, 379, 22, 22, [0, tint(c, 0.6)], [0.5, c], [1, tint(c, -0.45)]));
   for (const [x, y] of [[52, 344], [420, 344], [52, 426], [420, 426]]) p.e(x, y, 4, 4, '#4b565e');
-  zwaai(p, 240, 322, 128, 206, '#f29a1e');
-});
+  zwaai(p, 240, 322, 128, 206, '#f29a1e', aan);
+})();
 
 /** The drive of a bicycle: chainring with its teeth and arms, the crank, the small sprocket and the chain, link by link. */
-export const kettingwerk = teken('kettingwerk', (p) => {
-  const [ax, ay, ar] = [164, 256, 112]; const [bx, by, br] = [384, 256, 42];
-  const wiel = (x: number, y: number, r: number, n: number) => {
-    let d = '';
-    for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; const s = Math.PI / n; const q = (t: number, k: number) => `${(x + Math.cos(t) * k).toFixed(1)} ${(y + Math.sin(t) * k).toFixed(1)}`; d += `${i ? 'L' : 'M'}${q(a - s * 0.9, r - 8)}L${q(a - s * 0.3, r + 8)}L${q(a + s * 0.3, r + 8)}L${q(a + s * 0.9, r - 8)}`; }
-    p.p(`${d}Z`, '#2d373e', { t: 'translate(4 5)' }).p(`${d}Z`, p.lin(x - r, y - r, x + r, y + r, [0, '#f3f6f8'], [0.5, '#a9b5bc'], [1, '#6c7a84']));
-  };
-  wiel(ax, ay, ar, 36);
+function kettingwiel(p: Teken, x: number, y: number, r: number, n: number): void {
+  let d = '';
+  for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2; const s = Math.PI / n; const q = (t: number, k: number) => `${(x + Math.cos(t) * k).toFixed(1)} ${(y + Math.sin(t) * k).toFixed(1)}`; d += `${i ? 'L' : 'M'}${q(a - s * 0.9, r - 8)}L${q(a - s * 0.3, r + 8)}L${q(a + s * 0.3, r + 8)}L${q(a + s * 0.9, r - 8)}`; }
+  p.p(`${d}Z`, '#2d373e', { t: 'translate(4 5)' }).p(`${d}Z`, p.lin(x - r, y - r, x + r, y + r, [0, '#f3f6f8'], [0.5, '#a9b5bc'], [1, '#6c7a84']));
+}
+const [ax, ay, ar, bx, by, br] = [164, 256, 112, 384, 256, 42];
+/** The drive of a bike in its parts: the chainring and the sprocket, the crank with its axle, the pedal, the oil. */
+export const kettingblad = teken('kettingblad', (p) => {
+  kettingwiel(p, ax, ay, ar, 36);
   for (let i = 0; i < 5; i++) { const g = i * 72 + 18; p.p('M34 -20C52 -16 72 -26 82 -40C92 -20 92 20 82 40C72 26 52 16 34 20Z', '#fffef9', { t: `translate(${ax} ${ay}) rotate(${g + 36})` }).l('M34 -20C52 -16 72 -26 82 -40C92 -20 92 20 82 40', '#4b565e', 3, { o: 0.6, t: `translate(${ax} ${ay}) rotate(${g + 36})` }); }
-  wiel(bx, by, br, 14); p.e(bx, by, 20, 20, p.rad(bx - 6, by - 6, 22, 22, [0, '#dfe5e8'], [1, '#39434a'])).e(bx, by, 9, 9, '#171d22');
-  const d = Math.asin((ar - br) / (bx - ax));
-  const [sn, cs] = [Math.sin(d), Math.cos(d)];
-  const pt: [number, number, number][] = [];
-  const lang = Math.hypot(bx - ax, 0) * cs;
-  for (let s = 0; s < lang; s += 18) pt.push([ax + ar * sn + (s * cs), ay - ar * cs + s * sn, d]);
-  for (let a = -Math.PI / 2 + d; a < Math.PI / 2 - d; a += 18 / br) pt.push([bx + br * Math.cos(a), by + br * Math.sin(a), a + Math.PI / 2]);
-  for (let s = 0; s < lang; s += 18) pt.push([bx + br * sn - s * cs, by + br * cs + s * sn, Math.PI - d]);
-  for (let a = Math.PI / 2 - d; a < Math.PI * 1.5 + d; a += 18 / ar) pt.push([ax + ar * Math.cos(a), ay + ar * Math.sin(a), a + Math.PI / 2]);
-  pt.forEach(([x, y, a], i) => {
-    const t = `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${((a * 180) / Math.PI).toFixed(1)})`;
-    p.p('M-11 -7.6C-4 -8 -3 -4.6 0 -4.6S4 -8 11 -7.6C17 -5 17 5 11 7.6C4 8 3 4.6 0 4.6S-4 8 -11 7.6C-17 5 -17 -5 -11 -7.6Z', i % 2 ? '#8b98a1' : '#39434a', { t, stroke: '#171d22', sw: 1.6 });
-  });
+});
+export const kettingkrans = teken('kettingkrans', (p) => {
+  kettingwiel(p, bx, by, br, 14); p.e(bx, by, 20, 20, p.rad(bx - 6, by - 6, 22, 22, [0, '#dfe5e8'], [1, '#39434a'])).e(bx, by, 9, 9, '#171d22');
+});
+export const crank = teken('crank', (p) => {
   p.p('M150 246C164 240 178 248 178 262L120 406C116 416 94 408 98 396Z', '#171d22', { t: 'translate(5 6)' }).p('M150 246C164 240 178 248 178 262L120 406C116 416 94 408 98 396Z', p.lin(110, 300, 160, 320, [0, '#6c7a84'], [0.4, '#39434a'], [1, '#12181c'])).l('M156 262L108 390', '#aab5bc', 2.6, { o: 0.6 });
   p.e(ax, ay, 21, 21, p.rad(ax - 7, ay - 7, 24, 24, [0, '#dfe5e8'], [1, '#39434a'])).e(ax, ay, 8, 8, '#171d22');
+});
+export const trapper = teken('trapper', (p) => {
   p.p(blok(74, 400, 66, 20, 6), '#20282e').l('M84 406H130M84 414H130', '#59646c', 2.6);
+});
+export const oliedrup = teken('oliedrup', (p) => {
   p.p('M284 52C300 76 312 92 312 108C312 124 300 136 284 136S256 124 256 108C256 92 268 76 284 52Z', p.rad(276, 100, 34, 42, [0, '#ffe7a0'], [0.5, '#d9971a'], [1, '#8a5a06'])).e(274, 106, 5, 11, '#ffffff', { o: 0.7, t: 'rotate(16 274 106)' });
 });
+/** The links of the chain, `s` further on: their places round both wheels, `[x, y, turn]`. */
+export function kettingpad(s = 0): [number, number, number][] {
+  const d = Math.asin((ar - br) / (bx - ax));
+  const [sn, cs] = [Math.sin(d), Math.cos(d)];
+  const recht = (bx - ax) * cs;
+  const [klein, groot] = [br * (Math.PI - 2 * d), ar * (Math.PI + 2 * d)];
+  const rond = 2 * recht + klein + groot;
+  const n = 2 * Math.round(rond / 36);
+  return Array.from({ length: n }, (_, i) => {
+    let u = ((i * rond) / n + s) % rond;
+    if (u < recht) return [ax + ar * sn + u * cs, ay - ar * cs + u * sn, d];
+    u -= recht;
+    if (u < klein) { const a = -Math.PI / 2 + d + u / br; return [bx + br * Math.cos(a), by + br * Math.sin(a), a + Math.PI / 2]; }
+    u -= klein;
+    if (u < recht) return [bx + br * sn - u * cs, by + br * cs + u * sn, Math.PI - d];
+    const a = Math.PI / 2 - d + (u - recht) / ar;
+    return [ax + ar * Math.cos(a), ay + ar * Math.sin(a), a + Math.PI / 2];
+  });
+}
 
 /** The box a product comes in, standing: front, side and top in the colours of the brand. Draws `voor` on the front (0 to 1). */
 function pakje(p: Teken, x: number, y: number, w: number, h: number, dx: number, dy: number, kleur: string): void {

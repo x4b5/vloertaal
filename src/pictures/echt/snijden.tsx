@@ -1,6 +1,5 @@
-import { Strijkt } from '../film';
-import { HandRug } from '../handrug';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Langs, Strijkt } from '../film';
+import { Move } from '../kit';
 import { at, blok, r1, teken, tint, type Teken } from './teken';
 
 /** Tools that cut and grip, garden machines and small steel things, drawn as they are (25 December 2026). */
@@ -48,7 +47,7 @@ const zaag = (id: string, naam?: string) => teken(id, (p) => {
 });
 const handzaagArt = zaag('handzaag', 'HOUT 550 mm');
 export const zaagBlad = zaag('zaag');
-const kapzaagArt = teken('kapzaag', (p) => {
+export const kapzaagArt = teken('kapzaag', (p) => {
   p.p(tanden(140, 330, 446, 330, 40, 9), '#6b777f');
   p.v('M130 180H448V332H130Z', blad(p, 180, 332), () => {
     p.p('M130 196H448V206H130Z', '#4d5860', { o: 0.4 }).l('M150 226L430 226', '#ffffff', 5, { o: 0.5 });
@@ -90,7 +89,7 @@ export const zaagsel = teken('zaagsel', (p) => {
 });
 /* ---- The chain saw ---- */
 
-const zwaard = teken('zaagblad', (p) => {
+export const zwaard = teken('zaagblad', (p) => {
   p.p('M210 214H432C462 214 470 236 470 250C470 266 462 288 432 288H210Z', '#1b2125');
   p.p('M210 225H430C452 225 459 240 459 251C459 262 452 277 430 277H210Z', blad(p, 225, 277));
   p.l('M230 232H430', '#ffffff', 4, { o: 0.7 }).l('M280 251H404', '#7f8b93', 14).l('M280 254H404', '#dfe6ea', 8);
@@ -99,8 +98,10 @@ const zwaard = teken('zaagblad', (p) => {
 const schakels = (id: string, y: number, op: number) =>
   teken(id, (p) => {
     for (let x = 60; x < 640; x += 30) p.p(`M${x} ${y}L${x + op * 4} ${y - op * 13}L${x + op * 14} ${y - op * 11}L${x + 17 * op} ${y}Z`, '#59656d').p(blok(x + (op > 0 ? 0 : -16), y - 5, 17, 10, 3), '#8d99a1');
-  })();
-const motor = teken('zaagmotor', (p) => {
+  });
+export const kettingOp = schakels('zaagketting-op', 214, 1);
+export const kettingNeer = schakels('zaagketting-neer', 288, -1);
+export const zaagmotor = teken('zaagmotor', (p) => {
   // Rear handle with its trigger, the front bow and the hand guard
   p.p('M150 212C110 200 60 204 40 224C26 238 28 300 40 318C54 336 110 334 156 330V300C120 302 86 304 72 296C62 288 62 252 72 244C86 236 120 240 150 246Z', donker(p, 200, 334));
   p.l('M54 226C74 212 116 212 144 220', '#8b979f', 5, { o: 0.7 }).p('M96 246L122 248L116 268L100 264Z', '#c9402c');
@@ -118,30 +119,14 @@ const motor = teken('zaagmotor', (p) => {
   schroef(p, 276, 282);
   p.text(258, 254, 20, '40 cm', '#ffffff');
 });
-export const kettingzaag = () => (
-  <g transform="translate(-1 -2)">
-    <ellipse className="pic-ground" cx="58" cy="90" rx="52" ry="4.5" fill="#000" opacity=".2" />
-    <clipPath id="kettingzaag-loop"><rect x="60" y="46" width="49" height="34" /></clipPath>
-    <g clipPath="url(#kettingzaag-loop)">
-      <Move kind="from" dx={-22}>{schakels('zaagketting-op', 214, 1)}</Move>
-      <Move kind="from" dx={22}>{schakels('zaagketting-neer', 288, -1)}</Move>
-    </g>
-    {zwaard()}
-    {motor()}
-  </g>
-);
 
 /* ---- The hedge trimmer and the leaf blower ---- */
 
-export const heggenschaar = () => (
-  <g>
-    <ellipse className="pic-ground" cx="50" cy="92" rx="42" ry="4.5" fill="#000" opacity=".2" />
-    <Move kind="from" dx={-20}><g transform="rotate(-10 60 60)">{heg()}</g></Move>
-  </g>
-);
-const heg = teken('heggenschaar', (p) => {
-  // The two blades with their teeth, the bar between them
+/** One of the two blades of the hedge trimmer: a row of teeth to both sides. */
+export const hegMes = teken('heggenschaar-mes', (p) => {
   for (let x = 226; x < 456; x += 26) p.p(`M${x} 232L${x + 5} 204L${x + 13} 204L${x + 18} 232ZM${x} 258L${x + 5} 288L${x + 13} 288L${x + 18} 258Z`, p.lin(x, 0, x + 18, 0, [0, '#f1f4f5'], [1, '#7b878f']));
+});
+export const hegLijf = teken('heggenschaar', (p) => {
   p.p('M200 228H456Q472 232 472 245Q472 258 456 262H200Z', blad(p, 228, 262)).l('M210 245H452', '#6b777f', 3);
   for (let x = 240; x < 450; x += 52) p.e(x, 245, 5, 5, '#4d5860');
   // The rear loop handle, the motor, the shield and the front bow
@@ -174,11 +159,13 @@ export const Blazer = teken('bladblazer', (p) => {
 
 /* ---- The plug, the hex key ---- */
 
-export const stekker = teken('stekker', (p) => {
+export const stopcontactZij = teken('stekker', (p) => {
   // The socket on the wall, seen from its side a little
   p.p('M388 104L456 92Q466 92 466 102V346Q466 356 456 356L388 340Q382 338 382 330V114Q382 106 388 104Z', p.lin(382, 0, 466, 0, [0, '#ffffff'], [1, '#c9ced0']), { stroke: '#a3abb0', sw: 2.5 });
   p.e(424, 222, 29, 74, '#a9b1b6').e(427, 222, 25, 67, p.lin(400, 0, 452, 0, [0, '#8b959b'], [0.6, '#d4d9dc'], [1, '#eef0f1']));
   p.e(428, 194, 6, 11, '#14181b').e(428, 250, 6, 11, '#14181b').p('M416 156H434V166H416ZM416 278H434V288H416Z', '#b98a2c');
+});
+export const stekkerLos = teken('stekker1', (p) => {
   // The cable
   p.l('M112 226C40 226 30 300 70 336C110 372 200 350 220 408', '#14181b', 24).l('M110 221C38 222 24 300 66 338', '#6b777f', 6, { o: 0.8 });
   // The two pins and the earth clips
@@ -190,6 +177,8 @@ export const stekker = teken('stekker', (p) => {
   p.p('M286 150H304Q318 150 318 164V290Q318 304 304 304H286Z', p.lin(0, 150, 0, 304, [0, '#a9b3b9'], [0.4, '#6b777f'], [1, '#20272c']));
   for (let x = 204; x < 270; x += 18) p.l(`M${x} ${196 - (x - 204) * 0.25}V${258 + (x - 204) * 0.25}`, '#14181b', 6, { o: 0.75 }).l(`M${x + 4} ${198 - (x - 204) * 0.25}V${256 + (x - 204) * 0.25}`, '#97a3ab', 2.4, { o: 0.6 });
 });
+/** The plug goes straight into the socket. */
+export const stekker = () => <>{stopcontactZij()}<Langs ms={2600} weg={[[0, -17, 0], [0.12, -17, 0], [0.3, -14, 1], [0.72, 0, 0]]}>{stekkerLos()}</Langs></>;
 /** One hex key: a six-sided steel bar bent to an L, with three of its faces in sight. */
 function sleutel(p: Teken, lang: number, dik: number, hoog: number): void {
   const R0 = dik * 1.4;
@@ -225,28 +214,17 @@ export const snijplank = teken('snijplank', (p) => {
   p.p('M24 374L74 296Q78 290 88 290H400Q410 290 414 296L456 374Z', p.lin(60, 290, 420, 374, [0, '#efd0a0'], [1, '#d3a365']));
   p.l('M60 352C160 344 280 358 430 346M84 320C180 312 300 324 410 314', '#a9753a', 2.4, { o: 0.45 }).e(408, 306, 11, 5, '#8a5a28');
 });
-const wortel = teken('wortel-heel', (p) => {
+export const wortel = teken('wortel-heel', (p) => {
   p.e(330, 348, 116, 9, '#4d2f0c', { o: 0.35 });
   p.p('M426 300C440 280 462 268 474 270C462 284 456 290 450 300C462 296 474 298 478 304C466 312 448 318 430 318Z', p.lin(426, 268, 470, 318, [0, '#7cc25a'], [1, '#2f7a34']));
   p.p('M222 304C280 288 380 282 420 290Q438 296 438 312Q438 328 420 334C380 346 280 348 222 338Z', p.lin(0, 284, 0, 346, [0, '#ffb35c'], [0.4, '#ee7f22'], [1, '#a94a0c']));
   p.l('M270 300Q276 308 272 316M320 294Q326 302 322 310M374 292Q380 300 376 310M300 330Q304 336 300 342M352 326Q356 332 352 338', '#b5560f', 3, { o: 0.7 });
   p.e(222, 321, 9, 17, '#d9661a').e(221, 321, 7, 15, '#ffc27c').e(221, 321, 3, 8, '#f08a35');
 });
-const schijfjes = teken('wortel-schijfjes', (p) => {
-  for (const [x, y] of [[176, 344], [142, 334], [106, 348], [140, 362]]) p.e(x, y + 6, 23, 11, '#a94a0c').e(x, y, 23, 11, p.rad(x - 5, y - 3, 26, 13, [0, '#ffcf95'], [1, '#f0903a'])).e(x, y, 9, 4.5, '#e87a22');
-});
-export const snijden = () => (
-  <g>
-    {snijplank()}
-    {schijfjes()}
-    {wortel()}
-    <Strijkt dy={-16} n={4} ms={3000} zaag>
-      <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
-      <Hand pose="grip" x={97} y={33} rotate={166} scale={0.74} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={50} />
-    </Strijkt>
-    <HandRug pose="om" x={108} y={108} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={[PAL.white, PAL.paperShade]} arm={40} />
-  </g>
-);
+/** The slices, in the order in which they lie on each other. */
+export const schijfjes = [[176, 344], [142, 334], [106, 348], [140, 362]].map(([x, y], i) => teken(`wortel-schijf${i}`, (p) => {
+  p.e(x, y + 6, 23, 11, '#a94a0c').e(x, y, 23, 11, p.rad(x - 5, y - 3, 26, 13, [0, '#ffcf95'], [1, '#f0903a'])).e(x, y, 9, 4.5, '#e87a22');
+}));
 
 /* ---- A lit bulb, a full glass, a flat tyre ---- */
 

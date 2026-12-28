@@ -1,4 +1,4 @@
-import { Strijkt } from './film';
+import { Film, Strijkt } from './film';
 import { Armen, Plaats } from './echt/tafelmens';
 import { tafelvlak } from './echt/aantafel';
 import { hefbrug } from './echt/vierde';
@@ -8,7 +8,7 @@ import { kabel } from './echt/huisraad';
 import { lek } from './echt/schuur';
 import type { JSX } from 'react';
 import { Arrow, Cross } from './kitMeer';
-import { Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Ground, Hand, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bust, StrangerBust, Figure } from './bust';
 
 /**
@@ -31,13 +31,13 @@ import { Bust, StrangerBust, Figure } from './bust';
 
 const GOWN = '#4f5e6b';
 
-/** Bram from behind, both hands on his sore lower back (src/pictures/echt/achter.tsx). */
+/** Bram from behind, both hands rub his sore lower back (src/pictures/echt/achter.tsx). */
 const BackView = () => (
   <g>
     {rugLijf()}
     {[1, -1].map((k) => (
       <g key={k} transform={k === 1 ? undefined : 'translate(120 0) scale(-1 1)'}>
-        <Hand pose="side" x={84} y={90} rotate={-118} scale={0.6} skin={SKIN.bram} sleeve={k === 1 ? ['#2a6fb0', '#1b4a78'] : ['#3a86c8', '#26609a']} arm={5} />
+        <Film ms={3600} draw={(t) => <g transform={`translate(${r1(1.500 * Math.sin(t * Math.PI * 6))} ${r1(1.600 - 1.600 * Math.cos(t * Math.PI * 6))})`}><Hand pose="side" x={84} y={90} rotate={-118} scale={0.6} skin={SKIN.bram} sleeve={k === 1 ? ['#2a6fb0', '#1b4a78'] : ['#3a86c8', '#26609a']} arm={5} /></g>} />
       </g>
     ))}
     {rugHoofd()}

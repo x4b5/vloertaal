@@ -1,7 +1,7 @@
 import { oversteek } from '../echt/zesde';
 import type { JSX } from 'react';
-import { Figure } from '../bust';
 import { Forklift } from '../gear';
+import { Loopt } from '../loopt';
 
 export default {
   // "de voetganger": the pedestrian (a person on foot) — round 8, 5 December 2026: Bram in his orange
@@ -17,7 +17,7 @@ export default {
         <Forklift load={false} />
       </g>
       {/* Bram walking across */}
-      <Figure who="bram" x={42} y={102} s={0.9} step={0.7} />
+      <Loopt n={3} who="bram" x={42} y={102} s={0.9} step={0.7} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

@@ -1,5 +1,4 @@
 import { raam } from '../gedeeld';
-import { Move } from '../kit';
 import { vel } from './bouw';
 import { kist } from './kantine';
 import { bovenop, kijk, voor, zij } from './ruimte';
@@ -149,19 +148,16 @@ export const deurInHuis = (
 );
 
 /** The closed box the tape gun runs over. */
-const doosR = kijk(400, 230, 150, { hoek: 26, neer: 17, ver: 1700 }, [6, 474, 444]);
-const tapeDoos = teken('tapedoos', (p) => {
+export const doosR = kijk(400, 230, 150, { hoek: 26, neer: 17, ver: 1700 }, [6, 474, 444]);
+export const tapeDoos = teken('tapedoos', (p) => {
   const [mx, my] = doosR(200, 115, 0);
   p.grond(mx, my + 6, 226, 42, 0.42);
   kist(p, doosR, [0, 0, 0], 400, 230, 150, '#c99560');
   p.op(bovenop(doosR, 150.5), () => p.l('M0 115H400', '#6d431c', 4).l('M0 118H400', '#f0cf9f', 2));
   p.op(voor(doosR, 150, 400), () => p.p('M104 0H126V40H104Z', '#8a5a2c', { o: 0.8 }));
 });
-const tapeStrook = teken('tapestrook', (p) => {
-  p.op(bovenop(doosR, 151), () => p.p('M0 94H232V138H0Z', p.lin(0, 94, 0, 138, [0, '#b3793a'], [0.4, '#dba568'], [1, '#94602a'])));
-});
 /** The gun: the roll on its hub, the frame of bent steel, the grip, the rubber roller and the toothed knife. */
-const pistool = teken('tapepistool', (p) => {
+export const pistool = teken('tapepistool', (p) => {
   const [x, y] = doosR(232, 115, 150);
   p.g(`translate(${x} ${y})`, () => {
     p.e(6, 2, 70, 13, '#3b2203', { o: 0.35 });
@@ -181,13 +177,6 @@ const pistool = teken('tapepistool', (p) => {
     p.e(-14, -14, 17, 17, '#0a0e11').e(-16, -16, 15, 15, p.rad(-21, -21, 18, 18, [0, '#8a969e'], [0.6, '#39434b'], [1, '#0f1417'])).e(-16, -16, 5, 5, '#dfe5e8');
     let d = 'M10 -30L46 -22L50 -6';
     for (let i = 0; i < 8; i++) d += `L${48 - i * 5} ${2 - i * 0.6}L${45.5 - i * 5} ${-6 - i * 0.6}`;
-    p.p(`${d}Z`, p.lin(10, -30, 50, 0, [0, '#ffffff'], [0.5, '#aab6bd'], [1, '#59646c']));
+    p.p(`${d}Z`, p.lin(10, -30, 50, 0, [0, '#ffffff'], [0.5, '#aab6bd'], [1, '#59646c']), { t: 'translate(-34 4) scale(-1 1)' });
   });
 });
-export const tapepistool = () => (
-  <>
-    {tapeDoos()}
-    <Move kind="grow" grow={0.15}>{tapeStrook()}</Move>
-    <Move kind="from" dx={-30}>{pistool()}</Move>
-  </>
-);

@@ -1,7 +1,7 @@
 import { Move } from '../kit';
 import { prisma, stang, vel } from './bouw';
 import { bovenop, kijk, zij, type Plek } from './ruimte';
-import { at, blok, teken, tint, type Teken } from './teken';
+import { at, blok, teken, tint, type Teken, type Pt } from './teken';
 
 /** Places seen at an angle: a doorway with its door, an open window, the meeting room, a shelf with its price card. */
 
@@ -47,8 +47,14 @@ function blad(p: Teken, graden: number, kleur = '#2f7a4c'): void {
     p.p(blok(W - 26, 158, 16, 46, 5), '#8a969e').l(`M${W - 18} 170H${W - 54}`, '#39434b', 11).l(`M${W - 18} 168H${W - 54}`, '#eef2f4', 8);
   });
 }
-export const deurOpen = teken('deur-open', (p) => blad(p, 48));
-export const deurKier = teken('deur-kier', (p) => blad(p, 24));
+/** The door at any angle; its handle is at `deurkruk`. */
+export const deurOp = (graden: number) => teken(`deur-${graden}`, (p) => blad(p, graden))();
+export const deurkruk = (graden: number): Pt => {
+  const a = (graden * Math.PI) / 180;
+  const [x, y] = deurR(114 + 134 * Math.cos(a), -134 * Math.sin(a) - 2, 182);
+  return [x / 4, y / 4];
+};
+export const deurOpen = () => deurOp(48);
 
 /** A window with one sash swung open; a curtain blows, the garden is behind it. */
 export const openRaam = teken('open-raam', (p) => {

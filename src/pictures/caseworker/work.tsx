@@ -10,6 +10,8 @@ import { QuestionMark, Ground, PAL, r1 } from '../kit';
 import { HardHat } from '../kitMeer';
 import { Bust, Figure } from '../bust';
 import { timmerbank, vuisthamer } from '../echt/eenendertigste';
+import { Film } from '../film';
+import { pose } from '../gang';
 
 /** A euro banknote, top-left (x, y), rotated about its centre (as in "het loon", group13). */
 function Note({ x, y, w = 52, h = 30, color, rot = 0 }: { x: number; y: number; w?: number; h?: number; color: string; shade?: string; rot?: number }) {
@@ -68,9 +70,15 @@ export default {
       <path d={starPath(64, 13, 10)} fill={PAL.yellow} />
       <Figure who="henk" x={103} y={108} s={0.94} step={0.15} left expr="pleased" gaze={[1, 1]} near={[[12, -56], [21, -50.500]]} />
       {timmerbank()}
-      <Figure who="jada" x={38} y={111.500} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[-1, -59], [11.500, -61.500]]} far={[[9, -58.500], [15, -47.500]]}>
-        <g transform="translate(11.500 -61.500) rotate(-20)">{vuisthamer()}</g>
+      <Film ms={3600} draw={(t) => {
+        // The arm goes up from the elbow, the hammer comes down flat on the nail, and springs back a little
+        const { p: [x, y, h] } = pose(t, [0, { p: [0, 0, 0] }], ...[0, 1, 2].flatMap((i) => [[0.16 + i * 0.26, { p: [-2.500, -7, -44] }], [0.26 + i * 0.26, { p: [3.500, 2.500, 20] }]] as [number, { p: number[] }][]), [1, { p: [0, 0, 0] }]);
+        return (
+      <Figure who="jada" x={38} y={111.500} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[r1(-1 + x * 0.3), r1(-59 + y * 0.2)], [r1(11.5 + x), r1(-61.5 + y)]]} far={[[9, -58.500], [15, -47.500]]}>
+        <g transform={`translate(${r1(11.5 + x)} ${r1(-61.5 + y)}) rotate(${r1(-20 + h)})`}>{vuisthamer()}</g>
       </Figure>
+        );
+      }} />
     </g>
   ),
 

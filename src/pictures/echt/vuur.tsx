@@ -1,10 +1,11 @@
-import { Move } from '../kit';
+import { Film } from '../film';
+import { r1 } from '../kit';
 import { at, plane, teken, vak, type Pt } from './teken';
 
 /** Work with heat in "Echt licht": a pan on the gas, a weld. */
 
 /** "koken": a steel pan of soup on a gas burner, seen from a little above, with a wooden spoon in it. */
-export const koken = teken('koken', (p) => {
+const kookpan = teken('koken', (p) => {
   p.grond(240, 436, 200, 22, 0.36);
   // the burner: a black grate round a ring of flames
   p.p('M70 418H410L430 436Q430 446 420 446H60Q50 446 50 436Z', p.lin(0, 418, 0, 446, [0, '#59636a'], [0.35, '#2c343a'], [1, '#13181b']));
@@ -32,22 +33,40 @@ export const koken = teken('koken', (p) => {
   p.gloed(178, 184, 62, 10, '#fff3cf', 0.6);
   for (const [x, y] of [[150, 200], [206, 210], [262, 212], [346, 194]] as Pt[]) p.e(x, y + 2, 15, 7, '#a8480c').e(x, y, 15, 7, p.lin(x - 14, y - 6, x + 14, y + 6, [0, '#ffc069'], [1, '#e8761a']));
   for (const [x, y, a] of [[180, 206, 20], [232, 200, -25], [318, 208, 10], [128, 190, -10], [284, 178, 30]]) p.p('M-13 0Q0 -9 13 0Q0 8 -13 0Z', p.lin(-13, 0, 13, 0, [0, '#8fc75a'], [1, '#3f8a35']), { t: `translate(${x} ${y}) rotate(${a})` });
-  // the spoon stands in the soup
+});
+const pollepel = teken('pollepel', (p) => {
   p.e(292, 199, 30, 9, '#a8480c', { o: 0.55 });
   p.p('M352 34Q362 26 370 36Q374 42 371 50L306 196Q296 204 280 197Z', p.lin(318, 110, 342, 120, [0, '#e2b57c'], [0.45, '#c08a4e'], [1, '#825327']));
   p.l('M356 46L296 188', '#f3d3a4', 3.4, { o: 0.7 });
   p.l('M270 199Q292 210 318 198', '#ffcf86', 3, { o: 0.8 });
+});
+const damp = teken('kookdamp', (p) => {
   // steam
   for (const [x, y] of [[132, 130], [206, 112], [276, 126]] as Pt[]) p.l(`M${x} ${y}C${x - 26} ${y - 28} ${x + 24} ${y - 46} ${x} ${y - 84}`, '#a9b4bb', 13, { o: 0.34 }).l(`M${x} ${y - 6}C${x - 22} ${y - 30} ${x + 22} ${y - 48} ${x + 2} ${y - 76}`, '#d5dce0', 6, { o: 0.7 });
 });
+/** The spoon goes round through the soup, along the bottom of the pan. */
+export const koken = () => (
+  <Film ms={4400} draw={(t) => {
+    const a = t * Math.PI * 6;
+    return (
+      <g>
+        {kookpan()}
+        <g transform={`translate(${r1(-12 + 12 * Math.cos(a))} ${r1(3 * Math.sin(a))}) rotate(${r1(5 - 5 * Math.cos(a))} 73 49)`}>{pollepel()}</g>
+        <g transform={`translate(${r1(1.500 * Math.sin(a))} ${r1(-1.500 + 1.500 * Math.cos(a * 2))})`}>{damp()}</g>
+      </g>
+    );
+  }} />
+);
 
 /** The top of the two plates; the seam runs from the back to the front at u = 0.5. */
 const BLAD = plane([112, 272], [404, 246], [462, 356], [22, 396]);
 /** The place where the welding wire touches the steel. */
-const NAAD: Pt = BLAD(0.5, 0.5);
+export const NAAD: Pt = BLAD(0.5, 0.5);
+/** Along the seam: 0 at the front, 1 at NAAD. */
+export const lasplek = (u: number): Pt => BLAD(0.5, 0.94 - 0.44 * u);
 
-/** Two thick steel plates against each other, with the finished half of the weld between them. */
-const stalen = teken('lasplaten', (p) => {
+/** Two thick steel plates against each other, the seam between them. */
+export const stalen = teken('lasplaten', (p) => {
   p.grond(246, 414, 226, 26, 0.38);
   const op = (u: number, v: number, z = 0): Pt => [BLAD(u, v)[0], BLAD(u, v)[1] + z];
   p.p(`M${at(op(1, 0))}L${at(op(1, 1))}L${at(op(1, 1, 28))}L${at(op(1, 0, 22))}Z`, p.lin(462, 356, 404, 246, [0, '#4a555d'], [1, '#232b30']));
@@ -63,18 +82,11 @@ const stalen = teken('lasplaten', (p) => {
   }
   // the dark between the fronts
   p.l(`M${at(op(0.5, 1, 2))}L${at(op(0.5, 1, 26))}`, '#2c353b', 6, { cap: 'butt' });
-  // the open seam, the heat colours beside the finished part, and the weld: ripples one over the other
-  p.l(`M${at(op(0.5, 0))}L${at(NAAD)}`, '#20272c', 6);
-  p.l(`M${at(NAAD)}L${at(op(0.5, 0.93))}`, '#8a5a2c', 44, { o: 0.22 }).l(`M${at(NAAD)}L${at(op(0.5, 0.93))}`, '#38568c', 32, { o: 0.28 });
-  for (let i = 0; i < 10; i++) {
-    const [x, y] = op(0.5, 0.96 - (i / 9) * 0.42);
-    const heet = i > 6;
-    p.e(x, y, 14, 9, p.rad(x - 3, y - 3, 16, 11, [0, heet ? '#fff0b0' : '#eef2f4'], [0.55, heet ? '#ff9a3c' : '#8a959c'], [1, '#3a4248']));
-  }
+  p.l(`M${at(op(0.5, 0))}L${at(op(0.5, 1))}`, '#20272c', 6);
 });
 
 /** The torch: a cable, a black grip with a red trigger, a bent neck and a copper nozzle. */
-const toorts = teken('lastoorts', (p) => {
+export const toorts = teken('lastoorts', (p) => {
   p.l('M424 134C468 150 470 196 446 236', '#14181b', 22).l('M424 131C462 148 464 192 441 230', '#59636a', 5, { o: 0.8 });
   p.l('M330 150C286 158 268 190 252 252', '#5d6971', 26).l('M326 145C282 154 262 186 247 246', '#c9d1d6', 9).l('M324 143C280 152 260 184 245 240', '#ffffff', 3, { o: 0.8 });
   p.p('M234 240L268 249L254 304L228 297Z', p.lin(232, 268, 264, 277, [0, '#f0b285'], [0.35, '#c8733f'], [1, '#6d3415']));
@@ -90,7 +102,7 @@ const toorts = teken('lastoorts', (p) => {
 });
 
 /** The arc: a white-blue light on the seam, and sparks that fly off it. */
-const boog = teken('lasboog', (p) => {
+export const boog = teken('lasboog', (p) => {
   const [x, y] = NAAD;
   p.gloed(x, y, 120, 92, '#6fc4ff', 0.75).gloed(x, y, 60, 46, '#ffffff', 1);
   let ster = '';
@@ -110,12 +122,3 @@ const boog = teken('lasboog', (p) => {
 });
 
 /** "lassen": the torch comes down to the seam between two steel plates, then the light and the sparks. */
-export const lassen = () => (
-  <g>
-    {stalen()}
-    <Move kind="from" dx={8} dy={-22}>
-      {toorts()}
-    </Move>
-    <Move kind="show">{boog()}</Move>
-  </g>
-);

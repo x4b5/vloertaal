@@ -1,5 +1,7 @@
 import { blok, teken, tint, type Stop, type Teken } from './teken';
 import { kan } from './werkplaats';
+import { Film } from '../film';
+import { r1 } from '../kit';
 
 /** Things of the nineteenth group of the weaker pictures (26 December 2026). */
 
@@ -104,7 +106,7 @@ export const oogband = teken('oogband', (p) => {
 });
 
 /** A birthday cake with cream, berries and three burning candles. */
-export const verjaardagstaart = teken('verjaardagstaart', (p) => {
+const taart = teken('verjaardagstaart', (p) => {
   p.grond(240, 428, 196, 16, 0.42);
   p.e(240, 408, 190, 24, '#8d9ba3').e(240, 402, 190, 24, p.lin(50, 380, 430, 426, [0, '#ffffff'], [0.6, '#e4eaed'], [1, '#aab6bc'])).e(240, 402, 150, 16, '#c3cdd2');
   const zij = 'M96 236V384C96 412 384 412 384 384V236Z';
@@ -121,10 +123,27 @@ export const verjaardagstaart = teken('verjaardagstaart', (p) => {
   for (const x of [140, 240, 340]) toef(x, 220 - (x === 240 ? 5 : 0)); for (const x of [190, 290]) bes(x, 214, '#34489a');
   for (const [x, k, y] of [[164, '#2f86c6', 236], [240, '#d42a3a', 242], [316, '#3f9b4a', 236]] as const) {
     p.e(x, y, 13, 5, '#8a7c66', { o: 0.5 }).p(`M${x - 9} 116V${y - 2}C${x - 9} ${y + 3} ${x + 9} ${y + 3} ${x + 9} ${y - 2}V116Z`, p.lin(x - 9, 0, x + 9, 0, [0, tint(k, 0.2)], [0.35, tint(k, 0.55)], [1, tint(k, -0.35)])); let s = ''; for (let i = 0; i < 5; i++) s += `M${x - 9} ${140 + i * 24}L${x + 9} ${126 + i * 24}`; p.l(s, '#ffffff', 5, { o: 0.75, cap: 'butt' }).e(x, 116, 9, 3.4, tint(k, 0.5)).l(`M${x} 116C${x + 1} 110 ${x - 1} 106 ${x} 100`, '#20140c', 3);
-    p.gloed(x, 76, 40, 46, '#ffd25a', 0.5).p(`M${x} 38C${x + 18} 62 ${x + 17} 82 ${x + 12} 94C${x + 6} 104 ${x - 6} 104 ${x - 12} 94C${x - 17} 82 ${x - 12} 62 ${x} 38Z`, p.lin(0, 38, 0, 102, [0, '#ffb02e'], [0.6, '#f5761a'], [1, '#c9430e'])).p(`M${x} 62C${x + 9} 76 ${x + 9} 88 ${x + 6} 96C${x + 3} 101 ${x - 3} 101 ${x - 6} 96C${x - 9} 88 ${x - 7} 76 ${x} 62Z`, '#fff3b8');
   }
   for (const x of [122, 190, 290, 358]) toef(x, 252 - Math.abs(x - 240) * 0.06); for (const x of [156, 240, 324]) bes(x, 252 - (x === 240 ? -3 : 0));
 });
+const taartvlam = (x: number) => teken(`taartvlam${x}`, (p) => {
+  p.gloed(x, 76, 40, 46, '#ffd25a', 0.5).p(`M${x} 38C${x + 18} 62 ${x + 17} 82 ${x + 12} 94C${x + 6} 104 ${x - 6} 104 ${x - 12} 94C${x - 17} 82 ${x - 12} 62 ${x} 38Z`, p.lin(0, 38, 0, 102, [0, '#ffb02e'], [0.6, '#f5761a'], [1, '#c9430e'])).p(`M${x} 62C${x + 9} 76 ${x + 9} 88 ${x + 6} 96C${x + 3} 101 ${x - 3} 101 ${x - 6} 96C${x - 9} 88 ${x - 7} 76 ${x} 62Z`, '#fff3b8');
+})();
+/** The three flames flicker, each in its own time. */
+export const verjaardagstaart = () => (
+  <>
+    {taart()}
+    <Film ms={4200} draw={(t) => (
+      <>
+        {[164, 240, 316].map((x, i) => {
+          const w = Math.min(1, (1 - t) * 6);
+          const a = Math.sin(t * 31 + i * 2) * 0.6 + Math.sin(t * 47 + i * 4) * 0.4;
+          return <g key={x} transform={`translate(${x / 4} 25.500) skewX(${r1(9 * a * w)}) scale(${(1 - 0.05 * a * w).toFixed(3)} ${(1 + 0.1 * a * w).toFixed(3)}) translate(${-x / 4} -25.500)`}>{taartvlam(x)}</g>;
+        })}
+      </>
+    )} />
+  </>
+);
 
 /** A party popper: a striped cardboard cone with a gold rim, curling streamers and confetti that shoot out. */
 export const knaller = teken('knaller', (p) => {

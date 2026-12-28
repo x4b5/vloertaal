@@ -1,6 +1,7 @@
-import { Strijkt } from '../film';
+import { AMINA, Vat } from '../vak/delen';
+import { Film } from '../film';
 import { drinkglas } from './glazen';
-import { Move } from '../kit';
+import { Move, r1 } from '../kit';
 import { bovenop, kijk, voor, zij } from './ruimte';
 import { blok, rond, teken, tint, type Plane, type Teken } from './teken';
 
@@ -125,10 +126,10 @@ const losTandje = teken('tandjelos', (p) => {
   p.g('translate(104 60) rotate(-24)', () => p.p('M-19 34L-12 -20Q0 -28 12 -20L19 34Z', p.lin(-18, -20, 18, 34, [0, '#ffc27a'], [0.5, '#f07a1c'], [1, '#a84a06'])).p('M12 -20L20 -14L27 36L19 34Z', '#8c3d05'));
   p.l('M52 70L64 96M158 24L166 52', '#f2781c', 10);
 });
-export const tandje = () => <>{tandjeWiel()}{losTandje()}</>;
+/** The wheels turn tooth on tooth, a little, while the new tooth comes down to the gap. */
+export const tandje = () => <>{tandjeWiel()}<Film ms={2600} draw={(t) => { const u = t >= 1 ? 1 : Math.min(1, t / 0.8) ** 2 * (3 - 2 * Math.min(1, t / 0.8)); return <g transform={`translate(${(-(1 - u) * 14).toFixed(1)} ${(-(1 - u) * 16).toFixed(1)})`} opacity={Math.min(1, t * 6 + 0.2).toFixed(2)}>{losTandje()}</g>; }} /></>;
 
-export const wekker = teken('wekker', (p) => {
-  p.grond(240, 446, 150, 16);
+const wekkerkast = teken('wekker', (p) => {
   // Feet, the two bells and the hammer between them
   p.l('M150 392L118 440M330 392L362 440', '#5c1510', 26).l('M150 390L119 437M330 390L361 437', '#c2382c', 17);
   p.l('M240 116V66', '#3f4a52', 11).p('M218 48C218 38 262 38 262 48V68C262 78 218 78 218 68Z', staal(p, 218, 0, 262, 0));
@@ -149,9 +150,24 @@ export const wekker = teken('wekker', (p) => {
   for (const [s, x, y] of [['12', 240, 216], ['3', 316, 296], ['6', 240, 372], ['9', 164, 296]] as const) p.text(x, y, 34, s, '#2f2a28');
   p.p('M234 290L200 352L206 356L244 294ZM235 286L237 190H243L246 286Z', '#1c2226').e(240, 284, 10, 10, '#1c2226').e(238, 282, 4, 4, '#cfd6da');
   p.p('M140 246C152 206 186 178 224 172C190 196 166 230 158 274C146 270 138 258 140 246Z', '#ffffff', { o: 0.5 });
-  // It rings
+});
+const wekkerschaduw = teken('wekkerschaduw', (p) => {
+  p.grond(240, 446, 150, 16);
+});
+const wekkergeluid = teken('wekkergeluid', (p) => {
   p.l('M54 74C40 92 32 112 30 134M20 58C4 82 -2 106 0 132', '#d6453a', 11, { t: 'translate(10 0)' }).l('M54 74C40 92 32 112 30 134M20 58C4 82 -2 106 0 132', '#d6453a', 11, { t: 'translate(470 0) scale(-1 1)' });
 });
+/** It rings twice: it trembles on its feet. */
+export const wekker = () => (
+  <>
+    {wekkerschaduw()}
+    <Film ms={3400} draw={(t) => {
+      const belt = (t > 0.08 && t < 0.44) || (t > 0.6 && t < 0.94);
+      const tril = belt ? Math.sin(t * 160) : 0;
+      return <><g transform={`translate(0 ${r1(-0.500 * Math.abs(tril))}) rotate(${r1(1.700 * tril)} 60 110)`}>{wekkerkast()}</g>{(belt || t >= 0.94) && <g transform={`translate(${r1(tril * 0.700)} 0)`}>{wekkergeluid()}</g>}</>;
+    }} />
+  </>
+);
 
 /** The cutlery: a fork, a knife and a spoon of one steel. */
 export const bestek = teken('bestek', (p) => {
@@ -253,7 +269,29 @@ const ontstopperZelf = teken('ontstopper', (p) => {
   p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
-export const ontstopper = () => <>{ontstopperGrond()}<Strijkt dy={-12} n={4} ms={3000} zaag>{ontstopperZelf()}</Strijkt></>;
+/** Plunging: the cup stays on the floor and is squashed flat, the handle and both hands go down with it and come up again. */
+export const ontstopper = () => {
+  const handen = <><Vat op={[60, 21]} as={-90} s={0.6} arm={[54, -22]} wie={AMINA} /><Vat op={[60, 33]} as={-90} s={0.6} arm={[58, 2]} wie={AMINA} /></>;
+  return (
+    <Film ms={3400} draw={(t) => {
+      if (t >= 1) return <>{ontstopperGrond()}{ontstopperZelf()}{handen}</>;
+      const a = Math.abs(Math.sin(t * 4 * Math.PI)) ** 0.8;
+      const sy = 1 - 0.3 * a;
+      return (
+        <>
+          {ontstopperGrond()}
+          <g transform={`translate(60 105) scale(${(1 + 0.07 * a).toFixed(3)} ${sy.toFixed(3)}) translate(-60 -105)`}>
+            <svg x="0" y="63" width="120" height="57" viewBox="0 63 120 57">{ontstopperZelf()}</svg>
+          </g>
+          <g transform={`translate(0 ${(42 * (1 - sy)).toFixed(2)})`}>
+            <svg x="0" y="0" width="120" height="63.4" viewBox="0 0 120 63.4">{ontstopperZelf()}</svg>
+            {handen}
+          </g>
+        </>
+      );
+    }} />
+  );
+};
 
 const straal = teken('staaflampstraal', (p) => {
   p.p('M330 196L480 96V384L330 284Z', p.lin(330, 0, 480, 0, [0, '#ffe27a', 0.95], [0.5, '#ffeeb0', 0.55], [1, '#fff6d2', 0]));

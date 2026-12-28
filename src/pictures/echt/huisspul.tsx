@@ -72,9 +72,13 @@ export const waterplas = teken('waterplas', (p) => {
   p.p(d, '#4f4d47', { o: 0.5, t: 'translate(0 -4)' });
   p.v(d, p.lin(100, 270, 380, 390, [0, '#5f7f92'], [0.45, '#a9c6d4'], [1, '#476b80']), () => {
     p.p('M190 262L232 258L252 390L206 396ZM248 258L288 260L314 384L268 390Z', '#f1f8fb', { o: 0.75 }).gloed(120, 330, 50, 30, '#2c4a5c', 0.5).gloed(380, 320, 40, 26, '#2c4a5c', 0.45);
-    p.e(240, 322, 74, 20, 'none', { stroke: '#ffffff', sw: 3, o: 0.75 }).e(240, 322, 44, 12, 'none', { stroke: '#ffffff', sw: 3, o: 0.9 }).e(240, 322, 18, 5, '#ffffff', { o: 0.8 });
   });
   p.l('M82 340C96 356 112 360 130 360C150 386 204 392 250 372C288 386 344 380 368 352', '#ffffff', 3.4, { o: 0.8 });
+});
+export const plasKring = teken('plaskring', (p) => {
+  p.e(240, 322, 74, 20, 'none', { stroke: '#ffffff', sw: 3, o: 0.75 }).e(240, 322, 44, 12, 'none', { stroke: '#ffffff', sw: 3, o: 0.9 }).e(240, 322, 18, 5, '#ffffff', { o: 0.8 });
+});
+export const plasDruppel = teken('plasdruppel', (p) => {
   p.p('M240 60C262 96 276 118 276 142C276 164 260 178 240 178C220 178 204 164 204 142C204 118 218 96 240 60Z', p.rad(228, 128, 52, 60, [0, '#eafaff'], [0.5, '#9fd0e6'], [1, '#3f86aa'])).p('M218 146C218 158 226 166 236 168C226 158 224 150 226 138Z', '#ffffff', { o: 0.95 });
 });
 
@@ -241,16 +245,13 @@ export const ringEnHorloge = teken('ring-en-horloge', (p) => {
 });
 
 /** An oil can with its long spout over a gear wheel. */
+export const smeertand = teken('smeertand', (p) => {
+  let d = ''; const n = 11;
+  for (let i = 0; i < n; i++) { const a = (i / n) * 6.2832; const q = (s: number, h: number) => `${(Math.cos(a + h) * s).toFixed(1)} ${(Math.sin(a + h) * s).toFixed(1)}`; d += `${i ? 'L' : 'M'}${q(64, -0.2)}L${q(84, -0.12)}L${q(84, 0.12)}L${q(64, 0.2)}`; }
+  p.p(`${d}Z`, '#39434a', { t: 'translate(13 -5)' }).p(`${d}Z`, '#59656d', { t: 'translate(6 -2)' }).p(`${d}Z`, p.lin(-80, -80, 80, 80, [0, '#f1f4f5'], [0.45, '#a5b1b8'], [1, '#59656d']));
+  p.e(0, 0, 50, 50, 'none', { stroke: '#6b7881', sw: 3 }).e(0, 0, 25, 25, '#39434a').e(4, -2, 20, 21, '#fffef8').p('M-6 -30H8V-18H-6Z', '#39434a');
+});
 export const oliekan = teken('oliekan', (p) => {
-  p.grond(372, 436, 90, 16, 0.42);
-  // The gear
-  p.g('translate(376 354)', () => {
-    let d = ''; const n = 11;
-    for (let i = 0; i < n; i++) { const a = (i / n) * 6.2832; const q = (s: number, h: number) => `${(Math.cos(a + h) * s).toFixed(1)} ${(Math.sin(a + h) * s).toFixed(1)}`; d += `${i ? 'L' : 'M'}${q(64, -0.2)}L${q(84, -0.12)}L${q(84, 0.12)}L${q(64, 0.2)}`; }
-    p.p(`${d}Z`, '#39434a', { t: 'translate(13 -5)' }).p(`${d}Z`, '#59656d', { t: 'translate(6 -2)' }).p(`${d}Z`, p.lin(-80, -80, 80, 80, [0, '#f1f4f5'], [0.45, '#a5b1b8'], [1, '#59656d']));
-    p.e(0, 0, 50, 50, 'none', { stroke: '#6b7881', sw: 3 }).e(0, 0, 25, 25, '#39434a').e(4, -2, 20, 21, '#fffef8').p('M-6 -30H8V-18H-6Z', '#39434a');
-    p.gloed(36, -62, 30, 9, '#d99a1c', 0.8);
-  });
   p.g('translate(148 214) rotate(24)', () => {
     p.l('M-60 -46C-124 -76 -146 6 -92 58', '#1c2429', 20).l('M-62 -50C-120 -78 -144 4 -96 50', '#7f8c95', 5);
     p.p('M-20 -118L-14 -150H14L20 -118Z', p.lin(-20, 0, 20, 0, [0, '#59656d'], [0.35, '#ffffff'], [1, '#39434a']));

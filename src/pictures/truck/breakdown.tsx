@@ -7,6 +7,7 @@ import { Bust } from '../bust';
 import { takelwagen } from '../echt/machines';
 import { Rook } from '../echt/rook';
 import { pechTruck } from '../echt/schuur';
+import { Knippert } from '../film';
 
 /**
  * "Pech onderweg" (l.truckbreakdown, u.truck, 19 December 2026). Six pictures that stand side by side
@@ -35,7 +36,7 @@ export default {
   'w.alarmlichten': () => (
     <g>
       {autoWeg()}
-      {alarmgloed()}
+      <Knippert>{alarmgloed()}</Knippert>
     </g>
   ),
 

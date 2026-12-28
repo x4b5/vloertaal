@@ -5,9 +5,12 @@ import { vluchtman } from './echt/borden';
 import { vuur, vuurdoos } from './echt/werkspul';
 import type { JSX } from 'react';
 import { ExclaimMark } from './kitMeer';
-import { Box, Motion, Ground, Move, PAL, Shine } from './kit';
+import { Box, Ground, Motion, Move, PAL, r1, Shine } from './kit';
 import { Bust, HelmOp } from './bust';
 import { Glove, HardHat, Vest } from './gear';
+import { Film } from './film';
+import { recht, zacht } from './gang';
+import { Brandt } from './film';
 
 /** Word pictures, group 3 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -99,10 +102,15 @@ export default {
     <g>
       {/* Arms raised high in a V, from her shoulders (6 December 2026): the kit's open hands, about
           as long as her face */}
-      <Bust who="jada" x={60} y={124} scale={0.68} emotion="afraid" talk bold reach={[
-        { side: 'l', mirror: true, x: 23, y: 65, rotate: -14, scale: 0.6, elbow: [25, 90] },
-        { side: 'r', x: 97, y: 65, rotate: 14, scale: 0.6, elbow: [95, 90] },
-      ]} />
+      <Film ms={3600} draw={(t) => {
+        // Both arms wave wide, from the elbows, in and out
+        const z = -Math.sin(t * Math.PI * 8);
+        const [dx, dy, h] = [r1(6 * z), r1(Math.abs(z)), r1(15 * z)];
+        return <Bust who="jada" x={60} y={124} scale={0.68} emotion="afraid" talk bold reach={[
+        { side: 'l', mirror: true, x: 23 - dx, y: 65 + dy, rotate: -14 - h, scale: 0.6, elbow: [25, 90] },
+        { side: 'r', x: 97 + dx, y: 65 + dy, rotate: 14 + h, scale: 0.6, elbow: [95, 90] },
+      ]} />;
+      }} />
       {/* Shout lines out of her mouth, both sides */}
       <Motion x={60} y={83} dir={180} spread={40} n={3} len={4.6} gap={19} color={PAL.red} width={2.8} />
       <Motion x={60} y={83} dir={0} spread={40} n={3} len={4.6} gap={19} color={PAL.red} width={2.8} />
@@ -117,7 +125,7 @@ export default {
   // On the intro card the flames flare up out of the box, three rounds.
   'w.brand': () => (
     <g>
-      <Move kind="sag" grow={0.5}>{vuur()}</Move>
+      <Brandt at={[60, 78]} van={0.35}>{vuur()}</Brandt>
       {vuurdoos()}
     </g>
   ),
@@ -133,18 +141,25 @@ export default {
   // "het ongeluk": the accident — a box falls on Bram's head, he reels sideways
   // with his eyes squeezed shut in pain (style B: short red impact lines instead of a comic crash star)
   'w.ongeluk': () => (
-    <g>
-      {/* Bram knocked sideways */}
-      <g transform="rotate(-20 46 124)">
-        <Bust who="bram" x={48} y={128} scale={0.68} emotion="pain" bold />
-      </g>
-      {/* Where the box hits his helmet: short impact lines (style B: no comic crash star) */}
-      <Motion x={58} y={44} dir={-150} spread={110} n={4} len={9} gap={8} color={PAL.red} width={3.6} />
-      {/* The falling box, tilted, coming down from above */}
-      <g transform="rotate(28 76 34)">
-        <Box x={64} y={18} w={26} h={22} depth={8} />
-      </g>
-      <path d="M82 13V6M94 17V10" stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
-    </g>
+    <Film ms={2400} draw={(t) => {
+      // The box comes down on the helmet and jumps off it; the head goes with the blow
+      const [x, y, h] = t < 0.46 ? [-15, 14 - 74 * (1 - recht(t, 0.14, 0.46) ** 2), -30] : [-15 + 15 * zacht(t, 0.46, 0.8), 14 - 14 * zacht(t, 0.46, 0.8), -30 + 30 * zacht(t, 0.46, 0.8)];
+      const klap = zacht(t, 0.44, 0.6);
+      return (
+        <g>
+          {/* Bram knocked sideways */}
+          <g transform={`rotate(${r1(-20 * klap)} 46 124)`}>
+            <Bust who="bram" x={48} y={128} scale={0.68} expr="neutral" emotion={klap > 0.2 ? 'pain' : undefined} bold />
+          </g>
+          {/* Where the box hits his helmet: short impact lines (style B: no comic crash star) */}
+          {klap >= 1 && <Motion x={58} y={44} dir={-150} spread={110} n={4} len={9} gap={8} color={PAL.red} width={3.6} />}
+          {/* The falling box, tilted, coming down from above */}
+          <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(28 + h)} 76 34)`}>
+            <Box x={64} y={18} w={26} h={22} depth={8} />
+          </g>
+          <path d="M82 13V6M94 17V10" opacity={t < 0.8 ? 0 : 1} stroke={PAL.line} strokeWidth="3.2" strokeLinecap="round" />
+        </g>
+      );
+    }} />
   ),
 } as Record<string, () => JSX.Element>;

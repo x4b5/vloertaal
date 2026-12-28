@@ -1,7 +1,9 @@
-import { Move } from '../kit';
+import { Move, r1 } from '../kit';
 import { hoekje, prisma, stang, vel, wiel, type Punt } from './bouw';
 import { bovenop, kijk, voor, zij, type Plek } from './ruimte';
 import { blok, rond, teken, tint, type Pt, type Teken } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** Tools and materials of a workshop, a kiln and a bike shed, built in space and seen from a corner. */
 
@@ -32,17 +34,22 @@ const stukArt = (id: string, hout: boolean, streep = false) =>
     } else p.op(bovenop(r, top + 0.5), () => p.p('M60 10H120L40 150H0V120Z', '#ffffff', { o: 0.35 }));
     if (streep) p.op(bovenop(r, top + 1), () => p.l('M344 4L344 34', '#1c2226', 5));
   });
-const lintArt = (id: string, top: number) =>
-  teken(id, (p) => {
+const lintArt = (id: string, top: number, deel?: 'lint' | 'haak' | 'kast') =>
+  teken(id + (deel ?? ''), (p) => {
     const r = meetplek;
+    if (!deel || deel === 'lint') {
     // The tape: hooked over the far end, its marks, the shadow under it
     p.op(bovenop(r, top + 1), () => p.p('M96 44H424V76H96Z', '#2a1606', { o: 0.25 }));
     p.op(bovenop(r, top + 3), () => {
       p.p('M90 36H426V68H90Z', p.lin(90, 36, 90, 68, [0, '#ffe58a'], [0.5, '#f6c92a'], [1, '#d49c12']));
       for (let i = 0; i < 33; i++) p.l(`M${104 + i * 10} 36V${i % 5 ? 46 : 58}`, '#22282c', i % 5 ? 1.6 : 3);
     });
+    }
+    if (!deel || deel === 'haak') {
     vel(p, r, [[426, 32, top + 4], [430, 32, top + 4], [430, 72, top + 4], [426, 72, top + 4]], '#eef2f4');
     vel(p, r, [[431, 32, top + 5], [431, 72, top + 5], [431, 72, top - 20], [431, 32, top - 20]], '#7d8a92');
+    }
+    if (deel && deel !== 'kast') return;
     // The case, standing on the thing
     const huis: Pt[] = [[14, top + 2], ...hoekje([14, top + 60], [16, top + 92], [44, top + 94]), ...hoekje([74, top + 94], [104, top + 90], [106, top + 56]), [110, top + 2]];
     prisma(p, r, huis, 24, 82, '#f0b91f');
@@ -55,6 +62,23 @@ export const balk = stukArt('meetbalk', true);
 export const balkStreep = stukArt('meetbalkstreep', true, true);
 export const staalblok = stukArt('meetstaal', false);
 export const meetlint = lintArt('meetlint', 44);
+const [lintUit, lintHaak, lintKast] = (['lint', 'haak', 'kast'] as const).map((d) => lintArt('meetlint', 44, d));
+/** The tape is pulled out of its case, along the plank to its far end. */
+export const meetlintUit = () => (
+  <Film ms={3200} draw={(t) => {
+    const u = 120 + 306 * zacht(t, 0.1, 0.88);
+    const [[ex, ey], [x, y]] = [meetplek(426, 52, 47), meetplek(u, 52, 47)].map(([a, b]) => [a / 4, b / 4]);
+    const uit = [[60, 14], [u, 14], [u, 90], [60, 90]].map(([a, b]) => meetplek(a, b, 47).map((n) => r1(n / 4)).join(' ')).join('L');
+    return (
+      <>
+        <clipPath id="lint-uit"><path d={`M${uit}Z`} /></clipPath>
+        <g clipPath={t < 1 ? 'url(#lint-uit)' : undefined}>{lintUit()}</g>
+        <g transform={`translate(${r1(x - ex)} ${r1(y - ey)})`}>{lintHaak()}</g>
+        {lintKast()}
+      </>
+    );
+  }} />
+);
 export const meetlintHoog = lintArt('meetlinthoog', 60);
 
 /** A block that fits the slot of another one; the block is drawn apart, so it can come down. */

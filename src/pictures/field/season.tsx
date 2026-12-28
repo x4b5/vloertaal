@@ -7,6 +7,8 @@ import { SKIN, Ground, PAL, Shade, r1 } from '../kit';
 import { Figure } from '../bust';
 import { DuimVoor } from '../vuist';
 import { Pose } from '../poses';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /**
  * Word pictures of "Op het land" (u.field), lesson "Het seizoen" (docs/tekenstijl.md, style B).
@@ -119,7 +121,7 @@ export default {
       {[0, 1, 2, 3].map((row) => {
         const y = 32 + row * 17;
         const groups = row < 3 ? 2 : 1;
-        const last = row < 3 ? 4 : 3;
+        const last = row < 3 ? 4 : 0;
         return (
           <g key={row} stroke={PAL.ink} strokeWidth="2.4">
             {Array.from({ length: groups }, (_, g) => {
@@ -135,8 +137,23 @@ export default {
           </g>
         );
       })}
-      {/* The hand sets the next mark */}
+      {/* The hand sets one mark after the other */}
+      <Film ms={3800} draw={(t) => {
+        const keer = Math.min(2, Math.floor(t * 3.2));
+        const p = t * 3.2 - keer;
+        const q = t >= 0.9375 ? 1 : zacht(p, 0.35, 0.85);
+        const klaar = zacht(t, 0.9375, 1);
+        const x = 38.2 - 4.6 * (2 - keer) + 5.8 * klaar - (keer && p < 0.35 ? 4.6 * (1 - zacht(p, 0, 0.35)) : 0);
+        const y = keer && p < 0.35 ? 94 - 11 * zacht(p, 0, 0.35) : 83 + 11 * q;
+        return (
+          <>
+            {[0, 1, 2].map((i) => (i < keer || (i === keer && q > 0)) && <path key={i} d={`M${r1(29 + i * 4.6)} 83V${r1(i < keer ? 94 : 83 + 11 * q)}`} stroke={PAL.ink} strokeWidth="2.4" />)}
+            <g transform={`translate(${r1(x - 44)} ${r1(y - 94)})`}>
       <WritingHand x={44} y={95} scale={0.7} skin={SKIN.jada} sleeve={['#f0bb22', PAL.yellowShade]} arm={90} pen={[PAL.red, PAL.redShade]} tip={PAL.card} end={PAL.redLight} />
+            </g>
+          </>
+        );
+      }} />
     </g>
   ),
 

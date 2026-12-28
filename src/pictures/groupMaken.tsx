@@ -5,7 +5,6 @@
  */
 import bedieningspaneel from './maken/bedieningspaneel';
 import startknop from './maken/startknop';
-import hendel from './maken/hendel';
 import afscherming from './maken/afscherming';
 import sensor from './maken/sensor';
 import signaallamp from './maken/signaallamp';
@@ -17,21 +16,15 @@ import afkeurbak from './maken/afkeurbak';
 import teller from './maken/teller';
 import verpakking from './maken/verpakking';
 import krimpfolie from './maken/krimpfolie';
-import sealmachine from './maken/sealmachine';
 import vulmateriaal from './maken/vulmateriaal';
 import afbreekmes from './maken/afbreekmes';
-import tapepistool from './maken/tapepistool';
 import persluchtpistool from './maken/persluchtpistool';
-import steeksleutel from './maken/steeksleutel';
-import oliekannetje from './maken/oliekannetje';
-import smeerpistool from './maken/smeerpistool';
 import lekbak from './maken/lekbak';
 import poetsdoek from './maken/poetsdoek';
 
 export default {
   ...bedieningspaneel,
   ...startknop,
-  ...hendel,
   ...afscherming,
   ...sensor,
   ...signaallamp,
@@ -43,14 +36,9 @@ export default {
   ...teller,
   ...verpakking,
   ...krimpfolie,
-  ...sealmachine,
   ...vulmateriaal,
   ...afbreekmes,
-  ...tapepistool,
   ...persluchtpistool,
-  ...steeksleutel,
-  ...oliekannetje,
-  ...smeerpistool,
   ...lekbak,
   ...poetsdoek,
 };

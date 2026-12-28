@@ -3,10 +3,12 @@ import { dock } from '../echt/vakdingen';
 import { laadhal, portiershuis } from '../echt/gebouwen';
 import type { JSX } from 'react';
 import { CurveArrow } from '../kitMeer';
-import { Ground, PAL, Shade, Shine, Move } from '../kit';
+import { Ground, Move, PAL, r1, Shade, Shine } from '../kit';
 import { Clock } from '../kitMeer';
 import { Bust } from '../bust';
 import { Wachtend } from '../echt/weg';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /**
  * "Bij het distributiecentrum" (l.truckdc, u.truck, 19 December 2026). Six pictures that stand side by
@@ -106,14 +108,14 @@ export default {
       <rect x="78" y="89" width="5" height="8" rx="1" fill={PAL.slateDark} />
       <rect x="101" y="89" width="5" height="8" rx="1" fill={PAL.slateDark} />
       {/* The clock with its hour */}
-      <Clock
+      <Film ms={3800} draw={(t) => <Clock
         cx={46}
         cy={48}
         r={36}
-        hour={2}
-        minute={0}
+        hour={t >= 1 ? 2 : 1}
+        minute={t >= 1 ? 0 : r1(15 + 45 * zacht(t, 0.08, 0.92))}
         face={<path d="M46 48L73.1 32.4A31.3 31.3 0 0 1 77.3 48Z" fill={PAL.sky} opacity=".7" />}
-      />
+      />} />
     </g>
   ),
 
@@ -144,10 +146,12 @@ export default {
   'w.portier': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <Ground cx={62} cy={105} rx={52} ry={3.5} />
-      {/* The barrier, closed */}
+      {/* The barrier goes up and comes down again */}
+      <Film ms={4200} draw={(t) => <g transform={`rotate(${r1(-78 * (zacht(t, 0.08, 0.36) - zacht(t, 0.62, 0.92)))} 76 69.500)`}>
       <rect x="72" y="66" width="40" height="7" rx="1.5" fill={PAL.paper} />
       <path d="M80 66H87V73H80ZM94 66H101V73H94Z" fill={PAL.red} />
       <rect x="72" y="71" width="40" height="2.2" fill={PAL.paperShade} />
+      </g>} />
       <Shade color={PAL.yellowShade} opacity={1} at={[82, 86, 5, 30]}>
         <rect x="70" y="64" width="12" height="40" rx="1.5" fill={PAL.yellow} />
       </Shade>

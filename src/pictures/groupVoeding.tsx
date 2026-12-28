@@ -26,7 +26,6 @@ import splinter from './voeding/splinter';
 import vreemdvoorwerp from './voeding/vreemdvoorwerp';
 import vervuild from './voeding/vervuild';
 import ploegleider from './voeding/ploegleider';
-import uitbenen from './voeding/uitbenen';
 import fileren from './voeding/fileren';
 import portie from './voeding/portie';
 import wegen from './voeding/wegen';
@@ -41,7 +40,6 @@ import omdoos from './voeding/omdoos';
 import schuim from './voeding/schuim';
 import hogedrukspuit from './voeding/hogedrukspuit';
 import naspoelen from './voeding/naspoelen';
-import demonteren from './voeding/demonteren';
 import borstel from './voeding/borstel';
 import restjes from './voeding/restjes';
 import controlepunt from './voeding/controlepunt';
@@ -76,7 +74,6 @@ export default {
   ...vreemdvoorwerp,
   ...vervuild,
   ...ploegleider,
-  ...uitbenen,
   ...fileren,
   ...portie,
   ...wegen,
@@ -91,7 +88,6 @@ export default {
   ...schuim,
   ...hogedrukspuit,
   ...naspoelen,
-  ...demonteren,
   ...borstel,
   ...restjes,
   ...controlepunt,

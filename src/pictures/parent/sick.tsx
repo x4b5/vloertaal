@@ -10,6 +10,8 @@ import type { JSX } from 'react';
 import { Bust } from '../bust';
 import { ChildBust, ChildHeadArt } from '../child';
 import { Ground, PAL, SKIN, Shade, Hand } from '../kit';
+import { Reikt } from '../reikt';
+import { Strijkt } from '../film';
 
 /** A germ: a green blob with short round-tipped spikes. */
 function Germ({ x, y, r }: { x: number; y: number; r: number }) {
@@ -41,7 +43,7 @@ export default {
       {[69, 79].map((cx) => <circle key={cx} cx={cx} cy="44" r="3.6" fill={PAL.white} opacity=".9" />)}
       <path d="M60 54Q65 50 70 54T80 54T90 54T100 54" fill="none" stroke={PAL.white} strokeWidth="2.4" opacity=".75" />
       {/* Jada, pointing at the dots */}
-      <Bust who="jada" x={38} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'press', x: 76, y: 76, scale: 0.6, elbow: [88, 102] }]} />
+      <Reikt ms={3400} momenten={[[0, { x: 66, y: 68, elbow: [84, 98] }], [0.2, { x: 66, y: 68, elbow: [84, 98] }], [0.34, { x: 76, y: 66, elbow: [88, 98] }], [0.48, { x: 76, y: 66, elbow: [88, 98] }], [0.62, { x: 86, y: 66, elbow: [92, 98] }], [0.76, { x: 86, y: 66, elbow: [92, 98] }]]} who="jada" x={38} y={120} scale={0.74} expr="pleased" bold reach={[{ side: 'r', pose: 'press', x: 76, y: 76, scale: 0.6, elbow: [88, 102] }]} />
     </g>
   ),
 
@@ -121,10 +123,10 @@ export default {
       <g transform="translate(26 28) rotate(110 9 9) scale(.12)">{luis()}</g>
       <g transform="translate(52 60) rotate(20 9 9) scale(.13)">{luis()}</g>
       {/* The lice comb goes through the hair; one louse sits between its teeth */}
-      <g transform="translate(18 -18) rotate(-24 60 60)">
+      <Strijkt n={3} ms={4200} dx={-7} dy={-20} op={[9, -4]}><g transform="translate(18 -18) rotate(-24 60 60)">
         {luizenkam()}
         <Hand pose="grip" x={106} y={56} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
-      </g>
+      </g></Strijkt>
       <g transform="translate(68 46) rotate(50 9 9) scale(.13)">{luis()}</g>
       {/* One of them under a magnifying glass */}
       {loep()}

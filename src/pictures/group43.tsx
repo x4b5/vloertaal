@@ -8,6 +8,7 @@ import { bed } from './echt/kamer';
 import { rollator } from './echt/rijwielen';
 import { tillift } from './echt/heffen';
 import { soft } from './licht';
+import { Film } from './film';
 
 /**
  * Word pictures, group 43 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -112,12 +113,17 @@ function Rising({ op: [S, T, L], van, once }: { op: Stand; van: Stand; once?: bo
 export default {
   // "duizelig": dizzy — Jada, her head tilted, a hand on her forehead; a big blue spiral above her head.
   'w.duizelig': () => (
-    <g>
-      <Bust who="jada" x={56} y={126} scale={0.72} emotion="confused" arms="forehead" tilt={-7} bold />
-      <Spiral cx={66} cy={24} r={17} width={5} />
-      <Sparkle x={96} y={44} r={6} />
-      <Sparkle x={24} y={30} r={4.5} />
-    </g>
+    <Film ms={3600} draw={(t) => {
+      const w = t >= 1 ? 0 : Math.sin(t * Math.PI * 4);
+      return (
+        <g>
+          <g transform={`rotate(${r1(w * 3)} 56 126)`}><Bust who="jada" x={56} y={126} scale={0.72} emotion="confused" arms="forehead" tilt={r1(-7 + 6 * w)} bold /></g>
+          <g transform={`translate(66 24) scale(1 .8) rotate(${r1(-720 * t)}) scale(1 1.25) translate(-66 -24)`}><Spiral cx={66} cy={24} r={17} width={5} /></g>
+          <Sparkle x={96} y={44} r={6} />
+          <Sparkle x={24} y={30} r={4.5} />
+        </g>
+      );
+    }} />
   ),
 
   // "misselijk": sick, about to throw up — Bram with green cheeks, a hand over his mouth, a green wavy line.

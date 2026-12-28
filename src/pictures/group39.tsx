@@ -4,8 +4,8 @@ import { leuning, mokBlauw, mokOranje, tafelvlak } from './echt/aantafel';
 import { voetspoor } from './echt/figspul2';
 import { bedieningspaneel } from './echt/eenentwintigste';
 import { Telefoon, MuntStapel } from './echt/vast';
-import { stilstaan } from './echt/werkvloer';
 import type { JSX } from 'react';
+import { Film } from './film';
 import { Bust, Figure } from './bust';
 import { Arrow, CurveArrow, Dots } from './kitMeer';
 import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
@@ -43,12 +43,6 @@ function Handset({ x, y, k = 1, rotate = 0, color = PAL.white }: { x: number; y:
 }
 
 export default {
-  // "stilstaan": to stand still — the belt with two boxes on it, no motion lines, and above it a
-  // big round pause sign (two bars): the line has stopped. On the intro card the boxes ride in and
-  // come to a stop, then the pause sign shows.
-  // Once and slowly (the line stops: it happens once).
-  'w.stilstaan': stilstaan,
-
   // "het lampje": the (warning) light — a red signal light on its dark foot, lit: light rays
   // come off its dome. On the intro card the light goes on (one fade of its glow and rays).
   // Once and slowly (a light goes on: it happens once).
@@ -114,16 +108,30 @@ export default {
 
   // "ademhalen": to breathe — Bram with his eyes calmly closed; a long, slow breath goes out
   // in a soft curve. On the intro card the breath flows slowly out from his mouth.
-  'w.ademhalen': () => (
-    <g>
-      <Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />
-      <Move kind="slow" dx={-16}>
+  'w.ademhalen': () => {
+    const lucht = (
+      <g>
         <path d="M72 70Q84 62 92 70T110 68" fill="none" stroke={PAL.ice} strokeWidth="5" strokeLinecap="round" />
         <path d="M74 80Q86 74 94 82T108 82" fill="none" stroke={PAL.sky} strokeWidth="4" strokeLinecap="round" opacity=".7" />
         <path d="M72 58Q82 52 90 58" fill="none" stroke={PAL.ice} strokeWidth="3.4" strokeLinecap="round" opacity=".8" />
-      </Move>
-    </g>
-  ),
+      </g>
+    );
+    /* Two breaths: the air goes in to his nose while his chest rises, and out again while it sinks */
+    return (
+      <Film ms={4400} draw={(t) => {
+        if (t >= 1) return <g><Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />{lucht}</g>;
+        const in_ = (1 - Math.cos(t * 4 * Math.PI)) / 2;
+        return (
+          <g>
+            <g transform={`translate(44 122) scale(${(1 + in_ * 0.025).toFixed(4)} ${(1 + in_ * 0.035).toFixed(4)}) translate(-44 -122)`}>
+              <Bust who="bram" x={44} y={122} scale={0.72} emotion="rest" />
+            </g>
+            <g transform={`translate(${(12 - in_ * 22).toFixed(1)} 0)`} opacity={(0.35 + 0.65 * Math.sin(Math.min(1, in_ * 1.4) * Math.PI) ** 0.5).toFixed(2)}>{lucht}</g>
+          </g>
+        );
+      }} />
+    );
+  },
 
   // "het gesprek": the talk — two people sit at a table and talk it over (not "praten", two people
   // talking on their feet, nor the job interview).

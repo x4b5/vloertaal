@@ -1,3 +1,5 @@
+import { Film } from '../film';
+import { r1 } from '../kit';
 import { blok, teken, tint, type Teken } from './teken';
 
 /** More things of the ninth group (26 December 2026): fasteners, paint, roots, laundry, sugar. */
@@ -22,20 +24,6 @@ export const houtschroef = teken('houtschroef', (p) => {
     p.e(240, 78, 102, 30, '#8d99a1').e(240, 74, 100, 28, p.rad(206, 62, 130, 44, [0, '#ffffff'], [0.6, '#ccd6db'], [1, '#93a1a9']));
     p.p('M188 68L204 62L240 70L276 62L292 68L258 75L292 82L276 88L240 80L204 88L188 82L222 75Z', '#2c363d').l('M204 88L240 80L276 88', '#ffffff', 2, { o: 0.7 });
   });
-});
-
-/** A nail half driven into a block of wood. */
-export const spijkerInHout = teken('spijkerinhout', (p) => {
-  p.grond(246, 418, 200, 20, 0.45);
-  p.p('M50 312L136 254H434L352 312Z', p.lin(60, 312, 420, 254, [0, '#dcae72'], [1, '#bd8647'])).p('M50 312H352V414H50Z', p.lin(0, 312, 0, 414, [0, '#c99458'], [1, '#8f5a2a'])).p('M352 312L434 254V354L352 414Z', p.lin(352, 0, 434, 0, [0, '#8a5729'], [1, '#6b411d']));
-  p.l('M88 298H360M130 280C200 274 280 286 386 278M150 264H410', '#a87238', 2, { o: 0.6 }).l('M56 334C140 324 210 346 348 334M56 362C120 356 170 372 230 364C280 358 310 368 348 362M56 390C160 382 240 398 348 390', '#7d4e24', 2.4, { o: 0.45 });
-  for (const r of [10, 20, 30]) p.l(`M${392 - r} ${338 + r * 0.7}C${392 - r} ${338 - r} ${392 + r} ${318 - r} ${392 + r} ${326 - r * 0.7}`, '#4f2f13', 2, { o: 0.5 });
-  // Small splits round the hole
-  p.l('M214 286L188 292M236 284L268 278M228 289L232 298', '#5a3819', 2.4, { o: 0.7 }).e(226, 285, 13, 5, '#3d2410');
-  p.p('M218 78H234V285Q226 289 218 285Z', p.lin(218, 0, 234, 0, ...STAAL));
-  for (const y of [94, 102, 110]) p.l(`M219 ${y}H233`, '#4b565e', 1.8, { o: 0.6 });
-  p.e(226, 78, 31, 10, '#59656d').e(226, 73, 31, 10, p.rad(214, 69, 40, 16, [0, '#ffffff'], [0.7, '#b9c5cb'], [1, '#8d99a1']));
-  p.l('M214 72L236 76M212 77L230 71M222 68L240 73', '#7d8a93', 1.4, { o: 0.6 });
 });
 
 /** A big washer, a bolt with its nut behind it. */
@@ -97,18 +85,27 @@ export const olievat = teken('olievat', (p) => {
 });
 
 /** Sugar: a bowl with a spoon in it, two lumps beside it. */
-export const suikerpot = teken('suikerpot', (p) => {
+const suikerkom = teken('suikerpot', (p) => {
   p.grond(236, 412, 210, 24, 0.42);
   p.p('M92 218C92 330 130 404 206 404C282 404 320 330 320 218Z', p.lin(92, 0, 320, 0, [0, '#a9bfcc'], [0.22, '#ffffff'], [0.6, '#e6eef2'], [1, '#93aab8'])).l('M100 262C150 280 262 280 312 262', '#3f8fd0', 7).l('M103 278C152 296 260 296 309 278', '#3f8fd0', 2.600);
   p.e(206, 218, 114, 34, '#c5d3db').e(206, 217, 105, 29, '#7f97a6');
   p.p('M103 222C120 186 160 164 206 164C250 164 292 188 309 222C290 252 122 252 103 222Z', p.lin(120, 164, 300, 246, [0, '#ffffff'], [0.6, '#f1f5f7'], [1, '#c5d3db']));
   for (let i = 0; i < 70; i++) { const a = i * 2.4; const d = Math.sqrt(i / 70); p.e(206 + 88 * d * Math.cos(a), 210 + 30 * d * Math.sin(a) - 12 * (1 - d), 1.9, 1.6, i % 2 ? '#ffffff' : '#a9bcc7'); }
-  // The spoon stands in the sugar
-  p.p('M246 200L342 58C350 46 366 54 360 68L262 208Z', p.lin(290, 120, 312, 134, [0, '#8d99a1'], [0.4, '#ffffff'], [1, '#6d7a83'])).p('M234 214C240 198 252 190 262 194C272 200 268 214 254 222Z', '#dfe6e9');
   const klont = (t: string) => p.g(t, () => { p.p('M0 0L30 12V50L0 36Z', '#dfe7eb').p('M30 12L64 0V36L30 50Z', '#bccad3').p('M0 0L34 -12L64 0L30 12Z', '#ffffff', { stroke: '#c5d3db', sw: 1.6 }); for (let i = 0; i < 26; i++) p.e(4 + ((i * 17) % 56), -4 + ((i * 11) % 14), 1.2, 1, '#c5d3db'); for (let i = 0; i < 16; i++) p.e(3 + ((i * 7) % 24), 12 + ((i * 13) % 26), 1.3, 1.2, '#ffffff'); });
   klont('translate(334 356)'); klont('translate(386 376) scale(.94)');
   for (const [x, y] of [[318, 412], [330, 420], [352, 424], [372, 420], [306, 418]] as const) p.e(x, y, 2.6, 2.2, '#ffffff', { stroke: '#a9bcc7', sw: 0.8 });
 });
+const suikerlepel = teken('suikerlepel', (p) => {
+  // The spoon stands in the sugar
+  p.p('M246 200L342 58C350 46 366 54 360 68L262 208Z', p.lin(290, 120, 312, 134, [0, '#8d99a1'], [0.4, '#ffffff'], [1, '#6d7a83'])).p('M234 214C240 198 252 190 262 194C272 200 268 214 254 222Z', '#dfe6e9');
+});
+/** The spoon digs into the sugar. */
+export const suikerpot = () => (
+  <>
+    {suikerkom()}
+    <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-5 + 5 * Math.cos(t * Math.PI * 4))} ${r1(1.500 * Math.sin(t * Math.PI * 4))}) rotate(${r1(7 * Math.sin(t * Math.PI * 4))} 62 53)`}>{suikerlepel()}</g>} />
+  </>
+);
 
 /** A piece of clothing hanging over the edge of the basket. */
 const stof = (p: Teken, d: string, k: string, vouwen: string): void => {

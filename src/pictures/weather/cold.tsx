@@ -4,9 +4,11 @@ import { Thermometer } from '../echt/thermometer';
 import { ijsplek, zoutKorrels, zoutSchep } from '../echt/werktuig';
 import { adem } from '../echt/bijplekken';
 import type { JSX } from 'react';
-import { Motion, PAL, Move } from '../kit';
+import { Motion, PAL, r1 } from '../kit';
 import { Bust, Figure } from '../bust';
 import { gladheid } from '../echt/weg';
+import { Film } from '../film';
+import { Valt } from '../film';
 
 /** A light tint of ice for snow and frost: white would vanish on the white card. */
 const SNOW = '#e3f5ff';
@@ -17,7 +19,7 @@ export default {
   // emoji 🥶: someone shivering.)
   'w.kou': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <Bust who="jada" x={60} y={128} scale={0.82} emotion="worried" arms="crossed" bold />
+      <Film ms={3200} draw={(t) => <g transform={`translate(${r1(0.8 * Math.sin(t * 100 * Math.PI / 4) * (1 - t))} 0)`}><Bust who="jada" x={60} y={128} scale={0.82} emotion="worried" arms="crossed" bold /></g>} />
       {/* The shiver lines */}
       <Motion x={60} y={74} dir={180} spread={40} n={3} len={9} gap={40} color={PAL.sky} width={4} />
       <Motion x={60} y={74} dir={-12} spread={16} n={2} len={9} gap={40} color={PAL.sky} width={4} />
@@ -61,7 +63,7 @@ export default {
   'w.sneeuw': () => (
     <g>
       {sneeuwlucht()}
-      <Move kind="rise" dy={-12}>{sneeuwvlokken()}</Move>
+      <Valt h={83} n={1} ms={4400} vak={[6, 6, 108, 101]}>{sneeuwvlokken()}</Valt>
     </g>
   ),
   'w.gladheid': gladheid,
@@ -72,10 +74,26 @@ export default {
   'w.strooien': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       {ijsplek()}
-      <Move kind="rise" dy={-12}><g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g></Move>
-      <Figure who="amina" x={89} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[8, -56], [19, -55]]} far={[[-14, -58], [-12, -45]]}>
-        <g transform="translate(54.500 -68) scale(-.36 .36)">{zoutSchep()}</g>
+      <clipPath id="strooi-val"><path d="M0 62H62V112H0Z" /></clipPath>
+      {/* The grains keep falling while she shakes the scoop */}
+      <g clipPath="url(#strooi-val)">
+        <Film ms={3600} draw={(t) => (
+          <>
+            {[0, 1].map((k) => {
+              const q = t >= 1 ? 0 : ((t * 5) % 1) - k;
+              return (t < 1 || k === 0) && <g key={k} transform={`translate(${r1(-6 * q)} ${r1(42 * q)})`}><g transform="translate(23 30.500) scale(1 .955) scale(.72)">{zoutKorrels()}</g></g>;
+            })}
+          </>
+        )} />
+      </g>
+      <Film ms={3600} draw={(t) => {
+        const s = t < 1 ? Math.sin(t * Math.PI * 12) : 0;
+        return (
+      <Figure who="amina" x={89} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[8, -56], [r1(19 + 1.6 * s), r1(-55 - 0.8 * s)]]} far={[[-14, -58], [-12, -45]]}>
+        <g transform={`translate(${r1(1.6 * s)} ${r1(-0.8 * s)}) rotate(${r1(-5 * s)} 19 -55) translate(54.500 -68) scale(-.36 .36)`}>{zoutSchep()}</g>
       </Figure>
+        );
+      }} />
     </g>
   ),
 

@@ -1,4 +1,3 @@
-import { Move } from '../kit';
 import { bout, kast, staal, verf } from './apparaten';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint } from './teken';
@@ -34,15 +33,9 @@ export const tapBlok = teken('draadtap-blok', (p) => {
   p.l('M92 340H322M92 362H322M92 386H322', '#ffffff', 2, { o: 0.25 });
   p.e(220, 294, 42, 15, '#59656d').e(220, 295, 34, 11, '#0f1518');
 });
-export const tapStaal = teken('draadtap-staal', (p) => {
+export const tapStift = teken('draadtap-stift', (p) => {
   p.v('M198 150H242V288C240 298 200 298 198 288Z', staal(p, 198, 0, 242, 0, '#a4b0b8'), () => {
-    p.p('M210 190C206 220 206 260 210 300H222C216 260 216 220 222 190Z', '#20272c', { o: 0.75 });
     for (let y = 196; y < 300; y += 9) p.l(`M196 ${y + 4}L244 ${y - 5}`, '#4b565e', 3.4).l(`M196 ${y + 8}L244 ${y - 1}`, '#f2f5f6', 2, { o: 0.8 });
-  });
-  p.g('rotate(-14 220 140)', () => {
-    for (const [a, b] of [[24, 180], [260, 416]] as const) p.p(`M${a} 128H${b}V152H${a}C${a - 6} 146 ${a - 6} 134 ${a} 128Z`, staal(p, 0, 128, 0, 152, '#7d8991'));
-    for (const x of [24, 340]) p.p(blok(x, 125, 76, 30, 8), staal(p, 0, 125, 0, 155, '#4b565e')).l(`M${x + 12} 128L${x + 26} 152M${x + 26} 128L${x + 40} 152M${x + 40} 128L${x + 54} 152M${x + 54} 128L${x + 66} 150M${x + 26} 128L${x + 12} 152M${x + 40} 128L${x + 26} 152M${x + 54} 128L${x + 40} 152M${x + 66} 130L${x + 54} 152`, '#14191c', 2, { o: 0.7 });
-    p.p('M172 122C184 104 256 104 268 122V158C256 176 184 176 172 158Z', p.lin(172, 104, 268, 176, [0, '#ffffff'], [0.35, '#b9c3ca'], [1, '#59656d'])).p('M206 128H234V152H206Z', '#20272c').p('M210 131H231V149H210Z', staal(p, 210, 131, 231, 149));
   });
 });
 
@@ -59,13 +52,13 @@ export const huisOpen = teken('demonteren-huis', (p) => {
   p.e(176, 344, 44, 44, '#23412d', { o: 0.5 }).e(172, 340, 42, 42, staal(p, 130, 298, 214, 382, '#8d99a1')).e(172, 340, 27, 27, '#39434b').e(172, 340, 18, 18, staal(p, 154, 322, 190, 358));
   for (let i = 0; i < 6; i++) bout(p, 172 + 34 * Math.cos(i * 1.047), 340 + 34 * Math.sin(i * 1.047), 4);
   for (const x of [70, 288]) for (const y of [296, 392]) bout(p, x, y, 6);
-  // Loose bolts on the floor
-  for (const [x, y, r] of [[26, 420, -12], [398, 404, 24], [438, 424, -32]] as const) p.g(`translate(${x} ${y}) rotate(${r})`, () => {
-    p.p('M-6 -7H34V7H-6Z', staal(p, 0, -7, 0, 7)).l('M8 -6L12 6M16 -6L20 6M24 -6L28 6', '#59656d', 2.4).p('M-20 -13H-4V13H-20Z', staal(p, 0, -13, 0, 13, '#7d8991')).l('M-20 -4H-4M-20 5H-4', '#4b565e', 1.8);
-  });
+});
+/** A bolt along x, the middle under its head at (0, 0). */
+export const losseBout = teken('losse-bout', (p) => {
+  p.p('M-6 -7H34V7H-6Z', staal(p, 0, -7, 0, 7)).l('M8 -6L12 6M16 -6L20 6M24 -6L28 6', '#59656d', 2.4).p('M-20 -13H-4V13H-20Z', staal(p, 0, -13, 0, 13, '#7d8991')).l('M-20 -4H-4M-20 5H-4', '#4b565e', 1.8);
 });
 export const huisDeksel = teken('demonteren-deksel', (p) => {
-  p.g('rotate(-14 296 120)', () => {
+  p.g('translate(0 0)', () => {
     p.p('M168 122L238 74H482L412 122Z', p.lin(168, 122, 482, 74, [0, '#6f9f7f'], [0.5, '#a5d0b3'], [1, '#6f9f7f'])).p('M168 122H412V142H168Z', verf(p, 0, 120, 0, 144, '#5d9470')).p('M412 122L482 74V94L412 142Z', '#33573f').p('M232 112L266 88H420L386 112Z', '#5d9470').p('M240 109L270 90H410L380 109Z', '#86b996');
     for (const [x, y] of [[190, 115], [250, 80], [456, 80], [398, 115]]) p.e(x, y, 7, 3.6, '#1c3324');
   });
@@ -156,32 +149,26 @@ export const smeltovenLijf = teken('smeltoven', (p) => {
 });
 
 /* The lever clamp for wires: a clear housing with two orange levers. */
-const lasklemHuis = teken('lasklem', (p) => {
+export const lasklemHuis = teken('lasklem', (p) => {
   p.grond(286, 300, 220, 34, 0.5);
   // Clear housing: back edges, the copper bar inside, then the faces
   p.p('M106 172L186 100H458L378 172Z', p.lin(106, 172, 458, 100, [0, '#eef6fa'], [1, '#c2d3dc'])).p('M378 172L458 100V228L378 300Z', p.lin(378, 0, 458, 0, [0, '#9fb3bf'], [1, '#c9d8e0'])).p(blok(106, 172, 272, 128, 6), p.lin(106, 172, 330, 300, [0, '#f7fbfd'], [0.5, '#d3e0e7'], [1, '#a9bcc7']));
   p.p('M126 226H360V242H126Z', p.lin(0, 226, 0, 242, [0, '#f0b27a'], [1, '#a5562c']), { o: 0.75 });
   p.l('M242 176V296', '#8fa4b0', 4, { o: 0.7 }).l('M112 178H372', '#ffffff', 4, { o: 0.9 });
-  for (const [x, c, d] of [[176, '#2f74ae', 'M170 262C150 300 110 350 52 424'], [308, '#7a4a26', 'M302 262C284 306 250 356 184 432']] as const) {
-    // The stripped end of the wire in its port, seen through the housing
-    p.l(`M${x} 256L${x + 26} 224`, '#a5562c', 15, { cap: 'butt' }).l(`M${x - 2} 254L${x + 24} 222`, '#ffd0a6', 5, { cap: 'butt' });
-    p.e(x, 258, 26, 25, '#59656d').e(x, 258, 21, 20, '#14191c');
-    p.l(d, tint(c, -0.55), 33).l(d, c, 27).l(d, tint(c, 0.55), 7, { t: 'translate(-7 -4)', o: 0.85 });
-  }
+  for (const x of [176, 308]) p.e(x, 258, 26, 25, '#59656d').e(x, 258, 21, 20, '#14191c');
 });
+/** The two wires with their stripped ends, seen through the housing. */
+export const lasklemDraad = ([[176, '#2f74ae', 'M170 262C150 300 110 350 52 424'], [308, '#7a4a26', 'M302 262C284 306 250 356 184 432']] as const).map(([x, c, d]) => teken(`lasklem-draad-${x}`, (p) => {
+  p.l(`M${x} 256L${x + 26} 224`, '#a5562c', 15, { cap: 'butt' }).l(`M${x - 2} 254L${x + 24} 222`, '#ffd0a6', 5, { cap: 'butt' });
+  p.l(d, tint(c, -0.55), 33).l(d, c, 27).l(d, tint(c, 0.55), 7, { t: 'translate(-7 -4)', o: 0.85 });
+}));
 /** A lever, folded down over the top at x. */
 const lasklemHendel = (x: number) => teken(`lasklem-${x}`, (p) => {
   p.op(plane([x - 54, 166], [x + 44, 166], [x + 116, 100], [x + 18, 100]), () => p.p('M0 0H1V1H0Z', '#8a3507', { o: 0.6 }));
   p.p(`M${x - 54} 160H${x + 44}V178H${x - 54}Z`, verf(p, 0, 156, 0, 182, '#e8711b')).p(`M${x + 44} 160L${x + 112} 96V112L${x + 44} 178Z`, '#9a4208').p(`M${x - 54} 160L${x + 16} 96H${x + 112}L${x + 44} 160Z`, p.lin(x - 54, 160, x + 112, 96, [0, '#f7a05a'], [0.5, '#f0822c'], [1, '#d5651d']));
   for (let k = 0; k < 4; k++) p.l(`M${x - 34 + k * 9} ${152 - k * 8.4}H${x + 42 + k * 9}`, '#b34a0c', 3.4, { o: 0.75 }).l(`M${x - 34 + k * 9} ${149 - k * 8.4}H${x + 42 + k * 9}`, '#ffd0a6', 2, { o: 0.8 });
 });
-const hendels = [176, 308].map((x) => [x, lasklemHendel(x)] as const);
-export const lasklem = () => (
-  <g>
-    {lasklemHuis()}
-    {hendels.map(([x, hendel]) => <Move key={x} kind="turn" turn={60} at={[(x + 64) / 4, 25]}>{hendel()}</Move>)}
-  </g>
-);
+export const hendels = [176, 308].map((x) => [x, lasklemHendel(x)] as const);
 
 /* The attic: rafters, boards, roof window, floor. */
 export const zolder = teken('zolder', (p) => {

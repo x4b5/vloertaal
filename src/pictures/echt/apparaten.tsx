@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, Move, PAL, SKIN, r1 } from '../kit';
 import { tandwiel } from './dagelijks';
 import { blok, plane, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
 
 /** Machines and appliances with their real build, whole pictures with their movement (review of 25 December 2026). In a box of 480. */
 
@@ -50,7 +51,7 @@ export const accu = teken('accu', (p) => {
 });
 
 /* The tyre changer: cabinet with pedals, turning table with the wheel on it, column with the arm. */
-const wisselOnder = teken('bandenwisselaar-onder', (p) => {
+export const wisselOnder = teken('bandenwisselaar-onder', (p) => {
   p.grond(238, 426, 196, 20, 0.45);
   // Column at the back
   kast(p, 352, 62, 40, 260, 26, 16, '#c8332e', 5);
@@ -63,42 +64,40 @@ const wisselOnder = teken('bandenwisselaar-onder', (p) => {
   // The turning table with its clamps
   p.p('M176 284H224V310H176Z', staal(p, 176, 0, 224, 0, '#7d8a93')).p('M104 262V276C120 304 280 304 296 276V262Z', staal(p, 104, 0, 296, 0, '#8d99a1')).e(200, 262, 96, 26, '#6b7780');
 });
-const wisselWiel = teken('bandenwisselaar-wiel', (p) => {
+const wielVast = teken('bandenwisselaar-wiel', (p) => {
   p.p('M56 196C52 212 52 236 58 250C78 292 322 292 342 250C348 236 348 212 344 196Z', p.lin(52, 0, 348, 0, [0, '#1a1f23'], [0.25, '#4a545b'], [0.5, '#2a3136'], [1, '#0d1012']));
-  // Tread blocks on the side of the tyre
-  for (let i = 0; i <= 21; i++) {
-    const a = Math.PI * (0.07 + 0.84 * (i / 21));
-    const [x, y] = [200 - 146 * Math.cos(a), 208 + 42 * Math.sin(a)];
-    p.l(`M${Math.round(x)} ${Math.round(y)}L${Math.round(x + 4)} ${Math.round(y + 30)}`, '#0b0e10', 4.5, { cap: 'butt', o: 0.85 });
-  }
   p.l('M56 230C80 272 320 272 344 230', '#0b0e10', 3.4);
   p.e(200, 196, 146, 46, p.lin(70, 160, 330, 236, [0, '#5b666e'], [0.35, '#333c42'], [1, '#14191c'])).e(200, 195, 122, 37, 'none', { stroke: '#6d7981', sw: 2, o: 0.7 }).e(200, 196, 98, 29, '#0d1012');
   // Rim: outer lip, the well, five spokes
   p.e(200, 194, 92, 27, staal(p, 110, 170, 290, 220, '#b9c3ca')).e(200, 197, 80, 22.5, '#4b565e');
-  for (let i = 0; i < 5; i++) {
-    const a = (i * 2 * Math.PI) / 5 + 0.35;
-    p.p(`M${200 + 14 * Math.cos(a - 0.6)} ${199 + 4 * Math.sin(a - 0.6)}L${200 + 78 * Math.cos(a - 0.2)} ${196 + 22 * Math.sin(a - 0.2)}L${200 + 78 * Math.cos(a + 0.2)} ${196 + 22 * Math.sin(a + 0.2)}L${200 + 14 * Math.cos(a + 0.6)} ${199 + 4 * Math.sin(a + 0.6)}Z`.replace(/\d+\.\d+/g, (n) => (+n).toFixed(1)), staal(p, 130, 176, 270, 220, '#c8d0d6'));
-  }
+});
+const wielNaaf = teken('bandenwisselaar-naaf', (p) => {
   p.e(200, 199, 24, 7.5, staal(p, 176, 192, 224, 206, '#c8d0d6')).e(200, 200, 10, 3.4, '#1b2125');
 });
-const wisselArm = teken('bandenwisselaar-arm', (p) => {
+/** The five spokes and the tread blocks at `g` degrees: a wheel lying flat on the turning table, seen from the side. */
+export const wisselWiel = (g: number) => {
+  const q = (a: number, r: number, y: number): string => `${r1(50 + (r * Math.cos(a)) / 4)} ${r1(y + (r * Math.sin(a) * 0.285) / 4)}`;
+  const h = (g * Math.PI) / 180;
+  const stap = Math.PI / 25;
+  return (
+    <g>
+      {wielVast()}
+      {Array.from({ length: 25 }, (_, i) => { const a = 0.06 + (((-h % stap) + stap) % stap) + i * stap; return a < 3.08 && <path key={i} d={`M${q(a, 146, 52)}l${r1(-Math.cos(a) * 0.6)} 7.4`} stroke="#0b0e10" strokeWidth="1.1" opacity=".85" />; })}
+      {[0, 1, 2, 3, 4].map((i) => { const a = (i * 2 * Math.PI) / 5 - h; return <path key={i} d={`M${q(a - 0.6, 14, 49.7)}L${q(a - 0.2, 78, 49)}L${q(a + 0.2, 78, 49)}L${q(a + 0.6, 14, 49.7)}Z`} fill="#c8d0d6" stroke="#8b98a1" strokeWidth=".5" />; })}
+      {wielNaaf()}
+    </g>
+  );
+};
+export const wisselArm = teken('bandenwisselaar-arm', (p) => {
   p.e(268, 34, 10, 4, '#59656d').p('M258 34C262 38 274 38 278 34V172H258Z', staal(p, 258, 0, 278, 0)).l('M264 38V168', '#ffffff', 2, { o: 0.8 });
   p.p('M236 64L254 52H352V64Z', '#e88a84').p('M236 64H352V96H236Z', verf(p, 236, 60, 240, 100, '#c8332e')).p('M246 56H290V104H246Z', verf(p, 246, 56, 290, 104, '#39434b')).l('M290 80H312', '#14191c', 9).e(316, 80, 9, 9, '#14191c').e(314, 77, 4, 3, '#7d8a93');
 });
-const wisselKop = teken('bandenwisselaar-kop', (p) => {
+export const wisselKop = teken('bandenwisselaar-kop', (p) => {
   p.p('M250 140H286V166H250Z', verf(p, 250, 140, 286, 166, '#4b565e')).p('M240 164H288C300 164 306 172 304 182L298 206C286 214 262 212 256 204L250 186L236 178Z', verf(p, 240, 160, 300, 212, '#2b343a')).l('M246 169H288', '#8a969e', 4, { o: 0.8 });
 });
-export const bandenwisselaar = () => (
-  <g>
-    {wisselOnder()}
-    {wisselWiel()}
-    <Move kind="from" dy={-22}>{wisselKop()}</Move>
-    {wisselArm()}
-  </g>
-);
 
 /* The baler: cardboard under the press plate, the finished bale behind the door. */
-const persAchter = teken('balenpers-achter', (p) => {
+export const persAchter = teken('balenpers-achter', (p) => {
   p.grond(232, 434, 190, 20, 0.45);
   // Cylinder with its hoses and the pump
   p.p('M250 84H330V104H250Z', verf(p, 250, 84, 330, 104, '#4b565e')).p('M214 18H252V100H214Z', staal(p, 214, 0, 252, 0, '#8d99a1')).p('M208 12H258V26H208Z', staal(p, 208, 0, 258, 0, '#69747b')).l('M252 30C290 30 288 56 288 88', '#14191c', 7).p(blok(284, 58, 56, 34, 8), verf(p, 284, 58, 340, 92, '#4b565e')).l('M296 62V88M306 62V88M316 62V88', '#20272c', 3);
@@ -108,15 +107,15 @@ const persAchter = teken('balenpers-achter', (p) => {
   });
   p.p(blok(112, 156, 196, 124, 3), p.lin(0, 156, 0, 280, [0, '#0d1418'], [1, '#27323a']));
 });
-const persKarton = teken('balenpers-karton', (p) => {
+export const persKarton = teken('balenpers-karton', (p) => {
   const c = '#c99a63';
   p.p('M112 280V250L150 244L196 252L240 243L308 250V280Z', verf(p, 0, 244, 0, 282, c)).p('M124 252L160 230L206 240L198 254L150 250Z', tint(c, 0.25)).p('M206 240L262 226L296 246L240 252Z', tint(c, 0.1));
   p.l('M112 262H308M112 271H308', '#8a5f31', 2.4, { o: 0.7 }).l('M160 230L150 250M262 226L250 248', '#8a5f31', 2);
 });
-const persPlaat = teken('balenpers-plaat', (p) => {
+export const persPlaat = teken('balenpers-plaat', (p) => {
   p.p('M112 60H308V218H112Z', p.lin(112, 0, 308, 0, [0, '#59656d'], [0.3, '#a9b4bb'], [1, '#59656d'])).p('M190 60H230V212H190Z', staal(p, 190, 0, 230, 0)).p('M108 210H312V232H108Z', verf(p, 0, 208, 0, 234, '#69747b')).l('M112 213H308', '#dfe5e8', 3);
 });
-const persVoor = teken('balenpers-voor', (p) => {
+export const persVoor = teken('balenpers-voor', (p) => {
   p.l('M112 280V156H308', '#0f3252', 5, { o: 0.7 }).l('M112 281H308V158', '#8dbfe6', 4, { o: 0.8 });
   // Safety strip and the bar of the sliding gate
   p.v(blok(104, 136, 212, 16, 2), '#efb82e', () => { for (let x = 90; x < 330; x += 28) p.p(`M${x} 152L${x + 16} 136H${x + 30}L${x + 14} 152Z`, '#20272c'); });
@@ -126,17 +125,6 @@ const persVoor = teken('balenpers-voor', (p) => {
   for (const y of [314, 392]) p.p(blok(98, y - 11, 22, 22, 3), staal(p, 98, y - 11, 98, y + 11, '#7d8a93'));
   p.e(264, 355, 27, 27, '#0f2b45', { o: 0.5 }).e(262, 352, 25, 25, 'none', { stroke: '#20272c', sw: 8 }).l('M262 328V376M238 352H286', '#20272c', 6).e(262, 352, 7, 7, '#a9b4bb').l('M244 336C250 329 258 327 264 328', '#8a969e', 3);
 });
-export const balenpers = () => (
-  <g>
-    <defs><clipPath id="echt-balenpers-mond"><path d="M28 39H77V70H28Z" /></clipPath></defs>
-    {persAchter()}
-    <g clipPath="url(#echt-balenpers-mond)">
-      {persKarton()}
-      <Move kind="from" dy={-20}>{persPlaat()}</Move>
-    </g>
-    {persVoor()}
-  </g>
-);
 
 /* The pipe rail trolley of a greenhouse: it drives on the heating pipes, with a scissor lift. */
 function railbuis(p: Teken, x0: number, x1: number, y: number, r: number): void {
@@ -274,7 +262,7 @@ export const mengvat = (draait = true) => {
       <defs><clipPath id="echt-mengvat-verf"><path d="M26.5 46C27.5 38.5 42.5 36.8 60 36.8S92.5 38.5 93.5 46C92.5 52.5 77.5 54.3 60 54.3S27.5 52.5 26.5 46Z" /></clipPath></defs>
       {vatOnder()}
       <g clipPath="url(#echt-mengvat-verf)">
-        <g transform="translate(60 45.6) scale(1.15 0.3)">{draait ? <Move kind="turn" turn={-120} at={[0, 0]}>{verfje}</Move> : verfje}</g>
+        <g transform="translate(60 45.6) scale(1.15 0.3)">{draait ? <Film ms={4200} draw={(t) => <g transform={`rotate(${r1(540 * t - 540)})`}>{verfje}</g>} /> : verfje}</g>
       </g>
       {vatRoerder()}
     </g>
@@ -283,20 +271,20 @@ export const mengvat = (draait = true) => {
 
 /* The mortar mixer: a two-handed tool with a spiral paddle, in a builder's bucket. */
 const MORTEL = '#9a958a';
-const kuip = teken('mixer-kuip', (p) => {
+export const kuip = teken('mixer-kuip', (p) => {
   p.grond(240, 432, 164, 18, 0.45);
   p.e(240, 274, 142, 36, '#0f1315').e(240, 282, 128, 30, p.lin(112, 0, 368, 0, [0, '#6f6a60'], [0.4, '#b5b0a4'], [1, '#6a655b']));
   p.l('M150 280C180 262 300 262 334 282M172 292C200 276 280 278 308 294', '#d2cdc1', 5, { o: 0.65 }).l('M160 290C190 304 290 304 322 288', '#6a655b', 5, { o: 0.6 });
 });
-const spindel = teken('mixer-spindel', (p) => {
-  p.p('M233 116H247V330H233Z', staal(p, 233, 0, 247, 0));
-  for (const [y, k] of [[196, 0], [236, 0], [276, 0]] as const) {
-    p.l(`M186 ${y}C200 ${y - 16} 280 ${y - 18} 296 ${y - 4}`, '#4e5960', 11, { o: 1 - k });
+/** The shaft with its spiral; the coils lie 40 apart, so a turn is a shift of 40 (./../vak). */
+export const spindelas = teken('mixer-as', (p) => p.p('M233 116H247V330H233Z', staal(p, 233, 0, 247, 0)).p('M224 92H256L252 124H228Z', staal(p, 224, 0, 256, 0, '#69747b')));
+export const spiraal = teken('mixer-spiraal', (p) => {
+  for (const y of [156, 196, 236, 276, 316]) {
+    p.l(`M186 ${y}C200 ${y - 16} 280 ${y - 18} 296 ${y - 4}`, '#4e5960', 11);
     p.l(`M296 ${y - 4}C300 ${y + 16} 190 ${y + 22} 184 ${y + 40}`, '#59656d', 15, { cap: 'butt' }).l(`M296 ${y - 6}C300 ${y + 13} 190 ${y + 19} 184 ${y + 37}`, '#c3ccd1', 9, { cap: 'butt' }).l(`M290 ${y + 2}C270 ${y + 12} 220 ${y + 18} 196 ${y + 26}`, '#ffffff', 2.6, { o: 0.8 });
   }
-  p.p('M224 92H256L252 124H228Z', staal(p, 224, 0, 256, 0, '#69747b'));
 });
-const mixerHuis = teken('mixer-huis', (p) => {
+export const mixerHuis = teken('mixer-huis', (p) => {
   // The frame with its two grips, then the motor in the middle
   for (const s of [1, -1]) p.g(s > 0 ? undefined : 'translate(480 0) scale(-1 1)', () => {
     p.l('M262 74C300 78 330 72 352 46', '#14191c', 22).l('M262 72C300 76 330 70 352 44', '#4b565e', 14).l('M352 52L372 10', '#0d1012', 28).l('M351 48L370 10', '#39434b', 19).l('M346 42L361 12', '#8a969e', 3.4, { o: 0.7 });
@@ -306,27 +294,11 @@ const mixerHuis = teken('mixer-huis', (p) => {
   for (let y = 28; y < 50; y += 8) p.l(`M214 ${y}H266`, '#0a3539', 3.4);
   p.p(blok(218, 58, 44, 18, 2), '#ffffff', { o: 0.92 }).l('M225 67H254', '#26919a', 6);
 });
-const kuipVoor = teken('mixer-kuipvoor', (p) => {
+export const kuipVoor = teken('mixer-kuipvoor', (p) => {
   p.p('M112 284C128 316 352 316 368 284L366 296H114Z', MORTEL).l('M130 298C180 312 300 312 350 298', '#c6c1b5', 4, { o: 0.7 });
   p.p('M98 274C108 324 372 324 382 274L352 416C346 436 134 436 128 416Z', p.lin(98, 0, 382, 0, [0, '#20272c'], [0.16, '#6a767e'], [0.34, '#39434b'], [0.75, '#171d21'], [1, '#2b343a'])).l('M99 276C112 324 368 324 381 276', '#7d8a93', 5).l('M106 304C124 346 356 346 374 304', '#0d1113', 5, { o: 0.8 });
   p.p('M112 300C100 298 92 306 96 318H114ZM368 300C380 298 388 306 384 318H366Z', '#20272c').l('M104 312C112 372 170 398 240 398C310 398 368 372 376 312', '#8a969e', 5).p('M196 392H284V404H196Z', verf(p, 0, 392, 0, 404, '#59656d'));
 });
-const roerPijl = teken('mixer-pijl', (p) => {
-  p.l('M168 286C196 304 276 306 312 290', '#ffffff', 12, { o: 0.9 }).l('M168 286C196 304 276 306 306 293', '#e8711b', 8).p('M298 278L330 280L308 304Z', '#e8711b', { stroke: '#ffffff', sw: 3 });
-});
-export const mixer = () => (
-  <g transform="translate(6 10.5) scale(.9)">
-    {kuip()}
-    <Move kind="from" dy={-26}>
-      <defs><clipPath id="echt-mixer-diep"><path d="M0 -40H120V73C90 77 30 77 0 73Z" /></clipPath></defs>
-      <g clipPath="url(#echt-mixer-diep)">{spindel()}</g>
-      {mixerHuis()}
-    </Move>
-    {kuipVoor()}
-    <Move kind="show">{roerPijl()}</Move>
-  </g>
-);
-
 /* The pressure washer: machine on wheels, hose, lance. */
 const spuitMachine = teken('hogedrukspuit-machine', (p) => {
   p.grond(170, 430, 150, 17, 0.42);
@@ -425,13 +397,6 @@ const kam = teken('lijmkam-kam', (p) => {
   p.gloed(284, 186, 100, 14, '#20272c', 0.4);
   p.p('M182 104C184 88 200 84 220 88C250 94 310 94 342 88C364 84 384 88 386 104C388 122 368 128 342 124C310 118 250 118 220 124C200 128 180 122 182 104Z', p.lin(0, 84, 0, 128, [0, '#c98d52'], [0.25, '#f0c491'], [0.5, '#c48647'], [1, '#6f3f1a'])).l('M200 98C240 104 320 104 368 98M214 110C260 106 310 108 350 112', '#8a5427', 2.4, { o: 0.55 }).l('M196 94C214 90 232 96 250 97', '#fff0dc', 4, { o: 0.8 });
 });
-export const lijmkam = () => (
-  <g>
-    {lijmVloer()}
-    <Move kind="sag" grow={0.12}>{lijmRillen()}</Move>
-    <Move kind="slow" dx={-12} dy={16}>{kam()}</Move>
-  </g>
-);
 /** The same trowel, lying still beside something else. */
 export const lijmkamStil = () => <g>{lijmVloer()}{lijmRillen()}{kam()}</g>;
 
@@ -480,10 +445,10 @@ export const benzine = teken('benzine', (p) => {
 });
 
 /* The pipe cutter, seen along the pipe it goes round. */
-const buisAchter = teken('pijpsnijder-achter', (p) => {
+export const buisAchter = teken('pijpsnijder-achter', (p) => {
   p.p('M206 126L420 40C446 40 466 66 466 94C466 120 452 134 440 138L236 224Z', p.lin(300, 72, 336, 178, [0, '#b8622f'], [0.14, '#ffd9bf'], [0.3, '#d98a5a'], [0.6, '#a5502a'], [0.9, '#6b2c12'], [1, '#a5502a'])).l('M260 112L430 44', '#fff3ea', 4, { o: 0.7 });
 });
-const snijder = teken('pijpsnijder-lijf', (p) => {
+export const snijder = teken('pijpsnijder-lijf', (p) => {
   const c = '#c8332e';
   const lijf = 'M176 92C196 48 306 40 348 88C384 130 384 214 350 254L330 280H188C178 280 174 272 176 262L182 240C184 234 190 232 196 232H274C310 206 312 138 284 114C262 98 232 102 212 124C202 134 188 130 182 122C176 112 172 102 176 92Z';
   p.p(lijf, tint(c, -0.6), { t: 'translate(12 -7)' }).p(lijf, p.lin(180, 60, 370, 270, [0, tint(c, 0.4)], [0.35, c], [1, tint(c, -0.42)])).l('M184 94C206 58 300 52 338 94C366 126 368 196 346 236', '#ffc9c4', 5, { o: 0.65 }).p('M322 128C344 158 344 198 326 226C334 192 334 160 322 128Z', tint(c, -0.5), { o: 0.6 });
@@ -494,30 +459,18 @@ const snijder = teken('pijpsnijder-lijf', (p) => {
   p.p('M206 322C206 310 296 310 296 322V410C290 432 212 432 206 410Z', p.lin(206, 0, 296, 0, [0, tint(c, -0.2)], [0.22, tint(c, 0.5)], [0.45, c], [1, tint(c, -0.55)])).e(251, 320, 45, 9, tint(c, 0.35));
   for (const x of [218, 232, 246, 260, 274, 286]) p.l(`M${x} 336V414`, tint(c, -0.55), 4, { o: 0.7 });
 });
-const buisVoor = teken('pijpsnijder-voor', (p) => {
+export const buisVoor = teken('pijpsnijder-voor', (p) => {
   // The end of the pipe comes toward us, past the cutter
   p.p('M222 118C250 122 268 148 266 178C264 200 254 214 242 220L166 252C132 252 112 226 112 196C112 170 128 154 142 150Z', p.lin(170, 130, 206, 238, [0, '#c26d3f'], [0.14, '#ffe3cf'], [0.32, '#d98a5a'], [0.65, '#a5502a'], [1, '#6b2c12']));
   p.l('M222 118C250 122 268 148 266 178C264 200 254 214 242 220', '#4a1c0a', 4, { o: 0.75 });
   p.e(152, 200, 44, 52, p.lin(110, 150, 196, 252, [0, '#ffe3cf'], [0.5, '#d98a5a'], [1, '#a5502a'])).e(153, 200, 34, 42, p.lin(120, 0, 190, 0, [0, '#3a1206'], [0.7, '#8a4424'], [1, '#b8683e']));
 });
-const snijPijl = teken('pijpsnijder-pijl', (p) => {
-  const d = 'M392 58C436 122 440 214 402 276';
-  p.l(d, '#ffffff', 17, { o: 0.9 }).l(d, '#2f8fce', 11).p('M418 264L382 312L380 256Z', '#2f8fce', { stroke: '#ffffff', sw: 3 });
-});
-export const pijpsnijder = () => (
-  <g>
-    {buisAchter()}
-    {snijder()}
-    {buisVoor()}
-    <Move kind="turn" turn={-80} at={[62, 42]}>{snijPijl()}</Move>
-  </g>
-);
 
 /* The hand rivet gun, lying along x with its nose to the right. */
-const popOnder = teken('popnageltang-onder', (p) => {
+export const popOnder = teken('popnageltang-onder', (p) => {
   p.p('M276 236L300 262L196 326C186 330 176 318 182 308Z', staal(p, 230, 260, 250, 296, '#8d99a1')).p('M222 288C206 290 186 300 168 308L30 352C8 358 4 388 26 394C36 396 44 394 52 390L196 338C214 330 228 322 236 312Z', p.lin(110, 310, 130, 376, [0, '#e0504a'], [0.35, '#b72823'], [1, '#5e100d'])).l('M40 364L186 318', '#ffb3ae', 4, { o: 0.55 }).l('M70 352L78 376M96 344L104 368M122 336L130 360M148 326L156 350', '#5e100d', 5, { o: 0.6 });
 });
-const popBoven = teken('popnageltang-boven', (p) => {
+export const popBoven = teken('popnageltang-boven', (p) => {
   p.p('M150 206L262 190V246L150 252Z', staal(p, 0, 194, 0, 250, '#8d99a1')).p('M196 196C170 198 130 200 100 204L26 212C4 216 4 256 26 260L120 262C150 264 178 260 200 256C208 240 208 212 196 196Z', p.lin(0, 200, 0, 262, [0, '#ef6d67'], [0.35, '#c9302c'], [1, '#6b1411'])).l('M34 222C90 214 140 208 188 206', '#ffc9c4', 5, { o: 0.7 }).l('M62 236V256M86 234V256M110 234V258M134 234V258', '#6b1411', 5, { o: 0.6 });
   // Cast head, tapering to the nose, with its spare nose pieces and the pivot
   p.p('M244 192C250 178 266 172 284 172H372C388 172 396 180 402 192L420 204V256L402 268C396 282 386 288 372 288H286C262 288 246 276 242 258Z', p.lin(0, 172, 0, 288, [0, '#d5dce0'], [0.2, '#ffffff'], [0.42, '#a9b4bb'], [0.8, '#5f6b73'], [1, '#8a969e'])).l('M262 190H384', '#ffffff', 5, { o: 0.85 }).p('M300 200H378L388 210V226H300C292 226 288 204 300 200Z', '#59656d', { o: 0.35 });
@@ -527,12 +480,6 @@ const popBoven = teken('popnageltang-boven', (p) => {
   // Blind rivet: flange and sleeve, the head of the mandrel at its tip
   p.p('M460 194C470 196 474 214 474 230C474 246 470 262 460 264Z', staal(p, 0, 194, 0, 264, '#c3ccd1')).p('M472 210H524V248H472Z', staal(p, 0, 210, 0, 248, '#c3ccd1')).p('M524 208C536 212 540 220 540 229C540 238 536 246 524 250Z', staal(p, 0, 208, 0, 250, '#8a969e'));
 });
-export const popnageltang = () => (
-  <g>
-    <Move kind="turn" turn={-28} at={[70, 65]}>{popOnder()}</Move>
-    {popBoven()}
-  </g>
-);
 
 /* The air gun of the workshop, lying along x with its nozzle to the left. */
 export const blaaspistool = teken('persluchtpistool', (p) => {
@@ -556,7 +503,7 @@ export const luchtschroever = teken('schroefmachine', (p) => {
 });
 
 /* The dough mixer of a bakery: a big steel bowl, the spiral hook, the machine behind it. */
-export const kneedmachine = teken('kneedmachine', (p) => {
+const kneedkast = teken('kneedmachine', (p) => {
   const c = '#e3e7e9';
   p.grond(246, 434, 208, 18, 0.45);
   kast(p, 62, 386, 330, 38, 40, 24, '#c3ccd1', 8);
@@ -565,8 +512,15 @@ export const kneedmachine = teken('kneedmachine', (p) => {
   p.op(zij(296, 112, 104, 280, 40, 24), () => { for (let i = 0; i < 6; i++) p.l(`M0.22 ${0.5 + i * 0.05}H0.78`, '#59656d', 3.4); });
   // Bowl, dough and hook under the head
   p.e(188, 232, 134, 34, '#59656d').e(188, 236, 122, 28, '#20272c');
+});
+const kneeddeeg = teken('kneeddeeg', (p) => {
   p.p('M70 244C66 214 92 198 118 196C138 180 170 184 188 192C214 178 246 186 258 200C288 202 310 220 306 244C290 268 90 268 70 244Z', p.rad(160, 200, 160, 80, [0, '#fff6df'], [0.5, '#f0d9aa'], [1, '#c79c5c'])).p('M112 222C132 208 150 214 160 224C148 232 126 234 112 222ZM216 214C240 206 262 212 272 226C250 234 228 230 216 214Z', '#c79c5c', { o: 0.45 }).l('M100 214C112 204 128 202 138 204M226 198C240 196 250 200 256 206', '#ffffff', 5, { o: 0.7 });
+});
+const kneedhaak = teken('kneedhaak', (p) => {
   p.p('M182 120H202V160H182Z', staal(p, 182, 0, 202, 0)).l('M192 156C232 160 236 176 202 184C166 192 164 206 196 212C214 216 218 224 206 232', '#4b565e', 19).l('M191 155C230 159 234 174 200 182C164 190 162 204 194 210C212 214 216 222 204 230', '#c3ccd1', 12).l('M196 153C222 156 228 166 208 174M172 194C168 200 178 206 190 207', '#ffffff', 3.4);
+});
+const kneedvoor = teken('kneedvoor', (p) => {
+  const c = '#e3e7e9';
   p.p('M258 122H272V236H258Z', staal(p, 258, 0, 272, 0));
   p.p('M54 236C60 282 74 338 96 380C120 398 256 398 280 380C302 338 316 282 322 236C300 272 76 272 54 236Z', p.lin(54, 0, 322, 0, [0, '#7d8991'], [0.1, '#eef2f4'], [0.24, '#ffffff'], [0.42, '#aab5bc'], [0.6, '#dfe5e8'], [0.85, '#6b7780'], [1, '#aab5bc'])).l('M55 236C74 274 302 274 321 236', '#ffffff', 6).l('M56 243C76 281 300 281 320 243', '#59656d', 3).l('M76 330C110 352 266 352 300 330', '#59656d', 3, { o: 0.6 });
   // The head, with the wire guard hanging from it
@@ -579,6 +533,22 @@ export const kneedmachine = teken('kneedmachine', (p) => {
   knop(p, 349, 257, 12, '#d6352f');
   p.e(367, 218, 8, 8, '#a9b4bb');
 });
+/** The spiral turns round its own axis and pulls the dough along. */
+export const kneedmachine = () => (
+  <>
+    {kneedkast()}
+    <Film ms={4200} draw={(t) => {
+      const a = t * Math.PI * 10;
+      return (
+        <>
+          <g transform={`translate(47 58) rotate(${r1(2.500 * Math.sin(a))}) scale(${(1 - 0.03 * Math.sin(a) ** 2).toFixed(3)} ${(1 + 0.08 * Math.sin(a) ** 2).toFixed(3)}) translate(-47 -58)`}>{kneeddeeg()}</g>
+          <g transform={`translate(48 0) scale(${Math.cos(a).toFixed(3)} 1) translate(-48 0)`}>{kneedhaak()}</g>
+        </>
+      );
+    }} />
+    {kneedvoor()}
+  </>
+);
 
 /** A steel stand for the tank of a batch, with the tap in the middle. */
 export const vatRek = teken('batch-rek', (p) => {

@@ -6,11 +6,13 @@ import { blok, teken, tint, type Teken } from './teken';
 const metaal = (p: Teken, x1: number, y1: number, x2: number, y2: number, c = '#9aa6ae') =>
   p.lin(x1, y1, x2, y2, [0, tint(c, -0.3)], [0.18, tint(c, 0.75)], [0.42, c], [0.78, tint(c, -0.45)], [1, tint(c, -0.1)]);
 
-export const scheepsbel = teken('scheepsbel', (p) => {
+export const belbalk = teken('belbalk', (p) => {
   // The beam with its end grain, the iron strap over it
   p.p('M84 38L108 22H372L356 38Z', '#d9a86c').p('M356 38L372 22V58L356 78Z', '#7d5024').p(blok(84, 38, 272, 40, 3), p.lin(0, 38, 0, 78, [0, '#c68d52'], [0.6, '#a56d36'], [1, '#6e4319']));
   p.l('M92 50C150 44 210 56 268 49S330 52 350 48M92 64C140 70 200 60 262 66S330 62 350 66', '#6e4319', 2, { o: 0.55 });
   p.p(blok(214, 22, 36, 60, 3), metaal(p, 214, 0, 250, 0, '#59646c')).p('M224 82H240V104H224Z', '#39434b').l('M218 104A14 14 0 0 1 246 104V112H218Z', '#59646c', 9);
+});
+export const scheepsbel = teken('scheepsbel', (p) => {
   // The bell: crown, waist, the lip that turns out
   const vorm = 'M232 112C268 112 292 126 298 158C304 194 302 224 316 244C326 258 342 266 348 274C352 286 334 296 232 296S112 286 116 274C122 266 138 258 148 244C162 224 160 194 166 158C172 126 196 112 232 112Z';
   p.p(vorm, p.lin(116, 0, 348, 0, [0, '#7a5510'], [0.16, '#c8952a'], [0.32, '#fff0b0'], [0.42, '#eebf4c'], [0.7, '#b17f1d'], [0.9, '#6a470b'], [1, '#a9791d']));
@@ -21,7 +23,6 @@ export const scheepsbel = teken('scheepsbel', (p) => {
   });
   p.e(232, 286, 112, 12, '#4a3107').e(232, 288, 96, 8, '#24180a').p('M220 286H244V300H220Z', '#4e585f').e(232, 304, 20, 20, p.lin(214, 288, 250, 322, [0, '#aab4bb'], [0.4, '#5d6870'], [1, '#1d2429']));
 });
-
 /** A twisted rope straight down from (x, y). */
 const touw = (p: Teken, x: number, y0: number, y1: number, w: number): void => {
   p.l(`M${x} ${y0}V${y1}`, '#7b5a30', w).l(`M${x - 1.5} ${y0}V${y1}`, '#d2ab71', w - 5);

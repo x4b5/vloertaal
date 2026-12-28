@@ -92,17 +92,18 @@ export function Forklift({ load = true, lift = false, rechts = false }: { load?:
 
 /* ---- The pallet truck ---- */
 
-const pompR = kijk(470, 150, 330, { hoek: 34, neer: 14, ver: 1700 }, [8, 472, 422]);
-const pomp = teken('pompwagen', (p) => {
+export const pompR = kijk(470, 150, 330, { hoek: 34, neer: 14, ver: 1700 }, [8, 472, 422]);
+export const pomp = teken('pompwagen', (p) => {
   const r = pompR;
   schaduwOnder(p, r, 250, 75, 200, 42);
   for (const y of [98, 28]) wiel(p, r, 60, y, 22, 22, { dik: 20 });
 });
-const pompVork = teken('pompvork', (p) => {
+/** The front rollers stay on the floor; the forks go up over them. */
+export const pompRollen = teken('pomprollen', (p) => { for (const y of [109, 19]) wiel(p, pompR, 400, y, 12, 12, { dik: 22 }); });
+export const pompVork = teken('pompvork', (p) => {
   const r = pompR;
   const O = '#ee7a1f';
   for (const y of [104, 14]) {
-    wiel(p, r, 400, y + 5, 12, 12, { dik: 22 });
     doos(p, r, 88, y, 24, 372, 32, 12, O, false);
   }
   doos(p, r, 74, 14, 22, 26, 122, 78, O, false);
@@ -121,16 +122,8 @@ const pompHendel = teken('pomphendel', (p) => {
 export const pompwagenStil = () => (
   <g>
     {pomp()}
+    {pompRollen()}
     {pompVork()}
-    {pompHendel()}
-  </g>
-);
-export const pompwagen = () => (
-  <g>
-    {pomp()}
-    <Move kind="from" dy={6} once>
-      {pompVork()}
-    </Move>
     {pompHendel()}
   </g>
 );

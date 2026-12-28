@@ -92,28 +92,28 @@ export const schilmes = teken('schilmes', (p) => {
 });
 
 /** The wire strippers: two toothed jaws round the cable; the piece that comes off is apart. */
-export const striptang = teken('striptang', (p) => {
-  p.g('translate(236 214) rotate(-32)', () => {
-    // The cable through the jaws, its copper bare below them
-    p.l('M96 -190C96 -120 92 -70 92 -22', '#123f66', 27, { cap: 'butt' }).l('M94 -190C94 -120 90 -70 90 -22', '#2f7fc0', 21, { cap: 'butt' }).l('M88 -190C88 -120 84 -70 84 -22', '#a8d2ee', 4, { cap: 'butt', o: 0.8 });
-    p.l('M92 0V74', '#8a4a1e', 13, { cap: 'butt' }); for (const x of [87, 91, 95]) p.l(`M${x} 0V73`, ['#f0b184', '#d98a55', '#b5652f'][(x - 87) / 4], 3.4);
-    // The handles
-    for (const s of [1, -1]) p.g(`scale(1 ${s})`, () => {
-      p.p('M10 -30C-30 -36 -70 -54 -120 -64C-180 -76 -236 -76 -262 -70C-280 -64 -280 -40 -262 -36C-200 -40 -150 -34 -110 -24C-70 -14 -30 0 14 6Z', p.lin(0, -76, 0, 0, s > 0 ? [0, '#ffb469'] : [0, '#a34a08'], [0.5, '#ee7a1c'], s > 0 ? [1, '#a34a08'] : [1, '#ffb469']));
-      p.l('M-256 -62C-210 -66 -160 -62 -118 -54', s > 0 ? '#ffe0bb' : '#7a3605', 5, { o: 0.7 });
-      p.p('M20 -40C-10 -46 -34 -52 -54 -50L-62 -26C-36 -16 -8 -2 22 6Z', p.lin(0, -52, 0, 6, [0, '#f2f5f6'], [0.5, '#a5b1b8'], [1, '#5b6770']));
-    });
-    p.l('M-60 -30C-84 -14 -84 14 -60 30', '#4b565e', 6).l('M-62 -28C-86 -14 -86 14 -62 28', '#dbe2e6', 2.4);
-    // The jaws, tapering to a blunt nose, with their notches along the cut
-    p.p('M4 -44C40 -58 100 -52 150 -34C176 -24 184 -12 184 0H0Z', p.lin(0, -54, 0, 0, [0, '#ffffff'], [0.4, '#c3ced4'], [1, '#87949c']));
-    p.p('M4 44C40 58 100 52 150 34C176 24 184 12 184 0H0Z', p.lin(0, 0, 0, 54, [0, '#d5dde1'], [0.5, '#8b98a1'], [1, '#4b565e']));
-    p.l('M30 0H182', '#1c2429', 4).l('M30 -3H182', '#ffffff', 1.6, { o: 0.8 });
-    for (const [x, s] of [[56, 6], [122, 7], [148, 5]] as const) p.e(x, 0, s, s, '#1c2429');
-    p.e(92, 0, 13, 13, '#1c2429').e(92, 0, 10, 10, p.rad(88, -4, 14, 14, [0, '#ffc79c'], [1, '#a5572a']));
-    p.l('M22 -42C60 -50 110 -44 146 -30', '#ffffff', 4, { o: 0.9 });
-    p.e(16, 0, 26, 26, '#4b565e').e(15, -1, 21, 21, p.rad(8, -8, 28, 28, [0, '#ffffff'], [0.6, '#a5b1b8'], [1, '#59656d'])).l('M4 -10L26 9', '#39434a', 5);
-  });
+/** The wire, bare where its jacket came off: its cut is on the hole of the jaws, the copper below them. */
+export const stripDraad = teken('stripdraad', (p) => p.g('translate(236 214) rotate(-32)', () => {
+  p.l('M96 -260C96 -190 92 -130 92 -70', '#123f66', 27, { cap: 'butt' }).l('M94 -260C94 -190 90 -130 90 -70', '#2f7fc0', 21, { cap: 'butt' }).l('M88 -260C88 -190 84 -130 84 -70', '#a8d2ee', 4, { cap: 'butt', o: 0.8 });
+  p.l('M92 -70V62', '#8a4a1e', 13, { cap: 'butt' }); for (const x of [87, 91, 95]) p.l(`M${x} -70V61`, ['#f0b184', '#d98a55', '#b5652f'][(x - 87) / 4], 3.4);
+}));
+/** The two halves of the pliers, the upper one first; `t` opens them about the pin. */
+export const stripHelft = [1, -1].map((s) => {
+  const art = teken(`striptang-${s}`, (p) => p.g(`translate(236 214) rotate(-32) scale(1 ${s})`, () => {
+    p.p('M10 -30C-30 -36 -70 -54 -120 -64C-180 -76 -236 -76 -262 -70C-280 -64 -280 -40 -262 -36C-200 -40 -150 -34 -110 -24C-70 -14 -30 0 14 6Z', p.lin(0, -76, 0, 0, s > 0 ? [0, '#ffb469'] : [0, '#a34a08'], [0.5, '#ee7a1c'], s > 0 ? [1, '#a34a08'] : [1, '#ffb469']));
+    p.l('M-256 -62C-210 -66 -160 -62 -118 -54', s > 0 ? '#ffe0bb' : '#7a3605', 5, { o: 0.7 });
+    p.p('M20 -40C-10 -46 -34 -52 -54 -50L-62 -26C-36 -16 -8 -2 22 6Z', p.lin(0, -52, 0, 6, [0, '#f2f5f6'], [0.5, '#a5b1b8'], [1, '#5b6770']));
+    p.p('M4 -44C40 -58 100 -52 150 -34C176 -24 184 -12 184 0H0Z', s > 0 ? p.lin(0, -54, 0, 0, [0, '#ffffff'], [0.4, '#c3ced4'], [1, '#87949c']) : p.lin(0, -54, 0, 0, [0, '#4b565e'], [0.5, '#8b98a1'], [1, '#d5dde1']));
+    p.l('M30 -1H182', s > 0 ? '#ffffff' : '#1c2429', 3);
+    for (const [x, k] of [[56, 6], [122, 7], [148, 5]] as const) p.p(`M${x - k} 0A${k} ${k} 0 0 1 ${x + k} 0Z`, '#1c2429');
+    p.p('M80 0A12 12 0 0 1 104 0Z', '#1c2429');
+    if (s > 0) p.l('M22 -42C60 -50 110 -44 146 -30', '#ffffff', 4, { o: 0.9 });
+  }));
+  return (t: string) => <g transform={t}>{art()}</g>;
 });
+export const stripPen = teken('striptang-pen', (p) => p.g('translate(236 214) rotate(-32)', () => {
+  p.e(16, 0, 26, 26, '#4b565e').e(15, -1, 21, 21, p.rad(8, -8, 28, 28, [0, '#ffffff'], [0.6, '#a5b1b8'], [1, '#59656d'])).l('M4 -10L26 9', '#39434a', 5);
+}));
 export const striptangHuls = teken('striptanghuls', (p) => p.g('translate(236 214) rotate(-32)', () => {
   p.p('M79 96H106V150C106 156 79 156 79 150Z', p.lin(79, 0, 106, 0, [0, '#5fa9dc'], [0.4, '#2f7fc0'], [1, '#123f66'])).e(92.500, 96, 13.500, 5, '#4c9ad6').e(92.500, 96, 7, 2.600, '#0d2c47').l('M84 102V148', '#cfe6f6', 3, { o: 0.8 });
 }));

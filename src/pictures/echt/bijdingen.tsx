@@ -54,10 +54,14 @@ export const bedOnderstel = teken('bedonderstel', (p) => {
   p.grond(320, 424, 150, 16, 0.4);
   buis(p, 'M206 390H440', 18);
   zwenkwiel(p, 218, 406); zwenkwiel(p, 426, 406);
-  p.l('M240 384L372 306', '#4b555c', 17).l('M240 384L372 306', '#a7b4bc', 11).l('M372 384L268 306', '#3a454c', 17).l('M372 384L268 306', '#8a98a2', 11);
-  p.e(309, 345, 9, 9, '#eef2f4').e(309, 345, 4, 4, '#4b555c');
   p.p(blok(388, 362, 34, 24, 4), p.lin(388, 0, 422, 0, [0, '#4f9ad6'], [1, '#174a78']));
 });
+/** The scissors under the bed: the lower the bed (`laag`, 0 as drawn), the flatter they lie. */
+export const bedSchaar = (laag = 0) => teken(`bedschaar${laag}`, (p) => {
+  const y = 306 + laag * 4;
+  p.l(`M240 384L${372 + laag * 1.6} ${y}`, '#4b555c', 17).l(`M240 384L${372 + laag * 1.6} ${y}`, '#a7b4bc', 11).l(`M372 384L${268 - laag * 1.6} ${y}`, '#3a454c', 17).l(`M372 384L${268 - laag * 1.6} ${y}`, '#8a98a2', 11);
+  p.e(309, (384 + y) / 2, 9, 9, '#eef2f4').e(309, (384 + y) / 2, 4, 4, '#4b555c');
+})();
 export const bedBlad = teken('bedblad', (p) => {
   p.p(blok(184, 286, 264, 26, 5), p.lin(0, 286, 0, 312, [0, '#dfe6ea'], [0.4, '#8a98a2'], [1, '#3f4a52']));
   p.p('M186 250C186 240 192 236 202 236H432C442 236 446 242 446 252V276C446 286 440 290 430 290H200C190 290 186 284 186 276Z', p.lin(0, 236, 0, 290, [0, '#ffffff'], [0.45, '#e3eaee'], [1, '#9fadb6']));
@@ -191,16 +195,18 @@ const hanglamp = (p: Teken, cx: number, y: number, s: number, aan: boolean, gloe
   p.p('M-10 14H10C34 18 58 40 64 74C40 84 -40 84 -64 74C-58 40 -34 18 -10 14Z', p.lin(-64, 14, 64, 80, [0, '#8a98a2'], [0.3, '#59646c'], [1, '#1b2126']));
   p.p('M-64 74C-40 84 40 84 64 74C58 80 40 88 0 88S-58 80 -64 74Z', aan ? '#fff0ac' : '#8a98a2').l('M-46 50C-38 34 -26 26 -14 22', '#dfe6ea', 5, { o: 0.7 });
 });
-export const lampAan = teken('lampaan', (p) => { p.p('M296 128L236 250H452L392 128Z', p.lin(0, 128, 0, 250, [0, '#ffe58a', 0.5], [1, '#ffe58a', 0])); hanglamp(p, 344, 62, 0.8, true); });
+export const lampAan = (aan = true) => teken(`lampaan${aan}`, (p) => { if (aan) p.p('M296 128L236 250H452L392 128Z', p.lin(0, 128, 0, 250, [0, '#ffe58a', 0.5], [1, '#ffe58a', 0])); hanglamp(p, 344, 62, 0.8, aan); })();
 /** The lamp of "uitdoen" before it goes out: no glow round it, for the picture at rest shows the lamp that is off. */
 export const lampBrandt = teken('lampbrandt', (p) => hanglamp(p, 130, 66, 1.06, true, false));
 export const lampUit = teken('lampuit', (p) => { hanglamp(p, 130, 66, 1.06, false); });
 
 /** A pump bottle with hand gel: clear plastic, the gel in it, a label with a cross. */
-export const pompfles = teken('pompfles', (p) => {
-  p.grond(148, 418, 104, 15, 0.4);
+export const pompkop = teken('pompkop', (p) => {
   p.p('M134 92H162V142H134Z', p.lin(134, 0, 162, 0, [0, '#ffffff'], [0.5, '#c3ced5'], [1, '#7d8b95']));
   p.p('M96 72C96 62 104 58 116 58H204C232 58 248 74 254 102L238 106C232 90 222 86 204 86H116C104 86 96 82 96 72Z', p.lin(0, 58, 0, 106, [0, '#ffffff'], [0.45, '#dbe3e8'], [1, '#8a98a2']), { stroke: '#a9b3b8', sw: 1.6 });
+});
+export const pomplijf = teken('pomplijf', (p) => {
+  p.grond(148, 418, 104, 15, 0.4);
   p.p('M112 138H184V166H112Z', p.lin(112, 0, 184, 0, [0, '#ffffff'], [0.5, '#d5dee4'], [1, '#8a98a2'])).l('M120 140V164M130 140V164M140 140V164M150 140V164M160 140V164M170 140V164M178 140V164', '#8a98a2', 2, { o: 0.6 });
   const fles = 'M110 166H186C212 172 226 188 226 214V392C226 410 216 418 198 418H98C80 418 70 410 70 392V214C70 188 84 172 110 166Z';
   p.v(fles, p.lin(70, 0, 226, 0, [0, '#d2ebf7'], [0.3, '#f6fcff'], [0.7, '#bfdeee'], [1, '#86aec4']), () => {

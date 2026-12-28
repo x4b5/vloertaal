@@ -1,6 +1,7 @@
 import { Slag } from '../kitMeer';
 import type { JSX } from 'react';
-import { Motion, Move, PAL, Shade, Shine } from '../kit';
+import { Motion, PAL, Shade, Shine } from '../kit';
+import { Knippert } from '../film';
 
 /** The tower's round column: centre x, half width, and the curve of its rings seen from above. */
 const CX = 60;
@@ -39,10 +40,10 @@ export default {
       <path d="M84 99L100 89L100 97L84 107Z" fill={PAL.slate} />
       <path d="M18 99L84 99L100 89L34 89Z" fill={PAL.mist} />
       {/* The rays of the lit lamp */}
-      <Move kind="show" once>
+      <Knippert>
         <Motion x={CX} y={30} dir={180} spread={64} n={3} len={7} gap={27} color={PAL.red} width={3.4} />
         <Motion x={CX} y={30} dir={0} spread={64} n={3} len={7} gap={27} color={PAL.red} width={3.4} />
-      </Move>
+      </Knippert>
       {/* The small round foot and the short pole */}
       <path d={ring(93, 95.5, 11, 3)} fill={PAL.slate} />
       <ellipse cx={CX} cy={93} rx={11} ry={3} fill={PAL.steel} />
@@ -53,7 +54,8 @@ export default {
         <path d={ring(20, 87)} fill={PAL.slate} />
       </Shade>
       {/* The four lamps: red lit, orange, green and blue off */}
-      {lamp(23, 38, PAL.red, PAL.redShade, 0.85)}
+      {lamp(23, 38, '#8a4a44', PAL.redShade, 0.5)}
+      <Knippert>{lamp(23, 38, PAL.red, PAL.redShade, 0.85)}</Knippert>
       {lamp(42, 51, ORANGE_OFF, PAL.orangeShade, 0.3)}
       {lamp(55, 64, GREEN_OFF, PAL.greenShade, 0.3)}
       {lamp(68, 77, BLUE_OFF, PAL.blueShade, 0.3)}

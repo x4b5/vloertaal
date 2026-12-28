@@ -84,7 +84,7 @@ export function useLessonTextsLoaded(): boolean {
 function full(id: string): Lesson | undefined {
   const l = byId.get(id);
   if (l) return l;
-  if (strict) throw new Error(`lessonTexts: the texts of ${id} are read before they are loaded (src/content/lessonTexts.ts)`);
+  if (strict) throw new Error(`lessonTexts: ${id} not loaded`);
   return undefined;
 }
 

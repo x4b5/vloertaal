@@ -1,10 +1,4 @@
-import { houtenhamer } from './echt/gerei';
-import { handschaaf } from './echt/metaal';
-import { hamer } from './echt/dagelijks';
-import { houtbeitel } from './echt/klein';
-import { handzaag, kapzaag } from './echt/snijden';
 import type { JSX } from 'react';
-import { Move } from './kit';
 
 /**
  * Word pictures, group 60 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -35,32 +29,4 @@ import { Move } from './kit';
  */
 
 export default {
-  // "de handzaag": the handsaw — a long grey blade tapering from the heel to a narrow tip, big dark
-  // teeth along the bottom, an orange closed handle, rising a little to the right. On the intro
-  // card it saws once along its blade: a pull back, then a push forward (as "zagen").
-  'w.handzaag': handzaag,
-
-  // "de kapzaag": the tenon saw — a short, deep, straight grey blade with a yellow brass strip along
-  // its back, fine dark teeth along the whole bottom and a wooden closed handle, lying level. On
-  // the intro card it saws once: a pull back, then a push forward.
-  'w.kapzaag': kapzaag,
-
-  // "de houtbeitel": the wood chisel — a long wooden handle, a steel ring, a short neck and a long,
-  // narrow steel blade (narrower than the handle) ending in a light bevel and a white cutting edge,
-  // rising to the right. On the intro card it is pushed forward along its blade, as it cuts.
-  'w.houtbeitel': houtbeitel,
-
-  // "de handschaaf": the hand plane — a long, low red body on a dark sole, a wooden handle leaning
-  // back at the rear, the steel iron leaning back in the middle, a round wooden knob at the front.
-  // On the intro card it is pushed forward once, as it planes.
-  'w.handschaaf': handschaaf,
-
-  'w.timmermanshamer': hamer,
-
-  // "de houten hamer": the mallet — a big square-cornered block of light wood on a thick darker
-  // wooden handle, the handle's end showing on its top. On the intro card it swings down once
-  // from further back, round the end of its handle.
-  'w.houtenhamer': () => (
-    <Move kind="turn" turn={-35} at={[62, 106]}>{houtenhamer()}</Move>
-  ),
 } as Record<string, () => JSX.Element>;

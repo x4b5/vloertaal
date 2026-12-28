@@ -1,9 +1,11 @@
 import { halvedagblad } from './echt/slotronde3';
 import type { JSX } from 'react';
 import { Bust } from './bust';
-import { Pose } from './poses';
 import { CurveArrow } from './kitMeer';
-import { Box, Motion, Sparkle, Ground, Move, PAL } from './kit';
+import { Box, Ground, Motion, Move, PAL, r1, Sparkle } from './kit';
+import { Doet } from './doet';
+import { Film } from './film';
+import { Reikt } from './reikt';
 
 /**
  * Word pictures, group 38 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -22,7 +24,7 @@ export default {
   'w.lichtwerk': () => (
     <g>
       {/* The light box lies on her hand; her arm from the shoulder lifts it with ease (6 December 2026) */}
-      <Bust who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], move: { kind: 'turn', turn: 24 }, over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
+      <Reikt ms={3200} momenten={[[0, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.18, { x: 74, y: 100, rotate: 70, elbow: [66, 118] }], [0.5, { x: 79, y: 78, elbow: [69, 105] }], [0.66, { x: 77, y: 85 }], [0.82, { x: 79, y: 79 }]]} who="amina" x={44} y={120} scale={0.68} expr="pleased" reach={[{ side: 'r', pose: 'palm', x: 78, y: 82, rotate: 62, mirror: true, scale: 0.56, elbow: [68, 108], over: <Box x={78} y={54} w={26} h={20} depth={8} /> }]} />
       <Move kind="show">
       <Motion x={93} y={39} dir={-90} spread={50} n={3} len={7} gap={6} color={PAL.sky} width={3.4} />
       </Move>
@@ -34,16 +36,22 @@ export default {
   'w.zwaarwerk': () => (
     <g>
       <Ground cx={56} cy={105} rx={34} ry={4} />
-      <Pose who="bram" x={48} y={64} s={1.04} lean={-11} emotion="pain" gaze={[1, 0]}
+      {/* He sinks under the box, comes up again and leans back against its weight */}
+      <Doet ms={3800} momenten={[[0, { y: 66.500, lean: -6 }], [0.24, { y: 63.500, lean: -13 }], [0.5, { y: 66.800, lean: -7 }], [0.76, { y: 63.500, lean: -13 }]]} who="bram" x={48} y={64} s={1.04} lean={-11} emotion="pain" gaze={[1, 0]}
         near={[[9, 19], [5, 40]]} far={[[-6, 19], [-9, 40]]}
         nearArm={[[2, -15], [14.8, -7.4]]} farArm={[[12, -16], [19, -6.4]]}
       >
         <rect x="5" y="-32.4" width="31" height="30" rx="1" fill={PAL.card} />
         <rect x="29" y="-32.4" width="7" height="30" fill={PAL.cardShade} />
         <rect x="15" y="-32.4" width="6" height="10" fill={PAL.tape} />
-      </Pose>
+      </Doet>
       {/* The sweat */}
-      <path d="M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12ZM16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z" fill={PAL.sky} />
+      {[['M26 12Q29 17 29 19A3 3 0 0 1 23 19Q23 17 26 12Z', 0], ['M16 24Q19 29 19 31A3 3 0 0 1 13 31Q13 29 16 24Z', 0.5]].map(([d, f]) => (
+        <Film key={d} ms={3800} draw={(t) => {
+          const q = ((3 * (t - 1) + 0.4 + Number(f)) % 1 + 1) % 1 - 0.4 - Number(f) + (Number(f) > 0.5 ? 1 : 0);
+          return <path d={`${d}`} fill={PAL.sky} transform={`translate(${r1(-6 * q)} ${r1(16 * q)})`} />;
+        }} />
+      ))}
     </g>
   ),
 

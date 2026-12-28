@@ -8,24 +8,22 @@ import { koffiepak } from './echt/signaal';
 import { Rook } from './echt/rook';
 import { machine as Machine } from './echt/apparaten';
 import { noodstop } from './echt/thuis';
-import { kraan, last, lopendeband, productie } from './echt/werkvloer';
-import { boor } from './echt/gereedschap';
+import { last } from './echt/werkvloer';
 import { type JSX } from 'react';
-import { Box, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Box, Ground, Hand, Move, PAL, r1, Shade, SKIN, Sparkle } from './kit';
 import { Forklift, Glove, HardHat } from './gear';
 import { Bust } from './bust';
 import { Betonmixer } from './echt/voertuigen';
 import { steiger } from './echt/magazijn';
+import { Film } from './film';
+import { recht } from './gang';
+import { Reikt } from './reikt';
 
 /** Word pictures, group 7 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
 export default {
   // "de steiger": the scaffold — blue frames, wooden plank decks on two levels, a ladder
   'w.steiger': steiger,
-
-  // "de boor": the drill — a yellow cordless drill with a black grip and battery, drill bit to the left.
-  // On the intro card the bit turns: its spiral grooves run along it (two grooves), clipped to the bit.
-  'w.boor': boor,
 
   // "het beton": concrete — a concrete mixer truck (striped drum) pouring grey concrete onto a heap.
   // On the intro card the heap of concrete grows up under the chute.
@@ -35,14 +33,12 @@ export default {
       <Ground cx={56} cy={104} rx={50} ry={4} />
       <Betonmixer x={48} y={105} s={0.84} spiegel />
       {/* Out of the drum, down the chute, onto the heap */}
-      <Move kind="sag" grow={0.3} once>{betonhoop()}</Move>
+      <Film ms={4200} draw={(t) => <g transform={`translate(105 106) scale(${r1((0.35 + 0.65 * recht(t)) * 100) / 100}) translate(-105 -106)`}>{betonhoop()}</g>} />
       {stortgoot()}
+      {/* Lumps in the concrete go down with it */}
+      <Film ms={4200} draw={(t) => <path d="M80 62L107 78Q109.500 82 108.500 92V102" fill="none" stroke="#6f6a63" strokeWidth="2.600" strokeLinecap="round" strokeDasharray="1 6.300 2.200 8.500" strokeDashoffset={r1(-108 * t)} opacity=".55" />} />
     </g>
   ),
-
-  // "de kraan": the crane — a yellow tower crane: lattice mast, long jib, counterweight, hook
-  // Once and slowly: a load is lifted once (the owner's sunrise rule; lifting it three times looks odd).
-  'w.kraan': kraan,
 
   // "de valbeveiliging": fall protection — Bram in a dark harness, his red lanyard clipped to a
   // steel lifeline above him
@@ -90,10 +86,6 @@ export default {
       />
     </g>
   ),
-
-  // "de lopende band": the conveyor belt — a long dark belt on rollers and legs, boxes riding
-  // on it, motion lines behind them
-  'w.lopendeband': lopendeband,
 
   // "beschadigd": damaged — a cardboard box with a crushed, torn corner and a big rip in front
   'w.beschadigd': () => (
@@ -164,10 +156,6 @@ export default {
     );
   },
 
-  // "de productie": production — a machine on a line turns out a row of identical yellow products.
-  // On the intro card the products come out of the machine and run along the belt to the right.
-  'w.productie': productie,
-
   // "het product": the product — a finished, packed item: a blue retail box with a label and barcode
   'w.product': () => (
     <g>
@@ -182,7 +170,7 @@ export default {
   'w.weigeren': () => (
     <g>
       {/* Her hand up: no. The arm from the shoulder (6 December 2026) */}
-      <Bust who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112], move: { kind: 'turn', turn: 40, once: true } }]} />
+      <Reikt ms={3200} momenten={[[0, { x: 78, y: 110, rotate: -34, elbow: [82, 126] }], [0.3, {}], [0.44, { zwenk: -13 }], [0.58, { zwenk: 9 }], [0.72, { zwenk: -11 }], [0.86, {}]]} who="jada" x={44} y={124} scale={0.7} expr="disappointed" reach={[{ side: 'r', pose: 'stop', x: 90, y: 84, rotate: 4, scale: 0.68, elbow: [88, 112] }]} />
       {/* The danger she refuses */}
       <Waarschuwing x={96} y={27} s={0.36} />
     </g>

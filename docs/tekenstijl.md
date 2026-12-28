@@ -848,6 +848,35 @@ echte mensen. Die plaatjes staan in `src/pictures/mens/`.
   slag, een ladder staat onder 75 graden, een borstel gaat met de haren mee en is op de terugweg los.
 - De bronnen staan in THIRD_PARTY_NOTICES.md.
 
+### Ronde 8: per tekening bekeken of een film helpt (28 december 2026)
+
+De eigenaar: "beoordeel of een animatie van de tekening van meerwaarde is. Zo ja maak een animatie." Een film
+helpt als het woord een handeling, een beweging of iets wat verandert is. Een ding dat stilstaat blijft stil.
+
+- Wat valt, valt steeds opnieuw: regen, sneeuw en stromend water met `Valt`, een lek met `Drupt` (de druppel
+  zwelt, laat los, versnelt en maakt een kring), een lamp die knippert met `Knippert`, een vlam met `Brandt`
+  (`src/pictures/film.tsx`).
+- Eerst de oorzaak, dan het gevolg: de vinger drukt, dan pas gaat de lamp uit; de hand duwt, dan pas toetert het.
+- Een hand hoort bij wat beweegt: wie een sleutel draait, een bed omhoog doet of een doos tilt, heeft de hand
+  de hele film aan het ding.
+- Een film staat niet in een bestand dat op het eerste scherm laadt (group1, 2, 18, 35, 51, groupAbstract).
+
+### Vakhandelingen kloppen technisch (28 december 2026)
+
+De eigenaar: "let er op dat de handelingen ook technisch correct in beweging worden gebracht. Dus bijvoorbeeld metselen
+moet dan ook technisch kloppen." Een film van een vak laat zien hoe iemand die het geleerd heeft het doet, in die volgorde.
+Deze plaatjes staan in `src/pictures/vak/`, met gedeelde delen in `delen.tsx` (`Vat`: hand met onderarm om een handvat,
+`langs`: getallen langs momenten, `Tot`: wat er achter het gereedschap al klaar is).
+
+- Zoek eerst op hoe het hoort: volgorde, richting, hoek, welke kant van het gereedschap. Schrijf dat in de regel boven het plaatje.
+- Het gereedschap doet het werk: verf, lijm, lijn of spaan komt precies waar kwast, kam, potlood of beitel net is geweest.
+- Een zaag snijdt op de duw, en zakt per haal dieper. Een schaaf gaat los van het hout terug. Een boor draait rechtsom en
+  de groeven lopen naar de machine toe. Een nijptang rolt over zijn ronde bek. De luchtbel gaat naar de hoge kant.
+- Metselen: specie uitspreiden, steen erin, aandrukken tegen de vorige, uitgeperste specie afsnijden. De rei gaat van onder
+  naar boven. Aftekenen: vinkje, haak ertegen, lijn, kruis op het afval.
+- Zagen en meten met een stuk werk erbij: wat gezaagd wordt staat met zijn kop naar ons toe, het blad zakt erachter.
+- Een film duurt met zijn begin hooguit 5 seconden (test). Bekijk hem beeld voor beeld, ook de laatste.
+
 ### Safety signs are the real ones (26 December 2026)
 
 The owner asked whether the earplug sign was right, and to check that the signs exist. A sign in a picture is the sign that hangs on a real work floor: shape, colours and symbol as in ISO 7010, with GHS diamonds for substances. Lay it next to the real one before drawing. The shared pieces are in `src/pictures/echt/borden.tsx`:

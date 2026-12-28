@@ -1,6 +1,7 @@
 import { gereedschapsbord, klauwhamer } from '../echt/zesentwintigste';
 import type { JSX } from 'react';
-import { Hand, Move, PAL, SKIN } from '../kit';
+import { Hand, PAL, SKIN } from '../kit';
+import { Langs } from '../film';
 
 export default {
   // "terugzetten": to put back (in its place) — a tool board with the painted shapes of its tools:
@@ -10,11 +11,12 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       {gereedschapsbord()}
       {/* The hammer, put back by the hand */}
-      <Move kind="from" dx={22} dy={30} once>
+      {/* Up over the hooks, then down until the head rests on them */}
+      <Langs ms={3000} at={[80, 95]} weg={[[0, 24, 34, 14], [0.5, 1, -8, 0], [0.62, 0, -8, 0], [0.84, 0, 0, 0]]}>
         {klauwhamer()}
         {/* The fingers round the handle (5 December 2026, pose "rug": we see the back of the hand), the arm up from below */}
-        <Hand pose="rug" x={80} y={95} scale={0.78} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={36} />
-      </Move>
+        <Hand pose="rug" x={80} y={95} scale={0.78} skin={SKIN.bram} sleeve={[PAL.blue, PAL.blueShade]} arm={64} />
+      </Langs>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

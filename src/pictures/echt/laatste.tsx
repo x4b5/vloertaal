@@ -97,7 +97,9 @@ export const zetelhoes = teken('zetelhoes', (p) => {
 /* The scissor lift, its deck at z 232; (180, 216) in the box is where the worker's feet are. */
 const hoogR = kijk(300, 120, 360, { hoek: 24, neer: 9, ver: 1700 }, [20, 462, 428]);
 const HK = '#f0a81c';
-export const schaarOnder = teken('schaar-onder', (p) => {
+/** `h`: how far each pair of blades is open (the platform is three of them high). */
+export const schaarOnder = (h: number) => teken(`schaar-onder${h}`, (p) => {
+  const top = 3 * h - 150;
   const r = hoogR;
   grond(p, r, 300, 120, 224, 34);
   const wiel = (x: number, y: number) => { const [a, c] = r(x, y, 24); p.e(a + 7, c - 1, 24, 27, '#12171a').e(a, c, 25, 28, '#22292e').e(a, c, 16, 18, '#7f8c95').e(a - 1, c - 1, 13, 15, '#dfe5e8').e(a, c, 5, 6, '#39434a'); for (let i = 0; i < 5; i++) p.e(a + Math.cos(i * 1.257) * 9, c + Math.sin(i * 1.257) * 10, 1.8, 1.8, '#39434a'); };
@@ -108,26 +110,30 @@ export const schaarOnder = teken('schaar-onder', (p) => {
   wiel(50, 2); wiel(250, 2);
   // The scissors: two behind, two before
   for (const [y, k] of [[96, '#a87008'], [22, HK]] as const) for (let e = 0; e < 3; e++) {
-    const z = 72 + e * 50;
-    for (const [a, c] of [[[24, z], [276, z + 50]], [[276, z], [24, z + 50]]] as const) { const [q, s] = [r(a[0], y, a[1]), r(c[0], y, c[1])]; const g = a[0] > c[0]; p.l(`M${q.join(' ')}L${s.join(' ')}`, tint(k, -0.5), 15).l(`M${q.join(' ')}L${s.join(' ')}`, tint(k, g ? 0 : -0.14), 11.6).l(`M${q[0]} ${q[1] - 3}L${s[0]} ${s[1] - 3}`, tint(k, 0.5), 2.6); }
-    const [mx, my] = r(150, y, z + 25); p.e(mx, my, 7, 7, '#39434a').e(mx, my, 4.6, 4.6, '#dfe5e8');
-    for (const x of [24, 276]) { const [ex, ey] = r(x, y, z + 50); p.e(ex, ey, 7, 7, '#39434a').e(ex, ey, 4.4, 4.4, '#c3ced4'); }
+    const z = 72 + e * h;
+    for (const [a, c] of [[[24, z], [276, z + h]], [[276, z], [24, z + h]]] as const) { const [q, s] = [r(a[0], y, a[1]), r(c[0], y, c[1])]; const g = a[0] > c[0]; p.l(`M${q.join(' ')}L${s.join(' ')}`, tint(k, -0.5), 15).l(`M${q.join(' ')}L${s.join(' ')}`, tint(k, g ? 0 : -0.14), 11.6).l(`M${q[0]} ${q[1] - 3}L${s[0]} ${s[1] - 3}`, tint(k, 0.5), 2.6); }
+    const [mx, my] = r(150, y, z + h / 2); p.e(mx, my, 7, 7, '#39434a').e(mx, my, 4.6, 4.6, '#dfe5e8');
+    for (const x of [24, 276]) { const [ex, ey] = r(x, y, z + h); p.e(ex, ey, 7, 7, '#39434a').e(ex, ey, 4.4, 4.4, '#c3ced4'); }
   }
-  const [a, c] = [r(110, 60, 80), r(200, 60, 200)]; p.l(`M${a.join(' ')}L${c.join(' ')}`, '#12171a', 15).l(`M${a.join(' ')}L${c.join(' ')}`, '#dfe5e8', 7);
-  kist(p, r, [0, 0, 222], 300, 120, 12, '#4b565e');
+  const [a, c] = [r(110, 60, 80), r(200, 60, 200 + top)]; p.l(`M${a.join(' ')}L${c.join(' ')}`, '#12171a', 15).l(`M${a.join(' ')}L${c.join(' ')}`, '#dfe5e8', 7);
+  kist(p, r, [0, 0, 222 + top], 300, 120, 12, '#4b565e');
   // The far rails
   const rail = (x0: number, y0: number, x1: number, y1: number, z: number, w = 6, k = '#b57f08') => { const [q, s] = [r(x0, y0, z), r(x1, y1, z)]; p.l(`M${q.join(' ')}L${s.join(' ')}`, k, w); };
-  for (const x of [2, 100, 200, 298]) { const [q, s] = [r(x, 118, 234), r(x, 118, 334)]; p.l(`M${q.join(' ')}L${s.join(' ')}`, '#b57f08', 6); }
-  for (const z of [334, 286]) { rail(2, 118, 298, 118, z); rail(2, 2, 2, 118, z); }
-});
-export const schaarHek = teken('schaar-hek', (p) => {
+  for (const x of [2, 100, 200, 298]) { const [q, s] = [r(x, 118, 234 + top), r(x, 118, 334 + top)]; p.l(`M${q.join(' ')}L${s.join(' ')}`, '#b57f08', 6); }
+  for (const z of [334 + top, 286 + top]) { rail(2, 118, 298, 118, z); rail(2, 2, 2, 118, z); }
+})();
+
+export const schaarHek = (h: number) => teken(`schaar-hek${h}`, (p) => {
+  const top = 3 * h - 150;
   const r = hoogR;
   const buis = (a: [number, number, number], c: [number, number, number], w = 9) => { const [q, s] = [r(...a), r(...c)]; p.l(`M${q.join(' ')}L${s.join(' ')}`, '#8a5a04', w + 1.6).l(`M${q.join(' ')}L${s.join(' ')}`, HK, w).l(`M${q[0] - 1.6} ${q[1] - 1.8}L${s[0] - 1.6} ${s[1] - 1.8}`, '#ffe9a8', w * 0.28); };
-  p.op(zij(r, 250, 0), () => p.p('M0 0H300V17H0Z', '#d8702a').p('M0 0H300V2.4H0Z', '#ffd0a0')); p.op(voor(r, 250, 300), () => p.p('M0 0H120V17H0Z', '#8a3f0c'));
-  buis([298, 2, 334], [298, 118, 334]); buis([298, 2, 286], [298, 118, 286], 7); buis([298, 118, 250], [298, 118, 334]);
-  buis([2, 2, 286], [298, 2, 286], 7); for (const x of [2, 100, 200, 298]) buis([x, 2, 250], [x, 2, 334]); buis([2, 2, 334], [298, 2, 334], 10);
-  p.op(zij(r, 334, 0), () => p.p('M218 6H252V44H218Z', '#22292e').p('M221 9H249V26H221Z', '#59656d')); const [kx, ky] = r(235, 0, 306); p.e(kx, ky, 5, 5, '#e0402f').e(kx - 1, ky - 1, 2, 2, '#ffffff', { o: 0.7 });
-});
+  p.op(zij(r, 250 + top, 0), () => p.p('M0 0H300V17H0Z', '#d8702a').p('M0 0H300V2.4H0Z', '#ffd0a0')); p.op(voor(r, 250 + top, 300), () => p.p('M0 0H120V17H0Z', '#8a3f0c'));
+  buis([298, 2, 334 + top], [298, 118, 334 + top]); buis([298, 2, 286 + top], [298, 118, 286 + top], 7); buis([298, 118, 250 + top], [298, 118, 334 + top]);
+  buis([2, 2, 286 + top], [298, 2, 286 + top], 7); for (const x of [2, 100, 200, 298]) buis([x, 2, 250 + top], [x, 2, 334 + top]); buis([2, 2, 334 + top], [298, 2, 334 + top], 10);
+  p.op(zij(r, 334 + top, 0), () => p.p('M218 6H252V44H218Z', '#22292e').p('M221 9H249V26H221Z', '#59656d')); const [kx, ky] = r(235, 0, 306 + top); p.e(kx, ky, 5, 5, '#e0402f').e(kx - 1, ky - 1, 2, 2, '#ffffff', { o: 0.7 });
+})();
+/** Where the worker stands on it, in the 120 box. */
+export const schaarVloer = (h: number): [number, number] => { const [x, y] = hoogR(150, 60, 84 + 3 * h); return [x / 4, y / 4]; };
 
 /** Shelf waste: a broken jar of jam on the shelf. */
 export const plankje = teken('plankje', (p) => { p.p('M22 372H458L470 392H10Z', p.lin(0, 372, 0, 392, [0, '#dfe5e8'], [1, '#aab6bd'])).p('M10 392H470V416H10Z', p.lin(0, 392, 0, 416, [0, '#7f8c95'], [1, '#39434a'])).p('M40 396H120V412H40ZM196 396H276V412H196ZM360 396H440V412H360Z', '#ffffff').p('M48 401H96V404H48ZM204 401H252V404H204ZM368 401H416V404H368Z', '#39434a'); });
@@ -142,7 +148,7 @@ export const jampot = teken('jampot', (p) => {
 });
 
 /** The marking gauge: a stem with a pin through a block, on a plank with the line it scratches. */
-const merkR = kijk(400, 150, 26, { hoek: 26, neer: 34 }, [12, 468, 408]);
+export const merkR = kijk(400, 150, 26, { hoek: 26, neer: 34 }, [12, 468, 408]);
 export const merkplank = teken('merkplank', (p) => {
   const r = merkR;
   grond(p, r, 400, 150, 220, 60); kist(p, r, [0, 0, 0], 400, 150, 26, '#dcae72');

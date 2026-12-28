@@ -15,7 +15,6 @@ import drinkfles from './veilig2/drinkfles';
 import opbergen from './veilig2/opbergen';
 import dop from './veilig2/dop';
 import ruiken from './veilig2/ruiken';
-import blussen from './veilig2/blussen';
 import blusdeken from './veilig2/blusdeken';
 import openvuur from './veilig2/openvuur';
 import brandslang from './veilig2/brandslang';
@@ -38,7 +37,6 @@ export default {
   ...opbergen,
   ...dop,
   ...ruiken,
-  ...blussen,
   ...blusdeken,
   ...openvuur,
   ...brandslang,

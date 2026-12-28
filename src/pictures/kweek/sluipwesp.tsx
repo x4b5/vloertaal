@@ -1,6 +1,8 @@
-import { luisblad, sluipwesp } from '../echt/groei';
+import { luisblad, wesplijf, wesppoten, wespvlerk1, wespvlerk2 } from '../echt/groei';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { r1 } from '../kit';
+import { Film } from '../film';
+import { pose } from '../gang';
 
 export default {
   // "de sluipwesp": the parasitic wasp — a big slender black wasp with clear wings and long antennae
@@ -9,7 +11,19 @@ export default {
   'w.sluipwesp': () => (
     <g>
       {luisblad()}
-      <Move kind="slow" dx={-34} dy={-26} once>{sluipwesp()}</Move>
+      {/* She flies up, hangs in the air and comes down on the louse; the wings are still when she sits */}
+      <Film ms={3600} draw={(t) => {
+        const [x, y, d] = pose(t, [0, { p: [-70, -20, 14] }], [0.36, { p: [-20, -26, 6] }], [0.5, { p: [-17, -22, 8] }], [0.62, { p: [-18, -25, 6] }], [0.9, { p: [0, 0, 0] }], [1, { p: [0, 0, 0] }]).p;
+        const slag = t < 0.92 ? Math.sin(t * 150) : 0;
+        return (
+          <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(d)} 54 45)`}>
+            {wesppoten()}
+            <g transform={`rotate(${r1(26 * slag)} 53 44)`}>{wespvlerk1()}</g>
+            <g transform={`rotate(${r1(-20 * slag)} 55 46)`}>{wespvlerk2()}</g>
+            {wesplijf()}
+          </g>
+        );
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

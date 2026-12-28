@@ -1,5 +1,6 @@
 import { houtvuur, luchtstroom } from '../echt/vijftiende';
 import type { JSX } from 'react';
+import { Strijkt } from '../film';
 
 export default {
   // "de zuurstof": the oxygen (in the air; fire needs it) — a small fire on two crossed logs, and
@@ -9,8 +10,7 @@ export default {
     <g>
       {houtvuur()}
       {/* The air runs in to the foot of the fire from both sides */}
-      {luchtstroom()}
-      <g transform="translate(120 0) scale(-1 1)">{luchtstroom()}</g>
+      {[0, 1].map((k) => <g key={k} transform={k ? 'translate(120 0) scale(-1 1)' : undefined}><Strijkt n={3} ms={4000} dx={-9} op={[-4, 0]}>{luchtstroom()}</Strijkt></g>)}
     </g>
   ),
 } as Record<string, () => JSX.Element>;

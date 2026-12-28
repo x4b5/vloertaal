@@ -1,8 +1,5 @@
-import { nijptang } from './echt/tangen';
-import { tegelbank, tegelkras, tegelrails, tegelslede } from './echt/restjes';
-import { lijmkam, mixer } from './echt/apparaten';
 import { useId, type JSX } from 'react';
-import { Ground, Move, PAL, Shine, r1 } from './kit';
+import { Ground, PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 53 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -40,40 +37,10 @@ const line = (d: string, stroke: string, w: number, extra: { opacity?: number; c
   />
 );
 
-const range = (n: number) => Array.from({ length: n }, (_, i) => i);
-
 /** The trowel's blade seen from above: a point on the left, a straight back on the right. */
 const TROWEL = 'M12 82Q38 60 68 60Q73 60 74.5 65L79 82Q80 87 75 88Q42 94 12 82Z';
 
-/** The marks on one length of the folding ruler, its top edge at y: a long mark every fifth. */
-const rulerMarks = (y: number) =>
-  range(13)
-    .map((i) => `M${24 + i * 6} ${r1(y + 0.8)}V${r1(y + (i % 5 === 0 ? 5.5 : 3.2))}`)
-    .join('');
-
-/** One length of the folding ruler, its top edge at y, with marks and a steel end. */
-const rulerLength = (y: number, tipX: number) => (
-  <g>
-    <rect x="14" y={y} width="92" height="13" rx="2" fill={PAL.yellowShade} />
-    <rect x="14" y={y} width="92" height="9.8" rx="2" fill={PAL.yellow} />
-    {line(rulerMarks(y), PAL.brown, 1.4)}
-    <rect x={tipX} y={y} width="4.5" height="13" rx="1.5" fill={PAL.steel} />
-  </g>
-);
-
-/** A steel hinge of the folding ruler. */
-const hinge = (cx: number, cy: number) => (
-  <g>
-    <circle cx={cx} cy={cy} r="5.6" fill={PAL.steel} />
-    <circle cx={cx} cy={cy} r="2.2" fill={PAL.slate} />
-  </g>
-);
-
 export default {
-  // "de lijmkam": the notched trowel — a steel blade with square teeth and a wooden grip, standing
-  // on a white glue plate combed into ridges.
-  'w.lijmkam': lijmkam,
-
   'w.troffel': () => {
     const id = `tf-${useId().replace(/[^a-zA-Z0-9_-]/g, '')}`;
     return (
@@ -95,40 +62,4 @@ export default {
       </g>
     );
   },
-
-  // "de tegelsnijder": the tile cutter — big: a long blue base with a white tile on it, a steel rail on
-  // posts over it, and a red slide whose big orange lever is pressed down to score and snap the tile.
-  'w.tegelsnijder': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {tegelbank()}
-      {/* The scratch is drawn as the wheel runs along the tile */}
-      <Move kind="grow" grow={0.1}>{tegelkras()}</Move>
-      {tegelrails()}
-      <Move kind="from" dx={-34} dy={5}>{tegelslede()}</Move>
-    </g>
-  ),
-  'w.nijptang': () => nijptang(),
-
-  // "de mixer": the paddle mixer — a grey bucket of mortar; the steel shaft comes down into it, its
-  // flat spiral paddle half out of the mortar, and a curved arrow round it on the surface: it stirs.
-  'w.mixer': mixer,
-
-  'w.duimstok': () => (
-    <g>
-      <Ground cx={60} cy={100} rx={48} ry={4} />
-      {/* The folded middle length: same yellow, shade edge and marks as the others */}
-      <g transform="translate(60 60.25) rotate(-33.24)">
-        <rect x="-44.25" y="-6" width="88.5" height="12" fill={PAL.yellowShade} />
-        <rect x="-44.25" y="-6" width="88.5" height="9" fill={PAL.yellow} />
-        {line(range(13).map((i) => `M${-36 + i * 6} -5.2V${i % 5 === 0 ? -0.5 : -2.8}`).join(''), PAL.brown, 1.4)}
-      </g>
-      {rulerLength(23.5, 14)}
-      {/* The bottom length: on the intro card it folds open around its hinge, off the middle length */}
-      <Move kind="turn" turn={-32} at={[20, 88.5]}>
-        {rulerLength(82, 101.5)}
-      </Move>
-      {hinge(100, 30)}
-      {hinge(20, 88.5)}
-    </g>
-  ),
 } as Record<string, () => JSX.Element>;

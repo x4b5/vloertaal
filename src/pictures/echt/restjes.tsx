@@ -7,7 +7,7 @@ import { grond, kist } from './werkplaats';
 const los = (i: number, n: number) => ((((Math.sin(i * 12.9898 + 4.1) * 43758.5453) % 1) + 1) % 1) * n;
 
 /* The tray sealer: a steel table with a food tray in its mould, the hot head on two rods above it. */
-const sealR = kijk(210, 150, 190, { hoek: 32, neer: 20 }, [30, 452, 426]);
+export const sealR = kijk(210, 150, 190, { hoek: 32, neer: 20 }, [30, 452, 426]);
 const vak = (p: Teken, z: number, m: number, f: string, o = 1) => p.op(bovenop(sealR, z), () => p.p(`M${46 + m} ${34 + m}H${164 - m}Q${168 - m} ${34 + m} ${168 - m} ${38 + m}V${112 - m}Q${168 - m} ${116 - m} ${164 - m} ${116 - m}H${46 + m}Q${42 + m} ${116 - m} ${42 + m} ${112 - m}V${38 + m}Q${42 + m} ${34 + m} ${46 + m} ${34 + m}Z`, f, { o }));
 export const sealOnder = teken('seal-onder', (p) => {
   const r = sealR;
@@ -50,7 +50,7 @@ export const sealKop = teken('seal-kop', (p) => {
 });
 
 /* The tile cutter: two rails over a rubber bed, the wheel carriage with its long lever. */
-const snijR = kijk(300, 130, 70, { hoek: 30, neer: 26 }, [22, 462, 408]);
+export const snijR = kijk(300, 130, 70, { hoek: 30, neer: 26 }, [22, 462, 408]);
 export const tegelbank = teken('tegelbank', (p) => {
   const r = snijR;
   grond(p, r, 300, 130, 236, 46);
@@ -64,8 +64,6 @@ export const tegelbank = teken('tegelbank', (p) => {
   kist(p, r, [58, 14, 12], 190, 100, 9, '#cfd8d6');
   p.op(bovenop(r, 21), () => { p.p('M58 14H248V114H58Z', p.lin(...r(58, 114, 21), ...r(248, 14, 21), [0, '#ffffff'], [0.6, '#eef3f1'], [1, '#c3d0cd'])).p('M80 114L120 14H142L102 114Z', '#ffffff', { o: 0.75 }); });
 });
-/** The scratch the wheel leaves. */
-export const tegelkras = teken('tegelkras', (p) => p.op(bovenop(snijR, 21.2), () => p.p('M62 62.4H222V65H62Z', '#5f6b73').p('M62 65H222V66.4H62Z', '#ffffff')));
 export const tegelrails = teken('tegelrails', (p) => {
   const r = snijR;
   for (const x of [6, 276]) { kist(p, r, [x, 36, 12], 20, 58, 14, '#39434a'); kist(p, r, [x + 3, 42, 26], 14, 46, 26, '#c9d2d7'); }
@@ -74,12 +72,16 @@ export const tegelrails = teken('tegelrails', (p) => {
     p.l(`M${a.join(' ')}L${b.join(' ')}`, '#3f4a52', 13).l(`M${a.join(' ')}L${b.join(' ')}`, '#b7c2c9', 10).l(`M${a[0]} ${a[1] - 2}L${b[0]} ${b[1] - 2}`, '#ffffff', 3.4);
   }
 });
-export const tegelslede = teken('tegelslede', (p) => {
+export const tegelwagen = teken('tegelwagen', (p) => {
   const r = snijR;
   const [wx, wy] = r(214, 64, 26);
   p.e(wx, wy, 11, 13, '#39434a').e(wx, wy, 7, 9, '#dfe5e8').e(wx, wy, 2.4, 3, '#22292e');
   kist(p, r, [186, 40, 40], 56, 52, 20, '#d8402f');
   p.op(zij(r, 60, 40), () => { for (const x of [195, 233]) p.e(x, 10, 5, 5, '#5c120a').e(x, 10, 3.4, 3.4, '#dfe5e8'); });
+});
+/** Its lever, that turns about [214, 66, 60]. */
+export const tegelhefboom = teken('tegelhefboom', (p) => {
+  const r = snijR;
   const [a, b] = [r(214, 66, 60), r(292, 66, 118)];
   const w = Math.atan2(b[1] - a[1], b[0] - a[0]) * 57.3;
   p.e(a[0], a[1], 20, 10, '#5c120a');

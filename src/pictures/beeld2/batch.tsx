@@ -1,6 +1,8 @@
 import { mengvat, vatRek } from '../echt/apparaten';
 import type { JSX } from 'react';
-import { Ground, PAL, Shade } from '../kit';
+import { Ground, PAL, r1, Shade } from '../kit';
+import { Film } from '../film';
+import { zacht } from '../gang';
 
 /** A small white tub with a lid, filled from the batch, and its tag; (x, y) = bottom centre. */
 function Tub({ x, y, open = false }: { x: number; y: number; open?: boolean }) {
@@ -33,10 +35,16 @@ export default {
         {vatRek()}
         <g transform="translate(3 -3.4) scale(.58)">{mengvat(false)}</g>
         {/* The batch: four tubs, all alike */}
-        <Tub x={38} y={104} open />
-        <Tub x={61} y={104} />
-        <Tub x={84} y={104} />
-        <Tub x={107} y={104} />
+        {/* One after the other is filled, gets its lid and moves on */}
+        <Film ms={4400} draw={(t) => (
+          <>
+            <Tub x={38} y={104} open />
+            {[61, 84, 107].map((x, i) => {
+              const u = zacht(t, 0.7 - i * 0.3, 0.94 - i * 0.3);
+              return u > 0 && <Tub key={x} x={r1(38 + (x - 38) * u)} y={104} />;
+            })}
+          </>
+        )} />
       </g>
     );
   },

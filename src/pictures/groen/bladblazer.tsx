@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Blazer } from '../echt/snijden';
-import { Move, PAL } from '../kit';
+import { PAL, r1 } from '../kit';
+import { Film } from '../film';
 
 /** A leaf from its stalk at (x, y), `len` long, pointing `deg` degrees (0 = right), with its midrib. */
 const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: string) => (
@@ -21,11 +22,18 @@ export default {
       <g transform="translate(17.500 51.500) scale(.52)">{Blazer()}</g>
       <Figure who="bram" x={84} y={106} s={0.95} step={0.4} left expr="neutral" gaze={[1, 0.8]} near={[[15, -58], [24, -50]]} />
       {/* The air and the leaves blown out of the tube */}
-      <path d="M27 94L16 91M28 101L15 104" stroke={PAL.ice} strokeWidth="3.4" />
-      {/* Each leaf flies out from the mouth of the tube (33, 99) to where it is */}
-      <Move kind="from" dx={21} dy={29}>{leaf(12, 70, 16, -150, PAL.orange, PAL.orangeShade)}</Move>
-      <Move kind="from" dx={19} dy={2}>{leaf(14, 97, 15, 160, PAL.yellow, PAL.yellowShade)}</Move>
-      <Move kind="from" dx={7} dy={41}>{leaf(26, 58, 14, -120, PAL.clay, PAL.clayShade)}</Move>
+      <Film ms={3800} draw={(t) => (
+        <>
+          <path d="M27 94L16 91M28 101L15 104" stroke={PAL.ice} strokeWidth="3.4" strokeDasharray={t < 1 ? '6 5' : undefined} strokeDashoffset={r1(-99 * t)} />
+          {/* Each leaf is blown up out of the mouth of the tube (33, 99), tumbling, twice */}
+          {([[12, 70, 16, -150, PAL.orange, PAL.orangeShade], [14, 97, 15, 160, PAL.yellow, PAL.yellowShade], [26, 58, 14, -120, PAL.clay, PAL.clayShade]] as const).map(([x, y, l, h, a, b], i) => {
+            const q = t >= 1 ? 1 : (t * 2 + [0, 0.34, 0.6][i]) % 1;
+            const ver = t > 0.5 + (1 - [0, 0.34, 0.6][i]) / 2 - 0.001 && i ? 1 : q;
+            const u = 1 - (1 - ver) ** 1.7;
+            return <g key={x} opacity={ver < 0.06 ? 0 : 1} transform={`translate(${r1((33 - x) * (1 - u))} ${r1((97 - y) * (1 - u * u))}) rotate(${r1(-200 * (1 - u))} ${x} ${y})`}>{leaf(x, y, l, h, a, b)}</g>;
+          })}
+        </>
+      )} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

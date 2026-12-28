@@ -9,7 +9,6 @@ import { Box, Ground, Hand, Move, PAL, SKIN } from './kit';
 import { Glove } from './gear';
 import { vlees } from './echt/eten';
 import { bestelbus } from './echt/voertuigen';
-import { steekwagen } from './echt/rijwielen';
 
 /**
  * Word pictures, group 36 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -97,8 +96,6 @@ export default {
   // A lighter rim under the handle and the weight, so the dark iron reads on the dark card
   // (docs/tekenstijl.md, 5 December 2026).
   'w.zwaar': () => kogelgewicht(),
-  'w.steekwagen': steekwagen,
-
   // "de route": the route — a folded map with a dotted way from a dot to the pin
   'w.route': () => (
     <g>

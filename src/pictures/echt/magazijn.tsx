@@ -1,5 +1,4 @@
 import type { JSX } from 'react';
-import { Move } from '../kit';
 import { doos } from './doos';
 import { hoekje, prisma, stang, vel, wiel, type Punt } from './bouw';
 import { kijk, zij, type Plek } from './ruimte';
@@ -278,28 +277,16 @@ export const kinderwagen = teken('kinderwagen', (p) => {
 
 /* ---- Mowing the lawn ---- */
 
-export function Gazon({ maaier }: { maaier: () => JSX.Element }) {
-  return (
-    <g>
-      {gras()}
-      <Move kind="from" dx={-26}>
-        {snippers()}
-        <g transform="translate(-3 9) scale(.86)">{maaier()}</g>
-      </Move>
-      {hoogGras()}
-    </g>
-  );
-}
 const spriet = (x: number, y: number, h: number, l: number) => `M${x - 6} ${y}Q${x - 2 + l * 0.4} ${y - h * 0.6} ${x + l} ${y - h}Q${x + 5 + l * 0.3} ${y - h * 0.5} ${x + 6} ${y}Z`;
-const gras = teken('gazon', (p) => {
+export const gazon = teken('gazon', (p) => {
   p.p('M16 372L96 300H470L464 440H8Z', p.lin(0, 300, 0, 440, [0, '#8cc45e'], [1, '#4f9a3f']));
   p.p('M16 372L96 300H360L330 440H8Z', '#a6d672', { o: 0.5 });
   for (let i = 0; i < 90; i++) p.p(spriet(30 + ((i * 71) % 420), 330 + ((i * 37) % 104), 12, (i % 5) - 2), i % 2 ? '#3f8a3a' : '#b9e08a', { o: 0.6 });
 });
-const snippers = teken('snippers', (p) => {
+export const snippers = teken('snippers', (p) => {
   for (let i = 0; i < 16; i++) p.p(blok(20 + ((i * 47) % 90), 170 + ((i * 61) % 170), 17, 6, 3), i % 2 ? '#5fae4a' : '#8cc45e', { t: `rotate(${(i * 53) % 90} ${28 + ((i * 47) % 90)} ${173 + ((i * 61) % 170)})` });
 });
-const hoogGras = teken('hooggras', (p) => {
+export const hoogGras = teken('hooggras', (p) => {
   for (let i = 0; i < 46; i++) {
     const [x, y] = [404 + ((i * 29) % 70), 376 + ((i * 17) % 68)];
     p.p(spriet(x, y, 86 + ((i * 31) % 50), ((i * 7) % 22) - 11), ['#3f8a3a', '#57a848', '#2f7434', '#7cc05a'][i % 4]);

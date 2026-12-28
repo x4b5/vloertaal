@@ -3,7 +3,7 @@ import { blok, teken, tint, type Teken } from './teken';
 /** Things redrawn in the ninth group of the weaker pictures (26 December 2026). */
 
 /** The head of a screw from above, with its cross or its one slot; (x, y) its middle, `a` and `b` its half width and height. */
-function schroefkop(p: Teken, x: number, y: number, a: number, b: number, plat: boolean): void {
+export function schroefkop(p: Teken, x: number, y: number, a: number, b: number, plat: boolean): void {
   p.e(x, y + b * 0.16, a, b, '#5b6770').e(x, y, a, b, p.rad(x - a * 0.3, y - b * 0.4, a * 1.5, b * 1.5, [0, '#ffffff'], [0.5, '#ccd6dc'], [1, '#8896a0']));
   const w = a * 0.13;
   const v = b / a;
@@ -18,33 +18,40 @@ function schroefkop(p: Teken, x: number, y: number, a: number, b: number, plat: 
   p.in(`M${x - a} ${y}A${a} ${b} 0 0 1 ${x + a} ${y}A${a} ${b} 0 0 1 ${x - a} ${y}Z`, () => p.p(d, '#ffffff', { t: `translate(${a * 0.03} ${b * 0.05})` }).p(d, '#2c363d'));
 }
 
-/** A screwdriver upright in a screw in a plank; the round picture beside it shows the head of the screw from above. */
-const draaier = (plat: boolean, kleur: string) =>
+/** The plank the screw goes into. */
+export const schroefplank = teken('schroefplank', (p) => {
+  p.grond(226, 432, 210, 20, 0.42);
+  p.p('M30 366L118 312H420L352 366Z', p.lin(60, 366, 400, 312, [0, '#dcae72'], [1, '#c08a4c'])).p('M30 366H352V426H30Z', p.lin(0, 366, 0, 426, [0, '#c99458'], [1, '#97622f'])).p('M352 366L420 312V368L352 426Z', '#7d4e24');
+  p.l('M66 354H330M112 338H372M86 346C160 342 240 350 352 344M130 322H396', '#a87238', 1.8, { o: 0.6 }).l('M40 382C120 376 200 392 344 384M40 404C140 398 220 412 344 402', '#7d4e24', 2, { o: 0.45 });
+});
+/** The shank of the screw under its head at (188, 338), longer than ever shows. */
+export const schroefdraad = teken('schroefdraad', (p) => {
+  p.p('M176 340H200L196 420H180Z', p.lin(176, 0, 200, 0, [0, '#6d7a83'], [0.35, '#f4f7f8'], [1, '#4b565e']));
+  for (let i = 0; i < 8; i++) p.l(`M173 ${356 + i * 9}L203 ${350 + i * 9}`, '#5b6770', 3.6).l(`M174 ${354 + i * 9}L202 ${348 + i * 9}`, '#f4f7f8', 1.6);
+});
+/** A screwdriver upright in the head of its screw, without the ribs of its grip: they go round (vak/schroeven.tsx). */
+export const draaier = (plat: boolean, kleur: string) =>
   teken(`draaier${plat ? 'plat' : 'kruis'}`, (p) => {
-    p.grond(226, 432, 210, 20, 0.42);
-    p.p('M30 366L118 312H420L352 366Z', p.lin(60, 366, 400, 312, [0, '#dcae72'], [1, '#c08a4c'])).p('M30 366H352V426H30Z', p.lin(0, 366, 0, 426, [0, '#c99458'], [1, '#97622f'])).p('M352 366L420 312V368L352 426Z', '#7d4e24');
-    p.l('M66 354H330M112 338H372M86 346C160 342 240 350 352 344M130 322H396', '#a87238', 1.8, { o: 0.6 }).l('M40 382C120 376 200 392 344 384M40 404C140 398 220 412 344 402', '#7d4e24', 2, { o: 0.45 });
     schroefkop(p, 188, 338, 31, 12, plat);
     // The shaft, its tip in the screw
     const staal = p.lin(178, 0, 198, 0, [0, '#6d7a83'], [0.3, '#ffffff'], [0.55, '#b3c0c7'], [1, '#4b565e']);
     if (plat) p.p('M179 300L175 316L177 338H199L201 316L197 300Z', staal).p('M177 328H199V338H177Z', '#4b565e', { o: 0.5 });
     else p.p('M179 300L181 318L186 338H190L195 318L197 300Z', staal).l('M188 306V336', '#4b565e', 2.6).l('M183.500 312L187 334', '#ffffff', 1.4, { o: 0.8 });
     p.p('M179 206H197V304H179Z', staal);
-    // The collar and the grip: a waist for the fingers, soft ribs
+    // The collar and the grip: a waist for the fingers
     p.p('M172 190H204L200 212H176Z', p.lin(172, 0, 204, 0, [0, '#1c2327'], [0.35, '#66737b'], [1, '#12171a']));
     const d = 'M170 194C166 178 174 168 170 152C164 132 158 118 158 86C158 60 166 40 188 40C210 40 218 60 218 86C218 118 212 132 206 152C202 168 210 178 206 194Z';
     p.v(d, p.lin(158, 0, 218, 0, [0, tint(kleur, -0.3)], [0.28, tint(kleur, 0.35)], [0.5, kleur], [1, tint(kleur, -0.5)]), () => {
-      for (const [x, w] of [[167, 7], [184, 9], [203, 7]] as const) p.p(`M${x} 74Q${x + w / 2} 64 ${x + w} 74L${x + w - 1} 144Q${x + w / 2} 152 ${x + 1} 144Z`, '#20282d', { o: 0.86 }).l(`M${x + w + 1} 76V142`, tint(kleur, 0.55), 1.6, { o: 0.7 });
       p.p('M158 40H218V56Q188 66 158 56Z', '#20282d', { o: 0.9 }).gloed(176, 48, 14, 5, '#ffffff', 0.5);
     });
-    // The head from above, in a round picture
-    p.l('M218 330L278 262', '#2f86cf', 4).e(348, 176, 98, 98, '#1d5f9c').e(348, 173, 98, 98, '#2f86cf').e(348, 173, 88, 88, p.rad(330, 150, 100, 100, [0, '#e2b57b'], [1, '#c08a4c']));
-    p.l('M268 146C320 140 380 152 428 144M262 200C320 194 380 208 432 200', '#a87238', 2, { o: 0.5 });
-    p.gloed(352, 184, 78, 78, '#5a3516', 0.45);
-    schroefkop(p, 348, 173, 64, 64, plat);
   });
-export const kruisdraaier = draaier(false, '#eeb422');
-export const plattedraaier = draaier(true, '#d5352c');
+/** The round picture beside it, with the wood in it; the head of the screw from above, its middle at (348, 173). */
+export const schroeflens = teken('schroeflens', (p) => {
+  p.l('M218 330L278 262', '#2f86cf', 4).e(348, 176, 98, 98, '#1d5f9c').e(348, 173, 98, 98, '#2f86cf').e(348, 173, 88, 88, p.rad(330, 150, 100, 100, [0, '#e2b57b'], [1, '#c08a4c']));
+  p.l('M268 146C320 140 380 152 428 144M262 200C320 194 380 208 432 200', '#a87238', 2, { o: 0.5 });
+  p.gloed(352, 184, 78, 78, '#5a3516', 0.45);
+});
+export const kopBoven = (plat: boolean) => teken(`kopboven${plat ? 'plat' : 'kruis'}`, (p) => schroefkop(p, 348, 173, 64, 64, plat));
 
 /** A charging cable with a plug at both ends: one for the post, one for the car. */
 export const laadsnoer = teken('laadsnoer', (p) => {

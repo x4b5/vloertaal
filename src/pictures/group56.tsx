@@ -1,11 +1,7 @@
-import { Langs } from './film';
 import { verfblik } from './echt/zevenentwintigste';
-import { roerlat, verfemmer, verfrand } from './echt/slotronde';
-import { penseel, verfstreek } from './echt/huiselijk';
 import { kwastje, vaatje } from './echt/plaatsen';
 import type { JSX } from 'react';
-import { Ground, Move, PAL, Shine } from './kit';
-import { kwast } from './echt/spullen';
+import { Ground, PAL, Shine } from './kit';
 
 /**
  * Word pictures, group 56 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -33,9 +29,6 @@ import { kwast } from './echt/spullen';
  * stroke, a bare wooden slat, a yellow ring with a tail, a red pot with paint and a brush, in a hand.
  */
 
-/** Blue paint (de verf, de roerstok, the brush tips, the kettle): base, shade, highlight. */
-const PAINT = [PAL.sky, PAL.skyShade, PAL.ice] as const;
-
 /** An ellipse as a closed path (for shapes with a hole, filled with evenodd). */
 const oval = (cx: number, cy: number, rx: number, ry: number) =>
   `M${cx - rx} ${cy}A${rx} ${ry} 0 1 1 ${cx + rx} ${cy}A${rx} ${ry} 0 1 1 ${cx - rx} ${cy}Z`;
@@ -46,45 +39,6 @@ export default {
   'w.verf': () => (
     <g strokeLinejoin="round">
       {verfblik()}
-    </g>
-  ),
-
-  // "de kwast": the paintbrush — a wide flat brush lying level: a tall block of light bristles on
-  // the left with a blue dipped tip, a steel band narrowing to a long wooden handle with a hole.
-  'w.kwast': kwast,
-
-  // "het penseel": the small brush for corners — a green handle, thick at the band and tapering to
-  // its end, a steel band and a flat tuft that flares out, its tip in blue; a stroke of blue paint
-  // runs from the tip, so it is a brush and not a pen.
-  // On the intro card: the brush moves along and paints the stroke behind it.
-  'w.penseel': () => (
-    <g>
-      <Move kind="grow" grow={0.1}>{verfstreek()}</Move>
-      <Move kind="from" dx={-44} dy={6}>
-        <g transform="translate(0 -4) rotate(-42 60 60)">{penseel()}</g>
-      </Move>
-    </g>
-  ),
-
-  // "de roerstok": the stirring stick (round 8, 5 December 2026) — a flat wooden slat standing
-  // slanted in an open bucket of blue paint, an orange arrow going round it over the paint: stirring.
-  // Before, the slat alone with the arrow: without a bucket it read as a screw.
-  // On the intro card the slat swings through the paint, as the arrow goes.
-  'w.roerstok': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {verfemmer()}
-      {/* The back half of the stirring arrow, behind the slat */}
-      <path d="M36 46A26 7 0 0 1 86 46" fill="none" stroke={PAL.orange} strokeWidth="5" />
-      {/* The slat, standing in the paint */}
-      <Langs ms={3200} at={[62, 66]} weg={[[0, 0, 0, -16], [0.2, 0, 0, 12], [0.4, 0, 0, -16], [0.6, 0, 0, 12], [0.8, 0, 0, -16]]}>
-        {roerlat()}
-      </Langs>
-      {/* The paint closing round the slat, and the front half of the arrow with its head */}
-      <ellipse cx="61" cy="65" rx="8" ry="2.4" fill={PAINT[1]} />
-      <path d="M86 46A26 7 0 0 1 44 52.6" fill="none" stroke={PAL.orange} strokeWidth="5" />
-      <polygon points="46,45 32,52 46,59" fill={PAL.orange} stroke={PAL.orange} strokeWidth="2.6" />
-      {/* The rim in front */}
-      {verfrand()}
     </g>
   ),
 

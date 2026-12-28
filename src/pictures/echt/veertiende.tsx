@@ -77,8 +77,7 @@ export const preistengel = teken('preistengel', (p) => {
 });
 
 /** A wall plug of ribbed plastic with its screw half in it. */
-export const muurplug = teken('muurplug', (p) => {
-  p.grond(246, 318, 180, 18, 0.45);
+export const plugHuls = teken('muurplug', (p) => {
   p.g('rotate(-10 240 240)', () => {
     const rood = '#cf3a30';
     // The body: rings of shallow ribs, wings, a split
@@ -87,14 +86,18 @@ export const muurplug = teken('muurplug', (p) => {
     p.p('M258 236L404 233V247L258 246Z', '#5a0f0b').l('M258 234L404 231', tint(rood, 0.6), 2, { o: 0.7 });
     p.p('M286 190L322 166C332 164 336 172 330 180L312 194Z', p.lin(290, 160, 330, 196, [0, tint(rood, 0.45)], [1, tint(rood, -0.2)])).p('M286 292L322 314C332 316 336 308 330 300L312 288Z', tint(rood, -0.5));
     p.e(200, 240, 20, 60, tint(rood, -0.45)).e(192, 240, 20, 60, p.lin(172, 180, 212, 300, [0, tint(rood, 0.5)], [0.5, rood], [1, tint(rood, -0.4)])).e(191, 240, 10, 28, '#3d0a07');
-    // The screw
-    const staal = p.lin(0, 220, 0, 260, [0, '#8d99a1'], [0.3, '#ffffff'], [0.6, '#aab6bd'], [1, '#4b565e']);
-    p.p('M92 224H191V256H92Z', staal);
-    for (let x = 100; x < 186; x += 13) p.p(`M${x} 214L${x + 8} 216L${x + 15} 264L${x + 7} 266Z`, p.lin(0, 214, 0, 266, [0, '#dfe6e9'], [0.4, '#ffffff'], [1, '#59656d'])).l(`M${x + 9} 218L${x + 16} 262`, '#39434a', 2, { o: 0.6 });
-    p.p('M60 200C70 204 84 216 98 224V256C84 264 70 276 60 280Z', staal).e(60, 240, 14, 41, '#6d7a83').e(57, 240, 14, 40, p.lin(43, 200, 71, 280, [0, '#ffffff'], [1, '#93a1a9']));
-    p.p('M54 214H60L61 233L68 235V245L61 247L60 266H54L53 247L46 245V235L53 233Z', '#2c363d');
   });
 });
+/** The screw of the plug, long enough to go right through it, `h` turned in eighths. */
+export const plugSchroef = (h: number) => teken(`plugschroef${h}`, (p) => {
+  p.g('rotate(-10 240 240)', () => {
+    const staal = p.lin(0, 220, 0, 260, [0, '#8d99a1'], [0.3, '#ffffff'], [0.6, '#aab6bd'], [1, '#4b565e']);
+    p.p('M92 224H330L352 240L330 256H92Z', staal);
+    for (let x = 100 - h * 1.625; x < 326; x += 13) if (x > 90) p.p(`M${x} 214L${x + 8} 216L${x + 15} 264L${x + 7} 266Z`, p.lin(0, 214, 0, 266, [0, '#dfe6e9'], [0.4, '#ffffff'], [1, '#59656d'])).l(`M${x + 9} 218L${x + 16} 262`, '#39434a', 2, { o: 0.6 });
+    p.p('M60 200C70 204 84 216 98 224V256C84 264 70 276 60 280Z', staal).e(60, 240, 14, 41, '#6d7a83').e(57, 240, 14, 40, p.lin(43, 200, 71, 280, [0, '#ffffff'], [1, '#93a1a9']));
+    p.g(`translate(57 240) scale(.36 1) rotate(${h * 45}) scale(2.78 1) translate(-57 -240)`, () => p.p('M54 214H60L61 233L68 235V245L61 247L60 266H54L53 247L46 245V235L53 233Z', '#2c363d'));
+  });
+})();
 
 /** A clear bottle of brake fluid; its label shows a brake disc with its caliper. */
 export const remfles = teken('remfles', (p) => {
@@ -331,11 +334,12 @@ export const sproeifles = teken('sprayflacon', (p) => {
   });
   p.p('M98 322H250C252 344 260 350 260 372V396H88V372C88 350 96 344 98 322Z', p.lin(88, 0, 260, 0, [0, '#dfe6e9'], [0.3, '#ffffff'], [1, '#b7c3c9'])).p('M98 322H250L252 340H95Z', '#2d9a4b').l('M112 360H206M112 378H176', '#59656c', 6, { dash: '26 7', cap: 'butt' });
   p.l('M112 246C106 268 118 290 118 312', '#ffffff', 9, { o: 0.75 });
-  // Collar, head and trigger
-  p.p('M250 96C268 108 286 132 290 176C291 188 276 190 272 180C262 150 246 132 226 126Z', p.lin(230, 100, 290, 180, [0, '#ff7a63'], [0.5, '#d8352a'], [1, '#8e1912'])).l('M256 122L268 114M264 138L278 130M270 156L285 150', '#8e1912', 4, { o: 0.7 });
   p.p(blok(134, 146, 80, 40, 6), p.lin(134, 0, 214, 0, [0, '#ffffff'], [0.5, '#dfe6e9'], [1, '#8b99a1'])); for (let x = 142; x < 212; x += 9) p.l(`M${x} 152V180`, '#7b8a93', 2.5, { o: 0.7 });
   p.p('M112 92C108 64 128 50 156 48H262C280 48 290 56 300 64V104H252C232 106 222 118 214 146H138C132 126 116 116 112 92Z', p.lin(0, 48, 0, 146, [0, '#ffffff'], [0.5, '#eef2f4'], [1, '#a3b1b8'])).l('M130 74C136 62 148 60 164 60H250', '#ffffff', 6).l('M150 128C158 100 190 90 286 90', '#9fadb4', 3, { o: 0.8 });
   p.p(blok(298, 58, 30, 50, 7), p.lin(0, 58, 0, 108, [0, '#ff7a63'], [0.4, '#d8352a'], [1, '#8e1912'])).l('M308 62V104M317 62V104', '#8e1912', 2.5, { o: 0.7 });
+});
+export const sproeitrekker = teken('sprayflacon-sproeitrekker', (p) => {
+  p.p('M250 96C268 108 286 132 290 176C291 188 276 190 272 180C262 150 246 132 226 126Z', p.lin(230, 100, 290, 180, [0, '#ff7a63'], [0.5, '#d8352a'], [1, '#8e1912'])).l('M256 122L268 114M264 138L278 130M270 156L285 150', '#8e1912', 4, { o: 0.7 });
 });
 
 /** The fine mist out of the bottle of `sproeifles`. */

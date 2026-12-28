@@ -68,7 +68,12 @@ const traan = (p: Teken, x: number, y: number, lang: number, k = 1, buig = 0) =>
     p.l('M-6 6C-6 1 -4 -2 -2 -6', '#ffffff', 3).l('M4 15C7 13 8 11 8 8', '#ffffff', 2, { o: 0.7 });
   });
 });
-export const tranenAmina = teken('tranenamina', (p) => { traan(p, 208, 222, 52, 0.6, -5); traan(p, 283, 224, 34, 0.6, 3); });
+/** Tears that run down: `t` 0 to 1; they end where they hang in the still picture. */
+export const tranenAmina = (t = 1) => {
+  const ver = (n: number, a: number) => (t >= 1 ? 1 : Math.round(20 * ((t * n + a) % 1)) / 20);
+  const [a, b] = [ver(2, 0), ver(3, 0.4)];
+  return teken(`tranenamina${a}-${b}`, (p) => { if (a > 0.1) traan(p, 208, 222, 52 * a, 0.6, -5 * a); if (b > 0.1) traan(p, 283, 224, 34 * b, 0.6, 3 * b); })();
+};
 export const tranenHenk = teken('tranenhenk', (p) => { traan(p, 226, 246, 36, 0.62, -3); });
 
 /** A child's rucksack from the side, its back panel at x 0, its top at y 0: 62 wide, 110 high. */
@@ -95,13 +100,14 @@ export const vlieger = teken('vlieger', (p) => {
   p.l('M350 82L382 42', '#ffffff', 4, { o: 0.45 });
 });
 
-/** The edge of a table, a mug that tips over it and the coffee that flies out. */
-export const vallendeMok = teken('vallendemok', (p) => {
+/** The edge of a table, a mug that tips over it, and the coffee that flies out. */
+export const mokTafel = teken('moktafel', (p) => {
   p.p('M0 222H150C160 222 164 230 160 238L0 246Z', p.lin(0, 222, 0, 246, [0, '#e2b27a'], [1, '#c08a4e']));
   p.p('M0 246L160 238V256C158 262 154 264 148 264L0 272Z', p.lin(0, 240, 0, 272, [0, '#a5713a'], [1, '#7a5026']));
   p.l('M0 230C50 226 100 232 154 229', '#a5713a', 2.5, { o: 0.5 });
   p.p('M22 270L52 268L46 424H28Z', p.lin(22, 0, 52, 0, [0, '#b98650'], [0.5, '#96642f'], [1, '#6b4620']));
-  // The mug and its coffee, a normal mug beside the table
+});
+export const mokKoffie = teken('mokkoffie', (p) => {
   p.g('translate(58 88) scale(.64)', () => {
   // The coffee: one pour that breaks up into drops
   p.g('translate(-12 -4)', () => {
@@ -111,6 +117,10 @@ export const vallendeMok = teken('vallendemok', (p) => {
   p.p('M296 402C304 412 308 420 302 428C294 434 284 428 286 418C288 410 292 408 296 402Z', K).p('M248 408C254 416 256 422 252 428C246 432 238 428 240 420C242 414 246 414 248 408Z', K);
   p.p('M250 288C260 286 268 292 266 300C262 306 252 304 250 298Z', K);
   });
+  });
+});
+export const vallendeMok = teken('vallendemok', (p) => {
+  p.g('translate(58 88) scale(.64)', () => {
   // The mug, on its side with the mouth down to the right
   p.g('translate(182 298) rotate(118)', () => {
     p.l('M44 -22C80 -28 82 30 42 24', '#8f1d14', 15).l('M46 -20C74 -24 76 26 44 22', '#e2574a', 6);

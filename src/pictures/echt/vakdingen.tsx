@@ -1,6 +1,9 @@
 import { vel } from './bouw';
 import { kijk, voor, zij } from './ruimte';
 import { blok, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
+import { r1 } from '../kit';
 
 /** Shapes, measuring and places at work: solids, a corner, a floor area, a dock door, doors, steps (25 December 2026), in "Echt licht". */
 
@@ -50,16 +53,28 @@ export const vloervlak = teken('vloervlak', (p) => {
   const w = F(0, 0, 0); const o = F(VL, 0, 0); const r = F(VL, VB, 0); maat([w[0] - 6, w[1] + 40], [o[0] - 12, o[1] + 40]); maat([o[0] + 24, o[1] + 34], [r[0] + 20, r[1] + 28]);
 });
 
-/** A dock of a warehouse: a panelled wall, a blue sectional door in a black rubber seal, bumpers, a light and a lamp. */
-export const dock = teken('dock', (p) => {
+const dockmuur = teken('dock', (p) => {
   p.grond(240, 432, 214, 12); p.p(blok(30, 44, 420, 384, 3), p.lin(30, 44, 450, 428, [0, '#f6f8f9'], [0.6, '#cdd6da'], [1, '#98a5ad'])); let g = ''; for (let x = 52; x < 450; x += 22) g += `M${x} 44V428`; p.l(g, '#77858f', 1.6, { o: 0.45 }).p(blok(24, 34, 432, 16, 3), '#59646c').l('M26 36H454', '#c4ced4', 2);
   p.p('M92 76H388V318H92Z', p.lin(92, 0, 388, 0, [0, '#39434a'], [0.1, '#12181c'], [0.9, '#12181c'], [1, '#2d373e'])).p('M92 76H388L362 104H118Z', '#2d373e').p('M92 104L104 108V316H92ZM388 104L376 108V316H388Z', '#f2b632');
+});
+const dockluik = teken('dock-dockluik', (p) => {
   p.v(blok(118, 104, 244, 200), '#2f74b5', () => { for (let i = 0; i < 4; i++) { const y = 104 + i * 50; p.p(blok(118, y, 244, 49), p.lin(0, y, 0, y + 50, [0, '#6cb0e0'], [0.14, '#3f86c4'], [1, '#235a8c'])).l(`M118 ${y + 49}H362`, '#12334f', 2.4); if (i !== 1) for (const x of [128, 246]) p.p(blok(x, y + 11, 106, 28, 3), 'none', { stroke: '#1d4d78', sw: 2, o: 0.6 }); } for (let i = 0; i < 4; i++) p.p(blok(134 + i * 56, 164, 44, 26, 5), '#12334f').p(blok(137 + i * 56, 167, 38, 20, 4), p.lin(0, 167, 0, 187, [0, '#eaf6fb'], [1, '#8fc4de'])); p.p('M118 104H362V116H118Z', '#07090b', { o: 0.35 }); });
   p.p(blok(216, 286, 48, 8, 4), '#dfe5e8');
+});
+const dockvoor = teken('dock-dockvoor', (p) => {
   p.p('M92 304H388V326H92Z', '#f2b632'); for (let i = 0; i < 9; i++) p.p(`M${100 + i * 33} 304H${116 + i * 33}L${102 + i * 33} 326H${86 + i * 33}Z`, '#20282e'); p.p(blok(30, 326, 420, 102), p.lin(0, 326, 0, 428, [0, '#c4ced4'], [1, '#8b98a1'])).l('M30 328H450', '#eef3f4', 3); for (const x of [72, 368]) p.p(blok(x, 318, 40, 72, 5), '#07090b').p(blok(x, 316, 36, 70, 5), p.lin(x, 0, x + 40, 0, [0, '#59646c'], [1, '#1b2126'])).e(x + 18, 332, 5, 5, '#98a5ad').e(x + 18, 370, 5, 5, '#98a5ad');
   p.p(blok(42, 116, 38, 80, 6), '#20282e').e(61, 137, 13, 13, '#ff5a4a').gloed(61, 137, 30, 30, '#ff5a4a', 0.5).e(61, 174, 13, 13, '#1f5a31');
   p.l('M420 190V130L396 112', '#39434a', 9).p('M356 92L402 104L392 134L346 116Z', p.lin(356, 92, 392, 134, [0, '#f2b632'], [1, '#c68f12'])).p('M346 116L392 134L388 140L342 122Z', '#fff6c8').p(blok(410, 180, 22, 30, 3), '#59646c');
 });
+/** A dock of a warehouse: a panelled wall, a blue sectional door in a black rubber seal, bumpers, a light and a lamp. */
+export const dock = () => (
+  <>
+    {dockmuur()}
+    <clipPath id="dockluik"><path d="M29.500 26H90.500V77H29.500Z" /></clipPath>
+    <g clipPath="url(#dockluik)"><Film ms={3600} draw={(t) => <g transform={`translate(0 ${r1(-46 * (1 - zacht(t, 0.14, 0.86)))})`}>{dockluik()}</g>} /></g>
+    {dockvoor()}
+  </>
+);
 
 /** An oak room door in a white frame, closed; and the same frame open on a dark room, with its leaf apart. */
 const nerf = (p: Teken, x: number, y: number, w: number, h: number) => { for (let i = 0; i < 9; i++) p.l(`M${x + 8 + (i * (w - 16)) / 8} ${y + 4}C${x + 2 + (i * (w - 16)) / 8} ${y + h * 0.35} ${x + 14 + (i * (w - 16)) / 8} ${y + h * 0.6} ${x + 7 + (i * (w - 16)) / 8} ${y + h - 4}`, '#7d5028', 1.6, { o: 0.35 }); };

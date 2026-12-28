@@ -2,6 +2,9 @@ import { kijk, voor, zij } from './ruimte';
 import { vel } from './bouw';
 import { metselwerk } from './steen';
 import { blok, teken, tint, type Teken } from './teken';
+import { Film } from '../film';
+import { zacht } from '../gang';
+import { r1 } from '../kit';
 
 /** Work and home things of the last strict round (25 December 2026), in "Echt licht": a field, ice, a car lift, buckets, a tray, rings, a wreath, a hob, walls, a scrubber, a station. */
 
@@ -60,15 +63,39 @@ export const rouwkrans = teken('rouwkrans', (p) => {
 });
 
 /** A gas hob: two burners with blue flames under an iron grate, three knobs on the front. */
-export const gasfornuis = teken('gasfornuis', (p) => {
+const gasplaat = teken('gasfornuis', (p) => {
   p.grond(240, 424, 196, 14); p.p('M84 236H396L446 316H34Z', p.lin(0, 236, 0, 316, [0, '#8b98a1'], [0.5, '#dfe5e8'], [1, '#aab5bc'])).p(blok(34, 316, 412, 104, 5), p.lin(34, 316, 446, 420, [0, '#ffffff'], [0.4, '#c4ced4'], [1, '#77858f'])).l('M36 318H444', '#ffffff', 4).p(blok(34, 408, 412, 14, 4), '#39434a');
-  for (const x of [152, 328]) {
-    p.e(x, 282, 78, 24, '#59646c', { o: 0.5 }).e(x, 276, 44, 14, '#12181c').e(x, 268, 44, 14, '#39434a').e(x, 264, 34, 10, '#59646c');
-    for (let i = 0; i < 11; i++) { const a = Math.PI * (i / 10); const [u, v] = [x - Math.cos(a) * 46, 268 + Math.sin(a) * 13]; const s = 44 + ((i * 7) % 4) * 5; p.p(`M${u - 9} ${v}C${u - 13} ${v - s * 0.4} ${u - 3} ${v - s * 0.6} ${u + 1} ${v - s}C${u + 5} ${v - s * 0.6} ${u + 13} ${v - s * 0.4} ${u + 9} ${v}Z`, p.lin(0, v - s, 0, v, [0, '#9fdcff', 0.5], [0.4, '#3aa0ea', 0.9], [1, '#1b4fa8'])).p(`M${u - 4} ${v}C${u - 6} ${v - s * 0.25} ${u} ${v - s * 0.3} ${u + 1} ${v - s * 0.5}C${u + 2} ${v - s * 0.3} ${u + 6} ${v - s * 0.25} ${u + 4} ${v}Z`, '#d9f3ff', { o: 0.9 }); }
-    p.l(`M${x - 84} 292V224H${x + 84}V292M${x - 60} 212H${x + 60}M${x} 208V236M${x - 84} 224L${x - 60} 206M${x + 84} 224L${x + 60} 206`, '#12181c', 9).l(`M${x - 82} 221H${x + 82}`, '#77858f', 2.4);
-  }
-  for (const [x, a] of [[118, 0], [240, 62], [362, 62]]) p.e(x, 367, 27, 27, '#39434a', { o: 0.4 }).e(x, 363, 26, 26, p.lin(x - 26, 337, x + 26, 389, [0, '#77858f'], [1, '#12181c'])).e(x, 361, 20, 20, '#2d373e').p('M-4 -20H4V16H-4Z', '#aab5bc', { t: `translate(${x} 361) rotate(${a})` }).p('M-3 -19H3V-10H-3Z', a ? '#ff6a4a' : '#ffffff', { t: `translate(${x} 361) rotate(${a})` });
+  for (const x of [152, 328]) p.e(x, 282, 78, 24, '#59646c', { o: 0.5 }).e(x, 276, 44, 14, '#12181c').e(x, 268, 44, 14, '#39434a').e(x, 264, 34, 10, '#59646c');
+  for (const [x] of [[118, 0], [240, 0], [362, 0]]) p.e(x, 367, 27, 27, '#39434a', { o: 0.4 }).e(x, 363, 26, 26, p.lin(x - 26, 337, x + 26, 389, [0, '#77858f'], [1, '#12181c'])).e(x, 361, 20, 20, '#2d373e');
+  p.p('M-4 -20H4V16H-4Z', '#aab5bc', { t: 'translate(118 361)' }).p('M-3 -19H3V-10H-3Z', '#ffffff', { t: 'translate(118 361)' });
 });
+const gasvlam = (x: number) => teken(`gasvlam${x}`, (p) => {
+  for (let i = 0; i < 11; i++) { const a = Math.PI * (i / 10); const [u, v] = [x - Math.cos(a) * 46, 268 + Math.sin(a) * 13]; const s = 44 + ((i * 7) % 4) * 5; p.p(`M${u - 9} ${v}C${u - 13} ${v - s * 0.4} ${u - 3} ${v - s * 0.6} ${u + 1} ${v - s}C${u + 5} ${v - s * 0.6} ${u + 13} ${v - s * 0.4} ${u + 9} ${v}Z`, p.lin(0, v - s, 0, v, [0, '#9fdcff', 0.5], [0.4, '#3aa0ea', 0.9], [1, '#1b4fa8'])).p(`M${u - 4} ${v}C${u - 6} ${v - s * 0.25} ${u} ${v - s * 0.3} ${u + 1} ${v - s * 0.5}C${u + 2} ${v - s * 0.3} ${u + 6} ${v - s * 0.25} ${u + 4} ${v}Z`, '#d9f3ff', { o: 0.9 }); }
+})();
+const gasrooster = teken('gasrooster', (p) => {
+  for (const x of [152, 328]) p.l(`M${x - 84} 292V224H${x + 84}V292M${x - 60} 212H${x + 60}M${x} 208V236M${x - 84} 224L${x - 60} 206M${x + 84} 224L${x + 60} 206`, '#12181c', 9).l(`M${x - 82} 221H${x + 82}`, '#77858f', 2.4);
+});
+const gasknop = (x: number) => teken(`gasknop${x}`, (p) => { p.p('M-4 -20H4V16H-4Z', '#aab5bc', { t: `translate(${x} 361)` }).p('M-3 -19H3V-10H-3Z', '#ff6a4a', { t: `translate(${x} 361)` }); })();
+/** The knobs turn and the flames come up, first left, then right. */
+export const gasfornuis = () => (
+  <>
+    {gasplaat()}
+    <Film ms={4000} draw={(t) => (
+      <>
+        {[[152, 240, 0.06], [328, 362, 0.3]].map(([x, k, a]) => {
+          const s = zacht(t, a + 0.12, a + 0.24) * (1 + 0.07 * Math.sin(t * 43 + x) * Math.min(1, (1 - t) * 6));
+          return (
+            <g key={x}>
+              {s > 0.02 && <g transform={`translate(${x / 4} 69) scale(${(0.7 + 0.3 * s).toFixed(3)} ${s.toFixed(3)}) translate(${-x / 4} -69)`}>{gasvlam(x)}</g>}
+              <g transform={`rotate(${r1(62 * zacht(t, a, a + 0.14))} ${k / 4} 90.250)`}>{gasknop(k)}</g>
+            </g>
+          );
+        })}
+      </>
+    )} />
+    {gasrooster()}
+  </>
+);
 
 /** A black rubber mortar tub with two grips, full of grey mortar with a trowel's marks. */
 export const mortelkuip = teken('mortelkuip', (p) => {

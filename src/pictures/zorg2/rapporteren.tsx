@@ -1,6 +1,8 @@
 import type { JSX } from 'react';
-import { Move, PAL, SKIN, Shine } from '../kit';
+import { PAL, r1, Shine, SKIN } from '../kit';
 import { WritingHand } from '../handwerk';
+import { Film } from '../film';
+import { recht, zacht } from '../gang';
 
 export default {
   // "rapporteren": to report (write down what you saw) — the carer's hand writes with a pen on a report
@@ -17,13 +19,22 @@ export default {
         <path d="M25 32Q34 23 43 32Q34 41 25 32Z" fill={PAL.white} />
         <circle cx="34" cy="32" r="3.6" fill={PAL.ink} />
         <path d="M52 28H74M52 36H68" stroke={PAL.line} strokeWidth="2.8" />
-        <path d="M26 54H74M26 64H72M26 74H74M26 84H48" stroke={PAL.line} strokeWidth="2.8" />
+        <path d="M26 54H74M26 64H72" stroke={PAL.line} strokeWidth="2.8" />
         <Shine d="M20 96V50" color={PAL.ice} width={2.4} opacity={0.8} />
       </g>
       {/* The hand with the pen, at the end of the last line */}
-      <Move kind="fast" dx={-22}>
-        <WritingHand x={50} y={86} scale={0.74} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={90} />
-      </Move>
+      <Film ms={3600} draw={(t) => {
+        // Two lines: the first, back to the margin, then the last one
+        const [a, om, b] = [48 * recht(t, 0.04, 0.54), zacht(t, 0.54, 0.64), 22 * recht(t, 0.64, 0.94)];
+        const [x, y] = [26 + a * (1 - om) + b, 74 + 10 * om - 3 * Math.sin(Math.PI * om)];
+        const [c, s] = [Math.cos(-6 * Math.PI / 180), Math.sin(-6 * Math.PI / 180)];
+        return (
+          <>
+            <path transform="rotate(-6 54 60)" d={`M26 74H${r1(26 + a)}${b ? `M26 84H${r1(26 + b)}` : ''}`} stroke={PAL.line} strokeWidth="2.8" />
+            <WritingHand x={r1(54 + (x - 54) * c - (y - 60) * s)} y={r1(60 + (x - 54) * s + (y - 60) * c + (t < 1 ? 0.9 * Math.sin(t * 90) * (1 - om * (b ? 0 : 1)) : 0))} scale={0.74} skin={SKIN.jada} sleeve={[PAL.sky, PAL.skyShade]} arm={130} />
+          </>
+        );
+      }} />
     </g>
   ),
 } as Record<string, () => JSX.Element>;

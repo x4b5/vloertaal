@@ -10,9 +10,9 @@ import { staalblok } from './echt/werkplaats';
 import { Rook } from './echt/rook';
 import { afkoelen } from './echt/leiding';
 import type { JSX } from 'react';
-import { lassen } from './echt/vuur';
 import { Arrow, CurveArrow, Tick } from './kitMeer';
 import { Motion, Ground, Hand, Move, PAL, SKIN, Shade, Shine, r1, type Pt } from './kit';
+import { Film } from './film';
 
 /**
  * Word pictures, group 48 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -111,8 +111,6 @@ export default {
   // a blunt end (not a point).
   'w.bout': bout,
 
-  'w.lassen': lassen,
-
   // "de laskap": the welding helmet — a dark-blue shield for the whole face, with a small dark
   // green window to look through and a knob at each side. The navy rim for the dark card
   // (docs/tekenstijl.md, 5 December 2026).
@@ -154,9 +152,14 @@ export default {
       {afzuigkap()}
       {/* The smoke of the work: on the intro card it rises out of the work up to the hood (it is
           drawn first, so the bench and the work hide it at the start) */}
-      <Move kind="rise" dy={14}>
-        <Rook x={71} y={92} h={38} recht />
-      </Move>
+      <Film ms={4200} draw={(t) => (
+        <>
+          {[0, 0.5].map((f) => {
+            const q = (((t - 1) * 3 + f + 0.5) % 1 + 1) % 1;
+            return (t < 1 || f === 0) && <g key={f} opacity={t >= 1 ? 1 : r1(Math.min(1, q * 4, (1 - q) * 4) * 10) / 10} transform={`translate(0 ${r1(t >= 1 ? 0 : 16 - 32 * q)})`}><Rook x={71} y={92} h={38} recht /></g>;
+          })}
+        </>
+      )} />
       {werkbank()}
       <CurveArrow from={[26, 90]} to={[50, 66]} bend={-9} color={PAL.sky} width={7} head={12} />
     </g>

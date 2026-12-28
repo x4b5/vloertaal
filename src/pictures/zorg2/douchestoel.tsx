@@ -1,6 +1,7 @@
 import { douchestoel } from '../echt/thuis';
 import type { JSX } from 'react';
-import { Move, PAL } from '../kit';
+import { PAL } from '../kit';
+import { Valt } from '../film';
 
 
 export default {
@@ -12,11 +13,11 @@ export default {
       <g>
         {douchestoel()}
         {/* Water drops falling on it */}
-        <Move kind="from" dy={-22}>
+        <Valt h={46} n={4} vak={[20, 0, 84, 56]}>
           {[[40, 22], [62, 12], [84, 20], [52, 36], [76, 32]].map(([x, y], i) => (
             <path key={i} d={`M${x} ${y - 6}Q${x + 4} ${y} ${x + 3.4} ${y + 2.4}A3.4 3.4 0 0 1 ${x - 3.4} ${y + 2.4}Q${x - 4} ${y} ${x} ${y - 6}Z`} fill={PAL.sky} />
           ))}
-        </Move>
+        </Valt>
       </g>
     );
   },

@@ -1,10 +1,7 @@
 import { Strijkt } from './film';
-import { plakmuur, plakrol, plakstrook, plakverf } from './echt/zestiende';
-import { schilfers } from './echt/streng';
 import { stofhoop, handveger } from './echt/werkplaats';
-import { verfplank, krabber } from './echt/straat';
-import type { JSX, ReactNode } from 'react';
-import { Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import type { JSX } from 'react';
+import { Ground, PAL, Shade, Shine } from './kit';
 
 /**
  * Word pictures, group 57 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx.
@@ -61,72 +58,11 @@ function Grit({ x, y, w, h, step = 5.2, keep }: { x: number; y: number; w: numbe
   );
 }
 
-/**
- * Lays a tool flat on the floor, seen at a slant: children are drawn in plan (x along the tool,
- * z across it), turned by `turn` degrees and squashed in height, from the origin (ox, oy).
- * `scale` sizes them; `lift` draws them that many units higher (a thick part, or the depth edge underneath).
- */
-function Flat({ ox, oy, turn, scale = 1, lift = 0, children }: { ox: number; oy: number; turn: number; scale?: number; lift?: number; children: ReactNode }) {
-  const a = (turn * Math.PI) / 180;
-  const k = 0.62 * scale;
-  const m = [scale * Math.cos(a), k * Math.sin(a), -scale * Math.sin(a), k * Math.cos(a), ox, oy - lift].map((n) => Math.round(n * 1000) / 1000);
-  return <g transform={`matrix(${m.join(' ')})`}>{children}</g>;
-}
-
-/** The putty knife in plan: the blade (wide end at x 0), the ferrule and the oval handle. */
-const PK_BLADE = 'M0 -25Q0 -27 3 -27L42 -7V7L3 27Q0 27 0 25Z';
-const PK_FILLER = 'M5 -14Q12 -20 20 -12Q26 -4 20 6Q12 12 6 6Q2 -2 5 -14Z';
-const PK_HANDLE = 'M50 -6Q64 -10 84 -10Q97 -10 97 0Q97 10 84 10Q64 10 50 6Z';
-/** Where the putty knife lies: the blade's wide edge at the front left, the handle going back. */
-const PK_AT = { ox: 40, oy: 92, turn: -60, scale: 1.1 } as const;
-
 /** The sandpaper roll standing on its end: the body, then the unrolled strip in front. */
 const ROLL = { cx: 42, top: 26, bottom: 84, rx: 26, ry: 10 } as const;
 const STRIP = 'M30 92L96 80Q100 79.5 102 82L108 96Q109 99 105 99.6L34 104Z';
 
 export default {
-  // "het plamuurmes": the putty knife — lying flat, its blade towards us: a wide thin steel blade
-  // with a white dab of filler on it, a short ferrule and a thick orange handle going back. On the
-  // intro card it slides once along, blade first, as it spreads the filler.
-  'w.plamuurmes': () => (
-    <g strokeLinejoin="round">
-      <g transform="rotate(-47 66 66)">
-        <Ground cx={66} cy={68} rx={46} ry={7} />
-      </g>
-      <Strijkt dx={16} dy={-17} n={2} ms={2800} op={[6, 0]}>
-      {/* The handle and the ferrule, thick: underside first */}
-      <Flat {...PK_AT} lift={1}>
-        <path d={PK_HANDLE} fill={PAL.orangeShade} />
-        <rect x="40" y="-7" width="13" height="14" rx="2" fill={PAL.steel} />
-      </Flat>
-      <Flat {...PK_AT} lift={7}>
-        <path d={PK_HANDLE} fill={PAL.orange} />
-        <path d="M60 -4Q72 -6 86 -6" fill="none" stroke={PAL.orangeLight} strokeWidth="3.4" strokeLinecap="round" />
-      </Flat>
-      <Flat {...PK_AT} lift={4}>
-        <rect x="40" y="-7" width="13" height="14" rx="2" fill={PAL.mist} />
-      </Flat>
-      {/* The blade: its thin dark edge underneath, then the lit steel face */}
-      <Flat {...PK_AT} lift={-3.5}>
-        <path d={PK_BLADE} fill={PAL.slateDark} />
-      </Flat>
-      <Flat {...PK_AT}>
-        <Shade color={PAL.slate} opacity={0.35} at={[20, 36, 40, 16]}>
-          <path d={PK_BLADE} fill={PAL.steel} />
-        </Shade>
-        <path d="M8 -20L30 -9" fill="none" stroke={PAL.white} strokeWidth="4" strokeLinecap="round" opacity=".8" />
-      </Flat>
-      {/* The dab of filler on the blade */}
-      <Flat {...PK_AT} lift={1.5}>
-        <path d={PK_FILLER} fill={PAL.paperShade} />
-      </Flat>
-      <Flat {...PK_AT} lift={5}>
-        <path d={PK_FILLER} fill={PAL.white} />
-      </Flat>
-      </Strijkt>
-    </g>
-  ),
-
   // "het schuurpapier": the sandpaper — a red-brown roll standing on its end (the top shows the
   // rolled-up layers) with a strip unrolled in front of it, both covered in fine grit.
   'w.schuurpapier': () => (
@@ -150,40 +86,12 @@ export default {
     </g>
   ),
 
-  // "de verfkrabber": the paint scraper — lying flat, its blade towards us: a steel triangle with a
-  // hole on a thin shaft and a blue handle going back; flakes of old green paint at its edge.
-  'w.verfkrabber': () => (
-    <g strokeLinejoin="round" strokeLinecap="round">
-      {verfplank()}
-      <Strijkt dx={-24} dy={-10} n={3} ms={3000} op={[-2, -7]}>{krabber()}</Strijkt>
-      <Move kind="show">{schilfers()}</Move>
-    </g>
-  ),
   'w.stoffertje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(-2 -6)">{stofhoop()}</g>
       <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
         <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
       </Strijkt>
-    </g>
-  ),
-
-  // "afplakken": to mask off — a wall above a white skirting board: a hand runs a roll of blue painter's
-  // tape along the top of the skirting, the strip of tape behind it covers that edge; the green paint on
-  // the wall runs onto the tape, so the skirting stays clean. On the intro card the roll goes along the
-  // skirting and the tape grows behind it, then the paint. (No brush: "de kwast" is in the same lesson.)
-  // On the intro card it plays once and slowly (it happens once: a job with an end: taped, then painted).
-  'w.afplakken': () => (
-    <g>
-      {plakmuur()}
-      <Move kind="show">{plakverf()}</Move>
-      <Move kind="grow" grow={0.2} once>
-        {plakstrook()}
-      </Move>
-      <Move kind="slow" dx={-56}>
-        {plakrol()}
-        <Hand pose="hold" mirror x={105} y={86} rotate={-68} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={55} />
-      </Move>
     </g>
   ),
 

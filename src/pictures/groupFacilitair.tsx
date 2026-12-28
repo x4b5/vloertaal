@@ -32,7 +32,6 @@ import verwarming from './facilitair/verwarming';
 import airco from './facilitair/airco';
 import afvoer from './facilitair/afvoer';
 import verstopt from './facilitair/verstopt';
-import vervangen from './facilitair/vervangen';
 import deurklink from './facilitair/deurklink';
 import scharnier from './facilitair/scharnier';
 import gereedschapskist from './facilitair/gereedschapskist';
@@ -82,7 +81,6 @@ export default {
   ...airco,
   ...afvoer,
   ...verstopt,
-  ...vervangen,
   ...deurklink,
   ...scharnier,
   ...gereedschapskist,

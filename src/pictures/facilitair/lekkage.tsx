@@ -1,6 +1,6 @@
 import { sifon, lekdruppels } from '../echt/tiende';
 import type { JSX } from 'react';
-import { Move } from '../kit';
+import { Valt } from '../film';
 
 export default {
   // "de lekkage": the leak — under a sink: water drips from the nut of the trap into a red bucket, and
@@ -9,9 +9,9 @@ export default {
     <g strokeLinejoin="round">
       {sifon()}
       {/* The drops: on the intro card they fall from the coupling */}
-      <Move kind="drop" dy={-24}>
+      <Valt h={27} n={5} ms={3400} vak={[48, 52, 20, 31]}>
         {lekdruppels()}
-      </Move>
+      </Valt>
     </g>
   ),
 } as Record<string, () => JSX.Element>;

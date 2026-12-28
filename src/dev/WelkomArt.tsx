@@ -1,6 +1,6 @@
 import type { JSX } from 'react';
 import { Bust } from '../pictures/bust';
-import { lopendeband } from '../pictures/echt/werkvloer';
+import { Lopend, tweeDozen } from '../pictures/echt/werkvloer';
 import { Forklift } from '../pictures/echt/heffen';
 import { lightDrawing } from '../pictures/licht';
 import '../pictures/stof';
@@ -117,7 +117,7 @@ const kraan = teken('welkom-kraan', (p) => p.g(DIEP, () => {
 
 /** Every layer of the start screen, by the name of its file. */
 export const WELKOM: Record<string, () => JSX.Element> = {
-  werkvloer: () => <g opacity=".66">{vloer()}<g transform="translate(80 100) scale(.52)"><Forklift lift rechts /></g><g transform="translate(212 88) scale(.6)">{lopendeband()}</g></g>,
+  werkvloer: () => <g opacity=".66">{vloer()}<g transform="translate(80 100) scale(.52)"><Forklift lift rechts /></g><g transform="translate(212 88) scale(.6)"><Lopend>{tweeDozen()}</Lopend></g></g>,
   kraan: () => <g opacity=".82">{kraan()}</g>,
   // Behind: Amina and Henk; before them Bram and Jada. A team photo: everybody looks at you, nobody at Bram
   // (the owner, 25 December 2026), and he only lifts his hand.

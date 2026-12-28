@@ -1,15 +1,13 @@
 import { Doet, HANGT } from './doet';
 import { bouwplan } from './echt/veertiende';
 import { houtschroef } from './echt/dertiende';
-import { rechtlijn } from './echt/vijfde';
 import { houtplank } from './echt/huisspul';
 import { bouwplaats } from './echt/werkspul';
 import { keet } from './echt/gebouwtjes';
 import { Arrow } from './kitMeer';
-import { meetlint } from './echt/werkplaats';
+import { meetlintUit } from './echt/werkplaats';
 import { balk } from './echt/werkplaats';
 import { rolmaat } from './echt/dagelijks';
-import { waterpas } from './echt/werkvloer';
 import type { JSX } from 'react';
 import { Bust, HelmOp } from './bust';
 import { ExclaimMark } from './kitMeer';
@@ -48,10 +46,6 @@ export default {
     </g>
   ),
 
-  // "de waterpas": the spirit level — a long blue bar; in the middle a green glass with the
-  // bubble between two lines, a round glass at each end.
-  'w.waterpas': waterpas,
-
   // "meten": to measure — a plank with the tape along it, a hand on the case, and a double
   // arrow over the length that is measured. On the intro card the case is pulled to the right and
   // the tape runs out of it along the plank.
@@ -62,15 +56,10 @@ export default {
         <Arrow from={[70, 41.700]} to={[34, 34]} color={PAL.sky} width={6} head={12} />
         <Arrow from={[70, 41.700]} to={[110, 50]} color={PAL.sky} width={6} head={12} />
       </Move>
-      <Move kind="from" dx={24} dy={6}>
-        {meetlint()}
-      </Move>
+      {meetlintUit()}
     </g>
   ),
 
-  // "recht": straight, not crooked — a brick wall standing perfectly upright, a plumb line
-  // hanging exactly along it, and a tick.
-  'w.rechtlijn': rechtlijn,
 
   // "de plank": the plank — one bare wooden board seen at an angle, with its grain, a knot and
   // the rings on its sawn end.

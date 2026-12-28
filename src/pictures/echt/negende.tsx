@@ -98,18 +98,18 @@ export const gitaar = teken('gitaar', (p) => {
 });
 
 /** A thunderstorm: heavy clouds, the lit sky, a thin forked flash that strikes behind the trees. */
-export const onweer = teken('onweer', (p) => {
+export const onweer = (flits = true) => teken(`onweer${flits}`, (p) => {
   p.v(blok(36, 36, 408, 408, 12), p.lin(0, 36, 0, 444, [0, '#141c33'], [0.55, '#33446e'], [1, '#6c7fa6']), () => {
-    p.gloed(262, 200, 170, 210, '#cfdcff', 0.6);
+    if (flits) p.gloed(262, 200, 170, 210, '#cfdcff', 0.6);
     for (const [x, y, rx, ry, c] of [[80, 70, 110, 50, '#1c2436'], [220, 62, 130, 56, '#222b40'], [370, 74, 120, 54, '#1a2234'], [140, 104, 80, 30, '#2b3550'], [300, 110, 96, 30, '#313c5a'], [420, 118, 70, 26, '#28324c']] as const) p.p(`M${x - rx} ${y}C${x - rx} ${y - ry} ${x - rx * 0.4} ${y - ry} ${x} ${y - ry * 0.8}C${x + rx * 0.5} ${y - ry * 1.1} ${x + rx} ${y - ry * 0.7} ${x + rx} ${y}C${x + rx * 0.8} ${y + ry * 0.7} ${x + rx * 0.3} ${y + ry * 0.4} ${x} ${y + ry * 0.62}C${x - rx * 0.4} ${y + ry * 0.4} ${x - rx * 0.9} ${y + ry * 0.8} ${x - rx} ${y}Z`, c);
     const stam = 'M236 118L250 152L240 168L262 204L252 222L276 262L266 280L284 316L278 334L290 372';
     const tak = 'M262 204L296 226L292 244L318 268L316 286L332 304M252 222L222 246L224 262L198 288L200 306L186 322M276 262L304 284L302 300M240 168L214 184L210 200L188 212M296 226L324 230L336 246';
-    p.l(stam, '#b9ccff', 22, { o: 0.25 }).l(tak, '#b9ccff', 10, { o: 0.25 }).l(tak, '#e4ecff', 3.2).l(stam, '#c9d8ff', 8).l(stam, '#ffffff', 4.4);
-    p.gloed(290, 372, 70, 34, '#ffffff', 0.85);
+    if (flits) p.l(stam, '#b9ccff', 22, { o: 0.25 }).l(tak, '#b9ccff', 10, { o: 0.25 }).l(tak, '#e4ecff', 3.2).l(stam, '#c9d8ff', 8).l(stam, '#ffffff', 4.4);
+    if (flits) p.gloed(290, 372, 70, 34, '#ffffff', 0.85);
     let b = 'M36 444V392'; for (let i = 0; i <= 34; i++) b += `L${36 + i * 12} ${(388 - kans(i) * 22 - (i > 24 ? 16 : 0)).toFixed(1)}`; p.p(`${b}V444Z`, '#0f1826').p('M36 410C160 394 320 398 444 412V444H36Z', '#0a111b');
   });
   p.p(blok(36, 36, 408, 408, 12), 'none', { stroke: '#8fa3bd', sw: 5 });
-});
+})();
 
 /** A blue window envelope (the tax office) with its flap, on a coir mat. */
 export const blauweEnvelop = teken('blauweenvelop', (p) => {

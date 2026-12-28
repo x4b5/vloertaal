@@ -38,7 +38,6 @@ import asbest from './afval/asbest';
 import lekken from './afval/lekken';
 import gevarensymbool from './afval/gevarensymbool';
 import vat from './afval/vat';
-import balenpers from './afval/balenpers';
 import baal from './afval/baal';
 import persen from './afval/persen';
 import vastlopen from './afval/vastlopen';
@@ -88,7 +87,6 @@ export default {
   ...lekken,
   ...gevarensymbool,
   ...vat,
-  ...balenpers,
   ...baal,
   ...persen,
   ...vastlopen,

@@ -17,6 +17,7 @@ import { Bust } from './bust';
 import { handenOp } from './reiken';
 import { ambulance, politie } from './echt/voertuigen';
 import { koffie } from './echt/spullen';
+import { Film, Langs } from './film';
 
 /** Word pictures, group 13 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
 
@@ -108,18 +109,22 @@ export default {
       )))}
       <Shine d="M29 46Q29 38 36 37" width={3} opacity={0.35} />
       {/* Contactless waves */}
-      <Move kind="show" once>
-        <path d="M40 25Q48 18 56 25M34 19Q48 7 62 19" fill="none" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round" />
-      </Move>
+      <Film ms={2800} draw={(t) => (
+        <g fill="none" stroke={PAL.sky} strokeWidth="3.6" strokeLinecap="round">
+          {t > 0.52 && <path d="M40 25Q48 18 56 25" />}
+          {t > 0.66 && <path d="M34 19Q48 7 62 19" />}
+        </g>
+      )} />
       {/* Card */}
-      <Move kind="from" dx={22} dy={-18}>
+      <Langs ms={2800} weg={[[0, 34, -14, 12], [0.44, -1, 1, 0], [0.6, -1, 1, 0]]} at={[98, 40]}>
         <g transform="translate(-9 6) rotate(-24 98 40)">
           <rect x="76" y="27" width="44" height="28" rx="5" fill={PAL.navyShade} />
           <rect x="76" y="24" width="44" height="28" rx="5" fill={PAL.blue} />
           <rect x="82" y="31" width="10" height="8" rx="2" fill={PAL.yellow} />
           <path d="M82 46H100" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
+          <Hand pose="rand" x={131} y={43} rotate={-72} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={90} />
         </g>
-      </Move>
+      </Langs>
     </g>
   ),
 

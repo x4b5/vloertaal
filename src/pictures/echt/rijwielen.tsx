@@ -1,4 +1,3 @@
-import { Move } from '../kit';
 import { doos } from './doos';
 import { stang, vel, wiel, type Punt } from './bouw';
 import { kijk, voor, zij, type Plek } from './ruimte';
@@ -247,7 +246,7 @@ const winkelwagenArt = teken('winkelwagen', (p) => {
 
 export const winkelwagen = rijdt(winkelwagenArt, 'slow', -40, 0);
 
-const steekwagenArt = teken('steekwagen', (p) => {
+export const steekwagenArt = teken('steekwagen', (p) => {
   const r = kijk(230, 220, 420, { hoek: 40, neer: 12, ver: 1500 }, [50, 430, 424]);
   const R = '#cf3b2f';
   onder(p, r, 110, 110, 170, 38);
@@ -263,8 +262,3 @@ const steekwagenArt = teken('steekwagen', (p) => {
   wiel(p, r, 34, -4, 40, 40, { dik: 26 });
 });
 /** On the intro card it stands upright first, then tilts back on its wheel with the boxes. */
-export const steekwagen = () => (
-  <Move kind="turn" turn={8} at={[27, 98]}>
-    <g transform="rotate(-8 27 98)">{steekwagenArt()}</g>
-  </Move>
-);
