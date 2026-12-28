@@ -507,7 +507,7 @@ export default {
   'w.bel': () => (
     <g>
       {stuur()}
-      {/* A right hand round the grip, its back towards us: the thumb pushes the lever down and lets it come up, twice */}
+      {/* A right hand over the grip as the rider sees it: knuckles on top, the thumb under the bar on the lever (grip `stuur`, 28 December 2026: the owner found the flat hand wrong). It pushes the lever down and lets it come up, twice */}
       <Film ms={3200} draw={(t) => {
         const duw = [0.16, 0.5].reduce((s, a) => s + zacht(t, a, a + 0.1) - zacht(t, a + 0.13, a + 0.24), 0);
         const los = 1 - Math.min(1, duw);
@@ -516,7 +516,7 @@ export default {
         return (
           <>
             <g transform={`rotate(${r1(-7 * h)} 67.200 78.800)`}>{belhendel()}</g>
-            <Hand pose="stang" x={99} y={103} rotate={r1(-5 + 9 * h)} scale={0.98} skin={SKIN.bram} sleeve={[PAL.orange, PAL.orangeShade]} arm={36} />
+            <g transform={`rotate(${r1(3 * h)} 96 82)`}><Vat v="stuur" op={[95, 82]} as={0} s={1} arm={[22, 60]} wie={{ skin: SKIN.bram, kleur: [PAL.orange, PAL.orangeShade] }} /></g>
             {/* Ringing */}
             {klinkt && <path transform="translate(65.500 82) scale(.62) translate(-50 -81.500)" d="M22 62Q20.6 54 25 47M29.5 42.5Q34 38.6 39.5 38M65 42Q73 48 75 59" fill="none" stroke={PAL.orange} strokeWidth="6" strokeLinecap="round" />}
           </>
