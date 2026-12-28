@@ -90,18 +90,18 @@ export default {
   // "de kantine": the canteen — a table with a tray: a sandwich, an apple and a carton of milk
   'w.kantine': kantine,
 
-  // "de kleedkamer": the changing room — a coat and a hi-vis vest on hooks, a bench under them
+  // "de kleedkamer": the changing room — a coat and a hi-vis vest on hooks, a bench with work shoes under it, a row of lockers
   'w.kleedkamer': () => (
     <g>
       {kleedbank()}
       {/* Hook rail */}
-      <rect x="10" y="16" width="100" height="8" rx="3" fill={PAL.wood} />
-      <rect x="10" y="21" width="100" height="3" rx="1.5" fill={PAL.cardDark} />
-      <path d="M38 22V30M84 22V30" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
+      <rect x="8" y="16" width="78" height="7" rx="2" fill={PAL.wood} />
+      <rect x="8" y="20.6" width="78" height="2.4" rx="1.2" fill={PAL.cardDark} />
+      <path d="M29 21V29M66 21V29" stroke={PAL.steel} strokeWidth="3" strokeLinecap="round" />
       {/* Green work jacket on its hanger */}
-      <g transform="translate(9 25) scale(.5)">{stukken.werkhemd()}</g>
+      <g transform="translate(2 24) scale(.46)">{stukken.werkhemd()}</g>
       {/* Hi-vis vest */}
-      <Vest x={84} y={30} s={0.5} />
+      <Vest x={67} y={29} s={0.47} />
     </g>
   ),
 

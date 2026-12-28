@@ -1,4 +1,4 @@
-import { voorruit } from './echt/zevenentwintigste';
+import { autoruit, geveegd, wisser } from './echt/tweeendertigste';
 import { gevallenBlik, plas } from './echt/vijftiende';
 import { poetsdoek } from './echt/tiende';
 import { laadpaal, laadkabel } from './echt/negende';
@@ -8,7 +8,7 @@ import { motor } from './echt/alledag';
 import { Verfvlak } from './echt/verf';
 import type { JSX } from 'react';
 import { Arrow } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, Shine } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
 import { Auto } from './echt/voertuigen';
 import { motorkap } from './echt/weg';
 import { lamp, stoel } from './echt/spullen';
@@ -86,30 +86,15 @@ export default {
   'w.lamp': lamp,
 
 
-  // "de ruitenwisser": the windscreen wiper — a windscreen with raindrops on it; one wiper has
-  // wiped a clean arc.
+  // "de ruitenwisser": the windscreen wiper — the front of a red car from the corner, its windscreen
+  // full of rain; the wiper has wiped a clean arc.
   'w.ruitenwisser': () => (
     <g>
-      {voorruit()}
+      {autoruit()}
       {/* The wiped arc (on the intro card it appears once the wiper has swept) */}
-      <Move kind="show">
-        <path d="M17.5 53.5A46 46 0 0 1 87.7 59.6L59 79.1A11 11 0 0 0 42.2 78.2Z" fill="#e3f5ff" opacity=".6" />
-      </Move>
-      {/* Rain on the rest of the glass */}
-      <g fill={PAL.blue}>
-        <Drop x={90} y={32} s={11} color={PAL.blue} shine={PAL.ice} />
-        <Drop x={30} y={30} s={10} color={PAL.blue} shine={PAL.ice} />
-        <Drop x={96} y={64} s={11} color={PAL.blue} shine={PAL.ice} />
-        <Drop x={78} y={70} s={10} color={PAL.blue} shine={PAL.ice} />
-        <Drop x={24} y={66} s={10} color={PAL.blue} shine={PAL.ice} />
-      </g>
+      <Move kind="show">{geveegd()}</Move>
       {/* Arm and blade: on the intro card they sweep across from the left around the pivot */}
-      <Move kind="turn" turn={-80} at={[50, 86]}>
-        <path d="M50 86L69 63.400" stroke={PAL.steel} strokeWidth="3.4" strokeLinecap="round" />
-        <path d="M58.4 76L84.5 56.9" stroke={PAL.slateDark} strokeWidth="5.5" strokeLinecap="round" />
-      </Move>
-      <circle cx="50" cy="86" r="5" fill={PAL.slateDark} />
-      <Shine d="M24 34L22 48" opacity={0.6} width={3} />
+      <Move kind="turn" turn={-74} at={[53.75, 86]}>{wisser()}</Move>
     </g>
   ),
 

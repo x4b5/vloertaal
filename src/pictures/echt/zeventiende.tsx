@@ -247,17 +247,6 @@ const bus = (papier: boolean) => teken(papier ? 'stembus-papier' : 'stembus', (p
 });
 export const stembusVol = bus(true), stembusDicht = bus(false);
 
-/** The wall beside a closed door in a corridor, with the number of the room on it. */
-export const kamergang = teken('kamergang', (p) => {
-  p.v(blok(12, 26, 456, 416, 18), p.lin(12, 26, 468, 400, [0, '#f1ece0'], [1, '#d8cfbc']), () => {
-    p.p('M12 392H468V442H12Z', p.lin(0, 392, 0, 442, [0, '#59708a'], [1, '#7f97b0'])).p('M12 376H468V394H12Z', '#ffffff').l('M12 394H468', '#8b99a1', 2.4);
-    p.p('M46 56H274V394H46Z', '#8b99a1').p('M50 60H270V394H50Z', p.lin(50, 0, 270, 0, [0, '#ffffff'], [1, '#c3cdd2'])).p('M68 78H252V394H68Z', '#59656c');
-    p.p('M70 80H250V394H70Z', p.lin(70, 80, 250, 394, [0, '#d9a768'], [0.5, '#c48f52'], [1, '#a06c36'])); for (let i = 0; i < 11; i++) p.l(`M${80 + i * 16} 82C${84 + i * 16 + (i % 3) * 3} 180 ${76 + i * 16} 280 ${82 + i * 16} 392`, i % 2 ? '#8a5a2c' : '#ecc48a', 2, { o: 0.4 });
-    p.p(blok(70, 366, 180, 28), p.lin(0, 366, 0, 394, ...STAAL)); for (const y of [118, 318]) p.p(blok(62, y, 10, 34, 3), p.lin(62, 0, 72, 0, ...STAAL));
-    p.p(blok(216, 222, 22, 62, 6), p.lin(216, 0, 238, 0, ...STAAL)).p('M184 240H232V252H190C182 252 180 242 184 240Z', p.lin(0, 238, 0, 254, [0, '#ffffff'], [1, '#59656c'])).e(227, 268, 3.6, 3.6, '#14191c').p('M225.6 268H228.4L229.6 277H224.4Z', '#14191c');
-  });
-});
-
 /** The meadow and the laid table of the family behind the sheep: a cloth to the grass, a steaming pot, bowls and bread. */
 export const feestweide = teken('feestweide', (p) => {
   p.p('M14 420C10 330 70 262 170 250C280 236 420 240 462 300C474 340 472 392 462 422C330 432 130 432 14 420Z', p.lin(0, 240, 0, 430, [0, '#a8d46e'], [0.5, '#79b34c'], [1, '#4b8f37']));
