@@ -2,16 +2,15 @@ import { plastictas } from './echt/zevenentwintigste';
 import { kratGroenAchter, kratGroenVoor } from './echt/kratten';
 import { deurBlauw, zaakje } from './echt/panden';
 import { moerOpBout } from './echt/maten';
-import { Slag } from './kitMeer';
 import { hoed } from './echt/stoffen';
 import { Huis } from './echt/huis';
-import { ArmErbij } from './handen';
 import type { JSX, ReactNode } from 'react';
 import type { CharacterId } from '../components/Characters';
 import { Kop } from './leven/kop';
 import type { Emotion, Expr } from '../components/Faces';
-import { Motion, Sparkle, Ground, PAL, Shade, Shine, SKIN } from './kit';
+import { Motion, Sparkle, Ground, PAL, Shade, Shine } from './kit';
 import { Bust } from './bust';
+import { BustBody, type Reach } from './bustBody';
 import { eieren, ui } from './echt/eten';
 
 /**
@@ -23,24 +22,15 @@ import { eieren, ui } from './echt/eten';
 
 const r1 = (n: number) => Math.round(n * 10) / 10;
 
-/** The bust outline of the kit (Bust), for people in their own clothes. */
-const BUST = 'M25 134L26.5 109Q28.5 96.5 42 93.5H78Q91.5 96.5 93.5 109L95 134Z';
 
 /**
- * A cast head on clothes of the picture's own (`torso`, in the bust's 120 x 134 box), bottom
- * middle at (x, y); `hat` is drawn over the head in the same box.
+ * A cast head on other clothes: a jumper (`trui`, colour and shade) on the cast's own shoulders and arms, with
+ * `wear` over it (in the bust's 120 x 134 box); `hat` is drawn over the head in the same box.
  */
-function Person({ who, torso, hat, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion }: {
-  who: CharacterId; torso: ReactNode; hat?: ReactNode; x?: number; y?: number; scale?: number; expr?: Expr; emotion?: Emotion;
+function Person({ who, trui, wear, hat, reach, x = 60, y = 110, scale = 0.7, expr = 'neutral', emotion }: {
+  who: CharacterId; trui: [string, string]; wear?: ReactNode; hat?: ReactNode; reach?: Reach[]; x?: number; y?: number; scale?: number; expr?: Expr; emotion?: Emotion;
 }) {
-  return (
-    <g transform={`translate(${x} ${y}) scale(${scale}) translate(-60 -134)`}>
-      {torso}
-      <Slag d="M78 93.5Q91.5 96.5 93.5 109L95 134H84Z" />
-      <Kop who={who} expr={expr} emotion={emotion} bare={!!hat} />
-      {hat}
-    </g>
-  );
+  return <BustBody who={who} x={x} y={y} scale={scale} trui={trui} wear={wear} reach={reach} look="r" kop={() => <><Kop who={who} expr={expr} emotion={emotion} bare={!!hat} />{hat}</>} />;
 }
 
 /** The euro sign as strokes, centred on (cx, cy), `s` = radius of the C. */
@@ -207,10 +197,10 @@ export default {
         y={118}
         scale={0.74}
         expr="pleased"
-        torso={
+        trui={[PAL.red, PAL.redShade]}
+        reach={[{ side: 'r', x: 91, y: 93, elbow: [90, 114], pose: 'grip', rotate: 48, scale: 0.6 }]}
+        wear={
           <>
-            <path d={BUST} fill={PAL.red} />
-            <path d="M34 112H44V134H34ZM76 112H86V134H76Z" fill={PAL.redShade} opacity=".5" />
             {/* Dungarees: bib and straps */}
             <path d="M44 110H76V134H44Z" fill={PAL.blueShade} />
             <path d="M44 112L38 95M76 112L82 95" stroke={PAL.blueShade} strokeWidth="6" strokeLinecap="round" />
@@ -228,8 +218,6 @@ export default {
           </g>
         }
       />
-      {/* His hand round the pitchfork's handle */}
-      <ArmErbij from={[72, 103]} elbow={[84, 116]} to={[90, 92]} w={13} pose="grip" rotate={48} scale={0.5} skin={SKIN.bram} sleeve={[PAL.red, PAL.redShade]} />
     </g>
   ),
 
@@ -318,15 +306,7 @@ export default {
         y={118}
         scale={0.78}
         emotion="worried"
-        torso={
-          <>
-            <path d={BUST} fill={PAL.sky} />
-            {/* The scarf: a thick roll round the neck and one end hanging down */}
-            <path d="M34 98Q60 112 86 98L84 88Q60 98 36 88Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
-            <rect x="64" y="100" width="14" height="34" rx="4" fill={PAL.redShade} />
-            <path d="M66 126H76" stroke={PAL.red} strokeWidth="2.4" strokeLinecap="round" />
-          </>
-        }
+        trui={[PAL.sky, PAL.skyShade]}
         hat={
           <g>
             <path d="M36 34Q36 6 60 6Q84 6 84 34Z" fill={PAL.purple} />
@@ -336,6 +316,12 @@ export default {
           </g>
         }
       />
+      {/* The scarf: a thick roll round the neck and one end hanging down */}
+      <g transform="translate(60 118) scale(.78) translate(-60 -134)">
+        <path d="M36 96Q60 112 84 96L82 87Q60 98 38 87Z" fill={PAL.red} stroke={PAL.red} strokeWidth="6" strokeLinejoin="round" />
+        <rect x="64" y="100" width="14" height="34" rx="4" fill={PAL.redShade} />
+        <path d="M66 126H76" stroke={PAL.red} strokeWidth="2.4" strokeLinecap="round" />
+      </g>
     </g>
   ),
 
