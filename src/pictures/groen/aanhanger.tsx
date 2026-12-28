@@ -1,3 +1,4 @@
+import { Rol } from '../echt/bouw';
 import type { JSX } from 'react';
 import { Ground, Move, PAL, Shine, r1 } from '../kit';
 import { Kruin } from '../echt/groen';
@@ -39,6 +40,8 @@ export default {
         <path d="M46 86A14 14 0 0 1 74 86Z" fill={PAL.slate} />
         <circle cx="60" cy="92" r="11" fill={PAL.ink} />
         <circle cx="60" cy="92" r="4.4" fill={PAL.steel} />
+        {/* Four wheel nuts, so you see the wheel roll */}
+        <g transform="translate(60 92)"><Rol>{[0, 90, 180, 270].map((h) => <circle key={h} cy="-7" r="1.3" transform={`rotate(${h})`} fill={PAL.steel} />)}</Rol></g>
         </Move>
       </g>
     );
