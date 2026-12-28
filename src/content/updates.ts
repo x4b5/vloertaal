@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-28',
+    items: [
+      'Beweegt de tekening bij een nieuw woord? Tik op het ronde pijltje naast de tekening en je ziet de beweging nog een keer, zonder geluid.',
+    ],
+  },
+  {
     date: '2026-12-27',
     items: [
       'Nieuwe opnames: 266 woorden en 133 zinnen uit de nieuwste lessen, zoals gezin, eten, kleren, school, huren en gezondheid, hebben nu een echte opname in een mannenstem en een vrouwenstem. Eerder las de stem van je telefoon ze voor. De nieuwste gesprekken volgen later.',

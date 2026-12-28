@@ -480,6 +480,7 @@ const lang: HelpLanguageSource = {
     wordTimeHint: 'ንሓድሽ ቃል: ክንደይ ግዜ ንምርኣይ፣ ንምስማዕን ንምድጋሙን?', // nieuw, nalezen
     wordTimeLots: 'ብዙሕ ግዜ', // nieuw, nalezen
     wordTimeMore: 'ዝያዳ ግዜ', // nieuw, nalezen
+    watchAgain: { m: 'ደጊምካ ርአ', f: 'ደጊምኪ ርአዪ', x: 'ደጊምኩም ርአዩ' }, // nieuw, nalezen
     fromEarlier: 'ካብ ዝሓለፈ ትምህርቲ', // nieuw, nalezen
     wordTimeLess: 'ዝወሓደ ግዜ', // nieuw, nalezen
     wordTimeLittle: 'ቁሩብ ግዜ', // nieuw, nalezen

@@ -1,3 +1,4 @@
+import './pictures.css';
 import { homeFields } from '../lib/home';
 import { setReadAloudNow } from '../lib/readAloud';
 import { MoreDutch, MoreDutchLink } from '../components/MoreDutch';
