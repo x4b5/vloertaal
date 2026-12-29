@@ -11,7 +11,7 @@ export default {
     <g>
       <Strijkt dx={-24} n={4} ms={3000} zaag>
         {borstel()}
-        <Vat op={[92, 24]} as={-46} s={0.62} arm={[36, 44]} wie={JADA} />
+        <Vat op={[88, 28]} as={-46} s={1.05} arm={[36, 44]} wie={JADA} />
       </Strijkt>
     </g>
   ),

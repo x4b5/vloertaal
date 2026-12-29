@@ -130,7 +130,7 @@ export default {
   // pulls its rope down; it rings.
   // On the intro card: the hand pulls down along the rope, then the bell's ringing lines appear.
   'w.aandebel': () => (
-    <g>
+    <g transform="translate(12 0) scale(.8)">
       {belbalk()}
       <Film ms={3600} draw={(t) => {
         // She pulls the rope, three times: the bell swings on its strap and the clapper strikes
@@ -142,7 +142,7 @@ export default {
       <g transform={`translate(0 ${r1(trek)}) rotate(${r1(h * 1.4)} 58 118)`}>{belTouw()}</g>
       <g transform={`rotate(${r1(-h)} 58 26)`}>{scheepsbel()}</g>
       <g transform={`translate(0 ${r1(trek)})`}>
-        <Vat v="kam" op={[58, 111]} as={90} s={0.7} arm={[4, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.purple, PAL.purpleShade] }} />
+        <Vat v="kam" op={[58, 116]} as={90} s={1.05} arm={[4, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.purple, PAL.purpleShade] }} />
       </g>
           </>
         );

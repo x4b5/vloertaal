@@ -195,12 +195,12 @@ export default {
       const op = 17 * (1 - zacht(t, 0.34, 0.78));
       const los = 12 * (1 - zacht(t, 0, 0.26));
       return (
-        <g transform="translate(8 18) scale(.87)">
+        <g transform="translate(29 55) scale(.5)">
           {profielBand()}
           <g transform={zet(0, -los)}>
             <g transform={zet(0, -op)}>
               {profielPen()}
-              <Onderarm v="wijs" x={70} y={-10} rotate={-154} scale={0.7} el={[130, -60]} skin={SKIN.amina} kleur={AMINA.kleur} />
+              <Onderarm v="wijs" x={86.1} y={-49.4} rotate={-154} scale={2.07} el={[130, -160]} skin={SKIN.amina} kleur={AMINA.kleur} />
             </g>
             {profielHuis()}
           </g>

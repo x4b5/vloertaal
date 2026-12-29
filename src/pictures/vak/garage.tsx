@@ -172,14 +172,14 @@ export default {
       const v = t < 0.5 ? val : nog;
       const drup = t < 0.24 || (t > 0.5 && t < 0.7) ? 0 : Math.min(1, v * 8);
       return (
-        <g className="echt">
+        <g className="echt" transform="translate(26 32) scale(.6)">
           <Ground cx={93} cy={109} rx={22} ry={3.6} />
           <g transform={`translate(94 88.500) rotate(${r1(g)})`}>{smeertand()}</g>
           {drup > 0 && <path transform={`translate(102.500 ${r1(52 + (t < 0.5 ? v * 16 : v * 8))}) scale(${r1(drup)})`} d="M0 -4Q4 1.500 4 4.500A4 4 0 0 1 -4 4.500Q-4 1.500 0 -4Z" fill={PAL.yellowShade} stroke="#8a5a0c" strokeWidth=".5" />}
           {t > 0.48 && <ellipse cx="0" cy="0" rx="6" ry="2.4" fill="#d99a1c" opacity=".85" transform={`rotate(${r1(g)} 94 88.500) translate(101 70) rotate(20)`} />}
           <g transform={zet(0, 0, h, S)}>
             {oliekan()}
-            <Vat v="steel" op={[10.5, 47]} as={112} s={0.72} arm={[-60, 22]} wie={JADA} />
+            <Vat v="zijgreep" spiegel op={[10.5, 47]} as={-68} s={2} arm={[-60, -5]} wie={JADA} />
           </g>
         </g>
       );
