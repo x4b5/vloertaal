@@ -10,9 +10,11 @@ import { tint } from '../echt/teken';
 import { bosmaaier } from '../echt/tuin';
 import { krammetje } from '../echt/tweede';
 import { overval } from '../echt/werkplaats';
+import { Figure } from '../bust';
 import { Film } from '../film';
+import { loop } from '../gang';
 import { PAL, r1 } from '../kit';
-import { BRAM, Tot, Vat, langs, zet } from './delen';
+import { Tot, langs, zet } from './delen';
 
 /* Garden machines, and two things of the fitter: what turns, turns; what is cut, is cut where the blade is. */
 
@@ -99,20 +101,24 @@ export default {
   // "maaien": to mow — the mower goes into the long grass; behind it the grass is short, the cuttings fly out.
   'w.maaien': () => (
     <Film ms={4400} draw={(t) => {
-      const dx = langs(t, [0, -36], [0.06, -36], [0.92, 0], [1, 0])[0];
+      // A whole person walks behind the mower, both hands on the bar (29 December 2026)
+      const gaat = loop(t, { x: 24, s: 0.92, step: 0.8, n: 2 });
+      const dx = gaat.x - 24;
       return (
-        <g transform="translate(15 8) scale(.87)">
-          {gazon()}
+        <g>
+          <g transform="translate(15 8) scale(.87)">{gazon()}</g>
           <g transform={zet(dx, 0)}>
-            <g transform={zet(0, t < 0.94 ? Math.sin(t * 70) * 0.8 : 0)}>{snippers()}</g>
-            <g transform="translate(-3 9) scale(.86)">{maaier()}</g>
-            {/* Two hands push it by its bar: a mower does not mow by itself (28 December 2026) */}
-            <Vat v="kam" op={[6, 21]} as={180} s={0.42} arm={[-60, 40]} wie={BRAM} />
-            <Vat v="kam" op={[18, 17.5]} as={180} s={0.42} arm={[-60, 44]} wie={BRAM} />
+            <g transform="translate(40 44) scale(.6)">
+              <g transform={zet(0, t < 0.94 ? Math.sin(t * 70) * 0.8 : 0)}>{snippers()}</g>
+              <g transform="translate(-3 9) scale(.86)">{maaier()}</g>
+            </g>
           </g>
-          <Tot id="gras" x={97 + dx} w={160}>
-            {[-34, -17, 0].map((x) => <g key={x} transform={zet(x, 0)}>{hoogGras()}</g>)}
-          </Tot>
+          <g transform="translate(15 8) scale(.87)">
+            <Tot id="gras" x={97 + dx / 0.87} w={160}>
+              {[-34, -17, 0].map((x) => <g key={x} transform={zet(x, 0)}>{hoogGras()}</g>)}
+            </Tot>
+          </g>
+          <Figure who="bram" x={gaat.x} gang={gaat.gang} y={104} s={0.92} step={0.8} expr="neutral" gaze={[1, 0.3]} near={[[8, -52], [22, -50]]} far={[[12, -54], [26, -51]]} />
         </g>
       );
     }} />
