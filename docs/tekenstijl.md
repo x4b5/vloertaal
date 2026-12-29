@@ -1243,5 +1243,13 @@ His rules, all from that plate:
   (`open` and `rest` in the tracer), never a thumb laid in front.
 - A drill that is shown mirrored gets its lettering mirrored back (`boorArt(…, om)`).
 
+**Which grip where** (second round, about 40 pictures): `Vat` without `v` is `steel`, for a long handle or a stick (rake, mop,
+spoon) and where the thumb steers (snap-off knife: thumb on the slide). A handle you hold from the front, with the arm from
+below or above, gets `reling` (floats on a wall, the straightedge, mixer, a lever, the bike pump). Screwdrivers, hammers,
+mallets and knives get `vuist`; pliers `tang`; a compass `pincet`; anything with a trigger `pistool`. If the thumb points to
+the free end, turn the grip: `as` plus 180 and `spiegel`, so the arm stays on its side. `kam`, `mes` and `zaag` stay only
+where the viewer really sees the back of the hand or the fingers through a closed handle (plane, saws). `sleutel` is only
+left for the moving people (`Lijf`).
+
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

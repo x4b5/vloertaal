@@ -48,7 +48,7 @@ export default {
           <path d="M34 30L52 33Q55 40 51 45L36 45Z" fill={PAL.steel} />
           <path d="M36 45L51 45Q53 43 53 40L38 38Z" fill={PAL.mist} />
           {/* The hand over the handle, the arm from above (29 December 2026) */}
-          <Vat v="boven" op={[18, 37]} as={180} s={0.9} arm={[-30, -60]} spiegel wie={AMINA} />
+          <Vat v="veger" op={[18, 37]} as={180} s={0.9} arm={[-30, -60]} wie={AMINA} />
         </g>
       </Langs>
     </g>

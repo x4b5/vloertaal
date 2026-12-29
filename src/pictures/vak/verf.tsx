@@ -112,7 +112,7 @@ export default {
           {kuipVoor()}
           <g transform={zet(0, y)}>
             {mixerHuis()}
-            {[0, 1].map((k) => <g key={k} transform={k ? "translate(120 0) scale(-1 1)" : undefined}><Vat v="kam" op={[90, 7.5]} as={0} s={0.86} arm={[10, -80]} wie={HENK} /></g>)}
+            {[0, 1].map((k) => <g key={k} transform={k ? "translate(120 0) scale(-1 1)" : undefined}><Vat v="reling" op={[90, 7.5]} as={0} s={0.86} arm={[10, -80]} wie={HENK} /></g>)}
           </g>
         </g>
       );
@@ -130,7 +130,7 @@ export default {
           {[0, 1].map((i) => <path key={i} d={`M${r1(56 + x)} ${r1(64 + y)}Q${r1(48 - i * 6)} ${r1(60 + i * 3)} ${r1(60 - x * 1.4 - i * 9)} ${r1(63 - y * 1.5 + i * 1.5)}`} fill="none" stroke="#a9dcf7" strokeWidth="1.3" opacity=".8" />)}
           <g className="echt" transform={zet(x, y, 9 * Math.cos(a) - 9, [62, 64])}>
             {roerlat()}
-            <Vat v="sleutel" op={[69, 21]} as={-77} s={0.9} arm={[64, 14]} wie={AMINA} />
+            <Vat spiegel op={[69, 21]} as={103} s={0.9} arm={[64, 14]} wie={AMINA} />
           </g>
           <ellipse cx={r1(61 + x)} cy={r1(65 + y)} rx="8" ry="2.4" fill={PAL.skyShade} />
           {verfrand()}

@@ -129,7 +129,7 @@ const voegen = (t: number) => {
     <g className="echt">
       {voegmuur()}
       <Tot id="voeg" w={vol + 18}>{voeg()}</Tot>
-      <Vat v="sleutel" op={[bx - 12, by + 13]} as={90} s={0.7} arm={[-62, 26]} wie={JADA} />
+      <Vat v="steel" op={[bx - 12, by + 13]} as={90} s={0.7} arm={[-62, 26]} wie={JADA} />
       <g transform={zet(bx - 12, by)}>
         {voegbord()}
         <path d={`M-17 -1.6Q-16 ${r1(-9 * rest - 2)} -4 ${r1(-11 * rest - 2)}Q10 ${r1(-10 * rest - 2)} ${r1(14 + 4 * rest)} -1.6Q0 .8 -17 -1.6Z`} fill="#c3beb4" />

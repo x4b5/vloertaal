@@ -127,7 +127,7 @@ export default {
           <g className="echt">
             {hendelkast()}
             <g transform={zet(0, 0, h, P)}>{hendelArm()}</g>
-            <Vat v="sleutel" op={[P[0] + gx, P[1] + gy]} as={-40.5 + h} s={0.95} arm={[42, 60]} wie={HENK} />
+            <Vat v="steel" op={[P[0] + gx, P[1] + gy]} as={-40.5 + h} s={0.95} arm={[42, 60]} wie={HENK} />
           </g>
         );
       }} />

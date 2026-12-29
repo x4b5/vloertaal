@@ -164,13 +164,13 @@ export default {
       <CurveArrow from={[101, 72]} to={[84, 104]} bend={-10} color={PAL.sky} width={6} head={10} />
       <Film ms={3600} draw={(t) => {
         const h = -trek(t) * 23;
-        const m = omDing('sleutel', [97, 38], -34, 0.94);
+        const m = omDing('steel', [97, 38], 146, 0.94, true);
         const p = draai([m.x - 31, m.y - 82.5], h);
         const w: Pt = [31 + p[0], 82.5 + p[1]];
         return (
           <>
             <g transform={`rotate(${r1(h)} 31 82.5)`}>{momentsleutel()}</g>
-            <Onderarm v="sleutel" x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[m.x + 30, m.y + 62]} skin={SKIN.bram} kleur={[PAL.blueLight, PAL.blue]} />
+            <Onderarm v="steel" spiegel x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[m.x + 30, m.y + 62]} skin={SKIN.bram} kleur={[PAL.blueLight, PAL.blue]} />
           </>
         );
       }} />

@@ -141,7 +141,7 @@ export default {
             <g transform={zet(dx, dy)}>
               {toorts()}
               <g transform={t < 1 ? zet(0, 0, los(Math.round(t * 60)) * 40 - 20, [NAAD[0] / 4, NAAD[1] / 4]) : undefined} opacity={t < 1 ? 0.75 + 0.25 * los(Math.round(t * 75) + 5) : undefined}>{boog()}</g>
-              <Vat op={[91, 35]} as={-15} s={0.9} arm={[46, 50]} wie={HENK} />
+              <Vat spiegel op={[91, 35]} as={165} s={0.9} arm={[46, 50]} wie={HENK} />
             </g>
           </g>
         );
@@ -200,7 +200,7 @@ export default {
           {boorHuis()}
           <g transform={zet(0, 0, (u - 0.45) * 130, [88, 38])}>{boorHendel()}</g>
           {/* A hand round the lever's knob: it pulls the lever down and lets it come up again */}
-          {(() => { const h = (u - 0.45) * 130; const d = draai([19, -4.5], h); return <Vat op={[88 + d[0], 38 + d[1]]} as={-14 + h * 0.5} s={0.62} arm={[46, 40]} wie={BRAM} />; })()}
+          {(() => { const h = (u - 0.45) * 130; const d = draai([19, -4.5], h); return <Vat v="reling" spiegel op={[88 + d[0], 38 + d[1]]} as={166 + h * 0.5} s={0.62} arm={[46, 40]} wie={BRAM} />; })()}
         </g>
       );
     }} />
@@ -269,7 +269,7 @@ export default {
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
               <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="kam" op={[30, 76]} as={300} s={2.4} arm={[-30, -60]} wie={AMINA} />
+              <Vat v="tang" spiegel op={[30, 76]} as={120} s={1.6} arm={[-30, -60]} wie={AMINA} />
             </g>
           </g>
         </g>
@@ -292,7 +292,7 @@ export default {
           <g transform={zet(uit ? 0.3 * Math.sin(t * 300) : 0, y, h, [68, 60])}>
             <path d="M68 12C67 -2 78 2 84 -8" fill="none" stroke={PAL.greenShade} strokeWidth="5" /><path d="M67 12C66 -2 77 2 83 -8" fill="none" stroke={PAL.green} strokeWidth="2.6" />
             <g transform="translate(68 41) rotate(90) scale(.76)">{luchtschroever()}</g>
-            <Vat v="kam" op={[67, 36]} as={-90} s={1} arm={[-60, 6]} wie={BRAM} />
+            <Vat v="reling" spiegel op={[67, 36]} as={90} s={1} arm={[-60, 6]} wie={BRAM} />
           </g>
         </g>
       );
@@ -311,7 +311,7 @@ export default {
           <g transform={zet(49.4 + x + Math.abs(tik) * 0.6, 49.6 + tik * 0.4, tik * 0.6, [40, 10])}>
             {slagsleutel()}
             {aan && [0, 1].map((i) => <path key={i} d={`M1.5 ${r1(-3.3 + (((t * 34 + i / 2) % 1) * 6.6))}H8`} stroke="#4b565e" strokeWidth="1" />)}
-            <Vat v="zaag" op={[42, 18]} as={76} s={0.78} arm={[60, 30]} wie={BRAM} />
+            <Vat v="pistool" spiegel op={[42, 18]} as={256} s={0.78} arm={[60, 30]} wie={BRAM} />
           </g>
         </g>
       );
@@ -351,7 +351,7 @@ export default {
           </g>
           <ellipse cx={c[0]} cy={c[1] + 2} rx="10" ry="8.6" fill="#7f150c" /><ellipse cx={c[0]} cy={c[1]} rx="10" ry="8.6" fill="#d9402f" />
           <g transform={`translate(${c[0]} ${c[1]}) scale(1 .72) rotate(${r1(g)})`}><path d="M5 0L2.5 4.3H-2.5L-5 0L-2.5 -4.3H2.5Z" fill="#a9b4bb" /><circle r="2.2" fill="#59646c" /></g>
-          <Vat v="mes" op={mid} as={h * 0.9} s={0.86} arm={[34, -60]} wie={HENK} />
+          <Vat v="reling" spiegel op={mid} as={h * 0.9 + 180} s={0.86} arm={[34, -60]} wie={HENK} />
         </g>
       );
     }} />

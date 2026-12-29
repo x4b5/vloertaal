@@ -41,7 +41,7 @@ function Schroef({ plat, kleur }: { plat: boolean; kleur: string }) {
               })}
             </g>
             {/* The hand round the handle: it turns it from the wrist */}
-            <g transform={`translate(47 0) scale(${r1((1 - 0.08 * Math.sin((slagen % 1) * Math.PI)) * 100) / 100} 1) translate(-47 0)`}><Vat op={[47, 27]} as={90} s={0.78} arm={[-52, 30]} wie={BRAM} /></g>
+            <g transform={`translate(47 0) scale(${r1((1 - 0.08 * Math.sin((slagen % 1) * Math.PI)) * 100) / 100} 1) translate(-47 0)`}><Vat v="vuist" op={[47, 27]} as={-90} s={0.78} arm={[-52, 30]} wie={BRAM} /></g>
           </g>
           {schroeflens()}
           <g transform={`rotate(${r1(a)} 87 43.250)`}>{plat ? platBoven() : kruisBoven()}</g>

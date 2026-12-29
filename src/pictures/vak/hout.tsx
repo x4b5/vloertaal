@@ -93,7 +93,7 @@ const lang = teken('vak-lang', (p) => {
 const glad = teken('vak-glad', (p) => p.p('M4 333H476V346H4Z', p.lin(0, 333, 0, 346, [0, '#fdebcb'], [1, '#e6bd86'])));
 
 /** A drill that goes into what stands at the left; `x0` is its face. */
-function Boor({ art, doel, x0, n, wie, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; stof: string; y?: number }) {
+function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; zij?: boolean; stof: string; y?: number }) {
   return (
     <Film ms={4000} draw={(t) => {
       const [x, h] = langs(t, [0, 20, 1.5], [0.14, x0 - 5.6, 0], [0.2, x0 - 6, 0], [0.88, x0 - 25, 0], [1, x0 - 25, 0]);
@@ -110,6 +110,8 @@ function Boor({ art, doel, x0, n, wie, stof, y = 0 }: { art: () => JSX.Element; 
               <clipPath id="vak-bit"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
+            {/* The other hand round the side grip: it keeps the drill steady */}
+            {tweede && <Vat v="reling" spiegel op={[55, 66]} as={-90} s={0.8} arm={[74, 62]} wie={wie} />}
             <Vat v="pistool" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
@@ -236,11 +238,11 @@ export default {
   'w.spijker': () => <Spijkert />,
 
   // "de boormachine": the hammer drill — both hands, straight into the brick wall, red dust falls out of the hole.
-  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} stof="#c0694c" />,
+  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} zij stof="#c0694c" />,
   // "de accuboor": the cordless drill — one hand, straight into a wooden post.
   'w.accuboor': () => <Boor art={boorOranje} doel={paal} x0={22} n={30} wie={AMINA} stof="#e8c48e" />,
   // "de boor": the drill.
-  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} stof="#e8c48e" />,
+  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} zij stof="#e8c48e" />,
 } as Record<string, () => JSX.Element>;
 
 /** How many of the `n` blows of `klap` have landed, and how long ago the last one did (1: as long as a blow takes). */
@@ -269,7 +271,7 @@ function Hakt() {
           </g>
           <g transform={zet(0, diep, k * 34, [112, 20])}>
             <g transform="translate(42.6 38.6) rotate(-90) scale(.48)">{houtenhamer()}</g>
-            <Vat v="boven" spiegel op={[90, 8.6]} as={180} s={0.8} arm={[40, -60]} wie={AMINA} />
+            <Vat v="vuist" op={[90, 8.6]} as={0} s={0.8} arm={[40, -60]} wie={AMINA} />
           </g>
         </g>
       );

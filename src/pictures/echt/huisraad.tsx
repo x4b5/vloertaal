@@ -219,7 +219,7 @@ export const fileren = () => (
     <g transform="translate(-1 2)">{filet()}</g>
     <Strijkt dx={22} n={2} ms={2900} op={[0, -6]}>
       <g transform="translate(2 24) scale(.94) rotate(-6 60 60)">{fileermes()}</g>
-      <Vat v="mes" op={[94, 73]} as={-6} s={0.8} arm={[30, 60]} wie={JADA} />
+      <Vat v="vuist" op={[94, 73]} as={-6} s={0.8} arm={[30, 60]} wie={JADA} />
     </Strijkt>
   </g>
 );
