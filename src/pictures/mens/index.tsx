@@ -202,12 +202,12 @@ export default {
     </g>
   ),
 
-  // "stofzuigen": to vacuum — Amina pushes the head of the vacuum cleaner to and fro over the floor, one hand on the grip, the
+  // "stofzuigen": to vacuum — Amina pushes the head of the vacuum cleaner to and fro over the floor, one hand on the grip (we see its back), the
   // other lower on the tube.
   'w.stofzuigen': () => (
     <g>
       <Ground cx={60} cy={107} rx={46} ry={3.6} />
-      <Veegt clip={clips.stofzuigen} who="amina" x={34} y={63} traag={1} recht={6} steel={[45, 13, -2, 2]} ding={zuiger} />
+      <Veegt clip={clips.stofzuigen} who="amina" x={34} y={63} traag={1} recht={6} steel={[45, 13, -1, 6]} boven={['rug', false, 180]} ding={zuiger} />
     </g>
   ),
 
@@ -259,7 +259,7 @@ const zuiger = (p: Pt, h: number, grond: number, op: number) => {
       <g transform={`translate(${r1(p[0])} ${r1(p[1])}) rotate(${h})`}>
         <path d={`M${e - 4} -1.6Q${e - 4} -3.6 ${e} -3.4L8 -1.8H${l}V1.8H8L${e} 1.6Q${e - 4} 1.6 ${e - 4} -1.6Z`} fill="#39434a" />
         <path d={`M8 -1.8H${l}V0H8Z`} fill="#aeb9c0" />
-        <g transform="translate(-9 0)">
+        <g transform="translate(-11 0)">
           <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4V4Q50 8 45 8H23Q20 8 20 6Z" fill="#6a479c" />
           <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4H20Z" fill="#a78bd0" />
           <path d="M25 -4H40V4H25Z" fill="#22143e" opacity=".7" />
