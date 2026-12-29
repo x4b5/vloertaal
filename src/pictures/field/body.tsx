@@ -1,11 +1,12 @@
 import { Doet, HANGT } from '../doet';
 import { kniestuk } from '../echt/signaal';
 import type { JSX } from 'react';
-import { Figure, type FigureArm } from '../bust';
-import { Vuist } from '../vuist';
-import { bezem } from '../echt/dagelijks';
+import { Figure } from '../bust';
 import { CurveArrow } from '../kitMeer';
-import { Ground, Hand, PAL, SKIN, Shade, type Pt } from '../kit';
+import { Ground, Hand, PAL, SKIN, Shade, r1, type Pt } from '../kit';
+import clips from '../mens/clips.json';
+import { draai } from '../mens/hand';
+import { Veegt } from '../mens/meet';
 import { Film } from '../film';
 import { gewricht, pose } from '../gang';
 import { Pose, type PoseLimb } from '../poses';
@@ -21,8 +22,20 @@ import { FruitBox } from './season';
  * squatting not "bukken" (Amina reaching to a low plant, an arrow down).
  */
 
-/** Amina's far arm on the broom: the lower hand. */
-const VEEGT: FigureArm = [[9.500, -57], [18.500, -50]];
+
+/** The broom of "afwisselen" from the point `p` in the low fist, at the angle `h`, its head of straw on the floor. */
+const veger = (p: Pt, h: number, grond: number, op: number) => {
+  const l = (grond - 8 - p[1]) / Math.sin((h * Math.PI) / 180);
+  const kop: Pt = [p[0] + Math.cos((h * Math.PI) / 180) * l, grond - 8];
+  const van = draai([-op, 0], h);
+  return (
+    <>
+      <path d={`M${r1(p[0] + van[0])} ${r1(p[1] + van[1])}L${r1(kop[0])} ${r1(kop[1])}`} stroke={PAL.wood} strokeWidth="2.8" strokeLinecap="round" />
+      <path d={`M${r1(kop[0] - 8)} ${r1(kop[1] + 1)}H${r1(kop[0] + 10)}L${r1(kop[0] + 13)} ${r1(kop[1] + 9)}H${r1(kop[0] - 10)}Z`} fill="#d9a53a" />
+      <rect x={r1(kop[0] - 9)} y={r1(kop[1] - 2.6)} width="20" height="4.6" rx="1.4" fill={PAL.redShade} />
+    </>
+  );
+};
 
 export default {
   // "knielen": to kneel — Amina, side on, upright on both knees on the ground, her shins flat on
@@ -125,14 +138,7 @@ export default {
       <Ground cx={92} cy={100} rx={26} ry={3} />
       <Figure who="amina" x={17} y={100} s={0.7} step={0.7} expr="pleased" near={[[8, -52], [17, -50]]} far={[[10, -54], [19, -52]]} />
       <g transform="translate(25 44) scale(.62)"><FruitBox x={0} y={10} w={30} h={24} /></g>
-      <Figure who="amina" x={82} y={100} s={0.7} step={0.4} expr="pleased" gaze={[1, 0.6]} near={[[2.500, -57.500], [13, -61]]} far={VEEGT}>
-        <g transform="scale(1.4286) translate(-82 -100)">
-          <g transform="translate(122.4 71) scale(-.26 .26)">{bezem()}</g>
-          <path d="M102.400 80.300L88.900 43.200" fill="none" stroke={PAL.woodShade} strokeWidth="2.200" />
-          <path d="M102 80L88.500 43" fill="none" stroke={PAL.wood} strokeWidth="1.100" />
-        </g>
-        <Vuist arm={VEEGT} skin={SKIN.amina[1]} s={0.88} />
-      </Figure>
+      <g transform="translate(64 26.2) scale(.7)"><Veegt clip={clips.vegen} who="amina" x={4} y={62} ding={veger} /></g>
       <CurveArrow from={[34, 24]} to={[82, 22]} bend={13} color={PAL.sky} width={5} head={10} />
       <CurveArrow from={[84, 107]} to={[36, 107]} bend={8} color={PAL.sky} width={5} head={10} />
     </g>

@@ -199,7 +199,7 @@ const FILM = [
   'w.haast', 'w.meeloopdag', 'w.wissen', 'w.opzeggen', 'w.nakijken', 'w.perongeluk', 'w.beschermen', 'w.zuurstof', 'w.opzegtermijn', 'w.minder',
   'w.batch', 'w.controleren', 'w.samenwerking', 'w.kruisschroevendraaier', 'w.platteschroevendraaier', 'w.wielbout', 'w.rem', 'w.rechtlijn', 'w.ruitenwisser', 'w.ontluchten',
   'w.aanzetstaal', 'w.uitbenen', 'w.bloedprikken', 'w.verband', 'w.vervangen', 'w.demonteren', 'w.gieter', 'w.onderhoudsmonteur', 'w.reparatie', 'w.blussen',
-  'w.folie', 'w.spanband', 'w.profielmeter', 'w.vijl', 'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',
+  'w.folie', 'w.spanband', 'w.profielmeter', 'w.vijl', 'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',  'w.afwisselen',
 ];
 const FILM_NIEUW = [
   'w.klimmen',
@@ -221,6 +221,8 @@ const FILM_NIEUW = [
   'w.zuurstof', 'w.opzegtermijn', 'w.minder', 'w.batch', 'w.controleren', 'w.samenwerking', 'w.kruisschroevendraaier', 'w.platteschroevendraaier', 'w.wielbout', 'w.rem',
   'w.rechtlijn', 'w.ontluchten', 'w.aanzetstaal', 'w.bloedprikken', 'w.verband', 'w.onderhoudsmonteur', 'w.reparatie', 'w.spanband', 'w.profielmeter', 'w.vijl',
   'w.ketting', 'w.plug', 'w.afbouwen', 'w.apk', 'w.bandenlichter', 'w.dakgoot',
+  // Step 4 of the hands plan: she sweeps as a person does (Veegt)
+  'w.afwisselen',
 ];
 const MOVING = [...MOTION_TRIAL, ...MOTION_ROUND2, ...MOTION_ROUND3, ...MOTION_FUNCTION, ...MOTION_ROUND4, ...MOTION_ROUND6, ...FILM_NIEUW];
 /** Abstract words whose picture is a moving one only (`picture: 'motion'`): [word, its lesson]. */

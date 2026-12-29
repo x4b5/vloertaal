@@ -1,6 +1,8 @@
-import { Loopt } from '../loopt';
 import { type JSX } from 'react';
-import { Ground, PAL } from '../kit';
+import { Ground, PAL, r1, type Pt } from '../kit';
+import clips from '../mens/clips.json';
+import { draai } from '../mens/hand';
+import { Veegt } from '../mens/meet';
 import { KoeKop, halsVoeren } from '../echt/dieren';
 
 /*
@@ -11,6 +13,19 @@ import { KoeKop, halsVoeren } from '../echt/dieren';
 
 /** The feed in the alley: PAL.card pellets and mash, a heap with lighter and darker bits. */
 const FEED = PAL.card;
+
+/** A pusher from the point `p` in the low fist, at the angle `h`, down to the floor: a wooden handle, a rubber blade standing on the floor. */
+export const schuif = (p: Pt, h: number, grond: number, op: number) => {
+  const l = (grond - 2 - p[1]) / Math.sin((h * Math.PI) / 180);
+  const kop: Pt = [p[0] + Math.cos((h * Math.PI) / 180) * l, grond - 2];
+  const van = draai([-op, 0], h);
+  return (
+    <>
+      <path d={`M${r1(p[0] + van[0])} ${r1(p[1] + van[1])}L${r1(kop[0])} ${r1(kop[1])}`} stroke={PAL.wood} strokeWidth="2.8" strokeLinecap="round" />
+      <path d={`M${r1(kop[0])} ${r1(kop[1] - 11)}V${r1(kop[1] + 2)}`} stroke={PAL.slate} strokeWidth="5.4" strokeLinecap="butt" />
+    </>
+  );
+};
 
 export default {
   // "voeren": to feed the animals — Amina pushes the feed in the feed alley with a feed pusher
@@ -34,10 +49,7 @@ export default {
       <path d="M60 97l4 -1M70 92l4 1M74 99l4 -2M58 102l3 -1M84 99l2 2" stroke={PAL.cardDark} strokeWidth="2.6" />
       <path d="M66 99l3 1M78 94l3 -1" stroke={PAL.cardLight} strokeWidth="2.6" />
       {/* Amina with the feed pusher: a long handle, a rubber blade on the floor */}
-      <Loopt n={2} who="amina" x={20} y={104} s={0.86} step={1} expr="pleased" near={[[10, -59], [18.4, -55.6]]} far={[[16, -58], [22.6, -45.6]]}>
-        <path d="M14 -66L40 -4" stroke={PAL.wood} strokeWidth="3.4" />
-        <path d="M40 -15V0" stroke={PAL.slate} strokeWidth="6" strokeLinecap="butt" />
-      </Loopt>
+      <g transform="translate(9 19) scale(.82)"><Veegt clip={clips.vegen} who="amina" x={4} y={62} ding={schuif} /></g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
