@@ -63,7 +63,7 @@ const Troffel = ({ x, y, h, last }: { x: number; y: number; h: number; last: num
   <g transform={`${zet(x, y, h)} scale(.72)`}>
     {troffel()}
     {last > 0.02 && <g transform={`translate(-2 6) scale(${r1(last * 10) / 10} ${r1(last * 9) / 10}) translate(-47 -78)`}>{specie()}</g>}
-    <Vat op={[42.5, -37.5]} as={-45} s={1.02} arm={[52, 50]} wie={BRAM} />
+    <Vat op={[42.5, -37.5]} as={-45} s={1.32} arm={[52, 50]} wie={BRAM} />
   </g>
 );
 
