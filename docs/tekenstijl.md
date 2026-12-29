@@ -1231,6 +1231,9 @@ the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand
 | `pincet` | tweezers | pinch of thumb and index finger |
 | `druk` | button | one finger |
 | `vlak` | sanding block | flat hand on top |
+| `zijgreep` | side grip of a drill | palm to the viewer: the thumb comes round the handle from one side, the fingers from the other |
+| `knop` | knob of a stamp | the knob in the palm, the fingers round it; made for a ball of about 5 cm |
+| `bestek` | spoon, fork | thumb on top of the handle, fingers under it, the handle in between |
 
 His rules, all from that plate:
 
@@ -1255,8 +1258,23 @@ the moving people (`Lijf`).
 The owner on that round: almost every new hand was **too small** next to its tool ("hand is te klein": hammer, screwdriver,
 snap-off knife, kitchen knives, bike pump). A hand at a hammer is about 1.2, at a screwdriver 1.1, at a knife 1.3 to 1.4;
 make the scene smaller rather than the hand. A drill with a side grip is held with **two hands**, the second round the side
-grip with the thumb up (`tang` mirrored). Pincers: the thumb round one leg, the fingers round the other (`knijp`). A new grip
+grip (`zijgreep`). Pincers: the thumb round one leg, the fingers round the other (`knijp`). A new grip
 is not better by itself: put old and new side by side before it replaces one.
+
+**A passport before the drawing** (the owner: "echt eerst goed beschrijven voordat we verder gaan", so that the learner sees
+how tool and machine are held and used the right way). Eight lines, written down before a hand is placed: the action (power
+grip or precision grip), which hand and what the other one does, from where we look, which side of the hand shows (back,
+palm, thumb side, little-finger side), where the thumb is, forearm and wrist, where the force goes, and the size. The plan
+(the document "Plan voor betere handen") has them for about 75 tools.
+
+- **Two hands of one person seen from the side show different sides**: "als de dorsale zijde van de ene hand wordt getoond
+  moet de andere de ventrale zijde zijn". At the drill the right hand at the trigger shows its back, the left hand lies with
+  its palm round the side grip: the thumb comes from the left, the fingers from the right.
+- **Measure the hand, do not guess**: one centimetre is 2.7 units of the hand times its scale (a hand is about 8.5 cm
+  across the knuckles). A stamp is 7 cm, a start button 8 cm, a sugar bowl 12 cm. If it does not fit, the thing gets
+  smaller, not the hand. `meet.cjs` and `lat.py` in the project files lay a ruler over every picture.
+- **A knob sits in the palm** (`knop`), a fingertip is on the middle of the button, and a spoon is held like the rest of the
+  cutlery: thumb on top, fingers under, the handle in between (`bestek`). `bol` only fits a ball of about 13 cm.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

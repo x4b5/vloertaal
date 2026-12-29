@@ -105,14 +105,18 @@ function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => 
           {t > 0.2 && <path d={`M${x0} ${39.5 + y}q${r1(-0.4 - 2 * Math.min(1, t * 1.2))} 9 -.4 ${r1(6 + 46 * t)}h1.6Z`} fill={stof} opacity=".75" />}
           {uit && gruis(t, x0 + 2, 40 + y, 104, stof, 10)}
           <g transform={`${zet(x + tril, y, h, [90, 60])}`}>
+            {/* The arm of the far hand goes behind the machine */}
+            {tweede && <Vat v="zijgreep" op={[55, 66]} as={90} s={0.8} arm={[74, 62]} wie={wie} />}
             <Tot id="boor" x={x0 - x - tril} w={140}>
               {art()}
               <clipPath id="vak-bit"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
             {/* Seen from the right of whoever drills. The left hand, on the far side, comes round the side grip: we see
-                its fingers and its thumb. The right hand, on our side, is at the trigger: we see its back. */}
-            {tweede && <Vat v="zijgreep" op={[55, 66]} as={90} s={0.8} arm={[74, 62]} wie={wie} />}
+                its fingers and its thumb, drawn once more over the grip alone. The right hand, on our side, is at the trigger:
+                we see its back. */}
+            {tweede && <><clipPath id="vak-zijgreep"><rect x="38" y="50" width="35" height="44" /></clipPath>
+              <g clipPath="url(#vak-zijgreep)"><Vat v="zijgreep" op={[55, 66]} as={90} s={0.8} arm={[74, 62]} wie={wie} /></g></>}
             <Vat v="sleutel" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
