@@ -16,7 +16,7 @@ const FIT_STEPS_ANSWERED = 5;
  * als voorwaarde dat alles op 1 pagina blijft"): where there is room left, the drawings take it. A new
  * exercise starts at `--grow: 1` (src/fit.css says how large that is) and goes down until it fits.
  */
-const GROW_STEPS = 10;
+const GROW_STEPS = 20;
 /**
  * Room kept free under an unanswered question for what comes with the answer, so the drawings do not
  * jump then: Continue (a word or a picture picked: the options themselves say what is right), or
@@ -30,6 +30,41 @@ const MORE_ROOM = 250;
 const grown = new WeakMap<FitMemory, { step: number; empty: boolean }>();
 /** Nothing to answer here: Continue comes a moment after the page, and what is measured with it counts. */
 const NO_QUESTION = '.intro-card, .tip-page-read, .tip-say-page, .saying-card';
+
+/**
+ * How wide a word card's drawing may be: what moves in it goes outside its square, up to the card's
+ * edge (docs/tekenstijl.md "Beweging"), so a drawing with a long way to go gets less, and one that
+ * stands still nearly all of the card. `up`: how far something comes from above, as a part of the width.
+ */
+export function pictureRoom(card: number, out: number, up: number, moves: boolean): { width: number; up: number } {
+  // (A moving drawing has "Nog een keer", 44 px, beside it.)
+  return { width: Math.round(Math.min(card / (1 + 2 * out), card - (moves ? 100 : 24))), up: Math.min(0.3, up) };
+}
+
+function measurePicture(s: HTMLElement): { width: number; up: number } | null {
+  const card = s.querySelector<HTMLElement>('.intro-card');
+  const svg = card?.querySelector<SVGSVGElement>('svg.emoji-xl');
+  const box = svg?.viewBox?.baseVal;
+  const here = svg?.getScreenCTM?.()?.inverse();
+  if (!card || !svg || !box?.width || !here) return null;
+  let out = 0;
+  let up = 0;
+  for (const el of svg.querySelectorAll<SVGGElement>('[style*="--mv-dx"]')) {
+    const at = (el.parentNode as SVGGraphicsElement).getScreenCTM?.();
+    if (!at) continue;
+    const m = here.multiply(at);
+    const b = el.getBBox();
+    const dx = parseFloat(el.style.getPropertyValue('--mv-dx')) || 0;
+    const dy = parseFloat(el.style.getPropertyValue('--mv-dy')) || 0;
+    for (const x of [b.x + dx, b.x + b.width + dx]) for (const y of [b.y + dy, b.y + b.height + dy]) {
+      const px = m.a * x + m.c * y + m.e - box.x;
+      const py = m.b * x + m.d * y + m.f - box.y;
+      out = Math.max(out, -px / box.width, px / box.width - 1);
+      up = Math.max(up, -py / box.width);
+    }
+  }
+  return pictureRoom(card.clientWidth, out, up, Boolean(svg.querySelector('[class*="mv-"]')));
+}
 
 /** What can go to a next page, in the order of the page. Never something inside an opened ⓘ. */
 const PAGE_ITEMS = '.tip-line, .tip-body .bi-nl, .rule-line, .be-note, .tip-abroad, .rule-title-help, .rule-advice, .info-more';
@@ -126,6 +161,13 @@ export function startFit(p: HTMLElement, s: HTMLElement, f: HTMLElement, mem: Fi
     let g = n ? 0 : fresh ? GROW_STEPS : last.step;
     const keep = fresh ? stillToCome() : 0;
     setLevel(n);
+    if (fresh) {
+      // On a phone "Meer tijd" stands beside the question, which gets the rest of the line.
+      const time = s.querySelector<HTMLElement>('.intro-time-btn');
+      if (time) p.style.setProperty('--time-w', `${time.offsetWidth}px`);
+      const pic = measurePicture(s);
+      if (pic) { p.style.setProperty('--pic-max', `${pic.width}px`); p.style.setProperty('--pic-up', String(pic.up)); }
+    }
     setGrow(g);
     while (g > 0 && !fits(keep)) setGrow(--g);
     while (n < (checked ? FIT_STEPS_ANSWERED : FIT_STEPS_SCREEN) && !fits()) setLevel(++n);
@@ -171,7 +213,7 @@ export function startFit(p: HTMLElement, s: HTMLElement, f: HTMLElement, mem: Fi
     live = false;
     // The next exercise measures its own (useFitText.ts) before this comes back.
     delete p.dataset.grow;
-    p.style.removeProperty('--grow');
+    for (const v of ['--grow', '--pic-max', '--pic-up', '--time-w']) p.style.removeProperty(v);
     window.removeEventListener('resize', onResize);
     ro?.disconnect();
   };

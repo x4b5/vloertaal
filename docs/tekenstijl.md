@@ -599,8 +599,8 @@ The limits:
 - **One action, at most two subjects** (two people walking out together count as one action).
 - **The card is the frame, not the picture's square** (the owner, 23 December 2026: "wanneer de hand
   zwaait verdwijnt deze door de rand half"). On the intro card a moving picture may go outside its
-  120 × 120 square: left and right up to the card's edge, above some 20 units (behind
-  the button "Meer tijd"), below at most 10 (then the text begins). Choose `dx`, `dy` and `turn` so that a face, a hand or a thing stays within
+  120 × 120 square: left and right up to the card's edge, above some 20 units (on a
+  phone the card keeps room for it, and a part that comes from far beside gets a smaller drawing: `pictureRoom` in FitScreen.ts), below at most 10 (then the text begins). Choose `dx`, `dy` and `turn` so that a face, a hand or a thing stays within
   that; only a sleeve may run off the card. The still picture must fit its square (motion lines
   too): everywhere else it is still cut off there. An arm from the side is drawn with a proper end
   to its sleeve, since the intro card shows it.

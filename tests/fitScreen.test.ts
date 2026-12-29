@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { FIT_STEPS_SCREEN, spreadPages } from '../src/components/FitScreen';
+import { FIT_STEPS_SCREEN, pictureRoom, spreadPages } from '../src/components/FitScreen';
 
 const side = (s: string) => s.startsWith('i');
 
@@ -27,5 +27,12 @@ describe('every lesson screen on one screen (Xavier, 25 December 2026)', () => {
     for (const pic of ['.intro-card', '.tip-page-read .tip-pic svg', '.choice-pic:not(.hear-pick-pic)', '.choices-pics svg.pic-emoji']) {
       expect(css, pic).toMatch(new RegExp(`\\.player\\[data-grow\\] [^{]*${pic.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')} \\{[^}]*var\\(--grow\\)`));
     }
+  });
+  it('gives a drawing whose parts come from beside it less width, so that nothing half disappears at the edge', () => {
+    expect(pictureRoom(370, 0, 0, false).width).toBe(346);
+    expect(pictureRoom(370, 0, 0, true).width).toBe(270); // "Nog een keer" stands beside it
+    const far = pictureRoom(370, 0.4, 0.1, true);
+    expect(far.width * (1 + 2 * 0.4)).toBeLessThanOrEqual(371);
+    expect(far.up).toBe(0.1);
   });
 });
