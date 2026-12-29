@@ -91,7 +91,7 @@ export default {
   // "de aftapplug": the drain plug — unscrewed out of the bottom of the sump; the oil runs out, the tray fills.
   'w.aftapplug': () => (
     <Film ms={4600} draw={(t) => {
-      const [x, y, draaid] = langs(t, [0, -53, -19, 0], [0.12, -53, -17, 1], [0.24, -53, -11, 2], [0.36, -53, -4, 3], [0.44, -40, 0, 3], [0.6, 0, 0, 3], [1, 0, 0, 3]);
+      const [x, y, draaid] = langs(t, [0, -53, -19, 0], [0.12, -53, -17, 1], [0.24, -53, -11, 2], [0.36, -53, -4, 3], [0.44, -40, 0, 3], [0.6, -9, 0, 3], [1, -9, 0, 3]);
       const wrik = Math.sin(draaid * Math.PI * 2) * 7;
       const straal = langs(t, [0, 0], [0.37, 0], [0.47, 45], [1, 45])[0];
       const vol = langs(t, [0, 0], [0.46, 0], [1, 1])[0];
@@ -108,8 +108,8 @@ export default {
               <path d={`M42 44C42.300 ${r1(43 + straal * 0.5)} 42 ${r1(43 + straal * 0.8)} 41.800 ${r1(b - 1)}`} fill="none" stroke="#ffe39a" strokeWidth=".9" opacity=".75" />
             </>
           )}
-          <Tot id="plug" y={x < -45 ? 43 : -20} h={160}><g transform={zet(x, y)}>{plug()}</g></Tot>
-          <Vat v="mes" op={[96 + x, 72.5 + y]} as={90 + wrik} s={0.9} arm={[60, 22]} wie={AMINA} />
+          <Tot id="plug" y={x < -45 ? 43 : -20} h={160}><g transform={zet(x, y)}><g transform="translate(96 70) scale(.75) translate(-96 -70)">{plug()}</g></g></Tot>
+          <Vat v="mes" op={[96 + x, 72.5 + y]} as={90 + wrik} s={1.15} arm={[60, 22]} wie={AMINA} />
         </g>
       );
     }} />
@@ -179,6 +179,8 @@ export default {
           {t > 0.48 && <ellipse cx="0" cy="0" rx="6" ry="2.4" fill="#d99a1c" opacity=".85" transform={`rotate(${r1(g)} 94 88.500) translate(101 70) rotate(20)`} />}
           <g transform={zet(0, 0, h, S)}>
             {oliekan()}
+            <path d="M50 24L23 28" stroke="#5d6a72" strokeWidth="4.6" strokeLinecap="round" />
+            <path d="M50 24L23 28" stroke="#c3ced4" strokeWidth="3.4" strokeLinecap="round" />
             <Vat v="zijgreep" spiegel op={[10.5, 47]} as={-68} s={2} arm={[-60, -5]} wie={JADA} />
           </g>
         </g>
