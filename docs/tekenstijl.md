@@ -1289,6 +1289,11 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   handle: an arm that runs nearly along the handle takes `vuist` (mirrored where needed), never a grip that stands
   square on it (`reling`, `steel`): then the hand sits backwards on its arm and the fingers lie on the handle instead
   of round it. `sleutel` on a figure hides the handle's place.
+- **The vacuum cleaner and the ladder** follow the same rule. Who vacuums has one hand on the grip in front of the hip
+  and the other lower on the tube (`Veegt` with its own `steel`). On a ladder the near hand lies over its rail
+  (`reling`); the far hand has its palm behind the far rail and its fingers round it towards us (`zijgreep`, a piece of
+  the rail over the palm and the fingers over that: `omStijl` in mens/tweede.tsx). A figure that draws its own far hand
+  (`ver`) gets no fist from the kit under it (`farHand` off).
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

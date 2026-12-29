@@ -57,6 +57,8 @@ export type PoseProps = {
   side?: boolean;
   /** Off: the near arm ends at the cuff, for hands drawn there (`Greep`). */
   hand?: boolean;
+  /** Off: the far arm ends at the cuff too. */
+  farHand?: boolean;
   /** Both hands open, the fingers spread (someone who falls), or 'slap': hanging, the fingers loose. */
   open?: boolean | 'slap';
   /** The shoes' turn about the ankle, in degrees (+ toe down). */
@@ -87,7 +89,7 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, side: opzij, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, open = false }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, side: opzij, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, farHand = true, open = false }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
@@ -112,7 +114,7 @@ export function poseParts({ who, lean = 0, near, far, nearArm, farArm, side: opz
     <>
     {open === true && <Hand x={joints[1][0]} y={joints[1][1]} rotate={(Math.atan2(joints[1][1] - joints[0][1], joints[1][0] - joints[0][0]) * 180) / Math.PI + 90} scale={0.23} skin={[skin, skinShade]} mirror={far} />}
     <Arm joints={[far ? farS : nearS, ...joints]} cloth={back ? backSleeve : sleeve}
-      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={open !== true && (far || hand)} grip={!open && !!(far ? farArm : nearArm)} flip={!far && !nearArm} scale={dik} top={kapje(far, joints[0])} />
+      shade={back ? backSleeve : who === 'bram' && !clothes ? PAL.blueShade : topShade} skin={back ? [skinShade, skinShade] : [skin, skinShade]} bare={bare} hand={open !== true && (far ? farHand : hand)} grip={!open && !!(far ? farArm : nearArm)} flip={!far && !nearArm} scale={dik} top={kapje(far, joints[0])} />
     </>
   );
   // The torso and head of Figure, drawn in Figure's units (the hip there at y -45), turned about the hip.
