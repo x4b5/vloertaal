@@ -11,7 +11,7 @@ import { Film } from '../film';
 import { Ground, Motion, Move, PAL, SKIN, r1, type Pt } from '../kit';
 import { Arrow, CurveArrow } from '../kitMeer';
 import { Onderarm, draai, inHand, omDing, type Greep } from './hand';
-import { Gemeten, Lijf, tussen } from './meet';
+import { Gemeten, Lijf, Veegt, tussen } from './meet';
 import clips from './clips.json';
 import tweede from './tweede';
 
@@ -200,9 +200,7 @@ export default {
     <g>
       <Ground cx={56} cy={106} rx={40} ry={3.6} />
       <g transform="translate(84 24.500) scale(.76)">{stofhoop()}</g>
-      <Lijf clip={clips.vegen} who="bram" x={26} y={62} s={1} traag={1.5} recht={-8} hand="sleutel" handRot={(_, n, f) => hoek(n, f) - inHand('sleutel')[2]} ver={(n, f) => hoek(n, f) - inHand('sleutel')[2]} expr="neutral"
-        samen={(n, f) => { const h = 50 + (hoek(n, f) - 50) * 0.4; const [x, y] = draai([Math.max(13, Math.hypot(f[0] - n[0], f[1] - n[1])), 0], h); return [n[0] + x, n[1] + y]; }}
-        ding={bezem} />
+      <Veegt clip={clips.vegen} who="bram" x={26} y={62} ding={bezem} />
     </g>
   ),
 
@@ -235,9 +233,8 @@ export default {
   ),
 } as Record<string, () => JSX.Element>;
 
-/** A broom through both hands, its head on the floor. */
-const bezem = (n: Pt, f: Pt, grond: number) => {
-  const h = hoek(n, f);
+/** A broom from the point `n` in the near fist, at the angle `h`, its head on the floor. */
+const bezem = (n: Pt, h: number, grond: number) => {
   const l = (grond - 7 - n[1]) / Math.sin((h * Math.PI) / 180);
   const kop: Pt = [n[0] + Math.cos((h * Math.PI) / 180) * l, grond - 7];
   const van = draai([-14, 0], h);
