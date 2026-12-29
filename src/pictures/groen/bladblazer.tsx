@@ -1,3 +1,4 @@
+import { pakt } from '../mens/meet';
 import type { JSX } from 'react';
 import { Figure } from '../bust';
 import { Blazer } from '../echt/snijden';
@@ -12,6 +13,9 @@ const leaf = (x: number, y: number, len: number, deg: number, c: string, rib: st
   </g>
 );
 
+/** His hand over the handle of the blower: we see its back. */
+const BLAAS = pakt('bram', 'rug', [25, -49], 180);
+
 export default {
   // "de bladblazer": the leaf blower — a hand holds an orange motor body by its dark handle, a long dark blow tube
   // down to the left, and autumn leaves flying out of its end with lines of air.
@@ -20,7 +24,7 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <ellipse cx="60" cy="105" rx="48" ry="3.4" fill="#000" opacity=".14" />
       <g transform="translate(17.500 51.500) scale(.52)">{Blazer()}</g>
-      <Figure who="bram" x={84} y={106} s={0.95} step={0.4} left expr="neutral" gaze={[1, 0.8]} near={[[15, -58], [24, -50]]} />
+      <Figure who="bram" x={84} y={106} s={0.95} step={0.4} left expr="neutral" gaze={[1, 0.8]} hand={false} near={[[15, -58], BLAAS.pols]}>{BLAAS.hand}</Figure>
       {/* The air and the leaves blown out of the tube */}
       <Film ms={3800} draw={(t) => (
         <>

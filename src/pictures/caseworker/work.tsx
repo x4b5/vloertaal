@@ -1,3 +1,5 @@
+import { draai } from '../mens/hand';
+import { pakt } from '../mens/meet';
 import { SKIN } from '../kit';
 import { Armen, Plaats, Rusthand, Tafelarm } from '../echt/tafelmens';
 import { tafelvlak } from '../echt/aantafel';
@@ -73,9 +75,13 @@ export default {
       <Film ms={3600} draw={(t) => {
         // The arm goes up from the elbow, the hammer comes down flat on the nail, and springs back a little
         const { p: [x, y, h] } = pose(t, [0, { p: [0, 0, 0] }], ...[0, 1, 2].flatMap((i) => [[0.16 + i * 0.26, { p: [-2.500, -7, -44] }], [0.26 + i * 0.26, { p: [3.500, 2.500, 20] }]] as [number, { p: number[] }][]), [1, { p: [0, 0, 0] }]);
+        // Her hand round the end of the handle: we see its back
+        const [gx, gy] = draai([-3, 0], -20 + h);
+        const g = pakt('jada', 'rug', [16.6 + x + gx, -61.5 + y + gy], 160 + h);
         return (
-      <Figure who="jada" x={38} y={111.500} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} near={[[r1(-1 + x * 0.3), r1(-59 + y * 0.2)], [r1(11.5 + x), r1(-61.5 + y)]]} far={[[9, -58.500], [15, -47.500]]}>
-        <g transform={`translate(${r1(11.5 + x)} ${r1(-61.5 + y)}) rotate(${r1(-20 + h)})`}>{vuisthamer()}</g>
+      <Figure who="jada" x={33} y={111.500} s={0.98} step={0.25} expr="pleased" gaze={[1, 1]} hand={false} near={[[r1(-1 + x * 0.3), r1(-63 + y * 0.2)], g.pols]} far={[[14, -58.500], [20, -47.500]]}>
+        <g transform={`translate(${r1(16.6 + x)} ${r1(-61.5 + y)}) rotate(${r1(-20 + h)})`}>{vuisthamer()}</g>
+        {g.hand}
       </Figure>
         );
       }} />

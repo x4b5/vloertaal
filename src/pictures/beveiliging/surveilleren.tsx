@@ -1,8 +1,12 @@
+import { pakt } from '../mens/meet';
 import { Loopt } from '../loopt';
 import type { JSX } from 'react';
 import { Kop } from '../leven/kop';
 import { Arrow } from '../kitMeer';
 import { Ground, PAL } from '../kit';
+
+/** Her hand round the torch: we see its back. */
+const TORCH = pakt('jada', 'rug', [26, -52.8], 188);
 
 export default {
   // "surveilleren": to patrol (to walk around and watch) — a guard (Jada, in a navy uniform with a peaked
@@ -15,7 +19,7 @@ export default {
       <path d="M16 104H82" fill="none" stroke={PAL.sky} strokeWidth="5" strokeLinecap="round" strokeDasharray="7 6" />
       <Arrow from={[84, 104]} to={[105, 104]} color={PAL.sky} width={6} head={11} />
       {/* The guard: the cast's whole figure in a navy uniform, the badge on her chest, the near arm out */}
-      <Loopt n={3} who="jada" x={52} y={105} s={0.89} step={0.9} mee={/* the beam of the torch */ <path d="M85 60L110 48V80Z" fill={PAL.yellowShine} opacity=".85" />} near={[[13.6, -59], [22.6, -54.6]]} clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.slate, PAL.slateDark]}
+      <Loopt n={3} who="jada" x={52} y={105} s={0.89} step={0.9} mee={/* the beam of the torch */ <path d="M85 60L110 48V80Z" fill={PAL.yellowShine} opacity=".85" />} hand={false} near={[[12, -63], TORCH.pols]} clothes={[PAL.navy, PAL.navyShade, PAL.navyLight, PAL.navyShade, PAL.slate, PAL.slateDark]}
         wear={<rect x="-7.6" y="-69" width="6" height="7" rx="1.6" fill={PAL.yellow} />}
         head={(
           <>
@@ -31,6 +35,7 @@ export default {
           <rect x="-5" y="-3" width="12" height="6" rx="2" fill={PAL.slate} />
           <path d="M6 -3L11 -4.8V4.8L6 3Z" fill={PAL.yellow} />
         </g>
+        {TORCH.hand}
       </Loopt>
     </g>
   ),

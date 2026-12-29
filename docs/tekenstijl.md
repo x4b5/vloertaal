@@ -1309,6 +1309,10 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   "voeren", the manure scraper of "uitmesten" (`schuif` in dieren/voeren.tsx) and the broom of "afwisselen". A smaller
   figure is a `Veegt` in a scaled group. The list of all whole figures and what they hold is in the project files
   (`tekeningen/handen-plan/stap-4-notities.txt`).
+- **A tool in one hand of a whole figure gets a traced hand** (`pakt` in mens/meet.tsx): the figure's arm ends at the
+  cuff (`hand={false}`), the point of the handle that lies in the hand and the handle's angle give the wrist and the
+  hand, drawn after the tool. A handle never runs along the forearm: the grips hold it 40 degrees across (`rug`, the
+  back of the hand to us) or square (`kam`, `reling`), so the elbow is put where the forearm fits the hand.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

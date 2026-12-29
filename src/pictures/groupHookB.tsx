@@ -1,3 +1,4 @@
+import { pakt } from './mens/meet';
 import { handsleutel } from './echt/figspul4';
 import type { JSX } from 'react';
 import { Arrow, Cross, Dots } from './kitMeer';
@@ -142,9 +143,12 @@ const pictures: Record<string, () => JSX.Element> = {
             // Henk shows it first, then Bram does the same
             const u = zacht(t, m, m + 0.34);
             const [ex, ey, hx, hy] = [12 + 2 * u, -59 + 3 * u, 13 + 11 * u, -47 - 12 * u];
+            // The hand round the lower end of the spanner
+            const g = pakt(who, 'reling', [hx, hy], 102 + 60 * (1 - u));
             return (
-          <Figure key={who} who={who} x={x} y={110} s={0.93} step={0.12} expr={who === 'henk' ? 'pleased' : 'thinking'} near={[[r1(ex), r1(ey)], [r1(hx), r1(hy)]]}>
+          <Figure key={who} who={who} x={x} y={110} s={0.93} step={0.12} expr={who === 'henk' ? 'pleased' : 'thinking'} hand={false} near={[[r1(ex), r1(ey)], g.pols]}>
             <g transform={`translate(${r1(hx)} ${r1(hy)}) rotate(${r1(60 * (1 - u))}) translate(-24 59)`}><Spanner x={24.500} y={-63} rotate={12} s={0.5} /></g>
+            {g.hand}
           </Figure>
             );
         })}
