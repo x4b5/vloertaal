@@ -102,10 +102,10 @@ const suikerlepel = teken('suikerlepel', (p) => {
 });
 /** The spoon digs into the sugar. */
 export const suikerpot = () => (
-  <>
+  <g transform="translate(6 42) scale(.62)">
     {suikerkom()}
-    <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-5 + 5 * Math.cos(t * Math.PI * 4))} ${r1(1.500 * Math.sin(t * Math.PI * 4))}) rotate(${r1(7 * Math.sin(t * Math.PI * 4))} 62 53)`}>{suikerlepel()}<Vat op={[85, 21]} as={-55} s={0.5} arm={[40, 30]} wie={AMINA} /></g>} />
-  </>
+    <Film ms={3600} draw={(t) => <g transform={`translate(${r1(-5 + 5 * Math.cos(t * Math.PI * 4))} ${r1(1.500 * Math.sin(t * Math.PI * 4))}) rotate(${r1(7 * Math.sin(t * Math.PI * 4))} 62 53)`}><g transform="translate(62 53) scale(1.7) translate(-62 -53)">{suikerlepel()}<Vat v="pincet" op={[85, 21]} as={-55} s={1.05} arm={[40, -30]} wie={AMINA} /></g></g>} />
+  </g>
 );
 
 /** A piece of clothing hanging over the edge of the basket. */

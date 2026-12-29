@@ -15,7 +15,7 @@ export default {
   // "de stempel": the stamp — a red-handled rubber stamp just above a sheet of paper that lies flat,
   // and on the sheet the green round mark it just made: a tick in a circle.
   'w.stempel': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" transform="translate(14 26) scale(.72)">
       {/* The sheet, lying flat: depth edge, then the paper */}
       <path d="M10 106L78 106L108 72L40 72Z" fill={PAL.paperShade} />
       <path d="M10 102L78 102L108 68L40 68Z" fill={PAL.paper} />
@@ -46,7 +46,7 @@ export default {
       </Shade>
       <Shine d="M75 18Q78 14 83 13" opacity={0.6} width={3.2} />
       <path d="M69 52H84" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-      <Vat v="bol" op={[84, 22]} as={-90} s={0.8} arm={[40, -14]} wie={AMINA} />
+      <Vat v="reling" spiegel op={[84, 22]} as={90} s={1.9} arm={[-40, -30]} wie={AMINA} />
       </g>
         );
       }} />
