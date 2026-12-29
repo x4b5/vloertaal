@@ -110,9 +110,10 @@ function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => 
               <clipPath id="vak-bit"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
-            {/* The other hand round the side grip: it keeps the drill steady */}
+            {/* Seen from the right of whoever drills. The left hand, on the far side, comes round the side grip: we see
+                its fingers and its thumb. The right hand, on our side, is at the trigger: we see its back. */}
             {tweede && <Vat v="tang" spiegel op={[55, 66]} as={-90} s={0.8} arm={[74, 62]} wie={wie} />}
-            <Vat v="pistool" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
+            <Vat v="sleutel" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
       );
