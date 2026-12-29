@@ -5,10 +5,10 @@ import clips from '../mens/clips.json';
 import type { JSX } from 'react';
 
 /** The scrubbing brush from the point `p` in the near fist, at the angle `h`, down to the floor: blue handle, blue back, white bristles. */
-const schrobber = (p: Pt, h: number, grond: number) => {
+const schrobber = (p: Pt, h: number, grond: number, op: number) => {
   const l = (grond - 8 - p[1]) / Math.sin((h * Math.PI) / 180);
   const kop: Pt = [p[0] + Math.cos((h * Math.PI) / 180) * l, grond - 8];
-  const van = draai([-12, 0], h);
+  const van = draai([-op, 0], h);
   return (
     <>
       <path d={`M${r1(p[0] + van[0])} ${r1(p[1] + van[1])}L${r1(kop[0])} ${r1(kop[1])}`} stroke="#2c7fc0" strokeWidth="2.4" strokeLinecap="round" />
