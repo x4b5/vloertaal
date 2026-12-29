@@ -223,7 +223,7 @@ export default {
         const buig: Pt = vast || t >= 0.56 ? G : [H[0] + 1, H[1] - eruit * 0.6];
         const hand = om([H[0], H[1] - 57], th);
         return (
-          <g className="echt">
+          <g className="echt" transform="translate(-2 16) scale(.88)">
             {nagelblok()}
             <ellipse cx={H[0]} cy={H[1] + 0.4} rx="2.4" ry="1" fill="#3a210c" />
             <g transform={zet(0, -lift)}>
@@ -238,7 +238,7 @@ export default {
                 <g transform={zet(0, 0, -op * 13, [60, 44])}>{nijpR()}</g>
                 {nijpAs()}
               </g>
-              <Vat v="tang" spiegel op={hand} as={th + 180} s={1.1} arm={[60, 10 - th * 0.3]} wie={BRAM} />
+              <Vat v="knijp" spiegel op={hand} as={th + 180} s={1.4} arm={[60, 10 - th * 0.3]} wie={BRAM} />
             </g>
           </g>
         );
@@ -262,7 +262,7 @@ export default {
                 <path d="M0 -2H9V2H0Z" fill="#8d99a1" /><path d="M0 -2H9V-.6H0Z" fill="#eef2f4" />
                 <g transform="translate(-14 -29.6) scale(.75)">
                   <Tot id="kop" x={30.5}>{schroefmachine()}</Tot>
-                  <Vat v="pistool" spiegel op={[90.5, 66]} as={263} s={0.9} arm={[70, 34]} wie={AMINA} />
+                  <Vat v="zaag" op={[90.5, 66]} as={83} s={0.9} arm={[70, 34]} wie={AMINA} />
                 </g>
               </g>
             </Tot>

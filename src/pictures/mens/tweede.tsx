@@ -237,14 +237,14 @@ export default {
         const d = snij(t);
         // On the way back to the neck the brush is off the coat; along the back it goes with the hairs
         const op = Math.max(0, Math.min(1, (snij(Math.min(1, t + 0.02)) - d) * 9)) * 4 * (t < 0.9 ? 1 : 0);
-        const m = omDing('veger', [84, 46.200], 169, 0.62);
+        const m = omDing('mes', [84, 46.200], -11, 0.62);
         return (
           <g transform={schuif([-d * 9, -op])}>
             <path d="M47 55V61.6M51 55V62M55 55V62.2M59 55V62.2M63 55V62M67 55V61.6" stroke={PAL.steelDark} strokeWidth="1.6" />
             <rect x="43" y="45" width="28" height="11" rx="1.6" fill={PAL.sky} />
             <rect x="43" y="53" width="28" height="3" rx="1" fill={PAL.skyShade} />
             <path d="M69 49L96 43.8" stroke={PAL.skyShade} strokeWidth="6" />
-            <Onderarm v="veger" {...m} scale={0.62} el={[m.x + 14, m.y - 60]} skin={SKIN.jada} kleur={[PAL.blue, PAL.blueShade]} />
+            <Onderarm v="mes" {...m} scale={0.62} el={[m.x + 14, m.y - 60]} skin={SKIN.jada} kleur={[PAL.blue, PAL.blueShade]} />
           </g>
         );
       }} />

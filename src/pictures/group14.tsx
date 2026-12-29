@@ -108,7 +108,7 @@ function EuroSign({ cx, cy, s, color, width }: { cx: number; cy: number; s: numb
 
 /** The hammer drives the nail into the plank: three blows. */
 const hamer = () => (
-  <g>
+  <g transform="translate(3 14) scale(.84)">
     {plank()}
     <Move kind="show">
       <path d="M17 61L10 57M16 71L8 72M18 80L12 85" stroke={PAL.orange} strokeWidth="3.2" strokeLinecap="round" />
@@ -116,7 +116,7 @@ const hamer = () => (
     <Strijkt zaag n={3} ms={2600} turn={32} at={[112, 58]}>
       <g transform="translate(0 1)">{hamerArt()}</g>
       {/* The hand at the end of the handle: it swings from the elbow */}
-      <Vat v="vuist" op={[101, 58]} as={0} s={0.8} arm={[36, -60]} wie={BRAM} />
+      <Vat v="vuist" op={[101, 58]} as={0} s={1.2} arm={[36, -60]} wie={BRAM} />
     </Strijkt>
   </g>
 );

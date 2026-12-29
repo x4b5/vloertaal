@@ -111,7 +111,7 @@ function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => 
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
             {/* The other hand round the side grip: it keeps the drill steady */}
-            {tweede && <Vat v="reling" spiegel op={[55, 66]} as={-90} s={0.8} arm={[74, 62]} wie={wie} />}
+            {tweede && <Vat v="tang" spiegel op={[55, 66]} as={-90} s={0.8} arm={[74, 62]} wie={wie} />}
             <Vat v="pistool" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
@@ -267,11 +267,11 @@ function Hakt() {
           {Array.from({ length: i }, (_, j) => <g key={j}>{spaan(16 + j * 5, 81 - (j % 2), j * 70, 1.2)}</g>)}
           <g transform={zet(0, diep)}>
             <g transform="translate(86.3 25.5) rotate(90) scale(.5)">{beitel()}</g>
-            <Vat op={[57, 40]} as={-90} s={0.74} arm={[60, 26]} wie={AMINA} />
+            <Vat v="sleutel" op={[57, 40]} as={-90} s={0.74} arm={[60, 26]} wie={AMINA} />
           </g>
           <g transform={zet(0, diep, k * 34, [112, 20])}>
             <g transform="translate(42.6 38.6) rotate(-90) scale(.48)">{houtenhamer()}</g>
-            <Vat v="vuist" op={[90, 8.6]} as={0} s={0.8} arm={[40, -60]} wie={AMINA} />
+            <Vat v="boven" spiegel op={[90, 8.6]} as={180} s={0.8} arm={[40, -60]} wie={AMINA} />
           </g>
         </g>
       );

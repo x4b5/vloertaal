@@ -79,7 +79,7 @@ export default {
           <g className="echt" transform={zet(d * 8, -d * 4.4 - z * 4)}>
             <g transform="translate(62 76) rotate(-29) scale(.72) translate(-17.500 -61.500)">
               {fileermes()}
-              <Vat v="vuist" op={[91, 55.500]} as={2} s={1.02} arm={[40, -34]} wie={BRAM} />
+              <Vat v="vuist" op={[91, 55.500]} as={2} s={1.4} arm={[40, -34]} wie={BRAM} />
             </g>
           </g>
           <HandRug x={4} y={78} rotate={62} scale={0.72} skin={['#b4c0c8', '#6f7d87']} sleeve={['#c8372c', '#8a1f17']} arm={40} mirror />
@@ -99,13 +99,13 @@ export default {
       const p = t >= 1 ? 3 : i + zacht(r - i, 0.1, 0.5) - 1;
       const v = 9 * (1 - Math.min(1, Math.max(0, p / 3)));
       return (
-        <g>
+        <g transform="translate(-4 3) scale(.94)">
           {snijplank()}
           {schijfjes.map((plak, k) => [3, 1, 0, 2][k] <= p + 0.5 && <g key={k}>{plak()}</g>)}
           <g transform={zet(v, 0)}>{wortel()}</g>
           <g transform={`rotate(${r1(-15 * h)} 22 86)`}>
             <g transform="translate(17 13) rotate(-14 30 70) scale(.92)">{mes()}</g>
-            <Vat v="vuist" op={[104, 46]} as={-14} s={0.9} arm={[20, -60]} wie={{ skin: SKIN.jada, kleur: WIT }} />
+            <Vat v="vuist" op={[104, 46]} as={-14} s={1.3} arm={[20, -60]} wie={{ skin: SKIN.jada, kleur: WIT }} />
           </g>
           <g transform={zet(v, 0)}><HandRug pose="om" x={107} y={101} rotate={-34} scale={0.66} skin={SKIN.jada} sleeve={WIT} arm={40} /></g>
         </g>

@@ -269,7 +269,7 @@ export default {
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
               <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="tang" spiegel op={[30, 76]} as={120} s={1.6} arm={[-30, -60]} wie={AMINA} />
+              <Vat v="tang" op={[30, 76]} as={120} s={1.8} arm={[-30, -60]} wie={AMINA} />
             </g>
           </g>
         </g>
@@ -311,7 +311,7 @@ export default {
           <g transform={zet(49.4 + x + Math.abs(tik) * 0.6, 49.6 + tik * 0.4, tik * 0.6, [40, 10])}>
             {slagsleutel()}
             {aan && [0, 1].map((i) => <path key={i} d={`M1.5 ${r1(-3.3 + (((t * 34 + i / 2) % 1) * 6.6))}H8`} stroke="#4b565e" strokeWidth="1" />)}
-            <Vat v="pistool" spiegel op={[42, 18]} as={256} s={0.78} arm={[60, 30]} wie={BRAM} />
+            <Vat v="zaag" op={[42, 18]} as={76} s={0.78} arm={[60, 30]} wie={BRAM} />
           </g>
         </g>
       );

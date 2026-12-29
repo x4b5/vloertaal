@@ -66,12 +66,12 @@ export const afbreekmes = () => (
   <Film ms={2800} draw={(t) => {
     const x = r1(-14 * (3 - zacht(t, 0.1, 0.26) - zacht(t, 0.36, 0.52) - zacht(t, 0.62, 0.78)) / 1.5);
     return (
-      <g transform="translate(2 2) rotate(-24 60 60)">
+      <g transform="translate(11 9) scale(.86) rotate(-24 60 60)">
         <clipPath id="afbreekmes-uit"><path d="M80 40H130V80H80Z" /></clipPath>
         <g clipPath="url(#afbreekmes-uit)"><g transform={`translate(${x} 0)`}>{mesBlad()}</g></g>
         {mesLijf()}
         <g transform={`translate(${r1(x * 0.5)} 0)`}>{mesSchuif()}</g>
-        <Onderarm v="steel" {...omDing('steel', [40, 61], 180, 1.15)} scale={1.15} el={[36, 170]} {...BRAM} />
+        <Onderarm v="steel" {...omDing('steel', [40, 61], 180, 1.4)} scale={1.4} el={[36, 170]} {...BRAM} />
       </g>
     );
   }} />

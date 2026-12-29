@@ -1224,7 +1224,7 @@ the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand
 | `tang` | pliers with open legs | fingers over both legs, never in between them |
 | `tangAchter` + `tangVoor` | pliers where the thumb goes behind | two layers: `tangAchter` behind the tool, `tangVoor` (the same hand without its thumb) in front |
 | `veger` | hand brush | hand from above over the handle |
-| `pistool` | drill | index finger on the trigger |
+| `pistool` | drill, grease gun | index finger on the trigger |
 | `reling` | rail | hand over the bar |
 | `knijpfles` | glue bottle | palm and fingers close round it |
 | `stekker` | plug | thumb and fingers on the sides |
@@ -1245,11 +1245,18 @@ His rules, all from that plate:
 
 **Which grip where** (second round, about 40 pictures): `Vat` without `v` is `steel`, for a long handle or a stick (rake, mop,
 spoon) and where the thumb steers (snap-off knife: thumb on the slide). A handle you hold from the front, with the arm from
-below or above, gets `reling` (floats on a wall, the straightedge, mixer, a lever, the bike pump). Screwdrivers, hammers,
-mallets and knives get `vuist`; pliers `tang`; a compass `pincet`; anything with a trigger `pistool`. If the thumb points to
-the free end, turn the grip: `as` plus 180 and `spiegel`, so the arm stays on its side. `kam`, `mes` and `zaag` stay only
-where the viewer really sees the back of the hand or the fingers through a closed handle (plane, saws). `sleutel` is only
-left for the moving people (`Lijf`).
+below or above, gets `reling` (floats on a wall, the straightedge, a lever, the bike pump). Screwdrivers, hammers
+and knives get `vuist`; pliers `tang`; a compass `pincet`; the grease gun `pistool`. If the thumb points to
+the free end, turn the grip: `as` plus 180 and `spiegel`, so the arm stays on its side. `kam`, `mes`, `zaag` and `boven` stay
+where the owner found the old hand better (mallet and chisel, mixer, impact wrench, cordless drill on "bevestigen",
+brushing the dog) and where the viewer really sees the back of the hand (plane, saws). `sleutel` is left for the chisel and
+the moving people (`Lijf`).
+
+The owner on that round: almost every new hand was **too small** next to its tool ("hand is te klein": hammer, screwdriver,
+snap-off knife, kitchen knives, bike pump). A hand at a hammer is about 1.2, at a screwdriver 1.1, at a knife 1.3 to 1.4;
+make the scene smaller rather than the hand. A drill with a side grip is held with **two hands**, the second round the side
+grip with the thumb up (`tang` mirrored). Pincers: the thumb round one leg, the fingers round the other (`knijp`). A new grip
+is not better by itself: put old and new side by side before it replaces one.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.
