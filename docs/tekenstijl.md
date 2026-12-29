@@ -1299,9 +1299,16 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   hand rug worden getoond"). The top hand on the tube is the hand nearest to us, so we see the back of it and the
   tube goes behind it: grip `rug` (the fist of `vuist`, seen from the other side; `boven` on `Veegt`). The arm hangs
   nearly straight to the grip. The far hand shows its fingers round the tube.
+  The same on every broom, brush and pusher (29 December 2026, on the sweeping figure: "Rechterarm moet rug van hand
+  tonen en linksom moet met handpalm om de steel"): the right hand, on top and nearest to us, shows its back; the left
+  hand, lower, has its palm round the handle and shows its fingers. `rug` is what `Veegt` gives the top hand by itself.
 - **A hand lies over what it holds, never beside it** (29 December 2026, on the ladder: "En bij trappen vallen de handen
   in de trap"). A fist that stops at the edge of a rail seems to sink into it. So the near fist sits across its rail
   and the rail runs on under it; the far hand's fingers lie on the face of its rail (`KLIM_OP` in mens/tweede.tsx).
+- **Every long handle in two hands is a `Veegt`** (step 4 of the hands plan, 29 December 2026): the feed pusher of
+  "voeren", the manure scraper of "uitmesten" (`schuif` in dieren/voeren.tsx) and the broom of "afwisselen". A smaller
+  figure is a `Veegt` in a scaled group. The list of all whole figures and what they hold is in the project files
+  (`tekeningen/handen-plan/stap-4-notities.txt`).
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

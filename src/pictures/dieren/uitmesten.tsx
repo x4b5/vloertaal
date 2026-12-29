@@ -1,8 +1,10 @@
-import { Loopt } from '../loopt';
 import { roostervloer } from '../echt/figspul2';
 import { mest } from '../echt/gewas';
 import type { JSX } from 'react';
-import { Ground, PAL } from '../kit';
+import { Ground } from '../kit';
+import clips from '../mens/clips.json';
+import { Veegt } from '../mens/meet';
+import { schuif } from './voeren';
 
 export default {
   // "uitmesten": to muck out — Jada pushes the manure over the stable floor with a manure scraper (a
@@ -15,11 +17,8 @@ export default {
       {/* The concrete floor and the slats at the right, with the dark gaps */}
       {roostervloer()}
       {/* Jada with the scraper */}
-      <Loopt n={2} ms={1700} mee={<g transform="translate(56.4 61.4) scale(.4)">{mest()}</g>} who="jada" x={20} y={104} s={0.86} step={1} expr="neutral" near={[[10, -59], [18.4, -55.6]]} far={[[16, -58], [22.6, -45.6]]}>
-        <path d="M14 -66L44 -6" stroke={PAL.wood} strokeWidth="3.4" />
-        <path d="M44 -16V0" stroke={PAL.slate} strokeWidth="6.4" strokeLinecap="butt" />
-        <path d="M41 -10H48" stroke={PAL.steelDark} strokeWidth="3" />
-      </Loopt>
+      <g transform="translate(55 63.4) scale(.4)">{mest()}</g>
+      <g transform="translate(9 19) scale(.82)"><Veegt clip={clips.vegen} who="jada" x={4} y={62} ding={schuif} /></g>
     </g>
   ),
 } as Record<string, () => JSX.Element>;
