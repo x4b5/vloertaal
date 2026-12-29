@@ -93,7 +93,7 @@ const lang = teken('vak-lang', (p) => {
 const glad = teken('vak-glad', (p) => p.p('M4 333H476V346H4Z', p.lin(0, 333, 0, 346, [0, '#fdebcb'], [1, '#e6bd86'])));
 
 /** A drill that goes into what stands at the left; `x0` is its face. */
-function Boor({ art, doel, x0, n, wie, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; stof: string; y?: number }) {
+function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; zij?: boolean; stof: string; y?: number }) {
   return (
     <Film ms={4000} draw={(t) => {
       const [x, h] = langs(t, [0, 20, 1.5], [0.14, x0 - 5.6, 0], [0.2, x0 - 6, 0], [0.88, x0 - 25, 0], [1, x0 - 25, 0]);
@@ -105,12 +105,19 @@ function Boor({ art, doel, x0, n, wie, stof, y = 0 }: { art: () => JSX.Element; 
           {t > 0.2 && <path d={`M${x0} ${39.5 + y}q${r1(-0.4 - 2 * Math.min(1, t * 1.2))} 9 -.4 ${r1(6 + 46 * t)}h1.6Z`} fill={stof} opacity=".75" />}
           {uit && gruis(t, x0 + 2, 40 + y, 104, stof, 10)}
           <g transform={`${zet(x + tril, y, h, [90, 60])}`}>
+            {/* The arm of the far hand goes behind the machine */}
+            {tweede && <Vat v="zijgreep" op={[55, 66]} as={90} s={0.8} arm={[74, 62]} wie={wie} />}
             <Tot id="boor" x={x0 - x - tril} w={140}>
               {art()}
               <clipPath id="vak-bit"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
-            <Vat v="pistool" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
+            {/* Seen from the right of whoever drills. The left hand, on the far side, comes round the side grip: we see
+                its fingers and its thumb, drawn once more over the grip alone. The right hand, on our side, is at the trigger:
+                we see its back. */}
+            {tweede && <><clipPath id="vak-zijgreep"><rect x="38" y="50" width="35" height="44" /></clipPath>
+              <g clipPath="url(#vak-zijgreep)"><Vat v="zijgreep" op={[55, 66]} as={90} s={0.8} arm={[74, 62]} wie={wie} /></g></>}
+            <Vat v="sleutel" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
       );
@@ -236,11 +243,11 @@ export default {
   'w.spijker': () => <Spijkert />,
 
   // "de boormachine": the hammer drill — both hands, straight into the brick wall, red dust falls out of the hole.
-  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} stof="#c0694c" />,
+  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} zij stof="#c0694c" />,
   // "de accuboor": the cordless drill — one hand, straight into a wooden post.
   'w.accuboor': () => <Boor art={boorOranje} doel={paal} x0={22} n={30} wie={AMINA} stof="#e8c48e" />,
   // "de boor": the drill.
-  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} stof="#e8c48e" />,
+  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} zij stof="#e8c48e" />,
 } as Record<string, () => JSX.Element>;
 
 /** How many of the `n` blows of `klap` have landed, and how long ago the last one did (1: as long as a blow takes). */
@@ -265,7 +272,7 @@ function Hakt() {
           {Array.from({ length: i }, (_, j) => <g key={j}>{spaan(16 + j * 5, 81 - (j % 2), j * 70, 1.2)}</g>)}
           <g transform={zet(0, diep)}>
             <g transform="translate(86.3 25.5) rotate(90) scale(.5)">{beitel()}</g>
-            <Vat op={[57, 40]} as={-90} s={0.74} arm={[60, 26]} wie={AMINA} />
+            <Vat v="sleutel" op={[57, 40]} as={-90} s={0.74} arm={[60, 26]} wie={AMINA} />
           </g>
           <g transform={zet(0, diep, k * 34, [112, 20])}>
             <g transform="translate(42.6 38.6) rotate(-90) scale(.48)">{houtenhamer()}</g>

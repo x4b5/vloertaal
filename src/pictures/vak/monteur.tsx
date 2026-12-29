@@ -182,7 +182,7 @@ export default {
           {ratel()}
           <g transform={`translate(52.750 70) scale(${(1 + 0.16 * f).toFixed(3)} ${(1 - 0.92 * f).toFixed(3)}) translate(-52.750 -70)`}>{ratelHendel()}</g>
           {f > 0.3 && <rect x="38" y={r1(y - 3.4)} width="29.500" height="6.800" rx="3" fill="#20282e" />}
-          <Vat v="sleutel" op={[57, r1(y)]} as={0} s={0.72} arm={[12, 40]} wie={BRAM} />
+          <Vat v="reling" op={[57, r1(y)]} as={0} s={0.72} arm={[12, 40]} wie={BRAM} />
         </g>
       );
     }} />

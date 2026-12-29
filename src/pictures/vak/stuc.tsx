@@ -146,7 +146,7 @@ const snijden = (t: number) => {
         {tegelwagen()}
         <g transform={`rotate(${r1(h)} ${r1(ax)} ${r1(ay)})`}>
           {tegelhefboom()}
-          <Vat op={[ax + 27, ay - 12.5]} as={-23} s={0.74} arm={[38, 60 - h]} wie={AMINA} />
+          <Vat v="reling" spiegel op={[ax + 27, ay - 12.5]} as={157} s={0.74} arm={[38, 60 - h]} wie={AMINA} />
         </g>
       </g>
     </g>
@@ -167,7 +167,7 @@ export default {
           <Tot id="lijm2" x={66} y={b + 8} w={50} h={112 - b}>{lijmrillen()}</Tot>
           <g transform={zet(x, y, op ? -6 * Math.sin(((t - 0.42) / 0.2) * Math.PI) : 0)}>
             {lijmkam()}
-            <Vat op={[2, -1]} as={-8} s={0.94} arm={[24, 74]} wie={BRAM} />
+            <Vat v="reling" op={[2, -1]} as={-8} s={0.94} arm={[24, 74]} wie={BRAM} />
           </g>
         </g>
       );
@@ -187,7 +187,7 @@ export default {
           <g transform={zet(x, y, h)}>
             {op > 0.15 && <path d={`M-25 -9Q-20 ${r1(-11 - 9 * op)} -4 ${r1(-10 - 7 * op)}Q10 ${r1(-12 - 9 * op)} 25 -9Z`} fill="#e9e0d0" stroke="#b9ac97" strokeWidth=".6" />}
             {stucspaan()}
-            <Vat op={[2, -1]} as={-8} s={0.94} arm={[24, 74]} wie={HENK} />
+            <Vat v="reling" op={[2, -1]} as={-8} s={0.94} arm={[24, 74]} wie={HENK} />
           </g>
         </g>
       );
@@ -208,7 +208,7 @@ export default {
           <g mask="url(#vak-spons)">{glad()}</g>
           <g transform={zet(...p)}>
             {sponsspaan()}
-            <Vat op={[2, -6]} as={-8} s={0.9} arm={[24, 74]} wie={AMINA} />
+            <Vat v="reling" op={[2, -6]} as={-8} s={0.9} arm={[24, 74]} wie={AMINA} />
           </g>
         </g>
       );
@@ -227,7 +227,7 @@ export default {
           <Tot id="rei" h={80 + y} y={-20}>{ruw()}</Tot>
           <g transform={zet(x, y, 2.4 * Math.cos(t * Math.PI * 7) * v, [60, 59])}>
             {rei()}
-            {([[33, -1], [83, 1]] as const).map(([hx, k]) => <Vat key={k} op={[hx, 58.5]} as={k < 0 ? 4 : -4} s={0.86} arm={[k * 9, 84]} wie={BRAM} />)}
+            {([[33, -1], [83, 1]] as const).map(([hx, k]) => <Vat key={k} v="reling" op={[hx, 58.5]} as={k < 0 ? 4 : -4} s={0.86} arm={[k * 9, 84]} wie={BRAM} />)}
           </g>
         </g>
       );

@@ -127,7 +127,7 @@ export default {
           <Tot id="kras" w={merkR(268, 76, 26)[0] / 4 + dx + 20}>{merklijn()}</Tot>
           <g transform={zet(dx, dy)}>
             {merkhout()}
-            <Vat v="sleutel" op={[70, 74]} as={-60} s={0.8} arm={[50, 40]} wie={HENK} />
+            <Vat v="reling" spiegel op={[70, 74]} as={120} s={0.8} arm={[50, 40]} wie={HENK} />
           </g>
         </g>
       );
@@ -153,7 +153,7 @@ export default {
               {g < 384 && <polyline points={boog.map((q) => q.map(r1).join(' ')).join(' ')} fill="none" stroke="#39434a" strokeWidth="1.1" strokeLinejoin="round" />}
               <g transform={`matrix(${m.toFixed(3)} ${n.toFixed(3)} 0 1 ${r1(c[0] - c[0] * m)} ${r1(-c[0] * n)})`}>{passerding()}</g>
               <rect x={r1(top - 2.8)} y={r1(3.5 + 11.5 * n)} width="5.6" height="15" rx="1.4" fill="#59656d" /><rect x={r1(top - 1.6)} y={r1(4 + 11.5 * n)} width="1.4" height="14" fill="#dfe5e8" />
-              <Vat op={[top, 9 + 11.5 * n]} as={-90 + 10 * m} s={1.1} arm={[60, 10]} wie={JADA} />
+              <Vat v="pincet" op={[top, 9 + 11.5 * n]} as={-90 + 10 * m} s={1.1} arm={[60, 10]} wie={JADA} />
             </g>
           );
         }} />
@@ -223,7 +223,7 @@ export default {
         const buig: Pt = vast || t >= 0.56 ? G : [H[0] + 1, H[1] - eruit * 0.6];
         const hand = om([H[0], H[1] - 57], th);
         return (
-          <g className="echt">
+          <g className="echt" transform="translate(-2 16) scale(.88)">
             {nagelblok()}
             <ellipse cx={H[0]} cy={H[1] + 0.4} rx="2.4" ry="1" fill="#3a210c" />
             <g transform={zet(0, -lift)}>
@@ -238,7 +238,7 @@ export default {
                 <g transform={zet(0, 0, -op * 13, [60, 44])}>{nijpR()}</g>
                 {nijpAs()}
               </g>
-              <Vat v="kam" op={hand} as={th} s={1.6} arm={[60, 10 - th * 0.3]} wie={BRAM} />
+              <Vat v="knijp" spiegel op={hand} as={th + 180} s={1.4} arm={[60, 10 - th * 0.3]} wie={BRAM} />
             </g>
           </g>
         );

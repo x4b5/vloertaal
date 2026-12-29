@@ -50,7 +50,7 @@ const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [stri
     const terug = glij(t, 0.46, 0.6);
     const h = 60 * (glij(t, 0.04, 0.38) - terug + glij(t, 0.68, 1) - 1);
     const af = glij(t, 0.39, 0.46) - glij(t, 0.6, 0.67);
-    const m = omDing('sleutel', [mx + 34, my + 34], 45, 0.94);
+    const m = omDing('steel', [mx + 34, my + 34], 225, 0.94, true);
     const p = draai([m.x - mx, m.y - my], h);
     const weg = draai([los * af, 0], 45 + h);
     if (!los) weg[1] -= 7 * af;
@@ -59,7 +59,7 @@ const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [stri
       <>
         <g transform={`translate(${mx} ${my}) rotate(${r1(45 + (terug > 0 ? 60 * (glij(t, 0.68, 1) - 1) : h))})`}>{zeskant()}</g>
         <g transform={`translate(${r1(mx + weg[0])} ${r1(my + weg[1])}) rotate(${r1(45 + h)})`}>{sleutel}</g>
-        <Onderarm v="sleutel" x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[w[0] - 34 - h * 0.8, 140]} skin={skin} kleur={kleur} />
+        <Onderarm v="steel" spiegel x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[w[0] - 34 - h * 0.8, 140]} skin={skin} kleur={kleur} />
       </>
     );
   }} />
@@ -76,7 +76,7 @@ export default {
       <Onderarm v="bol" x={24} y={94} rotate={10} scale={1.05} spiegel el={[20, 150]} skin={SKIN.amina} onder={<g transform="translate(-15 -33) rotate(10) scale(-.62 .62) translate(-60 -56)">{aardappel()}</g>} />
       <Film ms={3400} draw={(t) => {
         const d = snij(t);
-        const m = omDing('sleutel', [89, 76], -14, 0.86);
+        const m = omDing('steel', [89, 76], 166, 0.86, true);
         return (
           <g transform={schuif([-5 - d * 7, -15 - d * 23])}>
             <path d={`M64 79Q${r1(74 - d * 6)} ${r1(85 - d * 3)} 70 ${r1(92 - d * 7)}Q66 ${r1(97 - d * 9)} ${r1(74 - d * 4)} ${r1(100 - d * 12)}`} fill="none" stroke={PAL.cardShade} strokeWidth="5.4" strokeLinecap="round" />
@@ -86,7 +86,7 @@ export default {
               <path d="M-13 -4.600H22Q25 -4.600 25 -1.600V1.600Q25 4.600 22 4.600H-13Z" fill={PAL.orange} />
               <path d="M-13 1.400H25V1.600Q25 4.600 22 4.600H-13Z" fill={PAL.orangeShade} />
             </g>
-            <Onderarm v="sleutel" {...m} scale={0.86} el={[m.x + 20, 200]} skin={SKIN.amina} />
+            <Onderarm v="steel" spiegel {...m} scale={0.86} el={[m.x + 20, 200]} skin={SKIN.amina} />
           </g>
         );
       }} />

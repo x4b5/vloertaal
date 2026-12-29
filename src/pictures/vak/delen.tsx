@@ -22,7 +22,7 @@ export const zet = (x: number, y: number, h = 0, at: Pt = [0, 0]) => `translate(
  * A hand with its forearm round a handle at `op`, whose axis runs at `as` from the working end to the free end. `arm` is
  * where the elbow is from the wrist: off the card, where the person stands.
  */
-export function Vat({ v = 'sleutel', op, as, s = 0.9, arm, wie, spiegel, vrij }: { v?: Greep; op: Pt; as: number; s?: number; arm: Pt; wie: Wie; spiegel?: boolean; vrij?: boolean }) {
+export function Vat({ v = 'steel', op, as, s = 0.9, arm, wie, spiegel, vrij }: { v?: Greep; op: Pt; as: number; s?: number; arm: Pt; wie: Wie; spiegel?: boolean; vrij?: boolean }) {
   const m = omDing(v, op, as, s, spiegel);
   const k = Math.max(1, 125 / Math.hypot(...arm));
   return <Onderarm v={v} {...m} scale={s} spiegel={spiegel} vrij={vrij} el={[m.x + arm[0] * k, m.y + arm[1] * k]} {...wie} />;

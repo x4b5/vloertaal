@@ -157,7 +157,7 @@ export default {
           <rect x="86.600" y="61.200" width="10" height="13" rx="2.500" fill={PAL.steel} />
           <g transform={zet(0, 0, -13 * k + 9, [76, 42])}>{vetHendel()}</g>
           {vetspuit()}
-          <Vat v="sleutel" op={[69 + 1.2 * k, 61]} as={99 - 4 * k} s={0.95 + 0.04 * k} arm={[-60, 14]} wie={BRAM} />
+          <Vat v="pistool" op={[69 + 1.2 * k, 61]} as={99 - 4 * k} s={0.95 + 0.04 * k} arm={[-60, 14]} wie={BRAM} />
         </g>
       );
     }} />
@@ -179,7 +179,7 @@ export default {
           {t > 0.48 && <ellipse cx="0" cy="0" rx="6" ry="2.4" fill="#d99a1c" opacity=".85" transform={`rotate(${r1(g)} 94 88.500) translate(101 70) rotate(20)`} />}
           <g transform={zet(0, 0, h, S)}>
             {oliekan()}
-            <Vat v="sleutel" op={[10.5, 47]} as={112} s={0.72} arm={[-60, 22]} wie={JADA} />
+            <Vat v="steel" op={[10.5, 47]} as={112} s={0.72} arm={[-60, 22]} wie={JADA} />
           </g>
         </g>
       );
