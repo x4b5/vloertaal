@@ -17,6 +17,12 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-29',
+    items: [
+      'Bij een nieuw woord hoor je de stem twee keer. Daarna staat de knop "Verder" er meteen. De knop loopt daar niet meer eerst vol.',
+    ],
+  },
+  {
     date: '2026-12-28',
     items: [
       'Nieuwe les "Je maakt iets kapot" bij "Werken via een uitzendbureau". Je leert schade melden, en wie meestal betaalt: op je werk en in je vrije tijd. Ook staat er waarvoor de aansprakelijkheidsverzekering is. Een jurist heeft deze uitleg nog niet nagekeken.',

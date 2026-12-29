@@ -36,7 +36,7 @@ describe('the wait', () => {
 
   it('opens GO_DELAY_MS after "Zeg het hardop" is done', () => {
     let open = 0;
-    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    const hold = startGoHold('tip:c.gear', () => { open += 1; });
     vi.advanceTimersByTime(1000);
     hold.done();
     vi.advanceTimersByTime(GO_DELAY_MS - 1);
@@ -45,9 +45,19 @@ describe('the wait', () => {
     expect(open).toBe(1);
   });
 
+  it('opens at once on a new word, when the word was said the second time (Xavier, 29 December 2026)', () => {
+    let open = 0;
+    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    vi.advanceTimersByTime(1000);
+    expect(open).toBe(0);
+    hold.done();
+    vi.advanceTimersByTime(0);
+    expect(open).toBe(1);
+  });
+
   it('opens anyway at the longest wait, when "Zeg het hardop" never ends (nobody gets stuck)', () => {
     let open = 0;
-    startGoHold('intro:w.hesje', () => { open += 1; });
+    startGoHold('tip:c.gear', () => { open += 1; });
     vi.advanceTimersByTime(GO_HOLD_MAX_MS - 1);
     expect(open).toBe(0);
     vi.advanceTimersByTime(1);
@@ -56,7 +66,7 @@ describe('the wait', () => {
 
   it('never waits past the longest wait, also when "Zeg het hardop" is done late', () => {
     let open = 0;
-    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    const hold = startGoHold('tip:c.gear', () => { open += 1; });
     vi.advanceTimersByTime(GO_HOLD_MAX_MS - 500);
     vi.advanceTimersByTime(300);
     hold.done(); // a normal wait would run to GO_HOLD_MAX_MS - 200 + GO_DELAY_MS, past the longest wait
@@ -68,7 +78,7 @@ describe('the wait', () => {
 
   it('counts from the first time it is done, not from every time', () => {
     let open = 0;
-    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    const hold = startGoHold('tip:c.gear', () => { open += 1; });
     hold.done();
     vi.advanceTimersByTime(1000);
     hold.done();
@@ -78,7 +88,7 @@ describe('the wait', () => {
 
   it('opens once, whatever comes after', () => {
     let open = 0;
-    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    const hold = startGoHold('tip:c.gear', () => { open += 1; });
     hold.done();
     vi.advanceTimersByTime(GO_HOLD_MAX_MS * 2);
     expect(open).toBe(1);
@@ -86,12 +96,12 @@ describe('the wait', () => {
 
   it('a card that is left before it opens does not open (and stays to be held next time)', () => {
     let open = 0;
-    const hold = startGoHold('intro:w.hesje', () => { open += 1; });
+    const hold = startGoHold('tip:c.gear', () => { open += 1; });
     hold.done();
     hold.stop();
     vi.advanceTimersByTime(GO_HOLD_MAX_MS * 2);
     expect(open).toBe(0);
-    expect(shouldHoldGo('intro:w.hesje')).toBe(true);
+    expect(shouldHoldGo('tip:c.gear')).toBe(true);
   });
 });
 
@@ -152,7 +162,9 @@ describe('goHoldId: which card holds Continue (the cards that show "Zeg het hard
 describe('the Continue button in the lesson (goHeld, goClass)', () => {
   it('is held on a card that holds, until it has opened', () => {
     expect(goHeld('intro:w.hesje', '3', '')).toBe(true);
-    expect(goClass('intro:w.hesje', '3', '')).toBe('btn-filling');
+    expect(goClass('tip:c.gear', '3', '')).toBe('btn-filling');
+    // A new word: out of sight, no bar that fills (Xavier, 29 December 2026).
+    expect(goClass('intro:w.hesje', '3', '')).toBe('btn-filling btn-waiting');
   });
 
   it('is its normal self once it has opened, for that card only', () => {
@@ -202,7 +214,9 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
     // A tap while held never goes on: it returns before next() and check().
     expect(src).toMatch(/if \(held\) \{[^}]*tip-speak-hand[^}]*return;\s*\}/);
     // While held: all grey until this card's "Zeg het hardop" is done, then filling in GO_DELAY_MS.
-    expect(src).toContain('{held && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
+    expect(src).toContain('{goLook === \'btn-filling\' && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}');
+    const css = readFileSync('src/styles.css', 'utf8');
+    expect(css).toMatch(/\.btn-waiting \{ opacity: 0; \}/);
     // Each card that shows "Zeg het hardop" tells the player when it is done (its bar is full).
     expect(src).toMatch(/<IntroCard [^>]*onSayDone=\{onSayDone\}/);
     expect(src).toMatch(/<TipCard [^>]*onSayDone=\{onSayDone\}/);
