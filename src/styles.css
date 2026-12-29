@@ -392,6 +392,8 @@ h2 { font-size: 1.25rem; }
    the fade-in of a new Continue starting again. The content stays above the cover. */
 .btn.btn-filling { overflow: hidden; isolation: isolate; cursor: default; animation: none; transition: none; background: var(--yellow); color: var(--on-yellow); border-color: var(--on-yellow); }
 .btn.btn-filled { animation: none; }
+/* Continue on a new word, until the word was said twice (goHold.ts): out of sight, its place and focus kept. */
+.btn-waiting { opacity: 0; }
 .btn.btn-filling > :not(.go-fill) { z-index: 1; }
 .btn.btn-filling > :not(.go-fill):not(.btn-block) { position: relative; }
 .btn.btn-filling .btn-block { background: var(--line); color: var(--disabled-ink); }
@@ -3780,14 +3782,7 @@ html:has(.topbar) { scroll-padding-top: 72px; }
 .unit-tool-label .bi-help { --help-size: 0.72rem; font-weight: 400; }
 .offline-saving, .offline-saved { flex: 1.5 1 0; }
 .unit-tool-label { hyphens: auto; overflow-wrap: anywhere; }
-/* Saving: the chip fills with kraft from the start side, like tape being pulled. */
-.offline-saving { border-color: var(--kraft); }
-/* Saved: a calm green tick in a tray, the size, and a small cross to remove it again. */
-.offline-saved { border-color: color-mix(in srgb, var(--green) 45%, var(--line)); padding-inline-end: 2px; }
-.offline-error {
-  order: 3; flex: 1 1 100%; margin: 0; padding: 8px 12px; font-size: 0.88rem;
-  color: var(--warn-ink); background: var(--warn-bg); border-inline-start: 5px solid var(--kraft); border-radius: 6px;
-}
+.offline-error { order: 3; flex: 1 1 100%; }
 .offline-error .bi-help { --help-size: 0.78rem; }
 .pocket-open > .icon:first-child { color: var(--kraft-dark); }
 .cert-pocket { flex: none; width: 100%; margin-top: 14px; }
