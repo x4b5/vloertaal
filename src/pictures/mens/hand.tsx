@@ -43,16 +43,17 @@ export function HandEcht({ v, x, y, rotate, scale, spiegel, skin, onder }: { v: 
 }
 
 /** The end of the sleeve over the wrist. */
-export const Boord = ({ x, y, hoek, w, kleur }: { x: number; y: number; hoek: number; w: number; kleur: [string, string] }) => (
+export const Boord = ({ x, y, hoek, w, kleur, k = 1 }: { x: number; y: number; hoek: number; w: number; kleur: [string, string]; k?: number }) => (
   <g transform={`translate(${r1(x)} ${r1(y)}) rotate(${r1(hoek)})`}>
-    <path d={`M${r1(-w)} -1Q0 2.4 ${r1(w)} -1L${r1(w * 1.03)} 9H${r1(-w * 1.03)}Z`} fill={kleur[0]} />
-    <path d={`M${r1(-w)} -1Q0 2.4 ${r1(w)} -1L${r1(w)} 2Q0 5.6 ${r1(-w)} 2Z`} fill={kleur[1]} />
+    <path d={`M${r1(-w)} ${r1(-k)}Q0 ${r1(2.4 * k)} ${r1(w)} ${r1(-k)}L${r1(w * 1.03)} ${r1(9 * k)}H${r1(-w * 1.03)}Z`} fill={kleur[0]} />
+    <path d={`M${r1(-w)} ${r1(-k)}Q0 ${r1(2.4 * k)} ${r1(w)} ${r1(-k)}L${r1(w)} ${r1(2 * k)}Q0 ${r1(5.6 * k)} ${r1(-w)} ${r1(2 * k)}Z`} fill={kleur[1]} />
   </g>
 );
 
 /** A hand with the forearm it is on, for a close-up: the wrist at (`x`, `y`), the elbow at `el` (off the card). */
 export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, vrij, kleur = [PAL.paper, PAL.paperShade] }: { v: Greep; x: number; y: number; rotate: number; scale: number; spiegel?: boolean; onder?: ReactNode; vrij?: boolean; el: Pt; skin: [string, string]; kleur?: [string, string] }) {
-  const [ex, ey] = draai([0, 7 * scale], rotate);
+  // The cuff comes up over the end of the wrist: no skin-coloured stump, no gap between hand and sleeve.
+  const [ex, ey] = draai([0, 3.6 * scale], rotate);
   const P: Pt = [x + ex, y + ey];
   // The cuff lies in line with the hand and the sleeve bends a little further on, so the hand never sits askew on its arm.
   const as = draai([0, 1], rotate);
@@ -72,7 +73,7 @@ export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, vri
       <circle cx={r1(J[0])} cy={r1(J[1])} r={r1(11.2 * scale)} fill={kleur[0]} />
       <path d={`M${punt(P, -10.6, m)}L${punt(J, -11.2, m)}L${punt(J, 11.2, m)}L${punt(P, 10.6, m)}ZM${punt(J, -11.2)}L${punt(el, -15)}L${punt(el, 15)}L${punt(J, 11.2)}Z`} fill={kleur[0]} />
       <HandEcht v={v} x={x} y={y} rotate={rotate} scale={scale} spiegel={spiegel} skin={skin} onder={onder} />
-      <Boord x={P[0]} y={P[1]} hoek={vrij ? h + 90 : rotate} w={10.8 * scale} kleur={kleur} />
+      <Boord x={P[0]} y={P[1]} hoek={vrij ? h + 90 : rotate} w={10.8 * scale} k={Math.max(1, scale)} kleur={kleur} />
     </>
   );
 }

@@ -225,7 +225,7 @@ export default {
           <g transform={zet(x, -op)}>
             <g transform="translate(62 40) rotate(32) scale(.84) translate(-56 -63)">{vijl()}</g>
             <Vat v="mes" op={[21, 41]} as={180} s={0.74} arm={[-40, 40]} wie={BRAM} />
-            <Onderarm v="plat" x={76} y={24} rotate={118} scale={0.72} el={[-30, -60]} skin={SKIN.bram} kleur={BRAM.kleur} />
+            <Vat v="kam" op={[94, 41]} as={-20} s={0.8} arm={[20, -60]} wie={BRAM} />
           </g>
         </g>
       );

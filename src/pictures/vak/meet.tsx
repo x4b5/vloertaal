@@ -153,7 +153,7 @@ export default {
               {g < 384 && <polyline points={boog.map((q) => q.map(r1).join(' ')).join(' ')} fill="none" stroke="#39434a" strokeWidth="1.1" strokeLinejoin="round" />}
               <g transform={`matrix(${m.toFixed(3)} ${n.toFixed(3)} 0 1 ${r1(c[0] - c[0] * m)} ${r1(-c[0] * n)})`}>{passerding()}</g>
               <rect x={r1(top - 2.8)} y={r1(3.5 + 11.5 * n)} width="5.6" height="15" rx="1.4" fill="#59656d" /><rect x={r1(top - 1.6)} y={r1(4 + 11.5 * n)} width="1.4" height="14" fill="#dfe5e8" />
-              <Vat op={[top, 9 + 11.5 * n]} as={-90 + 10 * m} s={0.74} arm={[60, 10]} wie={JADA} />
+              <Vat op={[top, 9 + 11.5 * n]} as={-90 + 10 * m} s={1.1} arm={[60, 10]} wie={JADA} />
             </g>
           );
         }} />
@@ -191,7 +191,7 @@ export default {
           {steunen()}
           <g transform={`translate(${r1(-16 * (6 - h) / 6 + 16)} 0)`}>
             {keg()}
-            <Vat v="kam" op={[112, 109]} as={188} s={0.8} arm={[60, 14]} wie={HENK} />
+            <Vat v="kam" op={[111, 108.5]} as={188} s={1} arm={[60, 14]} wie={HENK} />
           </g>
           <g transform={zet(0, 0, h, [14, 86])}>
             {ligger()}
@@ -221,7 +221,7 @@ export default {
         const kop: Pt = vast || t >= 0.56 ? [G[0] + as[0] * (t < 0.5 ? 8 : 20), G[1] + as[1] * (t < 0.5 ? 8 : 20)] : t < 0.16 ? [H[0], H[1] - 9] : [H[0] + 7, H[1] - 22];
         const punt: Pt = los ? [G[0] - as[0] * 14 - 3, G[1] - as[1] * 14] : H;
         const buig: Pt = vast || t >= 0.56 ? G : [H[0] + 1, H[1] - eruit * 0.6];
-        const hand = om([H[0], H[1] - 62], th);
+        const hand = om([H[0], H[1] - 57], th);
         return (
           <g className="echt">
             {nagelblok()}
@@ -238,7 +238,7 @@ export default {
                 <g transform={zet(0, 0, -op * 13, [60, 44])}>{nijpR()}</g>
                 {nijpAs()}
               </g>
-              <Vat op={hand} as={-90 + th} s={0.96} arm={[60, 10 - th * 0.3]} wie={BRAM} />
+              <Vat v="kam" op={hand} as={th} s={1.6} arm={[60, 10 - th * 0.3]} wie={BRAM} />
             </g>
           </g>
         );

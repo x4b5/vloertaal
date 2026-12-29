@@ -297,7 +297,7 @@ export default {
         return (
           <>
             <g transform={`rotate(${r1(knop)} 60 58)`}>{draaigreep()}</g>
-            <g transform={`rotate(${r1(hand)} 60 58) translate(0 ${r1(op)})`}><Vat v="stuur" spiegel op={[60, 58]} as={-90} s={1.2} arm={[30, 60]} wie={{ skin: SKIN.bram, kleur: BLUE }} /></g>
+            <g transform={`rotate(${r1(hand)} 60 58) translate(0 ${r1(op)})`}><Vat v="kam" op={[60, 58]} as={150} s={1.2} arm={[30, 60]} wie={{ skin: SKIN.bram, kleur: BLUE }} /></g>
           </>
         );
       }} />

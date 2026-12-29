@@ -172,7 +172,7 @@ export default {
             <Tot id="lijm" w={78 + x}>{lijmstreep()}</Tot>
             <g transform={zet(x, 0)}>
               {lijmfles()}
-              <Vat v="fles" op={[79, 36]} as={-58} s={0.86} arm={[66, 24]} wie={AMINA} />
+              <Vat v="fles" op={[77, 38]} as={-58} s={1.25} arm={[66, 24]} wie={AMINA} />
             </g>
           </g>
         );

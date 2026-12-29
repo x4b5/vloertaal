@@ -13,8 +13,9 @@ import { deurInHuis } from './echt/plekken';
 import { Huis } from './echt/huis';
 import type { JSX } from 'react';
 import { Arrow, Calendar, ExclaimMark, Tick } from './kitMeer';
-import { Box, Ground, Hand, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
+import { Box, Ground, Motion, Move, PAL, r1, Shade, Shine, SKIN, Sparkle } from './kit';
 import { Bubble, Clock } from './kitMeer';
+import { Vat } from './vak/delen';
 import { Bust, Figure } from './bust';
 import { Onderarm } from './onderarm';
 import { Pose } from './poses';
@@ -141,7 +142,7 @@ export default {
       <g transform={`translate(0 ${r1(trek)}) rotate(${r1(h * 1.4)} 58 118)`}>{belTouw()}</g>
       <g transform={`rotate(${r1(-h)} 58 26)`}>{scheepsbel()}</g>
       <g transform={`translate(0 ${r1(trek)})`}>
-        <Hand pose="fist" x={58} y={118} scale={0.7} skin={SKIN.amina} sleeve={[PAL.purple, PAL.purpleShade]} arm={70} />
+        <Vat v="kam" op={[58, 111]} as={90} s={0.7} arm={[4, 60]} wie={{ skin: SKIN.amina, kleur: [PAL.purple, PAL.purpleShade] }} />
       </g>
           </>
         );
