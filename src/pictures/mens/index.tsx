@@ -207,7 +207,7 @@ export default {
   'w.stofzuigen': () => (
     <g>
       <Ground cx={60} cy={107} rx={46} ry={3.6} />
-      <Veegt clip={clips.stofzuigen} who="amina" x={34} y={63} traag={1} recht={6} steel={[45, 13, -1, 6]} boven={['rug', false, 180]} ding={zuiger} />
+      <Veegt clip={clips.stofzuigen} who="amina" x={34} y={63} traag={1} recht={6} steel={[45, 13, -1, 6]} ding={zuiger} />
     </g>
   ),
 

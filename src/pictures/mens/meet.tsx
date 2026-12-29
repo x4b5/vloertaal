@@ -154,11 +154,11 @@ export const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: nu
  * fists with the handle slanting through them. `ding` draws the tool from the point `p` in the low fist, at the
  * angle `h`, up by `op` to its end and down to the floor.
  */
-export function Veegt({ clip, who, x, y, ding, steel = [42, 26, -19, 8], traag = 1.5, recht = 0, boven = ['vuist', true, 0] }: {
+export function Veegt({ clip, who, x, y, ding, steel = [42, 26, -19, 8], traag = 1.5, recht = 0, boven = ['rug', false, 180] }: {
   clip: Clip; who: CharacterId; x: number; y: number; ding: (p: Pt, h: number, grond: number, op: number) => ReactNode;
   /** The handle: its angle, how far apart the hands are on it, and where the top hand is from the measured wrist. */
   steel?: [number, number, number, number]; traag?: number; recht?: number;
-  /** The top hand's own grip: which, mirrored or not, and turned on the handle (180: from the other side). */
+  /** The top hand's own grip: which, mirrored or not, and turned on the handle (180: from the other side). It is the hand nearest to us: we see its back. */
   boven?: [Greep, boolean, number];
 }) {
   const [H, U, LX, LY] = steel;
