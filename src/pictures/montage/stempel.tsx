@@ -46,7 +46,7 @@ export default {
       </Shade>
       <Shine d="M75 18Q78 14 83 13" opacity={0.6} width={3.2} />
       <path d="M69 52H84" stroke={PAL.steel} strokeWidth="2" strokeLinecap="round" opacity="0.7" />
-      <Vat v="reling" spiegel op={[84, 22]} as={90} s={1.9} arm={[-40, -30]} wie={AMINA} />
+      <Vat v="knop" spiegel op={[84, 22]} as={-90} s={1.9} arm={[-40, -30]} wie={AMINA} />
       </g>
         );
       }} />
