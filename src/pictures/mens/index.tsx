@@ -10,7 +10,7 @@ import { flens, momentsleutel } from '../echt/zevende';
 import { Film } from '../film';
 import { Ground, Motion, Move, PAL, SKIN, r1, type Pt } from '../kit';
 import { Arrow, CurveArrow } from '../kitMeer';
-import { Onderarm, draai, inHand, omDing, type Greep } from './hand';
+import { GRAAD, Onderarm, draai, inHand, omDing, type Greep } from './hand';
 import { Gemeten, Lijf, Veegt, tussen } from './meet';
 import clips from './clips.json';
 import tweede from './tweede';
@@ -79,8 +79,6 @@ const hak = (t: number) => {
   );
 };
 
-/** The angle of the line from `a` to `b`. */
-const hoek = (a: Pt, b: Pt) => (Math.atan2(b[1] - a[1], b[0] - a[0]) * 180) / Math.PI;
 
 export default {
   ...tweede,
@@ -204,11 +202,12 @@ export default {
     </g>
   ),
 
-  // "stofzuigen": to vacuum — Amina pushes the head of the vacuum cleaner to and fro over the floor, her other hand along.
+  // "stofzuigen": to vacuum — Amina pushes the head of the vacuum cleaner to and fro over the floor, one hand on the grip, the
+  // other lower on the tube.
   'w.stofzuigen': () => (
     <g>
       <Ground cx={60} cy={107} rx={46} ry={3.6} />
-      <Lijf clip={clips.stofzuigen} who="amina" x={34} y={63} s={1} recht={-8} hand="sleutel" handRot={(_, n) => stang(n).h - inHand('sleutel')[2]} expr="neutral" ding={zuiger} />
+      <Veegt clip={clips.stofzuigen} who="amina" x={34} y={63} traag={1} recht={6} steel={[45, 13, -2, 2]} ding={zuiger} />
     </g>
   ),
 
@@ -250,22 +249,21 @@ const bezem = (n: Pt, h: number, grond: number, op: number) => {
   );
 };
 
-/** The tube of the vacuum cleaner from the hand `n` to the floor: its turn and its foot. */
-const stang = (n: Pt, grond = 41) => {
-  const [lang, hoog] = [62, grond - 5 - n[1]];
-  const voet: Pt = [n[0] + Math.sqrt(Math.max(0, lang * lang - hoog * hoog)), grond - 5];
-  return { voet, h: hoek(n, voet) };
-};
-const zuiger = (n: Pt, _f: Pt, grond: number) => {
-  const { voet, h } = stang(n, grond);
+/** The vacuum cleaner from the point `p` in the low fist, at the angle `h`: its grip `op` up the tube, its foot on the floor. */
+const zuiger = (p: Pt, h: number, grond: number, op: number) => {
+  const l = r1((grond - 5 - p[1]) / Math.sin(h * GRAAD));
+  const voet: Pt = [p[0] + Math.cos(h * GRAAD) * l, grond - 5];
+  const e = -op;
   return (
     <>
-      <g transform={`translate(${r1(n[0])} ${r1(n[1])}) rotate(${r1(h)})`}>
-        <path d="M-10 -1.6Q-10 -3.6 -6 -3.4L10 -1.8H62V1.8H8L-6 1.6Q-10 1.6 -10 -1.6Z" fill="#39434a" />
-        <path d="M10 -1.8H62V0H10Z" fill="#aeb9c0" />
-        <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4V4Q50 8 45 8H23Q20 8 20 6Z" fill="#6a479c" />
-        <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4H20Z" fill="#a78bd0" />
-        <path d="M25 -4H40V4H25Z" fill="#22143e" opacity=".7" />
+      <g transform={`translate(${r1(p[0])} ${r1(p[1])}) rotate(${h})`}>
+        <path d={`M${e - 4} -1.6Q${e - 4} -3.6 ${e} -3.4L8 -1.8H${l}V1.8H8L${e} 1.6Q${e - 4} 1.6 ${e - 4} -1.6Z`} fill="#39434a" />
+        <path d={`M8 -1.8H${l}V0H8Z`} fill="#aeb9c0" />
+        <g transform="translate(-9 0)">
+          <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4V4Q50 8 45 8H23Q20 8 20 6Z" fill="#6a479c" />
+          <path d="M20 -7Q20 -9 23 -9H45Q50 -9 51 -4H20Z" fill="#a78bd0" />
+          <path d="M25 -4H40V4H25Z" fill="#22143e" opacity=".7" />
+        </g>
       </g>
       <path d={`M${r1(voet[0] - 9)} ${r1(voet[1] + 4.6)}Q${r1(voet[0] - 8)} ${r1(voet[1] - 1)} ${r1(voet[0])} ${r1(voet[1] - 2)}H${r1(voet[0] + 9)}Q${r1(voet[0] + 14)} ${r1(voet[1] - 1)} ${r1(voet[0] + 15)} ${r1(voet[1] + 4.6)}Z`} fill="#2b343a" />
     </>

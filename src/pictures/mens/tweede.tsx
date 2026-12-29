@@ -9,11 +9,12 @@ import { doekGeel } from '../echt/streng';
 import { aardappel } from '../echt/voedsel';
 import { bed, onkruid } from '../echt/werktuig';
 import { Bust } from '../bust';
+import { bouwVan } from '../leven/lijf';
 import { Film } from '../film';
 import { Ground, Motion, Move, PAL, QuestionMark, SKIN, Sparkle, r1, type Pt } from '../kit';
 import { Arrow, Bubble, CurveArrow, Tick } from '../kitMeer';
-import { HandEcht, Onderarm, draai, inHand, omDing } from './hand';
-import { Gemeten, Lijf, tussen } from './meet';
+import { HandEcht, Onderarm, draai, omDing } from './hand';
+import { Gemeten, Lijf, opSteel, tussen } from './meet';
 import clips from './clips.json';
 
 /*
@@ -68,6 +69,25 @@ const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [stri
 /** The ladder of "klimmen", at 75 degrees as it must stand (4 up, 1 out): its near rail, the far one 14 to the right. */
 const rail = (y: number) => 43 + (104 - y) * 0.268;
 const RAIL = 105;
+/** The hands on the ladder's rails: the near one over its rail, the far one with its palm to us. */
+const KLIM_HS = 0.235 * bouwVan('bram').arm;
+const [KLIM_N, KLIM_V] = [opSteel('reling', RAIL, KLIM_HS, false), opSteel('zijgreep', RAIL + 180, KLIM_HS, false)];
+/**
+ * The far rail in the far hand: the palm is behind the rail and the fingers come round it towards us. So over the hand
+ * a piece of the rail, and over that the hand once more, only its part on the wall's side of the rail.
+ */
+const omStijl = (f: Pt) => {
+  const c: Pt = [f[0] + KLIM_V.uit[0], f[1] + KLIM_V.uit[1]];
+  const [langs, dwars] = [draai([7, 0], RAIL), draai([0, -9], RAIL)];
+  const p = (a: number, b: number) => `${r1(c[0] + langs[0] * a + dwars[0] * b)} ${r1(c[1] + langs[1] * a + dwars[1] * b)}`;
+  return (
+    <>
+      <path d={`M${p(-0.5, 0)}L${p(0.45, 0)}`} stroke={PAL.orangeShade} strokeWidth={r1(5 / 0.86)} />
+      <clipPath id="klim-vingers"><path d={`M${p(-1, 0.04)}L${p(1, 0.04)}L${p(1, 1)}L${p(-1, 1)}Z`} /></clipPath>
+      <g clipPath="url(#klim-vingers)"><HandEcht v="zijgreep" x={f[0]} y={f[1]} rotate={KLIM_V.rot} scale={KLIM_HS} skin={SKIN.bram} /></g>
+    </>
+  );
+};
 
 export default {
   // "schillen": to peel — one hand holds the potato, the other pulls the peeler down along it, a ribbon of peel at the blade.
@@ -316,9 +336,9 @@ export default {
       <path d={`M${r1(rail(104) + 14)} 104L${r1(rail(8) + 14)} 8`} stroke={PAL.orangeShade} strokeWidth="5" strokeLinecap="round" />
       {[95, 83.6, 72.2, 60.8, 49.4, 38, 26.6, 15.2].map((y) => <path key={y} d={`M${r1(rail(y))} ${y}H${r1(rail(y) + 14)}`} stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />)}
       <rect x="52" y="101" width="10" height="5" rx="1.2" fill={PAL.slate} />
-      <Lijf clip={clips.klimmen} who="bram" x={42} y={45} s={0.86} traag={1.6} recht={4} hand="sleutel" expr="neutral"
-        pak={([, y], i) => [rail(y - 9) + 14 * i, y - 9]}
-        handRot={() => RAIL - inHand('sleutel')[2]} ver={() => RAIL - inHand('sleutel')[2]}
+      <Lijf clip={clips.klimmen} who="bram" x={42} y={45} s={0.86} traag={1.6} recht={4} hand="reling" handVer="zijgreep" expr="neutral"
+        pak={([, y], i) => { const g = i ? KLIM_V : KLIM_N; return [rail(y - 9) + 14 * i - g.uit[0] * 0.86, y - 9 - g.uit[1] * 0.86]; }}
+        handRot={() => KLIM_N.rot} ver={() => KLIM_V.rot} voor={(_n, f) => omStijl(f)}
         ding={(_n, _f, _g, h) => (
           <g transform={`scale(${r1(1 / 0.86 * 1000) / 1000}) translate(${-h[0]} ${-h[1]})`}>
             <path d={`M${r1(rail(104))} 104L${r1(rail(8))} 8`} stroke={PAL.orange} strokeWidth="5" strokeLinecap="round" />

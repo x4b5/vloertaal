@@ -122,7 +122,7 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
     const hs = (zij ? 0.235 : 0.21) * bouwVan(who).arm;
     return (
       <>
-        <Pose who={who} x={X} y={Y} s={s} lean={lean} tilt={r1((p[21] - lean) * 0.4)} expr={expr} thighFront={thighFront} hand={false}
+        <Pose who={who} x={X} y={Y} s={s} lean={lean} tilt={r1((p[21] - lean) * 0.4)} expr={expr} thighFront={thighFront} hand={false} farHand={!ver}
           near={been([2, 0], [2 + p[4], p[5] + op], [2 + p[2], p[3]])} far={been([-2, 0], [-2 + p[8], p[9] + op], [-2 + p[6], p[7]])}
           nearArm={na} farArm={fa} side={opzij} nearFoot={(p[18] - voet) * hiel} farFoot={(p[19] - voet) * hiel}>
           {ding?.(na[1], fa[1], vloer - p[1], [X, Y])}
@@ -140,7 +140,7 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
 CAST_SIZE.set(Lijf, CAST_SIZE.get(Pose)!);
 
 /** A grip on a handle at the angle `h`: how the hand is turned and where its middle is from the wrist. */
-const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: number; uit: Pt } => {
+export const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: number; uit: Pt } => {
   const [p, q, r] = inHand(v);
   const rot = om ? h + r : h - r;
   return { rot, uit: draai([om ? -p * hs : p * hs, q * hs], rot) };
@@ -154,18 +154,22 @@ const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: number; u
  * fists with the handle slanting through them. `ding` draws the tool from the point `p` in the low fist, at the
  * angle `h`, up by `op` to its end and down to the floor.
  */
-export function Veegt({ clip, who, x, y, ding }: { clip: Clip; who: CharacterId; x: number; y: number; ding: (p: Pt, h: number, grond: number, op: number) => ReactNode }) {
-  const [H, U0, U1, LX, LY, RECHT] = [42, 26, 0, -19, 8, 0];
+export function Veegt({ clip, who, x, y, ding, steel = [42, 26, -19, 8], traag = 1.5, recht = 0 }: {
+  clip: Clip; who: CharacterId; x: number; y: number; ding: (p: Pt, h: number, grond: number, op: number) => ReactNode;
+  /** The handle: its angle, how far apart the hands are on it, and where the top hand is from the measured wrist. */
+  steel?: [number, number, number, number]; traag?: number; recht?: number;
+}) {
+  const [H, U, LX, LY] = steel;
   const KANT: [1 | -1, 1 | -1] = [-1, -1];
   const hs = 0.235 * bouwVan(who).arm;
-  const [hoog, laag] = [opSteel('vuist', H, hs, true), opSteel('vuist', H, hs, true)];
+  const greep = opSteel('vuist', H, hs, true);
   let lijn: Pt = [0, 0];
-  const op = (u: number, g: { uit: Pt }): Pt => { const d = draai([u, 0], H); return [lijn[0] + d[0] - g.uit[0], lijn[1] + d[1] - g.uit[1]]; };
+  const op = (u: number): Pt => { const d = draai([u, 0], H); return [lijn[0] + d[0] - greep.uit[0], lijn[1] + d[1] - greep.uit[1]]; };
   return (
-    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={1.5} recht={RECHT} hand="vuist" spiegel handVer="vuist" spiegelVer kant={KANT} opzij expr="neutral"
-      pak={(m, i) => { if (!i) lijn = [m[0] + LX, m[1] + LY]; return i ? op(U0, laag) : op(U1, hoog); }}
-      handRot={() => hoog.rot} ver={() => laag.rot}
-      ding={(_n, f, grond) => ding([f[0] + laag.uit[0], f[1] + laag.uit[1]], H, grond, U0 - U1 + 6)} />
+    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={traag} recht={recht} hand="vuist" spiegel handVer="vuist" spiegelVer kant={KANT} opzij expr="neutral"
+      pak={(m, i) => { if (!i) lijn = [m[0] + LX, m[1] + LY]; return op(i ? U : 0); }}
+      handRot={() => greep.rot} ver={() => greep.rot}
+      ding={(_n, f, grond) => ding([f[0] + greep.uit[0], f[1] + greep.uit[1]], H, grond, U + 6)} />
   );
 }
 CAST_SIZE.set(Veegt, CAST_SIZE.get(Pose)!);
