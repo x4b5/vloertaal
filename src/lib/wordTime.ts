@@ -63,7 +63,7 @@ export function wordTimeFactor(step = wordTimeStep()): number {
 /**
  * After "Luister" the Dutch word shows at once and is said this much later, so the learner reads it
  * first (Xavier, 28 December 2026: 0.8 s, longer for a longer word): 60 ms more for every letter past
- * eight, at most 2 s, times "Tijd per woord". The button fills meanwhile (LessonPlayer).
+ * eight, at most 2 s, times "Tijd per woord". The button is out of sight meanwhile (LessonPlayer).
  */
 export function readMs(nl: string, factor = wordTimeFactor()): number {
   return Math.round(Math.min(2000, 800 + 60 * Math.max(0, nl.replace(/[^\p{L}]/gu, '').length - 8)) * factor);
