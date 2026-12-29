@@ -154,22 +154,24 @@ export const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: nu
  * fists with the handle slanting through them. `ding` draws the tool from the point `p` in the low fist, at the
  * angle `h`, up by `op` to its end and down to the floor.
  */
-export function Veegt({ clip, who, x, y, ding, steel = [42, 26, -19, 8], traag = 1.5, recht = 0 }: {
+export function Veegt({ clip, who, x, y, ding, steel = [42, 26, -19, 8], traag = 1.5, recht = 0, boven = ['vuist', true, 0] }: {
   clip: Clip; who: CharacterId; x: number; y: number; ding: (p: Pt, h: number, grond: number, op: number) => ReactNode;
   /** The handle: its angle, how far apart the hands are on it, and where the top hand is from the measured wrist. */
   steel?: [number, number, number, number]; traag?: number; recht?: number;
+  /** The top hand's own grip: which, mirrored or not, and turned on the handle (180: from the other side). */
+  boven?: [Greep, boolean, number];
 }) {
   const [H, U, LX, LY] = steel;
   const KANT: [1 | -1, 1 | -1] = [-1, -1];
   const hs = 0.235 * bouwVan(who).arm;
-  const greep = opSteel('vuist', H, hs, true);
+  const [hoog, laag] = [opSteel(boven[0], H + boven[2], hs, boven[1]), opSteel('vuist', H, hs, true)];
   let lijn: Pt = [0, 0];
-  const op = (u: number): Pt => { const d = draai([u, 0], H); return [lijn[0] + d[0] - greep.uit[0], lijn[1] + d[1] - greep.uit[1]]; };
+  const op = (u: number, g: { uit: Pt }): Pt => { const d = draai([u, 0], H); return [lijn[0] + d[0] - g.uit[0], lijn[1] + d[1] - g.uit[1]]; };
   return (
-    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={traag} recht={recht} hand="vuist" spiegel handVer="vuist" spiegelVer kant={KANT} opzij expr="neutral"
-      pak={(m, i) => { if (!i) lijn = [m[0] + LX, m[1] + LY]; return op(i ? U : 0); }}
-      handRot={() => greep.rot} ver={() => greep.rot}
-      ding={(_n, f, grond) => ding([f[0] + greep.uit[0], f[1] + greep.uit[1]], H, grond, U + 6)} />
+    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={traag} recht={recht} hand={boven[0]} spiegel={boven[1]} handVer="vuist" spiegelVer kant={KANT} opzij expr="neutral"
+      pak={(m, i) => { if (!i) lijn = [m[0] + LX, m[1] + LY]; return i ? op(U, laag) : op(0, hoog); }}
+      handRot={() => hoog.rot} ver={() => laag.rot}
+      ding={(_n, f, grond) => ding([f[0] + laag.uit[0], f[1] + laag.uit[1]], H, grond, U + 6)} />
   );
 }
 CAST_SIZE.set(Veegt, CAST_SIZE.get(Pose)!);

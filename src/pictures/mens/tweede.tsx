@@ -73,17 +73,24 @@ const RAIL = 105;
 const KLIM_HS = 0.235 * bouwVan('bram').arm;
 const [KLIM_N, KLIM_V] = [opSteel('reling', RAIL, KLIM_HS, false), opSteel('zijgreep', RAIL + 180, KLIM_HS, false)];
 /**
+ * How far each hand sits across its rail, towards the wall: the near fist lies over its rail, so the rail runs under it
+ * and the hand is seen to hold it; the far hand's fingers lie on the rail's face. A hand beside its rail seems to sink into it.
+ */
+const KLIM_OP = [4.5, -2];
+const KLIM_D = draai([0, -1], RAIL);
+/**
  * The far rail in the far hand: the palm is behind the rail and the fingers come round it towards us. So over the hand
  * a piece of the rail, and over that the hand once more, only its part on the wall's side of the rail.
  */
 const omStijl = (f: Pt) => {
-  const c: Pt = [f[0] + KLIM_V.uit[0], f[1] + KLIM_V.uit[1]];
+  const c: Pt = [f[0] + KLIM_V.uit[0] - KLIM_OP[1] * KLIM_D[0], f[1] + KLIM_V.uit[1] - KLIM_OP[1] * KLIM_D[1]];
+  const rand = r1((KLIM_OP[1] / 9 + 0.04) * 100) / 100;
   const [langs, dwars] = [draai([7, 0], RAIL), draai([0, -9], RAIL)];
   const p = (a: number, b: number) => `${r1(c[0] + langs[0] * a + dwars[0] * b)} ${r1(c[1] + langs[1] * a + dwars[1] * b)}`;
   return (
     <>
       <path d={`M${p(-0.5, 0)}L${p(0.45, 0)}`} stroke={PAL.orangeShade} strokeWidth={r1(5 / 0.86)} />
-      <clipPath id="klim-vingers"><path d={`M${p(-1, 0.04)}L${p(1, 0.04)}L${p(1, 1)}L${p(-1, 1)}Z`} /></clipPath>
+      <clipPath id="klim-vingers"><path d={`M${p(-1, rand)}L${p(1, rand)}L${p(1, 1)}L${p(-1, 1)}Z`} /></clipPath>
       <g clipPath="url(#klim-vingers)"><HandEcht v="zijgreep" x={f[0]} y={f[1]} rotate={KLIM_V.rot} scale={KLIM_HS} skin={SKIN.bram} /></g>
     </>
   );
@@ -337,7 +344,7 @@ export default {
       {[95, 83.6, 72.2, 60.8, 49.4, 38, 26.6, 15.2].map((y) => <path key={y} d={`M${r1(rail(y))} ${y}H${r1(rail(y) + 14)}`} stroke={PAL.steel} strokeWidth="4" strokeLinecap="round" />)}
       <rect x="52" y="101" width="10" height="5" rx="1.2" fill={PAL.slate} />
       <Lijf clip={clips.klimmen} who="bram" x={42} y={45} s={0.86} traag={1.6} recht={4} hand="reling" handVer="zijgreep" expr="neutral"
-        pak={([, y], i) => { const g = i ? KLIM_V : KLIM_N; return [rail(y - 9) + 14 * i - g.uit[0] * 0.86, y - 9 - g.uit[1] * 0.86]; }}
+        pak={([, y], i) => { const g = i ? KLIM_V : KLIM_N; const op = KLIM_OP[i] * 0.86; return [rail(y - 9) + 14 * i - g.uit[0] * 0.86 + op * KLIM_D[0], y - 9 - g.uit[1] * 0.86 + op * KLIM_D[1]]; }}
         handRot={() => KLIM_N.rot} ver={() => KLIM_V.rot} voor={(_n, f) => omStijl(f)}
         ding={(_n, _f, _g, h) => (
           <g transform={`scale(${r1(1 / 0.86 * 1000) / 1000}) translate(${-h[0]} ${-h[1]})`}>

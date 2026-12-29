@@ -1235,6 +1235,7 @@ the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand
 | `knop` | knob of a stamp | the knob in the palm, the fingers round it; made for a ball of about 5 cm |
 | `bestek` | spoon, fork | thumb on top of the handle, fingers under it, the handle in between |
 | `pook` | gear lever | the palm on top of the knob, the forearm level, thumb and fingers hang down round it (the same hand as `knop`, seen from the side) |
+| `rug` | the near hand of a figure on a tube or handle | the fist of `vuist` seen on the back of the hand: the handle slants behind it, the fingers curl out of sight |
 
 His rules, all from that plate:
 
@@ -1294,6 +1295,13 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   (`reling`); the far hand has its palm behind the far rail and its fingers round it towards us (`zijgreep`, a piece of
   the rail over the palm and the fingers over that: `omStijl` in mens/tweede.tsx). A figure that draws its own far hand
   (`ver`) gets no fist from the kit under it (`farHand` off).
+- **The hand on our side shows its back** (29 December 2026, on vacuuming: "Bij stofzuigen moet de bovenste arm met
+  hand rug worden getoond"). The top hand on the tube is the hand nearest to us, so we see the back of it and the
+  tube goes behind it: grip `rug` (the fist of `vuist`, seen from the other side; `boven` on `Veegt`). The arm hangs
+  nearly straight to the grip. The far hand shows its fingers round the tube.
+- **A hand lies over what it holds, never beside it** (29 December 2026, on the ladder: "En bij trappen vallen de handen
+  in de trap"). A fist that stops at the edge of a rail seems to sink into it. So the near fist sits across its rail
+  and the rail runs on under it; the far hand's fingers lie on the face of its rail (`KLIM_OP` in mens/tweede.tsx).
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.
