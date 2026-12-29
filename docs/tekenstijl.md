@@ -1234,6 +1234,7 @@ the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand
 | `zijgreep` | side grip of a drill | palm to the viewer: the thumb comes round the handle from one side, the fingers from the other |
 | `knop` | knob of a stamp | the knob in the palm, the fingers round it; made for a ball of about 5 cm |
 | `bestek` | spoon, fork | thumb on top of the handle, fingers under it, the handle in between |
+| `pook` | gear lever | the palm on top of the knob, the forearm level, thumb and fingers hang down round it (the same hand as `knop`, seen from the side) |
 
 His rules, all from that plate:
 
@@ -1275,6 +1276,9 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   smaller, not the hand. `meet.cjs` and `lat.py` in the project files lay a ruler over every picture.
 - **A knob sits in the palm** (`knop`), a fingertip is on the middle of the button, and a spoon is held like the rest of the
   cutlery: thumb on top, fingers under, the handle in between (`bestek`). `bol` only fits a ball of about 13 cm.
+- **A tool on a long handle gets a whole person** (29 December 2026, on the brush: "bij borstel moet misschien de hele
+  persoon worden getoond"; on the gear lever: "schakelen doe je met pook in handpalm"). A brush, broom or mop is shown
+  with the person who works with it, both hands on the handle (`Lijf` with the clip `vegen`).
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

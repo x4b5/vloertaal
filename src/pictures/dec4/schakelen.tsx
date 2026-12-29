@@ -18,7 +18,7 @@ export default {
         // The stick turns about its foot under the boot; the leather boot goes with it at the top
         const u = 1 - zacht(t, 0.2, 0.8);
         const om = `rotate(${r1(-49 * u)} 60 92)`;
-        return <><g transform={om}>{pookSteel()}</g><g transform={`matrix(1 0 ${(0.97 * u).toFixed(3)} 1 ${(-88.300 * u).toFixed(2)} 0)`}>{pookBalg()}</g><g transform={om}><g transform={`rotate(${r1(49 * u)} 84.500 34.500)`}>{pookKnop()}<g transform="translate(169 0) scale(-1 1)"><Vat v="knop" spiegel op={[84.5, 34.5]} as={-108} s={1.5} arm={[-40, -30]} wie={HENK} /></g></g></g></>;
+        return <><g transform={om}>{pookSteel()}</g><g transform={`matrix(1 0 ${(0.97 * u).toFixed(3)} 1 ${(-88.300 * u).toFixed(2)} 0)`}>{pookBalg()}</g><g transform={om}><g transform={`rotate(${r1(49 * u)} 84.500 34.500)`}>{pookKnop()}<Vat v="pook" op={[84.5, 34.5]} as={-90} s={1.5} arm={[60, -10]} wie={HENK} /></g></g></>;
       }} />
       <CurveArrow from={[38, 13]} to={[72, 12]} bend={8} color={PAL.sky} width={5} head={9} />
     </g>

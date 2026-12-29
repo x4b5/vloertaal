@@ -342,16 +342,16 @@ export default {
       const c: Pt = [60, 34];
       const punt: Pt = [c[0] + e[0], c[1] + e[1]];
       const h = (Math.atan2(e[1], e[0]) * 180) / Math.PI;
-      const mid: Pt = [c[0] + e[0] * 0.68, c[1] + e[1] * 0.68];
+      const mid: Pt = [c[0] + e[0] * 0.74, c[1] + e[1] * 0.74];
       return (
-        <g className="echt">
+        <g className="echt" transform="translate(12 22) scale(.8)">
           {kraanlijf()}
           <g strokeLinecap="round" fill="none">
             <path d={D([c, punt])} stroke="#5e0f0a" strokeWidth="11.5" transform="translate(.4 2.2)" /><path d={D([c, punt])} stroke="#c93424" strokeWidth="11" /><path d={D([c, punt])} stroke="#e85a49" strokeWidth="5" transform="translate(0 -2.2)" /><path d={D([c, punt])} stroke="#ffd3ca" strokeWidth="1.3" transform="translate(0 -3.8)" />
           </g>
           <ellipse cx={c[0]} cy={c[1] + 2} rx="10" ry="8.6" fill="#7f150c" /><ellipse cx={c[0]} cy={c[1]} rx="10" ry="8.6" fill="#d9402f" />
           <g transform={`translate(${c[0]} ${c[1]}) scale(1 .72) rotate(${r1(g)})`}><path d="M5 0L2.5 4.3H-2.5L-5 0L-2.5 -4.3H2.5Z" fill="#a9b4bb" /><circle r="2.2" fill="#59646c" /></g>
-          <Vat v="reling" spiegel op={mid} as={h * 0.9 + 180} s={0.86} arm={[34, -60]} wie={HENK} />
+          <Vat v="reling" spiegel op={mid} as={h * 0.9 + 180} s={1.3} arm={[34, -60]} wie={HENK} />
         </g>
       );
     }} />

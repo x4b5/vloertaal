@@ -139,7 +139,7 @@ export default {
     const c: Pt = [52, 88];
     const om = (g: number): Pt => { const a = (g * Math.PI) / 180; return [c[0] + 24 * Math.cos(a) + 7 * Math.sin(a), c[1] - 9.5 * Math.sin(a)]; };
     return (
-      <g className="echt" transform="translate(6 16) scale(.86)">
+      <g className="echt" transform="translate(22 46) scale(.6)">
         {tekenvel()}
         <Film ms={4200} draw={(t) => {
           const g = 385 - 360 * langs(t, [0, 0], [0.08, 0], [0.92, 1], [1, 1])[0];
@@ -153,7 +153,7 @@ export default {
               {g < 384 && <polyline points={boog.map((q) => q.map(r1).join(' ')).join(' ')} fill="none" stroke="#39434a" strokeWidth="1.1" strokeLinejoin="round" />}
               <g transform={`matrix(${m.toFixed(3)} ${n.toFixed(3)} 0 1 ${r1(c[0] - c[0] * m)} ${r1(-c[0] * n)})`}>{passerding()}</g>
               <rect x={r1(top - 2.8)} y={r1(3.5 + 11.5 * n)} width="5.6" height="15" rx="1.4" fill="#59656d" /><rect x={r1(top - 1.6)} y={r1(4 + 11.5 * n)} width="1.4" height="14" fill="#dfe5e8" />
-              <Vat v="pincet" op={[top, 9 + 11.5 * n]} as={-90 + 10 * m} s={1.1} arm={[60, 10]} wie={JADA} />
+              <Vat v="pincet" op={[top + 1, 17 + 11.5 * n]} as={-90 + 10 * m} s={2.55} arm={[60, 10]} wie={JADA} />
             </g>
           );
         }} />

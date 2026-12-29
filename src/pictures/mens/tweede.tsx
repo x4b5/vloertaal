@@ -50,7 +50,7 @@ const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [stri
     const terug = glij(t, 0.46, 0.6);
     const h = 60 * (glij(t, 0.04, 0.38) - terug + glij(t, 0.68, 1) - 1);
     const af = glij(t, 0.39, 0.46) - glij(t, 0.6, 0.67);
-    const m = omDing('steel', [mx + 34, my + 34], 225, 0.94, true);
+    const m = omDing('steel', [mx + 34, my + 34], 225, 1.3, true);
     const p = draai([m.x - mx, m.y - my], h);
     const weg = draai([los * af, 0], 45 + h);
     if (!los) weg[1] -= 7 * af;
@@ -59,7 +59,7 @@ const sleutelaan = (sleutel: JSX.Element, los: number, [mx, my]: Pt, skin: [stri
       <>
         <g transform={`translate(${mx} ${my}) rotate(${r1(45 + (terug > 0 ? 60 * (glij(t, 0.68, 1) - 1) : h))})`}>{zeskant()}</g>
         <g transform={`translate(${r1(mx + weg[0])} ${r1(my + weg[1])}) rotate(${r1(45 + h)})`}>{sleutel}</g>
-        <Onderarm v="steel" spiegel x={w[0]} y={w[1]} rotate={m.rotate + h} scale={0.94} el={[w[0] - 34 - h * 0.8, 140]} skin={skin} kleur={kleur} />
+        <Onderarm v="steel" spiegel x={w[0]} y={w[1]} rotate={m.rotate + h} scale={1.3} el={[w[0] - 34 - h * 0.8, 140]} skin={skin} kleur={kleur} />
       </>
     );
   }} />
@@ -95,12 +95,12 @@ export default {
 
   // "raspen": to grate — a hand pushes the block of cheese down along the grater.
   'w.raspen': () => (
-    <g strokeLinejoin="round">
+    <g strokeLinejoin="round" transform="translate(4 26) scale(.78)">
       {rasp()}
       <Film ms={3400} draw={(t) => (
         <g transform={schuif([snij(t) * 2, -snij(t) * 22])}>
           {kaasstuk()}
-          <Onderarm v="bol" x={99} y={58} rotate={-84} scale={0.95} spiegel el={[150, 64]} skin={SKIN.jada} kleur={[PAL.white, PAL.paperShade]} />
+          <Onderarm v="bol" x={108} y={59} rotate={-84} scale={1.3} spiegel el={[160, 64]} skin={SKIN.jada} kleur={[PAL.white, PAL.paperShade]} />
         </g>
       )} />
     </g>

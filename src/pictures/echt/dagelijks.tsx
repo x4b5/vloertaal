@@ -258,34 +258,40 @@ function hangslot(p: Teken, open: boolean): void {
 export const hangslotDicht = teken('hangslotdicht', (p) => hangslot(p, false));
 export const hangslotOpen = teken('hangslotopen', (p) => hangslot(p, true));
 
-const ontstopperGrond = teken('ontstoppergrond', (p) => { p.grond(240, 424, 178, 24); });
+const ontstopperGrond = teken('ontstoppergrond', (p) => { p.grond(240, 424, 92, 14); });
 const ontstopperZelf = teken('ontstopper', (p) => {
-  p.p('M224 58C224 46 256 46 256 58L260 268H220Z', hout(p, 220, 0, 260, 0)).l('M234 70L232 262M246 66L248 262', '#6d3d17', 2.4, { o: 0.45 }).e(240, 56, 16, 7, '#f0cb98');
+  // The handle is about 35 cm, the cup 14 cm wide: sizes that go with the two hands
+  p.p('M229 44C229 34 251 34 251 44L253 340H227Z', hout(p, 227, 0, 253, 0)).l('M236 54L235 334M245 52L246 334', '#6d3d17', 2, { o: 0.45 }).e(240, 42, 11, 5, '#f0cb98');
   // The rubber cup: a neck, the bell and the lip that spreads on the floor
-  const kap = 'M212 252C212 244 268 244 268 252L272 280C320 290 356 326 366 374C378 382 392 390 396 404C398 420 82 420 84 404C88 390 102 382 114 374C124 326 160 290 208 280Z';
-  p.v(kap, p.lin(110, 250, 390, 420, [0, '#ef7f70'], [0.3, '#cc3f33'], [0.7, '#94241b'], [1, '#570f09']), () => {
-    p.gloed(176, 330, 34, 46, '#ffe3da', 0.8, 'rotate(28 176 330)').l('M114 374C180 388 300 388 366 374', '#4f0d07', 6, { o: 0.55 }).l('M112 382C180 396 300 396 368 382', '#f58d7d', 3.4, { o: 0.7 }).gloed(320, 350, 40, 60, '#3d0804', 0.4);
+  p.g('translate(240 420) scale(.5) translate(-240 -420)', () => {
+    const kap = 'M212 252C212 244 268 244 268 252L272 280C320 290 356 326 366 374C378 382 392 390 396 404C398 420 82 420 84 404C88 390 102 382 114 374C124 326 160 290 208 280Z';
+    p.v(kap, p.lin(110, 250, 390, 420, [0, '#ef7f70'], [0.3, '#cc3f33'], [0.7, '#94241b'], [1, '#570f09']), () => {
+      p.gloed(176, 330, 34, 46, '#ffe3da', 0.8, 'rotate(28 176 330)').l('M114 374C180 388 300 388 366 374', '#4f0d07', 6, { o: 0.55 }).l('M112 382C180 396 300 396 368 382', '#f58d7d', 3.4, { o: 0.7 }).gloed(320, 350, 40, 60, '#3d0804', 0.4);
+    });
+    p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
   });
-  p.p('M210 268C226 276 254 276 270 268L271 276C254 284 226 284 209 276Z', '#5d120b', { o: 0.8 });
 });
 
 /** Plunging: the cup stays on the floor and is squashed flat, the handle and both hands go down with it and come up again. */
 export const ontstopper = () => {
-  const handen = <><Vat op={[60, 21]} as={-90} s={0.6} arm={[54, -22]} wie={AMINA} /><Vat op={[60, 33]} as={-90} s={0.6} arm={[58, 2]} wie={AMINA} /></>;
+  // Two hands of one person: the far hand shows its palm side and its arm goes behind the handle, the near one its back
+  const ver = <Vat v="zijgreep" op={[60, 24]} as={90} s={0.9} arm={[58, -14]} wie={AMINA} />;
+  const voor = <><clipPath id="ontstopper-ver"><rect x="44" y="8" width="24" height="32" /></clipPath><g clipPath="url(#ontstopper-ver)">{ver}</g><Vat v="sleutel" spiegel op={[60, 46]} as={-90} s={0.9} arm={[58, 6]} wie={AMINA} /></>;
   return (
     <Film ms={3400} draw={(t) => {
-      if (t >= 1) return <>{ontstopperGrond()}{ontstopperZelf()}{handen}</>;
+      if (t >= 1) return <>{ontstopperGrond()}{ver}{ontstopperZelf()}{voor}</>;
       const a = Math.abs(Math.sin(t * 4 * Math.PI)) ** 0.8;
       const sy = 1 - 0.3 * a;
       return (
         <>
           {ontstopperGrond()}
           <g transform={`translate(60 105) scale(${(1 + 0.07 * a).toFixed(3)} ${sy.toFixed(3)}) translate(-60 -105)`}>
-            <svg x="0" y="63" width="120" height="57" viewBox="0 63 120 57">{ontstopperZelf()}</svg>
+            <svg x="0" y="83" width="120" height="37" viewBox="0 83 120 37">{ontstopperZelf()}</svg>
           </g>
-          <g transform={`translate(0 ${(42 * (1 - sy)).toFixed(2)})`}>
-            <svg x="0" y="0" width="120" height="63.4" viewBox="0 0 120 63.4">{ontstopperZelf()}</svg>
-            {handen}
+          <g transform={`translate(0 ${(22 * (1 - sy)).toFixed(2)})`}>
+            {ver}
+            <svg x="0" y="0" width="120" height="83.4" viewBox="0 0 120 83.4">{ontstopperZelf()}</svg>
+            {voor}
           </g>
         </>
       );
