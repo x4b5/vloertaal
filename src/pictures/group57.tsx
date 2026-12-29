@@ -89,10 +89,12 @@ export default {
 
   'w.stoffertje': () => (
     <g strokeLinejoin="round" strokeLinecap="round">
-      <g transform="translate(-2 -6)">{stofhoop()}</g>
-      <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
-        <g transform="translate(-60 -24) scale(1.25)">{handveger()}</g>
-        <Vat op={[74, 80]} as={169} s={1.3} arm={[24, -60]} wie={HENK} />
+      <g transform="translate(118 -6) scale(-1 1)">{stofhoop()}</g>
+      <Strijkt dx={-16} n={3} ms={3000} op={[-1, -7]}>
+        <g transform="translate(-6 12) scale(.88)">
+          <g transform="translate(164 -24) scale(-1.25 1.25)">{handveger()}</g>
+          <Vat v="veger" op={[33, 79]} as={200} s={1.15} arm={[-34, -60]} wie={HENK} />
+        </g>
       </Strijkt>
     </g>
   ),

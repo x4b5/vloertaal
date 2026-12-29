@@ -164,15 +164,17 @@ export default {
   // "lijmen": to glue — a hand squeezes the bottle: the bead of glue comes out of the nozzle.
   'w.lijmen': () => (
     <g>
-      {lijmblok()}
+      <g transform="translate(120 0) scale(-1 1)">{lijmblok()}</g>
       <Film ms={3200} draw={(t) => {
         const x = -32 * (1 - langs(t, [0, 0], [0.1, 0], [0.92, 1], [1, 1])[0]);
         return (
           <g className="echt">
-            <Tot id="lijm" w={78 + x}>{lijmstreep()}</Tot>
-            <g transform={zet(x, 0)}>
-              {lijmfles()}
-              <Vat v="fles" op={[77, 38]} as={-58} s={1.25} arm={[66, 24]} wie={AMINA} />
+            <g transform="translate(120 0) scale(-1 1)">
+              <Tot id="lijm" w={78 + x}>{lijmstreep()}</Tot>
+              <g transform={zet(x, 0)}>{lijmfles()}</g>
+            </g>
+            <g transform={zet(-x, 0)}>
+              <Vat v="knijpfles" op={[36.5, 31]} as={-122} s={1.25} arm={[0, -60]} wie={AMINA} />
             </g>
           </g>
         );

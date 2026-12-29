@@ -184,7 +184,7 @@ export default {
           <polygon points="80,78 92,69 92,57 80,66" fill={PAL.slateDark} />
           <rect x="36" y="66" width="44" height="12" fill={PAL.slate} />
           <polygon points="36,66 80,66 92,57 48,57" fill={PAL.steel} />
-          <Onderarm v="plat" x={92} y={56} rotate={-84} scale={0.9} el={[150, 32]} skin={SKIN.amina} kleur={[PAL.orange, PAL.orangeShade]} />
+          <Onderarm v="vlak" x={95} y={57} rotate={-94} scale={0.95} el={[150, 32]} skin={SKIN.amina} kleur={[PAL.orange, PAL.orangeShade]} />
         </g>
       )} />
       <Arrow from={[52, 20]} to={[14, 20]} color={PAL.sky} width={7} head={12} />

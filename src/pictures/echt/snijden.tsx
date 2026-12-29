@@ -179,7 +179,7 @@ export const stekkerLos = teken('stekker1', (p) => {
   for (let x = 204; x < 270; x += 18) p.l(`M${x} ${196 - (x - 204) * 0.25}V${258 + (x - 204) * 0.25}`, '#14181b', 6, { o: 0.75 }).l(`M${x + 4} ${198 - (x - 204) * 0.25}V${256 + (x - 204) * 0.25}`, '#97a3ab', 2.4, { o: 0.6 });
 });
 /** The plug goes straight into the socket. */
-export const stekker = () => <g transform="translate(-18 2) scale(1.2)"><g transform="translate(34 17.7) scale(.66)">{stopcontactZij()}</g><Langs ms={2600} weg={[[0, -12, 0], [0.12, -12, 0], [0.3, -10, 1], [0.72, 0, 0]]}><g transform="translate(34 17.7) scale(.66)">{stekkerLos()}</g><Vat v="fles" op={[68, 55]} as={180} s={1.2} arm={[-40, -50]} wie={BRAM} /></Langs></g>;
+export const stekker = () => <g transform="translate(-18 2) scale(1.2)"><g transform="translate(34 17.7) scale(.66)">{stopcontactZij()}</g><Langs ms={2600} weg={[[0, -12, 0], [0.12, -12, 0], [0.3, -10, 1], [0.72, 0, 0]]}><g transform="translate(34 17.7) scale(.66)">{stekkerLos()}</g><Vat v="stekker" op={[70, 54]} as={180} s={1.45} arm={[-40, -50]} wie={BRAM} /></Langs></g>;
 /** One hex key: a six-sided steel bar bent to an L, with three of its faces in sight. */
 function sleutel(p: Teken, lang: number, dik: number, hoog: number): void {
   const R0 = dik * 1.4;

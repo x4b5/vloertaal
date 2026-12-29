@@ -61,7 +61,7 @@ export function Onderarm({ v, x, y, rotate, scale, spiegel, el, skin, onder, vri
   // A wrist bends only so far: an elbow that asks for more is turned back towards the line of the hand.
   const wil = Math.atan2(J[1] - el[1], J[0] - el[0]) / GRAAD;
   const knik = ((wil + 90 - rotate) % 360 + 540) % 360 - 180;
-  const h = vrij ? wil : wil - knik + Math.max(-32, Math.min(32, knik));
+  const h = vrij ? wil : wil - knik + Math.max(-8, Math.min(8, knik));
   const ver = Math.hypot(J[0] - el[0], J[1] - el[1]);
   el = [J[0] - Math.cos(h * GRAAD) * ver, J[1] - Math.sin(h * GRAAD) * ver];
   const n = draai([1, 0], h + 90);

@@ -1210,3 +1210,38 @@ does it for every word picture by itself, so **a drawing needs nothing for it**:
   (`src/dev/WelkomArt.tsx`, `scripts/icons/make-welkom.cjs`); their heads are 0.82 of a bust's, as only the shoulders show.
 
 Do not draw pencil strokes, grain or an outline in a picture itself: it would get them twice.
+
+## Grips (29 December 2026)
+
+The owner: "de handen zijn echt nog niet goed", and a plan instead of loose repairs. Step 1 of that plan: thirteen grips he
+judged one by one on a plate. They are in `src/pictures/mens/handen.json`, traced from the 3D hand seen obliquely from above, so
+the fingers show (the older `sleutel`, `kam` and `mes` show the back of the hand and are being replaced):
+
+| grip | for | how |
+| --- | --- | --- |
+| `vuist` | hammer, knife, anything you strike or cut with | thumb and fingers right round the handle, forearm in line with it |
+| `steel` | spanner | thumb flat on the shank, on the side of the jaw: "zo kun je kracht zetten" |
+| `tang` | pliers with open legs | fingers over both legs, never in between them |
+| `tangAchter` + `tangVoor` | pliers where the thumb goes behind | two layers: `tangAchter` behind the tool, `tangVoor` (the same hand without its thumb) in front |
+| `veger` | hand brush | hand from above over the handle |
+| `pistool` | drill | index finger on the trigger |
+| `reling` | rail | hand over the bar |
+| `knijpfles` | glue bottle | palm and fingers close round it |
+| `stekker` | plug | thumb and fingers on the sides |
+| `pincet` | tweezers | pinch of thumb and index finger |
+| `druk` | button | one finger |
+| `vlak` | sanding block | flat hand on top |
+
+His rules, all from that plate:
+
+- **The thumb is on the working side** (head, jaw, bristles).
+- **No kink in the wrist**: hand, wrist and forearm are one line. `Onderarm` bends the sleeve at most 8 degrees; if the arm
+  has to come from elsewhere, choose a grip or turn the tool, never bend the wrist.
+- **The hand has its real size next to the tool**: with pliers the hand covers both legs, so a hand of scale 1.9 at pliers of
+  0.84. If the hand cannot close, the hand is too small or the legs are too far apart.
+- **A thumb that goes behind the thing is drawn behind it**: two layers as with `tangAchter` and `tangVoor`
+  (`open` and `rest` in the tracer), never a thumb laid in front.
+- A drill that is shown mirrored gets its lettering mirrored back (`boorArt(…, om)`).
+
+The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
+`g*.js`). A new grip replaces an old one: the file may not grow.

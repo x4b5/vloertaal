@@ -93,14 +93,14 @@ const lang = teken('vak-lang', (p) => {
 const glad = teken('vak-glad', (p) => p.p('M4 333H476V346H4Z', p.lin(0, 333, 0, 346, [0, '#fdebcb'], [1, '#e6bd86'])));
 
 /** A drill that goes into what stands at the left; `x0` is its face. */
-function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; zij?: boolean; stof: string; y?: number }) {
+function Boor({ art, doel, x0, n, wie, stof, y = 0 }: { art: () => JSX.Element; doel: () => JSX.Element; x0: number; n: number; wie: typeof HENK; stof: string; y?: number }) {
   return (
     <Film ms={4000} draw={(t) => {
       const [x, h] = langs(t, [0, 20, 1.5], [0.14, x0 - 5.6, 0], [0.2, x0 - 6, 0], [0.88, x0 - 25, 0], [1, x0 - 25, 0]);
       const uit = t > 0.12 && t < 0.94;
       const tril = uit ? 0.25 * Math.sin(t * 400) : 0;
       return (
-        <g className="echt" transform="translate(0 6) scale(.9)">
+        <g className="echt" transform="translate(120 6) scale(-.9 .9)">
           {doel()}
           {t > 0.2 && <path d={`M${x0} ${39.5 + y}q${r1(-0.4 - 2 * Math.min(1, t * 1.2))} 9 -.4 ${r1(6 + 46 * t)}h1.6Z`} fill={stof} opacity=".75" />}
           {uit && gruis(t, x0 + 2, 40 + y, 104, stof, 10)}
@@ -110,8 +110,7 @@ function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => 
               <clipPath id="vak-bit"><path d="M9 38.4L11 37H31.5V42H11Z" /></clipPath>
               <g clipPath="url(#vak-bit)"><g transform={zet(uit ? ((t * n) % 1) * 4.25 : 0, 0)}>{groeven()}</g></g>
             </Tot>
-            <Vat v="zaag" op={[90.5, 66]} as={83} s={0.86} arm={[70, 34]} wie={wie} />
-            {tweede && <Vat op={[55, 66]} as={-90} s={0.8} arm={[74, 62]} wie={wie} />}
+            <Vat v="pistool" spiegel op={[91, 66]} as={-97} s={0.98} arm={[60, -30]} wie={wie} />
           </g>
         </g>
       );
@@ -119,7 +118,7 @@ function Boor({ art, doel, x0, n, wie, zij: tweede, stof, y = 0 }: { art: () => 
   );
 }
 const boorBlauw = boorArt('boormachine', '#2476a8', true);
-const boorOranje = boorArt('accuboor', '#e8702a', false);
+const boorOranje = boorArt('accuboor-om', '#e8702a', false, true);
 const boorGeel = boorArt('boormachine-geel', '#e6ac1c', true);
 const steenwand = teken('vak-steenwand', (p) => p.v(blok(4, 20, 84, 440, 3), p.lin(4, 0, 88, 0, [0, '#b9b2a4'], [1, '#d8d2c4']), () => {
   for (let i = 0; i < 9; i++) for (let k = -1; k < 2; k++) p.p(blok(6 + k * 66 + (i % 2) * 34, 24 + i * 49, 60, 42, 2), p.lin(0, 24 + i * 49, 0, 66 + i * 49, [0, ['#c4694c', '#b55a40', '#ca7557'][(i + k + 3) % 3]], [1, '#8a3d29']));
@@ -237,11 +236,11 @@ export default {
   'w.spijker': () => <Spijkert />,
 
   // "de boormachine": the hammer drill — both hands, straight into the brick wall, red dust falls out of the hole.
-  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} zij stof="#c0694c" />,
+  'w.boormachine': () => <Boor art={boorBlauw} doel={steenwand} x0={22} n={46} wie={HENK} stof="#c0694c" />,
   // "de accuboor": the cordless drill — one hand, straight into a wooden post.
   'w.accuboor': () => <Boor art={boorOranje} doel={paal} x0={22} n={30} wie={AMINA} stof="#e8c48e" />,
   // "de boor": the drill.
-  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} zij stof="#e8c48e" />,
+  'w.boor': () => <Boor art={boorGeel} doel={paal} x0={22} n={38} wie={BRAM} stof="#e8c48e" />,
 } as Record<string, () => JSX.Element>;
 
 /** How many of the `n` blows of `klap` have landed, and how long ago the last one did (1: as long as a blow takes). */
@@ -288,12 +287,12 @@ function Spijkert({ hand }: { hand?: boolean }) {
       const uit = [44, 36, 26, 17, 9][i];
       const weg = hand ? 0 : 22 * zacht(t, 0.93, 1);
       return (
-        <g className="echt">
+        <g className="echt" transform="translate(-6 24) scale(.84)">
           {nagelblok()}
           <g transform="translate(40 87)">{nagel(uit)}</g>
           <g transform={zet(40, 86 - uit, k * 46 + weg, [84, 0])}>
             <g transform="scale(.8) translate(-23.5 -86.5) rotate(-142 60 60)">{hamerZelf()}</g>
-            <Vat v="boven" spiegel op={[63, -21]} as={180} s={0.86} arm={[40, -60]} wie={hand ? HENK : BRAM} />
+            <Vat v="vuist" op={[58, -21]} as={0} s={1} arm={[70, -4]} wie={hand ? HENK : BRAM} />
           </g>
         </g>
       );
