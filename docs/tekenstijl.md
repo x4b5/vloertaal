@@ -1278,7 +1278,9 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   cutlery: thumb on top, fingers under, the handle in between (`bestek`). `bol` only fits a ball of about 13 cm.
 - **A tool on a long handle gets a whole person** (29 December 2026, on the brush: "bij borstel moet misschien de hele
   persoon worden getoond"; on the gear lever: "schakelen doe je met pook in handpalm"). A brush, broom or mop is shown
-  with the person who works with it, both hands on the handle (`Lijf` with the clip `vegen`).
+  with the person who works with it, both hands round the handle: `Veegt` (mens/meet.tsx). The handle goes through the
+  middle of both fists ("de borstel: wordt nog vreemd vastgehouden": it ran along the fists); the near hand lies over
+  it (`reling`), the far one shows its fingers and thumb (`steel`). `sleutel` on a figure hides the handle's place.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.
