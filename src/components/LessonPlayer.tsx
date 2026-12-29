@@ -1103,7 +1103,8 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   // says "Luister"; a tap brings the Dutch word and its voice, and the same button is Continue again.
   const [wordKey, setWordKey] = useState('');
   const asks = ex.kind === 'intro' && sayId !== undefined && shouldHoldGo(sayId) && wordKey !== key;
-  // Then the word is there to be read, while the button fills; full, the word is said (Xavier, the same day).
+  // Then the word is there to be read, and said after readMs. The button is gone right after the tap, no
+  // bar (Xavier, 29 December 2026), until the word was said twice.
   const [readKey, setReadKey] = useState('');
   const toSay = ex.kind === 'intro' && !soundOff && !surelySilent(ex.word.nl) ? ex.word.nl : '';
   const reading = wordKey === key && readKey !== key && toSay !== '';
@@ -1117,7 +1118,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
   const [sayTick, setSayTick] = useState(0);
   const goHold = useRef<GoHold | null>(null);
   const held = goHeld(holdId, key, goOpened);
-  const goLook = goClass(holdId, key, goOpened);
+  const goLook = reading ? 'btn-filling btn-waiting' : goClass(holdId, key, goOpened);
   useEffect(() => {
     if (holdId === undefined || !shouldHoldGo(holdId)) return undefined;
     const h = startGoHold(holdId, () => setGoOpened(goOpenedKey(key, holdId)));
@@ -1601,7 +1602,7 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
             {showGo && <button
               key={key}
               type="button"
-              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${reading ? 'btn-filling' : goLook}`}
+              className={`btn btn-go ${checked && swapped && outcome ? `btn-${outcome} btn-swap` : 'btn-primary'} ${goIsContinue && knowsGo ? 'btn-icon-only' : ''} ${goLook}`}
               dir={rtl ? 'rtl' : undefined}
               disabled={!answer}
               aria-disabled={held || reading || undefined}
@@ -1615,7 +1616,6 @@ function LessonRun({ lesson, review, lang, onQuit, onFinish, exercises, repeats,
               {!(goIsContinue && knowsGo) && <Bi className="btn-label" text={ui(saysListen ? 'tagListen' : goIsContinue ? 'continue' : 'check', lang)} />}
               <ButtonBlock icon={saysListen ? 'listen' : goIsContinue ? 'next' : 'check'} />
               {/* Held, not on a new word: all grey until "Zeg het hardop" is done, then filling in half a second (src/components/GoFill.tsx). */}
-              {reading && <GoFill ms={readMs(toSay)} />}
               {goLook === 'btn-filling' && <GoFill ms={goHoldMaxMs(holdId)} waitFor={sayKey === key} runMs={GO_DELAY_MS} />}
             </button>}
           </div>}

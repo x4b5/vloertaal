@@ -208,7 +208,7 @@ describe('the Continue button in the lesson (goHeld, goClass)', () => {
   it('is what the lesson player uses for its footer button (held: grey, and a tap only listens first)', () => {
     const src = readFileSync('src/components/LessonPlayer.tsx', 'utf8');
     expect(src).toContain('goHeld(holdId, key, goOpened)');
-    expect(src).toContain('goClass(holdId, key, goOpened)');
+    expect(src).toContain("const goLook = reading ? 'btn-filling btn-waiting' : goClass(holdId, key, goOpened);");
     expect(src).toContain('disabled={!answer}');
     expect(src).toContain('aria-disabled={held || reading || undefined}');
     // A tap while held never goes on: it returns before next() and check().

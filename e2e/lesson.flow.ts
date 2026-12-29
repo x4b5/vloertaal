@@ -73,7 +73,9 @@ test('a new word in steps: the picture and its meaning, "Luister", then the word
   await expect(word).toHaveClass(/is-waiting/);
   await tapUntilChanged(page, go);
   await expect(word).toHaveClass(/is-in/);
-  // The word is there to be read first: "Luister" fills up, and full, the voice says it.
+  // The word is there to be read first, then the voice says it. The button is gone right after the tap, no bar.
+  await expect(go).toHaveCSS('opacity', '0', { timeout: 500 });
+  await expect(go.locator('.go-fill')).toHaveCount(0);
   await expect(page.locator('.player .intro-sounds')).not.toHaveAttribute('inert', { timeout: 5000 });
   await expect(page.locator('.player .say-aloud.is-waiting')).toHaveCount(0);
   // Out of sight and without a bar while the word is said twice; then it is Continue, there at once.
