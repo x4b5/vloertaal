@@ -162,6 +162,8 @@ import { gzipSync } from 'node:zlib';
  * shoulders, arms and hands that are right. The limits of the start and the first home stay.
  * dist 8100 -> 8200 (28 December 2026, the owner's choice): every picture was judged one by one and some 250
  * got a film where that shows the word better. The limits of the start and the first home stay.
+ * dist 8200 -> 8300 (29 December 2026, the owner's choice): the hands are drawn again grip by grip, each traced from
+ * a hand in 3D; a grip is about 2 kB. The limits of the start and the first home stay.
  * first home 1455 -> 975 (24 December 2026, the owner's choice): a new learner waits only for the
  * word pictures of the first topics (src/pictures/wordsFirst.ts); all the others (about 530 kB) come
  * behind them. Lowered to about 5% above what it is now, so it stays that way.
@@ -171,7 +173,7 @@ export const LIMITS = {
   start: 402,
   // 24 December 2026: only the pictures of the first topics (see above).
   'first home': 975,
-  dist: 8200,
+  dist: 8300,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
   // 14 November 2026: room for the basis units at four lessons (see above).

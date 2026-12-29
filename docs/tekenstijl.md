@@ -1280,13 +1280,15 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   persoon worden getoond"; on the gear lever: "schakelen doe je met pook in handpalm"). A brush, broom or mop is shown
   with the person who works with it, both hands round the handle: `Veegt` (mens/meet.tsx).
 - **On a long handle the hand follows its forearm, not the handle** (29 December 2026, after the first `Veegt`: "Van de
-  bewuste greep klopt nu helemaal niks", with a picture of a man sweeping). The hands are far apart: the top hand near
-  the end of the handle, in front of the chest with the elbow up and back, the low hand at the end of a nearly stretched
-  arm. The handle runs diagonally in front of the body. Each arm is solved from its hand (`pak`, with `kant` for the
-  side of the elbow), and the grip is picked from the angle between forearm and handle: an arm that runs nearly along
-  the handle takes `vuist` (mirrored where needed), never a grip that stands square on it (`reling`, `steel`): then the
-  hand sits backwards on its arm and the fingers lie on the handle instead of round it. `sleutel` on a figure hides
-  the handle's place.
+  bewuste greep klopt nu helemaal niks", with a picture of a man sweeping; then: "Beter maar nog niet goed. De
+  linkerarm moet achter het lichaam"). The hands are far apart. The arm on our side holds the top of the handle beside
+  the hip, its elbow up and back; the other arm comes from behind the body and hangs nearly stretched down to the
+  handle low in front. The handle runs diagonally in front of the body. A hand never sits in front of the chest while
+  its arm is behind the torso: `opzij` keeps the torso side-on so the far arm stays behind it. Each arm is solved from
+  its hand (`pak`, with `kant` for the side of the elbow), and the grip is picked from the angle between forearm and
+  handle: an arm that runs nearly along the handle takes `vuist` (mirrored where needed), never a grip that stands
+  square on it (`reling`, `steel`): then the hand sits backwards on its arm and the fingers lie on the handle instead
+  of round it. `sleutel` on a figure hides the handle's place.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.

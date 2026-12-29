@@ -53,6 +53,8 @@ export type PoseProps = {
   /** The near arm: elbow and hand (default: hanging along the torso). */
   nearArm?: PoseLimb;
   farArm?: PoseLimb;
+  /** Seen from the side wherever the hands are (else: only with both hands in front): the far arm is behind the torso. */
+  side?: boolean;
   /** Off: the near arm ends at the cuff, for hands drawn there (`Greep`). */
   hand?: boolean;
   /** Both hands open, the fingers spread (someone who falls), or 'slap': hanging, the fingers loose. */
@@ -85,12 +87,12 @@ const rot = ([x, y]: Pt, deg: number): Pt => {
 };
 
 /** The parts of a posed figure, each in the figure's own units (hip at 0, 0), in drawing order. */
-export function poseParts({ who, lean = 0, near, far, nearArm, farArm, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, open = false }: PoseProps) {
+export function poseParts({ who, lean = 0, near, far, nearArm, farArm, side: opzij, nearFoot = 0, farFoot = 0, tilt = 0, expr = 'pleased', emotion, gaze = [1, 0], clothes, wear, bare: bareHead, hand = true, open = false }: PoseProps) {
   const [skin, skinShade] = SKIN[who];
   const [top, topShade, sleeve, backSleeve, legs, legsShade] = clothes ?? CLOTHES[who];
   const nearHip: Pt = [2, 0];
   const farHip: Pt = [-2, 0];
-  const side = isSide(nearArm, farArm);
+  const side = opzij ?? isSide(nearArm, farArm);
   const { breed, arm: dik } = bouwVan(who);
   const [nearX, farX, hoog] = schouders(who, side);
   const topY = hoog + 45;

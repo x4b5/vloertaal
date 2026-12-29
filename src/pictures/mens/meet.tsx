@@ -74,9 +74,9 @@ CAST_SIZE.set(Gemeten, CAST_SIZE.get(Bust)!);
  * A whole figure whose every joint follows a person who was filmed; `y` is the height of the hip at the end.
  * `stand`: 'zij' side-on, 'loop' as a walker is drawn, a little towards us, 'til' side-on with both hands under a box.
  */
-export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, hand, handVer = hand, spiegel, spiegelVer, kant = [-1, -1], handRot, ver, samen, voet = 24, hiel = 1, thighFront, ding, voor, pak, expr }: {
+export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, hand, handVer = hand, spiegel, spiegelVer, kant = [-1, -1], opzij, handRot, ver, samen, voet = 24, hiel = 1, thighFront, ding, voor, pak, expr }: {
   clip: Clip; who: CharacterId; x: number; y: number; s: number; traag?: number; stand?: 'zij' | 'loop' | 'til'; /** Added to the measured lean, in degrees. */ recht?: number;
-  hand: Greep; /** The far hand's own grip: two hands of one person show two sides. */ handVer?: Greep; spiegel?: boolean; spiegelVer?: boolean; /** With `pak`: to which side each elbow bends. */ kant?: [1 | -1, 1 | -1]; handRot: (onderarm: number, near: Pt, far: Pt) => number; /** The far hand's turn, when it holds something too. */ ver?: (near: Pt, far: Pt) => number; /** The far hand's own place on that thing. */ samen?: (near: Pt, far: Pt) => Pt;
+  hand: Greep; /** The far hand's own grip: two hands of one person show two sides. */ handVer?: Greep; spiegel?: boolean; spiegelVer?: boolean; /** With `pak`: to which side each elbow bends. */ kant?: [1 | -1, 1 | -1]; /** The torso stays side-on, also with a hand behind the body. */ opzij?: boolean; handRot: (onderarm: number, near: Pt, far: Pt) => number; /** The far hand's turn, when it holds something too. */ ver?: (near: Pt, far: Pt) => number; /** The far hand's own place on that thing. */ samen?: (near: Pt, far: Pt) => Pt;
   /** Where a hand is on something that stands still, both in the units of the picture (`i` 1: the far hand). */ pak?: (hand: Pt, i: 0 | 1) => Pt;
   voet?: number; hiel?: number; thighFront?: boolean; expr?: 'pleased' | 'neutral';
   /** What it holds, in the figure's units (the hip at 0): `grond` is the floor there. */
@@ -124,7 +124,7 @@ export function Lijf({ clip, who, x, y, s, traag = 1, stand = 'zij', recht = 0, 
       <>
         <Pose who={who} x={X} y={Y} s={s} lean={lean} tilt={r1((p[21] - lean) * 0.4)} expr={expr} thighFront={thighFront} hand={false}
           near={been([2, 0], [2 + p[4], p[5] + op], [2 + p[2], p[3]])} far={been([-2, 0], [-2 + p[8], p[9] + op], [-2 + p[6], p[7]])}
-          nearArm={na} farArm={fa} nearFoot={(p[18] - voet) * hiel} farFoot={(p[19] - voet) * hiel}>
+          nearArm={na} farArm={fa} side={opzij} nearFoot={(p[18] - voet) * hiel} farFoot={(p[19] - voet) * hiel}>
           {ding?.(na[1], fa[1], vloer - p[1], [X, Y])}
           {ver && <HandEcht v={handVer} x={fa[1][0]} y={fa[1][1]} rotate={ver(na[1], fa[1])} scale={hs} spiegel={spiegelVer} skin={SKIN[who]} />}
         </Pose>
@@ -147,24 +147,25 @@ const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: number; u
 };
 
 /**
- * Somebody who works with a long handle (a broom, a scrubbing brush). The handle moves as it did for a man who swept;
- * the hands are put on it as one holds a broom: far apart, the far hand near the end with its elbow back, the near arm
- * stretched down to the handle low in front of the body. Both arms run nearly along the handle, so both hands are
+ * Somebody who works with a long handle (a broom, a scrubbing brush), seen from the side. The handle moves as it did
+ * for a man who swept; the hands are put on it as one holds a broom, far apart. The arm on our side (the right one)
+ * has the top of the handle beside the hip, its elbow up and back. The left arm comes from behind the body and hangs
+ * nearly stretched down to the handle low in front. Both forearms run nearly along the handle, so both hands are
  * fists with the handle slanting through them. `ding` draws the tool from the point `p` in the low fist, at the
  * angle `h`, up by `op` to its end and down to the floor.
  */
 export function Veegt({ clip, who, x, y, ding }: { clip: Clip; who: CharacterId; x: number; y: number; ding: (p: Pt, h: number, grond: number, op: number) => ReactNode }) {
-  const H = 50;
+  const [H, U0, U1, LX, LY, RECHT] = [42, 26, 0, -19, 8, 0];
+  const KANT: [1 | -1, 1 | -1] = [-1, -1];
   const hs = 0.235 * bouwVan(who).arm;
-  const [laag, hoog] = [opSteel('vuist', H, hs, true), opSteel('vuist', H, hs, true)];
-  const [U0, U1] = [18, 2];
+  const [hoog, laag] = [opSteel('vuist', H, hs, true), opSteel('vuist', H, hs, true)];
   let lijn: Pt = [0, 0];
   const op = (u: number, g: { uit: Pt }): Pt => { const d = draai([u, 0], H); return [lijn[0] + d[0] - g.uit[0], lijn[1] + d[1] - g.uit[1]]; };
   return (
-    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={1.5} recht={-8} hand="vuist" spiegel handVer="vuist" spiegelVer kant={[1, -1]} expr="neutral"
-      pak={(m, i) => { if (!i) lijn = [m[0] - 11, m[1]]; return i ? op(U1, hoog) : op(U0, laag); }}
-      handRot={() => laag.rot} ver={() => hoog.rot}
-      ding={(n, _f, grond) => ding([n[0] + laag.uit[0], n[1] + laag.uit[1]], H, grond, U0 - U1 + 6)} />
+    <Lijf clip={clip} who={who} x={x} y={y} s={1} traag={1.5} recht={RECHT} hand="vuist" spiegel handVer="vuist" spiegelVer kant={KANT} opzij expr="neutral"
+      pak={(m, i) => { if (!i) lijn = [m[0] + LX, m[1] + LY]; return i ? op(U0, laag) : op(U1, hoog); }}
+      handRot={() => hoog.rot} ver={() => laag.rot}
+      ding={(_n, f, grond) => ding([f[0] + laag.uit[0], f[1] + laag.uit[1]], H, grond, U0 - U1 + 6)} />
   );
 }
 CAST_SIZE.set(Veegt, CAST_SIZE.get(Pose)!);
