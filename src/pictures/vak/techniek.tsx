@@ -323,10 +323,10 @@ export default {
     <Film ms={3200} draw={(t) => {
       const u = 1 - langs(t, [0, 0], [0.1, 0], [0.32, 0.42], [0.42, 0.42], [0.62, 0.78], [0.7, 0.78], [0.9, 1], [1, 1])[0];
       return (
-        <g className="echt">
+        <g className="echt" transform="translate(0 26) scale(.8)">
           <g transform={zet(-26 * u, 18 * u, 8 * u, [62, 40])}>
             {tiestaart()}
-            <Vat v="kam" op={[93, 17]} as={-46} s={0.74} arm={[60, 6]} wie={JADA} />
+            <Vat v="pincet" op={[93, 17]} as={-46} s={1.5} arm={[60, -20]} wie={JADA} />
           </g>
           {kabelbundel()}
         </g>
