@@ -3,7 +3,8 @@ import { plane, r1, teken, tint, vak, type Opt, type Pt } from './teken';
 /** Tools and building gear in "Echt licht". */
 
 /** A cordless drill: the chuck, the grip and the battery are what tells it from other machines. */
-export const boorArt = (id: string, kleur: string, snoer: boolean) => teken(id, (p) => {
+/** `om`: the drill is shown mirrored, so its lettering is written mirrored here and reads the right way round there. */
+export const boorArt = (id: string, kleur: string, snoer: boolean, om = false) => teken(id, (p) => {
   // bit
   p.p('M22 158L40 148H132V168H40Z', p.lin(0, 146, 0, 170, [0, '#eef2f4'], [0.5, '#a9b3ba'], [1, '#5f6a72']));
   // chuck
@@ -45,7 +46,7 @@ export const boorArt = (id: string, kleur: string, snoer: boolean) => teken(id, 
   const bat = 'M268 352H414Q424 352 425 362L428 408Q428 420 416 420H266Q254 420 255 408L258 362Q259 352 268 352Z';
   p.p(bat, p.lin(0, 352, 0, 420, [0, '#4b555c'], [0.2, '#2e363c'], [1, '#14181b'])).p('M268 354H414Q420 354 422 360H262Q264 354 268 354Z', '#8b969d', { o: 0.5 });
   p.p('M276 374H352V402H276Z', kleur);
-  p.text(314, 396, 21, '18V', '#ffffff');
+  p.text(314, 396, 21, '18V', '#ffffff', om ? { t: 'translate(628 0) scale(-1 1)' } : {});
   for (let i = 0; i < 4; i++) p.e(372 + i * 12, 388, 3.6, 3.6, i < 3 ? '#7fd36b' : '#59636a');
 });
 

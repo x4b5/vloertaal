@@ -11,7 +11,7 @@ import { hendels, lasklemDraad, lasklemHuis, tapBlok, tapStift } from '../echt/w
 import { stripDraad, stripHelft, stripPen, striptangHuls } from '../echt/werkspul';
 import { Film } from '../film';
 import { Ground, PAL, r1, type Pt } from '../kit';
-import { draai } from '../mens/hand';
+import { draai, HandEcht, omDing } from '../mens/hand';
 import { AMINA, BRAM, HENK, JADA, Vat, langs, los, zacht, zet } from './delen';
 
 /* The fitter, the electrician and the welder. */
@@ -43,7 +43,7 @@ export default {
           <Ground cx={62} cy={108} rx={46} ry={3} />
           <g transform={`translate(85 30) rotate(${r1(140 + moer)}) scale(1.1)`}>{zeskant()}</g>
           <g transform={`translate(${r1(85 - ux)} ${r1(30 - uy)}) rotate(${r1(h)})`}>{steek()}</g>
-          <Vat v="mes" op={[85 - ux + px, 30 - uy + py]} as={h + 180} s={1.2} arm={[-50, -40]} wie={BRAM} />
+          <Vat v="steel" op={[85 - ux + px * 1.16, 30 - uy + py * 1.16]} as={h} s={1.5} arm={[-40, -60]} wie={BRAM} />
         </g>
       );
     }} />
@@ -60,14 +60,14 @@ export default {
         const gr = draai([0, 42], 38 + h);
         const c = draai([59 - M[0], 59 - M[1]], h);
         return (
-          <g className="echt" transform="translate(-4 -9)">
+          <g className="echt" transform="translate(14 3) scale(.86)">
             <g transform={zet(0, 0, h, M)}>
               {pompAchter()}
               <g transform={zet(0, 0, -12.5 - op * 12, [59, 59])}>{pompVoor()}</g>
               {pompAs()}
             </g>
             <g transform={`${zet(M[0], M[1])} rotate(${r1(moer + 24)}) scale(.86)`}>{zeskant()}</g>
-            <Vat v="kam" op={[M[0] + c[0] + gr[0] + 4, M[1] + c[1] + gr[1] + 2]} as={310 + h} s={1.9} arm={[-40, -60]} wie={HENK} />
+            <Vat v="tang" op={[M[0] + c[0] + gr[0] + 3, M[1] + c[1] + gr[1] + 1.5]} as={128 + h} s={1.7} arm={[-40, -60]} wie={HENK} />
           </g>
         );
       }} />
@@ -80,16 +80,15 @@ export default {
     return (
       <Film ms={3800} draw={(t) => {
         const [d, op, val] = langs(t, [0, 17, 12, 0], [0.12, 17, 12, 0], [0.24, 17, 0, 0], [0.32, 17, 0, 0], [0.72, 0, 0, 0], [0.8, 0, 0, 2], [1, 0, 0, 14]);
-        const g = draai([-36, 0], -32);
         return (
-          <g className="echt" transform="translate(30 4) scale(.76)">
-            <Ground cx={58} cy={110} rx={40} ry={3} />
+          <g className="echt" transform="translate(30 -1) scale(.84) rotate(-18 62.4 51.4)">
+            <Vat v="tangAchter" op={[20.8, 79.2]} as={148} s={1.9} arm={[-46, -40]} wie={JADA} />
             {stripHelft[1](zet(0, 0, -op, [62.4, 51.4]))}
             <g transform={zet(d * s[0], d * s[1])}>{stripDraad()}</g>
             <g transform={zet(s[0] * (val - 22), s[1] * (val - 22) + val * 0.3)}>{striptangHuls()}</g>
             {stripHelft[0](zet(0, 0, op, [62.4, 51.4]))}
             {stripPen()}
-            <Vat v="kam" op={[48 + g[0], 67 + g[1]]} as={320} s={2.5} arm={[-30, -60]} wie={JADA} />
+            <HandEcht v="tangVoor" {...omDing('tangVoor', [20.8, 79.2], 148, 1.9)} scale={1.9} skin={JADA.skin} />
           </g>
         );
       }} />

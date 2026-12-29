@@ -55,11 +55,13 @@ export default {
   // front of it.
   'w.handveger': () => (
     <g strokeLinejoin="round">
-      <Ground cx={58} cy={102} rx={50} ry={4.5} />
-      {veegsel()}
-      <Strijkt dx={-26} n={3} ms={3000} op={[-2, -7]}>
-      <g transform="translate(-44 -24) scale(1.25)">{handveger()}</g>
-      <Vat op={[90, 80]} as={169} s={1.3} arm={[24, -60]} wie={AMINA} />
+      <Ground cx={58} cy={102} rx={52} ry={4.5} />
+      <g transform="translate(24 21) scale(.8)">{veegsel()}</g>
+      <Strijkt dx={-16} n={3} ms={3000} op={[-1, -7]}>
+      <g transform="translate(-6 12) scale(.88)">
+      <g transform="translate(164 -24) scale(-1.25 1.25)">{handveger()}</g>
+      <Vat v="veger" op={[33, 79]} as={200} s={1.15} arm={[-34, -60]} wie={AMINA} />
+      </g>
       </Strijkt>
     </g>
   ),

@@ -66,15 +66,15 @@ const trek = heenweer(clips.sleutel);
 /** The knife rocks on its point as the measured hand goes up and down; the forearm turns about an elbow off the card. */
 const hak = (t: number) => {
   const eindig = Math.max(0, (t - 0.86) / 0.14);
-  const op = eindig * 0.55 + (1 - eindig) * tussen(clips.hakken.map((v) => [v]), Math.min(t, 0.9))[0];
-  const h = -7 - op * 19;
-  const m = omDing('boven', [97, 55.4], 180, 1, true);
+  const op = eindig * 0.12 + (1 - eindig) * tussen(clips.hakken.map((v) => [v]), Math.min(t, 0.9))[0];
+  const h = -4 - op * 19;
+  const m = omDing('vuist', [97, 55.4], 0, 1.1);
   const w = draai([m.x - 8, m.y - 74], h);
   const pols: Pt = [15 + w[0], 84 + w[1]];
   return (
     <>
       <g transform={`translate(15 84) rotate(${r1(h)}) translate(-8 -74)`}>{mes()}</g>
-      <Onderarm v="boven" spiegel x={pols[0]} y={pols[1]} rotate={m.rotate + h} scale={1} el={[pols[0] + 26, pols[1] - 62 + op * 4]} skin={SKIN.henk} />
+      <Onderarm v="vuist" x={pols[0]} y={pols[1]} rotate={m.rotate + h} scale={1.1} el={[pols[0] + 70, pols[1] - 8 + op * 4]} skin={SKIN.henk} />
     </>
   );
 };
@@ -91,7 +91,7 @@ export default {
   'w.kammen': () => <Gemeten clip={clips.kammen} van={1} tot={20} traag={1.7} k={8} eind={[91.4, 72]} grip="kam" rot={-106} draaiMee={0.3} hoofd={0.45} rustig ding={vast('kam', kam, 180)} who="henk" x={46} y={148} scale={0.95} expr="pleased" />,
 
   // "hakken": to chop (very small) — a cook's knife, its point on the board, rocks over green herbs.
-  'w.hakken': () => <g strokeLinejoin="round">{snijplank()}{kruiden()}<Film ms={3000} draw={hak} /></g>,
+  'w.hakken': () => <g strokeLinejoin="round" transform="translate(-4 20) scale(.86)">{snijplank()}{kruiden()}<Film ms={3000} draw={hak} /></g>,
 
   // "tillen": to lift — the safe way (5 November 2026): Bram squats with his back straight and lifts the box with his legs.
   'w.tillen': () => (
