@@ -105,9 +105,9 @@ export default {
       <Langs ms={3000} at={[62, 27]} weg={PLUKT.map(([t, , , d]) => [t, 0, 0, d])}>
         <path d="M62 27Q61 34 60 42" fill="none" stroke={PAL.brown} strokeWidth="2.6" />
         {leaf(66, 27, 18, 40, PAL.green, PAL.greenShade)}
-        <g transform="translate(28 24) scale(.54)">{appel()}</g>
+        <g transform="translate(32.9 26.8) scale(.46)">{appel()}</g>
       </Langs>
-      <Langs ms={3000} at={[62, 27]} weg={PLUKT}><HandRug pose="om" x={63} y={98} rotate={-4} scale={0.96} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} /></Langs>
+      <Langs ms={3000} at={[62, 27]} weg={PLUKT}><HandRug pose="om" x={63} y={94} rotate={-4} scale={1.08} skin={SKIN.jada} sleeve={[PAL.blue, PAL.blueShade]} arm={30} /></Langs>
     </g>
   ),
 

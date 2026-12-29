@@ -43,7 +43,7 @@ export default {
           <Ground cx={62} cy={108} rx={46} ry={3} />
           <g transform={`translate(85 30) rotate(${r1(140 + moer)}) scale(1.1)`}>{zeskant()}</g>
           <g transform={`translate(${r1(85 - ux)} ${r1(30 - uy)}) rotate(${r1(h)})`}>{steek()}</g>
-          <Vat v="mes" op={[85 - ux + px, 30 - uy + py]} as={h} s={0.86} arm={[10, 60]} wie={BRAM} />
+          <Vat v="mes" op={[85 - ux + px, 30 - uy + py]} as={h + 180} s={1.2} arm={[-50, -40]} wie={BRAM} />
         </g>
       );
     }} />
@@ -67,7 +67,7 @@ export default {
               {pompAs()}
             </g>
             <g transform={`${zet(M[0], M[1])} rotate(${r1(moer + 24)}) scale(.86)`}>{zeskant()}</g>
-            <Vat v="kam" op={[M[0] + c[0] + gr[0] + 4, M[1] + c[1] + gr[1] + 2]} as={130 + h} s={1.9} arm={[40, 60]} wie={HENK} />
+            <Vat v="kam" op={[M[0] + c[0] + gr[0] + 4, M[1] + c[1] + gr[1] + 2]} as={310 + h} s={1.9} arm={[-40, -60]} wie={HENK} />
           </g>
         );
       }} />
@@ -89,7 +89,7 @@ export default {
             <g transform={zet(s[0] * (val - 22), s[1] * (val - 22) + val * 0.3)}>{striptangHuls()}</g>
             {stripHelft[0](zet(0, 0, op, [62.4, 51.4]))}
             {stripPen()}
-            <Vat v="kam" op={[48 + g[0], 67 + g[1]]} as={140} s={2.5} arm={[20, 60]} wie={JADA} />
+            <Vat v="kam" op={[48 + g[0], 67 + g[1]]} as={320} s={2.5} arm={[-30, -60]} wie={JADA} />
           </g>
         );
       }} />
@@ -257,7 +257,7 @@ export default {
       return (
         <g className="echt">
           <Ground cx={58} cy={106} rx={42} ry={3} />
-          <g transform="translate(62 54) rotate(-30) scale(.8) translate(-76 -66)">
+          <g transform="translate(80 72) rotate(8) scale(.72) translate(-76 -66)">
             {platen()}
             <g transform={zet(nagel, 0)}>
               {/* The pin with its head, the sleeve, the flange */}
@@ -270,7 +270,7 @@ export default {
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
               <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="kam" op={[30, 76]} as={120} s={2.4} arm={[0, 60]} wie={AMINA} />
+              <Vat v="kam" op={[30, 76]} as={300} s={2.4} arm={[-30, -60]} wie={AMINA} />
             </g>
           </g>
         </g>

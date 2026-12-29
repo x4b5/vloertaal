@@ -1,7 +1,8 @@
 import type { JSX } from 'react';
-import { Ground, Hand, PAL, r1, Shade, Shine, SKIN } from '../kit';
+import { Ground, PAL, r1, Shade, Shine } from '../kit';
 import { Film, Langs } from '../film';
 import { zacht } from '../gang';
+import { AMINA, Vat } from '../vak/delen';
 
 const MS = 3800;
 /** How much of the powder is in the bucket: the hand on the scale goes along. */
@@ -46,8 +47,8 @@ export default {
           <path d="M10 37H38" stroke={PAL.slate} strokeWidth="5" />
           <path d="M34 30L52 33Q55 40 51 45L36 45Z" fill={PAL.steel} />
           <path d="M36 45L51 45Q53 43 53 40L38 38Z" fill={PAL.mist} />
-          {/* The fist round the handle, the arm from below (the grip pose of 5 December 2026) */}
-          <Hand pose="grip" x={20} y={46} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={150} />
+          {/* The hand over the handle, the arm from above (29 December 2026) */}
+          <Vat v="boven" op={[18, 37]} as={180} s={0.9} arm={[-30, -60]} spiegel wie={AMINA} />
         </g>
       </Langs>
     </g>

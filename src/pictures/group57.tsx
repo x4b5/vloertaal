@@ -91,8 +91,8 @@ export default {
     <g strokeLinejoin="round" strokeLinecap="round">
       <g transform="translate(-2 -6)">{stofhoop()}</g>
       <Strijkt dx={24} n={3} ms={3000} op={[2, -7]}>
-        <g transform="translate(-60 -55) scale(1.5)">{handveger()}</g>
-        <Vat op={[101, 71]} as={-10} s={0.62} arm={[40, 30]} wie={HENK} />
+        <g transform="translate(-60 -24) scale(1.25)">{handveger()}</g>
+        <Vat op={[74, 80]} as={169} s={1.3} arm={[24, -60]} wie={HENK} />
       </Strijkt>
     </g>
   ),

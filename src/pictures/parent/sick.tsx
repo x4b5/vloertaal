@@ -124,8 +124,8 @@ export default {
       <g transform="translate(52 60) rotate(20 9 9) scale(.13)">{luis()}</g>
       {/* The lice comb goes through the hair; one louse sits between its teeth */}
       <Strijkt n={3} ms={4200} dx={-7} dy={-20} op={[9, -4]}><g transform="translate(18 -18) rotate(-24 60 60)">
-        {luizenkam()}
-        <Hand pose="grip" x={106} y={56} rotate={-90} scale={0.6} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
+        <g transform="translate(29.7 15.7) scale(.72)">{luizenkam()}</g>
+        <Hand pose="grip" x={106} y={56} rotate={-90} scale={0.85} skin={SKIN.amina} sleeve={[PAL.green, PAL.greenShade]} arm={60} />
       </g></Strijkt>
       <g transform="translate(68 46) rotate(50 9 9) scale(.13)">{luis()}</g>
       {/* One of them under a magnifying glass */}

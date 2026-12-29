@@ -286,7 +286,7 @@ function Spijkert({ hand }: { hand?: boolean }) {
       const k = klap(t, n);
       const [i] = raak(t, n);
       const uit = [44, 36, 26, 17, 9][i];
-      const weg = hand ? 0 : 50 * zacht(t, 0.93, 1);
+      const weg = hand ? 0 : 22 * zacht(t, 0.93, 1);
       return (
         <g className="echt">
           {nagelblok()}

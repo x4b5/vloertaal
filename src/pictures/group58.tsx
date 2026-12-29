@@ -58,8 +58,8 @@ export default {
       <Ground cx={58} cy={102} rx={50} ry={4.5} />
       {veegsel()}
       <Strijkt dx={-26} n={3} ms={3000} op={[-2, -7]}>
-      <g transform="translate(-80 -78) scale(1.68)">{handveger()}</g>
-      <Vat op={[103, 63]} as={-11} s={0.62} arm={[36, 34]} wie={AMINA} />
+      <g transform="translate(-44 -24) scale(1.25)">{handveger()}</g>
+      <Vat op={[90, 80]} as={169} s={1.3} arm={[24, -60]} wie={AMINA} />
       </Strijkt>
     </g>
   ),
