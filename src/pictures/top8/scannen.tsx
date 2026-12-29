@@ -35,7 +35,7 @@ export default {
           {scanpistool()}
           {/* The fingers round the pistol grip, the grip showing above and below (the kit's "grip",
               5 December 2026) */}
-          <Hand pose="grip" x={15} y={99} rotate={86} scale={0.62} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
+          <Hand pose="grip" x={15} y={99} rotate={86} scale={0.85} skin={SKIN.henk} sleeve={[PAL.navy, PAL.navyShade]} arm={50} />
         </g>
       </Langs>
     </g>

@@ -179,7 +179,7 @@ export const stekkerLos = teken('stekker1', (p) => {
   for (let x = 204; x < 270; x += 18) p.l(`M${x} ${196 - (x - 204) * 0.25}V${258 + (x - 204) * 0.25}`, '#14181b', 6, { o: 0.75 }).l(`M${x + 4} ${198 - (x - 204) * 0.25}V${256 + (x - 204) * 0.25}`, '#97a3ab', 2.4, { o: 0.6 });
 });
 /** The plug goes straight into the socket. */
-export const stekker = () => <>{stopcontactZij()}<Langs ms={2600} weg={[[0, -17, 0], [0.12, -17, 0], [0.3, -14, 1], [0.72, 0, 0]]}>{stekkerLos()}<Vat op={[54, 56]} as={0} s={0.72} arm={[-36, 44]} wie={BRAM} /></Langs></>;
+export const stekker = () => <>{stopcontactZij()}<Langs ms={2600} weg={[[0, -17, 0], [0.12, -17, 0], [0.3, -14, 1], [0.72, 0, 0]]}>{stekkerLos()}<Vat op={[54, 56]} as={0} s={1} arm={[-36, 44]} wie={BRAM} /></Langs></>;
 /** One hex key: a six-sided steel bar bent to an L, with three of its faces in sight. */
 function sleutel(p: Teken, lang: number, dik: number, hoog: number): void {
   const R0 = dik * 1.4;

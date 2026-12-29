@@ -122,7 +122,7 @@ export default {
           <rect x="76" y="24" width="44" height="28" rx="5" fill={PAL.blue} />
           <rect x="82" y="31" width="10" height="8" rx="2" fill={PAL.yellow} />
           <path d="M82 46H100" stroke={PAL.blueLight} strokeWidth="2.4" strokeLinecap="round" />
-          <Hand pose="rand" x={131} y={43} rotate={-72} scale={0.62} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={90} />
+          <Hand pose="rand" x={131} y={43} rotate={-72} scale={1} skin={SKIN.jada} sleeve={[PAL.yellow, PAL.yellowShade]} arm={90} />
         </g>
       </Langs>
     </g>

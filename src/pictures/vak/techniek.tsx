@@ -43,7 +43,7 @@ export default {
           <Ground cx={62} cy={108} rx={46} ry={3} />
           <g transform={`translate(85 30) rotate(${r1(140 + moer)}) scale(1.1)`}>{zeskant()}</g>
           <g transform={`translate(${r1(85 - ux)} ${r1(30 - uy)}) rotate(${r1(h)})`}>{steek()}</g>
-          <Vat v="mes" op={[85 - ux + px, 30 - uy + py]} as={h} s={0.86} arm={[10, 60]} wie={BRAM} />
+          <Vat v="mes" op={[85 - ux + px, 30 - uy + py]} as={h} s={1.2} arm={[10, 60]} wie={BRAM} />
         </g>
       );
     }} />
@@ -257,7 +257,7 @@ export default {
       return (
         <g className="echt">
           <Ground cx={58} cy={106} rx={42} ry={3} />
-          <g transform="translate(62 54) rotate(-30) scale(.8) translate(-76 -66)">
+          <g transform="translate(80 72) rotate(8) scale(.72) translate(-76 -66)">
             {platen()}
             <g transform={zet(nagel, 0)}>
               {/* The pin with its head, the sleeve, the flange */}
@@ -270,7 +270,7 @@ export default {
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
               <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="kam" op={[30, 76]} as={120} s={2.4} arm={[0, 60]} wie={AMINA} />
+              <Vat v="kam" op={[30, 76]} as={300} s={2.4} arm={[-30, -60]} wie={AMINA} />
             </g>
           </g>
         </g>
