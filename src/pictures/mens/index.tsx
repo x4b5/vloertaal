@@ -234,10 +234,10 @@ export default {
 } as Record<string, () => JSX.Element>;
 
 /** A broom from the point `n` in the near fist, at the angle `h`, its head on the floor. */
-const bezem = (n: Pt, h: number, grond: number) => {
+const bezem = (n: Pt, h: number, grond: number, op: number) => {
   const l = (grond - 7 - n[1]) / Math.sin((h * Math.PI) / 180);
   const kop: Pt = [n[0] + Math.cos((h * Math.PI) / 180) * l, grond - 7];
-  const van = draai([-14, 0], h);
+  const van = draai([-op, 0], h);
   return (
     <>
       <path d={`M${r1(n[0] + van[0])} ${r1(n[1] + van[1])}L${r1(kop[0])} ${r1(kop[1])}`} stroke={PAL.wood} strokeWidth="2.6" strokeLinecap="round" />
