@@ -133,12 +133,12 @@ export const zout = () => (
     const val = r1(35 * ((t * 5) % 1));
     const op = r1(2 - 2 * Math.cos(t * Math.PI * 12));
     return (
-      <>
+      <g transform="translate(11 9.5) scale(.9)">
         {zoutberg()}
         <clipPath id="zoutstraal"><rect x="30" y="57" width="60" height="35.500" /></clipPath>
         <g clipPath="url(#zoutstraal)"><g transform={`translate(0 ${val})`}>{zoutstraal()}</g>{val > 0 && <g transform={`translate(0 ${r1(val - 35)})`}>{zoutstraal()}</g>}</g>
-        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}><g transform="translate(53 44) scale(.78) translate(-53 -44)">{zoutvat()}</g><Vat v="fles" op={[28.8, 30]} as={39} s={1.25} arm={[-40, -6]} wie={JADA} /></g>
-      </>
+        <g transform={`translate(${r1(-op * 0.6)} ${r1(-op)})`}><g transform="translate(53 44) scale(.8) translate(-53 -44)">{zoutvat()}</g><Vat v="fles" op={[35.6, 35.4]} as={219} s={1.4} arm={[-30, -60]} wie={JADA} /></g>
+      </g>
     );
   }} />
 );
