@@ -1,3 +1,4 @@
+import { pakt } from '../mens/meet';
 import { stroommeter } from '../echt/negentiende';
 import { Kop } from '../leven/kop';
 import { legekamer } from '../echt/figspul2';
@@ -100,13 +101,16 @@ export default {
     <Film ms={3600} draw={(t) => {
       // The brush goes down along the frame, with the wood
       const y = t >= 1 ? 0 : 6 - 6 * Math.cos(t * Math.PI * 6);
+      // His hand round the handle of the brush: we see its back
+      const g = pakt('bram', 'rug', [20, -58 + y], 180);
       return (
         <g strokeLinecap="round" strokeLinejoin="round">
           {verfMuur()}
-          <Figure who="bram" x={51.5} y={81} s={0.74} step={0.1} expr="pleased" near={[[15, r1(-61 + y * 0.6)], [18, r1(-58 + y)]]} far={[[-20, -62], [-14.6, -51]]}>
+          <Figure who="bram" x={51.5} y={81} s={0.74} step={0.1} expr="pleased" hand={false} near={[[14, r1(-63 + y * 0.6)], g.pols]} far={[[-20, -62], [-14.6, -51]]}>
             <g transform={`translate(-4 ${r1(y)})`}>
             <path d="M22 -58L27 -58" stroke={PAL.woodShade} strokeWidth="4" /><path d="M26.5 -61.5H29.5V-54.5H26.5Z" fill={PAL.steel} /><path d="M29.5 -61.5L36 -60.5Q37.5 -58 36 -55.5L29.5 -54.5Z" fill={PAL.green} />
             </g>
+            {g.hand}
           </Figure>
         </g>
       );
