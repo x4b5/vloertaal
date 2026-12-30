@@ -70,7 +70,7 @@ export default {
     <g>
       {huisdeur()}
       {/* The courier walks up to the door with the parcel in both arms */}
-      <Loopt n={2} who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[11, -55], [21, -58]]} far={[[13, -57], [23, -61]]}>
+      <Loopt n={2} who="bram" x={96} y={111} s={0.86} step={0.6} left expr="pleased" near={[[9, -55], [23, -50.6]]} far={[[12, -57], [28, -51]]}>
         <Box x={14} y={-66} w={19} h={15} depth={5} />
       </Loopt>
     </g>

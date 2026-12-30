@@ -86,7 +86,7 @@ export default {
       {aardbeibed()}
       <Ground cx={52} cy={99} rx={20} ry={2.6} />
       <Figure who="jada" x={50} y={99} s={0.88} step={0.25} expr="pleased" gaze={[1, 0]}
-        near={[[8, -59.5], [20, -56]]} far={[[8, -60], [16, -58]]}
+        near={[[7, -57], [22, -48.6]]} far={[[8, -59], [30, -49]]}
       >
         <FruitBox x={5} y={-62} w={30} h={13} />
       </Figure>

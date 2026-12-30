@@ -1,3 +1,4 @@
+import { pakt } from '../mens/meet';
 import { Plaats, Rusthand, Schrijfarm, Tafelarm } from './tafelmens';
 import { tafelvlak } from './aantafel';
 import type { JSX } from 'react';
@@ -29,10 +30,12 @@ export const veilig = () => (
       const h = 9 * (1 - zacht(t, 0.14, 0.72));
       const mee = (x: number, y: number): [number, number] => [r1(x - (h * Math.PI / 180) * -y * 1.050), y];
       const elleboog = (x: number, y: number): [number, number] => [r1(x - h * 0.42), r1(y + h * 0.2)];
+      // His near hand round the rail: we see its back
+      const g = pakt('henk', 'rug', mee(28.5, -60), 105 - h, false, 1.2);
       return (
         <>
           <g transform="translate(6 0)">{laddermuur()}<g transform={`rotate(${r1(-h)} 47 109)`}>{ladderLos()}</g></g>
-          <Figure who="henk" x={33} y={110} s={0.8} step={0.35} expr="pleased" near={[elleboog(14, -55), mee(24, -60)]} far={[elleboog(15, -62), mee(29, -72)]} />
+          <Figure who="henk" x={33} y={110} s={0.8} step={0.35} expr="pleased" hand={false} near={[elleboog(13, -53), g.pols]} far={[elleboog(15, -62), mee(29, -72)]}>{g.hand}</Figure>
           {t > 0.76 && <Tick x={22} y={18} r={13} color={PAL.ok} shade={PAL.okShade} />}
         </>
       );
