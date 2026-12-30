@@ -214,6 +214,29 @@
   .player[data-grow] .chat-me .chat-char { font-size: calc(56px + 50px * var(--grow)); }
 }
 @media (min-width: 760px) { .player[data-grow] .tip-say-page .tip-char .ch { height: calc(76px + 74px * var(--grow)); width: auto; } }
+/* Continue right under the exercise instead of at the bottom of a high window (Xavier, 30 December 2026:
+   sooner seen, and near the mouse): the room that is left stands half above the two, half below. */
+@media (min-width: 760px) {
+  .player:has(> .player-top) > .player-body { justify-content: flex-end; }
+  .player:has(> .player-top)::after { content: ''; flex: 1 1 0; }
+}
+/* The answers easier to hit with a mouse (the same day: "de labels mogen groter, er is toch genoeg
+   ruimte"): word tiles, their speakers, options and pairs. The words on the tiles get the size of a
+   Dutch sentence. Until the screen is too full (the second step). */
+@media (min-width: 760px) {
+  .player:not([data-fit~='2']) .tile { min-height: 64px; padding: 10px 26px; }
+  .player.player .tile { font-size: var(--fs-question); }
+  .player:not([data-fit~='2']) :is(.tile-slot > .tile-with-say, .tile-slot-used > .tile-spot, .tile-next) { min-width: 96px; min-height: 64px; }
+  .player:not([data-fit~='2']) .tile-bank { column-gap: 22px; row-gap: 12px; }
+  .player:not([data-fit~='2']) :is(.tile-say, .tile-say-spot, .choice-say) { width: 56px; height: 56px; }
+  .player:not([data-fit~='2']) :is(.tile-say, .choice-say) .icon { width: 28px; height: 28px; }
+  .player:not([data-fit~='2']) .answer-line { min-height: 82px; background-size: 100% 80px; }
+  .player:not([data-fit~='2']) .answer-line.answer-two { min-height: 162px; }
+  .player:not([data-fit~='2']) .answer-end { padding-bottom: 14px; }
+  .player:not([data-fit~='2']) .answer-dot { padding-bottom: 12px; }
+  .player:not([data-fit~='2']) .choices-rows .choice { min-height: 80px; }
+  .player:not([data-fit~='2']) .match { min-height: 84px; }
+}
 /* A laptop or a desktop: a wider column, and Bram beside the word card instead of under it, so the
    card's drawing gets his room. */
 @media (min-width: 1180px) {
