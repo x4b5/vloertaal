@@ -147,6 +147,18 @@ export const opSteel = (v: Greep, h: number, hs: number, om: boolean): { rot: nu
 };
 
 /**
+ * The hand of a kit figure (`Figure`, `Loopt`) round a handle, in the figure's own units: the point `bij` of the
+ * handle, which runs at the angle `h`, lies in the grip `v`. Gives the wrist, where the figure's arm ends without a
+ * hand (`hand={false}`), and the hand itself, to draw after what it holds.
+ */
+export const pakt = (who: CharacterId, v: Greep, bij: Pt, h: number, om = false, k = 1): { pols: Pt; hand: ReactNode } => {
+  const hs = 0.235 * bouwVan(who).arm * k;
+  const g = opSteel(v, h, hs, om);
+  const pols: Pt = [r1(bij[0] - g.uit[0]), r1(bij[1] - g.uit[1])];
+  return { pols, hand: <HandEcht v={v} x={pols[0]} y={pols[1]} rotate={g.rot} scale={hs} spiegel={om} skin={SKIN[who]} /> };
+};
+
+/**
  * Somebody who works with a long handle (a broom, a scrubbing brush), seen from the side. The handle moves as it did
  * for a man who swept; the hands are put on it as one holds a broom, far apart. The arm on our side (the right one)
  * has the top of the handle beside the hip, its elbow up and back. The left arm comes from behind the body and hangs

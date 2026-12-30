@@ -1,3 +1,4 @@
+import { pakt } from './mens/meet';
 import { Vat } from './vak/delen';
 import { type Pt, r1 } from './kit';
 import { Doet } from './doet';
@@ -87,6 +88,9 @@ function PaperBall({ x, y, s = 1 }: { x: number; y: number; s?: number }) {
     </g>
   );
 }
+
+/** Her fist over the handle of the cart behind her: we see its back. */
+const TREK = pakt('amina', 'kam', [-17, -42], 320, false, 1.3);
 
 export default {
   /* ---------------------------------------------------------------------------------------
@@ -355,7 +359,7 @@ export default {
   'w.trekken': () => (
     <g>
       <Arrow from={[92, 20]} to={[48, 20]} color={PAL.sky} />
-      <Loopt n={2} ms={1800} mee={<g transform="translate(37 40) scale(.66)">{bolderkar()}</g>} who="amina" x={29} y={106} s={0.98} step={0.9} left expr="neutral" gaze={[1, 0]} near={[[-8, -50], [-18, -43]]} far={[[6, -54], [9, -42]]} />
+      <Loopt n={2} ms={1800} mee={<g transform="translate(37 40) scale(.66)">{bolderkar()}</g>} who="amina" x={29} y={106} s={0.98} step={0.9} left expr="neutral" gaze={[1, 0]} hand={false} near={[[-13, -57], TREK.pols]} far={[[6, -54], [9, -42]]}>{TREK.hand}</Loopt>
     </g>
   ),
 

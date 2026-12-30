@@ -1,3 +1,4 @@
+import { pakt } from '../mens/meet';
 import type { JSX } from 'react';
 import { bekLos, bekVast, schroefVoet, spilkop, werkstuk } from '../echt/metaal';
 import { moersleutel, openmachine } from '../echt/figspul';
@@ -35,18 +36,20 @@ export default {
       const [a, uit] = slagen(t, 3, -42);
       const h = 35 + a;
       const [gx, gy] = draai([-27.500 - uit * 3, -4.500], h);
-      const hand: Pt = [(84 + gx - 41) / 0.94, (63 + gy - 105) / 0.94];
+      // Her hand round the handle from behind it: the fingers come round to us
+      const g = pakt('jada', 'vuist', [(84 + gx - 41) / 0.94, (63 + gy - 105) / 0.94], h + 180, false, 1.2);
+      const hand: Pt = g.pols;
       return (
         <g strokeLinejoin="round" strokeLinecap="round">
           <Ground cx={60} cy={104} rx={50} ry={4} />
           {openmachine()}
           <g transform={`${zet(84, 63, h)} translate(${r1(-84 - uit * 5)} -63)`}>{moersleutel()}</g>
-          <Figure who="jada" x={41} y={105} s={0.94} step={0.35} expr="neutral" gaze={[1, 0.8]} clothes={[PAL.blue, PAL.blueShade, PAL.blue, PAL.blueShade, PAL.blue, PAL.blueShade]} near={[gewricht([5, -72], hand, 15, 14, -1), hand]}
+          <Figure who="jada" x={41} y={105} s={0.94} step={0.35} expr="neutral" gaze={[1, 0.8]} clothes={[PAL.blue, PAL.blueShade, PAL.blue, PAL.blueShade, PAL.blue, PAL.blueShade]} hand={false} near={[gewricht([5, -72], hand, 15, 14, -1), hand]}
             wear={<>
               <path d="M-8.600 -51.600Q0 -49.400 8.800 -51.200" fill="none" stroke={PAL.slate} strokeWidth="2.600" />
               <path d="M-6 -48V-50.400Q-6 -53 -3 -53Q0 -53 0 -50.400V-48" fill="none" stroke={PAL.steel} strokeWidth="1.800" />
               <rect x="-7.600" y="-48.400" width="9.200" height="8" rx="1.400" fill={PAL.red} />
-            </>} />
+            </>}>{g.hand}</Figure>
         </g>
       );
     }} />

@@ -1,3 +1,4 @@
+import { pakt } from '../mens/meet';
 import { parka } from '../echt/streng';
 import { sneeuwlucht, sneeuwvlokken } from '../echt/huisspul';
 import { Thermometer } from '../echt/thermometer';
@@ -88,9 +89,12 @@ export default {
       </g>
       <Film ms={3600} draw={(t) => {
         const s = t < 1 ? Math.sin(t * Math.PI * 12) : 0;
+        // Her hand round the handle of the scoop: we see its back
+        const g = pakt('amina', 'rug', [21 + 1.6 * s, -55 - 0.8 * s], 180 - 5 * s);
         return (
-      <Figure who="amina" x={89} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} near={[[8, -56], [r1(19 + 1.6 * s), r1(-55 - 0.8 * s)]]} far={[[-14, -58], [-12, -45]]}>
+      <Figure who="amina" x={89} y={108} s={0.98} step={0.4} left expr="neutral" gaze={[1, 1]} hand={false} near={[[7, -64], g.pols]} far={[[-14, -58], [-12, -45]]}>
         <g transform={`translate(${r1(1.6 * s)} ${r1(-0.8 * s)}) rotate(${r1(-5 * s)} 19 -55) translate(54.500 -68) scale(-.36 .36)`}>{zoutSchep()}</g>
+        {g.hand}
       </Figure>
         );
       }} />
