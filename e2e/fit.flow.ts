@@ -1,5 +1,23 @@
 import { expect, test } from '@playwright/test';
-import { lessonPlace, lessonStep, openAsLearner } from './helpers';
+import { lessonPlace, lessonStep, openAsLearner, tapUntilChanged } from './helpers';
+
+test('on a high laptop window Continue stands right under the word card, and stays there', async ({ page }) => {
+  await page.setViewportSize({ width: 1300, height: 1200 });
+  await openAsLearner(page);
+  await page.locator('.home3 button.bay-card').click();
+  const go = page.locator('.player-foot .btn-go');
+  const card = page.locator('.player .intro-card');
+  await expect(go).toBeVisible();
+  const gap = async () => { const [g, c] = [await go.boundingBox(), await card.boundingBox()]; return Math.round(g!.y - c!.y - c!.height); };
+  await expect.poll(gap).toBeLessThanOrEqual(48);
+  expect(await gap()).toBeGreaterThan(8);
+  // "Luister" becomes "Verder" in the same place.
+  await page.evaluate(() => document.fonts.ready);
+  const y = (await go.boundingBox())!.y;
+  await tapUntilChanged(page, go);
+  await expect(go).not.toHaveAttribute('aria-disabled', 'true', { timeout: 20_000 });
+  expect(Math.abs((await go.boundingBox())!.y - y)).toBeLessThanOrEqual(1);
+});
 
 /**
  * Every step of a lesson on one screen, nothing to scroll to (Xavier, 25 December 2026): an iPhone

@@ -17,6 +17,13 @@ export interface Update {
 
 export const UPDATES: Update[] = [
   {
+    date: '2026-12-30',
+    items: [
+      'Op een laptop of computer staat de knop in een les nu vlak onder de oefening. Zo zie je hem sneller en kun je er makkelijker bij met de muis.',
+      'Ook de woorden, de antwoorden en de geluidsknopjes ernaast zijn daar groter. Zo klik je ze makkelijker aan.',
+    ],
+  },
+  {
     date: '2026-12-29',
     items: [
       'Bij een nieuw woord hoor je de stem twee keer. Daarna staat de knop "Verder" er meteen. Tik je op "Luister", dan is die knop meteen weg. De knoppen lopen daar niet meer vol.',
