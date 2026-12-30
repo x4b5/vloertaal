@@ -267,9 +267,11 @@ export default {
             </g>
             <g transform={zet(w, 0)}>
               {los1 && <path d="M100 56H121V59H100Z" fill="#7d8991" />}
-              <g transform={zet(0, 0, 16 - 34 * (1 - k), [70, 65])}>{popOnder()}</g>
+              {(() => { const G = [30, 70, 165, 1.9] as const; return <>
+              <Vat v="tangAchter" op={[G[0], G[1]]} as={G[2]} s={G[3]} arm={[-40, -50]} wie={AMINA} />
+              <g transform={zet(0, 0, 16 - 24 * (1 - k), [70, 65])}>{popOnder()}</g>
               {popBoven()}
-              <Vat v="tang" op={[30, 76]} as={120} s={1.8} arm={[-30, -60]} wie={AMINA} />
+              <HandEcht v="tangVoor" {...omDing('tangVoor', [G[0], G[1]], G[2], G[3])} scale={G[3]} skin={AMINA.skin} /></>; })()}
             </g>
           </g>
         </g>
