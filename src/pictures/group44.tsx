@@ -83,7 +83,7 @@ export default {
       <Bust who="henk" x={60} y={126} scale={0.72} expr="pleased" trui={['#eef2f4', '#a9b7bf']} />
       <g transform="translate(60 126) scale(0.72) translate(-60 -134)">
         {koksjas()}
-        <g transform="translate(0 20) translate(60 16.8) scale(.84) translate(-60 -16.8)">{koksmuts()}</g>
+        <g transform="translate(0 24) translate(60 16.8) scale(.84) translate(-60 -16.8)">{koksmuts()}</g>
       </g>
     </g>
   ),

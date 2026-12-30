@@ -1313,6 +1313,12 @@ palm, thumb side, little-finger side), where the thumb is, forearm and wrist, wh
   cuff (`hand={false}`), the point of the handle that lies in the hand and the handle's angle give the wrist and the
   hand, drawn after the tool. A handle never runs along the forearm: the grips hold it 40 degrees across (`rug`, the
   back of the hand to us) or square (`kam`, `reling`), so the elbow is put where the forearm fits the hand.
+- **The hands are locked** (step 5 of the hands plan, 30 December 2026; tests/handenMeetlat.test.ts): every traced
+  hand of every word picture is written down in tests/fixtures/handen.json (grip, mirrored or not, size). A changed or
+  new hand fails that test until somebody has looked at the picture with the measuring rod above and writes it down
+  again (`HANDEN=schrijf npx vitest run tests/handenMeetlat.test.ts`). The grips seen from behind (`sleutel`, `mes`,
+  `zaag`, `bol`, `fles`, `plat`) stay only where they are (tests/fixtures/handenOud.json, a list that only gets
+  shorter), and two hands of one person never show the same side twice.
 
 The tracer and every grip's parameters are in the project files (`tekeningen/handen-plan/werk`: `hand2.html`, `trace3.cjs`,
 `g*.js`). A new grip replaces an old one: the file may not grow.
