@@ -91,7 +91,7 @@ export default {
         <FruitBox x={5} y={-62} w={30} h={13} />
       </Figure>
       {/* The sun hat: a wide straw brim and a round crown with a band */}
-      <g transform="translate(50 19.6) scale(0.88)">{strohoed()}</g>
+      <g transform="translate(50.4 18.2) scale(0.62)">{strohoed()}</g>
     </g>
   ),
 
