@@ -2,10 +2,12 @@ import { Zon } from './echt/vast';
 import type { JSX } from 'react';
 import { Kop } from './leven/kop';
 import { CalPage, Cross, CurveArrow, Tick } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, r1 } from './kit';
 import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust, HelmOp } from './bust';
+import { Bust, Figure, HelmOp } from './bust';
+import { Film } from './filmKern';
+import { steelHand } from './mens/handSteel';
 import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -194,25 +196,37 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      {/* He hammers a nail into a block of wood beside him, the hammer away from his body (23 December
-          2026, the owner: with the hammer over his shoulder he seemed to hit his own head). His fist
-          round the end of the handle (pose "grip"), the forearm turns about the elbow. */}
-      <Ground cx={92} cy={112} rx={24} ry={3.4} />
-      <rect x={74} y={100} width={36} height={12} rx="1.4" fill={PAL.wood} />
-      <rect x={74} y={107} width={36} height={5} rx="1.4" fill={PAL.woodShade} />
-      <path d="M97.4 95.4H104.6" stroke={PAL.steelDark} strokeWidth="3" strokeLinecap="round" />
-      <path d="M101 96V101" stroke={PAL.steelDark} strokeWidth="3" />
-      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" reach={[{ side: 'r', pose: 'hold', x: 60, y: 90, rotate: 78, scale: 0.52, elbow: [47, 106], move: { kind: 'turn', turn: -34 }, keep: true, hold: (
-        <g transform="translate(66.6 87.2) rotate(-6)">
-          <path d="M-8 0H30" stroke={PAL.wood} strokeWidth="6" strokeLinecap="round" />
-          <path d="M-8 1.8H30" stroke={PAL.woodShade} strokeWidth="2" strokeLinecap="round" />
-          <g transform="rotate(6 34 0)">
-            <rect x="28" y="-12" width="12" height="20" rx="2" fill={PAL.slate} />
-            <rect x="26.6" y="7" width="14.8" height="8" rx="2" fill={PAL.steel} />
+      <Ground cy={113} rx={50} />
+      <path d="M62 64H114V70H108V112H104V70H74V112H70V70H62ZM64 56H110V64H64Z" fill={PAL.wood} />
+      <path d="M80 57V54.6H77.6H82.4" fill="none" stroke={PAL.steelDark} strokeWidth="2" />
+      <Film ms={3300} draw={(t) => {
+        // Three blows. `up`: 1 with the hammer raised (the body back), 0 on the nail (the body over the work).
+        const u = (t * 3) % 1;
+        const hit = t >= 1 || u > 0.88;
+        const up = hit ? 0 : u < 0.6 ? Math.sin(u * 2.6) : ((0.88 - u) / 0.28) ** 2;
+        const mix = (a: number, b: number) => a + (b - a) * up;
+        const th = r1(mix(15, -5)), c = Math.cos(th / 57.3), d = Math.sin(th / 57.3);
+        // A place on the card (in the figure's units), in the units of the figure that leans from the hips
+        const P = (x: number, y: number): [number, number] => [x * c + (y + 46) * d, (y + 46) * c - x * d - 46];
+        const G = P(mix(23, 12), mix(-67, -80)), ha = mix(-4, -80) - th;
+        const pk = steelHand(G, ha + 180, 0.3, SKIN.bram);
+        return (
+          <g>
+            {hit && <Motion x={88} y={46} len={5} />}
+            <g transform={`rotate(${th} 40 68)`}>
+              <Figure who="bram" x={40} y={114} hand={false} near={[P(8, -63), pk.pols]} far={[P(8, -57), P(26, -57)]}
+                gang={{ near: [P(7, -27), P(11, -6.6)], far: [P(-3, -26.5), P(-11, -6.6)], nearTurn: -th, farTurn: -th, arm: 0, hop: 0, wieg: 0 }}
+                head={<g transform="rotate(18 60 96)"><Kop who="bram" gaze={[0.6, 1]} collar /></g>}>
+                <g transform={`translate(${r1(G[0])} ${r1(G[1])}) rotate(${ha})`}>
+                  <path d="M-5 0H17" stroke={PAL.wood} strokeWidth="3" />
+                  <rect x="14" y="-4" width="6" height="11" rx="1.4" fill={PAL.slate} />
+                </g>
+                {pk.hand}
+              </Figure>
+            </g>
           </g>
-        </g>
-      ) }]} />
-      <Motion x={106} y={58} dir={-60} spread={60} len={7} gap={7} color={PAL.sky} width={3.4} />
+        );
+      }} />
     </g>
   ),
 
