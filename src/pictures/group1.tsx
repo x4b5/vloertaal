@@ -2,10 +2,11 @@ import { Zon } from './echt/vast';
 import type { JSX } from 'react';
 import { Kop } from './leven/kop';
 import { CalPage, Cross, CurveArrow, Tick } from './kitMeer';
-import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade } from './kit';
+import { Motion, Sparkle, Ground, Hand, Move, PAL, SKIN, Shade, r1 } from './kit';
 import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
-import { Bust, HelmOp } from './bust';
+import { Bust, Figure, HelmOp } from './bust';
+import { Film } from './filmKern';
 import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -194,23 +195,35 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      {/* He hammers a nail into a block of wood beside him, the hammer away from his body (23 December
-          2026, the owner: with the hammer over his shoulder he seemed to hit his own head). His fist
-          round the end of the handle (pose "grip"), the forearm turns about the elbow. */}
-      <Ground cx={100} cy={112} rx={20} ry={3.2} />
-      <rect x={86} y={100} width={30} height={12} rx="1.4" fill={PAL.wood} />
-      <rect x={86} y={107} width={30} height={5} rx="1.4" fill={PAL.woodShade} />
-      <path d="M97.8 98.6H103.2" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M100.5 99V101" stroke={PAL.steelDark} strokeWidth="2.2" />
-      <Move kind="show"><Motion x={106} y={93} dir={-40} spread={70} len={5} gap={5} color={PAL.sky} width={2.6} /></Move>
-      <Bust who="bram" x={28} y={116} scale={0.62} expr="neutral" gaze={[1, 0.7]} reach={[{ side: 'r', pose: 'grip', x: 76, y: 86, rotate: 96, scale: 0.6, elbow: [60, 108], move: { kind: 'turn', turn: -46 }, keep: true, hold: (
-        <g transform="translate(75 85.5)">
-          <path d="M-6 0H24" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
-          <path d="M-6 1.4H24" stroke={PAL.woodShade} strokeWidth="1.4" strokeLinecap="round" />
-          <rect x="21" y="-6" width="8" height="18" rx="1.8" fill={PAL.slate} />
-          <rect x="20" y="8" width="10" height="5" rx="1.6" fill={PAL.steel} />
-        </g>
-      ) }]} />
+      <Ground cx={62} cy={111} rx={48} ry={4} />
+      {/* The workbench: a top on two legs, the beam on it with the nail */}
+      <path d="M74 76V110M106 76V110" stroke={PAL.woodShade} strokeWidth="4" strokeLinecap="round" />
+      <rect x={66} y={70} width={48} height={6} rx="1.6" fill={PAL.wood} />
+      <rect x={72} y={62} width={36} height={8} rx="1.4" fill={PAL.wood} />
+      <Film ms={3300} draw={(t) => {
+        // Three blows: up (the body rises and leans back a little), down (hips, back and shoulder go with it)
+        const u = (t * 3) % 1;
+        const hit = t >= 1 || u > 0.88;
+        const up = hit ? 0 : u < 0.6 ? Math.sin(u * 2.6) : ((0.88 - u) / 0.28) ** 2;
+        const mix = (a: number, b: number) => a + (b - a) * up;
+        const S = [10, -73], a = mix(30, 96) * Math.PI / 180, b = mix(80, 190) * Math.PI / 180;
+        const E: [number, number] = [S[0] + 14.5 * Math.sin(a), S[1] + 14.5 * Math.cos(a)];
+        const H: [number, number] = [E[0] + 14 * Math.sin(b), E[1] + 14 * Math.cos(b)];
+        return (
+          <g>
+            <path d="M90 63V59H87.6H92.4" fill="none" stroke={PAL.steelDark} strokeWidth="2" />
+            {hit && <Motion x={97} y={53} dir={-40} spread={70} len={5} gap={5} color={PAL.sky} width={2.6} />}
+            <g transform={`rotate(${r1(mix(4, -2))} 44 110)`}>
+              <Figure who="bram" x={44} y={110} s={0.98} step={0.38} expr="neutral" gaze={[1, 0.8]} near={[E, H]} far={[[-2, -58], [16, -50]]}>
+                <g transform={`translate(${r1(H[0])} ${r1(H[1])}) rotate(${r1(mix(-8, -112))})`}>
+                  <path d="M-5 0H17" stroke={PAL.wood} strokeWidth="3" strokeLinecap="round" />
+                  <rect x="15" y="-4" width="6" height="13" rx="1.4" fill={PAL.slate} />
+                </g>
+              </Figure>
+            </g>
+          </g>
+        );
+      }} />
     </g>
   ),
 
