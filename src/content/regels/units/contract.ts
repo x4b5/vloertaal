@@ -278,16 +278,15 @@ export const contractUnit: RuleUnit = {
         // ⚖️ check: Een uitzendkracht heeft recht op hetzelfde loon als de vaste mensen die
         //   hetzelfde werk doen ⚖️ (art. 8 Waadi; een cao mag soms afwijken). Eerder stond hier een
         //   nieuwe uitzend-cao "sinds 2026": die datum is niet gecheckt, dus weggehaald.
-        //   De Wet meer zekerheid flexwerkers maakt er "gelijkwaardige arbeidsvoorwaarden" van (meer
-        //   dan alleen het loon). De datum is niet zeker: bronnen noemen 31 december 2026, 1 januari
-        //   2027 en (voor de beloning in het normenkader van de Wtta) 1 juli 2027 (gezocht 19 dec 2026,
-        //   secundaire bronnen). De zin hierboven klopt in elk geval: pas hem aan als de datum vaststaat.
+        // ⚖️ check: Ook de andere arbeidsvoorwaarden moeten minstens gelijkwaardig zijn ⚖️ (Waadi art. 8
+        //   lid 4, Wet meer zekerheid flexwerkers, Stb. 2026, 205; vanaf 31 december 2026, Stb. 2026,
+        //   206; nagelezen 22 dec 2026).
         {
           kind: 'truefalse',
           id: 'r.l.contract.3.tf2',
           statement: 'Een uitzendkracht heeft recht op hetzelfde loon als de vaste mensen die hetzelfde werk doen.',
           answer: true,
-          why: "Doe je hetzelfde werk als vaste collega's? Dan krijg je hetzelfde loon. Zo staat het in de wet.", whyMore: 'Weet je het niet zeker? Vraag het na bij het bureau.',
+          why: "Doe je hetzelfde werk als vaste collega's? Dan krijg je hetzelfde loon. Zo staat het in de wet.", whyMore: 'Ook je andere afspraken moeten minstens gelijkwaardig zijn. Weet je het niet zeker? Vraag het na bij het bureau.',
         },
         // Voor werk betaal je nooit (rapport hiaten, voorstel 3): de tweede vraag naast r.l.zoeken.1.
         // ⚖️ check: Inschrijven bij een uitzendbureau is gratis. Een bureau mag je geen geld vragen
@@ -343,6 +342,11 @@ export const contractUnit: RuleUnit = {
         },
         // ⚖️ check: Bepaalt het bedrijf hoe, wanneer en waar je werkt? Dan ben je vaak gewoon
         //   werknemer ⚖️.
+        // ⚖️ check: Heb je een laag uurtarief, dan kun je je beroepen op een arbeidsovereenkomst; het
+        //   bedrijf moet bewijzen dat het anders is ⚖️ (BW 7:610aa, Stb. 2026, 158; vanaf 31 december
+        //   2026, Stb. 2026, 207; nagelezen 22 dec 2026). Niet bij werk voor een particulier. Het bedrag
+        //   (38 euro, 39 euro vanaf 1 januari 2027, Stcrt. 2026, 44362) staat bewust niet in de les: het
+        //   verandert elk jaar.
         {
           kind: 'rule',
           id: 'r.l.contract.4.ru1',
@@ -353,6 +357,7 @@ export const contractUnit: RuleUnit = {
             "Als zzp'er krijg je geen loon als je ziek bent.",
             'Je krijgt geen WW als het werk stopt.',
             'Bepaalt het bedrijf hoe, wanneer en waar je werkt? Dan ben je vaak gewoon werknemer.',
+            'Heb je een laag uurtarief? Dan kun je zeggen dat je werknemer bent. Het bedrijf moet dan bewijzen dat het niet zo is.',
           ],
           rule: 'geschreven',
         },
@@ -374,7 +379,7 @@ export const contractUnit: RuleUnit = {
             { id: 'b', text: 'Hij vindt het prima. Zo gaat het bij bezorgers.', best: false, feedback: 'Dat snap ik. Maar dan mist hij misschien rechten.' },
             { id: 'c', text: 'Hij koopt alvast zelf een fiets en een tas.', best: false, feedback: 'Wacht daar nog even mee. Eerst advies vragen.' },
           ],
-          why: 'Bepaalt het bedrijf hoe, wanneer en waar je werkt? Dan ben je vaak gewoon werknemer.', whyMore: "Dan heb je recht op loon bij ziekte en op WW. Iemand die zzp'er heet, maar werknemer is, heet schijnzelfstandig.",
+          why: 'Bepaalt het bedrijf hoe, wanneer en waar je werkt? Dan ben je vaak gewoon werknemer.', whyMore: "Dan heb je recht op loon bij ziekte en op WW. Iemand die zzp'er heet, maar werknemer is, heet schijnzelfstandig. Wat een laag uurtarief is, verandert elk jaar. Vraag het aan het Juridisch Loket.",
         },
         // Redactie: het kabinet wil een stagevergoeding verplicht maken (brief juli 2026). Nog geen
         //   wet. ⚖️

@@ -96,11 +96,12 @@ const coreTips: CultureTip[] = [
     ],
     why: { id: 'c.contract.w', en: 'A trial period in a contract of 6 months or shorter does not count. Asking calmly is normal. If the answer is not clear, get advice from the union or the Juridisch Loket.' },
   }),
-  // ⚖️ check (31 October 2026): the Wet meer zekerheid flexwerkers (Stb. 2026, 205) changes on-call
-  // and agency work: equal terms for agency workers from 1 January 2027, the bandbreedtecontract in
-  // place of the oproepovereenkomst and a shorter agency phase A from 1 January 2028 (secondary sources;
-  // check the Staatsblad). The text below is right until then; rewrite it before those dates.
-  // ⚖️ check: the same pay as the company's workers ⚖️ (Waadi art. 8, uitzend-cao). More in docs/juridische-check.md.
+  // ⚖️ check (22 December 2026): the Wet meer zekerheid flexwerkers (Stb. 2026, 205) changes on-call
+  // and agency work from 1 January 2028: the bandbreedtecontract in place of the oproepovereenkomst, and
+  // shorter agency phases (Stb. 2026, 206). Rewrite the text below before that date.
+  // ⚖️ check: the same pay as the company's workers, and since 31 December 2026 other terms that are at least
+  // equivalent ⚖️ (Waadi art. 8; Stb. 2026, 205 and 206; uitzend-cao). "Overall": the law says "gelijkwaardig",
+  // not the same on every point. More in docs/juridische-check.md.
   // ⚖️ check (19 December 2026): the Wtta takes effect on 1 January 2027: every agency must apply for a permit
   // (NAU, applications 1 May to 30 June 2027; public register from 1 July 2027); from 1 January 2028 a hirer may only
   // use an agency with a permit ⚖️ (ABU guide Wtta Oct 2026; kvk.nl, rijksoverheid.nl via secondary sources).
@@ -109,7 +110,7 @@ const coreTips: CultureTip[] = [
     lessonId: 'l.agency',
     emoji: '🏢',
     title: 'Your agency is your employer',
-    body: 'If you work through a temp agency (uitzendbureau), the agency is your employer, not the company where you work. Your contract and your pay come from the agency, and there is a cao for temp workers (uitzend-cao). You have a right to the same pay as workers of the company who do the same work. You also get holiday pay (vakantiegeld) and you build up days off. Keep your own list of the hours you worked, and check them on your payslip. From 2027 every temp agency must apply for a permit (toelating). From 2028 a company may only work with an agency that has this permit.',
+    body: 'If you work through a temp agency (uitzendbureau), the agency is your employer, not the company where you work. Your contract and your pay come from the agency, and there is a cao for temp workers (uitzend-cao). You have a right to the same pay as workers of the company who do the same work. Your other working conditions must be at least as good overall. You also get holiday pay (vakantiegeld) and you build up days off. Keep your own list of the hours you worked, and check them on your payslip. From 2027 every temp agency must apply for a permit (toelating). From 2028 a company may only work with an agency that has this permit.',
     phrase: { id: 'c.agency.p', nl: 'Op mijn loonstrook staan te weinig uren.', en: 'My payslip shows too few hours.' },
     situation: { id: 'c.agency.s', en: 'Your payslip shows 32 hours, but you worked 38. What do you do?' },
     options: [
