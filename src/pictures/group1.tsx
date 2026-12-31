@@ -195,29 +195,29 @@ export default {
   // further back to where it is drawn.
   'w.werk': () => (
     <g>
-      <Ground cx={62} cy={111} rx={48} ry={4} />
-      {/* The workbench: a top on two legs, the beam on it with the nail */}
-      <path d="M74 76V110M106 76V110" stroke={PAL.woodShade} strokeWidth="4" strokeLinecap="round" />
-      <rect x={66} y={70} width={48} height={6} rx="1.6" fill={PAL.wood} />
-      <rect x={72} y={62} width={36} height={8} rx="1.4" fill={PAL.wood} />
+      <Ground cy={113} rx={50} />
+      <path d="M62 64H114V70H108V112H104V70H74V112H70V70H62ZM64 56H110V64H64Z" fill={PAL.wood} />
+      <path d="M80 57V54.6H77.6H82.4" fill="none" stroke={PAL.steelDark} strokeWidth="2" />
       <Film ms={3300} draw={(t) => {
-        // Three blows: up (the body rises and leans back a little), down (hips, back and shoulder go with it)
+        // Three blows. `up`: 1 with the hammer raised (the body back), 0 on the nail (the body over the work).
         const u = (t * 3) % 1;
         const hit = t >= 1 || u > 0.88;
         const up = hit ? 0 : u < 0.6 ? Math.sin(u * 2.6) : ((0.88 - u) / 0.28) ** 2;
         const mix = (a: number, b: number) => a + (b - a) * up;
-        const S = [10, -73], a = mix(30, 96) * Math.PI / 180, b = mix(80, 190) * Math.PI / 180;
-        const E: [number, number] = [S[0] + 14.5 * Math.sin(a), S[1] + 14.5 * Math.cos(a)];
-        const H: [number, number] = [E[0] + 14 * Math.sin(b), E[1] + 14 * Math.cos(b)];
+        const th = r1(mix(15, -5)), c = Math.cos(th / 57.3), d = Math.sin(th / 57.3);
+        // A place on the card (in the figure's units), in the units of the figure that leans from the hips
+        const P = (x: number, y: number): [number, number] => [x * c + (y + 46) * d, (y + 46) * c - x * d - 46];
+        const H = P(mix(23, 12), mix(-67, -80));
         return (
           <g>
-            <path d="M90 63V59H87.6H92.4" fill="none" stroke={PAL.steelDark} strokeWidth="2" />
-            {hit && <Motion x={97} y={53} dir={-40} spread={70} len={5} gap={5} color={PAL.sky} width={2.6} />}
-            <g transform={`rotate(${r1(mix(4, -2))} 44 110)`}>
-              <Figure who="bram" x={44} y={110} s={0.98} step={0.38} expr="neutral" gaze={[1, 0.8]} near={[E, H]} far={[[-2, -58], [16, -50]]}>
-                <g transform={`translate(${r1(H[0])} ${r1(H[1])}) rotate(${r1(mix(-8, -112))})`}>
-                  <path d="M-5 0H17" stroke={PAL.wood} strokeWidth="3" strokeLinecap="round" />
-                  <rect x="15" y="-4" width="6" height="13" rx="1.4" fill={PAL.slate} />
+            {hit && <Motion x={88} y={46} len={5} />}
+            <g transform={`rotate(${th} 40 68)`}>
+              <Figure who="bram" x={40} y={114} near={[P(8, -63), H]} far={[P(8, -57), P(26, -57)]}
+                gang={{ near: [P(7, -27), P(11, -6.6)], far: [P(-3, -26.5), P(-11, -6.6)], nearTurn: -th, farTurn: -th, arm: 0, hop: 0, wieg: -1.75 }}
+                head={<g transform="rotate(18 60 96)"><Kop who="bram" gaze={[0.6, 1]} collar /></g>}>
+                <g transform={`translate(${r1(H[0])} ${r1(H[1])}) rotate(${mix(-4, -80) - th})`}>
+                  <path d="M-5 0H17" stroke={PAL.wood} strokeWidth="3" />
+                  <rect x="14" y="-4" width="6" height="11" rx="1.4" fill={PAL.slate} />
                 </g>
               </Figure>
             </g>
