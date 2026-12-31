@@ -172,7 +172,8 @@ export const LIMITS = {
   'start file': 280,
   start: 402,
   // 24 December 2026: only the pictures of the first topics (see above).
-  'first home': 975,
+  // 31 December 2026: 975 -> 978 (the owner's choice): the traced hand round the hammer of "het werk", 2.4 kB.
+  'first home': 978,
   dist: 8300,
   // 10 November 2026: 76 tips in 15 languages (1140 pages and 15 lists) at 3872 kB, about 3.4 kB a page.
   // 14 November 2026: 93 tips in 15 languages at 4746 kB; later that day 97 tips at 4900 kB.
