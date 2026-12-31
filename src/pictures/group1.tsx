@@ -7,6 +7,7 @@ import { Bubble } from './kitMeer';
 import { HardHat } from './gear';
 import { Bust, Figure, HelmOp } from './bust';
 import { Film } from './filmKern';
+import { steelHand } from './mens/handSteel';
 import { Pose } from './poses';
 
 /** Word pictures, group 1 (keyed by word id). See docs/tekenstijl.md and ./kit.tsx. */
@@ -207,21 +208,20 @@ export default {
         const th = r1(mix(15, -5)), c = Math.cos(th / 57.3), d = Math.sin(th / 57.3);
         // A place on the card (in the figure's units), in the units of the figure that leans from the hips
         const P = (x: number, y: number): [number, number] => [x * c + (y + 46) * d, (y + 46) * c - x * d - 46];
-        const H = P(mix(21, 10), mix(-67, -80));
+        const G = P(mix(23, 12), mix(-67, -80)), ha = mix(-4, -80) - th;
+        const pk = steelHand(G, ha + 180, 0.3, SKIN.bram);
         return (
           <g>
             {hit && <Motion x={88} y={46} len={5} />}
             <g transform={`rotate(${th} 40 68)`}>
-              <Figure who="bram" x={40} y={114} hand={false} near={[P(8, -63), H]} far={[P(8, -57), P(26, -57)]}
+              <Figure who="bram" x={40} y={114} hand={false} near={[P(8, -63), pk.pols]} far={[P(8, -57), P(26, -57)]}
                 gang={{ near: [P(7, -27), P(11, -6.6)], far: [P(-3, -26.5), P(-11, -6.6)], nearTurn: -th, farTurn: -th, arm: 0, hop: 0, wieg: 0 }}
                 head={<g transform="rotate(18 60 96)"><Kop who="bram" gaze={[0.6, 1]} collar /></g>}>
-                <g transform={`translate(${r1(H[0])} ${r1(H[1])}) rotate(${mix(-4, -80) - th})`}>
-                  <path d="M-3 0H19" stroke={PAL.wood} strokeWidth="3" />
-                  <rect x="16" y="-4" width="6" height="11" rx="1.4" fill={PAL.slate} />
-                  <path d="M-4 -3H0V.4H6.6Q8 2.8 6.4 5.2H-4Z" fill={SKIN.bram[0]} />
-                  <path d="M.8 1.4V5M2.7 1.4V5M4.6 1.4V5" stroke={SKIN.bram[1]} strokeWidth=".6" />
-                  <path d="M-1 -2.1H6" stroke={SKIN.bram[0]} strokeWidth="2.8" strokeLinecap="round" />
+                <g transform={`translate(${r1(G[0])} ${r1(G[1])}) rotate(${ha})`}>
+                  <path d="M-5 0H17" stroke={PAL.wood} strokeWidth="3" />
+                  <rect x="14" y="-4" width="6" height="11" rx="1.4" fill={PAL.slate} />
                 </g>
+                {pk.hand}
               </Figure>
             </g>
           </g>
