@@ -197,14 +197,14 @@ export default {
       {/* He hammers a nail into a block of wood beside him, the hammer away from his body (23 December
           2026, the owner: with the hammer over his shoulder he seemed to hit his own head). His fist
           round the end of the handle (pose "grip"), the forearm turns about the elbow. */}
-      <Ground cx={94} cy={112} rx={22} ry={3.2} />
-      <rect x={78} y={100} width={32} height={12} rx="1.4" fill={PAL.wood} />
-      <rect x={78} y={107} width={32} height={5} rx="1.4" fill={PAL.woodShade} />
-      <path d="M91.8 98.6H97.2" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
-      <path d="M94.5 99V101" stroke={PAL.steelDark} strokeWidth="2.2" />
-      <Move kind="show"><Motion x={100} y={93} dir={-40} spread={70} len={5} gap={5} color={PAL.sky} width={2.6} /></Move>
-      <Bust who="bram" x={30} y={116} scale={0.62} expr="neutral" gaze={[1, 0.7]} reach={[{ side: 'r', pose: 'grip', x: 70, y: 86, rotate: 96, scale: 0.6, elbow: [52, 97], move: { kind: 'turn', turn: -42 }, keep: true, hold: (
-        <g transform="translate(69 85.5)">
+      <Ground cx={100} cy={112} rx={20} ry={3.2} />
+      <rect x={86} y={100} width={30} height={12} rx="1.4" fill={PAL.wood} />
+      <rect x={86} y={107} width={30} height={5} rx="1.4" fill={PAL.woodShade} />
+      <path d="M97.8 98.6H103.2" stroke={PAL.steelDark} strokeWidth="2.4" strokeLinecap="round" />
+      <path d="M100.5 99V101" stroke={PAL.steelDark} strokeWidth="2.2" />
+      <Move kind="show"><Motion x={106} y={93} dir={-40} spread={70} len={5} gap={5} color={PAL.sky} width={2.6} /></Move>
+      <Bust who="bram" x={28} y={116} scale={0.62} expr="neutral" gaze={[1, 0.7]} reach={[{ side: 'r', pose: 'grip', x: 76, y: 86, rotate: 96, scale: 0.6, elbow: [60, 108], move: { kind: 'turn', turn: -46 }, keep: true, hold: (
+        <g transform="translate(75 85.5)">
           <path d="M-6 0H24" stroke={PAL.wood} strokeWidth="4.4" strokeLinecap="round" />
           <path d="M-6 1.4H24" stroke={PAL.woodShade} strokeWidth="1.4" strokeLinecap="round" />
           <rect x="21" y="-6" width="8" height="18" rx="1.8" fill={PAL.slate} />
